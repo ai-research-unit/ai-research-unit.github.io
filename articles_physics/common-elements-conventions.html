@@ -253,7 +253,7 @@ $$
 B_{\mathrm{right}}=\sqrt{\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}}=\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}\neq\tilde U_{\Psi,\mathrm b}.
 
 $$</p>
-<p>The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+<p>The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $1/(2\pi)$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 The two words are the left and the right polar decompositions of the same rotor. They share the rotation factor $\tilde u_{\mathrm r}$ and the Wigner angle; they differ in the boost, which has the same rapidity magnitude and the axis $\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$. Only the rotation factor and the Wigner angle are independent of the word, so a statement about "the boost factor" must name the word. The symbols $\tilde U_{\Psi,\mathrm b}$ and $B_{\mathrm{right}}$ are not interchangeable when the rotation axis is not parallel to the boost axis.</p>
 <p><strong>No hat accents.</strong> The series writes no hatted glyph, on an element of the algebra or anywhere else, and no hatted glyph is inherited from a neighbouring discipline. A unit direction carries the arrow, $\vec u_p$ along the momentum and $\vec e_x$ along the axis. A hat is not available for a new object, and an existing hatted symbol is rewritten without it: the positive polar factor is $\tilde Q_H$, the $*$-unitary polar factor is $\tilde Q_0=\tilde Q_H^{-1}\tilde Q$, and the normalised amplitude is $\tilde Q_{\mathrm n}=\tilde Q_H/\sqrt{2\langle\tilde Q_H,\tilde Q_H\rangle_{*}}$. The mathematical articles write Tate cohomology and profinite completions as $H^n_{\mathrm{Tate}}(G,M)$ and $G_{\mathrm{pf}}$.</p>
 <h3 id="the-gradient-and-the-operators">The Gradient and the Operators</h3>
@@ -291,7 +291,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde\Lambda_{\Phi,\mathrm{ret}}=\frac{1}{\kappa}(-ie_t+\vec u_R)=\frac{1}{\kappa}(-ie_t+u_{Rx}\vec e_x+u_{Ry}\vec e_y+u_{Rz}\vec e_z)=(\tilde\nabla_\Phi)^{\natural}r'_{\mathrm{ret},t}$, with $\kappa=1-\vec u_R\cdot\vec\beta$</td>
 <td>$1$</td>
 <td>$\mathbb{B}_{\Phi}$, null</td>
-<td>The gradient of the retarded time, also called the null retarded gradient: an element, not an operator, and $(\tilde\nabla_\Phi)^{\natural}\tilde Q=\tilde\Lambda_{\Phi,\mathrm{ret}}\,d\tilde Q/dr'_{\mathrm{ret},t}$ for a source depending on $r'_{\mathrm{ret},t}$ alone. The retarded time is a length here, so the coefficient is dimensionless and no factor of $c$ enters; read instead with the retarded time as a separate coordinate, the same coefficient carries the extra $1/c$. It is a zero divisor, $\langle\tilde\Lambda_{\Phi,\mathrm{ret}}\rangle_{\natural}=0$, so it is null and not $*$-unitary at any $\kappa$. The $\kappa$ here is the retarded denominator, not the coupling of $\tilde\nabla_{\mathrm{gco},\Phi}$</td>
+<td>The gradient of the retarded time, also called the null retarded gradient: an element, not an operator, and $(\tilde\nabla_\Phi)^{\natural}\tilde Q=\tilde\Lambda_{\Phi,\mathrm{ret}}\,d\tilde Q/dr'_{\mathrm{ret},t}$ for a source depending on $r'_{\mathrm{ret},t}$ alone. The retarded time is a length here, so the coefficient is dimensionless and carries no factor. It is a zero divisor, $\langle\tilde\Lambda_{\Phi,\mathrm{ret}}\rangle_{\natural}=0$, so it is null and not $*$-unitary at any $\kappa$. The $\kappa$ here is the retarded denominator, not the coupling of $\tilde\nabla_{\mathrm{gco},\Phi}$</td>
 </tr>
 </tbody>
 </table></div>
@@ -327,15 +327,15 @@ The two words are the left and the right polar decompositions of the same rotor.
 <tr>
 <td>$\tilde P_{\Phi}$</td>
 <td>Four-momentum</td>
-<td>$\tilde P_{\Phi}=ip'_te_t+\vec p_{\Phi}=ip'_te_t+p_x\vec e_x+p_y\vec e_y+p_z\vec e_z=i(E/c)e_t+\gamma m\vec v$, with $p'_t=E/c$, $p_{\imath}=\gamma m v_{\imath}$ and $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2c^2$</td>
+<td>$\tilde P_{\Phi}=ip'_te_t+\vec p_{\Phi}=ip'_te_t+p_x\vec e_x+p_y\vec e_y+p_z\vec e_z=iEe_t+\gamma m\vec v$, with $p'_t=E$, $p_{\imath}=\gamma m v_{\imath}$ and $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2$</td>
 <td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
-<td>$\tilde P_{\Phi}=m\tilde V_{\Phi}$; the letter is never generic. The temporal coefficient is a momentum and not a time, so the division by $c$ converts a quantity and not a coordinate, and it stays</td>
+<td>$\tilde P_{\Phi}=m\tilde V_{\Phi}$; the letter is never generic. The temporal coefficient is a momentum and not a time; in these units it is the energy, $p'_t=E$, and no axis is a time</td>
 </tr>
 <tr>
 <td>$\tilde\Upsilon_{\Phi}$</td>
 <td>Wave-number biquaternion; the four-momentum in inverse lengths</td>
-<td>$\tilde\Upsilon_{\Phi}=\tilde P_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi=i\nu_t^{\prime}e_t+\nu_{\Phi x}\vec e_x+\nu_{\Phi y}\vec e_y+\nu_{\Phi z}\vec e_z=i(E/c)e_t+\vec p_\Phi$, with $\nu_t^{\prime}=E/c$ and $\vec\nu_\Phi=\vec p_\Phi$</td>
+<td>$\tilde\Upsilon_{\Phi}=\tilde P_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi=i\nu_t^{\prime}e_t+\nu_{\Phi x}\vec e_x+\nu_{\Phi y}\vec e_y+\nu_{\Phi z}\vec e_z=iEe_t+\vec p_\Phi$, with $\nu_t^{\prime}=E$ and $\vec\nu_\Phi=\vec p_\Phi$</td>
 <td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>The quotient of the four-momentum by $h$; the element the gradient multiplies by and the d'Alembertian squares, $\tilde\nabla_\Phi\tilde{Ξ}=2\pi i\tilde\Upsilon_{\Phi}\tilde{Ξ}$ and $\Box_\Phi=-\,4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$ on a plane wave; its scalar coefficient gives $\nu_t^{\prime}$, the modulus of its vector part gives $\nu_{\Phi}$, and its own modulus gives $\nu_m$, which are the three wave numbers of <em>The Three Wavenumbers of a Particle</em></td>
@@ -351,15 +351,15 @@ The two words are the left and the right polar decompositions of the same rotor.
 <tr>
 <td>$\tilde V_{\Phi}$</td>
 <td>Four-velocity</td>
-<td>$\tilde V_{\Phi}=iv'_te_t+\vec v_{\Phi}=iv'_te_t+v_x\vec e_x+v_y\vec e_y+v_z\vec e_z=v'_t(e_t+\vec\beta)$, with $v'_t=\gamma c=(1-\beta^2)^{-1/2}c$, $\vec v_{\Phi}=\gamma\vec v$, $\vec\beta=\vec v$ and $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^2$</td>
+<td>$\tilde V_{\Phi}=iv'_te_t+\vec v_{\Phi}=iv'_te_t+v_x\vec e_x+v_y\vec e_y+v_z\vec e_z=v'_t(e_t+\vec\beta)$, with $v'_t=\gamma=(1-\beta^2)^{-1/2}$, $\vec v_{\Phi}=\gamma\vec v$, $\vec\beta=\vec v$ and $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$</td>
 <td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
-<td>$\langle\tilde V_{\Phi}\rangle_{\natural}=-c^2$; both coefficients are speeds, and the temporal one is $d r'_t/d\tau$ with $\tau$ the proper time</td>
+<td>$\langle\tilde V_{\Phi}\rangle_{\natural}=-1$; both coefficients are velocities in the Planck unit, and the temporal one is $d r'_t/d\tau$ with $\tau$ the proper time</td>
 </tr>
 <tr>
 <td>$\tilde Q_{\Phi}$</td>
 <td>Free material element</td>
-<td>$\tilde Q_{\Phi}=iq'_te_t+\vec Q_{\Phi}=iq'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z=i(E/c)e_t+\vec p$, with $q'_t=E/c$</td>
+<td>$\tilde Q_{\Phi}=iq'_te_t+\vec Q_{\Phi}=iq'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z=iEe_t+\vec p$, with $q'_t=E$</td>
 <td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>The argument of the mass-shell operator; it is not the particle's momentum and its norm is not fixed. The particle's momentum $\tilde P_{\Phi}$ is the fixed comparison point.</td>
@@ -367,15 +367,15 @@ The two words are the left and the right polar decompositions of the same rotor.
 <tr>
 <td>$\mathcal{M}(\tilde Q_{\Phi})$</td>
 <td>Mass-shell operator</td>
-<td>$\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+m^{2}c^{2}$, with $N(\tilde P_{\Phi})=-m^{2}c^{2}$</td>
+<td>$\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+m^{2}$, with $N(\tilde P_{\Phi})=-m^{2}$</td>
 <td>a ratio</td>
 <td>central, $\mathbb{C}e_t$</td>
-<td>Real on real momenta; its zero set is the mass shell $N(\tilde Q_{\Phi})=-m^{2}c^{2}$, the inverse propagator $D_F=1/(\mathcal{M}-i\epsilon)$.</td>
+<td>Real on real momenta; its zero set is the mass shell $N(\tilde Q_{\Phi})=-m^{2}$, the inverse propagator $D_F=1/(\mathcal{M}-i\epsilon)$.</td>
 </tr>
 <tr>
 <td>$\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$</td>
 <td>Four-force</td>
-<td>$\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=if'_te_t+\vec f_{\Phi}=if'_te_t+f_x\vec e_x+f_y\vec e_y+f_z\vec e_z=d\tilde P_{\Phi}/d\tau=-\frac{ϙ}{c}\,P_{\mathbb{B}_{\Phi}}(\tilde V_{\Phi}\tilde F)$, with $f'_t=dp'_t/d\tau$, $\vec f_{\Phi}=d\vec p/d\tau$ and $p'_t=E/c$</td>
+<td>$\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=if'_te_t+\vec f_{\Phi}=if'_te_t+f_x\vec e_x+f_y\vec e_y+f_z\vec e_z=d\tilde P_{\Phi}/d\tau=-\frac{ϙ}{c}\,P_{\mathbb{B}_{\Phi}}(\tilde V_{\Phi}\tilde F)$, with $f'_t=dp'_t/d\tau$, $\vec f_{\Phi}=d\vec p/d\tau$ and $p'_t=E$</td>
 <td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>The proper-time derivative of the four-momentum; the Lorentz-force article projects it onto the material sector, $P_{\mathbb{B}_{\Phi}}(\tilde Q)=\tfrac12(\tilde Q-\tilde Q^{*})$. The label $a$ numbers a particle, as in $\tilde{\mathcal F}_{\mathrm{frc},a}$</td>
@@ -543,14 +543,14 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$-i\tilde H_\Psi$</td>
 <td>Generator of the Schrödinger equation</td>
 <td>$-i\tilde H_\Psi=-ih_te_t+\vec h_\Psi=ih'_te_t+\vec h_\Psi$, with $h'_t=-h_t$: the anti-Hermitian generator, $-i$ times the observable $\tilde H_\Psi$</td>
-<td>that of $\tilde H_\Psi$; a ratio when divided by $\frac{1}{2\pi}\,c$</td>
+<td>that of $\tilde H_\Psi$; a ratio when divided by $1/(2\pi)$</td>
 <td>$\mathbb{B}_{\Phi}$</td>
-<td>Not a second glyph: the observable's own, with $i$ in front. The generator of the second writing is $\partial_{r'_t}\tilde\Xi=(-i\tilde H_\Psi)\frac{2\pi \tilde\Xi}{c}$; the division by $\frac{1}{2\pi}\,c$ is a change of unit and stays outside the glyph</td>
+<td>Not a second glyph: the observable's own, with $i$ in front. The generator of the second writing is $\partial_{r'_t}\tilde\Xi=(-i\tilde H_\Psi)\,2\pi\tilde\Xi$</td>
 </tr>
 <tr>
 <td>$\tilde S_{\Psi}$</td>
 <td>Spin operators</td>
-<td>$\tilde S_{\Psi,k}=is\vec e_{\imath}=\tfrac{m\,c}{4\pi\nu_m}i\vec e_{\imath}$, with $s=\tfrac{m\,c}{4\pi\nu_m}$; summed over the three, $\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}=\tfrac{m\,c}{4\pi\nu_m}i(\vec e_x+\vec e_y+\vec e_z)$, and $\tilde S_{\Psi,\pm}=\tfrac{m\,c}{4\pi\nu_m}(i\vec e_x\mp\vec e_y)$</td>
+<td>$\tilde S_{\Psi,k}=is\vec e_{\imath}=\tfrac{m}{4\pi\nu_m}i\vec e_{\imath}$, with $s=\tfrac{m}{4\pi\nu_m}$; summed over the three, $\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}=\tfrac{m}{4\pi\nu_m}i(\vec e_x+\vec e_y+\vec e_z)$, and $\tilde S_{\Psi,\pm}=\tfrac{m}{4\pi\nu_m}(i\vec e_x\mp\vec e_y)$</td>
 <td>a ratio</td>
 <td>$\mathbb{B}_{\Psi}$</td>
 <td>The vector slots of $\mathbb{B}_{\Psi}$. The total of several angular momenta is $\tilde S_{\Psi,\mathrm{tot},k}=\tilde L_{\imath}+\tilde S_{\Psi,k}$ or a sum of factor spins, never a bare $\tilde S_{\Psi}$</td>
@@ -585,11 +585,11 @@ The two words are the left and the right polar decompositions of the same rotor.
 <p><strong>The state takes the stigma, because the majuscule of rho is taken.</strong> The case rule asks a complex element for an upper-case glyph, and the upper-case rho is drawn as $P$ and names the four-momentum $\tilde P_{\Phi}$, which the series never writes otherwise. The state therefore takes a capital that names nothing else in the corpus, the <strong>stigma</strong> $Ϛ$ (U+03DA). The glyph is bound to the state and is never generic; no lowercase rho and no varrho spelling of it is written. Bare $\rho$ is not the state: it keeps its other roles, the charge density and the radial coordinate among them. The matrix image takes no tilde, as for every element. A state named for the operator that defines it carries that operator as the second element of the subscript, $\tilde{Ϛ}_{\Psi,Q}=\tilde Q\tilde Q^{*}/2\langle\tilde Q,\tilde Q\rangle_{*}$.</p>
 <p><strong>The quantum and relativistic coefficients carry a letter of their own.</strong> Five objects once shared one glyph behind different subscripts, and each now takes the letter of its object. The Kraus operator is $\tilde M_{\mathrm{kraus}}$, and the outcome label follows the word in the same subscript, $\tilde M_{\mathrm{kraus},y}$, $\tilde M_{\mathrm{kraus},l}$, $\tilde M_{\mathrm{kraus},1,2}$. The modular Hamiltonian is $\tilde H_{\Psi,\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}$, and the state it is taken of follows the word, $\tilde H_{\Psi,\mathrm{modular},\sigma}$. The retarded-time gradient coefficient is $\tilde\Lambda_{\Phi,\mathrm{ret}}$. The four-force is $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$, the force member of the $\tilde{\mathcal F}$ family that also carries the power–force biquaternion, and a particle label follows the word, $\tilde{\mathcal F}_{\mathrm{frc},a}$. The null covector of the curved-spacetime article is $\tilde{\mathcal L}_{\Phi,\mathrm{null}}$, the null member of the $\tilde{\mathcal L}_{\Phi}$ family that also carries the future null four-vector of a pure state.</p>
 <p><strong>The word is what separates them, and it is written in full</strong>: a one-letter label on a shared glyph is a number in disguise, and a reader cannot tell which object a bare subscript names without a table. The bare letter $K$ names none of them: the propagation kernel is $G_{\mathrm{prop}}$, the oscillator kernel $G_{\mathrm{osc},\omega}$, the CTP entries $G_{\mathrm{ctp},\pm\pm}$, the boost generator $B_{\mathrm{boost},k}$, the Vekua and Cauchy-type operators $V_{\mathrm{vek},\alpha}$, the Maxwell kernel $\mathcal M_{\mathrm{maxw}}$, the kinetic energy $T_{\mathrm{kin},a}$ and the modified Bessel function $\mathrm{Ki}_{1}$. The Keldysh component is $G_{\mathrm{Kel}}$; the Kraus label is written in full on every Kraus operator, $M_{\mathrm{kraus},0}$, $M_{\mathrm{kraus},1}$, $M_{\mathrm{kraus},2}$. The tilde-free objects follow the same rule: the modular Hamiltonian is $H_{\mathrm{modular}}$, the kinetic operator $W_{\mathrm{kinetic}}=\Box_\Phi-4\pi^{2}\nu_m^{2}$, the Lorentz four-force $F_{\mathrm{lor},\imath}=ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$ and the contortion $N_{\mathrm{cont},k\imath\jmath}$, each with the label of its object after the word.</p>
-<p><strong>The wave number is $\tilde\Upsilon_{\Phi}$ and is always written with its subscript, and the letter $\mathrm{Kr}$ is the Krein form.</strong> The wave number is one element, defined by one division and by nothing else: $\tilde\Upsilon_{\Phi}=\tilde P_\Phi$, whose temporal coefficient is $\nu_t^{\prime}=E/c$ and whose vector part is $\vec\nu_\Phi=\vec p_\Phi$, with $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_t^{\prime\,2}+\lvert\vec\nu_\Phi\rvert^{2}=-\nu_m^{2}$. The gradient acts by left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$ and the d'Alembertian by $-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$, so the wave number, the symbol of the gradient and the four-momentum read in inverse lengths are one object, and the three wave numbers of <em>The Three Wavenumbers of a Particle</em> are its scalar coefficient, the modulus of its vector part and its norm.</p>
-<p><strong>Two component-wise readings convert it and are not rival definitions.</strong> A display that writes the symbol by components writes $\nu_t^{\prime}-i\vec\nu_\Phi=-i\tilde\Upsilon_{\Phi}$, with $\nu_t^{\prime}=\omega/(2\pi c)$ and $\vec\nu_\Phi=\vec p$, both entries inverse lengths, and the norm reads $\nu_t^{\prime\,2}-\lvert\vec\nu_\Phi\rvert^{2}=\nu_m^{2}$; a display that keeps the coefficients momenta writes instead $-p_te_t+i\vec p=+i\,\tilde\Upsilon_{\Phi}$, with $p_t=E/c$, and its norm reads $p_t^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}=\nu_m^{2}$; the two readings coincide once the momenta are written in these units. The bare letter $\mathrm{Kr}$ is the fourth of the norms, $P$, $N$, $H$ and $\mathrm{Kr}$, the Krein form and its norm of <em>Norm and Pairing Conventions</em>; the two are read apart by the tilde, and neither is a generic element.</p>
+<p><strong>The wave number is $\tilde\Upsilon_{\Phi}$ and is always written with its subscript, and the letter $\mathrm{Kr}$ is the Krein form.</strong> The wave number is one element, defined by one division and by nothing else: $\tilde\Upsilon_{\Phi}=\tilde P_\Phi$, whose temporal coefficient is $\nu_t^{\prime}=E$ and whose vector part is $\vec\nu_\Phi=\vec p_\Phi$, with $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_t^{\prime\,2}+\lvert\vec\nu_\Phi\rvert^{2}=-\nu_m^{2}$. The gradient acts by left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$ and the d'Alembertian by $-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$, so the wave number, the symbol of the gradient and the four-momentum read in inverse lengths are one object, and the three wave numbers of <em>The Three Wavenumbers of a Particle</em> are its scalar coefficient, the modulus of its vector part and its norm.</p>
+<p><strong>Two component-wise readings convert it and are not rival definitions.</strong> A display that writes the symbol by components writes $\nu_t^{\prime}-i\vec\nu_\Phi=-i\tilde\Upsilon_{\Phi}$, with $\nu_t^{\prime}=\omega/(2\pi)$ and $\vec\nu_\Phi=\vec p$, both entries inverse lengths, and the norm reads $\nu_t^{\prime\,2}-\lvert\vec\nu_\Phi\rvert^{2}=\nu_m^{2}$; a display that keeps the coefficients momenta writes instead $-p_te_t+i\vec p=+i\,\tilde\Upsilon_{\Phi}$, with $p_t=E$, and its norm reads $p_t^{2}-\lvert\vec p\rvert^{2}=m^{2}=\nu_m^{2}$; the two readings coincide because $\omega/(2\pi)=f=E$ here. The bare letter $\mathrm{Kr}$ is the fourth of the norms, $P$, $N$, $H$ and $\mathrm{Kr}$, the Krein form and its norm of <em>Norm and Pairing Conventions</em>; the two are read apart by the tilde, and neither is a generic element.</p>
 <h2 id="summary">Summary</h2>
 <p><strong>The units are in the companion article.</strong> <em>Physics Units and the Original Planck Units</em> fixes the five dimensions, the rule of the display, and the Planck system the corpus declares; this article does not repeat them.</p>
-<p>The coefficients of one element share one scale, and the default temporal slot is $i r'_t$, with $t'=r'_t/c$ and $g_{tt}=-c^{2}$ stated where an article needs them. Every number is a ratio and carries no conversion; $S$ is read by its subscript and $\mu$ by context between the permeability and the direction label, the inverse length of a mass being written $\lambda_m^{-1}$. A mass is a ratio of two masses written on the page, never a count of energy units and never an energy unit divided by $c^{2}$; an energy is a ratio on the page too, and the distinction between mass and energy is the whole of the rule.</p>
+<p>The coefficients of one element share one scale, and the default temporal slot is $i r'_t$, with $g_{tt}=-1$ stated where an article needs it, the clock time being $t'=r'_t$. Every number is a ratio and carries no conversion; $S$ is read by its subscript and $\mu$ by context between the permeability and the direction label, the inverse length of a mass being written $\lambda_m^{-1}$. A mass is a ratio of two masses written on the page, never a count of energy units and never an energy unit divided by the square of a speed; an energy is a ratio on the page too, and the distinction between mass and energy is the whole of the rule.</p>
 <p>The tilde-marked glyphs a reader meets in every article are collected here, with the role, the formula, the dimension, the space and the meaning of each. The collection is a closed list: no tilde is written on an array, no glyph is invented for an operator, which takes a label on an existing glyph instead of a letter of its own, and no letter is reused for a second object of the same layer. Each glyph is written once: the sector letter names the sector its element lies in, and the same four real numbers are not catalogued a second time under the other letter. The norms they are read against are fixed in <em>Norm and Pairing Conventions</em>, and the tilde-free glyphs are collected in <em>Algebra and Element Conventions</em>, §<em>Summary of Notation</em>.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -609,11 +609,11 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>The informational coordinate, the other four of the eight, all four coefficients on the same scale; the two rows together are $\tilde R=\tilde R_\Phi+\tilde H_\Psi$</td>
 </tr>
 <tr>
-<td>$\mu$</td>
-<td>Permeability in $c=1/\sqrt{\epsilon\mu}$, or direction label in $e_{\imath}$ and $Q_{\imath}$; read by context, and never the inverse length of a mass, which is $\nu_m$</td>
+<td>$\epsilon$, $\mu$</td>
+<td>Permittivity and permeability of the medium, in $c=1/\sqrt{\epsilon\mu}$; both are ratios to their Planck units $\epsilon_{0P}$ and $\mu_{0P}$, so both are pure numbers and both are $1$ in vacuum. The $\mu$ is also the direction label in $e_{\imath}$ and $Q_{\imath}$, read by context, and is never the inverse length of a mass, which is $\nu_m$</td>
 </tr>
 <tr>
-<td>$\nu_m=m\,c$, $\nu_{\Phi}=\lvert\vec\nu_\Phi\rvert$, $\nu_t^{\prime}=E/c$</td>
+<td>$\nu_m=m$, $\nu_{\Phi}=\lvert\vec\nu_\Phi\rvert$, $\nu_t^{\prime}=E$</td>
 <td>The three wave numbers of a particle, read off $\tilde\Upsilon_{\Phi}=\tilde P_\Phi$: the scalar coefficient carries the primed $t$, the vector part the sector letter $\Phi$, and the modulus of the element is $\nu_m$; none of them is ever bare, and the spatial index is $k$</td>
 </tr>
 <tr>
