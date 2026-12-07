@@ -108,7 +108,7 @@ $$
 **The affirmative finding, and it is not small.** In the Maxwell sector the topological density is **not foreign** to the framework's invariant calculus: the imaginary part of the biquaternion norm *is* the Pontryagin density up to a constant,
 
 $$
-\sum_{{\imath},{\jmath}}F_{{\imath}{\jmath}}\star F_{{\imath}{\jmath}}=\frac{4i}{c}\,I_2\ \ (\text{Lorentzian}),\qquad
+\sum_{{\imath},{\jmath}}F_{{\imath}{\jmath}}\star F_{{\imath}{\jmath}}=4i\,I_2\ \ (\text{Lorentzian}),\qquad
 \sum_{{\imath},{\jmath}}F_{{\imath}{\jmath}}\star F_{{\imath}{\jmath}}=4\,I_2\ \ (\text{Euclidean}),\qquad I_2=\vec E\cdot\vec B .
 $$
 
@@ -166,14 +166,14 @@ $$
 
 $$
 \tfrac14\sum_{{\imath},{\jmath},\rho,\sigma}\epsilon_{{\imath}{\jmath}\rho\sigma}F_{{\imath}{\jmath}}F_{\rho\sigma}
-=\tfrac12\sum_{{\imath},{\jmath}}F_{{\imath}{\jmath}}F_{\mathrm{dual},{\imath}{\jmath}}=\frac{2i}{c}\,I_2\quad(\text{Lorentzian}),\qquad I_2=\vec E\cdot\vec B,
+=\tfrac12\sum_{{\imath},{\jmath}}F_{{\imath}{\jmath}}F_{\mathrm{dual},{\imath}{\jmath}}=2i\,I_2\quad(\text{Lorentzian}),\qquad I_2=\vec E\cdot\vec B,
 \qquad
 Ϙ=\frac{1}{8\pi^2}\int\mathrm{Tr}\bigl(F\wedge F\bigr)\in\mathbb{Z}.
 $$
 
 **The non-trivial claim.** The framework supplies the theta term's **density**, its parity-odd character as the invariant $I_2$, its periodicity, and its role in the vacuum. It does **not** supply the value of $\theta_{\mathrm{vac}}$, and the reason is structural rather than technical: $\theta_{\mathrm{vac}}$ is not an element of the algebra, it is a **coefficient in the action**, and the algebra is a complexified classical structure with no action principle that would fix such a coefficient. A framework that could produce $\theta$ would have to be a framework with a dynamics.
 
-**The one structural contribution, and it is exact.** The axial rotation is the pair of **opposite phases on the two values**, and the mass is the term that couples them. The algebra makes the structure visible at no cost — two values, one coupling, one phase difference; no grading, no second unit, no side. The contrast that matters is with the **central** phase: it multiplies the two values alike, so it cannot rotate the mass, and that is the same letter law as in the electroweak part seen from the other side. Note the sign convention: $\vec E\cdot\vec B$ is what the algebra's own invariant supplies, and in Lorentzian signature the pseudoscalar density is $2i/c$ times it.
+**The one structural contribution, and it is exact.** The axial rotation is the pair of **opposite phases on the two values**, and the mass is the term that couples them. The algebra makes the structure visible at no cost — two values, one coupling, one phase difference; no grading, no second unit, no side. The contrast that matters is with the **central** phase: it multiplies the two values alike, so it cannot rotate the mass, and that is the same letter law as in the electroweak part seen from the other side. Note the sign convention: $\vec E\cdot\vec B$ is what the algebra's own invariant supplies, and in Lorentzian signature the pseudoscalar density is $2i$ times it.
 
 **The measurement that stands over it.** $|\bar\theta|\lesssim10^{-10}$, and the neutron EDM is the observable that enforces it. The framework records the bound and has no mechanism that would explain the smallness — that is the strong CP problem in this part's terms: a coefficient the algebra cannot see, bounded by an experiment the algebra does not predict.
 

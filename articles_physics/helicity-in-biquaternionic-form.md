@@ -107,7 +107,7 @@ whose representative is the Hermitian element $i\,\frac{1}{2\pi}\,\vec u_{p}\in\
 
 **The massive field.** The same carrier carries the Proca field, and there all three states are physical. Along the momentum the two transverse states carry $\pm1$ and the longitudinal one carries $0$, and a boost rotates a transverse polarization into the longitudinal one. The label is therefore not invariant at $m\neq0$, which is the massive case of the boost law below (*The Proca Equation: Massive Spin 1 in Biquaternionic Form*, §*The Massive Field Strength and the Self-Dual Split*). The algebra represents both cases on the same carrier, and the value of $m$ decides which states are physical.
 
-**The self-dual split.** For the massless field the two nonzero labels are the two self-dual halves of the field strength. With $\vec N=\vec E+ic\vec B$ the self-dual half and $\vec N^*$ its conjugate, Faraday's law gives $\vec B=\vec u_\Phi\times\vec E$ and $\vec u_\Phi\times\varepsilon_{\mathrm{fop},\pm}=\mp i\varepsilon_{\mathrm{fop},\pm}$, so each half carries one sign of $\digamma_{\mathrm{hlc}}$ (*The Photon in Biquaternionic Form*, §*Helicity and the Self-Dual Split of the Field Strength*). That is the field-theoretic face of the same operator: the weight of the little group is the label of one of the two complex three-dimensional representations of the Lorentz group.
+**The self-dual split.** For the massless field the two nonzero labels are the two self-dual halves of the field strength. With $\vec N=\vec E+i\vec B$ the self-dual half and $\vec N^*$ its conjugate, Faraday's law gives $\vec B=\vec u_\Phi\times\vec E$ and $\vec u_\Phi\times\varepsilon_{\mathrm{fop},\pm}=\mp i\varepsilon_{\mathrm{fop},\pm}$, so each half carries one sign of $\digamma_{\mathrm{hlc}}$ (*The Photon in Biquaternionic Form*, §*Helicity and the Self-Dual Split of the Field Strength*). That is the field-theoretic face of the same operator: the weight of the little group is the label of one of the two complex three-dimensional representations of the Lorentz group.
 
 **Spin two.** On the symmetric traceless square the spectrum is $\{-2,-1,0,1,2\}$ in units of $\frac{1}{2\pi}$, and the redundancy and trace removals leave the two of $\pm2$ ([*Linearized Gravity in Biquaternionic Form*](linearized-gravity-in-biquaternionic-form.html), §*The Plane Wave and the Two Polarizations*). The algebra supplies the five-dimensional carrier and the projector; it does not supply the removal.
 
@@ -152,21 +152,21 @@ The rest of the article is the second level, where helicity is a weight. It begi
 A nonzero biquaternion is a zero divisor if and only if its biquaternion norm vanishes, $\langle\tilde Q\rangle_{\natural}=0$ (*N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The Zero Divisors*); since the norm is the determinant of the matrix realisation, the nonzero zero divisors are exactly the rank-one elements of $\mathsf{M}_2(\mathbb{C})$. The four-momentum is
 
 $$
-\tilde P_{\Phi}=\frac{iE}{c}\,e_t+\vec p\in\mathbb{B}_{\Phi},\qquad
-\langle\tilde P_{\Phi}\rangle_{\natural}=-\frac{E^2}{c^2}+\vec p^{\,2}=-m^2c^2 .
+\tilde P_{\Phi}=iE\,e_t+\vec p\in\mathbb{B}_{\Phi},\qquad
+\langle\tilde P_{\Phi}\rangle_{\natural}=-E^2+\vec p^{\,2}=-m^2 .
 $$
 
-**At $m=0$ it is a zero divisor.** Then $E=c\lvert\vec p\rvert$, the norm vanishes, and $\tilde P_{\Phi}\neq0$ whenever $E\neq0$. The light cone of $\mathbb{B}_{\Phi}$ *is* the zero-divisor cone (*Four-Vectors and the Interval*). The divisor is of the **non-pure** kind, its scalar part $iE/c$ being nonzero, so it obeys $\tilde P_{\Phi}^2=2P_t\tilde P_{\Phi}$, the square relation of the non-pure family.
+**At $m=0$ it is a zero divisor.** Then $E=\lvert\vec p\rvert$, the norm vanishes, and $\tilde P_{\Phi}\neq0$ whenever $E\neq0$. The light cone of $\mathbb{B}_{\Phi}$ *is* the zero-divisor cone (*Four-Vectors and the Interval*). The divisor is of the **non-pure** kind, its scalar part $iE$ being nonzero, so it obeys $\tilde P_{\Phi}^2=2P_t\tilde P_{\Phi}$, the square relation of the non-pure family.
 
-**At $m\neq0$ it is not.** Then $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2c^2\neq0$, the element is invertible, and the matrix has rank two. That asymmetry is the whole of the singular limit treated below.
+**At $m\neq0$ it is not.** Then $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2\neq0$, the element is invertible, and the matrix has rank two. That asymmetry is the whole of the singular limit treated below.
 
 **Rank one.** At $m=0$, $\det\mathsf{M}_2(\tilde P_{\Phi})=0$ and $\mathsf{M}_2(\tilde P_{\Phi})\neq0$, hence
 
 $$
-\mathsf{M}_2(\tilde P_{\Phi})=i\left(\frac{E}{c}I_2-\vec p\cdot\boldsymbol\sigma\right),
+\mathsf{M}_2(\tilde P_{\Phi})=i\left(E\,I_2-\vec p\cdot\boldsymbol\sigma\right),
 $$
 
-of rank exactly one. The matrix in parentheses, $p_{\alpha\bar\beta}=\frac{E}{c}\delta_{\alpha\bar\beta}-(\vec p\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$, is the standard spinor-helicity bispinor, Hermitian, of determinant $E^2/c^2-\vec p^{\,2}=m^2c^2$, and rank one exactly at $m=0$. The factor $i$ is the framework's $i r'_t$ convention; with $\tilde H_\Psi=-i\tilde P_{\Phi}\in\mathbb{B}_{\Psi}$ one has $\mathsf{M}_2(\tilde H_\Psi)=p_{\alpha\bar\beta}$ exactly.
+of rank exactly one. The matrix in parentheses, $p_{\alpha\bar\beta}=E\,\delta_{\alpha\bar\beta}-(\vec p\cdot\boldsymbol\sigma)_{\alpha\bar\beta}$, is the standard spinor-helicity bispinor, Hermitian, of determinant $E^2-\vec p^{\,2}=m^2$, and rank one exactly at $m=0$. The factor $i$ is the framework's $i r'_t$ convention; with $\tilde H_\Psi=-i\tilde P_{\Phi}\in\mathbb{B}_{\Psi}$ one has $\mathsf{M}_2(\tilde H_\Psi)=p_{\alpha\bar\beta}$ exactly.
 
 ## Rank One Is Factorisability
 
@@ -215,7 +215,7 @@ The scaling freedom of the factorisation is the kinematic little group, and the 
 
 **The scaling leaves the momentum invariant.** If $\mathsf{M}_2(\tilde P_{\Phi})=\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^{T}$ and one sends $\varpi_{\mathrm{twz}}\mapsto r'_t\varpi_{\mathrm{twz}}$, $\bar\varpi_{\mathrm{twz}}\mapsto{r'_{t}}^{-1}\bar\varpi_{\mathrm{twz}}$ with $r'_t\in\mathbb{C}^\times$, the product is unchanged, so $\tilde P_{\Phi}$ is unchanged. The scaling is exactly the ambiguity of the lemma.
 
-**From $\mathbb{C}^\times$ to $U(1)$.** For a real momentum the reality condition fixes the modulus of $r'_t$ and leaves its phase, so the freedom is a $U(1)$. That $U(1)$ is realized inside the algebra as the rotation about $\vec p$: the rotor $\tilde u_{\mathrm r}=\cos(\theta_{\mathrm{rat}}/2)+\sin(\theta_{\mathrm{rat}}/2)\vec u_p$ commutes with $\tilde P_{\Phi}$, since $iE/c$ is central and $\vec u_p$ commutes with $\vec p$, and it acts on the spinor module by the phase $e^{\pm i\theta_{\mathrm{rat}}/2}$, with $\theta_{\mathrm{rat}}$ the rotation angle about $\vec p$, real. The little-group scaling is therefore not an abstract relabelling; it is the rotation about the momentum axis acting on the two factors.
+**From $\mathbb{C}^\times$ to $U(1)$.** For a real momentum the reality condition fixes the modulus of $r'_t$ and leaves its phase, so the freedom is a $U(1)$. That $U(1)$ is realized inside the algebra as the rotation about $\vec p$: the rotor $\tilde u_{\mathrm r}=\cos(\theta_{\mathrm{rat}}/2)+\sin(\theta_{\mathrm{rat}}/2)\vec u_p$ commutes with $\tilde P_{\Phi}$, since $iE$ is central and $\vec u_p$ commutes with $\vec p$, and it acts on the spinor module by the phase $e^{\pm i\theta_{\mathrm{rat}}/2}$, with $\theta_{\mathrm{rat}}$ the rotation angle about $\vec p$, real. The little-group scaling is therefore not an abstract relabelling; it is the rotation about the momentum axis acting on the two factors.
 
 **The weight is the helicity.** An object of helicity $h$ scales as ${r'_{t}}^{-2h}$, so a monomial of $\varpi_{\mathrm{twz}}$-degree $d_{\imath}$ and $\bar\varpi_{\mathrm{twz}}$-degree $d_{\bar k}$ in a particle of definite helicity has
 
@@ -240,7 +240,7 @@ $$
 one term per physical polarization, and the little group is $SU(2)$ rather than $U(1)$. The algebraic defect measures the discontinuity:
 
 $$
-\tilde P_{\Phi}^2=2\,\frac{iE}{c}\,\tilde P_{\Phi}+m^2c^2e_t,
+\tilde P_{\Phi}^2=2\,iE\,\tilde P_{\Phi}+m^2e_t,
 $$
 
 so the zero-divisor relation $\tilde P_{\Phi}^2=2P_t\tilde P_{\Phi}$ holds only at $m=0$, and the departure is additive of order $m^2$. Three things fail to be continuous: the **rank** drops from two to one, the **factorisation** from two terms to one, and the **little group** from $SU(2)$ to $ISO(2)$.
@@ -301,7 +301,7 @@ At $m=0$ a second description opens. The null momentum is a zero divisor, hence 
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec u_p)=\tfrac12(e_t\pm i\vec u_p)$ | The idempotents at the momentum axis; $\tilde\Pi_{\mathrm{id},+}$ is the vector of the value $+\frac{1}{4\pi}$ in $S_+(\vec u_p)$ |
 | $S_\pm(\vec u_p)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_p)$ | The minimal left ideals at the axis; an elementary spinor is an element of one of them |
 | $\tilde{Ζ}=i\vec u_p$ | The root of $+1$ on the fundamental carrier; $\digamma_{\mathrm{hlc}}=\frac{1}{4\pi}\tilde{Ζ}$ |
-| $\tilde P_{\Phi}=\frac{iE}{c}e_t+\vec p$ | The four-momentum, null when $\langle\tilde P_{\Phi}\rangle_{\natural}=0$ |
+| $\tilde P_{\Phi}=iEe_t+\vec p$ | The four-momentum, null when $\langle\tilde P_{\Phi}\rangle_{\natural}=0$ |
 | $\varpi_{\mathrm{twz}},\ \bar\varpi_{\mathrm{twz}}$ | In the factorisation sections only: the two spinors with $\mathsf{M}_2(\tilde P_{\Phi})=\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^{T}$; not the operator |
 | $\langle ij\rangle,\ [ij]$ | The brackets, the symplectic pairing on $S$ and on $\bar S$ |
 | $r'_t$ | The little-group scaling, $\varpi_{\mathrm{twz}}\mapsto r'_t\varpi_{\mathrm{twz}}$, $\bar\varpi_{\mathrm{twz}}\mapsto {r'_{t}}^{-1}\bar\varpi_{\mathrm{twz}}$; $\lvert r'_t\rvert=1$ for a real momentum |

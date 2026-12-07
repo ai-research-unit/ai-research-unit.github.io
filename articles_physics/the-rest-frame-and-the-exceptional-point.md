@@ -338,20 +338,20 @@ The same holds on the right, and for the same reason. $R_{\tilde Q}=Q_t\,\mathrm
 A rest momentum is the scalar line at an imaginary point.
 
 $$
-\tilde P_\Phi=i\frac{E}{c}e_t=i\,mc\,e_t,\qquad
+\tilde P_\Phi=iE e_t=i\,m\,e_t,\qquad
 \vec p=0,\qquad
 B^{2}=0,\qquad
-N=-m^{2}c^{2},\qquad
-Q_t=imc .
+N=-m^{2},\qquad
+Q_t=im .
 $$
 
 The two light-cone frequencies coincide.
 
 $$
-\eta_{+}=\eta_{-}=i\,mc .
+\eta_{+}=\eta_{-}=i\,m .
 $$
 
-What survives is a scale and a phase, and neither carries an orientation. The scale is $mc$, the mass times the speed of light; the phase is the causal label, fixed to $i$ on the positive-energy timelike slice. The element acts as one number on every module, so a state module is multiplied by that number uniformly: the rest frame carries the rest frequency and no direction.
+What survives is a scale and a phase, and neither carries an orientation. The scale is $m$, the mass; the phase is the causal label, fixed to $i$ on the positive-energy timelike slice. The element acts as one number on every module, so a state module is multiplied by that number uniformly: the rest frame carries the rest frequency and no direction.
 
 **The frame is therefore not a function of the momentum.** A momentum at rest does not select a frame; every frame is equally available, and the two-term writing is a choice made from outside. This is stronger than the statement that the writing is not unique: the operator has no preferred basis at all, because it has all of them.
 
@@ -636,7 +636,7 @@ A reader who knows only the first kind will misread the second. A growing norm i
 On the material sector the vector square is a sum of three real squares.
 
 $$
-\tilde P_\Phi=i\frac{E}{c}e_t+\vec p,\qquad
+\tilde P_\Phi=iE e_t+\vec p,\qquad
 E\in\mathbb{R},\ \vec p\in\mathbb{R}^{3},\qquad
 B^{2}=\lvert\vec p\rvert^{2}\ge0 .
 $$
@@ -652,10 +652,10 @@ of real dimension one inside a stratum of real dimension six.
 The mass shell meets it in two points.
 
 $$
-N=-m^{2}c^{2}\ \Longrightarrow\ Q_t^{2}=-m^{2}c^{2}\ \Longrightarrow\ Q_t=\pm i\,mc,
+N=-m^{2}\ \Longrightarrow\ Q_t^{2}=-m^{2}\ \Longrightarrow\ Q_t=\pm i\,m,
 $$
 
-so the timelike mass shell touches the stratum at $\pm imc\,e_t$: the positive-energy and negative-energy rest frames, and nothing else.
+so the timelike mass shell touches the stratum at $\pm im\,e_t$: the positive-energy and negative-energy rest frames, and nothing else.
 
 The stratum loses five of its six real dimensions when the element is required to be material. Four of them are the direction of the isotropic vector, which has no real representative, and one is the phase of the scalar part, which is fixed to the two mass-shell points.
 
@@ -664,11 +664,11 @@ The stratum loses five of its six real dimensions when the element is required t
 The timelike branch of the open stratum is a hyperboloid and its vertex is on this stratum.
 
 $$
-\overline{\bigl\{\tilde P_\Phi\in\Sigma_{11}:\ \lvert\vec p\rvert<\lvert E\rvert/c\bigr\}}\cap\Sigma_{10}
-=\bigl\{\pm imc\,e_t\bigr\}.
+\overline{\bigl\{\tilde P_\Phi\in\Sigma_{11}:\ \lvert\vec p\rvert<\lvert E\rvert\bigr\}}\cap\Sigma_{10}
+=\bigl\{\pm im\,e_t\bigr\}.
 $$
 
-The boost that removes the motion lands exactly here. On the open stratum the rapidity $\theta_{\mathrm{rest}}=\operatorname{artanh}(\lvert\vec p\rvert c/E)$ is the unique parameter at which the vector part vanishes; the element it produces is $ime_t$, which is a point of this stratum. So the rest frame is not a separate object: it is the endpoint of the boost, and the boost is a path in the algebra that leaves the open stratum at exactly one parameter value.
+The boost that removes the motion lands exactly here. On the open stratum the rapidity $\theta_{\mathrm{rest}}=\operatorname{artanh}(\lvert\vec p\rvert/E)$ is the unique parameter at which the vector part vanishes; the element it produces is $ime_t$, which is a point of this stratum. So the rest frame is not a separate object: it is the endpoint of the boost, and the boost is a path in the algebra that leaves the open stratum at exactly one parameter value.
 
 The vertex is fixed by every rotation and reached by exactly one boost from every timelike momentum. Rotations act on the vector part, which is zero, so they fix the whole line. A boost carries a timelike momentum into the line at the single rapidity $\theta_{\mathrm{rest}}$ and out of it at every other value. So the material part of the stratum is at once the fixed set of the rotation group and the endpoint of the boost orbit of every timelike momentum.
 
@@ -738,13 +738,13 @@ A beat needs two frequencies and a rate needs one. On the open stratum the two e
 
 The reading is that the stratum is one clock and not two. A single element generating a one-parameter group has one rate; two modes with different rates produce a modulation and one mode does not. The algebra states the difference as a vanishing of $B^{2}$ and not as a vanishing of $N$, so the clock survives and the modulation does not.
 
-The material case makes the reading exact. At rest the two light-cone frequencies are equal to $mc$, and their difference — which is proportional to the momentum — is zero. The beat stops because the momentum stops, and the rate continues because the mass does not.
+The material case makes the reading exact. At rest the two light-cone frequencies are equal to $m$, and their difference — which is proportional to the momentum — is zero. The beat stops because the momentum stops, and the rate continues because the mass does not.
 
 The boundary. The identification uses the material chart for the frequency reading. In the full algebra $Q_t$ is a complex number with no frequency reading.
 
 ### I.10.z — The Rest Frame Is a Scalar Operator: the Frame Is Not a Function of the Momentum
 
-Read: $L_{\tilde P_\Phi}=imc\,\mathrm{id}$ with a four-dimensional eigenspace.
+Read: $L_{\tilde P_\Phi}=im\,\mathrm{id}$ with a four-dimensional eigenspace.
 
 A rest momentum does not select a frame. The operator is a scalar, so every basis diagonalises it, and the eigenbasis is not a datum of the momentum but a choice made from outside. A motion selects a direction; rest does not.
 
@@ -760,11 +760,11 @@ Read: $\Sigma_{10}\cap\mathbb{B}_{C}=\mathbb{B}_{C}\setminus\{0\}$, with the ide
 
 The semisimple face of the stratum is a carrier and not a slice. So the rest frame is a property of the algebra's centre, and the centre's defining property is that it commutes with everything. An element that commutes with everything acts as one number on every module and multiplies every component of a state by the same factor.
 
-The reading is that rest is a global phase and a scale, and that both are unobservable in a single element. The scale is $mc$; the phase is the causal label; a uniform phase on a state module is not observable on a ray. So the content of a rest frame is the mass and the sign of the energy, and nothing else.
+The reading is that rest is a global phase and a scale, and that both are unobservable in a single element. The scale is $m$; the phase is the causal label; a uniform phase on a state module is not observable on a ray. So the content of a rest frame is the mass and the sign of the energy, and nothing else.
 
 The centre also collects the whole singular locus of the spectral cone. The vertex of the cone is where the two eigenvalues meet and where the gradient of $B^{2}$ vanishes; that vertex is this carrier. So the stratum's only singularity and its semisimple face are the same set, which is why the split into two regimes is geometric and not arithmetic.
 
-The boundary. *Rest frame* names a point of the centre only after the material chart identifies $Q_t$ with $imc$; off the two real lines of the centre the element has a complex scalar part and no mass.
+The boundary. *Rest frame* names a point of the centre only after the material chart identifies $Q_t$ with $im$; off the two real lines of the centre the element has a complex scalar part and no mass.
 
 ### I.10.ab — One Mode Is Not Two Particles of Equal Mass
 
@@ -889,7 +889,7 @@ The numerical checks are checks of identities, not of the reading. Every identit
 - The powers are $Q_t^{n}e_t+nQ_t^{n-1}\vec\Pi_{\mathrm{nil}}$, the inverse is $Q_t^{-1}e_t-Q_t^{-2}\vec\Pi_{\mathrm{nil}}$, and the inverse has a double pole in the scalar part.
 - The flow stays in the stratum for every parameter and is $e^{\theta Q_t}(e_t+\theta\vec\Pi_{\mathrm{nil}})$; the Hermitian norm is $\lvert e^{\theta Q_t}\rvert^{2}(1+\lvert\theta\rvert^{2}\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2})$.
 - The stratum is closed under powers and under the flow, and not under products: $480$ of $500$ random pairs left it, and pairs sharing a direction never did.
-- The material part of the stratum is the punctured real scalar line; the mass shell meets it at $\pm imc\,e_t$, and the exceptional point has no material representative.
+- The material part of the stratum is the punctured real scalar line; the mass shell meets it at $\pm im\,e_t$, and the exceptional point has no material representative.
 - The stratum has the polar word and lacks the eigenbasis, which is the exact complement of the massless stratum.
 
 ### What the Reader Should Retain
@@ -921,8 +921,8 @@ The rest frame is a scalar operator, so the frame is not a function of the momen
 | $\tilde Q^{-1}=Q_t^{-1}e_t-Q_t^{-2}\vec\Pi_{\mathrm{nil}}$ | the inverse, with a double pole |
 | $\langle\tilde X\rangle_{*}=\operatorname{Sc}(\tilde X\tilde X^{*})$ | the Hermitian norm |
 | $\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}=\sum_{\imath\in\{x,y,z\}}\lvert\Pi_{\mathrm{nil},k}\rvert^{2}$ | the size of the defect in the Hermitian norm |
-| $\tilde P_\Phi=i\frac{E}{c}e_t+\vec p$ | a material four-momentum, $B^{2}=\lvert\vec p\rvert^{2}$ |
-| $i\,mc\,e_t$ | the rest frame, $Q_t=\pm imc$ on the mass shell |
+| $\tilde P_\Phi=iE e_t+\vec p$ | a material four-momentum, $B^{2}=\lvert\vec p\rvert^{2}$ |
+| $i\,m\,e_t$ | the rest frame, $Q_t=\pm im$ on the mass shell |
 
 ## Further Reading
 

@@ -307,14 +307,14 @@ All three are properties of the method and not of the algebra. The corpus's cont
 
 | symbol | meaning |
 |---|---|
-| $\mathcal L$, $S$ | the density and the action, $S=\frac1c\int\mathrm{d}^{4}r_\Phi\,\mathcal L$ |
+| $\mathcal L$, $S$ | the density and the action, $S=\int\mathrm{d}^{4}r_\Phi\,\mathcal L$ |
 | $\mathcal L_{2}$, $\mathcal L_{\ge3}$ | the quadratic part and the rest; the grouping is exact |
 | $Z[J]$ | the generating functional with source $J$ |
 | $\theta_{\mathrm{act}}$ | the action angle, $2\pi\mathrm{Re}\,S$ |
 | $W$, $\Delta=W^{-1}$ | the quadratic operator and its inverse, the propagator |
 | $S_{\mathrm{int}}$ | $\int\mathcal L_{\ge3}$, the interaction |
-| $\mathcal M(\tilde Q_{\Phi})$ | the mass-shell operator, $N(\tilde Q_{\Phi})+m^{2}c^{2}$ |
-| $h$, $\nu_m$ | the action quantum and the mass wave number, $\nu_m=mc$ |
+| $\mathcal M(\tilde Q_{\Phi})$ | the mass-shell operator, $N(\tilde Q_{\Phi})+m^{2}$ |
+| $h$, $\nu_m$ | the action quantum and the mass wave number, $\nu_m=m$ |
 | $\Lambda$ | the truncation label: the scale at which the family is read, the cutoff |
 | $d_i$ | the degree of the operator $\mathcal O_i$ |
 | $d_{\max}(\Lambda)$ | the highest degree retained at the label $\Lambda$ |

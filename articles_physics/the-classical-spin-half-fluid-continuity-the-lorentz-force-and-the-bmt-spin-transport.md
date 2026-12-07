@@ -13,7 +13,7 @@ $$
 \boxed{\;\rho=\tilde\Xi^{\dagger}\tilde\Xi,\qquad \tilde J=\rho\tilde V,\qquad \partial_{\imath}(\rho V_{\imath})=0,\qquad \text{Lorentz force},\qquad \text{BMT precession}.\;}
 $$
 
-Two statements, and the second is the band's mark. The Dirac non-quantum limit produces **three transport laws**: continuity for the density, the Lorentz force for the velocity, and the Bargmann–Michel–Telegdi precession for the spin. **They are the fluid's equations**, and the spin is a transported polarisation, not a bilinear read off after the fact. The pressure is the stress's isotropic part, fixed by the trace identity $p=\tfrac13(\epsilon-mc^{2}\Omega)$, so the pressure follows from the energy density and one bilinear and the shear stays free; there is no barotropic law, and the thermal slot is the band's next article.
+Two statements, and the second is the band's mark. The Dirac non-quantum limit produces **three transport laws**: continuity for the density, the Lorentz force for the velocity, and the Bargmann–Michel–Telegdi precession for the spin. **They are the fluid's equations**, and the spin is a transported polarisation, not a bilinear read off after the fact. The pressure is the stress's isotropic part, fixed by the trace identity $p=\tfrac13(\epsilon-m\Omega)$, so the pressure follows from the energy density and one bilinear and the shear stays free; there is no barotropic law, and the thermal slot is the band's next article.
 
 **The article's thesis.** The classical spin-half fluid is the Takabayasi fluid **with the order-two terms dropped**. The density, the current and the spin are exact in the parent and the limit does not touch them; the limit's order-one laws are the fluid's; the order-two quantum potential and the spin-dependent term are what the non-quantum band removes.
 
@@ -36,7 +36,7 @@ with a scale, a phase, a boost and a rotor. The density is $\rho_{\mathrm{num}}=
 $$
 \tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi,
 \qquad
-\tilde V_\Phi=ic\,\tilde U_{\Psi,\mathrm b}^{-2},
+\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
 \tilde S_\Psi=\rho_{\mathrm{num}}\,\frac{1}{4\pi}\,i\,\vec u_s,
 \qquad
@@ -76,7 +76,7 @@ $$
 
 with $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ the charge density and $\vec v$ the three-velocity of the boost. **The equation is exact and spin-independent**: the spin's bracket is real-vector and the phase's is central imaginary, so a variation of the phase cannot see the rotor.
 
-The velocity is a unit timelike element and not a gradient. $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ has norm $-c^{2}$ exactly, and the density cancels out of it. The flow is the frame's, and the continuity equation is the only equation the density obeys.
+The velocity is a unit timelike element and not a gradient. $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}$ has norm $-1$ exactly, and the density cancels out of it. The flow is the frame's, and the continuity equation is the only equation the density obeys.
 
 The current is the fluid's current. There is no separate marker density: the Dirac density is the conserved density and the charge density is its time component, and the sign of the charge is the sign of the energy. The classical band keeps the two sheets and does not identify them.
 
@@ -104,12 +104,12 @@ The rotor's order-one equation is the BMT precession.
 $$
 \frac{\mathrm{d}S_{\imath}}{\mathrm{d}\tau}
 =\frac{q}{m}\left[\frac{g}{2}\sum_{\jmath}F_{\imath\jmath}S_{\jmath}
--\left(\frac{g}{2}-1\right)\frac{1}{c^{2}}\,V_{\imath}\,B\right],
+-\left(\frac{g}{2}-1\right)V_{\imath}\,B\right],
 \qquad
 B=\sum_{k,\jmath}S_{k}F_{k\jmath}V^{\jmath}.
 $$
 
-The two coefficients are fixed by two requirements: the orthogonality $\langle\tilde S,\tilde V\rangle=0$ must be preserved, and the rest-frame equation must be the gyromagnetic torque. The first gives $\alpha+\beta c^{2}=1$ and the second gives $\alpha=g/2$, so the equation has no free coefficient beyond $g$.
+The two coefficients are fixed by two requirements: the orthogonality $\langle\tilde S,\tilde V\rangle=0$ must be preserved, and the rest-frame equation must be the gyromagnetic torque. The first gives $\alpha+\beta=1$ and the second gives $\alpha=g/2$, so the equation has no free coefficient beyond $g$.
 
 The spin is Fermi–Walker transported and the torque is the field's. For $g=2$ the bracket's second term vanishes and the spin is transported exactly as the velocity; for $g\neq2$ the second term is the Thomas precession's anomalous part. The band's BMT article derives both, and this article cites the result rather than repeating the algebra.
 
@@ -128,10 +128,10 @@ T_{\imath\jmath}=\frac{1}{2\pi}\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde\Xi^{*}\gamma
 p=\tfrac13\sum_{\imath}T_{\imath\imath}.
 $$
 
-The trace is the mass term, $\sum_{\imath}\varepsilon_{\imath}T_{\imath\imath}=mc^{2}\Omega$ with $\Omega=\rho_{\mathrm{num}}\cos\theta_{\mathrm{pha}}$; the stress is not traceless and the violation is the mass, exactly as the classical spin-one fluid's is. The pressure follows from the trace identity,
+The trace is the mass term, $\sum_{\imath}\varepsilon_{\imath}T_{\imath\imath}=m\Omega$ with $\Omega=\rho_{\mathrm{num}}\cos\theta_{\mathrm{pha}}$; the stress is not traceless and the violation is the mass, exactly as the classical spin-one fluid's is. The pressure follows from the trace identity,
 
 $$
-p=\tfrac13\bigl(\epsilon-mc^{2}\Omega\bigr),
+p=\tfrac13\bigl(\epsilon-m\Omega\bigr),
 $$
 
 so the isotropic part is fixed once the energy density is known, and the relation is a trace identity and not a barotropic law. The deviatoric part is not fixed: the shear is a function of the momentum's spread and not of the fluid's variables, and that is the band's honest boundary.
@@ -161,7 +161,7 @@ No generic solution is known. The charged flow's trajectories and the spin's pre
 3. The velocity transport is the Lorentz force; the quantum potential is order two and is dropped.
 4. The spin transport is BMT; the coefficients are fixed by orthogonality and the rest-frame torque.
 5. For $g=2$ the spin is transported as the velocity; for $g\neq2$ the Thomas term is the difference.
-6. The stress's trace is $mc^{2}\Omega$; the pressure is $\tfrac13(\epsilon-mc^{2}\Omega)$ and is not a function of the density alone.
+6. The stress's trace is $m\Omega$; the pressure is $\tfrac13(\epsilon-m\Omega)$ and is not a function of the density alone.
 7. The fluid is not barotropic, unlike the spin-one rung; the shear is free.
 
 ## Open Questions
@@ -183,7 +183,7 @@ The pressure is the stress's isotropic part, fixed by one trace identity and not
 | symbol | meaning |
 |---|---|
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | the proper density |
-| $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | the four-velocity |
+| $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}$ | the four-velocity |
 | $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ | the current |
 | $\tilde S_\Psi=\rho_{\mathrm{num}}S_{0}i\vec u_s$ | the spin element |
 | $g$ | the gyromagnetic factor |

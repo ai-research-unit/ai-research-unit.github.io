@@ -17,7 +17,7 @@ i \frac{1}{2\pi}\,\partial/\partial r'_t\,\tilde\Xi=\tilde H_\Psi\,\tilde\Xi,
 \tilde\Xi\in\mathbb{B},
 $$
 
-with $h_t$ and $\vec h_\Psi$ numbers, so that the equation is an ordinary differential equation in the material time $r'_t=c\,t'$. The present article asks one question about it: which action has this equation as its Euler–Lagrange equation, and what do the symmetries of that action give?
+with $h_t$ and $\vec h_\Psi$ numbers, so that the equation is an ordinary differential equation in the material time $r'_t=t'$. The present article asks one question about it: which action has this equation as its Euler–Lagrange equation, and what do the symmetries of that action give?
 
 The answer is short. One action has the equation as its Euler–Lagrange equation. Its two symmetries give two currents: the density, up to a factor of two, and the energy. Its reality and its centrality statement settle which of the parent's two writings carries the Hermitian coupling. These are the three items of the article, and each is a computation rather than an assertion.
 
@@ -33,7 +33,7 @@ The formalism is that of *The Lagrangian and Hamiltonian Mechanics*, and the act
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre; $\mathbb{B}_{\Psi}$ is the Hermitian fixed subspace, the observables, and $\mathbb{B}_{\Phi}$ the anti-Hermitian one, the generators. The asterisk is Hermitian conjugation, the superscript $\natural$ is quaternion conjugation, $\mathrm{Sc}$ is the coefficient of $e_t$. The variable is $r'_t=c\,t'$ throughout; where a formula is more familiar in $t'$, the substitution $\mathrm{d}r'_t=c\,\mathrm{d}t'$ and $i \frac{1}{2\pi}\,\partial/\partial r'_t=i \frac{1}{2\pi}\,\partial/\partial t'$ is exact and is not repeated.
+The conventions are restated here so that every sign below is checkable from this page alone. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre; $\mathbb{B}_{\Psi}$ is the Hermitian fixed subspace, the observables, and $\mathbb{B}_{\Phi}$ the anti-Hermitian one, the generators. The asterisk is Hermitian conjugation, the superscript $\natural$ is quaternion conjugation, $\mathrm{Sc}$ is the coefficient of $e_t$. The variable is $r'_t=t'$ throughout; where a formula is more familiar in $t'$, the substitution $\mathrm{d}r'_t=\mathrm{d}t'$ and $i \frac{1}{2\pi}\,\partial/\partial r'_t=i \frac{1}{2\pi}\,\partial/\partial t'$ is exact and is not repeated.
 
 ## The Action in Element Form
 
@@ -316,7 +316,7 @@ The article adds a compact statement, one derivation of the two currents, and a 
 | $\mathbb{B}_{\Phi}$ | Anti-Hermitian subspace, the generators |
 | $*,\ \natural$ | Hermitian conjugation, quaternion conjugation |
 | $\mathrm{Sc}$ | Scalar part |
-| $r'_t=c\,t'$ | Material time; the variable of the element form |
+| $r'_t=t'$ | Material time; the variable of the element form |
 | $\tilde\Xi\in\mathbb{B}$ | The field: one general element, eight real components |
 | $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ | Hermitian Hamiltonian; the observable |
 | $-i\tilde H_\Psi$ | $i$ times the observable; the generator, up to the real scale $\frac{1}{2\pi}$; the same glyph, with no second subscript |

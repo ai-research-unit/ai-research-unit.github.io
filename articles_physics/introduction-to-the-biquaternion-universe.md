@@ -133,7 +133,7 @@ all read on the same eight coordinates. In the last two the conjugation falls on
 
 ## The Vacuum Limit
 
-In vacuum the local speed of light is the constant $c_0$; in a material medium it is $c=1/\sqrt{\epsilon\mu}$ and varies from point to point. Neither value enters the coordinate, because the four coefficients are lengths in either case. The identification $q'_t\mapsto i q'_t$ is the same at every point; what is local is its scale, and the scale is read through the one conversion the scheme still uses, $t=q'_t/c$, wherever a clock is compared with a length. The writing of an element is therefore the same in vacuum and in a medium, in the same spirit as the metric of general relativity, which is local while the coordinates of a chart are not.
+In vacuum the local speed of light is $1$; in a material medium it is $c=1/\sqrt{\epsilon\mu}$ and varies from point to point. Neither value enters the coordinate, because the four coefficients are lengths in either case. The identification $q'_t\mapsto i q'_t$ is the same at every point; what is local is its scale, and the scale is read through the one conversion the scheme still uses, $t=q'_t/c$, wherever a clock is compared with a length. The writing of an element is therefore the same in vacuum and in a medium, in the same spirit as the metric of general relativity, which is local while the coordinates of a chart are not.
 
 ## Physical Readings
 
@@ -220,7 +220,7 @@ The framework is a research programme, not a finished theory. The algebraic iden
 | $(q_t, q'_{x}, q'_{y}, q'_{z})$ | Real coordinates of the informational sector, all four lengths |
 | $\tilde U_{\mathrm{lor}} \in \mathbb{B}$ with $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural} = e_t$ | Lorentz rotor (unit-norm biquaternion) |
 | $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium (local) |
-| $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | Speed of light in vacuum (global constant) |
+| $c_0 = 1$ | Speed of light in vacuum (global constant) |
 | $v$ | Particle or frame velocity |
 
 ## Further Reading

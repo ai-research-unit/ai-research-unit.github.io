@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** One action, $S[\tilde\Xi,\tilde\Xi^{*}]=\int \mathrm{d}r'_t\,\mathrm{Sc}[\frac{i}{4\pi}(\tilde\Xi^{*}\partial_{r'_t}\tilde\Xi-(\partial_{r'_t}\tilde\Xi^{*})\tilde\Xi)-\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi]$, has the parent's equation $\frac{i}{2\pi}\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ as its Euler–Lagrange equation, and its two symmetries give two currents: the density up to a factor of two and the energy.
 
-**Symbols:** $\tilde\Xi\in\mathbb B$ the field and $\tilde\Xi^{*}$ its star; $\tilde H_\Psi=h_te_t+i\vec h_\Psi\in\mathbb B_\Psi$ the Hamiltonian, Hermitian, $h_t$ and $\vec h_\Psi$ numbers; $r'_t=ct'$ the material time; $\partial=\partial_{r'_t}$; $\mathrm{Sc}$ the scalar part; $N$ the Noether charge; $\rho$ the density; $E$ the energy; $\alpha$ the phase parameter; $\varepsilon$ the time shift.
+**Symbols:** $\tilde\Xi\in\mathbb B$ the field and $\tilde\Xi^{*}$ its star; $\tilde H_\Psi=h_te_t+i\vec h_\Psi\in\mathbb B_\Psi$ the Hamiltonian, Hermitian, $h_t$ and $\vec h_\Psi$ numbers; $r'_t=t'$ the material time; $\partial=\partial_{r'_t}$; $\mathrm{Sc}$ the scalar part; $N$ the Noether charge; $\rho$ the density; $E$ the energy; $\alpha$ the phase parameter; $\varepsilon$ the time shift.
 
 ## The Load-Bearing Ideas
 

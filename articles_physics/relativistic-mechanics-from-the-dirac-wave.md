@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 The biquaternionic Dirac equation is first order and its solutions are waves. At short wavelength a wave stops being one in the sense that matters, and what remains is a particle with a momentum and a mass. This article carries that out: the relativistic Hamilton–Jacobi equation at leading order, the Lorentz force one step later.
 
-The claim, stated narrowly. The mass shell is the leading term of a short-wavelength expansion of the Dirac wave. It is not predicted by the algebra nor created by the limit: $\nu_m=m\,c$ is already there. What the limit supplies is the reading of the phase gradient as the mechanical momentum, and with it the flow.
+The claim, stated narrowly. The mass shell is the leading term of a short-wavelength expansion of the Dirac wave. It is not predicted by the algebra nor created by the limit: $\nu_m=m$ is already there. What the limit supplies is the reading of the phase gradient as the mechanical momentum, and with it the flow.
 
 The parameter is the companion's. With $\tilde\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)\xi$, the spinor phase $\theta_{\mathrm{phs}}=2\pi S_{\tilde\Xi}$ real because the action of the field is real, the small quantity is $\epsilon=1/(2\pi\nu_{\Phi}L)=\frac{1}{2\pi pL}$, $L$ the length over which $A$ varies. The criterion and the error operator are established in *The Non-Quantum Limit of the Biquaternion Model* and are used here, not restated.
 
@@ -26,31 +26,31 @@ $$
 \qquad
 (\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L}=2\pi\nu_m\tilde\Xi_{R},
 \qquad
-\nu_m=m\,c.
+\nu_m=m.
 $$
 
-The product $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$ is the central scalar $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$, which with $r'_{t}=ct$ is $-\frac{1}{c^{2}}\partial_{t}^{2}+\vec\nabla_\Phi^{2}$, so each half obeys $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde\Xi=0$. The passage from the first-order pair to that second-order equation is the subject of *Klein–Gordon from the Dirac Square*; what matters here is that the operator is scalar, so the expansion never has to choose a chiral half.
+The product $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$ is the central scalar $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$, which with $r'_{t}=t$ is $-\partial_{t}^{2}+\vec\nabla_\Phi^{2}$, so each half obeys $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde\Xi=0$. The passage from the first-order pair to that second-order equation is the subject of *Klein–Gordon from the Dirac Square*; what matters here is that the operator is scalar, so the expansion never has to choose a chiral half.
 
 The expansion. Write $\tilde\Xi=Ae^{i\theta_{\mathrm{phs}}}\xi$ with $A>0$ real, $S_{\tilde\Xi}$ real and $\xi$ slowly varying. The action carries the subscript of the field it belongs to because this article also carries the spin $\tilde S_{\Psi,k}$, and the bare letter would be read for either. Then
 
 Throughout, $\theta_{\mathrm{phs}}:=2\pi S_{\tilde\Xi}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{phs}})$ has modulus one.
 
 $$
-\tilde\nabla_\Phi\tilde\Xi=2\pi\left(\frac{\partial_{t}S_{\tilde\Xi}}{c}e_{t}+i\nabla S_{\tilde\Xi}\right)\tilde\Xi+\mathcal{O}(\epsilon),
+\tilde\nabla_\Phi\tilde\Xi=2\pi\left(\partial_{t}S_{\tilde\Xi}\,e_{t}+i\nabla S_{\tilde\Xi}\right)\tilde\Xi+\mathcal{O}(\epsilon),
 $$
 
 so the gradient acts, to leading order, as multiplication by $2\pi i\tilde\Upsilon_{\Phi}$, with $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$ the element of *The Three Wavenumbers of a Particle*. Its $e_{t}$ entry is real and its vector part imaginary, as the display shows. The limit is the statement that this term dominates.
 
-What a $k$ may stand for, and nothing else. Three wave numbers occur in this article, and each divides $\frac{1}{2\pi}$ out of a mass, a momentum or an energy: $\nu_m=m\,c$, $\vec\nu_{\Phi}=\vec p$, and the temporal one $\frac{\omega}{c}=\frac{2\pi E}{c}$, which occurs once, in §*Case Checked*. No fourth use is made of one. The rewriting $2\pi=2\pi\nu_m/(m\,c)$ is available, and the companion uses it for the phase; it is not used here, because the mass cancels in that ratio for every $m$, so nothing is absorbed into the $\nu_m$ and the wave number would be decoration over a bare $\frac{1}{2\pi}$. A wave number appears below only where a mass, a momentum or an energy waits to be absorbed by it. The one place where the source's writing is quoted is the charge coupling, and §*The Connection, and the Lorentz Force* says what the cancellation carries there.
+What a $k$ may stand for, and nothing else. Three wave numbers occur in this article, and each divides $\frac{1}{2\pi}$ out of a mass, a momentum or an energy: $\nu_m=m$, $\vec\nu_{\Phi}=\vec p$, and the temporal one $\omega=2\pi E$, which occurs once, in §*Case Checked*. No fourth use is made of one. The rewriting $2\pi=2\pi\nu_m/m$ is available, and the companion uses it for the phase; it is not used here, because the mass cancels in that ratio for every $m$, so nothing is absorbed into the $\nu_m$ and the wave number would be decoration over a bare $\frac{1}{2\pi}$. A wave number appears below only where a mass, a momentum or an energy waits to be absorbed by it. The one place where the source's writing is quoted is the charge coupling, and §*The Connection, and the Lorentz Force* says what the cancellation carries there.
 
 ## Order Zero: the Mass Shell
 
 Substitute and separate. Multiplying $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde\Xi=0$ by $-\frac{1}{4\pi^{2}}$ and dividing by $\tilde\Xi$ gives, exactly,
 
 $$
--\left[\frac{(\partial_{t}S_{\tilde\Xi})^{2}}{c^{2}}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}-m^{2}c^{2}\right]
-+\frac{1}{4\pi^{2}}\left[\frac{1}{c^{2}}\frac{\partial_{t}^{2}A}{A}-\frac{\vec\nabla_\Phi^{2}A}{A}\right]
-+\frac{i}{2\pi A^{2}}\left[\frac{1}{c^{2}}\partial_{t}\!\left(A^{2}\partial_{t}S_{\tilde\Xi}\right)-\vec\nabla_\Phi\cdot\left(A^{2}\vec\nabla_\Phi S_{\tilde\Xi}\right)\right]=0 .
+-\left[(\partial_{t}S_{\tilde\Xi})^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}-m^{2}\right]
++\frac{1}{4\pi^{2}}\left[\frac{\partial_{t}^{2}A}{A}-\frac{\vec\nabla_\Phi^{2}A}{A}\right]
++\frac{i}{2\pi A^{2}}\left[\partial_{t}\!\left(A^{2}\partial_{t}S_{\tilde\Xi}\right)-\vec\nabla_\Phi\cdot\left(A^{2}\vec\nabla_\Phi S_{\tilde\Xi}\right)\right]=0 .
 $$
 
 No line is dropped and no order taken: one identity in the two real functions $A$ and $S_{\tilde\Xi}$.
@@ -60,7 +60,7 @@ Three lines, three orders. The first is a difference of energies, of scale $p^{2
 Order zero. Dropping the $\epsilon^{2}$ line leaves the first line zero, which with $E=-\partial_{t}S_{\tilde\Xi}$ and $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ reads
 
 $$
-\boxed{\;\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}\;}
+\boxed{\;E^{2}-\lvert\vec p\rvert^{2}=m^{2}\;}
 $$
 
 which is the mass shell and the relativistic Hamilton–Jacobi equation: the phase is a complete integral and its gradient the four-momentum. **The limit discards the quantum potential; the $\epsilon$ line is not an error but the next order's equation**, as §*Order One* shows. The relative error is $\epsilon^{2}$.
@@ -75,34 +75,34 @@ $$
 \tilde\nabla_{\mathrm{gco},\Phi,\imath}=\frac{\partial}{\partial R_{\imath}}+2\pi i\,ϙA_{\imath},
 $$
 
-$ϙ$ the charge and $\tilde A_{\Phi}=\sum_{\imath}A_{\imath}e_{\imath}$ the potential, whose temporal entry is $A_{t}=i\xi_{\mathrm{pot}}/c$. The source article writes the same coefficient as $2\pi i\,ϙ$, and the two agree, both being one over an action. The mass cancels in that ratio, and that cancellation is the physical content: the coefficient is $2\pi$ and not a function of $m$, because the charge couples the same way whatever the mass. Written with $\nu_m$ beside the $m$ it was made from, the coefficient would read as one that grows with the mass, whereas it is the same number for the electron and for the proton. The cancellation is what makes that visible, and it is the reason $\frac{1}{2\pi}$ is the form written here. Acting on $A\exp(i\theta_{\mathrm{phs}})$ the entries become $\frac{2\pi}{c}(\partial_{t}S_{\tilde\Xi}-ϙ\xi_{\mathrm{pot}})$ and $2\pi i(\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A)$, the two shifts being opposite, which is the invariant content.
+$ϙ$ the charge and $\tilde A_{\Phi}=\sum_{\imath}A_{\imath}e_{\imath}$ the potential, whose temporal entry is $A_{t}=i\xi_{\mathrm{pot}}$. The source article writes the same coefficient as $2\pi i\,ϙ$, and the two agree, both being one over an action. The mass cancels in that ratio, and that cancellation is the physical content: the coefficient is $2\pi$ and not a function of $m$, because the charge couples the same way whatever the mass. Written with $\nu_m$ beside the $m$ it was made from, the coefficient would read as one that grows with the mass, whereas it is the same number for the electron and for the proton. The cancellation is what makes that visible, and it is the reason $\frac{1}{2\pi}$ is the form written here. Acting on $A\exp(i\theta_{\mathrm{phs}})$ the entries become $2\pi(\partial_{t}S_{\tilde\Xi}-ϙ\xi_{\mathrm{pot}})$ and $2\pi i(\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A)$, the two shifts being opposite, which is the invariant content.
 
-One relabelling, stated once. Those entries carry the coupling, whose sign is opposite the electric charge, so that as they stand they are not the kinetic momentum of ordinary notation, $\vec\pi=\vec p-q\vec A$. Writing $-ϙ$ for the coupling throughout, which makes $ϙ$ the charge $q$, sends them to $\frac{2\pi}{c}(\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}})$ and $2\pi i(\vec\nabla_\Phi S_{\tilde\Xi}-ϙ\vec A)$, and the article uses that writing, in which $\Pi_{t}$ and $\vec\pi$ carry their usual signs.
+One relabelling, stated once. Those entries carry the coupling, whose sign is opposite the electric charge, so that as they stand they are not the kinetic momentum of ordinary notation, $\vec\pi=\vec p-q\vec A$. Writing $-ϙ$ for the coupling throughout, which makes $ϙ$ the charge $q$, sends them to $2\pi(\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}})$ and $2\pi i(\vec\nabla_\Phi S_{\tilde\Xi}-ϙ\vec A)$, and the article uses that writing, in which $\Pi_{t}$ and $\vec\pi$ carry their usual signs.
 
 The norm is the coupled eikonal. The norm is the sum of the squares of the entries, so at order zero
 
 $$
-\boxed{\;\frac{1}{c^{2}}\left(\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}}\right)^{2}-\left\lvert\nabla S_{\tilde\Xi}-ϙ\vec A\right\rvert^{2}=m^{2}c^{2}\;}
+\boxed{\;\left(\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}}\right)^{2}-\left\lvert\nabla S_{\tilde\Xi}-ϙ\vec A\right\rvert^{2}=m^{2}\,}
 $$
 
 **The relative sign is not a choice.** Under $S_{\tilde\Xi}\mapsto S_{\tilde\Xi}-ϙ\chi$, $\xi_{\mathrm{pot}}\mapsto\xi_{\mathrm{pot}}+\partial_{t}\chi$, $\vec A\mapsto\vec A-\vec\nabla_\Phi\chi$ only this pairing is invariant under one phase function; the alternative fails by $-2ϙ\vec\nabla_\Phi\chi$. Local invariance fixes that the shifts enter with opposite signs.
 
-Two combinations, and they are the mechanical ones. In that writing $\Pi_{t}=\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}}$ and $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}-ϙ\vec A$, so $\mathcal{E}=-\Pi_{t}=E-ϙ\xi_{\mathrm{pot}}$ is the kinetic energy and the eikonal says $\frac{1}{c^{2}}\mathcal{E}^{2}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}$. The flow is therefore
+Two combinations, and they are the mechanical ones. In that writing $\Pi_{t}=\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}}$ and $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}-ϙ\vec A$, so $\mathcal{E}=-\Pi_{t}=E-ϙ\xi_{\mathrm{pot}}$ is the kinetic energy and the eikonal says $\mathcal{E}^{2}-\lvert\vec\pi\rvert^{2}=m^{2}$. The flow is therefore
 
 $$
-\vec v=\frac{c^{2}\vec\pi}{\mathcal{E}},
+\vec v=\frac{\vec\pi}{\mathcal{E}},
 $$
 
-which is $\vec\pi=\gamma m\vec v$ and $\mathcal{E}=\gamma mc^{2}$ read backwards, and not $\vec\pi/m$ — the whole distance between this article and the Newtonian end.
+which is $\vec\pi=\gamma m\vec v$ and $\mathcal{E}=\gamma m$ read backwards, and not $\vec\pi/m$ — the whole distance between this article and the Newtonian end.
 
 The gradient is the Lorentz force. Differentiate the coupled eikonal with respect to $x_{i}$ and use $\partial_{i}\partial_{t}S_{\tilde\Xi}=\partial_{t}\partial_{i}S_{\tilde\Xi}$:
 
 $$
-\frac{\Pi_{t}}{c^{2}}\left(\partial_{t}\partial_{i}S_{\tilde\Xi}+ϙ\partial_{i}\xi_{\mathrm{pot}}\right)
+\Pi_{t}\left(\partial_{t}\partial_{i}S_{\tilde\Xi}+ϙ\partial_{i}\xi_{\mathrm{pot}}\right)
 =\pi_{j}\left(\partial_{i}\partial_{j}S_{\tilde\Xi}-ϙ\partial_{i}A_{j}\right).
 $$
 
-Solving for $\partial_{t}\partial_{i}S_{\tilde\Xi}$ and substituting $\vec v=-c^{2}\vec\pi/\Pi_{t}$, the two second-derivative terms cancel because partial derivatives commute, and what survives is
+Solving for $\partial_{t}\partial_{i}S_{\tilde\Xi}$ and substituting $\vec v=-\vec\pi/\Pi_{t}$, the two second-derivative terms cancel because partial derivatives commute, and what survives is
 
 $$
 \frac{d\pi_{i}}{dt}=ϙ\left(-\partial_{i}\xi_{\mathrm{pot}}-\partial_{t}A_{i}\right)+ϙ\,v_{j}\left(\partial_{i}A_{j}-\partial_{j}A_{i}\right),
@@ -127,7 +127,7 @@ What this is, precisely. Minimal coupling supplies the charge and the potentials
 The $\epsilon$ line is the current. Vanishing of the third line of the identity above is
 
 $$
-\frac{1}{c^{2}}\partial_{t}\!\left(A^{2}\partial_{t}S_{\tilde\Xi}\right)-\vec\nabla_\Phi\cdot\left(A^{2}\vec\nabla_\Phi S_{\tilde\Xi}\right)=0,
+\partial_{t}\!\left(A^{2}\partial_{t}S_{\tilde\Xi}\right)-\vec\nabla_\Phi\cdot\left(A^{2}\vec\nabla_\Phi S_{\tilde\Xi}\right)=0,
 $$
 
 which is $\sum_{\imath}\partial_{\imath}(A^{2}\partial_{\imath} S_{\tilde\Xi})=0$, the relativistic continuity equation, with $j_{\imath}=A^{2}\partial_{\imath} S_{\tilde\Xi}$. Nothing here was approximated, so the limit delivers a flow and its density, not a trajectory.
@@ -138,7 +138,7 @@ Where the spin sits, in the corpus's own terms. *From the Spin to the Carriers a
 
 ## Where the Two Limits Meet
 
-The two limits compose. This one takes the relativistic wave to the relativistic flow; the companion's $\beta$ limit then subtracts the rest phase $e^{-ik_{m}ct}$, after which $\mathcal{E}\to mc^{2}$ and $\vec\pi\to m\vec v$. Composing them in that order gives $\vec v=\vec\pi/m$ and, from the same gradient,
+The two limits compose. This one takes the relativistic wave to the relativistic flow; the companion's $\beta$ limit then subtracts the rest phase $e^{-ik_{m}t}$, after which $\mathcal{E}\to m$ and $\vec\pi\to m\vec v$. Composing them in that order gives $\vec v=\vec\pi/m$ and, from the same gradient,
 
 $$
 m\frac{d\vec v}{dt}=ϙ\left(\vec E+\vec v\times\vec B\right).
@@ -148,24 +148,24 @@ The other order is the companion's. Subtracting the rest phase first gives the n
 
 ## Case Checked
 
-The electron at $\beta=0.01$. $2\pi\nu_m=1.049\times10^{-22}$, $\frac{1}{2\pi\nu_m}=9.531\times10^{21}$ (the wavelength is $\lambda_m=5.988\times10^{22}$), $mc^{2}=1.670\times10^{-23}$, and $\gamma=1.0000500$, $\gamma-1=5.0004\times10^{-5}$.
+The electron at $\beta=0.01$. $2\pi\nu_m=1.049\times10^{-22}$, $\frac{1}{2\pi\nu_m}=9.531\times10^{21}$ (the wavelength is $\lambda_m=5.988\times10^{22}$), $m=1.670\times10^{-23}$, and $\gamma=1.0000500$, $\gamma-1=5.0004\times10^{-5}$.
 
 | quantity | relativistic | Newtonian | ratio, Newtonian to relativistic |
 |---|---|---|---|
-| the velocity from the flow | $\vec p\,c^{2}/E$ | $\vec p/m$ | $\gamma=1.00005$ |
-| the kinetic energy | $E-mc^{2}$ | $\lvert\vec p\rvert^{2}/2m$ | $\frac{\gamma+1}{2}=1.000025$ |
+| the velocity from the flow | $\vec p/E$ | $\vec p/m$ | $\gamma=1.00005$ |
+| the kinetic energy | $E-m$ | $\lvert\vec p\rvert^{2}/2m$ | $\frac{\gamma+1}{2}=1.000025$ |
 
-The first row is exact at every $\beta$, since $\vec p\,c^{2}/E=\gamma m\vec v\,c^{2}/(\gamma mc^{2})=\vec v$. The second is exact as a ratio, $\frac{\lvert\vec p\rvert^{2}/2m}{E-mc^{2}}=\frac{\gamma+1}{2}$, and the Newtonian value is high by $\frac{\gamma-1}{2}=2.5\times10^{-5}$.
+The first row is exact at every $\beta$, since $\vec p/E=\gamma m\vec v/(\gamma m)=\vec v$. The second is exact as a ratio, $\frac{\lvert\vec p\rvert^{2}/2m}{E-m}=\frac{\gamma+1}{2}$, and the Newtonian value is high by $\frac{\gamma-1}{2}=2.5\times10^{-5}$.
 
 The checks. The identity of §*Order Zero* was tested at five hundred values of $(x,t)$: its real line to $4.3\times10^{-14}$, its imaginary line to $3.6\times10^{-15}$, the latter equal to the continuity equation to $2.7\times10^{-15}$. The Lorentz force was derived symbolically for arbitrary $S_{\tilde\Xi}$, $\xi_{\mathrm{pot}}$, $\vec A$, with zero residual.
 
-A plane wave is already there. For $\tilde\Xi=\xi e^{-i\theta_{\mathrm{pwp}}}$ the amplitude is constant and $\epsilon=0$, so the eikonal is the dispersion relation $\frac{\omega^{2}}{c^{2}}-\lvert2\pi\vec\nu_\Phi\rvert^{2}=4\pi^{2}\nu_m^{2}$ exactly. At the other end a caustic makes $A$ diverge, $\epsilon$ large, the expansion void.
+A plane wave is already there. For $\tilde\Xi=\xi e^{-i\theta_{\mathrm{pwp}}}$ the amplitude is constant and $\epsilon=0$, so the eikonal is the dispersion relation $\omega^{2}-\lvert2\pi\vec\nu_\Phi\rvert^{2}=4\pi^{2}\nu_m^{2}$ exactly. At the other end a caustic makes $A$ diverge, $\epsilon$ large, the expansion void.
 
 The angle is $\theta_{\mathrm{pwp}}=p\cdot x=\omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r$: a real four-momentum paired with a real position over $\frac{1}{2\pi}$, so the angle is real.
 
 ## Summary
 
-The short-wavelength limit of the biquaternionic Dirac wave is relativistic mechanics. At order zero the phase satisfies $\frac{1}{c^{2}}(\partial_{t}S_{\tilde\Xi})^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}c^{2}$, which is the mass shell with $E=-\partial_{t}S_{\tilde\Xi}$ and $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$. With the connection present the same step gives $\frac{1}{c^{2}}(\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}})^{2}-\lvert\nabla S_{\tilde\Xi}-ϙ\vec A\rvert^{2}=m^{2}c^{2}$, whose flow is $\vec v=c^{2}\vec\pi/\mathcal{E}$ and whose gradient is $\frac{d\vec\pi}{dt}=ϙ(\vec E+\vec v\times\vec B)$.
+The short-wavelength limit of the biquaternionic Dirac wave is relativistic mechanics. At order zero the phase satisfies $(\partial_{t}S_{\tilde\Xi})^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}$, which is the mass shell with $E=-\partial_{t}S_{\tilde\Xi}$ and $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$. With the connection present the same step gives $(\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}})^{2}-\lvert\nabla S_{\tilde\Xi}-ϙ\vec A\rvert^{2}=m^{2}$, whose flow is $\vec v=\vec\pi/\mathcal{E}$ and whose gradient is $\frac{d\vec\pi}{dt}=ϙ(\vec E+\vec v\times\vec B)$.
 
 The mass is recovered rather than derived: $\nu_m$ carried it. The spin is absent at order zero for a structural reason, the leading eikonal being a norm, and a norm is central and cannot act on a spinor; it belongs to order one, where the two orderings of the coupled gradient stop commuting, which is where the corpus's open problem about Bargmann–Michel–Telegdi points.
 
@@ -173,12 +173,12 @@ The mass is recovered rather than derived: $\nu_m$ carried it. The spin is absen
 
 | Symbol | Meaning |
 |---|---|
-| $\tilde\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)\xi$ | The wave in amplitude and phase; $A>0$ real, $S_{\tilde\Xi}$ the action of the field, $\xi$ slowly varying; the companion writes the exponent $\frac{\nu_miS_{\tilde\Xi}}{m\,c}$, which is the same number |
+| $\tilde\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)\xi$ | The wave in amplitude and phase; $A>0$ real, $S_{\tilde\Xi}$ the action of the field, $\xi$ slowly varying; the companion writes the exponent $\frac{\nu_miS_{\tilde\Xi}}{m}$, which is the same number |
 | $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}=\frac{1}{2\pi pL}$ | The parameter of the limit; $L$ the length over which $A$ varies |
-| $\nu_m=m\,c$ | The mass wave number; the reciprocal of the Compton wavelength |
+| $\nu_m=m$ | The mass wave number; the reciprocal of the Compton wavelength |
 | $E=-\partial_{t}S_{\tilde\Xi}$, $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ | Energy and momentum read off the phase |
 | $\Pi_{t}=\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}}$, $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}-ϙ\vec A$ | The canonical and the kinetic momentum, minimally coupled |
-| $\mathcal{E}=-\Pi_{t}=E-ϙ\xi_{\mathrm{pot}}$ | The kinetic energy; $\vec v=c^{2}\vec\pi/\mathcal{E}$ |
+| $\mathcal{E}=-\Pi_{t}=E-ϙ\xi_{\mathrm{pot}}$ | The kinetic energy; $\vec v=\vec\pi/\mathcal{E}$ |
 | $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\frac{\partial}{\partial R_{\imath}}+2\pi i\,ϙA_{\imath}$ | The covariant derivative carrying the connection |
 | $ϙ$ | The charge of the field the operator acts on |
 

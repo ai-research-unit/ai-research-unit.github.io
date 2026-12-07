@@ -37,7 +37,7 @@ $$
 
 ### The Time Derivative in the Rotating Frame
 
-Differentiating the second relation and using $dR/dt'\,R^{-1} = \tfrac{1}{2}\vec\Omega$, where $t'=r'_t/c$, as a pure quaternion — which holds because $\vec\Omega$ is the angular velocity of the frame and the rotor is its half-angle exponential — gives
+Differentiating the second relation and using $dR/dt'\,R^{-1} = \tfrac{1}{2}\vec\Omega$, where $t'=r'_t$, as a pure quaternion — which holds because $\vec\Omega$ is the angular velocity of the frame and the rotor is its half-angle exponential — gives
 
 $$
 \frac{d\vec a_{\text{rot}}}{dr'_t} = -\,\vec\Omega\times\vec a_{\text{rot}} \qquad (\vec a_{\text{in}}\ \text{constant}).
@@ -111,7 +111,7 @@ $$
 d^2r_z/d{t'}^2 + 2i\Omega\sin\theta_{\mathrm{foc}}\,dr_z/dt' + \omega_0^2 r_z = 0 .
 $$
 
-Writing $r_z(r'_t) = \exp(-i\theta_{\mathrm{pwt}})\,w(r'_t)$, where $\theta_{\mathrm{pwt}}=\Omega\sin\theta_{\mathrm{foc}}\,r'_t/c$ is real because every factor is real, removes the first-derivative term: $w$ satisfies $d^2w/d{t'}^2 + \omega^2 w = 0$ with
+Writing $r_z(r'_t) = \exp(-i\theta_{\mathrm{pwt}})\,w(r'_t)$, where $\theta_{\mathrm{pwt}}=\Omega\sin\theta_{\mathrm{foc}}\,r'_t$ is real because every factor is real, removes the first-derivative term: $w$ satisfies $d^2w/d{t'}^2 + \omega^2 w = 0$ with
 
 $$
 \omega^2 = \omega_0^2 + \Omega^2\sin^2\theta_{\mathrm{foc}} .
@@ -125,16 +125,16 @@ $$
 
 a fast oscillation of frequency $\omega$ whose **envelope rotates at the rate $-\Omega\sin\theta_{\mathrm{foc}}$**. The plane of oscillation is the direction of the envelope, so the plane precesses at the rate $-\Omega\sin\theta_{\mathrm{foc}}$, that is, at the rate $\Omega\sin\theta_{\mathrm{foc}}$ in the sense opposite to the Earth's rotation, in agreement with Foucault's observation.
 
-For the retained equations the relation below is in fact an identity: $T=2\pi c/\omega$ is an exact period of the fast factor in the coordinate $r'_t$, so the envelope factor is the only thing that survives one period, and the numerical integration of the coupled equations reproduces it to machine precision. Integrating with $\omega_0 = 1$ and a representative $\Omega\sin\theta_{\mathrm{foc}} = 0.457$ — chosen so that the envelope rotation is visible within a single period, and larger relative to the pendulum frequency than the Earth's by a factor of some $3\times10^3$ for a $67$-metre pendulum — the complex amplitude satisfies
+For the retained equations the relation below is in fact an identity: $T=2\pi/\omega$ is an exact period of the fast factor in the coordinate $r'_t$, so the envelope factor is the only thing that survives one period, and the numerical integration of the coupled equations reproduces it to machine precision. Integrating with $\omega_0 = 1$ and a representative $\Omega\sin\theta_{\mathrm{foc}} = 0.457$ — chosen so that the envelope rotation is visible within a single period, and larger relative to the pendulum frequency than the Earth's by a factor of some $3\times10^3$ for a $67$-metre pendulum — the complex amplitude satisfies
 
 $$
-r_z(r'_t + T) = \exp\!\left(-i\Omega\sin\theta_{\mathrm{foc}}\,\frac{T}{c}\right)r_z(r'_t)
+r_z(r'_t + T) = \exp\!\left(-i\Omega\sin\theta_{\mathrm{foc}}\,T\right)r_z(r'_t)
 $$
 
-to machine precision, which is the statement that the ellipse of the motion returns after one fast period but rotated by the angle $-\Omega\sin\theta_{\mathrm{foc}}\,T/c$. Over one sidereal day, $T_{\text{day}} = 2\pi c/\Omega$ in the coordinate, the accumulated precession is
+to machine precision, which is the statement that the ellipse of the motion returns after one fast period but rotated by the angle $-\Omega\sin\theta_{\mathrm{foc}}\,T$. Over one sidereal day, $T_{\text{day}} = 2\pi/\Omega$ in the coordinate, the accumulated precession is
 
 $$
-\boxed{\;\delta\theta = \frac{\Omega\sin\theta_{\mathrm{foc}}}{c}\cdot\frac{2\pi c}{\Omega} = 2\pi\sin\theta_{\mathrm{foc}}\;},
+\boxed{\;\delta\theta = \Omega\sin\theta_{\mathrm{foc}}\cdot\frac{2\pi}{\Omega} = 2\pi\sin\theta_{\mathrm{foc}}\;},
 $$
 
 the Foucault angle.

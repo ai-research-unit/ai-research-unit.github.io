@@ -111,7 +111,7 @@ most useful single object, because most confusions about the category come from 
 |---|---|---|---|
 | the curvature's, $-\tfrac14$ | fixed | normalisation | the residue of rescaling $A_{\imath}$, fixed by the positivity of the energy |
 | the kinetic terms' | fixed | normalisation | the residue of rescaling $\psi_f$, fixed by the canonical anticommutator |
-| $m_fc$ | measured | parameter | nine numbers, one per charged species |
+| $m_f$ | measured | parameter | nine numbers, one per charged species |
 | $ϙ$ | measured | parameter | one number; primitive in this category, derived in the display |
 | $m_0$, $\varpi_{\mathrm{cpl}}$ | optional | parameter | present only if the scalar is kept |
 | $\theta$ | omitted | boundary datum | a total derivative; unobservable in perturbation theory |
@@ -193,10 +193,10 @@ and the coupling to a dynamical frame is *The Action from the Density on a Frame
 
 $$
 S=\int\mathrm d^{4}r\;\mathcal L_{\mathrm{em}}
-=\frac{1}{c}\int\mathrm d^{4}r_{\Phi}\;\mathcal L_{\mathrm{em}} .
+=\int\mathrm d^{4}r_{\Phi}\;\mathcal L_{\mathrm{em}} .
 $$
 
-The measure is the four-volume and the factor $1/c$ converts the material time to a length, which is the corpus's
+The measure is the four-volume; the material time is a length, which is the corpus's
 convention in the $\mathbb{B}_{\Phi}$ frame. The action is dimensionless in these units: the angle
 $\theta=2\pi S$ is the object the path integral exponentiates, and the factor $2\pi$ is the only place a quantum
 enters the classical density.
@@ -296,7 +296,7 @@ states the complementarity: the two layers are not nested, and the crossing is a
 3. The three appearances. Derivative, current, vertex, one symbol.
 4. The covariant derivative. $\partial_\mu+2\pi iϙA_\mu$ covariant under the stated shift.
 5. The action. Four-volume integral; $\theta=2\pi S$ dimensionless.
-6. The measure. $1/c$ in the material frame, converting time to length.
+6. The measure. The material frame's time is a length.
 7. The current. Conserved identically; the Maxwell source is the same object.
 8. The stress. Three positive terms for the physical signs; Maxwell traceless.
 9. The free layer. $e=0$; one term deleted, not one limit taken.

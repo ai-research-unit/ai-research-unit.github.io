@@ -13,7 +13,7 @@ $$
 E_n = -\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}},
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 the eigenstates are labelled by the quantum numbers $n,l,l_z$, and each orbital level carries a two-valued spin factor.
 
@@ -84,7 +84,7 @@ The generator of the Schrödinger equation is
 
 $$
 -2\pi iH
-= i\left(\frac{c}{4\pi\nu_m}\Delta_\Phi+\frac{2\pi\kappa}{r}\right)e_t \in  \mathbb{B}_{\Phi} ,
+= i\left(\frac{1}{4\pi\nu_m}\Delta_\Phi+\frac{2\pi\kappa}{r}\right)e_t \in  \mathbb{B}_{\Phi} ,
 $$
 
 and it lies along the time-like direction $ie_t$ of the material sector, as the companion article on the Schrödinger equation requires of a time-translation generator. Both the observable and the generator are scalar multiples of $e_t$. The framework's sector split is thus realised here in its simplest possible form: the entire Hamiltonian content of the non-relativistic Coulomb problem sits in the scalar slot, and the vector slots are empty.
@@ -119,7 +119,7 @@ $$
 
 with the Casimir operators built from the operators of the companion article, $L^2e_t$ and $\tilde S_{\Psi}^2=\frac{3}{16\pi^{2}}e_t$. The orbital weight $l_z$, the orbital quantum number $l$, and the spin weight $s_z$ are therefore all good quantum numbers of the non-relativistic Coulomb problem, and the Hamiltonian mixes none of them.
 
-One consequence deserves emphasis, because it distinguishes this article from the relativistic one. Since $H$ is spin-independent, the **total** angular momentum $\tilde S_{\Psi,\mathrm{tot},k}=L_{\mathrm{orb},k}+\tilde S_{\Psi,k}$ and its coupling are not needed here. The coupled basis $|n,l,s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ and the spin–orbit eigenvalues of the angular-momentum article become relevant only when the $1/c^2$ corrections are included; in the non-relativistic problem the natural basis is the uncoupled one, $|n,l,l_z\rangle\,|\!\uparrow\rangle,|n,l,l_z\rangle\,|\!\downarrow\rangle$.
+One consequence deserves emphasis, because it distinguishes this article from the relativistic one. Since $H$ is spin-independent, the **total** angular momentum $\tilde S_{\Psi,\mathrm{tot},k}=L_{\mathrm{orb},k}+\tilde S_{\Psi,k}$ and its coupling are not needed here. The coupled basis $|n,l,s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ and the spin–orbit eigenvalues of the angular-momentum article become relevant only when the relativistic corrections are included; in the non-relativistic problem the natural basis is the uncoupled one, $|n,l,l_z\rangle\,|\!\uparrow\rangle,|n,l,l_z\rangle\,|\!\downarrow\rangle$.
 
 A clarification is owed at this point, because the angular-momentum article introduces the spin–orbit operator $\sum_{\imath\in\{x,y,z\}} L_{\mathrm{orb},k}\tilde S_{\Psi,k}$ in the same discussion of the hydrogen atom and records its eigenvalues. Those eigenvalues are not properties of the Hamiltonian $H$ of this article. The Coulomb Hamiltonian above is strictly spin-independent, and the spin–orbit interaction is a relativistic correction of relative order $v^{2}$; it enters the spectrum only when the relativistic problem is treated. The coupled-basis construction of the angular-momentum article is the correct machinery for that corrected problem, not for the uncorrected one considered here.
 
@@ -158,7 +158,7 @@ $$
 \qquad \xi_{s_z}\in\mathbb{B}\tilde\Pi_{\mathrm{id}} ,
 $$
 
-with $\xi_{s_z}$ a constant spinor. Substituting into the biquaternion Schrödinger equation $i\,\frac{1}{2\pi}\,c\partial/\partial r'_t\tilde{Ξ}=H\tilde{Ξ}$ and using the spherical decomposition of the Laplacian,
+with $\xi_{s_z}$ a constant spinor. Substituting into the biquaternion Schrödinger equation $i\,\frac{1}{2\pi}\,\partial/\partial r'_t\tilde{Ξ}=H\tilde{Ξ}$ and using the spherical decomposition of the Laplacian,
 
 $$
 -\frac{1}{4\pi^{2}}\Delta_\Phi  = \frac{L^2}{r^2} -\frac{1}{(2\pi)^{2} r^{2}}\partial/\partial r\,\bigl(r^2\partial/\partial r\,\bigr),
@@ -232,7 +232,7 @@ Under the isomorphism $\mathsf{M}_2$ the transcription is transparent. The field
 | Standard object | Biquaternion object | Slot |
 |---|---|---|
 | Hamiltonian $-\frac{1}{8\pi^{2}m}\Delta_\Phi-\frac{\kappa}{r}$ | $H = \bigl[-\frac{1}{8\pi^{2}m}\Delta_\Phi-\frac{\kappa}{r}\bigr]e_t\in\mathbb{B}_{\Psi}$ | scalar |
-| Kinetic term $p^2 c/(2\,m\,c)$ | $-\frac{1}{2\,m}\tilde p^{\,2}=\frac{1}{2\,m}\tilde p\tilde p^{\natural}$ | scalar |
+| Kinetic term $p^2/(2\,m)$ | $-\frac{1}{2\,m}\tilde p^{\,2}=\frac{1}{2\,m}\tilde p\tilde p^{\natural}$ | scalar |
 | $L_{\mathrm{orb},k}$ | $L_{\mathrm{orb},k} e_t$ | scalar |
 | Spin $S_{\imath}=\frac{1}{4\pi}\sigma_{\imath}$ | $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$ | vector |
 | Wavefunction $\tilde{Ξ}\in L^2(\mathbb{R}^3)\otimes\mathbb{C}^2$ | spinor field $\tilde{Ξ}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\mathbb{B}\tilde\Pi_{\mathrm{id}}$ | module |
@@ -241,7 +241,7 @@ Under the isomorphism $\mathsf{M}_2$ the transcription is transparent. The field
 
 The spectrum, the eigenfunctions, the quantum numbers and the degeneracies are the standard ones. The biquaternion form is a transcription, and it predicts nothing beyond the standard solution. What it does isolate is three structural facts that the standard notation leaves implicit:
 
-1. **The kinetic term is a biquaternion-norm object.** It carries an explicit minus sign relative to $\tilde p^{\,2}$, because the quaternion square of a pure vector is minus the Euclidean square. The spinless-looking scalar $p^2 c/(2\,m\,c)$ is really $\frac{1}{2\,m}\tilde p\tilde p^{\natural}$, a quadratic form of the momentum.
+1. **The kinetic term is a biquaternion-norm object.** It carries an explicit minus sign relative to $\tilde p^{\,2}$, because the quaternion square of a pure vector is minus the Euclidean square. The spinless-looking scalar $p^2/(2\,m)$ is really $\frac{1}{2\,m}\tilde p\tilde p^{\natural}$, a quadratic form of the momentum.
 2. **The Hamiltonian is central and the generator is in the material sector.** The observable $H$ lies in $\mathbb{B}_{\Psi}$; the generator $-2\pi i\,H$ lies in $\mathbb{B}_{\Phi}$ along $ie_t$. The entire Coulomb content is carried by the scalar slot, and the vector slots, which the spin occupies, are untouched.
 3. **Orbital and spin operators occupy complementary slots.** The orbital operators are scalar multiples of $e_t$ and central; the spin operators are vector-slot elements. Their commutativity, $[L_{\mathrm{orb},i},\tilde S_{\Psi,j}]=0$, is the framework's reason for the separability of the non-relativistic problem, and the reason the total-angular-momentum coupling is not required here.
 
@@ -264,7 +264,7 @@ A fifth, smaller point is worth a line. The corpus's biquaternion special-functi
 **The relativistic case is solved by the same three steps, with one substitution.** The radial reduction produces a two-component system whose angular part is labelled by the Dirac–Coulomb quantum number $\kappa=\pm(j+\tfrac12)$ rather than by $\ell$; the bound-state solution is again a Laguerre polynomial times a power; and the spectrum is the Sommerfeld–Dirac formula
 
 $$
-E_{n\kappa}=mc^{2}\left[1+\frac{(Z\alpha)^{2}}{\bigl(n-|\kappa|+\sqrt{\kappa^{2}-(Z\alpha)^{2}}\bigr)^{2}}\right]^{-1/2},
+E_{n\kappa}=m\left[1+\frac{(Z\alpha)^{2}}{\bigl(n-|\kappa|+\sqrt{\kappa^{2}-(Z\alpha)^{2}}\bigr)^{2}}\right]^{-1/2},
 $$
 
 which **reproduces the Balmer series at order $(Z\alpha)^{2}$ and adds the fine structure at order $(Z\alpha)^{4}$**.
@@ -286,10 +286,10 @@ and the relevant basis is the coupled one, $|n,l,s_{\mathrm{tot}},s_{\mathrm{tot
 
 **The good quantum numbers change.** In the non-relativistic problem the level depends on $n$ alone and $l,l_z,s_z$ are all good. Relativistically the level depends on $n$ and $s_{\mathrm{tot}}$, not on $l$: the $l$-degeneracy at fixed $n$ is lifted, and what survives is a degeneracy between the two $l=s_{\mathrm{tot}}\pm\tfrac12$ states at the same $s_{\mathrm{tot}}$ (with no partner for the extreme $s_{\mathrm{tot}}=n-\tfrac12$).
 
-**The spectrum is the Sommerfeld/Dirac form.** Writing $\alpha=e^{2}/(2\,c\,\epsilon_{0})$ for the fine-structure constant, the exact bound-state energies are
+**The spectrum is the Sommerfeld/Dirac form.** Writing $\alpha=e^{2}/(2\,\epsilon_{0})$ for the fine-structure constant, the exact bound-state energies are
 
 $$
-E_{n s_{\mathrm{tot}}} = mc^2\left[1+\frac{(Z\alpha)^2}{\bigl(n-\delta_{s_{\mathrm{tot}}}\bigr)^2}\right]^{-1/2},
+E_{n s_{\mathrm{tot}}} = m\left[1+\frac{(Z\alpha)^2}{\bigl(n-\delta_{s_{\mathrm{tot}}}\bigr)^2}\right]^{-1/2},
 \qquad
 \delta_{s_{\mathrm{tot}}} = s_{\mathrm{tot}}+\tfrac12-\sqrt{\bigl(s_{\mathrm{tot}}+\tfrac12\bigr)^2-(Z\alpha)^2},
 $$
@@ -297,7 +297,7 @@ $$
 whose expansion in $(Z\alpha)^2$ returns the non-relativistic $E_n$ at leading order and the fine structure
 
 $$
-\delta E_{\text{fs}} = -\frac{mc^2(Z\alpha)^4}{2n^3}\left(\frac{1}{s_{\mathrm{tot}}+\tfrac12}-\frac{3}{4n}\right)
+\delta E_{\text{fs}} = -\frac{m(Z\alpha)^4}{2n^3}\left(\frac{1}{s_{\mathrm{tot}}+\tfrac12}-\frac{3}{4n}\right)
 $$
 
 at the next order. The Darwin term, the relativistic kinetic correction and the gyromagnetic factor $g=2$ appear in the same expansion, as the framework's Dirac articles and the Foldy–Wouthuysen exercise develop.
@@ -311,7 +311,7 @@ The non-relativistic hydrogen atom in biquaternionic form is the Coulomb problem
 $$
 H = \left[-\frac{1}{8\pi^{2}m}\Delta_\Phi-\frac{\kappa}{r}\right]e_t = h_t\,e_t \in  \mathbb{B}_{\Psi},
 \qquad
--2\pi iH = i\left(\frac{c}{4\pi\nu_m}\Delta_\Phi+\frac{2\pi\kappa}{r}\right)e_t \in  \mathbb{B}_{\Phi} .
+-2\pi iH = i\left(\frac{1}{4\pi\nu_m}\Delta_\Phi+\frac{2\pi\kappa}{r}\right)e_t \in  \mathbb{B}_{\Phi} .
 $$
 
 The Hamiltonian is central, so the spin is a spectator, the total-angular-momentum coupling is not needed, and the spinor equation reduces componentwise to the standard scalar Schrödinger equation. Separation in the framework's operators, with orbital operators in the scalar slot and spin operators in the vector slots, gives the standard radial equation with the angular coupling $\frac{1}{4\pi^{2}}\,l\,(l+1)$, the standard spectrum

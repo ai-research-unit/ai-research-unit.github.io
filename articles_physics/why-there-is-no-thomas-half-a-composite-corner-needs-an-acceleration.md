@@ -17,7 +17,7 @@ corners rather than a third object.
 
 $$
 \boxed{\;[K_i,K_j]=-i\epsilon_{ijk}J_k\ \Longrightarrow\ \Omega_{\mathrm{Thomas}}
-=\frac{1}{2c^{2}}\mathbf a\times\mathbf v;\qquad
+=\frac{1}{2}\mathbf a\times\mathbf v;\qquad
 \mathbf a=0\ \Longrightarrow\ \Omega_{\mathrm{Thomas}}=0.\;}
 $$
 
@@ -58,7 +58,7 @@ its coefficient is $\tfrac12$ — the number the composite corner prints.
 is
 
 $$
-\boldsymbol\Omega_{\mathrm{Thomas}}=\frac{1}{2c^{2}}\,\mathbf a\times\mathbf v ,
+\boldsymbol\Omega_{\mathrm{Thomas}}=\frac{1}{2}\,\mathbf a\times\mathbf v ,
 $$
 
 and the factor $\tfrac12$ is the BCH coefficient. It is a purely kinematic effect: no field appears in the formula
