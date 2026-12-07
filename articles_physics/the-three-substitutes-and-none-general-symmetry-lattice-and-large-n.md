@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The corner.** Corner 2, the non-relativistic limit, coordinate $v\to0$. This article is about what people do
@@ -15,7 +17,7 @@ number. The deleted term is the $\bar qq$ production amplitude, of order $v^{2}$
 $v^{4}$ in a rate.
 
 **The number it prints.** The corner prints $-\tfrac43\alpha_s/r$. The three substitutes print, respectively, no
-number at all (symmetry), a string tension $\sigma=(420\ \mathrm{MeV})^2=0.176\ \mathrm{GeV}^2$ (the lattice), and
+number at all (symmetry), a string tension $\sigma=(1.372\times10^{-20})^2=1.879\times10^{-40}$ (the lattice), and
 $1/N=0.333$ (large $N$). None prints the corner's coefficient, and that is the article.
 
 **What it refuses.** It refuses each substitution as a replacement for the corner. Symmetry restores the quantum
@@ -27,11 +29,11 @@ controlled limit and not three colours. Each is a different small parameter, and
 $$
 \boxed{\;\text{corner 2: } v\to0;\quad
 \text{symmetry: no parameter};\quad
-\text{lattice: } a\Lambda\to0,\ \sqrt{\sigma}=420\ \mathrm{MeV};\quad
+\text{lattice: } a\Lambda\to0,\ \sqrt{\sigma}=1.372\times10^{-20};\quad
 \text{large } N:\ \frac1N\to0,\ \frac{1}{3}=0.333\;}
 $$
 
-**Standing.** $\alpha_s(2\ \mathrm{GeV})=0.2672$, $C_F=\tfrac43$, $N_c=3$ imported. The lattice spacing $a$ is a
+**Standing.** $\alpha_s(6.535\times10^{-20})=0.2672$, $C_F=\tfrac43$, $N_c=3$ imported. The lattice spacing $a$ is a
 regulator and not a physical length; $\Lambda$ is the QCD scale, always with its subscript where a number is meant.
 
 ## Origin of the Model
@@ -75,9 +77,10 @@ the others only through a matching that costs the very term the translation is m
 
 ## The Solutions
 
-**The lattice's numbers, and where they sit.** $\sqrt\sigma=420$ MeV gives $\sigma=0.176\ \mathrm{GeV}^2$, so the
-confining energy at $r=1$ fm $=5.07\ \mathrm{GeV}^{-1}$ is $\sigma r=0.894$ GeV. The corner's Coulomb value there is
-$-\tfrac43\times0.2672/5.07=-0.070$ GeV. The linear term is $12.8$ times the Coulomb one at that distance, which is
+**The lattice's numbers, and where they sit.** $\sqrt\sigma=1.372\times10^{-20}$ gives $\sigma=1.879\times10^{-40}$, so the
+confining energy at $r=2.468\times10^{19}$ is $2\pi\sigma r=2.921\times10^{-20}$. The corner's Coulomb value there is
+$-\tfrac43\times0.2672/(2\pi\times2.468\times10^{19})=-2.287\times10^{-21}$.
+The linear term is $12.8$ times the Coulomb one at that distance, which is
 the quantitative statement that the corner is a short-distance approximation.
 
 **Symmetry's numbers.** None, and that is the point: a classification does not produce a mass. The closest a symmetry
@@ -89,7 +92,7 @@ is a third of the leading term at the physical point, so the expansion is at bes
 large-$N$ counting article says so in the same words.
 
 **What the corner's own solutions look like beside them.** The Coulomb spectrum with $C_F\alpha_s$ has levels spaced
-by $1/n^2$ and a radius of $0.87$ fm. The lattice spectrum has the observed spacing and the observed radius. The
+by $1/n^2$ and a radius of $2.147\times10^{19}$. The lattice spectrum has the observed spacing and the observed radius. The
 difference between the two spectra is the confinement, and symmetry organizes both without distinguishing them.
 
 ## The Regulator and the Subtraction
@@ -114,7 +117,7 @@ the trivial one, and it is the reason symmetry is the weakest of the three subst
 ## The Chain
 
 **The three substitutes.** Symmetry, which has no parameter: it constrains the answers without approximating them.
-The lattice, whose parameter is $a\Lambda\to0$ and whose input is $\sqrt\sigma=420$ MeV. Large $N$, whose parameter is
+The lattice, whose parameter is $a\Lambda\to0$ and whose input is $\sqrt\sigma=1.372\times10^{-20}$. Large $N$, whose parameter is
 $1/N=0.333$. None of the three is a small coupling, and that is the article's point: the corner's substitutes are
 approximations of a different kind.
 
@@ -160,13 +163,13 @@ corpus's large-$N$ article states the refusal, and this article only inherits it
 
 ## Checks
 
-1. **The string tension's square.** $\sigma=(0.420\ \mathrm{GeV})^2=0.1764\ \mathrm{GeV}^2$.
-2. **The confining energy at $1$ fm.** $1$ fm $=5.068\ \mathrm{GeV}^{-1}$, so $\sigma r=0.1764\times5.068=0.894$ GeV.
-3. **The Coulomb energy at $1$ fm.** $-\tfrac43\times0.2672/5.068=-0.0703$ GeV, so the ratio is
+1. **The string tension's square.** $\sigma=(1.372\times10^{-20})^2=1.883\times10^{-40}$.
+2. **The confining energy at that distance.** At $2.468\times10^{19}$ the linear term is $2\pi\sigma r=2\pi\times1.883\times10^{-40}\times2.468\times10^{19}=2.921\times10^{-20}$.
+3. **The Coulomb energy at that distance.** $-\tfrac43\times0.2672/(2\pi\times2.468\times10^{19})=-2.297\times10^{-21}$, so the ratio is
    $0.894/0.0703=12.7$.
 4. **The large-$N$ counting.** $1/N=1/3=0.333$, and the first correction is a third of the leading term.
-5. **The corner's radius.** $a=2/(1.27\times0.3563)=4.42\ \mathrm{GeV}^{-1}=0.87$ fm, inside the region where the
-   linear term is already thirteen times the Coulomb one at $1$ fm.
+5. **The corner's radius.** $a=2/(2\pi\times4.150\times10^{-20}\times0.3563)=2.153\times10^{19}$, inside the region where the
+   linear term is already thirteen times the Coulomb one at that distance.
 6. **The three parameters.** $v\approx0.5$ for charm, $a\Lambda\approx0.1$ for a typical lattice, $1/N=0.333$:
    only the first is the corner's.
 
@@ -174,9 +177,9 @@ corpus's large-$N$ article states the refusal, and this article only inherits it
 
 Three substitutes stand in for corner 2, and none of them is corner 2. General symmetry restores the relativistic
 labels and prints no number. The lattice restores pair creation and confinement and prints
-$\sigma=(420\ \mathrm{MeV})^2$. Large $N$ restores a controlled expansion and prints $1/N=0.333$.
+$\sigma=(1.372\times10^{-20})^2$. Large $N$ restores a controlled expansion and prints $1/N=0.333$.
 
-The corner's own content is the Coulomb potential with coefficient $-\tfrac43\alpha_s$, and at $1$ fm the lattice's
+The corner's own content is the Coulomb potential with coefficient $-\tfrac43\alpha_s$, and at that distance the lattice's
 linear term is thirteen times it. That ratio is the price of the corner's coordinate and the reason the substitutes
 exist.
 
@@ -190,10 +193,10 @@ the matching between any two of them costs exactly the term the substitution was
 | $v$ | the corner's coordinate |
 | $a$ | the lattice spacing, a regulator |
 | $\Lambda$ | the QCD scale |
-| $\sqrt\sigma$ | the string tension's root, $420$ MeV |
+| $\sqrt\sigma$ | the string tension's root, $1.372\times10^{-20}$ |
 | $N$ | the number of colours, $3$ imported |
 | $C_F$ | $\tfrac43$, the triplet Casimir |
-| $\alpha_s$ | $0.2672$ at $2$ GeV |
+| $\alpha_s$ | $0.2672$ at $6.535\times10^{-20}$ |
 
 ## Further Reading
 

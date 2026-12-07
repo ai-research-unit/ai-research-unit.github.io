@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Five quantities measured by five different kinds of physics — a ratio of tree-level semileptonic rates $R_b$, a ratio of loop-induced oscillation frequencies $R_t$, and the three angles $\alpha,\beta,\gamma$ measured in decays — satisfy the unitarity relations of a $3\times3$ matrix to the accuracy of their inputs, and that closure is the corpus's one genuine consistency test; but $\varepsilon'/\varepsilon$, measured at $1.66\times10^{-3}$ against a lattice $1.4\times10^{-4}$, is the number that does not close.
 
 **Symbols:** $M_{12},\Gamma_{12}$ the dispersive and absorptive mixing amplitudes; $\delta m=m_H-m_L$ and $\delta\Gamma=\Gamma_H-\Gamma_L$; $x=\delta m/\Gamma$, $y=\delta\Gamma/2\Gamma$; $\xi_{\mathrm{pot}}=\arg(M_{12}/\Gamma_{12})$; $V$ the CKM matrix; $S$ the Inami–Lim function; $m_W$ the $W$ mass; $\digamma_{\mathrm{ckm},12}=|V_{us}|$, $A$, $\bar\rho$, $\bar\digamma_{\mathrm{wlf}}$ the Wolfenstein parameters; $R_b,R_t$ the two sides of the unitarity triangle; $B_K,f_K$ the kaon bag and decay constants; $J$ the Jarlskog invariant.
@@ -23,27 +25,27 @@ Why it is a suppression and not a cancellation: for the kaon the top's contribut
 
 ### 3. The charm prediction, and how it is easily mis-stated
 
-In 1974 $\delta m_K$ was measured, and the box with only the up quark in the loop diverged quadratically; Glashow, Iliopoulos and Maiani proposed a fourth quark with a specific coupling pattern, and reading the surviving $(m_c^2-m_u^2)/m_W^2$ backwards against the measured $\delta m_K$ gave $m_c\approx2.674\times10^{-27}$ kg.
+In 1974 $\delta m_K$ was measured, and the box with only the up quark in the loop diverged quadratically; Glashow, Iliopoulos and Maiani proposed a fourth quark with a specific coupling pattern, and reading the surviving $(m_c^2-m_u^2)/m_W^2$ backwards against the measured $\delta m_K$ gave $m_c\approx4.902\times10^{-20}$.
 
-The $J/\Xi_{\mathrm{wfn}}$ was found at $5.526\times10^{-27}$ kg and the $D$ meson at $3.334\times10^{-27}$ kg — neither equal to $2.674\times10^{-27}$ kg, and both the wrong kind of number, being hadron masses rather than the loop's current mass. The clean reading is that the prediction was right in kind and order; only a comparison against the current mass is meaningful. Today the charm loop is a precision input, not a prediction: the measured $\delta m_K$ and the lattice matrix element determine a combination of $V_{td}$ and $V_{ts}$ that agrees with the tree-level determination.
+The $J/\Xi_{\mathrm{wfn}}$ was found at $1.013\times10^{-19}$ and the $D$ meson at $6.111\times10^{-20}$ — neither equal to $4.902\times10^{-20}$, and both the wrong kind of number, being hadron masses rather than the loop's current mass. The clean reading is that the prediction was right in kind and order; only a comparison against the current mass is meaningful. Today the charm loop is a precision input, not a prediction: the measured $\delta m_K$ and the lattice matrix element determine a combination of $V_{td}$ and $V_{ts}$ that agrees with the tree-level determination.
 
 ### 4. The three systems, and what sets each splitting
 
-The kaon: $K_S$ and $K_L$ differ in mass by $3.5\times10^{-6}\ \mathrm{eV}$ and in lifetime by a factor of $580$ ($8.95\times10^{-11}$ s against $5.12\times10^{-8}$ s). Its CP observables are $|\varepsilon_K|=2.228\times10^{-3}$ — CP violation in mixing, the mass eigenstates not being CP eigenstates — $\mathrm{Re}(\varepsilon'/\varepsilon)=1.66\times10^{-3}$ — CP violation in the decay amplitude itself — and $\delta m_K=5.293\times10^{9}\ \mathrm{s^{-1}}$. Their ratio $\mathrm{Re}(\varepsilon'/\varepsilon)/|\varepsilon_K|=0.745$, both nonzero, so the phase of $V$ enters twice, once through mixing and once through decay. And $|\varepsilon_K|\propto B_Kf_K^2m_K\frac{m_t^2}{m_W^2}\digamma_{\mathrm{wlf}}(1-\rho)\times(\text{short-distance function})$, so it is proportional to the triangle's altitude — its measurement is what first established $\bar\digamma_{\mathrm{wlf}}>0$, that the triangle is not flat.
+The kaon: $K_S$ and $K_L$ differ in mass by $1.144\times10^{-34}$ and in lifetime by a factor of ${580}$ ($6.623\times10^{32}$ against $3.789\times10^{35}$). Its CP observables are $|\varepsilon_K|=2.228\times10^{-3}$ — CP violation in mixing, the mass eigenstates not being CP eigenstates — $\mathrm{Re}(\varepsilon'/\varepsilon)=1.66\times10^{-3}$ — CP violation in the decay amplitude itself — and $\delta m_K=7.153\times10^{-34}$. Their ratio $\mathrm{Re}(\varepsilon'/\varepsilon)/|\varepsilon_K|=0.745$, both nonzero, so the phase of $V$ enters twice, once through mixing and once through decay. And $|\varepsilon_K|\propto B_Kf_K^2m_K\frac{m_t^2}{m_W^2}\digamma_{\mathrm{wlf}}(1-\rho)\times(\text{short-distance function})$, so it is proportional to the triangle's altitude — its measurement is what first established $\bar\digamma_{\mathrm{wlf}}>0$, that the triangle is not flat.
 
 The splittings:
 
-| System | Internal quarks | $f_P^2B_P$ | $\delta m$ |
+| System | Internal quarks | $f_P^2B^{}_{P}$ | $\delta m$ |
 |---|---|---|---|
-| $K^0$ | $u,c,t$ (charm dominates) | $f_K^2B_K$ | $5.3\times10^{9}$ s$^{-1}$ |
-| $B^0_d$ | $t$ dominates | $f_{B_d}^2B_{B_d}$ | $5.07\times10^{11}$ s$^{-1}$ |
-| $B^0_s$ | $t$ dominates | $f_{B_s}^2B_{B_s}$ | $1.776\times10^{13}$ s$^{-1}$ |
+| $K^0$ | $u,c,t$ (charm dominates) | $f_K^2B_K$ | $7.16\times10^{-34}$ |
+| $B^0_d$ | $t$ dominates | $f_{B_d}^2B_{B_d}$ | $6.85\times10^{-32}$ |
+| $B^0_s$ | $t$ dominates | $f_{B_s}^2B_{B_s}$ | $2.40\times10^{-30}$ |
 
 Read down the table: the kaon's small splitting is charm's, the $B$'s large splittings are the top's, and the ratio between the two $B$ systems is almost purely $SU(3)$ breaking of the decay constant, since both are top-dominated. $\delta m_{B_d}\propto|V_{td}|^2$ is the triangle side $R_t$, which is why the $B_d$ measurement determines a side and the kaon does not; and $\delta\Gamma_s/\Gamma_s\approx0.12$ is the largest width difference of any neutral system.
 
 ### 5. The rare decays: one agreement, one shrug, one dissolution
 
-A decay forbidden at tree level and allowed at one loop is sensitive to anything coupling to the loop. $b\to s\gamma$: measured $\mathcal{B}(B\to X_s\gamma)$ at $E_\gamma>1.6\ \mathrm{GeV}$ is $(3.32\pm0.15)\times10^{-4}$ against the Standard Model's $(3.36\pm0.23)\times10^{-4}$, a ratio of $0.988$ — agreement to $1\%$, which is not a null result, since the prediction needs the $W$–$t$ loop, two-loop QCD corrections and the $b$ mass, and the measurement constrains $C_7$ and $C_8$ to a few per cent.
+A decay forbidden at tree level and allowed at one loop is sensitive to anything coupling to the loop. $b\to s\gamma$: measured $\mathcal{B}(B\to X_s\gamma)$ at $E_\gamma>5.23\times10^{-20}$ is $(3.32\pm0.15)\times10^{-4}$ against the Standard Model's $(3.36\pm0.23)\times10^{-4}$, a ratio of $0.988$ — agreement to $1\%$, which is not a null result, since the prediction needs the $W$–$t$ loop, two-loop QCD corrections and the $b$ mass, and the measurement constrains $C_7$ and $C_8$ to a few per cent.
 
 $B_s\to\mu\mu$: measured $(3.34\pm0.27)\times10^{-9}$ against $(3.66\pm0.14)\times10^{-9}$, ratio $0.913$, which is $1.4$ standard deviations below the prediction — worth one sentence and no more, since $1.4\sigma$ is not evidence and the quantity is helicity-suppressed by $m_\mu^2/m_{B_s}^2$. And the $b\to s\ell\ell$ anomalies of 2014–2021 dissolved under the 2022 LHCb reanalysis: a coherent pattern of $3\sigma$ deviations is not a discovery, and the corpus records the episode as the strongest argument for the discipline of a closure test.
 
@@ -96,7 +98,7 @@ None of the first four is available yet, so closure is a check with four signifi
 
 1. Neutral meson mixing is a two-level system whose splittings $\delta m=2|M_{12}|$ differ across the kaon and the two $B$ systems by fourteen orders of magnitude in relative size.
 2. GIM is unitarity plus non-degeneracy: $\sum V_{id}V^*_{is}V_{jd}V^*_{js}=0$ kills the constant term, so the loop measures the failure of the mass operator to be central on the flavour factor.
-3. The charm prediction gave $m_c\approx2.674\times10^{-27}$ kg against a discovered $J/\Xi_{\mathrm{wfn}}$ at $5.526\times10^{-27}$ kg, a match in kind and order rather than in the wrong quantity, and the loop is now a precision input.
+3. The charm prediction gave $m_c\approx4.902\times10^{-20}$ against a discovered $J/\Xi_{\mathrm{wfn}}$ at $1.013\times10^{-19}$, a match in kind and order rather than in the wrong quantity, and the loop is now a precision input.
 4. The triangle's five independent measurements — $R_b=0.386$, $R_t=0.911$, $\beta=22.2^\circ$, $\gamma=65.9^\circ$, $\alpha=91.9^\circ$ — close at $0.3\%$ in $R_t$ and $0.8\sigma$ in $\sin2\beta$, with $J$ at $2.73$, $2.91$ and $3.08\times10^{-5}$ across three routes.
 5. Closure proves consistency, not uniqueness, and $\varepsilon'/\varepsilon$ at $1.66\times10^{-3}$ against a lattice $1.4\times10^{-4}$ is the one entry in the programme that does not close.
 
