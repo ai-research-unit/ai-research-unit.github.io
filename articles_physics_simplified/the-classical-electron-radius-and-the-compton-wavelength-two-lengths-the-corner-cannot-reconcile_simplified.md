@@ -3,13 +3,15 @@
 ----> <a href="../articles_physics/the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The corner builds exactly one length, $r_e=e^{2}/(4\pi m_ec^{2})=2.818\times10^{-15}$ m, and cannot build the Compton length because it needs $h/2\pi$. One radian of it is $3.862\times10^{-13}$ m, and the ratio of the two is $\alpha$ — the same small number as the loop's remainder, up to its $\pi$.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** The corner builds exactly one length, $r_e=e^{2}/(4\pi m_ec^{2})=6.956\times10^{19}$, and cannot build the Compton length because it needs the action constant. One radian of it is $9.532\times10^{21}$, and the ratio of the two is $\alpha$ — the same small number as the loop's remainder, up to its $\pi$.
 
 $$
 \boxed{\;
 r_e=\frac{e^{2}}{4\pi m_ec^{2}}=2.818\times10^{-15}\ \mathrm m,
 \qquad
-\frac{\lambda_{m_e}}{2\pi}=\frac{h}{2\pi m_ec}=3.862\times10^{-13}\ \mathrm m,
+\frac{\lambda_{m_e}}{2\pi}=\frac{1}{2\pi m_ec}=3.862\times10^{-13}\ \mathrm m,
 \qquad
 \frac{r_e}{\lambda_{m_e}/(2\pi)}=\alpha
 \;}
@@ -27,11 +29,11 @@ $$
 r_e=\frac{e^{2}}{4\pi m_ec^{2}}=2.818\times10^{-15}\ \mathrm m .
 $$
 
-No $h/2\pi$ appears: the corner has $e$, $m_e$ and $c$, and $r_e$ is what they make. It is the scale at which the classical self-energy becomes comparable with the rest energy, not a measured radius: experiment puts the electron's size below $10^{-18}$ m, five hundred times smaller.
+No action constant appears: the corner has $e$, $m_e$ and $c$, and $r_e$ is what they make. It is the scale at which the classical self-energy becomes comparable with the rest energy, not a measured radius: experiment puts the electron's size below $2.468\times10^{16}$, five hundred times smaller.
 
 ### 2. The length it cannot build
 
-$\lambda_{m_e}=h/(m_ec)=2.426\times10^{-12}$ m contains $h/2\pi$ explicitly, and one radian of it is $3.862\times10^{-13}$ m. Sending $\varepsilon_{\mathrm{cls}}\to0$ sends it to zero, so the corner has no Compton scale at all. It has the spinor's algebra and not the spinor's length.
+$\lambda_{m_e}=1/(m_ec)=5.988\times10^{22}$ carries the action constant explicitly, and one radian of it is $9.532\times10^{21}$. Sending $\varepsilon_{\mathrm{cls}}\to0$ sends it to zero, so the corner has no Compton scale at all. It has the spinor's algebra and not the spinor's length.
 
 ### 3. The ladder
 
@@ -43,7 +45,7 @@ r_e=\alpha\,\frac{\lambda_{m_e}}{2\pi},
 \frac{a_0}{r_e}=\frac{1}{\alpha^{2}}=1.877\times10^{4},
 $$
 
-with $a_0=h/(2\pi\alpha m_ec)=5.292\times10^{-11}$ m. Each rung is one factor of $\alpha$ from the next, and the corner owns the bottom rung only.
+with $a_0=1/(2\pi\alpha m_ec)=1.306\times10^{24}$. Each rung is one factor of $\alpha$ from the next, and the corner owns the bottom rung only.
 
 ### 4. Why it cannot reconcile them
 
@@ -55,8 +57,8 @@ The vacuum polarisation's logarithm is $\ln(1/(m_er))$: it is $\ln(1/\alpha)=4.9
 
 ### 6. What the ladder does in the corpus
 
-- Thomson: $\sigma_T=8\pi r_e^{2}/3=6.652\times10^{-29}\ \mathrm{m^{2}}$, a power of $r_e$; at $500$ nm the ratio $r_e/\lambda=5.6\times10^{-6}$.
-- The bound state: binding $\frac12\alpha^{2}m_ec^{2}=13.6$ eV and radius $a_0=\lambda_{m_e}/(2\pi\alpha)$; the corner can write the energy and not the size.
+- Thomson: $\sigma_T=8\pi r_e^{2}/3=4.054\times10^{40}$, a power of $r_e$; at $r_e$ compared with $1.234\times10^{28}$ the ratio is $5.6\times10^{-6}$.
+- The bound state: binding $\frac12\alpha^{2}m_ec^{2}=4.444\times10^{-28}$ and radius $a_0=\lambda_{m_e}/(2\pi\alpha)$; the corner can write the energy and not the size.
 - The loop: the ramp of the polarisation's logarithm between the two ends.
 
 The coincidence does not say the two lengths are one object. It says the theory has one dimensionless number, and every pair of lengths is a power of it — a weaker and more accurate statement.
@@ -69,9 +71,9 @@ $r_e$ marks where the classical self-energy's accounting breaks, $\lambda_{m_e}$
 
 | length | value | built from |
 |---|---|---|
-| $r_e$ | $2.818\times10^{-15}$ m | $e$, $m_e$, $c$ |
-| $\lambda_{m_e}/(2\pi)$ | $3.862\times10^{-13}$ m | $h/2\pi$, $m_e$, $c$ |
-| $a_0$ | $5.292\times10^{-11}$ m | both, and $\alpha$ |
+| $r_e$ | $6.956\times10^{19}$ | $e$, $m_e$, $c$ |
+| $\lambda_{m_e}/(2\pi)$ | $9.532\times10^{21}$ | the action constant, $m_e$, $c$ |
+| $a_0$ | $1.306\times10^{24}$ | both, and $\alpha$ |
 | ratio $r_e/(\lambda_{m_e}/2\pi)$ | $1/137.036$ | identity |
 
 ## What the Article Does Not Claim
@@ -83,15 +85,15 @@ $r_e$ marks where the classical self-energy's accounting breaks, $\lambda_{m_e}$
 
 ## Five-Sentence Summary
 
-1. The corner builds $r_e=2.818\times10^{-15}$ m from $e$, $m_e$ and $c$ and nothing else.
-2. It cannot build $\lambda_{m_e}/(2\pi)=3.862\times10^{-13}$ m, which needs $h/2\pi$ and vanishes in the limit.
+1. The corner builds $r_e=6.956\times10^{19}$ from $e$, $m_e$ and $c$ and nothing else.
+2. It cannot build $\lambda_{m_e}/(2\pi)=9.532\times10^{21}$, which needs the action constant and vanishes in the limit.
 3. The ratio is $\alpha$, and the ladder continues to the Bohr radius with the same factor per rung.
 4. The ratio cannot be derived in the corner, only written down.
 5. The same $\alpha$ is the loop's remainder up to its $\pi$, so the missing length and the missing loop are one number.
 
 ## One-Sentence Version
 
-The classical corner has one length in $r_e=2.818\times10^{-15}$ m, lacks the Compton length because it lacks $h/2\pi$, and the ratio between them is $\alpha$ — the same number that measures the corner's loop remainder.
+The classical corner has one length in $r_e=6.956\times10^{19}$, lacks the Compton length because it lacks the action constant, and the ratio between them is $\alpha$ — the same number that measures the corner's loop remainder.
 
 ## What This Simplification Omits
 

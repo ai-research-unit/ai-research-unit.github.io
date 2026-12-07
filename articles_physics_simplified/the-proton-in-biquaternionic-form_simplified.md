@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-proton-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The proton can be placed in the framework as a massive spin-$\tfrac12$ Dirac field whose charge element carries $+1$ where the neutron's carries $0$ — a genuine, checkable statement about the operator's spectrum — but nothing in the algebra *selects* those values, and the proton's compositeness lies entirely outside.
 
 The field is an element of the algebra, $\tilde{\Xi}=\tilde{\Xi}_L+\tilde{\Xi}_R\in\mathbb{B}$, with $\tilde{\Xi}_L$ and $\tilde{\Xi}_R$ its two values at the declared chirality basis operator, obeying the one-sided pair
@@ -11,7 +13,7 @@ $$
 \tilde{\nabla}_\Phi\tilde{\Xi}_R=2\pi\nu_{m_p}\tilde{\Xi}_L,\qquad(\tilde{\nabla}_\Phi)^{\natural}\tilde{\Xi}_L=2\pi\nu_{m_p}\tilde{\Xi}_R,
 $$
 
-with $\nu_{m_p}=m_pc/h$ the mass wave number, $m_p=1.6726\times10^{-27}$ kg the proton mass, and $\tilde{\nabla}_\Phi$ the algebra's gradient; composing the two lines gives $(\Box_\Phi-4\pi^2\nu_{m_p}^2)\tilde{\Xi}_L=0$ and the same for $\tilde{\Xi}_R$.
+with $\nu_{m_p}=m_pc$ the mass wave number, $m_p=3.066\times10^{-20}$ the proton mass, and $\tilde{\nabla}_\Phi$ the algebra's gradient; composing the two lines gives $(\Box_\Phi-4\pi^2\nu_{m_p}^2)\tilde{\Xi}_L=0$ and the same for $\tilde{\Xi}_R$.
 
 The article's division is stated at the outset: the spin-$\tfrac12$ content and the charge operator are *representable and checked*; the charge value is *not derived*; and the compositeness is *outside*.
 
@@ -31,7 +33,7 @@ $$
 \mathsf{Q}=\frac{\varkappa_L+\varkappa_R}{2}e_t+\frac{i}{2}(\varkappa_L-\varkappa_R)\vec{e}_z\in\mathbb{B}_\Psi,
 $$
 
-which is Hermitian, diagonal in the two values, commuting with the chirality basis operator $\Gamma=-iR_{\vec{e}_z}$, and central only in the vector-like case $\varkappa_L=\varkappa_R$. The covariant derivative is $D_{\imath}\tilde{\Xi}=\partial\tilde{\Xi}/\partial R_{\imath}+\frac{2\pi i}{h}A_{\imath}\tilde{\Xi}\mathsf{Q}$.
+which is Hermitian, diagonal in the two values, commuting with the chirality basis operator $\Gamma=-iR_{\vec{e}_z}$, and central only in the vector-like case $\varkappa_L=\varkappa_R$. The covariant derivative is $D_{\imath}\tilde{\Xi}=\partial\tilde{\Xi}/\partial R_{\imath}+2\pi i A_{\imath}\tilde{\Xi}\mathsf{Q}$.
 
 The mass selection rule is a derivation, not a convention: because the mass term is the off-diagonal pairing of the two values, $\varkappa_L=\varkappa_R=\varkappa$ and hence $\mathsf{Q}=\varkappa e_t$. That is the structural reason a vector-like strong interaction sits comfortably with massive baryons.
 
@@ -49,7 +51,7 @@ Three conflations are refused: the axial combination $\varkappa_R=-\varkappa_L$ 
 
 No strong group: the compact algebra inside $\mathbb{B}$ is the maximal compact subalgebra of $\mathrm{GL}(2,\mathbb{C})$, namely $\mathfrak{u}(2)=\mathbb{R}(ie_t)\oplus\mathfrak{su}(2)$ of real dimension $4$, and a $\mathrm{SU}(3)$ of dimension $8$ does not embed in it. No confinement: no Wilson loop, no area law, no string tension, no mass gap, no principle fixing the representative — and the zero-divisor cone of $\mathbb{B}_\Phi$ is not an area law. No quark content: nothing derives a quark, a flavour or a fractional charge, and since no three-dimensional internal carrier is available the triplet cannot be hosted. No bound-state structure: no two-body or many-body formalism, no action, measure or invariant regulator — so the proton must be represented as an *effective* elementary spin-$\tfrac12$ field.
 
-The consequence: why the mass is $1.673\times10^{-27}$ kg rather than a Lagrangian parameter, why the magnetic moment is not the Dirac value, and why the charge is an integer, are all entirely outside the framework.
+The consequence: why the mass is $3.07\times10^{-20}$ rather than a Lagrangian parameter, why the magnetic moment is not the Dirac value, and why the charge is an integer, are all entirely outside the framework.
 
 ### 5. The magnetic moment marks the boundary
 

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/an-introduction-to-flavour_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 *Ledger note.* Every mass and every lifetime in this article is measured data, transcribed from the Particle Data Group and marked as data where it is used. A mass is used here as an input and never as a prediction. The one exception is the arithmetic of *Lifetime: the One Relation Phase Space Computes*, which is ordinary phase space.
 
 ## Introduction
@@ -65,26 +67,26 @@ The symbols to avoid, and why. Writing $\mathbf{16}\otimes\mathbb C^{3}$ and mul
 
 ## The Sixteen Rows
 
-The classification article's two octets stack into sixteen rows, and each generation needs a name, a mass and a lifetime. The whole table is therefore sixteen rows by twelve columns, and it is drawn here in full, because the repetition is the point. Masses are in kilograms and lifetimes in seconds, both measured.
+The classification article's two octets stack into sixteen rows, and each generation needs a name, a mass and a lifetime. The whole table is therefore sixteen rows by twelve columns, and it is drawn here in full, because the repetition is the point. Masses and lifetimes are Planck ratios in the table, both measured.
 
 | # | field | $Q$ | name $i=1$ | $m_1$ | $\tau_1$ | name $i=2$ | $m_2$ | $\tau_2$ | name $i=3$ | $m_3$ | $\tau_3$ |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| $1$ | $\xi_{\mathrm{neu},eL}$ | $0$ | electron neutrino | $<1.43\times10^{-36}$ | stable | muon neutrino | $<1.43\times10^{-36}$ | stable | tau neutrino | $<1.43\times10^{-36}$ | stable |
-| $2$ | $e_{L}$ | $-1$ | electron | $9.109\times10^{-31}$ | stable | muon | $1.883\times10^{-28}$ | $2.20\times10^{-6}$ | tau | $3.167\times10^{-27}$ | $2.90\times10^{-13}$ |
-| $3$ | $u_{r,L}$ | $+\tfrac23$ | up, red | $3.850\times10^{-30}$ | stable | charm, red | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, red | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $4$ | $d_{r,L}$ | $-\tfrac13$ | down, red | $8.325\times10^{-30}$ | stable | strange, red | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, red | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
-| $5$ | $u_{g,L}$ | $+\tfrac23$ | up, green | $3.850\times10^{-30}$ | stable | charm, green | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, green | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $6$ | $d_{g,L}$ | $-\tfrac13$ | down, green | $8.325\times10^{-30}$ | stable | strange, green | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, green | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
-| $7$ | $u_{b,L}$ | $+\tfrac23$ | up, blue | $3.850\times10^{-30}$ | stable | charm, blue | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, blue | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $8$ | $d_{b,L}$ | $-\tfrac13$ | down, blue | $8.325\times10^{-30}$ | stable | strange, blue | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, blue | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
-| $9$ | $\xi_{\mathrm{neu},eR}$ | $0$ | electron neutrino | $<1.43\times10^{-36}$ | stable | muon neutrino | $<1.43\times10^{-36}$ | stable | tau neutrino | $<1.43\times10^{-36}$ | stable |
-| $10$ | $e_{R}$ | $-1$ | electron | $9.109\times10^{-31}$ | stable | muon | $1.883\times10^{-28}$ | $2.20\times10^{-6}$ | tau | $3.167\times10^{-27}$ | $2.90\times10^{-13}$ |
-| $11$ | $u_{r,R}$ | $+\tfrac23$ | up, red | $3.850\times10^{-30}$ | stable | charm, red | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, red | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $12$ | $d_{r,R}$ | $-\tfrac13$ | down, red | $8.325\times10^{-30}$ | stable | strange, red | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, red | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
-| $13$ | $u_{g,R}$ | $+\tfrac23$ | up, green | $3.850\times10^{-30}$ | stable | charm, green | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, green | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $14$ | $d_{g,R}$ | $-\tfrac13$ | down, green | $8.325\times10^{-30}$ | stable | strange, green | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, green | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
-| $15$ | $u_{b,R}$ | $+\tfrac23$ | up, blue | $3.850\times10^{-30}$ | stable | charm, blue | $2.264\times10^{-27}$ | $1.03\times10^{-12}$ | top, blue | $3.079\times10^{-25}$ | $5.0\times10^{-25}$ |
-| $16$ | $d_{b,R}$ | $-\tfrac13$ | down, blue | $8.325\times10^{-30}$ | stable | strange, blue | $1.665\times10^{-28}$ | $8.98\times10^{-11}$ | bottom, blue | $7.452\times10^{-27}$ | $1.52\times10^{-12}$ |
+| $1$ | $\xi_{\mathrm{neu},eL}$ | $0$ | electron neutrino | $<2.621\times10^{-29}$ | stable | muon neutrino | $<2.621\times10^{-29}$ | stable | tau neutrino | $<2.621\times10^{-29}$ | stable |
+| $2$ | $e_{L}$ | $-1$ | electron | $1.670\times10^{-23}$ | stable | muon | $3.452\times10^{-21}$ | $1.628\times10^{37}$ | tau | $5.805\times10^{-20}$ | $2.146\times10^{30}$ |
+| $3$ | $u_{r,L}$ | $+\tfrac23$ | up, red | $7.057\times10^{-23}$ | stable | charm, red | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, red | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $4$ | $d_{r,L}$ | $-\tfrac13$ | down, red | $1.526\times10^{-22}$ | stable | strange, red | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, red | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
+| $5$ | $u_{g,L}$ | $+\tfrac23$ | up, green | $7.057\times10^{-23}$ | stable | charm, green | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, green | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $6$ | $d_{g,L}$ | $-\tfrac13$ | down, green | $1.526\times10^{-22}$ | stable | strange, green | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, green | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
+| $7$ | $u_{b,L}$ | $+\tfrac23$ | up, blue | $7.057\times10^{-23}$ | stable | charm, blue | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, blue | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $8$ | $d_{b,L}$ | $-\tfrac13$ | down, blue | $1.526\times10^{-22}$ | stable | strange, blue | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, blue | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
+| $9$ | $\xi_{\mathrm{neu},eR}$ | $0$ | electron neutrino | $<2.621\times10^{-29}$ | stable | muon neutrino | $<2.621\times10^{-29}$ | stable | tau neutrino | $<2.621\times10^{-29}$ | stable |
+| $10$ | $e_{R}$ | $-1$ | electron | $1.670\times10^{-23}$ | stable | muon | $3.452\times10^{-21}$ | $1.628\times10^{37}$ | tau | $5.805\times10^{-20}$ | $2.146\times10^{30}$ |
+| $11$ | $u_{r,R}$ | $+\tfrac23$ | up, red | $7.057\times10^{-23}$ | stable | charm, red | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, red | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $12$ | $d_{r,R}$ | $-\tfrac13$ | down, red | $1.526\times10^{-22}$ | stable | strange, red | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, red | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
+| $13$ | $u_{g,R}$ | $+\tfrac23$ | up, green | $7.057\times10^{-23}$ | stable | charm, green | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, green | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $14$ | $d_{g,R}$ | $-\tfrac13$ | down, green | $1.526\times10^{-22}$ | stable | strange, green | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, green | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
+| $15$ | $u_{b,R}$ | $+\tfrac23$ | up, blue | $7.057\times10^{-23}$ | stable | charm, blue | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, blue | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $16$ | $d_{b,R}$ | $-\tfrac13$ | down, blue | $1.526\times10^{-22}$ | stable | strange, blue | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, blue | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
 
 Four readings of this table are facts about the field content rather than facts about the measurements.
 
@@ -98,7 +100,7 @@ So the sixteen rows carry four distinct masses per generation, and twelve distin
 
 The rows name particles, and the masses are the particles'. Charge conjugation does not add a row: the antiparticle of a field is a conjugate mode of that same field, with the same mass, the opposite $Q$, the opposite $B-L$ and the conjugate triplet index, and the charges are listed in [The Fermions of One Generation](classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.html), §*The Antiparticle Quantum Numbers*. So the sixteen rows are the whole of the matter and the antiparticles add no mass, no lifetime and no branching ratio. **Antiparticles are not a fourth handle.** They are the same three handles with the signs of the charges reversed, which is why they are mentioned here once and not tabulated twice.
 
-The neutrino rows are the ones that are not numbers. A light neutrino mass is bounded and not measured, $m_\beta<8.02\times10^{-37}$ kg from tritium decay (the 2024 KATRIN limit) and $\sum m_{\xi_{\mathrm{neu}}}<2.14\times10^{-37}$ kg from cosmology, so the entries read stable and the oscillation is treated separately in *The One Exception: Oscillation*. The bound applies to the light eigenstates only. The right-handed row is the one that carries no bound at all: in the model's spectrum $\xi_{\mathrm{neu},R}$ is a symmetry singlet, its mass is not constrained by tritium decay, and the seesaw of *Mass: the Column the Model Does Not Compute* places it at a scale that is not written anywhere in this table.
+The neutrino rows are the ones that are not numbers. A light neutrino mass is bounded and not measured, $m_\beta<1.470\times10^{-29}$ from tritium decay (the 2024 KATRIN limit) and $\sum m_{\xi_{\mathrm{neu}}}<3.923\times10^{-30}$ from cosmology, so the entries read stable and the oscillation is treated separately in *The One Exception: Oscillation*. The bound applies to the light eigenstates only. The right-handed row is the one that carries no bound at all: in the model's spectrum $\xi_{\mathrm{neu},R}$ is a symmetry singlet, its mass is not constrained by tritium decay, and the seesaw of *Mass: the Column the Model Does Not Compute* places it at a scale that is not written anywhere in this table.
 
 ## The Three Handles
 
@@ -148,7 +150,7 @@ Two structural remarks do belong to the model. The right-handed neutrino slot ex
 
 ## Lifetime: the One Relation Phase Space Computes
 
-A lifetime is the inverse width, $\tau=\frac{h}{2\pi \Gamma}$, and the width is fixed by the mass and by the open channels. For the muon and the tau the final state is the same, $\ell\to e\bar\xi_{\mathrm{neu},e}\jmath_\ell$, and the parent mass is far above every threshold. The width then scales as the fifth power of the parent mass:
+A lifetime is the inverse width, $\tau=\frac{1}{2\pi \Gamma}$, and the width is fixed by the mass and by the open channels. For the muon and the tau the final state is the same, $\ell\to e\bar\xi_{\mathrm{neu},e}\jmath_\ell$, and the parent mass is far above every threshold. The width then scales as the fifth power of the parent mass:
 
 $$
 \frac{\Gamma(\tau\to e\bar\xi_{\mathrm{neu},e}\xi_{\mathrm{neu},\tau})}{\Gamma(\mu\to e\bar\xi_{\mathrm{neu},e}\xi_{\mathrm{neu},\imath})}=\left(\frac{m_\tau}{m_\mu}\right)^{5}.
@@ -160,11 +162,11 @@ $$
 \left(\frac{m_\tau}{m_\mu}\right)^{5}=\left(16.817\right)^{5}=1.3451\times10^{6},
 $$
 
-and from the measured lifetime of the tau, $\tau_\tau=2.903\times10^{-13}$ s, its electronic branching ratio $0.1782$, and the measured muon lifetime $2.1969811\times10^{-6}$ s,
+and from the measured lifetime of the tau, $\tau_\tau=2.148\times10^{30}$, its electronic branching ratio $0.1782$, and the measured muon lifetime $1.626\times10^{37}$,
 
 $$
 \frac{\Gamma(\tau\to e\bar\xi_{\mathrm{neu}}\xi_{\mathrm{neu}})}{\Gamma(\mu\to\mathrm{all})}
-=\frac{0.1782\times h/2.903\times10^{-13}}{h/2.1969811\times10^{-6}}
+=\frac{0.1782/2.148\times10^{30}}{1/1.626\times10^{37}}
 =1.3486\times10^{6}.
 $$
 
@@ -177,14 +179,14 @@ The same shift applied to quarks fails, and the failure is the informative part.
 $$
 \left(\frac{m_c}{m_s}\right)^{5}=4.65\times10^{5},
 \qquad
-\frac{\tau_s}{\tau_c}=\frac{8.98\times10^{-11}}{1.03\times10^{-12}}=87 .
+\frac{\tau_s}{\tau_c}=\frac{6.644\times10^{32}}{7.622\times10^{30}}=87 .
 $$
 
 Four orders of magnitude apart, because the final states are not the same. A strange quark decays to three bodies with a small release; a charm quark has open channels a strange quark does not. The fifth-power law assumes a common final state and a mass far above threshold, so the check tests the assumption as much as the arithmetic. It holds where the assumption holds and fails where it does not, and reporting the failure is more useful than choosing the pair that works.
 
-The three lifetimes, in one line: the tau lives $2.90\times10^{-13}$ s, the muon $2.20\times10^{-6}$ s, the electron forever. Seven orders of magnitude, all of it the mass ratio to the fifth power, and none of it a new parameter.
+The three lifetimes, in one line: the tau lives $2.146\times10^{30}$, the muon $1.628\times10^{37}$, the electron forever. Seven orders of magnitude, all of it the mass ratio to the fifth power, and none of it a new parameter.
 
-The top quark is the extreme case of the same statement. Its width is so large that it decays before it can hadronise, at about $5\times10^{-25}$ s, an order of magnitude shorter than the hadronisation time. A particle that decays before it dresses is the cleanest possible demonstration that its lifetime is its mass.
+The top quark is the extreme case of the same statement. Its width is so large that it decays before it can hadronise, at about $3.7\times10^{18}$, an order of magnitude shorter than the hadronisation time. A particle that decays before it dresses is the cleanest possible demonstration that its lifetime is its mass.
 
 ## Decay Pattern: Which Channels Are Open
 
@@ -208,10 +210,10 @@ Each handle has its own experimental signature, and the list is the operational 
 
 | handle | signature | classic case |
 |---|---|---|
-| mass | a peak in the invariant-mass distribution | $J/Ξ_{\mathrm{wfn}}$ at $5.522\times10^{-27}$ kg, a narrow spike over a falling background |
+| mass | a peak in the invariant-mass distribution | $J/Ξ_{\mathrm{wfn}}$ at $1.012\times10^{-19}$, a narrow spike over a falling background |
 | mass, as a threshold | a step in a cross-section | $e^+e^-$ into hadrons rising at the charm and beauty pair thresholds |
-| lifetime, long | a track that stops | a muon coming to rest after a few centimetres |
-| lifetime, short | a displaced vertex | a $b$ hadron flying a few hundred micrometres before decaying |
+| lifetime, long | a track that stops | a muon coming to rest after a distance of order $2.5\times10^{32}$ |
+| lifetime, short | a displaced vertex | a $b$ hadron flying a distance of order $7\times10^{30}$ before decaying |
 | lifetime, very short | a kink, or no track at all | a tau kink; a top that leaves no track of its own |
 | decay pattern | a branching ratio | the tau's three-way split |
 
@@ -223,15 +225,15 @@ That is the empirical shape of the tripling, and it matches *Why the Index Is In
 
 Because the three columns couple identically, the $Z$ must decay into $e^+e^-$, $\mu_{+}\mu_{-}$ and $\tau_{+}\tau_{-}$ at the same rate. Measured at LEP:
 
-| channel | width (MeV) | ratio to the electron channel |
+| channel | width | ratio to the electron channel |
 |---|---|---|
-| $Z\to e^+e^-$ | $83.986$ | $1$ |
-| $Z\to\mu^+\mu_{-}$ | $83.992$ | $1.00007$ |
-| $Z\to\tau^+\tau_{-}$ | $84.086$ | $1.00119$ |
+| $Z\to e^+e^-$ | $2.7444\times10^{-21}$ | $1$ |
+| $Z\to\mu^+\mu_{-}$ | $2.7446\times10^{-21}$ | $1.00007$ |
+| $Z\to\tau^+\tau_{-}$ | $2.7476\times10^{-21}$ | $1.00119$ |
 
 Two parts in a thousand, on a quantity the model says is exactly equal. The residual is understood as mass-dependent radiation, so the agreement is complete.
 
-One precision note about the table. The quantities LEP measures directly are ratios of partial widths, and the widths in MeV are extracted from those ratios under the assumption of the standard model's own couplings. The ratio column is therefore the test and the width column is the presentation, and a table that printed only the widths would hide which number was measured.
+One precision note about the table. The quantities LEP measures directly are ratios of partial widths, and the widths are extracted from those ratios under the assumption of the standard model's own couplings. The ratio column is therefore the test and the width column is the presentation, and a table that printed only the widths would hide which number was measured.
 
 This is the model's only sharp prediction in this sector, and it is a prediction of sameness rather than of a number. It deserves the emphasis because it is easy to mistake for a triviality. A model in which the three columns coupled differently would pass every other test in this article and fail this one.
 
@@ -274,10 +276,10 @@ Every number below was recomputed from the values in *The Sixteen Rows* before i
 | the tau-to-electron mass ratio | $1776.9/0.511$ | $3477.2$ |
 | the tau-to-muon mass ratio | $1776.9/105.66$ | $16.82$ |
 | the fifth power | $16.817^{5}$ | $1.3451\times10^{6}$ |
-| the measured width ratio | $0.1782\times2.1969811\times10^{-6}/2.903\times10^{-13}$ | $1.3486\times10^{6}$ |
+| the measured width ratio | $0.1782\times1.626\times10^{37}/2.148\times10^{30}$ | $1.3486\times10^{6}$ |
 | muon and tau against the fifth power | $1.3451$ against $1.3486$ | agrees to $0.26$ per cent |
 | the fifth power applied to quarks | $4.65\times10^{5}$ against $87$ | fails, final states differ |
-| $Z$ universality | $83.993$ and $84.086$ against $83.984$ | $1.00011$ and $1.00121$ |
+| $Z$ universality | $2.7446\times10^{-21}$ and $2.7476\times10^{-21}$ against $2.7443\times10^{-21}$ | $1.00011$ and $1.00121$ |
 | the parameters of one Yukawa matrix | $18$ real, $9$ removed | $9$ survive |
 | the independent masses in the table | $4$ per generation, $12$ total | matches the measured set |
 | the antiparticles | $Q\to-Q$, $B-L\to-(B-L)$, the triplet index $\to\bar 3$ | same masses, flipped charges |

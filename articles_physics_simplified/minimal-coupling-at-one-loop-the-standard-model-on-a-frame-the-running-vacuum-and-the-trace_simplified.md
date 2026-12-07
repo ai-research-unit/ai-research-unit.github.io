@@ -3,9 +3,11 @@
 ----> <a href="../articles_physics/minimal-coupling-at-one-loop-the-standard-model-on-a-frame-the-running-vacuum-and-the-trace.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The one-loop effective action of the Standard Model on a frame is the flat determinant with the whole broken-phase spectrum evaluated at a curvature-dependent vacuum, $v^{2}(R)=v^{2}-\xi R/\lambda$; every mass is the flat one times $v(R)/v$, so no ratio moves; the vacuum is restored at $R_c=\lambda v^{2}/\xi$; $\xi$ runs with a beta function proportional to $\xi-\frac16$, so the value the classical trace selects is a fixed point rather than a coincidence; and the four curvature couplings come out free in value and fixed in flow, with the Weyl coefficients $a=\frac{418}{45}$, $c=\frac{49}{30}$ and a one-loop vacuum energy dominated by the top.
 
-**Symbols:** $\Gamma,\Gamma_1$ the effective action and its one-loop part, $\mu$ the subtraction point (not the Higgs mass parameter); $\Xi_{\mathrm{Hig}}$ the doublet with four real components, $v$ its vacuum expectation value, $v(R)$ the same on a frame, $\mu^{2}$ the mass parameter, $\lambda$ the quartic; $\xi$ the coefficient of $R\,H^{\dagger}H$, $R_c$ the restoration curvature, $\Delta m^{2}=\xi R$; $M_W,M_Z,m_h,m_f$ the masses, all proportional to $v(R)$; $\zeta$ the gauge parameter; $a$, $c$ the Weyl-anomaly coefficients; $b_0=9$ at $1\ \mathrm{GeV}$; $m_t=3.084\times10^{-25}\ \mathrm{kg}$; $M_{\mathrm{VR}}$ the phase scale.
+**Symbols:** $\Gamma,\Gamma_1$ the effective action and its one-loop part, $\mu$ the subtraction point (not the Higgs mass parameter); $\Xi_{\mathrm{Hig}}$ the doublet with four real components, $v$ its vacuum expectation value, $v(R)$ the same on a frame, $\mu^{2}$ the mass parameter, $\lambda$ the quartic; $\xi$ the coefficient of $R\,H^{\dagger}H$, $R_c$ the restoration curvature, $\Delta m^{2}=\xi R$; $M_W,M_Z,m_h,m_f$ the masses, all proportional to $v(R)$; $\zeta$ the gauge parameter; $a$, $c$ the Weyl-anomaly coefficients; $b_0=9$ at $3.27\times10^{-23}$; $m_t=5.65\times10^{-18}$; $M_{\mathrm{VR}}$ the phase scale.
 
 ## The Load-Bearing Ideas
 
@@ -31,7 +33,7 @@ $\beta_\xi\propto(\xi-\frac16)$ times the quartic, Yukawa and gauge combination 
 
 ### 6. The trace: two anomalies, four kinds of term
 
-$\Theta=\sum_I\beta_I\partial\mathcal L/\partial g_I$ sums the classical trace $-(\partial H)^{2}(6\xi-1)-4V-\sum_f m_f\bar{\tilde\Xi}_f\tilde\Xi_f$, the QCD anomaly ($0.673$ of the gauge density at $1\ \mathrm{GeV}$, $0.144$ at $M_Z$), the Weyl anomaly and the $\beta_\xi RH^{\dagger}H$ term. The Weyl coefficients follow by addition over four real scalars, eight Dirac fields and twelve vectors:
+$\Theta=\sum_I\beta_I\partial\mathcal L/\partial g_I$ sums the classical trace $-(\partial H)^{2}(6\xi-1)-4V-\sum_f m_f\bar{\tilde\Xi}_f\tilde\Xi_f$, the QCD anomaly ($0.673$ of the gauge density at $3.27\times10^{-23}$, $0.144$ at $M_Z$), the Weyl anomaly and the $\beta_\xi RH^{\dagger}H$ term. The Weyl coefficients follow by addition over four real scalars, eight Dirac fields and twelve vectors:
 
 $$
 a=\frac{4+88+744}{90}=\frac{418}{45}\approx9.29,
@@ -43,7 +45,7 @@ Below VR the vacuum has $H^{\dagger}H\neq0$ and $V<0$, so the classical trace do
 
 ### 7. The vacuum energy: the number behind the parent's table
 
-With the quartic divergence absorbed by $\Lambda$ and the quadratic one by $1/G$, the finite remainder is dominated by the top, $\rho_\Lambda^{(1)}\approx\frac{12}{64\pi^{2}}(173)^{4}\approx1.7\times10^{7}\ \mathrm{GeV^{4}}$ with the bracket at one, which is $6.8\times10^{53}$ times the measured density — the parent's electroweak row, $9.1\times10^{53}$, computed rather than estimated. The divergences are absorbed by coefficients the theory already carries; the finite remainder is not, and the measured $\Lambda$ is a boundary condition fixed to fifty-three digits.
+With the quartic divergence absorbed by $\Lambda$ and the quadratic one by $1/G$, the finite remainder is dominated by the top, $\rho_\Lambda^{(1)}\approx\frac{12}{64\pi^{2}}(5.65\times10^{-18})^{4}\approx1.94\times10^{-71}$ with the bracket at one, which is $6.7\times10^{53}$ times the measured density — the parent's electroweak row, $9.1\times10^{53}$, computed rather than estimated. The divergences are absorbed by coefficients the theory already carries; the finite remainder is not, and the measured $\Lambda$ is a boundary condition fixed to fifty-three digits.
 
 | result | tree level | one loop |
 | --- | --- | --- |
@@ -52,7 +54,7 @@ With the quartic divergence absorbed by $\Lambda$ and the quadratic one by $1/G$
 | the vacuum | fixed at $v$ | $v(R)$, restored at $R_c$ |
 | the trace's $\xi=\frac16$ | a value forced | a fixed point of the flow |
 | the four curvature couplings | free | free in value, fixed in flow |
-| the vacuum energy | cutoff-dependent estimate | a finite sum, $6.8\times10^{53}$ too large |
+| the vacuum energy | cutoff-dependent estimate | a finite sum, $6.7\times10^{53}$ too large |
 
 ## What the Article Does Not Claim
 
@@ -64,7 +66,7 @@ It does not compute the constant in $\beta_\xi$, quoting the structure and decla
 2. No mass ratio moves: $m_h^{2}/M_W^{2}=8\lambda/g^{2}$ at every curvature, so a frame rescales the electroweak scale and nothing else.
 3. The shift vanishes above $R_c=\lambda v^{2}/\xi$, where the symmetry is restored by curvature — a zero today and past the linear regime at inflation.
 4. $\xi$ runs with a beta function proportional to $\xi-\frac16$, so $1/6$ is a fixed point of the flow and the classical trace's selection survives quantisation as a fixed point rather than a value.
-5. The trace carries the QCD anomaly at $0.673$, the Weyl coefficients $a=\frac{418}{45}$ and $c=\frac{49}{30}$, and a one-loop vacuum energy of $1.7\times10^{7}\ \mathrm{GeV^{4}}$, which is $6.8\times10^{53}$ times the measured density.
+5. The trace carries the QCD anomaly at $0.673$, the Weyl coefficients $a=\frac{418}{45}$ and $c=\frac{49}{30}$, and a one-loop vacuum energy of $1.94\times10^{-71}$, which is $6.7\times10^{53}$ times the measured density.
 
 ## One-Sentence Version
 

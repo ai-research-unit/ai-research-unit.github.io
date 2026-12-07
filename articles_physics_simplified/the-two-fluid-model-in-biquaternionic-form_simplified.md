@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-two-fluid-model-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** A quantum fluid at finite temperature is two fluids in one — a condensate that carries no entropy and a normal component that carries all of it and dissipates — and the whole model is the statement that the two flows are two elements with a common normalisation, that only one of them carries the entropy current, and that they exchange momentum.
 
 ## The Load-Bearing Ideas
@@ -50,7 +52,7 @@ and the reason is that the condensate is a pure state: a pure state has no entro
 The condensate's flow is a gradient:
 
 $$
-m\,v_{\Phi,\mathrm{sup},\imath}=\partial_{\imath}S_{\tilde\Xi}+\frac{h}{2\pi}\chi_{\imath},
+m\,v_{\Phi,\mathrm{sup},\imath}=\partial_{\imath}S_{\tilde\Xi}+\frac{1}{2\pi}\chi_{\imath},
 $$
 
 with $S_{\tilde\Xi}$ the field's phase and $\chi_{\imath}$ the rotor's contribution — zero for the scalar field, non-zero for the spinor, which is why the spin-half article is a different one. For the scalar condensate the flow is a pure gradient, so its vorticity vanishes identically — the definition of superfluidity in this formalism, and the reason the model has a superfluid at all: a gradient flow cannot be brought to rest by a boundary, because a gradient with non-zero circulation is quantised and cannot decay continuously. In one line: the normal component's flow is not a gradient, so its vorticity is free and it dissipates; the condensate's is, so its vorticity is constrained and it does not — that single structural difference is what the two-fluid model is for.
@@ -94,18 +96,18 @@ Why mutual friction and not viscosity: viscosity acts within a component, mutual
 ### 5. The Josephson-type phase coupling
 
 $$
-e_{\mathrm{cpl}}=-E_{J}\cos\Bigl(\frac{2\pi\,\delta S}{h}\Bigr),
+e_{\mathrm{cpl}}=-E_{J}\cos\Bigl(2\pi\,\delta S\Bigr),
 $$
 
-with $S_{\tilde\Xi,\mathrm{sup}}$, $S_{\tilde\Xi,\mathrm{nrm}}$ the two contributions' phases, $\delta S$ their difference, $E_J$ the coupling energy density — the standard Josephson form, quoted; what the corpus adds is the argument: the phase is what the polar form assigns to the rotor, so a coupling between the components is a coupling between two phases. Differentiating gives the exchange current $J_{\Phi,\mathrm{ex},k}=J_{\mathrm{c}}\sin(2\pi\delta S/h)$, with $J_{\mathrm{c}}$ convention-dependent — it absorbs the normalisation of phase, charge and density — and the corpus quotes the structural form rather than fixing a constant the literature already fixes differently in different unit systems.
+with $S_{\tilde\Xi,\mathrm{sup}}$, $S_{\tilde\Xi,\mathrm{nrm}}$ the two contributions' phases, $\delta S$ their difference, $E_J$ the coupling energy density — the standard Josephson form, quoted; what the corpus adds is the argument: the phase is what the polar form assigns to the rotor, so a coupling between the components is a coupling between two phases. Differentiating gives the exchange current $J_{\Phi,\mathrm{ex},k}=J_{\mathrm{c}}\sin(2\pi\delta S)$, with $J_{\mathrm{c}}$ convention-dependent — it absorbs the normalisation of phase, charge and density — and the corpus quotes the structural form rather than fixing a constant the literature already fixes differently in different unit systems.
 
 When the flows coincide $\delta S$ is constant and the exchange current is a constant flow with no relative acceleration — the DC case; when they differ, $\delta S$ advances at $d(\delta S)/dR_t=\mu_{\mathrm{chm,nrm}}-\mu_{\mathrm{chm,sup}}$ and the current oscillates at
 
 $$
-\omega_{\mathrm{Jsn}}=\frac{2\pi\bigl(\mu_{\mathrm{chm,nrm}}-\mu_{\mathrm{chm,sup}}\bigr)}{h},
+\omega_{\mathrm{Jsn}}=2\pi\bigl(\mu_{\mathrm{chm,nrm}}-\mu_{\mathrm{chm,sup}}\bigr),
 $$
 
-fixed by the chemical potential difference and nothing else — the cleanest experimental mark that the two components are two states of one field rather than two fluids. For scale: a difference of $9.999\times10^{-4}\ \mathrm{eV}$ gives $\omega_{\mathrm{Jsn}}=1.5193\times10^{12}\,\mathrm{s^{-1}}$ with $h=4.135\,667\,696\times10^{-15}\ \mathrm{eV\,s}$; $9.999\times10^{-7}\ \mathrm{eV}$ gives $1.5193\times10^{9}\,\mathrm{s^{-1}}$; $9.999\times10^{-10}\ \mathrm{eV}$ gives $1.5193\times10^{6}\,\mathrm{s^{-1}}$ — microwave to radio, which is why the effect is measured electrically.
+fixed by the chemical potential difference and nothing else — the cleanest experimental mark that the two components are two states of one field rather than two fluids. For scale: a difference of $3.267\times10^{-32}$ gives $\omega_{\mathrm{Jsn}}=2.0535\times10^{-31}$, the relation being $\omega=2\pi\,\Delta\mu$; $3.267\times10^{-35}$ gives $2.0535\times10^{-34}$; $3.267\times10^{-38}$ gives $2.0535\times10^{-37}$ — microwave to radio, which is why the effect is measured electrically.
 
 The coupling is conservative and produces no entropy by itself — a cosine potential's work along a closed cycle vanishes — so the exchange current does no net work and the production comes from the friction; the article states the separation because a reader who merges the two mechanisms will double count the dissipation. The two do meet in the equations: the chemical potential difference is itself changed by the friction, which heats the normal component, so the frequency is damped — the damped Josephson oscillation, named and not solved.
 

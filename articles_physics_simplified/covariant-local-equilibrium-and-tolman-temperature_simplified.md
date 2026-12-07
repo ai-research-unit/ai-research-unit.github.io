@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/covariant-local-equilibrium-and-tolman-temperature.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Covariant local equilibrium is one differential equation on the fluid's velocity — the rigidity condition, the vanishing of the symmetric part of the velocity's gradient — and the corpus's pointwise temperature satisfies it at each event in the frame where the local complex structure is constant, with Tolman's law $Tc=\text{const}$ quoted rather than re-derived; the article adds no new physics, only the spelling the following articles share.
 
 ## The Load-Bearing Ideas
@@ -42,10 +44,10 @@ Evaluated with $c=2$, central differences of step $10^{-6}$, at the event $(r'_t
 ### 6. The pointwise temperature and Tolman's law, quoted
 
 $$
-\beta=\frac{mc}{2\pi\nu_mk_BT},\qquad c\beta=\frac{hc}{2\pi k_BT},
+\beta=\frac{mc}{2\pi\nu_mk_BT},\qquad c\beta=\frac{c}{2\pi k_BT},
 $$
 
-the imaginary-time circumference as the length $c\beta$, because $r'_t$ is a length and the KMS shift is $r'_t\mapsto r'_t+i c\beta$; $\beta$ itself is the inverse temperature, a time. The numerical check of the second display was at $T=2.725$, $300$ and $1000\,\mathrm{K}$, where the ratio of the material-sector circumference to $\beta c$ came out as $1$ to twelve decimal places — quoted, not derived. The letter is not free: the form with no $c$ belongs to a description whose temporal coordinate is a time; here the temporal coordinate is a length, so the circumference is $c\beta$ and the $\frac{h}{2\pi}$ appears with the $c$ converting length to time — a reader who identifies the circumference with $\beta$ will find every subsequent length display off by that factor.
+the imaginary-time circumference as the length $c\beta$, because $r'_t$ is a length and the KMS shift is $r'_t\mapsto r'_t+i c\beta$; $\beta$ itself is the inverse temperature, a time. The numerical check of the second display was at $T=7.67\times10^{-33}$, $8.45\times10^{-31}$ and $2.82\times10^{-30}$, where the ratio of the material-sector circumference to $\beta c$ came out as $1$ to twelve decimal places — quoted, not derived. The letter is not free: the form with no $c$ belongs to a description whose temporal coordinate is a time; here the temporal coordinate is a length, so the circumference is $c\beta$ and the $\frac{1}{2\pi}$ appears with the $c$ converting length to time — a reader who identifies the circumference with $\beta$ will find every subsequent length display off by that factor.
 
 Tolman's law: the local temperature is inversely proportional to the local speed of light,
 
@@ -53,7 +55,7 @@ $$
 Tc=\text{const},\qquad T\propto\frac{1}{c}\propto n,
 $$
 
-with its own check: $T_0=300\,\mathrm{K}$ at $c_1=1$ and a point at $c_2=1.5$ carries $T=200\,\mathrm{K}$, and $Tc=300$ at both points. In words: where the medium is optically denser the local temperature is higher, by exactly the factor by which the local light speed is lower — pointwise, and the thermodynamic counterpart of the local complex structure: $c$ is the scale the medium attaches to the imaginary-time direction, $\beta$ the scale the state attaches to the same direction, and the law says the two scales move together.
+with its own check: $T_0=8.45\times10^{-31}$ at $c_1=1$ and a point at $c_2=1.5$ carries $T=5.63\times10^{-31}$, and $Tc=8.45\times10^{-31}$ at both points. In words: where the medium is optically denser the local temperature is higher, by exactly the factor by which the local light speed is lower — pointwise, and the thermodynamic counterpart of the local complex structure: $c$ is the scale the medium attaches to the imaginary-time direction, $\beta$ the scale the state attaches to the same direction, and the law says the two scales move together.
 
 ### 7. Why the condition is on the velocity, and how the pointwise state satisfies it
 

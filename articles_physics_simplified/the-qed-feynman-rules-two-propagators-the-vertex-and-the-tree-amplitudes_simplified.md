@@ -3,7 +3,9 @@
 ----> <a href="../articles_physics/the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The rules are two propagators and one vertex, plus a second vertex if the scalar is kept, and with the action measured in units of $h/2\pi$ — so that the covariant derivative is $\partial_\mu+iϙ A_\mu$ — they are
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** The rules are two propagators and one vertex, plus a second vertex if the scalar is kept, and with the action dimensionless in these units — so that the covariant derivative is $\partial_\mu+iϙ A_\mu$ — they are
 $$
 \text{photon}:\ \frac{-i}{k^{2}+i\epsilon}\Bigl(\delta_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^{2}}\Bigr),
 \qquad
@@ -11,7 +13,7 @@ $$
 \qquad
 \text{vertex}:\ -iϙ\,\gamma_\mu Q,
 $$
-with $u,\bar u,v,\bar v$ on the fermion legs and $\epsilon_\mu(k)$ on the photon's. The tree amplitudes are Compton, Bhabha, Møller, Coulomb and pair annihilation, and crossing makes them one analytic function of the Mandelstam variables. The rules are exact at the order they are written and contain no loop; restoring the quantum multiplies every vertex by $2\pi/h$ and leaves the propagators alone.
+with $u,\bar u,v,\bar v$ on the fermion legs and $\epsilon_\mu(k)$ on the photon's. The tree amplitudes are Compton, Bhabha, Møller, Coulomb and pair annihilation, and crossing makes them one analytic function of the Mandelstam variables. The rules are exact at the order they are written and contain no loop; restoring the quantum multiplies every vertex by $2\pi$ and leaves the propagators alone.
 
 ## The Load-Bearing Ideas
 
@@ -23,7 +25,7 @@ $$
 \qquad
 \mathcal L_{\mathrm{int}}=-ϙ\,\bar\psi\gamma_\mu A_\mu Q\psi ,
 $$
-and the split is not a choice: any term quadratic in the fields belongs to the propagator and any term with three or more belongs to a vertex. The abelian sector has exactly one term of the second kind, so the rules are short. The photon line is the inverse of the quadratic Maxwell operator, with $\xi$ the gauge parameter and physical amplitudes $\xi$-independent when the external photons are transverse and the current conserved, and the fermion line is the inverse of the free Dirac operator, $S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon}$. The vertex is $-iϙ\gamma_\mu Q$, with $Q$ the charge matrix and the same $ϙ$ that sits in the derivative; in the units the density slot prints it is $-i\frac{2\piϙ}{h}\gamma_\mu Q$, the same rule with the quantum restored. The factor follows from the exponent $i(2\pi/h)S$: first order brings $i(2\pi/h)\mathcal L_{\mathrm{int}}$, whose $i$ and minus sign give the $-i$, and three functional derivatives leave the coefficient. Nothing else in the density is cubic, and the coupling sits in the derivative once, so the vertex is one number times one matrix rather than one per leg. The external legs are the on-shell solutions of the free equations — $u$, $\bar u$, $v$, $\bar v$, $\epsilon_\mu$ — so the $S$-matrix is their amputated product; every closed fermion loop and every exchange of two fermion lines carries $-1$, the anticommutator's sign, and the second matters for Møller and Bhabha.
+and the split is not a choice: any term quadratic in the fields belongs to the propagator and any term with three or more belongs to a vertex. The abelian sector has exactly one term of the second kind, so the rules are short. The photon line is the inverse of the quadratic Maxwell operator, with $\xi$ the gauge parameter and physical amplitudes $\xi$-independent when the external photons are transverse and the current conserved, and the fermion line is the inverse of the free Dirac operator, $S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon}$. The vertex is $-iϙ\gamma_\mu Q$, with $Q$ the charge matrix and the same $ϙ$ that sits in the derivative; in the units the density slot prints it is $-i\,2\piϙ\gamma_\mu Q$, the same rule with the angle's $2\pi$ explicit. The factor follows from the exponent $i\,2\pi S$: first order brings $i\,2\pi\mathcal L_{\mathrm{int}}$, whose $i$ and minus sign give the $-i$, and three functional derivatives leave the coefficient. Nothing else in the density is cubic, and the coupling sits in the derivative once, so the vertex is one number times one matrix rather than one per leg. The external legs are the on-shell solutions of the free equations — $u$, $\bar u$, $v$, $\bar v$, $\epsilon_\mu$ — so the $S$-matrix is their amputated product; every closed fermion loop and every exchange of two fermion lines carries $-1$, the anticommutator's sign, and the second matters for Møller and Bhabha.
 
 ### 2. External legs, spin sums and the trace table
 
@@ -62,13 +64,13 @@ the last equality using $t=-s(1-\cos\theta)/2$ and $u=-s(1+\cos\theta)/2$, so th
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
 \qquad
-\sigma=\frac{4\pi\alpha^{2}}{3s}=\frac{86.8\ \mathrm{nb}}{s/[\mathrm{GeV}^{2}]},
+\sigma=\frac{4\pi\alpha^{2}}{3s},
 $$
 and the total into all charged species multiplies by $\sum_fQ_f^{2}=14/3$, giving $56\pi\alpha^{2}/(9s)$.
 
 ### 5. The five amplitudes and crossing
 
-Compton, $\gamma e^{-}\to\gamma e^{-}$, is the $s$- and $u$-channel fermion exchange; its spin-summed square is Klein–Nishina, reducing at low energy to the Thomson value $\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=ϙ^{2}/(4\pi m)=\alpha/m=2.82$ fm and $\sigma_{\mathrm T}=0.665$ b. Bhabha, $e^{+}e^{-}\to e^{+}e^{-}$, is the $s$-channel annihilation and the $t$-channel exchange with a relative sign, the $1/t$ the forward peak. Møller, $e^{-}e^{-}\to e^{-}e^{-}$, is the $t$- and $u$-channel exchange with the relative minus of two identical fermions, which reverses the sign of the interference term. Coulomb, $e^{-}Z\to e^{-}Z$, is the $t$-channel photon exchange in the static limit, whose non-relativistic reduction is Rutherford's formula $\mathrm d\sigma/\mathrm d\Omega=(Z\alpha)^{2}/(16E_{\mathrm{kin}}^{2}\sin^{4}(\theta/2))$, multiplied for a spin-$\tfrac12$ electron by the Mott factor $1-v^{2}\sin^{2}(\theta/2)$. Annihilation, $e^{+}e^{-}\to\gamma\gamma$, is the $t$- and $u$-channel fermion exchange, the crossing of Compton, with threshold $\sqrt s\geq2m$.
+Compton, $\gamma e^{-}\to\gamma e^{-}$, is the $s$- and $u$-channel fermion exchange; its spin-summed square is Klein–Nishina, reducing at low energy to the Thomson value $\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=ϙ^{2}/(4\pi m)=\alpha/m=6.96\times10^{19}$ and $\sigma_{\mathrm T}=4.05\times10^{40}$. Bhabha, $e^{+}e^{-}\to e^{+}e^{-}$, is the $s$-channel annihilation and the $t$-channel exchange with a relative sign, the $1/t$ the forward peak. Møller, $e^{-}e^{-}\to e^{-}e^{-}$, is the $t$- and $u$-channel exchange with the relative minus of two identical fermions, which reverses the sign of the interference term. Coulomb, $e^{-}Z\to e^{-}Z$, is the $t$-channel photon exchange in the static limit, whose non-relativistic reduction is Rutherford's formula $\mathrm d\sigma/\mathrm d\Omega=(Z\alpha)^{2}/(16E_{\mathrm{kin}}^{2}\sin^{4}(\theta/2))$, multiplied for a spin-$\tfrac12$ electron by the Mott factor $1-v^{2}\sin^{2}(\theta/2)$. Annihilation, $e^{+}e^{-}\to\gamma\gamma$, is the $t$- and $u$-channel fermion exchange, the crossing of Compton, with threshold $\sqrt s\geq2m$.
 
 The invariants obey $s+t+u=\sum_im_i^{2}$, zero in the massless limit, and the five processes are one function of the three. Crossing replaces an outgoing momentum $p$ by an incoming $-p$ and flips $u\leftrightarrow v$: the amplitude does not change, only the region of the Mandelstam plane, so one computation produces four processes.
 
@@ -80,10 +82,10 @@ The invariants obey $s+t+u=\sum_im_i^{2}$, zero in the massless limit, and the f
 
 ## Five-Sentence Summary
 
-1. Two propagators and one vertex — plus the scalar's two — are read off the density's quadratic and cubic parts, and restoring the quantum multiplies each vertex by $2\pi/h$.
+1. Two propagators and one vertex — plus the scalar's two — are read off the density's quadratic and cubic parts, and the angle's $2\pi$ multiplies each vertex.
 2. The photon propagator carries $\xi$, the fermion propagator is the Dirac inverse, and the vertex is $-iϙ\gamma_\mu Q$.
 3. External legs are $u,\bar u,v,\bar v,\epsilon$; the spin sums give Dirac traces, the trace table and tree $g=2$.
-4. The worked $e^{+}e^{-}\to\mu^{+}\mu^{-}$ amplitude gives $\overline{\lvert\mathcal M\rvert^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and $\sigma=4\pi\alpha^{2}/(3s)=86.8\ \mathrm{nb}/(s/[\mathrm{GeV}^{2}])$, times $14/3$ for all species.
+4. The worked $e^{+}e^{-}\to\mu^{+}\mu^{-}$ amplitude gives $\overline{\lvert\mathcal M\rvert^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and $\sigma=4\pi\alpha^{2}/(3s)$, times $14/3$ for all species.
 5. Compton, Bhabha, Møller, Coulomb and pair annihilation are two diagrams each, one analytic function of $s,t,u$ under crossing, and the rules contain no loop.
 
 ## One-Sentence Version

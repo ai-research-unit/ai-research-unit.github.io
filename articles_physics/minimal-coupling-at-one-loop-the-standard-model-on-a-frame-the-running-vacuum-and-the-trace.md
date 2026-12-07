@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/minimal-coupling-at-one-loop-the-standard-model-on-a-frame-the-running-vacuum-and-the-trace_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** [The companion article](minimal-coupling-and-the-total-action-with-the-standard-model.html) puts the Standard Model on a frame at tree level and ends with a list of what the substitution does not fix: four curvature couplings and one ambiguity, and the sharpest of the four is $\xi R\,\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$, the one number on which the article's whole physical claim turns — that the stress–energy tensor of the Standard Model is not a well-defined object until $\xi$ is named. This article writes the next term of the effective action. What happens to that ledger when the frame is quantised, what does the one-loop determinant do to $\xi$, and what happens to the vacuum when the curvature is allowed to act on the only field that has a background?
@@ -11,7 +13,7 @@
 
 $$
 \boxed{\;\Gamma[\digamma_{\mathrm{met}},\Xi_{\mathrm{Hig}},A,\tilde\Xi]
-=S+\frac{h}{2\pi}\,\Gamma_{1}+\cdots,
+=S+\frac{1}{2\pi}\,\Gamma_{1}+\cdots,
 \qquad
 \Gamma_{1}=\tfrac12\operatorname{STr}\ln\frac{S^{(2)}[\digamma_{\mathrm{met}},\Xi_{\mathrm{Hig}}]}{\mu^{2}}\;}
 $$
@@ -80,7 +82,7 @@ $$
 
 at which point the electroweak symmetry is restored by the curvature alone. For $\xi>0$ the restoration needs $R>0$ — a de Sitter frame — and for $\xi<0$ an anti-de Sitter one; which sign does it is the sign of the same coefficient inflation wants large and positive.
 
-**The two ends, with numbers.** Today's curvature is of order $H_{0}^{2}\sim\left(10^{-33}\ \mathrm{eV}\right)^{2}$, so $\xi R\lesssim10^{-66}\ \mathrm{eV^{2}}$ against $\lambda v^{2}\approx7.8\times10^{3}\ \mathrm{GeV^{2}}$: a relative shift of $10^{-88}$, which is not a small correction but a zero. At inflation, with $H\sim10^{14}\ \mathrm{GeV}$ and the $\xi\sim10^{4}$ the parent article records, $\xi R\sim\left(10^{16}\ \mathrm{GeV}\right)^{2}$ against the same denominator, so $\delta v^{2}/v^{2}\sim-10^{28}$: the linearised relation is not merely inaccurate there, it has no domain. The effect is therefore exact in the middle and unusable at both ends, and the article states both rather than quoting the middle as if it were the whole.
+**The two ends, with numbers.** Today's curvature is of order $H_{0}^{2}\sim\left(3.27\times10^{-62}\right)^{2}$, so $\xi R\lesssim1.07\times10^{-123}$ against $\lambda v^{2}\approx8.33\times10^{-36}$: a relative shift of $1.3\times10^{-88}$, which is not a small correction but a zero. At inflation, with $H\sim3.27\times10^{-6}$ and the $\xi\sim10^{4}$ the parent article records, $\xi R\sim\left(3.27\times10^{-4}\right)^{2}$ against the same denominator, so $\delta v^{2}/v^{2}\sim-10^{28}$: the linearised relation is not merely inaccurate there, it has no domain. The effect is therefore exact in the middle and unusable at both ends, and the article states both rather than quoting the middle as if it were the whole.
 
 **What this does to the parent's vacuum-energy row.** The parent article notes that below VR the Higgs minimum has $\langle V\rangle<0$, so the broken vacuum carries a definite negative classical energy. On a frame that number is $\langle V\rangle=-\frac{\lambda}{4}v^{4}(R)$, and it is a function of the local curvature — so the "definite classical term" the parent counts against the zero-point sum is itself curvature-dependent, and its curvature-dependence is a contribution to the effective cosmological constant of the same kind as the tree-level $\xi$ ambiguity. The two are the same freedom seen twice: on a frame, a non-minimal coupling and a vacuum energy cannot be varied independently, because the first moves the second.
 
@@ -126,7 +128,7 @@ and the constant is the trace normalisation's. The article quotes the structure 
 | term | what it is | coefficient | size |
 |---|---|---|---|
 | $-\left(\partial H\right)^{2}\left(6\xi-1\right)-4V-\sum_{f}m_{f}\bar{\tilde\Xi}_{f}\tilde\Xi_{f}$ | the classical trace | $\xi$, the potential's, the Yukawas' | the parent article's display |
-| $-\frac{b_{0}g_{s}^{2}}{32\pi^{2}}G^{2}$ | the QCD anomaly | $b_{0}=9$ at $1\ \mathrm{GeV}$ | $0.673$ of the gauge density |
+| $-\frac{b_{0}g_{s}^{2}}{32\pi^{2}}G^{2}$ | the QCD anomaly | $b_{0}=9$ at $3.27\times10^{-23}$ | $0.673$ of the gauge density |
 | $\frac{1}{(4\pi)^{2}}\left(c\,W^{2}-a\,E_{4}\right)$ | the Weyl anomaly | $a=\frac{418}{45}$, $c=\frac{49}{30}$ | purely geometric |
 | $\beta_{\xi}R\,H^{\dagger}H$ | the $\xi$ coupling's flow | the beta above | on a frame only |
 
@@ -146,7 +148,7 @@ with the additions being $4$ for the doublet's real components, $8\times11=88$ a
 | --- | --- | --- |
 | $a$ | $\frac{418}{45}\approx9.29$ | $11$ |
 | $c$ | $\frac{49}{30}\approx1.63$ | $\frac{11}{6}\approx1.83$ |
-| gauge anomaly | $0.673$ at $1\ \mathrm{GeV}$; $0.144$ at $M_{Z}$ | $0.1048$ at $M_{X}$ |
+| gauge anomaly | $0.673$ at $3.27\times10^{-23}$; $0.144$ at $M_{Z}$ | $0.1048$ at $M_{X}$ |
 | $\beta_{\xi}$'s factor | one $\xi$, one factor $\left(\xi-\frac16\right)$ | three $\xi$'s, the same factor per channel |
 | what the trace sees at the vacuum | $-4V$ plus the anomalies | $cW^{2}-aE_{4}$ alone |
 
@@ -156,7 +158,7 @@ The last row is the phase distinction read at one loop, and it sharpens the pare
 
 ## The Vacuum Energy, and the Number Behind the Table
 
-**What the parent estimated.** The parent article tabulates the zero-point excess against the measured $\rho_{\Lambda}c^{2}=2.54\times10^{-47}\ \mathrm{GeV^{4}}$ at three cutoffs: $5.5\times10^{120}$ at the Planck scale, $9.1\times10^{53}$ at the electroweak scale, $4.0\times10^{41}$ at the QCD scale. Those are quartic-divergence estimates, and the article says so: the dependence on the cutoff is the point.
+**What the parent estimated.** The parent article tabulates the zero-point excess against the measured $\rho_{\Lambda}c^{2}=2.90\times10^{-125}$ at three cutoffs: $5.5\times10^{120}$ at the Planck scale, $9.1\times10^{53}$ at the electroweak scale, $4.0\times10^{41}$ at the QCD scale. Those are quartic-divergence estimates, and the article says so: the dependence on the cutoff is the point.
 
 **What the determinant gives instead.** With the quartic divergence absorbed by $\Lambda$ and the quadratic one by $1/G$ — the same two absorptions the primordial article records — the finite remainder is
 
@@ -166,12 +168,12 @@ $$
 
 with $E_{i}=m_{i}c^{2}$ the rest energy of field $i$. Written on the rest energy, every factor inside the bracket and every power of the prefactor is an energy, which is what the display needs; written on the mass alone it would be a statement that $c=1$.
 
-and the sum is dominated by the heaviest field, which is the top: $n_{t}=12$ for colour times spin, with rest energy $E_{t}=m_{t}c^{2}=173\ \mathrm{GeV}$ — the mass itself is $m_{t}=3.08\times10^{-25}\ \mathrm{kg}$ — and with the logarithm of order one,
+and the sum is dominated by the heaviest field, which is the top: $n_{t}=12$ for colour times spin, with rest energy $E_{t}=m_{t}c^{2}=5.65\times10^{-18}$ — the mass itself is $m_{t}=5.65\times10^{-18}$ — and with the logarithm of order one,
 
 $$
-\rho_{\Lambda}^{(1)}\approx\frac{12}{64\pi^{2}}\left(173\right)^{4}\approx1.7\times10^{7}\ \mathrm{GeV^{4}},
+\rho_{\Lambda}^{(1)}\approx\frac{12}{64\pi^{2}}\left(5.65\times10^{-18}\right)^{4}\approx1.94\times10^{-71},
 \qquad
-\frac{\rho_{\Lambda}^{(1)}}{\rho_{\Lambda}^{\mathrm{meas}}}\approx6.8\times10^{53},
+\frac{\rho_{\Lambda}^{(1)}}{\rho_{\Lambda}^{\mathrm{meas}}}\approx6.7\times10^{53},
 $$
 
 **The comparison with the parent's row, and what it means.** The parent's electroweak row is $9.1\times10^{53}$ and this article's finite sum is $6.8\times10^{53}$: the same number to within the cutoff ambiguity that produced the first. The agreement is not a derivation of the quartic estimate — the two are different objects, one a divergence and one a finite part — but it is why the estimate is quoted, and it is the sense in which "the vacuum energy is fifty-odd orders too large" is a statement about the spectrum and not about a regulator.
@@ -202,7 +204,7 @@ The pattern is the primordial article's: everything structural survives, and eve
 5. **$a=\frac{418}{45}$**: $4+88+744=836$ and $836/90=\frac{418}{45}$, exact — in the corpus's $\frac{1}{90}$ normalisation, which is four times Duff's $\frac{1}{360}$, so the literature's $a$ for this content is $\frac{209}{90}$ and $a/c$ is the same either way. $\checkmark$
 6. **$c=\frac{49}{30}$**: $4+48+144=196$ and $196/120=\frac{49}{30}$, exact. $\checkmark$
 7. **The beta function vanishes at the conformal point**: $\beta_{\xi}\propto\left(\xi-\frac16\right)$, so $\beta_{\xi}\left(\frac16\right)=0$. $\checkmark$
-8. **The vacuum-energy number**: $\frac{12}{64\pi^{2}}\left(173\right)^{4}=1.7\times10^{7}\ \mathrm{GeV^{4}}$ with the bracket $\left(\ln\left(E_{t}^{2}/\mu^{2}\right)-\frac32\right)$ at one, and $1.7\times10^{7}/2.5\times10^{-47}=6.8\times10^{53}$; the bracket is of order one for any subtraction point within a decade of the top mass or below, and the figure quoted is that convention. $\checkmark$
+8. **The vacuum-energy number**: $\frac{12}{64\pi^{2}}\left(5.65\times10^{-18}\right)^{4}=1.94\times10^{-71}$ with the bracket $\left(\ln\left(E_{t}^{2}/\mu^{2}\right)-\frac32\right)$ at one, and $1.94\times10^{-71}/2.90\times10^{-125}=6.7\times10^{53}$; the bracket is of order one for any subtraction point within a decade of the top mass or below, and the figure quoted is that convention. $\checkmark$
 
 ## Summary
 
@@ -212,7 +214,7 @@ The shift has a critical value, $R_{c}=\lambda v^{2}/\xi$, at which the symmetry
 
 $\xi$ runs with a beta function proportional to $\xi-\frac16$, so the value the classical trace selects is a fixed point of the quantum flow. The Standard Model still does not supply $\xi$; it supplies the statement that $\frac16$ is where a theory stays, and that the flow is logarithmic and slow enough for a large $\xi$ to be a legitimate input at both ends.
 
-The trace on a frame is four kinds of term, of which the geometric one is $a=\frac{418}{45}$, $c=\frac{49}{30}$ by addition over the content; and the vacuum energy, with its two divergences absorbed by $\Lambda$ and $1/G$, leaves the top quark's $1.7\times10^{7}\ \mathrm{GeV^{4}}$, which is the number behind the parent's electroweak row. The four curvature couplings the parent article lists as free are free in value and fixed in flow — which is the exact sense in which they are parameters of the theory, and the exact sense in which the theory is not finished.
+The trace on a frame is four kinds of term, of which the geometric one is $a=\frac{418}{45}$, $c=\frac{49}{30}$ by addition over the content; and the vacuum energy, with its two divergences absorbed by $\Lambda$ and $1/G$, leaves the top quark's $1.94\times10^{-71}$, which is the number behind the parent's electroweak row. The four curvature couplings the parent article lists as free are free in value and fixed in flow — which is the exact sense in which they are parameters of the theory, and the exact sense in which the theory is not finished.
 
 ## Summary of Notation
 
@@ -225,7 +227,7 @@ The trace on a frame is four kinds of term, of which the geometric one is $a=\fr
 | $m_{h}^{2}$, $M_{W}^{2}$, $m_{f}$ | $2\lambda v^{2}(R)$, $g^{2}v^{2}(R)/4$, $y_{f}v(R)/\sqrt2$ |
 | $\zeta$ | the gauge parameter; cancels between Goldstones and ghosts at every $R$ |
 | $a$, $c$ | Weyl-anomaly coefficients, $\frac{418}{45}$ and $\frac{49}{30}$ for this content |
-| $b_{0}$ | $9$ at $1\ \mathrm{GeV}$; the QCD anomaly's coefficient, $0.673$ |
+| $b_{0}$ | $9$ at $3.27\times10^{-23}$; the QCD anomaly's coefficient, $0.673$ |
 | $\mu$ | subtraction point of the determinant; not the Higgs mass parameter |
 
 ## Further Reading

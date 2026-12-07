@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The short-wavelength corner prints $Z\alpha=7.3\times10^{-3}$ and the non-relativistic corner prints its square. The two coincide only because a Coulomb problem makes the action's curvature and the carrier's velocity equal at the ground-state radius. In any other potential one symbol is read as two coordinates.
 
 $$
@@ -22,14 +24,14 @@ $Z\alpha$ is the Coulomb vertex strength, it is $v$ for the ground-state orbit, 
 ### 2. The action's gradient is the momentum
 
 For a stationary state $S=-Et+W(\mathbf x)$ and $\nabla W=\mathbf p$. The short-wavelength parameter is
-$\varepsilon(r)=p(r)/(m_ec)$. In Coulomb, the virial theorem gives $p^{2}=m_eZ\alpha\hbar c/r$, so
+$\varepsilon(r)=p(r)/(m_ec)$. In Coulomb, the virial theorem gives $p^{2}=m_eZ\alpha c/(2\pi r)$, so
 $\varepsilon=\sqrt{Z\alpha\lambda_C/r}$. The gradient is local and state-dependent, while the coupling is
 global and the same for every state: one is a function of position, the other a property of the vertex.
 
 ### 3. The Coulomb potential fixes the radius
 
 With $a_0=\lambda_C/(Z\alpha)$, the radius $r=a_0/Z$ gives $\varepsilon=Z\alpha$. The same radius gives
-$v=Z\alpha$ from $m_ev^{2}/r=Z\alpha\hbar c/r^{2}$. The equality is the virial theorem plus the
+$v=Z\alpha$ from $m_ev^{2}/r=Z\alpha c/(2\pi r^{2})$. The equality is the virial theorem plus the
 definition of $a_0$. The work is done by the virial theorem: for $V\propto r^{k}$ the momentum scales as
 $p^{2}\propto r^{k}$, and only $k=-1$ makes $p$ fall as $1/\sqrt{r}$ from $Z\alpha$ at the Bohr radius.
 

@@ -3,9 +3,11 @@
 ----> <a href="../articles_physics_simplified/the-proton-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
-The proton is the stable charged baryon: spin-$\tfrac{1}{2}$, electric charge $+1$ in units of the elementary charge, mass $1.6726\times10^{-27}$ kg, and a composite of three quarks bound by the strong interaction. In the biquaternion framework of these articles it can be placed as a massive spin-$\tfrac{1}{2}$ Dirac field, and the purpose of this article is to separate, as the corpus's discipline requires, what the framework's own structure says about it from what is imported from standard physics.
+The proton is the stable charged baryon: spin-$\tfrac{1}{2}$, electric charge $+1$ in units of the elementary charge, mass $3.066\times10^{-20}$, and a composite of three quarks bound by the strong interaction. In the biquaternion framework of these articles it can be placed as a massive spin-$\tfrac{1}{2}$ Dirac field, and the purpose of this article is to separate, as the corpus's discipline requires, what the framework's own structure says about it from what is imported from standard physics.
 
 The framework is a research programme, not a completed theory, and three of its existing results bear directly on any claim about the proton.
 
@@ -53,7 +55,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_{m_p}\,\tilde{Ξ}_{R},
 $$
 
-and composing the two lines gives $(\Box_\Phi-4\pi^{2}\nu_{m_p}^{2})\tilde{Ξ}_{L}=0$ and $(\Box_\Phi-4\pi^{2}\nu_{m_p}^{2})\tilde{Ξ}_{R}=0$. Here $1/(2\pi\nu_{m_p})=\frac{h}{2\pi m_pc}$ is the mass length.
+and composing the two lines gives $(\Box_\Phi-4\pi^{2}\nu_{m_p}^{2})\tilde{Ξ}_{L}=0$ and $(\Box_\Phi-4\pi^{2}\nu_{m_p}^{2})\tilde{Ξ}_{R}=0$. Here $1/(2\pi\nu_{m_p})=1/(2\pi m_pc)$ is the mass length.
 
 The two lines act on the element and contain no matrix generator. What the reading on one element adds is the charge and the bilinears, which are read on the element. The algebra carries the mass term and the mass shell, and the two readings are related by a change of carrier, not by a change of physics.
 
@@ -70,7 +72,7 @@ The two lines act on the element and contain no matrix generator. What the readi
 
 **The mass term is structural; the mass value is not.** The proton mass appears exactly once, as the reciprocal length $\nu_{m_p}$ in the linear term that relates the two parts, $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_p}\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_{m_p}\tilde{Ξ}_{R}$; it is the only mass term in the free equation. The algebra's real structure $\flat=-{}^{*}$ is a different object: for $\tilde{Ξ}=\tilde{Ξ}_{+}+\tilde{Ξ}_{-}$ with $\tilde{Ξ}_{\pm}\in\mathbb{B}_{\Psi}\cup\mathbb{B}_{\Phi}$ one has $\tilde{Ξ}^{\flat}=-\tilde{Ξ}_{+}+\tilde{Ξ}_{-}$, so $\flat$ acts as $+1$ on the material part and $-1$ on the informational part.
 
-The value $m_p=1.6726\times10^{-27}$ kg, is not a consequence of the algebra or of the equation. It is a parameter, and the framework is scale-free until it is supplied. Equivalently, the free field lies on the mass shell
+The value $m_p=3.066\times10^{-20}$, is not a consequence of the algebra or of the equation. It is a parameter, and the framework is scale-free until it is supplied. Equivalently, the free field lies on the mass shell
 
 $$
 \tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m_p^2c^2,
@@ -103,12 +105,12 @@ $$
 a derived form: $Ϙ=ϙ_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+ϙ_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$, the two chirality states at the axis of the previous section. The element $Ϙ$ is Hermitian, and it is central only in the vector-like case $ϙ_L=ϙ_R$, where the action is also a left multiplication. The covariant derivative carries it,
 
 $$
-D_{\imath}\tilde{Ξ}=\frac{\partial\tilde{Ξ}}{\partial R_{\imath}}+\frac{2\pi i}{h}A_{\imath}\,\tilde{Ξ}Ϙ .
+D_{\imath}\tilde{Ξ}=\frac{\partial\tilde{Ξ}}{\partial R_{\imath}}+2\pi i A_{\imath}\,\tilde{Ξ}Ϙ .
 $$
 
 The framework's own abelian structure — the one drawn from the central line $\mathbb{B}_{C}$ — is the specialization $ϙ_L=ϙ_R$: a central phase multiplies the two values alike, so it is vector-like by construction, and an axial coupling would have to sit outside the centre.
 
-Two structural facts about $Ϙ$ are inherited from the chiral-fermion article and are used here. First, $Ϙ$ is Hermitian and diagonal in the two values: it commutes with the chirality basis operator $\Gamma=-iR_{\vec e_z}$, and it acts on the L value by $ϙ_L$ and on the R value by $ϙ_R$. Second, the **mass selection rule**. The mass term is the only term of the free pair that links the two values, so it is the only place where the two charges meet. Under a local transformation the L value picks up the phase $\exp(i\theta_{\mathrm{cph},L})$ and the R value the phase $\exp(i\theta_{\mathrm{cph},R})$; with $\theta_{\mathrm{cph},L}=\frac{2\pi ϙ_{L}\digamma_{\mathrm{cph}}}{h}$ and $\theta_{\mathrm{cph},R}=\frac{2\pi ϙ_{R}\digamma_{\mathrm{cph}}}{h}$ real because the charges and the parameter are real; the derivative terms are made covariant by the transformed potential, but the mass term $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_p}\tilde{Ξ}_{L}$ then carries one phase on each side, so it is invariant for every real phase function $\digamma_{\mathrm{cph}}$ **if and only if** $ϙ_R=ϙ_L$. A framework fermion that carries a mass is thus *forced* to be vector-like, and its charge element collapses to the central element,
+Two structural facts about $Ϙ$ are inherited from the chiral-fermion article and are used here. First, $Ϙ$ is Hermitian and diagonal in the two values: it commutes with the chirality basis operator $\Gamma=-iR_{\vec e_z}$, and it acts on the L value by $ϙ_L$ and on the R value by $ϙ_R$. Second, the **mass selection rule**. The mass term is the only term of the free pair that links the two values, so it is the only place where the two charges meet. Under a local transformation the L value picks up the phase $\exp(i\theta_{\mathrm{cph},L})$ and the R value the phase $\exp(i\theta_{\mathrm{cph},R})$; with $\theta_{\mathrm{cph},L}=2\pi ϙ_{L}\digamma_{\mathrm{cph}}$ and $\theta_{\mathrm{cph},R}=2\pi ϙ_{R}\digamma_{\mathrm{cph}}$ real because the charges and the parameter are real; the derivative terms are made covariant by the transformed potential, but the mass term $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_{m_p}\tilde{Ξ}_{L}$ then carries one phase on each side, so it is invariant for every real phase function $\digamma_{\mathrm{cph}}$ **if and only if** $ϙ_R=ϙ_L$. A framework fermion that carries a mass is thus *forced* to be vector-like, and its charge element collapses to the central element,
 
 $$
 \boxed{\;ϙ_L=ϙ_R=ϙ
@@ -212,7 +214,7 @@ The proton is not an elementary field in nature; it is a bound state. Nothing in
 
 **No bound-state structure.** The framework has no two-body or many-body bound-state formalism on which a baryon could be built, and no action, measure or invariant regulator of the kind the QCD article names as prerequisites. The proton must therefore be represented as an *effective* elementary spin-$\tfrac12$ field, with all composite physics absorbed into imported parameters.
 
-The consequence is that the proton's compositeness — the reason its mass is $1.673\times10^{-27}$ kg rather than a Lagrangian parameter, the reason its magnetic moment is not the Dirac value, and the reason its charge is an integer — is entirely outside the framework. The framework can describe the effective proton; it cannot explain why there is one.
+The consequence is that the proton's compositeness — the reason its mass is $3.07\times10^{-20}$ rather than a Lagrangian parameter, the reason its magnetic moment is not the Dirac value, and the reason its charge is an integer — is entirely outside the framework. The framework can describe the effective proton; it cannot explain why there is one.
 
 ## Spin, Statistics and the Magnetic Moment
 
@@ -336,7 +338,7 @@ On the sharpest available test, the framework's charge gives $+1$ for the proton
 
 It was also shown that the electric charge cannot be carried by the non-abelian factor: the $\mathrm{SU}(2)$ generators $T_a=\tfrac12\vec e_a$ have square $-\tfrac14e_t$ and purely imaginary values $\pm\tfrac i2$, and their Hermitian partners $iT_a$ have square $+\tfrac14e_t$ and half-integer values $\pm\tfrac12$, so neither can be the proton's integer electric charge. The charge lives on the central line $\mathbb{B}_{C}$. This settles the "which generator" question within the present construction.
 
-What the framework does not supply is everything that makes the proton a proton. There is no strong group — the compact algebra inside $\mathbb{B}$ is at most $\mathfrak{u}(2)$, of real dimension $4$, and every carrier of $\mathbb{B}$ has even complex dimension, so no triplet exists. There is no confinement mechanism, no triplet carrier, no quark content, no bound-state formalism, and no baryon number. The proton's mass $1.6726\times10^{-27}$ kg, its charge $+1$, the equality of its charge magnitude with the electron's, the integrality of that charge, its quark content, and its anomalous magnetic moment $g_p\approx5.586$ are all imports from standard physics. The framework represents an effective elementary proton; it does not derive one, and it cannot explain why the effective object exists.
+What the framework does not supply is everything that makes the proton a proton. There is no strong group — the compact algebra inside $\mathbb{B}$ is at most $\mathfrak{u}(2)$, of real dimension $4$, and every carrier of $\mathbb{B}$ has even complex dimension, so no triplet exists. There is no confinement mechanism, no triplet carrier, no quark content, no bound-state formalism, and no baryon number. The proton's mass $3.066\times10^{-20}$, its charge $+1$, the equality of its charge magnitude with the electron's, the integrality of that charge, its quark content, and its anomalous magnetic moment $g_p\approx5.586$ are all imports from standard physics. The framework represents an effective elementary proton; it does not derive one, and it cannot explain why the effective object exists.
 
 ## Summary of Notation
 
@@ -353,7 +355,7 @@ What the framework does not supply is everything that makes the proton a proton.
 | $\tilde{Ξ}^{\flat}=-\tilde{Ξ}^*$ | The algebra's real structure |
 | $\tilde\Pi_{\mathrm{id},\pm}(\vec e_z)$ | The two chirality states at the axis; $\tilde\Pi_{\mathrm{id},+}$ the L state, $\tilde\Pi_{\mathrm{id},-}$ the R state |
 | $Ϙ=\tfrac{ϙ_L+ϙ_R}{2}e_t+\tfrac{i}{2}(ϙ_L-ϙ_R)\vec e_z=ϙ_L\tilde\Pi_{\mathrm{id},+}(\vec e_z)+ϙ_R\tilde\Pi_{\mathrm{id},-}(\vec e_z)$ | The charge element, in $\mathbb{B}_{\Psi}$; the charge is the right multiplication by it |
-| $D_{\imath}\tilde{Ξ}=\partial\tilde{Ξ}/\partial R_{\imath}+\frac{2\pi i}{h}A_{\imath}\tilde{Ξ}Ϙ$ | Covariant derivative of the chiral charge |
+| $D_{\imath}\tilde{Ξ}=\partial\tilde{Ξ}/\partial R_{\imath}+2\pi i A_{\imath}\tilde{Ξ}Ϙ$ | Covariant derivative of the chiral charge |
 | $ϙ_L, ϙ_R$ | Chiral couplings (real parameters); a massive field forces $ϙ_L=ϙ_R$ |
 | $Ϙ=ϙ\,e_t$, $ϙ_p=+1$ | Vector-like charge element; the proton's value (inserted, not derived) |
 | $m_p$ | Proton mass (a parameter) |
@@ -378,7 +380,7 @@ What the framework does not supply is everything that makes the proton a proton.
 - [The Spin–Statistics Theorem in Biquaternionic Form](the-spin-statistics-theorem-in-biquaternionic-form.html) — half-integer weights as native to the algebra, and the sense in which the spin–statistics theorem is transcribed rather than derived.
 - [The Spinor Module in Biquaternionic Form and Its Lorentz Action](the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html) — the two values of the field and the Lorentz action that fixes the spin-$\tfrac12$ content.
 - [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html) — the abelian symmetry group as the $*$-unitary part of the centre, on which the electric-charge identification rests.
-- [Angular Momentum and Spin in Biquaternionic Form](addition-of-angular-momenta-and-clebsch-gordan-coefficients-in-biquaternionic-form.html) — the spin operators $\tilde{S}_{\Psi,\imath}=\frac{h}{4\pi} i\vec e_{\imath}$ and the state structure used implicitly here.
+- [Angular Momentum and Spin in Biquaternionic Form](addition-of-angular-momenta-and-clebsch-gordan-coefficients-in-biquaternionic-form.html) — the spin operators $\tilde{S}_{\Psi,\imath}=\frac{1}{4\pi} i\vec e_{\imath}$ and the state structure used implicitly here.
 - [The Neutrino and Majorana Fermions in Biquaternionic Form](the-neutrino-and-majorana-fermions-in-biquaternionic-form.html) — the real structure and the Majorana-versus-Dirac interpretation that bears on charge conservation.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html) and [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) — the two sectors, their bases and the normalised Hermitian form, with its trace reading, inherited unchanged.
 - [Operator and Calculus Conventions](operator-and-calculus-conventions.html) — the two first-order equations, the square on each line, and the reading of the massive equation on one element, taken over unchanged.
