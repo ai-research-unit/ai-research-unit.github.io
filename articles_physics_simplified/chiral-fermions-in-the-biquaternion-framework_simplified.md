@@ -113,7 +113,7 @@ Two decompositions are in play and must not be conflated: the value decompositio
 1. Chirality in this framework is a side, read from the pure right multiplier $\xi=-iR_{\mathrm{axf},\vec e_z}$ into the values $L$ and $R$, and Lorentz invariant with or without mass.
 2. A left multiplication keeps the letter and applies one element to both values, so no non-abelian connection can be chiral — the rotor acts on the ideal as one phase and its reciprocal, and the missing object is a second slot, not a matrix.
 3. The centre is scalar, so the canonical abelian group is vector-like, and the only axial action the centre permits locks the charges at $ϙ_R=-ϙ_L$.
-4. A non-central charge element $b=\tfrac{ϙ_L+ϙ_R}{2}e_t-\tfrac{i}{2}(ϙ_R-ϙ_L)\vec e_z$ does give independent charges, with a covariant derivative $D_{\imath}Q=\partial_{\imath}Q+\tfrac{2\pi i}{h}A_{\imath}Qb$ and curvature $\tfrac{2\pi i}{h}F_{\imath\jmath}Qb$.
+4. A non-central charge element $b=\tfrac{ϙ_L+ϙ_R}{2}e_t-\tfrac{i}{2}(ϙ_R-ϙ_L)\vec e_z$ does give independent charges, with a covariant derivative $D_{\imath}Q=\partial_{\imath}Q+2\pi iA_{\imath}Qb$ and curvature $2\pi iF_{\imath\jmath}Qb$.
 5. The mass term is a linear chiral pair, so a bare Dirac mass survives only when $ϙ_L=ϙ_R$ and a chiral fermion is massless in the unbroken phase — the algebraic content of the Higgs requirement — while a chiral symmetry group, the charge values, a physical Majorana mass and empirical contact are all still missing.
 
 ## One-Sentence Version

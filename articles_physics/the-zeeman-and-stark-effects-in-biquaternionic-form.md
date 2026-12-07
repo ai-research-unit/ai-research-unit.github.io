@@ -65,14 +65,14 @@ $$
 
 linear in the field and independent of its direction. The direction $\vec u$ enters only through the two eigenstates $\tilde\Pi_{\mathrm{id},1,2}(\vec u)$: rotating the field rotates the eigenbasis on the Bloch sphere but leaves the two energy levels fixed. This is a clean algebraic statement: a scalar-free Hermitian element of $\mathbb{B}_{\Psi}$ has eigenvalues $\pm|\vec h_\Psi|$, and $|\vec h_\Psi|$ depends on the magnitude of the vector part alone.
 
-For an electron, $\gamma = -\frac{2\pi g_{e}\,\mu_{B}}{h}$ with $g_e\approx2.0023$; the two levels are separated by $\frac{1}{2\pi}|\omega_L| = g_e\mu_B B$. The magnitude of the splitting, and with it the numerical value of the gyromagnetic ratio, is external data: the algebra supplies the two-dimensional spectral structure and the isotropy, not the value of $\gamma$. The spin g-factor close to 2 is a relativistic (Dirac) result and belongs to the relativistic companion series; the orbital g-factor and the Landé factor for coupled $L$–$S$ systems belong to the companion article *Angular Momentum and Spin in Biquaternionic Form*.
+For an electron, $\gamma = -2\pi g_{e}\,\mu_{B}$ with $g_e\approx2.0023$; the two levels are separated by $\frac{1}{2\pi}|\omega_L| = g_e\mu_B B$. The magnitude of the splitting, and with it the numerical value of the gyromagnetic ratio, is external data: the algebra supplies the two-dimensional spectral structure and the isotropy, not the value of $\gamma$. The spin g-factor close to 2 is a relativistic (Dirac) result and belongs to the relativistic companion series; the orbital g-factor and the Landé factor for coupled $L$–$S$ systems belong to the companion article *Angular Momentum and Spin in Biquaternionic Form*.
 
 ### The g-Tensor and Anisotropy
 
 For a spin in a crystal or on a molecule, the magnetic coupling need not be isotropic: the response of the moment to the field is a tensor rather than a number. The most general linear coupling of a spin-1/2 to a magnetic field is
 
 $$
-\tilde{H}_{\Psi,Z} =\frac{2\pi \mu_{B}}{h}\,B_i\, g_{ij}\tilde{S}_{\Psi,j},
+\tilde{H}_{\Psi,Z} =2\pi \mu_{B}\,B_i\, g_{ij}\tilde{S}_{\Psi,j},
 $$
 
 where $g_{ij}$ is the **g-tensor**, a real $3\times3$ matrix whose isotropic value is the g-factor $g_e$ of the preceding paragraph. This is still a Hermitian element of $\mathbb{B}_{\Psi}$, of the form $i h_j\vec e_j$ with
@@ -81,7 +81,7 @@ $$
 h_j = \frac{\mu_B}{2}\,g_{ij}B_i,
 $$
 
-so the spectrum is $\pm\tfrac12\mu_B|g\vec B|$ and the Zeeman splitting is $\mu_B|g\vec B|$: the splitting depends on the angle between the field and the principal axes of the g-tensor. In the algebra the anisotropy is the statement that the vector part $\vec h_\Psi$ of the observable is a linear image of the field, and the eigenvalues are still $\pm|\vec h_\Psi|$. The isotropic case $g_{ij} = g_e\delta_{ij}$ reduces to the preceding subsection, where $\tilde{H}_{\Psi,Z} =\frac{2\pi \mu_{B}\,g_{e}\,B\,\tilde{S}_{\Psi,3}}{h}= -\gamma B\tilde{S}_{\Psi,3}$ for $\gamma = -\frac{2\pi g_{e}\,\mu_{B}}{h}$. The g-tensor is measured by electron paramagnetic resonance; the framework supplies the two-dimensional spectral structure and the vector-part formula, and takes the tensor itself as external data.
+so the spectrum is $\pm\tfrac12\mu_B|g\vec B|$ and the Zeeman splitting is $\mu_B|g\vec B|$: the splitting depends on the angle between the field and the principal axes of the g-tensor. In the algebra the anisotropy is the statement that the vector part $\vec h_\Psi$ of the observable is a linear image of the field, and the eigenvalues are still $\pm|\vec h_\Psi|$. The isotropic case $g_{ij} = g_e\delta_{ij}$ reduces to the preceding subsection, where $\tilde{H}_{\Psi,Z} =2\pi \mu_{B}\,g_{e}\,B\,\tilde{S}_{\Psi,3}= -\gamma B\tilde{S}_{\Psi,3}$ for $\gamma = -2\pi g_{e}\,\mu_{B}$. The g-tensor is measured by electron paramagnetic resonance; the framework supplies the two-dimensional spectral structure and the vector-part formula, and takes the tensor itself as external data.
 
 ### Level Crossings and the Field Axis
 

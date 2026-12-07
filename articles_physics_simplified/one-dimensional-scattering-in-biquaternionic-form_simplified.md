@@ -11,7 +11,7 @@
 
 ### 1. Centrality reduces the problem to a scalar envelope
 
-Since $H=h_t(r_x)e_t$ is central, the stationary equation is componentwise the scalar equation $-\frac{1}{8\pi^{2}m}\frac{\mathrm{d}^{2}\xi_{\mathrm{scl}}}{\mathrm{d}x^{2}}+V\xi_{\mathrm{scl}}=E\xi_{\mathrm{scl}}$, and every solution is $\tilde\Xi=\xi_{\mathrm{scl}}\xi$ with $\xi$ a constant module element. The potential does not mix the components; the module factor is a fixed vector carried through. On each interval of constant $V$ the solution is $\xi_{\mathrm{scl},j}=A_j\exp(ik_{\Phi,j}x)+B_j\exp(-ik_{\Phi,j}x)$, so a piecewise-constant potential is a linear algebra problem in the coefficient vectors $(A_j,B_j)$. For $E<V_j$ the wave number is imaginary, an evanescent wave with decay constant $\nu_{\Phi,\mathrm{ev},j}=\frac{\sqrt{2m(V_j-E)}}{h}$.
+Since $H=h_t(r_x)e_t$ is central, the stationary equation is componentwise the scalar equation $-\frac{1}{8\pi^{2}m}\frac{\mathrm{d}^{2}\xi_{\mathrm{scl}}}{\mathrm{d}x^{2}}+V\xi_{\mathrm{scl}}=E\xi_{\mathrm{scl}}$, and every solution is $\tilde\Xi=\xi_{\mathrm{scl}}\xi$ with $\xi$ a constant module element. The potential does not mix the components; the module factor is a fixed vector carried through. On each interval of constant $V$ the solution is $\xi_{\mathrm{scl},j}=A_j\exp(ik_{\Phi,j}x)+B_j\exp(-ik_{\Phi,j}x)$, so a piecewise-constant potential is a linear algebra problem in the coefficient vectors $(A_j,B_j)$. For $E<V_j$ the wave number is imaginary, an evanescent wave with decay constant $\nu_{\Phi,\mathrm{ev},j}=\sqrt{2m(V_j-E)}$.
 
 ### 2. Flux conservation is the $*$-unitarity of $S$
 

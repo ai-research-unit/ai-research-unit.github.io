@@ -60,7 +60,7 @@ $$
 
 a scalar label, equal to the dimension $2s+1$ of the carrier's representation space. A classical vector is a *spin vector* and the continuous $2+1$ parameter a *statistics parameter*; neither is a second definition.
 
-Elementary spinor: an element of a complex two-dimensional space on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta_{\mathrm{cen}}$ about $\vec u$ multiplies it by $\exp\left(-\frac{2\pi i\theta_{\mathrm{cen}}\vec u\cdot\vec S}{h}\right)$. In $\mathbb{B}$ the carrier is a minimal left ideal,
+Elementary spinor: an element of a complex two-dimensional space on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta_{\mathrm{cen}}$ about $\vec u$ multiplies it by $\exp\left(-2\pi i\theta_{\mathrm{cen}}\vec u\cdot\vec S\right)$. In $\mathbb{B}$ the carrier is a minimal left ideal,
 
 $$
 S_\pm(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad \tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12\left(e_t\pm i\vec u\right),

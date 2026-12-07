@@ -47,7 +47,7 @@ $$
 2\pi\nu_{\Phi,j} = \sqrt{\frac{(2\pi)^{2} 2\,m\,(E-V_j)}{h^{2}}},
 $$
 
-with the convention that $\nu_{\Phi,j}$ is imaginary when $E < V_j$ (an evanescent wave, with decay constant $\nu_{\Phi,\mathrm{ev},j} = \frac{\sqrt{2m(V_j-E)}}{h}$), the general solution on the interval $j$ is
+with the convention that $\nu_{\Phi,j}$ is imaginary when $E < V_j$ (an evanescent wave, with decay constant $\nu_{\Phi,\mathrm{ev},j} = \sqrt{2m(V_j-E)}$), the general solution on the interval $j$ is
 
 $$
 \xi_{\mathrm{scl},j}(x) = A_j\,\exp(\,ik_{\Phi,j} x) + B_j\,\exp(-ik_{\Phi,j} x).
@@ -163,7 +163,7 @@ Unitarity of $S$ is thus the algebraic form of flux conservation. In the framewo
 
 ### The step
 
-Let $V(x) = 0$ for $x<0$ and $V(x) = V_0$ for $x>0$, with $E>V_0$. The wave vectors are $\nu_{\Phi,1} = \sqrt{2\,\nu_m\,\nu_t^{\prime}}$ and $\nu_{\Phi,2} = \frac{\sqrt{2m(E-V_0)}}{h}$. Continuity of $\xi_{\mathrm{scl}}$ and $\partial\xi_{\mathrm{scl}}/\partial r_x$ at the origin, with the ansatz $\xi_{\mathrm{scl}} = \exp(ik_1x)+r\exp(-ik_1x)$ on the left and $\xi_{\mathrm{scl}} = t\exp(ik_2x)$ on the right, gives
+Let $V(x) = 0$ for $x<0$ and $V(x) = V_0$ for $x>0$, with $E>V_0$. The wave vectors are $\nu_{\Phi,1} = \sqrt{2\,\nu_m\,\nu_t^{\prime}}$ and $\nu_{\Phi,2} = \sqrt{2m(E-V_0)}$. Continuity of $\xi_{\mathrm{scl}}$ and $\partial\xi_{\mathrm{scl}}/\partial r_x$ at the origin, with the ansatz $\xi_{\mathrm{scl}} = \exp(ik_1x)+r\exp(-ik_1x)$ on the left and $\xi_{\mathrm{scl}} = t\exp(ik_2x)$ on the right, gives
 
 $$
 1 + r = t,
@@ -228,7 +228,7 @@ $$
 R = 1 - T\;}.
 $$
 
-For $E>V_0$ the interior wave is oscillatory with $\nu_{\Phi,2} = \frac{\sqrt{2m(E-V_0)}}{h}$, and the same matching gives
+For $E>V_0$ the interior wave is oscillatory with $\nu_{\Phi,2} = \sqrt{2m(E-V_0)}$, and the same matching gives
 
 $$
 T = \left[1 + \frac{V_0^2\,\sin^2(2\pi\nu_{\Phi,2} a)}{4E\,(E-V_0)}\right]^{-1},
@@ -284,7 +284,7 @@ whose wave function $\exp(-2\pi\nu_{\Phi,\mathrm{ev},b}|x|)$ decays in both dire
 
 ### The square well and resonances
 
-Let $V(x) = -V_0$ on $0<x<a$, $V_0>0$, and zero elsewhere, with $E>0$. The interior wave vector is $\nu_{\Phi,2} = \frac{\sqrt{2m(E+V_0)}}{h}$. Matching as for the barrier gives
+Let $V(x) = -V_0$ on $0<x<a$, $V_0>0$, and zero elsewhere, with $E>0$. The interior wave vector is $\nu_{\Phi,2} = \sqrt{2m(E+V_0)}$. Matching as for the barrier gives
 
 $$
 T = \left[1 + \frac{V_0^2\sin^2(2\pi\nu_{\Phi,2}a)}{4E(E+V_0)}\right]^{-1},
@@ -448,8 +448,8 @@ The biquaternion content is that the potential couples only to the scalar slot, 
 | $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong \mathbb{C}^2$ | State module |
 | $H = [-\frac{1}{8\pi^{2}\nu_m}\partial^2/\partial R_x^2 + V(r_x)]e_t$ | Central Hamiltonian |
 | $\tilde{Ξ} = \xi_{\mathrm{scl}}\,\xi$ | Factorised stationary state |
-| $\nu_{\Phi,j} = \frac{\sqrt{2m(E-V_j)}}{h}$ | Wave vector in region $j$; imaginary when $E<V_j$ |
-| $\nu_{\Phi,\mathrm{ev},j} = \frac{\sqrt{2m(V_j-E)}}{h}$ | Decay constant in a forbidden region |
+| $\nu_{\Phi,j} = \sqrt{2m(E-V_j)}$ | Wave vector in region $j$; imaginary when $E<V_j$ |
+| $\nu_{\Phi,\mathrm{ev},j} = \sqrt{2m(V_j-E)}$ | Decay constant in a forbidden region |
 | $J =\frac{c}{4\pi i\nu_m}2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\frac{d\tilde{Ξ}}{dx} - \left(\frac{d\tilde{Ξ}}{dx}\right)^\dagger\tilde{Ξ})$ | One-dimensional current |
 | $J = c\,\nu_{\Phi}/\nu_m(|A|^2-|B|^2)$ | Current for a two-exponential superposition |
 | $\rho = 2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ}) = |\xi_{\mathrm{scl}}|^2$ | Density |

@@ -193,14 +193,18 @@ $$
 $$
 
 $$
-dM=\frac{\kappa}{8\pi G}dA+\Omega\,dJ+\Xi\,dϘ,\qquad
-M=\frac{\kappa A}{4\pi G}+2\Omega J+\Xi\,Ϙ,
+dM=\frac{\kappa}{8\pi}dA+\Omega\,dJ+\Xi\,dϘ,\qquad
+M=\frac{\kappa A}{4\pi}+2\Omega J+\Xi\,Ϙ,
 $$
 
 $$
-T_{\mathrm H}=\frac{h\kappa}{4\pi^{2} ck_B}=\frac{h c^{3}}{16\pi^{2} GMk_B},\qquad
-S=\frac{c^{3}k_BA}{4\frac{h}{2\pi} G}=\frac{k_BA}{4\ell_P^{2}},\qquad \ell_P^{2}=\frac{h G}{2\pi c^{3}}.
+T_{\mathrm H}=\frac{\kappa}{4\pi^{2}}=\frac{1}{16\pi^{2} M},\qquad
+S=\frac{\pi A}{2}.
 $$
+
+The area law's quarter is the $1/(2\pi)$ of the quantum in the denominator, so in these units the
+entropy is $\pi/2$ times the area and not $A/4$.
+
 
 Here $Ϙ$ is the charge in the article's own notation — koppa, chosen so as not to collide with the biquaternion $Q$ — and $\Xi$ is its conjugate potential.
 

@@ -17,7 +17,7 @@ S[\tilde\Xi]=\int d^{n}x\;\mathcal L\bigl(\tilde\Xi,\partial\tilde\Xi\bigr),
 \qquad
 \tilde\Xi_{\mathrm{trf}}(\tilde\Upsilon_\Phi)=\int d^{n}x\;\tilde\Xi(x)\,e^{\,i\tilde\Upsilon_\Phi\cdot x},
 \qquad
-Z[J]=\int\mathcal D\tilde\Xi\;e^{\,\frac{2\pi iS[\tilde\Xi]}{h}+\,i\langle J,\tilde\Xi\rangle}.
+Z[J]=\int\mathcal D\tilde\Xi\;e^{\,2\pi iS[\tilde\Xi]+\,i\langle J,\tilde\Xi\rangle}.
 $$
 
 **The transform carries a subscript and no accent.** The series writes no hat, so the transform of the field is $\tilde\Xi_{\mathrm{trf}}$, the transform of any other glyph carries the same subscript, and the subscript is the only mark that separates the amplitude from the field it came from. The label is what the subscript is read at.
@@ -25,7 +25,7 @@ $$
 **The first two are over the same variable.** They differ in what they do with the integrand: the action adds it up, the transform adds it up against a character. The third is over a different space, and it is not a third rival but the bridge, because it is the second integral applied to the exponential of the first,
 
 $$
-Z[J]=\bigl(e^{\frac{2\pi \,iS}{h}}\bigr)_{\mathrm{trf}}(J),
+Z[J]=\bigl(e^{2\pi \,iS}\bigr)_{\mathrm{trf}}(J),
 \qquad
 Z=Z[0].
 $$
@@ -85,7 +85,7 @@ $$
 \mathcal N(\tilde\Upsilon_\Phi)=\nu_t'{}^{2}-\lvert\vec\nu_\Phi\rvert^{2}-\nu_m^{2}.
 $$
 
-**Its zero is the free shell**, $\nu_t'{}^{2}=\lvert\vec\nu_\Phi\rvert^{2}+\nu_m^{2}$. The [Klein–Gordon Fourier article](../articles_physics/spin-fluid-physics-in-biquaternionic-form.html) states the same locus with the quantum potential in it, as a radius: $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$, which in the wave-number units of this section is $\nu_t'{}^{2}=\lvert\vec\nu_\Phi\rvert^{2}+\nu_m^{2}+2mQ_{\mathrm{qnt}}/h^{2}$. **Setting the quantum potential to zero recovers the pole exactly.** So the pole set is the locus on which that potential vanishes, its position — not its residue — is what the potential moves, and the article's first sentence, that a mode is a point where the four-velocity is a unit, is the same equation read as a velocity rather than as a symbol. **The two articles are one computation in two charts**, and the chart in which the support is a single clean sheet is the chart in which the symbol is one number per label.
+**Its zero is the free shell**, $\nu_t'{}^{2}=\lvert\vec\nu_\Phi\rvert^{2}+\nu_m^{2}$. The [Klein–Gordon Fourier article](../articles_physics/spin-fluid-physics-in-biquaternionic-form.html) states the same locus with the quantum potential in it, as a radius: $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$, which is this section's wave-number reading line for line, $\nu_t'{}^{2}=\lvert\vec\nu_\Phi\rvert^{2}+\nu_m^{2}+2mQ_{\mathrm{qnt}}$. **Setting the quantum potential to zero recovers the pole exactly.** So the pole set is the locus on which that potential vanishes, its position — not its residue — is what the potential moves, and the article's first sentence, that a mode is a point where the four-velocity is a unit, is the same equation read as a velocity rather than as a symbol. **The two articles are one computation in two charts**, and the chart in which the support is a single clean sheet is the chart in which the symbol is one number per label.
 
 **How far the numbers sit from the pole, and what the residue is.** Put $\lvert\vec\nu_\Phi\rvert=0$ and $\nu_m=1$, and approach from below with $\nu_t'=\nu_m-\epsilon$. The symbol has magnitude $\lvert\mathcal N\rvert=2\epsilon-\epsilon^{2}$ and the propagator's has
 
@@ -101,7 +101,7 @@ and the measured values are $50.251256$, $5000.250013$, $500000.249980$: the fir
 
 **And the residue expansion needs one frequency variable.** In two or more variables the complexified singular set is a hypersurface of real codimension two, no small sphere links a point, there is no isolated pole and no sum of residues; what replaces it is a residue current over a real cycle. **The codimension is the same two in both spaces** — the label's singular set and the value's null cone are each one complex equation — and that is the next section's subject.
 
-**A coupling that enters linearly does not reshape the pole set, it translates it.** Minimal coupling replaces $\partial_{\imath}$ by $\partial_{\imath}+\frac{2\pi iϙA_{\imath}}{h}$, which on a character is one substitution, $\tilde\Upsilon_\Phi\mapsto\tilde\Upsilon_\Phi+\frac{ϙ\tilde A_\Phi}{h}$. The symbol is the same function of a shifted argument, so its zeros move rigidly with the shift and the derivative at each zero is untouched. **Three articles state the same fact and this is why they agree**: the [charged Klein–Gordon Fourier article](../articles_physics/spin-fluid-physics-in-biquaternionic-form.html) writes "a constant potential translates the support of the transform and leaves its radius alone", the [charged spin Fourier article](../articles_physics/the-non-uniqueness-of-the-spin-half-fluid.html) writes "the whole of the coupling's action on a mode is a translation of its label", and the residue argument above says both. **The radius is untouched because a translation does not change a derivative**, and the radius is the residue.
+**A coupling that enters linearly does not reshape the pole set, it translates it.** Minimal coupling replaces $\partial_{\imath}$ by $\partial_{\imath}+2\pi iϙA_{\imath}$, which on a character is one substitution, $\tilde\Upsilon_\Phi\mapsto\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$. The symbol is the same function of a shifted argument, so its zeros move rigidly with the shift and the derivative at each zero is untouched. **Three articles state the same fact and this is why they agree**: the [charged Klein–Gordon Fourier article](../articles_physics/spin-fluid-physics-in-biquaternionic-form.html) writes "a constant potential translates the support of the transform and leaves its radius alone", the [charged spin Fourier article](../articles_physics/the-non-uniqueness-of-the-spin-half-fluid.html) writes "the whole of the coupling's action on a mode is a translation of its label", and the residue argument above says both. **The radius is untouched because a translation does not change a derivative**, and the radius is the residue.
 
 **Where the identification fails, and why.** At the spinor rungs the multiplier is a matrix, so invertibility is a determinant and the pole set is the zero set of $\det\mathcal N$. A determinant's zeros are a set, and a set is not a sheet: nothing there plays the part of a single dispersion relation, and the residue is a matrix rather than a number. **A symbol exists wherever the operator is a multiplier; a scalar symbol, and with it one dispersion relation and one residue per label, exists only where the multiplier is one number per label.** The Fourier article at those rungs reports the translation of the label and the invariant that survives it, the loop, and reports no pole set at all. The block's four charged articles are four answers to whether the multiplier is one number.
 
@@ -273,7 +273,7 @@ $$
 
 **The claim.** In each of the eight pairs the object the transform cannot see is a correlation of the field with itself, and both integrals present that same object: the action as a term of the density, the transform as a failure of additivity. **It is one object seen once as a number and once as a defect.**
 
-**The measurement.** Superpose two modes of amplitudes $1$ and $\eta$ at labels $\nu_1$ and $\nu_2$, write the interference term $I(x)=2\eta\cos(\Delta\nu\,x)$ with $\Delta\nu=\nu_2-\nu_1$, and measure $\mathcal Q=\langle\nabla^{2}r/r\rangle$, with $Q=-\frac{h^{2}}{8\pi^{2}m}\mathcal Q$. The deficiency is quadratic in $\eta$ — the ratio is $4.01$ per halving of $\eta$, and $1.9996$ at $\eta=0.025$ — and it is
+**The measurement.** Superpose two modes of amplitudes $1$ and $\eta$ at labels $\nu_1$ and $\nu_2$, write the interference term $I(x)=2\eta\cos(\Delta\nu\,x)$ with $\Delta\nu=\nu_2-\nu_1$, and measure $\mathcal Q=\langle\nabla^{2}r/r\rangle$, with $Q=-\frac{1}{8\pi^{2}m}\mathcal Q$. The deficiency is quadratic in $\eta$ — the ratio is $4.01$ per halving of $\eta$, and $1.9996$ at $\eta=0.025$ — and it is
 
 $$
 \Delta\langle\mathcal Q\rangle=\pi^{2}\,(\Delta\nu)^{2}\,\overline{I^{2}}
@@ -299,7 +299,7 @@ $$
 
 **The constant configuration.** A spatially constant field has one non-zero bin, at $\vec\nu_\Phi=0$: measured, one bin out of $4096$, value $3.000000$. The [Proca Fourier article](../articles_internal/archives/Charged-Proca/the-fourier-transform-and-the-spin-one-fluid.html)'s subtitle is this instance — *the frame carries no momentum* — and the same holds for the three constant brackets of a spinor mode, which are why a mode's fluid is a rigid body in uniform translation.
 
-**The partition function.** $Z[J]=\bigl(e^{\frac{2\pi iS}{h}}\bigr)_{\mathrm{trf}}(J)$, so $Z=Z[0]$ is the same point again, now in the source variable. [The Feynman Propagator in Biquaternionic Form](../articles_physics/the-feynman-propagator-in-biquaternionic-form.html) computes the object that the pole set of the previous section describes; the partition function is that object's value at the origin.
+**The partition function.** $Z[J]=\bigl(e^{2\pi iS}\bigr)_{\mathrm{trf}}(J)$, so $Z=Z[0]$ is the same point again, now in the source variable. [The Feynman Propagator in Biquaternionic Form](../articles_physics/the-feynman-propagator-in-biquaternionic-form.html) computes the object that the pole set of the previous section describes; the partition function is that object's value at the origin.
 
 **What follows.** *The action's conserved quantities and the transform's constant configurations are the same point of the label space.* A symmetry of the action produces a quantity at the origin of the label; a configuration with no label puts all its weight there. **That coincidence is why the two integrals can be compared at all**: they have exactly one point in common, and it is not a coincidence of notation but the origin of the group of translations under which both are defined.
 
@@ -342,7 +342,7 @@ $$
 
 **Constant coefficients.** The transform's algebraic reading needs them, as the Fourier articles say in their own Limits sections. A position-dependent potential makes the symbol a function of the point and the transform a convolution, and none of the eight articles uses one.
 
-**Three integrals, two spaces.** Only two of the three are over the same variable. The path integral is over configurations, and $Z[J]=\bigl(e^{\frac{2\pi iS}{h}}\bigr)_{\mathrm{trf}}(J)$ is the whole of its relation to the transform here — a remark, not a derivation.
+**Three integrals, two spaces.** Only two of the three are over the same variable. The path integral is over configurations, and $Z[J]=\bigl(e^{2\pi iS}\bigr)_{\mathrm{trf}}(J)$ is the whole of its relation to the transform here — a remark, not a derivation.
 
 **No new equation.** Nothing in this article adds a result to the sixteen. Five statements are measured, all on a periodic lattice, all with the lattice correction displayed; they confirm what the articles already assert and carry no physics of their own.
 
@@ -387,7 +387,7 @@ $$
 | $\tilde\Xi_{\mathrm{trf}}(\tilde\Upsilon_\Phi)$ | the transform of the field, a function of the label; the series writes no hat and marks the transform by the subscript |
 | $\tilde\Upsilon_\Phi$ | the label, the wave number written in the algebra |
 | $\nu_t'$, $\vec\nu_\Phi$ | its time and space parts; $\nu_t'{}^{2}-\lvert\vec\nu_\Phi\rvert^{2}=\nu_m^{2}$ |
-| $\nu_m$ | the mass in wave-number units, the block's $\frac{mc}{h}$ |
+| $\nu_m$ | the mass in wave-number units, the block's $m$ |
 | $\mathcal N(\tilde\Upsilon_\Phi)$ | the symbol of the kernel of a quadratic action; one number per label when the kernel is central |
 | $\Sigma(\tilde\Upsilon_\Phi)$ | the symbol where it takes values in the algebra, with $N(\Sigma)=\sum_{\imath}\Sigma_{\imath}^{2}$ |
 | $G_{\mathrm{prop}}$ | the kernel's inverse, the free propagator, $1/\mathcal N$ central and $\overline{\Sigma}/N(\Sigma)$ in general |
@@ -395,8 +395,8 @@ $$
 | $\mathcal{N}$ | the null cone, $\{N=0\}$; one complex equation, hence real codimension two in the value space and real codimension one in the real label space; the chart's boundary and the symbol's singular set |
 | $\operatorname{rank}L_\sigma$ | the rank of left multiplication: $8$ for a unit, $4$ for a non-zero null element, $0$ at the origin |
 | $\tilde\Xi_H$, $\tilde\Xi_0$ | the Hermitian and partial-isometry factors of the two-factor decomposition, the only one on the cone |
-| $Z[J]$ | the partition or generating functional, $Z[J]=\bigl(e^{\frac{2\pi iS}{h}}\bigr)_{\mathrm{trf}}(J)$ |
-| $\mathcal Q$ | the curvature ratio $\langle\nabla^{2}r/r\rangle$, with $Q=-\frac{h^{2}}{8\pi^{2}m}\mathcal Q$ |
+| $Z[J]$ | the partition or generating functional, $Z[J]=\bigl(e^{2\pi iS}\bigr)_{\mathrm{trf}}(J)$ |
+| $\mathcal Q$ | the curvature ratio $\langle\nabla^{2}r/r\rangle$, with $Q=-\frac{1}{8\pi^{2}m}\mathcal Q$ |
 | degree | the power of $\lambda$ in the object's scaling under $\tilde\Xi\to\lambda\tilde\Xi$ |
 | $\eta$ | the amplitude of the second mode in a superposition; $I=2\eta\cos(\Delta\nu\,x)$ |
 | $\Delta\nu$ | the separation of the two labels, $\nu_2-\nu_1$ |

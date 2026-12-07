@@ -89,7 +89,7 @@ $$
 where $a,a^\dagger$ are the mode operators, $\omega_c$ the mode frequency, $\omega_a$ the atomic transition frequency, and $g$ the single-spin coupling. The interaction conserves the total excitation number
 
 $$
-N_{\mathrm{fop},\mathrm{exc}} = a^\dagger a +\frac{2\pi \tilde{S}_{\Psi,\mathrm{tot},3}}{h} + \frac{N}{2},
+N_{\mathrm{fop},\mathrm{exc}} = a^\dagger a +2\pi \tilde{S}_{\Psi,\mathrm{tot},3} + \frac{N}{2},
 $$
 
 which counts the photons plus the number of excited spins; this is the collective version of the Jaynes–Cummings excitation number. The model is integrable in each excitation sector.
@@ -255,7 +255,7 @@ $$
 \tilde H_\Psi =f_{\mathrm{frq},c}\,a^{\dagger}\,a+ \omega_a\,\tilde S_{\Psi,\mathrm{tot},3} + g\left(a^\dagger\tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+}\right),
 $$
 
-conserves the excitation number $a^\dagger a +\frac{2\pi \tilde{S}_{\Psi,\mathrm{tot},3}}{h}+ N/2$. In its single-excitation sector the collective coupling is $\frac{1}{2\pi}\,g\sqrt{N}$ and the collective Rabi splitting is
+conserves the excitation number $a^\dagger a +2\pi \tilde{S}_{\Psi,\mathrm{tot},3}+ N/2$. In its single-excitation sector the collective coupling is $\frac{1}{2\pi}\,g\sqrt{N}$ and the collective Rabi splitting is
 
 $$
 \delta E =2\,\frac{1}{2\pi}\,g\sqrt{N},
@@ -290,7 +290,7 @@ In the algebra the mean spin is a linear reading of the plain form $2\,\mathrm{S
 | $a, a^\dagger$ | Bosonic mode operators |
 | $g$ | Single-spin coupling to the mode |
 | $\tilde H_\Psi =f_{\mathrm{frq},c}\,a^{\dagger}\,a+ \omega_a\tilde S_{\Psi,\mathrm{tot},3} + g(a^\dagger\tilde S_{\Psi,\mathrm{tot},-}+a\tilde S_{\Psi,\mathrm{tot},+})$ | Tavis–Cummings Hamiltonian |
-| $a^\dagger a +\frac{2\pi \tilde{S}_{\Psi,\mathrm{tot},3}}{h}+ N/2$ | Conserved excitation number |
+| $a^\dagger a +2\pi \tilde{S}_{\Psi,\mathrm{tot},3}+ N/2$ | Conserved excitation number |
 | $\delta E =2\,\frac{1}{2\pi}\,g\sqrt{N}$ | Collective Rabi splitting |
 | $\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2_{\min}/|\langle\vec S_{\mathrm{tot}}\rangle|^2$ | Wineland squeezing parameter |
 | $\tilde{H}_{\Psi,OAT} =2\pi\xi\tilde S_{\Psi,\mathrm{tot},3}^2$ | One-axis twisting Hamiltonian |

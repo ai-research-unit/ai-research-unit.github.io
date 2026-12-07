@@ -44,7 +44,7 @@ The article proceeds as follows. The next section defines the connected function
 
 Write the functional integral with a source as in [the generating-functional article](the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html),
 $$
-Z[\tilde J_{\Phi}] = \int\mathcal{D}\tilde{Ξ}\; \exp(\,i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}),\qquad \theta_{\mathrm{act}}:=\frac{2\pi \mathrm{Re}\,S[\tilde{Ξ}]}{h},\quad \theta_{\mathrm{src}}:=\frac{2\pi \langle\tilde J_{\Phi},\tilde{Ξ}\rangle}{h},
+Z[\tilde J_{\Phi}] = \int\mathcal{D}\tilde{Ξ}\; \exp(\,i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}),\qquad \theta_{\mathrm{act}}:=2\pi \mathrm{Re}\,S[\tilde{Ξ}],\quad \theta_{\mathrm{src}}:=2\pi \langle\tilde J_{\Phi},\tilde{Ξ}\rangle,
 $$
 with $\tilde J_{\Phi}$ valued in the module and the pairing as above. The exponent holds two real angles, not one: $\theta_{\mathrm{act}}$ is the action over $\frac{1}{2\pi}$ and $\theta_{\mathrm{src}}$ is the source pairing over $\frac{1}{2\pi}$. Each is dimensionless because an action and a bilinear form are divided by the same $\frac{1}{2\pi}$, and each is real because the action and the form are real.
 $$
@@ -307,7 +307,7 @@ The transform is the same operation as the passage from a Lagrangian to a Hamilt
 | $\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $\langle\tilde{Q},\tilde{Q}_1\rangle=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Q}^{*}\tilde{Q}_1)$ | Real bilinear form; positive definite on the algebra, with the sectors orthogonal |
 | $Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde{Ξ}\,\exp(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}})$ | Generating functional |
-| $\theta_{\mathrm{act}}:=\frac{2\pi \mathrm{Re}\,S}{h}$, $\theta_{\mathrm{src}}:=\frac{2\pi\langle\tilde J_{\Phi},\tilde{Ξ}\rangle}{h}$ | The two real angles of the exponent |
+| $\theta_{\mathrm{act}}:=2\pi \mathrm{Re}\,S$, $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde{Ξ}\rangle$ | The two real angles of the exponent |
 | $W[\tilde J_{\Phi}]=-i\,\frac{1}{2\pi}\log  Z[\tilde J_{\Phi}]$ | Connected generating functional |
 | $\tilde{Ξ}_{\mathrm{cl}}=\delta W/\delta\tilde J_{\Phi}$ | Classical field (module-valued) |
 | $\delta\tilde{Ξ}$ | Fluctuation about the classical field, $\tilde{Ξ}_{\mathrm{cl}}+\delta\tilde{Ξ}$ |

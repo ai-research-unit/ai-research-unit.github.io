@@ -26,7 +26,7 @@ the $2\pi$ rotor being the nontrivial element of the kernel whatever the axis. O
 The spin ladder operators of the algebra and the truncated mode ladders of the Fock article are the same elements: with $\tilde S_{\Psi,\pm}=\tfrac{h}{4\pi}(i\vec e_{x}\mp\vec e_{y})$ and $\vec\Pi_{\mathrm{nil},x}=\tfrac12(i\vec e_{x}-\vec e_{y})$, $\vec\Pi_{\mathrm{nil},y}=\tfrac12(i\vec e_{x}+\vec e_{y})$,
 
 $$
-\vec\Pi_{\mathrm{nil},x}=\frac{2\pi\tilde S_{\Psi,+}}{h},\quad \vec\Pi_{\mathrm{nil},y}=\frac{2\pi\tilde S_{\Psi,-}}{h},\qquad
+\vec\Pi_{\mathrm{nil},x}=2\pi\tilde S_{\Psi,+},\quad \vec\Pi_{\mathrm{nil},y}=2\pi\tilde S_{\Psi,-},\qquad
 \vec\Pi_{\mathrm{nil},x}^{2}=0,\quad (\vec\Pi_{\mathrm{nil},y})^{2}=0,\quad
 \{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_{t},\quad
 [\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}]=i\vec e_{z}\ne e_{t},

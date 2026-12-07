@@ -69,7 +69,7 @@ and the three divergent objects to two constants — which is why the loop is ca
 The one-loop photon self-energy is the fermion bubble,
 
 $$
-\Pi_{\mu\nu}(k)=-\frac{ϙ^{2}}{h}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
+\Pi_{\mu\nu}(k)=-ϙ^{2}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
 \frac{\mathrm{tr}\bigl[\gamma_\mu S(p)\gamma_\nu S(p-k)\bigr]}{},
 $$
 

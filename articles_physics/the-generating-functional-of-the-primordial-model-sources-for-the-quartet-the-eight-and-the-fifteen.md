@@ -94,7 +94,7 @@ Two eigenvalues and not sixteen, and the difference between them is the whole co
 $$
 Z[\tilde J]=\int\mathcal{D}\Xi\,\mathcal{D}A\,\mathcal{D}\xi\,\mathcal{D}\bar\xi\,\mathcal{D}c\,\mathcal{D}\bar c\;\exp\bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\bigr),
 \qquad
-\theta_{\mathrm{act}}:=\frac{2\pi\,\mathrm{Re}\,S[\Xi,A,\xi]}{h},
+\theta_{\mathrm{act}}:=2\pi\,\mathrm{Re}\,S[\Xi,A,\xi],
 $$
 
 with $\theta_{\mathrm{src}}$ the sum of the four pairings over the same $\frac{1}{2\pi}$. One factor of $\frac{1}{2\pi}$ per exponent, never two, and the two angles are real by the reality of the action and of the form.

@@ -32,7 +32,7 @@ Three and not four: the scalar, if kept, adds a bubble and a seagull, but they a
 The one-loop photon self-energy is the fermion bubble,
 
 $$
-\Pi_{\mu\nu}(k)=-\frac{ϙ^{2}}{h}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
+\Pi_{\mu\nu}(k)=-ϙ^{2}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
 \mathrm{tr}\bigl[\gamma_\mu S(p)\gamma_\nu S(p-k)\bigr],
 $$
 

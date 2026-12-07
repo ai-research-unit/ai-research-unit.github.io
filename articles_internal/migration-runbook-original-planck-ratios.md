@@ -1418,12 +1418,81 @@ fix is a physics decision — is a length here $1/E$ or $2\pi/E$ — so it belon
 what the corpus writes ($m_e=1.669758\times10^{-23}$), and $3.070\times10^{-20}$ is $939.6\ \mathrm{MeV}$, the neutron
 of *three-gaps* and *the-neutron*. The factor $3.2676\times10^{-23}$ per MeV is right; the example's label is not.
 
-**And 41 failing is not the queue.** The six physics files the sweep reports are three pairs — *the-three-wavenumbers*,
+**And the failing count is not the queue.** The six physics files the sweep reports are three pairs — *the-three-wavenumbers*,
 *the-density-that-does-not-know-h*, *the-complete-action-of-the-primordial-model*. Reading finds **155 $h$ sites in 32
 physics parent files** (excluding the units article, which is out of scope by name, and the $h\nu\nu$ Yukawa of
 *hff-pieces*): **91 of them in those three pairs**, and **64 in 29 pages**, most of the 64 being the one-line
 boilerplate $\theta_{\mathrm{act}}=2\pi\,\mathrm{Re}\,S/h$ that every article of the block carries. That is class C,
 and the count to move is the 26 pairs of §*C*, not the 41.
+
+## The second pass, 2026-12-06: the shape the sweep cannot see, and the constant $c$
+
+**The queue that mattered was the one the instrument scores clean.** §*F* says the denominator shape stops at a brace,
+so `\frac{2\pi\tau_{\mathrm{per}}}{h}` and `\tfrac{h^{2}}{16\pi^{2}}` are invisible; the six branches reproduced the
+prediction exactly. A brace-balanced scan for `\frac{A}{h}` and `\frac{A}{h\,c}` with $A$ free of $h$ finds **124 sites
+in 39 files**, and this pass cleared **108 of them in 38 files**: 83 in 34 physics files — twenty of them the phase
+angle, then the spin ladder, the Jordan–Wigner mode, the covariant derivatives, the fock cell — and 25 in four internal
+pages. The six shapes that carried them:
+
+| what it was | what it is now | sites |
+|---|---|---|
+| $\theta_{\mathrm{act}}:=\frac{2\pi\,\mathrm{Re}\,S}{h}$, $\kappa_{\mathrm{act}}:=-\frac{2\pi\,\mathrm{Im}\,S}{h}$ | $2\pi\,\mathrm{Re}\,S$, $-2\pi\,\mathrm{Im}\,S$ | 20 |
+| $\frac{2\pi\tilde S_{\Psi,\pm}}{h}$, $\frac{2\pi\,2\tilde S_{\Psi,z}}{h}$, $\frac{2\pi\tilde Z_{<j}\tilde S_{\Psi,\pm,j}}{h}$ | $2\pi\tilde S_{\Psi,\pm}$, $2\pi\,2\tilde S_{\Psi,z}$, $2\pi\tilde Z_{<j}\tilde S_{\Psi,\pm,j}$ | 37 |
+| $\partial_{\imath}+\frac{2\pi i ϙA_{\imath}}{h}$, $\frac{2\pi iϙF_{\imath\jmath}}{h}$ | $\partial_{\imath}+2\pi i ϙA_{\imath}$, $2\pi iϙF_{\imath\jmath}$ | 9 |
+| $e^{2\pi iS/h}$, $e^{-i2\pi H_R/h}$, $\exp(-\frac{2\pi}{h}S_W)$ | $e^{2\pi iS}$, $e^{-i2\pi H_R}$, $\exp(-2\pi S_W)$ | 11 |
+| $\frac{\sqrt{2m(E-V_j)}}{h}$ (the scattering wave vectors) | $\sqrt{2m(E-V_j)}$ | 9 |
+| $\frac{hc}{8\pi^{2}\nu_m}$, $\frac{h^{2}}{4\pi^{2}}$, $\frac{h^{2}}{8\pi^{2}m}$, $\frac{\varrho\tilde A_\Phi}{h}$ | $\frac{1}{8\pi^{2}\nu_m}$, $\frac{1}{4\pi^{2}}$, $\frac{1}{8\pi^{2}m}$, $\varrho\tilde A_\Phi$ | 25 (internal) |
+
+**Two control words were swallowed by the substitution, and the renderer found both** — the defect the note already
+records from the twenty-sixth session: `\pi` before `S_W` came out as `\piS` and `\longmapsto` before `F` as
+`\longmapstoF`. Both were repaired by hand; a mechanical pass that removes a fraction must look for the letter that
+follows it.
+
+**Verified on the 38.** `migration_sweep.py`: nine zeros, `failing 0`. KaTeX: 7 859 spans, **0 errors**. Corpus:
+**41 → 37 failing, 1 219 → 1 191 hard hits.**
+
+**And the pass exposed the defect one level down: a surviving $c$.** Removing `/h` from $\frac{2\pi\,2mc^{2}}{h}$ gives
+$2\pi\,2mc^{2}$, which is clean to the sweep and wrong in the units — $c=1$, so the rest energy is $2m$. Two such sites
+were corrected by hand in *the-current-algebra* (and its $c/\nu_m$). **No rule counts $c$, $k_B$, $e$, $G$ or
+$\epsilon_0$ at all**, which is §*D4*'s queue and had never had a number. Measured now, over the 2 226 in scope:
+
+| shape | sites | files |
+|---|---|---|
+| $c^{2}$ (the $mc^{2}$ and $E^{2}/c^{2}$ writings) | 2 494 | 409 |
+| $k_B$ or $k_{\mathrm B}$ | 656 | 71 |
+| $c\,t'$, $r'_t=c\,t'$ (the light-cone coordinate) | 145 | 67 |
+| $v/c$, $(v/c)^{2}$ | 16 | 11 |
+| bare $c$ in a math span (upper bound; most is the medium's speed, a legitimate ratio) | 8 314 | 633 |
+
+**The order the numbers give.** With $\hbar$ at **126 + 60 + 160** shape-hits and the action at **80 + 28 + 198**
+(physics parents, mirrors, internal — after the six branches and this pass), the constant of action is no longer the
+queue. The $c$ queue is two and a half thousand clear sites, it is invisible to all nine shapes, and it is where the
+migration now stands. **It is not a sweep**: $mc^{2}\to m$ is right where the page is about a rest energy and wrong
+where $c$ is the medium's speed, and each page decides.
+
+## Three pairs that are not migration work
+
+**The three physics pairs the sweep still fails are pages whose subject is the constant**, and reading them settles
+that the instrument is right to fail and the migration is the wrong instrument:
+
+- **the-complete-action-of-the-primordial-model** (2 files). Its §*Conventions* states the opposite of the migration's
+  premise: *"Time, length and mass are kept as three separate dimensions ... and neither $c$ nor $h$ is set to one: a
+  shortcut that puts $h$ at $2\pi$ beside $c$ at one is not allowed in this corpus, and a dimension check made with it
+  would be checking the shortcut rather than the density."* The article is an argument that the dimensional check must
+  be made with the constants **kept**; §2 is that check, 21 $\hbar$ hits and 17 action hits. Under $h=c=1$ the section
+  is not a check but a tautology. **This is a contradiction with the units article and it is reported, not resolved.**
+- **the-density-that-does-not-know-h** (2 files). Its thesis is *"$\hbar$ is the unit in which the action is counted,
+  not a quantity in the action"*, and 93 $\hbar$ hits are the argument. In Planck units the thesis is the definition of
+  the unit, so the page needs a new thesis — the one the migration supplies is one sentence long.
+- **the-three-wavenumbers-of-a-particle** (2 files). Its thesis is $\nu=p/h$ with the division *load-bearing*: *"the
+  division by $h$ is what leaves the count of waves"*, *"why $h$ and not $h/2\pi$"*. Under $h=c=1$ the three wave
+  numbers are $p$, $m$, $E$ — one number, not three — and the page's 221 token hits are its tables of $\mathrm{eV}$,
+  $\mathrm{K}$ and $\mathrm{kg}$ values. It is the corpus's best candidate for a Planck-units article and it cannot be
+  made one by substitution.
+
+**These six files need the author's decision, and the decision is one of three:** rewrite the thesis; keep the page as
+an explicitly-marked SI appendix and exclude it by name as §*G* excludes the units article; or fold it into the page
+that replaces it. No agent should choose among those three by editing.
 
 ## The Core Operation
 
@@ -1884,7 +1953,26 @@ is right about `-A` and wrong about the file, because a tracked file ignores `.g
 
 ## What Remains
 
-**Counted, not estimated.** `articles_internal/migration_sweep.py --all`, 2026-12-06, after
+**The queue on 2026-12-06, after the six branches and the second pass.** The table below this block is the pre-merge
+census; this is the measured state of the same tree the second pass left — `migration_sweep.py --all`: 2 226 files,
+**37 failing, 1 191 hard hits**.
+
+| queue | files | what is left | the move |
+|---|---|---|---|
+| **1. internal, unit shapes** | 31 | token 398 (17 files), bare 196 (16), mixed 96 (18), word 69 (11), header 15 (9), angle 29 (5), ħ 160 (17), action 198 (12) | the value conversion with the table, page by page; mechanical, no decision |
+| **2. the constant $c$** | 409 | 2 494 $c^{2}$ sites, 145 $c\,t'$, 16 $v/c$ | per page: $mc^{2}\to m$ where the quantity is a rest energy, $c$ kept where it is the medium's speed |
+| **3. $k_B$** | 71 | 656 sites | $T$ becomes an energy; per page, with the temperature's own definition |
+| **4. the action constant** | 3 + 17 | ħ 126 + 60 + 160, action 80 + 28 + 198 | the internal 17 are queue 1; the six physics files are queue 5 |
+| **5. the six subject files** | 6 | three pairs, 221 + 55 token hits and 126 + 60 ħ | decisions, not edits (§*Three pairs*) |
+| **6. the brace class** | 5 | 41 of the 124 sites, 38 + 2 + 1 | waits on queue 5 |
+
+**The honest reading of the sweep's 37.** Thirty-one are internal pages with unit shapes still in place — queue 1, and
+the only queue that is mechanical. Six are the subject pairs, which no amount of editing decides. **And the two
+thousand five hundred $c$ sites are in no queue the instrument has ever held:** they sit on pages the sweep calls clean,
+spread over 409 of the 1 044 pairs, and they are the same defect as the constant of action one level down. A corpus
+count of "clean pairs" that does not carry the $c$ queue is not a count of the migration.
+
+**Counted, not estimated — the pre-merge census, kept as it was measured.** `articles_internal/migration_sweep.py --all`, 2026-12-06, after
 the one hundred committed pairs — one of them, `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down`, units
 only, its $c$-pass still open, so the instrument calls it clean and the count does not. Two corpora, and the second one is the omission the first session never counted: the
 **physics pairs** (`articles_physics/` with its `_simplified` mirror) and the **internal articles**

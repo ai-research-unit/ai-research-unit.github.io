@@ -135,7 +135,7 @@ $$
 \qquad
 D_{\imath}:\ \tilde{Ξ}\longmapsto\frac{\partial}{\partial R_{\imath}}\tilde{Ξ}+2\pi iA_{\imath}\,(\tilde{Ξ} b),
 \qquad
-[D_{\imath},D_{\jmath}]:\ \frac{2\pi i\,\tilde{Ξ}\,\longmapsto}{h}F_{\imath\jmath}\,(\tilde{Ξ} b)
+[D_{\imath},D_{\jmath}]:\ \tilde{Ξ}\longmapsto2\pi iF_{\imath\jmath}\,(\tilde{Ξ} b)
 \;}
 $$
 

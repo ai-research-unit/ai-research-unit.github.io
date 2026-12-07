@@ -53,7 +53,7 @@ Let two central branches have phases $\theta_{1}=\omega_{1}t$ and $\theta_{2}=\o
 
 With $\omega_{1}=0.9$, $\omega_{2}=1.3$, unit amplitudes and five sample times, the modulus is $4.000000$, $3.960133$, $3.842122$, $3.650671$, $3.393413$ against the prediction $2+2\cos(0.4t)$, and the argument is $0$, $1.100000$, $2.200000$, $-2.983185$, $-1.883185$ against $2.2t$ — both agreeing to every printed digit.
 
-The field's own phase is unobservable; what is observable is the pair $(\rho_{\mathrm{num}},\arg\langle\tilde\Xi\rangle_{\natural})$, which mixes the branches by sum and difference. Zitterbewegung is the case $\omega_{2}=-\omega_{1}$: the density beats at $2\omega_{1}$ and the norm's argument is constant — a standing beat at twice the branch's rate, the frequency the standard theory calls $\frac{2\pi 2mc^{2}}{h}$ at rest. The factor of two is not put in by hand; it is the doubling in the quaternionic norm, the same doubling that forces the phase's range to be a half turn.
+The field's own phase is unobservable; what is observable is the pair $(\rho_{\mathrm{num}},\arg\langle\tilde\Xi\rangle_{\natural})$, which mixes the branches by sum and difference. Zitterbewegung is the case $\omega_{2}=-\omega_{1}$: the density beats at $2\omega_{1}$ and the norm's argument is constant — a standing beat at twice the branch's rate, the frequency the standard theory calls $2\pi 2mc^{2}$ at rest. The factor of two is not put in by hand; it is the doubling in the quaternionic norm, the same doubling that forces the phase's range to be a half turn.
 
 ### 5. Two brackets supplied, four required
 

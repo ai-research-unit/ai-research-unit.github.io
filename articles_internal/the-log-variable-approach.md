@@ -101,15 +101,19 @@ $$
 The corpus's quantum potential is, in two files,
 
 $$
-Q=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}
+Q=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}
 \qquad\text{and}\qquad
-Q=-\frac{h^{2}}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho}.
+Q=-\frac{1}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho}.
 $$
+
+The two writings are one number in the Planck units of this corpus, where the action and the speed of light are
+$1$ and $\nu_m=m$: the two coefficients that distinguished them are both $1$, and
+$1/(4\pi^{2}\cdot2m)=1/(8\pi^{2}\nu_m)$.
 
 Both become, with $w=\ln\varrho$,
 
 $$
-\boxed{\;Q=-\frac{hc}{8\pi^{2}\nu_m}\Bigl[\Delta_\Phi w+\lvert\vec\nabla_\Phi w\rvert^{2}\Bigr]\;}
+\boxed{\;Q=-\frac{1}{8\pi^{2}\nu_m}\Bigl[\Delta_\Phi w+\lvert\vec\nabla_\Phi w\rvert^{2}\Bigr]\;}
 $$
 
 The quantum potential is the free Laplacian of the log field plus its own square. That is the same combination that appears in the pasted logarithmic Klein–Gordon equation and in the reverse-Madelung logarithmic wave. **The nonlinearity the literature calls "logarithmic" is the $\lvert\vec\nabla w\rvert^{2}$ of the log coordinate, and the corpus already computes it every time it writes $Q$.** This is the strongest single reason to develop the approach: the corpus's quantum force and the literature's logarithmic nonlinearity are one object.
@@ -118,10 +122,10 @@ The relativistic rung carries $\Box_\Phi$ rather than $\Delta_\Phi$, so it carri
 
 ### 2.3 The kinetic weight becomes uniform, and the target is flat in two dimensions
 
-The scale's gradient energy in *Charged Schrödinger Fluid Equations from the Polar Action* is $\frac{hc}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2}$, and the phase's kinetic term is $\varrho^{2}(\partial\theta-gA)^{2}$ elsewhere in the corpus. Before the change the two carry different weights, $1$ and $\varrho^{2}$. After it,
+The scale's gradient energy in *Charged Schrödinger Fluid Equations from the Polar Action* is $\frac{1}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2}$, and the phase's kinetic term is $\varrho^{2}(\partial\theta-gA)^{2}$ elsewhere in the corpus. Before the change the two carry different weights, $1$ and $\varrho^{2}$. After it,
 
 $$
-\frac{hc}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2}=\frac{hc}{8\pi^{2}\nu_m}\,e^{2w}\bigl(\vec\nabla_\Phi w\bigr)^{2},
+\frac{1}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2}=\frac{1}{8\pi^{2}\nu_m}\,e^{2w}\bigl(\vec\nabla_\Phi w\bigr)^{2},
 $$
 
 so both central terms carry the one factor $e^{2w}$. The two-dimensional target space of the pair $(w,\theta)$ has metric

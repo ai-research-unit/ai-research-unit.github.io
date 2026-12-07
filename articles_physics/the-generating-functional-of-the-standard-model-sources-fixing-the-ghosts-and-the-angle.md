@@ -14,7 +14,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;Z[\tilde J]=\int\mathcal{D}A\,\mathcal{D}H\,\mathcal{D}\psi\,\mathcal{D}\bar\psi\,\mathcal{D}c\,\mathcal{D}\bar c\;
 \exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}+i\theta_{\mathrm{QCD}}\Bigr),
-\qquad \theta_{\mathrm{act}}=\frac{2\pi\,\mathrm{Re}\,S}{h},\qquad
+\qquad \theta_{\mathrm{act}}=2\pi\,\mathrm{Re}\,S,\qquad
 \theta_{\mathrm{QCD}}=\theta\,n;\;}
 $$
 

@@ -17,7 +17,7 @@ This article establishes:
 The standard material is transcribed with explicit signs; the biquaternion content is the one-site identity and the parity reading of the string.
 
 $$
-\boxed{\;\tilde C_j=\frac{2\pi \tilde{Z}_{<j}\,\tilde{S}_{\Psi,+,j}}{h} ,
+\boxed{\;\tilde C_j=2\pi \tilde{Z}_{<j}\,\tilde{S}_{\Psi,+,j} ,
 \qquad
 \tilde Z_{<j}=\prod_{k<j}\tilde Z_{\imath} ,
 \qquad
@@ -62,7 +62,7 @@ $$
 
 **The pair is fermionic, and the commutator is not central.** The anticommutator is a multiple of the identity and the commutator is not: the centre of $\mathbb{B}$ is $\mathbb{C}e_t$, while $i\vec e_z$ is a Hermitian element of $\mathbb{B}_{\Psi}$ outside it. The ladder therefore cannot satisfy a bosonic relation with a scalar right-hand side, and there is nothing here to bosonize. Two nilpotent elements that anticommute to the identity are all the algebra needs for one mode.
 
-**The one-site transformation is an identity.** The mode of one site is $\frac{2\pi \tilde{S}_{\Psi,+}}{h}$. This is the one-site Jordan–Wigner transformation, and it is an identity inside $\mathbb{B}$ rather than a transformation: the spin ladder and the mode are one element. The reason it needs no string is structural — the string is a product of the *other* sites' parities, and at one site there are no other sites, so the product is empty and equals $e_t$. The algebra's contribution to the story is therefore not the string but the fact that the transformation has a one-site fixed point: the spin and the mode are two readings of one element, and a difference appears only when a *second* site is present.
+**The one-site transformation is an identity.** The mode of one site is $2\pi \tilde{S}_{\Psi,+}$. This is the one-site Jordan–Wigner transformation, and it is an identity inside $\mathbb{B}$ rather than a transformation: the spin ladder and the mode are one element. The reason it needs no string is structural — the string is a product of the *other* sites' parities, and at one site there are no other sites, so the product is empty and equals $e_t$. The algebra's contribution to the story is therefore not the string but the fact that the transformation has a one-site fixed point: the spin and the mode are two readings of one element, and a difference appears only when a *second* site is present.
 
 ## The Declared Axis
 
@@ -95,9 +95,9 @@ Let the chain carry $N$ sites, with chain algebra $\bigotimes_{j=1}^N\mathbb{B}_
 **The mode and its star.** Define, for $j=1,\dots,N$,
 
 $$
-\tilde C_j=\Bigl(\prod_{k<j}\tilde Z_{\imath}\Bigr)\frac{2\pi \tilde{S}_{\Psi,+,j}}{h} ,
+\tilde C_j=\Bigl(\prod_{k<j}\tilde Z_{\imath}\Bigr)2\pi \tilde{S}_{\Psi,+,j} ,
 \qquad
-\tilde C_j^{*}=\Bigl(\prod_{k<j}\tilde Z_{\imath}\Bigr)\frac{2\pi \tilde{S}_{\Psi,-,j}}{h} ,
+\tilde C_j^{*}=\Bigl(\prod_{k<j}\tilde Z_{\imath}\Bigr)2\pi \tilde{S}_{\Psi,-,j} ,
 $$
 
 with $\tilde Z_{<j}=\prod_{k<j}\tilde Z_{\imath}$ the string of site $j$ and $\tilde Z_{<1}=e_t$. The second is the star of the first, because $\tilde Z_{\imath}^{*}=\tilde Z_{\imath}$ and $\tilde S_{\Psi,+,j}^{*}=\tilde S_{\Psi,-,j}$. The string is a product of parities, hence Hermitian and of square the identity,
@@ -157,7 +157,7 @@ The string is not a novel object. It is the product of the parities of the sites
 $$
 \tilde Z_{<j}=\prod_{k<j}\tilde Z_{\imath}=\prod_{k<j}(-1)^{n_{\imath}} ,
 \qquad
-(-1)^{n}=i\vec e_z=\frac{2\pi 2\,\tilde{S}_{\Psi,z}}{h} ,
+(-1)^{n}=i\vec e_z=2\pi 2\,\tilde{S}_{\Psi,z} ,
 $$
 
 the one-site factor being the parity element the parents isolate in $\mathbb{B}_{\Psi}$. The Jordan–Wigner string is therefore the tensor product of the one-site biquaternion parities,
@@ -355,7 +355,7 @@ The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{C
 
 The Jordan–Wigner transformation in biquaternion form has a one-site fixed point inside the algebra and is extended over sites by the product of the algebra's parities. At one site the ladder $\tilde S_{\Psi,\pm}=\frac{1}{4\pi}(i\vec e_x\mp\vec e_y)$ satisfies $\tilde S_{\Psi,\pm}^2=0$, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{1}{4\pi^{2}}\,e_{t}$ and $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\,\frac{1}{4\pi^{2}}\,\vec e_{z}$, so a one-site spin ladder *is* a fermionic mode and the string is the empty product.
 
-For $N$ sites, with $\tilde C_j=\frac{2\pi \tilde{Z}_{<j}\,\tilde{S}_{\Psi,+,j}}{h}$ and the spin-down value occupied,
+For $N$ sites, with $\tilde C_j=2\pi \tilde{Z}_{<j}\,\tilde{S}_{\Psi,+,j}$ and the spin-down value occupied,
 
 $$
 \{\tilde C_i,\tilde C_j^{*}\}=\delta_{ij}\,e_t ,
@@ -382,9 +382,9 @@ The transformation is a change of generators of one algebra — both lists gener
 |---|---|
 | $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, $\tilde S_{\Psi,\pm}=\frac{1}{4\pi}(i\vec e_x\mp\vec e_y)$ | Spin of a site; the ladder is derived from it |
 | $\tilde S_{\Psi,\pm}^2=0$, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{1}{4\pi^{2}}\,e_{t}$, $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\,\frac{1}{4\pi^{2}}\,\vec e_{z}$ | Canonical anticommutator inside the algebra; the commutator is not central |
-| $\tilde Z_j=i\vec e_z$ at site $j$ | Parity of a site, $=\frac{2\pi 2\,\tilde{S}_{\Psi,z,j}}{h}=(-1)^{n_j}$ |
+| $\tilde Z_j=i\vec e_z$ at site $j$ | Parity of a site, $=2\pi 2\,\tilde{S}_{\Psi,z,j}=(-1)^{n_j}$ |
 | $\tilde Z_{<j}=\prod_{k<j}\tilde Z_{\imath}$ | The string, $e_t$ at $j=1$; Hermitian, of square $e_t$ |
-| $\tilde C_j=\frac{2\pi \tilde{Z}_{<j}\,\tilde{S}_{\Psi,+,j}}{h}$, $\tilde C_j^{*}=\frac{2\pi \tilde{Z}_{<j}\,\tilde{S}_{\Psi,-,j}}{h}$ | Mode and its star |
+| $\tilde C_j=2\pi \tilde{Z}_{<j}\,\tilde{S}_{\Psi,+,j}$, $\tilde C_j^{*}=2\pi \tilde{Z}_{<j}\,\tilde{S}_{\Psi,-,j}$ | Mode and its star |
 | $\{\tilde C_i,\tilde C_j\}=0$, $\{\tilde C_i,\tilde C_j^{*}\}=\delta_{ij}e_t$ | Canonical anticommutators (verified, error $0$) |
 | $\tilde N_j=\tilde C_j^{*}\tilde C_j=\tfrac12(e_t-\tilde Z_j)$ | Occupation of a site |
 | $\prod_j\tilde Z_j$ | Whole-chain parity; boundary-condition sectors |

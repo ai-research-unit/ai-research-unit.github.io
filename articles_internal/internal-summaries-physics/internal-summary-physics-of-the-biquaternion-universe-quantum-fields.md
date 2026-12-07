@@ -69,7 +69,7 @@ and the theorem is complete in the algebra: half-integer spin means a sign under
 **Field operators and the mode expansion.**
 
 $$
-\tilde\Xi_{\mathrm{fop}}(X,r'_t)=\int\frac{d^{3}p}{h^{3}}\sqrt{\frac{h c}{4\pi E_{\vec p}}}\sum_{r=1}^{2}\Bigl[a_{\mathrm{fop},r}(\vec p)\tilde\Xi_+^{(r)}(\vec p)e^{-i\cdots}+b^{\dagger}\cdots\Bigr].
+\tilde\Xi_{\mathrm{fop}}(X,r'_t)=\int d^{3}p\sqrt{\frac{1}{4\pi E_{\vec p}}}\sum_{r=1}^{2}\Bigl[a_{\mathrm{fop},r}(\vec p)\tilde\Xi_+^{(r)}(\vec p)e^{-i\cdots}+b^{\dagger}\cdots\Bigr].
 $$
 
 **Wick, Bogoliubov, path integrals.** The corpus restates Wick's theorem as the statement that the contraction is the two-point function of the GNS form; Bogoliubov transformations are the congruences that preserve the form; the functional integral is over the algebra-valued field with the action of the previous category; the generating functional and the effective action are the Legendre pair; the functional determinant is the Fredholm determinant of the operator, and it is where the conformal anomaly enters.
@@ -88,7 +88,7 @@ $$
 **Unruh and Hawking.**
 
 $$
-T=\frac{h\,a}{4\pi^{2} c k_B},\qquad T=\frac{h\,\kappa}{4\pi^{2} c k_B},\qquad T_{\mathrm H}=\frac{h c^{3}}{16\pi^{2} GMk_B}.
+T=\frac{a}{4\pi^{2}},\qquad T=\frac{\kappa}{4\pi^{2}},\qquad T_{\mathrm H}=\frac{1}{16\pi^{2} M}.
 $$
 
 The derivation in the algebra uses the Rindler wedge $R=\{(r'_t,r_x):r_x>|r'_t|\}$, the hyperbolic coordinates
@@ -194,11 +194,11 @@ computed from the vertex correction. The corpus records the one-loop value and s
 **The photon and the Casimir effect.**
 
 $$
-\boxed{\;E_0=\sum_{r=0}^{3}\sigma_{\mathrm{met},r}\sum_{\text{modes}}\tfrac12h\nu_k,\qquad \sum_{r=0}^{3}\sigma_{\mathrm{met},r}=-1+1+1+1=2\;}
+\boxed{\;E_0=\sum_{r=0}^{3}\sigma_{\mathrm{met},r}\sum_{\text{modes}}\tfrac12\nu_k,\qquad \sum_{r=0}^{3}\sigma_{\mathrm{met},r}=-1+1+1+1=2\;}
 $$
 
 $$
-\boxed{\;\frac{E_{\mathrm{EM}}}{A}=-\frac{\pi^{2}h c}{1440\pi a^{3}},\qquad \frac{F_{\mathrm{EM}}}{A}=-\frac{\pi^{2}h c}{480\pi a^{4}}\;}
+\boxed{\;\frac{E_{\mathrm{EM}}}{A}=-\frac{\pi^{2}}{1440\pi a^{3}},\qquad \frac{F_{\mathrm{EM}}}{A}=-\frac{\pi^{2}}{480\pi a^{4}}\;}
 $$
 
 **The non-trivial claim.** The vacuum energy is the metric signature traced over the four polarisations: $-1$ for the scalar and $+1$ for each of the three vectors, so the sum is $2=\mathrm{tr}\,\eta$. The count is therefore not a convention but a signature count read in the algebra, and it is the reason the photon contributes two net degrees of freedom after the two unphysical ones cancel.
@@ -282,7 +282,7 @@ $$
 $$
 
 $$
-T=\frac{h\kappa}{4\pi^{2} ck_B},\qquad T_{\imath}{}^{\imath}=\frac{c}{24\pi}R,\qquad
+T=\frac{\kappa}{4\pi^{2}},\qquad T_{\imath}{}^{\imath}=\frac{1}{24\pi}R,\qquad
 S_A\le|\partial A|\log2 .
 $$
 

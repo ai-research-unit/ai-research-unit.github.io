@@ -27,7 +27,7 @@ The continuum object $Z=\int\mathcal{D}\mathcal{A}\exp(i\theta_{\mathrm{ym}})$ i
 The measure is the finite product of compact-group integrals,
 
 $$
-Z=\int\prod_n\prod_{\imath=0}^{3}dU_{\imath}(n)\exp\bigl(-\tfrac{2\pi}{h}S_W[\tilde{U}]\bigr),\qquad dU=\frac{1}{2\pi^2}\sin^2\theta\,d\theta\,d\Omega(\vec{u}),\qquad \int dU=1,
+Z=\int\prod_n\prod_{\imath=0}^{3}dU_{\imath}(n)\exp\bigl(-2\pi\,S_W[\tilde{U}]\bigr),\qquad dU=\frac{1}{2\pi^2}\sin^2\theta\,d\theta\,d\Omega(\vec{u}),\qquad \int dU=1,
 $$
 
 with $dU_{\imath}(n)$ the Haar measure on $\mathrm{SU}(2)$ normalised to unit total mass, in angular coordinates $\tilde{U}=\cos\theta e_t+\sin\theta(\vec{u}\cdot\vec{e})$: the configuration space is a product of copies of the unit-quaternion three-sphere, so this is the biquaternion path integral made finite.

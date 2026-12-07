@@ -158,7 +158,7 @@ a scalar label and not a vector. The definition is the dimension of the carrier'
 
 ### The Spinor Convention
 
-**Definition (elementary spinor).** An **elementary spinor** is an element of a complex two-dimensional space on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta_{\mathrm{cen}}$ about $\vec u$ multiplies it by $\exp(-\frac{2\pi i\,\theta_{\mathrm{cen}}\,\vec u\,\vec S}{h})$. In $\mathbb{B}$ the carrier is a minimal left ideal,
+**Definition (elementary spinor).** An **elementary spinor** is an element of a complex two-dimensional space on which the left multiplications act irreducibly with weights $+\tfrac12$ and $-\tfrac12$, so that a rotation through $\theta_{\mathrm{cen}}$ about $\vec u$ multiplies it by $\exp(-2\pi i\,\theta_{\mathrm{cen}}\,\vec u\,\vec S)$. In $\mathbb{B}$ the carrier is a minimal left ideal,
 $$
 S_\pm(\vec u)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u),\qquad \tilde\Pi_{\mathrm{id},\pm}(\vec u)=\tfrac12\bigl(e_t\pm i\vec u\bigr),
 $$

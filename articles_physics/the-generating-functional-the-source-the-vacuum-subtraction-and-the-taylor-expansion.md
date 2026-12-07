@@ -9,9 +9,9 @@
 $$
 Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\big),
 \qquad
-\theta_{\mathrm{act}}:=\frac{2\pi\,\mathrm{Re}\,S[\tilde\Xi]}{h},
+\theta_{\mathrm{act}}:=2\pi\,\mathrm{Re}\,S[\tilde\Xi],
 \qquad
-\theta_{\mathrm{src}}:=\frac{2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle}{h},
+\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle,
 $$
 with $\langle\cdot,\cdot\rangle$ the real bilinear form of [The Functional Integral in Biquaternionic Form](the-functional-integral-in-biquaternionic-form.html), $\langle\tilde Q,\tilde Q_1\rangle=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde Q^{*}\tilde Q_1)$. The integral is that article's; what this article states is the object it becomes once the source is taken seriously — the three operations the corpus performs with $Z$ and had never written, and the two numbers the operations produce.
 
