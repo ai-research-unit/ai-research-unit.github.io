@@ -3,27 +3,29 @@
 ----> <a href="../articles_physics/the-wigner-function-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The biquaternionic Wigner function is the standard $x$–$p$ Wigner transform of the field taken in the algebra — $\tilde W_\Xi(r,\vec p)=h^{-3}\int d^{3}s\,e^{-i\theta_{\mathrm{spa}}}\tilde\Xi^{*}(r-\vec s/2)\tilde\Xi(r+\vec s/2)$ ($h$ Planck's constant, $\theta_{\mathrm{spa}}=2\pi\vec\nu_\Phi\cdot\vec r$ the real spatial phase angle, $\tilde\Xi$ the field element, $\tilde\Xi^{*}$ its conjugate) — an element of $\mathbb{B}$ at each phase-space point, whose two marginal moments are the density and the current, and whose $\varepsilon_{\mathrm{cls}}\to0$ limit is the phase-space density of the polar-form fluid on the mass shell.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** The biquaternionic Wigner function is the standard $x$–$p$ Wigner transform of the field taken in the algebra — $\tilde W_\Xi(r,\vec p)=\int d^{3}s\,e^{-i\theta_{\mathrm{spa}}}\tilde\Xi^{*}(r-\vec s/2)\tilde\Xi(r+\vec s/2)$ ($\theta_{\mathrm{spa}}=2\pi\vec\nu_\Phi\cdot\vec r$ the real spatial phase angle, $\tilde\Xi$ the field element, $\tilde\Xi^{*}$ its conjugate) — an element of $\mathbb{B}$ at each phase-space point, whose two marginal moments are the density and the current, and whose $\varepsilon_{\mathrm{cls}}\to0$ limit is the phase-space density of the polar-form fluid on the mass shell.
 
 ## The Load-Bearing Ideas
 
 ### 1. The definition, and the four conventions that fix it
 
-For a complex-valued field $\Xi$ on $\mathbb{R}^{3}$ the standard transform is $W(\vec r,\vec p)=h^{-3}\int d^{3}s\,e^{-i\theta_{\mathrm{spa}}}\Xi^{*}(\vec r-\vec s/2)\Xi(\vec r+\vec s/2)$, and the article takes: the relative coordinate $\vec s$ with a half offset, so the two field arguments are symmetric about $\vec r$; the kernel $e^{-i\theta_{\mathrm{spa}}}$ with $\vec p$ as transform variable, so a plane wave of momentum $\vec p_0$ sits at $\vec p=\vec p_0$ and not $-\vec p_0$; the conjugate field at the lower offset, fixing the ordering; the normalisation $h^{-3}$, so $\int d^{3}p\,W=\Xi^{*}\Xi$ and $\int d^{3}r\,d^{3}p\,W=1$.
+For a complex-valued field $\Xi$ on $\mathbb{R}^{3}$ the standard transform is $W(\vec r,\vec p)=\int d^{3}s\,e^{-i\theta_{\mathrm{spa}}}\Xi^{*}(\vec r-\vec s/2)\Xi(\vec r+\vec s/2)$, and the article takes: the relative coordinate $\vec s$ with a half offset, so the two field arguments are symmetric about $\vec r$; the kernel $e^{-i\theta_{\mathrm{spa}}}$ with $\vec p$ as transform variable, so a plane wave of momentum $\vec p_0$ sits at $\vec p=\vec p_0$ and not $-\vec p_0$; the conjugate field at the lower offset, fixing the ordering; there is no normalisation prefactor, so $\int d^{3}p\,W=\Xi^{*}\Xi$ and $\int d^{3}r\,d^{3}p\,W=1$.
 
 The second and third conventions must agree, and the cost of getting them wrong is a sign in the momentum. A definition pairing $e^{-i\theta_{\mathrm{spa}}}$ with the opposite ordering is internally consistent but puts momentum $\vec p_0$ at $-\vec p_0$ — an error invisible for a real wave function, exactly the case that cannot catch it. The check is the plane wave, and it is the first thing to run on any implementation: with the convention above a packet of mean momentum $p_0$ is centred at $p_0$, and the reverse convention puts it at $-p_0$. The half-offset is fixed by the requirement that the first moment be the current and not twice it; with the full offset the wrong factor of two cannot be repaired by any normalisation.
 
 The biquaternionic version applies the same transform to the element with the element's own conjugation, the product being the algebra's and not a pointwise one:
 
 $$
-\tilde W_\Xi(r,\vec p)=\frac{1}{h^{3}}\int d^{3}s\;e^{-i\theta_{\mathrm{spa}}}\;\tilde\Xi^{*}\Bigl(r-\frac{\vec s}{2}\Bigr)\tilde\Xi\Bigl(r+\frac{\vec s}{2}\Bigr).
+\tilde W_\Xi(r,\vec p)=\int d^{3}s\;e^{-i\theta_{\mathrm{spa}}}\;\tilde\Xi^{*}\Bigl(r-\frac{\vec s}{2}\Bigr)\tilde\Xi\Bigl(r+\frac{\vec s}{2}\Bigr).
 $$
 
 Three properties follow at once: at $\vec s=0$ the product is the element $\tilde\Xi^{*}\tilde\Xi$ whose scalar part is $\lVert\tilde\Xi\rVert^{2}$, so the density is present before any integration — the scalar part and the element coincide only when the field is central; the element is an element — no matrix, no basis; and the definition is pointwise in the frame, no derivative appearing, so no metric enters and it carries to curved bookkeeping unchanged, provided $\vec s$ is taken along a geodesic and the offset is by half the proper length. Two conjugations exist in the corpus and must not be interchanged: the Wigner transform uses the complex conjugation of coefficients only; the central $i$ is untouched, because the transform's kernel is complex and not quaternionic.
 
 ### 2. The marginals are the density and the current
 
-Zeroth moment. With $\int d^{3}p\,e^{-i\theta_{\mathrm{spa}}}=h^{3}\delta^{3}(\vec s)$,
+Zeroth moment. With $\int d^{3}p\,e^{-i\theta_{\mathrm{spa}}}=\delta^{3}(\vec s)$,
 
 $$
 \int d^{3}p\;\tilde W_\Xi=\mathrm{Sc}\bigl[\tilde\Xi^{*}(r)\tilde\Xi(r)\bigr]=\lVert\tilde\Xi\rVert^{2}=\rho_{\mathrm{num}}(r),
@@ -31,10 +33,10 @@ $$
 
 exact and needing no approximation. The step that carries a general element to a number is $\mathrm{Sc}$ (the scalar part), and that is the whole of the column-independence: the momentum marginal *is* the element $\tilde\Xi^{*}\tilde\Xi$ at the event, and the density the fluid articles call $\rho_{\mathrm{num}}$ is its scalar part. What this does not say: it does not say the Wigner element is non-negative, so it does not say a phase-space density exists — a positive marginal is compatible with a distribution negative somewhere, and the marginal statement is the weakest of the properties and the one that survives unconditionally.
 
-First moment. From $\int d^{3}p\,p_{\imath}e^{-i\theta_{\mathrm{spa}}}=i\frac{h}{2\pi}h^{3}\partial_{\imath}\delta^{3}(\vec s)$ and one integration by parts,
+First moment. From $\int d^{3}p\,p_{\imath}e^{-i\theta_{\mathrm{spa}}}=i\frac{1}{2\pi}\partial_{\imath}\delta^{3}(\vec s)$ and one integration by parts,
 
 $$
-\int d^{3}p\;p_{\imath}\tilde W_\Xi=\frac{h}{4\pi i}\Bigl[\tilde\Xi^{*}\frac{\partial\tilde\Xi}{\partial r_{\imath}}-\frac{\partial\tilde\Xi^{*}}{\partial r_{\imath}}\tilde\Xi\Bigr],
+\int d^{3}p\;p_{\imath}\tilde W_\Xi=\frac{1}{4\pi i}\Bigl[\tilde\Xi^{*}\frac{\partial\tilde\Xi}{\partial r_{\imath}}-\frac{\partial\tilde\Xi^{*}}{\partial r_{\imath}}\tilde\Xi\Bigr],
 $$
 
 and with the polar-form identity for the bracket and $\partial S_{\tilde\Xi}/\partial r_{\imath}=p_{\imath}$ ($S_{\tilde\Xi}$ the real action),
@@ -71,7 +73,7 @@ $$
 \tilde W_\Xi=\bigl(W[a]+W[b]\bigr)+i\bigl(W[a,b]-W[b,a]\bigr),
 $$
 
-exact, $W[a]$ the self-transform and $W[a,b]$ the cross transform: the real part is the total phase-space density of the pair of real fields, the imaginary part measures the local correlation of the two quadratures, vanishing when they are uncorrelated at every scale. The polar form identifies them as $a=\lVert\tilde\Xi\rVert\cos\frac{2\pi S_{\tilde\Xi}}{h}$, $b=\lVert\tilde\Xi\rVert\sin\frac{2\pi S_{\tilde\Xi}}{h}$, with $a^{2}+b^{2}=\rho_{\mathrm{num}}$ — so the real part is the phase-space image of the density and the imaginary part the phase-space image of the phase gradient's correlation.
+exact, $W[a]$ the self-transform and $W[a,b]$ the cross transform: the real part is the total phase-space density of the pair of real fields, the imaginary part measures the local correlation of the two quadratures, vanishing when they are uncorrelated at every scale. The polar form identifies them as $a=\lVert\tilde\Xi\rVert\cos2\pi S_{\tilde\Xi}$, $b=\lVert\tilde\Xi\rVert\sin2\pi S_{\tilde\Xi}$, with $a^{2}+b^{2}=\rho_{\mathrm{num}}$ — so the real part is the phase-space image of the density and the imaginary part the phase-space image of the phase gradient's correlation.
 
 Where the algebra exceeds a complex number — the rotor. With $\tilde\Xi=\lVert\tilde\Xi\rVert\tilde U_{\mathrm{rot}}\xi$, the rotor appears twice, once conjugated at each offset, giving $\tilde U_{\mathrm{rot}}^{*}(r-\vec s/2)\tilde U_{\mathrm{rot}}(r+\vec s/2)=1+\vec s\cdot(\text{rotor gradient})+\cdots$: a constant rotor cancels — a uniformly spinning field has the same Wigner function as a spinless one with the same density and phase, the Wigner statement that a global spin rotation is invisible in the scalar marginals — while a varying rotor does not cancel, its gradients appearing at first order in $\vec s$, i.e. in the imaginary part the first moment reads. The decomposition is basis-dependent for a turning unit element; the invariant objects are the scalar part and the norm, and those are what the marginals use.
 
@@ -80,7 +82,7 @@ Where the algebra exceeds a complex number — the rotor. With $\tilde\Xi=\lVert
 Expanding the two offsets to first order with $\tilde\Xi=\lVert\tilde\Xi\rVert e^{i\theta_{\mathrm{phs}}}u$,
 
 $$
-\tilde\Xi^{*}\Bigl(r-\frac{\vec s}{2}\Bigr)\tilde\Xi\Bigl(r+\frac{\vec s}{2}\Bigr)=\rho_{\mathrm{num}}(r)e^{i\theta_{\mathrm{sft}}}\bigl(1+\mathcal{O}(s^{2})\bigr),\quad \theta_{\mathrm{sft}}=\frac{2\pi\vec s\cdot\vec\nabla_\Phi S_{\tilde\Xi}}{h}\in\mathbb{R},
+\tilde\Xi^{*}\Bigl(r-\frac{\vec s}{2}\Bigr)\tilde\Xi\Bigl(r+\frac{\vec s}{2}\Bigr)=\rho_{\mathrm{num}}(r)e^{i\theta_{\mathrm{sft}}}\bigl(1+\mathcal{O}(s^{2})\bigr),\quad \theta_{\mathrm{sft}}=2\pi\vec s\cdot\vec\nabla_\Phi S_{\tilde\Xi}\in\mathbb{R},
 $$
 
 $$
@@ -92,7 +94,7 @@ the fluid's phase-space density supported on the momentum the flow carries, henc
 The width is the quantum. For a normalised Gaussian of position width $\sigma$,
 
 $$
-\mathrm{Var}(p)=\frac{h^{2}}{16\pi^{2}\sigma^{2}}=\frac{1}{4\pi^{2}}\frac{1}{4\sigma^{2}},\qquad Q_{\mathrm{qnt}}(r_0)=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}\bigg|_{r_0}=\frac{h^{2}}{16\pi^{2}m\sigma^{2}}=\frac{\mathrm{Var}(p)}{m},
+\mathrm{Var}(p)=\frac{1}{16\pi^{2}\sigma^{2}}=\frac{1}{4\pi^{2}}\frac{1}{4\sigma^{2}},\qquad Q_{\mathrm{qnt}}(r_0)=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}\bigg|_{r_0}=\frac{1}{16\pi^{2}m\sigma^{2}}=\frac{\mathrm{Var}(p)}{m},
 $$
 
 at the packet's centre, the same quantum potential that modifies the shell, $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$: the fluid's momentum is the mean of a distribution of non-zero width, and how far the mean sits off the classical shell is set by that width. The dimension clause: the display is one-dimensional; in three dimensions the Laplacian contributes one term per direction, the ratio at the centre is $-3/(2\sigma^{2})$, and the identity reads $Q_{\mathrm{qnt}}(r_0)=\mathrm{Var}_{\mathrm{tr}}(p)/m$ with $\mathrm{Var}_{\mathrm{tr}}$ the trace of the momentum covariance — per component there is exactly a factor of three and no other. The identity is exact for the Gaussian only: for a general state the relation involves the density's third derivatives, and the Gaussian is the family in which they vanish; the article states the Gaussian identity and does not generalise it.
@@ -108,13 +110,13 @@ The numerical checks, with positions in units of $1/\nu_m$, momenta in units of 
 | $\max\lvert\int dp\,W-\Xi^{*}\Xi\rvert$ | $7.1\times10^{-7}$ |
 | $\int dx\,dp\,W$ | $0.999\,999\,1$ |
 | $\max\lvert\int dp\,p\,W-\Xi^{*}\Xi\,p_0\rvert$ | $4.0\times10^{-6}$ |
-| $W(x_0,p_0)$ and $1/(\pi\frac{h}{2\pi})$ | $0.318\,309\,886\,183\,790\,7$ (both) |
-| $\mathrm{Var}(p)$ from the Wigner distribution / $\frac{1}{4\pi^{2}}/(4\sigma^{2})$ | $0.999\,978\,2$ / $1$ |
-| $Q_{\mathrm{qnt}}$ at the centre, finite differences | $0.997\,781\,1$ |
-| minimum of $W$ for $(\lvert0\rangle+\lvert1\rangle)/\sqrt2$ | $-0.113\,359\,879\,579\,893\,8$ |
+| $W(x_0,p_0)$ and $2$ | $2$ (both) |
+| $\mathrm{Var}(p)$ from the Wigner distribution / $\frac{1}{4\pi^{2}}/(4\sigma^{2})$ | $0.0253286$ / $0.0253$ |
+| $Q_{\mathrm{qnt}}$ at the centre, finite differences | $0.0252741$ |
+| minimum of $W$ for $(\lvert0\rangle+\lvert1\rangle)/\sqrt2$ | $-0.712\,261\,129\,8$ |
 | fraction of grid with $W<0$ | $1.89\%$ |
 
-The peak agrees with $1/(\pi\frac{h}{2\pi})$ to the last digit a double can hold — the check that the normalisation is right, since an error of $\pi$ or $2\pi$ moves it and nothing else in the table. The two quantum-potential values agree to about $2\times10^{-3}$, the accuracy of a second difference on a grid of spacing $0.033$, while the exact values agree identically — and a plus sign on the quantum potential would give $-1$ in that row, visible at once.
+The peak agrees with $2$ to the last digit a double can hold — the check that the normalisation is right, since an error of $\pi$ or $2\pi$ moves it and nothing else in the table. The two quantum-potential values agree to about $2\times10^{-3}$, the accuracy of a second difference on a grid of spacing $0.033$, while the exact values agree identically — and a plus sign on the quantum potential would give $-0.0253$ in that row, visible at once.
 
 ## What Is Established and What Is Interpretation
 
@@ -130,7 +132,7 @@ Not claimed: that the Wigner element is non-negative; that the quadrature decomp
 2. Its zeroth moment is $\mathrm{Sc}[\tilde\Xi^{*}\tilde\Xi]=\lVert\tilde\Xi\rVert^{2}=\rho_{\mathrm{num}}$ exactly, its first moment the mass times the current read from the scalar part, and its temporal moment the same with the slot's $i$ restored.
 3. At indexed rungs the remainder of the zeroth moment carries spin density, polarization one rank higher, or four partial densities, so the density is column-independent only as the scalar part.
 4. The element splits exactly into the two quadratures' Wigner functions plus their cross term, and in the $\varepsilon_{\mathrm{cls}}\to0$ limit it collapses to $\rho_{\mathrm{num}}\delta^{3}(\vec p-\vec\nabla_\Phi S_{\tilde\Xi})$ on the mass shell, with the Gaussian width equal to the quantum potential times the mass.
-5. Non-Gaussian pure states are negative somewhere — minimum $-0.113\,359\,879\,579\,893\,8$ over $1.89\%$ of the grid for the first two oscillator levels superposed — so the fluid picture is a projection whose projected-out part is not zero and no equation of state can be exact.
+5. Non-Gaussian pure states are negative somewhere — minimum $-0.712\,261\,129\,8$ over $1.89\%$ of the grid for the first two oscillator levels superposed — so the fluid picture is a projection whose projected-out part is not zero and no equation of state can be exact.
 
 ## One-Sentence Version
 
