@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 The classical equations of motion are the statement that the action is stationary. Two exact relations of the quantum theory descend from that statement by one and the same device — the integration of a total derivative in field space — and they are the subject of this article.
@@ -36,7 +38,7 @@ $$
 Performing the derivative and taking the expectation value in the presence of a module-valued source $\tilde J_{\Phi}$ gives the **working identity**
 $$
 \Big\langle\frac{\delta F}{\delta\tilde{Ξ}(x)}\Big\rangle_{\!J}
-+\frac{2\pi i}{h}\Big\langle  F\,\frac{\delta S}{\delta\tilde{Ξ}(x)}\Big\rangle_{\!J}
++2\pi i\Big\langle  F\,\frac{\delta S}{\delta\tilde{Ξ}(x)}\Big\rangle_{\!J}
 +\Big\langle  F\,\tilde J_{\Phi}(x)\Big\rangle_{\!J}=0,
 $$
 where the three terms are the variation of the inserted functional, the variation of the action, and the source. The entire content of the Schwinger–Dyson and Ward–Takahashi relations is the specialisation of this identity.
@@ -57,7 +59,7 @@ No component index and no privileged basis enter, and the variation of the actio
 
 Set $F=1$ in the working identity. The derivative term drops and
 $$
-\Big\langle\frac{\delta S}{\delta\tilde{Ξ}(x)}\Big\rangle_{\!J}=i\,\frac{h}{2\pi}\,\tilde{J}_{\Phi}\,x,
+\Big\langle\frac{\delta S}{\delta\tilde{Ξ}(x)}\Big\rangle_{\!J}=i\,\frac{1}{2\pi}\,\tilde{J}_{\Phi}\,x,
 $$
 which at $\tilde J_{\Phi}=0$ is the **quantum equation of motion**,
 $$
@@ -72,7 +74,7 @@ $$
 a sum of products with one field removed and a delta at the point of variation. The working identity becomes
 $$
 \Big\langle\frac{\delta S}{\delta\tilde{Ξ}(x)}\,\tilde{Ξ}(y_1)\cdots\tilde{Ξ}(y_n)\Big\rangle_{\!J}
-=i\,\frac{h}{2\pi}\Big(\tilde J_{\Phi}(x)\big\langle\tilde{Ξ}(y_1)\cdots\tilde{Ξ}(y_n)\big\rangle_{\!J}+\sum_{\imath\in\{x,y,z\}}\delta(y_{\imath}-x)\big\langle\tilde{Ξ}(y_1)\cdots\tilde{Ξ}(y_{k-1})\tilde{Ξ}(y_{k+1})\cdots\tilde{Ξ}(y_n)\big\rangle_{\!J}\Big),
+=i\,\frac{1}{2\pi}\Big(\tilde J_{\Phi}(x)\big\langle\tilde{Ξ}(y_1)\cdots\tilde{Ξ}(y_n)\big\rangle_{\!J}+\sum_{\imath\in\{x,y,z\}}\delta(y_{\imath}-x)\big\langle\tilde{Ξ}(y_1)\cdots\tilde{Ξ}(y_{k-1})\tilde{Ξ}(y_{k+1})\cdots\tilde{Ξ}(y_n)\big\rangle_{\!J}\Big),
 $$
 which is the hierarchy: the divergence of the current-like object $\delta S/\delta\tilde{Ξ}$ is a source term plus **contact terms**, and the contact terms are what distinguish the quantum equation from the naive insertion of the classical equation. At coincident points the equation is distributional, and the delta terms are the whole of the difference. This is general and standard; it is not special to the connection, and the same structure appears for the scalar and the fermion below.
 
@@ -80,13 +82,13 @@ which is the hierarchy: the divergence of the current-like object $\delta S/\del
 
 The expectation-value form is the physical one, but there is a compact generating form that produces the whole hierarchy at once. Because inserting $\tilde{Ξ}(x)$ under the functional integral is the same as applying $\delta/\delta\tilde J_{\Phi}(x)$ to $Z[\tilde J_{\Phi}]$,
 $$
-\delta/\delta\tilde J_{\Phi}(x)\;Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde{Ξ}\;\tilde{Ξ}(x)\,\exp(\,\frac{2\pi i\,S}{h}+\langle\tilde J_{\Phi},\tilde{Ξ}\rangle_{*}),
+\delta/\delta\tilde J_{\Phi}(x)\;Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde{Ξ}\;\tilde{Ξ}(x)\,\exp(\,2\pi i\,S+\langle\tilde J_{\Phi},\tilde{Ξ}\rangle_{*}),
 $$
 the working identity with generic $F$ is equivalent to the operator equation
 $$
-\boxed{\;\Big(\frac{\delta S}{\delta\tilde{Ξ}}\Big)\Big[\frac{\delta}{\delta\tilde J}_{\Phi}\Big]\,Z[\tilde J_{\Phi}]=i\,\frac{h}{2\pi}\,\tilde{J}_{\Phi}\,x\,Z[\tilde J_{\Phi}]\;}
+\boxed{\;\Big(\frac{\delta S}{\delta\tilde{Ξ}}\Big)\Big[\frac{\delta}{\delta\tilde J}_{\Phi}\Big]\,Z[\tilde J_{\Phi}]=i\,\frac{1}{2\pi}\,\tilde{J}_{\Phi}\,x\,Z[\tilde J_{\Phi}]\;}
 $$
-the **master Schwinger–Dyson equation**. Setting $F=1$ recovers the quantum equation of motion; expanding both sides in powers of $\tilde J_{\Phi}$ and using $Z=\exp(\frac{W}{i\,\frac{h}{2\pi}})$ generates the whole hierarchy of the connected correlation functions. The bracket in the box means that the classical variation $\delta S/\delta\tilde{Ξ}$ is evaluated with the field replaced by the operator $\delta/\delta\tilde J_{\Phi}$.
+the **master Schwinger–Dyson equation**. Setting $F=1$ recovers the quantum equation of motion; expanding both sides in powers of $\tilde J_{\Phi}$ and using $Z=\exp(\frac{2\pi W}{i})$ generates the whole hierarchy of the connected correlation functions. The bracket in the box means that the classical variation $\delta S/\delta\tilde{Ξ}$ is evaluated with the field replaced by the operator $\delta/\delta\tilde J_{\Phi}$.
 
 **Finite-dimensional check.** On the Hermitian positive-definite matrix
 $$
@@ -144,11 +146,11 @@ $$
 with $d^4r=d^4x=c\,d^4r_\Phi$ the older measure, so the $1/c$ of the frame action is carried by the measure. Here $\tilde J_{\Phi}$ is some current — that is, $QS$ is a total divergence, so that the transformation is a symmetry of the bulk action up to a boundary term. Take $F$ in the working identity and replace the generic variation by the symmetry variation $Q$:
 $$
 0=\int\mathcal{D}\tilde{Ξ}\;Q\Big(F\,\exp(i\theta_{\mathrm{act}})\Big)
-=\int\mathcal{D}\tilde{Ξ}\;\exp(i\theta_{\mathrm{act}})\Big(QF+\frac{2\pi i}{h}F\,QS\Big),
+=\int\mathcal{D}\tilde{Ξ}\;\exp(i\theta_{\mathrm{act}})\Big(QF+2\pi iF\,QS\Big),
 $$
 where the second equality uses the **invariance of the measure**, $\int\mathcal{D}\tilde{Ξ}\,Q(\;\cdot\;)=0$ — the assumption that the measure, and not only the action, is invariant. Then
 $$
-\big\langle  QF\big\rangle+\frac{2\pi i}{h}\Big\langle  F\int  d^4r\,\langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle_{\natural}\Big\rangle=0 .
+\big\langle  QF\big\rangle+2\pi i\Big\langle  F\int  d^4r\,\langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle_{\natural}\Big\rangle=0 .
 $$
 For $F=1$ this is the statement that the current is conserved inside the vacuum:
 $$
@@ -161,7 +163,7 @@ $$
 $$
 the **Ward–Takahashi identity**. The contact terms are the variation of the inserted fields, exactly as in the Schwinger–Dyson case, and they are distributional at coincident points.
 
-The angle is $\theta_{\mathrm{act}}=\frac{2\pi \mathrm{Re}\,S}{h}$: the real part of the action is taken before dividing by $\frac{h}{2\pi}$, so the angle is real.
+The angle is $\theta_{\mathrm{act}}=2\pi \mathrm{Re}\,S$: the real part of the action is taken before multiplying by $2\pi$, so the angle is real.
 
 **The premise is measure invariance.** The step from the action's invariance to the identity is the invariance of the measure, and it is the step that can fail. Where the measure is not invariant, $QS$ need not vanish inside correlators and the divergence carries an extra term — the anomaly. The algebra does not supply the measure, so this is the premise the framework cannot check; what it supplies is the generator $Q$, the current's home, and the form of the symmetry.
 
@@ -245,13 +247,13 @@ For a Yang–Mills theory the symmetry whose Ward–Takahashi identity is at iss
 
 The Schwinger–Dyson equations and the Ward–Takahashi identities descend from a single argument, the integration of a total derivative in field space, and both rest on the **translation invariance of the functional measure**. The working identity is
 $$
-\Big\langle\frac{\delta F}{\delta\tilde{Ξ}(x)}\Big\rangle_{\!J}+\frac{2\pi i}{h}\Big\langle  F\,\frac{\delta S}{\delta\tilde{Ξ}(x)}\Big\rangle_{\!J}+\big\langle  F\,\tilde J_{\Phi}(x)\big\rangle_{\!J}=0,
+\Big\langle\frac{\delta F}{\delta\tilde{Ξ}(x)}\Big\rangle_{\!J}+2\pi i\Big\langle  F\,\frac{\delta S}{\delta\tilde{Ξ}(x)}\Big\rangle_{\!J}+\big\langle  F\,\tilde J_{\Phi}(x)\big\rangle_{\!J}=0,
 $$
 which at $F=1$ gives the quantum equation of motion $\langle\delta S/\delta\tilde{Ξ}(x)\rangle=0$, at generic $F$ the contact-term hierarchy, and at the symmetry variation gives the Ward–Takahashi identity $\sum_{\imath}\varepsilon_{\imath}\,\partial/\partial R_{\imath}\,\langle j_{\imath} F\rangle=-\langle qF\rangle+\text{contact terms}$. The generating form is the **master Schwinger–Dyson equation**
 $$
-\Big(\frac{\delta S}{\delta\tilde{Ξ}}\Big)\Big[\frac{\delta}{\delta\tilde J}_{\Phi}\Big]Z[\tilde J_{\Phi}]=i\,\frac{h}{2\pi}\,\tilde{J}_{\Phi}\,x\,Z[\tilde J_{\Phi}],
+\Big(\frac{\delta S}{\delta\tilde{Ξ}}\Big)\Big[\frac{\delta}{\delta\tilde J}_{\Phi}\Big]Z[\tilde J_{\Phi}]=i\,\frac{1}{2\pi}\,\tilde{J}_{\Phi}\,x\,Z[\tilde J_{\Phi}],
 $$
-whose sign is fixed by the series convention $Z=\int\mathcal{D}\tilde{Ξ}\,\exp(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}})$, with $\theta_{\mathrm{src}}:=\langle\tilde J_{\Phi},\frac{2\pi \tilde{Ξ}\rangle}{h}$ the source angle built from a real pairing; its $J$-expansion generates the whole hierarchy, and the free case was checked in finite dimension.
+whose sign is fixed by the series convention $Z=\int\mathcal{D}\tilde{Ξ}\,\exp(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}})$, with $\theta_{\mathrm{src}}:=\langle\tilde J_{\Phi},2\pi \tilde{Ξ}\rangle$ the source angle built from a real pairing; its $J$-expansion generates the whole hierarchy, and the free case was checked in finite dimension.
 
 The algebra's contribution is specific and limited. It supplies the functional derivative as the module's own gradient, so that the argument needs no basis; the variation of the quadratic action as the central $W_{\mathrm{kinetic}}=\Box_\Phi-4\pi^{2}\nu_m^{2}$ on the module, so that the scalar hierarchy is generated by the central d'Alembertian and the mass; the chirality-off-diagonal fermionic variation, from the right-multiplication mass term, which is the algebraic origin of the axial anomaly's structure; the central phase as the canonical one-parameter symmetry, with generator $i$ and current in the material sector $\mathbb{B}_{\Phi}$; and the module's chirality structure as the carrier of the anomaly's Jacobian. It does **not** supply the functional measure or its invariance, which is the premise of every identity here; the contact terms; the master equation; the local Ward–Takahashi derivation; the anomaly coefficient; or the Slavnov–Taylor identities of the non-abelian theory. The quantum Yang–Mills equation of the companion article is the connection instance of the same argument, the axial anomaly of the anomaly articles is the failure of its measure premise, and the BRST nilpotency of the BRST article is what makes the non-abelian identities close.
 
@@ -269,10 +271,10 @@ The algebra's contribution is specific and limited. It supplies the functional d
 | $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ | d'Alembertian, series convention |
 | $W_{\mathrm{kinetic}}=\Box_\Phi-4\pi^{2}\nu_m^{2}$ | Quadratic operator |
 | $a$ | adjoint index of the algebra, written low |
-| $Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde{Ξ}\,\exp(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}})$, $\theta_{\mathrm{src}}:=\langle\tilde J_{\Phi},\frac{2\pi \tilde{Ξ}\rangle}{h}$ | Functional integral with module-valued source |
+| $Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde{Ξ}\,\exp(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}})$, $\theta_{\mathrm{src}}:=\langle\tilde J_{\Phi},2\pi \tilde{Ξ}\rangle$ | Functional integral with module-valued source |
 | $\delta F/\delta\tilde{Ξ}$ | Module gradient, defined through the pairing |
 | $\langle\delta S/\delta\tilde{Ξ}(x)\rangle=0$ | Quantum equation of motion |
-| $\big(\delta S/\delta\tilde{Ξ}\big)[\delta/\delta\tilde J_{\Phi}]Z=i\,\frac{h}{2\pi}\,\tilde{J}_{\Phi}\,Z$ | Master Schwinger–Dyson equation |
+| $\big(\delta S/\delta\tilde{Ξ}\big)[\delta/\delta\tilde J_{\Phi}]Z=i\,\frac{1}{2\pi}\,\tilde{J}_{\Phi}\,Z$ | Master Schwinger–Dyson equation |
 | $Q$, $Q\tilde{Ξ}=i\tilde{Ξ}$ | Symmetry generator; central phase generator |
 | $j_{\imath}$, $\tilde J_{\Phi}=\sum_{\jmath} J_{\jmath} e_{\jmath}\in\mathbb{B}_{\Phi}$ | Noether current of the central phase |
 | $\sum_{\imath}\varepsilon_{\imath}\,\partial/\partial R_{\imath}\,\langle j_{\imath} F\rangle=-\langle qF\rangle+\text{contact terms}$ | Ward–Takahashi identity |

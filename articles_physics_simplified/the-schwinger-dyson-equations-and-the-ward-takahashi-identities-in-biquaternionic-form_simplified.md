@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Both families of exact quantum relations — the Schwinger–Dyson equations, which are the equations of motion holding inside correlation functions, and the Ward–Takahashi identities, which are Noether's theorem holding inside correlation functions — follow from one total-derivative argument whose single premise is the translation invariance of the functional measure; what the biquaternion algebra supplies is the functional derivative as the module's own gradient, the central kinetic operator that generates the hierarchy, and the central phase as its canonical symmetry whose current lives in $\mathbb{B}_{\Phi}$ — and what it cannot supply is the measure, so every identity here is conditional and its failure is the anomaly.
 
 ## The Load-Bearing Ideas
@@ -18,27 +20,27 @@ $$
 vanishes if the measure is translation invariant — if $\mathcal{D}(\tilde\Xi+\delta\tilde\Xi)=\mathcal{D}\tilde\Xi$ for every shift vanishing at the boundary — because the integral is then a shift of integration variable. Performing the derivative and taking the expectation in the presence of a module-valued source gives the working identity
 
 $$
-\Bigl\langle\frac{\delta F}{\delta\tilde\Xi(x)}\Bigr\rangle_{J}+\frac{2\pi i}{h}\Bigl\langle F\,\frac{\delta S}{\delta\tilde\Xi(x)}\Bigr\rangle_{J}+\bigl\langle F\,\tilde J_{\Phi}(x)\bigr\rangle_{J}=0,
+\Bigl\langle\frac{\delta F}{\delta\tilde\Xi(x)}\Bigr\rangle_{J}+2\pi i\Bigl\langle F\,\frac{\delta S}{\delta\tilde\Xi(x)}\Bigr\rangle_{J}+\bigl\langle F\,\tilde J_{\Phi}(x)\bigr\rangle_{J}=0,
 $$
 
 whose three terms are the variation of the inserted functional, the variation of the action, and the source; the whole content of both families is the specialisation of this identity — at generic $F$ it gives the Schwinger–Dyson equations, at $F$ built from a symmetry generator it gives the Ward–Takahashi identities, the distinction being which variation is nonzero. The premise is where the algebra is silent: translation invariance is an assumption about an infinite-dimensional measure that the finite-dimensional algebra does not carry — the algebra's object is the field value space $\mathbb{B}$, and the measure is a product of Lebesgue measures on the coefficients at each point, whose translation invariance is a property of the analytic regularisation, not of $\mathbb{B}$; where it holds the identities below hold, and where it fails the failure is carried by the anomaly. The one place the algebra is genuinely used: the functional derivative is defined through the pairing, $\delta F=\langle\delta F/\delta\tilde\Xi,\delta\tilde\Xi\rangle$, so it is the module's own gradient — no component index and no privileged basis enters.
 
 ### 2. The Schwinger–Dyson equations and their contact terms
 
-Setting $F=1$ drops the derivative term and gives $\langle\delta S/\delta\tilde\Xi(x)\rangle_{J}=i\tfrac{h}{2\pi}\tilde J_{\Phi}(x)$, which at $\tilde J_{\Phi}=0$ is the quantum equation of motion $\langle\delta S/\delta\tilde\Xi(x)\rangle=0$ — not a correction to the classical equation but a change of object, an equation between expectation values holding inside the integral where the field is integrated over. Setting $F=\tilde\Xi(y_{1})\cdots\tilde\Xi(y_{n})$ gives the hierarchy: the variation of the product is a sum of products with one field removed and a delta at the point of variation, so
+Setting $F=1$ drops the derivative term and gives $\langle\delta S/\delta\tilde\Xi(x)\rangle_{J}=i\tfrac{1}{2\pi}\tilde J_{\Phi}(x)$, which at $\tilde J_{\Phi}=0$ is the quantum equation of motion $\langle\delta S/\delta\tilde\Xi(x)\rangle=0$ — not a correction to the classical equation but a change of object, an equation between expectation values holding inside the integral where the field is integrated over. Setting $F=\tilde\Xi(y_{1})\cdots\tilde\Xi(y_{n})$ gives the hierarchy: the variation of the product is a sum of products with one field removed and a delta at the point of variation, so
 
 $$
 \Bigl\langle\frac{\delta S}{\delta\tilde\Xi(x)}\tilde\Xi(y_{1})\cdots\tilde\Xi(y_{n})\Bigr\rangle_{J}
-=i\frac{h}{2\pi}\Bigl(\tilde J_{\Phi}(x)\bigl\langle\tilde\Xi(y_{1})\cdots\tilde\Xi(y_{n})\bigr\rangle_{J}+\sum_{\imath\in\{x,y,z\}}\delta(y_{\imath}-x)\bigl\langle\tilde\Xi(y_{1})\cdots\tilde{Ξ}_{\mathrm{fop}}(y_{k})\cdots\tilde\Xi(y_{n})\bigr\rangle_{J}\Bigr),
+=i\frac{1}{2\pi}\Bigl(\tilde J_{\Phi}(x)\bigl\langle\tilde\Xi(y_{1})\cdots\tilde\Xi(y_{n})\bigr\rangle_{J}+\sum_{\imath\in\{x,y,z\}}\delta(y_{\imath}-x)\bigl\langle\tilde\Xi(y_{1})\cdots\tilde{Ξ}_{\mathrm{fop}}(y_{k})\cdots\tilde\Xi(y_{n})\bigr\rangle_{J}\Bigr),
 $$
 
 the divergence of the current-like object $\delta S/\delta\tilde\Xi$ equalling a source term plus *contact terms* — the contact terms being the whole of the difference between the quantum and the naive classical insertion, distributional at coincident points. In generating form, because inserting $\tilde\Xi(x)$ under the integral is applying $\delta/\delta\tilde J_{\Phi}(x)$ to $Z$, the working identity with generic $F$ is equivalent to the master equation
 
 $$
-\Bigl(\frac{\delta S}{\delta\tilde\Xi}\Bigr)\Bigl[\frac{\delta}{\delta\tilde J_{\Phi}}\Bigr]Z[\tilde J_{\Phi}]=i\frac{h}{2\pi}\tilde J_{\Phi}\,x\,Z[\tilde J_{\Phi}],
+\Bigl(\frac{\delta S}{\delta\tilde\Xi}\Bigr)\Bigl[\frac{\delta}{\delta\tilde J_{\Phi}}\Bigr]Z[\tilde J_{\Phi}]=i\frac{1}{2\pi}\tilde J_{\Phi}\,x\,Z[\tilde J_{\Phi}],
 $$
 
-the bracket meaning that the classical variation is evaluated with the field replaced by $\delta/\delta\tilde J_{\Phi}$; setting $F=1$ recovers the quantum equation of motion, and expanding both sides in powers of $\tilde J_{\Phi}$ using $Z=\exp(W/(i h/2\pi))$ generates the whole connected hierarchy, the sign being the one that makes the $J$-expansion reproduce the free propagator $W_{\mathrm{kinetic}}^{-1}$ and not its negative. A finite-dimensional check on $K=\begin{pmatrix}2&0.3&0\\0.3&1.4&0.2\\0&0.2&1.1\end{pmatrix}$ with $J=(0.5,-0.4,0.9)$ gives $A_{\mathrm{cph}}^{-1}J=(0.322647,-0.484316,0.906239)$ and $K(A_{\mathrm{cph}}^{-1}J)=J$ to machine precision, and the two-point contact term $W_{\mathrm{kinetic}}\langle\tilde\Xi\tilde\Xi^{\mathsf T}\rangle_{J}=I+\tilde J_{\Phi}\langle\tilde\Xi\rangle_{J}^{\mathsf T}$ closes to the same accuracy.
+the bracket meaning that the classical variation is evaluated with the field replaced by $\delta/\delta\tilde J_{\Phi}$; setting $F=1$ recovers the quantum equation of motion, and expanding both sides in powers of $\tilde J_{\Phi}$ using $Z=\exp(2\pi W/i)$ generates the whole connected hierarchy, the sign being the one that makes the $J$-expansion reproduce the free propagator $W_{\mathrm{kinetic}}^{-1}$ and not its negative. A finite-dimensional check on $K=\begin{pmatrix}2&0.3&0\\0.3&1.4&0.2\\0&0.2&1.1\end{pmatrix}$ with $J=(0.5,-0.4,0.9)$ gives $A_{\mathrm{cph}}^{-1}J=(0.322647,-0.484316,0.906239)$ and $K(A_{\mathrm{cph}}^{-1}J)=J$ to machine precision, and the two-point contact term $W_{\mathrm{kinetic}}\langle\tilde\Xi\tilde\Xi^{\mathsf T}\rangle_{J}=I+\tilde J_{\Phi}\langle\tilde\Xi\rangle_{J}^{\mathsf T}$ closes to the same accuracy.
 
 ### 3. The equations in the framework's theories
 
@@ -54,13 +56,13 @@ the free expectation solving the classical equation and the interaction contribu
 
 ### 4. The Ward–Takahashi identities, and the central phase as the canonical case
 
-For a derivation $Q$ generating a one-parameter group, $\delta\tilde\Xi=Q\tilde\Xi$, whose action is invariant in the local sense $QS=\int d^{4}r\,\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}$ with $d^{4}r=d^{4}x=c\,d^{4}r_{\Phi}$ the older measure — a total divergence — replacing the generic variation by $Q$ in the working identity and using the invariance of the measure gives $\langle QF\rangle+\tfrac{2\pi i}{h}\langle F\int d^{4}r\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}\rangle=0$; at $F=1$ the current is conserved inside the vacuum, and for $F$ a product of fields, with $Q=\int d^{4}r\,q(x)$, the identity holds locally as
+For a derivation $Q$ generating a one-parameter group, $\delta\tilde\Xi=Q\tilde\Xi$, whose action is invariant in the local sense $QS=\int d^{4}r\,\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}$ with $d^{4}r=d^{4}x=c\,d^{4}r_{\Phi}$ the older measure — a total divergence — replacing the generic variation by $Q$ in the working identity and using the invariance of the measure gives $\langle QF\rangle+2\pi i\langle F\int d^{4}r\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}\rangle=0$; at $F=1$ the current is conserved inside the vacuum, and for $F$ a product of fields, with $Q=\int d^{4}r\,q(x)$, the identity holds locally as
 
 $$
 \sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial R_{\imath}}\bigl\langle j_{\imath}(r_{x})F\bigr\rangle=-\bigl\langle q(r_{x})F\bigr\rangle+\text{contact terms},
 $$
 
-the angle being $\theta_{\mathrm{act}}=2\pi\mathrm{Re}\,S/h$, real because the real part is taken before dividing, and the step from the action's invariance to the identity being precisely the measure invariance that can fail. The framework's canonical symmetry is the central phase, $\tilde\Xi\mapsto e^{i\theta_{\mathrm{cph}}}\tilde\Xi$ with $Q\tilde\Xi=i\tilde\Xi$, generated by the central imaginary $i$ — the algebra's continuous symmetry, because $i$ is central and $e^{i\theta_{\mathrm{cph}}}$ commutes with every element of $\mathbb{B}$. Its Noether current is
+the angle being $\theta_{\mathrm{act}}=2\pi\mathrm{Re}\,S$, real because the real part is taken before multiplying by $2\pi$, and the step from the action's invariance to the identity being precisely the measure invariance that can fail. The framework's canonical symmetry is the central phase, $\tilde\Xi\mapsto e^{i\theta_{\mathrm{cph}}}\tilde\Xi$ with $Q\tilde\Xi=i\tilde\Xi$, generated by the central imaginary $i$ — the algebra's continuous symmetry, because $i$ is central and $e^{i\theta_{\mathrm{cph}}}$ commutes with every element of $\mathbb{B}$. Its Noether current is
 
 $$
 \tilde J_{\Phi}=i\bigl[\tilde\Xi^{*}(\tilde\nabla_{\Phi}\tilde\Xi)-(\tilde\nabla_{\Phi}\tilde\Xi^{*})\tilde\Xi\bigr]=\sum_{\jmath}J_{\jmath}e_{\jmath}\in\mathbb{B}_{\Phi},

@@ -3,7 +3,9 @@
 ----> <a href="../articles_physics/the-chain-after-the-action-from-the-integral-to-the-cross-section.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Eight rungs carry the promoted field to a number a detector reads — $S\to Z[J]\to W[J]\to\Gamma[\Xi_{\mathrm{cl}}]\to\{1\text{PI}\}\to\{\text{amputated}\}\to S_{\mathrm{matrix}}\to\sigma$ — and each rung is one removal: the integral removes the configuration, the logarithm the disconnected part, the Legendre transform the source, amputation the external leg, the mass shell the off-shellness, the square the phase. Two rows of the table are the corpus's own: one factor of $\frac{h}{2\pi}$ in every exponent and never two, and a sector split that factorises every functional rung but dies at the amplitude.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** Eight rungs carry the promoted field to a number a detector reads — $S\to Z[J]\to W[J]\to\Gamma[\Xi_{\mathrm{cl}}]\to\{1\text{PI}\}\to\{\text{amputated}\}\to S_{\mathrm{matrix}}\to\sigma$ — and each rung is one removal: the integral removes the configuration, the logarithm the disconnected part, the Legendre transform the source, amputation the external leg, the mass shell the off-shellness, the square the phase. Two rows of the table are the corpus's own: one factor of $\frac{1}{2\pi}$ in every exponent and never two, and a sector split that factorises every functional rung but dies at the amplitude.
 
 ## The Load-Bearing Ideas
 
@@ -30,16 +32,16 @@ The discard column is the useful one: it says what each rung *cannot* tell you, 
 
 Integration, logarithm, Legendre transform — that is the whole of rungs 1 to 4, and each operation is stated once and used everywhere. After rung 4 the chain leaves the functionals: the 1PI set is the Taylor coefficients of $\Gamma$, the amputated set divides out the external propagators, the $S$-matrix evaluates them on shell, the cross section squares them. The passage from a functional to a number is not one step but four.
 
-### 4. One factor of $\frac{h}{2\pi}$, in the exponent and never twice
+### 4. One factor of $\frac{1}{2\pi}$, in the exponent and never twice
 
-$\theta_{\mathrm{act}}:=2\pi\,\mathrm{Re}\,S/h$ and $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle/h$, so
+$\theta_{\mathrm{act}}:=2\pi\,\mathrm{Re}\,S$ and $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle$, so
 
 $$
 Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\big),\qquad
-W[\tilde J_{\Phi}]=-i\frac{h}{2\pi}\log Z[\tilde J_{\Phi}],
+W[\tilde J_{\Phi}]=-i\frac{1}{2\pi}\log Z[\tilde J_{\Phi}],
 $$
 
-and the loop expansion at rung 4 is in powers of $\frac{h}{2\pi}$. The failure the row prevents is a **second symbol**: $e^{iS/\hbar}$ written beside $e^{2\pi iS/h}$ is two symbols for one constant and puts a spurious $2\pi$ into a result. The chain has exactly one place where the quantum enters — the exponent at rung 2 — and the promotion's bracket writes the same constant in another chart.
+and the loop expansion at rung 4 is in powers of $\frac{1}{2\pi}$. The failure the row prevents is a **second normalisation**: $e^{iS}$ written beside $e^{2\pi iS}$ is two normalisations for one constant and puts a spurious $2\pi$ into a result. The chain has exactly one place where the quantum enters — the exponent at rung 2 — and the promotion's bracket writes the same constant in another chart.
 
 ### 5. The sector split factorises five rungs and not the last three
 
@@ -63,7 +65,7 @@ and the 1PI set inherits it coefficient by coefficient. The amplitude does not: 
 1. Eight rungs carry the promoted field to a measurable number, in an order that is forced rather than chosen.
 2. Each rung is a removal — configuration, disconnected part, source, reducible part, field dependence, off-shellness, phase — and no removal is performed twice.
 3. Four functionals and three operations come first; four sets of numbers and four subtractions come after.
-4. The corpus's own contribution is one factor of $\frac{h}{2\pi}$ in every exponent and never two, which is what stops a spurious $2\pi$ entering a result.
+4. The corpus's own contribution is one factor of $\frac{1}{2\pi}$ in every exponent and never two, which is what stops a spurious $2\pi$ entering a result.
 5. Its second is that the sector split factorises every functional rung and dies at the amplitude, which is why the scattering articles are not written twice.
 
 ## One-Sentence Version
