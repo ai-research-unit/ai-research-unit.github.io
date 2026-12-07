@@ -74,10 +74,10 @@
 <p>----&gt; <a href="../articles_physics/the-kms-condition-and-the-biquaternion-framework.html">Full version of this article</a></p>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-<p><strong>Claim.</strong> The KMS condition (named after Kubo, Martin and Schwinger) — that the correlation functions of a thermal state extend analytically into a strip of width $\beta=\frac{1}{2\pi k_BT}$ in the complex time plane and satisfy a boundary relation that exchanges the two operators and reverses the time argument — has imaginary time built into it, and the material sector $\mathbb{B}_{\Phi}$ of the biquaternion algebra has imaginary time intrinsically, its time coordinate being $i c t'$ by construction, so the condition acquires a natural algebraic home there: the shift $t'\to t'+i\beta$ is a shift along a direction the algebra already supplies, and the modular Hamiltonian that generates it is a Hermitian element, hence lies in the informational sector $\mathbb{B}_{\Psi}$.</p>
+<p><strong>Claim.</strong> The KMS condition (named after Kubo, Martin and Schwinger) — that the correlation functions of a thermal state extend analytically into a strip of width $\beta=\frac{1}{2\pi k_BT}$ in the complex time plane and satisfy a boundary relation that exchanges the two operators and reverses the time argument — has imaginary time built into it, and the material sector $\mathbb{B}_{\Phi}$ of the biquaternion algebra has imaginary time intrinsically, its time coordinate being $i t'$ by construction, so the condition acquires a natural algebraic home there: the shift $t'\to t'+i\beta$ is a shift along a direction the algebra already supplies, and the modular Hamiltonian that generates it is a Hermitian element, hence lies in the informational sector $\mathbb{B}_{\Psi}$.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-statement-of-the-condition">1. Statement of the condition</h3>
-<p>For a quantum system at inverse temperature $\beta=\frac{1}{2\pi k_BT}$ ($k_B$ Boltzmann's constant, $T$ the temperature), a state $\omega_\beta$ (a positive linear functional, $\omega_\beta(e_t)=1$, with $e_t$ the algebra's unit) and time translations $\alpha_{t'}$ (the Heisenberg evolution, with $t'=r'_t/c$), the thermal correlation function is</p>
+<p>For a quantum system at inverse temperature $\beta=\frac{1}{2\pi k_BT}$ ($k_B$ Boltzmann's constant, $T$ the temperature), a state $\omega_\beta$ (a positive linear functional, $\omega_\beta(e_t)=1$, with $e_t$ the algebra's unit) and time translations $\alpha_{t'}$ (the Heisenberg evolution, with $t'=r'_t$), the thermal correlation function is</p>
 <p>$$
 F_{AB}(t')=\omega_\beta\bigl(A\,\alpha_{t'}(B)\bigr),
 $$</p>
@@ -97,23 +97,23 @@ $$</p>
 <h3 id="3-the-material-sectors-intrinsic-imaginary-time">3. The material sector's intrinsic imaginary time</h3>
 <p>The material sector is the four-dimensional real subspace</p>
 <p>$$
-\tilde R_{\Phi}=i c t'\,e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z,\qquad t',r_x,r_y,r_z\in\mathbb{R},
+\tilde R_{\Phi}=i t'\,e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z,\qquad t',r_x,r_y,r_z\in\mathbb{R},
 $$</p>
-<p>the first coefficient imaginary, the three others real — and in the physical identification $t'$ is the material time and $r'_t=ct'$ its length. The imaginary character is intrinsic: not introduced by analytic continuation, not the result of a Wick rotation, but the algebraic structure of the subspace, the time coordinate multiplying the algebra's fundamental scalar $i$. The d'Alembertian</p>
+<p>the first coefficient imaginary, the three others real — and in the physical identification $t'$ is the material time and $r'_t=t'$ its length. The imaginary character is intrinsic: not introduced by analytic continuation, not the result of a Wick rotation, but the algebraic structure of the subspace, the time coordinate multiplying the algebra's fundamental scalar $i$. The d'Alembertian</p>
 <p>$$
 \Box_{\Phi}=-\frac{\partial^{2}}{\partial {r'_{t}}^{2}}+\Delta_{\Phi}
 $$</p>
 <p>is the ordinary Lorentzian wave operator: the same form as standard relativistic physics, with imaginary time now an algebraic feature rather than a computational device.</p>
 <h3 id="4-the-structural-fit-in-three-parts">4. The structural fit, in three parts</h3>
-<p>First, the imaginary time is intrinsic: the shift $t'\to t'+i\beta$ moves the real parameter off the real axis, and the imaginary direction it moves along is spanned by $i c t'$ of $\mathbb{B}_{\Phi}$, while the real part of the complexified time is spanned by the coefficient $h_t$ of $\mathbb{B}_{\Psi}$ — so the complexified time direction of KMS analyticity is the sum of the two sectors' time directions.</p>
+<p>First, the imaginary time is intrinsic: the shift $t'\to t'+i\beta$ moves the real parameter off the real axis, and the imaginary direction it moves along is spanned by $i t'$ of $\mathbb{B}_{\Phi}$, while the real part of the complexified time is spanned by the coefficient $h_t$ of $\mathbb{B}_{\Psi}$ — so the complexified time direction of KMS analyticity is the sum of the two sectors' time directions.</p>
 <p>Second, that direction has a natural algebraic realization:</p>
 <p>$$
 \mathbb{B}_{\Phi}\oplus i\,\mathbb{B}_{\Phi}=\mathbb{B}_{\Phi}\oplus\mathbb{B}_{\Psi}=\mathbb{B},
 $$</p>
-<p>a specific two-dimensional complex subspace of the full algebra spanned by $i c t'$ and $h_t$ — the KMS condition, requiring analyticity in this direction, has a natural home.</p>
+<p>a specific two-dimensional complex subspace of the full algebra spanned by $i t'$ and $h_t$ — the KMS condition, requiring analyticity in this direction, has a natural home.</p>
 <p>Third, the modular Hamiltonian lives in $\mathbb{B}_{\Psi}$: $H_{\mathrm{modular}}=-\log\mathcal{M}_{\mathrm{mod}}$ ($\mathcal{M}_{\mathrm{mod}}$ the modular operator), which in finite dimension is $\rho$ the density matrix and $H_{\mathrm{modular}}=-\log\rho$ — a positive Hermitian element, so a Hermitian element of the algebra, lying in $\mathbb{B}_{\Psi}$. This is an algebraic fact, not an interpretation; the interpretive content is that temperature, modular evolution and the imaginary-time shift are all encoded in $\mathbb{B}_{\Psi}$-valued operators acting on $\mathbb{B}_{\Phi}$-valued fields.</p>
 <h3 id="5-two-thermal-routes-with-the-rotation-and-without-it">5. Two thermal routes: with the rotation and without it</h3>
-<p>The standard route continues the real time, $\tau=i c t'$ with $t'=-i\tau/c$: the coefficient $i c t'$ becomes real $c\tau$, the metric becomes Euclidean, and the wave biquaternion is read on the real scalar axis where its biquaternion norm is definite — correct, and what the literature does. The alternative route needs no rotation, because the imaginary direction is already in the material sector: the wave biquaternion stays as the material element</p>
+<p>The standard route continues the real time, $\tau=i t'$ with $t'=-i\tau$: the coefficient $i t'$ becomes real $\tau$, the metric becomes Euclidean, and the wave biquaternion is read on the real scalar axis where its biquaternion norm is definite — correct, and what the literature does. The alternative route needs no rotation, because the imaginary direction is already in the material sector: the wave biquaternion stays as the material element</p>
 <p>$$
 \tilde P_{\Phi,E}=i\omega_n e_t+\vec p\in\mathbb{B}_{\Phi},
 $$</p>
@@ -126,7 +126,7 @@ $$</p>
 <p>In the standard treatment the antiperiodicity of the time-ordered fermionic functions follows from the spin–statistics theorem and is tied to the field's spin structure. In the framework, fermions are spinors lying in the fundamental module (a two-dimensional complex representation), and the operator $(-1)^F$ (fermion number mod 2) lives on a Fock space, which the algebra does not provide. Reading the fermionic KMS condition would need an additional $\mathbb{Z}/2$ grading — a split into even and odd parts with anticommuting fermionic operators — which is not automatically present and would have to be specified; whether the antiperiodicity then reads as a statement about the spinor module is a direction for future work, not a result of this article.</p>
 <h2 id="what-is-established-and-what-is-interpretation">What Is Established and What Is Interpretation</h2>
 <p>Established (physics): the KMS condition as the correct abstract characterization of thermal equilibrium; its analytic strip structure of width $\beta$; its equivalence to the Gibbs formula (Haag–Hugenholtz–Winnink); its satisfaction by both statistics with the same boundary relation; its role as the origin of the imaginary-time formalism.</p>
-<p>Established (algebra): the material sector and its intrinsic $i c t'$; the complexification $\mathbb{B}_{\Phi}\oplus\mathbb{B}_{\Psi}=\mathbb{B}$; $H_{\mathrm{modular}}=-\log\rho$ as a Hermitian element hence in $\mathbb{B}_{\Psi}$; the identity between the Hermitian form at a material element and the biquaternion norm at the rotated one, whence the two routes agree.</p>
+<p>Established (algebra): the material sector and its intrinsic $i t'$; the complexification $\mathbb{B}_{\Phi}\oplus\mathbb{B}_{\Psi}=\mathbb{B}$; $H_{\mathrm{modular}}=-\log\rho$ as a Hermitian element hence in $\mathbb{B}_{\Psi}$; the identity between the Hermitian form at a material element and the biquaternion norm at the rotated one, whence the two routes agree.</p>
 <p>Interpretation: that the KMS condition acquires a natural algebraic interpretation in the material sector because imaginary time is intrinsic and the modular Hamiltonian lies in $\mathbb{B}_{\Psi}$; that this structurally connects the two sectors through the thermal structure; that the fermionic antiperiodicity would relate to a $\mathbb{Z}/2$ grading, if introduced.</p>
 <p>Open: whether the reformulation leads to new results; how the fermionic twist and the grading should be defined; whether the connection to the informational sector goes beyond the algebraic fact of the modular Hamiltonian's location.</p>
 <h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
@@ -140,7 +140,7 @@ $$</p>
 <ol>
 <li>The KMS condition states that thermal correlation functions extend analytically into a strip of width $\beta$ in complex time and obey $F_{AB}(t'+i\beta)=F_{BA}(-t')$, characterizing thermal equilibrium by the Haag–Hugenholtz–Winnink theorem.</li>
 <li>Both statistics share that boundary relation, differing only in the time-ordered functions — fermionic antiperiodicity and thence the two Matsubara families.</li>
-<li>The material sector's time coordinate $i c t'$ is imaginary by construction, so the KMS shift runs along a direction the algebra already supplies, and $\mathbb{B}_{\Phi}\oplus\mathbb{B}_{\Psi}=\mathbb{B}$ realizes the complexified time direction.</li>
+<li>The material sector's time coordinate $i t'$ is imaginary by construction, so the KMS shift runs along a direction the algebra already supplies, and $\mathbb{B}_{\Phi}\oplus\mathbb{B}_{\Psi}=\mathbb{B}$ realizes the complexified time direction.</li>
 <li>The modular Hamiltonian $-\log\rho$ is Hermitian and hence lies in $\mathbb{B}_{\Psi}$, an algebraic fact; the interpretive reading connects temperature, modular evolution and the shift to that sector.</li>
 <li>The downstream thermal formalism can stay in $\mathbb{B}_{\Phi}$ using the Hermitian form, agreeing with the Wick-rotated route by an identity, while the fermionic case awaits a $\mathbb{Z}/2$ grading.</li>
 </ol>
@@ -150,7 +150,7 @@ $$</p>
 <ul>
 <li>The introduction's organization and conventions, the derivation of Matsubara frequencies in detail, the future-work list, and the summary, notation table and further reading.</li>
 </ul>
-<p>Kept: the two-clause statement with its characterizing theorem; the boson/fermion distinction; the origin of the imaginary-time formalism; the material sector's $i c t'$ and d'Alembertian; all three parts of the structural fit including the two boxed identities; both thermal routes with the positivity argument; the fermionic grading caveat; and the established/interpretation/open ledger.</p>
+<p>Kept: the two-clause statement with its characterizing theorem; the boson/fermion distinction; the origin of the imaginary-time formalism; the material sector's $i t'$ and d'Alembertian; all three parts of the structural fit including the two boxed identities; both thermal routes with the positivity argument; the fermionic grading caveat; and the established/interpretation/open ledger.</p>
       </div>
     </main>
   </div>

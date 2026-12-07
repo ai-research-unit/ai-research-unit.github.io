@@ -104,15 +104,15 @@ $$</p>
 <h3 id="step-3-the-evolution">Step 3: The evolution</h3>
 <p>The evolution operator is</p>
 <p>$$
-T(r'_t) = \exp(-i\theta_{\mathrm{evo}}\sigma_3/2) = \exp(\,i\omega_L r'_t\sigma_3/(2c)) = \begin{pmatrix} \exp(i\theta_{\mathrm{spp}}) &amp; 0 \\ 0 &amp; \exp(-i\theta_{\mathrm{spp}}) \end{pmatrix},
-\qquad \theta_{\mathrm{pwt}}:=\frac{\omega_L r'_t}{c},\quad \theta_{\mathrm{spp}}:=\frac{\theta_{\mathrm{pwt}}}{2},\quad \theta_{\mathrm{evo}}:=-\theta_{\mathrm{pwt}} .
+T(r'_t) = \exp(-i\theta_{\mathrm{evo}}\sigma_3/2) = \exp(\,i\omega_L r'_t\sigma_3/2) = \begin{pmatrix} \exp(i\theta_{\mathrm{spp}}) &amp; 0 \\ 0 &amp; \exp(-i\theta_{\mathrm{spp}}) \end{pmatrix},
+\qquad \theta_{\mathrm{pwt}}:=\omega_L r'_t,\quad \theta_{\mathrm{spp}}:=\frac{\theta_{\mathrm{pwt}}}{2},\quad \theta_{\mathrm{evo}}:=-\theta_{\mathrm{pwt}} .
 $$</p>
 <p>The evolved state is</p>
 <p>$$
 |\tilde{Ξ}(r'_t)\rangle = T(r'_t)\,|+r_x\rangle = \frac{1}{\sqrt{2}}\begin{pmatrix} \exp(i\theta_{\mathrm{spp}}) \\ \exp(-i\theta_{\mathrm{spp}}) \end{pmatrix}.
 
 $$</p>
-<p>The angle is $\theta_{\mathrm{pwt}}=\omega_L r'_t/c$: a real frequency times a real interval over $c$, so the angle is real and dimensionless. The half-angle $\theta_{\mathrm{spp}}=\theta_{\mathrm{pwt}}/2$ is the angle the spinor carries. It is real for the same reason, and the divisor is the fixed number two.</p>
+<p>The angle is $\theta_{\mathrm{pwt}}=\omega_L r'_t$: a real frequency times a real interval, so the angle is real and dimensionless. The half-angle $\theta_{\mathrm{spp}}=\theta_{\mathrm{pwt}}/2$ is the angle the spinor carries. It is real for the same reason, and the divisor is the fixed number two.</p>
 <h3 id="step-4-the-expectation-value">Step 4: The expectation value</h3>
 <p>The expectation value of $S_x =\frac{1}{4\pi}\sigma_1$ in the state $|\tilde{Ξ}(r'_t)\rangle$ is</p>
 <p>$$
@@ -120,11 +120,11 @@ $$</p>
 $$</p>
 <p>Computing the matrix element,</p>
 <p>$$
-\langle\tilde{Ξ}(r'_t)|\sigma_1|\tilde{Ξ}(r'_t)\rangle = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{spp}}) \cdot \exp(-i\theta_{\mathrm{spp}}) + \exp(i\theta_{\mathrm{spp}}) \cdot \exp(i\theta_{\mathrm{spp}})\right) = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{pwt}}) + \exp(i\theta_{\mathrm{pwt}})\right) = \cos(\omega_L r'_t/c).
+\langle\tilde{Ξ}(r'_t)|\sigma_1|\tilde{Ξ}(r'_t)\rangle = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{spp}}) \cdot \exp(-i\theta_{\mathrm{spp}}) + \exp(i\theta_{\mathrm{spp}}) \cdot \exp(i\theta_{\mathrm{spp}})\right) = \frac{1}{2}\left(\exp(-i\theta_{\mathrm{pwt}}) + \exp(i\theta_{\mathrm{pwt}})\right) = \cos(\omega_L r'_t).
 $$</p>
 <p>Therefore</p>
 <p>$$
-\langle  S_x\rangle(r'_t) =\frac{1}{4\pi}\cos(\omega_L r'_t/c).
+\langle  S_x\rangle(r'_t) =\frac{1}{4\pi}\cos(\omega_L r'_t).
 $$</p>
 <h2 id="solution-in-the-biquaternion-formulation">Solution in the Biquaternion Formulation</h2>
 <h3 id="step-1-the-state_1">Step 1: The state</h3>
@@ -145,16 +145,16 @@ $$</p>
 <h3 id="step-3-the-evolution_1">Step 3: The evolution</h3>
 <p>The evolution operator is the unit-norm biquaternion</p>
 <p>$$
-\tilde{U}(r'_t) = \exp\!\left(-2\pi\,i\,Hr'_{t}\right) = \exp\!\left(-\frac{\omega_L r'_t}{2\,c}\,\vec e_z\right) = \cos\!\left(\frac{\omega_L r'_t}{2\,c}\right)e_t - \sin\!\left(\frac{\omega_L r'_t}{2\,c}\right)\vec e_z,
+\tilde{U}(r'_t) = \exp\!\left(-2\pi\,i\,Hr'_{t}\right) = \exp\!\left(-\frac{\omega_L r'_t}{2}\,\vec e_z\right) = \cos\!\left(\frac{\omega_L r'_t}{2}\right)e_t - \sin\!\left(\frac{\omega_L r'_t}{2}\right)\vec e_z,
 $$</p>
-<p>where we have used the identity $\exp(\theta\,\vec e_z) = \cos\theta\,e_t + \sin\theta\,\vec e_z$, which follows from $\vec e_z^2 = -e_t$, and set $\theta = -\omega_L r'_t/c/2$.</p>
+<p>where we have used the identity $\exp(\theta\,\vec e_z) = \cos\theta\,e_t + \sin\theta\,\vec e_z$, which follows from $\vec e_z^2 = -e_t$, and set $\theta = -\omega_L r'_t/2$.</p>
 <p>The evolved state is</p>
 <p>$$
 \tilde{Ϛ}_{\Psi}(r'_t) = \tilde{U}(r'_t)\,\tilde\Pi_{\mathrm{id},x}\,\tilde{U}(r'_t)^{*}.
 $$</p>
-<p>Computing the product, using $\tilde{U}(r'_t)^{*} = \tilde{U}^{\natural}(r'_t) = \cos(\omega_L r'_t/(2c))\,e_t + \sin(\omega_L r'_t/(2c))\,\vec e_z$ (since $\tilde{U}$ is a real quaternion), gives</p>
+<p>Computing the product, using $\tilde{U}(r'_t)^{*} = \tilde{U}^{\natural}(r'_t) = \cos(\omega_L r'_t/2)\,e_t + \sin(\omega_L r'_t/2)\,\vec e_z$ (since $\tilde{U}$ is a real quaternion), gives</p>
 <p>$$
-\tilde{Ϛ}_{\Psi}(r'_t) = \tfrac{1}{2}\left(e_t + i\cos(\omega_L r'_t/c)\,\vec e_x - i\sin(\omega_L r'_t/c)\,\vec e_y\right).
+\tilde{Ϛ}_{\Psi}(r'_t) = \tfrac{1}{2}\left(e_t + i\cos(\omega_L r'_t)\,\vec e_x - i\sin(\omega_L r'_t)\,\vec e_y\right).
 $$</p>
 <h3 id="step-4-the-expectation-value_1">Step 4: The expectation value</h3>
 <p>The expectation value of the spin along $x$ is given by the normalised Hermitian form</p>
@@ -164,19 +164,19 @@ $$</p>
 = 2\,\mathrm{Sc}\!\left(\tilde{Ϛ}_{\Psi}(r'_t)\,\tilde{S}_{\Psi,x}\right),
 $$</p>
 <p>$$
-\tilde{Ϛ}_{\Psi}(r'_t)\,\tilde{S}_{\Psi,x} =\frac{1}{8\pi}\left(i \vec e_x + \cos(\omega_L r'_t/c)\,e_t - \sin(\omega_L r'_t/c)\,\vec e_z\right),
+\tilde{Ϛ}_{\Psi}(r'_t)\,\tilde{S}_{\Psi,x} =\frac{1}{8\pi}\left(i \vec e_x + \cos(\omega_L r'_t)\,e_t - \sin(\omega_L r'_t)\,\vec e_z\right),
 $$</p>
-<p>the scalar part is $\frac{1}{8\pi}\cos(\omega_L r'_t/c)$. Applying the Hermitian form, with the trace reading last,</p>
+<p>the scalar part is $\frac{1}{8\pi}\cos(\omega_L r'_t)$. Applying the Hermitian form, with the trace reading last,</p>
 <p>$$
-\boxed{\;\langle\tilde{S}_{\Psi,x}\rangle(r'_t) =\frac{1}{4\pi}\cos(\omega_L r'_t/c)\;}.
+\boxed{\;\langle\tilde{S}_{\Psi,x}\rangle(r'_t) =\frac{1}{4\pi}\cos(\omega_L r'_t)\;}.
 $$</p>
 <h2 id="limiting-cases">Limiting Cases</h2>
 <p>Both formulations give the same result, and both give the same limits:</p>
 <ul>
 <li>$r'_t = 0$ (initial time): $\langle  S_x\rangle  =\frac{1}{4\pi}$, as expected since the state is spin-up along $x$.</li>
-<li>$\omega_L r'_t/c = \pi/2$ (quarter period): $\langle S_x\rangle = 0$.</li>
-<li>$\omega_L r'_t/c = \pi$ (half period): $\langle  S_x\rangle  = -\frac{1}{4\pi}$, the state has precessed to spin-down along $x$.</li>
-<li>$\omega_L r'_t/c = 2\pi$ (full period): $\langle  S_x\rangle  =\frac{1}{4\pi}$, the state has returned to its initial orientation.</li>
+<li>$\omega_L r'_t = \pi/2$ (quarter period): $\langle S_x\rangle = 0$.</li>
+<li>$\omega_L r'_t = \pi$ (half period): $\langle  S_x\rangle  = -\frac{1}{4\pi}$, the state has precessed to spin-down along $x$.</li>
+<li>$\omega_L r'_t = 2\pi$ (full period): $\langle  S_x\rangle  =\frac{1}{4\pi}$, the state has returned to its initial orientation.</li>
 </ul>
 <p>The spin precesses in the $xy$-plane with angular frequency $\omega_L$, as expected for Larmor precession.</p>
 <h2 id="what-the-biquaternion-solution-illustrates">What the Biquaternion Solution Illustrates</h2>
@@ -188,7 +188,7 @@ $$</p>
 <p>The evolution operator is a unit-norm biquaternion. The exponential $\tilde{U}(r'_t) = \exp(-i\theta_{\mathrm{evo}}\sigma_3/2)$ is a unit-norm element of $\mathbb{B}$, lying in the real quaternion subspace $\mathbb{H}_\mathbb{B}$ for this particular Hamiltonian (because $\tilde H_\Psi$ is proportional to $i \vec e_z$, and the exponential of $\vec e_z$ is a real quaternion). The evolution is a rotor in the sense of geometric algebra.</p>
 </li>
 </ol>
-<p>The angle is $\theta_{\mathrm{evo}}=-\omega_L r'_t/c$. It is real because a real frequency, a real interval and the real constant $c$ form it, and it is dimensionless because a frequency times a length over a speed is a number. The minus sign records the sign of the Hamiltonian, $-\frac{f_{\mathrm{frq},L}}{2}i\vec e_z$; the generator $\sigma_3/2$ is dimensionless, so it adds no dimension to the exponent.</p>
+<p>The angle is $\theta_{\mathrm{evo}}=-\omega_L r'_t$. It is real because a real frequency and a real interval form it, and it is dimensionless because a frequency times a length is a number. The minus sign records the sign of the Hamiltonian, $-\frac{f_{\mathrm{frq},L}}{2}i\vec e_z$; the generator $\sigma_3/2$ is dimensionless, so it adds no dimension to the exponent.</p>
 <ol>
 <li>
 <p>The state evolves by rotor conjugation. The evolved state is $\tilde{Ϛ}_{\Psi}(r'_t) = \tilde Q(r'_t)\tilde{Ϛ}_{\Psi}(0)\tilde Q(r'_t)^{*}$. This is the standard form of the von Neumann evolution, expressed as a rotor conjugation on the algebra. The evolution is automatically $*$-unitary: $\tilde Q\tilde Q^{*} = e_t$ is preserved by the exponential form.</p>
@@ -198,7 +198,7 @@ $$</p>
 </li>
 </ol>
 <p>$$
-\boxed{\;\vec s_{\Psi}(r'_t) = \cos(\omega_L r'_t/c)\,\vec e_x - \sin(\omega_L r'_t/c)\,\vec e_y\;}.
+\boxed{\;\vec s_{\Psi}(r'_t) = \cos(\omega_L r'_t)\,\vec e_x - \sin(\omega_L r'_t)\,\vec e_y\;}.
 $$</p>
 <p>This is a unit vector rotating in the $xy$-plane with angular frequency $\omega_L$. The Bloch vector precesses about the $z$-axis, which is the direction of the magnetic field. The precession is the algebraic content of Larmor precession.</p>
 <ol>
@@ -237,14 +237,14 @@ $$</p>
 <tr>
 <td>Result</td>
 <td>$\cos^2(\theta/2)$</td>
-<td>$(\frac{1}{4\pi})\cos(\omega_L r'_t/c)$</td>
+<td>$(\frac{1}{4\pi})\cos(\omega_L r'_t)$</td>
 </tr>
 </tbody>
 </table></div>
 <p>These two exercises illustrate the two fundamental operations of the quantum formalism: measurement (Exercise: Measuring Spin Along an Arbitrary Direction) and evolution (Exercise: Spin Precession in a Magnetic Field). In both cases, the biquaternion framework expresses the operation as an algebraic manipulation of the elements of $\mathbb{B}_{\Psi}$ and $\mathbb{H}_\mathbb{B}$.</p>
 <h2 id="summary">Summary</h2>
 <p>We have solved a second exercise in quantum physics — the Larmor precession of a spin in a magnetic field — in two parallel presentations.</p>
-<p>In the standard formulation, the solution proceeds through ket vectors, Pauli matrices, the Hamiltonian, the evolution operator, and the expectation value, giving $\langle  S_x\rangle(r'_t) =\frac{1}{4\pi}\cos(\omega_L r'_t/c)$.</p>
+<p>In the standard formulation, the solution proceeds through ket vectors, Pauli matrices, the Hamiltonian, the evolution operator, and the expectation value, giving $\langle  S_x\rangle(r'_t) =\frac{1}{4\pi}\cos(\omega_L r'_t)$.</p>
 <p>In the biquaternion formulation, the solution proceeds through the idempotent $\tilde\Pi_{\mathrm{id},x}$, the Hermitian Hamiltonian $\tilde H_\Psi$, the unit-norm evolution biquaternion $\tilde{U}(r'_t)$, the evolved state $\tilde{Ϛ}_{\Psi}(r'_t)$, and the pairing formula, giving the same result.</p>
 <p>The two formulations agree, as they must. The biquaternion formulation makes explicit the algebraic structure of the evolution: the Hamiltonian is a Hermitian element of $\mathbb{B}_{\Psi}$, the evolution operator is a unit-norm biquaternion, the evolved state is the rotor conjugate of the initial state, and the expectation value is the normalised Hermitian form, read through the trace.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -305,7 +305,7 @@ $$</p>
 <td>Evolution biquaternion</td>
 </tr>
 <tr>
-<td>$\theta_{\mathrm{pwt}}:=\omega_L r'_t/c$</td>
+<td>$\theta_{\mathrm{pwt}}:=\omega_L r'_t$</td>
 <td>The precession angle</td>
 </tr>
 <tr>

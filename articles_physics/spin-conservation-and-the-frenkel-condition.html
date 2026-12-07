@@ -120,11 +120,11 @@ $$</p>
 <p>Two consequences, and both are the spin's conservation in embryo. First, $\partial_{\imath}(\vec u_s\cdot\vec u_s)=2\vec u_s\cdot(\vec\Omega_{\imath}\times\vec u_s)=0$, so the spin's magnitude is conserved by precession — the rotor is a rotation, so it cannot change a length. Second, $\vec u_s\cdot\partial_{\imath}\vec u_s=0$, so the precession does no work on the spin's direction; the direction moves on the sphere and its speed of travel is the component of $\vec\Omega_{\imath}$ perpendicular to $\vec u_s$.</p>
 <p>The precession is the classical spin equation, and the article states the correspondence. With $\vec\Omega_{\imath}$ the connection and $\vec u_s$ the direction, $\partial_{\imath}\vec u_s=\vec\Omega_{\imath}\times\vec u_s$ is the classical equation of a spinning top with no torque; a torque adds a term to the right-hand side, and that term is the source in the conservation law.</p>
 <h3 id="the-conservation-law-derived">The conservation law, derived</h3>
-<p>Differentiate the spin element along the flow, insert the rotor's equation, and the result is a divergence with a torque source. With $\tilde S_{\Psi}=\varrho\tfrac{h}{4\pi}i\vec u_s$ and the spin current that carries it along the flow, $\tilde S_{\Psi}\,v_{\Phi,k}/c$,</p>
+<p>Differentiate the spin element along the flow, insert the rotor's equation, and the result is a divergence with a torque source. With $\tilde S_{\Psi}=\varrho\tfrac{h}{4\pi}i\vec u_s$ and the spin current that carries it along the flow, $\tilde S_{\Psi}\,v_{\Phi,k}$,</p>
 <p>$$
 \partial_{\imath} S_{\Psi,k,k\jmath}
-=\partial_{\imath}\left(\varrho\,\frac{1}{4\pi}\,v_{\Phi,k}/c\right)\vec u_{s,k\jmath}
-+\varrho\,\frac{1}{4\pi}\,v_{\Phi,k}/c\ \partial_{\imath}\vec u_{s,k\jmath},
+=\partial_{\imath}\left(\varrho\,\frac{1}{4\pi}\,v_{\Phi,k}\right)\vec u_{s,k\jmath}
++\varrho\,\frac{1}{4\pi}\,v_{\Phi,k}\ \partial_{\imath}\vec u_{s,k\jmath},
 $$</p>
 <p>the product rule's two terms in the spatial slot. The first is the spin's advection with the density's change, and it vanishes for a conserved flow with constant density along the worldline; the second is the precession, and it is the commutator of the connection with the spin. The temporal slot contributes the same two terms with the density in place of the spatial current, and the corpus writes that slot as a derivative and never hides it inside a Greek index. Writing the full balance with the components low,</p>
 <p>$$
@@ -161,12 +161,12 @@ $$</p>
 <p>the polar-form article's display. Its scalar slot is empty — $\mathrm{Sc}(\tilde S_{\Psi})=0$ — and its vector slot carries $i$ times a real direction. A temporal component is precisely a scalar-slot component in the corpus's component convention, so the vanishing of the scalar slot <em>is</em> the statement that the direction has no part along the time axis.</p>
 <p>The element carries a vector and the tensor needs a bivector, so the bivector is the dual of the direction with the flow:</p>
 <p>$$
-\vec u_{s,k\jmath}=\varepsilon_{k\jmath\ell\zeta}\,\vec u_{s,\ell}\,v_{\Phi,\zeta}/c ,
+\vec u_{s,k\jmath}=\varepsilon_{k\jmath\ell\zeta}\,\vec u_{s,\ell}\,v_{\Phi,\zeta} ,
 $$</p>
 <p>with $\varepsilon_{k\jmath\ell\zeta}$ the antisymmetric symbol and $\ell$, $\zeta$ running over all four labels. The contraction with the flow then vanishes identically,</p>
 <p>$$
 \vec u_{s,k\jmath}\,v_{\Phi,\jmath}
-=\varepsilon_{k\jmath\ell\zeta}\,\vec u_{s,\ell}\,v_{\Phi,\zeta}v_{\Phi,\jmath}/c=0,
+=\varepsilon_{k\jmath\ell\zeta}\,\vec u_{s,\ell}\,v_{\Phi,\zeta}v_{\Phi,\jmath}=0,
 $$</p>
 <p>because $\varepsilon$ is antisymmetric in the pair $\zeta\jmath$ and $v_{\Phi,\zeta}v_{\Phi,\jmath}$ is symmetric in it. That one line is the Frenkel condition, and it holds for every field whose word carries a rotor and has a non-zero flow, and for every direction $\vec u_s$: <strong>the condition is not imposed on the field, it is a property of the bivector the word supplies</strong>, and the algebra's contribution is the one-line proof rather than the assertion. In the flow's rest frame the identity reads $\vec u_{s,t\imath}=0$: the components whose plane contains the time direction vanish, and there are three of them, the electric part of an antisymmetric array in four dimensions, with the three spatial-plane components left as the spin density.</p>
 <p>$$
@@ -195,7 +195,7 @@ S_{\Psi,k,xy}^{\prime}=\gamma S_{\Psi,k,xy},
 \qquad
 S_{\Psi,\imath,y0}^{\prime}=-\,\beta_{\mathrm{vel}}S_{\Psi,k,xy}^{\prime},
 $$</p>
-<p>so the temporal part <em>grows</em> with the boost and is nevertheless no threat: it is $\beta_{\mathrm{vel}}$ times the spatial one, and the boosted flow's own spatial component is $\beta_{\mathrm{vel}}c$, so the two contributions to $S_{\Psi,\imath,y\jmath}^{\prime}v_{\Phi,\jmath}^{\prime}$ cancel to the digit. <strong>The proof is one line and does not need the components at all</strong>: the contraction $S_{\Psi,k,k\jmath}v_{\Phi,\jmath}$ has one free index and transforms into itself, so a contraction that vanishes in the rest frame vanishes in every frame. The components conspire; the transformation law does not even notice.</p>
+<p>so the temporal part <em>grows</em> with the boost and is nevertheless no threat: it is $\beta_{\mathrm{vel}}$ times the spatial one, and the boosted flow's own spatial component is $\beta_{\mathrm{vel}}$, so the two contributions to $S_{\Psi,\imath,y\jmath}^{\prime}v_{\Phi,\jmath}^{\prime}$ cancel to the digit. <strong>The proof is one line and does not need the components at all</strong>: the contraction $S_{\Psi,k,k\jmath}v_{\Phi,\jmath}$ has one free index and transforms into itself, so a contraction that vanishes in the rest frame vanishes in every frame. The components conspire; the transformation law does not even notice.</p>
 <h2 id="the-weyssenhoff-condition">The Weyssenhoff Condition</h2>
 <h3 id="the-two-conditions-together">The two conditions together</h3>
 <p>The Weyssenhoff condition adds a second requirement to the Frenkel one: the spin current is divergence-free, so the spin is conserved and not merely constrained.</p>
@@ -211,7 +211,7 @@ $$</p>
 <h3 id="the-asymmetry-in-the-corpuss-letters-and-the-honest-limit">The asymmetry in the corpus's letters, and the honest limit</h3>
 <p>The corpus's energy-momentum element has four components, not sixteen, and this is a limitation that the article states plainly.</p>
 <p>$$
-\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+\frac{i}{c}\vec S_{\mathrm P},
+\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P},
 $$</p>
 <p>an element whose scalar slot is the energy density and whose vector slot is the momentum density. The four conservation laws it carries are the energy and the three momentum components, which is what a fluid needs; <strong>the spatial-spatial block — the pressure and the shear, in the component language — is not a slot of the element at all</strong>. The pressure enters through the equation of state and the shear through the transport coefficients, not through slots.</p>
 <p>So the antisymmetric part of the full stress has no spelling in the element, and the Belinfante improvement has no distinct version here. The improvement's content is that the spin's contribution to the angular momentum can be moved between the orbital and the intrinsic parts; in this framework the two parts are already separated by construction, the orbital part being the boost's and the intrinsic part the rotor's. The separation is the polar decomposition's division of labour, and the framework therefore has no Belinfante ambiguity to resolve — which is a genuine simplification and not a claim that the full tensor has been reconstructed.</p>
@@ -234,7 +234,7 @@ $$</p>
 <p>Not claimed. That the connection's equation has been derived; that the full sixteen-component stress has been represented; that the Thomas precession has been derived from the rotor; that the fluid's averaged polarization satisfies the Frenkel condition in every frame; that the spin's magnitude is a dynamical constant rather than a normalisation.</p>
 <h2 id="summary">Summary</h2>
 <p>The spin current's conservation law is the rotor's equation of motion. With $\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}=\tfrac12\vec\Omega_{\imath}$ a real vector part, the rotor obeys $\partial_{\imath}\tilde u_{\mathrm r}=\tfrac12\vec\Omega_{\imath}\tilde u_{\mathrm r}$, the spin direction obeys $\partial_{\imath}\vec u_s=\vec\Omega_{\imath}\times\vec u_s$, and the divergence of the spin current is the torque $\tau_{k\jmath}=\tfrac12(\Omega_{\imath,\imath}S_{\Psi,\imath,\jmath}-\Omega_{\imath,\jmath}S_{\Psi,k,k})$, which vanishes when the connection turns about the spin's axis. For the free field the torque vanishes and $\partial_{\imath} S_{\Psi,k,k\jmath}=0$.</p>
-<p>The Frenkel condition, $S_{\Psi,k,k\jmath}v_{\Phi,\jmath}=0$, removes the three components of the antisymmetric array that carry a temporal label and leaves the three of a spatial vector. In the corpus's letters it is automatic, and the proof is one line: the spin element is $\varrho\tfrac{h}{4\pi}i\vec u_s$ with $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ a unit spatial direction, the bivector is its dual with the flow, $\vec u_{s,k\jmath}=\varepsilon_{k\jmath\ell\zeta}\vec u_{s,\imath} v_{\Phi,\zeta}/c$, and the contraction $\vec u_{s,k\jmath}v_{\Phi,\jmath}$ vanishes because $\varepsilon$ is antisymmetric in the pair that $v_{\Phi,\zeta}v_{\Phi,\jmath}$ is symmetric in. The corpus therefore does not impose the condition; the dual cannot violate it, whatever the direction. In the rest frame the identity reads $\vec u_{s,t\imath}=0$, the three components whose plane contains the time direction; the element's empty scalar slot is a separate statement, that the direction is spatial, and it is what makes $\vec u_s^{2}=-e_t$. The condition is preserved by boosts — $S_{\Psi,k,0i}^{\prime}=\gamma\beta_{j}S_{\Psi,k,ji}$ is non-zero in general while the contraction with $v_{\Phi,\jmath}^{\prime}$ still vanishes — and a reader who checks components alone will wrongly conclude that it fails.</p>
+<p>The Frenkel condition, $S_{\Psi,k,k\jmath}v_{\Phi,\jmath}=0$, removes the three components of the antisymmetric array that carry a temporal label and leaves the three of a spatial vector. In the corpus's letters it is automatic, and the proof is one line: the spin element is $\varrho\tfrac{h}{4\pi}i\vec u_s$ with $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ a unit spatial direction, the bivector is its dual with the flow, $\vec u_{s,k\jmath}=\varepsilon_{k\jmath\ell\zeta}\vec u_{s,\imath} v_{\Phi,\zeta}$, and the contraction $\vec u_{s,k\jmath}v_{\Phi,\jmath}$ vanishes because $\varepsilon$ is antisymmetric in the pair that $v_{\Phi,\zeta}v_{\Phi,\jmath}$ is symmetric in. The corpus therefore does not impose the condition; the dual cannot violate it, whatever the direction. In the rest frame the identity reads $\vec u_{s,t\imath}=0$, the three components whose plane contains the time direction; the element's empty scalar slot is a separate statement, that the direction is spatial, and it is what makes $\vec u_s^{2}=-e_t$. The condition is preserved by boosts — $S_{\Psi,k,0i}^{\prime}=\gamma\beta_{j}S_{\Psi,k,ji}$ is non-zero in general while the contraction with $v_{\Phi,\jmath}^{\prime}$ still vanishes — and a reader who checks components alone will wrongly conclude that it fails.</p>
 <p>The Weyssenhoff condition adds conservation to constraint: $\mathcal{F}$ and $\partial_{\imath} S_{\Psi,k,k\jmath}=0$ together, so the spin is advected and never precesses. The corpus's free field satisfies both, which is why the two conditions are often conflated.</p>
 <p>The honest limits are three. The connection's equation is not derived here; the spin's magnitude is a normalisation and not a dynamical constant; and the corpus's stress element has four components, so the antisymmetric part of the full stress has no slot, the Belinfante improvement has no distinct spelling, and the reconstruction of the sixteen-component object is open. The Thomas factor $\gamma^{2}/(\gamma+1)$, which is $0.503\,782$ at $\beta_{\mathrm{vel}}=0.1$ and $1.597\,725$ at $0.9$, is quoted and not derived.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -271,7 +271,7 @@ $$</p>
 <td>Its temporal slot, the spin density, $\varrho\tfrac{h}{4\pi}\vec u_{s,k\jmath}$</td>
 </tr>
 <tr>
-<td>$\vec u_{s,k\jmath}=\varepsilon_{k\jmath\ell\zeta}\vec u_{s,\ell}v_{\Phi,\zeta}/c$</td>
+<td>$\vec u_{s,k\jmath}=\varepsilon_{k\jmath\ell\zeta}\vec u_{s,\ell}v_{\Phi,\zeta}$</td>
 <td>The spin bivector, the dual of the direction with the flow</td>
 </tr>
 <tr>
@@ -299,7 +299,7 @@ $$</p>
 <td>The scale, $\varrho=\lvert\langle\tilde\Xi\rangle_{\natural}\rvert^{1/2}$; $\varrho^{2}=\rho_{\mathrm{num}}$ is the proper density</td>
 </tr>
 <tr>
-<td>$\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+\tfrac{i}{c}\vec S_{\mathrm P}$</td>
+<td>$\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$</td>
 <td>Energy–momentum element, four components</td>
 </tr>
 <tr>

@@ -77,109 +77,109 @@
 <p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <h2 id="introduction">Introduction</h2>
 <p>This is one of the exercises in the relativity series. It is a set of worked problems in the relativistic kinematics of a two-body decay, using the framework and the notation of the companion article <em>The Relativistic Two-Body Problem in Biquaternionic Form</em>. That article is the parent of this exercise: it sets up the kinematics, and what follows applies it. Nothing new is introduced, and every result below is obtained from the tools already defined there.</p>
-<p><strong>What is assumed.</strong> The algebra, the sectors, the conjugations and the biquaternion norm are those of <em>Algebra and Element Conventions</em> and <em>Norm and Pairing Conventions</em>, and none is restated here. The four-momentum is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE/c\,e_t + \vec p$ with $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$, the four-velocity $\tilde{V}_{\Phi}$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$, the rotor conjugation by the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the boost biquaternion are those of <em>Norm and Pairing Conventions</em> and <em>Operator and Calculus Conventions</em>, and the relative rapidity is $\theta_{\mathrm{rpd},\rm rel}$ with $\cosh\theta_{\mathrm{rpd},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle/c^2$. Throughout, $c$ is the speed of light in the medium, $c = 1/\sqrt{\epsilon\mu}$, and $c_0$ is the vacuum value.</p>
+<p><strong>What is assumed.</strong> The algebra, the sectors, the conjugations and the biquaternion norm are those of <em>Algebra and Element Conventions</em> and <em>Norm and Pairing Conventions</em>, and none is restated here. The four-momentum is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$ with $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$, the four-velocity $\tilde{V}_{\Phi}$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, the rotor conjugation by the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the boost biquaternion are those of <em>Norm and Pairing Conventions</em> and <em>Operator and Calculus Conventions</em>, and the relative rapidity is $\theta_{\mathrm{rpd},\rm rel}$ with $\cosh\theta_{\mathrm{rpd},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$. The units are the Original Planck Units, so $c=1$ and no speed of light appears in the displays that follow.</p>
 <p><strong>What is to be shown.</strong> The problems are: (1) the daughter energies and momentum in the centre-of-momentum frame of a parent at rest; (2) the general case of a moving parent, through the boost biquaternion the parent constructs; (3) the invariant mass of each pair in a three-body decay; (4) the threshold and the opening-angle conditions; (5) a numerical instance, checked to several digits; (6) the non-relativistic limit. Each problem is stated and then solved in full; the value of an exercise article is in the solutions.</p>
 <p><strong>Notation for the decay.</strong> A parent of mass $M$ decays into two daughters of masses $m_1, m_2$,
 $$
 A \;\longrightarrow\; 1 + 2, \qquad \tilde{P}_{\Phi,A} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2} .
 $$
-In the rest frame of the parent the total four-momentum is $\tilde{P}_{\Phi,A} = iMc\,e_t$, so the parent rest frame <strong>is</strong> the centre-of-momentum (COM) frame of the daughters. Starred scalars refer to that frame: $\vec p_1^* = -\vec p_2^* = \vec p^*$, $p^* = |\vec p^*|$, and $E_1^* + E_2^* = Mc^2$. Four-momenta carry the frame label instead, $\tilde{P}_{\Phi,a,\rm CM}$, so that the star is never read as the Hermitian conjugation, under which $\tilde{P}_{\Phi,a}^{*}=-\tilde{P}_{\Phi,a}$. Unstarred quantities refer to the laboratory frame. Because the two-body article already derived the kinematics, several intermediate steps below reproduce its equations; they are included so that the exercise is self-contained.</p>
+In the rest frame of the parent the total four-momentum is $\tilde{P}_{\Phi,A} = iM\,e_t$, so the parent rest frame <strong>is</strong> the centre-of-momentum (COM) frame of the daughters. Starred scalars refer to that frame: $\vec p_1^* = -\vec p_2^* = \vec p^*$, $p^* = |\vec p^*|$, and $E_1^* + E_2^* = M$. Four-momenta carry the frame label instead, $\tilde{P}_{\Phi,a,\rm CM}$, so that the star is never read as the Hermitian conjugation, under which $\tilde{P}_{\Phi,a}^{*}=-\tilde{P}_{\Phi,a}$. Unstarred quantities refer to the laboratory frame. Because the two-body article already derived the kinematics, several intermediate steps below reproduce its equations; they are included so that the exercise is self-contained.</p>
 <p>This exercise also serves to test the parent. The direction of the boost biquaternion that carries the COM frame to the laboratory — a point that repays care — is worked out explicitly in Problem 2.</p>
 <h2 id="problem-1-daughter-energies-and-momentum-in-the-com-frame">Problem 1: Daughter Energies and Momentum in the COM Frame</h2>
 <p><strong>Statement.</strong> For $A \to 1+2$ with the parent at rest, derive the daughter energies $E_1^*, E_2^*$, the common momentum magnitude $p^*$, the speeds $v_a^*$, and the released energy $Q$. Show that the decay is allowed exactly when $M \ge m_1 + m_2$.</p>
-<p><strong>Solution.</strong> The conservation law is the single biquaternion equation $\tilde{P}_{\Phi,A} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2}$. In the parent rest frame $\tilde{P}_{\Phi,A} = iMc\,e_t$, and writing $\tilde{P}_{\Phi,a,\rm CM} = iE_a^*/c\,e_t + \vec p_a^*$, the conservation law splits, under the real-linear projections onto the scalar and vector parts of $\mathbb{B}_{\Phi}$, into
+<p><strong>Solution.</strong> The conservation law is the single biquaternion equation $\tilde{P}_{\Phi,A} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2}$. In the parent rest frame $\tilde{P}_{\Phi,A} = iM\,e_t$, and writing $\tilde{P}_{\Phi,a,\rm CM} = iE_a^*\,e_t + \vec p_a^*$, the conservation law splits, under the real-linear projections onto the scalar and vector parts of $\mathbb{B}_{\Phi}$, into
 $$
-E_1^* + E_2^* = Mc^2, \qquad \vec p_1^* + \vec p_2^* = 0 .
+E_1^* + E_2^* = M, \qquad \vec p_1^* + \vec p_2^* = 0 .
 $$
 The second equation says the daughters are emitted back to back: $\vec p_1^* = -\vec p_2^* = \vec p^*$, so $p_1^{*2} = p_2^{*2} = p^{*2}$. The mass-shell relations are
 $$
-E_1^{*2} = m_1^2c^4 + p^{*2}c^2, \qquad E_2^{*2} = m_2^2c^4 + p^{*2}c^2 .
+E_1^{*2} = m_1^2 + p^{*2}, \qquad E_2^{*2} = m_2^2 + p^{*2} .
 $$
 Subtracting eliminates $p^{*2}$,
 $$
-E_1^{*2} - E_2^{*2} = (m_1^2 - m_2^2)c^4
+E_1^{*2} - E_2^{*2} = (m_1^2 - m_2^2)
 \quad\Longrightarrow\quad
-(E_1^* - E_2^*)(E_1^* + E_2^*) = (m_1^2 - m_2^2)c^4,
+(E_1^* - E_2^*)(E_1^* + E_2^*) = (m_1^2 - m_2^2),
 $$
-and with $E_1^* + E_2^* = Mc^2$ this gives $E_1^* - E_2^* = (m_1^2 - m_2^2)c^2/M$. Combining the sum and the difference,
+and with $E_1^* + E_2^* = M$ this gives $E_1^* - E_2^* = (m_1^2 - m_2^2)/M$. Combining the sum and the difference,
 $$
 \boxed{\;
-E_1^* = \frac{\left(M^2 + m_1^2 - m_2^2\right)c^2}{2M},
+E_1^* = \frac{\left(M^2 + m_1^2 - m_2^2\right)}{2M},
 \qquad
-E_2^* = \frac{\left(M^2 + m_2^2 - m_1^2\right)c^2}{2M}\;}.
+E_2^* = \frac{\left(M^2 + m_2^2 - m_1^2\right)}{2M}\;}.
 $$
 Substituting $E_1^*$ into the mass shell and factoring,
 $$
-p^{*2}c^2 = E_1^{*2} - m_1^2c^4
-= \frac{c^4}{4M^2}\left[\left(M^2 + m_1^2 - m_2^2\right)^2 - 4M^2m_1^2\right].
+p^{*2} = E_1^{*2} - m_1^2
+= \frac{1}{4M^2}\left[\left(M^2 + m_1^2 - m_2^2\right)^2 - 4M^2m_1^2\right].
 $$
 The bracket factors as a difference of squares, first as $\left[(M-m_1)^2 - m_2^2\right]\left[(M+m_1)^2 - m_2^2\right]$ and then as the product of two differences of squares, so that
 $$
 \boxed{\;
-p^* = \frac{c}{2M}\sqrt{\left[M^2 - (m_1+m_2)^2\right]\left[M^2 - (m_1-m_2)^2\right]}\;}.
+p^* = \frac{1}{2M}\sqrt{\left[M^2 - (m_1+m_2)^2\right]\left[M^2 - (m_1-m_2)^2\right]}\;}.
 $$
-The speeds follow from $\vec p_a^* = \gamma_a^* m_a \vec v_a^*$ and $E_a^* = \gamma_a^* m_a c^2$, giving
+The speeds follow from $\vec p_a^* = \gamma_a^* m_a \vec v_a^*$ and $E_a^* = \gamma_a^* m_a$, giving
 $$
-v_a^* = \frac{p^*c^2}{E_a^*},
+v_a^* = \frac{p^*}{E_a^*},
 \qquad
-\tanh(\theta_{\mathrm{rpd}})^{*}_a = \frac{p^*c}{E_a^*} .
+\tanh(\theta_{\mathrm{rpd}})^{*}_a = \frac{p^*}{E_a^*} .
 $$</p>
-<p><strong>Threshold.</strong> A physical parent always has $M &gt; |m_1 - m_2|$, so the second factor under the square root is positive. The radicand is therefore non-negative exactly when $M \ge m_1 + m_2$. At $M = m_1 + m_2$ one has $p^* = 0$ and $E_a^* = m_ac^2$: the daughters emerge at rest, and the decay has no kinetic energy to distribute. Hence the decay is kinematically allowed if and only if $M \ge m_1 + m_2$, i.e. if and only if the released energy
+<p><strong>Threshold.</strong> A physical parent always has $M &gt; |m_1 - m_2|$, so the second factor under the square root is positive. The radicand is therefore non-negative exactly when $M \ge m_1 + m_2$. At $M = m_1 + m_2$ one has $p^* = 0$ and $E_a^* = m_a$: the daughters emerge at rest, and the decay has no kinetic energy to distribute. Hence the decay is kinematically allowed if and only if $M \ge m_1 + m_2$, i.e. if and only if the released energy
 $$
-Q := (M - m_1 - m_2)c^2
+Q := (M - m_1 - m_2)
 $$
 is non-negative.</p>
-<p><strong>Released energy.</strong> The kinetic energies $K_a := E_a^* - m_ac^2$ satisfy
+<p><strong>Released energy.</strong> The kinetic energies $K_a := E_a^* - m_a$ satisfy
 $$
-T_{\mathrm{kin},1} + T_{\mathrm{kin},2} = (E_1^* + E_2^*) - (m_1 + m_2)c^2 = Q ,
+T_{\mathrm{kin},1} + T_{\mathrm{kin},2} = (E_1^* + E_2^*) - (m_1 + m_2) = Q,
 $$
 so $Q$ is exactly the total kinetic energy of the daughters in the parent rest frame. An exact rearrangement used in Problem 6 is
 $$
-T_{\mathrm{kin},1} = \frac{Q\left(2m_2 + Q/c^2\right)}{2M},
+T_{\mathrm{kin},1} = \frac{Q\left(2m_2 + Q\right)}{2M},
 \qquad
-T_{\mathrm{kin},2} = \frac{Q\left(2m_1 + Q/c^2\right)}{2M},
+T_{\mathrm{kin},2} = \frac{Q\left(2m_1 + Q\right)}{2M},
 $$
-obtained from $T_{\mathrm{kin},1} = E_1^* - m_1c^2 = \left[(M-m_1)^2 - m_2^2\right]c^2/(2M)$ by writing $M - m_1 - m_2 = Q/c^2$ and $M - m_1 + m_2 = 2m_2 + Q/c^2$.</p>
+obtained from $T_{\mathrm{kin},1} = E_1^* - m_1 = \left[(M-m_1)^2 - m_2^2\right]/(2M)$ by writing $M - m_1 - m_2 = Q$ and $M - m_1 + m_2 = 2m_2 + Q$.</p>
 <h2 id="problem-2-the-moving-parent-and-the-boost-biquaternion">Problem 2: The Moving Parent and the Boost Biquaternion</h2>
 <p><strong>Statement.</strong> Let the parent have four-momentum
 $$
-\tilde{P}_{\Phi,A} = i\frac{E}{c}\,e_t + \vec P,
+\tilde{P}_{\Phi,A} = iE\,e_t + \vec P,
 \qquad
-E = \Gamma Mc^2,
+E = \Gamma M,
 \qquad
 \vec P = \Gamma M\vec V,
 \qquad
-\Gamma = \frac{1}{\sqrt{1 - V^2/c^2}},
+\Gamma = \frac{1}{\sqrt{1 - V^2}},
 $$
-in the laboratory, so that $\vec V$ is the parent's velocity in the lab. (a) Construct the boost biquaternion $\tilde U_{\rm CM}$ that carries the lab to the COM frame, and verify $\tilde U_{\rm CM}\tilde{P}_{\Phi,A}\tilde U_{\rm CM}^{*} = iMc\,e_t$. (b) Identify the rotor that carries the COM daughter four-momenta to the lab. (c) Obtain the lab energies and momenta and the range of a daughter's lab energy.</p>
-<p><strong>Solution (a).</strong> From $\tilde{P}_{\Phi,A}^{\natural} = iE/c\,e_t - \vec P$,
+in the laboratory, so that $\vec V$ is the parent's velocity in the lab. (a) Construct the boost biquaternion $\tilde U_{\rm CM}$ that carries the lab to the COM frame, and verify $\tilde U_{\rm CM}\tilde{P}_{\Phi,A}\tilde U_{\rm CM}^{*} = iM\,e_t$. (b) Identify the rotor that carries the COM daughter four-momenta to the lab. (c) Obtain the lab energies and momenta and the range of a daughter's lab energy.</p>
+<p><strong>Solution (a).</strong> From $\tilde{P}_{\Phi,A}^{\natural} = iE\,e_t - \vec P$,
 $$
--\frac{i}{Mc}\tilde{P}_{\Phi,A}^{\natural}
-= \frac{E}{Mc^2}e_t + i\frac{\vec P}{Mc}
+-\frac{i}{M}\tilde{P}_{\Phi,A}^{\natural}
+= \frac{E}{M}e_t + i\frac{\vec P}{M}
 = \cosh\theta_{\mathrm{rpd}}\,e_t + i\sinh\theta_{\mathrm{rpd}}\,\vec u_V,
 $$
-with $\cosh\theta_{\mathrm{rpd}} = E/(Mc^2) = \Gamma$, $\sinh\theta_{\mathrm{rpd}} = |\vec P|/(Mc) = \Gamma V/c$, hence $\tanh\theta_{\mathrm{rpd}} = V/c$. This is an element of $\mathbb{B}_{\Psi}$ of unit norm, since $\cosh^2\theta_{\mathrm{rpd}} - \sinh^2\theta_{\mathrm{rpd}} = 1$. Its principal square root, with $\mathrm{Sc} &gt; 0$, is the boost biquaternion
+with $\cosh\theta_{\mathrm{rpd}} = E/(M) = \Gamma$, $\sinh\theta_{\mathrm{rpd}} = |\vec P|/(M) = \Gamma V$, hence $\tanh\theta_{\mathrm{rpd}} = V$. This is an element of $\mathbb{B}_{\Psi}$ of unit norm, since $\cosh^2\theta_{\mathrm{rpd}} - \sinh^2\theta_{\mathrm{rpd}} = 1$. Its principal square root, with $\mathrm{Sc} &gt; 0$, is the boost biquaternion
 $$
-\tilde U_{\rm CM} = \sqrt{-\frac{i}{Mc}\tilde{P}_{\Phi,A}^{\natural}}
+\tilde U_{\rm CM} = \sqrt{-\frac{i}{M}\tilde{P}_{\Phi,A}^{\natural}}
 = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_V,
 \qquad
 \tilde U_{\rm CM}\tilde U^{\natural}_{\rm CM} = e_t .
 $$
-To verify that it rotates $\tilde{P}_{\Phi,A}$ to $iMc\,e_t$, use the component action of the rotor with parameter $\vec u_V$, which is the boost to the frame moving with velocity $\vec V$. On a four-momentum $(E_1, \vec P_1)$ it acts as
+To verify that it rotates $\tilde{P}_{\Phi,A}$ to $iM\,e_t$, use the component action of the rotor with parameter $\vec u_V$, which is the boost to the frame moving with velocity $\vec V$. On a four-momentum $(E_1, \vec P_1)$ it acts as
 $$
 E_2 = \Gamma\left(E_1 - \vec V\cdot\vec P_1\right),
 \qquad
-\vec P_2 = \vec P_1 + \frac{\Gamma-1}{V^2}\left(\vec V\cdot\vec P_1\right)\vec V - \Gamma\frac{E_1}{c^2}\vec V.
+\vec P_2 = \vec P_1 + \frac{\Gamma-1}{V^2}\left(\vec V\cdot\vec P_1\right)\vec V - \Gamma E_1\vec V.
 $$
-Inserting $E_1 = E = \Gamma Mc^2$ and $\vec P_1 = \vec P = \Gamma M\vec V$ gives
+Inserting $E_1 = E = \Gamma M$ and $\vec P_1 = \vec P = \Gamma M\vec V$ gives
 $$
-E_2 = \Gamma\left(\Gamma Mc^2 - \Gamma MV^2\right) = \Gamma^2 Mc^2\left(1 - V^2/c^2\right) = Mc^2,
+E_2 = \Gamma\left(\Gamma M - \Gamma MV^2\right) = \Gamma^2 M\left(1 - V^2\right) = M,
 $$
 and, using $\vec V\cdot\vec P = \Gamma MV^2$,
 $$
 \vec P_2 = \Gamma M\vec V + (\Gamma-1)\Gamma M\vec V - \Gamma^2 M\vec V = 0 .
 $$
-Hence $\tilde U_{\rm CM}\tilde{P}_{\Phi,A}\tilde U_{\rm CM}^{*} = iMc\,e_t$, which is precisely the statement that $\tilde U_{\rm CM}$ is the boost to the COM frame.</p>
+Hence $\tilde U_{\rm CM}\tilde{P}_{\Phi,A}\tilde U_{\rm CM}^{*} = iM\,e_t$, which is precisely the statement that $\tilde U_{\rm CM}$ is the boost to the COM frame.</p>
 <p><strong>Solution (b).</strong> The rotation generated by $\tilde U_{\rm CM}$ carries the lab to the COM frame. The inverse rotation is generated by the quaternion conjugate,
 $$
 \tilde U^{\natural}_{\rm CM} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} - i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_V
@@ -196,76 +196,76 @@ $$</p>
 $$
 E_a = \gamma\left(E_a^* + \vec V\cdot\vec p_a^*\right),
 \qquad
-\vec p_a = \vec p_a^* + \frac{\gamma-1}{V^2}\left(\vec V\cdot\vec p_a^*\right)\vec V + \gamma\frac{E_a^*}{c^2}\vec V,
+\vec p_a = \vec p_a^* + \frac{\gamma-1}{V^2}\left(\vec V\cdot\vec p_a^*\right)\vec V + \gamma E_a^*\vec V,
 $$
-with $\gamma = \cosh\theta_{\mathrm{rpd}} = \Gamma$. Writing $\cos\theta_a^*$ for the angle between $\vec V$ and $\vec p_a^*$, and using $v_a^* = p^*c^2/E_a^*$,
+with $\gamma = \cosh\theta_{\mathrm{rpd}} = \Gamma$. Writing $\cos\theta_a^*$ for the angle between $\vec V$ and $\vec p_a^*$, and using $v_a^* = p^*/E_a^*$,
 $$
-E_a = \gamma E_a^*\left(1 + \frac{Vv_a^*}{c^2}\cos\theta_a^*\right).
+E_a = \gamma E_a^*\left(1 + Vv_a^*\cos\theta_a^*\right).
 $$
 Hence for a fixed daughter the lab energy lies in the range
 $$
-\gamma E_a^*\left(1 - \frac{Vv_a^*}{c^2}\right)
+\gamma E_a^*\left(1 - Vv_a^*\right)
 \;\le\; E_a \;\le\;
-\gamma E_a^*\left(1 + \frac{Vv_a^*}{c^2}\right),
+\gamma E_a^*\left(1 + Vv_a^*\right),
 $$
 the upper end being forward emission and the lower end backward emission. The two lab four-momenta still sum to $\tilde{P}_{\Phi,A}$, because the rotation is linear:
 $$
 \tilde U^{\natural}_{\rm CM}\left(\tilde{P}_{\Phi,1,\rm CM} + \tilde{P}_{\Phi,2,\rm CM}\right)\tilde U^{\natural}_{\rm CM}{}^{*}
-= \tilde U^{\natural}_{\rm CM}\left(iMc\,e_t\right)\tilde U^{\natural}_{\rm CM}{}^{*}
+= \tilde U^{\natural}_{\rm CM}\left(iM\,e_t\right)\tilde U^{\natural}_{\rm CM}{}^{*}
 = \tilde{P}_{\Phi,A} .
 $$</p>
 <h2 id="problem-3-the-invariant-mass-of-each-pair-in-a-three-body-decay">Problem 3: The Invariant Mass of Each Pair in a Three-Body Decay</h2>
 <p><strong>Statement.</strong> Let $A \to 1 + 2 + 3$, with the parent at rest. For each pair define $M_{ij}$ by
 $$
-N\!\left(\tilde{P}_{\Phi,i} + \tilde{P}_{\Phi,j}\right) = -M_{ij}^2c^2, \qquad M_{ij} \ge 0 .
+N\!\left(\tilde{P}_{\Phi,i} + \tilde{P}_{\Phi,j}\right) = -M_{ij}^2, \qquad M_{ij} \ge 0 .
 $$
-(a) Express $M_{ij}$ through the invariant pairing. (b) Show that $M_{12}^2c^4 = (Mc^2 - E_3^*)^2 - p_3^{*2}c^2$. (c) Find the range of $M_{12}$. (d) Establish the sum rule $\sum_{i&lt;j} M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2$.</p>
+(a) Express $M_{ij}$ through the invariant pairing. (b) Show that $M_{12}^2 = (M - E_3^*)^2 - p_3^{*2}$. (c) Find the range of $M_{12}$. (d) Establish the sum rule $\sum_{i&lt;j} M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2$.</p>
 <p><strong>Solution (a).</strong> Because $\langle\cdot\rangle_{\natural}$ is a quadratic form with polarization $\langle \cdot, \cdot\rangle$,
 $$
 N\!\left(\tilde{P}_{\Phi,i} + \tilde{P}_{\Phi,j}\right) = \langle\tilde{P}_{\Phi,i}\rangle_{\natural} + \langle\tilde{P}_{\Phi,j}\rangle_{\natural} + 2\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle,
 $$
-and with $\langle\tilde{P}_{\Phi,i}\rangle_{\natural} = -m_i^2c^2$ this gives
+and with $\langle\tilde{P}_{\Phi,i}\rangle_{\natural} = -m_i^2$ this gives
 $$
-M_{ij}^2c^2 = m_i^2c^2 + m_j^2c^2 - 2\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle .
+M_{ij}^2 = m_i^2 + m_j^2 - 2\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle .
 $$
 This is the parent's definition of the invariant mass of a pair, applied to a partial sum of three four-momenta. It requires only that $\mathbb{B}_{\Phi}$ is a real vector space closed under addition and that $\langle\cdot\rangle_{\natural}$ be a quadratic form; no new primitive is needed. (The parent defines the pair mass for a two-body total; the same definition applied to a subset of a three-body system is the natural extension used in Dalitz-plot kinematics.)</p>
 <p><strong>Solution (b).</strong> In the parent rest frame the three momenta sum to zero, $\vec p_1^* + \vec p_2^* + \vec p_3^* = 0$, so with $\tilde{P}_{\Phi,12} = \tilde{P}_{\Phi,1} + \tilde{P}_{\Phi,2}$,
 $$
-N\!\left(\tilde{P}_{\Phi,12}\right) = \left(i\frac{E_1^* + E_2^*}{c}\right)^2 + \left(\vec p_1^* + \vec p_2^*\right)^2
-= -\frac{\left(Mc^2 - E_3^*\right)^2}{c^2} + p_3^{*2},
+N\!\left(\tilde{P}_{\Phi,12}\right) = \left(i\left(E_1^* + E_2^*\right)\right)^2 + \left(\vec p_1^* + \vec p_2^*\right)^2
+= -\left(M - E_3^*\right)^2 + p_3^{*2},
 $$
-where we used $\vec p_1^* + \vec p_2^* = -\vec p_3^*$ and $E_1^* + E_2^* = Mc^2 - E_3^*$. Hence
+where we used $\vec p_1^* + \vec p_2^* = -\vec p_3^*$ and $E_1^* + E_2^* = M - E_3^*$. Hence
 $$
-M_{12}^2c^4 = \left(Mc^2 - E_3^*\right)^2 - p_3^{*2}c^2
-= M^2c^4 + m_3^2c^4 - 2Mc^2E_3^*,
+M_{12}^2 = \left(M - E_3^*\right)^2 - p_3^{*2}
+= M^2 + m_3^2 - 2ME_3^*,
 $$
-the second equality using $E_3^{*2} = m_3^2c^4 + p_3^{*2}c^2$. The pair mass is thus fixed by the energy of the third particle.</p>
-<p><strong>Solution (c).</strong> Because $M_{12}$ is invariant, it may be evaluated in the parent rest frame, where it is a function of $E_3^*$ alone. The energy $E_3^*$ has a minimum $m_3c^2$, attained when $\vec p_3^* = 0$, and a maximum
+the second equality using $E_3^{*2} = m_3^2 + p_3^{*2}$. The pair mass is thus fixed by the energy of the third particle.</p>
+<p><strong>Solution (c).</strong> Because $M_{12}$ is invariant, it may be evaluated in the parent rest frame, where it is a function of $E_3^*$ alone. The energy $E_3^*$ has a minimum $m_3$, attained when $\vec p_3^* = 0$, and a maximum
 $$
-E_3^{*\max} = \frac{\left[M^2 + m_3^2 - (m_1+m_2)^2\right]c^2}{2M},
+E_3^{*\max} = \frac{\left[M^2 + m_3^2 - (m_1+m_2)^2\right]}{2M},
 $$
-attained when $\vec p_1^* = -\vec p_2^*$, that is, when the pair $(1,2)$ is at relative rest and the decay is effectively the two-body decay $A \to (12) + 3$ with the composite mass $m_1 + m_2$. Since $M_{12}^2c^4 = M^2c^4 + m_3^2c^4 - 2Mc^2E_3^*$ decreases with $E_3^*$, the endpoints are
+attained when $\vec p_1^* = -\vec p_2^*$, that is, when the pair $(1,2)$ is at relative rest and the decay is effectively the two-body decay $A \to (12) + 3$ with the composite mass $m_1 + m_2$. Since $M_{12}^2 = M^2 + m_3^2 - 2ME_3^*$ decreases with $E_3^*$, the endpoints are
 $$
-M_{12,\max} = M - m_3 \quad \left(\text{at } E_3^* = m_3c^2\right),
+M_{12,\max} = M - m_3 \quad \left(\text{at } E_3^* = m_3\right),
 \qquad
 M_{12,\min} = m_1 + m_2 \quad \left(\text{at } E_3^{*\max}\right),
 $$
 so that $(m_1+m_2) \le M_{12} \le M - m_3$, with the cyclic permutations for the other two pairs. These are the three boundary curves of the Dalitz plot.</p>
 <p><strong>Solution (d).</strong> Summing the squared pair masses and using part (a),
 $$
-\sum_{i&lt;j} M_{ij}^2c^2 = 2\sum_i m_i^2c^2 - 2\sum_{i&lt;j}\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle .
+\sum_{i&lt;j} M_{ij}^2 = 2\sum_i m_i^2 - 2\sum_{i&lt;j}\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle .
 $$
 The bilinearity of the pairing gives
 $$
 \sum_{i&lt;j}\langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,j}\rangle
 = \tfrac12\left(\left\langle \sum_i \tilde{P}_{\Phi,i}, \sum_j \tilde{P}_{\Phi,j}\right\rangle - \sum_i \langle \tilde{P}_{\Phi,i}, \tilde{P}_{\Phi,i}\rangle\right)
 = \tfrac12\left(\langle\tilde{P}_{\Phi,A}\rangle_{\natural} - \sum_i \langle\tilde{P}_{\Phi,i}\rangle_{\natural}\right)
-= \tfrac12\left(-M^2c^2 + \sum_i m_i^2c^2\right),
+= \tfrac12\left(-M^2 + \sum_i m_i^2\right),
 $$
 where $\sum_i \tilde{P}_{\Phi,i} = \tilde{P}_{\Phi,A}$ and the pairing is evaluated by polarization at the total four-momentum. Substituting,
 $$
-\sum_{i&lt;j} M_{ij}^2c^2 = 2\sum_i m_i^2c^2 + M^2c^2 - \sum_i m_i^2c^2
-= M^2c^2 + \sum_i m_i^2c^2,
+\sum_{i&lt;j} M_{ij}^2 = 2\sum_i m_i^2 + M^2 - \sum_i m_i^2
+= M^2 + \sum_i m_i^2,
 $$
 that is,
 $$
@@ -277,7 +277,7 @@ As a check, for $M = 100$, $(m_1,m_2,m_3) = (20,30,40)$ the right-hand side is $
 <p><strong>Statement.</strong> (a) State the threshold condition and show that it follows from $p^{*2} \ge 0$. (b) Show that the opening angle between the daughters in the COM frame is $\pi$. (c) Derive the laboratory angle of a daughter. (d) For two massless daughters, derive the minimum opening angle $\theta_{\min} = \arccos(1 - 2/\gamma^2)$ and its beamed limit.</p>
 <p><strong>Solution (a).</strong> Problem 1 gives
 $$
-p^{*2}c^2 = \frac{c^4}{4M^2}\left[M^2 - (m_1+m_2)^2\right]\left[M^2 - (m_1-m_2)^2\right].
+p^{*2} = \frac{1}{4M^2}\left[M^2 - (m_1+m_2)^2\right]\left[M^2 - (m_1-m_2)^2\right].
 $$
 Since $M &gt; |m_1 - m_2|$ for any physical parent, the second factor is positive, and the condition $p^{*2} \ge 0$ is equivalent to
 $$
@@ -294,18 +294,18 @@ The daughters are collinear and oppositely directed.</p>
 $$
 p_{1\perp} = p^*\sin\theta^*,
 \qquad
-p_{1\parallel} = \gamma\left(p^*\cos\theta^* + \frac{VE_1^*}{c^2}\right),
+p_{1\parallel} = \gamma\left(p^*\cos\theta^* + VE_1^*\right),
 $$
 so the lab angle $\theta_1$ measured from $\vec V$ satisfies
 $$
-\tan\theta_1 = \frac{p^*\sin\theta^*}{\gamma\left(p^*\cos\theta^* + VE_1^*/c^2\right)}
+\tan\theta_1 = \frac{p^*\sin\theta^*}{\gamma\left(p^*\cos\theta^* + VE_1^*\right)}
 = \frac{\sin\theta^*}{\gamma\left(\cos\theta^* + \beta/\beta_1^*\right)},
 $$
-where $\beta = V/c$ and $\beta_a^* = p^*c/E_a^* = v_a^*/c$ is the daughter's speed in the COM frame. For a massless daughter $\beta_a^* = 1$, and the angle is the classic result
+where $\beta = V$ and $\beta_a^* = p^*/E_a^* = v_a^*$ is the daughter's speed in the COM frame. For a massless daughter $\beta_a^* = 1$, and the angle is the classic result
 $$
 \tan\theta_a = \frac{\sin\theta^*}{\gamma\left(\cos\theta^* + \beta\right)} .
 $$</p>
-<p><strong>Solution (d).</strong> For two massless daughters (for example $\pi_{0} \to \gamma\gamma$) one has $E_1^* = E_2^* = Mc^2/2$ and $p^* = Mc/2$, so $\beta_a^* = 1$. Emit the two photons at COM angles $\theta^*$ and $\pi - \theta^*$ relative to $\vec V$; their lab angles $\theta_1, \theta_2$ measured from $\vec V$ obey the formula of part (c), and the opening angle is $\theta = \theta_1 + \theta_2$. A direct calculation gives
+<p><strong>Solution (d).</strong> For two massless daughters (for example $\pi_{0} \to \gamma\gamma$) one has $E_1^* = E_2^* = M/2$ and $p^* = M/2$, so $\beta_a^* = 1$. Emit the two photons at COM angles $\theta^*$ and $\pi - \theta^*$ relative to $\vec V$; their lab angles $\theta_1, \theta_2$ measured from $\vec V$ obey the formula of part (c), and the opening angle is $\theta = \theta_1 + \theta_2$. A direct calculation gives
 $$
 \cos\theta = \frac{\gamma^2 - 2 - \gamma^2\beta^2\cos^2\theta^*}{\gamma^2\left(1 - \beta^2\cos^2\theta^*\right)} .
 $$
@@ -330,19 +330,19 @@ E_1^* = E_{\pi_{+}}^* = 8.1077\times10^{-21},
 \qquad
 E_2^* = E_{\pi_{0}}^* = 8.0240\times10^{-21},
 \qquad
-E_1^* + E_2^* = 1.6132\times10^{-20} = Mc^2,
+E_1^* + E_2^* = 1.6132\times10^{-20} = M,
 $$
 $$
-p^*c = 6.7032\times10^{-21},
+p^* = 6.7032\times10^{-21},
 \qquad
-v_{\pi_{+}}^*/c = 0.826783,
+v_{\pi_{+}}^* = 0.826783,
 \qquad
-v_{\pi_{0}}^*/c = 0.835384 .
+v_{\pi_{0}}^* = 0.835384 .
 $$
-The kinetic energies are $T_{\mathrm{kin},\pi_{+}} = 3.5470\times10^{-21}$ and $T_{\mathrm{kin},\pi_{0}} = 3.6133\times10^{-21}$, whose sum is $7.1604\times10^{-21}$ $= Q$, as required; the mass-shell residual $E_{\pi_{+}}^{*2} - m_{\pi_{+}}^2c^4 - p^{*2}c^2$ vanishes to round-off.</p>
+The kinetic energies are $T_{\mathrm{kin},\pi_{+}} = 3.5470\times10^{-21}$ and $T_{\mathrm{kin},\pi_{0}} = 3.6133\times10^{-21}$, whose sum is $7.1604\times10^{-21}$ $= Q$, as required; the mass-shell residual $E_{\pi_{+}}^{*2} - m_{\pi_{+}}^2 - p^{*2}$ vanishes to round-off.</p>
 <p>The non-relativistic approximation of Problem 6 gives, with $\mu = m_1m_2/(m_1+m_2) = 2.2422\times10^{-21}$,
 $$
-p^*_{\rm NR}c = \sqrt{2\mu Q} = 5.6664\times10^{-21},
+p^*_{\rm NR} = \sqrt{2\mu Q} = 5.6664\times10^{-21},
 $$
 which is low by $15.46\%$; and the partition $T_{\mathrm{kin},1}/Q$ is $0.495348$ exactly, against the approximation $m_2/(m_1+m_2) = 0.491634$, an error of $0.75\%$. The momentum formula is poor here because $Q/(m_1+m_2) \approx 0.80$, far from the non-relativistic regime.</p>
 <p>A decay with a smaller release, $\Lambda \to p\pi_{-}$ ($M = 3.6457\times10^{-20}$, $m_p = 3.0659\times10^{-20}$, $m_{\pi_{+}} = 4.5607\times10^{-21}$, so $Q = 1.2365\times10^{-21}$, only $3.51\%$ of the mass sum), illustrates the opposite regime:
@@ -351,12 +351,12 @@ E_p^* = 3.0835\times10^{-20},
 \qquad
 E_{\pi_{-}}^* = 5.6216\times10^{-21},
 \qquad
-p^*c = 3.2866\times10^{-21},
+p^* = 3.2866\times10^{-21},
 $$
 $$
-v_p^*/c = 0.106586,
+v_p^* = 0.106586,
 \qquad
-v_{\pi_{-}}^*/c = 0.584645,
+v_{\pi_{-}}^* = 0.584645,
 \qquad
 \frac{K_p}{Q}\Big|_{\rm exact} = 0.142057,
 \qquad
@@ -365,8 +365,8 @@ $$
 Here $\sqrt{2\mu Q} = 3.1334\times10^{-21}$, low by $4.66\%$, and the partition is in error by $8.9\%$.</p>
 <p>The two limiting checks confirm the formula in the regime $\beta_a^* = 1$. For the massless decay $\pi_{0} \to \gamma\gamma$ ($M = m_{\pi_{0}} = 4.4106\times10^{-21}$),
 $$
-E_\gamma^* = p^*c = \frac{Mc^2}{2} = 2.2053\times10^{-21},
-\qquad Q = Mc^2 .
+E_\gamma^* = p^* = \frac{M}{2} = 2.2053\times10^{-21},
+\qquad Q = M .
 $$
 For $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ with a massless neutrino ($M = m_{\pi_{+}} = 4.5607\times10^{-21}$, $m_1 = m_\mu = 3.4525\times10^{-21}$, $m_2 = 0$),
 $$
@@ -374,47 +374,47 @@ E_{\imath}^* = 3.5872\times10^{-21},
 \qquad
 E_{\jmath}^* = 9.7343\times10^{-22},
 \qquad
-p^*c = 9.7343\times10^{-22},
+p^* = 9.7343\times10^{-22},
 \qquad
-v_{\imath}^*/c = 0.271385,
+v_{\imath}^* = 0.271385,
 $$
 with $Q = 1.1081\times10^{-21}$ and $T_{\mathrm{kin},\imath} = 1.3462\times10^{-22}$. In this decay $\mu = 0$, so the non-relativistic momentum formula $\sqrt{2\mu Q}$ vanishes and fails completely: a massless, necessarily ultrarelativistic daughter lies outside the non-relativistic limit.</p>
 <h2 id="problem-6-the-non-relativistic-limit">Problem 6: The Non-Relativistic Limit</h2>
-<p><strong>Statement.</strong> Expand the exact formulas of Problems 1 and 2 for $Q \ll (m_1+m_2)c^2$, recovering the Newtonian partition of the released energy, the momentum $p^* \approx \sqrt{2\mu Q}$, and Galilean velocity addition for the moving parent. Quantify the accuracy of the limit.</p>
+<p><strong>Statement.</strong> Expand the exact formulas of Problems 1 and 2 for $Q \ll (m_1+m_2)$, recovering the Newtonian partition of the released energy, the momentum $p^* \approx \sqrt{2\mu Q}$, and Galilean velocity addition for the moving parent. Quantify the accuracy of the limit.</p>
 <p><strong>Solution.</strong> Write
 $$
-M = m_1 + m_2 + \frac{Q}{c^2},
+M = m_1 + m_2 + Q,
 \qquad
 \mu = \frac{m_1m_2}{m_1+m_2} .
 $$</p>
-<p><strong>Energies.</strong> From $T_{\mathrm{kin},1} = Q(2m_2 + Q/c^2)/(2M)$ and $2M = 2(m_1+m_2) + O(Q/c^2)$,
+<p><strong>Energies.</strong> From $T_{\mathrm{kin},1} = Q(2m_2 + Q)/(2M)$ and $2M = 2(m_1+m_2) + O(Q)$,
 $$
-T_{\mathrm{kin},1} = \frac{m_2}{m_1+m_2}\,Q + O\!\left(\frac{Q^2}{(m_1+m_2)c^2}\right),
+T_{\mathrm{kin},1} = \frac{m_2}{m_1+m_2}\,Q + O\!\left(\frac{Q^2}{(m_1+m_2)}\right),
 \qquad
-T_{\mathrm{kin},2} = \frac{m_1}{m_1+m_2}\,Q + O\!\left(\frac{Q^2}{(m_1+m_2)c^2}\right),
+T_{\mathrm{kin},2} = \frac{m_1}{m_1+m_2}\,Q + O\!\left(\frac{Q^2}{(m_1+m_2)}\right),
 $$
 so the light daughter carries the larger share of the released energy — the parent's non-relativistic decay result.</p>
 <p><strong>Momentum.</strong> The two factors under the square root are
 $$
-M^2 - (m_1+m_2)^2 = \frac{Q}{c^2}\left(2(m_1+m_2) + \frac{Q}{c^2}\right),
+M^2 - (m_1+m_2)^2 = Q\left(2(m_1+m_2) + Q\right),
 \qquad
-M^2 - (m_1-m_2)^2 = \left(2m_1 + \frac{Q}{c^2}\right)\left(2m_2 + \frac{Q}{c^2}\right).
+M^2 - (m_1-m_2)^2 = \left(2m_1 + Q\right)\left(2m_2 + Q\right).
 $$
 Keeping the leading term in each,
 $$
 \boxed{\;
-p^* \approx \frac{c}{2M}\sqrt{\frac{Q}{c^2}\,2(m_1+m_2)\cdot 4m_1m_2}
+p^* \approx \frac{1}{2M}\sqrt{Q\,2(m_1+m_2)\cdot 4m_1m_2}
 = \sqrt{\frac{2Qm_1m_2}{m_1+m_2}}
 = \sqrt{2\mu Q}\;}.
 $$
-Equivalently, since $v_a^* = p^*c^2/E_a^* \approx p^*/m_a$ and the daughters move oppositely, the relative speed is $v_{\rm rel} = v_1^* + v_2^* = p^*(1/m_1 + 1/m_2) = p^*/\mu$, so
+Equivalently, since $v_a^* = p^*/E_a^* \approx p^*/m_a$ and the daughters move oppositely, the relative speed is $v_{\rm rel} = v_1^* + v_2^* = p^*(1/m_1 + 1/m_2) = p^*/\mu$, so
 $$
 p^* \approx \mu\,v_{\rm rel},
 $$
-in agreement with the parent's non-relativistic COM momentum. The kinetic energies follow as $K_a \approx p^{*2}/(2m_a)$; using $p^{*2} = 2\mu Q$ reproduces the partition above, and $Q \approx \tfrac12 \mu v_{\rm rel}^2$ makes contact with the parent's relative-rapidity relation $Mc^2 = (m_1+m_2)c^2 + \tfrac12\mu v_{\rm rel}^2 + O(v_{\rm rel}^4/c^2)$.</p>
-<p><strong>Moving parent.</strong> Expanding the lab formulas of Problem 2 for $V, v_a^* \ll c$,
+in agreement with the parent's non-relativistic COM momentum. The kinetic energies follow as $K_a \approx p^{*2}/(2m_a)$; using $p^{*2} = 2\mu Q$ reproduces the partition above, and $Q \approx \tfrac12 \mu v_{\rm rel}^2$ makes contact with the parent's relative-rapidity relation $M = (m_1+m_2) + \tfrac12\mu v_{\rm rel}^2 + O(v_{\rm rel}^4)$.</p>
+<p><strong>Moving parent.</strong> Expanding the lab formulas of Problem 2 for $V, v_a^* \ll 1$,
 $$
-E_a = \gamma\left(E_a^* + \vec V\cdot\vec p_a^*\right) \approx m_ac^2 + \tfrac12 m_a\left|\vec V + \vec v_a^*\right|^2,
+E_a = \gamma\left(E_a^* + \vec V\cdot\vec p_a^*\right) \approx m_a + \tfrac12 m_a\left|\vec V + \vec v_a^*\right|^2,
 \qquad
 \vec p_a \approx m_a\left(\vec V + \vec v_a^*\right),
 $$
@@ -423,27 +423,27 @@ $$
 \sum_a \vec p_a \approx (m_1+m_2)\vec V + m_1\vec v_1^* + m_2\vec v_2^* = (m_1+m_2)\vec V,
 $$
 because $\vec p_1^* = -\vec p_2^*$ implies $m_1\vec v_1^* + m_2\vec v_2^* = 0$ at leading order. This is the Newtonian statement that the parent moves with velocity $\vec V$ while the daughters share the released energy in their relative motion.</p>
-<p><strong>Accuracy.</strong> The expansions carry relative errors of order $Q/((m_1+m_2)c^2)$ and $v_a^{*2}/c^2$. Problem 5 makes this concrete: for $\Lambda \to p\pi_{-}$ ($Q/(m_1+m_2) \approx 3.5\%$) the momentum approximation is good to $4.7\%$ and the energy partition to $8.9\%$; for $K_{+} \to \pi_{+}\pi_{0}$ ($Q/(m_1+m_2) \approx 0.80$) the momentum approximation already fails at the $15\%$ level. The limit requires both daughters to be non-relativistic, so it fails outright when one daughter is massless.</p>
+<p><strong>Accuracy.</strong> The expansions carry relative errors of order $Q/((m_1+m_2))$ and $v_a^{*2}$. Problem 5 makes this concrete: for $\Lambda \to p\pi_{-}$ ($Q/(m_1+m_2) \approx 3.5\%$) the momentum approximation is good to $4.7\%$ and the energy partition to $8.9\%$; for $K_{+} \to \pi_{+}\pi_{0}$ ($Q/(m_1+m_2) \approx 0.80$) the momentum approximation already fails at the $15\%$ level. The limit requires both daughters to be non-relativistic, so it fails outright when one daughter is massless.</p>
 <h2 id="summary">Summary</h2>
 <p>We have worked the relativistic kinematics of a two-body decay as an application of the two-body article.</p>
 <ol>
 <li>
-<p><strong>COM frame ($A$ at rest).</strong> The daughters are back to back with $E_1^* + E_2^* = Mc^2$, individual energies $E_a^* = (M^2 + m_a^2 - m_b^2)c^2/(2M)$, common momentum $p^* = \frac{c}{2M}\sqrt{[M^2-(m_1+m_2)^2][M^2-(m_1-m_2)^2]}$, speeds $v_a^* = p^*c^2/E_a^*$, and released energy $Q = (M-m_1-m_2)c^2 = T_{\mathrm{kin},1} + T_{\mathrm{kin},2}$. The decay is allowed iff $M \ge m_1 + m_2$.</p>
+<p><strong>COM frame ($A$ at rest).</strong> The daughters are back to back with $E_1^* + E_2^* = M$, individual energies $E_a^* = (M^2 + m_a^2 - m_b^2)/(2M)$, common momentum $p^* = \frac{1}{2M}\sqrt{[M^2-(m_1+m_2)^2][M^2-(m_1-m_2)^2]}$, speeds $v_a^* = p^*/E_a^*$, and released energy $Q = (M-m_1-m_2) = T_{\mathrm{kin},1} + T_{\mathrm{kin},2}$. The decay is allowed iff $M \ge m_1 + m_2$.</p>
 </li>
 <li>
-<p><strong>Moving parent.</strong> The parent constructs $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(Mc)} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V$, which carries the lab to the COM frame; the inverse rotation, which carries the COM daughters to the lab, is generated by the quaternion conjugate $\tilde U^{\natural}_{\rm CM}$. It gives $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$ and the standard momentum formula, with the lab energy of each daughter confined to $\gamma E_a^*(1 \pm Vv_a^*/c^2)$.</p>
+<p><strong>Moving parent.</strong> The parent constructs $\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(M)} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V$, which carries the lab to the COM frame; the inverse rotation, which carries the COM daughters to the lab, is generated by the quaternion conjugate $\tilde U^{\natural}_{\rm CM}$. It gives $E_a = \gamma(E_a^* + \vec V\cdot\vec p_a^*)$ and the standard momentum formula, with the lab energy of each daughter confined to $\gamma E_a^*(1 \pm Vv_a^*)$.</p>
 </li>
 <li>
-<p><strong>Three-body decay.</strong> The pair mass is $M_{ij}^2c^2 = m_i^2c^2 + m_j^2c^2 - 2\langle\tilde{P}_{\Phi,i},\tilde{P}_{\Phi,j}\rangle$; equivalently $M_{12}^2c^4 = (Mc^2 - E_3^*)^2 - p_3^{*2}c^2$, with $(m_1+m_2) \le M_{12} \le M - m_3$ and $\sum_{i&lt;j}M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2$.</p>
+<p><strong>Three-body decay.</strong> The pair mass is $M_{ij}^2 = m_i^2 + m_j^2 - 2\langle\tilde{P}_{\Phi,i},\tilde{P}_{\Phi,j}\rangle$; equivalently $M_{12}^2 = (M - E_3^*)^2 - p_3^{*2}$, with $(m_1+m_2) \le M_{12} \le M - m_3$ and $\sum_{i&lt;j}M_{ij}^2 = M^2 + m_1^2 + m_2^2 + m_3^2$.</p>
 </li>
 <li>
 <p><strong>Threshold and opening angle.</strong> The threshold is $M \ge m_1+m_2$; in the COM frame the opening angle is $\pi$, and for two massless daughters the lab opening angle has minimum $\theta_{\min} = \arccos(1 - 2/\gamma^2) \approx 2/\gamma$ at symmetric emission.</p>
 </li>
 <li>
-<p><strong>Numbers.</strong> For $K_{+} \to \pi_{+}\pi_{0}$ the exact values are $p^*c = 6.7032\times10^{-21}$ and $T_{\mathrm{kin},\pi_{+}} = 3.5470\times10^{-21}$, $T_{\mathrm{kin},\pi_{0}} = 3.6133\times10^{-21}$; for $\Lambda \to p\pi_{-}$, $p^*c = 3.2866\times10^{-21}$. The massless limits $\pi_{0} \to \gamma\gamma$ and $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ reproduce $E_\gamma^* = Mc^2/2$ and the standard pion-decay energies.</p>
+<p><strong>Numbers.</strong> For $K_{+} \to \pi_{+}\pi_{0}$ the exact values are $p^* = 6.7032\times10^{-21}$ and $T_{\mathrm{kin},\pi_{+}} = 3.5470\times10^{-21}$, $T_{\mathrm{kin},\pi_{0}} = 3.6133\times10^{-21}$; for $\Lambda \to p\pi_{-}$, $p^* = 3.2866\times10^{-21}$. The massless limits $\pi_{0} \to \gamma\gamma$ and $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ reproduce $E_\gamma^* = M/2$ and the standard pion-decay energies.</p>
 </li>
 <li>
-<p><strong>Non-relativistic limit.</strong> The exact formulas reduce to $K_a \approx (m_b/(m_1+m_2))Q$, $p^* \approx \sqrt{2\mu Q} = \mu v_{\rm rel}$, and Galilean velocity addition, with relative errors of order $Q/((m_1+m_2)c^2)$.</p>
+<p><strong>Non-relativistic limit.</strong> The exact formulas reduce to $K_a \approx (m_b/(m_1+m_2))Q$, $p^* \approx \sqrt{2\mu Q} = \mu v_{\rm rel}$, and Galilean velocity addition, with relative errors of order $Q/((m_1+m_2))$.</p>
 </li>
 </ol>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -476,10 +476,6 @@ because $\vec p_1^* = -\vec p_2^*$ implies $m_1\vec v_1^* + m_2\vec v_2^* = 0$ a
 <td>Scalar imaginary, $i^2 = -1$</td>
 </tr>
 <tr>
-<td>$c$, $c_0$</td>
-<td>Speed of light in the medium, and in vacuum</td>
-</tr>
-<tr>
 <td>$\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$</td>
 <td>Biquaternion norm</td>
 </tr>
@@ -488,11 +484,11 @@ because $\vec p_1^* = -\vec p_2^*$ implies $m_1\vec v_1^* + m_2\vec v_2^* = 0$ a
 <td>Invariant pairing on $\mathbb{B}_{\Phi}$</td>
 </tr>
 <tr>
-<td>$\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE/c\,e_t + \vec p$</td>
-<td>Four-momentum, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$</td>
+<td>$\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$</td>
+<td>Four-momentum, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$</td>
 </tr>
 <tr>
-<td>$\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(Mc)}$</td>
+<td>$\tilde U_{\rm CM} = \sqrt{-i\tilde{P}_{\Phi,A}^{\natural}/(M)}$</td>
 <td>Boost biquaternion, lab to COM frame</td>
 </tr>
 <tr>
@@ -501,14 +497,14 @@ because $\vec p_1^* = -\vec p_2^*$ implies $m_1\vec v_1^* + m_2\vec v_2^* = 0$ a
 </tr>
 <tr>
 <td>$\theta_{\mathrm{rpd}}$</td>
-<td>COM rapidity, $\tanh\theta_{\mathrm{rpd}} = V/c$</td>
+<td>COM rapidity, $\tanh\theta_{\mathrm{rpd}} = V$</td>
 </tr>
 <tr>
 <td>$M$, $m_1$, $m_2$</td>
 <td>Parent and daughter masses</td>
 </tr>
 <tr>
-<td>$Q = (M-m_1-m_2)c^2$</td>
+<td>$Q = (M-m_1-m_2)$</td>
 <td>Released energy</td>
 </tr>
 <tr>
@@ -516,11 +512,11 @@ because $\vec p_1^* = -\vec p_2^*$ implies $m_1\vec v_1^* + m_2\vec v_2^* = 0$ a
 <td>COM energies, momenta, common magnitude</td>
 </tr>
 <tr>
-<td>$v_a^* = p^*c^2/E_a^*$</td>
+<td>$v_a^* = p^*/E_a^*$</td>
 <td>COM daughter speeds</td>
 </tr>
 <tr>
-<td>$\beta = V/c$, $\beta_a^* = v_a^*/c$</td>
+<td>$\beta = V$, $\beta_a^* = v_a^*$</td>
 <td>Dimensionless speeds</td>
 </tr>
 <tr>

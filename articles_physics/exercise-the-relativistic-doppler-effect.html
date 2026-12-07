@@ -86,7 +86,7 @@ $$
 \qquad
 \sinh\theta_{\mathrm{rpd}} = \gamma\beta .
 $$
-Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium and $c_0$ its vacuum value; the numerical instance is in vacuum, $c = c_0$.</p>
+Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium; the numerical instance is in vacuum, where $c = 1$.</p>
 <p><strong>What is to be shown.</strong> The problems are: (1) the four-wavevector, its null biquaternion norm, its invariant phase, and an invariant expression for the frequency an observer measures; (2) the boost of the four-wavevector and the general Doppler formula; (3) the longitudinal case; (4) the transverse case — which is in fact <em>two</em> inequivalent cases; (5) aberration and the forward cone; (6) a numerical instance and the non-relativistic limit. Each problem is stated and then solved in full; the value of an exercise article is in the solutions.</p>
 <p><strong>Notation for the problem.</strong> A <strong>source</strong> is at rest in the <em>source frame</em> and emits monochromatic plane light of angular frequency $\omega_0$ and wavevector $2\pi\vec\nu_{t}^{\prime} = (\omega_0/c)\vec u_{\Phi,0}$. An <strong>observer</strong> is at rest in the <em>observer frame</em>, which moves with constant velocity $\vec v_b$ relative to the source frame; $v_b = |\vec v_b|$, $\beta = v_b$, $\gamma = (1-\beta^2)^{-1/2}$. The angle $\theta$ is measured <strong>in the source frame</strong> between $\vec v_b$ and the propagation direction $\vec u_{\Phi,0}$. Quantities with subscript $2$ refer to the observer frame, $\mathcal O_2$. A receding observer has $\theta = 0$; an approaching one has $\theta = \pi$.</p>
 <h2 id="problem-1-the-four-wavevector-the-phase-and-the-frequency-invariant">Problem 1: The Four-Wavevector, the Phase, and the Frequency Invariant</h2>
@@ -307,7 +307,7 @@ Since the emission is isotropic in the source frame, the hemisphere $\theta\ge\p
 <h2 id="problem-6-numerical-instance-and-the-non-relativistic-limit">Problem 6: Numerical Instance and the Non-Relativistic Limit</h2>
 <p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <p><strong>Statement.</strong> (a) For a spectral line of rest wavelength $\lambda_0 = 1.61991\times10^{28}$ (H$\alpha$) and $\beta = 0.10$, tabulate the observed wavelength in the four configurations of Problems 3 and 4. (b) For $\beta = 0.05$, give the Ives–Stilwell fractional shift and compare $1-1/\gamma$ with $\beta^2/2$. (c) Expand the general formula for $\beta\ll1$ and identify the classical and the second-order terms.</p>
-<p><strong>Solution (a).</strong> With ${\jmath}_t = c_0/\lambda_0 = 6.17319\times10^{-29}$ and $\beta = 0.10$ (so $\gamma = 1.0050378$), $\lambda_2 = \lambda_0\,\jmath_t/\jmath_2$:</p>
+<p><strong>Solution (a).</strong> With ${\jmath}_t = 1/\lambda_0 = 6.17319\times10^{-29}$ and $\beta = 0.10$ (so $\gamma = 1.0050378$), $\lambda_2 = \lambda_0\,\jmath_t/\jmath_2$:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -375,9 +375,9 @@ The first-order term $-\beta\cos\theta$ is the classical Doppler shift. The lead
 <li>
 <p><strong>Apparent superluminal motion.</strong> Show that a source moving at small angle $\Theta$ to the line of sight — $\Theta$ the angle between the source velocity and the direction from the source to the observer, the same line-of-sight angle as in further problem 5 — has apparent transverse speed
 $$
-v_{\mathrm{app}} = \frac{\beta c\sin\Theta}{1-\beta\cos\Theta} ,
+v_{\mathrm{app}} = \frac{\beta\sin\Theta}{1-\beta\cos\Theta} ,
 $$
-and find the angle that maximises it. (For $\beta = 0.99$ and $\Theta = 0.1$ this gives $v_{\mathrm{app}} = 6.61\,c$.)</p>
+and find the angle that maximises it. (For $\beta = 0.99$ and $\Theta = 0.1$ this gives $v_{\mathrm{app}} = 6.61$.)</p>
 </li>
 <li>
 <p><strong>The CMB dipole.</strong> An observer moving with velocity $\vec v_b$ through an isotropic blackbody of temperature $T$ sees, in the direction making angle $\Theta$ with $\vec v_b$ (the angle to the line of sight, not to the propagation direction), a blackbody of temperature $T_2 = T\,/\left[\gamma(1-\beta\cos\Theta)\right]$. Expand for small $\beta$ and identify the dipole and quadrupole terms. Why is the observed CMB dipole usually attributed to the observer's motion rather than to a property of the source? (Note that at $\Theta = \pi/2$ this is the case-B redshift $T_2 = T/\gamma$; the apparently conflicting statement that a ray perpendicular to the motion in the <em>source</em> frame is blueshifted refers to the source-frame propagation angle, which aberration relates to $\Theta$.)</p>
@@ -448,8 +448,8 @@ and find the angle that maximises it. (For $\beta = 0.99$ and $\Theta = 0.1$ thi
 <td>Biquaternion norm</td>
 </tr>
 <tr>
-<td>$c$, $c_0$</td>
-<td>Speed of light in the medium, and in vacuum</td>
+<td>$c$</td>
+<td>Speed of light in the medium; the vacuum value is $1$</td>
 </tr>
 <tr>
 <td>$\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$</td>

@@ -104,9 +104,9 @@ $$</p>
 carries; it is not the radiation theory, which the Liénard–Wiechert article carries; and it is not a claim that the
 composite corner is inconsistent. It is the statement of what the corner's field equations are, and of the one
 identity they cost.</p>
-<p><strong>Standing.</strong> The charge is $e$, the speed $c$, and the two limits are $\varepsilon_{\mathrm{cls}}\to0$ and $v\to0$. The magnetic field
+<p><strong>Standing.</strong> The charge is $e$, and the two limits are $\varepsilon_{\mathrm{cls}}\to0$ and $v\to0$. The magnetic field
 is of order $v$ relative to the electric field, and its time derivative is of order $(v)^{2}$. The system's
-domain is the laboratory's DC circuits, where $v$ is the drift velocity over $c$, of order $10^{-13}$.</p>
+domain is the laboratory's DC circuits, where $v$ is the drift velocity, of order $10^{-13}$.</p>
 <h2 id="the-field-equation">The Field Equation</h2>
 <p>The Maxwell sector is untouched by the loop collapse and transformed by the velocity collapse.</p>
 <p><strong>What the loop collapse does.</strong> Nothing, to the field equations: the photon is classical at every value of the action constant, and the
@@ -117,7 +117,7 @@ the electric field. Its time derivative is of order $(v)^{2}$, so Faraday's law 
 at leading order, and Ampère's law loses its displacement current, which is of the same order. The leading system is
 the decoupled electrostatic and magnetostatic pair.</p>
 <p><strong>The order counting.</strong> The electric field's divergence is sourced by the charge and is order one. The magnetic
-field's curl is sourced by the current and is order $v/c$. The displacement current, $\epsilon_0\partial\mathbf E/\partial t$,
+field's curl is sourced by the current and is order $v$. The displacement current, $\epsilon_0\partial\mathbf E/\partial t$,
 is order $(v)^{2}$ times the conduction current, so it is omitted at the leading order and appears at the next.</p>
 <p><strong>The equation that changes.</strong> Taking the divergence of Ampère's law gives $0=\mu_0\nabla\!\cdot\!\mathbf j$. The
 continuity equation, $\partial_t\rho+\nabla\!\cdot\!\mathbf j=0$, therefore holds only if $\partial_t\rho=0$. The
@@ -140,13 +140,13 @@ for a steady current. It too is instantaneous: changing the current changes the 
 <p><strong>No wave.</strong> The wave equation for the potentials becomes Poisson's equation, $\nabla^{2}\phi=-\rho/\epsilon_0$ with
 no $\partial_t^{2}$ term. A Poisson equation has no propagating solutions, so the corner has no light. That is the
 sharpest statement of the corner's field sector: it is a theory of fields without waves.</p>
-<p><strong>The retarded solution's absence.</strong> The Liénard–Wiechert potential's retardation, the $t-r/c$ argument, is the
-$1/c$ correction to the static solution. In the double limit the argument becomes $t$ and the correction vanishes.
-The corner's fields are therefore the $c\to\infty$ limit of the retarded fields, and the limit is singular: the
+<p><strong>The retarded solution's absence.</strong> The Liénard–Wiechert potential's retardation, the $t-r$ argument, is the
+first retardation correction to the static solution. In the double limit the argument becomes $t$ and the correction vanishes.
+The corner's fields are therefore the infinite-signal-speed limit of the retarded fields, and the limit is singular: the
 wave equation's character changes.</p>
 <p><strong>The magnetostatic limit's validity.</strong> The Biot–Savart field is accurate for steady currents with relative error
 $(v)^{2}$, the ratio of the displacement current to the conduction current. For a laboratory circuit with a drift
-velocity of order $3.3\times10^{-12}\,c$ the ratio is $10^{-23}$, which is why the DC circuit theory is exact for every
+velocity of order $3.3\times10^{-12}$ the ratio is $10^{-23}$, which is why the DC circuit theory is exact for every
 practical purpose.</p>
 <h2 id="the-applications">The Applications</h2>
 <p>The corner's field sector is the theory of DC circuits and permanent magnets, and the applications are its tests.</p>
@@ -159,8 +159,8 @@ term that repairs it, and its integral between the plates is the charging curren
 corner's cleanest counterexample, and it is a counterexample to the <em>field equation</em> and not to the circuit
 approximation.</p>
 <p><strong>The magnet.</strong> The permanent magnet's field is a static solution of the corner's equations, and the magnet's
-torque is the current–current interaction at order $1/c^{2}$. The application is exact at the corner's order.</p>
-<p><strong>The antenna's absence.</strong> An antenna radiates, and radiation needs the $1/c^{3}$ term of the Liénard–Wiechert
+torque is the current–current interaction at order $v^{2}$. The application is exact at the corner's order.</p>
+<p><strong>The antenna's absence.</strong> An antenna radiates, and radiation needs the $v^{3}$ term of the Liénard–Wiechert
 field, which the double limit omits. The corner's antenna is a current distribution with a static field and no
 radiation; the radiated power is outside the corner by construction.</p>
 <p><strong>The one place the order counting matters.</strong> A quasi-static problem with a slow time dependence has
@@ -184,12 +184,12 @@ the double limit is a corner and not an approximation.</p>
 <p><strong>Nothing to subtract.</strong> The corner's field equations are finite, and the double limit introduces no divergence. The
 regulator the corner needs is not an ultraviolet one but a kinematic one: the expansion in $v$ is the regulator,
 and its order is the accuracy.</p>
-<p><strong>The expansion as a regulator's role.</strong> Keeping terms through $1/c^{2}$ and discarding the rest truncates the
+<p><strong>The expansion as a regulator's role.</strong> Keeping terms through $v^{2}$ and discarding the rest truncates the
 retardation's series, and the truncation is what makes the equations elliptic. An elliptic equation has no
 characteristic speed and therefore no signal speed, and that is the infinite speed read as a property of the
 truncation.</p>
 <p><strong>What a subtraction would be.</strong> The displacement current's absence can be repaired by adding it back, and the repair
-is not a subtraction but a restoration: it returns the hyperbolic equation and its signal speed $c$. The distinction
+is not a subtraction but a restoration: it returns the hyperbolic equation and its finite signal speed. The distinction
 matters because the corner's defect is a missing term and not a divergent coefficient.</p>
 <p><strong>The regulator's price.</strong> A quasi-static problem with a time scale longer than the light-crossing time is described
 accurately, and the error is the ratio of the two time scales. The price is therefore small for circuits and
@@ -228,12 +228,12 @@ order $10^{-3}$ at the scale of a bench circuit, which is why the corner's circu
 <li>The wave equation. Poisson's, $\nabla^{2}\phi=-\rho/\epsilon_0$.</li>
 <li>The induced electric field. Order $(v)^{2}$; $\nabla\times\mathbf E=0$ at leading order.</li>
 <li>The displacement current's order. $(v)^{2}$ times the conduction current.</li>
-<li>The circuit's drift velocity. Of order $3.3\times10^{-12}\,c$, so $(v)^{2}\sim10^{-23}$.</li>
+<li>The circuit's drift velocity. Of order $3.3\times10^{-12}$, so $(v)^{2}\sim10^{-23}$.</li>
 <li>The Coulomb solution. $\frac{q}{4\pi\epsilon_0}\vec u_r/r^{2}$, instantaneous.</li>
 <li>The Biot–Savart solution. Instantaneous, with relative error $(v)^{2}$.</li>
 <li>The capacitor. $\nabla\!\cdot\!\mathbf j\neq0$; the corner has no solution.</li>
 <li>The repair. $\epsilon_0\partial_t\mathbf E$ restores continuity.</li>
-<li>The antenna. Radiation at $1/c^{3}$; outside the corner.</li>
+<li>The antenna. Radiation at $v^{3}$; outside the corner.</li>
 <li>The type change. Hyperbolic to elliptic, a singular limit.</li>
 </ol>
 <h2 id="summary">Summary</h2>
@@ -262,7 +262,7 @@ is the continuity equation, and Maxwell's addition is exactly its repair.</p>
 <tr>
 <td>signal speed</td>
 <td>infinite</td>
-<td>$c$</td>
+<td>finite</td>
 </tr>
 <tr>
 <td>continuity</td>
@@ -325,7 +325,7 @@ term that makes the equation consistent.</p>
 <li><a href="the-maxwell-sector-on-a-frame.html">The Maxwell Sector on a Frame</a>. The field sector before the velocity collapse.</li>
 <li><a href="the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error.html">The Darwin Lagrangian</a>. The interaction the instantaneous potentials produce.</li>
 <li><a href="the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have.html">The Plasma Frequency</a>. The collective mode the elliptic system supports.</li>
-<li><a href="radiation-from-accelerated-charges-in-biquaternionic-form.html">Radiation from Accelerated Charges</a>. The $1/c^{3}$ term the corner omits.</li>
+<li><a href="radiation-from-accelerated-charges-in-biquaternionic-form.html">Radiation from Accelerated Charges</a>. The $v^{3}$ term the corner omits.</li>
 </ul>
       </div>
     </main>

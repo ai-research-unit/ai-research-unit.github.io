@@ -99,9 +99,9 @@ $$</p>
 <p>where $\partial/\partial R_t=\partial/\partial(i r'_t)$, so that $\partial^2/\partial R_t^2=-\partial^2/\partial {r'_{t}}^2$. The operator $\Box_\Phi$ is hyperbolic, its characteristic cone is the zero-divisor cone of $\mathbb{B}_{\Phi}$, and the Lorentzian field equations of the framework live here. This is the setting for <strong>solitons</strong>.</p>
 <p>The <strong>Wick rotation</strong> is the substitution $r'_t\mapsto-i\tau$, under which the material coordinate $\tilde R_\Phi=i r'_t\,e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ becomes the real-quaternion element</p>
 <p>$$
-\tilde{R}_{\Phi,\mathbb H}=c\tau\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\in\mathbb{B}_{H},
+\tilde{R}_{\Phi,\mathbb H}=\tau\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\in\mathbb{B}_{H},
 $$</p>
-<p>and the gradient is unchanged, because the rotation acts on the coordinate and not on the operator. With $x_4=c\tau$ the coordinate $Q_t=i q'_t$ becomes $Q_t=c\tau$, and the four terms of</p>
+<p>and the gradient is unchanged, because the rotation acts on the coordinate and not on the operator. With $x_4=\tau$ the coordinate $Q_t=i q'_t$ becomes $Q_t=\tau$, and the four terms of</p>
 <p>$$
 \tilde\nabla_\Phi=e_t\,\partial/\partial x_4+\vec e_x\,\partial/\partial x_1+\vec e_y\,\partial/\partial x_2+\vec e_z\,\partial/\partial x_3
 $$</p>
@@ -186,13 +186,13 @@ $$</p>
 = \frac{1}{2}\,\mathrm{Tr}\!\left(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}\right),
 $$</p>
 <p>using the definition of the star. The trace here is the <strong>matrix trace</strong> on the $\mathrm{SU}(2)$ factor, the one the parent article uses for the invariant density $-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$; it is <em>not</em> the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, which pairs a Hermitian state with a Hermitian observable, not two algebra elements. The integer character of $Ϙ$ is the statement that $\pi_3(SU(2))=\mathbb Z$: a finite-action connection on $\mathbb R^4$ is classified at infinity by a map from the three-sphere to the symmetry group, and the density's integral is the degree of that map. The same invariant is the one the Skyrme model uses: the baryon number of <em>The Skyrme Model and the Topological Baryon in Biquaternionic Form</em> is the degree of a map into the unit real quaternions $\mathbb{H}^1_{\mathbb{B}}\cong S^3$, so the instanton winding and the baryon winding are the same $\pi_3$ of the same group, read on two different fields. The density is a total derivative, as the next section shows, so $Ϙ$ is unchanged by any continuous deformation of the connection that keeps the boundary data fixed; this is the content of the next section.</p>
-<p>In the abelian case the same object collapses to the framework's second invariant. With the field-strength biquaternion $\tilde{F}=i\vec E-c\vec B$ and its components, the density is</p>
+<p>In the abelian case the same object collapses to the framework's second invariant. With the field-strength biquaternion $\tilde{F}=i\vec E-\vec B$ and its components, the density is</p>
 <p>$$
 \boxed{\;\frac{1}{4}\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
 = \frac{1}{2}\,\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}
 =
 \begin{cases}
-\dfrac{2i}{c}\,I_2 &amp; \text{(Lorentzian, } i r'_t\text{ convention)},\\[2mm]
+2i\,I_2 &amp; \text{(Lorentzian, } i r'_t\text{ convention)},\\[2mm]
 2\,I_2 &amp; \text{(Euclidean)},
 \end{cases}
 \qquad
@@ -254,16 +254,16 @@ $$</p>
 <h2 id="do-the-frameworks-invariants-supply-the-density">Do the Framework's Invariants Supply the Density?</h2>
 <p>The field-strength article identifies exactly two independent local, derivative-free invariants of the abelian field, the real and imaginary parts of the biquaternion norm</p>
 <p>$$
-I_1=\vec E^2-c^2\vec B^2,
+I_1=\vec E^2-\vec B^2,
 \qquad
 I_2=\vec E\cdot\vec B,
 \qquad
-\langle\tilde{F}\rangle_{\natural}=\tilde{F}\tilde{F}^{\natural}=-\left(I_1+2ic\,I_2\right),
+\langle\tilde{F}\rangle_{\natural}=\tilde{F}\tilde{F}^{\natural}=-\left(I_1+2i\,I_2\right),
 $$</p>
 <p>and shows that any other algebraic invariant is a function of these two. The question raised at the start of this article is whether these invariants suffice to build the topological density, or whether the density lies outside the framework's invariant calculus.</p>
 <p><strong>The abelian case: yes.</strong> Section <em>The Topological Charge and Its Density</em> established that</p>
 <p>$$
-\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}=\frac{4i}{c}\,I_2 \ \ (\text{Lorentzian}),
+\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}=4i\,I_2 \ \ (\text{Lorentzian}),
 \qquad
 \sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}=4\,I_2 \ \ (\text{Euclidean}),
 $$</p>
@@ -296,7 +296,7 @@ $$</p>
 \qquad
 r^2=x_4^2+x_1^2+x_2^2+x_3^2\;},
 $$</p>
-<p>where $\varsigma_{\mathrm{thf},\imath\jmath a}$ are the self-dual 't Hooft symbols ($\\varsigma_{\mathrm{thf},jka}=\epsilon_{ajk}$ for spatial indices, $\varsigma_{\mathrm{thf},4ka}=\delta_{ak}$, $\varsigma_{\mathrm{thf},k4a}=-\delta_{ak}$), $\rho&gt;0$ is the instanton radius, and $x_4=c\tau$ is the Euclidean time. Replacing $\varsigma_{\mathrm{thf}}$ by the anti-self-dual symbols $\bar{\varsigma_{\mathrm{thf}}}$ ($\bar{\varsigma}_{\mathrm{thf},jka}=\epsilon_{ajk}$, $\bar{\varsigma}_{\mathrm{thf},4ka}=-\delta_{ak}$, $\bar{\varsigma_{\mathrm{thf}}}_{k 4a}=\delta_{ak}$) gives the anti-instanton.</p>
+<p>where $\varsigma_{\mathrm{thf},\imath\jmath a}$ are the self-dual 't Hooft symbols ($\\varsigma_{\mathrm{thf},jka}=\epsilon_{ajk}$ for spatial indices, $\varsigma_{\mathrm{thf},4ka}=\delta_{ak}$, $\varsigma_{\mathrm{thf},k4a}=-\delta_{ak}$), $\rho&gt;0$ is the instanton radius, and $x_4=\tau$ is the Euclidean time. Replacing $\varsigma_{\mathrm{thf}}$ by the anti-self-dual symbols $\bar{\varsigma_{\mathrm{thf}}}$ ($\bar{\varsigma}_{\mathrm{thf},jka}=\epsilon_{ajk}$, $\bar{\varsigma}_{\mathrm{thf},4ka}=-\delta_{ak}$, $\bar{\varsigma_{\mathrm{thf}}}_{k 4a}=\delta_{ak}$) gives the anti-instanton.</p>
 <p>The configuration was checked by substitution, not quoted. At a generic point $x=(0.4,-1.2,0.7,1.5)$ with $\rho=0.6$, the curvature was formed by central finite differences and contracted with the epsilon symbol. The results are:</p>
 <ul>
 <li>with $\varsigma_{\mathrm{thf}}$, $F_{\imath\jmath}=+\star F_{\imath\jmath}$ for every pair, with residual $\max|F-\star F|\approx 2\times10^{-11}$;</li>
@@ -350,7 +350,7 @@ $$</p>
 <ul>
 <li><strong>Instantons are Euclidean.</strong> The Hodge star on two-forms has $\star^2=+1$ in the Euclidean case and $\star^2=-1$ in the Lorentzian one; consequently $F=\star F$ has nonzero real solutions only in the Euclidean case, and a real self-dual Lorentzian field is the zero field. The framework's Wick rotation, the identification $\mathbb{B}_{\Phi}\leftrightarrow\mathbb{B}_{H}$, is the passage between the two stars, and the explicit factor $i$ of the $i r'_t$ convention is the Lorentzian structure that the Euclidean solution does not carry.</li>
 <li><strong>The topological charge is an integral of a total derivative.</strong> The density is $ϙ=\tfrac14\epsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}(F_{\imath\jmath}F_{\rho\sigma})=\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$, and in the abelian case it equals $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,\mathrm{CS}}\rangle_{\natural}$ with $J_{\mathrm{CS},\imath}=\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma}$; this was verified symbolically, in both the flat Euclidean and the $i r'_t$ conventions, with the second derivatives cancelling. In the non-abelian case $F\wedge F=d\Omega_{\mathrm{CS}}$. The primitive is what makes the charge topological: it is fixed by the boundary winding and is insensitive to the local shape.</li>
-<li><strong>The framework's invariants supply the abelian density.</strong> $\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}=4iI_2/c$ (Lorentzian) and $=4I_2$ (Euclidean) were recomputed; the imaginary part of the biquaternion norm, $I_2=\vec E\cdot\vec B$, <em>is</em> the abelian topological density. In the non-abelian case the density needs the matrix trace, and the rank-two, single-slot biquaternion norm of the biquaternion representative is not invariant under $F_{\imath\jmath}\mapsto \tilde UF_{\imath\jmath}\tilde U^{-1}$; this was checked numerically. That the framework's invariant apparatus does not produce the non-abelian topological density is recorded as a gap.</li>
+<li><strong>The framework's invariants supply the abelian density.</strong> $\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}=4iI_2$ (Lorentzian) and $=4I_2$ (Euclidean) were recomputed; the imaginary part of the biquaternion norm, $I_2=\vec E\cdot\vec B$, <em>is</em> the abelian topological density. In the non-abelian case the density needs the matrix trace, and the rank-two, single-slot biquaternion norm of the biquaternion representative is not invariant under $F_{\imath\jmath}\mapsto \tilde UF_{\imath\jmath}\tilde U^{-1}$; this was checked numerically. That the framework's invariant apparatus does not produce the non-abelian topological density is recorded as a gap.</li>
 <li><strong>There is no abelian instanton.</strong> For finite-action abelian fields on $\mathbb R^4$ the charge is a vanishing surface term; instantons are intrinsically non-abelian, and in this framework they live in the $\mathrm{SU}(2)$ factor inside $\mathbb{B}_{\Phi}$.</li>
 <li><strong>An explicit solution exists and was checked.</strong> The $SU(2)$ BPST instanton in the framework's $\mathrm{SU}(2)$ satisfies $F=\pm\star F$ (residual at the arithmetic level) and $D_{\imath} F_{\imath\jmath}=0$ (to finite-difference accuracy). It saturates the Bogomolny bound $S\ge 8\pi^2|Ϙ|/g^2$ that self-duality establishes, and its charge is $|Ϙ|=1$.</li>
 <li><strong>There is no soliton.</strong> A soliton's stability requires a topological sector with a finite-energy representative, or a Bogomolny bound; the framework has the topological charge $Ϙ_m$ but only a singular, infinite-energy configuration to carry it, and its free scalar sector provides no potential in which a Bogomolny square can be completed. The absence is stated as a gap, and no configuration is called stable.</li>
@@ -399,14 +399,14 @@ $$</p>
 </tr>
 <tr>
 <td>$\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$</td>
-<td>The d'Alembertian; hyperbolic on $Q_t=i q'_t$, elliptic on $Q_t=c\tau$</td>
+<td>The d'Alembertian; hyperbolic on $Q_t=i q'_t$, elliptic on $Q_t=\tau$</td>
 </tr>
 <tr>
 <td>$\star$</td>
 <td>Hodge star on two-forms; $\star^2=+1$ Euclidean, $-1$ Lorentzian</td>
 </tr>
 <tr>
-<td>$\tilde{F}=i\vec E-c\vec B$</td>
+<td>$\tilde{F}=i\vec E-\vec B$</td>
 <td>Abelian field-strength biquaternion</td>
 </tr>
 <tr>
@@ -414,11 +414,11 @@ $$</p>
 <td>Field-strength components (abelian in the Maxwell sections, non-abelian in the connection section)</td>
 </tr>
 <tr>
-<td>$I_1=\vec E^2-c^2\vec B^2,\ I_2=\vec E\cdot\vec B$</td>
+<td>$I_1=\vec E^2-\vec B^2,\ I_2=\vec E\cdot\vec B$</td>
 <td>The two field-strength invariants</td>
 </tr>
 <tr>
-<td>$\langle\tilde{F}\rangle_{\natural}=\tilde{F}\tilde{F}^{\natural}=-(I_1+2icI_2)$</td>
+<td>$\langle\tilde{F}\rangle_{\natural}=\tilde{F}\tilde{F}^{\natural}=-(I_1+2iI_2)$</td>
 <td>The biquaternion norm</td>
 </tr>
 <tr>

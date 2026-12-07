@@ -75,12 +75,12 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 <h2 id="introduction">Introduction</h2>
-<p>On a Killing horizon the KMS condition carries one number for the flow and a function of position for the observers, and the two are related by the redshift factor. The number is the inverse temperature of the horizon flow, $\beta_H=2\pi c/\kappa=2\pi/\kappa_\omega$ with $\kappa$ the surface gravity. The function is the local inverse temperature of a static observer, $\beta(x)=\beta_H\,\ell(x)$ with $\ell(x)$ the lapse. The horizon is where the lapse vanishes, so the observers' thermal circle collapses there while the flow's stays fixed.</p>
+<p>On a Killing horizon the KMS condition carries one number for the flow and a function of position for the observers, and the two are related by the redshift factor. The number is the inverse temperature of the horizon flow, $\beta_H=2\pi/\kappa=2\pi/\kappa_\omega$ with $\kappa$ the surface gravity. The function is the local inverse temperature of a static observer, $\beta(x)=\beta_H\,\ell(x)$ with $\ell(x)$ the lapse. The horizon is where the lapse vanishes, so the observers' thermal circle collapses there while the flow's stays fixed.</p>
 <p>This is standard relativistic thermodynamics in the corpus's letters, with no framework interpretation.</p>
 <p>The article is a transcription, and it is a narrow one. It carries the covariant bookkeeping of the KMS condition — $\beta$ becoming $\beta(x)$ — and nothing else. Three results it explicitly does not touch:</p>
 <ul>
 <li>The Bisognano–Wichmann theorem, which identifies the modular flow of a wedge with the boost, is in <a href="the-bisognano-wichmann-theorem-under-the-biquaternion-framework.html">The Bisognano–Wichmann Theorem under the Biquaternion Framework</a>. This article cites it as the flat case and re-derives none of it.</li>
-<li>The Unruh effect, which is that identification read by an accelerated observer, is in <a href="the-unruh-effect-in-biquaternionic-form.html">The Unruh Effect in Biquaternionic Form</a>. This article cites it as the flat case at $\beta=2\pi c/a$ and re-derives none of it.</li>
+<li>The Unruh effect, which is that identification read by an accelerated observer, is in <a href="the-unruh-effect-in-biquaternionic-form.html">The Unruh Effect in Biquaternionic Form</a>. This article cites it as the flat case at $\beta=2\pi/a$ and re-derives none of it.</li>
 <li>Hawking radiation, which is the same statement for a black-hole horizon, is in <a href="hawking-radiation-in-biquaternionic-form.html">Hawking Radiation in Biquaternionic Form</a>. This article cites it as the near-horizon case and re-derives none of it. In particular the surface gravity, the Euclidean regularity argument and the Bogoliubov coefficients are that article's, and this one uses their results as quoted inputs.</li>
 </ul>
 <p>What is left for this article. The bookkeeping: one flow parameter and one observer field, the relation between them, the behaviour of each at the horizon, and the letters in which the corpus writes them. That is a small subject and the article is correspondingly short on new claims. It exists because the articles on the fluid need to know what "$\beta$ at a point" means when the point is near a horizon, and because the answer is not the same as the answer in flat space.</p>
@@ -90,11 +90,11 @@
 <p>$$
 F_{AB}(r'_t)=\omega_\beta\bigl(A\,\alpha_{r'_t}(B)\bigr),
 \qquad
-F_{AB}\ \text{analytic in}\ 0&lt;\mathrm{Im}r'_t&lt;c\beta,
+F_{AB}\ \text{analytic in}\ 0&lt;\mathrm{Im}r'_t&lt;\beta,
 \qquad
-F_{AB}(r'_t+i c\beta)=F_{BA}(-r'_t).
+F_{AB}(r'_t+i\beta)=F_{BA}(-r'_t).
 $$</p>
-<p>This is <a href="the-kms-condition-and-the-biquaternion-framework.html">The KMS Condition and the Biquaternion Framework</a>'s statement, and the corpus's $\beta=\frac{1}{2\pi k_B\,T}$ is a time and $c\beta$ the imaginary-time circumference, a length. Nothing in this article changes the statement; what it changes is what the width is a function of.</p>
+<p>This is <a href="the-kms-condition-and-the-biquaternion-framework.html">The KMS Condition and the Biquaternion Framework</a>'s statement, and the corpus's $\beta=\frac{1}{2\pi k_B\,T}$ is a time and $\beta$ the imaginary-time circumference, a length. Nothing in this article changes the statement; what it changes is what the width is a function of.</p>
 <h3 id="two-widths-and-why-there-are-two">Two widths, and why there are two</h3>
 <p>The width belongs to the flow that generates the time translations, and the temperature belongs to the observer who measures it, and on a horizon these are not the same object. The distinction is the whole content of the covariant bookkeeping.</p>
 <ul>
@@ -126,9 +126,9 @@ $$</p>
 \qquad\Longleftrightarrow\qquad
 s=\frac{r'_t}{\beta_H},
 \qquad
-\beta_H=\frac{2\pi}{\kappa_\omega}=\frac{2\pi c}{\kappa},
+\beta_H=\frac{2\pi}{\kappa_\omega}=\frac{2\pi}{\kappa},
 $$</p>
-<p>where the last equality uses $\kappa_\omega=\kappa/c$ with $\kappa$ the surface gravity in the acceleration normalization.</p>
+<p>where the last equality uses $\kappa_\omega=\kappa$ with $\kappa$ the surface gravity in the acceleration normalization.</p>
 <p>The display is the bookkeeping in one line. The modular parameter is the Killing time measured in units of the flow's inverse temperature, so one unit of the modular parameter is one turn of the thermal circle. The KMS periodicity $\sigma_{s+1}=\sigma_s$ is then the statement that the imaginary-time direction is compact with circumference $\beta_H$, and the analytic continuation $r'_t\mapsto r'_t+i\beta_H$ is one full turn of the modular flow in the complexified parameter. A reader who has the flat KMS statement in hand should read the display as its curved-space spelling: the width is now attached to the flow and not to an observer.</p>
 <h3 id="the-modular-hamiltonian">The modular Hamiltonian</h3>
 <p>The generator of the flow is Hermitian, and in the corpus's sectors it is an element of the informational one. The modular Hamiltonian is</p>
@@ -148,7 +148,7 @@ $$</p>
 <p>$$
 r'_t\sim r'_t+i\,\beta_H,
 \qquad
-\beta_H=\frac{c\,h}{2\pi k_B\,T_H},
+\beta_H=\frac{1}{2\pi}\frac{h}{k_B\,T_H},
 $$</p>
 <p>where the second display is the corpus's $\beta$ evaluated at the horizon temperature. So the covariant bookkeeping costs one thing and no more: the number that was a constant in flat space is evaluated at the horizon's temperature and then multiplied by the lapse for the observers. The rest of the KMS structure — the strip, the boundary condition, the Matsubara spectrum, the characterization of the thermal state — is unchanged, and this article does not restate it.</p>
 <h2 id="the-horizon-limit">The Horizon Limit</h2>
@@ -161,7 +161,7 @@ $$</p>
 $$</p>
 <p>The divergence is real and it is the statement that no static observer sits on a horizon: the acceleration required grows without bound, and the Unruh temperature of that acceleration grows with it. What stays finite is the flow's width $\beta_H$, because it is fixed by the surface gravity, which is the <em>redshifted</em> acceleration — the product of the divergent proper acceleration with the vanishing lapse. <a href="hawking-radiation-in-biquaternionic-form.html">Hawking Radiation in Biquaternionic Form</a> separates these two quantities and this article uses its separation without repeating the derivation.</p>
 <h3 id="the-numbers">The numbers</h3>
-<p>The two profiles are checked on the Schwarzschild lapse with the horizon radius as the unit of length. Measuring radii in $r_s$ and speeds in $c$, the lapse is $\ell(r)=\sqrt{1-r_s/r}$, the surface gravity in the frequency normalization is $\kappa_\omega=c/(2r_s)$, so that $\kappa_\omega r_s/c=\tfrac12$, and the flow's width is $\beta_H=2\pi/\kappa_\omega=4\pi\,r_s/c=12.566\,370\,614\,r_s/c$. The table gives the observer's quantities at four radii.</p>
+<p>The two profiles are checked on the Schwarzschild lapse with the horizon radius as the unit of length. Measuring radii in $r_s$ and speeds in Planck units, the lapse is $\ell(r)=\sqrt{1-r_s/r}$, the surface gravity in the frequency normalization is $\kappa_\omega=1/(2r_s)$, so that $\kappa_\omega r_s=\tfrac12$, and the flow's width is $\beta_H=2\pi/\kappa_\omega=4\pi\,r_s=12.566\,370\,614\,r_s$. The table gives the observer's quantities at four radii.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -200,10 +200,10 @@ $$</p>
 </table></div>
 <p>The third column is the second by construction and the fourth is its reciprocal; the check that matters is that the product $\beta(r)\,T(r)$ is $\beta_H\,T_H$ at every radius, which it is to every digit printed. The lapse tends to zero as the horizon is approached and to one at infinity, so the observer's circle collapses at the horizon and matches the flow's at infinity: the flow's width is what the observer measures far away, and that is the sense in which $\beta_H$ is <em>the</em> temperature of the horizon.</p>
 <h3 id="the-euclidean-reading-quoted">The Euclidean reading, quoted</h3>
-<p>The period that makes the Euclidean geometry regular at the horizon is the flow's width. The Hawking article computes the Euclidean Schwarzschild section and finds it regular at the horizon only if the imaginary time has period $8\pi GM/c^3$, and identifies that number with $2\pi c/\kappa=2\pi/\kappa_\omega$. With $GM/c^2=r_s/2$, the period $8\pi GM/c^3$ is $4\pi r_s/c$, which is $\beta_H$. So</p>
+<p>The period that makes the Euclidean geometry regular at the horizon is the flow's width. The Hawking article computes the Euclidean Schwarzschild section and finds it regular at the horizon only if the imaginary time has period $8\pi GM$, and identifies that number with $2\pi/\kappa=2\pi/\kappa_\omega$. With $GM=r_s/2$, the period $8\pi GM$ is $4\pi r_s$, which is $\beta_H$. So</p>
 <p>$$
-8\pi\,\frac{GM}{c^{3}}=\frac{2\pi c}{\kappa}=\frac{2\pi}{\kappa_\omega}=\beta_H
-=\frac{4\pi\,r_s}{c},
+8\pi\,GM=\frac{2\pi}{\kappa}=\frac{2\pi}{\kappa_\omega}=\beta_H
+=4\pi\,r_s,
 $$</p>
 <p>and the regularity of the Euclidean section is the same statement as the KMS periodicity of the horizon flow. This is the bookkeeping's sharpest form and the article quotes it rather than re-deriving it: <strong>the number that a geometer obtains by demanding that a cone close is the number a thermodynamicist obtains by demanding that a correlation function be periodic in imaginary time, and on a Killing horizon they are one number</strong>.</p>
 <h2 id="what-the-corpus-supplies-and-what-it-imports">What the Corpus Supplies and What It Imports</h2>
@@ -220,17 +220,17 @@ $$</p>
 <p>What the corpus does not import is the thermal statement. The KMS condition is the corpus's own, in the sense that the material sector's imaginary time is intrinsic and the condition is a statement about that direction; the Bisognano–Wichmann theorem is the imported piece that ties the modular flow to the geometry. The division is worth keeping straight, because it is the difference between a transcription of thermodynamics (this article) and a derivation of a geometric result (which the corpus does not attempt).</p>
 <h3 id="the-one-place-the-framework-is-not-merely-a-notation">The one place the framework is not merely a notation</h3>
 <p>The material sector's imaginary time is intrinsic, so the KMS continuation is not an analytic trick performed on a real time. This is the corpus's one substantive contribution to the subject and it is inherited, not made here: the material sector is $\mathbb{B}_{\Phi}$ with temporal coefficient $i r'_t$, so a strip in the imaginary direction is a strip in the sector's own coordinate. <a href="the-kms-condition-and-the-biquaternion-framework.html">The KMS Condition and the Biquaternion Framework</a> makes this point for flat space and <a href="hawking-radiation-in-biquaternionic-form.html">Hawking Radiation in Biquaternionic Form</a> for the horizon. On a Killing horizon the point survives unchanged: the width $\beta_H$ is a length along the same algebraic direction, and the lapse is the factor that converts it into the observer's proper length.</p>
-<p>What the framework does not do is supply $\kappa_\omega$. <strong>Nothing in the algebra selects a surface gravity, a lapse profile or a horizon: those are data of the imported geometry.</strong> A reader looking for an algebraic derivation of $8\pi GM/c^3$ will not find one here, and the corpus is explicit that it does not claim one.</p>
+<p>What the framework does not do is supply $\kappa_\omega$. <strong>Nothing in the algebra selects a surface gravity, a lapse profile or a horizon: those are data of the imported geometry.</strong> A reader looking for an algebraic derivation of $8\pi GM$ will not find one here, and the corpus is explicit that it does not claim one.</p>
 <h2 id="two-ways-to-the-same-number">Two Ways to the Same Number</h2>
-<p>The horizon temperature is fixed by any one of three quantities, and the corpus checks that all three agree. With $GM/c^{2}=r_s/2$, the Hawking article's two normalizations of the surface gravity and the Euclidean period give, in units of $r_s$ and $c$,</p>
+<p>The horizon temperature is fixed by any one of three quantities, and the corpus checks that all three agree. With $GM=r_s/2$, the Hawking article's two normalizations of the surface gravity and the Euclidean period give, in units of $r_s$ and $c$,</p>
 <p>$$
-\kappa\,\frac{r_s}{c^{2}}=\frac{c^{4}}{4GM}\frac{r_s}{c^{2}}=\frac12,
+\kappa\,r_s=\frac{1}{4GM}r_s=\frac12,
 \qquad
-\kappa_\omega\,\frac{r_s}{c}=\frac{c}{2r_s}\frac{r_s}{c}=\frac12,
+\kappa_\omega\,r_s=\frac{1}{2r_s}r_s=\frac12,
 \qquad
-\beta_H=\frac{2\pi}{\kappa_\omega}=\frac{4\pi\,r_s}{c},
+\beta_H=\frac{2\pi}{\kappa_\omega}=4\pi\,r_s,
 $$</p>
-<p>and the Euclidean period $8\pi GM/c^{3}=8\pi\cdot0.5=4\pi$ agrees with $\beta_H$ to every digit. The agreement of the first two is the statement $\kappa_\omega=\kappa/c$, which is an identity in these units; the agreement of the third with the fourth is the Euclidean regularity statement quoted in the preceding section. Three routes, one number: this is the check that the covariant bookkeeping has been done with the corpus's $c$ in the right places. A reader who omits a factor of $c$ between the two normalizations will find $\beta_H$ off by $c$, which in the corpus's units is a length measured in the wrong units.</p>
+<p>and the Euclidean period $8\pi GM=8\pi\cdot0.5=4\pi$ agrees with $\beta_H$ to every digit. The agreement of the first two is the statement $\kappa_\omega=\kappa$, which is an identity in these units; the agreement of the third with the fourth is the Euclidean regularity statement quoted in the preceding section. Three routes, one number: this is the check that the covariant bookkeeping has been done with the conversion in the right places. A reader who omits the conversion between the two normalizations will find $\beta_H$ in the wrong units.</p>
 <p>Where the numbers enter the fluid articles. $\beta_H$ is the one number that <a href="the-local-thermal-state-of-a-fluid.html">The Local Thermal State of a Fluid</a> needs from this article, and $\beta(x)=\beta_H\ell(x)$ is the profile it needs near a horizon. <a href="the-equation-of-state-in-biquaternion-form.html">The Equation of State in Biquaternion Form</a> takes $\beta$ as a length, which is what the corpus's units make it, and the horizon supplies a value of that length without changing its dimension. Nothing in either article needs $\kappa$ itself; what they need is that a pointwise temperature exists near a horizon and that it is the flow's value times the lapse.</p>
 <h2 id="the-wedge-and-why-a-region-will-not-do">The Wedge, and Why a Region Will Not Do</h2>
 <p><strong>The covariant bookkeeping needs a Killing flow, so it works on a horizon and on a wedge and not on a general region.</strong> The reason is structural: the width $\beta(x)$ is defined by comparing proper time with the parameter of a flow, and a general region of a curved spacetime has no flow whose parameter is a coordinate of the region. Without the flow there is no $\beta_H$, and without $\beta_H$ there is no $\beta(x)$ to multiply by the lapse. <a href="the-bisognano-wichmann-theorem-under-the-biquaternion-framework.html">The Bisognano–Wichmann Theorem under the Biquaternion Framework</a> makes the corresponding point for the modular flow itself, and the point transfers to the width unchanged.</p>
@@ -241,13 +241,13 @@ $$</p>
 <p>This is why the horizon temperature is a property of the flow and not of a place. The temperature $T_H$ is what an observer far away assigns to the horizon, and the temperature $T(x)$ is what a static observer at $x$ measures; neither is a function evaluated <em>on</em> the horizon, because the lapse vanishes there and no static observer sits there. A reader who asks for "the temperature at the horizon" is asking for the limit of a product of two divergent quantities, and the product has a definite value only when it is taken as the redshifted acceleration, which is $\kappa$. The Hawking article computes exactly that product and this article quotes it.</p>
 <p>The analytic continuation past the horizon is the same continuation that gives the KMS condition its meaning. In the Euclidean section the horizon is a point where the thermal circle closes smoothly, and the regularity of the closure is what fixes $\beta_H$. In the Lorentzian section the same circle appears as the modular flow's period. The two are one circle seen in two cases, and the corpus's material sector is the place where the imaginary direction is native rather than continued. That is the whole of the framework's contribution to this article, and it is a contribution of letters, not of physics.</p>
 <h2 id="what-is-established-and-what-is-interpretation">What Is Established and What Is Interpretation</h2>
-<p>Established (physics, imported). The KMS condition and its characterization of thermal equilibrium; the Bisognano–Wichmann theorem, so that the modular flow of a wedge is the boost; the Unruh temperature $T=m a/(4\pi\nu_m\pi k_B)$ with $\beta=2\pi c/a$; the Hawking temperature with $\beta_H=2\pi c/\kappa=2\pi/\kappa_\omega$; the Euclidean regularity period $8\pi GM/c^3$; the Tolman profile $T(x)=T_H/\ell(x)$.</p>
+<p>Established (physics, imported). The KMS condition and its characterization of thermal equilibrium; the Bisognano–Wichmann theorem, so that the modular flow of a wedge is the boost; the Unruh temperature $T=m a/(4\pi\nu_m\pi k_B)$ with $\beta=2\pi/a$; the Hawking temperature with $\beta_H=2\pi/\kappa=2\pi/\kappa_\omega$; the Euclidean regularity period $8\pi GM$; the Tolman profile $T(x)=T_H/\ell(x)$.</p>
 <p>Established (this article's bookkeeping). The two widths and their relation $\beta(x)=\beta_H\ell(x)$; the modular parameter as the Killing time in units of the flow's width, $s=r'_t/\beta_H$, from $2\pi s=\kappa_\omega r'_t$; the collapse of the observer's circle and the survival of the flow's at the horizon; the numerical table for the Schwarzschild lapse at four radii, with $\beta(r)T(r)=\beta_H T_H$ at every one; the identification of the Euclidean regularity period with $\beta_H$ in the units of the table.</p>
 <p>Interpretation. That the covariant bookkeeping is worth separating from the three results it is built on. The separation is didactic rather than physical — nothing new is predicted — and its worth is that the articles on the fluid need a definite answer to "what is $\beta$ at a point", which is $\beta_H\ell(x)$ for an observer and $\beta_H$ for the flow.</p>
 <p>Not claimed. That the framework derives the metric, the horizon or the surface gravity. That <strong>the local temperature is finite at the horizon — it is not, and the divergence is physical</strong>. That the modular flow of an arbitrary region is geometric — it is not, and the Bisognano–Wichmann article states why the theorem needs a wedge. And that the algebra supplies a modular Hamiltonian for a field algebra: the corpus's modular Hamiltonian is finite-dimensional, which <a href="the-modular-hamiltonian-in-biquaternionic-form.html">The Modular Hamiltonian in Biquaternionic Form</a> states as its own limit.</p>
 <h2 id="summary">Summary</h2>
-<p>On a Killing horizon the KMS condition has two widths. The flow's width is $\beta_H=2\pi c/\kappa=2\pi/\kappa_\omega$, a single number fixed by the surface gravity and normalised by the Killing time at infinity. The observer's width is $\beta(x)=\beta_H\ell(x)$, the flow's width multiplied by the lapse, so the observer's local temperature is $T(x)=T_H/\ell(x)$: Tolman's law with the lapse in place of the light speed, quoted from the local-thermal-structure article and not re-derived. The lapse vanishes at the horizon, so <strong>the observer's thermal circle collapses and the observer's temperature diverges, while the flow's width stays finite</strong> because the surface gravity is the redshifted acceleration.</p>
-<p>The modular flow supplies the parameter. From the Bisognano–Wichmann statement that the modular flow is the boost by rapidity $2\pi s$, and from the horizon's rapidity per unit Killing time being $\kappa_\omega$, the modular parameter is $s=r'_t/\beta_H$: one turn of the modular flow is one turn of the thermal circle, and the KMS periodicity $\sigma_{s+1}=\sigma_s$ is the compactness of the imaginary direction with circumference $\beta_H$. The modular Hamiltonian $-\log\mathcal{M}_{\mathrm{mod}}$ is Hermitian and therefore lies in the informational sector, while the strip extends along the material sector's own imaginary time. The Euclidean regularity period $8\pi GM/c^3$ equals $\beta_H$; with $r_s=1$ both are $4\pi=12.566\,370\,614$, and the table of the lapse at four radii gives $\beta(r)/\beta_H=\ell(r)$ and $T(r)/T_H=1/\ell(r)$ with the product constant to every digit printed.</p>
+<p>On a Killing horizon the KMS condition has two widths. The flow's width is $\beta_H=2\pi/\kappa=2\pi/\kappa_\omega$, a single number fixed by the surface gravity and normalised by the Killing time at infinity. The observer's width is $\beta(x)=\beta_H\ell(x)$, the flow's width multiplied by the lapse, so the observer's local temperature is $T(x)=T_H/\ell(x)$: Tolman's law with the lapse in place of the light speed, quoted from the local-thermal-structure article and not re-derived. The lapse vanishes at the horizon, so <strong>the observer's thermal circle collapses and the observer's temperature diverges, while the flow's width stays finite</strong> because the surface gravity is the redshifted acceleration.</p>
+<p>The modular flow supplies the parameter. From the Bisognano–Wichmann statement that the modular flow is the boost by rapidity $2\pi s$, and from the horizon's rapidity per unit Killing time being $\kappa_\omega$, the modular parameter is $s=r'_t/\beta_H$: one turn of the modular flow is one turn of the thermal circle, and the KMS periodicity $\sigma_{s+1}=\sigma_s$ is the compactness of the imaginary direction with circumference $\beta_H$. The modular Hamiltonian $-\log\mathcal{M}_{\mathrm{mod}}$ is Hermitian and therefore lies in the informational sector, while the strip extends along the material sector's own imaginary time. The Euclidean regularity period $8\pi GM$ equals $\beta_H$; with $r_s=1$ both are $4\pi=12.566\,370\,614$, and the table of the lapse at four radii gives $\beta(r)/\beta_H=\ell(r)$ and $T(r)/T_H=1/\ell(r)$ with the product constant to every digit printed.</p>
 <p>This is standard relativistic thermodynamics in the corpus's letters, with no framework interpretation.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -279,7 +279,7 @@ $$</p>
 <td>Inverse temperature, an imaginary-time circumference</td>
 </tr>
 <tr>
-<td>$\beta_H=\frac{c\,h}{2\pi k_B\,T_H}$</td>
+<td>$\beta_H=\frac{1}{2\pi}\frac{h}{k_B\,T_H}$</td>
 <td>The flow's inverse temperature on the horizon, in length units</td>
 </tr>
 <tr>
@@ -303,7 +303,7 @@ $$</p>
 <td>Surface gravity, acceleration normalization</td>
 </tr>
 <tr>
-<td>$\kappa_\omega=\kappa/c$</td>
+<td>$\kappa_\omega=\kappa$</td>
 <td>Surface gravity, frequency normalization, an inverse length</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@ $$</p>
 <td>Proper acceleration of a uniformly accelerated observer</td>
 </tr>
 <tr>
-<td>$r_s=2GM/c^2$</td>
+<td>$r_s=2GM$</td>
 <td>Schwarzschild radius</td>
 </tr>
 <tr>
@@ -355,7 +355,7 @@ $$</p>
 <td>Gravitational constant and mass</td>
 </tr>
 <tr>
-<td>$k_B$, $\nu_m=mc$</td>
+<td>$k_B$, $\nu_m=m$</td>
 <td>Boltzmann's constant and mass wave number</td>
 </tr>
 <tr>

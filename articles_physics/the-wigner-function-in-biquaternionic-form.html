@@ -164,24 +164,24 @@ $$</p>
 <p>with $j_{\imath}=\rho_{\mathrm{num}}p_{\imath}/m$ the current density of the polar-form article. The scalar part is written because the two orderings of the quaternionic product differ by a commutator whose scalar part vanishes, so the scalar part of the marginal is ordering-independent even where the element itself is not. This is the reason the identity is stated on $\mathrm{Sc}$ and not on the element: the current is a real vector and it is read from the scalar part.</p>
 <p>The two marginals together are the statement that the Wigner element reproduces the fluid's first two data. Density from the zeroth moment, current from the first; the pressure needs the second moment, and the second moment is where the quantum potential enters.</p>
 <h3 id="the-temporal-slot">The temporal slot</h3>
-<p>The temporal moment carries the factor $i$ that the element's temporal slot carries, and the statement is clean once the $i$ is put in the right place. With $E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$ and $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$,</p>
+<p>The temporal moment carries the factor $i$ that the element's temporal slot carries, and the statement is clean once the $i$ is put in the right place. With $E=-\partial S_{\tilde\Xi}/\partial r'_t$ and $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$,</p>
 <p>$$
-\int d^{3}p\;\frac{E}{c}\,\tilde W_\Xi=\frac{E}{c}\,\rho_{\mathrm{num}},
+\int d^{3}p\;E\,\tilde W_\Xi=E\,\rho_{\mathrm{num}},
 \qquad
-J_{\Phi,t}=ic\gamma\rho_{\mathrm{num}}=\frac{iE}{mc^{2}}\,c\,\rho_{\mathrm{num}}=\frac{iE}{mc}\,\rho_{\mathrm{num}},
+J_{\Phi,t}=i\gamma\rho_{\mathrm{num}}=\frac{iE}{m}\,\rho_{\mathrm{num}},
 $$</p>
-<p>where $\gamma=E/(mc^{2})$ is the polar-form article's boost factor, so that $mJ_{\Phi,t}=iE\rho_{\mathrm{num}}/c$ and the moment and the current's temporal slot differ by the factor $-i$. So</p>
+<p>where $\gamma=E/m$ is the polar-form article's boost factor, so that $mJ_{\Phi,t}=iE\rho_{\mathrm{num}}$ and the moment and the current's temporal slot differ by the factor $-i$. So</p>
 <p>$$
-\int d^{3}p\;\frac{E}{c}\,\tilde W_\Xi=-i\,m\,J_{\Phi,t},
+\int d^{3}p\;E\,\tilde W_\Xi=-i\,m\,J_{\Phi,t},
 $$</p>
-<p>and the $-i$ is the element's own: the temporal slot of the current is imaginary because $v_{\Phi,t}=ic\gamma$, and the moment of the Wigner element is real because $E/c$ is real. Writing the two moments together,</p>
+<p>and the $-i$ is the element's own: the temporal slot of the current is imaginary because $v_{\Phi,t}=i\gamma$, and the moment of the Wigner element is real because $E$ is real. Writing the two moments together,</p>
 <p>$$
-\int d^{3}p\;\left(\frac{E}{c},\,\vec p\right)\tilde W_\Xi
+\int d^{3}p\;\left(E,\,\vec p\right)\tilde W_\Xi
 =m\left(-i\,J_{\Phi,t},\,\vec j\right),
 $$</p>
 <p>which is the four-current with the $i$ where the corpus's letters put it. A reader who wants a display with no $i$ should read it as two statements: the spatial moment is the current density times the mass, and the temporal moment is the same quantity with the temporal slot's $i$ restored.</p>
 <h3 id="the-check">The check</h3>
-<p>The marginals were checked numerically on a Gaussian packet, and the residuals are of the order of the grid error. With the position in units of $1/\nu_m$ and the momentum in units of $mc$, position width $\sigma=0.5$, mean position $x_0=0.3$ and mean momentum $p_0=1.7$, on a grid of $241$ positions, $301$ momenta and $2001$ relative coordinates spanning $\lvert s\rvert\le10$:</p>
+<p>The marginals were checked numerically on a Gaussian packet, and the residuals are of the order of the grid error. With the position in units of $1/\nu_m$ and the momentum in units of $m$, position width $\sigma=0.5$, mean position $x_0=0.3$ and mean momentum $p_0=1.7$, on a grid of $241$ positions, $301$ momenta and $2001$ relative coordinates spanning $\lvert s\rvert\le10$:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -278,7 +278,7 @@ $$</p>
 <p>One clause about the dimension, because the box and the variance must be counted the same way. The display is one-dimensional. In three dimensions the Laplacian contributes one such term per direction, so the ratio at the centre is $-3/(2\sigma^{2})$ and the identity reads $Q_{\mathrm{qnt}}(r_0)=\mathrm{Var}_{\mathrm{tr}}(p)/m$, where $\mathrm{Var}_{\mathrm{tr}}(p)=\sum_{\imath\in\{x,y,z\}}\mathrm{Var}(p_{\imath})$ is the trace of the momentum covariance and not the variance along one axis. Per component the three-dimensional identity carries a factor of three, and a reader who compares a one-dimensional formula with a three-dimensional simulation will find exactly that factor and no other. The computation is one line: for $\lVert\tilde\Xi\rVert\propto e^{-(r-r_0)^{2}/(4\sigma^{2})}$ the ratio $\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$ at the centre is $-1/(2\sigma^{2})$, and the minus signs of the quantum potential and of the second derivative cancel.</p>
 <p>The identity is the bridge to the stress. The quantum potential is the term that modifies the mass shell in the corpus's polar form,</p>
 <p>$$
-\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2m\,Q_{\mathrm{qnt}},
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\,Q_{\mathrm{qnt}},
 $$</p>
 <p>and the variance is the spread of the Wigner distribution about the flow momentum. So the modification of the shell by the quantum potential is the statement that the fluid's momentum is the <em>mean</em> of a distribution whose width is not zero, and the amount by which the mean sits off the classical shell is set by that width. <a href="stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html">The Quantum Stress Tensor of the Biquaternion Scalar Field</a> reaches the same term from the stress and states that it is not a thermal pressure; the identification here is the phase-space statement of that sentence.</p>
 <p>The identity is exact for the Gaussian only. For a general state the second moment about the flow momentum is not the quantum potential: the general relation involves the density's third derivatives as well, and the Gaussian is the family in which they vanish. This article states the Gaussian identity, uses it to fix the interpretation, and does not generalise it. The general $\frac{1}{4\pi^{2}}$ expansion of the Wigner element is <a href="relativistic-wigner-function-and-quantum-kinetics.html">Relativistic Wigner Function and Quantum Kinetics</a>'s subject, and it is there that the higher terms appear.</p>
@@ -312,7 +312,7 @@ $$</p>
 </table></div>
 <p>The two numerical values agree to about $2\times10^{-3}$, which is the accuracy of a second difference on a grid of spacing $0.033$; the two exact values agree identically, since both are $\frac{1}{4\pi^{2}}/(4\sigma^{2})$ with the position in units of $1/\nu_m$. The agreement is the check that the Wigner normalisation and the quantum potential's sign are consistent: a plus sign on the quantum potential would give $-1$ in the third row, and the discrepancy would be visible at once.</p>
 <h3 id="negativity-and-what-it-forbids">Negativity, and what it forbids</h3>
-<p><strong>The Wigner element of a non-Gaussian pure state is negative somewhere, and the negativity is the precise sense in which the fluid picture is incomplete.</strong> For the superposition $(\lvert0\rangle+\lvert1\rangle)/\sqrt2$ of the first two oscillator levels, with lengths in units of $1/\nu_m$, momenta in units of $mc$ and energies in units of $f_{\mathrm{frq}}$:</p>
+<p><strong>The Wigner element of a non-Gaussian pure state is negative somewhere, and the negativity is the precise sense in which the fluid picture is incomplete.</strong> For the superposition $(\lvert0\rangle+\lvert1\rangle)/\sqrt2$ of the first two oscillator levels, with lengths in units of $1/\nu_m$, momenta in units of $m$ and energies in units of $f_{\mathrm{frq}}$:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -386,7 +386,7 @@ $$</p>
 =\frac{1}{4\pi i}\left[\tilde\Xi^{*}\frac{\partial\tilde\Xi}{\partial r_{\imath}}-\frac{\partial\tilde\Xi^{*}}{\partial r_{\imath}}\tilde\Xi\right]
 =\lVert\tilde\Xi\rVert^{2}p_{\imath}=m\,j_{\imath},
 $$</p>
-<p>by the polar form's identity for the bracket; the scalar part is taken because the two orderings differ by a commutator whose scalar part vanishes. Its temporal moment is $\int d^{3}p\,(E/c)\tilde W_\Xi=-i\,m\,J_{\Phi,t}$, with the $i$ where the element's temporal slot puts it. The three moments together reproduce the polar form's four-current.</p>
+<p>by the polar form's identity for the bracket; the scalar part is taken because the two orderings differ by a commutator whose scalar part vanishes. Its temporal moment is $\int d^{3}p\,(E)\tilde W_\Xi=-i\,m\,J_{\Phi,t}$, with the $i$ where the element's temporal slot puts it. The three moments together reproduce the polar form's four-current.</p>
 <p>In a fixed unit element the element splits exactly, $\tilde W_\Xi=\bigl(W[a]+W[b]\bigr)+i\bigl(W[a,b]-W[b,a]\bigr)$ with $a=\lVert\tilde\Xi\rVert\cos(2\pi S_{\tilde\Xi})$ and $b=\lVert\tilde\Xi\rVert\sin(2\pi S_{\tilde\Xi})$ the two quadratures, so the real part is the phase-space image of the density and the imaginary part the phase-space image of the quadrature correlation. A rotating unit adds rotor gradients at first order in the offset, which is the Wigner picture of the spin-half-fluid article's statement that the vorticity is sourced by rotor gradients.</p>
 <p>The classical limit is the fluid: $\tilde W_\Xi\to\rho_{\mathrm{num}}\delta^{3}(\vec p-\vec\nabla_\Phi S_{\tilde\Xi})$, shell-supported, so the fluid picture is a projection of the Wigner picture and not an independent description. The width the projection discards is the quantum potential for a Gaussian, $Q_{\mathrm{qnt}}(r_0)=\mathrm{Var}(p)/m=\frac{1}{4\pi^{2}}/(4m\sigma^{2})$, and the part the projection cannot make positive is measured on a two-level superposition at $-0.712\,261\,129\,8$, with $1.89\%$ of the sampled phase space negative.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -443,15 +443,15 @@ $$</p>
 <td>the unit of action; $h=1$</td>
 </tr>
 <tr>
-<td>$m$, $c$</td>
-<td>Mass and speed of light in the medium</td>
+<td>$m$</td>
+<td>Mass</td>
 </tr>
 <tr>
-<td>$E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$</td>
+<td>$E=-\partial S_{\tilde\Xi}/\partial r'_t$</td>
 <td>Energy; $r'_t$ is the temporal coordinate, a length</td>
 </tr>
 <tr>
-<td>$\tilde J_\Phi=ic\rho_{\mathrm{num}}E/(mc^{2})\,e_t+\vec j$</td>
+<td>$\tilde J_\Phi=i\rho_{\mathrm{num}}E/m\,e_t+\vec j$</td>
 <td>Four-current of the polar form</td>
 </tr>
 <tr>
