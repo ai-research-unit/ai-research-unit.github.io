@@ -3693,3 +3693,13 @@ mechanical once the sentence is fixed: $\hbar c\to\frac{1}{2\pi}$, $\hbar/m\to\f
 $e^{iS/\hbar}\to e^{2\pi iS}$, $S/\hbar\to 2\pi S$, and the claim (*no row carries the constant*) is unchanged,
 because a common factor cancels in every ratio. **It is the largest single page left and the one to do next**, with its
 mirror (31 shapes) in the same pass.
+
+**A third blind spot, found on this pair, and it is a census one.** `migration_c_scan.py` assigns each page **one**
+role in a fixed precedence — `field` > `medium` > `ghost` > `name` > `open` — and a page labelled `ghost` is read for
+its ghosts and not for its speed. The primordial page carries fifteen Faddeev–Popov pairs, so it is `ghost`; its
+`\frac{1}{c}` in the notation table, `1/(\epsilon_0c^{2})` and `1/c^{2}` were **not in the open queue and did not
+count as work**, and the page read `open 0` while its current-convention sentences still carried the speed. Same
+reading as §*F* — a zero is a snapshot of an instrument, not of the page — but with a named cause: **58 files are in
+the ghost role, and 19 `c^2` and 6 quotients inside them cannot be ghosts at all.** The gate does not see `c` either,
+so this pair passed at nine zeros with three un-migrated sentences and six un-migrated table rows in it. **The check
+that caught it was reading the notation table, not running anything.**
