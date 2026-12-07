@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** A charged fluid can be written with a density and a velocity, with comoving labels, or with an
@@ -85,14 +87,14 @@ Lagrangian one. Nothing in the physics changes at the fold; the chart does.
 The polar chart writes the field as
 
 $$
-\psi=\sqrt{n}\,e^{2\pi i\varsigma/h},
+\psi=\sqrt{n}\,e^{2\pi i\varsigma},
 $$
 
 and the covariant derivative becomes
 
 $$
-D_\mu\psi=e^{2\pi i\varsigma/h}\Bigl(\partial_\mu\sqrt{n}
-+\frac{2\pi i}{h}\bigl(\partial_\mu\varsigma-ϙ A_\mu\bigr)\sqrt{n}\Bigr).
+D_\mu\psi=e^{2\pi i\varsigma}\Bigl(\partial_\mu\sqrt{n}
++2\pi i\bigl(\partial_\mu\varsigma-ϙ A_\mu\bigr)\sqrt{n}\Bigr).
 $$
 
 The combination $\partial_\mu\varsigma-ϙ A_\mu$ is the gauge-invariant momentum, and the velocity is it divided by
@@ -109,7 +111,7 @@ $$
 
 so the mechanical momentum is invariant and the phase alone is not. The phase's gauge-invariant content is its gradient
 modulo the connection; a closed loop encloses a winding of $2\pi$ per flux quantum $h/ϙ$, which is
-$h/e=4.136\times10^{-15}\ \mathrm{Wb}$ for the electron.
+the flux quantum $1/ϙ$ for the electron.
 
 **Why the phase is the potential.** The phase's gradient is the velocity's potential, and the connection's presence is
 the statement that the velocity is a *mechanical* momentum and not a canonical one. The distinction is the whole
@@ -121,11 +123,11 @@ is $\vec v=(\nabla\varsigma-ϙ\vec A)/m$. The London equation is this line with 
 $\vec j=-(ϙ^{2}n/m)\vec A$, and the Meissner effect is the resulting screening. Taking the curl gives
 $\nabla\times\vec j=-(ϙ^{2}n/m)\vec B$, and Ampere's law turns that into
 $\nabla^{2}\vec B=(ϙ^{2}n/m)\vec B$, whose decay length is $\lambda=c/\omega_p$. At the copper density
-$n=8.5\times10^{28}\ \mathrm{m^{-3}}$ the plasma frequency is $\omega_p=1.64\times10^{16}\ \mathrm{s^{-1}}$, so
-$\lambda=1.8\times10^{-8}\ \mathrm{m}$.
+$n=5.652\times10^{-75}$ the plasma frequency is $\omega_p=2.216\times10^{-27}$, so
+$\lambda=4.443\times10^{26}$.
 
 **The quantum term's place.** The amplitude's gradient is not in the velocity; it enters the pressure-like term
-$-(h/2\pi)^{2}(\nabla^{2}\sqrt{n})/(2m\sqrt{n})$, the quantum potential. The connection does not reach it, because the
+$-(1/(2\pi))^{2}(\nabla^{2}\sqrt{n})/(2m\sqrt{n})$, the quantum potential. The connection does not reach it, because the
 connection is a shift of the phase and the quantum term is built from the modulus. That separation is why the charged
 scalar's guidance is the free guidance with the mechanical momentum substituted, and it is the fluid's version of the
 statement that minimal coupling shifts one slot and spares the others.
@@ -145,7 +147,7 @@ $$
 +\underbrace{\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}}_{\text{real vector part}} .
 $$
 
-**The four types are irreducible, and central multiplication preserves type.** The four brackets are the four types of an element: real central scalar, central imaginary, Hermitian, real vector part. Minimal coupling adds $\frac{2\pi iϙ}{h}\tilde A_\Phi$ — central imaginary in the temporal slot, Hermitian in the spatial ones — and a central element is a combination of the first two types. Multiplication by it maps each bracket into a bracket of the **same** type. So:
+**The four types are irreducible, and central multiplication preserves type.** The four brackets are the four types of an element: real central scalar, central imaginary, Hermitian, real vector part. Minimal coupling adds $2\pi iϙ\tilde A_\Phi$ — central imaginary in the temporal slot, Hermitian in the spatial ones — and a central element is a combination of the first two types. Multiplication by it maps each bracket into a bracket of the **same** type. So:
 
 | bracket | type | can the connection reach it? | what it carries |
 |---|---|---|---|
@@ -171,7 +173,7 @@ $$
 
 **The continuity equation.** $\partial_\mu j_\mu=0$ with $j_\mu=ϙ n v_\mu$. It is the current conservation, and
 it is the Noether identity of the local phase. Varying the polar Lagrangian
-$\mathcal L=-(h/2\pi)n(\partial_0\varsigma-ϙ A_0)-n(\nabla\varsigma-ϙ\vec A)^{2}/(2m)-nV(n)$ with respect to
+$\mathcal L=-(1/(2\pi))n(\partial_0\varsigma-ϙ A_0)-n(\nabla\varsigma-ϙ\vec A)^{2}/(2m)-nV(n)$ with respect to
 $\varsigma$ gives $\partial_0 n+\nabla\cdot(n\vec v)=0$; the covariant form is the display.
 
 **The Euler equation.** The material derivative of the velocity is the Lorentz force plus the pressure's gradient:
@@ -231,8 +233,8 @@ loop is constant. The field does not create vorticity; it adds a piece to the co
 theorem with the canonical momentum in place of the mechanical one.
 
 **The sound speed.** For a degenerate electron gas $p=\frac15nmv_F^{2}$ and $\epsilon=nmc^{2}$, so
-$c_s^{2}=\mathrm dp/\mathrm d\epsilon=v_F^{2}/3$. At the copper density $v_F=1.57\times10^{6}\ \mathrm{m\,s^{-1}}$
-gives $c_s=9.1\times10^{5}\ \mathrm{m\,s^{-1}}$. The factor $\frac13$ is the same tracelessness that gives the photon
+$c_s^{2}=\mathrm dp/\mathrm d\epsilon=v_F^{2}/3$. At the copper density $v_F=5.237\times10^{-3}$
+gives $c_s=3.035\times10^{-3}$. The factor $\frac13$ is the same tracelessness that gives the photon
 gas $p=\epsilon/3$; a non-relativistic gas trades it for $\frac53$ in $p(n)$ and recovers $\frac13$ only at $v_F\to c$.
 
 **The two-fluid limit.** Below a critical temperature a charged condensate and a normal component coexist, and the
@@ -272,18 +274,18 @@ $$
 $$
 
 which is the rule's quantitative content: the frequencies add in quadrature, one term per flow. For copper with
-$n=8.5\times10^{28}\ \mathrm{m^{-3}}$ the electron term alone gives $\omega_p=1.64\times10^{16}\ \mathrm{s^{-1}}$, that
-is $10.8\ \mathrm{eV}$ in units of $h$; the proton term is smaller by $\sqrt{m_e/m_p}=1/42.9$, so it contributes
-$3.8\times10^{14}\ \mathrm{s^{-1}}$.
+$n=5.652\times10^{-75}$ the electron term alone gives $\omega_p=2.216\times10^{-27}$, that
+is $3.529\times10^{-28}$ as a frequency; the proton term is smaller by $\sqrt{m_e/m_p}=1/42.9$, so it contributes
+$5.135\times10^{-29}$.
 
-| species | $n$ ($\mathrm{m^{-3}}$) | $Q_f$ | $m_f$ | $\omega_p/2\pi$ |
+| species | $n$ | $Q_f$ | $m_f$ | $\omega_p/2\pi$ |
 |---|---|---|---|---|
-| electron | $8.5\times10^{28}$ | $-1$ | $m_e$ | $2.6\times10^{15}\ \mathrm{Hz}$ |
-| proton | $8.5\times10^{28}$ | $+1$ | $1836\,m_e$ | $6.1\times10^{13}\ \mathrm{Hz}$ |
+| electron | $5.652\times10^{-75}$ | $-1$ | $m_e$ | $3.527\times10^{-28}$ |
+| proton | $5.652\times10^{-75}$ | $+1$ | $1836\,m_e$ | $1.312\times10^{-30}$ |
 
 **The neutrality and the screening length.** The constraint $\sum_fQ_fn_f=0$ is exact on scales longer than the Debye
-length, $\lambda_D=\sqrt{\epsilon_0kT/(nϙ^{2})}$, which for $T=10^{4}\ \mathrm{K}$ and
-$n=10^{20}\ \mathrm{m^{-3}}$ is $6.9\times10^{-7}\ \mathrm{m}$. Below that scale the constraint is violated by thermal
+length, $\lambda_D=\sqrt{\epsilon_0kT/(nϙ^{2})}$, which for $T=2.816\times10^{-29}$ and
+$n=6.650\times10^{-84}$ is $1.703\times10^{28}$. Below that scale the constraint is violated by thermal
 fluctuations and the multi-fluid description must keep the field's longitudinal mode.
 
 **The single-carrier limit.** When one species dominates — the electron gas in a metal, the electron-positron plasma
@@ -312,15 +314,15 @@ two phases of one field, and the corpus's two-fluid model is two fields.
 2. The density. $n=\psi^{\natural}\psi$; the amplitude is $\sqrt{n}$.
 3. The velocity. $(\partial\varsigma-ϙ A)/m$, gauge invariant under $\varsigma\mapsto\varsigma+ϙ\chi$.
 4. The current. $j_\mu=ϙ nv_\mu$, conserved by the phase's Noether identity.
-5. The copper density. $n=8.5\times10^{28}\ \mathrm{m^{-3}}$, $ϙ n=1.36\times10^{10}\ \mathrm{C\,m^{-3}}$.
-6. The copper current. $v=1\ \mathrm{mm\,s^{-1}}$ gives $j=1.36\times10^{7}\ \mathrm{A\,m^{-2}}$.
+5. The copper density. $n=5.652\times10^{-75}$, $ϙ n=1.924\times10^{-76}$.
+6. The copper current. $v=3.336\times10^{-12}$ gives $j=6.417\times10^{-88}$.
 7. The Euler equation. Lorentz force plus $(1/n)\partial p$; the transverse projector supplies the acceleration.
 8. The vorticity. $\vec\omega+(ϙ/m)\vec B$ is frozen; Faraday's law cancels the field's curl.
-9. The sound speed. $c_s=v_F/\sqrt{3}=9.1\times10^{5}\ \mathrm{m\,s^{-1}}$ at copper density.
-10. The plasma frequency. $\omega_p^{2}=\sumϙ^{2}Q_f^{2}n_f/m_f$; copper gives $1.64\times10^{16}\ \mathrm{s^{-1}}$.
-11. The photon energy. $\omega_p=1.64\times10^{16}\ \mathrm{s^{-1}}$ is $10.8\ \mathrm{eV}$ in units of $h$.
-12. The London depth. $\lambda=c/\omega_p=1.8\times10^{-8}\ \mathrm{m}$.
-13. The Debye length. $6.9\times10^{-7}\ \mathrm{m}$ at $T=10^{4}\ \mathrm{K}$, $n=10^{20}\ \mathrm{m^{-3}}$.
+9. The sound speed. $c_s=v_F/\sqrt{3}=3.035\times10^{-3}$ at copper density.
+10. The plasma frequency. $\omega_p^{2}=\sumϙ^{2}Q_f^{2}n_f/m_f$; copper gives $2.216\times10^{-27}$.
+11. The photon energy. $\omega_p=2.216\times10^{-27}$ is $3.529\times10^{-28}$ as a frequency.
+12. The London depth. $\lambda=c/\omega_p=4.443\times10^{26}$.
+13. The Debye length. $1.703\times10^{28}$ at $T=2.816\times10^{-29}$, $n=6.650\times10^{-84}$.
 14. The neutrality. $\sum_fQ_fn_f=0$; the multi-fluid rule is one flow each, one field, one constraint.
 
 ## Summary
