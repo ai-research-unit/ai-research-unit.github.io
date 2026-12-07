@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-parton-model-and-deep-inelastic-scattering.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Deep inelastic scattering measures two dimensionless functions of two variables, and the whole of the parton model is the statement that at large $Q^2$ those two functions collapse to functions of one variable, sums of parton densities weighted by charge squared:
 
 $$
@@ -31,7 +33,7 @@ with $y=p\cdot q/p\cdot k$ — which is why a measurement at one $y$ cannot give
 
 In the limit $Q^2\to\infty$ with $x$ fixed, $F_1(x,Q^2)\to F_1(x)$ and $F_2(x,Q^2)\to F_2(x)$ with no residual $Q^2$ dependence: the probe resolves pointlike, non-interacting constituents, since an extended constituent would make $F_2$ fall as the elastic form factor does, and interacting constituents would make the incoherent sum fail.
 
-Measured, scaling holds to within about ten per cent over $2\lesssim Q^2\lesssim3.2\ \mathrm{eV}^2$, and beyond that the deviation is resolved rather than absent — it grows, but logarithmically.
+Measured, scaling holds to within about ten per cent over $2\lesssim Q^2\lesssim3.417\times10^{-57}$, and beyond that the deviation is resolved rather than absent — it grows, but logarithmically.
 
 And scaling is a statement about dimension counting, not dynamics: with pointlike free constituents the only scale is $Q$, so a dimensionless cross section can depend on $Q^2$ only through $Q^2/\mu^2$, and with no other scale there is no ratio to form.
 
@@ -53,13 +55,13 @@ $$
 
 the Callan–Gross relation — not an extra assumption about the proton but the Dirac trace of a massless spin-$\tfrac12$ line, holding whenever the struck object is massless, on shell and of spin $\tfrac12$. For a scalar constituent the tensor $(2k+q)_{\imath}(2k+q)_{\jmath}$ has no transverse part at all, $W_1=0$, so the relation fails utterly — which is why Callan–Gross is a spin measurement.
 
-The ratio $R=\sigma_L/\sigma_T=\bigl[F_2(1+4M^2x^2/Q^2)-2xF_1\bigr]/2xF_1$ is the size of the violation, with the kinematic $4M^2x^2/Q^2$ the target-mass correction; it is not zero but about $0.18$ at $Q^2\sim0.81\ \mathrm{eV}^2$, roughly flat in $x$ up to $x\approx0.5$, rising beyond where higher-twist terms take over, and falling at fixed $x$ as $Q^2$ rises — the direction an $\alpha_s$ origin predicts. Its two sources are of different kinds: an order-$\alpha_s$ term from the longitudinal part of the photon's $g\to q\bar q$ splitting, proportional to the gluon density, and a target-mass term.
+The ratio $R=\sigma_L/\sigma_T=\bigl[F_2(1+4M^2x^2/Q^2)-2xF_1\bigr]/2xF_1$ is the size of the violation, with the kinematic $4M^2x^2/Q^2$ the target-mass correction; it is not zero but about $0.18$ at $Q^2\sim8.649\times10^{-58}$, roughly flat in $x$ up to $x\approx0.5$, rising beyond where higher-twist terms take over, and falling at fixed $x$ as $Q^2$ rises — the direction an $\alpha_s$ origin predicts. Its two sources are of different kinds: an order-$\alpha_s$ term from the longitudinal part of the photon's $g\to q\bar q$ splitting, proportional to the gluon density, and a target-mass term.
 
 ### 4. Densities and the three sum rules, of which one fails
 
 A density is defined at a scale: a density without a $Q^2$ is not a density. Each flavour's $q_f(x)dx$ is the number of quarks of that flavour carrying fraction between $x$ and $x+dx$; the densities are not predicted but parameterised at a low scale — typically $x^a(1-x)^b(1+c\sqrt{x})$ with a normalisation — fitted to several thousand data points, then evolved.
 
-The valence distributions peak around $x\approx0.15$ at $Q^2$ of a few times $6.24\times10^{-2}\ \mathrm{eV}^2$, falling at $x\to1$ because a single quark cannot carry all the momentum without the others being absent, and at $x\to0$ for its own reason.
+The valence distributions peak around $x\approx0.15$ at $Q^2$ of a few times $6.663\times10^{-59}$, falling at $x\to1$ because a single quark cannot carry all the momentum without the others being absent, and at $x\to0$ for its own reason.
 
 Of the three sum rules, two hold and one fails: the momentum sum rule $\int_0^1x\bigl[\sum_f(q_f+\bar q_f)+g\bigr]dx=1$ is imposed on the fit rather than tested by it, and it is what fixes the gluon's normalisation; the baryon-number rules $\int_0^1(u-\bar u)dx=2$ and $\int_0^1(d-\bar d)dx=1$ hold to the accuracy of the fit; and the Gottfried rule $\int_0^1\frac{dx}{x}(F_2^p-F_2^n)=\frac13$ fails, measuring $S_G=0.235\pm0.026$.
 
@@ -73,7 +75,7 @@ The moments $q_n=\int_0^1x^{n-1}q\,dx$ obey an ordinary differential equation wi
 
 The solution is $q_n(Q^2)=q_n(Q_0^2)[\alpha_s(Q^2)/\alpha_s(Q_0^2)]^{d_n}$ with $d_n=-A_n/b_0$, so the violation is not a new effect with a new parameter but $\alpha_s$ appearing in a power that the splitting function computes:
 
-| $n$ | $A_n$ | $d_n$ | change, $2\to3.2\ \mathrm{eV}^2$ | change, $2\to16\ \mathrm{eV}^2$ |
+| $n$ | $A_n$ | $d_n$ | change, $2\to3.417\times10^{-57}$ | change, $2\to1.708\times10^{-56}$ |
 |---|---|---|---|---|
 | $1$ | $0$ | $0$ | $0.0\%$ | $0.0\%$ |
 | $2$ | $-1.7778$ | $0.2133$ | $-12.0\%$ | $-16.9\%$ |
@@ -86,15 +88,15 @@ Two exponents are exact rationals, $d_2=\frac{16}{75}$ and $d_3=\frac13$, from $
 
 Gross–Llewellyn Smith, for neutrino and antineutrino scattering on an isoscalar target, predicts to all orders $\int_0^1F_{3,\nu N}(x,Q^2)dx=3\bigl[1-\frac{\alpha_s}{\pi}-c_2(\frac{\alpha_s}{\pi})^2-\cdots\bigr]$, the leading correction fixed and computable.
 
-With $\alpha_s=0.28$ at $Q^2=0.48\ \mathrm{eV}^2$ (that is $Q=1.73\ \mathrm{GeV}$, not $3\ \mathrm{GeV}$) the one-loop value is $3(1-0.0891)=2.733$ against a measured $2.50\pm0.08$, a gap of $0.23$ — the one-loop term itself being $3\times0.0891=0.267$, covering fifty-four per cent of the distance from $3$. The known two-loop coefficient $c_2=\frac{55}{12}-\frac13N_f=3.25$ at four flavours gives $3(1-0.0891-3.25\times0.00794)=2.66$, a further sixteen per cent, leaving $0.16$; closing the gap would need $c_2\approx9.8$, three times the calculated value, so the residual is not a coefficient deficiency — it is the target-mass and higher-twist corrections of order $M^2/Q^2$ and $\Lambda_{\mathrm{QCD}}^2/Q^2$, which are not small at those scales. What makes it the cleanest determination is that the first moment is protected against the densities: whatever they are, their integral is fixed by the valence count.
+With $\alpha_s=0.28$ at $Q^2=5.125\times10^{-58}$ (that is $Q=5.653\times10^{-20}$, not $9.803\times10^{-20}$) the one-loop value is $3(1-0.0891)=2.733$ against a measured $2.50\pm0.08$, a gap of $0.23$ — the one-loop term itself being $3\times0.0891=0.267$, covering fifty-four per cent of the distance from $3$. The known two-loop coefficient $c_2=\frac{55}{12}-\frac13N_f=3.25$ at four flavours gives $3(1-0.0891-3.25\times0.00794)=2.66$, a further sixteen per cent, leaving $0.16$; closing the gap would need $c_2\approx9.8$, three times the calculated value, so the residual is not a coefficient deficiency — it is the target-mass and higher-twist corrections of order $M^2/Q^2$ and $\Lambda_{\mathrm{QCD}}^2/Q^2$, which are not small at those scales. What makes it the cleanest determination is that the first moment is protected against the densities: whatever they are, their integral is fixed by the valence count.
 
 Factorisation, stated and not proved: $F_2(x,Q^2)=\sum_iC_i(x,Q^2/\mu_F^2,\alpha_s(\mu_R))\otimes f_i(x,\mu_F^2)$, a convolution of a hard coefficient computable in perturbation theory with a density that is not, the dependence on $\mu_R$ (where $\alpha_s$ is evaluated) and $\mu_F$ (where the density is defined) cancelling order by order. The densities are scheme-dependent objects, like $\Lambda$, for the same reason: they are defined by a subtraction, not by a measurement. And factorisation does not say the densities exist as probability densities frame-independently — that reading is the parton model's extra assumption, valid at leading order in the infinite-momentum frame.
 
 ## Five-Sentence Summary
 
 1. Deep inelastic scattering separates two structure functions, and at large $Q^2$ they collapse to functions of one variable that are sums of parton densities weighted by charge squared.
-2. Bjorken scaling holds to about ten per cent over $2\lesssim Q^2\lesssim3.2\ \mathrm{eV}^2$ and then deviates logarithmically, and it is a dimension-counting statement about pointlike free constituents.
-3. The Callan–Gross relation $F_2=2xF_1$ is the Dirac trace of a massless on-shell spin-$\tfrac12$ line, its violation measured by $R\approx0.18$ at $Q^2\sim0.81\ \mathrm{eV}^2$.
+2. Bjorken scaling holds to about ten per cent over $2\lesssim Q^2\lesssim3.417\times10^{-57}$ and then deviates logarithmically, and it is a dimension-counting statement about pointlike free constituents.
+3. The Callan–Gross relation $F_2=2xF_1$ is the Dirac trace of a massless on-shell spin-$\tfrac12$ line, its violation measured by $R\approx0.18$ at $Q^2\sim8.649\times10^{-58}$.
 4. The momentum and baryon-number sum rules hold while Gottfried fails at $0.235\pm0.026$, measuring $\bar d-\bar u\approx-0.147$, and the scaling violations are $\alpha_s$ in a power $d_n=-A_n/b_0$ fixed by the splitting function.
 5. The Gross–Llewellyn Smith sum rule turns data into $\alpha_s$ with no density uncertainty, and factorisation separates the computable coefficient from the fitted density without making the density a frame-independent probability.
 

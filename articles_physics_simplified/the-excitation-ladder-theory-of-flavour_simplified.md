@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-excitation-ladder-theory-of-flavour.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The three copies of the fermion table are the three rungs of one tower of combined excitation, and the hypothesis fails if the rungs are counted in mass but works if they are counted in the square root of the mass — then only as a coordinate, where the two steps grow by $3.3326$, which is $10/3$ to $0.02$ per cent and is the phase of the triple rather than a law of its own: a reading of the spacings and no derivation of them.
 
 ## The Load-Bearing Ideas
@@ -58,7 +60,9 @@ $$
 Q=\frac{1+\rho_2+\rho_3}{\left(1+\sqrt{\rho_2}+\sqrt{\rho_3}\right)^2}=\frac23,
 $$
 
-with the PDG masses $m_e=9.109\,383\,702\times10^{-31}\ \mathrm{kg}$, $m_\mu=1.883\,531\,627\times10^{-28}\ \mathrm{kg}$ and $m_\tau=3.167\,540\,662\times10^{-27}\ \mathrm{kg}$ giving $\rho_2=206.768\,28$, $\sqrt{\rho_2}=14.379\,44$, $\rho_3=3477.228\,28$, $\sqrt{\rho_3}=58.968\,03$, $1+\rho_2+\rho_3=3684.996\,56$, $(1+\sqrt{\rho_2}+\sqrt{\rho_3})^2=5527.545\,88$ and $Q=0.666\,660\,51$. The measured $Q$ falls below $\tfrac23$ by $6.2\times10^{-6}$ in absolute value, which is $9.2$ parts per million of $\tfrac23$, on two measured ratios; nothing in the display carries a unit.
+with the PDG masses $m_e=1.669758\times10^{-23}$, $m_\mu=3.452530\times10^{-21}$ and $m_\tau=5.806131\times10^{-20}$
+
+These give $\rho_2=206.768\,28$, $\sqrt{\rho_2}=14.379\,44$, $\rho_3=3477.228\,28$, $\sqrt{\rho_3}=58.968\,03$, $1+\rho_2+\rho_3=3684.996\,56$, $(1+\sqrt{\rho_2}+\sqrt{\rho_3})^2=5527.545\,88$ and $Q=0.666\,660\,51$. The measured $Q$ falls below $\tfrac23$ by $6.2\times10^{-6}$ in absolute value, which is $9.2$ parts per million of $\tfrac23$, on two measured ratios; nothing in the display carries a unit.
 
 Written in the ladder's own variable, $Q=\tfrac13(1+(\sigma/\mu)^2)$ with $\mu$ the mean of the three $\sqrt{\rho_i}$ and $\sigma$ their standard deviation — an identity, not a fit — so $Q=\tfrac23$ is exactly the statement $\sigma/\mu=1$: the three roots are as spread as their own mean. The measured spread is $0.999\,990\,8$, not $1$ by $9\times10^{-6}$, and the same number read as an angle, $\arccos(1/\sqrt{3Q})$, is $44.9997^\circ$.
 
@@ -73,17 +77,17 @@ The count, however, is taken from the data, and that is where the name comes fro
 | bound | value | what it constrains |
 |---|---|---|
 | $Z$ invisible width | $N_\nu=2.984\pm0.008$ | light neutrinos with standard couplings |
-| big-bang nucleosynthesis | $N_{\mathrm{eff}}\approx3$ at $1.16\times10^{13}\ \mathrm{K}$ | rungs light and coupled at that temperature |
+| big-bang nucleosynthesis | $N_{\mathrm{eff}}\approx3$ at $3.266\times10^{-20}$ | rungs light and coupled at that temperature |
 | $H\to gg$, $H\to\gamma\gamma$ | matches three | families at any mass |
-| direct search | none below about $1\ \mathrm{TeV}$ | new charged or non-singlet states |
+| direct search | none below about $3.3\times10^{-17}$ | new charged or non-singlet states |
 
 A fourth family is excluded at any mass and not only at low mass, because it does not decouple: the Yukawa grows with the mass, so its contribution to $H\to gg$ and $H\to\gamma\gamma$ approaches a constant, and the measured Higgs rates match three.
 
 ### 7. The early universe, and what temperature cannot do
 
-A medium at temperature $T$ populates a rung of mass $m$ by the Boltzmann factor $n_2/n_1=e^{-(m_2-m_1)/T}$, so upper rungs are rare when the bath is cold and common when it is hot: at $5.80\times10^{11}\ \mathrm{K}$ the muon-to-electron ratio is $0.122$ and the tau's $3.7\times10^{-16}$; at $1.16\times10^{13}\ \mathrm{K}$ they are $0.900$ and $0.169$; at $2.97\times10^{13}\ \mathrm{K}$, $0.960$ and $0.500$. Heavy rungs are rare and hot baths light them — not a hypothesis but the measured thermal history of the universe in inverse mass order: cooling removes the heavy rungs first.
+A medium at temperature $T$ populates a rung of mass $m$ by the Boltzmann factor $n_2/n_1=e^{-(m_2-m_1)/T}$, so upper rungs are rare when the bath is cold and common when it is hot: at $1.633\times10^{-21}$ the muon-to-electron ratio is $0.122$ and the tau's $3.7\times10^{-16}$; at $3.266\times10^{-20}$ they are $0.900$ and $0.169$; at $8.363\times10^{-20}$, $0.960$ and $0.500$. Heavy rungs are rare and hot baths light them — not a hypothesis but the measured thermal history of the universe in inverse mass order: cooling removes the heavy rungs first.
 
-Two corrections keep the reading honest: the ratio approaches parity and never passes it, so the bath stops penalising a heavy rung without ever favouring it; and detailed balance forbids accumulation, since the same agitation that builds a rung destroys it — exceeding equilibrium needs a conserved charge, a chemical potential, or a departure from equilibrium, all compatible with a rung that is an elementary field. One thing temperature cannot do is change the count: at every temperature above $2.32\times10^{10}\ \mathrm{K}$ there are three generations — temperature decides how many rungs are lit, never how many exist.
+Two corrections keep the reading honest: the ratio approaches parity and never passes it, so the bath stops penalising a heavy rung without ever favouring it; and detailed balance forbids accumulation, since the same agitation that builds a rung destroys it — exceeding equilibrium needs a conserved charge, a chemical potential, or a departure from equilibrium, all compatible with a rung that is an elementary field. One thing temperature cannot do is change the count: at every temperature above $6.533\times10^{-23}$ there are three generations — temperature decides how many rungs are lit, never how many exist.
 
 ### 8. What the theory owes, and what would falsify it
 
@@ -95,7 +99,7 @@ $$
 \sigma=\sigma_{\mathrm{QED}}\Bigl(1+O\Bigl(\frac{s}{\Lambda^2}\Bigr)\Bigr),
 $$
 
-and present data put $\Lambda>10\ \mathrm{TeV}$; continued absence pushes the structure out of reach and leaves the theory indistinguishable from three fields with three masses.
+and present data put $\Lambda>3.3\times10^{-16}$; continued absence pushes the structure out of reach and leaves the theory indistinguishable from three fields with three masses.
 
 ## Five-Sentence Summary
 
@@ -103,7 +107,7 @@ and present data put $\Lambda>10\ \mathrm{TeV}$; continued absence pushes the st
 2. The ladder fails in mass — successive ratios $206.77$ and $16.82$ shrink by $12.3$ — but works in the square root, as a coordinate, where the steps $13.379$ and $44.589$ grow by $3.3326$, which is $10/3$ to $0.02$ per cent.
 3. The variable is the root of the coupling ratio, $y_i/y_1$, and it is a coordinate and not a tower: the step ratio $\frac{\sqrt3}{2}\cot\delta-\frac12$ is the phase $\delta$ alone, blind to the closure, and with three rungs one ratio is true of every triple. It predicts no sum: Koide's relation is quoted with $Q=0.666\,660\,51$, $9.2$ parts per million from $\tfrac23$, and is neither derived nor used.
 4. The count is three, taken from data and costing one prediction only if the closure $\sigma=\mu$ is granted, with the $Z$ width $N_\nu=2.984\pm0.008$, nucleosynthesis $N_{\mathrm{eff}}\approx3$, the Higgs rates and direct search all agreeing, and a fourth family excluded at any mass by non-decoupling.
-5. Temperature lights the rungs but cannot change their number, and the theory still owes a dispersion relation, a rule for the phase and a width rule, with a fourth family as its falsifier and a QED deviation at $\Lambda>10\ \mathrm{TeV}$ as its confirmer.
+5. Temperature lights the rungs but cannot change their number, and the theory still owes a dispersion relation, a rule for the phase and a width rule, with a fourth family as its falsifier and a QED deviation at $\Lambda>3.3\times10^{-16}$ as its confirmer.
 
 ## One-Sentence Version
 

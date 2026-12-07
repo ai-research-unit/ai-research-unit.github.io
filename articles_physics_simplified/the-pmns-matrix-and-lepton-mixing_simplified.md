@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-pmns-matrix-and-lepton-mixing.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The PMNS matrix $U_{\mathrm{PMNS}}=U_e^{\dagger}U_{\jmath}$ is the same kind of object as the CKM matrix — a change of basis on the generation label, with the algebra's charged-current generator untouched — but its values have almost nothing in common with the quarks': two angles are near maximal, the reactor angle $\theta_{13}=8.58^\circ$ is not zero, and the Jarlskog invariant $J=-0.0262$ makes lepton CP violation $850$ times stronger than the quark sector's, with two of its six parameters invisible to oscillation.
 
 **Symbols:** $U_e,U_{\jmath}$ the unitaries diagonalising the charged-lepton and neutrino mass operators; $\theta_{12},\theta_{13},\theta_{23}$ the solar, reactor and atmospheric angles; $\delta_{\mathrm{CP}}$ the Dirac phase; $\theta_{\mathrm{mjr},21},\theta_{\mathrm{mjr},31}$ the two Majorana phases; $J$ the Jarlskog invariant; $\delta m^2_{ij}$ the mass-squared differences; $L$ the baseline; $E$ the energy; $m_{\beta\beta}$ the neutrinoless-double-beta effective mass; $\mathcal{F}$ the flavour factor.
@@ -40,20 +42,20 @@ In degrees: $\theta_{12}=33.4^\circ$, $\theta_{13}=8.58^\circ$, $\theta_{23}=49.
 | $\xi_{\mathrm{neu},\imath}$ | $0.312$ | $0.588$ | $0.747$ |
 | $\xi_{\mathrm{neu},\tau}$ | $0.470$ | $0.599$ | $0.648$ |
 
-The matrix assembled from the four parameters satisfies $\max|(UU^{\dagger}-1)_{ij}|=2.2\times10^{-16}$, one unit of double precision. The other half of the data: $\delta m^2_{21}=2.358\times10^{-76}\ \mathrm{kg^2}$, $|\delta m^2_{31}|=7.978\times10^{-75}\ \mathrm{kg^2}$, a ratio of $33.8$ — so the two oscillation lengths differ by a factor of thirty-four and can be separated experimentally, which is why a three-neutrino fit is possible at all.
+The matrix assembled from the four parameters satisfies $\max|(UU^{\dagger}-1)_{ij}|=2.2\times10^{-16}$, one unit of double precision. The other half of the data: $\delta m^2_{21}=7.923\times10^{-62}$, $|\delta m^2_{31}|=2.681\times10^{-60}$, a ratio of $33.8$ — so the two oscillation lengths differ by a factor of thirty-four and can be separated experimentally, which is why a three-neutrino fit is possible at all.
 
 ### 4. Why they oscillate, and what the lengths are
 
 A flavour eigenstate is a superposition of mass eigenstates, each accumulating its own phase $e^{-iE_it}$, so $P(\jmath_\alpha\to\jmath_\beta)=\delta_{\alpha\beta}-4\sum_{i>j}\mathrm{Re}(U_{\alpha i}U^*_{\beta i}U^*_{\alpha j}U_{\beta j})\sin^2\frac{\delta m^2_{ij}L}{4E}+2\sum_{i>j}\mathrm{Im}(\cdots)\sin\frac{\delta m^2_{ij}L}{2E}$; the $\sin^2$ term conserves CP, the $\sin$ term does not, and its coefficient is the Jarlskog invariant up to signs.
 
-The phase is $\frac{2\pi\delta m^2c^3}{4h}\frac{L}{E}=3.987\times10^{68}\frac{\delta m^2[\mathrm{kg^2}]\,L[\mathrm{m}]}{E[\mathrm{GeV}]}$.
+The phase is $\frac{2\pi\delta m^2}{4}\frac{L}{E}=\frac{\pi}{2}\frac{\delta m^2L}{E}$.
 
 | Experiment | $L$ | $E$ | $\delta m^2$ | Phase | Oscillation length |
 |---|---|---|---|---|---|
-| T2K | $2.95\times10^{5}$ m | $600\ \mathrm{MeV}$ | $7.978\times10^{-75}$ | $1.56$ rad $=89.6^\circ$ | $5.93\times10^{5}$ m |
-| NOvA | $8.10\times10^{5}$ m | $2\ \mathrm{GeV}$ | $7.978\times10^{-75}$ | $1.29$ rad $=73.8^\circ$ | $1.976\times10^{6}$ m |
-| KamLAND | $1.80\times10^{5}$ m | $3\ \mathrm{MeV}$ | $2.358\times10^{-76}$ | $5.64$ rad | $1.00\times10^{5}$ m |
-| Solar | $1.5\times10^{11}$ m | $5\ \mathrm{MeV}$ | $2.358\times10^{-76}$ | $2.8\times10^{6}$ rad | $1.67\times10^{5}$ m |
+| T2K | $7.282\times10^{39}$ | $1.961\times10^{-20}$ | $2.681\times10^{-60}$ | $1.56$ rad $=89.6^\circ$ | $1.464\times10^{40}$ |
+| NOvA | $1.999\times10^{40}$ | $6.535\times10^{-20}$ | $2.681\times10^{-60}$ | $1.29$ rad $=73.8^\circ$ | $4.877\times10^{40}$ |
+| KamLAND | $4.443\times10^{39}$ | $9.803\times10^{-23}$ | $7.923\times10^{-62}$ | $5.64$ rad | $2.468\times10^{39}$ |
+| Solar | $3.703\times10^{45}$ | $1.634\times10^{-22}$ | $7.923\times10^{-62}$ | $2.8\times10^{6}$ rad | $4.122\times10^{39}$ |
 
 T2K's $89.6^\circ$ is not a coincidence: the beamline and off-axis energy were chosen so the flux peaks at the first oscillation maximum, where the rate is most sensitive to the parameters. The solar phase of $2.8\times10^6$ radians averages the oscillation out entirely, leaving the average $\bar{P}_{ee,\text{vacuum}}=1-\frac12\sin^22\theta_{12}=0.578$ and, with matter, $P_{ee,\text{matter}}\to|U_{e2}|^2=0.296$ — against the measured roughly $0.55$ for $pp$ and $0.30$ for $^8$B neutrinos, and that measured difference is a measurement of the matter effect.
 
@@ -89,10 +91,10 @@ Oscillation gives the magnitudes of the differences; the solar matter effect fix
 
 | Ordering | $m_1$ | $m_2$ | $m_3$ | $\sum m$ | $m_{\beta\beta}$ range |
 |---|---|---|---|---|---|
-| Normal | $0$ | $1.53\times10^{-38}$ kg | $8.93\times10^{-38}$ kg | $1.05\times10^{-37}$ kg | $2.5\times10^{-39}$–$6.6\times10^{-39}$ kg |
-| Inverted | $8.93\times10^{-38}$ kg | $9.06\times10^{-38}$ kg | $0$ | $1.80\times10^{-37}$ kg | $3.4\times10^{-38}$–$8.7\times10^{-38}$ kg |
+| Normal | $0$ | $2.805\times10^{-31}$ | $1.637\times10^{-30}$ | $1.925\times10^{-30}$ | $4.583\times10^{-32}$–$1.210\times10^{-31}$ |
+| Inverted | $1.637\times10^{-30}$ | $1.661\times10^{-30}$ | $0$ | $3.299\times10^{-30}$ | $6.232\times10^{-31}$–$1.595\times10^{-30}$ |
 
-The three probes: cosmology bounds $\sum m_i<2.14\times10^{-37}$ kg; tritium decay (KATRIN) bounds $m_\beta=\sqrt{\sum|U_{ei}|^2m_i^2}<1.43\times10^{-36}$ kg; neutrinoless double beta bounds $m_{\beta\beta}=|\sum U_{ei}^2m_i|<5.3\times10^{-38}$–$2.85\times10^{-37}$ kg, isotope dependent. Neither ordering is preferred by any principle in the algebra.
+The three probes: cosmology bounds $\sum m_i<3.923\times10^{-30}$; tritium decay (KATRIN) bounds $m_\beta=\sqrt{\sum|U_{ei}|^2m_i^2}<2.621\times10^{-29}$; neutrinoless double beta bounds $m_{\beta\beta}=|\sum U_{ei}^2m_i|<9.715\times10^{-31}$–$5.224\times10^{-30}$, isotope dependent. Neither ordering is preferred by any principle in the algebra.
 
 The two Majorana phases multiply the second and third columns; every oscillation probability is a product $U_{\alpha i}U^*_{\beta i}U^*_{\alpha j}U_{\beta j}$ in which a column phase appears once and its conjugate once, so they cancel identically — not approximately, and not because oscillation "measures" something else. Recomputing with $\theta_{\mathrm{mjr},21}=180^\circ$ and $\theta_{\mathrm{mjr},31}=90^\circ$ changes no magnitude at all. They are visible only in amplitudes not of the form $UU^{\dagger}$, canonically $|m_{\beta\beta}|=|\sum_i U_{ei}^2m_i|$, where the squares add the phases rather than cancelling them; for the normal ordering the three terms nearly cancel and the range is an order of magnitude below any planned experiment, and even a rate measurement would not determine two phases.
 
@@ -103,8 +105,8 @@ Lepton CP violation in oscillation is $\delta P=-16J\sin\frac{\delta m^2_{21}L}{
 1. The PMNS matrix is the same operator as CKM — a change of basis on the generation label with the algebra's generator untouched — but its values are almost unrelated.
 2. It carries four parameters if the neutrinos are Dirac and six if Majorana, the count rising by two because a Majorana mass allows only a sign rephasing, and the two extra phases cancel identically in every oscillation probability.
 3. The angles are $\theta_{12}=33.4^\circ$, $\theta_{13}=8.58^\circ$ and $\theta_{23}=49.0^\circ$ with $\delta\approx-128^\circ$, so the solar angle is approximately tribimaximal, the atmospheric one is $4^\circ$ from maximal, and the reactor angle's nonzero value in 2012 killed the symmetric patterns and left trimaximal.
-4. The Jarlskog invariant is $J=-0.0262$ with a ceiling of $\pm0.0332$, $850$ times the quark value, because the angles are large; the oscillation phase $6.388\times10^{58}\delta m^2L/E$ explains T2K's $89.6^\circ$ and the solar averaging that yields $0.578$ and $0.296$.
-5. The absolute scale and the ordering are separate questions the framework does not decide, and $m_{\beta\beta}$ between $2.5\times10^{-39}$ and $8.7\times10^{-38}$ kg is the only place the Majorana phases could ever show.
+4. The Jarlskog invariant is $J=-0.0262$ with a ceiling of $\pm0.0332$, $850$ times the quark value, because the angles are large; the oscillation phase $\frac{\pi}{2}\delta m^{2}L/E$ explains T2K's $89.6^\circ$ and the solar averaging that yields $0.578$ and $0.296$.
+5. The absolute scale and the ordering are separate questions the framework does not decide, and $m_{\beta\beta}$ between $4.583\times10^{-32}$ and $1.595\times10^{-30}$ is the only place the Majorana phases could ever show.
 
 ## One-Sentence Version
 

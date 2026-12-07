@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/two-second-order-forms-from-one-dirac-equation-where-the-half-comes-from_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *The Field Equation* sub-slot of the non-relativistic limit, corner 3. Squaring the
@@ -12,7 +14,7 @@ double cut produce two such equations. Is the half a convention of the reduction
 **The claim.** The two orders of the double cut leave two second-order equations for the same two-component spinor,
 and they differ by a term proportional to the commutator of two covariant derivatives, which is the spin–orbit piece.
 The $\tfrac12$ is the ratio of that commutator to the classical orbital term, which is why the difference is a
-measurable $4.5\times10^{-5}$ eV and not a convention.
+measurable $1.470\times10^{-33}$ and not a convention.
 
 **The answer.**
 
@@ -32,8 +34,8 @@ even at $g=2$. It is not a claim that the two forms are two theories; they are o
 projections.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are $\alpha=0.007297$, $m_e=0.511$ MeV and the gyromagnetic ratio $g=2$ at the tree level. The value assumed is
-the hydrogen fine-structure splitting $10.9$ GHz, which is $4.5\times10^{-5}$ eV.
+used are $\alpha=0.007297$, $m_e=1.670\times10^{-23}$ and the gyromagnetic ratio $g=2$ at the tree level. The value assumed is
+the hydrogen fine-structure splitting $1.473\times10^{-33}$, which is $1.470\times10^{-33}$.
 
 ## Squaring the Dirac Operator
 
@@ -136,27 +138,27 @@ is the commonest error with this term, and it is why the article prints the coef
 it.
 
 **The magnitude in hydrogen.** With $V=-Z\alpha/r$ the coefficient gives a $2P$ splitting of
-$\alpha^{4}m_ec^{2}/32$, which is $4.5\times10^{-5}$ eV, or $10.9$ GHz. That is the number the next section compares
+$\alpha^{4}m_ec^{2}/{32}$, which is $1.470\times10^{-33}$, or $1.473\times10^{-33}$. That is the number the next section compares
 with the measurement, and it is the corner's remainder for a spin-one-half carrier in a Coulomb field.
 
 ## The Measurement
 
 The half is measurable because the spin–orbit term splits levels.
 
-**The hydrogen splitting.** The $2P_{3/2}$–$2P_{1/2}$ splitting is $10.9$ GHz, or $4.5\times10^{-5}$ eV. The
+**The hydrogen splitting.** The $2P_{3/2}$–$2P_{1/2}$ splitting is $1.473\times10^{-33}$, or $1.470\times10^{-33}$. The
 spin–orbit term is the dominant contributor, and its coefficient is the $(g-1)/2=\tfrac12$.
 
 **What the measurement tests.** A calculation that used the naive coefficient, $g-1=1$ instead of $\tfrac12$, would
-predict twice the spin–orbit splitting. The measured $10.9$ GHz is the test, and it excludes the naive value by a
+predict twice the spin–orbit splitting. The measured $1.473\times10^{-33}$ is the test, and it excludes the naive value by a
 factor of two.
 
 **The table.** The three candidate coefficients and their consequences.
 
 | coefficient of the spin–orbit term | value | predicted $2P$ splitting |
 |---|---|---|
-| naive orbital only | $1$ | about $21.8$ GHz |
-| Dirac with Thomas | $\tfrac12$ | $10.9$ GHz |
-| measured | — | $10.9$ GHz |
+| naive orbital only | $1$ | about $2.946\times10^{-33}$ |
+| Dirac with Thomas | $\tfrac12$ | $1.473\times10^{-33}$ |
+| measured | — | $1.473\times10^{-33}$ |
 
 The table's first row is the convention a careless reduction would produce. The second row is the density's answer.
 
@@ -189,11 +191,11 @@ identical and the half would be absent.
 half as a parameter; the half is computed from them. The measurement confirms the computation.
 
 **What a deviation from the half would look like.** Three numbers are worth comparing. With the coefficient
-at $\tfrac12$ the $2P$ splitting is $10.9$ GHz, which is the measured value. With the coefficient at $1$ —
-spin precession without the Thomas half, $g-1=1$ — it is $21.8$ GHz, exactly twice, and the measurement
-excludes it at once. With the coefficient at $(g-2)/2=1.16\times10^{-3}$ it would be $25$ MHz, a factor
+at $\tfrac12$ the $2P$ splitting is $1.473\times10^{-33}$, which is the measured value. With the coefficient at $1$ —
+spin precession without the Thomas half, $g-1=1$ — it is $2.946\times10^{-33}$, exactly twice, and the measurement
+excludes it at once. With the coefficient at $(g-2)/2=1.16\times10^{-3}$ it would be $3.378\times10^{-36}$, a factor
 $4.3\times10^{2}$ too small. The measurement also resolves the anomaly's own contribution,
-$10.9\ \mathrm{GHz}\times1.16\times10^{-3}=12.6$ MHz, so the same line fixes the half and measures $\alpha$.
+$1.473\times10^{-33}\times1.16\times10^{-3}=1.703\times10^{-36}$, so the same line fixes the half and measures $\alpha$.
 
 ## The Refusal
 
@@ -208,7 +210,7 @@ different terms in the same coefficient.
 **It refuses "the two forms are two particles".** The two forms are one equation in two projections. The particle
 and the antiparticle are the two projections, not two equations.
 
-**What remains.** The half is $\tfrac12$, it comes from the commutator, it is measured at $10.9$ GHz, and it is not a
+**What remains.** The half is $\tfrac12$, it comes from the commutator, it is measured at $1.473\times10^{-33}$, and it is not a
 choice.
 
 ## What This Article Adds
@@ -216,7 +218,7 @@ choice.
 The corpus states the squared Dirac identity in the field-equation article and the Thomas half in the precession
 article. What is not already there is the explicit statement that the half is the ratio of the commutator to the
 classical orbital term, that the two orders of the double cut give the particle and antiparticle forms with opposite
-spin signs, and that the measured $10.9$ GHz splitting excludes the naive coefficient by a factor of two. The one
+spin signs, and that the measured $1.473\times10^{-33}$ splitting excludes the naive coefficient by a factor of two. The one
 thing this article adds is that ratio and that exclusion.
 
 ## Notation
@@ -227,7 +229,7 @@ thing this article adds is that ratio and that exclusion.
 | $F_{\mu\nu}$ | the field strength |
 | $\sigma^{\mu\nu}$ | $\tfrac{i}{2}[\gamma^\mu,\gamma^\nu]$ |
 | $g$ | the gyromagnetic ratio, $2$ at the tree level |
-| $10.9$ GHz | the hydrogen $2P$ fine-structure splitting |
+| $1.473\times10^{-33}$ | the hydrogen $2P$ fine-structure splitting |
 
 ## Further Reading
 

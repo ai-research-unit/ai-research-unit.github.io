@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The Standard Model is a short list of objects and a short list of numbers: the group $SU(3)_c\times SU(2)_L\times\mathrm{U}(1)_Y$, fifteen Weyl fields per generation, twelve connections, one scalar doublet and nineteen parameters — and this article prints both lists, derives nothing, and decides nothing on behalf of the model.
 
 The standing, named at the start because it is the strongest objection: every object below is standard theory, recorded in the corpus's symbols and tables, and nothing here is a framework result. The table is a checklist; its use is to say what a derivation would have to reproduce.
@@ -65,11 +67,21 @@ The scalar is one complex doublet of $SU(2)_L$ with $Y=\tfrac12$, carrying four 
 
 ### 5. The nineteen parameters, with values and schemes
 
-A parameter is a number in the Lagrangian whose value the model does not fix; a measured number the model computes is not a parameter — and a value without its scheme is not a number, since a quark mass is quoted at a scale and a coupling in a renormalisation scheme. The nine fermion masses are $m_e=9.11\times10^{-31}$ kg, $m_\mu=1.884\times10^{-28}$ kg, $m_\tau=3.168\times10^{-27}$ kg, $m_u=3.85\times10^{-30}$ kg, $m_d=8.33\times10^{-30}$ kg and $m_s=1.67\times10^{-28}$ kg (all three light quarks in $\overline{\mathrm{MS}}$ at $\mu=2\ \mathrm{GeV}$), $m_c=2.26\times10^{-27}$ kg ($\overline{\mathrm{MS}}$ at $\mu=m_c$), $m_b=7.45\times10^{-27}$ kg ($\overline{\mathrm{MS}}$ at $\mu=m_b$) and $m_t=3.0785\times10^{-25}$ kg (on shell, direct measurement).
+A parameter is a number in the Lagrangian whose value the model does not fix; a measured number the model computes is not a parameter — and a value without its scheme is not a number, since a quark mass is quoted at a scale and a coupling in a renormalisation scheme. The nine fermion masses are $m_e=1.6699\times10^{-23}$,
+$m_\mu=3.4534\times10^{-21}$,
+$m_\tau=5.8070\times10^{-20}$,
+$m_u=7.0571\times10^{-23}$,
+$m_d=1.5270\times10^{-22}$ and
+$m_s=3.0611\times10^{-21}$ (all three light quarks in $\overline{\mathrm{MS}}$
+at $\mu=6.535\times10^{-20}$),
+$m_c=4.1426\times10^{-20}$ ($\overline{\mathrm{MS}}$ at $\mu=m_c$),
+$m_b=1.3656\times10^{-19}$ ($\overline{\mathrm{MS}}$ at $\mu=m_b$)
+and $m_t=5.6429\times10^{-18}$ (on shell, direct measurement).
 
-The four mixing parameters are the CKM angles $\theta_{12}=13.0^\circ$, $\theta_{23}=2.4^\circ$, $\theta_{13}=0.2^\circ$ and the phase $\delta\simeq1.14$ rad, $65^\circ$, all from global fits. The three couplings are $g_{\mathrm Y}=0.3574$, $g=0.6517$ and $g_s=1.221$, in $\overline{\mathrm{MS}}$ at $\mu=M_Z$. The vacuum angle is $|\theta_{\mathrm{QCD}}|<10^{-10}$; the electroweak scale is $v=4.3893\times10^{-25}$ kg, fixed by $G_F$ at tree level; and the scalar mass is $M_H=2.2299\times10^{-25}$ kg. The vintage is one date: the nine masses, three angles and phase are the central values of the PDG 2022 averages, with uncertainties of order $10\%$ for $u$ and $d$, about $1\%$ for $s$, and below $1\%$ for $c$ and $b$.
+The four mixing parameters are the CKM angles $\theta_{12}=13.0^\circ$, $\theta_{23}=2.4^\circ$, $\theta_{13}=0.2^\circ$ and the phase $\delta\simeq65^\circ$, all from global fits. The three couplings are $g_{\mathrm Y}=0.3574$, $g=0.6517$ and $g_s=1.221$, in $\overline{\mathrm{MS}}$ at $\mu=M_Z$. The vacuum angle is $|\theta_{\mathrm{QCD}}|<10^{-10}$;
+the electroweak scale is $v=8.0458\times10^{-18}$, fixed by $G_F$ at tree level; and the scalar mass is $M_H=4.0874\times10^{-18}$. The vintage is one date: the nine masses, three angles and phase are the central values of the PDG 2022 averages, with uncertainties of order $10\%$ for $u$ and $d$, about $1\%$ for $s$, and below $1\%$ for $c$ and $b$.
 
-The sectors add up as $9+4+3+1+1+1=19$: nine fermion masses, four mixing parameters, three couplings, one vacuum angle, one electroweak scale, one scalar mass. The same nineteen is regrouped as $3+1+2+13=19$ — three couplings, one vacuum angle, the two scalar parameters of the potential ($\mu^2$ and $\digamma_{\mathrm{qtc}}$, equivalently $v$ and $M_H$), and thirteen flavour numbers. The four of the mixing is a computation and not a convention: a $3\times3$ unitary matrix carries nine real parameters, rephasing absorbs $2N-1=5$ phases for $N=3$, leaving $9-5=4$ — which is why the phase is a parameter and not a basis choice. One worked use: $M_W=\tfrac12gv$ and $M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v$ are not parameters but follow from the couplings and $v$, and recomputing gives $M_W=1.430\times10^{-25}$ kg and $M_Z=1.631\times10^{-25}$ kg against the measured $1.4329\times10^{-25}$ and $1.62557\times10^{-25}$ kg.
+The sectors add up as $9+4+3+1+1+1=19$: nine fermion masses, four mixing parameters, three couplings, one vacuum angle, one electroweak scale, one scalar mass. The same nineteen is regrouped as $3+1+2+13=19$ — three couplings, one vacuum angle, the two scalar parameters of the potential ($\mu^2$ and $\digamma_{\mathrm{qtc}}$, equivalently $v$ and $M_H$), and thirteen flavour numbers. The four of the mixing is a computation and not a convention: a $3\times3$ unitary matrix carries nine real parameters, rephasing absorbs $2N-1=5$ phases for $N=3$, leaving $9-5=4$ — which is why the phase is a parameter and not a basis choice. One worked use: $M_W=\tfrac12gv$ and $M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v$ are not parameters but follow from the couplings and $v$, and recomputing gives $M_W=2.6214\times10^{-18}$ and $M_Z=2.9898\times10^{-18}$ against the measured $1.4329\times10^{-25}$ and $2.9798\times10^{-18}$.
 
 ### 6. What the count leaves out, and what the algebra fixes
 

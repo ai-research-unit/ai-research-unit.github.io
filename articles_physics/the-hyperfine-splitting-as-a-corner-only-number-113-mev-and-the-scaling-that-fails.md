@@ -1,11 +1,13 @@
-# __The Hyperfine Splitting as a Corner-Only Number: $113$ MeV and the Scaling That Fails__
+# __The Hyperfine Splitting as a Corner-Only Number: $3.692\times10^{-21}$ and the Scaling That Fails__
 
 ----> <a href="../articles_physics_simplified/the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
-**The corner.** Corner 2, coordinate $v\to0$. The number this article examines, $113$ MeV, does not exist in the
+**The corner.** Corner 2, coordinate $v\to0$. The number this article examines, $3.692\times10^{-21}$, does not exist in the
 density: it needs a wavefunction, and the wavefunction needs the corner's potential. So the number is corner-only, and
 the article's claim is that it is also the number that shows the corner's scaling failing.
 
@@ -13,12 +15,12 @@ the article's claim is that it is also the number that shows the corner's scalin
 Its coefficient is $1$ at tree level and its matrix element is $\lvert\psi(0)\rvert^2$, so the gap measures the
 operator and the wavefunction together.
 
-**The number it prints.** $113$ MeV for charm and $60$ MeV for bottom, a ratio $1.9$. The naive $1/m^2$ scaling
+**The number it prints.** $3.692\times10^{-21}$ for charm and $1.961\times10^{-21}$ for bottom, a ratio ${1.9}$. The naive $1/m^2$ scaling
 predicts $10.8$; the failure is a factor $5.7$; and the resolution is the running inside the wavefunction,
 $m\alpha_s^4$, which gives $1.87$.
 
-**What it refuses.** It refuses to call $113$ MeV a measurement of a mass or a coupling at the quark scale: it is a
-measurement at $0.54$ GeV. It refuses the $1/m^2$ scaling as a two-system law. And it refuses the corner's number as a
+**What it refuses.** It refuses to call $3.692\times10^{-21}$ a measurement of a mass or a coupling at the quark scale: it is a
+measurement at $1.764\times10^{-20}$. It refuses the $1/m^2$ scaling as a two-system law. And it refuses the corner's number as a
 precision quantity, because the fourth power and the Coulombic wavefunction cap it at twenty per cent.
 
 **The answer.**
@@ -29,8 +31,8 @@ $$
 \;\Rightarrow\;\alpha_s=\left(\frac{0.113}{1.0535\times1.27}\right)^{1/4}=0.539\;}
 $$
 
-**Standing.** $m_c=1.27$ GeV; the Coulombic contact density is $\lvert\psi(0)\rvert^2=(m_cC_F\alpha_s)^3/(8\pi)$; the
-measured gaps are $113$ MeV and $60$ MeV. No lepton appears: the article never uses a leptonic width, and the density
+**Standing.** $m_c=4.150\times10^{-20}$; the Coulombic contact density is $\lvert\psi(0)\rvert^2=(m_cC_F\alpha_s)^3/(8\pi)$; the
+measured gaps are $3.692\times10^{-21}$ and $1.961\times10^{-21}$. No lepton appears: the article never uses a leptonic width, and the density
 has no leptonic coupling.
 
 ## What the Coefficient Is For
@@ -45,7 +47,8 @@ wavefunction; in the Coulombic wavefunction the second is $\propto(m_c\alpha_s)^
 **The price of the fourth power.** A ten per cent error in $\alpha_s$ moves the gap forty per cent; a ten per cent error
 in $m_c$ moves it ten. The meter is a coupling meter and a poor mass meter.
 
-**The two readings.** Charm gives $\alpha_s=0.539$ at $0.54$ GeV; bottom gives $0.342$ at $1.13$ GeV. The two points
+**The two readings.** Charm gives $\alpha_s=0.539$ at $1.764\times10^{-20}$;
+bottom gives $0.342$ at $3.692\times10^{-20}$. The two points
 lie on the one-loop line with slope $b_0/2\pi=1.432$ to within two per cent, which is the check that the readings are
 one coupling and not two.
 
@@ -55,14 +58,14 @@ scale.
 
 ## The Solutions
 
-**The Coulombic prediction, and its size.** With $\alpha_s(2\ \mathrm{GeV})=0.2672$ the formula gives $6.8$ MeV, sixteen
+**The Coulombic prediction, and its size.** With $\alpha_s(6.535\times10^{-20})=0.2672$ the formula gives $2.222\times10^{-22}$, sixteen
 times below the measured $113$. So the Coulombic wavefunction at that coupling is not the answer, and the discrepancy is
 the confinement's share of the contact density.
 
-**The inversion.** $\alpha_s^4=0.113/(1.0535\times1.27)=0.0845$, so $\alpha_s=0.539$. Running from $2$ GeV:
-$1/0.539-1/0.2672=1.855-3.743=-1.888$, and $-1.888/1.432=-1.318=\ln(2/\mu)$, so $\mu=0.535$ GeV.
+**The inversion.** $\alpha_s^4=3.692\times10^{-21}/(1.0535\times4.150\times10^{-20})=0.0845$, so $\alpha_s=0.539$. Running from $6.535\times10^{-20}$:
+$1/0.539-1/0.2672=1.855-3.743=-1.888$, and $-1.888/1.432=-1.318=\ln(6.535\times10^{20}/\mu)$, so $\mu=1.748\times10^{-20}$.
 
-**The bottom reading.** $\alpha_s^4=0.060/(1.0535\times4.18)=0.0136$, so $\alpha_s=0.342$ and $\mu=1.13$ GeV.
+**The bottom reading.** $\alpha_s^4=1.961\times10^{-21}/(1.0535\times1.366\times10^{-19})=0.0136$, so $\alpha_s=0.342$ and $\mu=3.692\times10^{-20}$.
 
 **The scaling that fails.** Between the two systems the gap ratio is $1.88$ and the naive $1/m^2$ ratio is $10.83$: the
 failure is $5.75$. The mass factor $0.304$ and the coupling factor $(1.576)^4=6.17$ multiply to $1.87$, which is the
@@ -79,7 +82,7 @@ a singlet. So the splitting is a matrix element of the wavefunction at the origi
 that wavefunction.
 
 **The Coulombic wavefunction's number.** For a $1/r$ potential $|\psi(0)|^2=(C_F\alpha_sm/2)^3/\pi$. With
-$C_F\alpha_s=0.356$ and $m_c=1.27$ GeV the bracket is $0.226$ GeV, so the density is $0.0115/\pi=3.67\times10^{-3}\ \mathrm{GeV}^3$. That is the corner's input to the splitting, and it is the only place the corner enters.
+$C_F\alpha_s=0.356$ and $m_c=4.150\times10^{-20}$ the bracket is $7.385\times10^{-21}$, so the density is $4.012\times10^{-61}/\pi=1.280\times10^{-61}$. That is the corner's input to the splitting, and it is the only place the corner enters.
 
 **What the equation refuses.** A splitting computed from the potential alone. The contact term needs the wavefunction
 at a point, the Coulombic wavefunction gives one, and the difference between that and the measured splitting is the
@@ -94,11 +97,11 @@ $10.8$ is a direct reading of the running inside the wavefunction.
 
 **The resolved scaling.** The resolution is $m\alpha_s^4$ rather than $1/m^2$: the extra powers come from the
 wavefunction at the origin, which scales as $(m\alpha_s)^3$, and from the coupling in the operator, which runs. The
-resolved ratio is $1.87$ against the measured $1.9$, which is the article's success and the reason the $1/m^2$
+resolved ratio is $1.87$ against the measured ${1.9}$, which is the article's success and the reason the $1/m^2$
 statement is refused.
 
 **What the applications refuse.** A two-system law from $1/m^2$ alone, and a precision claim: the fourth power and the
-Coulombic wavefunction cap the corner's accuracy at twenty per cent, so $113$ MeV is a corner number and not a
+Coulombic wavefunction cap the corner's accuracy at twenty per cent, so $3.692\times10^{-21}$ is a corner number and not a
 measurement of a coupling.
 
 ## The Chain
@@ -107,12 +110,12 @@ measurement of a coupling.
 $\alpha_s|\psi(0)|^2/m^2$. The Coulombic wavefunction gives $|\psi(0)|^2\propto(m\alpha_s)^3$, so the splitting scales
 as $m\alpha_s^4$: four powers of the coupling, one from the operator and three from the wavefunction.
 
-**The chain's numbers.** For charm the scaling gives $113$ MeV and for bottom $60$ MeV, a ratio $1.9$. The resolved
+**The chain's numbers.** For charm the scaling gives $3.692\times10^{-21}$ and for bottom $1.961\times10^{-21}$, a ratio ${1.9}$. The resolved
 form, $m\alpha_s^4$ with the running coupling at each scale, gives $1.87$, which is the chain's success; the naive
 $1/m^2$ gives $10.8$, which is the chain's failure when a step is skipped.
 
 **What the chain establishes.** A ratio fixed by the number of powers of $\alpha_s$ in the wavefunction, and a
-prediction that the ratio is $1.9$ rather than $10.8$. The article's number is the ratio, and the chain is why it is
+prediction that the ratio is ${1.9}$ rather than $10.8$. The article's number is the ratio, and the chain is why it is
 that number and not another.
 
 ## The Particular Cases
@@ -130,19 +133,20 @@ reading. The refusal is the velocity.
 ## Checks
 
 1. **The coefficient.** $\tfrac49C_F^3=\tfrac49\times\tfrac{64}{27}=\tfrac{256}{243}=1.0535$.
-2. **The Coulombic prediction.** $1.0535\times1.27\times0.2672^4=6.8$ MeV against $113$ MeV: a factor $16.6$.
-3. **The charm inversion.** $\alpha_s=0.0845^{1/4}=0.539$ and $\mu=0.535$ GeV.
-4. **The bottom inversion.** $\alpha_s=0.342$ and $\mu=1.13$ GeV.
+2. **The Coulombic prediction.** $1.0535\times4.150\times10^{-20}\times0.2672^4=2.222\times10^{-22}$ against $3.692\times10^{-21}$: a factor ${16.6}$.
+3. **The charm inversion.** $\alpha_s=0.0845^{1/4}=0.539$ and $\mu=1.748\times10^{-20}$.
+4. **The bottom inversion.** $\alpha_s=0.342$ and $\mu=3.692\times10^{-20}$.
 5. **The scaling's failure.** $10.83/1.883=5.75$.
 6. **The resolution.** $0.3038\times6.17=1.874$ against $1.883$: half a per cent.
 
 ## Summary
 
-The $113$ MeV gap is a corner-only number: it needs the potential, the wavefunction and the two-state description, none
+The $3.692\times10^{-21}$ gap is a corner-only number: it needs the potential, the wavefunction and the two-state description, none
 of which is in the density. In the Coulombic wavefunction it is $1.0535\,m_c\alpha_s^4$, and the measured value gives
-$\alpha_s=0.539$ at $0.54$ GeV; bottom's $60$ MeV gives $0.342$ at $1.13$ GeV.
+$\alpha_s=0.539$ at $1.764\times10^{-20}$;
+bottom's $1.961\times10^{-21}$ gives $0.342$ at $3.692\times10^{-20}$.
 
-The naive $1/m^2$ scaling predicts $10.8$ between the two systems and the observed ratio is $1.9$: the failure is the
+The naive $1/m^2$ scaling predicts $10.8$ between the two systems and the observed ratio is ${1.9}$: the failure is the
 fixed coupling, and $(m_c/m_b)(\alpha_c/\alpha_b)^4=1.87$ is the repair. So the corner's number fails one scaling and
 confirms another, and the one it confirms is the running.
 
@@ -153,8 +157,8 @@ meter reads the coupling at the state's scale, and the reading is capped at twen
 
 | Symbol | Meaning |
 |---|---|
-| $\Delta M$ | the hyperfine gap, $113$ and $60$ MeV |
-| $m_c$, $m_b$ | $1.27$ and $4.18$ GeV |
+| $\Delta M$ | the hyperfine gap, $3.692\times10^{-21}$ and $1.961\times10^{-21}$ |
+| $m_c$, $m_b$ | $4.150\times10^{-20}$ and $1.366\times10^{-19}$ |
 | $c_F$ | the magnetic moment coefficient |
 | $\lvert\psi(0)\rvert^2$ | the contact density |
 | $\alpha_c$, $\alpha_b$ | $0.539$ and $0.342$ |

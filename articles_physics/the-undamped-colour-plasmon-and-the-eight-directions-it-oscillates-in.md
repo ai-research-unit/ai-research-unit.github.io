@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-undamped-colour-plasmon-and-the-eight-directions-it-oscillates-in_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The corner.** Corner 3, the composite, carried to the fluid: first the loop weight is dropped, then the velocity.
@@ -12,8 +14,8 @@ What remains is a classical colour field with a medium, and the medium's collect
 term a plasma gives a gauge field. Its coefficient is the plasma frequency, and the coefficient's colour structure is
 the adjoint's.
 
-**The number it prints.** $\omega_p^2=\tfrac13g_s^2T^2(1+N_f/6)$: at $g_s=1.5$ and $T=200$ MeV,
-$\omega_p^2=0.035\ \mathrm{GeV}^2$ and $\omega_p=187$ MeV. The mode is undamped at this order, and it oscillates in eight
+**The number it prints.** $\omega_p^2=\tfrac13g_s^2T^2(1+N_f/6)$: at $g_s=1.5$ and $T=6.535\times10^{-21}$,
+$\omega_p^2=3.74\times10^{-41}$ and $\omega_p=6.111\times10^{-21}$. The mode is undamped at this order, and it oscillates in eight
 directions, one per generator.
 
 **What it refuses.** It refuses damping at leading order: there is no Landau damping of the uniform colour oscillation
@@ -25,10 +27,10 @@ the expansion that produced it has failed.
 
 $$
 \boxed{\;\omega_p^2=\tfrac13g_s^2T^2\left(1+\tfrac{N_f}{6}\right)
-=0.3333\times2.25\times0.04\times1.1667\ \mathrm{GeV}^2=0.0350\ \mathrm{GeV}^2,\qquad \omega_p=187\ \mathrm{MeV}\;}
+=0.3333\times2.25\times4.271\times10^{-41}\times1.1667=3.737\times10^{-41},\qquad \omega_p=6.111\times10^{-21}\;}
 $$
 
-**Standing.** $T=200$ MeV, $g_s=1.5$, $N_f=3$; the eight directions are $N_c^2-1=8$ with $N_c=3$ imported. The
+**Standing.** $T=6.535\times10^{-21}$, $g_s=1.5$, $N_f=3$; the eight directions are $N_c^2-1=8$ with $N_c=3$ imported. The
 oscillation's amplitude is a vector in the adjoint.
 
 ## From the Element to the Fluid Equations
@@ -59,12 +61,12 @@ first correction and not part of its leading number.
 independent at this order and the amplitude's direction is fixed; at cubic order the direction precesses, which is the
 colour charge's precession appearing in the field.
 
-**The numbers.** $\omega_p=187$ MeV, so the period is $2\pi/\omega_p=33.6\ \mathrm{GeV}^{-1}=6.6$ fm/$c$: one
-oscillation per $6.6$ fm, against interparticle spacings of order $1$ fm.
+**The numbers.** $\omega_p=6.111\times10^{-21}$, so the period is $2\pi/\omega_p=1.636\times10^{20}$: one
+oscillation per $1.629\times10^{20}$, against interparticle spacings of order $2.468\times10^{19}$.
 
 **The temperature dependence.** $\omega_p\propto g_sT$, so the mode's frequency grows with the temperature even as the
-coupling falls. At $T=2$ GeV with $g_s=0.9$, $\omega_p=\sqrt{0.3333\times0.81\times4\times1.1667}=1.12$ GeV: six times
-the $200$ MeV value.
+coupling falls. At $T=6.535\times10^{-20}$ with $g_s=0.9$, $\omega_p=\sqrt{0.3333\times0.81\times4.271\times10^{-39}\times1.1667}=3.660\times10^{-20}$: six times
+the $6.535\times10^{-21}$ value.
 
 **What the solutions refuse.** They refuse a damped mode at this order, refuse eight independent *observable* phases
 (each phase is a gauge-dependent label), and refuse a mode whose frequency is a physical mass: $\omega_p$ is a medium
@@ -77,8 +79,8 @@ branches: a transverse one with $\omega^2=k^2+\omega_p^2/2$ and a longitudinal o
 small $k$. The longitudinal branch is the undamped one at $k=0$: its frequency is $\omega_p/\sqrt3$, and it does not
 decay because the process that would decay it is kinematically forbidden at that momentum.
 
-**The number the branch prints.** With $\omega_p^2=0.0350\ \mathrm{GeV}^2$ the longitudinal frequency is
-$\sqrt{0.0350/3}=\sqrt{0.01167}=0.108$ GeV, and the transverse one at $k=0$ is $\sqrt{0.0175}=0.132$ GeV. The two
+**The number the branch prints.** With $\omega_p^2=3.737\times10^{-41}$ the longitudinal frequency is
+$\sqrt{0.0350/3}=\sqrt{1.246\times10^{-41}}=3.529\times10^{-21}$, and the transverse one at $k=0$ is $\sqrt{1.868\times10^{-41}}=4.32\times10^{-21}$. The two
 differ by a factor $\sqrt{3/2}=1.22$, which is the factor the Debye mass and the plasmon mass carry in any
 hard-thermal-loop calculation.
 
@@ -88,7 +90,7 @@ quotes "the" plasma frequency has chosen one branch without saying which.
 ## The Applications
 
 **Eight directions, one frequency.** The oscillation's amplitude is a vector in the adjoint, so the plasmon has eight
-polarisation states with the same frequency and different colour directions. At $T=200$ MeV and $\omega_p=187$ MeV the
+polarisation states with the same frequency and different colour directions. At $T=6.535\times10^{-21}$ and $\omega_p=6.111\times10^{-21}$ the
 ratio $\omega_p/T=0.94$ is of order one, which is why the plasmon is a leading feature of the plasma and not a
 correction to a gas of free gluons.
 
@@ -126,23 +128,23 @@ quark loops are absent.
 **The zero-temperature case.** $\omega_p\to0$ with $T$: the mode disappears and the corner has no collective
 excitation. The case is the boundary at which the fluid description has nothing to describe.
 
-**The strong-coupling case.** At $g_s=3$, $\omega_p\approx0.37$ GeV at $T=200$ MeV and the expansion parameter
+**The strong-coupling case.** At $g_s=3$, $\omega_p\approx1.209\times10^{-20}$ at $T=6.535\times10^{-21}$ and the expansion parameter
 $g_s^2/(4\pi)=0.72$ is not small; the mode's derivation has failed even though its formula still returns a number.
 
 ## Checks
 
-1. **The frequency's square.** $\tfrac13\times2.25\times0.04\times1.1667=0.0350\ \mathrm{GeV}^2$.
-2. **The frequency.** $\sqrt{0.0350}=0.187$ GeV $=187$ MeV.
-3. **The period.** $2\pi/0.187=33.6\ \mathrm{GeV}^{-1}=6.6$ fm/$c$, or about one oscillation per $6.6$ fm.
+1. **The frequency's square.** $\tfrac13\times2.25\times4.271\times10^{-41}\times1.1667=3.737\times10^{-41}$.
+2. **The frequency.** $\sqrt{3.737\times10^{-41}}=6.111\times10^{-21}$.
+3. **The period.** $2\pi/6.111\times10^{-21}=1.636\times10^{20}$, or about one oscillation per $1.629\times10^{20}$.
 4. **The eight directions.** $N_c^2-1=9-1=8$.
-5. **The pure-glue value.** $0.0350/1.1667=0.0300\ \mathrm{GeV}^2$, so $\omega_p=173$ MeV: a factor $1.08$ below the
+5. **The pure-glue value.** $0.0350/1.1667=3.203\times10^{-41}$, so $\omega_p=5.653\times10^{-21}$: a factor $1.08$ below the
    three-flavour value.
 6. **The damping.** Zero at $k=0$ in the collisionless limit, because no particle has infinite phase velocity.
 
 ## Summary
 
 Corner 3's fluid has one collective mode, the colour plasmon, with $\omega_p^2=\tfrac13g_s^2T^2(1+N_f/6)$. At
-$T=200$ MeV and $g_s=1.5$ it is $187$ MeV, and it is undamped at leading order because the uniform mode has no
+$T=6.535\times10^{-21}$ and $g_s=1.5$ it is $6.111\times10^{-21}$, and it is undamped at leading order because the uniform mode has no
 resonant particles.
 
 The mode oscillates in eight directions, one per generator, and the directions are independent only at the quadratic
@@ -155,9 +157,9 @@ $g_s^2/(4\pi)$ is not small. The formula survives there; the derivation does not
 
 | Symbol | Meaning |
 |---|---|
-| $\omega_p$ | the plasma frequency, $187$ MeV |
-| $g_s$ | $1.5$ at $T=200$ MeV |
-| $T$ | the temperature, $200$ MeV |
+| $\omega_p$ | the plasma frequency, $6.111\times10^{-21}$ |
+| $g_s$ | $1.5$ at $T=6.535\times10^{-21}$ |
+| $T$ | the temperature, $6.535\times10^{-21}$ |
 | $N_f$ | $3$ |
 | $A^a_\mu$ | the colour field, eight components |
 | $k$ | the mode's momentum, zero here |

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-excitation-ladder-theory-of-flavour_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 *Ledger note.* Every mass, lifetime and ratio in this article is measured data, transcribed from the Particle Data Group and marked as data where it is used. No coupling statement is made here; the corpus's single scale-bearing coupling statement lives in [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html). What is tested is exact arithmetic on measured numbers, and the verdicts are stated as verdicts.
 
 ## Introduction
@@ -110,7 +112,7 @@ $$
 Q=\frac{1+\rho_2+\rho_3}{\left(1+\sqrt{\rho_2}+\sqrt{\rho_3}\right)^{2}}=\frac{2}{3}.
 $$
 
-With the PDG masses $m_e=9.109\,383\,702\times10^{-31}\ \mathrm{kg}$, $m_\mu=1.883\,531\,627\times10^{-28}\ \mathrm{kg}$ and $m_\tau=3.167\,540\,662\times10^{-27}\ \mathrm{kg}$ (the conversion is $1\ \mathrm{MeV}=1.782\,661\,921\times10^{-30}\ \mathrm{kg}$), the two ratios, their roots and the ratio are
+With the PDG masses $m_e=1.669758\times10^{-23}$, $m_\mu=3.452530\times10^{-21}$ and $m_\tau=5.806131\times10^{-20}$ (the masses are in the Planck mass unit), the two ratios, their roots and the ratio are
 
 | quantity | value |
 |---|---|
@@ -157,9 +159,9 @@ The bounds agree, and they agree on three:
 | bound | value | what it constrains |
 |---|---|---|
 | $Z$ invisible width | $N_{\xi_{\mathrm{neu}}}=2.984\pm0.008$ | light neutrinos with standard couplings |
-| big-bang nucleosynthesis | $N_{\mathrm{eff}}\approx3$ at $1.16\times10^{13}$ K | rungs light and coupled at $1.16\times10^{13}$ K |
+| big-bang nucleosynthesis | $N_{\mathrm{eff}}\approx3$ at $3.266\times10^{-20}$ | rungs light and coupled at $3.266\times10^{-20}$ |
 | $H\to gg$, $H\to\gamma\gamma$ | matches three | families at any mass |
-| direct search | none below about $1\ \mathrm{TeV}$ | new charged or non-singlet states |
+| direct search | none below about $3.3\times10^{-17}$ | new charged or non-singlet states |
 
 A fourth family is excluded at any mass and not only at low mass, because it does not decouple: the Yukawa grows with the mass, so its contribution to $H\to gg$ and $H\to\gamma\gamma$ approaches a constant, and the measured Higgs rates match three.
 
@@ -177,20 +179,20 @@ so the upper rungs are rare when the bath is cold and common when it is hot. For
 
 | $T$ | $n_{\imath}/n_e$ | $n_\tau/n_e$ |
 |---|---|---|
-| $2.32\times10^{10}$ K | $0$ | $0$ |
-| $5.80\times10^{11}$ K | $0.122$ | $3.7\times10^{-16}$ |
-| $1.16\times10^{12}$ K | $0.349$ | $1.9\times10^{-8}$ |
-| $1.76\times10^{12}$ K | $0.501$ | $8.4\times10^{-6}$ |
-| $5.80\times10^{12}$ K | $0.810$ | $2.9\times10^{-2}$ |
-| $1.16\times10^{13}$ K | $0.900$ | $0.169$ |
-| $2.97\times10^{13}$ K | $0.960$ | $0.500$ |
-| $1.16\times10^{14}$ K | $0.990$ | $0.837$ |
+| $6.533\times10^{-23}$ | $0$ | $0$ |
+| $1.633\times10^{-21}$ | $0.122$ | $3.7\times10^{-16}$ |
+| $3.266\times10^{-21}$ | $0.349$ | $1.9\times10^{-8}$ |
+| $4.956\times10^{-21}$ | $0.501$ | $8.4\times10^{-6}$ |
+| $1.633\times10^{-20}$ | $0.810$ | $2.9\times10^{-2}$ |
+| $3.266\times10^{-20}$ | $0.900$ | $0.169$ |
+| $8.363\times10^{-20}$ | $0.960$ | $0.500$ |
+| $3.266\times10^{-19}$ | $0.990$ | $0.837$ |
 
 Heavy rungs are rare and hot baths light them. That is not a hypothesis but the measured thermal history of the universe in inverse mass order: cooling removes the heavy rungs first.
 
 Two corrections keep the reading honest. The ratio approaches parity and never passes it, so the bath stops penalising a heavy rung without ever favouring it. And detailed balance forbids accumulation, since the same agitation that builds a rung destroys it; exceeding equilibrium needs a conserved charge, a chemical potential, or a departure from equilibrium, and all three are compatible with a rung that is an elementary field.
 
-One thing temperature cannot do is change the count. At every temperature above $2.32\times10^{10}$ K there are three generations. Temperature decides how many rungs are lit, never how many exist.
+One thing temperature cannot do is change the count. At every temperature above $6.533\times10^{-23}$ there are three generations. Temperature decides how many rungs are lit, never how many exist.
 
 ## What the Theory Owes
 
@@ -234,7 +236,7 @@ $$
 \sigma=\sigma_{\mathrm{QED}}\left(1+O\!\left(\frac{s}{\Lambda^{2}}\right)\right),
 $$
 
-and present data put $\Lambda>10\ \mathrm{TeV}$. Continued absence of such a signal pushes the structure out of reach and leaves the theory indistinguishable from three fields with three masses.
+and present data put $\Lambda>3.3\times10^{-16}$. Continued absence of such a signal pushes the structure out of reach and leaves the theory indistinguishable from three fields with three masses.
 
 ## Checks
 
@@ -251,8 +253,8 @@ Every number below was recomputed from the measured masses before it was written
 | the step ratio as a phase | $\frac{\sqrt3}{2}\cot\delta-\frac12$ at the fitted $\delta$ | $3.332\,62$; $10/3$ needs $\delta=12.7305^{\circ}$ |
 | equal steps, if the ladder were an equal-spacing tower | $2\sqrt{\rho_2}-\sqrt{\rho_1}$ against $\sqrt{\rho_3}$ | $27.76$ against $58.97$ |
 | the logarithmic steps | $\ln 206.77$, $\ln 16.82$ | $5.332$, $2.823$ |
-| the thermal ratio at $1.76\times10^{12}$ K | $e^{-(m_\mu-m_e)c^2/k_BT}$ | $0.501$ |
-| the thermal ratio at $2.97\times10^{13}$ K | $e^{-(m_\tau-m_e)c^2/k_BT}$ | $0.500$ |
+| the thermal ratio at $4.956\times10^{-21}$ | $e^{-(m_\mu-m_e)c^2/k_BT}$ | $0.501$ |
+| the thermal ratio at $8.363\times10^{-20}$ | $e^{-(m_\tau-m_e)c^2/k_BT}$ | $0.500$ |
 | the width ratio against the fifth power | $1.3486\times10^{6}$ against $1.3451\times10^{6}$ | agrees to 0.26 per cent |
 | Koide's ratio | $(1+206.768\,28+3477.228\,28)/(1+14.379\,44+58.968\,03)^{2}$ | $0.666\,660\,51$ against $2/3$ |
 | Koide's spread | $\sigma/\mu$ from $\sqrt{\rho_i}$ | $0.999\,990\,8$ |

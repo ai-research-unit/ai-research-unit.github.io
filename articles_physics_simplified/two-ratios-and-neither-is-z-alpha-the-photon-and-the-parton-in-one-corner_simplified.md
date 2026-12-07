@@ -3,7 +3,9 @@
 ----> <a href="../articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 4, coordinate $\varepsilon=\lambda/(2\pi L)\to0$, has two ratios: the coupling weight $\alpha_s/\pi=3.75\times10^{-2}$ and the resolution $\varepsilon=0.628/(2\pi\times5.07)=0.0197$ for a $10$ GeV probe on a $1$ fm target. Neither is $Z\alpha$: the density has no electromagnetic coupling, so the photon is the probe and never a parton.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** Corner 4, coordinate $\varepsilon=\lambda/(2\pi L)\to0$, has two ratios: the coupling weight $\alpha_s/\pi=3.75\times10^{-2}$ and the resolution $\varepsilon=3.059\times10^{18}/(2\pi\times2.469\times10^{19})=0.0197$ for a $3.268\times10^{-19}$ probe on a $2.468\times10^{19}$ target. Neither is $Z\alpha$: the density has no electromagnetic coupling, so the photon is the probe and never a parton.
 
 $$
 \boxed{\;\frac{\alpha_s}{\pi}=3.75\times10^{-2},\qquad
@@ -17,7 +19,7 @@ $$
 | corner | 4, the short-wavelength limit |
 | coordinate | $\varepsilon=\lambda/(2\pi L)\to0$ |
 | term exploited | the bilinear's probe coupling, replaced by an eikonal phase |
-| number printed | $3.75\times10^{-2}$ and $0.0197$, crossing at $Q=16.5$ GeV |
+| number printed | $3.75\times10^{-2}$ and $0.0197$, crossing at $Q=5.392\times10^{-19}$ |
 | refused | $Z\alpha$, the photon as a parton, conflating the ratios |
 
 ## The Load-Bearing Ideas
@@ -35,13 +37,16 @@ $\varepsilon=\lambda/(2\pi L)$ is the resolution, a property of probe and target
 $Z\alpha$ is a charge number times the electromagnetic coupling; the density has neither. The photon is the probe, appearing in initial and final states and never inside the density.
 
 ### 5. The numbers
-$0.1179/3.1416=3.753\times10^{-2}$; $\lambda=2\pi/10=0.628\ \mathrm{GeV}^{-1}$; $L=5.068\ \mathrm{GeV}^{-1}$; $\varepsilon=0.628/(31.86)=0.0197$.
+$0.1179/3.1416=3.753\times10^{-2}$; $\lambda=1/3.268\times10^{-19}=3.060\times10^{18}$; $L=2.468\times10^{19}$; $\varepsilon=3.059\times10^{18}/(1.551\times10^{20})=0.0197$.
 
 ### 6. The hierarchy and the crossing
-$\varepsilon$ is half the coupling weight at $Q=10$ GeV. They are equal at $QL=83.7$, i.e. $Q=16.5$ GeV for $L=1$ fm.
+$\varepsilon$ is half the coupling weight at $Q=3.268\times10^{-19}$.
+They are equal at $QL=83.7$,
+i.e. $Q=5.392\times10^{-19}$ for
+$L=2.468\times10^{19}$.
 
 ### 7. Which expansion is slower
-Below $16.5$ GeV the resolution converges faster; above it the coupling weight is the bottleneck. The corner's expansion parameter changes identity with the energy.
+Below $5.392\times10^{-19}$ the resolution converges faster; above it the coupling weight is the bottleneck. The corner's expansion parameter changes identity with the energy.
 
 ### 8. What the corner refuses
 $Z\alpha$, the photon as a constituent, and the conflation of a coupling weight with a resolution.
@@ -49,9 +54,9 @@ $Z\alpha$, the photon as a constituent, and the conflation of a coupling weight 
 ## Five-Sentence Summary
 
 1. Corner 4 has two ratios: the coupling weight and the resolution.
-2. At $10$ GeV on a $1$ fm target they are $3.75\times10^{-2}$ and $0.0197$.
+2. At $3.268\times10^{-19}$ on a $2.468\times10^{19}$ target they are $3.75\times10^{-2}$ and $0.0197$.
 3. Neither contains $Z$, because the density has no electromagnetic coupling.
-4. They cross at $Q=16.5$ GeV, and the bottleneck's identity changes there.
+4. They cross at $Q=5.392\times10^{-19}$, and the bottleneck's identity changes there.
 5. The corner refuses $Z\alpha$, the photon as a parton, and the conflation.
 
 ## One-Sentence Version

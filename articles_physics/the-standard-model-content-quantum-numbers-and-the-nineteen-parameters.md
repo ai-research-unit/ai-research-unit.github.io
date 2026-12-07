@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The claim.** The Standard Model is a short list of objects and a short list of numbers. This article prints both. It prints the symmetry group, the fifteen Weyl fields of one generation with their quantum numbers, the twelve connections, the scalar doublet, and the nineteen parameters with the value and the scheme of each. It derives nothing, and it decides nothing on behalf of the model.
@@ -189,27 +191,36 @@ The three Goldstone fields are the two real components of $\omicron_{\mathrm{hgs
 
 | # | Symbol | Description | Value | Scheme or scale |
 |---|---|---|---|---|
-| 1 | $m_e$ | electron mass | $9.11\times10^{-31}\ \mathrm{kg}$ | — |
-| 2 | $m_\mu$ | muon mass | $1.884\times10^{-28}\ \mathrm{kg}$ | — |
-| 3 | $m_\tau$ | tau mass | $3.168\times10^{-27}\ \mathrm{kg}$ | — |
-| 4 | $m_u$ | up quark mass | $3.85\times10^{-30}\ \mathrm{kg}$ | $\overline{\mathrm{MS}}$, $\mu=2\ \mathrm{GeV}$ |
-| 5 | $m_d$ | down quark mass | $8.33\times10^{-30}\ \mathrm{kg}$ | $\overline{\mathrm{MS}}$, $\mu=2\ \mathrm{GeV}$ |
-| 6 | $m_s$ | strange quark mass | $1.67\times10^{-28}\ \mathrm{kg}$ | $\overline{\mathrm{MS}}$, $\mu=2\ \mathrm{GeV}$ |
-| 7 | $m_c$ | charm quark mass | $2.26\times10^{-27}\ \mathrm{kg}$ | $\overline{\mathrm{MS}}$, $\mu=m_c$ |
-| 8 | $m_b$ | bottom quark mass | $7.45\times10^{-27}\ \mathrm{kg}$ | $\overline{\mathrm{MS}}$, $\mu=m_b$ |
-| 9 | $m_t$ | top quark mass | $3.0785\times10^{-25}\ \mathrm{kg}$ | on shell, direct measurement |
+| 1 | $m_e$ | electron mass | $1.6699\times10^{-23}$ | — |
+| 2 | $m_\mu$ | muon mass | $3.4534\times10^{-21}$ | — |
+| 3 | $m_\tau$ | tau mass | $5.8070\times10^{-20}$ | — |
+| 4 | $m_u$ | up quark mass | $7.0571\times10^{-23}$ | $\overline{\mathrm{MS}}$, $\mu=6.535\times10^{-20}$ |
+| 5 | $m_d$ | down quark mass | $1.5270\times10^{-22}$ | $\overline{\mathrm{MS}}$, $\mu=6.535\times10^{-20}$ |
+| 6 | $m_s$ | strange quark mass | $3.0611\times10^{-21}$ | $\overline{\mathrm{MS}}$, $\mu=6.535\times10^{-20}$ |
+| 7 | $m_c$ | charm quark mass | $4.1426\times10^{-20}$ | $\overline{\mathrm{MS}}$, $\mu=m_c$ |
+| 8 | $m_b$ | bottom quark mass | $1.3656\times10^{-19}$ | $\overline{\mathrm{MS}}$, $\mu=m_b$ |
+| 9 | $m_t$ | top quark mass | $5.6429\times10^{-18}$ | on shell, direct measurement |
 | 10 | $\theta_{12}$ | CKM angle | $13.0^\circ$ | global fit |
 | 11 | $\theta_{23}$ | CKM angle | $2.4^\circ$ | global fit |
 | 12 | $\theta_{13}$ | CKM angle | $0.2^\circ$ | global fit |
-| 13 | $\delta$ | CKM phase | $\simeq1.14$ rad, $65^\circ$ | global fit |
+| 13 | $\delta$ | CKM phase | $\simeq65^\circ$ | global fit |
 | 14 | $g_{\mathrm Y}$ | hypercharge coupling | $0.3574$ | $\overline{\mathrm{MS}}$, $\mu=M_Z$ |
 | 15 | $g$ | weak coupling | $0.6517$ | $\overline{\mathrm{MS}}$, $\mu=M_Z$ |
 | 16 | $g_s$ | strong coupling | $1.221$ | $\overline{\mathrm{MS}}$, $\mu=M_Z$ |
 | 17 | $\theta_{\mathrm{QCD}}$ | QCD vacuum angle | $\lvert\theta_{\mathrm{QCD}}\rvert<10^{-10}$ | — |
-| 18 | $v$ | Higgs vacuum expectation value | $4.3893\times10^{-25}\ \mathrm{kg}$ | fixed by $G_F$ at tree level |
-| 19 | $M_H$ | Higgs mass | $2.2299\times10^{-25}\ \mathrm{kg}$ | — |
+| $\mathrm{18}$ | $v$ | Higgs vacuum expectation value | $8.0458\times10^{-18}$ | fixed by $G_F$ at tree level |
+| $\mathrm{19}$ | $M_H$ | Higgs mass | $4.0874\times10^{-18}$ | — |
 
-**The vintage of the values.** A measured number drifts as its average improves, so the table carries one date. The nine fermion masses, the three angles and the phase are the central values of the **PDG 2022** averages, which is the edition the rest of the series quotes: the light quark masses carry uncertainties of order $10\%$ for $u$ and $d$, about $1\%$ for $s$, and below $1\%$ for $c$ and $b$; the top mass is the direct-measurement average, $172.69\pm5.3\times10^{-28}\ \mathrm{kg}$, which is the on-shell quantity and not the $\overline{\mathrm{MS}}$ mass $m_t(m_t)\approx2.91\times10^{-25}\ \mathrm{kg}$. A later edition moves these by a fraction of a standard deviation — the 2024 averages give $172.57\pm5.2\times10^{-28}\ \mathrm{kg}$ and $m_d=8.38\times10^{-30}\ \mathrm{kg}$ — and no claim in this article depends on the difference. The two scalar entries are the exception, and each is exceptional in its own way. $v$ is not a measurement at all: it is $\left(\sqrt2\,G_F\right)^{-1/2}=4.38926\times10^{-25}\ \mathrm{kg}$, a derived quantity, which is why its scheme cell says so rather than naming an edition. $M_H=2.2299\times10^{-25}\ \mathrm{kg}$ is the 2015 ATLAS+CMS run-1 combination; the 2022 edition carries $125.25\pm0.17$, a shift of $2.9\times10^{-28}\ \mathrm{kg}$ or $0.9\sigma$, and the corpus keeps the older central value because [The Landau Pole, Triviality and Vacuum Stability](the-landau-pole-triviality-and-vacuum-stability.html) states its metastability margin as $2.48\times10^{-27}\ \mathrm{kg}$ against $\sigma=0.30$, a number quoted in two articles that a new central value would force one to recompute. The rule the corpus keeps is the one that matters: one table, one vintage, and the vintage printed beside it.
+**The vintage of the values.** A measured number drifts as its average improves, so the table carries one date. The nine fermion masses, the three angles and the phase are the central values of the **PDG 2022** averages, which is the edition the rest of the series quotes: the light quark masses carry uncertainties of order $10\%$ for $u$ and $d$, about $1\%$ for $s$, and below $1\%$ for $c$ and $b$;
+the top mass is the direct-measurement average, $5.643\times10^{-18}\pm9.715\times10^{-21}$, which is the on-shell quantity and not the $\overline{\mathrm{MS}}$ mass $m_t(m_t)\approx5.334\times10^{-18}$.
+A later edition moves these by a fraction of a standard deviation — the 2024 averages
+give $5.639\times10^{-18}\pm9.532\times10^{-21}$ and $m_d=1.5361\times10^{-22}$ — and no claim in this article depends on the difference.
+The two scalar entries are the exception, and each is exceptional in its own way.
+$v$ is not a measurement at all: it is $\left(\sqrt2\,G_F\right)^{-1/2}=8.0451\times10^{-18}$, a derived quantity, which is why its scheme cell says so rather than naming an edition.
+$M_H=4.0874\times10^{-18}$
+is the 2015 ATLAS+CMS run-1 combination; the 2022 edition carries
+$4.093\times10^{-18}\pm5.555\times10^{-21}$, a shift of $5.316\times10^{-21}$ or $0.9\sigma$, and the corpus keeps the older central value because [The Landau Pole, Triviality and Vacuum Stability](the-landau-pole-triviality-and-vacuum-stability.html) states its metastability margin as $4.546\times10^{-20}$ against $\sigma=0.30$, a number quoted in two articles that a new central value would force one to recompute.
+The rule the corpus keeps is the one that matters: one table, one vintage, and the vintage printed beside it.
 
 **The count by sector.** The list is exhaustive by sector, and the sectors add up:
 
@@ -226,9 +237,9 @@ The six entries sum to $9+4+3+1+1+1=19$.
 
 **The four of the mixing.** The four is a computation and not a convention. A $3\times3$ unitary matrix carries nine real parameters, three angles and six phases. Rephasing the quark fields absorbs $2N-1=5$ phases for $N=3$, leaving three angles and one phase. The count $9-5=4$ is the reason the phase is a parameter of the model and not a choice of basis.
 
-**Why the values are scheme-dependent.** The couplings run and the quark masses run, and the table mixes three conventions by necessity. The three connection couplings are quoted at $\mu=M_Z$ in the $\overline{\mathrm{MS}}$ scheme; the light quarks $u$, $d$ and $s$ at $\mu=2\ \mathrm{GeV}$, because below the charm threshold that is where the lattice and sum-rule determinations live; the charm and bottom at their own mass, $\mu=m_c$ and $\mu=m_b$, because that is the scale at which their running stops being large; and the top on shell, because it decays before it hadronises and its mass is measured from the decay products. A reader who compares any of these with a table computed in another scheme will find a different number, and the difference for the top is the largest in the list: $1.6\times10^{-26}\ \mathrm{kg}$ between the on-shell value and $m_t(m_t)$. The three couplings satisfy the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ and $\alpha_s=g_s^2/4\pi$; recomputing them from the table gives $e=0.313$ and $\alpha_s=0.1186$, so the table is internally consistent with $\alpha(M_Z)^{-1}=127.95$ and $\alpha_s(M_Z)=0.1179$ to the accuracy of the rounding.
+**Why the values are scheme-dependent.** The couplings run and the quark masses run, and the table mixes three conventions by necessity. The three connection couplings are quoted at $\mu=M_Z$ in the $\overline{\mathrm{MS}}$ scheme; the light quarks $u$, $d$ and $s$ at $\mu=6.535\times10^{-20}$, because below the charm threshold that is where the lattice and sum-rule determinations live; the charm and bottom at their own mass, $\mu=m_c$ and $\mu=m_b$, because that is the scale at which their running stops being large; and the top on shell, because it decays before it hadronises and its mass is measured from the decay products. A reader who compares any of these with a table computed in another scheme will find a different number, and the difference for the top is the largest in the list: $2.933\times10^{-19}$ between the on-shell value and $m_t(m_t)$. The three couplings satisfy the tree-level relations $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ and $\alpha_s=g_s^2/4\pi$; recomputing them from the table gives $e=0.313$ and $\alpha_s=0.1186$, so the table is internally consistent with $\alpha(M_Z)^{-1}=127.95$ and $\alpha_s(M_Z)=0.1179$ to the accuracy of the rounding.
 
-**One worked use of the count.** The two mass formulas $M_W=\tfrac12 gv$ and $M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v$ are not parameters: they follow from entries 14, 15 and 18. Recomputing them from the table gives $M_W=1.430\times10^{-25}\ \mathrm{kg}$ and $M_Z=1.631\times10^{-25}\ \mathrm{kg}$, against the measured $1.4329\times10^{-25}$ and $1.62557\times10^{-25}\ \mathrm{kg}$. The two are computed from the unrounded couplings behind entries 14 and 15, $g=0.65174$ and $g_{\mathrm Y}=0.35742$, since multiplying the four-digit entries by $v/2$ moves the second decimal and nothing else. The residual is the radiative correction, which is not a parameter either. This is what a parameter count is for: it says which numbers are inputs and which are consequences, and the two masses are consequences.
+**One worked use of the count.** The two mass formulas $M_W=\tfrac12 gv$ and $M_Z=\tfrac12\sqrt{g^2+g_{\mathrm Y}^2}\,v$ are not parameters: they follow from entries fourteen, fifteen and eighteen. Recomputing them from the table gives $M_W=2.6214\times10^{-18}$ and $M_Z=2.9898\times10^{-18}$, against the measured value $2.6263\times10^{-18}$ and $2.9798\times10^{-18}$. The two are computed from the unrounded couplings behind entries 14 and 15, $g=0.65174$ and $g_{\mathrm Y}=0.35742$, since multiplying the four-digit entries by $v/2$ moves the second decimal and nothing else. The residual is the radiative correction, which is not a parameter either. This is what a parameter count is for: it says which numbers are inputs and which are consequences, and the two masses are consequences.
 
 ## What the Count Leaves Out
 
@@ -258,7 +269,7 @@ The Standard Model is the connection theory of $SU(3)_c\times SU(2)_L\times \mat
 
 The charge is not independent of the three labels. It is $Ϙ=Y+T_3$, and the table reproduces the seven observed charges from the five hypercharges. The five are constrained, not chosen: the four anomaly conditions, with the triplet condition and the weak condition and the gravitational condition linear and the cubic condition cubic, reduce through $Y_Q=\tfrac12(Y_u+Y_d)$, $Y_L=-\tfrac32(Y_u+Y_d)$ and $Y_e=-3(Y_u+Y_d)$ to the single equation $Y_u^3+Y_d^3=7(Y_u+Y_d)^3$, whose solutions form three rays, of which one carries the observed charges and one is excluded because it gives quark charges of $\pm\tfrac12$. The conditions were recomputed in exact rational arithmetic and vanish identically on the observed assignment; the overall scale is the normalisation and is fixed by the measured electron charge, not by the algebra.
 
-The model's free content is nineteen numbers: nine fermion masses, four mixing parameters, three connection couplings, the QCD vacuum angle, the electroweak scale and the Higgs mass. The four of the mixing is $9-5$, the nine parameters of a $3\times3$ unitary matrix less the five phases that field rephasings absorb. The values are scheme- and scale-dependent, and the table quotes each with its scheme. The two boson masses are not among them; they follow from $g$, $g_{\mathrm Y}$ and $v$ at tree level, and the computed $1.431\times10^{-25}\ \mathrm{kg}$ and $1.631\times10^{-25}\ \mathrm{kg}$ sit against the measured $1.4329\times10^{-25}$ and $1.62557\times10^{-25}\ \mathrm{kg}$, with the residual difference a question of scheme and of the one-loop correction, which [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) works through rather than asserts. The neutrino masses, the axion and the three discrete inputs lie outside the count, and each extension has its own price.
+The model's free content is nineteen numbers: nine fermion masses, four mixing parameters, three connection couplings, the QCD vacuum angle, the electroweak scale and the Higgs mass. The four of the mixing is $9-5$, the nine parameters of a $3\times3$ unitary matrix less the five phases that field rephasings absorb. The values are scheme- and scale-dependent, and the table quotes each with its scheme. The two boson masses are not among them; they follow from $g$, $g_{\mathrm Y}$ and $v$ at tree level, and the computed $2.6232\times10^{-18}$ and $2.9898\times10^{-18}$ sit against the measured value $2.6263\times10^{-18}$ and $2.9798\times10^{-18}$, with the residual difference a question of scheme and of the one-loop correction, which [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) works through rather than asserts. The neutrino masses, the axion and the three discrete inputs lie outside the count, and each extension has its own price.
 
 The framework fixes none of the nineteen. Its own parameters — the charge $ϙ$, the mass $m$, the constant $\nu_m$ — are a different list, equally free; Varlamov's mass formula fixes ratios only, normalised to the electron, and no scale. The table therefore has a second use beside its first: it is the checklist against which any biquaternionic construction of the sector would be measured, and the count of what it leaves open is the count of what such a construction would have to close.
 

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-threshold-scales_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The chain has two scales. Which is measured, which is bounded — and what kind of statement would turn a bound into a value?
@@ -63,28 +65,28 @@ Three readings, each of which the corpus needs stated somewhere.
 
 **It is not the electroweak force either.** Above $M_{\mathrm{VR}}$ there is no $\mathrm{SU}(2)_L$ and no separate hypercharge; those are assembled at and below the restructuring, not before it.
 
-**A temperature below $M_{\mathrm{VR}}$ is outside the primordial phase, however high it sounds.** At $T=1$ TeV the universe is a factor $250$ below the restructuring in temperature, so the primordial force has long since broken; what is operative is colour and the electroweak force. The primordial force is the operative force only for $T\gtrsim M_{\mathrm{VR}}$, and $M_{\mathrm{VR}}$ is bounded below by the kaon null result, not measured.
+**A temperature below $M_{\mathrm{VR}}$ is outside the primordial phase, however high it sounds.** At $T=3.3\times10^{-17}$ the universe is a factor $2.5\times10^{2}$ below the restructuring in temperature, so the primordial force has long since broken; what is operative is colour and the electroweak force. The primordial force is the operative force only for $T\gtrsim M_{\mathrm{VR}}$, and $M_{\mathrm{VR}}$ is bounded below by the kaon null result, not measured.
 
-## The Ladder, in TeV
+## The Ladder, in Planck Units
 
 One table, one unit, descending. Every scale the model has, with what fixes it and what sits there.
 
 | scale | value | what fixes it | group at that scale | what is heavy |
 | --- | --- | --- | --- | --- |
-| $M_{\mathrm{P}}$ | $1.2\times10^{16}$ TeV | — | $\mathrm{SU}(4)$ | nothing: sixteen scalars at $\mu_{\Xi}$, fifteen vectors massless |
-| $M_{\mathrm{VR}}$ | $2.5\times10^{2}$ TeV | $\alpha_4=\alpha_s$ | $\mathrm{SU}(4)\to3\text{-}2\text{-}2\text{-}1$ at the point; $3\text{-}2\text{-}1$ below | the breaking; no width |
-| $M_{X}$ | $2.33\times10^{2}$ TeV | $4g_4v_C$ | $3\text{-}2\text{-}1$ | the six vectors |
-| $v_{C}$ | $6.8\times10^{1}$ TeV | $M_X/(4g_4)$ | $3\text{-}2\text{-}1$ | the condensate's magnitude |
-| $M_{W}$ | $8.0\times10^{-2}$ TeV | measured | $3\text{-}2\text{-}1$ at the scale; $3\text{-}1_{\mathrm{em}}$ below | $W$, $Z$ |
-| $\Lambda_{\mathrm{QCD}}$ | $3\times10^{-4}$ TeV | measured | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ | confinement |
+| $M_{\mathrm{P}}$ | $0.3921$ | — | $\mathrm{SU}(4)$ | nothing: sixteen scalars at $\mu_{\Xi}$, fifteen vectors massless |
+| $M_{\mathrm{VR}}$ | $8.169\times10^{-15}$ | $\alpha_4=\alpha_s$ | $\mathrm{SU}(4)\to3\text{-}2\text{-}2\text{-}1$ at the point; $3\text{-}2\text{-}1$ below | the breaking; no width |
+| $M_{X}$ | $7.614\times10^{-15}$ | $4g_4v_C$ | $3\text{-}2\text{-}1$ | the six vectors |
+| $v_{C}$ | $2.222\times10^{-15}$ | $M_X/(4g_4)$ | $3\text{-}2\text{-}1$ | the condensate's magnitude |
+| $M_{W}$ | $2.614\times10^{-18}$ | measured | $3\text{-}2\text{-}1$ at the scale; $3\text{-}1_{\mathrm{em}}$ below | $W$, $Z$ |
+| $\Lambda_{\mathrm{QCD}}$ | $9.803\times10^{-21}$ | measured | $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ | confinement |
 
 Three statements the table carries, and each is a correction of a reading that is easy to make.
 
 **The order is descending and the middle three are one order.** $M_{\mathrm{VR}}$, $M_X$ and $v_C$ are all within a factor of $3.7$ of each other, which is why the corpus's prose can treat them as one scale; they are not one scale, and the factor between the last two is $4g_4=3.41$, which is the one the mass relation carries.
 
-**The sextet sits below the matching scale.** $M_X=233$ TeV against $M_{\mathrm{VR}}=250$ TeV. That is the ordinary case — a condensate whose vectors are lighter than the scale at which the coupling was matched — and it is not a contradiction. It does mean the sextet's own coupling is evaluated slightly below its matching point.
+**The sextet sits below the matching scale.** $M_X=7.614\times10^{-15}$ against $M_{\mathrm{VR}}=8.169\times10^{-15}$. That is the ordinary case — a condensate whose vectors are lighter than the scale at which the coupling was matched — and it is not a contradiction. It does mean the sextet's own coupling is evaluated slightly below its matching point.
 
-**The one tension, stated as a coefficient.** With $g_4=0.854$ the kaon gives $M_X>271\,C$ TeV, $C$ the generation mixing. Unit mixing is $271$ TeV; the adopted $233$ TeV is $C=0.86$, and the round $250$ TeV is $C=0.92$. The corpus's point is therefore inside the bound at $C=0.86$ and outside it at $C=1$ — one formula at two values of a coefficient the corpus does not compute, not three competing floors.
+**The one tension, stated as a coefficient.** With $g_4=0.854$ the kaon gives $M_X>8.855\times10^{-15}\,C$, $C$ the generation mixing. Unit mixing is $8.855\times10^{-15}$; the adopted $7.614\times10^{-15}$ is $C=0.86$, and the round $8.169\times10^{-15}$ is $C=0.92$. The corpus's point is therefore inside the bound at $C=0.86$ and outside it at $C=1$ — one formula at two values of a coefficient the corpus does not compute, not three competing floors.
 
 ## $M_W$: Measured
 
@@ -102,13 +104,13 @@ A tree-level flavour-changing decay is the whole bound.
 
 **3.1 The process.** $K_L\to\mu e$, mediated at tree level by a leptoquark: $s\bar d\to X\to\mu\bar e$. It is flavour-changing, neutral-current, and loop-free, so it is suppressed only by $1/M_X^{2}$ and not by a loop factor as well.
 
-**3.2 The number.** The measured null result converts to $M_X\gtrsim250\ \mathrm{TeV}$ when the generation matrix is taken of order one, with a coefficient uncertain by a factor of a few. The corpus states the number and its band; this article does not restate the arithmetic.
+**3.2 The number.** The measured null result converts to $M_X\gtrsim8.169\times10^{-15}$ when the generation matrix is taken of order one, with a coefficient uncertain by a factor of a few. The corpus states the number and its band; this article does not restate the arithmetic.
 
 3.3 Why a tree-level process and not a precision observable. A precision observable is sensitive to $M_{\mathrm{VR}}$ through loop corrections suppressed by $1/M_{\mathrm{VR}}^{2}$ and by a loop factor. The flavour-changing decay has the same $1/M_{\mathrm{VR}}^{2}$ and no loop factor, so it wins by the size of the loop. That is why one rare decay sets the scale and the electroweak precision data do not.
 
 3.4 What the bound is not. It is not a measurement of $M_{\mathrm{VR}}$, and it is not a prediction. It is a floor, it can be evaded by generation-dependent couplings, and the corpus says the evasion would be a modification of the frame rather than of the chain.
 
-3.5 The stronger bound that may or may not apply. If the scalar sector contains a triplet coupling to two quarks, a diquark, then proton decay bounds that scalar at $M_\Sigma\gtrsim9.99\times10^{11}\ \mathrm{TeV}$ — about ten orders above the leptoquark bound. The minimal content has no such scalar, so in the minimal content the weaker bound stands alone.
+3.5 The stronger bound that may or may not apply. If the scalar sector contains a triplet coupling to two quarks, a diquark, then proton decay bounds that scalar at $M_\Sigma\gtrsim3.264\times10^{-5}$ — about ten orders above the leptoquark bound. The minimal content has no such scalar, so in the minimal content the weaker bound stands alone.
 
 ## Why There Is One Restructuring and Not Two
 
@@ -132,7 +134,7 @@ Four routes, in order of strength.
 
 **6.4 A second scalar.** A second field with a vacuum of its own splits the restructuring into two thresholds and gives a scale where there was one. It fixes nothing by itself, but it makes the two separately boundable — and it changes the running, which is the point of §*The Tension*.
 
-6.5 What none of them does. None of them removes the hierarchy problem. A scale fixed at $62\ \mathrm{TeV}$ by a rare decay and an electroweak scale at $62\ \mathrm{eV}$ is a ratio of $10^{12}$ that nothing in the chain explains. That is [The Hierarchy Problem and Naturalness](the-hierarchy-problem-and-naturalness.html), and it is the price of the chain rather than a defect of this article.
+6.5 What none of them does. None of them removes the hierarchy problem. A scale fixed at $2.026\times10^{-15}$ by a rare decay and an electroweak scale at $2.026\times10^{-27}$ is a ratio of $1\times10^{12}$ that nothing in the chain explains. That is [The Hierarchy Problem and Naturalness](the-hierarchy-problem-and-naturalness.html), and it is the price of the chain rather than a defect of this article.
 
 ## The Tension
 
@@ -172,7 +174,7 @@ The one prediction and the one failure are the same equation.
 
 **$M_W$.** Measured, through the Fermi constant.
 
-**$M_{\mathrm{VR}}$.** Bounded below by $K_L\to\mu e$ at tree level, $M_X\gtrsim250\ \mathrm{TeV}$ for order-one couplings, with a band of a factor of a few.
+**$M_{\mathrm{VR}}$.** Bounded below by $K_L\to\mu e$ at tree level, $M_X\gtrsim8.169\times10^{-15}$ for order-one couplings, with a band of a factor of a few.
 
 **No second heavy scale.** The minimal content has the sextet and the right triplet at $M_{\mathrm{VR}}$, but no second scale of its own; a bound on $M_X$ covers both up to the coupling ratio.
 
