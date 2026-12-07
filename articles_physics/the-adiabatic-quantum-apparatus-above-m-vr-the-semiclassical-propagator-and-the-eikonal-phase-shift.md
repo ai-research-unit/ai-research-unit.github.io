@@ -13,7 +13,7 @@ $$
 \boxed{\;\text{one semiclassical propagator with its Van Vleck determinant and one eikonal phase shift; no new vertex, no new ghost and no new gauge parameter.}\;}
 $$
 
-**Two statements.** A phase $e^{2\pi iS/h}$ is an external wave and not a vertex: the seven vertex types, the propagators and the one gauge parameter are the band's, and none of them moves. **And the phase shift is nonzero**: above $M_{\mathrm{VR}}$ the potential that enters the eikonal is the scalar's own six-term potential, so the accumulated phase is nonzero wherever the amplitude is. Below $M_{\mathrm{VR}}$ the same formula would carry the condensate's potential, which is why the corner is written above $M_{\mathrm{VR}}$.
+**Two statements.** A phase $e^{2\pi iS}$ is an external wave and not a vertex: the seven vertex types, the propagators and the one gauge parameter are the band's, and none of them moves. **And the phase shift is nonzero**: above $M_{\mathrm{VR}}$ the potential that enters the eikonal is the scalar's own six-term potential, so the accumulated phase is nonzero wherever the amplitude is. Below $M_{\mathrm{VR}}$ the same formula would carry the condensate's potential, which is why the corner is written above $M_{\mathrm{VR}}$.
 
 **The scope.** Above $M_{\mathrm{VR}}$, with the scalar's eikonal $(\partial S)^{2}=V'(A)/A$ and the transport $\partial\!\cdot\!(A^{2}\partial S)=0$, and with the fermion and connection sectors read at the same order. The corner is a counting of gradient orders, not a momentum limit, so its error is the amplitude's second derivative against the phase's squared.
 

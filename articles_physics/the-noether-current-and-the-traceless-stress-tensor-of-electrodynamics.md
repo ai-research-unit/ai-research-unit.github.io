@@ -34,8 +34,8 @@ not solve the conservation laws. It derives the two currents, performs the impro
 
 ## The Phase Current
 
-**The derivation.** The density is invariant under the global phase $\psi_f\mapsto e^{2\pi iϙQ_f\theta/h}\psi_f$,
-$\Xi\mapsto e^{2\pi iϙ\theta/h}\Xi$. The Noether current of a symmetry acting on the matter fields, written in terms
+**The derivation.** The density is invariant under the global phase $\psi_f\mapsto e^{2\pi iϙQ_f\theta}\psi_f$,
+$\Xi\mapsto e^{2\pi iϙ\theta}\Xi$. The Noether current of a symmetry acting on the matter fields, written in terms
 of the connection it couples to, is
 
 $$

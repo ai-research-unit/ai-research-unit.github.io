@@ -57,7 +57,7 @@ $$
 \tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L,\qquad (\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R,
 $$
 
-with $\nu_m=mc/h$ the mass wave number, and eliminating one part gives $\Box_\Phi\tilde\Xi_R=4\pi^2\nu_m^2\tilde\Xi_R$; the mass bilinear $B(\tilde\Xi)=\operatorname{Sc}(\tilde\Xi^*\tilde\Xi\,i\vec e_x)$ is odd under exchange of the two values, so a chiral abelian symmetry is consistent with a mass only when $\varkappa_L=\varkappa_R$ — the canonically available group is vector-like (a scalar action of the centre) and cannot be chiral, and the axial current has the divergence
+with $\nu_m=mc$ the mass wave number, and eliminating one part gives $\Box_\Phi\tilde\Xi_R=4\pi^2\nu_m^2\tilde\Xi_R$; the mass bilinear $B(\tilde\Xi)=\operatorname{Sc}(\tilde\Xi^*\tilde\Xi\,i\vec e_x)$ is odd under exchange of the two values, so a chiral abelian symmetry is consistent with a mass only when $\varkappa_L=\varkappa_R$ — the canonically available group is vector-like (a scalar action of the centre) and cannot be chiral, and the axial current has the divergence
 
 $$
 \sum_{\imath}\frac{\partial j_{5\imath}}{\partial R_{\imath}}=2im\,\operatorname{Sc}(\tilde\Xi^*\tilde\Xi\,\vec e_y),

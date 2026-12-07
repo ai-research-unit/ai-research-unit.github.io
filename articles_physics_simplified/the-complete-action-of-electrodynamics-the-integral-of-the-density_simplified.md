@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-complete-action-of-electrodynamics-the-integral-of-the-density.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The action is the four-volume integral of the density, $S=\frac1c\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, with $\theta=2\pi S/h$ dimensionless and $[S]=ML^{2}T^{-1}$; the integral is linear and changes no count, the dimension is fixed twice over, and only the integral supports the corpus's operations.
+**Claim.** The action is the four-volume integral of the density, $S=\frac1c\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, with $\theta=2\pi S$ dimensionless and $[S]=ML^{2}T^{-1}$; the integral is linear and changes no count, the dimension is fixed twice over, and only the integral supports the corpus's operations.
 
 ## The Load-Bearing Ideas
 
@@ -24,7 +24,7 @@ $$
 $$
 [S]=TL^{-1}\cdot ML^{-1}T^{-2}\cdot L^{4}=ML^{2}T^{-1}.
 $$
-The conversion and measure together are $L^{4}\cdot TL^{-1}=L^{3}T$, the four-volume of the older writing: $L^{-1}$ against $L^{3}$ leaves $L^{2}$, $T^{-2}$ against $T$ leaves $T^{-1}$, and the mass is untouched. The four appears twice — four coordinates, three inverse lengths divided out — and no row is multiplied by four. Before the division by $c$ the object is $cS$, dimension $ML^{3}T^{-2}=[h][c]$, a joule-metre; the division removes that velocity. $h$ and $\frac{1}{2\pi}$ differ by $2\pi$, so $\theta=2\pi S/h$ is a pure number. The exponents can be read as a table — density $ML^{-1}T^{-2}$, measure $L^{4}$, conversion $TL^{-1}$, action $ML^{2}T^{-1}$ — and the last row is the product of the first three, which is the only arithmetic the slot performs.
+The conversion and measure together are $L^{4}\cdot TL^{-1}=L^{3}T$, the four-volume of the older writing: $L^{-1}$ against $L^{3}$ leaves $L^{2}$, $T^{-2}$ against $T$ leaves $T^{-1}$, and the mass is untouched. The four appears twice — four coordinates, three inverse lengths divided out — and no row is multiplied by four. Before the division by $c$ the object is $cS$, dimension $ML^{3}T^{-2}=[h][c]$, a joule-metre; the division removes that velocity. $h$ and $\frac{1}{2\pi}$ differ by $2\pi$, so $\theta=2\pi S$ is a pure number. The exponents can be read as a table — density $ML^{-1}T^{-2}$, measure $L^{4}$, conversion $TL^{-1}$, action $ML^{2}T^{-1}$ — and the last row is the product of the first three, which is the only arithmetic the slot performs.
 
 ### 3. The value on two configurations
 
@@ -44,11 +44,11 @@ The variation is bulk plus surface,
 $$
 \delta S=\int_\Omega\mathrm d^{4}r\,(\text{field equations})\,\delta\phi+\oint_{\partial\Omega}\mathrm d\Sigma_{\imath}\,(\text{boundary current})\,\delta\phi,
 $$
-and the boundary condition that the variation vanish removes the surface term — the definition of the variational problem. The condition is not an extra physical assumption: a functional whose boundary data float has no stationary points to speak of. The $\theta$ term is a surface term at every order, $F\tilde F=\partial_{\imath} K^{\imath}$, so it enters no equation of motion. The surface term is also the energy flow through the boundary, and the condition that it vanish is the statement that the region is isolated; when the region is not isolated the term is kept, and it is what a heat bath or a radiating system adds to the account. Stationarity gives $\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$ and $(i\gamma_{\imath} D_{\imath}-mc)\psi=0$. The quantum weight is $\exp(2\pi iS/h)$; the effective action is the Legendre transform; the Euclidean continuation is $S\mapsto iS_{E}$ with period $h/(kT)$.
+and the boundary condition that the variation vanish removes the surface term — the definition of the variational problem. The condition is not an extra physical assumption: a functional whose boundary data float has no stationary points to speak of. The $\theta$ term is a surface term at every order, $F\tilde F=\partial_{\imath} K^{\imath}$, so it enters no equation of motion. The surface term is also the energy flow through the boundary, and the condition that it vanish is the statement that the region is isolated; when the region is not isolated the term is kept, and it is what a heat bath or a radiating system adds to the account. Stationarity gives $\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$ and $(i\gamma_{\imath} D_{\imath}-mc)\psi=0$. The quantum weight is $\exp(2\pi iS)$; the effective action is the Legendre transform; the Euclidean continuation is $S\mapsto iS_{E}$ with period $h/(kT)$.
 
 ### 5. The frames, and what the integral does not change
 
-In the $\mathbb{B}$ frame the measure is $\mathrm d^{4}r$; in the $\mathbb{B}_{\Phi}$ frame it is $\mathrm d^{4}r_{\Phi}=\mathrm dr'_{t}\,\mathrm d^{3}r$ with $1/c$ turning the material time into a length. The measure, the $1/c$ and the interval's signs change; the value, the equations of motion and the predictions do not, because a frame is a coordinate, not a theory. The integral changes no term, vertex, block, parameter, row dimension, equation order or field content — only the status of each count. With a curved frame the measure acquires $\sqrt{|g|}$ and the boundary term a normal derivative, and neither factor changes the four statements. The additivity is the same statement twice: the integral is linear, so a sum of configurations gives a sum of actions, and on a periodic box each mode contributes the action of a harmonic oscillator with $\frac{1}{2\pi}$ in front. That constant is not new; it is the phase's $2\pi/h$ read backwards, and the quantum enters the weight $\exp(2\pi iS/h)$ and nowhere in $S$ itself. The overall sign is fixed by the positivity of the energy: with $\mathcal L_{\mathrm{em}}=-\tfrac14F^{2}$ the energy is $+\tfrac12(|\vec E|^{2}+|\vec B|^{2})$.
+In the $\mathbb{B}$ frame the measure is $\mathrm d^{4}r$; in the $\mathbb{B}_{\Phi}$ frame it is $\mathrm d^{4}r_{\Phi}=\mathrm dr'_{t}\,\mathrm d^{3}r$ with $1/c$ turning the material time into a length. The measure, the $1/c$ and the interval's signs change; the value, the equations of motion and the predictions do not, because a frame is a coordinate, not a theory. The integral changes no term, vertex, block, parameter, row dimension, equation order or field content — only the status of each count. With a curved frame the measure acquires $\sqrt{|g|}$ and the boundary term a normal derivative, and neither factor changes the four statements. The additivity is the same statement twice: the integral is linear, so a sum of configurations gives a sum of actions, and on a periodic box each mode contributes the action of a harmonic oscillator with $\frac{1}{2\pi}$ in front. That constant is not new; it is the phase's $2\pi$ read backwards, and the quantum enters the weight $\exp(2\pi iS)$ and nowhere in $S$ itself. The overall sign is fixed by the positivity of the energy: with $\mathcal L_{\mathrm{em}}=-\tfrac14F^{2}$ the energy is $+\tfrac12(|\vec E|^{2}+|\vec B|^{2})$.
 
 ## What the Article Does Not Claim
 
@@ -60,7 +60,7 @@ In the $\mathbb{B}$ frame the measure is $\mathrm d^{4}r$; in the $\mathbb{B}_{\
 ## Five-Sentence Summary
 
 1. The action is $\frac1c\int_\Omega\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, with the density an energy per volume, the measure four lengths, $1/c$ the conversion and $\Omega$ the region.
-2. The dimension is $L^{4}\cdot TL^{-1}\cdot ML^{-1}T^{-2}=ML^{2}T^{-1}$, so $\theta=2\pi S/h$ is a pure number.
+2. The dimension is $L^{4}\cdot TL^{-1}\cdot ML^{-1}T^{-2}=ML^{2}T^{-1}$, so $\theta=2\pi S$ is a pure number.
 3. Before the division by $c$ the integral is $cS$, a joule-metre; the division removes the speed of light.
 4. On a plane wave $F^{2}=0$ and $S=0$ everywhere; on a Coulomb field $S=-ϙ^{2}T/(8\pi r_0)$ and the energy is $+ϙ^{2}/(8\pi r_0)$.
 5. The boundary carries the total derivatives, and variation, exponentiation, the Legendre transform and continuation act on the integral, never the density.

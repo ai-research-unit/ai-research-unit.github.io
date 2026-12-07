@@ -10,7 +10,7 @@
 The answer, in one box.
 
 $$
-\boxed{\;\mathcal{L}\bigl[A e^{2\pi iS/h}\bigr]\;\longrightarrow\;\underbrace{(\partial S)^{2}=\frac{V'(A)}{A}}_{\text{one equation for }S}\quad+\quad\underbrace{\partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0}_{\text{one equation for }A^{2}}\;}
+\boxed{\;\mathcal{L}\bigl[A e^{2\pi iS}\bigr]\;\longrightarrow\;\underbrace{(\partial S)^{2}=\frac{V'(A)}{A}}_{\text{one equation for }S}\quad+\quad\underbrace{\partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0}_{\text{one equation for }A^{2}}\;}
 $$
 
 The adiabatic corner replaces one field equation by two equations, and the two are the real and imaginary parts of one substituted action. **The first is the eikonal equation**: the phase's gradient is the local mass shell, and the potential enters it because $V'(A)/A$ is an effective mass. The second is the transport of the amplitude squared, and it is the current's conservation written in the corner's variables.
@@ -33,7 +33,7 @@ A=A^{\dagger},
 S\ \text{real},
 $$
 
-with $A$ varying on a scale long compared with $1/|\partial S|$, in the units of $\frac{1}{2\pi}$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. The corpus's corner writes the same object with $h$ — its ansatz is $|\mathbf p|^{-1/2}\exp(2\pi i\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, the phase being $2\pi S/h$: the displays below fold the constant into the units and carry no explicit factor, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; the two orders that survive are the two equations of the box, and the next order is the corner's error.
+with $A$ varying on a scale long compared with $1/|\partial S|$, in the units of $\frac{1}{2\pi}$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. The corpus's corner writes the same object with $h$ — its ansatz is $|\mathbf p|^{-1/2}\exp(2\pi i\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, the phase being $2\pi S$: the displays below fold the constant into the units and carry no explicit factor, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; the two orders that survive are the two equations of the box, and the next order is the corner's error.
 
 The substitution is made one mode at a time, and that is a fact about this phase rather than about the method. $\Xi$ is Hermitian and its frame is quotiented by the four diagonal phases, so the matrix has no phase coordinate; what the corner approximates is each of the sixteen real modes separately, which is [the corner](../articles_internal/archives/Approximations/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html)'s phrase *one scalar mode at a time*. The complex form is then a bookkeeping device for a real mode's two quadratures, the real solution being the real part, and the fast average over the phase is what makes the two orders of the box separate. A reader who reads the substitution as a decomposition of $\Xi$ has read it as a chart, and this is not a chart.
 
@@ -44,7 +44,7 @@ The computation, for one real scalar with a potential, because the matrix case i
 $$
 \mathcal{L}=\tfrac12(\partial\Xi_{\mathrm{mdl}})^{2}-V(\Xi_{\mathrm{mdl}}),
 \qquad
-\Xi_{\mathrm{mdl}}=A\,e^{2\pi iS/h}
+\Xi_{\mathrm{mdl}}=A\,e^{2\pi iS}
 \quad\Longrightarrow\quad
 \tfrac12(\partial\Xi_{\mathrm{mdl}})^{2}=\tfrac12\Bigl[(\partial A)^{2}-A^{2}(\partial S)^{2}+2iA\,\partial A\!\cdot\!\partial S-iA^{2}\partial^{2}S\Bigr].
 $$
@@ -156,7 +156,7 @@ Four refusals, and each is the derivative expansion's.
 
 ## Checks
 
-1. $\tfrac12(\partial\Xi_{\mathrm{mdl}})^{2}$ with $\Xi_{\mathrm{mdl}}=Ae^{2\pi iS/h}$ produces $-\tfrac12A^{2}(\partial S)^{2}$, so the leading real part is the eikonal term and the leading imaginary part is the transport.
+1. $\tfrac12(\partial\Xi_{\mathrm{mdl}})^{2}$ with $\Xi_{\mathrm{mdl}}=Ae^{2\pi iS}$ produces $-\tfrac12A^{2}(\partial S)^{2}$, so the leading real part is the eikonal term and the leading imaginary part is the transport.
 2. $(\partial S)^{2}=V'(A)/A+\partial^{2}A/A$ is an identity once the field equation holds; the corner is the neglect of the second term.
 3. $\partial\!\cdot\!(A^{2}\partial S)=0$ is the current's conservation and is exact.
 4. On the trace direction $V'(A)/A=\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}A^{2}$, which is the coefficient multiplying $c$ in the trace-direction equation $\partial^{2}c+c[\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}c^{2}]=0$.
@@ -176,7 +176,7 @@ What the corner cannot supply are the caustic, the interference, and the amplitu
 
 | symbol | meaning |
 |---|---|
-| $A$, $S$ | the slow amplitude and the fast phase, $\Xi=Ae^{2\pi iS/h}$ |
+| $A$, $S$ | the slow amplitude and the fast phase, $\Xi=Ae^{2\pi iS}$ |
 | eikonal equation | $(\partial S)^{2}=V'(A)/A$, the local mass shell |
 | transport equation | $\partial\!\cdot\!(A^{2}\partial S)=0$, the current's conservation |
 | $\chi$ | the accumulated phase, $-(2\pi/hv)\int V\,dz$, which is $-\int V\,dz/v$ with the action in units of $\frac{1}{2\pi}$ |

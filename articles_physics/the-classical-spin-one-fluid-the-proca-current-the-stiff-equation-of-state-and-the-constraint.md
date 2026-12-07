@@ -172,7 +172,7 @@ The third polarisation is a constraint and the non-quantum limit is patchwise. T
 | $\Gamma_{\imath}$ | the boost's connection |
 | $\epsilon,p$ | $\tfrac12m^{2}\varrho^{2}$ |
 | $c_{s}$ | the sound speed, $c$ |
-| $\nu_m$ | $mc/h$ |
+| $\nu_m$ | $mc$ |
 
 ## Further Reading
 

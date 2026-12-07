@@ -55,7 +55,7 @@ what they may write.
 
 The group is $U(1)_{\mathrm{em}}$. Its irreducible representations are one-dimensional, and a representation is a
 single rational number in units of the charge quantum: the field of charge $Q_f$ transforms as
-$\psi_f\mapsto e^{2\pi iQ_f\theta/h}\psi_f$ under the phase $e^{2\pi i\theta/h}$. There is no multiplet, no
+$\psi_f\mapsto e^{2\pi iQ_f\theta}\psi_f$ under the phase $e^{2\pi i\theta}$. There is no multiplet, no
 off-diagonal generator and no mixing of species.
 
 **Three consequences, once.** The structure constants vanish, so there is no adjoint representation and no adjoint

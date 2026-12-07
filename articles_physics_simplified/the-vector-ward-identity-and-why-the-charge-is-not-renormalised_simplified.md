@@ -17,7 +17,7 @@ so the vertex's renormalisation equals the fermion field's and the charge is ren
 
 ### 1. The identity is the local phase's conservation
 
-The identity has three derivations. The path integral changes variables by a local phase, $\psi\to e^{2\pi iϙ\alpha/h}\psi$ and $A_\mu\to A_\mu-\partial_\mu\alpha$: the measure and the action are invariant, and the variation of the source terms gives the difference of the two fermion propagators, with a delta function at each fermion position. The Schwinger–Dyson route inserts the conserved current, $\partial_\mu J_\mu=0$, into the fermion propagator's equation, and the insertion is the vertex. The diagrammatic route says the sum of the vertex's and the self-energy's divergences cancels, and the identity is why the cancellation is exact. In position space the identity is the conservation of the current at an insertion,
+The identity has three derivations. The path integral changes variables by a local phase, $\psi\to e^{2\pi iϙ\alpha}\psi$ and $A_\mu\to A_\mu-\partial_\mu\alpha$: the measure and the action are invariant, and the variation of the source terms gives the difference of the two fermion propagators, with a delta function at each fermion position. The Schwinger–Dyson route inserts the conserved current, $\partial_\mu J_\mu=0$, into the fermion propagator's equation, and the insertion is the vertex. The diagrammatic route says the sum of the vertex's and the self-energy's divergences cancels, and the identity is why the cancellation is exact. In position space the identity is the conservation of the current at an insertion,
 $$
 \partial_\mu^{(x)}\bigl\langle T\,J_\mu(x)\,\psi(x_1)\bar\psi(x_2)\bigr\rangle
 =-iϙ\bigl[\delta^{4}(x-x_1)-\delta^{4}(x-x_2)\bigr]

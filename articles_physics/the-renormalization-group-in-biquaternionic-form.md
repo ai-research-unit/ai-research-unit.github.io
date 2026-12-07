@@ -126,7 +126,7 @@ $$
 S[\xi] = \int d^4r\left[\tfrac12(\partial\xi)^2 + \tfrac12 m_0^2\xi^2 + \frac{\varpi_{\mathrm{cpl}}}{4!}\xi^4\right],
 $$
 
-whose coupling $\varpi_{\mathrm{cpl}}$ is marginal in $d = 4$ and whose beta function is the textbook one. The mass enters as the invariant $m_0^{2}\equiv 4\pi^{2}\nu_m^{2}$ with $\nu_m = mc/h$ — the corpus's wave-number form, never a bare $m^{2}$ beside a wave number — and $k$ is the wave number of the loop momentum, in the same units as the cutoff $\Lambda$. The point of redoing it here is to show the shell integration explicitly, since a beta function stated without it is exactly the failure mode this subject invites.
+whose coupling $\varpi_{\mathrm{cpl}}$ is marginal in $d = 4$ and whose beta function is the textbook one. The mass enters as the invariant $m_0^{2}\equiv 4\pi^{2}\nu_m^{2}$ with $\nu_m = mc$ — the corpus's wave-number form, never a bare $m^{2}$ beside a wave number — and $k$ is the wave number of the loop momentum, in the same units as the cutoff $\Lambda$. The point of redoing it here is to show the shell integration explicitly, since a beta function stated without it is exactly the failure mode this subject invites.
 
 Split the field into slow and fast modes, $\xi = \xi_< + \xi_>$, where $\xi_>$ carries only momenta in the shell $\Lambda/b < |k| < \Lambda$. Integrating out $\xi_>$ at one loop gives the correction to the four-point function from the bubble diagram: with two vertices $-(\varpi_{\mathrm{cpl}})$ from $(\varpi_{\mathrm{cpl}}/4!)\xi^4$, the one-loop 1PI four-point function in the $s$, $t$, and $u$ channels is
 
@@ -381,7 +381,7 @@ Three gaps are left visible. First, the framework supplies no action, so the bet
 | $\beta_i = \mu\,dg_i/d\mu$ | Beta function |
 | $g^*$ | Fixed point, $\beta(g^*) = 0$ |
 | $\varpi_{\mathrm{cpl}}$ | Scalar quartic coupling, $(\varpi_{\mathrm{cpl}}/4!)\xi^4$ |
-| $m_0^2\equiv 4\pi^{2}\nu_m^{2}$, $\nu_m=mc/h$ | Mass invariant in wave-number form; the mass term of the scalar action and of the bubble |
+| $m_0^2\equiv 4\pi^{2}\nu_m^{2}$, $\nu_m=mc$ | Mass invariant in wave-number form; the mass term of the scalar action and of the bubble |
 | $\epsilon = 4-d$ | Dimensional-regularisation parameter |
 | $g$ | Non-abelian connection coupling |
 | $b_0 = \tfrac{11}{3}C_2(G) - \tfrac{2}{3}\sum T(r)$ | One-loop representative coefficient |

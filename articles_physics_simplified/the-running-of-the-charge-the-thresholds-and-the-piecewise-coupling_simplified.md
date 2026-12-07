@@ -131,6 +131,6 @@ Integrating the one-loop $\beta$ function gives $1/\alpha$ as a straight line in
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, the angle $2\pi\,S/h$, the zero-momentum definition and mass-independent scheme), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, the angle $2\pi\,S$, the zero-momentum definition and mass-independent scheme), the checks list, the summary, the notation table and the further reading.
 
 Kept: the $\beta$ function, the solution and its derivative; the coefficient's origin in the polarisation's $\frac{\alpha}{3\pi}$ with the factor two; the linearity, two-loop bend and sign argument; the nine-species table and the $\tfrac{14}{3}$ sum; the four-row staircase with its slopes and the $\delta_f$ matching relation; the values, the step table, the $0.05902$ fractions, the $4.84+4.25=9.09$ logarithms, the $127.95$ endpoint and the hadronic uncertainty; the pole formula and the $645.8$, $10^{280.5}$ numbers with the scheme-invariance statement; and the direction of the running with the screening argument and the $C_{\mathrm A}$ contrast.

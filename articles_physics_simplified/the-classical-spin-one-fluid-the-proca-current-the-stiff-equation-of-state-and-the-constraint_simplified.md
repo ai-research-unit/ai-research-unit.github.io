@@ -5,7 +5,7 @@
 
 **Claim.** A classical massive vector field is a fluid — $A_\imath=\varrho u_\imath$ with continuity $\partial_\imath(\varrho u_\imath)=0$, an Euler equation that is the part of the field equation orthogonal to $u$, and the stiff equation of state $\epsilon=p=\frac12m^{2}\varrho^{2}$ with $c_s=c$ — and it is the quantum Proca fluid with the quantum reading removed and nothing else changed.
 
-**Symbols:** $\tilde A_\Phi$ the real word with scale $\varrho>0$, sign $\varepsilon=\pm1$, boost $\tilde U_{\Psi,\mathrm b}$ and, on the spacelike branch, unit axis $\vec u_{\mathrm b}$; $\langle\cdot\rangle_{\natural}$ the biquaternion norm; $A_\imath=\varrho u_\imath$ with $u_\imath$ the unit flow; $\Gamma_\imath=\tilde A_\Phi^{-1}\partial_\imath\tilde A_\Phi-\partial_\imath\ln\varrho$ the boost's connection; $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the field strength; $\nu_m=mc/h$; $\varepsilon$ the energy density, $p$ the pressure, $c_s$ the sound speed; $S$ the action.
+**Symbols:** $\tilde A_\Phi$ the real word with scale $\varrho>0$, sign $\varepsilon=\pm1$, boost $\tilde U_{\Psi,\mathrm b}$ and, on the spacelike branch, unit axis $\vec u_{\mathrm b}$; $\langle\cdot\rangle_{\natural}$ the biquaternion norm; $A_\imath=\varrho u_\imath$ with $u_\imath$ the unit flow; $\Gamma_\imath=\tilde A_\Phi^{-1}\partial_\imath\tilde A_\Phi-\partial_\imath\ln\varrho$ the boost's connection; $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the field strength; $\nu_m=mc$; $\varepsilon$ the energy density, $p$ the pressure, $c_s$ the sound speed; $S$ the action.
 
 ## The Load-Bearing Ideas
 

@@ -9,7 +9,7 @@
 
 ### 1. The two functionals, and the two angles in the exponent
 
-With the source-valued integral $Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\,e^{i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}}$, where $\theta_{\mathrm{act}}:=2\pi\mathrm{Re}\,S[\tilde\Xi]$ and $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle/h$, the exponent holds two real dimensionless angles, not one, each an action or a bilinear form divided by the same $\frac{1}{2\pi}$ and each real because the action and the form are real. The connected functional is $W[\tilde J_{\Phi}]=-i\tfrac{h}{2\pi}\log Z[\tilde J_{\Phi}]$, its functional derivatives give the connected correlation functions, and because the source is module-valued the derivatives take values in tensor powers of the module. For the Gaussian integral of the free theory the connected functional is exact:
+With the source-valued integral $Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\,e^{i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}}$, where $\theta_{\mathrm{act}}:=2\pi\mathrm{Re}\,S[\tilde\Xi]$ and $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle$, the exponent holds two real dimensionless angles, not one, each an action or a bilinear form divided by the same $\frac{1}{2\pi}$ and each real because the action and the form are real. The connected functional is $W[\tilde J_{\Phi}]=-i\tfrac{h}{2\pi}\log Z[\tilde J_{\Phi}]$, its functional derivatives give the connected correlation functions, and because the source is module-valued the derivatives take values in tensor powers of the module. For the Gaussian integral of the free theory the connected functional is exact:
 
 $$
 W[\tilde J_{\Phi}]=\tfrac12\bigl\langle\tilde J_{\Phi},W_{\mathrm{kinetic}}^{-1}\tilde J_{\Phi}\bigr\rangle
@@ -17,7 +17,7 @@ W[\tilde J_{\Phi}]=\tfrac12\bigl\langle\tilde J_{\Phi},W_{\mathrm{kinetic}}^{-1}
 W[\tilde J_{\Phi}]=\tfrac12\int\frac{d^{4}k}{(2\pi)^{4}}\frac{\langle\tilde J_{\Phi}(-k),\tilde J_{\Phi}(k)\rangle}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+4\pi^{2}\nu_{m}^{2}},
 $$
 
-with $\tilde P_{\Phi}=i(E/c)e_{t}+\vec p$ read in wave-number units and $\nu_{m}=mc/h$ the mass wave number. One sign must be recorded once: the symbol of $-\Box_{\Phi}+4\pi^{2}\nu_{m}^{2}$ is the central mass-shell operator $\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+4\pi^{2}\nu_{m}^{2}$, while the action's operator $W_{\mathrm{kinetic}}=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$ has symbol $-\mathcal{M}$, so the kernel of $W_{\mathrm{kinetic}}^{-1}$ is its negative; that fixes the relative sign of the source kernel and of the classical field. Its second derivative is the propagator $D_{F}$.
+with $\tilde P_{\Phi}=i(E/c)e_{t}+\vec p$ read in wave-number units and $\nu_{m}=mc$ the mass wave number. One sign must be recorded once: the symbol of $-\Box_{\Phi}+4\pi^{2}\nu_{m}^{2}$ is the central mass-shell operator $\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+4\pi^{2}\nu_{m}^{2}$, while the action's operator $W_{\mathrm{kinetic}}=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$ has symbol $-\mathcal{M}$, so the kernel of $W_{\mathrm{kinetic}}^{-1}$ is its negative; that fixes the relative sign of the source kernel and of the classical field. Its second derivative is the propagator $D_{F}$.
 
 ### 2. The classical field, the Legendre transform, and convexity in the real form
 

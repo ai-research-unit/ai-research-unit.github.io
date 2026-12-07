@@ -33,7 +33,7 @@ The identity is the local phase's conservation written between two fermion state
 and the article states the shortest.
 
 **The path integral's route.** Change the integration variables by a local phase,
-$\psi\to e^{2\pi iϙ\alpha/h}\psi$, $A_\mu\to A_\mu-\partial_\mu\alpha$. The measure is invariant, the action is
+$\psi\to e^{2\pi iϙ\alpha}\psi$, $A_\mu\to A_\mu-\partial_\mu\alpha$. The measure is invariant, the action is
 invariant, and the identity follows from the invariance of the integral and the variation of the source terms. The
 variation of the source terms gives the difference of the two fermion propagators, with the delta functions at the two
 fermion positions.

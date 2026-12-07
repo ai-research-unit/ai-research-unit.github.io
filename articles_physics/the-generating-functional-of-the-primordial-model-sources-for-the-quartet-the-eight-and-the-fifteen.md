@@ -13,7 +13,7 @@ $$
 \boxed{\;\text{one integral, six measures, one source per carrier: }J_{\Xi}\text{ on the sixteen, }J_{\xi},\bar J_{\bar\xi}\text{ on the eight, }J_{A}\text{ on the fifteen, }J_{c},\bar J_{\bar c}\text{ on the fifteen ghosts; nothing new.}\;}
 $$
 
-**Two statements, and the second is the article's work.** The integral is the general one — the phase $2\pi S/h$, the source pairing, the Faddeev–Popov insertion, the Berezin measure for the odd fields — written in this model's carriers. And the roster is *forced*: a source is defined by the pairing it enters, the pairing is the model's real form on each carrier, and the index structure and statistics of the source are therefore the field's and not a choice. A reader who can name the carrier can name its source, and the fifteen sources of the fifteen connections are fifteen because the connection is an algebra element and its source is the same algebra element.
+**Two statements, and the second is the article's work.** The integral is the general one — the phase $2\pi S$, the source pairing, the Faddeev–Popov insertion, the Berezin measure for the odd fields — written in this model's carriers. And the roster is *forced*: a source is defined by the pairing it enters, the pairing is the model's real form on each carrier, and the index structure and statistics of the source are therefore the field's and not a choice. A reader who can name the carrier can name its source, and the fifteen sources of the fifteen connections are fifteen because the connection is an algebra element and its source is the same algebra element.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at the vacuum $\Xi=0$, with the eleven rows of the density, the fifteen constants and no field integrated out. The gauge is fixed with one parameter $\zeta$ and the ghosts are carried. Nothing below $M_{\mathrm{VR}}$ is claimed here.
 
@@ -160,7 +160,7 @@ and the scalar-only coefficient $0.0570\lambda_{1}^{2}$ is a ceiling and not the
 
 1. **The roster closes.** Even slots $16+15=31$, odd slots $16+30=46$, total $77$; and the same content gives $30+16+16=62$ degrees of freedom before constraints, which is the census's number. $\checkmark$
 2. **The dimensions agree.** $[\Xi]=[A]=M$, $[\xi]=M^{3/2}$, $[J]=M^{3}$ for each source; the ghost is $M$ and its source $M^{3}$. Four carriers, one source dimension. $\checkmark$
-3. **The phase has one $\frac{1}{2\pi}$.** $\theta_{\mathrm{act}}=2\pi\,\mathrm{Re}\,S/h$ and $\theta_{\mathrm{src}}$ the pairings over the same constant; no exponent in this article carries a second one. $\checkmark$
+3. **The phase has one $\frac{1}{2\pi}$.** $\theta_{\mathrm{act}}=2\pi\,\mathrm{Re}\,S$ and $\theta_{\mathrm{src}}$ the pairings over the same constant; no exponent in this article carries a second one. $\checkmark$
 4. **The two silent determinants are silent for one reason.** Both vanish because $[\mathbb 1,t_{a}]=0$; the ghost's vanishing is the same commutator through the Faddeev–Popov operator. $\checkmark$
 5. **The count $13=11+2$.** The exponent carries the eleven ledger rows, the fixing and the ghosts; the angle is not a row and is not in the count of rows, it is a phase on each winding sector. $\checkmark$
 

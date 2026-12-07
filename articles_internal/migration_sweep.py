@@ -107,10 +107,12 @@ ACTION = re.compile(
     # the phase-space cell: d^n p / h^n
     r"|(?<![A-Za-z\\_^])[dD]\s*\^\s*\{?\s*(\d)\s*\}?\s*p\s*/\s*h\s*\^\s*\{?\s*\2"
     # h alone in a denominator: 2\pi/h, the phase e^{2\pi iS/h}, mc/h.  The
-    # letters either side are barred so the biquaternion component h and a
-    # derivative \partial h are not read as the constant.
-    r"|\\frac\{[^{}]{1,40}\}\{\s*h\s*\}"
-    r"|(?<![A-Za-z\\_])/\s*h(?![A-Za-z_])"
+    # letter after h is barred so the biquaternion component h_x and \partial h
+    # are not read as the constant; a numerator holding a step h in parentheses
+    # -- (x+h), (x+ih) -- is a difference quotient, and /h after a closing
+    # parenthesis is that step divided out, so both are left to the reader.
+    r"|\\frac\{(?![^{}]*h\s*\))[^{}]{1,40}\}\{\s*h\s*\}"
+    r"|(?<!\))/\s*h(?![A-Za-z_])"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*c(?![A-Za-z])"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*\\nu"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*f(?![A-Za-z])"

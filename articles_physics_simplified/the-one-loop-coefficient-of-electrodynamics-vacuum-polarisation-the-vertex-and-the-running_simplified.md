@@ -124,6 +124,6 @@ Three one-loop objects, two constants and three measured finite parts: the polar
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, the angle $2\pi S/h$, dimensional regularisation), the divergence-bookkeeping table's scalar quarter discussion in full, the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, the angle $2\pi S$, dimensional regularisation), the divergence-bookkeeping table's scalar quarter discussion in full, the checks list, the summary, the notation table and the further reading.
 
 Kept: the three-object table and the two-constant count; the bubble's trace, parameter integral, the $\frac16$ and $-\frac{5}{18}$ weights, the $\frac53$, the sign and spectral-density displays, the threshold and the Uehling numbers; the vertex split, $F_1$'s infrared logarithm and $F_2(0)$ with its two-loop comparison; the self-energy's $\gamma_m$ and chiral-limit statement; the $Z_1=Z_2$ cancellation, the running formula and the electron-only $137.036\to134.47$ arithmetic.

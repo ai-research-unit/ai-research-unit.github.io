@@ -19,7 +19,7 @@ The photon is the Maxwell field and not the Proca field: no $A_\mu A_\mu$ term i
 
 ### 2. One group and its three consequences
 
-The group is $U(1)_{\mathrm{em}}$, its irreducible representations are one-dimensional, and a representation is a single rational number in units of the charge quantum: the field of charge $Q_f$ transforms as $\psi_f\mapsto e^{2\pi iQ_f\theta/h}\psi_f$ under the phase $e^{2\pi i\theta/h}$. Three consequences follow: the structure constants vanish, so there is no adjoint representation and no adjoint trace; the field strength is $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ with no commutator; and the gauge field is neutral, so the photon does not carry the charge it mediates. The photon is the connection and the fermions are its charged modules; the connection is not a module, entering only through its curvature.
+The group is $U(1)_{\mathrm{em}}$, its irreducible representations are one-dimensional, and a representation is a single rational number in units of the charge quantum: the field of charge $Q_f$ transforms as $\psi_f\mapsto e^{2\pi iQ_f\theta}\psi_f$ under the phase $e^{2\pi i\theta}$. Three consequences follow: the structure constants vanish, so there is no adjoint representation and no adjoint trace; the field strength is $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ with no commutator; and the gauge field is neutral, so the photon does not carry the charge it mediates. The photon is the connection and the fermions are its charged modules; the connection is not a module, entering only through its curvature.
 
 ### 3. The dimension-four list and its count
 

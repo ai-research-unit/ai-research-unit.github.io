@@ -37,7 +37,7 @@ The two conditions are not of the same kind. $\mathbb{B}_{H}$ is a real form of 
 
 ### 4. Why the change works: the compact slice
 
-The Lorentzian path integral $Z=\int\mathcal{D}\xi\exp(i\theta_{\mathrm{act}})$ has an oscillating, not absolutely convergent integrand; after the rotation $Z_{E}=\int\mathcal{D}\xi\exp(-S_{E}[\xi]\,2\pi/h)$ has a decaying one. The wave operator $-\partial^{2}/\partial {r'_{t}}^{2}+\Delta_{\Phi}$ becomes the Euclidean Laplacian, and in the biquaternion reading the Lorentzian field on $\mathbb{B}_{\Phi}$ is continued to a field on $\mathbb{B}_{H}$ by $ir'_{t}\mapsto c\tau$, with the d'Alembertian
+The Lorentzian path integral $Z=\int\mathcal{D}\xi\exp(i\theta_{\mathrm{act}})$ has an oscillating, not absolutely convergent integrand; after the rotation $Z_{E}=\int\mathcal{D}\xi\exp(-S_{E}[\xi]\,2\pi)$ has a decaying one. The wave operator $-\partial^{2}/\partial {r'_{t}}^{2}+\Delta_{\Phi}$ becomes the Euclidean Laplacian, and in the biquaternion reading the Lorentzian field on $\mathbb{B}_{\Phi}$ is continued to a field on $\mathbb{B}_{H}$ by $ir'_{t}\mapsto c\tau$, with the d'Alembertian
 
 $$
 \Box_{\Phi}=\Delta_{\Phi}-\frac{\partial^{2}}{\partial {r'_{t}}^{2}}\qquad\longrightarrow\qquad \Box_{\Phi}=\frac{1}{c^{2}}\frac{\partial^{2}}{\partial\tau^{2}}+\Delta_{\Phi}.
@@ -58,7 +58,7 @@ The rows are not independent: a finite-dimensional real algebra with a positive-
 
 ### 5. Why the change sometimes fails, and which applications resist
 
-The same passage removes structure: the light cone, the causal ordering of events, and the specific oscillation $\exp(i\theta_{\mathrm{act}})$ with $\theta_{\mathrm{act}}:=2\pi\mathrm{Re}\,S/h$ are not preserved, because there are no zero divisors on $\mathbb{B}_{H}$. The accompanying weight is $\kappa_{\mathrm{act}}:=-2\pi\mathrm{Im}\,S/h$, zero for a real action and positive for a decaying amplitude; a complex action carries both factors, a real action the angle alone.
+The same passage removes structure: the light cone, the causal ordering of events, and the specific oscillation $\exp(i\theta_{\mathrm{act}})$ with $\theta_{\mathrm{act}}:=2\pi\mathrm{Re}\,S$ are not preserved, because there are no zero divisors on $\mathbb{B}_{H}$. The accompanying weight is $\kappa_{\mathrm{act}}:=-2\pi\mathrm{Im}\,S$, zero for a real action and positive for a decaying amplitude; a complex action carries both factors, a real action the angle alone.
 
 Because the two slices carry different reality conditions on one complexified quantity, a quantity must be *continued*, not carried over, and the continuation exists exactly when the deformation of the coefficient crosses no singularity — no pole and no branch cut in the strip it sweeps. This is the reason the Wick rotation sometimes fails, and the failure is a statement about analyticity, not about the difficulty of the calculation: a free field is continued exactly, and interacting theories fail where the deformation meets the singularities of the continued Green function.
 

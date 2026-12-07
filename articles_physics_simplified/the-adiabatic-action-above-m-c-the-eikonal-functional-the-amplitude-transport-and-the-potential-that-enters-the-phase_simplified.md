@@ -6,7 +6,7 @@
 **Claim.** The adiabatic corner replaces one field equation by two — the eikonal equation, in which the potential enters as an effective mass, and the transport of the amplitude squared, which is current conservation — and it does so by substituting one fast phase and one slow amplitude into the action and counting gradient orders; it is not a limit on the momentum and not a statement about any particular solution.
 
 $$
-\mathcal{L}\bigl[Ae^{2\pi iS/h}\bigr]\ \longrightarrow\ \underbrace{(\partial S)^2=\frac{V'(A)}{A}}_{\text{one equation for }S}+\underbrace{\partial\!\cdot\!\bigl(A^2\partial S\bigr)=0}_{\text{one equation for }A^2}
+\mathcal{L}\bigl[Ae^{2\pi iS}\bigr]\ \longrightarrow\ \underbrace{(\partial S)^2=\frac{V'(A)}{A}}_{\text{one equation for }S}+\underbrace{\partial\!\cdot\!\bigl(A^2\partial S\bigr)=0}_{\text{one equation for }A^2}
 $$
 
 ## The Load-Bearing Ideas

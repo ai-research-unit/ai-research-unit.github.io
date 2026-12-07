@@ -45,7 +45,7 @@ Both are external to the algebra: the sharp cutoff lives on the mode measure, wh
 
 ### 5. Two explicit shell integrations, with opposite beta-function signs
 
-For a single real scalar with $S=\int d^{4}r[\tfrac12(\partial\xi)^{2}+\tfrac12m_{0}^{2}\xi^{2}+\tfrac{\varpi_{\mathrm{cpl}}}{4!}\xi^{4}]$, where the mass enters as the invariant $m_{0}^{2}\equiv4\pi^{2}\nu_{m}^{2}$ with $\nu_{m}=mc/h$ (never a bare $m^{2}$ beside a wave number), splitting $\xi=\xi_{<}+\xi_{>}$ with $\xi_{>}$ in the shell $\Lambda/b<\lvert k\rvert<\Lambda$ and using two vertices $-(\varpi_{\mathrm{cpl}})$ from $(\varpi_{\mathrm{cpl}}/4!)\xi^{4}$ gives the one-loop 1PI four-point function
+For a single real scalar with $S=\int d^{4}r[\tfrac12(\partial\xi)^{2}+\tfrac12m_{0}^{2}\xi^{2}+\tfrac{\varpi_{\mathrm{cpl}}}{4!}\xi^{4}]$, where the mass enters as the invariant $m_{0}^{2}\equiv4\pi^{2}\nu_{m}^{2}$ with $\nu_{m}=mc$ (never a bare $m^{2}$ beside a wave number), splitting $\xi=\xi_{<}+\xi_{>}$ with $\xi_{>}$ in the shell $\Lambda/b<\lvert k\rvert<\Lambda$ and using two vertices $-(\varpi_{\mathrm{cpl}})$ from $(\varpi_{\mathrm{cpl}}/4!)\xi^{4}$ gives the one-loop 1PI four-point function
 
 $$
 \Gamma^{(4)}_{\text{1-loop}}(p)=\tfrac12\cdot3\,(-\varpi_{\mathrm{cpl}})^{2}I_{>}(p),\qquad

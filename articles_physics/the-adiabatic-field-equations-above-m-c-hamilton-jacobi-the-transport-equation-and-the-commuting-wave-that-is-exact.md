@@ -29,7 +29,7 @@ The equation and the substitution.
 $$
 D^{2}\Xi+\tfrac12\nabla_{\Xi}V=0,
 \qquad
-\Xi=A\,e^{2\pi iS/h},
+\Xi=A\,e^{2\pi iS},
 \qquad
 A=A^{\dagger},\ S\ \text{real}.
 $$
@@ -148,7 +148,7 @@ The fermion's conserved helicity is not the corner's. It is the truncation's: th
 
 | symbol | meaning |
 |---|---|
-| $A$, $S$ | the amplitude and the phase, $\Xi=Ae^{2\pi iS/h}$, with the action in units of $\frac{1}{2\pi}$ |
+| $A$, $S$ | the amplitude and the phase, $\Xi=Ae^{2\pi iS}$, with the action in units of $\frac{1}{2\pi}$ |
 | $p_{\imath}$ | the momentum $\partial_{\imath}S$ |
 | Wilson transport | $\partial_{\lambda}u=\tfrac{i}{2}g_{4}\gamma\!\cdot\!A\,u$, the fermion's amplitude transport |
 | commuting wave | a connection along one generator or the Cartan, exact at any amplitude |

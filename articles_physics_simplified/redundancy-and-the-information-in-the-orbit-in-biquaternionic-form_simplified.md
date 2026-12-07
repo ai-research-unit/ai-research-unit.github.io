@@ -21,7 +21,7 @@ Mode by mode: a gradient acts as left multiplication by $iK$ with $K=\sum_{\imat
 
 ### 2. Two descriptions, not two configurations: the covariant derivative
 
-With $D=\tilde\nabla_{\Phi}+i\kappa\tilde A_{\Phi}$, $\kappa=2\pi Q/h$, the connection and the matter field shift together,
+With $D=\tilde\nabla_{\Phi}+i\kappa\tilde A_{\Phi}$, $\kappa=2\pi Q$, the connection and the matter field shift together,
 
 $$
 \tilde A_{\Phi,2}=\tilde A_{\Phi}-\tilde\nabla_{\Phi}\Gamma,\qquad
@@ -29,7 +29,7 @@ $$
 \digamma_{\mathrm{cph}}=\exp(i\theta_{\mathrm{cph}}),
 $$
 
-with the connection angle $\theta_{\mathrm{cph}}:=Q\,2\pi\Gamma/h$ real because $Q$ and $\Gamma$ are, so the link is a phase of modulus one. The three shifts are arranged so that $D_{2}\tilde\Xi_{2}=(i\kappa\tilde A_{\Phi}+\tilde\nabla_{\Phi}-i\kappa\tilde\nabla_{\Phi}\Gamma)\digamma_{\mathrm{cph}}\tilde\Xi=\digamma_{\mathrm{cph}}D\tilde\Xi$: the derivative of the transformed field in the transformed background is the transform of the derivative, which is why the two members describe one configuration.
+with the connection angle $\theta_{\mathrm{cph}}:=Q\,2\pi\Gamma$ real because $Q$ and $\Gamma$ are, so the link is a phase of modulus one. The three shifts are arranged so that $D_{2}\tilde\Xi_{2}=(i\kappa\tilde A_{\Phi}+\tilde\nabla_{\Phi}-i\kappa\tilde\nabla_{\Phi}\Gamma)\digamma_{\mathrm{cph}}\tilde\Xi=\digamma_{\mathrm{cph}}D\tilde\Xi$: the derivative of the transformed field in the transformed background is the transform of the derivative, which is why the two members describe one configuration.
 
 ### 3. The orbit is the fibre of the curvature map, and the count $4\to3\to2$ follows
 

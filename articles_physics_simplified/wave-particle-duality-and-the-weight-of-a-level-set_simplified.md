@@ -5,7 +5,7 @@
 
 **Claim.** A level set is a set and a set carries no measure, so the count of states needs a density on the shell — the coarea weight, one over the gradient of the dispersion — and the same reading of a transform of an indicator gives the reach of a state and the impossibility of a sharp, local cut.
 
-**Symbols:** $\sigma_{\mathcal{P}}$ the symbol; $\nu_t^{\prime}(\vec\nu_\Phi)$ the dispersion; $\kappa$ a value of the energy wave number; $S_\kappa$ the shell at that value; $\rho(\kappa)$ the weight (density of labels per unit energy); $\nu_m=mc/h$; $R$ the support radius; $B$ the band half-width; $\chi$ a multiplier symbol; $P$ a multiplier; $K(x)$ a kernel; $\mathcal{F}$ the transform.
+**Symbols:** $\sigma_{\mathcal{P}}$ the symbol; $\nu_t^{\prime}(\vec\nu_\Phi)$ the dispersion; $\kappa$ a value of the energy wave number; $S_\kappa$ the shell at that value; $\rho(\kappa)$ the weight (density of labels per unit energy); $\nu_m=mc$; $R$ the support radius; $B$ the band half-width; $\chi$ a multiplier symbol; $P$ a multiplier; $K(x)$ a kernel; $\mathcal{F}$ the transform.
 
 ## The Load-Bearing Ideas
 

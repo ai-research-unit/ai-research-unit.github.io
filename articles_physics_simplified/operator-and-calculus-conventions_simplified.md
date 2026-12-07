@@ -104,7 +104,7 @@ The mark belongs to the operator and not to the field, and it is not the short a
 2. The renaming theorem $R_D=\natural\circ L_{D^{\natural}}\circ\natural$ makes a right action on a field a left action on its conjugate, exchanging the sides without equating the operators, and it fails where more than one field, a column, or a two-sided action is in play.
 3. Derivations name their parameter explicitly with $\partial$ and a full variable, never a dot and never a subscript-as-derivative, and the prime marks only the imaginary part of a coefficient.
 4. The gradient $\tilde\nabla_\Phi=-ie_t\partial/\partial r'_t+\sum\vec e_{\imath}\partial/\partial r_{\imath}$ has the conjugate $(\tilde\nabla_\Phi)^{\natural}$, the parts $\vec\nabla_\Phi$ and $\Delta_\Phi$, and the d'Alembertian $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial{r'_{t}}^{2}$ with coefficients $(-,+,+,+)$, every glyph carrying $\Phi$.
-5. The massive dynamics is the two chiral lines with coupling $\nu_m=mc/h$, because only the composition of the gradient with its conjugate is the d'Alembertian, and the symbol is singular exactly on $N=-m^{2}c^{2}$.
+5. The massive dynamics is the two chiral lines with coupling $\nu_m=mc$, because only the composition of the gradient with its conjugate is the d'Alembertian, and the symbol is singular exactly on $N=-m^{2}c^{2}$.
 
 ## One-Sentence Version
 
@@ -115,4 +115,4 @@ Operators are their elements with the marks unchanged, the right side is the lef
 - The four product-form-norm readings of the gradient (plain, quaternionic, Hermitian, Krein) with their divergence, gradient and curl clauses, the covariant gradient, and the full wording of the no-pair-operator argument.
 - The legacy Pauli gamma section, the Summary of Notation, the Further Reading, and the tabulated operator definitions.
 
-Kept: the operator table, the tilde-in-subscript rule, the no-traceless and derived-algebra replacement, the dagger and Kraus rules, the renaming theorem with its three limits, the derivative and prime rules including explicit sums and no raised index, the gradient with its conjugate and the $(-,+,+,+)$ d'Alembertian, the only-delta rule against increments and calligraphic names, the two chiral equations with $\nu_m=mc/h$, $4\pi^{2}\nu_m^{2}$, the $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}$ symbol condition, the two kernels, and the transposition identity.
+Kept: the operator table, the tilde-in-subscript rule, the no-traceless and derived-algebra replacement, the dagger and Kraus rules, the renaming theorem with its three limits, the derivative and prime rules including explicit sums and no raised index, the gradient with its conjugate and the $(-,+,+,+)$ d'Alembertian, the only-delta rule against increments and calligraphic names, the two chiral equations with $\nu_m=mc$, $4\pi^{2}\nu_m^{2}$, the $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}$ symbol condition, the two kernels, and the transposition identity.

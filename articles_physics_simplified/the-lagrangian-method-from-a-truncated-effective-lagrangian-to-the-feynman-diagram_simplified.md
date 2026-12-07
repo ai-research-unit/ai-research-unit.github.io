@@ -28,7 +28,7 @@ e^{\,iS_{\mathrm{int}}[\delta/i\delta J]}=\sum_{n\ge0}\frac{1}{n!}\bigl(iS_{\mat
 \qquad\text{one monomial}\longrightarrow\text{one vertex at one point};
 $$
 
-and stage $4$ collects the terms into the diagrams, read by four rules, then amputates and puts legs on shell for an $S$-matrix element. ($Z_{0}$ and $\Delta$ in the second display use the units $2\pi/h=1$.) The stages form one order and not a preference: stage $2$ follows $0$ because it inverts the part stage $0$ isolated; $3$ follows $2$ because it expands the exponential whose action on the Gaussian is known; $4$ follows $3$ because a contraction needs a series to contract. Any other order inverts what is not there or expands what has not been defined.
+and stage $4$ collects the terms into the diagrams, read by four rules, then amputates and puts legs on shell for an $S$-matrix element. ($Z_{0}$ and $\Delta$ in the second display use the units $2\pi=1$.) The stages form one order and not a preference: stage $2$ follows $0$ because it inverts the part stage $0$ isolated; $3$ follows $2$ because it expands the exponential whose action on the Gaussian is known; $4$ follows $3$ because a contraction needs a series to contract. Any other order inverts what is not there or expands what has not been defined.
 
 | stage | the job | the object built |
 |---|---|---|

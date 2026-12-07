@@ -13,7 +13,7 @@ $$
 \xi=\frac{1}{\sqrt2}\bigl(\xi_1+i\xi_2\bigr),\qquad \mathrm{Sc}\bigl(\tilde{\Xi}^{*}\tilde{\Xi}\bigr)=\frac12\bigl(\xi_1^2+\xi_2^2\bigr),
 $$
 
-so $\xi_1,\xi_2$ are the two real scalar fields and the kinetic term is $\tfrac12[(\partial\xi_1)^2+(\partial\xi_2)^2]$, with the mass entering as the length $\nu_m=mc/h$ where it appears.
+so $\xi_1,\xi_2$ are the two real scalar fields and the kinetic term is $\tfrac12[(\partial\xi_1)^2+(\partial\xi_2)^2]$, with the mass entering as the length $\nu_m=mc$ where it appears.
 
 ## The Load-Bearing Ideas
 

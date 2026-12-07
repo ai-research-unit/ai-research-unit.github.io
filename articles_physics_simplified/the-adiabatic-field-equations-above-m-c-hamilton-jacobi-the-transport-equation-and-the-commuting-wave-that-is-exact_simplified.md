@@ -19,7 +19,7 @@ A wave along a single generator has no self-interaction and there the corner is 
 ### 1. The scalar: one matrix equation into two real ones
 
 $$
-D^2\Xi+\tfrac12\nabla_{\Xi}V=0,\qquad \Xi=A\,e^{2\pi iS/h},\qquad A=A^{\dagger},\ S\ \text{real},
+D^2\Xi+\tfrac12\nabla_{\Xi}V=0,\qquad \Xi=A\,e^{2\pi iS},\qquad A=A^{\dagger},\ S\ \text{real},
 $$
 
 where $A$ is the amplitude, $S$ the phase and $\partial_{\imath}S$ the momentum. With the covariant d'Alembertian written out, the phase's gradient appears in three places and the connection in two:

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-quantum-apparatus-of-classical-mechanics-the-action-without-an-amplitude.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The apparatus of a classical particle is an action, a Hamilton–Jacobi equation and a flow — no propagator, no path integral and no interference — because the action is never exponentiated into an amplitude; the phase $e^{2\pi iS/h}$ appears once, in the stationary-phase lemma, and what it leaves is the stationary path and its flow.
+**Claim.** The apparatus of a classical particle is an action, a Hamilton–Jacobi equation and a flow — no propagator, no path integral and no interference — because the action is never exponentiated into an amplitude; the phase $e^{2\pi iS}$ appears once, in the stationary-phase lemma, and what it leaves is the stationary path and its flow.
 
 **Symbols:** $q$ the coordinate, $\dot q$ its rate, $t$ time, $L(q,\dot q,t)$ the Lagrangian; $S[q]=\int_{t_1}^{t_2}dt\,L$ the action, $S(q,t)$ its Hamilton–Jacobi form; $p=\partial L/\partial\dot q$ momentum, $H=p\dot q-L$ the Hamiltonian; $h$ the action quantum; $\digamma_{\mathrm{evl},t}$ the classical flow; $q_0,v_0$ initial position and velocity; $q'$ the final coordinate in the Van Vleck determinant.
 
@@ -15,7 +15,7 @@ The classical action $S[q]=\int_{t_1}^{t_2}dt\,L(q,\dot q,t)$ is a functional on
 
 ### 2. The action is not exponentiated
 
-A quantum apparatus uses $e^{2\pi iS/h}$ and sums over paths; this band uses the same phase once, in the stationary-phase lemma, and what the lemma leaves is the stationary path and its flow. $h$ enters there as the inverse scale of the phase and nowhere in the equation of motion — the classical limit is not a limit here, it is the theory.
+A quantum apparatus uses $e^{2\pi iS}$ and sums over paths; this band uses the same phase once, in the stationary-phase lemma, and what the lemma leaves is the stationary path and its flow. $h$ enters there as the inverse scale of the phase and nowhere in the equation of motion — the classical limit is not a limit here, it is the theory.
 
 ### 3. The flow is the propagator-shaped object
 
@@ -34,7 +34,7 @@ It does not claim a propagator: the flow is a map, not an operator inverse. It d
 1. The classical action is a functional on paths whose variation gives the equation of motion.
 2. The Hamilton–Jacobi equation is the phase-space form of the same statement, and the flow is its characteristic motion.
 3. The flow is the classical analogue of a propagator, a map on phase space.
-4. The phase $e^{2\pi iS/h}$ is used once in the stationary-phase lemma, so there is no sum over paths, no interference and no state space.
+4. The phase $e^{2\pi iS}$ is used once in the stationary-phase lemma, so there is no sum over paths, no interference and no state space.
 5. The band supplies the action, the Hamilton–Jacobi equation and the classical symmetries, with $h$ only as the phase's inverse scale.
 
 ## One-Sentence Version

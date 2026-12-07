@@ -29,7 +29,7 @@ $$
 one-loop slot's, and the dressed propagator is a resummation the category states but does not perform.
 
 **Standing.** The metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the
-charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and $h$ enters only through $\theta=2\pi S/h$. The inverse
+charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and $h$ enters only through $\theta=2\pi S$. The inverse
 momentum $k$ is the Fourier variable conjugate to $\mathrm d^4r_\Phi$, so a derivative brings down $-ik_\mu$ and the
 propagator's poles are the mass shell's.
 

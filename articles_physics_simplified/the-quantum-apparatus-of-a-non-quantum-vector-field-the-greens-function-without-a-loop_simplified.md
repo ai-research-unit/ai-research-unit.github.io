@@ -5,7 +5,7 @@
 
 **Claim.** A classical vector field has a classical Green's function and a Lorenz constraint, and no Feynman propagator, ghost, path integral or loop: the mass term makes the Proca operator invertible, so no Faddeev–Popov fixing is needed, and the Lorenz condition survives as a constraint on the solutions rather than as a choice of representative.
 
-**Symbols:** the Proca equation $\partial_\imath F_{\imath\jmath}-k_m^{2}A_\jmath=j_\jmath$ with $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ the field strength, $A_\jmath$ the field, $j_\jmath$ the source and $k_m$ the mass wave number; $D_{\imath\jmath}(k)$ the momentum-space Green's function; $\varrho$ the scale of the real word and $U_{\Psi,\mathrm b}$ its boost, with $\Gamma_\imath=A^{-1}\partial_\imath A$ the frame's connection; $\nu_m=mc/h$; $\mathrm{Sc}$ the scalar part; $a_\lambda(k)$ classical amplitudes and $\epsilon_{\lambda,\imath}(k)$ polarisation vectors, $\omega_k$ the frequency; $i\epsilon$ the contour prescription.
+**Symbols:** the Proca equation $\partial_\imath F_{\imath\jmath}-k_m^{2}A_\jmath=j_\jmath$ with $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ the field strength, $A_\jmath$ the field, $j_\jmath$ the source and $k_m$ the mass wave number; $D_{\imath\jmath}(k)$ the momentum-space Green's function; $\varrho$ the scale of the real word and $U_{\Psi,\mathrm b}$ its boost, with $\Gamma_\imath=A^{-1}\partial_\imath A$ the frame's connection; $\nu_m=mc$; $\mathrm{Sc}$ the scalar part; $a_\lambda(k)$ classical amplitudes and $\epsilon_{\lambda,\imath}(k)$ polarisation vectors, $\omega_k$ the frequency; $i\epsilon$ the contour prescription.
 
 ## The Load-Bearing Ideas
 
