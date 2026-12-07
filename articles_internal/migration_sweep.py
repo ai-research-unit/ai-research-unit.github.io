@@ -348,7 +348,8 @@ def sweep(path):
         bare_line = masked_lines[i] if i < len(masked_lines) else lines[i]
         if is_header_row(lines, i):
             line = lines[i]
-            inner = re.findall(r"\\(?:mathrm|text)\{([^{}]*)\}", line)
+            # A subscript names the quantity: n_{\mathrm{dyn}} is "dynamical", not a dyne.
+            inner = re.findall(r"(?<![_^{])\\(?:mathrm|text)\{([^{}]*)\}", line)
             # A header cell naming a single letter is a symbol column, not a unit column:
             # "| Locus | Condition on $\tilde{U}_{\mathrm{C}}$ | Character |".
             inner = [x for x in inner if len(x.strip()) > 1]

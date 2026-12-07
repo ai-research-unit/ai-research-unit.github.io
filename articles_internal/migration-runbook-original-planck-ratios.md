@@ -19,11 +19,11 @@ corrections listed at the end of this note.
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 693 |
-| pairs failing | 351 — 87 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
+| pairs clean | 698 |
+| pairs failing | 346 — 82 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
 | internal files clean | 83 |
 | internal files failing | 54 — 21 on a unit shape alone, 15 on a unit shape and $\hbar$, 18 on $\hbar$ alone, 0 on the sentence alone |
-| files failing | 701 — 647 physics, 54 internal |
+| files failing | 691 — 637 physics, 54 internal |
 | $\hbar$-bearing files / occurrences | 482 / 2706 |
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
@@ -76,9 +76,32 @@ coefficient can carry the unit, and $M_{\mathrm{Pl}}$ is not the mass the page's
 (`forty-six-of-sixty-two`) is units-only: its subject is the ratio $v/c$, so it needs a §*E* rewrite of its thesis and
 is held, with the twenty-three sites written out in its report.
 
+**Measured after the thirteenth session** (five pairs of class A, one of them units-only; two pages held before any
+edit; one instrument correction). Failing files 701 → **691**, failing pairs 351 → **346**, class A 87 → **82** with its
+unit numbers 3116 → **3070**; B and C untouched to the pair and to the occurrence (114 / 1947 / 1120 and 150 / 0 /
+1350). Unit shapes 5798 → **5752**. Files carrying the sentence 129 → **139**, which is exactly the ten edited files.
+$\hbar$ total 2706 → 2706, unchanged. **The file arithmetic closes**: 701 − 10 = 691, and the ten are five pairs of two.
+
+**What the session found, and it is one thing four times.** Three pages in this band turned out to have the unit on a
+*letter* rather than on a number: $r$ in $\mathrm{GeV}^{-1}$, $\tilde F$ in $\mathrm{V\,m^{-1}}$, $c$ as the temporal
+slot. On such a page the sweep's zeros and the page's meaning part company in a way no number count shows, and the
+repair is a sentence of prose, not a factor. The four findings are in §*Corrections*: the $2\pi$ that rides on a
+$\mathrm{GeV}^{-1}$, the field unit that is a consequence of two others, a table header that said $\mathrm{kg}$ over
+MeV values, and a column that was in joules under an eV header.
+
+**Two held, both because the unit is the thesis.** `electromagnetism-in-media` argues in *SI integer dimensions* — its
+own words — and `the-non-relativistic-limit` writes $c$ into every display as the conversion between the slots. The
+first needs a decision between (a) the structural reading and (b) rewriting the section as history; the second does not
+need a decision (there is no medium in it, so §*E* applies) and is queued with its six c-bearer sentences written out.
+Neither is blocked.
+
+**The instrument moved once**: a `\mathrm{}`/`\text{}` group inside a subscript is not a unit, applied to the table
+header path as well as to prose. It was `n_{\mathrm{dyn}}` read as the dyne. Ten files left the failing set, and all
+ten are edits, so the correction cost nothing in this session's count.
+
 **Four numbers, four different questions, and the first session mixed them.** A *pair* fails if either file does; a
 *file* fails if it has a hard shape or a missing sentence; a *hit* is a line, so one file can carry dozens; and a
-*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 701  hard hits 6799  with sentence 129`), and the JSON
+*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 691  hard hits 6759  with sentence 139`), and the JSON
 carries `fail` per file. Any count quoted without saying which of the four it is has been the source of every
 disagreement in this note.
 
@@ -87,7 +110,9 @@ are the second and third sessions, `13c4118` … `4c101e8`; the five after them 
 those the fifth (`f9812855` … `5b0ba4f2`), the eight after those the sixth (`e62b3891` … `43d6bdc5`), the thirteen of the seventh
 (`bdf66287e` … `583626995`, plus `b92211bd9` and `633708212`), and the thirteen of the eighth
 (`295f70b8b` … `3e6ef1ec4`, with the two instrument commits `866ba31c1` and `e8dd7d9c6` before them), the nine
-of the twelfth (`9e33d1926` … `1d5a142f6`, no instrument commit among them).
+of the twelfth (`9e33d1926` … `1d5a142f6`, no instrument commit among them), and the five of the thirteenth
+(the octet pair, the Yukawa pair, the field-strength pair, the Gell-Mann–Okubo pair with the header fix inside it, and
+the non-relativistic-limit pair units-only).
 The ninth session's fourteen pairs came in six commits, `c8402274a` … `bd1bb3ad9`, with the instrument commit
 `390897973` between the fourth and the fifth of them. The tenth session's twelve pairs came in twelve commits,
 `07bbbdfe0` … `e23a2f3b6`, with the instrument correction that closed class S (`7a074f03b`) between the tenth and
@@ -604,11 +629,11 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 87 pairs, and the two-to-five band is empty
+### A. Physics, a unit shape and no $\hbar$ — 82 pairs, and the two-to-five band is empty
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 0 | 0 | 19 | 43 | 25 |
+| pairs | 0 | 0 | 14 | 43 | 25 |
 
 **No pair in this class has a single unit any more.** Nineteen singletons are closed: eleven migrated, seven that the
 instrument had been falsely failing, and the last — `the-conformal-group-in-biquaternionic-form` — whose "unit" was the
@@ -620,7 +645,7 @@ established is the one to repeat in every band: find the value in the table or t
 delete the unit, place the sentence at the first Planck number *in each file that has one*, and commit the pair. Five
 of them needed a claim rewritten as well, and §*Corrections* names them.
 
-**The remaining 87 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
+**The remaining 82 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
 not 63 operations. The 26 pairs in the 41+ band are the class's largest single item and its most uniform: they are the
 phenomenology series — running couplings, hadron structure, the Landau pole, the Lamb shift, the proton radius, the
 PMNS matrix, the tree amplitudes — where every page quotes its scales in $\mathrm{GeV}$ and $\mathrm{MeV}$ and the
@@ -781,12 +806,12 @@ because it was force-added. A report that exists on one disk is not an audit tra
 
 ### H. The order, and the check that the queue is moving
 
-1. A, band by band — S is closed, and so are the class-A singletons and the whole two-to-five band, so the **19**
-   six-to-fifteen-unit pairs that remain come first. Nine of the band's twenty-eight closed in the twelfth session
-   (`the-force-content-of-the-primordial-model`, the QCD triplet, the three diagrams, the bound above strong coupling,
-   the crossing amplitude, the minimal coupling, the nine carriers, the QCD coefficient, and forty-six-of-sixty-two,
-   which is units-only and still owes its $c$-pass — see item 5). The band's head is now
-   `the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds`.
+1. A, band by band — S is closed, and so are the class-A singletons and the whole two-to-five band, so the **14**
+   six-to-fifteen-unit pairs that remain come first. Five of the band's nineteen closed in the thirteenth session
+   (`the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds`, `the-yukawa-sector…`, the field strength, the
+   Gell-Mann–Okubo pair, and `the-non-relativistic-limit…`, which is units-only and owes its $c$-pass — see item 5);
+   two of the fourteen are held by name (`the-darwin-lagrangian`, `electromagnetism-in-media`). The head of the
+   unheld queue is `ai-physics-review`, then the three QCD/muon pages at 11.
 2. D3, then D1, then D2 — the internal queue, cheapest class first.
 3. B, band by band, $\hbar$ first inside each pair.
 4. C, after the one probe. There is one decision and it is named in item 5; nothing else waits.
@@ -809,6 +834,20 @@ sweep now reports nine zeros on both files **while twenty-three $c$s remain in t
 the title ("Why $v/c\to0$"), the claim ("moves at $c$"), the table header and five cells, $\omega=cp$, and
 $\langle v\rangle/c=\sqrt{8T/(\pi mc^{2})}$. The full site list is in its report. **This is the page that proves the
 gate cannot be the sole measure**: it is inside the 693 clean pairs and outside the migrated ones.
+
+**Held, third: `the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form`.** Units committed
+(511 keV → $1.670\times10^{-23}$, twelve table cells, one of them in joules under an eV header), nine zeros on both
+files, and twenty-three $c$ sites in the article and nineteen in the mirror still to go. Its six c-bearing sentences
+are written out in its report, so the pass is queued rather than open: $\beta=v/c\to\beta=v$, $\gamma c\to\gamma$,
+$E=\gamma mc^{2}\to E=\gamma m$, $E^{2}=p^{2}c^{2}+m^{2}c^{4}\to E^{2}=p^{2}+m^{2}$, $r'_{t}=c\,t\to r'_{t}=t$, and
+$\lvert\vec B\rvert/\lvert\vec E\rvert=\beta/c\to\beta$.
+
+**Held, fourth: `electromagnetism-in-media-the-local-complex-structure-at-work`.** Held *before* any edit, which is
+the only page in the queue that is. Its five unit shapes are its subject: the section argues that $\tilde F$'s halves
+are field strengths and not square roots of an energy density, and it says so as "the choice that keeps every
+displayed quantity in SI units of integer dimension". Reading (a) — the structural reading, which is what
+`the-field-strength-biquaternion-and-its-invariants` now says — is a rewrite of one section; reading (b) makes the page
+a record of a convention it no longer uses. That is the author's call, as with the darwin lagrangian's $1/c^{2}$.
 
 **Inside every pair, and before its commit: the constant read.** The sweep cannot see $c$, $G$, $h$, $k_B$ or
 $\epsilon_0$ (§*D4*); one pass of §*The Five Replacements* against every display is part of the pair, not an extra
@@ -870,5 +909,11 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a coefficient in a display is dimensionless | not always. $t=2.42\,g_{*}^{-1/2}(T/1\,\mathrm{MeV})^{-2}\ \mathbf{s}$ carries its second in the trailing unit *and* in the coefficient; deleting the unit and keeping $2.42$ gives a duration $7.4\times10^{42}$ too small. The test is the page's own output: $2.42\times7.399\,816\times10^{42}=1.791\times10^{43}$, and only that value reproduces the printed $5.0\times10^{-18}\ \mathrm{s}$. `forty-six-of-sixty-two` |
 | the $4\pi$ of $e^{2}/(4\pi\epsilon_0)$ goes with the charge | it goes with $\epsilon_0$'s *rationalized* form, which the corpus does not use. The authority's law is $F=q_1q_2/(\epsilon_0r^{2})$, no circle constant, and it says a rationalized convention "would rescale $\epsilon_0$ and $q_P$ by a fixed convention factor; that factor is not part of this set". So $e^{2}/(4\pi\epsilon_0)$ becomes $e^{2}$, not $e^{2}/4\pi$ — and the page's own number decides it: keeping the $4\pi$ gives $1.02\times10^{-35}$ where the page prints $8.1\times10^{-37}$, deleting it gives $8.09\times10^{-37}$. `minimal-coupling-and-the-total-action-with-the-standard-model` |
 | $M_{\mathrm{Pl}}$ is the mass the page's numbers were computed with | it is the *reduced* one, and under $h=1$ it is not $1$ but $1/\sqrt{2\pi}$. So $(m_p/M_{\mathrm{Pl}})^{2}=5.9\times10^{-39}$ is $m_{p}^{2}=9.39\times10^{-40}$ — the printed value over $2\pi$ — and the two halves of that display then differ by exactly $1/\alpha_u$, which is what makes the pair consistent. A ratio to a scale name is *not* the letter alone: convert the scale. |
+
+| a $1/r$ coefficient survives a change of $r$'s unit | not in value. When $r$ moves from $\mathrm{GeV}^{-1}$ to Planck lengths the length entry is $4.8706\times10^{18}=1/(2\pi\times3.2676\times10^{-20})$, so every coefficient of $1/r$ is divided by $2\pi$: $-0.3563/r$ becomes $-0.0567/r$, and $\tfrac32\alpha_s=0.401$ becomes $0.0638$. The page's own energy is the check — $0.0567/4.8706\times10^{18}=1.164\times10^{-20}=0.356$ GeV — and the same $2\pi$ is the corpus's own convention, since $\alpha_u=1/861.023$ is $\alpha/2\pi$. `the-octet-is-repulsive…` |
+| the unit of a field is a unit of its own | it is $F_P/q_P$, a consequence of the force and the charge. So $\mathrm{V\,m^{-1}}$ and $\mathrm{kg\,m\,s^{-3}\,A^{-1}}$ leave not for another abbreviation but for "the Planck field unit", and the magnetic half is that unit over $c$, which is why the two coincide in vacuum. A symbol with a $P$ subscript cannot be used for it: the sweep fires on $E_P$ and on $F_P/q_P$, and it is right to. `the-field-strength-biquaternion…` |
+| a table header's unit is the column's unit | the Gell-Mann–Okubo table printed "$m_{\mathrm{exp}}$ (kg)" over $1318$, $1192$, $1115$, $939$ — MeV. The header was wrong in the original, and the migration deletes it rather than repairing it; the MeV path ($1318\ \mathrm{MeV}\to4.307\times10^{-20}$) and the kg path ($2.3495\times10^{-27}$ kg $\to4.3067\times10^{-20}$) then agree, which is how the error was caught. `su3-representations-and-the-gell-mann-okubo…` |
+| a table column carries one unit | the same page's other table had three rows in eV and the fourth in joules, under an "$E\ (\mathrm{eV})$" header: $511\ \mathrm{keV}\times\gamma(0.9)=1.172\ \mathrm{MeV}=1.8783\times10^{-13}$ J. Convert each row by the unit it is actually in; the ratio column is the check that it was the last row's unit and not its value. `the-non-relativistic-limit…` |
+| a `\mathrm{}` group in a table header is a unit column | only when it is not a subscript. `\mathrm{dyn}` in `n_{\mathrm{dyn}}` is "dynamical", not the dyne, and the header extractor had no subscript exemption although the prose path had one since the eleventh session. Ten files left the failing set on the correction, all of them edits. `su3-representations-and-the-gell-mann-okubo…` |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.
