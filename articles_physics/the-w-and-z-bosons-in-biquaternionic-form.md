@@ -18,7 +18,7 @@ $$
 \mathrm{SU}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}\subset\mathbb{B}_{\Phi} ,
 $$
 of real dimension four, with the commutator $[e_a,e_b]$ read from the multiplication table of *Algebra and Element Conventions* and generators $T_a=\tfrac12 e_a$. The connection components are taken in the unnormalized basis $e_a$, in which the structure constants are $f_{abc}=2\varepsilon_{abc}$; in the normalized basis $T_a=\tfrac12e_a$ the same algebra reads $[T_a,T_b]=\sum_c\varepsilon_{abc}T_c$, with $f_{abc}=\varepsilon_{abc}$; and in the Hermitian-generator realization $T_a=ie_a\in\mathbb{B}_{\Psi}$ of the BRST companion it reads $[T_a,T_b]=2i\sum_c\varepsilon_{abc}T_c=i\sum_c f_{abc}T_c$, the central $i$ relating the two realizations. The Cartan generator of the compact factor is $T_3=\tfrac12\vec e_z$, whose Hermitian partner is $iT_3=\tfrac12i\vec e_z$; the charge operator is the adjoint action $\tilde S_{\Psi,\mathrm{adj},3}=\tfrac12\mathrm{ad}_{i\vec e_z}=\mathrm{ad}_{\,iT_3}$, whose eigenvalues and eigenvectors on the material basis are derived below.
-Spacetime indices are written low and every contraction is an explicit sum, in the $i r'_t$ device of *Physics Units and Common Elements Conventions*; with that device the plain sum $\sum_{\imath} W_{\imath} W_{\imath}$ is already the invariant. The one metric a display needs is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ of *Frame and Metric Conventions*, the same in both frames, and the polarization sums below use it; the one minus of the interval is the square of the $i$ in $Q_t=i q'_t$. Every framework formula carries $c$ and $\kappa=\frac{2\pi ϙ}{h}$ explicitly, and no unit is set to one; in the electroweak formulae the standard symbols $g,g_{\mathrm Y},v,\theta_W$ carry the standard normalization, while the framework's coupling is $\kappa=\frac{2\pi ϙ}{h}$ where it appears in the algebra's expressions.
+Spacetime indices are written low and every contraction is an explicit sum, in the $i r'_t$ device of *Physics Units and Common Elements Conventions*; with that device the plain sum $\sum_{\imath} W_{\imath} W_{\imath}$ is already the invariant. The one metric a display needs is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ of *Frame and Metric Conventions*, the same in both frames, and the polarization sums below use it; the one minus of the interval is the square of the $i$ in $Q_t=i q'_t$. Every framework formula carries $c$ and $\kappa=2\pi ϙ$ explicitly, and no unit is set to one; in the electroweak formulae the standard symbols $g,g_{\mathrm Y},v,\theta_W$ carry the standard normalization, while the framework's coupling is $\kappa=2\pi ϙ$ where it appears in the algebra's expressions.
 
 - Companion article *Electroweak Theory in the Biquaternion Framework: The U(2) Reach and the Chiral Wall*, for the boundary statement and the list of open problems.
 - Companion article *The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$*, for the placement of the electroweak sector in the larger structure.
@@ -100,7 +100,7 @@ which holds for a scalar multiplet of weak isospin $1/2$ and hypercharge $1/2$; 
 
 The framework's mass formula for an abelian charged scalar, $\mathcal{L}\supset-\sum_{\imath,\jmath}g_{\imath\jmath}(D_{\imath}\xi_{\mathrm{scl}})^*(D_{\jmath}\xi_{\mathrm{scl}})$ with $D_{\imath}=\partial/\partial R_{\imath}+i\kappa A_{\imath}$ and $\langle|\xi_{\mathrm{scl}}|\rangle=v/\sqrt2$, is
 $$
-\boxed{\;M_A=\frac{2\pi ϙ\,v}{h}=\kappa v\;},
+\boxed{\;M_A=2\pi ϙ\,v=\kappa v\;},
 $$
 as the Higgs companion derives; the standard $M_W=gv/2$ is the same formula with the effective charge $ϙ=g/2$, because the W couples to the doublet through $T_3=\pm1/2$. The factor of one-half is the isospin of the scalar, not of the W. This distinction is the crux of the third section.
 
@@ -399,7 +399,7 @@ The charged current is chiral, $J_{+,\imath}$ of §*The Currents and the Self-Co
 | $\mathrm{SU}(2)=\mathrm{span}_\mathbb{R}\{\vec e_x,\vec e_y,\vec e_z\}$ | Compact algebra |
 | $T_a=\tfrac12e_a$, $[T_a,T_b]=\sum_c\varepsilon_{abc}T_c$ | The generators of the compact factor and their commutator |
 | $f_{abc}=2\varepsilon_{abc}$ | Structure constants of the compact factor, in the unnormalized basis $e_a$ ($f_{abc}=\varepsilon_{abc}$ in the normalized basis $T_a=\tfrac12e_a$) |
-| $\kappa=\frac{2\pi ϙ}{h}$ | Framework connection coupling |
+| $\kappa=2\pi ϙ$ | Framework connection coupling |
 | $\tilde S_{\Psi,\mathrm{adj},3}=\tfrac12\mathrm{ad}_{i\vec e_z}=\mathrm{ad}_{\,iT_3}$, $iT_3=\tfrac12i\vec e_z$ | Cartan generator of the adjoint action |
 | $W_{\pm}\leftrightarrow \vec e_x\pm i\vec e_y$, $\tilde S_{\Psi,\mathrm{adj},3} W_{\pm}=\pm W_{\pm}$ | Charged directions and their eigenvalues |
 | $Z_{\imath}=\cos\theta_W W_{\imath 3}-\sin\theta_W B_{\imath}$, $A_{\imath}=\sin\theta_W W_{\imath 3}+\cos\theta_W B_{\imath}$ | Neutral mixing |
@@ -408,7 +408,7 @@ The charged current is chiral, $J_{+,\imath}$ of §*The Currents and the Self-Co
 | $\rho=M_W^2/(M_Z^2\cos^2\theta_W)=1$ | Tree-level relation for a doublet |
 | $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$ | Electromagnetic coupling |
 | $v=( \sqrt{2}G_F)^{-1/2}=8.0456\times10^{-18}$ | Electroweak scale |
-| $M_A=\kappa v=\frac{2\pi ϙ\,v}{h}$ | Framework abelian mass from the central scalar |
+| $M_A=\kappa v=2\pi ϙ\,v$ | Framework abelian mass from the central scalar |
 | $J_{+,\imath}=\sum_{\text{doublets}}\mathrm{Sc}\big(\tilde{Ξ}_{\mathrm u}^*\,i\,(i\vec e_{\imath}\tilde{Ξ}_{\mathrm d,\mathrm L}\vec e_{\mathrm{spt}(\imath)})\vec e_x\big)$ | Charged current (chiral) |
 | $J_{Z\imath}=\sum_f\mathrm{Sc}\big(f^{*}\,i\,(i\vec e_{\imath}(T_{3f}f_{\mathrm L}-Q_f\sin^2\theta_Wf)\vec e_{\mathrm{spt}(\imath)})\vec e_x\big)$ | Neutral current |
 | $\mathcal{L}_3\sim\kappa\sum_{a,b,c}f_{abc}(\partial\mathcal{A}_{\jmath a}/\partial R_{\imath}-\partial\mathcal{A}_{\imath a}/\partial R_{\jmath})\mathcal{A}_{\imath b}\mathcal{A}_{\jmath c}$, $\mathcal{L}_4\sim\kappa^2\sum_{a,b,c,d}f_{abe}f_{cde}\mathcal{A}_{\imath a}\mathcal{A}_{\jmath b}\mathcal{A}_{\imath c}\mathcal{A}_{\jmath d}$ | Trilinear and quartic self-couplings, derivative pair antisymmetrized |

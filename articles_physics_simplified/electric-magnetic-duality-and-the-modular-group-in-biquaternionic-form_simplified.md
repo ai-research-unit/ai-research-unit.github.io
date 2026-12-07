@@ -86,7 +86,7 @@ The $T$ generator leaves $g$ fixed and shifts $\theta_{\mathrm{dua}}\to\theta_{\
 A dyon carries electric charge $\varkappa_e$ and magnetic charge $\varkappa_m$, and the charge product carries the dimensions of an action, so the Dirac–Schwinger–Zwanziger condition for two dyons $i=1,2$, divided by $\frac{1}{2\pi}$, is
 
 $$
-\frac{2\pi}{h}\bigl(\varkappa_e^{(1)}\varkappa_m^{(2)}-\varkappa_e^{(2)}\varkappa_m^{(1)}\bigr)=2\pi\digamma_{\mathrm{drc}},\qquad \digamma_{\mathrm{drc}}\in\mathbb{Z},
+2\pi\bigl(\varkappa_e^{(1)}\varkappa_m^{(2)}-\varkappa_e^{(2)}\varkappa_m^{(1)}\bigr)=2\pi\digamma_{\mathrm{drc}},\qquad \digamma_{\mathrm{drc}}\in\mathbb{Z},
 $$
 
 reducing for a purely electric and a purely magnetic particle to the Dirac condition $eg_m=2\pi\digamma_{\mathrm{drc}}$, with $\digamma_{\mathrm{drc}}$ the Dirac index — written so as not to collide with the lattice label $n$, the two differing by the factor of two the next display exhibits. Writing the charges of the fundamental objects as

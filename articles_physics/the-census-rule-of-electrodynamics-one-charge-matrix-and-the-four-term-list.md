@@ -91,7 +91,7 @@ indices contracted give a scalar, and the other contraction, $\epsilon_{\imath\j
 F_{\rho\sigma}$, is the total derivative the completeness article removes.
 
 **The fermion's kinetic term.** $\bar\psi\,\gamma_{\imath} D_{\imath}\psi$ with
-$D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$. The charge enters here, once per species, as an eigenvalue of $Q$ —
+$D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$. The charge enters here, once per species, as an eigenvalue of $Q$ —
 the only place in the list where the matrix is read as a matrix.
 
 **The fermion's mass.** $\bar\psi\psi$, coefficient $m_fc$. There is one such structure per species, because the other
@@ -106,7 +106,7 @@ structure by the algebra's composition: the second is the first with the trace w
 total derivative of a singlet.
 
 **The vertex.** The vertex is not a fifth kind. It is the kinetic term's expansion: writing
-$D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$ and multiplying out gives the free kinetic term plus one term linear in
+$D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$ and multiplying out gives the free kinetic term plus one term linear in
 $A$. The rule counts the vertex separately because the diagram slot needs it separately, and the count of *structures*
 does not change: the vertex's coefficient is the charge the kinetic term already carries.
 
@@ -277,7 +277,7 @@ what the display prints.
 | $N_{\mathrm{rows}}$ | the number of dimension-four structures |
 | $N_{\mathrm{par}}$ | the number of parameters |
 | $\sum Q^{2}$, $\sum Q^{4}$ | the two charge sums, $\tfrac{14}{3}$ and $\tfrac{98}{27}$ |
-| $D_{\imath}$ | $\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$ |
+| $D_{\imath}$ | $\partial_{\imath}+2\pi iϙQA_{\imath}$ |
 
 ## Further Reading
 

@@ -171,7 +171,7 @@ On top of the word a fluid needs three choices: which density is conserved, how 
 | $\kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ | Cosine between the two axes |
 | $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\Sigma_{\imath\jmath}$ | Spin generator |
-| $\nu_m=\frac{mc}{h}$ | Mass wave number |
+| $\nu_m=mc$ | Mass wave number |
 
 ## Further Reading
 

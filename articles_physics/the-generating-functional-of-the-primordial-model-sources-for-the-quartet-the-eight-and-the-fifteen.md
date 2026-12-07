@@ -52,13 +52,13 @@ which is the form the effective action is convex in. The source term is $\langle
 
 ## What a Source Probes, and What No Source Probes
 
-**The three responses, one per derivative.** The functional carries the sources in $\theta_{\mathrm{src}}=\frac{2\pi}{h}\langle \tilde J,\phi\rangle$, so its derivatives are the correlators:
+**The three responses, one per derivative.** The functional carries the sources in $\theta_{\mathrm{src}}=2\pi\langle \tilde J,\phi\rangle$, so its derivatives are the correlators:
 
 $$
-\frac{\delta\ln Z}{\delta \tilde J}=\frac{2\pi}{h}\langle\phi\rangle_{\tilde J},
+\frac{\delta\ln Z}{\delta \tilde J}=2\pi\langle\phi\rangle_{\tilde J},
 \qquad
 \frac{\delta^{2}\ln Z}{\delta \tilde J\,\delta \tilde J}
-=\Bigl(\frac{2\pi}{h}\Bigr)^{2}\Bigl[\langle\phi\phi\rangle-\langle\phi\rangle\langle\phi\rangle\Bigr],
+=\Bigl(2\pi\Bigr)^{2}\Bigl[\langle\phi\phi\rangle-\langle\phi\rangle\langle\phi\rangle\Bigr],
 \qquad
 \frac{\delta\Gamma}{\delta\langle\phi\rangle}=-\tilde J .
 $$

@@ -76,7 +76,7 @@ and the four groups have four different jobs.
 | $\mathcal L_{2}$ | $2$ | kinetic, mass, fixing | the Gaussian, hence the propagator |
 | $\mathcal L_{\ge3}$ | $\ge3$ | every interaction monomial | the vertices |
 
-The two groups that matter are $\mathcal L_{2}$ and $\mathcal L_{\ge3}$, and the other two are bookkeeping. $\mathcal L_{1}$ is not an interaction: a linear term is a source, and the generating functional carries it in the exponent as the source term $\frac{2\pi}{h}\int J\Xi$. $\mathcal L_{0}$ is a number: it shifts the action by a volume and enters neither a propagator nor a vertex, and whether it is carried is the cosmological-constant question and not this section's. The plan's two-way split is therefore the operative one, and the grading above says where the two omitted groups went.
+The two groups that matter are $\mathcal L_{2}$ and $\mathcal L_{\ge3}$, and the other two are bookkeeping. $\mathcal L_{1}$ is not an interaction: a linear term is a source, and the generating functional carries it in the exponent as the source term $2\pi\int J\Xi$. $\mathcal L_{0}$ is a number: it shifts the action by a volume and enters neither a propagator nor a vertex, and whether it is carried is the cosmological-constant question and not this section's. The plan's two-way split is therefore the operative one, and the grading above says where the two omitted groups went.
 
 The grouping is a reorganisation and not a truncation. Nothing is deleted. $\mathcal L_{2}+\mathcal L_{\ge3}$ is $\mathcal L$ minus a constant and a source, and a constant and a source are not physics at the level of the diagrams. If a term were dropped, a propagator or a vertex would be missing, and the missing object would show up as a wrong answer at the first order that needed it.
 
@@ -129,7 +129,7 @@ The list is different at every rung, and the difference is the whole of the rung
 | rung | $\mathcal L_{2}$ | $\mathcal L_{\ge3}$ | vertex types |
 |---|---|---|---|
 | central scalar, quartic | the free Klein–Gordon density, $-\mathrm{Sc}(\partial\tilde\Xi^{*}\partial\tilde\Xi)-4\pi^{2}\nu_m^{2}\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ | $-\frac{\varpi_{\mathrm{cpl}}}{4}N^{2}$ | one, the four-point |
-| QED | the free Dirac density plus the free Maxwell density; no fixing, no ghost, because the corpus's QED article stops at the classical action | $\frac{2\pi q}{h}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde A_{\Phi}\tilde\Xi\bigr]$ | one, the fermion–photon |
+| QED | the free Dirac density plus the free Maxwell density; no fixing, no ghost, because the corpus's QED article stops at the classical action | $2\pi q\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde A_{\Phi}\tilde\Xi\bigr]$ | one, the fermion–photon |
 | Yang–Mills | the quadratic connection density plus the fixing term plus the ghost term | the three- and four-gluon terms and the ghost–gluon term, all from the commutator in the curvature | four, with the ghost |
 
 Each row is a truncation and not a derivation. The scalar's list is [the interacting scalar article's](the-lagrangian-and-the-central-scalar-field.html). The QED list is [the QED article's](the-lagrangian-and-the-electroweak-theory.html), which states in as many words that it has no fixing term, no ghost term and no vertex, and that the vertex is a quantisation's object. The Yang–Mills list is [the Yang–Mills action article's](the-yang-mills-equation-in-biquaternionic-form.html), with the fixing and the ghosts from [The Connection Path Integral](the-connection-path-integral-in-biquaternionic-form.html).
@@ -360,7 +360,7 @@ Two senses of relevant must be kept apart: the operator that grows as the scale 
 | $\varpi_{\mathrm{cpl}}$ | the quartic coupling, real |
 | $\varrho_{0}$, $\xi$ | a constant background and the fluctuation about it |
 | $u$, $w$ | the radial and transverse parts of the fluctuation |
-| $\kappa=\frac{2\pi\varkappa}{h}$ | the gauge coupling as the Action block writes it |
+| $\kappa=2\pi\varkappa$ | the gauge coupling as the Action block writes it |
 | $\varepsilon$ | the ordering parameter, or the vector of them |
 | $\nu_i$ | the power of $\varepsilon$ carried by the coupling $g_i$ |
 | $V_i$ | the number of vertices of type $i$ |

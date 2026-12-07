@@ -23,14 +23,14 @@ $$
 
 A semiclassical external leg is a solution of the eikonal equation, not a new interaction. The vertex list is unchanged: three-connection, four-connection, fermion--connection, scalar--connection two- and three-point, scalar self-coupling and Yukawa. **The propagators are unchanged**, because the quadratic part of the action is the same quadratic part; the phase is a particular configuration of the scalar, not a new field.
 
-What changes is the external wave function. A leg that would carry a plane wave $e^{ikx}$ now carries $A(x)e^{2\pi iS(x)/h}$, with $A$ slowly varying and $S$ fast. That is a substitution in the external state, and it produces no new Feynman rule: the vertex still couples the same fields with the same constant.
+What changes is the external wave function. A leg that would carry a plane wave $e^{ikx}$ now carries $A(x)e^{2\pi iS(x)}$, with $A$ slowly varying and $S$ fast. That is a substitution in the external state, and it produces no new Feynman rule: the vertex still couples the same fields with the same constant.
 
 The one object the corner adds is the propagator between two such states. In the standard semiclassical form,
 
 $$
 K(x,x')\simeq\frac{1}{(i h)^{n/2}}
 \sqrt{\left|\det\left(-\frac{\partial^{2}S}{\partial x\,\partial x'}\right)\right|}\,
-e^{2\pi iS(x,x')/h},
+e^{2\pi iS(x,x')},
 $$
 
 where $S(x,x')$ is the classical action between the endpoints and the determinant is the Van Vleck factor. This is the corner's only apparatus-like object, and it is a propagator with a phase and a determinant rather than a vertex.

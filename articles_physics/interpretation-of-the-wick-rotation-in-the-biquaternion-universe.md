@@ -130,7 +130,7 @@ $$
 has an oscillating integrand, and it is not absolutely convergent. After the Wick rotation, the path integral becomes
 
 $$
-Z_E = \int  \mathcal{D}\xi\; \exp(-S_E[\xi]\frac{2\pi}{h}),
+Z_E = \int  \mathcal{D}\xi\; \exp(-2\pi S_E[\xi]),
 $$
 
 with a decaying integrand, and it is convergent (at least formally). The basis of the procedure is that the wave operator of the Lorentzian formulation, $-\partial^2/\partial {r'_{t}}^2 + \Delta_\Phi$, becomes the Euclidean Laplacian $\partial^2/\partial \tau^2/c^2 + \Delta_\Phi$, which is elliptic and well behaved.

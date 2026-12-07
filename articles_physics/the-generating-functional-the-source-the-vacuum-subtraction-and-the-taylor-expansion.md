@@ -23,7 +23,7 @@ with $\langle\cdot,\cdot\rangle$ the real bilinear form of [The Functional Integ
 - **$Z[0]$ is the vacuum amplitude, and it is the third sense of *vacuum*** the corpus carries: the algebraic idempotent, the Fock vector, and this number, are one object at three levels.
 - **The correlators are $Z^{-1}[0]$ times the source-derivatives**, and the division removes the diagrams with a component carrying no external point — a combinatorial identity and not a convention.
 - **The Taylor expansion in the source** closes for the free theory and is the sum over $J$-insertions for the interacting one; the symmetry factor of a diagram is a property of the diagram *with its external points marked*, and this is what the $n!$ of the expansion counts.
-- **All against connected** is the exponential formula, $Z=\exp(\frac{2\pi i}{h}W)$, and the logarithm is what removes the second kind of disconnected piece, which the division does not touch.
+- **All against connected** is the exponential formula, $Z=\exp(2\pi iW)$, and the logarithm is what removes the second kind of disconnected piece, which the division does not touch.
 
 The division and the logarithm are two different removals, and the corpus's habit of writing "the connected correlator" while dividing by $Z[0]$ conceals that. §*The Correlator and the Division by $Z[0]$* and §*The Taylor Expansion of $Z$ and of $W$* separate them; the finite-dimensional check exhibits a case where the division has been performed and the disconnected product is still there.
 
@@ -69,14 +69,14 @@ the amplitude for the field to do anything at all and return to nothing. For the
 
 ## The Correlator and the Division by $Z[0]$
 
-**The definition.** With the source's angle as above, one derivative of $Z$ brings down $i\frac{2\pi}{h}\tilde\Xi$, so the $n$-th derivative brings down $n$ fields and $n$ factors, and the correlator is
+**The definition.** With the source's angle as above, one derivative of $Z$ brings down $i\,2\pi\tilde\Xi$, so the $n$-th derivative brings down $n$ fields and $n$ factors, and the correlator is
 $$
 G_n(\tilde J_{\Phi};x_1,\ldots,x_n)=\Big(-i\frac{1}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,
 \frac{\delta^{n}Z[\tilde J_{\Phi}]}{\delta\tilde J_{\Phi}(x_1)\cdots\delta\tilde J_{\Phi}(x_n)} ,
 $$
 a section of $\tilde\Xi^{\otimes n}$. At $\tilde J_{\Phi}=0$ it is the vacuum expectation of the time-ordered product of $n$ fields; at $\tilde J_{\Phi}\ne0$ it is the same object in the presence of the source, and the subscript says which. Both are used and neither is the default: the corpus's convention is that an unmarked $G_n$ is at $\tilde J_{\Phi}=0$, and the article says so once here rather than at every occurrence.
 
-The factor $(-i\frac{1}{2\pi})^{n}$ is the entire content of "the derivative generates the correlator" and it is easy to lose: the derivative produces $\big(i\frac{2\pi}{h}\big)^{n}$, and multiplying by $(-i\frac{1}{2\pi})^{n}$ removes it. With $\frac{1}{2\pi}=1$ — the convention in which the action is measured in units of the quantum — the display reduces to $G_n=(-i)^{n}Z^{-1}[0]\,\delta^{n}Z/\delta\tilde J^{n}$, which is the form in which the identity is usually quoted; the article keeps the factor because the corpus keeps it, and because a display that drops it and a display that keeps it cannot be mixed inside one derivation.
+The factor $(-i\frac{1}{2\pi})^{n}$ is the entire content of "the derivative generates the correlator" and it is easy to lose: the derivative produces $\big(i\,2\pi\big)^{n}$, and multiplying by $(-i\frac{1}{2\pi})^{n}$ removes it. With $\frac{1}{2\pi}=1$ — the convention in which the action is measured in units of the quantum — the display reduces to $G_n=(-i)^{n}Z^{-1}[0]\,\delta^{n}Z/\delta\tilde J^{n}$, which is the form in which the identity is usually quoted; the article keeps the factor because the corpus keeps it, and because a display that drops it and a display that keeps it cannot be mixed inside one derivation.
 
 **What the division removes.** Write the integral as a sum over diagrams. A diagram either carries at least one external point — at least one of its legs ends at one of the $n$ derivatives — or it does not. The ones that do not are the *vacuum bubbles*: closed pieces with no leg to any source. They factor out of the sum, because a closed piece is independent of the external points, and what factors out is exactly $Z[0]$:
 $$
@@ -102,7 +102,7 @@ Z[\tilde J_{\Phi}]=Z[0]\sum_{n=0}^{\infty}\frac{1}{n!}\int d^{4}x_1\cdots d^{4}x
 $$
 where the bracket is the full correlator $G_n(0)$ and the product of sources is the $\otimes$-product contracted with the module indices. The $\frac{1}{n!}$ is the Taylor coefficient and not a convention; it is the number the next paragraph is about.
 
-**What the free case does.** For a Gaussian integral the series terminates in the sense that every coefficient is explicit: $G_{2m}$ is the sum over pairings of the $2m$ points of the products of the propagator $W_{\mathrm{kinetic}}^{-1}$, and $G_{2m+1}=0$. That is Wick's theorem, and it is [The Wick Theorem](the-wick-theorem-in-biquaternionic-form.html)'s statement; here it has one consequence only: **the free generating functional closes**, $Z_{0}[\tilde J_{\Phi}]=Z[0]\exp\big(\frac{1}{2}\langle\tilde J_{\Phi},W_{\mathrm{kinetic}}^{-1}\tilde J_{\Phi}\rangle\big)$ up to the factor of $i\frac{2\pi}{h}$ that the angle carries, which is the Gaussian of the integral article read as a statement about the source. The exponent is quadratic in the source and the series has one term, and this is the reason the free theory is a solved theory rather than an approximation to one.
+**What the free case does.** For a Gaussian integral the series terminates in the sense that every coefficient is explicit: $G_{2m}$ is the sum over pairings of the $2m$ points of the products of the propagator $W_{\mathrm{kinetic}}^{-1}$, and $G_{2m+1}=0$. That is Wick's theorem, and it is [The Wick Theorem](the-wick-theorem-in-biquaternionic-form.html)'s statement; here it has one consequence only: **the free generating functional closes**, $Z_{0}[\tilde J_{\Phi}]=Z[0]\exp\big(\frac{1}{2}\langle\tilde J_{\Phi},W_{\mathrm{kinetic}}^{-1}\tilde J_{\Phi}\rangle\big)$ up to the factor of $i\,2\pi$ that the angle carries, which is the Gaussian of the integral article read as a statement about the source. The exponent is quadratic in the source and the series has one term, and this is the reason the free theory is a solved theory rather than an approximation to one.
 
 **What the interacting case does.** With an interaction $S_{\mathrm{int}}$ the expansion is a sum over powers of the coupling, and at each order the coefficients are sums over diagrams. Two books keep the count straight and they differ in what they count:
 
@@ -132,7 +132,7 @@ and the four rows close: $-\frac{\lambda}{K^{4}}+\frac{3}{K^{2}}-\frac{3\lambda}
 $$
 W[\tilde J_{\Phi}]=-i\frac{1}{2\pi}\log Z[\tilde J_{\Phi}],
 \qquad\text{equivalently}\qquad
-Z[\tilde J_{\Phi}]=\exp\Big(\frac{2\pi i}{h}W[\tilde J_{\Phi}]\Big),
+Z[\tilde J_{\Phi}]=\exp\Big(2\pi iW[\tilde J_{\Phi}]\Big),
 $$
 and its Taylor coefficients are the connected correlators. The factor $-i\frac{1}{2\pi}$ is what makes $W$ carry the action's dimension and its source-derivative a field; a display that writes $W=\log Z$ is this relation with the unit of action set to one, which is legitimate and is what the effective-action article does, and the two must not be mixed in one derivation.
 

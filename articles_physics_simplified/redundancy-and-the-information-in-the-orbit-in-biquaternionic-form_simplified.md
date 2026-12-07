@@ -70,7 +70,7 @@ the state is not merely unitarily equivalent to its transform, it is *literally 
 The orbit is locally trivial but not globally, and the global obstruction is the only place its structure becomes a physical number. Elimination on a neighbourhood is possible exactly when the curvature vanishes there (a flat connection is locally a gradient); globally a flat connection need not be a gradient, and its holonomy around a non-contractible loop is the obstruction:
 
 $$
-\tilde U(C)=\mathcal{P}\exp\Bigl(\frac{2\pi iQ}{h}\oint_{C}\sum_{\imath}\varepsilon_{\imath}A_{\imath}\,dx_{\imath}\Bigr),
+\tilde U(C)=\mathcal{P}\exp\Bigl(2\pi iQ\oint_{C}\sum_{\imath}\varepsilon_{\imath}A_{\imath}\,dx_{\imath}\Bigr),
 $$
 
 with twice its scalar part the Wilson loop $W(C)=2\,\mathrm{Sc}\,\tilde U(C)$. The exponent is a pure number, and the expression is invariant under the gradient shift because a loop integral of a total derivative vanishes. In the framework the integrated connection is a material-sector object $\tilde A_{\Phi}\in\mathbb{B}_{\Phi}$ and the group element it exponentiates into belongs to the informational realization of the symmetry group, so the Wilson loop is a two-sector bilinear.

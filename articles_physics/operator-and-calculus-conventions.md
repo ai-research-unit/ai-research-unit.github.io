@@ -392,8 +392,8 @@ The rule is one rule on both parts. A contraction never raises an index and neve
 A derivative that differentiates a field charged under a connection is the gradient with a connection added. It carries the gradient's letter and **a label, not a letter of its own**:
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}
-=e_t\Bigl(-i\frac{\partial}{\partial r'_t}+\frac{2\pi i\,ϙ}{h}A_t\Bigr)+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\Bigl(\frac{\partial}{\partial r_{\imath}}+\frac{2\pi i\,ϙ}{h}A_{\imath}\Bigr),
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_{\Phi}
+=e_t\Bigl(-i\frac{\partial}{\partial r'_t}+2\pi i\,ϙA_t\Bigr)+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\Bigl(\frac{\partial}{\partial r_{\imath}}+2\pi i\,ϙA_{\imath}\Bigr),
 $$
 
 with $\tilde A_{\Phi}=\sum_{\imath\in\{t,x,y,z\}} A_{\imath} e_{\imath}\in\mathbb{B}_{\Phi}$ the connection and $ϙ$ the charge of the field the operator acts on. The superscript $\mathrm{gco}$ names the family once and is read on every member of it.
@@ -401,8 +401,8 @@ with $\tilde A_{\Phi}=\sum_{\imath\in\{t,x,y,z\}} A_{\imath} e_{\imath}\in\mathb
 The decomposition is the gradient's, slot by slot. One coefficient per slot, one basis element, exactly as in $\tilde\nabla_\Phi=-i\,e_t\partial/\partial r'_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial/\partial r_{\imath}$. The only change is the coefficient: the derivative of the free gradient is joined by the connection, slot for slot, and the basis is untouched. The sum is spelled out here as everywhere. The coefficient is a central scalar — it commutes with $e_{\jmath}$ and with every element of $\mathbb{B}$ — and that is what lets the involution act on the basis and leave the coefficients in place:
 
 $$
-(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=(\tilde\nabla_\Phi)^{\natural}+\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}^{\natural}
-=-i\,e_t\frac{\partial}{\partial r'_t}-\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial}{\partial r_{\imath}}+\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}^{\natural}.
+(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=(\tilde\nabla_\Phi)^{\natural}+2\pi i\,ϙ\tilde A_{\Phi}^{\natural}
+=-i\,e_t\frac{\partial}{\partial r'_t}-\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial}{\partial r_{\imath}}+2\pi i\,ϙ\tilde A_{\Phi}^{\natural}.
 $$
 
 The label is written before the conjugation, in the order the operator is built: the family first, the involution second. The conjugate is not a second operator; it is the same sum with $\natural$ read on the invertibles, and its coefficients are the same scalars.
@@ -410,7 +410,7 @@ The label is written before the conjugation, in the order the operator is built:
 The operator is written on the material parameters. Its four coefficients are read in the letters $r'_t$ and $r_{\imath}$, and $A_{\imath}$ stands beside each as it stands, with no derivative on it:
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi}=e_t\Bigl(-i\frac{\partial}{\partial r'_t}+\frac{2\pi i\,ϙ}{h}A_t\Bigr)+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\Bigl(\frac{\partial}{\partial r_{\imath}}+\frac{2\pi i\,ϙ}{h}A_{\imath}\Bigr),
+\tilde\nabla_{\mathrm{gco},\Phi}=e_t\Bigl(-i\frac{\partial}{\partial r'_t}+2\pi i\,ϙA_t\Bigr)+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\Bigl(\frac{\partial}{\partial r_{\imath}}+2\pi i\,ϙA_{\imath}\Bigr),
 $$
 
 and the connection enters with a plus on every slot.
@@ -422,14 +422,14 @@ The side. Both members act from the left. The position of the operator names the
 The curvature and the square. The components do not commute, and their commutator carries no derivative:
 
 $$
-[\tilde\nabla_{\mathrm{gco},\Phi,\imath},\tilde\nabla_{\mathrm{gco},\Phi,\jmath}]=\frac{2\pi i\,ϙ}{h}F_{\imath\jmath},
+[\tilde\nabla_{\mathrm{gco},\Phi,\imath},\tilde\nabla_{\mathrm{gco},\Phi,\jmath}]=2\pi i\,ϙF_{\imath\jmath},
 \qquad
-(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}=\sum_{\imath\in\{t,x,y,z\}}\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\bigr)^{2}+\frac{2\pi i\,ϙ}{h}\tilde F,
+(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}=\sum_{\imath\in\{t,x,y,z\}}\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\bigr)^{2}+2\pi i\,ϙ\tilde F,
 $$
 
 with $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_{\Phi})$ the curvature. The scalar part of the square is the covariant d'Alembertian and the vector part is the curvature; both are read in *The Covariant Derivative and Connection in Biquaternionic Form*.
 
-The coupling, and the letter $\kappa$. A few articles write the same operator as $\tilde\nabla_\Phi+i\kappa\mathcal A$, with $\kappa$ the coupling and $\mathcal A$ the connection. That is one object under two spellings, $\kappa=\frac{2\pi ϙ}{h}$ and $\mathcal A=\tilde A_{\Phi}$. The series writes $\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}$, so that $\kappa$ stays free for the retarded denominator $\kappa=1-\vec u_R\cdot\vec\beta$ of *Algebra and Element Conventions*, which is not a coupling.
+The coupling, and the letter $\kappa$. A few articles write the same operator as $\tilde\nabla_\Phi+i\kappa\mathcal A$, with $\kappa$ the coupling and $\mathcal A$ the connection. That is one object under two spellings, $\kappa=2\pi ϙ$ and $\mathcal A=\tilde A_{\Phi}$. The series writes $2\pi i\,ϙ\tilde A_{\Phi}$, so that $\kappa$ stays free for the retarded denominator $\kappa=1-\vec u_R\cdot\vec\beta$ of *Algebra and Element Conventions*, which is not a coupling.
 
 The letter $\kappa$ carries two meanings, separated by article, and both are scalars. In the kinematics articles it is the retarded denominator $1-\vec u_R\cdot\vec\beta$. In the articles on the generalized Maxwell–Dirac operator it is the complex shift added to the gradient, $\tilde\nabla_\Phi+\kappa$ with $\kappa\in\mathbb{C}$, and it is written in the expression and never in the subscript of a glyph. The two uses do not meet in one computation, and an article that uses $\kappa$ says which of the two it means.
 
@@ -445,7 +445,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\,\tilde{Ξ}_{R},
 $$
 
-with $\nu_m=\frac{m\,c}{h}$ the mass wave number, the inverse of the mass length. Every component equation of the series is a coordinate form of these two and not a second dynamics.
+with $\nu_m=m\,c$ the mass wave number, the inverse of the mass length. Every component equation of the series is a coordinate form of these two and not a second dynamics.
 
 The mass is the coupling. Each line multiplies one chiral part and returns a multiple of the other. $\nu_m$ is real and central, it commutes with both gradients, and it is the only term of either line that names the other part. The massless limit is the same two lines at $\nu_m=0$, and each line then involves one part alone.
 
@@ -559,7 +559,7 @@ An operator whose letter is the letter of an element is that element: the tilde 
 
 A subscript is a component or a label, never a derivative; every partial derivative is written with $\partial$ and its variable. A caret is a power and never a label: every label, coordinate, component, basis vector, frame basis operator and sign symbol is written low, and a contraction is a form with the sign vector. Every derivative is written against a material parameter, $\partial/\partial r'_t$ or $\partial/\partial r_{\imath}$, with no factor of two and no dilation in front. Every derivative operator carries the subscript $\Phi$: the gradient $\tilde\nabla_\Phi$, its conjugate $(\tilde\nabla_\Phi)^{\natural}$, the spatial gradient $\vec\nabla_\Phi$, the Laplacian $\Delta_\Phi$ and the d'Alembertian $\Box_\Phi$. None of the five is ever written without it, and no glyph of the corpus names a gradient, a Laplacian or a d'Alembertian of the informational part.
 
-The gradient is $\tilde\nabla_\Phi$, not pure: by slot it splits into a Hermitian temporal term and an anti-Hermitian spatial sum. The four parameters it differentiates are the material ones, $\tilde\nabla_\Phi=-i\,e_t\partial_{r'_t}+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial_{r_k}$, and the subscript is the only mark it carries. No glyph of the corpus carries a derivative on any other set of coordinates. The d'Alembertian is $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$, and every article uses this one operator with the mass equation $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}=0$, where $\nu_m^{2}$ is written $\nu_m^{2}$ with $\nu_m=\frac{m\,c}{h}$. The covariant gradient is the same sum with the coefficient replaced, $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}$, and it carries a label rather than a letter of its own.
+The gradient is $\tilde\nabla_\Phi$, not pure: by slot it splits into a Hermitian temporal term and an anti-Hermitian spatial sum. The four parameters it differentiates are the material ones, $\tilde\nabla_\Phi=-i\,e_t\partial_{r'_t}+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial_{r_k}$, and the subscript is the only mark it carries. No glyph of the corpus carries a derivative on any other set of coordinates. The d'Alembertian is $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$, and every article uses this one operator with the mass equation $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}=0$, where $\nu_m^{2}$ is written $\nu_m^{2}$ with $\nu_m=m\,c$. The covariant gradient is the same sum with the coefficient replaced, $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_{\Phi}$, and it carries a label rather than a letter of its own.
 
 The gradient and its conjugate act on two chiral parts, and the series writes the dynamics as two equations, $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$ and $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$, of §*The Two First-Order Equations and Their Symbol*. The pair operator $\mathbb{D}$ is not allowed: it hides the adjoint, the metric and the signs, and its square is $\Box_\Phi$ on each part only after composing the two lines. A subscript names a part and not a slice: $\tilde\nabla_\Phi$ is the anti-Hermitian part, which keeps the imaginary time and the real space numbers (*The Gradient*).
 
@@ -579,7 +579,7 @@ The four forms remain four distinct conventions and the norms two, because each 
 | $\partial/\partial r'_t$, $\partial/\partial r_{\imath}$ | The two shapes a derivative takes: the material time and a material space coordinate; real parameters, so no dilation stands in front |
 | $\tilde\nabla_\Phi$ | The biquaternionic gradient, $-i\,e_t\partial_{r'_t}+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial_{r_k}$, four components and not pure |
 | $\tfrac12\bigl(\tilde\nabla_\Phi-\tilde\nabla_\Phi^{*}\bigr)$ | The projection $X\mapsto\tfrac12(X-X^{*})$ with the star read on the units at fixed coordinate; on the gradient it gives the operator itself, $-i\,e_t\partial_{r'_t}+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial_{r_k}$ on $r'_t,r_{\imath}$ |
-| $\tilde\nabla_{\mathrm{gco},\Phi}$ | The covariant gradient, $\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}$; its four coefficients $-i\partial/\partial r'_t+\frac{2\pi i\,ϙ}{h}A_t$ and $\partial/\partial r_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath}$, its conjugate $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$ |
+| $\tilde\nabla_{\mathrm{gco},\Phi}$ | The covariant gradient, $\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_{\Phi}$; its four coefficients $-i\partial/\partial r'_t+2\pi i\,ϙA_t$ and $\partial/\partial r_{\imath}+2\pi i\,ϙA_{\imath}$, its conjugate $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$ |
 | $\Box_\Phi$ | The d'Alembertian, $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^2/\partial {r'_t}^2$ |
 | $\Delta_\Phi$ | The spatial Laplacian, $\sum_{\imath\in\{x,y,z\}}\partial^2/\partial r_{\imath}^2$, and nothing else; a bare $\Delta$ is an increment, and a named object takes a calligraphic letter, as in §*The Laplacian Is the Only Delta* |
 | $\tilde R$ | The variable, $\sum_{\imath\in\{t,x,y,z\}} R_{\imath} e_{\imath}$ with $R_{\imath}=r_{\imath}+i r'_{\imath}$; the capital is written once, at the definition of the gradient, and every derivative after it is written on a lowercase parameter |

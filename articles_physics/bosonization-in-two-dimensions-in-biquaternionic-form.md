@@ -143,7 +143,7 @@ with $\Gamma$ the chirality and $\overline{\tilde{Ξ}}$ the coefficient conjugat
 $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}=2\pi\nu_m\overline{\tilde{Ξ}}\,\vec e_y ,
 $$
-and the label balances. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length. The left side keeps the value of $\tilde{Ξ}$; the right side conjugates, which keeps it, and then multiplies on the right by $\vec e_y$, which exchanges it. The equation pairs the two values, and no coefficient could do the same.
+and the label balances. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length. The left side keeps the value of $\tilde{Ξ}$; the right side conjugates, which keeps it, and then multiplies on the right by $\vec e_y$, which exchanges it. The equation pairs the two values, and no coefficient could do the same.
 
 **The mass bilinear.** The mass bilinear of the dictionary is
 $$

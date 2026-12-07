@@ -37,8 +37,8 @@ Stage $1$ defines the object every later stage works on,
 
 $$
 Z[J]=\int\mathcal D\Xi\;\exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\Bigr),\qquad
-\theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S,\qquad
-\theta_{\mathrm{src}}=\frac{2\pi}{h}\int J\Xi ,
+\theta_{\mathrm{act}}=2\pi\mathrm{Re}\,S,\qquad
+\theta_{\mathrm{src}}=2\pi\int J\Xi ,
 $$
 
 and all physics is a derivative of $Z[J]$ with respect to the source.
@@ -51,7 +51,7 @@ Z_{0}[J]=\bigl(\det W\bigr)^{-1/2}\exp\Bigl(-\tfrac12\int J\Delta J\Bigr),\qquad
 \Delta=iW^{-1},
 $$
 
-where $Z_{0}$ and $\Delta$ in the second line are written in the units $\frac{2\pi}{h}=1$ that the rest of the section uses.
+where $Z_{0}$ and $\Delta$ in the second line are written in the units $2\pi=1$ that the rest of the section uses.
 
 Stage $3$ expands the rest. One monomial of $\mathcal L_{\ge3}$ is one vertex, and the functional derivatives bring down fields that Wick's theorem pairs,
 
@@ -310,11 +310,11 @@ All three are properties of the method and not of the algebra. The corpus's cont
 | $\mathcal L$, $S$ | the density and the action, $S=\frac1c\int\mathrm{d}^{4}r_\Phi\,\mathcal L$ |
 | $\mathcal L_{2}$, $\mathcal L_{\ge3}$ | the quadratic part and the rest; the grouping is exact |
 | $Z[J]$ | the generating functional with source $J$ |
-| $\theta_{\mathrm{act}}$ | the action angle, $\frac{2\pi}{h}\mathrm{Re}\,S$ |
+| $\theta_{\mathrm{act}}$ | the action angle, $2\pi\mathrm{Re}\,S$ |
 | $W$, $\Delta=W^{-1}$ | the quadratic operator and its inverse, the propagator |
 | $S_{\mathrm{int}}$ | $\int\mathcal L_{\ge3}$, the interaction |
 | $\mathcal M(\tilde Q_{\Phi})$ | the mass-shell operator, $N(\tilde Q_{\Phi})+m^{2}c^{2}$ |
-| $h$, $\nu_m$ | the action quantum and the mass wave number, $\nu_m=\frac{mc}{h}$ |
+| $h$, $\nu_m$ | the action quantum and the mass wave number, $\nu_m=mc$ |
 | $\Lambda$ | the truncation label: the scale at which the family is read, the cutoff |
 | $d_i$ | the degree of the operator $\mathcal O_i$ |
 | $d_{\max}(\Lambda)$ | the highest degree retained at the label $\Lambda$ |

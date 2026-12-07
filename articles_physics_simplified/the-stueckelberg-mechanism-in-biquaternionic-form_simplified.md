@@ -41,7 +41,7 @@ The count is the same in every representative: fields $4+1=5$, minus one local s
 
 ### 5. The abelian Higgs is the same construction plus a potential, and each mechanism's cost is exact
 
-The abelian Higgs couples the vector to a complex central scalar with $V=\beta(\xi^*\xi-v^2/2)^2$ and $D_\imath=\partial_\imath+i\kappa A_\imath$, whose minimum is at $|\xi|=v/\sqrt2$; writing $\xi=\varrho e^{i\theta_{\mathrm{fld}}}$, the phase enters only through the combination $A_\imath+\frac{1}{\kappa}\partial_\imath\theta_{\mathrm{fld}}$ and shifts under a local transformation. The Stueckelberg field *is* that phase, and the Stueckelberg Lagrangian is what remains of the Higgs Lagrangian when the radial mode is removed — held at its vacuum value — with $\xi=-\frac{v}{\mu}\theta_{\mathrm{fld}}$ and $\mu=\kappa v=\frac{2\pi Q v}{h}$. Conversely the abelian Higgs is the ultraviolet completion: the Stueckelberg mass is a parameter $\mu$, and the Higgs gives it a dynamical origin $\mu=\kappa\langle\varrho\rangle$ plus a radial mode the Stueckelberg model omits.
+The abelian Higgs couples the vector to a complex central scalar with $V=\beta(\xi^*\xi-v^2/2)^2$ and $D_\imath=\partial_\imath+i\kappa A_\imath$, whose minimum is at $|\xi|=v/\sqrt2$; writing $\xi=\varrho e^{i\theta_{\mathrm{fld}}}$, the phase enters only through the combination $A_\imath+\frac{1}{\kappa}\partial_\imath\theta_{\mathrm{fld}}$ and shifts under a local transformation. The Stueckelberg field *is* that phase, and the Stueckelberg Lagrangian is what remains of the Higgs Lagrangian when the radial mode is removed — held at its vacuum value — with $\xi=-\frac{v}{\mu}\theta_{\mathrm{fld}}$ and $\mu=\kappa v=2\pi Q v$. Conversely the abelian Higgs is the ultraviolet completion: the Stueckelberg mass is a parameter $\mu$, and the Higgs gives it a dynamical origin $\mu=\kappa\langle\varrho\rangle$ plus a radial mode the Stueckelberg model omits.
 
 The explicit limit: with $\xi=\frac{1}{\sqrt2}(\varrho+v)e^{i\theta_{\mathrm{fld}}}$, $D_\imath\xi=\frac{1}{\sqrt2}e^{i\theta_{\mathrm{fld}}}[\partial_\imath\varrho+i(\varrho+v)(\partial_\imath\theta_{\mathrm{fld}}+\kappa A_\imath)]$, so the Goldstone enters through $A_\imath+\frac{1}{\kappa}\partial_\imath\theta_{\mathrm{fld}}$ and the local transformation $\xi\mapsto e^{i\kappa\Gamma}\xi$, $A_\imath\mapsto A_\imath-\partial_\imath\Gamma$ shifts $\theta_{\mathrm{fld}}\mapsto\theta_{\mathrm{fld}}+\kappa\Gamma$ — the same shift; the radial mode has mass $m_h^2=2\beta v^2$.
 
@@ -51,7 +51,7 @@ The explicit limit: with $\xi=\frac{1}{\sqrt2}(\varrho+v)e^{i\theta_{\mathrm{fld
 | symmetry of the mass term | shift $\xi\to\xi-\Gamma$ | phase rotation |
 | potential | none | $V=\beta(\xi^*\xi-v^2/2)^2$ |
 | vacuum value | none | $\lvert\xi\rvert=v/\sqrt2$ |
-| mass | parameter $\mu$ | $\mu=\kappa v=\frac{2\pi Q v}{h}$ |
+| mass | parameter $\mu$ | $\mu=\kappa v=2\pi Q v$ |
 | radial mode | absent (or infinitely heavy) | present, $m_h=\sqrt{2\beta}\,v$ |
 | Goldstone mode | $\xi$, kept or removed by the representative | $\theta_{\mathrm{fld}}$, same |
 | parameters | $\mu$ | $v$ and $\beta$ (or $v$ and $m_h$) |

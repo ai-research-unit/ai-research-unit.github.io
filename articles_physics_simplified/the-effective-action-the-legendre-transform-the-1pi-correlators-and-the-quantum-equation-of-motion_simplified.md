@@ -9,7 +9,7 @@
 
 ### 1. The two functionals, and the two angles in the exponent
 
-With the source-valued integral $Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\,e^{i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}}$, where $\theta_{\mathrm{act}}:=2\pi\mathrm{Re}\,S[\tilde\Xi]/h$ and $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle/h$, the exponent holds two real dimensionless angles, not one, each an action or a bilinear form divided by the same $\frac{1}{2\pi}$ and each real because the action and the form are real. The connected functional is $W[\tilde J_{\Phi}]=-i\tfrac{h}{2\pi}\log Z[\tilde J_{\Phi}]$, its functional derivatives give the connected correlation functions, and because the source is module-valued the derivatives take values in tensor powers of the module. For the Gaussian integral of the free theory the connected functional is exact:
+With the source-valued integral $Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\,e^{i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}}$, where $\theta_{\mathrm{act}}:=2\pi\mathrm{Re}\,S[\tilde\Xi]$ and $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle/h$, the exponent holds two real dimensionless angles, not one, each an action or a bilinear form divided by the same $\frac{1}{2\pi}$ and each real because the action and the form are real. The connected functional is $W[\tilde J_{\Phi}]=-i\tfrac{h}{2\pi}\log Z[\tilde J_{\Phi}]$, its functional derivatives give the connected correlation functions, and because the source is module-valued the derivatives take values in tensor powers of the module. For the Gaussian integral of the free theory the connected functional is exact:
 
 $$
 W[\tilde J_{\Phi}]=\tfrac12\bigl\langle\tilde J_{\Phi},W_{\mathrm{kinetic}}^{-1}\tilde J_{\Phi}\bigr\rangle

@@ -193,7 +193,7 @@ $$
 **The Dirac limits.** The non-quantum limit of the polar Dirac equation gives the same Hamilton–Jacobi equation as the scalar case, plus a spin transport equation:
 
 $$
-\tilde\nabla_\Phi\tilde\Xi=\frac{2\pi 1}{h}\Bigl(\frac{\partial_tS_{\tilde\Xi}}{c}e_t+i\nabla S_{\tilde\Xi}\Bigr)\tilde\Xi+O(\varepsilon_{\mathrm{ad}}).
+\tilde\nabla_\Phi\tilde\Xi=2\pi 1\Bigl(\frac{\partial_tS_{\tilde\Xi}}{c}e_t+i\nabla S_{\tilde\Xi}\Bigr)\tilde\Xi+O(\varepsilon_{\mathrm{ad}}).
 $$
 
 The spin does not enter the trajectory at leading order; it enters at the next order, as the BMT equation above.

@@ -52,7 +52,7 @@ $$
 M_W=\frac{gv}{2},\qquad M_Z=\frac{M_W}{\cos\theta_W},\qquad m_h=\sqrt{2\varpi_{\mathrm{cpl}}}\,v,\qquad m_f=\frac{y_f v}{\sqrt2}.
 $$
 
-At fixed $v$ and fixed $\varpi_{\mathrm{cpl}}$, sending the couplings to zero sends the masses to zero. The result is a *massless* free theory: free Maxwell, free Yang–Mills, free massless Dirac, free massless Klein–Gordon. That is not the free layer. The free layer has a free **Proca** equation and a free **massive** Dirac equation, and its own articles are built on $\nu_m=\frac{mc}{h}\neq0$ throughout.
+At fixed $v$ and fixed $\varpi_{\mathrm{cpl}}$, sending the couplings to zero sends the masses to zero. The result is a *massless* free theory: free Maxwell, free Yang–Mills, free massless Dirac, free massless Klein–Gordon. That is not the free layer. The free layer has a free **Proca** equation and a free **massive** Dirac equation, and its own articles are built on $\nu_m=mc\neq0$ throughout.
 
 So the limit is not a point but a ray. Send the couplings to zero *and* the vacuum value to infinity, at fixed masses:
 

@@ -29,7 +29,7 @@ $$
 \mathcal{L}=\mathcal{L}_{0}+\mathcal{L}_{1}+\mathcal{L}_{2}+\mathcal{L}_{\ge3},
 $$
 
-with $\mathcal{L}_{0}$ a constant (a vacuum energy, carried elsewhere as an additive $\Lambda$ and called "not part of the action problem"), $\mathcal{L}_{1}$ a term linear in the field (a source, carried in the generating functional as $\frac{2\pi}{h}\int J\Xi$, and a tadpole that a chosen expansion point removes), $\mathcal{L}_{2}$ the Gaussian hence the propagator, and $\mathcal{L}_{\ge3}$ the vertices. The two groups that matter are $\mathcal{L}_{2}$ and $\mathcal{L}_{\ge3}$; the other two are bookkeeping. The grouping is a reorganisation and not a truncation — nothing is deleted, since a constant and a source are not physics at the level of diagrams, whereas a dropped term would be a missing propagator or vertex showing up as a wrong answer at the first order that needed it.
+with $\mathcal{L}_{0}$ a constant (a vacuum energy, carried elsewhere as an additive $\Lambda$ and called "not part of the action problem"), $\mathcal{L}_{1}$ a term linear in the field (a source, carried in the generating functional as $2\pi\int J\Xi$, and a tadpole that a chosen expansion point removes), $\mathcal{L}_{2}$ the Gaussian hence the propagator, and $\mathcal{L}_{\ge3}$ the vertices. The two groups that matter are $\mathcal{L}_{2}$ and $\mathcal{L}_{\ge3}$; the other two are bookkeeping. The grouping is a reorganisation and not a truncation — nothing is deleted, since a constant and a source are not physics at the level of diagrams, whereas a dropped term would be a missing propagator or vertex showing up as a wrong answer at the first order that needed it.
 
 The grouping is not the expansion parameter. The split is by field degree; the expansion is by coupling. A quartic monomial is of degree four and of order one in its coupling, and the method uses the second number.
 
@@ -56,7 +56,7 @@ so the radial direction acquires three times the mass the transverse directions 
 | rung | $\mathcal{L}_{2}$ | $\mathcal{L}_{\ge3}$ | vertex types |
 |---|---|---|---|
 | central scalar, quartic | the free Klein–Gordon density, $-\mathrm{Sc}(\partial\tilde\Xi^{*}\partial\tilde\Xi)-4\pi^{2}\nu_{m}^{2}\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ | $-\frac{\varpi_{\mathrm{cpl}}}{4}N^{2}$ | one, the four-point |
-| QED | free Dirac plus free Maxwell; no fixing, no ghost, because the QED article stops at the classical action | $\frac{2\pi q}{h}\mathrm{Sc}[\tilde\Xi^{*}\tilde A_{\Phi}\tilde\Xi]$ | one, the fermion–photon |
+| QED | free Dirac plus free Maxwell; no fixing, no ghost, because the QED article stops at the classical action | $2\pi q\mathrm{Sc}[\tilde\Xi^{*}\tilde A_{\Phi}\tilde\Xi]$ | one, the fermion–photon |
 | Yang–Mills | the quadratic connection density plus fixing plus ghost term | the three- and four-gluon terms and the ghost–gluon term, all from the commutator in the curvature | four, with the ghost |
 
 Each row is a truncation and not a derivation. The QED row shows why the truncation is a stage: the classical article collects three terms and stops, while stage $0$ must add the fixing term and the ghost term, because without them $\mathcal{L}_{2}$ is not invertible and stage $2$ has nothing to invert. The fixing and the ghost are not physics added to QED; they are the price of writing its quadratic part as an invertible operator.

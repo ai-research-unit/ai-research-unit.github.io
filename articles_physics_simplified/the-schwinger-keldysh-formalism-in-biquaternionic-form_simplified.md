@@ -15,7 +15,7 @@ $$
 Z[\tilde J_{\Phi,+},\tilde J_{\Phi,-}]=\int\mathcal{D}\tilde\Xi_+\mathcal{D}\tilde\Xi_-\;\exp(i\theta_{\mathrm{act}}^{+}-i\theta_{\mathrm{act}}^{-}+i\theta_{\mathrm{src}}),
 $$
 
-with branch actions $\theta_{\mathrm{act},\pm}=S[\tilde\Xi_\pm]\frac{2\pi}{h}$ and source angle $\theta_{\mathrm{src}}=\frac{2\pi}{h}\int(\tilde J_{\Phi,+}\tilde\Xi_+-\tilde J_{\Phi,-}\tilde\Xi_-)$ — all real and dimensionless — the relative sign between branches being what makes the formalism genuinely *in-in*: the final state is summed over, not fixed.
+with branch actions $\theta_{\mathrm{act},\pm}=2\pi S[\tilde\Xi_\pm]$ and source angle $\theta_{\mathrm{src}}=2\pi\int(\tilde J_{\Phi,+}\tilde\Xi_+-\tilde J_{\Phi,-}\tilde\Xi_-)$ — all real and dimensionless — the relative sign between branches being what makes the formalism genuinely *in-in*: the final state is summed over, not fixed.
 
 The branch-indexed two-point functions $G_{ab}(x,y)=-i\langle T_{\mathcal{C}}\tilde\Xi_a(x)\tilde\Xi_b(y)\rangle$, $a,b\in\{+,-\}$, are not independent:
 

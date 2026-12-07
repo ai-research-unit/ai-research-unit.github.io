@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-fields-and-admissible-terms-of-electrodynamics.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Electrodynamics has one massless photon — the connection of $U(1)_{\mathrm{em}}$ — one Dirac field per charged fermion and an optional charged complex singlet, and at dimension four its density is the boxed $\mathcal L^{(4)}=-\tfrac14 F_{\mu\nu}F_{\mu\nu}+\sum_{f\in\mathrm{ch}}\bar\psi_f\,i\gamma_\mu D_\mu\psi_f-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f+\bigl[(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}\bigr]$, with $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ the one covariant derivative and $ϙ$ the one charge: six structures, $2N_f+4$ with the scalar, carrying $N_f+3$ parameters — twelve for $N_f=9$ with the scalar, ten after the projection's rotation.
+**Claim.** Electrodynamics has one massless photon — the connection of $U(1)_{\mathrm{em}}$ — one Dirac field per charged fermion and an optional charged complex singlet, and at dimension four its density is the boxed $\mathcal L^{(4)}=-\tfrac14 F_{\mu\nu}F_{\mu\nu}+\sum_{f\in\mathrm{ch}}\bar\psi_f\,i\gamma_\mu D_\mu\psi_f-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f+\bigl[(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}\bigr]$, with $D_\mu=\partial_\mu+2\pi iϙA_\mu$ the one covariant derivative and $ϙ$ the one charge: six structures, $2N_f+4$ with the scalar, carrying $N_f+3$ parameters — twelve for $N_f=9$ with the scalar, ten after the projection's rotation.
 
 ## The Load-Bearing Ideas
 
@@ -31,14 +31,14 @@ With the charge matrix inserted, the one derivative separates the free kinetic t
 $$
 \bar\psi_f\,i\gamma_\mu D_\mu\psi_f
 =\bar\psi_f\,i\gamma_\mu\partial_\mu\psi_f
--\frac{2\pi ϙ}{h}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f ,
+-2\pi ϙ\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f ,
 $$
-so the vertex's coefficient is $\frac{2\piϙ}{h}Q_f$, its sign fixed by the sign inside the derivative, a three-point structure. The scalar's derivative is the same, but its square contributes two structures:
+so the vertex's coefficient is $2\piϙQ_f$, its sign fixed by the sign inside the derivative, a three-point structure. The scalar's derivative is the same, but its square contributes two structures:
 $$
 (D_\mu\Xi)^{\natural}(D_\mu\Xi)
 =(\partial_\mu\Xi)^{\natural}(\partial_\mu\Xi)
-+\frac{2\piϙ}{h}A_\mu\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_\mu\Xi\bigr]
-+\Bigl(\frac{2\piϙ}{h}\Bigr)^{2}A_\mu A_\mu\,\Xi^{\natural}\Xi ,
++2\piϙA_\mu\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_\mu\Xi\bigr]
++\Bigl(2\piϙ\Bigr)^{2}A_\mu A_\mu\,\Xi^{\natural}\Xi ,
 $$
 with $\Xi^{\natural}i\overleftrightarrow{\partial}_\mu\Xi=\Xi^{\natural}i\partial_\mu\Xi-(\partial_\mu\Xi^{\natural})i\Xi$; the middle term is the scalar's three-point vertex, with a momentum factor where the fermion's has none, and the last is the seagull, a four-point structure with two photons and no derivative. The seagull is not a new row: it is the second-order term of one expansion, its coefficient fixed by the vertex's and carrying no independent parameter — counting it separately is counting the Taylor series' second term as a new function. The fermion has no seagull because its vertex carries no momentum factor, so $\bar\psi\gamma A\gamma A\psi$ is dimension six and outside the list.
 
@@ -59,7 +59,7 @@ The group forbids the $AA$ vertex (the structure constants vanish), $F^{3}$ (thr
 1. The content is one massless photon, one Dirac field per charged fermion and an optional charged singlet, with no $A_\mu A_\mu$ row.
 2. The group is $U(1)_{\mathrm{em}}$, every representation is one-dimensional, and the vanishing structure constants remove the adjoint, the self-coupling and the $AA$ vertex at once.
 3. The dimension-four list is the curvature, one kinetic term and one mass per species and three scalar terms: $2N_f+4$ structures carrying $N_f+3$ parameters, twelve before the rotation and ten after.
-4. The vertex is the one derivative expanded, with coefficient $\frac{2\piϙ}{h}Q_f$, and the scalar's seagull follows with coefficient $(\frac{2\piϙ}{h})^{2}$ and no independent parameter.
+4. The vertex is the one derivative expanded, with coefficient $2\piϙQ_f$, and the scalar's seagull follows with coefficient $(2\piϙ)^{2}$ and no independent parameter.
 5. $F\tilde F$ is a total derivative with an omitted $\theta$, and twenty display rows survive with every absence named.
 
 ## One-Sentence Version

@@ -108,7 +108,7 @@ and $MLT^{-2}\cdot L^{-2}=ML^{-1}T^{-2}$, an energy density, which is what multi
 
 ## What the Integral Adds, on a Frame
 
-**The five, inherited.** *The Complete Action* lists what the integral adds and the density does not have: the functional, the variational principle, the phase, the boundary data, and the dimension. On a frame all five stand unchanged in kind. $S$ is a functional of the frame and the fields; stationarity is a statement about a region; the phase is $\frac{2\pi S}{h}$; the boundary is data; and the dimension is the display above. Nothing in the frame changes what an integral *is*.
+**The five, inherited.** *The Complete Action* lists what the integral adds and the density does not have: the functional, the variational principle, the phase, the boundary data, and the dimension. On a frame all five stand unchanged in kind. $S$ is a functional of the frame and the fields; stationarity is a statement about a region; the phase is $2\pi S$; the boundary is data; and the dimension is the display above. Nothing in the frame changes what an integral *is*.
 
 **The sixth, which the frame forces.** The flat article can write the variation and let the boundary terms fall off, because its densities carry first derivatives and the surface terms are one integration by parts away. The frame's gravitational term does not have that option. $R$ carries second derivatives of the Gram matrix, so its variation produces a surface term identically — the normal-derivative piece of $\delta g$ — and a variational principle that is to give $\mathcal G_{\imath\jmath}$ must cancel it. The term that cancels it is the Gibbons–Hawking–York one, and it is not optional:
 

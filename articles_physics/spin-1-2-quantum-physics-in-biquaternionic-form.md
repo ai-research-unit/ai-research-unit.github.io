@@ -311,7 +311,7 @@ $$
 \tilde\nabla_\Phi\tilde{Ξ} = 0,
 $$
 
-which is a first-order equation for the field $\tilde{Ξ}$. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+which is a first-order equation for the field $\tilde{Ξ}$. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 ### The Interpretation as a Spinor Field
 

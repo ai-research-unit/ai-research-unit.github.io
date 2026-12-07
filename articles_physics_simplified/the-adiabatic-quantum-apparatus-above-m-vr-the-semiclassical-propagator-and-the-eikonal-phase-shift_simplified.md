@@ -11,12 +11,12 @@
 
 The vertex list is unchanged — three-connection, four-connection, fermion–connection, scalar–connection two- and three-point, scalar self-coupling and Yukawa — and the propagators are unchanged, because the quadratic part of the action is the same quadratic part: the phase is a particular configuration of the scalar, not a new field.
 
-What changes is the external wave function: a leg that would carry a plane wave $e^{ikx}$ now carries $A(x)e^{2\pi iS(x)/h}$, with $A$ (the slow amplitude) varying slowly and $S$ (the fast phase) fast — a substitution in the external state, which produces no new Feynman rule, since the vertex still couples the same fields with the same constant.
+What changes is the external wave function: a leg that would carry a plane wave $e^{ikx}$ now carries $A(x)e^{2\pi iS(x)}$, with $A$ (the slow amplitude) varying slowly and $S$ (the fast phase) fast — a substitution in the external state, which produces no new Feynman rule, since the vertex still couples the same fields with the same constant.
 
 ### 2. The one object the corner adds
 
 $$
-K(x,x')\simeq\frac{1}{(ih)^{n/2}}\sqrt{\left|\det\left(-\frac{\partial^2S}{\partial x\,\partial x'}\right)\right|}\,e^{2\pi iS(x,x')/h},
+K(x,x')\simeq\frac{1}{(ih)^{n/2}}\sqrt{\left|\det\left(-\frac{\partial^2S}{\partial x\,\partial x'}\right)\right|}\,e^{2\pi iS(x,x')},
 $$
 
 where $S(x,x')$ is the classical action between the endpoints, $h$ the constant setting the phase's scale and $n$ the number of coordinates — so the corner's only apparatus-like object is a propagator with a phase and a determinant rather than a vertex.

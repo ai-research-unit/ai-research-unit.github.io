@@ -46,10 +46,10 @@ $$
 
 ### The Units
 
-**Every derivative carries an inverse length.** The gradient differentiates with respect to the coordinates $R_{\imath}$, so each of its four coefficients carries the unit of an inverse length. The term on the right must carry the same unit, and it does: $2\pi\nu_m$ is an inverse length, where $\nu_m=\frac{mc}{h}$ is the mass wave number
+**Every derivative carries an inverse length.** The gradient differentiates with respect to the coordinates $R_{\imath}$, so each of its four coefficients carries the unit of an inverse length. The term on the right must carry the same unit, and it does: $2\pi\nu_m$ is an inverse length, where $\nu_m=mc$ is the mass wave number
 
 $$
-\nu_m=\frac{m\,c}{h},
+\nu_m=m\,c,
 $$
 
 the reciprocal of the Compton wavelength, $1/\nu_m=\lambda_C$ (*The Three Wavenumbers of a Particle*). The mass $m$ alone does not carry an inverse length, and the pair never writes it alone.
@@ -527,7 +527,7 @@ No dot is needed in either writing. The conjugation is $\natural$ at every occur
 | $\tilde\nabla^{\natural}$ | the conjugate gradient, $\sum_{\imath}\varepsilon_{\imath} e_{\imath}\partial/\partial R_{\imath}$ with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ |
 | $L_{\tilde Q}$, $R_{\tilde Q}$ | left and right multiplication by $\tilde Q$ |
 | $\tilde{Ξ}_{\mathrm{sp},L}$, $\tilde{Ξ}_{\mathrm{sp},R}$ | the two components of the Dirac field |
-| $2\pi\nu_m$ | the mass coefficient, with $\nu_m=\frac{mc}{h}$ the mass wave number; central and real |
+| $2\pi\nu_m$ | the mass coefficient, with $\nu_m=mc$ the mass wave number; central and real |
 | $\bullet$ | the corpus's placeholder for a conjugation; not used in this article |
 | $\tilde X\overleftarrow{\tilde\nabla}$ | the right reading of the gradient, $\sum_{\imath}(\partial\tilde X/\partial R_{\imath})e_{\imath}$; also written $\nabla^{R}$ where the differentiated factor has to be named |
 | $\tilde\nabla_{\mathrm{gco}}$ | the locally covariant gradient, $\sum_{\imath} e_{\imath}\tilde\nabla_{\mathrm{gco},{\imath}}$ with central coefficients |

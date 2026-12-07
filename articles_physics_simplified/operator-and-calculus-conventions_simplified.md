@@ -78,7 +78,7 @@ The pair operator is not allowed. No letter gathers the two chiral equations int
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},\qquad
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},\qquad
-\nu_m=\frac{mc}{h},
+\nu_m=mc,
 $$
 
 with $\nu_m$ (the mass wave number, the inverse mass length) real, central, commuting with both gradients, and the only term of either line that names the other part. The massless limit is the same two lines at $\nu_m=0$, each then involving one part alone.

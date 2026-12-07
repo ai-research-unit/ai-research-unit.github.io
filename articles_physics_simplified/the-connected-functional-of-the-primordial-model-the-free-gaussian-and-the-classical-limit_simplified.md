@@ -40,7 +40,7 @@ What the pair does not do is renormalise. $K^{-1}$ is the bare propagator, its l
 ### 4. Tree level: the saddle is the field equation
 
 $$
-Z[\tilde J]\to\exp\Bigl(i\frac{2\pi}{h}\bigl(S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle\bigr)\Bigr),
+Z[\tilde J]\to\exp\Bigl(i\,2\pi\bigl(S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle\bigr)\Bigr),
 \qquad
 W_{\mathrm{tree}}=S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle,
 \qquad

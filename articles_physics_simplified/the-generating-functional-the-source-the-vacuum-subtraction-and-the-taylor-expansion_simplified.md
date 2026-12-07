@@ -9,7 +9,7 @@
 
 ### 1. A source is a probe, not a field
 
-The term $\langle\tilde J_{\Phi},\tilde\Xi\rangle$ is added to the exponent and nothing is added to the measure, so $\tilde J_{\Phi}$ does not fluctuate: it changes the *question*, not the theory. The first derivative of $Z$ is the field's response to a tilt, and that is the only definition of a correlator that does not presuppose the answer — which is why the second rung of the chain is $Z$ and not $G_n$. One derivative brings down $i\frac{2\pi}{h}\tilde\Xi$, so
+The term $\langle\tilde J_{\Phi},\tilde\Xi\rangle$ is added to the exponent and nothing is added to the measure, so $\tilde J_{\Phi}$ does not fluctuate: it changes the *question*, not the theory. The first derivative of $Z$ is the field's response to a tilt, and that is the only definition of a correlator that does not presuppose the answer — which is why the second rung of the chain is $Z$ and not $G_n$. One derivative brings down $i\,2\pi\tilde\Xi$, so
 
 $$
 \theta_{\mathrm{act}}:=\frac{2\pi\,\mathrm{Re}\,S}{h},\qquad
@@ -51,7 +51,7 @@ and $-\frac{\lambda}{K^{4}}+\frac{3}{K^{2}}-\frac{3\lambda}{K^{4}}=\frac{3}{K^{2
 ### 6. The logarithm is a second, different removal
 
 $$
-W[\tilde J_{\Phi}]=-i\frac{1}{2\pi}\log Z[\tilde J_{\Phi}],\qquad Z=\exp\Big(\frac{2\pi i}{h}W\Big),
+W[\tilde J_{\Phi}]=-i\frac{1}{2\pi}\log Z[\tilde J_{\Phi}],\qquad Z=\exp\Big(2\pi iW\Big),
 $$
 
 and $W$'s coefficients are the connected correlators: the division removes components with no external point, the logarithm removes products of components that each have one. On the $3\times3$ instance with $K=\begin{pmatrix}2&0.3&0\\0.3&1.4&0.2\\0&0.2&1.1\end{pmatrix}$ and $J=(0.5,-0.4,0.9)$: $\xi=K^{-1}J=(0.322647,-0.484316,0.906239)$, $W=\frac12J^{\mathsf T}K^{-1}J=0.58533264$, the second derivative of $\log Z$ is $K^{-1}$, and the second derivative of $Z$ over $Z$ is $K^{-1}+\xi\xi^{\mathsf T}$. **At $J=0$ they coincide and the correlator is the propagator; at $J\ne0$ they differ by exactly the disconnected product.** The Legendre identity then gives $W+\Gamma=1.17066529=J^{\mathsf T}\xi$.

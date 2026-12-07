@@ -68,7 +68,7 @@ $$
 **The three wavenumbers.** One four-momentum, divided by $h$, gives three numbers:
 
 $$
-\tilde\Upsilon_\Phi=\frac{\tilde P_\Phi}{h}=i\,\nu_t^{\prime}\,e_t+\vec\nu_\Phi,\qquad \nu_t^{\prime}=E,\quad \vec\nu_\Phi=\frac{\vec p}{h},\quad \nu_m=\frac{mc}{h},
+\tilde\Upsilon_\Phi=\tilde P_\Phi=i\,\nu_t^{\prime}\,e_t+\vec\nu_\Phi,\qquad \nu_t^{\prime}=E,\quad \vec\nu_\Phi=\vec p,\quad \nu_m=mc,
 $$
 
 $$
@@ -105,15 +105,15 @@ $$
 **The path integral, and what its weight is.** The weight is a central element, not a complex number:
 
 $$
-\boxed{\;\exp(i\theta_{\mathrm{act}})=\cos\!\Big(\frac{2\pi S}{h}\Big)e_t+\sin\!\Big(\frac{2\pi S}{h}\Big)i e_t\in\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}\;}
+\boxed{\;\exp(i\theta_{\mathrm{act}})=\cos\!\Big(2\pi S\Big)e_t+\sin\!\Big(2\pi S\Big)i e_t\in\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}\;}
 $$
 
 $$
-\frac{S}{h}=\int_{r'_{t,i}}^{r'_{t,f}}\mathrm{Sc}\bigl(\tilde\Upsilon_\Phi\,d\tilde R_\Phi^{\natural}\bigr),\qquad
+S=\int_{r'_{t,i}}^{r'_{t,f}}\mathrm{Sc}\bigl(\tilde\Upsilon_\Phi\,d\tilde R_\Phi^{\natural}\bigr),\qquad
 \exp(i\theta_{\mathrm{act}})\bigl(\exp(i\theta_{\mathrm{act}})\bigr)^{\dagger}=e_t .
 $$
 
-**The non-trivial claim.** The Feynman weight is $*$-unitary but not $\natural$-unitary unless $\frac{2\pi S}{h}\in\pi\mathbb{Z}$. The distinction matters: the path integral lives in the centre, where both the phase and its conjugate are available, and that is why the two sectors can be summed over one measure.
+**The non-trivial claim.** The Feynman weight is $*$-unitary but not $\natural$-unitary unless $2\pi S\in\pi\mathbb{Z}$. The distinction matters: the path integral lives in the centre, where both the phase and its conjugate are available, and that is why the two sectors can be summed over one measure.
 
 **The measurement, in three lines.**
 
@@ -197,7 +197,7 @@ $$
 $$
 
 $$
-\nu_m=\frac{mc}{h}.
+\nu_m=mc.
 $$
 
 **The non-trivial claims, four of them.**
@@ -264,8 +264,8 @@ $$
 **Minimal coupling.** The gradient is replaced by the locally covariant gradient, and the coupling is a **left multiplication** by the potential:
 
 $$
-\boxed{\;\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_\Phi,\qquad
-(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=(\tilde\nabla_\Phi)^{\natural}+\frac{2\pi i\,ϙ}{h}\tilde A_\Phi^{\natural}\;}
+\boxed{\;\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi,\qquad
+(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=(\tilde\nabla_\Phi)^{\natural}+2\pi i\,ϙ\tilde A_\Phi^{\natural}\;}
 $$
 
 The conjugate of the operator is the quaternion conjugate, not the operator of the opposite charge. That asymmetry is the reason the electric and magnetic entries cannot be read as two independent couplings.
@@ -284,7 +284,7 @@ $$
 \boxed{\;\vec r(r'_t)=\vec r(0)+\frac{c^{2}\vec p}{H}r'_t-\frac{i}{4\pi H}\bigl(e^{2i\theta_{\mathrm{evo}}}-1\bigr)\vec A\;}
 $$
 
-with $\theta_{\mathrm{evo}}=\mathrm{Sc}(\tilde H_\Psi)4\pi^{2} \,r'_t$ and $\vec A=\vec\alpha(0)-c\vec p/H$. Because $\{\alpha_k,H\}=2cp_k\,\mathrm{id}$, the velocity splits exactly into a drift and a trembling term, and the trembling frequency is $\frac{2\pi 2E}{h}$. The non-trivial point is that the frequency is twice the energy over $\frac{1}{2\pi}$: the interference is between the two branches.
+with $\theta_{\mathrm{evo}}=\mathrm{Sc}(\tilde H_\Psi)4\pi^{2} \,r'_t$ and $\vec A=\vec\alpha(0)-c\vec p/H$. Because $\{\alpha_k,H\}=2cp_k\,\mathrm{id}$, the velocity splits exactly into a drift and a trembling term, and the trembling frequency is $2\pi 2E$. The non-trivial point is that the frequency is twice the energy over $\frac{1}{2\pi}$: the interference is between the two branches.
 
 **The hydrogen atom.** The Dirac equation with the Coulomb potential $V(r)=-\kappa/r$, $\kappa=\mathfrak{Z}e^{2}/(4\pi\epsilon_0)$, gives the exact fine structure. The spin–orbit coupling is written with the spin generator
 
@@ -433,7 +433,7 @@ and the monogamy inequality follows from the same determinant.
 
 The d'Alembertian is a product and it is central. The mass is the distance between the two chiral halves of the Dirac equation, and it is the only coupling between them. Chirality is a right multiplication because left multiplication is blind to it. The path-integral weight is a central element, $*$-unitary and not $\natural$-unitary. The Bell states are the primitive idempotents of the tensor algebra, and the multi-qubit obstruction is the absence of a tensor factorisation inside $\mathbb{B}$.
 
-**Three things the category refuses.** It does not quantise: the fields are one-particle fields, and the second quantisation is the next step, stated once as a postulate in *From the Field Equation to the Quantum Field* in *Biquaternion Universe Action* and applied in each field's own band — including the twenty-six applications this category now carries in its own `#### The quantum apparatus` slots. It does not derive $h$: $h$ enters through $\nu_m=\frac{mc}{h}$. It does not solve the measurement problem: it rewrites the collapse as a congruence and leaves the interpretation open.
+**Three things the category refuses.** It does not quantise: the fields are one-particle fields, and the second quantisation is the next step, stated once as a postulate in *From the Field Equation to the Quantum Field* in *Biquaternion Universe Action* and applied in each field's own band — including the twenty-six applications this category now carries in its own `#### The quantum apparatus` slots. It does not derive $h$: $h$ enters through $\nu_m=mc$. It does not solve the measurement problem: it rewrites the collapse as a congruence and leaves the interpretation open.
 
 ## Summary of Notation
 

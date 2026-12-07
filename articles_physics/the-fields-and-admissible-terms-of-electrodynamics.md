@@ -26,7 +26,7 @@ $$
 \;}
 $$
 
-with $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ the one covariant derivative and $ϙ$ the one charge.
+with $D_\mu=\partial_\mu+2\pi iϙA_\mu$ the one covariant derivative and $ϙ$ the one charge.
 
 **What it does not do.** It does not write the coefficients into an action, and it does not vary anything. The
 density slot does both. This article states what may appear and why nothing else may.
@@ -84,7 +84,7 @@ the free kinetic term from the vertex,
 $$
 \bar\psi_f i\gamma_\mu D_\mu\psi_f
 =\bar\psi_f i\gamma_\mu\partial_\mu\psi_f
--\frac{2\pi ϙ}{h}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f ,
+-2\pi ϙ\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f ,
 $$
 and the second term is the whole interaction of the category. The equality of the charge in the derivative and the
 charge in the vertex is not an assumption: it is what one derivative with one coefficient means, and
@@ -200,7 +200,7 @@ operators sit at dimension six rather than four.
 contracted with another index, and the only objects carrying one are $\partial_{\imath}$ and $A_{\imath}$. The first
 gives $A^{2}$ at dimension two (a mass) and $A\partial A$ at dimension three (gauge dependent); the second derivative
 gives $F^{2}$ at four. Since $A_{\imath}$ enters the matter sector only through the product
-$\frac{2\piϙ}{h}A_{\imath}$, whose dimension is one, the same count applies to the interaction: one curvature squared
+$2\piϙA_{\imath}$, whose dimension is one, the same count applies to the interaction: one curvature squared
 and nothing else.
 
 **What the count forecloses before any symmetry argument.** $A^{3}$ is dimension three, $A^{5}$ is five, and there
@@ -213,15 +213,15 @@ except through $F$ or $\partial\cdot A$. The group argument then removes what th
 The one interaction of the category is the derivative's expansion, and expanding it twice is worth doing because the
 second expansion is the seagull and the seagull is where a naive count goes wrong.
 
-**The first expansion.** With $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ and the charge matrix inserted,
+**The first expansion.** With $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and the charge matrix inserted,
 
 $$
 \bar\psi_f\,i\gamma_{\imath} D_{\imath}\psi_f
 =\bar\psi_f\,i\gamma_{\imath}\partial_{\imath}\psi_f
--\frac{2\piϙ}{h}\bar\psi_f\gamma_{\imath} A_{\imath} Q_f\psi_f ,
+-2\piϙ\bar\psi_f\gamma_{\imath} A_{\imath} Q_f\psi_f ,
 $$
 
-so the vertex's coefficient is $\frac{2\piϙ}{h}Q_f$, and its sign is fixed by the sign inside the derivative. The
+so the vertex's coefficient is $2\piϙQ_f$, and its sign is fixed by the sign inside the derivative. The
 vertex is a three-point structure: one photon, one fermion, one antifermion.
 
 **The second expansion: the scalar.** For the scalar the derivative is the same, but its square contributes two
@@ -230,8 +230,8 @@ structures rather than one:
 $$
 (D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi)
 =(\partial_{\imath}\Xi)^{\natural}(\partial_{\imath}\Xi)
-+\frac{2\piϙ}{h}A_{\imath}\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi\bigr]
-+\Bigl(\frac{2\piϙ}{h}\Bigr)^{2}A_{\imath} A_{\imath}\,\Xi^{\natural}\Xi ,
++2\piϙA_{\imath}\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi\bigr]
++\Bigl(2\piϙ\Bigr)^{2}A_{\imath} A_{\imath}\,\Xi^{\natural}\Xi ,
 $$
 
 with $\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi=\Xi^{\natural}i\partial_{\imath}\Xi-(\partial_{\imath}
@@ -337,7 +337,7 @@ states the complementarity: the two layers' row sets are disjoint in content and
 11. $F\tilde F$. Dimension four, a total derivative, coefficient $\theta$ omitted.
 12. The ledger. Twenty rows, $1+9+1+9$.
 13. The dimensions. $[A]=1$, $[\psi]=\tfrac32$, $[\Xi]=1$, $[F]=2$; every row totals four.
-14. The seagull. Coefficient $(\frac{2\piϙ}{h})^{2}$, fixed by the vertex's; no independent parameter.
+14. The seagull. Coefficient $(2\piϙ)^{2}$, fixed by the vertex's; no independent parameter.
 15. The composites. $uud\to+1$, $udd\to0$, $\Delta^{++}\to+2$, $u\bar d\to+1$.
 16. The free layer. $ϙ=0$ deletes every $ϙ$-odd row and keeps the twenty-row skeleton's free half.
 
@@ -365,7 +365,7 @@ belong to the effective theory. Twenty rows of the display survive, and every ab
 | $\Xi$ | the optional charged complex scalar |
 | $Q_f$ | the charge of species $f$ in units of $ϙ$ |
 | $ϙ$ | the one charge; $ϙ=-e$ for the electron |
-| $D_\mu$ | $\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ |
+| $D_\mu$ | $\partial_\mu+2\pi iϙA_\mu$ |
 | $N_f$ | the number of charged fermion species, nine in the projection |
 | $\varpi_{\mathrm{cpl}}$ | the scalar quartic coupling |
 | $\theta$ | the coefficient of $F\tilde F$, omitted by the projection |

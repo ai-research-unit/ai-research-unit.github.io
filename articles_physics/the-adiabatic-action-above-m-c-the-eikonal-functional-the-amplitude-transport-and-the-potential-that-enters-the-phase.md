@@ -26,14 +26,14 @@ What the corner is, in one sentence. A substitution — one fast phase, one slow
 One substitution, written on the scalar and then on the other two sectors.
 
 $$
-\Xi(x)=A(x)\,e^{2\pi iS(x)/h},
+\Xi(x)=A(x)\,e^{2\pi iS(x)},
 \qquad
 A=A^{\dagger},
 \qquad
 S\ \text{real},
 $$
 
-with $A$ varying on a scale long compared with $1/|\partial S|$, in the units of $\frac{1}{2\pi}$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. The corpus's corner writes the same object with $h$ — its ansatz is $|\mathbf p|^{-1/2}\exp(\frac{2\pi i}{h}\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, the phase being $2\pi S/h$: the displays below fold the constant into the units and carry no explicit factor, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; the two orders that survive are the two equations of the box, and the next order is the corner's error.
+with $A$ varying on a scale long compared with $1/|\partial S|$, in the units of $\frac{1}{2\pi}$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. The corpus's corner writes the same object with $h$ — its ansatz is $|\mathbf p|^{-1/2}\exp(2\pi i\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, the phase being $2\pi S/h$: the displays below fold the constant into the units and carry no explicit factor, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; the two orders that survive are the two equations of the box, and the next order is the corner's error.
 
 The substitution is made one mode at a time, and that is a fact about this phase rather than about the method. $\Xi$ is Hermitian and its frame is quotiented by the four diagonal phases, so the matrix has no phase coordinate; what the corner approximates is each of the sixteen real modes separately, which is [the corner](../articles_internal/archives/Approximations/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html)'s phrase *one scalar mode at a time*. The complex form is then a bookkeeping device for a real mode's two quadratures, the real solution being the real part, and the fast average over the phase is what makes the two orders of the box separate. A reader who reads the substitution as a decomposition of $\Xi$ has read it as a chart, and this is not a chart.
 

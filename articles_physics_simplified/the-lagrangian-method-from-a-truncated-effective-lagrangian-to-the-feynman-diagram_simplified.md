@@ -13,8 +13,8 @@ The input is $S[\Xi]=\int\mathrm{d}^{4}r\,\mathcal{L}(\Xi,\partial\Xi)$ with $\m
 
 $$
 Z[J]=\int\mathcal{D}\Xi\exp\bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\bigr),\qquad
-\theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S,\quad
-\theta_{\mathrm{src}}=\frac{2\pi}{h}\int J\Xi;
+\theta_{\mathrm{act}}=2\pi\mathrm{Re}\,S,\quad
+\theta_{\mathrm{src}}=2\pi\int J\Xi;
 $$
 
 $$

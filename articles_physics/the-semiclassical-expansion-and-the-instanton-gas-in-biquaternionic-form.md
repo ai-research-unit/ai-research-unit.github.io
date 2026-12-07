@@ -216,7 +216,7 @@ $$
 In the forbidden region the momentum is imaginary, $p=i\kappa$ with $\kappa=\sqrt{2m(V-E)}$, and the phase becomes a real exponential. Matching across the barrier gives
 
 $$
-T\approx\exp\left(-\frac{2\pi 2}{h}\int_{x_1}^{x_2}\sqrt{2m\left(V(x)-E\right)}\;dx\right),
+T\approx\exp\left(-2\pi 2\int_{x_1}^{x_2}\sqrt{2m\left(V(x)-E\right)}\;dx\right),
 $$
 
 whose exponent is the imaginary part of the action across the barrier. The piecewise-constant barrier is the case in which $\kappa$ is constant and the exponent is $2\kappa a$.

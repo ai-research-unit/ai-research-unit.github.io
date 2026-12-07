@@ -6,7 +6,7 @@
 **Claim.** The connection's own field strength is not an observable — in the non-abelian theory $\tilde{F}\mapsto Q\tilde{F}Q^{-1}$ under a local transformation, so only invariant combinations carry physical meaning — and the simplest such observable is the holonomy around a closed curve, the Wilson loop, the trace of the path-ordered exponential of the connection:
 
 $$
-W(C)=\mathrm{Tr}\,\mathcal{P}\exp\Bigl(\frac{2\pi\varkappa}{h}\oint_C\sum_{\imath}\varepsilon_{\imath}A_{\imath}\,dx_{\imath}\Bigr),
+W(C)=\mathrm{Tr}\,\mathcal{P}\exp\Bigl(2\pi\varkappa\oint_C\sum_{\imath}\varepsilon_{\imath}A_{\imath}\,dx_{\imath}\Bigr),
 $$
 
 with $\varkappa$ the charge, $h$ the action quantum, $\varepsilon=(1,-1,-1,-1)$ the plain weight of the algebra so that $\sum_{\imath}\varepsilon_{\imath}A_{\imath}dx_{\imath}=A_0dx_0-\sum_{\imath\in\{x,y,z\}}A_{\imath}dx_{\imath}$, and $\mathcal{P}$ path ordering.
@@ -17,7 +17,7 @@ Without the trace the holonomy is a group element $U(C)$; with it, an invariant 
 
 ### 1. The abelian loop is the flux, and the non-abelian one needs a surface
 
-For an abelian connection the holonomy is $W(C)=\exp\bigl(\frac{2\pi\varkappa}{h}\oint_C\sum_{\imath}\varepsilon_{\imath}A_{\imath}dx_{\imath}\bigr)$, the $i$ of the phase being carried by the material sector itself through $\tilde{A}_{\Phi,\imath}=iA_{\imath}e_t$, so that the line integral is a central imaginary scalar whose exponential is a phase; by Stokes' theorem it equals the enclosed flux, which is the Aharonov–Bohm statement, holding whether or not the field vanishes on the loop.
+For an abelian connection the holonomy is $W(C)=\exp\bigl(2\pi\varkappa\oint_C\sum_{\imath}\varepsilon_{\imath}A_{\imath}dx_{\imath}\bigr)$, the $i$ of the phase being carried by the material sector itself through $\tilde{A}_{\Phi,\imath}=iA_{\imath}e_t$, so that the line integral is a central imaginary scalar whose exponential is a phase; by Stokes' theorem it equals the enclosed flux, which is the Aharonov–Bohm statement, holding whether or not the field vanishes on the loop.
 
 For the non-abelian theory the surface form is not the naive exponentiation of the flux: because the field strength does not commute with itself at different points, the surface integral must itself be path ordered,
 
@@ -62,7 +62,7 @@ Its divergent part is $-\frac{i\kappa_{\mathrm{div}}}{2}\mathrm{perim}(C)$ with 
 
 Both laws are quoted in the Euclidean case, where the exponent is real and negative. The rectangular loop of width $L$ and temporal extent $T\gg L$ is the worldline of a pair of static sources, with $\langle W(C_{L\times T})\rangle\sim\exp(-iTV(L))$, so an area law corresponds to a linearly rising potential and a perimeter law to one that flattens.
 
-In the framework the order parameter is the expectation of the scalar part of the holonomy of a material-sector connection, $\langle W(C)\rangle=\bigl\langle\mathrm{Tr}\,\mathcal{P}\exp\bigl(\frac{2\pi\varkappa}{h}\oint_C\sum\varepsilon_{\imath}\tilde{A}_{\Phi,\imath}dx_{\imath}\bigr)\bigr\rangle$, with the trace over the informational realisation of the symmetry group and the average over material-sector configurations — the two fixed-point sectors appearing in the two operations.
+In the framework the order parameter is the expectation of the scalar part of the holonomy of a material-sector connection, $\langle W(C)\rangle=\bigl\langle\mathrm{Tr}\,\mathcal{P}\exp\bigl(2\pi\varkappa\oint_C\sum\varepsilon_{\imath}\tilde{A}_{\Phi,\imath}dx_{\imath}\bigr)\bigr\rangle$, with the trace over the informational realisation of the symmetry group and the average over material-sector configurations — the two fixed-point sectors appearing in the two operations.
 
 ### 5. The loop is a worldline phase
 

@@ -56,13 +56,13 @@ and for a part of value $R$, $Q\vec e_z=+iQ$ and the same line returns $ϙ_RQ$; 
 Why the right: a left multiplication keeps the letter of both parts, so $Q\mapsto aQ$ applies one element to the two parts and can give them no separate charges, whatever $a$ is; independent charges therefore need the right slot, and they need an element of two unequal parts, since a right multiplication by an element of a single value multiplies both by the same factor. The covariant derivative follows,
 
 $$
-D_{\imath}Q=\frac{\partial Q}{\partial R_{\imath}}+\frac{2\pi i}{h}A_{\imath}\,Q\,b,\qquad A_{\imath}\longmapsto A_{\imath}-\frac{\partial\Gamma}{\partial R_{\imath}},
+D_{\imath}Q=\frac{\partial Q}{\partial R_{\imath}}+2\pi iA_{\imath}\,Q\,b,\qquad A_{\imath}\longmapsto A_{\imath}-\frac{\partial\Gamma}{\partial R_{\imath}},
 $$
 
 with $(D_{\imath}Q)'=D_{\imath}Q\,e^{i\theta_{\mathrm{cph}}}$ for arbitrary $ϙ_L,ϙ_R$, because $b$ commutes with the exponential it generates and the offending term cancels the shift of $A_{\imath}$; and the curvature is
 
 $$
-[D_{\imath},D_{\jmath}]Q=\frac{2\pi i}{h}F_{\imath\jmath}\,Q\,b,\qquad F_{\imath\jmath}=\frac{\partial A_{\jmath}}{\partial R_{\imath}}-\frac{\partial A_{\imath}}{\partial R_{\jmath}},
+[D_{\imath},D_{\jmath}]Q=2\pi iF_{\imath\jmath}\,Q\,b,\qquad F_{\imath\jmath}=\frac{\partial A_{\jmath}}{\partial R_{\imath}}-\frac{\partial A_{\imath}}{\partial R_{\jmath}},
 $$
 
 an identity for arbitrary charges. The charge element multiplies on the right and the parent connection on the left; the two coincide only in the central case $ϙ_L=ϙ_R$, and a reader comparing the two forms compares them at equal charges.
@@ -97,7 +97,7 @@ Two decompositions are in play and must not be conflated: the value decompositio
 |---|---|
 | The two-valued structure and its Lorentz invariance | supplied |
 | The oddness of the mass, the bilinear, the bar as exchanger | supplied |
-| The chiral covariant derivative with curvature $\frac{2\pi i}{h}FQb$ | supplied |
+| The chiral covariant derivative with curvature $2\pi iFQb$ | supplied |
 | The mass selection rule: invariant iff $ϙ_L=ϙ_R$ | supplied |
 | The vector-like character of the centre | supplied |
 | The global-to-local connection argument itself | transcribed |

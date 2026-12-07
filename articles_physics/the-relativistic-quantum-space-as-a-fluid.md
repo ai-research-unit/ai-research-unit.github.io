@@ -39,7 +39,7 @@ The two equations of the reading are the algebra's own operators acting on that 
 
 $$
 \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde\Xi=0,
-\qquad \nu_m=\frac{mc}{h},
+\qquad \nu_m=mc,
 $$
 
 where $\Box_\Phi$ is central with real coefficients, so the one biquaternion equation is four complex equations, one per coefficient. The spinor case is the biquaternionic Dirac equation, one element acting on another by left multiplication,
@@ -54,7 +54,7 @@ Both are the subjects of their own articles ([the Klein–Gordon equation in biq
 
 "Relativistic" is a property of the algebra and not an add-on. A Lorentz transformation is invertible acting by multiplication, $\tilde\Xi\mapsto\tilde M\tilde\Xi$ with $N(\tilde M)=1$, and the quaternionic norm $N=\langle\tilde\Xi\rangle_{\natural}$ is central, so it is carried into itself. The d'Alembertian is central. Nothing is added to make the equation covariant; the covariance is the multiplication.
 
-"Quantum" in this reading is quantum-mechanical and not quantized. The constant $\frac{1}{2\pi}$ enters twice: through the wave number $\nu_m=\frac{mc}{h}$, and through the phase, which carries the action in units of $\frac{1}{2\pi}$. One field is present. There is no Fock space, no creation operator, no vacuum state and no trace. The reading is first-quantized throughout, and the quantized field is the subject of *Biquaternion Universe Quantum Fields*.
+"Quantum" in this reading is quantum-mechanical and not quantized. The constant $\frac{1}{2\pi}$ enters twice: through the wave number $\nu_m=mc$, and through the phase, which carries the action in units of $\frac{1}{2\pi}$. One field is present. There is no Fock space, no creation operator, no vacuum state and no trace. The reading is first-quantized throughout, and the quantized field is the subject of *Biquaternion Universe Quantum Fields*.
 
 ## Why a Fluid Is the Right Word
 
@@ -219,7 +219,7 @@ The family is thirty-six articles in three places. This one opens the eight that
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | The current |
 | $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\tilde S_{\Psi}$ | The spin element, Hermitian |
-| $\nu_m=\frac{mc}{h}$ | Mass wave number |
+| $\nu_m=mc$ | Mass wave number |
 | $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Sign of the scalar part against the modulus; $\pm1$ on $\Sigma_{10}$, where the scalar case sits; $\varrho\,e^{i\theta_{\mathrm{pha}}}$ |
 | $c$ | The limiting speed of the frame structure |
 

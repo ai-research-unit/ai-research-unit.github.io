@@ -40,7 +40,7 @@ survived the filters.
 ## The Strategy
 
 **The blocks.** $A_{\imath}$, $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, $\psi_f$,
-$\bar\psi_f$, $\Xi$, $\Xi^{\natural}$, $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$, the constants, and the
+$\bar\psi_f$, $\Xi$, $\Xi^{\natural}$, $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$, the constants, and the
 algebra's own objects: the product, the conjugation $\natural$, the scalar part $\mathrm{Sc}$, and the norm. A
 structure is a polynomial in the blocks with constant coefficients.
 

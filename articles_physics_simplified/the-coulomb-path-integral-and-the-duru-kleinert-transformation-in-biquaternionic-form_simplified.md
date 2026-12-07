@@ -5,13 +5,13 @@
 
 **Claim.** The Coulomb potential $V(r)e_t=-(\kappa/r)e_t$ is a central scalar, so its singularity defeats the short-time slicing; the Duru–Kleinert transformation repairs this by a path-dependent pseudo-time $dr'_t=r(s)\,ds$, which turns the potential into the constant $-\kappa$, and by the Kustaanheimo–Stiefel map, whose norm identity $r=\langle\varsigma\rangle_\natural$ is the square root of the position, leaving the action of a four-dimensional isotropic oscillator — but the algebra supplies the reading, not the measure.
 
-**Symbols:** $\kappa$ the Coulomb strength; $r$ the radius; $\nu_m=\frac{mc}{h}$ the mass wave number; $m$ the mass; $\varepsilon$ the step; $s$ the pseudo-time; $\varsigma\in\mathbb{R}^{4}$ the KS coordinates; $N(\varsigma)=\lvert\varsigma\rvert^{2}$; $\langle\varsigma\rangle_\natural$ the quaternion norm; $J$ the map's Jacobian; $E$ the energy; $i r'_t$ the material time axis.
+**Symbols:** $\kappa$ the Coulomb strength; $r$ the radius; $\nu_m=mc$ the mass wave number; $m$ the mass; $\varepsilon$ the step; $s$ the pseudo-time; $\varsigma\in\mathbb{R}^{4}$ the KS coordinates; $N(\varsigma)=\lvert\varsigma\rvert^{2}$; $\langle\varsigma\rangle_\natural$ the quaternion norm; $J$ the map's Jacobian; $E$ the energy; $i r'_t$ the material time axis.
 
 ## The Load-Bearing Ideas
 
 ### 1. Why the slicing fails, in the algebra's terms
 
-The short-time kernel is $(\frac{2\pi\nu_m}{2\pi ic\varepsilon})^{3/2}\exp(i\theta_{\mathrm{cou}})+O(\varepsilon^{2})$ with $\theta_{\mathrm{cou}}=\frac{2\pi}{h}(\frac{m\lvert\vec r_{\mathrm{src}}-\vec r\rvert^{2}}{2\varepsilon}-\varepsilon V(\vec r))$, real. For $V=-\kappa/r$ the potential term is $+\kappa\varepsilon/r$, so for a path passing within $\lesssim\frac{2\pi\kappa\varepsilon}{h}$ of the origin the phase is not small and the expansion fails. The algebra's reading is immediate and negative: $\tilde V_\Phi=-(\kappa/r)e_t$ is a central scalar, a function of $r$ alone with no vector part and no sector dependence, so the singularity is entirely in the centre — the sector structure is invisible to it, and nothing in the algebra can smooth it.
+The short-time kernel is $(\frac{2\pi\nu_m}{2\pi ic\varepsilon})^{3/2}\exp(i\theta_{\mathrm{cou}})+O(\varepsilon^{2})$ with $\theta_{\mathrm{cou}}=2\pi(\frac{m\lvert\vec r_{\mathrm{src}}-\vec r\rvert^{2}}{2\varepsilon}-\varepsilon V(\vec r))$, real. For $V=-\kappa/r$ the potential term is $+\kappa\varepsilon/r$, so for a path passing within $\lesssim\,2\pi\kappa\varepsilon$ of the origin the phase is not small and the expansion fails. The algebra's reading is immediate and negative: $\tilde V_\Phi=-(\kappa/r)e_t$ is a central scalar, a function of $r$ alone with no vector part and no sector dependence, so the singularity is entirely in the centre — the sector structure is invisible to it, and nothing in the algebra can smooth it.
 
 ### 2. The pseudo-time removes the singularity
 

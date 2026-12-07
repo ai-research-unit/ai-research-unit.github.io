@@ -14,7 +14,7 @@ $$
 ### 1. The ansatz, and the two orders it produces
 
 $$
-\Xi(x)=A(x)\,e^{2\pi iS(x)/h},\qquad A=A^{\dagger},\qquad S\ \text{real},
+\Xi(x)=A(x)\,e^{2\pi iS(x)},\qquad A=A^{\dagger},\qquad S\ \text{real},
 $$
 
 where $A$ (the slow amplitude, a Hermitian matrix), $S$ (the fast phase) and $h$ (the constant setting the phase's scale) are the corner's three objects, and $A$ varies on a scale long compared with $1/|\partial S|$, so $\partial_{\imath}S$ is the momentum. For one real scalar with $\mathcal{L}=\tfrac12(\partial\Xi_{\mathrm{mdl}})^2-V(\Xi_{\mathrm{mdl}})$, the substitution gives

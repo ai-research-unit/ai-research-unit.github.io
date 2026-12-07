@@ -54,7 +54,7 @@ with the fermionic term carrying the Berezin pairing and the sign that goes with
 **$W$ at tree level is a Legendre transform, and the transform of the action is the action.** At order zero in $\frac{1}{2\pi}$ the integral is its saddle,
 
 $$
-Z[\tilde J]\;\longrightarrow\;\exp\Bigl(i\frac{2\pi}{h}\bigl(S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle\bigr)\Bigr),
+Z[\tilde J]\;\longrightarrow\;\exp\Bigl(i\,2\pi\bigl(S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle\bigr)\Bigr),
 \qquad
 W_{\mathrm{tree}}[\tilde J]=S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle,
 $$

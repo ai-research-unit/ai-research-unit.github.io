@@ -284,7 +284,7 @@ The loop integral, its regularization and its renormalization are standard and a
 | $V_0(\rho) = \frac{\varpi_{\mathrm{cpl}}}{4}(\rho - v_0^2)^2$ | Tree-level invariant potential |
 | $\varpi_{\mathrm{cpl}}, v_0$ | Quartic coupling; tree-level vacuum parameter; $v_0 = v/\sqrt2$, $\varpi_{\mathrm{cpl}} = 4\beta$ against the Higgs companion's $V = \beta(\rho-v^2/2)^2$ |
 | $m_h^2 = \varpi_{\mathrm{cpl}} v_0^2$, $m_\theta^2 = 0$ | Radial and angular (Goldstone) masses at tree level |
-| $D_{\imath} = \partial/\partial R_{\imath} + i\kappa A_{\imath}$, $\kappa =\frac{2\pi ϙ}{h}$ | Covariant derivative of the central phase |
+| $D_{\imath} = \partial/\partial R_{\imath} + i\kappa A_{\imath}$, $\kappa =2\pi ϙ$ | Covariant derivative of the central phase |
 | $ϙ$ | Symmetry charge (parameter) |
 | $\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = \langle\tilde{J}_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle - W[\tilde{J}_{\Phi}]$ | Effective action (Legendre transform) |
 | $\Gamma_1 = \tfrac12\mathrm{Tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ | One-loop effective action (determinant) |

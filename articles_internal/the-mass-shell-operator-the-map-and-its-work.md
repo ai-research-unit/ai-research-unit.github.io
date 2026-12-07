@@ -121,7 +121,7 @@ and a symmetric step $\delta=\pm10^{-6}$ gives $\delta D(\delta)=2.3000004$ and 
 
 ## Use 2: Amputation and the Reduction Formula
 
-**The map is the symbol of the wave operator, up to a sign.** The kinetic operator $-\Box_{\Phi}+4\pi^{2}\nu_m^{2}$ with $\nu_m=\frac{m\,c}{h}$ has momentum symbol $\mathcal{M}(\tilde Q_{\Phi})$, and the action's operator $\Box_{\Phi}-4\pi^{2}\nu_m^{2}$ has symbol $-\mathcal{M}(\tilde Q_{\Phi})$. Amputation in momentum space is multiplication by the inverse propagator, equivalently by the negative of the wave operator's symbol.
+**The map is the symbol of the wave operator, up to a sign.** The kinetic operator $-\Box_{\Phi}+4\pi^{2}\nu_m^{2}$ with $\nu_m=m\,c$ has momentum symbol $\mathcal{M}(\tilde Q_{\Phi})$, and the action's operator $\Box_{\Phi}-4\pi^{2}\nu_m^{2}$ has symbol $-\mathcal{M}(\tilde Q_{\Phi})$. Amputation in momentum space is multiplication by the inverse propagator, equivalently by the negative of the wave operator's symbol.
 
 **In the reduction formula the map appears once per leg.** Each external leg is Fourier transformed, amputated by $\mathcal{M}(\tilde Q_{\Phi,j})$ on its own momentum, put on the shell by taking $\mathcal{M}(\tilde Q_{\Phi,j})\to0$, and divided by $\sqrt Z$. The on-shell condition is the zero set of the same map that performed the amputation, which is why one symbol serves both steps.
 

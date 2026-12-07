@@ -253,7 +253,7 @@ This is standard relativistic thermodynamics in the corpus's letters, with no fr
 | $a$ | Proper acceleration of a uniformly accelerated observer |
 | $r_s=2GM/c^2$ | Schwarzschild radius |
 | $G,\ M$ | Gravitational constant and mass |
-| $k_B$, $\nu_m=\frac{mc}{h}$ | Boltzmann's constant and mass wave number |
+| $k_B$, $\nu_m=mc$ | Boltzmann's constant and mass wave number |
 | $c$ | Speed of light |
 | $\delta_{\imath\jmath}$ | The one metric of the corpus, all coefficients $+1$ |
 

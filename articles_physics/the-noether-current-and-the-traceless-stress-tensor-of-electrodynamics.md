@@ -41,11 +41,11 @@ of the connection it couples to, is
 $$
 J_{\imath}=\frac{\partial\mathcal L_{\mathrm{em}}}{\partial(\partial_{\imath}\varsigma)}\,\delta\varsigma
 =-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_{\imath}}
-=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_{\imath} Q_f\psi_f ,
+=2\piϙ\sum_f\bar\psi_f\gamma_{\imath} Q_f\psi_f ,
 $$
 
-the last equality because $A_{\imath}$ appears only through $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$, so
-$\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=-\frac{2\piϙ}{h}Q\bar\psi\gamma_{\imath}\psi$, the $i$ of the
+the last equality because $A_{\imath}$ appears only through $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$, so
+$\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=-2\piϙQ\bar\psi\gamma_{\imath}\psi$, the $i$ of the
 kinetic term cancelling the $i$ inside the covariant derivative. The scalar, when present, adds its own term, $ϙ\,\Xi^{\natural}i\overleftrightarrow{\partial}
 _{\imath}\Xi$.
 
@@ -68,7 +68,7 @@ statements agree on shell, and the second is stronger: it says the current's con
 Maxwell's equation but of the structure that makes Maxwell's equation gauge invariant.
 
 **The charge.** $Q_{\text{tot}}=\int\mathrm d^{3}r\,J_0$ is the total charge, and its conservation is the integrated
-form. In the corpus's units $J_0=\frac{2\piϙ}{h}\sum_f\psi_f^{\dagger}Q_f\psi_f$ is the charge density, and the electron's
+form. In the corpus's units $J_0=2\piϙ\sum_f\psi_f^{\dagger}Q_f\psi_f$ is the charge density, and the electron's
 $ϙ=-e$ gives the sign that makes the electron's charge negative and the proton's positive.
 
 ## The Canonical Stress Tensor
@@ -220,7 +220,7 @@ Noether current of a symmetry, and each fails in a different way.
 | current | symmetry | classical conservation | quantum fate |
 |---|---|---|---|
 | $J_{\imath}$ | local phase | $\partial_{\imath} J_{\imath}=0$, identically | exact |
-| $J^{5}_{\imath}$ | chiral phase, $m_f=0$ | $\partial_{\imath} J^{5}_{\imath}=\frac{2m_f}{h}\bar\psi i\gamma_5\psi$ | anomalous: $+ϙ^{2}F\tilde F/(16\pi^{2})$ |
+| $J^{5}_{\imath}$ | chiral phase, $m_f=0$ | $\partial_{\imath} J^{5}_{\imath}=2m_f\bar\psi i\gamma_5\psi$ | anomalous: $+ϙ^{2}F\tilde F/(16\pi^{2})$ |
 | $T_{\imath\jmath}$ | translations | $\partial_{\jmath} T_{\imath\jmath}=0$ | exact |
 | $D_{\imath}=x_{\jmath} T_{\jmath\imath}$ | dilations, $m_f=0$ | $\partial_{\imath} D_{\imath}=T_{\mu\mu}=0$ | anomalous: $+\beta F^{2}/(2ϙ)$ |
 
@@ -245,7 +245,7 @@ category would have no charge to call its own.
 
 ## Checks
 
-1. The phase current. $J_{\imath}=-\partial\mathcal L/\partial A_{\imath}=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_{\imath} Q_f\psi_f$.
+1. The phase current. $J_{\imath}=-\partial\mathcal L/\partial A_{\imath}=2\piϙ\sum_f\bar\psi_f\gamma_{\imath} Q_f\psi_f$.
 2. The source. $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the theorem's current is Maxwell's right-hand side.
 3. Conservation, two ways. Field equation plus antisymmetry; second Noether off shell.
 4. The canonical tensor. Asymmetric, gauge-dependent; the change is a total derivative plus a field-equation term.

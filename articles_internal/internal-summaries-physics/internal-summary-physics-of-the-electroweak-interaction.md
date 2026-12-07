@@ -67,7 +67,7 @@ $$
 \qquad
 \tilde A_{\Xi_{\mathrm{Hig}},2}=\tilde A_{\Xi_{\mathrm{Hig}}}-\tilde\nabla_{\Xi_{\mathrm{Hig}}}\Gamma,
 \qquad
-D=\tilde\nabla_{\Xi_{\mathrm{Hig}}}+\frac{2\pi\,i\,ϙ}{h}\tilde A_{\Xi_{\mathrm{Hig}}},
+D=\tilde\nabla_{\Xi_{\mathrm{Hig}}}+2\pi\,i\,ϙ\tilde A_{\Xi_{\mathrm{Hig}}},
 $$
 
 $$
@@ -175,7 +175,7 @@ $$
 **The abelian mechanism, which works, and the non-abelian one, which does not.** The framework's scalar is $\tilde\Xi=\xi e_t\in\mathbb{B}_{C}$, central, and the connection coefficient is central too, so left and right multiplication agree and the covariant derivative stays on $e_t$:
 
 $$
-D_{\imath}\tilde{\Xi}\Big|_{\langle\tilde{\Xi}\rangle}=\frac{2\pi\,i\,ϙ}{h}\,A_{\imath}\,\langle\tilde{\Xi}\rangle,
+D_{\imath}\tilde{\Xi}\Big|_{\langle\tilde{\Xi}\rangle}=2\pi\,i\,ϙ\,A_{\imath}\,\langle\tilde{\Xi}\rangle,
 \qquad
 V(\xi^{*}\xi)=\beta\Bigl(\xi^{*}\xi-\frac{v^{2}}{2}\Bigr)^{2},\qquad |\xi|=\frac{v}{\sqrt2},
 \qquad

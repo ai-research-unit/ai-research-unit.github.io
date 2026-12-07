@@ -100,6 +100,17 @@ HBAR = re.compile(r"\\hbar|\\frac\{\s*h\s*\}\{\s*2\s*\\pi(?:\s*\})?|h\s*/\s*\(?\
 # too.  Spans already claimed by HBAR are skipped, so nothing is counted twice.
 ACTION = re.compile(
     r"\\frac\{\s*h\s*\}\{\s*\d*\s*\\pi"
+    # h^n over pi^n: the square and cube of h/2pi, written as a fraction.  The
+    # exponents must match, which is what keeps the Higgs field and the
+    # quaternion unit h out -- neither is ever divided by pi^n.
+    r"|\\frac\{\s*(?:[\d.]+\s*\\?,?\s*)?h\s*\^\s*\{?\s*(\d)\s*\}?\s*\}\{\s*(?:[\d.]+\s*\\?,?\s*)?\\pi\s*\^\s*\{?\s*\1\s*\}?"
+    # the phase-space cell: d^n p / h^n
+    r"|(?<![A-Za-z\\_^])[dD]\s*\^\s*\{?\s*(\d)\s*\}?\s*p\s*/\s*h\s*\^\s*\{?\s*\2"
+    # h alone in a denominator: 2\pi/h, the phase e^{2\pi iS/h}, mc/h.  The
+    # letters either side are barred so the biquaternion component h and a
+    # derivative \partial h are not read as the constant.
+    r"|\\frac\{[^{}]{1,40}\}\{\s*h\s*\}"
+    r"|(?<![A-Za-z\\_])/\s*h(?![A-Za-z_])"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*c(?![A-Za-z])"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*\\nu"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*f(?![A-Za-z])"
