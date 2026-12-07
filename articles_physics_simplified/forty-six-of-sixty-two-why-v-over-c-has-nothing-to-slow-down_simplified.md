@@ -55,7 +55,9 @@ The phase exists at $T\gtrsim M_{\mathrm{VR}}$ and the consistency condition is 
 
 ### 6. The equation of state agrees
 
-$w\to0$ needs $m\gg T$, and the phase's $w$ reaches $1/3$. The relativistic weight is a count of the same content: $g_{*}=30+14+16=60$. With radiation domination the phase lasts $5.0\times10^{-18}\ \mathrm{s}$ at $T=M_{\mathrm{VR}}$, and $t\propto T^{-2}$: the universe does not cool through any mass inside the phase.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+$w\to0$ needs $m\gg T$, and the phase's $w$ reaches $1/3$. The relativistic weight is a count of the same content: $g_{*}=30+14+16=60$. With radiation domination the phase lasts $3.70\times10^{25}$ at $T=M_{\mathrm{VR}}$, and $t\propto T^{-2}$: the universe does not cool through any mass inside the phase.
 
 ### 7. The repair would cost a row
 
@@ -89,14 +91,14 @@ $g_4$ cannot mass the connections (gauge invariance); the three Yukawas cannot m
 - It is not claimed that the phase has no temperature or no thermodynamics; it has both, and $g_{*}=60$.
 - It is not claimed that $v\to0$ is unavailable everywhere; the static corner on a configuration is available and used.
 - It is not claimed that the refusal depends on $\mu_\Xi$ having a value; it depends on the count and the inequality, and the inequality gets stronger if $\mu_\Xi$ is larger.
-- It is not claimed that the duration $5.0\times10^{-18}\ \mathrm{s}$ is a corpus number read off the density; it is an inference with three stated assumptions.
+- It is not claimed that the duration $3.70\times10^{25}$ is a corpus number read off the density; it is an inference with three stated assumptions.
 
 ## Five-Sentence Summary
 
 1. Forty-six of 62 real components of the phase are massless, and a massless population moves at $c$ at every temperature.
 2. So $v/c\to0$ has nothing to slow down: the composition decides before the temperature does.
 3. The sixteen scalars do have a mass, but they are relativistic at the phase's own scale, so they do not help.
-4. The equation of state and the duration agree: $w$ reaches $1/3$, $g_{*}=60$, and the phase lasts $5.0\times10^{-18}\ \mathrm{s}$.
+4. The equation of state and the duration agree: $w$ reaches $1/3$, $g_{*}=60$, and the phase lasts $3.70\times10^{25}$.
 5. Buying the limit would require adding a massive carrier, which means adding a row and a constant.
 
 ## One-Sentence Version

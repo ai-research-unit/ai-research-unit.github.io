@@ -128,7 +128,7 @@ So the 46 are massless for two different reasons, and neither is a temperature.
 The sixteen scalars are the only candidates, and they fail on the inequality's direction.
 
 **The non-relativistic condition.** A scalar population is non-relativistic when $T\ll\mu_\Xi c^{2}$. The phase
-exists at $T\gtrsim M_{\mathrm{VR}}=250\ \mathrm{TeV}$, and the consistency condition is
+exists at $T\gtrsim M_{\mathrm{VR}}=8.169\times10^{-15}$, and the consistency condition is
 $\mu_\Xi\lesssim M_{\mathrm{VR}}$. So
 
 $$
@@ -167,12 +167,14 @@ $$
 Every term is a count of states, and every state is relativistic at the phase's temperature. The $7/8$ is the
 fermion factor, and it is the only place the statistics enters.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The clock.** With radiation domination, $\rho=\pi^{2}g_{*}T^{4}/30$, $T\propto1/a$ and $t=1/(2H)$, the phase above
 $M_{\mathrm{VR}}$ lasts
 
 $$
-t=2.42\,g_{*}^{-1/2}\left(\frac{T}{1\ \mathrm{MeV}}\right)^{-2}\mathrm{s}
-=5.0\times10^{-18}\ \mathrm{s}\quad\text{at }T=M_{\mathrm{VR}} .
+t=1.791\times10^{43}\,g_{*}^{-1/2}\left(\frac{T}{3.268\times10^{-23}}\right)^{-2}
+=3.70\times10^{25}\quad\text{at }T=M_{\mathrm{VR}} .
 $$
 
 The duration is short because the phase is hot: $t\propto T^{-2}$. A non-relativistic population needs the universe
@@ -344,7 +346,7 @@ missing because no carrier has a rest frame, not because no bath has a temperatu
 
 - [The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html). The 62 and the 46, counted.
 - [The Static Corner, Used and Never Named](the-static-corner-used-and-never-named.html). The available reading of $v\to0$ on a configuration.
-- [The Duration of the Primordial Phase: A Clock the Action Does Not Supply](the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description.html). The $5.0\times10^{-18}\ \mathrm{s}$ and its three assumptions.
+- [The Duration of the Primordial Phase: A Clock the Action Does Not Supply](the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description.html). The $3.70\times10^{25}$ and its three assumptions.
 - [The Mean-Field Fluid Above $M_{\mathrm{VR}}$: A Gas of Quanta, Two Invariants and the Trace Only the Scalars Fill](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html). The thermodynamics the count feeds.
 - [The Mass Content Above $M_{\mathrm{VR}}$: Fifteen Zeros by Theorem, Two by Choice, and Two Masses by Parameter](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). Why the 46 are massless and stay massless.
 - [The Phase Has a Screening Length After All](the-phase-has-a-screening-length-after-all.html). The same count read as a screening length rather than as a refusal.
