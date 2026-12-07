@@ -351,7 +351,7 @@ The full list runs O1 to O23. **The reading of O12** is the live one for the pro
 
 **Trap 5 — the split is not canonical.** The split of an element into the two parts is canonical, but the split of $\mathbb{B}_{\Phi}$ into temporal and spatial directions is not (O17). Any reading that singles out an axis must declare the axis and then check invariance.
 
-**Trap 6 — no scale.** Every relation is scale-free (O20). Mass, $\frac{h}{2\pi}$, $c$ and $k_B$ are imported, never derived.
+**Trap 6 — no scale.** Every relation is scale-free (O20). Mass and the scales of action, speed and temperature are imported, never derived — which is why they read $1$.
 
 ## 14. The Load-Bearing Identities
 

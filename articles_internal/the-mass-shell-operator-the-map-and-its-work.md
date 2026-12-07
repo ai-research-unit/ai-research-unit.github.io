@@ -93,7 +93,7 @@ m^{2}c^{2}:=-N(\tilde Q_{\Phi})
 \mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde Q_{\Phi})=0\ \text{ at every element}.
 $$
 
-That is an identity, and it says nothing: the level has been replaced by a function of the point, so the equation is satisfied before any physics enters. Evaluated at one hundred test points the return is zero to the last bit. The conventions state the reason the substitution is unavailable: no scale is derived by the algebra, and $c$, $\frac{h}{2\pi}$, $k_B$, $G$, $m$ and $ϙ$ are inserted where the structure requires one. $m$ is an input; the shell is an equation for the free element.
+That is an identity, and it says nothing: the level has been replaced by a function of the point, so the equation is satisfied before any physics enters. Evaluated at one hundred test points the return is zero to the last bit. The conventions state the reason the substitution is unavailable: no scale is derived by the algebra, and $h$, $c$, $k_B$ and $G$ — the constants, each $1$ here — are inserted where the structure requires a scale, as are $m$ and $ϙ$. $m$ is an input; the shell is an equation for the free element.
 
 **The signature of that error is visible in the notation.** In the correct writing the mass slot is the number $m^{2}c^{2}$, with no argument. In the collapsed reading the same slot becomes $N(\tilde Q_{\Phi})$, a function of the free element. Whenever a "mass" in a denominator carries an argument, the level set has been replaced by the point and the operator has lost its content.
 

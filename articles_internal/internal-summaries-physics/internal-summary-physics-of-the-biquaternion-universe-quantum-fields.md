@@ -216,7 +216,7 @@ $$
 **Anyons, and the fractional phase.**
 
 $$
-\boxed{\;\theta_{\mathrm{any}}=\frac{e\,\Xi}{2\frac{h}{2\pi}}\pmod{2\pi},\qquad \theta_{\mathrm{any}}=2\pi s\pmod{2\pi}\;}
+\boxed{\;\theta_{\mathrm{any}}=\pi e\,\Xi\pmod{2\pi},\qquad \theta_{\mathrm{any}}=2\pi s\pmod{2\pi}\;}
 $$
 
 **The non-trivial claim.** The exchange phase is *half* the Aharonov–Bohm phase of a full loop, because an exchange is a half-link. Anyonic statistics are therefore the statement that the braid group, and not the symmetric group, is the group of the configuration space.

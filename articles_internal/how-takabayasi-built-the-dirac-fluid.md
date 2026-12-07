@@ -76,7 +76,7 @@ $$
 
 **The count is $16-9=7$.** The same count reads $1+1+3+2=7$: one density, one angle, three components of the timelike unit vector, two components of the spacelike unit vector. The tensor is not an independent function; the identities express it through $\rho$, $v_{\imath}$, $w_{\imath}$, and $\theta$. The count is the first check that the variables are the right size. It is not yet the whole field.
 
-**The physical interpretation is immediate.** $\rho$ is the particle density in the local rest frame. $v_{\imath}$ is the four-velocity. $w_{\imath}$ is the spin direction; the intrinsic angular momentum per particle is $(\frac{h}{2\pi 2})w_{\imath}$. The condition $w_{\imath} w^{\imath}=1$ says the spin has constant magnitude everywhere. $\theta$ is an internal angle that mixes the scalar and pseudoscalar densities.
+**The physical interpretation is immediate.** $\rho$ is the particle density in the local rest frame. $v_{\imath}$ is the four-velocity. $w_{\imath}$ is the spin direction; the intrinsic angular momentum per particle is $(\frac{1}{4\pi})w_{\imath}$. The condition $w_{\imath} w^{\imath}=1$ says the spin has constant magnitude everywhere. $\theta$ is an internal angle that mixes the scalar and pseudoscalar densities.
 
 **A note on the pseudovector.** The pseudovector is sometimes written as $-\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\digamma_{\mathrm{fer}}$ without $\gamma_5$ and without the $i$. That object is a vector, not a pseudovector. The correct bilinear is $-i\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\gamma_5\digamma_{\mathrm{fer}}$. The identities above hold only with the axial factor.
 
