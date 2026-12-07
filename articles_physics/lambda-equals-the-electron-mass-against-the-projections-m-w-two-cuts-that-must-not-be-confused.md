@@ -5,12 +5,14 @@
 
 ## Introduction
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The question.** This is the *Regulator and the Subtraction* slot of the low-energy corner, and its question is
 which scale the cut is at. The corner is $p/\Lambda\to0$ with $\Lambda=m_e$ named. The biquaternion algebra projects
-its carriers onto masses, and one of those projections is $M_W=80.4$ GeV. The article asks why the corner's cut is
+its carriers onto masses, and one of those projections is $M_W=2.6272\times10^{-18}$. The article asks why the corner's cut is
 the electron's and not the $W$'s, and what happens when the two are confused.
 
-**The claim.** The corner's cutoff is $\Lambda=m_e=0.511$ MeV, and the $W$'s projection, $M_W=80.4$ GeV, is a
+**The claim.** The corner's cutoff is $\Lambda=m_e=1.66976\times10^{-23}$, and the $W$'s projection, $M_W=2.6272\times10^{-18}$, is a
 different cut at a different scale: the electron's cut produces the $1/m_e^{4}$ four-photon coefficients, the $W$'s
 cut produces the $1/M_W^{2}$ four-fermion operators, and the two are separated by six orders in mass. Confusing them
 misplaces every coefficient by $(M_W/m_e)^{4}=6.1\times10^{20}$.
@@ -19,9 +21,9 @@ misplaces every coefficient by $(M_W/m_e)^{4}=6.1\times10^{20}$.
 
 $$
 \boxed{\;
-\Lambda=m_e=0.511\ \mathrm{MeV},
+\Lambda=m_e=1.66976\times10^{-23},
 \qquad
-M_W=80.4\ \mathrm{GeV},
+M_W=2.6272\times10^{-18},
 \qquad
 \frac{m_e}{M_W}=6.4\times10^{-6},
 \qquad
@@ -33,7 +35,7 @@ $$
 the electron's matching, which the next article performs; and it is not a claim that the $W$'s cut is wrong. It is
 the statement of which cut this corner is, and of the arithmetic of the confusion.
 
-**Standing.** The charge is $e$, the mass $m_e=0.511$ MeV, and the $W$'s mass $M_W=80.4$ GeV. The corner's remainder
+**Standing.** The charge is $e$, the mass $m_e=1.66976\times10^{-23}$, and the $W$'s mass $M_W=2.6272\times10^{-18}$. The corner's remainder
 is $(p/m_e)^{4}$, and the $W$'s cut's operators are suppressed by $1/M_W^{2}$. The ratio of the two cuts'
 coefficients is $(M_W/m_e)^{4}$ for a dimension-8 operator against a dimension-8 operator, and
 $(M_W/m_e)^{2}$ for dimension-6 against dimension-6.
@@ -143,7 +145,7 @@ effective theory's four-point function, operator by operator in the derivative e
 Wilson coefficients, and it is the only place the full theory enters.
 
 **The two scales' roles.** $\Lambda=m_e$ is the matching scale of this note's corner, and it is set by the lightest
-state the effective theory does not contain. $M_W=80.4$ GeV is the matching scale of a different effective theory,
+state the effective theory does not contain. $M_W=2.6272\times10^{-18}$ is the matching scale of a different effective theory,
 whose light states are the quarks and leptons and whose heavy states are the weak bosons. The two scales are fixed by
 two different spectra.
 
@@ -198,8 +200,8 @@ projection changes the field content. The corner performs both, in that order, a
 the two.
 ## Checks
 
-1. The corner's cutoff. $m_e=0.511$ MeV.
-2. The $W$'s projection. $M_W=80.4$ GeV.
+1. The corner's cutoff. $m_e=1.66976\times10^{-23}$.
+2. The $W$'s projection. $M_W=2.6272\times10^{-18}$.
 3. The ratio. $m_e/M_W=6.4\times10^{-6}$.
 4. The fourth power. $(M_W/m_e)^{4}=6.1\times10^{20}$.
 5. The electron's operators. Four-photon, $1/m_e^{4}$.
@@ -223,7 +225,7 @@ by $(M_W/m_e)^{4}$.
 
 | quantity | electron's cut | $W$'s cut |
 |---|---|---|
-| scale | $0.511$ MeV | $80.4$ GeV |
+| scale | $1.66976\times10^{-23}$ | $2.6272\times10^{-18}$ |
 | operators | four-photon, dim 8 | four-fermion, dim 6 |
 | suppression | $(p/m_e)^{4}$ | $(p/M_W)^{2}$ |
 | symmetry | parity-even | parity-violating |
@@ -237,7 +239,7 @@ lightest charged mass, and the $W$'s is a matching above it.
 | symbol | meaning |
 |---|---|
 | $\Lambda$ | the corner's cutoff, $m_e$ |
-| $M_W$ | the $W$'s mass, $80.4$ GeV |
+| $M_W$ | the $W$'s mass, $2.6272\times10^{-18}$ |
 | $m_e/M_W$ | $6.4\times10^{-6}$ |
 | $(p/m_e)^{4}$ | the corner's remainder |
 | $(p/M_W)^{2}$ | the weak operators' suppression |

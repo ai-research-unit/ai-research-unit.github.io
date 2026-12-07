@@ -3,13 +3,15 @@
 ----> <a href="../articles_physics/lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The low-energy corner's cutoff is $\Lambda=m_e=0.511$ MeV, and the $W$'s projection $M_W=80.4$ GeV is a different cut at a different scale. The electron's cut produces the $1/m_e^{4}$ four-photon coefficients; the $W$'s cut produces the $1/M_W^{2}$ four-fermion operators. Confusing them misplaces the coefficients by $(M_W/m_e)^{4}=6.1\times10^{20}$.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** The low-energy corner's cutoff is $\Lambda=m_e=1.66976\times10^{-23}$, and the $W$'s projection $M_W=2.6272\times10^{-18}$ is a different cut at a different scale. The electron's cut produces the $1/m_e^{4}$ four-photon coefficients; the $W$'s cut produces the $1/M_W^{2}$ four-fermion operators. Confusing them misplaces the coefficients by $(M_W/m_e)^{4}=6.1\times10^{20}$.
 
 $$
 \boxed{\;
-\Lambda=m_e=0.511\ \mathrm{MeV},
+\Lambda=m_e=1.66976\times10^{-23},
 \qquad
-M_W=80.4\ \mathrm{GeV},
+M_W=2.6272\times10^{-18},
 \qquad
 \frac{m_e}{M_W}=6.4\times10^{-6},
 \qquad
@@ -23,7 +25,7 @@ $$
 
 | quantity | electron's cut | $W$'s cut |
 |---|---|---|
-| scale | $0.511$ MeV | $80.4$ GeV |
+| scale | $1.66976\times10^{-23}$ | $2.6272\times10^{-18}$ |
 | operators | four-photon, dim 8 | four-fermion, dim 6 |
 | suppression | $(p/m_e)^{4}$ | $(p/M_W)^{2}$ |
 | symmetry | parity-even | parity-violating |
@@ -63,7 +65,7 @@ A calculation that cuts at $M_W$ instead of $m_e$ produces a photon gas whose co
 |---|---|---|---|
 | derivative cut | $\Lambda=m_e$ | $e$, $\gamma$ | the expansion's order |
 | projection at $m_e$ | $\mu=m_e$ | $e$, light fermions | this corner's coefficients |
-| projection at $M_W$ | $M_W=80.4$ GeV | quarks, leptons | the weak operators |
+| projection at $M_W$ | $M_W=2.6272\times10^{-18}$ | quarks, leptons | the weak operators |
 
 ### 7. Why the scales cannot be swapped
 
