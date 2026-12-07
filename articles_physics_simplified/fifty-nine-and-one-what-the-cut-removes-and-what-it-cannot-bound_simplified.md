@@ -28,7 +28,9 @@ each new floor costs another power of $E/\Lambda$ and no small parameter can res
 
 ### 2. The one is the neutrino mass
 
-The dimension-five operator is $(L^{\dagger}\tilde H)(\tilde H^{\dagger}L)/\Lambda$, the Weinberg operator. It gives $m_\nu\sim v^{2}/\Lambda$, and for $m_\nu\sim0.05$ eV the scale is about $10^{15}$ GeV.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The dimension-five operator is $(L^{\dagger}\tilde H)(\tilde H^{\dagger}L)/\Lambda$, the Weinberg operator. It gives $m_\nu\sim v^{2}/\Lambda$, and for $m_\nu\sim1.634\times10^{-30}$ the scale is about $3.2676\times10^{-5}$.
 
 ### 3. The fifty-nine are the dimension-six basis
 
@@ -53,7 +55,7 @@ Setting the sixty coefficients to zero removes every effect above dimension four
 The truncation error is of order $(E/\Lambda)^{2}$, and $\Lambda$ appears in no row and no parameter. The
 error is unknown, and the cut cannot bound it. A bound requires a measurement of a coefficient, and the cut
 makes no measurement. Experiment supplies the scale the density does not: proton decay puts $\Lambda$ above
-$10^{15}$ GeV, and $\mu\to e\gamma$ puts it above a few thousand TeV, a spread of twelve orders.
+$3.2676\times10^{-5}$, and $\mu\to e\gamma$ puts it above $2.9\times10^{-13}$, a spread of twelve orders.
 
 ### 6. Exact in form, empty in content
 

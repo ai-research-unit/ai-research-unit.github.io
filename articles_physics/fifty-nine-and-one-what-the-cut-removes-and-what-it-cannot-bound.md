@@ -72,8 +72,10 @@ The single dimension-five operator is the neutrino mass, and it is the tower's f
 **The operator.** $(L^{\dagger}\tilde H)(\tilde H^{\dagger}L)/\Lambda$ is the Weinberg operator. It generates a
 Majorana mass for the neutrino after electroweak symmetry breaking.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The coefficient.** One coefficient, one scale, and the neutrino mass is $m_\nu\sim v^{2}/\Lambda$. For
-$m_\nu\sim0.05$ eV and $v=246$ GeV, the scale is $\Lambda\sim10^{15}$ GeV.
+$m_\nu\sim1.634\times10^{-30}$ and $v=8.0384\times10^{-18}$, the scale is $\Lambda\sim3.2676\times10^{-5}$.
 
 **What the cut does to it.** Setting the coefficient to zero sets the neutrino mass to zero. That is the minimal
 content's choice, and it is the choice the cut makes.
@@ -130,9 +132,9 @@ the forty-nine rows a theory rather than a term in an infinite series. The premi
 its own error.
 
 **What $\Lambda$ has to be, if it is anything.** Experiment bounds the scale from below even though the density does
-not name it. Proton decay requires $\Lambda$ above about $10^{15}$ GeV for a baryon-number-violating dimension-six
-operator. A generic lepton-flavour-violating operator is bounded above $10^{4}$ TeV by the limit on $\mu\to e\gamma$.
-Precision electroweak tests bound the coefficients of four-fermion operators at the few-TeV scale. The cut names no
+not name it. Proton decay requires $\Lambda$ above about $3.2676\times10^{-5}$ for a baryon-number-violating dimension-six
+operator. A generic lepton-flavour-violating operator is bounded above $3.268\times10^{-13}$ by the limit on $\mu\to e\gamma$.
+Precision electroweak tests bound the coefficients of four-fermion operators at $10^{-17}$. The cut names no
 scale; the measurements do, and the numbers they name span twelve orders. That spread is why the truncation's error
 bar cannot be a single number.
 
@@ -159,26 +161,26 @@ is the definition of the display. That is the difference between this corner and
 The bound is on the pair, not on $\Lambda$ alone.
 
 **Proton decay.** The dimension-six operators that violate baryon number are bounded by the proton's lifetime,
-which exceeds $10^{34}$ years. For order-one coefficients that puts $\Lambda$ above $10^{15}$ GeV.
+which exceeds $2.335\times10^{84}$. For order-one coefficients that puts $\Lambda$ above $3.2676\times10^{-5}$.
 
-**The neutrino mass.** The dimension-five operator is not bounded but measured: $m_\nu\sim0.05$ eV gives
-$\Lambda\sim10^{15}$ GeV for an order-one coefficient. That is a value, not a bound, and it is the tower's one
+**The neutrino mass.** The dimension-five operator is not bounded but measured: $m_\nu\sim1.634\times10^{-30}$ gives
+$\Lambda\sim3.2676\times10^{-5}$ for an order-one coefficient. That is a value, not a bound, and it is the tower's one
 measured entry.
 
 **The table.** The shape of the bounds.
 
 | channel | dimension | what is bounded |
 |---|---|---|
-| proton decay | $6$ | $\Lambda>10^{15}$ GeV for order-one coefficients |
-| neutrino mass | $5$ | $\Lambda\sim10^{15}$ GeV for an order-one coefficient |
-| precision tests | $6$ | $\Lambda$ above the TeV scale |
+| proton decay | $6$ | $\Lambda>3.2676\times10^{-5}$ for order-one coefficients |
+| neutrino mass | $5$ | $\Lambda\sim3.2676\times10^{-5}$ for an order-one coefficient |
+| precision tests | $6$ | $\Lambda$ above $3.3\times10^{-17}$ |
 
 **The moral.** The cut removes the operators; the measurements bound them. The two operations are different, and
 only the second names a scale.
 
 **A worked bound.** The decay $\mu\to e\gamma$ has a branching ratio below $4.2\times10^{-13}$. A dimension-six
 operator coupling a muon, an electron and a photon contributes at order $(v/\Lambda)^{2}$ to the amplitude, and the
-bound translates into $\Lambda$ above a few thousand TeV for a coefficient of order one. The calculation is short, and
+bound translates into $\Lambda$ above $2.9\times10^{-13}$ for a coefficient of order one. The calculation is short, and
 its shape is the article's point: the bound is on a coefficient, and the coefficient is a function of $\Lambda$. The
 display contains neither, so the bound is a statement about the tower and not about any row of the density.
 
