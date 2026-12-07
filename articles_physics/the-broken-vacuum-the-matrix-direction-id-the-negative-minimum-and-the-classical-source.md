@@ -157,9 +157,11 @@ V(H)=-\mu^{2}H^{\dagger}H+\lambda_{H}\bigl(H^{\dagger}H\bigr)^{2},
 v^{2}=\frac{\mu^{2}}{\lambda_{H}},
 $$
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
-\boxed{\;V_{\min}^{(H)}=-\frac{\mu^{4}}{4\lambda_{H}}=-\frac{\lambda_{H}v^{4}}{4}=-\frac{M_{H}^{2}v^{2}}{8}\simeq-1.20\times10^{8}\ \mathrm{GeV^{4}}
-\simeq-(105\ \mathrm{GeV})^{4} .\;}
+\boxed{\;V_{\min}^{(H)}=-\frac{\mu^{4}}{4\lambda_{H}}=-\frac{\lambda_{H}v^{4}}{4}=-\frac{M_{H}^{2}v^{2}}{8}\simeq-1.3681\times10^{-70}
+\simeq-(3.4310\times10^{-18})^{4} .\;}
 $$
 
 The symbol $\lambda_{H}$ is the corpus's $\digamma_{\mathrm{qtc}}$ in [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) and $\varpi_{\mathrm{cpl}}$ in [The Lagrangian and the Higgs Field](the-lagrangian-and-the-higgs-field.html); the number is the same and the letter is the article's. The minimum is a three-sphere of radius $v/\sqrt2$, the vacuum is one point of it, and the depth is the same $-\mu^{4}/(4\lambda)$ shape as the matrix minimum.
@@ -279,7 +281,7 @@ The comparison is a table, and one row in it is the sharp one.
 | quantum vacuum energy | the zero-point sum | the zero-point sum, not computed |
 | classical vacuum stress | $-V_{\min}\eta_{\imath\jmath}\neq0$ | $\mathbf{0}$ identically |
 | classical trace at the vacuum | $-4V_{\min}>0$ | $0$ |
-| quantum trace at nonzero $F$ | QCD anomaly, $b_{0}\alpha_{s}/2\pi=0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $b_{0}\alpha_{4}/2\pi=0.105$ |
+| quantum trace at nonzero $F$ | QCD anomaly, $b_{0}\alpha_{s}/2\pi=0.56$ at $3.2676\times10^{-20}$ | $\mathrm{SU}(4)$ anomaly, $b_{0}\alpha_{4}/2\pi=0.105$ |
 | source at the vacuum | classical $+$ quantum | purely quantum |
 
 The row in bold is the sharp statement, and the article's title is its two halves. Below VR the classical vacuum stress is nonzero; above VR it is zero identically. The broken vacuum carries a classical source and the primordial vacuum carries none. That is the difference the ledger had right.
@@ -300,10 +302,10 @@ It does not solve the cosmological-constant problem. The classical term is negat
 
 | contribution below VR | sign | magnitude |
 | --- | --- | --- |
-| classical Higgs depth | negative | $1.20\times10^{8}\ \mathrm{GeV^{4}}$ |
+| classical Higgs depth | negative | $1.3681\times10^{-70}$ |
 | zero-point sum | by species | cutoff-dependent, $\pi\Lambda_{\mathrm{cut}}^{4}/(2h^{3}c^{3})$ per boson, opposite per fermion |
 | QCD anomaly at nonzero $F$ | quantum | not computed at the vacuum |
-| measured vacuum energy | positive | $2.54\times10^{-47}\ \mathrm{GeV^{4}}$ |
+| measured vacuum energy | positive | $2.8958\times10^{-125}$ |
 
 The first two rows are the problem, and the third is not computed at the vacuum. The classical depth is fifty-five orders of magnitude above the measured value and has the wrong sign; the zero-point sum depends on the cutoff and its sign is by species; the anomaly is a quantum trace in matter, and at $F=0$ it vanishes. Nothing in the model cancels the first against the second. [Cosmology in the Biquaternion Framework](cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html) records the logical status of $\Lambda$ and why neither reading makes it a prediction.
 
@@ -327,7 +329,7 @@ It does not mean the two condensations are one. The matrix $\Xi$ at $M_{\mathrm{
 | the mass | $2(1-(-3))^{2}v^{2}$ | $32v^{2}$ |
 | the trace direction at the origin | $m^{2}=-\mu_{\Xi}+4\mu_{s}$ | positive for $\mu_{s}>\mu_{\Xi}/4$, so $\operatorname{tr}\Xi=0$ |
 | the matrix depth | $-\mu_{\Xi}^{2}/(4c)$ | $V_{\min}^{(\Xi)}<0$ |
-| the Higgs depth | $-M_{H}^{2}v^{2}/8$ | $-1.20\times10^{8}\ \mathrm{GeV^{4}}$ |
+| the Higgs depth | $-M_{H}^{2}v^{2}/8$ | $-1.3681\times10^{-70}$ |
 | the stress | $-V_{\min}\eta_{\imath\jmath}$ | nonzero |
 | the components | $\Theta_{00}=V_{\min}$, $\Theta_{\imath\imath}=-V_{\min}$ | $\rho<0$, $p>0$ |
 | the equation of state | $p/\rho$ | $-1$ |
@@ -361,7 +363,7 @@ The direction is not a gauge choice. A basis change diagonalises $D$ but cannot 
 
 The broken vacuum is the matrix $vD$, and its direction is $D=\operatorname{diag}(-3,1,1,1)$; the generator is $iD=\operatorname{diag}(-3i,i,i,i)$. The shape is forced by the lepton-line declaration and the trace condition up to scale; the magnitude $v$ is free; the sign is unobservable.
 
-**The minimum is negative.** In the branch $\lambda_{1}<0$, $\mu_{s}>\mu_{\Xi}/4>0$ the depth is $V_{\min}^{(\Xi)}=-\mu_{\Xi}^{2}/(4c)$ with $c=\tfrac{7}{12}\lambda_{1}+\lambda_{2}>0$; the Standard Model Higgs minimum has $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8\simeq-1.20\times10^{8}\ \mathrm{GeV^{4}}$. Both are classical and both are negative.
+**The minimum is negative.** In the branch $\lambda_{1}<0$, $\mu_{s}>\mu_{\Xi}/4>0$ the depth is $V_{\min}^{(\Xi)}=-\mu_{\Xi}^{2}/(4c)$ with $c=\tfrac{7}{12}\lambda_{1}+\lambda_{2}>0$; the Standard Model Higgs minimum has $V_{\min}^{(H)}=-M_{H}^{2}v^{2}/8\simeq-1.3681\times10^{-70}$. Both are classical and both are negative.
 
 **The stress is nonzero.** Per condensation $\Theta_{\imath\jmath}=-V_{\min}\eta_{\imath\jmath}$, with $\Theta_{00}=V_{\min}<0$, $\Theta_{\imath\imath}=-V_{\min}>0$, $\rho=V_{\min}$, $p=-V_{\min}$, $w=-1$, and trace $-4V_{\min}>0$; the total below VR is the sum of the two condensations' terms, as the stress section states. The broken vacuum carries a classical source.
 
