@@ -1579,8 +1579,10 @@ not to attempt:
 
 | pair | sites | why it is open | the rewrite |
 |---|---|---|---|
-| `the-classical-free-particle-and-inertial-frames` | 18 + 16 | declares $c=1/\sqrt{\epsilon\mu}$ and $c_0=1$, then treats the vacuum; its thesis is the **contraction** $c\to\infty$ | $c\to1$ throughout; the contraction becomes the slow-motion corner, $V\to0$, and the sentence that called the Galilean group "the $c\to\infty$ limit" says instead that it is the limit in which every velocity is small |
+| `the-classical-free-particle-and-inertial-frames` | ~~18 + 16~~ **0 + 0**, done | declared $c=1/\sqrt{\epsilon\mu}$ and $c_0=1$, then treated the vacuum; its thesis was the **contraction** $c\to\infty$ | $c\to1$ throughout; the contraction becomes the slow-motion corner, $V\to0$, and the sentence that called the Galilean group "the $c\to\infty$ limit" says instead that it is the limit in which every velocity is small |
 | `the-null-four-momentum` | 47 + 24 | its heading is *The Cone Derives $c$* — the page's subject **is** the constant | the cone derives the **unit** speed, not a value: "the propagation speed is $1$, and it is $1$ in every inertial frame, from the multiplicativity of the norm"; the argument is untouched, the number is stated |
+
+**The pair was written in this session**, both sides in one hand: the four-velocity $\gamma(ie_t+\vec v)$, the normalization $-1$, the momentum $iE\,e_t$ with $E=\gamma m$, the mass shell $-m^2$, the rapidity $\tanh\theta_{\mathrm{rpd}}=V$, and the shear $-\vec V r'_t$; the contraction sentence now reads as the corner in which every velocity is small, and the notation line that declared $c$ the medium's speed is the units statement alone. Sweep on the pair: 0 hard hits, 0 shapes, KaTeX clean. The surviving letter is one declaration, $c=1$, which is the unit and not a use.
 
 **The second group is the three subject pairs**, and the $c$ pass changed nothing about their standing: they are queue 5
 and they are decisions (§*Three pairs*). `the-null-four-momentum` belongs with them in kind even though it is not in
