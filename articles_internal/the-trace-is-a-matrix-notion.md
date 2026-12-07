@@ -108,7 +108,7 @@ $$
 
 **It is not multiplicative.** For $X=I_2$, the trace of the square is $2$ and the square of the trace is $4$. Multiplicativity belongs to the determinant, and that is exactly the split the corpus turns on: a form that multiplies gives a group of isometries, and a form that does not gives a probability.
 
-**It does not separate points.** The traceless part is a nonzero subspace, so two different elements share a trace. An electron and a proton at the same energy share $2iE/c$ and differ in the norm. That is why the norm, and not the trace, names the particle.
+**It does not separate points.** The traceless part is a nonzero subspace, so two different elements share a trace. An electron and a proton at the same energy share $2iE$ and differ in the norm. That is why the norm, and not the trace, names the particle.
 
 **The trace of a commutator vanishes.** Since $\operatorname{tr}([A,B])=0$ and $\operatorname{tr}\mathsf{M}_2(e_t)=2$, no pair of elements satisfies $[a,b]=e_t$. This is the algebraic reason the finite-dimensional algebra carries no canonical pair, and it is a statement about the trace doing its job, not a defect of the framework.
 

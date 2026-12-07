@@ -33,7 +33,7 @@ $$
 \qquad
 \frac{1}{2\pi}\omega_p=2.974\times10^{-28},
 \qquad
-\frac{2\pi c}{\omega_p}=3.332\times10^{27}.
+\frac{2\pi}{\omega_p}=3.332\times10^{27}.
 $$
 
 Keeping the pressure gives the Bohm–Gross dispersion $\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$; at $k\to0$ the mode is gapped, which is the signature of a collective mode rather than a sound wave.
@@ -48,7 +48,7 @@ Maxwell requires $\nabla\times\mathbf B=\mu_0\mathbf j+\mu_0\epsilon_0\partial_t
 
 ### 5. The decoupled transverse sector
 
-In the corner the transverse branch is $\omega^{2}=c^{2}k^{2}$ with $c\to\infty$: infinite frequency, decoupled from everything. So the corner's field spectrum is one finite-frequency collective mode and zero propagating transverse modes. The two facts are one fact seen from two sides: the mode exists because the field is elliptic, and it cannot radiate for the same reason.
+In the corner the transverse branch is $\omega^{2}=k^{2}$; at the speed of light against the corner's $v\to0$ it is infinitely fast, decoupled from everything. So the corner's field spectrum is one finite-frequency collective mode and zero propagating transverse modes. The two facts are one fact seen from two sides: the mode exists because the field is elliptic, and it cannot radiate for the same reason.
 
 ### 6. The applications and the one that fails
 
@@ -86,7 +86,7 @@ The oscillation's energy is kinetic plus electrostatic and it diverges when summ
 2. At a metal's density it is $1.892\times10^{-27}$, $2.974\times10^{-28}$, a $3.332\times10^{27}$ free-space wavelength.
 3. Its dispersion is the pressure's, $\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$, gapped at $k\to0$.
 4. It is self-consistent in the elliptic field sector and is not a light wave in any theory.
-5. The transverse branch has decoupled at $c\to\infty$, so the corner's oscillator cannot radiate.
+5. The transverse branch is infinitely fast against $v\to0$ and has decoupled, so the corner's oscillator cannot radiate.
 
 ## One-Sentence Version
 

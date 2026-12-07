@@ -16,10 +16,10 @@ The conventions are those of the read list: the algebra, the invertibles, the se
 $$
 \mathcal{L}=-\mathrm{Sc}\!\left[((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*})(\tilde\nabla_\Phi\tilde{Ξ})\right]-4\pi^{2}\nu_m^{2}\,\mathrm{Sc}\!\left[\tilde{Ξ}^{*}\tilde{Ξ}\right]
 =|\partial\xi/\partial r'_t|^2-|\vec\nabla_\Phi\xi|^2-4\pi^{2}\nu_m^{2}|\xi|^2,
-\qquad \nu_m=\frac{mc}{2\pi},
+\qquad \nu_m=\frac{m}{2\pi},
 $$
 
-and the equation of motion is $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}=0$, that is $\partial^2\xi/\partial {r'_{t}}^2=c^2(\Delta_\Phi\xi-4\pi^{2}\nu_m^{2}\xi)$.
+and the equation of motion is $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}=0$, that is $\partial^2\xi/\partial {r'_{t}}^2=(\Delta_\Phi\xi-4\pi^{2}\nu_m^{2}\xi)$.
 
 The companion articles are:
 
@@ -100,7 +100,7 @@ $$
 \pi^\dagger=\frac{\partial\mathcal{L}}{\partial\left(\partial\xi/\partial r'_t\right)^{\,*}}=\partial\xi/\partial r'_t .
 $$
 
-The second formula is the conjugate of the first, and both are needed because the field is complex; on the real field $\xi=\xi^*$ the two agree. The transform is **regular**: $\pi$ determines $\partial\xi/\partial r'_t$ and conversely, since $\partial\xi/\partial r'_t=c^2\pi^\dagger$, so the phase space of the theory is the full space of pairs $(\xi,\pi)$ at each position and there is no constraint. This is the first structural fact of the transcription, and it is the point at which the scalar field differs from the two fields whose quantization the corpus treats alongside it. The Dirac field, being first order in time, carries a second-class constraint $\pi-i\tilde{Ξ}^{\dagger}\approx0$; the Maxwell field, being a connection, carries the two first-class constraints $\pi_\approx0$ and $\mathrm{div}\,\vec\pi\approx0$; the scalar field carries neither. A regular Legendre transform is what makes the phase space unconstrained, and an unconstrained phase space is what makes the Hamiltonian transcription a transposition with nothing added.
+The second formula is the conjugate of the first, and both are needed because the field is complex; on the real field $\xi=\xi^*$ the two agree. The transform is **regular**: $\pi$ determines $\partial\xi/\partial r'_t$ and conversely, since $\partial\xi/\partial r'_t=\pi^\dagger$, so the phase space of the theory is the full space of pairs $(\xi,\pi)$ at each position and there is no constraint. This is the first structural fact of the transcription, and it is the point at which the scalar field differs from the two fields whose quantization the corpus treats alongside it. The Dirac field, being first order in time, carries a second-class constraint $\pi-i\tilde{Ξ}^{\dagger}\approx0$; the Maxwell field, being a connection, carries the two first-class constraints $\pi_\approx0$ and $\mathrm{div}\,\vec\pi\approx0$; the scalar field carries neither. A regular Legendre transform is what makes the phase space unconstrained, and an unconstrained phase space is what makes the Hamiltonian transcription a transposition with nothing added.
 
 ### The Hamiltonian Density
 
@@ -123,12 +123,12 @@ the sum of three squares. Two remarks fix the sign bookkeeping. First, the Hamil
 Hamilton's equations for the field are the pair
 
 $$
-\partial\xi/\partial r'_t=\frac{\delta H}{\delta\pi^\dagger}=c^2\pi^\dagger,
+\partial\xi/\partial r'_t=\frac{\delta H}{\delta\pi^\dagger}=\pi^\dagger,
 \qquad
-\partial\pi/\partial r'_t=-\frac{\delta H}{\delta\xi^\dagger}=-c^2(\Delta_\Phi\xi-4\pi^{2}\nu_m^{2}\xi),
+\partial\pi/\partial r'_t=-\frac{\delta H}{\delta\xi^\dagger}=-(\Delta_\Phi\xi-4\pi^{2}\nu_m^{2}\xi),
 $$
 
-where $\delta/\delta$ is the variational derivative and the second equation uses the first to eliminate $\pi$. Eliminating $\pi$ between them returns $\partial^2\xi/\partial {r'_{t}}^2=c^2(\Delta_\Phi\xi-4\pi^{2}\nu_m^{2}\xi)$, the Klein–Gordon equation: the Hamiltonian field equations and the Euler–Lagrange equation are the same equations, exactly as in the finite-dimensional case. The only new feature is that the conjugate equation is a *PDE for a density* rather than an ODE for a number, and the variational derivative is what makes the pairing between them work.
+where $\delta/\delta$ is the variational derivative and the second equation uses the first to eliminate $\pi$. Eliminating $\pi$ between them returns $\partial^2\xi/\partial {r'_{t}}^2=(\Delta_\Phi\xi-4\pi^{2}\nu_m^{2}\xi)$, the Klein–Gordon equation: the Hamiltonian field equations and the Euler–Lagrange equation are the same equations, exactly as in the finite-dimensional case. The only new feature is that the conjugate equation is a *PDE for a density* rather than an ODE for a number, and the variational derivative is what makes the pairing between them work.
 
 ### The Field Poisson Bracket
 
@@ -160,15 +160,15 @@ The energy density is conserved along the motion by a local conservation law. Di
 $$
 \boxed{\ \partial/\partial r'_t\mathcal{H}+\vec\nabla_\Phi\cdot\vec S=0\ },
 \qquad
-\vec S=-(\left(\partial\xi/\partial r'_t\right)^{\,*}\vec\nabla_\Phi\xi+\partial\xi/\partial r'_t\,\vec\nabla_\Phi\xi^{\,*})=-c^2(\pi\nabla\xi+\pi^\dagger\nabla\xi^{\,*});
+\vec S=-(\left(\partial\xi/\partial r'_t\right)^{\,*}\vec\nabla_\Phi\xi+\partial\xi/\partial r'_t\,\vec\nabla_\Phi\xi^{\,*})=-(\pi\nabla\xi+\pi^\dagger\nabla\xi^{\,*});
 $$
 
 the mass terms cancel between the time derivative of $\nu_m^{2}|\xi|^2$ and the equation of motion, and the surviving terms are a divergence. The vector $\vec S$ is the **energy flux**. For a single plane wave $\xi=\xi_0\exp(i\theta_{\mathrm{pwp}})$ one has $\vec S=2\omega2\pi\vec\nu_\Phi|\xi_0|^2$, directed along the wavevector, so the energy travels the way the wave travels. Integrating the conservation law over a volume and using the vanishing of the flux at infinity makes the four-momentum
 
-Here $\theta_{\mathrm{pwp}}:=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t/c\in\mathbb{R}$ is the plane-wave angle: $\omega$ and $\vec\nu_\Phi$ are real, so the exponent is $i$ times a real number and the wave form is $\exp(i\theta_{\mathrm{pwp}})$ wherever it is quoted.
+Here $\theta_{\mathrm{pwp}}:=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t\in\mathbb{R}$ is the plane-wave angle: $\omega$ and $\vec\nu_\Phi$ are real, so the exponent is $i$ times a real number and the wave form is $\exp(i\theta_{\mathrm{pwp}})$ wherever it is quoted.
 
 $$
-P_{\jmath}=\frac{1}{c}\int T_{t\jmath}\,d^3r
+P_{\jmath}=\int T_{t\jmath}\,d^3r
 $$
 
 time-independent, the statement that the flux of the companion stress–energy article is a conserved current.
@@ -200,15 +200,15 @@ The second term is the mass form, positive and central. The first is the **kinet
 The density and the flux are the scalar and vector parts of one Hermitian biquaternion:
 
 $$
-\tilde\Sigma_{\Psi}=\mathcal{H}\,e_t+\frac{i}{c}\vec S\in\mathbb{B}_{\Psi},
+\tilde\Sigma_{\Psi}=\mathcal{H}\,e_t+i\vec S\in\mathbb{B}_{\Psi},
 \qquad
 \tilde\nabla_\Phi\tilde\Sigma_{\Psi}=0
 \ \ \text{on shell}.
 $$
 
-The scalar part of the biquaternion divergence is the continuity equation. This is the *same packaging* that the companion article on stress–energy gives the electromagnetic field, $\tilde\Sigma_{\Psi}=\frac{1}{2}\tilde F\tilde F^{*}=W\,e_t+\frac{i}{c}\vec S$, whose scalar part is the Poynting theorem; the scalar field's energy density sits in the scalar direction of the informational sector and its flux in the three vector directions $i\vec e_{\imath}$, so the two fields' energy–momentum biquaternions are elements of the same sector in the same arrangement. The one difference is that the electromagnetic $\tilde\Sigma_{\Psi}$ is bilinear in the field strength whereas the scalar $\tilde\Sigma_{\Psi}$ is bilinear in the gradient of the field, which is the field-theoretic way of saying that the scalar field carries no spin and its energy comes entirely from the derivatives.
+The scalar part of the biquaternion divergence is the continuity equation. This is the *same packaging* that the companion article on stress–energy gives the electromagnetic field, $\tilde\Sigma_{\Psi}=\frac{1}{2}\tilde F\tilde F^{*}=W\,e_t+i\vec S$, whose scalar part is the Poynting theorem; the scalar field's energy density sits in the scalar direction of the informational sector and its flux in the three vector directions $i\vec e_{\imath}$, so the two fields' energy–momentum biquaternions are elements of the same sector in the same arrangement. The one difference is that the electromagnetic $\tilde\Sigma_{\Psi}$ is bilinear in the field strength whereas the scalar $\tilde\Sigma_{\Psi}$ is bilinear in the gradient of the field, which is the field-theoretic way of saying that the scalar field carries no spin and its energy comes entirely from the derivatives.
 
-The static limit makes the arrangement visible. For a time-independent field the flux vanishes, $\tilde\Sigma_{\Psi}=\mathcal{H}e_t$, and the conservation law reduces to $\vec\nabla_\Phi\cdot\vec S=0$, which is empty; the energy is conserved trivially. For a running wave it is the other way: $\mathcal{H}$ and $|\vec S|/c$ are equal and the biquaternion has the null-field pattern of a single travelling wave, exactly as the companion stress–energy article records for the massless scalar and for the electromagnetic wave.
+The static limit makes the arrangement visible. For a time-independent field the flux vanishes, $\tilde\Sigma_{\Psi}=\mathcal{H}e_t$, and the conservation law reduces to $\vec\nabla_\Phi\cdot\vec S=0$, which is empty; the energy is conserved trivially. For a running wave it is the other way: $\mathcal{H}$ and $|\vec S|$ are equal and the biquaternion has the null-field pattern of a single travelling wave, exactly as the companion stress–energy article records for the massless scalar and for the electromagnetic wave.
 
 ### The Brackets in the Algebra
 
@@ -267,7 +267,7 @@ are the four-fold statement of the Klein–Gordon equation. Nothing is singled o
 For this column, what the algebra gives the Hamiltonian field theory is short and definite. The generic statement above is the other half of the answer and is column-independent: regularity is invertibility of the Hessian, and the constraint count is its kernel.
 
 - The Hamiltonian density is a Hermitian form. The kinetic, gradient and mass contributions are each the scalar part of a form built from the field and its gradient, and the assembled density is $\mathrm{Sc}[(\tilde\nabla_\Phi\tilde{Ξ})^{*}(\tilde\nabla_\Phi\tilde{Ξ})]+4\pi^{2}\nu_m^{2}\mathrm{Sc}[\tilde{Ξ}^{*}\tilde{Ξ}]$. The form is the algebra's own Hermitian pairing, not a transcription of a foreign object, and the $i r'_t$ convention makes its kinetic term positive.
-- The energy density and the flux are one sector element. They are the scalar and vector parts of the Hermitian biquaternion $\tilde\Sigma_{\Psi}=\mathcal{H}e_t+\frac{i}{c}\vec S\in\mathbb{B}_{\Psi}$, with $\tilde\nabla_\Phi\tilde\Sigma_{\Psi}=0$ on shell — the same element, in the same sector and the same arrangement, that the electromagnetic field's energy–momentum occupies.
+- The energy density and the flux are one sector element. They are the scalar and vector parts of the Hermitian biquaternion $\tilde\Sigma_{\Psi}=\mathcal{H}e_t+i\vec S\in\mathbb{B}_{\Psi}$, with $\tilde\nabla_\Phi\tilde\Sigma_{\Psi}=0$ on shell — the same element, in the same sector and the same arrangement, that the electromagnetic field's energy–momentum occupies.
 - The sector split is the energy–charge split. The two real scalars in the two sectors' scalar directions contribute to the energy with the same sign and to the charge with opposite signs, and the split of the density is the field version of the phase-space biquaternion's real and imaginary parts.
 
 What the algebra does not give, and what a reader should not expect, is a modification of the bracket. The scalar field is central, its conjugate momentum is central, and the bracket on functionals of the pair is the standard one; the Jacobi identity holds for the same local reason it holds for a finite system, and no algebraic anomaly appears. This is a statement about the Klein–Gordon column and not about the slot: the brackets in which the algebra's non-commutativity and the sector structure are load-bearing are those of the fields that carry an index — the Dirac field on the spinor module, whose conjugate momentum is constrained, and the connections, whose conjugate momenta are constrained — and those columns are the ones §*The Other Four Columns* names, each with the article that computes it. The scalar field is the case in which the Hamiltonian transcription is complete and uninteresting, which is exactly why it is the case in which the classical canonical structure can be handed to the quantization article untouched.
@@ -280,9 +280,9 @@ The Klein–Gordon column is built from three objects.
 
 The conjugate momentum and the density. The momentum field is $\pi=\left(\partial\xi/\partial r'_t\right)^{\,*}$ and its conjugate $\pi^\dagger=\partial\xi/\partial r'_t$; the Legendre transform is regular, so the phase space is unconstrained. The Hamiltonian density is $\mathcal{H}=\pi\partial\xi/\partial r'_t+\pi^\dagger\left(\partial\xi/\partial r'_t\right)^{\,*}-\mathcal{L}=|\partial\xi/\partial r'_t|^2+|\vec\nabla_\Phi\xi|^2+4\pi^{2}\nu_m^{2}|\xi|^2$, which is not minus the Lagrangian density and is the energy density $T_{00}$ of the translation current. In the algebra it is the Hermitian form $\mathcal{H}=\mathrm{Sc}[(\tilde\nabla_\Phi\tilde{Ξ})^{*}(\tilde\nabla_\Phi\tilde{Ξ})]+4\pi^{2}\nu_m^{2}\mathrm{Sc}[\tilde{Ξ}^{*}\tilde{Ξ}]$, positive because the $i r'_t$ convention puts the kinetic term in with a plus.
 
-The equations and the bracket. Hamilton's field equations, $\partial\xi/\partial r'_t=\delta H/\delta\pi^\dagger$ and $\partial\pi/\partial r'_t=-\delta H/\delta\xi^\dagger$, are the Klein–Gordon equation; the field Poisson bracket is the integral over space of the local canonical bracket, with $\{\xi(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),\pi(\vec y)\}=\delta^3(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y)$, and its Jacobi identity is inherited locally from the canonical pair. The density satisfies the continuity equation $\partial/\partial r'_t\mathcal{H}+\vec\nabla_\Phi\cdot\vec S=0$ with flux $\vec S=-(\left(\partial\xi/\partial r'_t\right)^{\,*}\vec\nabla_\Phi\xi+\partial\xi/\partial r'_t\nabla\xi^{\,*})=-c^2(\pi\nabla\xi+\pi^\dagger\nabla\xi^{\,*})$, positive-directed along the wavevector for a plane wave.
+The equations and the bracket. Hamilton's field equations, $\partial\xi/\partial r'_t=\delta H/\delta\pi^\dagger$ and $\partial\pi/\partial r'_t=-\delta H/\delta\xi^\dagger$, are the Klein–Gordon equation; the field Poisson bracket is the integral over space of the local canonical bracket, with $\{\xi(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),\pi(\vec y)\}=\delta^3(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y)$, and its Jacobi identity is inherited locally from the canonical pair. The density satisfies the continuity equation $\partial/\partial r'_t\mathcal{H}+\vec\nabla_\Phi\cdot\vec S=0$ with flux $\vec S=-(\left(\partial\xi/\partial r'_t\right)^{\,*}\vec\nabla_\Phi\xi+\partial\xi/\partial r'_t\nabla\xi^{\,*})=-(\pi\nabla\xi+\pi^\dagger\nabla\xi^{\,*})$, positive-directed along the wavevector for a plane wave.
 
-The packaging and the sector interpretation. Density and flux are the scalar and vector parts of the Hermitian biquaternion $\tilde\Sigma_{\Psi}=\mathcal{H}e_t+\frac{i}{c}\vec S\in\mathbb{B}_{\Psi}$, with $\tilde\nabla_\Phi\tilde\Sigma_{\Psi}=0$ on shell — the electromagnetic arrangement. Splitting the central field into its two sector scalars, the energy is the sum of the two sectors' kinetic, gradient and mass terms with the same sign, whereas the charge is their difference with opposite signs.
+The packaging and the sector interpretation. Density and flux are the scalar and vector parts of the Hermitian biquaternion $\tilde\Sigma_{\Psi}=\mathcal{H}e_t+i\vec S\in\mathbb{B}_{\Psi}$, with $\tilde\nabla_\Phi\tilde\Sigma_{\Psi}=0$ on shell — the electromagnetic arrangement. Splitting the central field into its two sector scalars, the energy is the sum of the two sectors' kinetic, gradient and mass terms with the same sign, whereas the charge is their difference with opposite signs.
 
 The formalism is the instantaneous one. The covariant formalism treats the four derivatives alike, conjugates to the field a quadruple of polymomenta, and has no unique bracket and no unique pairing with a time; it is the multisymplectic geometry of the mathematical corpus, and the instantaneous density is its time component.
 
@@ -303,8 +303,8 @@ The formalism is the instantaneous one. The covariant formalism treats the four 
 | $\mathcal{H}=\mathrm{Sc}[(\tilde\nabla_\Phi\tilde{Ξ})^{*}(\tilde\nabla_\Phi\tilde{Ξ})]+4\pi^{2}\nu_m^{2}\mathrm{Sc}[\tilde{Ξ}^{*}\tilde{Ξ}]$ | The Hamiltonian density as the sum of two Hermitian forms |
 | $\{\xi(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),\pi(\vec y)\}=\delta^3(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y)$ | The canonical field bracket, with the mirrored brackets for the conjugates |
 | $\{A,B\}$ | The field Poisson bracket on functionals, the integral over space of the local canonical bracket |
-| $\vec S=-(\left(\partial\xi/\partial r'_t\right)^{\,*}\vec\nabla_\Phi\xi+\partial\xi/\partial r'_t\nabla\xi^{\,*})=-c^2(\pi\nabla\xi+\pi^\dagger\nabla\xi^{\,*})$ | The energy flux; $\partial/\partial r'_t\mathcal{H}+\vec\nabla_\Phi\cdot\vec S=0$ |
-| $\tilde\Sigma_{\Psi}=\mathcal{H}e_t+\frac{i}{c}\vec S\in\mathbb{B}_{\Psi}$ | The energy–momentum biquaternion of the field, with $\tilde\nabla_\Phi\tilde\Sigma_{\Psi}=0$ on shell |
+| $\vec S=-(\left(\partial\xi/\partial r'_t\right)^{\,*}\vec\nabla_\Phi\xi+\partial\xi/\partial r'_t\nabla\xi^{\,*})=-(\pi\nabla\xi+\pi^\dagger\nabla\xi^{\,*})$ | The energy flux; $\partial/\partial r'_t\mathcal{H}+\vec\nabla_\Phi\cdot\vec S=0$ |
+| $\tilde\Sigma_{\Psi}=\mathcal{H}e_t+i\vec S\in\mathbb{B}_{\Psi}$ | The energy–momentum biquaternion of the field, with $\tilde\nabla_\Phi\tilde\Sigma_{\Psi}=0$ on shell |
 | $p_{\imath}=\partial\mathcal{L}/\partial(\partial/\partial R_{\imath}\,\xi)=\partial/\partial R_{\imath}\xi$ | The polymomentum of the covariant (De Donder–Weyl) formalism |
 | $H_{DW}=\sum_{\imath} p_{\imath}\partial/\partial R_{\imath}\,\xi-\mathcal{L}=\frac12\sum_{\imath} p_{\imath} p_{\imath}+2\pi^{2}\nu_m^{2}\xi^2$ | The De Donder–Weyl Hamiltonian of the scalar field |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |

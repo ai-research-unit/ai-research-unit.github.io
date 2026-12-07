@@ -38,7 +38,7 @@ The three sum to twelve, twenty and two, and to thirty-four.
 
 **Three traps fixed at the top.**
 
-1. **The category owns no theorem and predicts no number.** Every result read here is proved one click away in a mathematics article, and the entry names the section used. Where an interpretation would need a result mathematics does not contain, the interpretation is not written. The numbers that do appear — $\gamma=3$ at a quarter turn of the spin angle, $0.9428c$ for the helical state — are **algebraic evaluations of the chart**, not predictions, and no experiment is consulted anywhere in the category.
+1. **The category owns no theorem and predicts no number.** Every result read here is proved one click away in a mathematics article, and the entry names the section used. Where an interpretation would need a result mathematics does not contain, the interpretation is not written. The numbers that do appear — $\gamma=3$ at a quarter turn of the spin angle, $0.9428$ for the helical state — are **algebraic evaluations of the chart**, not predictions, and no experiment is consulted anywhere in the category.
 2. **Nothing here changes a band's equation.** The hub's four denials hold throughout: the reading is **not second quantization**, **not thermodynamics of the field**, **not an ontology**, and **not a superfluid**. It is a chart, then a state on the chart.
 3. **No carrier appears in this category.** The charge, the spin and the equation of each rung are stated where that carrier is, and each band's own fluid slot — its density, its frame, its stress — declines this chart for one carrier and stays with that carrier; thirty such slots remain in the menu. The ordinary equations, with no element of the algebra and no field, are *The fluid's equations and their solutions* in *Biquaternion Universe Non Relativistic Non Quantum Approximation*. This category is the general layer those instances decline.
 
@@ -62,7 +62,7 @@ $$
 
 **The phase and the spin never appear in one bilinear.** That absence is the algebra's own statement of what the corpus repeatedly denies — that a spin is not a rotation of the phase — and it is a fact about the four types, not a convention.
 
-**The product does not add a reading.** $i\tilde\Xi\tilde\Xi^{*}$ re-reads the scale and the boost with the spatial part reversed, and the reversal is the star conjugation cancelling the rotor. The current's square is $-c^{2}\rho_{\mathrm{num}}^{2}$, so its length is the density and the velocity is a unit direction in the algebra's own metric.
+**The product does not add a reading.** $i\tilde\Xi\tilde\Xi^{*}$ re-reads the scale and the boost with the spatial part reversed, and the reversal is the star conjugation cancelling the rotor. The current's square is $-\rho_{\mathrm{num}}^{2}$, so its length is the density and the velocity is a unit direction in the algebra's own metric.
 
 **The norm's argument runs at twice the field's phase**, which fixes the phase's range to a half turn and makes a two-branch superposition beat at the difference of its rates while its norm does not.
 
@@ -96,7 +96,7 @@ $$
 \gamma=2\sec^{2}\tfrac{\theta_{\mathrm{axr}}}{2}-1 ,
 $$
 
-rest at zero, $\gamma=3$ at a quarter turn, $\gamma=7$ at a third of a turn, and the speed of light at a half turn, where no finite rapidity solves the identity. In the aligned configuration the spin's component along the motion is $\sin\theta_{\mathrm{axr}}$, so the fully helical state sits at $\gamma=3$ and $0.9428c$ and the maximally transverse states at the two ends.
+rest at zero, $\gamma=3$ at a quarter turn, $\gamma=7$ at a third of a turn, and the speed of light at a half turn, where no finite rapidity solves the identity. In the aligned configuration the spin's component along the motion is $\sin\theta_{\mathrm{axr}}$, so the fully helical state sits at $\gamma=3$ and $0.9428$ and the maximally transverse states at the two ends.
 
 **The lock is a constraint on the state and not on the group.** It is what makes "the spin determines the speed" a statement of this chart rather than a dynamical law.
 
@@ -198,7 +198,7 @@ The Gibbs state is $\tilde\varpi_{\Psi,\beta}=e^{-\beta H}/Z$ with $\mathrm{Sc}(
 
 **Matsubara is the same computation on the material direction.** The compactified direction is $ir'_t$; the standard route is the Wick rotation $r'_t\to-i\tau$, which reads the wave biquaternion as $-\omega_n e_t+\vec p$ with a definite norm. This category uses the **material-sector route**, in which the computation never leaves $\mathbb{B}_\Phi$ and positivity is carried by the Hermitian form rather than by the rotated metric — **the two routes give the same propagator and the same frequencies**.
 
-**A moving thermal state is specified by one element.** $\tilde\beta_\Phi=(\beta/c)\tilde V_\Phi=\beta\gamma(ie_t+\vec\beta_{\mathrm{vel}})$, of norm $-\beta^{2}$: the period carried along the flow. **The boost lengthens the norm not at all and tilts the direction** — which is why a moving thermometer reads what it reads.
+**A moving thermal state is specified by one element.** $\tilde\beta_\Phi=\beta\tilde V_\Phi=\beta\gamma(ie_t+\vec\beta_{\mathrm{vel}})$, of norm $-\beta^{2}$: the period carried along the flow. **The boost lengthens the norm not at all and tilts the direction** — which is why a moving thermometer reads what it reads.
 
 **The Schwinger–Keldysh branch factor is external to $\mathbb{B}$.** The contour doubles every field into a plus and a minus branch, and $\mathcal{V}_{\mathrm{CTP}}=\mathcal{V}_{\mathrm{field}}\otimes\mathbb{C}^{2}_{\mathrm{br}}$ with the branch factor **not** to be identified with the algebra's own $M_2(\mathbb{C})$ nor with the material/informational decomposition. The Keldysh rotation then splits the quadratic action into a retarded, an advanced and a noise component, the first two being one kernel's two orderings.
 
@@ -216,7 +216,7 @@ The Gibbs state is $\tilde\varpi_{\Psi,\beta}=e^{-\beta H}/Z$ with $\mathrm{Sc}(
 
 ## 14. The Local Thermal State and the Three Tests
 
-**The local thermal state is a triple at each event**, $\bigl(\rho_{\mathrm{num}}(x),p_{\mathrm{th}}(x),\tilde V_\Phi(x)\bigr)$ at the pointwise period $\beta(x)=1/(2\pi k_BT(x))$, with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$, $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ and $\tilde V_\Phi=\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$, every index low. **The temperature is a field at each event — a pointwise period, not a pointwise metric.**
+**The local thermal state is a triple at each event**, $\bigl(\rho_{\mathrm{num}}(x),p_{\mathrm{th}}(x),\tilde V_\Phi(x)\bigr)$ at the pointwise period $\beta(x)=1/(2\pi k_BT(x))$, with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$, $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ and $\tilde V_\Phi=\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-1$, every index low. **The temperature is a field at each event — a pointwise period, not a pointwise metric.**
 
 **The count is three and not four because the chemical potential is the phase's rate:**
 
@@ -227,7 +227,7 @@ $$
 
 **It is the temporal component of the same gradient whose spatial components are the momentum**, so it is read from the configuration and is not an independent field. A real field has no phase and no chemical potential; **the matrix rung has four, one per diagonal phase**. Around the thermal circle the phase does not return to itself: it advances by $\beta\omega_\mu$.
 
-**The equation of state separates a thermal part from a quantum part.** $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, with $p_{\mathrm{th}}=p_{\mathrm{th}}(\rho_{\mathrm{num}},\beta)$ and the quantum part a functional of the density field. The period is **quoted** as $\beta=mc/(2\pi\nu_mk_BT)$ — a length — and nothing about it is derived here. The thermal part closes through $p_{\mathrm{th}}=n_{\mathrm{num}}(\partial w_{\mathrm{fl}}/\partial n_{\mathrm{num}})_{s_{\mathrm{ent}}}-w_{\mathrm{fl}}$, which returns $p=\tfrac23w$ for a non-relativistic degenerate gas.
+**The equation of state separates a thermal part from a quantum part.** $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, with $p_{\mathrm{th}}=p_{\mathrm{th}}(\rho_{\mathrm{num}},\beta)$ and the quantum part a functional of the density field. The period is **quoted** as $\beta=m/(2\pi\nu_mk_BT)$ — a length — and nothing about it is derived here. The thermal part closes through $p_{\mathrm{th}}=n_{\mathrm{num}}(\partial w_{\mathrm{fl}}/\partial n_{\mathrm{num}})_{s_{\mathrm{ent}}}-w_{\mathrm{fl}}$, which returns $p=\tfrac23w$ for a non-relativistic degenerate gas.
 
 **The entropy current is declared Hermitian**, $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$, all four coefficients real. **Hermiticity is exactly the condition under which $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J)=\partial_{\imath}J_{\imath}$ is a real number**, which is why the declaration is the corpus's mechanism for making entropy inequalities meaningful.
 
@@ -292,7 +292,7 @@ with three consequences: the Lorentz factor does not vary in time, the spatial c
 | $\Sigma_{10}$ | the sector $\varepsilon_{\mathrm{nrm}}=\pm1$; six-dimensional against the seven-dimensional $\lvert\varepsilon_{\mathrm{nrm}}\rvert=1$ |
 | $\rho_{\mathrm{num}}$ | the proper density, $\varrho^{2}=\lvert N\rvert$ |
 | $\langle\tilde Q\rangle_{*}$ | the Euclidean size, $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ |
-| $\tilde V_\Phi$ | the velocity element, $\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
+| $\tilde V_\Phi$ | the velocity element, $\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
 | $\beta$, $\Theta$ | the period $1/(2\pi k_BT)$; the thermal parameter $\beta\lvert\vec h_\Psi\rvert$ |
 | $p_{\mathrm{th}}$, $p_{\mathrm{qnt}}$ | the thermal pressure and the quantum pressure; $p_{\mathrm{eff}}$ their sum |
 | $\mu_{\mathrm{chm}}$ | the chemical potential, $-\partial_{t'}S$, the phase's rate |

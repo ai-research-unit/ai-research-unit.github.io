@@ -341,7 +341,7 @@ $$
 
 with equality only at $p=0$, or for states already on the axis. The entropy therefore increases monotonically with $p$ from $\mathcal{S}(\tilde{Ϛ}_{\Psi})$ to $h(|\vec u\cdot\vec s_{\Psi}|)$, and it is maximised over the axis by the choice $\vec u \perp \vec s_{\Psi}$, which discards the state entirely and returns $\log 2$.
 
-In continuous time, with the transverse component decaying as $\exp(-\Gamma r'_t)$ and the axial component fixed, the Bloch radius is, in steps of the material length $r'_t=c\,t'$ — so $\Gamma$ is a decay per unit length and the per-second decay is $c\Gamma$ — and the derivative below is taken in that same parameter on both sides:
+In continuous time, with the transverse component decaying as $\exp(-\Gamma r'_t)$ and the axial component fixed, the Bloch radius is, in steps of the material length $r'_t=t'$ — so $\Gamma$ is a decay per unit length and the per-second decay is $\Gamma$ — and the derivative below is taken in that same parameter on both sides:
 
 $$
 s(r'_t) = \sqrt{s_\parallel^2 + s_\perp(r'_t)^2}, \qquad s_\perp(r'_t) = \exp(-\Gamma r'_t)s_\perp(0),
