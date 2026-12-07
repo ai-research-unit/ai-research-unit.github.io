@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -21,7 +22,7 @@ $$
 
 $$
 \boxed{\;
-M_X\gtrsim2.5\times10^{2}\ \mathrm{TeV}
+M_X\gtrsim8.17\times10^{-15}
 \quad\text{from }K_L\to\mu e,\qquad
 \text{proton decay is dimension nine} ;
 \;}
@@ -31,11 +32,11 @@ So the six are not destroyed by the vacuum restructuring — they are made heavy
 
 And before the restructuring the six are massless. This is stated in the introduction because it is the fact a reader is most likely to get wrong, and it is not a convention or an approximation: above $M_{\mathrm{VR}}$ there is no condensate, so the sextet's mass is exactly zero, and an unbroken local symmetry keeps it zero to every order in perturbation theory. The mass $M_X$ below is created by the breaking and does not exist before it, so "the leptoquarks are heavy" is a statement about the phase this article is about, not about $\mathrm{SU}(4)$.
 
-**What this article establishes.** The sextet's quantum numbers and its fate; its mass as a function of the one vacuum it eats; the bound that fixes the scale of the restructuring at two hundred and fifty teraelectronvolts; why proton decay does not bite although $B$ is violated in thirds; and the precise sense in which a state can be integrated out without being removed.
+**What this article establishes.** The sextet's quantum numbers and its fate; its mass as a function of the one vacuum it eats; the bound that fixes the scale of the restructuring at $8.17\times10^{-15}$; why proton decay does not bite although $B$ is violated in thirds; and the precise sense in which a state can be integrated out without being removed.
 
 **Not established.** The bound is a coupling statement and its coefficient is uncertain by a factor of a few. The states have not been seen, which is the weakest kind of failure and the most persistent. And — the point of the article — nothing here produces a weak boson. The six cannot: the charge theorem of [the companion article](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html) rules it out, and this article records that the sextet's role is to break and to be heavy, not to give birth.
 
-**Where the rest is.** The restructuring that eats them is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). Their mass relation and their bound in full are §*The Mass, and the Ratio That Comes With It* and §*The Bound: Two Hundred and Fifty Teraelectronvolts* below. Their place in the ledger is [Classification of the Bosons](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html). What the restructuring passes down instead of them is [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html).
+**Where the rest is.** The restructuring that eats them is [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). Their mass relation and their bound in full are §*The Mass, and the Ratio That Comes With It* and §*The Bound: $8.17\times10^{-15}$* below. Their place in the ledger is [Classification of the Bosons](classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html). What the restructuring passes down instead of them is [The Matching at $M_{\mathrm{VR}}$](matching-at-m-c.html).
 
 ## What "Integrated Out" Means, in Three Registers
 
@@ -57,7 +58,7 @@ $$
 \frac{\delta m^{2}}{m^{2}}\ \sim\ \left(\frac{M}{M_X}\right)^{2}.
 $$
 
-The suppression is severe and it is the reason the sextet leaves no trace at low energy. With $M_X\simeq250$ TeV and $M\sim M_W$,
+The suppression is severe and it is the reason the sextet leaves no trace at low energy. With $M_X\simeq8.17\times10^{-15}$ and $M\sim M_W$,
 
 $$
 \left(\frac{M_W}{M_X}\right)^{2}=\left(\frac{80.4}{2.5\times10^{5}}\right)^{2}=1.0\times10^{-7}.
@@ -102,7 +103,7 @@ One mass, one vacuum, one coupling. No second particle sits between the condensa
 
 Three things the relation is not. It is not a group identity — a $(\mathbf{15},\mathbf2,\mathbf2)$ with a vacuum expectation value splits the six among themselves. It is not exact — $g_4/g_R$ is a free ratio. And it is not a prediction of a number: it converts one unknown into another and then hands the pair to experiment.
 
-## The Bound: Two Hundred and Fifty Teraelectronvolts
+## The Bound: $8.17\times10^{-15}$
 
 **The process.** $K_L\to\mu e$ is mediated at tree level by a leptoquark, with no loop suppression and no small mixing angle in the leading term. That is the sharpest statement the sextet makes about itself, and it is a bound rather than a signal because the decay has not been seen.
 
@@ -110,32 +111,32 @@ The number, in the corpus's units and in the reader's.
 
 | quantity | value |
 | --- | --- |
-| bound on $M_X$, order-one generation matrix | $230\ \mathrm{TeV}$ |
-| in TeV | $2.5\times10^{2}$ TeV |
+| bound on $M_X$, order-one generation matrix | $7.52\times10^{-15}$ |
+| in Planck units | $8.17\times10^{-15}$ |
 
-So the scale is not free and not low. Whatever else the model does, the sextet cannot be lighter than roughly $2.7\times10^{2}$ TeV, because a lighter one would have been seen in a kaon decay.
+So the scale is not free and not low. Whatever else the model does, the sextet cannot be lighter than roughly $8.82\times10^{-15}$, because a lighter one would have been seen in a kaon decay.
 
 **The chain, stated once, because the corpus's shorthand hides a factor of three.** The decay bounds the operator coefficient, not the mass:
 
 $$
 \mathcal L_{\text{eff}}\supset\frac{g_4^{2}}{2M_X^{2}}\bigl(\bar q\gamma q\bigr)\bigl(\bar\ell\gamma\ell\bigr)
 \quad\Longrightarrow\quad
-M_X>\frac{\Lambda\,g_4}{\sqrt2},\qquad \Lambda>449\ \mathrm{TeV}.
+M_X>\frac{\Lambda\,g_4}{\sqrt2},\qquad \Lambda>1.47\times10^{-14}.
 $$
 
 The coupling is not free. The corpus fixes it by matching, $\alpha_4(M_{\mathrm{VR}})=\alpha_s(M_{\mathrm{VR}})=0.058$, so $g_4=\sqrt{4\pi\alpha_4}=0.854$ and
 
 $$
-M_X>271\ \mathrm{TeV}.
+M_X>8.86\times10^{-15}.
 $$
 
 The mass that follows carries one further coefficient the corpus does not compute, the generation mixing $C$:
 
 $$
-M_X>\frac{\Lambda\,g_4}{\sqrt2}\,C=271\,C\ \mathrm{TeV}.
+M_X>\frac{\Lambda\,g_4}{\sqrt2}\,C=8.86\times10^{-15}\,C.
 $$
 
-Three readings of one formula, and the corpus uses all three without always saying which: unit mixing $C=1$ gives $271$ TeV, the adopted point $233$ TeV is $C=0.86$, and the round $250$ TeV is $C=0.92$. They are not three bounds; they are one bound at three values of one uncomputed coefficient.
+Three readings of one formula, and the corpus uses all three without always saying which: unit mixing $C=1$ gives $8.86\times10^{-15}$, the adopted point $7.61\times10^{-15}$ is $C=0.86$, and the round $8.17\times10^{-15}$ is $C=0.92$. They are not three bounds; they are one bound at three values of one uncomputed coefficient.
 
 **Then the mass relation does the rest, and this is where the corpus is wrong.** The sextet's mass is not the restructuring scale. It is produced by the condensate,
 
@@ -145,17 +146,17 @@ M_X^{2}=16\,g_4^{2}v_C^{2}
 M_X=4g_4v_C=3.41\,v_C .
 $$
 
-The factor $3.41$ is $4g_4$ and it is not one. The corpus uses it correctly in one place — [The Lagrangian and the Sixteen Kinetic Term](the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling.html) inverts the relation to get $v_C=M_X/(4g_4)=68.2$ TeV from $M_X=233$ TeV — and it keeps the scales distinct in its running articles, where $M_{\mathrm{VR}}=250$ TeV is the matching point and $M_X=2.33\times10^{5}$ GeV the subtraction point. What it does not do is state the ladder in one place, and one article collapses it. Corrected and put in order:
+The factor $3.41$ is $4g_4$ and it is not one. The corpus uses it correctly in one place — [The Lagrangian and the Sixteen Kinetic Term](the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling.html) inverts the relation to get $v_C=M_X/(4g_4)=2.23\times10^{-15}$ from $M_X=7.61\times10^{-15}$ — and it keeps the scales distinct in its running articles, where $M_{\mathrm{VR}}=8.17\times10^{-15}$ is the matching point and $M_X=7.61\times10^{-15}$ the subtraction point. What it does not do is state the ladder in one place, and one article collapses it. Corrected and put in order:
 
 | scale | relation | value | what sets it |
 | --- | --- | --- | --- |
-| $M_{\mathrm{VR}}$ | $\alpha_4=\alpha_s$ | $250$ TeV | the coupling |
-| $M_X$ | $4g_4v_C$ | $233$ TeV | the corpus's chosen point |
-| $v_C$ | $M_X/(4g_4)$ | $68.2$ TeV | follows from $M_X$ |
+| $M_{\mathrm{VR}}$ | $\alpha_4=\alpha_s$ | $8.17\times10^{-15}$ | the coupling |
+| $M_X$ | $4g_4v_C$ | $7.61\times10^{-15}$ | the corpus's chosen point |
+| $v_C$ | $M_X/(4g_4)$ | $2.23\times10^{-15}$ | follows from $M_X$ |
 
 Descending, $250>233>68.2$, and the factor $3.41$ sits between the last two.
 
-**What the factor exposes, and what it does not.** The three numbers sit in one sequence, not in a contradiction: $271$ TeV is the bound at unit mixing, $250$ at $C=0.92$, and $233$ at $C=0.86$. The corpus adopts the weakest of the three and calls it the experimental limit; that is a choice of how much mixing uncertainty to absorb, and at $C=0.86$ it is the honest reading. The sharp statement is therefore conditional and not an inconsistency: **at unit mixing the bound is $271$ TeV, and the corpus's $233$ TeV is the bound it gets by allowing the mixing to be $0.86$.** A reader who takes $C=1$ must take $M_X\ge271$ TeV and $v_C\ge79$ TeV; a reader who takes the corpus's $233$ TeV must take $C=0.86$. The two are the same formula and the corpus should always say which coefficient it is using.
+**What the factor exposes, and what it does not.** The three numbers sit in one sequence, not in a contradiction: $8.86\times10^{-15}$ is the bound at unit mixing, $8.17\times10^{-15}$ at $C=0.92$, and $7.61\times10^{-15}$ at $C=0.86$. The corpus adopts the weakest of the three and calls it the experimental limit; that is a choice of how much mixing uncertainty to absorb, and at $C=0.86$ it is the honest reading. The sharp statement is therefore conditional and not an inconsistency: **at unit mixing the bound is $8.86\times10^{-15}$, and the corpus's $7.61\times10^{-15}$ is the bound it gets by allowing the mixing to be $0.86$.** A reader who takes $C=1$ must take $M_X\ge8.86\times10^{-15}$ and $v_C\ge2.58\times10^{-15}$; a reader who takes the corpus's $7.61\times10^{-15}$ must take $C=0.86$. The two are the same formula and the corpus should always say which coefficient it is using.
 
 ## Why Proton Decay Does Not Bite
 
@@ -174,7 +175,7 @@ Six extra powers on the rate, and they are the whole of the model's survival. Th
 The one field that would change it. An antitriplet coupling to two quarks — a diquark — gives dimension six from a single exchange. **The fifteen does not contain one**: its triplet carries $B-L=\pm\tfrac43$ and a $qq$ pair carries $+\tfrac23$, so the coupling violates the local $B-L$. A $(\mathbf{6},\mathbf1,\mathbf1)$ scalar would supply it, and the frame has none. Add one and the bound becomes
 
 $$
-M_\Sigma\gtrsim10^{15}\ \mathrm{GeV}=10^{12}\ \mathrm{TeV},
+M_\Sigma\gtrsim3.27\times10^{-5},
 $$
 
 four orders above the flavour bound and enough to make the sextet unseeable even in principle.
@@ -185,7 +186,7 @@ So the fork is decided by the multiplet list and not by a symmetry, and the arti
 
 Two reasons, and they are independent.
 
-**The scale.** A non-singlet state at $250$ TeV is beyond any collider. Pair production of non-singlet vectors falls with the square of the mass at fixed energy; the reach of a hadron collider for such states is a few teraelectronvolts, two orders below the flavour bound.
+**The scale.** A non-singlet state at $8.17\times10^{-15}$ is beyond any collider. Pair production of non-singlet vectors falls with the square of the mass at fixed energy; the reach of a hadron collider for such states is a few times $10^{-16}$, two orders below the flavour bound.
 
 **The quantum numbers.** Even at reach, the signature is unusual: a charge-$\tfrac23$ triplet decaying to a quark and a lepton, with no missing energy and no resonance in a standard channel. The searches exist and are quoted in the companion article; the conclusion is a null result that constrains nothing beyond what $K_L\to\mu e$ already constrains.
 
@@ -205,7 +206,7 @@ $$
 
 where the singlet is neutral identically — three spin states, all $Q=0$, no charged vector at all. Six neutral states is the opposite of four charged and two neutral.
 
-**The energy.** A bound state sits at least at its confinement scale, and the confinement scale here is the restructuring scale, $250$ TeV. A composite of mass $1.4\times10^{-25}$ kg cannot be built from constituents a thousand times heavier.
+**The energy.** A bound state sits at least at its confinement scale, and the confinement scale here is the restructuring scale, $8.17\times10^{-15}$. A composite of mass $2.57\times10^{-18}$ cannot be built from constituents a thousand times heavier.
 
 So the sextet's role in the story is exactly two things: it is what the restructuring eats, and it is what the flavour bound measures. It is not the parent of the weak force. That role belongs to the index of the object that did the eating, and it is the subject of the next article.
 
@@ -218,10 +219,10 @@ So the sextet's role in the story is exactly two things: it is what the restruct
 | the charge | $\tfrac12(\pm\tfrac43)$ | $\pm\tfrac23$ |
 | the mass | $(\Delta d)^{2}=(1-(-3))^{2}$, times the $\tfrac12M^{2}A^{2}$ factor | $M_X^{2}=16g_4^{2}v_C^{2}$ |
 | the mass above $M_{\mathrm{VR}}$ | no vacuum, unbroken symmetry | $0$, exact to every order |
-| the flavour bound | $230\ \mathrm{TeV}$, times $g_4/\sqrt2$ | $2.7\times10^{2}$ TeV on $M_X$ |
+| the flavour bound | $7.52\times10^{-15}$, times $g_4/\sqrt2$ | $8.82\times10^{-15}$ on $M_X$ |
 | the proton's dimension | three vertices, $\Delta B=\tfrac13$ each | $9$, rate $\propto M^{-10}$ |
 | the diquark's absence | $\pm\tfrac43$ against a $qq$ pair's $+\tfrac23$ | no coupling in the fifteen |
-| the diquark bound | $\tau\propto M_\Sigma^{4}$ | $10^{12}$ TeV, four orders above the flavour bound |
+| the diquark bound | $\tau\propto M_\Sigma^{4}$ | $3.27\times10^{-5}$, four orders above the flavour bound |
 | the integrating-out suppression | $(M_W/M_X)^{2}$ | $1.0\times10^{-7}$ |
 | the pair channel | $\mathbf3\otimes\bar{\mathbf3}$ | $\mathbf1_0\oplus\mathbf8_0$, no charged vector |
 
@@ -245,9 +246,9 @@ Matching dimensions is not matching physics. Six for six is a coincidence of dim
 
 **Mass.** $M_X^{2}=16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$; the $16$ is $(\Delta d)^{2}=(1-(-3))^{2}$ and not a fit, and there is no second heavy mass in the minimal content to compare it with.
 
-**Bound.** $K_L\to\mu e$ at tree level gives $M_X\gtrsim271\,C$ TeV and $v_C\gtrsim(271\,C)/(4g_4)$ TeV, $C$ the generation mixing, with $g_4=0.854$ fixed by the matching; at $C=1$ these are $271$ and $79$ TeV, at the corpus's $C=0.86$ they are $233$ and $68$ TeV; proton decay is dimension nine and does not bite, unless a $(\mathbf6,\mathbf1,\mathbf1)$ is added, which would push the bound to $10^{12}$ TeV and make the sextet unseeable.
+**Bound.** $K_L\to\mu e$ at tree level gives $M_X\gtrsim8.86\times10^{-15}\,C$ and $v_C\gtrsim(8.86\times10^{-15}\,C)/(4g_4)$, $C$ the generation mixing, with $g_4=0.854$ fixed by the matching; at $C=1$ these are $271$ and $2.58\times10^{-15}$, at the corpus's $C=0.86$ they are $233$ and $2.22\times10^{-15}$; proton decay is dimension nine and does not bite, unless a $(\mathbf6,\mathbf1,\mathbf1)$ is added, which would push the bound to $3.27\times10^{-5}$ and make the sextet unseeable.
 
-**Verdict.** Constrained, not tested. And not the parent of the weak force: six charged directions cannot make four charged and two neutral, and constituents at $2.7\times10^{2}$ TeV cannot make a $1.426\,13\times10^{-25}$ kg composite.
+**Verdict.** Constrained, not tested. And not the parent of the weak force: six charged directions cannot make four charged and two neutral, and constituents at $8.82\times10^{-15}$ cannot make a $2.61\times10^{-18}$ composite.
 
 ## Summary of Notation
 
@@ -255,7 +256,7 @@ Matching dimensions is not matching physics. Six for six is a coincidence of dim
 | --- | --- |
 | $\mathfrak m$ | the sextet, the off-diagonal block of the fifteen |
 | $X,\bar X$ | a leptoquark and its conjugate, $Q=\pm\tfrac23$ |
-| $M_X$ | the leptoquark energy, $4g_4 v_C$, in TeV |
+| $M_X$ | the leptoquark energy, $4g_4 v_C$ |
 | $v_C$ | the magnitude of the restructuring's condensate |
 | $g_4$ | the primordial coupling |
 | $\mathcal O^{(6)}$ | a dimension-six local operator produced by integrating the sextet out |
