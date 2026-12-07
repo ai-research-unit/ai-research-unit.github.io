@@ -77,10 +77,12 @@ an electron have the same half.
 **Why the count is nine and not twelve.** Because the neutrinos have no charge. The corpus's phrase "nine massive
 species" is the same count: nine carriers with mass and charge, three with neither in the minimal content.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The half's value on the nine.** The coefficient is $\tfrac12$ for every Dirac fermion, but the *rate* it controls
-is not universal. For a circular orbit at $v=Z\alpha c$ the Thomas precession rate is
-$\Omega_T\approx(v^{2}/2c^{2})\,\omega_{\mathrm{orbit}}$, so the precession frequency is half the orbital frequency
-times $(Z\alpha)^{2}$. In hydrogen that is $5.4$ GHz, half of the $10.9$ GHz $2P$ splitting. For a muon in a muonic
+is not universal. For a circular orbit at $v=Z\alpha$ the Thomas precession rate is
+$\Omega_T\approx(v^{2}/2)\,\omega_{\mathrm{orbit}}$, so the precession frequency is half the orbital frequency
+times $(Z\alpha)^{2}$. In hydrogen that is $7.297\times10^{-34}$, half of the $1.473\times10^{-33}$ $2P$ splitting. For a muon in a muonic
 atom the charge is the same and the Bohr radius is $207$ times smaller, so the orbital frequency is larger by
 $207$ and the precession frequency with it. The half is the same number on all nine carriers; the clock it runs
 on is not.
@@ -147,12 +149,12 @@ minimal content and not about the world.
 
 The domain map changes when the tower's first row is matched, and the change is worth stating numerically.
 
-**The measured splittings.** Neutrino oscillations give two mass-squared differences, one of $7.5\times10^{-5}$
-eV$^{2}$ and one of $2.5\times10^{-3}$ eV$^{2}$. The absolute scale is not measured, but the splittings fix the
+**The measured splittings.** Neutrino oscillations give two mass-squared differences, one of $8.01\times10^{-62}$
+and one of $2.67\times10^{-60}$. The absolute scale is not measured, but the splittings fix the
 pattern: at least two neutrinos are massive, and the lightest may be zero.
 
-**The minimal mass.** If the lightest mass is zero, the other two are $8.7$ meV and $50$ meV. If the lightest is not
-zero, all three are heavier. Either way the masses are below $0.1$ eV.
+**The minimal mass.** If the lightest mass is zero, the other two are $2.84\times10^{-31}$ and $1.63\times10^{-30}$. If the lightest is not
+zero, all three are heavier. Either way the masses are below $3.27\times10^{-30}$.
 
 **The domain after matching.** Once the dimension-five operator is matched, every neutrino has a nonzero mass, hence a
 rest frame, hence a Thomas half. The corner's domain grows from nine to twelve. The growth is a consequence of the

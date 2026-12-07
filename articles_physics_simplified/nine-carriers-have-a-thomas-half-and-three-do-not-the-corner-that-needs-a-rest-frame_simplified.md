@@ -30,8 +30,10 @@ which is why the two requirements are independent and the domain is their inters
 
 ### 3. Nine have both
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The half is $\tfrac12$ for all nine, but the clock it runs on is not: the Thomas precession in hydrogen is
-$5.4$ GHz, half the $10.9$ GHz splitting, and in a muonic atom it is $207$ times faster.
+$7.297\times10^{-34}$, half the $1.473\times10^{-33}$ splitting, and in a muonic atom it is $207$ times faster.
 | carrier | charge | mass in the minimal content | half |
 |---|---|---|---|
 | six quarks | nonzero | nonzero | defined |
