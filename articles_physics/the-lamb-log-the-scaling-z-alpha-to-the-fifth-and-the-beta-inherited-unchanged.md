@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 ## Introduction
 
 **The question.** This is the *One-Loop Coefficient* slot of the non-relativistic corner, and its question is where
@@ -33,9 +35,9 @@ $$
 beta function's derivation, which belongs to the running article; and it is not the resummation of the logarithm,
 which would be a different bookkeeping. It is the logarithm's origin, argument and coefficient.
 
-**Standing.** The charge is $e$, the mass $m_e=0.511$ MeV, and hydrogen has $Z=1$. The atomic energy scale is
-$(Z\alpha)^{2}m_ec^{2}=27.2$ eV, so the logarithm is $\ln(m_e/\Delta E)=\ln(1/\alpha^{2})=9.84$. The scale
-$(Z\alpha)^{5}m_ec^{2}$ is $2.56$ GHz, and the observed $1057.5$ MHz is $0.413$ of it.
+**Standing.** The charge is $e$, the mass $m_e=1.6698\times10^{-17}$, and hydrogen has $Z=1$. The atomic energy scale is
+$(Z\alpha)^{2}m_ec^{2}=8.8880\times10^{-28}$, so the logarithm is $\ln(m_e/\Delta E)=\ln(1/\alpha^{2})=9.84$. The scale
+$(Z\alpha)^{5}m_ec^{2}$ is $1.3801\times10^{-34}$, and the observed $5.7011\times10^{-35}$ is $0.413$ of it.
 
 ## The One-Loop Coefficient
 
@@ -90,7 +92,7 @@ the same coefficient.
 contribute, and it does not change the sign. The running is the same running; the corner has merely evaluated it
 between two different scales.
 
-**The check.** The measured $1057.5$ MHz over the scale $2.56$ GHz is $0.413$, and $0.413/9.84=0.042$ is the
+**The check.** The measured $5.7011\times10^{-35}$ over the scale $1.3801\times10^{-34}$ is $0.413$, and $0.413/9.84=0.042$ is the
 coefficient. If the logarithm were absent, the coefficient would have to be $0.413$, which is ten times larger
 than any rational number times $1/\pi$ the calculation produces. The logarithm is therefore not a decoration: it is
 the factor that makes the shift's coefficient small enough to be a one-loop effect.
@@ -113,7 +115,7 @@ number in the problem.
 
 **The chain's one subtlety.** If the logarithm is large, the leading-logarithm approximation is the first term of a
 series in $\alpha\ln(1/\alpha)$, and the series' terms are not very small: $\alpha\ln(1/\alpha)=0.036$. The
-next-to-leading logarithm is therefore a five per cent correction, which is the origin of the $17$ MHz remainder in
+next-to-leading logarithm is therefore a five per cent correction, which is the origin of the $9.1649\times10^{-37}$ remainder in
 the three-term bookkeeping. The article states the series and does not resum it.
 
 ## The Applications
@@ -121,12 +123,12 @@ the three-term bookkeeping. The article states the series and does not resum it.
 The logarithm is applied as the explanation of three facts.
 
 **Why the Lamb shift is measurable.** A one-loop effect with a large logarithm is $10^{2}$ times larger than a
-one-loop effect without one, which is why the Lamb shift is a gigahertz effect while a generic one-loop atomic
-correction would be a few megahertz.
+one-loop effect without one, which is why the Lamb shift is a $10^{-34}$ effect while a generic one-loop atomic
+correction would be two orders of magnitude smaller.
 
 **Why the fine structure is not.** The fine structure's $(Z\alpha)^{4}$ has no logarithm: the Dirac equation sums the
 relativistic structure exactly, and the logarithm appears only when the loop's two scales are separated. That is why
-the fine structure is a $10$ GHz effect and the Lamb shift a $1$ GHz effect, and why the ratio of the two is
+the fine structure is a $5.3911\times10^{-34}$ effect and the Lamb shift a $5.3911\times10^{-35}$ effect, and why the ratio of the two is
 $1/(\alpha\ln(1/\alpha))$.
 
 **Why the proton radius matters.** The finite-size shift is proportional to $r_p^{2}$ and carries no logarithm, so
@@ -187,7 +189,7 @@ the energy's scale. The count is a bookkeeping device and it agrees with the dir
 the reason the scaling is quoted as a power of $Z\alpha$ and not as a power of $\alpha$ alone.
 
 **The logarithm's argument, stated for hydrogen.** $m_e/\Delta E$ with $\Delta E$ of order the $2S$ binding,
-$13.6$ eV, gives $\ln(0.511\ \mathrm{MeV}/13.6\ \mathrm{eV})=\ln(3.76\times10^{4})=10.5$, and the logarithm of
+$4.4440\times10^{-28}$, gives $\ln(1.6698\times10^{-17}/4.4440\times10^{-28})=\ln(3.76\times10^{4})=10.5$, and the logarithm of
 $1/\alpha^{2}=9.84$ is the same number written with the binding's $\alpha^{2}$ explicit. The two forms differ by the
 constant the binding's numerical coefficient carries, and the coefficient absorbs the difference.
 
@@ -198,11 +200,11 @@ than the measurement's precision by an order of magnitude.
 
 ## Checks
 
-1. The scaling. $(Z\alpha)^{5}m_ec^{2}=2.56$ GHz.
+1. The scaling. $(Z\alpha)^{5}m_ec^{2}=1.3801\times10^{-34}$.
 2. The logarithm. $\ln(1/\alpha^{2})=9.84$.
-3. The atomic scale. $(Z\alpha)^{2}m_ec^{2}=27.2$ eV.
-4. The coefficient. $C=1057.5\ \mathrm{MHz}/2.56\ \mathrm{GHz}/9.84=0.042$.
-5. The observed fraction. $1057.5/2560=0.413$.
+3. The atomic scale. $(Z\alpha)^{2}m_ec^{2}=8.8880\times10^{-28}$.
+4. The coefficient. $C=5.7011\times10^{-35}/1.3801\times10^{-34}/9.84=0.042$.
+5. The observed fraction. $5.7011/13.801=0.413$.
 6. The beta coefficient. $b=2/(3\pi)=0.212$ for one species.
 7. The beta at $m_e$. $b\alpha^{2}=1.13\times10^{-5}$.
 8. The vertex's ultraviolet log. $\frac{\alpha}{\pi}\ln(m_e/\mu)$.
@@ -210,13 +212,13 @@ than the measurement's precision by an order of magnitude.
 10. The hydrogen coincidence. $(Z\alpha)^{5}=\alpha^{5}$ at $Z=1$.
 11. The general-$Z$ difference. $Z^{5}$ against $Z^{4}$, one power.
 12. The series' parameter. $\alpha\ln(1/\alpha)=0.036$.
-13. The remainder's origin. The next-to-leading logarithm, $17$ MHz, against $\alpha\ln(1/\alpha)=0.036$.
+13. The remainder's origin. The next-to-leading logarithm, $9.1649\times10^{-37}$, against $\alpha\ln(1/\alpha)=0.036$.
 14. The fine structure's absence of a log. Its ratio to the Lamb is $1/(\alpha\ln(1/\alpha))$.
 15. The finite-size competitor. $r_p^{2}$ with no logarithm.
 
 ## Summary
 
-The Lamb shift's logarithm is $\ln(m_e/\Delta E)=\ln(1/\alpha^{2})=9.84$, its scale is $(Z\alpha)^{5}m_ec^{2}=2.56$ GHz,
+The Lamb shift's logarithm is $\ln(m_e/\Delta E)=\ln(1/\alpha^{2})=9.84$, its scale is $(Z\alpha)^{5}m_ec^{2}=1.3801\times10^{-34}$,
 and its coefficient is $0.042$. The running charge's coefficient $b=\frac{2}{3\pi}\sum Q^{2}$ is inherited unchanged:
 the reduction moves the logarithm's argument and not its slope.
 
@@ -224,7 +226,7 @@ the reduction moves the logarithm's argument and not its slope.
 |---|---|
 | scaling | $(Z\alpha)^{5}m_ec^{2}$ |
 | logarithm | $\ln(1/\alpha^{2})=9.84$ |
-| scale | $2.56$ GHz |
+| scale | $1.3801\times10^{-34}$ |
 | coefficient | $0.042$ |
 | observed fraction | $0.413$ |
 | beta coefficient | $b=\frac{2}{3\pi}\sum Q^{2}$ |

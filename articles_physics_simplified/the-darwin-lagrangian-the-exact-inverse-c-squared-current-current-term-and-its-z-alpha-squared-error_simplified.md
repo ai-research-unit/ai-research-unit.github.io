@@ -5,6 +5,8 @@
 
 **Claim.** The $1/c^{2}$ current–current term is exact at its order — its coefficient is fixed by the charge and current densities with no freedom — and its error is $(Z\alpha)^{2}=5.3\times10^{-5}$ relative to itself, the size of the omitted $1/c^{4}$ terms.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
 \boxed{\;
 L_{\mathrm{int}}=\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)}{r},
@@ -22,7 +24,7 @@ At order $1/c^{2}$ the coefficient is fixed by the charge and current densities:
 ### 2. The term's two pieces, and why their weight is fixed
 
 $$
-L_{\mathrm{int}}=\frac{e^{2}}{8\pi r}\Bigl[\underbrace{\mathbf v_1\cdot\mathbf v_2}_{\text{transverse}}
+L_{\mathrm{int}}=\frac{e^{2}}{8\pi\,r}\Bigl[\underbrace{\mathbf v_1\cdot\mathbf v_2}_{\text{transverse}}
 +\underbrace{(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)}_{\text{longitudinal}}\Bigr].
 $$
 
@@ -39,7 +41,7 @@ The Darwin force is velocity-dependent and acceleration-dependent through the ti
 
 ### 4. The error
 
-The omitted $1/c^{4}$ terms are smaller by $(v/c)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ relative to the Darwin term. In the spectrum that is $(Z\alpha)^{4}=2.8\times10^{-9}$ of $m_ec^{2}$, $1.45\times10^{-3}$ eV: the fine structure's order, and the composite corner's series remainder.
+The omitted $1/c^{4}$ terms are smaller by $(v/c)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ relative to the Darwin term. In the spectrum that is $(Z\alpha)^{4}=2.8\times10^{-9}$ of $m_ec^{2}$, $4.7381\times10^{-32}$: the fine structure's order, and the composite corner's series remainder.
 
 ### 5. The name trap
 
@@ -79,7 +81,7 @@ It is not a field theory: the field has been eliminated, and the resulting objec
 1. The Darwin term is the $1/c^{2}$ current–current interaction of two charges, with coefficient $e^{2}/8\pi$ and no free parameter.
 2. Its $1:1$ transverse-to-longitudinal weight is fixed by the continuity equation and by Galilean invariance.
 3. Its force is Newton's with a velocity- and acceleration-dependent Darwin force.
-4. Its error is $(v/c)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ relative, which is $1.45\times10^{-3}$ eV in the spectrum.
+4. Its error is $(v/c)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ relative, which is $4.7381\times10^{-32}$ in the spectrum.
 5. It has no divergence and no subtraction: exact at its order is the whole story.
 
 ## One-Sentence Version

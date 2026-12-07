@@ -32,9 +32,11 @@ term, its exactness and its error.
 
 **Standing.** The charge is $e$, the masses $m_a$, and the separation $r$. The expansion parameter is $v/c\sim Z\alpha$,
 so $(Z\alpha)^{2}=5.3\times10^{-5}$; for hydrogen the $1/c^{2}$ correction to the binding is of that relative size,
-about $7.2\times10^{-4}$ eV. The coefficient $\alpha/2$ is $e^{2}/8\pi$ in the units of the box.
+about $2.3527\times10^{-32}$. The coefficient $\alpha/2$ is $e^{2}/8\pi$ in the units of the box.
 
 ## The Density and the Action from the Force
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 The Darwin term is what the interaction's $1/c^{2}$ coefficient is, and the coefficient's exactness is a statement
 about the expansion.
@@ -120,7 +122,7 @@ corpus contains both.
 
 **The error's size in the spectrum.** The Darwin Lagrangian's omitted $1/c^{4}$ terms shift the levels by
 $(Z\alpha)^{2}$ relative to the $1/c^{2}$ correction, which is $(Z\alpha)^{4}=2.8\times10^{-9}$ of $m_ec^{2}$,
-$1.45\times10^{-3}$ eV. That is the fine structure's order, and it is the previous article's series remainder.
+$4.7381\times10^{-32}$. That is the fine structure's order, and it is the previous article's series remainder.
 
 ## The Regulator and the Subtraction
 
@@ -200,7 +202,7 @@ of order $m_ec^{2}$, and in a Coulomb bound state $(v/c)^{2}$ is $(Z\alpha)^{2}$
 therefore one order in the Lagrangian's parameter and four structures in the spectrum.
 ## Checks
 
-1. The term. $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$.
+1. The term. $\frac{e^{2}}{8\pi\,r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$.
 2. The order. $1/c^{2}$.
 3. The coefficient. $e^{2}/8\pi=\alpha/2$ in the article's units; no free parameter.
 4. The exactness. Exact at its order; the $1:1$ weight is fixed by Galilean invariance and the continuity equation.
@@ -214,7 +216,7 @@ therefore one order in the Lagrangian's parameter and four structures in the spe
 12. The spin–orbit. Absent from the Lagrangian; the spin is a label.
 13. The name trap. Darwin Lagrangian $\neq$ Darwin term $\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E$; the two meet
 at the contact piece $\frac{e^{2}}{8m^{2}}\delta^{3}(\mathbf r_{12})$.
-14. The spectral size. $(Z\alpha)^{2}$ of the $1/c^{2}$ correction $=1.45\times10^{-3}$ eV.
+14. The spectral size. $(Z\alpha)^{2}$ of the $1/c^{2}$ correction $=4.7381\times10^{-32}$.
 15. The corner's accuracy. The fine structure's order, not the Lamb shift's.
 
 ## Summary
@@ -225,11 +227,11 @@ to itself, which in the spectrum is $(Z\alpha)^{4}=2.8\times10^{-9}$ of $m_ec^{2
 
 | quantity | value |
 |---|---|
-| the term | $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$ |
+| the term | $\frac{e^{2}}{8\pi\,r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$ |
 | order | $1/c^{2}$ |
 | coefficient | $e^{2}/8\pi$, no freedom |
 | error | $(Z\alpha)^{2}=5.3\times10^{-5}$ relative |
-| spectral size | $1.45\times10^{-3}$ eV |
+| spectral size | $4.7381\times10^{-32}$ |
 | symmetry | Galilean |
 
 The term's exactness is the reason the composite corner is worth having: it is the one place where the interaction's
