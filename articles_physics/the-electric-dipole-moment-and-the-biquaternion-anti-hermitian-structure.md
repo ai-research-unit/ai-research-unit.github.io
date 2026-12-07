@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-electric-dipole-moment-and-the-biquaternion-anti-hermitian-structure_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 An **electric dipole moment** (EDM) is a permanent electric dipole along the spin axis of a particle. For a spin-$\tfrac12$ particle the interaction is
@@ -15,7 +17,7 @@ $$
 H_{\mathrm{NR}} = -\,d\sum_{\imath\in\{x,y,z\}} E_{\imath}\,i\vec e_{\imath} ,
 $$
 
-where $\tilde{Ξ}$ is a field of the biquaternion algebra $\mathbb{B}$, $d$ is the EDM, the three $\vec e_{\imath}$ are the spatial units of the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, and $i\vec e_{\imath}$ is twice the spin of *Special Element Conventions*, $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$, the element that the magnetic and electric dipole couplings multiply by. The coefficient has the dimensions of charge times length, it is the canonical **CP-odd** observable of a spin-$\tfrac12$ system, and its measurement is a search for physics beyond the Standard Model: its present bounds are among the tightest in particle physics.
+where $\tilde{Ξ}$ is a field of the biquaternion algebra $\mathbb{B}$, $d$ is the EDM, the three $\vec e_{\imath}$ are the spatial units of the basis $e_t,\vec e_x,\vec e_y,\vec e_z$, and $i\vec e_{\imath}$ is twice the spin of *Special Element Conventions*, $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, the element that the magnetic and electric dipole couplings multiply by. The coefficient has the dimensions of charge times length, it is the canonical **CP-odd** observable of a spin-$\tfrac12$ system, and its measurement is a search for physics beyond the Standard Model: its present bounds are among the tightest in particle physics.
 
 **The insertion is an element.** Every interaction of this article multiplies the field by an element of the algebra, and that element is the whole of the structure. An action that multiplies by $a$ on the left has the adjoint that multiplies by $a^{*}$ on the left, so the Hermiticity of the interaction is the class of one element under the star: the EDM insertion multiplies by $-\vec e_{\imath}$, the magnetic insertion multiplies by $i\vec e_{\imath}$, the spatial unit is anti-Hermitian and $i\vec e_{\imath}$ is Hermitian, and the two insertions therefore lie on opposite sides of the framework's split. The other two insertions of the article carry a right factor as well, $\vec e_z$, and the classes of the two factors under the star decide their class by the same rule.
 
@@ -54,7 +56,7 @@ $$
 
 and the two displays are two equations, not one. Each is one-sided — the algebra acts by left multiplication on the field — and the pair is the chirality split of a single operator: the left-handed equation and the right-handed equation, coupled by the mass. The second member uses the conjugate gradient $(\tilde\nabla_\Phi)^{\natural}$, a different element of the algebra; it is not the conjugate of the field, and the antilinear real structure $\flat=-{}^{*}$ is a third object, separate from both. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
-**Units.** The constants are carried, the EDM being a charge times a length, and the bounds are quoted in $\mathrm{C\,m}$; the published values are in elementary charges times centimetres, converted here by the exact factor $1.602\,176\,634\times10^{-21}$, which is $e$ times one centimetre.
+**Units.** The EDM is a charge times a length, and every bound below is quoted as the ratio $d/e$, a length in Planck lengths.
 
 The framework results used here are those of the companion articles:
 
@@ -82,10 +84,10 @@ $$
 
 the left multiplication by the element $-d\sum_{\imath\in\{x,y,z\}} E_{\imath}\,i\vec e_{\imath}$ of $\mathbb{B}_{\Psi}$. The explicit $i$ is required for a Hermitian Lagrangian, and it is the first appearance of the article's central point: the insertion multiplies by $-\vec e_{\imath}$, which is anti-Hermitian, and the coefficient must be multiplied by $i$ to give a real interaction.
 
-**The dimension and the size.** The EDM has the dimensions of electric charge times length. Written as a charge times a length, $d$ is a pure number times $\mathrm{C\,m}$, with the conversion given in the Introduction. For a fermion of mass $m_f$ and a new-physics scale $\Lambda$, the standard dimensional estimate of a CP-violating contribution is
+**The dimension and the size.** The EDM has the dimensions of electric charge times length. Every bound is quoted as the ratio $d/e$, in Planck lengths, as the Introduction says. For a fermion of mass $m_f$ and a new-physics scale $\Lambda$, the standard dimensional estimate of a CP-violating contribution is
 
 $$
-d \sim e\,\frac{m_fc^{2}}{\Lambda^{2}}\,\frac{h\,c}{2\pi}\,\sin\theta_{\mathrm{pha}} ,
+d \sim e\,\frac{m_fc^{2}}{\Lambda^{2}}\,\frac{c}{2\pi}\,\sin\theta_{\mathrm{pha}} ,
 $$
 
 where $\theta_{\mathrm{pha}}$ is the CP-odd phase. The estimate is the one that governs the reach of the experiments: the smaller the bound, the larger the scale probed, and the heavier the fermion, the larger the contribution. The numbers are used in the last section.
@@ -215,7 +217,7 @@ $$
 [i\vec e_i,i\vec e_j]=2i\,\epsilon_{\imath\jmath\ell}\,(i\vec e_{\imath}).
 $$
 
-The element $i\vec e_{\imath}$ is twice the spin of *Special Element Conventions*, $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$: Hermitian, of square one, scalar-free, and the three close on the commutator. The identity shows both facts at once — that the EDM insertion is $i$ times a Hermitian multiplication, hence anti-Hermitian, and that the multiplication it is $i$ times is the spin. The square $(i\vec e_{\imath})^2=e_t$ is what gives $i\vec e_{\imath}$ the two eigenvalues $\pm1$; scaled by $\frac{h}{4\pi}$, they are the two values $\pm\frac{h}{4\pi}$ of a spin-$\tfrac12$ component.
+The element $i\vec e_{\imath}$ is twice the spin of *Special Element Conventions*, $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$: Hermitian, of square one, scalar-free, and the three close on the commutator. The identity shows both facts at once — that the EDM insertion is $i$ times a Hermitian multiplication, hence anti-Hermitian, and that the multiplication it is $i$ times is the spin. The square $(i\vec e_{\imath})^2=e_t$ is what gives $i\vec e_{\imath}$ the two eigenvalues $\pm1$; scaled by $\frac{1}{4\pi}$, they are the two values $\pm\frac{1}{4\pi}$ of a spin-$\tfrac12$ component.
 
 **The factor of two and the sign.** The contraction of the insertion family with $F$ counts the electric pair twice, as $(0,k)$ and as $(k,0)$, and the two contributions are equal, because the bivector changes sign and $F$ changes sign together. With $F_{0k}=E_{\imath}$ the Lagrangian therefore contains
 
@@ -304,7 +306,7 @@ so that the two coefficients are the form factors at zero momentum transfer, mul
 
 **Where a nonzero EDM comes from.** The EDM is CP-odd, so it can be generated only by a CP-violating interaction. The candidates are standard:
 
-- **The CKM phase.** In the Standard Model the only CP-violating parameter of the quark sector is the phase of the Cabibbo–Kobayashi–Maskawa matrix; the companion article on the CKM matrix treats it. Its contribution to the neutron EDM arises only at the three-loop level and is of order $d_n\sim1.6\times10^{-53}\ \mathrm{C\,m}$, far below the present bound; the CKM phase is not the source of any measurable hadronic or atomic EDM.
+- **The CKM phase.** In the Standard Model the only CP-violating parameter of the quark sector is the phase of the Cabibbo–Kobayashi–Maskawa matrix; the companion article on the CKM matrix treats it. Its contribution to the neutron EDM arises only at the three-loop level and is of order $d_n/e\sim2.47$, far below the present bound; the CKM phase is not the source of any measurable hadronic or atomic EDM.
 - **The $\theta$ parameter.** Quantum chromodynamics admits a CP-odd topological term
 
     $$
@@ -313,7 +315,7 @@ so that the two coefficients are the form factors at zero momentum transfer, mul
     \qquad \tilde{G}_{a\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\rho\sigma}G_{a\rho\sigma},
     $$
 
-    whose contribution to the neutron EDM is of order $d_n\sim\theta\times1.6\times10^{-37}\ \mathrm{C\,m}$; the bound on $d_n$ forces $|\theta|\lesssim10^{-10}$. The $\theta$ parameter belongs to the corpus's general connection apparatus and is not developed here; the fermion-sector statement is that the EDM is where the $\theta$ problem is measured.
+    whose contribution to the neutron EDM is of order $d_n/e\sim\theta\times2.46\times10^{16}$; the bound on $d_n$ forces $|\theta|\lesssim10^{-10}$. The $\theta$ parameter belongs to the corpus's general connection apparatus and is not developed here; the fermion-sector statement is that the EDM is where the $\theta$ problem is measured.
 - **New physics.** Any new CP-violating phase in a theory of fermions and connections contributes to the EDMs, usually at the one- or two-loop level, and the bounds constrain the scale of that physics. This is the sense in which the EDM searches probe beyond the Standard Model.
 
 **The Standard Model prediction, and its smallness.** The Standard Model's CKM phase gives EDMs that are far below the current bounds; the electron EDM, in particular, is generated only at four loops and is unobservably small. The framework inherits this: its fermion sector carries the linear chiral mass and the antilinear real structure, neither of which contains a CP-odd phase, and the algebra's central objects are the volume element and the chirality basis operator, not a CP-violating angle. The framework therefore predicts no measurable EDM, and observes that any EDM would be evidence for a phase it does not contain.
@@ -324,36 +326,36 @@ so that the two coefficients are the form factors at zero momentum transfer, mul
 
 **The experimental bounds.** The strongest EDM bounds are on the electron and the neutron, with the atomic and molecular experiments providing orders of magnitude of leverage:
 
-| System | Bound on $\lvert d\rvert$ | Method |
+| System | Bound on $d/e$ | Method |
 |---|---|---|
-| Electron | $\lesssim1.8\times10^{-50}\ \mathrm{C\,m}$ | polar molecule (ThO), Ramsey spectroscopy |
-| Neutron | $\lesssim2.9\times10^{-47}\ \mathrm{C\,m}$ | stored ultracold neutrons, magnetic resonance |
-| Proton (indirect) | $\lesssim1.6\times10^{-44}\ \mathrm{C\,m}$ | atomic EDM, storage-ring proposals |
-| Mercury-199 atom | $\lesssim1.2\times10^{-50}\ \mathrm{C\,m}$ | atomic EDM |
+| Electron | $\lesssim2.77\times10^{3}$ | polar molecule (ThO), Ramsey spectroscopy |
+| Neutron | $\lesssim4.47\times10^{6}$ | stored ultracold neutrons, magnetic resonance |
+| Proton (indirect) | $\lesssim2.46\times10^{9}$ | atomic EDM, storage-ring proposals |
+| Mercury-199 atom | $\lesssim1.85\times10^{3}$ | atomic EDM |
 
 The bounds have improved by many orders of magnitude over the decades and are the tightest CP-odd constraints in particle physics. The values are those of the standard reviews.
 
-**The scales they probe.** The dimensional estimate $d\sim e\,(m_fc^{2}/\Lambda^{2})\,(h\,c/2\pi)\sin\theta_{\mathrm{pha}}$ converts the bounds into a reach. Since $d$ is quoted as a charge times a length, the charge is factored out of the number and the estimate is used in the form
+**The scales they probe.** The dimensional estimate $d\sim e\,(m_fc^{2}/\Lambda^{2})\,(c/2\pi)\sin\theta_{\mathrm{pha}}$ converts the bounds into a reach. Since every bound is quoted as $d/e$, the charge is already factored out and the estimate is used in the form
 
 $$
-\frac{d}{e} \sim \frac{m_fc^{2}}{\Lambda^{2}}\,\frac{h\,c}{2\pi}\,\sin\theta_{\mathrm{pha}} .
+\frac{d}{e} \sim \frac{m_fc^{2}}{\Lambda^{2}}\,\frac{c}{2\pi}\,\sin\theta_{\mathrm{pha}} .
 $$
 
-For the electron, $m_e=9.109\times10^{-31}\ \mathrm{kg}$, and the conversion $h\,c/(2\pi)=1.9733\times10^{-7}\ \mathrm{eV\,m}$ was used; the numbers were recomputed,
+For the electron, $m_e=1.670\times10^{-23}$, and the numbers were recomputed,
 
 $$
-\frac{m_ec^{2}}{(1\ \mathrm{TeV})^{2}}\,\frac{h\,c}{2\pi} = 1.0\times10^{-25}\ \mathrm{m},
+\frac{m_ec^{2}}{(3.268\times10^{-17})^{2}}\,\frac{c}{2\pi} = 2.469\times10^{9},
 $$
 
-where the length is also the number of metres that the bound quotes, since $d/e$ is a length in SI units. A new-physics scale of $1\ \mathrm{TeV}$ with an order-one CP phase would give an electron EDM some six orders of magnitude above the present bound. Reproducing the bound $1.8\times10^{-50}\ \mathrm{C\,m}$ requires the scale to be larger by the square root of the ratio, $\sqrt{9\times10^{5}}\simeq950$, i.e.
+where the length is the number of Planck lengths that the bound quotes. A new-physics scale of $3.268\times10^{-17}$ with an order-one CP phase would give an electron EDM some six orders of magnitude above the present bound. Reproducing the bound $2.77\times10^{3}$ requires the scale to be larger by the square root of the ratio, $\sqrt{9\times10^{5}}\simeq950$, i.e.
 
 $$
-\Lambda \gtrsim 999.9\ \mathrm{TeV}
+\Lambda \gtrsim 3.268\times10^{-14}
 $$
 
-for an order-one phase and no loop suppression. This is the standard statement that the electron EDM probes scales up to a few times $624\ \mathrm{TeV}$, which is why it is a leading constraint on new physics and why it is the target of the next generation of experiments. The neutron and proton bounds probe their own combinations of quark and gluon CP-odd operators, and the framework's proton and neutron articles state that no value is predicted.
+for an order-one phase and no loop suppression. This is the standard statement that the electron EDM probes scales up to a few times $2.04\times10^{-14}$, which is why it is a leading constraint on new physics and why it is the target of the next generation of experiments. The neutron and proton bounds probe their own combinations of quark and gluon CP-odd operators, and the framework's proton and neutron articles state that no value is predicted.
 
-**The magnetic moment for comparison.** The anomalous magnetic moment of the muon is measured to a precision of about half a part per million and its theoretical uncertainty is dominated by hadronic effects; the companion article treats it. The EDM bounds are in a different regime: the electron EDM bound corresponds to a dipole moment about $5.7\times10^{-19}$ of the electron's magnetic moment, since $\mu_e/e=\frac{h}{2\pi (2m_e c)}=1.93\times10^{-13}\ \mathrm{m}$ and $d_e/e\lesssim1.1\times10^{-31}\ \mathrm{m}$. The two observables are the Hermitian and anti-Hermitian members of the same dimension-five pair, and the framework places them in the informational and material sectors respectively.
+**The magnetic moment for comparison.** The anomalous magnetic moment of the muon is measured to a precision of about half a part per million and its theoretical uncertainty is dominated by hadronic effects; the companion article treats it. The EDM bounds are in a different regime: the electron EDM bound corresponds to a dipole moment about $5.7\times10^{-19}$ of the electron's magnetic moment, since $\mu_e/e=\frac{1}{2\pi (2m_e c)}=4.76\times10^{21}$ and $d_e/e\lesssim2.72\times10^{3}$. The two observables are the Hermitian and anti-Hermitian members of the same dimension-five pair, and the framework places them in the informational and material sectors respectively.
 
 ## What the Framework Supplies, Transcribes, and Does Not Supply
 
@@ -368,7 +370,7 @@ for an order-one phase and no loop suppression. This is the standard statement t
 | The definition of the EDM and its $\mathbf{P}$-, $\mathbf{T}$-, $\mathbf{CP}$-odd character | **Transcribed**; standard |
 | The form-factor decomposition and the nonrelativistic limit | **Transcribed**; standard |
 | The CKM and $\theta$-term contributions, and their smallness | **Standard**; the $\theta$ parameter belongs to the general connection apparatus |
-| The experimental bounds and the reach $\Lambda\gtrsim1\times10^{3}\ \mathrm{TeV}$ | **Transcribed**; standard, with the arithmetic recomputed |
+| The experimental bounds and the reach $\Lambda\gtrsim3.27\times10^{-14}$ | **Transcribed**; standard, with the arithmetic recomputed |
 | The value of $d$ for any particle | **Not supplied**; empirical |
 | A CP-violating phase, and its origin | **Not supplied**; the framework has none |
 | The electron, neutron, and proton EDMs as framework predictions | **Not supplied**; the composite articles state the same |
@@ -492,7 +494,7 @@ $$
 +\frac{i}{2\,m\,c}\,2\pi\nu_{\Phi\jmath}\,\mathcal{O}_{\imath\jmath}\tilde{Ξ}\,F_3 + \cdots
 $$
 
-exhibits the magnetic moment $F_2$ and the EDM $F_3$ as the Hermitian and anti-Hermitian members of one dimension-five pair, which the framework places in the informational and material sectors; they are the whole list, the pseudotensor being $i$ times the dual of the tensor. The framework does not supply the coefficient: it has no CP-violating phase, predicts no measurable EDM, and inherits the Standard Model's tiny CKM contribution and the $\theta$-term constraint, $|\theta|\lesssim10^{-10}$ from $|d_n|\lesssim2.9\times10^{-47}\ \mathrm{C\,m}$. The present electron bound $|d_e|\lesssim1.8\times10^{-50}\ \mathrm{C\,m}$, combined with the dimensional estimate $d/e\sim m_e\sin\theta_{\mathrm{pha}}/\Lambda^2$, probes new-physics scales $\Lambda\gtrsim1\times10^{3}\ \mathrm{TeV}$, and the framework's contribution is to state exactly where in the algebra such a coefficient would sit.
+exhibits the magnetic moment $F_2$ and the EDM $F_3$ as the Hermitian and anti-Hermitian members of one dimension-five pair, which the framework places in the informational and material sectors; they are the whole list, the pseudotensor being $i$ times the dual of the tensor. The framework does not supply the coefficient: it has no CP-violating phase, predicts no measurable EDM, and inherits the Standard Model's tiny CKM contribution and the $\theta$-term constraint, $|\theta|\lesssim10^{-10}$ from $|d_n|\lesssim4.47\times10^{6}$. The present electron bound $|d_e|\lesssim2.77\times10^{3}$, combined with the dimensional estimate $d/e\sim m_e\sin\theta_{\mathrm{pha}}/\Lambda^2$, probes new-physics scales $\Lambda\gtrsim3.27\times10^{-14}$, and the framework's contribution is to state exactly where in the algebra such a coefficient would sit.
 
 ## Summary of Notation
 
@@ -501,7 +503,7 @@ exhibits the magnetic moment $F_2$ and the EDM $F_3$ as the Hermitian and anti-H
 | $\mathbb{B}$ | The biquaternion algebra of *Algebra and Element Conventions*; the even part of the frame's real algebra, the part generated by the six bivectors |
 | $\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $e_t,\vec e_x,\vec e_y,\vec e_z$ | The four units of the basis (*Algebra and Element Conventions*); the star fixes $e_t$ and reverses the three spatial units |
-| $i\vec e_{\imath}$ | Twice the spin (*Special Element Conventions*), $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$: Hermitian, of square $e_t$, scalar-free, the three closing on the commutator |
+| $i\vec e_{\imath}$ | Twice the spin (*Special Element Conventions*), $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$: Hermitian, of square $e_t$, scalar-free, the three closing on the commutator |
 | $Q\mapsto aQb$ | A two-sided insertion; its adjoint multiplies by $a^{*}$ on the left and $b^{*}$ on the right |
 | $Q\mapsto i\vec e_{\imath} Q$ | The magnetic-moment insertion, Hermitian, $\mathbb{B}_{\Psi}$ |
 | $Q\mapsto-\vec e_{\imath} Q$ | The EDM insertion, anti-Hermitian, $\mathbb{B}_{\Phi}$ |
@@ -515,11 +517,11 @@ exhibits the magnetic moment $F_2$ and the EDM $F_3$ as the Hermitian and anti-H
 | $\mathcal{L}_{\mathrm{EDM}}=i\,d\sum_{\imath\in\{x,y,z\}} E_{\imath}\tilde{Ξ}^*i(\vec e_{\imath}\tilde{Ξ})\vec e_x + i\,d\sum_{\imath\in\{x,y,z\}} B_{\imath}\tilde{Ξ}^*i(\vec e_{\imath}\tilde{Ξ}\vec e_z)\vec e_x$ | EDM Lagrangian |
 | $H_{\mathrm{NR}}=-d\sum_{\imath\in\{x,y,z\}} E_{\imath}\,i\vec e_{\imath}$ | EDM nonrelativistic Hamiltonian |
 | $F_1,F_2,F_3$ | Charge, anomalous magnetic moment, EDM form factors |
-| $d=\tfrac{e h}{4\pi m}F_3(0)$, $\mu=\tfrac{e h}{4\pi m}(1+F_2(0))$ | EDM and magnetic moment |
+| $d=\tfrac{e}{4\pi m}F_3(0)$, $\mu=\tfrac{e}{4\pi m}(1+F_2(0))$ | EDM and magnetic moment |
 | $d/e\sim m_f\sin\theta_{\mathrm{pha}}/\Lambda^2$ | Dimensional estimate, the charge factored out of the EDM unit |
-| $1\ \mathrm{C\,m}=6.2415\times10^{20}$ charges times centimetres | EDM unit conversion |
-| $\lvert d_e\rvert\lesssim1.8\times10^{-50}\ \mathrm{C\,m}$ | Electron EDM bound |
-| $\lvert d_n\rvert\lesssim2.9\times10^{-47}\ \mathrm{C\,m}$ | Neutron EDM bound |
+| the elementary charge is the charge unit | EDM unit conversion; each bound is quoted as $d/e$ |
+| $\lvert d_e\rvert\lesssim2.77\times10^{3}$ | Electron EDM bound |
+| $\lvert d_n\rvert\lesssim4.47\times10^{6}$ | Neutron EDM bound |
 
 ## Further Reading
 
