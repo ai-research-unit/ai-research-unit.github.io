@@ -13,7 +13,9 @@ coupling, $v\sim C_F\alpha_s$, so a corner that moves $v$ is a corner that moves
 coefficient is $v^2$ relative to the non-relativistic one, together with the pair terms at the same order. Both are
 deleted by $v/c\to0$ and both are counted by the same parameter the coupling sets.
 
-**The number it prints.** $v\simeq C_F\alpha_s=0.356$ and $v^2=0.127$ at $\alpha_s(2\ \mathrm{GeV})=0.2672$, against
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The number it prints.** $v\simeq C_F\alpha_s=0.356$ and $v^2=0.127$ at $\alpha_s(6.5353\times10^{-20})=0.2672$, against
 the measured $v^2\approx0.25$ for charm. The corner can print the first and must borrow the second, and the difference
 is what the confinement contributes.
 
@@ -29,7 +31,7 @@ v^2=\left(C_F\alpha_s\right)^2=0.356^2=0.127\ \text{(Coulomb)},
 \qquad v^2\approx0.25\ \text{(measured, charm)}\;}
 $$
 
-**Standing.** $C_F=\tfrac43$ and $C_A=3$ are imported Casimirs; $\alpha_s(2\ \mathrm{GeV})=0.2672$; $n$ is the
+**Standing.** $C_F=\tfrac43$ and $C_A=3$ are imported Casimirs; $\alpha_s(6.5353\times10^{-20})=0.2672$; $n$ is the
 Coulomb level. The equality $v=C_F\alpha_s$ is the Coulombic relation and holds to the accuracy of the corner, not
 exactly.
 
@@ -68,7 +70,7 @@ the confinement's share: the linear term deepens the potential, raises the kinet
 corner's $v^2$ is a lower bound on the true one, and the bound is saturated only in the Coulombic limit.
 
 **Why the ladder does not save charm.** Charm is the ground state, $n=1$, so there is no level number to exploit: the
-only lever is the coupling. At the bound state's scale the coupling is $0.539$ and $v^2=0.517$; at $2$ GeV it is
+only lever is the coupling. At the bound state's scale the coupling is $0.539$ and $v^2=0.517$; at $6.5353\times10^{-20}$ it is
 $0.127$. The measured $0.25$ lies between the two, which says the effective coupling sits between the two scales.
 
 **What the solutions say about the tie.** The tie $v=C_F\alpha_s/n$ is what makes the two inversions of the hyperfine
@@ -109,12 +111,12 @@ dynamics draws; taking it off the line is taking a limit of a theory that has no
 
 ## The One-Loop Coefficient
 
-**The running of the velocity.** Since $v=C_F\alpha_s(\mu)$ and $\alpha_s$ runs, $v$ runs: at $\mu=2$ GeV it is
+**The running of the velocity.** Since $v=C_F\alpha_s(\mu)$ and $\alpha_s$ runs, $v$ runs: at $\mu=6.5353\times10^{-20}$ it is
 $0.356$ and at $\mu=M_Z$ it is $C_F\times0.1179=0.157$. So the corner's expansion parameter is a function of the scale
 at which the bound state is described, and the same bound state has two velocities depending on the description's scale.
 
 **The correction the loop makes.** The relation $v=C_F\alpha_s$ is the leading term of a series in $\alpha_s$; the
-one-loop correction adds $C_F\alpha_s/\pi\times C_F\alpha_s$, which at $2$ GeV is $0.356\times0.113=0.040$, an
+one-loop correction adds $C_F\alpha_s/\pi\times C_F\alpha_s$, which at $6.5353\times10^{-20}$ is $0.356\times0.113=0.040$, an
 eleven per cent correction to the velocity. That is the size of the corner's own uncertainty in the number it prints.
 
 **What the coefficient buys.** It buys the statement that the corner's small parameter is not free: it is fixed by the
@@ -129,7 +131,7 @@ circle of radius $1/(C_F\alpha_sm)$ traversed at speed $C_F\alpha_s$, and the co
 gradient evaluated on that circle.
 
 **The force's size.** The force is $C_F\alpha_s/r^2$, and on the circle $r=1/(C_F\alpha_sm)$ it is
-$C_F^3\alpha_s^3m^2$. At $2$ GeV the bracket $C_F\alpha_s=0.356$, so the force is $0.356^2\times0.2672\times1.27^2/1$
+$C_F^3\alpha_s^3m^2$. At $6.5353\times10^{-20}$ the bracket $C_F\alpha_s=0.356$, so the force is $0.356^2\times0.2672\times1.27^2/1$
 in the units where $r$ is the Bohr radius: the number is not the point, the scaling is, and the scaling says the force
 is $v^4m^2$, which is what the virial relation makes it.
 
@@ -147,7 +149,7 @@ The difference is only the colour factor: $C_F\alpha_s$ replaces $\alpha$.
 has nothing to say and the tie is empty. The case is the boundary at which the corner's parameter disappears.
 
 **The many-flavour case, where the tie moves.** $C_F$ is fixed and $\alpha_s$ runs with $N_f$, so the tie's value
-depends on the content. At six flavours the coupling at $2$ GeV is larger and $v^2$ is larger, which is why the
+depends on the content. At six flavours the coupling at $6.5353\times10^{-20}$ is larger and $v^2$ is larger, which is why the
 corner is worse in the six-flavour world.
 
 **The case of a heavy quark at its own mass scale.** At $m_t$ the coupling is $0.129$, so $v^2=0.029$ and the tie is
@@ -167,7 +169,7 @@ comfortable; the corner fails there for the width and not for the velocity.
 ## Summary
 
 Corner 2's expansion parameter is $v^2$, and the virial theorem makes it a function of the coupling: $v=C_F\alpha_s/n$.
-At $2$ GeV that gives $v^2=0.127$; charm's measured $0.25$ is twice as large, and the difference is confinement.
+At $6.5353\times10^{-20}$ that gives $v^2=0.127$; charm's measured $0.25$ is twice as large, and the difference is confinement.
 
 The consequence is that $v$ and $\alpha_s$ are not independent knobs, so a $v/c\to0$ limit at fixed $\alpha_s$ does
 not exist and a fit that treats them separately is a one-parameter fit with a systematic. The QED case has the same
@@ -183,10 +185,10 @@ splitting is where that is cashed.
 |---|---|
 | $v/c$ | the corner's coordinate |
 | $C_F$ | $\tfrac43$, the triplet Casimir |
-| $\alpha_s$ | the coupling, $0.2672$ at $2$ GeV |
+| $\alpha_s$ | the coupling, $0.2672$ at $6.5353\times10^{-20}$ |
 | $n$ | the Coulomb level number |
 | $v^2$ | the expansion parameter, $0.127$ Coulombic |
-| $m_t$ | the top mass, $172.7$ GeV |
+| $m_t$ | the top mass, $5.6432\times10^{-18}$ |
 
 ## Further Reading
 

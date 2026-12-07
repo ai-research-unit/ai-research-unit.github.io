@@ -3,11 +3,13 @@
 ----> <a href="../articles_physics/the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 2's expansion parameter is $v^2$, but the virial theorem ties it to the coupling: $v=C_F\alpha_s/n$. So $v$ and $\alpha_s$ are not independent, a $v/c\to0$ limit at fixed $\alpha_s$ does not exist, and the number $v^2$ is booked to the coupling at the state's scale. At $2$ GeV, $v^2=0.127$; at the bound state's $0.539$, $v^2=0.517$; charm's measured $0.25$ sits between them.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** Corner 2's expansion parameter is $v^2$, but the virial theorem ties it to the coupling: $v=C_F\alpha_s/n$. So $v$ and $\alpha_s$ are not independent, a $v/c\to0$ limit at fixed $\alpha_s$ does not exist, and the number $v^2$ is booked to the coupling at the state's scale. At $6.5353\times10^{-20}$, $v^2=0.127$; at the bound state's $0.539$, $v^2=0.517$; charm's measured $0.25$ sits between them.
 
 $$
 \boxed{\;v_n=\frac{C_F\alpha_s}{n},\qquad
-v^2=\left(C_F\alpha_s\right)^2=0.356^2=0.127\ \text{(at 2 GeV)},
+v^2=\left(C_F\alpha_s\right)^2=0.356^2=0.127\ \text{(at $6.5353\times10^{-20}$)},
 \qquad v^2\approx0.25\ \text{(measured, charm)}\;}
 $$
 
@@ -18,7 +20,7 @@ $$
 | corner | 2, the non-relativistic limit |
 | coordinate | $v/c\to0$ |
 | term deleted | $-\vec p^{\,4}/(8m^3)$ and the pair terms at order $v^2$ |
-| number printed | $v^2=0.127$ at $2$ GeV, $0.517$ at $0.54$ GeV |
+| number printed | $v^2=0.127$ at $6.5353\times10^{-20}$, $0.517$ at $1.7645\times10^{-20}$ |
 | refused | independence of $v$ and $\alpha_s$ |
 
 ## The Load-Bearing Ideas
@@ -36,10 +38,10 @@ A corner takes one coordinate to zero at fixed everything else. At fixed $n$, se
 Corner 1 deletes loops and keeps the classical field; corner 2 deletes the magnetic interaction and keeps the Coulomb one. They act on different terms. They share a parameter, and that is why the master table lists one coordinate and the audit two.
 
 ### 5. The ladder
-At $2$ GeV: $v_1^2=0.127$, $v_2^2=0.032$, $v_3^2=0.014$. Higher Coulomb levels are more non-relativistic, so the expansion improves with $n$ at fixed coupling.
+At $6.5353\times10^{-20}$: $v_1^2=0.127$, $v_2^2=0.032$, $v_3^2=0.014$. Higher Coulomb levels are more non-relativistic, so the expansion improves with $n$ at fixed coupling.
 
 ### 6. Charm's gap
-Measured $v^2=0.25$ against $0.127$ at $2$ GeV and $0.517$ at $0.54$ GeV. The measured value sits between the two couplings, so the effective coupling is between the two scales. The confinement deepens the potential and raises $v$.
+Measured $v^2=0.25$ against $0.127$ at $6.5353\times10^{-20}$ and $0.517$ at $1.7645\times10^{-20}$. The measured value sits between the two couplings, so the effective coupling is between the two scales. The confinement deepens the potential and raises $v$.
 
 ### 7. Where the tie is used
 Extracting a coupling from a quarkonium observable uses the tie in reverse: the observable depends on $C_F\alpha_s$ and on $v^2$, and they are one number, so one measurement gives one coupling.
@@ -52,7 +54,7 @@ For a $1/r$ potential the virial theorem gives $2T=-V$, and with $mv\sim1/r$ the
 $v\sim C_F\alpha_s$. The velocity is not an independent small parameter: it is the coupling in another dress.
 
 ### 10. The running of the velocity
-Since $v=C_F\alpha_s(\mu)$ the velocity runs: $0.356$ at $2$ GeV and $C_F\times0.1179=0.157$ at the pole. The corner's
+Since $v=C_F\alpha_s(\mu)$ the velocity runs: $0.356$ at $6.5353\times10^{-20}$ and $C_F\times0.1179=0.157$ at the pole. The corner's
 expansion parameter is a function of the scale at which the bound state is described, so one bound state has two
 velocities.
 
@@ -67,7 +69,7 @@ velocities.
 
 1. Corner 2 expands in $v^2$, and the virial theorem makes $v=C_F\alpha_s/n$.
 2. So the velocity and the coupling are one number, and a fixed-coupling velocity limit does not exist.
-3. At $2$ GeV, $v^2=0.127$; at the bound state's coupling, $0.517$; charm's $0.25$ lies between them.
+3. At $6.5353\times10^{-20}$, $v^2=0.127$; at the bound state's coupling, $0.517$; charm's $0.25$ lies between them.
 4. Higher Coulomb levels are more non-relativistic, which is the only lever the corner has at fixed coupling.
 5. The corner refuses the independence of the two parameters and the booking of $v^2$ to the velocity alone.
 
