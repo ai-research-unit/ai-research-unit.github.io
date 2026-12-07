@@ -5,11 +5,11 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** On the sixteen scalars the adiabatic ratio is a ratio of two lengths: the mode's de Broglie length over the Compton wavelength. That ratio is $mc/p=1/(\gamma\beta)$, so the short-wavelength corner and the velocity ratio are one coordinate, not two. The corner keeps the eikonal phase and the amplitude transport, but its small parameter is borrowed. The spin it is said to lose was never there: the eight Weyl fields have helicity, no mass and no rest frame, so the BMT equation has no carrier.
+**Claim.** On the sixteen scalars the adiabatic ratio is a ratio of two lengths: the mode's de Broglie length over the Compton wavelength. That ratio is $m/p=1/(\gamma\beta)$, so the short-wavelength corner and the velocity ratio are one coordinate, not two. The corner keeps the eikonal phase and the amplitude transport, but its small parameter is borrowed. The spin it is said to lose was never there: the eight Weyl fields have helicity, no mass and no rest frame, so the BMT equation has no carrier.
 
 $$
 \boxed{\;\varepsilon=\frac{\lambda}{\bar\lambda_C}=\frac{\lambda\,|\partial^{2}S|}{|\partial S|^{2}}
-=\frac{mc}{p}=\frac{1}{\gamma\beta}\quad\text{on the sixteen scalars},\qquad
+=\frac{m}{p}=\frac{1}{\gamma\beta}\quad\text{on the sixteen scalars},\qquad
 \bar\lambda_C=1.23\times10^{14}\ \text{at }M_{\mathrm{VR}}\;}
 $$
 
@@ -30,21 +30,21 @@ The map $\beta\mapsto1/(\gamma\beta)$ is monotone on $(0,1)$, so it reparametris
 |---|---|---|---|
 | connections | $0$ | none | no |
 | Weyl fields | $0$ | none | no |
-| scalars | $\mu_\Xi$ | $\bar\lambda_C=1/(2\pi mc)$ | yes |
+| scalars | $\mu_\Xi$ | $\bar\lambda_C=1/(2\pi m)$ | yes |
 
 A corner needs a length to measure with, and only the massive scalar supplies one.
 
 ### 2. The identity is three substitutions
 
 $$
-\varepsilon=\frac{\lambda}{L},\qquad \lambda=\frac{1}{2\pi p},\qquad L=\bar\lambda_C=\frac{1}{2\pi mc},
+\varepsilon=\frac{\lambda}{L},\qquad \lambda=\frac{1}{2\pi p},\qquad L=\bar\lambda_C=\frac{1}{2\pi m},
 $$
 
-so $\varepsilon=\lambda/\bar\lambda_C=mc/p$. The mass cancels: the ratio depends on $\beta$ and on nothing else.
+so $\varepsilon=\lambda/\bar\lambda_C=m/p$. The mass cancels: the ratio depends on $\beta$ and on nothing else.
 
-### 3. $mc/p$ is $1/(\gamma\beta)$, exactly
+### 3. $m/p$ is $1/(\gamma\beta)$, exactly
 
-The momentum is $p=\gamma mc\beta$, so $p/(mc)=\gamma\beta$ and $mc/p=1/(\gamma\beta)$. No approximation is involved and the identity holds at every speed.
+The momentum is $p=\gamma m\beta$, so $p/m=\gamma\beta$ and $m/p=1/(\gamma\beta)$. No approximation is involved and the identity holds at every speed.
 
 ### 4. The limit runs backwards
 
@@ -62,9 +62,9 @@ The corner still produces the eikonal equation $(\partial S)^{2}=V'(A)/A$, the t
 
 The BMT equation needs a spin, a mass and a rest frame. Scalars have mass and frame but no spin; Weyl fields have spin but no mass and no frame; connections have helicity but no frame. So no sector carries a precessible spin, and the corner cannot be blamed for dropping one. What it does drop is interference, priced by $\varepsilon^{2}$.
 
-### 8. The edge is a momentum, $p=mc$
+### 8. The edge is a momentum, $p=m$
 
-$\varepsilon=1$ means $\gamma\beta=1$, hence $\beta=1/\sqrt{2}=0.7071$, hence $p=mc$ and $\lambda=\bar\lambda_C$. So the corner's edge is a momentum threshold, and on this content "short wavelength" means relativistic.
+$\varepsilon=1$ means $\gamma\beta=1$, hence $\beta=1/\sqrt{2}=0.7071$, hence $p=m$ and $\lambda=\bar\lambda_C$. So the corner's edge is a momentum threshold, and on this content "short wavelength" means relativistic.
 
 | $\beta$ | $\varepsilon$ | $\varepsilon^{2}$ |
 |---|---|---|
@@ -75,7 +75,7 @@ $\varepsilon=1$ means $\gamma\beta=1$, hence $\beta=1/\sqrt{2}=0.7071$, hence $p
 
 ### 9. The corner cannot tell the sixteen scalars apart
 
-The ratio is $mc/p$, and the mass cancels. So all sixteen scalars carry the same $\varepsilon$ at the same $\beta$, whether they sit at $\mu_\Xi$ or at $\mu_\Xi+4\mu_s$. The decoupling limit needs $E/\mu_\Xi$, which does resolve them; the adiabatic corner cannot, and that is the difference between a kinematic coordinate and a mass ratio.
+The ratio is $m/p$, and the mass cancels. So all sixteen scalars carry the same $\varepsilon$ at the same $\beta$, whether they sit at $\mu_\Xi$ or at $\mu_\Xi+4\mu_s$. The decoupling limit needs $E/\mu_\Xi$, which does resolve them; the adiabatic corner cannot, and that is the difference between a kinematic coordinate and a mass ratio.
 
 ### 10. The error is $\varepsilon^{2}$ because the first correction is a total derivative
 
@@ -94,8 +94,8 @@ Vary the ten constants and $\varepsilon$ does not move; it is set by the kinemat
 
 ## Five-Sentence Summary
 
-1. The adiabatic ratio is the mode's de Broglie length over the Compton wavelength, and on the sixteen scalars that is $mc/p$.
-2. Since $p=\gamma mc\beta$, the ratio is $1/(\gamma\beta)$, the reciprocal of the velocity coordinate.
+1. The adiabatic ratio is the mode's de Broglie length over the Compton wavelength, and on the sixteen scalars that is $m/p$.
+2. Since $p=\gamma m\beta$, the ratio is $1/(\gamma\beta)$, the reciprocal of the velocity coordinate.
 3. So the short-wavelength corner and the velocity ratio are one coordinate, and the corner's "new" small parameter is a duplicate.
 4. The corner still does work: it produces the eikonal and transport equations, which no velocity expansion contains.
 5. The spin it is said to lose was never available, because massless Weyl fields have helicity and no rest frame.

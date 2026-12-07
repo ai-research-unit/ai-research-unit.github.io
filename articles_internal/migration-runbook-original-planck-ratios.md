@@ -2,23 +2,22 @@
 
 Internal working note, 2026-12-06. Instructions for the agent doing the migration. One article pair at a time.
 
-## Status, 2026-12-07 (late) — read this, then the rest
+## Status, 2026-12-07 (after the primordial pair) — read this, then the rest
 
-**The physics tree is not migrated, and the claim that it was is withdrawn.** `migration_sweep.py --all` reads
-**2 230 files, 8 failing, 299 hard shapes**: **241 inside five exempt files**, and **58 in three files that are
-not exempt** — 56 in the primordial model's action pair, which now fails visibly, and 2 false positives in an internal
-note (§*The exemptions audited*). The title and slug pass is closed (four pairs renamed, eight redirects). In order:
+**The physics tree is not migrated, and the claim that it was is withdrawn.** `migration_sweep.py --all` now reads
+**2 230 files, 6 failing, 243 hard shapes**: **241 inside five exempt files**, and **2 false positives in one internal
+note** (§*The exemptions audited*). The three non-exempt files of the previous reading are clean: the primordial model's
+action pair was converted on this pass (§*The primordial pair converted*), and it was the last physics pair that argued
+the opposite convention. The title and slug pass is closed (four pairs renamed, eight redirects). In order:
 
 | # | remaining | size | what it needs |
 |---|---|---|---|
-| 1 | **`the-complete-action-of-the-primordial-model`** | 40 + 16 hard shapes in the pair | three normalisations re-derived in the Planck units (`c/h`, `\sqrt{2\pi/hc}`, `2\pi S/h`) and one paragraph rewritten; it argues the opposite convention in §*Units*. The only physics page left that does |
-| 2 | **`the-classical-electron-radius…` mirror** | 7 `m_ec` sites, 5 numbers | the mirror was never converted and its numbers are in a $2\pi$-shifted length convention; **recompute, do not substitute** (§*Three more pairs*) |
-| 3 | **the letter $c$** | **796 open files, 2 000 working sites, 2 907 names** (`migration_c_scan.py --all`); seven pages closed 2026-12-07 (§*The $c$ queue opened*, §*Three more pairs*) | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read |
-| 4 | **bare dimensionful numbers** | 541 `mixed` lines, none hard | a reader pass; the last thing to do, not the first |
-| 5 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
-| 6 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
-| 7 | **the exemptions, now audited** | 5 files, 241 shapes | two earned, two rewritten, one pair withdrawn (§*The exemptions audited*) |
-| 8 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
+| 1 | **the five exempt files** | 241 of the 243 hard shapes | two earned, two rewritten and re-marked, one pair withdrawn; **the class was audited and was not clean** — each hit is a question, not a failure (§*The exemptions audited*) |
+| 2 | **the letter $c$** | **795 open files, 1 968 working sites** (`migration_c_scan.py --all`), against 2 907 names; ten pages closed 2026-12-07 | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. **39 of the 299 open mirrors are pure drift**: the main is already clean and only the twin was left (§*The primordial pair converted*, last part) |
+| 3 | **bare dimensionful numbers** | 541 `mixed` lines, none hard | a reader pass; the last thing to do, not the first (§*What remains after the sweep reads zero*, item 3) |
+| 4 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
+| 5 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
+| 6 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
 
 **The instruments have two blind spots** — the unbraced `\mathrm m` and the letter `h` used as a step (§*Three more pairs*). Neither can be matched; both must be read.
 
@@ -2742,7 +2741,9 @@ a physics article. **The shape audit is now closed except for the one page whose
 
 The shape audit is closed. These are the things it cannot see, and they are the whole of the remaining work.
 
-**1. The one heading with an energy unit — closed, and closed again the hard way.** The pair's H1 and title read *The
+**1. The one heading with an energy unit — closed, and closed again the hard way.** *(Items 1 and 2 of this section
+were closed on 2026-12-07 after the sweep — see §*The primordial pair converted*, which carries the conversions and the
+resolution of the $2\pi$-shifted numerals. The text below is kept as what the items were when they were written.)* The pair's H1 and title read *The
 Pole at $5.56\times10^{-19}$, and Why the Phase Does Not Confine* in both mirrors, and the five pages that link to it
 by title carry the same words. **The slug was renamed to match on 2026-12-07**, together with the other three
 unit-bearing slugs — see §*The four slugs*. The earlier reading that a slug may lag its title was wrong and is
@@ -3603,3 +3604,92 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 `in seconds` fired on "in second-hand accounts". The `WORD_CTX` patterns now close a unit word on a hyphen as well as on
 a letter, `(?!-?[A-Za-z])`, so compounds (`second-hand`, `metre-stick`) are prose and the prepositions, counts and
 numerals still license the unit reading. The corpus prints no compound unit adjectives, so no legitimate site is lost.
+
+## The primordial pair converted — 2026-12-07, after the sweep
+
+This closes items 1 and 2 of §*What remains after the sweep reads zero*, and the first two rows of the status
+header. The sweep moved from **8 failing / 299 hard** to **6 failing / 243 hard**, and the six are the five exempt
+files plus one internal note carrying two false positives. **No physics page that argues the opposite convention is
+left.**
+
+**What was wrong with the page, in one sentence.** Its §*Units* said the constants may not be set to one, and the
+whole dimension section was built on that: a $1/c$ in front of the integral, an SI display as the reference reading, a
+mass carried as its wave number $mc/h$, a coupling carried as $\sqrt{2\pi/hc}$, and a phase $2\pi S/h$. Each of those
+is the same mistake seen once.
+
+**The one fact that resolves all five.** The corpus anchors on $h=1$, **not on $\hbar=1$**: the reduced constant is
+$\frac{1}{2\pi}$. So
+
+| form on the page | why | reads after |
+|---|---|---|
+| $\frac{1}{c}\int d^{4}r_\Phi\,\mathcal L$ | $c=1$, and $r'_{t}=ct'=t'$ is the time | $\int d^{4}r_\Phi\,\mathcal L$ |
+| mass as $mc/h$ | $m c$ is the energy, $h$ is one, so the wave number is the mass | $m$ |
+| coupling as $g_4\sqrt{\frac{h}{2\pi}c}$ | $\frac{h}{2\pi}c=\frac{1}{2\pi}$, so the bracket is $g_4\sqrt{2\pi}$ | $g_4\sqrt{2\pi}$, and that is the value $g_4$ already has |
+| phase $\frac{2\pi S}{h}$ | $h=1$ | $2\pi S$ |
+| normalisation $\frac{h}{2\pi}$ | one half of nothing but the $2\pi$ | $\frac{1}{2\pi}$ |
+| $[S]=\left[\frac{h}{2\pi}\right]=[h]$ | both are $ML^{2}T^{-1}=1$ | $[S]=[h]=1$ |
+
+**The one place where the naive reading fails, recorded so it is not repeated.** $2\pi S/h$ and $S/(h/2\pi)$ are
+**not two ratios that both collapse**: with $h=1$ they are $2\pi S$ and $2\pi S$, the same expression. The page wrote
+them as two measurements of one number — cycles and radians — and that survives, but the *second* one is not
+$S$, it is $S/(1/(2\pi))=2\pi S$. A conversion that turned $S$ over $\frac{1}{2\pi}$ into $S$ would be off by the
+$2\pi$ it was supposed to be counting. The gate cannot see this; the check is the exponent, $e^{2\pi iS}$, which must
+be pure and is.
+
+**What was replaced rather than substituted.**
+
+- The SI display block ($\mathrm{J\,m^{-3}}$, $\mathrm{m^{4}}$, $\mathrm{s\,m^{-1}}$, $\mathrm{J\,s}$) became a *count
+  reading* in the same place: four lengths against three inverse lengths, the mass untouched, the survivors
+  multiplying to the action, which is one.
+- §*The integral before the division by $c$* became §*The integral is the action*: the exponent $ML^{3}T^{-2}$ still
+  has three readings (action times velocity, energy times length, mass times velocity squared times length), and the
+  sentence now says why the older writing could divide — **the velocity in it is one** — rather than saying what the
+  division leaves.
+- The paragraph beginning *So the expression is not written in natural units* was inverted: each of the three
+  conversions is now the identity, and the coefficients are the quantities they are named for.
+- §*Where the constant enters* keeps its claim (no row is proportional to $h$ or to $c$, so both are constants and not
+  parameters) and loses its three conversions, which are now three identities.
+
+**The mirror was converted with it** — 16 hard shapes, same substitutions, and the second-line
+`<!-- migration: pending, not exempt -->` block deleted from both files, since a converted page carries no marker and
+the sentence; both now open with the convention sentence and pass the gate at nine zeros.
+
+**A definition the pass needed, and that no earlier section states.** *No dimensionful number survives* means **no
+number with a unit attached**. A **Planck count is a ratio and stays**: `9.2801\times10^{-19}` on the pole page is
+$M_{\mathrm{pole}}/M_P$ and is the page's subject. `2.818\times10^{-15}\ \mathrm{m}$ is the same length with a unit on
+it and does not. This is why `the-classical-electron-radius…` reads as forty numerals and is nevertheless converted
+except for its letters: the numerals were never the debt.
+
+**The electron-radius mirror, resolved the other way from the note's guess.** §*Three more pairs* said *recompute, do
+not substitute*, and the mirror's five numbers looked wrong because they are $2\pi$-shifted against the $\hbar$-based
+Planck length: $r_e=6.956\times10^{19}$, $\lambda_{m_e}=5.988\times10^{22}$, $a_0=1.306\times10^{24}$ are each the
+familiar value divided by $\sqrt{2\pi}$. The factor is not an error: the unit is $\sqrt{hG/c^{3}}$, the **$h$-based**
+Planck length, and dividing the $\hbar$-based counts by $\sqrt{2\pi}$ is exactly the conversion into this corpus's
+units. So the answer to *recompute or substitute* was **neither**: the counts are right, and only the letters were
+work — seven `m_ec`/`m_ec^2` sites, deleted to `m`, and two bare `$c$` in the ladder table, replaced by *the unit
+speed*. The gate reads zero and the census reads zero.
+
+**The measurement this pass produced, and it is the useful one: mirror drift.** Of the 299 open mirrors, **39 have a
+main file that is already clean** — 98 sites where the main was converted in an earlier session and the twin was
+never touched, and where the work is a copy, not a derivation. The heaviest are
+`the-lagrangian-and-quantum-chromodynamics…` (16), `the-effective-theory-of-the-massless-scalar-case…` (8) and two
+biquaternionic pages at 6 each. `epsilon-is-one-over-gamma-beta…` (14 sites) was this class: the main read `m/p` and
+the mirror still read `mc/p`. **The remaining 260 open mirrors have an open main**, so their work is the main's work
+and it is not a copy.
+
+**Two census readings not to trust as debt.** `vacuum-value-normalization…` counts 32 working sites and is the
+**superseded** page, kept as the record of the old scheme; its displays are history, not debt. And the census's
+`bare` class fires on `$c$` used as a *name* in prose ("no row is proportional to $c$"), which is a statement about
+the constant and survives a page that sets it to one. Neither is a sweep hit; both are fractions of the 795/1 968.
+
+**One finding about the largest exemption, recorded because it changes its status from *earned* to *owed*.** The
+density page (`the-density-that-does-not-know-h…`) is exempt and reads 74 hard shapes — 93 `\hbar`, 2 `E/h`, no
+numerals. Its SI numerals were removed on 2026-12-06 (that is the 166 → 0 in §*The exemptions audited*), so what the
+marker now covers is **not** a bridge but the page's own argument: it says *"in units with $\hbar=c=1$ every mass is a
+frequency"*, and this corpus's anchor is $h=1$, so $\hbar=\frac{1}{2\pi}$. That is the correction class §*Corrections
+found while running this note* already names — **a page's own statement of the units is a site, and the most dangerous
+one** — and it is the reason the page cannot be cited as a precedent until it is converted. The conversion is
+mechanical once the sentence is fixed: $\hbar c\to\frac{1}{2\pi}$, $\hbar/m\to\frac{1}{2\pi m}$,
+$e^{iS/\hbar}\to e^{2\pi iS}$, $S/\hbar\to 2\pi S$, and the claim (*no row carries the constant*) is unchanged,
+because a common factor cancels in every ratio. **It is the largest single page left and the one to do next**, with its
+mirror (31 shapes) in the same pass.

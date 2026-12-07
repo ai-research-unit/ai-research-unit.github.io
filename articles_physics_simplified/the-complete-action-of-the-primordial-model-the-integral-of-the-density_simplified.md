@@ -1,37 +1,37 @@
 # __The Complete Action of the Primordial Model: The Integral of the Density (simplified)__
 
-<!-- migration: pending, not exempt. The article's Conventions states that the constants may not be set to one, and the dimension section carries that choice through three normalisations: a mass to its wave number (c over h), a coupling to the square root of 2 pi over h c, and the phase 2 pi S over h. Migrating it means re-deriving those three in the Original Planck Units, where all three are one, and rewriting the say-not-natural-units paragraph that argues the opposite. Recorded here so the gate reports the debt instead of a clean corpus. Do not cite this page as a precedent. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 ----> <a href="../articles_physics/the-complete-action-of-the-primordial-model-the-integral-of-the-density.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Integrating the dimension-four density over the four coordinates of the material four-position, with the conversion $1/c$ in front, produces the action —
+**Claim.** Integrating the dimension-four density over the four coordinates of the material four-position produces the action —
 
 $$
-S\equiv\frac{1}{c}\int d^{4}r_{\Phi}\;\mathcal{L}_{\mathrm{PMEFT}}^{(4)},\qquad [S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]
+S\equiv\int d^{4}r_{\Phi}\;\mathcal{L}_{\mathrm{PMEFT}}^{(4)},\qquad [S]=\text{action}=[h]=1
 $$
 
 — and the integral is linear and carries no coefficient, so every count of the density survives it, while the one thing it changes is the dimension, by the measure.
 
 ## The Load-Bearing Ideas
 
-### 1. The dimension is fixed twice over, and the two constants of action differ by $2\pi$ only
+### 1. The dimension is fixed twice over, and it closes at one
 
-The measure is four lengths, $[d^{4}r_{\Phi}]=[dr'_{t}]\,[dr_{x}]\,[dr_{y}]\,[dr_{z}]=L^{4}$, the temporal coordinate being the length $r'_{t}=ct'$ and not the time; the conversion is $[1/c]=TL^{-1}$; and the density is an energy per volume,
-
-$$
-[\mathcal{L}]=\frac{ML^{2}T^{-2}}{L^{3}}=ML^{-1}T^{-2},\qquad [S]=[1/c]\,[\mathcal{L}]\,[d^{4}r_{\Phi}]=TL^{-1}\cdot ML^{-1}T^{-2}\cdot L^{4}=ML^{2}T^{-1},
-$$
-
-a joule-second, an energy times a time, a momentum times a length — the exponents add and that is the whole of the dimension. In SI units $[\mathcal{L}]=\mathrm{J\,m^{-3}}$, $[d^{4}r_{\Phi}]=\mathrm{m^{4}}$, $[1/c]=\mathrm{s\,m^{-1}}$ and $[S]=\mathrm{J\,s}$, and the four-volume of the older writing returns as $\mathrm{m^{3}\,s}$.
-
-Read without the $1/c$, the integral is $cS$, of dimension $ML^{3}T^{-2}$ — an action times a velocity, which is also an energy times a length and a mass times a velocity squared times a length, and in SI units a joule-metre. The velocity in it is the speed of light and nothing else, and dividing by $c$ removes exactly the velocity that would have converted the fourth length into a time: divided by $hc$ the integral is $S/h$, a pure number.
+The measure is four lengths, $[d^{4}r_{\Phi}]=[dr'_{t}]\,[dr_{x}]\,[dr_{y}]\,[dr_{z}]=L^{4}$, the temporal coordinate being the length $r'_{t}=t'$, the same number as the time; and the density is an energy per volume,
 
 $$
-[S]=\left[h\right]=\left[\frac{h}{2\pi}\right],\qquad \left[\frac{2\pi S}{h}\right]=1,\qquad \left[\frac{S}{h/2\pi}\right]=1,
+[\mathcal{L}]=\frac{ML^{2}T^{-2}}{L^{3}}=ML^{-1}T^{-2},\qquad [S]=[\mathcal{L}]\,[d^{4}r_{\Phi}]=ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2}=1,
 $$
 
-the two writings being one number: $2\pi S/h$ measures the action in units of $h$ and $S/(h/2\pi)$ in units of $\frac{h}{2\pi}$, and which is used is a choice of display and not of physics. The constant is needed in one place: the path integral weights a configuration by $e^{2\pi iS/h}$, whose exponent must be a pure number, so $2\pi S/h$ is an angle in radians; the classical limit is the stationary-phase limit $\delta S=0$, and the equations of motion are the stationarity conditions of the integral and not of the density. No row is proportional to $h$ and no row is proportional to $c$: a mass enters a quadratic row as its wave number $mc/h$, a coupling enters a cubic row as $g_4\sqrt{\frac{h}{2\pi}c}$, and the derivative's $c$ stands in the coordinate — so $h$ and $c$ are constants and not parameters, a parameter being a number that multiplies a row.
+an action, an energy times a time, a momentum times a length — the exponents add, and with $M=L=T=1$ the arithmetic closes at one. The measure is $L^{4}=L^{3}\cdot L$, the length left over is the time, and the velocity in $ML^{3}T^{-2}$ is the speed of light, which is one, so the exponent is the action.
+
+The integral is the action, and no second object stands in front of it, because the conversion that once stood there is one: $\int d^{4}r_{\Phi}\,\mathcal{L}=S$, of dimension $ML^{3}T^{-2}=ML^{2}T^{-1}=1$. The exponent $ML^{3}T^{-2}$ is an action times the unit velocity, which is also an energy times a length and a mass times a velocity squared times a length, and the velocity that separates the three readings is the speed of light, which is one.
+
+$$
+[S]=[h]=\left[\frac{1}{2\pi}\right]=1,\qquad \left[2\pi S\right]=1,\qquad \left[\frac{S}{1/(2\pi)}\right]=1,
+$$
+
+the two writings being one number: $2\pi S$ counts the action in cycles and $S$ over the reduced constant $\frac{1}{2\pi}$ counts it in radians, and which is used is a choice of display and not of physics. The constant is needed in one place: the path integral weights a configuration by $e^{2\pi iS}$, whose exponent must be a pure number, so $2\pi S$ is an angle in radians; the classical limit is the stationary-phase limit $\delta S=0$, and the equations of motion are the stationarity conditions of the integral and not of the density. No row is proportional to $h$ and no row is proportional to $c$: a mass entered a quadratic row as its wave number, which is the mass itself, a coupling entered a cubic row as $g_4\sqrt{\frac{1}{2\pi}}$ made dimensionless, which is $g_4\sqrt{2\pi}$, and the derivative's unit speed stood in the coordinate, $r'_{t}=ct'$, which is $t'$ — so $h$ and $c$ are constants and not parameters, a parameter being a number that multiplies a row.
 
 ### 2. What the integral adds, and none of it is a row
 
@@ -44,7 +44,7 @@ What it does not add: no parameter, because the integral is linear; no vertex, b
 A total derivative integrates to a surface term:
 
 $$
-\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\sum_{\imath}\varepsilon_{\imath}\frac{\partial V_{\imath}}{\partial r_{\imath}}=\oint_{\partial\Omega}\sum_{\imath}\varepsilon_{\imath}d\Sigma_{\imath}\,V_{\imath},
+\int_{\Omega}d^{4}r_{\Phi}\sum_{\imath}\varepsilon_{\imath}\frac{\partial V_{\imath}}{\partial r_{\imath}}=\oint_{\partial\Omega}\sum_{\imath}\varepsilon_{\imath}d\Sigma_{\imath}\,V_{\imath},
 $$
 
 so such a term contributes nothing to the equations of motion in the interior and a boundary term to the action, which is why the census excludes it before the row count begins — the action is where the exclusion becomes a boundary condition rather than a deletion.
@@ -58,14 +58,14 @@ $$
 with the trace normalised by $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$, and with that trace the factor $g_4^2/(16\pi^2)$ is exactly what makes $\frac{g_4^2}{16\pi^2}\int\operatorname{tr}(F\tilde F)$ an integer — without it the integral is $16\pi^2/g_4^2$ times the integer and the angle is not quantised in units of $2\pi$. So the structure is a total derivative, absent as a row and present as a parameter, but its integral need not vanish: on a configuration of finite action it is an integer $n$ times the quantum of topological charge,
 
 $$
-S_{\theta_4}=\frac{h}{2\pi}\,\theta_4\,n,\qquad e^{2\pi iS_{\theta_4}/h}=e^{i\theta_4 n},
+S_{\theta_4}=\frac{\theta_4\,n}{2\pi},\qquad e^{2\pi iS_{\theta_4}}=e^{i\theta_4 n},
 $$
 
 and the parameter is an angle whose period is the one the sixteen's chiral rotation supplies and not $2\pi$ by assumption.
 
 Above $M_{\mathrm{VR}}$ the angle is removable, and that is a statement about the action and not the density: the sixteen are massless, so a common chiral rotation shifts $\theta_4$ and multiplies both Yukawa matrices by one phase, and the Yukawa block has eight numbers and no phase, so nothing invariant moves. The load-bearing assumption is stated: the removal holds precisely when the two Yukawa matrices carry no relative phase, so the invariant combination is $\theta_4-\arg\det y$ and moves with $\theta_4$ alone; a block with a physical phase would make that combination the observable and the angle would not be removable by itself — only $\bar\theta=\theta_4-\arg\det y$ is then physical. Below $M_{\mathrm{VR}}$ the fermions are massive and the same rotation moves a physical phase, which is why the strong $CP$ problem is created by the restructuring rather than inherited. So the density carries a parameter the action can rotate away, and only the action knows it.
 
-And the zero of the action is not fixed by the density: adding a constant $\mathcal{C}$ to $\mathcal{L}$ changes the action by $\mathcal{C}\int_{\Omega}d^{4}r_{\Phi}/c$ and no equation of motion, and the term is built from no field, so "the complete action" means complete at dimension four in the fields and not complete in the zero — the letter $\Lambda$ being reserved for the cut-off, so the added constant is written $\mathcal{C}$.
+And the zero of the action is not fixed by the density: adding a constant $\mathcal{C}$ to $\mathcal{L}$ changes the action by $\mathcal{C}\int_{\Omega}d^{4}r_{\Phi}$ and no equation of motion, and the term is built from no field, so "the complete action" means complete at dimension four in the fields and not complete in the zero — the letter $\Lambda$ being reserved for the cut-off, so the added constant is written $\mathcal{C}$.
 
 ### 4. The fixing and the ghosts are inside, and the integral is why
 
@@ -76,12 +76,12 @@ The density is covariant and fixes nothing about the representative of a gauge o
 $S_{\mathrm{PMEFT}}$ is the leading term of an effective action, and the tower adds integrals of higher-dimension operators:
 
 $$
-S_{\mathrm{PMEFT}}=\frac{1}{c}\int d^{4}r_{\Phi}\left[\mathcal{L}_{\mathrm{PMEFT}}^{(4)}+\sum_{d\ge5}\sum_i\frac{C_i}{\Lambda^{d-4}}\,\mathcal{O}_i^{(d)}\right].
+S_{\mathrm{PMEFT}}=\int d^{4}r_{\Phi}\left[\mathcal{L}_{\mathrm{PMEFT}}^{(4)}+\sum_{d\ge5}\sum_i\frac{C_i}{\Lambda^{d-4}}\,\mathcal{O}_i^{(d)}\right].
 $$
 
 The first four excluded operators are a fermion anomalous moment $\bar\xi\sigma_{\imath\jmath}\xi F_{\imath\jmath}$ at dimension $5$, a mass $\bar\xi\xi\operatorname{tr}\Xi^2$ at $5$, a four-fermion contact $(\bar\xi\xi)^2$ at $6$, and a third-order gauge self-coupling $\operatorname{tr}F_{\imath\jmath}F_{\jmath\kappa}F_{\kappa\imath}$ at $6$. The tower leaves the dimension alone: $\mathcal{O}_i^{(d)}$ has dimension $d$, $C_i/\Lambda^{d-4}$ has $4-d$, and the product carries four powers like every row — so the tower changes the value of $S$, not its dimension. The scale is the phase's one unnamed quantity: the broken phase has a floor $\Lambda>M_W$ because the $W$ is in the content, while above $M_{\mathrm{VR}}$ the content is complete by construction, so nothing bounds $\Lambda$ from below and the error is $\delta\mathcal{L}/\mathcal{L}\sim(E/\Lambda)^{d-4}$, the first excluded dimension giving $E/\Lambda$; $\Lambda=M_P$ makes the cut invisible, $\Lambda=M_X$ makes it fail at the very scale the coupling is matched at, and $\Lambda>M_X$ is a requirement the phase cannot quantify — and $M_{\mathrm{VR}}$ is not $\Lambda$, one being where the description ends from below and the other where it ends from above.
 
-The loop expansion is an expansion in the constant of action, $\Gamma=S+\frac{h}{2\pi}\Gamma_1+\left(\frac{h}{2\pi}\right)^2\Gamma_2+\cdots$ with $\Gamma_1$ dimensionless, so every term carries that dimension; the zeroth term is the tree-level corner, eleven rows at loop order zero, with $\frac{\alpha_4}{\pi}=1.85\%$ at $M_X$ and $0.53\%$ at $M_P$ as the correction it leaves out.
+The loop expansion is an expansion in the reduced constant of action, $\Gamma=S+\frac{1}{2\pi}\Gamma_1+\frac{1}{(2\pi)^2}\Gamma_2+\cdots$ with $\Gamma_1$ dimensionless, so every term is a pure number; the zeroth term is the tree-level corner, eleven rows at loop order zero, with $\frac{\alpha_4}{\pi}=1.85\%$ at $M_X$ and $0.53\%$ at $M_P$ as the correction it leaves out.
 
 And nothing that counts pieces is touched:
 
@@ -94,24 +94,24 @@ And nothing that counts pieces is touched:
 | rows the count excludes | $2$ | $2$ | the fixing and the ghosts are in the expression in both readings |
 | candidates | $19=11+6+1+1$ | $19$ | the ladder is the density's |
 | rows counted | $19=11+6+2$ | $19$ | the two additions are the same two |
-| dimension of each row | $ML^{-1}T^{-2}$ | $ML^{2}T^{-1}$ | the measure gives $L^{4}$ and the conversion $TL^{-1}$, so $L^{3}T$ |
+| dimension of each row | $ML^{-1}T^{-2}=1$ | $ML^{2}T^{-1}=1$ | the measure gives $L^{4}=1$, so the row's dimension is the action's |
 
-The one entry that changes is a dimension, and it changes by the measure: the integral multiplies by $d^{4}r_{\Phi}/c$ and sums, so a density becomes an action, which is the density times $L^{3}T$. The row count is closed under integration — a closed list of eleven rows whose pieces all carry the density's dimension integrates to a closed list of eleven integrals, and no term of the action is anything but the integral of a row or of a total derivative: a reader who wants to enumerate the action enumerates the density and writes an integral sign in front.
+The one entry that changes is a dimension, and it changes by the measure: the integral multiplies by $d^{4}r_{\Phi}$ and sums, so a density becomes an action, which is the density times $L^{4}$, the two being the same number. The row count is closed under integration — a closed list of eleven rows whose pieces all carry the density's dimension integrates to a closed list of eleven integrals, and no term of the action is anything but the integral of a row or of a total derivative: a reader who wants to enumerate the action enumerates the density and writes an integral sign in front.
 
 ## Five-Sentence Summary
 
-1. The action is one integral of the density over four lengths with $1/c$ in front, and its dimension is $ML^{2}T^{-1}$, the dimension of $h$ and of $\frac{h}{2\pi}$ alike.
-2. That dimension is the measure's $L^{4}$, the conversion's $TL^{-1}$ and the density's $ML^{-1}T^{-2}$ multiplying out, and without the $1/c$ the integral is an action times the very velocity that would have converted the fourth length into a time.
+1. The action is one integral of the density over four lengths, and its dimension is $ML^{2}T^{-1}=1$, the dimension of $h$ and of its reduced form alike, both one.
+2. That dimension is the measure's $L^{4}$ and the density's $ML^{-1}T^{-2}$ multiplying out, and the unit velocity that separates $ML^{3}T^{-2}$ from $ML^{2}T^{-1}$ is one.
 3. The integral adds a functional, a variational principle, an exponent for the path integral and boundary data, but no parameter, vertex, field or row.
-4. The vacuum angle survives as a parameter with no row because its structure is a total derivative and its integral counts a winding, $S_{\theta_4}=\frac{h}{2\pi}\theta_4 n$, and it is removable above $M_{\mathrm{VR}}$ only because the fermions are massless and the Yukawa block carries no relative phase, so $\theta_4-\arg\det y$ moves with $\theta_4$ alone.
+4. The vacuum angle survives as a parameter with no row because its structure is a total derivative and its integral counts a winding, $S_{\theta_4}=\frac{\theta_4 n}{2\pi}$, and it is removable above $M_{\mathrm{VR}}$ only because the fermions are massless and the Yukawa block carries no relative phase, so $\theta_4-\arg\det y$ moves with $\theta_4$ alone.
 5. The fixing and the ghosts sit inside because a path integral over orbits diverges, the tower above dimension four changes the value of $S$ and not its dimension, and every count — eleven rows, seven types, ten constants, seventeen parameters, both nineteens — is untouched.
 
 ## One-Sentence Version
 
-The action is the linear integral of the dimension-four density over four lengths divided by $c$, which leaves every count of the density intact and changes only a dimension, while making visible that the fixing and ghosts are needed and that the vacuum angle is a parameter the action can rotate away.
+The action is the linear integral of the dimension-four density over four lengths, which leaves every count of the density intact and changes only a dimension, while making visible that the fixing and ghosts are needed and that the vacuum angle is a parameter the action can rotate away.
 
 ## What This Simplification Omits
 
 - The unit and convention section ($M$, $L$, $T$ kept separate, the unit metric $\delta_{\imath\jmath}$, the weight $\varepsilon=(1,-1,-1,-1)$, the four index letters, the region $\Omega$), the five checks, the summary, and the notation table and further reading.
 
-Kept: the definition and dimension identity; the SI form and the $cS$ reading; both ratio statements and the path-integral exponent; the $mc/h$, $g_4\sqrt{\frac{h}{2\pi}c}$ conversions; the four additions and four non-additions; the surface-term formula; the $\theta_4$ density with its integer normalisation, quantisation and $e^{i\theta_4n}$; the removability with $\theta_4-\arg\det y$ and the strong-$CP$ remark; the zero of the action with $\mathcal{C}$; the Faddeev–Popov argument with $\zeta$ and the thirty real ghost components; the tower display, its four operators, the $\Lambda$ ignorance with $E/\Lambda$; the loop expansion with both percentages; and the invariance table.
+Kept: the definition and dimension identity; the reading that closes at one; both ratio statements and the path-integral exponent; the three former conversions and their identity; the four additions and four non-additions; the surface-term formula; the $\theta_4$ density with its integer normalisation, quantisation and $e^{i\theta_4n}$; the removability with $\theta_4-\arg\det y$ and the strong-$CP$ remark; the zero of the action with $\mathcal{C}$; the Faddeev–Popov argument with $\zeta$ and the thirty real ghost components; the tower display, its four operators, the $\Lambda$ ignorance with $E/\Lambda$; the loop expansion with both percentages; and the invariance table.
