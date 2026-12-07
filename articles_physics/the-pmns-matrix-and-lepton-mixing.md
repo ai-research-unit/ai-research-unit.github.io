@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-pmns-matrix-and-lepton-mixing_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 The standing of this article. The mixing matrix itself, its parameterisation and its numbers are standard physics, transcribed. What the corpus contributes is the placement: the matrix is an operator on the generation label, and [the CKM article](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html) already built that operator. This article uses the same construction for the leptons and then reports what the numbers do, which is not the same as what the quark numbers do.
@@ -109,8 +111,8 @@ Each row and each column has unit norm to the accuracy of three printed digits, 
 
 | Quantity | Value | What it sets |
 |---|---|---|
-| $\delta m^2_{21}$ | $2.358\times10^{-76}\ \mathrm{kg^2}$ | The solar oscillation length |
-| $\lvert\delta m^2_{31}\rvert$ | $7.978\times10^{-75}\ \mathrm{kg^2}$ | The atmospheric oscillation length |
+| $\delta m^2_{21}$ | $7.923\times10^{-62}$ | The solar oscillation length |
+| $\lvert\delta m^2_{31}\rvert$ | $2.681\times10^{-60}$ | The atmospheric oscillation length |
 | Ratio | $33.8$ | Why two very different lengths appear |
 
 The ratio is $33.8$, so the two oscillation lengths differ by a factor of thirty-four and can be separated experimentally. This is the reason a three-neutrino fit is possible at all: were the two differences comparable, no single experiment could separate the two oscillation lengths, and every fit would be degenerate.
@@ -129,21 +131,21 @@ The $\sin^2$ term is CP-conserving, the $\sin$ term is not, and the coefficient 
 The oscillation length, and its size. The phase is
 
 $$
-\frac{2\pi\,\delta m^{2}c^{3}}{4h}\,\frac{L}{E}=3.987\times10^{68}\,\frac{\delta m^{2}[\mathrm{kg}^{2}]\,L[\mathrm{m}]}{E[\mathrm{GeV}]} ,
+\frac{2\pi\,\delta m^{2}}{4}\,\frac{L}{E}=\frac{\pi}{2}\,\frac{\delta m^{2}L}{E} ,
 $$
 
 and the numbers explain the whole experimental programme:
 
-| Experiment | $L$ | $E$ | $\delta m^2$ | Phase $\delta m^{2}c^{3}L/(\frac{2h}{\pi} E)$ | Oscillation length |
+| Experiment | $L$ | $E$ | $\delta m^2$ | Phase $\frac{\pi}{2}\delta m^{2}L/E$ | Oscillation length |
 |---|---|---|---|---|---|
-| T2K | $2.95\times10^{5}$ m | $600\ \mathrm{MeV}$ | $7.978\times10^{-75}$ | $1.56$ rad $=89.6^\circ$ | $5.93\times10^{5}$ m |
-| NOvA | $8.10\times10^{5}$ m | $2\ \mathrm{GeV}$ | $7.978\times10^{-75}$ | $1.29$ rad $=73.8^\circ$ | $1.976\times10^{6}$ m |
-| KamLAND | $1.80\times10^{5}$ m | $3\ \mathrm{MeV}$ | $2.358\times10^{-76}$ | $5.64$ rad | $1.00\times10^{5}$ m |
-| Solar | $1.5\times10^{11}$ m | $5\ \mathrm{MeV}$ | $2.358\times10^{-76}$ | $2.8\times10^{6}$ rad | $1.67\times10^{5}$ m |
+| T2K | $7.282\times10^{39}$ | $1.961\times10^{-20}$ | $2.681\times10^{-60}$ | $1.56$ rad $=89.6^\circ$ | $1.464\times10^{40}$ |
+| NOvA | $1.999\times10^{40}$ | $6.535\times10^{-20}$ | $2.681\times10^{-60}$ | $1.29$ rad $=73.8^\circ$ | $4.877\times10^{40}$ |
+| KamLAND | $4.443\times10^{39}$ | $9.803\times10^{-23}$ | $7.923\times10^{-62}$ | $5.64$ rad | $2.468\times10^{39}$ |
+| Solar | $3.703\times10^{45}$ | $1.634\times10^{-22}$ | $7.923\times10^{-62}$ | $2.8\times10^{6}$ rad | $4.122\times10^{39}$ |
 
-The last column is one full cycle of the $\sin^2$, $L_{\mathrm{osc}}=\pi E/(3.987\times10^{68}\,\delta m^{2})=7.880\times10^{-69}\,E[\mathrm{GeV}]/\delta m^{2}[\mathrm{kg}^{2}]$ m, at which the phase advances by $\pi$. Two of its entries are worth reading against the baseline beside them: T2K's $2.95\times10^{5}$ m is half an oscillation length, so its phase is $\pi/2$ and its $\sin^2$ is at the first maximum; KamLAND's $1.80\times10^{5}$ m is $1.8$ oscillation lengths, phase $1.79\pi$, so the reactor experiment sits on the falling side of its second maximum.
+The last column is one full cycle of the $\sin^2$, $L_{\mathrm{osc}}=\pi E/(\frac{\pi}{2}\,\delta m^{2})=2E/\delta m^{2}$, at which the phase advances by $\pi$. Two of its entries are worth reading against the baseline beside them: T2K's $7.282\times10^{39}$ is half an oscillation length, so its phase is $\pi/2$ and its $\sin^2$ is at the first maximum; KamLAND's $4.443\times10^{39}$ is $1.8$ oscillation lengths, phase $1.79\pi$, so the reactor experiment sits on the falling side of its second maximum.
 
-T2K's phase is $89.6^\circ$. That is not a coincidence: the beamline and the off-axis energy were chosen so that the flux peaks at the first oscillation maximum, where the $\sin^2$ is one and the rate is most sensitive to the parameters. The design of a long-baseline experiment is the choice of $L/E$ such that the phase is $\pi/2$ for the $\delta m^2$ of interest, which is $L=L_{\mathrm{osc}}/2$ — and the T2K numbers sit there to half a per cent, $2.95\times10^{5}$ against $5.93\times10^{5}/2=2.965\times10^{5}$. NOvA, at $8.10\times10^{5}$ m and $2\ \mathrm{GeV}$, sits at $0.41$ of an oscillation length and $73.8^\circ$ — short of the maximum, which is what lets its flux cover both the rise toward the first peak and the fall beyond it, and that shape is what separates the octant and the phase.
+T2K's phase is $89.6^\circ$. That is not a coincidence: the beamline and the off-axis energy were chosen so that the flux peaks at the first oscillation maximum, where the $\sin^2$ is one and the rate is most sensitive to the parameters. The design of a long-baseline experiment is the choice of $L/E$ such that the phase is $\pi/2$ for the $\delta m^2$ of interest, which is $L=L_{\mathrm{osc}}/2$ — and the T2K numbers sit there to half a per cent, $7.282\times10^{39}$ against $1.464\times10^{40}/2=7.319\times10^{39}$. NOvA, at $1.999\times10^{40}$ and $6.535\times10^{-20}$, sits at $0.41$ of an oscillation length and $73.8^\circ$ — short of the maximum, which is what lets its flux cover both the rise toward the first peak and the fall beyond it, and that shape is what separates the octant and the phase.
 
 Why the solar case is different. Its phase is $2.8\times10^{6}$ radians, so the oscillation is averaged out entirely and the survival probability is the average, which depends on $\theta_{12}$ alone. That averaging is what makes the solar measurement a measurement of one angle rather than of a phase. And the matter effect — coherent forward scattering off electrons, which the electron flavour feels and the others do not — makes the high-energy survival tend to the *other* composition:
 
@@ -226,8 +228,8 @@ The two orderings, with their numbers. Taking the lightest mass at zero, which i
 
 | Ordering | $m_1$ | $m_2$ | $m_3$ | $\sum m$ | $m_{\beta\beta}$ range |
 |---|---|---|---|---|---|
-| Normal | $0$ | $1.53\times10^{-38}$ kg | $8.93\times10^{-38}$ kg | $1.05\times10^{-37}$ kg | $2.5\times10^{-39}$–$6.6\times10^{-39}$ kg |
-| Inverted | $8.93\times10^{-38}$ kg | $9.06\times10^{-38}$ kg | $0$ | $1.80\times10^{-37}$ kg | $3.4\times10^{-38}$–$8.7\times10^{-38}$ kg |
+| Normal | $0$ | $2.805\times10^{-31}$ | $1.637\times10^{-30}$ | $1.925\times10^{-30}$ | $4.583\times10^{-32}$–$1.210\times10^{-31}$ |
+| Inverted | $1.637\times10^{-30}$ | $1.661\times10^{-30}$ | $0$ | $3.299\times10^{-30}$ | $6.232\times10^{-31}$–$1.595\times10^{-30}$ |
 
 The masses follow from the differences alone once the lightest is fixed, which is why the table has no third independent quantity in it.
 
@@ -235,9 +237,9 @@ The three frontiers, and what each measures.
 
 | Probe | Quantity | Current bound | Reaches |
 |---|---|---|---|
-| Cosmology | $\sum m_i$ | $<2.14\times10^{-37}$ kg | The ordering, if $\sum m<1.78\times10^{-37}$ kg |
-| Tritium $\beta$ decay (KATRIN) | $m_\beta=\sqrt{\sum\lvert U_{ei}\rvert^2m_i^2}$ | $<1.43\times10^{-36}$ kg | The absolute scale, if degenerate |
-| Neutrinoless $\beta\beta$ | $m_{\beta\beta}=\lvert\sum U_{ei}^2m_i\rvert$ | $<5.3\times10^{-38}$–$2.85\times10^{-37}$ kg (isotope dependent) | **Majorana nature**, and the ordering |
+| Cosmology | $\sum m_i$ | $<3.923\times10^{-30}$ | The ordering, if $\sum m<3.263\times10^{-30}$ |
+| Tritium $\beta$ decay (KATRIN) | $m_\beta=\sqrt{\sum\lvert U_{ei}\rvert^2m_i^2}$ | $<2.621\times10^{-29}$ | The absolute scale, if degenerate |
+| Neutrinoless $\beta\beta$ | $m_{\beta\beta}=\lvert\sum U_{ei}^2m_i\rvert$ | $<9.715\times10^{-31}$–$5.224\times10^{-30}$ (isotope dependent) | **Majorana nature**, and the ordering |
 
 Why the ordering matters to the corpus. It is the difference between two theories' predictions for a number the framework does not contain. Neither ordering is preferred by any principle in the algebra, and the weak current preference for the normal ordering ($\delta\chi^2\approx2.7$) is a fit result and not a discovery. The article states the preference and states its weakness, because a $2.7$ is not evidence.
 
@@ -257,7 +259,14 @@ $$
 
 with the squares. The squares do not cancel the column phases; they add them, so the rate depends on $\theta_{\mathrm{mjr},21}$ and $\theta_{\mathrm{mjr},31}$ through interference between the three terms.
 
-Why the range matters more than the value. For the normal ordering the three terms nearly cancel whatever the phases do, and $\lvert m_{\beta\beta}\rvert$ lies between $2.5\times10^{-39}$ and $6.6\times10^{-39}$ kg — an order of magnitude below any planned experiment. For the inverted ordering the first two terms add coherently and the range is $3.4\times10^{-38}$–$8.7\times10^{-38}$ kg, within reach. So a positive signal at $3.6\times10^{-38}$ kg would say two things at once: the neutrino is Majorana, and the ordering is inverted. A null result at $3.6\times10^{-38}$ kg would say the ordering is normal or the neutrino is Dirac, and would not distinguish those.
+Why the range matters more than the value. For the normal ordering the three terms nearly cancel
+whatever the phases do, and $\lvert m_{\beta\beta}\rvert$ lies between $4.583\times10^{-32}$ and
+$1.210\times10^{-31}$ — an order of magnitude below any planned experiment. For the inverted
+ordering the first two terms add coherently and the range is
+$6.232\times10^{-31}$–$1.595\times10^{-30}$, within reach. So a positive signal at
+$6.599\times10^{-31}$ would say two things at once: the neutrino is Majorana, and the ordering is
+inverted. A null result at $6.599\times10^{-31}$ would say the ordering is normal or the neutrino is
+Dirac, and would not distinguish those.
 
 **The one thing this article will not do.** It will not claim the phases are measured. They are constrained only through $\lvert m_{\beta\beta}\rvert$, which is a single number depending on both, so even a measurement of the rate would not determine two phases. The count of six parameters is exact; the measurement of four of them is good; the measurement of the last two is not yet.
 
@@ -323,13 +332,13 @@ The parameter count depends on the neutrino's nature: four if Dirac, six if Majo
 
 The measured angles are large: $\theta_{12}=33.4^\circ$, $\theta_{13}=8.58^\circ$, $\theta_{23}=49.0^\circ$, with $\delta_{\mathrm{CP}}\approx-128^\circ$ and the CP-conserving values disfavoured at two to three sigma. The magnitudes are $0.825$, $0.544$, $0.149$ in the first row, and the matrix is unitary to $2.2\times10^{-16}$, one rounding unit.
 
-Neutrinos oscillate because the mass eigenstates are not the flavour eigenstates, with phase $1.267\,\delta m^2L/E$. T2K's baseline sits at $89.6^\circ$ by design; the solar phase is $2.8\times10^{6}$ radians and averages to $\bar P_{ee}=0.578$ in vacuum and $0.296$ in matter, and both numbers are measured.
+Neutrinos oscillate because the mass eigenstates are not the flavour eigenstates, with phase $\frac{\pi}{2}\,\delta m^2L/E$. T2K's baseline sits at $89.6^\circ$ by design; the solar phase is $2.8\times10^{6}$ radians and averages to $\bar P_{ee}=0.578$ in vacuum and $0.296$ in matter, and both numbers are measured.
 
 CP violation is $850$ times stronger here than in the quark sector, in the Jarlskog measure: $J=-0.0262$ at the fit phase, $\pm0.0332$ at maximal. The size follows from the angles: $J$ is $c_{12}s_{12}$, $s_{13}$ and $c_{23}s_{23}$ times a normalisation $c_{13}^2$, and the products differ by $1006$ because $s_{13}$ is $40$ times larger here; the angle pattern itself is unexplained.
 
 Two of the historical patterns are dead: bimaximal and tribimaximal both predicted $\theta_{13}=0$, and the 2012 measurement of $\sin^2\theta_{13}=0.022$ falsified them, with $\theta_{12}$ surviving only as approximately tribimaximal. The third anticipated the measurement: trimaximal mixing generates $\theta_{13}=\sin^{-1}(\sin\theta_C/\sqrt2)=9.2^\circ$ from the charged-lepton rotation, within a degree of the value found.
 
-The mass ordering is unresolved, and the lightest-mass-zero table gives sums of $59$ and $1.80\times10^{-37}$ kg against a cosmological bound of $2.14\times10^{-37}$ kg. The Majorana phases are invisible in oscillation exactly, not to a tolerance, and visible only in $\lvert m_{\beta\beta}\rvert$, whose normal-ordering range of $2.5\times10^{-39}$–$6.6\times10^{-39}$ kg is out of reach while the inverted range of $3.4\times10^{-38}$–$8.7\times10^{-38}$ kg is not, so a signal would say Majorana and inverted at once.
+The mass ordering is unresolved, and the lightest-mass-zero table gives sums of $1.928\times10^{-30}$ and $3.299\times10^{-30}$ against a cosmological bound of $3.923\times10^{-30}$. The Majorana phases are invisible in oscillation exactly, not to a tolerance, and visible only in $\lvert m_{\beta\beta}\rvert$, whose normal-ordering range of $4.583\times10^{-32}$–$1.210\times10^{-31}$ is out of reach while the inverted range of $6.232\times10^{-31}$–$1.595\times10^{-30}$ is not, so a signal would say Majorana and inverted at once.
 
 The framework supplies the arena and transcribes the rest: no mechanism for the values, no explanation for the factor $850$, no ordering, no Majorana scale, no leptogenesis.
 
@@ -346,8 +355,8 @@ The framework supplies the arena and transcribes the rest: no mechanism for the 
 | $\theta_{\mathrm{mjr},21}$, $\theta_{\mathrm{mjr},31}$ | Majorana phases, in the half-angle convention |
 | $s_{ij}$, $c_{ij}$ | $\sin\theta_{ij}$, $\cos\theta_{ij}$ |
 | $J$ | Jarlskog invariant, $-0.0262$ at the fit phase |
-| $\delta m^2_{21}$ | $2.358\times10^{-76}$ kg$^2$ |
-| $\delta m^2_{31}$ | $7.978\times10^{-75}$ kg$^2$, magnitude |
+| $\delta m^2_{21}$ | $7.923\times10^{-62}$ |
+| $\delta m^2_{31}$ | $2.681\times10^{-60}$, magnitude |
 | $L$, $E$ | Baseline and energy |
 | $L_{\mathrm{osc}}$ | One full cycle of the $\sin^2$, $\pi E/(1.267\delta m^2)$ |
 | $\delta m^2_{32}$ | $\delta m^2_{31}-\delta m^2_{21}$, the third argument of the CP asymmetry |
