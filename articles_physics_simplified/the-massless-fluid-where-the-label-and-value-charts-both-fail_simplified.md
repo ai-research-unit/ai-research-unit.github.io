@@ -45,28 +45,28 @@ The last row is the point: a label on the cone with nonzero mass has an invertib
 |  | family one: the four-momentum | family two: the field |
 |---|---|---|
 | what is varied | $m$, at fixed energy $E$ | $m$, at fixed density and shape |
-| the element | $\tilde P_{\Phi}$, with $\varrho=mc$ | $\tilde\Xi$, with $\varrho$ the field's own scale |
-| the set approached | the label cone, since $N(\tilde P_{\Phi})=-m^{2}c^{2}\to0$ | none: $N(\tilde\Xi)$ does not contain $m$ |
-| $\rho_{\mathrm{num}}$ | $m^{2}c^{2}\to0$ | fixed by the field |
-| $\gamma=E/(mc^{2})$ | $\to\infty$ | $\to\infty$ |
+| the element | $\tilde P_{\Phi}$, with $\varrho=m$ | $\tilde\Xi$, with $\varrho$ the field's own scale |
+| the set approached | the label cone, since $N(\tilde P_{\Phi})=-m^{2}\to0$ | none: $N(\tilde\Xi)$ does not contain $m$ |
+| $\rho_{\mathrm{num}}$ | $m^{2}\to0$ | fixed by the field |
+| $\gamma=E/m$ | $\to\infty$ | $\to\infty$ |
 | $Q_{\mathrm{qnt}}$ | $\propto1/m$ | $\propto1/m$ |
 | what is lost | the rest frame | the quantum layer |
 
-The field does not thin as its mass vanishes — the mass is a parameter of the equation, not of the value. Family one at fixed energy ($m$ in units of $mc$, energy in $mc^{2}$):
+The field does not thin as its mass vanishes — the mass is a parameter of the equation, not of the value. Family one at fixed energy ($m$ in units of $m$, energy in $m$):
 
-| $m$ | $\lvert N(\tilde P_{\Phi})\rvert=m^{2}$ | $1/\lvert N\rvert$ | $\gamma=E/m$ | $\lvert\vec v\rvert/c$ |
+| $m$ | $\lvert N(\tilde P_{\Phi})\rvert=m^{2}$ | $1/\lvert N\rvert$ | $\gamma=E/m$ | $\lvert\vec v\rvert$ |
 |---|---|---|---|---|
 | $1$ | $1$ | $1$ | $1$ | $0$ |
 | $0.3$ | $0.09$ | $11.111$ | $3.333$ | $0.953939$ |
 | $0.1$ | $0.01$ | $100$ | $10$ | $0.994987$ |
 | $0.01$ | $10^{-4}$ | $10^{4}$ | $100$ | $0.999950$ |
 
-One fact read four times: the invariant mass squared, its reciprocal, the frame factor that pays for it, the speed that follows ($\lvert\vec v\rvert/c=\sqrt{1-m^{2}c^{4}/E^{2}}$). The density here is not a number of anything: its vanishing says there is no rest frame, not that a medium emptied. The last decade of mass is the only one where the speed is measurably below $c$, so the corner is a limit a massive momentum recedes towards, not a place it visits.
+One fact read four times: the invariant mass squared, its reciprocal, the frame factor that pays for it, the speed that follows ($\lvert\vec v\rvert=\sqrt{1-m^{2}/E^{2}}$). The density here is not a number of anything: its vanishing says there is no rest frame, not that a medium emptied. The last decade of mass is the only one where the speed is measurably below the unit speed, so the corner is a limit a massive momentum recedes towards, not a place it visits.
 
 Family two holds the field fixed; the mass appears only as $1/m$ in the quantum potential, with $\Box_{\Phi}\varrho/\varrho$ a functional of shape alone:
 
 $$
-Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_{\Phi}\varrho}{\varrho}\propto\frac{1}{m},\qquad p_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}\propto\frac{1}{m},
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_{\Phi}\varrho}{\varrho}\propto\frac{1}{m},\qquad p_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}\propto\frac{1}{m},
 $$
 
 and the quantum stress $\sigma_{Q,ij}$ carries the same factor — so the whole quantum layer of a fixed field diverges as the mass vanishes. Checked on the two-mode superposition $\rho_{\mathrm{num}}=1+\digamma_{\mathrm{amp}}^{2}+2\digamma_{\mathrm{amp}}\cos(\Delta k\,x)$ with $\digamma_{\mathrm{amp}}=0.2$, $\Delta k=1$ in units of $\nu_m$:
@@ -82,21 +82,23 @@ The third column's constancy is the $1/m$ law; halving the mass doubles the pote
 The force is the exception: $\mathrm{d}\vec p/\mathrm{d}t=-\gamma^{-1}\vec\nabla_{\Phi}Q_{\mathrm{qnt}}$ with $\gamma^{-1}=m/E$ cancels the $1/m$,
 
 $$
-\frac{\mathrm{d}\vec p}{\mathrm{d}t}=\frac{h^{2}}{8\pi^{2}E}\vec\nabla_{\Phi}\Bigl(\frac{\Box_{\Phi}\varrho}{\varrho}\Bigr),
+\frac{\mathrm{d}\vec p}{\mathrm{d}t}=\frac{1}{8\pi^{2}E}\vec\nabla_{\Phi}\Bigl(\frac{\Box_{\Phi}\varrho}{\varrho}\Bigr),
 $$
 
-mass-free — the Bohm potential diverges and the Bohm force does not; quoting "$Q_{\mathrm{qnt}}$ diverges" as a failure of guidance near the wall quotes the potential and not the force. The velocity defect is the fastest divergence: since $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}-2Q_{\mathrm{qnt}}/m$ and $Q_{\mathrm{qnt}}\propto1/m$, it grows as $1/m^{2}$ — $-0.021$ at $2\pi\nu_m=1\ \mathrm{fm^{-1}}$, $-0.083$ at $2\ \mathrm{fm^{-1}}$, $-0.333$ at $4\ \mathrm{fm^{-1}}$, a factor four per halving; the velocity is invertible only at a mode, and its departure from the unit fails first.
+mass-free — the Bohm potential diverges and the Bohm force does not; quoting "$Q_{\mathrm{qnt}}$ diverges" as a failure of guidance near the wall quotes the potential and not the force. We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The velocity defect is the fastest divergence: since $\langle\tilde V_{\Phi}\rangle_{\natural}=-1-2Q_{\mathrm{qnt}}/m$ and $Q_{\mathrm{qnt}}\propto1/m$, it grows as $1/m^{2}$ — $-0.021$ at $2\pi\nu_m=4.05\times10^{-20}$, $-0.083$ at $8.10\times10^{-20}$, $-0.333$ at $1.62\times10^{-19}$, a factor four per halving; the velocity is invertible only at a mode, and its departure from the unit fails first.
 
 In fluid words: the fluid does not thin; the frame degrades ($\gamma\propto1/m$, no value at $m=0$); the quantum layer goes first (needs a mass); the guidance does not go (mass-free momentum rate); the momentum's frame goes and nothing else about it.
 
 ### 4. At zero mass the description stops, and what remains is a current
 
-Set $m=0$ and every quantity stops being a value of a fluid: the density, because $\rho_{\mathrm{num}}=0$ at every event and $\gamma$ has no value, so there is no rest volume to divide by; $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$, $\sigma_{Q,ij}$ by $1/m$; $\gamma$ and the rest frame; the three-velocity, whose limit is $c$ with no frame to measure it; the four-factor word by $N=0$; the logarithm and generator ($\ln\varrho\to-\infty$ against a divergent rapidity); the inverse ($\tilde Q^{\natural}/N$ at $N=0$). The amplitude is not driven to zero by a path: it is forced into the kernel of a null symbol, the right ideal $\tilde\Pi_{\mathrm{id}}\mathbb{B}$ (with $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$, $N(\tilde\Pi_{\mathrm{id}})=0$, Euclidean size $\tfrac12$), every element of which has $N=0$.
+Set $m=0$ and every quantity stops being a value of a fluid: the density, because $\rho_{\mathrm{num}}=0$ at every event and $\gamma$ has no value, so there is no rest volume to divide by; $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$, $\sigma_{Q,ij}$ by $1/m$; $\gamma$ and the rest frame; the three-velocity, whose limit is the unit speed with no frame to measure it; the four-factor word by $N=0$; the logarithm and generator ($\ln\varrho\to-\infty$ against a divergent rapidity); the inverse ($\tilde Q^{\natural}/N$ at $N=0$). The amplitude is not driven to zero by a path: it is forced into the kernel of a null symbol, the right ideal $\tilde\Pi_{\mathrm{id}}\mathbb{B}$ (with $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$, $\tilde\Pi_{\mathrm{id}}^{2}=\tilde\Pi_{\mathrm{id}}$, $N(\tilde\Pi_{\mathrm{id}})=0$, Euclidean size $\tfrac12$), every element of which has $N=0$.
 
 What survives is three data, none a density: a unit direction $\vec u$, an intensity $\lvert\varkappa\rvert^{2}$, and the sign of the energy —
 
 $$
-j_{\imath}=\frac{c}{2}\lvert\varkappa\rvert^{2}\bigl(1,\vec u\bigr),
+j_{\imath}=\frac12\lvert\varkappa\rvert^{2}\bigl(1,\vec u\bigr),
 $$
 
 a null current. A current has a direction and a flux and no state; a fluid has a state, a stress and a quantum potential, and none of those exists here. $\gamma$ and $\lvert\vec v\rvert$ do not belong among the corner's quantities: both are family one's, limits and not values. This is neither a failure of the reading nor a defect of the algebra: $\rho_{\mathrm{num}}$, $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and $m$, and at the corner $\varrho=0$ and $m=0$, so a quantity whose definition divides by either has no value there.
@@ -143,7 +145,7 @@ solves the massless first-order equation exactly because the symbol annihilates 
 | $N(\tilde\Xi(X))$ | $0$ at every event, forced by the kernel |
 | $\langle\tilde\Xi\rangle_{*}$ | $\tfrac12\lvert\varkappa\rvert^{2}$, constant |
 | $\rho_{\mathrm{num}}$ | $0$ |
-| $j_{0}$ | $\tfrac{c}{2}\lvert\varkappa\rvert^{2}$ |
+| $j_{0}$ | $\tfrac12\lvert\varkappa\rvert^{2}$ |
 | $\gamma$ | no value |
 | $\lvert\vec v\rvert$ | no value |
 
@@ -174,7 +176,7 @@ The value chart leaves $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$, the 
 ## Five-Sentence Summary
 
 1. The fluid chart fails on the value cone (codimension two) and the Fourier chart on the pole set (codimension one), and the mass is exactly the spacing between the label cone and the pole set, so at $\nu_m=0$ the two failures coincide.
-2. "Massless" names two families: a momentum whose frame degrades while its speed approaches $c$, and a field whose density is fixed while its quantum layer diverges as $1/m$ — with the Bohm force, a mass-free exception.
+2. "Massless" names two families: a momentum whose frame degrades while its speed approaches the unit, and a field whose density is fixed while its quantum layer diverges as $1/m$ — with the Bohm force, a mass-free exception.
 3. At $m=0$ the fluid stops: no word, no logarithm, no inverse, no density, and what remains is a null current carrying a direction, an intensity and an energy sign.
 4. The label chart fails like a projection — rank four of eight, kernel $\tilde\Pi_{\mathrm{id}}\mathbb{B}$, least-squares bound $1/(2\lvert k\rvert)$ — while the value chart fails at every event of the wave.
 5. The containment $N(\tilde\Pi_{\mathrm{id}}\tilde B)=0$ makes the two failures one factorisation, checked to $4.4\times10^{-16}$, and the corner holds a family of waves at one label per chirality, not one wave.

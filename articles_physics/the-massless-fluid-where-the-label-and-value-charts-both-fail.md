@@ -11,7 +11,7 @@ At every positive mass the fluid is fully defined. The four-factor word exists b
 
 At zero mass, on the label cone, the fluid description stops. The word has no value, the logarithm does not exist, the generator diverges, the inverse does not exist, and the density, the quantum potential and the stress are either zero or divergent there. **What remains is a direction, an intensity and the sign of the energy**: a null current, not a fluid. Calling that object a fluid at zero density is a manner of speaking, and the cone is not an inhabited state of the fluid.
 
-Between the two regimes the passage is a limit, and the limit can be counted. Two families are involved and they approach two different sets: a four-momentum, whose invariant mass $m^{2}c^{2}$ vanishes as its speed reaches $c$, and a field, whose density does not move while its quantum layer diverges as $1/m$. Both counts are made of values of a fluid that exists at that mass, which is what distinguishes this article's subject from a fluid on the cone.
+Between the two regimes the passage is a limit, and the limit can be counted. Two families are involved and they approach two different sets: a four-momentum, whose invariant mass $m^{2}$ vanishes as its speed reaches the unit, and a field, whose density does not move while its quantum layer diverges as $1/m$. Both counts are made of values of a fluid that exists at that mass, which is what distinguishes this article's subject from a fluid on the cone.
 
 What is proved here is that at $\nu_m=0$ the label's null cone and the pole set are one level set, and that the two charts' failures are one object because the kernel of a null symbol is a right ideal every element of which has zero norm. **The containment is the theorem; the approach is its physical reading; the absence of a fluid at the cone is its consequence.**
 
@@ -89,10 +89,10 @@ The last row is the point of the table. A label on the cone with a nonzero mass 
 | the family | family one: the four-momentum | family two: the field |
 | --- | --- | --- |
 | what is varied | $m$, at fixed energy $E$ | $m$, at fixed density and fixed shape |
-| the element | $\tilde P_\Phi$, with $\varrho=mc$ | $\tilde\Xi$, with $\varrho$ the field's own scale |
-| the set it approaches | the label cone, since $N(\tilde P_\Phi)=-m^{2}c^{2}\to0$ | none: $N(\tilde\Xi)$ does not contain $m$ |
-| $\rho_{\mathrm{num}}$ | $m^{2}c^{2}\to0$ | fixed by the field |
-| $\gamma=E/(mc^{2})$ | $\to\infty$ | $\to\infty$ |
+| the element | $\tilde P_\Phi$, with $\varrho=m$ | $\tilde\Xi$, with $\varrho$ the field's own scale |
+| the set it approaches | the label cone, since $N(\tilde P_\Phi)=-m^{2}\to0$ | none: $N(\tilde\Xi)$ does not contain $m$ |
+| $\rho_{\mathrm{num}}$ | $m^{2}\to0$ | fixed by the field |
+| $\gamma=E/m$ | $\to\infty$ | $\to\infty$ |
 | $Q_{\mathrm{qnt}}$ | $\propto1/m$ | $\propto1/m$ |
 | what the fluid loses | the rest frame | the quantum layer |
 
@@ -100,9 +100,9 @@ The field does not thin as its mass vanishes: $\rho_{\mathrm{num}}=\varrho^{2}$ 
 
 ### The Momentum's Approach, and the Frame That Pays
 
-Family one at fixed energy, with the momentum in units of $mc$ and the energy in units of $mc^2$. Every row is a momentum at the mass it names, and no row is a limit:
+Family one at fixed energy, with the momentum in units of $m$ and the energy in units of $m$. Every row is a momentum at the mass it names, and no row is a limit:
 
-| $m$ | $\lvert N(\tilde P_\Phi)\rvert=m^{2}$ | $1/\lvert N\rvert$ | $\gamma=E/m$ | $\lvert\vec v\rvert/c$ |
+| $m$ | $\lvert N(\tilde P_\Phi)\rvert=m^{2}$ | $1/\lvert N\rvert$ | $\gamma=E/m$ | $\lvert\vec v\rvert$ |
 | --- | --- | --- | --- | --- |
 | $1$ | $1$ | $1$ | $1$ | $0$ |
 | $0.3$ | $0.09$ | $11.111$ | $3.333$ | $0.953939$ |
@@ -111,14 +111,14 @@ Family one at fixed energy, with the momentum in units of $mc$ and the energy in
 
 The columns are one fact read four times: the invariant mass squared, its reciprocal, the frame factor that pays for it, and the speed that follows. The density of this family is not a number of anything: $\lvert N(\tilde P_\Phi)\rvert=m^{2}c^{2}$ is the invariant mass, and its vanishing is the statement that there is no rest frame, not that a medium has emptied.
 
-The speed rises from below and the rise is a square root. At fixed energy, $\lvert\vec v\rvert/c=\sqrt{1-m^{2}c^{4}/E^{2}}$, which is $0$ at $m=E/c^{2}$, $0.995$ at a tenth of it and $0.99995$ at a hundredth. The last decade of mass is the only one in which the speed is measurably below $c$, so the corner is not a place a massive momentum visits; it is a limit it recedes towards.
+The speed rises from below and the rise is a square root. At fixed energy, $\lvert\vec v\rvert=\sqrt{1-m^{2}/E^{2}}$, which is $0$ at $m=E$, $0.995$ at a tenth of it and $0.99995$ at a hundredth. The last decade of mass is the only one in which the speed is measurably below the unit speed, so the corner is not a place a massive momentum visits; it is a limit it recedes towards.
 
 ### The Field's Approach, and the Quantum Layer
 
 Family two holds the field fixed and varies the mass, and the mass appears in exactly one place: as $1/m$ in the quantum potential. Since $\Box_\Phi\varrho/\varrho$ is a functional of the shape alone,
 
 $$
-Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_\Phi\varrho}{\varrho}\ \propto\ \frac{1}{m},
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\varrho}{\varrho}\ \propto\ \frac{1}{m},
 \qquad
 p_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}\ \propto\ \frac{1}{m},
 $$
@@ -136,12 +136,14 @@ The third column is constant, and that constancy is the $1/m$ law. Halving the m
 The force is the exception, and it is the whole of the physics. The acceleration law is $\mathrm{d}\vec p/\mathrm{d}t=-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, and $\gamma^{-1}=m/E$ cancels the $1/m$:
 
 $$
-\frac{\mathrm{d}\vec p}{\mathrm{d}t}=\frac{h^{2}}{8\pi^{2}E}\,\vec\nabla_\Phi\Bigl(\frac{\Box_\Phi\varrho}{\varrho}\Bigr),
+\frac{\mathrm{d}\vec p}{\mathrm{d}t}=\frac{1}{8\pi^{2}E}\,\vec\nabla_\Phi\Bigl(\frac{\Box_\Phi\varrho}{\varrho}\Bigr),
 $$
 
 which contains no mass at all. At fixed energy the rate of momentum transfer is the same at every mass: **the Bohm potential diverges and the Bohm force does not.** A reader who quotes "$Q_{\mathrm{qnt}}$ diverges" as the statement that the guidance fails near the wall has quoted the potential and not the force.
 
-The velocity defect is the fastest divergence in the reading. Since $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}-2Q_{\mathrm{qnt}}/m$ and $Q_{\mathrm{qnt}}\propto1/m$, the defect grows as $1/m^{2}$: $-0.021$ at $2\pi\nu_m=1\ \mathrm{fm^{-1}}$, $-0.083$ at $2\ \mathrm{fm^{-1}}$ and $-0.333$ at $4\ \mathrm{fm^{-1}}$, a factor four for each halving. So the velocity is invertible only at a mode, and its departure from the unit is the quantity that fails first.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The velocity defect is the fastest divergence in the reading. Since $\langle\tilde V_\Phi\rangle_{\natural}=-1-2Q_{\mathrm{qnt}}/m$ and $Q_{\mathrm{qnt}}\propto1/m$, the defect grows as $1/m^{2}$: $-0.021$ at $2\pi\nu_m=4.05\times10^{-20}$, $-0.083$ at $8.10\times10^{-20}$ and $-0.333$ at $1.62\times10^{-19}$, a factor four for each halving. So the velocity is invertible only at a mode, and its departure from the unit is the quantity that fails first.
 
 ### What the Approach Does, Said in Fluid Words
 
@@ -159,8 +161,8 @@ Set $m=0$ and every quantity above stops being a value of a fluid. Each item, an
 | --- | --- |
 | the density as a fluid density | $\rho_{\mathrm{num}}=0$ at every event, and $\gamma$ has no value, so there is no rest volume to divide by |
 | $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$, $\sigma_{Q,ij}$ | $1/m$ against a fixed field |
-| $\gamma$, and with it the rest frame | $E/(mc^{2})$ at $m=0$ |
-| the three-velocity | its limit is $c$, and there is no frame in which to measure it |
+| $\gamma$, and with it the rest frame | $E/m$ at $m=0$ |
+| the three-velocity | its limit is the unit speed, and there is no frame in which to measure it |
 | the four-factor word | $N=0$ |
 | the logarithm and the generator | $\ln\varrho\to-\infty$ against a divergent rapidity |
 | the inverse | $\tilde Q^{\natural}/N$ at $N=0$ |
@@ -170,7 +172,7 @@ At $m=0$ the amplitude is not driven to zero by a path: it is forced into the ke
 What survives is three data and none of them is a density: a unit direction $\vec u$, an intensity $\lvert\varkappa\rvert^{2}$, and the sign of the energy. That is the data of a current,
 
 $$
-j_{\imath}=\frac{c}{2}\lvert\varkappa\rvert^{2}\bigl(1,\vec u\bigr),
+j_{\imath}=\frac12\lvert\varkappa\rvert^{2}\bigl(1,\vec u\bigr),
 $$
 
 so the object at the corner is a null current, and the word "fluid" is a shorthand that stops being true at $m=0$. A current has a direction and a flux and no state; a fluid has a state, a stress and a quantum potential, and none of those exists here.
@@ -353,7 +355,7 @@ The two failures are level sets of one function $\nu_m^{2}$ apart. The fluid cha
 
 At that value the two failures are one factorisation. The null symbol's kernel is $\tilde\Pi_{\mathrm{id}}\mathbb{B}$, and because $N$ is multiplicative and $N(\tilde\Pi_{\mathrm{id}})=0$, every element of the kernel is on the value cone: the set the label chart keeps is inside the set the value chart refuses. Verified to $4.4\times10^{-16}$ on a hundred random multiples, and proved in one line.
 
-The wave carries a current and has no density. $N(\tilde\Xi)=0$ and $\langle\tilde\Xi\rangle_{*}=\tfrac12\lvert\varkappa\rvert^{2}$ at every event, so $\rho_{\mathrm{num}}=0$ and $j_0=\tfrac{c}{2}\lvert\varkappa\rvert^{2}$: the corner is the place where article one's two numbers separate completely while the current stays finite.
+The wave carries a current and has no density. $N(\tilde\Xi)=0$ and $\langle\tilde\Xi\rangle_{*}=\tfrac12\lvert\varkappa\rvert^{2}$ at every event, so $\rho_{\mathrm{num}}=0$ and $j_0=\tfrac12\lvert\varkappa\rvert^{2}$: the corner is the place where article one's two numbers separate completely while the current stays finite.
 
 "One wave" is one label, two helicities and a four-real-dimensional family. Each null label annihilates exactly one idempotent and the mirror label the mirror one, so helicity is locked to momentum by a rank count. And the wave is the null wave, not the one-sided one, since that word is already the Dirac chiral pair's.
 
@@ -377,9 +379,9 @@ The label chart's failure is a projection and not a divergence. Its least-square
 | $\varkappa$ | the complex amplitude of the null wave |
 | $\vec u$ | the unit direction of the null momentum, $-\vec u_p$; the only spatial axis used, named so that every statement rotates |
 | $\vec u_p=2\pi\vec\nu_\Phi/\lvert2\pi\vec\nu_\Phi\rvert$ | the direction of the momentum |
-| $\gamma=E/(mc^{2})$ | the time-dilation factor; finite at $m>0$, absent at the cone |
-| $j_{\imath}$ | the current; $\tfrac{c}{2}\lvert\varkappa\rvert^{2}(1,\vec u)$ at the corner |
-| $\rho_{\mathrm{num}}=\lvert N\rvert$ | the proper density, the invariant length over $c$ |
+| $\gamma=E/m$ | the time-dilation factor; finite at $m>0$, absent at the cone |
+| $j_{\imath}$ | the current; $\tfrac12\lvert\varkappa\rvert^{2}(1,\vec u)$ at the corner |
+| $\rho_{\mathrm{num}}=\lvert N\rvert$ | the proper density, the invariant length |
 | $j_0=c\langle\tilde\Xi\rangle_{*}$ | the current's time component |
 
 ## Appendix: The Algebra
