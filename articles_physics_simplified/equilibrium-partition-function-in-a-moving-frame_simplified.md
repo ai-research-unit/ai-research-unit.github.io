@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/equilibrium-partition-function-in-a-moving-frame.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The partition function of an equilibrium state does not change when the state is boosted — $Z$ is the trace of an operator whose exponent is a Lorentz scalar, and a scalar is the same number in every frame — but the thermal element in that exponent is an element with a direction, and a boost tilts the direction without changing the norm, so that the temperature a boosted observer reads is $T_{\mathrm{obs}}=T/\gamma$ ($\gamma$ the Lorentz factor, $T$ the rest-frame temperature) while $Z$, $F$ and the total entropy stay invariant.
 
 ## The Load-Bearing Ideas
@@ -38,13 +40,13 @@ The norm is unchanged by the boost, and that is the whole of the statement that 
 With $p_{\Phi,\jmath}=m\tilde V_{\Phi,\jmath}$ the flow momentum, the thermal exponent is
 
 $$
--\frac{2\pi}{h}\beta_{\Phi,\jmath}p_{\Phi,\jmath}=-\frac{\beta}{c\frac{h}{2\pi}}m\langle\tilde V_{\Phi}\rangle_{\natural}=-\frac{\beta}{c\frac{h}{2\pi}}m(-c^{2})=\beta\nu_m=\beta\,2\pi\nu_m,
+-2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}=-\frac{2\pi\beta}{c}m\langle\tilde V_{\Phi}\rangle_{\natural}=-\frac{2\pi\beta}{c}m(-c^{2})=\beta\nu_m=\beta\,2\pi\nu_m,
 $$
 
 independent of $\gamma$ and of $\vec v$ — the statement that the thermal weight of a state is the same in every frame. The cancellation is not an accident of the algebra but the content of the statement: a boost rotates both the thermal element and the momentum element the same way, so their contraction is invariant. Read in the rest frame it is $+\beta\,2\pi\nu_m$, the imaginary-time circumference measured in units of one radian of the mass phase $1/(2\pi\nu_m)$. Read in the moving frame it splits into two physical pieces,
 
 $$
--\frac{2\pi}{h}\beta_{\Phi,\jmath}p_{\Phi,\jmath}=\frac{2\pi\beta\gamma}{h}\Bigl(\frac{E}{c}-\vec\beta_{\mathrm{vel}}\cdot\vec p\Bigr),
+-2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}=2\pi\beta\gamma\Bigl(\frac{E}{c}-\vec\beta_{\mathrm{vel}}\cdot\vec p\Bigr),
 $$
 
 the second term a chemical potential for momentum: the thermal weight favours momenta moving with the fluid, with coefficient $\beta\gamma\beta_{\mathrm{vel},k}$; it vanishes on the flow's own momentum only when combined with the first term, and that cancellation is the invariance — the standard reading of a boost as a momentum chemical potential, quoted. On that momentum $E=\gamma mc^{2}$, $\vec p=\gamma m\vec v$ and the bracket is $\gamma mc(1-\beta_{\mathrm{vel}}^{2})=mc/\gamma$.
@@ -52,7 +54,7 @@ the second term a chemical potential for momentum: the thermal weight favours mo
 Hence the article's main result, a negative one:
 
 $$
-Z=2\,\mathrm{Sc}\Bigl(\exp\Bigl(-\frac{2\pi}{h}\beta_{\Phi,\jmath}p_{\Phi,\jmath}\Bigr)\Bigr)=Z(\beta,\vec\beta_{\mathrm{vel}})=Z(\beta,\vec 0)=2\,\mathrm{Sc}\bigl(\exp(-\beta\,2\pi\nu_m)\bigr),
+Z=2\,\mathrm{Sc}\Bigl(\exp\Bigl(-2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}\Bigr)\Bigr)=Z(\beta,\vec\beta_{\mathrm{vel}})=Z(\beta,\vec 0)=2\,\mathrm{Sc}\bigl(\exp(-\beta\,2\pi\nu_m)\bigr),
 $$
 
 the moving frame does not have its own partition function. Why the trace cannot see the boost, in one sentence: a trace is a sum over states of a scalar weight, a boost relabels the states unitarily, and a sum over a complete set is invariant under a unitary relabelling — the partition function is frame-independent for the same reason the dimension of a Hilbert space is. At $\vec\beta_{\mathrm{vel}}=0$, $\gamma=1$ the rest-frame article is recovered exactly, the check that the boost has been inserted and nothing else; the article adds one parameter $\vec\beta_{\mathrm{vel}}$ and one structural fact, that the thermal element is an element with a direction.
@@ -69,13 +71,13 @@ $$
 
 the product's invariance the check that the two statements are one: a period and a temperature cannot both change unless their product stays fixed. The reading: $\beta$ is a length along the imaginary-time direction and the direction is an element; an observer in relative motion resolves it into temporal and spatial components, the temporal one being what the observer's clock measures as the period — the same time dilation that lengthens any interval — so the observer reads a *longer* period and hence a *lower* temperature. The alternative reading, in which a moving body is hotter by $\gamma$, comes from boosting the exchanged heat rather than the period; the corpus adopts the period reading because $\beta$ is defined as a period, and the article says so once rather than arguing it. The limits are right: at $\beta_{\mathrm{vel}}\to0$ the factor is one; at $\beta_{\mathrm{vel}}\to1$ the observed temperature goes to zero, the ultra-relativistic observer seeing the thermal circle stretched without bound; no frame gives a negative temperature or zero period, so the map is a bijection on the physical range.
 
-The table with the rest-frame temperature fixed at $300\,\mathrm{K}$, $w_{\mathrm{fl}}=3p_{\mathrm{th}}$ at rest ($w_{\mathrm{fl}}$ the enthalpy density, $p_{\mathrm{th}}$ the pressure, $s_{\mathrm{ent}}$ the entropy density) and $\beta=1$ as the unit:
+The table with the rest-frame temperature fixed at $8.447\times10^{-31}$, $w_{\mathrm{fl}}=3p_{\mathrm{th}}$ at rest ($w_{\mathrm{fl}}$ the enthalpy density, $p_{\mathrm{th}}$ the pressure, $s_{\mathrm{ent}}$ the entropy density) and $\beta=1$ as the unit:
 
 | $\beta_{\mathrm{vel}}$ | $\gamma$ | $T_{\mathrm{obs}}$ | $T_{\mathrm{obs}}/T$ | $w_{\mathrm{fl}}/w_{\mathrm{fl,rest}}$ | $s_{\mathrm{ent}}/s_{\mathrm{ent,rest}}$ | $\beta_{\mathrm{obs}}T_{\mathrm{obs}}$ |
 |---|---|---|---|---|---|---|
-| $0.6000$ | $1.250\,000\,000\,000$ | $240.000\,000\,000\,0$ | $0.800\,000\,000\,000$ | $1.750\,000\,000$ | $1.250\,000\,000$ | $300.000\,000\,000\,000$ |
-| $0.8000$ | $1.666\,666\,666\,667$ | $180.000\,000\,000\,0$ | $0.600\,000\,000\,000$ | $3.370\,370\,370$ | $1.666\,666\,667$ | $300.000\,000\,000\,000$ |
-| $0.979\,795\,897$ | $5.000\,000\,000\,000$ | $60.000\,000\,000\,00$ | $0.200\,000\,000\,000$ | $33.000\,000\,00$ | $5.000\,000\,000$ | $300.000\,000\,000\,000$ |
+| $0.6000$ | $1.250\,000\,000\,000$ | $6.758\times10^{-31}$ | $0.800\,000\,000\,000$ | $1.750\,000\,000$ | $1.250\,000\,000$ | $8.447\times10^{-31}$ |
+| $0.8000$ | $1.666\,666\,666\,667$ | $5.068\times10^{-31}$ | $0.600\,000\,000\,000$ | $3.370\,370\,370$ | $1.666\,666\,667$ | $8.447\times10^{-31}$ |
+| $0.979\,795\,897$ | $5.000\,000\,000\,000$ | $1.690\times10^{-30}$ | $0.200\,000\,000\,000$ | $33.000\,000\,00$ | $5.000\,000\,000$ | $8.447\times10^{-31}$ |
 
 The last column is constant to twelve decimal places, and it is the check: the entropy density grows by $\gamma$, the energy density by $(w_{\mathrm{fl}}+p_{\mathrm{th}})\gamma^{2}-p_{\mathrm{th}}$ divided by $w_{\mathrm{fl}}$, and the temperature falls by $\gamma$; only the product is invariant, and it is invariant identically because $\beta\propto1/T$. The split was checked to fifteen digits at all three velocities: the bracket $\gamma mc(1-\beta_{\mathrm{vel}}^{2})=mc/\gamma$ to fifteen digits, so $\beta\gamma\,mc/\gamma=\beta mc$ the same at all three; a check of the split and not of the norm.
 
@@ -91,7 +93,7 @@ the pressure a scalar under a boost along the flow — a boost along the flow le
 
 Entropy density carries one factor of $\gamma$, the total entropy being a scalar: $s_{\mathrm{ent}}=\gamma s_{\mathrm{ent,rest}}$, $S=\int d^{3}r\,s_{\mathrm{ent}}$ — the density grows by $\gamma$ and the volume contracts by $1/\gamma$, and the two cancel, which is why the second law can be stated in any frame.
 
-Free energy is a scalar because $Z$ and $\beta$ are: with $F=-k_BT\log Z=-(\frac{h}{2\pi\beta})\log Z$,
+Free energy is a scalar because $Z$ and $\beta$ are: with $F=-k_BT\log Z=-(\frac{1}{2\pi\beta})\log Z$,
 
 $$
 F_{\mathrm{obs}}=F_{\mathrm{rest}}=-p_{\mathrm{th}}V_0,
