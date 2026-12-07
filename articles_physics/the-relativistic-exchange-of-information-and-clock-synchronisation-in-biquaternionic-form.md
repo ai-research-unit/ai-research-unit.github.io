@@ -267,7 +267,9 @@ $$
 \delta r'_t = \frac{\gamma\,\beta\,\delta x_2}{c} = \frac{\gamma\,v_b\,\delta x_2}{c^2}.
 $$
 
-The two events are not simultaneous in $S$: their time separation is proportional to their spatial separation in $S_2$. A direct rotor computation in the coefficient representation reproduces this value for $\beta = 0.3, 0.6, -0.8$ and both signs of $\delta x_2$, so the sign convention of the boost is fixed consistently with the Doppler article. In SI units, two clocks one metre apart in a frame moving at $\beta = 0.6$ are desynchronised, as seen from the frame at rest, by $\gamma v_b/c^2 \cdot 1\,\mathrm{m} \approx 2.5\times10^{-9}\,\mathrm{s}$.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The two events are not simultaneous in $S$: their time separation is proportional to their spatial separation in $S_2$. A direct rotor computation in the coefficient representation reproduces this value for $\beta = 0.3, 0.6, -0.8$ and both signs of $\delta x_2$, so the sign convention of the boost is fixed consistently with the Doppler article. Two clocks $2.4683\times10^{34}$ apart in a frame moving at $\beta = 0.6$ are desynchronised, as seen from the frame at rest, by $\gamma v_b\,L/c^2 \approx 1.8500\times10^{34}$.
 
 ### What the Desynchronisation Means
 
@@ -321,7 +323,7 @@ $$
 = \frac{4\,\vec\Omega\cdot\vec A}{c^2},
 $$
 
-where $\vec A = \pi R^2\,\vec u_{\mathrm s}$ is the vector area of the loop. For $R = 1\,\mathrm{m}$ and $\Omega = 1\,\mathrm{rad\,s^{-1}}$ direct evaluation gives $\delta r'_t \approx 1.398\times10^{-16}\,\mathrm{s}$, corresponding to an optical phase $2\pi c\,\delta r'_t/\lambda \approx 0.416\,\mathrm{rad}$ at $\lambda = 6.328\times10^{-7}\,\mathrm{m}$; the first-order formula reproduces the exact round-trip difference to better than one part in $10^{7}$, the residual being floating-point cancellation in the difference of the two nearly equal times.
+where $\vec A = \pi R^2\,\vec u_{\mathrm s}$ is the vector area of the loop. For $R = 2.4683\times10^{34}$ and $\Omega = 1.3514\times10^{-43}$ direct evaluation gives $\delta r'_t \approx 1.0345\times10^{27}$, corresponding to an optical phase $2\pi c\,\delta r'_t/\lambda \approx 0.416$ at $\lambda = 1.5619\times10^{28}$; the first-order formula reproduces the exact round-trip difference to better than one part in $10^{7}$, the residual being floating-point cancellation in the difference of the two nearly equal times.
 
 The consequence for clock synchronisation is immediate. Take a ring of clocks around the loop and synchronise each neighbouring pair by the Einstein rule, going once around in one direction; then the closure of the chain disagrees with the initial clock by $\delta r'_t$, and synchronising in the opposite direction gives the opposite disagreement. There is no assignment of clock readings that is Einstein-synchronised around both directions at once, so **Einstein synchronisation on a rotating platform is not transitive**. The exchange of information is perfectly well defined for every pair, and the round-trip times are measurable; what fails is the global conversion of the round-trip data into a single-valued time coordinate. On a rotating platform the failure is physical and not merely a convention, because the two directions are physically distinguishable by the interference of the two beams. The effect is the standard Sagnac effect, and its relativistic treatment is cited below.
 
