@@ -715,8 +715,10 @@ because it was force-added. A report that exists on one disk is not an audit tra
 
 ### H. The order, and the check that the queue is moving
 
-1. A, band by band — S is closed and so are the class-A singletons, so the 24 two-to-five-unit pairs come first.
-2. D3, then D1, then D2 — the internal queue, cheapest class first. 3. B, band by band, $\hbar$ first inside each pair.
+1. A, band by band — S is closed and so are the class-A singletons, so the **10** remaining two-to-five-unit pairs
+   come first.
+2. D3, then D1, then D2 — the internal queue, cheapest class first.
+3. B, band by band, $\hbar$ first inside each pair.
 4. C, after the one probe. There is no step 5: nothing waits on a decision.
 
 **Inside every pair, and before its commit: the constant read.** The sweep cannot see $c$, $G$, $h$, $k_B$ or
