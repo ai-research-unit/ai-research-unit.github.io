@@ -257,6 +257,16 @@ def sweep(path):
             continue
         if re.fullmatch(r"\s*[A-Za-z]\s*", inner) and text[max(0, off - 2):off] in ("_{", "^{"):
             continue
+        # A multi-letter word in a subscript names the quantity, not the unit:
+        # t_{\mathrm{dyn}} is the dynamical time (not a dyne), r_{\mathrm{rad}}
+        # the radiative radius (not radians), \mu_{\mathrm{mol}} the molecular
+        # weight (not a mole).  Review, not hard: E_{\mathrm{GeV}} does name a
+        # unit, and there the subscript is the ratio already.
+        if (len(inner.strip()) > 1 and text[max(0, off - 2):off] in ("_{", "^{")
+                and unit_content(inner)):
+            ln = line_of(text, off)
+            add(ln, "mixed", "subscript label " + inner.strip() + "  |  " + lines[ln - 1], hard=False)
+            continue
         # A single letter followed by "(" is a function or kernel name: \mathrm{K}(X,Y).
         if re.fullmatch(r"\s*[A-Za-z]\s*", inner) and text[end:end + 1] == "(":
             continue

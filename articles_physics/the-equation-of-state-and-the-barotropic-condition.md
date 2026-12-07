@@ -70,7 +70,9 @@ Write the polytropic law as $p_{\mathrm{th}}=\kappa\rho_{\mathrm{mass}}^{\gamma}
 | Degenerate electron gas, non-relativistic | $5/3$ | $\kappa\rho_{\mathrm{mass}}^{5/3}$ | $\frac53\kappa\rho_{\mathrm{mass}}^{2/3}$ |
 | Quadratic law | $2$ | $\kappa\rho_{\mathrm{mass}}^{2}$ | $2\kappa\rho_{\mathrm{mass}}$ |
 
-The isothermal case is the one with a constant sound speed. A gas held at one temperature has $p_{\mathrm{th}}=\rho_{\mathrm{mass}}k_BT/(\mu_{\mathrm{mol}}m_u)$ with $\mu_{\mathrm{mol}}$ the molar mass in atomic units, so $\gamma=1$ and $c_{\mathrm{s}}^{2}=k_BT/(\mu_{\mathrm{mol}}m_u)$. The constant sound speed is what makes the linear wave equation exact for small disturbances, and the later article returns to it.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The isothermal case is the one with a constant sound speed. A gas held at one temperature has $p_{\mathrm{th}}=\rho_{\mathrm{mass}}T/(\mu_{\mathrm{mol}}\times3.04\times10^{-20})$ with $\mu_{\mathrm{mol}}$ the mean molecular weight, so $\gamma=1$ and $c_{\mathrm{s}}^{2}=T/(\mu_{\mathrm{mol}}\times3.04\times10^{-20})$. The constant sound speed is what makes the linear wave equation exact for small disturbances, and the later article returns to it.
 
 Degeneracy pressure in a dense core has $\gamma=5/3$ when the electrons are non-relativistic and $\gamma=4/3$ when they are ultra-relativistic, and the two exponents give the Chandrasekhar mass its value: the star is stable at $5/3$ and marginal at $4/3$. The pressure is barotropic to excellent accuracy because the temperature is negligible against the degeneracy energy, so the entropy does not enter.
 
@@ -148,8 +150,8 @@ The ladder from five data to two has two rungs, and neither condition implies th
 | $c_{\mathrm{s}}^{2}=(\partial p_{\mathrm{th}}/\partial\rho_{\mathrm{mass}})_{s_{\mathrm{spc}}}$ | Square of the sound speed |
 | $\kappa$ | Polytropic constant |
 | $\gamma$ | Polytropic exponent |
-| $\mu_{\mathrm{mol}}$ | Molar mass in atomic units |
-| $m_u$ | Atomic mass constant |
+| $\mu_{\mathrm{mol}}$ | Mean molecular weight, the mass per particle in units of $3.04\times10^{-20}$ |
+| $3.04\times10^{-20}$ | The atomic mass, in Planck masses |
 | $T$ | Temperature |
 | $\vec\omega_{\mathrm{vrt}}$ | Vorticity, the curl of the velocity |
 | $Q_{\mathrm{kor}}$ | Second-gradient term; the Korteweg term of the map's image |
