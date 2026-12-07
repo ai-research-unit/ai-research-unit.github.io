@@ -1,5 +1,9 @@
 # __Vacuum Value Normalization: Energy, Mass, Wave Number, Length and Time__
 
+<!-- migration: dimensions — this note is the record of the scheme it argues against. Every display is a
+ratio; the prose names the constants the older writing carried ($c$, $h$, $G$, $\epsilon_0$) and quotes its
+equalities ($E=mc^{2}$, $\nu=E/(c\,h)$, $\tau=h/E$) because that quotation is the note's subject. -->
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Status: superseded, converted, and kept as the record of its own argument.** The corpus's convention is the Original
@@ -118,16 +122,16 @@ and the five readings are that number and its reciprocal.
 with no free choice:
 
 $$
-E_{\mathrm{vev}}=m_{\mathrm{vev}}\,c^{2},\qquad
-\nu_{\mathrm{vev}}=\frac{E_{\mathrm{vev}}}{c\,h},\qquad
+E_{\mathrm{vev}}=m_{\mathrm{vev}},\qquad
+\nu_{\mathrm{vev}}=\frac{E_{\mathrm{vev}}}{h},\qquad
 \lambda_{\mathrm{vev}}=\frac{1}{\nu_{\mathrm{vev}}},\qquad
-\tau_{\mathrm{vev}}=\frac{h}{E_{\mathrm{vev}}}=\frac{\lambda_{\mathrm{vev}}}{c}.
+\tau_{\mathrm{vev}}=\frac{h}{E_{\mathrm{vev}}}=\lambda_{\mathrm{vev}}.
 $$
 
-The product $c\,h$ was the one that turned an energy into a wave number, and $h$ the one that turned an energy into a
-period. Both are one, so the first two read $E=m$ and $\nu=E$; the third is the reciprocal; and the fourth is
-$\tau=\lambda$, which is what $c=1$ says about a length and a duration. **Four conversions became two statements and
-one inversion, and the inversion was always the only physics in the list.**
+The older writing carried a squared speed on the first, a speed times $h$ on the second and a speed under the fourth.
+Both the speed and $h$ are one, so the display is what it is: the first two read $E=m$ and $\nu=E$; the third is the
+reciprocal; and the fourth is $\tau=\lambda$, which is what $c=1$ says about a length and a duration. **Four
+conversions became two statements and one inversion, and the inversion was always the only physics in the list.**
 
 **The five anchors, once.**
 
@@ -164,15 +168,15 @@ an instrument of that kind returns.
   inversion and not by a factor.**
 - The **length** is $1/v$, one turn of that phase, about one part in $170$ of a proton radius.
 - The **time** is $1/v$, one turn of that phase in time: the period of the clock the anchor keeps, and the duration
-  light takes to cross the anchor's length, $\lambda_{\mathrm{vev}}/c$. One radian of it,
+  light takes to cross the anchor's length, $\lambda_{\mathrm{vev}}$, the length itself. One radian of it,
   $\tau_{\mathrm{vev}}/(2\pi)=1.979\times10^{16}$, is the time of one radian of the phase, and it is written as the
   quotient it is and never as a symbol of its own, as the radian length is.
 
 **The phase is the physical content of the last three.** A wave number is a rate of phase per unit length: the phase of
 a mode is $2\pi\nu x$, so $\nu$ counts turns per unit length and $\lambda=1/\nu$ is the distance of one turn. The time
-is the same count in the other variable: the phase is $2\pi f_{\mathrm{frq}}t$ with $f_{\mathrm{frq}}=c\,\nu$ the
-frequency, so $\tau=1/f_{\mathrm{frq}}=\lambda/c$ is the duration of one turn, and the length and the time anchors
-differ by the one factor $c$, which is one. A heavy particle turns quickly and has a short turn; a light particle turns
+is the same count in the other variable: the phase is $2\pi f_{\mathrm{frq}}t$ with $f_{\mathrm{frq}}=\nu$ the
+frequency, so $\tau=1/f_{\mathrm{frq}}=\lambda$ is the duration of one turn, and the length and the time anchors
+differ by the one factor the older writing put between them, the speed, which is one. A heavy particle turns quickly and has a short turn; a light particle turns
 slowly and has a long one. That is the whole of the reason the mass and the length run in opposite directions, and it is
 why the length ratio of §*The Length Inverts* is the reciprocal of the mass ratio.
 
@@ -294,8 +298,8 @@ class of error where a dimensionally inhomogeneous sum is printed and read as a 
 **The inversion is the one trap.** Because $\lambda=1/\nu$, the length ratio is the reciprocal of the mass ratio, so
 the heaviest particle has the smallest length ratio and the largest mass ratio. A reader who takes
 $\lambda_i/\lambda_{\mathrm{vev}}$ for a mass ratio gets the hierarchy upside down. The time ratio is the length ratio
-and not the mass ratio, $\tau_i/\tau_{\mathrm{vev}}=\lambda_i/\lambda_{\mathrm{vev}}$, because $\tau=\lambda/c$ and the
-one factor $c$ is the whole of the difference — and it is one, so the trap is set twice and sprung once.
+and not the mass ratio, $\tau_i/\tau_{\mathrm{vev}}=\lambda_i/\lambda_{\mathrm{vev}}$, because $\tau=\lambda$ and the
+one factor the older writing inserted is the whole of the difference — and it is one, so the trap is set twice and sprung once.
 
 **The numbers, checked against the corpus.** The electron's wave-number ratio is $2.0754\times10^{-6}$, so its wave
 number is $1.6697\times10^{-23}$, the value the corpus carries in

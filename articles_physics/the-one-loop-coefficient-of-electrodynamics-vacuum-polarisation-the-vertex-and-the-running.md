@@ -163,7 +163,7 @@ $Z_2$, and $F_2(0)$ is tied to nothing and is a pure prediction.
 one-loop coefficient's most precise test, and the measured value agrees to twelve digits after the two- and
 three-loop terms are added. The one-loop term alone is $0.116$ per cent of the moment; the two-loop term is
 $-0.328\,478\,965(\alpha/\pi)^{2}$, smaller by a factor $\alpha/\pi\approx2.3\times10^{-3}$, and the three-loop term
-smaller again. The coefficient $1/(2mc)$ in front of the second structure is the same one that fixes $g=2$ at tree
+smaller again. The coefficient $1/(2m)$ in front of the second structure is the same one that fixes $g=2$ at tree
 level and is untouched by the renormalisation; the Ward identity $q_\mu\Gamma^{\mu}=0$ forces the divergent part onto
 the first structure, so nothing divergent reaches the second and the anomaly is finite with no counterterm of its own.
 
@@ -181,8 +181,8 @@ $\ln(m/\mu_{\mathrm{IR}})$ and diverges as $\mu_{\mathrm{IR}}\to0$, so only the 
 
 $$
 \bar w_2\big(c_{\imath}w\big)
-=\underbrace{\frac{(p+p_2)_{\imath}}{2mc}\,\bar w_2 w}_{\text{convection}}
-+\underbrace{\frac{i}{2mc}\sum_{\jmath\neq\imath}\varepsilon_{\jmath}q_{\jmath}\;\bar w_2\big(\mathcal G_{\imath\jmath}w\big)}_{\text{bivector}} ,
+=\underbrace{\frac{(p+p_2)_{\imath}}{2m}\,\bar w_2 w}_{\text{convection}}
++\underbrace{\frac{i}{2m}\sum_{\jmath\neq\imath}\varepsilon_{\jmath}q_{\jmath}\;\bar w_2\big(\mathcal G_{\imath\jmath}w\big)}_{\text{bivector}} ,
 $$
 
 and **there is no third term**: the momentum sum multiplies the central direction and is what the charge multiplies, the momentum difference multiplies a bivector and is what the moment multiplies. The split is a property of the product of two directions and not an approximation.

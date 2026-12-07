@@ -1,5 +1,9 @@
 # __The Local Thermal State of a Fluid__
 
+<!-- migration: dimensions — this article carries a varying local speed $c(x)$ (the Tolman relation
+$T(x)\,c(x)=\mathrm{const}$). The speed is a field, not the constant; the corpus rule $c=1$ holds at every
+point where $c(x)=1$ and the norm is then $-1$. -->
+
 ----> <a href="../articles_physics_simplified/the-local-thermal-state-of-a-fluid_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -79,7 +83,7 @@ $$
 
 The metric is $\delta_{\imath\jmath}$ and the index labels a direction; it is not a tensor slot, because the element is not a tensor and the algebra's product is not a tensor product. A raised index would be a category error and not a notational preference, and the corpus's frame-and-metric rules say so in the third rule.
 
-The normalisation is the corpus's $-c^{2}$ and not $-1$. The velocity element is dimensionless in the sense that its norm is a squared speed; the corpus does not set $c=1$, so the norm is $-c^{2}$ and the components carry the speed explicitly. A reader who divides by $c$ everywhere gets the same physics with different letters, and the letters in this article are the ones the neighbouring articles use.
+The normalisation is written $-c^{2}$ and not $-1$, and this is the article's one departure from the corpus rule. The velocity element is dimensionless in the sense that its norm is a squared speed; the speed here is a **function of the point**, $c(x)$, the local speed that the thermal state is read against, so the norm keeps it explicitly. In vacuum it is one and the norm is $-1$. A reader who divides by $c$ everywhere gets the same physics with different letters, and the letters in this article are the ones the neighbouring articles use.
 
 ### The three projections, with low indices
 

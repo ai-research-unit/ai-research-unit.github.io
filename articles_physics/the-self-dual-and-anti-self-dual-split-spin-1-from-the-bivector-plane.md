@@ -24,7 +24,7 @@ $$
 \tilde{F} = (\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi} - \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}\right) = i\vec E - \vec B,
 $$
 
-with $\vec H$ the magnetic field and $\vec B = \mu\vec H$ the magnetic induction. The fields here are vacuum fields, $\epsilon=\mu=1$, so $c=1$; the medium form of the same display, $i\vec E-c\vec B$, is on the companion field-strength article, and every $c$ below is $1$. The normalization of the potential is the one for which the two expressions for $\tilde{F}$ in the display agree, a constant multiple of $\tilde{A}_{\Phi}$ being absorbed in it; the field strength itself is fixed unambiguously by the tensor formula $F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\partial R_{\jmath} A_{\imath}$, as the companion field-strength article records. The Lorentz rotor acts by conjugation, $\tilde{Q}\mapsto\tilde{U}_{\mathrm{lor}}\tilde{Q}\tilde{U}_{\mathrm{lor}}^{*}$, and the material interval is $\langle\tilde Q\rangle_\natural$ with $Q_t=i q'_t$.
+with $\vec H$ the magnetic field and $\vec B = \mu\vec H$ the magnetic induction. The fields here are vacuum fields, $\epsilon=\mu=1$, so the speed is one and does not appear; the medium form of the same display, with the medium's speed in front of the magnetic field, is on the companion field-strength article. The normalization of the potential is the one for which the two expressions for $\tilde{F}$ in the display agree, a constant multiple of $\tilde{A}_{\Phi}$ being absorbed in it; the field strength itself is fixed unambiguously by the tensor formula $F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\partial R_{\jmath} A_{\imath}$, as the companion field-strength article records. The Lorentz rotor acts by conjugation, $\tilde{Q}\mapsto\tilde{U}_{\mathrm{lor}}\tilde{Q}\tilde{U}_{\mathrm{lor}}^{*}$, and the material interval is $\langle\tilde Q\rangle_\natural$ with $Q_t=i q'_t$.
 
 The companion articles, and what each supplies, are the following.
 
@@ -284,7 +284,7 @@ $$
 \vec N \mapsto \exp(-i\theta_{\mathrm{dua}})\,\vec N,
 $$
 
-and at $\theta_{\mathrm{dua}} = \pi/2$ it is the classical electric–magnetic duality. On the biquaternion side the rotation is multiplication of the field strength by a central phase, $\tilde{F}\mapsto \exp(-i\theta_{\mathrm{dua}})\tilde{F}$, and it acts on the two halves by opposite phases: because $\star = -i$ on the self-dual coordinate and $+i$ on the anti-self-dual one, the two acquire the phases $\exp(-i\theta_{\mathrm{dua}})$ and $\exp(+i\theta_{\mathrm{dua}})$ respectively, so each half is carried into itself while the relative phase between them runs through the circle. The invariants of the field are the two scalars of the companion articles, $I_1 = \vec E^2 - c^2\vec B^2$ and $I_2 = \vec E\cdot\vec B$, which are the real and imaginary parts of $\vec N\cdot\vec N = I_1 + 2ic\,I_2$; under the duality rotation they mix, $I_1\mapsto I_1\cos2\theta_{\mathrm{dua}}+2cI_2\sin2\theta_{\mathrm{dua}}$ and $2cI_2\mapsto 2cI_2\cos2\theta_{\mathrm{dua}}-I_1\sin2\theta_{\mathrm{dua}}$, so that the modulus $I_1^2 + 4c^2I_2^2$ is invariant under duality while each of $I_1$ and $I_2$ separately is not.
+and at $\theta_{\mathrm{dua}} = \pi/2$ it is the classical electric–magnetic duality. On the biquaternion side the rotation is multiplication of the field strength by a central phase, $\tilde{F}\mapsto \exp(-i\theta_{\mathrm{dua}})\tilde{F}$, and it acts on the two halves by opposite phases: because $\star = -i$ on the self-dual coordinate and $+i$ on the anti-self-dual one, the two acquire the phases $\exp(-i\theta_{\mathrm{dua}})$ and $\exp(+i\theta_{\mathrm{dua}})$ respectively, so each half is carried into itself while the relative phase between them runs through the circle. The invariants of the field are the two scalars of the companion articles, $I_1 = \vec E^2 - \vec B^2$ and $I_2 = \vec E\cdot\vec B$, which are the real and imaginary parts of $\vec N\cdot\vec N = I_1 + 2i\,I_2$; under the duality rotation they mix, $I_1\mapsto I_1\cos2\theta_{\mathrm{dua}}+2I_2\sin2\theta_{\mathrm{dua}}$ and $2I_2\mapsto 2I_2\cos2\theta_{\mathrm{dua}}-I_1\sin2\theta_{\mathrm{dua}}$, so that the modulus $I_1^2 + 4I_2^2$ is invariant under duality while each of $I_1$ and $I_2$ separately is not.
 
 ### Helicity
 
@@ -351,7 +351,7 @@ The split is pure integer spin. The self-dual half is the symmetric square of th
 | $\vec E, \vec H, \vec B=\mu\vec H$ | Electric field, magnetic field, magnetic induction |
 | $\epsilon,\mu$ | Permittivity and permeability; both $1$ here |
 | $\vec N = \vec E+i\vec B$ | Riemann–Silberstein vector, $\tilde{F}=i\vec N$ |
-| $I_1 = \vec E^2-c^2\vec B^2$, $I_2 = \vec E\cdot\vec B$ | The two field invariants, real and imaginary parts of $\vec N\cdot\vec N = I_1+2icI_2$ |
+| $I_1 = \vec E^2-\vec B^2$, $I_2 = \vec E\cdot\vec B$ | The two field invariants, real and imaginary parts of $\vec N\cdot\vec N = I_1+2icI_2$ |
 | $\star$ | Hodge dual, $\star(\vec E,\vec B)=(\vec B,-\vec E)$, $\star^2=-1$, $\star\tilde{F}=-i\tilde{F}$ |
 | $\tilde\Pi_{\mathrm{id},sd,asd} = \tfrac12(1\pm i\star)$ | Projectors onto the self-dual ($\star=-i$) and anti-self-dual ($\star=+i$) halves |
 | $\vec E\pm i\vec B=0$ | Duality-purity; unavailable to a real field, where it forces $\vec E=\vec B=0$ |

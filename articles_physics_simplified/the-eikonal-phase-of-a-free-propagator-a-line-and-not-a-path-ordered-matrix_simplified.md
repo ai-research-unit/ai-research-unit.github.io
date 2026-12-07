@@ -48,7 +48,7 @@ $$
 $$
 
 for the electron at $L=6.19\times10^{32}$: the number of reduced carrier wavelengths in the apparatus, equal to $pL$ when
-$p=mc$. It is large, and it is what the eikonal expansion is in.
+$p=m$. It is large, and it is what the eikonal expansion is in.
 
 ### 5. Three phases and why two are absent
 

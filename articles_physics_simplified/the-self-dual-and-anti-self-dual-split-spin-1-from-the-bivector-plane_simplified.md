@@ -68,7 +68,7 @@ The same halves as symmetric spinor products: $\operatorname{sym}^{2}(S)\cong(1,
 
 ### 6. Duality, helicity, and the reality obstruction
 
-The duality rotation $\vec N\mapsto\exp(-i\theta_{\mathrm{dua}})\vec N$, at $\theta_{\mathrm{dua}}=\pi/2$ the classical electric–magnetic duality, is multiplication of the field strength by a central phase, and it acts on the two halves by opposite phases — $\exp(-i\theta_{\mathrm{dua}})$ and $\exp(+i\theta_{\mathrm{dua}})$ — so each half is carried into itself while the relative phase runs through the circle. The invariants $I_1=\vec E^{2}-c^{2}\vec B^{2}$ and $I_2=\vec E\cdot\vec B$ are the real and imaginary parts of $\vec N\cdot\vec N=I_1+2icI_2$ and mix under the rotation, $I_1\mapsto I_1\cos2\theta_{\mathrm{dua}}+2cI_2\sin2\theta_{\mathrm{dua}}$ and $2cI_2\mapsto2cI_2\cos2\theta_{\mathrm{dua}}-I_1\sin2\theta_{\mathrm{dua}}$, so the modulus $I_1^{2}+4c^{2}I_2^{2}$ is invariant under duality while each of $I_1$ and $I_2$ separately is not.
+The duality rotation $\vec N\mapsto\exp(-i\theta_{\mathrm{dua}})\vec N$, at $\theta_{\mathrm{dua}}=\pi/2$ the classical electric–magnetic duality, is multiplication of the field strength by a central phase, and it acts on the two halves by opposite phases — $\exp(-i\theta_{\mathrm{dua}})$ and $\exp(+i\theta_{\mathrm{dua}})$ — so each half is carried into itself while the relative phase runs through the circle. The invariants $I_1=\vec E^{2}-\vec B^{2}$ and $I_2=\vec E\cdot\vec B$ are the real and imaginary parts of $\vec N\cdot\vec N=I_1+2iI_2$ and mix under the rotation, $I_1\mapsto I_1\cos2\theta_{\mathrm{dua}}+2I_2\sin2\theta_{\mathrm{dua}}$ and $2I_2\mapsto2I_2\cos2\theta_{\mathrm{dua}}-I_1\sin2\theta_{\mathrm{dua}}$, so the modulus $I_1^{2}+4I_2^{2}$ is invariant under duality while each of $I_1$ and $I_2$ separately is not.
 
 For a plane wave of definite wavevector $\vec u_\Phi$, Faraday's law gives $\vec B=\vec u_\Phi\times\vec E$ and the transverse amplitude splits into circular components with $\vec u_\Phi\times\varepsilon_{\mathrm{fop},\pm}=\mp i\varepsilon_{\mathrm{fop},\pm}$; then
 
@@ -93,7 +93,7 @@ The reality obstruction: a real field strength is never an eigenform of the dual
 2. The carrier is the algebra's vector part, complex dimension three and real dimension six, which is at once the bivector and field-strength space and the Lorentz Lie algebra.
 3. On it the Hodge dual is minus left multiplication by the scalar imaginary, $\star\tilde F=-i\tilde F$, an identity linear in the field and verified to $10^{-16}$ on a superposition of two unrelated uniform fields.
 4. The projectors $\tfrac12(1\pm i\star)$ split the complexified vector part into the self-dual $(1,0)$ and anti-self-dual $(0,1)$ halves, each restricting to the pure spin-one triplet with weights $+1,0,-1$ and Casimir $2$.
-5. The halves are the two helicities of the radiation field, they mix under duality rotations while $I_1^{2}+4c^{2}I_2^{2}$ does not, and no real field is an eigenform — the split is a decomposition, not a condition.
+5. The halves are the two helicities of the radiation field, they mix under duality rotations while $I_1^{2}+4I_2^{2}$ does not, and no real field is an eigenform — the split is a decomposition, not a condition.
 
 ## One-Sentence Version
 

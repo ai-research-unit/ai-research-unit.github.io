@@ -17,7 +17,7 @@ Differentiating the word once gives $\partial_{t'}\tilde\Xi=\tilde\Xi[\frac12\pa
 
 ### 2. The propagator's word: two parameters frozen, six moving
 
-Since the scalar and vector parts commute, $\tilde Q(t')=\exp(-i2\pi \tilde H_\Psi t')=\exp(-i2\pi h_tt')(\cos\theta\,e_t+\sin\theta\,\vec u_\Psi)$ with $\theta=2\pi \lvert\vec h_\Psi\rvert t'$; the constant is $\frac{1}{2\pi}$ alone because the variable is the time $t'$ and not the material length $ct'$. Its word is:
+Since the scalar and vector parts commute, $\tilde Q(t')=\exp(-i2\pi \tilde H_\Psi t')=\exp(-i2\pi h_tt')(\cos\theta\,e_t+\sin\theta\,\vec u_\Psi)$ with $\theta=2\pi \lvert\vec h_\Psi\rvert t'$; the constant is $\frac{1}{2\pi}$ alone because the variable is the time $t'$ and not the material length $t'$. Its word is:
 
 | Parameter | Value in the propagator's word |
 | --- | --- |

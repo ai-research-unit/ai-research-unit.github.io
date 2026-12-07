@@ -63,11 +63,18 @@ MEDIUM = re.compile(
     r"|speed of light in the medium"
     r"|in the medium"
     r"|c\s*=\s*c_0"
+    r"|local speed"
+    r"|c\(x\)"
 )
 # A notation table that gives c a meaning answers half the question, and only
 # half: the row is read against the shapes. The prose form ("one factor c is the
 # whole of the difference") is not a definition and is deliberately not matched.
 DEF_ROW = re.compile(r"^\|\s*\$?c\$?\s*\|\s*([^|]{2,140})\|", re.M)
+# A documented marker is the only form of exemption the corpus allows, and a
+# marker that says "pending" is a promise, not an exemption: it stays in the queue.
+MARKER = re.compile(r"<!--\s*migration:[^>]*-->", re.S)
+
+
 LIGHT = re.compile(r"speed of light|light speed|velocity of light|limiting speed", re.I)
 
 
@@ -149,6 +156,9 @@ def scan(path):
         role = "ghost"
     elif COSINE.search(text):
         role = "name"
+    elif (mk := MARKER.search(text)) and "pending" not in mk.group(0):
+        role = "exempt"
+        ev_def = mk.group(0)[19:67].strip()
     else:
         role = "open"
     if role == "open":
@@ -164,7 +174,7 @@ def scan(path):
         ev = GHOST.search(text).group(0)
     elif role == "name":
         ev = COSINE.search(text).group(0)[:48]
-    elif role == "stated":
+    elif role in ("stated", "exempt"):
         ev = ev_def[:48]
     return {"path": str(path), "role": role, "counts": counts, "total": total, "evidence": ev}
 
@@ -199,7 +209,7 @@ def main(argv):
               f"bare={c['bare']:4d}  {r['path']}"
               + (f"   [{r['evidence']}]" if r["evidence"] else ""))
     print()
-    for want in ("open", "stated", "medium", "ghost", "field", "name"):
+    for want in ("open", "stated", "exempt", "medium", "ghost", "field", "name"):
         sel = [r for r in rows if r["role"] == want]
         if not sel:
             continue

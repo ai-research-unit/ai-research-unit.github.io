@@ -38,7 +38,7 @@ the extremal path. Its small parameter is the ratio of the field's own length to
 amplitude's variation,
 
 $$
-\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{\frac{1}{2\pi}}{2\pi mc\lambda}.
+\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{\frac{1}{2\pi}}{2\pi m\lambda}.
 $$
 
 Small $\varepsilon$ means many Compton wavelengths fit inside one wavelength of variation, and that is what makes
@@ -70,15 +70,15 @@ fifteen traceless directions and $\mu_{\Xi}+4\mu_{s}$ on the trace, the four bei
 **The parent's two lengths.** A mass gives a Compton wavelength, so the parent's corner has two:
 
 $$
-\bar\lambda_{C}^{(15)}=\frac{\frac{1}{2\pi}}{2\pi\mu_{\Xi}c},
+\bar\lambda_{C}^{(15)}=\frac{\frac{1}{2\pi}}{2\pi\mu_{\Xi}},
 \qquad
-\bar\lambda_{C}^{(1)}=\frac{\frac{1}{2\pi}}{2\pi(\mu_{\Xi}+4\mu_{s})c}.
+\bar\lambda_{C}^{(1)}=\frac{\frac{1}{2\pi}}{2\pi(\mu_{\Xi}+4\mu_{s})}.
 $$
 
 The fifteen share the first, the trace has the second. The corner's output is therefore a function on the
 sixteen with two values, and the function's two values are the corner's two numbers.
 
-**The parent's two identities.** On each block the identity $\varepsilon=\bar\lambda_{C}/\lambda=mc/p=1/(\gamma\beta)$
+**The parent's two identities.** On each block the identity $\varepsilon=\bar\lambda_{C}/\lambda=m/p=1/(\gamma\beta)$
 holds, with the block's own $m$. So the corner prints the identity twice, once per mass, and the ratio between
 the two printings is the parent's mass ratio.
 
@@ -100,7 +100,7 @@ wavelength.
 **The case's output.** The corner's function on the sixteen is constant:
 
 $$
-\varepsilon_{a}=\frac{\frac{1}{2\pi}}{2\pi\mu_{\Xi}c\lambda}\quad\text{for every }a=1,\dots,16.
+\varepsilon_{a}=\frac{\frac{1}{2\pi}}{2\pi\mu_{\Xi}\lambda}\quad\text{for every }a=1,\dots,16.
 $$
 
 It prints one number sixteen times. The number is not zero and it is not undefined; it is the parent's
@@ -148,7 +148,7 @@ printed nothing are different, and this article's subject is the first.
 
 ## What the Corner Still Measures
 
-**The identity.** On every component, $\varepsilon=\bar\lambda_{C}/\lambda=mc/p=1/(\gamma\beta)$ holds. The
+**The identity.** On every component, $\varepsilon=\bar\lambda_{C}/\lambda=m/p=1/(\gamma\beta)$ holds. The
 identity is not weakened by the degeneracy: it is the same identity, evaluated at the same mass, sixteen times.
 So the corner still ties the adiabatic expansion to a velocity statement, and it still prints another corner's
 number.

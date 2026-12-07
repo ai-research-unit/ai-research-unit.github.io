@@ -26,7 +26,7 @@ What is not new. The Proca action's decomposition into an amplitude and a frame,
 
 The restriction. The word is defined for $\varrho>0$ on one branch; the boundary is the lightlike set where the norm vanishes.
 ## Conventions
-The conventions are restated here so that every sign below is checkable from this page alone. Those of the polar parent and its variational companion: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; $\tilde A_\Phi=a'_{t}e_{t}+\vec A$ real; $\Gamma_{\imath}$ the frame's connection; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$; $\nu_m=mc$.
+The conventions are restated here so that every sign below is checkable from this page alone. Those of the polar parent and its variational companion: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; $\tilde A_\Phi=a'_{t}e_{t}+\vec A$ real; $\Gamma_{\imath}$ the frame's connection; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$; $\nu_m=m$.
 ## The Action in the Non-Quantum Limit
 The blocks.
 
@@ -190,7 +190,7 @@ The comparison with the other families is the ledger: the Klein–Gordon and Dir
 | $\Gamma_{\imath}$ | The frame's connection |
 | $\varepsilon_{\imath}$ | The metric signs of the material sector |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ | The d'Alembertian of the material sector |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 | $\omega$ | The real plane wave's frequency, $\omega^{2}-\lvert2\pi\vec\nu_{\Phi}\rvert^{2}=4\pi^{2}\nu_m^{2}$ |
 ## Further Reading
 - [The Proca Equation: Massive Spin 1 in Biquaternionic Form](the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html), the element parent.

@@ -162,7 +162,7 @@ $$
 \tilde\nabla_{\Phi}(\tilde\nabla_{\Phi})^{\natural}=\Box_{\Phi}=\Delta_{\Phi}-\frac{\partial^{2}}{\partial {r'_t}^{2}},
 $$
 
-with $\nu_m=mc$ (The Klein–Gordon Equation in Biquaternionic Form). Since $\Box_{\Phi}$ is central and scalar, the one equation is the same equation for each of the four coefficients, and no coefficient is mixed with another. The second order is a product of two first-order operators, not a postulate about the wave equation.
+with $\nu_m=m$ (The Klein–Gordon Equation in Biquaternionic Form). Since $\Box_{\Phi}$ is central and scalar, the one equation is the same equation for each of the four coefficients, and no coefficient is mixed with another. The second order is a product of two first-order operators, not a postulate about the wave equation.
 
 The two equations of this section are one equation in two regimes. The Schrödinger equation is first order in $r'_t$ and singles out one branch; the Klein–Gordon equation is second order and keeps both branches, which is why the negative-frequency sector exists at all and why the hole theory of §*Antimatter* has something to talk about.
 
@@ -426,7 +426,7 @@ The strongest objection is that this is a reformulation. It is, and the corpus a
 | $\mathrm{Sc}$ | Scalar part, the coefficient of $e_t$ |
 | $\tilde\nabla_{\Phi}$ | The gradient, the Dirac operator of the material frame |
 | $\tilde\nabla_{\Phi}(\tilde\nabla_{\Phi})^{\natural}=\Box_{\Phi}$ | The wave operator, central and scalar |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $r'_t$ | Material time coordinate, with $e_t=1$ and temporal direction $ie_t$ |
 | $R_{\imath}$ | The four coordinates of the material frame; indices stay low |
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The polar word: scale, phase, boost, rotor |

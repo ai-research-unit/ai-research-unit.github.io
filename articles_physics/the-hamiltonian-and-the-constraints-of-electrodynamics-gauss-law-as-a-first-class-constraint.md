@@ -37,7 +37,7 @@ And it does not treat the fermion's second-class structure beyond the one line i
 
 ## The Canonical Momenta
 
-With the density $\mathcal L=-\tfrac14F^{2}+\bar\psi(i\gamma_{\imath} D_{\imath}-mc)\psi$ and the metric
+With the density $\mathcal L=-\tfrac14F^{2}+\bar\psi(i\gamma_{\imath} D_{\imath}-m)\psi$ and the metric
 $\delta_{\imath\jmath}$,
 
 $$

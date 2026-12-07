@@ -9,7 +9,7 @@
 
 ### 1. The momenta and the Legendre transform
 
-With $\mathcal L=-\tfrac14F^{2}+\bar\psi(i\gamma_{\imath} D_{\imath}-mc)\psi$ and the unit metric,
+With $\mathcal L=-\tfrac14F^{2}+\bar\psi(i\gamma_{\imath} D_{\imath}-m)\psi$ and the unit metric,
 $$
 \Pi_{\imath}=\frac{\partial\mathcal L}{\partial(\partial_0A_{\imath})}=-F_{0\imath},
 $$

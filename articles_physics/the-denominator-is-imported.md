@@ -39,7 +39,7 @@ these two corners as the ones that lose their own reference, and the other one l
 **The definition.** $\varepsilon=\bar\lambda_{C}/\lambda$, with $\bar\lambda_{C}$ a Compton wavelength and $\lambda$
 the wavelength of the background's variation. The corner is $\varepsilon\to0$. In the parent it applies to the
 sixteen scalars, because the scalars are the only field with an intrinsic length; on them
-$\varepsilon=mc/p=1/(\gamma\beta)$, so the adiabatic ratio and the velocity ratio are the same number.
+$\varepsilon=m/p=1/(\gamma\beta)$, so the adiabatic ratio and the velocity ratio are the same number.
 
 **A warning about the symbol.** The corpus uses $\varepsilon$ twice. The fermion row's weight is written
 $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}$, where $\varepsilon_{\imath}$ is a sign pattern on the
@@ -50,7 +50,7 @@ formula, but they meet in a reader.
 | --- | --- | --- |
 | $\varepsilon=\bar\lambda_{C}/\lambda$ | the adiabatic ratio, this article's subject | the short-wavelength corner |
 | $\varepsilon_{\imath}$ | the sign pattern in $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}$ | the fermion row's weight |
-| $\bar\lambda_{C}$ | a Compton wavelength, $1/(2\pi mc)$ | absent here, no mass |
+| $\bar\lambda_{C}$ | a Compton wavelength, $1/(2\pi m)$ | absent here, no mass |
 | $\lambda$ | the background's variation length | imported here, no scale |
 
 **Why the symbol is fixed first.** An article about a ratio that has no operands cannot afford an ambiguous

@@ -104,13 +104,13 @@ K_{\imath}=\Omega J_{\imath}+\\Omega J_{\imath},
 k_{\imath}=\frac{K_{\imath}}{\rho^2}.
 $$
 
-The particle momentum-energy is $p_{\imath}=mc\,k_{\imath}$. The basic set is now
+The particle momentum-energy is $p_{\imath}=m\,k_{\imath}$. The basic set is now
 
 $$
 \{\rho,\ \theta,\ v_{\imath},\ w_{\imath},\ k_{\imath}\}.
 $$
 
-**$k_{\imath}$ is not $v_{\imath}$.** The current is $\rho v_{\imath}$. The momentum is $mc\,k_{\imath}$. They differ because the current includes the spin magnetization. In modern terms, $\rho k_{\imath}$ is the convection part of the Gordon decomposition of the current, and the difference is the divergence of the spin tensor. This difference is the reason the momentum can be opposite to the velocity. The angle $\theta$ is the reason the mass density can be negative.
+**$k_{\imath}$ is not $v_{\imath}$.** The current is $\rho v_{\imath}$. The momentum is $m\,k_{\imath}$. They differ because the current includes the spin magnetization. In modern terms, $\rho k_{\imath}$ is the convection part of the Gordon decomposition of the current, and the difference is the divergence of the spin tensor. This difference is the reason the momentum can be opposite to the velocity. The angle $\theta$ is the reason the mass density can be negative.
 
 **The count is now eight effective functions.** The four components of $k_{\imath}$ are not free. One condition on its curl reduces them to one function, the phase. The next section states that condition.
 
@@ -131,7 +131,7 @@ v^\alpha w^\beta
 -\eta F_{{\imath}{\jmath}},
 $$
 
-with $\kappa=2\pi\nu_m$ the angular mass wave number, $\nu_m=mc$, and $\eta=e/(mc^2)$.
+with $\kappa=2\pi\nu_m$ the angular mass wave number, $\nu_m=m$, and $\eta=e/m$.
 
 **The condition is derived, not postulated.** It follows from the Dirac equation and the definitions of the bilinears. The paper derives it in the section on the kinematics of the $k$ vector. The derivation is algebraic once the Dirac equation is used.
 
@@ -217,9 +217,9 @@ $$
 
 It is the internal degree of freedom that the bilinears alone do not fix. It controls the disparity between mass and momentum.
 
-**At $\theta=0$ the fluid is normal.** $\Omega=\rho$ and $\Omega=0$. At leading order the proper mass density is $m\rho$ and the momentum is $mc\,v_{\imath}$. The mass is positive and the momentum is parallel to the velocity.
+**At $\theta=0$ the fluid is normal.** $\Omega=\rho$ and $\Omega=0$. At leading order the proper mass density is $m\rho$ and the momentum is $m\,v_{\imath}$. The mass is positive and the momentum is parallel to the velocity.
 
-**At $\theta=\pi$ the fluid has negative mass.** $\Omega=-\rho$ and $\Omega=0$. At leading order the proper mass density is $-m\rho$. The momentum is $-mc\,v_{\imath}$. The momentum is opposite to the velocity. Takabayasi calls this "ass-like" behaviour: the fluid moves backward when pushed.
+**At $\theta=\pi$ the fluid has negative mass.** $\Omega=-\rho$ and $\Omega=0$. At leading order the proper mass density is $-m\rho$. The momentum is $-m\,v_{\imath}$. The momentum is opposite to the velocity. Takabayasi calls this "ass-like" behaviour: the fluid moves backward when pushed.
 
 **The proper mass density has a gradient correction.** The exact expression is
 
@@ -253,7 +253,7 @@ At leading order $\mu^0\approx m\rho\cos\theta$. The gradient term is the quantu
 $$
 L_{{\imath}{\jmath}}
 =
-mc^2\rho
+m\rho
 \left\{
 k_{\imath} v_{\jmath}
 +
@@ -280,7 +280,7 @@ The right side is the Lorentz force. The left side is the transport of momentum 
 **The tensor splits into a particle part and a stress part.** The split is
 
 $$
-L_{{\imath}{\jmath}}=mc^2\rho k_{\imath} v_{\jmath}+t^*_{{\imath}{\jmath}},
+L_{{\imath}{\jmath}}=m\rho k_{\imath} v_{\jmath}+t^*_{{\imath}{\jmath}},
 \qquad
 t^*_{{\imath}{\jmath}}v^{\jmath}=0 .
 $$
@@ -288,7 +288,7 @@ $$
 The first term is the transport of the particle momentum. The second is the internal stress and heat flow:
 
 $$
-t^*_{{\imath}{\jmath}}=\frac{1}{c}v_{\imath} q_{\jmath}+t_{{\imath}{\jmath}}.
+t^*_{{\imath}{\jmath}}=v_{\imath} q_{\jmath}+t_{{\imath}{\jmath}}.
 $$
 
 $q_{\jmath}$ is the heat flow, spatial and orthogonal to $v$. $t_{{\imath}{\jmath}}$ is the mechanical stress, spatial and orthogonal to $v$ in both indices.
@@ -300,9 +300,9 @@ $$
 +
 \partial_{\imath} q^{\imath}
 +
-mc^2\rho k_{\imath}\frac{dv^{\imath}}{d\tau}
+m\rho k_{\imath}\frac{dv^{\imath}}{d\tau}
 +
-c\,t_{{\imath}{\jmath}}\partial^{\jmath} v^{\imath}
+t_{{\imath}{\jmath}}\partial^{\jmath} v^{\imath}
 =
 0 .
 $$
@@ -310,7 +310,7 @@ $$
 The internal energy is
 
 $$
-\rho\varepsilon_{\mathrm{den}}=mc^2\rho\cos\theta+3P .
+\rho\varepsilon_{\mathrm{den}}=m\rho\cos\theta+3P .
 $$
 
 The pressure is the trace of the stress:
@@ -318,7 +318,7 @@ The pressure is the trace of the stress:
 $$
 P=\frac{t^{\imath}_{\ {\imath}}}{3}
 =
-\frac{c}{12\pi}\rho
+\frac{1}{12\pi}\rho
 \left\{
 \partial_{\imath}\theta\,w^{\imath}
 +
@@ -478,9 +478,9 @@ The scale is the density. The boost is the velocity. The rotor is the spin. The 
 | $v_{\imath}$ | unit timelike velocity, $S_{\imath}=\rho v_{\imath}$ |
 | $w_{\imath}$ | unit spacelike spin, $S_{\imath}=\rho w_{\imath}$ |
 | $J_{\imath}$, $J_{\imath}$ | vector and axial second-kind currents |
-| $k_{\imath}$ | particle momentum, $p_{\imath}=mc\,k_{\imath}$ |
+| $k_{\imath}$ | particle momentum, $p_{\imath}=m\,k_{\imath}$ |
 | $\kappa$ | $2\pi\nu_m$, the angular mass wave number |
-| $\eta$ | $e/(mc^2)$ |
+| $\eta$ | $e/m$ |
 | $F_{{\imath}{\jmath}}$ | electromagnetic field strength |
 | $\epsilon_{\alpha\beta\gamma\delta}$ | Levi-Civita symbol, $\epsilon_{0123}=+1$ |
 | $z_{\imath}$ | $w^{\jmath}\partial_{\imath} v_{\jmath}=-v^{\jmath}\partial_{\imath} w_{\jmath}$ |

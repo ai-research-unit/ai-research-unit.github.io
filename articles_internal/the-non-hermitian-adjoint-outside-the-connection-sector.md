@@ -66,7 +66,7 @@ The boost is therefore reproduced by $\tilde U^{-1}\tilde F\tilde U$, while the 
 **The four-momentum and the four-velocity.** For this boost the rotor is Hermitian, $\tilde U^{*} = \tilde U$, and of unit biquaternion norm, $\langle\tilde U\rangle_{\natural} = 1$, so $\tilde U\tilde U^{*} = \tilde U^2 = \gamma(e_t - i\beta\vec u)$ with $\beta = v$. Hence
 
 $$
-\tilde{P} = imc\,\tilde U^2 = i\gamma mc\,(e_t - i\beta\vec u) = m\gamma(ic\,e_t + \vec v),
+\tilde{P} = im\,\tilde U^2 = i\gamma m\,(e_t - i\beta\vec u) = m\gamma(i\,e_t + \vec v),
 $$
 
 **The eigenprojection reading.** The two eigenprojections of the momentum are $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec u_p)$. For the pure boost along $\vec u_p$ they are fixed by the eigenspinor, $\tilde U\tilde\Pi_{\mathrm{id},\pm}\tilde U^{-1}=\tilde\Pi_{\mathrm{id},\pm}$, because the boost commutes with its own axis and with $e_t$; the eigenspinor moves the spin frame and not the momentum projectors. The residual rotor of the rest frame acts on them by conjugation and carries them among the minimal idempotents, which is the spin freedom of *Two representatives* above. Read this way, the eigenspinor is the transport of the spin frame, and the eigenvalue decomposition of the momentum is the pair of projectors that the transport leaves invariant; [Four-Vectors and the Interval](../articles_physics/four-vectors-and-the-interval.html) gives the spectral form of that pair.

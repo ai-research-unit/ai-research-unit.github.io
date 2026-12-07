@@ -5,7 +5,7 @@
 
 **Claim.** The Coulomb potential $V(r)e_t=-(\kappa/r)e_t$ is a central scalar, so its singularity defeats the short-time slicing; the Duru–Kleinert transformation repairs this by a path-dependent pseudo-time $dr'_t=r(s)\,ds$, which turns the potential into the constant $-\kappa$, and by the Kustaanheimo–Stiefel map, whose norm identity $r=\langle\varsigma\rangle_\natural$ is the square root of the position, leaving the action of a four-dimensional isotropic oscillator — but the algebra supplies the reading, not the measure.
 
-**Symbols:** $\kappa$ the Coulomb strength; $r$ the radius; $\nu_m=mc$ the mass wave number; $m$ the mass; $\varepsilon$ the step; $s$ the pseudo-time; $\varsigma\in\mathbb{R}^{4}$ the KS coordinates; $N(\varsigma)=\lvert\varsigma\rvert^{2}$; $\langle\varsigma\rangle_\natural$ the quaternion norm; $J$ the map's Jacobian; $E$ the energy; $i r'_t$ the material time axis.
+**Symbols:** $\kappa$ the Coulomb strength; $r$ the radius; $\nu_m=m$ the mass wave number; $m$ the mass; $\varepsilon$ the step; $s$ the pseudo-time; $\varsigma\in\mathbb{R}^{4}$ the KS coordinates; $N(\varsigma)=\lvert\varsigma\rvert^{2}$; $\langle\varsigma\rangle_\natural$ the quaternion norm; $J$ the map's Jacobian; $E$ the energy; $i r'_t$ the material time axis.
 
 ## The Load-Bearing Ideas
 

@@ -6,14 +6,14 @@
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Claim.** The short-wavelength corner is built on $\varepsilon=\bar\lambda_{C}/\lambda$ with
-$\bar\lambda_{C}=1/(2\pi mc)$. At $\Xi=0$ fifteen of the sixteen scalars have $m=0$, so the numerator is undefined
+$\bar\lambda_{C}=1/(2\pi m)$. At $\Xi=0$ fifteen of the sixteen scalars have $m=0$, so the numerator is undefined
 for them; the parent's $1.23\times10^{14}$ at $M_{\mathrm{VR}}$ is a number only because the parent's scalars carry
 $\mu_{\Xi}$. And because a massless mode has no rest frame, the identity $\varepsilon=1/(\gamma\beta)$ — the corner's
 prize — is undefined on the same fifteen. The corner survives on the trace mode alone, and is restored on all sixteen
 off the vacuum.
 
 $$
-\boxed{\;\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{1}{2\pi mc\lambda}\ \text{and}\ \varepsilon=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
+\boxed{\;\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{1}{2\pi m\lambda}\ \text{and}\ \varepsilon=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
 $$
 
 | quantity | the parent | this case |
@@ -37,7 +37,7 @@ are one term and they are exact for a different reason than the trace's expansio
    the wavelength of its amplitude's variation. The connections and Weyl fields were never given a $\bar\lambda_{C}$;
    the corner was only ever applied to the scalars.
 
-2. **The numerator diverges at $\Xi=0$.** For fifteen scalars $m=0$, so $1/(2\pi mc)$ has a zero in its
+2. **The numerator diverges at $\Xi=0$.** For fifteen scalars $m=0$, so $1/(2\pi m)$ has a zero in its
    denominator. This is not a limit: the coefficient is set to zero, and there is no finite length left behind.
 
 3. **The parent's m is the deleted mass.** $1.23\times10^{14}$ at $M_{\mathrm{VR}}$ is $1/(2\pi\mu_{\Xi}c)$

@@ -60,7 +60,7 @@ $$
 \delta z = \frac{1}{2}\,a\,{r'_{t}}^2 =\frac{F_{z}}{2\,m}\left(\frac{L}{v}\right)^2 = \frac{\gamma (dB/dz) S_z L^2}{2 m v^2}.
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 With $S_z = \pm\frac{1}{4\pi}$ the two displacements are
 

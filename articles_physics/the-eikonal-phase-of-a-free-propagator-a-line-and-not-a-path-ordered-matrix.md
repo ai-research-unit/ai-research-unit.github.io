@@ -74,7 +74,7 @@ $$
 \Phi=\frac{2\pi L}{\lambda_m}=\frac{1}{\varepsilon},
 $$
 
-the number of reduced carrier wavelengths in the apparatus. It equals $p\cdot L$ when $p=mc$, which is the
+the number of reduced carrier wavelengths in the apparatus. It equals $p\cdot L$ when $p=m$, which is the
 case in which the carrier's wavelength is its own Compton length. For the electron at $L=6.19\times10^{32}$ it is
 $1.6\times10^{11}$. The number is large, and it is the number the eikonal approximation is an expansion in.
 
@@ -180,7 +180,7 @@ because the action is quadratic and every higher vertex is absent — the same r
 has no diagram in it.
 
 **The number.** The accumulated phase over $L=6.19\times10^{32}$ for the electron is $1.6\times10^{11}$, which is the action
-itself: $pL$ at $p=mc$. A large phase is exactly what makes a stationary-phase argument work, and
+itself: $pL$ at $p=m$. A large phase is exactly what makes a stationary-phase argument work, and
 here the argument does not merely work, it terminates.
 
 **What the promotion refuses.** A quantum correction to a phase. The prefactor is the Van Vleck determinant,
