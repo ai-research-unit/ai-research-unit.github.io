@@ -1,5 +1,7 @@
 # Internal Note: The Primordial Model on a Frame, Block by Block
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## What this note does
 
 It takes the complete Lagrangian density of the primordial model — the five blocks above $M_{\mathrm{VR}}$ — and puts each block on a curved frame, one at a time. For every component it states three things in this order: **what the block is in flat space**, **what it is on a frame**, and **what changed and why**. Then it collects the assembled action, the source, the trace, the vacuum, and the one-loop shift.
@@ -383,7 +385,7 @@ $$
 \rho_{\Lambda}^{(1)}=\frac{1}{64\pi^{2}}\Big[15\,\mu_{\Xi}^{2}\Big(\ln\frac{\mu_{\Xi}}{\mu^{2}}-\tfrac32\Big)+\big(\mu_{\Xi}+4\mu_{s}\big)^{2}\Big(\ln\frac{\mu_{\Xi}+4\mu_{s}}{\mu^{2}}-\tfrac32\Big)\Big],
 $$
 
-which at $\mu_{\Xi}\sim\mu_{\Xi}+4\mu_{s}\sim M_{\mathrm{VR}}$ is $\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx6\times10^{18}\ \mathrm{GeV^{4}}$, some $2.5\times10^{65}$ times the measured density. The curvature-dependent part of the same sum is a running of $1/G$: a term linear in $R$ in the effective action is a correction to $1/G$ and a term quadratic is a correction to the curvature squares. That is why $\Lambda$ and $\xi$ meet — $\Lambda$ is the constant part of a function whose slope is $\xi$'s.
+which at $\mu_{\Xi}\sim\mu_{\Xi}+4\mu_{s}\sim M_{\mathrm{VR}}$ is $\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx6.84\times10^{-60}$, some $2.5\times10^{65}$ times the measured density. The curvature-dependent part of the same sum is a running of $1/G$: a term linear in $R$ in the effective action is a correction to $1/G$ and a term quadratic is a correction to the curvature squares. That is why $\Lambda$ and $\xi$ meet — $\Lambda$ is the constant part of a function whose slope is $\xi$'s.
 
 ## 11. Where this differs from the Standard Model on a frame
 
@@ -400,7 +402,7 @@ which at $\mu_{\Xi}\sim\mu_{\Xi}+4\mu_{s}\sim M_{\mathrm{VR}}$ is $\frac{1}{64\p
 | vacuum at tree level | zero stress identically | stress $\propto V_{\min}$ |
 | trace at the primordial/broken vacuum | potential alone | potential $+$ QCD anomaly |
 
-The last row is the sharpest thing in the table. Above $M_{\mathrm{VR}}$ the trace of the vacuum stress is the potential's, and the gauge anomaly is a small correction: $b_{0}=34/3$ with $\alpha_{4}(M_{\mathrm{VR}})=0.058$ gives $b_{0}\alpha_{4}/2\pi=0.105$, against QCD's $0.56$ at a GeV. Below, the trace is the anomaly, and that anomaly is where ninety-nine per cent of ordinary mass comes from. The restructuring changes not only the group but the object that gravitates.
+The last row is the sharpest thing in the table. Above $M_{\mathrm{VR}}$ the trace of the vacuum stress is the potential's, and the gauge anomaly is a small correction: $b_{0}=34/3$ with $\alpha_{4}(M_{\mathrm{VR}})=0.058$ gives $b_{0}\alpha_{4}/2\pi=0.105$, against QCD's $0.56$ at $3.27\times10^{-20}$. Below, the trace is the anomaly, and that anomaly is where ninety-nine per cent of ordinary mass comes from. The restructuring changes not only the group but the object that gravitates.
 
 ## 12. Conventions that bite, one line each
 

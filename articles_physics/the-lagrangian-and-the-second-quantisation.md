@@ -3,13 +3,15 @@
 ----> <a href="../articles_physics_simplified/the-lagrangian-and-the-second-quantisation_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 The sentence this article exists to explain. The corpus's one-particle field articles state it: *it does not quantise: the fields are one-particle fields, and the second quantisation is the next step, stated once as a postulate in the section that follows and applied in each field's own band.* The Klein–Gordon, Dirac and Proca actions are one-particle actions; their fields are wavefunctions and not operators; there is no Fock space, no creation or annihilation operator, no interacting quantum field theory and no Standard Model. This article describes the route from the one-particle action to the quantised theory, states exactly which step the corpus takes and which it does not, and stops where the corpus stops.
 
 Why a bridge article at all. Because an absence that is not described is indistinguishable from an oversight, and because a reader who has the actions and not the quantisation is entitled to know what the missing step consists of. The bridge is not a derivation of a quantum field theory. It is a map of the step, with its two classical ingredients and its one quantum postulate, and with an honest ledger of what the corpus would need to build before any of the field articles' results could be called quantum.
 
-The route in four steps. First, the action's quadratic form is inverted: its retarded and advanced Green functions exist and their difference defines the Peierls bracket, a classical bracket on the space of solutions. Second, when the action has constraints — the Proca field, the first-order Dirac field, every connection theory — the bracket is replaced by the Dirac bracket, which is the same construction after the constraints are solved. Third, the promotion: the bracket is replaced by a commutator, $\{\,,\,\}\to\frac{1}{i \frac{h}{2\pi}}[\,,\,]$, and the field becomes an operator. Fourth, the completion: the operator algebra is represented on a Fock space, and that representation is where particles, the vacuum and the $S$-matrix live.
+The route in four steps. First, the action's quadratic form is inverted: its retarded and advanced Green functions exist and their difference defines the Peierls bracket, a classical bracket on the space of solutions. Second, when the action has constraints — the Proca field, the first-order Dirac field, every connection theory — the bracket is replaced by the Dirac bracket, which is the same construction after the constraints are solved. Third, the promotion: the bracket is replaced by a commutator, $\{\,,\,\}\to\frac{2\pi}{i}[\,,\,]$, and the field becomes an operator. Fourth, the completion: the operator algebra is represented on a Fock space, and that representation is where particles, the vacuum and the $S$-matrix live.
 
 **The route is stated for the relativistic one-particle actions, and two rungs are outside it.** Klein–Gordon, Dirac, Proca and the connections are the rows of the table below, because each has a quadratic form whose Green functions exist and whose constraints are counted. **The Schrödinger action is first order in time** and its promotion is the canonical one taken directly on the pair, with no separate Peierls step to describe; **the matrix rung's bracket is a Dirac bracket on a constrained surface**, and its promotion is not written anywhere in the corpus — the fifteen Gauss laws make the constraint algebra non-abelian, and the promotion would need a ghost sector of the kind [The Machinery Under the Primordial Action](the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html) builds for the determinant. **Those two rows are absent and the absence is the bridge's declared scope**, which is the relativistic field bands.
 
@@ -21,11 +23,11 @@ What this article is not. It is not a derivation of the promotion — the promot
 
 ## Conventions
 
-The conventions are the family's, and one more. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the actions are the family's, element-form or chart-form as the article in question writes them; $\frac{h}{2\pi}$ is the constant that converts an action's units into a rate; $\nu_m=mc$; the measure is $\mathrm{d}^{4}r$; the pairing is the one the field's article uses. The gauge articles of the section above write the covariant derivative with a single coupling, $\tilde\nabla_\Phi+i\kappa\tilde{A}_{\Phi}$; here that coupling is resolved, $\kappa=\frac{2\pi\varkappa}{h}$ with $\varkappa$ the charge, and their formulas are the ones the bands below write as $\frac{2\pi i\varkappa}{h}\tilde{A}_{\Phi}$.
+The conventions are the family's, and one more. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the actions are the family's, element-form or chart-form as the article in question writes them; $\frac{1}{2\pi}$ is the constant that converts an action's units into a rate; $\nu_m=mc$; the measure is $\mathrm{d}^{4}r$; the pairing is the one the field's article uses. The gauge articles of the section above write the covariant derivative with a single coupling, $\tilde\nabla_\Phi+i\kappa\tilde{A}_{\Phi}$; here that coupling is resolved, $\kappa=2\pi\varkappa$ with $\varkappa$ the charge, and their formulas are the ones the bands below write as $2\pi i\varkappa\tilde{A}_{\Phi}$.
 
 The addition is the bracket's notation. For a field $\xi_{\mathrm{pot}}$ and its conjugate $\pi$ — in the corpus's terms the two members of the conjugate pair — the equal-time bracket is written $\{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')$, and the general bracket of two functionals is written $\{F,G\}$. The Green functions are $G_{R}$ (retarded: support in the forward cone) and $G_{A}$ (advanced: support in the backward cone), and the fundamental object of the Peierls construction is their difference $G=G_{R}-G_{A}$, whose support is the full light cone.
 
-**One symbol is a postulate and is marked.** The promotion's symbol is $\frac{1}{i \frac{h}{2\pi}}[\,,\,]$. Everything to its left is classical and derivable from the actions the corpus has; everything to its right is a new axiom. The article marks the boundary once, here, and does not blur it below.
+**One symbol is a postulate and is marked.** The promotion's symbol is $\frac{2\pi}{i}[\,,\,]$. Everything to its left is classical and derivable from the actions the corpus has; everything to its right is a new axiom. The article marks the boundary once, here, and does not blur it below.
 
 ## The Action in Element Form: The Point of Departure
 
@@ -87,14 +89,14 @@ What this family does with this step. It states the constraints and counts with 
 
 ## The Structural Consequence: The Promotion Is One Substitution, and It Changes What the Symbols Mean
 
-The claim. The step from classical to quantum is a substitution of the bracket, $\{\,,\,\}\to\frac{1}{i \frac{h}{2\pi}}[\,,\,]$, applied to the fields themselves. It is one line, and it changes every symbol it touches: a field that was a function of position becomes an operator-valued distribution; a bracket that was a classical product becomes a commutator; a solution becomes a state.
+The claim. The step from classical to quantum is a substitution of the bracket, $\{\,,\,\}\to\frac{2\pi}{i}[\,,\,]$, applied to the fields themselves. It is one line, and it changes every symbol it touches: a field that was a function of position becomes an operator-valued distribution; a bracket that was a classical product becomes a commutator; a solution becomes a state.
 
 The hand check. Take the scalar's derived bracket and substitute:
 
 $$
 \{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')
 \quad\longrightarrow\quad
-[\xi_{\mathrm{fop,pot}}(\vec r),\pi_{\mathrm{fop}}(\vec r')]=i \frac{h}{2\pi}\,\delta^{3}(\vec r-\vec r').
+[\xi_{\mathrm{fop,pot}}(\vec r),\pi_{\mathrm{fop}}(\vec r')]=i \frac{1}{2\pi}\,\delta^{3}(\vec r-\vec r').
 $$
 
 Then expand $\xi_{\mathrm{fop,pot}}$ in the modes of the free action, $\xi_{\mathrm{fop,pot}}=\sum_{\imath}(a_{\imath} u_{\imath}+a_{\imath}^{\dagger}u_{\imath}^{*})$, and the commutator forces $[a_{\imath},a_{k'}^{\dagger}]=\delta_{kk'}$: the mode coefficients become creation and annihilation operators. The Fock space is the representation of that algebra, and the vacuum is the state annihilated by every $a_{\imath}$. Four lines, and every one of them is absent from the corpus.
@@ -134,7 +136,7 @@ The route from a one-particle action to a quantum field theory has four steps: t
 $$
 \{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')
 \qquad\longrightarrow\qquad
-[\xi_{\mathrm{fop,pot}}(\vec r),\pi_{\mathrm{fop}}(\vec r')]=i \frac{h}{2\pi}\,\delta^{3}(\vec r-\vec r')
+[\xi_{\mathrm{fop,pot}}(\vec r),\pi_{\mathrm{fop}}(\vec r')]=i \frac{1}{2\pi}\,\delta^{3}(\vec r-\vec r')
 \qquad\longrightarrow\qquad
 [a_{\imath},a_{k'}^{\dagger}]=\delta_{kk'} .
 $$
@@ -149,7 +151,7 @@ $$
 | $G=G_{R}-G_{A}$ | Pauli–Jordan function, the bracket's kernel |
 | $\{\,,\,\}$ | Classical bracket (Peierls, or Dirac when constrained) |
 | $\chi_a,\ (C^{-1})_{ab}$ | Constraints and the inverse of their bracket matrix (Dirac bracket) |
-| $\frac{1}{i \frac{h}{2\pi}}[\,,\,]$ | The promotion's commutator |
+| $\frac{2\pi}{i}[\,,\,]$ | The promotion's commutator |
 | $a_{\imath},\ a_{\imath}^{\dagger}$ | Annihilation and creation operators, after promotion |
 | $\lvert 0\rangle$ | The vacuum, annihilated by every $a_{\imath}$ |
 | $Q=\int j_{r'_t}$ | Charge, an operator after promotion |

@@ -5,9 +5,9 @@
 
 ## Introduction
 
-A wave equation carries one constant of dimension action per mass — $\frac{h}{2\pi}$ when the wave equation is the quantum one, $\sigma_{\mathrm{dsp}}$ when it is a classical dispersion relation — and the constant is what the map's exponential needs. A fluid carries no such constant, and its data never supply one. Where a wave equation is fundamental, the fluid is derived from it by the forward map, exactly and generally. Where a fluid equation is fundamental, no wave equation follows in general, and where one follows it is nonlinear. That asymmetry is not a technicality of the map; it is the statement that the two objects are not on the same footing.
+A wave equation carries one constant of action per mass — $1/(2\pi)$ when the wave equation is the quantum one, $\sigma_{\mathrm{dsp}}$ when it is a classical dispersion relation — and the constant is what the map's exponential needs. A fluid carries no such constant, and its data never supply one. Where a wave equation is fundamental, the fluid is derived from it by the forward map, exactly and generally. Where a fluid equation is fundamental, no wave equation follows in general, and where one follows it is nonlinear. That asymmetry is not a technicality of the map; it is the statement that the two objects are not on the same footing.
 
-The article writes $\frac{h}{2\pi}$ wherever the constant appears, because the fields it examines are the ones where the wave equation is quantum. The slot is the same one the previous articles write $\sigma_{\mathrm{dsp}}$, and every statement below holds with either name in it.
+The article writes $1/(2\pi)$ wherever the constant appears, because the fields it examines are the ones where the wave equation is quantum. The slot is the same one the previous articles write $\sigma_{\mathrm{dsp}}$, and every statement below holds with either name in it.
 
 The claim is narrow and it is testable field by field: in none of them is there a hidden linear Schrödinger, Klein–Gordon or Dirac equation, except in the cases where the wave equation is the fundamental object and the fluid is what it produces.
 
@@ -15,14 +15,16 @@ A pressureless irrotational inviscid fluid with the second-gradient term *is* th
 
 A viscous potential flow in one dimension is linearisable, exactly, by the Hopf–Cole transformation. What it linearises to is a diffusion equation and not a wave equation — the overdamped branch of a damped wave equation — so the objection establishes the section's qualified claim rather than refuting its unqualified one.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## The Two Directions
 
-The forward direction is exact and general. Every solution of a linear wave equation gives a fluid by $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{\frac{2\pi iS}{h}}$, away from the nodes. The amplitude $n_{\mathrm{num}}$ is defined by its square, $n_{\mathrm{num}}^{2}=\rho_{\mathrm{num}}$, because a root of a density is a half power of the base units and is never printed. The map is a rewriting, it loses nothing, and its only exception is the set where the density vanishes.
+The forward direction is exact and general. Every solution of a linear wave equation gives a fluid by $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{2\pi iS}$, away from the nodes. The amplitude $n_{\mathrm{num}}$ is defined by its square, $n_{\mathrm{num}}^{2}=\rho_{\mathrm{num}}$, because a root of a density is a half power of the base units and is never printed. The map is a rewriting, it loses nothing, and its only exception is the set where the density vanishes.
 
 The reverse direction is conditional and its output is nonlinear. It is defined on barotropic irrotational inviscid flows that carry the quantum term, and on that class its output is
 
 $$
-i \frac{h}{2\pi}\,\partial_{t'}Ξ_{\mathrm{wfn}}=-\frac{hc}{8\pi^{2}\nu_m}\Delta_\PhiΞ_{\mathrm{wfn}}+V(\rho_{\mathrm{num}})Ξ_{\mathrm{wfn}} ,
+i \frac{1}{2\pi}\,\partial_{t'}Ξ_{\mathrm{wfn}}=-\frac{c}{8\pi^{2}\nu_m}\Delta_\PhiΞ_{\mathrm{wfn}}+V(\rho_{\mathrm{num}})Ξ_{\mathrm{wfn}} ,
 \qquad
 \frac{\mathrm{d}V}{\mathrm{d}\rho_{\mathrm{num}}}=\frac{1}{\rho_{\mathrm{num}}}\frac{\mathrm{d}p_{\mathrm{th}}}{\mathrm{d}\rho_{\mathrm{num}}} ,
 $$
@@ -163,9 +165,9 @@ The reading's two denials are one statement: the reading is a re-coordinatisatio
 
 | Symbol | Meaning |
 |---|---|
-| $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{\frac{2\pi iS}{h}}$ | Wave function; the field's reading |
+| $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{2\pi iS}$ | Wave function; the field's reading |
 | $\rho_{\mathrm{num}}$ | Number density |
-| $S$ | Action; the phase is $\frac{2\pi S}{h}$ |
+| $S$ | Action; the phase is $2\pi S$ |
 | $V(\rho_{\mathrm{num}})$ | Nonlinear term of the reverse map |
 | $p_{\mathrm{th}}$ | Thermodynamic pressure |
 | $Q_{\mathrm{qnt}}$ | Quantum potential |
@@ -174,7 +176,7 @@ The reading's two denials are one statement: the reading is a re-coordinatisatio
 | $\omicron_{\mathrm{aux}}$ | Auxiliary wave function of the KdV scattering problem |
 | $u$ | Velocity of the one-dimensional flow; also the KdV field |
 | $\digamma_{\mathrm{spc}}$ | Spectral parameter of the scattering problem |
-| $\frac{h}{2\pi},\ m$ | The two constants the wave equation carries |
+| $1/(2\pi),\ m$ | The two constants the wave equation carries |
 | $c_{\mathrm{s}}$ | Sound speed |
 
 ## Further Reading

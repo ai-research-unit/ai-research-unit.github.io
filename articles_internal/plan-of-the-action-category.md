@@ -20,6 +20,8 @@ build reads `physics.md` for its sitemap.
 **The rule these titles obey.** The title names the object and the result. A reader who has not read the abstract must be
 able to say what is studied. One colon at most, left of it the object, right of it the construction or the result.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## The Category as It Stands
 
 Sixty articles in six sections and a catch-all, after the moves of 27 November 2026:
@@ -151,16 +153,16 @@ relaxation time recovered as the coefficient of the quadratic term.
 **Why it is worth writing.** It is the only addition that converts the departures from a list into a derivation, and it
 removes a contradiction rather than adding a topic.
 
-### 7. The Three Scales: $c$, $\hbar$ and $k_B$ as the Three Continuations
+### 7. The Three Scales: $c$, the action quantum and $k_B$ as the Three Continuations
 
 **Section.** *Other aspects*.
 
 **Object.** The category's own shape, stated as a result.
 
 **Claim.** Each of the three constants is one continuation of the single premise, and each belongs to one arrow:
-$c$ to the relativistic structure, which is the algebra's own signature; $\hbar$ to the promotion, where the bracket
-becomes a commutator and $k_m=mc/\hbar$ appears; $k_B$ to the thermal closure, where the inverse temperature is a rapidity
-of the modular flow. The three are independent because no two of them compose, which is why the corpus has three arrows
+$c$ to the relativistic structure, which is the algebra's own signature; the action quantum, which is $1/(2\pi)$ once
+the Planck unit is the unit, to the promotion, where the bracket becomes a commutator and $k_m=2\pi mc$ appears; $k_B$ to
+the thermal closure, where the inverse temperature is a rapidity of the modular flow. The three are independent because no two of them compose, which is why the corpus has three arrows
 and not one, and why the non-quantum and non-relativistic limits are different operations.
 
 **Warrant.** The three appearances of each constant collected from the articles that state them; the claim that no pair

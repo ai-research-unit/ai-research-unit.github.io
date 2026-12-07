@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/six-corners-carry-a-mass-and-no-two-die-alike_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** Six of the phase's nine limits contain a mass somewhere. The deletion sets it to zero. Do the six fail
@@ -45,7 +47,7 @@ positions, and two corners can share a position only if they share a mechanism.
 formula: a symbol in the endpoint changes a list, in a comparator a regime, in a difference a count, as the whole ratio a
 definition, and in a denominator a singularity.
 
-**What (i) looks like here.** Corner $1$'s parameter $h/2\pi$ holds no mass, and its endpoint keeps the sixteen tree masses. The bar $\alpha_{4}/\pi=1.85\%$ stands and the inventory does not: fifteen at $0$ and one at $4\mu_{s}$ instead of fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$. The companion article does the arithmetic; here corner $1$ is one row of the taxonomy and no more.
+**What (i) looks like here.** Corner $1$'s parameter $\frac{1}{2\pi}$ holds no mass, and its endpoint keeps the sixteen tree masses. The bar $\alpha_{4}/\pi=1.85\%$ stands and the inventory does not: fifteen at $0$ and one at $4\mu_{s}$ instead of fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$. The companion article does the arithmetic; here corner $1$ is one row of the taxonomy and no more.
 
 ## The Selector That Evaporates
 
@@ -54,9 +56,9 @@ comparison is not merely satisfied — it has no second term, so the corner stop
 statement about the model.
 
 **Corner 2, short wavelength.** The parameter is $\varepsilon=\bar\lambda_{C}/\lambda$, and the phase grounds the corner
-on the sixteen scalars having "an intrinsic length: their Compton wavelength", $5.0\times10^{-21}$ m at
+on the sixteen scalars having "an intrinsic length: their Compton wavelength", $1.23\times10^{14}$ at
 $M_{\mathrm{VR}}$. At $\mu_{\Xi}=0$ fifteen of the sixteen have no mass, so their Compton wavelength
-$\bar\lambda_{C}=\hbar/2\pi mc$ is infinite and $\varepsilon$ is infinite for every mode. The corner survives only on
+$\bar\lambda_{C}=1/m$ is infinite and $\varepsilon$ is infinite for every mode. The corner survives only on
 the trace mode at $4\mu_{s}$, which is one scalar and not sixteen.
 
 **Corner 8, high temperature.** The parameter is $\mu_{\Xi}/T$. At $\mu_{\Xi}=0$ it is zero for every $T>0$, so the
@@ -181,7 +183,7 @@ merged.
 | $\mu_{\Xi}$, $\mu_{s}$ | the deleted scalar mass, and the trace mass |
 | the spectrum | fifteen at $\mu_{\Xi}$, one at $\mu_{\Xi}+4\mu_{s}$; at the case, fifteen at $0$ and one at $4\mu_{s}$ |
 | $h_{i}$ | the fifteen traceless Hessian directions' quartic coefficients off the origin |
-| $\bar\lambda_{C}$ | $\hbar/2\pi mc$, the Compton wavelength |
+| $\bar\lambda_{C}$ | $1/m$, the Compton wavelength |
 | $\partial^{2}/m^{2}$ | the parameter of corner $9$: derivatives over the mass the fluctuation carries |
 | $A$, $B$, $f$ | the one-loop coefficient, its finite part, and the tree invariant, as in the effective-theory article |
 

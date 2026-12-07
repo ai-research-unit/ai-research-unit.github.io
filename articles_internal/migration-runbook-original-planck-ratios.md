@@ -20,16 +20,16 @@ number; see the seventeenth-session block for the switch and its cost.
 |---|---|
 | files in scope | 2226 — 2088 in the physics pairs, 138 internal (the brief's 137 plus one page added since) |
 | physics pairs | 1044 |
-| pairs clean | 869 — of the 175 that fail, 0 fail on markup alone and 0 on the sentence alone |
-| pairs failing | 175 — **175 on a shape** (46 on a unit shape alone, 95 on a unit shape and the constant of action, 34 on the constant of action alone), **0 on markup alone**, 0 on the sentence alone. Counted **any-side**: 161 fail on both files |
-| internal files clean | 93 |
-| internal files failing | 45 — 18 on a unit shape alone, 15 on a unit shape and the constant of action, 12 on the constant of action alone, 0 on the sentence alone |
-| files failing | 381 — 336 physics, 45 internal. Decomposed by cause: **all 381 on a shape**, **0 on markup**, **0 on the sentence alone** |
-| the constant of action, files / occurrences | 237 $\hbar$ + 179 $h$ / 1 619 + 1 651 |
-| files carrying the sentence | 252 |
+| pairs clean | 876 — of the 168 that fail, 0 fail on markup alone and 0 on the sentence alone |
+| pairs failing | 168 — **168 on a shape** (43 on a unit shape alone, 93 on a unit shape and the constant of action, 32 on the constant of action alone), **0 on markup alone**, 0 on the sentence alone. Counted **any-side**: 157 fail on both files |
+| internal files clean | 96 |
+| internal files failing | 42 — 17 on a unit shape alone, 14 on a unit shape and the constant of action, 11 on the constant of action alone, 0 on the sentence alone |
+| files failing | 367 — 325 physics, 42 internal. Decomposed by cause: **all 367 on a shape**, **0 on markup**, **0 on the sentence alone** |
+| the constant of action, files / occurrences | 229 $\hbar$ + 173 $h$ / 1 595 + 1 642 |
+| files carrying the sentence | 264 |
 
 **Reading the table.** A *pair* fails if either file does; a *file* fails if it has a hard shape or a missing sentence;
-a *class* is a pair, and the three classes sum to the 175: 46 + 95 + 34, and every failing pair still fails on a shape —
+a *class* is a pair, and the three classes sum to the 168: 43 + 93 + 32, and every failing pair still fails on a shape —
 no file in the corpus now fails on the sentence alone. **No pair fails on markup any more.** The class split is computed on the **union**
 of both files' hard shapes, which is why clearing one side of a pair does not move the class — the pair is the unit,
 the file is the work. **Markup is a file's shape, not a pair's class**: a `$` written in the wrong place is the same
@@ -498,6 +498,64 @@ closed, because the new rule sees 65 lines that were always printed; the corpus 
 Class B's sites rose 2 507 → 2 544 for the same reason — the Hawking, black-hole and Unruh pages carry
 $\frac{h\,\kappa}{4\pi\,\pi\,c\,k_{B}}$ in every display and every table row, and none of those sites was counted
 before this session.
+
+**Measured after the twenty-ninth session** (seven pairs and three internal files, chosen by cost rather than by
+class: the cheapest five in A and B, the cheapest two in C, and the three notes with three or four sites).
+
+**The session's rule was "cheapest first", and it found the class boundaries were not where the queue said.** The
+twenty-eighth session's queue pointed at class A's cheap end (six, seven, nine). Those three pairs are now closed, and
+A's cheap end moved to **sixteen**: the 6–15 band is empty for the first time and A reads 0 / 0 / 0 / 32 / 11. B's cheap
+end is at four and C's at twelve. So the queue's *order* was right and its *arithmetic* was one session stale — the
+lesson is the one the twenty-seventh recorded, that a queue paragraph must be recomputed, not carried.
+
+| pair or file | sites | what was done |
+|---|---|---|
+| `every-resonance-is-infinitely-narrow-the-width-the-corner-deletes` | 9 + 10 | eight widths and masses: $91.19\ \mathrm{GeV}\to2.98\times10^{-18}$, $2.495\to8.15\times10^{-20}$, $80.38\to2.63\times10^{-18}$, $2.085\to6.81\times10^{-20}$, $172.7\to5.64\times10^{-18}$, $1.42\to4.64\times10^{-20}$, $125.25\to4.09\times10^{-18}$, $4.07\ \mathrm{MeV}\to1.33\times10^{-22}$; the widths are **ratios** and those four numbers do not move. `a meter reading` became `a reading off a dial` — the word list catches `meter` as a length, and the phrase means a number read off an instrument |
+| `static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first` | 8 + 0 | $0.1$–$1\ \mathrm{fm}\to2.47\times10^{18}$–$2.47\times10^{19}$, $0.87\ \mathrm{fm}\to2.15\times10^{19}$, $\mu=2\ \mathrm{GeV}\to6.54\times10^{-20}$; the parenthetical `which is $0.507\ \mathrm{GeV}^{-1}$` was **deleted, not converted**, because it is the same length written twice and the second writing is the banned one. The logarithms $3.89$, $1.36$ and the correction $0.203$ are unchanged: $\ln(1/(r^{2}\mu^{2}))$ is already a ratio |
+| `the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess` | 5 + 3 | $0.75\ \mathrm{GeV}\to2.45\times10^{-20}$, $0.5\ \mathrm{GeV}^{2}\to5.34\times10^{-40}$ (a squared unit converts as the square of the entry, which is the one place a wrong power is easy), $\alpha_s(2\ \mathrm{GeV})\to\alpha_s(\mu=6.54\times10^{-20})$ |
+| `the-gauge-loop-is-absent-not-small` | 3 + 0 | $h/2\pi\to\frac{1}{2\pi}$, $17\ \mathrm{GeV}\to5.55\times10^{-19}$ twice |
+| `six-corners-carry-a-mass-and-no-two-die-alike` | 4 + 0 | $h/2\pi\to\frac{1}{2\pi}$ (twice, one in a table row), $5.0\times10^{-21}\ \mathrm m\to1.23\times10^{14}$, $\bar\lambda_C=\hbar/2\pi mc\to1/m$ |
+| `the-fluid-wave-correspondence-which-constant-each-field-carries` | 9 + 4 | $e^{2\pi iS/h}\to e^{2\pi iS}$ (prose and table), $i\frac{h}{2\pi}\partial_t\to i\frac{1}{2\pi}\partial_t$, $\frac{hc}{8\pi^{2}\nu_m}\to\frac{c}{8\pi^{2}\nu_m}$, the phase $2\pi S/h\to2\pi S$, the constants row $\frac{h}{2\pi},m\to1/(2\pi),m$ |
+| `the-lagrangian-and-the-second-quantisation` | 9 + 4 | the promotion $\frac{1}{i h/2\pi}\to\frac{2\pi}{i}$ (four occurrences, one a table row), $i\frac{h}{2\pi}\delta^{3}\to i\frac{1}{2\pi}\delta^{3}$, the coupling $\frac{2\pi\varkappa}{h}\to2\pi\varkappa$ and $\frac{2\pi i\varkappa}{h}\to2\pi i\varkappa$ |
+| `the-primordial-model-on-a-frame-block-by-block` | 2 | $6\times10^{18}\ \mathrm{GeV^{4}}\to6.84\times10^{-60}$, `at a GeV` $\to$ `at $3.27\times10^{-20}$` |
+| `plan-of-the-action-category` | 3 | the section heading loses the symbol: `$c$, the action quantum and $k_B$`; the claim reads `the action quantum, which is $1/(2\pi)$ once the Planck unit is the unit, … and $k_m=2\pi mc$ appears` |
+| `mass-definition-and-interpretations` | 3 | $h/2\pi\to\frac{1}{2\pi}$ twice, and the scaling check rewritten in ratios: $c=3.34\times10^{-8}$, $m=3.67\times10^{7}$, $\vec p_{\Phi}=(0.0611,0.1223,0.1834)$, so $N=-1.50$ where the note had $-400$ |
+
+**Three readings this session, each of which changed a number rather than a unit.**
+
+*The Compton wavelength.* The page printed $\bar\lambda_C=\hbar/2\pi mc$ beside $5.0\times10^{-21}\ \mathrm m$ at
+$M_{\mathrm{VR}}$. The two halves disagree with each other: $\hbar/(2\pi mc)$ is $6.3$ times *smaller* than the printed
+metres, and $h/(mc)$ is the one that reproduces them. In this corpus's units, where $l_Pm_P=2\pi\hbar/c$ (the
+$\sqrt{2\pi}$ of §*H* item 2), the h-based wavelength is exactly $1/m$, and $1/m$ at $M_{\mathrm{VR}}=8.17\times10^{-15}$
+is $1.23\times10^{14}$ — the printed metres, to two digits. **So $\bar\lambda_C=1/m$ is the conversion that agrees with
+the page's own number, and the formula was a symbol slip, not a convention.** The pairing with the field-unit
+correction is exact: both were a page printing a symbol where it had computed a number.
+
+*A scaling check cannot keep its round numbers.* `mass-definition-and-interpretations` checked its norm on $c=10\
+\mathrm{m\,s^{-1}}$, $m=2\ \mathrm{kg}$ and $p=(1,2,3)\ \mathrm{kg\,m\,s^{-1}}$, and got $-400$. In ratios the same
+check is $c=3.34\times10^{-8}$, $m=3.67\times10^{7}$, $p=(0.0611,0.1223,0.1834)$ and the norm is $-1.50$. The check still
+does its job — it shows that $E/c\ne m$ when $c\ne1$ — and it loses the round number, which was an artefact of the SI
+choice. **That trade is the migration's, not the page's**, and it is the same trade every illustrative example in the
+corpus has taken.
+
+*A plan note is not exempt.* `plan-of-the-action-category` is a superseded plan whose only relation to a unit was a
+section heading naming $\hbar$. The heading now names *the action quantum* and the body writes $1/(2\pi)$, which is what
+that constant is once $h=1$. **A heading is part of the page**: the sweep scans headings, the brief bans the token
+everywhere, and a plan that is superseded is still a page in the corpus.
+
+| | after the twenty-eighth session | after the twenty-ninth |
+|---|---|---|
+| failing files | 381 — 336 physics, 45 internal | **367 — 325 physics, 42 internal** |
+| failing files by cause | 381 unit, 0 markup, 0 sentence | **367 unit, 0 markup, 0 sentence** |
+| failing pairs (any-side / both-side) | 175 / 161 | **168 / 157** |
+| pairs failing on a shape (A / B / C) | 46 / 95 / 34 | **43 / 93 / 32** |
+| their sites | 1 567 / 2 535 / 912 | **1 545 / 2 528 / 890** |
+| their files | 91 / 179 / 66 | **86 / 177 / 62** |
+| pairs clean | 869 | **876** |
+| $\hbar$ occurrences / files | 1 619 / 237 | **1 595 / 229** |
+| $h$ occurrences / files | 1 651 / 179 | **1 642 / 173** |
+| sentences | 252 | **264** |
+| markup sites / files | 0 / 0 | 0 / 0 |
 
 **Measured after the twenty-eighth session** (five pairs and three internal files, and one unit derived rather than
 guessed). The session was asked to continue the queue by its own head and to answer whether this note had been
@@ -1709,18 +1767,23 @@ countings are the hard ones), and a small tail of $h^{2}$ under $d^{3}p$. **No p
 its claim except the seven power-counting pages and `the-chain-after-the-action-from-the-integral`.** That is the
 measure of how much of the corpus is arithmetic and how little is argument.
 
-**Where the queue stands after the twenty-eighth session.** A reads 46 pairs in 91 files and 1 567 sites —
-0 / 0 / 3 / 32 / 11 over 1 / 2–5 / 6–15 / 16–40 / 41+; **the 1 and 2–5 bands are empty for the first time**, the cheap
-end is `the-ledger-of-two-collapses-in-a-non-abelian-gauge-theory` at six, and the head is still
-`the-landau-pole-triviality-and-vacuum-stability` at 103, then `the-lamb-shift-in-three-terms` at 71. B is 95 pairs in
-179 files and 2 535 sites — 0 / 6 / 32 / 41 / 16 — its cheapest `the-gauge-loop-is-absent-not-small` at three and its
-head `the-three-wavenumbers-of-a-particle` at 214. C is 34 pairs in 66 files and 912 sites — 0 / 0 / 8 / 19 / 7 —
-its cheap end at eleven (`the-berry-phase…` closed out of it) and its head at 56
-(`the-schrodinger-equation-in-biquaternionic-form`). Internal is 45 failing files: 18 / 15 / 12, no sentence-only file.
+**Where the queue stands after the twenty-ninth session.** A reads 43 pairs in 86 files and 1 545 sites —
+0 / 0 / 0 / 32 / 11 over 1 / 2–5 / 6–15 / 16–40 / 41+; **three of the five bands are empty**, the cheap end is
+`exercise-four-momentum-conservation-in-a-collision` at sixteen, then `the-parton-model-and-deep-inelastic-scattering`
+at seventeen, and the head is still `the-landau-pole-triviality-and-vacuum-stability` at 103 with `the-lamb-shift` at
+71. **This is the queue's whole remaining difficulty**: i.e. no pair in A is a quick substitution any more, and every
+one of the 43 is a page with sixteen or more sites to convert. B is 93 pairs in 177 files and 2 528 sites —
+0 / 4 / 32 / 41 / 16 — its cheap end at four (`the-classical-limit-that-is-not-free-gluon-self-coupling`,
+`the-ledger-of-two-collapses-which-two-of-the-four-terms-survive`), its head `the-three-wavenumbers-of-a-particle` at
+214. C is 32 pairs in 62 files and 890 sites — 0 / 0 / 6 / 19 / 7 — its cheap end at twelve
+(`the-higgs-mechanism-as-an-erasure-of-information`) and its head at 56
+(`the-schrodinger-equation-in-biquaternionic-form`). Internal is 42 failing files: 17 / 14 / 11, no sentence-only file,
+its cheap end at three (`approximations-of-the-primordial-massless-traceless-case`,
+`internal-summary-physics-of-the-primordial-model`, `the-hermitian-and-anti-hermitian-inventory`).
 
-**Read the table as two independent queues that share one rule.** Physics: 175 failing pairs, 336 failing files.
-Internal: 45 failing files out of 138. Together 381 failing files, every one carrying a unit shape, and on the unit
-side 5 014 sites to remove.
+**Read the table as two independent queues that share one rule.** Physics: 168 failing pairs, 325 failing files.
+Internal: 42 failing files out of 138. Together 367 failing files, every one carrying a unit shape, and on the unit
+side 4 963 sites to remove.
 **The class split is the $\varepsilon_{\mathrm{cls}}$ pass, not new work**: a pair whose only action constant was the
 classical-limit writing has no constant left to remove and has moved from B or C into A or into the clean count.
 (The review row counts the pairs and files that pass: 19 files, all physics, and it is not work. Its pairs are
@@ -1747,7 +1810,7 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 46 pairs, 1 567 sites, and the 16–40 band is the head
+### A. Physics, a unit shape and no $\hbar$ — 43 pairs, 1 545 sites, and the 16-site pair is the floor
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
@@ -1781,7 +1844,7 @@ phenomenology series — running couplings, hadron structure, the Landau pole, t
 PMNS matrix, the tree amplitudes — where every page quotes its scales in $\mathrm{GeV}$ and $\mathrm{MeV}$ and the
 band counts the occurrences, not the difficulty.
 
-### B. Physics, a unit shape and $\hbar$ — 95 pairs, 2 535 sites, order inside the pair
+### B. Physics, a unit shape and $\hbar$ — 93 pairs, 2 528 sites, order inside the pair
 
 **$\hbar$ first, then the units, then the sentence.** The $\hbar$ pass rewrites displays, and the sentence must land at
 the first number of Planck units, which the rewrite can move; placing it first means moving it twice. Bands: 0 / 10 /
@@ -1792,7 +1855,7 @@ and `the-spin-that-does-not-precess-bmt-with-no-field` — and its head is 214 s
 session without a line being written to most of it: the new action rule sees the $h\kappa$ and $h a$ of the Hawking,
 black-hole and Unruh pages, in every display and every table row, and none of those was counted before.
 
-### C. Physics, the action constant only — 34 pairs after eight passes
+### C. Physics, the action constant only — 32 pairs after eight passes
 
 **The convention is in §*The Five Replacements*, and it is now applied wherever the substitution is the whole job.**
 The constant is a *number* here, so every site is one of nine turns:
@@ -2256,6 +2319,9 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a logarithm's argument is a dimensionful number | and it carries no unit token, so neither instrument sees it. `dimensional-transmutation` prints `\ln(91.2/0.087)=6.95` with the energies bare: the sweep sees no shape and the gate no token, and the pair shipped both on the first pass. **After the units are gone, scan the old numerals by value**; a logarithm takes a ratio, so its value is also the check that the entries are right (`\ln(6.5353e-20/4.6400e-21)=2.6451`, `\ln(2.9801e-18/2.8428e-21)=6.9549`) |
 | a field unit is a conversion the note cannot write | it can: a field is a force per charge. $E_P^{\mathrm{field}}=F_P/q_P=2.574\,302\times10^{61}\ \mathrm{V\,m^{-1}}$, $B_P=A_P/l_P=8.586\,946\times10^{52}\ \mathrm T$, and with $c=1$ the two are the same number. The Euler–Heisenberg pair closed on the derivation, not on the sentence the previous session had planned |
 | a page with no Planck number needs no sentence | it can, when the pass itself put the ratio there. The Berry-phase article prints no power of ten but printed $\frac{2\pi}{h}$ twelve times; after the pass it prints $2\pi$, and the instrument's rule `needs = any hard shape or a Planck quantity` puts the sentence on it. Its mirror never carried the constant and takes none |
+| the Compton wavelength is $\bar\lambda_C=\hbar/2\pi mc$ | that formula is smaller than the number printed beside it by $6.3$, i.e. by $2\pi$. The wavelength the page had computed is $h/(mc)$, which in this corpus's units, where $l_Pm_P=2\pi\hbar/c$, is exactly $1/m$: $1/8.17\times10^{-15}=1.23\times10^{14}$, the printed $5.0\times10^{-21}\ \mathrm m$ in Planck units. The page printed a symbol where it had computed a number |
+| an illustrative example keeps its numbers through the migration | it does not, and it should not. The mass note's check ran on $c=10\ \mathrm{m/s}$, $m=2\ \mathrm{kg}$, $p=(1,2,3)$ and returned $-400$; in ratios it runs on $3.34\times10^{-8}$, $3.67\times10^{7}$, $(0.0611,0.1223,0.1834)$ and returns $-1.50$. The round number was an artefact of the SI choice, and the check's claim ($E/c\ne m$ when $c\ne1$) survives intact |
+| a heading is not a site, only the body is | it is a site. Three of the ten files this session were closed by heading or table work — `plan-of-the-action-category`'s section heading named $\hbar$, two table rows carried $h/2\pi$ — and the sweep scans both. A superseded plan is still a page |
 | the frequency unit is the second entry, inverted | it is, and the reciprocal is easy to get wrong in the direction of the exponent: $1\ \mathrm{Hz}=1.351\,385\times10^{-43}$, so $1.76\times10^{11}\ \mathrm{rad\,s^{-1}}=2.38\times10^{-32}$ — a small number, not a large one |
 | a power-of-ten number is a number of Planck units | it is not, and the mistake was mine. A regex for any `\times10^{n}` found 365 clean files "carrying a quantity and no sentence"; every one of the nine read was a **residual** — verified to $3.3\times10^{-16}$, preserved to $9\times10^{-16}$, agreement to $3.3\times10^{-4}$ — and the instrument's `has_quantity` already excludes them by context. The true count of files with a Planck-scale literal and no sentence is **nine**, eight residuals and one page failing on its own units. The sentence rule was right; the count was a regex |
 | the span checker reads inline code | it does not, and no renderer does. A dollar sign inside backticks is a quotation of the character, and the sweep's masking step strips those spans; the checker stripped fenced blocks only, so the note's own three quotations of the defect were reported as three KaTeX failures. With inline code stripped: 1 749 spans, 0 failed, and the corpus counts unchanged |

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The corner.** Corner 3, the composite: first $\varepsilon_{\mathrm{cls}}\to0$, then $v\to0$. It is the only corner that takes two
@@ -30,7 +32,7 @@ $$
 \qquad \frac{dQ^a}{d\tau}=-g_sf^{abc}u^\mu A^b_\mu Q^c\;}
 $$
 
-**Standing.** $C_F=\tfrac43$; $\alpha_s(2\ \mathrm{GeV})=0.2672$; the two-collapse result is the corner's density, and
+**Standing.** $C_F=\tfrac43$; $\alpha_s(\mu=6.54\times10^{-20})=0.2672$; the two-collapse result is the corner's density, and
 the precession equation is the colour charge's. Colour indices are imported.
 
 ## Origin of the Model
@@ -70,8 +72,8 @@ intermediate states.
 of electromagnetism: the charge's direction changes along the trajectory, so the force at one time is not the force at
 the next. The corner's trajectory is therefore a trajectory in colour space as well as in spacetime.
 
-**The precession's size.** $\omega=g_sB$: at $g_s=1.5$ and a field of $0.5$ GeV$^2$ (a modest hadronic scale) the
-frequency is $0.75$ GeV, comparable to the binding. So the precession is not a slow rotation superimposed on the
+**The precession's size.** $\omega=g_sB$: at $g_s=1.5$ and a field of $5.34\times10^{-40}$ (a modest hadronic scale) the
+frequency is $2.45\times10^{-20}$, comparable to the binding. So the precession is not a slow rotation superimposed on the
 motion; it is of the same order as the motion.
 
 ## The Solutions
@@ -143,7 +145,7 @@ the corner's failure at the light end.
    cent.
 2. **The charge's conservation.** $\sum_aQ^aQ^a$ is conserved by the precession equation, since $f^{abc}$ is
    antisymmetric.
-3. **The precession's frequency.** $\omega=g_sB=1.5\times0.5=0.75$ GeV at the quoted values.
+3. **The precession's frequency.** $\omega=g_sB=1.5\times0.5=2.45\times10^{-20}$ at the quoted values.
 4. **The ledger's count.** Four terms: one deleted, one constant, two dynamical.
 5. **The singlet's charge.** $Q^a=0$ for all $a$, so the precession is zero and the singlet's motion is Kepler's
    exactly at this order.

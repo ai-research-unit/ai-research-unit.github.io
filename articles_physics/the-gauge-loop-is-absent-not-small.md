@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-gauge-loop-is-absent-not-small_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The classical corner's error bar is $\alpha_{4}/\pi$, about two per cent at $M_{X}$, and it is a
@@ -155,7 +157,7 @@ loop expansion* has no argument there.
 should produce. The parent's $\alpha_{4}/\pi$ is defined because a gauge loop exists at every nonzero coupling; the
 case has none, and a percentage for it would price a term that is not in the effective action.
 
-**What the corner keeps.** The small parameter $h/2\pi$ and the series in it are intact, and the first neglected term
+**What the corner keeps.** The small parameter $\frac{1}{2\pi}$ and the series in it are intact, and the first neglected term
 is still named. What the corner loses is one of its three sectors and its error bar's currency.
 
 ## Three Ways a Coupling Leaves a Formula
@@ -265,7 +267,7 @@ not run at any order, for the same reason at every order.
 
 **The parent's running, for contrast.** The phase prints one running number: $1/\alpha_{4}$ from $17.2$ at $M_{X}$ to
 $74.2$ at $M_{P}$, a coupling that falls by a factor of four across nine e-folds, with the Landau pole the running
-predicts at $17\ \mathrm{GeV}$. At the value $1/\alpha_{4}$ is infinite at every scale, no pole's scale is ever
+predicts at $5.55\times10^{-19}$. At the value $1/\alpha_{4}$ is infinite at every scale, no pole's scale is ever
 reached, and the nine e-folds survive as an interval across which the coupling does not change.
 
 **Why the differential equation settles it.** The solution through $g_{4}(\mu_{0})=0$ is the constant zero, and it is
@@ -278,7 +280,7 @@ bar cannot be a growing percentage of nothing.
 | --- | --- | --- |
 | $\beta(g_{4})$ | $-(34/3)\,g_{4}^{3}/16\pi^{2}$ | zero at every order |
 | $1/\alpha_{4}$ across the window | $17.2$ to $74.2$ | $\infty$ at every scale |
-| the Landau pole | $17\ \mathrm{GeV}$ | no scale: the equation is $g'=0$ |
+| the Landau pole | $5.55\times10^{-19}$ | no scale: the equation is $g'=0$ |
 | nine e-folds, $M_{X}$ to $M_{P}$ | the coupling falls by a factor of four | nothing falls |
 | the matter running | quartic and Yukawa, gauge terms included | the same, gauge terms deleted |
 

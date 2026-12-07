@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-lagrangian-and-the-second-quantisation.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The corpus's one-particle actions are classical — their fields are wavefunctions, not operators — and the route from such an action to a quantum field theory has four steps, of which this family of articles takes the first, inventories the second, and takes neither the third nor the fourth: the Peierls bracket from the action's Green functions, the Dirac bracket where constraints exist, the promotion $\{\,,\,\}\to\frac{1}{i\frac{h}{2\pi}}[\,,\,]$, and the representation of the resulting algebra on a Fock space.
+**Claim.** The corpus's one-particle actions are classical — their fields are wavefunctions, not operators — and the route from such an action to a quantum field theory has four steps, of which this family of articles takes the first, inventories the second, and takes neither the third nor the fourth: the Peierls bracket from the action's Green functions, the Dirac bracket where constraints exist, the promotion $\{\,,\,\}\to\frac{2\pi}{i}[\,,\,]$, and the representation of the resulting algebra on a Fock space.
 
 ## The Load-Bearing Ideas
 
@@ -11,7 +11,7 @@
 |---|---|---|
 | 1 — Peierls bracket | the difference of retarded and advanced Green functions of the quadratic form, a classical bracket on the space of solutions | taken: derived from each action, e.g. the Pauli–Jordan function |
 | 2 — Dirac bracket | the same construction after the constraints are solved or representatives fixed | half: the constraints are stated and counted, the bracket is not constructed |
-| 3 — promotion | the bracket replaced by a commutator, $\{\,,\,\}\to\frac{1}{i\frac{h}{2\pi}}[\,,\,]$, the field becoming an operator | not taken: a postulate, Dirac's, stated elsewhere in the corpus |
+| 3 — promotion | the bracket replaced by a commutator, $\{\,,\,\}\to\frac{2\pi}{i}[\,,\,]$, the field becoming an operator | not taken: a postulate, Dirac's, stated elsewhere in the corpus |
 | 4 — representation | the operator algebra represented on a Fock space, where particles, the vacuum and the $S$-matrix live | not taken |
 
 ### 1. The point of departure is a quadratic action
@@ -56,7 +56,7 @@ with $\chi_{a}$ the constraints and $(C^{-1})_{ab}$ the inverse of their bracket
 The step from classical to quantum is the substitution of the bracket, applied to the fields themselves, and it is one line that changes what the symbols mean: a field that was a function of position becomes an operator-valued distribution, a bracket that was a classical product becomes a commutator, a solution becomes a state. The hand check takes the scalar's derived bracket and substitutes
 
 $$
-\{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')\ \longrightarrow\ [\xi_{\mathrm{fop,pot}}(\vec r),\pi_{\mathrm{fop}}(\vec r')]=i\tfrac{h}{2\pi}\,\delta^{3}(\vec r-\vec r'),
+\{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')\ \longrightarrow\ [\xi_{\mathrm{fop,pot}}(\vec r),\pi_{\mathrm{fop}}(\vec r')]=i\tfrac{1}{2\pi}\,\delta^{3}(\vec r-\vec r'),
 $$
 
 then expands $\xi_{\mathrm{fop,pot}}=\sum_{\imath}(a_{\imath}u_{\imath}+a_{\imath}^{\dagger}u_{\imath}^{*})$ in the free action's modes, and the commutator forces $[a_{\imath},a_{k'}^{\dagger}]=\delta_{kk'}$: the mode coefficients become creation and annihilation operators, the Fock space is the representation of that algebra, and the vacuum is the state annihilated by every $a_{\imath}$ — four lines, every one of them absent from the corpus. The substitution is a postulate and not a theorem: no classical statement forces it, since the bracket's algebraic properties are consistent with many deformations, and the promotion is selected by its agreement with experiment and its consistency, not by derivation from the action. It also does not by itself define the Hilbert space's inner product, order operators in an interacting theory, remove ultraviolet divergences, or produce the $S$-matrix — those are the fourth step's problems. And it forbids calling the family's articles quantum: an action whose bracket has not been promoted is classical however quantum its notation looks, a propagator that is a Green function of a classical operator is not a Feynman propagator until time ordering is imposed by the promotion, and a current that is a bilinear of a classical field is not an operator until the field is.
@@ -91,6 +91,6 @@ The corpus's one-particle actions complete the classical half of quantisation �
 
 ## What This Simplification Omits
 
-- The introduction's full framing of where the quantisation is stated elsewhere in the corpus and the internal-note reference, the conventions' coupling resolution $\kappa=\frac{2\pi\varkappa}{h}$, the rung-exclusion discussion in full, the closing display of the summary, the summary of notation, the summary section, and the further reading.
+- The introduction's full framing of where the quantisation is stated elsewhere in the corpus and the internal-note reference, the conventions' coupling resolution $\kappa=2\pi\varkappa$, the rung-exclusion discussion in full, the closing display of the summary, the summary of notation, the summary section, and the further reading.
 
 Kept: the four-step table with what is taken, half-taken and not taken; the quadratic action with $\mathcal{D}$'s four forms and the no-scattering remark; the Peierls construction with $G=G_{R}-G_{A}$, the Pauli–Jordan function, $\omega_{\mathrm{mode},m}$ and the derived canonical bracket, plus the degeneracy argument; the Dirac bracket formula, its three constraint sites and the four counts; the promotion with the substituted bracket, the mode expansion and $[a,a^{\dagger}]=\delta$, the postulate's status, its four omissions and its four prohibitions; the charge, stress and sign ledger; and the bridge's adds-and-relabels with the full list of what a quantised theory would need and the two excluded rungs.

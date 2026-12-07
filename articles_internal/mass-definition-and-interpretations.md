@@ -1,5 +1,7 @@
 # __Mass: The Definition, the Representatives and the Limits__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The claim.** The corpus has one definition of mass, and it is a value of the quaternionic norm taken on the material representative of the four-momentum:
@@ -54,7 +56,7 @@ $$
 m=\frac{1}{c}\sqrt{-\langle\tilde P_{\Phi}\rangle_{\natural}}\ \ge 0 ,
 $$
 
-with the positive root taken by convention. The division by $c$ is not cosmetic. A corpus that carries $\frac{h}{2\pi}$ and $c$ everywhere cannot identify a momentum with a mass, and the two differ by $\mathrm{L}\,\mathrm{T}^{-1}$.
+with the positive root taken by convention. The division by $c$ is not cosmetic. A corpus that carries $1/(2\pi)$ and $c$ everywhere cannot identify a momentum with a mass, and the two differ by $\mathrm{L}\,\mathrm{T}^{-1}$.
 
 **The mirror representative gives the same mass with the opposite sign.** Multiplication by the central imaginary exchanges the sectors and flips the norm, $N(i\tilde Q)=-N(\tilde Q)$, so
 
@@ -64,7 +66,7 @@ $$
 
 This is one element read in two sectors, the generator $\tilde P_{\Phi}$ and its informational reading $i\tilde P_{\Phi}$, the only four-momentum row *Physics Units and Common Elements Conventions* carries. The number $m$ is one number in both.
 
-**The check.** The numbers are a scaling check with $c$ carried explicitly: $c=10\ \mathrm{m\,s^{-1}}$, $m=2\ \mathrm{kg}$, $\vec p_{\Phi}=(1,2,3)\ \mathrm{kg\,m\,s^{-1}}$. The time coefficient on shell is $E/c=\sqrt{\lvert\vec p_{\Phi}\rvert^{2}+m^{2}c^{2}}$, and the computation gives $N(\tilde P_{\Phi})=-400=-m^{2}c^{2}$ and $N(i\tilde P_{\Phi})=+400=+m^{2}c^{2}$, in $(\mathrm{kg\,m\,s^{-1}})^{2}$.
+**The check.** The numbers are a scaling check with $c$ carried explicitly: $c=3.34\times10^{-8}$, $m=3.67\times10^{7}$, $\vec p_{\Phi}=(0.0611,0.1223,0.1834)$ — a slow speed, a macroscopic mass, and three small momenta, all in Planck units. The time coefficient on shell is $E/c=\sqrt{\lvert\vec p_{\Phi}\rvert^{2}+m^{2}c^{2}}$, and the computation gives $N(\tilde P_{\Phi})=-1.50=-m^{2}c^{2}$ and $N(i\tilde P_{\Phi})=+1.50=+m^{2}c^{2}$.
 
 ## Where the Corpus States It, and Where It Was Loose
 
@@ -137,7 +139,7 @@ A real scalar is central and Hermitian, so it lies in $\mathbb{B}_{\Psi}$. An im
 
 **This is the whole content of "the mass is Hermitian".** The sentence says that $m$ is real, because a real multiple of $e_t$ is fixed by the involution. Every real number is in $\mathbb{B}_{\Psi}$ under that rule: $2$, $\pi$ and a coupling constant as well. The sentence is true and carries no information about mass in particular.
 
-**So "the mass lies in $\mathbb{B}_{\Phi}$" is false as written.** What lies in $\mathbb{B}_{\Phi}$ is $imc\,e_t$, the mass term of the material equation, and the $i$ is what puts it there. The corpus's own sentence is exact on this point: the framework's external parameters — $\frac{h}{2\pi}$, $c$, a mass $m$, a coupling constant — enter the equations as real multiples of $e_t$, hence as central elements. Central and real, therefore Hermitian, therefore on the informational side of the centre.
+**So "the mass lies in $\mathbb{B}_{\Phi}$" is false as written.** What lies in $\mathbb{B}_{\Phi}$ is $imc\,e_t$, the mass term of the material equation, and the $i$ is what puts it there. The corpus's own sentence is exact on this point: the framework's external parameters — $1/(2\pi)$, $c$, a mass $m$, a coupling constant — enter the equations as real multiples of $e_t$, hence as central elements. Central and real, therefore Hermitian, therefore on the informational side of the centre.
 
 **The consequence for wording.** "Mass is defined on $\mathbb{B}_{\Psi}$" should not be written as a definition. It reports that the number is real. The definition is the boxed line, taken on $\tilde P_{\Phi}$; and the reason the definition is not circular is that the norm there is real and its value is a number.
 

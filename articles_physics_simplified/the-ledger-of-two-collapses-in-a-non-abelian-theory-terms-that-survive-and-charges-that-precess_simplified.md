@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Corner 3 takes two coordinates, $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$. Its ledger has four entries: $-\tfrac14G^2$ survives as the static potential, the bilinear as kinetic plus magnetic moment, the mass as a constant, and the $\theta$ term is deleted. The two collapses do not commute – the difference is $\alpha_sv^2=0.067$ – and the colour charge does not survive as a label but precesses with $\omega=g_sB$.
 
 $$
@@ -18,7 +20,7 @@ $$
 | corner | 3, the composite |
 | coordinates | $\varepsilon_{\mathrm{cls}}\to0$, then $v\to0$ |
 | terms deleted | loops and the $\theta$ contribution; lower spinors and relativity |
-| number printed | $\alpha_sv^2=0.067$; $\omega=g_sB=0.75$ GeV |
+| number printed | $\alpha_sv^2=0.067$; $\omega=g_sB=2.45\times10^{-20}$ |
 | refused | commutation of the two collapses, a fixed colour label |
 
 ## The Load-Bearing Ideas
@@ -39,7 +41,7 @@ $h$ first gives a fixed-coupling potential; $v$ first gives NRQCD with a running
 Neither collapse touches $\mathfrak{su}(3)$, so the charge keeps eight components and obeys $dQ^a/d\tau=-g_sf^{abc}u^\mu A^b_\mu Q^c$: a precession, with $\sum_aQ^aQ^a$ conserved.
 
 ### 6. The precession's size
-$\omega=g_sB=1.5\times0.5=0.75$ GeV, comparable to the binding. It is not a slow superimposed rotation but part of the motion.
+$\omega=g_sB=1.5\times0.5=2.45\times10^{-20}$, comparable to the binding. It is not a slow superimposed rotation but part of the motion.
 
 ### 7. The singlet's exception
 $Q^a=0$ for every $a$ in a singlet, so observable states do not precess; the precession is visible only in intermediate states.

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The corner.** Corner 3, the composite. Its solutions begin with the static potential, and this article states exactly
@@ -43,7 +45,7 @@ which turns $-C_F\alpha_s/r$ into a $1/r$ with a logarithm, and the $f^{abc}$ te
 order. Together they give the bracket above, with coefficient $7$ at three flavours.
 
 **The correction's size.** $\alpha_s\times7/(4\pi)=0.2672\times0.557=0.149$: fifteen per cent per logarithm. Over the
-range from $r=0.1$ to $1\ \mathrm{fm}$, $\ln(1/(r^2\mu^2))$ changes by about $2\ln10=4.6$, so the correction changes by
+range from $r=2.47\times10^{18}$ to $2.47\times10^{19}$, $\ln(1/(r^2\mu^2))$ changes by about $2\ln10=4.6$, so the correction changes by
 $0.68$ – sixty-eight per cent. The "first correction" is not small over the range of interest.
 
 **The tower's first correction.** The $1/m^2$ operators are a quarter of the Coulomb term in charm. So the two
@@ -60,7 +62,7 @@ $f^{abc}$ linearises it; keeping the coupling fixed removes the running. Both tr
 their effect on the solution, which is why they are one correction and not two.
 
 **The solution's regime.** The Coulomb solution is valid where $\alpha_s\ln(1/(r\mu))$ is small and where $v^2$ is
-small. At $r$ of order the Bohr radius, $0.87$ fm, both fail together, which is why the corner's "solution" is a
+small. At $r$ of order the Bohr radius, $2.15\times10^{19}$, both fail together, which is why the corner's "solution" is a
 boundary object.
 
 **What the equation yields at first order.** The bracket with coefficient $7$ is the equation's first-order answer, and
@@ -74,7 +76,7 @@ that order, and a pure Coulomb fit at first order is a fit with a systematic of 
 
 **The correction's size at a hadronic radius.** The bracket multiplies the Coulomb term by one plus
 $(\alpha_s/4\pi)(\tfrac{31}{9}C_A-\tfrac{10}{9}N_f)\ln(1/(r^2\mu^2))$, and at three flavours the coefficient of the
-logarithm is $7$. At $r=0.1$ fm, which is $0.507\ \mathrm{GeV}^{-1}$, and $\mu=1$ GeV the argument is $3.89$, its
+logarithm is $7$. At $r=2.47\times10^{18}$ and $\mu=6.54\times10^{-20}$ the argument is $3.89$, its
 logarithm is $1.36$, and with $\alpha_s/4\pi=0.0213$ the correction is $7\times0.0213\times1.36=0.203$: twenty per cent.
 
 **Where the logarithm changes sign.** At $r=1/\mu$ the logarithm vanishes and the correction is zero by construction;
@@ -82,7 +84,7 @@ below that radius it is negative and above it positive, so the first-order poten
 long distance and smaller at short. That sign change is the running, and it is why the potential is called exact at
 zeroth order: the $1/r$ is right, and the size of the $1/r$ is not.
 
-**What the solutions establish.** A twenty per cent correction at $0.1$ fm, a zero at $r=1/\mu$, and a coefficient of
+**What the solutions establish.** A twenty per cent correction at $2.47\times10^{18}$, a zero at $r=1/\mu$, and a coefficient of
 $7$. The potential's shape is the corner's, and its normalisation is the loop's, which is the sharpest statement of what
 "exact at zeroth order and wrong at first" means.
 
@@ -93,7 +95,7 @@ coefficient of the Wilson line that defines the potential: the potential is a ph
 dependence must vanish order by order. At first order the cancellation is between the loop's logarithm and the
 coefficient's anomalous dimension, and the residual is of second order.
 
-**What the residual is.** The residual $\mu$ dependence is $(\alpha_s/\pi)^2\ln(1/(r^2\mu^2))$, which at $2$ GeV is
+**What the residual is.** The residual $\mu$ dependence is $(\alpha_s/\pi)^2\ln(1/(r^2\mu^2))$, which at $\mu=6.54\times10^{-20}$ is
 $1.41\times10^{-3}\times1.36=1.9\times10^{-3}$ — two parts in a thousand, which is the truncation's error and not the
 potential's.
 
@@ -159,7 +161,7 @@ fixed-coupling first order. The running is first order, and the article's bracke
 |---|---|
 | $C_F$, $C_A$ | $\tfrac43$, $3$ |
 | $N_f$ | the number of flavours, $3$ |
-| $\alpha_s$ | $0.2672$ at $2$ GeV |
+| $\alpha_s$ | $0.2672$ at $\mu=6.54\times10^{-20}$ |
 | $v^2$ | $0.25$, the tower's parameter |
 | $\mu$ | the subtraction scale |
 | $r$ | the separation |
