@@ -107,9 +107,9 @@ The standing proposals, with their status.
 
 | Candidate | Mass range | Status | Framework's relation |
 |---|---|---|---|
-| WIMP, a stable weak multiplet | $4\times10^{-3}$ – $4\times10^{2}$ | Not found; direct detection limits exclude the simplest | None: no new multiplet available |
-| Axion | $4\times10^{-12}$ – $4\times10^{-9}$ | Viable; the corpus constructs it | [Constructed](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html) |
-| Sterile neutrino | $4\times10^{-6}$ | Viable; needs a right-handed singlet | [The seesaw article](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html) supplies it |
+| WIMP, a stable weak multiplet | $1.307\times10^{-22}$ – $1.307\times10^{-17}$ | Not found; direct detection limits exclude the simplest | None: no new multiplet available |
+| Axion | $1.307\times10^{-40}$ – $1.307\times10^{-37}$ | Viable; the corpus constructs it | [Constructed](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html) |
+| Sterile neutrino | $1.307\times10^{-25}$ | Viable; needs a right-handed singlet | [The seesaw article](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html) supplies it |
 | Hidden sector | Any | Viable but unconstrained | None: no second sector |
 | Primordial black holes | $10^{15}$–$10^{3}\,M_\odot$ | Constrained but not excluded in windows | None: not a particle question |
 
