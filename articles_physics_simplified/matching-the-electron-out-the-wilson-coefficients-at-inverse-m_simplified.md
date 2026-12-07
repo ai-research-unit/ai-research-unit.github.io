@@ -36,10 +36,12 @@ The matching produces two sets, not one: the four-photon pair from the photon ch
 
 ### 3. The numbers
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
-c_1=\frac{5.325\times10^{-5}}{90\times0.0682\ \mathrm{MeV^{4}}}=8.7\times10^{-6}\ \mathrm{MeV^{-4}},
+c_1=\frac{5.325\times10^{-5}}{90\times7.7753\times10^{-92}}=7.6311\times10^{84},
 \qquad
-c_2=\frac{7\times5.325\times10^{-5}}{360\times0.0682\ \mathrm{MeV^{4}}}=1.5\times10^{-5}\ \mathrm{MeV^{-4}}.
+c_2=\frac{7\times5.325\times10^{-5}}{360\times7.7753\times10^{-92}}=1.3157\times10^{85}.
 $$
 
 ### 4. The matching condition

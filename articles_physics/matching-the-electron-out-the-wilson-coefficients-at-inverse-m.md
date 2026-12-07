@@ -32,8 +32,10 @@ $$
 it is not the Euler–Heisenberg Lagrangian's history; and it is not a claim that the coefficients are free. It is the
 matching's result, its numbers and its order.
 
-**Standing.** The charge is $e$, the mass $m_e=0.511$ MeV, and the coefficients are quoted in MeV$^{-4}$ with
-$m_e^{4}=0.0682$ MeV$^{4}$ and $\alpha^{2}=5.325\times10^{-5}$. The next-order remainder is $(p/m_e)^{4}$.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Standing.** The charge is $e$, the mass $m_e=1.66976\times10^{-23}$, and the coefficients carry dimension $-4$ with
+$m_e^{4}=7.7753\times10^{-92}$ and $\alpha^{2}=5.325\times10^{-5}$. The next-order remainder is $(p/m_e)^{4}$.
 
 ## The Effective Theory
 
@@ -90,9 +92,9 @@ invariants moves.
 **The numbers.**
 
 $$
-c_1=\frac{5.325\times10^{-5}}{90\times0.0682\ \mathrm{MeV^{4}}}=8.7\times10^{-6}\ \mathrm{MeV^{-4}},
+c_1=\frac{5.325\times10^{-5}}{90\times7.7753\times10^{-92}}=7.6311\times10^{84},
 \qquad
-c_2=\frac{7\times5.325\times10^{-5}}{360\times0.0682\ \mathrm{MeV^{4}}}=1.5\times10^{-5}\ \mathrm{MeV^{-4}}.
+c_2=\frac{7\times5.325\times10^{-5}}{360\times7.7753\times10^{-92}}=1.3157\times10^{85}.
 $$
 
 **The matching's order.** The coefficients are known to $\alpha^{2}$, because the box is one loop. The next order
@@ -200,7 +202,7 @@ several widely separated scales, and this corner has one scale and does not need
 2. The coefficients in the $F$ basis. $c_1=\alpha^{2}/(90m_e^{4})$, $c_2=7\alpha^{2}/(360m_e^{4})$.
 3. The same pair in the $(\mathbf E,\mathbf B)$ basis. $2\alpha^{2}/45m_e^{4}$ times
 $[(\mathbf E^{2}-\mathbf B^{2})^{2}+7(\mathbf E\cdot\mathbf B)^{2}]$.
-4. The values. $8.7\times10^{-6}$ and $1.5\times10^{-5}$ MeV$^{-4}$.
+4. The values. $7.6311\times10^{84}$ and $1.3157\times10^{85}$.
 5. The dimension. $-4$, i.e. $1/m_e^{4}$.
 6. The loop order. One, giving $\alpha^{2}$.
 7. The absence. No dimension-6 purely photonic operator.
@@ -223,8 +225,8 @@ inverse-mass expansion's truncation is the corner's $(p/m_e)^{4}$.
 
 | quantity | value |
 |---|---|
-| $c_1$ | $8.7\times10^{-6}$ MeV$^{-4}$ |
-| $c_2$ | $1.5\times10^{-5}$ MeV$^{-4}$ |
+| $c_1$ | $7.6311\times10^{84}$ |
+| $c_2$ | $1.3157\times10^{85}$ |
 | dimension | 8 |
 | loop order | one, $\alpha^{2}$ |
 | matching point | $m_e$ |
@@ -240,7 +242,7 @@ the corner's error.
 | $c_1$ | the $(F^{2})^{2}$ coefficient |
 | $c_2$ | the $(F\tilde F)^{2}$ coefficient |
 | $F\tilde F$ | the pseudoscalar invariant |
-| $m_e^{4}$ | $0.0682$ MeV$^{4}$ |
+| $m_e^{4}$ | $7.7753\times10^{-92}$ |
 | $(p/m_e)^{4}$ | the corner's remainder |
 
 ## Further Reading
