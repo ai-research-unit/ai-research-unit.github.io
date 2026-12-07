@@ -36,3 +36,31 @@ missing multiplication and a thin space settles it without changing the value.
 
 Article: once, above §*The Density and the Action from the Force*. Mirror: once, before the first display.
 Sweep eleven zeros on both; gate `PASS` on both.
+
+## The $c$-pass, applied 2026-12-06 — and the display the runbook names does not exist
+
+§*H* item 5 described this page as writing $L_{0}+L_{2}/c^{2}+L_{4}/c^{4}$. **It does not.** The page has no such
+display and no $L_{2}$; it labels every order in the article's prose, in the check list and in the table by the symbol
+$1/c^{2}$ itself. Counted: **32** `$1/c^{2}$`, **6** `$1/c^{4}$`, **3** `$1/c$`, **1** `$c^{-2}$` in the article;
+11 + 3 + 1 + 1 in the mirror.
+
+Under $c=1$ every one of those labels reads $1$ and the classification collapses, so the migration is reading (a) of
+the hold — count orders in the ratio the page already prints, $(v/c)^{2}=(Z\alpha)^{2}$:
+
+| printed | replaced by | sites (article / mirror) |
+|---|---|---|
+| `$c^{-2}$` in the title | `$(v/c)^{2}$` | 1 / 1 |
+| `$1/c^{2}$` | `$(v/c)^{2}$` | 32 / 11 |
+| `$1/c^{4}$` | `$(v/c)^{4}$` | 6 / 3 |
+| `$1/c$` ("the $1/c$ series", "expanded in $1/c$") | `$v/c$` | 3 / 1 |
+| `$m_ec^{2}$` (4 / 2) | `$m_e$` | 4 / 2 |
+
+No new symbol: $(v/c)^{2}$ and $(Z\alpha)^{2}$ are both already printed, and the page distinguishes them correctly — the
+general two-charge expansion is in $v/c$, the bound-state value is $(Z\alpha)^{2}$. The term ordering survives as an
+ordering by a ratio of two speeds, which is what §*E* asks for. The title now reads "The Exact $(v/c)^{2}$
+Current–Current Term and Its $(Z\alpha)^2$ Error".
+
+**The four eV conversions committed earlier this session are unchanged** ($7.2\times10^{-4}\to2.3527\times10^{-32}$,
+$1.45\times10^{-3}\to4.7381\times10^{-32}$), and the `\pi\,r` spacing fix stands.
+
+Sweep `PASS (0 hard, 0 review)` on both files; gate `PASS (0 hard hits)` on both. The hold is closed.
