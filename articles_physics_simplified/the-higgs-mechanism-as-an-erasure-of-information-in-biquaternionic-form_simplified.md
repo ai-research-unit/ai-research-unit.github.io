@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-higgs-mechanism-as-an-erasure-of-information-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The word "erasure" is exact in one sense and misleading in another, and the distinction is the whole content: the phase of the scalar is erased from the observable description, because before the breaking the scalar has a radial and an angular real field and after it the angular field is not an independent physical field, but the information in the phase is not destroyed — it reappears as the longitudinal polarisation of the connection, the degree of freedom a massless vector does not have and a massive vector does, so the total count is conserved and the mass $M_A=2\pi ϙ v/h$ is an invariant record of what the vacuum did.
+**Claim.** The word "erasure" is exact in one sense and misleading in another, and the distinction is the whole content: the phase of the scalar is erased from the observable description, because before the breaking the scalar has a radial and an angular real field and after it the angular field is not an independent physical field, but the information in the phase is not destroyed — it reappears as the longitudinal polarisation of the connection, the degree of freedom a massless vector does not have and a massive vector does, so the total count is conserved and the mass $M_A=2\pi ϙ v$ is an invariant record of what the vacuum did.
 
 The two statements do not contradict each other because the phase is a *pure redundant direction*: a rotation of the phase is a local transformation, so two vacua differing by a phase are two descriptions of one configuration — the erasure is of the description, and the physics is relocated.
 
@@ -38,10 +38,10 @@ The two numbers the interpretation needs: the rank is the number of directions w
 Choose
 
 $$
-\Gamma(\tilde Q)=-\frac{h}{2\pi ϙ\,v}\,\vartheta_{\mathrm{fld}}(\tilde Q),
+\Gamma(\tilde Q)=-\frac{1}{2\pi ϙ\,v}\,\vartheta_{\mathrm{fld}}(\tilde Q),
 $$
 
-so that the covariant phase factor is $\exp(i\theta_{\mathrm{cph}})=\exp(-i\theta_{\mathrm{gld}})$ with $\theta_{\mathrm{cph}}:=ϙ\,2\pi\Gamma/h$, and
+so that the covariant phase factor is $\exp(i\theta_{\mathrm{cph}})=\exp(-i\theta_{\mathrm{gld}})$ with $\theta_{\mathrm{cph}}:=ϙ\,2\pi\Gamma$, and
 
 $$
 \xi\longmapsto\exp(i\theta_{\mathrm{cph}})\xi=\tfrac{1}{\sqrt2}(v+h)\exp(i\theta_{\mathrm{gld}})\exp(-i\theta_{\mathrm{gld}})=\tfrac{1}{\sqrt2}(v+h),
@@ -50,10 +50,10 @@ $$
 which is the unitary fixing condition: the scalar is a single real field $h$, and the removal is effected entirely by a local transformation — which is what makes the erased object a redundant label rather than a physical field. The same transformation shifts the connection,
 
 $$
-A_{2,\imath}=A_{\imath}-\frac{\partial\Gamma}{\partial R_{\imath}}=A_{\imath}+\frac{h}{2\pi ϙ\,v}\frac{\partial\vartheta_{\mathrm{fld}}}{\partial R_{\imath}},
+A_{2,\imath}=A_{\imath}-\frac{\partial\Gamma}{\partial R_{\imath}}=A_{\imath}+\frac{1}{2\pi ϙ\,v}\frac{\partial\vartheta_{\mathrm{fld}}}{\partial R_{\imath}},
 $$
 
-so that $\mathcal{A}_{\imath}=A_{\imath}+\frac{h}{2\pi ϙ v}\partial_{\imath}\vartheta_{\mathrm{fld}}$ is invariant, and the mass term depends on it rather than on $A_{\imath}$ alone; the two terms are not separately physical. What appears as the removal of one field and the shift of another is one local transformation: the erasure and the modification are the same operation seen from the two ends — the mechanism *uses* the redundancy rather than suffering it.
+so that $\mathcal{A}_{\imath}=A_{\imath}+\frac{1}{2\pi ϙ v}\partial_{\imath}\vartheta_{\mathrm{fld}}$ is invariant, and the mass term depends on it rather than on $A_{\imath}$ alone; the two terms are not separately physical. What appears as the removal of one field and the shift of another is one local transformation: the erasure and the modification are the same operation seen from the two ends — the mechanism *uses* the redundancy rather than suffering it.
 
 ### 4. Where the information goes: a conserved count
 
@@ -67,22 +67,22 @@ The balance $2+2=1+3$ is the conservation statement: one scalar mode ceased to b
 The physical content of the relocation is the mass, and its derivation is the derivation of a record. At the constant vacuum $\xi=v/\sqrt2$ — the unitary condition, where $\mathcal{A}_{\imath}=A_{\imath}$ — the ordinary derivative vanishes and
 
 $$
-D_{\imath}\xi\Big|_{\mathrm{vac}}=\frac{2\pi i\,ϙ}{h}A_{\imath}\frac{v}{\sqrt2},
+D_{\imath}\xi\Big|_{\mathrm{vac}}=2\pi i\,ϙA_{\imath}\frac{v}{\sqrt2},
 $$
 
 so the invariant kinetic term becomes a quadratic form in the connection,
 
 $$
--\sum_{\imath,\jmath}g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)\Big|_{\mathrm{vac}}=-\frac{ϙ^2v^2}{2\,\frac{h^2}{4\pi^2}}\,\mathrm{Sc}\bigl(\tilde A_\Phi^{\natural}\tilde A_\Phi\bigr),
+-\sum_{\imath,\jmath}g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)\Big|_{\mathrm{vac}}=-\frac{ϙ^2v^2}{2\,\frac{1}{4\pi^2}}\,\mathrm{Sc}\bigl(\tilde A_\Phi^{\natural}\tilde A_\Phi\bigr),
 $$
 
 the last step using the material-sector reality condition $\tilde A_\Phi\in\mathbb{B}_\Phi$, which makes $\sum_{\imath,\jmath}g_{\imath\jmath}A_{\imath}^*A_{\jmath}=A_0^2+\vec A^2=\langle\tilde A_\Phi,\tilde A_\Phi\rangle_{\natural}$ — the two sides would differ for a connection with four unconstrained complex components — hence
 
 $$
-M_A^2=\frac{(2\pi)^2ϙ^2v^2}{h^2},\qquad M_A=\frac{2\pi ϙ\,v}{h},
+M_A^2=(2\pi)^2ϙ^2v^2,\qquad M_A=2\pi ϙ\,v,
 $$
 
-recomputed by two independent routes on the non-axis-aligned connection $A_0=0.37i$, $A_1=0.82$, $A_2=-0.51$, $A_3=0.29$ — $A_0$ imaginary and the rest real, as $\mathbb{B}_\Phi$ requires — at $\kappa=\frac{2\pi ϙ}{h}=0.7$ and $v=1.3$. The mass is the record of the breaking: the vacuum family is a circle, but every member yields the same $v$ and hence the same mass — the surviving information is one invariant number, and the phase information the erasure removed was never physical.
+recomputed by two independent routes on the non-axis-aligned connection $A_0=0.37i$, $A_1=0.82$, $A_2=-0.51$, $A_3=0.29$ — $A_0$ imaginary and the rest real, as $\mathbb{B}_\Phi$ requires — at $\kappa=2\pi ϙ=0.7$ and $v=1.3$. The mass is the record of the breaking: the vacuum family is a circle, but every member yields the same $v$ and hence the same mass — the surviving information is one invariant number, and the phase information the erasure removed was never physical.
 
 ### 5. The map: *-unitary on the whole, many-to-one on the observables
 
@@ -109,8 +109,8 @@ Supplied by the algebra and recomputed here: the complex central scalar with its
 ## Five-Sentence Summary
 
 1. The scalar potential has a circle of minima at $|\xi|=v/\sqrt2$ and a Hessian of rank one — $2\beta v^2$ along the radial field $h$, zero along the phase — so the count of records is one and the count of erased labels is one, and the flat direction is unrecordable as well as unrecorded.
-2. The erasure is an explicit local transformation $\Gamma=-h\vartheta_{\mathrm{fld}}/(2\pi ϙ v)$ that puts the scalar into the single real field $h$ and shifts the connection so that $\mathcal{A}_{\imath}=A_{\imath}+\frac{h}{2\pi ϙ v}\partial_{\imath}\vartheta_{\mathrm{fld}}$ is invariant — one operation seen from two ends.
-3. Nothing is lost: the count balances as $2+2=1+3$, the phase's degree of freedom reappearing as the longitudinal polarisation, and the mass $M_A=2\pi ϙ v/h$ with $M_A^2=(2\pi)^2ϙ^2v^2/h^2$ is the invariant record every point of the circle yields.
+2. The erasure is an explicit local transformation $\Gamma=-\vartheta_{\mathrm{fld}}/(2\pi ϙ v)$ that puts the scalar into the single real field $h$ and shifts the connection so that $\mathcal{A}_{\imath}=A_{\imath}+\frac{1}{2\pi ϙ v}\partial_{\imath}\vartheta_{\mathrm{fld}}$ is invariant — one operation seen from two ends.
+3. Nothing is lost: the count balances as $2+2=1+3$, the phase's degree of freedom reappearing as the longitudinal polarisation, and the mass $M_A=2\pi ϙ v$ with $M_A^2=(2\pi)^2ϙ^2v^2$ is the invariant record every point of the circle yields.
 4. The map is $*$-unitary on the full degrees of freedom and many-to-one on the observables, so the loss is exactly the information in an orbit — zero — which makes the case a relocation, distinct from confinement's genuine loss and from mere redundancy.
 5. The vacuum is a stable record selected by structure rather than environment, so the erasure costs no $k_BT\ln2$: a redundant coordinate need not go anywhere, and only if the phase were a physical variable would the operation be a Landauer-priced reset.
 
@@ -122,4 +122,4 @@ The Higgs mechanism erases a redundant coordinate and not a record — the phase
 
 - The summary, notation table, further reading, the six open questions, the citation list of nine companion articles, and the detailed discussion of the channel's $*$-unitary action beyond its statement and one check.
 
-Kept: the claim with $M_A=2\pi ϙv/h$ and $v/\sqrt2$; the redundancy resolution; the potential with $\beta>0$ and the circle; the doublet parametrisation with $\theta_{\mathrm{gld}}=\vartheta_{\mathrm{fld}}/v$; both masses; the classical-continuum remark; the two non-observability facts with the $\digamma_{\mathrm{cph}}$ action; the $3\times10^{-16}$ check at $\xi=0.8-0.35i$; the potential expansion and Hessian with rank one; the $3.38000000$ finite-difference check at $\beta=1$, $v=1.3$; the rank/kernel reading and the $\dim(G/H)$ count; the unrecordable argument; the full local transformation with $\Gamma$, $\theta_{\mathrm{cph}}$, the unitary condition and the connection shift; the invariant combination; the redundancy-use remark; the full degree-of-freedom table and $2+2=1+3$; the vacuum derivative; the kinetic-term quadratic form with the reality condition; $M_A^2$ and $M_A$ with the numerical connection and $\kappa=0.7$, $v=1.3$; the record reading; the relative-entropy invariance with the Bloch vectors and the $2.0$-radian rotation; the fibre/quotient argument; the redundancy/loss/relocation triad with both tests; the stable-record and decoherence contrast; the Landauer comparison with $k_BT\ln2$ and the reset caution; and the supplied/transcribed/not-supplied ledger with the $\beta$ and non-abelian gaps.
+Kept: the claim with $M_A=2\pi ϙv$ and $v/\sqrt2$; the redundancy resolution; the potential with $\beta>0$ and the circle; the doublet parametrisation with $\theta_{\mathrm{gld}}=\vartheta_{\mathrm{fld}}/v$; both masses; the classical-continuum remark; the two non-observability facts with the $\digamma_{\mathrm{cph}}$ action; the $3\times10^{-16}$ check at $\xi=0.8-0.35i$; the potential expansion and Hessian with rank one; the $3.38000000$ finite-difference check at $\beta=1$, $v=1.3$; the rank/kernel reading and the $\dim(G/H)$ count; the unrecordable argument; the full local transformation with $\Gamma$, $\theta_{\mathrm{cph}}$, the unitary condition and the connection shift; the invariant combination; the redundancy-use remark; the full degree-of-freedom table and $2+2=1+3$; the vacuum derivative; the kinetic-term quadratic form with the reality condition; $M_A^2$ and $M_A$ with the numerical connection and $\kappa=0.7$, $v=1.3$; the record reading; the relative-entropy invariance with the Bloch vectors and the $2.0$-radian rotation; the fibre/quotient argument; the redundancy/loss/relocation triad with both tests; the stable-record and decoherence contrast; the Landauer comparison with $k_BT\ln2$ and the reset caution; and the supplied/transcribed/not-supplied ledger with the $\beta$ and non-abelian gaps.

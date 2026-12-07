@@ -5,13 +5,13 @@
 
 **Claim.** Counting one spatial derivative of the phase as order zero and one spatial derivative of the scale as order $\epsilon$, the parent's exact pair separates into three orders — the Hamilton–Jacobi equation, the transport equation, which is exact at every order, and the quantum potential at order two — so the limit truncates one line and leaves the other untouched, and the discarded term is never uniformly small.
 
-**Symbols:** $\varrho$ the scale (amplitude); $\theta_{\mathrm{pha}}$ the phase; $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$; $\vec\nabla_\Phi$ the biquaternionic gradient; $\Delta_\Phi$ its Laplacian; $\nu_\Phi=\lvert\vec p\rvert/h$ the phase's wave number; $L$ the length over which the scale varies, $L^{-1}=\lvert\vec\nabla_\Phi\ln\varrho\rvert$; $\epsilon=1/(2\pi\nu_\Phi L)$; $Q$ the quantum potential; $V$ the potential; $m$ the mass; $\nu_m$ the mass frequency.
+**Symbols:** $\varrho$ the scale (amplitude); $\theta_{\mathrm{pha}}$ the phase; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\vec\nabla_\Phi$ the biquaternionic gradient; $\Delta_\Phi$ its Laplacian; $\nu_\Phi=\lvert\vec p\rvert$ the phase's wave number; $L$ the length over which the scale varies, $L^{-1}=\lvert\vec\nabla_\Phi\ln\varrho\rvert$; $\epsilon=1/(2\pi\nu_\Phi L)$; $Q$ the quantum potential; $V$ the potential; $m$ the mass; $\nu_m$ the mass frequency.
 
 ## The Load-Bearing Ideas
 
 ### 1. The criterion is a ratio of two gradients
 
-The momentum acting on the word separates as $\tilde p\tilde\Xi=[\vec\nabla_\Phi S-i\frac{h}{2\pi}\vec\nabla_\Phi\ln\varrho]\tilde\Xi$, and the two terms carry different powers: $\frac{\lvert h\vec\nabla_\Phi\ln\varrho\rvert}{2\pi\lvert\vec\nabla_\Phi S\rvert}\sim\epsilon$ while $\frac{1}{4\pi^{2}\nu_\Phi^{2}}\lvert\frac{\Delta_\Phi\varrho}{\varrho}\rvert\sim\epsilon^{2}$. The second ratio is the quantum potential over the kinetic energy — a square where the first is linear, and the two are the only ratios the pair contains. Only spatial derivatives carry $\epsilon$: the phase and its gradient are order zero, every derivative of the scale costs one power, and the time derivative is not ordered at all, because the equation is first order in time. The limit therefore truncates one of the parent's two lines and leaves the other exact; the asymmetry is the content and not a stylistic choice.
+The momentum acting on the word separates as $\tilde p\tilde\Xi=[\vec\nabla_\Phi S-i\frac{1}{2\pi}\vec\nabla_\Phi\ln\varrho]\tilde\Xi$, and the two terms carry different powers: $\frac{\lvert\vec\nabla_\Phi\ln\varrho\rvert}{2\pi\lvert\vec\nabla_\Phi S\rvert}\sim\epsilon$ while $\frac{1}{4\pi^{2}\nu_\Phi^{2}}\lvert\frac{\Delta_\Phi\varrho}{\varrho}\rvert\sim\epsilon^{2}$. The second ratio is the quantum potential over the kinetic energy — a square where the first is linear, and the two are the only ratios the pair contains. Only spatial derivatives carry $\epsilon$: the phase and its gradient are order zero, every derivative of the scale costs one power, and the time derivative is not ordered at all, because the equation is first order in time. The limit therefore truncates one of the parent's two lines and leaves the other exact; the asymmetry is the content and not a stylistic choice.
 
 ### 2. Order zero is the eikonal, and its quadratic form is the cone's
 
@@ -23,7 +23,7 @@ $\frac{\partial\varrho^{2}}{\partial t'}+\vec\nabla_\Phi\cdot(\varrho^{2}\frac{\
 
 ### 4. Order two is the quantum potential, and its ratio is not bounded
 
-The deleted term is $Q=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$, the parent's own expression, the third term of the real line and the only term the limit deletes. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ and $\epsilon=1/(2\pi\nu_\Phi\sigma)$, $\frac{\lvert Q\rvert}{E-V}=\epsilon^{2}\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\rvert$:
+The deleted term is $Q=-\frac{c}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$, the parent's own expression, the third term of the real line and the only term the limit deletes. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ and $\epsilon=1/(2\pi\nu_\Phi\sigma)$, $\frac{\lvert Q\rvert}{E-V}=\epsilon^{2}\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\rvert$:
 
 | $\lvert x\rvert/\sigma$ | $0$ | $1$ | $\sqrt2$ | $2$ | $3$ |
 | --- | --- | --- | --- | --- | --- |

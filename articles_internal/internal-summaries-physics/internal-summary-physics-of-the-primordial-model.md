@@ -1,5 +1,7 @@
 # __Internal Summary of the Biquaternion Universe Primordial Model__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **What this file is.** A compressed map of the menu section *Biquaternion Universe Primordial Model*, thirty-seven articles counted from the anchors of `physics.md` at the time of writing, in the menu's four subsections: generalities (eighteen), particles of spin $1$ (twelve), particles of spin $1/2$ (three), particles of spin $0$ (four). It gives the objects, the boxed equations and the non-trivial claims. No proofs: an agent re-derives them. Every formula is copied from the article named in the section.
@@ -128,7 +130,7 @@ b_0=\tfrac{26}{3}=8.67,\qquad
 \Delta\Bigl(\tfrac{1}{\alpha}\Bigr)=\frac{\tfrac{26}{3}-7}{2\pi}\ln\frac{M_X}{M_{\mathrm{VR}}}=0.265\,\ln\frac{M_X}{M_{\mathrm{VR}}}.
 $$
 
-**The non-trivial claim.** $b_0$ is a **diagnostic of the scalar content**, not a number: the Hermitian matrix gives $\tfrac{26}{3}$, a complex one $8$, a matrix with a two-valued label $\tfrac{20}{3}$, and each doubling of the real components doubles the term. The phase is asymptotically free and weakly coupled everywhere it exists; the two-loop term is about two per cent of the change; the pole at $885\ \mathrm{MeV}$ is arithmetic below the transition and not a prediction. A boundary condition is a value taken from experiment; a running is a computation, and the section keeps them apart.
+**The non-trivial claim.** $b_0$ is a **diagnostic of the scalar content**, not a number: the Hermitian matrix gives $\tfrac{26}{3}$, a complex one $8$, a matrix with a two-valued label $\tfrac{20}{3}$, and each doubling of the real components doubles the term. The phase is asymptotically free and weakly coupled everywhere it exists; the two-loop term is about two per cent of the change; the pole at $2.89\times10^{-20}$ is arithmetic below the transition and not a prediction. A boundary condition is a value taken from experiment; a running is a computation, and the section keeps them apart.
 
 **Source.** `articles_physics/the-primordial-coupling.md`.
 
@@ -269,7 +271,7 @@ $$
 
 ## 18. No Confinement Above $M_{\mathrm{VR}}$
 
-**The negative statement the block owes.** Nothing confines above $M_{\mathrm{VR}}$: the coupling there is $\alpha_s\approx0.08$ at $250\ \mathrm{TeV}$, so the phase is perturbative, and the group is broken at $M_{\mathrm{VR}}$ by $\Xi$, so no confining $\mathrm{SU}(4)$ phase occurs anywhere in the model's history.
+**The negative statement the block owes.** Nothing confines above $M_{\mathrm{VR}}$: the coupling there is $\alpha_s\approx0.08$ at $8.17\times10^{-15}$, so the phase is perturbative, and the group is broken at $M_{\mathrm{VR}}$ by $\Xi$, so no confining $\mathrm{SU}(4)$ phase occurs anywhere in the model's history.
 
 **The non-trivial claim.** Two mechanisms are kept apart: **a phase that never exists** and **a phase that confines** are different absences. Eleven e-folds of perturbative coupling separate the transition from any strong dynamics. What the absence forbids: a deconfinement transition, a primordial plasma of free preons, a cosmological relic of the unbroken phase.
 
@@ -360,7 +362,7 @@ $$
 
 **Five results to keep.** The fifteen is $16-1$, and tracelessness forces the corner, which is charge quantisation. One coupling, one connection, fifteen first-class constraints. The printed fifteen is not orthogonal: one Gram entry, $\langle d_{2},d_{3}\rangle=-1$, forces the rotation $c_{2},c_{3}$. No exponential of the fifteen is a boost, proved three ways. The model is vector-like by theorem, so the transition is the only place chirality can enter.
 
-**The ledger.** The group, the count, the arrays, the rotors, the commutation rules, the classification and the action are built. The coupling's value is imported at $M_X$ and run upward. Flavour, the number of generations, the scalar's quartic values and the chirality are not derived. Every number that comes from experiment is marked as such, and the $885\ \mathrm{MeV}$ pole is arithmetic outside the theory's claim.
+**The ledger.** The group, the count, the arrays, the rotors, the commutation rules, the classification and the action are built. The coupling's value is imported at $M_X$ and run upward. Flavour, the number of generations, the scalar's quartic values and the chirality are not derived. Every number that comes from experiment is marked as such, and the $2.89\times10^{-20}$ pole is arithmetic outside the theory's claim.
 
 ## Summary of Notation
 

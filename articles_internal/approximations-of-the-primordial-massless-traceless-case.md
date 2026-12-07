@@ -3,6 +3,8 @@
 Internal working note. No menu links it and no sitemap lists it. Fourth of the set: the parent's *The Approximations
 of the Primordial Phase*, the force-free note, the traceless-Yukawa note, and this one.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The case is $\mu_{\Xi}=0$. Eleven rows to ten, seven types unchanged, ten constants to nine, four blocks unchanged,
 the ledger $15=10+5$ to $14=9+5$. The spectrum is fifteen at $0$ and one at $4\mu_{s}$.
 
@@ -20,7 +22,7 @@ found by computing at the value.
 
 **What the test decides.** Whether a corner's *formula* changes. It says nothing about whether the corner's
 *subject* still exists. Those are different questions, and the classical corner separates them: its parameter
-$h/2\pi$ contains no mass, so by the occurrence test it is untouched — and yet it is the corner in which the category
+is $1/(2\pi)$, which contains no mass, so by the occurrence test it is untouched — and yet it is the corner in which the category
 has nothing left to talk about.
 
 **So this note uses two tests, and they answer different questions.** Occurrence says which corners move. It cannot
@@ -121,9 +123,9 @@ removed.**
 **Corners 2 and 9, the two that are restored off the symmetric point.** Both parameters go through a mass that
 vanishes at $\Xi=0$:
 
-- Corner 2's $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ needs a Compton wavelength, and $\bar\lambda_{C}=\hbar/2\pi mc$
+- Corner 2's $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ needs a Compton wavelength, and $\bar\lambda_{C}=1/m$
   diverges for the fifteen at $\Xi=0$. The parent grounds the corner on the sixteen scalars having "an intrinsic
-  length: their Compton wavelength, $5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$" — a number that exists because the
+  length: their Compton wavelength, $1.23\times10^{14}$ at $M_{\mathrm{VR}}$" — a number that exists because the
   parent's scalars have mass $\mu_{\Xi}$.
 - Corner 9's $\partial^{2}/m^{2}$ is undefined where $m=0$.
 

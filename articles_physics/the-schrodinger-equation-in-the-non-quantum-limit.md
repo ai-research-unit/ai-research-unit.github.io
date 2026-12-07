@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-schrodinger-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 Take the complete polar decomposition of the parent, count one spatial derivative of the phase as order one and one spatial derivative of the scale as order $\epsilon$, and the exact pair the parent prints separates into three orders: the Hamilton–Jacobi equation, the transport equation, and the quantum potential.
@@ -13,13 +15,13 @@ What the polar chart settles before any parameter appears. Three things, and non
 
 The pair is closed on the central class, $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$, and the parent proves that class is invariant exactly under a central Hamiltonian. The limit therefore takes place inside the central class. A general field's word has four brackets and its pair is not closed, so there is nothing to order; the limit is not defined on it, and no truncation of the four brackets is claimed here.
 
-The criterion. $\epsilon=1/(2\pi\nu_{\Phi}L)$, with $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$ and $L$ the length over which the scale varies, $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$. The quantum potential over the kinetic energy is $\epsilon^{2}$; the scale's gradient over the phase's is $\epsilon$. The parameter is defined in *The Non-Quantum Limit of the Biquaternion Model*, and it is the same one here, with $\varrho$ in the place of the amplitude.
+The criterion. $\epsilon=1/(2\pi\nu_{\Phi}L)$, with $\nu_{\Phi}=\lvert\vec p\rvert$ and $L$ the length over which the scale varies, $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$. The quantum potential over the kinetic energy is $\epsilon^{2}$; the scale's gradient over the phase's is $\epsilon$. The parameter is defined in *The Non-Quantum Limit of the Biquaternion Model*, and it is the same one here, with $\varrho$ in the place of the amplitude.
 
 The parent's pair is exact and its two lines are ordered differently: the real line is an expansion whose third term is the quantum potential, and the imaginary line is not an expansion at all. Order zero is the Hamilton–Jacobi equation, whose characters are the classical trajectories and whose algebra form is a norm. Order one is the transport equation, which the limit does not produce and cannot spoil, and which gives \varrho^{2}=C^{2}/\lvert p\rvert in one dimension — the amplitude named through its square, because a root of a momentum is a half power of the base units — and the van Vleck determinant in three. Order two is the quantum potential, and its ratio to the kinetic energy is $\epsilon^{2}$ everywhere but is not bounded on any region, which is the difference between the limit and the approximation.
 
 The amplitude–phase decomposition, the two real equations, the Hamilton–Jacobi equation, the method of characteristics, the optical–mechanical analogy, the transport equation, the WKB amplitude, the van Vleck determinant and the quantum potential are standard, and each is in every textbook on semiclassical mechanics. Added here: the ordering of the parent's own terms against one parameter, the norm reading of the eikonal, the identification of the limit's amplitude and density with two specific factors of the polar word, and the statement that the limit is defined only on the central class.
 
-Conventions. Those of the polar parent, unchanged: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $i$ central; $\mathbb{B}_{C}$ the centre, $\mathbb{B}_{H}$ the real-quaternion subspace, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the Hermitian and anti-Hermitian sectors; $\natural$ quaternion conjugation and $*$ the Hermitian one; $\mathrm{Sc}$ the coefficient of $e_{t}$; time is $t'$ and $r'_{t}=ct'$. The word is the parent's, with its eight real parameters, and the action is $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$.
+Conventions. Those of the polar parent, unchanged: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $i$ central; $\mathbb{B}_{C}$ the centre, $\mathbb{B}_{H}$ the real-quaternion subspace, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the Hermitian and anti-Hermitian sectors; $\natural$ quaternion conjugation and $*$ the Hermitian one; $\mathrm{Sc}$ the coefficient of $e_{t}$; time is $t'$ and $r'_{t}=ct'$. The word is the parent's, with its eight real parameters, and the action is $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$.
 
 No mass shell is produced, and the parent says why. The equation is first order in time, so its symbol constrains no second time derivative and the dispersion relation defines the frequency rather than restricting the field. The limit therefore lands on a Hamilton–Jacobi equation and a conservation law and on nothing else. That is a property of the family and not a shortfall of the treatment.
 
@@ -44,7 +46,7 @@ The table is the article's premise.
 | factor | what it is | order in $\epsilon$ | why |
 |---|---|---|---|
 | $\varrho$ | the scale | amplitude | its derivative is what the parameter measures |
-| $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}$ | the central angle | $0$ | its gradient is the momentum, and that is the leading term |
+| $\theta_{\mathrm{pha}}=2\pi S$ | the central angle | $0$ | its gradient is the momentum, and that is the leading term |
 | $\tilde U_{\Psi,\mathrm b}$ | the boost, rapidity $\theta_{\mathrm{rpd}}$ | not ordered | a frame, and a frame's rate is not a derivative of a fast object |
 | $\tilde u_{\mathrm r}$ | the rotor, angle $\theta_{\mathrm{axr}}$ | not ordered | the same |
 
@@ -65,7 +67,7 @@ On a central field the third and fourth brackets of the parent's identity vanish
 The parameter is a ratio of two gradients. The momentum acting on the word separates into a real part and an imaginary part,
 
 $$
-\tilde p\,\tilde\Xi=\Big[\vec\nabla_\Phi S-i\,\frac{h}{2\pi}\,\vec\nabla_\Phi\ln \varrho\Big]\tilde\Xi ,
+\tilde p\,\tilde\Xi=\Big[\vec\nabla_\Phi S-i\,\frac{1}{2\pi}\,\vec\nabla_\Phi\ln \varrho\Big]\tilde\Xi ,
 $$
 
 and the two terms carry different powers of $\epsilon$:
@@ -81,7 +83,7 @@ The second ratio is the quantum potential over the kinetic energy. It is a squar
 | object | order in $\epsilon$ | kept by the limit | kept by the first correction |
 |---|---|---|---|
 | $\vec\nabla_\Phi S$ | $0$ | yes | yes |
-| $\frac{h}{2\pi}\,\vec\nabla_\Phi\ln \varrho$ | $1$ | no | yes |
+| $\frac{1}{2\pi}\,\vec\nabla_\Phi\ln \varrho$ | $1$ | no | yes |
 | $\frac{1}{4\pi^{2}}\,\Delta_\Phi \varrho/\varrho$ | $2$ | no | no |
 
 **The limit truncates one of the parent's two lines and leaves the other exact.** That asymmetry is the whole content of the pair, and it is not a stylistic choice. The real line carries the quantum potential at order two, so truncating it is a deletion. The imaginary line is a divergence, and a divergence is not a series: the transport equation is what survives when the density is written as the Hermitian norm, and no term of it is dropped at any order.
@@ -114,7 +116,7 @@ $$
 
 so the wave fronts $S=\text{const}$ are the surfaces of constant phase, the rays are their orthogonal trajectories, and the phase gradient is the ray direction at each point.
 
-The parent's constant-element case gives $\tilde Q(t')=\exp(-i\theta_{\mathrm{evo}})$ with $\theta_{\mathrm{evo}}=h_{t}\frac{2\pi t'}{h}$, whose word has $\varrho=1$ and $\theta_{\mathrm{rpd}}=0$: the scale is constant, so $\epsilon=0$, and the limit changes nothing because there is nothing to drop. **The limit acts only where the scale varies.** For the free particle the complete integral is $S=\vec p\cdot\vec r-Et'$ with $E=\lvert\vec p\rvert^{2}/2m$, and its gradient is the constant $\vec p$.
+The parent's constant-element case gives $\tilde Q(t')=\exp(-i\theta_{\mathrm{evo}})$ with $\theta_{\mathrm{evo}}=h_{t}2\pi t'$, whose word has $\varrho=1$ and $\theta_{\mathrm{rpd}}=0$: the scale is constant, so $\epsilon=0$, and the limit changes nothing because there is nothing to drop. **The limit acts only where the scale varies.** For the free particle the complete integral is $S=\vec p\cdot\vec r-Et'$ with $E=\lvert\vec p\rvert^{2}/2m$, and its gradient is the constant $\vec p$.
 
 For $V=\sum_{\imath\in\{x,y,z\}} V_{\imath}(x_{\imath})$ the equation separates, $S=\sum_{\imath\in\{x,y,z\}} S_{\imath}$, each term obeying $\frac{1}{2m}(dS_{\imath}/dx_{\imath})^{2}+V_{\imath}=E_{\imath}$ with $\sum_{\imath\in\{x,y,z\}} E_{\imath}=E$, so
 
@@ -163,7 +165,7 @@ The parent's word has $\varrho>0$ by construction, as the square root of the qua
 **The discarded term is the quantum potential.**
 
 $$
-Q=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho},
+Q=-\frac{c}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho},
 $$
 
 the parent's own expression, and it is the third term of the real line and the only term the limit deletes.
@@ -216,7 +218,7 @@ What the polar chart does not add, and the list is short. It does not supply a u
 
 ## Verification
 
-The parent's pair was checked against the equation. With $\tilde\Xi=\varrho\exp(\frac{2\pi iS}{h})$, a real $\varrho>0$, a real $S$ and a real potential $V$, the residual of $i \frac{h}{2\pi}\partial_{t'}\tilde\Xi+\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi\tilde\Xi-V\tilde\Xi$ after division by the exponential is $-\varrho$ times the parent's real line and $\frac{h}{4\pi m\varrho}$ times its imaginary line, identically. Evaluated in thirty-digit arithmetic at three points of a random smooth field, the largest residual was $4\times10^{-17}$.
+The parent's pair was checked against the equation. With $\tilde\Xi=\varrho\exp(2\pi iS)$, a real $\varrho>0$, a real $S$ and a real potential $V$, the residual of $i \frac{1}{2\pi}\partial_{t'}\tilde\Xi+\frac{c}{8\pi^{2}\nu_m}\Delta_\Phi\tilde\Xi-V\tilde\Xi$ after division by the exponential is $-\varrho$ times the parent's real line and $\frac{1}{4\pi m\varrho}$ times its imaginary line, identically. Evaluated in thirty-digit arithmetic at three points of a random smooth field, the largest residual was $4\times10^{-17}$.
 
 The orders were checked by substitution. Each of the three terms of the real line was replaced by its stated power of $\epsilon$ and the collection reproduced the three orders, with no term of intermediate order appearing: the real line has exactly three orders and the imaginary line has none.
 
@@ -245,7 +247,7 @@ The cost is one restriction. The pair is closed on the central class, that class
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | Hermitian and anti-Hermitian sectors |
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The parent's polar word |
 | $\varrho>0$ | The scale; the amplitude of the limit |
-| $\theta_{\mathrm{pha}}$, $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ | The central angle; the action |
+| $\theta_{\mathrm{pha}}$, $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The central angle; the action |
 | $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ | Rapidity and axis of the boost |
 | $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | Angle and axis of the rotor |
 | $\varepsilon e_{t}$ | The rotor on the central class |
@@ -253,7 +255,7 @@ The cost is one restriction. The pair is closed on the central class, that class
 | $\rho_{\mathrm{num}}=2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ | Hermitian norm; the density |
 | $\vec\nabla_\Phi S$ | Phase gradient; real quaternion in $\mathbb{B}_{H}$ |
 | $\epsilon=1/(2\pi\nu_{\Phi}L)$ | The parameter of the limit |
-| $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$ | The phase's wave number |
+| $\nu_{\Phi}=\lvert\vec p\rvert$ | The phase's wave number |
 | $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | Quantum potential; central real scalar |
 | $\Delta_\Phi$ | The Laplacian of the material sector |
 

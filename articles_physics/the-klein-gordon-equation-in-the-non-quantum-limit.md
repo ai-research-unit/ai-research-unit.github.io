@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-klein-gordon-equation-in-the-non-quantum-limit_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 The limit in one sentence. Take the parent's polar word, count one spatial derivative of the scale as the small parameter, and the parent's boxed pair separates into a mass shell at order zero, a continuity equation that no order touches, and a quantum potential at order two.
@@ -14,14 +16,14 @@ What the second order changes against the first-order family, in one paragraph. 
 A second parameter appears, and it is not the first. $\epsilon=1/(2\pi\nu_{\Phi}L)$ measures the scale's gradient against the phase's. But the mass shell is a relation among quantities of size $mc^{2}$, and the shift produced by the quantum potential can be measured against that too, which gives
 
 $$
-\delta=\frac{1}{2\pi\nu_mL}=\frac{h}{2\pi mcL}=\epsilon\,\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\epsilon\,\gamma\beta ,
+\delta=\frac{1}{2\pi\nu_mL}=\frac{1}{2\pi mcL}=\epsilon\,\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\epsilon\,\gamma\beta ,
 $$
 
 the Compton wavelength over the length on which the scale varies. **$\delta\ll1$ says the amplitude varies slowly on the Compton scale**, and that is the one-particle precondition: the region must be large against the length at which pairs are made.
 
 The two conditions are not the same condition, and the ordering matters. $\delta<\epsilon$ exactly when the particle is non-relativistic, $\lvert\vec p\rvert<mc$, because $\gamma\beta<1$ there; for an ultra-relativistic particle $\delta>\epsilon$. So the semiclassical limit and the one-particle limit are independent, and a statement that takes $\epsilon\to0$ while holding $\gamma\beta$ fixed says nothing about $\delta$. **Both are needed and neither implies the other.**
 
-The criterion is written on what the equation differentiates. The covariant derivative acts on the phase, so the large number is $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$ and the small one is $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$. In the coupled families the same rule has to be applied to the mechanical momentum; here the potential is absent and the two coincide.
+The criterion is written on what the equation differentiates. The covariant derivative acts on the phase, so the large number is $\nu_{\Phi}=\lvert\vec p\rvert$ and the small one is $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$. In the coupled families the same rule has to be applied to the mechanical momentum; here the potential is absent and the two coincide.
 
 What the article establishes, in five sentences. The parent's pair is exact, and its two lines are ordered differently: the amplitude line is a series whose order-two term is the quantum potential, and the transport line is a divergence and not a series. Order zero is the mass shell, read in the algebra as $\langle\tilde\Upsilon_\Phi\rangle_{\natural}=-\nu_m^{2}$, whose characters are straight timelike lines and whose flow is $\vec v=c^{2}\vec p/E$. Order one is the transport equation, which the limit neither produces nor spoils, and which says the current is the density times the four-velocity. Order two is the quantum potential, and its size depends on the denominator chosen: $\delta^{2}$ against the rest energy and $\epsilon^{2}$ against the kinetic energy.
 
@@ -29,7 +31,7 @@ What is not new. The relativistic Madelung pair is Takabayasi's, the mass shell 
 
 The restriction is the parent's. The pair is the central field's, $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_{t}$, and the parent proves that class is invariant only under a central Hamiltonian. The limit is defined there, as in the first-order family.
 
-Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ with $\varrho>0$; $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ on the material sector, with $r'_{t}=ct'$ and no setting of $c=1$; $\rho_{\mathrm{num}}=\varrho^{2}$ the proper density; $\nu_m=mc$ and $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$; $\tilde P_\Phi=i(E/c)e_{t}+\vec p$ with $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=-c\,\partial_{r'_{t}}S_{\tilde\Xi}$.
+Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ with $\varrho>0$; $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ on the material sector, with $r'_{t}=ct'$ and no setting of $c=1$; $\rho_{\mathrm{num}}=\varrho^{2}$ the proper density; $\nu_m=mc$ and $\nu_{\Phi}=\lvert\vec p\rvert$; $\tilde P_\Phi=i(E/c)e_{t}+\vec p$ with $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=-c\,\partial_{r'_{t}}S_{\tilde\Xi}$.
 
 ## The Word, the Pair, and the Norm
 
@@ -129,13 +131,13 @@ The fluid reading, and where it stops. Density $\rho_{\mathrm{num}}$, four-veloc
 The discarded term.
 
 $$
-Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
+Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
 $$
 
 and the parent's second form of it, which is the sharper one:
 
 $$
-Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\left[\frac{1}{2}\Box_\Phi\ln\rho_{\mathrm{num}}+\frac{1}{4}\left(\partial\ln\rho_{\mathrm{num}}\right)^{2}\right].
+Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\left[\frac{1}{2}\Box_\Phi\ln\rho_{\mathrm{num}}+\frac{1}{4}\left(\partial\ln\rho_{\mathrm{num}}\right)^{2}\right].
 $$
 
 The second form says the quantum potential is a functional of the density alone. It is the curvature of the density on a logarithmic scale, so it is large where the density varies rapidly in proportion, and it is defined without reference to the phase, hence at a node as well.
@@ -166,7 +168,7 @@ It does not produce a non-relativistic theory by itself. The second truncation, 
 
 ## Verification
 
-The parent's pair was checked against the equation. With $\tilde\Xi=\varrho\exp(\frac{2\pi iS}{h})$, a real $\varrho>0$ and a real $S$, the residual of $\Box_\Phi\tilde\Xi-4\pi^{2}\nu_m^{2}\tilde\Xi$, divided by the exponential, is
+The parent's pair was checked against the equation. With $\tilde\Xi=\varrho\exp(2\pi iS)$, a real $\varrho>0$ and a real $S$, the residual of $\Box_\Phi\tilde\Xi-4\pi^{2}\nu_m^{2}\tilde\Xi$, divided by the exponential, is
 
 $$
 \frac{(2\pi)^{2} \varrho}{h^{2}}\left[\left(\frac{\partial S}{\partial r'_{t}}\right)^{2}-\lvert\nabla S\rvert^{2}-m^{2}c^{2}+\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho}\right]
@@ -177,7 +179,7 @@ so the real part vanishes exactly on the parent's amplitude line and the imagina
 
 The norm reading was checked against the pair. The scalar part of $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}$ is $\left(\partial S/\partial r'_{t}\right)^{2}-\lvert\nabla S\rvert^{2}$, which is the left side of the amplitude line, and the parent's right side is $-m^{2}c^{2}+\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ with the sector's sign. The two agree at order zero, which is the statement that the shell is the norm's leading value.
 
-The two parameters were checked against each other. $\delta=\frac{h}{2\pi mcL}$ and $\epsilon=\frac{h}{2\pi (\lvert\vec p\rvert L)}$ give $\delta/\epsilon=\lvert\vec p\rvert/(mc)=\gamma\beta$, so $\delta<\epsilon$ exactly when $\gamma\beta<1$. The relation was checked for $\beta=0.1$ and $\beta=0.9$.
+The two parameters were checked against each other. $\delta=\frac{1}{2\pi mcL}$ and $\epsilon=\frac{1}{2\pi (\lvert\vec p\rvert L)}$ give $\delta/\epsilon=\lvert\vec p\rvert/(mc)=\gamma\beta$, so $\delta<\epsilon$ exactly when $\gamma\beta<1$. The relation was checked for $\beta=0.1$ and $\beta=0.9$.
 
 The discarded term's two sizes were checked. $2m\lvert Q_{\mathrm{qnt}}\rvert/(m^{2}c^{2})=\frac{1}{4\pi^{2}}/(m^{2}c^{2}L^{2})=\delta^{2}$ and $\lvert Q_{\mathrm{qnt}}\rvert/T_{\mathrm{kin}}=\frac{1}{4\pi^{2}}|\Box_\Phi \varrho|/(2m\varrho\,T_{\mathrm{kin}})\sim\epsilon^{2}$, the second with the Gaussian profile.
 
@@ -200,10 +202,10 @@ Order two is the quantum potential, a functional of the density alone and built 
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ | The parent's polar word on the central class |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | The scale; the proper density |
 | $\varepsilon=\pm1$ | The branch of the modulus |
-| $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ | The action |
+| $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The action |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ | The d'Alembertian of the material sector |
 | $r'_{t}=ct'$ | The material length |
-| $\nu_m=mc$, $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$ | Mass and momentum wave numbers |
+| $\nu_m=mc$, $\nu_{\Phi}=\lvert\vec p\rvert$ | Mass and momentum wave numbers |
 | $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}c^{2}$ | The mass shell as a norm |
 | $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde P_\Phi/m$ | The conserved current |
 | $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(mc^{2})=\gamma\rho_{\mathrm{num}}$ | The charge density |

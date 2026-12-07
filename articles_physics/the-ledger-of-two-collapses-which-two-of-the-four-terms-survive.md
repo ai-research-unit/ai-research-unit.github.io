@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *Density and the Action from the Force* slot of the composite corner, and its question
@@ -141,7 +143,7 @@ Lagrangian, because the spin is put in by hand.
 field, the representation is unchanged by either collapse, and the label is not renormalised by anything the double
 limit does. That is the ledger's first entry, and it is the only entry that is an exact number rather than a series.
 
-**The series' entry.** The energy's error is $(Z\alpha)^{4}m_ec^{2}=1.45\times10^{-3}$ eV, and the relative error is
+**The series' entry.** The energy's error is $(Z\alpha)^{4}m_ec^{2}=4.74\times10^{-32}$, and the relative error is
 $(Z\alpha)^{4}=2.8\times10^{-9}$. The double collapse's accuracy is therefore the fine structure's order, which is
 why the corner is the natural home of the classical fine structure and not of the Lamb shift.
 
@@ -172,7 +174,7 @@ accuracy is that one number.
 $(v)^{4}$ kinetic terms, and it makes the Lagrangian a function of accelerations unless the field is kept. The
 deformation is legitimate and it costs the closed two-body form, which is why the corner stops where it does.
 
-**The deformation that keeps the loop.** Restoring $h/2\pi$ restores the vacuum polarisation and the anomalous
+**The deformation that keeps the loop.** Restoring the action constant, $1/(2\pi)$, restores the vacuum polarisation and the anomalous
 moment, and the Coulomb potential becomes a running one at short distances. The deformation's first effect is a
 $(Z\alpha)^{2}\alpha$ correction to the levels, smaller than the corner's truncation by one power of $\alpha$.
 
@@ -206,7 +208,7 @@ which powers are large.
 8. The independent survivors. Two.
 9. The deleted structures. One vanished, one merged.
 10. The remainder. $(Z\alpha)^{4}=2.8\times10^{-9}$.
-11. The remainder in energy. $(Z\alpha)^{4}m_ec^{2}=1.45\times10^{-3}$ eV.
+11. The remainder in energy. $(Z\alpha)^{4}m_ec^{2}=4.74\times10^{-32}$.
 12. The exact number. The spin label $\frac12$, unchanged by either limit.
 13. The symmetry. Galilean at order $1/c^{2}$.
 14. The next order. $1/c^{4}$, omitted.

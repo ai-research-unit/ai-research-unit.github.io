@@ -5,8 +5,7 @@ Phase*, which does the same job above M_VR.
 >
 Everything here is below M_VR=250 TeV: the group is
 SU(3)_c×SU(2)_L×U(1)_Y, the vacuum is broken by the doublet, and the
-density is the eight-line, forty-nine-row, fifty-three-vertex, nineteen-parameter Lagrangian. The corpus writes
-h/2π for ħ in every article, so this note does too; the loop expansion itself runs in α/π per loop.
+density is the eight-line, forty-nine-row, fifty-three-vertex, nineteen-parameter Lagrangian. The corpus's constant of action is 1/2π once the Planck unit is the unit; the loop expansion itself runs in α/π per loop.
 
 The Standard Model gives six ratios you can actually turn down, and seven limits built from them. Four of those
 limits print a number and three distinct numbers appear among the four. Almost everything else that looks like an

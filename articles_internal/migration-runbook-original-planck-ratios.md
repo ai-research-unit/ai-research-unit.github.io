@@ -20,16 +20,16 @@ number; see the seventeenth-session block for the switch and its cost.
 |---|---|
 | files in scope | 2226 — 2088 in the physics pairs, 138 internal (the brief's 137 plus one page added since) |
 | physics pairs | 1044 |
-| pairs clean | 876 — of the 168 that fail, 0 fail on markup alone and 0 on the sentence alone |
-| pairs failing | 168 — **168 on a shape** (43 on a unit shape alone, 93 on a unit shape and the constant of action, 32 on the constant of action alone), **0 on markup alone**, 0 on the sentence alone. Counted **any-side**: 157 fail on both files |
-| internal files clean | 96 |
-| internal files failing | 42 — 17 on a unit shape alone, 14 on a unit shape and the constant of action, 11 on the constant of action alone, 0 on the sentence alone |
-| files failing | 367 — 325 physics, 42 internal. Decomposed by cause: **all 367 on a shape**, **0 on markup**, **0 on the sentence alone** |
-| the constant of action, files / occurrences | 229 $\hbar$ + 173 $h$ / 1 595 + 1 642 |
-| files carrying the sentence | 264 |
+| pairs clean | 883 — of the 161 that fail, 0 fail on markup alone and 0 on the sentence alone |
+| pairs failing | 161 — **161 on a shape** (43 on a unit shape alone, 90 on a unit shape and the constant of action, 28 on the constant of action alone), **0 on markup alone**, 0 on the sentence alone. Counted **any-side**: 153 fail on both files |
+| internal files clean | 100 |
+| internal files failing | 38 — 15 on a unit shape alone, 16 on a unit shape and the constant of action, 7 on the constant of action alone, 0 on the sentence alone |
+| files failing | 352 — 314 physics, 38 internal. Decomposed by cause: **all 352 on a shape**, **0 on markup**, **0 on the sentence alone** |
+| the constant of action, files / occurrences | 217 $\hbar$ + 164 $h$ / 1 559 + 1 594 |
+| files carrying the sentence | 275 |
 
 **Reading the table.** A *pair* fails if either file does; a *file* fails if it has a hard shape or a missing sentence;
-a *class* is a pair, and the three classes sum to the 168: 43 + 93 + 32, and every failing pair still fails on a shape —
+a *class* is a pair, and the three classes sum to the 161: 43 + 90 + 28, and every failing pair still fails on a shape —
 no file in the corpus now fails on the sentence alone. **No pair fails on markup any more.** The class split is computed on the **union**
 of both files' hard shapes, which is why clearing one side of a pair does not move the class — the pair is the unit,
 the file is the work. **Markup is a file's shape, not a pair's class**: a `$` written in the wrong place is the same
@@ -498,6 +498,63 @@ closed, because the new rule sees 65 lines that were always printed; the corpus 
 Class B's sites rose 2 507 → 2 544 for the same reason — the Hawking, black-hole and Unruh pages carry
 $\frac{h\,\kappa}{4\pi\,\pi\,c\,k_{B}}$ in every display and every table row, and none of those sites was counted
 before this session.
+
+**Measured after the thirtieth session** (seven pairs and five internal files, cheapest first again: one class-C pair,
+one at the top of A's cheap end, four in B's one-to-ten band, one photon page, and the notes with three to five sites).
+
+**The session's finding is an instrument blind spot, and it is the plainest one yet.** Four files wrote the constant of
+action as text rather than as mathematics — `h/2π`, or a bare `ħ` — and the sweep's two shapes (`\hbar` and
+`\frac{h}{2\pi}`) see neither. Two of the four are live pages and are now converted: `approximations-of-the-primordial-phase`
+and `approximations-of-the-standard-model` both introduced the constant with the sentence *the corpus writes h/2π for ħ in
+every article*. That sentence was true of the old corpus and is false of this one, so it is now *the corpus's constant of
+action is 1/2π once the Planck unit is the unit*. The other two occurrences are in this note and in
+`audits/dimensional-sweep-words-5.md`, where the constant is being discussed rather than used, and they stay.
+**`grep -n 'h/2π\|ħ'` before closing a page**; a page whose mathematics is Unicode text carries no shape the sweep reads.
+
+**The quantity that had to be derived, not looked up.** `approximations-of-the-primordial-phase` prints its clock as
+$t=2.42\,g_*^{-1/2}(T/1\ \mathrm{MeV})^{-2}\ \mathrm s=5.0\times10^{-18}\ \mathrm s$. The metres-to-Planck entry does not
+reach a formula with a *reference unit* inside it, so the conversion was done on the page's own number: $5.0\times10^{-18}\ \mathrm s$
+is $3.70\times10^{25}$, and in Planck units $t=1.9\times10^{-2}\,g_*^{-1/2}T^{-2}=3.7\times10^{25}$ at
+$M_{\mathrm{VR}}=8.17\times10^{-15}$. The check is the page's own: put $T=8.17\times10^{-15}$ and $g_*=60$ back and the
+number returns. **A formula with a unit inside it converts by its value at one point, then the reference unit is dropped and
+the coefficient rewritten to match** — the alternative, converting `MeV` into a number inside the parenthesis, leaves a
+dimensionless temperature divided by a dimensionful number, which is the mistake this note keeps recording in other forms.
+
+**A pair closed by converting one side, and the reason is worth stating.** `the-photon-in-biquaternionic-form` failed on
+six, its mirror on zero: the mirror had never carried the constant, so it needed neither a conversion nor the sentence.
+The parent is now $1/(4\pi)i\vec e_{\imath}$ (the spin-$\tfrac12$ observable), $1/(2\pi)$ in three places, and its
+`in volts per metre` became `a dimensionless ratio in the Planck units` — the field-strength unit exists in §*The
+Conversion Entries*, but that paragraph is describing the SI reading of the Riemann–Silberstein vector and the sentence
+keeps its point without the unit.
+
+| pair or file | sites | what was done |
+|---|---|---|
+| `the-higgs-mechanism-as-an-erasure-of-information` (mirror) | 0 + 13 | the parent was already clean and the mirror was not: $\Gamma=-\frac{h}{2\pi\varkappa v}\vartheta\to-\frac{1}{2\pi\varkappa v}\vartheta$ (three places, one in the summary list), $\theta_{\mathrm{cph}}:=2\pi\Gamma$ and $D_{\imath}\xi\to2\pi i\varkappa A_{\imath}v/\sqrt2$, $\frac{h^{2}}{4\pi^{2}}\to\frac{1}{4\pi^{2}}$ inside the denominator, $M_A^{2}=(2\pi)^{2}\varkappa^{2}v^{2}$ and $M_A=2\pi\varkappa v$ (four places), $\kappa=2\pi\varkappa=0.7$. **The page's `h` is the radial Higgs field, not the constant** — a global substitution would have destroyed it, and this is the case where reading the symbol table first is the whole job |
+| `the-dirac-equation-in-the-non-quantum-limit` | 12 + 5 | $\frac{h}{4\pi}\to\frac{1}{4\pi}$ (the spin, four sites), $\frac{h}{2\pi}\to\frac{1}{2\pi}$ (four), $\vec p=\frac{h}{2\pi}\nabla\theta\to\nabla\theta$ and $E=-\frac{h}{2\pi}c\,\partial\theta\to-c\,\partial\theta$, $\frac{E}{hc}\to\frac{E}{c}$, $\frac{\vec p}{h}\to\vec p$, $\nu_\Phi=\frac{\lvert\vec p\rvert}{h}\to\lvert\vec p\rvert$, $\nu_m=mc/h\to mc$ |
+| `the-klein-gordon-equation-in-the-non-quantum-limit` | 11 + 6 | the same four shapes; $\frac{hc}{8\pi^{2}\nu_m}\to\frac{c}{8\pi^{2}\nu_m}$ (the quantum potential, both sides), $\frac{2\pi iS}{h}\to2\pi iS$, $\delta=\frac{h}{2\pi mcL}\to\frac{1}{2\pi mcL}$, $\epsilon=\frac{h}{2\pi(\lvert\vec p\rvert L)}\to\frac{1}{2\pi(\lvert\vec p\rvert L)}$ |
+| `the-schrodinger-equation-in-the-non-quantum-limit` | 12 + 5 | the same set, plus $\frac{2\pi S}{h}\to2\pi S$, $\frac{2\pi t'}{h}\to2\pi t'$ and $\frac{h}{4\pi m\varrho}\to\frac{1}{4\pi m\varrho}$; the mirror's $\frac{\lvert h\vec\nabla_\Phi\ln\varrho\rvert}{2\pi\lvert\vec\nabla_\Phi S\rvert}$ loses the $h$ and keeps the $2\pi$ |
+| `the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order` | 5 + 0 | `None of the three carries an $\hbar$` → `a power of the action constant` (three sites: the sentence names a structural fact, not a symbol, so the constant leaves the page entirely), $2\ \mathrm{GeV}\to6.54\times10^{-20}$; the mirror needed nothing |
+| `the-ledger-of-two-collapses-which-two-of-the-four-terms-survive` | 4 + 2 | $(Z\alpha)^{4}m_ec^{2}=1.45\times10^{-3}\ \mathrm{eV}\to4.74\times10^{-32}$ (prose and the numbered remainder), `Restoring $h/2\pi$` → `Restoring the action constant, $1/(2\pi)$,` |
+| `the-photon-in-biquaternionic-form` | 6 + 0 | above |
+| `approximations-of-the-primordial-massless-traceless-case` | 4 | `its parameter $h/2\pi$ contains no mass` → `its parameter is $1/(2\pi)$, which contains no mass`; $\bar\lambda_C=\hbar/2\pi mc\to1/m$; $5.0\times10^{-21}\ \mathrm m\to1.23\times10^{14}$ |
+| `internal-summary-physics-of-the-primordial-model` | 4 | $885\ \mathrm{MeV}\to2.89\times10^{-20}$ (twice), $250\ \mathrm{TeV}\to8.17\times10^{-15}$ |
+| `the-hermitian-and-anti-hermitian-inventory-and-the-biquaternion-test` | 4 | $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_k\to\frac{1}{4\pi}i\vec e_k$; $\tilde S_{\Psi,k}/\hbar\to2\pi\tilde S_{\Psi,k}$ (twice); `only the second is $1/\hbar$ times the spin` → `$2\pi$ times the spin` |
+| `approximations-of-the-primordial-phase` | 5 | the clock above; $250\ \mathrm{TeV}\to8.17\times10^{-15}$ (twice); $\bar\lambda_C=h/2\pi mc\to1/m$; the intro sentence rewritten |
+| `approximations-of-the-standard-model` | 18 | only the intro sentence so far: `the corpus writes h/2π for ħ` → `the corpus's constant of action is 1/2π`. **The page is still failing and is the next note to open** |
+
+| | after the twenty-ninth session | after the thirtieth |
+|---|---|---|
+| failing files | 367 — 325 physics, 42 internal | **352 — 314 physics, 38 internal** |
+| failing files by cause | 367 unit, 0 markup, 0 sentence | **352 unit, 0 markup, 0 sentence** |
+| failing pairs (any-side / both-side) | 168 / 157 | **161 / 153** |
+| pairs failing on a shape (A / B / C) | 43 / 93 / 32 | **43 / 90 / 28** |
+| their sites | 1 545 / 2 528 / 890 | **1 481 / 2 503 / 776** |
+| their files | 86 / 177 / 62 | **86 / 173 / 55** |
+| pairs clean | 876 | **883** |
+| $\hbar$ occurrences / files | 1 595 / 229 | **1 559 / 217** |
+| $h$ occurrences / files | 1 642 / 173 | **1 594 / 164** |
+| sentences | 264 | **275** |
+| markup sites / files | 0 / 0 | 0 / 0 |
 
 **Measured after the twenty-ninth session** (seven pairs and three internal files, chosen by cost rather than by
 class: the cheapest five in A and B, the cheapest two in C, and the three notes with three or four sites).
@@ -1779,23 +1836,30 @@ countings are the hard ones), and a small tail of $h^{2}$ under $d^{3}p$. **No p
 its claim except the seven power-counting pages and `the-chain-after-the-action-from-the-integral`.** That is the
 measure of how much of the corpus is arithmetic and how little is argument.
 
-**Where the queue stands after the twenty-ninth session.** A reads 43 pairs in 86 files and 1 545 sites —
-0 / 0 / 0 / 32 / 11 over 1 / 2–5 / 6–15 / 16–40 / 41+; **three of the five bands are empty**, the cheap end is
-`exercise-four-momentum-conservation-in-a-collision` at sixteen, then `the-parton-model-and-deep-inelastic-scattering`
-at seventeen, and the head is still `the-landau-pole-triviality-and-vacuum-stability` at 103 with `the-lamb-shift` at
-71. **This is the queue's whole remaining difficulty**: i.e. no pair in A is a quick substitution any more, and every
-one of the 43 is a page with sixteen or more sites to convert. B is 93 pairs in 177 files and 2 528 sites —
-0 / 4 / 32 / 41 / 16 — its cheap end at four (`the-classical-limit-that-is-not-free-gluon-self-coupling`,
-`the-ledger-of-two-collapses-which-two-of-the-four-terms-survive`), its head `the-three-wavenumbers-of-a-particle` at
-214. C is 32 pairs in 62 files and 890 sites — 0 / 0 / 6 / 19 / 7 — its cheap end at twelve
-(`the-higgs-mechanism-as-an-erasure-of-information`) and its head at 56
-(`the-schrodinger-equation-in-biquaternionic-form`). Internal is 42 failing files: 17 / 14 / 11, no sentence-only file,
-its cheap end at three (`approximations-of-the-primordial-massless-traceless-case`,
-`internal-summary-physics-of-the-primordial-model`, `the-hermitian-and-anti-hermitian-inventory`).
+**Where the queue stands after the thirtieth session.** A reads 43 pairs in 86 files and 1 481 sites —
+0 / 0 / 0 / 33 / 10 over 1 / 2–5 / 6–15 / 16–40 / 41+; **three of the five bands are empty**, the cheap end is
+`the-one-coupling-that-returns-the-standard-model` and `the-parton-model-and-deep-inelastic-scattering` at seventeen,
+then `exercise-four-momentum-conservation-in-a-collision` at eighteen, and the head is still
+`the-landau-pole-triviality-and-vacuum-stability` at 102 with `hadron-structure-from-qcd-the-bound-state-problem` at 85.
+**A has no cheap end any more**: after six sessions of taking its head, the shortest page left in the class is seventeen
+units, so a cost-first queue must leave A alone while B and C still have four- and eleven-site pages. B is 90 pairs in 173
+files and 2 503 sites — 0 / 5 / 28 / 43 / 14 — its cheap end at four (`ampere-without-maxwells-addition`,
+`the-generating-functional-of-the-standard-model-sources-fixing-the-ghosts-and-the-angle`), its head
+`the-three-wavenumbers-of-a-particle` at 303. C is 28 pairs in 55 files and 776 sites — 0 / 0 / 6 / 19 / 3 — its cheap
+end at eleven (`charged-schrodinger-fluid-equations`, `the-free-regulator`), its head
+`the-schrodinger-equation-in-biquaternionic-form` at 88. Internal is 38 failing files: 15 / 16 / 7, no sentence-only
+file, its cheap end at four (`flavour-two-coordinates-of-one-vector`,
+`internal-summaries-physics/internal-summary-physics-of-biquaternion-universe-fluid-physics-and-thermodynamics`) and
+then the two fives (`flavour-the-neutrino-closure`, `the-standard-model-on-a-frame-block-by-block`).
 
-**Read the table as two independent queues that share one rule.** Physics: 168 failing pairs, 325 failing files.
-Internal: 42 failing files out of 138. Together 367 failing files, every one carrying a unit shape, and on the unit
-side 4 963 sites to remove.
+**The queue's order is now B → C → A, and that is a change of order, not of plan.** The rule was always cheapest first;
+what changed is that A's cheap end is no longer cheap. The twenty-eighth session's "A's cheap end then B's" was right
+while A held nine- and ten-site pages; it is wrong now, and the paragraph above is the recomputation the twenty-ninth
+session asked for.
+
+**Read the table as two independent queues that share one rule.** Physics: 161 failing pairs, 314 failing files.
+Internal: 38 failing files out of 138. Together 352 failing files, every one carrying a unit shape, and on the unit
+side 4 760 sites to remove.
 **The class split is the $\varepsilon_{\mathrm{cls}}$ pass, not new work**: a pair whose only action constant was the
 classical-limit writing has no constant left to remove and has moved from B or C into A or into the clean count.
 (The review row counts the pairs and files that pass: 19 files, all physics, and it is not work. Its pairs are
@@ -1822,7 +1886,7 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 43 pairs, 1 545 sites, and the 16-site pair is the floor
+### A. Physics, a unit shape and no $\hbar$ — 43 pairs, 1 481 sites, and the 17-site pair is the floor
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
@@ -1856,7 +1920,7 @@ phenomenology series — running couplings, hadron structure, the Landau pole, t
 PMNS matrix, the tree amplitudes — where every page quotes its scales in $\mathrm{GeV}$ and $\mathrm{MeV}$ and the
 band counts the occurrences, not the difficulty.
 
-### B. Physics, a unit shape and $\hbar$ — 93 pairs, 2 528 sites, order inside the pair
+### B. Physics, a unit shape and $\hbar$ — 90 pairs, 2 503 sites, order inside the pair
 
 **$\hbar$ first, then the units, then the sentence.** The $\hbar$ pass rewrites displays, and the sentence must land at
 the first number of Planck units, which the rewrite can move; placing it first means moving it twice. Bands: 0 / 10 /
@@ -1867,7 +1931,7 @@ and `the-spin-that-does-not-precess-bmt-with-no-field` — and its head is 214 s
 session without a line being written to most of it: the new action rule sees the $h\kappa$ and $h a$ of the Hawking,
 black-hole and Unruh pages, in every display and every table row, and none of those was counted before.
 
-### C. Physics, the action constant only — 32 pairs after eight passes
+### C. Physics, the action constant only — 28 pairs after eight passes
 
 **The convention is in §*The Five Replacements*, and it is now applied wherever the substitution is the whole job.**
 The constant is a *number* here, so every site is one of nine turns:
@@ -1967,7 +2031,7 @@ the cheapest possible test, and it found them all. A sixth was a literal dollar 
 that one is escaped, not joined, which is the other repair rule: **a dollar sign that means the character takes a
 backslash, one that means a delimiter takes a line.**
 
-### D. The internal articles — 49 failing files, no pairs, never counted before
+### D. The internal articles — 38 failing files, no pairs, never counted before
 
 **The split today is 18 A, 15 B, 15 C, 1 sentence**, and the two summaries this pass touched are the first of the twelve:
 they carried $h\,c$ in a $\beta$ display that the old `action` rule could not see, so they were failing invisibly
@@ -2151,6 +2215,15 @@ the `h\nu` alternative now refuses a following `\nu` and the pair is clean with 
 on the thermal circle is not a division by the constant to be deleted but a statement about a period, and it took the
 reading to see it. The lesson the class keeps teaching: a shape that fires on a page is a question until the page is
 read.
+
+**And the sweep cannot see the constant of action written as text.** `h/2π` and a bare `ħ` are neither `\hbar` nor
+`\frac{h}{2\pi}`, so the plainest possible writing of the constant is invisible to the two shapes that exist for it. Four
+files carried it, found in the thirtieth session by opening one page and reading its header paragraph: two live notes
+(`approximations-of-the-primordial-phase`, `approximations-of-the-standard-model`) that introduced the constant with the
+sentence *the corpus writes h/2π for ħ in every article*, and two pages that discuss the constant rather than use it (this
+note and `audits/dimensional-sweep-words-5.md`). **`grep -n 'h/2π\|ħ'` is part of the read**, and the reason is structural
+rather than incidental: a page whose mathematics is Unicode text has no `$` and therefore no shape of any kind, so every
+count in this note is silent about it.
 
 **And the sweep cannot see a dimensionful number whose unit is not written.** A logarithm's argument is the standing
 example: `\ln(91.2/0.087)` is two energies with no token and no shape. The check that finds it is a **value scan** — the

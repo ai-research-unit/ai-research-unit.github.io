@@ -3,10 +3,13 @@
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
 Model*, which does the same job below M_VR.
 >
-M_VR=250 TeV is the restructuring temperature: above it the group is SU(4), the
-vacuum is Ξ=0, and the density has eleven rows and ten constants. Nothing here crosses below it. The corpus writes
-h/2π for ħ throughout, so this note does too; h≠0 in the phase, and every "→0" below names a limit
+M_VR=8.17×10⁻¹⁵ is the restructuring temperature: above it the group is SU(4), the
+vacuum is Ξ=0, and the density has eleven rows and ten constants. Nothing here crosses below it. The corpus's constant of
+action is 1/2π once the Planck unit is the unit; h≠0 in the phase, and every "→0" below names a limit
 and not a state.
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 
 The phase has almost no approximations, and the reason is counting rather than judgement. An approximation needs a
 ratio: one quantity the process supplies, divided by one the theory supplies, taken small. Above M_VR the theory
@@ -71,7 +74,7 @@ potential breaks SU(4) and the identity direction exerts no force.
 
 The corner loses the spin. All eight Weyl fields are massless, so the spin is the helicity, helicity is conserved by
 the vector-like coupling, and the BMT equation has no rest frame in which to be written. The surviving half is not
-new either: on a massive scalar the only available length is λ̅_C=h/2πmc, so L=λ̅_C and ε_ad=λ̅_C/λ̅=mc/p=1/(γβ) — the
+new either: on a massive scalar the only available length is λ̅_C=1/m, so L=λ̅_C and ε_ad=λ̅_C/λ̅=mc/p=1/(γβ) — the
 mass-over-momentum ratio. The adiabatic ratio and the velocity ratio are the same number on the sixteen scalars, so
 the corner states nothing the velocity ratio does not state.
 
@@ -199,8 +202,7 @@ Equation of state kills it third: a pressureless population needs w→0, and the
 bath equipartitions the modes. w→0 needs m≫T, which is the second count again.
 
 **The clock.** Taking the content's g_*=60 — fifteen connections at 2, eight Weyl at 7/8×2, sixteen scalars at 1 —
-and radiation domination with ρ=π²g_*T⁴/30, T∝1/a and t=1/(2H), the phase above M_VR lasts t=2.42 g_*^(-1/2)(T/1
-MeV)⁻² s=5.0×10⁻¹⁸ s at T=M_VR=250 TeV. The duration is short because the phase is hot, t∝T⁻²; a non-relativistic
+and radiation domination with ρ=π²g_*T⁴/30, T∝1/a and t=1/(2H), the phase above M_VR lasts t=1.9×10⁻² g_*^(-1/2)T⁻²=3.7×10²⁵ at T=M_VR=8.17×10⁻¹⁵. The duration is short because the phase is hot, t∝T⁻²; a non-relativistic
 population needs the universe to cool through its own mass, and the phase ends before any such cooling happens
 inside it. The corpus supplies no temperature and no cosmic time, so this is an inference of the note and not a
 quotation, and it rests on three assumptions: radiation domination from the Planck time down, a constant g_*=60 not
@@ -467,7 +469,7 @@ restructuring the corner has two remainders and the larger one falls; the other 
 already prints. The lesson is the section's own: a title is worth writing when the claim is neither already written
 nor wrong, and eleven minus two is the honest count.
 
-**The clock is also written.** §5's $t=5.0\times10^{-18}$ s is *The Duration of the Primordial Phase*, which states
+**The clock is also written.** §5's $t=3.7\times10^{25}$ is *The Duration of the Primordial Phase*, which states
 the same three assumptions and the same conclusion. The note keeps the derivation because the article does not
 derive it from the phase's own content, and the article keeps the number because a reader wants it there.
 

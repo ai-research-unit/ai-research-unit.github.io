@@ -12,6 +12,8 @@ $$
 \;}
 $$
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## The Load-Bearing Ideas
 
 ### 1. Two collapses, in a fixed order
@@ -41,7 +43,7 @@ the Galilean-invariant $1/c^{2}$ interaction. Its force law is Newton's with the
 ### 4. The two remainders
 
 - **The exact one.** The spin label $\frac12$. The two-component field is a spin-$\frac12$ field, the representation is unchanged by either collapse, and nothing in the double limit renormalises the label. It is the ledger's only exact entry.
-- **The series one.** $(Z\alpha)^{4}=2.8\times10^{-9}$ relative to $m_ec^{2}$, i.e. $1.45\times10^{-3}$ eV: the next relativistic order, which the $1/c^{2}$ truncation omits. The corner is the natural home of the classical fine structure and not of the Lamb shift.
+- **The series one.** $(Z\alpha)^{4}=2.8\times10^{-9}$ relative to $m_ec^{2}$, i.e. $4.74\times10^{-32}$: the next relativistic order, which the $1/c^{2}$ truncation omits. The corner is the natural home of the classical fine structure and not of the Lamb shift.
 
 ### 5. What the corner can be asked
 

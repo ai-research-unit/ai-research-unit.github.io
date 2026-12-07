@@ -1,5 +1,7 @@
 # __The Hermitian and Anti-Hermitian Inventory, and the Biquaternion Test__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The corpus uses the words *Hermitian* and *anti-Hermitian* about six thousand times in the physics collection and about eighteen thousand times in the mathematical one. **The question of this note is narrower: which objects are meant, and is each one an element of the biquaternion algebra, an element of its tensor square, or neither?** The answer is worth a note because the second half of the question has a definite answer in every case and the corpus almost never gives it, while a reader who assumes it gets the wrong answer for the whole primordial action.
@@ -110,7 +112,7 @@ The eight real units, and nothing else, generate every row below. **The class of
 | --- | --- | --- | --- | --- |
 | $\tilde\varrho_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ | Hermitian, positive, trace $1$ | $1$ | no | states and observables |
 | $\tilde H_{\Psi}=h_te_t+i\vec h_{\Psi}$ | Hermitian | $1$ | no, unless $\vec h=0$ | quantum physics |
-| $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_k$ | Hermitian | $1$ | no | $g-2$; Stern–Gerlach |
+| $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_k$ | Hermitian | $1$ | no | $g-2$; Stern–Gerlach |
 | $\alpha=i\vec u$ (pointer observable) | Hermitian | $1$ | no | decoherence |
 | $\tilde\Xi\tilde\Pi_{\mathrm{id}}$ (state vector) | neither | $1$ | no | states and observables |
 
@@ -130,7 +132,7 @@ The eight real units, and nothing else, generate every row below. **The class of
 | $-\vec e_{\imath}$ (EDM insertion) | anti-Hermitian | $1$ | **yes** | EDM |
 | $i\vec e_{\imath}$ (magnetic insertion) | Hermitian | $1$ | no | EDM |
 
-**The two "boost generators" of the corpus are not the same object, and the inventory must separate them.** $\tfrac12e^{\natural}_{\imath}e_{\jmath}$ is a real bivector: anti-Hermitian, a genuine quaternion, and it generates the boost by the **commutator** on $\mathbb{B}_{\Phi}$. $i\vec e_{\imath}$ is Hermitian, not a quaternion, and it generates the boost by the **anticommutator**. They differ by the central $i$ and by the product that is used, and both are called *the boost generator*. **Only the first is in the material sector's own Lie algebra; only the second is $1/\hbar$ times the spin.** A statement about "the boost generator" that does not say which is the one cited in the earlier turns of this audit.
+**The two "boost generators" of the corpus are not the same object, and the inventory must separate them.** $\tfrac12e^{\natural}_{\imath}e_{\jmath}$ is a real bivector: anti-Hermitian, a genuine quaternion, and it generates the boost by the **commutator** on $\mathbb{B}_{\Phi}$. $i\vec e_{\imath}$ is Hermitian, not a quaternion, and it generates the boost by the **anticommutator**. They differ by the central $i$ and by the product that is used, and both are called *the boost generator*. **Only the first is in the material sector's own Lie algebra; only the second is $2\pi$ times the spin.** A statement about "the boost generator" that does not say which is the one cited in the earlier turns of this audit.
 
 **The EDM article is the one place that puts the two classes side by side on purpose**: the electric insertion multiplies by $-\vec e_{\imath}$ (anti-Hermitian, material) and the magnetic by $i\vec e_{\imath}$ (Hermitian, informational), and the explicit $i$ of the Lagrangian is there to convert one into the other. **It is the cleanest demonstration in the corpus that the Hermitian class is a physical quantum number in its own right** — here, the CP-odd coefficient.
 
@@ -202,7 +204,7 @@ The eight real units, and nothing else, generate every row below. **The class of
 
 **1. "Hermitian" without a pairing.** A large number of collisions. The worst are the operator statements — *"the generator is anti-Hermitian, so the exponential is unitary"* — which are true for the Hilbert–Schmidt form and false for the natural norm, and the corpus states the qualifier once and then relies on the reader. **Every such sentence needs the form named.**
 
-**2. Two objects named *the boost generator*.** $i\vec e_{\imath}$ (Hermitian, $=\tilde S_{\Psi,k}/\hbar$, not a quaternion) and $\tfrac12e^{\natural}_{\imath}e_{\jmath}$ (anti-Hermitian, a real quaternion, the $\mathfrak{so}(1,3)$ generator). **They differ by $i$ and by the product used, commutator against anticommutator.** A search for "the boost generator" returns both, and no article disambiguates them.
+**2. Two objects named *the boost generator*.** $i\vec e_{\imath}$ (Hermitian, $=2\pi\tilde S_{\Psi,k}$, not a quaternion) and $\tfrac12e^{\natural}_{\imath}e_{\jmath}$ (anti-Hermitian, a real quaternion, the $\mathfrak{so}(1,3)$ generator). **They differ by $i$ and by the product used, commutator against anticommutator.** A search for "the boost generator" returns both, and no article disambiguates them.
 
 **3. "Hermitian element of the algebra" at layer two.** [A Matrix-Valued Charge Cannot Be Contracted](../articles_physics/a-matrix-valued-charge-cannot-be-contracted-three-couplings-and-the-operation-the-matrix-rung-uses-instead.html) writes that the field strength "is $\mathbb{F}$, a Hermitian element of the algebra". **$\mathbb{F}$ is a $4\times4$; the algebra $\mathbb{B}$ is $M_2$; the sentence is true only at layer two.** In [the counts](../articles_physics/the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators.html) the sentence "the algebra is the traceless anti-Hermitian part" is a description of the Lie algebra $\mathfrak{su}(4)$ of $M_4$ and not of $\mathbb{B}$. **The word *algebra* is doing two jobs in one collection.**
 
