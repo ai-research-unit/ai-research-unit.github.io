@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/reserved-letters-conventions.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Eleven scalar letters — $\theta$ (an angle), $\varrho$ (a scale), $\nu$ (a wave number), $\lambda$ (a wavelength), $\eta$ (an eigenvalue), $i$ (the scalar imaginary), $c$ (the speed of light), $\Phi$ and $\Psi$ (the two sectors), $\tau$ (the proper time) and $m$ (the mass) — and four element families — $Q$ (the generic element), $\Xi$ (the generic field), $Ζ$ (a root) and $\Pi$ (an idempotent or nilpotent) — are each spent once and carry no second sense, and every other scalar takes $\digamma$ with a subscript naming its sense.
+**Claim.** Eleven scalar letters — $\theta$ (an angle), $\varrho$ (a scale), $\nu$ (a wave number), $\lambda$ (a wavelength), $\eta$ (an eigenvalue), $i$ (the scalar imaginary), $c_0$ (the vacuum speed of light), $\Phi$ and $\Psi$ (the two sectors), $\tau$ (the proper time) and $m$ (the mass) — and four element families — $Q$ (the generic element), $\Xi$ (the generic field), $Ζ$ (a root) and $\Pi$ (an idempotent or nilpotent) — are each spent once and carry no second sense, and every other scalar takes $\digamma$ with a subscript naming its sense.
 
 The article is the tenth and last conventions article of the physics corpus. It adds no glyph: five letters were fixed in the first statement of the rule and are repeated unchanged, six were added when the rule was read on the most frequent glyphs, and the element families are the ones *Algebra and Element Conventions* and *Special Element Conventions* already fix.
 
@@ -21,7 +21,7 @@ A convention is not a description. Nothing in the algebra forces $\theta$ rather
 | $\lambda$ | a wavelength, $\lambda=1/\nu$ | $\lambda_m$, $\lambda_\Phi$, $\lambda_t$ |
 | $\eta$ | an eigenvalue | $\eta$, $\eta_\pm$, $\eta_{1,2}$, $\eta_1\dots\eta_N$, $\eta_i$, $\eta_n$, conjugate $\bar\eta$ |
 | $i$ | the scalar imaginary, $i^{2}=-1$ | — |
-| $c$ | the speed of light, $t'=r'_t$ | $c_{\mathrm{loc}}$ for a local value |
+| $c_0$ | the vacuum speed of light, $t'=r'_t$; $c=c_0/n$ is the medium value | never a coefficient |
 | $\Phi$ | the material sector | $\mathbb{B}_\Phi$, $\tilde Q_\Phi$, $\tilde\nabla_\Phi$, $\lambda_\Phi$ |
 | $\Psi$ | the informational sector | $\mathbb{B}_\Psi$, $\tilde\Psi$ carriers, "the $\Psi$ slice" |
 | $\tau$ | the proper time, $q_t$ read along a world line | a lifetime keeps the letter with the system as subscript |
@@ -56,7 +56,7 @@ No letter outside the four stands for an element or a field: a letter not in the
 
 ## Five-Sentence Summary
 
-1. Eleven scalar letters — $\theta$, $\varrho$, $\nu$, $\lambda$, $\eta$, $i$, $c$, $\Phi$, $\Psi$, $\tau$, $m$ — each carry one sense across the whole series, and every other scalar takes $\digamma$ with a sense label.
+1. Eleven scalar letters — $\theta$, $\varrho$, $\nu$, $\lambda$, $\eta$, $i$, $c_0$, $\Phi$, $\Psi$, $\tau$, $m$ — each carry one sense across the whole series, and every other scalar takes $\digamma$ with a sense label.
 2. The convention buys portability: an angle is real everywhere, so $i\theta$ shows the $i$ belongs to the exponential, and a boost is that same exponential at $\theta=-i\theta_{\mathrm{rpd}}$.
 3. $i$ is the central imaginary with $i^{2}=-1$ and is never an index, since the indices are the dotless $\imath$ and $\jmath$, and the complex structure is the capital map $J=L_{ie_t}$.
 4. The sectors are the uppercase $\Phi$ and $\Psi$ in two positions only — a subscript on a carrier and a bare noun — with no lowercase form allowed, and $m$ is the mass except inside $\mathrm{Cl}_{n,m}$ and $O(n,m)$.

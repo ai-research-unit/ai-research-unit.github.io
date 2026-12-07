@@ -22,7 +22,7 @@ The second part is the Planck layer. **The corpus uses Planck's set of 1899, bui
 | Quantity | Dimension | Unit | Status |
 |---|---|---|---|
 | Length | $\mathrm{L}$ | metre ($\mathrm{m}$) | base |
-| Time | $\mathrm{T}$ | second ($\mathrm{s}$) | base; written $t'=r'_t/c$ where a clock is read |
+| Time | $\mathrm{T}$ | second ($\mathrm{s}$) | base; written $t'=r'_t/c_0$ where a clock is read |
 | Mass | $\mathrm{M}$ | kilogram ($\mathrm{kg}$) | base |
 | Temperature | $\Theta$ | kelvin ($\mathrm{K}$) | base |
 | Charge | $\mathrm{Q}$ | coulomb ($\mathrm{C}=\mathrm{A\,s}$) | derived unit, independent dimension |
@@ -36,15 +36,15 @@ The second part is the Planck layer. **The corpus uses Planck's set of 1899, bui
 | Frequency | $\mathrm{T}^{-1}$ | hertz ($\mathrm{Hz}$) | derived |
 | Charge density | $\mathrm{Q}\,\mathrm{L}^{-3}$ | $\mathrm{C\,m^{-3}}$ | derived |
 
-**One multiple is admitted, and it is on an energy.** A value of an energy is written in $\mathrm{eV}$, $\mathrm{keV}$, $\mathrm{MeV}$, $\mathrm{GeV}$ or $\mathrm{TeV}$, because the scales the subject is measured at are those multiples and a value in joules hides the decade behind a power of ten that carries nothing. The conversion is exact, $1\ \mathrm{eV}=1.602\,176\,634\times10^{-19}\ \mathrm{J}$. The multiple is admitted for energy alone: a mass stays in kilograms, so the $c^{2}$ between a mass and its rest energy is never absorbed into a unit. The mole and the candela are not used.
+**One multiple is admitted, and it is on an energy.** A value of an energy is written in $\mathrm{eV}$, $\mathrm{keV}$, $\mathrm{MeV}$, $\mathrm{GeV}$ or $\mathrm{TeV}$, because the scales the subject is measured at are those multiples and a value in joules hides the decade behind a power of ten that carries nothing. The conversion is exact, $1\ \mathrm{eV}=1.602\,176\,634\times10^{-19}\ \mathrm{J}$. The multiple is admitted for energy alone: a mass stays in kilograms, so the $c_0^{2}$ between a mass and its rest energy is never absorbed into a unit. The mole and the candela are not used.
 
 **The dimension letters stand only in tables.** The corpus writes a dimension in upright roman, $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$, $\mathrm{Q}$, and a derived dimension as a product of powers, $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$. Three of the letters carry another meaning elsewhere - $\mathsf M_2$ is the matrix map, $\mathsf T_{\imath\jmath}$ the energy-momentum tensor, $\Theta$ the complex angle of *Algebra and Element Conventions* - so a dimension letter stands in a table and never in an expression.
 
 **Nothing is hidden: a display carries its whole dimension or none.** The two sides of a display carry the same dimension, every term of a sum carries it, and the argument of a logarithm, an exponential or a sine is a number. A conversion between quantities of different dimension goes through a constant on the page, and a display that drops one is a claim that the constant is one. A ratio of two quantities of one dimension is a pure number and hides nothing; the fine-structure constant $\alpha$, the electron $g$ factor and a mass ratio are of that kind, and they are the only numbers a transcendental function may take.
 
-**The temporal coordinate is a length in the default writing.** The material position is $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$ with $r'_t$ in metres, and the four coefficients of an element are lengths. The seconds are $t'=r'_t/c$, and $c$ is the only conversion between the two writings; an article that reads a clock states it where the temporal slot is used.
+**The temporal coordinate is a length in the default writing.** The material position is $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$ with $r'_t$ in metres, and the four coefficients of an element are lengths. The seconds are $t'=r'_t/c_0$, and $c_0$ is the only conversion between the two writings; an article that reads a clock states it where the temporal slot is used.
 
-**A wavelength is one full turn of the phase, and it keeps its own letter.** With $h=1$ and $c=1$ the corpus writes $\lambda_m=1/\nu_m=1/m$, $\lambda_\Phi=1/p_\Phi$ and $\lambda_t=1/E$. The radian form of the same phase gets no letter of its own; it is written where the radian is meant, with the quotient on the page, so that a reader can check a phase against it. A letter for the quotient would hide the quotient under the text, where no reader could reach it.
+**A wavelength is one full turn of the phase, and it keeps its own letter.** With $h=1$ and $c_0=1$ the corpus writes $\lambda_m=1/\nu_m=1/m$, $\lambda_\Phi=1/p_\Phi$ and $\lambda_t=1/E$. The radian form of the same phase gets no letter of its own; it is written where the radian is meant, with the quotient on the page, so that a reader can check a phase against it. A letter for the quotient would hide the quotient under the text, where no reader could reach it.
 
 ## The Original Planck Units: The 1899 Set
 
@@ -54,11 +54,11 @@ The second part is the Planck layer. **The corpus uses Planck's set of 1899, bui
 
 **The claim he made for the units.** That units so built are independent of special bodies or substances and keep their meaning for all times and for all cultures, human or not - the sentence that makes them natural rather than conventional. It is a metrological claim and not a quantum one, and the later quantum reading leaves it unchanged.
 
-**Four constants and no others.** Planck's paper of 1899 builds the set from the speed of light, the gravitational constant, and the two radiation constants that became $h$ and $k_B$. Nothing else enters.
+**Four constants and no others.** Planck's paper of 1899 builds the set from the speed of light, the gravitational constant, and the two radiation constants that became $h$ and $k_B$. Nothing else enters. **The speed in the set is the vacuum value and is written $c_0$;** a speed in a medium is $c=c_0/n$, the only $c$ an equation carries, and because $c_0=1$ the letter $c_0$ is named here and never printed in a formula.
 
 | Constant | Symbol | Dimension | Value |
 |---|---|---|---|
-| Speed of light | $c$ | $\mathrm{L}\,\mathrm{T}^{-1}$ | $299\,792\,458\ \mathrm{m\,s^{-1}}$ |
+| Speed of light | $c_0$ | $\mathrm{L}\,\mathrm{T}^{-1}$ | $299\,792\,458\ \mathrm{m\,s^{-1}}$ |
 | Planck constant | $h$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $6.626\,070\,15\times10^{-34}\ \mathrm{J\,s}$ |
 | Gravitational constant | $G$ | $\mathrm{M}^{-1}\,\mathrm{L}^{3}\,\mathrm{T}^{-2}$ | $6.674\,30\times10^{-11}\ \mathrm{m^{3}\,kg^{-1}\,s^{-2}}$ |
 | Boltzmann constant | $k_B$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}\,\Theta^{-1}$ | $1.380\,649\times10^{-23}\ \mathrm{J\,K^{-1}}$ |
@@ -66,29 +66,29 @@ The second part is the Planck layer. **The corpus uses Planck's set of 1899, bui
 **Five scales, one per dimension, and the action anchor is $h$:**
 
 $$
-l_P=\sqrt{\frac{hG}{c^{3}}},\qquad t_P=\sqrt{\frac{hG}{c^{5}}},\qquad m_P=\sqrt{\frac{hc}{G}},\qquad T_P=\frac{m_Pc^{2}}{k_B},\qquad q_P=\sqrt{\epsilon_0hc}.
+l_P=\sqrt{\frac{hG}{c^{3}}},\qquad t_P=\sqrt{\frac{hG}{c^{5}}},\qquad m_P=\sqrt{\frac{hc_0}{G}},\qquad T_P=\frac{m_Pc_0^{2}}{k_B},\qquad q_P=\sqrt{\epsilon_0hc_0}.
 $$
 
-**Every scale is one object read through a constant.** $l_P=h/(m_Pc)$ is the Compton wavelength of the Planck mass, $t_P=l_P/c$ its light-crossing time, $f_P=m_Pc^{2}/h$ its rest frequency, $T_P$ its rest temperature and $p_P=m_Pc$ its rest momentum; nothing independent enters. **The interlock is exact:**
+**Every scale is one object read through a constant.** $l_P=h/(m_Pc_0)$ is the Compton wavelength of the Planck mass, $t_P=l_P/c_0$ its light-crossing time, $f_P=m_Pc_0^{2}/h$ its rest frequency, $T_P$ its rest temperature and $p_P=m_Pc_0$ its rest momentum; nothing independent enters. **The interlock is exact:**
 
 $$
-l_Pm_P=\frac{h}{c},\qquad E_Pt_P=h,\qquad p_Pl_P=h,\qquad E_P=hf_P,\qquad q_P=\sqrt{\epsilon_0hc},\qquad \frac{l_P}{m_P}=\frac{G}{c^{2}} .
+l_Pm_P=\frac{h}{c},\qquad E_Pt_P=h,\qquad p_Pl_P=h,\qquad E_P=hf_P,\qquad q_P=\sqrt{\epsilon_0hc_0},\qquad \frac{l_P}{m_P}=\frac{G}{c^{2}} .
 $$
 
 Each identity is one quantum of action, whole: $h$ is the action of one cycle, and the action of one Planck cell in each dimension is that same quantum.
 
 | Quantity | Formula | Dimension | Value |
 |---|---|---|---|
-| Planck length | $l_P=\sqrt{\dfrac{hG}{c^{3}}}$ | $\mathrm{L}$ | $4.051\,351\times10^{-35}\ \mathrm{m}$ |
-| Planck time | $t_P=\sqrt{\dfrac{hG}{c^{5}}}$ | $\mathrm{T}$ | $1.351\,385\times10^{-43}\ \mathrm{s}$ |
-| Planck mass | $m_P=\sqrt{\dfrac{hc}{G}}$ | $\mathrm{M}$ | $5.455\,512\times10^{-8}\ \mathrm{kg}$ |
-| Planck temperature | $T_P=\dfrac{m_Pc^{2}}{k_B}$ | $\Theta$ | $3.551\,351\times10^{32}\ \mathrm{K}$ |
-| Planck energy | $E_P=m_Pc^{2}$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$ | $4.903\,170\times10^{9}\ \mathrm{J}$ |
+| Planck length | $l_P=\sqrt{\dfrac{hG}{c_0^{3}}}$ | $\mathrm{L}$ | $4.051\,351\times10^{-35}\ \mathrm{m}$ |
+| Planck time | $t_P=\sqrt{\dfrac{hG}{c_0^{5}}}$ | $\mathrm{T}$ | $1.351\,385\times10^{-43}\ \mathrm{s}$ |
+| Planck mass | $m_P=\sqrt{\dfrac{hc_0}{G}}$ | $\mathrm{M}$ | $5.455\,512\times10^{-8}\ \mathrm{kg}$ |
+| Planck temperature | $T_P=\dfrac{m_Pc_0^{2}}{k_B}$ | $\Theta$ | $3.551\,351\times10^{32}\ \mathrm{K}$ |
+| Planck energy | $E_P=m_Pc_0^{2}$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$ | $4.903\,170\times10^{9}\ \mathrm{J}$ |
 | Planck energy in GeV | $E_P$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$ | $3.060\,318\times10^{19}\ \mathrm{GeV}$ |
-| Planck momentum | $p_P=m_Pc$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $16.355\,21\ \mathrm{kg\,m\,s^{-1}}$ |
+| Planck momentum | $p_P=m_Pc_0$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $16.355\,21\ \mathrm{kg\,m\,s^{-1}}$ |
 | Planck action | $h$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $6.626\,070\times10^{-34}\ \mathrm{J\,s}$ |
-| Planck force | $F_P=\dfrac{c^{4}}{G}$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}$ | $1.210\,256\times10^{44}\ \mathrm{N}$ |
-| Planck power | $E_P/t_P=\dfrac{c^{5}}{G}$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-3}$ | $3.628\,255\times10^{52}\ \mathrm{W}$ |
+| Planck force | $F_P=\dfrac{c_0^{4}}{G}$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}$ | $1.210\,256\times10^{44}\ \mathrm{N}$ |
+| Planck power | $E_P/t_P=\dfrac{c_0^{5}}{G}$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-3}$ | $3.628\,255\times10^{52}\ \mathrm{W}$ |
 | Planck frequency | $f_P=\dfrac{1}{t_P}$ | $\mathrm{T}^{-1}$ | $7.399\,815\times10^{42}\ \mathrm{Hz}$ |
 | Planck wave number | $\nu_P=\dfrac{1}{l_P}$ | $\mathrm{L}^{-1}$ | $2.468\,313\times10^{34}\ \mathrm{m^{-1}}$ |
 | Planck area | $l_P^{2}$ | $\mathrm{L}^{2}$ | $1.641\,344\times10^{-69}\ \mathrm{m^{2}}$ |
@@ -96,11 +96,11 @@ Each identity is one quantum of action, whole: $h$ is the action of one cycle, a
 | Planck density | $\dfrac{m_P}{l_P^{3}}$ | $\mathrm{M}\,\mathrm{L}^{-3}$ | $8.204\,196\times10^{95}\ \mathrm{kg\,m^{-3}}$ |
 | Planck acceleration | $\dfrac{l_P}{t_P^{2}}$ | $\mathrm{L}\,\mathrm{T}^{-2}$ | $2.218\,409\times10^{51}\ \mathrm{m\,s^{-2}}$ |
 | Planck pressure | $F_P/l_P^{2}$ | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-2}$ | $7.373\,564\times10^{112}\ \mathrm{Pa}$ |
-| Planck charge | $q_P=\sqrt{\epsilon_0hc}$ | $\mathrm{Q}$ | $4.701\,297\times10^{-18}\ \mathrm{C}$ |
+| Planck charge | $q_P=\sqrt{\epsilon_0hc_0}$ | $\mathrm{Q}$ | $4.701\,297\times10^{-18}\ \mathrm{C}$ |
 
 **The frequency row is a rate in hertz.** Under $h$ the energy of one cycle is $hf$, so $f_P=1/t_P$ and $E_P=hf_P$ exactly, and the wave number is turns per metre, $\nu_P=1/l_P$. The same two scales read in radians are not given rows, because $h$ counts cycles and this set has no natural radian.
 
-**The speed, the force and the power do not know the action.** $c$, $c^{4}/G$ and $c^{5}/G$ are built from $c$ and $G$ alone, and no radiation constant enters them.
+**The speed, the force and the power do not know the action.** $c_0$, $c_0^{4}/G$ and $c_0^{5}/G$ are built from $c_0$ and $G$ alone, and no radiation constant enters them.
 
 **The charge scale is read from Coulomb's law, and the set uses one convention for that law.** The convention is unrationalized: the permittivity is $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$, and the law reads
 
@@ -111,14 +111,14 @@ $$
 with no factor in front. **This $\epsilon_0$ is the unrationalized permittivity and not the SI one;** every electromagnetic formula of the corpus uses it, and its value is fixed by the convention rather than chosen. The charge that makes the Planck force at the Planck length, with $\epsilon_0=1$, is
 
 $$
-q_P=\sqrt{\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C} ,
+q_P=\sqrt{\epsilon_0hc_0}=4.701\,297\times10^{-18}\ \mathrm{C} ,
 $$
 
-and it reads $1$. The definition contains $\epsilon_0$, $h$ and $c$ and nothing else, and it contains no circle constant because the law it is read from carries none. The integral form, $\oint E\cdot dA=q/\epsilon_0$, is free of a circle constant too; one appears only if a reader picks a spherical surface and writes its area out, which is the geometry of the surface and not a property of the charge.
+and it reads $1$. The definition contains $\epsilon_0$, $h$ and $c_0$ and nothing else, and it contains no circle constant because the law it is read from carries none. The integral form, $\oint E\cdot dA=q/\epsilon_0$, is free of a circle constant too; one appears only if a reader picks a spherical surface and writes its area out, which is the geometry of the surface and not a property of the charge.
 
 **A rationalized convention would rescale $\epsilon_0$ and $q_P$ by a fixed convention factor; that factor is not part of this set and is not quoted here.** The one arithmetic error to avoid is taking an $\epsilon_0$ from a rationalized table and using it in the law above while keeping this $q_P$: the pair then describes a different charge. **The charge is the same physical object in either convention; only the permittivity that divides the law changes.** This article fixes the unrationalized one and does not mix it.
 
-**The coupling in this convention is the residue.** With $\epsilon_0$ unrationalized, $\alpha_u=e^{2}/(\epsilon_0hc)=1.161\,410\times10^{-3}=1/861.023$, and
+**The coupling in this convention is the residue.** With $\epsilon_0$ unrationalized, $\alpha_u=e^{2}/(\epsilon_0hc_0)=1.161\,410\times10^{-3}=1/861.023$, and
 
 $$
 \frac{e}{q_P}=\sqrt{\alpha_u}=0.034\,079\,5 .
@@ -140,15 +140,15 @@ and the same for time and temperature. The quotient is not printed, because the 
 
 | Constant | Residue | Because |
 |---|---|---|
-| $c$ | $1$ | the speed anchor is $c$ |
-| $G$ | $1$ | $G=l_Pc^{2}/m_P$ exactly, so $G$ is its own scale |
+| $c_0$ | $1$ | the speed anchor is $c_0$ |
+| $G$ | $1$ | $G=l_Pc_0^{2}/m_P$ exactly, so $G$ is its own scale |
 | $h$ | $1$ | the action anchor is $h$ |
 | $k_B$ | $1$ | $k_B=E_P/T_P$, so $k_B$ is its own scale |
 | $\epsilon_0$ | $1$ | the charge anchor is $\epsilon_0$ |
-| $\mu_0$ | $1$ | $\mu_0\epsilon_0=1/c^{2}$, and both anchors read $1$ |
-| $e$ | $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ | it is not the charge anchor; $\alpha_u=e^{2}/(\epsilon_0hc)=1/861.023$ |
+| $\mu_0$ | $1$ | $\mu_0\epsilon_0=1/c_0^{2}$, and both anchors read $1$ |
+| $e$ | $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ | it is not the charge anchor; $\alpha_u=e^{2}/(\epsilon_0hc_0)=1/861.023$ |
 
-**Five independent settings are one, and one number is not.** $c$, $G$, $h$, $k_B$ and $\epsilon_0$ read $1$; $\mu_0$ follows from $\mu_0\epsilon_0=1/c^{2}$ and also reads $1$. The charge scale is not a sixth setting: it is $\sqrt{\epsilon_0hc}$, built from three of them, and it reads $1$ because they do. The single measured number in the table is $e/q_P$.
+**Five independent settings are one, and one number is not.** $c_0$, $G$, $h$, $k_B$ and $\epsilon_0$ read $1$; $\mu_0$ follows from $\mu_0\epsilon_0=1/c_0^{2}$ and also reads $1$. The charge scale is not a sixth setting: it is $\sqrt{\epsilon_0hc_0}$, built from three of them, and it reads $1$ because they do. The single measured number in the table is $e/q_P$.
 
 **The fold, and the exclusive declaration.** The set is named by its five settings, written once at the head of an article:
 
@@ -156,7 +156,7 @@ $$
 c=G=h=k_B=\epsilon_0=1 ,
 $$
 
-**These five settings are Planck's set, and this article declares no other.** Naming them says which set the article uses; it is not a step of conversion, because the letters are already the ratios before the sentence is read. The charge scale is not a sixth setting: it follows from $\epsilon_0$, $h$ and $c$, and it reads $1$ because they do.
+**These five settings are Planck's set, and this article declares no other.** Naming them says which set the article uses; it is not a step of conversion, because the letters are already the ratios before the sentence is read. The charge scale is not a sixth setting: it follows from $\epsilon_0$, $h$ and $c_0$, and it reads $1$ because they do.
 
 **The sentence that may stand for the declaration.** Where an article uses the dimension convention, it may carry the declaration in words rather than in the fold:
 
@@ -166,19 +166,19 @@ $$
 
 **The conversions, for a page that meets an SI number.** Multiplying a value in an SI unit by the entry gives its number of Planck units: $1\ \mathrm{m}=2.468\,313\times10^{34}$, $1\ \mathrm{s}=7.399\,815\times10^{42}$, $1\ \mathrm{kg}=1.833\,009\times10^{7}$, $1\ \mathrm{K}=2.815\,830\times10^{-33}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$, $1\ \mathrm{C}=2.127\,073\times10^{17}$, and $1\ \mathrm{GeV}=3.267\,635\times10^{-20}$ in Planck energies.
 
-**At rest, one number carries four letters.** Since $E_{\mathrm{rest}}=mc^{2}$, $T=mc^{2}/k_B$ and $\nu_m=mc/h$, and since $hc/l_P=E_P$,
+**At rest, one number carries four letters.** Since $E_{\mathrm{rest}}=mc_0^{2}$, $T=mc_0^{2}/k_B$ and $\nu_m=mc_0/h$, and since $hc_0/l_P=E_P$,
 
 $$
 E_{\mathrm{rest}}=m=T=\nu_m ,
 $$
 
-with $\nu_m=mc/h$ the cyclic wave number in Planck units, in turns per Planck length; read as a cyclic frequency instead, the same statement is $f_m=m$, with $f_m=mc^{2}/h$. Away from rest the energy takes the temporal chain, $E=\nu_t^{\prime}$ and $p=\nu_\Phi$, from $\nu_t^{\prime}=E/(hc)$ and $\nu_\Phi=p/h$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ is unchanged: the units relabel each letter and alter no relation.
+with $\nu_m=mc_0/h$ the cyclic wave number in Planck units, in turns per Planck length; read as a cyclic frequency instead, the same statement is $f_m=m$, with $f_m=mc_0^{2}/h$. Away from rest the energy takes the temporal chain, $E=\nu_t^{\prime}$ and $p=\nu_\Phi$, from $\nu_t^{\prime}=E/(hc_0)$ and $\nu_\Phi=p/h$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ is unchanged: the units relabel each letter and alter no relation.
 
 **The physics lives in the ratios that remain.** Setting the constants to one removes no content, it relocates it: every prediction is a dimensionless function of dimensionless inputs, $f(m,\,T,\,r)$, and the parameters of that function are the physics. The couplings are of this kind, $\alpha_u=1/861.023$ in this set's convention, and so are the hierarchies: $m_e/m_P=1.669\,758\times10^{-23}$, and the smallness of a Higgs mass in Planck masses is the hierarchy problem stated in these units. A number in these units converts back by multiplying by the Planck unit of its dimension, so the change is bookkeeping and no information is lost.
 
-**The exact identity that names the set.** With $m=m_P$ the Compton wavelength, the gravitational radius and the Planck length are one length with no factor in front, $\lambda_C(m_P)=h/(m_Pc)=l_P$ and $Gm_P/c^{2}=l_P$, hence $\lambda_C(m_P)=Gm_P/c^{2}$. The Schwarzschild radius is twice it, and that factor of two is the geometry of the horizon rather than a convention.
+**The exact identity that names the set.** With $m=m_P$ the Compton wavelength, the gravitational radius and the Planck length are one length with no factor in front, $\lambda_C(m_P)=h/(m_Pc_0)=l_P$ and $Gm_P/c_0^{2}=l_P$, hence $\lambda_C(m_P)=Gm_P/c_0^{2}$. The Schwarzschild radius is twice it, and that factor of two is the geometry of the horizon rather than a convention.
 
-**Six checks, and each is arithmetic.** (1) $p_Pl_P/h$ and $E_Pt_P/h$ are each one to twelve digits. (2) $l_P/m_P=G/c^{2}$ to machine precision. (3) $\lambda_C(m_P)/l_P=1$ and $r_s(m_P)/l_P=2$. (4) $\sqrt{hG/c^{3}}$ from the 2019 SI values reproduces $4.051\,351\times10^{-35}\ \mathrm{m}$. (5) $m_Pc^{2}/k_B$ from the same values reproduces $3.551\,351\times10^{32}\ \mathrm{K}$. (6) $F_P=c^{4}/G$ and $c^{5}/G$ contain no radiation constant and are unchanged by any revaluation of $h$ or $k_B$.
+**Six checks, and each is arithmetic.** (1) $p_Pl_P/h$ and $E_Pt_P/h$ are each one to twelve digits. (2) $l_P/m_P=G/c_0^{2}$ to machine precision. (3) $\lambda_C(m_P)/l_P=1$ and $r_s(m_P)/l_P=2$. (4) $\sqrt{hG/c_0^{3}}$ from the 2019 SI values reproduces $4.051\,351\times10^{-35}\ \mathrm{m}$. (5) $m_Pc_0^{2}/k_B$ from the same values reproduces $3.551\,351\times10^{32}\ \mathrm{K}$. (6) $F_P=c_0^{4}/G$ and $c_0^{5}/G$ contain no radiation constant and are unchanged by any revaluation of $h$ or $k_B$.
 
 **Every object the corpus writes, and the unit its letter counts.** The tables above give the scales and what they are worth; this one gives the other half of the convention, the dimension of each object and therefore the Planck unit its letter is a number of. $\mathrm{E}$ abbreviates $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$ in this table alone, to keep three columns readable. Each entry in the third column is an identity with the constants in place, before the fold; after it every Planck unit reads $1$, so an entry whose dimension disagrees with the row beside it is a mistake in the entry and not a difference of convention.
 
@@ -186,11 +186,11 @@ with $\nu_m=mc/h$ the cyclic wave number in Planck units, in turns per Planck le
 |---|---|---|
 | position | $\mathrm{L}$ | $l_P$ |
 | coordinate time | $\mathrm{T}$ | $t_P$ |
-| velocity | $\mathrm{L}\,\mathrm{T}^{-1}$ | $c_P=c$ |
-| acceleration | $\mathrm{L}\,\mathrm{T}^{-2}$ | $c/t_P$ |
+| velocity | $\mathrm{L}\,\mathrm{T}^{-1}$ | $c_P=c_0$ |
+| acceleration | $\mathrm{L}\,\mathrm{T}^{-2}$ | $c_0/t_P$ |
 | mass | $\mathrm{M}$ | $m_P$ |
-| moment of inertia | $\mathrm{M}\,\mathrm{L}^{2}$ | $m_Pl_P^{2}=hl_P/c$ |
-| momentum | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $p_P=m_Pc=h/l_P$ |
+| moment of inertia | $\mathrm{M}\,\mathrm{L}^{2}$ | $m_Pl_P^{2}=hl_P/c_0$ |
+| momentum | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $p_P=m_Pc_0=h/l_P$ |
 | wave number | $\mathrm{L}^{-1}$ | $k_P=1/l_P$ |
 | frequency, decay rate | $\mathrm{T}^{-1}$ | $1/t_P$ |
 | action | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h_P=E_Pt_P=h$ |
@@ -217,7 +217,7 @@ with $\nu_m=mc/h$ the cyclic wave number in Planck units, in turns per Planck le
 | diffusivity, kinematic viscosity | $\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $l_P^{2}/t_P$ |
 | dynamic viscosity | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $m_P/(l_Pt_P)$ |
 | surface tension | $\mathrm{M}\,\mathrm{T}^{-2}$ | $m_P/t_P^{2}$ |
-| specific energy, gravitational potential | $\mathrm{L}^{2}\,\mathrm{T}^{-2}$ | $c^{2}$ |
+| specific energy, gravitational potential | $\mathrm{L}^{2}\,\mathrm{T}^{-2}$ | $c_0^{2}$ |
 | curvature | $\mathrm{L}^{-2}$ | $1/l_P^{2}$ |
 | gradient | $\mathrm{L}^{-1}$ | $1/l_P$ |
 | Laplacian | $\mathrm{L}^{-2}$ | $1/l_P^{2}$ |
@@ -228,7 +228,7 @@ with $\nu_m=mc/h$ the cyclic wave number in Planck units, in turns per Planck le
 | scalar field | $\mathrm{L}^{-1}$ | $1/l_P$ |
 | spinor field | $\mathrm{L}^{-3/2}$ | $l_P^{-3/2}$ |
 | Green's function, propagator | $\mathrm{L}^{n-4}$ | $l_P^{n-4}$ |
-| charge | $\mathrm{Q}$ | $q_P=\sqrt{\epsilon_0hc}$ |
+| charge | $\mathrm{Q}$ | $q_P=\sqrt{\epsilon_0hc_0}$ |
 | current | $\mathrm{Q}\,\mathrm{T}^{-1}$ | $q_P/t_P$ |
 | charge density | $\mathrm{Q}\,\mathrm{L}^{-3}$ | $q_P/l_P^{3}$ |
 | surface charge density | $\mathrm{Q}\,\mathrm{L}^{-2}$ | $q_P/l_P^{2}$ |
@@ -237,12 +237,12 @@ with $\nu_m=mc/h$ the cyclic wave number in Planck units, in turns per Planck le
 | magnetic dipole moment | $\mathrm{Q}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $q_Pl_P^{2}/t_P$ |
 | gauge potential | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $A_P=p_P/q_P=h/(l_Pq_P)$ |
 | electric field | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}\,\mathrm{Q}^{-1}$ | $E_{\imath P}=F_P/q_P$ |
-| magnetic field | $\mathrm{M}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $B_{\imath P}=E_{\imath P}/c=A_P/l_P$ |
-| $H$ field, magnetisation | $\mathrm{Q}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $H_{\imath P}=B_{\imath P}/\mu_{0P}=c\,q_P/l_P^{2}$ |
+| magnetic field | $\mathrm{M}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $B_{\imath P}=E_{\imath P}/c_0=A_P/l_P$ |
+| $H$ field, magnetisation | $\mathrm{Q}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $H_{\imath P}=B_{\imath P}/\mu_{0P}=c_0\,q_P/l_P^{2}$ |
 | magnetic flux | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $h/q_P$ |
-| vacuum permittivity | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc)$ |
-| permeability | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=1/(\epsilon_{0P}c^{2})$ |
-| impedance | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-2}$ | $Z_P=h/q_P^{2}=1/(\epsilon_0c)$ |
+| vacuum permittivity | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc_0)$ |
+| permeability | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=1/(\epsilon_{0P}c_0^{2})$ |
+| impedance | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-2}$ | $Z_P=h/q_P^{2}=1/(\epsilon_0c_0)$ |
 | covariant derivative | of $\partial_\mu$, $\mathrm{L}^{-1}$ | $1/l_P$ |
 | Fermi constant | $\mathrm{E}^{-2}$ | $E_P^{-2}$ |
 | Lagrangian density | $\mathrm{E}\,\mathrm{L}^{-3}$ | $E_P/l_P^{3}$ |
@@ -265,7 +265,7 @@ converted like any other dimensioned object — which is why a frequency is conv
 
 **A mass and an angular wave number are different rows, and the dispersion box takes the second.** The letter in $(\Box_\Phi-\kappa_m^{2})\tilde\Xi$ is an angular wave number in Planck units, not the mass ratio $m$. One full turn relates the two, and the turn is a conversion that appears where a reader passes between them and nowhere in a display that already carries $\kappa_m$.
 
-**The electromagnetic rows are unrationalized and carry no circle constant.** With Coulomb's law $F=q_1q_2/(\epsilon_0r^{2})$ and $\epsilon_0=1$, the charge is $q_P=\sqrt{\epsilon_0hc}$, and it reads $1$ because $\epsilon_0$, $h$ and $c$ do. The permittivity row is $\epsilon_{0P}=q_P^{2}/(hc)$, the permeability row follows from $\mu_{0P}\epsilon_{0P}=1/c^{2}$, and the impedance row is $Z_P=h/q_P^{2}=1/(\epsilon_0c)$. **The four components of the potential take one unit, because the temporal slot is a length:** $A_\mu$ carries $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ in all four slots, so it is written in $A_P=p_P/q_P=h/(l_Pq_P)$, and a writing that puts the scalar potential in volts and the vector in $\mathrm{Wb\,m^{-1}}$ carries a factor $c$ between them, which is not a second unit. The fields follow from the same unit, $E_{\imath P}=F_P/q_P$, $B_{\imath P}=E_{\imath P}/c$ and $H_{\imath P}=B_{\imath P}/\mu_{0P}$, so $q_PE_{\imath P}=F_P$ and $q_PcB_{\imath P}=F_P$ read that the Planck charge in the Planck field feels the Planck force. **A field unit invented independently of this one is the failure mode of the block:** it shows up as a coupling that is not a number.
+**The electromagnetic rows are unrationalized and carry no circle constant.** With Coulomb's law $F=q_1q_2/(\epsilon_0r^{2})$ and $\epsilon_0=1$, the charge is $q_P=\sqrt{\epsilon_0hc_0}$, and it reads $1$ because $\epsilon_0$, $h$ and $c_0$ do. The permittivity row is $\epsilon_{0P}=q_P^{2}/(hc_0)$, the permeability row follows from $\mu_{0P}\epsilon_{0P}=1/c_0^{2}$, and the impedance row is $Z_P=h/q_P^{2}=1/(\epsilon_0c_0)$. **The four components of the potential take one unit, because the temporal slot is a length:** $A_\mu$ carries $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ in all four slots, so it is written in $A_P=p_P/q_P=h/(l_Pq_P)$, and a writing that puts the scalar potential in volts and the vector in $\mathrm{Wb\,m^{-1}}$ carries a factor $c_0$ between them, which is not a second unit. The fields follow from the same unit, $E_{\imath P}=F_P/q_P$, $B_{\imath P}=E_{\imath P}/c_0$ and $H_{\imath P}=B_{\imath P}/\mu_{0P}$, so $q_PE_{\imath P}=F_P$ and $q_PcB_{\imath P}=F_P$ read that the Planck charge in the Planck field feels the Planck force. **A field unit invented independently of this one is the failure mode of the block:** it shows up as a coupling that is not a number.
 
 ## Summary
 
@@ -274,7 +274,7 @@ number, and a page that prints $h$ prints nothing, because a factor of one is no
 
 **Five dimensions.** Length, time, mass, temperature and charge, with $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$ and $\mathrm{Q}$ written only in tables; every other dimension is a product of powers of them. A display carries its whole dimension or none, a conversion goes through a constant on the page, and a pure number is the only argument a transcendental function may take.
 
-**Planck's 1899 set.** Four constants, the charge anchor and five scales: $c=G=h=k_B=\epsilon_0=1$, with $l_P=4.051\,351\times10^{-35}\ \mathrm{m}$, $m_P=5.455\,512\times10^{-8}\ \mathrm{kg}$, $t_P=1.351\,385\times10^{-43}\ \mathrm{s}$, $T_P=3.551\,351\times10^{32}\ \mathrm{K}$ and $q_P=4.701\,297\times10^{-18}\ \mathrm{C}$. The charge scale is $\sqrt{\epsilon_0hc}$, read from Coulomb's law with the unrationalized permittivity, and it reads $1$; the single residue of the set is $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$.
+**Planck's 1899 set.** Four constants, the charge anchor and five scales: $c_0=G=h=k_B=\epsilon_0=1$, with $l_P=4.051\,351\times10^{-35}\ \mathrm{m}$, $m_P=5.455\,512\times10^{-8}\ \mathrm{kg}$, $t_P=1.351\,385\times10^{-43}\ \mathrm{s}$, $T_P=3.551\,351\times10^{32}\ \mathrm{K}$ and $q_P=4.701\,297\times10^{-18}\ \mathrm{C}$. The charge scale is $\sqrt{\epsilon_0hc_0}$, read from Coulomb's law with the unrationalized permittivity, and it reads $1$; the single residue of the set is $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$.
 
 **Only ratios.** Every physical quantity is the number of Planck units of its dimension, carried by the letter itself: $m$ is the mass in Planck masses, $r$ the length in Planck lengths, $E$ the energy in Planck energies, and the table above settles the unit for every other object the corpus writes. No denominator is printed, no dimensional quantity survives, and the SI value is quoted beside the number and never inside an equation.
 

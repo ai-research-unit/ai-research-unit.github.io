@@ -1997,7 +1997,7 @@ Name the dimension once where a reader first meets a number; do not repeat it in
 
 ## What Is Left Alone
 
-**Dimensionless things.** $\alpha$, $m_e/m_p$, an angle, a $g$ factor, an efficiency, a cross-section ratio — and $\beta=v/c$, which **does not stay as a quotient**. The Planck velocity is $l_P/t_P=c$, so `v` in these units already stands for $v/c$: printing $v/c$ prints $(v/c)/1$, the division the units have performed, exactly as $m/m_P$ would. $\beta=v/c\to\beta=v$, and $v/c\to v$ in every form the corpus prints it ($v/c\to0\to v\to0$, the header $\langle v\rangle/c\to\langle v\rangle$, $\omega=cp\to\omega=p$). **The one exception is a named material speed**: where the page sets $c=1/\sqrt{\epsilon\mu}$ for a medium, $c$ is a number that is not $1$ and $v/c$ is a genuine ratio of two different speeds; it survives there and only there, and the page must say which $c$ it means.
+**Dimensionless things.** $\alpha$, $m_e/m_p$, an angle, a $g$ factor, an efficiency, a cross-section ratio — and $\beta=v/c$, which **does not stay as a quotient**. The Planck velocity is $l_P/t_P=c_0$, so `v` in these units already stands for $v/c_0=v$: printing $v/c$ prints $(v/c)/1$, the division the units have performed, exactly as $m/m_P$ would. $\beta=v/c\to\beta=v$, and $v/c\to v$ in every form the corpus prints it ($v/c\to0\to v\to0$, the header $\langle v\rangle/c\to\langle v\rangle$, $\omega=cp\to\omega=p$). **The one exception is a named material speed**: where the page sets $c=1/\sqrt{\epsilon\mu}$ for a medium, $c$ is a number that is not $1$ and $v/c$ is a genuine ratio of two different speeds; it survives there and only there, and the page must say which $c$ it means.
 
 **References, titles, quotations, links, the argument, the order, the conclusions.** The article reads as it did. The migration changes what is printed, never what is claimed.
 
@@ -2861,6 +2861,131 @@ sites that remain after this pass are of three kinds, and each needs its page re
 3. **Genuine speeds the shape families missed** — $\omega r'_t/c$ in a phase, $1/c$ in a retarded time, $c\vec B$ in a
    field-strength biquaternion on a page with no medium. These are the residue, and the number is a few hundred, not
    a few thousand.
+
+#### The naming: $c_0$ is the vacuum speed, and being $1$ it is almost never printed
+
+Two schemes were coexisting in the corpus, and they contradicted each other. *Reserved Letters Conventions* said
+"the glyph $c$ is the speed of light and nothing else", with $c_{\mathrm{loc}}$ for a local value. The
+electromagnetism-in-media family said "$c$ is the speed in the medium, $c=1/\sqrt{\epsilon\mu}$; $c_0$ is the vacuum
+value". Both cannot stand. **The second is adopted**, and the first is amended:
+
+| glyph | what it names | value | where it may be printed |
+|---|---|---|---|
+| $c_0$ | the speed of light in vacuum | $1$ | only where the constant set is declared, and in a clause that defines the ratio $n=c_0/c$. **Never as a factor in an equation.** |
+| $c$ | the speed in the medium the formula is written in, $c=c_0/n=1/\sqrt{\epsilon\mu}$ | $1$ in vacuum, otherwise $<1$ | wherever the letter is a speed. In vacuum it is deleted, not printed |
+| $c_{\mathrm{loc}}$ | retired. The bare $c$ already is the local value, written $c(\vec r)$ where the medium varies | — | nowhere. 39 sites in four pages renamed |
+
+**Why $c_0$ and not $c=1$.** Three reasons, in order of weight.
+
+1. **Bare $c$ is loaded.** In this corpus $c$ is also a coefficient ($c=49/30$), a central charge, a colour index, a
+   component $A^{c}$, a coordinate $(a,b,c)$, and it sits inside every `h.c.`. A page that declares "the speed is $c$"
+   is read against six other meanings; $c_0$ is read against none.
+2. **The unit is the vacuum value.** The Planck velocity is $l_P/t_P=c_0$. The constant that fixes the unit is the
+   vacuum one, and the medium speed is then a ratio to the unit, $c/c_0=1/n$ — which is how the media family already
+   writes it. Naming the vacuum value $c$ makes the unit and the ratio the same glyph.
+3. **A $1$ is not a factor.** With $c_0=1$, every $c_0$ inside an equation can be deleted. So the correct count of
+   $c_0$ is not "small" but **declarative**: the units article, the reserved-letters article, and the one clause of a
+   medium page that defines the refractive index. **A $c_0$ inside a formula is a defect of the same kind as a $c$
+   inside one**, and the sweep's `c2`/`quo` shapes catch neither.
+
+**What was done this pass.**
+
+| page pair | edit |
+|---|---|
+| `physics-units-and-the-original-planck-units` (+ mirror) | 45 + 14 sites: every `$c$` of the constant is $c_0$, including the glued forms `m_Pc`, `hc`, `l_Pc^{2}`, `mc^{2}`, `\nu_m=mc/h`; the symbol column of the constants table is $c_0$; one sentence added: "The speed in the set is the vacuum value and is written $c_0$; a speed in a medium is $c=c_0/n$, the only $c$ an equation carries, and because $c_0=1$ the letter $c_0$ is named here and never printed in a formula." |
+| `reserved-letters-conventions` (+ mirror) | the section is now *Speed of Light: $c_0$*; the glyph paragraph states $c_0=1$ and that bare $c$ is the medium value; the table row and the two glyph lists say $c_0$; $c_{\mathrm{loc}}$ is gone from the vocabulary |
+| `flrw-in-the-frame-route`, `cosmology-in-the-biquaternion-framework…` (+ mirrors) | 39 `c_{\mathrm{loc}}` sites renamed to bare `c`; the display clause `c_{\mathrm{loc}}=c` became nothing, since `c=c` is not a statement |
+
+**The declaration sentence tells you which queue a page is in — that is the useful part.** Sixteen published pages
+still open by declaring what bare $c$ means, and the declaration is the test:
+
+- **a page with a medium** ($\epsilon$, $\mu$, $n$, $Z$) declares $c$ as the medium speed and is *correct as it
+  stands*; its job is to delete the $c_0$ from its own equations, because $c_0=1$ (media family: `electromagnetism-in-media…`,
+  `maxwells-equations-in-the-biquaternionic-formulation`, `exercise-plane-wave-propagation-in-a-medium`, `velocity-space…`);
+- **a page with no medium** declares $c_0$, and any bare $c$ in its formulas is residue of the next subsection;
+- **a page whose subject is a constant** declares the set once and is the units article.
+
+**The reading.**
+
+| reading | today | target |
+|---|---|---|
+| $c_0$ sites outside the two declaration pairs | 190 in 52 physics files, 79 of them in four pages | **≤ 10, all declarative** |
+| `c_{\mathrm{loc}}` sites | 0 | 0 |
+| pages declaring bare $c$ the speed of light | 16, four of them medium pages that are right | **the three that need one** |
+| the units pair carrying `$c$` for the constant | 0 | 0 |
+
+#### The residue the shape families cannot see: 392 sites in 38 articles
+
+The mechanical families are done; what is left is the letter doing a **job** the shapes cannot name. Counted
+corpus-wide with the medium pages excluded (they are the `c` that is a ratio and stays):
+
+| class | shape | sites | files |
+|---|---|---|---|
+| **F** field normalisation | $i\vec E-c\vec B$, $\vec E+ic\vec B$, $\star(\vec E,\vec B)=(c\vec B,-\vec E/c)$, $I_1=\vec E^{2}-c^{2}\vec B^{2}$ | 237 | 45 |
+| **P** phase argument | $\omega r'_t/c$, $\omega r_t'/c$, $kz-\omega t/c$ | 69 | 15 |
+| **M** momentum, energy over the speed | $p'_t=E/c$, $\omega/c$ as a wave number | 61 | 22 |
+| **R** retarded time | $t'_{\mathrm{ret}}=t'-R/c$, $R/c$ | 14 | 5 |
+| **L** length from the speed | $\lambda=c/\omega$, $c/(2\pi\nu_m)$, $c/f$ | 11 | 8 |
+| | **union** | **392** | **59 files, 38 articles** (21 pairs, 12 parent-only, 5 mirror-only) |
+
+**The five jobs, and why each is not "a speed".**
+
+| the letter is | what it does | in Original Planck Units | verdict |
+|---|---|---|---|
+| a **unit conversion**, energy ↔ magnetic field | makes $\vec E$ and $c\vec B$ the same dimension in the Gaussian spelling | $\vec E$ and $\vec B$ share the field unit, so $\tilde F=i\vec E-\vec B$, $\vec N=\vec E+i\vec B$, $\star(\vec E,\vec B)=(\vec B,-\vec E)$ | delete — **after** deciding $\vec B$ vs $\vec H$ on the page |
+| a **unit conversion**, time ↔ length | $t'=r'_t/c$; the phase $\omega r'_t/c$; the retarded time $t'-R/c$ | $t'=r'_t$, the phase $\omega r'_t$, the retarded time $t'-R$ | delete |
+| a **unit conversion**, frequency ↔ wave number | $2\pi\nu=\omega/c$, $\lambda=c/\omega$ | $2\pi\nu=\omega$, $\lambda=1/\omega$ | delete |
+| a **unit conversion**, energy ↔ momentum | $p'_t=E/c$ | $p'_t=E$ | delete |
+| **$\hbar$ spelled $c$** | multiplies a time in an exponent, or an energy in an action; carries the $2\pi$ | — | **re-derive the numeral; do not delete** |
+
+**The queue, in order.** Definition pages first, because every derived page inherits their letters.
+
+| # | page | sites | what the conversion has to settle |
+|---|---|---|---|
+| 1 | `the-field-strength-biquaternion-and-its-invariants` (+ mirror) | 42 + 13 | the page says "no medium factor", yet carries $\vec H$ eleven times; $\tilde F=i\vec E-\vec B$ is correct only once $\vec B$ is the Planck-unit induction and $\vec H$ is its alias. This page decides it for the corpus |
+| 2 | `exercise-duality-rotation-and-the-riemann-silberstein-vector` (+ mirror) | 41 + 12 | the duality rotation $\vec E\mapsto\vec E\cos\theta+c\vec B\sin\theta$ is a rotation of $(I_1,2cI_2)$; with $c=1$ it is a rotation of $(I_1,2I_2)$ and the joint invariant is $I_1^{2}+4I_2^{2}$ |
+| 3 | `the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane` (+ mirror) | 26 + 16 | the $\pm i$ eigenbasis of $\star$ is written with $c$ in the eigenvalues |
+| 4 | `the-lorentz-force-in-biquaternion-form` (+ mirror) | 16 | $\varrho/c$ in the force's prefactor and $ic\gamma e_t$ in the four-velocity |
+| 5 | `the-photon-in-biquaternionic-form` (+ mirror) | 15 | the null field and $\vec N=\vec E+i\vec B$ |
+| 6 | `noethers-theorem-in-biquaternionic-form`, `exercise-the-electromagnetic-energy-momentum-tensor` (+ mirrors) | 17 + 23 | phase arguments in an energy current |
+| 7 | `exercise-the-electromagnetic-field-of-a-{moving,uniformly-moving}-charge`, `radiation-from-accelerated-charges…` (+ mirrors) | 11 + 10 + 8 | $t'_{\mathrm{ret}}=t'-R/c$ and the Liénard–Wiechert denominators; each quoted number moves |
+| 8 | `common-elements-conventions` (+ mirror) | 11 + 5 | the declaration of $\tilde V_\Phi$ and $\tilde P_\Phi$: $v'_t=\gamma c$ and $p'_t=E/c$ define the four-vectors, so this page must convert before its readers can |
+| 9 | the L class, 11 sites in 8 files | 11 | $\lambda=c/\omega$ and $c/(2\pi\nu_m)$; the Compton length is $1/(2\pi\nu_m)$ |
+| 10 | the prose | — | every "speed of light" sentence: name $c_0$ once or say "the unit of speed" |
+
+**The protocol, one page at a time. It cannot be a substitution, and the reason is arithmetic.**
+
+1. **Read the page's declaration first.** If it has a medium, the page is out of this queue (§*What Is Left Alone*).
+2. **Name the job of each site in one phrase** from the five above. A site that fits none is a name — a coefficient,
+   an index, a charge — and stays.
+3. **Re-derive every numeral beside a converted display.** Two candidates when the letter may be $\hbar$: set $c=1$,
+   and set $c=1/(2\pi)$. The quoted value chooses. Two such debts were already paid this way (the Bohr magneton and
+   the zitterbewegung amplitude, §*The $c$ queue opened*); the same test applies here.
+4. **Convert the parent, then the mirror line by line**, then diff the two. A mirror is a rewrite, not a copy: the
+   letters must agree, the sentences need not.
+5. **Check the two ends.** The page's first display and its summary table must print the same letters as its last.
+
+**The acceptance test for one page.**
+
+```bash
+grep -n 'c\\vec B\|c_0\\vec B\|/c\b\|\\frac{1}{c}\|r_t.\?/c\|t.\?/c' FILE   # empty, or each hit explained
+grep -c 'c_0' FILE                                                          # 0 unless the page declares the constant
+```
+
+**What must not be done.**
+
+- **No corpus-wide regex for these five classes.** `c\vec B` on a medium page is $c=1/\sqrt{\epsilon\mu}$ and is
+  correct; a substitution would delete a refractive index. The medium pages are why the queue is 38 articles and not
+  45 files.
+- **No rename of `c` inside `\mathrm{h.c.}`, `N_c`, `A^{c}`, $(a,b,c)$.** These are the classes the census already
+  flagged as names; they appear in the same pages as the residue.
+- **No deleting a letter that sits beside a numeral without recomputing the numeral.** The $\hbar$-as-$c$ class is
+  invisible by shape and shows up only as a factor of $2\pi$ in a number.
+
+**What "done" looks like.** 392 → 0, and the only $c_0$ left is the three declaration sites. The number that must
+fall to zero is **392, not 1 870**: of to-day's 1 870 counted working sites, these 392 are the queue and the other
+≈ 1 480 are letters no shape can classify, which the eighteen-page sample says are names. A census that still reads a
+thousand is therefore not a failure; a residue that still reads 392 is.
 
 ### What remains after the sweep reads zero — the seven items, in order
 

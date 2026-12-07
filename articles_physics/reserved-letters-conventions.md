@@ -13,7 +13,7 @@ A convention is not a description. Nothing in the algebra forces $\theta$ rather
 
 ## The Reserved Letters
 
-Eleven glyphs carry eleven roles, and each is spent once. An angle is $\theta$, a scale is $\varrho$, a wave number is $\nu$, a wavelength is $\lambda$, and an eigenvalue is $\eta$. The scalar imaginary is $i$, the speed of light is $c$, the material and informational sectors are the uppercase $\Phi$ and $\Psi$, the proper time is $\tau$, and the mass is $m$. None of the eleven carries a second sense, and no other scalar borrows one of them. A scalar that is none of the eleven takes $\digamma$ with a subscript that names its sense.
+Eleven glyphs carry eleven roles, and each is spent once. An angle is $\theta$, a scale is $\varrho$, a wave number is $\nu$, a wavelength is $\lambda$, and an eigenvalue is $\eta$. The scalar imaginary is $i$, the vacuum speed of light is $c_0$, the material and informational sectors are the uppercase $\Phi$ and $\Psi$, the proper time is $\tau$, and the mass is $m$. None of the eleven carries a second sense, and no other scalar borrows one of them. A scalar that is none of the eleven takes $\digamma$ with a subscript that names its sense.
 
 ### Angles: $\theta$
 
@@ -49,9 +49,9 @@ The letter is never an index, because the index is the dotless $\imath$. The spa
 
 The imaginary unit of a rotation sits in the exponential. A rotation enters the algebra as $\exp(i\theta)$, so the $i$ is a factor of the exponential and the angle stays real. The same letter carries the complex structure $J=L_{ie_t}$, written at capital size because it is a map and not a number. The split and reduced layers keep their own unit $j^{2}=+1$, and that glyph is never the scalar $i$.
 
-### Speed of Light: $c$
+### Speed of Light: $c_0$
 
-The glyph $c$ is the speed of light and nothing else, and in the Original Planck Units it is $1$. It converts between the temporal slot and the time, $t'=r'_t$, which is the identity here, and a local value carries the label, $c_{\mathrm{loc}}$. The two writings of the temporal slot are in *Physics Units and Common Elements Conventions*, §*Physical Units*.
+The glyph $c_0$ is the speed of light in vacuum and nothing else, and in the Original Planck Units it is $1$. It converts between the temporal slot and the time, $t'=r'_t$, which is the identity here. The bare $c$ is the speed in the medium a formula is written in, $c=c_0/n=1/\sqrt{\epsilon\mu}$; in vacuum $c=c_0$ and the letter is not printed, so a bare $c$ in a vacuum formula is a defect and not a symbol. The two writings of the temporal slot are in *Physics Units and Common Elements Conventions*, §*Physical Units*.
 
 The coefficients of an element never carry it. The four coefficients are lengths and no factor stands on any of them, so no $c$ stands where a time is written, and none inside an element: the letter is spent only where a speed is named. A generic constant, or a coefficient of an equation that is not the speed of light, takes $\digamma$ with a label, $\digamma_{\mathrm{cph}}$. The letter is never a count, never a component of a vector and never the unit of a complex structure, which is $i$.
 
@@ -137,7 +137,7 @@ Four families carry the objects, and each is spent once. The generic element is 
 | $\lambda$; $\lambda_m$, $\lambda_{\Phi}$, $\lambda_t$ | The wavelength, $\lambda=1/\nu$; the three of a particle; never an eigenvalue or a coupling (§*The Reserved Letters*) |
 | $\eta$; $\eta_\pm$, $\eta_{1,2}$, $\eta_i$ | The eigenvalue, a root of $\eta^{2}-2Q_t\eta+N=0$; never an index and never a scale (§*The Reserved Letters*) |
 | $i$ | The scalar imaginary, $i^{2}=-1$, central in $\mathbb{B}$; the space index is the dotless $\imath$ and the second one $\jmath$ (§*Scalar Imaginary*) |
-| $c$ | The speed of light and the conversion $t'=r'_t$, with $c_{\mathrm{loc}}$ for a local value; never a coefficient of an element and never a generic constant (§*Speed of Light*) |
+| $c_0$ | The vacuum speed of light and the conversion $t'=r'_t$, equal to $1$ and therefore never printed in an equation; the bare $c$ is the medium value, $c=c_0/n$; neither is ever a coefficient of an element or a generic constant (§*Speed of Light*) |
 | $\Phi$, $\Psi$ | The material and the informational sector — $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$, $\tilde Q_{\Phi}$, $\tilde Q_{\Psi}$; no lowercase form exists, and $\phi$, $\varphi$ and $\psi$ are forbidden; the base letter never names an object, only the sector (§*Sectors*) |
 | $\tau$ | The proper time, the interval along a world line; a lifetime keeps the letter with a subscript naming the system, a width is $\Gamma$ (§*Proper Time*) |
 | $m$ | The mass; the one exception is the inertia pair $n,m$ of $\mathrm{Cl}_{n,m}$ and $O(n,m)$ (§*Mass*) |
