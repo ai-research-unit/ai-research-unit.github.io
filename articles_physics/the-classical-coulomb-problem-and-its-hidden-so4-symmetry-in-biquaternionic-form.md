@@ -203,7 +203,7 @@ $$
 \left(\vec S_{\pm,\mathrm{tot}}\right)^2 = \frac{m\kappa^2}{8|E|} ,
 $$
 
-so that specifying $E$ specifies $s$, and the level's orbital degeneracy is $(2s+1)^2$. When the classical functions are replaced by operators and the algebra is quantized, the Casimir takes the values $\frac{h^{2}\,(n^2-1)}{16\pi^{2}}$ for the hydrogen levels $n = 1, 2, 3, \dots$, so that $s = (n-1)/2$ and
+so that specifying $E$ specifies $s$, and the level's orbital degeneracy is $(2s+1)^2$. When the classical functions are replaced by operators and the algebra is quantized, the Casimir takes the values $\frac{n^{2}-1}{16\pi^{2}}$ for the hydrogen levels $n = 1, 2, 3, \dots$, so that $s = (n-1)/2$ and
 
 $$
 2s + 1 = n, \qquad \dim = n^2 .

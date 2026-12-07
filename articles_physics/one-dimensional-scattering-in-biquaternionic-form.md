@@ -458,7 +458,7 @@ The biquaternion content is that the potential couples only to the scalar slot, 
 | $\beta =\frac{2\pi m\,\digamma_{\mathrm{pot}}}{h^{2}\,\nu_{\Phi}}$ | Dimensionless delta-potential coupling |
 | $E_b = -\frac{m\,\digamma_{\mathrm{pot}}^{2}}{2\,\frac{1}{4\pi^{2}}}$ | Bound state of the attractive delta |
 | $M$ | Transfer matrix; preserves the flux form |
-| $\tau_W =\frac{h\,\arg\,t}{2\pi E}$ | Wigner time delay; a scalar |
+| $\tau_W =\frac{\arg\,t}{2\pi E}$ | Wigner time delay; a scalar |
 | $\tilde{\mathcal S}_{\Psi} = S\otimes I_2$ | Scattering matrix central in the module |
 | $2\,\mathrm{Sc}(\tilde H_\Psi) = 2H_t$ | Reduction convention |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |

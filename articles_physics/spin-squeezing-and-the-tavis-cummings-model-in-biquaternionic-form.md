@@ -13,7 +13,7 @@ The article establishes:
 
 1. **The collective spin.** The operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{i=1}^N\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ on the $N$-spin space; the symmetric states are the Dicke states, and the collective coherent state is the highest-weight state of a rotor.
 2. **The Tavis–Cummings Hamiltonian and its collective coupling.** In the rotating-wave approximation the interaction is $g(a^\dagger \tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+})$, and in the single-excitation sector the collective coupling is $\frac{1}{2\pi}\,g\sqrt{N}$, giving the collective Rabi splitting $2\,\frac{1}{2\pi}\,g\sqrt{N}$. Both statements are verified below.
-3. **Spin squeezing.** The Wineland parameter $\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2/|\langle\vec S_{\mathrm{tot}}\rangle|^2$ defines the noise relative to the standard quantum limit; the one-axis twisting Hamiltonian $\frac{2\pi \xi}{h}\tilde S_{\Psi,\mathrm{tot},3}^2$ drives $\zeta_R^2$ below $1$. The exact diagonalisation in the Dicke basis gives $\zeta^2_{\min}$ decreasing with $N$, consistent with the standard $N^{-2/3}$ scaling.
+3. **Spin squeezing.** The Wineland parameter $\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2/|\langle\vec S_{\mathrm{tot}}\rangle|^2$ defines the noise relative to the standard quantum limit; the one-axis twisting Hamiltonian $2\pi\xi\tilde S_{\Psi,\mathrm{tot},3}^2$ drives $\zeta_R^2$ below $1$. The exact diagonalisation in the Dicke basis gives $\zeta^2_{\min}$ decreasing with $N$, consistent with the standard $N^{-2/3}$ scaling.
 4. **The algebra's interpretation.** The collective observables are elements of $\mathbb{B}_{\Psi}$, the mean spin and the covariance are readings of the Hermitian form, the squeezing ellipsoid is the image of the coherent-state noise ball under the non-uniform rotor that implements the twist — a shear, not a rigid rotation — and the Tavis–Cummings interaction is an $\mathbb{B}_{\Psi}$ coupling between the spin and the mode.
 
 The notation is that of the read-list articles: $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t\pm i\vec u)$, $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$, the reduction formula $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, and the isomorphism $\mathsf{M}_2$ with $i\vec e_{\imath}\mapsto\sigma_{\imath}$.
@@ -62,10 +62,10 @@ $$
 |\theta,\theta_{\mathrm{azm}}\rangle = \bigotimes_{i=1}^N \left(\cos\frac{\theta}{2}|{+}\rangle_i + \sin\frac{\theta}{2}\exp(i\theta_{\mathrm{azm}})|{-}\rangle_i\right),
 $$
 
-which equals the highest-weight state of the collective spin rotated to the direction $(\theta,\theta_{\mathrm{azm}})$. Its mean spin is $\langle\vec S_{\mathrm{tot}}\rangle  =\frac{h\,N}{4\pi}\vec u(\theta,\theta_{\mathrm{azm}})$, and its transverse variance is isotropic,
+which equals the highest-weight state of the collective spin rotated to the direction $(\theta,\theta_{\mathrm{azm}})$. Its mean spin is $\langle\vec S_{\mathrm{tot}}\rangle  =\frac{N}{4\pi}\vec u(\theta,\theta_{\mathrm{azm}})$, and its transverse variance is isotropic,
 
 $$
-\langle  \tilde S_{\Psi,\mathrm{tot},\perp}^2\rangle  =\frac{h^{2}\,N}{16\pi^{2}},
+\langle  \tilde S_{\Psi,\mathrm{tot},\perp}^2\rangle  =\frac{N}{16\pi^{2}},
 \qquad
 \mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp} =\frac{h\sqrt{N}}{4\pi}.
 $$
@@ -74,7 +74,7 @@ This is the standard quantum limit: the noise is the quantum noise of $N$ indepe
 
 ### The Bloch Ball of the Collective Spin
 
-The collective state space, restricted to the symmetric subspace, is the spin-$N/2$ state space, whose Bloch-ball analogue has dimension $N$ (see the companion article *Angular Momentum and Spin in Biquaternionic Form*). For $N=1$ it reduces to the spin-1/2 Bloch sphere of this subcategory. The mean spin $\langle\vec S_{\mathrm{tot}}\rangle$ is a vector of length at most $\frac{h\,N}{4\pi}$; a coherent state sits on the boundary, and a state with reduced mean spin sits inside. Squeezing is a statement about the **covariance** of $\vec S_{\mathrm{tot}}$, and it is therefore not visible in the mean spin alone.
+The collective state space, restricted to the symmetric subspace, is the spin-$N/2$ state space, whose Bloch-ball analogue has dimension $N$ (see the companion article *Angular Momentum and Spin in Biquaternionic Form*). For $N=1$ it reduces to the spin-1/2 Bloch sphere of this subcategory. The mean spin $\langle\vec S_{\mathrm{tot}}\rangle$ is a vector of length at most $\frac{N}{4\pi}$; a coherent state sits on the boundary, and a state with reduced mean spin sits inside. Squeezing is a statement about the **covariance** of $\vec S_{\mathrm{tot}}$, and it is therefore not visible in the mean spin alone.
 
 ## The Tavis–Cummings Model
 
@@ -83,7 +83,7 @@ The collective state space, restricted to the symmetric subspace, is the spin-$N
 The Tavis–Cummings model couples $N$ two-level systems to a single bosonic mode with the Hamiltonian
 
 $$
-\tilde H_\Psi =hf_{\mathrm{frq},c}\,a^{\dagger}\,a+ \omega_a\,\tilde S_{\Psi,\mathrm{tot},3} + g\left(a^\dagger \tilde S_{\Psi,\mathrm{tot},-} + a\,\tilde S_{\Psi,\mathrm{tot},+}\right),
+\tilde H_\Psi =f_{\mathrm{frq},c}\,a^{\dagger}\,a+ \omega_a\,\tilde S_{\Psi,\mathrm{tot},3} + g\left(a^\dagger \tilde S_{\Psi,\mathrm{tot},-} + a\,\tilde S_{\Psi,\mathrm{tot},+}\right),
 $$
 
 where $a,a^\dagger$ are the mode operators, $\omega_c$ the mode frequency, $\omega_a$ the atomic transition frequency, and $g$ the single-spin coupling. The interaction conserves the total excitation number
@@ -100,7 +100,7 @@ The interaction kept is the **rotating-wave** term: the mode annihilates a photo
 
 ### The Single-Excitation Sector and the Collective Rabi Splitting
 
-Restrict to the manifold with one excitation, spanned by the states $|1,\text{all down}\rangle$ (one photon, no excited spin) and $|0,\text{one excited}\rangle$ (no photon, one spin excited, in the symmetric combination). On resonance $\omega_a = \omega_c = \omega$ the two states are degenerate at energy $hf_{\mathrm{frq}}\,(1-N/2)$, and the interaction couples them with the matrix element
+Restrict to the manifold with one excitation, spanned by the states $|1,\text{all down}\rangle$ (one photon, no excited spin) and $|0,\text{one excited}\rangle$ (no photon, one spin excited, in the symmetric combination). On resonance $\omega_a = \omega_c = \omega$ the two states are degenerate at energy $f_{\mathrm{frq}}\,(1-N/2)$, and the interaction couples them with the matrix element
 
 $$
 \langle  1,\text{all down}|g\,a\,\tilde S_{\Psi,\mathrm{tot},+}^{\vphantom{}^{*}}|0,\text{one excited}\rangle  =\frac{1}{2\pi}\,g\sqrt{N},
@@ -133,7 +133,7 @@ $$
 the **Holstein–Primakoff** transformation truncated at leading order. Substituting into the Tavis–Cummings Hamiltonian gives a quadratic two-mode problem,
 
 $$
-\tilde H_\Psi \approx  hf_{\mathrm{frq},c}\,a^{\dagger}\,a+hf_{\mathrm{frq},a}\left(\frac{N}{2}-b^\dagger b\right)
+\tilde H_\Psi \approx  f_{\mathrm{frq},c}\,a^{\dagger}\,a+f_{\mathrm{frq},a}\left(\frac{N}{2}-b^\dagger b\right)
 +\frac{1}{2\pi}\,g\sqrt{N}\left(a^\dagger b + a b^\dagger\right),
 $$
 
@@ -147,7 +147,7 @@ The same collective enhancement governs the coupling of the spins to a radiating
 
 ### The Standard Quantum Limit
 
-For a coherent spin state the transverse variance is $(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2 =\frac{h^{2}\,N}{16\pi^{2}}$ and the mean spin is $|\langle\vec S_{\mathrm{tot}}\rangle| =\frac{h\,N}{4\pi}$. The **Wineland squeezing parameter** is
+For a coherent spin state the transverse variance is $(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2 =\frac{N}{16\pi^{2}}$ and the mean spin is $|\langle\vec S_{\mathrm{tot}}\rangle| =\frac{N}{4\pi}$. The **Wineland squeezing parameter** is
 
 $$
 \boxed{\;\zeta_R^2 = \frac{N\,(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2_{\min}}{|\langle\vec S_{\mathrm{tot}}\rangle|^2}\;},
@@ -170,7 +170,7 @@ whose eigenvalues are the variances along the principal axes. In the plane perpe
 The simplest generator of squeezing is the **one-axis twisting** Hamiltonian
 
 $$
-\tilde{H}_{\Psi,OAT} =\frac{2\pi \xi}{h}\,\tilde S_{\Psi,\mathrm{tot},3}^2 ,
+\tilde{H}_{\Psi,OAT} =2\pi\xi\,\tilde S_{\Psi,\mathrm{tot},3}^2 ,
 $$
 
 with the squeezing angle $\theta_{\mathrm{sqz}}=\xi\,r'_t$ real because the coupling and the time are real, and it is diagonal in the Dicke basis and therefore exactly solvable. Starting from the coherent state along $+x$, the evolution
@@ -179,7 +179,7 @@ $$
 |\tilde{Ξ}(\xi r'_t)\rangle  = \exp(-i\theta_{\mathrm{sqz}}\tilde{S}_{\Psi,\mathrm{tot},3}^{2}/\frac{1}{4\pi^{2}})|\theta=\tfrac{\pi}{2},\theta_{\mathrm{azm}}=0\rangle
 $$
 
-shears the noise ellipse: the variance in the $y$–$z$ plane develops an off-diagonal covariance, the smaller principal variance drops below $\frac{h^{2}\,N}{16\pi^{2}}$, and $\zeta_R^2$ falls below $1$. The mean spin also decreases, since the twisting rotates different Dicke components at different rates; the competition between the shrinking variance and the shrinking mean spin fixes an optimal twisting time.
+shears the noise ellipse: the variance in the $y$–$z$ plane develops an off-diagonal covariance, the smaller principal variance drops below $\frac{N}{16\pi^{2}}$, and $\zeta_R^2$ falls below $1$. The mean spin also decreases, since the twisting rotates different Dicke components at different rates; the competition between the shrinking variance and the shrinking mean spin fixes an optimal twisting time.
 
 ### Numerical Illustration
 
@@ -194,7 +194,7 @@ The optimal time decreases and the noise decreases with $N$, consistent with the
 
 ### Two-Axis Twisting
 
-The **two-axis countertwisting** Hamiltonian $\frac{2\pi \xi}{h}(\tilde S_{\Psi,\mathrm{tot},+}^2 + \tilde S_{\Psi,\mathrm{tot},-}^2)$ — or equivalently a squeezing generator with two orthogonal axes — reaches the Heisenberg scaling $\zeta^2\propto N^{-1}$ in the ideal case, faster than one-axis twisting. It is harder to realise physically because it requires a nonlinear coupling with two non-commuting axes, but it is the standard benchmark for the best achievable squeezing from a nonlinear collective Hamiltonian. The framework describes it in the same language: a Hermitian element of $\mathbb{B}_{\Psi}$ that is quadratic in the collective spin.
+The **two-axis countertwisting** Hamiltonian $2\pi\xi(\tilde S_{\Psi,\mathrm{tot},+}^2 + \tilde S_{\Psi,\mathrm{tot},-}^2)$ — or equivalently a squeezing generator with two orthogonal axes — reaches the Heisenberg scaling $\zeta^2\propto N^{-1}$ in the ideal case, faster than one-axis twisting. It is harder to realise physically because it requires a nonlinear coupling with two non-commuting axes, but it is the standard benchmark for the best achievable squeezing from a nonlinear collective Hamiltonian. The framework describes it in the same language: a Hermitian element of $\mathbb{B}_{\Psi}$ that is quadratic in the collective spin.
 
 ## The Biquaternion Reading
 
@@ -247,12 +247,12 @@ The interaction term $g(a^\dagger\tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Ps
 
 ## Summary
 
-For $N$ spin-1/2 particles the collective operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_i\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ obeying the same $su(2)$ algebra with $s_{\mathrm{tot}} = N/2$. The symmetric states are the Dicke states $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, and the collective coherent state is the product of $N$ identical coherent states with mean spin $\frac{h\,N}{4\pi}\vec u$ and transverse variance $\frac{h^{2}\,N}{16\pi^{2}}$ — the standard quantum limit.
+For $N$ spin-1/2 particles the collective operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_i\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ obeying the same $su(2)$ algebra with $s_{\mathrm{tot}} = N/2$. The symmetric states are the Dicke states $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, and the collective coherent state is the product of $N$ identical coherent states with mean spin $\frac{N}{4\pi}\vec u$ and transverse variance $\frac{N}{16\pi^{2}}$ — the standard quantum limit.
 
 The **Tavis–Cummings model**,
 
 $$
-\tilde H_\Psi =hf_{\mathrm{frq},c}\,a^{\dagger}\,a+ \omega_a\,\tilde S_{\Psi,\mathrm{tot},3} + g\left(a^\dagger\tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+}\right),
+\tilde H_\Psi =f_{\mathrm{frq},c}\,a^{\dagger}\,a+ \omega_a\,\tilde S_{\Psi,\mathrm{tot},3} + g\left(a^\dagger\tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+}\right),
 $$
 
 conserves the excitation number $a^\dagger a +\frac{2\pi \tilde{S}_{\Psi,\mathrm{tot},3}}{h}+ N/2$. In its single-excitation sector the collective coupling is $\frac{1}{2\pi}\,g\sqrt{N}$ and the collective Rabi splitting is
@@ -269,7 +269,7 @@ $$
 \zeta_R^2 = \frac{N\,(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2_{\min}}{|\langle\vec S_{\mathrm{tot}}\rangle|^2},
 $$
 
-equal to $1$ for a coherent state and below $1$ for a squeezed state. One-axis twisting, $\tilde{H}_{\Psi,OAT} =\frac{2\pi \xi}{h}\tilde S_{\Psi,\mathrm{tot},3}^2$, is diagonal in the Dicke basis and exactly solvable; minimising $\zeta_R^2$ over the twisting time gives $0.354,0.230,0.143,0.087$ for $N = 8,16,32,64$, consistent with the standard $N^{-2/3}$ scaling and with $\zeta_R^2 = 1$ at $\xi r'_t = 0$. Two-axis countertwisting reaches the ideal Heisenberg scaling $\zeta^2\propto N^{-1}$.
+equal to $1$ for a coherent state and below $1$ for a squeezed state. One-axis twisting, $\tilde{H}_{\Psi,OAT} =2\pi\xi\tilde S_{\Psi,\mathrm{tot},3}^2$, is diagonal in the Dicke basis and exactly solvable; minimising $\zeta_R^2$ over the twisting time gives $0.354,0.230,0.143,0.087$ for $N = 8,16,32,64$, consistent with the standard $N^{-2/3}$ scaling and with $\zeta_R^2 = 1$ at $\xi r'_t = 0$. Two-axis countertwisting reaches the ideal Heisenberg scaling $\zeta^2\propto N^{-1}$.
 
 In the algebra the mean spin is a linear reading of the plain form $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde S_{\Psi,\mathrm{tot},\alpha}^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde S_{\Psi,\mathrm{tot},\alpha})$, the star being inert and the unstarred trace real, and the covariance a quadratic one; squeezing is the anisotropy of the quadratic pairing. Rigid rotations of the collective state are rotors in $\mathbb{B}_{H}$, while the twisting generator $\tilde S_{\Psi,\mathrm{tot},3}^2$ is a shear; the Tavis–Cummings coupling $g(a^\dagger\tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+})$ is an $\mathbb{B}_{\Psi}$ coupling whose single-excitation gap is the collective Rabi splitting.
 
@@ -289,11 +289,11 @@ In the algebra the mean spin is a linear reading of the plain form $2\,\mathrm{S
 | $\vec u(\theta,\theta_{\mathrm{azm}})$ | Direction of the collective mean spin |
 | $a, a^\dagger$ | Bosonic mode operators |
 | $g$ | Single-spin coupling to the mode |
-| $\tilde H_\Psi =hf_{\mathrm{frq},c}\,a^{\dagger}\,a+ \omega_a\tilde S_{\Psi,\mathrm{tot},3} + g(a^\dagger\tilde S_{\Psi,\mathrm{tot},-}+a\tilde S_{\Psi,\mathrm{tot},+})$ | Tavis–Cummings Hamiltonian |
+| $\tilde H_\Psi =f_{\mathrm{frq},c}\,a^{\dagger}\,a+ \omega_a\tilde S_{\Psi,\mathrm{tot},3} + g(a^\dagger\tilde S_{\Psi,\mathrm{tot},-}+a\tilde S_{\Psi,\mathrm{tot},+})$ | Tavis–Cummings Hamiltonian |
 | $a^\dagger a +\frac{2\pi \tilde{S}_{\Psi,\mathrm{tot},3}}{h}+ N/2$ | Conserved excitation number |
 | $\delta E =2\,\frac{1}{2\pi}\,g\sqrt{N}$ | Collective Rabi splitting |
 | $\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2_{\min}/|\langle\vec S_{\mathrm{tot}}\rangle|^2$ | Wineland squeezing parameter |
-| $\tilde{H}_{\Psi,OAT} =\frac{2\pi \xi}{h}\tilde S_{\Psi,\mathrm{tot},3}^2$ | One-axis twisting Hamiltonian |
+| $\tilde{H}_{\Psi,OAT} =2\pi\xi\tilde S_{\Psi,\mathrm{tot},3}^2$ | One-axis twisting Hamiltonian |
 | $\mathrm{Cov}(\tilde S_{\Psi,\mathrm{tot},\alpha},\tilde S_{\Psi,\mathrm{tot},\beta})$ | Collective covariance; the squeezing ellipse |
 
 ## Further Reading

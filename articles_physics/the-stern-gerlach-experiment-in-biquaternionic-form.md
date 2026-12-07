@@ -65,10 +65,10 @@ Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 With $S_z = \pm\frac{1}{4\pi}$ the two displacements are
 
 $$
-\delta z_\pm = \pm\frac{h\,\gamma\,B\,L^{2}}{8\pi \,m\,z\,v^{2}},
+\delta z_\pm = \pm\frac{\gamma\,B\,L^{2}}{8\pi \,m\,z\,v^{2}},
 $$
 
-so the two beams are separated by $\frac{h\,\gamma\,B\,L^{2}}{4\pi \,m\,z\,v^{2}}$. A classical magnetic moment of arbitrary orientation would give a continuous band of deflections; the observation of two discrete spots is the evidence of quantisation. The deflection is the same for every atom in one beam, so the experiment measures the eigenvalue of $S_z$ for each atom.
+so the two beams are separated by $\frac{\gamma\,B\,L^{2}}{4\pi \,m\,z\,v^{2}}$. A classical magnetic moment of arbitrary orientation would give a continuous band of deflections; the observation of two discrete spots is the evidence of quantisation. The deflection is the same for every atom in one beam, so the experiment measures the eigenvalue of $S_z$ for each atom.
 
 ### Two Remarks on the Classical Limit
 
@@ -87,7 +87,7 @@ $$
 which under the isomorphism $e_t \mapsto I$, $\vec e_j \mapsto -i_{\mathrm{mat}}\sigma_j$ (where $i_{\mathrm{mat}}$ is the matrix imaginary, the image of the scalar imaginary $i$) map to $\frac{1}{4\pi}\sigma_{\imath}$. The Hamiltonian of the atom in the field $\vec B = B(z)\vec u_z$ is the Hermitian element
 
 $$
-\tilde H_\Psi = -\gamma B(z)\,\tilde{S}_{\Psi,3} = -\frac{h\,\gamma\,B\,z}{4\pi}\,i \vec e_z \in  \mathbb{B}_{\Psi} .
+\tilde H_\Psi = -\gamma B(z)\,\tilde{S}_{\Psi,3} = -\frac{\gamma Bz}{4\pi}\,i \vec e_z \in  \mathbb{B}_{\Psi} .
 $$
 
 That the Hamiltonian is an element of $\mathbb{B}_{\Psi}$ is the first structural fact of the article: the field couples to the **informational sector**, not to the material sector. The observable it multiplies, $\tilde{S}_{\Psi,3}$, is a Hermitian element of the same subspace, and its eigenvectors are idempotents. The centre-of-mass coordinate $z$, by contrast, is a real spatial coordinate, hence a component of the material sector $\mathbb{B}_{\Phi}$; the field gradient acts on the spin through $\mathbb{B}_{\Psi}$ and the deflection is read in $\mathbb{B}_{\Phi}$.
@@ -97,13 +97,13 @@ That the Hamiltonian is an element of $\mathbb{B}_{\Psi}$ is the first structura
 The force operator along $z$ is the negative gradient of the Hamiltonian with respect to the material coordinate,
 
 $$
-\tilde{F}_3 = -\frac{\partial \tilde H_\Psi}{\partial r_z} = \gamma\,\frac{\partial B}{\partial r_z}\,\tilde{S}_{\Psi,3} =\frac{h\,\gamma\,B}{4\pi \,z}\,i \vec e_z .
+\tilde{F}_3 = -\frac{\partial \tilde H_\Psi}{\partial r_z} = \gamma\,\frac{\partial B}{\partial r_z}\,\tilde{S}_{\Psi,3} =\frac{\gamma B}{4\pi\,z}\,i \vec e_z .
 $$
 
 So the force is $\gamma (dB/dz)$ times the spin observable, exactly as in the standard account, and it is again a Hermitian element of $\mathbb{B}_{\Psi}$. Its spectral decomposition is inherited from that of $\tilde{S}_{\Psi,3}$:
 
 $$
-\tilde{F}_3 = \gamma (dB/dz)\,\tilde{S}_{\Psi,3} =\frac{h\,\gamma\,B}{4\pi \,z}\,\tilde\Pi_{\mathrm{id},1}(\vec u_z) -\frac{h\,\gamma\,B}{4\pi \,z}\,\tilde\Pi_{\mathrm{id},2}(\vec u_z).
+\tilde{F}_3 = \gamma (dB/dz)\,\tilde{S}_{\Psi,3} =\frac{\gamma B}{4\pi\,z}\,\tilde\Pi_{\mathrm{id},1}(\vec u_z) -\frac{\gamma B}{4\pi\,z}\,\tilde\Pi_{\mathrm{id},2}(\vec u_z).
 $$
 
 Each of the two eigenspaces is one-dimensional (the two idempotents are rank one and complementary), so each atom emerges in one of the two beams with a definite deflection. This is the algebraic content of the two-spot pattern: the number of beams is the number of terms in the spectral decomposition, and their deflections are the eigenvalues.
@@ -308,7 +308,7 @@ $$
 \tilde\Pi_{\mathrm{id},1,2}(\vec u_z) = \tfrac12\left(e_t \pm  i\vec e_z\right).
 $$
 
-The deflection of each beam is the corresponding eigenvalue, $\pm\frac{h\,\gamma\,B\,L^{2}}{8\pi \,m\,z\,v^{2}}$, so the number of beams and their separation are the spectral data of a Hermitian element of the informational sector. For an incident state $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$ the intensities are the plain-form readings $p_\pm = \tfrac12(1\pm r_3)$, and the two intensities sum to one.
+The deflection of each beam is the corresponding eigenvalue, $\pm\frac{\gamma\,B\,L^{2}}{8\pi \,m\,z\,v^{2}}$, so the number of beams and their separation are the spectral data of a Hermitian element of the informational sector. For an incident state $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$ the intensities are the plain-form readings $p_\pm = \tfrac12(1\pm r_3)$, and the two intensities sum to one.
 
 The apparatus entangles the spin with the centre-of-mass coordinate, which lives in the material sector. When the position factor is reduced over, the orthogonal spatial wavepackets erase the cross terms and the reduced spin state is $\tfrac12(e_t + ir_3\vec e_z)$: the transverse Bloch components are lost, and only the component along the field survives. The coherence that is destroyed is the term $\tfrac12 i(r_1\vec e_x + r_2\vec e_y)$; the biquaternion form of the measurement shows this without an additional decoherence postulate.
 
@@ -333,7 +333,7 @@ A rotated analyser measures $\tilde{S}_{\Psi}(\vec u) =\frac{1}{4\pi}i\vec u$ fo
 | $2\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*} = 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ | Born weight |
 | $\vec u = \sin\theta\,\vec e_x + \cos\theta\,\vec e_z$ | Rotated analyser direction |
 | $\tilde u(\theta) = \exp(\tfrac{\theta}{2}\vec e_y)$ | Rotor carrying $\vec u_z$ to $\vec u$ |
-| $\delta z_\pm = \pm\frac{h\,\gamma\,B\,L^{2}}{8\pi \,m\,z\,v^{2}}$ | Deflections of the two beams |
+| $\delta z_\pm = \pm\frac{\gamma\,B\,L^{2}}{8\pi \,m\,z\,v^{2}}$ | Deflections of the two beams |
 | $\cos^2(\theta/2)$ | Probability of "up" at the rotated analyser |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
