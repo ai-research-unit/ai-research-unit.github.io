@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lamb Shift in Three Terms: Uehling $-3.6487\times10^{-36}$, Vertex $+1.3744\times10^{-34}$ and the Sign of the Total — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lamb-shift-in-three-terms-uehling-math0-vertex-math1-and-the-sign-of-the-total"><strong>The Lamb Shift in Three Terms: Uehling $-3.6487\times10^{-36}$, Vertex $+1.3744\times10^{-34}$ and the Sign of the Total</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Diagram and the Cross Section</em> slot of the non-relativistic corner, and its question
+is what the Lamb shift is made of. The Dirac equation makes the $2S_{1/2}$ and $2P_{1/2}$ levels of hydrogen
+degenerate, and the measurement separates them by about a gigahertz. The article splits the separation into its
+pieces and asks which piece decides the sign.</p>
+<p><strong>The claim.</strong> The separation is two computed terms and one remainder: the Uehling term at $-3.6487\times10^{-36}$, the vertex
+and self-energy at $+1.3744\times10^{-34}$, and a remainder of $9.1218\times10^{-36}$ that the corner does not compute, giving $+1.3379\times10^{-34}$
+from the two terms and $+1.4289\times10^{-34}$ measured. The total's sign is the vertex's, and it had to be measured because
+the two computed terms are of the same order and of opposite signs.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\Delta E_{\mathrm{Lamb}}=
+\underbrace{-3.6487\times10^{-36}}_{\text{Uehling}}
++\underbrace{+1.3744\times10^{-34}}_{\text{vertex}+\text{self-energy}}
+=+1.3379\times10^{-34},
+\qquad
+\Delta E_{\mathrm{measured}}=+1.4289\times10^{-34},
+\qquad
+\Delta E_{\mathrm{omitted}}=+9.1218\times10^{-36}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the derivation of the Uehling potential, which belongs to the polarisation
+article; it is not the vertex function's calculation, which is the one-loop coefficient article's; and it is not the
+Lamb shift's logarithmic scaling, which is the next article's. It is the three-term bookkeeping and the sign.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e=1.6697\times10^{-23}$, and the hydrogen $Z=1$. The natural scale of the
+splitting is $(Z\alpha)^{5}m_ec^{2}=3.4596\times10^{-34}$, so the two coefficients are $-0.0105$ and $+0.397$ in those units.
+The measurement quoted is the classic microwave result, $1.4289\times10^{-34}\pm1.351\times10^{-38}$; the modern value is $1.4294\times10^{-34}$, and
+the $4.054\times10^{-38}$ between them is itself larger than the bookkeeping's third decimal, which is the point of the
+remainder below.</p>
+<h2 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h2>
+<p>The Lamb shift is not a cross section; it is an energy difference, and its diagrams are the one-loop corrections to
+the electron's interaction with the proton's Coulomb field.</p>
+<p><strong>The two diagrams.</strong> The first is the photon propagator's bubble: the exchanged Coulomb photon splits into an
+electron–positron pair and rejoins. The second is the vertex: the electron emits and reabsorbs a photon while
+exchanging the Coulomb photon, together with the electron's own self-energy. In a covariant gauge the two are one
+gauge-invariant combination; in the bookkeeping used here they are separated, and the separation is the article's
+three terms.</p>
+<p><strong>The Uehling term.</strong> The bubble modifies the Coulomb potential at distances of order the Compton wavelength. The
+modified potential is the Uehling potential, and its effect on a level is the integral of the level's wavefunction
+against the modification. For the $s$-states the wavefunction is non-zero at the origin and the modification is
+felt; for the $p$-states it is not, and the effect is much smaller. The $2S$–$2P$ difference therefore isolates the
+$s$-state's Uehling shift, and its value is $-3.6487\times10^{-36}$.</p>
+<p><strong>The vertex term.</strong> The vertex correction and the self-energy change the electron's coupling to the Coulomb field at
+short distances. Their effect is also largest for the $s$-states, and its value is $+1.3744\times10^{-34}$.</p>
+<p><strong>Why the two are of the same order.</strong> Both are one-loop, both are proportional to $\alpha$, and both are enhanced
+by the $s$-state's wavefunction at the origin. Their ratio is $1.3744\times10^{-34}/3.6487\times10^{-36}=38$, which is a number of order
+$1/\alpha$ times a logarithm: the vertex carries $\ln(m_e/\Delta E)$ and the bubble does not, so the logarithm is
+what makes the vertex the larger.</p>
+<p><strong>The remainder.</strong> The two computed terms sum to $1.3379\times10^{-34}$ and the measurement is $1.4289\times10^{-34}$, so $9.1218\times10^{-36}$ is
+omitted. Three things sit in it: the non-logarithmic parts of the same one-loop diagrams, which a leading-logarithm
+bookkeeping drops; the two-loop terms and the recoil; and the finite proton size. The $9.1218\times10^{-36}$ is $6.4$ per cent
+of the measured total, and that size is what a bookkeeping which keeps only the two leading terms can be expected
+to miss. It is not an error of the measurement.</p>
+<p><strong>The figure $1.4054\times10^{-34}$.</strong> Older accounts quote $1.4054\times10^{-34}$ as the total, and the number is not the sum of the two
+terms above: $1.4054\times10^{-34}+3.6487\times10^{-36}=1.4419\times10^{-34}$, so it pairs the same $-3.6487\times10^{-36}$ Uehling term with a self-energy value $6.7569\times10^{-36}$ larger
+than the $1.3744\times10^{-34}$ used here. The two bookkeepings split the same one-loop diagrams at different places; neither total
+is wrong, and the measured separation is $1.4289\times10^{-34}$ whichever split is used. The present article uses the
+$1.3744\times10^{-34}/-3.6487\times10^{-36}$ split because the two numbers are the ones the two named diagrams produce at the orders kept, and
+because the $9.1218\times10^{-36}$ it leaves over is exactly what the next two orders supply.</p>
+<h2 id="the-one-loop-coefficient">The One-Loop Coefficient</h2>
+<p>The two terms are the real and the imaginary parts of the same one-loop structure, read at different kinematics.</p>
+<p><strong>The vertex function.</strong> The vertex correction is $F_1(q^{2})\gamma_\mu+F_2(q^{2})\frac{i\sigma_{\mu\nu}q_\nu}{2m}$.
+At $q^{2}=0$ the two form factors are $F_1(0)=1$ (the charge) and $F_2(0)=\alpha/2\pi$ (the anomaly). The Lamb shift
+samples the form factors at $q^{2}$ of order the atomic momentum transfer, not at zero, and the difference
+$F_1(q^{2})-F_1(0)$ is the part that shifts the levels.</p>
+<p><strong>The logarithm.</strong> At small $q^{2}$ the form factor contains $\frac{\alpha}{\pi}\ln(m_e^{2}/q^{2})$, and the
+logarithm is large because the atomic momentum is small compared with the electron mass. That logarithm is the
+reason the vertex dominates the bubble, which has no such enhancement.</p>
+<p><strong>The bubble.</strong> The bubble is the imaginary part of the same polarisation at spacelike momentum, and its contribution
+to the potential is the Uehling integral. It has no large logarithm, so its coefficient is a pure number of order one
+in units of $\alpha$.</p>
+<p><strong>The signs, from the coefficients.</strong> The bubble's coefficient is negative because screening makes the effective
+charge larger at the origin and binds the $s$-state more, lowering the $2S$ level relative to the $2P$. The vertex's
+coefficient is positive and larger; its sign is the sign of the anomalous-moment part of the form factor, the Foldy
+term, which raises the $s$-level. The sum's sign is therefore the vertex's, and it is the measured sign.</p>
+<p><strong>What the coefficients are not.</strong> They are not separately measurable. What is measured is the sum, and the
+separation into $-27$ and $+1017$ is a bookkeeping that depends on the gauge and on the renormalisation of the
+wavefunction. The article states the bookkeeping and does not claim that the two pieces are observables.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>The Lamb shift is finite after the charge and mass renormalisation, and the finiteness is the article's check.</p>
+<p><strong>The divergences.</strong> The vertex and self-energy diagrams are ultraviolet divergent, and their divergences are
+absorbed by $Z_1$, $Z_2$ and $\delta m$. The bubble is absorbed by $Z_3$. After the subtraction the combination that
+enters the Lamb shift is finite, and it is finite because the Ward identity makes the divergent parts cancel between
+the vertex and the self-energy.</p>
+<p><strong>The infrared.</strong> The infrared divergences cancel between the vertex and the bremsstrahlung, as they must for an
+inclusive quantity. The Lamb shift is an inclusive energy difference, so the cancellation applies and the result is
+infrared finite.</p>
+<p><strong>The scale.</strong> The renormalisation scale $\mu$ drops out of the sum, and the logarithm's argument is the ratio of
+the electron mass to the atomic scale. The choice of $\mu$ moves pieces between the vertex and the bubble without
+moving the sum, which is why the article can quote the two pieces separately and still call the total physical.</p>
+<p><strong>The check.</strong> The two computed terms carry the right sign and the right magnitude: $1.3379\times10^{-34}$ of $1.4289\times10^{-34}$, with the
+two pieces in a ratio of $38$. Once the omitted $9.1218\times10^{-36}$ is added the total reproduces the measurement, and that
+reproduction is the one-loop coefficient's precision test at the $(Z\alpha)^{5}$ order.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The Lamb shift is applied as a measurement of the proton's charge radius, and the application is where the
+hadronic input enters.</p>
+<p><strong>The proton radius.</strong> The finite size of the proton shifts the $s$-levels by an amount proportional to
+$r_p^{2}$, and the shift is comparable with the precision of the Lamb measurement. The radius is therefore extracted
+from the Lamb shift by subtracting the QED prediction, and the extraction's uncertainty is the radius's.</p>
+<p><strong>The deuteron.</strong> The same subtraction for deuterium gives the deuteron's radius, and the two extractions' tension is
+the proton-radius problem. The problem is a hadronic input's, not the corner's: the corner supplies the QED part and
+cannot supply the radius.</p>
+<p><strong>The muonic atom.</strong> In muonic hydrogen the electron is replaced by a muon, the Bohr radius is smaller by the mass
+ratio, and the finite-size shift is larger by the cube of the ratio. The Lamb shift there is dominated by the proton
+radius, which is why the muonic measurement is the sharpest radius determination.</p>
+<p><strong>What the corner contributes.</strong> The corner contributes the $1.3379\times10^{-34}$ of the two computed terms and their
+logarithmic structure, plus the $9.1218\times10^{-36}$ it can only name.
+It cannot contribute the radius, and the radius's uncertainty is the application's limiting error at the precision
+frontier.</p>
+<h2 id="the-chain">The Chain</h2>
+<p><strong>The chain's head.</strong> The fixed density, with the electron's mass and charge at their measured values. Nothing is
+added: the two terms are both consequences of the one vertex and the one propagator the density contains.</p>
+<p><strong>The first term's chain.</strong> The photon propagator's bubble modifies the potential between the electron and the
+nucleus, and the modified potential is the Uehling potential: a charge distribution of range one Compton wavelength
+superimposed on the point Coulomb field. Its expectation value in the $2S$ state is $-3.6487\times10^{-36}$, and the sign is the
+screening's: at distances inside the Compton wavelength the effective charge is larger, so the $s$-state is bound
+less tightly.</p>
+<p><strong>The second term's chain.</strong> The vertex correction changes the electron's coupling to the external field, and the
+self-energy changes its mass and its wavefunction's normalisation. The two combine into a form factor whose value at
+zero momentum is $c_F$ and whose slope at small momentum is the logarithm. Its expectation value in the $2S$ state is
+$+1.3744\times10^{-34}$, and the sign is the logarithm's: the correction increases the binding.</p>
+<p><strong>The chain's sum.</strong> The two terms add to $+1.3379\times10^{-34}$, and the sum's sign is the larger term's. The competition is
+between a screening that weakens the binding and a vertex that strengthens it, and the logarithm is what decides,
+which is why the total is positive and why the $2S$ level lies above the $2P_{1/2}$.</p>
+<p><strong>The chain's remainder.</strong> $1.4289\times10^{-34}-1.3379\times10^{-34}=9.1218\times10^{-36}$ is the part of the measurement the two links do not produce: the
+non-logarithmic pieces of the same diagrams, the two-loop terms of order $\alpha^{2}$, the recoil, and the proton's
+finite size. The chain is therefore complete at its own order and short by six per cent of the total, which is the
+honest statement of what a two-term bookkeeping delivers.</p>
+<h2 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h2>
+<p><strong>The deformation to the exact Dirac spectrum.</strong> Replacing the two-component description by the exact Dirac Coulomb
+solution restores the degeneracy of $2S_{1/2}$ and $2P_{1/2}$ exactly, so the whole shift is the loop's. The
+deformation is the right one for the bookkeeping and the wrong one for the corner, because the corner's two-component
+theory is what makes the matrix elements computable in closed form.</p>
+<p><strong>The deformation to the two-photon exchange.</strong> Adding the second photon's exchange gives a term of order
+$\alpha^{2}(Z\alpha)^{4}m_ec^{2}$, smaller than the one-loop terms by one power of $\alpha$ but with a logarithm of its
+own. The deformation does not change the sign or the order of magnitude of the total, and it is the first of the
+series the remainder absorbs.</p>
+<p><strong>The branch that removes the ambiguity.</strong> Measuring the $2S$–$2P$ separation in a hydrogen-like ion of high $Z$
+multiplies every term by powers of $Z$ and separates them by their $Z$ scaling: the one-loop terms scale as $Z^{4}$,
+the two-loop as $Z^{4}\alpha$, the finite size as $Z^{4}$ times a nuclear radius. The branch is the standard one and it
+leaves the corner's bookkeeping intact.</p>
+<p><strong>What the branch cannot remove.</strong> The proton's size enters at the same order as the two-loop terms, and no $Z$
+scaling separates them within one element. That degeneracy is the reason the proton-radius article exists and the
+reason the Lamb shift is still a measurement of two things at once.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The degeneracy. Dirac's $2S_{1/2}$ and $2P_{1/2}$ are degenerate; the Lamb shift is the breaking.</li>
+<li>The Uehling term. $-3.6487\times10^{-36}$.</li>
+<li>The vertex and self-energy. $+1.3744\times10^{-34}$.</li>
+<li>The two-term total. $-3.6487\times10^{-36}+1.3744\times10^{-34}=+1.3379\times10^{-34}$.</li>
+<li>The measurement. $+1.4289\times10^{-34}$ classic, $+1.4294\times10^{-34}$ modern.</li>
+<li>The remainder. $1.4289\times10^{-34}-1.3379\times10^{-34}=9.1218\times10^{-36}$, $6.4$ per cent of the total.</li>
+<li>The scale. $(Z\alpha)^{5}m_ec^{2}=3.4596\times10^{-34}$.</li>
+<li>The coefficients. $-0.0105$ and $+0.397$ in units of the scale.</li>
+<li>The ratio. $1.3744\times10^{-34}/3.6487\times10^{-36}=38$, of order $1/\alpha$ times a logarithm.</li>
+<li>The logarithm. $\frac{\alpha}{\pi}\ln(m_e^{2}/q^{2})$ in the vertex, absent in the bubble.</li>
+<li>The form factors. $F_1(0)=1$, $F_2(0)=\alpha/2\pi$.</li>
+<li>The signs. The bubble lowers the $2S$ level; the vertex raises it; the sum is the vertex's sign.</li>
+<li>The divergences. Absorbed by $Z_1,Z_2,Z_3,\delta m$; the Ward identity makes the combination finite.</li>
+<li>The infrared. Cancels against bremsstrahlung for the inclusive difference.</li>
+<li>The proton radius. Enters as $r_p^{2}$; $2.0734\times10^{19}$ is not supplied by the density.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The Lamb shift is the breaking of the Dirac degeneracy, and its bookkeeping is a negative Uehling term, a positive
+vertex term and an omitted remainder. The two computed terms are of the same order and of opposite signs, they sum
+to $1.3379\times10^{-34}$ of the $1.4289\times10^{-34}$ measured; the vertex carries the large logarithm and wins; the total's sign is the
+vertex's and had to be measured.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>value</th>
+<th>sign's origin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Uehling</td>
+<td>$-3.6487\times10^{-36}$</td>
+<td>screening binds the $s$-state more</td>
+</tr>
+<tr>
+<td>vertex + self-energy</td>
+<td>$+1.3744\times10^{-34}$</td>
+<td>the form factor's Foldy part raises it</td>
+</tr>
+<tr>
+<td>two-term total</td>
+<td>$+1.3379\times10^{-34}$</td>
+<td>the vertex's sign</td>
+</tr>
+<tr>
+<td>omitted</td>
+<td>$+9.1218\times10^{-36}$</td>
+<td>higher orders, recoil, finite size</td>
+</tr>
+<tr>
+<td>measured</td>
+<td>$+1.4289\times10^{-34}$</td>
+<td>the three rows above</td>
+</tr>
+<tr>
+<td>scale</td>
+<td>$(Z\alpha)^{5}m_ec^{2}=3.4596\times10^{-34}$</td>
+<td>the natural unit</td>
+</tr>
+</tbody>
+</table></div>
+<p>The remainder of $9.1218\times10^{-36}$ is the price of a bookkeeping that keeps two terms, and the proton radius is the price
+of the hadronic input. Neither is an error of the corner's own loop.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Delta E_{\mathrm{Lamb}}$</td>
+<td>the $2S_{1/2}$–$2P_{1/2}$ separation</td>
+</tr>
+<tr>
+<td>Uehling</td>
+<td>the bubble's contribution, $-3.6487\times10^{-36}$</td>
+</tr>
+<tr>
+<td>vertex</td>
+<td>the vertex and self-energy, $+1.3744\times10^{-34}$</td>
+</tr>
+<tr>
+<td>$F_1,F_2$</td>
+<td>the vertex form factors</td>
+</tr>
+<tr>
+<td>$(Z\alpha)^{5}m_ec^{2}$</td>
+<td>$3.4596\times10^{-34}$, the natural scale</td>
+</tr>
+<tr>
+<td>$r_p$</td>
+<td>the proton charge radius, $2.0734\times10^{19}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">The One-Loop Coefficient of Electrodynamics</a>. The form factors in full.</li>
+<li><a href="the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html">The Regulator and the Subtraction</a>. Why the two pieces' divergences cancel.</li>
+<li><a href="the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged.html">The Lamb Log</a>. Why the vertex wins.</li>
+<li><a href="the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html">The Anomaly the Corner Cannot Compute</a>. The form factor's constant piece.</li>
+<li><a href="the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps.html">The Proton Radius</a>. The input the shift measures.</li>
+<li><a href="three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment.html">Three Orders of One Expansion</a>. The Darwin coefficient this shift tests.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

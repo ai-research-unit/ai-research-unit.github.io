@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lamb Shift in Three Terms: Uehling $-3.6487\times10^{-36}$, Vertex $+1.3744\times10^{-34}$ and the Sign of the Total — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lamb-shift-in-three-terms-uehling-math0-vertex-math1-and-the-sign-of-the-total"><strong>The Lamb Shift in Three Terms: Uehling $-3.6487\times10^{-36}$, Vertex $+1.3744\times10^{-34}$ and the Sign of the Total</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<p><strong>Claim.</strong> The $2S_{1/2}$–$2P_{1/2}$ separation is two computed terms and one remainder: the Uehling bubble at $-3.6487\times10^{-36}$ and the vertex plus self-energy at $+1.3744\times10^{-34}$ sum to $+1.3379\times10^{-34}$, and $9.1218\times10^{-36}$ is omitted to reach the $+1.4289\times10^{-34}$ measured. The total's sign is the vertex's, and it had to be measured because the two computed terms are of the same order and opposite signs.</p>
+<p>$$
+\boxed{\;
+\Delta E_{\mathrm{Lamb}}=\underbrace{-3.6487\times10^{-36}}_{\text{Uehling}}
++\underbrace{+1.3744\times10^{-34}}_{\text{vertex}+\text{self-energy}}
+=+1.3379\times10^{-34},
+\qquad
+\Delta E_{\mathrm{measured}}=+1.4289\times10^{-34},
+\qquad
+\Delta E_{\mathrm{omitted}}=+9.1218\times10^{-36}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-degeneracy-and-its-breaking">1. The degeneracy and its breaking</h3>
+<p>The Dirac equation makes the $2S_{1/2}$ and $2P_{1/2}$ levels of hydrogen degenerate to all orders in $Z\alpha$. The Lamb shift is the breaking, and it is of order $(Z\alpha)^{5}m_ec^{2}=3.4596\times10^{-34}$ times a coefficient: the extra factor $\alpha$ and the logarithm are what place it below the fine structure.</p>
+<h3 id="2-the-two-diagrams">2. The two diagrams</h3>
+<ul>
+<li><strong>The bubble.</strong> The exchanged Coulomb photon splits into an electron–positron pair and rejoins: the Uehling potential. It is felt by the $s$-states, whose wavefunction is non-zero at the origin, and it is $\mathbf{-3.6487\times10^{-36}}$.</li>
+<li><strong>The vertex and self-energy.</strong> The electron emits and reabsorbs a photon while exchanging the Coulomb photon. It also favours the $s$-states and it is $\mathbf{+1.3744\times10^{-34}}$.</li>
+</ul>
+<p>In a covariant gauge the two are one gauge-invariant combination; the split is a bookkeeping, not an observable separation.</p>
+<h3 id="3-why-the-vertex-wins">3. Why the vertex wins</h3>
+<p>The two are of the same order — both one loop, both $\propto\alpha$, both enhanced by the $s$-state's wavefunction at the origin — and their ratio is $1.3744\times10^{-34}/3.6487\times10^{-36}=38$. The vertex carries $\frac{\alpha}{\pi}\ln(m_e^{2}/q^{2})$ and the bubble carries no large logarithm, and the logarithm is what makes the difference. In units of the scale $3.4596\times10^{-34}$ the coefficients are $-0.0105$ and $+0.397$.</p>
+<h3 id="4-the-signs">4. The signs</h3>
+<p>The bubble's coefficient is negative: screening makes the effective charge larger at the origin and binds the $s$-state more, lowering $2S$ relative to $2P$. The vertex's is positive and larger: its Foldy part, the anomalous-moment coupling to the Coulomb field, raises the $s$-level. The sum's sign is the vertex's, and no symmetry protects it; it is the measured sign.</p>
+<h3 id="5-the-remainder">5. The remainder</h3>
+<p>$1.3379\times10^{-34}$ against $1.4289\times10^{-34}$ leaves $9.1218\times10^{-36}$, $6.4$ per cent of the total: the one-loop non-logarithmic pieces, the two-loop terms, the recoil and the finite proton size. That is what a bookkeeping which keeps two terms is entitled to miss. The $1.4054\times10^{-34}$ sometimes quoted as the total is a different split of the same diagrams, $1.4419\times10^{-34}-3.6487\times10^{-36}$, with a self-energy value $6.7569\times10^{-36}$ above the $1.3744\times10^{-34}$ used here; the measured $1.4289\times10^{-34}$ is the same in both splits.</p>
+<h3 id="6-finite-after-subtraction">6. Finite after subtraction</h3>
+<p>The vertex and self-energy divergences are absorbed by $Z_1$, $Z_2$ and $\delta m$, the bubble's by $Z_3$, and the Ward identity makes the combination finite. The infrared divergences cancel against bremsstrahlung for an inclusive energy difference. The scale $\mu$ moves pieces between the two terms without moving the sum — which is why the two pieces can be quoted separately and the total still called physical.</p>
+<h2 id="the-numbers-in-one-table">The Numbers in One Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>value</th>
+<th>sign's reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Uehling bubble</td>
+<td>$-3.6487\times10^{-36}$</td>
+<td>screening weakens binding</td>
+</tr>
+<tr>
+<td>vertex and self-energy</td>
+<td>$+1.3744\times10^{-34}$</td>
+<td>logarithm strengthens</td>
+</tr>
+<tr>
+<td>two-term total</td>
+<td>$+1.3379\times10^{-34}$</td>
+<td>the larger term decides</td>
+</tr>
+<tr>
+<td>measured</td>
+<td>$+1.4289\times10^{-34}$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>remainder</td>
+<td>$+9.1218\times10^{-36}$</td>
+<td>higher orders, recoil, size</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="7-why-the-sign-is-the-logarithms">7. Why the sign is the logarithm's</h3>
+<p>The bubble's screening lowers the effective charge inside a Compton wavelength and loosens the $s$-state; the vertex's logarithm raises the coupling and tightens it. The logarithm is larger than the constant the bubble carries, so the total is positive and the $2S$ level lies above the $2P_{1/2}$. Neither term alone is the answer, and the sign is not a convention.</p>
+<h3 id="8-what-the-two-terms-do-not-include">8. What the two terms do not include</h3>
+<p>The $9.1218\times10^{-36}$ remainder contains the non-logarithmic parts of the same diagrams, the two-loop terms of order $\alpha^{2}$, the recoil and the proton's finite size. A bookkeeping of two terms is entitled to miss all four, and the article prices them rather than hiding them.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim $-27$ and $+1017$ are separately measurable; only the sum is.</li>
+<li>It does not derive the Uehling potential or the vertex function; those are their own articles.</li>
+<li>It does not claim $1.3379\times10^{-34}$ is the full result; it is the sum of the two leading terms.</li>
+<li>It does not supply the proton radius; the application measures it.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Lamb shift breaks a degeneracy the Dirac equation leaves exact.</li>
+<li>Its three-term bookkeeping is a negative Uehling term of $3.6487\times10^{-36}$ and a positive vertex term of $1.3744\times10^{-34}$.</li>
+<li>The vertex wins because it carries a large logarithm the bubble does not, and the total's sign is therefore the vertex's.</li>
+<li>The two computed terms sum to $1.3379\times10^{-34}$ against $1.4289\times10^{-34}$ measured; the $9.1218\times10^{-36}$ difference is the higher-order, recoil and finite-size remainder.</li>
+<li>The sum is finite after the standard subtraction, gauge-invariant, and the piece that the application cannot supply is the proton radius.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Lamb shift is a competition between a $-3.6487\times10^{-36}$ bubble and a $+1.3744\times10^{-34}$ vertex in which the logarithm decides for the vertex, giving $+1.3379\times10^{-34}$ of a measured $+1.4289\times10^{-34}$ and fixing the sign by measurement rather than by theorem.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the form-factor expansion at atomic momentum, the renormalisation and infrared discussion in full, the proton-radius and muonic-atom applications, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the degeneracy; the two diagrams and their numbers; the logarithm as the decider; the sign discussion; the $9.1218\times10^{-36}$ remainder; finiteness and gauge invariance after subtraction.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Threshold at $3.34\times10^{-23}$: The Corner&#x27;s Edge Is a Particle Threshold — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-threshold-at-math0-the-corners-edge-is-a-particle-threshold"><strong>The Threshold at $3.34\times10^{-23}$: The Corner's Edge Is a Particle Threshold</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>The Applications</em> sub-slot of the non-relativistic limit, corner 2. Every corner has
+a lower edge, the endpoint it approaches, and most have no upper edge inside their own domain. Does the
+non-relativistic corner have one, and what happens at it?</p>
+<p><strong>The claim.</strong> The corner deletes pairs, so it has an upper edge as well as a small parameter. Above
+$2m_e=3.34\times10^{-23}$ the deleted antiparticle returns, and the expansion is not inaccurate but inapplicable. It is
+the one corner in the corpus whose ceiling is a particle threshold rather than a matching scale.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+2m_e=3.34\times10^{-23},
+\qquad
+(Z\alpha)^{2}=5.3\times10^{-5}\ \text{below},
+\qquad
+\text{no expansion above}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the article that prices $m_e$ as the corner's cutoff and its error bar; that
+is <a href="../articles_physics/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html">the cutoff article</a>,
+and it asks a different question. It is not a claim that the theory stops at $3.34\times10^{-23}$ in every sense: the
+relativistic theory continues, and only the two-component description stops. It is not a matching-scale argument,
+because no matching scale is involved.</p>
+<p><strong>Standing.</strong> The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
+used are $m_e=1.67\times10^{-23}$ and $\alpha=0.007297$. The threshold is twice the electron mass; the atomic momentum is
+$p\sim Z\alpha m_e=1.21\times10^{-25}$, so the corner's parameter is $p^{2}/m_e^{2}=5.3\times10^{-5}$.</p>
+<h2 id="the-corner-and-its-edge">The Corner and Its Edge</h2>
+<p>A limit in a ratio has an endpoint, and the endpoint is where the ratio is zero. The corner also has a domain, and
+the domain ends where the deleted object appears.</p>
+<p><strong>The deleted object.</strong> The corner keeps the two large components of the Dirac spinor and integrates out the two
+small ones. The small components are the antiparticle. Below threshold they are virtual and can be expanded in
+$p/m_e$; above threshold they are real and cannot.</p>
+<p><strong>The ratio.</strong> The expansion parameter is $p/(m_e)$, and in hydrogen it is $Z\alpha=7.3\times10^{-3}$. The parameter
+is small because the electron is heavy on the scale of the binding, not because the momentum is small in absolute
+terms.</p>
+<p><strong>The edge.</strong> A photon of energy $\omega$ can create an electron–positron pair when $\omega\ge2m_e=3.34\times10^{-23}$.
+Below that energy the pair is virtual and the two-component field is a good description; above it the pair is real
+and the description has no place to put it.</p>
+<p><strong>The mismatch of scales.</strong> The corner is used at $1.21\times10^{-25}$ and fails at $3.34\times10^{-23}$, a factor $2.8\times10^{2}$ in
+momentum. That is a wide window, and it is why the corner is useful: the atomic scale and the pair scale are
+separated by more than two orders.</p>
+<p><strong>Where the edge is reached in nature.</strong> A Coulomb field can supply the $3.34\times10^{-23}$ itself if it is strong enough.
+The Dirac equation for a point nucleus has its $1S$ level at $m_e\sqrt{1-(Z\alpha)^{2}}$, so the level reaches
+zero at $Z\alpha=1$ and reaches $-m_e$, a binding of $2m_e$, only for $Z\alpha&gt;1$. With a finite nucleus the
+crossing happens near $Z=173$: at that charge the $1S$ level dives into the negative continuum and the vacuum
+spontaneously emits a positron. The corner's edge is therefore not an abstraction. It is a charge, and the charge is
+about $173$, which is why the heaviest quasimolecules in heavy-ion collisions are the place where the
+non-relativistic description of the electron ends in a measurable way.</p>
+<p><strong>Why the number is a mass and not a coupling.</strong> Every other ceiling in the table is a scale at which a parameter
+stops being small or a description is replaced. This one is a mass, threshold-specified: a photon at half the energy
+cannot make a pair, whatever its coupling. That is why the edge is a sharp line and not a gradual degradation, and
+why it is the one ceiling in the corpus that a table of masses states exactly.</p>
+<h2 id="inapplicable-not-inaccurate">Inapplicable, Not Inaccurate</h2>
+<p>There are two ways for an expansion to fail, and the corner fails in the second way.</p>
+<p><strong>Inaccurate.</strong> An asymptotic series at large coupling is inaccurate: the first term is right to a few per cent, the
+second term is comparable, and adding orders eventually makes things worse. The series still has a value, and the
+value is approximately the answer.</p>
+<p><strong>Inapplicable.</strong> A description that lacks a state is inapplicable: no order in the expansion restores the state,
+because the state is not in the Hilbert space. Above $3.34\times10^{-23}$ the two-component field has no positron, and no
+coefficient in front of the field can manufacture one.</p>
+<p><strong>The test.</strong> Add one more order to the non-relativistic expansion at $\omega=6.54\times10^{-20}$. The expansion parameter is
+$p/m_e$ with $p=\omega$ the photon momentum, which is $6.54\times10^{-20}$ over $1.67\times10^{-23}$, or $3.9$. The series is
+not merely inaccurate; it is being evaluated where its expansion parameter exceeds one.</p>
+<p><strong>Why adding orders cannot help.</strong> Each order of the non-relativistic expansion is a local operator with a fixed
+number of fields. The operators correct the one-particle sector; none of them creates a pair. A series whose terms
+all live in the one-particle space cannot converge to a process with a two-particle final state, however many terms
+are summed. The failure is therefore of the state space and not of the coefficients, which is exactly what
+"inapplicable" means.</p>
+<p><strong>The nearest thing to a repair.</strong> One can match the two-component theory onto a theory with pairs at the threshold
+and continue above it. That is a different theory, with a different field content, and the matching is a computation
+in its own right. It is not a resummation of the corner's series; it is a replacement of the corner's Hilbert space.</p>
+<p><strong>The table.</strong> The three regimes are qualitatively different.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>energy</th>
+<th>$p/(m_e)$</th>
+<th>what the corner does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>atomic</td>
+<td>$4.44\times10^{-28}$</td>
+<td>$7.3\times10^{-3}$</td>
+<td>excellent: the parameter is $Z\alpha$</td>
+</tr>
+<tr>
+<td>hard but below threshold</td>
+<td>$3.27\times10^{-24}$</td>
+<td>$0.2$</td>
+<td>poor: the expansion is slow</td>
+</tr>
+<tr>
+<td>above threshold</td>
+<td>$3.34\times10^{-23}$ and up</td>
+<td>$2$ and up</td>
+<td>inapplicable: the pair is real</td>
+</tr>
+</tbody>
+</table></div>
+<p>The middle row is the one readers forget. The corner can be inaccurate long before it is inapplicable, and the two
+failures need different responses.</p>
+<p><strong>Which failure the corpus usually discusses.</strong> The error bar is the inaccurate kind: a first neglected term of
+order $\alpha/\pi$ or $(Z\alpha)^{2}$. The threshold is the other kind, and it is the reason the non-relativistic
+corner has a ceiling that no other corner in the six has.</p>
+<h2 id="the-pair-is-virtual-below-the-threshold">The Pair Is Virtual Below the Threshold</h2>
+<p>Deleting a state is not the same as deleting its effects, and below threshold the pair leaves a calculable trace.</p>
+<p><strong>The Uehling term.</strong> A virtual electron–positron pair screens the Coulomb potential at short distances. The
+resulting shift in hydrogen is the Uehling contribution to the Lamb shift, about $-3.65\times10^{-36}$ of the $1.43\times10^{-34}$ total.
+The pair is not a state in the two-component theory; it is a correction to the potential.</p>
+<p><strong>Why the corner can keep it.</strong> The corner expands in $p/(m_e)$, and a virtual pair costs a factor of $\alpha/\pi$
+with no threshold suppression. The pair is integrated out, and integrating out leaves a local operator: the Uehling
+potential is one. So the corner deletes the pair as an asymptotic state and keeps it as a coefficient.</p>
+<p><strong>Where the two statements meet.</strong> At $3.34\times10^{-23}$ the coefficient's expansion breaks down, because the pair stops
+being virtual. Below it, the coefficient is the whole story, and the pair's effects are a power series in
+$\alpha/\pi$ and $p^{2}/m_e^{2}$. The threshold is the radius of convergence of that series in energy.</p>
+<p><strong>The lesson.</strong> A corner can delete a state and still describe its virtual effects. What it cannot do is describe the
+state's production. That is why the same $m_e$ appears as an error bar in the Lamb shift and as a ceiling in
+pair production, and why the two roles must not be conflated.</p>
+<p><strong>The same pairs make the charge run.</strong> Below threshold the virtual pairs also screen the charge, and the screening
+is the reason $\alpha(m_Z)=1/128$ while $\alpha(0)=1/137$. The seven per cent difference between the two values is
+the accumulated effect of pairs at every mass below the $Z$. The pair that the non-relativistic corner deleted is
+therefore the same object that makes the fine-structure constant a running quantity, seen once as a potential
+correction and once as a change of coupling.</p>
+<p><strong>What that says about deletion.</strong> Deleting a state from the Hilbert space does not delete its virtual effects: those
+survive as coefficients of local operators, and the coefficients are the ones the density's parameters run with. The
+corner's ceiling is where the deleted state becomes real, not where its effects stop. That distinction is what makes
+the threshold a statement about the spectrum rather than about the accuracy of a series.</p>
+<h2 id="the-other-corners-ceilings">The Other Corners' Ceilings</h2>
+<p>Every corner ends somewhere. The question is what kind of object ends it.</p>
+<p><strong>The table.</strong> The comparison is the article's main structural claim.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>lower edge</th>
+<th>upper ceiling</th>
+<th>kind of ceiling</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>loop</td>
+<td>$\varepsilon_{\mathrm{cls}}\to0$</td>
+<td>Landau pole at $\Lambda_{\mathrm{QCD}}$</td>
+<td>a coupling's breakdown</td>
+</tr>
+<tr>
+<td>non-relativistic</td>
+<td>$v\to0$</td>
+<td>$2m_e=3.34\times10^{-23}$</td>
+<td>a particle threshold</td>
+</tr>
+<tr>
+<td>decoupling</td>
+<td>$p/\Lambda\to0$</td>
+<td>$\Lambda$, unnamed</td>
+<td>a matching scale</td>
+</tr>
+<tr>
+<td>mean-field</td>
+<td>$1/N\to0$</td>
+<td>$N=3$</td>
+<td>a count</td>
+</tr>
+<tr>
+<td>short-wavelength</td>
+<td>$\varepsilon\to0$</td>
+<td>the apparatus's resolution</td>
+<td>an experimental limit</td>
+</tr>
+<tr>
+<td>strong-coupling</td>
+<td>$1/\alpha_s\to0$</td>
+<td>none: the corner is the regime</td>
+<td>a series deleted</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the second row says.</strong> The non-relativistic corner is the only one whose ceiling is a particle threshold. The
+loop corner's ceiling is where the coupling stops being small; the decoupling corner's ceiling is the scale it
+deletes; the mean-field corner's ceiling is the value $N$ happens to have; the short-wavelength corner's ceiling is
+the bench.</p>
+<p><strong>Why the threshold is different.</strong> A matching scale is a scale at which a description is replaced by another
+description of the same states. A particle threshold is an energy at which a state the description deleted becomes
+real. The first is a change of bookkeeping; the second is a change of Hilbert space.</p>
+<p><strong>The one comparison that comes close.</strong> The loop corner's Landau pole is also a place where the description fails
+rather than degrades. But the pole is a property of the coupling's running, and the coupling is a parameter of the
+density; the threshold is a property of the spectrum, and the spectrum is what the corner deleted.</p>
+<p><strong>The domain is not the error bar.</strong> An error bar is a number that shrinks as orders are added. A domain is a
+statement that is either true or false: below $3.34\times10^{-23}$ the description has a positron slot and above it does not,
+and no order changes the answer. The two are therefore tested differently. The error bar is tested by comparing
+coefficients; the domain is tested by raising the energy until the prediction fails, and the failure is qualitative.
+A calculation that quotes a domain as if it were an error bar has confused a boundary of a theory with a limitation
+of a computation.</p>
+<h2 id="the-refusal">The Refusal</h2>
+<p>The corner refuses to extend past its edge, and the refusal is not a matter of adding orders.</p>
+<p><strong>It refuses a resummation.</strong> A resummation can improve an asymptotic series. It cannot restore a state that was
+integrated out. The positron is not a large correction to the electron; it is a different particle.</p>
+<p><strong>It refuses a matching at the threshold.</strong> One could match the two-component theory onto a theory with pairs at
+$3.34\times10^{-23}$, and that is exactly what the relativistic theory already is. The matching does not extend the corner; it
+replaces it.</p>
+<p><strong>It refuses a universal ceiling.</strong> The $3.34\times10^{-23}$ number is the electron's threshold. A muon's non-relativistic
+corner has a ceiling at $2m_\mu=6.90\times10^{-21}$, and a tau's at $1.16\times10^{-19}$. The ceiling is a property of the carrier,
+not of the coordinate.</p>
+<p><strong>What remains.</strong> Below the threshold the corner is the best-tested approximation in physics, and its error bar is
+$(Z\alpha)^{2}=5.3\times10^{-5}$. Above it the corner is not a worse approximation; it is the wrong description. The
+article's one sentence is that distinction.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The cutoff article prices $m_e$ as the corner's error bar, and the threshold-scales article lists the scales at which
+the description changes. What is not already there is the comparison of ceilings across the six corners: the
+non-relativistic corner is the only one whose ceiling is a particle threshold, and the reason is that it is the only
+corner that deletes a state rather than a term, a scale or a coupling.</p>
+<p>The table of ceilings is the new object, and the Uehling paragraph is why the same scale can be both a ceiling and a
+correction.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$m_e$</td>
+<td>the electron mass, $1.67\times10^{-23}$</td>
+</tr>
+<tr>
+<td>$2m_e$</td>
+<td>the pair threshold, $3.34\times10^{-23}$</td>
+</tr>
+<tr>
+<td>$p/(m_e)$</td>
+<td>the corner's expansion parameter</td>
+</tr>
+<tr>
+<td>$\Lambda_{\mathrm{QCD}}$</td>
+<td>the strong scale, where the loop corner's coupling breaks down</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html">The Cutoff at $m_e$: The Positron Threshold as the Corner's Own Error Bar</a>. The same scale read as an error bar.</li>
+<li><a href="../articles_physics/the-threshold-scales.html">The Threshold Scales</a>. The scales at which descriptions change.</li>
+<li><a href="../articles_physics/the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html">The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle</a>. The other consequence of deleting the pair.</li>
+<li><a href="../articles_physics/positronium-the-bound-state-of-the-pair-the-corner-integrated-out.html">Positronium: The Bound State of the Pair, the Corner Integrated Out</a>. What the deleted state does when it is put back.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
