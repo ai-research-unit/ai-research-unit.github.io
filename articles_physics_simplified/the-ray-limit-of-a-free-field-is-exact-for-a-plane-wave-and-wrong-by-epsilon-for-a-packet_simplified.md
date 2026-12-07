@@ -3,7 +3,9 @@
 ----> <a href="../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** With zero curvature the transport equation is trivial and the polarisation is constant along a straight ray, so a plane wave is reproduced exactly at every order. The entire remainder is the diffraction of a packet, of order $\varepsilon$. At $L=1$ cm the electron gives $\varepsilon=3.86\times10^{-13}/(2\pi\times10^{-2})=6.1\times10^{-12}$, and that single number is the whole budget.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** With zero curvature the transport equation is trivial and the polarisation is constant along a straight ray, so a plane wave is reproduced exactly at every order. The entire remainder is the diffraction of a packet, of order $\varepsilon$. At $L=2.468\,312\times10^{32}$ the electron gives $\varepsilon=9.5326\times10^{21}/(2\pi\times2.468\,312\times10^{32})=6.1\times10^{-12}$, and that single number is the whole budget.
 
 $$
 \boxed{\;\text{plane wave}:\ \text{remainder}=0;\qquad
@@ -45,23 +47,23 @@ there is no dropped term to estimate. The corner is an identity on this class of
 For a packet of width $w$ the dropped $\nabla^{2}A$ gives an amplitude error of order
 
 $$
-\frac{1}{k^{2}w^{2}}=\left(\frac{\lambda}{2\pi w}\right)^{2}=(2\pi\varepsilon)^{2},
+\frac{1}{k^{2}w^{2}}=\left(\frac{\lambda}{2\pi\,w}\right)^{2}=(2\pi\varepsilon)^{2},
 $$
 
-and a phase error of order $\varepsilon$. The corner's budget is the phase: $2\pi\varepsilon=3.8\times10^{-11}$ rad
-for the electron at $1$ cm.
+and a phase error of order $\varepsilon$. The corner's budget is the phase: $2\pi\varepsilon=3.8\times10^{-11}$
+for the electron at $L=2.468\,312\times10^{32}$.
 
 The Fresnel number is the same statement in the apparatus:
-$N_F=a^{2}/(\lambda L)=4.2\times10^{7}$ for $a=1$ mm and $L=1$ cm, so the geometric error is
+$N_F=a^{2}/(\lambda L)=4.2\times10^{7}$ for $a=2.468\,312\times10^{31}$ and $L=2.468\,312\times10^{32}$, so the geometric error is
 $1/N_F=2.4\times10^{-8}$. The two parameters agree when the aperture is comparable to the apparatus.
 
 ### 5. The external numbers
 
-| carrier | $\lambda_m$ | $\varepsilon$ at $1$ cm |
+| carrier | $\lambda_m$ | $\varepsilon$ at $L$ |
 |---|---|---|
-| electron | $3.86\times10^{-13}$ m | $6.1\times10^{-12}$ |
-| proton | $2.10\times10^{-16}$ m | $3.3\times10^{-15}$ |
-| top | $1.14\times10^{-18}$ m | $1.8\times10^{-17}$ |
+| electron | $9.5326\times10^{21}$ | $6.1\times10^{-12}$ |
+| proton | $5.1835\times10^{18}$ | $3.3\times10^{-15}$ |
+| top | $2.8139\times10^{16}$ | $1.8\times10^{-17}$ |
 
 The corner is better for heavier carriers, for the same reason the non-relativistic corner is: the mass is the
 theory-side scale.
@@ -94,7 +96,7 @@ vanishes; the whole remainder is the packet's diffraction, $O(\varepsilon)$.
 2. In a free theory the transport equation says the envelope is constant along a straight ray.
 3. A plane wave is therefore reproduced exactly, with no remainder at any order.
 4. A packet diffracts, and the diffraction is of order $\varepsilon$.
-5. For the electron at one centimetre that number is $6.1\times10^{-12}$, and it is the corner's whole budget.
+5. For the electron at $L=2.468\,312\times10^{32}$ that number is $6.1\times10^{-12}$, and it is the corner's whole budget.
 
 ## One-Sentence Version
 
