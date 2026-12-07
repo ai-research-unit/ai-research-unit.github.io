@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The broken phase has a density, a generating functional and a connected functional. What is its effective action, and where does the SMEFT tower sit in it?
@@ -10,14 +12,14 @@
 **The answer.**
 
 $$
-\boxed{\;\Gamma[h_{c}]=S^{(4)}[h_{c}]+S^{(6)}[h_{c}]+\cdots+\frac{h}{2\pi}\Gamma_{1}[h_{c}]+\cdots,
+\boxed{\;\Gamma[h_{c}]=S^{(4)}[h_{c}]+S^{(6)}[h_{c}]+\cdots+\frac{1}{2\pi}\Gamma_{1}[h_{c}]+\cdots,
 \qquad
 \text{the tower is the derivative series, the loop series is the other one, and both are }\Gamma;\;}
 $$
 
 and the quantum equation of motion is $\delta\Gamma/\delta h_{c}=0$ — the statement that the vacuum of the quantum theory is where the effective action is stationary, which is a different equation from the classical one and agrees with it at tree level.
 
-**Three statements, and the first is the article's closure.** The SMEFT tower and the loop expansion are two expansions of one object in two independent parameters — $1/\Lambda$ and $\frac{h}{2\pi}$ — and neither orders the other; a dimension-six operator can be tree-level, and a one-loop term can be dimension four. The effective potential is $\Gamma$ at constant field, and stability, metastability and the position of the vacuum are its properties and not the classical potential's. And the nineteen parameters are $\Gamma$'s inputs at a scale, not constants: the flow of $\Gamma$ under a change of scale is the renormalisation group, and the number stays nineteen while the numbers change.
+**Three statements, and the first is the article's closure.** The SMEFT tower and the loop expansion are two expansions of one object in two independent parameters — $1/\Lambda$ and $\frac{1}{2\pi}$ — and neither orders the other; a dimension-six operator can be tree-level, and a one-loop term can be dimension four. The effective potential is $\Gamma$ at constant field, and stability, metastability and the position of the vacuum are its properties and not the classical potential's. And the nineteen parameters are $\Gamma$'s inputs at a scale, not constants: the flow of $\Gamma$ under a change of scale is the renormalisation group, and the number stays nineteen while the numbers change.
 
 **The scope.** Below $M_{\mathrm{VR}}$, at the broken vacuum, to one loop and to the first terms of the derivative expansion, with the tower truncated at dimension six where an example is needed.
 
@@ -39,15 +41,15 @@ and the quantum equation of motion is $\delta\Gamma/\delta h_{c}=0$ — the stat
 
 $$
 \Gamma=\underbrace{\sum_{d\ge4}S^{(d)}}_{\text{derivative expansion, }1/\Lambda}
-+\underbrace{\frac{h}{2\pi}\Gamma_{1}+\Bigl(\frac{h}{2\pi}\Bigr)^{2}\Gamma_{2}+\cdots}_{\text{loop expansion}} .
++\underbrace{\frac{1}{2\pi}\Gamma_{1}+\Bigl(\frac{1}{2\pi}\Bigr)^{2}\Gamma_{2}+\cdots}_{\text{loop expansion}} .
 $$
 
 The two sums are over independent parameters. A term of the derivative series is a local operator of dimension $d$ with a coefficient of dimension $4-d$; a term of the loop series is a nonlocal functional at fixed dimension. Neither sum orders the other, and the corpus's counts keep them apart: eleven rows and seven vertex types for the density, one loop order for the determinants, and the tower's coefficients for the corrections.
 
 **Three consequences, each a place the corpus can be misread.**
 
-- **The dimension-four truncation is not the classical limit.** Truncating the tower is a statement about $1/\Lambda$; truncating the loop series is a statement about $\frac{h}{2\pi}$. The density is the leading term of the first and the zeroth term of the second, so "the classical theory" is a point in a two-dimensional grid and not a line.
-- **A dimension-six operator is not evidence of new physics at low energy.** It is the first term of an expansion whose coefficients are the heavy fields' effects; a tree-level dimension-six operator and a one-loop dimension-four operator can be of the same size at a scale where $\frac{h}{2\pi}\,g^{2}\sim v^{2}/\Lambda^{2}$, and that coincidence is the reason the two expansions are made separately.
+- **The dimension-four truncation is not the classical limit.** Truncating the tower is a statement about $1/\Lambda$; truncating the loop series is a statement about $\frac{1}{2\pi}$. The density is the leading term of the first and the zeroth term of the second, so "the classical theory" is a point in a two-dimensional grid and not a line.
+- **A dimension-six operator is not evidence of new physics at low energy.** It is the first term of an expansion whose coefficients are the heavy fields' effects; a tree-level dimension-six operator and a one-loop dimension-four operator can be of the same size at a scale where $\frac{1}{2\pi}\,g^{2}\sim v^{2}/\Lambda^{2}$, and that coincidence is the reason the two expansions are made separately.
 - **The tower is coupling-blind.** [The SMEFT particular case](a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first.html) shows that the tower's member list does not depend on the couplings; it depends on the fields and the symmetries, which is why it is a statement about $\Gamma$ and not about a model's parameter values.
 
 **Where the two series meet in a number.** The one-loop coefficient of a dimension-four term's running is the same object as the leading term of the loop series; the coefficient of a dimension-six operator's running is a two-loop statement. That pairing is the reason the corpus writes the beta functions and the anomalous dimensions in one article and the tower in another: they are different sums over the same object.
@@ -86,7 +88,7 @@ The first includes every loop and every tower term; the second is its leading te
 
 **Three consequences.**
 
-- **The vacuum expectation value is an output.** $v$ is measured at $173\ \mathrm{GeV}$ per component; in $\Gamma$'s language it is the solution of $\delta\Gamma/\delta h_{c}=0$, and a computation that inserts $v$ into the classical potential and calls the result the vacuum energy is inserting an output as an input.
+- **The vacuum expectation value is an output.** $v$ is measured at $5.65\times10^{-18}$ per component; in $\Gamma$'s language it is the solution of $\delta\Gamma/\delta h_{c}=0$, and a computation that inserts $v$ into the classical potential and calls the result the vacuum energy is inserting an output as an input.
 - **The curvature at the solution is the mass.** $\Gamma^{(2)}$ at the stationary point is the inverse propagator, so the physical scalar's mass is the second derivative of $V_{\mathrm{eff}}$ at the minimum and not the coefficient of $h^{2}$ in $V$. The difference is the one-loop correction to the mass, and it is the reason the measured mass is a check on the loop expansion.
 - **The tower enters the equation.** A dimension-six operator contributes to $\delta\Gamma/\delta h_{c}$ with a coefficient $C/\Lambda^{2}$, so the vacuum's position carries a $v^{2}/\Lambda^{2}$ correction — a statement about the tower that no dimension-four computation can make.
 

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/decoupling-without-a-distance-the-corner-that-became-the-premise.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** $p/\Lambda\to0$ has no content in a layer with neither running nor a tower. $\Lambda$ appears in no row and no parameter, exactly as in the display — but here the statement is not a limit taken with a cut assumed, it is the definition of the object. The display's only valueless corner is this category's origin.
 
 $$
@@ -32,7 +34,7 @@ axioms, so the corner is taken once, at the definition, and not as a limit. The 
 
 $$
 \left(\frac{E}{m_t}\right)^{2}=\left(\frac{1}{172.8}\right)^{2}=3.3\times10^{-5}
-\quad(E=1\ \mathrm{GeV}).
+\quad(E=3.27\times10^{-20}).
 $$
 
 It is a number because both $E$ and $m_t$ are in the display. In the layer the top is not integrated out, so there is
@@ -46,7 +48,7 @@ one of them is a limit.
 
 ### 6. The structural statement
 
-The layer has four coordinates — $\hbar$, $v$, $\varepsilon$, $1/N$ — and one premise. The premise is the corner
+The layer has four coordinates — $1/(2\pi)$, $v$, $\varepsilon$, $1/N$ — and one premise. The premise is the corner
 the other categories take as a limit, and a premise prints no number.
 
 ### 7. The cases are the four leaves, taken one at a time
@@ -59,7 +61,7 @@ the other categories take as a limit, and a premise prints no number.
 | one massless vector | none | not stated |
 
 Each leaf's decoupling statement is its propagator's: the top's contribution to a low-energy process is suppressed by
-$(E/m_t)^{2}=3.3\times10^{-5}$ at $E=1$ GeV, a number the propagator prints rather than a number a cut-off supplies.
+$(E/m_t)^{2}=3.3\times10^{-5}$ at $E=3.27\times10^{-20}$, a number the propagator prints rather than a number a cut-off supplies.
 
 There is no threshold, because a threshold is where a tower's lightest state goes on shell and the layer has no
 tower. What the display proves asymptotically, the layer assumes once and for all.

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/entanglement-at-one-over-n-to-zero-what-the-fluid-keeps-and-the-field-loses.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The corner replaces a field by five variables per point and deletes the quantum potential with it, so every correlation that is not a function of the density goes. What survives is a classical flow whose entropy is the Boltzmann functional of those five variables. The corner is a statement about how much of the state a description retains; it retains none of the non-local part.
 
 $$
@@ -25,15 +27,15 @@ parameters.
 
 ### 2. The projection is the polar decomposition
 
-Writing the field as $\sqrt n\,e^{i\theta/\hbar}$ keeps the modulus and the phase gradient. The phase itself, beyond its gradient, is dropped, and with it everything the phase carried.
+Writing the field as $\sqrt n\,e^{2\pi i\theta}$ keeps the modulus and the phase gradient. The phase itself, beyond its gradient, is dropped, and with it everything the phase carried.
 
 ### 3. The quantum potential is what is deleted
 
-The Madelung form contains $-\hbar^{2}\nabla^{2}\sqrt n/(2m\sqrt n)$, the term that depends on the curvature of the amplitude. Dropping it gives the classical Euler equations, and the dropped term is the entire non-local part of the dynamics.
+The Madelung form contains $-\nabla^{2}\sqrt n/(8\pi^{2}m\sqrt n)$, the term that depends on the curvature of the amplitude. Dropping it gives the classical Euler equations, and the dropped term is the entire non-local part of the dynamics.
 
 ### 4. The deleted term is not small in atoms
 
-For a one-dimensional Gaussian of width $\sigma$, the quantum potential at the centre is $\hbar^{2}/(2m\sigma^{2})$. For an electron confined to $1$ Å that is $3.8$ eV, the size of an atomic binding energy.
+For a one-dimensional Gaussian of width $\sigma$, the quantum potential at the centre is $1/(8\pi^{2}m\sigma^{2})$. For an electron confined to $2.47\times10^{24}$ that is $1.24\times10^{-28}$, the size of an atomic binding energy.
 
 ### 5. What correlations survive
 
