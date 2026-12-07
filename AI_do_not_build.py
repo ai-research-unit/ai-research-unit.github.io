@@ -57,10 +57,6 @@ REDIRECTS = {
         "the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar",
     ("physics", "classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp"):
         "classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp",
-    ("physics", "strong-field-the-non-perturbative-corner"):
-        "a-bound-is-not-an-error-bar-the-weight-above-strong-coupling",
-    ("physics", "strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five"):
-        "the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away",
     ("physics", "the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away"):
         "the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away",
     ("physics", "the-strong-field-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative"):
@@ -103,16 +99,16 @@ REDIRECTS = {
     ("physics", "the-parameterised-action-an-ordered-family-of-effective-field-theories"):
         "the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram",
     ("physics", "the-limits-of-the-expansion-gauge-fixing-asymptotic-series-and-strong-coupling"):
-        "integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another",
+        "the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram",
     ("physics", "the-expansion-parameter-order-counting-and-non-commuting-truncations"):
         "the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation",
     ("physics", "term-selection-in-an-effective-field-theory-accuracy-power-counting-and-the-size-of-what-is-cut"):
         "the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation",
+    # the six filters folded into four, and Belinfante into the stress–energy article
     ("physics", "the-generating-functional-and-the-exact-gaussian-the-quadratic-part-inverted-into-the-propagator"):
         "the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude",
     ("physics", "the-interaction-series-and-the-vertex-wick-contraction-from-the-polynomial-part-of-the-action"):
         "the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude",
-    # the six filters folded into four, and Belinfante into the stress–energy article
     ("physics", "the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions"):
         "two-filters-that-never-meet-invariance-and-helmholtz",
     ("physics", "what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations"):
@@ -706,8 +702,40 @@ def prune_orphans():
     # ──────────────────────────────────────────────────────────────────────
 
 
+def check_redirects():
+    """Refuse to publish a stub that points at a page no source produces.
+
+    A stub is only honest when the old slug is retired and the new one is
+    live. Both halves rot silently: a later fold renames the destination and
+    the stub keeps pointing at the name it had, so the site serves a 404 that
+    claims to be a move -- exactly the failure this table produced on
+    2026-12-06, when eleven targets had been deleted behind it. prune_orphans
+    keeps every stub alive by construction, so nothing else in the build can
+    notice. The check runs before a single file is written and names every bad
+    entry, because the alternative is a quiet deploy.
+    """
+    by_coll = {c["name"]: c for c in COLLECTIONS}
+    bad = []
+    for (cname, old_slug), new_slug in REDIRECTS.items():
+        coll = by_coll.get(cname)
+        if coll is None:
+            bad.append(f"{cname}: no such collection ({old_slug})")
+            continue
+        if (coll["src"] / f"{old_slug}.md").exists():
+            bad.append(f"{cname}/{old_slug}: the source still exists, the stub would shadow it")
+        if not (coll["src"] / f"{new_slug}.md").exists():
+            bad.append(f"{cname}/{old_slug} -> {new_slug}: the target has no source")
+    if bad:
+        print("Redirect table is not publishable:")
+        for line in bad:
+            print(f"  {line}")
+        print("Fix the entry, or delete it: a stub to a page that does not exist is a 404 that lies.")
+        raise SystemExit(1)
+
+
 def write_redirects():
     # ── stubs for retired slugs ───────────────────────────────────────────
+    check_redirects()
     # Written after pruning so a fresh checkout with no deploy dir still gets
     # them, and rewritten every build so the target can never drift.
     by_coll = {c["name"]: c for c in COLLECTIONS}
@@ -752,6 +780,7 @@ def run_convention_check():
 
 
 def main():
+    check_redirects()
     # Before the state is stamped: the copy it may write must not look newer
     # than this build, or the next incremental run rebuilds index.html for nothing.
     sync_index()

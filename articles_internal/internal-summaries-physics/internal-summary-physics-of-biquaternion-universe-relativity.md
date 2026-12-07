@@ -355,7 +355,7 @@ $$
 
 **The $SO(4)$ route.** The Euclidean frame is reached by changing the reality condition rather than by an imaginary time coordinate; this is the alternative to $t\mapsto it$ that the corpus prefers, and it is the same move that produces the Wick rotation as a change of reality condition.
 
-**Source.** `articles_physics/the-conformal-group-in-biquaternionic-form.md`, `articles_physics/twistor-theory-and-biquaternions.md`, `articles_physics/the-so-4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate.md`.
+**Source.** `articles_physics/the-conformal-group-in-biquaternionic-form.md`, `articles_physics/twistor-theory-and-biquaternions.md`, `articles_physics/the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate.md`.
 
 ## 11. The Material Sector: Four-Vectors and the Interval
 
@@ -456,7 +456,7 @@ $$
 
 **The Poincaré group** adds the translations; in the algebra the translation is the exponential of a nilpotent element, and the commutator of two such translations is a rotation of the little group.
 
-**Source.** `articles_physics/wigners-classification-two-casimirs-three-orbits.md`, `articles_physics/the-little-group-of-a-massive-particle-su-2.md`, `articles_physics/the-little-group-of-a-null-momentum-e-2.md`, `articles_physics/the-poincare-group-and-the-biquaternion-frame.md`.
+**Source.** `articles_physics/wigners-classification-two-casimirs-three-orbits.md`, `articles_physics/the-little-group-of-a-massive-particle-su2.md`, `articles_physics/the-little-group-of-a-null-momentum-e2.md`, `articles_physics/the-poincare-group-and-the-biquaternion-frame.md`.
 
 ## 14. Mechanics
 

@@ -270,7 +270,7 @@ $$
 
 **The members without a block.** The three information-theoretic articles the section stands on: relative entropy, strong subadditivity, and the modular Hamiltonian with the first law of entanglement: `relative-entropy-and-the-biquaternion-framework`, `strong-subadditivity-in-the-biquaternion-framework`, `the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form`. Each is reachable here; none carries a claim the section states separately, so they are named rather than blocked.
 
-**Source.** `articles_physics/modular-hamiltonian-in-biquaternionic-form.md`, `articles_physics/the-bisognano-wichmann-theorem-under-the-biquaternion-framework.md`, `articles_physics/the-reeh-schlieder-theorem-under-the-biquaternion-framework.md`, `articles_physics/entanglement-entropy-and-the-replica-trick-in-biquaternionic-form.md`, `articles_physics/the-area-law-of-entanglement-entropy-in-biquaternionic-form.md`.
+**Source.** `articles_physics/the-modular-hamiltonian-in-biquaternionic-form.md`, `articles_physics/the-bisognano-wichmann-theorem-under-the-biquaternion-framework.md`, `articles_physics/the-reeh-schlieder-theorem-under-the-biquaternion-framework.md`, `articles_physics/entanglement-entropy-and-the-replica-trick-in-biquaternionic-form.md`, `articles_physics/the-area-law-of-entanglement-entropy-in-biquaternionic-form.md`.
 
 ## Summary
 

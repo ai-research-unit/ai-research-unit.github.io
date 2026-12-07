@@ -131,7 +131,7 @@ and the Runge–Lenz vector is the generator of the second $\mathfrak{su}(2)$. T
 
 **One member without a block.** `the-classical-coulomb-problem-and-its-hidden-so4-symmetry-in-biquaternionic-form` is the Kepler problem of the section with its hidden symmetry made explicit; the section's claims cover it and its own statement is the worked example rather than a new result.
 
-**Source.** `articles_physics/the-classical-free-particle-and-inertial-frames-in-biquaternionic-form.md`, `articles_physics/the-classical-harmonic-oscillator-and-the-two-sector-structure-in-biquaternionic-form.md`, `articles_physics/the-central-scalar-limit-of-classical-mechanics-in-biquaternionic-form.md`, `articles_physics/central-forces-and-the-classical-kepler-problem-in-biquaternionic-form.md`, `articles_physics/the-classical-coulomb-problem-and-its-hidden-so-4-symmetry-in-biquaternionic-form.md`, `articles_physics/the-foucault-pendulum-and-classical-holonomy-in-biquaternionic-form.md`.
+**Source.** `articles_physics/the-classical-free-particle-and-inertial-frames-in-biquaternionic-form.md`, `articles_physics/the-classical-harmonic-oscillator-and-the-two-sector-structure-in-biquaternionic-form.md`, `articles_physics/the-central-scalar-limit-of-classical-mechanics-in-biquaternionic-form.md`, `articles_physics/central-forces-and-the-classical-kepler-problem-in-biquaternionic-form.md`, `articles_physics/the-classical-coulomb-problem-and-its-hidden-so4-symmetry-in-biquaternionic-form.md`, `articles_physics/the-foucault-pendulum-and-classical-holonomy-in-biquaternionic-form.md`.
 
 ## 3. Effects With Intrinsic Magnetism
 

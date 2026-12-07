@@ -148,7 +148,7 @@ $$
 
 **The non-trivial claim.** The economy has a price, and it is the reason the transition exists: the model **is not chiral where the symmetry acts**. Masslessness is two tunings and not one, the same masslessness removes the $\theta_4$ term so there is no $CP$ violation at all, the chirality is the transition's postulate, and $g_*=58$ is the one place where the state count is a physical number.
 
-**Source.** `articles_physics/the-sixteen-weyl-fields-above-m-c.md`.
+**Source.** `articles_physics/the-eight-weyl-fields-above-m-c.md`.
 
 ## 10. The Machinery Under the Primordial Action
 
@@ -294,7 +294,7 @@ $$
 
 **The non-trivial claim.** The parameter count is $8-2-2-2=2$: rephasing and one $\mathrm{U}(2)$ rotation remove six of the eight and leave two eigenvalues. The mass matrix is diagonal in the quartet index and proportional to $y$ in the copy index, hence **the factor three**, $m_{\ell}=3m_{q}$, and the exact block degeneracy because the three spatial lines share the entry $+v$. Four distinct masses come from two numbers: $3v|y_{1}|$, $v|y_{1}|$, $3v|y_{2}|$, $v|y_{2}|$. The factor three is also the model's sharpest wrong number, and the article says so.
 
-**Source.** `articles_physics/classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp.md`, `articles_physics/the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.md`, `articles_physics/the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling.md`.
+**Source.** `articles_physics/classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp.md`, `articles_physics/the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus.md`, `articles_physics/the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling.md`.
 
 ## 20. The Scalar Matrix
 

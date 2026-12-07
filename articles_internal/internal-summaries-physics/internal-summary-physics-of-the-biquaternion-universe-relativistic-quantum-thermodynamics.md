@@ -115,7 +115,7 @@ which in the corpus's letters is $T\,c=\mathrm{const}$ since $c$ is the local li
 
 **Two members without a block.** `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time` fixes $k_B$ as the scale of the imaginary period, and `the-modular-hamiltonian-in-biquaternionic-form` writes the modular generator on the algebra. Both are reachable and neither is cited by name in the blocks above, so they are listed.
 
-**Source.** `articles_physics/the-kms-condition-and-the-biquaternion-framework.md`, `articles_physics/the-local-thermal-structure-k-b-as-the-scale-of-imaginary-time.md`, `articles_physics/the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework.md`, `articles_physics/thermal-time-and-the-modular-flow-in-the-biquaternion-framework.md`, `articles_physics/curved-spacetime-kms-and-modular-flow.md`, `articles_physics/covariant-local-equilibrium-and-tolman-temperature.md`.
+**Source.** `articles_physics/the-kms-condition-and-the-biquaternion-framework.md`, `articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.md`, `articles_physics/the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework.md`, `articles_physics/thermal-time-and-the-modular-flow-in-the-biquaternion-framework.md`, `articles_physics/curved-spacetime-kms-and-modular-flow.md`, `articles_physics/covariant-local-equilibrium-and-tolman-temperature.md`.
 
 ## 3. The Fluid at a Point, and Transport
 
