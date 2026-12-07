@@ -43,7 +43,7 @@ The two checks that fix the row and the column.
 
 *The column.* Every result is at tree order. The anomalous moment is **zero** here against $1.1597\times10^{-3}$ measured, the couplings are constants rather than functions of scale, and the $h\to\gamma\gamma$ amplitude is exactly zero. The absence of these three is the column's signature, and no velocity cut produces it.
 
-The corner and the category are not the same object, and the difference is the one the section has already taught. [Classical Relativity: The Corner with No Quanta](../articles_internal/archives/Approximations/classical-relativity-the-corner-with-no-quanta.html) writes Case $2$ of the **whole display**: all forty-nine rows, twelve fermions, four vectors, one scalar. This category takes one carrier at a time — a section for spin $1$, a section for spin $\tfrac12$, a section for spin $0$ — exactly as *Relativistic Quantum Theory* does. So the relation between the corner article and this one is the relation between the display and one of its carriers, and the pair of articles for Case $1$ has the same shape: a placement in *Generalities* and a ledger in *Particular Cases and Approximations*.
+The corner and the category are not the same object, and the difference is the one the section has already taught. Classical Relativity: The Corner with No Quanta writes Case $2$ of the **whole display**: all forty-nine rows, twelve fermions, four vectors, one scalar. This category takes one carrier at a time — a section for spin $1$, a section for spin $\tfrac12$, a section for spin $0$ — exactly as *Relativistic Quantum Theory* does. So the relation between the corner article and this one is the relation between the display and one of its carriers, and the pair of articles for Case $1$ has the same shape: a placement in *Generalities* and a ledger in *Particular Cases and Approximations*.
 
 A reader should therefore not look here for the $W$ and the $Z$. They are in the corner article, which is the Case-$2$ statement about the display. They are absent here for the reason they are absent in the quantum case: the category carries an abelian charge on one field, and the non-abelian carriers belong to the display.
 
@@ -243,13 +243,8 @@ Of the constants, $c$ is derived from the multiplicativity of the norm, $m$ is a
 
 ## Further Reading
 
-- [Classical Relativity: The Corner with No Quanta](../articles_internal/archives/Approximations/classical-relativity-the-corner-with-no-quanta.html). The same corner for the whole display: the forty-nine rows, the equations sector by sector, and the five refusals.
-- [Relativistic Quantum Theory: Nineteen Parameters to Four](../articles_internal/archives/Approximations/relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html). The neighbour one quadrant over, and the article this one is patterned on.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html). Why the cut is not on $\frac{1}{2\pi}$; the three rows; the criterion $\epsilon$; the partition that the limit removes.
-- [The Approximation Lattice](../articles_internal/archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). Case $2$ among the eight, and the rule that a truncation keeps the parameter count.
-- [The Discipline of a Limit](../articles_internal/archives/Approximations/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The four requirements, and the one this corner satisfies with $\alpha/\pi$.
 - [De-Gauging: Nineteen Parameters to Ten](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html). The specialisation this corner is not, and why the interaction survives here.
 - [The Light Cone as the Biquaternion Zero-Divisor Cone](the-light-cone-as-the-biquaternion-zero-divisor-cone.html). Why $c$ is derived and not assumed.
 - [The Null Four-Momentum](the-null-four-momentum.html). The cone marks masslessness; the mass term is added.
 - [Relativistic Mechanics from the Dirac Wave](relativistic-mechanics-from-the-dirac-wave.html). The relativistic side of the expansion carried out in full.
-- [The Classical Spinning Particle](../articles_internal/archives/Standard Model Approximations/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The BMT equation, and the Case-$5$ neighbouring object inside this category.

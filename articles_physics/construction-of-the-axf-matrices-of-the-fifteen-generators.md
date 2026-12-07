@@ -124,7 +124,7 @@ The doublet reading, three sentences, and then dropped. The same abstract genera
 
 ## Part II. The Fifteen of $\mathfrak{su}(4)$ in Three Steps
 
-The construction is the one of [Building the Two Bases of $\mathfrak{su}(4)$ from the Axis-Free Left and Right Matrices](../articles_internal/structures/structure-SU4-basis-construction.html), and it has three steps. Step 1 names the raw material; Step 2 makes the sixteen words and deletes the trace; Step 3 sums and subtracts the six pairs. Steps 1 and 2 are forced. Step 3 is one choice, and it is the choice that puts one plane in one array. The choice is not arbitrary even so: §*The Unique Property of the Physics Base* of that article proves the pair resolution is the only basis of the fifteen that a diagonal adjoint $M^2$ admits, with "one plane", "eigenline of the pair" and "diagonal mass matrix" three names for one condition.
+The construction is the one of Building the Two Bases of $\mathfrak{su}(4)$ from the Axis-Free Left and Right Matrices, and it has three steps. Step 1 names the raw material; Step 2 makes the sixteen words and deletes the trace; Step 3 sums and subtracts the six pairs. Steps 1 and 2 are forced. Step 3 is one choice, and it is the choice that puts one plane in one array. The choice is not arbitrary even so: §*The Unique Property of the Physics Base* of that article proves the pair resolution is the only basis of the fifteen that a diagonal adjoint $M^2$ admits, with "one plane", "eigenline of the pair" and "diagonal mass matrix" three names for one condition.
 
 ### Step 1. Eight Arrays, Two of Them the Identity
 
@@ -491,11 +491,8 @@ Every property in Part III is one number. Two cells or four; $2$, $12$ or $1$ un
 
 ## Further Reading
 
-- [Building the Two Bases of $\mathfrak{su}(4)$ from the Axis-Free Left and Right Matrices](../articles_internal/structures/structure-SU4-basis-construction.html). The three steps of Part II in full, with the word table and the theorem on why the physics base is the one a diagonal mass matrix forces.
-- [Two Bases of $\mathfrak{su}(4)$](../articles_internal/structures/structure-SU4-basis-comparison.html). The change of basis between the maths fifteen and the physics fifteen, in both directions, with the composition checked to the identity.
 - [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The mass matrix of Part III: the operator, the commutator lemma, the nine-dimensional kernel and the general vacuum, both bases, and the $8v^{2}$ artefact of the coherent arrays — which is $16v^{2}$ once the array's norm is divided out.
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html). The frame, the signed permutations and the ten properties.
-- [The Axis-Free Arrays of the Fifteen and the Six Halves](../articles_internal/the-axis-free-arrays-fifteen-generators-six-halves-and-a-cartan.html). The arrays of $L_{\vec e_a}$ and $R_{\vec e_a}$, their word support and the six relations.
 - [$M_4(\mathbb{C})$ Axis-Free Representation](../articles_maths/m4c-axis-free-representation.html) and [$M_2(\mathbb{C})$ Defining Representation](../articles_maths/m2c-defining-representation.html). The four-row and two-row frames.
 - [The Anti-Hermitian Derivations of $M_4(\mathbb{C})$ as $\mathfrak{su}(4)$](../articles_maths/the-anti-hermitian-derivations-of-m4c-as-su4.html). The fifteen in the operator basis, numbered $G_1$ to $G_{15}$.
 - [The Rotors of the Fifteen Generators](the-rotors-of-the-fifteen-generators.html). What each array does when exponentiated, and why no boost is in the group.

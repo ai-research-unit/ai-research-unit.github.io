@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Relativistic mechanics in biquaternion form rests on one element and one constraint — $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)$ with $\langle\tilde V_\Phi\rangle_{\natural}=-1$ — and its non-relativistic limit is a single rule: keep the excess of $\gamma$ (the Lorentz factor) to order $\beta^{2}$ in the temporal slot and drop it in the vector slot, which is exact to order $\beta^{2}$ with a leading error of order $\beta^{4}$.
+**Claim.** Relativistic mechanics in biquaternion form rests on one element and one constraint — $\tilde V_\Phi=\gamma(i\,e_t+\vec v)$ with $\langle\tilde V_\Phi\rangle_{\natural}=-1$ — and its non-relativistic limit is a single rule: keep the excess of $\gamma$ (the Lorentz factor) to order $\beta^{2}$ in the temporal slot and drop it in the vector slot, which is exact to order $\beta^{2}$ with a leading error of order $\beta^{4}$.
 
 ## The Load-Bearing Ideas
 
@@ -66,14 +66,14 @@ In rapidity $\theta_{\mathrm{rpd}}$: with $\gamma=\cosh\theta_{\mathrm{rpd}}$ an
 Let $\tilde X_\Phi=\digamma_{\mathrm{scl}}\tilde V_\Phi$ with $\digamma_{\mathrm{scl}}$ a real scale, the same for every state, and $\tilde X_{\Phi,1}=\digamma_{\mathrm{scl}}\tilde V_{\Phi,1}$; then
 
 $$
-\tilde X_\Phi=\digamma_{\mathrm{scl}}\gamma\bigl(ic\,e_t+\vec v\bigr),\qquad \langle\tilde X_\Phi\rangle_{\natural}=-\digamma_{\mathrm{scl}}^{2},\qquad \tilde X_\Phi-\tilde X_{\Phi,1}=\digamma_{\mathrm{scl}}\bigl(\tilde V_\Phi-\tilde V_{\Phi,1}\bigr) :
+\tilde X_\Phi=\digamma_{\mathrm{scl}}\gamma\bigl(i\,e_t+\vec v\bigr),\qquad \langle\tilde X_\Phi\rangle_{\natural}=-\digamma_{\mathrm{scl}}^{2},\qquad \tilde X_\Phi-\tilde X_{\Phi,1}=\digamma_{\mathrm{scl}}\bigl(\tilde V_\Phi-\tilde V_{\Phi,1}\bigr) :
 $$
 
 the norm scales as a square and the error as the first power, so the limit transfers by one multiplication and no member of the family needs its own expansion. That is why five elements form one table and not five derivations.
 
 | Element | $\digamma_{\mathrm{scl}}$ | Exact | Order $\beta^{2}$ | Next term |
 |---|---|---|---|---|
-| $\tilde V_\Phi$ | $1$ | $\gamma(ic\,e_t+\vec v)$ | $i\bigl(1+\frac{\beta^{2}}{2}\bigr)e_t+\vec v$ | $\frac{3}{8}ic\,\beta^{4}e_t+\frac{\beta^{2}}{2}\vec v$ |
+| $\tilde V_\Phi$ | $1$ | $\gamma(i\,e_t+\vec v)$ | $i\bigl(1+\frac{\beta^{2}}{2}\bigr)e_t+\vec v$ | $\frac{3}{8}ic\,\beta^{4}e_t+\frac{\beta^{2}}{2}\vec v$ |
 | $\tilde P_\Phi$ | $m$ | $iE\,e_t+\vec p$ | $im\bigl(1+\frac{\beta^{2}}{2}\bigr)e_t+m\vec v$ | $\frac{3}{8}imc\,\beta^{4}e_t+\frac{\beta^{2}}{2}m\vec v$ |
 | $\tilde J_\Phi$ | $\rho_0$ | $ic\rho\,e_t+\vec j$ | $i\rho_0\bigl(1+\frac{\beta^{2}}{2}\bigr)e_t+\rho_0\vec v$ | $\frac{3}{8}i\rho_0\beta^{4}e_t+\frac{\beta^{2}}{2}\rho_0\vec v$ |
 | $\tilde A_\Phi$ | $a'_{t,0}$ | $ia'_te_t+\vec A$ | $ia'_{t,0}\bigl(1+\frac{\beta^{2}}{2}\bigr)e_t+a'_{t,0}\vec v$ | $\frac{3}{8}ia'_{t,0}\beta^{4}e_t+\frac{\beta^{2}}{2}a'_{t,0}\vec v$ |
@@ -85,7 +85,7 @@ Here $\vec\beta=\vec v$, $E=\gamma m$, $\vec p=\gamma m\vec v$, $\rho$ is the ch
 The $\tilde P_\Phi$ row gives
 
 $$
-E=mc^{2}\Bigl(1+\frac{\beta^{2}}{2}\Bigr),\qquad \vec p=m\vec v,\qquad \mathcal{E}:=E-m=\frac{1}{2}mv^{2},
+E=m\Bigl(1+\frac{\beta^{2}}{2}\Bigr),\qquad \vec p=m\vec v,\qquad \mathcal{E}:=E-m=\frac{1}{2}mv^{2},
 $$
 
 and the three are one statement: the kinetic energy is the leading correction of the temporal slot, the momentum is the vector slot with the scale attached, and the two agree because $\frac{p^{2}}{2m}=\frac12m\vec v^{\,2}=\mathcal{E}$ holds *exactly* in the truncated scheme. That consistency is the warrant for truncating the slots differently: any other split breaks the equality between the kinetic energy and $p^{2}/2m$.
@@ -124,10 +124,10 @@ The identities — the difference of squares, the two ratios $\frac{\gamma+1}{2\
 
 ## Five-Sentence Summary
 
-1. The kinematic content is one element and one constraint, $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)\in\mathbb{B}_\Phi$ with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, frame-independent and conserved because the norm is multiplicative and a boost is a rotor conjugation.
+1. The kinematic content is one element and one constraint, $\tilde V_\Phi=\gamma(i\,e_t+\vec v)\in\mathbb{B}_\Phi$ with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, frame-independent and conserved because the norm is multiplicative and a boost is a rotor conjugation.
 2. The parameter is the exact ratio $\beta=v$, and the excess $\varepsilon=\gamma-1$ obeys $(1+\varepsilon)^{2}\beta^{2}=\varepsilon(2+\varepsilon)$, with series $\frac{\beta^{2}}{2}+\frac{3\beta^{4}}{8}+\frac{5\beta^{6}}{16}+\cdots$.
 3. The limit is one rule — keep the excess to order $\beta^{2}$ in the temporal slot and drop it in the vector slot — giving $\tilde V_{\Phi,1}=ic(1+\frac{\beta^{2}}{2})e_t+\vec v$, exact to order $\beta^{2}$ with leading error of order $\beta^{4}$, and $\frac{\gamma+1}{2\gamma^{2}}=1-\frac34\beta^{2}+\cdots$ against $\frac1\gamma=1-\frac12\beta^{2}+\cdots$.
-4. The scale attaches once, so every element of the family truncates by one multiplication, giving $E=mc^{2}+\frac12mv^{2}$, $\vec p=m\vec v$, $\mathcal{E}=p^{2}/2m$, and the same statements in charge density and in the potential of one charge.
+4. The scale attaches once, so every element of the family truncates by one multiplication, giving $E=m+\frac12mv^{2}$, $\vec p=m\vec v$, $\mathcal{E}=p^{2}/2m$, and the same statements in charge density and in the potential of one charge.
 5. A wave equation takes one more step, applying a derivative to the field, and that step is not part of the limit.
 
 ## One-Sentence Version

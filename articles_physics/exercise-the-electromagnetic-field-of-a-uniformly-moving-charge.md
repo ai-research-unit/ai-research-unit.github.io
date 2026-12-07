@@ -23,7 +23,7 @@ $$
 \qquad
 D = R\kappa,
 $$
-the Liénard–Wiechert potential is $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\tilde{V}_{\Phi}$ with $\tilde{V}_{\Phi} = ic\,e_t + \vec v(t'_{\mathrm{ret}})$. The field splits exactly into a velocity part and an acceleration part, and for the velocity part the parent's closed component formula is
+the Liénard–Wiechert potential is $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\tilde{V}_{\Phi}$ with $\tilde{V}_{\Phi} = i\,e_t + \vec v(t'_{\mathrm{ret}})$. The field splits exactly into a velocity part and an acceleration part, and for the velocity part the parent's closed component formula is
 $$
 \vec E_v = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\left(\vec u_R-\vec\beta\right)}{\kappa^3 R^2},
 \qquad
@@ -41,7 +41,7 @@ $$
 \qquad
 \tanh\theta_{\mathrm{rpd},b} = v_b,
 $$
-**carries the laboratory to the frame moving with $+\vec v_b$**: applied to the rest four-velocity it produces velocity $-\vec v_b$, i.e. $\tilde U_{\vec v_b}(ic\,e_t)\tilde U_{\vec v_b}^{*}$ has velocity $-\vec v_b$. This is the convention fixed by the boosting and two-body exercises of the relativity series and used by the parent. The field strength is rank two, and under this rotor it transforms by the **similarity** $\tilde{F}_2 = \tilde U^{\natural}_{\vec v_b}\tilde{F}\tilde U_{\vec v_b}$, not by the four-vector rotor conjugation $\tilde U_{\mathrm{lor}}\tilde{F}\tilde U_{\mathrm{lor}}{}^{*}$, where $\tilde U_{\mathrm{lor}}$ is a general Lorentz rotor; that is the parent's Problem 5 and we use its result.
+**carries the laboratory to the frame moving with $+\vec v_b$**: applied to the rest four-velocity it produces velocity $-\vec v_b$, i.e. $\tilde U_{\vec v_b}(i\,e_t)\tilde U_{\vec v_b}^{*}$ has velocity $-\vec v_b$. This is the convention fixed by the boosting and two-body exercises of the relativity series and used by the parent. The field strength is rank two, and under this rotor it transforms by the **similarity** $\tilde{F}_2 = \tilde U^{\natural}_{\vec v_b}\tilde{F}\tilde U_{\vec v_b}$, not by the four-vector rotor conjugation $\tilde U_{\mathrm{lor}}\tilde{F}\tilde U_{\mathrm{lor}}{}^{*}$, where $\tilde U_{\mathrm{lor}}$ is a general Lorentz rotor; that is the parent's Problem 5 and we use its result.
 
 **New notation for this exercise.** Since the uniform case is naturally organized around the charge's *present* position, write the **present separation**
 $$
@@ -64,7 +64,7 @@ $$
 \vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\,\vec d}{\left(d_\parallel^2 + (1-\beta^2)\,d_\perp^2\right)^{3/2}}
 = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\,\vec d}{\left(d_\parallel^2 + d_\perp^2/\gamma^2\right)^{3/2}},
 \qquad
-\vec B = \frac{1}{c^2}\,\vec v\times\vec E,
+\vec B = \vec v\times\vec E,
 $$
 with $\gamma = (1-\beta^2)^{-1/2}$. The electric field is radial *from the present position*, falls as $1/d^2$ at fixed direction, and is anisotropic: enhanced by $\gamma$ in the plane transverse to the motion and suppressed by $1/\gamma^2$ along it. Surfaces of constant $D$ — hence of constant scalar potential — are oblate spheroids flattened along the direction of motion, which is the "Heaviside ellipsoid" of the title.
 
@@ -153,7 +153,7 @@ the emission event is $2.13$ away from the present position while the field poin
 $$
 \vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\,\vec d}{D^3},
 \qquad
-\vec B = \frac{1}{c^2}\,\vec v\times\vec E,
+\vec B = \vec v\times\vec E,
 $$
 and note that $\vec E\parallel\vec d$. (b) Show that the field falls as $1/d^2$ at fixed direction and identify the Heaviside ellipsoid. (c) Confirm that the acceleration field vanishes identically and that the field is of electric type, not null.
 
@@ -167,7 +167,7 @@ so $\vec E$ is **parallel to the present separation** $\vec d$: the field points
 $$
 \vec u_R\times\vec E = \frac{\vec d}{R}\times\vec E + \vec\beta\times\vec E = \vec\beta\times\vec E,
 $$
-because $\vec E\parallel\vec d$, and hence $\vec B = \frac{1}{c}\vec u_R\times\vec E = \frac{1}{c}\vec\beta\times\vec E = \frac{1}{c^2}\vec v\times\vec E$. It follows that $\vec B\perp\vec E$ for every configuration.
+because $\vec E\parallel\vec d$, and hence $\vec B = \frac{1}{c}\vec u_R\times\vec E = \frac{1}{c}\vec\beta\times\vec E = \vec v\times\vec E$. It follows that $\vec B\perp\vec E$ for every configuration.
 
 **Solution (b).** At a fixed direction $\vec u_d$ one has $D = d\sqrt{\cos^2\theta + \sin^2\theta/\gamma^2}$, where $\theta$ is the angle between $\vec d$ and $\vec v$, so $D\propto d$ and
 $$
@@ -179,7 +179,7 @@ d_\parallel^2 + \frac{d_\perp^2}{\gamma^2} = D_0^2 ,
 $$
 ellipsoids of revolution about the velocity axis, with $D_0$ the constant value of $D$ on the surface: semiaxis $D_0$ along the motion and $\gamma D_0$ transverse to it, flattened along the direction of motion, the **Heaviside ellipsoid**. The same flattening is visible in the field: it is enhanced in the transverse plane and suppressed along the motion, as Problem 4 makes quantitative.
 
-**Solution (c).** Since $d\vec\beta/dt'_{\mathrm{ret}} = 0$ identically, the parent's acceleration field $\vec E_a$, which is linear in $d\vec\beta/dt'_{\mathrm{ret}}$, vanishes at every event; the uniform field is entirely the velocity field. With $\vec B = \frac{1}{c^2}\vec v\times\vec E$ one has $\vec E\perp\vec B$ and, using $\vec u_R\cdot\vec E = \frac{ϙ}{4\pi\epsilon}\frac{1-\beta^2}{D^2}$ (from Problem 1(c) and the parent),
+**Solution (c).** Since $d\vec\beta/dt'_{\mathrm{ret}} = 0$ identically, the parent's acceleration field $\vec E_a$, which is linear in $d\vec\beta/dt'_{\mathrm{ret}}$, vanishes at every event; the uniform field is entirely the velocity field. With $\vec B = \vec v\times\vec E$ one has $\vec E\perp\vec B$ and, using $\vec u_R\cdot\vec E = \frac{ϙ}{4\pi\epsilon}\frac{1-\beta^2}{D^2}$ (from Problem 1(c) and the parent),
 $$
 I_1 = \vec E^2 - c^2\vec B^2 = \left(\vec u_R\cdot\vec E\right)^2
 = \left(\frac{ϙ}{4\pi\epsilon}\,\frac{1-\beta^2}{D^2}\right)^{\!2} > 0,
@@ -198,7 +198,7 @@ The field is of electric type with a nonzero longitudinal component and is **not
 $$
 \vec E \to \frac{ϙ}{4\pi\epsilon}\,\frac{\vec d}{d^3} = \frac{ϙ}{4\pi\epsilon}\,\frac{\vec u_d}{d^2},
 \qquad
-\vec B = \frac{1}{c^2}\vec v\times\vec E \to 0 .
+\vec B = \vec v\times\vec E \to 0 .
 $$
 This is Coulomb's law, radial from the charge, and the magnetic field vanishes as $\beta$. The retarded position converges to the present one as well: from the quadratic, as $\beta\to0$ the negative root tends to $-d$ and the physical root to $+d$, so $R\to d$; equivalently $\vec u_R = \vec d/R+\vec\beta\to\vec u_d$, and the offset $\beta R$ vanishes. The distinction between the two positions is a relativistic effect of order $\beta$.
 
@@ -241,7 +241,7 @@ The field is therefore concentrated into a **pancake** of angular half-width $\s
 
 **Solution (b).** Since $\vec E\parallel\vec d$ for every $\beta$, at a *fixed direction* $\theta$ the longitudinal fraction of the field is $\cos\theta$ and the transverse fraction is $\sin\theta$, both independent of $\gamma$. So it is **not** true that $\vec E$ is transverse at every fixed direction: on the axis it is purely longitudinal, and at $45^\circ$ its two components are equal, however large $\gamma$ is. The correct statements are the following two, and they are exact.
 
-- In the **transverse plane** $d_\parallel=0$, one has $\vec E\parallel\vec d_\perp\perp\vec v$ and $\vec B = \frac{1}{c^2}\vec v\times\vec E$ perpendicular to both, so both fields are purely transverse there, with
+- In the **transverse plane** $d_\parallel=0$, one has $\vec E\parallel\vec d_\perp\perp\vec v$ and $\vec B = \vec v\times\vec E$ perpendicular to both, so both fields are purely transverse there, with
 $$
 |\vec E| = \frac{\gamma\,ϙ}{4\pi\epsilon\,d_\perp^2}.
 $$
@@ -274,7 +274,7 @@ $$
 \qquad
 \tanh\theta_{\mathrm{rpd},b} = v_b,
 $$
-**carries the laboratory to the frame moving with $+\vec v_b$**. On the rest four-velocity $\tilde{V}_{\Phi,0} = ic\,e_t$, using $\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$ (a pure boost is Hermitian),
+**carries the laboratory to the frame moving with $+\vec v_b$**. On the rest four-velocity $\tilde{V}_{\Phi,0} = i\,e_t$, using $\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$ (a pure boost is Hermitian),
 $$
 \tilde U_{\vec v_b}\,\tilde{V}_{\Phi,0}\,\tilde U_{\vec v_b}^{*}
 = ic\,\tilde U_{\vec v_b}^2
@@ -316,7 +316,7 @@ $$
 = \frac{ϙ}{4\pi\epsilon}\,\frac{\gamma\,\vec d}{\gamma^3 D^3}
 = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\,\vec d}{D^3},
 $$
-which is exactly the closed form of Problem 2. The magnetic field carried back by the boost is $\vec B = \frac{1}{c^2}\vec v\times\vec E$.
+which is exactly the closed form of Problem 2. The magnetic field carried back by the boost is $\vec B = \vec v\times\vec E$.
 
 **Solution (c).** Because the charge's rest frame is inertial for *all* time when the motion is strictly uniform, the rest-frame field is the static Coulomb field at every event, with no acceleration correction; the boost is therefore exact, not a near-zone or low-velocity approximation. This is why the uniform case is the solvable one: the general Liénard–Wiechert field of an accelerated charge is not a boost of any static field, but here the boost is global and the whole field follows from it.
 
@@ -338,7 +338,7 @@ $$
 $$
 The scalar factor $\Lambda$ runs from $1/\gamma^2$ along the motion to $\gamma$ in the transverse plane, so the present-position Coulomb formula fails by an anisotropic factor that is not a small correction at relativistic speeds. Nor is the retarded-position Coulomb formula correct: $\vec E_{\mathrm{ret},C} = \frac{ϙ}{4\pi\epsilon}\vec u_R/R^2$ points along $\vec u_R$, not along $\vec d$, and its magnitude differs as well. The correct statement is the exact one of Problem 2: the field is radial *from the present position* with the Heaviside magnitude; neither the retarded nor the present position alone determines it.
 
-**Solution (c).** With $\vec B = \frac{1}{c^2}\vec v\times\vec E$ one has $\vec E\perp\vec B$ and
+**Solution (c).** With $\vec B = \vec v\times\vec E$ one has $\vec E\perp\vec B$ and
 $$
 I_1 = \vec E^2 - c^2\vec B^2 = \left(\vec u_R\cdot\vec E\right)^2
 = \left(\frac{ϙ}{4\pi\epsilon}\,\frac{1-\beta^2}{D^2}\right)^{\!2} > 0,
@@ -400,7 +400,7 @@ $$
 \boxed{\;
 \vec E = \frac{ϙ}{4\pi\epsilon}\,\frac{(1-\beta^2)\,\vec d}{\left(d_\parallel^2+d_\perp^2/\gamma^2\right)^{3/2}},
 \qquad
-\vec B = \frac{1}{c^2}\,\vec v\times\vec E\;},
+\vec B = \vec v\times\vec E\;},
 $$
 which is radial from the *present* position, falls as $1/d^2$ at fixed direction, and is flattened along the motion. The acceleration field vanishes identically, so the field is of electric type and not null: $I_1 = \left(\frac{ϙ}{4\pi\epsilon}\frac{1-\beta^2}{D^2}\right)^2>0$, $I_2=0$, $\langle\tilde{F}\rangle_{\natural}=-\epsilon I_1\neq0$, $\tilde{F}^2=\epsilon I_1\neq0$; it is never a zero divisor and never radiation.
 

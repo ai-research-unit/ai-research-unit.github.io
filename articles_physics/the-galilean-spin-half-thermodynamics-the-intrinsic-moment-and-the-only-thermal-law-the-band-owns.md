@@ -77,5 +77,4 @@ The Galilean intrinsic-moment band owns the smallest thermal object in the block
 ## Further Reading
 
 - [Curie's Law for the Bloch Radius](curies-law-for-the-bloch-radius-expansion-error-and-saturation.html). The whole two-level curve, which is the average this band cannot take.
-- [The Classical Spin-Half Thermodynamics](../articles_internal/archives/Standard Model Approximations/the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html). The relativistic rung, with the same split.
 - [The Non-Relativistic Non-Quantum Approximation](../physics.html). The band and its intrinsic-magnetism slot.

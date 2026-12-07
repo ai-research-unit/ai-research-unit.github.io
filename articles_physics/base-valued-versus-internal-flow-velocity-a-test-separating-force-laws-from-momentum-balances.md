@@ -206,5 +206,4 @@ The test is falsifiable in both directions and the article says how. An internal
 - [The Spare Derivative in the Polar Chart](the-spare-derivative-in-the-polar-chart.html), S4, which manufactures the acceleration slot that this article then sorts.
 - [The Primordial Force Law and the Two Wong Terms](the-primordial-force-law-and-the-two-wong-terms.html), the four differences, of which the velocity's provenance is the deepest.
 - [Criterion for a Fluid Equation](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), the six slots and the rank test, and the ladder table where the verdicts are recorded side by side.
-- [The Spin-One Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-one-fluid.html) and [The Spin-Half Fluid of the Biquaternion Dirac Field](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-of-the-biquaternion-dirac-field.html), the frame rungs whose velocity is a direction and whose verdict is a law.
 - [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html), the base the test is stated on.

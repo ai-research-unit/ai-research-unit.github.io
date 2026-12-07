@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-[The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html) reads the wave equation and names a density, a velocity and a quantum potential. [The Lagrangian and the Schrödinger Equation in Polar Variables](../articles_internal/archives/Standard Model Approximations/the-lagrangian-and-the-schrodinger-equation-in-polar-variables.html) substitutes the polar word into the action and reports the flow. Neither writes the fluid's equations as the variations of a functional.
+[The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html) reads the wave equation and names a density, a velocity and a quantum potential. The Lagrangian and the Schrödinger Equation in Polar Variables substitutes the polar word into the action and reports the flow. Neither writes the fluid's equations as the variations of a functional.
 
 This article does. It varies the polar action in the eight parameters of the word and reads the result as fluid equations. The phase's variation is the continuity equation. The scale's variation is the guidance equation, with the quantum potential. The four frame variations are the transport of the boost axis and of the rotor, and the fluid neither needs them nor carries them.
 

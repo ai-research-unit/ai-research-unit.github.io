@@ -149,7 +149,6 @@ The trace stays zero because the stress of a self-dual configuration vanishes id
 
 - [The Self-Dual Field Equations Above $M_{\mathrm{VR}}$](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html). The solution this gas is made of.
 - [The Large-Coupling Action Above $M_{\mathrm{VR}}$](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html). The weight and the prefactor.
-- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html). The corner and its three absences.
 - [The $\mathrm{SU}(4)$ Fluid Equations](su4-fluid-equations-from-the-primordial-action.html). Where $\theta_{4}$ is the helicity's coefficient.
 - [The Tree-Level Fluid Above $M_{\mathrm{VR}}$](the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html). The other corner's zero stratification.
 - [The Primordial Vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). The trace's classical zero and its quantum source.

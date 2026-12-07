@@ -97,6 +97,4 @@ The non-quantum scalar has a classical Green's function and a constrained eikona
 ## Further Reading
 
 - [The Klein--Gordon Equation in the Non-Quantum Limit](the-klein-gordon-equation-in-the-non-quantum-limit.html). The equation and the constrained theory.
-- [The Lagrangian and the Klein--Gordon Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html). The action and the constraint.
-- [The Central Scalar Field](../articles_internal/archives/Standard Model Approximations/the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre.html). The classical field with a source.
 - [Standard Model: the approximations](../physics.html). The classical limit, where this article stands in the ladder.

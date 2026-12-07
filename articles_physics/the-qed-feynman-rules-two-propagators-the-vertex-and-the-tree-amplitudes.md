@@ -288,7 +288,7 @@ $$
 $$
 
 multiplied for a spin-$\tfrac12$ electron by the Mott factor $1-v^{2}\sin^{2}(\theta/2)$.
-[Coulomb Scattering and Rutherford's Formula](../articles_internal/archives/Standard Model Approximations/coulomb-scattering-and-rutherfords-formula-in-biquaternionic-form.html)
+Coulomb Scattering and Rutherford's Formula
 carries the limit.
 
 **Pair annihilation**, $e^{+}e^{-}\to\gamma\gamma$. The $t$- and $u$-channel fermion exchange, the crossing of Compton.
@@ -388,7 +388,6 @@ pattern with one more diagram, one sign or one polarisation sum.
 - [Thomson and Compton Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html). The polarisation algebra of the Compton amplitude.
 - [Bhabha Scattering](crossing-one-amplitude-four-processes-and-the-continuation-that-relates-them.html). The $s$–$t$ pair.
 - [Møller Scattering](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html). The identical-fermion sign.
-- [Coulomb Scattering and Rutherford's Formula](../articles_internal/archives/Standard Model Approximations/coulomb-scattering-and-rutherfords-formula-in-biquaternionic-form.html). The static limit.
 - [Scalar Electrodynamics at Tree Level](the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html). The second and third vertices.
 - [The Feynman Rules and the Diagram Expansion](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html). The general rules.
 - [The Chain of Electrodynamics](the-chain-of-electrodynamics-the-propagators-the-generating-functional-and-the-cross-section.html). The ladder these rules stand on.

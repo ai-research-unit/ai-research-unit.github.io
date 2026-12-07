@@ -19,7 +19,7 @@ Two statements, and the second is the rung's mark. The Proca chart is a density 
 
 **The scope.** A free real massive vector field, four components, one constraint, no charge, no spin transport. The band's thermal slot is [the classical spin-one thermodynamics](the-classical-spin-one-thermodynamics-a-stress-without-a-state.html), and this article supplies the stress it uses.
 
-**Position.** The band's fluid slot, the non-quantum companion of [the Proca polar fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/spin-one-fluid-equations-from-the-proca-polar-action.html) and the vector member of the three non-quantum fluids.
+**Position.** The band's fluid slot, the non-quantum companion of the Proca polar fluid and the vector member of the three non-quantum fluids.
 
 ## The Chart
 
@@ -176,7 +176,4 @@ The third polarisation is a constraint and the non-quantum limit is patchwise. T
 
 ## Further Reading
 
-- [Spin-One Fluid Equations from the Proca Polar Action](../articles_internal/archives/Relativistic%20Quantum%20Theory/spin-one-fluid-equations-from-the-proca-polar-action.html). The quantum companion, whose equations these are.
-- [The Proca Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-proca-equation-in-the-non-quantum-limit.html). The patchwise limit and the constraint.
 - [The Classical Spin-One Thermodynamics](the-classical-spin-one-thermodynamics-a-stress-without-a-state.html). The thermal slot that uses this stress.
-- [The Spin-One Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-one-fluid.html). The equation route to the same equations.

@@ -162,7 +162,7 @@ $$
 \tilde\nabla_{\Phi}(\tilde\nabla_{\Phi})^{\natural}=\Box_{\Phi}=\Delta_{\Phi}-\frac{\partial^{2}}{\partial {r'_t}^{2}},
 $$
 
-with $\nu_m=mc$ ([The Klein–Gordon Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-form.html)). Since $\Box_{\Phi}$ is central and scalar, the one equation is the same equation for each of the four coefficients, and no coefficient is mixed with another. The second order is a product of two first-order operators, not a postulate about the wave equation.
+with $\nu_m=mc$ (The Klein–Gordon Equation in Biquaternionic Form). Since $\Box_{\Phi}$ is central and scalar, the one equation is the same equation for each of the four coefficients, and no coefficient is mixed with another. The second order is a product of two first-order operators, not a postulate about the wave equation.
 
 The two equations of this section are one equation in two regimes. The Schrödinger equation is first order in $r'_t$ and singles out one branch; the Klein–Gordon equation is second order and keeps both branches, which is why the negative-frequency sector exists at all and why the hole theory of §*Antimatter* has something to talk about.
 
@@ -174,7 +174,7 @@ $$
 \tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
 $$
 
-a scale, a central phase, a boost and a spatial rotor ([The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html)). The derivative of the word separates into four brackets with no remainder, and in the scalar case the four collapse to two: a continuity equation for the density and a Hamilton–Jacobi equation with a quantum potential. That pair is Madelung's, and its relativistic form is the spin-zero case of Takabayasi's fluid physics ([The Klein–Gordon Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-polar-variables.html)).
+a scale, a central phase, a boost and a spatial rotor ([The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html)). The derivative of the word separates into four brackets with no remainder, and in the scalar case the four collapse to two: a continuity equation for the density and a Hamilton–Jacobi equation with a quantum potential. That pair is Madelung's, and its relativistic form is the spin-zero case of Takabayasi's fluid physics (The Klein–Gordon Equation in Biquaternionic Polar Variables).
 
 The scalar pair closes because there is nothing else to close. A scalar field has no frame to vary: its word is a scale and an angle, so its derivative has two brackets and the equation relates them. The Dirac field has four factors, and the four brackets are the subject of the next section.
 
@@ -192,7 +192,7 @@ $$
 (\tilde\nabla_{\Phi})^{\natural}\tilde\Xi_{L}=2\pi\nu_m\tilde\Xi_{R},
 $$
 
-as the corpus writes it ([The Dirac Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html)). The derivative multiplies on the left, and a product takes the value — the side — of its right factor, so a left multiplier keeps the value of what it multiplies. The derivative therefore cannot carry one part of the field into the other, and read as two equations for two independent fields the pair forces both to vanish. The catalogue records the reason as obstruction O22: multiplication is chirality-blind ([What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html)).
+as the corpus writes it (The Dirac Equation in Biquaternionic Form). The derivative multiplies on the left, and a product takes the value — the side — of its right factor, so a left multiplier keeps the value of what it multiplies. The derivative therefore cannot carry one part of the field into the other, and read as two equations for two independent fields the pair forces both to vanish. The catalogue records the reason as obstruction O22: multiplication is chirality-blind ([What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html)).
 
 The pair is a factorisation of one equation, and the Dirac article draws the consequence. In momentum space the second part is the first multiplied on the left, $\tilde\Xi_{L}=(i/\nu_m)\tilde\Upsilon_{\Phi}\tilde\Xi_{R}$, and the product of the operator with its conjugate returns the wave operator. The two letters name the two factors of one equation.
 
@@ -259,7 +259,7 @@ $$
 \omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath},
 $$
 
-which is the antisymmetrised gradient of the frame element and vanishes exactly where the frame is constant ([The Spin-Half Fluid of the Biquaternion Dirac Field](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-of-the-biquaternion-dirac-field.html)). A spatially varying rapidity is enough to make it nonzero.
+which is the antisymmetrised gradient of the frame element and vanishes exactly where the frame is constant (The Spin-Half Fluid of the Biquaternion Dirac Field). A spatially varying rapidity is enough to make it nonzero.
 
 The frozen-frame sector is therefore the scalar sector: freeze the frame and the flow becomes a gradient flow, which is the Madelung flow of §*The polar word and the Madelung pair*. The Dirac field leaves that sector as soon as its rapidity or its axis varies, and the vorticity measures how far.
 
@@ -269,7 +269,7 @@ $$
 \oint\vec v\cdot d\vec l=\frac{1}{\nu_m}n,
 $$
 
-with $n$ the degree of the phase map, independent of the loop's shape ([The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html)). The charge is an object of the algebra because it is the winding of the field into the central unit circle, and the phase is only a coordinate on that circle.
+with $n$ the degree of the phase map, independent of the loop's shape (The Nodal Set and Quantized Circulation). The charge is an object of the algebra because it is the winding of the field into the central unit circle, and the phase is only a coordinate on that circle.
 
 ## The Spin-Half Fluid, and the Convergence
 
@@ -454,13 +454,7 @@ The corpus articles, in the order in which this article uses them:
 - [The Lorentz Group as Biquaternion Norm Automorphisms](the-lorentz-group-as-biquaternion-norm-automorphisms.html). The group forced by the norm.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html). The one equation and its four types.
 - [The Schrödinger Equation in Biquaternionic Form](the-schrodinger-equation-in-biquaternionic-form.html). The two writings of the dynamics.
-- [The Klein–Gordon Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-form.html). The wave operator as a product.
-- [The Dirac Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html). The chiral pair, the factorisation reading, and the constructions the equation does not need.
-- [The Dirac Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-polar-variables.html). The word, the four brackets, the current, the spin, and the domain.
-- [The Spin-Half Fluid of the Biquaternion Dirac Field](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-of-the-biquaternion-dirac-field.html). The vorticity, the frozen-frame sector, and the fluid reading.
 - [The Gordon Decomposition of the Dirac Current in Biquaternionic Form](the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart.html). The convection and spin parts, and $g=2$.
-- [The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html). The cone, the phase winding, and the quantum of circulation.
-- [The Klein–Gordon Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-polar-variables.html). The Madelung pair and its relativistic form.
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused). The direction an array display writes, and the axis-free display.
 - [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html). $\mathrm{SU}(2)$ from the vector units, and why the strong group is outside.
 - [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html). Imaginary time as a coordinate.

@@ -13,7 +13,7 @@ articles that derive them.
 **Why a short article.** Because the derivation is generic. The variation of a curvature square is
 [The Yang–Mills Equation in Biquaternionic Form](the-yang-mills-equation-in-biquaternionic-form.html), and the
 variation of a covariant Dirac term is
-[The Dirac Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html); this category's
+The Dirac Equation in Biquaternionic Form; this category's
 contribution is the colour index on the source and the statement of what that index does to the conservation law.
 
 **The one-line statement.** $D_{\jmath} G_{a,\imath\jmath}=g_sj_{a,\imath}$, with $j$ built from the triplet, and the
@@ -329,7 +329,6 @@ constants. Nothing is added to the parent's equation, and nothing about confinem
 ## Further Reading
 
 - [The Yang–Mills Equation in Biquaternionic Form](the-yang-mills-equation-in-biquaternionic-form.html) — the variation, in full, for a general group.
-- [The Dirac Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html) — the matter equation before the colour index is attached.
 - [The Field Equations of the Standard Model](the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields.html) — the parent's system, of which these three lines are the colour block.
 - [The Hamiltonian and the Constraints of Electrodynamics](the-hamiltonian-and-the-constraints-of-electrodynamics-gauss-law-as-a-first-class-constraint.html) — the constraint analysis where the algebra is trivial.
 - [The Density and the Action of QCD](the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html) — the action these equations vary.

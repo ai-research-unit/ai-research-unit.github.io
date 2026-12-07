@@ -71,7 +71,7 @@ which is the Korteweg form: a traceless-in-the-fluid-frame stress built from two
 
 Three properties of that identification, and each is worth stating.
 
-It is the first entry of the tower the fluid can feel, and the corner's four examples cannot be felt at all. The Pauli term and $\bar\xi\xi\operatorname{tr}\Xi^{2}$ touch the fermions, $(\bar\xi\xi)^{2}$ touches the potential's shape through the fermion determinant, and $\operatorname{tr}F^{3}$ touches the vorticity at third order; only a two-gradient operator changes the label's equation as a fluid equation — and [the corner](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html)'s list is illustrative, so the two-gradient scalar is the tower's entry the corner does not print.
+It is the first entry of the tower the fluid can feel, and the corner's four examples cannot be felt at all. The Pauli term and $\bar\xi\xi\operatorname{tr}\Xi^{2}$ touch the fermions, $(\bar\xi\xi)^{2}$ touches the potential's shape through the fermion determinant, and $\operatorname{tr}F^{3}$ touches the vorticity at third order; only a two-gradient operator changes the label's equation as a fluid equation — and the corner's list is illustrative, so the two-gradient scalar is the tower's entry the corner does not print.
 
 Its coefficient is $1/\Lambda^{2}$, so the stress is small where the density varies slowly. For a variation of scale $L$ the stress is $\kappa\rho/(\Lambda^{2}L^{2})$ against a pressure $\sim\rho m^{2}$, **so the ratio is $1/(\Lambda L)^{2}$** — the fluid's own version of the truncation's error.
 

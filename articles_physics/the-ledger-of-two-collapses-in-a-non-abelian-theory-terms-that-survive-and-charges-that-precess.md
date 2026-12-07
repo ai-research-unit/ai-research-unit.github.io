@@ -180,4 +180,3 @@ charge is a fixed label. The last refusal is the whole non-abelian content of th
 - [Static Chromo–Coulomb](../articles_physics/static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first.html). The solution the ledger's first term produces.
 - [Colour–Coulomb](../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html). The one-collapse version.
 - [The Angle the Classical Limit Cannot See](../articles_physics/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop.html). The $\theta$ term and the first collapse.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 3's origin slot.

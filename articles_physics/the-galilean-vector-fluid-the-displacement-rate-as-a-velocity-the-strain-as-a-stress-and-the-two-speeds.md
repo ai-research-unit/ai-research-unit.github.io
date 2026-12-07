@@ -198,5 +198,4 @@ The shear modulus is the boundary. A fluid has $\mu=0$ and one sound speed; the 
 ## Further Reading
 
 - [The Elastic Displacement Field in a Classical Solid](the-elastic-displacement-field-in-a-classical-solid-three-polarizations-at-two-speeds.html). The field and the two speeds.
-- [The Spin-One Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-one-fluid.html). The same triad read as a velocity field.
 - [The Galilean Spin-One Thermodynamics](the-galilean-spin-one-thermodynamics-kinematics-that-enters-no-gibbs-relation.html). The thermal slot this stress does not close.

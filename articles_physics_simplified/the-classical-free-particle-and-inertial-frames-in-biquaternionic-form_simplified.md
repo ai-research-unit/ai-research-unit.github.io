@@ -15,7 +15,7 @@ The four-position is $\tilde R_\Phi(r_t')=ir_t'e_t+r_x\vec e_x+r_y\vec e_y+r_z\v
 
 ### 2. Four-velocity and four-momentum are normalized by the norm
 
-Proper time is $d\tau=dr_t'/\gamma$ with $\gamma=1/\sqrt{1-\vec v^{2}}$ and $\vec v=d\vec r/dr_t'$; the four-velocity is $\tilde V_\Phi=d\tilde R_\Phi/d\tau=\gamma(ice_t+\vec v)=ic\gamma e_t+\gamma\vec v$, again in the material sector. Its norm is fixed: $\tilde V_\Phi\tilde V_\Phi^{\natural}=\gamma^{2}(-c^{2}+\vec v^{2})=-c^{2}$ — a constraint selecting physical four-velocities, not an identity. The four-momentum is $\tilde P_\Phi=m\tilde V_\Phi=i\frac Ec e_t+\vec p$ with $E=\gamma mc^{2}$ and $\vec p=\gamma m\vec v$, and its norm is the mass-shell relation $\tilde P_\Phi\tilde P_\Phi^{\natural}=m^{2}\tilde V_\Phi\tilde V_\Phi^{\natural}=-m^{2}c^{2}$.
+Proper time is $d\tau=dr_t'/\gamma$ with $\gamma=1/\sqrt{1-\vec v^{2}}$ and $\vec v=d\vec r/dr_t'$; the four-velocity is $\tilde V_\Phi=d\tilde R_\Phi/d\tau=\gamma(i e_t+\vec v)=i\gamma e_t+\gamma\vec v$, again in the material sector. Its norm is fixed: $\tilde V_\Phi\tilde V_\Phi^{\natural}=\gamma^{2}(-1+\vec v^{2})=-1$ — a constraint selecting physical four-velocities, not an identity. The four-momentum is $\tilde P_\Phi=m\tilde V_\Phi=iE e_t+\vec p$ with $E=\gamma m$ and $\vec p=\gamma m\vec v$, and its norm is the mass-shell relation $\tilde P_\Phi\tilde P_\Phi^{\natural}=m^{2}\tilde V_\Phi\tilde V_\Phi^{\natural}=-m^{2}$.
 
 ### 3. The free particle is the straight line, and its causal character is frame-independent
 

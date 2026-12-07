@@ -172,4 +172,3 @@ fixed-coupling first order. The running is first order, and the article's bracke
 - [The Factor of Two Survives and the Coefficient Does Not](../articles_physics/the-factor-of-two-survives-and-the-coefficient-does-not.html). The field equation's other coefficient.
 - [The One-Loop Coefficient of QCD](../articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html). The running that enters at first order.
 - [The Quark Loop Is the Whole Difference](../articles_physics/the-quark-loop-is-the-whole-difference-what-quenching-removes-from-the-coefficient.html). The \(N_f\) dependence of the coefficient.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 3's solutions slot.

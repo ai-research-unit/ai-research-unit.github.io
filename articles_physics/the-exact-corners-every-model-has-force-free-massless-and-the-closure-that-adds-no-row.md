@@ -66,4 +66,3 @@ Force-free, massless and single-group are the three corners every model has, and
 - [Gauge, Frame and Total Derivative](gauge-frame-and-total-derivative-the-moves-that-change-no-theory.html), the moves that change no theory, of which the closure is the one that changes no row.
 - [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html), the closure performed once for the whole ladder.
 - [The Particular Cases in the Primordial Phase, and What the Standard Model Adds](the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds.html), the phase where the massless and single-group corners are always available.
-- [The Coordinates of an Approximation](../articles_internal/archives/Approximations/the-coordinates-of-an-approximation-ratios-not-parameters.html), the corners this article excludes, and why they owe an error bar.

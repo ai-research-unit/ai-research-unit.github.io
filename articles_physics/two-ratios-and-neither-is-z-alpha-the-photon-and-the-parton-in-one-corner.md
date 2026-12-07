@@ -167,4 +167,3 @@ probe, the parton is the target's constituent, and the density contains only the
 - [The Wilson Line as the Eikonal](../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html). What the corner replaces the interaction with.
 - [The Sixteenfold Weight](../articles_physics/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus.html). The first ratio's derivation.
 - [Jets: The QCD Cross Section and the Infrared Structure](../articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html). The cross section this corner computes.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 4's origin slot.

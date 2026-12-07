@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The derivative cut](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html) keeps every operator of dimension four or below and refuses the rest. What is that cut in the thermodynamic variables, what does the first excluded operator do to the equation of state, and which thermal coefficient does the ledger therefore not supply?
+**The question.** The derivative cut keeps every operator of dimension four or below and refuses the rest. What is that cut in the thermodynamic variables, what does the first excluded operator do to the equation of state, and which thermal coefficient does the ledger therefore not supply?
 
 **The answer.**
 
@@ -103,4 +103,3 @@ The cut therefore buys a closed equation of state at the price of an uncomputed 
 
 - [The Truncated Action Above $M_{\mathrm{VR}}$](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html). The ledger this equation of state differentiates.
 - [The Truncated Fluid Above $M_{\mathrm{VR}}$](the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html). The same term as a stress.
-- [The Derivative Cut Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html). The scale the phase does not name.

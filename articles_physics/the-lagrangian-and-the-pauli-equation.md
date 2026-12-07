@@ -12,14 +12,14 @@ The answer in three sentences. Expand the Dirac field about its rest phase, $\ti
 What this article is not. It is not a derivation of the anomalous moment, which needs the quantised theory; it is not a discussion of the fine structure, which is the next order; and it is not a replacement for the polar companion, which writes the same limit in the chart's variables. It is the element-form limit, with its error term stated.
 
 ## Conventions
-The conventions are the Dirac and Schrödinger parents', and the limit is what makes them meet. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the field is one element $\tilde\Xi\in\mathbb{B}$; the covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$; $\nu_m=mc$; the pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ and the measure $\mathrm{d}^{4}r$.
+The conventions are the Dirac and Schrödinger parents', and the limit is what makes them meet. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the field is one element $\tilde\Xi\in\mathbb{B}$; the covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$; $\nu_m=m$; the pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ and the measure $\mathrm{d}^{4}r$.
 
 Two symbols are specific to the limit. The rest phase is $\exp(-ik_m r'_t)$, and the residual field $\tilde\chi$ is defined by $\tilde\Xi=e^{-ik_m r'_t}\tilde\chi$; it varies on the slow scale $r'_t$ and its time derivative is of order $1/m$ relative to the mass term. The spin direction is $\vec n_{\mathrm{rot}}$, the rotor's axis, and the spin vector is $\vec S=\frac{1}{4\pi}\vec n_{\mathrm{rot}}$. The magnetic field is the vector part of $\tilde F$, $\vec B=\mu\vec H$.
 ## The Action in Element Form
 The result, then the two computations that give it.
 
 $$
-S_{\mathrm{Pauli}}=\int\mathrm{d}^{4}r\;\Bigl\{\mathrm{Sc}\bigl[\tilde\chi^{*}\bigl(i \frac{1}{2\pi}\,\partial_{r'_t}-qA_t\bigr)\tilde\chi\bigr]-\frac{c}{8\pi^{2}\nu_m}\mathrm{Sc}\bigl[(\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi)^{*}\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi\bigr]+\frac{q}{m}\,\vec S\cdot\vec B\Bigr\},
+S_{\mathrm{Pauli}}=\int\mathrm{d}^{4}r\;\Bigl\{\mathrm{Sc}\bigl[\tilde\chi^{*}\bigl(i \frac{1}{2\pi}\,\partial_{r'_t}-qA_t\bigr)\tilde\chi\bigr]-\frac{1}{8\pi^{2}\nu_m}\mathrm{Sc}\bigl[(\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi)^{*}\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi\bigr]+\frac{q}{m}\,\vec S\cdot\vec B\Bigr\},
 $$
 
 with $\tilde\nabla_{\mathrm{mech},\Phi}=\tilde\nabla_\Phi-2\pi iq\vec A$ the mechanical gradient restricted to the spatial part, and $\vec S=\frac{1}{4\pi}\vec n_{\mathrm{rot}}$.
@@ -48,7 +48,7 @@ The bookkeeping, in one line. The two-component structure survives because the r
 
 ### The Limits and the Truncation’s Error
 
-The error is of order $1/m$, and it is not uniform. The dropped second time derivative is $\frac{1}{8\pi^{2}mc^{2}}\partial^{2}_{r'^{2}_{t}}\tilde\chi$ in energy units: small when the kinetic energy is small compared with $mc^{2}$, and not small when it is not. So the limit is a low-energy limit, and its validity is a statement about the state and not about the equation.
+The error is of order $1/m$, and it is not uniform. The dropped second time derivative is $\frac{1}{8\pi^{2}m}\partial^{2}_{r'^{2}_{t}}\tilde\chi$ in energy units: small when the kinetic energy is small compared with $m$, and not small when it is not. So the limit is a low-energy limit, and its validity is a statement about the state and not about the equation.
 
 The cost, in three items. The negative-energy branch is discarded, so the limit cannot describe pair creation. The field is fixed, so the limit cannot describe radiation. And the spin's dynamics is reduced to precession, so the limit cannot describe the spin current's transport. Each is a feature of the Dirac theory that the limit does not carry, and each is the subject of an article the corpus has.
 
@@ -60,7 +60,7 @@ Why the truncation is stated rather than hidden. Because a reader can check the 
 Two variations, and neither is new. Varying $\tilde\chi^{*}$ gives the Pauli equation: the Schrödinger equation with the spin term added,
 
 $$
-i \frac{1}{2\pi}\,\partial_{r'_t}\tilde\chi=\Bigl[-\frac{c}{8\pi^{2}\nu_m}\bigl(\tilde\nabla_{\mathrm{mech},\Phi}\bigr)^{2}+qA_t-\frac{q}{m}\vec S\cdot\vec B\Bigr]\tilde\chi ,
+i \frac{1}{2\pi}\,\partial_{r'_t}\tilde\chi=\Bigl[-\frac{1}{8\pi^{2}\nu_m}\bigl(\tilde\nabla_{\mathrm{mech},\Phi}\bigr)^{2}+qA_t-\frac{q}{m}\vec S\cdot\vec B\Bigr]\tilde\chi ,
 $$
 
 and varying $\tilde\chi$ gives its conjugate. The two are the parent's equations, with the last term the limit's addition.
@@ -96,7 +96,7 @@ so **the generator is the odd part divided by twice the mass**, and the Pauli eq
 ## The Structural Consequence: $g=2$ Is Not a Parameter of the Limit
 **The claim.** The moment's coefficient is the ratio of the spin current to the mass current, and both come from the same Dirac kinetic term. So the limit cannot have a free $g$: it has $g=2$ or it is not the limit.
 
-The hand check. The spin current of the Dirac companion is $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi} c\,\rho_{\mathrm{chg}}\beta\,\vec n_{\mathrm{rot}}$, whose non-relativistic value is $-\frac{1}{2\pi}\,\rho_{\mathrm{num}}\vec S/(\frac{1}{4\pi})\cdot\frac{1}{2}$ up to the chart's factors, and the mass current is $\rho_{\mathrm{num}}\vec v$. Their ratio is fixed by $\frac{1}{4\pi m}$ and by nothing else, because both are bilinears of the same field with the same normalisation. A factor $g$ would be an independent ratio, and no term in the Dirac action supplies one.
+The hand check. The spin current of the Dirac companion is $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi}\rho_{\mathrm{chg}}\beta\,\vec n_{\mathrm{rot}}$, whose non-relativistic value is $-\frac{1}{2\pi}\,\rho_{\mathrm{num}}\vec S/(\frac{1}{4\pi})\cdot\frac{1}{2}$ up to the chart's factors, and the mass current is $\rho_{\mathrm{num}}\vec v$. Their ratio is fixed by $\frac{1}{4\pi m}$ and by nothing else, because both are bilinears of the same field with the same normalisation. A factor $g$ would be an independent ratio, and no term in the Dirac action supplies one.
 
 Why this matters. A non-relativistic action for a spinning particle is usually written with $g$ free, because a non-relativistic theory has no reason to fix it. Here the action is derived, and the derivation fixes it: the same elimination that produces the Schrödinger kinetic term produces the moment, and the two coefficients are tied. That tie is the article's structural result, and it is checkable by reading the two coefficients in the boxed display.
 
@@ -131,7 +131,7 @@ What it does not reach. The next order. Fine structure, the Darwin term and the 
 The Pauli action is the Dirac action in the rest frame, expanded to first order in $1/m$ with the small component eliminated. It is the Schrödinger action plus $\frac{q}{m}\vec S\cdot\vec B$, with $\vec S=\frac{1}{4\pi}\vec n_{\mathrm{rot}}$, and the coefficient is fixed at $g=2$ because the spin and mass currents come from the same kinetic term. The current is the Schrödinger one, the spin precesses without a current of its own, and the error is the dropped second time derivative, of order $1/m$.
 
 $$
-S_{\mathrm{Pauli}}=\int\mathrm{d}^{4}r\;\Bigl\{\mathrm{Sc}\bigl[\tilde\chi^{*}(i \frac{1}{2\pi}\partial_{r'_t}-qA_t)\tilde\chi\bigr]-\frac{c}{8\pi^{2}\nu_m}\mathrm{Sc}\bigl[(\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi)^{*}\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi\bigr]+\frac{q}{m}\vec S\cdot\vec B\Bigr\}.
+S_{\mathrm{Pauli}}=\int\mathrm{d}^{4}r\;\Bigl\{\mathrm{Sc}\bigl[\tilde\chi^{*}(i \frac{1}{2\pi}\partial_{r'_t}-qA_t)\tilde\chi\bigr]-\frac{1}{8\pi^{2}\nu_m}\mathrm{Sc}\bigl[(\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi)^{*}\tilde\nabla_{\mathrm{mech},\Phi}\tilde\chi\bigr]+\frac{q}{m}\vec S\cdot\vec B\Bigr\}.
 $$
 ## Summary of Notation
 | Symbol | Meaning |
@@ -140,7 +140,7 @@ $$
 | $e_t=1,\ \vec e_{\imath}^{2}=-e_t$ | Basis and its squares |
 | $\tilde\Xi=e^{-ik_m r'_t}\tilde\chi$ | Rest-phase decomposition |
 | $\tilde\chi$ | Residual (non-relativistic) field |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $\tilde\nabla_{\mathrm{mech},\Phi}$ | Mechanical gradient, $\tilde\nabla_\Phi-2\pi iq\vec A$ |
 | $\vec n_{\mathrm{rot}},\ \vec S=\frac{1}{4\pi}\vec n_{\mathrm{rot}}$ | Spin direction and spin vector |
 | $\vec B=\mu\vec H$ | Magnetic induction |

@@ -235,9 +235,7 @@ not the force, so the response is the identity: the spin that does not precess.
 
 ## Further Reading
 
-- [The Classical Spinning Particle: The Bargmann–Michel–Telegdi Equation in Biquaternionic Form](../articles_internal/archives/Standard Model Approximations/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The equation in full.
 - [The Force-Free Trajectory: The Guidance Equation With No Connection](../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html). The straight line the spin is carried along.
-- [Thomas Precession as a Biquaternion Rotor Effect](../articles_internal/archives/Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html). The $g/2-1$ structure and its kinematic origin.
 - [Why There Is No Thomas Half: A Composite Corner Needs an Acceleration](../articles_physics/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration.html). What the missing acceleration costs the corner count.
 - [Helicity in Biquaternionic Form](../articles_physics/helicity-in-biquaternionic-form.html). The conserved quantity the free solutions carry.
 - [The Force-Free Trajectory: The Guidance Equation With No Connection](../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html). The straight line the constant spin is carried along.

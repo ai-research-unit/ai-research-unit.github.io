@@ -34,9 +34,9 @@ of the same order as the fine structure's $(Z\alpha)^{2}=5.3\times10^{-5}$. The 
 
 ### 3. The free layer has no potential
 
-There is no force, so no binding energy sets $v$. The only candidates are boundary conditions — a beam energy, a box, a thermal bath — and each is a property of the apparatus. At fixed kinetic energy $v=\sqrt{2T/mc^{2}}$: the mass is the one theory-side input, and it enters through the carrier, not through the corner.
+There is no force, so no binding energy sets $v$. The only candidates are boundary conditions — a beam energy, a box, a thermal bath — and each is a property of the apparatus. At fixed kinetic energy $v=\sqrt{2T/m}$: the mass is the one theory-side input, and it enters through the carrier, not through the corner.
 
-| carrier at $3.2676\times10^{-29}$ | $mc^{2}$ | $v$ | $v^{2}/4$ |
+| carrier at $3.2676\times10^{-29}$ | $m$ | $v$ | $v^{2}/4$ |
 |---|---|---|---|
 | electron | $1.6698\times10^{-23}$ | $1.98\times10^{-3}$ | $9.8\times10^{-7}$ |
 | top | $5.653\times10^{-18}$ | $3.40\times10^{-6}$ | $2.9\times10^{-12}$ |
@@ -54,7 +54,7 @@ The first three are prices. The fourth is a formula without a price, and that is
 
 ### 5. Why it is a corner and not an effective-theory cut
 
-An effective theory expands in $p/\Lambda$ with $\Lambda$ supplied by the theory. Here the denominator would be $mc$, so the ratio is $v$ — the coordinate itself. There is no second scale, which is why the limit is a corner of the coordinate and not a priced truncation.
+An effective theory expands in $p/\Lambda$ with $\Lambda$ supplied by the theory. Here the denominator would be $m$, so the ratio is $v$ — the coordinate itself. There is no second scale, which is why the limit is a corner of the coordinate and not a priced truncation.
 
 ### 6. The refusal
 

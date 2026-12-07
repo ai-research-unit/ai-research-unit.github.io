@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The derivative cut](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html) says the eleven rows are every operator of dimension four or below, and that the cut is therefore the premise rather than a corner beside the others. What does the cut admit, what does it exclude, and what in the ledger is absent for a reason other than the cut?
+**The question.** The derivative cut says the eleven rows are every operator of dimension four or below, and that the cut is therefore the premise rather than a corner beside the others. What does the cut admit, what does it exclude, and what in the ledger is absent for a reason other than the cut?
 
 The answer, in one line.
 
@@ -40,7 +40,7 @@ Nine rows are marginal and two are relevant, and the word pair is exact. Rows $1
 
 The ceiling is on the row and not on the operator, and the distinction is what admits the masses. A cut written as "$d_{\mathrm{op}}=4$" would exclude $\operatorname{tr}\Xi^{2}$ and with it the whole scalar spectrum. The correct statement is $d_{\mathrm{op}}+d_{\text{coeff}}\le4$ with $d_{\text{coeff}}\ge0$, which is the statement that no coefficient has negative dimension — and a coefficient of negative dimension is precisely what a non-renormalisable operator is.
 
-So the cut has a second reading, and it is the one that survives quantization. "No operator above dimension four" and "no coefficient of negative mass dimension" are the same ceiling, and the second says why: a coefficient of negative dimension requires a scale to make it dimensionful, so the theory would have to name a scale. [The corner](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html) names this as the phase's declaration that it carries none.
+So the cut has a second reading, and it is the one that survives quantization. "No operator above dimension four" and "no coefficient of negative mass dimension" are the same ceiling, and the second says why: a coefficient of negative dimension requires a scale to make it dimensionful, so the theory would have to name a scale. The corner names this as the phase's declaration that it carries none.
 
 ## The Four Operators Above the Ceiling
 
@@ -139,7 +139,6 @@ But the absences the cut cannot see are not the cut's at all. The vector mass is
 
 ## Further Reading
 
-- [The Derivative Cut Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html). The corner this article grades.
 - [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows, assembled.
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The ladder $19\to18\to17\to11$ and the six warrants.
 - [The Boundary of the List Above $M_{\mathrm{VR}}$](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html). The cubics, the bare mass and $\theta_{4}$.

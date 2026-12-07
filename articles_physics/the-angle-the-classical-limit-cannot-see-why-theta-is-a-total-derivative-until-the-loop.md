@@ -217,4 +217,3 @@ loop-induced matrix element, and the corner can neither produce it nor see it.
 - [The Gauge Identity, the Anomaly, and the Axioms of QCD](../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-qcd.html). The axial rotation and $\bar\theta$.
 - [The Theta Parameter and Strong CP in Biquaternionic Form](../articles_physics/the-theta-parameter-and-strong-cp-in-biquaternionic-form.html). The same angle in the algebra's coordinates.
 - [Why the Angle Is a Parameter and Not a Corner](../articles_physics/why-the-angle-is-a-parameter-and-not-a-corner.html). The other end of the lattice.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and the audit that makes $\theta$ a refusal.

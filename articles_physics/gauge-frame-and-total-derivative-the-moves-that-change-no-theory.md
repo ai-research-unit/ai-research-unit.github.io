@@ -67,6 +67,5 @@ The gauge and the frame are choices and change no theory; the declared addition 
 
 - [The Case as a Named Deletion](the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit.html), where the moves are labelled and the audit is defined.
 - [Specialisation, Restriction and Unification](specialisation-restriction-and-unification-three-moves-that-change-the-theory-and-no-count.html), the three moves that do change the theory.
-- [The Large-Coupling Corner](../articles_internal/archives/Approximations/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html), where the $\theta$ row is the reason the corner has one row more than the origin.
 - [The Electromagnetic Projection](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html), a case that must be a specialisation because no value performs it.
 - [Ostrogradsky, or Why No Rung Goes Past Two Derivatives](ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html), why the display's rows stop at second order regardless of frame.

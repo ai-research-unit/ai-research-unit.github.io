@@ -171,4 +171,3 @@ meter reads the coupling at the state's scale, and the reading is capped at twen
 - [Colour–Coulomb](../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html). The potential that makes the wavefunction.
 - [Why the Top Quark Has No Velocity Limit](../articles_physics/why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy.html). The case with no state.
 - [Asymptotic Freedom and the Running of the Strong Coupling](../articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.html). The line the two readings lie on.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 2's applications slot.

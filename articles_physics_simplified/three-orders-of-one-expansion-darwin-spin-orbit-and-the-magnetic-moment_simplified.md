@@ -37,8 +37,8 @@ $c_F-1=\alpha/\pi=2.32\times10^{-3}$ while $(Z\alpha)^{2}=5.3\times10^{-5}$. The
 $p^{4}$ shifts every level with an $n$- and $l$-dependent coefficient; the Darwin term shifts only $s$-levels, being a delta function at the origin; the spin–orbit term splits each $l\neq0$ level into $j=l\pm\frac12$; the magnetic term splits levels in an external field. Four operators, four patterns.
 
 $$
-E_{nj}=m_ec^{2}-\frac{(Z\alpha)^{2}m_ec^{2}}{2n^{2}}
--\frac{(Z\alpha)^{4}m_ec^{2}}{2n^{3}}\Bigl(\frac{1}{j+\frac12}-\frac{3}{4n}\Bigr)+\cdots,
+E_{nj}=m_e-\frac{(Z\alpha)^{2}m_e}{2n^{2}}
+-\frac{(Z\alpha)^{4}m_e}{2n^{3}}\Bigl(\frac{1}{j+\frac12}-\frac{3}{4n}\Bigr)+\cdots,
 $$
 
 and the second correction is the sum of the three orders: $p^{4}$ plus Darwin (for $s$) plus spin–orbit (for $l\neq0$). The $s$-level mixes two of the three; the $p$-level mixes the other two; the fine-structure splitting is pure spin–orbit, because the other two are $j$-independent at fixed $l$.
@@ -47,7 +47,7 @@ and the second correction is the sum of the three orders: $p^{4}$ plus Darwin (f
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-- The $2P$ fine-structure splitting: $\frac{1}{32}(Z\alpha)^{4}m_ec^{2}=1.4704\times10^{-33}$.
+- The $2P$ fine-structure splitting: $\frac{1}{32}(Z\alpha)^{4}m_e=1.4704\times10^{-33}$.
 - The Lamb splitting: $1.4280\times10^{-34}$.
 - The anomaly: $a_e=\alpha/2\pi=1.1614\times10^{-3}$ from a single electron in a Penning trap.
 

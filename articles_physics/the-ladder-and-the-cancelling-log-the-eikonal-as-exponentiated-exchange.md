@@ -253,4 +253,3 @@ growth is compensated by the ordering's $1/n!$, and the result is a phase whose 
 - [The Leading-Order Tree Diagrams as the Stationary Phase](the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables.html). The ladder in the corpus's tree-level language.
 - [Two Ratios That Are Not One](two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron.html). The eikonal parameter the ordering needs.
 - [The Spin Along the Ray](the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier.html). The spin's transport along the same ray.
-- [The Classical Limit of the Coulomb Scattering](../articles_internal/archives/Standard Model Approximations/coulomb-scattering-and-rutherfords-formula-in-biquaternionic-form.html). The orbit the phase reconstructs.

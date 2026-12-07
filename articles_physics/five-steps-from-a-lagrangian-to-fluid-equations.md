@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The corpus reads five fields as fluids, and the readings were made one at a time. The Schrödinger field was read in [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html), the scalar in [The Spin-Zero Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid.html), the spinor in [The Spin-Half Fluid of the Biquaternion Dirac Field](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-of-the-biquaternion-dirac-field.html), the vector in [The Spin-One Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-one-fluid.html), the matrix in [The SU(4) Fluid Equations from the Primordial Action](su4-fluid-equations-from-the-primordial-action.html). Each article states its own derivation, and each derivation was written without the others in view.
+The corpus reads five fields as fluids, and the readings were made one at a time. The Schrödinger field was read in [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html), the scalar in The Spin-Zero Fluid, the spinor in The Spin-Half Fluid of the Biquaternion Dirac Field, the vector in The Spin-One Fluid, the matrix in [The SU(4) Fluid Equations from the Primordial Action](su4-fluid-equations-from-the-primordial-action.html). Each article states its own derivation, and each derivation was written without the others in view.
 
 This article states the derivation once, and the claim is that the five derivations are one derivation. Not that they resemble one another: that the same five steps, in the same order, produce the fluid equations at every rung, and that the differences between the rungs sit in *one* of the five steps and nowhere else. The claim is falsifiable in a way a resemblance is not. Run the five steps on a field and see whether the equations come out. If they do not, the article says which step failed.
 
@@ -87,7 +87,7 @@ Where the bijection fails, and the failure is part of the definition. Three loci
 | field | the singular set | what fails there | where it is stated |
 | --- | --- | --- | --- |
 | spinor, scalar | the zero-divisor cone $N(\tilde\Xi)=0$ | no polar decomposition exists; the field has no density | [The Domain of the Polar Decomposition](the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html) |
-| scalar, Schrödinger | the nodal set $\varrho=0$ | the phase is undefined, the velocity diverges | [The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html) |
+| scalar, Schrödinger | the nodal set $\varrho=0$ | the phase is undefined, the velocity diverges | The Nodal Set and Quantized Circulation |
 | matrix, $\mathrm{SU}(4)$ | the crossings $\rho_{k}=\rho_{l}$ | the pair's guidance entry is $0/0$ | [The SU(4) Fluid Equations](su4-fluid-equations-from-the-primordial-action.html) |
 
 The three are one phenomenon at three rungs, and the article says so because a reader will otherwise read them as three defects. In each case the word's map ceases to be a bijection: at the cone the field is not invertible and the word does not exist; at the node the scale vanishes and the phase's coordinate degenerates; at the crossing two eigenvalues coincide and the frame's action on the pair is undefined. The fluid chart is a chart, and a chart has a singular locus. The field equations survive where the chart does not, and that asymmetry is the subject of the third of this article's equivalences.

@@ -197,4 +197,3 @@ splitting is where that is cashed.
 - [The Hyperfine Splitting as a Corner-Only Number](../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails.html). Where the tie is cashed.
 - [Why the Top Quark Has No Velocity Limit](../articles_physics/why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy.html). The corner's failure at the heavy end.
 - [The One-Loop Coefficient of QCD](../articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html). The running that sets $\alpha_s$ at each scale.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and the two-coordinate entry in its master table.

@@ -15,14 +15,11 @@ The fluid family has thirty-six articles and this is the first of them. It is th
 
 This article states the framework of the twenty-six that read the element: the object, the word, the four variables, the domain and the four denials. Those twenty-five are grouped by spin in the fluid articles themselves — *Spin-Fluid Physics in Biquaternionic Form* and the per-carrier articles beside it — where each carrier's action, equation, fluid and apparatus stand in one band; the scalar group is a ladder. [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html) and [The Charged Schrödinger Fluid](charged-schrodinger-fluid-equations-from-the-polar-action.html)
 take the first-order rung, on which the boost and the rotor are both absent, the density is the conserved one and no norm constrains the velocity.
-[The Spin-Zero Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid.html) takes the scalar case, in which the word collapses to two factors, with [The Quantum Stress Tensor of the
-Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) for its energy and flux and [The Nodal Set and Quantized
-Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html) for its charge, and [The Charged Spin-Zero Fluid](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html) for the same
-field with a connection. [The Spin-Half Fluid and the Takabayasi Correspondence](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-and-the-takabayasi-correspondence.html) takes the spinor case, in which
-all four survive, with [The Spin-Half Fluid of the Biquaternion Dirac Field](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-of-the-biquaternion-dirac-field.html) for its frame, [The Spin
-Energy-Momentum Tensor](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-energy-momentum-tensor.html) for its spin current and [The Electrodynamic Fluid](the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule.html) for its coupling, and for why a central connection adds a force and no torque.
-[The Spin-One Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-one-fluid.html) takes the vector case, with [The Charged Proca
-Fluid](../articles_internal/archives/Charged-Proca/the-charged-spin-one-fluid.html) for its coupling. The closing group is the algebra that reads all of them: the bilinears, the choices the word leaves open, the
+The Spin-Zero Fluid takes the scalar case, in which the word collapses to two factors, with [The Quantum Stress Tensor of the
+Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) for its energy and flux and The Nodal Set and Quantized Circulation for its charge, and [The Charged Spin-Zero Fluid](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html) for the same
+field with a connection. The Spin-Half Fluid and the Takabayasi Correspondence takes the spinor case, in which
+all four survive, with The Spin-Half Fluid of the Biquaternion Dirac Field for its frame, The Spin Energy-Momentum Tensor for its spin current and [The Electrodynamic Fluid](the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule.html) for its coupling, and for why a central connection adds a force and no torque.
+The Spin-One Fluid takes the vector case, with The Charged Proca Fluid for its coupling. The closing group is the algebra that reads all of them: the bilinears, the choices the word leaves open, the
 sign $\varepsilon$ with its rigidity constraint, the locking of velocity to spin on the degenerate sector, and the boundary at which the chart ends.
 
 ## The Object: One Element at Each Event
@@ -50,7 +47,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L}=2\pi\nu_m\,\tilde\Xi_{R}.
 $$
 
-Both are the subjects of their own articles ([the Klein–Gordon equation in biquaternionic form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-form.html), [the Dirac equation in biquaternionic form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html)), and this article reads neither derivation.
+Both are the subjects of their own articles (the Klein–Gordon equation in biquaternionic form, the Dirac equation in biquaternionic form), and this article reads neither derivation.
 
 "Relativistic" is a property of the algebra and not an add-on. A Lorentz transformation is invertible acting by multiplication, $\tilde\Xi\mapsto\tilde M\tilde\Xi$ with $N(\tilde M)=1$, and the quaternionic norm $N=\langle\tilde\Xi\rangle_{\natural}$ is central, so it is carried into itself. The d'Alembertian is central. Nothing is added to make the equation covariant; the covariance is the multiplication.
 
@@ -89,13 +86,13 @@ The velocity and the spin are the two non-central factors, and each is read by i
 
 | bilinear | value | reads | does not read |
 | --- | --- | --- | --- |
-| $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | $ic\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\gamma\vec v$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ (spinor case; see below) | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ |
+| $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | $i\,\gamma\rho_{\mathrm{num}}e_t+\rho_{\mathrm{num}}\gamma\vec v$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ (spinor case; see below) | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ |
 | $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec s$ | a Hermitian element along $\vec s$ | $\rho_{\mathrm{num}}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ |
 | $\langle\tilde\Xi\rangle_{\natural}$ | $\rho_{\mathrm{num}}e^{2i\theta_{\mathrm{pha}}}$ | $\rho_{\mathrm{num}}$, $2\theta_{\mathrm{pha}}$ | the two frames |
 
 The three rows are the fluid's whole observable content, and the last row is where the angle lives. The angle enters no current and no spin. That is the precise sense in which the field carries an angle that no bilinear of the algebra sees, and it is the reason the phase can be moved between the factors of the word without consequence.
 
-The velocity row is the spinor row, and the scalar case reads its velocity from the phase. $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$ is the boost's own velocity and it is the four-velocity of the spinor fluid. A central field has $\tilde U_{\Psi,\mathrm b}=e_t$, so the formula returns $ic\,e_t$, the velocity of a field at rest, whatever the field's momentum. The scalar fluid's velocity is the phase gradient, $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ with $\tilde P_{\Phi}=\tilde\nabla_\Phi S$, and the two agree in form, $\gamma(ic\,e_t+\vec v)$, because the momentum carries in its temporal component the $\gamma$ that the collapsed boost cannot supply. So *the current reads the density and the boost* is the spinor rule; the scalar rule is *the current reads the density and the phase*. [The Spin-Zero Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid.html) works the second, and [The Spin-Half Fluid of the Biquaternion Dirac Field](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-of-the-biquaternion-dirac-field.html) the first.
+The velocity row is the spinor row, and the scalar case reads its velocity from the phase. $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$ is the boost's own velocity and it is the four-velocity of the spinor fluid. A central field has $\tilde U_{\Psi,\mathrm b}=e_t$, so the formula returns $i\,e_t$, the velocity of a field at rest, whatever the field's momentum. The scalar fluid's velocity is the phase gradient, $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ with $\tilde P_{\Phi}=\tilde\nabla_\Phi S$, and the two agree in form, $\gamma(i\,e_t+\vec v)$, because the momentum carries in its temporal component the $\gamma$ that the collapsed boost cannot supply. So *the current reads the density and the boost* is the spinor rule; the scalar rule is *the current reads the density and the phase*. The Spin-Zero Fluid works the second, and The Spin-Half Fluid of the Biquaternion Dirac Field the first.
 
 The factor of two in the angle is not decoration. The field carries $e^{i\theta_{\mathrm{pha}}}$ and the norm carries $e^{2i\theta_{\mathrm{pha}}}$, so every bilinear built from the norm runs at twice the field's rate. For a superposition of two branches the density beats at the difference of their rates and the norm's argument runs at their sum, and the density is insensitive to the sign of the angle.
 
@@ -112,7 +109,7 @@ The reading has two cases, and they differ in how many factors survive and in wh
 | closure | closed: continuity and energy | not closed: the brackets are constrained and not determined |
 | vorticity | the four-velocity is a gradient | not a gradient: the frame's curl is the source |
 | domain | the cone is the nodal set | the cone is strictly larger than the nodal set |
-| article | [The Spin-Zero Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid.html) | [The Spin-Half Fluid and the Takabayasi Correspondence](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-and-the-takabayasi-correspondence.html) |
+| article | The Spin-Zero Fluid | The Spin-Half Fluid and the Takabayasi Correspondence |
 
 The scalar case closes because the boost has nothing to carry. With a central field the boost is $e_t$ and the rotor is $\varepsilon e_t$, so two of the four factors collapse to the identity and a sign. A central element has $B^{2}=0$, so it lies on $\Sigma_{10}$, and there $\varepsilon=\pm1$ exactly; off that sector the sign of the scalar part is not a sign. One complex equation separates into two real equations, and the pair is the relativistic Madelung–Takabayasi system: a continuity equation and an energy equation.
 
@@ -172,7 +169,7 @@ The guidance equation is a reading and not a postulate. That $\vec p=\frac{1}{2\
 
 The words agree and the objects do not. In condensed matter a quantum fluid is a many-body state with a macroscopic wave function, an order parameter and a spectrum of excitations. Here there is one element, and the "wave function" is the field itself. The vocabulary of the reading — density, velocity, vorticity, circulation, spin — is the vocabulary of fluid physics, and it is used because the algebra supplies those variables, not because a condensate is present.
 
-The one place the vocabulary pays is the nodal set. The quantisation of circulation around a nodal line is a theorem about this field, and it is the same theorem that a superfluid's circulation obeys. That agreement is stated in [The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html) as an agreement of formulas, with the physical difference named.
+The one place the vocabulary pays is the nodal set. The quantisation of circulation around a nodal line is a theorem about this field, and it is the same theorem that a superfluid's circulation obeys. That agreement is stated in The Nodal Set and Quantized Circulation as an agreement of formulas, with the physical difference named.
 
 ## What Is Established and What Is Interpretation
 
@@ -230,4 +227,4 @@ The family is thirty-six articles in three places. This one opens the eight that
 - Peter R. Holland, *The Quantum Theory of Motion* (Cambridge University Press, 1993), for the fluid formulation and its relativistic extension.
 - Erwin Madelung, "Quantentheorie in hydrodynamischer Form," *Zeitschrift für Physik* **40** (1926) 322–326, for the non-relativistic pair that the scalar case reduces to.
 - Luca Fabbri, *Dirac Theory in Hydrodynamic Form* (2023), for the non-uniqueness of the spin-half-fluid system.
-- The companion articles: [Criterion for a Fluid Equation: One Polar Coordinate's Euler–Lagrange Equation, Not a Combination](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), [The Spin-Zero Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid.html), [The Spin-Half Fluid and the Takabayasi Correspondence](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-and-the-takabayasi-correspondence.html), [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), [The Partition: Two Invariants and Four Regimes](the-partition-two-invariants-and-four-regimes.html).
+- The companion articles: [Criterion for a Fluid Equation: One Polar Coordinate's Euler–Lagrange Equation, Not a Combination](criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html), The Spin-Zero Fluid, The Spin-Half Fluid and the Takabayasi Correspondence, [The Exponential and Its Three Pairings](the-exponential-and-its-three-pairings.html), [The Partition: Two Invariants and Four Regimes](the-partition-two-invariants-and-four-regimes.html).

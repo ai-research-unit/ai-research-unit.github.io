@@ -185,4 +185,3 @@ smooth abelian limit. The twin is structural, and the structure's two numbers ar
 - [The Factor of Two Survives and the Coefficient Does Not](../articles_physics/the-factor-of-two-survives-and-the-coefficient-does-not.html). The same $\tfrac12$ in the field equation.
 - [Static Chromo–Coulomb](../articles_physics/static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first.html). The field the trajectory moves in.
 - [The Force-Free Trajectory](../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html). The guidance equation without a connection.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 3's force slot.

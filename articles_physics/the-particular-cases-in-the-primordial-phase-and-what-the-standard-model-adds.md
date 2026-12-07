@@ -39,7 +39,7 @@ Chiral fermions with a mass. A mass term breaks the chiral rotation that would o
 
 **A measured hierarchy.** Masses and mixing angles with values are what an expansion expands in: a ratio of a mass to an energy, an angle small enough to truncate, a mixing matrix near the identity. Without values there are no small parameters, and without small parameters there is no error bar — which is the whole difference between the two lists.
 
-A named tower scale, forced by the content. Because the $W$ is in the content, a tower below it would have been seen, so [the derivative cut](../articles_internal/archives/Approximations/local-and-low-energy-the-derivative-cut.html) has a floor. A floor is what lets the corner state its own range.
+A named tower scale, forced by the content. Because the $W$ is in the content, a tower below it would have been seen, so the derivative cut has a floor. A floor is what lets the corner state its own range.
 
 **Thresholds.** Several masses at different energies mean several regimes, matching between them, and running across the gaps. A phase with one scale and no thresholds has none of that structure to approximate.
 

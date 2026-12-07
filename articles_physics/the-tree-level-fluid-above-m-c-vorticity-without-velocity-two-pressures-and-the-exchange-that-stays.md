@@ -191,4 +191,3 @@ The exchange survives at full strength, and with it the covariant continuity, th
 - [The Tree-Level Field Equations Above $M_{\mathrm{VR}}$](the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html). The Euler equation and the continuity this article reads.
 - [The Mass Content Above $M_{\mathrm{VR}}$](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). The $62$ and the three verdicts.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The Hessian at the origin and the $\mathrm{U}(4)$ degeneracy.
-- [Mean Field Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html). The trace identity at the vacuum.

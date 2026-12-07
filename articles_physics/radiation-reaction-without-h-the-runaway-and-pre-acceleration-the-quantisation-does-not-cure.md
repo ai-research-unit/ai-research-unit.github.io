@@ -258,5 +258,4 @@ lives below the theory's resolution is not cured by discretising the action.
 - [The Classical Electron Radius and the Compton Wavelength](the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile.html). The two lengths that bound the runaway.
 - [The Complex Displaced Singularity and the Circle Electron](the-complex-displaced-singularity-and-the-circle-electron.html). An extended object that removes the point.
 - [The Promotion of the Coupled Maxwell–Dirac System](the-promotion-of-the-coupled-maxwell-dirac-system-one-substitution-two-statistics-and-the-fock-space.html). What quantisation actually changes.
-- [The Classical Spinning Particle](../articles_internal/archives/Standard Model Approximations/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The other classical force law with a short-distance disease.
 - [The Density and the Action of Electrodynamics](the-density-and-the-action-of-electrodynamics.html). The density whose self-interaction supplies the coefficient.

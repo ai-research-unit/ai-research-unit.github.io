@@ -144,7 +144,7 @@ with $\mu$ the mean of the three $\sqrt{\rho_i}$ and $\sigma$ their standard dev
 
 **What the ladder gives is the growth of the steps and the count.** The two steps in the square root are $13.379$ and $44.589$, a growth of $3.3326$, and that growth is the phase of the triple — the coordinate Koide's parametrisation calls $\delta$ — and not a spacing law. *The Count Is Three* takes the count as measured. Those are the two things this article offers, and it stops there.
 
-No mass and no scale is predicted. The arithmetic on the spacings and the fits that fix the count for the charged leptons are kept in [Flavour Research: The Ladder Arithmetic](../articles_internal/flavour-research.html), so that this article carries the idea and not its calculus.
+No mass and no scale is predicted. The arithmetic on the spacings and the fits that fix the count for the charged leptons are kept in Flavour Research: The Ladder Arithmetic, so that this article carries the idea and not its calculus.
 
 ## The Count Is Three
 

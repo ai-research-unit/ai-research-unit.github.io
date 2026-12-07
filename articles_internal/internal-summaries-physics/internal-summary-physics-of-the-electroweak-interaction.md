@@ -80,7 +80,7 @@ $$
 
 **One member without a block.** `su2l-times-su2r-two-sides-six-generators-one-group` writes the left–right pair as one group with six generators; the section's quotient and parity lock carry its content and the article is the construction at length.
 
-**Source.** `articles_physics/the-minimal-coupling-in-biquaternionic-form.md`, `articles_physics/non-abelian-connections-in-biquaternionic-form.md`, and *The Standard Model as the Low-Energy Phase*, an older article the restructuring cut — no live page carries it, and its argument survives only as the audit of the sector articles in §16 of the vacuum-restructuring summary. The line names it as history and writes no pointer, because no article holds the claim.
+**Source.** `articles_physics/the-minimal-coupling-in-biquaternionic-form.md`, `articles_physics/non-abelian-connections-in-biquaternionic-form.md`.
 
 ## 2. Representation Is a Function of Spin
 

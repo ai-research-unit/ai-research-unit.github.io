@@ -141,7 +141,7 @@ screening length acquires oscillations (the Friedel oscillations) at the Fermi s
 kinetic description, and it leaves the corner's formula as the long-wavelength limit.
 
 **The relativistic correction.** For a relativistic gas the response changes and the screening length acquires
-$kT/m_ec^{2}$ corrections. The deformation is the second collapse's undoings, and the corner's length is the
+$kT/m_e$ corrections. The deformation is the second collapse's undoings, and the corner's length is the
 non-relativistic limit.
 
 **The branch not taken.** A theory in which the screening length is a pure number times a length in the density

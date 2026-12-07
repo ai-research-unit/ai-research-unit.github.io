@@ -11,7 +11,7 @@ $$
 \boxed{\;
 (Z\alpha)^{2}=5.3\times10^{-5},
 \qquad
-4.444\times10^{-28}=\frac{Z^{2}\alpha^{2}m_ec^{2}}{2},
+4.444\times10^{-28}=\frac{Z^{2}\alpha^{2}m_e}{2},
 \qquad
 \frac{4.444\times10^{-28}}{3.065\times10^{-20}}=1.4\times10^{-8}
 \;}
@@ -21,7 +21,7 @@ $$
 
 ### 1. The velocity is the parameter
 
-A Coulomb bound state has $v=Z\alpha c$, so in hydrogen $v=7.3\times10^{-3}$ and $(v)^2=5.3\times10^{-5}$. The binding energy is $E=-Z^2\alpha^2m_ec^2/2$, so the corner's small number and the bound state's binding are one number seen twice.
+A Coulomb bound state has $v=Z\alpha c$, so in hydrogen $v=7.3\times10^{-3}$ and $(v)^2=5.3\times10^{-5}$. The binding energy is $E=-Z^2\alpha^2m_e/2$, so the corner's small number and the bound state's binding are one number seen twice.
 
 ### 2. The corner is tested at its second order
 

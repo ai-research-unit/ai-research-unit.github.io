@@ -105,7 +105,7 @@ A stellar interior is barotropic to excellent accuracy, and it is neither irrota
 
 ## The Three Reversed Cases
 
-An ultralight scalar field obeys the Klein–Gordon equation, and its non-relativistic limit is a Schrödinger equation with a self-interaction. The fluid — density, velocity, quantum pressure — is the Madelung reading of that field, and [The Spin-Zero Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid.html) is the reading's account of it.
+An ultralight scalar field obeys the Klein–Gordon equation, and its non-relativistic limit is a Schrödinger equation with a self-interaction. The fluid — density, velocity, quantum pressure — is the Madelung reading of that field, and The Spin-Zero Fluid is the reading's account of it.
 
 A dilute condensate obeys the Gross–Pitaevskii equation; its density and phase obey the Madelung pair; and the pair is what the two-fluid model of the condensate is built from. The linear Schrödinger equation is the non-interacting limit of the Gross–Pitaevskii equation, not the fundamental law.
 

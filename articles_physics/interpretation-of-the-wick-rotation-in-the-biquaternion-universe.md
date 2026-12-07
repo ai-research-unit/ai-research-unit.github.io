@@ -42,7 +42,7 @@ $$
 The first coefficient is **imaginary**, the three remaining coefficients are **real**. The quadratic form
 
 $$
-\langle\tilde R_\Phi\rangle_{\natural} = -c^2(r'_t)^2 + r_x^2 + r_y^2 + r_z^2
+\langle\tilde R_\Phi\rangle_{\natural} = -(r'_t)^2 + r_x^2 + r_y^2 + r_z^2
 $$
 
 has inertia $(3, 1)$. The subspace is not a subalgebra, and it contains a three-dimensional cone of zero divisors.
@@ -133,7 +133,7 @@ $$
 Z_E = \int  \mathcal{D}\xi\; \exp(-2\pi S_E[\xi]),
 $$
 
-with a decaying integrand, and it is convergent (at least formally). The basis of the procedure is that the wave operator of the Lorentzian formulation, $-\partial^2/\partial {r'_{t}}^2 + \Delta_\Phi$, becomes the Euclidean Laplacian $\partial^2/\partial \tau^2/c^2 + \Delta_\Phi$, which is elliptic and well behaved.
+with a decaying integrand, and it is convergent (at least formally). The basis of the procedure is that the wave operator of the Lorentzian formulation, $-\partial^2/\partial {r'_{t}}^2 + \Delta_\Phi$, becomes the Euclidean Laplacian $\partial^2/\partial \tau^2 + \Delta_\Phi$, which is elliptic and well behaved.
 
 In the biquaternion interpretation, the operation is the following. The Lorentzian field $\xi$ on $\mathbb{B}_{\Phi}$ is continued to a field on $\mathbb{B}_{H}$ by the substitution $i r'_t \mapsto c\tau$. The d'Alembertian, read on the material sector, is
 
@@ -144,7 +144,7 @@ $$
 and the same operator, read on the real coordinates of $\mathbb{B}_{H}$, is
 
 $$
-\boxed{\;\Box_\Phi = \frac{1}{c^2}\frac{\partial^2}{\partial \tau^2} + \Delta_\Phi\;}.
+\boxed{\;\Box_\Phi = \frac{\partial^2}{\partial \tau^2} + \Delta_\Phi\;}.
 $$
 
 The oscillating phase $\exp(iS)$ becomes the decaying exponential $\exp(-S_E)$, where $S_E$ is the action of the continued field. This is the standard procedure, expressed in the biquaternion framework as a change of the reality condition on one field.
@@ -158,7 +158,7 @@ The reason the change is useful is that $\mathbb{B}_{H}$ is the compact real sli
 | Property | $\mathbb{B}_{H}$ | $\mathbb{B}_{\Phi}$ |
 |---|---|---|
 | Inertia of the quadratic form | $(4, 0)$ positive-definite | $(3, 1)$ indefinite |
-| d'Alembertian | $\partial^2/\partial \tau^2/c^2 + \Delta_\Phi$ (elliptic) | $-\partial^2/\partial {r'_{t}}^2 + \Delta_\Phi$ (hyperbolic) |
+| d'Alembertian | $\partial^2/\partial \tau^2 + \Delta_\Phi$ (elliptic) | $-\partial^2/\partial {r'_{t}}^2 + \Delta_\Phi$ (hyperbolic) |
 | Zero divisors | None | Light cone |
 | Division algebra | Yes | No |
 | Symmetry group | $SO(4)$, compact | $SO(3, 1)$, non-compact |

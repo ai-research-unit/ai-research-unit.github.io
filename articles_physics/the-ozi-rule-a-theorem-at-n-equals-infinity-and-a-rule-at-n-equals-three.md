@@ -160,4 +160,3 @@ refuses the converse inference. The chain count is exact; the rate is not.
 - [The Baryon as $N$ Quarks](../articles_physics/the-baryon-as-n-quarks-why-only-one-mass-grows.html). The other $N$-scaling.
 - [What the Planar Limit Does Not Do](../articles_physics/what-the-planar-limit-does-not-do-confinement-at-n-equals-three.html). The limit's boundary.
 - [The $\eta'$ and the Anomaly's $1/N$](../articles_physics/the-eta-prime-and-the-anomaly-s-one-over-n-the-ninth-goldstone-that-is-heavy.html). The anomaly's $1/N$, measured.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 5's chain slot.

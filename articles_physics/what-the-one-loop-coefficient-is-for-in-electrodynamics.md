@@ -162,7 +162,7 @@ hydrogen levels that the Dirac equation leaves degenerate. The Bethe estimate is
 
 $$
 \Delta E_{2S_{1/2}-2P_{1/2}}
-\simeq\frac{\alpha^{5}m_ec^{2}}{3\pi}\ln\frac{1}{\pi\alpha}
+\simeq\frac{\alpha^{5}m_e}{3\pi}\ln\frac{1}{\pi\alpha}
 \approx1.378\times10^{-34},
 $$
 
@@ -180,7 +180,7 @@ splitting is the running read at two scales: the electron's mass and the Bohr ra
 atomic signature, and it is the measurement that made the coefficient's scale dependence visible before the $Z$ scale
 was reachable.
 
-**The correction to the stub's formula.** The stub printed $\frac{4\alpha^{5}m_ec^{2}}{3\pi}\ln\frac1\alpha$, which
+**The correction to the stub's formula.** The stub printed $\frac{4\alpha^{5}m_e}{3\pi}\ln\frac1\alpha$, which
 evaluates to $7.216\times10^{-34}$, five times the measured value. The correct estimate is the one above: the coefficient
 $\frac{1}{3\pi}$ with the logarithm $\ln\frac{1}{\pi\alpha}$, which is $1.378\times10^{-34}$. The two changes are the factor four
 and the $\pi$ inside the logarithm; the first is the stub's error and the second is the convention's, and together they

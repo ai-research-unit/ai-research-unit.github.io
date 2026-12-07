@@ -219,4 +219,3 @@ refusal is sharp: no error bar, no more orders, and no identification with the i
 - [The Second Coefficient](../articles_physics/the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html). Scheme dependence from two loops.
 - [The Beta Function as the Residue of a Counterterm](../articles_physics/the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html). The scheme discipline this article inherits.
 - [The Regulator and the Subtraction of QCD](../articles_physics/the-regulator-and-the-subtraction-of-qcd-the-lattice-the-slavnov-taylor-identity-and-the-gribov-question.html). The regulator that cannot remove the renormalon.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and the corner this article belongs to.

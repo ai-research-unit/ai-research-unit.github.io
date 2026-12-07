@@ -252,6 +252,5 @@ case where the trade is visible in closed form.
 - [Two Ratios That Are Not One](two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron.html). What the eikonal parameter is.
 - [The Ladder and the Cancelling Log](the-ladder-and-the-cancelling-log-the-eikonal-as-exponentiated-exchange.html). The exponential's diagrammatic content.
 - [The Spin Along the Ray](the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier.html). The spin's addition to the phase.
-- [Coulomb Scattering and Rutherford's Formula](../articles_internal/archives/Standard Model Approximations/coulomb-scattering-and-rutherfords-formula-in-biquaternionic-form.html). The classical orbit the phase reconstructs.
 - [The Proton Radius](the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps.html). The form factor's input.
 - [Bloch–Nordsieck at One Loop](bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces.html). The infrared structure the phase's logarithm shares.

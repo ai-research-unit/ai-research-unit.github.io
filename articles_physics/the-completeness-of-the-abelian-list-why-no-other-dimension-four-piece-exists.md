@@ -297,7 +297,6 @@ has no monopole and its field strength is exact.
 - [The Fields and Admissible Terms of Electrodynamics](the-fields-and-admissible-terms-of-electrodynamics.html). The list this article proves exhaustive.
 - [The Census Rule of Electrodynamics](the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list.html). The counting rule.
 - [The Completeness of the List](the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html). The general proof.
-- [The Derivative Cut](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html). The truncation's logic.
 - [The Electrodynamic Effective Theory](the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html). The tower's first terms.
 - [The Index Theorem and the Zero-Mode Count](the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form.html). The topological side.
 - [The Electromagnetic Projection](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html). Why $\theta$ is omitted.

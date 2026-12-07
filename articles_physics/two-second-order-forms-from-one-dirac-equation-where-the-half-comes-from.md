@@ -138,7 +138,7 @@ is the commonest error with this term, and it is why the article prints the coef
 it.
 
 **The magnitude in hydrogen.** With $V=-Z\alpha/r$ the coefficient gives a $2P$ splitting of
-$\alpha^{4}m_ec^{2}/{32}$, which is $1.470\times10^{-33}$, or $1.473\times10^{-33}$. That is the number the next section compares
+$\alpha^{4}m_e/{32}$, which is $1.470\times10^{-33}$, or $1.473\times10^{-33}$. That is the number the next section compares
 with the measurement, and it is the corner's remainder for a spin-one-half carrier in a Coulomb field.
 
 ## The Measurement
@@ -234,6 +234,5 @@ thing this article adds is that ratio and that exclusion.
 ## Further Reading
 
 - [The Covariant Derivative and Connection in Biquaternionic Form](../articles_physics/the-covariant-derivative-and-connection-in-biquaternionic-form.html). The commutator of two covariant derivatives, in its original setting.
-- [Thomas Precession as a Biquaternion Rotor Effect](../articles_internal/archives/Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html). The comoving-frame reading of the half.
 - [Nine Carriers Have a Thomas Half and Three Do Not: The Corner That Needs a Rest Frame](../articles_physics/nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame.html). The domain of the half.
 - [The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha/2\pi$ at $99.85\%$](../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html). The anomaly that sits beside the half.

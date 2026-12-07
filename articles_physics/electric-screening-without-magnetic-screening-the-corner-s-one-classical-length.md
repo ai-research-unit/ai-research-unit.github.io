@@ -165,4 +165,3 @@ screening content.
 - [The QCD Thermodynamics](../articles_physics/the-qcd-thermodynamics-the-quark-gluon-plasma-the-confinement-transition-and-the-equation-of-state.html). The thermodynamic input.
 - [The QCD Fluid](../articles_physics/the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule.html). The fluid whose susceptibility this is.
 - [The Ledger of Two Collapses](../articles_physics/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess.html). The corner's element.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 3's thermodynamic slot.

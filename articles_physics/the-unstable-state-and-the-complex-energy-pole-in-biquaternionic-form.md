@@ -167,7 +167,7 @@ The self-energy $\Sigma(z)$ is a scalar function of the central variable $z$, an
 
 The centrality is not a coincidence of the models treated below. It is a consequence of taking the trace over the module to reach the scalar Green's function: the trace of a module operator is central, and any quantity read from the trace is central with it.
 
-**The pole is not an exceptional point.** A resonance pole is a complex zero of a scalar denominator, not a coalescence of two eigenvalues of one element. An exceptional point is the spectral event in which two eigenvalues meet and the element becomes a Jordan block, with a single eigenprojection and a nilpotent part (*The Spectrum of a Biquaternion*, §*The Degenerate Case*). The spectral object here is a pair of scalar poles, one on each sheet, and it is not a Jordan block. The two notions coincide only if a model is tuned to a degeneracy, and no such tuning is made here. The exceptional-point side, with its coalescence, its single eigenprojection and its nilpotent part, is [Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum](../articles_internal/archives/Standard Model Approximations/exceptional-points-and-the-nilpotent-regime-in-the-biquaternion-spectrum.html).
+**The pole is not an exceptional point.** A resonance pole is a complex zero of a scalar denominator, not a coalescence of two eigenvalues of one element. An exceptional point is the spectral event in which two eigenvalues meet and the element becomes a Jordan block, with a single eigenprojection and a nilpotent part (*The Spectrum of a Biquaternion*, §*The Degenerate Case*). The spectral object here is a pair of scalar poles, one on each sheet, and it is not a Jordan block. The two notions coincide only if a model is tuned to a degeneracy, and no such tuning is made here. The exceptional-point side, with its coalescence, its single eigenprojection and its nilpotent part, is Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum.
 
 ## The Complex Angle of the Resonance
 
@@ -187,7 +187,7 @@ The same element carries five descriptions, and they are worth setting side by s
 | central exponent | $e^{\Theta}$ | $\Theta=-2\pi iz_{\star}\,r'_{t}$ | the complex angle |
 | Cartan | $\tilde A_{\Phi}\tilde Q$ | $\tilde A_{\Phi}=e^{-\pi\Gamma\,r'_{t}}\,e_{t}$, $\tilde Q=e^{-i\theta_{\mathrm{evo}}}\,e_{t}$ | the amplitude and the phase |
 | generator | $-iz_\star$ | $-\tfrac{\Gamma}{2}e_t-iE_Re_t$ | Hermitian damping plus anti-Hermitian energy |
-| mass-unit angle | $\theta_\star=z_\star/(mc^2)$ | $\epsilon_\star-i\gamma_\star$, $\epsilon_\star=E_R/(mc^2)$, $\gamma_\star=\Gamma/(2mc^2)$ | the half-width is $\gamma_\star$ |
+| mass-unit angle | $\theta_\star=z_\star/m$ | $\epsilon_\star-i\gamma_\star$, $\epsilon_\star=E_R/m$, $\gamma_\star=\Gamma/(2m)$ | the half-width is $\gamma_\star$ |
 
 Here $\theta_{\mathrm{pha}}$ is the phase of the polar form: it is the argument of the central complex scalar, a real angle taken modulo a full turn, and the exponential that carries it is $\exp(i\theta_{\mathrm{pha}})$.
 
@@ -199,13 +199,13 @@ $$
 
 a complex number of the centre rather than a pair $(\vec U,\Theta)$. Its imaginary part is the phase. Its real part is not an angle: it is the decay exponent, the logarithm of the scale. In the Hamilton chart a real angle gives a periodic exponential and a purely imaginary one gives a monotone exponential. The resonance's exponent is central and complex: its imaginary part is the phase, its real part the decay. This is the non-compact regime of *The Exponential Word and Its Boundary*, §*The Two Regimes*, read on the centre.
 
-**The mass scale.** The pole is an energy, so it becomes a dimensionless angle only after a scale is chosen. In units of the mass $m$ of the decaying state, $\theta_\star=z_\star/(mc^2)$ and
+**The mass scale.** The pole is an energy, so it becomes a dimensionless angle only after a scale is chosen. In units of the mass $m$ of the decaying state, $\theta_\star=z_\star/m$ and
 
 $$
 \mathrm{H}_{\mathrm{hvs}}(r'_t)=-c\,2\pi\nu_m\,i\,\theta_{\star}\,r'_{t},
 $$
 
-so $\theta_\star$ is the complex angle per unit of the mass time. Its imaginary part is $-\Gamma/(2mc^2)$, the half-width in mass units, and its real part is the energy in mass units. The half-width is therefore the imaginary part of the mass-unit angle, and it appears with a minus sign in the real part of the exponent $\Theta$; the factor $-i$ between them swaps the two readings. Neither part is a Lorentz scalar; both are central, as the pole is.
+so $\theta_\star$ is the complex angle per unit of the mass time. Its imaginary part is $-\Gamma/(2m)$, the half-width in mass units, and its real part is the energy in mass units. The half-width is therefore the imaginary part of the mass-unit angle, and it appears with a minus sign in the real part of the exponent $\Theta$; the factor $-i$ between them swaps the two readings. Neither part is a Lorentz scalar; both are central, as the pole is.
 
 **The Cartan reading is the cleanest.** The positive factor of the pole term is the survival amplitude in the pole approximation,
 

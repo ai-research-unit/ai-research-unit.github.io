@@ -34,14 +34,14 @@ The Galilean spin-$\tfrac12$ representation is two-dimensional, but the Galilean
 ### 3. The dispersion is exactly non-relativistic
 
 $$
-E-mc^{2}=\frac{p^{2}}{2m},
+E-m=\frac{p^{2}}{2m},
 $$
 
 with no $p^{4}$ correction. The corrections belong to the unreduced four-component theory, which is why Foldy–Wouthuysen's tower and the Lévy–Leblond equation are statements about different objects.
 
 ### 4. The rest-energy phase
 
-The factor $e^{-2\pi imc^{2}t}$ oscillates at $2\pi m_ec^{2}=1.049\times10^{-22}$ for the electron. It is removed, not set to zero: in an interference between two mass eigenstates it would be observable.
+The factor $e^{-2\pi imt}$ oscillates at $2\pi m_e=1.049\times10^{-22}$ for the electron. It is removed, not set to zero: in an interference between two mass eigenstates it would be observable.
 
 ### 5. The antiparticle is what is lost
 
@@ -59,7 +59,7 @@ A reader who says "twelve Schrödinger fields" has halved the layer's content. T
 
 ### 7. The contraction makes the mass a central charge
 
-The Galilei group is the $c\to\infty$ contraction of Poincaré, and in the contraction the mass becomes a central
+The Galilei group is the $v\to0$ contraction of Poincaré, and in the contraction the mass becomes a central
 charge, $[K_{i},P_{j}]=iM\delta_{ij}$, that no Galilean transformation can change. A boost therefore multiplies the
 wave function by $\exp(2\pi i(m\mathbf u\cdot\mathbf x-\tfrac12mu^{2}t))$, whose phase depends on $m$: a
 superposition of two masses is not boost invariant. That is Bargmann's superselection rule, and the relativistic

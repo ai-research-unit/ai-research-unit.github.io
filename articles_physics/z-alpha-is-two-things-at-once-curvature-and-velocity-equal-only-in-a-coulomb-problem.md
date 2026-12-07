@@ -132,7 +132,7 @@ anywhere except near the turning point. The corner is local and the coupling is 
 |---|---|---|---|
 | Coulomb, $n=1$ | $Z\alpha$ | $Z\alpha$ | yes |
 | Coulomb, $n=2$ | $Z\alpha$ | $Z\alpha/2$ | no |
-| harmonic oscillator | not $Z\alpha$ | $\sqrt{2E/(m_ec^{2})}$ | no |
+| harmonic oscillator | not $Z\alpha$ | $\sqrt{2E/(m_e)}$ | no |
 | constant field | $e\mathcal E$ | grows with $x$ | no |
 
 Only the first row has the coincidence, and the corpus quotes the first row's number.

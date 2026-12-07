@@ -219,7 +219,6 @@ edge an apparatus number. The one thing this article adds is that identity and t
 
 ## Further Reading
 
-- [The Double-Slit Experiment in Biquaternionic Form](../articles_internal/archives/Standard Model Approximations/the-double-slit-experiment-in-biquaternionic-form.html). The pattern this article prices.
 - [Interference Without a Force: What the Corner Deletes and What Survives It](../articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html). The corner's deletion in an interference setting.
 - [The Eikonal of Four Carriers: One Phase and Three Transport Rules](../articles_physics/the-eikonal-of-four-carriers-one-phase-and-three-transport-rules.html). The phase the spacing reads.
 - [The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift](../articles_physics/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift.html). The apparatus side of the same corner.

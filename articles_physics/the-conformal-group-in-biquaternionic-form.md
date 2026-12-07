@@ -367,7 +367,6 @@ The algebra, its units, the scalar imaginary, the sectors, the norm and its pola
 
 ## Further Reading
 
-- [The First-Order Root of the Biquaternion Klein–Gordon Operator](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-first-order-root-of-the-biquaternion-klein-gordon-operator.html) in *Biquaternion Universe Standard Model Force-Free*, for the massless gradient equation, for the square of the gradient that is not the d'Alembertian, and for the chiral pair that carries the mass.
 - Philippe Di Francesco, Pierre Mathieu, and David Sénéchal, *Conformal Field Theory* (Springer, 1997), for the conformal algebra, its generators, and the $SO(d,2)$ form of the conformal group.
 - Steven Weinberg, *The Quantum Theory of Fields*, Vol. 1 (Cambridge, 1995), for the conformal group and the generators of dilations and special conformal transformations in the standard physics convention.
 - Roger Penrose and Wolfgang Rindler, *Spinors and Space-Time*, Vol. 2 (Cambridge, 1986), for the conformal compactification of Minkowski space and its relation to null geometry.

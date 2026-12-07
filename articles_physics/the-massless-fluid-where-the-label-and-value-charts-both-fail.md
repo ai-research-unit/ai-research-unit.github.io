@@ -447,7 +447,7 @@ The proofs are the four claims above; the numbers confirm that the claims were t
 
 ## Further Reading
 
-The two integrals. [The Two Integrals: the Action and the Transform Confronted Rung by Rung](../articles_internal/the-two-integrals-the-action-and-the-transform-confronted-rung-by-rung.html) states the two cones and the mass between them, and this article proves the containment its last paragraph asserts. [The Massless Regime](the-massless-regime.html) takes the limit at infinite rapidity; [The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html) states the chart's domain and its codimension.
+The two integrals. The Two Integrals: the Action and the Transform Confronted Rung by Rung states the two cones and the mass between them, and this article proves the containment its last paragraph asserts. [The Massless Regime](the-massless-regime.html) takes the limit at infinite rapidity; [The Domain of the Polar Decomposition: Invertible Elements and the Zero-Divisor Cone](the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone.html) states the chart's domain and its codimension.
 
 The cone. [The Group of Invertibles, the Cone and the Orders](the-group-of-invertibles-the-cone-and-the-orders.html) and [The Massless Regime](the-massless-regime.html) describe what lives on it; [The Partition: Two Invariants and Four Regimes](the-partition-two-invariants-and-four-regimes.html) proves multiplicativity; [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html) is the algebraic statement of the rank drop.
 

@@ -411,7 +411,6 @@ The framework realises the fixing the representative procedure itself, not the s
 - [BRST Symmetry in Biquaternionic Form](brst-symmetry-in-biquaternionic-form.html). The nilpotent derivation, the choice of representative fermion and the cohomology that makes "physical" a well-defined word.
 - [Electroweak Symmetry Breaking: the Doublet, the Potential and the Vector-Boson Masses](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The Goldstones, the counting $12=12$ and the unitary fixing condition whose limit this article writes.
 - [The Weinberg Angle and the Three Neutral States: $\tfrac38$ Conditional on $g_R=g_L$](the-weinberg-angle-and-the-three-neutral-states.html). The couplings and the masses that enter the $\zeta$-pole positions.
-- [Canonical Quantization of the Biquaternion Proca Field](../articles_internal/archives/Charged-Proca/canonical-quantization-of-the-biquaternion-proca-field.html). The massive vector's propagator and polarisation sum, which is the $\zeta\to\infty$ limit here.
 - [The Renormalization Group in Biquaternionic Form](the-renormalization-group-in-biquaternionic-form.html). The running of the couplings that the ghosts and Goldstones enter, and the running of $\zeta$ itself.
 
 - [Electroweak Precision Observables: the Oblique Parameters $S$, $T$, $U$](electroweak-precision-observables-the-oblique-parameters-s-t-u.html). The two-point functions built from the projectors of §*The Propagators and the Three Limits*, and the local invariance that fixes their transverse structure.

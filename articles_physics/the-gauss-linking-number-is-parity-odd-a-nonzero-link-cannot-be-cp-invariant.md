@@ -166,9 +166,7 @@ The claim is narrow. Nothing here derives a link, predicts one, or assigns one t
 ## Further Reading
 
 - [Anyons and Braid Statistics in Biquaternionic Form](anyons-and-braid-statistics-in-biquaternionic-form.html) — the Gauss integral, the Hopf-link value, the braid group, and the use of the linking number as the exponent of the braiding phase.
-- [The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html) — closed curves in the material sector and the quantised circulation around a nodal line; the geometric setting the curves of this article live in.
 - [The Poincaré Group and the Biquaternion Frame](the-poincare-group-and-the-biquaternion-frame.html) — spatial inversion as the anti-automorphism $\tilde Q\mapsto\tilde Q^{\natural}$ and the statement that it lies outside the connected Lorentz group.
-- [Charge Conjugation and the Division Ring](../articles_internal/archives/Relativistic%20Quantum%20Theory/antilinear-structure-and-the-two-kinds-of-mass-in-biquaternionic-form.html) — the conjugate-linear form $Q_{\mathrm c}=-e_y\bar Qe_y$ and what charge conjugation acts on.
 - [The Theta Parameter and Strong CP in Biquaternionic Form](the-theta-parameter-and-strong-cp-in-biquaternionic-form.html) — the parity-odd invariant $I_2$, the theta term, and the status of $\theta_{\mathrm{vac}}$ as a parameter.
 - [Cosmology in the Biquaternion Framework: The Carried Metric and the Missing Source](cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source.html) — the pointwise character of the algebra and the status of separation as a difference of two elements.
 - [The CPT Theorem in Biquaternionic Form](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html) — the discrete operations and the combination that the algebra preserves.

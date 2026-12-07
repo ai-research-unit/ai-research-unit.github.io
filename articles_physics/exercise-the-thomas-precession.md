@@ -9,14 +9,14 @@ This is one of the worked exercises in the relativity series. It applies the boo
 
 The discrete Thomas–Wigner rotation is already in the corpus: the product of two non-collinear boost rotors is a boost times a rotation, and its angle is known. This exercise takes only the distinct part of the subject — the **continuous limit**. A particle that is accelerated has a different instantaneous rest frame at every instant. Two rest frames a lab-time interval $dr'_t$ apart are related by a Wigner rotation, and the limit $dr'_t\to0$ defines an angular velocity, the **Thomas precession** $\vec\omega_T$. The exercise derives that rate, fixes its direction by a computation on a geometry that can actually see the direction, and connects it to the factor $\tfrac12$ in the spin–orbit coupling.
 
-**What is assumed.** The algebra, the sectors, the conjugations, the biquaternion norm and the pairing formula are those of *Algebra and Element Conventions*, *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and none is restated here; no object of the informational sector arises below, so the trace reading is recorded and not used. The four-velocity $\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ and $\gamma=(1-\vec v^{2})^{-1/2}$, the four-momentum $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p$, and the four-force $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau \in \mathbb{B}_{\Phi}$. The boost biquaternion
+**What is assumed.** The algebra, the sectors, the conjugations, the biquaternion norm and the pairing formula are those of *Algebra and Element Conventions*, *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and none is restated here; no object of the informational sector arises below, so the trace reading is recorded and not used. The four-velocity $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ and $\gamma=(1-\vec v^{2})^{-1/2}$, the four-momentum $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p$, and the four-force $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau \in \mathbb{B}_{\Phi}$. The boost biquaternion
 $$
 \tilde U_{\vec v_b}=\cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u,
 \qquad \tanh\theta_{\mathrm{rpd},b}=v_b,
 $$
 which is Hermitian, lies in $\mathbb{B}_{\Psi}$, and has unit norm. Throughout, $c=1/\sqrt{\epsilon\mu}$ is the speed of light in the medium and $c_0$ the vacuum value; $\vec v$ is the particle velocity, $\vec a=c\,d\vec v/dr'_t$ its lab acceleration, and $\vec u$ is a unit direction. The clock is the material length $r'_t=c\,t'$, so a step of the clock is $dt'=dr'_t/c$; every rate below is $c$ times a derivative in $r'_t$. Components are taken in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$.
 
-**The boost-rotor direction, stated once.** In this series the rotor $\tilde U_{\vec v_b}$ is the **lab-to-frame** rotor: acting on a four-vector by $\tilde{Q}\mapsto\tilde U_{\vec v_b}\tilde{Q}\tilde U_{\vec v_b}^{*}$, it carries the lab to the frame moving with $+\vec v_b$, and for the particle four-velocity $\tilde{V}_{\Phi}$ it is the lab-to-rest rotor that satisfies $\tilde U_{\vec v}\tilde{V}_{\Phi}\tilde U_{\vec v}^{*} = ic\,e_t$. Its quaternion conjugate is the inverse, $\tilde U_{\vec v_b}^{\natural}=\tilde U_{\vec v_b}^{-1}=\tilde U_{-\vec v_b}$. This direction is *not* stated in the parent article; it is the gap recorded in *Exercise: Boosting a Four-Velocity and Rapidity Composition*, Problem 4. Problem 3 below checks what that ambiguity does and does not do to the Thomas-precession sign.
+**The boost-rotor direction, stated once.** In this series the rotor $\tilde U_{\vec v_b}$ is the **lab-to-frame** rotor: acting on a four-vector by $\tilde{Q}\mapsto\tilde U_{\vec v_b}\tilde{Q}\tilde U_{\vec v_b}^{*}$, it carries the lab to the frame moving with $+\vec v_b$, and for the particle four-velocity $\tilde{V}_{\Phi}$ it is the lab-to-rest rotor that satisfies $\tilde U_{\vec v}\tilde{V}_{\Phi}\tilde U_{\vec v}^{*} = i\,e_t$. Its quaternion conjugate is the inverse, $\tilde U_{\vec v_b}^{\natural}=\tilde U_{\vec v_b}^{-1}=\tilde U_{-\vec v_b}$. This direction is *not* stated in the parent article; it is the gap recorded in *Exercise: Boosting a Four-Velocity and Rapidity Composition*, Problem 4. Problem 3 below checks what that ambiguity does and does not do to the Thomas-precession sign.
 
 **What is to be shown.** Problem 1 identifies the rotor that relates two neighbouring instantaneous rest frames. Problem 2 takes the continuous limit and derives the Thomas precession rate $\vec\omega_T$. Problem 3 checks the sign on a non-collinear geometry, where alone the sign is visible, and separates the manipulations that flip it from those that do not. Problem 4 treats uniform circular motion, recovers the retrograde rotation and the "Thomas half", and connects the result to the spin–orbit coupling. Problem 5 states what the parent articles do and do not supply.
 
@@ -40,7 +40,7 @@ and identify $\tilde{u}$ as the Thomas–Wigner rotation of the interval $dr'_t/
 
 **(c)** Express the angle and axis of $\tilde{u}$ through the parent's Wigner-angle formula.
 
-**Solution. (a)** The rotor $\tilde U_{\vec v}$ carries the lab to the rest frame at the instant $t'$: by the parent's relation $\tilde U_{\vec v}=\sqrt{-\tfrac{i}{c}\tilde{V}_{\Phi}^{\natural}}$, one has $\tilde U_{\vec v}\tilde{V}_{\Phi}\tilde U_{\vec v}^{*}=ic\,e_t$, and every four-vector $\tilde{Q}$ has components
+**Solution. (a)** The rotor $\tilde U_{\vec v}$ carries the lab to the rest frame at the instant $t'$: by the parent's relation $\tilde U_{\vec v}=\sqrt{-\tfrac{i}{c}\tilde{V}_{\Phi}^{\natural}}$, one has $\tilde U_{\vec v}\tilde{V}_{\Phi}\tilde U_{\vec v}^{*}=i\,e_t$, and every four-vector $\tilde{Q}$ has components
 $$
 \tilde Q_2=\tilde U_{\vec v}\tilde{Q}\tilde U_{\vec v}^{*}
 \tag{3}
@@ -68,7 +68,7 @@ where $\theta_{\mathrm{btw}}$ is the angle between $\vec u_x$ and $\vec u_y$, i.
 
 **Statement.** Put $d\vec v=\vec a\,dr'_t/c$, the velocity change over the clock step. Expand (4) to first order in $dr'_t$ and show that the rest frame precesses with angular velocity
 $$
-\boxed{\ \vec\omega_T=\frac{1}{c^2}\left(\frac{\gamma^2}{\gamma+1}\right)\,\vec a\times\vec v\ }
+\boxed{\ \vec\omega_T=\left(\frac{\gamma^2}{\gamma+1}\right)\,\vec a\times\vec v\ }
 \tag{5}
 $$
 with axis along $\vec a\times\vec v$, and that in the non-relativistic limit $\vec\omega_T\approx \frac{1}{2c^2}\vec a\times\vec v$.
@@ -279,7 +279,7 @@ We have taken the discrete Thomas–Wigner rotation of the parent articles to it
 
 2. **The rate.** Expanding the parent's Wigner-angle formula to first order in $dr'_t$ gives the Thomas precession
 $$
-\vec\omega_T=\frac{1}{c^2}\left(\frac{\gamma^2}{\gamma+1}\right)\vec a\times\vec v,
+\vec\omega_T=\left(\frac{\gamma^2}{\gamma+1}\right)\vec a\times\vec v,
 $$
 along $\vec a\times\vec v$, and the non-relativistic limit $\vec\omega_T\approx\frac{1}{2c^2}\vec a\times\vec v$ — the Thomas half. Only the transverse part of the acceleration precesses the frame.
 
@@ -301,7 +301,7 @@ along $\vec a\times\vec v$, and the non-relativistic limit $\vec\omega_T\approx\
 | $c$, $c_0$ | Speed of light in the medium, and in vacuum |
 | $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
 | $\tilde{Q}^{\natural}$, $\tilde{Q}^{*}=\overline{\tilde{Q}^{\natural}}$ | Quaternion conjugate, Hermitian conjugate |
-| $\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ |
+| $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ |
 | $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p$ | Four-momentum |
 | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau$ | Four-force, in $\mathbb{B}_{\Phi}$ |
 | $\gamma=(1-\vec v^{2})^{-1/2}$ | Lorentz factor |
@@ -325,7 +325,5 @@ along $\vec a\times\vec v$, and the non-relativistic limit $\vec\omega_T\approx\
 - [Relativistic Mechanics in Biquaternionic Form](relativistic-mechanics-in-biquaternionic-form.html), for the four-velocity, four-momentum, and four-force.
 - [The Lorentz Transformation as a Biquaternionic Rotation](the-lorentz-transformation-as-a-biquaternionic-rotation.html), for the boost rotor, the square-root relation, and the polar decomposition.
 - [The Lorentz Group in Biquaternionic Form: Structure and Representations](the-lorentz-group-in-biquaternionic-form-structure-and-representations.html), for the Wigner angle, its axis, and its leading approximation.
-- [Thomas Precession as a Biquaternion Rotor Effect](../articles_internal/archives/Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html), for the same rate obtained from the interval rotor directly rather than from the parents' angle formula.
 - [Exercise: Boosting a Four-Velocity and Rapidity Composition](exercise-boosting-a-four-velocity-and-rapidity-composition.html), for the discrete composition and the recorded direction gap in the parent.
 - [The Spinor Representation of the Lorentz Group in Biquaternionic Form](the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form.html), for the one-sided action of the rotors that carries the spin.
-- [Exercise: The Non-Relativistic Limit and the Pauli Equation](../articles_internal/archives/Relativistic%20Quantum%20Theory/exercise-the-non-relativistic-limit-and-the-pauli-equation.html), for the spin–orbit coupling and the Thomas factor of $\tfrac12$.

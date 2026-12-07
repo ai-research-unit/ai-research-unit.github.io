@@ -199,4 +199,3 @@ fundamental. The linearisation's own error is $\alpha_s$, and pricing it is the 
 - [The Octet Is Repulsive](../articles_physics/the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds.html). The other channel of the same equation.
 - [The Density and the Action of QCD](../articles_physics/the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html). The two terms whose static limit this is.
 - [The Field Equation of QCD](../articles_physics/the-field-equation-of-qcd-the-yang-mills-equation-with-a-colour-current.html). The equation linearised here.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 2's density slot.

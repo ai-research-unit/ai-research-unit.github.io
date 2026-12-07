@@ -561,12 +561,10 @@ The two ideals are the two spinor chiralities: they are the eigenspaces of $-iR_
 - [The One-Sided Action and the Spin Representation](../articles_maths/the-one-sided-action-and-the-spin-representation.html), for the representation and its tensor square.
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html), for the carrier whose action is trivial, whose spectrum degenerates and whose norm separates.
 - [The Spinor Module in Biquaternionic Form and Its Lorentz Action](the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html), for the module, the double cover and the one-sided action.
-- [The Dirac Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html), for the chiral pair in which the mass relates the two components.
 - [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), for the value decomposition, the mass selection rule and the correction that chirality is not the sector split.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state slice, the Bloch ball and the Born weight.
 - [Chirality and the Weyl Spinors](chiral-fermions-in-the-biquaternion-framework.html), for the two-component equations of the massless limit.
 - [The Celestial Sphere of the Null Cone — Null Directions, Chirality and the Phase](the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase.html), for a massless element as a direction together with a phase.
-- [Two Spin-Half Particles in Biquaternionic Form](../articles_internal/archives/Standard Model Approximations/two-spin-half-particles-in-biquaternionic-form.html), for the composite system and the exchange operator.
 - [The Eigenspinor: the Lorentz Rotor as a Function of Proper Time](the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html), for the rotor that acts on the carrier and the plane.
 
 The next entry. *Introduction to the Spin-One Anti-Hermitian Subspace* takes the third carrier, the three-dimensional vector part, and completes the sequence that the centre began and the bispinor continued.

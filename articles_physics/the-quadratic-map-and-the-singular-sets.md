@@ -377,7 +377,6 @@ The biquaternion quadratic map is a discrete rule on the algebra and not a flow:
 - [The Light Cone as the Biquaternion Zero-Divisor Cone](../articles_physics/the-light-cone-as-the-biquaternion-zero-divisor-cone.html), for the identification of the cone with the light cone.
 - [States, Observables and the Born Weight](../articles_physics/states-observables-and-the-born-weight.html), for the state space as a slice of the cone.
 - [Decoherence as Idempotent Projection](../articles_physics/decoherence-as-idempotent-projection.html), for the identification of the pure states with the idempotents.
-- [Exceptional Points and the Nilpotent Regime in the Biquaternion Spectrum](../articles_internal/archives/Standard Model Approximations/exceptional-points-and-the-nilpotent-regime-in-the-biquaternion-spectrum.html), for the exceptional degeneracy of the nilpotents.
 - [Relational Time from the Sector Exchange: The Material and Informational Clocks](../articles_physics/relational-time-from-the-sector-exchange-the-material-and-informational-clocks.html), for the quarter turn of the central imaginary, which is a different clock.
 - [Introduction to the Spin-Half Bispinors Spaces](../articles_physics/the-spin-half-bispinor-spaces.html), for the two halves and the mass as their pairing.
 - [Introduction to the Spin-One Anti-Hermitian Subspace](../articles_physics/the-spin-one-anti-hermitian-subspace.html), for the triple that lies on the critical set.

@@ -41,7 +41,7 @@ Two checks fix the row and the column, and the second is the one that matters.
 
 *The row.* No article here uses $\Box_\Phi$. The kinetic operator is $\mathbf p^2/2m$, the field equation for the gauge sector is $\tfrac12(\nabla A_0)^2$, and the position is a three-vector inside the material sector rather than a four-vector on the cone.
 
-The corner and the category differ, as they do in every quadrant of this section, and the difference is easiest to see here. [Classical Non-Relativistic](../articles_internal/archives/Approximations/classical-non-relativistic-planck-first-then-velocity.html) states Case $3$ for the **fermion line of the display** and stops there: one row, expanded twice, giving the Hamiltonian above. This category takes the same corner into the rest of the physics — rigid bodies, central forces, the Kepler problem and its hidden $\mathrm{SO}(4)$, the Foucault pendulum, Larmor precession, the Einstein–de Haas and Barnett effects, the classical origin of $g=2$, the Euler and continuity equations with viscosity, the equation of state, and the reverse Madelung map. The corner article proves the order; this category is what the order is for.
+The corner and the category differ, as they do in every quadrant of this section, and the difference is easiest to see here. Classical Non-Relativistic states Case $3$ for the **fermion line of the display** and stops there: one row, expanded twice, giving the Hamiltonian above. This category takes the same corner into the rest of the physics — rigid bodies, central forces, the Kepler problem and its hidden $\mathrm{SO}(4)$, the Foucault pendulum, Larmor precession, the Einstein–de Haas and Barnett effects, the classical origin of $g=2$, the Euler and continuity equations with viscosity, the equation of state, and the reverse Madelung map. The corner article proves the order; this category is what the order is for.
 
 ## Two Moves, and Why the Order Is the Content
 
@@ -174,7 +174,7 @@ Three coordinates contribute to any number computed here, and the largest is not
 
 The table is the category's most useful single statement, and it inverts the natural reading. A reader who takes this corner's fine structure as "hydrogen to $10^{-5}$" has quoted **the smallest of the three numbers**. The corner is a fine-structure calculation at $10^{-5}$ *of the fine structure*, and the loop correction it omits is a hundred times larger than the term it keeps beyond leading order.
 
-The consequence for the lattice is the reason Case $4$ exists. An error budget whose dominant term is a coordinate the corner has just set to zero is a budget that says: keep the loop and drop the antiparticle instead. That is precisely [Quantum Non-Relativistic](../articles_internal/archives/Approximations/quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html), and the two corners are the section's clearest case of a choice made by arithmetic rather than by taste.
+The consequence for the lattice is the reason Case $4$ exists. An error budget whose dominant term is a coordinate the corner has just set to zero is a budget that says: keep the loop and drop the antiparticle instead. That is precisely Quantum Non-Relativistic, and the two corners are the section's clearest case of a choice made by arithmetic rather than by taste.
 
 And the two coordinates are not independent in their errors. $\epsilon$ and $\beta$ belong to one series — the velocity expansion — so their remainders do not add in quadrature; the lattice's rule is that errors from one coordinate do not, and the second row of the table is the continuation of the first rather than a separate budget line. **Only the loop is independent**, and it is the one that is absent.
 
@@ -239,14 +239,9 @@ Of the constants, $g=2$ is derived as the double-cover ratio of the rotor and th
 
 ## Further Reading
 
-- [Classical Non-Relativistic: $\varepsilon_{\mathrm{cls}}\to0$ First, Then $v\to0$](../articles_internal/archives/Approximations/classical-non-relativistic-planck-first-then-velocity.html). The same corner for the display's fermion line: the two arrows, the Thomas half, and the three error bars.
-- [Classical Relativity: The Corner with No Quanta](../articles_internal/archives/Approximations/classical-relativity-the-corner-with-no-quanta.html). Step one of this arrow, for the whole display.
-- [Quantum Non-Relativistic: $v\to0$ Alone](../articles_internal/archives/Approximations/quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The other order, and the corner the error budget selects.
-- [The Approximation Lattice](../articles_internal/archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). Case $3$ among the eight, and the non-commutation this corner demonstrates.
 - [Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian](relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move.html). The neighbouring quadrant, where the ledger does not move at all.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html). Why the first cut is on a gradient and not on $\frac{1}{2\pi}$, and the selection rule that forbids added potentials.
 - [The Classical Origin of $g=2$](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html). The ratio derived, the magnitude imported.
 - [The Symplectic Form and the Biquaternion Norm Cone](the-symplectic-form-and-the-biquaternion-norm-cone.html). The metric and the symplectic form as the real and imaginary parts of one product.
-- [Rigid-Body Dynamics and the Biquaternion Rotor](../articles_internal/archives/Standard Model Approximations/rigid-body-dynamics-and-the-biquaternion-rotor.html). Rotation as one rotor, with no Euler angles.
 - [Hannay's Angles and the Classical Geometric Phase](hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form.html). The adiabatic corner's classical face, inside this category.
 - [The Euler and Continuity Equations](the-euler-and-continuity-equations-in-biquaternionic-form.html). The large-$N$ corner's face, inside this category.

@@ -5,7 +5,7 @@
 
 **Claim.** In the biquaternion algebra the continuity equation is the vanishing of one pairing, $\langle\tilde\nabla_\Phi,\tilde J_\Phi\rangle_{\natural}=0$, and the material derivative is another, $\langle\tilde V_\Phi,\tilde\nabla_\Phi f\rangle_{\natural}=\partial_{r_t'}f+\vec v\cdot\nabla f$, while Euler's equation is one pure-vector element equation — and the complex structure is used nowhere, which is the measurement: a fluid carries five real data at a point and the field element carries eight.
 
-**Symbols:** $\mathbb B=\mathbb C\otimes_\mathbb R\mathbb H$, $\tilde\nabla_\Phi=-ie_t\partial_{r_t'}+\vec\nabla_\Phi$ the material gradient; $\rho_{\mathrm{num}}$ number density, $\rho_{\mathrm{mass}}=m\rho_{\mathrm{num}}$ mass density with $m$ the marker mass; $\vec v$ velocity, $p_{\mathrm{th}}$ thermodynamic pressure, $s_{\mathrm{spc}}$ specific entropy; $\vec f_{\mathrm{ext}}$ external force per unit mass; $t'=r_t'$ the time; $\tilde V_\Phi=ice_t+\vec v$ the flow element; $\gamma=1/\sqrt{1-\lvert\vec v\rvert^{2}}$ the Lorentz factor; $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ the current element; $\langle\cdot,\cdot\rangle_{\natural}$ the quaternionic bilinear form, $\langle\cdot\rangle_{\natural}$ its norm; $\mathrm D_{\mathrm{mat}}=\partial_{r_t'}+\vec v\cdot\nabla=\partial_{t'}+\vec v\cdot\nabla$ the material derivative; $\tilde\Xi$ the field element, $S$ the velocity potential.
+**Symbols:** $\mathbb B=\mathbb C\otimes_\mathbb R\mathbb H$, $\tilde\nabla_\Phi=-ie_t\partial_{r_t'}+\vec\nabla_\Phi$ the material gradient; $\rho_{\mathrm{num}}$ number density, $\rho_{\mathrm{mass}}=m\rho_{\mathrm{num}}$ mass density with $m$ the marker mass; $\vec v$ velocity, $p_{\mathrm{th}}$ thermodynamic pressure, $s_{\mathrm{spc}}$ specific entropy; $\vec f_{\mathrm{ext}}$ external force per unit mass; $t'=r_t'$ the time; $\tilde V_\Phi=i\,e_t+\vec v$ the flow element; $\gamma=1/\sqrt{1-\lvert\vec v\rvert^{2}}$ the Lorentz factor; $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ the current element; $\langle\cdot,\cdot\rangle_{\natural}$ the quaternionic bilinear form, $\langle\cdot\rangle_{\natural}$ its norm; $\mathrm D_{\mathrm{mat}}=\partial_{r_t'}+\vec v\cdot\nabla=\partial_{t'}+\vec v\cdot\nabla$ the material derivative; $\tilde\Xi$ the field element, $S$ the velocity potential.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ A fluid carries a number density $\rho_{\mathrm{num}}$, a velocity $\vec v$ with
 
 ### 2. The flow element and its norm
 
-All four coefficients of an element share one unit, so the temporal slot carries a speed: $\tilde V_\Phi=ice_t+\vec v$ with $\vec v=v_x\vec e_x+v_y\vec e_y+v_z\vec e_z$. The $i$ is the corpus's mark on every material element, since the temporal coefficient of $\tilde R_\Phi$ is $ir_t'$ and the derivative with respect to it is $-i\partial_{r_t'}$. The norm is the inverse Lorentz factor: $\langle\tilde V_\Phi\rangle_{\natural}=-1+\lvert\vec v\rvert^{2}=-1/\gamma^{2}$, so the Galilean flow element is not normalised and its norm is not $-1$; the relativistic writing normalises it, $\tilde V_{\Phi,\mathrm{rel}}=\gamma\tilde V_\Phi=i\gamma e_t+\gamma\vec v$, a difference of one central real number at each point. $\vec v$ is the vector part, not the spatial part of a four-vector.
+All four coefficients of an element share one unit, so the temporal slot carries a speed: $\tilde V_\Phi=i\,e_t+\vec v$ with $\vec v=v_x\vec e_x+v_y\vec e_y+v_z\vec e_z$. The $i$ is the corpus's mark on every material element, since the temporal coefficient of $\tilde R_\Phi$ is $ir_t'$ and the derivative with respect to it is $-i\partial_{r_t'}$. The norm is the inverse Lorentz factor: $\langle\tilde V_\Phi\rangle_{\natural}=-1+\lvert\vec v\rvert^{2}=-1/\gamma^{2}$, so the Galilean flow element is not normalised and its norm is not $-1$; the relativistic writing normalises it, $\tilde V_{\Phi,\mathrm{rel}}=\gamma\tilde V_\Phi=i\gamma e_t+\gamma\vec v$, a difference of one central real number at each point. $\vec v$ is the vector part, not the spatial part of a four-vector.
 
 ### 3. Continuity is one pairing, and the material derivative is another
 
@@ -44,7 +44,7 @@ It does not claim the complex structure is used: it is unused, because of the co
 ## Five-Sentence Summary
 
 1. A fluid carries five real data at a point, closed by continuity, Euler and the advection of entropy, with pressure from a law of state.
-2. The flow element $ice_t+\vec v$ has norm $-1/\gamma^{2}$ in the Galilean writing and $-1$ when normalised.
+2. The flow element $i\,e_t+\vec v$ has norm $-1/\gamma^{2}$ in the Galilean writing and $-1$ when normalised.
 3. Continuity is the vanishing of the pairing $\langle\tilde\nabla_\Phi,\tilde J_\Phi\rangle_{\natural}$ and the material derivative is the pairing $\langle\tilde V_\Phi,\tilde\nabla_\Phi\cdot\rangle_{\natural}$.
 4. Euler is one pure-vector element equation, and the complex structure stays unused.
 5. The field carries eight data and the fluid five, the difference of three being the velocity's excess components.

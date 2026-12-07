@@ -12,7 +12,7 @@ Three questions it answers, and one it does not.
 - Where does each entry go? Every one of the $60$ nonzero fermion–connection entries is a coefficient joining one quartet line to one quartet line. There are $30$ on the quartet half and $30$ on the conjugate half, and the article names the four families, prints their matrices, and lists the pairs.
 - What does each entry carry? $B-L$ is read off the entry and computed for every family. The fifteen carry $B-L$ and do not carry $T_{3}$, and the article says exactly where that split sits and why the missing half is a wall and not an oversight.
 - What does the algebra forbid? No generator moves a fermion along the lepton line into another lepton line, and the six mixed planes are the only entries that change a line at all. Each of the three is a statement with a proof, not a remark.
-- It does not derive the fermion Lagrangian. The matrices are the corpus's; the dynamics is the transcription. The dynamics is [the spin note](../articles_internal/internal-note-on-the-spin-of-the-lagrangian-articles.html)'s ledger, and this article inherits it without softening it.
+- It does not derive the fermion Lagrangian. The matrices are the corpus's; the dynamics is the transcription. The dynamics is the spin note's ledger, and this article inherits it without softening it.
 
 ## Conventions, and the Order of the Eight
 

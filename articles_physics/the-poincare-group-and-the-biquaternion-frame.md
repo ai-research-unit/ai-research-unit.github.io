@@ -172,7 +172,7 @@ Second, the rotor of the composite is not symmetric in the two factors. Reversin
 
 A biquaternion **frame** is the data of an orientation and a state of motion together with an origin: a rotor $\tilde U_{\mathrm{lor}}$ that carries the reference frame to the frame in question, and a displacement $\tilde{R}_{\Phi,0}$ that carries the reference origin to its origin. A Poincaré transformation is a change of frame, and the pair $(\tilde U_{\mathrm{lor}},\tilde{R}_{\Phi,0})$ is exactly that change. In this interpretation the two slots have distinct jobs: the rotor is a multiplicative object, an element of the group of unit-norm biquaternions, while the displacement is an additive object, an element of the vector space $\mathbb{B}_{\Phi}$. The group law says that frame changes compose in the familiar way — orientations compose multiplicatively, origins transform as four-vectors and then add.
 
-The rotor attached to a frame is not independent of its state of motion. For a frame whose four-velocity is $\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$, the boost rotor that carries the rest frame to it is
+The rotor attached to a frame is not independent of its state of motion. For a frame whose four-velocity is $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$, the boost rotor that carries the rest frame to it is
 $$
 \tilde U_{\Psi,\mathrm b}=\sqrt{-\tfrac{i}{c}\tilde{V}_{\Phi}^{\natural}},
 $$
@@ -247,7 +247,7 @@ What the frame captures is the connected homogeneous group and its action; what 
 | $\mathrm{Ad}:SL(2,\mathbb{C})\to SO^+(1,3)$ | Two-to-one covering homomorphism, kernel $\{\pm e_t\}$ |
 | $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | Boost rotor (Hermitian, in $\mathbb{B}_{\Psi}$) |
 | $\tilde u_{\mathrm r}=\cos\frac{\theta_{\mathrm{axr}}}{2}+\sin\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | Rotation rotor (unit real quaternion) |
-| $\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$, $\tilde U_{\Psi,\mathrm b}=\sqrt{-\frac{i}{c}\tilde{V}_{\Phi}^{\natural}}$ | Four-velocity and its frame rotor |
+| $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$, $\tilde U_{\Psi,\mathrm b}=\sqrt{-\frac{i}{c}\tilde{V}_{\Phi}^{\natural}}$ | Four-velocity and its frame rotor |
 | $\tilde{R}_{\Phi,0}\in\mathbb{B}_{\Phi}$ | Translation (displacement) |
 | $(\tilde U_{\mathrm{lor}},\tilde{R}_{\Phi,0})$ | Poincaré transformation, acting by $\tilde{Q}\mapsto\tilde U_{\mathrm{lor}}\tilde{Q}\tilde U_{\mathrm{lor}}{}^{*}+\tilde{R}_{\Phi,0}$ |
 | $(\tilde U_{\mathrm{lor},2},\tilde{R}_{\Phi,0,2})\circ(\tilde U_{\mathrm{lor},1},\tilde{R}_{\Phi,0,1})=(\tilde U_{\mathrm{lor},2}\tilde U_{\mathrm{lor},1},\tilde U_{\mathrm{lor},2}\tilde{R}_{\Phi,0,1}\tilde U_{\mathrm{lor},2}{}^{*}+\tilde{R}_{\Phi,0,2})$ | Poincaré group law |

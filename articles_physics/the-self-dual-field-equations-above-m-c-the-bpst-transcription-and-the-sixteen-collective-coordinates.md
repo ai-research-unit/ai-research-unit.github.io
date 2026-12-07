@@ -147,4 +147,3 @@ Sixteen zero modes make a sixteen-leg 't Hooft vertex, and it cannot weigh anyth
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). What the sector does to a fluid, which is nothing.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). The matrix transcription in full.
 - [Instantons and Solitons in Biquaternionic Form](instantons-and-solitons-in-biquaternionic-form.html). The corpus's wider treatment.
-- [The Large-Coupling Corner Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html). The corner and its three absences.

@@ -160,4 +160,3 @@ produces the order parameter and prints its existence, not its value.
 - [The Three Substitutes and None General](../articles_physics/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n.html). The corner's substitutes.
 - [Hadron Structure From QCD](../articles_physics/hadron-structure-from-qcd-the-bound-state-problem.html). The spectrum's shortfall.
 - [The $\eta'$ and the Anomaly's $1/N$](../articles_physics/the-eta-prime-and-the-anomaly-s-one-over-n-the-ninth-goldstone-that-is-heavy.html). Another vacuum matrix element.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 6's effective-theory slot.

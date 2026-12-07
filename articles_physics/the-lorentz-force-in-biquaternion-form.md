@@ -322,7 +322,7 @@ $$
 \tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\,\frac{E}{c}\,e_t + \vec p,
 $$
 
-with $E = \gamma mc^2$ and $\vec p = \gamma m\vec v$, and they satisfy the normalization and mass-shell conditions
+with $E = \gamma m$ and $\vec p = \gamma m\vec v$, and they satisfy the normalization and mass-shell conditions
 
 $$
 \tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -c^2,
@@ -503,7 +503,7 @@ $$
 $$
 
 $$
-\vec B_2 = \gamma_b\left(\vec B - \frac{1}{c^2}\,\vec v_b\times\vec E\right) - \frac{\gamma_b - 1}{v_b^2}\left(\vec v_b\cdot\vec B\right)\vec v_b,
+\vec B_2 = \gamma_b\left(\vec B - \,\vec v_b\times\vec E\right) - \frac{\gamma_b - 1}{v_b^2}\left(\vec v_b\cdot\vec B\right)\vec v_b,
 $$
 
 and it is this bivector rule — not the vector rule — that leaves the field invariants $I_1$ and $I_2$ unchanged. The distinction between the vector and bivector transformation laws is the algebraic expression of the fact that four-vectors live in $\mathbb{B}_{\Phi}$ while the field strength does not.
@@ -546,7 +546,7 @@ $$
 \qquad
 c\,\epsilon\,\tilde F_2 = i\,c\,\vec D_2 - \vec H_2 ,
 \qquad
-\epsilon = \frac{1}{c^{2}\mu}.
+\epsilon = \mu}.
 $$
 
 The factor $\epsilon$ is what the densities divide out, and it is put outside rather than inside so that each entry above stays a field over a length. Written with $c$, the same factor gives $c\,\epsilon\,\tilde F_2 = i\,c\,\vec D_2-\vec H_2$: the electric slot is the displacement and the magnetic slot is the magnetic field, so the product pairs the source with $\vec D_2$ and $\vec H_2$ directly.
@@ -618,7 +618,7 @@ Two things must be kept apart in using it. First, it is a *formal* correspondenc
 8. **The numerical identity.** $-\mathrm{ϙ}P_{\mathbb{B}_\Phi}(\tilde V_\Phi\tilde F)/c$ was checked against the component form at random configurations, with maximum relative discrepancy of order $10^{-15}$.
 9. **The mass shell.** $\tilde V_\Phi\tilde V_\Phi^\natural=-c^2$ and $\tilde P_\Phi\tilde P_\Phi^\natural=-m^2c^2$; differentiation gives $\tilde{\mathcal F}\tilde P_\Phi^\natural+\tilde P_\Phi\tilde{\mathcal F}^\natural=0$, whose components are $-\gamma^2mP_{\text{mech}}+\gamma^2m\vec f\cdot\vec v=0$ since $\vec f\cdot\vec v=P_{\text{mech}}$.
 10. **The field types in the force.** In the electric frame the force is $i\gamma\mathrm{ϙ}(\vec E\cdot\vec v)/c\,e_t+\gamma\mathrm{ϙ}\vec E$; in the magnetic frame it is $\gamma\mathrm{ϙ}\vec v\times\vec B$ with no work; in the generic frame $E_0^2=(I_1+\sqrt{I_1^2+4c^2I_2^2})/2$ and $B_0=I_2/E_0$.
-11. **The eigenvalues.** $\det(\eta\mathbb{1}-F)=\eta^4-(I_1/c^2)\eta^2-I_2^2/c^2$ and $\eta_\pm^2=(I_1\pm\sqrt{I_1^2+4c^2I_2^2})/(2c^2)$; a pure magnetic field gives $\pm iB$ with $\omega=\mathrm{ϙ}B/m$, a pure electric field $\pm E/c$.
+11. **The eigenvalues.** $\det(\eta\mathbb{1}-F)=\eta^4-(I_1)\eta^2-I_2^{2}$ and $\eta_\pm^2=(I_1\pm\sqrt{I_1^2+4c^2I_2^2})/(2c^2)$; a pure magnetic field gives $\pm iB$ with $\omega=\mathrm{ϙ}B/m$, a pure electric field $\pm E/c$.
 12. **The null invariant.** A null field has $\sum_{\imath}\nu_{\Phi,\imath}F_{\imath\jmath}=0$, and then $d(k\cdot P)/d\tau=(\mathrm{ϙ}/m)\sum_{\imath,\jmath}2\pi\nu_{\Phi,\imath}F_{\imath\jmath}P_{\jmath}=0$, so $k\cdot P$ is constant precisely when $I_1=I_2=0$.
 13. **The boost law.** $K_2^0=\gamma_b(K_0-i\vec v_b\cdot\vec K/c)$ and $\vec K_2=\vec K+\frac{\gamma_b-1}{v_b^2}(\vec v_b\cdot\vec K)\vec v_b-\gamma_b\frac{K_0}{c}\vec v_b$ agree with the components of $\tilde U\tilde{\mathcal F}\tilde U^*$ to order $10^{-15}$.
 14. **The field's rank-two law.** $\tilde F_2=\tilde U^\natural\tilde F\tilde U$ reproduces the bivector transformation and leaves $I_1$ and $I_2$ fixed; it is not the vector rule, which is why the field strength is not a four-vector.
@@ -640,7 +640,7 @@ $$
 
 Equivalently, $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = -\frac{ϙ}{2c}(\tilde{V}_{\Phi}\tilde{F} + \tilde{F}^{*}\tilde{V}_{\Phi})$; and since $\tilde{F}^{*} = -\bar{\tilde F}$, the formula may be written $-\frac{ϙ}{2c}(\tilde{V}_{\Phi}\tilde{F} - \bar{\tilde F}\tilde{V}_{\Phi})$. The conjugate field is essential: it carries the anti-self-dual half of the field tensor, and the electric and magnetic contributions can be separated only by combining the two halves. This resolves the open question recorded in the relativistic-mechanics article, and fixes the force notation: the four-force is written $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$, while $\tilde{F}$ is reserved for the field strength.
 
-The structural consequences are these. The four-force is orthogonal to the four-momentum, $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural} + \tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural} = 0$, so the mass shell $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2c^2$ is preserved and the rest mass is unchanged by the Lorentz force. The force's biquaternion norm $\langle\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\rangle_{\natural}$ is a Lorentz scalar equal to $ϙ^2\vec E_{\text{rest}}^2$, the squared electric field in the particle's rest frame. The field invariants $I_1 = \vec E^2 - c^2\vec B^2$ and $I_2 = \vec E\cdot\vec B$ classify the field as null, electric, magnetic, or generic, and thereby fix the simplest possible shape of the force and, for a uniform field, the characteristic rates of the motion: the eigenvalues of the field matrix solve $\eta^4 - (I_1/c^2)\eta^2 - I_2^2/c^2 = 0$. In the null case a null eigenvector $\vec\nu_\Phi$ of the field matrix gives one further invariant of the motion, $k\cdot P$. Finally, under boosts the four-force transforms in the vector representation, $\tilde{\mathcal F}_{\mathrm{frc},2} = \tilde U\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde U^{*}$, while the field transforms in the bivector representation, $\tilde{F}_2 = \tilde U^{\natural}\tilde{F}\tilde U$, and the product formula is covariant under the pair.
+The structural consequences are these. The four-force is orthogonal to the four-momentum, $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural} + \tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural} = 0$, so the mass shell $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2c^2$ is preserved and the rest mass is unchanged by the Lorentz force. The force's biquaternion norm $\langle\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\rangle_{\natural}$ is a Lorentz scalar equal to $ϙ^2\vec E_{\text{rest}}^2$, the squared electric field in the particle's rest frame. The field invariants $I_1 = \vec E^2 - c^2\vec B^2$ and $I_2 = \vec E\cdot\vec B$ classify the field as null, electric, magnetic, or generic, and thereby fix the simplest possible shape of the force and, for a uniform field, the characteristic rates of the motion: the eigenvalues of the field matrix solve $\eta^4 - (I_1)\eta^2 - I_2^{2} = 0$. In the null case a null eigenvector $\vec\nu_\Phi$ of the field matrix gives one further invariant of the motion, $k\cdot P$. Finally, under boosts the four-force transforms in the vector representation, $\tilde{\mathcal F}_{\mathrm{frc},2} = \tilde U\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde U^{*}$, while the field transforms in the bivector representation, $\tilde{F}_2 = \tilde U^{\natural}\tilde{F}\tilde U$, and the product formula is covariant under the pair.
 
 At the level of densities the companion programme replaces the per-particle force by the power–force biquaternion $\tilde{\mathcal F} = i\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$, whose scalar part is a power density and whose vector part splits into a Coulomb, a gravitational, a Lorentz and an electromass term; it is the density counterpart of the same product, with the per-particle $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ and the per-volume $\tilde{\mathcal F}$ kept strictly apart.
 

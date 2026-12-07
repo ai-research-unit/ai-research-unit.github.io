@@ -47,7 +47,7 @@ the agreement, so a high-$Z$ ion is where the coincidence survives and its use d
 |---|---|---|---|
 | Coulomb, $n=1$ | $Z\alpha$ | $Z\alpha$ | yes |
 | Coulomb, $n=2$ | $Z\alpha$ | $Z\alpha/2$ | no |
-| harmonic oscillator | not $Z\alpha$ | $\sqrt{2E/(m_ec^{2})}$ | no |
+| harmonic oscillator | not $Z\alpha$ | $\sqrt{2E/(m_e)}$ | no |
 | constant field | $e\mathcal E$ | grows with $x$ | no |
 
 Only the first row has the coincidence.

@@ -543,7 +543,7 @@ The elementary functions are the flows written out. Every direct function lies i
 
 **The completion.** [Fueter Theory for Biquaternions](../articles_maths/fueter-theory-for-biquaternions.html) proves Fueter's theorem, computes the affine kernel and states the Fueter–Sce hypotheses; [Biquaternion Analysis](../articles_maths/biquaternion-analysis.html), §*The Relation to Fueter and Clifford Analysis*, places the construction against the classical theory.
 
-**The integral.** [Biquaternion Integration](../articles_maths/biquaternion-integration.html) proves the Cauchy formula and its consequences and states the residue theorem; [The Two Integrals: The Action and the Transform, Confronted Rung by Rung](../articles_internal/the-two-integrals-the-action-and-the-transform-confronted-rung-by-rung.html) puts the action integral and the transform integral side by side and locates the point where they meet.
+**The integral.** [Biquaternion Integration](../articles_maths/biquaternion-integration.html) proves the Cauchy formula and its consequences and states the residue theorem; The Two Integrals: The Action and the Transform, Confronted Rung by Rung puts the action integral and the transform integral side by side and locates the point where they meet.
 
 **The sign patterns.** [Remarkable Subspaces and the Analysis](../articles_maths/remarkable-subspaces-and-the-analysis.html) gives the restriction table and the ellipticity criterion; [The Two Sectors: The Hermitian Split and the Four Bridges](the-two-sectors-the-hermitian-split-and-the-four-bridges.html) reads the sectors as the two halves of the physical world.
 

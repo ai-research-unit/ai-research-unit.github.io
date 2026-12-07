@@ -5,7 +5,7 @@
 
 **Claim.** The Liénard–Wiechert field of a charge splits exactly into a velocity part that falls as $1/R^2$ and is of electric type, and an acceleration part that falls as $1/R$ and is null — a zero divisor $\tilde F_a^2=0$ — so that radiation is the pointwise realisation of the zero-divisor cone.
 
-**Symbols:** $ϙ$ the charge, $\vec v$ and $\vec\beta=\vec v$ the velocity, $\gamma=1/\sqrt{1-\beta^2}$; $t_{\mathrm{ret}}^{\prime}=t^{\prime}-R/c$ the retarded time; $\vec R$ the retarded separation, $R=|\vec R|$, $\vec u_R=\vec R/R$; $\kappa=1-\vec u_R\cdot\vec\beta$, $D=R\kappa$; $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)$ the four-velocity with $\langle\tilde V_\Phi\rangle_\natural=-c^2$; $\tilde A_\Phi=ia_t^{\prime}e_t+\vec A$ the potential; $\tilde\Lambda_{\Phi,\mathrm{ret}}=(\tilde\nabla_\Phi)^\natural t_{\mathrm{ret}}^{\prime}$; $g=\mu ϙ/4\pi$; $I_1=\vec E^2-c^2\vec B^2$, $I_2=\vec E\cdot\vec B$.
+**Symbols:** $ϙ$ the charge, $\vec v$ and $\vec\beta=\vec v$ the velocity, $\gamma=1/\sqrt{1-\beta^2}$; $t_{\mathrm{ret}}^{\prime}=t^{\prime}-R/c$ the retarded time; $\vec R$ the retarded separation, $R=|\vec R|$, $\vec u_R=\vec R/R$; $\kappa=1-\vec u_R\cdot\vec\beta$, $D=R\kappa$; $\tilde V_\Phi=\gamma(i\,e_t+\vec v)$ the four-velocity with $\langle\tilde V_\Phi\rangle_\natural=-c^2$; $\tilde A_\Phi=ia_t^{\prime}e_t+\vec A$ the potential; $\tilde\Lambda_{\Phi,\mathrm{ret}}=(\tilde\nabla_\Phi)^\natural t_{\mathrm{ret}}^{\prime}$; $g=\mu ϙ/4\pi$; $I_1=\vec E^2-c^2\vec B^2$, $I_2=\vec E\cdot\vec B$.
 
 ## The Load-Bearing Ideas
 
@@ -44,7 +44,7 @@ $R|\vec E_a|$ is independent of $R$ where the velocity field falls one power fas
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-The field strength is a rank-two object, so the four-vector law $\tilde Q\mapsto\tilde U\tilde Q\tilde U^*$ does not apply to it; the correct boost is the similarity $\tilde F_2=\tilde U_{\Psi,\mathrm b}^\natural\tilde F\tilde U_{\Psi,\mathrm b}=\tilde U_{\Psi,\mathrm b}^{-1}\tilde F\tilde U_{\Psi,\mathrm b}$, which reproduces $\vec E_{\parallel,2}=\vec E_\parallel$, $\vec E_{\perp,2}=\gamma(\vec E_\perp+\vec v_b\times\vec B_\perp)$ and $\vec B_{\perp,2}=\gamma(\vec B_\perp-\frac{1}{c^2}\vec v_b\times\vec E_\perp)$. Across six random boosts and random test fields the similarity matched the standard formulas to $4\times10^{-16}$. Boosting the rest-frame Coulomb field to the lab reproduces the velocity field exactly: for $\vec v=(0.35,-0.25,0.45)c$ with $R=2.609$ and $\kappa=0.439$, the two agreed to $7\times10^{-18}$.
+The field strength is a rank-two object, so the four-vector law $\tilde Q\mapsto\tilde U\tilde Q\tilde U^*$ does not apply to it; the correct boost is the similarity $\tilde F_2=\tilde U_{\Psi,\mathrm b}^\natural\tilde F\tilde U_{\Psi,\mathrm b}=\tilde U_{\Psi,\mathrm b}^{-1}\tilde F\tilde U_{\Psi,\mathrm b}$, which reproduces $\vec E_{\parallel,2}=\vec E_\parallel$, $\vec E_{\perp,2}=\gamma(\vec E_\perp+\vec v_b\times\vec B_\perp)$ and $\vec B_{\perp,2}=\gamma(\vec B_\perp-\vec v_b\times\vec E_\perp)$. Across six random boosts and random test fields the similarity matched the standard formulas to $4\times10^{-16}$. Boosting the rest-frame Coulomb field to the lab reproduces the velocity field exactly: for $\vec v=(0.35,-0.25,0.45)c$ with $R=2.609$ and $\kappa=0.439$, the two agreed to $7\times10^{-18}$.
 
 ## What the Article Does Not Claim
 

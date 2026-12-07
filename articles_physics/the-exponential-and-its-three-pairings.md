@@ -610,7 +610,6 @@ Eight readings, each with a boundary. The word is a flow split into rate and fra
 - [The Rest Frame and the Exceptional Point](the-rest-frame-and-the-exceptional-point.html), the two strata as two physical situations.
 - [The Eigenspinor: The Lorentz Rotor as a Function of Proper Time](the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html), the half-angle attached to a worldline.
 - [Similitudes Between Biquaternion Rotors and Hamiltonian Flow](similitudes-between-biquaternion-rotors-and-hamiltonian-flow.html), the rotor's conjugation read as a flow.
-- [The Coupled Dirac Equation in Biquaternionic Polar Variables](../articles_internal/archives/Standard Model Approximations/the-coupled-dirac-equation-in-the-non-quantum-limit.html), the two modes read as two polar variables.
 - [Norm and Pairing Conventions](norm-and-pairing-conventions.html), §*The Four Objects Called a Boost*, the bookkeeping of the factor two.
 - [Exercise: Boosting a Four-Velocity and Rapidity Composition](exercise-boosting-a-four-velocity-and-rapidity-composition.html), the worked case of the doubling.
 - [The Harmonic Analysis: The Transform as a Change of Description](the-harmonic-analysis-a-change-of-description.html), the preceding entry, where the exponent is read as a kernel instead of as a frame.

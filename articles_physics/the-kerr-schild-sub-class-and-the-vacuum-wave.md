@@ -152,7 +152,6 @@ With a constant null direction and a varying profile the class is a plane-fronte
 - [Curved Spacetime and the Biquaternion Framework](curved-spacetime-and-the-biquaternion-framework.html), for the frame route this class sits inside, and for the local-scale route it leaves behind.
 - [Gravitational Waves in Biquaternionic Form](gravitational-waves-in-biquaternionic-form.html), for the wave sector proper: the trace-reversed perturbation and the harmonic fixing condition.
 - [The Light Cone as the Biquaternion Zero-Divisor Cone](the-light-cone-as-the-biquaternion-zero-divisor-cone.html), for nullity as the zero-divisor condition.
-- [Zero Divisors as a Physical Locus in Biquaternionic Form](../articles_internal/archives/Standard Model Approximations/zero-divisors-as-a-physical-locus-in-biquaternionic-form.html), for the null cone as a locus and not merely an algebraic condition.
 - [The Algebrodynamical Programme](the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry.html), for the same deformation written with half the profile.
 - [The Complex-Displaced Singularity and the Circle Electron](the-complex-displaced-singularity-and-the-circle-electron.html), for the ring the member carries.
 - [Null Electromagnetic Fields and the Shear-Free Congruence](null-electromagnetic-fields-and-the-shear-free-congruence.html), for the null congruence as an algebraic object.

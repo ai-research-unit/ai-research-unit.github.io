@@ -12,7 +12,7 @@ is what the corner's cutoff is. The non-relativistic theory is an effective theo
 scale is the electron mass. The article asks where the cutoff sits, what it cuts, and why the cutoff and the error
 bar are the same number.
 
-**The claim.** The cutoff is $\Lambda=m_ec^{2}=1.67\times10^{-23}$, the positron threshold, and the corner's own error bar is
+**The claim.** The cutoff is $\Lambda=m_e=1.67\times10^{-23}$, the positron threshold, and the corner's own error bar is
 the expansion parameter at that cutoff: $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact terms'
 divergences are absorbed by the matching at $\Lambda$ and add no new counterterm. The corner's regulator is its
 coordinate, and its subtraction is one matching.
@@ -21,7 +21,7 @@ coordinate, and its subtraction is one matching.
 
 $$
 \boxed{\;
-\Lambda=m_ec^{2}=1.67\times10^{-23},
+\Lambda=m_e=1.67\times10^{-23},
 \qquad
 \frac{1}{\Lambda}=\frac{\lambda_{m_e}}{2\pi}=9.53\times10^{21},
 \qquad
@@ -36,7 +36,7 @@ it is not the ultraviolet regulator of the relativistic theory, which is dimensi
 and it is not a renormalisation-group analysis, which the corner does not need. It is the corner's own cutoff, named
 and priced.
 
-**Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the pair threshold is $2m_ec^{2}=3.34\times10^{-23}$. The
+**Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the pair threshold is $2m_e=3.34\times10^{-23}$. The
 atomic momentum is $p\sim Z\alpha m_ec=1.21\times10^{-25}$, so $p/\Lambda=Z\alpha=7.3\times10^{-3}$ and
 $(p/\Lambda)^{2}=5.3\times10^{-5}$. The length $1/\Lambda$ is one radian of the Compton wavelength,
 $9.53\times10^{21}$.
@@ -45,7 +45,7 @@ $9.53\times10^{21}$.
 
 The corner's cutoff is a physical threshold, and that makes its regulator unlike the relativistic one.
 
-**What the cutoff cuts.** Above $\Lambda$ the two-component description fails: a photon of energy above $2m_ec^{2}$
+**What the cutoff cuts.** Above $\Lambda$ the two-component description fails: a photon of energy above $2m_e$
 can produce a pair, and the two-component field has no pair to produce. The cutoff therefore cuts the modes that the
 corner deleted, and it cuts them at the energy at which they would appear.
 
@@ -187,7 +187,7 @@ one the parent theory takes; the corner takes the other, and the cutoff is its p
 content is the four coefficients plus the Coulomb problem. Every statement beyond those three is either the parent
 theory's or another corner's.
 
-**The cutoff's two readings.** Read as an energy, $\Lambda=m_ec^{2}=1.67\times10^{-23}$ is the pair threshold. Read as a
+**The cutoff's two readings.** Read as an energy, $\Lambda=m_e=1.67\times10^{-23}$ is the pair threshold. Read as a
 momentum, $\Lambda=m_ec$ gives $2\pi\Lambda=1.05\times10^{-22}$, and as a length, the Compton
 wavelength $5.99\times10^{22}$. The three are one scale and the conversion between them is the corpus's
 convention, not a physical statement.
@@ -203,7 +203,7 @@ kind.
 
 ## Checks
 
-1. The cutoff. $\Lambda=m_ec^{2}=1.67\times10^{-23}$.
+1. The cutoff. $\Lambda=m_e=1.67\times10^{-23}$.
 2. The length. $1/\Lambda=9.53\times10^{21}$.
 3. The atomic momentum. $p=Z\alpha m_ec=1.21\times10^{-25}$.
 4. The expansion parameter. $p/\Lambda=Z\alpha=7.3\times10^{-3}$.
@@ -221,7 +221,7 @@ kind.
 
 ## Summary
 
-The corner's cutoff is the positron threshold, $\Lambda=m_ec^{2}=1.67\times10^{-23}$, and its error bar is the expansion
+The corner's cutoff is the positron threshold, $\Lambda=m_e=1.67\times10^{-23}$, and its error bar is the expansion
 parameter at that cutoff, $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact terms' divergences are
 absorbed by one matching at $\Lambda$, and the corner needs no other counterterm and no running.
 
@@ -241,7 +241,7 @@ its error is the distance from the cutoff measured in the same units.
 
 | symbol | meaning |
 |---|---|
-| $\Lambda$ | the cutoff, $m_ec^{2}$ |
+| $\Lambda$ | the cutoff, $m_e$ |
 | $p$ | the atomic momentum, $Z\alpha m_ec$ |
 | $p/\Lambda$ | the expansion parameter |
 | $1/\Lambda$ | $9.53\times10^{21}$ |

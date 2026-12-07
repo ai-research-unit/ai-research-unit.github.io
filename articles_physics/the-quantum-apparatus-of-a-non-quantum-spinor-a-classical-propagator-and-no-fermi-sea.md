@@ -100,5 +100,4 @@ The non-quantum spinor has a classical Green's function and no quantum apparatus
 
 - [The Dirac Equation in the Non-Quantum Limit](the-dirac-equation-in-the-non-quantum-limit.html). The equation and the constraint count.
 - [The Lagrangian and the Dirac Equation in the Non-Quantum Limit](the-lagrangian-and-the-dirac-equation-in-the-non-quantum-limit.html). The action and the polarisation.
-- [Thomas Precession as a Biquaternion Rotor Effect](../articles_internal/archives/Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html). The classical spin dynamics.
 - [Standard Model: the approximations](../physics.html). The classical limit, where this article stands in the ladder.

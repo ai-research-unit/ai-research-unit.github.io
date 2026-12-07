@@ -109,6 +109,5 @@ Proca is the contrast that makes it sharp: the same carrier, the same mass term,
 - [Which Terms Survive: Invariance as a Linear Condition on a Density](which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html) — the filter this article instantiates four times.
 - [The Lagrangian and Quantum Chromodynamics: The Triplet, the Octet and the Feynman Rules](the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules.html) — the gluon sentence.
 - [The Lagrangian and the Primordial Model](the-lagrangian-and-the-primordial-model.html) — "No mass for the fifteen."
-- [The Lagrangian and the Proca Equation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-lagrangian-and-the-proca-equation.html) — the contrast: a tensor, not a connection.
 - [Electroweak Symmetry Breaking: The Doublet, the Potential and the Vector Boson Masses](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html) — the route to a massive vector once the mass term is excluded.
 - [Two Filters That Never Meet: Invariance and Helmholtz](two-filters-that-never-meet-invariance-and-helmholtz.html) — why this exclusion is not a statement about the existence of an action.

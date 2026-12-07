@@ -159,5 +159,3 @@ refuses stability read as success. Free is not confined, and the article's numbe
 - [The OZI Rule](../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html). The limit's selection rule.
 - [The Baryon as $N$ Quarks](../articles_physics/the-baryon-as-n-quarks-why-only-one-mass-grows.html). The other sector's scaling.
 - [Confinement and the Loss of Partonic Information](../articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html). What the limit assumes.
-- [The Large-Coupling Corner](../articles_internal/archives/Approximations/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html). The other corner that confronts confinement.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 5's neighbouring-objects slot.

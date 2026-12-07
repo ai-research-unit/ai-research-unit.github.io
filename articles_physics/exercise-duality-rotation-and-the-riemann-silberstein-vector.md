@@ -293,7 +293,7 @@ $$
 = \cosh\theta_{\mathrm{rpd}}\,E_0\,\vec e_x,
 $$
 $$
-\vec B_{\mathrm D} = \gamma\left(\vec B - \frac{1}{c^2}\vec v_b\times\vec E\right) - \frac{\gamma-1}{v_b^2}\left(\vec v_b\cdot\vec B\right)\vec v_b
+\vec B_{\mathrm D} = \gamma\left(\vec B - \vec v_b\times\vec E\right) - \frac{\gamma-1}{v_b^2}\left(\vec v_b\cdot\vec B\right)\vec v_b
 = -\sinh\theta_{\mathrm{rpd}}\,E_0\,\vec e_y,
 $$
 using $\gamma = \cosh\theta_{\mathrm{rpd}}$ and $\gamma v_b = \sinh\theta_{\mathrm{rpd}}$, so

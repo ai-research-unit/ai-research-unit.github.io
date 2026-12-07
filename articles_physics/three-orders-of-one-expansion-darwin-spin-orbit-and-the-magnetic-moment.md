@@ -38,7 +38,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Standing.** The charge is $e$, the mass $m_e=1.6698\times10^{-23}$, and the expansion parameter is $v\sim Z\alpha$. The
 orders differ by one factor of $(v)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ each, because the expansion is in powers of
-$p/m$ and the momenta are atomic. The fine-structure scale is $(Z\alpha)^{4}m_ec^{2}=4.7381\times10^{-32}$, the
+$p/m$ and the momenta are atomic. The fine-structure scale is $(Z\alpha)^{4}m_e=4.7381\times10^{-32}$, the
 $2P$ splitting is one thirty-second of it, $1.4704\times10^{-33}$, and the Lamb splitting is
 $1.4280\times10^{-34}$.
 
@@ -101,7 +101,7 @@ i\partial_0\psi=\Bigl[-\frac{\mathbf D^{2}}{2m}-\frac{\mathbf D^{4}}{8m^{3}}
 -c_S\frac{e}{4m^{2}}\boldsymbol\sigma\cdot(\mathbf E\times\mathbf D)\Bigr]\psi .
 $$
 
-**What each order does to a level.** The $p^{4}$ term shifts every level by an amount of order $(Z\alpha)^{4}m_ec^{2}$
+**What each order does to a level.** The $p^{4}$ term shifts every level by an amount of order $(Z\alpha)^{4}m_e$
 with an $n$- and $l$-dependent coefficient; the Darwin term shifts only the $s$-levels, because $\nabla\!\cdot\!\mathbf E$
 is a delta function at the origin for a point Coulomb source; the spin–orbit term splits each $l\neq0$ level into
 $j=l\pm\frac12$; the magnetic term splits the levels in an external field.
@@ -119,8 +119,8 @@ combination.
 **The Dirac expansion.** The exact Dirac Coulomb energy, expanded in $(Z\alpha)^{2}$, gives
 
 $$
-E_{nj}=m_ec^{2}-\frac{(Z\alpha)^{2}m_ec^{2}}{2n^{2}}
--\frac{(Z\alpha)^{4}m_ec^{2}}{2n^{3}}\Bigl(\frac{1}{j+\frac12}-\frac{3}{4n}\Bigr)+\cdots,
+E_{nj}=m_e-\frac{(Z\alpha)^{2}m_e}{2n^{2}}
+-\frac{(Z\alpha)^{4}m_e}{2n^{3}}\Bigl(\frac{1}{j+\frac12}-\frac{3}{4n}\Bigr)+\cdots,
 $$
 
 and the second correction is the sum of the three orders' contributions: the $p^{4}$ term, the Darwin term and the
@@ -136,7 +136,7 @@ is the sum of the other two.
 **The fine structure.** The difference between the $p$-levels' two $j$ values is pure spin–orbit (the $p^{4}$ and
 Darwin terms are $j$-independent for fixed $l$). That is why the fine-structure splitting isolates $c_S$ better than
 any other measurement: the other two orders cancel in the difference. The $2P$ splitting is
-$\frac{1}{32}(Z\alpha)^{4}m_ec^{2}=1.4704\times10^{-33}$.
+$\frac{1}{32}(Z\alpha)^{4}m_e=1.4704\times10^{-33}$.
 
 **The Lamb shift.** The $2S_{1/2}$–$2P_{1/2}$ difference is not pure spin–orbit, because the Dirac equation makes
 the two levels degenerate. The difference is the Lamb shift, and its leading term is the loop's
@@ -194,8 +194,8 @@ the same numbers and loses the operator language, and it is the branch the corpu
 The corner takes the other, and the price is the truncation the article has priced.
 
 **The contrast with the Lamb shift.** The three operators shift levels by amounts fixed by the Coulomb
-wavefunction's expectation values, and the shifts are $(Z\alpha)^{4}m_ec^{2}$ in size. The Lamb shift is
-$(Z\alpha)^{5}m_ec^{2}\ln(1/\alpha)$ and is not among them: it is the loop's, and the article that prices it is the
+wavefunction's expectation values, and the shifts are $(Z\alpha)^{4}m_e$ in size. The Lamb shift is
+$(Z\alpha)^{5}m_e\ln(1/\alpha)$ and is not among them: it is the loop's, and the article that prices it is the
 neighbour. The three orders and the logarithm are therefore two different bookkeepings, and the corner holds both
 without confusing them.
 
@@ -209,8 +209,8 @@ the proton-radius article prices the closure's failure.
 1. The orders. $1/m$ magnetic, $1/m^{2}$ Darwin and spin–orbit, $1/m^{3}$ relativistic kinetic.
 2. The successive ratio. One factor of $(Z\alpha)^{2}=5.3\times10^{-5}$ per order.
 3. The $1/m^{3}$-to-$1/m$ ratio. $(Z\alpha)^{4}=2.8\times10^{-9}$.
-4. The fine-structure scale. $(Z\alpha)^{4}m_ec^{2}=4.7381\times10^{-32}$.
-5. The $2P$ splitting. $\frac{1}{32}(Z\alpha)^{4}m_ec^{2}=1.4704\times10^{-33}$.
+4. The fine-structure scale. $(Z\alpha)^{4}m_e=4.7381\times10^{-32}$.
+5. The $2P$ splitting. $\frac{1}{32}(Z\alpha)^{4}m_e=1.4704\times10^{-33}$.
 6. The Lamb splitting. $1.4280\times10^{-34}$.
 7. The tree coefficients. $c_F=c_D=c_S=1$.
 8. The one-loop magnetic. $c_F-1=\alpha/\pi=2.32\times10^{-3}$.

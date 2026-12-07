@@ -15,7 +15,7 @@ This is one of the exercises in the electromagnetism series. It applies the appa
 $$
 D = R - \vec R\cdot\vec\beta = R\kappa, \qquad \kappa = 1 - \vec u_R\cdot\vec\beta,
 $$
-the Liénard–Wiechert potential is $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\,\tilde{V}_{\Phi}/\gamma$ with the four-velocity $\tilde{V}_{\Phi} = \gamma\left(ic\,e_t + \vec v(t'_{\mathrm{ret}})\right)$, and its field splits as
+the Liénard–Wiechert potential is $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\,\tilde{V}_{\Phi}/\gamma$ with the four-velocity $\tilde{V}_{\Phi} = \gamma\left(i\,e_t + \vec v(t'_{\mathrm{ret}})\right)$, and its field splits as
 $$
 \tilde{F} = \tilde{F}_v + \tilde{F}_a,
 $$
@@ -55,7 +55,7 @@ D = R\kappa = -\frac{1}{c}\,\mathrm{Sc}\!\left((\tilde{V}_{\Phi}/\gamma)(iR\,e_t
 \qquad
 \langle\tilde{V}_{\Phi}/\gamma\rangle_{\natural} = -\frac{c^2}{\gamma^2},
 $$
-with $iR\,e_t + \vec R \in \mathbb{B}_{\Phi}$ and the four-velocity $\tilde{V}_{\Phi} = \gamma\left(ic\,e_t+\vec v(t'_{\mathrm{ret}})\right) \in \mathbb{B}_{\Phi}$. (c) Extract $\xi_{\mathrm{scp}}$ and $\vec A$ and verify $\vec A = \frac{\vec v}{c^2}\xi_{\mathrm{scp}}$.
+with $iR\,e_t + \vec R \in \mathbb{B}_{\Phi}$ and the four-velocity $\tilde{V}_{\Phi} = \gamma\left(i\,e_t+\vec v(t'_{\mathrm{ret}})\right) \in \mathbb{B}_{\Phi}$. (c) Extract $\xi_{\mathrm{scp}}$ and $\vec A$ and verify $\vec A = \frac{\vec v}{c^2}\xi_{\mathrm{scp}}$.
 
 **Solution (a).** Differentiate $t'_{\mathrm{ret}} = t' - R/c$ at fixed field point. Since $R = |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}})|$,
 $$
@@ -83,7 +83,7 @@ Two points are worth recording because they are used implicitly throughout. Firs
 $$
 D = R - \vec R\cdot\vec\beta = R\left(1-\vec u_R\cdot\vec\beta\right) = R\kappa .
 $$
-The scalar-part identity follows from the multiplication rule $\mathrm{Sc}(\tilde Q_3\tilde Q_4) = Q_{3t}Q_{4t} - \vec Q_3\cdot\vec Q_4$ applied to $\tilde{V}_{\Phi}/\gamma = ic\,e_t + \vec v$ and $(iR\,e_t+\vec R)^{\natural} = iR\,e_t - \vec R$:
+The scalar-part identity follows from the multiplication rule $\mathrm{Sc}(\tilde Q_3\tilde Q_4) = Q_{3t}Q_{4t} - \vec Q_3\cdot\vec Q_4$ applied to $\tilde{V}_{\Phi}/\gamma = i\,e_t + \vec v$ and $(iR\,e_t+\vec R)^{\natural} = iR\,e_t - \vec R$:
 $$
 \mathrm{Sc}\!\left((\tilde{V}_{\Phi}/\gamma)(iR\,e_t+\vec R)^{\natural}\right)
 = (ic)(iR) - \vec v\cdot(-\vec R)
@@ -278,10 +278,10 @@ $$
 \qquad
 \tanh\theta_{\mathrm{rpd},b} = v_b,
 $$
-carries the *laboratory* to the frame moving with $+\vec v_b$. Applied to the rest four-velocity $\tilde{V}_{\Phi,0} = ic\,e_t$ it gives
+carries the *laboratory* to the frame moving with $+\vec v_b$. Applied to the rest four-velocity $\tilde{V}_{\Phi,0} = i\,e_t$ it gives
 $$
 \tilde U_{\Psi,\mathrm b}\,\tilde{V}_{\Phi,0}\,\tilde U_{\Psi,\mathrm b}^{*}
-= ic\,e_t\,\tilde U_{\Psi,\mathrm b}^2
+= i\,e_t\,\tilde U_{\Psi,\mathrm b}^2
 = ic\left(\cosh\theta_{\mathrm{rpd},b} + i\sinh\theta_{\mathrm{rpd},b}\,\vec u\right)
 = ic\cosh\theta_{\mathrm{rpd},b} - c\sinh\theta_{\mathrm{rpd},b}\,\vec u,
 $$
@@ -300,7 +300,7 @@ $$
 \quad
 \vec B_{\parallel,2} = \vec B_\parallel,
 \quad
-\vec B_{\perp,2} = \gamma\left(\vec B_\perp - \frac{1}{c^2}\vec v_b\times\vec E_\perp\right)
+\vec B_{\perp,2} = \gamma\left(\vec B_\perp - \vec v_b\times\vec E_\perp\right)
 $$
 to machine precision. Across six random boosts and random test fields, the similarity $\tilde U_{\Psi,\mathrm b}^{\natural}\tilde{F}\tilde U_{\Psi,\mathrm b}$ matched the standard formulas to $4\times10^{-16}$, while $\tilde U_{\mathrm{lor}}\tilde{F}\tilde U_{\mathrm{lor}}{}^{*}$ and its variants did not. The similarity preserves purity of the vector, $\mathrm{Sc}(\tilde U_{\Psi,\mathrm b}^{\natural}\tilde{F}\tilde U_{\Psi,\mathrm b}) = \mathrm{Sc}(\tilde{F}) = 0$, as it must.
 
@@ -355,7 +355,7 @@ again with $|D-R\kappa| = 0$ and the field identity holding to $7\times10^{-12}$
 1. **The retarded-time derivative.** $\partial t'_{\mathrm{ret}}/\partial t'=1+(\vec u_R\cdot\vec v)\,\partial t'_{\mathrm{ret}}/\partial t'$ rearranges to $(1-\vec u_R\cdot\vec\beta)\,\partial t'_{\mathrm{ret}}/\partial t'=1$, that is $\partial t'_{\mathrm{ret}}/\partial t'=1/\kappa$ with $\kappa=1-\vec u_R\cdot\vec\beta$.
 2. **The retarded gradient.** $\vec\nabla_\Phi R=\vec u_R-(\vec u_R\cdot\vec v)\vec\nabla_\Phi t'_{\mathrm{ret}}$ and $\kappa\vec\nabla_\Phi t'_{\mathrm{ret}}=-\vec u_R/c$ give $\vec\nabla_\Phi t'_{\mathrm{ret}}=-\vec u_R/(c\kappa)$.
 3. **The denominator.** $D=R-\vec R\cdot\vec\beta=R(1-\vec u_R\cdot\vec\beta)=R\kappa$.
-4. **The scalar pairing.** $\mathrm{Sc}((ic\,e_t+\vec v)(iRe_t-\vec R))=(ic)(iR)-\vec v\cdot(-\vec R)=-cR+\vec v\cdot\vec R=-cD$, so $D=-\mathrm{Sc}((\tilde V_{\Phi}/\gamma)(iRe_t+\vec R)^{\natural})/c$.
+4. **The scalar pairing.** $\mathrm{Sc}((i\,e_t+\vec v)(iRe_t-\vec R))=(ic)(iR)-\vec v\cdot(-\vec R)=-cR+\vec v\cdot\vec R=-cD$, so $D=-\mathrm{Sc}((\tilde V_{\Phi}/\gamma)(iRe_t+\vec R)^{\natural})/c$.
 5. **The null separation.** $\langle iRe_t+\vec R\rangle_{\natural}=(iR)^2+|\vec R|^2=-R^2+R^2=0$.
 6. **The four-velocity norms.** $\langle\tilde V_{\Phi}\rangle_{\natural}=\gamma^2(-c^2+|\vec v|^2)=-c^2\gamma^2(1-\beta^2)=-c^2$, and dividing by $\gamma^2$ gives $\langle\tilde V_{\Phi}/\gamma\rangle_{\natural}=-c^2/\gamma^2$.
 7. **The potential split.** $\xi_{\mathrm{scp}}=ϙ/(4\pi\epsilon D)$ and $\vec A=(\mu ϙ/4\pi D)\vec v=(\vec v/c^2)\xi_{\mathrm{scp}}$, since $\mu c^2=1/\epsilon$.
@@ -369,7 +369,7 @@ again with $|D-R\kappa| = 0$ and the field identity holding to $7\times10^{-12}$
 
 ## Summary
 
-The Liénard–Wiechert potential of a point charge is the single biquaternion $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\tilde{V}_{\Phi}/\gamma$, built from the null retarded separation $iR\,e_t+\vec R$ and the four-velocity $\tilde{V}_{\Phi} = \gamma\left(ic\,e_t+\vec v(t'_{\mathrm{ret}})\right)$, paired through $D = R\kappa = -\frac{1}{c\gamma}\,\mathrm{Sc}\!\left(\tilde{V}_{\Phi}(iR\,e_t+\vec R)^{\natural}\right)$ with $\kappa = 1-\vec u_R\cdot\vec\beta$. Differentiating it once with the biquaternionic gradient gives the whole field, because the retarded time satisfies $(\tilde\nabla_\Phi)^{\natural}t'_{\mathrm{ret}} = \frac{1}{c\kappa}\left(-ie_t+\vec u_R\right)$, a null biquaternion. The field separates exactly into a part independent of the acceleration and a part linear in it,
+The Liénard–Wiechert potential of a point charge is the single biquaternion $\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\tilde{V}_{\Phi}/\gamma$, built from the null retarded separation $iR\,e_t+\vec R$ and the four-velocity $\tilde{V}_{\Phi} = \gamma\left(i\,e_t+\vec v(t'_{\mathrm{ret}})\right)$, paired through $D = R\kappa = -\frac{1}{c\gamma}\,\mathrm{Sc}\!\left(\tilde{V}_{\Phi}(iR\,e_t+\vec R)^{\natural}\right)$ with $\kappa = 1-\vec u_R\cdot\vec\beta$. Differentiating it once with the biquaternionic gradient gives the whole field, because the retarded time satisfies $(\tilde\nabla_\Phi)^{\natural}t'_{\mathrm{ret}} = \frac{1}{c\kappa}\left(-ie_t+\vec u_R\right)$, a null biquaternion. The field separates exactly into a part independent of the acceleration and a part linear in it,
 $$
 \tilde{F}_v = \frac{g}{D^2}\left[\left(\vec u_R-\vec\beta\right)\tilde{V}_{\Phi}/\gamma + \frac{2\,dD_{0}/dt'_{\mathrm{ret}}}{c\kappa}\tilde{\mathcal L}_{\Phi,\mathrm{ret}}\tilde{V}_{\Phi}/\gamma\right],
 \qquad
@@ -405,8 +405,8 @@ The exercise confirms the parent's field formulas on accelerated worldlines and 
 | $d\vec\beta/dt'_{\mathrm{ret}}$ | Retarded-time acceleration (derivative $d/dt'_{\mathrm{ret}}$ throughout) |
 | $\gamma = (1-\beta^2)^{-1/2}$ | Lorentz factor of the retarded velocity |
 | $\kappa = 1-\vec u_R\cdot\vec\beta$ | Retarded denominator; $D = R\kappa$ |
-| $\tilde{V}_{\Phi} = \gamma\left(ic\,e_t+\vec v(t'_{\mathrm{ret}})\right)$ | Four-velocity biquaternion, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ |
-| $\tilde{V}_{\Phi}/\gamma = ic\,e_t+\vec v(t'_{\mathrm{ret}})$ | Retarded coordinate velocity, the four-velocity divided by $\gamma$ |
+| $\tilde{V}_{\Phi} = \gamma\left(i\,e_t+\vec v(t'_{\mathrm{ret}})\right)$ | Four-velocity biquaternion, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ |
+| $\tilde{V}_{\Phi}/\gamma = i\,e_t+\vec v(t'_{\mathrm{ret}})$ | Retarded coordinate velocity, the four-velocity divided by $\gamma$ |
 | $iR\,e_t+\vec R$ | Retarded null separation, in $\mathbb{B}_{\Phi}$ |
 | $\tilde\Lambda_{\Phi,\mathrm{ret}} = (\tilde\nabla_\Phi)^{\natural}t'_{\mathrm{ret}} = \frac{1}{c\kappa}(-ie_t+\vec u_R)$ | Gradient of the retarded time (null, hence a zero divisor and not $*$-unitary) |
 | $\tilde{\mathcal L}_{\Phi,\mathrm{ret}} = \tilde{\mathcal L}_{\Phi}(\vec u_R) = i\tilde\Pi_{\mathrm{id}}(\vec u_R) = \tfrac{i}{2}e_t-\tfrac12\vec u_R$ | Future null four-vector of the retarded pure state; the null factor of $\tilde\Lambda_{\Phi,\mathrm{ret}}$ is $-2\tilde{\mathcal L}_{\Phi,\mathrm{ret}}$ |

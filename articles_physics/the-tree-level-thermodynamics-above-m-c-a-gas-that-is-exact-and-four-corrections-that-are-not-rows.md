@@ -101,4 +101,3 @@ Three of the four corrections the corner declines would shift terms the closure 
 - [The Tree-Level Action Above $M_{\mathrm{VR}}$](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html). The spectrum whose gas this is.
 - [The Tree-Level Fluid Above $M_{\mathrm{VR}}$](the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html). The same corner in flow variables.
 - [The Mean-Field Fluid Above $M_{\mathrm{VR}}$](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html). The gas written out, with the trace identity.
-- [The Derivative Cut Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html). The other corner that declines an operator rather than a loop.

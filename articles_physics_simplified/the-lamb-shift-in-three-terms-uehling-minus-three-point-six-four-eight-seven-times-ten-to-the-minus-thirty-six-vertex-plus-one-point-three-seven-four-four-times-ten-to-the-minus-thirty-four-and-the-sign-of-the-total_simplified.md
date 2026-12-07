@@ -23,7 +23,7 @@ $$
 
 ### 1. The degeneracy and its breaking
 
-The Dirac equation makes the $2S_{1/2}$ and $2P_{1/2}$ levels of hydrogen degenerate to all orders in $Z\alpha$. The Lamb shift is the breaking, and it is of order $(Z\alpha)^{5}m_ec^{2}=3.4596\times10^{-34}$ times a coefficient: the extra factor $\alpha$ and the logarithm are what place it below the fine structure.
+The Dirac equation makes the $2S_{1/2}$ and $2P_{1/2}$ levels of hydrogen degenerate to all orders in $Z\alpha$. The Lamb shift is the breaking, and it is of order $(Z\alpha)^{5}m_e=3.4596\times10^{-34}$ times a coefficient: the extra factor $\alpha$ and the logarithm are what place it below the fine structure.
 
 ### 2. The two diagrams
 

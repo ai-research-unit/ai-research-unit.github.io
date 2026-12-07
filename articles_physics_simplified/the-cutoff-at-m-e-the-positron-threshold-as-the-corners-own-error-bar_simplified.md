@@ -5,11 +5,11 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The cutoff is $\Lambda=m_ec^{2}=1.67\times10^{-23}$, the positron threshold, and the corner's error bar is the expansion parameter at that cutoff, $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact divergences are absorbed by one matching at $\Lambda$; the cutoff and the error bar are the same number.
+**Claim.** The cutoff is $\Lambda=m_e=1.67\times10^{-23}$, the positron threshold, and the corner's error bar is the expansion parameter at that cutoff, $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact divergences are absorbed by one matching at $\Lambda$; the cutoff and the error bar are the same number.
 
 $$
 \boxed{\;
-\Lambda=m_ec^{2}=1.67\times10^{-23},
+\Lambda=m_e=1.67\times10^{-23},
 \qquad
 \frac{1}{\Lambda}=\frac{\lambda_{m_e}}{2\pi}=9.53\times10^{21},
 \qquad
@@ -55,7 +55,7 @@ At $p\sim\Lambda$ the expansion parameter is one, the contact series diverges, a
 
 | reading | value |
 |---|---|
-| energy | $m_ec^{2}=1.67\times10^{-23}$ |
+| energy | $m_e=1.67\times10^{-23}$ |
 | momentum | $m_ec=1.67\times10^{-23}$ |
 | length | $\lambda_{m_e}=5.99\times10^{22}$ |
 | error bar | $(p/m_e)^{2}$ uniformly |
@@ -85,7 +85,7 @@ Every diagram with internal momenta below $m_ec$ survives; every diagram needing
 
 ## One-Sentence Version
 
-The corner's cutoff is the positron threshold $\Lambda=m_ec^{2}$, its subtraction is a single matching there, and its error bar is the expansion parameter at that cutoff, $(Z\alpha)^{2}=5.3\times10^{-5}$.
+The corner's cutoff is the positron threshold $\Lambda=m_e$, its subtraction is a single matching there, and its error bar is the expansion parameter at that cutoff, $(Z\alpha)^{2}=5.3\times10^{-5}$.
 
 ## What This Simplification Omits
 

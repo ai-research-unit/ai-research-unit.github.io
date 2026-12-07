@@ -40,7 +40,7 @@ The two conditions are not of the same kind. $\mathbb{B}_{H}$ is a real form of 
 The Lorentzian path integral $Z=\int\mathcal{D}\xi\exp(i\theta_{\mathrm{act}})$ has an oscillating, not absolutely convergent integrand; after the rotation $Z_{E}=\int\mathcal{D}\xi\exp(-S_{E}[\xi]\,2\pi)$ has a decaying one. The wave operator $-\partial^{2}/\partial {r'_{t}}^{2}+\Delta_{\Phi}$ becomes the Euclidean Laplacian, and in the biquaternion reading the Lorentzian field on $\mathbb{B}_{\Phi}$ is continued to a field on $\mathbb{B}_{H}$ by $ir'_{t}\mapsto c\tau$, with the d'Alembertian
 
 $$
-\Box_{\Phi}=\Delta_{\Phi}-\frac{\partial^{2}}{\partial {r'_{t}}^{2}}\qquad\longrightarrow\qquad \Box_{\Phi}=\frac{1}{c^{2}}\frac{\partial^{2}}{\partial\tau^{2}}+\Delta_{\Phi}.
+\Box_{\Phi}=\Delta_{\Phi}-\frac{\partial^{2}}{\partial {r'_{t}}^{2}}\qquad\longrightarrow\qquad \Box_{\Phi}=\frac{\partial^{2}}{\partial\tau^{2}}+\Delta_{\Phi}.
 $$
 
 The first five rows of the table are five names for one fact:
@@ -48,7 +48,7 @@ The first five rows of the table are five names for one fact:
 | Property | $\mathbb{B}_{H}$ | $\mathbb{B}_{\Phi}$ |
 |---|---|---|
 | Inertia of the quadratic form | $(4,0)$ positive-definite | $(3,1)$ indefinite |
-| d'Alembertian | $\partial^{2}/\partial\tau^{2}c^{-2}+\Delta_{\Phi}$ (elliptic) | $-\partial^{2}/\partial {r'_{t}}^{2}+\Delta_{\Phi}$ (hyperbolic) |
+| d'Alembertian | $\partial^{2}/\partial\tau^{2}+\Delta_{\Phi}$ (elliptic) | $-\partial^{2}/\partial {r'_{t}}^{2}+\Delta_{\Phi}$ (hyperbolic) |
 | Zero divisors | none | light cone |
 | Division algebra | yes | no |
 | Symmetry group | $SO(4)$, compact | $SO(3,1)$, non-compact |

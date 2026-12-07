@@ -47,7 +47,7 @@ $$
 
 *Proof.* Multiply $\tilde U_{\Psi,\mathrm b}=(c_b,is_b\vec u_{\mathrm b})$ by $\tilde u_{\mathrm r}=(c_a,s_a\vec u_{\mathrm r})$ and read the scalar slot. The product of the two vector parts is $is_bs_a(-\kappa+\vec u_{\mathrm b}\times\vec u_{\mathrm r})$, whose scalar term is $-i\kappa s_bs_a$; the cross product is a vector and contributes nothing to the centre. The two scalar products give $c_bc_a$. The modulus is central and does not affect the ratio.
 
-Earlier statements of the display used the letter $c$ for the dot product, which collided with the speed of light in the same article. The letter $\kappa$ is used from here on, in [The Dirac Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-polar-variables.html) and in this article alike.
+Earlier statements of the display used the letter $c$ for the dot product, which collided with the speed of light in the same article. The letter $\kappa$ is used from here on, in The Dirac Equation in Biquaternionic Polar Variables and in this article alike.
 
 ### The Range
 
@@ -222,4 +222,4 @@ The rigidity constraint is therefore the sector's definition and not a consequen
 - Paul A. M. Dirac, "The quantum theory of the electron," *Proceedings of the Royal Society A* 117 (1928) 610–624, for the sign of the frequency in the spinor treatment that the name inherits.
 - David Hestenes, "Space–time structure of the Dirac theory," in *Clifford Algebras and their Applications in Mathematical Physics* (Reidel, 1986), for the spinor as a rotor and the role of the scalar part.
 - Roger Penrose and Wolfgang Rindler, *Spinors and Space-Time*, vol. 1 (Cambridge University Press, 1984), for the two-component spinor and its flag, whose degeneracies are the sector's kin.
-- The companion articles: [The Dirac Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-polar-variables.html), [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html), [Spin-Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html), [The Non-Uniqueness of the Spin-Half Fluid](the-non-uniqueness-of-the-spin-half-fluid.html), [The Current Algebra](the-current-algebra.html).
+- The companion articles: The Dirac Equation in Biquaternionic Polar Variables, [The Spectrum and the Two Modes](the-spectrum-and-the-two-modes.html), [Spin-Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html), [The Non-Uniqueness of the Spin-Half Fluid](the-non-uniqueness-of-the-spin-half-fluid.html), [The Current Algebra](the-current-algebra.html).

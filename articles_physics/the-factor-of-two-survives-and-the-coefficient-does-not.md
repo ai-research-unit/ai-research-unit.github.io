@@ -171,4 +171,3 @@ without its scale. The factor survives; the coefficient is what the corner must 
 - [The Ledger of Two Collapses](../articles_physics/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess.html). What the two collapses keep.
 - [The Sixteenfold Weight](../articles_physics/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus.html). The ratio $16.2$ derived.
 - [Four Coefficients and One Casimir](../articles_physics/four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier.html). $c_F$, the coefficient carrying the two.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 3's field-equation slot.

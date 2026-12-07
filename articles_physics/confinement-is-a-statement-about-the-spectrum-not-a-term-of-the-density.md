@@ -161,4 +161,3 @@ expansion. The density stays at eight parameters and the spectrum carries the st
 - [What the Planar Limit Does Not Do](../articles_physics/what-the-planar-limit-does-not-do-confinement-at-n-equals-three.html). The same refusal at the other corner.
 - [The Three Substitutes and None General](../articles_physics/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n.html). The corner's substitutes.
 - [The Chiral Condensate](../articles_physics/the-chiral-condensate-an-order-parameter-the-corner-produces-and-cannot-compute.html). The other order parameter.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 6's promotion slot.

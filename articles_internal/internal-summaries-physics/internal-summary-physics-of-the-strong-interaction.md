@@ -77,7 +77,7 @@ $$
 
 **One member without a block.** `the-compact-sector-of-the-biquaternions-is-u2` states the same ceiling as a statement about the operators: the compact sector is $\mathfrak{u}(2)$, and no $\mathfrak{su}(3)$ sits among them. It is the theorem in its shortest form, so the section's block stands and this article is named.
 
-**Source.** `articles_physics/quantum-chromodynamics-as-the-residual-of-su4.md`, and *Why the Biquaternion Algebra Reaches SU(2) but Not SU(3)*, an older article that no live page carries. The ceiling is stated in the section above and in §1 of the electroweak summary; the two nearest candidates, `the-ceiling-that-coincides-with-the-lagrangian` and `the-symmetry-group-su3-of-the-strong-force`, make different claims and are not cited. Named as history; no pointer.
+**Source.** `articles_physics/quantum-chromodynamics-as-the-residual-of-su4.md`.
 
 ## 2. What the Ceiling Is Not: The Three False Routes
 
@@ -91,7 +91,7 @@ $$
 
 **What would settle it.** A theorem of one of two forms, and either outcome is a result: a no-go that forbids the colour group from any carrier the algebra can build, or a construction that produces it without an added factor.
 
-**Source.** `articles_physics/quantum-chromodynamics-as-the-residual-of-su4.md`, and *Why the Biquaternion Algebra Reaches SU(2) but Not SU(3)*, an older article that no live page carries. The ceiling is stated in the section above and in §1 of the electroweak summary; the two nearest candidates, `the-ceiling-that-coincides-with-the-lagrangian` and `the-symmetry-group-su3-of-the-strong-force`, make different claims and are not cited. Named as history; no pointer.
+**Source.** `articles_physics/quantum-chromodynamics-as-the-residual-of-su4.md`.
 
 ## 3. Instantons: The Algebra's Own Sector, and Where It Stops
 

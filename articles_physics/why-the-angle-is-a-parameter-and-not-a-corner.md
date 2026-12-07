@@ -159,4 +159,3 @@ which the anomaly forbids. The angle is a parameter, and the article is its book
 - [Instantons and Solitons](../articles_physics/instantons-and-solitons-in-biquaternionic-form.html). The sectors the winding counts.
 - [The $\eta'$ and the Anomaly's $1/N$](../articles_physics/the-eta-prime-and-the-anomaly-s-one-over-n-the-ninth-goldstone-that-is-heavy.html). The anomaly that forbids the removal.
 - [The Density and the Action of QCD](../articles_physics/the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html). The term's normalisation.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 1's density slot.

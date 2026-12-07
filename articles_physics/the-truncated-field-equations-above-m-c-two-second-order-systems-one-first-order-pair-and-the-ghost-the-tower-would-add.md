@@ -133,7 +133,6 @@ So the ceiling is a stability condition as well as a bookkeeping rule, and the e
 ## Further Reading
 
 - [The Truncated Action Above $M_{\mathrm{VR}}$](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html). The ceiling these equations sit under.
-- [The Derivative Cut Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html). The corner and its error bar.
 - [Ostrogradsky, or Why No Rung Goes Past Two Derivatives](ostrogradsky-or-why-no-rung-goes-past-two-derivatives.html). The theorem behind the third-order verdict.
 - [The Tree-Level Field Equations Above $M_{\mathrm{VR}}$](the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html). The same equations without the truncation's reading.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). Boundedness, which the truncation does not supply.

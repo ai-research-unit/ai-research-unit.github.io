@@ -121,7 +121,7 @@ Orthogonal instance: $\gamma=1.25$, $\gamma_b=1.1547005$, $\gamma_2=1.4433757$, 
 
 ## Five-Sentence Summary
 
-1. Rotor conjugation of a general four-velocity by a Hermitian unit-norm boost rotor returns a four-velocity with norm $-1$, scalar coefficient $ic\gamma_b\gamma(1-\vec v_b\cdot\vec v)$ and the standard parallel–perpendicular velocity, which in the collinear case is the rapidity subtraction $v_2=(v-v_b)/(1-v_bv)$.
+1. Rotor conjugation of a general four-velocity by a Hermitian unit-norm boost rotor returns a four-velocity with norm $-1$, scalar coefficient $i\,\gamma_b\gamma(1-\vec v_b\cdot\vec v)$ and the standard parallel–perpendicular velocity, which in the collinear case is the rapidity subtraction $v_2=(v-v_b)/(1-v_bv)$.
 2. Two collinear boosts multiply to a pure boost of summed rapidity, giving $w=(v_{b_1}+v_{b_2})/(1+v_{b_1}v_{b_2})$, consistent with the subtraction of Problem 1 because multiplication and action are different operations of the same group.
 3. Two non-collinear boosts give $P=a+\vec q+i\vec w$, Hermitian only for parallel or antiparallel directions, and otherwise a boost times a rotation with total rapidity $\cosh\theta_{\mathrm{rpd}}=\cosh\theta_{\mathrm{rpd},1}\cosh\theta_{\mathrm{rpd},2}+\sinh\theta_{\mathrm{rpd},1}\sinh\theta_{\mathrm{rpd},2}\cos\theta_{\mathrm{btw}}$ and Wigner angle $\tan\frac{\theta_W}{2}=\lvert\vec q\rvert/a$ about the normal to the boost plane.
 4. The square-root relation $\tilde U_{\Psi,\mathrm b}=\sqrt{-i\tilde V_\Phi^{\natural}}$ is verified and is the lab-to-rest rotor, so the rest-to-lab rotor is its conjugate and the sign error of using the wrong one gives $-\vec v$; the four-velocity fixes a boost and leaves a rest-frame rotation free.

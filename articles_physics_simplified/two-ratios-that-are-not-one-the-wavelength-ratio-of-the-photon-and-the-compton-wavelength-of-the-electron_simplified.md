@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The short-wavelength corner's parameter is $\varepsilon=\lambda_\gamma/L$, the photon's wavelength over the potential's scale, and it vanishes. The electron's ratio over the same scale is $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$, which does not vanish and is the coefficient of the eikonal's remainder; and $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_ec^{2}$ is a third ratio, which is the photon's softness.
+**Claim.** The short-wavelength corner's parameter is $\varepsilon=\lambda_\gamma/L$, the photon's wavelength over the potential's scale, and it vanishes. The electron's ratio over the same scale is $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$, which does not vanish and is the coefficient of the eikonal's remainder; and $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_e$ is a third ratio, which is the photon's softness.
 
 $$
 \boxed{\;
@@ -13,7 +13,7 @@ $$
 \qquad
 \frac{\lambda_{m_e}}{2\pi L}=Z\alpha=7.3\times10^{-3},
 \qquad
-\frac{\lambda_\gamma}{\lambda_{m_e}}=\frac{E_\gamma}{m_ec^{2}}\ \text{finite}
+\frac{\lambda_\gamma}{\lambda_{m_e}}=\frac{E_\gamma}{m_e}\ \text{finite}
 \;}
 $$
 
@@ -36,7 +36,7 @@ The identity is $\alpha=\lambda_{m_e}/(2\pi a_0)$ read backwards: it is exact be
 ### 3. The Compton ratio
 
 $$
-\frac{\lambda_\gamma}{\lambda_{m_e}}=\frac{E_\gamma}{m_ec^{2}},
+\frac{\lambda_\gamma}{\lambda_{m_e}}=\frac{E_\gamma}{m_e},
 \qquad
 \lambda_{m_e}=5.989\times10^{22}.
 $$
@@ -83,7 +83,7 @@ The two are never equal for a massive carrier: equality needs $\gamma v=c$, whic
 ## Five-Sentence Summary
 
 1. The corner's parameter is $\varepsilon=\lambda_\gamma/L$, the photon's wavelength over the potential's extent.
-2. The electron's ratio $\lambda_{m_e}/(2\pi L)=Z\alpha$ is a different number, fixed at $7.3\times10^{-3}$, and the photon's ratio $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_ec^{2}$ is small only for soft photons.
+2. The electron's ratio $\lambda_{m_e}/(2\pi L)=Z\alpha$ is a different number, fixed at $7.3\times10^{-3}$, and the photon's ratio $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_e$ is small only for soft photons.
 3. For an atom the eikonal starts at keV; for a nucleus it needs hundreds of MeV, where the Compton ratio is in the hundreds.
 4. The corner holds the Compton wavelength fixed, and that fixed length is what makes the spin's dynamics non-trivial.
 5. The eikonal's remainder is a power of $\varepsilon$ with a $Z\alpha$ coefficient; the Compton ratio belongs to the physics kept.

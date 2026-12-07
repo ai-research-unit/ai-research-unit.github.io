@@ -42,7 +42,7 @@ The corner quantises by requiring the action to be an an integer.
 $\oint p\,dq=n+\gamma$, with $\gamma$ fixed by the turning points. For a smooth potential with two simple
 turning points, $\gamma=\tfrac12$.
 
-**The hydrogen case.** With $V=-Z\alpha c/(2\pi r)$ the integral gives $E_n=-Z^{2}\alpha^{2}m_ec^{2}/(2n^{2})$, which is
+**The hydrogen case.** With $V=-Z\alpha/(2\pi r)$ the integral gives $E_n=-Z^{2}\alpha^{2}m_e/(2n^{2})$, which is
 the exact non-relativistic spectrum. The condition reproduces the Balmer formula exactly, not approximately.
 
 **The oscillator case.** With $V=\tfrac12m\omega^{2}q^{2}$ the integral gives $E_n=\frac{\omega}{2\pi}(n+\tfrac12)$, which is
@@ -92,7 +92,7 @@ The comparison is short and decisive.
 | potential | $S_0'$ | Schwarzian | condition exact? |
 |---|---|---|---|
 | oscillator | $\sqrt{2mE-m^{2}\omega^{2}q^{2}}$ | $0$ | yes |
-| Coulomb | $\sqrt{2mE+2mZ\alpha c/(2\pi r)}$ | $0$ | yes |
+| Coulomb | $\sqrt{2mE+2mZ\alpha/(2\pi r)}$ | $0$ | yes |
 | constant field | $\sqrt{2m(E+e\mathcal E q)}$ | $0$, but one turning point | no, needs Airy |
 | quartic | $\sqrt{2m(E-\lambda q^{4})}$ | nonzero | no, asymptotic |
 

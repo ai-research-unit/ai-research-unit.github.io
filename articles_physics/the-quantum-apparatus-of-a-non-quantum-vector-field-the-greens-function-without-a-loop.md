@@ -112,7 +112,6 @@ The non-quantum vector field has a Green's function and no apparatus in the quan
 
 ## Further Reading
 
-- [The Proca Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-proca-equation-in-the-non-quantum-limit.html). The equation and the obstruction.
 - [The Lagrangian and the Proca Equation in the Non-Quantum Limit](the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html). The action and the constraint.
 - [The Classical Spin-One Fluid](the-classical-spin-one-fluid-the-proca-current-the-stiff-equation-of-state-and-the-constraint.html). The fluid chart.
 - [Standard Model: the approximations](../physics.html). The classical limit, where this article stands in the ladder.

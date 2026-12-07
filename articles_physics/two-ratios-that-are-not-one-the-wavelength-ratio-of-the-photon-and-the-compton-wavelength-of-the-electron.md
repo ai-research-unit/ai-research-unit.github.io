@@ -15,7 +15,7 @@ different number and does not vanish in the corner.
 **The claim.** The corner's parameter is the photon's wavelength over the scale on which the potential varies,
 $\varepsilon=\lambda_\gamma/L$, and it vanishes. The electron's own ratio over the same scale is
 $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$, which does not vanish and is the eikonal's remainder rather
-than its parameter; and $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_ec^{2})$ is a third ratio, which vanishes only
+than its parameter; and $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_e)$ is a third ratio, which vanishes only
 if the photon is soft. Confusing the three turns a short-wavelength limit into a soft-photon limit or into a
 non-relativistic one, and misplaces the corner's remainder.
 
@@ -27,7 +27,7 @@ $$
 \qquad
 \frac{\lambda_{m_e}}{2\pi L}=Z\alpha=7.3\times10^{-3},
 \qquad
-\frac{\lambda_\gamma}{\lambda_{m_e}}=\frac{E_\gamma}{m_ec^{2}}\to0\ \text{only if}\ E_\gamma\ll m_ec^{2}
+\frac{\lambda_\gamma}{\lambda_{m_e}}=\frac{E_\gamma}{m_e}\to0\ \text{only if}\ E_\gamma\ll m_e
 \;}
 $$
 
@@ -59,7 +59,7 @@ identity is $\alpha=\lambda_{m_e}/(2\pi a_0)$ read backwards, and it is exact be
 by $\alpha$. This ratio does not vanish in the corner: it is the coefficient of the eikonal's remainder, and it is
 what makes the Coulomb eikonal an expansion in $Z\alpha$.
 
-**The Compton ratio.** $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_ec^{2})$ is the photon's energy in electron masses.
+**The Compton ratio.** $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_e)$ is the photon's energy in electron masses.
 For a photon of energy $3.268\times10^{-26}$ it is $2\times10^{-3}$; for a photon of energy $3.268\times10^{-23}$ it is $2$; for a photon of energy $3.268\times10^{-20}$ it is $2\times10^{3}$.
 It grows with the energy and is not small at the energies where the eikonal is best.
 
@@ -211,7 +211,7 @@ and its remainder is $Z\alpha$ while the second corner's remainder is $\alpha/\p
 1. The corner's parameter. $\varepsilon=\lambda_\gamma/L$.
 2. The Compton wavelength. $\lambda_{m_e}=5.989\times10^{22}$.
 3. The two non-eikonal ratios. $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$ and
-$\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_ec^{2})$.
+$\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_e)$.
 4. A photon of energy $3.268\times10^{-26}$. $\lambda_\gamma=3.061\times10^{25}$; ratio $2\times10^{-3}$.
 5. A photon of energy $3.268\times10^{-23}$. $\lambda_\gamma=3.061\times10^{22}$; ratio $2$.
 6. A photon of energy $3.268\times10^{-20}$. Ratio $2\times10^{3}$.
@@ -230,13 +230,13 @@ $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_ec^{2})$.
 The short-wavelength corner's parameter is the photon's wavelength over the potential's scale, and it vanishes. Two
 other ratios over the same scale do not vanish and are not the parameter: the electron's,
 $\lambda_{m_e}/(2\pi L)=Z\alpha$, which is the remainder's coefficient, and the photon-to-Compton ratio,
-$E_\gamma/(m_ec^{2})$, which is the softness of the photon and grows in the corner.
+$E_\gamma/(m_e)$, which is the softness of the photon and grows in the corner.
 
 | ratio | definition | in the corner |
 |---|---|---|
 | eikonal | $\lambda_\gamma/L$ | $\to0$ |
 | the electron's | $\lambda_{m_e}/(2\pi L)=Z\alpha$ | $7.3\times10^{-3}$, the remainder's coefficient |
-| Compton | $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_ec^{2}$ | finite, often large |
+| Compton | $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_e$ | finite, often large |
 
 The article's point is that a short-wavelength limit is a statement about the potential's smoothness, and that the
 electron's Compton wavelength is part of the physics the corner keeps.

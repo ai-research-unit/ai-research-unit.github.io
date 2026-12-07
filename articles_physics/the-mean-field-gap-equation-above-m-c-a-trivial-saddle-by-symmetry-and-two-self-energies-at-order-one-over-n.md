@@ -138,7 +138,6 @@ The fermions stay massless because their mass matrix is linear in the mean field
 ## Further Reading
 
 - [The Mean-Field Action Above $M_{\mathrm{VR}}$](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html). The functional whose saddle this solves.
-- [Mean Field Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html). The corner and its one quarter.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The parity, the cubics and the two signs.
 - [The One-Loop Effective Potential](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html). The trace-log computed.
 - [The Mass Content Above $M_{\mathrm{VR}}$](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). Forced, chosen, permitted.

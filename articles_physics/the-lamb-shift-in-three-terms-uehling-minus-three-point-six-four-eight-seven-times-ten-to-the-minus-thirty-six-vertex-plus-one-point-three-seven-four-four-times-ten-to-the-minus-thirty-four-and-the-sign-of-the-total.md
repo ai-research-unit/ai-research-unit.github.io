@@ -37,7 +37,7 @@ article; it is not the vertex function's calculation, which is the one-loop coef
 Lamb shift's logarithmic scaling, which is the next article's. It is the three-term bookkeeping and the sign.
 
 **Standing.** The charge is $e$, the mass $m_e=1.6697\times10^{-23}$, and the hydrogen $Z=1$. The natural scale of the
-splitting is $(Z\alpha)^{5}m_ec^{2}=3.4596\times10^{-34}$, so the two coefficients are $-0.0105$ and $+0.397$ in those units.
+splitting is $(Z\alpha)^{5}m_e=3.4596\times10^{-34}$, so the two coefficients are $-0.0105$ and $+0.397$ in those units.
 The measurement quoted is the classic microwave result, $1.4289\times10^{-34}\pm1.351\times10^{-38}$; the modern value is $1.4294\times10^{-34}$, and
 the $4.054\times10^{-38}$ between them is itself larger than the bookkeeping's third decimal, which is the point of the
 remainder below.
@@ -182,7 +182,7 @@ deformation is the right one for the bookkeeping and the wrong one for the corne
 theory is what makes the matrix elements computable in closed form.
 
 **The deformation to the two-photon exchange.** Adding the second photon's exchange gives a term of order
-$\alpha^{2}(Z\alpha)^{4}m_ec^{2}$, smaller than the one-loop terms by one power of $\alpha$ but with a logarithm of its
+$\alpha^{2}(Z\alpha)^{4}m_e$, smaller than the one-loop terms by one power of $\alpha$ but with a logarithm of its
 own. The deformation does not change the sign or the order of magnitude of the total, and it is the first of the
 series the remainder absorbs.
 
@@ -203,7 +203,7 @@ reason the Lamb shift is still a measurement of two things at once.
 4. The two-term total. $-3.6487\times10^{-36}+1.3744\times10^{-34}=+1.3379\times10^{-34}$.
 5. The measurement. $+1.4289\times10^{-34}$ classic, $+1.4294\times10^{-34}$ modern.
 6. The remainder. $1.4289\times10^{-34}-1.3379\times10^{-34}=9.1218\times10^{-36}$, $6.4$ per cent of the total.
-7. The scale. $(Z\alpha)^{5}m_ec^{2}=3.4596\times10^{-34}$.
+7. The scale. $(Z\alpha)^{5}m_e=3.4596\times10^{-34}$.
 8. The coefficients. $-0.0105$ and $+0.397$ in units of the scale.
 9. The ratio. $1.3744\times10^{-34}/3.6487\times10^{-36}=38$, of order $1/\alpha$ times a logarithm.
 10. The logarithm. $\frac{\alpha}{\pi}\ln(m_e^{2}/q^{2})$ in the vertex, absent in the bubble.
@@ -227,7 +227,7 @@ vertex's and had to be measured.
 | two-term total | $+1.3379\times10^{-34}$ | the vertex's sign |
 | omitted | $+9.1218\times10^{-36}$ | higher orders, recoil, finite size |
 | measured | $+1.4289\times10^{-34}$ | the three rows above |
-| scale | $(Z\alpha)^{5}m_ec^{2}=3.4596\times10^{-34}$ | the natural unit |
+| scale | $(Z\alpha)^{5}m_e=3.4596\times10^{-34}$ | the natural unit |
 
 The remainder of $9.1218\times10^{-36}$ is the price of a bookkeeping that keeps two terms, and the proton radius is the price
 of the hadronic input. Neither is an error of the corner's own loop.
@@ -240,7 +240,7 @@ of the hadronic input. Neither is an error of the corner's own loop.
 | Uehling | the bubble's contribution, $-3.6487\times10^{-36}$ |
 | vertex | the vertex and self-energy, $+1.3744\times10^{-34}$ |
 | $F_1,F_2$ | the vertex form factors |
-| $(Z\alpha)^{5}m_ec^{2}$ | $3.4596\times10^{-34}$, the natural scale |
+| $(Z\alpha)^{5}m_e$ | $3.4596\times10^{-34}$, the natural scale |
 | $r_p$ | the proton charge radius, $2.0734\times10^{19}$ |
 
 ## Further Reading

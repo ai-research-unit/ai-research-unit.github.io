@@ -22,10 +22,10 @@ radius becomes the limiting input at the precision frontier.
 
 $$
 \boxed{\;
-\Delta E_{\mathrm{fs}}(1S)=\frac{2}{3}(Z\alpha)^{4}m_ec^{2}\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}
+\Delta E_{\mathrm{fs}}(1S)=\frac{2}{3}(Z\alpha)^{4}m_e\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}
 =1.487\times10^{-37},
 \qquad
-\Delta E_{\mathrm{fs}}(2S)=\frac{1}{12}(Z\alpha)^{4}m_ec^{2}\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}
+\Delta E_{\mathrm{fs}}(2S)=\frac{1}{12}(Z\alpha)^{4}m_e\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}
 =1.892\times10^{-38},
 \qquad
 \delta r_p/r_p=1\%\Rightarrow\delta\Delta E_{\mathrm{fs}}(2S)=3.784\times10^{-40}
@@ -39,7 +39,7 @@ statement of what the radius costs the corner's precision, and why the cost is n
 **Standing.** The charge is $e$, the mass $m_e=1.670\times10^{-23}$, and the radius is $r_p=2.073\times10^{19}$. The relevant comparison
 length is one radian of the Compton wavelength, $\lambda_{m_e}/(2\pi)=9.533\times10^{21}$, so the ratio is
 $r_p/(\lambda_{m_e}/(2\pi))=2.18\times10^{-3}$ and its square is $4.73\times10^{-6}$. The fine-structure scale is
-$(Z\alpha)^{4}m_ec^{2}=4.738\times10^{-32}$, and the Lamb splitting is $1.429\times10^{-34}$. The coefficient's $1/n^{3}$
+$(Z\alpha)^{4}m_e=4.738\times10^{-32}$, and the Lamb splitting is $1.429\times10^{-34}$. The coefficient's $1/n^{3}$
 scaling is the density at the origin, $|\psi_{nS}(0)|^{2}=(Z\alpha m_e)^{3}/(\pi n^{3})$: the $2S$ level sees one
 eighth of the $1S$ shift.
 
@@ -66,7 +66,7 @@ therefore takes the $2S$ shift whole, $1.892\times10^{-38}$, and not the $1S$ va
 term is the $1S$ number, and the splitting sees an eighth of it.
 
 **The scaling.** The wavefunction at the origin scales as $(Z\alpha m_e)^{3/2}$, so the shift scales as
-$Z^{4}\alpha^{4}m_e^{3}r_p^{2}$, which is $(Z\alpha)^{4}m_ec^{2}(r_p/\lambda_{m_e}/(2\pi))^{2}$ up to the numerical
+$Z^{4}\alpha^{4}m_e^{3}r_p^{2}$, which is $(Z\alpha)^{4}m_e(r_p/\lambda_{m_e}/(2\pi))^{2}$ up to the numerical
 factor. The radius enters squared, which is why a $1$ per cent radius uncertainty is a $2$ per cent shift
 uncertainty.
 
@@ -202,7 +202,7 @@ The limitation is $5.3\times10^{-5}$ of the binding and it is the article's ceil
 2. The comparison length. $\lambda_{m_e}/(2\pi)=9.533\times10^{21}$.
 3. The ratio. $r_p/(\lambda_{m_e}/(2\pi))=2.18\times10^{-3}$.
 4. The squared ratio. $4.73\times10^{-6}$.
-5. The finite-size shift. $\frac{2}{3}(Z\alpha)^{4}m_ec^{2}\times4.73\times10^{-6}=1.487\times10^{-37}$ for $1S$; one eighth of that, $1.892\times10^{-38}$, for $2S$.
+5. The finite-size shift. $\frac{2}{3}(Z\alpha)^{4}m_e\times4.73\times10^{-6}=1.487\times10^{-37}$ for $1S$; one eighth of that, $1.892\times10^{-38}$, for $2S$.
 6. The fraction of the Lamb splitting. $1.892\times10^{-38}/1.429\times10^{-34}=0.013$ per cent.
 7. The radius's $1$ per cent. $3.784\times10^{-40}$ on the $2S$–$2P$ difference, $2.973\times10^{-39}$ on $1S$.
 8. The potential's correction. $-\frac{e^{2}r_p^{2}}{6}\delta^{3}(\mathbf r)$.
@@ -244,7 +244,7 @@ outside; its quantitative statement is that the slot's uncertainty is the limiti
 | $\Delta E_{\mathrm{fs}}(nS)$ | the finite-size shift, one $n^{-3}$ of the $1S$ value |
 | $\lambda_{m_e}/(2\pi)$ | $9.533\times10^{21}$ |
 | $\delta^{3}(\mathbf r)$ | the delta function at the origin |
-| $(Z\alpha)^{4}m_ec^{2}$ | $4.738\times10^{-32}$, the fine-structure scale |
+| $(Z\alpha)^{4}m_e$ | $4.738\times10^{-32}$, the fine-structure scale |
 
 ## Further Reading
 

@@ -29,7 +29,7 @@ $$
 \mathrm{Tr}_{>m}\big(\mathrm{I}^{\otimes N}\big) = 2^{N-m}\,\mathrm{I}^{\otimes m},
 $$
 
-normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of [the area-law article](the-informational-sector-composition-entanglement-and-entropy.html) and of [the entanglement exercise](../articles_internal/archives/Standard Model Approximations/exercise-entanglement-entropy-and-the-partial-trace.html).
+normalised so that $\mathrm{Tr}$ is $2\,\mathrm{Sc}$ on one factor. This is the map of [the area-law article](the-informational-sector-composition-entanglement-and-entropy.html) and of the entanglement exercise.
 
 **The two differ in three of the four defining properties**, and the differences are not technical.
 

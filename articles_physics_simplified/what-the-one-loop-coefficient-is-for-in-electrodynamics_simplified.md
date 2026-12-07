@@ -77,11 +77,11 @@ The coefficient also splits the levels the Dirac equation leaves degenerate. The
 
 $$
 \Delta E_{2S_{1/2}-2P_{1/2}}
-\simeq\frac{\alpha^{5}m_ec^{2}}{3\pi}\ln\frac{1}{\pi\alpha}
+\simeq\frac{\alpha^{5}m_e}{3\pi}\ln\frac{1}{\pi\alpha}
 \approx1.378\times10^{-34},
 $$
 
-against a measured $1.430\times10^{-34}$; the three-per-cent difference is the non-logarithmic part the estimate omits. The logarithm comes from the Uehling potential's Fourier transform: the atomic wavefunction samples $r\sim1/(\alpha m_e)$, so the logarithm is $\ln(1/\alpha)$ up to the $\pi$ inside the coupling's definition, the ratio of Compton wavelength to Bohr radius. The splitting is the running read at two scales, the electron's mass and the Bohr radius — the running's atomic signature, visible before the $Z$ scale was reachable. The stub printed $\frac{4\alpha^{5}m_ec^{2}}{3\pi}\ln\frac1\alpha$, which is $7.216\times10^{-34}$, five times too large: the factor four is the stub's error and the $\pi$ inside the logarithm the convention's, together accounting for the factor five.
+against a measured $1.430\times10^{-34}$; the three-per-cent difference is the non-logarithmic part the estimate omits. The logarithm comes from the Uehling potential's Fourier transform: the atomic wavefunction samples $r\sim1/(\alpha m_e)$, so the logarithm is $\ln(1/\alpha)$ up to the $\pi$ inside the coupling's definition, the ratio of Compton wavelength to Bohr radius. The splitting is the running read at two scales, the electron's mass and the Bohr radius — the running's atomic signature, visible before the $Z$ scale was reachable. The stub printed $\frac{4\alpha^{5}m_e}{3\pi}\ln\frac1\alpha$, which is $7.216\times10^{-34}$, five times too large: the factor four is the stub's error and the $\pi$ inside the logarithm the convention's, together accounting for the factor five.
 
 ### 5. The shift is three terms
 

@@ -294,7 +294,7 @@ $$
 \qquad\text{so the first excluded dimension, } d=5,\ \text{gives}\ \frac{E}{\Lambda} .
 $$
 
-[The derivative cut](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html) states the two ends of the ignorance: $\Lambda=M_{P}$ makes the cut invisible, $\Lambda=M_{X}$ makes it fail at the very scale the coupling is matched at, and $\Lambda>M_{X}$ is a requirement the phase cannot quantify. **$M_{\mathrm{VR}}$ is not $\Lambda$**: one is where the description ends from below, the other where it ends from above.
+The derivative cut states the two ends of the ignorance: $\Lambda=M_{P}$ makes the cut invisible, $\Lambda=M_{X}$ makes it fail at the very scale the coupling is matched at, and $\Lambda>M_{X}$ is a requirement the phase cannot quantify. **$M_{\mathrm{VR}}$ is not $\Lambda$**: one is where the description ends from below, the other where it ends from above.
 
 The truncation has an error, and the error is an integral. The difference between the effective action and $S_{\mathrm{PMEFT}}$ is the integral of the tower; the first neglected term is dimension five, so the action of the truncation is the leading term of a series of actions, and the series is in the operators and not in the dimension.
 
@@ -304,7 +304,7 @@ $$
 \Gamma=S+\frac{1}{2\pi}\,\Gamma_1+\frac{1}{(2\pi)^{2}}\Gamma_2+\cdots,
 $$
 
-with $\Gamma_1$ dimensionless, so every term is a pure number and the expansion is in the reduced constant, $\frac{1}{2\pi}$. The phase's own zeroth term is the tree-level corner: eleven rows at loop order zero, with $\frac{\alpha_{4}}{\pi}=1.85\%$ at $M_{X}$ and $0.53\%$ at $M_{P}$ as the correction it leaves out, and no row, vertex or field removed — [the tree-level article](../articles_internal/archives/Approximations/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html) makes that count. **And the first correction is computed**: [the machinery article](the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html) gives the one-loop master formula and the determinants, which is where the ghosts of the expression finally do their work.
+with $\Gamma_1$ dimensionless, so every term is a pure number and the expansion is in the reduced constant, $\frac{1}{2\pi}$. The phase's own zeroth term is the tree-level corner: eleven rows at loop order zero, with $\frac{\alpha_{4}}{\pi}=1.85\%$ at $M_{X}$ and $0.53\%$ at $M_{P}$ as the correction it leaves out, and no row, vertex or field removed — the tree-level article makes that count. **And the first correction is computed**: [the machinery article](the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html) gives the one-loop master formula and the determinants, which is where the ghosts of the expression finally do their work.
 
 The other actions of the corpus are the same construction. [The $\mathrm{SU}(4)$ action of the relativistic quantum case](the-su4-action-of-the-relativistic-quantum-case-eleven-pmeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html) integrates the same density at the traceless vacuum and in the polar chart: one expression, one point of field space, one set of variables, and the same $d^{4}r_{\Phi}$. The frame actions replace $d^{4}r_{\Phi}$ by $\sqrt{|g|}\,d^{4}r_{\Phi}$, and $\sqrt{|g|}$ is dimensionless, so the replacement leaves the dimension of the measure at $L^{4}$. What differs between them is the integrand and the measure, not the definition of $S$.
 
@@ -401,12 +401,10 @@ The tower above dimension four adds integrals of operators of dimension $d$ with
 - [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The integrand, written once and counted.
 - [The Audit Above $M_{\mathrm{VR}}$](the-audit-above-m-c-every-constant-against-every-piece.html). The same content read by rows, with the three failure modes.
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The ladder that produces the eleven.
-- [The Derivative Cut Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html). The tower the census excludes, and the scale the phase does not name.
 - [The Boundary of the List Above $M_{\mathrm{VR}}$](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html). The six zeros, the cubics and $\theta_{4}$.
 - [The Machinery Under the Primordial Action](the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html). The trace, the curvature, the ghosts and the one-loop master formula.
 - [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The seven types expanded into rules.
 - [The $\mathrm{SU}(4)$ Action of the Relativistic Quantum Case](the-su4-action-of-the-relativistic-quantum-case-eleven-pmeft-rows-at-the-traceless-vacuum-and-three-scalar-masses.html). The same integral at one point of field space.
 - [Minimal Coupling and the Total Action with the Primordial Model](minimal-coupling-and-the-total-action-with-the-primordial-model.html). The measure with $\sqrt{|g|}$, and the ledger the frame does not fix.
-- [Tree Level Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html). The zeroth term of the loop expansion, and its error.
 - [The Particular Cases Above $M_{\mathrm{VR}}$](the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). The four absences, the scale among them.
 - [The Complete Action of the Standard Model](the-complete-action-of-the-standard-model-the-integral-of-the-density.html). The same construction in the broken phase, where the fixing and the ghosts are absent.

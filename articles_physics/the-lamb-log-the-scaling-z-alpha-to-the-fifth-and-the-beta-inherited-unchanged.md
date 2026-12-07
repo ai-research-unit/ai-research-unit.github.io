@@ -12,7 +12,7 @@ the Lamb shift's logarithm comes from. The previous article split the shift into
 vertex term carries a large logarithm, what the logarithm's argument is, and what happens to the running charge's
 coefficient when the reduction is made.
 
-**The claim.** The Lamb shift scales as $(Z\alpha)^{5}m_ec^{2}$ with a coefficient containing
+**The claim.** The Lamb shift scales as $(Z\alpha)^{5}m_e$ with a coefficient containing
 $\ln(1/\alpha^{2})=9.84$, the logarithm of the electron mass over the atomic energy scale. The reduction inherits the
 running charge's coefficient $b=\frac{2}{3\pi}\sum_fQ_f^{2}$ unchanged: it moves the logarithm's argument from
 $m_e/\mu$ to $m_e/\Delta E$ and does not touch its slope.
@@ -21,7 +21,7 @@ $m_e/\mu$ to $m_e/\Delta E$ and does not touch its slope.
 
 $$
 \boxed{\;
-\Delta E_{\mathrm{Lamb}}=C\,(Z\alpha)^{5}m_ec^{2}\ln\frac{1}{\alpha^{2}},
+\Delta E_{\mathrm{Lamb}}=C\,(Z\alpha)^{5}m_e\ln\frac{1}{\alpha^{2}},
 \qquad
 \ln\frac{1}{\alpha^{2}}=9.84,
 \qquad
@@ -36,8 +36,8 @@ beta function's derivation, which belongs to the running article; and it is not 
 which would be a different bookkeeping. It is the logarithm's origin, argument and coefficient.
 
 **Standing.** The charge is $e$, the mass $m_e=1.6698\times10^{-17}$, and hydrogen has $Z=1$. The atomic energy scale is
-$(Z\alpha)^{2}m_ec^{2}=8.8880\times10^{-28}$, so the logarithm is $\ln(m_e/\Delta E)=\ln(1/\alpha^{2})=9.84$. The scale
-$(Z\alpha)^{5}m_ec^{2}$ is $1.3801\times10^{-34}$, and the observed $5.7011\times10^{-35}$ is $0.413$ of it.
+$(Z\alpha)^{2}m_e=8.8880\times10^{-28}$, so the logarithm is $\ln(m_e/\Delta E)=\ln(1/\alpha^{2})=9.84$. The scale
+$(Z\alpha)^{5}m_e$ is $1.3801\times10^{-34}$, and the observed $5.7011\times10^{-35}$ is $0.413$ of it.
 
 ## The One-Loop Coefficient
 
@@ -64,7 +64,7 @@ the origin, squared. The shift is therefore two orders in $\alpha$ below the fin
 $(Z\alpha)^{4}$, and one order in $\alpha$ below it times the logarithm.
 
 **The two readings of the power.** For hydrogen, $Z=1$ and $(Z\alpha)^{5}=\alpha^{5}$; the same shift is often
-written $\alpha(Z\alpha)^{4}m_ec^{2}$, which coincides at $Z=1$. For a general nucleus the two bookkeepings differ by
+written $\alpha(Z\alpha)^{4}m_e$, which coincides at $Z=1$. For a general nucleus the two bookkeepings differ by
 one power of $Z$: $(Z\alpha)^{5}=Z^{5}\alpha^{5}$ against $\alpha(Z\alpha)^{4}=Z^{4}\alpha^{5}$. The article uses
 $(Z\alpha)^{5}$ and states the coincidence, because the corpus's other hydrogen articles use the second form.
 
@@ -200,9 +200,9 @@ than the measurement's precision by an order of magnitude.
 
 ## Checks
 
-1. The scaling. $(Z\alpha)^{5}m_ec^{2}=1.3801\times10^{-34}$.
+1. The scaling. $(Z\alpha)^{5}m_e=1.3801\times10^{-34}$.
 2. The logarithm. $\ln(1/\alpha^{2})=9.84$.
-3. The atomic scale. $(Z\alpha)^{2}m_ec^{2}=8.8880\times10^{-28}$.
+3. The atomic scale. $(Z\alpha)^{2}m_e=8.8880\times10^{-28}$.
 4. The coefficient. $C=5.7011\times10^{-35}/1.3801\times10^{-34}/9.84=0.042$.
 5. The observed fraction. $5.7011/13.801=0.413$.
 6. The beta coefficient. $b=2/(3\pi)=0.212$ for one species.
@@ -218,13 +218,13 @@ than the measurement's precision by an order of magnitude.
 
 ## Summary
 
-The Lamb shift's logarithm is $\ln(m_e/\Delta E)=\ln(1/\alpha^{2})=9.84$, its scale is $(Z\alpha)^{5}m_ec^{2}=1.3801\times10^{-34}$,
+The Lamb shift's logarithm is $\ln(m_e/\Delta E)=\ln(1/\alpha^{2})=9.84$, its scale is $(Z\alpha)^{5}m_e=1.3801\times10^{-34}$,
 and its coefficient is $0.042$. The running charge's coefficient $b=\frac{2}{3\pi}\sum Q^{2}$ is inherited unchanged:
 the reduction moves the logarithm's argument and not its slope.
 
 | quantity | value |
 |---|---|
-| scaling | $(Z\alpha)^{5}m_ec^{2}$ |
+| scaling | $(Z\alpha)^{5}m_e$ |
 | logarithm | $\ln(1/\alpha^{2})=9.84$ |
 | scale | $1.3801\times10^{-34}$ |
 | coefficient | $0.042$ |
@@ -239,7 +239,7 @@ five per cent correction; and its coefficient is the beta function's, inherited 
 
 | symbol | meaning |
 |---|---|
-| $\Delta E$ | the atomic energy scale, $(Z\alpha)^{2}m_ec^{2}$ |
+| $\Delta E$ | the atomic energy scale, $(Z\alpha)^{2}m_e$ |
 | $\ln(1/\alpha^{2})$ | $9.84$ |
 | $C$ | the coefficient, $0.042$ |
 | $b$ | $\frac{2}{3\pi}\sum_fQ_f^{2}$ |

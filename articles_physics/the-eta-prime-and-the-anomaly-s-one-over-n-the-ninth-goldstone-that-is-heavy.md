@@ -160,4 +160,3 @@ ninth boson is heavy, and its heaviness is the anomaly's.
 - [The OZI Rule](../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html). Another $1/N$ rule.
 - [Instantons and Solitons](../articles_physics/instantons-and-solitons-in-biquaternionic-form.html). The configurations $G\tilde G$ counts.
 - [The Angle the Classical Limit Cannot See](../articles_physics/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop.html). The same $\theta$, at the other corner.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 5's anomaly slot.

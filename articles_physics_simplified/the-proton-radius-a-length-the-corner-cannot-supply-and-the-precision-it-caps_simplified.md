@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\Delta E_{\mathrm{fs}}(1S)=\frac{2}{3}(Z\alpha)^{4}m_ec^{2}\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}=1.487\times10^{-37},
+\Delta E_{\mathrm{fs}}(1S)=\frac{2}{3}(Z\alpha)^{4}m_e\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}=1.487\times10^{-37},
 \qquad
 \Delta E_{\mathrm{fs}}(2S)=\frac{1}{12}\times\text{the same}=1.892\times10^{-38},
 \qquad
@@ -37,7 +37,7 @@ $$
 \Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}=4.73\times10^{-6},
 $$
 
-and $\frac{2}{3}(Z\alpha)^{4}m_ec^{2}\times4.73\times10^{-6}=\frac{2}{3}\times4.738\times10^{-32}\times4.73\times10^{-6}=1.487\times10^{-37}$ for $1S$, and one eighth of that, $1.892\times10^{-38}$, for $2S$. Against the Lamb splitting of $1.429\times10^{-34}$ the $2S$ value is $0.013$ per cent, and its $1$ per cent is $3.784\times10^{-40}$ — the order of the Lamb measurement's precision.
+and $\frac{2}{3}(Z\alpha)^{4}m_e\times4.73\times10^{-6}=\frac{2}{3}\times4.738\times10^{-32}\times4.73\times10^{-6}=1.487\times10^{-37}$ for $1S$, and one eighth of that, $1.892\times10^{-38}$, for $2S$. Against the Lamb splitting of $1.429\times10^{-34}$ the $2S$ value is $0.013$ per cent, and its $1$ per cent is $3.784\times10^{-40}$ — the order of the Lamb measurement's precision.
 
 ### 3. The scaling and its measurement
 

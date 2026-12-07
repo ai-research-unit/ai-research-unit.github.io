@@ -2546,30 +2546,43 @@ live file is *identified* — an exact stem match, or an H1 that is the dead slu
 merely *similar*. A similarity score finds the page to read; it is not evidence for writing the pointer. The seven that
 stay dead are the price of holding that line, and they are cheaper than seven plausible wrong citations.
 
-### The seven dead `**Source.**` lines, written as history — 2026-12-06
+### The seven dead `**Source.**` lines — purged, not narrated — 2026-12-06
 
-The provenance pass left seven `**Source.**` slugs dead on purpose, each with its reason in
-`migration-reports/provenance-candidates.md`, and called the honest repair a *write*: cite the merged page for the part
-that survives and say which part does not. That write is done. **No pointer was invented**, and each line now tells a
-reader what the dead slug was, so that the absence is a fact of the record rather than a broken link.
+The seven slugs the provenance pass left dead were **deleted from the `**Source.**` lines**. No history, no explanation,
+no italic tombstone: a Source line lists the articles a section is assembled from, and a slug no article carries is not
+one of them. Where nothing live remained, the whole line went.
 
-| summary | dead slug | what its line now says |
+| summary | what was deleted | what remains |
 |---|---|---|
-| electroweak, §1 | `the-standard-model-as-the-low-energy-phase` | an older article the restructuring cut; the claim survives only as the sector-audit in §16 of the vacuum-restructuring summary |
-| vacuum-restructuring, §16 | same slug | the section itself is the audit that replaced it, and is now the only statement of the claim |
-| vacuum-restructuring, §17 | `the-standard-model-and-the-lagrangian-four-sectors-in-one-expression` | merged, not renamed: the four-sector identity is a paragraph inside `the-complete-lagrangian-density-of-the-standard-model`, whose subject is the density and not the sectors |
-| vacuum-restructuring, §17 | `the-parameter-count-as-the-measure-of-the-frameworks-boundary` | merged: the count is the paragraph above in the same section, not an article |
-| vacuum-restructuring, §19 | `grand-unification-in-the-biquaternion-framework-where-the-embedding-fails` | the verdict survives as the section (the embedding fails on module parity); three pages share only the phrase « biquaternion framework », which is a subject, not a source |
-| vacuum-restructuring, §20 | `the-sector-hub-what-the-lagrangian-family-reaches-in-each-sector` | cut: no live page is a sector hub, and `the-quantisation-hub-…` is the other hub and a different list |
-| strong interaction, §1 and §2 | `why-the-biquaternion-algebra-reaches-su-2-but-not-su-3` | cut: the ceiling is stated in the section and in §1 of the electroweak summary; the two nearest candidates make different claims and are named, not cited |
-| non-relativistic non-quantum, §1 | `the-lagrangian-and-hamiltonian-mechanics` | `articles_maths/lagrangian-and-hamiltonian-systems` is the only page on the subject and its title is not this one's — named as a candidate, not cited as a source |
+| electroweak §1 | `the-standard-model-as-the-low-energy-phase` | the two live sources |
+| vacuum §16 | the same slug, the line's only entry | **the line, and the section keeps its prose** |
+| vacuum §17 | `…four-sectors-in-one-expression`, `the-parameter-count-…` | `the-standard-model-content-quantum-numbers-and-the-nineteen-parameters` |
+| vacuum §19 | `grand-unification-…where-the-embedding-fails`, the line's only entry | **the line** |
+| vacuum §20 | `the-sector-hub-…` | the three live sources |
+| strong §1 and §2 | `why-the-biquaternion-algebra-reaches-su-2-but-not-su-3` | `quantum-chromodynamics-as-the-residual-of-su4` |
+| non-rel. non-quantum §1 | `the-lagrangian-and-hamiltonian-mechanics` | the six live sources |
 
-**A ninth defect came out of the same read, of a different kind.** The electroweak summary's §4 line listed five sources
-in repo-relative form and one — `left-right-symmetric-fermions-from-complex-split-biquaternions-and-bioctonions.md` —
-without its `articles_internal/`, so a reader following the list's own convention could not resolve it. The file exists;
-the path was written as if from the summary's own folder while every neighbour was written from the root. Fixed to the
-list's convention. **This is the class the slug-level check cannot see**: the file exists, so a name-existence test calls
-the line sound.
+**A ninth defect came out of the same read.** The electroweak summary's §4 line listed five sources in repo-relative form
+and one without its `articles_internal/`, so the list's own convention could not resolve it. The file exists; only the
+path was written as if from the summary's folder. A name-existence test calls that line sound.
+
+### No public article points into `articles_internal` — 2026-12-06
+
+`articles_physics/`, `articles_physics_simplified/` and `articles_maths/` are the published corpus; `articles_internal/`
+is not published, so a public page that links there is a 404 in waiting and a cross-reference the reader cannot follow.
+The audit found **447 links in 225 public files, naming 91 internal targets**, and none of the 91 has a public twin —
+every one of them is an archive, an internal note or a structure page, so no link could be repointed.
+
+| what the line was | sites | what was done |
+|---|---|---|
+| a reading-list bullet whose only link was internal | 216 | **the bullet is deleted** — a further-reading entry that points nowhere is not a reading |
+| an internal link inside running prose or a table | 221 | **the link is unwrapped**, its text kept: the sentence still says which object it means, and loses only the pointer |
+| a bare path in code style, `articles_internal/…md` | 1 | the clause is deleted; the sentence did not need the pointer |
+| a link whose text spans a line break | 3 | unwrapped as one phrase, so the source no longer carries a broken link across two lines |
+
+**The rule this leaves behind.** A published article cites published articles. The internal corpus may cite the public one
+— that direction is the reason it exists — and the reverse is a defect of the boundary, not a broken link, which is why
+neither the sweep nor the gate had ever looked at it.
 
 ### The four dead link targets — 2026-12-06
 
@@ -2791,6 +2804,63 @@ leaving them would repeat exactly the failure §*D5* records. One page, five num
 **The `token` row is the one that matters.** It fell 109 → 105 and `bare` 11 → 0, and both movements are the
 density page's SI bridge: it was the only pair in the corpus still printing `MeV`, `fm`, `J`, `m` and `s^{-1}` inside
 a physics article. **The shape audit is now closed except for the one page whose subject is a constant.**
+
+### The $c=1$ pass, continued — 2026-12-07: the constant deleted where it is a constant
+
+The earlier pass converted six pages by reading them. This one applied the convention the convention page states and
+left nothing of the letter where the letter *is* the speed: **`c=1` means the symbol is deleted, not carried.**
+
+**The rule used to tell a constant from a name**, applied per site, never per page:
+
+| the site | test | action |
+|---|---|---|
+| $m c^{2}$, $m_e c^{2}$, $m^{2}c^{4}$ | a mass times the speed squared: a rest energy | the $c$ is deleted, `m` and `m_e` stand |
+| `1/c^{2}` multiplying a field or a derivative | the conversion factor of the source's Gaussian spelling | the factor is deleted |
+| $\omega^{2}/c^{2}$, $h^{2}c^{2}$ | the wave relation, $\omega=2\pi\nu$ with $c=1$ | the $c$ is deleted |
+| $i c\,e_t$ in a four-velocity | the temporal slot of $\tilde V_\Phi$ | becomes $i\,e_t$ |
+| $c=1/\sqrt{\epsilon\mu}$, $\beta=m c/(2\pi\nu_m k_BT)$, $c\beta$ | the page **defines** `c` as the light speed in a medium, a ratio to $c_0=1$ | **kept**: this `c` is $1/n$, not the constant |
+| $c=49/30$, $c(M)$, $\operatorname{rank}c$, $c(t)$, $N_c$, $A^{c}$, `h.c.` | a coefficient, a map, a rank, a scale, a colour index, a component, charge conjugation | **kept**: a name |
+
+**Pages converted this pass** (both mirrors where both exist):
+
+| page | what the letter was doing | what the conversion did |
+|---|---|---|
+| `the-classical-free-particle-and-inertial-frames-…` | $-c^{2}$ in the norm, $-m^{2}c^{2}$ on the mass shell, $V^{2}/c^{2}$ in the shear's error | $-1$, $-m^{2}$, $V^{2}$; the four-velocity becomes $\gamma(i\,e_t+\vec v)$ |
+| `the-lagrangian-and-the-pauli-equation` | $\nu_m=mc$ in the notation table, $c/(8\pi^{2}\nu_m)$ in the action, $1/(8\pi^{2}mc^{2})$ in the error, $c\,\rho_{\mathrm{chg}}$ in the spin current | $\nu_m=m$; $1/(8\pi^{2}\nu_m)$; $1/(8\pi^{2}m)$; the factor deleted |
+| `the-unstable-state-and-the-complex-energy-pole-…` | $mc^{2}$ as the mass scale of the pole angle | $z_\star/m$, $E_R/m$, $\Gamma/(2m)$ |
+| `the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field` | $E-mc^{2}$, the rest-phase factor, the contraction written $c\to\infty$ | $E-m$, $e^{-2\pi imt}$, $v\to0$ — the contraction is a velocity limit |
+| `interpretation-of-the-wick-rotation-…` | $-c^{2}(r'_t)^{2}$ in the norm, $c^{-2}$ in the Euclidean d'Alembertian | $-(r'_t)^{2}$ and $\partial^{2}/\partial\tau^{2}$ |
+| `the-chemical-potential-is-the-phases-frequency` (mirror) | $mc^{2}$ as the rest-energy offset, $2\pi mc$ as the mass wave number | $m$ and $2\pi m$ |
+| `the-corner-with-no-theory-side-number-v-squared-over-four-…` (mirror) | $mc^{2}$ and $mc$ in the scale table and the ratio | $m$ |
+
+**The mechanical families, applied corpus-wide and then read line by line:** $m_e c^{2}\to m_e$ (96 sites),
+$m c^{2}\to m$ (15), $\frac{1}{c^{2}}$ deleted (21), $1/c^{2}\to1$ (7), $\omega^{2}/c^{2}\to\omega^{2}$ (8),
+$h^{2}c^{2}\to h^{2}$ (2), $I_2^{2}/c^{2}\to I_2^{2}$ (3), $i c\,e_t\to i\,e_t$ and $ic\gamma\to i\gamma$ (62 in
+22 files). **Two artefacts the pass created were caught and repaired** — a stray `\,` after `=`, and a Green's function
+`c^{2}/(c^{2}|\nu|^{2}-\omega^{2})` that had to become `1/(|\nu|^{2}-\omega^{2})`, not just lose one of its two
+factors. **One page was converted by mistake and reverted**: `electromagnetism-in-media-the-local-complex-structure-at-work`
+defines $c=1/\sqrt{\epsilon\mu}$ as the medium's speed, so $\epsilon\mu=1/c^{2}$ is its own statement and stands.
+
+**The reading after this pass.**
+
+| reading | before | after |
+|---|---|---|
+| `migration_sweep.py --all` | 2 230 files / 0 failing / 0 hard | **2 230 / 0 / 0** |
+| $c$: open files / working sites / names | 796 / 2 000 / 2 907 | **788 / 1 870 / 2 907** |
+| $c$: medium files | 140 | **140, unchanged by design** |
+| public files naming `articles_internal` | 225 files / 447 links | **0 / 0** |
+
+**What is still in the queue, and why it is not a substitution.** The 1 870 remaining open "work" sites are not 1 870
+speeds: the census counts a letter by shape, and the sample above shows that roughly two in three are names. The
+sites that remain after this pass are of three kinds, and each needs its page read:
+
+1. **Medium speeds** — $c=1/\sqrt{\epsilon\mu}$ in the electromagnetism-in-media family, $c_0=1$ beside it. These are
+   ratios to the vacuum value and §*What Is Left Alone* keeps them.
+2. **Named letters** — coefficients ($c=49/30$, $-\tfrac12-f/A-c$), maps ($c(M)$), ranks, colour labels ($Q[c]$),
+   charge conjugation, coordinate triples $(a,b,c)$, component indices $A^{c}$. None is a speed.
+3. **Genuine speeds the shape families missed** — $\omega r'_t/c$ in a phase, $1/c$ in a retarded time, $c\vec B$ in a
+   field-strength biquaternion on a page with no medium. These are the residue, and the number is a few hundred, not
+   a few thousand.
 
 ### What remains after the sweep reads zero — the seven items, in order
 
