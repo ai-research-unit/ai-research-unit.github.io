@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-complete-action-of-electrodynamics-the-integral-of-the-density_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The density slot writes $\mathcal L_{\mathrm{em}}$, an energy per volume at a point. What is added
@@ -16,7 +18,7 @@ $$
 S=\int\mathrm d^{4}r\;\mathcal L_{\mathrm{em}}
 =\frac{1}{c}\int\mathrm d^{4}r_{\Phi}\;\mathcal L_{\mathrm{em}},
 \qquad
-\theta=\frac{2\pi S}{h},
+\theta=2\pi S,
 \qquad
 [S]=\text{action},
 \;}
@@ -96,12 +98,12 @@ $L^{4}\cdot TL^{-1}=L^{3}T$, a volume times a time — the four-volume of the ol
 exactly as the four-volume did: the $L^{-1}$ of the density against the $L^{3}$ leaves $L^{2}$, the $T^{-2}$ against
 the $T$ leaves $T^{-1}$, and the mass is untouched because neither factor carries one.
 
-| quantity | SI | the exponents |
-|---|---|---|
-| $\mathcal L_{\mathrm{em}}$ | $\mathrm{J\,m^{-3}}$ | $ML^{-1}T^{-2}$ |
-| $\mathrm d^{4}r_{\Phi}$ | $\mathrm{m^{4}}$ | $L^{4}$ |
-| $1/c$ | $\mathrm{s\,m^{-1}}$ | $TL^{-1}$ |
-| $S$ | $\mathrm{J\,s}$ | $ML^{2}T^{-1}$ |
+| quantity | the exponents |
+|---|---|
+| $\mathcal L_{\mathrm{em}}$ | $ML^{-1}T^{-2}$ |
+| $\mathrm d^{4}r_{\Phi}$ | $L^{4}$ |
+| $1/c$ | $TL^{-1}$ |
+| $S$ | $ML^{2}T^{-1}$ |
 
 **The number four appears twice and is a parameter neither time.** Once as the four coordinates of $\tilde R_{\Phi}$,
 once in the length count of the density, where three inverse lengths are divided out. No row is multiplied by four,
@@ -119,8 +121,8 @@ $$
 an action times a velocity, $[h][c]$: an energy times a length, a joule-metre. The velocity in it is the speed of
 light and nothing else, and the division by $c$ is precisely what removes it.
 
-**The two constants of action** differ by $2\pi$ and by nothing else: both $h$ and $h/2\pi$ carry $ML^{2}T^{-1}$, so
-$[2\pi S/h]=1$ and $[S/(h/2\pi)]=1$. The angle $\theta=2\pi S/h$ is dimensionless, and that is the only place the
+**The action is one constant** in these units: the action $S$ has the same dimensions as the quantum, so $[2\pi S]=1$.
+The angle $\theta=2\pi S$ is dimensionless, and that is the only place the
 quantum enters the classical action.
 
 ## The Value on Two Configurations
@@ -218,7 +220,7 @@ derivative's dependence on $A_{\jmath}$, the current:
 $$
 \delta S_{\text{int}}=-\int\mathrm d^{4}r\,J_{\jmath}\,\delta A_{\jmath} ,
 \qquad
-J_{\jmath}=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_{\jmath} Q_f\psi_f ,
+J_{\jmath}=2\piϙ\sum_f\bar\psi_f\gamma_{\jmath} Q_f\psi_f ,
 $$
 
 so the total variation gives $\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$. The sign of the right-hand side is fixed by
@@ -236,26 +238,26 @@ gets $\partial F=-J$ has used the opposite sign in the covariant derivative and 
 A second exact evaluation, this one for a field expanded in modes, because it shows how the action becomes a sum and
 where the factor $1/c$ sits in a discrete setting.
 
-**The modes.** On a box of side $L$ with periodic boundary conditions, $\vec A=\sum_{\vec k,\lambda} \sqrt{\tfrac{hc}{2\omega_{\vec k}L^{3}}}\,\vec\epsilon_{\vec k\lambda}\, \bigl(a_{\vec k\lambda}e^{i(\vec k\cdot\vec r-\omega t)}+a^{\dagger}_{\vec k\lambda}e^{-i(\vec k\cdot\vec r-\omega t)}\bigr)$,
+**The modes.** On a box of side $L$ with periodic boundary conditions, $\vec A=\sum_{\vec k,\lambda} \sqrt{\tfrac{c}{2\omega_{\vec k}L^{3}}}\,\vec\epsilon_{\vec k\lambda}\, \bigl(a_{\vec k\lambda}e^{i(\vec k\cdot\vec r-\omega t)}+a^{\dagger}_{\vec k\lambda}e^{-i(\vec k\cdot\vec r-\omega t)}\bigr)$,
 with $\omega_{\vec k}=c\lvert\vec k\rvert$ and two transverse polarisations $\lambda=1,2$.
 
 **The action.** Substituting and integrating, the cross terms vanish by orthogonality and
 
 $$
 S=\frac{1}{c}\int\mathrm d^{4}r_{\Phi}\;\mathcal L_{\mathrm{em}}
-=\int\mathrm dt\sum_{\vec k,\lambda}\frac{h}{2\pi}\,
+=\int\mathrm dt\sum_{\vec k,\lambda}\frac{1}{2\pi}\,
 \frac{i}{2}\bigl(a^{\dagger}_{\vec k\lambda}\dot a_{\vec k\lambda}-\dot a^{\dagger}_{\vec k\lambda}a_{\vec k\lambda}\bigr)
 +\text{(a constant)},
 $$
 
-so each mode contributes the action of a harmonic oscillator with the corpus's constant $h/2\pi$ in front. The
+so each mode contributes the action of a harmonic oscillator with the factor $1/(2\pi)$ in front. The
 constant is the zero-point term, and it is dropped by normal ordering rather than by the integral.
 
 **What the sum shows.** The action is additive over modes as well as over regions, and the additivity is the same
 statement twice: the integral is linear, so a sum of configurations gives a sum of actions. The mode expansion's
-$h/2\pi$ is not a new constant; it is the $2\pi/h$ of the phase, read as $\theta_{\text{mode}}=2\pi S_{\text{mode}}/h$.
+$1/(2\pi)$ is not a new constant; it is the $2\pi$ of the phase, read as $\theta_{\text{mode}}=2\pi S_{\text{mode}}$.
 A reader who asks where the quantum enters a classical action has found the answer: it enters the weight
-$\exp(2\pi iS/h)$ and nowhere in $S$ itself.
+$\exp(2\pi iS)$ and nowhere in $S$ itself.
 
 **The boundary in the box.** Periodic boundary conditions make the surface term vanish identically, because the
 variations at the two ends of the box agree. The box is therefore the cleanest setting for the variational principle,
@@ -267,7 +269,7 @@ and the infinite-volume limit is taken after the variation rather than before it
 stationarity conditions. Setting $\delta S=0$ for every $\delta\phi$ vanishing on $\partial\Omega$ gives
 $\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$ and $(i\gamma_{\imath} D_{\imath}-mc)\psi=0$.
 
-**The path integral.** The quantum weight is $\exp(i\theta)=\exp(2\pi iS/h)$, so the action is the exponent's
+**The path integral.** The quantum weight is $\exp(i\theta)=\exp(2\pi iS)$, so the action is the exponent's
 argument. The generating functional is an integral over configurations weighted by it, and no weight can be written
 without the integral.
 
@@ -275,7 +277,7 @@ without the integral.
 transform's variable is the action's field. The chain slot's rungs are functionals of the action.
 
 **The continuation.** The Euclidean continuation is $S\mapsto iS_{E}$, and the thermal trace is the Euclidean integral
-with the period $h/(kT)$. The thermodynamics slot's trace is the continued action's, and the continuation is a
+with the period $1/(kT)$. The thermodynamics slot's trace is the continued action's, and the continuation is a
 statement about the integral and not about the density.
 
 **The point.** Every operation the corpus performs is an operation on the functional. The density is the integrand,
@@ -320,14 +322,14 @@ argued.
 8. The boundary. The surface term removed by the vanishing variation.
 9. The total derivative. $\theta$ term; no equation of motion.
 10. The variation. Stationarity gives Maxwell and Dirac.
-11. The weight. $\exp(2\pi iS/h)$.
-12. The continuation. $S\mapsto iS_{E}$; period $h/(kT)$.
+11. The weight. $\exp(2\pi iS)$.
+12. The continuation. $S\mapsto iS_{E}$; period $1/(kT)$.
 13. The frames. One action, two coordinates; the value unchanged.
 14. The sign. $\mathcal L=-\tfrac14F^{2}$ gives positive energy.
 
 ## Summary
 
-The action is the four-volume integral of the density, with $1/c$ in the material frame and the angle $2\pi S/h$
+The action is the four-volume integral of the density, with $1/c$ in the material frame and the angle $2\pi S$
 dimensionless. Its boundary is where the total derivatives live, and the $\theta$ term is one of them. On a plane
 wave it vanishes pointwise; on a Coulomb field it is minus the energy times the time.
 
@@ -342,7 +344,7 @@ the overall sign is fixed by the positivity of the energy.
 | $S$ | the action, $ML^{2}T^{-1}$ |
 | $\mathcal L_{\mathrm{em}}$ | the density, $ML^{-1}T^{-2}$ |
 | $\mathrm d^{4}r_{\Phi}$ | the material-frame measure, $\mathrm dr'_{t}\,\mathrm d^{3}r$ |
-| $\theta$ | $2\pi S/h$ |
+| $\theta$ | $2\pi S$ |
 | $S_{E}$ | the Euclidean action |
 | $\Omega$, $\partial\Omega$ | the region and its boundary |
 
