@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/black-hole-thermodynamics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 A black hole is a thermodynamic system. Its horizon carries a temperature and an entropy, its mass satisfies a first law against variations of its area and its charges, and the relation among its mass and those charges is the Euler relation of a homogeneous system. The purpose of this article is to set out that thermodynamics inside the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, in the notation of the companion articles.
@@ -20,14 +22,14 @@ in the Planck ratios of the Conventions below. What makes the dictionary more th
 The temperature is not derived here. *Hawking Radiation in Biquaternionic Form* established, from the KMS structure and the mode mixing and verified independently against the Euclidean period, that
 
 $$
-T =\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}},
+T=\frac{\kappa}{2\pi},
 $$
 
 with $\kappa$ the surface gravity of the horizon. This article takes that result as its input, together with the framework interpretation that accompanies it — the horizon-generating flow as the modular flow, the modular Hamiltonian $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}$ as a Hermitian element of $\mathbb{B}_{\Psi}$, and the Euclidean period as a period along the intrinsic imaginary time of $\mathbb{B}_{\Phi}$ — and asks what else the horizon's thermodynamics contains. The three things it contains are the **entropy**, the **first law**, and the **Smarr relation**.
 
 Three traps organise the treatment, and one prohibition closes it.
 
-1. The entropy is the area, and the area — not a volume — is the surprising fact. Section "The Entropy Is the Horizon Area" gives the reasons it is the area, and they are not a coincidence: the horizon's intrinsic geometry is two-dimensional; the first law's geometric conjugate to $\kappa$ is $\delta A$; dimensional analysis leaves $A/\ell_P^2$ as the only dimensionless combination; and the Euclidean section localises the entropy at the codimension-two locus where the time circle shrinks. The interior "volume" is not even a state function — it depends on the slicing and grows with the age of the hole.
+1. The entropy is the area, and the area — not a volume — is the surprising fact. Section "The Entropy Is the Horizon Area" gives the reasons it is the area, and they are not a coincidence: the horizon's intrinsic geometry is two-dimensional; the first law's geometric conjugate to $\kappa$ is $\delta A$; dimensional analysis leaves the area in Planck areas as the only dimensionless combination; and the Euclidean section localises the entropy at the codimension-two locus where the time circle shrinks. The interior "volume" is not even a state function — it depends on the slicing and grows with the age of the hole.
 2. The first law must be checked term by term. Its coefficient $\kappa/(8\pi G)$ and the signs of the angular-momentum and charge terms are fixed by the sign conventions of the horizon's angular velocity and potential. Section "The First Law, Term by Term" verifies all three terms for the general Kerr–Newman horizon, symbolically and numerically, and then on each specialisation separately.
 3. The Smarr relation is a scaling statement. It is the Euler relation for a weighted-homogeneous mass, and Section "The Smarr Relation, by Scaling" derives it by scaling the black-hole family rather than quoting it. Its weights are $(2,2,1)$ for $(S,J,Ϙ)$, and they are exactly the scaling weights of the area, the angular momentum, and the charge under $g_{\imath\jmath}\to\digamma_{\mathrm{cfm}}^2 g_{\imath\jmath}$. Where an extra dimensionful parameter is present — a cosmological constant — the scaling argument acquires a correction, given in Section "Beyond the Asymptotically Flat Case".
 
@@ -37,9 +39,9 @@ What the framework contributes, and what it imports. The framework houses the ef
 
 ## Conventions and Units
 
-The conventions are those of the companion articles, and none is redefined. The biquaternion algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$; the quaternion basis is $e_t=1,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_{\imath}^2=-e_t$; the scalar imaginary is $i$, $i^2=-1$, commuting with every $\vec e_{\imath}$. The material (anti-Hermitian) subspace is $\mathbb{B}_{\Phi}$ and the informational (Hermitian) subspace is $\mathbb{B}_{\Psi}$, with $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ and $i\,\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$; $\mathbb{B}_{H}$ is the real-quaternion subspace and $\mathbb{B}_{C}=\mathbb{C}e_t$ the complex scalars. The material coordinate is $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ with biquaternion norm $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}$, and the normalised Hermitian form is read as the bilinear pairing $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$, inherited unchanged. The metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, and the interval on the material sector has inertia $(3,1)$. The surface gravity is the parent's: the **acceleration-normalized** $\kappa$, with $T=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}$; the **frequency normalization** is $\kappa_\omega=\kappa/c$. The horizon is the null surface $f(r_+)=0$, generated by the Killing field $\zeta=\partial/\partial r'_t+\Omega\,\partial/\partial \theta_{\mathrm{azm}}$ that is null on it, normalized to $\zeta\cdot\zeta=-c^2$ at infinity; for the non-rotating case $\Omega=0$ and $\zeta=\partial/\partial r'_t$. This is the parent's $\zeta$ and its $\kappa$.
+The conventions are those of the companion articles, and none is redefined. The biquaternion algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$; the quaternion basis is $e_t=1,\vec e_x,\vec e_y,\vec e_z$ with $\vec e_{\imath}^2=-e_t$; the scalar imaginary is $i$, $i^2=-1$, commuting with every $\vec e_{\imath}$. The material (anti-Hermitian) subspace is $\mathbb{B}_{\Phi}$ and the informational (Hermitian) subspace is $\mathbb{B}_{\Psi}$, with $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ and $i\,\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$; $\mathbb{B}_{H}$ is the real-quaternion subspace and $\mathbb{B}_{C}=\mathbb{C}e_t$ the complex scalars. The material coordinate is $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ with biquaternion norm $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}$, and the normalised Hermitian form is read as the bilinear pairing $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$, inherited unchanged. The metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, and the interval on the material sector has inertia $(3,1)$. The surface gravity is the parent's: the **acceleration-normalized** $\kappa$, with $T=\kappa/2\pi$; the **frequency normalization** is $\kappa_\omega=\kappa/c$. The horizon is the null surface $f(r_+)=0$, generated by the Killing field $\zeta=\partial/\partial r'_t+\Omega\,\partial/\partial \theta_{\mathrm{azm}}$ that is null on it, normalized to $\zeta\cdot\zeta=-c^2$ at infinity; for the non-rotating case $\Omega=0$ and $\zeta=\partial/\partial r'_t$. This is the parent's $\zeta$ and its $\kappa$.
 
-**Units.** The thermodynamic identities of a horizon are cleanest in the Planck ratios, and that is the working convention below. Every scale is named and every constant is carried: masses are quoted in units of $m_P=\sqrt{\frac{h}{2\pi} c/G}$, areas in units of $\ell_P^2=\frac{h}{2\pi} G/c^3$, temperatures in units of $T_P=m_Pc^2/k_B$, entropies in units of $k_B$, angular momenta in units of $\frac{h}{2\pi}$, surface gravities in units of $c^2/\ell_P$ and angular velocities in units of $c/\ell_P$. A bare symbol below is its ratio to its scale, so $S$ is measured in units of $k_B$ and
+**Units.** The thermodynamic identities of a horizon are cleanest in the Planck ratios, and that is the working convention below. Every quantity is a ratio to its Planck scale: masses in Planck masses, areas in Planck areas, temperatures in Planck temperatures, entropies in units of the Planck entropy, angular momenta in units of the action constant, surface gravities in units of the Planck surface gravity and angular velocities in Planck angular velocities. A bare symbol below is its ratio to its scale, so $S$ is measured in units of the Planck entropy and
 
 $$
 T=\frac{\kappa}{2\pi},
@@ -51,23 +53,7 @@ dM=\frac{\kappa}{8\pi}\,dA+\Omega\,dJ+Ξ\,dϘ,
 M=2TS+2\Omega J+Ξ Ϙ .
 $$
 
-The constants are restored in every physical result, and the restorations are
-
-$$
-T=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}},
-\qquad
-S=\frac{c^{3}\,k_{B}\,A}{4\,\frac{h}{2\pi}\,G}=\frac{k_B A}{4\ell_P^2},
-\qquad
-\ell_P^2=\frac{h\,G}{2\pi c^{3}},
-$$
-
-$$
-d(Mc^2)=\frac{\kappa c^2}{8\pi G}\,dA+\Omega\,dJ+Ξ\,dϘ,
-\qquad
-Mc^2=2TS+2\Omega J+Ξ Ϙ .
-$$
-
-Equivalently, dividing out $G$ alone and keeping it explicit, the same relations read
+Dividing out $G$ alone and keeping it explicit, the same relations read
 
 $$
 S=\frac{A}{4G},
@@ -79,11 +65,11 @@ dM=\frac{\kappa}{8\pi G}\,dA+\Omega\,dJ+Ξ\,dϘ,
 M=\frac{\kappa A}{4\pi G}+2\Omega J+Ξ Ϙ .
 $$
 
-The form with the explicit $1/G$ is the one in which the geometric coefficient is displayed; the Planck-ratio form used below is the same statement with $G$ also written as $\ell_P^2=\frac{h}{2\pi} G/c^3$.
+The form with the explicit $1/G$ is the one in which the geometric coefficient is displayed; every other constant is already $1$, and $G=1$ in these units too, so the two forms agree.
 
 The conjugate quantities are fixed by their physical meaning. $\Omega$ is the **angular velocity of the horizon**, $J$ the angular momentum, $Ξ$ the **electric potential** of the horizon relative to infinity, and $Ϙ$ the electric charge. The charge is normalized so that the Reissner–Nordström metric function is $f=1-2M/r+Ϙ^2/r^2$ and the potential is $Ξ=Ϙ/r_+$; the angular momentum is normalized so that the Kerr–Newman function has $a=J/M$ and $\mathcal{H}_{\mathrm{hor}}=r^2-2Mr+a^2+Ϙ^2$. With these normalizations the work terms are **positive** when angular momentum or charge of the same sign is added, which fixes the signs in the first law: $\Omega>0$ and $Ξ>0$ for a co-rotating, positively charged hole.
 
-Throughout, $M$ is the mass (the total energy in units of $m_Pc^2$), $A$ the area of the horizon cross-section, $\beta=\frac{h}{2\pi k_{B}\,T}$ the inverse temperature, and $r_\pm=M\pm\sqrt{M^2-a^2-Ϙ^2}$ the outer and inner horizon radii of the Kerr–Newman family.
+Throughout, $M$ is the mass (the total energy in Planck masses), $A$ the area of the horizon cross-section, $\beta=1/T$ the inverse temperature, and $r_\pm=M\pm\sqrt{M^2-a^2-Ϙ^2}$ the outer and inner horizon radii of the Kerr–Newman family.
 
 ## The Horizon as a Thermodynamic System
 
@@ -117,19 +103,17 @@ A caveat on the third law. The third-law entry in the table is the one place the
 The temperature is the parent's result, and this article uses it without rederiving it. For a horizon with surface gravity $\kappa$,
 
 $$
-T_{\mathrm H}=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}
-\qquad\longleftrightarrow\qquad
-T=\frac{\kappa}{2\pi}
+T_{\mathrm H}=\frac{\kappa}{2\pi}
 \ \text{in the Planck ratios},
 $$
 
-and for the Schwarzschild horizon, with $\kappa=c^4/(4GM)$ and $r_s=2GM/c^2$,
+and for the Schwarzschild horizon, with $\kappa=1/(4GM)$ and $r_s=2GM$,
 
 $$
-T_{\mathrm H}=\frac{h\,c^{3}}{16\pi \,\pi\,G\,M\,k_{B}}.
+T_{\mathrm H}=\frac{1}{8\pi G M}.
 $$
 
-Two features of the parent's result are used below and are not re-established here. First, $\kappa$ is the **redshifted** surface gravity — finite at the horizon, the limit of $a(r)\sqrt f$ for the static observer, not the divergent proper acceleration $a(r)$ — so the temperature is the same function of the state regardless of the observer. Second, the parent identified the inverse temperature with the Euclidean period, $\beta=2\pi c/\kappa=8\pi GM/c^3$, which is the length of the compact imaginary-time circle. That identification is the operational meaning of the imaginary time of $\mathbb{B}_{\Phi}$ and is the reason the thermodynamics below can be read as a statement about the horizon's own geometry rather than about a distant observer's detector.
+Two features of the parent's result are used below and are not re-established here. First, $\kappa$ is the **redshifted** surface gravity — finite at the horizon, the limit of $a(r)\sqrt f$ for the static observer, not the divergent proper acceleration $a(r)$ — so the temperature is the same function of the state regardless of the observer. Second, the parent identified the inverse temperature with the Euclidean period, $\beta=2\pi/\kappa=8\pi GM$, which is the length of the compact imaginary-time circle. That identification is the operational meaning of the imaginary time of $\mathbb{B}_{\Phi}$ and is the reason the thermodynamics below can be read as a statement about the horizon's own geometry rather than about a distant observer's detector.
 
 The framework content inherited here is likewise the parent's: the horizon-generating flow is the modular flow, and its modular Hamiltonian $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}$ is a Hermitian element of the informational sector $\mathbb{B}_{\Psi}$. The horizon's temperature is fixed by the period of that flow. The entropy developed in the next section is, by contrast, **not** a functional of an $\mathbb{B}_{\Psi}$ state; the framework supplies no such state for a horizon, and the distinction is kept explicit.
 
@@ -138,12 +122,10 @@ The framework content inherited here is likewise the parent's: the horizon-gener
 The entropy of a black hole is the **Bekenstein–Hawking entropy**
 
 $$
-\boxed{\;S=\frac{c^{3}\,k_{B}\,A}{4\,\frac{h}{2\pi}\,G}=\frac{k_B A}{4\ell_P^2},
-\qquad
-\ell_P^2=\frac{h\,G}{2\pi c^{3}}\;},
+\boxed{\;S=\frac{A}{4G}\;},
 $$
 
-and in the Planck ratios simply $S=A/4$, with $A$ the area of the horizon cross-section. For Schwarzschild, $A=16\pi G^2M^2/c^4$ and $S=\frac{2\pi 4\pi k_BGM^2}{h\,c}$; for Kerr–Newman,
+and in the Planck ratios simply $S=A/4$, with $A$ the area of the horizon cross-section. For Schwarzschild, $A=16\pi G^2M^2$ and $S=4\pi GM^2$; for Kerr–Newman,
 
 $$
 A=4\pi\left(r_+^2+a^2\right),
@@ -163,11 +145,11 @@ The interior of a black hole has a perfectly good coordinate volume on any given
 
 2. The first law's geometric conjugate to $\kappa$ is $\delta A$. The intensive quantity the horizon carries is the surface gravity $\kappa$, and the first law pairs it with the variation of the area, $(\kappa/8\pi G)\,\delta A$. There is no $\kappa\,\delta V$ term. The first law therefore singles out the area as the geometric variable conjugate to the horizon's temperature, and the entropy is the accumulation of that conjugate: $dS=(\delta A)/(4G)$ follows from $T\,dS=(\kappa/8\pi G)\,dA$ together with $T=\kappa/2\pi$.
 
-3. Dimensions leave no other choice. With $\frac{h}{2\pi},c,G,k_B$ available, the only dimensionless combination linear in the horizon's own geometry is $\frac{2\pi c^3A}{h\,G}=A/\ell_P^2$. A dimensionless entropy assembled from the horizon data must therefore be $S/k_B=\alpha\,A/\ell_P^2$ for a pure number $\alpha$, and the number is fixed to $1/4$ by reason 2. There is no corresponding dimensionless "volume per Planck volume" that is a state function, by reason 1.
+3. Dimensions leave no other choice. With the action constant, $c$, $G$ and $k_B$ available, the only dimensionless combination linear in the horizon's own geometry is the area itself, $A$. A dimensionless entropy assembled from the horizon data must therefore be $S/k_B=\alpha\,A$ for a pure number $\alpha$, and the number is fixed to $1/4$ by reason 2. There is no corresponding dimensionless "volume per Planck volume" that is a state function, by reason 1.
 
 4. The Euclidean section localises the entropy at the horizon. The Euclidean Schwarzschild (or Kerr–Newman) section is a "cigar"; the Euclidean time circle shrinks to a point at the horizon, a **codimension-two** locus. The on-shell gravitational action's horizon contribution is a boundary term at that locus and is proportional to its area; differentiating the resulting free energy with respect to the temperature gives $S=A/4G$ (Gibbons and Hawking). This is the same Euclidean computation the Hawking article used to fix the period $\beta=2\pi c/\kappa$, read as an action rather than as a period. The localisation is what makes the result an area and not a volume: the entropy is the contribution of the shrinking circle, and that circle shrinks on a two-surface, not on a three-volume.
 
-5. The area is the monotone quantity. Bekenstein's original argument reaches the same conclusion from the second law. The classical area theorem makes $A$ non-decreasing, and the generalized second law requires $S_{BH}+S_{\text{matter}}$ to be non-decreasing; the geometric entropy consistent with both must be a function of the area, and the function is fixed by dimensional analysis and the first law to $A/(4\ell_P^2)$.
+5. The area is the monotone quantity. Bekenstein's original argument reaches the same conclusion from the second law. The classical area theorem makes $A$ non-decreasing, and the generalized second law requires $S_{BH}+S_{\text{matter}}$ to be non-decreasing; the geometric entropy consistent with both must be a function of the area, and the function is fixed by dimensional analysis and the first law to $A/(4G)$.
 
 The area law is thus **forced** by the thermodynamics, not fitted to it. A volume law would fail at the first step: no volume determined by $(M,J,Ϙ)$ exists, and the scaling argument of the Smarr section would be inconsistent with a quantity of scaling weight three. The area, of weight two, is the quantity the Euler relation requires.
 
@@ -431,8 +413,8 @@ Substituting these, $M-2TS+2PV$ reduces identically to zero; and independently, 
 
 - The four laws of black hole mechanics: the constancy of $\kappa$ over a Killing horizon, the first law $dM=(\kappa/8\pi G)\,dA+\Omega\,dJ+Ξ\,dϘ$, the area theorem $\delta A\ge0$ under the dominant energy condition, and the unattainability of $\kappa=0$.
 - The no-hair theorem: a stationary, asymptotically flat electrovacuum black hole is a member of the Kerr–Newman family and its state is $(M,J,Ϙ)$.
-- The Hawking temperature $T=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}$ (the parent's result), including the Euclidean period $\beta=2\pi c/\kappa$.
-- The Bekenstein–Hawking entropy $S=k_B c^3A/(4\,\frac{h}{2\pi}\,G)=k_B A/(4\ell_P^2)$, from the Euclidean action and Bekenstein's argument.
+- The Hawking temperature $T=\kappa/2\pi$ (the parent's result), including the Euclidean period $\beta=2\pi/\kappa$.
+- The Bekenstein–Hawking entropy $S=A/(4G)$, from the Euclidean action and Bekenstein's argument.
 - The first law, verified term by term for Kerr–Newman and each specialisation.
 - The Smarr relation $M=2TS+2\Omega J+Ξ Ϙ$, derived by scaling and verified; and its extension $M=2TS+2\Omega J+Ξ Ϙ-2PV$ with a cosmological constant, verified for Schwarzschild–AdS.
 
@@ -477,9 +459,9 @@ Substituting these, $M-2TS+2PV$ reduces identically to zero; and independently, 
 
 ## Summary
 
-The four laws of black hole mechanics are the ordinary laws of thermodynamics applied to the horizon, through the dictionary $T=\kappa/2\pi$, $S=A/(4G)$ in the Planck ratios (with $G$ kept explicit). The temperature is the parent's result $T=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}$, taken as input: $\kappa$ is the redshifted surface gravity, constant over the horizon, and the inverse temperature is the Euclidean period $2\pi c/\kappa$. The no-hair theorem gives the horizon a three-parameter state $(M,J,Ϙ)$, which is what makes the thermodynamic description possible.
+The four laws of black hole mechanics are the ordinary laws of thermodynamics applied to the horizon, through the dictionary $T=\kappa/2\pi$, $S=A/(4G)$ in the Planck ratios (with $G$ kept explicit). The temperature is the parent's result $T=\kappa/2\pi$, taken as input: $\kappa$ is the redshifted surface gravity, constant over the horizon, and the inverse temperature is the Euclidean period $2\pi/\kappa$. The no-hair theorem gives the horizon a three-parameter state $(M,J,Ϙ)$, which is what makes the thermodynamic description possible.
 
-The entropy is the **Bekenstein–Hawking entropy** $S=k_B c^3A/(4\,\frac{h}{2\pi}\,G)=k_B A/(4\ell_P^2)$. It is the **area**, not a volume, and this is forced rather than coincidental: the area is a state function of $(M,J,Ϙ)$ while the interior volume is slicing-dependent; the first law's geometric conjugate to $\kappa$ is $\delta A$; dimensional analysis leaves $A/\ell_P^2$ as the only dimensionless combination; the Euclidean section localises the entropy at the codimension-two locus where the time circle shrinks; and the area is the monotone quantity of Bekenstein's second-law argument. The coefficient $1/4$ is fixed by $T\,dS=(\kappa/2\pi)(dA/4G)=\kappa\,dA/(8\pi G)$. The entropy is thermodynamic and geometric; it is not a count of microstates, and no such count is claimed.
+The entropy is the **Bekenstein–Hawking entropy** $S=A/(4G)$. It is the **area**, not a volume, and this is forced rather than coincidental: the area is a state function of $(M,J,Ϙ)$ while the interior volume is slicing-dependent; the first law's geometric conjugate to $\kappa$ is $\delta A$; dimensional analysis leaves the area in Planck areas as the only dimensionless combination; the Euclidean section localises the entropy at the codimension-two locus where the time circle shrinks; and the area is the monotone quantity of Bekenstein's second-law argument. The coefficient $1/4$ is fixed by $T\,dS=(\kappa/2\pi)(dA/4G)=\kappa\,dA/(8\pi G)$. The entropy is thermodynamic and geometric; it is not a count of microstates, and no such count is claimed.
 
 The **first law** $dM=(\kappa/8\pi G)\,dA+\Omega\,dJ+Ξ\,dϘ=T\,dS+\Omega\,dJ+Ξ\,dϘ$ was checked term by term for the general Kerr–Newman horizon, with the area's derivatives in mass, angular momentum, and charge matching the conjugate quantities in magnitude and sign, and separately on the Schwarzschild, Reissner–Nordström, and Kerr specialisations and at a numerical point with both rotation and charge.
 
@@ -499,7 +481,7 @@ The biquaternion framework houses the thermodynamics — the material sector $\m
 | $i$ | Scalar imaginary, $i^2=-1$ |
 | $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Material coordinate |
 | $\langle\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
-| $M$ | Mass (total energy in units of $m_Pc^2$) |
+| $M$ | Mass (total energy in Planck masses) |
 | $J$, $Ϙ$ | Angular momentum, electric charge |
 | $a=J/M$ | Kerr rotation parameter |
 | $r_\pm=M\pm\sqrt{M^2-a^2-Ϙ^2}$ | Outer and inner Kerr–Newman horizons |
@@ -507,10 +489,9 @@ The biquaternion framework houses the thermodynamics — the material sector $\m
 | $\kappa=(r_+-r_-)/(2(r_+^2+a^2))$ | Surface gravity (acceleration normalization) |
 | $\Omega=a/(r_+^2+a^2)$ | Horizon angular velocity |
 | $Ξ=Ϙr_+/(r_+^2+a^2)$ | Horizon electric potential |
-| $T=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}$ | Hawking temperature (from the parent) |
-| $S=k_B c^3A/(4\,\frac{h}{2\pi}\,G)=k_B A/(4\ell_P^2)$ | Bekenstein–Hawking entropy |
-| $\ell_P^2=\frac{h\,G}{2\pi c^{3}}$ | Planck area |
-| $\beta=\frac{h}{2\pi k_{B}\,T}=2\pi c/\kappa$ | Inverse temperature, Euclidean period |
+| $T=\kappa/2\pi$ | Hawking temperature (from the parent) |
+| $S=A/(4G)$ | Bekenstein–Hawking entropy |
+| $\beta=1/T=2\pi/\kappa$ | Inverse temperature, Euclidean period |
 | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_\zeta)$, $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})=e^{\theta_{\mathrm{rpd}}/2}\tilde\Pi_{\mathrm{id},+} + e^{-\tilde{Ξ}/2}\tilde\Pi_{\mathrm{id},-}$ | Idempotents of the boost axis and the boost rotor; the horizon limit of the renormalised rotor is $\tilde\Pi_{\mathrm{id},+}$ |
 | $dM=(\kappa/8\pi G)\,dA+\Omega\,dJ+Ξ\,dϘ$ | First law (Planck ratios) |
 | $M=2TS+2\Omega J+Ξ Ϙ$ | Smarr relation |

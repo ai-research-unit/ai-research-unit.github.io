@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The canonical brackets are supposed to fix a field theory once and for all: equal times, a delta
@@ -35,9 +37,8 @@ coefficient from first principles; the coefficient is the vacuum polarisation's,
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
 metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is
-$\mathrm d^4r_\Phi$ with the $1/c$ in the time slot, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and $h$
-enters only through the angle $\theta=2\pi S/h$. Every count below is a count of quanta, and a quantum carries the
-action $h$.
+$\mathrm d^4r_\Phi$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and the constant of action is $1$, so the angle
+$\theta=2\pi S$ is the phase and one quantum of action is one unit of the count.
 
 ## The Two Levels
 
@@ -82,15 +83,15 @@ charge's conservation in its strongest form: not a conserved matrix element, but
 **The charge's expression.** Read the density slot as an operator:
 
 $$
-Q=\frac{2\piϙ}{h}\sum_f Q_f\int\mathrm d^{3}x\,\psi_f^{\dagger}\psi_f ,
+Q=2\piϙ\sum_f Q_f\int\mathrm d^{3}x\,\psi_f^{\dagger}\psi_f ,
 $$
 
-the number operator weighted by the charges. The factor $2\pi/h$ is the one-quantum-per-$h$ conversion: the phase
-$\theta=2\pi S/h$ is dimensionless, its conjugate is the number, and one quantum of action is one unit of the count. The
+the number operator weighted by the charges. The factor $2\pi$ is the one-quantum conversion: the phase
+$\theta=2\pi S$ is a pure number, its conjugate is the number, and one quantum of action is one unit of the count. The
 eigenvalues are therefore integer multiples of $ϙ Q_f$, and the charge is quantised because the number is.
 
-**A worked density.** For copper the conduction-electron density is $n=8.5\times10^{28}\ \mathrm{m^{-3}}$, so the charge
-density is $\rho_Q=en=1.602\times10^{-19}\times8.5\times10^{28}=1.36\times10^{10}\ \mathrm{C\,m^{-3}}$. The number
+**A worked density.** For copper the conduction-electron density is $n=5.65\times10^{-75}$, so the charge
+density is $\rho_Q=en=3.41\times10^{-2}\times5.65\times10^{-75}=1.93\times10^{-76}$. The number
 density is the amplitude squared, $\psi^{\natural}\psi=n$, and the charge density is that number times the one charge
 $ϙ$. Nothing in the multiplication knows about the phase, which is why the density and the current are independent
 data at this level.
@@ -154,7 +155,7 @@ simplification, stated as a number and not as a hope.
 The axial current obeys the same equal-time algebra, with the same Schwinger term, and its divergence is the anomaly:
 
 $$
-\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F\tilde F+\frac{2m}{h}\bar\psi i\gamma_5\psi .
+\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F\tilde F+2m\bar\psi i\gamma_5\psi .
 $$
 
 **The divergence's coefficient, in numbers.** With $ϙ^{2}=4\pi\alpha$ the anomaly coefficient is
@@ -166,9 +167,9 @@ $$
 
 It is loop-suppressed and dimensionless, and it is the model's one anomaly: one species, nothing sums against it.
 
-**The mass term, in numbers.** The coefficient $2m/h$ is a frequency. For the electron,
-$2m_ec^{2}/h=2\times0.511\times10^{6}\times1.602\times10^{-19}/6.626\times10^{-34}=2.47\times10^{20}\ \mathrm{s^{-1}}$,
-which is $2mc^{2}$ measured in units of $h$. The mass term is what breaks the axial symmetry explicitly; the anomaly is
+**The mass term, in numbers.** The coefficient $2m$ is a frequency. For the electron,
+$2m_ec^{2}=2\times1.670\times10^{-23}=3.34\times10^{-23}$,
+which is $2mc^{2}$ with the constant of action at one. The mass term is what breaks the axial symmetry explicitly; the anomaly is
 what breaks it after the mass is taken to zero.
 
 **The algebra's role.** The axial charge's commutator with the pseudoscalar density is the chiral rotation's. Writing
@@ -176,7 +177,7 @@ $P=\bar\psi i\gamma_5\psi$ and rotating $\psi\mapsto e^{i\alpha\gamma_5}\psi$, t
 $\delta P=2i\alpha\,\bar\psi\psi$, so $[Q_5,P]=2i\,\bar\psi\psi$ at equal times. The algebra therefore ties the
 pseudoscalar to the scalar condensate, and the anomaly makes the axial charge non-conserved. The
 Goldberger–Treiman relation is the algebra's textbook consequence: $g_Am_N=f_\pi g_{\pi NN}$, and the numbers
-$1.27\times938.9=1192\ \mathrm{MeV}$ against $92.1\times13.2=1216\ \mathrm{MeV}$ agree to about two per cent. The
+$1.27\times3.068\times10^{-20}=3.895\times10^{-20}$ against $3.010\times10^{-21}\times4.313\times10^{-22}=1.298\times10^{-42}$ agree to about two per cent. The
 relation is quoted as the algebra's illustration and not as the model's content: the model has one species and no pion.
 
 **The vector-axial commutator.** $[Q,j^{5}_\mu]=0$ in the abelian case at equal time, because the vector charge
@@ -223,7 +224,7 @@ $$
 $$
 
 **The density as an amplitude.** Write the field as $\psi=\sqrt{n}\,U$ with $U$ a unit element of the group: in the
-abelian case $U=e^{2\pi i\varsigma/h}$, and in the corpus's algebra $U$ carries the phase, the boost and the rotor. The
+abelian case $U=e^{2\pi i\varsigma}$, and in the corpus's algebra $U$ carries the phase, the boost and the rotor. The
 charge density is the amplitude squared: the charge is the number, and the number is the amplitude's modulus squared.
 
 **The current as a flow.** The current is the density times the velocity, and the velocity is the gauge-invariant phase
@@ -233,22 +234,22 @@ identity for the Dirac field, where the velocity is the boost's direction.
 **Base-valued versus internal.** The velocity in the display is a vector of the base: one tangent vector at each point,
 differentiable along itself. The object $U^{\natural}\partial_\mu U$ is not: it is an algebra element at each point,
 one per base direction, and it is a connection rather than a velocity. In the abelian case the two coincide up to the
-factor $2\pi i/h$, because a $U(1)$ connection is a pure gradient and a pure gradient is a one-form; that coincidence is
+factor $2\pi i$, because a $U(1)$ connection is a pure gradient and a pure gradient is a one-form; that coincidence is
 why the abelian fluid has a velocity and the non-abelian matrix fluid has only a balance. The polar chart is the case in
 which the internal object collapses to a base vector, and the collapse is the abelian simplification in its fluid form.
 
 **Gauge invariance, in one line.** Under $\varsigma\mapsto\varsigma+ϙ\chi$ and
 $A_\mu\mapsto A_\mu+\partial_\mu\chi$, the combination moves by $ϙ\partial_\mu\chi-ϙ\partial_\mu\chi=0$. The
 velocity is therefore gauge invariant, and the phase is not; the phase's only gauge-invariant content is its gradient
-modulo the connection. A closed loop in space encloses a phase winding of $2\pi$ per flux quantum $h/ϙ$; for the
-electron that quantum is $h/e=4.136\times10^{-15}\ \mathrm{Wb}$.
+modulo the connection. A closed loop in space encloses a phase winding of $2\pi$ per flux quantum $1/ϙ$; for the
+electron that quantum is $1/e=29.3$.
 
-**The canonical bracket.** The phase and the number are conjugate, $[\varsigma(\vec x),n(\vec y)]=i(h/2\pi)\delta^{3} (\vec x-\vec y)$,
+**The canonical bracket.** The phase and the number are conjugate, $[\varsigma(\vec x),n(\vec y)]=\frac{i}{2\pi}\delta^{3} (\vec x-\vec y)$,
 and the bracket is the chart's definition of the density as the momentum of the phase. Integrating it
 against the charge gives
 
 $$
-[Q,\varsigma(\vec y)]=\frac{2\piϙ}{h}\int\mathrm d^{3}x\,[n(\vec x),\varsigma(\vec y)]
+[Q,\varsigma(\vec y)]=2\piϙ\int\mathrm d^{3}x\,[n(\vec x),\varsigma(\vec y)]
 =-iϙ ,
 $$
 
@@ -260,17 +261,17 @@ $[n(\vec x),j_k(\vec y)]=n(\vec y)\,\partial^{y}_k[n(\vec x),\varsigma(\vec y)]/
 integrates to zero. The local contact term is present and its integral — the charge's commutator with the current —
 vanishes, which is the abelian algebra's content reproduced by the chart.
 
-**A worked flow.** With $n=8.5\times10^{28}\ \mathrm{m^{-3}}$ and a drift speed $v=1\ \mathrm{mm\,s^{-1}}$, the current
-is $j=ϙ nv=en v=1.602\times10^{-19}\times8.5\times10^{28}\times10^{-3}=1.36\times10^{7}\ \mathrm{A\,m^{-2}}$. The
+**A worked flow.** With $n=5.65\times10^{-75}$ and a drift speed $v=3.34\times10^{-12}$, the current
+is $j=ϙ nv=en v=3.41\times10^{-2}\times5.65\times10^{-75}\times3.34\times10^{-12}=2.60\times10^{-122}$. The
 same numbers give the London scale: with the phase frozen, $\vec j=-(ϙ^{2}n/m)\vec A$, so
-$\nabla^{2}\vec B=(ϙ^{2}n/m)\vec B$ and the penetration depth is $\lambda=c/\omega_p=1.8\times10^{-8}\ \mathrm{m}$
+$\nabla^{2}\vec B=(ϙ^{2}n/m)\vec B$ and the penetration depth is $\lambda=c/\omega_p=4.44\times10^{26}$
 at this density.
 
 ## Zitterbewegung, and the Two Frequencies
 
 **The claim.** The trembling motion is the interference of the positive- and negative-frequency branches, its frequency is twice the rest-energy phase's rate, and the algebra's sector split does **not** explain it.
 
-**The standard picture.** The velocity operator has eigenvalues $\pm c$, so a Dirac particle has no sharp velocity; a wave packet built from both branches has a mean position carrying a rapid oscillation. For a particle at rest the angular frequency is $2c\,2\pi\nu_m=2mc^{2}/\hbar\approx2.47\times10^{20}$ s$^{-1}$ for the electron, and the amplitude is $\hbar/(2mc)=1/(4\pi\nu_m)\approx1.93\times10^{-13}$ m.
+**The standard picture.** The velocity operator has eigenvalues $\pm c$, so a Dirac particle has no sharp velocity; a wave packet built from both branches has a mean position carrying a rapid oscillation. For a particle at rest the angular frequency is $2c\,2\pi\nu_m=2mc^{2}=3.34\times10^{-23}$ for the electron, and the amplitude is $1/(2\pi\,2mc)=2.99\times10^{22}$.
 
 **Why the frequency doubles.** With $\theta_{\mathrm{rst}}=r'_t\,2\pi\nu_m$ the free-evolution phase is $\exp(-i\theta_{\mathrm{rst}})=\cos\theta_{\mathrm{rst}}\,e_t-\sin\theta_{\mathrm{rst}}\,(ie_t)$. The trembling phase is the **square** of that phase, since it is an interference of a branch with its conjugate, so its frequency is twice the sector-rotation frequency. The relation is one of scale and phase, not of identity: the mass sets both rates.
 
@@ -299,18 +300,19 @@ non-abelian coefficient to the loop articles.
 
 1. The charges. $[Q,Q']=0$; the double integral collapses to a contact term and the contact term is a total divergence.
 2. The superselection. $\langle q'|\mathcal O|q\rangle\propto\delta_{q',q+q_\mathcal O}$: a local operator carries a fixed charge.
-3. The eigenvalues. $Q=(2\piϙ/h)\sum_fQ_fN_f$; integer multiples of $ϙ Q_f$.
-4. The charge density. Copper: $n=8.5\times10^{28}\ \mathrm{m^{-3}}$, $\rho_Q=1.36\times10^{10}\ \mathrm{C\,m^{-3}}$.
+3. The eigenvalues. $Q=2\piϙ\sum_fQ_fN_f$; integer multiples of $ϙ Q_f$.
+4. The charge density. Copper: $n=5.65\times10^{-75}$, $\rho_Q=1.93\times10^{-76}$.
 5. The commutator's support. $[j_0,j_k]=i\partial_k\delta^{3}+S_k\delta^{3}$; both terms at $\vec x=\vec y$.
-6. The current at $1\ \mathrm{mm\,s^{-1}}$. $j=1.36\times10^{7}\ \mathrm{A\,m^{-2}}$.
+6. The current at the drift speed $3.34\times10^{-12}$. $j=2.60\times10^{-122}$.
 7. The vector Schwinger term. Zero after regulation; $[Q,j_k]=0$ because the current is neutral.
 8. The $1+1$ coefficient. $ϙ^{2}/\pi$; central charge $c=1$; photon mass $ϙ/\sqrt{\pi}$.
 9. The axial coefficient. $ϙ^{2}/16\pi^{2}=\alpha/4\pi=5.81\times10^{-4}$.
-10. The mass term. $2m_e c^{2}/h=2.47\times10^{20}\ \mathrm{s^{-1}}$ for the electron.
+10. The mass term. The coefficient is
+    $3.34\times10^{-23}$ for the electron, twice its mass.
 11. The vector-axial bracket. $[Q,j^{5}_\mu]=0$ at equal time.
 12. The polar density. $\rho_Q=ϙ n$ with $n=\psi^{\natural}\psi$.
-13. The phase bracket. $[\varsigma,n]=i(h/2\pi)\delta^{3}$; $[Q,\varsigma]=-iϙ$.
-14. The London depth. $\lambda=c/\omega_p=1.8\times10^{-8}\ \mathrm{m}$ at $n=8.5\times10^{28}\ \mathrm{m^{-3}}$.
+13. The phase bracket. $[\varsigma,n]=\frac{i}{2\pi}\delta^{3}$; $[Q,\varsigma]=-iϙ$.
+14. The London depth. $\lambda=c/\omega_p=4.44\times10^{26}$ at $n=5.65\times10^{-75}$.
 
 ## Summary
 
@@ -322,7 +324,7 @@ the density and the current do not commute at coincident points.
 
 The axial current closes on the same algebra with an anomalous divergence, and the polar chart writes the charge density
 as $ϙ n$ and the current as $ϙ n\vec v$. The chart's commutators reproduce the algebra, which is the
-consistency check. The anomaly's coefficient is $\alpha/4\pi$, the mass term's is $2m/h$, and the $1+1$ central charge
+consistency check. The anomaly's coefficient is $\alpha/4\pi$, the mass term's is $2m$, and the $1+1$ central charge
 is one.
 
 ## Summary of Notation

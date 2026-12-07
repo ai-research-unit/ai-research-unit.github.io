@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The short-wavelength corner is the second of the phase's nine limits, and its coordinate is the
@@ -21,7 +23,7 @@ parameter is borrowed, and the spin it is accused of losing was never available 
 $$
 \boxed{\;\varepsilon=\frac{\lambda}{\bar\lambda_C}=\frac{\lambda\,|\partial^{2}S|}{|\partial S|^{2}}
 =\frac{mc}{p}=\frac{1}{\gamma\beta}\quad\text{on the sixteen scalars},\qquad
-\bar\lambda_C=5.0\times10^{-21}\ \mathrm{m}\ \text{at }M_{\mathrm{VR}}\;}
+\bar\lambda_C=1.23\times10^{14}\ \text{at }M_{\mathrm{VR}}\;}
 $$
 
 The corpus writes the same identity in either order; this article takes the de Broglie length in the numerator,
@@ -36,7 +38,7 @@ connections, for which $\varepsilon$ is not defined at all.
 **Standing.** Eleven rows, seven vertex types, ten constants. Of the phase's 62 real components, 46 are massless and
 16 — the scalars — carry the mass $\mu_\Xi$, fifteen times, and $\mu_\Xi+4\mu_s$ once. Only the massive sector has a
 Compton wavelength, so only the massive sector has an $\varepsilon$. $\mu_\Xi$ has no value; the number
-$5.0\times10^{-21}\ \mathrm{m}$ is the Compton wavelength read at $M_{\mathrm{VR}}$, and it is the article's only
+$1.23\times10^{14}$ is the Compton wavelength read at $M_{\mathrm{VR}}$, and it is the article's only
 dimensional input. Everything else is the ratio of two lengths and carries no scale.
 
 ## One Number Under Two Names
@@ -53,7 +55,7 @@ They are not obviously the same number. One is a ratio of lengths; the other is 
 on the phase's only massive field they are the same number read in two units.
 
 **The bridge is the Compton wavelength.** A massive field supplies one length that a massless field does not:
-$\bar\lambda_C=h/2\pi mc$. It is the only length in the phase that is not supplied by the process, and its existence
+$\bar\lambda_C=1/(2\pi mc)$. It is the only length in the phase that is not supplied by the process, and its existence
 is what makes the bridge possible. Put $L=\bar\lambda_C$ and $\varepsilon$ becomes a pure number the phase owns.
 
 ## Why the Scalars Are the Only Field With a Ruler
@@ -65,7 +67,7 @@ differently.
 |---|---|---|---|---|
 | connections | $15\times2$ states | $0$, by gauge invariance | none | no: no mass, no potential, no $L$ |
 | Weyl fields | $8\times2$ states | $0$, by choice | none | no: no rest frame, no $L$ |
-| scalars | $16$ | $\mu_\Xi$ fifteen times, $\mu_\Xi+4\mu_s$ once | $\bar\lambda_C=h/2\pi mc$ | yes, and the same for all sixteen |
+| scalars | $16$ | $\mu_\Xi$ fifteen times, $\mu_\Xi+4\mu_s$ once | $\bar\lambda_C=1/(2\pi mc)$ | yes, and the same for all sixteen |
 
 The first row's "no" is overdetermined: a massless connection has no Compton wavelength, and above $M_{\mathrm{VR}}$
 the only background that would give it a potential breaks $\mathrm{SU}(4)$, so there is no $L$ either. The eikonal
@@ -90,9 +92,9 @@ Take the definition and substitute the only two lengths the scalar has.
 $$
 \varepsilon=\frac{\lambda}{L},
 \qquad
-\lambda=\frac{h/2\pi}{p},
+\lambda=\frac{1}{2\pi p},
 \qquad
-L=\bar\lambda_C=\frac{h/2\pi}{mc},
+L=\bar\lambda_C=\frac{1}{2\pi mc},
 \qquad\Longrightarrow\qquad
 \varepsilon=\frac{\lambda}{\bar\lambda_C}=\frac{mc}{p}.
 $$
@@ -151,7 +153,7 @@ which is the velocity expansion's remainder in another variable.
 
 **What it does not cost.** The corner still has products the velocity expansion does not have: the eikonal equation
 $(\partial S)^{2}=V'(A)/A$, the transport equation $\partial\cdot(A^{2}\partial S)=0$, and the phase
-$\chi=-2\pi/h\,v\int V\,dz$. Those are the short-wavelength limit's content, and they are not a restatement of $\beta$. The
+$\chi=-2\pi\,v\int V\,dz$. Those are the short-wavelength limit's content, and they are not a restatement of $\beta$. The
 corner is redundant in its *parameter* and productive in its *output*, and the two statements are compatible.
 
 **Why the phase has no second adiabatic ratio.** A second ratio would need a second scale. The phase has one mass
@@ -196,7 +198,7 @@ $\varepsilon=1$.
 
 **Where it falls.** $\varepsilon=1$ means $\gamma\beta=1$, which is
 $\beta/\sqrt{1-\beta^{2}}=1$, which is $\beta^{2}=1-\beta^{2}$, which is $\beta=1/\sqrt{2}=0.7071$. At that velocity
-$\gamma=\sqrt{2}$ and $p=mc$, and since $\lambda$ is the reduced de Broglie length $h/2\pi p$, the edge is exactly the
+$\gamma=\sqrt{2}$ and $p=mc$, and since $\lambda$ is the reduced de Broglie length $1/(2\pi p)$, the edge is exactly the
 statement $\lambda=\bar\lambda_C$.
 
 | $\beta$ | $\gamma\beta$ | $\varepsilon$ | $\varepsilon^{2}$ | which side of the edge |
@@ -206,7 +208,7 @@ statement $\lambda=\bar\lambda_C$.
 | $0.9$ | $2.06$ | $0.484$ | $0.23$ | short wavelength: corner works, at $23\%$ |
 | $0.99$ | $7.02$ | $0.1425$ | $0.020$ | corner good to $2\%$ |
 
-**Why the edge is a momentum and not a velocity.** The phase has one length, $\bar\lambda_C=h/(2\pi\mu_\Xi c)$, and one
+**Why the edge is a momentum and not a velocity.** The phase has one length, $\bar\lambda_C=1/(2\pi\mu_\Xi c)$, and one
 dynamical scale, the momentum. The condition "the wavelength is short compared with the only length available" is
 $p\gg mc$, and it is a condition on momentum. That it can be rewritten as $\beta>1/\sqrt{2}$ is the article's subject:
 the momentum condition and a velocity condition are the same condition because the mass is the only conversion
@@ -231,8 +233,8 @@ Their Compton wavelengths differ. Their adiabatic ratios do not:
 
 | scalar direction | multiplicity | $\bar\lambda_C$ | $\varepsilon$ at $\beta=0.9$ |
 |---|---|---|---|
-| traceless, $\mu_\Xi$ | $15$ | $h/(2\pi\mu_\Xi c)$ | $0.484$ |
-| trace, $\mu_\Xi+4\mu_s$ | $1$ | $h/(2\pi(\mu_\Xi+4\mu_s)c)$ | $0.484$ |
+| traceless, $\mu_\Xi$ | $15$ | $1/(2\pi\mu_\Xi c)$ | $0.484$ |
+| trace, $\mu_\Xi+4\mu_s$ | $1$ | $1/(2\pi(\mu_\Xi+4\mu_s)c)$ | $0.484$ |
 
 **What that means for the two-threshold row.** The decoupling limit of that row is run by $E/\mu_\Xi$, which is
 sensitive to which eigenvalue is being crossed. The adiabatic corner is run by $1/(\gamma\beta)$, which is not. So the
@@ -255,7 +257,7 @@ article says so, so the blindness holds throughout the corner's domain.
 The corner's error is $\varepsilon^{2}$ and not $\varepsilon$, and the reason is worth stating because the article
 leans on it.
 
-**The transport equation.** Write the scalar's field as $A\,e^{iS/\hbar}$ with $A$ and $\partial S$ slowly varying.
+**The transport equation.** Write the scalar's field as $A\,e^{2\pi iS}$ with $A$ and $\partial S$ slowly varying.
 The leading order gives the eikonal equation $(\partial S)^{2}=m^{2}c^{2}$; the next order gives a transport equation
 for $A$. That equation is a divergence, $\partial\cdot(A^{2}\partial S)=0$, which is conservation of a current and not
 a dynamical equation for the amplitude.
@@ -312,8 +314,8 @@ wavelength, one ratio.
 | symbol | meaning |
 |---|---|
 | $\varepsilon$ | the adiabatic ratio, $\lambda\,\lvert\partial^{2}S\rvert/\lvert\partial S\rvert^{2}$ |
-| $\lambda$ | the mode's reduced de Broglie length, $h/2\pi p$ |
-| $\bar\lambda_C$ | the reduced Compton wavelength, $h/2\pi mc$ |
+| $\lambda$ | the mode's reduced de Broglie length, $1/(2\pi p)$ |
+| $\bar\lambda_C$ | the reduced Compton wavelength, $1/(2\pi mc)$ |
 | $L$ | the length over which the amplitude varies |
 | $\beta$ | $v$ |
 | $\gamma$ | $(1-\beta^{2})^{-1/2}$ |

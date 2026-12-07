@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The eikonal approximation replaces a propagator by a phase along a straight path. In a
@@ -24,7 +26,7 @@ $$
 **The four parts.** (1) The corner is $\varepsilon\to0$; the coordinate is the wavelength over the apparatus's
 length. (2) The term it exploits is the phase of the propagator, $e^{-ip\cdot(x-y)}$; the term it deletes is the
 path-ordered exponential's non-Abelian part. (3) The number it prints is the accumulated phase
-$2\pi L/\lambda=1/\varepsilon=1.6\times10^{11}$ rad for the electron at $1$ cm, and the matrix is the identity.
+$2\pi L/\lambda=1/\varepsilon=1.6\times10^{11}$ for the electron at $L=6.19\times10^{32}$, and the matrix is the identity.
 (4) What it refuses is a colour rotation along the path: there is no path-ordered structure to compute.
 
 **Standing.** The propagator is the free one of [the Chain
@@ -72,9 +74,9 @@ $$
 \Phi=\frac{2\pi L}{\lambda_m}=\frac{1}{\varepsilon},
 $$
 
-the number of reduced carrier wavelengths in the apparatus. It equals $p\cdot L/\hbar$ when $p=mc$, which is the
-case in which the carrier's wavelength is its own Compton length. For the electron at $1$ cm it is
-$1.6\times10^{11}$ rad. The number is large, and it is the number the eikonal approximation is an expansion in.
+the number of reduced carrier wavelengths in the apparatus. It equals $p\cdot L$ when $p=mc$, which is the
+case in which the carrier's wavelength is its own Compton length. For the electron at $L=6.19\times10^{32}$ it is
+$1.6\times10^{11}$. The number is large, and it is the number the eikonal approximation is an expansion in.
 
 **The modulus.** The phase has modulus one. A Wilson line also has modulus one in the matrix sense
 ($W^{\dagger}W=1$), but its entries are complex numbers that rotate under the gauge group. The free phase's single
@@ -132,7 +134,7 @@ is the diffraction alone. The two remainders are different objects, and the arti
 separates them.
 
 **The observable.** The eikonal phase is observable as an interference phase between two paths. The phase difference
-$p\cdot\Delta x/\hbar$ is the fringe position's argument; the colour matrix would be observable as a rotation of the
+$p\cdot\Delta x$ is the fringe position's argument; the colour matrix would be observable as a rotation of the
 colour state, and there is none.
 
 **The bookkeeping.** One phase, one direction, one polarisation, one number. The layer's eikonal has four objects and
@@ -143,54 +145,54 @@ the strong sector's has four plus a matrix. That surplus is the interaction, and
 The phase is a number, and the reason it is a number is that the promotion has nothing to promote: the classical
 action of a free trajectory is quadratic, so the semiclassical approximation to the propagator is the propagator.
 
-**The phase oscillates faster as the corner approaches.** The propagator's phase is $S_{\mathrm{cl}}/\hbar$, so
+**The phase oscillates faster as the corner approaches.** The propagator's phase is $S_{\mathrm{cl}}$, so
 sending $\varepsilon_{\mathrm{cls}}\to0$ does not switch the phase off — it makes it oscillate infinitely fast, which is precisely why
 the stationary point dominates. The corner's mechanism is therefore an oscillation argument, and the free case is the
 one in which the argument is exact rather than asymptotic: there is one stationary point and no saddle competition.
 
-**The modulus carries the constant.** The prefactor of the formula below is not $\hbar$-free: its modulus carries
-$\hbar^{3/2}$, because the prefactor is where the density of states enters. That is the only place in the propagator
-where $\hbar$ appears to a positive power rather than as $1/\hbar$ in the exponent. A reader who asks where the
+**The modulus carries the constant.** The prefactor of the formula below carries the action constant: its modulus comes with
+the action constant to the three-halves power in general units, and that constant is one here, because the prefactor is where the density of states enters. That is the only place in the propagator
+where the constant would appear to a positive power rather than as its reciprocal in the exponent. A reader who asks where the
 constant sits in a Green's function should be pointed at the prefactor and not at the exponential.
 
 **The path integral's phase.** A propagator is
 
 $$
-K(x,x')=\int\mathcal D\phi\ \exp\!\left(\frac{i}{\hbar}S[\phi]\right),
+K(x,x')=\int\mathcal D\phi\ \exp\!\left(iS[\phi]\right),
 $$
 
-and the stationary-phase evaluation gives $\exp(iS_{\mathrm{cl}}/\hbar)$ times a determinant. For a quadratic action
+and the stationary-phase evaluation gives $\exp(iS_{\mathrm{cl}})$ times a determinant. For a quadratic action
 the stationary phase is exact, and the determinant — the Van Vleck factor — is a function of the endpoints only. So
 the phase of the free propagator is the classical action, with no correction at any order:
 
 $$
-K_{\mathrm{free}}(x,x')=\left(\frac{m}{2\pi i\hbar T}\right)^{3/2}
-\exp\!\left(\frac{i}{\hbar}\left(\frac{m|\mathbf x-\mathbf x'|^{2}}{2T}\right)\right).
+K_{\mathrm{free}}(x,x')=\left(\frac{m}{2\pi i T}\right)^{3/2}
+\exp\!\left(i\left(\frac{m|\mathbf x-\mathbf x'|^{2}}{2T}\right)\right).
 $$
 
-For a plane wave the bracket is $p\cdot(x-x')$ and the phase is $p\cdot x/\hbar$, which is the eikonal phase of the
+For a plane wave the bracket is $p\cdot(x-x')$ and the phase is $p\cdot x$, which is the eikonal phase of the
 previous section with $\varepsilon$ in the denominator.
 
 **What promotion would add.** In an interacting theory the same formula acquires a series: the determinant's
 logarithm is a one-loop term, the cubic terms of the action give two-loop terms, and the phase becomes
-$S_{\mathrm{cl}}/\hbar$ plus a series in $\hbar$. Every term of that series is a diagram. The layer has one term,
+$S_{\mathrm{cl}}$ plus a series in the loop expansion parameter. Every term of that series is a diagram. The layer has one term,
 because the action is quadratic and every higher vertex is absent — the same reason [the empty diagram](../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html)
 has no diagram in it.
 
-**The number.** The accumulated phase over $1$ cm for the electron is $1.6\times10^{11}$ rad, which is the action in
-units of $\hbar$: $pL/\hbar$ at $p=mc$. A large phase is exactly what makes a stationary-phase argument work, and
+**The number.** The accumulated phase over $L=6.19\times10^{32}$ for the electron is $1.6\times10^{11}$, which is the action
+itself: $pL$ at $p=mc$. A large phase is exactly what makes a stationary-phase argument work, and
 here the argument does not merely work, it terminates.
 
 **What the promotion refuses.** A quantum correction to a phase. The prefactor is the Van Vleck determinant,
-a function of the endpoints alone, and the term that would follow it at relative order $\hbar$ is built from the
-action's cubic and higher derivatives — every one of which is zero. So the series in $\hbar$ stops at the first term,
+a function of the endpoints alone, and the term that would follow it at the next relative order is built from the
+action's cubic and higher derivatives — every one of which is zero. So the series stops at the first term,
 and the phase is classical in the exact sense: it is the classical action, and the classical action is all there
 is.
 
 ## Checks
 
 1. The free phase. $W=e^{ip\cdot x}$, a $\mathrm{U}(1)$ element of modulus one.
-2. The accumulated phase. $\Phi=2\pi L/\lambda_m=2\pi\times10^{-2}/3.862\times10^{-13}=1.6\times10^{11}$ rad,
+2. The accumulated phase. $\Phi=2\pi L/\lambda_m=2\pi(6.19\times10^{32})/(2.39\times10^{22})=1.6\times10^{11}$,
    which is $1/\varepsilon$.
 3. The Wilson line. With $A_\mu=0$ and $g_s=0$, $\mathcal P\exp(0)=1$, the identity of $\mathrm{SU}(3)$.
 4. The dimensions. $\mathrm{U}(1)$ has one entry; $\mathrm{SU}(3)$ has nine entries and eight generators.
@@ -205,8 +207,7 @@ the path. The strong sector's phase is an $\mathrm{SU}(3)$ matrix because the gl
 itself.
 
 The corner's object is therefore one-dimensional, and the only structure it carries is the constant polarisation it
-transports. The accumulated phase is $1/\varepsilon$, which is $1.6\times10^{11}$ rad for the electron at one
-centimetre.
+transports. The accumulated phase is $1/\varepsilon$, which is $1.6\times10^{11}$ for the electron at $L=6.19\times10^{32}$.
 
 That is the article's content: a line and not a path-ordered matrix, and the difference is exactly the interaction
 the ray deleted.
@@ -223,7 +224,7 @@ the ray deleted.
 | $\varepsilon$ | the short-wavelength coordinate |
 | $K(x,x')$ | the propagator as a path integral |
 | $S_{\mathrm{cl}}$ | the action on the classical path, quadratic here |
-| Van Vleck factor | the determinant multiplying $\exp(iS_{\mathrm{cl}}/\hbar)$ |
+| Van Vleck factor | the determinant multiplying $\exp(iS_{\mathrm{cl}})$ |
 
 ## Further Reading
 

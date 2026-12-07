@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/subluminal-and-superluminal-electromagnetic-waves-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 This article records an external programme, that of Waldyr Alves Rodrigues Jr. and Jayme Vaz Jr. as presented in *Subluminal and Superluminal Electromagnetic Waves and the Lepton Mass Spectrum* (arXiv:hep-th/9607231, 1996). It works in the **bundle of differential forms** over Minkowski spacetime and studies the single equation
@@ -257,7 +259,7 @@ The $\omega$-part is gone and the coefficient is a real scalar. For the free fie
 $$
 \boxed{\;(\tilde\nabla_\Phi\tilde{Ξ})(-\vec e_z)=\digamma_{\mathrm{rot}}\,\tilde{Ξ}\,i\vec e_x\;}
 $$
-which has the **shape** of the Dirac–Hestenes equation, with a single real coefficient $\digamma_{\mathrm{rot}}$ — in units of inverse length, since restoring $\frac{h}{2\pi}$ and $c$ gives $\digamma_{\mathrm{rot}}=2\pi\nu_m$. The coefficient has become real; whether it is a **mass** is the next question. In the unrotated pair the same coefficient reads $\Lambda+\omega\,\mathcal{Q}_{\mathrm{sig}}=\digamma_{\mathrm{rot}}\exp(\omega\theta_{\mathrm{dua}})$, the real coefficient times the duality phase, which is why the phase-carrying display and this one are one equation.
+which has the **shape** of the Dirac–Hestenes equation, with a single real coefficient $\digamma_{\mathrm{rot}}$ — in units of inverse length, since restoring the action constant and $c$ gives $\digamma_{\mathrm{rot}}=2\pi\nu_m$. The coefficient has become real; whether it is a **mass** is the next question. In the unrotated pair the same coefficient reads $\Lambda+\omega\,\mathcal{Q}_{\mathrm{sig}}=\digamma_{\mathrm{rot}}\exp(\omega\theta_{\mathrm{dua}})$, the real coefficient times the duality phase, which is why the phase-carrying display and this one are one equation.
 
 **The mass is a constant only for a conserved current.** Nothing so far makes $\digamma_{\mathrm{rot}}=\Lambda/\cos\theta_{\mathrm{dua}}$ constant, and neither factor need be. What the first constraint does give is $\rho\dot\digamma_{\mathrm{rot}}+\digamma_{\mathrm{rot}}\,\langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle=0$, so that
 
@@ -374,22 +376,22 @@ That is the correction the corpus records: the printed $=$ is missing a $+$ and 
 
 The family of the previous section is introduced for the mass spectrum, and the construction is short. The **electron** is the free field, $\tilde\nabla_\Phi\tilde F_e=0$ with $F_e^2\ne0$, written $F_e=-\tilde{Ξ}_{e}\vec e_z\tilde{Ξ}_{e}^{\natural}$; by the linearisation above, $\tilde{Ξ}_{e}$ obeys the Dirac–Hestenes equation with the electron mass at $\theta_{\mathrm{dua}}=0$, and the positron sits at $\theta_{\mathrm{dua}}=\pi$. The source prints the spin plane in both terms of its (6.2); as printed that equation puts the spin plane on both terms and is not a Dirac–Hestenes equation; the mass term must carry the time vector, as in the linearised form above. The **muon** is taken to be that free field **plus the field of the $+$ branch**, $F=F_e+F_+$ — the field of a massless spinor with a magnetic current, the object of the next section.
 
-The magnetic current re-enters the sourced spinorial equation, and for the phase-free spinor the equation keeps the Dirac form with two coefficients — masses in inverse-length units, hence the $\frac{2\pi c}{h}$:
+The magnetic current re-enters the sourced spinorial equation, and for the phase-free spinor the equation keeps the Dirac form with two coefficients — masses in inverse-length units, hence the $2\pi c$:
 
 $$
-(\tilde\nabla_\Phi\xi)(-\vec e_z)=\frac{2\pi c\,M}{h}\,\xi\,i\vec e_x+\frac{2\pi c\,\omega\,N}{h}\,\xi\,i\vec e_x,
+(\tilde\nabla_\Phi\xi)(-\vec e_z)=2\pi c\,M\,\xi\,i\vec e_x+2\pi c\,\omega\,N\,\xi\,i\vec e_x,
 \qquad
 M=m+3m\,\frac{q_{\mathrm{m}}}{e}\sin\theta_{\mathrm{dua}},\qquad
 N=-3m\,\frac{q_{\mathrm{m}}}{e}\cos\theta_{\mathrm{dua}} ,
 $$
 
-with $q_{\mathrm{m}}$ the magnetic charge. The $3$ carries the normalisation, and the source does not display the step: it fixes $F=-k\,(\frac{e}{2\pi\nu_m})\,\tilde{Ξ}\vec e_z\tilde{Ξ}^{\natural}$ with $k=2\pi/3$ and states only that (6.5) follows "as in section 4". The natural reading is the Gaussian $4\pi/c$ on the current, with the $\tfrac12$ of the spinorial Maxwell equation, against $k$: $4\pi/(2k)=3$. That reconstruction is not printed, so the coefficient stands or falls with (6.5) as it appears. What $k$ does **not** do is fix the dimensions — $[F]=QL^{-2}$ and $[\frac{e}{2\pi\nu_m}]=QL$ already force $[\tilde{Ξ}]=L^{-3/2}$ — so its value is chosen for the spectrum. The equation is a Dirac–Hestenes equation exactly when $N=0$, that is at $\theta_{\mathrm{dua}}=\pi/2$ and $\theta_{\mathrm{dua}}=3\pi/2$ — the two angles of the family that the source assigns to the muon and the antimuon. Then $M=m+3mq_{\mathrm{m}}/e$, and the Dirac quantisation condition for a monopole, $\frac{2\pi eq_{\mathrm{m}}}{h\,c}=n/2$, gives $q_{\mathrm{m}}=en/2\alpha$ with $\alpha=\frac{2\pi e^{2}}{h\,c}$ the fine-structure constant, so
+with $q_{\mathrm{m}}$ the magnetic charge. The $3$ carries the normalisation, and the source does not display the step: it fixes $F=-k\,(\frac{e}{2\pi\nu_m})\,\tilde{Ξ}\vec e_z\tilde{Ξ}^{\natural}$ with $k=2\pi/3$ and states only that (6.5) follows "as in section 4". The natural reading is the Gaussian $4\pi/c$ on the current, with the $\tfrac12$ of the spinorial Maxwell equation, against $k$: $4\pi/(2k)=3$. That reconstruction is not printed, so the coefficient stands or falls with (6.5) as it appears. What $k$ does **not** do is fix the dimensions — $[F]=QL^{-2}$ and $[\frac{e}{2\pi\nu_m}]=QL$ already force $[\tilde{Ξ}]=L^{-3/2}$ — so its value is chosen for the spectrum. The equation is a Dirac–Hestenes equation exactly when $N=0$, that is at $\theta_{\mathrm{dua}}=\pi/2$ and $\theta_{\mathrm{dua}}=3\pi/2$ — the two angles of the family that the source assigns to the muon and the antimuon. Then $M=m+3mq_{\mathrm{m}}/e$, and the Dirac quantisation condition for a monopole, $\frac{2\pi eq_{\mathrm{m}}}{c}=n/2$, gives $q_{\mathrm{m}}=en/2\alpha$ with $\alpha=\frac{2\pi e^{2}}{c}$ the fine-structure constant, so
 
 $$
-M=m\left(1+\frac{3n}{2\alpha}\right),\qquad n=1:\quad M=206.55\,m_e=1.881\times10^{-28}\ \mathrm{kg},
+M=m\left(1+\frac{3n}{2\alpha}\right),\qquad n=1:\quad M=206.55\,m_e=8.64\times10^{-21},
 $$
 
-against the measured $1.8836\times10^{-28}\ \mathrm{kg}$.
+against the measured $8.66\times10^{-21}$.
 
 The status of the numbers is the point. Nothing in the algebra fixes $n=1$; the source takes it, and the muon mass follows. The **tau** needs a further hypothesis, which the source states as such: that it is an excited state of the muon carrying $16=2^4$ further units of magnetic charge — the hypothesis $n=p^4$ at $p=2$. The units add to the muon's one, so the total is $17$ and not $16$,
 
@@ -397,7 +399,7 @@ $$
 M_\tau=m+\frac{3}{2\alpha}m\left(1+16\right)=m\left(1+17\cdot\frac{3}{2\alpha}\right)=3495\,m_e,
 $$
 
-which is $3.184\times10^{-27}\ \mathrm{kg}$ at $m_e=9.11\times10^{-31}\ \mathrm{kg}$ — the source prints $1785$ — against the measured $1777$. The distinction matters arithmetically: $16$ units alone give $3290\,m_e=2.997\times10^{-27}\ \mathrm{kg}$, which is not the tau.
+which is $1.46\times10^{-19}$ at $m_e=4.19\times10^{-23}$ — the source prints $1785$ — against the measured $1777$. The distinction matters arithmetically: $16$ units alone give $3290\,m_e=1.38\times10^{-19}$, which is not the tau.
 
 Beyond the tau the pattern is a proposal, not a derivation, and its arithmetic does not close. The source states the spectrum as
 
@@ -405,7 +407,7 @@ $$
 M_p=m+\frac{3}{2\alpha}m\sum_{l=0}^{p}4^l
 $$
 
-and reads off $M_0=m$, $M_1=m_\mu$, $M_2=m_\tau$, $M_3=20090\,m_e=1.8345\times10^{-26}\ \mathrm{kg}$. The formula gives none of those numbers. What reproduces the tau is the **last term alone**, $1+4^p$ at $p=2$, which is the $1+16$ of the tau paragraph above; $1+4^p$ and the sum coincide only at $p=1$:
+and reads off $M_0=m$, $M_1=m_\mu$, $M_2=m_\tau$, $M_3=20090\,m_e=8.43\times10^{-19}$. The formula gives none of those numbers. What reproduces the tau is the **last term alone**, $1+4^p$ at $p=2$, which is the $1+16$ of the tau paragraph above; $1+4^p$ and the sum coincide only at $p=1$:
 
 | $p$ | printed | $\sum_{l=0}^{p}4^l$ | from the sum | $1+4^p$ | from the last term |
 |+-|+-|+-|+-|+-|+-|
@@ -414,9 +416,9 @@ and reads off $M_0=m$, $M_1=m_\mu$, $M_2=m_\tau$, $M_3=20090\,m_e=1.8345\times10
 | 2 | $3495\,m_e$ | $21$ | $4318\,m_e$ | $17$ | $3495\,m_e$ |
 | 3 | $20090\,m_e$ | $85$ | $17473\,m_e$ | $65$ | $13362\,m_e$ |
 
-Neither column matches the print. The **sum** shifts the whole sequence by one: it gives the muon where the print gives the electron, so $M_0\ne m$ and every later entry is one step ahead. The **last term** is right at the tau and wrong everywhere else, offering $412\,m_e=3.76\times10^{-28}\ \mathrm{kg}$ and $1029\,m_e=9.38\times10^{-28}\ \mathrm{kg}$ as leptons at $p=0$ and $p=1$, and $13362\,m_e=1.217\times10^{-26}\ \mathrm{kg}$ at $p=3$. The muon's own number comes from the **separate** formula $M=m(1+3n/2\alpha)$ at $n=1$, and the tau's from the last term at $p=2$; no single reading of (6.24) gives both.
+Neither column matches the print. The **sum** shifts the whole sequence by one: it gives the muon where the print gives the electron, so $M_0\ne m$ and every later entry is one step ahead. The **last term** is right at the tau and wrong everywhere else, offering $412\,m_e=1.73\times10^{-20}$ and $1029\,m_e=4.31\times10^{-20}$ as leptons at $p=0$ and $p=1$, and $13362\,m_e=5.59\times10^{-19}$ at $p=3$. The muon's own number comes from the **separate** formula $M=m(1+3n/2\alpha)$ at $n=1$, and the tau's from the last term at $p=2$; no single reading of (6.24) gives both.
 
-Two entries of the table are unreadable rather than wrong, and the table carries the corrected values. The scan shows the tau coefficient as $3845\,m_e$, where $1+17\cdot\frac{3}{2\alpha}=3495\,m_e$; the $3.182\times10^{-27}\ \mathrm{kg}$ printed beside it belongs to $3495\,m_e$, while $3845\,m_e$ is $3.503\times10^{-27}\ \mathrm{kg}$, so a digit has slipped between the two numbers and $3495$ is the intended coefficient. The $M_3$ entry, $20090\,m_e$, is $1.8301\times10^{-26}\ \mathrm{kg}$ at $m_e=9.11\times10^{-31}\ \mathrm{kg}$, not the $1.8345\times10^{-26}\ \mathrm{kg}$ printed beside it — the two entries would need different electron rest energies to agree with their own kilogram figures. What the table above rests on is the **formula** rather than the digits, and the formula does not reproduce the sequence it is said to give. The hypothesis itself is called ad hoc in the paper.
+Two entries of the table are unreadable rather than wrong, and the table carries the corrected values. The scan shows the tau coefficient as $3845\,m_e$, where $1+17\cdot\frac{3}{2\alpha}=3495\,m_e$; the $1.46\times10^{-19}$ printed beside it belongs to $3495\,m_e$, while $3845\,m_e$ is $1.61\times10^{-19}$, so a digit has slipped between the two numbers and $3495$ is the intended coefficient. The $M_3$ entry, $20090\,m_e$, is $8.41\times10^{-19}$ at $m_e=4.19\times10^{-23}$, not the $8.43\times10^{-19}$ printed beside it — the two entries would need different electron rest energies to agree with their own kilogram figures. What the table above rests on is the **formula** rather than the digits, and the formula does not reproduce the sequence it is said to give. The hypothesis itself is called ad hoc in the paper.
 
 ## Maxwell and the Massless Dirac Equation
 
@@ -487,7 +489,7 @@ The boundaries are these. The source's route through the bundle of forms is an *
 10. **The rotated pair.** $(\Lambda+\omega\mathcal{Q}_{\mathrm{sig}})\exp(-\omega\theta_{\mathrm{dua}})=\Lambda\cos\theta_{\mathrm{dua}}+\mathcal{Q}_{\mathrm{sig}}\sin\theta_{\mathrm{dua}}+\omega(\mathcal{Q}_{\mathrm{sig}}\cos\theta_{\mathrm{dua}}-\Lambda\sin\theta_{\mathrm{dua}})$, which is $\digamma_{\mathrm{rot}}+\omega\kappa$ since $\omega^2=-1$.
 11. **The constraint.** $\kappa=0$ with $\mathcal{Q}_{\mathrm{sig}}=\Lambda\tan\theta_{\mathrm{dua}}$ gives $\digamma_{\mathrm{rot}}=\Lambda\cos\theta_{\mathrm{dua}}+\Lambda\tan\theta_{\mathrm{dua}}\sin\theta_{\mathrm{dua}}=\Lambda/\cos\theta_{\mathrm{dua}}$.
 12. **The momentum relation.** $p=\exp(\omega\theta_{\mathrm{dua}})mv$ is $p=mv(\cos\theta_{\mathrm{dua}}+\omega\sin\theta_{\mathrm{dua}})$; for real $p$ and $v$ the factor must be real, so $\sin\theta_{\mathrm{dua}}=0$ and $\theta_{\mathrm{dua}}=0$ or $\pi$.
-13. **The charge quantisation.** $\frac{2\pi eq_{\mathrm{m}}}{hc}=n/2$ with $\alpha=\frac{2\pi e^2}{hc}$ gives $q_{\mathrm{m}}=en/(2\alpha)$, hence $M=m(1+3n/2\alpha)$ and at $n=1$ the coefficient $1+3/(2\alpha)=206.55$.
+13. **The charge quantisation.** $\frac{2\pi eq_{\mathrm{m}}}{c}=n/2$ with $\alpha=\frac{2\pi e^2}{c}$ gives $q_{\mathrm{m}}=en/(2\alpha)$, hence $M=m(1+3n/2\alpha)$ and at $n=1$ the coefficient $1+3/(2\alpha)=206.55$.
 14. **The two columns.** $\sum_{l=0}^{p}4^l=1,5,21,85$ against $1+4^p=2,5,17,65$: equal only at $p=1$, where both give $5$ and $1+5\cdot\tfrac{3}{2\alpha}=1029$; the print's $3495$ is the last term at $p=2$ ($17$ units) and its $20090$ is neither $17473$ nor $13362$.
 
 ## Summary
@@ -518,7 +520,7 @@ The programme of Rodrigues and Vaz works in a bundle of differential forms and p
 | $\theta_{\mathrm{dua}}$ | Takabayasi (Yvon–Takabayasi) angle; $0,\pi$ electron/positron, $\pi/2,3\pi/2$ muon/antimuon |
 | $\xi$ | Spinor with the phase divided out, $\tilde{Ξ}=\xi\exp(\omega\theta_{\mathrm{dua}}/2)$; the linear Dirac equation is for $\xi$ |
 | $m$, $M$, $N$ | Electron mass; the two coefficients of the sourced equation, $M=m+3mq_{\mathrm{m}}\sin\theta_{\mathrm{dua}}/e$ and $N=-3mq_{\mathrm{m}}\cos\theta_{\mathrm{dua}}/e$, the second vanishing at $\theta_{\mathrm{dua}}=\pi/2$ and $3\pi/2$; the letter $M$ is reused, as in the source, for the radial factor of the X-wave |
-| $q_{\mathrm{m}}$, $\alpha$ | Magnetic charge, $q_{\mathrm{m}}=en/2\alpha$ from the Dirac quantisation condition $\frac{2\pi eq_{\mathrm{m}}}{h\,c}=n/2$; $\alpha=\frac{2\pi e^{2}}{h\,c}$ the fine-structure constant |
+| $q_{\mathrm{m}}$, $\alpha$ | Magnetic charge, $q_{\mathrm{m}}=en/2\alpha$ from the Dirac quantisation condition $\frac{2\pi eq_{\mathrm{m}}}{c}=n/2$; $\alpha=\frac{2\pi e^{2}}{c}$ the fine-structure constant |
 | $j$, $g$, $J=J_{\mathrm{e}}-\omega J_{\mathrm{m}}$ | Vector current, axial current, total current with electric and magnetic parts; the contractions $\langle\tilde\nabla_\Phi,\tilde j\rangle$ and $\langle\tilde\nabla_\Phi,\tilde g\rangle$ are the series' contractions of the gradient with the two currents |
 | $\tilde{Ξ}_{\mathrm{dua},\theta}$ | The family of the source, $\tfrac12(\tilde{Ξ}+e^{\omega\theta_{\mathrm{dua}}}i\vec e_x\,\tilde{Ξ}\,i\vec e_x)$, which is the projection at $\theta_{\mathrm{dua}}$ in a duality-rotated frame; $\tilde{Ξ}_{\mathrm{dua},\theta}+\tilde{Ξ}_{\theta_{\mathrm{dua}}+\pi}=\tilde{Ξ}$ replaces the printed $\Lambda_{\mathrm{dua},\theta}=\Lambda_{\theta_{\mathrm{dua}}+\pi}$ |
 | $S=-\tfrac12\tilde{Ξ}\vec e_z\tilde{Ξ}^{-1}$ | Bivector of the canonical analysis; $S_{\imath}=\tfrac12\,i\,Fe_{\imath} F\vec e_{\mathrm{spt}(\imath)}$ the Maxwell energy–momentum one-form, $e_{\imath}$ the unit of the coordinate $x_{\imath}$ |

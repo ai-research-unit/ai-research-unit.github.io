@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/minimal-coupling-at-one-loop-the-primordial-model-on-a-frame-the-curvature-potential-and-the-vacuum-energy_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** [The companion article](minimal-coupling-and-the-total-action-with-the-primordial-model.html) puts the primordial action on a frame and stops at $S$: the substitution, the blind coupling, the three curvature channels, the odd tadpole, and a ledger of six things it leaves. Two of the six are quantitative. The value of $\xi_{1}$, $\xi_{2}$ and $\xi_{R}$ is one, and the vacuum energy at one loop is the other, which that article names in as many words — "no article of the block computes it". This article writes the next term of the effective action, which is where both are decided, and the answer to the first is not a value but a derivative.
@@ -11,7 +13,7 @@
 
 $$
 \boxed{\;\Gamma[\digamma_{\mathrm{met}},\Xi,A,\xi]
-=S+\frac{h}{2\pi}\,\Gamma_{1}+\cdots,
+=S+\frac{1}{2\pi}\,\Gamma_{1}+\cdots,
 \qquad
 \Gamma_{1}=\tfrac12\operatorname{STr}\ln\frac{S^{(2)}[\digamma_{\mathrm{met}},\Xi]}{\mu^{2}}\;}
 $$
@@ -26,7 +28,7 @@ The second is a consequence of the first, and it is the article's one new physic
 
 The third is a statement about the ledger's first entry. The three coefficients run. Each $\xi$'s flow is proportional to the deviation of its channel from the conformal value, so the point $(1/6,0)$ that the tree-level trace selected is a fixed point of the flow and not a coincidence of one order; and $\xi_{R}$'s flow is proportional to $\xi_{R}$ itself, because it is the only coupling of the content with a mass dimension and runs the way a mass runs. The content does not supply the values; it supplies their derivatives, and the derivatives make $\xi_{R}=0$ technically natural — which is the strongest thing that can be said about a requirement the matter sector cannot meet by itself.
 
-The fourth is arithmetic. The trace on a frame is a sum of four kinds of term, and the one that survives in the vacuum is the purely geometric one, whose coefficients follow from the content by addition: $a=11$ and $c=11/6$ for sixteen scalars, four Dirac fields and fifteen vectors. And the vacuum energy at one loop, which the companion article calls the whole of the cosmological constant, is a number: $\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx6\times10^{18}\ \mathrm{GeV^{4}}$, which is $2.5\times10^{65}$ times the measured density.
+The fourth is arithmetic. The trace on a frame is a sum of four kinds of term, and the one that survives in the vacuum is the purely geometric one, whose coefficients follow from the content by addition: $a=11$ and $c=11/6$ for sixteen scalars, four Dirac fields and fifteen vectors. And the vacuum energy at one loop, which the companion article calls the whole of the cosmological constant, is a number: $\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx7.05\times10^{-60}$, which is $2.5\times10^{65}$ times the measured density.
 
 ## Conventions
 
@@ -40,7 +42,7 @@ One letter this article fixes. $\mu$ is the subtraction point of the determinant
 
 ## The Object: $\Gamma$ Where the Parent Wrote $S$
 
-**Two series, and on a frame they touch.** [The effective-action article](the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html) separates the loop series in $\frac{h}{2\pi}$ from the derivative series in $\partial$, and insists that neither orders the other. On a frame the two series stop being independent in their first terms, and the reason is dimensional: the curvature is two derivatives, so a term with $R^{k}$ and a term with $\partial^{2k}$ carry the same dimension, and the two orderings can be exchanged up to total derivatives and the field equations. That is why the curvature expansion of this article and the derivative expansion of that one are the same expansion read twice, and why a frame is the one place where the flat-space tower's first rungs are already written.
+**Two series, and on a frame they touch.** [The effective-action article](the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html) separates the loop series in $\frac{1}{2\pi}$ from the derivative series in $\partial$, and insists that neither orders the other. On a frame the two series stop being independent in their first terms, and the reason is dimensional: the curvature is two derivatives, so a term with $R^{k}$ and a term with $\partial^{2k}$ carry the same dimension, and the two orderings can be exchanged up to total derivatives and the field equations. That is why the curvature expansion of this article and the derivative expansion of that one are the same expansion read twice, and why a frame is the one place where the flat-space tower's first rungs are already written.
 
 **What is held fixed.** Three assumptions, and each is a boundary of the result.
 
@@ -187,12 +189,12 @@ $$
 \rho_{\Lambda}^{(1)}=\frac{1}{64\pi^{2}}\left[15\,\mu_{\Xi}^{2}\left(\ln\frac{\mu_{\Xi}}{\mu^{2}}-\frac32\right)+\left(\mu_{\Xi}+4\mu_{s}\right)^{2}\left(\ln\frac{\mu_{\Xi}+4\mu_{s}}{\mu^{2}}-\frac32\right)\right],
 $$
 
-and with the masses at the phase scale, $\mu_{\Xi}^{1/2}\sim M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}=2.5\times10^{5}\ \mathrm{GeV}$ and the logarithms of order one, it is
+and with the masses at the phase scale, $\mu_{\Xi}^{1/2}\sim M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$ and the logarithms of order one, it is
 
 $$
-\rho_{\Lambda}^{(1)}\approx\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx6\times10^{18}\ \mathrm{GeV^{4}},
+\rho_{\Lambda}^{(1)}\approx\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx7.05\times10^{-60},
 \qquad
-\frac{\rho_{\Lambda}^{(1)}}{\rho_{\Lambda}^{\mathrm{meas}}}=\frac{6\times10^{18}}{2.5\times10^{-47}}\approx2.5\times10^{65}.
+\frac{\rho_{\Lambda}^{(1)}}{\rho_{\Lambda}^{\mathrm{meas}}}=\frac{7.05\times10^{-60}}{2.85\times10^{-125}}\approx2.5\times10^{65}.
 $$
 
 **What absorbs it, and what does not.** Two divergences, and they are absorbed by two different coefficients of the gravitational action. The quartic one, $\Lambda_{\mathrm{cut}}^{4}$, is absorbed by $\Lambda$; the quadratic one, $m^{2}\Lambda_{\mathrm{cut}}^{2}$, is absorbed by $1/G$ — which is the statement that a scalar's mass renormalises Newton's constant, and it is exact at one loop and not an analogy. What is left after both subtractions is the finite part above, and it is the finite part that is sixty-five orders too large. So the cosmological constant problem, in this phase, is not that the sum diverges: the divergences are the two coefficients the theory already has. It is that the finite remainder is enormous, and the measured value therefore requires the boundary condition at $M_{\mathrm{VR}}$ to be fixed to sixty-five digits.
@@ -241,7 +243,7 @@ The pattern in the table is the pattern of the whole migration: the *structural*
 4. **$c=\frac{11}{6}$**: $16+6\times4+12\times15=220$ and $220/120=\frac{11}{6}$, exact. $\checkmark$
 5. **The beta functions vanish at the conformal point**: each is proportional to $\xi-\frac16$, so $\beta_{\xi}(1/6)=0$ and $\beta_{\xi_{R}}(0)=0$. $\checkmark$
 6. **The critical curvature**: $m_{15}^{2}(R_{c})=0$ at $R_{c}=-\mu_{\Xi}/\xi_{1}$, and the singlet's mass there is $m_{1}^{2}(R_{c})=4\mu_{s}+4\xi_{2}R_{c}$, not $4\mu_{s}+\xi_{\mathrm{eff}}R_{c}$: the displacement of $\mu_{\Xi}$ by $-\xi_{1}R_{c}$ cancels the $\xi_{1}R_{c}$ inside $\xi_{\mathrm{eff}}R_{c}$, and what survives is the $\xi_{2}$ part. It is not zero in general, so the breaking is along the traceless directions and not the singlet, and the singlet's own zero $R_{s}=-(\mu_{\Xi}+4\mu_{s})/(\xi_{1}+4\xi_{2})$ is a second boundary. $\checkmark$
-7. **The vacuum-energy ratio**: $\frac{1}{64\pi^{2}}\left(2.5\times10^{5}\right)^{4}=6.2\times10^{18}\ \mathrm{GeV^{4}}$, and $6.2\times10^{18}/2.5\times10^{-47}=2.5\times10^{65}$. $\checkmark$
+7. **The vacuum-energy ratio**: $\frac{1}{64\pi^{2}}\left(8.17\times10^{-15}\right)^{4}=7.05\times10^{-60}$, and $7.05\times10^{-60}/2.85\times10^{-125}=2.5\times10^{65}$. $\checkmark$
 8. **Blindness survives quantisation**: the trace in $\operatorname{STr}$ is over the fibre's sixteen dimensions and the frame's four labels are contracted before the determinant is taken, so no frame index enters the multiplicity. $\checkmark$
 
 ## Summary
@@ -252,7 +254,7 @@ The potential is therefore a function of two variables, and the second one has a
 
 The ledger's first entry is answered in the only way it can be: the three coefficients run, each with a beta function proportional to the deviation of its channel from the conformal value, so the tree-level point $(1/6,0)$ is a fixed point and not a coincidence, and $\xi_{R}=0$ — the requirement the matter sector cannot meet alone — is radiatively stable because its beta is proportional to itself.
 
-The trace on a frame is four kinds of term, and the one that survives in the vacuum is the geometric one, with $a=11$ and $c=\frac{11}{6}$ following from the content by addition. The vacuum energy at one loop is $\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx6\times10^{18}\ \mathrm{GeV^{4}}$, which is $2.5\times10^{65}$ times the measured density and has no classical term to cancel against; and the curvature-dependent part of the same sum is a running of $1/G$. So the four gravitational coefficients the companion article lists as free are free in value and fixed in flow, which is the exact sense in which they are parameters of the theory and not predictions of it.
+The trace on a frame is four kinds of term, and the one that survives in the vacuum is the geometric one, with $a=11$ and $c=\frac{11}{6}$ following from the content by addition. The vacuum energy at one loop is $\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx7.05\times10^{-60}$, which is $2.5\times10^{65}$ times the measured density and has no classical term to cancel against; and the curvature-dependent part of the same sum is a running of $1/G$. So the four gravitational coefficients the companion article lists as free are free in value and fixed in flow, which is the exact sense in which they are parameters of the theory and not predictions of it.
 
 ## Summary of Notation
 

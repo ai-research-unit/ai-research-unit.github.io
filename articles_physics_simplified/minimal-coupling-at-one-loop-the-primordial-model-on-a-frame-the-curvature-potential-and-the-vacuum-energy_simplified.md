@@ -3,7 +3,9 @@
 ----> <a href="../articles_physics/minimal-coupling-at-one-loop-the-primordial-model-on-a-frame-the-curvature-potential-and-the-vacuum-energy.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The one-loop effective action of the primordial content on a frame is the flat determinant with every mass replaced by a function of the local curvature, $\Gamma=S+\frac{h}{2\pi}\Gamma_1+\cdots$ with $\Gamma_1=\frac12\operatorname{STr}\ln S^{(2)}/\mu^{2}$; the two scalar masses become $m_{15}^{2}(R)=\mu_\Xi+\xi_1R$ and $m_1^{2}(R)=\mu_\Xi+4\mu_s+(\xi_1+4\xi_2)R$; the potential becomes a function of two variables with a critical curvature $R_c=-\mu_\Xi/\xi_1$ at which the group breaks; the three $\xi$'s run toward a fixed point rather than being fixed by the content; and the vacuum energy at one loop is a calculable number that is $2.5\times10^{65}$ times the measured density.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** The one-loop effective action of the primordial content on a frame is the flat determinant with every mass replaced by a function of the local curvature, $\Gamma=S+\frac{1}{2\pi}\Gamma_1+\cdots$ with $\Gamma_1=\frac12\operatorname{STr}\ln S^{(2)}/\mu^{2}$; the two scalar masses become $m_{15}^{2}(R)=\mu_\Xi+\xi_1R$ and $m_1^{2}(R)=\mu_\Xi+4\mu_s+(\xi_1+4\xi_2)R$; the potential becomes a function of two variables with a critical curvature $R_c=-\mu_\Xi/\xi_1$ at which the group breaks; the three $\xi$'s run toward a fixed point rather than being fixed by the content; and the vacuum energy at one loop is a calculable number that is $2.5\times10^{65}$ times the measured density.
 
 **Symbols:** $\Gamma,\Gamma_1$ the effective action and its one-loop part, $\mu$ the subtraction point (not $\mu_\Xi$, a mass); $\Xi$ the Hermitian $4\times4$ scalar with sixteen real components, $\mu_\Xi$ the traceless mass coefficient, $\mu_s$ the singlet's, $\lambda_1$–$\lambda_4$ the quartics; $\xi_1$, $\xi_2$, $\xi_R$ the three curvature coefficients, with $\xi_{\mathrm{eff}}=\xi_1+4\xi_2$ on the singlet; $m_{15}^{2}(R)$, $m_1^{2}(R)$ the two masses on a frame; $R_c$ the curvature at which the traceless mass vanishes; $a$, $c$ the Weyl-anomaly coefficients; $b_0=\frac{34}{3}$ the gauge one-loop coefficient; $M_{\mathrm{VR}}$ the phase scale; $R$ the scalar curvature; $a_2$ the Seeley–DeWitt coefficient.
 
@@ -39,7 +41,7 @@ At $\Xi=0$ and $F=0$ only the geometric term survives, so the vacuum's trace is 
 
 ### 6. The vacuum energy is a number with nothing to cancel it
 
-At the symmetric point only the scalars are massive, so $\rho_\Lambda^{(1)}=\frac{1}{64\pi^{2}}[15\mu_\Xi^{2}(\ln\frac{\mu_\Xi}{\mu^{2}}-\frac32)+(\mu_\Xi+4\mu_s)^{2}(\ln\frac{\mu_\Xi+4\mu_s}{\mu^{2}}-\frac32)]$, which at $\mu_\Xi^{1/2}\sim M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ is $\approx\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx6\times10^{18}\ \mathrm{GeV^{4}}$, or $2.5\times10^{65}$ times the measured density. The quartic divergence is absorbed by $\Lambda$ and the quadratic one by $1/G$, so the problem is not divergence but the finite remainder; and above VR the classical energy is exactly zero, so there is no classical term to cancel it against.
+At the symmetric point only the scalars are massive, so $\rho_\Lambda^{(1)}=\frac{1}{64\pi^{2}}[15\mu_\Xi^{2}(\ln\frac{\mu_\Xi}{\mu^{2}}-\frac32)+(\mu_\Xi+4\mu_s)^{2}(\ln\frac{\mu_\Xi+4\mu_s}{\mu^{2}}-\frac32)]$, which at $\mu_\Xi^{1/2}\sim M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$ is $\approx\frac{1}{64\pi^{2}}M_{\mathrm{VR}}^{4}\approx7.05\times10^{-60}$, or $2.5\times10^{65}$ times the measured density. The quartic divergence is absorbed by $\Lambda$ and the quadratic one by $1/G$, so the problem is not divergence but the finite remainder; and above VR the classical energy is exactly zero, so there is no classical term to cancel it against.
 
 ### 7. The four gravitational coefficients are free in value and fixed in flow
 
@@ -63,7 +65,7 @@ It does not compute the constant in any beta function: the structure is quoted a
 2. The two masses become $m_{15}^{2}(R)=\mu_\Xi+\xi_1R$ and $m_1^{2}(R)=\mu_\Xi+4\mu_s+(\xi_1+4\xi_2)R$, with the fermions unshifted.
 3. The potential becomes $V_1(\rho;R)$ with a leading correction $\frac{R}{32\pi^{2}}\sum n_i\xi_i m_i^{2}(\ln(m_i^{2}/\mu^{2})-1)$, and at $R_c=-\mu_\Xi/\xi_1$ the symmetric phase ends: the group breaks along the traceless directions.
 4. The three coefficients run with betas proportional to $(\xi-\frac16)$ and to $\xi_R$, so the tree-level conformal point is a fixed point and $\xi_R=0$ is radiatively stable.
-5. The trace is four kinds of term with $a=11$ and $c=\frac{11}{6}$ exact by addition, and the one-loop vacuum energy is $6\times10^{18}\ \mathrm{GeV^{4}}$, $2.5\times10^{65}$ times the measured value, with no classical term to cancel it.
+5. The trace is four kinds of term with $a=11$ and $c=\frac{11}{6}$ exact by addition, and the one-loop vacuum energy is $7.05\times10^{-60}$, $2.5\times10^{65}$ times the measured value, with no classical term to cancel it.
 
 ## One-Sentence Version
 

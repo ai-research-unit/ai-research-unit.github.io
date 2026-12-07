@@ -3,12 +3,14 @@
 ----> <a href="../articles_physics_simplified/fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *The Particular Cases* sub-slot of the chain. $G_F$ is the oldest measured constant of
 the weak interactions. Is it a parameter of the display, or a coefficient of the tower?
 
-**The claim.** $G_F=1.166\times10^{-5}$ GeV$^{-2}$ is a dimension-six coefficient, and $G_F=1/(\sqrt2\,v^{2})$ makes
+**The claim.** $G_F=1.74\times10^{33}$ is a dimension-six coefficient, and $G_F=1/(\sqrt2\,v^{2})$ makes
 it a function of $v$ rather than an independent number. The tower's leading entry became, by the matching, the most
 accurately measured parameter of the weak sector — the cut's first casualty is a parameter of the display.
 
@@ -16,9 +18,9 @@ accurately measured parameter of the weak sector — the cut's first casualty is
 
 $$
 \boxed{\;
-G_F=1.166\times10^{-5}\ \mathrm{GeV}^{-2}=\frac{1}{\sqrt2\,v^{2}},
+G_F=1.74\times10^{33}=\frac{1}{\sqrt2\,v^{2}},
 \qquad
-v=246.22\ \mathrm{GeV}
+v=2.02\times10^{-17}
 \;}
 $$
 
@@ -27,32 +29,34 @@ operator. It is not a claim that $G_F$ is unknown; it is the best-measured weak 
 $G_F$ is absent from the corpus; it is present as a function of $v$, not as an input.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are $v=246.22$ GeV and $g=0.65$. The value assumed is $G_F=1.1663787\times10^{-5}$ GeV$^{-2}$, measured to
+used are $v=2.02\times10^{-17}$ and $g=0.65$. The value assumed is $G_F=1.74\times10^{33}$, measured to
 about $0.5$ parts per million.
 
 ## The Number
 
 $G_F$ is measured better than almost any other weak quantity, and the measurement is a lifetime.
 
-**The value.** $G_F=1.1663787(6)\times10^{-5}$ GeV$^{-2}$. The uncertainty is $5\times10^{-7}$ relative, or half a
+**The value.** $G_F=1.7381(1)\times10^{33}$. The uncertainty is $5\times10^{-7}$ relative, or half a
 part per million.
 
 **The measurement.** The muon lifetime gives $G_F$ through
 $\Gamma_\mu=G_F^{2}m_\mu^{5}/(192\pi^{3})$, corrected for the electron mass and the radiative corrections. The
 lifetime is measured to a few parts per million, and the extraction is limited by the theoretical corrections.
 
-**The units.** GeV$^{-2}$ is the dimension-six unit: a four-fermion operator of dimension six has a coefficient of
-dimension $-2$, and $G_F$ is that coefficient.
+**The units.** A four-fermion operator of dimension six has a coefficient of dimension mass$^{-2}$. Here that shows
+as a pure number of order $10^{33}$: the coefficient is a ratio of the Planck scale squared to the scale of the
+physics, and $G_F$ is that coefficient.
 
 **Why the precision matters.** The article's claim is that the most precise weak measurement is a measurement of a
 coefficient the cut removes. The precision is what makes the claim sharp.
 
-**What the dimension $-2$ means.** A fundamental coupling is dimensionless. A coefficient with a negative mass
-dimension cannot be fundamental, because its value depends on the unit used to state it: $G_F=1.166\times10^{-5}$
-GeV$^{-2}$ is $1.166\times10^{-2}$ TeV$^{-2}$, the same physics in two units. That is the tell. A number whose
-dimension is negative is a ratio of a dimensionless coupling to a power of a mass, and the mass is the scale of a
-particle that has been integrated out. The cut's first casualty is therefore identifiable by its units alone, before
-any calculation is done.
+**What the dimension $-2$ means.** A fundamental coupling is a number of order one. A coefficient of order
+$10^{33}$ cannot be fundamental, and the reason is the dimension $-2$: the number is $G_F\approx\Lambda^{2}/m_W^{2}$ with $\Lambda$ the unit, the
+ratio of the unit squared to the scale of the physics. The same statement in the older units, $1.166\times10^{-5}$, 
+looks small only because the unit carries the scale; the size of the dimensionless number is the tell.
+A coefficient that is a ratio of scales is a coefficient whose mass has been divided out, and that mass is the scale
+of a particle that has been integrated out. The cut's first casualty is therefore identifiable by its magnitude
+alone, before any calculation is done.
 
 ## The Coefficient
 
@@ -64,14 +68,14 @@ four-fermion operators. Their coefficients have dimension $-2$.
 **The coefficient.** The matching gives $c_6/\Lambda^{2}=G_F/\sqrt2$. The coefficient is not a new parameter; it is
 the low-energy residue of the $W$ exchange.
 
-**The scaling.** The coefficient is of order $1/m_W^{2}$, which is why $G_F$ is small: $1/(80.4\ \mathrm{GeV})^{2}$
-is about $1.5\times10^{-4}$ GeV$^{-2}$, and the coupling factors bring it to $1.2\times10^{-5}$.
+**The scaling.** The coefficient is of order $1/m_W^{2}$, which is why $G_F$ is small: $1/m_W^{2}$ at $m_W=6.59\times10^{-18}$
+is about $2.3\times10^{34}$, and the coupling factors bring it to $1.2\times10^{33}$.
 
 **What the cut does.** The cut removes the dimension-six operator and with it $G_F$. In the truncated display there is
 no four-fermion interaction and no $G_F$.
 
 **The fifth power as a check.** The width goes as $G_F^{2}m^{5}$, so the ratio of the tau and muon lifetimes is the
-fifth power of the mass ratio times the branching ratio. With $m_\tau/m_\mu=16.82$, the fifth power is $1.35\times10^{6}$, and the tau's lifetime of $2.9\times10^{-13}$ s divided by the muon's $2.197\times10^{-6}$ s is
+fifth power of the mass ratio times the branching ratio. With $m_\tau/m_\mu=16.82$, the fifth power is $1.35\times10^{6}$, and the tau's lifetime of $5.38\times10^{30}$ divided by the muon's $4.08\times10^{37}$ is
 $1.3\times10^{-7}$. The product $1.35\times10^{6}\times1.3\times10^{-7}$ is $0.18$, which is the tau's electronic
 branching ratio. The fifth power is not an assumption; it is a relation between two measured lifetimes and one
 measured branching ratio, and it holds.
@@ -83,24 +87,24 @@ The matching turns the coefficient into a function of the display's parameters.
 **The $W$ exchange.** At low momentum the amplitude is $g^{2}/(8m_W^{2})$ times the current-current structure. The
 matching identifies this with $G_F/\sqrt2$.
 
-**The relation.** $G_F/\sqrt2=g^{2}/(8m_W^{2})$. With $g=0.65$ and $m_W=80.4$ GeV, the right-hand side is
-$8.2\times10^{-6}$ GeV$^{-2}$, and $G_F/\sqrt2$ is $8.24\times10^{-6}$ GeV$^{-2}$.
+**The relation.** $G_F/\sqrt2=g^{2}/(8m_W^{2})$. With $g=0.65$ and $m_W=6.59\times10^{-18}$, the right-hand side is
+$1.22\times10^{33}$, and $G_F/\sqrt2$ is $1.23\times10^{33}$.
 
 **The vacuum expectation value.** Using $m_W=gv/2$, the relation becomes $G_F=1/(\sqrt2\,v^{2})$. With
-$v=246.22$ GeV, $1/(\sqrt2\,v^{2})=1.166\times10^{-5}$ GeV$^{-2}$.
+$v=2.02\times10^{-17}$, $1/(\sqrt2\,v^{2})=1.74\times10^{33}$.
 
 **The reading.** $G_F$ is a function of $v$. It is not an independent number; it is the display's $v$ in different
 units.
 
 **The extraction.** The extraction is worth doing once, because it shows why the coefficient is measured so well.
 
-**The lifetime.** The muon's lifetime is $2.197\times10^{-6}$ s, so its width is $2.996\times10^{-19}$ GeV, which is
-$\hbar/\tau$.
+**The lifetime.** The muon's lifetime is $4.08\times10^{37}$, so its width is $2.45\times10^{-38}$, which is
+$1/\tau$.
 
-**The formula.** $\Gamma_\mu=G_F^{2}m_\mu^{5}/(192\pi^{3})$, with $m_\mu=0.10566$ GeV and $192\pi^{3}=5954$.
+**The formula.** $\Gamma_\mu=G_F^{2}m_\mu^{5}/(192\pi^{3})$, with $m_\mu=8.66\times10^{-21}$ and $192\pi^{3}=5954$.
 
-**The inversion.** $G_F^{2}=\Gamma_\mu\,192\pi^{3}/m_\mu^{5}=1.355\times10^{-10}$ GeV$^{-4}$, so
-$G_F=1.164\times10^{-5}$ GeV$^{-2}$, within the corrections of the measured value.
+**The inversion.** $G_F^{2}=\Gamma_\mu\,192\pi^{3}/m_\mu^{5}=3.01\times10^{66}$, so
+$G_F=1.73\times10^{33}$, within the corrections of the measured value.
 
 **Why a lifetime.** A lifetime is a slow, macroscopic measurement of a microscopic rate. The rate depends on the
 fifth power of the muon mass, which is known to a part per million, and on $G_F$ squared.
@@ -185,8 +189,8 @@ most precise weak number.
 the cut as an independent quantity. That is the article's content.
 
 **The scale hidden in a number everyone quotes.** $G_F$ is written in textbooks as a constant of nature, in the
-same list as $e$ and $\hbar$. It is not one: it is a coefficient whose dimension already says that a particle was
-removed to produce it, and whose value names the scale of that removal, $v=246$ GeV. The article's contribution to the
+same list as $e$ and the action constant. It is not one: it is a coefficient whose dimension already says that a particle was
+removed to produce it, and whose value names the scale of that removal, $v=2.02\times10^{-17}$. The article's contribution to the
 corpus is to move $G_F$ from the column of constants to the column of matched coefficients, which is where its
 precision and its units both belong.
 
@@ -201,10 +205,10 @@ identification and its precision table.
 
 | symbol | meaning |
 |---|---|
-| $G_F$ | the Fermi constant, $1.166\times10^{-5}$ GeV$^{-2}$ |
-| $v$ | the vacuum expectation value, $246.22$ GeV |
+| $G_F$ | the Fermi constant, $1.74\times10^{33}$ |
+| $v$ | the vacuum expectation value, $2.02\times10^{-17}$ |
 | $g$ | the weak coupling, $0.65$ |
-| $m_W$ | the $W$ mass, $80.4$ GeV |
+| $m_W$ | the $W$ mass, $6.59\times10^{-18}$ |
 
 ## Further Reading
 

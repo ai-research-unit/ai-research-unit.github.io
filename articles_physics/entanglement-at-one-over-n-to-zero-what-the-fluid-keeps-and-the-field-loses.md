@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/entanglement-at-one-over-n-to-zero-what-the-fluid-keeps-and-the-field-loses_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *The Informational Sector: Composition, Entanglement and Entropy* sub-slot of the
@@ -39,7 +41,7 @@ The fluid description is a projection, and the projection is the corner.
 **The variables.** Five functions of space and time: $n$, $\mathbf u$, $\varepsilon$. The field had infinitely many
 degrees of freedom; the fluid has five per point.
 
-**The projection.** The polar decomposition writes the field as $\sqrt n\,e^{i\theta/\hbar}$, and the fluid keeps the
+**The projection.** The polar decomposition writes the field as $\sqrt n\,e^{2\pi i\theta}$, and the fluid keeps the
 modulus and the phase gradient. The phase itself, beyond its gradient, is dropped.
 
 **The limit.** In the large-$N$ limit the field's fluctuations are suppressed by $1/N$, and the five variables become
@@ -51,7 +53,7 @@ variables. That is a statement about the description, not about the state.
 
 **Two suppressions, not one.** The large-$N$ limit suppresses the field's fluctuations by $1/\sqrt N$ in
 amplitude, and the derivative expansion suppresses gradients by the wavelength over the variation scale.
-They are independent. The quantum potential of a state of width $\sigma$ is $\hbar^{2}/(2m\sigma^{2})$ ,
+They are independent. The quantum potential of a state of width $\sigma$ is $1/(8\pi^{2}m\sigma^{2})$ ,
 which is of the order of the kinetic energy at the uncertainty limit and small against the rest energy by
 $(\lambda_C/\sigma)^{2}$ . So the fluid description is the leading term in two expansions at once, with two
 different parameters, and an article that called them one parameter would be trading a coincidence of
@@ -62,7 +64,7 @@ smallness for a derivation.
 The quantum potential is the clearest name for what the projection removes.
 
 **The quantum potential.** In the Madelung form of the Schrödinger equation the dynamics contains a term
-$-\hbar^{2}\nabla^{2}\sqrt n/(2m\sqrt n)$. It is the term that carries the wavefunction's non-local information.
+$-\nabla^{2}\sqrt n/(8\pi^{2}m\sqrt n)$. It is the term that carries the wavefunction's non-local information.
 
 **What it encodes.** The quantum potential depends on the curvature of the amplitude, which is a statement about
 neighbouring points. It is the part of the dynamics that cannot be written as a function of $n$ and $\mathbf u$ at
@@ -141,10 +143,10 @@ entanglement would be wrong; the fluid represents it through $Q$, and the corner
 The deleted term is not small in general, and a Gaussian state shows its size.
 
 **The state.** Take a one-dimensional Gaussian, $n(r)\propto e^{-r^{2}/\sigma^{2}}$. The quantum potential is
-$Q=-\hbar^{2}\nabla^{2}\sqrt n/(2m\sqrt n)=\hbar^{2}(1-r^{2}/\sigma^{2})/(2m\sigma^{2})$.
+$Q=-\nabla^{2}\sqrt n/(8\pi^{2}m\sqrt n)=(1-r^{2}/\sigma^{2})/(8\pi^{2}m\sigma^{2})$.
 
-**The scale.** At the centre $Q=\hbar^{2}/(2m\sigma^{2})$. For an electron confined to $\sigma=1$ Å, that is
-$6.1\times10^{-19}$ J, or $3.8$ eV.
+**The scale.** At the centre $Q=1/(8\pi^{2}m\sigma^{2})$. For an electron confined to $\sigma=2.47\times10^{24}$, that is
+$1.24\times10^{-28}$.
 
 **The reading.** The deleted term is of the order of the binding energy of an atomic electron. It is not a small
 correction to the fluid; it is the whole of the quantum binding.
@@ -161,7 +163,7 @@ cold, slowly varying systems it is small; for atomic states it is not.
 **The formula.** For a gas, $S=Nk_B[\tfrac52-\ln(n\lambda^{3})]$ with $\lambda$ the thermal wavelength. It is
 extensive in $N$.
 
-**The number.** For one mole of a gas at room temperature and atmospheric pressure, $S\approx150$ J K$^{-1}$ mol$^{-1}$.
+**The number.** For one mole of a gas at room temperature and atmospheric pressure, $S\approx1.09\times10^{25}$.
 Dividing by $k_B\ln2$ gives about $1.6\times10^{25}$ bits.
 
 **What those bits are.** They are the one-particle distribution's bits: which particle is in which cell of phase

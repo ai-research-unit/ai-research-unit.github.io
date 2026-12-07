@@ -3,21 +3,23 @@
 ----> <a href="../articles_physics/the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The phase lasts $5.8\times10^{-18}\ \mathrm{s}$ and expands $31.5$ e-folds — and neither number is the model's, because the phase's action carries no temperature and no cosmic time. Both are assembled from three imports: a bath, radiation domination, and the content's state count. The phase is short in seconds and long in everything that governs its own physics.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** The phase lasts $4.292\times10^{25}$ in the Planck ratios and expands $31.5$ e-folds — and neither number is the model's, because the phase's action carries no temperature and no cosmic time. Both are assembled from three imports: a bath, radiation domination, and the content's state count. The phase is short against the age of the universe and long in everything that governs its own physics.
 
 $$
-t=\frac{1}{2H}=\frac{2.42}{\sqrt{g_{*}}}\left(\frac{T}{1\ \mathrm{MeV}}\right)^{-2}\mathrm{s},
+t=\frac{1}{2H}=\frac{1.791\times10^{43}}{\sqrt{g_{*}}}\left(\frac{T}{3.2676\times10^{-23}}\right)^{-2},
 \qquad g_{*}=44,
-\qquad t(M_{\mathrm{VR}})=5.8\times10^{-18}\ \mathrm{s},
+\qquad t(M_{\mathrm{VR}})=4.292\times10^{25},
 \qquad N=\ln\frac{M_{\mathrm{P}}}{M_{\mathrm{VR}}}=31.5
 $$
 
 | quantity | value |
 |---|---|
-| $T$ at the phase's end | $M_{\mathrm{VR}}=2.5\times10^{2}\ \mathrm{TeV}$ |
-| $T$ at the phase's start | $M_{\mathrm{P}}=1.22\times10^{16}\ \mathrm{TeV}$ |
+| $T$ at the phase's end | $M_{\mathrm{VR}}=8.169\times10^{-15}$ |
+| $T$ at the phase's start | $M_{\mathrm{P}}=0.3987$ |
 | $g_{*}$ | $44$ — thirty vector states, fourteen fermion states; the sixteen scalars excluded for want of $\mu_{\Xi}$ |
-| $t$ | $5.8\times10^{-18}\ \mathrm{s}$ |
+| $t$ | $4.292\times10^{25}$ |
 | e-folds | $31.5$ |
 
 The single idea: a duration is a property of the clock, not of the phase. The theory supplies $M_{\mathrm{VR}}$, $M_{\mathrm{P}}$ and $g_{*}$; it does not supply a temperature, and the corpus says so — a density is an amplitude, an occupation is a number. So the number is a conditional, true of any phase that is a bath in radiation domination, and not a prediction.
@@ -32,9 +34,9 @@ The single idea: a duration is a property of the clock, not of the phase. The th
 
 Thirty of the thirty-one e-folds cost one per cent of the phase's clock; the final factor of ten in temperature costs the other ninety-nine. A phase that ends quickly is not one that was brief at the beginning.
 
-### 3. Short in seconds, long in its own units
+### 3. Short against the age, long in its own units
 
-One interaction at $250\ \mathrm{TeV}$ takes $2.6\times10^{-30}\ \mathrm{s}$, so the phase lasts $2.2\times10^{12}$ of them. Thermal equilibration runs at $\Gamma/H=\alpha_{4}^{2}M_{\mathrm{P}}/T=1.6\times10^{11}$, so the phase lasts $8.2\times10^{10}$ equilibration times. By e-folds it exceeds the whole post-nucleosynthesis history, $31.5$ against $22.2$, while taking $7.5\times10^{34}$ times less time than the age of the universe.
+One interaction at $8.169\times10^{-15}$ takes $1.95\times10^{13}$, so the phase lasts $2.2\times10^{12}$ of them. Thermal equilibration runs at $\Gamma/H=\alpha_{4}^{2}M_{\mathrm{P}}/T=1.6\times10^{11}$, so the phase lasts $8.2\times10^{10}$ equilibration times. By e-folds it exceeds the whole post-nucleosynthesis history, $31.5$ against $22.2$, while taking $7.5\times10^{34}$ times less time than the age of the universe.
 
 ### 4. What the duration decides
 
@@ -53,4 +55,4 @@ Not an inflation: thirty-one e-folds is short of sixty, and a radiation-dominate
 
 ### 6. Where the number moves, and what it is not
 
-Counting the sixteen scalars as relativistic gives $g_{*}=60$ and a time fourteen per cent shorter; a restructuring at $500\ \mathrm{TeV}$ quarters it; a matter-dominated interval lengthens it by a third. The answer is $5\times10^{-18}\ \mathrm{s}$ at one figure under all of these. It is not a prediction, not a measurement, and not "a fraction of a second" in the ordinary sense: it is the eighteenth decimal place of one, and $31.5$ e-folds is the number that describes the phase.
+Counting the sixteen scalars as relativistic gives $g_{*}=60$ and a time fourteen per cent shorter; a restructuring at $1.634\times10^{-14}$ quarters it; a matter-dominated interval lengthens it by a third. The answer is $4\times10^{25}$ at one figure under all of these. It is not a prediction, not a measurement, and not a small slice of the age of the universe in any pictorial sense: it is the thirty-fifth decimal place of one, and $31.5$ e-folds is the number that describes the phase.

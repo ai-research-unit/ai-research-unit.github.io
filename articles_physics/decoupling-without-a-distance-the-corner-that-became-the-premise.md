@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/decoupling-without-a-distance-the-corner-that-became-the-premise_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The effective-theory corner is $p/\Lambda\to0$: the process's momentum against the scale of the
@@ -106,7 +108,7 @@ such row, so $\Lambda$ is nowhere in the action. The absence is not an approxima
 rows, and the thirtieth would be the one carrying $\Lambda$.
 
 **What the action's scales are.** The action's only scales are the ten masses, and they are the content's scales and
-not a cut's. The heaviest is the top's $172.8$ GeV; the lightest non-zero is the electron's $0.511$ MeV. The ratio
+not a cut's. The heaviest is the top's $5.65\times10^{-18}$; the lightest non-zero is the electron's $1.67\times10^{-23}$. The ratio
 is $3.4\times10^{5}$, and it is a fact about the roster.
 
 **The variation.** $\delta S/\delta\phi=0$ gives equations with masses in them and no $\Lambda$. A solution's
@@ -119,13 +121,13 @@ theory's at another; the layer has one action and one scale, and the comparison 
 
 The neighbouring objects are the other corners' coordinates, and each is a quantity the layer has.
 
-**The four coordinates.** $\hbar$, $v$, $\varepsilon$ and $1/N$ are all formed from the layer's content: the
+**The four coordinates.** $1/(2\pi)$, $v$, $\varepsilon$ and $1/N$ are all formed from the layer's content: the
 action, the mass and the speed, the mass and the length, the colour number. Each is a ratio the layer can write.
 
 **The fifth.** $p/\Lambda$ is not. That is the article's structural statement: the layer has four coordinates and
 one premise, and the premise is the corner that other categories take as a limit.
 
-**The decoupling number.** In the display the top's decoupling correction at $E=1$ GeV is
+**The decoupling number.** In the display the top's decoupling correction at $E=3.27\times10^{-20}$ is
 $(E/m_t)^{2}=(1/172.8)^{2}=3.3\times10^{-5}$. It is a number because both $E$ and $m_t$ are in the display. Here $m_t$ is a
 row and $E$ is a solution's momentum, but there is no heavier scale to decouple from — the top is not integrated out,
 it is present.
@@ -142,9 +144,9 @@ The corner that became the premise has cases, and the cases are the layer's four
 out and no tower above it. A computation confined to energies below $m_h$ is exact, and one above $m_h$ is also
 exact: the two differ by which propagator is used and by nothing else.
 
-**The twelve fermions.** Each has a mass, and the heaviest, the top at $172.8$ GeV, is the one a practitioner of the
+**The twelve fermions.** Each has a mass, and the heaviest, the top at $5.65\times10^{-18}$, is the one a practitioner of the
 display would integrate out first. Here the top's contribution to a low-energy process is its propagator's
-$1/m_t^{2}$-suppressed tail, and the suppression is $(E/m_t)^{2}=3.3\times10^{-5}$ at $E=1$ GeV — a number the
+$1/m_t^{2}$-suppressed tail, and the suppression is $(E/m_t)^{2}=3.3\times10^{-5}$ at $E=3.27\times10^{-20}$ — a number the
 propagator prints, not a number the cut-off supplies.
 
 **The nine vectors.** Six of them are massive images and three are massless, and none has a coupling to anything. A
@@ -172,7 +174,7 @@ layer assumes once and for all.
 1. The rows. $\Lambda$ appears in $0$ of the $29$ rows.
 2. The parameters. $\Lambda$ appears in $0$ of the $10$ parameters.
 3. The display's decoupling correction. $E/m_t=1/172.8=5.79\times10^{-3}$, so $(E/m_t)^{2}=3.3\times10^{-5}$ at
-   $E=1$ GeV.
+   $E=3.27\times10^{-20}$.
 4. The heavy states. None in the layer: the $W$, the $Z$ and the top are rows, not integrated-out states.
 5. The running. $\beta=0$ exactly, so there is no logarithmic distance in scale.
 6. The premise. The census $d\le4$ is one of the layer's axioms, so the corner is taken once, at the definition.
@@ -197,7 +199,7 @@ silence read in two directions.
 | $d$ | an operator's mass dimension |
 | $\beta$ | the beta function, zero exactly |
 | $29$, $10$ | the row and parameter counts |
-| $(E/m_t)^{2}$ | $3.3\times10^{-5}$ at $E=1$ GeV |
+| $(E/m_t)^{2}$ | $3.3\times10^{-5}$ at $E=3.268\times10^{-20}$ |
 | leaf | a sector decoupled at the level of the density |
 | threshold | absent: there is no tower to cross it |
 

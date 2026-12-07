@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Every tree amplitude has the same shape — the coupling squared, a spinor string and a propagator — so
 $$
 i\mathcal M=(-iϙ)^{2}\,(\text{a spinor string})\,(\text{a propagator}),
@@ -37,7 +39,7 @@ The three invariants are $s=(p_1+p_2)^{2}$, $t=(p_1-p_3)^{2}$, $u=(p_1-p_4)^{2}$
 | $90^\circ$ | $-0.5$ | $-0.5$ | mixed, $t=u$ |
 | $180^\circ$ | $-1$ | $0$ | $u$, backward, divergent |
 
-At $\sqrt{s}=1\ \mathrm{GeV}$ the momentum is $p\approx0.4999997\ \mathrm{GeV}$ and $t=-0.5000000\ \mathrm{GeV}^{2}$ at $90^\circ$; the mass is negligible for the angular map but not for the collinear cut-off.
+At $\sqrt{s}=3.27\times10^{-20}$ the momentum is $p\approx1.63\times10^{-20}$ and $t=-5.34\times10^{-40}$ at $90^\circ$; the mass is negligible for the angular map but not for the collinear cut-off.
 
 ### 3. The worked example $e^{+}e^{-}\to\mu^{+}\mu^{-}$
 
@@ -50,11 +52,11 @@ in the massless limit, with $t=-s(1-\cos\theta)/2$ and $u=-s(1+\cos\theta)/2$. T
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
 $$
-whose angular integral is $4\pi\alpha^{2}/(3s)$: $86.9\ \mathrm{nb}$ at $\sqrt{s}=1\ \mathrm{GeV}$, $10.4\ \mathrm{pb}$ at $91.2\ \mathrm{GeV}$, and $12.0\ \mathrm{pb}$ at the $Z$ scale with $\alpha^{-1}=127.95$. The differential value at $90^\circ$ is $5.18\ \mathrm{nb/sr}$ at $1\ \mathrm{GeV}$, the scaling is $1/s$, and $1\ \mathrm{GeV^{-2}}=3.894\times10^{5}\ \mathrm{nb}$ turns every display into a rate.
+whose angular integral is $4\pi\alpha^{2}/(3s)$: $5.29\times10^{33}$ at $\sqrt{s}=3.27\times10^{-20}$, $6.34\times10^{29}$ at $\sqrt{s}=2.98\times10^{-18}$, and $7.31\times10^{29}$ at the $Z$ scale with $\alpha^{-1}=127.95$. The differential value at $90^\circ$ is $3.16\times10^{32}$ per unit solid angle at $\sqrt{s}=3.27\times10^{-20}$, the scaling is $1/s$, and every cross section is in Planck areas.
 
 ### 4. The five processes
 
-Compton has two diagrams, the $s$- and $u$-channel fermion exchange; its low-energy limit is Thomson, $\sigma_T=8\pi r_e^{2}/3=6.6524587\times10^{-29}\ \mathrm{m^{2}}$, and the full result is Klein–Nishina,
+Compton has two diagrams, the $s$- and $u$-channel fermion exchange; its low-energy limit is Thomson, $\sigma_T=8\pi r_e^{2}/3=4.05\times10^{40}$, and the full result is Klein–Nishina,
 $$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}
 =\frac{\alpha^{2}}{2m^{2}}\Bigl(\frac{\omega'}{\omega}\Bigr)^{2}
@@ -68,7 +70,7 @@ $$
 =2ϙ^{4}\left[\frac{s^{2}+u^{2}}{t^{2}}+\frac{t^{2}+u^{2}}{s^{2}}
 +\frac{2u^{2}}{st}\right],
 $$
-whose interference term is negative because $st<0$; at small angles the bracket tends to $2s^{2}/t^{2}$, the forward peak that makes the process a luminosity monitor, and at $\sqrt{s}=1\ \mathrm{GeV}$ and $90^\circ$ the bracket is $4.5$ and $\mathrm d\sigma/\mathrm d\Omega=46.7\ \mathrm{nb/sr}$. Møller is the $t$- and $u$-channel exchange with the relative minus of identical fermions, which reverses the interference; its limits are $\mathrm d\sigma/\mathrm d\Omega=2m^{2}\alpha^{2}/(p^{4}\sin^{4}\theta)$ for $m\gg p$ and $\alpha^{2}(3+\cos^{2}\theta)^{2}/(E_{\mathrm{CM}}^{2}\sin^{4}\theta)$ for $m\ll p$, the latter $9$ at $90^\circ$ and $187\ \mathrm{nb/sr}$ at $1\ \mathrm{GeV}$. Coulomb is the $t$-channel photon exchange in the static limit, with Rutherford's $\mathrm d\sigma/\mathrm d\Omega=(Z\alpha)^{2}/(4p^{2}\beta^{2}\sin^{4}(\theta/2))$, which is $20.7\ \mathrm{mb/sr}$ at $p=1\ \mathrm{MeV}$, $Z=1$ and $90^\circ$. Annihilation is Compton crossed, with $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(u/t+t/u)/(2s)$ in the massless limit, $20.7\ \mathrm{nb/sr}$ at $90^\circ$ and $1\ \mathrm{GeV}$, and total $\sigma=4\pi\alpha^{2}/s\,[\ln(s/m^{2})-1]=3.7\ \mu\mathrm{b}$ at $1\ \mathrm{GeV}$ once the electron mass cuts the collinear divergence.
+whose interference term is negative because $st<0$; at small angles the bracket tends to $2s^{2}/t^{2}$, the forward peak that makes the process a luminosity monitor, and at $\sqrt{s}=3.27\times10^{-20}$ and $90^\circ$ the bracket is $4.5$ and $\mathrm d\sigma/\mathrm d\Omega=2.85\times10^{33}$. Møller is the $t$- and $u$-channel exchange with the relative minus of identical fermions, which reverses the interference; its limits are $\mathrm d\sigma/\mathrm d\Omega=2m^{2}\alpha^{2}/(p^{4}\sin^{4}\theta)$ for $m\gg p$ and $\alpha^{2}(3+\cos^{2}\theta)^{2}/(E_{\mathrm{CM}}^{2}\sin^{4}\theta)$ for $m\ll p$, the latter $9$ at $90^\circ$ and $1.14\times10^{34}$ at $\sqrt{s}=3.27\times10^{-20}$. Coulomb is the $t$-channel photon exchange in the static limit, with Rutherford's $\mathrm d\sigma/\mathrm d\Omega=(Z\alpha)^{2}/(4p^{2}\beta^{2}\sin^{4}(\theta/2))$, which is $1.26\times10^{39}$ per unit solid angle at $p=3.27\times10^{-23}$, $Z=1$ and $90^\circ$. Annihilation is Compton crossed, with $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(u/t+t/u)/(2s)$ in the massless limit, $1.26\times10^{33}$ per unit solid angle at $90^\circ$ and $\sqrt{s}=3.27\times10^{-20}$, and total $\sigma=4\pi\alpha^{2}/s\,[\ln(s/m^{2})-1]=2.25\times10^{35}$ at $\sqrt{s}=3.27\times10^{-20}$ once the electron mass cuts the collinear divergence.
 
 ### 5. The polarized amplitude is a pairing
 
@@ -76,7 +78,7 @@ Every number above is a spin average. The polarized Thomson amplitude is one sca
 
 **The polarization sum is the transverse projector** $P_{ij}=\delta_{ij}-\vec u_{\Phi,i}\vec u_{\Phi,j}$, and the unpolarized average is the product of two of them, $\tfrac{r_e^{2}}{2}P'_{ij}P_{ij}$, whose sphere integral gives $\sigma_T=8\pi r_e^{2}/3$. When the spin is resolved the amplitude becomes **trilinear** in $(\vec\varepsilon,\vec\varepsilon_{\mathrm{out}},\vec s)$ — the electron entering through the trace part.
 
-**The mass is the one external scale, and it is a norm**: $\langle\tilde P_{\Phi,e}\rangle_{\natural}=-m^{2}c^{2}$ against $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural}=0$, so $x=hf/mc^{2}$ is a ratio of two biquaternion norms. What the algebra does not give is the dynamics: $r_e^{2}$ and $(\omega' /\omega)^{2}$ are the field theory's.
+**The mass is the one external scale, and it is a norm**: $\langle\tilde P_{\Phi,e}\rangle_{\natural}=-m^{2}c^{2}$ against $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural}=0$, so $x=f/(mc^{2})$ is a ratio of two biquaternion norms. What the algebra does not give is the dynamics: $r_e^{2}$ and $(\omega' /\omega)^{2}$ are the field theory's.
 
 ### 6. Gauge invariance, signs and traces
 
@@ -92,7 +94,7 @@ Each amplitude is invariant under $\epsilon\to\epsilon+\lambda k$ for an externa
 
 1. Every tree amplitude is the coupling squared times a spinor string times a propagator, and all five processes are order $ϙ^{2}$.
 2. The kinematics obey $s+t+u=4m^{2}$, zero in the massless limit, with $t=u=-s/2$ at $90^\circ$ and the forward and backward divergences from the $t$- and $u$-channels.
-3. The worked $e^{+}e^{-}\to\mu^{+}\mu^{-}$ example gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$, which is $5.18\ \mathrm{nb/sr}$ at $90^\circ$ and $1\ \mathrm{GeV}$.
+3. The worked $e^{+}e^{-}\to\mu^{+}\mu^{-}$ example gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$, which is $3.16\times10^{32}$ per unit solid angle at $90^\circ$ and $\sqrt{s}=3.27\times10^{-20}$.
 4. Compton, Bhabha, Møller, Coulomb and annihilation add one diagram, one sign or one polarisation sum each, with Thomson, the Bhabha forward peak, the Møller minus, Rutherford and the annihilation logarithm.
 5. Gauge invariance is the Ward identity on the external legs, the signs are the exchange's, and the traces are what make each square a polynomial in $s,t,u$.
 

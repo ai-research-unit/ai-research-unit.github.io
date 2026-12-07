@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 The **seesaw mechanism** explains why the neutrinos are so light: a neutrino of Dirac mass $m_D$ mixes with a heavy state of Majorana mass $M_R$, and the light eigenvalue of the resulting mass matrix is suppressed by the ratio of the two,
@@ -11,7 +13,7 @@ $$
 \boxed{\;m_{\xi_{\mathrm{neu}}} \;\simeq\; \frac{m_D^2}{M_R}\;},
 $$
 
-so that a Dirac mass of the electroweak scale and a heavy mass near $1.8\times10^{-13}$–$1.8\times10^{-12}$ kg produce a light mass of order $8.8\times10^{-38}\ \mathrm{kg}$. **Units.** A mass in this article is written in kilograms; scales and cutoffs are written in GeV. The mechanism is not a model of the light mass alone but a statement about two masses of different kinds: the **Dirac mass**, which pairs two independent chiralities and conserves fermion number, and the **Majorana mass**, which pairs a field with its own conjugate and violates fermion number by two units. The seesaw is the mixing of the two.
+so that a Dirac mass of the electroweak scale and a heavy mass near $3.3\times10^{-6}$–$3.3\times10^{-5}$ produce a light mass of order $1.61\times10^{-30}$. **Units.** Every mass, scale and cutoff in this article is a ratio to its Planck scale. The mechanism is not a model of the light mass alone but a statement about two masses of different kinds: the **Dirac mass**, which pairs two independent chiralities and conserves fermion number, and the **Majorana mass**, which pairs a field with its own conjugate and violates fermion number by two units. The seesaw is the mixing of the two.
 
 The biquaternion framework has already separated the two kinds, and that separation is the reason this article can be written at all. The framework's Dirac mass is the linear, chirality-off-diagonal pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$, through which the vector central phase passes; the framework's antilinear object is the real structure $\flat=-{}^{*}$, and the genuinely conjugate pairing built on it is a separate equation. The companion articles on antilinear structure and on the neutrino establish the distinction and the module reality condition $\mathcal{C}:\tilde{Ξ}\mapsto K\tilde{Ξ}^*$ with $\mathcal{C}^2=1$. This article asks what the framework supplies for the seesaw, and states the answer in the corpus's three categories. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
@@ -36,7 +38,7 @@ $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R} = \lambda_{m_D}^{-1}\tilde{Ξ}_{L} , \qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = \lambda_{m_D}^{-1}\tilde{Ξ}_{R} ,
 $$
 
-which couples the two independent chiral halves and conserves the vector (fermion-number) central phase: the phase $\exp(i\theta_{\mathrm{pha}})$ passes through $m_D$ because it is central, and the mass is invariant. In the module language the Dirac mass is a bilinear pairing $S$ with $\bar{S}$, and the fermion number $L-R$ is conserved. Here $\lambda_{m_D}=\frac{h}{2\pi m_{D}\,c}$ is the Dirac mass length.
+which couples the two independent chiral halves and conserves the vector (fermion-number) central phase: the phase $\exp(i\theta_{\mathrm{pha}})$ passes through $m_D$ because it is central, and the mass is invariant. In the module language the Dirac mass is a bilinear pairing $S$ with $\bar{S}$, and the fermion number $L-R$ is conserved. Here $\lambda_{m_D}=\frac{1}{2\pi m_{D}}$ is the Dirac mass length.
 
 Here $\theta_{\mathrm{pha}}$ is the phase of the polar form: it is the argument of the central complex scalar, a real angle taken modulo a full turn, and the exponential that carries it is $\exp(i\theta_{\mathrm{pha}})$.
 
@@ -81,13 +83,13 @@ $$
 
 The light eigenvalue is suppressed by the ratio, and the heavy one is essentially the Majorana mass. The exact form of $\eta_{-}$ was used to avoid the cancellation in $(M_R-\sqrt{M_R^2+4m_D^2})/2$, and the values were recomputed:
 
-| $m_D$ (kg) | $M_R$ (kg) | heavy $\eta_{+}$ (kg) | light $\eta_{-}$ (kg) | $-m_D^2/M_R$ (kg) |
+| $m_D$ | $M_R$ | heavy $\eta_{+}$ | light $\eta_{-}$ | $-m_D^2/M_R$ |
 |---|---|---|---|---|
-| $1.783\times10^{-25}$ | $1.782\times10^{-12}$ | $1.782\times10^{-12}$ | $-1.782\times10^{-38}$ | $-1.782\times10^{-38}$ |
-| $1.783\times10^{-25}$ | $1.782\times10^{-15}$ | $1.782\times10^{-15}$ | $-1.782\times10^{-35}$ | $-1.782\times10^{-35}$ |
-| $1.783\times10^{-25}$ | $1.782\times10^{-21}$ | $1.782\times10^{-21}$ | $-1.782\times10^{-29}$ | $-1.782\times10^{-29}$ |
+| $3.268\times10^{-18}$ | $3.266\times10^{-5}$ | $3.266\times10^{-5}$ | $-3.266\times10^{-31}$ | $-3.266\times10^{-31}$ |
+| $3.268\times10^{-18}$ | $3.266\times10^{-8}$ | $3.266\times10^{-8}$ | $-3.266\times10^{-28}$ | $-3.266\times10^{-28}$ |
+| $3.268\times10^{-18}$ | $3.266\times10^{-14}$ | $3.266\times10^{-14}$ | $-3.266\times10^{-22}$ | $-3.266\times10^{-22}$ |
 
-The third row is a check of the exact formula against the approximation at a resolvable scale: the exact light eigenvalue is $-1.782\times10^{-29}$ kg and $-m_D^2/M_R=-1.782\times10^{-29}$ kg. The first row is the physical regime: a Dirac mass at the electroweak scale and a heavy mass of $1.782\times10^{-12}$ kg, that is $10^{15}$ GeV, give a light mass of $1.782\times10^{-38}$ kg.
+The third row is a check of the exact formula against the approximation at a resolvable scale: the exact light eigenvalue is $-3.266\times10^{-22}$ and $-m_D^2/M_R=-3.266\times10^{-22}$. The first row is the physical regime: a Dirac mass at the electroweak scale and a heavy mass of $3.266\times10^{-5}$ give a light mass of $-3.266\times10^{-31}$.
 
 The mixing, and the decoupling. The matrix is diagonalised by a rotation of angle $\theta$ with
 
@@ -147,7 +149,7 @@ The singlet mass is unprotected. A Dirac mass and the Higgs mass are protected b
 
 Why the ratio is stable. The ratio $m_D/M_R$ is stable against radiative corrections: the chiral symmetry keeps $m_D$ small and the absence of a symmetry does not make $M_R$ run to a small value; the two scales renormalise multiplicatively without the quadratic sensitivity that afflicts the Higgs mass. The smallness of the light neutrino mass is therefore not a fine-tuning problem in the same sense as the electroweak hierarchy — it is the natural consequence of a heavy singlet. The framework records the argument but does not add to it; the protection is a statement about symmetry, and the framework's symmetries are those of its module, not of lepton number.
 
-What the argument does not do. It does not explain *why* the scale is $1.8\times10^{-13}$–$1.8\times10^{-12}$ kg rather than any other value; naturalness permits any large $M_R$. The size of the scale is fixed only by matching the observed light mass, which is the empirical relation $m_{\xi_{\mathrm{neu}}}\sim v^2/M_R$ of the next section, and observed neutrino oscillation data. The framework supplies no relation among $m_D$, $M_R$, and $v$, and therefore does not predict the scale.
+What the argument does not do. It does not explain *why* the scale is $3.3\times10^{-6}$–$3.3\times10^{-5}$ rather than any other value; naturalness permits any large $M_R$. The size of the scale is fixed only by matching the observed light mass, which is the empirical relation $m_{\xi_{\mathrm{neu}}}\sim v^2/M_R$ of the next section, and observed neutrino oscillation data. The framework supplies no relation among $m_D$, $M_R$, and $v$, and therefore does not predict the scale.
 
 ## The Weinberg Operator and the Scale
 
@@ -157,21 +159,21 @@ $$
 \mathcal{L}_5 = \frac{c_5}{\Lambda}\,(LH)(LH) + \text{h.c.},
 $$
 
-where $L$ is the lepton doublet, $H$ the Higgs doublet, and $\Lambda$ the scale of the new physics. After electroweak symmetry breaking, with the Higgs doublet at its expectation value $\langle H\rangle=v=4.3893\times10^{-25}$ kg and a coefficient $c_5\sim1$, it generates a Majorana mass for the light neutrino,
+where $L$ is the lepton doublet, $H$ the Higgs doublet, and $\Lambda$ the scale of the new physics. After electroweak symmetry breaking, with the Higgs doublet at its expectation value $\langle H\rangle=v=8.05\times10^{-18}$ and a coefficient $c_5\sim1$, it generates a Majorana mass for the light neutrino,
 
 $$
 \boxed{\;m_{\xi_{\mathrm{neu}}} = \frac{c_5\,v^2}{\Lambda}\;}.
 $$
 
-The operator violates lepton number by two units, it is the lowest-dimensional operator that does so, and it is the model-independent statement of the seesaw. Its coefficient was recomputed for the electroweak vacuum expectation value $v=4.3893\times10^{-25}$ kg:
+The operator violates lepton number by two units, it is the lowest-dimensional operator that does so, and it is the model-independent statement of the seesaw. Its coefficient was recomputed for the electroweak vacuum expectation value $v=8.05\times10^{-18}$:
 
-| $\Lambda$ (kg) | $m_{\xi_{\mathrm{neu}}}=c_5v^2/\Lambda$ (kg) |
+| $\Lambda$ | $m_{\xi_{\mathrm{neu}}}=c_5v^2/\Lambda$ |
 |---|---|
-| $1.78\times10^{-13}$ | $1.08\times10^{-36}$ |
-| $1.78\times10^{-12}$ | $1.08\times10^{-37}$ |
-| $1.78\times10^{-11}$ | $1.08\times10^{-38}$ |
+| $3.26\times10^{-6}$ | $1.98\times10^{-29}$ |
+| $3.26\times10^{-5}$ | $1.98\times10^{-30}$ |
+| $3.26\times10^{-4}$ | $1.98\times10^{-31}$ |
 
-The observed light neutrino mass scale, inferred from the atmospheric and solar mass-squared differences of order $7.95\times10^{-75}\ \mathrm{kg^2}$ and $2.38\times10^{-76}\ \mathrm{kg^2}$, is of order $8.8\times10^{-38}\ \mathrm{kg}$, so a scale $\Lambda$ of order $1.8\times10^{-13}$–$1.8\times10^{-12}$ kg reproduces the observed magnitude with a coefficient of order one. This is the standard argument for a high seesaw scale, and it is a statement about the size of the object, not a derivation of it.
+The observed light neutrino mass scale, inferred from the atmospheric and solar mass-squared differences of order $2.67\times10^{-60}$ and $8.00\times10^{-62}$, is of order $1.61\times10^{-30}$, so a scale $\Lambda$ of order $3.3\times10^{-6}$–$3.3\times10^{-5}$ reproduces the observed magnitude with a coefficient of order one. This is the standard argument for a high seesaw scale, and it is a statement about the size of the object, not a derivation of it.
 
 The relation between the two descriptions. The effective operator and the seesaw are the same physics at different scales: matching them gives $c_5/\Lambda \sim m_D^2/(M_R v^2)$, so that $m_{\xi_{\mathrm{neu}}}\sim m_D^2/M_R$ when $m_D\sim v$. In the framework's terms the dimension-five operator is a product of four module elements — two lepton doublets and two Higgs fields — and its coefficient is the ratio that mixes the linear chiral pairing with the heavy self-conjugate pairing. The framework does not derive the operator's uniqueness (that is standard effective-field-theory counting) and does not fix $\Lambda$; it gives the algebraic interpretation of the product as a pairing of the module with itself through the Higgs.
 
@@ -212,9 +214,9 @@ Why the operator is the whole story at low energy. Below $M_R$ the heavy field c
 
 ## The Seesaw and the Observed Neutrino Masses
 
-**What oscillation data fix.** Neutrino oscillations measure the two mass-squared differences, $\delta m^2_{\mathrm{atm}}\simeq7.95\times10^{-75}\ \mathrm{kg^2}$ and $\delta m^2_{\mathrm{sol}}\simeq2.38\times10^{-76}\ \mathrm{kg^2}$, and the mixing angles of the leptonic matrix; they do not measure the absolute mass scale, because an overall shift of the squared masses is invisible to oscillation. The two differences fix the spacings of the three light masses but leave the lightest mass free, and therefore leave open the **mass ordering**: the normal hierarchy, in which the lightest state is largely the electron neutrino, and the inverted hierarchy, in which two states are nearly degenerate and the third is lighter. The seesaw predicts a hierarchical light spectrum for a hierarchical $m_D$ and $M_R$ but does not fix which ordering.
+**What oscillation data fix.** Neutrino oscillations measure the two mass-squared differences, $\delta m^2_{\mathrm{atm}}\simeq2.67\times10^{-60}$ and $\delta m^2_{\mathrm{sol}}\simeq8.00\times10^{-62}$, and the mixing angles of the leptonic matrix; they do not measure the absolute mass scale, because an overall shift of the squared masses is invisible to oscillation. The two differences fix the spacings of the three light masses but leave the lightest mass free, and therefore leave open the **mass ordering**: the normal hierarchy, in which the lightest state is largely the electron neutrino, and the inverted hierarchy, in which two states are nearly degenerate and the third is lighter. The seesaw predicts a hierarchical light spectrum for a hierarchical $m_D$ and $M_R$ but does not fix which ordering.
 
-**The absolute scale.** The absolute scale is bounded from above by cosmology, which constrains the sum of the light neutrino masses to be below of order $1.76\times10^{-37}\ \mathrm{kg}$, and from below only by the oscillation data, which require the heaviest state to be at least $8.8\times10^{-38}\ \mathrm{kg}$. The seesaw's relation $m_{\xi_{\mathrm{neu}}}\sim v^2/M_R$ then translates the level of the scale into a range for the heavy mass: masses of order $8.8\times10^{-38}\ \mathrm{kg}$ correspond to $M_R$ near $1.8\times10^{-13}$–$1.8\times10^{-12}$ kg for a coefficient of order one. This is the standard estimate, and it is an estimate and not a prediction: the unknown Yukawa and the unknown heavy matrix sit between the observed mass and the scale.
+**The absolute scale.** The absolute scale is bounded from above by cosmology, which constrains the sum of the light neutrino masses to be below of order $3.23\times10^{-30}$, and from below only by the oscillation data, which require the heaviest state to be at least $1.61\times10^{-30}$. The seesaw's relation $m_{\xi_{\mathrm{neu}}}\sim v^2/M_R$ then translates the level of the scale into a range for the heavy mass: masses of order $1.61\times10^{-30}$ correspond to $M_R$ near $3.3\times10^{-6}$–$3.3\times10^{-5}$ for a coefficient of order one. This is the standard estimate, and it is an estimate and not a prediction: the unknown Yukawa and the unknown heavy matrix sit between the observed mass and the scale.
 
 What the framework adds here. Nothing quantitative. The framework supplies the two kinds of mass and their mixing, and it inherits the standard-model translation of the light mass into the heavy scale; it does not relate the leptonic mixing to the heavy sector, does not select the ordering, and does not predict the absolute scale. The companion article on the number of generations treats the counting of the light states; the present article states the mechanism and its scale, and stops.
 
@@ -254,9 +256,9 @@ Which of the three is the framework-native one. Read in the algebra's carriers, 
 
 ## Summary
 
-The seesaw generates a light neutrino mass from the mixing of two masses of different kinds. In biquaternionic form the two are exactly the framework's two objects: the **Dirac mass** is the linear, chirality-off-diagonal pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=\lambda_{m_D}^{-1}\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=\lambda_{m_D}^{-1}\tilde{Ξ}_{R}$, which conserves fermion number; the **Majorana mass** is the self-conjugate pairing on the spinor module's antilinear real structure $\mathcal{C}$ with $\mathcal{C}^2=1$, which violates fermion number by two units. The type-I mass matrix in the $(\xi_{\mathrm{neu},L},\xi_{\mathrm{neu},R,c})$ basis is the symmetric matrix $\begin{pmatrix}0&m_D\\ m_D&M_R\end{pmatrix}$, whose exact eigenvalues are $\eta_{\pm}=\tfrac12(M_R\pm\sqrt{M_R^2+4m_D^2}\,)$; the light one is $\eta_{-}\simeq-m_D^2/M_R$ and the heavy one is $\eta_{+}\simeq M_R$, with mixing $\theta\simeq m_D/M_R$. The values were recomputed: $m_D=1.78\times10^{-25}$ kg and $M_R=1.78\times10^{-12}$ kg give $m_{\xi_{\mathrm{neu}}}=-1.78\times10^{-38}$ kg, and at the resolvable scale $M_R=1.78\times10^{-21}$ kg the exact eigenvalue reproduces $-m_D^2/M_R$ exactly. For several generations the light matrix is $m_{\xi_{\mathrm{neu}}}\simeq-m_DM_R^{-1}m_D^{T}$, which is standard and whose diagonal case was verified.
+The seesaw generates a light neutrino mass from the mixing of two masses of different kinds. In biquaternionic form the two are exactly the framework's two objects: the **Dirac mass** is the linear, chirality-off-diagonal pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=\lambda_{m_D}^{-1}\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=\lambda_{m_D}^{-1}\tilde{Ξ}_{R}$, which conserves fermion number; the **Majorana mass** is the self-conjugate pairing on the spinor module's antilinear real structure $\mathcal{C}$ with $\mathcal{C}^2=1$, which violates fermion number by two units. The type-I mass matrix in the $(\xi_{\mathrm{neu},L},\xi_{\mathrm{neu},R,c})$ basis is the symmetric matrix $\begin{pmatrix}0&m_D\\ m_D&M_R\end{pmatrix}$, whose exact eigenvalues are $\eta_{\pm}=\tfrac12(M_R\pm\sqrt{M_R^2+4m_D^2}\,)$; the light one is $\eta_{-}\simeq-m_D^2/M_R$ and the heavy one is $\eta_{+}\simeq M_R$, with mixing $\theta\simeq m_D/M_R$. The values were recomputed: $m_D=3.27\times10^{-18}$ and $M_R=3.27\times10^{-5}$ give $m_{\xi_{\mathrm{neu}}}=-3.27\times10^{-31}$, and at the resolvable scale $M_R=3.27\times10^{-14}$ the exact eigenvalue reproduces $-m_D^2/M_R$ exactly. For several generations the light matrix is $m_{\xi_{\mathrm{neu}}}\simeq-m_DM_R^{-1}m_D^{T}$, which is standard and whose diagonal case was verified.
 
-The right-handed singlet that the mechanism needs is a symmetry singlet and contributes nothing to any anomaly cancellation condition, so the heavy state is unconstrained by the consistency of the spectrum. Below the heavy scale the mechanism is the unique dimension-five Weinberg operator $(LH)(LH)/\Lambda$, which gives $m_{\xi_{\mathrm{neu}}}=v^2/\Lambda$; with $v=3.10\times10^{-25}$ kg this is $5.35\times10^{-38}$ kg at $\Lambda=1.78\times10^{-12}$ kg, the observed order of magnitude. The framework supplies the distinction between the two masses and the carrier of each, and thereby the possibility of the mixing; it does not fix $m_D$, $M_R$, or $\Lambda$, does not select among the type-I, type-II, and type-III variants (whose differences are symmetry representations it does not generate, and the type-II agent belongs to the spin-$0$ subcategory), and does not predict the light masses.
+The right-handed singlet that the mechanism needs is a symmetry singlet and contributes nothing to any anomaly cancellation condition, so the heavy state is unconstrained by the consistency of the spectrum. Below the heavy scale the mechanism is the unique dimension-five Weinberg operator $(LH)(LH)/\Lambda$, which gives $m_{\xi_{\mathrm{neu}}}=v^2/\Lambda$; with $v=5.68\times10^{-18}$ this is $9.81\times10^{-31}$ at $\Lambda=3.26\times10^{-5}$, the observed order of magnitude. The framework supplies the distinction between the two masses and the carrier of each, and thereby the possibility of the mixing; it does not fix $m_D$, $M_R$, or $\Lambda$, does not select among the type-I, type-II, and type-III variants (whose differences are symmetry representations it does not generate, and the type-II agent belongs to the spin-$0$ subcategory), and does not predict the light masses.
 
 ## Summary of Notation
 
@@ -276,7 +278,7 @@ The right-handed singlet that the mechanism needs is a symmetry singlet and cont
 | $m_{\xi_{\mathrm{neu}}}\simeq-m_DM_R^{-1}m_D^{T}$ | Light mass matrix (type-I, $N_g$ generations) |
 | $\theta\simeq m_D/M_R$ | Light–heavy mixing angle |
 | $c_5(LH)(LH)/\Lambda$ | Dimension-five Weinberg operator |
-| $m_{\xi_{\mathrm{neu}}}=c_5v^2/\Lambda$, $v=4.3893\times10^{-25}$ kg | Light mass from the Weinberg operator |
+| $m_{\xi_{\mathrm{neu}}}=c_5v^2/\Lambda$, $v=8.05\times10^{-18}$ | Light mass from the Weinberg operator |
 | $\flat=-{}^{*}$ | The algebra's real structure (separate object) |
 | $Y=0$, $SU(3)_c$ singlet | Quantum numbers of the heavy state |
 | $c=1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |

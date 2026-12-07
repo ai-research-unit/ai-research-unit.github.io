@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *Regulator and the Subtraction* slot of the non-relativistic corner, and its question
@@ -14,8 +16,6 @@ bar are the same number.
 the expansion parameter at that cutoff: $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact terms'
 divergences are absorbed by the matching at $\Lambda$ and add no new counterterm. The corner's regulator is its
 coordinate, and its subtraction is one matching.
-
-We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **The answer.**
 
@@ -36,10 +36,10 @@ it is not the ultraviolet regulator of the relativistic theory, which is dimensi
 and it is not a renormalisation-group analysis, which the corner does not need. It is the corner's own cutoff, named
 and priced.
 
-**Standing.** The charge is $e$, the mass $m_e=0.511$ MeV, and the pair threshold is $2m_ec^{2}=1.022$ MeV. The
-atomic momentum is $p\sim Z\alpha m_ec=3.7$ keV, so $p/\Lambda=Z\alpha=7.3\times10^{-3}$ and
+**Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the pair threshold is $2m_ec^{2}=3.34\times10^{-23}$. The
+atomic momentum is $p\sim Z\alpha m_ec=1.21\times10^{-25}$, so $p/\Lambda=Z\alpha=7.3\times10^{-3}$ and
 $(p/\Lambda)^{2}=5.3\times10^{-5}$. The length $1/\Lambda$ is one radian of the Compton wavelength,
-$3.862\times10^{-13}$ m.
+$9.53\times10^{21}$.
 
 ## The Regulator and the Subtraction
 
@@ -161,7 +161,7 @@ at separations below the Compton wavelength, the contact attraction or repulsion
 corner's trajectory is therefore regular at the origin only if the contact term is kept, which is why the four
 coefficients are not optional.
 
-**Where the guidance equation stops.** At separations of order $h/(2\pi m_ec)$ the two-component description's
+**Where the guidance equation stops.** At separations of order $1/(2\pi m_ec)$ the two-component description's
 kinematics fails, and the trajectory is no longer defined. The stopping point is the cutoff written as a length, and
 it is the same point at which the contact operator's expansion parameter reaches one.
 
@@ -188,7 +188,7 @@ content is the four coefficients plus the Coulomb problem. Every statement beyon
 theory's or another corner's.
 
 **The cutoff's two readings.** Read as an energy, $\Lambda=m_ec^{2}=1.67\times10^{-23}$ is the pair threshold. Read as a
-momentum, $\Lambda=m_ec$ gives $\Lambda/(h/2\pi)=5.23\times10^{-22}$, and as a length, the Compton
+momentum, $\Lambda=m_ec$ gives $2\pi\Lambda=1.05\times10^{-22}$, and as a length, the Compton
 wavelength $5.99\times10^{22}$. The three are one scale and the conversion between them is the corpus's
 convention, not a physical statement.
 
@@ -203,12 +203,12 @@ kind.
 
 ## Checks
 
-1. The cutoff. $\Lambda=m_ec^{2}=0.511$ MeV.
-2. The length. $1/\Lambda=3.862\times10^{-13}$ m.
-3. The atomic momentum. $p=Z\alpha m_ec=3.7$ keV.
+1. The cutoff. $\Lambda=m_ec^{2}=1.67\times10^{-23}$.
+2. The length. $1/\Lambda=9.53\times10^{21}$.
+3. The atomic momentum. $p=Z\alpha m_ec=1.21\times10^{-25}$.
 4. The expansion parameter. $p/\Lambda=Z\alpha=7.3\times10^{-3}$.
 5. The squared parameter. $5.3\times10^{-5}$.
-6. The pair threshold. $2\Lambda=1.022$ MeV.
+6. The pair threshold. $2\Lambda=3.34\times10^{-23}$.
 7. The matching. One, at $\Lambda$, with the four coefficients.
 8. The contact's divergence. $1/\varepsilon$, absorbed by the matching constant.
 9. The counterterms. The matching's constants; no others.
@@ -221,14 +221,14 @@ kind.
 
 ## Summary
 
-The corner's cutoff is the positron threshold, $\Lambda=m_ec^{2}=0.511$ MeV, and its error bar is the expansion
+The corner's cutoff is the positron threshold, $\Lambda=m_ec^{2}=1.67\times10^{-23}$, and its error bar is the expansion
 parameter at that cutoff, $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact terms' divergences are
 absorbed by one matching at $\Lambda$, and the corner needs no other counterterm and no running.
 
 | quantity | value |
 |---|---|
-| $\Lambda$ | $0.511$ MeV |
-| $1/\Lambda$ | $3.862\times10^{-13}$ m |
+| $\Lambda$ | $1.67\times10^{-23}$ |
+| $1/\Lambda$ | $9.53\times10^{21}$ |
 | $p/\Lambda$ | $7.3\times10^{-3}$ |
 | $(p/\Lambda)^{2}$ | $5.3\times10^{-5}$ |
 | matchings | one |
@@ -244,7 +244,7 @@ its error is the distance from the cutoff measured in the same units.
 | $\Lambda$ | the cutoff, $m_ec^{2}$ |
 | $p$ | the atomic momentum, $Z\alpha m_ec$ |
 | $p/\Lambda$ | the expansion parameter |
-| $1/\Lambda$ | $3.862\times10^{-13}$ m |
+| $1/\Lambda$ | $9.53\times10^{21}$ |
 | $1/\varepsilon$ | the contact's divergence |
 | matching | the one subtraction at $\Lambda$ |
 
