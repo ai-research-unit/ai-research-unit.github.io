@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/three-gaps-in-the-standard-model_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -18,8 +19,8 @@ The three are different kinds of failure. Dark matter is an inventory failure: t
 - The dark matter is $5.36$ times the baryon density, and the model's only dark candidates are excluded: neutrinos by their mass, the Higgs by its lifetime, the neutron by decaying. So the inventory is empty and the failure is structural.
 - The neutral-current bound is the cleanest exclusion in the model. The $Z$ width counts neutrino species: $N_{\xi_{\mathrm{neu}}}=2.9963\pm0.0074$. A fourth generation with a light neutrino is excluded by the same measurement that confirms the first three.
 - The baryon asymmetry is $\digamma_{\mathrm{bau}}=6.1\times10^{-10}$, one baryon per $1.6\times10^{9}$ photons. The Standard Model cannot produce it, and the reason is not that its CP violation is small — it is that $B-L$ is conserved exactly, so from a symmetric start the answer is zero, and not merely small.
-- The sphaleron is at $8.99\ \mathrm{TeV}$, and its rate is Boltzmann-suppressed: $\exp(-E_{\mathrm{sph}}/k_BT)=10^{-39}$ at $T=1.16\times10^{15}$ K and *exactly zero* today. Its physical consequence is a proton lifetime above $10^{160}$ years.
-- The electroweak phase transition is a crossover, not a first-order transition, for any Higgs above about $1.28\times10^{-25}$ kg. At $2.23\times10^{-25}$ kg there is no bubble nucleation, hence no departure from equilibrium, hence the third Sakharov condition fails outright.
+- The sphaleron is at $2.938\times10^{-16}$, and its rate is Boltzmann-suppressed: $\exp(-E_{\mathrm{sph}}/k_BT)=10^{-39}$ at $T=3.266\times10^{-18}$ and *exactly zero* today. Its physical consequence is a proton lifetime above $2.335\times10^{210}$.
+- The electroweak phase transition is a crossover, not a first-order transition, for any Higgs above about $2.346\times10^{-18}$. At $4.088\times10^{-18}$ there is no bubble nucleation, hence no departure from equilibrium, hence the third Sakharov condition fails outright.
 
 [The theta-vacuum](the-theta-vacuum-in-biquaternionic-form.html) and [instanton](instantons-and-solitons-in-biquaternionic-form.html) articles supply the anomaly identity that makes $B$ violation possible and the topology that quantises it — and they do *not* supply the sphaleron, for a reason this article states exactly: the sphaleron is not self-dual, so the biquaternionic instanton construction has no counterpart for it.
 
@@ -46,29 +47,29 @@ Any candidate must have three properties.
 
 | Property | Evidence | Consequence for a candidate |
 |---|---|---|
-| Cold, or at most warm | Structure formation; the power spectrum's shape | Must be non-relativistic at $T\sim1.16\times10^{4}$ K |
+| Cold, or at most warm | Structure formation; the power spectrum's shape | Must be non-relativistic at $T\sim3.266\times10^{-29}$ |
 | Electrically neutral, and neutral under the strong group | No electromagnetic or strong mark; the CMB's acoustic peaks | Must be a singlet, or a neutral member of a multiplet |
 | Stable, or long-lived | Present today | Must be protected by a symmetry or by kinematics |
 
 The sharpest single measurement is the Bullet Cluster: two galaxy clusters that have passed through each other, with the X-ray gas (baryons) shocked and slowed in the middle while the gravitational mass, reconstructed from lensing, has passed through. The mass-to-light ratio tracks the galaxies and not the gas. That is a direct statement that the dark component is collisionless and the baryonic component is not, and it cannot be reproduced by any modification of gravity that couples to baryons alone.
 
-A mass in this article is written in kilograms; a temperature, an energy and a sphaleron scale are written in GeV and kelvin.
+Every mass, temperature, energy and sphaleron scale in this article is written as a Planck ratio.
 
 The model's own candidates fail one by one.
 
-| Candidate | $m$ (kg) | Why it fails |
+| Candidate | $m$ | Why it fails |
 |---|---|---|
-| Neutrinos | $\Sigma m_{\xi_{\mathrm{neu}}}<2.151\times10^{-37}$ | Hot: free-streams out of structures; at most $1.1\%$ of the dark density |
-| Higgs | $2.230\times10^{-25}$ | Decays in $10^{-22}$ s |
-| Neutron | $1.675\times10^{-27}$ | Decays in $880$ s |
+| Neutrinos | $\Sigma m_{\xi_{\mathrm{neu}}}<3.943\times10^{-30}$ | Hot: free-streams out of structures; at most $1.1\%$ of the dark density |
+| Higgs | $4.088\times10^{-18}$ | Lifetime $7.400\times10^{20}$ |
+| Neutron | $3.070\times10^{-20}$ | Lifetime $6.512\times10^{45}$ |
 | Gluons, photons | $0$ | Massless, and they were in equilibrium |
-| $Z$, $W$ | $1.6258\times10^{-25}$, $1.4327\times10^{-25}$ | Decay in $10^{-25}$ s |
+| $Z$, $W$ | $2.980\times10^{-18}$, $2.626\times10^{-18}$ | Lifetimes $7.400\times10^{17}$ |
 | The vacuum | — | Contributes to dark *energy*, not to matter; and with the wrong sign and magnitude |
 
-The neutrino row can be quantified. The cosmological bound on the sum of neutrino masses is $\Sigma m_{\xi_{\mathrm{neu}}}<2.151\times10^{-37}$ kg, and the relic density is
+The neutrino row can be quantified. The cosmological bound on the sum of neutrino masses is $\Sigma m_{\xi_{\mathrm{neu}}}<3.943\times10^{-30}$, and the relic density is
 
 $$
-\Omega_{\jmath} h^2=\frac{\Sigma m_{\xi_{\mathrm{neu}}}}{1.6604\times10^{-34}\ \mathrm{kg}} ,
+\Omega_{\jmath} h^2=\frac{\Sigma m_{\xi_{\mathrm{neu}}}}{3.0435\times10^{-27}} ,
 $$
 
 so at the bound $\Omega_{\jmath} h^2=0.00130$, which is $1.1\%$ of $\Omega_{\mathrm{DM}}h^2$. So [the neutrino article](the-neutrino-and-majorana-fermions-in-biquaternionic-form.html) settles the question in the negative with a number: neutrinos are a $1\%$ correction to the dark component and cannot be it. This is also why "hot dark matter" was abandoned in the 1980s — the same calculation, with the same conclusion, before the oscillations were measured.
@@ -92,9 +93,9 @@ $$
 The reading has two parts.
 
 - Three species are confirmed, to a part in three hundred. This is the strongest single piece of evidence that the generation structure stops at three.
-- A fourth species with $m_{\xi_{\mathrm{neu}}}<M_Z/2=8.129\times10^{-26}$ kg is excluded at many standard deviations. So the model cannot be extended by adding a fourth generation with a light neutrino, and any new neutral fermion must either be heavier than half the $Z$ or not couple to it.
+- A fourth species with $m_{\xi_{\mathrm{neu}}}<M_Z/2=1.490\times10^{-18}$ is excluded at many standard deviations. So the model cannot be extended by adding a fourth generation with a light neutrino, and any new neutral fermion must either be heavier than half the $Z$ or not couple to it.
 
-This bound closes the simplest door. The obvious way to make dark matter out of the model's own content is to add a fourth generation and let its neutrino be the dark matter. That door is shut twice: by $N_{\xi_{\mathrm{neu}}}$, and by the relic density above — a fourth neutrino with $m_\nu$ up to $8.024\times10^{-26}$ kg would still be relativistic at decoupling if light, and hot if light, and excluded by $N_{\xi_{\mathrm{neu}}}$ if it is in equilibrium.
+This bound closes the simplest door. The obvious way to make dark matter out of the model's own content is to add a fourth generation and let its neutrino be the dark matter. That door is shut twice: by $N_{\xi_{\mathrm{neu}}}$, and by the relic density above — a fourth neutrino with $m_\nu$ up to $1.471\times10^{-18}$ would still be relativistic at decoupling if light, and hot if light, and excluded by $N_{\xi_{\mathrm{neu}}}$ if it is in equilibrium.
 
 There is a loophole. $N_{\xi_{\mathrm{neu}}}$ counts species in equilibrium with the $Z$ at $T\sim M_Z$. A particle that decoupled earlier, or never coupled to the $Z$ at all, is invisible to this measurement. So the bound excludes a *class* of candidates — those with full weak interactions — and not the possibility of a new sector. The hidden sector is where the model's extensions have gone, and this is why.
 
@@ -106,30 +107,30 @@ The standing proposals, with their status.
 
 | Candidate | Mass range | Status | Framework's relation |
 |---|---|---|---|
-| WIMP, a stable weak multiplet | $4\times10^{-3}$ – $4\times10^{2}$ | Not found; direct detection limits exclude the simplest | None: no new multiplet available |
-| Axion | $4\times10^{-12}$ – $4\times10^{-9}$ | Viable; the corpus constructs it | [Constructed](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html) |
-| Sterile neutrino | $4\times10^{-6}$ | Viable; needs a right-handed singlet | [The seesaw article](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html) supplies it |
+| WIMP, a stable weak multiplet | $1.307\times10^{-22}$ – $1.307\times10^{-17}$ | Not found; direct detection limits exclude the simplest | None: no new multiplet available |
+| Axion | $1.307\times10^{-40}$ – $1.307\times10^{-37}$ | Viable; the corpus constructs it | [Constructed](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html) |
+| Sterile neutrino | $1.307\times10^{-25}$ | Viable; needs a right-handed singlet | [The seesaw article](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html) supplies it |
 | Hidden sector | Any | Viable but unconstrained | None: no second sector |
 | Primordial black holes | $10^{15}$–$10^{3}\,M_\odot$ | Constrained but not excluded in windows | None: not a particle question |
 
 The direct-detection limits are the reason the WIMP row is nearly closed.
 
 $$
-\sigma_{\mathrm{SI}}<2.6\times10^{-51}\ \mathrm{m^2}\ \text{at}\ n_\chi\approx0.1219 .
+\sigma_{\mathrm{SI}}<1.584\times10^{18}\ \text{at}\ n_\chi\approx0.1219 .
 $$
 
-A weak-scale cross-section is of order $4\times10^{-37}\ \mathrm{m^{2}}$. So the limit is
+A weak-scale cross-section is of order $2.437\times10^{32}$. So the limit is
 
 $$
 \frac{\sigma_{\mathrm{weak}}}{\sigma_{\mathrm{limit}}}=\frac{4\times10^{-37}}{2.6\times10^{-51}}=1.5\times10^{14}
 $$
 
-times below the weak scale. A WIMP whose annihilation in the early universe set the relic density has an annihilation cross-section of order $4\times10^{-37}\ \mathrm{m^{2}}$, and by detailed balance a scattering cross-section of comparable order. So the simplest WIMP is excluded by fourteen orders of magnitude, and the surviving models are either heavier, or tuned to a cancellation, or coupling through a heavy mediator.
+times below the weak scale. A WIMP whose annihilation in the early universe set the relic density has an annihilation cross-section of order $2.437\times10^{32}$, and by detailed balance a scattering cross-section of comparable order. So the simplest WIMP is excluded by fourteen orders of magnitude, and the surviving models are either heavier, or tuned to a cancellation, or coupling through a heavy mediator.
 
 Two candidates the corpus can build.
 
 - The axion. [The axion article](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html) constructs the Peccei–Quinn mechanism, which solves the strong CP problem by promoting $\theta_{\mathrm{QCD}}$ to a field. The same field oscillates in the early universe and its oscillations are cold dark matter. This is the one dark matter candidate the corpus contains, and it arrives as a *by-product* of solving a different problem — which is worth noting, because it is the model's only historically successful instance of that pattern.
-- The sterile neutrino. [The seesaw article](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html) supplies a right-handed singlet at a heavy scale. A $10^{-33}$-kg variant is a viable warm dark matter candidate. The corpus hosts the object; it does not choose its mass.
+- The sterile neutrino. [The seesaw article](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html) supplies a right-handed singlet at a heavy scale. A $1.833\times10^{-26}$ variant is a viable warm dark matter candidate. The corpus hosts the object; it does not choose its mass.
 
 The axion row is the one positive entry. It is the only case in the corpus where a dark matter candidate is *not* bolted on: the field is introduced for an independent reason, the independent reason is a problem the model has, and the dark matter follows. Every other candidate is an addition whose only justification is the missing mass, which is a weaker position.
 
@@ -210,10 +211,10 @@ Baryogenesis in the Standard Model therefore requires new physics that violates 
 
 | Mechanism | Violates $B-L$? | Scale |
 |---|---|---|
-| Electroweak baryogenesis | No | $99.9\ \mathrm{GeV}$ |
-| GUT baryogenesis | Yes, via leptoquarks | $9.99\times10^{12}\ \mathrm{TeV}$ |
-| Leptogenesis | Yes, via Majorana neutrino masses | $1.6\times10^{-1}$–$1\times10^{9}\ \mathrm{TeV}$ |
-| Affleck–Dine | Yes, via a flat direction | $\gtrsim1\ \mathrm{TeV}$ |
+| Electroweak baryogenesis | No | $3.264\times10^{-18}$ |
+| GUT baryogenesis | Yes, via leptoquarks | $3.264\times10^{-4}$ |
+| Leptogenesis | Yes, via Majorana neutrino masses | $5.228\times10^{-18}$–$3.268\times10^{-8}$ |
+| Affleck–Dine | Yes, via a flat direction | $\gtrsim3.268\times10^{-17}$ |
 
 The framework's contribution is the identity itself. [The anomalies article](anomalies-and-anomaly-cancellation.html) derives the anomalous divergence from the biquaternionic path integral, and [the Fujikawa article](the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form.html) constructs it by the measure's non-invariance under the anomalous transformation. So the framework supplies the *mechanism of the anomaly* — the reason a classical conservation law fails — and therefore supplies the only ingredient of baryogenesis that the model has. What it does not supply is any reason for $B-L$ to be violated, since it has no leptoquark and no Majorana mass of its own.
 
@@ -226,7 +227,7 @@ The sphaleron is a static, finite-energy saddle-point solution of the Minkowski 
 The barrier height is computable.
 
 $$
-E_{\mathrm{sph}}=\frac{4\pi v}{g}B\!\left(\frac{\digamma_{\mathrm{qtc}}}{g^2}\right)=8.99\ \mathrm{TeV} ,
+E_{\mathrm{sph}}=\frac{4\pi v}{g}B\!\left(\frac{\digamma_{\mathrm{qtc}}}{g^2}\right)=2.938\times10^{-16} ,
 $$
 
 where the dimensionless function of the quartic is $B=1.90$ at the measured couplings, computed here from $E_{\mathrm{sph}}g/(4\pi v)$. The number is set by $v$ and $g$ and only weakly by $\digamma_{\mathrm{qtc}}$: it is a *weak-scale* object, not a QCD-scale or Planck-scale one, and that is the structural fact behind everything that follows.
@@ -235,20 +236,20 @@ The rate is the exponent, and the table gives it.
 
 | $T$ | $E_{\mathrm{sph}}/T$ | $\exp(-E_{\mathrm{sph}}/k_BT)$ |
 |---|---|---|
-| $5.80\times10^{14}$ K | $180$ | $10^{-78}$ |
-| $1.16\times10^{15}$ K | $90$ | $10^{-39}$ |
-| $1.74\times10^{15}$ K | $60$ | $10^{-26}$ |
-| $1.86\times10^{15}$ K | $56$ | $10^{-24}$ |
+| $1.633\times10^{-18}$ | $180$ | $10^{-78}$ |
+| $3.266\times10^{-18}$ | $90$ | $10^{-39}$ |
+| $4.900\times10^{-18}$ | $60$ | $10^{-26}$ |
+| $5.237\times10^{-18}$ | $56$ | $10^{-24}$ |
 | $0$ | $\infty$ | $0$ |
 
 The two limits are the whole physics.
 
-- At $T=0$ the rate is zero, not small: the exponent is infinite. So the proton does not decay by this route, and the bound on its lifetime from sphalerons alone is above $10^{160}$ years — some $7\times10^{149}$ times the age of the universe. 't Hooft's original estimate, and the reason the anomaly is compatible with matter's stability.
-- At $T\gtrsim T_c\approx1.86\times10^{15}$ K the rate is unsuppressed, because $E_{\mathrm{sph}}(T)\to0$ as the expectation value vanishes. So in the early universe the process is fast, and $B$ is not a good quantum number.
+- At $T=0$ the rate is zero, not small: the exponent is infinite. So the proton does not decay by this route, and the bound on its lifetime from sphalerons alone is above $2.335\times10^{210}$ — some $7\times10^{149}$ times the age of the universe. 't Hooft's original estimate, and the reason the anomaly is compatible with matter's stability.
+- At $T\gtrsim T_c\approx5.237\times10^{-18}$ the rate is unsuppressed, because $E_{\mathrm{sph}}(T)\to0$ as the expectation value vanishes. So in the early universe the process is fast, and $B$ is not a good quantum number.
 
 The sphaleron rate is fast above $T_c$ and exponentially slow below. So there is a temperature at which $B$ violation switches off — and any asymmetry generated must be generated above it. The transition itself is the subject of the next section but one.
 
-The number $8.99\ \mathrm{TeV}$ matters beyond cosmology. It is the energy at which $B$ violation becomes accessible, so it is the energy a future collider would need to reach to see it directly. That is roughly $100$ times the LHC's center-of-mass energy, and it is the reason sphaleron processes are studied only through their cosmological and low-energy consequences.
+The number $2.938\times10^{-16}$ matters beyond cosmology. It is the energy at which $B$ violation becomes accessible, so it is the energy a future collider would need to reach to see it directly. That is roughly $100$ times the LHC's center-of-mass energy, and it is the reason sphaleron processes are studied only through their cosmological and low-energy consequences.
 
 ## Instanton Against Sphaleron
 
@@ -284,14 +285,14 @@ Baryogenesis requires a departure from equilibrium. The Standard Model's candida
 The answer is one number.
 
 $$
-m_H>1.283\times10^{-25}\ \mathrm{kg}\ \Longrightarrow\ \text{the transition is a crossover, not a first-order transition.}
+m_H>2.352\times10^{-18}\ \Longrightarrow\ \text{the transition is a crossover, not a first-order transition.}
 $$
 
-The measured $m_H=2.230\times10^{-25}\ \mathrm{kg}$ is $74\%$ above that threshold. So the transition is smooth: the expectation value turns on continuously, there are no bubbles, no walls, no supercooling, and no departure from equilibrium at all. The third Sakharov condition fails outright, not marginally.
+The measured $m_H=4.088\times10^{-18}$ is $74\%$ above that threshold. So the transition is smooth: the expectation value turns on continuously, there are no bubbles, no walls, no supercooling, and no departure from equilibrium at all. The third Sakharov condition fails outright, not marginally.
 
-The Higgs mass decides it. The transition is first order when the cubic term in the finite-temperature effective potential is strong enough to create a barrier between the symmetric and broken minima. That term is proportional to $g^3T$ from the connections and to $\digamma_{\mathrm{qtc}}^{3/2}T$ from the scalar; a larger $\digamma_{\mathrm{qtc}}$ raises the barrier at $T=0$ but also makes the transition smoother at finite temperature, and the competition resolves in favour of a crossover once the Higgs is heavier than about $1.28$–$1.42\times10^{-25}$ kg. At $2.23\times10^{-25}$ kg there is no barrier.
+The Higgs mass decides it. The transition is first order when the cubic term in the finite-temperature effective potential is strong enough to create a barrier between the symmetric and broken minima. That term is proportional to $g^3T$ from the connections and to $\digamma_{\mathrm{qtc}}^{3/2}T$ from the scalar; a larger $\digamma_{\mathrm{qtc}}$ raises the barrier at $T=0$ but also makes the transition smoother at finite temperature, and the competition resolves in favour of a crossover once the Higgs is heavier than about $2.346\times10^{-18}$–$2.603\times10^{-18}$. At $4.088\times10^{-18}$ there is no barrier.
 
-The lattice computation settles it non-perturbatively: the transition temperature is $T_c=1.851\times10^{15}\pm1.7\times10^{13}$ K. So the crossover is not an artefact of the effective-potential approximation; it is a property of the theory.
+The lattice computation settles it non-perturbatively: the transition temperature is $T_c=5.212\times10^{-18}\pm4.787\times10^{-20}$. So the crossover is not an artefact of the effective-potential approximation; it is a property of the theory.
 
 This closes electroweak baryogenesis in the Standard Model, for a reason that has nothing to do with CP violation: even a large CP phase would have nowhere to act. Any electroweak baryogenesis requires an extension that restores a first-order transition — a second doublet, a singlet, or a dimension-six operator — and all three are additions.
 
@@ -343,18 +344,18 @@ The table gives each number the article uses and says whether it was imported or
 | Item | Status |
 |---|---|
 | $\Omega_{\mathrm{DM}}h^2=0.1200$, $\Omega_b h^2=0.02237$, ratio $5.36$ | Imported; ratio computed here |
-| $\Omega_{\jmath} h^2<0.00130$, $1.1\%$ of the dark density | Computed here from $\Sigma m_{\xi_{\mathrm{neu}}}<2.151\times10^{-37}$ kg |
+| $\Omega_{\jmath} h^2<0.00130$, $1.1\%$ of the dark density | Computed here from $\Sigma m_{\xi_{\mathrm{neu}}}<3.943\times10^{-30}$ |
 | $N_{\xi_{\mathrm{neu}}}=2.9963\pm0.0074$ | Imported |
-| $\sigma_{\mathrm{SI}}<2.6\times10^{-51}\ \mathrm{m^{2}}$, $1.5\times10^{14}$ below weak | Imported limit; ratio computed here |
+| $\sigma_{\mathrm{SI}}<1.584\times10^{18}$, $1.5\times10^{14}$ below weak | Imported limit; ratio computed here |
 | $\digamma_{\mathrm{bau}}=6.1\times10^{-10}$ | Imported |
 | $J=3.13\times10^{-5}$ | Computed here from $\digamma_{\mathrm{ckm},12}$, $A$, $\bar\rho$, $\bar\digamma_{\mathrm{bau}}$, $\delta$ |
 | $\digamma_{\mathrm{bau}}\sim10^{-20}$ from $J$, eleven orders short | Imported estimate; the gap computed here |
 | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{B,\imath}=N_g g^2F\tilde F/32\pi^2$ | Imported; derived in the corpus's anomaly articles |
 | $\delta B=\delta L=3$, $\delta(B-L)=0$ | Imported; the integer from the $\theta$-vacuum article |
-| $E_{\mathrm{sph}}=8.99\ \mathrm{TeV}$, $B=1.90$ | Imported energy; $B$ recomputed here |
-| $\exp(-E_{\mathrm{sph}}/k_BT)=10^{-39}$ at $1.16\times10^{15}$ K | Computed here |
-| $\tau_p>10^{160}$ yr | Imported ('t Hooft) |
-| $m_H>1.283\times10^{-25}$ kg gives a crossover; $T_c=1.851\times10^{15}$ K | Imported; the comparison with $m_H=2.230\times10^{-25}$ kg computed here |
+| $E_{\mathrm{sph}}=2.938\times10^{-16}$, $B=1.90$ | Imported energy; $B$ recomputed here |
+| $\exp(-E_{\mathrm{sph}}/k_BT)=10^{-39}$ at $3.266\times10^{-18}$ | Computed here |
+| $\tau_p>2.335\times10^{210}$ | Imported ('t Hooft) |
+| $m_H>2.352\times10^{-18}$ gives a crossover; $T_c=5.212\times10^{-18}$ | Imported; the comparison with $m_H=4.088\times10^{-18}$ computed here |
 | $B=28L/79$ | Computed here from the standard conversion factor |
 | A dark matter candidate, the sphaleron, a first-order transition | not available |
 
@@ -362,11 +363,11 @@ The table gives each number the article uses and says whether it was imported or
 
 The Standard Model fails on two of these three subjects exactly, and on the third it succeeds in a way that forbids it from being useful.
 
-The dark matter is $5.36$ times the baryon density, and the model's spectrum is closed: neutrinos are $1.1\%$ of it at the cosmological mass bound, the Higgs decays in $10^{-22}$ s, and the neutron in $880$ s. The neutral-current bound $N_{\xi_{\mathrm{neu}}}=2.9963\pm0.0074$ confirms three species and excludes a fourth with a light neutrino, so the simplest door is shut by the same measurement that opened the model. Direct detection at $2.6\times10^{-51}\ \mathrm{m^{2}}$ has pushed the simplest WIMP $1.5\times10^{14}$ below the weak scale. The two candidates the corpus can build — the axion and the sterile neutrino — both arrive as by-products of solving other problems.
+The dark matter is $5.36$ times the baryon density, and the model's spectrum is closed: neutrinos are $1.1\%$ of it at the cosmological mass bound, the Higgs decays in $7.400\times10^{20}$, and the neutron in $6.512\times10^{45}$. The neutral-current bound $N_{\xi_{\mathrm{neu}}}=2.9963\pm0.0074$ confirms three species and excludes a fourth with a light neutrino, so the simplest door is shut by the same measurement that opened the model. Direct detection at $1.584\times10^{18}$ has pushed the simplest WIMP $1.5\times10^{14}$ below the weak scale. The two candidates the corpus can build — the axion and the sterile neutrino — both arrive as by-products of solving other problems.
 
-The baryon asymmetry is $\digamma_{\mathrm{bau}}=6.1\times10^{-10}$, one per $1.6\times10^{9}$ photons, and it cannot be an initial condition because inflation erases it. The model satisfies the three Sakharov conditions nominally and fails all three quantitatively: the sphaleron violates $B$, but $B-L$ is conserved exactly, so from $B-L=0$ the answer is zero and not merely small; the CKM phase has $J=3.13\times10^{-5}$ and yields $\digamma_{\mathrm{bau}}\sim10^{-20}$, eleven orders short; and the electroweak transition is a crossover for any Higgs above $1.28\times10^{-25}$ kg, so there is no departure from equilibrium at $2.23\times10^{-25}$ kg.
+The baryon asymmetry is $\digamma_{\mathrm{bau}}=6.1\times10^{-10}$, one per $1.6\times10^{9}$ photons, and it cannot be an initial condition because inflation erases it. The model satisfies the three Sakharov conditions nominally and fails all three quantitatively: the sphaleron violates $B$, but $B-L$ is conserved exactly, so from $B-L=0$ the answer is zero and not merely small; the CKM phase has $J=3.13\times10^{-5}$ and yields $\digamma_{\mathrm{bau}}\sim10^{-20}$, eleven orders short; and the electroweak transition is a crossover for any Higgs above $2.346\times10^{-18}$, so there is no departure from equilibrium at $4.088\times10^{-18}$.
 
-The sphaleron is a $8.99\ \mathrm{TeV}$ saddle point, and its rate is $\exp(-E_{\mathrm{sph}}/k_BT)$: $10^{-39}$ at $1.16\times10^{15}$ K, $10^{-24}$ near $T_c$, and exactly zero today. Its physical consequence is a proton lifetime above $10^{160}$ years.
+The sphaleron is a $2.938\times10^{-16}$ saddle point, and its rate is $\exp(-E_{\mathrm{sph}}/k_BT)$: $10^{-39}$ at $3.266\times10^{-18}$, $10^{-24}$ near $T_c$, and exactly zero today. Its physical consequence is a proton lifetime above $2.335\times10^{210}$.
 
 The framework supplies the anomaly identity, the quantised winding number, the instanton gas and the Majorana condition, and it does not supply the sphaleron — because the sphaleron is not self-dual and the algebra's topological machinery is. The framework's topological apparatus stops at the barrier.
 
@@ -382,9 +383,9 @@ The one route it can build is leptogenesis, with $B=28L/79$, and that route exis
 | $J$ | Jarlskog invariant, $3.13\times10^{-5}$ |
 | $j_{B,\imath}$, $j_{L,\imath}$ | Baryon and lepton number currents |
 | $F\tilde F$ | Topological charge density |
-| $E_{\mathrm{sph}}$ | Sphaleron energy, $8.99\ \mathrm{TeV}$ |
+| $E_{\mathrm{sph}}$ | Sphaleron energy, $2.938\times10^{-16}$ |
 | $B(\digamma_{\mathrm{qtc}}/g^2)$ | Sphaleron energy function, $1.90$ |
-| $T_c$ | Electroweak transition temperature, $1.851\times10^{15}$ K |
+| $T_c$ | Electroweak transition temperature, $5.212\times10^{-18}$ |
 | $\sigma_{\mathrm{SI}}$ | Spin-independent dark matter cross-section per nucleon |
 | $M$ | Heavy right-handed neutrino mass |
 | $N_f$, $N_H$ | Fermion generations, Higgs doublets |
@@ -398,8 +399,8 @@ The one route it can build is leptogenesis, with $B=28L/79$, and that route exis
 - [The Fujikawa Method and the Path-Integral Anomaly in Biquaternionic Form](the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form.html). The measure's non-invariance, derived.
 - [The ADHM Construction and Biquaternion Instanton Data](the-adhm-construction-and-biquaternion-instanton-data.html). Why the topological data is quaternionic linear data, and why a non-self-dual saddle point has none.
 - [The Majorana Equation in Biquaternionic Form](the-majorana-equation-in-biquaternionic-form.html). The only $B-L$ violation the corpus can build, and hence the only route to leptogenesis.
-- [The Seesaw Mechanism and Majorana Mass in Biquaternionic Form](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html). The heavy singlet, and its $10^{-33}$-kg variant as a dark matter candidate.
+- [The Seesaw Mechanism and Majorana Mass in Biquaternionic Form](the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form.html). The heavy singlet, and its $1.833\times10^{-26}$ variant as a dark matter candidate.
 - [The Axion and the Peccei–Quinn Mechanism in Biquaternionic Form](the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html). The corpus's one dark matter candidate that arrives for an independent reason.
 - [The PMNS Matrix and Lepton Mixing](the-pmns-matrix-and-lepton-mixing.html). The two Majorana phases that leptogenesis needs, and why the quark sector's failure does not constrain them.
 - [The Effective Potential and the Coleman–Weinberg Mechanism in Biquaternionic Form](the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html). The object whose finite-temperature behaviour decides whether the transition is first order.
-- [The Landau Pole, Triviality and Vacuum Stability](the-landau-pole-triviality-and-vacuum-stability.html). The quartic at $m_H=2.230\times10^{-25}\ \mathrm{kg}$, which is also what makes the transition a crossover.
+- [The Landau Pole, Triviality and Vacuum Stability](the-landau-pole-triviality-and-vacuum-stability.html). The quartic at $m_H=4.088\times10^{-18}$, which is also what makes the transition a crossover.

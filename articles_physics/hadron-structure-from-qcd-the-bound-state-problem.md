@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/hadron-structure-from-qcd-the-bound-state-problem_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -11,7 +12,7 @@ What this article is actually about. The previous four articles computed things 
 
 The claim, in four parts.
 
-- The mass is not a sum of masses. The current masses of the two up quarks and the down quark in the proton total $1.6\times10^{-29}\ \mathrm{kg}$. The proton weighs $1.673\times10^{-27}\ \mathrm{kg}$. The difference is not a correction; it is the whole phenomenon, and no accounting in terms of the Lagrangian's parameters reaches it.
+- The mass is not a sum of masses. The current masses of the two up quarks and the down quark in the proton total $2.938\times10^{-22}$. The proton weighs $3.067\times10^{-20}$. The difference is not a correction; it is the whole phenomenon, and no accounting in terms of the Lagrangian's parameters reaches it.
 - The mass is the conformal anomaly. A classical theory with no dimensionful parameter has a traceless energy–momentum tensor. The quantum theory does not: the trace is proportional to the beta function, and the proton's mass is the matrix element of that trace in the proton state. The coefficient that makes the coupling run is the coefficient that makes the proton heavy.
 - The mass is therefore non-perturbative in a precise sense. $\Lambda_{\mathrm{QCD}}$ depends on the coupling as $e^{-2\pi/b_0\alpha_s}$, which has an essential singularity at $\alpha_s=0$. No finite order, and no sum of finitely many orders, can produce it. This is why an article about the bound-state problem cannot be an article about Feynman diagrams.
 - What "the spin of the proton" means is a decomposition, not a fact. $\tfrac12=\tfrac12\delta\Sigma+L_q+J_g$, and the measured $\delta\Sigma$ is about $0.32$, so two thirds of the proton's spin is not carried by quark spin. That is a measurement, not a paradox, and the article states it as one.
@@ -20,17 +21,17 @@ The claim, in four parts.
 
 ## The Counting Problem
 
-**The arithmetic that fails.** Take the quark content $uud$ and add the current masses, $\overline{\mathrm{MS}}$ at $2\ \mathrm{GeV}$:
+**The arithmetic that fails.** Take the quark content $uud$ and add the current masses, $\overline{\mathrm{MS}}$ at $6.535\times10^{-20}$:
 
 $$
-2m_u+m_d=2(2.16)+4.67=1.60\times10^{-29}\ \mathrm{kg},
+2m_u+m_d=2(7.058\times10^{-23})+1.526\times10^{-22}=2.938\times10^{-22},
 \qquad
 \frac{8.99}{938.27}=0.96\% .
 $$
 
-One per cent. The remaining ninety-nine per cent has no home in the quark *masses*, and adding the strange quark to the valence sum does not help: $m_u+m_d+m_s=1.78\times10^{-28}\ \mathrm{kg}$ is still $10.7\%$, and the proton carries no net valence strangeness at all. That is a statement about the valence content and not about the sea, and the decomposition below draws the distinction sharply: the strange sigma term contributes $4.3\%$ of the mass through the matrix element $\langle p|m_s\bar ss|p\rangle$, which is not the same thing as putting an $s$ into $uud$.
+One per cent. The remaining ninety-nine per cent has no home in the quark *masses*, and adding the strange quark to the valence sum does not help: $m_u+m_d+m_s=3.263\times10^{-21}$ is still $10.7\%$, and the proton carries no net valence strangeness at all. That is a statement about the valence content and not about the sea, and the decomposition below draws the distinction sharply: the strange sigma term contributes $4.3\%$ of the mass through the matrix element $\langle p|m_s\bar ss|p\rangle$, which is not the same thing as putting an $s$ into $uud$.
 
-The escape that does not work. The constituent quark model assigns each quark a mass of about $M_N/3=5.58\times10^{-28}\ \mathrm{kg}$ and then obtains $M_N=3\times5.58\times10^{-28}\ \mathrm{kg}$. The arithmetic is exact and it is empty: the constituent mass was defined by dividing the nucleon mass by three. The independent handle is the magnetic moment, which gives a constituent mass of about $5.99\times10^{-28}\ \mathrm{kg}$ — and compared with the current mass of the up quark that is a factor
+The escape that does not work. The constituent quark model assigns each quark a mass of about $M_N/3=1.023\times10^{-20}$ and then obtains $M_N=3\times1.023\times10^{-20}$. The arithmetic is exact and it is empty: the constituent mass was defined by dividing the nucleon mass by three. The independent handle is the magnetic moment, which gives a constituent mass of about $1.098\times10^{-20}$ — and compared with the current mass of the up quark that is a factor
 
 $$
 \frac{336}{2.16}=156 ,
@@ -43,12 +44,12 @@ The statement the numbers force. The proton's mass is the energy of its own fiel
 The one number that does have a home in the Lagrangian. The neutron–proton splitting,
 
 $$
-m_n-m_p=2.3055\times10^{-30}\ \mathrm{kg},
+m_n-m_p=4.226\times10^{-23},
 \qquad
 \frac{1.2933}{938.27}=0.138\% ,
 $$
 
-is a genuine quark-mass effect. It is the difference of two competing contributions: the quark mass difference $m_d-m_u=4.47\times10^{-30}\ \mathrm{kg}$ enters with a coefficient of order one, and the electromagnetic self-energy enters with the opposite sign and a magnitude of about $1.8\times10^{-30}\ \mathrm{kg}$. A lattice calculation must resolve $1.8\times10^{-30}\ \mathrm{kg}$ inside $1.67\times10^{-27}\ \mathrm{kg}$ to get this right, and it does. That is the precision at which the bound-state problem is now solved.
+is a genuine quark-mass effect. It is the difference of two competing contributions: the quark mass difference $m_d-m_u=8.194\times10^{-23}$ enters with a coefficient of order one, and the electromagnetic self-energy enters with the opposite sign and a magnitude of about $3.299\times10^{-23}$. A lattice calculation must resolve $3.299\times10^{-23}$ inside $3.061\times10^{-20}$ to get this right, and it does. That is the precision at which the bound-state problem is now solved.
 
 ## The Trace Anomaly, and Where the Mass Sits
 
@@ -82,11 +83,11 @@ so the mass is not a parameter of the Lagrangian: it is the expectation value of
 
 | Piece | Value | Share of $m_p$ |
 |---|---|---|
-| Light-quark sigma term $\sigma_{\pi N}$ | $\approx8.0\times10^{-29}\ \mathrm{kg}$ | $4.8\%$ |
-| Strange sigma term $\sigma_s$ | $\approx7.1\times10^{-29}\ \mathrm{kg}$ | $4.3\%$ |
-| Remainder: gluon field energy and anomaly | $\approx1.52\times10^{-27}\ \mathrm{kg}$ | $90.9\%$ |
+| Light-quark sigma term $\sigma_{\pi N}$ | $\approx1.466\times10^{-21}$ | $4.8\%$ |
+| Strange sigma term $\sigma_s$ | $\approx1.301\times10^{-21}$ | $4.3\%$ |
+| Remainder: gluon field energy and anomaly | $\approx2.786\times10^{-20}$ | $90.9\%$ |
 
-The quark-mass contribution to the mass is about $9\%$, not $1\%$, and the difference between the two numbers is itself informative: $\sigma_{\pi N}/(m_u+m_d)\approx6.4$ on the chiral inputs ($45/7.0$), or $6.6$ on the $\overline{\mathrm{MS}}$ sum ($45/6.83$), because the matrix element $\langle\bar qq\rangle$ is enhanced by the condensate. A light quark propagating in the QCD vacuum is not a light quark propagating in empty space, and the enhancement factor is a direct measure of [the chiral condensate](the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html). The $9\%$ figure carries a real uncertainty: $\sigma_{\pi N}$ is quoted between $40$ and $1.1\times10^{-28}\ \mathrm{kg}$ depending on whether it comes from $\pi N$ scattering or from the lattice, and $\sigma_s$ between $20$ and $1.1\times10^{-28}\ \mathrm{kg}$. The anomaly's share is $91\%$ with an error of a few per cent, and no reasonable variation of the inputs brings it near zero.
+The quark-mass contribution to the mass is about $9\%$, not $1\%$, and the difference between the two numbers is itself informative: $\sigma_{\pi N}/(m_u+m_d)\approx6.4$ on the chiral inputs ($45/7.0$), or $6.6$ on the $\overline{\mathrm{MS}}$ sum ($45/6.83$), because the matrix element $\langle\bar qq\rangle$ is enhanced by the condensate. A light quark propagating in the QCD vacuum is not a light quark propagating in empty space, and the enhancement factor is a direct measure of [the chiral condensate](the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html). The $9\%$ figure carries a real uncertainty: $\sigma_{\pi N}$ is quoted between $1.307\times10^{-22}$ and $2.016\times10^{-21}$ depending on whether it comes from $\pi N$ scattering or from the lattice, and $\sigma_s$ between $6.535\times10^{-23}$ and $2.016\times10^{-21}$. The anomaly's share is $91\%$ with an error of a few per cent, and no reasonable variation of the inputs brings it near zero.
 
 Why one per cent, five per cent and nine per cent are all right. Three statements about the same proton, and they answer three different questions. Add the current quark masses and the sum is $1\%$ of $m_p$: that is the statement about the *Lagrangian's parameters*, and it is what [the running article](asymptotic-freedom-and-the-running-of-the-strong-coupling.html) recorded. Take the light-quark sigma term and the share is $5\%$: that is the statement about the *light-quark matrix element*, larger than the masses alone by the condensate enhancement. Add the strange sigma term and the share is $9\%$: that is the statement about all the quark-mass terms in the trace. The step from $1\%$ to $5\%$ is the condensate; the step from $5\%$ to $9\%$ is the strange quark, and attributing that step to the condensate as well would be a different error.
 
@@ -100,15 +101,15 @@ $$
 
 with $b_0=9$ at three flavours. The same formula is [the running article's](asymptotic-freedom-and-the-running-of-the-strong-coupling.html); what this article does with it is examine its analytic structure.
 
-The values, at three scales. Every entry in the coupling column is a higher-order value — PDG's at $1\ \mathrm{GeV}$, the running article's two-loop entries at $2$ and $4$ — and none is the one-loop value:
+The values, at three scales. Every entry in the coupling column is a higher-order value — PDG's at $3.268\times10^{-20}$, the running article's two-loop entries at $6.535\times10^{-20}$ and $1.307\times10^{-19}$ — and none is the one-loop value:
 
 | $\mu$ | $\alpha_s(\mu)$, higher order | $2\pi/(b_0\alpha_s)$ | $\Lambda$ |
 |---|---|---|---|
-| $1\ \mathrm{GeV}$ | $0.45$ | $1.551$ | $3.78\times10^{-28}\ \mathrm{kg}$ |
-| $2\ \mathrm{GeV}$ | $0.30$ | $2.327$ | $3.48\times10^{-28}\ \mathrm{kg}$ |
-| $4\ \mathrm{GeV}$ | $0.22$ | $3.173$ | $2.98\times10^{-28}\ \mathrm{kg}$ |
+| $3.268\times10^{-20}$ | $0.45$ | $1.551$ | $6.929\times10^{-21}$ |
+| $6.535\times10^{-20}$ | $0.30$ | $2.327$ | $6.379\times10^{-21}$ |
+| $1.307\times10^{-19}$ | $0.22$ | $3.173$ | $5.462\times10^{-21}$ |
 
-The three values do not agree, and the reason is in the first column rather than in $\Lambda$. At $1\ \mathrm{GeV}$ the one-loop line gives $\alpha_s=0.358$ where PDG's value is $0.45$; a $26\%$ excess in the coupling becomes a $49\%$ excess in $\Lambda$, because the exponent carries $1/\alpha_s$. Feeding higher-order couplings to a one-loop transmutation formula therefore manufactures a scale dependence, and the drift from $212$ to $2.98\times10^{-28}\ \mathrm{kg}$ is the measure of the orders missing from the *coupling*, not of a higher-order correction to $\Lambda$ itself. The two extremes are both standard numbers and neither is a mistake: the corpus's $\Lambda_3=2.53\times10^{-28}\ \mathrm{kg}$ is a one-loop $\Lambda$, the PDG four-loop $\overline{\mathrm{MS}}$ value is $\Lambda_3\approx6.06\times10^{-28}\ \mathrm{kg}$, and $3.78\times10^{-28}\ \mathrm{kg}$ is what a one-loop formula returns when it is handed the four-loop coupling at $1\ \mathrm{GeV}$. Three values of one symbol, distinguished only by the order at which each is defined. Taken from the one-loop line instead, the three pairs $(1,0.358)$, $(2,0.264)$, $(4,0.209)$ return $\Lambda_3=2.53\times10^{-28}\ \mathrm{kg}$ at every scale, to better than $1.8\times10^{-30}\ \mathrm{kg}$, which is [the running article's](asymptotic-freedom-and-the-running-of-the-strong-coupling.html) $\Lambda_3$. That invariance is the physical statement: one number replaces one dimensionless coupling and one scale, and neither of the latter two survives on its own.
+The three values do not agree, and the reason is in the first column rather than in $\Lambda$. At $3.268\times10^{-20}$ the one-loop line gives $\alpha_s=0.358$ where PDG's value is $0.45$; a $26\%$ excess in the coupling becomes a $49\%$ excess in $\Lambda$, because the exponent carries $1/\alpha_s$. Feeding higher-order couplings to a one-loop transmutation formula therefore manufactures a scale dependence, and the drift from $6.927\times10^{-21}$ to $5.462\times10^{-21}$ is the measure of the orders missing from the *coupling*, not of a higher-order correction to $\Lambda$ itself. The two extremes are both standard numbers and neither is a mistake: the corpus's $\Lambda_3=4.638\times10^{-21}$ is a one-loop $\Lambda$, the PDG four-loop $\overline{\mathrm{MS}}$ value is $\Lambda_3\approx1.111\times10^{-20}$, and $6.929\times10^{-21}$ is what a one-loop formula returns when it is handed the four-loop coupling at $3.268\times10^{-20}$. Three values of one symbol, distinguished only by the order at which each is defined. Taken from the one-loop line instead, the three pairs $(3.268\times10^{-20},0.358)$, $(6.535\times10^{-20},0.264)$, $(1.307\times10^{-19},0.209)$ return $\Lambda_3=4.638\times10^{-21}$ at every scale, to better than $3.299\times10^{-23}$, which is [the running article's](asymptotic-freedom-and-the-running-of-the-strong-coupling.html) $\Lambda_3$. That invariance is the physical statement: one number replaces one dimensionless coupling and one scale, and neither of the latter two survives on its own.
 
 **The essential singularity.** The function $e^{-c/\alpha_s}$ with $c=2\pi/b_0$ vanishes at $\alpha_s=0$ faster than any power. The test is the effective coefficient needed if the exponential is to be imitated by a polynomial term $\alpha_s^{n}$:
 
@@ -135,10 +136,10 @@ $$
 m_\pi^2f_\pi^2=-\left(m_u+m_d\right)\langle\bar qq\rangle ,
 $$
 
-the Gell-Mann–Oakes–Renner relation, which [the pion article](the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant.html) derives from the chiral Lagrangian in the corpus's variables. With that article's inputs, $m_\pi=2.489\times10^{-28}\ \mathrm{kg}$, $f_\pi=1.64\times10^{-28}\ \mathrm{kg}$ and $m_u+m_d=1.2\times10^{-29}\ \mathrm{kg}$ — the illustrative value the pion article uses, a little above the $6.83$ that the $\overline{\mathrm{MS}}$ masses of the first section sum to — it gives $B_0=4.96\times10^{-27}$ kg and
+the Gell-Mann–Oakes–Renner relation, which [the pion article](the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant.html) derives from the chiral Lagrangian in the corpus's variables. With that article's inputs, $m_\pi=4.562\times10^{-21}$, $f_\pi=3.006\times10^{-21}$ and $m_u+m_d=2.200\times10^{-22}$ — the illustrative value the pion article uses, a little above the $6.83$ that the $\overline{\mathrm{MS}}$ masses of the first section sum to — it gives $B_0=9.092\times10^{-20}$ and
 
 $$
-\left(-\langle\bar qq\rangle\right)^{1/3}=5.113\times10^{-28}\ \mathrm{kg},
+\left(-\langle\bar qq\rangle\right)^{1/3}=9.372\times10^{-21},
 $$
 
 which is the standard range and is the consistency the relation is meant to express: the pion mass vanishes with the quark masses because the condensate does not.
@@ -146,16 +147,16 @@ which is the standard range and is the consistency the relation is meant to expr
 What happens to the nucleon. Almost nothing. The nucleon mass in the chiral limit is not zero, because the nucleon is not a Goldstone boson; it is a soliton-like bound state whose mass is set by $\Lambda$ and not by the symmetry-breaking. Lattice extrapolations give
 
 $$
-m_N(m_\pi\to0)\approx1.569\times10^{-27}\ \mathrm{kg},
+m_N(m_\pi\to0)\approx2.876\times10^{-20},
 $$
 
-about $6\%$ below the physical $1.68\times10^{-27}$ kg. So the pion mass moves from $2.50\times10^{-28}\ \mathrm{kg}$ to $0$ and the nucleon moves by $1.1\times10^{-28}\ \mathrm{kg}$. Feynman–Hellmann fixes what that movement is worth: $\sigma_{\pi N}=m_\pi^2\,\partial m_N/\partial m_\pi^2$, and at leading order in the chiral expansion $\sigma_{\pi N}\propto m_\pi^2$, so the integrand below is constant and
+about $6\%$ below the physical $3.079\times10^{-20}$. So the pion mass moves from $4.583\times10^{-21}$ to $0$ and the nucleon moves by $2.016\times10^{-21}$. Feynman–Hellmann fixes what that movement is worth: $\sigma_{\pi N}=m_\pi^2\,\partial m_N/\partial m_\pi^2$, and at leading order in the chiral expansion $\sigma_{\pi N}\propto m_\pi^2$, so the integrand below is constant and
 
 $$
 m_N(m_\pi)-m_N(0)=\int_0^{m_\pi^2}\frac{\sigma_{\pi N}(m'{}^2)}{m'{}^2}\,dm'{}^2=\sigma_{\pi N}
 $$
 
-is an identity rather than an estimate. A movement of $1.1\times10^{-28}\ \mathrm{kg}$ therefore says $\sigma_{\pi N}\approx1.1\times10^{-28}\ \mathrm{kg}$, and not the $8.0\times10^{-29}\ \mathrm{kg}$ of the mass table. The two numbers are extracted by different routes from overlapping data: $45$ from a direct evaluation of the matrix element $\langle p|\bar qq|p\rangle$ at the physical point, $60$ from the slope of the extrapolated $m_N(m_\pi)$, the same slope that produced the $1.57\times10^{-27}$ kg. They differ by $2.7\times10^{-29}\ \mathrm{kg}$, and the difference is a live discrepancy in the field rather than an arithmetic slip in this article.
+is an identity rather than an estimate. A movement of $2.016\times10^{-21}$ therefore says $\sigma_{\pi N}\approx2.016\times10^{-21}$, and not the $1.466\times10^{-21}$ of the mass table. The two numbers are extracted by different routes from overlapping data: $45$ from a direct evaluation of the matrix element $\langle p|\bar qq|p\rangle$ at the physical point, $60$ from the slope of the extrapolated $m_N(m_\pi)$, the same slope that produced the $2.878\times10^{-20}$. They differ by $4.949\times10^{-22}$, and the difference is a live discrepancy in the field rather than an arithmetic slip in this article.
 
 Why this is the right diagnostic. A bound state whose mass vanished in the chiral limit would be a Goldstone boson. A bound state whose mass did not move at all would be decoupled from the symmetry breaking. The nucleon is neither, and the size of its movement, $6\%$, is the slope value of $\sigma_{\pi N}$ read through Feynman–Hellmann — the larger of the two determinations, which is why the diagnostic is a measurement and not a tautology. The chiral limit is therefore not a formal device here: it is the axis along which the bound-state problem is calibrated.
 
@@ -167,12 +168,12 @@ The two limits that must not be confused. $m_q\to0$ with $\Lambda$ fixed is the 
 
 | Route | Kind | Result | Accuracy | Inputs |
 |---|---|---|---|---|
-| Lattice QCD | Ab initio numerical path integral | $1.67\times10^{-27}\ \mathrm{kg}$ | $\sim1\%$ | one dimensionful scale; the quark-mass ratios |
-| Skyrme model | Soliton of the pion effective theory | $\sim2.0\times10^{-27}$–$2.3\times10^{-27}$ kg | $20$–$40\%$ | $f_\pi$, $e$, $N_c$ |
-| Chiral effective theory | Bridge between simulated and physical $m_\pi$ | $1.67\times10^{-27}\ \mathrm{kg}$ | fitted, not predicted | $m_N(m_\pi\to0)$ and $c_1$ from the same data |
-| Constituent quark model | $3\times m_{\text{const}}$ | $1.67\times10^{-27}\ \mathrm{kg}$ | by construction | the nucleon mass |
+| Lattice QCD | Ab initio numerical path integral | $3.061\times10^{-20}$ | $\sim1\%$ | one dimensionful scale; the quark-mass ratios |
+| Skyrme model | Soliton of the pion effective theory | $\sim3.666\times10^{-20}$–$4.216\times10^{-20}$ | $20$–$40\%$ | $f_\pi$, $e$, $N_c$ |
+| Chiral effective theory | Bridge between simulated and physical $m_\pi$ | $3.061\times10^{-20}$ | fitted, not predicted | $m_N(m_\pi\to0)$ and $c_1$ from the same data |
+| Constituent quark model | $3\times m_{\text{const}}$ | $3.061\times10^{-20}$ | by construction | the nucleon mass |
 
-What the last two rows are doing there. Both are circular, for different reasons. The constituent mass has no independent definition that does not use a baryon mass, so the model's success is a consistency check on its bookkeeping and not a prediction; the magnetic moment gives an independent handle at $5.99\times10^{-28}\ \mathrm{kg}$, and it agrees — a real, if weak, success of the picture. The chiral row is circular differently: $m_N$ is itself a low-energy constant of the chiral Lagrangian, fitted to $1.67\times10^{-27}\ \mathrm{kg}$, so the framework cannot predict the number it was fitted to. What it does supply is the *shape* of $m_N(m_\pi)$, and that shape is what carries the lattice result from the simulated pion masses to the physical point. It is the bridge the lattice crosses, not a route to the other side, and counting it as a third independent method would credit the same calculation twice.
+What the last two rows are doing there. Both are circular, for different reasons. The constituent mass has no independent definition that does not use a baryon mass, so the model's success is a consistency check on its bookkeeping and not a prediction; the magnetic moment gives an independent handle at $1.098\times10^{-20}$, and it agrees — a real, if weak, success of the picture. The chiral row is circular differently: $m_N$ is itself a low-energy constant of the chiral Lagrangian, fitted to $3.061\times10^{-20}$, so the framework cannot predict the number it was fitted to. What it does supply is the *shape* of $m_N(m_\pi)$, and that shape is what carries the lattice result from the simulated pion masses to the physical point. It is the bridge the lattice crosses, not a route to the other side, and counting it as a third independent method would credit the same calculation twice.
 
 What the Skyrme number means. The skyrmion mass is proportional to $f_\pi/e$ times a pure number from the profile, and with the physical $f_\pi$ and the standard $e$ it comes out some $20$–$40\%$ high. [The Skyrme article](the-skyrme-model-and-the-topological-baryon-in-biquaternionic-form.html) records this and records why the framework does not supply the model's dynamical hypothesis. The $30\%$ error is not a defect of the method; it is the expected size of a leading-order truncation of the derivative expansion, and it is why the model is used for ratios and quantum numbers rather than for masses.
 
@@ -194,7 +195,7 @@ The error budget, and its shape.
 | Chiral extrapolation | $\sim1\%$ | Several $m_\pi$, chiral perturbation theory |
 | Statistical | $<1\%$ | Ensemble size |
 
-**The output that matters.** The calculation reproduces $m_p$ and $m_n$ to about one per cent, and it reproduces the $2.30\times10^{-30}\ \mathrm{kg}$ splitting — a $0.14\%$ effect — because the two contributions to it are separately computable. That is the sense in which the bound-state problem is solved: not that there is a formula, but that there is an algorithm whose error is under control and which uses no parameter that is not measured independently.
+**The output that matters.** The calculation reproduces $m_p$ and $m_n$ to about one per cent, and it reproduces the $4.216\times10^{-23}$ splitting — a $0.14\%$ effect — because the two contributions to it are separately computable. That is the sense in which the bound-state problem is solved: not that there is a formula, but that there is an algorithm whose error is under control and which uses no parameter that is not measured independently.
 
 What the lattice does not give. It does not give a wavefunction in the sense of a few-body quantum mechanics; the proton on a lattice is a correlation function with a tower of excited states, and the ground-state projection is a numerical procedure. It does not give an analytic understanding of why the mass is $938$ rather than $900$; it gives the number and the decomposition.
 
@@ -210,7 +211,7 @@ where $\delta\Sigma=\sum_f(\delta u_f+\delta d_f+\delta s_f)$ is the fraction of
 
 **The numbers.**
 
-| Quantity | Value at $Q^{2}\approx8.6\times10^{-37}$ (kg m s$^{-1}$)$^{2}$ | Share of $\tfrac12$ |
+| Quantity | Value at $Q^{2}\approx3.214\times10^{-39}$ | Share of $\tfrac12$ |
 |---|---|---|
 | $\delta\Sigma$ | $0.32\pm0.02$ | $32\%$ |
 | $J_g$ | $\approx0.25$ (DVCS and lattice) | $50\%$ |
@@ -221,7 +222,7 @@ What was surprising, and what was not. The 1988 EMC measurement found $\delta\Si
 
 Why the decomposition is hard. $L_q$ is not directly measurable. It is defined by a matrix element of an operator whose quark–gluon separation depends on the scheme, and different decompositions — Ji's, Jaffe–Manohar's — attribute different pieces to "orbital" and "spin". The sum, $\tfrac12$, is scheme-independent; the split is not. An article that quoted $L_q=0.09$ without saying so would be over-claiming, and the number above is marked as a subtraction rather than a measurement.
 
-What the axial charges say. The same quark spin densities appear in the axial charges. The identity below is between $\overline{\mathrm{MS}}$ matrix elements at one scale, and the two sides are measured at different ones: $g_A$ in $\beta$ decay at $Q^2=0$, the densities in polarised deep inelastic scattering at $Q^{2}\approx8.6\times10^{-37}$ (kg m s$^{-1}$)$^{2}$, with the perturbative coefficient of the next section — $0.87$ at that scale — between them. The densities quoted here are consistent with $1.2754$ because the global fits impose $a_3\equiv\delta u-\delta d=g_A$ as a constraint taken from $\beta$ decay; released, the DIS combination carries that coefficient.
+What the axial charges say. The same quark spin densities appear in the axial charges. The identity below is between $\overline{\mathrm{MS}}$ matrix elements at one scale, and the two sides are measured at different ones: $g_A$ in $\beta$ decay at $Q^2=0$, the densities in polarised deep inelastic scattering at $Q^{2}\approx3.214\times10^{-39}$, with the perturbative coefficient of the next section — $0.87$ at that scale — between them. The densities quoted here are consistent with $1.2754$ because the global fits impose $a_3\equiv\delta u-\delta d=g_A$ as a constraint taken from $\beta$ decay; released, the DIS combination carries that coefficient.
 
 $$
 g_A=\delta u-\delta d=1.2754 ,
@@ -249,17 +250,17 @@ The series, term by term. With $g_A/6=0.2126$ and the one-loop coupling from [th
 
 | $Q$ | $\alpha_s$ | $\alpha_s/\pi$ | term 1 | term 2 | term 3 | Series | Prediction |
 |---|---|---|---|---|---|---|---|
-| $9.25\times10^{-19}$ kg m s$^{-1}$ | $0.282$ | $0.0896$ | $0.0896$ | $0.0288$ | $0.0145$ | $0.867$ | $0.184$ |
-| $2.67\times10^{-18}$ kg m s$^{-1}$ | $0.2025$ | $0.0645$ | $0.0645$ | $0.0149$ | $0.0054$ | $0.915$ | $0.195$ |
+| $5.655\times10^{-20}$ | $0.282$ | $0.0896$ | $0.0896$ | $0.0288$ | $0.0145$ | $0.867$ | $0.184$ |
+| $1.632\times10^{-19}$ | $0.2025$ | $0.0645$ | $0.0645$ | $0.0149$ | $0.0054$ | $0.915$ | $0.195$ |
 | $M_Z$ | $0.1179$ | $0.0375$ | $0.0375$ | $0.0050$ | $0.0011$ | $0.956$ | $0.203$ |
 
-The comparison with the measurement. The first row is at $Q=9.25\times10^{-19}$ kg m s$^{-1}$ because that is where the measurement sits: $Q^{2}=8.6\times10^{-37}$ (kg m s$^{-1}$)$^{2}$. There the measured value is
+The comparison with the measurement. The first row is at $Q=5.655\times10^{-20}$ because that is where the measurement sits: $Q^{2}=3.214\times10^{-39}$. There the measured value is
 
 $$
 \Gamma_1^{p-n}=0.192\pm0.004 ,
 $$
 
-against the predicted $0.184$. The difference of $0.008$ is the size of the higher-twist correction, of order $\mu_4^2/Q^2$ with $\mu_4^2$ a few hundredths of a (kg m s$^{-1}$)$^{2}$, which a leading-twist series does not contain; at the $Z$ the same correction is negligible but the data are less precise. The table shows why the truncation is not a precision statement at $8.6\times10^{-37}$ (kg m s$^{-1}$)$^{2}$: the three corrections are $0.090$, $0.029$ and $0.015$, and their successive ratios are $0.32$ and $0.50$ — growing, not shrinking like $\alpha_s$. A series whose terms stop falling is at the end of what it can say, and the fourth term is expected at about $0.01$, more than twice the measurement error. The same ratios at $M_Z$ are $0.13$ and $0.22$, so the series is far better behaved where the coupling is smaller. It is asymptotic, useful for three terms at the $Z$ and for fewer at low $Q^2$, which is the behaviour [the running article](asymptotic-freedom-and-the-running-of-the-strong-coupling.html) described for the coupling itself.
+against the predicted $0.184$. The difference of $0.008$ is the size of the higher-twist correction, of order $\mu_4^2/Q^2$ with $\mu_4^2$ a few hundredths of $Q^{2}$, which a leading-twist series does not contain; at the $Z$ the same correction is negligible but the data are less precise. The table shows why the truncation is not a precision statement at $3.214\times10^{-39}$: the three corrections are $0.090$, $0.029$ and $0.015$, and their successive ratios are $0.32$ and $0.50$ — growing, not shrinking like $\alpha_s$. A series whose terms stop falling is at the end of what it can say, and the fourth term is expected at about $0.01$, more than twice the measurement error. The same ratios at $M_Z$ are $0.13$ and $0.22$, so the series is far better behaved where the coupling is smaller. It is asymptotic, useful for three terms at the $Z$ and for fewer at low $Q^2$, which is the behaviour [the running article](asymptotic-freedom-and-the-running-of-the-strong-coupling.html) described for the coupling itself.
 
 Why this belongs here rather than in the parton-model article. Because it is a statement about the proton's *spin*, and the spin is the part of the bound-state problem that the decomposition above organises. It also makes the sharpest point in the article: a quantity defined by the bound state's internal structure, integrated over all $x$, is predicted by a perturbative coefficient with no model of the bound state at all. That is factorisation, and it is the reason the bound-state problem is tractable at all — not because the bound state is understood, but because its *moments* are not sensitive to the details.
 
@@ -291,14 +292,14 @@ What it does not supply, stated as a declaration. No triplet, so no quarks in th
 
 | Item | Status |
 |---|---|
-| $2m_u+m_d=1.6\times10^{-29}\ \mathrm{kg}$, $0.96\%$ of $m_p$ | Imported quark masses; arithmetic here |
+| $2m_u+m_d=2.938\times10^{-22}$, $0.96\%$ of $m_p$ | Imported quark masses; arithmetic here |
 | The constituent mass and its factor $156$ | Imported model; the factor computed here |
 | $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=\frac{\beta}{2g}G^2+\sum m_f\bar q_fq_f$ | Imported. The anomaly's framework reading is in the conformal-anomaly article |
 | $m_p=\langle p\vert\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}\vert p\rangle/(2m_p)$ | Imported |
-| $\sigma_{\pi N}\approx8.0\times10^{-29}\ \mathrm{kg}$, $\sigma_s\approx7.1\times10^{-29}\ \mathrm{kg}$ | Imported; the shares computed here |
+| $\sigma_{\pi N}\approx1.466\times10^{-21}$, $\sigma_s\approx1.301\times10^{-21}$ | Imported; the shares computed here |
 | $\Lambda=\mu e^{-2\pi/(b_0\alpha_s)}$ | Imported; the three values and the singularity table computed here |
 | $m_\pi^2f_\pi^2=-(m_u+m_d)\langle\bar qq\rangle$ | Imported; the numerical check in the pion article |
-| $m_N(m_\pi\to0)\approx1.57\times10^{-27}$ kg | Imported lattice extrapolation |
+| $m_N(m_\pi\to0)\approx2.878\times10^{-20}$ | Imported lattice extrapolation |
 | The lattice computation and its error budget | Imported; the framework hosts the formulation |
 | $\tfrac12=\tfrac12\delta\Sigma+L_q+J_g$ and the values | Imported measurements |
 | $g_A=1.2754$ and the axial charges | Imported |
@@ -311,13 +312,13 @@ What this article does not do. It does not compute a lattice correlator, does no
 
 ## Summary
 
-The proton's current quark masses total $1.6\times10^{-29}\ \mathrm{kg}$, $0.96\%$ of its $1.673\times10^{-27}\ \mathrm{kg}$. The constituent quark mass of $5.99\times10^{-28}\ \mathrm{kg}$ is $156$ times the up quark's, so $99.4\%$ of it is binding energy under another name. The mass is the matrix element of the trace of the energy–momentum tensor, and that trace is the beta function: $91\%$ of the mass is gluon field energy and anomaly, $9\%$ is the quark mass terms, and the gap between the $1\%$ of the masses and the $9\%$ of the matrix elements is the chiral condensate, with $\sigma_{\pi N}/(m_u+m_d)\approx6.4$.
+The proton's current quark masses total $2.938\times10^{-22}$, $0.96\%$ of its $3.067\times10^{-20}$. The constituent quark mass of $1.098\times10^{-20}$ is $156$ times the up quark's, so $99.4\%$ of it is binding energy under another name. The mass is the matrix element of the trace of the energy–momentum tensor, and that trace is the beta function: $91\%$ of the mass is gluon field energy and anomaly, $9\%$ is the quark mass terms, and the gap between the $1\%$ of the masses and the $9\%$ of the matrix elements is the chiral condensate, with $\sigma_{\pi N}/(m_u+m_d)\approx6.4$.
 
-The mass is $\Lambda$ up to a coefficient, and $\Lambda=\mu e^{-2\pi/(b_0\alpha_s)}$ has an essential singularity at $\alpha_s=0$. Three running pairs give $212$, $195$ and $2.98\times10^{-28}\ \mathrm{kg}$, which do not agree — because those couplings are two-loop values fed to a one-loop formula, and the exponent carries $1/\alpha_s$ — while the one-loop line returns $2.53\times10^{-28}\ \mathrm{kg}$ at all three scales. The coefficient needed to imitate the exponential with $\alpha_s^{10}$ grows from $1.7\times10^{4}$ to $9.3\times10^{6}$ as the coupling falls from $0.30$ to $0.10$. So no finite order can produce the mass, and the lattice is not a refinement of the perturbative programme but the only route that does not assume the answer is analytic.
+The mass is $\Lambda$ up to a coefficient, and $\Lambda=\mu e^{-2\pi/(b_0\alpha_s)}$ has an essential singularity at $\alpha_s=0$. Three running pairs give $6.927\times10^{-21}$, $6.372\times10^{-21}$ and $5.462\times10^{-21}$, which do not agree — because those couplings are two-loop values fed to a one-loop formula, and the exponent carries $1/\alpha_s$ — while the one-loop line returns $4.638\times10^{-21}$ at all three scales. The coefficient needed to imitate the exponential with $\alpha_s^{10}$ grows from $1.7\times10^{4}$ to $9.3\times10^{6}$ as the coupling falls from $0.30$ to $0.10$. So no finite order can produce the mass, and the lattice is not a refinement of the perturbative programme but the only route that does not assume the answer is analytic.
 
-In the chiral limit the pion becomes massless and the nucleon moves to $1.57\times10^{-27}$ kg, $6\%$ below its physical value — which, read through Feynman–Hellmann, is $\sigma_{\pi N}\approx1.1\times10^{-28}\ \mathrm{kg}$ rather than the $8.0\times10^{-29}\ \mathrm{kg}$ of the mass decomposition, and the gap between those two extractions is a live discrepancy rather than an arithmetic slip. Two methods predict the mass: the lattice to $1\%$ and the Skyrme soliton to $20$–$40\%$. The chiral extrapolation is the bridge the lattice crosses and not a third route, since $m_N$ is one of its own fitted constants; the constituent model closes only because it was defined to. The lattice reproduces $m_p$, $m_n$ and the $2.30\times10^{-30}\ \mathrm{kg}$ splitting with no parameter that is not measured independently.
+In the chiral limit the pion becomes massless and the nucleon moves to $2.878\times10^{-20}$, $6\%$ below its physical value — which, read through Feynman–Hellmann, is $\sigma_{\pi N}\approx2.016\times10^{-21}$ rather than the $1.466\times10^{-21}$ of the mass decomposition, and the gap between those two extractions is a live discrepancy rather than an arithmetic slip. Two methods predict the mass: the lattice to $1\%$ and the Skyrme soliton to $20$–$40\%$. The chiral extrapolation is the bridge the lattice crosses and not a third route, since $m_N$ is one of its own fitted constants; the constituent model closes only because it was defined to. The lattice reproduces $m_p$, $m_n$ and the $4.216\times10^{-23}$ splitting with no parameter that is not measured independently.
 
-The spin decomposes as $\tfrac12=\tfrac12(0.32)+0.09+0.25$: a third from quark spin, half from the gluon's total angular momentum, the rest from quark orbital motion, with $L_q$ a subtraction rather than a measurement. The Bjorken sum rule turns that structure into a perturbative number, $g_A/6=0.2126$ corrected by $0.090$, $0.029$ and $0.015$, giving $0.184$ against a measured $0.192\pm0.004$ at $Q^{2}=8.6\times10^{-37}$ (kg m s$^{-1}$)$^{2}$ — the difference being the higher-twist term the leading-twist series omits. A bound-state quantity predicted by a coefficient with no model of the bound state.
+The spin decomposes as $\tfrac12=\tfrac12(0.32)+0.09+0.25$: a third from quark spin, half from the gluon's total angular momentum, the rest from quark orbital motion, with $L_q$ a subtraction rather than a measurement. The Bjorken sum rule turns that structure into a perturbative number, $g_A/6=0.2126$ corrected by $0.090$, $0.029$ and $0.015$, giving $0.184$ against a measured $0.192\pm0.004$ at $Q^{2}=3.214\times10^{-39}$ — the difference being the higher-twist term the leading-twist series omits. A bound-state quantity predicted by a coefficient with no model of the bound state.
 
 The second grade of answer is achieved: a numerical algorithm with a controlled error and a structural decomposition of the mass. The third is not, and is not expected, because QCD at long distance has no small parameter.
 
@@ -328,25 +329,25 @@ The framework represents the proton, the condensate, the anomaly and the winding
 | Symbol | Meaning |
 |---|---|
 | $m_p$, $m_n$ | Proton and neutron masses |
-| $m_u$, $m_d$, $m_s$ | Current quark masses, $\overline{\mathrm{MS}}$ at $2\ \mathrm{GeV}$ |
+| $m_u$, $m_d$, $m_s$ | Current quark masses, $\overline{\mathrm{MS}}$ at $6.535\times10^{-20}$ |
 | $T_{\imath\jmath}$, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}$ | Energy–momentum tensor and its trace |
 | $\beta_{g_s}$, $b_0$ | Beta function and its one-loop coefficient, $11-\tfrac23N_f$; $b_0=9$ at three flavours |
 | $\alpha_s(\mu)$ | Strong coupling, always quoted with its scale |
 | $c=2\pi/b_0$ | Exponent coefficient of dimensional transmutation, $0.698$ at three flavours |
 | $\mu$ | Renormalisation scale |
 | $G_{a,\imath\jmath}$ | Gluon field strength |
-| $\Lambda_{N_f}$, $\Lambda_{\mathrm{QCD}}$ | The scale generated by dimensional transmutation; $2.53\times10^{-28}\ \mathrm{kg}$ at three flavours, and never quoted without its subscript |
-| $\sigma_{\pi N}$ | Light-quark sigma term, $\approx8.0\times10^{-29}\ \mathrm{kg}$ |
-| $\sigma_s$ | Strange sigma term, $\approx7.1\times10^{-29}\ \mathrm{kg}$ |
+| $\Lambda_{N_f}$, $\Lambda_{\mathrm{QCD}}$ | The scale generated by dimensional transmutation; $4.638\times10^{-21}$ at three flavours, and never quoted without its subscript |
+| $\sigma_{\pi N}$ | Light-quark sigma term, $\approx1.466\times10^{-21}$ |
+| $\sigma_s$ | Strange sigma term, $\approx1.301\times10^{-21}$ |
 | $m_\pi$, $f_\pi$ | Pion mass and decay constant |
 | $\langle\bar qq\rangle$ | Chiral condensate |
-| $B_0=-\langle\bar qq\rangle/f_\pi^2$ | Condensate scale, $4.96\times10^{-27}$ kg |
+| $B_0=-\langle\bar qq\rangle/f_\pi^2$ | Condensate scale, $9.092\times10^{-20}$ |
 | $\delta\Sigma$ | Quark spin fraction, $0.32$ |
 | $L_q$, $J_g$ | Quark orbital and gluon total angular momentum |
 | $g_A$ | Axial charge, $1.2754$ |
 | $\Gamma_1^{p-n}$ | First moment of $g_1^p-g_1^n$ |
 | $a$ | Lattice spacing |
-| $m_{\text{const}}$ | Constituent quark mass, $\approx5.99\times10^{-28}\ \mathrm{kg}$ |
+| $m_{\text{const}}$ | Constituent quark mass, $\approx1.098\times10^{-20}$ |
 | $N_c$ | The count of spatial lines, $3$ |
 | $\mu_4^2$ | Higher-twist matrix element of the Bjorken sum rule |
 

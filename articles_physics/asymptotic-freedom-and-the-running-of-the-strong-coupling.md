@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/asymptotic-freedom-and-the-running-of-the-strong-coupling_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -15,7 +16,7 @@ The claim. The strong coupling is not a constant, and its dependence on scale ha
 - The running is a straight line. At one loop $1/\alpha_s$ is linear in $\ln\mu$, with slope $b_0/2\pi$. Every number in this article follows from that line.
 - The coupling is traded for a scale. The classical theory has a dimensionless coupling and no scale; the quantum theory has a scale $\Lambda$ and no free dimensionless coupling. That trade is dimensional transmutation, and it is why QCD can predict dimensionless ratios absolutely and cannot predict its own overall scale.
 
-Why this article is not the renormalization-group article. The group article derives the beta function in its general form, treats the scalar quartic coupling beside the connection coupling, and finds the Wilson–Fisher and Banks–Zaks fixed points. This article does none of that. It quotes the fixed-point value once, in the section on the edge of the theory, and derives nothing there. It takes the coefficient as given, solves the equation, and follows the solution to the numbers — $\alpha_s(M_Z)=0.1179$, $\Lambda_5=87\ \mathrm{MeV}$, the coupling at every scale from $1.5\ \mathrm{GeV}$ to $10\ \mathrm{TeV}$ — and then states where the truncation stops being trustworthy. The division of labour is deliberate and the two articles should be read in that order.
+Why this article is not the renormalization-group article. The group article derives the beta function in its general form, treats the scalar quartic coupling beside the connection coupling, and finds the Wilson–Fisher and Banks–Zaks fixed points. This article does none of that. It quotes the fixed-point value once, in the section on the edge of the theory, and derives nothing there. It takes the coefficient as given, solves the equation, and follows the solution to the numbers — $\alpha_s(M_Z)=0.1179$, $\Lambda_5=2.84\times10^{-21}$, the coupling at every scale from $4.90\times10^{-20}$ to $3.27\times10^{-16}$ — and then states where the truncation stops being trustworthy. The division of labour is deliberate and the two articles should be read in that order.
 
 ## The Coefficient and Its Three Contributions
 
@@ -70,7 +71,7 @@ The physical picture, and what it is worth. A strong charge placed in the vacuum
 
 What the sign actually says. In the ultraviolet, $g_s\to0$ and the partonic description becomes exact. In the infrared, $g_s$ grows without bound in perturbation theory and the expansion dies. Both halves matter, and only the first is under control: asymptotic freedom is a statement about short distances that is *derived*, and confinement is a statement about long distances that is *not* derived from the same information, even though it is the natural continuation of the same sign. This article is about the derived half.
 
-The contrast with QED, in one number. For QED with one Dirac fermion $b_0=-\tfrac43$, so $1/\alpha$ *decreases* with energy: from $137.036$ at the electron mass to $128.1$ at $1\times10^{12}\ \mathrm{TeV}$. The two signs differ because the adjoint Casimir is absent in the abelian case, and that is a group-theoretic fact about the symmetry group, not about the algebra $\mathbb{B}$ or about the coordinates. The group article's table states all four cases side by side.
+The contrast with QED, in one number. For QED with one Dirac fermion $b_0=-\tfrac43$, so $1/\alpha$ *decreases* with energy: from $137.036$ at the electron mass to $128.1$ at $3.27\times10^{-5}$. The two signs differ because the adjoint Casimir is absent in the abelian case, and that is a group-theoretic fact about the symmetry group, not about the algebra $\mathbb{B}$ or about the coordinates. The group article's table states all four cases side by side.
 
 ## The Solution
 
@@ -92,10 +93,10 @@ $$
 
 and the two are the same function. The first is the one to quote when checking a number, because the arithmetic is linear; the second is the one to quote when explaining why the coupling is small at short distance.
 
-The slope, checked from the numbers. Within a fixed $N_f$ the solution must be exactly straight, and it is: between $5\ \mathrm{GeV}$ and $30\ \mathrm{GeV}$, where five flavours are active, the tabulated values below give
+The slope, checked from the numbers. Within a fixed $N_f$ the solution must be exactly straight, and it is: between $1.63\times10^{-19}$ and $9.80\times10^{-19}$, where five flavours are active, the tabulated values below give
 
 $$
-\frac{1/\alpha_s(30\ \mathrm{GeV})-1/\alpha_s(5\ \mathrm{GeV})}{\ln(30/5)}=\frac{7.125-4.939}{1.792}=1.220 ,
+\frac{1/\alpha_s(9.80\times10^{-19})-1/\alpha_s(1.63\times10^{-19})}{\ln 6}=\frac{7.125-4.939}{1.792}=1.220 ,
 $$
 
 against $b_0/2\pi=7.667/6.283=1.220$. The agreement is not a coincidence and not a check of QCD; it is a check that the table was computed from the equation it claims. The straight line is the whole of the one-loop content, and everything else in this article is an evaluation of it.
@@ -104,28 +105,28 @@ against $b_0/2\pi=7.667/6.283=1.220$. The agreement is not a coincidence and not
 
 ## The Strength at Every Scale
 
-A mass in this article is written in kilograms; a scale, a cutoff and $\Lambda$ are written in GeV, because those are energies and the corpus quotes energies in GeV.
+Every mass, scale and cutoff in this article is written as a Planck ratio.
 
-The table. Running down from $\alpha_s(M_Z)=0.1179$ with the flavour number changed at each threshold — $m_t=3.079\times10^{-25}\ \mathrm{kg}$, $m_b=7.453\times10^{-27}\ \mathrm{kg}$, $m_c=2.264\times10^{-27}\ \mathrm{kg}$ — and matching $\alpha_s$ continuously at each, which is the leading-order matching condition:
+The table. Running down from $\alpha_s(M_Z)=0.1179$ with the flavour number changed at each threshold — $m_t=5.64\times10^{-18}$, $m_b=1.37\times10^{-19}$, $m_c=4.15\times10^{-20}$ — and matching $\alpha_s$ continuously at each, which is the leading-order matching condition:
 
-| $Q$ (GeV) | $N_f$ | $1/\alpha_s$, one loop | $\alpha_s$, one loop | $\alpha_s$, two loops |
+| $Q$ | $N_f$ | $1/\alpha_s$, one loop | $\alpha_s$, one loop | $\alpha_s$, two loops |
 |---|---|---|---|---|
-| $1.5$ | $4$ | $3.361$ | $0.2975$ | $0.3403$ |
-| $2$ | $4$ | $3.743$ | $0.2672$ | $0.2959$ |
-| $3$ | $4$ | $4.280$ | $0.2336$ | $0.2507$ |
-| $5$ | $5$ | $4.939$ | $0.2025$ | $0.2120$ |
-| $10$ | $5$ | $5.785$ | $0.1729$ | $0.1776$ |
-| $30$ | $5$ | $7.125$ | $0.1403$ | $0.1417$ |
-| $91.19$ | $5$ | $8.482$ | $0.1179$ | $0.1179$ |
-| $200$ | $6$ | $9.425$ | $0.1061$ | $0.1057$ |
-| $1000$ | $6$ | $11.218$ | $0.0891$ | $0.0884$ |
-| $10000$ | $6$ | $13.783$ | $0.0726$ | $0.0718$ |
+| $4.90\times10^{-20}$ | $4$ | $3.361$ | $0.2975$ | $0.3403$ |
+| $6.54\times10^{-20}$ | $4$ | $3.743$ | $0.2672$ | $0.2959$ |
+| $9.80\times10^{-20}$ | $4$ | $4.280$ | $0.2336$ | $0.2507$ |
+| $1.63\times10^{-19}$ | $5$ | $4.939$ | $0.2025$ | $0.2120$ |
+| $3.27\times10^{-19}$ | $5$ | $5.785$ | $0.1729$ | $0.1776$ |
+| $9.80\times10^{-19}$ | $5$ | $7.125$ | $0.1403$ | $0.1417$ |
+| $2.98\times10^{-18}$ | $5$ | $8.482$ | $0.1179$ | $0.1179$ |
+| $6.54\times10^{-18}$ | $6$ | $9.425$ | $0.1061$ | $0.1057$ |
+| $3.27\times10^{-17}$ | $6$ | $11.218$ | $0.0891$ | $0.0884$ |
+| $3.27\times10^{-16}$ | $6$ | $13.783$ | $0.0726$ | $0.0718$ |
 
-What the table shows and what it does not. It shows the coupling falling by a factor of four between $1.5\ \mathrm{GeV}$ and $10\ \mathrm{TeV}$, and it shows the one- and two-loop columns converging as the scale rises: the difference is ten per cent at $2\ \mathrm{GeV}$ and one per cent at $30\ \mathrm{GeV}$. What it does not show is an observable. $\alpha_s$ is a parameter of a renormalisation scheme, not a number that any detector reads; the section *Where Perturbation Theory Dies* returns to this.
+What the table shows and what it does not. It shows the coupling falling by a factor of four between $4.90\times10^{-20}$ and $3.27\times10^{-16}$, and it shows the one- and two-loop columns converging as the scale rises: the difference is ten per cent at $6.54\times10^{-20}$ and one per cent at $9.80\times10^{-19}$. What it does not show is an observable. $\alpha_s$ is a parameter of a renormalisation scheme, not a number that any detector reads; the section *Where Perturbation Theory Dies* returns to this.
 
-The measured values. The world average at the $Z$ pole is $\alpha_s(M_Z)=0.1179\pm0.0009$, and the same coupling extracted at other scales agrees with it once the running is applied, to within the truncation error discussed below: about $0.30$ at $2\ \mathrm{GeV}$, $0.331\pm0.013$ at the $\tau$ mass, and $0.089$ at $1\ \mathrm{TeV}$ from the one-loop line. The agreement across three orders of magnitude, from $\tau$ decays to the $Z$ pole to jet production at the LHC, is the strongest quantitative evidence that the coefficient is what the group theory says it is. That it is *evidence* rather than *proof* matters: a different coefficient would have produced a different set of numbers, but the numbers are fitted at one scale and predicted at all others, which is the structure of the test.
+The measured values. The world average at the $Z$ pole is $\alpha_s(M_Z)=0.1179\pm0.0009$, and the same coupling extracted at other scales agrees with it once the running is applied, to within the truncation error discussed below: about $0.30$ at $6.54\times10^{-20}$, $0.331\pm0.013$ at the $\tau$ mass, and $0.089$ at $3.27\times10^{-16}$ from the one-loop line. The agreement across three orders of magnitude, from $\tau$ decays to the $Z$ pole to jet production at the LHC, is the strongest quantitative evidence that the coefficient is what the group theory says it is. That it is *evidence* rather than *proof* matters: a different coefficient would have produced a different set of numbers, but the numbers are fitted at one scale and predicted at all others, which is the structure of the test.
 
-**Why the thresholds are not optional.** Using $N_f=3$ at all scales instead of four at $2\ \mathrm{GeV}$ gives $0.332$ rather than $0.267$, an error of a quarter. The reason is that $b_0$ sits in the exponent-like denominator: a change of $\tfrac23$ in a coefficient of $8$ is eight per cent of it, and it multiplies the whole logarithm, so eight per cent of the coefficient becomes a quarter of the answer. A heavy quark that is kinematically absent must be removed from the running, and the removal is not a detail.
+**Why the thresholds are not optional.** Using $N_f=3$ at all scales instead of four at $6.54\times10^{-20}$ gives $0.332$ rather than $0.267$, an error of a quarter. The reason is that $b_0$ sits in the exponent-like denominator: a change of $\tfrac23$ in a coefficient of $8$ is eight per cent of it, and it multiplies the whole logarithm, so eight per cent of the coefficient becomes a quarter of the answer. A heavy quark that is kinematically absent must be removed from the running, and the removal is not a detail.
 
 ## Lambda and Dimensional Transmutation
 
@@ -141,11 +142,11 @@ $$
 \alpha_s(\mu)=\frac{2\pi}{b_0\ln(\mu/\Lambda)} .
 $$
 
-**The formula is scale-invariant by construction, and that was checked.** Evaluating $\Lambda$ at different scales *with the flavour number held fixed* gives the same number to four digits: $87.4\ \mathrm{MeV}$ from $\mu=91.19$ and from $\mu=50\ \mathrm{GeV}$, both with five flavours, and $42.4\ \mathrm{MeV}$ from $\mu=200\ \mathrm{GeV}$ once the top is counted and $b_0=7$. The invariance is per flavour number and does not survive a threshold — the third scale is a different $\Lambda$, not the same one re-expressed, which is why every $\Lambda$ below carries a subscript. The check is trivial algebra — $\ln\Lambda=\ln\mu_0-2\pi/(b_0\alpha_s(\mu_0))$ and the right side is $\mu$-independent because that is exactly what the running equation says — but it is the property that makes $\Lambda$ a parameter at all, and it is worth seeing.
+**The formula is scale-invariant by construction, and that was checked.** Evaluating $\Lambda$ at different scales *with the flavour number held fixed* gives the same number to four digits: $2.86\times10^{-21}$ from $\mu=2.98\times10^{-18}$ and from $\mu=1.63\times10^{-18}$, both with five flavours, and $1.39\times10^{-21}$ from $\mu=6.54\times10^{-18}$ once the top is counted and $b_0=7$. The invariance is per flavour number and does not survive a threshold — the third scale is a different $\Lambda$, not the same one re-expressed, which is why every $\Lambda$ below carries a subscript. The check is trivial algebra — $\ln\Lambda=\ln\mu_0-2\pi/(b_0\alpha_s(\mu_0))$ and the right side is $\mu$-independent because that is exactly what the running equation says — but it is the property that makes $\Lambda$ a parameter at all, and it is worth seeing.
 
 The numbers.
 
-| $N_f$ | $\Lambda$ (MeV) | Where it is defined |
+| $N_f$ | $\Lambda$ | Where it is defined |
 |---|---|---|
 | $6$ | $42$ | Above the top mass |
 | $5$ | $87$ | Between $m_b$ and $m_t$ |
@@ -156,11 +157,11 @@ The four values differ because $\Lambda$ is not one number but one number per fl
 
 The parameter count, stated once. Classical QCD: $g_s$, dimensionless, plus the six quark masses. Quantum QCD: $\Lambda$, dimensionful, plus the six quark masses. The dimensionful parameter and the dimensionless one have swapped; the total count is unchanged, and the theory has lost the ability to be rescaled. That loss is what makes QCD predictive: with no dimensionless free parameter, every dimensionless ratio — the squared ratio of the proton mass to the string tension, $\frac{2\pi m_p^{2}c^{3}}{\sigma h}$, where $\sigma$ is the string tension, the ratio of the $\rho$ mass to the proton mass, the whole hadron spectrum in units of one of them — is a prediction of the theory rather than a fit.
 
-Where the scale comes from, and the honest answer. Nothing in QCD fixes the value of $\Lambda$. It is $87\ \mathrm{MeV}$ because the world is that way; a universe with a different $\Lambda$ would be a different world with the same equations. The number must come from outside — from whatever theory lies above the Planck scale, or from nothing at all — and this corpus has no candidate. That is not a defect of the derivation; it is the correct statement of what a dimensionally transmuted theory can and cannot say.
+Where the scale comes from, and the honest answer. Nothing in QCD fixes the value of $\Lambda$. It is $2.84\times10^{-21}$ because the world is that way; a universe with a different $\Lambda$ would be a different world with the same equations. The number must come from outside — from whatever theory lies above the Planck scale, or from nothing at all — and this corpus has no candidate. That is not a defect of the derivation; it is the correct statement of what a dimensionally transmuted theory can and cannot say.
 
 ## What Lambda Is Not
 
-It is not a mass. $\Lambda$ is defined by the truncation of a series, and it moves when the truncation changes. At one loop with five flavours it is $87\ \mathrm{MeV}$; at two loops the position of the pole in the solution moves by a factor of a few; in a different scheme it moves by a calculable constant. The number $87\ \mathrm{MeV}$ should never be quoted as the mass of anything. The proton mass is $936\ \mathrm{MeV}$ and is a different kind of object: it is a property of a solution, not of a subtraction.
+It is not a mass. $\Lambda$ is defined by the truncation of a series, and it moves when the truncation changes. At one loop with five flavours it is $2.84\times10^{-21}$; at two loops the position of the pole in the solution moves by a factor of a few; in a different scheme it moves by a calculable constant. The number $2.84\times10^{-21}$ should never be quoted as the mass of anything. The proton mass is $3.06\times10^{-20}$ and is a different kind of object: it is a property of a solution, not of a subtraction.
 
 It is not scheme-independent. For a change of scheme the relation is $\Lambda'=\Lambda\,e^{c/2b_0}$ with $c$ a scheme-dependent constant that is computable order by order, so $\Lambda$ is not an observable. What *is* scheme-independent is the first two coefficients of the beta function: $b_0$ and $b_1$ are the same in every mass-independent scheme, and the third coefficient is the first that depends on the scheme. This is why the article quotes $b_0$ without apology and quotes $\Lambda$ with a subscript.
 
@@ -171,25 +172,25 @@ $$
 =-59 ,
 $$
 
-so the uncertainty $\delta\alpha_s(M_Z)=0.0009$ becomes $\delta\Lambda/\Lambda=5.3$ per cent, about $\pm5\ \mathrm{MeV}$ on $87$. A one per cent error in the coupling at the $Z$ pole is a five per cent error in the only scale of the strong interaction, and that amplification is the reason $\alpha_s(M_Z)$ is measured as hard as it is.
+so the uncertainty $\delta\alpha_s(M_Z)=0.0009$ becomes $\delta\Lambda/\Lambda=5.3$ per cent, about $\pm1.63\times10^{-22}$ on $2.84\times10^{-21}$. A one per cent error in the coupling at the $Z$ pole is a five per cent error in the only scale of the strong interaction, and that amplification is the reason $\alpha_s(M_Z)$ is measured as hard as it is.
 
-**It is not the vacuum energy, though it sits in the same place.** The natural size of the QCD vacuum energy density is $\Lambda_3^4\approx5\times10^{40}\ \mathrm{TeV}$ m$^{-3}$ for $\Lambda_3=142\ \mathrm{MeV}$, and a factor of seven smaller if $\Lambda_5$ is used instead — the estimate is an order of magnitude, but it needs a subscript like every other $\Lambda$ in this article. That is $1.6\times10^{43}$ times the observed dark-energy density of $2.5\times10^{-38}\ \mathrm{eV}^{4}$. The two numbers are computed from the same theory and differ by forty-three orders of magnitude; the discrepancy is the cosmological constant problem, and this article names it and does not solve it.
+**It is not the vacuum energy, though it sits in the same place.** The natural size of the QCD vacuum energy density is $\Lambda_3^4\approx1.09\times10^{-79}$ for $\Lambda_3=4.64\times10^{-21}$, and a factor of seven smaller if $\Lambda_5$ is used instead — the estimate is an order of magnitude, but it needs a subscript like every other $\Lambda$ in this article. That is $1.6\times10^{43}$ times the observed dark-energy density of $2.85\times10^{-152}$. The two numbers are computed from the same theory and differ by forty-three orders of magnitude; the discrepancy is the cosmological constant problem, and this article names it and does not solve it.
 
 ## Where Perturbation Theory Dies
 
-The expansion parameter. The one-loop correction to any quantity is weighted by $\alpha_s b_0/2\pi$, which is $0.14$ at $M_Z$ and $0.35$ at $2\ \mathrm{GeV}$. The series is asymptotic: each order is smaller than the last until the terms start to grow again, and the smallest term is reached at an order of about $2\pi/(b_0\alpha_s)$, which is $7$ at $M_Z$ and $3$ at $2\ \mathrm{GeV}$.
+The expansion parameter. The one-loop correction to any quantity is weighted by $\alpha_s b_0/2\pi$, which is $0.14$ at $M_Z$ and $0.35$ at $6.54\times10^{-20}$. The series is asymptotic: each order is smaller than the last until the terms start to grow again, and the smallest term is reached at an order of about $2\pi/(b_0\alpha_s)$, which is $7$ at $M_Z$ and $3$ at $6.54\times10^{-20}$.
 
-The failure, measured. Comparing the two columns of the table is the measurement. At $1.5$ and at $2\ \mathrm{GeV}$ the one-loop value is short of the two-loop value by thirteen and ten per cent, and the three-loop value moves again. The pattern at $2\ \mathrm{GeV}$ is
+The failure, measured. Comparing the two columns of the table is the measurement. At $1.5$ and at $6.54\times10^{-20}$ the one-loop value is short of the two-loop value by thirteen and ten per cent, and the three-loop value moves again. The pattern at $6.54\times10^{-20}$ is
 
-| Order | $\alpha_s(2\ \mathrm{GeV})$ |
+| Order | $\alpha_s(6.54\times10^{-20})$ |
 |---|---|
 | One loop | $0.267$ |
 | Two loops | $0.296$ |
 | Measured | $\approx0.30$ |
 
-The two-loop value lands within two per cent of the measured one and the one-loop value misses by eleven. That is a good outcome and it must be read correctly: it says the series is converging at $2\ \mathrm{GeV}$, not that two loops are exact.
+The two-loop value lands within two per cent of the measured one and the one-loop value misses by eleven. That is a good outcome and it must be read correctly: it says the series is converging at $6.54\times10^{-20}$, not that two loops are exact.
 
-The scale at which the expansion dies. Setting $\alpha_s=1$ in the solution with three flavours gives $\mu=285\ \mathrm{MeV}$; with five flavours, $198\ \mathrm{MeV}$. Below about $300\ \mathrm{MeV}$ the coupling is of order one, every term of the series is as large as the last, and the perturbative description of the vacuum has nothing to say. The calculated value of $\alpha_s$ at $1\ \mathrm{GeV}$ is $0.357$, which is already large enough that a two-loop number there should be quoted with a warning.
+The scale at which the expansion dies. Setting $\alpha_s=1$ in the solution with three flavours gives $\mu=9.31\times10^{-21}$; with five flavours, $6.47\times10^{-21}$. Below about $9.80\times10^{-21}$ the coupling is of order one, every term of the series is as large as the last, and the perturbative description of the vacuum has nothing to say. The calculated value of $\alpha_s$ at $3.27\times10^{-20}$ is $0.357$, which is already large enough that a two-loop number there should be quoted with a warning.
 
 What replaces it, and what does not. Below that scale the relevant description is the lattice, where the coupling is defined at a finite lattice spacing and the continuum limit is taken; the hadron spectrum is computed there to per cent accuracy. What is *not* available is a derivation of confinement from the beta function. The running was derived; the area law was not. [The Parton Model and Deep Inelastic Scattering](the-parton-model-and-deep-inelastic-scattering.html) starts from the partonic description that asymptotic freedom licenses, and [Jets, the QCD Cross Section and the Infrared Structure](jets-the-qcd-cross-section-and-the-infrared-structure.html) returns to the infrared from the other side.
 
@@ -207,17 +208,17 @@ $$
 
 a fixed point small enough for perturbation theory to be meaningful. For $N_f$ between about $8$ and $16$ the theory is believed to be conformal in the infrared — the *conformal window* — and the fixed point moves to stronger coupling as $N_f$ falls, until perturbation theory loses control and the window's lower edge is a lattice question.
 
-Why this matters for the real theory. The Standard Model has six flavours, all of which are active above the top mass, and $b_0=7$ there. The theory is therefore far from the edge, and the large margin is what allows perturbation theory to be useful over four orders of magnitude in energy. A world with sixteen light flavours would have been a qualitatively different place: the coupling would have run slowly, $b_0$ would have been $\tfrac13$, and the confinement scale would have sat exponentially further below the ultraviolet — the formula gives of order $1\times10^{-59}\ \mathrm{eV}$ — rather than the factor of $10^{3}$ that separates $\Lambda_5$ from $M_Z$.
+Why this matters for the real theory. The Standard Model has six flavours, all of which are active above the top mass, and $b_0=7$ there. The theory is therefore far from the edge, and the large margin is what allows perturbation theory to be useful over four orders of magnitude in energy. A world with sixteen light flavours would have been a qualitatively different place: the coupling would have run slowly, $b_0$ would have been $\tfrac13$, and the confinement scale would have sat exponentially further below the ultraviolet — the formula gives of order $3.27\times10^{-88}$ — rather than the factor of $10^{3}$ that separates $\Lambda_5$ from $M_Z$.
 
-The abelian contrast, in the same language. QED has $b_0=-\tfrac43$ and no adjoint contribution, so there is no window and no fixed point at one loop: $1/\alpha$ falls steadily and would reach zero at $m_{e}\exp(3\pi/2\alpha)$, about $1.4\times10^{274}\ \mathrm{TeV}$. That scale is called the Landau pole and is far beyond any physics that is meant to be described by QED; the point of quoting it is the order of magnitude, not the number. The sign of the beta function decides whether a theory has an ultraviolet problem or an infrared one, and QCD has the second.
+The abelian contrast, in the same language. QED has $b_0=-\tfrac43$ and no adjoint contribution, so there is no window and no fixed point at one loop: $1/\alpha$ falls steadily and would reach zero at $m_{e}\exp(3\pi/2\alpha)$, about $4.58\times10^{257}$. That scale is called the Landau pole and is far beyond any physics that is meant to be described by QED; the point of quoting it is the order of magnitude, not the number. The sign of the beta function decides whether a theory has an ultraviolet problem or an infrared one, and QCD has the second.
 
 ## Two Routes to One Number
 
 The test, stated as a computation. The running is a one-parameter family, so any two scales determine each other. If the parameter is right, running up from a low-scale determination must reproduce the high-scale one. This was done in both directions.
 
-Downward. From $\alpha_s(M_Z)=0.1179$, with the thresholds at $m_b$ and $m_c$, the one-loop line gives $\alpha_s(2\ \mathrm{GeV})=0.2672$. The measured value there is about $0.30$, so the one-loop prediction is eleven per cent low.
+Downward. From $\alpha_s(M_Z)=0.1179$, with the thresholds at $m_b$ and $m_c$, the one-loop line gives $\alpha_s(6.54\times10^{-20})=0.2672$. The measured value there is about $0.30$, so the one-loop prediction is eleven per cent low.
 
-Upward. From $\alpha_s(2\ \mathrm{GeV})=0.30$, running up through four flavours to $m_b$ and five to the $Z$ pole gives
+Upward. From $\alpha_s(6.54\times10^{-20})=0.30$, running up through four flavours to $m_b$ and five to the $Z$ pole gives
 
 $$
 \frac{1}{\alpha_s(M_Z)}=\frac{1}{0.30}+1.326\ln\frac{4.18}{2}+1.220\ln\frac{91.19}{4.18}=3.333+0.977+3.761=8.072 ,
@@ -225,7 +226,7 @@ $$
 
 so $\alpha_s(M_Z)=0.1239$ against the measured $0.1179$ — five per cent high.
 
-What the two numbers mean together. The two routes miss in *opposite* directions in $\alpha_s$ — eleven per cent low at $2\ \mathrm{GeV}$, five per cent high at $M_Z$ — and that pattern is the mark of one defect rather than two: the one-loop line is too shallow between the two scales. In $1/\alpha_s$ the miss is the same absolute $0.41$ at both ends. The size of it is the size of the truncation error at $2\ \mathrm{GeV}$, not a discrepancy between two measurements. Upward, the error is diluted by the logarithm: an eleven per cent error at $2\ \mathrm{GeV}$ becomes five per cent at $M_Z$, because the same absolute error in $1/\alpha_s$ is a smaller fraction of a larger $1/\alpha_s$. That dilution is why a low-scale determination is worth having and why it must be quoted with its scale.
+What the two numbers mean together. The two routes miss in *opposite* directions in $\alpha_s$ — eleven per cent low at $6.54\times10^{-20}$, five per cent high at $M_Z$ — and that pattern is the mark of one defect rather than two: the one-loop line is too shallow between the two scales. In $1/\alpha_s$ the miss is the same absolute $0.41$ at both ends. The size of it is the size of the truncation error at $6.54\times10^{-20}$, not a discrepancy between two measurements. Upward, the error is diluted by the logarithm: an eleven per cent error at $6.54\times10^{-20}$ becomes five per cent at $M_Z$, because the same absolute error in $1/\alpha_s$ is a smaller fraction of a larger $1/\alpha_s$. That dilution is why a low-scale determination is worth having and why it must be quoted with its scale.
 
 **The consistency statement, in one line.** Two determinations of $\alpha_s$ at different scales, run to a common scale and compared, test the coefficient; two determinations at the same scale, compared, test the measurements. This article has done the first and has not done the second, and the reason is that the second requires cross sections.
 
@@ -243,7 +244,7 @@ $$
 m_p=\frac{1}{2m_p}\langle p|\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}|p\rangle .
 $$
 
-The number, and what it denies. Lattice QCD puts the quark-mass contribution to the nucleon mass at a few per cent of $m_p=1.673\times10^{-27}\ \mathrm{kg}$ — of order $1\%$ for the $u$ and $d$ current masses alone, nearer $5\%$ once the pion–nucleon sigma term is used — with the rest in the energy of the strong field and in the conformal anomaly, which are two distinct lines of the same decomposition. The proton is not made of quark masses; it is made of the energy of the strong field that binds them, and the coefficient that governs the anomalous part of that energy is $b_0$. This is why the proton mass is of order $\Lambda$ and not of order the quark masses, and why the ratio $m_pc^2/\Lambda_3=938/142=6.6$ of two energies is a number the lattice computes rather than a coincidence.
+The number, and what it denies. Lattice QCD puts the quark-mass contribution to the nucleon mass at a few per cent of $m_p=3.07\times10^{-20}$ — of order $1\%$ for the $u$ and $d$ current masses alone, nearer $5\%$ once the pion–nucleon sigma term is used — with the rest in the energy of the strong field and in the conformal anomaly, which are two distinct lines of the same decomposition. The proton is not made of quark masses; it is made of the energy of the strong field that binds them, and the coefficient that governs the anomalous part of that energy is $b_0$. This is why the proton mass is of order $\Lambda$ and not of order the quark masses, and why the ratio $m_pc^2/\Lambda_3=938/142=6.6$ of two energies is a number the lattice computes rather than a coincidence.
 
 Why this belongs in this article and not the next two. The running and the mass gap are two readings of one coefficient. [The parton article](the-parton-model-and-deep-inelastic-scattering.html) takes the partonic description that asymptotic freedom licenses and computes structure functions in it, and [the jets article](jets-the-qcd-cross-section-and-the-infrared-structure.html) computes the cross sections. This one closes by noting that the same coefficient which makes the partons free at short distance is the one that makes the proton heavy at long distance.
 
@@ -277,15 +278,15 @@ The ledger.
 
 The strong coupling runs, and one coefficient decides how. $b_0=11-\tfrac23N_f$ is positive for every $N_f\le16$, it is the sum of $+11$ from the gluon and ghost loops and $-\tfrac23$ per quark flavour, and its positivity is asymptotic freedom. The two ways of counting the quark term — $-\tfrac23\sum_{\text{Weyl}}T(r)$ and $-\tfrac43T_RN_f$ — agree exactly, and both were written out.
 
-At one loop $1/\alpha_s$ is a straight line in $\ln\mu$ with slope $b_0/2\pi$, verified from the article's own table at $1.220$ against $1.220$. Every number follows from that line: $\alpha_s$ falls from $0.2975$ at $1.5\ \mathrm{GeV}$ to $0.0726$ at $10\ \mathrm{TeV}$, with the flavour number changed at each quark threshold, and the one- and two-loop values converge from ten per cent apart at $2\ \mathrm{GeV}$ to one per cent at $30\ \mathrm{GeV}$.
+At one loop $1/\alpha_s$ is a straight line in $\ln\mu$ with slope $b_0/2\pi$, verified from the article's own table at $1.220$ against $1.220$. Every number follows from that line: $\alpha_s$ falls from $0.2975$ at $4.90\times10^{-20}$ to $0.0726$ at $3.27\times10^{-16}$, with the flavour number changed at each quark threshold, and the one- and two-loop values converge from ten per cent apart at $6.54\times10^{-20}$ to one per cent at $9.80\times10^{-19}$.
 
-The coupling is traded for a scale. $\Lambda_5=87\ \mathrm{MeV}$, $\Lambda_4=119\ \mathrm{MeV}$, $\Lambda_3=142\ \mathrm{MeV}$, $\Lambda_6=42\ \mathrm{MeV}$, computed from the same coupling at different flavour numbers; $\Lambda$ is scale-invariant by construction at fixed $N_f$, which was checked to four digits. It is not a mass, not scheme-independent, and not well determined: $\delta\alpha_s=0.0009$ becomes $\delta\Lambda/\Lambda=5.3$ per cent.
+The coupling is traded for a scale. $\Lambda_5=2.84\times10^{-21}$, $\Lambda_4=3.89\times10^{-21}$, $\Lambda_3=4.64\times10^{-21}$, $\Lambda_6=1.37\times10^{-21}$, computed from the same coupling at different flavour numbers; $\Lambda$ is scale-invariant by construction at fixed $N_f$, which was checked to four digits. It is not a mass, not scheme-independent, and not well determined: $\delta\alpha_s=0.0009$ becomes $\delta\Lambda/\Lambda=5.3$ per cent.
 
-The expansion dies below about $300\ \mathrm{MeV}$, where $\alpha_s=1$. At $2\ \mathrm{GeV}$ the one-loop value is $0.267$, the two-loop value $0.296$, the measured value about $0.30$ — the series is converging there and the honest reading is convergence, not exactness.
+The expansion dies below about $9.80\times10^{-21}$, where $\alpha_s=1$. At $6.54\times10^{-20}$ the one-loop value is $0.267$, the two-loop value $0.296$, the measured value about $0.30$ — the series is converging there and the honest reading is convergence, not exactness.
 
 The theory has an edge at $N_f=16.5$ and a conformal window below it; the Standard Model sits far inside, with $b_0=7$ at six flavours, and that margin is why perturbation theory works over four orders of magnitude. QED sits on the other side of the same sign with a Landau pole, and the difference is the adjoint Casimir.
 
-Two readings of the one coefficient close the article: the same $b_0$ that makes the partons free at short distance gives the proton its mass at long distance, through the conformal anomaly, with $m_p=1.673\times10^{-27}\ \mathrm{kg}$ of which a few per cent comes from the quark masses and the rest from the strong field's energy.
+Two readings of the one coefficient close the article: the same $b_0$ that makes the partons free at short distance gives the proton its mass at long distance, through the conformal anomaly, with $m_p=3.07\times10^{-20}$ of which a few per cent comes from the quark masses and the rest from the strong field's energy.
 
 The framework supplies the sign rule and the group factors and nothing else. The beta function is imported, the regulator is imported, and the value of $\Lambda$ is supplied by nothing at all.
 
@@ -302,11 +303,11 @@ The framework supplies the sign rule and the group factors and nothing else. The
 | $N_f$ | Number of active quark flavours at the scale $\mu$ |
 | $\mu$ | Renormalisation scale; $Q$ the kinematic scale of a process |
 | $\Lambda$ | The strong-interaction scale, $\Lambda_{N_f}$ for $N_f$ flavours |
-| $m_t$, $m_b$, $m_c$ | Flavour thresholds $3.079\times10^{-25}$, $7.453\times10^{-27}$, $2.264\times10^{-27}\ \mathrm{kg}$ |
+| $m_t$, $m_b$, $m_c$ | Flavour thresholds $5.64\times10^{-18}$, $1.37\times10^{-19}$, $4.15\times10^{-20}$ |
 | $\alpha_s^*$ | Fixed-point coupling of the conformal window |
 | $g_s$ | The coupling itself, $\alpha_s=g_s^2/4\pi$; the beta function is written for $g_s$ |
 | $N_c=3$ | The count of spatial lines; enters $b_0$ only through $C_A=N_c$ and the normalisation $T_R=\tfrac12$ |
-| $m_p$ | Proton mass, $1.673\times10^{-27}\ \mathrm{kg}$, the matrix element of the conformal anomaly |
+| $m_p$ | Proton mass, $3.07\times10^{-20}$, the matrix element of the conformal anomaly |
 | $\sigma$ | String tension; $\frac{2\pi m_p^{2}c^{3}}{\sigma h}$ is the pure number the theory predicts, and it is written squared because the root of the tension is a half power of the base units |
 | $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}$ | Trace of the energy–momentum tensor, proportional to $G_{a,\imath\jmath}G_{a,\imath\jmath}$ with coefficient $b_0$ |
 | $G_{a,\imath\jmath}$ | Gluon field strength, $a=1,\dots,8$; the operator of the conformal anomaly |
@@ -320,7 +321,7 @@ The framework supplies the sign rule and the group factors and nothing else. The
 - [The Gluon: An Octet Inside the Carrier's Group](the-gluon-an-octet-outside-the-biquaternion-algebra.html). The adjoint representation and the embedded $\mathrm{SU}(3)$ elements.
 - [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html). The dimension bound behind the ledger's first row.
 - [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). Where $\alpha_s$ sits among the parameters, and at which scale.
-- [Lattice Connection Theory and the Biquaternion Path Integral](lattice-connection-theory-and-the-biquaternion-path-integral.html). The description that takes over below $300\ \mathrm{MeV}$.
+- [Lattice Connection Theory and the Biquaternion Path Integral](lattice-connection-theory-and-the-biquaternion-path-integral.html). The description that takes over below $9.80\times10^{-21}$.
 - [The Parton Model and Deep Inelastic Scattering](the-parton-model-and-deep-inelastic-scattering.html). The article that uses the asymptotically free description, and the structure functions it computes.
 - [Jets, the QCD Cross Section and the Infrared Structure](jets-the-qcd-cross-section-and-the-infrared-structure.html). Where the cross sections the parton model needs are computed, and where the infrared end of the running is met again.
 - [Confinement and the Loss of Partonic Information in Biquaternionic Form](confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html). The area law that this article says the beta function does not give.

@@ -3,13 +3,14 @@
 ----> <a href="../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** At fixed kinetic energy $v\propto1/\sqrt m$: $1$ eV gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$. The corner's availability is a property of the process, not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$.
+**Claim.** At fixed kinetic energy $v\propto1/\sqrt m$: $3.27\times10^{-29}$ gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$. The corner's availability is a property of the process, not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$.
 
 $$
 \boxed{\;v=\sqrt{\frac{2T}{mc^{2}}},
 \qquad
-\frac{(v)_e}{(v)_t}=\sqrt{\frac{m_t}{m_e}}=582\ \text{at}\ T=1\ \mathrm{eV}.\;}
+\frac{(v)_e}{(v)_t}=\sqrt{\frac{m_t}{m_e}}=582\ \text{at}\ T=3.27\times10^{-29}.\;}
 $$
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Load-Bearing Ideas
 
@@ -21,17 +22,17 @@ $$
 
 so the speed falls as the inverse square root of the mass. The layer supplies $m$; the process supplies $T$.
 
-### 2. The table at $1$ eV
+### 2. The table at $T=3.27\times10^{-29}$
 
 | carrier | $mc^{2}$ | $v$ |
 |---|---|---|
-| $e$ | $0.511$ MeV | $1.98\times10^{-3}$ |
-| $u$ | $2.16$ MeV | $9.62\times10^{-4}$ |
-| $\mu$ | $105.7$ MeV | $1.38\times10^{-4}$ |
-| $c$ | $1.27$ GeV | $3.97\times10^{-5}$ |
-| $\tau$ | $1.777$ GeV | $3.35\times10^{-5}$ |
-| $b$ | $4.18$ GeV | $2.19\times10^{-5}$ |
-| $t$ | $172.8$ GeV | $3.40\times10^{-6}$ |
+| $e$ | $1.67\times10^{-23}$ | $1.98\times10^{-3}$ |
+| $u$ | $7.06\times10^{-23}$ | $9.62\times10^{-4}$ |
+| $\mu$ | $3.45\times10^{-21}$ | $1.38\times10^{-4}$ |
+| $c$ | $4.15\times10^{-20}$ | $3.97\times10^{-5}$ |
+| $\tau$ | $5.81\times10^{-20}$ | $3.35\times10^{-5}$ |
+| $b$ | $1.37\times10^{-19}$ | $2.19\times10^{-5}$ |
+| $t$ | $5.65\times10^{-18}$ | $3.40\times10^{-6}$ |
 
 The spread is five orders of magnitude, and every entry is a property of the pair (process, carrier).
 
@@ -39,7 +40,7 @@ The spread is five orders of magnitude, and every entry is a property of the pai
 
 $$
 \frac{1.98\times10^{-3}}{3.40\times10^{-6}}=582
-=\sqrt{\frac{172.8\ \mathrm{GeV}}{0.511\ \mathrm{MeV}}},
+=\sqrt{\frac{5.65\times10^{-18}}{1.67\times10^{-23}}},
 \qquad
 582^{2}=3.38\times10^{5}.
 $$
@@ -56,7 +57,7 @@ A massless carrier has $v=1$ at every energy: there is no frame in which it is s
 
 ### 6. The scalar is outside too
 
-The scalar's mass would give $v=4.0\times10^{-6}$ at $1$ eV, but its non-relativistic limit is one component and has no spin to reduce. The corner's content for it is the kinetic tower alone, so it is not one of the nine.
+The scalar's mass would give $v=4.0\times10^{-6}$ at $3.27\times10^{-29}$, but its non-relativistic limit is one component and has no spin to reduce. The corner's content for it is the kinetic tower alone, so it is not one of the nine.
 
 ### 7. The ratio is a square root, and the corner is half a time dilation
 
@@ -83,14 +84,14 @@ to expand about.
 ## Five-Sentence Summary
 
 1. At fixed kinetic energy the corner's coordinate scales as $m^{-1/2}$.
-2. One electronvolt gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top.
+2. A kinetic energy of $3.27\times10^{-29}$ gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top.
 3. Their ratio is $582$, the square root of the mass ratio $3.38\times10^{5}$.
 4. At fixed momentum the power changes to one and the ratio changes with it.
 5. So the availability of the corner belongs to the process, and the free layer is the only place that can be said without a binding energy.
 
 ## One-Sentence Version
 
-At fixed kinetic energy the non-relativistic coordinate falls as $m^{-1/2}$, so one electronvolt separates the electron and the top by a factor $582$, and the corner's availability is a property of the process rather than of the carrier.
+At fixed kinetic energy the non-relativistic coordinate falls as $m^{-1/2}$, so a kinetic energy of $3.27\times10^{-29}$ separates the electron and the top by a factor $582$, and the corner's availability is a property of the process rather than of the carrier.
 
 ## What This Simplification Omits
 

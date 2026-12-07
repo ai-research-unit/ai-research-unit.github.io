@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -9,7 +10,7 @@
 layer's carriers can obey the corner, and does the answer belong to the carrier or to the process that puts it in
 motion?
 
-**The claim.** At a fixed kinetic energy, $v\propto1/\sqrt m$: $1$ eV gives $2.0\times10^{-3}$ for the electron and
+**The claim.** At a fixed kinetic energy, $v\propto1/\sqrt m$: $3.27\times10^{-29}$ gives $2.0\times10^{-3}$ for the electron and
 $3.4\times10^{-6}$ for the top, a factor $582$. The corner's availability is a property of the process and not of
 the carrier, and the free layer is the only place this can be said without a binding energy setting $v$.
 
@@ -19,7 +20,7 @@ $$
 \boxed{\;v=\sqrt{\frac{2T}{mc^{2}}}\ \text{at fixed}\ T
 \quad\Longrightarrow\quad
 \frac{(v)_e}{(v)_t}=\sqrt{\frac{m_t}{m_e}}=582
-\quad\text{at}\ T=1\ \mathrm{eV}.\;}
+\quad\text{at}\ T=3.27\times10^{-29}.\;}
 $$
 
 **The four parts.** (1) The corner is $v\to0$; the coordinate is the carrier's speed, and the speed is set by the
@@ -28,7 +29,7 @@ it prints is the pair $2.0\times10^{-3}$ and $3.4\times10^{-6}$ and their ratio 
 carrier-independent expansion parameter: the same carrier obeys the corner in one process and not in another.
 
 **Standing.** The nine charged-fermion masses are the parameters; the three neutrinos are massless. The kinetic
-energy is $T=1$ eV unless stated. The ratio $582$ is $\sqrt{m_t/m_e}$ with $m_t=172.76$ GeV and $m_e=0.511$ MeV,
+energy is $T=3.27\times10^{-29}$ unless stated. The ratio $582$ is $\sqrt{m_t/m_e}$ with $m_t=5.65\times10^{-18}$ and $m_e=1.67\times10^{-23}$,
 and its square is $3.38\times10^{5}$.
 
 ## The Applications
@@ -41,26 +42,26 @@ $$
 v=\sqrt{\frac{2T}{mc^{2}}},
 $$
 
-so the speed falls as the inverse square root of the mass. At $T=1$ eV:
+so the speed falls as the inverse square root of the mass. At $T=3.27\times10^{-29}$:
 
 | carrier | $mc^{2}$ | $v$ | $v^{2}/4$ |
 |---|---|---|---|
-| $u$ | $2.16$ MeV | $9.62\times10^{-4}$ | $2.3\times10^{-7}$ |
-| $d$ | $4.67$ MeV | $6.54\times10^{-4}$ | $1.1\times10^{-7}$ |
-| $s$ | $93.4$ MeV | $1.46\times10^{-4}$ | $5.3\times10^{-9}$ |
-| $c$ | $1.27$ GeV | $3.97\times10^{-5}$ | $3.9\times10^{-10}$ |
-| $b$ | $4.18$ GeV | $2.19\times10^{-5}$ | $1.2\times10^{-10}$ |
-| $e$ | $0.511$ MeV | $1.98\times10^{-3}$ | $9.8\times10^{-7}$ |
-| $\mu$ | $105.7$ MeV | $1.38\times10^{-4}$ | $4.7\times10^{-9}$ |
-| $\tau$ | $1.777$ GeV | $3.35\times10^{-5}$ | $2.8\times10^{-10}$ |
-| $t$ | $172.8$ GeV | $3.40\times10^{-6}$ | $2.9\times10^{-12}$ |
+| $u$ | $7.06\times10^{-23}$ | $9.62\times10^{-4}$ | $2.3\times10^{-7}$ |
+| $d$ | $1.53\times10^{-22}$ | $6.54\times10^{-4}$ | $1.1\times10^{-7}$ |
+| $s$ | $3.05\times10^{-21}$ | $1.46\times10^{-4}$ | $5.3\times10^{-9}$ |
+| $c$ | $4.15\times10^{-20}$ | $3.97\times10^{-5}$ | $3.9\times10^{-10}$ |
+| $b$ | $1.37\times10^{-19}$ | $2.19\times10^{-5}$ | $1.2\times10^{-10}$ |
+| $e$ | $1.67\times10^{-23}$ | $1.98\times10^{-3}$ | $9.8\times10^{-7}$ |
+| $\mu$ | $3.45\times10^{-21}$ | $1.38\times10^{-4}$ | $4.7\times10^{-9}$ |
+| $\tau$ | $5.81\times10^{-20}$ | $3.35\times10^{-5}$ | $2.8\times10^{-10}$ |
+| $t$ | $5.65\times10^{-18}$ | $3.40\times10^{-6}$ | $2.9\times10^{-12}$ |
 
 The spread is five orders of magnitude in $v$ and eleven in $v^{2}/4$, from the lightest to the heaviest.
 
 **The ratio.** The largest and smallest entries differ by
 
 $$
-\frac{1.98\times10^{-3}}{3.40\times10^{-6}}=582=\sqrt{\frac{172.8\ \mathrm{GeV}}{0.511\ \mathrm{MeV}}}.
+\frac{1.98\times10^{-3}}{3.40\times10^{-6}}=582=\sqrt{\frac{5.65\times10^{-18}}{1.67\times10^{-23}}}.
 $$
 
 The ratio is a square root of a mass ratio, and the mass ratio is $3.38\times10^{5}$ — one of the few numbers the
@@ -119,7 +120,7 @@ twelve for this reason, and the corner's domain is nine carriers and not twelve.
 not the mass. The corner is obeyed by each copy with the same $v$, so colour multiplies the count of carriers and
 not the ratio.
 
-**The scalar.** The Higgs field's mass $m_h=125.25$ GeV would give $v=4.0\times10^{-6}$ at $1$ eV, but the
+**The scalar.** The Higgs field's mass $m_h=4.09\times10^{-18}$ would give $v=4.0\times10^{-6}$ at $3.27\times10^{-29}$, but the
 scalar's non-relativistic limit has no spin structure, so the corner's content for it is the kinetic tower alone.
 The article lists it for completeness and not as one of the nine.
 
@@ -132,7 +133,7 @@ visible.
 neutrinos and the nine massless vectors are the cases.
 
 **The heavy case.** $m\to\infty$ at fixed $T$ sends $v\to0$. The corner becomes exact, and its first correction
-$v^{2}/4$ becomes negligible. The top at $1$ eV is the layer's best non-relativistic carrier, and it is also the one
+$v^{2}/4$ becomes negligible. The top at $3.27\times10^{-29}$ is the layer's best non-relativistic carrier, and it is also the one
 whose lifetime is shortest — a fact the free layer cannot see, because there is no decay.
 
 **The fixed-momentum case.** The power changes from $1/2$ to $1$, and the ratio changes from $582$ to
@@ -173,7 +174,7 @@ already has.
 **The fixed-momentum case.** At fixed momentum the relation is $v=p/(mc)$, linear in $1/m$, and the ratio between
 the electron and the top becomes the mass ratio itself. So the same pair of carriers gives $582$ or
 $3.4\times10^{5}$ depending on which quantity is held fixed. The corner's availability is a property of the
-*process*: "at $1$ eV" and "at $1$ eV$/c$" are different preparations, and they give different answers.
+*process*: "at $3.27\times10^{-29}$ as an energy" and "at $3.27\times10^{-29}$ as a momentum" are different preparations, and they give different answers.
 
 **The massless case.** For a neutrino $m=0$ and $v=c$ for every $T$, so $\gamma-1$ diverges and the corner is not
 merely inaccurate but unavailable. The trajectory has no rest frame to expand about, which is the trajectory-level
@@ -186,16 +187,16 @@ roster is only the menu from which a preparation is chosen.
 ## Checks
 
 1. The formula. $v=\sqrt{2T/(mc^{2})}$ at fixed $T$, so $v\propto m^{-1/2}$.
-2. The electron. $\sqrt{2(1)/(0.511\times10^{6})}=1.98\times10^{-3}$.
-3. The top. $\sqrt{2(1)/(172.8\times10^{9})}=3.40\times10^{-6}$.
+2. The electron. $\sqrt{2(3.27\times10^{-29})/(1.67\times10^{-23})}=1.98\times10^{-3}$.
+3. The top. $\sqrt{2(3.27\times10^{-29})/(5.65\times10^{-18})}=3.40\times10^{-6}$.
 4. The ratio. $1.98\times10^{-3}/3.40\times10^{-6}=582$, and $582^{2}=3.39\times10^{5}\approx m_t/m_e$.
 5. The neutrino. $m=0$ gives $v=1$ for every $T$; the corner is unavailable, not merely inaccurate.
-6. The fixed-momentum case. $v=pc/(mc^{2})$ at $pc=1$ eV gives $1.96\times10^{-6}$ for the electron and
+6. The fixed-momentum case. $v=pc/(mc^{2})$ at $pc=3.27\times10^{-29}$ gives $1.96\times10^{-6}$ for the electron and
    $5.8\times10^{-12}$ for the top, a ratio $3.38\times10^{5}$ — the mass ratio, as it must be.
 
 ## Summary
 
-At a fixed kinetic energy the corner's coordinate scales as $m^{-1/2}$. One electronvolt gives $2.0\times10^{-3}$ for
+At a fixed kinetic energy the corner's coordinate scales as $m^{-1/2}$. A kinetic energy of $3.27\times10^{-29}$ gives $2.0\times10^{-3}$ for
 the electron and $3.4\times10^{-6}$ for the top, and the ratio is $582$, the square root of the mass ratio.
 
 The scaling law depends on what the process holds fixed, and the layer supplies only the mass. So the corner's
@@ -212,7 +213,7 @@ at all.
 | $T$ | the kinetic energy held fixed |
 | $v$ | the corner's coordinate |
 | $m_f$ | one of the nine charged-fermion masses |
-| $582$ | $\sqrt{m_t/m_e}$, the electron-to-top ratio at $1$ eV |
+| $582$ | $\sqrt{m_t/m_e}$, the electron-to-top ratio at $3.27\times10^{-29}$ |
 | $3.38\times10^{5}$ | $m_t/m_e$, the same ratio at fixed momentum |
 | $m_h$ | the scalar mass, outside the nine |
 | $T$ | the kinetic energy, the process's input |

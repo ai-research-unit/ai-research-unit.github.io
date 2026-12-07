@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/wong-s-equation-as-the-thomas-half-s-non-abelian-twin_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -30,7 +31,7 @@ $$
 $$
 
 **Standing.** $C_F=\tfrac43$ and $C_A=3$ are imported; the Thomas half is the $\tfrac12$ that the spin–orbit
-correction carries after the kinematic subtraction; $\alpha_s(2\ \mathrm{GeV})=0.2672$. The colour charge $Q^a$ has
+correction carries after the kinematic subtraction; $\alpha_s(6.54\times10^{-20})=0.2672$. The colour charge $Q^a$ has
 eight components.
 
 ## The Force on a Trajectory from the Guidance Equation
@@ -68,8 +69,8 @@ colour precession's coefficient is the full $g_s$.
 can be moved to the other. A calculation that puts the Thomas half into the colour potential, or the colour factor into
 the spin–orbit, gets a number that is wrong by a factor of order two in either direction.
 
-**The numeric consequence.** At $g_s=1.5$ and $B=0.5\ \mathrm{GeV}^2$: $\omega_{\text{colour}}=0.75$ GeV, while a
-spin's frequency at $m=1.5$ GeV is $g_sB/(2m)=0.25$ GeV. The ratio is $2m$, and the mass is what makes the spin's
+**The numeric consequence.** At $g_s=1.5$ and $B=5.34\times10^{-40}$: $\omega_{\text{colour}}=2.45\times10^{-20}$, while a
+spin's frequency at $m=4.90\times10^{-20}$ is $g_sB/(2m)=8.17\times10^{-21}$. The ratio is $3$, and the mass is what makes the spin's
 precession slow and the colour's fast.
 
 ## The Solutions
@@ -90,8 +91,8 @@ structure.
 
 **The precession's frequency.** The colour charge obeys $dQ^a/d\tau=-g_sf^{abc}u^\mu A^b_\mu Q^c$, which for a charge
 moving through a constant colour field is a rotation with frequency $\omega_{\text{colour}}=g_sB$. At $g_s=1.5$ and a
-field strength of order $T^2=0.04\ \mathrm{GeV}^2$ the frequency is $1.5\times0.2=0.3$ GeV, so the charge rotates once
-in $2\pi/0.3=21\ \mathrm{GeV}^{-1}=4.1$ fm.
+field strength of order $T^2=4.27\times10^{-41}$ the frequency is $1.5\times6.54\times10^{-21}=9.80\times10^{-21}$, so the charge rotates once
+in $1.0\times10^{20}$.
 
 **The spin's frequency.** The spin precesses with $\omega_{\text{spin}}=g_sB(g-2)/(4m)+g_sB/(2m)$, and the second piece
 is the Thomas half: the kinematic rotation that the accelerated frame adds. For a light quark the two pieces are
@@ -105,7 +106,7 @@ colour's: it rotates in eight dimensions while the spin rotates in three.
 ## The One-Loop Coefficient
 
 **The half at one loop.** The Thomas half's $\tfrac12$ is kinematic and exact; what the loop corrects is the $g$ in
-front of the spin term, and the correction is $C_F\alpha_s/\pi$. At $2$ GeV that is $0.05$, so the spin frequency's
+front of the spin term, and the correction is $C_F\alpha_s/\pi$. At $6.54\times10^{-20}$ that is $0.05$, so the spin frequency's
 intrinsic piece moves by five per cent while the Thomas half does not move at all.
 
 **Why the difference matters.** A quantity that is half kinematic and half dynamical has an error that is half the
@@ -120,8 +121,8 @@ what makes Wong's equation readable, and the loop's five per cent is the evidenc
 ## The Applications
 
 **Precession in a medium.** A colour charge crossing a gluon field of strength $B$ rotates with
-$\omega_{\text{colour}}=g_sB$; at $g_s=1.5$ and $B\sim T^2=0.04\ \mathrm{GeV}^2$ the rotation is $0.3$ GeV, one turn in
-$4.1$ fm. That is the scale on which a jet's colour orientation is scrambled by the medium, and it is the non-abelian
+$\omega_{\text{colour}}=g_sB$; at $g_s=1.5$ and $B\sim T^2=4.27\times10^{-41}$ the rotation is $9.80\times10^{-21}$, one turn in
+$1.0\times10^{20}$. That is the scale on which a jet's colour orientation is scrambled by the medium, and it is the non-abelian
 part of the energy loss's story.
 
 **What the application measures.** The spin's precession and the colour's are different rotations: the first is a
@@ -148,12 +149,12 @@ the twin exactly.
 
 ## Checks
 
-1. **The colour frequency.** $\omega_{\text{colour}}=g_sB=1.5\times0.5=0.75$ GeV.
-2. **The spin frequency.** $\omega_{\text{spin}}=g_sB/(2m)=0.75/3=0.25$ GeV at $m=1.5$ GeV.
-3. **Their ratio.** $0.75/0.25=3=2m$ in GeV units.
+1. **The colour frequency.** $\omega_{\text{colour}}=g_sB=2.45\times10^{-20}$.
+2. **The spin frequency.** $\omega_{\text{spin}}=g_sB/(2m)=8.17\times10^{-21}$ at $m=4.90\times10^{-20}$.
+3. **Their ratio.** $2.45\times10^{-20}/8.17\times10^{-21}=3$, which grows with the mass.
 4. **The coefficient ratio.** $C_A/C_F=3/\tfrac43=\tfrac94=2.25$.
 5. **The charge's conservation.** $\sum_aQ^aQ^a$ is conserved because $\sum_{a,b,c}f^{abc}Q^aQ^b=0$ by antisymmetry.
-6. **The abelian limit.** At $f^{abc}=0$ the precession frequency is zero while the spin frequency stays $0.25$ GeV.
+6. **The abelian limit.** At $f^{abc}=0$ the precession frequency is zero while the spin frequency stays $8.17\times10^{-21}$.
 
 ## Summary
 
@@ -162,7 +163,7 @@ precessing vector, without the kinematic $\tfrac12$ that the spin carries and wi
 precession slow.
 
 The $\tfrac12$ belongs to the spin, the $C_A/C_F$ ratio to the colour, and the attribution cannot be swapped. At
-hadronic values the colour precession is $0.75$ GeV against the spin's $0.25$ GeV, and the ratio is the mass.
+hadronic values the colour precession is $2.45\times10^{-20}$ against the spin's $8.17\times10^{-21}$, and the ratio is the mass.
 
 The corner refuses the transfer of the Thomas half, refuses the identification of the two frequencies, and refuses a
 smooth abelian limit. The twin is structural, and the structure's two numbers are separately booked.

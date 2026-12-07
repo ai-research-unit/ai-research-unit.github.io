@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -100,7 +101,7 @@ energy with the volume. A massive mode changes it, and the change is the mass co
 
 **The KMS condition.** The thermal state is the state whose correlators are periodic in imaginary time, and the period
 is $h/(k_BT)$. The condition is the definition's, and it is what the finite-temperature propagators satisfy. At
-$T=2.725\ \mathrm{K}$ the period is $h/(k_BT)=1.76\times10^{-11}\ \mathrm{s}$.
+$T=7.673\times10^{-33}$ the period is $h/(k_BT)=1.30\times10^{32}$.
 [The KMS Condition](the-kms-condition-and-the-biquaternion-framework.html) states the general form.
 
 ## The Photon Gas
@@ -112,7 +113,7 @@ $$
 =\frac{8\pi^{5}}{15}\frac{(k_BT)^{4}}{h^{3}c^{3}}
 =aT^{4},
 \qquad
-a=7.5657\times10^{-16}\ \mathrm{J\,m^{-3}K^{-4}} .
+a=1.632\times10^{2} .
 $$
 
 The coefficient is $\pi^{2}/15$ written with $h$: the $8\pi^{5}/15$ is $\pi^{2}/15$ times $(2\pi)^{3}$, the factor that
@@ -126,7 +127,7 @@ trace of the stress tensor's spatial part, and it is the same tracelessness the 
 
 $$
 n_\gamma=\frac{16\pi\zeta(3)}{h^{3}c^{3}}(k_BT)^{3}
-=2.029\times10^{7}\left(\frac{T}{\mathrm K}\right)^{3}\ \mathrm{m^{-3}} .
+=1.349\times10^{-96}\left(\frac{T}{2.816\times10^{-33}}\right)^{3} .
 $$
 
 The number is not conserved — the photon is its own antiparticle and the chemical potential is zero — so the number is a
@@ -134,21 +135,21 @@ function of $T$ and not an independent variable.
 
 **The entropy.** From $S=k_B(\log Z+E/k_BT)$ and $p=\varepsilon/3$,
 $s_\gamma=(\varepsilon_\gamma+p_\gamma)/T=4\varepsilon_\gamma/(3T)=4aT^{3}/3$. It scales as $T^{3}$ while the energy
-scales as $T^{4}$, so their ratio is $\varepsilon_\gamma/s_\gamma=3T/4$; at $2.725\ \mathrm{K}$ that is $2.04\ \mathrm{K}$
-in energy units, or $2.82\times10^{-23}\ \mathrm{J}$ per unit entropy.
+scales as $T^{4}$, so their ratio is $\varepsilon_\gamma/s_\gamma=3T/4$; at $7.673\times10^{-33}$ that is $5.744\times10^{-33}$
+in energy units, or $5.751\times10^{-33}$ per unit entropy.
 
-**The present universe, in numbers.** At $T=2.725\ \mathrm{K}$,
+**The present universe, in numbers.** At $T=7.673\times10^{-33}$,
 
 | quantity | value |
 |---|---|
-| $n_\gamma$ | $4.11\times10^{8}\ \mathrm{m^{-3}}$ |
-| $\varepsilon_\gamma$ | $4.17\times10^{-14}\ \mathrm{J\,m^{-3}}=0.260\ \mathrm{eV\,cm^{-3}}$ |
-| $p_\gamma$ | $1.39\times10^{-14}\ \mathrm{Pa}$ |
-| $s_\gamma$ | $2.04\times10^{-14}\ \mathrm{J\,m^{-3}K^{-1}}=1.48\times10^{9}\,k_B\,\mathrm{m^{-3}}$ |
-| $\rho_\gamma=\varepsilon_\gamma/c^{2}$ | $4.64\times10^{-31}\ \mathrm{kg\,m^{-3}}$ |
+| $n_\gamma$ | $2.733\times10^{-95}$ |
+| $\varepsilon_\gamma$ | $5.655\times10^{-127}$ |
+| $p_\gamma$ | $1.885\times10^{-127}$ |
+| $s_\gamma$ | $9.825\times10^{-95}$ |
+| $\rho_\gamma=\varepsilon_\gamma/c^{2}$ | $5.656\times10^{-127}$ |
 
-The mass density is the smallest entry in the table and the one most often quoted: a cubic metre of the microwave
-background weighs $4.64\times10^{-31}\ \mathrm{kg}$, which is $2.8\times10^{-4}$ of a proton mass.
+The mass density is the smallest entry in the table and the one most often quoted: one Planck volume of the microwave
+background weighs $8.505\times10^{-24}$, which is $2.8\times10^{-4}$ of a proton mass.
 
 **Why the photon gas is the category's.** The two polarisations are the two physical modes of the promotion, and the
 count is the same count as Gupta–Bleuler's. The gas is the thermal read of the promoted photon. The longitudinal and
@@ -185,9 +186,9 @@ $p=\varepsilon/3$. The $\frac78$ is the fermionic analogue of the photon's $1$, 
 $1-2^{-3}=\frac78$ in the energy series.
 
 **The threshold.** Below $k_BT\sim m_ec^{2}$ the pairs annihilate and the density is Boltzmann-suppressed by
-$e^{-mc^{2}/k_BT}$. The pair threshold is $2m_ec^{2}=1.022\ \mathrm{MeV}$, which is
-$1.19\times10^{10}\ \mathrm{K}$ if the whole energy is thermal; the suppression begins one factor of two earlier,
-at $k_BT=m_ec^{2}$, that is $T=5.93\times10^{9}\ \mathrm{K}$, because the high-energy tail supplies the second half.
+$e^{-mc^{2}/k_BT}$. The pair threshold is $2m_ec^{2}=3.340\times10^{-23}$, which is
+$3.351\times10^{-23}$ if the whole energy is thermal; the suppression begins one factor of two earlier,
+at $k_BT=m_ec^{2}$, that is $T=1.670\times10^{-23}$, because the high-energy tail supplies the second half.
 The two numbers differ by the factor two in $2m_ec^{2}$, and both are quoted because the literature uses both.
 
 **The mass correction, with a number.** Expanding the integrand in $m^{2}/p^{2}$ gives
@@ -202,7 +203,7 @@ so at $k_BT=2m_ec^{2}$ the density is low by $0.192/4=4.8$ per cent relative to 
 is the leading term of a series in $(m/k_BT)^{2}$, and it is the same series that softens the equation of state.
 
 **The freeze-out.** The pairs disappear when the annihilation rate falls below the expansion rate, at
-$k_BT\sim m_ec^{2}/20\approx25\ \mathrm{keV}$. At that temperature the Boltzmann factor is $e^{-20}=2.06\times10^{-9}$,
+$k_BT\sim m_ec^{2}/20\approx8.169\times10^{-25}$. At that temperature the Boltzmann factor is $e^{-20}=2.06\times10^{-9}$,
 so the residual pair abundance is of order one part in $10^{9}$ of the photon number. The observed electron excess is
 of the same order, but it is set by the baryon asymmetry and not by this freeze-out; the agreement is an order, not an
 identity.
@@ -233,10 +234,10 @@ Below $k_BT\ll m_ec^{2}$ the pairs are gone and $g_*=2$; the transition is not a
 the two fermion lines, and it is complete by $k_BT\sim m_ec^{2}/10$.
 
 **Why one temperature.** In equilibrium the two gases exchange energy through pair annihilation and Compton
-scattering, and the rates are fast compared with the expansion. At $k_BT=1\ \mathrm{MeV}$ the photon number density is
-$n_\gamma=2.029\times10^{7}\times(1.16\times10^{10})^{3}=3.2\times10^{37}\ \mathrm{m^{-3}}$, the annihilation cross
-section times $c$ is $\pi r_e^{2}c=7.5\times10^{-21}\ \mathrm{m^{3}s^{-1}}$, and the rate $n\langle\sigma v\rangle$ is
-of order $10^{17}\ \mathrm{s^{-1}}$ against an expansion rate of order $1\ \mathrm{s^{-1}}$. The ratio is more
+scattering, and the rates are fast compared with the expansion. At $k_BT=3.268\times10^{-23}$ the photon number density is
+$n_\gamma=1.349\times10^{-96}\times(1.16\times10^{10})^{3}=2.1\times10^{-66}$, the annihilation cross
+section times $c$ is $\pi r_e^{2}c=8.35\times10^{125}$, and the rate $n\langle\sigma v\rangle$ is
+of order $1.35\times10^{-26}$ against an expansion rate of order $1.35\times10^{-43}$. The ratio is more
 than fifteen orders of magnitude, which is what "in equilibrium" means here.
 
 **The decoupling.** The pair plasma decouples when the annihilation rate falls below the expansion rate, and after
@@ -310,16 +311,16 @@ $g_*=5.5$ and the photon's two polarisations are one part in $5.5$ of the total.
 
 1. The trace. $Z=\mathrm{Tr}\,e^{-H/k_BT}$ over the Fock space; the modes factorise.
 2. The occupations. Bose–Einstein and Fermi–Dirac, with $\mu=0$ for the photon.
-3. The photon density. $aT^{4}$ with $a=7.566\times10^{-16}\ \mathrm{J\,m^{-3}K^{-4}}$.
+3. The photon density. $aT^{4}$ with $a=1.632\times10^{2}$.
 4. The photon pressure. $\varepsilon/3$ from $\partial\omega/\partial V=-\omega/(3V)$.
-5. The photon number. $2.029\times10^{7}(T/\mathrm K)^{3}\ \mathrm{m^{-3}}$.
-6. The present numbers. $T=2.725\ \mathrm{K}$ gives $n=4.11\times10^{8}\ \mathrm{m^{-3}}$ and $\varepsilon=4.17\times10^{-14}\ \mathrm{J\,m^{-3}}$.
-7. The present mass density. $\varepsilon/c^{2}=4.64\times10^{-31}\ \mathrm{kg\,m^{-3}}$.
+5. The photon number. $1.349\times10^{-96}(T/2.816\times10^{-33})^{3}$.
+6. The present numbers. $T=7.673\times10^{-33}$ gives $n=2.733\times10^{-95}$ and $\varepsilon=5.655\times10^{-127}$.
+7. The present mass density. $\varepsilon/c^{2}=5.656\times10^{-127}$.
 8. The pair's $\mu$. Zero by neutrality, because $n(\mu)$ is strictly increasing.
 9. The pair's number. $\frac34$ of the photon's per species; $12\pi\zeta(3)$ against $16\pi\zeta(3)$.
 10. The pair's energy. $\frac78$ of the photon's per species; $\frac74$ in total, so $1.75\,aT^{4}$.
-11. The threshold. $2m_ec^{2}=1.022\ \mathrm{MeV}$; $1.19\times10^{10}\ \mathrm{K}$, with suppression from $5.93\times10^{9}\ \mathrm{K}$.
-12. The freeze-out. $k_BT\sim25\ \mathrm{keV}$; $e^{-20}=2.06\times10^{-9}$.
+11. The threshold. $2m_ec^{2}=3.340\times10^{-23}$; $3.351\times10^{-23}$, with suppression from $1.670\times10^{-23}$.
+12. The freeze-out. $k_BT\sim8.169\times10^{-25}$; $e^{-20}=2.06\times10^{-9}$.
 13. The mixture. $g_*=2+\frac78\times4=5.5$; $\varepsilon=2.75\,aT^{4}$.
 14. The residue. $\alpha^{2}(k_BT)^{4}/m^{4}$; $5.3\times10^{-5}$ relative at $k_BT=m_ec^{2}$.
 

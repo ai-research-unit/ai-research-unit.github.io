@@ -5,13 +5,14 @@
 
 **Claim.** Above $M_{\mathrm{VR}}$ the one coupling of the model runs with coefficient $b_0=\tfrac{34}{3}=11.333$ — positive, so the primordial phase is asymptotically free and the coupling falls as the scale rises, from $\alpha_4(M_X)=0.058$ to $\alpha_4(M_P)=0.0135$ — and this is the first place in the corpus where the same coupling is integrated upward instead of fixed from below.
 
-**In plain terms.** A force's strength is not a constant: it depends on the energy of the probe, and the one-loop coefficient $b_0$ says which way it drifts — positive $b_0$ means it weakens as the energy rises. That behaviour is *asymptotic freedom*, and it is what QCD's strong force does. This article computes $b_0$ for the model's high-energy phase, gets $b_0=\tfrac{34}{3}>0$, and runs the one coupling from $0.058$ at $2.3\times10^{5}\ \mathrm{GeV}$ to $0.0135$ at the Planck scale. One number is borrowed from measured data — the starting strength — and everything else is arithmetic. The $17\ \mathrm{GeV}$ pole that the same formula hits when continued downward is where the formula stops being about this theory, not a prediction.
+**In plain terms.** A force's strength is not a constant: it depends on the energy of the probe, and the one-loop coefficient $b_0$ says which way it drifts — positive $b_0$ means it weakens as the energy rises. That behaviour is *asymptotic freedom*, and it is what QCD's strong force does. This article computes $b_0$ for the model's high-energy phase, gets $b_0=\tfrac{34}{3}>0$, and runs the one coupling from $0.058$ at $7.52\times10^{-15}$ to $0.0135$ at the Planck scale. One number is borrowed from measured data — the starting strength — and everything else is arithmetic. The $5.56\times10^{-19}$ pole that the same formula hits when continued downward is where the formula stops being about this theory, not a prediction.
 
 **There is no strong force above $M_{\mathrm{VR}}$.** The only force there is the primordial $\mathrm{SU}(4)$ one, and *strong* in this article names the *size* of that coupling at the matching scale, never a sector. $\mathrm{SU}(3)$ is a stabiliser of the vacuum that forms at $M_{\mathrm{VR}}$, so it exists below and not above.
 
 **The words, once.** *Connection* is gauge boson; *the content* is the field list; a *Weyl field* is one two-component chiral fermion, two of which make a Dirac fermion; the *restructuring* is the transition to the Standard Model; a *Dynkin index* is the group-theory number that weighs how much a field screens; the *matching scale* $M_X$ is where the model's coupling is set equal to the measured strong coupling.
 
 **What this assumes, in three lines.** The model gauges one group above $M_{\mathrm{VR}}$ — the energy where the primordial phase ends and the Standard Model begins — with one connection and one coupling $g_4$; above it the group is $\mathrm{SU}(4)$ and the content is fifteen gauge bosons, eight Weyl fields and one Hermitian scalar, so there is a single number to run. $g_4$ is that coupling, $\alpha_4=g_4^{2}/4\pi$ the same number as a fine-structure constant (equal to $\alpha_s$ where the two are matched), $b_0$ the one-loop coefficient in $\mu\,d\alpha_4/d\mu=-(b_0/2\pi)\alpha_4^{2}$, $M_X$ the leptoquark scale at which $g_4$ is fixed from data. One number is imported, $\alpha_4(M_X)$; everything else is computed. The matching and the bound behind $M_X$ are *The One Coupling That Returns the Standard Model* and *The Threshold Scales*, and the fermion index summed here is *The Eight Weyl Fields Above $M_{\mathrm{VR}}$*.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Load-Bearing Ideas
 
@@ -23,19 +24,19 @@ $$
 \beta_{g_4}=\mu\frac{dg_4}{d\mu}=-\frac{g_4^3}{16\pi^2}b_0,\qquad\text{equivalently}\qquad \mu\frac{d\alpha_4}{d\mu}=-\frac{b_0}{2\pi}\alpha_4^2,
 $$
 
-the same convention QCD's article uses, so $\tfrac{34}{3}$ can be set beside $11-\tfrac23N_f$ without a conversion. The value is imported: $g_4^2=4\pi\alpha_s(M_X)$ with $\alpha_s(M_X)$ obtained by running the measured $\alpha_s(M_Z)=0.1179$ up through the Standard Model's content — that running uses the strong sector's own coefficient and not $\mathrm{SU}(4)$'s, so the identification is a matching statement, that the two theories are the same at $M_X$. The corpus imposes it at $M_X$ while a strict matching is at $M_{\mathrm{VR}}$, and between the two scales the inverse couplings separate by $\Delta(1/\alpha)=\frac{\tfrac{34}{3}-7}{2\pi}\ln(M_X/M_{\mathrm{VR}})=0.690\ln(M_X/M_{\mathrm{VR}})$: at the corpus's own pair ($M_X=2.33\times10^5\ \mathrm{GeV}$, $M_{\mathrm{VR}}=2.5\times10^5\ \mathrm{GeV}$) the shift is $0.05$ against $1/\alpha_4\approx17.2$, three tenths of a per cent; for a factor of two, $0.48$, nearly three per cent; for $M_{\mathrm{VR}}$ a decade above $M_X$, $1.6$, or nine per cent.
+the same convention QCD's article uses, so $\tfrac{34}{3}$ can be set beside $11-\tfrac23N_f$ without a conversion. The value is imported: $g_4^2=4\pi\alpha_s(M_X)$ with $\alpha_s(M_X)$ obtained by running the measured $\alpha_s(M_Z)=0.1179$ up through the Standard Model's content — that running uses the strong sector's own coefficient and not $\mathrm{SU}(4)$'s, so the identification is a matching statement, that the two theories are the same at $M_X$. The corpus imposes it at $M_X$ while a strict matching is at $M_{\mathrm{VR}}$, and between the two scales the inverse couplings separate by $\Delta(1/\alpha)=\frac{\tfrac{34}{3}-7}{2\pi}\ln(M_X/M_{\mathrm{VR}})=0.690\ln(M_X/M_{\mathrm{VR}})$: at the corpus's own pair ($M_X=7.61\times10^{-15}$, $M_{\mathrm{VR}}=8.17\times10^{-15}$) the shift is $0.05$ against $1/\alpha_4\approx17.2$, three tenths of a per cent; for a factor of two, $0.48$, nearly three per cent; for $M_{\mathrm{VR}}$ a decade above $M_X$, $1.6$, or nine per cent.
 
 Three consequences of one number for the whole group: no ratio to fix — there is no $\alpha_1/\alpha_2$ to match and no unification condition to impose; the matching at $M_{\mathrm{VR}}$ is a set of equalities among derived couplings; no free parameter in the connection — a measurement of any one vertex or rate fixes it, and the corpus uses $K_L\to\mu e$ because it is the one channel predicted at tree level with no unknown matrix beyond the generation entries; and nothing for it to protect — $\rho=1$ at tree level is unaffected by $g_4$ and is a property of the scalar sector.
 
 **Where the two numbers come from.** The running solution needs a reference scale $\mu_0$ and a value $g_4(\mu_0)$, and neither is a measurement of the primordial force.
 
-*$\mu_0$ is a choice.* The corpus anchors at $\mu_0=M_X=2.33\times10^{5}\ \mathrm{GeV}$, the leptoquark scale, because that is where the model's own phenomenology lives: $M_X$ appears in $M_X^2=16g_4^2v_C^2$ and is bounded below by the $K_L\to\mu e$ rate. Any scale in the phase would do; $M_{\mathrm{VR}}$ would be the more natural anchor, and the difference is a fraction of a per cent.
+*$\mu_0$ is a choice.* The corpus anchors at $\mu_0=M_X=7.61\times10^{-15}$, the leptoquark scale, because that is where the model's own phenomenology lives: $M_X$ appears in $M_X^2=16g_4^2v_C^2$ and is bounded below by the $K_L\to\mu e$ rate. Any scale in the phase would do; $M_{\mathrm{VR}}$ would be the more natural anchor, and the difference is a fraction of a per cent.
 
 *$g_4(\mu_0)$ is QCD data run up and matched, not a measurement at $M_X$.* The chain is: measured $\alpha_s(M_Z)=0.1179$; Standard-Model running over $3.4$ decades with $b_0=7$; $\alpha_s(M_X)=0.0581$; then the matching hypothesis $g_4^2=4\pi\alpha_s(M_X)$, giving $0.730$. The middle step is one line — $1/\alpha_s(M_X)=1/0.1179+(7/2\pi)\ln(2.33\times10^{5}/91.19)=8.482+8.741=17.22$ — and $4\pi/17.22=0.730$. Only the first number is data.
 
 *A subscript that does not mean "bare".* $\mu_0$ means *reference*, not *bare*: $g_4(\mu_0)$ is a renormalised coupling at a chosen scale. The bare coupling $g_{4,0}$ is a different object — constant in $\mu$, scheme-dependent, never measured — and it does not appear here at all.
 
-**What that makes the article.** One number in the chain is data, and it is about QCD at the $Z$ mass. The group, the content, the matching and the scale are the model's assumptions; the arithmetic is exact at one loop but the premises are not established. A direct test would need a probe above $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$, which no collider provides, so there is no second point on the line to check it against. The line is a model input carried forward, not an empirical result.
+**What that makes the article.** One number in the chain is data, and it is about QCD at the $Z$ mass. The group, the content, the matching and the scale are the model's assumptions; the arithmetic is exact at one loop but the premises are not established. A direct test would need a probe above $M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$, which no collider provides, so there is no second point on the line to check it against. The line is a model input carried forward, not an empirical result.
 
 ### 2. The coefficient: three terms, three counts
 
@@ -74,15 +75,15 @@ $$
 \frac{1}{\alpha_4(\mu)}=\frac{1}{\alpha_4(M_X)}+\frac{b_0}{2\pi}\ln\frac{\mu}{M_X},\qquad \frac{b_0}{2\pi}=\frac{34}{6\pi}=1.804 .
 $$
 
-With $g_4^2=0.730$ at $M_X=2.3\times10^{5}\ \mathrm{GeV}$, $\alpha_4(M_X)=0.730/4\pi=0.0581$ and $1/\alpha_4(M_X)=17.21$.
+With $g_4^2=0.730$ at $M_X=7.52\times10^{-15}$, $\alpha_4(M_X)=0.730/4\pi=0.0581$ and $1/\alpha_4(M_X)=17.21$.
 
-| scale | $\mu$ in GeV | $1/\alpha_4$ | $\alpha_4$ | $g_4^2$ |
+| scale | $\mu$ | $1/\alpha_4$ | $\alpha_4$ | $g_4^2$ |
 |---|---|---|---|---|
-| $M_X$, the matching point | $2.3\times10^5$ | $17.21$ | $0.0581$ | $0.730$ |
-| a decade above | $2.3\times10^6$ | $21.36$ | $0.0468$ | $0.588$ |
-| the Planck scale | $1.22\times10^{19}$ | $74.2$ | $0.0135$ | $0.170$ |
+| $M_X$, the matching point | $7.52\times10^{-15}$ | $17.21$ | $0.0581$ | $0.730$ |
+| a decade above | $7.52\times10^{-14}$ | $21.36$ | $0.0468$ | $0.588$ |
+| the Planck scale | $0.3987$ | $74.2$ | $0.0135$ | $0.170$ |
 
-Every entry is the line evaluated, not a fit; the slope between any two rows is $1.804$, and the fall from $0.058$ to $0.0135$ over fourteen decades is the whole content of the coefficient. Continued downward the line gives a larger coupling — $\alpha_4=0.136$ at $1\ \mathrm{TeV}$ — a forbidden extrapolation quoted only to show the direction, because below $M_{\mathrm{VR}}$ the group is not $\mathrm{SU}(4)$ and the coefficient is the Standard Model's. The line is drawn only where the phase it belongs to exists.
+Every entry is the line evaluated, not a fit; the slope between any two rows is $1.804$, and the fall from $0.058$ to $0.0135$ over fourteen decades is the whole content of the coefficient. Continued downward the line gives a larger coupling — $\alpha_4=0.136$ at $3.27\times10^{-17}$ — a forbidden extrapolation quoted only to show the direction, because below $M_{\mathrm{VR}}$ the group is not $\mathrm{SU}(4)$ and the coefficient is the Standard Model's. The line is drawn only where the phase it belongs to exists.
 
 ### 4. What the running says about the phase, and what it does not
 
@@ -99,10 +100,10 @@ What the running does not say: it does not say the three Standard Model coupling
 ### 5. The pole below the restructuring, and its status
 
 $$
-\ln\frac{\mu_{\mathrm{pole}}}{M_X}=-\frac{1}{\alpha_4(M_X)}\frac{2\pi}{b_0}=-\frac{17.21}{1.804}=-9.54,\qquad \mu_{\mathrm{pole}}=17\ \mathrm{GeV}.
+\ln\frac{\mu_{\mathrm{pole}}}{M_X}=-\frac{1}{\alpha_4(M_X)}\frac{2\pi}{b_0}=-\frac{17.21}{1.804}=-9.54,\qquad \mu_{\mathrm{pole}}=5.56\times10^{-19}.
 $$
 
-The pole is real arithmetic and not a physical object: it lies below $M_{\mathrm{VR}}$ ($\gtrsim2.5\times10^5\ \mathrm{GeV}$ by the leptoquark bound, four decades above the pole); below $M_{\mathrm{VR}}$ the coefficient is neither $\tfrac{34}{3}$ nor constant, it is the Standard Model's, $7$ with six flavours and $5$ with five, and the line of this article is not the line the theory follows; so the pole is a boundary of the description — it marks where the primordial phase would become strong if it were extended, and the theory does not extend it. It is the same kind of object as QED's Landau pole, which the asymptotic-freedom article puts at $1.4\times10^{274}\ \mathrm{TeV}$ (an order-of-magnitude estimate, not an exact value): a zero of a one-loop line at a scale the truncation abandoned long before. It is not the same kind of object as QCD's coupling reaching order one at $0.111\ \mathrm{GeV}$, which is physical because the strong sector confines and the scale measures it. Reading the pole as a prediction of new physics would be wrong: a confining regime at $17\ \mathrm{GeV}$ is excluded by the Standard Model's own success there, and the exclusion says the primordial phase has already ended, not that the model is in tension.
+The pole is real arithmetic and not a physical object: it lies below $M_{\mathrm{VR}}$ ($\gtrsim8.17\times10^{-15}$ by the leptoquark bound, four decades above the pole); below $M_{\mathrm{VR}}$ the coefficient is neither $\tfrac{34}{3}$ nor constant, it is the Standard Model's, $7$ with six flavours and $5$ with five, and the line of this article is not the line the theory follows; so the pole is a boundary of the description — it marks where the primordial phase would become strong if it were extended, and the theory does not extend it. It is the same kind of object as QED's Landau pole, which the asymptotic-freedom article puts at $4.58\times10^{257}$ (an order-of-magnitude estimate, not an exact value): a zero of a one-loop line at a scale the truncation abandoned long before. It is not the same kind of object as QCD's coupling reaching order one at $3.63\times10^{-21}$, which is physical because the strong sector confines and the scale measures it. Reading the pole as a prediction of new physics would be wrong: a confining regime at $5.56\times10^{-19}$ is excluded by the Standard Model's own success there, and the exclusion says the primordial phase has already ended, not that the model is in tension.
 
 ## What Is Imported and What Is Computed
 
@@ -112,7 +113,7 @@ The pole is real arithmetic and not a physical object: it lies below $M_{\mathrm
 | $g_4^2=4\pi\alpha_s(M_X)$ | assumed: a matching hypothesis applied to an extrapolated value |
 | $b_0=\tfrac{34}{3}$ | computed, from the content and the group |
 | $\alpha_4(M_P)=0.0135$ | computed, one logarithm from the imported value |
-| the pole at $17\ \mathrm{GeV}$ | computed arithmetic, with no physical reading |
+| the pole at $5.56\times10^{-19}$ | computed arithmetic, with no physical reading |
 
 Only one number in the chain is data — $\alpha_s(M_Z)=0.1179$ — and it reaches the line through two steps that are not data. Of the rows above, one is assumed and three are computed. The claim is not that the primordial coupling is predicted; it is that, given the one imported number and the matching hypothesis, everything else about the coupling above $M_{\mathrm{VR}}$ follows and nothing else is free.
 
@@ -125,13 +126,13 @@ Only one number in the chain is data — $\alpha_s(M_Z)=0.1179$ — and it reach
 
 1. The model's one coupling has one value for all fifteen generators, its value imported by matching $g_4^2=4\pi\alpha_s(M_X)$ to the strong coupling — a measurement of QCD at $M_Z$ extrapolated three decades and then identified with the primordial force — and its coefficient computed from the content.
 2. The coefficient is $b_0=\tfrac{44}{3}-\tfrac{8}{3}-\tfrac23=\tfrac{34}{3}=11.333$ — the connection's antiscreening at $C_A=4$, the eight Weyl fields read as four Dirac fields, and the scalar $\mathbf{15}\oplus\mathbf{1}$ taken at the weight of sixteen real fields.
-3. Inverting the one-loop line from $g_4^2=0.730$ at $M_X=233\ \mathrm{TeV}$ gives $\alpha_4=0.0581$ there and $0.0135$ at the Planck scale, a slope $b_0/2\pi=1.804$ and a fall over fourteen decades.
+3. Inverting the one-loop line from $g_4^2=0.730$ at $M_X=7.61\times10^{-15}$ gives $\alpha_4=0.0581$ there and $0.0135$ at the Planck scale, a slope $b_0/2\pi=1.804$ and a fall over fourteen decades.
 4. Because $b_0>0$ the phase is asymptotically free and weakly coupled at the matching scale, so — together with the phase ending at $M_{\mathrm{VR}}$ — it cannot confine, cannot drive a Landau-pole cosmology, and does not make the three low-energy couplings meet.
-5. The pole at $17\ \mathrm{GeV}$ is a boundary of the description four decades below $M_{\mathrm{VR}}$, like QED's Landau pole and unlike QCD's physical scale, and the article computes no two-loop term, no higher matching and no anomalous dimension.
+5. The pole at $5.56\times10^{-19}$ is a boundary of the description four decades below $M_{\mathrm{VR}}$, like QED's Landau pole and unlike QCD's physical scale, and the article computes no two-loop term, no higher matching and no anomalous dimension.
 
 ## One-Sentence Version
 
-Given one imported number, the primordial coupling above $M_{\mathrm{VR}}$ runs with $b_0=\tfrac{34}{3}$ to $\alpha_4=0.0135$ at the Planck scale, asymptotically free and weakly coupled, with a pole at $17\ \mathrm{GeV}$ that marks the description's boundary rather than a prediction.
+Given one imported number, the primordial coupling above $M_{\mathrm{VR}}$ runs with $b_0=\tfrac{34}{3}$ to $\alpha_4=0.0135$ at the Planck scale, asymptotically free and weakly coupled, with a pole at $5.56\times10^{-19}$ that marks the description's boundary rather than a prediction.
 
 ## What This Simplification Omits
 
