@@ -33,7 +33,9 @@ $$
 
 with $B_0$ a mass-dimensioned constant setting the condensate scale, fixed so that the constant term $2f_\pi^2B_0\mathrm{Sc}(M)$ is the vacuum energy shift of the quark masses, and $\langle\bar{q}q\rangle$ the quark condensate.
 
-Since $\tilde{U}+\tilde{U}^{*}=2\cos\frac{|\pi|}{f_\pi}e_t$ is central, the vector part of $M$ does not enter the mass term at any order in $|\pi|$: the leading-order Lagrangian is blind to $m_u-m_d$, and the isospin splitting is a next-order and electromagnetic effect. Hence $m_{\pi_\pm}^2=m_{\pi_0}^2=B_0(m_u+m_d)$ — the three masses exactly degenerate in the mass term and not merely as an isospin limit, since the term depends only on $|\pi|$ — while the observed splitting $m_{\pi_\pm}-m_{\pi_0}\approx8.20\times10^{-30}$ kg is the electromagnetic-plus-next-order effect this Lagrangian does not capture.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+Since $\tilde{U}+\tilde{U}^{*}=2\cos\frac{|\pi|}{f_\pi}e_t$ is central, the vector part of $M$ does not enter the mass term at any order in $|\pi|$: the leading-order Lagrangian is blind to $m_u-m_d$, and the isospin splitting is a next-order and electromagnetic effect. Hence $m_{\pi_\pm}^2=m_{\pi_0}^2=B_0(m_u+m_d)$ — the three masses exactly degenerate in the mass term and not merely as an isospin limit, since the term depends only on $|\pi|$ — while the observed splitting $m_{\pi_\pm}-m_{\pi_0}\approx1.5031\times10^{-22}$ is the electromagnetic-plus-next-order effect this Lagrangian does not capture.
 
 Eliminating $B_0$ gives the GOR relation,
 
@@ -43,7 +45,7 @@ $$
 
 the standard statement that the pion mass-squared is the product of the explicit breaking $m_u+m_d$ and the condensate scale.
 
-The numerical check, with $m_\pi=2.489\times10^{-28}$ kg, $f_\pi=1.642\times10^{-28}$ kg and $m_u+m_d=1.248\times10^{-29}$ kg: the relation defines $B_0=m_\pi^2/(m_u+m_d)=4.963\times10^{-27}$ kg and hence $-\langle\bar{q}q\rangle=B_0f_\pi^2=1.34\times10^{-82}\ \mathrm{kg}^3$, whose cube root is $5.115\times10^{-28}$ kg.
+The numerical check, with $m_\pi=4.5624\times10^{-21}$, $f_\pi=3.0098\times10^{-21}$ and $m_u+m_d=2.2876\times10^{-22}$: the relation defines $B_0=m_\pi^2/(m_u+m_d)=9.0972\times10^{-20}$ and hence $-\langle\bar{q}q\rangle=B_0f_\pi^2=8.2527\times10^{-61}$$, whose cube root is $9.3758\times10^{-21}$.
 
 ### 3. The vector current is a Noether current; the axial one is not
 
@@ -60,12 +62,12 @@ The axial current is *not* the Noether current of a symmetry of the algebra: it 
 In the isospin limit its divergence is the mass bilinear and, at the level of the chiral Lagrangian, proportional to the pion field itself,
 
 $$
-\langle\tilde{\nabla}_\Phi,\tilde{J}_{\Phi,5k}\rangle_\natural=f_\pi m_\pi^2\pi_{\imath}+\cdots,\qquad \langle0|j_{5\imath\imath}(0)|\pi_l(p)\rangle=if_\pi p_{\imath}\delta_{\imath l},
+\langle\tilde{\nabla}_\Phi,\tilde{J}_{\Phi,5k}\rangle_\natural=f_\pi\,m_\pi^2\pi_{\imath}+\cdots,\qquad \langle0|j_{5\imath\imath}(0)|\pi_l(p)\rangle=if_\pi\,p_{\imath}\delta_{\imath l},
 $$
 
 which is PCAC and the defining matrix element of the decay constant.
 
-And because every pion coupling is a derivative, the amplitude with an extra soft pion is proportional to its momentum and vanishes as that momentum goes to zero — the Adler zero — while the axial coupling to the nucleon obeys the Goldberger–Treiman relation $g_A m_N=f_\pi g_{\pi NN}$, connecting the axial charge, the nucleon mass and the pion–nucleon coupling.
+And because every pion coupling is a derivative, the amplitude with an extra soft pion is proportional to its momentum and vanishes as that momentum goes to zero — the Adler zero — while the axial coupling to the nucleon obeys the Goldberger–Treiman relation $g_A m_N=f_\pi\,g_{\pi\,NN}$, connecting the axial charge, the nucleon mass and the pion–nucleon coupling.
 
 ### 4. What the framework establishes, interprets, and leaves as a gap
 
@@ -83,7 +85,7 @@ The gap is the article's sharpest statement: the algebra supplies the diagonal i
 
 1. The pion is the Goldstone boson of $\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R\to\mathrm{SU}(2)_V$, realised in the framework as the material-sector adjoint carried by the rotor $\tilde{U}=\exp(\vec{\pi}/f_\pi)$.
 2. The two-derivative Lagrangian gives the canonical pion kinetic term with coefficient exactly one, the normalisation coming from the plain weight of the units.
-3. The mass term yields $m_{\pi_\pm}^2=m_{\pi_0}^2=B_0(m_u+m_d)$ with exact degeneracy and the GOR relation $m_\pi^2f_\pi^2=-(m_u+m_d)\langle\bar{q}q\rangle$, checked numerically to $B_0=4.963\times10^{-27}$ kg.
+3. The mass term yields $m_{\pi_\pm}^2=m_{\pi_0}^2=B_0(m_u+m_d)$ with exact degeneracy and the GOR relation $m_\pi^2f_\pi^2=-(m_u+m_d)\langle\bar{q}q\rangle$, checked numerically to $B_0=9.0972\times10^{-20}$.
 4. The vector current is the Noether current of the diagonal isospin, while the axial current is imported from the quark theory and appears through the frame's fifth basis operator, giving PCAC, the Adler zero and the Goldberger–Treiman relation.
 5. The framework supplies the field and the normalisation of $f_\pi$ but not the axial generator, so the chiral group's axial half is a gap left visible.
 
@@ -95,4 +97,4 @@ The biquaternion chiral Lagrangian reproduces the pion's kinetic term with coeff
 
 - The introduction's companion-article list, the fermionic derivation of chiral symmetry and its breaking, the pion-adjoint derivation, the frame-basis-operator algebra in full, the two-sided chiral-pair equations, the biquaternion-reading section, the open questions, the legacy Pauli gamma formulation, the summary, the notation table and the further reading.
 
-Kept: the claim with the chiral field and its two constraints; the framework's established/interpreted/gap framing; the kinetic Lagrangian with its coefficient-one result and both trace normalisations; the mass term with $M$, $M^*$, $B_0$ and the condensate; the $|\pi|$ argument for exact degeneracy and $8.20\times10^{-30}$ kg; the GOR relation; every numerical input and output including $1.34\times10^{-82}\ \mathrm{kg}^3$ and the cube root; the vector current with its sign cancellation; the axial current's non-Noether status with $C_{\imath}\xi$ and $\xi$; PCAC with both formulae; the Adler zero; Goldberger–Treiman; and the four-row status table with the vector-like-centre gap.
+Kept: the claim with the chiral field and its two constraints; the framework's established/interpreted/gap framing; the kinetic Lagrangian with its coefficient-one result and both trace normalisations; the mass term with $M$, $M^*$, $B_0$ and the condensate; the $|\pi|$ argument for exact degeneracy and $1.5031\times10^{-22}$; the GOR relation; every numerical input and output including $8.2527\times10^{-61}$$ and the cube root; the vector current with its sign cancellation; the axial current's non-Noether status with $C_{\imath}\xi$ and $\xi$; PCAC with both formulae; the Adler zero; Goldberger–Treiman; and the four-row status table with the vector-like-centre gap.

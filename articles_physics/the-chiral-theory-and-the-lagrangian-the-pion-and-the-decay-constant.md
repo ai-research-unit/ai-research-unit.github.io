@@ -5,6 +5,8 @@
 
 ## Introduction
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The **pion** is the lightest hadron and the clearest realisation in nature of a Goldstone boson. In quantum chromodynamics with two light flavours the quark mass terms are nearly absent, and the theory possesses an approximate global chiral symmetry $SU(2)_L\times SU(2)_R$ that is spontaneously broken to the diagonal isospin $SU(2)_V$ by the quark condensate. The unbroken subgroup leaves the vacuum invariant; the broken directions would each carry a massless scalar, and the three of them appear as the pion triplet. The small quark masses break the symmetry explicitly and give the pions their small masses, and the low-energy dynamics of the three pions is captured by the **chiral Lagrangian**, an effective field theory whose field takes its values in the chiral group and whose couplings are derivatives. This is the framework's nonlinear sigma model, specialised to the coset of two-flavour chiral symmetry and to the pion quantum numbers.
 
 This article constructs the pion and the chiral Lagrangian in the biquaternion framework $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$. The framework's available compact group is the group of unit quaternions, the elements $\tilde u$ with $\langle\tilde u\rangle_\natural = e_t$, isomorphic to $SU(2)$ and to $\mathbb{S}^3$, and the pion triplet is naturally carried by the adjoint of its Lie algebra, which lies in the material sector:
@@ -67,7 +69,7 @@ $$
 
 and Goldstone's theorem gives three massless scalars, which are the three pions $\pi_{\pm},\pi_{0}$. The nonzero quark masses break the symmetry explicitly, giving the pions a small mass and making them **pseudo-Goldstone** bosons; the explicit breaking is a perturbation, and the chiral Lagrangian organises its effects.
 
-**The framework's part.** The biquaternion framework does not contain the strong group and does not contain the quark condensate; those belong to the fermion sector. What the framework contains is the group $SU(2)$, realised as the unit real quaternions, and its adjoint action on the material sector. The unbroken isospin $SU(2)_V$ is exactly such a group, and the pion triplet transforms in its adjoint, so the framework supplies the correct transformation law of the pion under the unbroken symmetry. The axial generators that complete $G$ are not supplied by the centre. A central element commutes with the triplet, so its adjoint action is trivial; the isospin in use is the two-sided action $\vec\pi\mapsto g_V\vec\pi g_V^{*}$ of the non-central rotors, and that action has no axial partner in the algebra. The fifth basis operator of the frame is an operator of the frame and not a central element, and this is the boundary of the framework's reach; it is stated precisely in the section on currents below and in the reading section at the end.
+**The framework's part.** The biquaternion framework does not contain the strong group and does not contain the quark condensate; those belong to the fermion sector. What the framework contains is the group $SU(2)$, realised as the unit real quaternions, and its adjoint action on the material sector. The unbroken isospin $SU(2)_V$ is exactly such a group, and the pion triplet transforms in its adjoint, so the framework supplies the correct transformation law of the pion under the unbroken symmetry. The axial generators that complete $G$ are not supplied by the centre. A central element commutes with the triplet, so its adjoint action is trivial; the isospin in use is the two-sided action $\vec\pi\mapsto g_V\vec\pi\,g_V^{*}$ of the non-central rotors, and that action has no axial partner in the algebra. The fifth basis operator of the frame is an operator of the frame and not a central element, and this is the boundary of the framework's reach; it is stated precisely in the section on currents below and in the reading section at the end.
 
 ## The Pion as an Adjoint of the Material Sector
 
@@ -217,7 +219,7 @@ $$
 m_{\pi_{\pm}}^2 = m_{\pi_{0}}^2 = B_0\left(m_u + m_d\right).
 $$
 
-The degeneracy is exact in the mass term, not merely as an isospin limit: the term depends only on $|\pi|$, so it cannot separate the neutral from the charged members even when $m_u\ne m_d$. The observed splitting $m_{\pi_{\pm}}-m_{\pi_{0}}\approx 8.20\times10^{-30}$ kg is the electromagnetic-plus-next-order effect, which this Lagrangian does not capture.
+The degeneracy is exact in the mass term, not merely as an isospin limit: the term depends only on $|\pi|$, so it cannot separate the neutral from the charged members even when $m_u\ne m_d$. The observed splitting $m_{\pi_{\pm}}-m_{\pi_{0}}\approx 1.5031\times10^{-22}$ is the electromagnetic-plus-next-order effect, which this Lagrangian does not capture.
 
 **The Gell-Mann–Oakes–Renner relation.** Eliminating $B_0$ between the mass formula and its definition gives the GOR relation,
 
@@ -229,7 +231,7 @@ $$
 
 the standard statement that the pion mass-squared is the product of the explicit breaking $m_u+m_d$ and the condensate scale $B_0$. It is the leading-order consequence of the chiral Lagrangian and is standard (Gell-Mann, Oakes, and Renner 1968); what the framework supplies is the field $\tilde U$ and the plain form that normalises the kinetic term, and hence the normalisation in which $f_\pi$ appears. The relation's content is that the pion mass vanishes with the quark masses while the condensate stays nonzero, which is the precise sense in which the pion is a pseudo-Goldstone boson.
 
-**An illustrative numerical check.** Taking the inputs $m_\pi = 2.489\times10^{-28}$ kg, $f_\pi = 1.642\times10^{-28}$ kg and $m_u+m_d = 1.248\times10^{-29}$ kg, the relation defines $B_0 = m_\pi^2/(m_u+m_d) = 4.963\times10^{-27}$ kg and hence $-\langle\bar qq\rangle = B_0 f_\pi^2 = 1.34\times10^{-82}\ \mathrm{kg}^3$, whose cube root is $5.115\times10^{-28}$ kg. The value is of the standard order $4.46\times10^{-28}$–$5.35\times10^{-28}$ kg, which is the consistency the relation is meant to express. The quark masses are scheme- and scale-dependent and the numbers are illustrative; the identity, not the numbers, is the content.
+**An illustrative numerical check.** Taking the inputs $m_\pi = 4.5624\times10^{-21}$, $f_\pi = 3.0098\times10^{-21}$ and $m_u+m_d = 2.2876\times10^{-22}$, the relation defines $B_0 = m_\pi^2/(m_u+m_d) = 9.0972\times10^{-20}$ and hence $-\langle\bar qq\rangle = B_0 f_\pi^2 = 8.2527\times10^{-61}$$, whose cube root is $9.3758\times10^{-21}$. The value is of the standard order $8.1752\times10^{-21}$–$9.8066\times10^{-21}$, which is the consistency the relation is meant to express. The quark masses are scheme- and scale-dependent and the numbers are illustrative; the identity, not the numbers, is the content.
 
 ## Currents, the Decay Constant and the Soft Limit
 
@@ -291,9 +293,9 @@ $$
 the basis operator $i\xi$ being the right multiplication by $\vec e_z$, the phase $i$ cancelling the $-i$ of the fifth basis operator, and at the level of the chiral Lagrangian it is proportional to the pion field itself,
 
 $$
-\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5k}\rangle_{\natural} = f_\pi m_\pi^2\,\pi_{\imath} + \cdots ,
+\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5k}\rangle_{\natural} = f_\pi\,m_\pi^2\,\pi_{\imath} + \cdots ,
 \qquad
-\langle 0|j_{5\imath \imath}(0)|\pi_l(p)\rangle = i f_\pi p_{\imath}\,\delta_{\imath l} ,
+\langle 0|j_{5\imath \imath}(0)|\pi_l(p)\rangle = i f_\pi\,p_{\imath}\,\delta_{\imath l} ,
 $$
 
 which is the partially conserved axial current (PCAC) and the defining matrix element of the decay constant. The framework does not produce this current as the Noether current of a symmetry of its centre: the centre is vector-like, and no axial generator exists in $\mathbb{B}_{C}$. The fifth basis operator belongs to the frame and not to the centre; it can carry the axial vertex, but it does not generate a chiral symmetry of the algebra. The axial current, its anomaly and the Wess–Zumino–Witten term are therefore imported from the fermion and general-sectors, and the framework's contribution is the geometric field and its normalisation.
@@ -303,7 +305,7 @@ which is the partially conserved axial current (PCAC) and the defining matrix el
 **The Goldberger–Treiman relation.** The axial current also couples to the nucleon, and the relation
 
 $$
-g_A\,m_N = f_\pi\,g_{\pi NN}
+g_A\,m_N = f_\pi\,g_{\pi\,NN}
 $$
 
 connects the nucleon axial charge, its mass and its pion coupling. The relation is a consequence of PCAC and the pion pole, and its ingredients — the nucleon mass, the axial charge and the pion–nucleon coupling — belong to the spin-$\tfrac12$ sector; it is quoted here only to record that the decay constant normalised by the chiral Lagrangian is the $f_\pi$ that appears in it, and it is developed in the companion articles on the proton and the neutron.
@@ -408,7 +410,7 @@ $$
 
 with the coefficient exactly one, fixed by $\mathrm{Sc}(T_jT_{\imath}) = \tfrac14\delta_{j\imath}$ for $T_{\imath} = \tfrac{i}{2}\vec e_{\imath}$, equivalently $\mathrm{Tr}\mathsf M_2(T_jT_{\imath}) = \tfrac12\delta_{j\imath}$ with $\mathrm{Tr}\mathsf M_2(\vec e_j\vec e_{\imath}) = -2\delta_{j\imath}$ and $\mathrm{Sc}(\vec e_j^{\natural}\vec e_{\imath}) = \delta_{j\imath}$. These identities were checked on generic elements of the algebra, and the kinetic coefficient was verified numerically on the expansion, coming out exactly $1$.
 
-The quark mass element adds the symmetry-breaking term $f_\pi^2B_0\,\mathrm{Sc}(M\tilde U + M^{*}\tilde U^{*})$ with $B_0 = -\langle\bar qq\rangle/f_\pi^2$, whose quadratic part gives the degenerate $m_{\pi_{\pm}}^2 = m_{\pi_{0}}^2 = B_0(m_u+m_d)$ and hence the Gell-Mann–Oakes–Renner relation $m_\pi^2 f_\pi^2 = -(m_u+m_d)\langle\bar qq\rangle$. For the inputs $m_\pi = 2.489\times10^{-28}$ kg, $f_\pi = 1.642\times10^{-28}$ kg, $m_u+m_d = 1.248\times10^{-29}$ kg, the relation gives $B_0 = 4.963\times10^{-27}$ kg and $|\langle\bar qq\rangle|^{1/3} = 5.115\times10^{-28}$ kg, of the standard order.
+The quark mass element adds the symmetry-breaking term $f_\pi^2B_0\,\mathrm{Sc}(M\tilde U + M^{*}\tilde U^{*})$ with $B_0 = -\langle\bar qq\rangle/f_\pi^2$, whose quadratic part gives the degenerate $m_{\pi_{\pm}}^2 = m_{\pi_{0}}^2 = B_0(m_u+m_d)$ and hence the Gell-Mann–Oakes–Renner relation $m_\pi^2 f_\pi^2 = -(m_u+m_d)\langle\bar qq\rangle$. For the inputs $m_\pi = 4.5624\times10^{-21}$, $f_\pi = 3.0098\times10^{-21}$, $m_u+m_d = 2.2876\times10^{-22}$, the relation gives $B_0 = 9.0972\times10^{-20}$ and $|\langle\bar qq\rangle|^{1/3} = 9.3758\times10^{-21}$, of the standard order.
 
 The framework supplies the pion's adjoint isovector assignment, the geometric chiral field as a rotor, the decay-constant normalisation through its plain form, and the soft limit as a property of the derivative expansion. It does not supply the axial current, the anomaly, the Wess–Zumino–Witten term or the flavour-singlet mass, because its centre is vector-like; those are imported from the fermion and general-sectors, and the flavour-singlet and three-flavour extensions remain open.
 
@@ -431,7 +433,7 @@ The framework supplies the pion's adjoint isovector assignment, the geometric ch
 | $\tilde u = \exp(\vec\alpha/2)$ | Adjoint rotation element (isospin rotor) |
 | $\tilde U\mapsto g_L\tilde U g_R^{*}$ | Chiral transformation; diagonal $SU(2)_V$ unbroken |
 | $\mathcal{L}_\pi^{(2)} = -\frac{f_\pi^2}{2}\sum_{\imath}\mathrm{Sc}\!\left(\frac{\partial\tilde U}{\partial R_{\imath}}\frac{\partial\tilde U^{\natural}}{\partial R_{\imath}}\right)$ | Leading chiral Lagrangian |
-| $f_\pi$ | Pion decay constant ($\approx 1.64\times10^{-28}$ kg) |
+| $f_\pi$ | Pion decay constant ($\approx 3.0098\times10^{-21}$) |
 | $\mathcal{L}_{\pi,\text{mass}} = f_\pi^2B_0\,\mathrm{Sc}(M\tilde U+M^{*}\tilde U^{*})$ | Explicit-breaking mass term |
 | $M = \frac{m_u+m_d}{2}e_t+i\frac{m_u-m_d}{2}\vec e_z$ | Quark mass element, Hermitian, spectrum $m_u,m_d$, $\mathrm{Sc}(M)=\frac{m_u+m_d}{2}$ |
 | $\bar q,q$ | Quark fields; the condensate and the axial current belong to the fermion sector |
@@ -440,9 +442,9 @@ The framework supplies the pion's adjoint isovector assignment, the geometric ch
 | $j_{\imath \imath}$, $j_{5\imath \imath}$ | Isospin (vector) and axial currents |
 | $C_{\imath}$, $\xi$ | Frame basis operator of the coordinate $x_{\imath}$, $\tilde Q\mapsto ie_{\imath}\tilde Q\vec e_{\mathrm{spt}(\imath)}$ with $\mathrm{spt}(t)=x$ and $\mathrm{spt}(\varsigma_{\mathrm{spt}})=y$; and the fifth basis operator, the right multiplication by $-i\vec e_z$, written $-iR_{\vec e_z}$ where the operator is the subject |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | Chiral pair of the Dirac equation; the two parts are coupled only by the mass |
-| $\langle0\vert j_{5\imath \imath}(0)\vert\pi_l(p)\rangle = if_\pi p_{\imath}\delta_{\imath l}$ | Defining matrix element of $f_\pi$ |
-| $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5k}\rangle_{\natural} = f_\pi m_\pi^2\pi_{\imath}$ | PCAC |
-| $g_Am_N = f_\pi g_{\pi NN}$ | Goldberger–Treiman relation (spin-$\tfrac12$ companion) |
+| $\langle0\vert j_{5\imath \imath}(0)\vert\pi_l(p)\rangle = if_\pi\,p_{\imath}\delta_{\imath l}$ | Defining matrix element of $f_\pi$ |
+| $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5k}\rangle_{\natural} = f_\pi\,m_\pi^2\pi_{\imath}$ | PCAC |
+| $g_Am_N = f_\pi\,g_{\pi\,NN}$ | Goldberger–Treiman relation (spin-$\tfrac12$ companion) |
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The metric, used for index contractions; the $\gamma$ identities of *The Legacy Pauli Gamma Formulation* use the weight with the opposite sign, $-\varepsilon_{\imath}\delta_{\imath\jmath}$ |
 | $\mathrm{Tr}$ | The trace of the algebra, used in $2\,\mathrm{Sc}(T_jT_{\imath})=\tfrac12\delta_{j\imath}$ (§*Norm and Pairing Conventions*) |
 | $j,k,l$ | Triplet indices, written low; every contraction over them is an explicit sum |
