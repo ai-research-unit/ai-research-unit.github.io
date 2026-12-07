@@ -38,13 +38,33 @@ pass is done, and no page may claim it is.
 
 **What remains is not the migration; it is the letter $c$ and the reader's pass.** In order:
 
+### What remains, ranked, at `5543cfc7d`
+
 | # | remaining | size | what it needs |
 |---|---|---|---|
-| 1 | **the letter $c$** | **786 open files, 1 870 working sites** (`migration_c_scan.py --all`), against 2 894 names | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. The census's `named` column also misses $c$ as a *scalar field* (`\partial^{2}c`, `f/A+c`), so the top of the work ranking is false work: the first four pages by raw count are two gauge parameters and a colour index |
+| 1 | **the letter $c$, page by page** | **786 open files, 1 870 working sites** (`migration_c_scan.py --all`), against 2 894 names | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. The census's `named` column also misses $c$ as a *scalar field* (`\partial^{2}c`, `f/A+c`), so the top of the work ranking is false work: the first four pages by raw count are two gauge parameters and a colour index |
 | 2 | **bare dimensionful numbers** | 529 `mixed` lines, none hard | a reader pass; the last thing to do, not the first. `mixed` is where a surviving count of an old unit hides |
 | 3 | ~~seven dead `**Source.**` lines~~ **closed** | 7 → **0** | written as history: each line keeps its live sources and says in words what the dead one was and where its argument went; no pointer is written (§*The seven dead Source lines*) |
 | 4 | ~~four absent link targets~~ **closed** | 4 / 7 sites → **0** | one stale slug repaired, one stale link in this runbook repaired, two were inline code in audit notes and were never links (§*The four dead link targets*) |
 | 5 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
+
+**What item 1 actually contains, now that the false items are off it.** The field-strength block is **closed as false
+work** (§*The field strength is a medium object*), and the media family's numbers pass is **done**. What is left is
+real, and it is read one page at a time:
+
+- **two pages still carry the SI shapes the converted one had**, and they are the rump of the medium family:
+  `maxwells-equations-in-the-biquaternionic-formulation` (14 sites of $c_0$, $\epsilon_0$, $\mu_0$) and
+  `exercise-plane-wave-propagation-in-a-medium` (6). `velocity-space-…` and the chiral-media article are already clean
+  and were miscounted in the earlier queue; they need nothing;
+- **the vacuum pages that print the medium form**: `the-self-dual-and-anti-self-dual-split…` (24 parent + 15 simplified),
+  `exercise-duality-rotation…` (33 + 10), `the-vacuum-and-the-nilpotent-ladder` (8 + 4). Each is the photon's case: if
+  the page sets $\epsilon=\mu=1$, its $c\vec B$ is a $\vec B$ and its $c$ is $1$;
+- **`the-lorentz-force-in-biquaternion-form`** (15 + 6) and **`radiation-from-accelerated-charges…`** (7 + simplified):
+  the force is medium-general, so $c$ there is the medium speed and stays; what moves is the $\varrho/c$ prefactor and
+  the $\varrho\,P(\tilde V\tilde F)$ pair, which are the same convention as the conventions page;
+- **the 529 `mixed` lines** are the last pass: a surviving count of an old unit hides in the prose, and no instrument
+  sees it;
+- **the retarded-time family** (14 sites in 5 files) and the **61 `angle` sites** are review-level, not hard.
 
 **The instrument's remaining blind spot** is the unbraced `\mathrm m` (§*Three more pairs*). The second, `h` used as a
 finite-difference step, is closed by renaming the step to `\eta` (§*The density pair converted*), and the third, a
@@ -2923,9 +2943,15 @@ the permeability are ratios to their Planck units, so they are pure numbers; in 
 $c=1/\sqrt{\epsilon\mu}$ is then a number. **No page may print `relative` as a qualifier on a permittivity, a
 permeability or a speed.**
 The fifth page of the family, `electromagnetism-in-media-the-local-complex-structure-at-work`, is different in kind:
-it quotes $Z_0=\sqrt{\mu_0/\epsilon_0}\approx376.73\ \Omega$ and writes $n=\sqrt{\epsilon\mu/\epsilon_0\mu_0}$, both
-of which are SI. In these units $Z_0=1$ and $n=\sqrt{\epsilon\mu}$, so that page needs a numbers pass and not a
-clause; it is the first item of the medium family's own queue, and it is **not** part of the 392.
+it quoted $Z_0=\sqrt{\mu_0/\epsilon_0}\approx376.73\ \Omega$ and wrote $n=\sqrt{\epsilon\mu/\epsilon_0\mu_0}$, both
+of which are SI. **Converted on this pass.** The page now reads: vacuum is $\epsilon=\mu=1$, $c=1$, $Z=1$; the
+refractive index is $n=1/c=\sqrt{\epsilon\mu}$; the group velocity is $1/(n+\omega\,dn/d\omega)$; the reference values
+of the carrier normalisation are $\epsilon_\star=\mu_\star=1$ and $Z_\star=1$, and the sentence that said the
+normalisation "keeps every quantity in integer SI units" is replaced, because in these units every quantity is a ratio
+already and the carrier is a convenience, not a dimensional repair. The symbol table's $\epsilon_0,\mu_0$ row is gone,
+$c_0=1/\sqrt{\epsilon_0\mu_0}$ is gone, and the vacuum limit is $c\to1$, $Z\to1$. Two phrases of the page's own
+dimension bookkeeping survive unchanged — the homogeneity sentence at the carrier discussion, which is about
+integer powers and prints no unit — and they are the only ones.
 
 **A symbol with no row is a symbol the page does not own.** `common-elements-conventions` catalogued $\mu$ and never
 $\epsilon$, on the page every medium article reads first. Both now sit in one row, with the statement that each is a
