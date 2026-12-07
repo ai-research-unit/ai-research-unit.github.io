@@ -97,7 +97,7 @@ $$</p>
 <p>$$
 V=h_t\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,(\vec h_\Psi\cdot\vec u_{\mathrm b}),
 $$</p>
-<p>with $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ the Hamiltonian. The quantum potential is $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$.</p>
+<p>with $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ the Hamiltonian. The quantum potential is $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$.</p>
 <p>The two settings, and the one this article uses. In the <strong>constant setting</strong> $\tilde H_\Psi$ is a fixed element, the equation is an ordinary differential equation in $t'$, and the polar companion's closed forms hold letter for letter. In the <strong>operator setting</strong> $\tilde H_\Psi$ is a differential operator and the action carries the spatial gradients. Fluid equations are partial differential equations in space and time, so they require the operator setting, and §<em>The Action in the Word</em> states the functional in it. The constant setting is used where a closed form is quoted, and it is named every time.</p>
 <h2 id="the-action-in-the-word">The Action in the Word</h2>
 <p>The element action. The polar companion's starting point is</p>
@@ -108,7 +108,7 @@ $$</p>
 <p>$$
 S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i h}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)-\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}(\partial_{\imath}\tilde\Xi)^{*}(\partial_{\imath}\tilde\Xi)\Bigr],
 $$</p>
-<p>with $\nu_m=\frac{mc}{h}$.</p>
+<p>with $\nu_m=mc$.</p>
 <p>The bracket. Because the word is invertible, every derivative of the field is the field times a logarithmic derivative,</p>
 <p>$$
 \mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi ,
@@ -133,14 +133,14 @@ $$</p>
 <p>$$
 \mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{hc}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2},
 $$</p>
-<p>the terms are the phase's rate, the flow's kinetic energy, the external potential, and the density's gradient energy. <strong>The coefficient of the last is fixed by the mass and by nothing else</strong> — $\frac{h^{2}}{4\pi^{2}}/8m$ per unit of $(\vec\nabla_\Phi\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$ — so the gradient term has no free coupling to adjust, which is why it is a property of the chart and not a term one might switch off. <strong>Two absences matter as much as the four presences</strong>: there is no term in $\dot\varrho$, so the density carries no kinetic energy of its own, and none in $\vec\nabla_\Phi\theta$ outside the square, so the flow's energy is fixed by the phase's gradient and not by a separate current.</p>
+<p>the terms are the phase's rate, the flow's kinetic energy, the external potential, and the density's gradient energy. <strong>The coefficient of the last is fixed by the mass and by nothing else</strong> — $\frac{1}{4\pi^{2}}/8m$ per unit of $(\vec\nabla_\Phi\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$ — so the gradient term has no free coupling to adjust, which is why it is a property of the chart and not a term one might switch off. <strong>Two absences matter as much as the four presences</strong>: there is no term in $\dot\varrho$, so the density carries no kinetic energy of its own, and none in $\vec\nabla_\Phi\theta$ outside the square, so the flow's energy is fixed by the phase's gradient and not by a separate current.</p>
 <p><strong>The quantum potential is the functional derivative of the gradient energy.</strong> Write that term as the functional it is, using $\sum_\imath(\partial_\imath\varrho)^{2}=\tfrac14\sum_\imath(\partial_\imath\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$,</p>
 <p>$$
 \mathcal E_{\mathrm{gr}}[\rho_{\mathrm{num}}]=-\frac{hc}{32\pi^{2}\nu_m}\int\frac{\sum_\imath(\partial_\imath\rho_{\mathrm{num}})^{2}}{\rho_{\mathrm{num}}},
 \qquad
 \frac{\delta\mathcal E_{\mathrm{gr}}}{\delta\rho_{\mathrm{num}}}=Q,
 $$</p>
-<p>with $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. <em>Proof.</em> Varying the displayed form and integrating by parts once turns the two brackets into one, and what survives is $-\frac{hc}{8\pi^{2}\nu_m}\int\delta\rho_{\mathrm{num}}\,\Delta_\Phi\varrho/\varrho=\int\delta\rho_{\mathrm{num}}\,Q$. $\blacksquare$</p>
+<p>with $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. <em>Proof.</em> Varying the displayed form and integrating by parts once turns the two brackets into one, and what survives is $-\frac{hc}{8\pi^{2}\nu_m}\int\delta\rho_{\mathrm{num}}\,\Delta_\Phi\varrho/\varrho=\int\delta\rho_{\mathrm{num}}\,Q$. $\blacksquare$</p>
 <p><strong>Three readings follow, and none of them is a restatement.</strong></p>
 <p><em>The quantum potential is a chemical potential.</em> It is the change in the fluid's gradient energy when one particle is added at fixed volume: a property of the medium, computed from the medium, vanishing where the density is uniform. <strong>A potential is given from outside and felt by a test particle; this is neither</strong>, and calling it one is what makes it look mysterious.</p>
 <p><em>The quantum stress is that functional's stress, read as a pressure.</em> The identity $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_\imath Q$ is, in this language, the statement that a functional of the density has a stress and that the force is its divergence: <strong>a gradient energy exerts a pressure on itself.</strong></p>
@@ -172,7 +172,7 @@ $$</p>
 <p>$$
 \partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V+Q=0,
 \qquad
-Q=-\frac{h^{2}}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho},
+Q=-\frac{1}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho},
 $$</p>
 <p>which is the quantum Hamilton–Jacobi equation. The derivation is one line and it is worth displaying because it is where the quantum potential comes from: the gradient energy is quadratic in $\vec\nabla_\Phi\varrho$, so its variation produces a divergence, and the divergence divided by $\varrho$ is the quantum potential.</p>
 <p><strong>The objection, and the answer.</strong> A reader will object that a guidance equation obtained by varying a density is a density equation and not a guidance equation, because it contains no trajectory. The answer is that the guidance equation is the statement that the flow is the phase gradient, and that statement is the coefficient of the phase's rate once the scale's equation is used. The two equations are one Hamilton–Jacobi pair: the second fixes the velocity, the first transports the density along it.</p>
@@ -301,7 +301,7 @@ $$</p>
 </tr>
 <tr>
 <td>$Q$</td>
-<td>quantum potential, $-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$</td>
+<td>quantum potential, $-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$</td>
 </tr>
 <tr>
 <td>$\nu_m$</td>

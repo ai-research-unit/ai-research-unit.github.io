@@ -87,12 +87,12 @@ $$</p>
 <p><strong>The integral.</strong> With one source per carrier,</p>
 <p>$$
 Z[J]=\int\mathcal D\Xi\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal Dc\,\mathcal D\bar c\;
-\exp\Bigl(\frac{i}{\hbar}\bigl(S_{y'=0}+\text{source pairings}\bigr)\Bigr).
+\exp\Bigl(2\pi i\bigl(S_{y'=0}+\text{source pairings}\bigr)\Bigr).
 $$</p>
 <p>The six measures, the source roster and the Faddeev–Popov insertion are the parent's. The action is the case's ten rows.</p>
 <p><strong>The fermion integral.</strong> The eight Weyl fields enter quadratically, so the integral is a determinant:</p>
 <p>$$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{i}{\hbar}\int\bar\xi\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi\Bigr)
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi\Bigr)
 =\det\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
 $$</p>
 <p><strong>The determinant's argument.</strong> The operator is the parent's with the mass insertion $y\Xi_{0}$. The parent's is $iD\!\!\!/\,+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$; the two differ by the trace term, which the case does not have.</p>
@@ -139,21 +139,21 @@ $$</p>
 <p><strong>The functional.</strong> Therefore</p>
 <p>$$
 Z=\int\mathcal D\Xi_{0}\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal Dc\,\mathcal D\bar c\;
-e^{\frac{i}{\hbar}S_{\text{rest}}(\Xi_{0},\dots)}
-\int\mathcal Dt\;e^{-\frac{i}{\hbar}\int V(t,\Xi_{0})},
+e^{2\pi iS_{\text{rest}}(\Xi_{0},\dots)}
+\int\mathcal Dt\;e^{-2\pi i\int V(t,\Xi_{0})},
 $$</p>
 <p>where $S_{\text{rest}}$ contains every row but the potential's $t$-dependence. The inner integral is a weight, and it is a function of $\Xi_{0}$ through the potential's coefficients.</p>
 <p><strong>What the split does and does not give.</strong> It gives: no fermion and no gauge line carries $t$, so no diagram needs a trace-direction propagator attached to a fermion. It does not give: a product of a $t$-only factor and a $\Xi_{0}$-only factor. The potential's cross terms forbid that, and the cross terms are $\lambda_{1}$'s and $\lambda_{3}$'s.</p>
 <p><strong>The honest name.</strong> The menu calls the split one of carriers, and that is the correct name. The trace direction's factor is free of fermions; it is not free of $\Xi_{0}$.</p>
 <h2 id="the-connected-functional">The Connected Functional</h2>
-<p><strong>The definition.</strong> $W=-i\hbar\ln Z$, and the classical limit is the action at its stationary point. Nothing in the definition changes.</p>
+<p><strong>The definition.</strong> $W=-\frac{i}{2\pi}\ln Z$, and the classical limit is the action at its stationary point. Nothing in the definition changes.</p>
 <p><strong>What the case adds.</strong> The fermion determinant's contribution to $W$ is $\operatorname{tr}\ln(iD\!\!\!/\,+y\Xi_{0})$, which is $t$-independent. So the trace direction's contribution to $W$ is the potential's alone, and the fermionic contribution is a function of $\Xi_{0}$.</p>
 <p><strong>The cross section's route.</strong> The chain ends at the cross section through the amputated Green functions. Since every fermion line carries $\Xi_{0}$, the case's amplitudes are the parent's with $\Xi_{0}$ for $\Xi$ — the statement <a href="the-applications-of-the-traceless-yukawa-case.html">the applications article</a> makes at the level of processes.</p>
 <h2 id="the-determinant-evaluated">The Determinant, Evaluated</h2>
 <p><strong>The Gaussian is done; what is left is the logarithm.</strong> Writing the determinant's contribution to the connected functional,</p>
 <p>$$
-\Gamma_{\mathrm{f}}=-\,i\hbar\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)
-=-\frac{i\hbar}{2}\operatorname{tr}\ln\Bigl(\Box+\mathbb M^{2}+\tfrac{i}{2}\sigma_{\mu\nu}F_{\mu\nu}\Bigr),
+\Gamma_{\mathrm{f}}=-\,\frac{i}{2\pi}\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)
+=-\frac{i}{4\pi}\operatorname{tr}\ln\Bigl(\Box+\mathbb M^{2}+\tfrac{i}{2}\sigma_{\mu\nu}F_{\mu\nu}\Bigr),
 $$</p>
 <p>the squaring is exact for a constant background and the last term is the spin's coupling to the curvature. The case's insertion enters only through $\mathbb M^{2}=y^{2}\Xi_{0}^{2}$, and $\Xi_{0}^{2}$ is trace-blind for the trivial reason that $\Xi_{0}$ is.</p>
 <p><strong>The divergent part.</strong> In four dimensions the logarithm's pole is fixed by the second Seeley–DeWitt coefficient,</p>
