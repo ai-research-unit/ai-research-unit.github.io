@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **What this article is.** The gauge slot of *Biquaternion Universe Quantum Electrodynamics*. It separates three things the
@@ -32,7 +34,7 @@ stands.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\mu\nu}$ with
 four $+1$, the weight is $(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$ and $\alpha^{-1}=137.036$,
-the quantum is $2\pi/h$, the gauge coupling $2\piϙ/h$; the vertex below is $\gamma_\mu$.
+the quantum is $2\pi$, the gauge coupling $2\piϙ$; the vertex below is $\gamma_\mu$.
 
 ## The Ward Identity
 
@@ -167,7 +169,7 @@ mechanically it is not:
 
 $$
 \partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}
-+\frac{2m}{h}\bar\psi i\gamma_5\psi .
++2m\bar\psi i\gamma_5\psi .
 $$
 
 **The triangle.** The divergence is the triangle diagram's, and the diagram is the only one that contributes. The
@@ -209,17 +211,18 @@ The bracket is one, so the display above is the full result and not a normalisat
 colour multiplicity and the difference of squares is the up-down split; the product being one is 't Hooft matching
 in its smallest instance — the quark triangle and the pion coupling carry the same coefficient.
 
-**The numbers.** With $\alpha=1/137.036$, $m_\pi=134.98\ \mathrm{MeV}$ and $f_\pi=92.4\ \mathrm{MeV}$,
+**The numbers.** With $m_\pi=4.41\times10^{-21}$ and $f_\pi=3.02\times10^{-21}$,
+and $\alpha^{-1}=137.036$,
 
 $$
-\Gamma=\frac{(5.325\times10^{-5})\,(2.459\times10^{-3}\ \mathrm{GeV}^{3})}
-{64\pi^{3}\,(8.538\times10^{-3}\ \mathrm{GeV}^{2})}
-=7.7\ \mathrm{eV},
+\Gamma=\frac{(5.325\times10^{-5})\,(8.58\times10^{-62})}
+{64\pi^{3}\,(9.12\times10^{-42})}
+=2.52\times10^{-28},
 \qquad
-\tau=\frac{h}{2\pi\Gamma}=8.5\times10^{-17}\ \mathrm{s},
+\tau=\frac{1}{2\pi\Gamma}=6.29\times10^{26},
 $$
 
-against the measured $8.4\times10^{-17}\ \mathrm{s}$. The few-per-cent agreement is the anomaly's signature: once
+against the measured $6.21\times10^{26}$. The few-per-cent agreement is the anomaly's signature: once
 $f_\pi$ is measured the rate is not free.
 
 ## The Theta Term Is This Anomaly Read Backwards
@@ -350,7 +353,7 @@ anomalies and counted the trace and the conformal as two objects; the table is t
 6. The axial anomaly. $ϙ^{2}/(16\pi^{2})$ times $F\tilde F$; one-loop exact.
 7. The vector Ward identity. Exact; the axial one anomalous.
 8. The pion decay. The anomaly's rate agrees with the measured lifetime.
-9. The pion bracket. $N_c(Q_u^{2}-Q_d^{2})=3(\tfrac49-\tfrac19)=1$; $\Gamma=7.7$ eV, $\tau=8.5\times10^{-17}$ s.
+9. The pion bracket. $N_c(Q_u^{2}-Q_d^{2})=3(\tfrac49-\tfrac19)=1$; $\Gamma=2.52\times10^{-28}$, $\tau=6.29\times10^{26}$.
 10. The trace anomaly. $ϙ^{2}/(24\pi^{2})$ times $F^{2}$.
 11. The trace algebra. $\beta(ϙ)=ϙ^{3}/(12\pi^{2})$, $\beta/(2ϙ)=ϙ^{2}/(24\pi^{2})$.
 12. The anomaly count. Two, not three.
@@ -370,7 +373,7 @@ The axioms are Wightman's and Osterwalder–Schrader's, satisfied perturbatively
 invariance is a redundancy, not an axiom, and the stub's "three anomalies" is a miscount.
 
 **The derivation in one line.** The identity contracts $(p'-p)_\mu\Gamma_\mu=S^{-1}(p')-S^{-1}(p)$; differentiating
-gives $Z_1=Z_2$ and leaves $Z_3$. The pion's $7.7$ eV and the trace's $\beta/(2ϙ)=ϙ^{2}/(24\pi^{2})$, or
+gives $Z_1=Z_2$ and leaves $Z_3$. The pion's $2.52\times10^{-28}$ and the trace's $\beta/(2ϙ)=ϙ^{2}/(24\pi^{2})$, or
 $7ϙ^{2}/(36\pi^{2})$ for $\sum Q^{2}=\tfrac{14}{3}$, are the numbers it fixes.
 
 ## Summary of Notation
@@ -387,7 +390,7 @@ $7ϙ^{2}/(36\pi^{2})$ for $\sum Q^{2}=\tfrac{14}{3}$, are the numbers it fixes.
 | $F_1,F_2$ | the charge and magnetic form factors |
 | $\Sigma(p)$ | the fermion self-energy |
 | $N_c$ | colour multiplicity, three |
-| $f_\pi$ | pion decay constant, $92.4$ MeV |
+| $f_\pi$ | pion decay constant, $3.02\times10^{-21}$ |
 | $\beta(ϙ)$ | the beta function |
 
 ## Further Reading

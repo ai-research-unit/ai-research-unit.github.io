@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The Ward identity $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$ is exact at every order and makes the charge universal, forcing $Z_1=Z_2$ and leaving the charge renormalised by $Z_3$ alone; the abelian BRST operator is free and nilpotent, and its cohomology is the physical state space; the anomalies are two, not three — the axial, $\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}$, one-loop exact and responsible for $\pi^{0}\to\gamma\gamma$, and the trace, $T_{\mu\mu}=\frac{\beta(ϙ)}{2ϙ}F_{\mu\nu}F_{\mu\nu}=\frac{ϙ^{2}}{24\pi^{2}}F_{\mu\nu}F_{\mu\nu}$, which is the running read as a quantum trace — and the axioms are Wightman's and Osterwalder–Schrader's, satisfied perturbatively and open beyond.
 
 ## The Load-Bearing Ideas
@@ -32,7 +34,7 @@ since $\xi\mapsto\xi'$ moves the action by the $s$-exact term $s[(\xi'-\xi)\bar 
 The axial current $j^{5}_\mu=\bar\psi\gamma_\mu\gamma_5\psi$ is conserved classically when $m=0$ and not quantum mechanically:
 
 $$
-\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}+\frac{2m}{h}\bar\psi i\gamma_5\psi .
+\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}+2m\bar\psi i\gamma_5\psi .
 $$
 
 The divergence is the triangle's, and the triangle is the only contributing diagram; the coefficient is exact at one loop because the anomaly is a topological property of the fermion determinant. It is one number because the AVV amplitude's three longitudinal contractions are not independent — the external momenta sum to zero and the trace is cyclic — so two vector Ward identities can be imposed and the third is fixed: the coefficient is a theorem, not a regulator choice. Higher orders cannot change it: two-loop corrections cancel by $Z_1=Z_2$, and Fujikawa's Jacobian is a one-loop determinant. Hence $\pi^{0}\to\gamma\gamma$, which the classical axial symmetry would forbid, has rate
@@ -44,7 +46,8 @@ $$
 N_{c}(Q_u^{2}-Q_d^{2})=3\Bigl(\frac49-\frac19\Bigr)=1 ,
 $$
 
-so the bracket is one and the expression is the full result — 't Hooft matching. With $\alpha=1/137.036$, $m_\pi=134.98$ MeV and $f_\pi=92.4$ MeV it gives $\Gamma=7.7$ eV and $\tau=(h/2\pi)/\Gamma=8.5\times10^{-17}$ s against the measured $8.4\times10^{-17}$ s. The vector identity is exact and the axial one anomalous: no regulator preserves both, the dimensional regulator keeps the vector one, and the axial anomaly is the price of the vector's exactness.
+so the bracket is one and the expression is the full result — 't Hooft matching. With $\alpha^{-1}=137.036$,
+the pion constants $m_\pi=4.41\times10^{-21}$ and $f_\pi=3.02\times10^{-21}$ give $\Gamma=2.52\times10^{-28}$ and $\tau=1/(2\pi\Gamma)=6.29\times10^{26}$ against the measured $6.21\times10^{26}$. The vector identity is exact and the axial one anomalous: no regulator preserves both, the dimensional regulator keeps the vector one, and the axial anomaly is the price of the vector's exactness.
 
 ### 4. The theta term is this anomaly read backwards
 
@@ -90,7 +93,7 @@ The axioms are Wightman's — fields as operator-valued distributions on a commo
 
 1. The identity $(p'-p)_\mu\Gamma_\mu=S^{-1}(p')-S^{-1}(p)$ is exact, and differentiating it gives $Z_1=Z_2$, so $ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$ and only $F_1(0)=1$ is fixed.
 2. The abelian BRST operator is nilpotent with a free ghost, so its cohomology at ghost number zero is the physical space and equals the Gupta–Bleuler quotient.
-3. The axial anomaly $ϙ^{2}F\tilde F/(16\pi^{2})$ is one-loop exact and yields $7.7$ eV and $8.5\times10^{-17}$ s for the pion through a bracket $N_c(Q_u^{2}-Q_d^{2})=1$.
+3. The axial anomaly $ϙ^{2}F\tilde F/(16\pi^{2})$ is one-loop exact and yields $2.52\times10^{-28}$ and $6.29\times10^{26}$ for the pion through a bracket $N_c(Q_u^{2}-Q_d^{2})=1$.
 4. The trace anomaly $\beta F^{2}/(2ϙ)=ϙ^{2}F^{2}/(24\pi^{2})$ is the running's coefficient, and $7ϙ^{2}/(36\pi^{2})$ for the full content.
 5. The anomalies are two, not three, and the axioms hold perturbatively but not yet beyond.
 
@@ -100,6 +103,6 @@ The Ward identity is exact and makes the charge universal, BRST's cohomology is 
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric $\delta_{\mu\nu}$, weight $(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, $\alpha^{-1}=137.036$, quantum $2\pi/h$, gauge coupling $2\piϙ/h$), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric $\delta_{\mu\nu}$, weight $(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, $\alpha^{-1}=137.036$, quantum $2\pi$, gauge coupling $2\piϙ$), the checks list, the summary, the notation table and the further reading.
 
-Kept: the tree check, momentum transfer, vertex split and differentiation, $Z_1=Z_2$ with $ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$, and the $F_1/F_2$ split; the BRST transformations, nilpotency, free ghost, gauge-fixing fermion and $\xi$-exactness; the axial display, contraction argument, one-loop exactness, pion bracket and the $7.7$ eV/$8.5\times10^{-17}$ s numbers; the trace algebra with $\tfrac{14}{3}$, $-\tfrac{56}{9}$ and $7ϙ^{2}/(36\pi^{2})$; the two-not-three correction, four-category table, axioms and $-\tfrac{20}{9}$ cubic sum.
+Kept: the tree check, momentum transfer, vertex split and differentiation, $Z_1=Z_2$ with $ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$, and the $F_1/F_2$ split; the BRST transformations, nilpotency, free ghost, gauge-fixing fermion and $\xi$-exactness; the axial display, contraction argument, one-loop exactness, pion bracket and the $2.52\times10^{-28}$/$6.29\times10^{26}$ numbers; the trace algebra with $\tfrac{14}{3}$, $-\tfrac{56}{9}$ and $7ϙ^{2}/(36\pi^{2})$; the two-not-three correction, four-category table, axioms and $-\tfrac{20}{9}$ cubic sum.
