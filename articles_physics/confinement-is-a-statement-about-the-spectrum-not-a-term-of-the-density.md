@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/confinement-is-a-statement-about-the-spectrum-not-a-term-of-the-density_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -13,7 +14,7 @@ density to confine would have to be gauge invariant and would have to know about
 is a property of the solution set and not of the integrand.
 
 **The number it prints.** None for a confining term, because none exists; the numbers it can print are the spectrum's,
-and they are inputs: $\sqrt\sigma=420$ MeV and $M_{\text{lightest}}=0.94$ GeV. The corner's own number is
+and they are inputs: $\sqrt\sigma=1.37\times10^{-20}$ and $M_{\text{lightest}}=3.07\times10^{-20}$. The corner's own number is
 $1/\alpha_s=8.48$, which is where it is not.
 
 **What it refuses.** It refuses a confining term. It refuses the linear potential as a term in $\mathcal L$. And it
@@ -24,7 +25,7 @@ confinement, as the planar article says.
 
 $$
 \boxed{\;\text{no term }\Delta\mathcal L_{\text{conf}}\ \text{exists that is gauge invariant and confines};\qquad
-\sqrt\sigma=420\ \mathrm{MeV},\quad M_{\text{lightest}}=0.94\ \mathrm{GeV}\ (\text{inputs})\;}
+\sqrt\sigma=1.37\times10^{-20},\quad M_{\text{lightest}}=3.07\times10^{-20}\ (\text{inputs})\;}
 $$
 
 **Standing.** $g_s$, $\theta$ and six masses are the density's eight parameters; a confining term would be a ninth and
@@ -57,10 +58,10 @@ confinement from its own expansion.
 
 ## The Solutions
 
-**The spectrum's numbers.** $\sqrt\sigma=420$ MeV, so $\sigma=0.176\ \mathrm{GeV}^2$; $M_{\text{lightest}}=0.94$ GeV.
+**The spectrum's numbers.** $\sqrt\sigma=1.37\times10^{-20}$, so $\sigma=1.88\times10^{-40}$; $M_{\text{lightest}}=3.07\times10^{-20}$.
 Both are inputs.
 
-**The corner's number.** $1/\alpha_s=8.48$ at the $Z$ pole, $3.74$ at $2$ GeV: the corner's coordinate, which is not a
+**The corner's number.** $1/\alpha_s=8.48$ at the $Z$ pole, $3.74$ at $6.54\times10^{-20}$: the corner's coordinate, which is not a
 spectrum.
 
 **The comparison.** $940/420=2.24$: the lightest hadron is $2.24$ times the string tension's square root. The two
@@ -70,7 +71,7 @@ numbers are the spectrum's, and neither is a term.
 cannot bridge them. The bridge is the solution set, and the article names it.
 
 
-**The spectrum as the definition.** $\sqrt\sigma=420$ MeV and $M_{\text{lightest}}=0.94$ GeV are the inputs, and the
+**The spectrum as the definition.** $\sqrt\sigma=1.37\times10^{-20}$ and $M_{\text{lightest}}=3.07\times10^{-20}$ are the inputs, and the
 statement is that they are the whole content: confinement is the absence of coloured states below the gap, and the gap
 is measured by the lightest colour-singlet mass. So confinement is a property of the spectrum and not of a term.
 
@@ -79,7 +80,7 @@ term cannot produce an area law: the area law is a statement about the vacuum's 
 a property of the state and not of the Lagrangian's local structure. Elitzur's theorem forbids the local order parameter
 that a term would need.
 
-**What the solutions establish.** A gap of $0.94$ GeV, a tension of $420$ MeV, and no ninth parameter. The density's
+**What the solutions establish.** A gap of $3.07\times10^{-20}$, a tension of $1.37\times10^{-20}$, and no ninth parameter. The density's
 eight parameters are the whole input, and confinement is what the eight produce at strong coupling, which is why a term
 for it would be double counting.
 
@@ -93,21 +94,21 @@ takes the gap as an input and does not derive it, which is the honest division: 
 integrated out. That is the same corner 4 logic applied to the hadronic scale, and it is why the corpus treats
 confinement as a boundary condition on the effective theory rather than as a term in it.
 
-**What the effective theory refuses.** A derivation of its own cutoff. The gap is $0.94$ GeV and the theory below it does
+**What the effective theory refuses.** A derivation of its own cutoff. The gap is $3.07\times10^{-20}$ and the theory below it does
 not say why; a calculation that claims to derive the gap from the effective theory has smuggled it in as a coefficient.
 The article's claim is the division of labour, and the refusal is the division's price.
 
 ## The Chain
 
-**The chain from the tension to the gap.** $\sqrt\sigma=420$ MeV gives the linear potential $\sigma r$, which gives the
-Regge slope $1/(2\pi\sigma)$, which gives the lightest meson's mass. At $N=3$ the chain's output is $0.94$ GeV, the
+**The chain from the tension to the gap.** $\sqrt\sigma=1.37\times10^{-20}$ gives the linear potential $\sigma r$, which gives the
+Regge slope $1/(2\pi\sigma)$, which gives the lightest meson's mass. At $N=3$ the chain's output is $3.07\times10^{-20}$, the
 lightest colour-singlet mass, and it is the gap that defines confinement.
 
 **Where the chain starts.** It starts from $\sqrt\sigma$, which is an input and not a derived quantity in this corner.
 The density's eight parameters do not include it, and the chain's first link is therefore outside the corner's
 computational reach, which is why the corpus treats the gap as a boundary condition.
 
-**What the chain establishes.** A gap of $0.94$ GeV from a tension of $420$ MeV, with the first link assumed. The
+**What the chain establishes.** A gap of $3.07\times10^{-20}$ from a tension of $1.37\times10^{-20}$, with the first link assumed. The
 article's claim is that no term of the density can supply that link, and the chain's shape is the argument: a term would
 have to be local, gauge invariant, and produce an area law, and no such term exists.
 
@@ -128,8 +129,8 @@ confinement is not a term.
 
 1. **The parameter count.** Eight, and a confining term would be a ninth.
 2. **The invariance constraint.** Every term is a singlet; a linear-potential term is not local.
-3. **The string tension.** $\sqrt\sigma=420$ MeV, so $\sigma=0.176\ \mathrm{GeV}^2$.
-4. **The lightest hadron.** $0.94$ GeV.
+3. **The string tension.** $\sqrt\sigma=1.37\times10^{-20}$, so $\sigma=1.88\times10^{-40}$.
+4. **The lightest hadron.** $3.07\times10^{-20}$.
 5. **Their ratio.** $940/420=2.24$.
 6. **The corner's coordinate.** $1/0.1179=8.48$, which is not a spectrum's number.
 
@@ -139,7 +140,7 @@ Confinement is not a term of the density: no gauge-invariant local term can prod
 spoiling the short-distance physics that the standard eight-parameter density already fits.
 
 Confinement's content is a property of the solution set – which states exist and how their energies grow with
-separation – and the numbers are $\sqrt\sigma=420$ MeV and $0.94$ GeV, both inputs.
+separation – and the numbers are $\sqrt\sigma=1.37\times10^{-20}$ and $3.07\times10^{-20}$, both inputs.
 
 The corner refuses a confining term, a linear potential in $\mathcal L$, and the derivation of confinement from its own
 expansion. The density stays at eight parameters and the spectrum carries the statement.
@@ -148,9 +149,9 @@ expansion. The density stays at eight parameters and the spectrum carries the st
 
 | Symbol | Meaning |
 |---|---|
-| $\sigma$ | the string tension, $0.176\ \mathrm{GeV}^2$ |
-| $\sqrt\sigma$ | $420$ MeV |
-| $M_{\text{lightest}}$ | $0.94$ GeV |
+| $\sigma$ | the string tension, $1.88\times10^{-40}$ |
+| $\sqrt\sigma$ | $1.37\times10^{-20}$ |
+| $M_{\text{lightest}}$ | $3.07\times10^{-20}$ |
 | $G_{\mu\nu}$ | the field strength |
 | $D_\mu$ | the covariant derivative |
 
