@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-four-component-spinor-without-pair-production-what-the-classical-cut-keeps-and-what-it-only-deletes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The classical corner keeps the whole Dirac structure — four components, both energy signs, charge conjugation and the tree moment $g=2$ — and deletes only the transition amplitude between the branches. It is the Dirac theory with no pair channel, not the Dirac theory with the loop switched off.
 
 $$
@@ -52,7 +54,7 @@ The squared form carries the tree magnetic moment, $g=2$ exactly, and the axial 
 
 ### 6. The Klein step: kinematics without dynamics
 
-A potential step of height $V_{0}>2m_ec^{2}=1.022$ MeV over a Compton wavelength $2.426\times10^{-12}$ m transmits a classical wave into the negative-energy branch. The transmission coefficient is computable without a loop. The *rate* at which a physical pair appears is not, because that is the loop amplitude. At $B_{\mathrm c}=4.4\times10^{9}$ T, or $E_{\mathrm c}=1.3\times10^{18}$ V/m, the deleted channel stops being a correction and the classical solution stops being the leading description; no laboratory field is within twelve orders of that.
+A potential step of height $V_{0}>2m_ec^{2}=3.340\times10^{-23}$ over a Compton wavelength $5.988\times10^{22}$ transmits a classical wave into the negative-energy branch. The transmission coefficient is computable without a loop. The *rate* at which a physical pair appears is not, because that is the loop amplitude. At $B_{\mathrm c}=5.12\times10^{-44}$, or $E_{\mathrm c}=5.12\times10^{-44}$, the deleted channel stops being a correction and the classical solution stops being the leading description; no laboratory field is within twelve orders of that.
 
 ### 7. The chain, and the link it lacks
 
@@ -60,7 +62,7 @@ Density, propagator, vertex, amplitude, rate: every link is present at $\varepsi
 
 ### 8. Where the deletion stops being exact
 
-$B_{\mathrm c}=m_e^{2}c^{2}/(e\,h/2\pi)=4.4\times10^{9}$ T marks where the negative-energy solutions stop being inert. At a Klein step above $2m_ec^{2}$ the transmitted coefficient is below one, and the deficit is the pair-production amplitude the corner has deleted: correct as a solution of the equation, incomplete as physics. Zitterbewegung survives as an oscillation between two solutions and not as a transition between them.
+$B_{\mathrm c}=m_e^{2}c^{2}/(e/(2\pi))=5.12\times10^{-44}$ marks where the negative-energy solutions stop being inert. At a Klein step above $2m_ec^{2}$ the transmitted coefficient is below one, and the deficit is the pair-production amplitude the corner has deleted: correct as a solution of the equation, incomplete as physics. Zitterbewegung survives as an oscillation between two solutions and not as a transition between them.
 
 ## The Ledger in a Table
 
@@ -72,7 +74,7 @@ $B_{\mathrm c}=m_e^{2}c^{2}/(e\,h/2\pi)=4.4\times10^{9}$ T marks where the negat
 | Fock space | smaller, not different |
 | cross sections | tree only |
 | $Z$itterbewegung | kept as an oscillation, not a transition |
-| critical field | $B_{\mathrm c}=4.4\times10^{9}$ T, the deletion's edge |
+| critical field | $B_{\mathrm c}=5.12\times10^{-44}$, the deletion's edge |
 
 ## What the Article Does Not Claim
 

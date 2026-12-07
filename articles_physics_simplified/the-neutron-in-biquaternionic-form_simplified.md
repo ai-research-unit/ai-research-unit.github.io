@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-neutron-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The framework can represent a neutral spin-$\tfrac12$ field, can state the neutron's neutrality as a constraint, and then stops: nothing here distinguishes its neutron from the Standard Model's, since the framework reaches only the generic fermion structure they share and every neutron-specific fact is imported.
 
 The field is a generic element of the algebra, $\tilde{\Xi}=\tilde{\Xi}_L+\tilde{\Xi}_R\in\mathbb{B}$, with $\tilde{\Xi}_L$ and $\tilde{\Xi}_R$ its two chirality values at the declared axis $\vec{u}=\vec{e}_z$, obeying the one-sided chiral pair
@@ -11,7 +13,7 @@ $$
 \tilde{\nabla}_\Phi\tilde{\Xi}_R=2\pi\nu_{m_n}\tilde{\Xi}_L,\qquad(\tilde{\nabla}_\Phi)^{\natural}\tilde{\Xi}_L=2\pi\nu_{m_n}\tilde{\Xi}_R,
 $$
 
-with $\nu_{m_n}=m_nc/h$ the neutron's mass wave number, $m_n=1.6749\times10^{-27}$ kg its mass, and $\tilde{\nabla}_\Phi$ the algebra's gradient.
+with $\nu_{m_n}=m_nc$ the neutron's mass wave number, $m_n=3.070\times10^{-20}$ its mass, and $\tilde{\nabla}_\Phi$ the algebra's gradient.
 
 The representation is generic: the algebra is simple, with one class of simple carrier, so every structureless spin-$\tfrac12$ field is an element of the same algebra with the same two values — and the neutron is distinguished from the electron here only by the two numbers inserted, $m_n$ and its charge.
 
@@ -25,7 +27,7 @@ $$
 b=\frac{\varkappa_L+\varkappa_R}{2}e_t+\frac{i}{2}(\varkappa_L-\varkappa_R)\vec{e}_z\in\mathbb{B}_\Psi,
 $$
 
-the independent chirality charges $\varkappa_L,\varkappa_R$ being parameters the algebra does not fix, and the bare Dirac mass invariant if and only if $\varkappa_L=\varkappa_R$. The element $b$ is Hermitian and central only in the vector-like case, and the covariant derivative is $D_{\imath}\tilde{\Xi}=\partial\tilde{\Xi}/\partial R_{\imath}+\frac{2\pi i}{h}A_{\imath}\tilde{\Xi}b$, with $[D_{\imath},D_{\jmath}]\tilde{\Xi}=\frac{2\pi i}{h}F_{\imath\jmath}\tilde{\Xi}b$.
+the independent chirality charges $\varkappa_L,\varkappa_R$ being parameters the algebra does not fix, and the bare Dirac mass invariant if and only if $\varkappa_L=\varkappa_R$. The element $b$ is Hermitian and central only in the vector-like case, and the covariant derivative is $D_{\imath}\tilde{\Xi}=\partial\tilde{\Xi}/\partial R_{\imath}+2\pi iA_{\imath}\tilde{\Xi}b$, with $[D_{\imath},D_{\jmath}]\tilde{\Xi}=2\pi iF_{\imath\jmath}\tilde{\Xi}b$.
 
 A state is neutral when the charge gives it zero, $\tilde{\Xi}b=0$, and the kernel is elementary: if both charges are nonzero only $\tilde{\Xi}=0$ is neutral; if $\varkappa_L=0$ and $\varkappa_R\neq0$ the neutral elements are those with vanishing right part, and symmetrically; if both vanish every element is neutral.
 
@@ -43,7 +45,7 @@ So the neutron's defining structural facts — baryon number one, three constitu
 
 Applying the Dirac equation's $1/2m$ coefficient under minimal coupling to a neutral structureless fermion gives $\vec{\mu}=(g\varkappa/2m)\vec{S}=0$ for $\varkappa=0$, for any $g$ — and the electron article's tree-level result is $g=2$. The measured value is $\mu_n=-1.9130427\,\mu_N\neq0$, with negative sign; the nonzero value is direct evidence that the neutron is not structureless, arising in standard physics from the charged quarks and their spin and orbital motion inside the singlet, and the framework has neither the charged constituents nor the binding.
 
-The same boundary shows in the decay: the free neutron beta-decays with a mean lifetime of about $880$ s, and the framework contains no weak chiral structure — its centre is vector-like, and no chiral symmetry group is derived.
+The same boundary shows in the decay: the free neutron beta-decays with a mean lifetime of about $6.512\times10^{45}$, and the framework contains no weak chiral structure — its centre is vector-like, and no chiral symmetry group is derived.
 
 ### 4. The ledger: derived, represented, outside
 
@@ -72,7 +74,7 @@ Three gaps are structural and cannot be closed by better notation — the strong
 1. The neutron is represented as a generic spin-$\tfrac12$ element $\tilde{\Xi}=\tilde{\Xi}_L+\tilde{\Xi}_R$ obeying the one-sided chiral pair with coefficient $2\pi\nu_{m_n}$, and the representation is generic because the algebra is simple.
 2. Neutrality is the constraint $\tilde{\Xi}b=0$ with $b=\frac{\varkappa_L+\varkappa_R}{2}e_t+\frac i2(\varkappa_L-\varkappa_R)\vec{e}_z$, and its kernel shows that a neutral element must carry a single chirality, on which the massive pair collapses.
 3. A neutral three-constituent state would need $n_L\varkappa_L+n_R\varkappa_R=0$ with $n_L+n_R=3$, but the strong group, the triplet carrier and confinement are all absent, so the composite character is outside.
-4. The tree-level moment of a neutral structureless fermion vanishes, while $\mu_n=-1.9130427\,\mu_N\neq0$ is direct evidence of compositeness that the framework cannot supply, and the same holds for the $\sim880$ s lifetime.
+4. The tree-level moment of a neutral structureless fermion vanishes, while $\mu_n=-1.9130427\,\mu_N\neq0$ is direct evidence of compositeness that the framework cannot supply, and the same holds for the $\sim6.512\times10^{45}$ lifetime.
 5. The mass, the charge and the identification are represented rather than derived, so nothing distinguishes this neutron from the Standard Model's and no prediction is made.
 
 ## One-Sentence Version
@@ -83,4 +85,4 @@ The framework represents a neutral spin-$\tfrac12$ field and states the neutron'
 
 - The introduction's full framing, the subsection on the two Dirac equations and Kravchenko's operator, the norm-one element remark, the discussion of the doubled Lanczos system's price, the legacy Pauli and gamma formulation, the summary, the notation table and the further reading.
 
-Kept: the claim; the field with the chiral pair and $\nu_{m_n}$; the genericity argument; the charge $b$ with its central case, the covariant derivative and its commutator; the four-case kernel; the collapse $0=\nu_{m_n}\tilde{\Xi}_L$ with the pull-in-opposite-directions verdict; the three-constituent condition with the $(1,2)$ example and the quark-charge refusal; the three structural absences with $\mathrm{U}(2)$ and the even-dimension argument; the vanishing tree-level moment with $g=2$; $\mu_n=-1.9130427\,\mu_N$ and the $880$ s lifetime; the four-status ledger; the $0.14\%$ near-degeneracy and the Gürsey pairing; and the named gaps with the no-prediction conclusion.
+Kept: the claim; the field with the chiral pair and $\nu_{m_n}$; the genericity argument; the charge $b$ with its central case, the covariant derivative and its commutator; the four-case kernel; the collapse $0=\nu_{m_n}\tilde{\Xi}_L$ with the pull-in-opposite-directions verdict; the three-constituent condition with the $(1,2)$ example and the quark-charge refusal; the three structural absences with $\mathrm{U}(2)$ and the even-dimension argument; the vanishing tree-level moment with $g=2$; $\mu_n=-1.9130427\,\mu_N$ and the $6.512\times10^{45}$ lifetime; the four-status ledger; the $0.14\%$ near-degeneracy and the Gürsey pairing; and the named gaps with the no-prediction conclusion.

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *Origin of the Model* slot of the classical corner of *Biquaternion Universe
@@ -40,7 +42,7 @@ $2.32\times10^{-3}$ knows whether that number is an upper or a lower bound on th
 **Standing.** The charge is $e$ with $e^{2}/(4\pi)=\alpha=1/137.036$, the group is one abelian factor, and the
 charged content is the fermion list with charges $Q_f$. The scale $\mu$ is the momentum scale of the observable,
 not a cutoff: the corner has no cutoff, because it has no loop to cut off. The two reference scales are
-$m_e=0.511$ MeV and $M_Z=91.19$ GeV, and the five decades between them are $\ln(M_Z/m_e)=11.97$.
+$m_e=1.670\times10^{-23}$ and $M_Z=2.980\times10^{-18}$, and the five decades between them are $\ln(M_Z/m_e)=11.97$.
 
 ## Origin of the Model
 
@@ -53,7 +55,7 @@ $$
 $$
 
 with the optional charged scalar line dropped or kept as the case requires. Nothing in the density carries a factor
-of $h/2\pi$ explicitly; the constant enters through the loop measure and through the commutation of the fields.
+of $1/(2\pi)$ explicitly; the constant enters through the loop measure and through the commutation of the fields.
 Sending it to zero therefore does not delete a term of the density. It deletes the *correction* to each term, and
 the correction is what the remainder measures.
 
@@ -203,14 +205,14 @@ seen from the other side of an operation it never performs.
 
 | scale | $\alpha$ | $\alpha^{-1}$ | $\alpha/\pi$ | what fixes the number |
 |---|---|---|---|---|
-| $m_e=0.511$ MeV | $1/137.036$ | $137.036$ | $2.32\times10^{-3}$ | the atomic measurement |
-| $M_Z=91.19$ GeV | $1/127.95$ | $127.95$ | $2.49\times10^{-3}$ | the electroweak fit |
+| $m_e=1.670\times10^{-23}$ | $1/137.036$ | $137.036$ | $2.32\times10^{-3}$ | the atomic measurement |
+| $M_Z=2.980\times10^{-18}$ | $1/127.95$ | $127.95$ | $2.49\times10^{-3}$ | the electroweak fit |
 
 The two rows are the same formula at two scales. The first is the corner's remainder where the corpus's bound-state
 numbers live; the second is where the category's parent was matched. Between them the remainder grows by a factor
 $1.071$, and the factor is the ratio of the couplings and nothing else.
 
-**The five decades.** $\ln(91.19\,\mathrm{GeV}/0.511\,\mathrm{MeV})=11.97$, which is $5.20$ decades. The
+**The five decades.** $\ln(2.980\times10^{-18}/1.670\times10^{-23})=11.97$, which is $5.20$ decades. The
 remainder's fractional growth per decade is
 $b\alpha\ln10=0.2122\times7.297\times10^{-3}\times2.303=3.57\times10^{-3}$, so over $5.20$ decades it is $1.85$ per
 cent per active species — the seven per cent of the two-row table is the same number with the muon and the tau
@@ -221,7 +223,7 @@ added, and the hadronic piece is the input that fills the rest.
 1. The remainder at the electron mass. $\alpha/\pi=7.297\times10^{-3}/3.1416=2.32\times10^{-3}$.
 2. The remainder at the $Z$. $\alpha(M_Z)/\pi=7.815\times10^{-3}/3.1416=2.49\times10^{-3}$.
 3. The ratio. $2.49/2.32=1.071$, equal to $137.036/127.95$ to three digits.
-4. The scale range. $\ln(91.19\,\mathrm{GeV}/0.511\,\mathrm{MeV})=11.97$, that is $5.20$ decades.
+4. The scale range. $\ln(2.980\times10^{-18}/1.670\times10^{-23})=11.97$, that is $5.20$ decades.
 5. The slope. $b=2/(3\pi)=0.2122$ for one unit-charge species.
 6. The derivative. $\mathrm d(\alpha/\pi)/\mathrm d\ln\mu=(2/3\pi^{2})\sum Q^{2}\alpha^{2}>0$.
 7. The logarithmic derivative. $b\alpha=0.2122\times7.297\times10^{-3}=1.55\times10^{-3}$.
@@ -265,8 +267,8 @@ error bar.
 | $b$ | $\frac{2}{3\pi}\sum_fQ_f^{2}$, the beta function's coefficient |
 | $Q_f$ | the charge of species $f$ in units of $e$ |
 | $\mu$ | the momentum scale of the observable |
-| $m_e$ | $0.511$ MeV, the lower end of the range |
-| $M_Z$ | $91.19$ GeV, the upper end of the range |
+| $m_e$ | $1.670\times10^{-23}$, the lower end of the range |
+| $M_Z$ | $2.980\times10^{-18}$, the upper end of the range |
 | $M_{\mathrm{VR}}$ | the boundary between the two phases |
 | $F_2(0)$ | the vertex form factor at zero momentum, $\alpha/2\pi$ |
 

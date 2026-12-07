@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Corner 5 takes $1/N\to0$ at fixed $g_s^2N$. At $N=3$ the two parameters are $1/N=0.333$ and $g_s^2N=4\pi\alpha_sN=4.44$: both of order one, so the planar limit is an exact bookkeeping and not an approximation. It fixes $N$ scalings – meson mass $N^0$, width $N^{-1}$, baryon mass $N^1$ – and delivers no small expansion parameter.
 
 $$
@@ -40,7 +42,7 @@ $1/N=0.333$; $g_s^2=4\pi\times0.1179=1.4815$, so $g_s^2N=4.444$. Neither is smal
 Order one, then $0.111$, then $0.012$: a geometric-looking fall whose coefficients nevertheless grow factorially in a full treatment.
 
 ### 7. The baryon's per-quark mass
-$0.94/3=0.313$ GeV; five colours would give $1.57$ GeV. Only the baryon's mass grows with $N$; the meson's does not.
+$3.072\times10^{-20}/3=1.023\times10^{-20}$; five colours would give $5.130\times10^{-20}$. Only the baryon's mass grows with $N$; the meson's does not.
 
 ### 8. What the corner refuses
 The limit as an approximation, the separate tuning of the two parameters, and a leading planar number read as a prediction.

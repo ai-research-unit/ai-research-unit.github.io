@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The remainder of $\varepsilon_{\mathrm{cls}}\to0$ is $\alpha/\pi$ evaluated at the scale of the observable, so it grows with the scale because $\beta>0$: $2.32\times10^{-3}$ at the electron mass and $2.49\times10^{-3}$ at $M_Z$. The primordial phase's corner runs the other way.
 
 $$
@@ -19,7 +21,7 @@ $$
 
 ### 1. The corner deletes a correction, not a term
 
-The density is fixed, $-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_f\bar\psi_f(i\gamma_\mu D_\mu-m_f)\psi_f$, and no term in it carries $h/2\pi$ explicitly. Sending $\varepsilon_{\mathrm{cls}}\to0$ therefore deletes the *loop correction* to each coefficient, not the coefficient. The remainder is the correction over the tree term, which is one, so it is a pure number: $\alpha/\pi$ times a logarithm or a constant. There is no absolute size to quote, because the density offers no unit for one.
+The density is fixed, $-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_f\bar\psi_f(i\gamma_\mu D_\mu-m_f)\psi_f$, and no term in it carries $1/(2\pi)$ explicitly. Sending $\varepsilon_{\mathrm{cls}}\to0$ therefore deletes the *loop correction* to each coefficient, not the coefficient. The remainder is the correction over the tree term, which is one, so it is a pure number: $\alpha/\pi$ times a logarithm or a constant. There is no absolute size to quote, because the density offers no unit for one.
 
 ### 2. Where the ratio comes from
 
@@ -45,7 +47,7 @@ Every matter loop screens, so $b>0$ and the remainder grows with the scale. Anti
 
 ### 4. The arithmetic of the growth
 
-$\ln(M_Z/m_e)=\ln(91.19\,\mathrm{GeV}/0.511\,\mathrm{MeV})=11.97$, five decades. With one species active the inverse charge shifts by $b\ln(M_Z/m_e)=2.54$, the electron-only piece of the measured $9.09$; the rest is the muon, the tau and the hadrons. The ratio of the remainders is the ratio of the couplings,
+$\ln(M_Z/m_e)=\ln(2.980\times10^{-18}/1.670\times10^{-23})=11.97$, five decades. With one species active the inverse charge shifts by $b\ln(M_Z/m_e)=2.54$, the electron-only piece of the measured $9.09$; the rest is the muon, the tau and the hadrons. The ratio of the remainders is the ratio of the couplings,
 
 $$
 \frac{\alpha(M_Z)}{\alpha(m_e)}=\frac{137.036}{127.95}=1.0710,

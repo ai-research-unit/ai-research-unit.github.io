@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-case-whose-dynamics-is-classical-and-whose-scale-is-not_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The classical limit $\varepsilon_{\mathrm{cls}}\to0$ asks a quantum theory what it retains when the loops are switched
@@ -20,11 +22,11 @@ $$
 *already classical* — the plane waves solve the classical field equation, the Wong pair is the classical guidance
 equation differentiated, the fluid equations are the classical conservation laws, and the instanton is a
 configuration with $S=8\pi^{2}/g_{4}^{2}$ — so the limit does not touch it. What the limit touches is the one thing
-in the case that is a loop effect: the running of $g_{4}$, hence $b_{0}$, hence the Landau pole at $28.4$ GeV,
+in the case that is a loop effect: the running of $g_{4}$, hence $b_{0}$, hence the Landau pole at $9.280\times10^{-19}$,
 which is the case's only dimensionful number. **The corner keeps the dynamics and removes the scale, and the two
 statements have different evidence.**
 
-**The scope.** Above $M_{\mathrm{VR}}=2.5\times10^{5}$ GeV, on rows $1$ and $2$ only. The case is a truncation and
+**The scope.** Above $M_{\mathrm{VR}}=8.169\times10^{-15}$, on rows $1$ and $2$ only. The case is a truncation and
 not a value: it deletes rows $3$ to $11$, so every comparison with the parent owes the scalar sector as its error
 bar. No value of $g_{4}$ is used or claimed here, and no number is computed beyond the ones the corpus prints.
 
@@ -57,7 +59,7 @@ generated scalar mass and no flat direction to lift.
 | the instanton's action $8\pi^{2}/g_{4}^{2}$ | the curvature square's integral | kept, it is classical |
 | the instanton's weight | the loop count in the exponent | removed |
 | the running, $b_{0}=12$ | one loop | removed |
-| $M_{\mathrm{pole}}\approx28.4$ GeV | the one-loop crossing of $1/g_{4}^{2}$ | removed |
+| $M_{\mathrm{pole}}\approx9.280\times10^{-19}$ | the one-loop crossing of $1/g_{4}^{2}$ | removed |
 | the condensate $\langle\bar\xi\xi\rangle$ | loops below $M_{\mathrm{VR}}$ | removed |
 
 **Why the sort is not a formality.** Six of the ten rows are kept, each an object an article of the corpus already
@@ -81,7 +83,7 @@ $$
 \frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
 $$
 
-Both equations are statements about a prescribed classical connection. There is no $\hbar$ in either, and there is
+Both equations are statements about a prescribed classical connection. There is no action constant in either, and there is
 no third term, because the scalar force that would supply one has no field to act on.
 
 **The fluid.** The connection's equation read as a vorticity transport, with the fermion current as the only
@@ -115,7 +117,7 @@ add to it.
 | *The Force* | the Wong pair for $p_{\imath}$ and $Q_{a}$ | the charge's renormalisation, a two-loop statement |
 | *The Fluid* | the sourced Gauss law and the vorticity transport | the current's anomalous divergence |
 | *The Diagram* | the three vertex types and their propagators | the loop corrections those vertices carry |
-| *The Chain* | $Z=\int\mathcal{D}A\,\mathcal{D}\xi\,e^{iS}$ | the whole of the $h/2\pi$ expansion |
+| *The Chain* | $Z=\int\mathcal{D}A\,\mathcal{D}\xi\,e^{iS}$ | the whole of the expansion in $1/(2\pi)$ |
 
 **What the table establishes.** In every row the equation is the case's and the loop's contribution is a correction
 to a coefficient inside it, never a new term. That is why the corner can leave the equations standing and remove the
@@ -130,13 +132,13 @@ deletes a physical effect rather than a number, and the next section is about it
 
 **The chain.** $b_{0}=12$ is a one-loop coefficient. With it the coupling runs,
 $1/g_{4}^{2}(\mu)=1/g_{4}^{2}(M_{X})+(12/8\pi^{2})\ln(\mu/M_{X})$, and the one-loop line crosses zero at
-$M_{\mathrm{pole}}\approx28.4$ GeV, $3.9$ decades below $M_{\mathrm{VR}}$. At $\varepsilon_{\mathrm{cls}}\to0$ the coefficient is not
+$M_{\mathrm{pole}}\approx9.280\times10^{-19}$, $3.9$ decades below $M_{\mathrm{VR}}$. At $\varepsilon_{\mathrm{cls}}\to0$ the coefficient is not
 there to run, so the crossing is not there either, and no dimensionful number is left in the theory at all.
 
 **What that means dimensionally.** With $[r]=-1$, $[A]=1$, $[\xi]=3/2$ and $[g_{4}]=0$, every term of the two rows
 has dimension four and the only dimensionful quantities are the coordinates. The classical action is invariant
 under $r\to\lambda r$ with the fields rescaled, because every coefficient is a number. The removal is exact rather
-than approximate: a limit on $h/2\pi$ cannot leave a fraction of a one-loop coefficient behind.
+than approximate: a limit on the action constant cannot leave a fraction of a one-loop coefficient behind.
 
 | field or parameter | mass dimension | comment |
 | --- | --- | --- |
@@ -152,7 +154,7 @@ into the wrong column; the companion article states the difference between the c
 
 ## What a Quantum User Would Compute Instead
 
-**The list.** Restore $h/2\pi$ and the case has four quantum objects: the running of $g_{4}$; the trace of the
+**The list.** Restore the action constant and the case has four quantum objects: the running of $g_{4}$; the trace of the
 energy-momentum tensor, $T^{\imath}_{\ \imath}=(b_{0}/32\pi^{2})F^{2}$ at one loop; the axial anomaly, whose
 coefficient counts the eight Weyl fields; and the theta angle's unobservability, which the anomaly makes exact
 because the fermions are massless.
@@ -234,7 +236,7 @@ articles are not residues of a limit but the case's own classical content.
 | $\xi_{f}$ | the eight Weyl fields, four Dirac, massless |
 | $g_{4}$ | the case's one constant, dimensionless |
 | $S$ | the instanton action, $8\pi^{2}/g_{4}^{2}$ |
-| $M_{\mathrm{pole}}$ | $\approx28.4$ GeV, a one-loop crossing and not a physical scale |
+| $M_{\mathrm{pole}}$ | $\approx9.280\times10^{-19}$, a one-loop crossing and not a physical scale |
 | $Q_{a}$ | the adjoint charge carried along a trajectory |
 
 ## Further Reading
