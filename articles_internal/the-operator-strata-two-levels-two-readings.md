@@ -325,7 +325,7 @@ $$
 B^{2}(\tilde\Upsilon)=-\lvert\vec\nu_{\Phi}\rvert^{2},
 $$
 
-in the informational shape, with the imaginary unit on the space part and $\vec\nu_\Phi=\vec p/h$; the prose below says momentum where it means the physics and writes the symbol where it means the element; the material shape $\tilde\Upsilon_{\Phi}=i\nu'_{t}e_{t}+\vec\nu_{\Phi}$ carries it on the time part instead, and that is $-i$ times this one, which flips both the norm's and the bit's sign. **The four subsections give the symbol of each stratum and the dimension of the kernel of $L_{\tilde\Upsilon}$, which is the dimension of the solution space of the first-order equation at that momentum.**
+in the informational shape, with the imaginary unit on the space part and $\vec\nu_\Phi=\vec p$; the prose below says momentum where it means the physics and writes the symbol where it means the element; the material shape $\tilde\Upsilon_{\Phi}=i\nu'_{t}e_{t}+\vec\nu_{\Phi}$ carries it on the time part instead, and that is $-i$ times this one, which flips both the norm's and the bit's sign. **The four subsections give the symbol of each stratum and the dimension of the kernel of $L_{\tilde\Upsilon}$, which is the dimension of the solution space of the first-order equation at that momentum.**
 
 ### 2.1 N-Regular, Spectrally Regular
 

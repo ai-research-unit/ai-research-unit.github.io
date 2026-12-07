@@ -442,7 +442,7 @@ The d'Alembertian is a product and it is central. The mass is the distance betwe
 | $\tilde\Xi$, $\tilde\Xi_L$, $\tilde\Xi_R$ | field, left-chiral half, right-chiral half |
 | $\tilde\nabla_\Phi$ | the gradient, $\sum_{\imath} e_{\imath}\partial/\partial R_{\imath}$ |
 | $\Box_\Phi$ | $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ |
-| $\tilde\Upsilon_\Phi$ | the four-wavevector, $\tilde P_\Phi/h$ |
+| $\tilde\Upsilon_\Phi$ | the four-wavevector, $\tilde P_\Phi$ |
 | $\nu_m$, $\nu_t^{\prime}$, $\vec\nu_\Phi$ | mass, temporal and spatial wavenumbers |
 | $\tilde A_\Phi$, $\tilde F$ | potential (material), field strength |
 | $\tilde S_\Psi$ | spin operator, $\tfrac{h}{4\pi}i\vec e_k$ |
