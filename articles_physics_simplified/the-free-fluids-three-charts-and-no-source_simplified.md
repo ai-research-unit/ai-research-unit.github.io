@@ -11,7 +11,7 @@ is zero, because the charge is zero.
 ### 1. The polar chart
 
 $$
-\phi=\sqrt{\rho}\,e^{iS/\hbar},\qquad
+\phi=\sqrt{\rho}\,e^{2\pi\,iS},\qquad
 u_\mu=\frac{\partial_\mu S}{m}.
 $$
 

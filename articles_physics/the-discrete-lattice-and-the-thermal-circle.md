@@ -130,7 +130,7 @@ named as a gap and not proposed as a formula.
 | $U\cong \mathrm{U}(2)$ | the compact $*$-unitary slice, whose irreducible labels are the internal quantum numbers |
 | $\omega_n=2\pi n/\beta$ | the Matsubara frequencies, the dual lattice of the thermal circle |
 | $Sp(1)\cong SU(2)$ | the compact real unit sphere, in which the orders and their finite groups of invertibles sit |
-| $\beta=\frac{h}{2\pi k_{B}\,T}$ | the circumference of the thermal circle, in the coordinate $r'_t$ |
+| $\beta=\frac{1}{2\pi k_B T}$ | the circumference of the thermal circle, in the coordinate $r'_t$ |
 
 ## Further Reading
 
