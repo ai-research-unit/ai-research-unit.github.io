@@ -101,7 +101,7 @@ $$</p>
 <p>$$
 2\pi\nu_{\Phi,j} = \sqrt{\frac{(2\pi)^{2} 2\,m\,(E-V_j)}{h^{2}}},
 $$</p>
-<p>with the convention that $\nu_{\Phi,j}$ is imaginary when $E &lt; V_j$ (an evanescent wave, with decay constant $\nu_{\Phi,\mathrm{ev},j} = \frac{\sqrt{2m(V_j-E)}}{h}$), the general solution on the interval $j$ is</p>
+<p>with the convention that $\nu_{\Phi,j}$ is imaginary when $E &lt; V_j$ (an evanescent wave, with decay constant $\nu_{\Phi,\mathrm{ev},j} = \sqrt{2m(V_j-E)}$), the general solution on the interval $j$ is</p>
 <p>$$
 \xi_{\mathrm{scl},j}(x) = A_j\,\exp(\,ik_{\Phi,j} x) + B_j\,\exp(-ik_{\Phi,j} x).
 $$</p>
@@ -179,7 +179,7 @@ $$</p>
 <p>Unitarity of $S$ is thus the algebraic form of flux conservation. In the framework's vocabulary the $S$-matrix is a <strong>$*$-unitary element</strong>, not a unit-norm rotor: it satisfies $S^{*} S = I_2$, hence $\tilde{\mathcal S}_{\Psi}\tilde{\mathcal S}_{\Psi}^{*} = e_t$ for the element $\tilde{\mathcal S}_{\Psi}$ whose module image it is, whereas the Lorentz rotor $\tilde U_{\mathrm{lor}}$, the unit-norm element with $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t$, is different and is not imposed here. The distinction between the two notions of "unit" is the same one that the path-integral phase and the free evolution operator illustrate.</p>
 <h2 id="exactly-solvable-potentials">Exactly Solvable Potentials</h2>
 <h3 id="the-step">The step</h3>
-<p>Let $V(x) = 0$ for $x&lt;0$ and $V(x) = V_0$ for $x&gt;0$, with $E&gt;V_0$. The wave vectors are $\nu_{\Phi,1} = \sqrt{2\,\nu_m\,\nu_t^{\prime}}$ and $\nu_{\Phi,2} = \frac{\sqrt{2m(E-V_0)}}{h}$. Continuity of $\xi_{\mathrm{scl}}$ and $\partial\xi_{\mathrm{scl}}/\partial r_x$ at the origin, with the ansatz $\xi_{\mathrm{scl}} = \exp(ik_1x)+r\exp(-ik_1x)$ on the left and $\xi_{\mathrm{scl}} = t\exp(ik_2x)$ on the right, gives</p>
+<p>Let $V(x) = 0$ for $x&lt;0$ and $V(x) = V_0$ for $x&gt;0$, with $E&gt;V_0$. The wave vectors are $\nu_{\Phi,1} = \sqrt{2\,\nu_m\,\nu_t^{\prime}}$ and $\nu_{\Phi,2} = \sqrt{2m(E-V_0)}$. Continuity of $\xi_{\mathrm{scl}}$ and $\partial\xi_{\mathrm{scl}}/\partial r_x$ at the origin, with the ansatz $\xi_{\mathrm{scl}} = \exp(ik_1x)+r\exp(-ik_1x)$ on the left and $\xi_{\mathrm{scl}} = t\exp(ik_2x)$ on the right, gives</p>
 <p>$$
 1 + r = t,
 \qquad
@@ -228,7 +228,7 @@ $$</p>
 \qquad
 R = 1 - T\;}.
 $$</p>
-<p>For $E&gt;V_0$ the interior wave is oscillatory with $\nu_{\Phi,2} = \frac{\sqrt{2m(E-V_0)}}{h}$, and the same matching gives</p>
+<p>For $E&gt;V_0$ the interior wave is oscillatory with $\nu_{\Phi,2} = \sqrt{2m(E-V_0)}$, and the same matching gives</p>
 <p>$$
 T = \left[1 + \frac{V_0^2\,\sin^2(2\pi\nu_{\Phi,2} a)}{4E\,(E-V_0)}\right]^{-1},
 $$</p>
@@ -267,7 +267,7 @@ E_b = -\frac{m\,\digamma_{\mathrm{pot}}^{2}}{2\,\frac{1}{4\pi^{2}}} = -\frac{h^{
 $$</p>
 <p>whose wave function $\exp(-2\pi\nu_{\Phi,\mathrm{ev},b}|x|)$ decays in both directions. The bound state's energy is fixed by the same matching condition continued to purely imaginary $\nu_{\Phi} = i\nu_{\Phi,\mathrm{ev},b}$; it is the pole that the transmission amplitude acquires on the negative energy axis.</p>
 <h3 id="the-square-well-and-resonances">The square well and resonances</h3>
-<p>Let $V(x) = -V_0$ on $0&lt;x&lt;a$, $V_0&gt;0$, and zero elsewhere, with $E&gt;0$. The interior wave vector is $\nu_{\Phi,2} = \frac{\sqrt{2m(E+V_0)}}{h}$. Matching as for the barrier gives</p>
+<p>Let $V(x) = -V_0$ on $0&lt;x&lt;a$, $V_0&gt;0$, and zero elsewhere, with $E&gt;0$. The interior wave vector is $\nu_{\Phi,2} = \sqrt{2m(E+V_0)}$. Matching as for the barrier gives</p>
 <p>$$
 T = \left[1 + \frac{V_0^2\sin^2(2\pi\nu_{\Phi,2}a)}{4E(E+V_0)}\right]^{-1},
 $$</p>
@@ -410,11 +410,11 @@ $$</p>
 <td>Factorised stationary state</td>
 </tr>
 <tr>
-<td>$\nu_{\Phi,j} = \frac{\sqrt{2m(E-V_j)}}{h}$</td>
+<td>$\nu_{\Phi,j} = \sqrt{2m(E-V_j)}$</td>
 <td>Wave vector in region $j$; imaginary when $E&lt;V_j$</td>
 </tr>
 <tr>
-<td>$\nu_{\Phi,\mathrm{ev},j} = \frac{\sqrt{2m(V_j-E)}}{h}$</td>
+<td>$\nu_{\Phi,\mathrm{ev},j} = \sqrt{2m(V_j-E)}$</td>
 <td>Decay constant in a forbidden region</td>
 </tr>
 <tr>
