@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-phase-has-a-screening-length-after-all_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The corpus says the primordial phase has no Debye length. The statement is short, it is repeated,
@@ -21,10 +23,10 @@ $$
 \boxed{\;m_D^{2}=\Bigl(\tfrac13 C_A+\cdots\Bigr)g_4^{2}T^{2},\quad C_A=4,
 \qquad
 \lambda_D=\frac{1}{\sqrt{\tfrac13 C_A+\cdots}\,g_4T}\sim\frac{1}{g_4T},\qquad
-\lambda_D\approx8\times10^{-22}\ \mathrm{m}\ \text{at }T=M_{\mathrm{VR}}\;}
+\lambda_D\approx2.0\times10^{13}\ \text{at }T=M_{\mathrm{VR}}\;}
 $$
 
-The number is the adjoint contribution alone, evaluated at $g_4=0.854$ and $T=250\ \mathrm{TeV}$; the fermion and
+The number is the adjoint contribution alone, evaluated at $g_4=0.854$ and $T=8.17\times10^{-15}$; the fermion and
 scalar terms add to the coefficient under the root and shorten the length a little.
 
 **What this article is not.** It is not a computation of the full Debye mass in this model; the coefficient is given
@@ -94,13 +96,13 @@ $$
 \lambda_D=\frac{1}{m_D}=\frac{1}{\sqrt{\tfrac13C_A+\cdots}\,g_4T}.
 $$
 
-At $T=M_{\mathrm{VR}}=250\ \mathrm{TeV}$ and $g_4=0.854$, the adjoint term alone gives
-$\lambda_D\approx8\times10^{-22}\ \mathrm{m}$. It is a length built from $g_4$ and $T$ and from no mass.
+At $T=M_{\mathrm{VR}}=8.17\times10^{-15}$ and $g_4=0.854$, the adjoint term alone gives
+$\lambda_D\approx2.0\times10^{13}$. It is a length built from $g_4$ and $T$ and from no mass.
 
 **Why the coefficient is not printed exactly.** The matter terms require the scalar Dynkin index and the fermion
 multiplicity, both of which the corpus has, but the full one-loop coefficient also depends on the renormalisation
 scheme and on which heavy modes are kept. The article's claim is the scaling, $m_D^{2}\propto g_4^{2}T^{2}$, and the
-scaling is scheme independent. The number $8\times10^{-22}\ \mathrm{m}$ is the adjoint term's, and it is labelled as
+scaling is scheme independent. The number $2.0\times10^{13}$ is the adjoint term's, and it is labelled as
 such.
 
 ## What Screens
@@ -133,7 +135,7 @@ The phase has two lengths at the corner, and they behave oppositely.
 
 | length | formula | depends on | as $T$ rises |
 |---|---|---|---|
-| Compton | $\bar\lambda_C=h/2\pi\mu_\Xi c$ | the mass alone | fixed |
+| Compton | $\bar\lambda_C=1/(2\pi\mu_\Xi c)$ | the mass alone | fixed |
 | Debye | $\lambda_D\sim1/(g_4T)$ | the temperature and the coupling | falls as $1/T$ |
 
 **Where they cross.** Set $\lambda_D=\bar\lambda_C$:
@@ -149,7 +151,7 @@ phase. So the phase has one intrinsic length and one thermal length, and the the
 article.
 
 **What the corpus's other length statements are.** The Compton wavelength is quoted at $M_{\mathrm{VR}}$ as
-$5.0\times10^{-21}\ \mathrm{m}$; the Casimir length of the free layer is an apparatus length and not a phase length;
+$1.23\times10^{14}$; the Casimir length of the free layer is an apparatus length and not a phase length;
 the confinement scale does not exist because nothing confines. The Debye length fills the one slot that was empty.
 
 ## The Endpoint Is Three-Dimensional
@@ -294,7 +296,7 @@ another theory's lattice.
 Three gaps, named so that a reader does not take the estimates for results.
 
 **The coefficient of $m_D^{2}$.** The scaling is $g_4^{2}T^{2}$ and the coefficient is a sum over the content with
-group-theory weights. The corpus does not carry the sum, and the number $8\times10^{-22}\ \mathrm{m}$ is the adjoint
+group-theory weights. The corpus does not carry the sum, and the number $2.0\times10^{13}$ is the adjoint
 term alone. A full coefficient would move it by a factor of order one, not by an order of magnitude.
 
 **The free-energy versus internal-energy distinction.** In a gauge theory the mass that screens the *free energy* of a
@@ -317,7 +319,7 @@ statements about the content and the temperature, and they need no coefficient. 
 
 The corpus asserts that the phase has no screening length and never qualifies the assertion. This article qualifies
 it: the statement is about $g_4=0$, and at the phase's actual coupling the temporal mode acquires
-$m_D^{2}\propto g_4^{2}T^{2}$, giving $\lambda_D\sim1/(g_4T)$, about $8\times10^{-22}\ \mathrm{m}$ at
+$m_D^{2}\propto g_4^{2}T^{2}$, giving $\lambda_D\sim1/(g_4T)$, about $2.0\times10^{13}$ at
 $T=M_{\mathrm{VR}}$ for the adjoint term alone. It is the only length the phase has besides the Compton wavelength,
 the two cross at the corner's own boundary, and the corner's endpoint is a three-dimensional theory with the fermions
 removed. The phase screens, and the sentence that said it did not was a sentence about the force-free case.

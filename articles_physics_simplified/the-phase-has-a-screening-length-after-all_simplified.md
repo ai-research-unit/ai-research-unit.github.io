@@ -3,13 +3,15 @@
 ----> <a href="../articles_physics/the-phase-has-a-screening-length-after-all.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The corpus's "no Debye length above $M_{\mathrm{VR}}$" is a statement about $g_4=0$, where a free field cannot polarise anything. At the phase's actual coupling and $T\gg\mu_\Xi$, the static temporal component of the connection acquires a Debye mass $m_D^{2}\propto g_4^{2}T^{2}$, and with it a length $\lambda_D\sim1/(g_4T)$: the only length the phase has besides the Compton wavelength. The endpoint is a three-dimensional effective theory with the fermions integrated out.
 
 $$
 \boxed{\;m_D^{2}=\Bigl(\tfrac13 C_A+\cdots\Bigr)g_4^{2}T^{2},\quad C_A=4,
 \qquad
 \lambda_D=\frac{1}{\sqrt{\tfrac13 C_A+\cdots}\,g_4T}\sim\frac{1}{g_4T},\qquad
-\lambda_D\approx8\times10^{-22}\ \mathrm{m}\ \text{at }T=M_{\mathrm{VR}}\;}
+\lambda_D\approx2.0\times10^{13}\ \text{at }T=M_{\mathrm{VR}}\;}
 $$
 
 ## The Load-Bearing Ideas
@@ -34,7 +36,7 @@ $$
 \lambda_D=\frac{1}{m_D}=\frac{1}{\sqrt{\tfrac13C_A+\cdots}\,g_4T}.
 $$
 
-At $T=250\ \mathrm{TeV}$ and $g_4=0.854$, the adjoint term alone gives $8\times10^{-22}\ \mathrm{m}$. No mass enters, which is why the length exists even when every mass is negligible.
+At $T=8.17\times10^{-15}$ and $g_4=0.854$, the adjoint term alone gives $2.0\times10^{13}$. No mass enters, which is why the length exists even when every mass is negligible.
 
 ### 4. Everything screens at the corner
 
@@ -54,7 +56,7 @@ The same $46$-of-$62$ count that refuses $v\to0$ — a massless population moves
 
 | length | formula | as $T$ rises |
 |---|---|---|
-| Compton | $h/2\pi\mu_\Xi c$ | fixed |
+| Compton | $1/(2\pi\mu_\Xi c)$ | fixed |
 | Debye | $\sim1/(g_4T)$ | falls as $1/T$ |
 
 They cross at $T\sim\mu_\Xi$, which is exactly the corner's consistency condition $T\gg\mu_\Xi$. The phase has one intrinsic length and one thermal length, and no third.
@@ -90,7 +92,7 @@ The coefficient of $m_D^{2}$ (only the adjoint term is quoted), the free-energy 
 
 1. The corpus's "no Debye length" is true only at $g_4=0$, where nothing can polarise.
 2. At $g_4\neq0$ and $T\gg\mu_\Xi$ the static temporal mode gets a mass $m_D^{2}\propto g_4^{2}T^{2}$.
-3. The Debye length $\lambda_D\sim1/(g_4T)$ is about $8\times10^{-22}\ \mathrm{m}$ at $T=M_{\mathrm{VR}}$.
+3. The Debye length $\lambda_D\sim1/(g_4T)$ is about $2.0\times10^{13}$ at $T=M_{\mathrm{VR}}$.
 4. It is the only length besides the Compton wavelength, and the two cross at $T\sim\mu_\Xi$.
 5. The corner's endpoint is a three-dimensional theory, bosonic and with rescaled couplings.
 
@@ -102,4 +104,4 @@ Screening is a response to a coupling, so the phase screens once $g_4$ is nonzer
 
 - The full Matsubara derivation, the scheme-dependence discussion, the three-dimensional dictionary table, and the section on what the corpus's sentence was really about.
 
-Kept: the force-free scope of the corpus sentence; the thermal mass; the $8\times10^{-22}\ \mathrm{m}$ estimate; the screening census; the one-count-two-consequences point; the two lengths and their crossing; the three-dimensional endpoint.
+Kept: the force-free scope of the corpus sentence; the thermal mass; the $2.0\times10^{13}$ estimate; the screening census; the one-count-two-consequences point; the two lengths and their crossing; the three-dimensional endpoint.

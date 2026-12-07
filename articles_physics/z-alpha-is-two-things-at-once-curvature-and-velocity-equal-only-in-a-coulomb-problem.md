@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *Origin of the Model* sub-slot of the non-relativistic limit, corner 4. The
@@ -28,8 +30,8 @@ claim that the short-wavelength corner and the velocity corner are one corner; t
 is that the Coulomb problem hides the difference. It is not a derivation of the WKB approximation.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are $\alpha=0.007297$, $m_e=0.511$ MeV and $Z=1$. The values assumed are the Bohr radius
-$a_0=5.29\times10^{-11}$ m and the ground-state velocity ratio $Z\alpha=7.3\times10^{-3}$.
+used are $\alpha=0.007297$, $m_e=1.67\times10^{-23}$ and $Z=1$. The values assumed are the Bohr radius
+$a_0=1.31\times10^{24}$ and the ground-state velocity ratio $Z\alpha=7.3\times10^{-3}$.
 
 ## Two Readers of One Symbol
 
@@ -61,13 +63,13 @@ is an expansion in the rate at which $\nabla W$ changes, measured in units of $m
 varies from point to point, and the corner is available where it is small.
 
 **In hydrogen.** The momentum at radius $r$ is $p(r)=\sqrt{2m_e(E-V(r))}$, and for the Coulomb potential the virial
-theorem gives $p^{2}=m_e Z\alpha\hbar c/r$. So
+theorem gives $p^{2}=m_e Z\alpha c/(2\pi r)$. So
 
 $$
-\varepsilon(r)=\sqrt{\frac{Z\alpha\,\hbar}{m_ec\,r}}=\sqrt{\frac{Z\alpha\,\lambda_C}{r}},
+\varepsilon(r)=\sqrt{\frac{Z\alpha}{2\pi m_ec\,r}}=\sqrt{\frac{Z\alpha\,\lambda_C}{r}},
 $$
 
-with $\lambda_C=\hbar/(m_ec)$ the reduced Compton wavelength.
+with $\lambda_C=1/(2\pi m_ec)$ the reduced Compton wavelength.
 
 **At the Bohr radius.** With $a_0=\lambda_C/(Z\alpha)$, the parameter at $r=a_0/Z$ is $\varepsilon=Z\alpha$. That is
 the ground-state value, and it is the number the corpus quotes.
@@ -89,7 +91,7 @@ that only one of the readings survives when the problem changes.
 
 The velocity's ratio to $c$ is the same expression, and the equality is the virial theorem.
 
-**The velocity.** For a circular orbit, $m_ev^{2}/r=Z\alpha\hbar c/r^{2}$, so $v=Z\alpha\,(\lambda_C/r)$. At the
+**The velocity.** For a circular orbit, $m_ev^{2}/r=Z\alpha c/(2\pi r^{2})$, so $v=Z\alpha\,(\lambda_C/r)$. At the
 Bohr radius this is $Z\alpha$.
 
 **The equality.** The two readings are equal because $\nabla W=\mathbf p=m_e\mathbf v$ for a non-relativistic
@@ -210,7 +212,7 @@ adds is that split, table and all.
 |---|---|
 | $S$ | the action, $W$ its spatial part |
 | $\varepsilon$ | the short-wavelength parameter, $\lvert\nabla W\rvert/(m_ec)$ |
-| $\lambda_C$ | the reduced Compton wavelength, $\hbar/(m_ec)$ |
+| $\lambda_C$ | the reduced Compton wavelength, $1/(2\pi m_ec)$ |
 | $a_0$ | the Bohr radius, $\lambda_C/(Z\alpha)$ |
 | $Z\alpha$ | the coupling, and the ground-state velocity ratio |
 

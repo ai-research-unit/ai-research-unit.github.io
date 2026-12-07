@@ -3,7 +3,9 @@
 ----> <a href="../articles_physics/the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The dimension-8 four-photon operator corrects the Stefan–Boltzmann energy density by $\alpha^{2}(T/m_e)^{4}$ relative and the Casimir pressure by $\alpha^{2}/(m_ed)^{4}$ relative. At $T=m_e$ the first is $5.3\times10^{-5}$; at $T=300$ K it is $3.5\times10^{-34}$; at $d=1\ \mu$m the second is $1.8\times10^{-27}$. The same operator, two consequences, and neither visible at laboratory scales.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** The dimension-8 four-photon operator corrects the Stefan–Boltzmann energy density by $\alpha^{2}(T/m_e)^{4}$ relative and the Casimir pressure by $\alpha^{2}/(m_ed)^{4}$ relative. At $T=m_e$ the first is $5.3\times10^{-5}$; at $T=8.45\times10^{-31}$ it is $3.5\times10^{-34}$; at $d=2.47\times10^{28}$ the second is $1.8\times10^{-27}$. The same operator, two consequences, and neither visible at laboratory scales.
 
 $$
 \boxed{\;
@@ -27,8 +29,8 @@ $c_1T^{8}=\rho_{\mathrm{SB}}\times\alpha^{2}(T/m_e)^{4}$. No loop is needed for 
 | case | ratio | correction |
 |---|---|---|
 | gas, $T=m_e$ | $1$ | $5.3\times10^{-5}$ |
-| gas, $T=300$ K | $5.06\times10^{-8}$ | $3.5\times10^{-34}$ |
-| Casimir, $d=1\ \mu$m | $m_ed=4.1\times10^{5}$ | $1.8\times10^{-27}$ |
+| gas, $T=8.45\times10^{-31}$ | $5.06\times10^{-8}$ | $3.5\times10^{-34}$ |
+| Casimir, $d=2.47\times10^{28}$ | $m_ed=4.1\times10^{5}$ | $1.8\times10^{-27}$ |
 
 ### 3. The same operator's boundary
 
@@ -44,7 +46,7 @@ The operator gives one correction to pressure, entropy and specific heat, all su
 
 ### 6. The lesson
 
-The dimension-8 operator's visibility is a statement about the scale ratio, not about the coupling: at $T=m_e$ it is a hundred-thousandth, at room temperature $10^{-34}$, and at a micrometre $10^{-27}$. The corner's smallest operators are its most scale-sensitive.
+The dimension-8 operator's visibility is a statement about the scale ratio, not about the coupling: at $T=m_e$ it is a hundred-thousandth, at room temperature $3.5\times10^{-34}$, and at a separation of $2.47\times10^{28}$ it is $1.8\times10^{-27}$. The corner's smallest operators are its most scale-sensitive.
 
 ## The Correction
 
@@ -53,7 +55,7 @@ The dimension-8 operator's visibility is a statement about the scale ratio, not 
 | $c_1$ | $\alpha^{2}/(90m_e^{4})$ |
 | $c_2$ | $7\alpha^{2}/(360m_e^{4})$ |
 | relative size | $\alpha^{2}(T/m_e)^{4}$ |
-| at $T=10^{4}$ K | $8.5\times10^{-24}$ |
+| at $T=2.82\times10^{-29}$ | $8.5\times10^{-24}$ |
 | next order | $(T/m_e)^{6}$ |
 
 ### 7. Where the correction lives
@@ -75,8 +77,8 @@ There is no purely photonic operator at dimension 6, so the gas's first correcti
 
 1. The dimension-8 four-photon operator corrects the photon gas by $\alpha^{2}(T/m_e)^{4}$ and the Casimir pressure by $\alpha^{2}/(m_ed)^{4}$.
 2. The scaling follows from the operator's dimension; the coupling supplies $\alpha^{2}$.
-3. At $T=m_e$ the gas correction is $5.3\times10^{-5}$; at $300$ K it is $3.5\times10^{-34}$.
-4. At a micrometre the Casimir correction is $1.8\times10^{-27}$.
+3. At $T=m_e$ the gas correction is $5.3\times10^{-5}$; at $8.45\times10^{-31}$ it is $3.5\times10^{-34}$.
+4. At a separation of $2.47\times10^{28}$ the Casimir correction is $1.8\times10^{-27}$.
 5. The same operator explains both, and both are invisible at laboratory scales.
 
 ## One-Sentence Version

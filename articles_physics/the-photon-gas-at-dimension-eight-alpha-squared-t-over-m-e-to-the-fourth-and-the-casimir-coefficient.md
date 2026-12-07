@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *Applications* slot of the low-energy corner, and its question is what the dimension-8
@@ -12,8 +14,8 @@ counterpart in the Casimir effect.
 
 **The claim.** The dimension-8 four-photon operator corrects the Stefan–Boltzmann energy density by
 $\alpha^{2}(T/m_e)^{4}$ relative, and the same operator corrects the Casimir pressure by
-$\alpha^{2}/(m_e d)^{4}$ relative. At $T=m_e$ the first is of order $10^{-4}$; at $T=300$ K it is
-$3.5\times10^{-34}$; at a micrometre separation the second is $1.8\times10^{-27}$.
+$\alpha^{2}/(m_e d)^{4}$ relative. At $T=m_e$ the first is of order $\alpha^{2}$; at $T=8.45\times10^{-31}$ it is
+$3.5\times10^{-34}$; at a separation of $2.47\times10^{28}$ the second is $1.8\times10^{-27}$.
 
 **The answer.**
 
@@ -35,7 +37,7 @@ honestly.
 **Standing.** The temperature is $T$, the plate separation $d$, the coefficient
 $c_1=\alpha^{2}/(90m_e^{4})=2\alpha^{2}/(180m_e^{4})$, and $\alpha^{2}=5.325\times10^{-5}$. The Stefan–Boltzmann
 density is $\pi^{2}T^{4}/15$ and the Casimir pressure $\pi^{2}/(240d^{4})$; both are quoted in units with
-$h/2\pi=c=k_B=1$.
+$c=k_B=1$.
 
 ## The Effective Theory
 
@@ -66,16 +68,16 @@ correction is of order $\alpha^{2}$, the series' first term only.
 
 The operator is applied in the photon gas's thermodynamics and in the Casimir effect's boundary.
 
-**The Stefan–Boltzmann correction.** At $T=m_e=5.9\times10^{9}$ K the relative correction is
+**The Stefan–Boltzmann correction.** At $T=m_e=1.67\times10^{-23}$ the relative correction is
 $\alpha^{2}=5.3\times10^{-5}$: a five parts in a hundred thousand correction to the blackbody law at the electron's
 threshold. The application is the early universe's, and the correction is the electron's loop's.
 
-**The cold gas's correction.** At $T=300$ K the ratio is $T/m_e=5.06\times10^{-8}$, its fourth power
+**The cold gas's correction.** At $T=8.45\times10^{-31}$ the ratio is $T/m_e=5.06\times10^{-8}$, its fourth power
 $6.6\times10^{-30}$, and the correction $3.5\times10^{-34}$. The application is the laboratory's, and the
 correction is far below any measurement.
 
 **The Casimir pressure's correction.** The same operator with the plates' field strengths gives a relative
-correction $\alpha^{2}/(m_ed)^{4}$. At $d=1\ \mu$m the ratio $m_ed=4.1\times10^{5}$, its fourth power
+correction $\alpha^{2}/(m_ed)^{4}$. At $d=2.47\times10^{28}$ the ratio $m_ed=4.1\times10^{5}$, its fourth power
 $2.9\times10^{22}$, and the correction $1.8\times10^{-27}$. The application is the Casimir experiment's, and the
 correction is unobservable.
 
@@ -171,11 +173,11 @@ setting and is cited for completeness.
 than by the operator expansion, which gives the same $(T/m_e)^{4}$ term plus all higher ones. The branch is the
 exact calculation, and the corner's contribution is the first term of its low-temperature expansion.
 
-**The thermal average's smallness.** At $T=10^{4}$ K the ratio $T/m_e$ is $1.7 imes10^{-6}$, so $(T/m_e)^{4}$ is
-$8.5 imes10^{-24}$ and the correction is far below any measurement of a photon gas's thermodynamics. The operator is
+**The thermal average's smallness.** At $T=2.82\times10^{-29}$ the ratio $T/m_e$ is $1.7\times10^{-6}$, so $(T/m_e)^{4}$ is
+$8.5\times10^{-24}$ and the correction is far below any measurement of a photon gas's thermodynamics. The operator is
 therefore a formal term at laboratory temperatures and a real one only in the early universe.
 
-**The early universe's regime.** At $kT=1$ MeV the ratio is two and the expansion has failed; the operator's regime is
+**The early universe's regime.** At $kT=3.27\times10^{-23}$ the ratio is two and the expansion has failed; the operator's regime is
 $kT\ll m_e$, which is the temperature below the pair threshold. The dimension-8 term is the first correction in that
 regime and the expansion's validity ends where the pairs appear.
 
@@ -210,10 +212,10 @@ the gas's thermodynamic correction is so small, and it is the same identity the 
 3. The gas's scaling. $\alpha^{2}(T/m_e)^{4}$.
 4. The Stefan–Boltzmann density. $\pi^{2}T^{4}/15$.
 5. The correction at $T=m_e$. $\alpha^{2}=5.3\times10^{-5}$.
-6. The correction at $300$ K. $3.5\times10^{-34}$.
+6. The correction at $8.45\times10^{-31}$. $3.5\times10^{-34}$.
 7. The Casimir's scaling. $\alpha^{2}/(m_ed)^{4}$.
 8. The Casimir pressure. $\pi^{2}/(240d^{4})$.
-9. The correction at $1\ \mu$m. $1.8\times10^{-27}$.
+9. The correction at $2.47\times10^{28}$. $1.8\times10^{-27}$.
 10. The regime. $T\ll m_e$.
 11. The sign. Negative, screening.
 12. The subtraction. None needed.
@@ -230,8 +232,8 @@ negligible at laboratory scales and of order $\alpha^{2}$ only where the ratio i
 | quantity | expression | value |
 |---|---|---|
 | gas, $T=m_e$ | $\alpha^{2}$ | $5.3\times10^{-5}$ |
-| gas, $T=300$ K | $\alpha^{2}(T/m_e)^{4}$ | $3.5\times10^{-34}$ |
-| Casimir, $d=1\ \mu$m | $\alpha^{2}/(m_ed)^{4}$ | $1.8\times10^{-27}$ |
+| gas, $T=8.45\times10^{-31}$ | $\alpha^{2}(T/m_e)^{4}$ | $3.5\times10^{-34}$ |
+| Casimir, $d=2.47\times10^{28}$ | $\alpha^{2}/(m_ed)^{4}$ | $1.8\times10^{-27}$ |
 
 The article's point is that the same dimension-8 operator has two consequences with the same scaling, and that its
 visibility is a statement about the scale ratio and not about the coupling.
