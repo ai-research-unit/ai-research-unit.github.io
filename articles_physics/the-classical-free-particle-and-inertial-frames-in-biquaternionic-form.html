@@ -131,7 +131,7 @@ $$</p>
 <p>$$
 \tilde R_\Phi(r'_t) = \tilde{R}_{\Phi,0} + \tilde{V}_{\Phi,0}\,\tau(r'_t), \qquad (r_x(r'_t)\,\vec e_x+r_y(r'_t)\,\vec e_y+r_z(r'_t)\,\vec e_z) = r_{0x}\,\vec e_x+r_{0y}\,\vec e_y+r_{0z}\,\vec e_z + \vec v\,r'_t ,
 $$</p>
-<p>with $\vec v$ a constant real vector. In words: the free particle moves with constant velocity along a straight line, which is Newton's first law transcribed into the algebra. The scalar part of $\tilde R_\Phi$ carries the time, the vector part carries the uniform motion, and the two are related by the constraint that the four-velocity have norm $-c^2$.</p>
+<p>with $\vec v$ a constant real vector. In words: the free particle moves with constant velocity along a straight line, which is Newton's first law transcribed into the algebra. The scalar part of $\tilde R_\Phi$ carries the time, the vector part carries the uniform motion, and the two are related by the constraint that the four-velocity have norm $-1$.</p>
 <p>Differentiating the constraint along the worldline expresses the orthogonality of the four-force to the four-momentum,</p>
 <p>$$
 \tilde{\mathcal F}_{\Phi,\mathrm{frc}}\,\tilde{P}_{\Phi}^{\natural} + \tilde{P}_{\Phi}\,\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural} = 0 ,
@@ -197,7 +197,7 @@ $$</p>
 $$</p>
 <p>Reading off the components,</p>
 <p>$$
-\boxed{\;i r'_{t,2} = i r'_{t} + O\!\left(V^2\right), \qquad (r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z) = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - \vec V\,r'_t + O\!\left(\frac{V^2}{c^2}\right)\;}.
+\boxed{\;i r'_{t,2} = i r'_{t} + O\!\left(V^2\right), \qquad (r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z) = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - \vec V\,r'_t + O\!\left(V^2\right)\;}.
 $$</p>
 <p>This is the <strong>Galilean transformation</strong>: the time coordinate is untouched and the position is shifted by $-\vec V r'_t$, the shear being the boost parameter $\vec V$. The exact boost transformation, of which this is the leading term, is the standard one,</p>
 <p>$$
@@ -208,7 +208,7 @@ $$</p>
 <p>The striking feature of the result is not the relation itself but what it is not. The Galilean boost is the limit of a family of rotor conjugations, but the limit is not a rotor conjugation, and this can be checked independently.</p>
 <p>A rotor conjugation preserves the biquaternion norm, $\langle\tilde{R}_{\Phi,2}\rangle_{\natural} = \langle\tilde R_\Phi\rangle_{\natural}$. The Galilean shear does not:</p>
 <p>$$
-\boxed{\;\langle\tilde{R}_{\Phi,2}\rangle_{\natural} = (i r'_{t})^2 + |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - \vec V r'_t|^2 = \langle\tilde R_\Phi\rangle_{\natural} - 2r'_t\,\vec V\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) + {r'_{t}}^2\tfrac{\vec V^2}{c^2}\;}.
+\boxed{\;\langle\tilde{R}_{\Phi,2}\rangle_{\natural} = (i r'_{t})^2 + |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z - \vec V r'_t|^2 = \langle\tilde R_\Phi\rangle_{\natural} - 2r'_t\,\vec V\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) + {r'_{t}}^2\vec V^2\;}.
 $$</p>
 <p>The change $2r'_t\,\vec V\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - {r'_{t}}^2\vec V^2$ is nonzero for a generic worldline, so no unit-norm biquaternion implements the map. Equivalently, the shear leaves the scalar direction $ie_t$ of the material sector untouched while changing the vector directions, which is exactly what a rotation in a Minkowski plane does not do. The Galilean boost is a <strong>shear of the material sector along its scalar direction</strong>, and the scalar direction is the one the shear fixes.</p>
 <p>This is the algebraic form of a familiar statement. The Galilean group is the <strong>contraction</strong> in which every velocity is small, $V\to0$, of the Poincaré group, not a subgroup of it: as the motion slows, the boosts flatten into shears, the timelike and spacelike distinctions lose their sharpness, and the light cone opens into the family of simultaneity hyperplanes. In the biquaternion language the contraction is visible as the degeneration of the rotor condition: the boost rotors approach the elementary shears $e_t + \tfrac{iV}{2}\vec u_{\mathrm b}$, which have unit norm to first order in $V$ but not to second, and which act on $\mathbb{B}_{\Phi}$ without preserving its biquaternion norm.</p>
@@ -247,7 +247,7 @@ $$</p>
 </tr>
 <tr>
 <td>Four-velocity $v_{\imath}$</td>
-<td>$\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$</td>
+<td>$\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 </tr>
 <tr>
@@ -293,7 +293,7 @@ $$</p>
 <p>$$
 \tilde R_\Phi(r'_t) = i r'_{t}\,e_t + r_{0x}\,\vec e_x+r_{0y}\,\vec e_y+r_{0z}\,\vec e_z + \vec v\,r'_t \in \mathbb{B}_{\Phi} ,
 $$</p>
-<p>with four-velocity $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ and four-momentum $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$, both in $\mathbb{B}_{\Phi}$, and constrained by the mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2c^2$. The free particle satisfies $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau = 0$, which is Newton's first law.</p>
+<p>with four-velocity $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ and four-momentum $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$, both in $\mathbb{B}_{\Phi}$, and constrained by the mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2$. The free particle satisfies $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau = 0$, which is Newton's first law.</p>
 <p>Inertial frames are the unit-norm biquaternions $\tilde U_{\mathrm{lor}} \in SL(2,\mathbb{C})$, acting on the material sector by rotor conjugation $\tilde R_\Phi \mapsto \tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}$. The action is linear, preserves $\mathbb{B}_{\Phi}$ and preserves the biquaternion norm, and it commutes with the proper-time derivative, so the free-particle equation is form-invariant: this is the relativity principle. Compositions of frames compose as rotor products.</p>
 <p>The non-relativistic limit of a boost is a <strong>shear</strong>, not a rotation. Expanding the boost rotor to first order in $V$ gives $\tilde U_{\Psi,\mathrm b} = e_t + \tfrac{iV}{2}\vec u_{\mathrm b}$, and acting on $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ produces the Galilean transformation $r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z - \vec V r'_t$, $r'_{t,2} = r'_t$. The shear does not preserve the biquaternion norm, $\langle\tilde{R}_{\Phi,2}\rangle_{\natural} = \langle\tilde R_\Phi\rangle_{\natural} - 2r'_t\,\vec V\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) + {r'_{t}}^2\vec V^2$, so no unit-norm biquaternion implements it. The Galilean group is therefore a contraction of $SU(2)$, not a subgroup: the rotations survive exactly, the time coordinate becomes an inert scalar parameter, and the centrality of $i$ is untouched.</p>
 <p>The free particle occupies only the material sector, carries no internal vector, and is the spin-zero benchmark for the subcategory: its effects are those of a structureless point particle, with no intrinsic angular momentum and hence no intrinsic magnetism.</p>

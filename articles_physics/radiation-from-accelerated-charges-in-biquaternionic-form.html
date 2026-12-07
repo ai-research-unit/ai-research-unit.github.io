@@ -104,7 +104,7 @@ $$</p>
 $$</p>
 <p>and therefore</p>
 <p>$$
-\tilde J_{\Phi}(\tilde{R}_{\Phi,2}) = ϙ\left(ic\,e_t + \vec v(s)\right)\delta^3\!\left(\vec y - \vec r_q(s)\right).
+\tilde J_{\Phi}(\tilde{R}_{\Phi,2}) = ϙ\left(i\,e_t + \vec v(s)\right)\delta^3\!\left(\vec y - \vec r_q(s)\right).
 $$</p>
 <p>Substituting this into the retarded convolution and integrating first over $\vec y$ localizes the source at $\vec y = \vec r_q(s)$; the remaining integral over $s$ localizes at the <strong>retarded clock</strong> $t'_{\mathrm{ret}}$, defined implicitly by</p>
 <p>$$
@@ -117,7 +117,7 @@ $$</p>
 $$</p>
 <p>Collecting the pieces, the retarded solution is the <strong>Liénard–Wiechert potential</strong></p>
 <p>$$
-\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi}\,\frac{ic\,e_t + \vec v(t'_{\mathrm{ret}})}{R - \vec R\cdot\vec\beta},
+\tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi}\,\frac{i\,e_t + \vec v(t'_{\mathrm{ret}})}{R - \vec R\cdot\vec\beta},
 $$</p>
 <p>where from here on all source quantities are understood to be evaluated at the retarded clock, and</p>
 <p>$$
@@ -137,11 +137,11 @@ $$</p>
 <p>The retarded separation is therefore a <strong>null</strong> element of $\mathbb{B}_{\Phi}$ — a point of the light cone, and hence a zero divisor of $\mathbb{B}$. This is the biquaternion expression of the elementary fact that the separation between an emission event and a later observation event on the light cone is null. The whole radiation problem is built on a zero divisor.</p>
 <p>The second is the <strong>four-velocity biquaternion</strong>, written in coordinate form as the coordinate velocity divided by $\gamma$</p>
 <p>$$
-\frac{d\tilde{Q}_q}{dt'}\bigg|_{\mathrm{ret}} = ic\,e_t + \vec v(t'_{\mathrm{ret}}) = \frac{\tilde{V}_{\Phi}}{\gamma} \in \mathbb{B}_{\Phi} ,
+\frac{d\tilde{Q}_q}{dt'}\bigg|_{\mathrm{ret}} = i\,e_t + \vec v(t'_{\mathrm{ret}}) = \frac{\tilde{V}_{\Phi}}{\gamma} \in \mathbb{B}_{\Phi} ,
 \qquad
 c\,\frac{d\tilde{Q}_q}{dr'_t}\bigg|_{\mathrm{ret}} = \frac{d\tilde{Q}_q}{dt'}\bigg|_{\mathrm{ret}} ,
 \qquad
-\tilde{V}_{\Phi} = \gamma\left(ic\,e_t + \vec v(t'_{\mathrm{ret}})\right) = \frac{d\tilde{Q}_q}{d\tau}\bigg|_{\mathrm{ret}} \in \mathbb{B}_{\Phi} ,
+\tilde{V}_{\Phi} = \gamma\left(i\,e_t + \vec v(t'_{\mathrm{ret}})\right) = \frac{d\tilde{Q}_q}{d\tau}\bigg|_{\mathrm{ret}} \in \mathbb{B}_{\Phi} ,
 $$</p>
 <p>with biquaternion norms</p>
 <p>$$
@@ -343,7 +343,7 @@ $$</p>
 \boxed{\;P = \frac{ϙ^2}{6\pi\epsilon c^3}\,N\!\left(\frac{d\tilde{V}_{\Phi}}{d\tau}\right)
 = \frac{ϙ^2}{6\pi\epsilon c^3}\sum_{\imath}\left(\frac{du_{\imath}}{d\tau}\right)^2\;}
 $$</p>
-<p>where the second expression writes the contraction out in the components of the four-velocity, $u_t=ic\gamma$ and $u_{\imath}=\gamma v_{\imath}$. The time entry carries the $i$, and its square is the one minus. This is the <strong>relativistic Larmor formula</strong>, and the biquaternion statement is particularly clean: the radiated power is (up to a constant) the <strong>biquaternion norm of the four-acceleration biquaternion</strong>. The biquaternion norm is non-negative here because the four-acceleration is spacelike, and it vanishes precisely for unaccelerated motion, as it must.</p>
+<p>where the second expression writes the contraction out in the components of the four-velocity, $u_t=i\,\gamma$ and $u_{\imath}=\gamma v_{\imath}$. The time entry carries the $i$, and its square is the one minus. This is the <strong>relativistic Larmor formula</strong>, and the biquaternion statement is particularly clean: the radiated power is (up to a constant) the <strong>biquaternion norm of the four-acceleration biquaternion</strong>. The biquaternion norm is non-negative here because the four-acceleration is spacelike, and it vanishes precisely for unaccelerated motion, as it must.</p>
 <p>For comparison with the standard literature, the same power can be written in terms of the acceleration measured at the observer's clock. With the derivative taken at $t'$ this time (not at $t'_{\mathrm{ret}}$),</p>
 <p>$$
 P = \frac{ϙ^2\gamma^6}{6\pi\epsilon c}\left[\left(\frac{d\vec\beta}{dt'}\right)^{2} - \left(\vec\beta\times\frac{d\vec\beta}{dt'}\right)^2\right].
@@ -423,7 +423,7 @@ $$</p>
 <li><strong>The invariant distance.</strong> $\mathrm{Sc}((\tilde V_{\Phi}/ic)(iR\,e_t+\vec R)^{\natural})=\gamma(iR)-(-i\gamma\vec\beta)\cdot(-\vec R)=i\gamma D$, so $\zeta=-i(i\gamma D)=\gamma D$.</li>
 <li><strong>The potential's two forms.</strong> $\vec A=\muϙ\vec v/(4\pi D)$ and $\vec A=(\vec v/c^2)\xi_{\mathrm{scp}}$ agree because $\epsilon c^2=1/\mu$ turns $ϙ/(4\pi\epsilon c^2D)$ into $\muϙ/(4\pi D)$.</li>
 <li><strong>The idempotent.</strong> $\sigma^2=\tfrac14(e_t+2i\vec u+\vec u^2)=\tfrac12(e_t+i\vec u)=\sigma$ since $\vec u^2=-e_t$, and $\sigma\sigma^{\natural}=\tfrac14(e_t+\vec u^2)=0$.</li>
-<li><strong>The spinor square.</strong> $B^2=(\cosh^2\tfrac y2+\sinh^2\tfrac y2)-2i\sinh\tfrac y2\cosh\tfrac y2\vec u_\beta=\cosh y-i\sinh y\,\vec u_\beta$, so $icB^2=ic\gamma+\gamma\vec v=\tilde V_{\Phi}$ with $\sinh y=\gamma\beta$.</li>
+<li><strong>The spinor square.</strong> $B^2=(\cosh^2\tfrac y2+\sinh^2\tfrac y2)-2i\sinh\tfrac y2\cosh\tfrac y2\vec u_\beta=\cosh y-i\sinh y\,\vec u_\beta$, so $icB^2=i\,\gamma+\gamma\vec v=\tilde V_{\Phi}$ with $\sinh y=\gamma\beta$.</li>
 <li><strong>The velocity field.</strong> $I_{1,v}=\vec E_v^2-c^2\vec B_v^2=\vec E_v^2-|\vec u_R\times\vec E_v|^2=(\vec u_R\cdot\vec E_v)^2$, positive and vanishing only where the field is radial.</li>
 <li><strong>The acceleration flux.</strong> $\vec E_a\times(\vec u_R\times\vec E_a)=\vec u_R|\vec E_a|^2-\vec E_a(\vec E_a\cdot\vec u_R)=|\vec E_a|^2\vec u_R$, so $\vec S_a=|\vec E_a|^2\vec u_R/(\mu c)$ and $R^2\vec S_a\cdot\vec u_R$ is independent of $R$.</li>
 <li><strong>The null radiation field.</strong> $I_{1,a}=\vec E_a^2-|\vec u_R\times\vec E_a|^2=0$ and $I_{2,a}=\vec E_a\cdot(\vec u_R\times\vec E_a)=0$ give $\langle\tilde F_a\rangle_{\natural}=0$ and, for a pure vector, $\tilde F_a^2=0$.</li>
@@ -437,12 +437,12 @@ $$</p>
 <p>$$
 \tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi D}\,\tilde{V}_{\Phi}/\gamma,
 \qquad
-\tilde{V}_{\Phi}/\gamma = ic\,e_t + \vec v(t'_{\mathrm{ret}}),
+\tilde{V}_{\Phi}/\gamma = i\,e_t + \vec v(t'_{\mathrm{ret}}),
 \qquad
 D = R - \vec R\cdot\vec\beta
 = -\frac{1}{c}\,\mathrm{Sc}\!\left((\tilde{V}_{\Phi}/\gamma)(iR\,e_t+\vec R)^{\natural}\right),
 $$</p>
-<p>built from the null retarded separation $iR\,e_t + \vec R$ and the four-velocity $\tilde{V}_{\Phi} = \gamma\left(ic\,e_t + \vec v(t'_{\mathrm{ret}})\right)$, both in $\mathbb{B}_{\Phi}$.</p>
+<p>built from the null retarded separation $iR\,e_t + \vec R$ and the four-velocity $\tilde{V}_{\Phi} = \gamma\left(i\,e_t + \vec v(t'_{\mathrm{ret}})\right)$, both in $\mathbb{B}_{\Phi}$.</p>
 <p>The same potential can be written with the invariant retarded distance $\zeta = -i\,\mathrm{Sc}\!\left(\frac{\tilde{V}_{\Phi}}{ic}(iR\,e_t+\vec R)^{\natural}\right) = \gamma D$ and the spinor square root of the four-velocity, $B = \cosh\tfrac{y}{2}e_t - i\sinh\tfrac{y}{2}\vec u_\beta$ with $\tilde{V}_{\Phi} = ic\,B^2$:</p>
 <p>$$
 \tilde{A}_{\Phi} = \frac{\mu ϙ}{4\pi\zeta}\,\tilde{V}_{\Phi} = \frac{i\mu ϙ c}{4\pi\zeta}\,B^2,
@@ -521,11 +521,11 @@ $$</p>
 <td>Retarded null biquaternion, $\langle iR\,e_t+\vec R\rangle_{\natural}=0$</td>
 </tr>
 <tr>
-<td>$\tilde{V}_{\Phi}/\gamma = ic\,e_t + \vec v(t'_{\mathrm{ret}})$</td>
+<td>$\tilde{V}_{\Phi}/\gamma = i\,e_t + \vec v(t'_{\mathrm{ret}})$</td>
 <td>Coordinate velocity, the four-velocity divided by $\gamma$</td>
 </tr>
 <tr>
-<td>$\tilde{V}_{\Phi} = \gamma\left(ic\,e_t + \vec v(t'_{\mathrm{ret}})\right)$</td>
+<td>$\tilde{V}_{\Phi} = \gamma\left(i\,e_t + \vec v(t'_{\mathrm{ret}})\right)$</td>
 <td>Four-velocity biquaternion, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$</td>
 </tr>
 <tr>

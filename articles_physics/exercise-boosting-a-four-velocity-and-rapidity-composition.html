@@ -96,7 +96,7 @@ $$
 $$
 The first product expands as
 $$
-\tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi} = ic\gamma\,\tilde U_{\Psi,\mathrm b} + \gamma\,\tilde U_{\Psi,\mathrm b}\vec v
+\tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi} = i\,\gamma\,\tilde U_{\Psi,\mathrm b} + \gamma\,\tilde U_{\Psi,\mathrm b}\vec v
 = i\gamma a - \gamma b\,\vec{Ζ} + \gamma\left(a\vec v_\parallel + a\vec v_\perp - i b v_\parallel + i b\,\vec{Ζ}\times\vec v_\perp\right).
 $$
 Multiplying once more on the right by $\tilde U_{\Psi,\mathrm b} = a + ib\vec{Ζ}$ and collecting the scalar and vector parts gives
@@ -291,7 +291,7 @@ which is precisely the boost biquaternion of <em>The Lorentz Transformation as a
 $$
 \boxed{\;\tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*} = i\,e_t\;}
 $$
-Equivalently, directly: $\tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*} = i\gamma\tilde U_{\Psi,\mathrm b}^2 + \gamma v\,\tilde U_{\Psi,\mathrm b}\vec u_6\tilde U_{\Psi,\mathrm b}$, and since $\tilde U_{\Psi,\mathrm b}$ commutes with $\vec u_6$, $\tilde U_{\Psi,\mathrm b}\vec u_6\tilde U_{\Psi,\mathrm b} = \vec u_6\tilde U_{\Psi,\mathrm b}^2 = \cosh\theta_{\mathrm{rpd}}\,\vec u_6 - i\sinh\theta_{\mathrm{rpd}}$. Hence the vector part is $\gamma v\cosh\theta_{\mathrm{rpd}} - \gamma\sinh\theta_{\mathrm{rpd}} = \gamma\sinh\theta_{\mathrm{rpd}} - \gamma\sinh\theta_{\mathrm{rpd}} = 0$ and the scalar part is $ic\gamma(\cosh\theta_{\mathrm{rpd}} - \tanh\theta_{\mathrm{rpd}}\sinh\theta_{\mathrm{rpd}}) = ic$. So (14) is the rotor of the transformation <em>lab $\to$ rest</em>.</p>
+Equivalently, directly: $\tilde U_{\Psi,\mathrm b}\tilde{V}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*} = i\gamma\tilde U_{\Psi,\mathrm b}^2 + \gamma v\,\tilde U_{\Psi,\mathrm b}\vec u_6\tilde U_{\Psi,\mathrm b}$, and since $\tilde U_{\Psi,\mathrm b}$ commutes with $\vec u_6$, $\tilde U_{\Psi,\mathrm b}\vec u_6\tilde U_{\Psi,\mathrm b} = \vec u_6\tilde U_{\Psi,\mathrm b}^2 = \cosh\theta_{\mathrm{rpd}}\,\vec u_6 - i\sinh\theta_{\mathrm{rpd}}$. Hence the vector part is $\gamma v\cosh\theta_{\mathrm{rpd}} - \gamma\sinh\theta_{\mathrm{rpd}} = \gamma\sinh\theta_{\mathrm{rpd}} - \gamma\sinh\theta_{\mathrm{rpd}} = 0$ and the scalar part is $i\,\gamma(\cosh\theta_{\mathrm{rpd}} - \tanh\theta_{\mathrm{rpd}}\sinh\theta_{\mathrm{rpd}}) = ic$. So (14) is the rotor of the transformation <em>lab $\to$ rest</em>.</p>
 <p><strong>(c)</strong> Conjugating the rest four-velocity by $\tilde U_{\Psi,\mathrm b}$ instead gives
 $$
 \tilde U_{\Psi,\mathrm b}(i\,e_t)\tilde U_{\Psi,\mathrm b}^{*} = i\,\tilde U_{\Psi,\mathrm b}^2
@@ -372,7 +372,7 @@ At $\alpha\tau = 1$ this is exactly $1$. For $\alpha\tau &gt; 1$ it exceeds $1$,
 <p>We have applied the boost biquaternion and the rotor conjugation to four-velocities and to the composition of boosts.</p>
 <ol>
 <li>
-<p><strong>Boosting a four-velocity.</strong> For $\tilde{V}_{\Phi} = \gamma(i\,e_t+\vec v)$ and $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u_x$, the rotor conjugation gives (1): a four-velocity in $\mathbb{B}_{\Phi}$ with $N = -1$, scalar part $ic\gamma_b\gamma(1-\vec v_b\cdot\vec v)$, and vector part $\gamma[\vec v+(\gamma_b-1)\frac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b-\gamma_b\vec v_b]$. The induced velocity is the standard parallel–perpendicular transformation (2); in the collinear case it is the rapidity subtraction $v_2 = (v-v_b)/(1-v_b v)$.</p>
+<p><strong>Boosting a four-velocity.</strong> For $\tilde{V}_{\Phi} = \gamma(i\,e_t+\vec v)$ and $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u_x$, the rotor conjugation gives (1): a four-velocity in $\mathbb{B}_{\Phi}$ with $N = -1$, scalar part $i\,\gamma_b\gamma(1-\vec v_b\cdot\vec v)$, and vector part $\gamma[\vec v+(\gamma_b-1)\frac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b-\gamma_b\vec v_b]$. The induced velocity is the standard parallel–perpendicular transformation (2); in the collinear case it is the rapidity subtraction $v_2 = (v-v_b)/(1-v_b v)$.</p>
 </li>
 <li>
 <p><strong>Collinear composition.</strong> Two boosts along one direction multiply to a pure boost of summed rapidity, (3), giving rapidity addition and the velocity-addition formula $w = (v_{b_1}+v_{b_2})/(1+v_{b_1}v_{b_2})$.</p>
