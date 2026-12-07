@@ -20,12 +20,14 @@ number; see the seventeenth-session block for the switch and its cost.
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 724 |
-| pairs failing | 320 — 46 on a unit shape alone, 112 on a unit shape and the constant of action, 162 on the constant of action alone, 0 on the sentence alone |
+| pairs clean | 729 |
+| pairs failing | 315 — 43 on a unit shape alone, 112 on a unit shape and the constant of action, 160 on the constant of action alone, 0 on the sentence alone |
 | internal files clean | 86 |
 | internal files failing | 51 — 18 on a unit shape alone, 15 on a unit shape and the constant of action, 18 on the constant of action alone, 0 on the sentence alone |
-| files failing | 632 — 581 physics (two of them the sentence alone), 51 internal |
+| files failing | 625 — 574 physics (two of them the sentence alone), 51 internal |
 | the constant of action, files / occurrences | 481 $\hbar$ + 129 $h$ / 2 705 + 568 |
+
+**Remeasured, 2026-12-06, before this session's edits** — the table above now reads 315 failing / 729 clean pairs and 625 failing files, not 320 / 724 / 632. No pair was edited between the two counts: the five pairs committed in the previous session had already moved the failing set and the table was not re-derived after them. The three pairs this session's $c$-pass touches (`the-darwin-lagrangian…`, `forty-six-of-sixty-two…`, `the-non-relativistic-limit…`) were **already sweep-clean** and sit inside the 729 — they are §*F*'s case exactly, because neither instrument reads a $c$.
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
 Failing files 802 → **783**, failing pairs 404 → **391**, class A 141 → **127** pairs, 3399 → **3364** unit numbers.
@@ -935,7 +937,7 @@ Name the dimension once where a reader first meets a number; do not repeat it in
 
 ## What Is Left Alone
 
-**Dimensionless things.** $\alpha$, $\beta=v/c$, $m_e/m_p$, an angle, a $g$ factor, an efficiency, a cross-section ratio. $v/c$ keeps its quotient: both letters are the same dimension, so it is a ratio of two speeds and not a Planck-unit division.
+**Dimensionless things.** $\alpha$, $\beta=v/c$, $m_e/m_p$, an angle, a $g$ factor, an efficiency, a cross-section ratio. $v/c$ keeps its quotient, and this is the one place the anchor is not deleted. The reason is in the authority article: "$\beta=v/c$ is a ratio before the convention names it, and it is the model for the rest: the convention creates no ratios, it removes the units in which they were quoted." A ratio is not a division the units performed; it is the same number in every system, so setting $c=1$ leaves it untouched. What is deleted is the anchor **standing alone or multiplying** — $m_ec^{2}$, $cp$, $c\,t$, $ic\,e_t$, $\gamma c$ — and a speed quoted by its letter, "moves at $c$", which becomes "moves at $1$". The distinction is not cosmetic: the corpus prints 343 $v/c$ sites, 184 of them in forty-four pages that are already sweep-clean, and a pass that collapsed them would rewrite forty-four finished pages to no gain.
 
 **References, titles, quotations, links, the argument, the order, the conclusions.** The article reads as it did. The migration changes what is printed, never what is claimed.
 
@@ -1453,6 +1455,7 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a statement about printed numbers is rewritten, not converted | `$\gamma=5/3$, $10/\gamma=6$, $6/\gamma=3.6$` is a relation among numbers the page prints, so it takes the converted numbers on both sides: `$2.4683\times10^{35}/\gamma=1.4810\times10^{35}$`, `$1.4810\times10^{35}/\gamma=8.8859\times10^{34}$`. Leaving `10` and `6` states a relation the page no longer contains |
 | the convention sentence must not land inside a list | on the gauge-groups mirror the first Planck number is inside a list of band descriptions; the first insertion sat between items 1 and 2. **Put it above the structure**, never between two items of it |
 | a report quotes hard, and says so | the reports' first drafts quoted the sweep's `TOTAL` row, a shape-sum including review; the table's numbers are hard. `length-contraction` is 15 hard rows and 20 unit sites, `the-relativistic-exchange…` 9 and 20. The pair header now names both |
+| §*H* item 3 lists $\beta=v/c\to\beta=v$ inside a $c$-pass | it contradicts §*What Is Left Alone* and the authority article, which is explicit: "$\beta=v/c$ is a ratio before the convention names it … the convention creates no ratios, it removes the units in which they were quoted." The corpus prints 343 $v/c$ sites, 184 of them in forty-four sweep-clean pages; collapsing them rewrites finished pages to no gain. The pass deletes what the anchor multiplies ($m_ec^{2}$, $cp$, $c\,t$, $i\gamma c\,e_t$, $\gamma c$) and a speed quoted by its letter ("moves at $c$" $\to$ "moves at $1$"), and leaves the quotient standing. Applied that way to `forty-six-of-sixty-two…` and `the-non-relativistic-limit…`: both titles and every $\beta$ unchanged |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.
 
