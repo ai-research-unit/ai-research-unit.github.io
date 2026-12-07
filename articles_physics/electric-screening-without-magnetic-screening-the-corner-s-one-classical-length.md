@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/electric-screening-without-magnetic-screening-the-corner-s-one-classical-length_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -12,8 +13,7 @@ screening masses, and this article's claim is that the corner produces exactly o
 screens. The spatial part has no such screening at this order, because the magnetic mass needs a non-perturbative
 mechanism that the corner does not contain.
 
-**The number it prints.** $\lambda_D=1/(g_sT)$ with $g_s=1.5$ and $T=200$ MeV: $\lambda_D=3.09\ \mathrm{GeV}^{-1}=0.61$
-fm. The parametric magnetic length is $1/(g_s^2T)=2.22\ \mathrm{GeV}^{-1}=0.44$ fm, so the two differ by $1/g_s=0.67$
+**The number it prints.** $\lambda_D=1/(g_sT)$ with $g_s=1.5$ and $T=6.54\times10^{-21}$: $\lambda_D=1.51\times10^{19}$. The parametric magnetic length is $1/(g_s^2T)=1.08\times10^{19}$, so the two differ by $1/g_s=0.67$
 – and at $g_s=1.5$ the magnetic length is *shorter*, which inverts the textbook ordering.
 
 **What it refuses.** It refuses magnetic screening at this order. It refuses the identification of the two lengths as a
@@ -23,11 +23,11 @@ length from any other source: the corner's thermodynamics has one.
 **The answer.**
 
 $$
-\boxed{\;\lambda_D=\frac{1}{g_sT\sqrt{1+N_f/6}}=\frac{1}{1.5\times0.2\times1.0808}=3.09\ \mathrm{GeV}^{-1}=0.61\ \mathrm{fm};
-\qquad \lambda_M\sim\frac{1}{g_s^2T}=0.44\ \mathrm{fm},\quad \frac{\lambda_M}{\lambda_D}=\frac{1}{g_s}=0.67\;}
+\boxed{\;\lambda_D=\frac{1}{g_sT\sqrt{1+N_f/6}}=\frac{4.87\times10^{18}}{1.5\times0.2\times1.0808}=1.51\times10^{19};
+\qquad \lambda_M\sim\frac{1}{g_s^2T}=1.08\times10^{19},\quad \frac{\lambda_M}{\lambda_D}=\frac{1}{g_s}=0.67\;}
 $$
 
-**Standing.** $T=200$ MeV, $g_s=1.5$, $N_f=3$. $\lambda_M$ is parametric: the magnetic mass's coefficient is not
+**Standing.** $T=6.54\times10^{-21}$, $g_s=1.5$, $N_f=3$. $\lambda_M$ is parametric: the magnetic mass's coefficient is not
 computable in this corner, and the article quotes the scaling and not the coefficient. Colour indices are imported.
 
 ## From the Fluid Equations to the Thermodynamic Equations
@@ -53,11 +53,11 @@ it.
 
 ## The Solutions
 
-**The electric length's value.** $\lambda_D=3.09\ \mathrm{GeV}^{-1}=0.61$ fm at $T=200$ MeV. The number is comparable
-to the interparticle spacing $n^{-1/3}\approx1$ fm, which is the statement that Debye screening and the medium's own
+**The electric length's value.** $\lambda_D=1.51\times10^{19}$ at $T=6.54\times10^{-21}$. The number is comparable
+to the interparticle spacing $n^{-1/3}\approx2.47\times10^{19}$, which is the statement that Debye screening and the medium's own
 granularity are the same size at this temperature.
 
-**The magnetic length's parametric value.** $\lambda_M\sim1/(g_s^2T)=0.44$ fm. Its coefficient is unknown here, so the
+**The magnetic length's parametric value.** $\lambda_M\sim1/(g_s^2T)=1.08\times10^{19}$. Its coefficient is unknown here, so the
 number is a scaling and not a prediction.
 
 **The ordering's inversion.** The textbook hierarchy $\lambda_M\gg\lambda_D$ needs $g_s\ll1$. At $g_s=1.5$ the ratio
@@ -72,8 +72,8 @@ magnetic screening is not.
 ## The Field Equation
 
 **The Debye mass's number.** The electric screening length is $\lambda_D=1/m_D$ with
-$m_D^2=(1+N_f/6)g_s^2T^2$. At $T=200$ MeV and $g_s=1.5$ the bracket is $1.1667$, $g_s^2T^2=0.09\ \mathrm{GeV}^2$, and
-$m_D^2=0.105\ \mathrm{GeV}^2$, so $m_D=0.324$ GeV and $\lambda_D=3.09\ \mathrm{GeV}^{-1}=0.61$ fm. That is the corner's
+$m_D^2=(1+N_f/6)g_s^2T^2$. At $T=6.54\times10^{-21}$ and $g_s=1.5$ the bracket is $1.1667$, $g_s^2T^2=9.61\times10^{-41}$, and
+$m_D^2=1.12\times10^{-40}$, so $m_D=1.06\times10^{-20}$ and $\lambda_D=1.51\times10^{19}$. That is the corner's
 one classical length.
 
 **Why the magnetic mass is different.** The magnetic screening length would come from a mass generated at order
@@ -105,8 +105,8 @@ cannot bound.
 component at zero frequency, and the loop is a quark bubble plus a gluon tadpole. The bubble's weight is $N_f$ and the
 tadpole's is $C_A$, and their sum with the $1/6$ is the bracket $1+N_f/6$.
 
-**The number the diagram prints.** At $T=200$ MeV and $g_s=1.5$, $m_D^2=(1+0.5)\times0.09=0.135$ from the quark piece
-alone and the full bracket gives $0.105\ \mathrm{GeV}^2$. The difference between the two is the tadpole's contribution,
+**The number the diagram prints.** At $T=6.54\times10^{-21}$ and $g_s=1.5$, $m_D^2=(1+0.5)\times9.61\times10^{-41}=1.44\times10^{-40}$ from the quark piece
+alone and the full bracket gives $1.12\times10^{-40}$. The difference between the two is the tadpole's contribution,
 which is the non-abelian part and which the abelian theory does not have.
 
 **What the diagram refuses.** A screening length from the quarks alone. The gluon's own contribution is a third of the
@@ -115,30 +115,30 @@ $1/\sqrt{1.5}=0.82$.
 
 ## The Particular Cases
 
-**The high-temperature case.** At $T=10$ GeV, $g_s\approx0.7$ and $1/g_s=1.4$: the hierarchy is restored and the two
+**The high-temperature case.** At $T=3.27\times10^{-19}$, $g_s\approx0.7$ and $1/g_s=1.4$: the hierarchy is restored and the two
 lengths separate. The case is the corner's comfortable regime.
 
-**The transition case.** At $T\approx160$ MeV, $g_s$ is of order $1.5$ and both lengths are of order the spacing: no
+**The transition case.** At $T\approx5.23\times10^{-21}$, $g_s$ is of order $1.5$ and both lengths are of order the spacing: no
 screening description is quantitative. The case is the corner's failure.
 
-**The pure-glue case.** $N_f=0$, so $\lambda_D=1/(g_sT)$ without the $1.08$ factor: $0.66$ fm, eight per cent longer.
+**The pure-glue case.** $N_f=0$, so $\lambda_D=1/(g_sT)$ without the $1.08$ factor: $1.63\times10^{19}$, eight per cent longer.
 
 **The abelian case.** QED has electric screening and no magnetic screening ever, because there is no magnetic charge.
 The case is the corner's structure without the non-abelian complication.
 
 ## Checks
 
-1. **The Debye mass.** $m_D=g_sT\sqrt{1+N_f/6}=1.5\times0.2\times1.0808=0.324$ GeV.
-2. **The electric length.** $\lambda_D=1/0.324=3.09\ \mathrm{GeV}^{-1}=0.61$ fm.
-3. **The magnetic length.** $1/(g_s^2T)=1/(2.25\times0.2)=2.22\ \mathrm{GeV}^{-1}=0.44$ fm.
+1. **The Debye mass.** $m_D=g_sT\sqrt{1+N_f/6}=1.5\times6.54\times10^{-21}\times1.0808=1.06\times10^{-20}$.
+2. **The electric length.** $\lambda_D=1.51\times10^{19}$.
+3. **The magnetic length.** $1/(g_s^2T)=1.08\times10^{19}$.
 4. **The ratio.** $0.44/0.61=0.72$, against $1/g_s=0.67$: the parametric relation holds to the coefficient's accuracy.
-5. **The pure-glue length.** $1/(1.5\times0.2)=3.33\ \mathrm{GeV}^{-1}=0.66$ fm, eight per cent longer than $0.61$.
+5. **The pure-glue length.** $4.87\times10^{18}/(1.5\times0.2)=1.62\times10^{19}$, eight per cent longer than $1.51\times10^{19}$.
 6. **The high-temperature ratio.** At $g_s=0.7$, $1/g_s=1.43$: the hierarchy is restored.
 
 ## Summary
 
-The corner's thermodynamics gives exactly one classical length, the electric screening length $\lambda_D=0.61$ fm at
-$T=200$ MeV. Magnetic screening is absent at this order, and its parametric length $1/(g_s^2T)=0.44$ fm is a scaling
+The corner's thermodynamics gives exactly one classical length, the electric screening length $\lambda_D=1.51\times10^{19}$ at
+$T=6.54\times10^{-21}$. Magnetic screening is absent at this order, and its parametric length $1/(g_s^2T)=1.08\times10^{19}$ is a scaling
 without a coefficient.
 
 The hierarchy that textbooks assume, $\lambda_M\gg\lambda_D$, requires $g_s\ll1$; at $g_s=1.5$ the ratio is $0.67$ and
@@ -152,12 +152,12 @@ screening content.
 
 | Symbol | Meaning |
 |---|---|
-| $\lambda_D$ | the electric screening length, $0.61$ fm |
-| $\lambda_M$ | the parametric magnetic length, $0.44$ fm |
-| $g_s$ | $1.5$ at $T=200$ MeV |
+| $\lambda_D$ | the electric screening length, $1.51\times10^{19}$ |
+| $\lambda_M$ | the parametric magnetic length, $1.08\times10^{19}$ |
+| $g_s$ | $1.5$ at $T=6.54\times10^{-21}$ |
 | $T$ | the temperature |
 | $N_f$ | $3$ |
-| $m_D$ | the Debye mass, $0.324$ GeV |
+| $m_D$ | the Debye mass, $1.06\times10^{-20}$ |
 
 ## Further Reading
 
