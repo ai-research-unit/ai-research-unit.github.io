@@ -11,8 +11,8 @@ This article takes up that deferral, and only as far as the linearized approxima
 
 The findings are worth separating at the outset, because one of them is negative and is easy to mistake for a defect of the exposition.
 
-- **Established, and recomputed below.** The harmonic condition $-\partial/\partial x_0\bar{h}_{0\jmath}+\partial/\partial x_1\bar{h}_{1\jmath}+\partial/\partial x_2\bar{h}_{2\jmath}+\partial/\partial x_3\bar{h}_{3\jmath} = 0$ does not exhaust the redundancy: it is preserved by exactly those residual transformations with $\Box_\Phi\zeta_{\jmath} = 0$. Counting the physical content therefore requires the residual freedom, and with it the count $10 \to 6 \to 2$ is justified rather than asserted: the ten components of $h_{\imath\jmath}$ reduce to six under the four harmonic conditions, and the six-dimensional space is the direct sum of the two-dimensional transverse-traceless space and the four-dimensional image of the residual redundancy. The two polarizations are transverse-traceless, and both the transversality and the tracelessness are verified on an explicit plane-wave ansatz, together with $\mathrm{Ric}_{\imath\jmath} = 0$ and $\mathrm{Riem}_{\imath\jmath\rho\sigma} \ne 0$ for each of the plus and cross amplitudes. The quadrupole formula $P = \frac{G}{5c^5}\langle \,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 d^3\mathcal{Q}_{ij}/d{r'_{t}}^3\rangle$ is verified by matching it, on the equal-mass circular binary, to the standard result $\frac{32}{5}\frac{G^4}{c^5}\frac{(m_1m_2)^2(m_1+m_2)}{d^5}$; the radiation is quadrupole because the monopole and dipole moments are conserved, and the mass dipole's second derivative vanishes by momentum conservation.
-- **The framework's contribution, and its limit.** The algebra supplies the wave operator $\Box_\Phi$ and the shape of the local transformation, both inherited from the parent, and it supplies the residual redundancy as the condition $\Box_\Phi\tilde Q_{\Phi,\mathrm d} = 0$ on a material four-vector. It supplies **no natural handle on the polarization count**: the step $6 \to 2$ is a dynamical statement about which of the harmonic-condition components propagate, and the algebra does not generate it. The physical polarization amplitudes are carried by a symmetric traceless rank-two object, and the algebra's natural single-biquaternion packaging of that object collapses to its trace, which vanishes — so the two polarizations are precisely what a single biquaternion cannot hold. The quadrupole moment is the same kind of object, and the same collapse applies to it; the source $T_{\imath\jmath}$ belongs to the same class. Consequently the quadrupole formula is transcribed into the framework's notation, not derived from it, and the prefactor $G/5c^5$ is not fixed by the algebra.
+- **Established, and recomputed below.** The harmonic condition $-\partial/\partial x_0\bar{h}_{0\jmath}+\partial/\partial x_1\bar{h}_{1\jmath}+\partial/\partial x_2\bar{h}_{2\jmath}+\partial/\partial x_3\bar{h}_{3\jmath} = 0$ does not exhaust the redundancy: it is preserved by exactly those residual transformations with $\Box_\Phi\zeta_{\jmath} = 0$. Counting the physical content therefore requires the residual freedom, and with it the count $10 \to 6 \to 2$ is justified rather than asserted: the ten components of $h_{\imath\jmath}$ reduce to six under the four harmonic conditions, and the six-dimensional space is the direct sum of the two-dimensional transverse-traceless space and the four-dimensional image of the residual redundancy. The two polarizations are transverse-traceless, and both the transversality and the tracelessness are verified on an explicit plane-wave ansatz, together with $\mathrm{Ric}_{\imath\jmath} = 0$ and $\mathrm{Riem}_{\imath\jmath\rho\sigma} \ne 0$ for each of the plus and cross amplitudes. The quadrupole formula $P = \frac{G}{5}\langle \,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 d^3\mathcal{Q}_{ij}/d{r'_{t}}^3\rangle$ is verified by matching it, on the equal-mass circular binary, to the standard result $\frac{32}{5}G^4\frac{(m_1m_2)^2(m_1+m_2)}{d^5}$; the radiation is quadrupole because the monopole and dipole moments are conserved, and the mass dipole's second derivative vanishes by momentum conservation.
+- **The framework's contribution, and its limit.** The algebra supplies the wave operator $\Box_\Phi$ and the shape of the local transformation, both inherited from the parent, and it supplies the residual redundancy as the condition $\Box_\Phi\tilde Q_{\Phi,\mathrm d} = 0$ on a material four-vector. It supplies **no natural handle on the polarization count**: the step $6 \to 2$ is a dynamical statement about which of the harmonic-condition components propagate, and the algebra does not generate it. The physical polarization amplitudes are carried by a symmetric traceless rank-two object, and the algebra's natural single-biquaternion packaging of that object collapses to its trace, which vanishes — so the two polarizations are precisely what a single biquaternion cannot hold. The quadrupole moment is the same kind of object, and the same collapse applies to it; the source $T_{\imath\jmath}$ belongs to the same class. Consequently the quadrupole formula is transcribed into the framework's notation, not derived from it, and the prefactor $G/5$ is not fixed by the algebra.
 - **What is not claimed.** Linearized general relativity is not derived from the biquaternion algebra. No action, no field equation, and no representation of diffeomorphism invariance is supplied here; these are the parent's gaps, and nothing in the radiation theory closes them. The framework predicts no deviation from standard gravitational-wave physics.
 
 ## The Trace-Reversed Perturbation and the Wave Equation
@@ -43,10 +43,10 @@ $$
 -\partial/\partial x_0\bar{h}_{0\jmath}+\partial/\partial x_1\bar{h}_{1\jmath}+\partial/\partial x_2\bar{h}_{2\jmath}+\partial/\partial x_3\bar{h}_{3\jmath} = 0 .
 $$
 
-It is four conditions on the ten components of $\bar{h}_{\imath\jmath}$ and it can always be imposed. In it $G_{\imath\jmath} = -\tfrac{1}{2}\Box_\Phi\bar{h}_{\imath\jmath}$, so the linearized Einstein equation $G_{\imath\jmath} = \tfrac{8\pi G}{c^4}T_{\imath\jmath}$ becomes
+It is four conditions on the ten components of $\bar{h}_{\imath\jmath}$ and it can always be imposed. In it $G_{\imath\jmath} = -\tfrac{1}{2}\Box_\Phi\bar{h}_{\imath\jmath}$, so the linearized Einstein equation $G_{\imath\jmath} = 8\pi G\,T_{\imath\jmath}$ becomes
 
 $$
-\Box_\Phi\bar{h}_{\imath\jmath} = -\frac{16\pi G}{c^4}\,T_{\imath\jmath},
+\Box_\Phi\bar{h}_{\imath\jmath} = -16\pi G\,T_{\imath\jmath},
 \qquad\text{and in vacuum}\qquad
 \Box_\Phi\bar{h}_{\imath\jmath} = 0 .
 $$
@@ -143,7 +143,7 @@ $$
 -2\pi\nu_t^{\prime}A_{0\jmath}+k_1A_{1\jmath}+k_2A_{2\jmath}+k_3A_{3\jmath} = 0 \qquad\text{and}\qquad -A_{00}+A_{11}+A_{22}+A_{33} = 0 ,
 $$
 
-and in which, in addition, the components with a timelike index vanish, $A_{t\imath} = 0$. For propagation in the $+z$ direction, $2\pi\nu_{\Phi,\imath} = (\omega/c)(1,0,0,1)$ in the coordinates $x_{\imath} = (r'_{t}, r_x, r_y, r_z)$, so that the phase is $(\omega/c)(r_z - r'_t)$ and the plane transverse to the propagation is spanned by $x$ and $y$.
+and in which, in addition, the components with a timelike index vanish, $A_{t\imath} = 0$. For propagation in the $+z$ direction, $2\pi\nu_{\Phi,\imath} = \omega(1,0,0,1)$ in the coordinates $x_{\imath} = (r'_{t}, r_x, r_y, r_z)$, so that the phase is $\omega(r_z - r'_t)$ and the plane transverse to the propagation is spanned by $x$ and $y$.
 
 **The transversality and tracelessness are checked, not assumed.** For the two amplitudes
 
@@ -169,14 +169,14 @@ $$
 gives, for the plus amplitude,
 
 $$
-R_{txtx} = -R_{tyty} = \frac{\omega^2}{2c^2}\cos\!\left(\frac{\omega}{c}(r_z - r'_{t})\right),
+R_{txtx} = -R_{tyty} = \frac{\omega^2}{2}\cos\!\left(\omega(r_z - r'_{t})\right),
 \qquad R_{tztz} = 0,
 $$
 
 and, for the cross amplitude,
 
 $$
-R_{txty} = R_{txyz} = \frac{\omega^2}{2c^2}\cos\!\left(\frac{\omega}{c}(r_z - r'_{t})\right),
+R_{txty} = R_{txyz} = \frac{\omega^2}{2}\cos\!\left(\omega(r_z - r'_{t})\right),
 \qquad R_{txtx} = R_{tyty} = R_{tztz} = 0 .
 $$
 
@@ -192,12 +192,12 @@ Because the vacuum equations force the Ricci part of the curvature to vanish at 
 
 ## The Quadrupole Formula
 
-The wave equation of the first section, $\Box_\Phi\bar{h}_{\imath\jmath} = -\tfrac{16\pi G}{c^4}T_{\imath\jmath}$, is inhomogeneous: matter radiates. The standard slowly-varying, weak-field solution is the quadrupole formula, and it is the point at which two numerical errors are commonly made — the prefactor, and the choice of moment. Both are checked below against an independent result.
+The wave equation of the first section, $\Box_\Phi\bar{h}_{\imath\jmath} = -16\pi G\,T_{\imath\jmath}$, is inhomogeneous: matter radiates. The standard slowly-varying, weak-field solution is the quadrupole formula, and it is the point at which two numerical errors are commonly made — the prefactor, and the choice of moment. Both are checked below against an independent result.
 
 **The amplitude.** For an isolated, slowly moving source, the far-field transverse-traceless perturbation is
 
 $$
-h_{\mathrm{TT},ij}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{2G}{c^4 r}\,\left(d^2\mathcal{Q}_{\mathrm{TT},ij}/d{r'_{t}}^2\right)(r'_t - r/c), \qquad
+h_{\mathrm{TT},ij}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{2G}{r}\,\left(d^2\mathcal{Q}_{\mathrm{TT},ij}/d{r'_{t}}^2\right)(r'_t - r), \qquad
 \mathcal{Q}_{ij} = \int \rho(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)\left(r_{2i}r_{2j} - \tfrac{1}{3}r_2^2\delta_{ij}\right)d^3r_2,
 $$
 
@@ -208,13 +208,13 @@ where $r = |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|$, $\mathcal{Q}_{ij}$ is t
 **The power.** The radiated power, averaged over a period, is
 
 $$
-\boxed{\;P = \frac{G}{5c^5}\left\langle \,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3\,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 \right\rangle\;},
+\boxed{\;P = \frac{G}{5}\left\langle \,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3\,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 \right\rangle\;},
 $$
 
 with the same traceless quadrupole moment. The power is quadratic in the **third** derivative; the field is linear in the second. An equivalent form uses the un-reduced moment $I_{ij} = \int\rho\,x_ix_j\,d^3r$,
 
 $$
-P = \frac{G}{5c^5}\left\langle \,d^3I_{ij}/d{r'_{t}}^3 d^3I_{ij}/d{r'_{t}}^3 - \tfrac{1}{3}\left(d^3I_{\imath\imath}/d{r'_{t}}^3\right)^2 \right\rangle,
+P = \frac{G}{5}\left\langle \,d^3I_{ij}/d{r'_{t}}^3 d^3I_{ij}/d{r'_{t}}^3 - \tfrac{1}{3}\left(d^3I_{\imath\imath}/d{r'_{t}}^3\right)^2 \right\rangle,
 $$
 
 which reduces to the traceless form because $I_{ij} = \mathcal{Q}_{ij} + \tfrac13\delta_{ij}I_{\imath\imath}$.
@@ -222,28 +222,28 @@ which reduces to the traceless form because $I_{ij} = \mathcal{Q}_{ij} + \tfrac1
 **The prefactor, verified on the binary.** The equal-mass circular binary is the standard check. Two masses $m$ in a circular orbit of radius $R$ (separation $d = 2R$) at angular frequency $\omega$ have the traceless quadrupole
 
 $$
-\mathcal{Q}_{xx} = \frac{mR^2}{3} + mR^2\cos 2\omega r'_t/c, \qquad
-\mathcal{Q}_{yy} = \frac{mR^2}{3} - mR^2\cos 2\omega r'_t/c, \qquad
-\mathcal{Q}_{xy} = mR^2\sin 2\omega r'_t/c,
+\mathcal{Q}_{xx} = \frac{mR^2}{3} + mR^2\cos 2\omega r'_t, \qquad
+\mathcal{Q}_{yy} = \frac{mR^2}{3} - mR^2\cos 2\omega r'_t, \qquad
+\mathcal{Q}_{xy} = mR^2\sin 2\omega r'_t,
 $$
 
 whose third derivatives give $d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 = 128\,m^2R^4\omega^6$, a constant. Then
 
 $$
-P = \frac{G}{5c^5}\cdot128\,m^2R^4\omega^6
-= \frac{64}{5}\frac{G^4}{c^5}\frac{m^5}{d^5},
+P = \frac{G}{5}\cdot128\,m^2R^4\omega^6
+= \frac{64}{5}G^4\frac{m^5}{d^5},
 $$
 
 on using Kepler's law $\omega^2 = 2Gm/d^3$ and $R = d/2$. The standard equal-mass form of the binary power is
 
 $$
-P = \frac{32}{5}\frac{G^4}{c^5}\frac{(m_1m_2)^2(m_1+m_2)}{d^5}
-= \frac{64}{5}\frac{G^4}{c^5}\frac{m^5}{d^5} \quad (m_1 = m_2 = m),
+P = \frac{32}{5}G^4\frac{(m_1m_2)^2(m_1+m_2)}{d^5}
+= \frac{64}{5}G^4\frac{m^5}{d^5} \quad (m_1 = m_2 = m),
 $$
 
 and the two agree. A direct check of both the traceless and the unreduced forms of the power obtains the same result from each, and also verifies the angular projection identity by which the flux integral over the sphere reduces to the traceless form, so the factor $\tfrac15$ is confirmed twice over rather than read off from one case.
 
-**What the formula is and is not.** It is a weak-field, slow-motion, far-zone result; it is the leading term of a multipole expansion, not an exact statement. Its prefactor is fixed by the coupling constant $8\pi G/c^4$ in the field equation and by the angular structure of the transverse-traceless projection. Nothing in this article derives either from the biquaternion algebra.
+**What the formula is and is not.** It is a weak-field, slow-motion, far-zone result; it is the leading term of a multipole expansion, not an exact statement. Its prefactor is fixed by the coupling constant $8\pi G$ in the field equation and by the angular structure of the transverse-traceless projection. Nothing in this article derives either from the biquaternion algebra.
 
 ## The Wave Operator, the Redundancy, and the Counting in the Framework
 
@@ -275,9 +275,9 @@ $$
 \tilde{Q}_{3,\imath\jmath} = \tfrac{1}{2}\sum_{\rho\sigma} \mathrm{Riem}_{\imath\jmath\rho\sigma}\,\bar{\varepsilon}_\rho\varepsilon_\sigma .
 $$
 
-Because the antisymmetric part of $\bar{\varepsilon}_\rho\varepsilon_\sigma$ has no scalar component, each $\tilde{Q}_{3,\imath\jmath}$ is a **complex pure vector** — an element of the six-dimensional subspace $\mathrm{span}_{\mathbb{R}}\{\vec e_{\imath}, i\vec e_{\imath}\}$ that the parent identifies with the Lorentz Lie algebra $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$ — and so lies in neither $\mathbb{B}_{\Phi}$ nor $\mathbb{B}_{\Psi}$. This invites an analogy with the electromagnetic field strength $\tilde{F} = i\vec E - c\vec B$, which is also a complex pure vector with vanishing scalar part and is likewise not in $\mathbb{B}_{\Phi}$. The analogy is real but narrow, and it must not be pushed past the field strength. What the two cases share is that a **field strength** built from derivatives of a potential can leave the material sector; the electromagnetic potential $\tilde{A}_{\Phi}$ itself is a single material four-vector, whereas the gravitational potential is an $\mathbb{B}_{\Phi}$-valued one-form $\delta\tilde{E}_{\Phi,\imath}$, one material four-vector per coordinate direction. And the graviton is not the field strength: it is the symmetric rank-two perturbation $h_{\imath\jmath}$, or its frame carrier, or the two traceless amplitudes — an object of dimension ten that is not a bivector, not a four-vector, and not a single element of $\mathbb{B}$. Placing the graviton "in a sector" because $\tilde{F}$ is not in $\mathbb{B}_{\Phi}$ would be an inference the notation does not license; the honest statement is that the *field strength* sits in the bivector subspace, the *potential* sits in $\mathbb{B}_{\Phi}$, and the *graviton itself* sits in no sector of the algebra at all.
+Because the antisymmetric part of $\bar{\varepsilon}_\rho\varepsilon_\sigma$ has no scalar component, each $\tilde{Q}_{3,\imath\jmath}$ is a **complex pure vector** — an element of the six-dimensional subspace $\mathrm{span}_{\mathbb{R}}\{\vec e_{\imath}, i\vec e_{\imath}\}$ that the parent identifies with the Lorentz Lie algebra $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$ — and so lies in neither $\mathbb{B}_{\Phi}$ nor $\mathbb{B}_{\Psi}$. This invites an analogy with the electromagnetic field strength $\tilde{F} = i\vec E - \vec B$, which is also a complex pure vector with vanishing scalar part and is likewise not in $\mathbb{B}_{\Phi}$. The analogy is real but narrow, and it must not be pushed past the field strength. What the two cases share is that a **field strength** built from derivatives of a potential can leave the material sector; the electromagnetic potential $\tilde{A}_{\Phi}$ itself is a single material four-vector, whereas the gravitational potential is an $\mathbb{B}_{\Phi}$-valued one-form $\delta\tilde{E}_{\Phi,\imath}$, one material four-vector per coordinate direction. And the graviton is not the field strength: it is the symmetric rank-two perturbation $h_{\imath\jmath}$, or its frame carrier, or the two traceless amplitudes — an object of dimension ten that is not a bivector, not a four-vector, and not a single element of $\mathbb{B}$. Placing the graviton "in a sector" because $\tilde{F}$ is not in $\mathbb{B}_{\Phi}$ would be an inference the notation does not license; the honest statement is that the *field strength* sits in the bivector subspace, the *potential* sits in $\mathbb{B}_{\Phi}$, and the *graviton itself* sits in no sector of the algebra at all.
 
-**The source and the quadrupole moment.** The radiating source is the symmetric energy–momentum tensor $T_{\imath\jmath}$, and the radiating moment is the symmetric traceless $\mathcal{Q}_{ij}$. Both are symmetric rank-two objects, the class the material-space article records as not lying in $\mathbb{B}_{\Phi}$ and that the energy–momentum exercise shows no single biquaternion can faithfully carry. For the quadrupole moment the collapse is exact and total: $\sum_{ij}\mathcal{Q}_{ij}\varepsilon_i\bar{\varepsilon}_j = (\sum_{i}\mathrm{Sd}_{ii})e_t = 0$ for traceless $\Theta$. The algebra therefore cannot hold the quantity that the quadrupole formula differentiates; the formula is transcribed into the framework's notation, not derived from it. In particular the coupling constant $8\pi G/c^4$, and with it the prefactor $G/5c^5$, is not fixed by the algebra.
+**The source and the quadrupole moment.** The radiating source is the symmetric energy–momentum tensor $T_{\imath\jmath}$, and the radiating moment is the symmetric traceless $\mathcal{Q}_{ij}$. Both are symmetric rank-two objects, the class the material-space article records as not lying in $\mathbb{B}_{\Phi}$ and that the energy–momentum exercise shows no single biquaternion can faithfully carry. For the quadrupole moment the collapse is exact and total: $\sum_{ij}\mathcal{Q}_{ij}\varepsilon_i\bar{\varepsilon}_j = (\sum_{i}\mathrm{Sd}_{ii})e_t = 0$ for traceless $\Theta$. The algebra therefore cannot hold the quantity that the quadrupole formula differentiates; the formula is transcribed into the framework's notation, not derived from it. In particular the coupling constant $8\pi G$, and with it the prefactor $G/5$, is not fixed by the algebra.
 
 ## What the Algebra Supplies and What It Does Not
 
@@ -299,7 +299,7 @@ The boundary can be drawn as a list, in the manner of the parent article.
 
 4. **The Weyl tensor, helicity, and the two sectors.** The invariant content of the wave is the Weyl tensor, naturally packaged through self-dual and anti-self-dual bivectors. The writing half of this question is answered in [The Newman–Penrose Formalism in Biquaternionic Form](the-newman-penrose-formalism-in-biquaternionic-form.html): the five scalars are the components of the self-dual Weyl spinor $\tilde{Ξ}_{ABCD}\in\mathrm{sym}^4 S$, and the two-sector split does not organise them, since $\mathrm{sym}^4 S$ is five complex dimensional against the four of $\mathbb{B}$. What remains is the generation question — which element of $\mathrm{sym}^4 S$ a given spacetime produces — and whether the algebra distinguishes the two circular polarisations of the radiation or sees only their sum.
 
-5. **The coupling constant and the prefactor.** The linearized Einstein equation carries $8\pi G/c^4$, and the quadrupole power carries $G/5c^5$. Both are transcribed. Is there any normalisation intrinsic to the algebra — a trace identity, a preferred bilinear, a choice of inner product on $\mathbb{B}_{\Phi}$ — that fixes either? The parent left the constant as a gap; the radiation theory does not close it. It is worth asking whether the question is even well posed without an action.
+5. **The coupling constant and the prefactor.** The linearized Einstein equation carries $8\pi G$, and the quadrupole power carries $G/5$. Both are transcribed. Is there any normalisation intrinsic to the algebra — a trace identity, a preferred bilinear, a choice of inner product on $\mathbb{B}_{\Phi}$ — that fixes either? The parent left the constant as a gap; the radiation theory does not close it. It is worth asking whether the question is even well posed without an action.
 
 6. **Back-reaction and the energy of the wave.** The radiated power is quadratic in the wave amplitude, and its standard derivation uses the Isaacson stress–energy tensor, itself a bilinear in the transverse-traceless field. The algebra's bilinear structure supplies the electromagnetic energy–momentum tensor; does it supply the Isaacson tensor with the same naturalness, or does the transverse-traceless projection again obstruct the packaging? This is the framework's analogue of the quadrupole formula's quadratic side.
 
@@ -309,7 +309,7 @@ The boundary can be drawn as a list, in the manner of the parent article.
 
 Gravitational radiation in the linearized theory has been written in the biquaternion framework, and each step has been identified as either framework content or transcribed standard theory.
 
-The trace-reversed perturbation $\bar{h}_{00} = h_{00}+\tfrac12h$ and $\bar{h}_{\imath l} = h_{\imath l}-\tfrac12h\,\delta_{\imath l}$ satisfies $\Box_\Phi\bar{h}_{\imath\jmath} = -\tfrac{16\pi G}{c^4}T_{\imath\jmath}$ in harmonic fixing condition, the framework's image of the condition being $\Box_\Phi\bar{\delta\tilde{E}_{\Phi}}_{\imath} = 0$. The harmonic fixing condition is preserved by the residual transformations with $\Box_\Phi\zeta_{\jmath} = 0$ — a condition verified on a general parameter, not only on a plane wave — so the redundancy is not exhausted by the fixing condition. The physical count is $10 \to 6 \to 2$: ten components of the symmetric perturbation, four harmonic conditions leaving six, and a four-dimensional residual redundancy image inside those six whose complement is the two-dimensional transverse-traceless subspace. The split was verified by rank computation, and the final two were confirmed independently by the transverse-traceless tensor count and by the helicity count. On an explicit plane-wave ansatz, both the plus and the cross amplitudes were verified to be transverse and traceless, to have vanishing Ricci tensor, and to have nonvanishing Riemann tensor, so both carry physical curvature and neither is pure gradient. The quadrupole formula $P = \tfrac{G}{5c^5}\langle\,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 d^3\mathcal{Q}_{ij}/d{r'_{t}}^3\rangle$ was verified by matching it, on the equal-mass circular binary, to $\tfrac{32}{5}\tfrac{G^4}{c^5}\tfrac{(m_1m_2)^2(m_1+m_2)}{d^5}$, and the absence of monopole and dipole radiation was traced to the conservation of mass–energy and momentum.
+The trace-reversed perturbation $\bar{h}_{00} = h_{00}+\tfrac12h$ and $\bar{h}_{\imath l} = h_{\imath l}-\tfrac12h\,\delta_{\imath l}$ satisfies $\Box_\Phi\bar{h}_{\imath\jmath} = -16\pi G\,T_{\imath\jmath}$ in harmonic fixing condition, the framework's image of the condition being $\Box_\Phi\bar{\delta\tilde{E}_{\Phi}}_{\imath} = 0$. The harmonic fixing condition is preserved by the residual transformations with $\Box_\Phi\zeta_{\jmath} = 0$ — a condition verified on a general parameter, not only on a plane wave — so the redundancy is not exhausted by the fixing condition. The physical count is $10 \to 6 \to 2$: ten components of the symmetric perturbation, four harmonic conditions leaving six, and a four-dimensional residual redundancy image inside those six whose complement is the two-dimensional transverse-traceless subspace. The split was verified by rank computation, and the final two were confirmed independently by the transverse-traceless tensor count and by the helicity count. On an explicit plane-wave ansatz, both the plus and the cross amplitudes were verified to be transverse and traceless, to have vanishing Ricci tensor, and to have nonvanishing Riemann tensor, so both carry physical curvature and neither is pure gradient. The quadrupole formula $P = \tfrac{G}{5}\langle\,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 d^3\mathcal{Q}_{ij}/d{r'_{t}}^3\rangle$ was verified by matching it, on the equal-mass circular binary, to $\tfrac{32}{5}G^4\tfrac{(m_1m_2)^2(m_1+m_2)}{d^5}$, and the absence of monopole and dipole radiation was traced to the conservation of mass–energy and momentum.
 
 The framework's reach was drawn. It supplies the wave operator and its null cone; the carrier of the wave as an $\mathbb{B}_{\Phi}$-valued one-form; the local transformation whose residual part is the kernel of $\Box_\Phi$ on $\mathbb{B}_{\Phi}$; the count $16 = 10 + 6$ and the removal of the four redundant directions from the ten; and the bivector packaging of the curvature, whose values lie in the complex pure-vector subspace and so in neither sector. It does not supply the dynamics that selects two of the six harmonic-condition components: the framework has no natural handle on the polarization count, and the number two is inherited. The physical polarization amplitudes are exactly the components the algebra's natural single-biquaternion packaging annihilates, as is the traceless quadrupole moment, and the energy–momentum source is the rank-two object no single biquaternion carries. The quadrupole formula, and the coupling constant within it, are therefore transcribed rather than derived. The distinction between the electromagnetic field strength, which is a bivector outside $\mathbb{B}_{\Phi}$ despite the material potential it comes from, and the graviton, which is a symmetric rank-two object belonging to no sector at all, has been kept explicit; the two are not to be identified by the accident that both field strengths leave the material sector.
 
@@ -332,13 +332,13 @@ The framework's reach was drawn. It supplies the wave operator and its null cone
 | $\bar{\delta\tilde{E}_{\Phi}}_{\imath} = \delta\tilde{E}_{\Phi,\imath} - \tfrac14 h\,\varepsilon_{\imath}$ | Trace-reversed frame perturbation |
 | $\tilde Q_{\Phi,\mathrm d} \in \mathbb{B}_{\Phi}$ | Connection four-vector, $\delta\tilde{E}_{\Phi,\imath} \mapsto \delta\tilde{E}_{\Phi,\imath} - \partial/\partial x_{\imath}\tilde Q_{\Phi,\mathrm d}$ |
 | $-\partial/\partial x_0\bar{h}_{0\jmath}+\partial/\partial x_1\bar{h}_{1\jmath}+\partial/\partial x_2\bar{h}_{2\jmath}+\partial/\partial x_3\bar{h}_{3\jmath} = 0$, $\Box_\Phi\zeta_{\jmath} = 0$ | Harmonic (Lorenz, de Donder) condition and its residual redundancy |
-| $\Box_\Phi\bar{h}_{\imath\jmath} = -\tfrac{16\pi G}{c^4}T_{\imath\jmath}$ | Linearized Einstein equation |
+| $\Box_\Phi\bar{h}_{\imath\jmath} = -16\pi G\,T_{\imath\jmath}$ | Linearized Einstein equation |
 | $A_{\imath\jmath}$; $A_{xx} = -A_{yy}$, $A_{xy} = A_{yx}$ | Plane-wave amplitude; the plus and cross polarizations |
-| $2\pi\nu_{\Phi,\imath} = (\omega/c)(1,0,0,1)$, $-\nu_t^{\prime\,2}+\nu_{\Phi x}^2+\nu_{\Phi y}^2+\nu_{\Phi z}^2 = 0$ | Wave vector along $+z$ and its null condition |
+| $2\pi\nu_{\Phi,\imath} = \omega(1,0,0,1)$, $-\nu_t^{\prime\,2}+\nu_{\Phi x}^2+\nu_{\Phi y}^2+\nu_{\Phi z}^2 = 0$ | Wave vector along $+z$ and its null condition |
 | $\mathrm{Riem}_{\imath\jmath\rho\sigma}$, $\mathrm{Ric}_{\imath\jmath}$, $G_{\imath\jmath}$ | Linearized Riemann, Ricci, and Einstein tensors |
 | $\tilde{Q}_{3,\imath\jmath} = \tfrac12\sum_{\rho\sigma}\mathrm{Riem}_{\imath\jmath\rho\sigma}\bar{\varepsilon}_\rho\varepsilon_\sigma$ | Curvature as a bivector-valued two-form |
 | $\mathcal{Q}_{ij} = \int\rho(x_ix_j - \tfrac13r^2\delta_{ij})d^3r$ | Traceless (reduced) quadrupole moment |
-| $h_{\mathrm{TT},ij} = \tfrac{2G}{c^4r}d^2\mathcal{Q}_{\mathrm{TT},ij}/d{r'_{t}}^2$, $P = \tfrac{G}{5c^5}\langle\,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 d^3\mathcal{Q}_{ij}/d{r'_{t}}^3\rangle$ | Quadrupole amplitude and power |
+| $h_{\mathrm{TT},ij} = \tfrac{2G}{r}d^2\mathcal{Q}_{\mathrm{TT},ij}/d{r'_{t}}^2$, $P = \tfrac{G}{5}\langle\,d^3\mathcal{Q}_{ij}/d{r'_{t}}^3 d^3\mathcal{Q}_{ij}/d{r'_{t}}^3\rangle$ | Quadrupole amplitude and power |
 | $2\,\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2}^{*})$ | Trace reading of the Hermitian form on the informational sector |
 
 ## Further Reading

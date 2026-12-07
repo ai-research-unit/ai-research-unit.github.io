@@ -21,7 +21,7 @@ The idempotent is the direction, the coefficient is a complex scale, and the str
 
 $L_{\tilde Q}^{2}=\kappa L_{\tilde Q}$ and $R_{\tilde Q}^{2}=\kappa R_{\tilde Q}$: the element is rank one as an element and rank two as an operator. Their kernels are two different planes that meet in one line, which is the frozen mode. The element annihilates information, and the two one-sided readings annihilate different information.
 
-The material part of the stratum is the light cone with its apex removed, of real dimension three. The sum of two null momenta is massive unless they are parallel, and the invariant mass is a function of the angle between them: $m^{2}c^{4}=2E_1E_2(1-\cos\theta)$. Mass is not carried by either addend; it is carried by the failure of the addition to stay on the cone.
+The material part of the stratum is the light cone with its apex removed, of real dimension three. The sum of two null momenta is massive unless they are parallel, and the invariant mass is a function of the angle between them: $m^{2}=2E_1E_2(1-\cos\theta)$. Mass is not carried by either addend; it is carried by the failure of the addition to stay on the cone.
 
 There the modulus survives and the eigenbasis dies; here the eigenbasis survives and the modulus dies. The two mixed strata are the two ways for a description of an element to fail, and each fails where the other holds.
 
@@ -170,8 +170,8 @@ $$
 On the material sector the norm is one real equation and the stratum is the light cone.
 
 $$
-\tilde P_\Phi=i\frac{E}{c}e_t+\vec p,\qquad
-N=-\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2},\qquad
+\tilde P_\Phi=iEe_t+\vec p,\qquad
+N=-E^{2}+\lvert\vec p\rvert^{2},\qquad
 B^{2}=\lvert\vec p\rvert^{2},
 $$
 
@@ -179,7 +179,7 @@ so
 
 $$
 \Sigma_{01}\cap\mathbb{B}_{\Phi}
-=\left\{i\frac{E}{c}\left(e_t+\vec n\right)\ :\ E\neq0,\ \lvert\vec n\rvert=1\right\},
+=\left\{iE\left(e_t+\vec n\right)\ :\ E\neq0,\ \lvert\vec n\rvert=1\right\},
 $$
 
 a cone of real dimension three inside a stratum of real dimension six. The idempotent is $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$, and it is Hermitian.
@@ -189,7 +189,7 @@ a cone of real dimension three inside a stratum of real dimension six. The idemp
 $$
 N(\tilde P_1+\tilde P_2)=-2E_1E_2\left(1-\cos\theta\right),
 \qquad
-m^{2}c^{4}=2E_1E_2\left(1-\cos\theta\right),
+m^{2}=2E_1E_2\left(1-\cos\theta\right),
 $$
 
 checked over one hundred random pairs to $7.1\times10^{-15}$.
@@ -627,7 +627,7 @@ $$
 N(\tilde P_1+\tilde P_2)=N_1+N_2+2\left(Q_{1t}Q_{2t}+\vec Q_1\cdot\vec Q_2\right),
 $$
 
-and for two null elements only the pairing survives. The sum is null exactly when $Q_{1t}Q_{2t}+\vec Q_1\cdot\vec Q_2=0$, and otherwise it carries a non-zero norm. On the material slice the pairing of two momenta is $-E_1E_2/c^{2}+\vec p_1\cdot\vec p_2$, and the formula becomes the one displayed in §*The Material Part*.
+and for two null elements only the pairing survives. The sum is null exactly when $Q_{1t}Q_{2t}+\vec Q_1\cdot\vec Q_2=0$, and otherwise it carries a non-zero norm. On the material slice the pairing of two momenta is $-E_1E_2+\vec p_1\cdot\vec p_2$, and the formula becomes the one displayed in §*The Material Part*.
 
 So multiplication and addition behave in opposite ways here. The product of two null elements is always null; the sum is null only on a hypersurface. That asymmetry is what makes the sector a multiplicative object and the light cone a cone: a cone is closed under scaling and not under translation.
 
@@ -638,15 +638,15 @@ So multiplication and addition behave in opposite ways here. The product of two 
 On the material slice the norm is the interval and the vector square is the momentum squared.
 
 $$
-\tilde P_\Phi=i\frac{E}{c}e_t+\vec p,\qquad
-N=-\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2},\qquad
+\tilde P_\Phi=iEe_t+\vec p,\qquad
+N=-E^{2}+\lvert\vec p\rvert^{2},\qquad
 B^{2}=\lvert\vec p\rvert^{2}\ge0 .
 $$
 
 The stratum is one real equation and one inequality.
 
 $$
-N=0\iff\lvert\vec p\rvert=\frac{\lvert E\rvert}{c},\qquad
+N=0\iff\lvert\vec p\rvert=\lvert E\rvert,\qquad
 B^{2}\neq0\iff\vec p\neq0 ,
 $$
 
@@ -654,7 +654,7 @@ so
 
 $$
 \Sigma_{01}\cap\mathbb{B}_{\Phi}
-=\left\{i\frac{E}{c}\left(e_t+\vec n\right)\ :\ E\neq0,\ \lvert\vec n\rvert=1\right\},
+=\left\{iE\left(e_t+\vec n\right)\ :\ E\neq0,\ \lvert\vec n\rvert=1\right\},
 $$
 
 a cone of real dimension three: one for the energy and two for the direction. The apex $\vec p=0$ with $E=0$ is excluded, and it belongs to the doubly degenerate stratum.
@@ -676,24 +676,24 @@ The momentum is one spinor times its conjugate. In the matrix model the null mom
 $$
 \tilde P_\Phi=i\,\zeta\zeta^{\dagger},\qquad
 \zeta\in\mathbb{C}^{2},\qquad
-\zeta^{\dagger}\zeta=\frac{2E}{c},
+\zeta^{\dagger}\zeta=2E,
 $$
 
 checked to $3\times10^{-15}$ on null momenta of three energies. Here $\zeta$ is a two-component column, not the root of $+1$ written $\vec\zeta$ above. The cone sees $\zeta$ only through the projector $\zeta\zeta^{\dagger}$: the rotation $\zeta\mapsto e^{i\xi_{\mathrm{pot}}}\zeta$ leaves $\tilde P_\Phi$ unchanged, so the cone holds the ray of the spinor and not its phase.
 
-The two moduli carry the energy and the mass. Off the cone the matrix has the eigenvalues $Q_t\pm iB$, whose moduli are $\frac{E}{c}\pm\lvert\vec p\rvert$ on the material slice. Their sum is twice the energy over $c$, their product is the mass squared,
+The two moduli carry the energy and the mass. Off the cone the matrix has the eigenvalues $Q_t\pm iB$, whose moduli are $E\pm\lvert\vec p\rvert$ on the material slice. Their sum is twice the energy, their product is the mass squared,
 
 $$
-\left(\frac{E}{c}+\lvert\vec p\rvert\right)\left(\frac{E}{c}-\lvert\vec p\rvert\right)=\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2},
+\left(E+\lvert\vec p\rvert\right)\left(E-\lvert\vec p\rvert\right)=E^{2}-\lvert\vec p\rvert^{2}=m^{2},
 $$
 
 and their ratio is
 
 $$
-\frac{E/c-\lvert\vec p\rvert}{E/c+\lvert\vec p\rvert}=e^{-2\theta_{\mathrm{rpd}}}.
+\frac{E-\lvert\vec p\rvert}{E+\lvert\vec p\rvert}=e^{-2\theta_{\mathrm{rpd}}}.
 $$
 
-At $\vec p=0$ the ratio is one and the two moduli coincide at $mc$; at $\lvert\vec p\rvert=E/c$ it is zero and the smaller one is gone. The rank drop is the limit of a ratio that the boost sets, not a separate condition.
+At $\vec p=0$ the ratio is one and the two moduli coincide at $m$; at $\lvert\vec p\rvert=E$ it is zero and the smaller one is gone. The rank drop is the limit of a ratio that the boost sets, not a separate condition.
 
 This is why the cone derives no spin. A helicity is the weight of a phase under the little group, and the phase is exactly what $\tilde P_\Phi$ does not see. So the cone supplies the ray and cannot supply the weight, which is the division of labour of I.10.an read as a computation rather than as a claim.
 
@@ -701,12 +701,12 @@ The name for the material element is the light ray. It has a direction, an energ
 
 ### The Two Frequencies, One of Them Zero
 
-The spectrum on the material slice is $\{2iE/c,\,0\}$.
+The spectrum on the material slice is $\{2iE,\,0\}$.
 
 $$
-\eta_{+}=2i\frac{E}{c},\qquad
+\eta_{+}=2iE,\qquad
 \eta_{-}=0,\qquad
-\tilde P_\Phi=2i\frac{E}{c}\,\tilde\Pi_{\mathrm{id}} .
+\tilde P_\Phi=2iE\,\tilde\Pi_{\mathrm{id}} .
 $$
 
 The non-zero eigenvalue is the light-cone frequency and the zero eigenvalue is the frozen mode. The spectral writing has two terms, the first non-zero and the second zero, and the second idempotent is present and non-trivial.
@@ -718,9 +718,9 @@ The element is anti-Hermitian and the idempotent is Hermitian. $\tilde P_\Phi^{*
 **Two null momenta sum to a massive one unless they are parallel.**
 
 $$
-N(\tilde P_1+\tilde P_2)=-\frac{2E_1E_2}{c^{2}}\left(1-\cos\theta\right),
+N(\tilde P_1+\tilde P_2)=-2E_1E_2\left(1-\cos\theta\right),
 \qquad
-m^{2}c^{4}=2E_1E_2\left(1-\cos\theta\right),
+m^{2}=2E_1E_2\left(1-\cos\theta\right),
 $$
 
 checked over one hundred random pairs to $7.1\times10^{-15}$.
@@ -729,9 +729,9 @@ The three limiting cases are the three kinematic statements.
 
 | configuration | $N$ | $B^{2}$ | where the sum lies |
 | --- | --- | --- | --- |
-| parallel, any energies | $0$ | $(E_1+E_2)^{2}/c^{2}$ | the stratum: one ray with the summed energy |
-| equal energies, $\theta=\pi/2$ | $-2E^{2}/c^{2}$ | $2E^{2}/c^{2}$ | the open stratum: a massive element |
-| equal energies, $\theta=\pi$ | $-4E^{2}/c^{2}$ | $0$ | the scalar line: the rest frame |
+| parallel, any energies | $0$ | $(E_1+E_2)^{2}$ | the stratum: one ray with the summed energy |
+| equal energies, $\theta=\pi/2$ | $-2E^{2}$ | $2E^{2}$ | the open stratum: a massive element |
+| equal energies, $\theta=\pi$ | $-4E^{2}$ | $0$ | the scalar line: the rest frame |
 
 The first row is energy additivity. Two collinear rays are one ray, and its vector square is the square of the summed energy. That is not a new theorem; it is the statement that the stratum is a cone and that parallel null momenta are proportional.
 
@@ -768,7 +768,7 @@ $$
 2\pi\vec\nu_{\Phi}=\operatorname{span}_{\mathbb{R}}\{\vec e_x,\vec e_y,\vec e_z\},
 $$
 
-whose scalar piece is a line inside the centre and whose vector piece is $i$ times the spin-one space. Recording it would list the centre and the spin-one space a second time, and the spin content would not change. The representative is $\mathbb{B}_{\Phi}$ because the material dictionary lands there: a four-momentum $i(E/c)e_t+\vec p$ has an imaginary scalar part and a real vector part, so it is anti-Hermitian and not Hermitian.
+whose scalar piece is a line inside the centre and whose vector piece is $i$ times the spin-one space. Recording it would list the centre and the spin-one space a second time, and the spin content would not change. The representative is $\mathbb{B}_{\Phi}$ because the material dictionary lands there: a four-momentum $i(E)e_t+\vec p$ has an imaginary scalar part and a real vector part, so it is anti-Hermitian and not Hermitian.
 
 The material share of a carrier is one direction. $\mathbb{B}_{\Phi}\cap S_{\pm}=\mathbb{R}\,i\tilde\Pi_{\mathrm{id},\pm}$, which has $N=0$ and $B^{2}=\tfrac14$, so it is a null four-vector along the frame's third axis. So the material light rays meet the spinor carrier in exactly one direction, the one the frame already names, and every other material ray lies in a different carrier.
 
@@ -862,15 +862,15 @@ The boundary. The reading is about the linear maps $L_{\tilde Q}$ and $R_{\tilde
 
 ### I.10.ap — Mass Is Not Additive
 
-Read: $N(\tilde P_1+\tilde P_2)=-\frac{2E_1E_2}{c^{2}}(1-\cos\theta)$, verified over one hundred pairs.
+Read: $N(\tilde P_1+\tilde P_2)=-2E_1E_2(1-\cos\theta)$, verified over one hundred pairs.
 
-Two massless momenta sum to a massive one unless they are parallel. No addend carries a mass; the sum does; and the mass is a function of the angle alone, once the energies are fixed. The formula is the algebraic form of $m^{2}c^{4}=2E_1E_2(1-\cos\theta)$.
+Two massless momenta sum to a massive one unless they are parallel. No addend carries a mass; the sum does; and the mass is a function of the angle alone, once the energies are fixed. The formula is the algebraic form of $m^{2}=2E_1E_2(1-\cos\theta)$.
 
 The reading is that mass is a property of an addition and not of an addend. A massless object is not a small massive object and it is not a massive object with a parameter set to zero: it is an element that is null, and nullness is not preserved by addition. The cone is closed under multiplication and not under translation.
 
-The three rows of the table are three physical statements. Parallel rays add to one ray with the summed energy, which is energy additivity for a beam; a right angle gives a mass $\sqrt{2E_1E_2}/c^{2}$; and equal antiparallel rays give the scalar line, which is the centre-of-momentum frame of a pair with no momentum.
+The three rows of the table are three physical statements. Parallel rays add to one ray with the summed energy, which is energy additivity for a beam; a right angle gives a mass $\sqrt{2E_1E_2}$; and equal antiparallel rays give the scalar line, which is the centre-of-momentum frame of a pair with no momentum.
 
-The boundary. The reading uses the material slice and the identification of $N$ with $-m^{2}c^{2}$. In the full algebra the pairing is a complex bilinear form and the *angle* is a complex number.
+The boundary. The reading uses the material slice and the identification of $N$ with $-m^{2}$. In the full algebra the pairing is a complex bilinear form and the *angle* is a complex number.
 
 ### I.10.aq — A Pure Spinor Is Null
 
@@ -910,7 +910,7 @@ The absence of a logarithm is a statement about the exponential's image. It says
 
 The polynomial growth is a property of the Hermitian norm on the algebra. For a complex null element the flow's Hermitian norm grows as $\lvert\cos\rvert^{2}+\lvert\sin\rvert^{2}\lVert\vec U\rVert^{2}$; on the material slice it is exactly one. No growth here is the growth of a probability or of an amplitude.
 
-The sum of two rays is a sum of elements. The mass formula is a statement about the algebra's norm on a sum, and it uses the identification of $N$ with $-m^{2}c^{2}$ on the material slice. It is not a claim about the composition of two physical systems in any dynamical sense.
+The sum of two rays is a sum of elements. The mass formula is a statement about the algebra's norm on a sum, and it uses the identification of $N$ with $-m^{2}$ on the material slice. It is not a claim about the composition of two physical systems in any dynamical sense.
 
 No dynamics is supplied. The entry describes one element at an instant, its two operators, its idempotent, its annihilators, its powers and its flow. It gives no evolution equation and no rate.
 
@@ -927,8 +927,8 @@ The numerical checks are checks of identities. Every identity was verified on at
 - The polar description fails in full: the modulus is zero, there is no inverse, no logarithm, no polar decomposition, and the flow leaves the cone at once.
 - The two one-sided operators are $\kappa$ times projections of rank two, with distinct kernels meeting in the line $\mathbb{C}\tilde\Pi_{\mathrm{id}}'$.
 - The product of two null elements is always null, with three outcomes; the sum is null only on a hypersurface.
-- The material part is the light cone minus the apex, of real dimension three; the two frequencies are $2iE/c$ and $0$; the idempotent is the Hermitian projector along the direction.
-- Two null momenta sum to a massive element unless they are parallel: $m^{2}c^{4}=2E_1E_2(1-\cos\theta)$.
+- The material part is the light cone minus the apex, of real dimension three; the two frequencies are $2iE$ and $0$; the idempotent is the Hermitian projector along the direction.
+- Two null momenta sum to a massive element unless they are parallel: $m^{2}=2E_1E_2(1-\cos\theta)$.
 - The flow is unitary on the material slice and non-unitary off it, and the stratum has the eigenbasis and not the modulus, which is the exact complement of the previous stratum.
 
 ### What the Reader Should Retain
@@ -961,7 +961,7 @@ The two mixed strata fail in opposite descriptions. The previous one keeps the m
 | $\vec U=\vec Q/B$ | the axis of the flow, $\vec U^{2}=e_t$ |
 | $\langle\tilde X\rangle_{*}=\operatorname{Sc}(\tilde X\tilde X^{*})$ | the Hermitian norm |
 | $\lVert\vec U\rVert^{2}=\sum_{\imath\in\{x,y,z\}}\lvert U_{\imath}\rvert^{2}$ | the size of the axis, one on the material slice |
-| $\tilde P_\Phi=i\frac{E}{c}e_t+\vec p$ | a material momentum, null when $\lvert\vec p\rvert=\lvert E\rvert/c$ |
+| $\tilde P_\Phi=iEe_t+\vec p$ | a material momentum, null when $\lvert\vec p\rvert=\lvert E\rvert$ |
 | $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t-i\vec n)$ | the material idempotent, Hermitian, along the direction $\vec n$ |
 
 ## Further Reading

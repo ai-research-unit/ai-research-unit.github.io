@@ -7,7 +7,7 @@
 
 $$
 \boxed{\;[K_i,K_j]=-i\epsilon_{ijk}J_k\ \Longrightarrow\ \Omega_{\mathrm{Thomas}}
-=\frac{1}{2c^{2}}\mathbf a\times\mathbf v=0\ \text{when}\ \mathbf a=0.\;}
+=\frac{1}{2}\mathbf a\times\mathbf v=0\ \text{when}\ \mathbf a=0.\;}
 $$
 
 ## The Load-Bearing Ideas

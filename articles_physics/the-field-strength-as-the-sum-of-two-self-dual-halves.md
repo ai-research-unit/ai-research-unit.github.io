@@ -24,7 +24,7 @@ $$
 with the six independent components organised into the electric and magnetic three-vectors:
 
 $$
-F_{0k}=E_{\imath},\qquad F_{k\chi}=-\epsilon_{k\chi\kappa}cB_\kappa .
+F_{0k}=E_{\imath},\qquad F_{k\chi}=-\epsilon_{k\chi\kappa}B_\kappa .
 $$
 
 So the two-form's six real components are exactly the six real numbers an observer calls the electric and magnetic fields, and the split into $E$ and $B$ is a choice of observer's frame.
@@ -34,7 +34,7 @@ So the two-form's six real components are exactly the six real numbers an observ
 The bivector space is the vector part of $\mathbb{B}$: the six-dimensional real space spanned by the products $\vec e_{\imath}\vec e_\chi$, equivalently the scalar-free part of the algebra, equivalently the Lorentz Lie algebra itself. The corpus's field-strength biquaternion
 
 $$
-\tilde F=i\vec E-c\vec B
+\tilde F=i\vec E-\vec B
 $$
 
 is an element of that space, and its components are the components of $F$.
@@ -60,10 +60,10 @@ $$
 and on the $(\vec E,\vec B)$ pair it acts as
 
 $$
-\star:\ (\vec E,\vec B)\longmapsto\bigl(c\vec B,\,-\vec E/c\bigr).
+\star:\ (\vec E,\vec B)\longmapsto\bigl(\vec B,\,-\vec E\bigr).
 $$
 
-The action is a quarter turn in each of the three planes spanned by $(E_{\imath},cB_{\imath})$.
+The action is a quarter turn in each of the three planes spanned by $(E_{\imath},B_{\imath})$.
 
 ### Its Square
 
@@ -102,7 +102,7 @@ and $F=\mathcal{F}_{+}+\mathcal{F}_{-}$. The two are the **self-dual** and **ant
 
 ### The Naming
 
-The corpus fixes the naming in the sign convention of the display: the $\star$-eigenvalue $-i$ half is the self-dual one, and it is the half that the Riemann–Silberstein combination $\vec N=\vec E+ic\vec B$ represents:
+The corpus fixes the naming in the sign convention of the display: the $\star$-eigenvalue $-i$ half is the self-dual one, and it is the half that the Riemann–Silberstein combination $\vec N=\vec E+i\vec B$ represents:
 
 $$
 F+i\star F\ \longleftrightarrow\ 2\vec N .
@@ -137,12 +137,12 @@ That is the precise content of "the field strength is the sum of two self-dual h
 ### The Definition of $\vec N$
 
 $$
-\vec N=\vec E+ic\vec B,
+\vec N=\vec E+i\vec B,
 \qquad
 \tilde F=i\vec N .
 $$
 
-The vector is complex, its real part is the electric field, and its imaginary part is the magnetic induction in units of $c$. So the six real components are packed into three complex ones.
+The vector is complex, its real part is the electric field, and its imaginary part is the magnetic induction. So the six real components are packed into three complex ones.
 
 ### The Two Real Equations
 
@@ -152,7 +152,7 @@ $$
 \vec\nabla_\Phi\cdot\vec E=0,\quad
 \vec\nabla_\Phi\cdot\vec B=0,\quad
 \vec\nabla_\Phi\times\vec E=-\partial_t\vec B,\quad
-\vec\nabla_\Phi\times\vec B=\frac{1}{c^{2}}\partial_t\vec E .
+\vec\nabla_\Phi\times\vec B=\partial_t\vec E .
 $$
 
 Substituting $\vec N$ collapses them pairwise:
@@ -160,14 +160,14 @@ Substituting $\vec N$ collapses them pairwise:
 $$
 \vec\nabla_\Phi\cdot\vec N=0,
 \qquad
-\vec\nabla_\Phi\times\vec N=\frac{i}{c}\,\partial_t\vec N .
+\vec\nabla_\Phi\times\vec N=i\,\partial_t\vec N .
 $$
 
 The first combines Gauss's law with the absence of magnetic charge; the second combines Faraday's law with Ampère's law. Each is one complex equation, so the four real equations become two.
 
 ### The Verification
 
-The collapse is checked on a plane wave. With $2\pi\vec\nu_{\Phi}=\omega\vec u_z/c$, a right-handed triad $\vec B=\vec u_k\times\vec E/c$ and the combination $\vec N=\vec E+ic\vec B$, the divergence vanishes identically, and the curl equation holds for one circular polarisation with the eigenvalue $2\pi\vec\nu_{\Phi}\times\vec N=-i\omega\vec N/c$, reproducing $\vec\nabla_\Phi\times\vec N=\frac ic\partial_t\vec N$ under $\partial_t\to-i\omega$ and $\vec\nabla_\Phi\to 2\pi i\vec\nu_{\Phi}$.
+The collapse is checked on a plane wave. With $2\pi\vec\nu_{\Phi}=\omega\vec u_z$, a right-handed triad $\vec B=\vec u_k\times\vec E$ and the combination $\vec N=\vec E+i\vec B$, the divergence vanishes identically, and the curl equation holds for one circular polarisation with the eigenvalue $2\pi\vec\nu_{\Phi}\times\vec N=-i\omega\vec N$, reproducing $\vec\nabla_\Phi\times\vec N=i\partial_t\vec N$ under $\partial_t\to-i\omega$ and $\vec\nabla_\Phi\to 2\pi i\vec\nu_{\Phi}$.
 
 For the opposite circular polarisation the same convention gives $\vec N=0$: the mode is purely anti-self-dual in this naming, and the vanishing of $\vec N$ is the statement that the self-dual half of that mode is zero.
 
@@ -313,16 +313,16 @@ The physical interpretation is that the electric and magnetic fields are the rea
 
 ## Summary
 
-A field strength is a two-form, hence an element of the Lorentz Lie algebra, with six real components. The Hodge dual squares to $-1$, so it is a complex structure whose $\pm i$ eigenspaces split the complexified field into a self-dual and an anti-self-dual half of three complex components each, the two three-dimensional complex representations $(1,0)$ and $(0,1)$ — the two commuting complex triples. The self-dual half is the Riemann–Silberstein vector $\vec N=\vec E+ic\vec B$, in which the four vacuum Maxwell equations collapse into $\vec\nabla_\Phi\cdot\vec N=0$ and $\vec\nabla_\Phi\times\vec N=\frac ic\partial_t\vec N$, one complex equation for the two helicities. The field transforms by the adjoint and not by the congruence, so the halves are preserved by the Lorentz action and are conjugate for a real field; over $\mathbb{C}$ they are independent. The field is the curvature $F=dA$ of a potential one-form, whose carrier is $(\tfrac12,\tfrac12)$, and the phase shift $A\mapsto A+d\chi$ leaves $F$ alone because $d^{2}=0$; so the potential's carrier is quotiented by the exact forms while the field strength's carrier $(1,0)\oplus(0,1)$ is untouched by the shift. The pair of Maxwell equations is the single complex equation $d\mathcal{F}=0$ for $\mathcal{F}=F+i\star F$, whose real part is the Bianchi identity and whose imaginary part is the field equation.
+A field strength is a two-form, hence an element of the Lorentz Lie algebra, with six real components. The Hodge dual squares to $-1$, so it is a complex structure whose $\pm i$ eigenspaces split the complexified field into a self-dual and an anti-self-dual half of three complex components each, the two three-dimensional complex representations $(1,0)$ and $(0,1)$ — the two commuting complex triples. The self-dual half is the Riemann–Silberstein vector $\vec N=\vec E+i\vec B$, in which the four vacuum Maxwell equations collapse into $\vec\nabla_\Phi\cdot\vec N=0$ and $\vec\nabla_\Phi\times\vec N=i\partial_t\vec N$, one complex equation for the two helicities. The field transforms by the adjoint and not by the congruence, so the halves are preserved by the Lorentz action and are conjugate for a real field; over $\mathbb{C}$ they are independent. The field is the curvature $F=dA$ of a potential one-form, whose carrier is $(\tfrac12,\tfrac12)$, and the phase shift $A\mapsto A+d\chi$ leaves $F$ alone because $d^{2}=0$; so the potential's carrier is quotiented by the exact forms while the field strength's carrier $(1,0)\oplus(0,1)$ is untouched by the shift. The pair of Maxwell equations is the single complex equation $d\mathcal{F}=0$ for $\mathcal{F}=F+i\star F$, whose real part is the Bianchi identity and whose imaginary part is the field equation.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
 | $F$ | the field-strength two-form |
-| $\star$ | the Hodge dual, $\star(\vec E,\vec B)=(c\vec B,-\vec E/c)$, $\star^{2}=-1$ |
+| $\star$ | the Hodge dual, $\star(\vec E,\vec B)=(\vec B,-\vec E)$, $\star^{2}=-1$ |
 | $\mathcal{F}_{\pm}$ | the self-dual and anti-self-dual halves |
-| $\vec N=\vec E+ic\vec B$ | the Riemann–Silberstein vector |
+| $\vec N=\vec E+i\vec B$ | the Riemann–Silberstein vector |
 | $\tilde F=i\vec N$ | the field-strength biquaternion |
 | $\mathrm{Ad}_{\tilde U}$ | the adjoint action, the one the field obeys |
 

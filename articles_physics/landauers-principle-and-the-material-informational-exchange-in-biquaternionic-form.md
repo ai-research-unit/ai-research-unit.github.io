@@ -88,10 +88,10 @@ The state is genuinely **classical**: it is a mixture of two orthogonal idempote
 The material sector carries energy and momentum. Its four-vector is
 
 $$
-\tilde{P}_{\Phi} = i\,\frac{E}{c}\,e_t + \vec p, \qquad \vec p = p_1\vec e_x + p_2\vec e_y + p_3\vec e_z ,
+\tilde{P}_{\Phi} = iE\,e_t + \vec p, \qquad \vec p = p_1\vec e_x + p_2\vec e_y + p_3\vec e_z ,
 $$
 
-an element of $\mathbb{B}_{\Phi}$: an imaginary scalar component $iE/c$ and a real vector component. The energy is the timelike component, $E = -i\,c\,\mathrm{Sc}(\tilde{P}_{\Phi})$, and heat is a change of it. The material ledger of a thermodynamic process is the energy account
+an element of $\mathbb{B}_{\Phi}$: an imaginary scalar component $iE$ and a real vector component. The energy is the timelike component, $E = -i\,\mathrm{Sc}(\tilde{P}_{\Phi})$, and heat is a change of it. The material ledger of a thermodynamic process is the energy account
 
 $$
 \delta E_{\rm env} = Q ,
@@ -258,7 +258,7 @@ It is worth stating what is not claimed. The framework does not derive the Landa
 
 ## Summary
 
-The informational and material sectors of the framework are the two ledgers of Landauer's principle. A classical bit is a state $\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},1}(\vec u) + p_-\tilde\Pi_{\mathrm{id},2}(\vec u)$ of the informational sector, with entropy $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = h(|p_+ - p_-|)$ equal to the Shannon entropy of its pointer distribution. Energy and heat are carried by the material sector as the four-vector $\tilde{P}_{\Phi} = i(E/c)e_t + \vec p$.
+The informational and material sectors of the framework are the two ledgers of Landauer's principle. A classical bit is a state $\tilde{Ϛ}_{\Psi} = p_+\tilde\Pi_{\mathrm{id},1}(\vec u) + p_-\tilde\Pi_{\mathrm{id},2}(\vec u)$ of the informational sector, with entropy $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = h(|p_+ - p_-|)$ equal to the Shannon entropy of its pointer distribution. Energy and heat are carried by the material sector as the four-vector $\tilde{P}_{\Phi} = iEe_t + \vec p$.
 
 **Erasure** is the reset $\tilde{Ϛ}_{\Psi}\mapsto\tilde\Pi_{\mathrm{id},1}(\vec u)$, a rank-two completely positive trace-preserving map and the extreme case of the irreversible class. Its entropy debit is
 
@@ -295,8 +295,8 @@ Reversible operations — rotor conjugations — preserve the biquaternion norm,
 | $\mathcal{E}_{\vec u}(\tilde{Ϛ}_{\Psi}) = \tilde\Pi_{\mathrm{id},1}(\vec u)\,2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi})$ | Erasure map (non-unital reset) |
 | $M_{\mathrm{kraus},1}, M_{\mathrm{kraus},2}$ | Kraus operators of erasure, $\sum_a K_a^\dagger K_a = e_t$ |
 | $\delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi})$ | Entropy debit of erasure |
-| $\tilde{P}_{\Phi} = i(E/c)e_t + \vec p$ | Material four-momentum (energy-momentum) |
-| $E = -i\,c\,\mathrm{Sc}(\tilde{P}_{\Phi})$ | Energy (timelike component) |
+| $\tilde{P}_{\Phi} = iEe_t + \vec p$ | Material four-momentum (energy-momentum) |
+| $E = -i\,\mathrm{Sc}(\tilde{P}_{\Phi})$ | Energy (timelike component) |
 | $Q$, $T$, $k_B$ | Heat, temperature, Boltzmann constant |
 | $\delta S_{\rm th,env} = Q/T$ | Clausius relation |
 | $Q_{\min} = k_BT\log 2$ | Landauer cost of erasing one bit |

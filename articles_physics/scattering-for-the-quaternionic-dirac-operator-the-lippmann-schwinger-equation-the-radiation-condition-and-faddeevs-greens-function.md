@@ -49,7 +49,7 @@ The source's second and third sections are the corpus's electromagnetic material
 
 In an isotropic medium obeying Ohm's law, para- or diamagnetic, Maxwell's equations with the constitutive relations $\vec D=\epsilon\vec E$ and $\vec B=\mu\vec H$ read, in the time-harmonic regime $\vec E(r_x,r'_t)=\mathrm{Re}(\vec E(r_x)\exp(-i\theta_{\mathrm{pwt}}))$ and likewise for $\vec H$,
 
-Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t/c$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
+Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
 
 $$
 \operatorname{curl}\vec E=i\omega\mu\vec H, \qquad
@@ -78,7 +78,7 @@ $$
 
 the physical fields being recovered as $\vec E=\vec{\mathcal E}$ and $\vec H=\vec{\mathcal H}/Z$. Both halves of the pair carry the same dimension, and the source terms do too: $\rho/\epsilon$ and $Z\vec j$. The source's own pair, with the square root of the permittivity under the electric field and the square root of the permeability under the magnetic field, is this one scaled by a constant.
 
-with $2\pi\nu_{\Phi}=\omega\sqrt{\epsilon\mu}=\omega/c$ the angular wavenumber of the medium, so that $\nu_{\Phi}=\omega/(2\pi c)$. The operator $D_\alpha$ here carries the same symbol as the corpus's $D_\alpha = D_3+R_\alpha$ but is **not the same operator**: the coefficient is the gradient coefficient $\tfrac12\operatorname{grad}\ln\alpha$, which *Electromagnetism in Media: The Local Complex Structure at Work* writes $D\pm L_{\vec\alpha_f}$, a **fixed vector field** multiplying on the left, rather than a constant element of the algebra. The pair above is the Kravchenko reformulation of Maxwell's equations in inhomogeneous media that the corpus's electromagnetic articles already record; it enters this article only as the reason the scattering problem below is a Maxwell problem.
+with $2\pi\nu_{\Phi}=\omega\sqrt{\epsilon\mu}=\omega$ the angular wavenumber of the medium, so that $\nu_{\Phi}=\omega/(2\pi)$. The operator $D_\alpha$ here carries the same symbol as the corpus's $D_\alpha = D_3+R_\alpha$ but is **not the same operator**: the coefficient is the gradient coefficient $\tfrac12\operatorname{grad}\ln\alpha$, which *Electromagnetism in Media: The Local Complex Structure at Work* writes $D\pm L_{\vec\alpha_f}$, a **fixed vector field** multiplying on the left, rather than a constant element of the algebra. The pair above is the Kravchenko reformulation of Maxwell's equations in inhomogeneous media that the corpus's electromagnetic articles already record; it enters this article only as the reason the scattering problem below is a Maxwell problem.
 
 ### The force-free case
 
@@ -110,7 +110,7 @@ $$
 the wave operator in the source's sign; the corpus's d'Alembertian is its **negative**, $\Box_\Phi = \Delta_\Phi + \partial^2/\partial R_t^2$ in *Biquaternion Analysis*, and the two conventions are not to be mixed. **The source prints this identity with the same factor twice**, which is not correct as it stands — with both factors equal, the cross terms add instead of cancelling and the right-hand side is $\partial^2/\partial {r'_{t}}^2+\Delta_\Phi+2i\partial/\partial r'_tD_3$ — so what is written here is the corrected form, the two factors carrying opposite signs, whose cross terms cancel because $D_3$ has constant coefficients. In the time-harmonic case, with the dependence $\exp(i\theta_{\mathrm{pwt}})$ so that $\partial/\partial r'_t$ acts as $i\omega$, the factorisation is
 
 $$
--\Delta_\Phi - \frac{\omega^2}{c^2} = (D_3+2\pi\nu_{\Phi})(D_3-2\pi\nu_{\Phi}), \qquad 2\pi\nu_{\Phi}=\frac{\omega}{c},
+-\Delta_\Phi - \omega^2 = (D_3+2\pi\nu_{\Phi})(D_3-2\pi\nu_{\Phi}), \qquad 2\pi\nu_{\Phi}=\omega,
 $$
 
 the scalar shift of *Biquaternion Regular Functions* with its two branches $D_{3\pm 2\pi\nu_{\Phi}}$ and their fundamental solutions $\mathcal V_{\mathrm{vek},\pm 2\pi\nu_{\Phi}}$; the kernel of the whole lies in the union of the two half-kernels, which is the decomposition used in *Maxwell's Equations in Chiral Media: The Quaternionic Reformulation*. This second form is the source's and is correct as printed, with $2\pi\nu_{\Phi}$ the scalar wavenumber.
@@ -420,7 +420,7 @@ This last estimate is printed with the *opposite* dependence on $\digamma_{\math
 10. **The zero divisor.** $(1+i\vec u_x)(1-i\vec u_x)=1+|\vec u_x|^2=0$, so the radiation condition cannot be divided by it and the extra hypothesis $f=o(r^{-1})$ carries the decay.
 11. **The variable coefficient.** $D_\alpha\vec B=D_3\vec B+\vec B\alpha(x)=-\mathrm{div}\,\vec B+\mathrm{curl}\,\vec B+\alpha\vec B$, so $D_\alpha\vec B=0$ is $\mathrm{div}\,\vec B=0$ together with $\mathrm{curl}\,\vec B+\alpha\vec B=0$.
 12. **The Faddeev symbol.** $-\Delta_\Phi-2it\gamma\cdot\nabla-\digamma_{\mathrm{spc}}^2$ has symbol $\zeta^2+2t\gamma\cdot\zeta-\digamma_{\mathrm{spc}}^2$ with $\digamma_{\mathrm{spc}}^2=4\pi^2\nu_\Phi^2-t^2$, invertible for $\operatorname{Im}z\ne0$.
-13. **The wavenumber.** $2\pi\nu_\Phi=\omega\sqrt{\epsilon\mu}=\omega/c$ gives $\nu_\Phi=\omega/(2\pi c)$ and a phase $\exp(-i\theta_{\mathrm{pwt}})$ of modulus one.
+13. **The wavenumber.** $2\pi\nu_\Phi=\omega\sqrt{\epsilon\mu}=\omega$ gives $\nu_\Phi=\omega/(2\pi)$ and a phase $\exp(-i\theta_{\mathrm{pwt}})$ of modulus one.
 
 ## Summary
 

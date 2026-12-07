@@ -15,10 +15,10 @@ $$
 F=\tfrac12\sum_{\imath,\jmath}F_{\imath\jmath}\,dR_{\imath}\wedge dR_{\jmath},\qquad F_{\imath\jmath}=\frac{\partial A_{\jmath}}{\partial R_{\imath}}-\frac{\partial A_{\imath}}{\partial R_{\jmath}},
 $$
 
-with the six independent components organised into electric and magnetic three-vectors, $F_{0k}=E_{\imath}$ and $F_{k\chi}=-\epsilon_{k\chi\kappa}cB_\kappa$ — so the split into $\vec E$ and $\vec B$ is a choice of observer's frame. The bivector space is the vector part of $\mathbb{B}$: the six-dimensional real space spanned by the products $\vec e_{\imath}\vec e_\chi$, equivalently the scalar-free part, equivalently the Lorentz Lie algebra itself; the corpus's field-strength biquaternion
+with the six independent components organised into electric and magnetic three-vectors, $F_{0k}=E_{\imath}$ and $F_{k\chi}=-\epsilon_{k\chi\kappa}B_\kappa$ — so the split into $\vec E$ and $\vec B$ is a choice of observer's frame. The bivector space is the vector part of $\mathbb{B}$: the six-dimensional real space spanned by the products $\vec e_{\imath}\vec e_\chi$, equivalently the scalar-free part, equivalently the Lorentz Lie algebra itself; the corpus's field-strength biquaternion
 
 $$
-\tilde F=i\vec E-c\vec B
+\tilde F=i\vec E-\vec B
 $$
 
 is an element of that space, with the components of $F$. Since the bivector space *is* $\mathfrak{so}(1,3)$, the field strength is a Lie-algebra-valued field and the identification is not an analogy — one fact that decides the transformation law below.
@@ -30,10 +30,10 @@ The six are not a four-vector and not a pair of three-vectors glued together by 
 In four dimensions the Hodge dual of a two-form is a two-form,
 
 $$
-\star F_{\imath\jmath}=\tfrac12\sum_{\rho\sigma}\varepsilon_\rho\varepsilon_\sigma\,\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma},\qquad \star:(\vec E,\vec B)\longmapsto\bigl(c\vec B,\,-\vec E/c\bigr),
+\star F_{\imath\jmath}=\tfrac12\sum_{\rho\sigma}\varepsilon_\rho\varepsilon_\sigma\,\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma},\qquad \star:(\vec E,\vec B)\longmapsto\bigl(\vec B,\,-\vec E\bigr),
 $$
 
-a quarter turn in each of the three planes spanned by $(E_{\imath},cB_{\imath})$, and
+a quarter turn in each of the three planes spanned by $(E_{\imath},B_{\imath})$, and
 
 $$
 \star^{2}=-1 .
@@ -53,7 +53,7 @@ $$
 \mathcal{F}_{+}=\tfrac12\bigl(F+i\star F\bigr),\qquad \mathcal{F}_{-}=\tfrac12\bigl(F-i\star F\bigr),\qquad \star\mathcal{F}_{\pm}=\mp i\,\mathcal{F}_{\pm},\qquad F=\mathcal{F}_{+}+\mathcal{F}_{-},
 $$
 
-the two being the self-dual and anti-self-dual halves. The naming is fixed by the sign convention of that display: the $\star$-eigenvalue $-i$ half is the self-dual one, and it is the half the Riemann–Silberstein combination $\vec N=\vec E+ic\vec B$ represents, $F+i\star F\leftrightarrow2\vec N$. The opposite naming is used in some of the literature, and reversing the orientation density exchanges the names and changes nothing else — so a reader must check the convention before comparing two sources, and this article uses the corpus's.
+the two being the self-dual and anti-self-dual halves. The naming is fixed by the sign convention of that display: the $\star$-eigenvalue $-i$ half is the self-dual one, and it is the half the Riemann–Silberstein combination $\vec N=\vec E+i\vec B$ represents, $F+i\star F\leftrightarrow2\vec N$. The opposite naming is used in some of the literature, and reversing the orientation density exchanges the names and changes nothing else — so a reader must check the convention before comparing two sources, and this article uses the corpus's.
 
 Each half is a three-dimensional *complex* space carrying one of the two three-dimensional complex representations of the Lorentz algebra — the two $\mathfrak{sl}_2$ summands of the complexification, written $(1,0)$ and $(0,1)$ in the labelling by a pair of half-integers:
 
@@ -70,22 +70,22 @@ For a *real* field the halves are complex conjugates, $\overline{\mathcal{F}_{+}
 With
 
 $$
-\vec N=\vec E+ic\vec B,\qquad \tilde F=i\vec N,
+\vec N=\vec E+i\vec B,\qquad \tilde F=i\vec N,
 $$
 
-a complex vector whose real part is the electric field and whose imaginary part is the magnetic induction in units of $c$ — six real components packed into three complex ones — the sourceless Maxwell equations
+a complex vector whose real part is the electric field and whose imaginary part is the magnetic induction — six real components packed into three complex ones — the sourceless Maxwell equations
 
 $$
-\vec\nabla_\Phi\cdot\vec E=0,\quad \vec\nabla_\Phi\cdot\vec B=0,\quad \vec\nabla_\Phi\times\vec E=-\partial_t\vec B,\quad \vec\nabla_\Phi\times\vec B=\frac{1}{c^{2}}\partial_t\vec E
+\vec\nabla_\Phi\cdot\vec E=0,\quad \vec\nabla_\Phi\cdot\vec B=0,\quad \vec\nabla_\Phi\times\vec E=-\partial_t\vec B,\quad \vec\nabla_\Phi\times\vec B=\partial_t\vec E
 $$
 
 collapse pairwise into two complex equations:
 
 $$
-\vec\nabla_\Phi\cdot\vec N=0,\qquad \vec\nabla_\Phi\times\vec N=\frac{i}{c}\,\partial_t\vec N .
+\vec\nabla_\Phi\cdot\vec N=0,\qquad \vec\nabla_\Phi\times\vec N=i\,\partial_t\vec N .
 $$
 
-The first combines Gauss's law with the absence of magnetic charge, the second Faraday's law with Ampère's law. The collapse is checked on a plane wave: with $2\pi\vec\nu_\Phi=\omega\vec u_z/c$, a right-handed triad $\vec B=\vec u_k\times\vec E/c$ and $\vec N=\vec E+ic\vec B$, the divergence vanishes identically and the curl equation holds for one circular polarisation with the eigenvalue $2\pi\vec\nu_\Phi\times\vec N=-i\omega\vec N/c$, reproducing $\vec\nabla_\Phi\times\vec N=\tfrac ic\partial_t\vec N$ under $\partial_t\to-i\omega$ and $\vec\nabla_\Phi\to2\pi i\vec\nu_\Phi$. For the opposite circular polarisation the same convention gives $\vec N=0$: that mode is purely anti-self-dual in this naming, and the vanishing of $\vec N$ is the statement that its self-dual half is zero.
+The first combines Gauss's law with the absence of magnetic charge, the second Faraday's law with Ampère's law. The collapse is checked on a plane wave: with $2\pi\vec\nu_\Phi=\omega\vec u_z$, a right-handed triad $\vec B=\vec u_k\times\vec E$ and $\vec N=\vec E+i\vec B$, the divergence vanishes identically and the curl equation holds for one circular polarisation with the eigenvalue $2\pi\vec\nu_\Phi\times\vec N=-i\omega\vec N$, reproducing $\vec\nabla_\Phi\times\vec N=i\partial_t\vec N$ under $\partial_t\to-i\omega$ and $\vec\nabla_\Phi\to2\pi i\vec\nu_\Phi$. For the opposite circular polarisation the same convention gives $\vec N=0$: that mode is purely anti-self-dual in this naming, and the vanishing of $\vec N$ is the statement that its self-dual half is zero.
 
 So the two circular polarisations are the two eigenfields — one annihilated by the self-dual projector, the other by the anti-self-dual one — and the two nonzero halves are the two helicities $\pm1$. That is why the split is called a helicity decomposition, and why the field's two degrees of freedom are the two halves and not the six components.
 
@@ -129,7 +129,7 @@ the real part is the Bianchi identity and the imaginary part the field equation 
 
 1. A field strength is a two-form with six real components and is an element of the Lorentz Lie algebra, with electric and magnetic three-vectors as its frame-dependent split.
 2. The Hodge dual squares to $-1$, so it is a complex structure whose $\pm i$ eigenspaces split the complexified field into self-dual and anti-self-dual halves of three complex components each, the representations $(1,0)$ and $(0,1)$.
-3. The self-dual half is the Riemann–Silberstein vector $\vec N=\vec E+ic\vec B$, in which the four vacuum Maxwell equations collapse into two complex ones, the two circular polarisations being the two helicities $\pm1$.
+3. The self-dual half is the Riemann–Silberstein vector $\vec N=\vec E+i\vec B$, in which the four vacuum Maxwell equations collapse into two complex ones, the two circular polarisations being the two helicities $\pm1$.
 4. The Lorentz group acts by the adjoint and not the congruence, preserving each half, while the reality condition ties the halves together over $\mathbb{R}$.
 5. The field is the curvature $F=dA$ of a potential whose carrier $(\tfrac12,\tfrac12)$ is quotiented by the exact forms, and the pair of Maxwell equations is the single complex equation $d\mathcal{F}=0$ with $\mathcal{F}=F+i\star F$.
 
@@ -141,4 +141,4 @@ Because the Hodge dual is a complex structure on the six-dimensional bivector sp
 
 - The cross-references to the field-strength biquaternion, self-dual split, duality-rotation exercise and Maxwell-formulation articles, the detailed derivation of the dual on the algebra's vector part, and the Summary of Notation and Further Reading.
 
-Kept: the two-form with its component formula; the electric and magnetic identifications with $F_{0k}$ and $F_{k\chi}$; the bivector space as the vector part, the scalar-free part and $\mathfrak{so}(1,3)$; $\tilde F=i\vec E-c\vec B$; the not-a-four-vector argument with the boost mixing; the dual's definition and action on $(\vec E,\vec B)$ with the quarter-turn reading; $\star^{2}=-1$ with the Euclidean contrast; $\star\tilde F=-i\tilde F$ and the left-multiplication statement; the two eigenfields with both eigenvalues and the sum; the naming convention with $F+i\star F\leftrightarrow2\vec N$ and the orientation warning; $(1,0)$ and $(0,1)$ with the $\mathfrak{sl}_2$ summands; the reality condition, the conjugate halves and the complexified independence; $\vec N$ with $\tilde F=i\vec N$; all four Maxwell equations and both collapsed complex equations with their pairings; the plane-wave verification with $2\pi\vec\nu_\Phi$, the right-handed triad, the eigenvalue and the substitution rules; the vanishing $\vec N$ on the opposite polarisation; the helicities $\pm1$; the adjoint action with $\tilde U\tilde F\tilde U^{-1}$; the congruence's failure on boosts and the rotation coincidence; the split's preservation with the commuting identity and the two restricted actions; the independence over $\mathbb{C}$ and the tie over $\mathbb{R}$; $F=dA$ with the $(\tfrac12,\tfrac12)$ carrier; the shift with $d^{2}=0$; the connection and curvature reading with the abelian and non-abelian cases; the carrier behaviour under the shift with the quotient and the two-helicities remark; $dF=0$, $d\star F=0$, $\mathcal{F}=F+i\star F$ and the real/imaginary decomposition; the equation count $6$ real on $6$ real; the sourced form $d\mathcal{F}=\star j$; and all five disclaimers.
+Kept: the two-form with its component formula; the electric and magnetic identifications with $F_{0k}$ and $F_{k\chi}$; the bivector space as the vector part, the scalar-free part and $\mathfrak{so}(1,3)$; $\tilde F=i\vec E-\vec B$; the not-a-four-vector argument with the boost mixing; the dual's definition and action on $(\vec E,\vec B)$ with the quarter-turn reading; $\star^{2}=-1$ with the Euclidean contrast; $\star\tilde F=-i\tilde F$ and the left-multiplication statement; the two eigenfields with both eigenvalues and the sum; the naming convention with $F+i\star F\leftrightarrow2\vec N$ and the orientation warning; $(1,0)$ and $(0,1)$ with the $\mathfrak{sl}_2$ summands; the reality condition, the conjugate halves and the complexified independence; $\vec N$ with $\tilde F=i\vec N$; all four Maxwell equations and both collapsed complex equations with their pairings; the plane-wave verification with $2\pi\vec\nu_\Phi$, the right-handed triad, the eigenvalue and the substitution rules; the vanishing $\vec N$ on the opposite polarisation; the helicities $\pm1$; the adjoint action with $\tilde U\tilde F\tilde U^{-1}$; the congruence's failure on boosts and the rotation coincidence; the split's preservation with the commuting identity and the two restricted actions; the independence over $\mathbb{C}$ and the tie over $\mathbb{R}$; $F=dA$ with the $(\tfrac12,\tfrac12)$ carrier; the shift with $d^{2}=0$; the connection and curvature reading with the abelian and non-abelian cases; the carrier behaviour under the shift with the quotient and the two-helicities remark; $dF=0$, $d\star F=0$, $\mathcal{F}=F+i\star F$ and the real/imaginary decomposition; the equation count $6$ real on $6$ real; the sourced form $d\mathcal{F}=\star j$; and all five disclaimers.

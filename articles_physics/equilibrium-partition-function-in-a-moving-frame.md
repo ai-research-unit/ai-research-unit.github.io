@@ -22,12 +22,10 @@ The order of business. The thermal element is defined first, as an element of th
 The inverse temperature is a length, and the corpus fixes it once. From [The Local Thermal Structure: k_B as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html),
 
 $$
-\beta=\frac{m\,c}{2\pi\nu_m\,k_{B}\,T},
-\qquad
-c\beta=\frac{m\,c^{2}}{2\pi\nu_m\,k_{B}\,T},
+\beta=\frac{m}{2\pi\nu_m\,k_{B}\,T},
 $$
 
-with $\beta$ the imaginary-time circumference, a length in these letters, and $c\beta$ the corresponding span in the material sector's units. The display is quoted and not re-derived: the article cited establishes that the imaginary-time direction is compact with circumference $\beta$ in the coordinate $r'_t$, and that the identity above is exact. Here the only use made of it is that $\beta$ is a *period* and not a number: it is a length measured along a direction, and the direction is what the boost acts on.
+with $\beta$ the imaginary-time circumference, a length in these letters and the same span in the material sector's units. The display is quoted and not re-derived: the article cited establishes that the imaginary-time direction is compact with circumference $\beta$ in the coordinate $r'_t$, and that the identity above is exact. Here the only use made of it is that $\beta$ is a *period* and not a number: it is a length measured along a direction, and the direction is what the boost acts on.
 
 The direction is the material sector's imaginary-time axis, and in the rest frame the period lies along it. In the rest frame of the fluid the thermal displacement is
 
@@ -44,22 +42,22 @@ an element of $\mathbb{B}_{\Phi}$ whose only component is the temporal one and w
 Boosting the state rotates the thermal element into the temporal-and-spatial direction of the flow, and the result is the flow element times the period. With the velocity element of the conventions,
 
 $$
-\tilde V_{\Phi}=\gamma\left(i c\,e_t+\vec v\right)
-=\gamma c\left(i e_t+\vec\beta_{\mathrm{vel}}\right),
+\tilde V_{\Phi}=\gamma\left(i e_t+\vec v\right)
+=\gamma\left(i e_t+\vec\beta_{\mathrm{vel}}\right),
 \qquad
 \vec\beta_{\mathrm{vel}}=\vec v,
 \qquad
-\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2},
+\langle\tilde V_{\Phi}\rangle_{\natural}=-1,
 $$
 
 the thermal element of the moving state is
 
 $$
-\tilde\beta_{\Phi}=\frac{\beta}{c}\,\tilde V_{\Phi}
+\tilde\beta_{\Phi}=\beta\,\tilde V_{\Phi}
 =\beta\,\gamma\left(i e_t+\vec\beta_{\mathrm{vel}}\right),
 $$
 
-whose norm is $\langle\tilde\beta_{\Phi}\rangle_{\natural}=(\beta^{2}/c^{2})(-c^{2})=-\beta^{2}$. **The norm is unchanged by the boost, and that is the whole of the statement that the period is a scalar.** What the boost changes is the *direction* of the displacement: it acquires a spatial part $\beta\gamma\vec\beta_{\mathrm{vel}}$, so the thermal circle is tilted in any frame in which the fluid moves.
+whose norm is $\langle\tilde\beta_{\Phi}\rangle_{\natural}=\beta^{2}(-1)=-\beta^{2}$. **The norm is unchanged by the boost, and that is the whole of the statement that the period is a scalar.** What the boost changes is the *direction* of the displacement: it acquires a spatial part $\beta\gamma\vec\beta_{\mathrm{vel}}$, so the thermal circle is tilted in any frame in which the fluid moves.
 
 The components, written low. With $\tilde\beta_{\Phi}=\beta_{\Phi,t}e_t+\beta_{\Phi,x}\vec e_x+\beta_{\Phi,y}\vec e_y+\beta_{\Phi,z}\vec e_z$,
 
@@ -69,7 +67,7 @@ $$
 \beta_{\Phi,k}=\beta\gamma\,\beta_{\mathrm{vel},k},
 $$
 
-and the rest frame is $\gamma=1$, $\vec\beta_{\mathrm{vel}}=0$. The temporal component is $i$ times a length, and the factor $i$ is the element's, exactly as $p_{\Phi,t}=iE/c$ carries the $i$ of the same slot. The product of two $i$'s is what makes the contraction below real.
+and the rest frame is $\gamma=1$, $\vec\beta_{\mathrm{vel}}=0$. The temporal component is $i$ times a length, and the factor $i$ is the element's, exactly as $p_{\Phi,t}=iE$ carries the $i$ of the same slot. The product of two $i$'s is what makes the contraction below real.
 
 ### The contraction with the flow momentum, and why $Z$ is a scalar
 
@@ -80,31 +78,31 @@ $$
 \qquad
 p_{\Phi,\jmath}=m\,\tilde V_{\Phi,\jmath},
 \qquad
-\beta_{\Phi,\jmath}=\frac{\beta}{c}\,\tilde V_{\Phi,\jmath},
+\beta_{\Phi,\jmath}=\beta\,\tilde V_{\Phi,\jmath},
 $$
 
 so that
 
 $$
 -2\pi\,\beta_{\Phi,\jmath}p_{\Phi,\jmath}
-=-\frac{2\pi\beta}{c}\,m\,\langle\tilde V_{\Phi}\rangle_{\natural}
-=-\frac{2\pi\beta}{c}\,m\,(-c^{2})
+=-2\pi\beta\,m\,\langle\tilde V_{\Phi}\rangle_{\natural}
+=-2\pi\beta\,m\,(-1)
 =\beta\nu_m=\beta\,2\pi\nu_m .
 $$
 
-**The result is independent of $\gamma$ and of $\vec v$, which is the statement that the thermal weight of a state is the same in every frame.** The three ingredients are: the norm of the flow element, which is $-c^{2}$ by the corpus's definition; the norm of the thermal element, which is $-\beta^{2}$; and the identity $1/(2\pi\nu_m)=\frac{1}{2\pi m\,c}$. The cancellation of $\gamma$ is not an accident of the algebra but the content of the statement: a boost rotates both the thermal element and the momentum element the same way, so their contraction is invariant.
+**The result is independent of $\gamma$ and of $\vec v$, which is the statement that the thermal weight of a state is the same in every frame.** The three ingredients are: the norm of the flow element, which is $-1$ by the corpus's definition; the norm of the thermal element, which is $-\beta^{2}$; and the identity $1/(2\pi\nu_m)=\frac{1}{2\pi m}$. The cancellation of $\gamma$ is not an accident of the algebra but the content of the statement: a boost rotates both the thermal element and the momentum element the same way, so their contraction is invariant.
 
-Read in the rest frame, the display is the expected one. There $\beta_{\Phi,\jmath}p_{\Phi,\jmath}=\beta\,i\,e_t\cdot i\,m\,c=-\beta mc$, so the exponent is $+\beta\,2\pi\nu_m$, the imaginary-time circumference $\beta$ measured in units of one radian of the mass phase, $1/(2\pi\nu_m)$. That ratio is the single number the rest-frame thermal weight exponentiates, and it is the corpus's dimensionless thermal parameter.
+Read in the rest frame, the display is the expected one. There $\beta_{\Phi,\jmath}p_{\Phi,\jmath}=\beta\,i\,e_t\cdot i\,m=-\beta m$, so the exponent is $+\beta\,2\pi\nu_m$, the imaginary-time circumference $\beta$ measured in units of one radian of the mass phase, $1/(2\pi\nu_m)$. That ratio is the single number the rest-frame thermal weight exponentiates, and it is the corpus's dimensionless thermal parameter.
 
 Read in the moving frame, the display splits into two pieces and both are physical. Expanding the contraction with the components above,
 
 $$
 -2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}
-=2\pi\left(\beta\gamma\,\frac{E}{c}-\beta\gamma\,\vec\beta_{\mathrm{vel}}\cdot\vec p\right)
-=2\pi \beta\gamma\left(\frac{E}{c}-\vec\beta_{\mathrm{vel}}\cdot\vec p\right),
+=2\pi\left(\beta\gamma\,E-\beta\gamma\,\vec\beta_{\mathrm{vel}}\cdot\vec p\right)
+=2\pi \beta\gamma\left(E-\vec\beta_{\mathrm{vel}}\cdot\vec p\right),
 $$
 
-where $p_{\Phi,t}=iE/c$ and the two $i$'s have been multiplied out; the factor $c$ in the first term is the one the temporal slot carries, and it is what makes the two terms have the same dimensions. On the flow's own momentum the bracket collapses: with $E=\gamma mc^{2}$ and $\vec p=\gamma m\vec v$, the bracket is $\gamma mc(1-\beta_{\mathrm{vel}}^{2})=mc/\gamma$, so the exponent is $-\beta\gamma\,mc/(\gamma \frac{1}{2\pi})=-\beta\nu_m=-\beta 2\pi\nu_m$, the frame-independent value of the display above. The second term is a chemical potential for momentum: in the moving frame the thermal weight favours the momenta that move with the fluid, with a coefficient $\beta\gamma\beta_{\mathrm{vel},k}$. It vanishes on the flow's momentum only when combined with the first term, and that cancellation is the invariance. This is the standard reading of a boost as a momentum chemical potential, quoted.
+where $p_{\Phi,t}=iE$ and the two $i$'s have been multiplied out; the two terms are one energy. On the flow's own momentum the bracket collapses: with $E=\gamma m$ and $\vec p=\gamma m\vec v$, the bracket is $\gamma m(1-\beta_{\mathrm{vel}}^{2})=m/\gamma$, so the exponent is $-\beta\gamma\,m/(\gamma \frac{1}{2\pi})=-\beta\nu_m=-\beta 2\pi\nu_m$, the frame-independent value of the display above. The second term is a chemical potential for momentum: in the moving frame the thermal weight favours the momenta that move with the fluid, with a coefficient $\beta\gamma\beta_{\mathrm{vel},k}$. It vanishes on the flow's momentum only when combined with the first term, and that cancellation is the invariance. This is the standard reading of a boost as a momentum chemical potential, quoted.
 
 ## The Partition Function
 
@@ -180,7 +178,7 @@ The last column is constant to twelve decimal places, and it is the check. The e
 
 ### The energy density and the pressure
 
-The energy density of the moving state is the standard perfect-fluid combination, and it follows from the element without a new assumption. With the energy-momentum element of the corpus, $\tilde\Sigma_{\Psi}=w_{\mathrm{fl}}e_t+\tfrac{i}{c}\vec S_{\mathrm P}$, and with the flow element of the state, the scalar part in the moving frame is
+The energy density of the moving state is the standard perfect-fluid combination, and it follows from the element without a new assumption. With the energy-momentum element of the corpus, $\tilde\Sigma_{\Psi}=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$, and with the flow element of the state, the scalar part in the moving frame is
 
 $$
 w_{\mathrm{fl}}=\left(w_{\mathrm{fl,rest}}+p_{\mathrm{th}}\right)\gamma^{2}-p_{\mathrm{th}},
@@ -222,7 +220,7 @@ The density-level identity is where a reader goes wrong, and the article says ho
 
 Four identities were checked numerically, and the results are reported here because a reader cannot check them from the displays alone.
 
-- The contraction's frame independence. For $\beta_{\mathrm{vel}}=0.6$, $0.8$ and $0.979\,795\,897$, the split $\beta\gamma(E/c-\vec\beta_{\mathrm{vel}}\cdot\vec p)$ was evaluated on the flow's own momentum with $E=\gamma mc^{2}$ and $\vec p=\gamma m\vec v$. The bracket is $\gamma mc(1-\beta_{\mathrm{vel}}^{2})=mc/\gamma$ to fifteen digits at each velocity, so the product $\beta\gamma\,mc/\gamma=\beta mc$ is the same at all three and equals the value the norm computation gives. The check is a check of the split and not of the norm, and the two agree because $1-\beta_{\mathrm{vel}}^{2}=1/\gamma^{2}$ is what the arithmetic uses.
+- The contraction's frame independence. For $\beta_{\mathrm{vel}}=0.6$, $0.8$ and $0.979\,795\,897$, the split $\beta\gamma(E-\vec\beta_{\mathrm{vel}}\cdot\vec p)$ was evaluated on the flow's own momentum with $E=\gamma m$ and $\vec p=\gamma m\vec v$. The bracket is $\gamma m(1-\beta_{\mathrm{vel}}^{2})=m/\gamma$ to fifteen digits at each velocity, so the product $\beta\gamma\,m/\gamma=\beta m$ is the same at all three and equals the value the norm computation gives. The check is a check of the split and not of the norm, and the two agree because $1-\beta_{\mathrm{vel}}^{2}=1/\gamma^{2}$ is what the arithmetic uses.
 - The product $\beta_{\mathrm{obs}}T_{\mathrm{obs}}=\beta T$ at the three velocities of the table: constant to twelve decimal places, as printed.
 - The entropy density's factor. $s_{\mathrm{ent}}/(\gamma\,s_{\mathrm{ent,rest}})=1$ to twelve places at each velocity, the ratio being $\gamma/\gamma$ by construction — a trivial check, recorded because a reader can reproduce it in a line and because it is the check that catches a missing factor of $\gamma$ in the current's temporal slot.
 - The energy density's combination. $(w_{\mathrm{fl}}+p_{\mathrm{th}})\gamma^{2}-p_{\mathrm{th}}$ returns $w_{\mathrm{fl}}$ exactly at $\gamma=1$ for each row, and returns $33.000\,000\,00$ at $\gamma=5$ for $w_{\mathrm{fl}}=1$, $p_{\mathrm{th}}=1/3$, as printed.
@@ -241,9 +239,9 @@ One thing the article deliberately does not do. It does not discuss the case in 
 
 ## Summary
 
-The thermal state of a moving fluid is specified by a thermal element, $\tilde\beta_\Phi=(\beta/c)\tilde V_\Phi=\beta\gamma\left(ie_t+\vec\beta_{\mathrm{vel}}\right)$, an element of the material sector with norm $-\beta^{2}$: the period $\beta$ of [The Local Thermal Structure: k_B as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html), carried along the flow. Its components are $\beta_{\Phi,t}=i\beta\gamma$ and $\beta_{\Phi,k}=\beta\gamma\beta_{\mathrm{vel},k}$, every index low; the boost lengthens the norm not at all and tilts the direction by $\gamma$.
+The thermal state of a moving fluid is specified by a thermal element, $\tilde\beta_\Phi=\beta\tilde V_\Phi=\beta\gamma\left(ie_t+\vec\beta_{\mathrm{vel}}\right)$, an element of the material sector with norm $-\beta^{2}$: the period $\beta$ of [The Local Thermal Structure: k_B as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html), carried along the flow. Its components are $\beta_{\Phi,t}=i\beta\gamma$ and $\beta_{\Phi,k}=\beta\gamma\beta_{\mathrm{vel},k}$, every index low; the boost lengthens the norm not at all and tilts the direction by $\gamma$.
 
-The thermal exponent is the contraction $-\beta_{\Phi,\jmath}p_{\Phi,\jmath}=-(\beta/c \frac{1}{2\pi})m\langle\tilde V_\Phi\rangle_{\natural}=\beta\nu_m=\beta 2\pi\nu_m$, independent of $\gamma$ and of $\vec v$. The partition function is that trace, so $Z(\beta,\vec\beta_{\mathrm{vel}})=Z(\beta,\vec 0)$: **the moving frame has no partition function of its own**, and the rest-frame article is the special case $\vec\beta_{\mathrm{vel}}=0$. What the boost changes is the reading of $Z$, not its value.
+The thermal exponent is the contraction $-\beta_{\Phi,\jmath}p_{\Phi,\jmath}=-(\beta \frac{1}{2\pi})m\langle\tilde V_\Phi\rangle_{\natural}=\beta\nu_m=\beta 2\pi\nu_m$, independent of $\gamma$ and of $\vec v$. The partition function is that trace, so $Z(\beta,\vec\beta_{\mathrm{vel}})=Z(\beta,\vec 0)$: **the moving frame has no partition function of its own**, and the rest-frame article is the special case $\vec\beta_{\mathrm{vel}}=0$. What the boost changes is the reading of $Z$, not its value.
 
 The observed quantities follow from the components. The observed period is $\beta_{\mathrm{obs}}=\gamma\beta$ and the observed temperature $T_{\mathrm{obs}}=T/\gamma$, with $\beta_{\mathrm{obs}}T_{\mathrm{obs}}=\beta T$ the same in every row. The energy density is $(w_{\mathrm{fl}}+p_{\mathrm{th}})\gamma^{2}-p_{\mathrm{th}}$, the pressure is unchanged, the entropy density is $\gamma$ times the rest value, and the free energy is $-p_{\mathrm{th}}V_{0}$, a scalar. At $8.447\times10^{-31}$ and $\gamma=5$ the observer reads $1.690\times10^{-30}$, the energy density of an $w=3p$ fluid is $33$ times its rest value, and the entropy density is $5$ times.
 
@@ -255,8 +253,7 @@ The article is transcription: standard relativistic thermodynamics in the corpus
 
 | Symbol | Meaning |
 |---|---|
-| $\beta=\frac{m\,c}{2\pi\nu_m\,k_{B}\,T}$ | Inverse temperature of the thermal articles, quoted from [The Local Thermal Structure](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html); the period along $r'_t$ |
-| $c\beta=\frac{m\,c^{2}}{2\pi\nu_m\,k_{B}\,T}$ | The same circumference in the material sector's units |
+| $\beta=\frac{m}{2\pi\nu_m\,k_{B}\,T}$ | Inverse temperature of the thermal articles, quoted from [The Local Thermal Structure](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html); the period along $r'_t$, and the same in the material sector's units |
 | $T$ | Temperature |
 | $k_B$ | Boltzmann's constant |
 | $\tilde\beta_\Phi$ | Thermal element of the moving state |
@@ -264,12 +261,12 @@ The article is transcription: standard relativistic thermodynamics in the corpus
 | $\beta_{\Phi,t}=i\beta\gamma$, $\beta_{\Phi,k}$ | Its components, index low |
 | $\beta_{\mathrm{obs}}=\gamma\beta$ | Period the boosted observer measures |
 | $T_{\mathrm{obs}}=T/\gamma$ | Temperature the boosted observer measures |
-| $\tilde V_\Phi$ | Flow (velocity) element, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
+| $\tilde V_\Phi$ | Flow (velocity) element, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
 | $\vec v$, $\vec\beta_{\mathrm{vel}}=\vec v$ | Velocity and its dimensionless form |
 | $\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}$ | Boost factor |
-| $p_{\Phi,\jmath}$ | Flow momentum components, $p_{\Phi,t}=iE/c$ |
+| $p_{\Phi,\jmath}$ | Flow momentum components, $p_{\Phi,t}=iE$ |
 | $E$ | Energy |
-| $m$, $c$ | Mass and speed of light in the medium |
+| $m$, $c=1$ | Mass and speed of light |
 | $\frac{1}{2\pi}$ | Action quantum |
 | $\nu_m$ | Mass wave number |
 | $Z$ | Partition function, a scalar |
@@ -279,7 +276,7 @@ The article is transcription: standard relativistic thermodynamics in the corpus
 | $p_{\mathrm{th}}$, $p_{\mathrm{th,rest}}$ | Thermal pressure, unchanged by the boost; the suffix marks the rest-frame value |
 | $s_{\mathrm{ent}}$, $s_{\mathrm{ent,rest}}$ | Entropy density, $\gamma$ times its rest value |
 | $S$ | Total entropy, a scalar |
-| $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+\tfrac{i}{c}\vec S_{\mathrm P}$ | Energy–momentum element |
+| $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ | Energy–momentum element |
 | $\tilde R_\Phi$ | Material four-position |
 | $r'_t$ | Temporal coordinate, a length |
 | $\nu_{\Phi,\jmath}$ | Wave-vector components of a mode |

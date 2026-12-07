@@ -14,12 +14,12 @@ The framework's contribution to this subject is unusually direct, and it rests o
 $$
 \tfrac14\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}
 =\tfrac12\,\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}
-=\frac{2i}{c}\,I_2 \quad(\text{Lorentzian}),
+=2i\,I_2 \quad(\text{Lorentzian}),
 \qquad
 I_2=\vec E\cdot\vec B ,
 $$
 
-as *Instantons and Solitons in Biquaternionic Form* recomputed from the component conventions of *The Field-Strength Biquaternion and Its Invariants*. The quarter-density is one half of the full density $\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=\frac{4i}{c}I_2$ used below, because the $\tfrac12$ in the definition of the dual is counted once there and twice in $\tfrac14\sum\epsilon FF$. Both displays are written out, so that neither is read as the other. The theta term of the Maxwell sector is therefore proportional to the integral of one of the framework's own invariants, and it is specifically the **parity-odd** invariant: $I_1=\vec E^2-c^2\vec B^2$ is parity-even and $I_2$ is parity-odd. The CP-odd character of the theta term, which is the source of the strong CP problem, is thus visible in the algebra as the parity of the second invariant.
+as *Instantons and Solitons in Biquaternionic Form* recomputed from the component conventions of *The Field-Strength Biquaternion and Its Invariants*. The quarter-density is one half of the full density $\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=4iI_2$ used below, because the $\tfrac12$ in the definition of the dual is counted once there and twice in $\tfrac14\sum\epsilon FF$. Both displays are written out, so that neither is read as the other. The theta term of the Maxwell sector is therefore proportional to the integral of one of the framework's own invariants, and it is specifically the **parity-odd** invariant: $I_1=\vec E^2-\vec B^2$ is parity-even and $I_2$ is parity-odd. The CP-odd character of the theta term, which is the source of the strong CP problem, is thus visible in the algebra as the parity of the second invariant.
 
 $$
 Ϙ=\frac{1}{8\pi^2}\int\mathrm{Tr}\bigl(F\wedge F\bigr)\in\mathbb Z ,
@@ -43,7 +43,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-both acting from the left, and each half satisfies $\Box_\Phi\tilde{Ξ}=4\pi^{2}\nu_m^{2}\tilde{Ξ}$ by the other. A source that writes the mass as a right multiplication prints a two-sided equation related to the pair by a change of variable, not a second dynamics (*The Dirac Equation in Biquaternionic Form*). The corpus writes the pair, and no one-field first-order massive equation is written here. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+both acting from the left, and each half satisfies $\Box_\Phi\tilde{Ξ}=4\pi^{2}\nu_m^{2}\tilde{Ξ}$ by the other. A source that writes the mass as a right multiplication prints a two-sided equation related to the pair by a change of variable, not a second dynamics (*The Dirac Equation in Biquaternionic Form*). The corpus writes the pair, and no one-field first-order massive equation is written here. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 **The field and its two values.** The field is an element $\tilde{Ξ}$ of $\mathbb{B}$. Its two parts carry the chirality subscript of *Special Element Conventions*, §*The Chirality Convention*: $\tilde{Ξ}_{L}$ is the part of value $-1$ and $\tilde{Ξ}_{R}$ the part of value $+1$, and only the zero element carries both. The label belongs to the element and not to a state, so a product and an invertible element carry it as well. A central phase multiplies the two parts alike. The axial rotation of §*The Chiral Rotation and the Invariance of the Physical Parameter* does not, and that difference is what moves the physical parameter.
 
@@ -75,7 +75,7 @@ the standard non-abelian Chern–Simons current, whose abelian part is the primi
 **The abelian density is the framework's invariant.** In the Maxwell sector the density collapses to the second invariant,
 
 $$
-\boxed{\;\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=\frac{4i}{c}I_2\ \ (\text{Lorentzian}),
+\boxed{\;\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=4iI_2\ \ (\text{Lorentzian}),
 \qquad
 \sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=4I_2\ \ (\text{Euclidean}),
 \qquad
@@ -85,13 +85,13 @@ $$
 so the theta term of the abelian theory is
 
 $$
-S_{\theta,\text{ab}}=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int d^4r\,\frac{4i}{c}I_2
-=\frac{i\theta_{\mathrm{vac}}}{8\pi^2 c}\int d^4r\,I_2 .
+S_{\theta,\text{ab}}=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int d^4r\,4iI_2
+=\frac{i\theta_{\mathrm{vac}}}{8\pi^2}\int d^4r\,I_2 .
 $$
 
 The theta term is thus the integral of the framework's own parity-odd invariant, with the factor $i$ that the $i r'_t$ convention attaches to it. This is the genuine affirmative content of the article: in the abelian sector the CP-odd term is not an object the framework lacks; it is $I_2$, already present in *The Field-Strength Biquaternion and Its Invariants*.
 
-**The same invariant, read from the element.** The array above is a contraction, and the invariant it contracts to is one component of a norm. In vacuum the two relative medium factors of the companion are one, and $c=1/\sqrt{\epsilon_0\mu_0}$ stands; the quaternionic norm of the field-strength element is $-(I_1+2iI_2)$ (*The Field-Strength Biquaternion and Its Invariants*), so the parity-odd invariant is minus one half of its imaginary part,
+**The same invariant, read from the element.** The array above is a contraction, and the invariant it contracts to is one component of a norm. In vacuum the two relative medium factors of the companion are one, and $c=1$ stands; the quaternionic norm of the field-strength element is $-(I_1+2iI_2)$ (*The Field-Strength Biquaternion and Its Invariants*), so the parity-odd invariant is minus one half of its imaginary part,
 
 $$
 I_2=-\tfrac12\,\mathrm{Im}\,\langle\tilde F\rangle_{\natural}\qquad(\text{vacuum}),
@@ -185,7 +185,7 @@ This is why $\bar\theta$ is the renormalisation-invariant physical parameter, an
 The theta term $S_\theta=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int \sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}$ is the integral of a total derivative, hence depends only on the instanton number, and in the abelian sector its density is proportional to the framework's parity-odd invariant $I_2=\vec E\cdot\vec B$:
 
 $$
-\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=\frac{4i}{c}\,I_2 \quad(\text{Lorentzian}),
+\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=4i\,I_2 \quad(\text{Lorentzian}),
 \qquad
 \sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=4\,I_2 \quad(\text{Euclidean}),
 \qquad
@@ -204,7 +204,7 @@ The field content is carried by the gradient and by the chirality subscript: the
 |---|---|
 | $\mathbb B$ | The biquaternion algebra, as fixed in *Algebra and Element Conventions* |
 | $\tilde F$ | Field strength, the one fixed field of *Algebra and Element Conventions*; an element, not the tensor $F_{\imath\jmath}$ |
-| $I_1=\vec E^2-c^2\vec B^2$ | First invariant (parity-even, scalar) |
+| $I_1=\vec E^2-\vec B^2$ | First invariant (parity-even, scalar) |
 | $I_2=\vec E\cdot\vec B$ | Second invariant (parity-odd); the theta density; in vacuum $I_2=-\tfrac12\mathrm{Im}\langle\tilde F\rangle_{\natural}$ |
 | $\theta_{\mathrm{vac}}$ | Theta angle; coefficient of the topological term |
 | $S_\theta=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}$ | Theta term of the action |
@@ -218,7 +218,7 @@ The field content is carried by the gradient and by the chirality subscript: the
 | $(\tilde\nabla_\Phi)^{\natural}$ | Its quaternion conjugate |
 | $\Box_\Phi$ | The d'Alembertian of the same article, the quaternionic norm of the gradient, in the material reading; scalar |
 | $\tilde{Ξ}$, $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The field, an element of $\mathbb B$, and its two parts: $L$ is the value $-1$, $R$ the value $+1$ |
-| $a,b,c$ | Indices, written low; every contraction over them is an explicit sum. The speed of light is also $c$ and is a scalar, not an index. |
+| $a,b,c$ | Indices, written low; every contraction over them is an explicit sum. The speed of light is $c=1$ and is a scalar, not an index. |
 | $f_{abc}$ | Structure constants of the group factor, written low |
 
 ## Further Reading

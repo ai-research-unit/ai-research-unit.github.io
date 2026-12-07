@@ -34,18 +34,18 @@ the standard non-abelian Chern–Simons current, whose abelian part is the primi
 The abelian density is the framework's invariant:
 
 $$
-\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=\frac{4i}{c}I_2\ \text{(Lorentzian)},\qquad \sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=4I_2\ \text{(Euclidean)},\qquad I_2=\vec E\cdot\vec B,
+\sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=4iI_2\ \text{(Lorentzian)},\qquad \sum_{\imath,\jmath}F_{\imath\jmath}F_{\mathrm{dual},\imath\jmath}=4I_2\ \text{(Euclidean)},\qquad I_2=\vec E\cdot\vec B,
 $$
 
 so the abelian theta term is
 
 $$
-S_{\theta,\text{ab}}=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int d^4r\,\frac{4i}{c}I_2=\frac{i\theta_{\mathrm{vac}}}{8\pi^2c}\int d^4r\,I_2,
+S_{\theta,\text{ab}}=\frac{\theta_{\mathrm{vac}}}{32\pi^2}\int d^4r\,4iI_2=\frac{i\theta_{\mathrm{vac}}}{8\pi^2}\int d^4r\,I_2,
 $$
 
 the integral of the framework's own parity-odd invariant, with the factor $i$ that the $ir'_t$ convention attaches to it — this is the genuine affirmative content of the article: in the abelian sector the CP-odd term is not an object the framework lacks.
 
-And the same invariant read from the element: the quaternionic norm of the field-strength element is $-(I_1+2iI_2)$, with $I_1=\vec E^2-c^2\vec B^2$ parity-even, so
+And the same invariant read from the element: the quaternionic norm of the field-strength element is $-(I_1+2iI_2)$, with $I_1=\vec E^2-\vec B^2$ parity-even, so
 
 $$
 I_2=-\tfrac12\operatorname{Im}\langle\tilde F\rangle_{\natural}\qquad(\text{vacuum}),
@@ -120,7 +120,7 @@ What the framework contributes: the axial rotation is the pair of opposite phase
 ## Five-Sentence Summary
 
 1. The theta term $S_\theta=(\theta_{\mathrm{vac}}/32\pi^2)\int\sum F F_{\mathrm{dual}}$ equals $\theta_{\mathrm{vac}}\varrho$ and is a total derivative, so it depends only on the instanton number and leaves the local equations of motion untouched.
-2. In the Maxwell sector its density is $\frac{4i}{c}I_2$ (or $4I_2$ in the Euclidean case), so the framework already holds the CP-odd integrand as the parity-odd invariant, minus one half the imaginary part of the norm of the field element.
+2. In the Maxwell sector its density is $4iI_2$ (or $4I_2$ in the Euclidean case), so the framework already holds the CP-odd integrand as the parity-odd invariant, minus one half the imaginary part of the norm of the field element.
 3. Periodicity $Z(\theta_{\mathrm{vac}}+2\pi)=Z(\theta_{\mathrm{vac}})$ follows from integral $\varrho$, verified to machine precision, and the vacuum is CP-conserving at $0$ and $\pi$.
 4. The physical parameter is $\bar\theta=\theta_{\mathrm{vac}}+\arg\det M_q$, unchanged by the axial rotation because the anomaly shifts $\theta_{\mathrm{vac}}$ by $-2N_f\theta_{\mathrm{axr}}$ while the mass phase shifts by $+2N_f\theta_{\mathrm{axr}}$, and experiment requires $|\bar\theta|\lesssim10^{-10}$.
 5. The framework supplies the density, the parity-odd character and the periodicity, but not the value of $\theta_{\mathrm{vac}}$, so strong CP is posed and not answered.
@@ -131,6 +131,6 @@ The theta term is the integral of the framework's own parity-odd invariant $I_2$
 
 ## What This Simplification Omits
 
-- The summary, the notation table, further reading and the companion-article list; the introductory conventions on the biquaternionic gradient, the chiral pair with $2\pi\nu_m$ and $\nu_m=mc$, and the chirality labelling; and the cross-reference to the electric–magnetic duality article's modular-action discussion.
+- The summary, the notation table, further reading and the companion-article list; the introductory conventions on the biquaternionic gradient, the chiral pair with $2\pi\nu_m$ and $\nu_m=m$, and the chirality labelling; and the cross-reference to the electric–magnetic duality article's modular-action discussion.
 
-Kept: the claim with $I_2$; $\bar\theta=\theta_{\mathrm{vac}}+\arg\det M_q$ and $|\bar\theta|\lesssim10^{-10}$; both $S_\theta$ displays and $S_\theta=\theta_{\mathrm{vac}}\varrho$ with $32\pi^2\varrho$; the normalisation $\operatorname{Tr}(T_aT_b)=\tfrac12\delta_{ab}$; the Chern–Simons current display with $f_{abc}$; the two total-derivative consequences; the abelian density displays with $4iI_2/c$ and $4I_2$; the abelian theta term display; the norm reading with $I_1$, $I_2$ and $-\tfrac12\operatorname{Im}\langle\tilde F\rangle_{\natural}$; the parity and time-reversal transformations and the $0$, $\pi$ exceptions; the partition function and periodicity displays; both interpretations including the $T$ generator; the energy density with $K$; the CP-conserving points; the strong CP statement with unit coefficient and the neutron dipole bound; Peccei–Quinn and the axion; the supply/does-not-supply split; the axial rotation display; the mass and determinant shifts with $N_f$; the anomaly shift of $\theta_{\mathrm{vac}}$; the invariant sum display; and the central-phase contrast.
+Kept: the claim with $I_2$; $\bar\theta=\theta_{\mathrm{vac}}+\arg\det M_q$ and $|\bar\theta|\lesssim10^{-10}$; both $S_\theta$ displays and $S_\theta=\theta_{\mathrm{vac}}\varrho$ with $32\pi^2\varrho$; the normalisation $\operatorname{Tr}(T_aT_b)=\tfrac12\delta_{ab}$; the Chern–Simons current display with $f_{abc}$; the two total-derivative consequences; the abelian density displays with $4iI_2$ and $4I_2$; the abelian theta term display; the norm reading with $I_1$, $I_2$ and $-\tfrac12\operatorname{Im}\langle\tilde F\rangle_{\natural}$; the parity and time-reversal transformations and the $0$, $\pi$ exceptions; the partition function and periodicity displays; both interpretations including the $T$ generator; the energy density with $K$; the CP-conserving points; the strong CP statement with unit coefficient and the neutron dipole bound; Peccei–Quinn and the axion; the supply/does-not-supply split; the axial rotation display; the mass and determinant shifts with $N_f$; the anomaly shift of $\theta_{\mathrm{vac}}$; the invariant sum display; and the central-phase contrast.

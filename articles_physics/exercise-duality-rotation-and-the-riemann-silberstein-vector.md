@@ -389,7 +389,7 @@ One defect in the parent is recorded, and one earlier reading of it is withdrawn
 | $\tilde U \in \mathbb{B}$, $\tilde U\tilde U^{\natural} = e_t$ | Lorentz rotor (unit-norm biquaternion) |
 | $\tilde F = i\,\vec E - c\,\vec B$ | Field-strength biquaternion (pure vector) |
 | $\vec E, \vec H, \vec B = \mu\vec H$ | Electric field, magnetic field, magnetic induction |
-| $\epsilon,\mu$, $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Permittivity, permeability, medium speed of light, vacuum speed of light |
+| $\epsilon,\mu$, $c = 1/\sqrt{\epsilon\mu}$, $c_0=1$ | Permittivity, permeability, medium speed of light, vacuum speed of light |
 | $\vec N = \vec E + ic\vec B$ | Riemann–Silberstein vector, $\tilde F = i\vec N$ |
 | $\vec N^* = \vec E - ic\vec B$ | Complex conjugate of $\vec N$ |
 | $\theta_{\mathrm{dua}}$ | Duality angle |
