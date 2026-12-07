@@ -84,13 +84,13 @@ $$</p>
 <p>A space on which a group acts freely and transitively is a torsor: a copy of the group with no identity point. There is no preferred member — no "the" connection — because singling one out would need a fixing condition, and the framework supplies none. The orbit is also convex, an affine subspace of the space of $\mathbb{B}$-valued one-forms translated by $\tilde A_{\Phi}$, with tangent space the pure gradients.</p>
 <p>Mode by mode: a gradient acts as left multiplication by $iK$ with $K=\sum_{\imath\in\{t,x,y,z\}}2\pi\nu_{\Phi,\imath}e_{\imath}$, so a pure gradient with real amplitude $g$ spans the real line through $iK$ — rank one per mode, rank zero only for the constant mode $k=0$, on which there is no redundancy. Verified numerically: for generic wavevectors and amplitude the four component ratios of $iKg$ to those of $K$ agreed to $2\times10^{-16}$.</p>
 <h3 id="2-two-descriptions-not-two-configurations-the-covariant-derivative">2. Two descriptions, not two configurations: the covariant derivative</h3>
-<p>With $D=\tilde\nabla_{\Phi}+i\kappa\tilde A_{\Phi}$, $\kappa=2\pi Q/h$, the connection and the matter field shift together,</p>
+<p>With $D=\tilde\nabla_{\Phi}+i\kappa\tilde A_{\Phi}$, $\kappa=2\pi Q$, the connection and the matter field shift together,</p>
 <p>$$
 \tilde A_{\Phi,2}=\tilde A_{\Phi}-\tilde\nabla_{\Phi}\Gamma,\qquad
 \tilde\Xi_{2}=\digamma_{\mathrm{cph}}\tilde\Xi,\qquad
 \digamma_{\mathrm{cph}}=\exp(i\theta_{\mathrm{cph}}),
 $$</p>
-<p>with the connection angle $\theta_{\mathrm{cph}}:=Q\,2\pi\Gamma/h$ real because $Q$ and $\Gamma$ are, so the link is a phase of modulus one. The three shifts are arranged so that $D_{2}\tilde\Xi_{2}=(i\kappa\tilde A_{\Phi}+\tilde\nabla_{\Phi}-i\kappa\tilde\nabla_{\Phi}\Gamma)\digamma_{\mathrm{cph}}\tilde\Xi=\digamma_{\mathrm{cph}}D\tilde\Xi$: the derivative of the transformed field in the transformed background is the transform of the derivative, which is why the two members describe one configuration.</p>
+<p>with the connection angle $\theta_{\mathrm{cph}}:=Q\,2\pi\Gamma$ real because $Q$ and $\Gamma$ are, so the link is a phase of modulus one. The three shifts are arranged so that $D_{2}\tilde\Xi_{2}=(i\kappa\tilde A_{\Phi}+\tilde\nabla_{\Phi}-i\kappa\tilde\nabla_{\Phi}\Gamma)\digamma_{\mathrm{cph}}\tilde\Xi=\digamma_{\mathrm{cph}}D\tilde\Xi$: the derivative of the transformed field in the transformed background is the transform of the derivative, which is why the two members describe one configuration.</p>
 <h3 id="3-the-orbit-is-the-fibre-of-the-curvature-map-and-the-count-math25-follows">3. The orbit is the fibre of the curvature map, and the count $4\to3\to2$ follows</h3>
 <p>With the field strength $\tilde F=\mathrm{Vect}((\tilde\nabla_{\Phi})^{\natural}\tilde A_{\Phi})$, a local transformation gives $\tilde F_{2}=\mathrm{Vect}((\tilde\nabla_{\Phi})^{\natural}\tilde A_{\Phi})-\mathrm{Vect}(\Box_{\Phi}\Gamma e_{t})=\tilde F$ — invariant, because $(\tilde\nabla_{\Phi})^{\natural}\tilde\nabla_{\Phi}\Gamma=\Box_{\Phi}\Gamma e_{t}$ is pure scalar with no vector part. So the orbit is the fibre of $\tilde A_{\Phi}\mapsto\tilde F$, and only the pure-gradient scalar changes along it:</p>
 <p>$$
@@ -114,7 +114,7 @@ $$</p>
 <h3 id="5-the-global-invariant-is-the-holonomy">5. The global invariant is the holonomy</h3>
 <p>The orbit is locally trivial but not globally, and the global obstruction is the only place its structure becomes a physical number. Elimination on a neighbourhood is possible exactly when the curvature vanishes there (a flat connection is locally a gradient); globally a flat connection need not be a gradient, and its holonomy around a non-contractible loop is the obstruction:</p>
 <p>$$
-\tilde U(C)=\mathcal{P}\exp\Bigl(\frac{2\pi iQ}{h}\oint_{C}\sum_{\imath}\varepsilon_{\imath}A_{\imath}\,dx_{\imath}\Bigr),
+\tilde U(C)=\mathcal{P}\exp\Bigl(2\pi iQ\oint_{C}\sum_{\imath}\varepsilon_{\imath}A_{\imath}\,dx_{\imath}\Bigr),
 $$</p>
 <p>with twice its scalar part the Wilson loop $W(C)=2\,\mathrm{Sc}\,\tilde U(C)$. The exponent is a pure number, and the expression is invariant under the gradient shift because a loop integral of a total derivative vanishes. In the framework the integrated connection is a material-sector object $\tilde A_{\Phi}\in\mathbb{B}_{\Phi}$ and the group element it exponentiates into belongs to the informational realization of the symmetry group, so the Wilson loop is a two-sector bilinear.</p>
 <p>So the ordering is clean: the connection is a point in the orbit with no invariant local value; the curvature is the local invariant, the obstruction to eliminating the connection on a neighbourhood; the holonomy is the global invariant, the obstruction to eliminating it on a loop. The orbit is locally a fibre and globally a fibre bundle whose monodromy is physical.</p>

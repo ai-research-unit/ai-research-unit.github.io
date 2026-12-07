@@ -86,11 +86,11 @@ both sides of the corner and the cross section cannot.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;G_2=\underbrace{\tfrac12\langle\{\phi(x),\phi(y)\}\rangle}_{\text{survives, a Green's function}}
-+\underbrace{\tfrac12\langle[\phi(x),\phi(y)]\rangle}_{\text{vanishes with}\ \hbar,\ \text{the amplitude}}.\;}
++\underbrace{\tfrac12\langle[\phi(x),\phi(y)]\rangle}_{\text{vanishes with}\ \frac{1}{2\pi},\ \text{the amplitude}}.\;}
 $$</p>
-<p><strong>The four parts.</strong> (1) The corner is $h/2\pi\to0$; the coordinate is the one the commutator carries. (2) The term
+<p><strong>The four parts.</strong> (1) The corner is $\varepsilon_{\mathrm{cls}}\to0$; the coordinate is the one the commutator carries. (2) The term
 it deletes is the antisymmetric part of the two-point function, not a row of the density. (3) The number it prints is
-zero for that part, and the surviving part is $\hbar$-free. (4) What it refuses is a transition probability: without
+zero for that part, and the surviving part is $\frac{1}{2\pi}$-free. (4) What it refuses is a transition probability: without
 the antisymmetric part there is no amplitude, and without an amplitude the cross section has no numerator.</p>
 <p><strong>Standing.</strong> The promotion is the four canonical quantisations of <a href="../articles_physics/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">the Promotion
 article</a>;
@@ -98,7 +98,7 @@ the propagators are the four inverses of <a href="../articles_physics/the-chain-
 article</a>;
 the emptiness of the $S$-matrix is <a href="../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html">the Empty
 Diagram</a>. This
-article is the corner's version of all three: what the three objects become when $\hbar$ goes to zero.</p>
+article is the corner's version of all three: what the three objects become when $\frac{1}{2\pi}$ goes to zero.</p>
 <h2 id="the-promotion">The Promotion</h2>
 <p>The promotion is a substitution, and the substitution has a parameter in it.</p>
 <p><strong>The mode expansion.</strong> A free field is written</p>
@@ -106,15 +106,15 @@ article is the corner's version of all three: what the three objects become when
 \phi(x)=\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{\sqrt{2E_p}}
 \left(a_p e^{-ip\cdot x}+a^{\dagger}_p e^{ip\cdot x}\right),
 $$</p>
-<p>with $[a_p,a_q^{\dagger}]=\hbar\,(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q)$ for a boson and the anticommutator for a
+<p>with $[a_p,a_q^{\dagger}]=\frac{1}{2\pi}\,(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q)$ for a boson and the anticommutator for a
 fermion. The whole quantum content sits in the right-hand side: the field is a sum of operators whose only
-non-commutativity is $\hbar$.</p>
-<p><strong>The collapse.</strong> Send $\hbar\to0$. The commutator vanishes, so $a_p$ and $a_q^{\dagger}$ commute and can both be
+non-commutativity is $\frac{1}{2\pi}$.</p>
+<p><strong>The collapse.</strong> Send $\varepsilon_{\mathrm{cls}}\to0$. The commutator vanishes, so $a_p$ and $a_q^{\dagger}$ commute and can both be
 diagonalised; the Fock space, which was a tower of $n$-particle subspaces, becomes a single representation in which
 every mode has a definite amplitude. That is one history — one classical field configuration — in place of a
 superposition of occupation numbers.</p>
 <p><strong>The coherent-state reading.</strong> A coherent state $|\alpha\rangle$ with $a|\alpha\rangle=\alpha|\alpha\rangle$ has
-width $\sqrt{\hbar}$ in the field; as $\hbar\to0$ it becomes a delta function on the classical configuration
+width $\sqrt{\frac{1}{2\pi}}$ in the field; as $\varepsilon_{\mathrm{cls}}\to0$ it becomes a delta function on the classical configuration
 $\phi_{\mathrm{cl}}$. The classical limit is the statement that the state becomes an eigenstate of the field with
 zero spread, and the eigenstate is the history.</p>
 <p><strong>What the collapse is not.</strong> It is not decoherence. Decoherence selects one branch of a superposition and leaves
@@ -128,24 +128,24 @@ made them distinct. A superposition of one particle and two is not selected agai
 =\tfrac12\langle\{\phi(x),\phi(y)\}\rangle+\tfrac12\langle[\phi(x),\phi(y)]\rangle .
 $$</p>
 <p>The first term is the Hadamard function, symmetric under $x\leftrightarrow y$; the second is the commutator function,
-antisymmetric. In the free theory the second is a $c$-number multiple of the identity, proportional to $\hbar$; the
+antisymmetric. In the free theory the second is a $c$-number multiple of the identity, proportional to $\frac{1}{2\pi}$; the
 first is the sum of the vacuum fluctuation and the classical correlation.</p>
 <p><strong>The commutator function.</strong> Explicitly,</p>
 <p>$$
-[\phi(x),\phi(y)]=\hbar\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{2E_p}
+[\phi(x),\phi(y)]=\frac{1}{2\pi}\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{2E_p}
 \left(e^{-ip\cdot(x-y)}-e^{ip\cdot(x-y)}\right),
 $$</p>
-<p>and the right-hand side is $\hbar$ times a $\hbar$-independent distribution. So the antisymmetric part is the one
+<p>and the right-hand side is $\frac{1}{2\pi}$ times a $\frac{1}{2\pi}$-independent distribution. So the antisymmetric part is the one
 that carries the quantum of action, and it is the one the corner deletes.</p>
-<p><strong>The symmetric part.</strong> The symmetric part is not $\hbar$-free term by term — the vacuum piece is $\hbar/2$ times
+<p><strong>The symmetric part.</strong> The symmetric part is not $\frac{1}{2\pi}$-free term by term — the vacuum piece is $\frac{1}{4\pi}$ times
 the same distribution — but the piece that survives as a Green's function is the response to a source, and that piece
 is fixed by the classical equation. In the limit the propagator becomes</p>
 <p>$$
 G(x-y)=\int\frac{\mathrm d^{4}p}{(2\pi)^{4}}\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon},
 $$</p>
-<p>which contains no $\hbar$ at all. For $m=0$ it is $1/(4\pi^{2}(x^{2}-i\epsilon))$, a pure number distribution.</p>
-<p><strong>Why the split is the article.</strong> The propagator is the symmetric, $\hbar$-free half; the transition amplitude is the
-antisymmetric, $\hbar$-carrying half. The corner keeps the first and deletes the second, and that single split
+<p>which contains no $\frac{1}{2\pi}$ at all. For $m=0$ it is $1/(4\pi^{2}(x^{2}-i\epsilon))$, a pure number distribution.</p>
+<p><strong>Why the split is the article.</strong> The propagator is the symmetric, $\frac{1}{2\pi}$-free half; the transition amplitude is the
+antisymmetric, $\frac{1}{2\pi}$-carrying half. The corner keeps the first and deletes the second, and that single split
 explains every "readable on both sides" statement in the plan.</p>
 <h2 id="the-solutions">The Solutions</h2>
 <p>The classical solutions are the configurations the collapsed state is peaked on, and their Green's function is what
@@ -162,7 +162,7 @@ short-wavelength corner expands. It carries no occupation number, because there 
 with. The mode expansion survives as a Fourier decomposition of a function, not as a sum over particles.</p>
 <p><strong>What is lost.</strong> The particle interpretation: a solution is not a state with $n$ quanta, and a superposition of two
 solutions is not a superposition of two occupation numbers. The energy is the integral of the stress tensor, not the
-sum of $\hbar\omega$ over occupied modes. Those two statements agree in the mean and differ in the fluctuation, and
+sum of $\frac{1}{2\pi}\omega$ over occupied modes. Those two statements agree in the mean and differ in the fluctuation, and
 the difference is the whole of the corner's content.</p>
 <h2 id="neighbouring-objects">Neighbouring Objects</h2>
 <p>The propagator and the cross section sit next to each other in every textbook and behave completely differently at
@@ -213,14 +213,14 @@ the measurement sense, which picks one history out of a superposition the theory
 boxed equation of the introduction makes in the language of the two-point function.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li>The commutator. $[a_p,a_q^{\dagger}]=\hbar(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q)$, so the mode algebra is
-   commutative at $\hbar=0$.</li>
-<li>The number operator. $[N,a_p]=-\hbar a_p\to0$, so $N$ becomes a $c$-number and the tower of $n$-particle states
+<li>The commutator. $[a_p,a_q^{\dagger}]=\frac{1}{2\pi}(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q)$, so the mode algebra is
+   commutative at $\varepsilon_{\mathrm{cls}}=0$.</li>
+<li>The number operator. $[N,a_p]=-\frac{1}{2\pi} a_p\to0$, so $N$ becomes a $c$-number and the tower of $n$-particle states
    collapses to one label.</li>
 <li>The split. $G_2=\tfrac12\langle\{\phi\phi\}\rangle+\tfrac12\langle[\phi\phi]\rangle$; the second term is
-   $\hbar$ times a fixed distribution.</li>
-<li>The massless Green's function. $G(x)=1/(4\pi^{2}(x^{2}-i\epsilon))$, with no $\hbar$ in it.</li>
-<li>The ratio. $|[\phi,\phi]|/|\{\phi,\phi\}|=\mathcal O(\hbar)$, so the deleted part is a fraction $\hbar$ of the
+   $\frac{1}{2\pi}$ times a fixed distribution.</li>
+<li>The massless Green's function. $G(x)=1/(4\pi^{2}(x^{2}-i\epsilon))$, with no $\frac{1}{2\pi}$ in it.</li>
+<li>The ratio. $|[\phi,\phi]|/|\{\phi,\phi\}|=\mathcal O(\frac{1}{2\pi})$, so the deleted part is a fraction $\frac{1}{2\pi}$ of the
    kept part — and the fraction is what a cross section measures.</li>
 <li>The rate. $S=1$ gives $\mathcal M=0$; $|\mathcal M|^{2}=0$ and the flux is nonzero, so the cross section is
    $0/0$ rather than a number.</li>
@@ -229,8 +229,8 @@ boxed equation of the introduction makes in the language of the two-point functi
 <p>The promotion puts the quantum of action into a single place: the commutator of the mode amplitudes. The classical
 limit removes it there, and the Fock space collapses to one history.</p>
 <p>The two-point function splits into a symmetric part and an antisymmetric part. The antisymmetric part is the
-transition amplitude; it is proportional to $\hbar$ and vanishes. The symmetric part is the Green's function of the
-classical equation; it is $\hbar$-free and survives.</p>
+transition amplitude; it is proportional to $\frac{1}{2\pi}$ and vanishes. The symmetric part is the Green's function of the
+classical equation; it is $\frac{1}{2\pi}$-free and survives.</p>
 <p>That split is why the propagator can be read on both sides of the corner and the cross section cannot. A propagator
 is an inverse, and an inverse does not need an amplitude. A cross section is a squared overlap, and the overlap has
 gone with the algebra.</p>

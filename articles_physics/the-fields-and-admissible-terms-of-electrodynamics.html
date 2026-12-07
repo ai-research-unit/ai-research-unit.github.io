@@ -92,7 +92,7 @@ the short list is the category's content.</p>
 -\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}\bigr]
 \;}
 $$</p>
-<p>with $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ the one covariant derivative and $ϙ$ the one charge.</p>
+<p>with $D_\mu=\partial_\mu+2\pi iϙA_\mu$ the one covariant derivative and $ϙ$ the one charge.</p>
 <p><strong>What it does not do.</strong> It does not write the coefficients into an action, and it does not vary anything. The
 density slot does both. This article states what may appear and why nothing else may.</p>
 <h2 id="the-content">The Content</h2>
@@ -143,7 +143,7 @@ what they may write.</p>
 <h2 id="the-group-and-the-representation">The Group and the Representation</h2>
 <p>The group is $U(1)_{\mathrm{em}}$. Its irreducible representations are one-dimensional, and a representation is a
 single rational number in units of the charge quantum: the field of charge $Q_f$ transforms as
-$\psi_f\mapsto e^{2\pi iQ_f\theta/h}\psi_f$ under the phase $e^{2\pi i\theta/h}$. There is no multiplet, no
+$\psi_f\mapsto e^{2\pi iQ_f\theta}\psi_f$ under the phase $e^{2\pi i\theta}$. There is no multiplet, no
 off-diagonal generator and no mixing of species.</p>
 <p><strong>Three consequences, once.</strong> The structure constants vanish, so there is no adjoint representation and no adjoint
 trace; the field strength is $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ with no commutator; and the gauge
@@ -166,7 +166,7 @@ the free kinetic term from the vertex,
 $$
 \bar\psi_f i\gamma_\mu D_\mu\psi_f
 =\bar\psi_f i\gamma_\mu\partial_\mu\psi_f
--\frac{2\pi ϙ}{h}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f ,
+-2\pi ϙ\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f ,
 $$
 and the second term is the whole interaction of the category. The equality of the charge in the derivative and the
 charge in the vertex is not an assumption: it is what one derivative with one coefficient means, and
@@ -315,7 +315,7 @@ operators sit at dimension six rather than four.</p>
 contracted with another index, and the only objects carrying one are $\partial_{\imath}$ and $A_{\imath}$. The first
 gives $A^{2}$ at dimension two (a mass) and $A\partial A$ at dimension three (gauge dependent); the second derivative
 gives $F^{2}$ at four. Since $A_{\imath}$ enters the matter sector only through the product
-$\frac{2\piϙ}{h}A_{\imath}$, whose dimension is one, the same count applies to the interaction: one curvature squared
+$2\piϙA_{\imath}$, whose dimension is one, the same count applies to the interaction: one curvature squared
 and nothing else.</p>
 <p><strong>What the count forecloses before any symmetry argument.</strong> $A^{3}$ is dimension three, $A^{5}$ is five, and there
 is no dimension-three or dimension-five scalar built from $A_{\imath}$ alone with a free index contracted properly
@@ -324,21 +324,21 @@ except through $F$ or $\partial\cdot A$. The group argument then removes what th
 <h2 id="the-vertex-expanded-twice">The Vertex, Expanded Twice</h2>
 <p>The one interaction of the category is the derivative's expansion, and expanding it twice is worth doing because the
 second expansion is the seagull and the seagull is where a naive count goes wrong.</p>
-<p><strong>The first expansion.</strong> With $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ and the charge matrix inserted,</p>
+<p><strong>The first expansion.</strong> With $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and the charge matrix inserted,</p>
 <p>$$
 \bar\psi_f\,i\gamma_{\imath} D_{\imath}\psi_f
 =\bar\psi_f\,i\gamma_{\imath}\partial_{\imath}\psi_f
--\frac{2\piϙ}{h}\bar\psi_f\gamma_{\imath} A_{\imath} Q_f\psi_f ,
+-2\piϙ\bar\psi_f\gamma_{\imath} A_{\imath} Q_f\psi_f ,
 $$</p>
-<p>so the vertex's coefficient is $\frac{2\piϙ}{h}Q_f$, and its sign is fixed by the sign inside the derivative. The
+<p>so the vertex's coefficient is $2\piϙQ_f$, and its sign is fixed by the sign inside the derivative. The
 vertex is a three-point structure: one photon, one fermion, one antifermion.</p>
 <p><strong>The second expansion: the scalar.</strong> For the scalar the derivative is the same, but its square contributes two
 structures rather than one:</p>
 <p>$$
 (D_{\imath}\Xi)^{\natural}(D_{\imath}\Xi)
 =(\partial_{\imath}\Xi)^{\natural}(\partial_{\imath}\Xi)
-+\frac{2\piϙ}{h}A_{\imath}\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi\bigr]
-+\Bigl(\frac{2\piϙ}{h}\Bigr)^{2}A_{\imath} A_{\imath}\,\Xi^{\natural}\Xi ,
++2\piϙA_{\imath}\bigl[\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi\bigr]
++\Bigl(2\piϙ\Bigr)^{2}A_{\imath} A_{\imath}\,\Xi^{\natural}\Xi ,
 $$</p>
 <p>with $\Xi^{\natural}i\overleftrightarrow{\partial}<em _imath>{\imath}\Xi=\Xi^{\natural}i\partial</em>
 \Xi^{\natural})i\Xi$. The middle term is the scalar's three-point vertex, with a momentum factor where the fermion's
@@ -457,7 +457,7 @@ states the complementarity: the two layers' row sets are disjoint in content and
 <li>$F\tilde F$. Dimension four, a total derivative, coefficient $\theta$ omitted.</li>
 <li>The ledger. Twenty rows, $1+9+1+9$.</li>
 <li>The dimensions. $[A]=1$, $[\psi]=\tfrac32$, $[\Xi]=1$, $[F]=2$; every row totals four.</li>
-<li>The seagull. Coefficient $(\frac{2\piϙ}{h})^{2}$, fixed by the vertex's; no independent parameter.</li>
+<li>The seagull. Coefficient $(2\piϙ)^{2}$, fixed by the vertex's; no independent parameter.</li>
 <li>The composites. $uud\to+1$, $udd\to0$, $\Delta^{++}\to+2$, $u\bar d\to+1$.</li>
 <li>The free layer. $ϙ=0$ deletes every $ϙ$-odd row and keeps the twenty-row skeleton's free half.</li>
 </ol>
@@ -506,7 +506,7 @@ belong to the effective theory. Twenty rows of the display survive, and every ab
 </tr>
 <tr>
 <td>$D_\mu$</td>
-<td>$\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$</td>
+<td>$\partial_\mu+2\pi iϙA_\mu$</td>
 </tr>
 <tr>
 <td>$N_f$</td>

@@ -78,7 +78,7 @@
 <p><strong>The question.</strong> <a href="../articles_internal/archives/Approximations/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">The adiabatic corner</a> states its three products and its three refusals. Which action is being approximated, and what does the approximation produce as a functional?</p>
 <p>The answer, in one box.</p>
 <p>$$
-\boxed{\;\mathcal{L}\bigl[A e^{2\pi iS/h}\bigr]\;\longrightarrow\;\underbrace{(\partial S)^{2}=\frac{V'(A)}{A}}_{\text{one equation for }S}\quad+\quad\underbrace{\partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0}_{\text{one equation for }A^{2}}\;}
+\boxed{\;\mathcal{L}\bigl[A e^{2\pi iS}\bigr]\;\longrightarrow\;\underbrace{(\partial S)^{2}=\frac{V'(A)}{A}}_{\text{one equation for }S}\quad+\quad\underbrace{\partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0}_{\text{one equation for }A^{2}}\;}
 $$</p>
 <p>The adiabatic corner replaces one field equation by two equations, and the two are the real and imaginary parts of one substituted action. <strong>The first is the eikonal equation</strong>: the phase's gradient is the local mass shell, and the potential enters it because $V'(A)/A$ is an effective mass. The second is the transport of the amplitude squared, and it is the current's conservation written in the corner's variables.</p>
 <p>What the corner is, in one sentence. A substitution — one fast phase, one slow amplitude — and a counting of gradient orders; it is not a limit on the momentum and not a statement about any particular solution. What it approximates is the action, and the error it makes is the amplitude's second derivative measured against the phase's.</p>
@@ -87,20 +87,20 @@ $$</p>
 <h2 id="the-ansatz-and-the-two-orders-it-produces">The Ansatz, and the Two Orders It Produces</h2>
 <p>One substitution, written on the scalar and then on the other two sectors.</p>
 <p>$$
-\Xi(x)=A(x)\,e^{2\pi iS(x)/h},
+\Xi(x)=A(x)\,e^{2\pi iS(x)},
 \qquad
 A=A^{\dagger},
 \qquad
 S\ \text{real},
 $$</p>
-<p>with $A$ varying on a scale long compared with $1/|\partial S|$, in the units of $\frac{h}{2\pi}$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. The corpus's corner writes the same object with $h$ — its ansatz is $|\mathbf p|^{-1/2}\exp(\frac{2\pi i}{h}\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, the phase being $2\pi S/h$: the displays below fold the constant into the units and carry no explicit factor, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; the two orders that survive are the two equations of the box, and the next order is the corner's error.</p>
+<p>with $A$ varying on a scale long compared with $1/|\partial S|$, in the units of $\frac{1}{2\pi}$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. The corpus's corner writes the same object with $h$ — its ansatz is $|\mathbf p|^{-1/2}\exp(2\pi i\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, the phase being $2\pi S$: the displays below fold the constant into the units and carry no explicit factor, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; the two orders that survive are the two equations of the box, and the next order is the corner's error.</p>
 <p>The substitution is made one mode at a time, and that is a fact about this phase rather than about the method. $\Xi$ is Hermitian and its frame is quotiented by the four diagonal phases, so the matrix has no phase coordinate; what the corner approximates is each of the sixteen real modes separately, which is <a href="../articles_internal/archives/Approximations/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">the corner</a>'s phrase <em>one scalar mode at a time</em>. The complex form is then a bookkeeping device for a real mode's two quadratures, the real solution being the real part, and the fast average over the phase is what makes the two orders of the box separate. A reader who reads the substitution as a decomposition of $\Xi$ has read it as a chart, and this is not a chart.</p>
 <p>The received letter, recorded once. The literature writes this mode φ; this article writes $\Xi_{\mathrm{mdl}}$, the complex bookkeeping form of one real mode.</p>
 <p>The computation, for one real scalar with a potential, because the matrix case is the same computation sixteen times.</p>
 <p>$$
 \mathcal{L}=\tfrac12(\partial\Xi_{\mathrm{mdl}})^{2}-V(\Xi_{\mathrm{mdl}}),
 \qquad
-\Xi_{\mathrm{mdl}}=A\,e^{2\pi iS/h}
+\Xi_{\mathrm{mdl}}=A\,e^{2\pi iS}
 \quad\Longrightarrow\quad
 \tfrac12(\partial\Xi_{\mathrm{mdl}})^{2}=\tfrac12\Bigl[(\partial A)^{2}-A^{2}(\partial S)^{2}+2iA\,\partial A\!\cdot\!\partial S-iA^{2}\partial^{2}S\Bigr].
 $$</p>
@@ -131,7 +131,7 @@ $$</p>
 <p>$$
 \chi=-\frac{2\pi}{h v}\int V\,dz,
 $$</p>
-<p>with $v$ the velocity along the ray; the $h$ is the one factor a normalisation cannot drop, since $\int V\,dz/v$ is an action and a phase is a number. With the action measured in units of $\frac{h}{2\pi}$ the display reads $\chi=-\int V\,dz/v$, and the additive form is the content. A potential therefore does not bend the ray in this approximation; it shifts the phase, and the bending is the next order.</p>
+<p>with $v$ the velocity along the ray; the $h$ is the one factor a normalisation cannot drop, since $\int V\,dz/v$ is an action and a phase is a number. With the action measured in units of $\frac{1}{2\pi}$ the display reads $\chi=-\int V\,dz/v$, and the additive form is the content. A potential therefore does not bend the ray in this approximation; it shifts the phase, and the bending is the next order.</p>
 <p>Above $M_{\mathrm{VR}}$ the potential is the scalar's own, so the phase shift is the field's self-interaction, and it vanishes where the amplitude does. Below $M_{\mathrm{VR}}$ the same formula would carry the condensate's potential, which is why the corner is written above $M_{\mathrm{VR}}$ and not at a vacuum.</p>
 <p><strong>The objection.</strong> <em>An eikonal equation with $V'(A)/A$ is not linear, so there is no superposition of phases.</em> Correct, and it is the corner's content rather than its defect: the eikonal equation is the classical Hamilton–Jacobi equation of a nonlinear theory, its solutions do not superimpose, and the superposition principle returns only in the linearised corner where $V'(A)/A\to m^{2}$ is a constant.</p>
 <h2 id="the-transport-equation-is-current-conservation">The Transport Equation Is Current Conservation</h2>
@@ -172,7 +172,7 @@ $$</p>
 <p><strong>The strongest objection.</strong> <em>An approximation whose error is $\partial^{2}A/A$ is not quantified anywhere, so the corner is unverifiable.</em> The reply is that the corner's error is a derivative count and not a number: it is the ratio of the amplitude's scale to the phase's, and it is small exactly when the rays are well defined. A corner is allowed to have a conditional error, and this one's condition is stated.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li>$\tfrac12(\partial\Xi_{\mathrm{mdl}})^{2}$ with $\Xi_{\mathrm{mdl}}=Ae^{2\pi iS/h}$ produces $-\tfrac12A^{2}(\partial S)^{2}$, so the leading real part is the eikonal term and the leading imaginary part is the transport.</li>
+<li>$\tfrac12(\partial\Xi_{\mathrm{mdl}})^{2}$ with $\Xi_{\mathrm{mdl}}=Ae^{2\pi iS}$ produces $-\tfrac12A^{2}(\partial S)^{2}$, so the leading real part is the eikonal term and the leading imaginary part is the transport.</li>
 <li>$(\partial S)^{2}=V'(A)/A+\partial^{2}A/A$ is an identity once the field equation holds; the corner is the neglect of the second term.</li>
 <li>$\partial\!\cdot\!(A^{2}\partial S)=0$ is the current's conservation and is exact.</li>
 <li>On the trace direction $V'(A)/A=\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}A^{2}$, which is the coefficient multiplying $c$ in the trace-direction equation $\partial^{2}c+c[\mu_{\Xi}+4\mu_{s}+2\Lambda_{4}c^{2}]=0$.</li>
@@ -195,7 +195,7 @@ $$</p>
 <tbody>
 <tr>
 <td>$A$, $S$</td>
-<td>the slow amplitude and the fast phase, $\Xi=Ae^{2\pi iS/h}$</td>
+<td>the slow amplitude and the fast phase, $\Xi=Ae^{2\pi iS}$</td>
 </tr>
 <tr>
 <td>eikonal equation</td>
@@ -207,7 +207,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\chi$</td>
-<td>the accumulated phase, $-(2\pi/hv)\int V\,dz$, which is $-\int V\,dz/v$ with the action in units of $\frac{h}{2\pi}$</td>
+<td>the accumulated phase, $-(2\pi/hv)\int V\,dz$, which is $-\int V\,dz/v$ with the action in units of $\frac{1}{2\pi}$</td>
 </tr>
 <tr>
 <td>$\partial^{2}A/A$</td>

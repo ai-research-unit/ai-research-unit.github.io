@@ -84,8 +84,8 @@
 <h2 id="the-stationary-phase">The Stationary Phase</h2>
 <p>The path integral is an oscillating integral with a large parameter, so its leading behaviour is its saddle. With the corpus's weight,</p>
 <p>$$
-Z[J]=\int\mathcal D\Xi\;\exp\Bigl(\frac{2\pi i}{h}S[\Xi]+\frac{2\pi i}{h}\int J\Xi\Bigr)
-=\int\mathcal D\Xi\;\exp\Bigl(\frac{2\pi i}{h}\bigl(S[\Xi]+\!\int J\Xi\bigr)\Bigr),
+Z[J]=\int\mathcal D\Xi\;\exp\Bigl(2\pi iS[\Xi]+2\pi i\int J\Xi\Bigr)
+=\int\mathcal D\Xi\;\exp\Bigl(2\pi i\bigl(S[\Xi]+\!\int J\Xi\bigr)\Bigr),
 $$</p>
 <p>the stationary points solve</p>
 <p>$$
@@ -97,7 +97,7 @@ $$</p>
 S[\Xi]=S[\Xi_{\mathrm{c}}]+\tfrac12\bigl\langle\eta,\,S^{(2)}[\Xi_{\mathrm{c}}]\,\eta\bigr\rangle+O(\eta^{3}),
 $$</p>
 <p>so the leading term is the classical action and the first correction is the determinant of $S^{(2)}$. That determinant is <a href="the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html">stage $2$'s leftover</a>, and it is the one-loop term.</p>
-<p>The expansion parameter is $\frac{h}{2\pi}$, and this is where a factor is easily lost. The corpus's exponent is $\frac{2\pi}{h}S$, so a term of order $\bigl(\frac{h}{2\pi}\bigr)^{L}$ carries $L$ closed loops. Writing the parameter as $h$ alone is right up to the $2\pi$ and wrong by it in a comparison of numerical coefficients; the article therefore counts in $\frac{h}{2\pi}$ and calls it the action quantum.</p>
+<p>The expansion parameter is $\frac{1}{2\pi}$, and this is where a factor is easily lost. The corpus's exponent is $2\pi\,S$, so a term of order $\bigl(\frac{1}{2\pi}\bigr)^{L}$ carries $L$ closed loops. Writing the parameter as $h$ alone is right up to the $2\pi$ and wrong by it in a comparison of numerical coefficients; the article therefore counts in $\frac{1}{2\pi}$ and calls it the action quantum.</p>
 <h2 id="the-tree-series-and-the-classical-solution">The Tree Series and the Classical Solution</h2>
 <p>Expand the classical field in the coupling and the equation solves itself order by order. With $S=S_{2}+gS_{\mathrm{int}}$ and $\Xi_{\mathrm{c}}=\Xi_{0}+g\Xi_{1}+g^{2}\Xi_{2}+\cdots$,</p>
 <p>$$
@@ -112,7 +112,7 @@ $$</p>
 <p>so $\Xi_{1}$ is the propagator applied to the source $\varpi_{\mathrm{cpl}}N_{0}\Xi_{0}$. Amputating the external leg and putting it on the shell returns the tree vertex of <a href="the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html">stage $3$</a>, and nothing else. The equation's solution <em>is</em> the tree diagram, written in position space.</p>
 <p>The correspondence was checked on a model where both sides are computable to machine precision. In the zero-dimensional truncation of the same structure, with $m^{2}x+\lambda x^{3}=J$ as the classical equation and $x=J/m^{2}-\lambda(J/m^{2})^{3}/m^{2}-\cdots$ as the tree series, take $m=1$, $\lambda=1$, $J=0.225$. The classical root is $x_{\mathrm c}=0.21505$, and iterating $x\mapsto\bigl(J-\lambda x^{3}\bigr)/m^{2}$ gave errors $9.95\times10^{-3}$, $1.45\times10^{-3}$, $1.99\times10^{-4}$, $2.77\times10^{-5}$, $3.84\times10^{-6}$, $5.32\times10^{-7}$ at orders zero to five. The ratio of successive errors settled at $0.1387$, which is $\lambda\cdot3x_{\mathrm c}^{2}/m^{2}=0.1387$ to four figures: each iteration multiplies the error by the derivative of the classical map at its fixed point, and the tree series is the classical solution's Taylor series.</p>
 <h2 id="the-loops-are-the-powers-of-the-action-quantum">The Loops Are the Powers of the Action Quantum</h2>
-<p>One closed loop is one order in $\frac{h}{2\pi}$, and the determinant is the first such term. The loop count is the graph's cycle rank,</p>
+<p>One closed loop is one order in $\frac{1}{2\pi}$, and the determinant is the first such term. The loop count is the graph's cycle rank,</p>
 <p>$$
 L=I-V+1 ,
 $$</p>
@@ -120,7 +120,7 @@ $$</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
-<th>order in $\frac{h}{2\pi}$</th>
+<th>order in $\frac{1}{2\pi}$</th>
 <th>the object</th>
 <th>what it is</th>
 </tr>
@@ -143,7 +143,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The two expansions are different groupings of one series, and the difference was checked numerically. In a zero-dimensional model with $S=\tfrac12m^{2}x^{2}+\lambda x^{4}-Jx$ and $m=1$, $\lambda=0.5$, $J=0.05$, the expectation $\langle x\rangle$ was computed by quadrature at four values of the action quantum, and the deviation from the classical value $x_{\mathrm c}=0.049754$ was $-4.56\times10^{-3}$, $-2.54\times10^{-3}$, $-1.35\times10^{-3}$, $-6.99\times10^{-4}$ at $\frac{h}{2\pi}=0.02,0.01,0.005,0.0025$. Successive deviations have ratio $0.557$, $0.532$, $0.517$: the deviation halves when the parameter halves, so it is linear in the parameter — one power, one loop. The ratio of the deviation to the parameter drifted from $-0.228$ to $-0.280$ over the four values, converging on the analytic first-order coefficient $-\tfrac12 S'''/S''^{2}=-0.290$; that drift is the $O\bigl((h/2\pi)^{2}\bigr)$ contamination and the reason four values are quoted rather than one.</p>
+<p>The two expansions are different groupings of one series, and the difference was checked numerically. In a zero-dimensional model with $S=\tfrac12m^{2}x^{2}+\lambda x^{4}-Jx$ and $m=1$, $\lambda=0.5$, $J=0.05$, the expectation $\langle x\rangle$ was computed by quadrature at four values of the action quantum, and the deviation from the classical value $x_{\mathrm c}=0.049754$ was $-4.56\times10^{-3}$, $-2.54\times10^{-3}$, $-1.35\times10^{-3}$, $-6.99\times10^{-4}$ at $\varepsilon_{\mathrm{cls}}=0.02,0.01,0.005,0.0025$. Successive deviations have ratio $0.557$, $0.532$, $0.517$: the deviation halves when the parameter halves, so it is linear in the parameter — one power, one loop. The ratio of the deviation to the parameter drifted from $-0.228$ to $-0.280$ over the four values, converging on the analytic first-order coefficient $-\tfrac12 S'''/S''^{2}=-0.290$; that drift is the $O\bigl((\frac{1}{2\pi})^{2}\bigr)$ contamination and the reason four values are quoted rather than one.</p>
 <p>The equivalence is precise and it is bounded. The two expansions are the same diagrams, grouped by loop number instead of by coupling power. Truncating at fixed loop order is not the same as truncating at fixed coupling order: a fixed-order truncation contains finitely many loops, and a fixed-loop truncation contains infinitely many orders. A reader who treats the two truncations as interchangeable will compare two different approximations and call the difference a discrepancy.</p>
 <h2 id="the-two-routes-are-one">The Two Routes Are One</h2>
 <p>Stated as a table, the identification is exact line by line.</p>
@@ -157,7 +157,7 @@ $$</p>
 <tbody>
 <tr>
 <td>$\delta S=0$</td>
-<td>the stationary point, order $\bigl(\frac{h}{2\pi}\bigr)^{0}$</td>
+<td>the stationary point, order $\bigl(\frac{1}{2\pi}\bigr)^{0}$</td>
 </tr>
 <tr>
 <td>$\Xi_{\mathrm{c}}=\Xi_{0}+g\Xi_{1}+\cdots$</td>
@@ -182,7 +182,7 @@ $$</p>
 </tbody>
 </table></div>
 <p>The classical route is the tree projection of the quantum one, and the quantum route is the classical one with its own corrections. A reader who computes a tree amplitude by solving the equation and a reader who computes it by drawing one vertex are doing the same multiplication, and the corpus states both so that either can check the other.</p>
-<p>What the identification does not say. It does not say that the classical solution equals the sum of the trees. The sum of the trees is a series in the coupling and the series need not converge; where it converges the two agree, and where it does not the classical solution exists and the series does not describe it. It does not say that the loops are small: each loop is one power of $\frac{h}{2\pi}$ and the coefficient may be large. And it does not say that the classical solution exists globally: a nonlinear equation can have solutions that no perturbative series reaches, and those are the non-perturbative objects <a href="integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html">the last article</a> lists.</p>
+<p>What the identification does not say. It does not say that the classical solution equals the sum of the trees. The sum of the trees is a series in the coupling and the series need not converge; where it converges the two agree, and where it does not the classical solution exists and the series does not describe it. It does not say that the loops are small: each loop is one power of $\frac{1}{2\pi}$ and the coefficient may be large. And it does not say that the classical solution exists globally: a nonlinear equation can have solutions that no perturbative series reaches, and those are the non-perturbative objects <a href="integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html">the last article</a> lists.</p>
 <p>The claim is therefore one-directional and order by order. Every tree diagram is a term in the classical solution's expansion, and every term of that expansion is a tree diagram. That is enough to identify the two computations, and it is all that is claimed.</p>
 <h2 id="the-ladder">The Ladder</h2>
 <p>The four stages produce diagrams, and a diagram is not yet a number an experiment can compare with. The ladder is the conversion, and it has four rungs, one direction, each a stated operation.</p>
@@ -285,7 +285,7 @@ $$</p>
 <h2 id="what-the-algebra-supplies-here">What the Algebra Supplies Here</h2>
 <p>The algebra supplies the vertices and the propagators that the correlators are built from, and it supplies nothing about the ladder. The rungs are operations on the generating functional, and they are the same operations in every transcription. What the corpus's representation changes is the <em>form</em> of the correlator at rung $1$ — the biquaternion field's components and their pairings — and by rung $4$ that difference has been divided out by the residues. This is the sense in which the corpus's $S$-matrix elements are the standard ones, and the sense in which its intermediate quantities are not.</p>
 <h2 id="summary">Summary</h2>
-<p>The leading term of the diagram series is the stationary phase of the path integral. $\delta S=0$ gives the Euler–Lagrange equation; the Gaussian about the saddle gives the determinant; and the expansion about the saddle reproduces the tree diagrams order by order in the coupling. The tree diagrams are the perturbative classical solution, and each closed loop is one power of $\frac{h}{2\pi}$.</p>
+<p>The leading term of the diagram series is the stationary phase of the path integral. $\delta S=0$ gives the Euler–Lagrange equation; the Gaussian about the saddle gives the determinant; and the expansion about the saddle reproduces the tree diagrams order by order in the coupling. The tree diagrams are the perturbative classical solution, and each closed loop is one power of $\frac{1}{2\pi}$.</p>
 <p>The identification was checked on a model where both sides are exact. The tree series matched the Newton solution with errors falling by $0.1387$ per order, and the deviation of the expectation from the classical value halved when the action quantum halved, as one power of it does.</p>
 <p>The equivalence of the coupling and loop expansions is a regrouping of the same diagrams and nothing more. Truncating at fixed loop order is not truncating at fixed coupling order, and the identification of trees with the classical solution holds order by order and not as a statement about sums or convergence.</p>
 <p>And the series is reduced to observables by a ladder of four rungs: differentiate, amputate, put on the shell, read the residue. Each rung is a stated operation; each discards something; and the order is not negotiable.</p>
@@ -313,7 +313,7 @@ $$</p>
 <td>the loop number of a connected graph</td>
 </tr>
 <tr>
-<td>$\frac{h}{2\pi}$</td>
+<td>$\frac{1}{2\pi}$</td>
 <td>the expansion parameter of the stationary-phase expansion</td>
 </tr>
 <tr>

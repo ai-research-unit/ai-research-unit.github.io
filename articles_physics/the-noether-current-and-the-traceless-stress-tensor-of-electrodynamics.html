@@ -98,16 +98,16 @@ anomaly, which is the same coefficient the regulator slot computes, read in a di
 <p><strong>What it does not do.</strong> It does not compute the quantum trace — that is the gauge slot's, quoted here — and it does
 not solve the conservation laws. It derives the two currents, performs the improvement, and computes the traces.</p>
 <h2 id="the-phase-current">The Phase Current</h2>
-<p><strong>The derivation.</strong> The density is invariant under the global phase $\psi_f\mapsto e^{2\pi iϙQ_f\theta/h}\psi_f$,
-$\Xi\mapsto e^{2\pi iϙ\theta/h}\Xi$. The Noether current of a symmetry acting on the matter fields, written in terms
+<p><strong>The derivation.</strong> The density is invariant under the global phase $\psi_f\mapsto e^{2\pi iϙQ_f\theta}\psi_f$,
+$\Xi\mapsto e^{2\pi iϙ\theta}\Xi$. The Noether current of a symmetry acting on the matter fields, written in terms
 of the connection it couples to, is</p>
 <p>$$
 J_{\imath}=\frac{\partial\mathcal L_{\mathrm{em}}}{\partial(\partial_{\imath}\varsigma)}\,\delta\varsigma
 =-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_{\imath}}
-=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_{\imath} Q_f\psi_f ,
+=2\piϙ\sum_f\bar\psi_f\gamma_{\imath} Q_f\psi_f ,
 $$</p>
-<p>the last equality because $A_{\imath}$ appears only through $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}QA_{\imath}$, so
-$\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=-\frac{2\piϙ}{h}Q\bar\psi\gamma_{\imath}\psi$, the $i$ of the
+<p>the last equality because $A_{\imath}$ appears only through $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$, so
+$\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=-2\piϙQ\bar\psi\gamma_{\imath}\psi$, the $i$ of the
 kinetic term cancelling the $i$ inside the covariant derivative. The scalar, when present, adds its own term, $ϙ\,\Xi^{\natural}i\overleftrightarrow{\partial}
 _{\imath}\Xi$.</p>
 <p><strong>Why it is the source.</strong> The field equation of the connection is $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the
@@ -125,7 +125,7 @@ The identity is $\partial_{\imath}\bigl(\partial\mathcal L/\partial A_{\imath}\b
 statements agree on shell, and the second is stronger: it says the current's conservation is not a consequence of
 Maxwell's equation but of the structure that makes Maxwell's equation gauge invariant.</p>
 <p><strong>The charge.</strong> $Q_{\text{tot}}=\int\mathrm d^{3}r\,J_0$ is the total charge, and its conservation is the integrated
-form. In the corpus's units $J_0=\frac{2\piϙ}{h}\sum_f\psi_f^{\dagger}Q_f\psi_f$ is the charge density, and the electron's
+form. In the corpus's units $J_0=2\piϙ\sum_f\psi_f^{\dagger}Q_f\psi_f$ is the charge density, and the electron's
 $ϙ=-e$ gives the sign that makes the electron's charge negative and the proton's positive.</p>
 <h2 id="the-canonical-stress-tensor">The Canonical Stress Tensor</h2>
 <p><strong>The derivation.</strong> Translation invariance gives the canonical tensor</p>
@@ -275,7 +275,7 @@ Noether current of a symmetry, and each fails in a different way.</p>
 <tr>
 <td>$J^{5}_{\imath}$</td>
 <td>chiral phase, $m_f=0$</td>
-<td>$\partial_{\imath} J^{5}_{\imath}=\frac{2m_f}{h}\bar\psi i\gamma_5\psi$</td>
+<td>$\partial_{\imath} J^{5}_{\imath}=2m_f\bar\psi i\gamma_5\psi$</td>
 <td>anomalous: $+ϙ^{2}F\tilde F/(16\pi^{2})$</td>
 </tr>
 <tr>
@@ -309,7 +309,7 @@ momentum conservation. A theory in which the vector current were anomalous would
 category would have no charge to call its own.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li>The phase current. $J_{\imath}=-\partial\mathcal L/\partial A_{\imath}=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_{\imath} Q_f\psi_f$.</li>
+<li>The phase current. $J_{\imath}=-\partial\mathcal L/\partial A_{\imath}=2\piϙ\sum_f\bar\psi_f\gamma_{\imath} Q_f\psi_f$.</li>
 <li>The source. $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the theorem's current is Maxwell's right-hand side.</li>
 <li>Conservation, two ways. Field equation plus antisymmetry; second Noether off shell.</li>
 <li>The canonical tensor. Asymmetric, gauge-dependent; the change is a total derivative plus a field-equation term.</li>

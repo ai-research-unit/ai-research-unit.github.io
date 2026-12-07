@@ -77,18 +77,18 @@
 <p><strong>Claim.</strong> The generating functional $Z[\tilde J_{\Phi}]$ is the field integral with an external, non-dynamical source; its derivative is the only definition of a correlator that survives the first interaction; $Z[0]$ is the vacuum's third level, beside the algebraic idempotent and the Fock vector; the division by $Z[0]$ removes exactly the diagrams with a component carrying no external point, while the logarithm removes the products of components — two different removals that the corpus's phrasing conflates.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-a-source-is-a-probe-not-a-field">1. A source is a probe, not a field</h3>
-<p>The term $\langle\tilde J_{\Phi},\tilde\Xi\rangle$ is added to the exponent and nothing is added to the measure, so $\tilde J_{\Phi}$ does not fluctuate: it changes the <em>question</em>, not the theory. The first derivative of $Z$ is the field's response to a tilt, and that is the only definition of a correlator that does not presuppose the answer — which is why the second rung of the chain is $Z$ and not $G_n$. One derivative brings down $i\frac{2\pi}{h}\tilde\Xi$, so</p>
+<p>The term $\langle\tilde J_{\Phi},\tilde\Xi\rangle$ is added to the exponent and nothing is added to the measure, so $\tilde J_{\Phi}$ does not fluctuate: it changes the <em>question</em>, not the theory. The first derivative of $Z$ is the field's response to a tilt, and that is the only definition of a correlator that does not presuppose the answer — which is why the second rung of the chain is $Z$ and not $G_n$. One derivative brings down $i\,2\pi\tilde\Xi$, so</p>
 <p>$$
 \theta_{\mathrm{act}}:=\frac{2\pi\,\mathrm{Re}\,S}{h},\qquad
 \theta_{\mathrm{src}}:=\frac{2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle}{h},\qquad
 Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\big),
 $$</p>
-<p>both angles real and both over the same $h$. There is no $\hbar$ in any display of the chain.</p>
+<p>both angles real and both over the same $h$. There is no $\frac{1}{2\pi}$ in any display of the chain.</p>
 <h3 id="2-math12-is-the-vacuum-at-its-third-level">2. $Z[0]$ is the vacuum at its third level</h3>
 <p>The corpus calls three things <em>the vacuum</em>: the minimal idempotent of $\mathbb{B}_{\Psi}$ (the algebra's level), the Fock vector it represents (the promotion's level), and $Z[0]$ (the integral's level). They are one object read at three levels, not three objects. $Z[0]$ is <strong>not one</strong> — setting it to one is a convention that must be declared — and <strong>not zero</strong>: it is the amplitude for the field to return to the vacuum, and it is $\big(\det W_{\mathrm{kinetic}}\big)^{-1/2}$ on the eight real dimensions, the per-mode power $W_{\mathrm{kinetic}}^{-4}$. The configuration that extremises $\Gamma$ is not a fourth level; it is the chart in which the three are written.</p>
 <h3 id="3-the-division-removes-closed-pieces-only">3. The division removes closed pieces only</h3>
 <p>$$
-G_n(\tilde J_{\Phi};x_1,\dots,x_n)=\Big(-i\frac{h}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,\frac{\delta^{n}Z[\tilde J_{\Phi}]}{\delta\tilde J_{\Phi}(x_1)\cdots\delta\tilde J_{\Phi}(x_n)},
+G_n(\tilde J_{\Phi};x_1,\dots,x_n)=\Big(-i\frac{1}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,\frac{\delta^{n}Z[\tilde J_{\Phi}]}{\delta\tilde J_{\Phi}(x_1)\cdots\delta\tilde J_{\Phi}(x_n)},
 $$</p>
 <p>a section of $\tilde\Xi^{\otimes n}$. The sum over diagrams splits into closed pieces and open ones, and the closed ones factor as $Z[0]$; the division is therefore a combinatorial identity, not a normalisation convention. <strong>But it removes only the pieces with no external point.</strong> A diagram in which every component carries at least one leg survives the division and is still disconnected.</p>
 <h3 id="4-two-symmetry-factors-one-rule">4. Two symmetry factors, one rule</h3>
@@ -129,7 +129,7 @@ $$</p>
 <p>and $-\frac{\lambda}{K^{4}}+\frac{3}{K^{2}}-\frac{3\lambda}{K^{4}}=\frac{3}{K^{2}}-\frac{4\lambda}{K^{4}}$. These are already divided by $Z[0]$, and the disconnected piece is still there — the counter-example to reading $Z^{-1}\delta^{n}Z$ as a connected correlator.</p>
 <h3 id="6-the-logarithm-is-a-second-different-removal">6. The logarithm is a second, different removal</h3>
 <p>$$
-W[\tilde J_{\Phi}]=-i\frac{h}{2\pi}\log Z[\tilde J_{\Phi}],\qquad Z=\exp\Big(\frac{2\pi i}{h}W\Big),
+W[\tilde J_{\Phi}]=-i\frac{1}{2\pi}\log Z[\tilde J_{\Phi}],\qquad Z=\exp\Big(2\pi iW\Big),
 $$</p>
 <p>and $W$'s coefficients are the connected correlators: the division removes components with no external point, the logarithm removes products of components that each have one. On the $3\times3$ instance with $K=\begin{pmatrix}2&amp;0.3&amp;0\\0.3&amp;1.4&amp;0.2\\0&amp;0.2&amp;1.1\end{pmatrix}$ and $J=(0.5,-0.4,0.9)$: $\xi=K^{-1}J=(0.322647,-0.484316,0.906239)$, $W=\frac12J^{\mathsf T}K^{-1}J=0.58533264$, the second derivative of $\log Z$ is $K^{-1}$, and the second derivative of $Z$ over $Z$ is $K^{-1}+\xi\xi^{\mathsf T}$. <strong>At $J=0$ they coincide and the correlator is the propagator; at $J\ne0$ they differ by exactly the disconnected product.</strong> The Legendre identity then gives $W+\Gamma=1.17066529=J^{\mathsf T}\xi$.</p>
 <h3 id="7-the-sector-split-with-its-condition">7. The sector split, with its condition</h3>

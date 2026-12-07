@@ -102,7 +102,7 @@ $$</p>
 <p>The sixth claim is that the state space is a slice, and that the slice is not Lorentz-invariant. Positivity is preserved by every invertible congruence, normalisation only by the unitary group, and the state space is their intersection: it is preserved by $U(2)$ and by nothing larger. A boost maps the unit-scalar slice to a different hyperplane, and a mixed state that is carried by a boost and renormalised has a different Bloch radius. The pure states survive because they are rays; the mixed ones do not.</p>
 <p>The seventh claim is that a particle of definite velocity has a state, and the velocity is its Bloch vector. For a particle of mass $m$ and velocity $\vec v$ the state element is $\tfrac12(e_t+i\vec s_{\Psi})$, with</p>
 <p>$$
-\vec s_{\Psi}=-\frac{\vec v}{c},
+\vec s_{\Psi}=-\vec v,
 \qquad
 N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{mc^{2}}{E}\Bigr)^{2},
 \qquad
@@ -665,13 +665,13 @@ $$</p>
 <p>$$
 \tilde{Ϛ}_\Psi=\tfrac12\Bigl(e_t+i\vec s_{\Psi}\Bigr),
 \qquad
-\vec s_{\Psi}=-\frac{\vec v}{c},
+\vec s_{\Psi}=-\vec v,
 \qquad
 N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{mc^{2}}{E}\Bigr)^{2},
 \qquad
 S_{\mathrm{lin}}(\tilde{Ϛ}_\Psi)=\tfrac12\Bigl(\frac{mc^{2}}{E}\Bigr)^{2}.
 $$</p>
-<p>The state's radius is $\beta=\lvert\vec v\rvert/c$ and its axis is the direction of motion reversed. The sign is the sign of the phase in the wave function; the magnitude is not a convention.</p>
+<p>The state's radius is $\beta=\lvert\vec v\rvert$ and its axis is the direction of motion reversed. The sign is the sign of the phase in the wave function; the magnitude is not a convention.</p>
 <p><strong>The positivity of the state and the causality of the momentum are one condition.</strong> The state is positive exactly when $\lvert\vec s_{\Psi}\rvert\le1$, which is $\lvert\vec v\rvert\le c$, which is $E\ge\lvert\vec p\rvert c$, which is the statement that the four-momentum is future timelike or null. A spacelike momentum gives an element with $\lvert\vec s_{\Psi}\rvert&gt;1$, which is not a state, and a past-pointing momentum gives a negative scalar part. <strong>The state space is the future cone of the material sector</strong>, and the ball's boundary is the light cone:</p>
 <p>$$
 \lvert\vec s_{\Psi}\rvert&lt;1\ \leftrightarrow\ \text{timelike},
@@ -690,7 +690,7 @@ $$</p>
 <p>A boost acts on the ball as velocity addition, which is the statement that the ball is the velocity space. A boost of rapidity $\theta$ along the state's own axis carries the radius by the addition law of the previous section, $r'=(r+\tanh\theta)/(1+r\tanh\theta)$. Writing the radius as the hyperbolic tangent of a rapidity, $r=\tanh\rho$, the law is $\rho'=\rho+\theta$. The ball is therefore the Klein model of velocity space: its radius is the hyperbolic tangent of the rapidity, its centre is the rest frame, its boundary is the speed of light, and a boost is a hyperbolic translation. The Euclidean radius that measures mixedness and the hyperbolic distance that measures rapidity are the same coordinate in two readings.</p>
 <p>The velocity is read off the state, and the two differ only by the factor $c$.</p>
 <p>$$
-\frac{\tilde V_\Phi}{c}=i\,e_t+\frac{\vec v}{c}=i\,e_t-\vec s_{\Psi},
+\frac{\tilde V_\Phi}{c}=i\,e_t+\vec v=i\,e_t-\vec s_{\Psi},
 \qquad
 \tilde V_\Phi=ic\,e_t+\vec v .
 $$</p>
@@ -753,7 +753,7 @@ $$</p>
 <p>The correspondence explains the asymmetry of the two preserved groups. The material sector's element is classified by the quaternionic norm, which is preserved by $U(1)\cdot SL(2,\mathbb{C})$, so a four-momentum's causal class is a Lorentz invariant. The informational element's state space is a unit-scalar slice, which is preserved only by $U(2)$, so the purity of a state is not a Lorentz invariant. In the correspondence the two statements are the same statement: the radius of the ball is the velocity, and a boost changes the velocity. A boost cannot change whether a vector is timelike, and it can change how mixed a state is, because those are the two readings of one cone, and the boost acts on the cone and not on the slice.</p>
 <h2 id="the-interpretations">The Interpretations</h2>
 <h3 id="i12m-the-state-is-a-ray-and-not-a-vector">I.12.m — The State Is a Ray and Not a Vector</h3>
-<p>Read: the state $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_{\Psi})$, the idempotents $\tilde\Pi_{\mathrm{id},1}(\vec u)$, and the Bloch vector $\vec s_{\Psi}=-\vec v/c$.</p>
+<p>Read: the state $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_{\Psi})$, the idempotents $\tilde\Pi_{\mathrm{id},1}(\vec u)$, and the Bloch vector $\vec s_{\Psi}=-\vec v$.</p>
 <p>The two objects that the standard formalism calls a state are different here, and only one of them is in this sector. A state vector is an element of the spinor module; the state of this entry is an element of the sector. The map between them is the rank-one construction, $\xi\mapsto\xi\xi^{*}$, and it is not injective: two spinors that differ by a central phase give the same idempotent. The phase is the one thing the map loses, and it is lost because it is central.</p>
 <p>The algebra explains why the phase is unobservable and not merely unobserved. A weight is a ratio of scalar parts, and a central phase multiplies both factors of the product, so it cancels. The loss is not an imperfection of the description; it is the statement that the sector's objects are the ones a bilinear pairing can see. A state, in this framework, is what remains of a preparation when the pairing has been applied.</p>
 <p>A superposition is therefore not a state in this sector either. The sum of two idempotents is not an idempotent, and the state that a superposition produces is the diagonal of the interference pattern, which is one point of the ball. The interference itself lives in the module and not in the sector, and the sector sees only its square.</p>
@@ -826,7 +826,7 @@ $$</p>
 <p>The physical reading is that spin is not a Lorentz-covariant notion in this sense. The normalised state of a system is defined with respect to a frame, and a change of frame changes the normalisation and the mixedness. What is covariant is the ray, which is the boundary, and that is why the celestial sphere of the previous entry is the Lorentz-covariant object while the ball is not. The Wigner rotation is the residue of the same fact: the little group acts on the state, and the boost moves it between slices.</p>
 <p>Boundary. The statement is about the normalised state space, not about the algebra's Lorentz action, which is perfectly well defined on the whole sector. Any element transforms, and the transformed element is still in the sector; what fails is that the transformed element is again a state of unit weight.</p>
 <h3 id="i12y-the-ball-is-the-velocity-space">I.12.y — The Ball Is the Velocity Space</h3>
-<p>Read: $\tilde V_\Phi/c=i\,e_t+\vec v/c=i\,e_t-\vec s_{\Psi}$, and $N(\tilde{Ϛ}_\Psi)=\tfrac14\gamma^{-2}$.</p>
+<p>Read: $\tilde V_\Phi/c=i\,e_t+\vec v=i\,e_t-\vec s_{\Psi}$, and $N(\tilde{Ϛ}_\Psi)=\tfrac14\gamma^{-2}$.</p>
 <p>The dictionary makes the ball the set of velocities. Inverting the preparation map turns a normalised state into a four-velocity over $c$, and the inverse is defined on the whole ball. The centre is the rest frame, the boundary is the speed of light, and the radius is the speed fraction. The positivity of the state and the causal bound on a velocity are the same inequality, and this is the entry's sharpest structural statement.</p>
 <p>Velocity space is hyperbolic, and the ball is its Klein model. The composition of boosts along one axis is the addition law $r'=(r+\tanh\theta)/(1+r\tanh\theta)$, so the radius is the hyperbolic tangent of the rapidity. The Euclidean ball with the radius as coordinate is therefore the Klein model of hyperbolic three-space, and a boost is a hyperbolic translation. The pure states are the sphere at infinity.</p>
 <p>The mixedness of the state of a particle is its time-dilation factor. The linear entropy is $\tfrac12\gamma^{-2}$, so the state is pure for a massless particle, maximally mixed at rest, and mixed in proportion to $mc^{2}/E$. Entropy, purity and rapidity are three names for one coordinate of the same ball, and the coordinate is the velocity.</p>
@@ -838,7 +838,7 @@ $$</p>
 <p>The coincidence of the positivity cone and the causal cone is a property of this norm. The two cones have the same boundary because the sector's two blocks carry the signs $(1,3)$ and $(4,0)$ with one sign difference in the direction block. A different quadratic form on the same sector would give a different ball, and the correspondence with the material sector would fail. The result is exact for the quaternionic norm and is not a general fact about real four-spaces.</p>
 <p>The interior metric is not supplied. The algebra gives the Fubini–Study metric on the boundary and a flat form on the interior, and the Bures metric is neither. The entry states this limit where the geometry is computed and does not repair it. A reader who needs the metrically distinguished interior must add a structure the algebra does not contain; that structure, once added, is the hemisphere of <em>The Fubini–Study Geometry and the Biquaternion Norm</em>, and its boundary is the metric the algebra does give.</p>
 <p>The entanglement reading is a reading. The identity $\mathcal{C}=2\sqrt{N}$ is exact for a pure state of two carrier copies and uses the standard concurrence formula; the framework computes $N$ and does not define an entanglement measure. The thermal reading likewise requires the Gibbs construction, which is an assumption about the state and not a theorem about the sector.</p>
-<p>There is no element that is both a position and a state. The state is $\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}=-\vec v/c$, and the velocity is read from it as $\tilde V_\Phi/c=i\,e_t-\vec s_{\Psi}$. The four-position is a different element with different numbers, and no factor carries one into the other. The naming of that state as the state of a particle of that velocity is an interpretation, and its scope is stated in §<em>The State of a Particle of Definite Velocity</em>.</p>
+<p>There is no element that is both a position and a state. The state is $\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}=-\vec v$, and the velocity is read from it as $\tilde V_\Phi/c=i\,e_t-\vec s_{\Psi}$. The four-position is a different element with different numbers, and no factor carries one into the other. The naming of that state as the state of a particle of that velocity is an interpretation, and its scope is stated in §<em>The State of a Particle of Definite Velocity</em>.</p>
 <p>No claim is made about the measurement problem. The entry computes weights and states that the update of a state after a measurement requires Kraus operators that the interval does not fix. It says nothing about when a measurement occurs, about the reality of the state before it, or about the interpretation of the probability beyond its algebraic form.</p>
 <h2 id="summary">Summary</h2>
 <p>The sector is one real four-space with two quadratic forms. The Hermitian form is positive definite of inertia $(4,0)$ and supplies the probabilities; the quaternionic norm is indefinite of inertia $(1,3)$ and supplies the geometry, the cone and the mixedness. The other two forms of the algebra collapse onto these two on this sector.</p>
@@ -994,13 +994,13 @@ $$</p>
 </tr>
 <tr>
 <td>the state of a momentum</td>
-<td>$\vec s_{\Psi}=-\vec v/c$</td>
+<td>$\vec s_{\Psi}=-\vec v$</td>
 <td>radius $\beta$, axis reversed</td>
 </tr>
 <tr>
 <td>the velocity of a state</td>
 <td>$\tilde V_\Phi/c=i\,e_t-\vec s_{\Psi}$</td>
-<td>$i\,e_t+\vec v/c$, read off the Bloch vector</td>
+<td>$i\,e_t+\vec v$, read off the Bloch vector</td>
 </tr>
 </tbody>
 </table></div>

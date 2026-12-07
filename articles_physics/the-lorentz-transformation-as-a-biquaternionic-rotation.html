@@ -122,11 +122,11 @@ $$</p>
 </ul>
 <p>The rapidity is related to the velocity $\vec v_b = v_b\,\vec u_{\mathrm b}$ of the boost by</p>
 <p>$$
-\cosh\theta_{\mathrm{rpd}} = \gamma, \qquad \sinh\theta_{\mathrm{rpd}} = \gamma\frac{v_b}{c}, \qquad \tanh\theta_{\mathrm{rpd}} = \frac{v_b}{c},
+\cosh\theta_{\mathrm{rpd}} = \gamma, \qquad \sinh\theta_{\mathrm{rpd}} = \gamma v_b, \qquad \tanh\theta_{\mathrm{rpd}} = v_b,
 $$</p>
 <p>where</p>
 <p>$$
-\gamma = \frac{1}{\sqrt{1 - v_b^2/c^2}}
+\gamma = \frac{1}{\sqrt{1 - v_b^{2}}}
 $$</p>
 <p>is the Lorentz factor.</p>
 <h3 id="properties-of-the-boost-biquaternion">Properties of the Boost Biquaternion</h3>
@@ -208,7 +208,7 @@ $$</p>
 <p>$$
 \mathrm{Sc}(\tilde U_{\Psi,\mathrm b}\tilde{A}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}) = i\gamma\left(\frac{\xi}{c} - \frac{\vec v_b\cdot\vec A}{c}\right) = i\frac{\xi_2}{c},
 $$</p>
-<p>where the standard relations $\cosh\theta_{\mathrm{rpd}} = \gamma$ and $\sinh\theta_{\mathrm{rpd}} = \gamma v_b/c$ have been used. This gives</p>
+<p>where the standard relations $\cosh\theta_{\mathrm{rpd}} = \gamma$ and $\sinh\theta_{\mathrm{rpd}} = \gamma v_b$ have been used. This gives</p>
 <p>$$
 \xi_2 = \gamma(\xi - \vec v_b\cdot\vec A),
 $$</p>
@@ -230,15 +230,15 @@ $$</p>
 $$</p>
 <p>where the square root is the biquaternion square root (multivalued by sign) and $\tilde{V}_{\Phi}^{\natural} = \gamma(ic\,e_t - \vec v)$ is the quaternion conjugate.</p>
 <h3 id="derivation">Derivation</h3>
-<p>The derivation is a direct computation. Define the unit four-velocity $\tilde{V}_{\Phi}/c = \gamma(i\,e_t + \vec v/c)$, so that $(\tilde{V}_{\Phi}/c)^{\natural} = \gamma(i\,e_t - \vec v/c)$. Then</p>
+<p>The derivation is a direct computation. Define the unit four-velocity $\tilde{V}_{\Phi}/c = \gamma(i\,e_t + \vec v)$, so that $(\tilde{V}_{\Phi}/c)^{\natural} = \gamma(i\,e_t - \vec v)$. Then</p>
 <p>$$
--i(\tilde{V}_{\Phi}/c)^{\natural} = -i\gamma(i\,e_t - \vec v/c) = \gamma\,e_t + i\gamma\frac{\vec v}{c}.
+-i(\tilde{V}_{\Phi}/c)^{\natural} = -i\gamma(i\,e_t - \vec v) = \gamma\,e_t + i\gamma\vec v.
 $$</p>
 <p>On the other hand, the square of the boost biquaternion is</p>
 <p>$$
-\tilde U_{\Psi,\mathrm b}^2 = \exp\!\left(\theta_{\mathrm{rpd}}\,i\vec u_{\mathrm b}\right) = \cosh\theta_{\mathrm{rpd}} + i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b} = \gamma + i\gamma\frac{\vec v}{c},
+\tilde U_{\Psi,\mathrm b}^2 = \exp\!\left(\theta_{\mathrm{rpd}}\,i\vec u_{\mathrm b}\right) = \cosh\theta_{\mathrm{rpd}} + i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b} = \gamma + i\gamma\vec v,
 $$</p>
-<p>where the identification $\vec u_{\mathrm b} = \vec u_v$ (boost direction aligned with particle velocity) and the relations $\cosh\theta_{\mathrm{rpd}} = \gamma$, $\sinh\theta_{\mathrm{rpd}} = \gamma v/c$ have been used.</p>
+<p>where the identification $\vec u_{\mathrm b} = \vec u_v$ (boost direction aligned with particle velocity) and the relations $\cosh\theta_{\mathrm{rpd}} = \gamma$, $\sinh\theta_{\mathrm{rpd}} = \gamma v$ have been used.</p>
 <p>Comparing the two expressions,</p>
 <p>$$
 \tilde U_{\Psi,\mathrm b}^2 = -i(\tilde{V}_{\Phi}/c)^{\natural} = -\frac{i}{c}\tilde{V}_{\Phi}^{\natural},
@@ -306,7 +306,7 @@ $$</p>
 <p>Everything so far derives the transformation; nothing so far says what <em>selects</em> it. The algebra of $\mathbb{B}$ contains real and imaginary rotation angles alike, so it expresses a boost rotor with a real angle as readily as one with an imaginary angle, and the choice between them is not a choice the algebra makes. It was made by experiment. This section records the experiments and states their ownership, because a derivation that never says what fixes it invites the reader to mistake the derivation for the evidence.</p>
 <p><strong>Boundary.</strong> Nothing in this section is biquaternionic and nothing in it is a result of this corpus. The optical experiments, the contraction hypothesis and the two postulates are standard special relativity, recorded here from a single source, the <em>Relativité restreinte</em> chapter of J. Surdej, and recomputed arithmetically where a number appears. The biquaternionic formulation is a <strong>reformulation</strong> of the same group, so these experiments can neither confirm nor refute it: they select the group $SO^+(1,3)$, and every faithful representation of that group reproduces them. The bounds by which the reformulation could be told apart from the group belong to <em>The Empirical Status of the Biquaternion Framework</em>, not here.</p>
 <h3 id="the-three-optical-experiments-and-their-orders-in-math229">The Three Optical Experiments and Their Orders in $\beta$</h3>
-<p>Three nineteenth-century optical experiments bear on the kinematics, at different orders in the velocity ratio $\beta = v/c$.</p>
+<p>Three nineteenth-century optical experiments bear on the kinematics, at different orders in the velocity ratio $\beta = v$.</p>
 <p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -338,9 +338,9 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Aberration settles nothing by itself.</strong> The classical value $\tan\alpha = \beta$ follows from a ballistic picture of light as well as from a wave in a stationary ether. At the Earth's orbital speed $v = 9.937\times10^{-5}$ one has $v/c = 9.94\times10^{-5}$, which is $9.9387\times10^{-5}$ in angle, the observed annual shift; the experiment shows a relative velocity between the Earth and the incoming light, but not which kinematics governs it.</p>
+<p><strong>Aberration settles nothing by itself.</strong> The classical value $\tan\alpha = \beta$ follows from a ballistic picture of light as well as from a wave in a stationary ether. At the Earth's orbital speed $v = 9.937\times10^{-5}$ the aberration angle is $9.9387\times10^{-5}$, the observed annual shift; the experiment shows a relative velocity between the Earth and the incoming light, but not which kinematics governs it.</p>
 <p><strong>Fizeau's drag is first order, and it is a partial drag.</strong> An ether neither dragged nor displaced predicts no dependence on the water's motion, and a fully dragged ether predicts the whole $v$; what is measured is the fraction $1-1/n^2$ of Fresnel's formula, that is $0.435$ for $n = 1.33$. Historically this was accommodated by postulating a partial drag of the ether by the medium — an inserted property, of the same kind as the contraction below — so the experiment does not by itself refute the Galilean kinematics. Its place in the record is different: the relativistic velocity-addition formula reproduces Fresnel's fraction exactly at first order, so the experiment that motivated a drag hypothesis became a confirmation of the Lorentz kinematics.</p>
-<p><strong>Michelson–Morley is second order, and it is the decisive one.</strong> The ether wind enters as $(v/c)^2$, which is $1.0\times10^{-8}$ at $v = 1.0\times10^{-4}$; the expected fringe shift is this factor times the effective optical path divided by the wavelength, which for the standard effective arm of about $2.71514\times10^{35}$ and $\lambda = 1.4563\times10^{28}$ is $0.37$ fringe, within the interferometer's reach. The measured shift was consistent with zero. The source's summary of the difficulty is that the result made the ether "immobile with respect to the Earth", which is geocentric and contradicts both aberration and Fizeau; what had to be abandoned was the classical interpretation itself.</p>
+<p><strong>Michelson–Morley is second order, and it is the decisive one.</strong> The ether wind enters as $(v)^2$, which is $1.0\times10^{-8}$ at $v = 1.0\times10^{-4}$; the expected fringe shift is this factor times the effective optical path divided by the wavelength, which for the standard effective arm of about $2.71514\times10^{35}$ and $\lambda = 1.4563\times10^{28}$ is $0.37$ fringe, within the interferometer's reach. The measured shift was consistent with zero. The source's summary of the difficulty is that the result made the ether "immobile with respect to the Earth", which is geocentric and contradicts both aberration and Fizeau; what had to be abandoned was the classical interpretation itself.</p>
 <h3 id="the-classical-rescue-and-its-price">The Classical Rescue and Its Price</h3>
 <p>The first repair, proposed independently by G. FitzGerald and H. A. Lorentz in 1893, was a longitudinal contraction of moving bodies by the factor $1/\gamma$. The contraction is of order $\beta^2/2$, which at the orbital speed is $5.0\times10^{-9}$. It hides the ether wind, and its price is the corpus's recurring one: it is a <strong>deformation inserted against the kinematics</strong>, not derived from anything. That price is why the FitzGerald–Lorentz contraction is not the ancestor of the biquaternionic rotor.</p>
 <p>Lorentz then arrived at the transformation that bears his name, and H. Poincaré — whom the source credits as the first to see it distinctly — stated that there is a deep antipathy between Maxwell's equations and the Galilean transformation. What was missing was Einstein's step of 1905, and it is worth recording how he described it himself, in the retrospective the source quotes:</p>
@@ -352,7 +352,7 @@ $$</p>
 <p>The formal derivation above decides neither of the two things the experiments decide:</p>
 <ol>
 <li><strong>The angle.</strong> Nothing in the algebra forces the boost's rotation angle to be imaginary; that is what the constancy of $c$ forces, at second order, and the first-order experiments place the same constraint on the velocity-addition law.</li>
-<li><strong>The parameterisation.</strong> The rapidity $\theta_{\mathrm{rpd}}$, with $\tanh\theta_{\mathrm{rpd}} = v_b/c$ and the $\cosh(\theta_{\mathrm{rpd}}/2)$ and $\sinh(\theta_{\mathrm{rpd}}/2)$ of the boost biquaternion, is an interpretation of the experiments and not of the algebra.</li>
+<li><strong>The parameterisation.</strong> The rapidity $\theta_{\mathrm{rpd}}$, with $\tanh\theta_{\mathrm{rpd}} = v_b$ and the $\cosh(\theta_{\mathrm{rpd}}/2)$ and $\sinh(\theta_{\mathrm{rpd}}/2)$ of the boost biquaternion, is an interpretation of the experiments and not of the algebra.</li>
 </ol>
 <p>Conversely, the experiments do not decide between the biquaternion formulation and the matrix one. They are experiments on the group, and a faithful representation cannot fail them; a reformulation must be judged by what it predicts beyond the group. That is the same point the empirical-status article makes from the other direction.</p>
 <h2 id="the-complex-nature-of-the-rotation">The Complex Nature of the Rotation</h2>
@@ -403,7 +403,7 @@ $$</p>
 <p>$$
 \tilde U_{\Psi,\mathrm b} = \exp\!\left(\frac{\theta_{\mathrm{rpd}}}{2}\,i\vec u_{\mathrm b}\right) = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}.
 $$</p>
-<p>For a pure boost, $\tilde U_{\Psi,\mathrm b} \in \mathbb{B}_{\Psi}$ (Hermitian, unit norm). The rapidity $\theta_{\mathrm{rpd}}$ is related to the velocity $\vec v_b$ by $\tanh\theta_{\mathrm{rpd}} = v_b/c$.</p>
+<p>For a pure boost, $\tilde U_{\Psi,\mathrm b} \in \mathbb{B}_{\Psi}$ (Hermitian, unit norm). The rapidity $\theta_{\mathrm{rpd}}$ is related to the velocity $\vec v_b$ by $\tanh\theta_{\mathrm{rpd}} = v_b$.</p>
 <p>The <strong>four-velocity biquaternion</strong> $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$, which lives in $\mathbb{B}_{\Phi}$, is related to the boost biquaternion by</p>
 <p>$$
 \tilde U_{\Psi,\mathrm b} = \sqrt{-\frac{i}{c}\tilde{V}_{\Phi}^{\natural}}
@@ -446,7 +446,7 @@ $$</p>
 <td>Speed of light in vacuum</td>
 </tr>
 <tr>
-<td>$\beta = v/c$</td>
+<td>$\beta = v$</td>
 <td>Velocity ratio of a frame or particle</td>
 </tr>
 <tr>
@@ -463,7 +463,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\theta_{\mathrm{rpd}}$</td>
-<td>Rapidity, $\tanh\theta_{\mathrm{rpd}} = v_b/c$</td>
+<td>Rapidity, $\tanh\theta_{\mathrm{rpd}} = v_b$</td>
 </tr>
 <tr>
 <td>$\vec u_{\mathrm b}$</td>
