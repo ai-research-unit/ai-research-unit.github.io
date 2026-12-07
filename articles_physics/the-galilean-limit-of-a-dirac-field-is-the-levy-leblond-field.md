@@ -33,7 +33,7 @@ identification of the corner with the Schrödinger equation.
 
 **Standing.** The carrier is one of the twelve Dirac fields, mass $m_f$. The Dirac spinor has four complex
 components; the Schrödinger field has two; the Lévy–Leblond field has four and a first-order equation. The rest
-energy $m_fc^{2}$ is removed by a phase redefinition, and the phase's frequency is $2\pi m_fc^{2}$.
+energy $m_f$ is removed by a phase redefinition, and the phase's frequency is $2\pi m_f$.
 
 ## Fields, Representations and Admissible Terms
 
@@ -61,7 +61,7 @@ and the factor between the corner's output and Schrödinger's input is exactly t
 
 The solutions show the algebra at work, and the dispersion is the cleanest place to see it.
 
-**The plane waves.** Write the Dirac spinor as $\psi=e^{-2\pi imc^{2}t}(\varphi,\chi)$ and insert it into the free
+**The plane waves.** Write the Dirac spinor as $\psi=e^{-2\pi imt}(\varphi,\chi)$ and insert it into the free
 equation. The time derivative of $\chi$ is of order $v^{2}$ relative to the mass term, so at leading order
 
 $$
@@ -79,7 +79,7 @@ and the constraint for $\chi$. The two together are four components and a first-
 **The dispersion.** The Lévy–Leblond equation's positive-energy branch has
 
 $$
-E-mc^{2}=\frac{p^{2}}{2m}
+E-m=\frac{p^{2}}{2m}
 $$
 
 exactly, with no $p^{4}$ correction: the corrections live in the eliminated component and in the terms the limit
@@ -87,7 +87,7 @@ dropped. So the corner's dispersion is the non-relativistic one, and the tower o
 article](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html)
 belongs to the *unreduced* four-component theory, not to the reduced one.
 
-**The rest-energy phase.** The factor $e^{-2\pi imc^{2}t}$ oscillates at $2\pi m_ec^{2}=1.049\times10^{-22}$
+**The rest-energy phase.** The factor $e^{-2\pi imt}$ oscillates at $2\pi m_e=1.049\times10^{-22}$
 for the electron. It is unobservable in a single field and becomes observable in an interference between two mass
 eigenstates — which is why the phase is removed and not set to zero.
 
@@ -112,7 +112,7 @@ derivative. The canonical momenta are not all independent: the conjugate to the 
 which is the Lagrangian's statement that the component is not dynamical.
 
 **What the layer's density becomes.** The Dirac row $\bar\psi(i\gamma_\mu\partial_\mu-m)\psi$, with the rest-energy
-phase removed and the $1/c$ terms kept to leading order, becomes the Lévy–Leblond Lagrangian. The mass appears as the
+phase removed and the terms of first order in $v$ kept to leading order, becomes the Lévy–Leblond Lagrangian. The mass appears as the
 coefficient of the constraint, not as a term of the dispersion; the dispersion is $p^{2}/2m$ and the mass is what
 multiplies it.
 
@@ -150,7 +150,7 @@ four-component one, and every statement about the corner's spin content has to b
 The Lévy-Leblond equation is the Galilean limit taken at the level of the equation rather than at the level of a
 dispersion relation, and the difference matters for the component count.
 
-**The group contraction.** The Galilei group is the $c\to\infty$ contraction of the Poincaré group. In the contraction
+**The group contraction.** The Galilei group is the $v\to0$ contraction of the Poincaré group. In the contraction
 the mass stops being a Casimir of the algebra built from momenta and becomes a *central charge*: the bracket
 $[K_{i},P_{j}]=iM\delta_{ij}$ survives while the rotations and translations do not change. Every Galilean field
 therefore carries a label $m$ that no Galilean transformation can change, and the label is exactly what a boost's
@@ -166,7 +166,7 @@ equation; it adds a selection rule.
 components, and is Galilean covariant. Eliminating the two small components with
 $\chi=(\boldsymbol\sigma\cdot\nabla/2m)\varphi$ leaves the two-component Schrödinger equation. The elimination is
 algebraic and exact, and the ratio of the components is the corner's own small parameter,
-$\chi/\varphi\sim v/(2c)=9.9\times10^{-4}$ for the electron at $3.268\times10^{-29}$.
+$\chi/\varphi\sim v/2=9.9\times10^{-4}$ for the electron at $3.268\times10^{-29}$.
 
 **Why Schrödinger is not the limit.** The limit of the *equation* is four-component; the limit of the *solution
 space* after elimination is two-component. The two statements differ by the elimination, which is a choice of
@@ -181,13 +181,13 @@ antiparticles, which is the content of the next section.
 ## Checks
 
 1. The component count. Dirac $4$, Lévy–Leblond $4$, Schrödinger $2$; the factor between the last two is $2$.
-2. The small component. $\chi/\varphi\sim v/(2c)=9.9\times10^{-4}$ for the electron at $3.268\times10^{-29}$.
+2. The small component. $\chi/\varphi\sim v/2=9.9\times10^{-4}$ for the electron at $3.268\times10^{-29}$.
 3. The many-carrier count. $12\times4=48$ and $12\times2=24$.
-4. The dispersion. $E-mc^{2}=p^{2}/2m$ exactly in the Lévy–Leblond equation. The $p^{4}/8m^{3}$ tower of [the
+4. The dispersion. $E-m=p^{2}/2m$ exactly in the Lévy–Leblond equation. The $p^{4}/8m^{3}$ tower of [the
    Foldy–Wouthuysen article](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html)
-   is what a reduction in powers of $1/c^{2}$ keeps; the exact Galilean limit drops it. The two reductions differ in
-   what they do with $c$, not in what they do with spin.
-5. The rest-energy phase. $2\pi m_ec^{2}=1.049\times10^{-22}$, removed by the phase redefinition.
+   is what a reduction in powers of $v^{2}$ keeps; the exact Galilean limit drops it. The two reductions differ in
+   what they do with the velocity, not in what they do with spin.
+5. The rest-energy phase. $2\pi m_e=1.049\times10^{-22}$, removed by the phase redefinition.
 6. The scalar comparison. Klein–Gordon reduces to one component, Dirac to four; the difference is the first-order
    structure that the spin forces.
 

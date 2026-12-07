@@ -82,7 +82,7 @@ with $\tilde U_{\Psi,\mathrm b}$ a pure boost and $\tilde U_{\mathrm{Wig}}$ a co
 $$
 \tilde U_{\mathrm{Wig}} = \tilde U_{\tilde{V}_{\Phi}}\,\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}
 $$
-satisfies $\tilde U_{\mathrm{Wig}}(ic\,e_t)\tilde U_{\mathrm{Wig}}^{*} = ic\,e_t$, hence lies in the stabilizer; being unit-norm it is a unit real quaternion,
+satisfies $\tilde U_{\mathrm{Wig}}(i\,e_t)\tilde U_{\mathrm{Wig}}^{*} = i\,e_t$, hence lies in the stabilizer; being unit-norm it is a unit real quaternion,
 $$
 \tilde U_{\mathrm{Wig}}\in SU(2), \qquad \tilde U_{\mathrm{Wig}} = \cos\frac{\theta_{\mathrm{wgn}}}{2}e_t + \sin\frac{\theta_{\mathrm{wgn}}}{2}\vec u_{\mathrm r} .
 $$
@@ -198,7 +198,7 @@ The information content of a boost, in its narrowest sense, is the rotation it i
 $$
 \boxed{\ \tan\theta_{\mathrm{wgn}} = \frac{\sinh\theta_{\mathrm{rpd}}\,\sinh\xi}{\cosh\theta_{\mathrm{rpd}} + \cosh\xi} .\ }
 $$
-For a particle of speed $0.5c$ this gives the following values, with the dephasing factor $\cos\theta_{\mathrm{wgn}}$ and the entropy $h((1+\cos\theta_{\mathrm{wgn}})/2)$ that the boost imprints on a transverse spin:
+For a particle of speed $0.5$ this gives the following values, with the dephasing factor $\cos\theta_{\mathrm{wgn}}$ and the entropy $h((1+\cos\theta_{\mathrm{wgn}})/2)$ that the boost imprints on a transverse spin:
 
 | $\theta_{\mathrm{rpd}}$ | $\theta_{\mathrm{wgn}}$ | $\cos\theta_{\mathrm{wgn}}$ | $h\!\left(\frac{1+\cos\theta_{\mathrm{wgn}}}{2}\right)$ |
 |---:|---:|---:|---:|
@@ -209,7 +209,7 @@ For a particle of speed $0.5c$ this gives the following values, with the dephasi
 | $2.00$ | $23.06780^\circ$ | $0.920042$ | $0.242196$ |
 | $3.00$ | $27.26584^\circ$ | $0.888891$ | $0.309540$ |
 
-The rotation angle grows with the rapidity and saturates at a finite value; the dephasing factor falls and the entropy rises. The asymptotics are worth recording: for large $\theta_{\mathrm{rpd}}$ and fixed $\xi$, $\tan\theta_{\mathrm{wgn}}\to\sinh\xi$, so the angle saturates at $\arctan(\sinh\xi)$ — the same finite angle for every transverse spin of the particle, in agreement with the velocity-addition limit — and the dephasing factor saturates at $\cos(\arctan(\sinh\xi)) = 1/\cosh\xi = \sqrt{1-v^{2}}$. Only in the ultrarelativistic limit $\xi\to\infty$ does this reach zero and the entropy approach one bit; for $v = 0.5c$ the saturating angle is $30^\circ$, the dephasing factor $0.8660$, and the entropy $0.3546$. For small rapidities the angle is $\theta_{\mathrm{wgn}}\approx\tfrac12\theta_{\mathrm{rpd}}\xi\sin\theta$, so the information a slow boost imprints on a spin is second order in the velocities.
+The rotation angle grows with the rapidity and saturates at a finite value; the dephasing factor falls and the entropy rises. The asymptotics are worth recording: for large $\theta_{\mathrm{rpd}}$ and fixed $\xi$, $\tan\theta_{\mathrm{wgn}}\to\sinh\xi$, so the angle saturates at $\arctan(\sinh\xi)$ — the same finite angle for every transverse spin of the particle, in agreement with the velocity-addition limit — and the dephasing factor saturates at $\cos(\arctan(\sinh\xi)) = 1/\cosh\xi = \sqrt{1-v^{2}}$. Only in the ultrarelativistic limit $\xi\to\infty$ does this reach zero and the entropy approach one bit; for $v = 0.5$ the saturating angle is $30^\circ$, the dephasing factor $0.8660$, and the entropy $0.3546$. For small rapidities the angle is $\theta_{\mathrm{wgn}}\approx\tfrac12\theta_{\mathrm{rpd}}\xi\sin\theta$, so the information a slow boost imprints on a spin is second order in the velocities.
 
 **The parameters of a boost and of its rotation.** A boost has three parameters — a direction and a rapidity — while, once the momentum is fixed, its Wigner rotation has its axis determined by the two directions: the axis is perpendicular to both, so the whole rotation is summarised by the single angle $\theta_{\mathrm{wgn}}(\theta_{\mathrm{rpd}},\theta)$. The map from boosts to rotations is therefore not injective, and a spin measurement cannot recover the boost completely: a boost and its rotation share the transverse plane, the rapidity is encoded only through the angle, and many boosts share a Wigner angle. A spin collinear with the boost conveys no information about the boost at all, up to phase.
 
@@ -217,7 +217,7 @@ The rotation angle grows with the rapidity and saturates at a finite value; the 
 $$
 D(\tilde{Ϛ}_{\Psi,1},\tilde{Ϛ}_{\Psi,2}) = \tfrac12|\vec s_{\Psi,1}-\vec s_{\Psi,2}| = \tfrac12|\cos\theta_{\mathrm{wgn},1} - \cos\theta_{\mathrm{wgn},2}| .
 $$
-For a particle of speed $0.5c$ at transverse momentum, boosts of rapidity $1$ and $1.5$ give angles $14.11732^\circ$ and $19.31699^\circ$, hence $D = \tfrac12(0.969798-0.943703) = 0.013048$: a single spin measurement distinguishes them with a bias of about one and a third per cent. Even the widely separated rapidities $0.5$ and $2$ give $D = \tfrac12(0.991423-0.920042) = 0.035691$, a bias of under four per cent. The rapidity is thus carried by the spin only weakly at moderate speed, and a boost is much more efficiently read out from the momentum of a particle than from its spin; the information content of the boost is concentrated in the transverse spin component, where the Wigner rotation acts.
+For a particle of speed $0.5$ at transverse momentum, boosts of rapidity $1$ and $1.5$ give angles $14.11732^\circ$ and $19.31699^\circ$, hence $D = \tfrac12(0.969798-0.943703) = 0.013048$: a single spin measurement distinguishes them with a bias of about one and a third per cent. Even the widely separated rapidities $0.5$ and $2$ give $D = \tfrac12(0.991423-0.920042) = 0.035691$, a bias of under four per cent. The rapidity is thus carried by the spin only weakly at moderate speed, and a boost is much more efficiently read out from the momentum of a particle than from its spin; the information content of the boost is concentrated in the transverse spin component, where the Wigner rotation acts.
 
 ## The Information Content of a Boost
 
@@ -245,7 +245,7 @@ The curvature of the boost connection is exhibited by transporting a spin around
 $$
 \tilde{P}_{\Phi} = \tilde U_{\vec v_2}\,\tilde U_{\Psi,\mathrm b,y}(b)\,\tilde U_{\Psi,\mathrm b,x}(a) .
 $$
-The four-velocity returns to its starting value by construction, so $\tilde{P}_{\Phi}$ fixes $ic\,e_t$ and, being unit-norm, lies in $SU(2)$: the path leaves a pure rotation. For four loops,
+The four-velocity returns to its starting value by construction, so $\tilde{P}_{\Phi}$ fixes $i\,e_t$ and, being unit-norm, lies in $SU(2)$: the path leaves a pure rotation. For four loops,
 
 | $a$ | $b$ | $\text{angle}$ | $\text{axis}$ |
 |---:|---:|---:|---|
@@ -270,9 +270,9 @@ For a particle that is accelerated along a curved worldline, the velocity traces
 $$
 \frac{d\vec\Omega_{\mathrm{T}}}{dr'_t} = -\frac{\gamma-1}{v^2}\,\vec v\times\frac{d\vec v}{dr'_t},
 \qquad
-\vec\omega_{\mathrm{T}}=c\,\frac{d\vec\Omega_{\mathrm{T}}}{dr'_t},
+\vec\omega_{\mathrm{T}}=\frac{d\vec\Omega_{\mathrm{T}}}{dr'_t},
 $$
-an angle swept per unit material length, a twist proportional to the acceleration and to $\gamma-1$, with the angular velocity of the precession $c$ times that twist because the clock is the length $r'_t=c\,t'$. The biquaternion expression of the same rate is the commutator of the infinitesimal boosts of the path, and the accumulated rotation is the product of the trip. The companion exercise treats the precession directly; here it is recorded as the infinitesimal form of the closed-loop statement above.
+an angle swept per unit material length, a twist proportional to the acceleration and to $\gamma-1$, with the angular velocity of the precession equal to that twist because the clock is the length $r'_t=t'$. The biquaternion expression of the same rate is the commutator of the infinitesimal boosts of the path, and the accumulated rotation is the product of the trip. The companion exercise treats the precession directly; here it is recorded as the infinitesimal form of the closed-loop statement above.
 
 The information interpretation of the holonomy is the sharpest statement available. Two observers who follow different paths between the same two frames — the same initial and final four-velocity — and who each keep a gyroscope, will disagree about the orientation of a spin by the accumulated rotation. The disagreement is not an error and not a measurement artefact; it is the curvature of the boost parameter space, and it means that the frame label does not determine the spin frame. The extra data needed to reconstruct the spin state is a path, i.e. the holonomy, and that is the information content of a sequence of boosts beyond the information in its endpoints.
 
@@ -325,7 +325,7 @@ Because the boost parameter space is curved, a closed path of boosts that return
 | $\tan\theta_{\mathrm{wgn}} = \sinh\theta_{\mathrm{rpd}}\sinh\xi/(\cosh\theta_{\mathrm{rpd}}+\cosh\xi)$ | Exact angle at $\theta = \pi/2$ |
 | $h\!\left(\frac{1+\cos\theta_{\mathrm{wgn}}}{2}\right)$ | Spin entropy imprinted on a transverse spin |
 | $\tilde{P}_{\Phi} = \tilde U_{\vec v_2}\tilde U_{\Psi,\mathrm b,y}(b)\tilde U_{\Psi,\mathrm b,x}(a)$ | Holonomy of a closed velocity loop |
-| $d\vec\Omega_{\mathrm{T}}/dr'_t = -\frac{\gamma-1}{v^2}\vec v\times d\vec v/dr'_t$, $\vec\omega_{\mathrm{T}}=c\,d\vec\Omega_{\mathrm{T}}/dr'_t$ | Thomas precession, as a twist and as a rate |
+| $d\vec\Omega_{\mathrm{T}}/dr'_t = -\frac{\gamma-1}{v^2}\vec v\times d\vec v/dr'_t$, $\vec\omega_{\mathrm{T}}=d\vec\Omega_{\mathrm{T}}/dr'_t$ | Thomas precession, as a twist and as a rate |
 
 ## Further Reading
 

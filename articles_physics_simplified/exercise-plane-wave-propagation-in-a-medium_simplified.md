@@ -5,7 +5,7 @@
 
 **Claim.** Substituting the plane-wave ansatz $\tilde F=\tilde F_0\exp(i\theta_{\mathrm{pwp}})$ into the source-free biquaternionic Maxwell equation turns the differential equation into an algebraic annihilation $\tilde P_\Phi\tilde F_0=0$, and that single statement forces the four plane-wave conditions, the dispersion relation $2\pi\nu_\Phi=\omega/c$, the impedance relation, and the null amplitudes of both the field and the energy–momentum biquaternion.
 
-**Symbols:** $c=1/\sqrt{\epsilon\mu}$, $Z=\sqrt{\mu/\epsilon}$, $c_0=1/\sqrt{\epsilon_0\mu_0}$, $n(\omega)=c_0/c(\omega)$; $\tilde F=\tilde F_0\exp(i\theta_{\mathrm{pwp}})=i\vec E-c\vec B$ the field strength, $\vec N=\vec E+ic\vec B$ the Riemann–Silberstein vector; $\theta_{\mathrm{pwp}}=2\pi\vec\nu_\Phi\cdot\vec r-\omega r_t^{\prime}/c$ the plane-wave angle, real since $\omega$ and $\vec\nu_\Phi$ are real in a non-dissipative medium; $\tilde P_\Phi=\frac{i\omega}{c}e_t+2\pi\vec\nu_\Phi$ the four-wavevector biquaternion; $\vec u_\Phi=2\pi\vec\nu_\Phi/|2\pi\vec\nu_\Phi|$ the unit wave direction; $W$ the energy density, $\vec S=\vec E\times\vec H$ the Poynting vector, $\tilde\Sigma_\Psi=\frac12\tilde F\tilde F^*$ the energy–momentum biquaternion; $\langle\cdot\rangle_\natural$ the biquaternion norm; $\vec J_{\mathrm e}$, $\vec J_{\mathrm m}$ the electric and magnetic source currents; $k=2\pi\nu_\Phi$ the wave number.
+**Symbols:** $c=1/\sqrt{\epsilon\mu}$, $Z=\sqrt{\mu/\epsilon}$, $c_0=1$, $n(\omega)=1/c(\omega)$; $\tilde F=\tilde F_0\exp(i\theta_{\mathrm{pwp}})=i\vec E-c\vec B$ the field strength, $\vec N=\vec E+ic\vec B$ the Riemann–Silberstein vector; $\theta_{\mathrm{pwp}}=2\pi\vec\nu_\Phi\cdot\vec r-\omega r_t^{\prime}/c$ the plane-wave angle, real since $\omega$ and $\vec\nu_\Phi$ are real in a non-dissipative medium; $\tilde P_\Phi=\frac{i\omega}{c}e_t+2\pi\vec\nu_\Phi$ the four-wavevector biquaternion; $\vec u_\Phi=2\pi\vec\nu_\Phi/|2\pi\vec\nu_\Phi|$ the unit wave direction; $W$ the energy density, $\vec S=\vec E\times\vec H$ the Poynting vector, $\tilde\Sigma_\Psi=\frac12\tilde F\tilde F^*$ the energy–momentum biquaternion; $\langle\cdot\rangle_\natural$ the biquaternion norm; $\vec J_{\mathrm e}$, $\vec J_{\mathrm m}$ the electric and magnetic source currents; $k=2\pi\nu_\Phi$ the wave number.
 
 ## The Load-Bearing Ideas
 
@@ -55,7 +55,7 @@ The conditions are asserted, not derived, in the parent — a reader cannot tell
 2. That annihilation yields the four conditions, the dispersion relation $2\pi\nu_\Phi=\omega/c$, the impedance relation and a nilpotent amplitude.
 3. The energy–momentum biquaternion is likewise null, so the wave is a zero divisor in field and in energy simultaneously.
 4. Instantaneously $\vec S=cW\vec u_\Phi$ and on average $|\langle\vec S\rangle|=c\langle W\rangle$, while a standing wave is not null.
-5. Dispersion makes the complex structure's unit $c(\omega)$ spectral, with $v_p=c(\omega)$ and $v_g=c_0/(n+\omega\,dn/d\omega)$, and four gaps remain: asserted conditions, real speeds only, non-dispersive energy, and inherited invariance labels.
+5. Dispersion makes the complex structure's unit $c(\omega)$ spectral, with $v_p=c(\omega)$ and $v_g=1/(n+\omega\,dn/d\omega)$, and four gaps remain: asserted conditions, real speeds only, non-dispersive energy, and inherited invariance labels.
 
 ## One-Sentence Version
 

@@ -8,7 +8,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 ## Introduction
 
 **The question.** This is the *Neighbouring Objects, Deformations and Branches Not Taken* slot of the classical
-corner, and its question is which lengths the corner can build and which it cannot. The corner has $e$, $m$, $c$ and
+corner, and its question is which lengths the corner can build and which it cannot. The corner has $e$ and $m$ and
 nothing else; from those three it builds exactly one length, and the theory's other lengths are multiples of it by
 powers of a number the corner cannot see.
 
@@ -21,9 +21,9 @@ to the $\pi$ that the loop carries.
 
 $$
 \boxed{\;
-r_e=\frac{e^{2}}{4\pi m c^{2}}=2.818\times10^{-15}\ \mathrm m,
+r_e=\frac{e^{2}}{4\pi m}=2.818\times10^{-15}\ \mathrm m,
 \qquad
-\frac{\lambda_{m_e}}{2\pi}=\frac{1}{2\pi m c}=3.862\times10^{-13}\ \mathrm m,
+\frac{\lambda_{m_e}}{2\pi}=\frac{1}{2\pi m}=3.862\times10^{-13}\ \mathrm m,
 \qquad
 \frac{r_e}{\lambda_{m_e}/(2\pi)}=\alpha
 \;}
@@ -36,32 +36,32 @@ lengths, and the arithmetic that relates the one it has to the one it lacks.
 
 **Standing.** The charge is $e$ with $e^{2}/(4\pi)=\alpha$, the mass $m_e=1.670\times10^{-23}$, and the two lengths are the
 ones the corpus writes with their definitions beside them: $r_e$ from the electrostatic self-energy and
-$\lambda_{m_e}=1/(m_ec)=5.988\times10^{22}$ from the phase. The Bohr radius is
-$a_0=1/(2\pi\alpha m_ec)=1.306\times10^{24}$, quoted for the ladder below.
+$\lambda_{m_e}=1/(m_e)=5.988\times10^{22}$ from the phase. The Bohr radius is
+$a_0=1/(2\pi\alpha m_e)=1.306\times10^{24}$, quoted for the ladder below.
 
 ## The Three Lengths
 
 Three lengths sit in the corpus's QED articles, and they form one geometric ladder.
 
 **The classical electron radius.** Setting the electrostatic self-energy of a charge distribution of radius $r$
-equal to $m_ec^{2}$ gives
+equal to $m_e$ gives
 
 $$
-\frac{e^{2}}{4\pi r_e}=m_ec^{2}
+\frac{e^{2}}{4\pi r_e}=m_e
 \quad\Longrightarrow\quad
-r_e=\frac{e^{2}}{4\pi m_ec^{2}}=2.818\times10^{-15}\ \mathrm m .
+r_e=\frac{e^{2}}{4\pi m_e}=2.818\times10^{-15}\ \mathrm m .
 $$
 
-No action constant appears. The length is built from the charge, the mass and the speed of light, and it is the corner's
+No action constant appears. The length is built from the charge and the mass, and it is the corner's
 own. It is also the length at which the classical self-energy is comparable with the rest energy, which is why it
 is the scale of the classical theory's breakdown and not a measured radius.
 
-**The Compton wavelength.** The length associated with the rest phase is $\lambda_{m_e}=1/(m_ec)=5.988\times10^{22}$,
+**The Compton wavelength.** The length associated with the rest phase is $\lambda_{m_e}=1/(m_e)=5.988\times10^{22}$,
 and one radian of the same phase spans $\lambda_{m_e}/(2\pi)=9.532\times10^{21}$. The second is the one the
 corpus writes where a radian is meant; it carries the action constant explicitly, and it is the length the corner cannot
 build. Sending $\varepsilon_{\mathrm{cls}}\to0$ sends it to zero, so the corner has no Compton scale at all.
 
-**The Bohr radius.** $a_0=1/(2\pi\alpha m_ec)=1.306\times10^{24}$ is the third rung, and it is built from
+**The Bohr radius.** $a_0=1/(2\pi\alpha m_e)=1.306\times10^{24}$ is the third rung, and it is built from
 the action constant, $\alpha$ and $m_e$.
 
 **The ladder.** The three lengths are related by the same factor:
@@ -83,7 +83,7 @@ Coulomb field. The equation contains no length: $e$ and $m_e$ enter only through
 only when the solution is combined with the rest energy.
 
 **How $r_e$ is made.** Setting the electrostatic energy of a spherical shell, $e^{2}/(8\pi r)$ in the corpus's
-normalisation of the shell's own field, equal to $\tfrac12 m_ec^{2}$ gives $r_e=e^{2}/(4\pi m_ec^{2})$. The procedure
+normalisation of the shell's own field, equal to $\tfrac12 m_e$ gives $r_e=e^{2}/(4\pi m_e)$. The procedure
 is dimensional bookkeeping with a stated convention for the shell, and the convention is why the coefficient is $1$
 and not $1/2$ or $3/5$.
 
@@ -98,7 +98,7 @@ quantum and the other carries the coupling.
 
 ## The Chain
 
-**Two independent units.** A chain from $e$, $m_e$, $c$ to a length produces exactly one length. The corner therefore
+**Two independent units.** A chain from $e$ and $m_e$ to a length produces exactly one length. The corner therefore
 has one length unit and must import the second, and the import is $\alpha$: a number the corner cannot compute but
 can measure.
 
@@ -107,17 +107,17 @@ $\lambda_{m_e}$ fixes the scale at which the photon's wavelength becomes compara
 phase, and therefore where the classical Thomson formula must fail. The two ends of the chain are the corner's two
 lengths, and the middle link is a measurement.
 
-**The chain through the bound state.** The Bohr radius is $a_0=1/(2\pi\alpha m_ec)=1.306\times10^{24}$, and it is
+**The chain through the bound state.** The Bohr radius is $a_0=1/(2\pi\alpha m_e)=1.306\times10^{24}$, and it is
 built from both lengths at once: $a_0=(\lambda_{m_e}/(2\pi))/\alpha$. The chain that produces it therefore needs the
 imported $\alpha$ twice, once as the coupling and once as the ratio of the lengths.
 
-**What the chain cannot close.** No sequence of classical operations produces $\alpha$ from $e$, $m_e$ and $c$,
+**What the chain cannot close.** No sequence of classical operations produces $\alpha$ from $e$ and $m_e$,
 because $\alpha$ is dimensionless and those three can make only one dimensionless combination — the one that is
 $\alpha$ itself. The corner's two-length problem is the same fact seen geometrically.
 
 ## The Regulator and the Subtraction
 
-**$r_e$ as a cutoff written as a length.** The self-energy of a point charge diverges as $e^{2}/(r c^{2})$ as $r\to0$,
+**$r_e$ as a cutoff written as a length.** The self-energy of a point charge diverges as $e^{2}/r$ as $r\to0$,
 and the radius at which that divergent energy equals the rest energy is $r_e$. The number is therefore the mark of a
 regulator, not a measurement of a size, and the electron's measured upper bound of $2.468\times10^{16}$ is the statement that
 the regulator's mark is not physical.
@@ -163,7 +163,7 @@ length.
 $r_e$ compared with any laboratory wavelength. At an optical wavelength of $1.234\times10^{28}$ the ratio
 $r_e/\lambda=5.6\times10^{-6}$, so the scattering is a small perturbation of the forward beam.
 
-**The bound state.** The hydrogen binding is $\frac12\alpha^{2}m_ec^{2}=4.444\times10^{-28}$, and the radius is
+**The bound state.** The hydrogen binding is $\frac12\alpha^{2}m_e=4.444\times10^{-28}$, and the radius is
 $a_0=\lambda_{m_e}/(2\pi\alpha)$. The corner has the binding's $\alpha$ and $m_e$ but not the radius's action constant, so it
 can write the energy and not the size. That asymmetry is the ladder's practical content.
 
@@ -192,7 +192,7 @@ it. The corner's missing length and its loop remainder are the same number in th
 weaker than an identity.
 
 **The ratio's exactness.** $r_e/(\lambda_{m_e}/2\pi)=e^{2}/(4\pi)=1/137.036$ is an identity, not a numerical
-coincidence: it follows from the definitions $r_e=e^{2}/(4\pi m_ec^{2})$ and $\lambda_{m_e}=1/(m_ec)$ with no
+coincidence: it follows from the definitions $r_e=e^{2}/(4\pi m_e)$ and $\lambda_{m_e}=1/(m_e)$ with no
 dynamical input.
 
 **What the corner cannot set.** It cannot set the electron's size, the pair threshold, or the scale of the bound
@@ -208,17 +208,17 @@ and a measurement, and the corner has only the definition.
 
 ## Checks
 
-1. The classical radius. $r_e=e^{2}/(4\pi m_ec^{2})=6.956\times10^{19}$.
-2. The Compton wavelength. $\lambda_{m_e}=1/(m_ec)=5.988\times10^{22}$.
+1. The classical radius. $r_e=e^{2}/(4\pi m_e)=6.956\times10^{19}$.
+2. The Compton wavelength. $\lambda_{m_e}=1/(m_e)=5.988\times10^{22}$.
 3. One radian of it. $\lambda_{m_e}/(2\pi)=9.532\times10^{21}$.
 4. The ratio. $2.818\times10^{-15}/3.862\times10^{-13}=7.297\times10^{-3}=\alpha$.
 5. The second rung. $a_0=\lambda_{m_e}/(2\pi\alpha)=1.306\times10^{24}$.
 6. The ladder. $a_0/r_e=1/\alpha^{2}=1.877\times10^{4}$.
-7. The corner's content. $e$, $m_e$, $c$; no action constant; $r_e$ built, $\lambda_{m_e}$ not.
+7. The corner's content. $e$, $m_e$; no action constant; $r_e$ built, $\lambda_{m_e}$ not.
 8. The limit. $\varepsilon_{\mathrm{cls}}\to0$ sends $\lambda_{m_e}\to0$ and leaves $r_e$ fixed.
 9. The Thomson area. $8\pi r_e^{2}/3=4.054\times10^{40}$.
 10. The optical ratio. $r_e/(1.234\times10^{28})=5.6\times10^{-6}$.
-11. The binding, quoted again in the body above: $\frac12\alpha^{2}m_ec^{2}=4.444\times10^{-28}$, written without the action constant explicitly.
+11. The binding, quoted again in the body above: $\frac12\alpha^{2}m_e=4.444\times10^{-28}$, written without the action constant explicitly.
 12. The logarithm. $\ln(1/\alpha)=4.92$ at $r=r_e$; zero at $r=\lambda_{m_e}/(2\pi)$.
 13. The remainder. $\alpha/\pi=2.32\times10^{-3}$; $\alpha=7.30\times10^{-3}$; the $\pi$ is the loop's.
 14. The electron's size. Below $2.468\times10^{16}$, five hundred times smaller than $r_e$; $r_e$ is not a measured radius.
@@ -226,16 +226,16 @@ and a measurement, and the corner has only the definition.
 
 ## Summary
 
-The corner builds one length, $r_e=e^{2}/(4\pi m_ec^{2})=6.956\times10^{19}$, and cannot build the Compton
+The corner builds one length, $r_e=e^{2}/(4\pi m_e)=6.956\times10^{19}$, and cannot build the Compton
 length because the Compton length needs the action constant. One radian of it is $9.532\times10^{21}$, and the ratio of
 the two is $\alpha$.
 
 | length | expression | value | corner |
 |---|---|---|---|
-| $r_e$ | $e^{2}/(4\pi m_ec^{2})$ | $6.956\times10^{19}$ | built |
-| $\lambda_{m_e}$ | $1/(m_ec)$ | $5.988\times10^{22}$ | not built |
-| $\lambda_{m_e}/(2\pi)$ | $1/(2\pi m_ec)$ | $9.532\times10^{21}$ | not built |
-| $a_0$ | $1/(2\pi\alpha m_ec)$ | $1.306\times10^{24}$ | not built |
+| $r_e$ | $e^{2}/(4\pi m_e)$ | $6.956\times10^{19}$ | built |
+| $\lambda_{m_e}$ | $1/(m_e)$ | $5.988\times10^{22}$ | not built |
+| $\lambda_{m_e}/(2\pi)$ | $1/(2\pi m_e)$ | $9.532\times10^{21}$ | not built |
+| $a_0$ | $1/(2\pi\alpha m_e)$ | $1.306\times10^{24}$ | not built |
 
 The ratio $r_e/(\lambda_{m_e}/(2\pi))=\alpha$ is the same small number as the loop's remainder, up to the $\pi$ the
 loop carries. The corner's missing length and its missing loop are therefore one missing number, and the ladder of

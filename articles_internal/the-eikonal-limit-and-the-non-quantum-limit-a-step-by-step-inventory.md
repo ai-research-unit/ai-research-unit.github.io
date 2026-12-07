@@ -4,12 +4,12 @@
 
 **The subject.** One identity, written with the letters of the biquaternion algebra, and its expansion in a small parameter. The limit is $\varepsilon_{\mathrm{ad}}\to0$ with $\varepsilon_{\mathrm{ad}}=\frac{h}{2\pi pL}$, and the article reads the limit three times: at order zero, at order one, and at order two.
 
-**The identity.** With $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}=\frac{2\pi\nu_{m}S}{m\,c}$ the phase in radians, $S$ the action, $A_{\mathrm{mhv}}$ the real positive amplitude, $\nu_{m}=\frac{m\,c}{h}$ and $c$ the speed of light,
+**The identity.** With $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}=\frac{2\pi\nu_{m}S}{m}$ the phase in radians, $S$ the action, $A_{\mathrm{mhv}}$ the real positive amplitude, $\nu_{m}=\frac{m}{h}$ and the speed of light one,
 
 $$
--\left[\frac{\left(\partial\theta_{\mathrm{pha}}/\partial t\right)^{2}}{c^{2}}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}-4\pi^{2}\nu_{m}^{2}\right]
-+\left[\frac{1}{c^{2}A_{\mathrm{mhv}}}\frac{\partial^{2}A_{\mathrm{mhv}}}{\partial t^{2}}-\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}}\right]
-+\frac{i}{A_{\mathrm{mhv}}^{2}}\left[\frac{1}{c^{2}}\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)\right]=0 .
+-\left[\left(\partial\theta_{\mathrm{pha}}/\partial t\right)^{2}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}-4\pi^{2}\nu_{m}^{2}\right]
++\left[\frac{1}{A_{\mathrm{mhv}}}\frac{\partial^{2}A_{\mathrm{mhv}}}{\partial t^{2}}-\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}}\right]
++\frac{i}{A_{\mathrm{mhv}}^{2}}\left[\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)\right]=0 .
 $$
 
 This is the **parent identity**. It is not an approximation: it holds for every solution of the Dirac square of the chiral pair, at every value of every parameter, and every display in the article is read from it.
@@ -43,9 +43,9 @@ the amplitude varying slowly while the phase advances many radians. The limit is
 
 **Where $\frac{h}{2\pi}$ appears.** In two places, both stated once.
 
-It fixes the unit of the wave numbers, and there it is absorbed: $\nu_{m}=\frac{m\,c}{h}$, $\nu_{t}^{\prime}=\frac{E}{h\,c}$, $\vec\nu_{\Phi}=\frac{\vec p}{h}$, §1.2. Every $k$ in the article comes from one of these three lines and absorbs the mass, the energy or the momentum printed beside it.
+It fixes the unit of the wave numbers, and there it is absorbed: $\nu_{m}=\frac{m}{h}$, $\nu_{t}^{\prime}=\frac{E}{h}$, $\vec\nu_{\Phi}=\frac{\vec p}{h}$, §1.2. Every $k$ in the article comes from one of these three lines and absorbs the mass, the energy or the momentum printed beside it.
 
-It sets the scale of the representative shift, $\frac{2\pi ϙA_{{\imath}}}{h}$, and there the same fact is written twice because it is used twice. A potential is not a mass, a momentum or an energy, so no wave number absorbs it directly; the shift is a charge times a potential over an action, and it is a wave number only after the division. The identity $\frac{2\pi 1}{h}=\frac{2\pi\nu_{m}}{m\,c}$ of §1.6 is what turns the division into a rate: $\frac{2\pi\nu_{m}}{m\,c}$ is how many radians per metre one unit of action per speed buys. The rule of §1.2 governs which of the two spellings is written where, and no third spelling appears.
+It sets the scale of the representative shift, $\frac{2\pi ϙA_{{\imath}}}{h}$, and there the same fact is written twice because it is used twice. A potential is not a mass, a momentum or an energy, so no wave number absorbs it directly; the shift is a charge times a potential over an action, and it is a wave number only after the division. The identity $\frac{2\pi 1}{h}=\frac{2\pi\nu_{m}}{m}$ of §1.6 is what turns the division into a rate: $\frac{2\pi\nu_{m}}{m}$ is how many radians per metre one unit of action per speed buys. The rule of §1.2 governs which of the two spellings is written where, and no third spelling appears.
 
 ## 1. The Letters
 
@@ -66,7 +66,7 @@ $$
 | $e^{i\theta_{\mathrm{pha}}}$ | the exponential, with $i$ the central imaginary unit | none | it is central, so the product rule of §2.2 holds |
 | $\xi$ | the spinor, an element taken locally constant | that of $\tilde{Ξ}_{\mathrm{sp}}$ | its variation is an order-$\varepsilon_{\mathrm{ad}}$ effect, §9.1; taking it locally constant is what decouples the spin at order zero |
 
-**The phase letter, and the two letters it is not.** The phase is $\theta_{\mathrm{pha}}$, the corpus's letter for a phase with the corpus's label for it, and it is the same object as the action: $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}=\frac{2\pi\nu_{m}S}{m\,c}$, which is the exponent of the companion's $\tilde{Ξ}_{\mathrm{sp}}=A_{\mathrm{mhv}}\exp\!\left(\frac{2\pi i\nu_{m}S}{m\,c}\right)\xi$. The two spellings are one, and the article uses the dimensionless one for a stated reason: an equation written in $S$ must carry $\frac{h}{2\pi}$, since $\frac{h}{2\pi}$ is the only action in the model, whereas an equation written in $\theta_{\mathrm{pha}}$ need not. Written that way every bracket is an inverse length squared and the identity has no coefficient at all, which is what §2.5 delivers.
+**The phase letter, and the two letters it is not.** The phase is $\theta_{\mathrm{pha}}$, the corpus's letter for a phase with the corpus's label for it, and it is the same object as the action: $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}=\frac{2\pi\nu_{m}S}{m}$, which is the exponent of the companion's $\tilde{Ξ}_{\mathrm{sp}}=A_{\mathrm{mhv}}\exp\!\left(\frac{2\pi i\nu_{m}S}{m}\right)\xi$. The two spellings are one, and the article uses the dimensionless one for a stated reason: an equation written in $S$ must carry $\frac{h}{2\pi}$, since $\frac{h}{2\pi}$ is the only action in the model, whereas an equation written in $\theta_{\mathrm{pha}}$ need not. Written that way every bracket is an inverse length squared and the identity has no coefficient at all, which is what §2.5 delivers.
 
 $\Phi$ is not available for the phase and is not used for it. In this corpus $\Phi$ is the sector letter of the material sector $\mathbb{B}_{\Phi}$, and it stands on the momentum $\tilde P_{\Phi}$, the wave number $\tilde\Upsilon_{\Phi}$, the potential $\tilde A_{\Phi}$ and the component $\nu_{\Phi}$. A phase written $\Phi$ would collide with all four, so the phase carries the label $\mathrm{pha}$ and the sector letter stays where it belongs.
 
@@ -75,12 +75,12 @@ $\Phi$ is not available for the phase and is not used for it. In this corpus $\P
 Three wave numbers carry the state, all inverse lengths:
 
 $$
-\nu_{m}=\frac{m\,c}{h},\qquad \nu_{t}^{\prime}=\frac{E}{h\,c},\qquad \vec\nu_{\Phi}=\frac{\vec p}{h},\qquad \nu_{\Phi}=\left\lvert\vec\nu_{\Phi}\right\rvert .
+\nu_{m}=\frac{m}{h},\qquad \nu_{t}^{\prime}=\frac{E}{h},\qquad \vec\nu_{\Phi}=\frac{\vec p}{h},\qquad \nu_{\Phi}=\left\lvert\vec\nu_{\Phi}\right\rvert .
 $$
 
-**The rule for when a wave number is allowed.** A $\nu$ is introduced only where it absorbs a mass, a momentum or an energy. Each of the three above does exactly that: $\nu_{m}$ absorbs $mc$, $\nu_{t}^{\prime}$ absorbs $E/c$, and $\vec\nu_{\Phi}$ absorbs $\vec p$. Written the other way round, $m=\frac{h\nu_{m}}{c}$, $E=h\,c\,\nu_{t}^{\prime}$ and $\vec p=h\vec\nu_{\Phi}$; each mechanical letter is recovered from a wave number and nothing is lost.
+**The rule for when a wave number is allowed.** A $\nu$ is introduced only where it absorbs a mass, a momentum or an energy. Each of the three above does exactly that: $\nu_{m}$ absorbs $m$, $\nu_{t}^{\prime}$ absorbs $E$, and $\vec\nu_{\Phi}$ absorbs $\vec p$. Written the other way round, $m=h\nu_{m}$, $E=h\,\nu_{t}^{\prime}$ and $\vec p=h\vec\nu_{\Phi}$; each mechanical letter is recovered from a wave number and nothing is lost.
 
-The rule has a sharp consequence, and it is what keeps the article from filling with $\nu$'s that mean nothing: **a $\nu$ that absorbs none of the three is a respelling of $\frac{1}{h}$ and is not written.** The bare combination $\nu_{m}/(m\,c)$ equals $\frac{1}{h}$, and on its own it absorbs nothing, so the article never writes it alone. It occurs once, in §1.6, and there only because it stands beside the $m\,c$ that its $\nu_{m}$ absorbs; the pair is allowed, the bare ratio is not.
+The rule has a sharp consequence, and it is what keeps the article from filling with $\nu$'s that mean nothing: **a $\nu$ that absorbs none of the three is a respelling of $\frac{1}{h}$ and is not written.** The bare combination $\nu_{m}/m$ equals $\frac{1}{h}$, and on its own it absorbs nothing, so the article never writes it alone. It occurs once, in §1.6, and there only because it stands beside the $m$ that its $\nu_{m}$ absorbs; the pair is allowed, the bare ratio is not.
 
 The test is mechanical and can be applied to any display: strike the $\nu$ and ask whether a mass, a momentum or an energy fell out with it. If one did, the $\nu$ was doing work. If nothing did, the $\nu$ was $\frac{1}{h}$ in disguise and the display is rewritten with $\frac{1}{h}$.
 
@@ -95,7 +95,7 @@ which is the mass shell read on the coefficients. §4.1 shows that this triangle
 One number is derived from the three and is used constantly:
 
 $$
-\mu:=\frac{\nu_{m}}{\nu_{\Phi}}=\frac{1}{\gamma\beta},\qquad \beta=\frac{\left\lvert\vec v\right\rvert}{c},\qquad \gamma=\frac{1}{\sqrt{1-\beta^{2}}} .
+\mu:=\frac{\nu_{m}}{\nu_{\Phi}}=\frac{1}{\gamma\beta},\qquad \beta=\left\lvert\vec v\right\rvert,\qquad \gamma=\frac{1}{\sqrt{1-\beta^{2}}} .
 $$
 
 $\mu$ is the shape of the state. It is not small at any ordinary speed: at $\beta=0.01$ it is $99.995$. It is therefore not a parameter of any limit, and §10.3 shows what goes wrong when it is mistaken for one.
@@ -105,7 +105,7 @@ $\mu$ is the shape of the state. It is not small at any ordinary speed: at $\bet
 Two lengths come from the wave numbers,
 
 $$
-\lambda_{\Phi}:=\frac{1}{\nu_{\Phi}}=\frac{h}{p},\qquad \lambda_{m}:=\frac{1}{\nu_{m}}=\frac{h}{m\,c},
+\lambda_{\Phi}:=\frac{1}{\nu_{\Phi}}=\frac{h}{p},\qquad \lambda_{m}:=\frac{1}{\nu_{m}}=\frac{h}{m},
 $$
 
 the two wavelengths, with $\lambda_{\Phi}=\mu\lambda_{m}$. A wavelength is one full turn of the phase, and the limit needs the length of one radian, which is the wavelength over $2\pi$: $\frac{\lambda_{\Phi}}{2\pi}=1/(2\pi\nu_{\Phi})$ for the phase, $242.619\ \mathrm{pm}$ divided by $2\pi$ at this speed. For the mass that length is $\frac{\lambda_{m}}{2\pi}=1/(2\pi\nu_{m})=386.159\ \mathrm{fm}$ for the electron: the range of the pair, and the length below which a one-particle description fails. **The $2\pi$ is the angle and nothing else.** No shorter length is defined and no barred letter is used: a wavelength is $1/\nu$, one radian of it is $\lambda/(2\pi)$, and the two are kept apart by writing the quotient.
@@ -120,7 +120,7 @@ $$
 
 The non-quantum limit is $\varepsilon_{\mathrm{ad}}\to0$, that is $L\gg\frac{\lambda_{\Phi}}{2\pi}$: the amplitude varies slowly while the phase advances many radians, the phase dominates, and the quantum potential is suppressed. **If instead $\varepsilon_{\mathrm{ad}}\gg1$, the amplitude varies faster than the phase and the ray picture fails.** That regime is not a limit of the article; it is its domain of invalidity.
 
-If the amplitude also varies in time, on a coordinate scale $L_{t}$ read as $r'_{t}=ct$, then two gradients compete and the parameter is the larger of two ratios,
+If the amplitude also varies in time, on a coordinate scale $L_{t}$ read as $r'_{t}=t$, then two gradients compete and the parameter is the larger of two ratios,
 
 $$
 \varepsilon_{\mathrm{ad}}=\max\left(\frac{1}{2\pi\nu_{\Phi}L_{r}},\,\frac{1}{2\pi\nu_{t}^{\prime}L_{t}}\right),
@@ -146,15 +146,15 @@ The distinction matters in practice. An atomic wave function varies on $L\sim a_
 The operator $\Box=\tilde\nabla^{\natural}\tilde\nabla$ is central and scalar, so it acts on either sector and the sector never has to be named:
 
 $$
-\Box=-\frac{1}{c^{2}}\frac{\partial^{2}}{\partial t^{2}}+\Delta,\qquad \Delta=\sum_{k\in\{x,y,z\}}\frac{\partial^{2}}{\partial r_k^{2}} .
+\Box=-\frac{\partial^{2}}{\partial t^{2}}+\Delta,\qquad \Delta=\sum_{k\in\{x,y,z\}}\frac{\partial^{2}}{\partial r_k^{2}} .
 $$
 
-The sign is not a convention. The corpus's temporal coordinate is $R_{t}=ict$, so a second derivative in $R_{t}$ is $-\frac{1}{c^{2}}$ times a second derivative in $t$, and the temporal term enters with the opposite sign to the three spatial ones. With the opposite choice the mass would enter with the wrong sign and the model would be tachyonic.
+The sign is not a convention. The corpus's temporal coordinate is $R_{t}=it$, so a second derivative in $R_{t}$ is $-1$ times a second derivative in $t$, and the temporal term enters with the opposite sign to the three spatial ones. With the opposite choice the mass would enter with the wrong sign and the model would be tachyonic.
 
 One consequence is used repeatedly. For real $f$ and $\theta_{\mathrm{pha}}$,
 
 $$
--\frac{\Box f}{f}=\frac{1}{c^{2}}\frac{1}{f}\frac{\partial^{2}f}{\partial t^{2}}-\frac{\Delta f}{f},
+-\frac{\Box f}{f}=\frac{1}{f}\frac{\partial^{2}f}{\partial t^{2}}-\frac{\Delta f}{f},
 $$
 
 which is the second bracket of the identity.
@@ -165,12 +165,12 @@ Minimal coupling replaces the gradient by
 
 $$
 \tilde\nabla_{\mathrm{gco},{\imath}}=\frac{\partial}{\partial R_{{\imath}}}+\frac{2\pi i\,ϙ}{h}A_{{\imath}}
-=\frac{\partial}{\partial R_{{\imath}}}+\frac{2\pi i\,ϙ\,\nu_{m}}{m\,c}A_{{\imath}},
+=\frac{\partial}{\partial R_{{\imath}}}+\frac{2\pi i\,ϙ\,\nu_{m}}{m}A_{{\imath}},
 $$
 
-with $A_{t}=i\digamma_{\mathrm{pot}}/c$ the temporal entry and $\vec A$ the three space entries; $ϙ$ is the charge of the field acted on, real, of dimension $\mathrm{Q}$.
+with $A_{t}=i\digamma_{\mathrm{pot}}$ the temporal entry and $\vec A$ the three space entries; $ϙ$ is the charge of the field acted on, real, of dimension $\mathrm{Q}$.
 
-**The two spellings are one, and the rule of §1.2 permits both.** They agree because $\frac{2\pi 1}{h}=\frac{2\pi\nu_{m}}{m\,c}$, which is the definition of $\nu_{m}$ read backwards and multiplied by $2\pi$. The second spelling passes the rule of §1.2 as it stands: the $\nu_{m}$ there stands beside the $m\,c$ it absorbs, so the pair $\left(2\pi\nu_{m},m\,c\right)$ carries one mass and no factor is smuggled. What the second spelling buys is the reading. In it the shift is the radian wave number $2\pi\nu_{m}$ times a dimensionless charge, $\frac{2\pi\nu_{m}ϙ}{m\,c}A_{{\imath}}$, and the identity $\frac{2\pi 1}{h}=\frac{2\pi\nu_{m}}{m\,c}$ is exactly the statement that **a potential converts into a phase gradient at the rate $\frac{2\pi\nu_{m}}{m\,c}$**: one volt of potential is worth so many radians per metre. The article writes $\frac{2\pi 1}{h}$ when it is doing units and $\frac{2\pi\nu_{m}}{m\,c}$ when it is doing counting, and it never writes a third form.
+**The two spellings are one, and the rule of §1.2 permits both.** They agree because $\frac{2\pi 1}{h}=\frac{2\pi\nu_{m}}{m}$, which is the definition of $\nu_{m}$ read backwards and multiplied by $2\pi$. The second spelling passes the rule of §1.2 as it stands: the $\nu_{m}$ there stands beside the $m$ it absorbs, so the pair $\left(2\pi\nu_{m},m\right)$ carries one mass and no factor is smuggled. What the second spelling buys is the reading. In it the shift is the radian wave number $2\pi\nu_{m}$ times a dimensionless charge, $\frac{2\pi\nu_{m}ϙ}{m}A_{{\imath}}$, and the identity $\frac{2\pi 1}{h}=\frac{2\pi\nu_{m}}{m}$ is exactly the statement that **a potential converts into a phase gradient at the rate $\frac{2\pi\nu_{m}}{m}$**: one volt of potential is worth so many radians per metre. The article writes $\frac{2\pi 1}{h}$ when it is doing units and $\frac{2\pi\nu_{m}}{m}$ when it is doing counting, and it never writes a third form.
 
 The coupling is central, so it commutes with every unit and the conjugation passes through it. The components do not commute:
 
@@ -191,7 +191,7 @@ The dynamics of a field of mass $m$ is the chiral pair
 
 $$
 \tilde\nabla\tilde{Ξ}_{\mathrm{sp},R}=2\pi\nu_{m}\tilde{Ξ}_{\mathrm{sp},L},\qquad
-\tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L}=2\pi\nu_{m}\tilde{Ξ}_{\mathrm{sp},R},\qquad \nu_{m}=\frac{m\,c}{h},
+\tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L}=2\pi\nu_{m}\tilde{Ξ}_{\mathrm{sp},R},\qquad \nu_{m}=\frac{m}{h},
 $$
 
 with $R$ and $L$ the two chiral halves. Apply $\tilde\nabla^{\natural}$ to the first line and use the second:
@@ -267,11 +267,11 @@ This is the only lemma in the article, and everything from here to §2.6 is it a
 
 ### 2.5 The Parent Identity
 
-Apply the lemma to $\Box=-\frac{1}{c^{2}}\frac{\partial^{2}}{\partial t^{2}}+\Delta$ and set $\Box\tilde{Ξ}_{\mathrm{sp}}=4\pi^{2}\nu_{m}^{2}\tilde{Ξ}_{\mathrm{sp}}$. Divided by $\tilde{Ξ}_{\mathrm{sp}}$, the lemma gives eight terms. Six of them stay. The two that do not are the mixed terms of the imaginary group, and each collapses by one product rule:
+Apply the lemma to $\Box=-\frac{\partial^{2}}{\partial t^{2}}+\Delta$ and set $\Box\tilde{Ξ}_{\mathrm{sp}}=4\pi^{2}\nu_{m}^{2}\tilde{Ξ}_{\mathrm{sp}}$. Divided by $\tilde{Ξ}_{\mathrm{sp}}$, the lemma gives eight terms. Six of them stay. The two that do not are the mixed terms of the imaginary group, and each collapses by one product rule:
 
 $$
--\frac{1}{c^{2}}\frac{\partial^{2}\theta_{\mathrm{pha}}}{\partial t^{2}}-\frac{2}{c^{2}A_{\mathrm{mhv}}}\frac{\partial A_{\mathrm{mhv}}}{\partial t}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}
-=-\frac{1}{c^{2}A_{\mathrm{mhv}}^{2}}\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right),
+-\frac{\partial^{2}\theta_{\mathrm{pha}}}{\partial t^{2}}-\frac{2}{A_{\mathrm{mhv}}}\frac{\partial A_{\mathrm{mhv}}}{\partial t}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}
+=-\frac{1}{A_{\mathrm{mhv}}^{2}}\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right),
 \qquad
 \frac{2\nabla A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}}\cdot\nabla\theta_{\mathrm{pha}}+\Delta \theta_{\mathrm{pha}}
 =\frac{1}{A_{\mathrm{mhv}}^{2}}\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right).
@@ -281,9 +281,9 @@ Carry $4\pi^{2}\nu_{m}^{2}$ to the left and multiply by $-1$:
 
 $$
 \boxed{
--\left[\frac{1}{c^{2}}\left(\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)^{2}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}-4\pi^{2}\nu_{m}^{2}\right]
-+\left[\frac{1}{c^{2}A_{\mathrm{mhv}}}\frac{\partial^{2}A_{\mathrm{mhv}}}{\partial t^{2}}-\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}}\right]
-+\frac{i}{A_{\mathrm{mhv}}^{2}}\left[\frac{1}{c^{2}}\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)\right]=0 .
+-\left[\left(\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)^{2}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}-4\pi^{2}\nu_{m}^{2}\right]
++\left[\frac{1}{A_{\mathrm{mhv}}}\frac{\partial^{2}A_{\mathrm{mhv}}}{\partial t^{2}}-\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}}\right]
++\frac{i}{A_{\mathrm{mhv}}^{2}}\left[\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)\right]=0 .
 }
 $$
 
@@ -296,19 +296,19 @@ Every bracket has dimension of an inverse length squared, so the three are comme
 The real group says that the mass-shell defect is the curvature of the amplitude:
 
 $$
-\frac{\left(\partial\theta_{\mathrm{pha}}/\partial t\right)^{2}}{c^{2}}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}-4\pi^{2}\nu_{m}^{2}=-\frac{\Box A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}} .
+\left(\partial\theta_{\mathrm{pha}}/\partial t\right)^{2}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}-4\pi^{2}\nu_{m}^{2}=-\frac{\Box A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}} .
 $$
 
 The same line in the action, $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$, costs one multiplication by $\frac{h^{2}}{4\pi^{2}}$ — the unit change of §1.6, applied to the phase — and gives
 
 $$
-\frac{\left(\partial S/\partial t\right)^{2}}{c^{2}}-\left\lvert\nabla S\right\rvert^{2}-m^{2}c^{2}=-\frac{h^{2}}{4\pi^{2}}\frac{\Box A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}} ,
+\left(\partial S/\partial t\right)^{2}-\left\lvert\nabla S\right\rvert^{2}-m^{2}=-\frac{h^{2}}{4\pi^{2}}\frac{\Box A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}} ,
 $$
 
 which is the exact relativistic Bohm equation: the classical mass shell with a source proportional to $\frac{h^{2}}{4\pi^{2}}$ and to the curvature of the amplitude. The $\frac{h^{2}}{4\pi^{2}}$ here is not bookkeeping: it is the dimension the source must carry, so that a curvature of a real amplitude becomes an inverse length squared. It is also where the smallness comes from: the ratio of this source to the mass-shell scale is $\varepsilon_{\mathrm{ad}}^{2}$, computed once in §6.2. The imaginary group says
 
 $$
-\frac{1}{c^{2}}\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)=0,
+\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)=0,
 $$
 
 the exact continuity equation for the density $A_{\mathrm{mhv}}^{2}$ on the current whose entries are $\partial\theta_{\mathrm{pha}}/\partial t$ and $\nabla\theta_{\mathrm{pha}}$.
@@ -323,7 +323,7 @@ The parent identity is exact, and its three brackets are of no definite relative
 
 Three substitutions fix that. They are the whole content of this section, and nothing else is done to the identity:
 
-1. **Scale the coordinates.** $\tau:=ct/L$ and $y:=\vec r/L$, so that the region of interest is of order one in the new variables. Each derivative then brings a factor $1/L$.
+1. **Scale the coordinates.** $\tau:=t/L$ and $y:=\vec r/L$, so that the region of interest is of order one in the new variables. Each derivative then brings a factor $1/L$.
 2. **Scale the phase.** $\theta:=\varepsilon_{\mathrm{ad}}\theta_{\mathrm{pha}}$, so that the phase's own derivatives are of order one. Each phase derivative brings a factor $1/\varepsilon_{\mathrm{ad}}$ on top of the $1/L$.
 3. **Multiply by $\lambda_{\Phi}^{2}/(4\pi^{2})$.** With $\varepsilon_{\mathrm{ad}} L=\frac{1}{2\pi\nu_{\Phi}}$ the length of one radian of the phase, the whole identity becomes dimensionless, and the mass term becomes $\mu^{2}=(\nu_{m}/\nu_{\Phi})^{2}$.
 
@@ -334,19 +334,19 @@ The two lengths $L$ and $\frac{\lambda_{\Phi}}{2\pi}$ are the only lengths in th
 ### 3.2 The Three Substitutions Written Out
 
 $$
-\tau:=\frac{c\,t}{L},\qquad y:=\frac{\vec r}{L},\qquad
+\tau:=\frac{t}{L},\qquad y:=\frac{\vec r}{L},\qquad
 \theta\left(\tau,y\right):=\varepsilon_{\mathrm{ad}}\,\theta_{\mathrm{pha}}\left(\vec r,t\right),\qquad
 \chi\left(\tau,y\right):=A_{\mathrm{mhv}}\left(\vec r,t\right),
 $$
 
 $$
-\frac{\partial}{\partial t}=\frac{c}{L}\frac{\partial}{\partial\tau},\qquad
+\frac{\partial}{\partial t}=\frac{1}{L}\frac{\partial}{\partial\tau},\qquad
 \nabla=\frac{1}{L}\nabla_{y},\qquad
-\frac{1}{c^{2}}\frac{\partial^{2}}{\partial t^{2}}=\frac{1}{L^{2}}\frac{\partial^{2}}{\partial\tau^{2}},\qquad
+\frac{\partial^{2}}{\partial t^{2}}=\frac{1}{L^{2}}\frac{\partial^{2}}{\partial\tau^{2}},\qquad
 \Delta=\frac{1}{L^{2}}\Delta_{y}.
 $$
 
-The amplitude is not rescaled, and that is the point of the second substitution. The phase and the amplitude are slow in different senses: $\theta_{\mathrm{pha}}$ is large with a steep gradient, whereas $A_{\mathrm{mhv}}$ is moderate with a shallow one. Writing $\theta_{\mathrm{pha}}=\theta/\varepsilon_{\mathrm{ad}}$ moves the steepness into the power of $\varepsilon_{\mathrm{ad}}$ and leaves $\theta$ of order one: $\partial\theta/\partial\tau=-\frac{\lambda_{\Phi}}{2\pi}\,\partial\theta_{\mathrm{pha}}/\partial t=-\nu_{t}^{\prime}/\nu_{\Phi}$ and $\nabla_{y}\theta=\frac{\lambda_{\Phi}}{2\pi}\nabla\theta_{\mathrm{pha}}=\vec\nu_{\Phi}/\nu_{\Phi}$, both of order one. The scaled derivatives of $\chi$ are $\partial\chi/\partial\tau=(L/c)\,\partial A_{\mathrm{mhv}}/\partial t$ and $\nabla_{y}\chi=L\nabla A_{\mathrm{mhv}}$, of order $\chi$ by the definition of $L$. Before scaling the two fields have first derivatives of order $1/\frac{\lambda_{\Phi}}{2\pi}$ and $1/L$; after scaling both are of order one, and the two lengths no longer appear in the display. That is the whole purpose of the substitution.
+The amplitude is not rescaled, and that is the point of the second substitution. The phase and the amplitude are slow in different senses: $\theta_{\mathrm{pha}}$ is large with a steep gradient, whereas $A_{\mathrm{mhv}}$ is moderate with a shallow one. Writing $\theta_{\mathrm{pha}}=\theta/\varepsilon_{\mathrm{ad}}$ moves the steepness into the power of $\varepsilon_{\mathrm{ad}}$ and leaves $\theta$ of order one: $\partial\theta/\partial\tau=-\frac{\lambda_{\Phi}}{2\pi}\,\partial\theta_{\mathrm{pha}}/\partial t=-\nu_{t}^{\prime}/\nu_{\Phi}$ and $\nabla_{y}\theta=\frac{\lambda_{\Phi}}{2\pi}\nabla\theta_{\mathrm{pha}}=\vec\nu_{\Phi}/\nu_{\Phi}$, both of order one. The scaled derivatives of $\chi$ are $\partial\chi/\partial\tau=L\,\partial A_{\mathrm{mhv}}/\partial t$ and $\nabla_{y}\chi=L\nabla A_{\mathrm{mhv}}$, of order $\chi$ by the definition of $L$. Before scaling the two fields have first derivatives of order $1/\frac{\lambda_{\Phi}}{2\pi}$ and $1/L$; after scaling both are of order one, and the two lengths no longer appear in the display. That is the whole purpose of the substitution.
 
 ### 3.3 The $\varepsilon_{\mathrm{ad}}$-Form
 
@@ -363,7 +363,7 @@ The count is one rule. Every bracket carries exactly two derivatives, and $\frac
 Term by term:
 
 $$
-\frac{\lambda_{\Phi}^{2}}{4\pi^{2}}\frac{1}{c^{2}}\left(\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)^{2}=\left(\frac{\partial\theta}{\partial\tau}\right)^{2},
+\frac{\lambda_{\Phi}^{2}}{4\pi^{2}}\left(\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)^{2}=\left(\frac{\partial\theta}{\partial\tau}\right)^{2},
 \qquad
 \frac{\lambda_{\Phi}^{2}}{4\pi^{2}}\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}=\left\lvert\nabla_{y}\theta\right\rvert^{2},
 \qquad
@@ -371,12 +371,12 @@ $$
 $$
 
 $$
-\frac{\lambda_{\Phi}^{2}}{4\pi^{2}}\left[\frac{1}{c^{2}A_{\mathrm{mhv}}}\frac{\partial^{2}A_{\mathrm{mhv}}}{\partial t^{2}}-\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}}\right]
+\frac{\lambda_{\Phi}^{2}}{4\pi^{2}}\left[\frac{1}{A_{\mathrm{mhv}}}\frac{\partial^{2}A_{\mathrm{mhv}}}{\partial t^{2}}-\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}}\right]
 =\varepsilon_{\mathrm{ad}}^{2}\left[\frac{1}{\chi}\frac{\partial^{2}\chi}{\partial\tau^{2}}-\frac{\Delta_{y}\chi}{\chi}\right],
 $$
 
 $$
-\frac{\lambda_{\Phi}^{2}}{4\pi^{2}}\frac{i}{A_{\mathrm{mhv}}^{2}}\left(\frac{1}{c^{2}}\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)\right)
+\frac{\lambda_{\Phi}^{2}}{4\pi^{2}}\frac{i}{A_{\mathrm{mhv}}^{2}}\left(\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)\right)
 =i\,\varepsilon_{\mathrm{ad}}\,\frac{1}{\chi^{2}}\left[\frac{\partial}{\partial\tau}\left(\chi^{2}\frac{\partial\theta}{\partial\tau}\right)-\nabla_{y}\cdot\left(\chi^{2}\nabla_{y}\theta\right)\right].
 $$
 
@@ -432,9 +432,9 @@ $$
 This is one equation for one unknown, $\theta_{0}$, and it is non-linear and first order. In the physical letters, with $\theta_{0}=\varepsilon_{\mathrm{ad}}\theta_{\mathrm{pha},0}$ and the scaling of §3.2 undone, it reads
 
 $$
-\frac{\left(\partial\theta_{\mathrm{pha},0}/\partial t\right)^{2}}{c^{2}}-\left\lvert\nabla\theta_{\mathrm{pha},0}\right\rvert^{2}=4\pi^{2}\nu_{m}^{2},
+\left(\partial\theta_{\mathrm{pha},0}/\partial t\right)^{2}-\left\lvert\nabla\theta_{\mathrm{pha},0}\right\rvert^{2}=4\pi^{2}\nu_{m}^{2},
 \qquad\text{equivalently}\qquad
-\frac{E^{2}}{c^{2}}-\left\lvert\vec p\right\rvert^{2}=m^{2}c^{2},
+E^{2}-\left\lvert\vec p\right\rvert^{2}=m^{2},
 $$
 
 with $E:=-\partial S_{0}/\partial t$ and $\vec p:=\nabla S_{0}$, $S_{0}=\frac{h}{2\pi}\theta_{\mathrm{pha},0}$. It is the mass shell, and therefore the Hamilton–Jacobi equation of a free relativistic particle. §4 reads everything out of it.
@@ -572,7 +572,7 @@ so the mass shell is the statement that the norm of the wave-number element is $
 The dispersion follows from the triangle:
 
 $$
-\gamma=\frac{1}{\sqrt{1-\beta^{2}}},\qquad E=\gamma mc^{2},\qquad
+\gamma=\frac{1}{\sqrt{1-\beta^{2}}},\qquad E=\gamma m,\qquad
 \left\lvert\vec p\right\rvert=\gamma m\left\lvert\vec v\right\rvert,\qquad
 \frac{\nu_{t}^{\prime}}{\nu_{\Phi}}=\frac{1}{\beta},\qquad \frac{\nu_{\Phi}}{\nu_{m}}=\gamma\beta .
 $$
@@ -583,19 +583,19 @@ The last ratio is the shape of the state, and it is the axis of every table in �
 
 Order zero is a Hamilton–Jacobi equation, so its characteristics are the rays. Two routes give the same velocity, and both are worth having.
 
-From the Hamiltonian. The mass shell $\left(\partial S/\partial t\right)^{2}/c^{2}-\lvert\nabla S\rvert^{2}=m^{2}c^{2}$ is the HJ equation of $H=c\sqrt{\lvert\vec p\rvert^{2}+m^{2}c^{2}}$, so
+From the Hamiltonian. The mass shell $\left(\partial S/\partial t\right)^{2}-\lvert\nabla S\rvert^{2}=m^{2}$ is the HJ equation of $H=\sqrt{\lvert\vec p\rvert^{2}+m^{2}}$, so
 
 $$
-\frac{d\vec r}{dt}=\frac{\partial H}{\partial\vec p}=\frac{c^{2}\vec p}{E},\qquad
+\frac{d\vec r}{dt}=\frac{\partial H}{\partial\vec p}=\frac{\vec p}{E},\qquad
 \frac{d\vec p}{dt}=-\nabla H=0
 $$
 
 for a free particle.
 
-From the characteristics, without a Hamiltonian. The characteristic system of $\left(\partial\theta_{0}/\partial\tau\right)^{2}-\lvert\nabla_{y}\theta_{0}\rvert^{2}=\mu^{2}$ is generated by $\mathcal{V}=\left(q_{\tau},-q_{y}\right)$ of §3.5, and the ratio of its components is the ratio of $c\,dt$ to $d\vec r$:
+From the characteristics, without a Hamiltonian. The characteristic system of $\left(\partial\theta_{0}/\partial\tau\right)^{2}-\lvert\nabla_{y}\theta_{0}\rvert^{2}=\mu^{2}$ is generated by $\mathcal{V}=\left(q_{\tau},-q_{y}\right)$ of §3.5, and the ratio of its components is the ratio of $dt$ to $d\vec r$:
 
 $$
-\frac{d\vec r}{dt}=\frac{-c\,q_{y}}{q_{\tau}}=\frac{c^{2}\nabla\theta_{\mathrm{pha}}}{-\partial\theta_{\mathrm{pha}}/\partial t}=\frac{c^{2}\vec p}{E}.
+\frac{d\vec r}{dt}=\frac{-q_{y}}{q_{\tau}}=\frac{\nabla\theta_{\mathrm{pha}}}{-\partial\theta_{\mathrm{pha}}/\partial t}=\frac{\vec p}{E}.
 $$
 
 Same answer, and this route needs nothing but the equation. That matters when a connection field is present and the Hamiltonian is not immediately available; §8 does the same computation with the potentials in.
@@ -610,13 +610,13 @@ The distinction is not bookkeeping. $\vec\pi$ is locally invariant and $\nabla S
 
 ### 4.5 The Second Truncation, on $\beta$
 
-The relativistic flow is $\vec v=c^{2}\vec\pi/\mathcal E$. The Newtonian flow is $\vec v=\vec\pi/m$. Passing between them is a truncation on $\beta$, and it is not the limit of this article.
+The relativistic flow is $\vec v=\vec\pi/\mathcal E$. The Newtonian flow is $\vec v=\vec\pi/m$. Passing between them is a truncation on $\beta$, and it is not the limit of this article.
 
 The two errors are exact and opposite in sign:
 
 $$
-\frac{c^{2}\vec\pi/\mathcal E}{\vec\pi/m}=\gamma,\qquad
-\frac{\left(\gamma-1\right)mc^{2}}{\left\lvert\vec\pi\right\rvert^{2}/2m}=\frac{2\left(\gamma-1\right)}{\gamma^{2}\beta^{2}}=\frac{2}{\gamma+1}.
+\frac{\vec\pi/\mathcal E}{\vec\pi/m}=\gamma,\qquad
+\frac{\left(\gamma-1\right)m}{\left\lvert\vec\pi\right\rvert^{2}/2m}=\frac{2\left(\gamma-1\right)}{\gamma^{2}\beta^{2}}=\frac{2}{\gamma+1}.
 $$
 
 The Newtonian velocity is too small by $\gamma$ and the Newtonian kinetic energy too large by $\left(\gamma+1\right)/2$. At $\beta=0.01$ these are $5.0\times10^{-5}$ and $2.5\times10^{-5}$: same order, opposite sign. That signature is what a truncated dispersion relation looks like. It differs in kind from the eikonal error, which is an operator and not a number; §6.4.
@@ -636,23 +636,23 @@ $$
 Undoing the scaling, and writing $\rho:=A_{\mathrm{mhv}}^{2}$,
 
 $$
-\frac{\partial}{\partial t}\left(\frac{\rho}{c^{2}}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)+\nabla\cdot\left(\rho\nabla\theta_{\mathrm{pha}}\right)=0
+\frac{\partial}{\partial t}\left(\rho\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)+\nabla\cdot\left(\rho\nabla\theta_{\mathrm{pha}}\right)=0
 \qquad\Longleftrightarrow\qquad
-\frac{\partial}{\partial t}\left(\frac{\rho\,E}{c^{2}}\right)+\nabla\cdot\left(\rho\,\vec p\right)=0 .
+\frac{\partial}{\partial t}\left(\rho\,E\right)+\nabla\cdot\left(\rho\,\vec p\right)=0 .
 $$
 
-This is a conservation law for a density $\rho$ carried by the current $\left(\rho E/c,\rho\vec p\right)$. It is linear in $\rho$ and first order in its derivatives, and its coefficients are built from the order-zero phase. So the phase must be solved first and the density transported afterwards: one-way coupling.
+This is a conservation law for a density $\rho$ carried by the current $\left(\rho E,\rho\vec p\right)$. It is linear in $\rho$ and first order in its derivatives, and its coefficients are built from the order-zero phase. So the phase must be solved first and the density transported afterwards: one-way coupling.
 
 The square, and not the amplitude, is what appears. Nothing was inserted: §2.5 multiplied by $A_{\mathrm{mhv}}^{2}$ and divided again, and what survived is the square. A first-order conservation law for a real field on a second-order equation always carries the square, and the derivation shows the mechanism rather than asserting the result.
 
 ### 5.2 The Density, the Current, and the Four-Velocity
 
-In the mechanical letters $\vec p=\gamma m\vec v$ and $E=\gamma mc^{2}$, so
+In the mechanical letters $\vec p=\gamma m\vec v$ and $E=\gamma m$, so
 
 $$
-j^{0}=\frac{\rho E}{c}=\rho\,\gamma mc,\qquad
+j^{0}=\rho E=\rho\,\gamma m,\qquad
 \vec j=\rho\,\vec p=\rho\,\gamma m\vec v,\qquad
-j_{{\imath}}=\rho\,m\,u_{{\imath}},\qquad u_{{\imath}}=\gamma\left(c,-\vec v\right),
+j_{{\imath}}=\rho\,m\,u_{{\imath}},\qquad u_{{\imath}}=\gamma\left(1,-\vec v\right),
 $$
 
 and the conservation law is $\frac{\partial}{\partial t}\left(\rho\gamma\right)+\nabla\cdot\left(\rho\gamma\vec v\right)=0$. The $\gamma$ is not decoration: it is what makes the current a four-vector. The integrated $j^{0}$ over a Cauchy surface is conserved, and it is the number of excitations in the region.
@@ -677,7 +677,7 @@ Multiplying by $ϙ$ gives $\frac{\partial}{\partial t}\left(ϙ\rho\gamma\right)+
 With the potentials in, the conserved current is built from the mechanical four-momentum:
 
 $$
-\frac{\partial}{\partial t}\left(\frac{\rho\,\mathcal E}{c^{2}}\right)+\nabla\cdot\left(\rho\,\vec\pi\right)=0,\qquad
+\frac{\partial}{\partial t}\left(\rho\,\mathcal E\right)+\nabla\cdot\left(\rho\,\vec\pi\right)=0,\qquad
 \mathcal E=E-ϙ\digamma_{\mathrm{pot}},\qquad \vec\pi=\nabla S-ϙ\vec A .
 $$
 
@@ -711,7 +711,7 @@ As a statement about orders: the left side begins at order zero and the right si
 
 ### 6.2 The Identification With the Quantum Potential
 
-Reduce to the non-relativistic case as in §7.5, with $S=-mc^{2}t+\sigma$. The phase equation becomes
+Reduce to the non-relativistic case as in §7.5, with $S=-mt+\sigma$. The phase equation becomes
 
 $$
 \partial\sigma/\partial t+\frac{\left\lvert\nabla\sigma\right\rvert^{2}}{2m}+Q=0,\qquad
@@ -803,12 +803,12 @@ The first is non-linear, first order, and determines one function. The second is
 In this article, from §4.1 and §5.1:
 
 $$
-\underbrace{\frac{\left(\partial\theta_{\mathrm{pha}}/\partial t\right)^{2}}{c^{2}}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}=4\pi^{2}\nu_{m}^{2}}_{\text{phase}},
+\underbrace{\left(\partial\theta_{\mathrm{pha}}/\partial t\right)^{2}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}=4\pi^{2}\nu_{m}^{2}}_{\text{phase}},
 \qquad
-\underbrace{\frac{1}{c^{2}}\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)=0}_{\text{amplitude}} .
+\underbrace{\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)=0}_{\text{amplitude}} .
 $$
 
-Same pair, in relativistic letters, with $\rho=A_{\mathrm{mhv}}^{2}$ and $\vec v=c^{2}\vec\pi/\mathcal E$ instead of $\nabla S/m$.
+Same pair, in relativistic letters, with $\rho=A_{\mathrm{mhv}}^{2}$ and $\vec v=\vec\pi/\mathcal E$ instead of $\nabla S/m$.
 
 ### 7.2 Where Each Equation Sits in the Slots
 
@@ -846,7 +846,7 @@ The practical consequence: the density statement is more robust than the phase s
 In the order the mathematics imposes:
 
 1. Solve the phase equation, $\left(\partial\theta_{0}/\partial\tau\right)^{2}-\lvert\nabla_{y}\theta_{0}\rvert^{2}=\mu^{2}$, on the region. It is a Hamilton–Jacobi equation, so it is solved by a complete integral, with as many constants as coordinates.
-2. Read the flow off the gradient of that solution, $\vec v=c^{2}\vec\pi/\mathcal E$. The flow is the characteristic field of step 1, so it is not new information.
+2. Read the flow off the gradient of that solution, $\vec v=\vec\pi/\mathcal E$. The flow is the characteristic field of step 1, so it is not new information.
 3. Transport $\rho=\chi^{2}$ along that flow with the transport equation. Because the equation is linear and first order, this is an integration along each ray, needing one function on the initial surface.
 
 Textbook eikonal methods are this list. The gain from deriving it is that the list is now a consequence of one identity, and the place where an approximation enters is a single term, named, with a known size.
@@ -860,30 +860,30 @@ The corpus's other limit article is non-relativistic, so the reduction should be
 The phase. Separate the rest energy,
 
 $$
-S=-mc^{2}t+\sigma,\qquad \theta_{\mathrm{pha}}=-2\pi\nu_{m}c\,t+\frac{2\pi \sigma}{h},
+S=-mt+\sigma,\qquad \theta_{\mathrm{pha}}=-2\pi\nu_{m}t+\frac{2\pi \sigma}{h},
 $$
 
-so that $\partial S/\partial t=-mc^{2}+\partial\sigma/\partial t$ and
+so that $\partial S/\partial t=-m+\partial\sigma/\partial t$ and
 
 $$
-\left(\partial S/\partial t\right)^{2}=m^{2}c^{4}-2mc^{2}\partial\sigma/\partial t+\left(\partial\sigma/\partial t\right)^{2}.
+\left(\partial S/\partial t\right)^{2}=m^{2}-2m\partial\sigma/\partial t+\left(\partial\sigma/\partial t\right)^{2}.
 $$
 
 The mass shell becomes
 
 $$
-m^{2}c^{2}-2m\,\partial\sigma/\partial t+\frac{\left(\partial\sigma/\partial t\right)^{2}}{c^{2}}-\left\lvert\nabla\sigma\right\rvert^{2}=m^{2}c^{2},
+m^{2}-2m\,\partial\sigma/\partial t+\left(\partial\sigma/\partial t\right)^{2}-\left\lvert\nabla\sigma\right\rvert^{2}=m^{2},
 $$
 
 that is
 
 $$
-\partial\sigma/\partial t+\frac{\left\lvert\nabla\sigma\right\rvert^{2}}{2m}=\frac{\left(\partial\sigma/\partial t\right)^{2}}{2mc^{2}} .
+\partial\sigma/\partial t+\frac{\left\lvert\nabla\sigma\right\rvert^{2}}{2m}=\frac{\left(\partial\sigma/\partial t\right)^{2}}{2m} .
 $$
 
-The right side is the correction. It is of relative order $\beta^{2}$: $\partial\sigma/\partial t\sim mv^{2}/2$, so the right side is $\sim mv^{4}/(8c^{2})$ against $\lvert\nabla\sigma\rvert^{2}/2m\sim mv^{2}/2$. Dropping it gives the corpus's phase equation, with $V$ absent because no connection field is coupled yet.
+The right side is the correction. It is of relative order $\beta^{2}$: $\partial\sigma/\partial t\sim mv^{2}/2$, so the right side is $\sim mv^{4}/8$ against $\lvert\nabla\sigma\rvert^{2}/2m\sim mv^{2}/2$. Dropping it gives the corpus's phase equation, with $V$ absent because no connection field is coupled yet.
 
-The amplitude. In the mechanical letters $\partial\theta_{\mathrm{pha}}/\partial t=-\frac{2\pi E}{h}$, $\nabla\theta_{\mathrm{pha}}=\frac{2\pi \vec p}{h}$, and at leading order in $\beta$, $E\simeq mc^{2}$ and $\vec p\simeq m\vec v$:
+The amplitude. In the mechanical letters $\partial\theta_{\mathrm{pha}}/\partial t=-\frac{2\pi E}{h}$, $\nabla\theta_{\mathrm{pha}}=\frac{2\pi \vec p}{h}$, and at leading order in $\beta$, $E\simeq m$ and $\vec p\simeq m\vec v$:
 
 $$
 \frac{\partial}{\partial t}\left(\rho\,m\right)+\nabla\cdot\left(\rho\,m\vec v\right)=0
@@ -921,38 +921,38 @@ The squared equation is then a statement about the norm of that symbol. Its lead
 $$
 \frac{2\pi i}{h}\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right),
 \qquad
-\tilde P_{\Phi}=i\frac{E}{c}e_{t}+\vec p,\qquad
-\tilde A_{\Phi}=i\frac{\digamma_{\mathrm{pot}}}{c}e_{t}-\vec A ,
+\tilde P_{\Phi}=iEe_{t}+\vec p,\qquad
+\tilde A_{\Phi}=i\digamma_{\mathrm{pot}}e_{t}-\vec A ,
 $$
 
-where $\tilde A_{\Phi}$ is written with the temporal entry $A_{t}=i\digamma_{\mathrm{pot}}/c$ and the space entries $-\vec A$ because the mechanical combination subtracts the potential. The norm of *Norm and Unitary Conventions* is $\langle\tilde Q\rangle_{\natural}=Q_{t}^{2}+Q_{x}^{2}+Q_{y}^{2}+Q_{z}^{2}$, with no signs, so a temporal coefficient that is imaginary contributes a negative square. That single fact is what puts the minus sign in front of the energy and produces the Minkowski signature from a Euclidean-looking sum.
+where $\tilde A_{\Phi}$ is written with the temporal entry $A_{t}=i\digamma_{\mathrm{pot}}$ and the space entries $-\vec A$ because the mechanical combination subtracts the potential. The norm of *Norm and Unitary Conventions* is $\langle\tilde Q\rangle_{\natural}=Q_{t}^{2}+Q_{x}^{2}+Q_{y}^{2}+Q_{z}^{2}$, with no signs, so a temporal coefficient that is imaginary contributes a negative square. That single fact is what puts the minus sign in front of the energy and produces the Minkowski signature from a Euclidean-looking sum.
 
 ### 8.2 The Coupled Phase Equation
 
-Compute the norm. From $\tilde P_{\Phi}-ϙ\tilde A_{\Phi}$, the temporal coefficient is $i\left(E/c-ϙ\digamma_{\mathrm{pot}}/c\right)=-i\,\Pi_{t}/c$ with $\Pi_{t}:=\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}$, and the space coefficients are $\pi_{j}:=\partial S/\partial r_{j}-ϙA_{j}$. So
+Compute the norm. From $\tilde P_{\Phi}-ϙ\tilde A_{\Phi}$, the temporal coefficient is $i\left(E-ϙ\digamma_{\mathrm{pot}}\right)=-i\,\Pi_{t}$ with $\Pi_{t}:=\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}$, and the space coefficients are $\pi_{j}:=\partial S/\partial r_{j}-ϙA_{j}$. So
 
 $$
 \left\langle\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right\rangle_{\natural}
-=-\frac{\Pi_{t}^{2}}{c^{2}}+\left\lvert\vec\pi\right\rvert^{2}
-=-\frac{1}{c^{2}}\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)^{2}+\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}.
+=-\Pi_{t}^{2}+\left\lvert\vec\pi\right\rvert^{2}
+=-\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)^{2}+\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}.
 $$
 
 The squared equation says that the norm of the symbol $i\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)\frac{1}{h}$ equals $\nu_{m}^{2}$. That symbol is a wave number: the $\frac{1}{h}$ is the conversion of §1.6 applied to momenta, and it is what lets a momentum be compared with $\nu_{m}$ at all. Multiplication by the central $i$ flips the sign of the norm, since every squared coefficient changes sign, so
 
 $$
 \left\langle\frac{i}{h}\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)\right\rangle_{\natural}
-=\frac{1}{h^{2}}\left[\frac{\Pi_{t}^{2}}{c^{2}}-\left\lvert\vec\pi\right\rvert^{2}\right]=\nu_{m}^{2}.
+=\frac{1}{h^{2}}\left[\Pi_{t}^{2}-\left\lvert\vec\pi\right\rvert^{2}\right]=\nu_{m}^{2}.
 $$
 
 This is the mass shell **in wave numbers**, and $h$ is in it for the honest reason: $\Pi_{t}$ and $\vec\pi$ are momenta and $\nu_{m}$ is a reciprocal length, so a unit has to be divided out before the two sides can be equal. Converting back to mechanical letters costs one multiplication by $h^{2}$, and it is done once here and not again:
 
 $$
-\boxed{\;\frac{\Pi_{t}^{2}}{c^{2}}-\left\lvert\vec\pi\right\rvert^{2}=m^{2}c^{2}\;}
+\boxed{\;\Pi_{t}^{2}-\left\lvert\vec\pi\right\rvert^{2}=m^{2}\;}
 $$
 
-The right side is $m^{2}c^{2}$ and not $h^{2}\nu_{m}^{2}$: the two are equal by the definition $\nu_{m}=\frac{m\,c}{h}$, so writing $h^{2}\nu_{m}^{2}$ would be a statement about units masquerading as a coefficient. The wave-number form is the one that carries information; the boxed form is the same equation in the units an experiment uses, and the change of units alters nothing but the letter on the right.
+The right side is $m^{2}$ and not $h^{2}\nu_{m}^{2}$: the two are equal by the definition $\nu_{m}=\frac{m}{h}$, so writing $h^{2}\nu_{m}^{2}$ would be a statement about units masquerading as a coefficient. The wave-number form is the one that carries information; the boxed form is the same equation in the units an experiment uses, and the change of units alters nothing but the letter on the right.
 
-Written out on the phase, and then on $\mathcal E$ and $\vec\pi$, the boxed equation is $\left(1/c^{2}\right)\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)^{2}-\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}=m^{2}c^{2}$ and $\mathcal E^{2}/c^{2}-\left\lvert\vec\pi\right\rvert^{2}=m^{2}c^{2}$, with
+Written out on the phase, and then on $\mathcal E$ and $\vec\pi$, the boxed equation is $\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)^{2}-\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}=m^{2}$ and $\mathcal E^{2}-\left\lvert\vec\pi\right\rvert^{2}=m^{2}$, with
 
 $$
 \Pi_{t}=\partial S/\partial t+ϙ\digamma_{\mathrm{pot}},\qquad \vec\pi=\nabla S-ϙ\vec A,\qquad \mathcal E:=-\Pi_{t}=E-ϙ\digamma_{\mathrm{pot}} .
@@ -960,9 +960,9 @@ $$
 
 This is the mass shell written on the mechanical rather than the canonical variables, and that is the content of the section: the canonical momentum is what the phase gives, the mechanical momentum is what the force acts on.
 
-The signs check in one line: $\Pi_{t}=-E+ϙ\digamma_{\mathrm{pot}}=-\mathcal E$, so $\vec v=-c^{2}\vec\pi/\Pi_{t}=c^{2}\vec\pi/\mathcal E$.
+The signs check in one line: $\Pi_{t}=-E+ϙ\digamma_{\mathrm{pot}}=-\mathcal E$, so $\vec v=-\vec\pi/\Pi_{t}=\vec\pi/\mathcal E$.
 
-The amplitude equation, coupled, is §5.4: $\frac{\partial}{\partial t}\left(\rho\mathcal E/c^{2}\right)+\nabla\cdot\left(\rho\vec\pi\right)=0$.
+The amplitude equation, coupled, is §5.4: $\frac{\partial}{\partial t}\left(\rho\mathcal E\right)+\nabla\cdot\left(\rho\vec\pi\right)=0$.
 
 ### 8.3 Local Invariance Forces the Pairing
 
@@ -982,15 +982,15 @@ The connection pairing is therefore fixed by the potential's four-vector structu
 Start from the coupled mass shell, which is the order-zero equation with the potentials in:
 
 $$
-\frac{\Pi_{t}^{2}}{c^{2}}-\sum_{j}\pi_{j}^{2}=m^{2}c^{2}.
+\Pi_{t}^{2}-\sum_{j}\pi_{j}^{2}=m^{2}.
 $$
 
 Step 1. Differentiate with respect to the coordinate $r_{i}$. The coefficients are constant, so
 
 $$
-\frac{2\Pi_{t}}{c^{2}}\partial\Pi_{t}/\partial r_{i}-2\sum_{j}\pi_{j}\partial\pi_{j}/\partial r_{i}=0
+2\Pi_{t}\partial\Pi_{t}/\partial r_{i}-2\sum_{j}\pi_{j}\partial\pi_{j}/\partial r_{i}=0
 \qquad\Longrightarrow\qquad
-\frac{\Pi_{t}}{c^{2}}\partial\Pi_{t}/\partial r_{i}=\sum_{j}\pi_{j}\partial\pi_{j}/\partial r_{i}.
+\Pi_{t}\partial\Pi_{t}/\partial r_{i}=\sum_{j}\pi_{j}\partial\pi_{j}/\partial r_{i}.
 $$
 
 Step 2. Write the two derivatives out: $\partial\Pi_{t}/\partial r_{i}=\partial^{2}S/\partial r_{i}\partial t+ϙ\partial\digamma_{\mathrm{pot}}/\partial r_{i}$ and $\partial\pi_{j}/\partial r_{i}=\partial^{2}S/\partial r_{i}\partial r_{j}-ϙ\partial A_{j}/\partial r_{i}$.
@@ -1014,21 +1014,21 @@ The equality of the mixed derivatives is the first cancellation: it removes the 
 Step 4. Substitute into step 1:
 
 $$
-\frac{\Pi_{t}}{c^{2}}\left(\partial\pi_{i}/\partial t+ϙ\partial A_{i}/\partial t+ϙ\partial\digamma_{\mathrm{pot}}/\partial r_{i}\right)
+\Pi_{t}\left(\partial\pi_{i}/\partial t+ϙ\partial A_{i}/\partial t+ϙ\partial\digamma_{\mathrm{pot}}/\partial r_{i}\right)
 =\sum_{j}\pi_{j}\partial\pi_{i}/\partial r_{j}+ϙ\sum_{j}\pi_{j}\left(\partial A_{i}/\partial r_{j}-\partial A_{j}/\partial r_{i}\right).
 $$
 
-Step 5. Use the flow. Since $\Pi_{t}=-\mathcal E=-\gamma mc^{2}$ and $\pi_{j}=\gamma mv_{j}$,
+Step 5. Use the flow. Since $\Pi_{t}=-\mathcal E=-\gamma m$ and $\pi_{j}=\gamma mv_{j}$,
 
 $$
-\frac{c^{2}}{\Pi_{t}}\pi_{j}=-v_{j}
+\frac{1}{\Pi_{t}}\pi_{j}=-v_{j}
 \qquad\Longrightarrow\qquad
-\sum_{j}\pi_{j}\partial\pi_{i}/\partial r_{j}=-\frac{\Pi_{t}}{c^{2}}\sum_{j}v_{j}\partial\pi_{i}/\partial r_{j}.
+\sum_{j}\pi_{j}\partial\pi_{i}/\partial r_{j}=-\Pi_{t}\sum_{j}v_{j}\partial\pi_{i}/\partial r_{j}.
 $$
 
 This is the second cancellation, and the only place where the velocity enters. Without it one has a relation among fields, not an equation of motion.
 
-Step 6. Divide by $\Pi_{t}/c^{2}$ and use the same flow relation in the last term:
+Step 6. Divide by $\Pi_{t}$ and use the same flow relation in the last term:
 
 $$
 \partial\pi_{i}/\partial t+ϙ\partial A_{i}/\partial t+ϙ\partial\digamma_{\mathrm{pot}}/\partial r_{i}
@@ -1125,11 +1125,11 @@ The mathematics alone does not settle the question, and the article does not pre
 
 ### 10.1 The Four Numbers
 
-For an electron at $\beta=0.01$, with $m=9.109\,383\,7015\times10^{-31}\ \mathrm{kg}$, $c=2.997\,924\,58\times10^{8}\ \mathrm{m\,s^{-1}}$ and $h=6.626\,070\,9.11\times10^{-14}\ \mathrm{eV\,s}$:
+For an electron at $\beta=0.01$, with $m=9.109\,383\,7015\times10^{-31}\ \mathrm{kg}$, $c=1$ and $h=6.626\,070\,9.11\times10^{-14}\ \mathrm{eV\,s}$:
 
 | number | definition | value | what it fixes |
 |---|---|---|---|
-| $\nu_{m}$ | $\frac{m\,c}{h}$ | $4.121\,484\times10^{11}\ \mathrm{m^{-1}}$ | the mass term, the range of the pair |
+| $\nu_{m}$ | $\frac{m}{h}$ | $4.121\,484\times10^{11}\ \mathrm{m^{-1}}$ | the mass term, the range of the pair |
 | $\lambda_{m}$ | $\frac{1}{\nu_{m}}$ | $2.426\,310\ \mathrm{pm}$ | the Compton wavelength, one turn of the rest-frame phase |
 | $\frac{\lambda_{m}}{2\pi}$ | $\frac{1}{2\pi\nu_{m}}$ | $386.159\ \mathrm{fm}$ | the one-particle length, the length of one radian |
 | $\nu_{\Phi}$ | $\gamma\beta\nu_{m}$ | $4.121\,691\times10^{9}\ \mathrm{m^{-1}}$ | the phase wave number of the ray |
@@ -1188,7 +1188,7 @@ The limit is true and empty there. The length of one radian of the phase, $\frac
 
 The identity of §2.5 was verified on a scalar reduction in one time and one space dimension, with $A_{\mathrm{mhv}}$ and $\theta_{\mathrm{pha}}$ arbitrary real functions. That is sufficient for the four-component statement, because every unit in the identity is $e_{t}$ and $\Box$ is central: the components separate and the scalar check applies to each.
 
-The $\varepsilon_{\mathrm{ad}}$-form of §3.3 was verified as an identity in the scaled variables, by applying $\partial/\partial t=(c/L)\partial/\partial\tau$ and $\nabla=(1/L)\nabla_{y}$ to $\theta_{\mathrm{pha}}=\theta/\varepsilon_{\mathrm{ad}}$ and $A_{\mathrm{mhv}}=\chi$.
+The $\varepsilon_{\mathrm{ad}}$-form of §3.3 was verified as an identity in the scaled variables, by applying $\partial/\partial t=(1/L)\partial/\partial\tau$ and $\nabla=(1/L)\nabla_{y}$ to $\theta_{\mathrm{pha}}=\theta/\varepsilon_{\mathrm{ad}}$ and $A_{\mathrm{mhv}}=\chi$.
 
 The order coefficients were verified by expanding both fields to $\varepsilon_{\mathrm{ad}}^{2}$ and collecting, with each derivative treated as an independent real variable at a point.
 
@@ -1197,12 +1197,12 @@ The Lorentz force was verified in two ways, and the distinction between them mat
 First, as an identity **conditional on the eikonal**:
 
 $$
-\frac{\Pi_{t}}{c^{2}}\partial\Pi_{t}/\partial r_{i}-\sum_{j}\pi_{j}\partial\pi_{j}/\partial r_{i}=\frac{\Pi_{t}}{c^{2}}\left[\frac{d\pi_{i}}{dt}-ϙ\left(\vec E+\vec v\times\vec B\right)_{i}\right]
+\Pi_{t}\partial\Pi_{t}/\partial r_{i}-\sum_{j}\pi_{j}\partial\pi_{j}/\partial r_{i}=\Pi_{t}\left[\frac{d\pi_{i}}{dt}-ϙ\left(\vec E+\vec v\times\vec B\right)_{i}\right]
 $$
 
-holds for arbitrary $S$, $\digamma_{\mathrm{pot}}$, $\vec A$ with $\vec v=-c^{2}\vec\pi/\Pi_{t}$, $E_{i}=-\partial\digamma_{\mathrm{pot}}/\partial r_{i}-\partial A_{i}/\partial t$ and $B_{k}=\sum_{l,m}\varepsilon_{klm}\partial A_{m}/\partial r_{l}$. The left side is half the gradient of the eikonal defect, so the display holds wherever that defect vanishes. It does *not* hold off shell, and no display in §8 claims that it does.
+holds for arbitrary $S$, $\digamma_{\mathrm{pot}}$, $\vec A$ with $\vec v=-\vec\pi/\Pi_{t}$, $E_{i}=-\partial\digamma_{\mathrm{pot}}/\partial r_{i}-\partial A_{i}/\partial t$ and $B_{k}=\sum_{l,m}\varepsilon_{klm}\partial A_{m}/\partial r_{l}$. The left side is half the gradient of the eikonal defect, so the display holds wherever that defect vanishes. It does *not* hold off shell, and no display in §8 claims that it does.
 
-Second, on two explicit on-shell families, after checking that the defect vanishes on each. One is a uniform magnetic field, $\vec B=B\vec u_z$, $\digamma_{\mathrm{pot}}=0$, $\vec A=Bx\,\vec u_y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=E^{2}/c^{2}-\left(p_{z}-ϙBx\right)^{2}-m^{2}c^{2}$. The other has both fields, $\digamma_{\mathrm{pot}}=-E_{0}x$, $\vec A=Bx\,\vec u_y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=\left(E+ϙE_{0}x\right)^{2}/c^{2}-\left(p_{z}-ϙBx\right)^{2}-m^{2}c^{2}$. On both, all three components of the force identity vanish identically in $x$ once the derivative of $\sigma$ is substituted.
+Second, on two explicit on-shell families, after checking that the defect vanishes on each. One is a uniform magnetic field, $\vec B=B\vec u_z$, $\digamma_{\mathrm{pot}}=0$, $\vec A=Bx\,\vec u_y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=E^{2}-\left(p_{z}-ϙBx\right)^{2}-m^{2}$. The other has both fields, $\digamma_{\mathrm{pot}}=-E_{0}x$, $\vec A=Bx\,\vec u_y$, $S=-Et+p_{z}z+\sigma\left(x\right)$ with $\sigma^{\prime\,2}=\left(E+ϙE_{0}x\right)^{2}-\left(p_{z}-ϙBx\right)^{2}-m^{2}$. On both, all three components of the force identity vanish identically in $x$ once the derivative of $\sigma$ is substituted.
 
 **Why the conditional form is the honest one.** A reader who evaluates the force identity at a random point of momentum space, without imposing the eikonal there, finds a nonzero residual and has tested nothing: the defect is not zero at that point, so the hypothesis is absent and the identity has no claim to make.
 
@@ -1213,14 +1213,14 @@ Numbers use thirty-digit arithmetic.
 | # | claim | method | residual |
 |---|---|---|---|
 | 1 | the parent identity equals $-\left(\Box\tilde{Ξ}_{\mathrm{sp}}/\tilde{Ξ}_{\mathrm{sp}}-4\pi^{2}\nu_{m}^{2}\right)$ | symbolic, arbitrary real $\theta_{\mathrm{pha}}$ and $A_{\mathrm{mhv}}$ | $0$ |
-| 2 | the third bracket is $\left(1/A_{\mathrm{mhv}}^{2}\right)\frac{1}{c^{2}}\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)$ | product rule, no assumption | $0$ |
+| 2 | the third bracket is $\left(1/A_{\mathrm{mhv}}^{2}\right)\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)$ | product rule, no assumption | $0$ |
 | 3 | the real group equals $-\frac{h^{2}}{4\pi^{2}}\Box A_{\mathrm{mhv}}/A_{\mathrm{mhv}}$ after $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}$ | substitution, term by term | $0$ |
 | 4 | the $\varepsilon_{\mathrm{ad}}$-form of §3.3 | chain rule with $\theta_{\mathrm{pha}}=\theta/\varepsilon_{\mathrm{ad}}$, $A_{\mathrm{mhv}}=\chi$ | $0$ |
 | 5 | order $\varepsilon_{\mathrm{ad}}^{0}$ coefficient is $-\left[\left(\partial\theta_{0}/\partial\tau\right)^{2}-\lvert\nabla_{y}\theta_{0}\rvert^{2}-\mu^{2}\right]$ | series in $\varepsilon_{\mathrm{ad}}$ | $0$ |
 | 6 | order $\varepsilon_{\mathrm{ad}}^{1}$ real coefficient is $-2\,\mathcal{V}\!\cdot\!\partial\theta_{1}$ | series in $\varepsilon_{\mathrm{ad}}$ | $0$ |
 | 7 | order $\varepsilon_{\mathrm{ad}}^{1}$ imaginary coefficient is $C_{0}$ | series in $\varepsilon_{\mathrm{ad}}$ | $0$ |
 | 8 | order $\varepsilon_{\mathrm{ad}}^{2}$ real coefficient is $A_{2}+B_{0}$ | series in $\varepsilon_{\mathrm{ad}}$ | $0$ |
-| 9 | $\tilde\nabla^{\natural}\tilde\nabla=-\partial^{2}/\partial t^{2}/c^{2}+\Delta$ | symbolic, four arbitrary functions | $0$ |
+| 9 | $\tilde\nabla^{\natural}\tilde\nabla=-\partial^{2}/\partial t^{2}+\Delta$ | symbolic, four arbitrary functions | $0$ |
 | 10 | the Lorentz identity of §11.1, conditional on the eikonal | symbolic, three components, arbitrary $S$, $\digamma_{\mathrm{pot}}$, $\vec A$ | $0,0,0$ |
 | 11 | $\left(\Pi_{t},\vec\pi\right)$ is locally invariant | one representative function, direct substitution | $0$ |
 | 12 | $2\left(\gamma-1\right)/\left(\gamma^{2}\beta^{2}\right)=2/\left(\gamma+1\right)$ | algebra, thirty digits | $0$ |
@@ -1241,13 +1241,13 @@ The spin statement of §9.1 was not derived here; it is an argument from the cen
 
 **One parameter.** $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)=\frac{h}{2\pi pL}$, the length of one radian of the phase over the amplitude's length. The non-quantum limit is $\varepsilon_{\mathrm{ad}}\to0$, that is $L\gg\frac{\lambda_{\Phi}}{2\pi}$. The regime $\varepsilon_{\mathrm{ad}}\gg1$ is the opposite one, where the amplitude varies faster than the phase and no ray picture exists, §1.4.
 
-**Three orders.** Order $\varepsilon_{\mathrm{ad}}^{0}$ is the mass shell, which is the right triangle $\nu_{t}^{\prime\,2}=\nu_{\Phi}^{2}+\nu_{m}^{2}$ and the Hamilton–Jacobi equation of $H=c\sqrt{\lvert\vec p\rvert^{2}+m^{2}c^{2}}$. Order $\varepsilon_{\mathrm{ad}}^{1}$ carries two statements: the sub-leading phase is frozen along the rays, and the density obeys the transport equation. Order $\varepsilon_{\mathrm{ad}}^{2}$ is the quantum potential, which drives the first phase correction.
+**Three orders.** Order $\varepsilon_{\mathrm{ad}}^{0}$ is the mass shell, which is the right triangle $\nu_{t}^{\prime\,2}=\nu_{\Phi}^{2}+\nu_{m}^{2}$ and the Hamilton–Jacobi equation of $H=\sqrt{\lvert\vec p\rvert^{2}+m^{2}}$. Order $\varepsilon_{\mathrm{ad}}^{1}$ carries two statements: the sub-leading phase is frozen along the rays, and the density obeys the transport equation. Order $\varepsilon_{\mathrm{ad}}^{2}$ is the quantum potential, which drives the first phase correction.
 
 **Two slots.** The phase lives in the real slot and the density in the imaginary slot, and the split is arithmetic: a real number and a purely imaginary number cannot cancel each other. That is why one identity carries both equations of the limit, and why no averaging or representative choice is needed to separate them.
 
 **One truncation.** Only the real slot is truncated, and only at one place: the source is set to zero to obtain the mass shell. The remainder is $\varepsilon_{\mathrm{ad}}^{2}$ times the curvature ratio of the amplitude, which is $\varepsilon_{\mathrm{ad}}^{2}/2$ in radians of phase error accumulated over the region.
 
-**What is delivered.** The mass shell; $E=-\partial S/\partial t$ and $\vec p=\nabla S$; the flow $\vec v=c^{2}\vec\pi/\mathcal E$; the Lorentz force $\frac{d\vec\pi}{dt}=ϙ\left(\vec E+\vec v\times\vec B\right)$ from two named cancellations; the transport equation $\frac{\partial}{\partial t}\left(\rho\gamma\right)+\nabla\cdot\left(\rho\gamma\vec v\right)=0$; an amplitude $\propto1/\sqrt{\gamma v}$; and the quantum potential as the measure of the limit's own failure.
+**What is delivered.** The mass shell; $E=-\partial S/\partial t$ and $\vec p=\nabla S$; the flow $\vec v=\vec\pi/\mathcal E$; the Lorentz force $\frac{d\vec\pi}{dt}=ϙ\left(\vec E+\vec v\times\vec B\right)$ from two named cancellations; the transport equation $\frac{\partial}{\partial t}\left(\rho\gamma\right)+\nabla\cdot\left(\rho\gamma\vec v\right)=0$; an amplitude $\propto1/\sqrt{\gamma v}$; and the quantum potential as the measure of the limit's own failure.
 
 **What is not delivered.** Spin, chirality, $g=2$, the sign of the energy, the curvature coupling, the value of the charge, and a state. The first four are lost when the chiral pair is squared; the last is lost by the limit itself.
 
@@ -1260,31 +1260,31 @@ The spin statement of §9.1 was not derived here; it is an argument from the cen
 | $A_{\mathrm{mhv}}$ | the amplitude, real, positive, central | that of $\tilde{Ξ}_{\mathrm{sp}}$ | §1.1 |
 | $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}$ | the phase in radians | none | §1.1 |
 | $\xi$ | the spinor, an element taken locally constant | that of $\tilde{Ξ}_{\mathrm{sp}}$ | §1.1 |
-| $\nu_{m}=\frac{m\,c}{h}$ | the mass wave number | $\mathrm{L}^{-1}$ | §1.2 |
-| $\nu_{t}^{\prime}=\frac{E}{h\,c}$ | the temporal wave number | $\mathrm{L}^{-1}$ | §1.2 |
+| $\nu_{m}=\frac{m}{h}$ | the mass wave number | $\mathrm{L}^{-1}$ | §1.2 |
+| $\nu_{t}^{\prime}=\frac{E}{h}$ | the temporal wave number | $\mathrm{L}^{-1}$ | §1.2 |
 | $\vec\nu_{\Phi}=\frac{\vec p}{h}$, $\nu_{\Phi}$ | the momentum wave number and its modulus | $\mathrm{L}^{-1}$ | §1.2 |
 | $\mu=\nu_{m}/\nu_{\Phi}=1/(\gamma\beta)$ | the shape of the state | none | §1.2 |
-| $\beta$, $\gamma$ | speed over $c$, and its boost factor | none | §1.2 |
+| $\beta$, $\gamma$ | the speed, and its boost factor | none | §1.2 |
 | $\lambda_{\Phi}=\frac{1}{\nu_{\Phi}}$, $\lambda_{m}=\frac{1}{\nu_{m}}$ | the two wavelengths | $\mathrm{L}$ | §1.3 |
 | $\frac{\lambda_{\Phi}}{2\pi}$, $\frac{\lambda_{m}}{2\pi}$ | the length of one radian of the phase and of the mass | $\mathrm{L}$ | §1.3 |
 | $L$ | the amplitude's length, from the state | $\mathrm{L}$ | §1.3 |
 | $\varepsilon_{\mathrm{ad}}=\frac{\lambda_{\Phi}}{2\pi L}=1/(2\pi\nu_{\Phi}L)$ | the parameter of the limit | none | §1.3 |
-| $\tau=ct/L$, $y=\vec r/L$ | the scaled coordinates | none | §3.2 |
+| $\tau=t/L$, $y=\vec r/L$ | the scaled coordinates | none | §3.2 |
 | $\theta=\varepsilon_{\mathrm{ad}}\theta_{\mathrm{pha}}$, $\chi=A_{\mathrm{mhv}}$ | the scaled phase and the scaled amplitude | none | §3.2 |
 | $\theta_{n}$, $\chi_{n}$ | the coefficients of the expansion | none | §3.5 |
 | $\mathcal{V}=\left(q_{\tau},-q_{y}\right)$ | the characteristic direction of order zero | none | §3.5 |
 | $\mathcal{V}\!\cdot\!\partial$ | the derivative along a ray | none | §3.5 |
-| $\Box=-\partial^{2}/\partial t^{2}/c^{2}+\Delta$; $\Box_{y}=-\partial^{2}/\partial\tau^{2}+\Delta_{y}$ | the d'Alembertians, physical and scaled | $\mathrm{L}^{-2}$, none | §1.5, §3.8 |
+| $\Box=-\partial^{2}/\partial t^{2}+\Delta$; $\Box_{y}=-\partial^{2}/\partial\tau^{2}+\Delta_{y}$ | the d'Alembertians, physical and scaled | $\mathrm{L}^{-2}$, none | §1.5, §3.8 |
 | $\tilde\nabla_{\mathrm{gco},{\imath}}$ | the locally covariant derivative | $\mathrm{L}^{-1}$ | §1.6 |
 | $ϙ$ | the charge of the field acted on | $\mathrm{Q}$ | §1.6 |
-| $A_{t}=i\digamma_{\mathrm{pot}}/c$, $\vec A$ | the connection entries | — | §1.6 |
+| $A_{t}=i\digamma_{\mathrm{pot}}$, $\vec A$ | the connection entries | — | §1.6 |
 | $E=-\partial S/\partial t$, $\vec p=\nabla S$ | the canonical energy and momentum | — | §4.2 |
 | $\tilde\Upsilon_{\Phi}=i\nu_{t}^{\prime}e_{t}+\vec\nu_{\Phi}$ | the wave-number element | $\mathrm{L}^{-1}$ | §4.2 |
 | $\Pi_{t}=\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}$ | the canonical temporal entry | — | §8.2 |
 | $\vec\pi=\nabla S-ϙ\vec A$ | the mechanical momentum | — | §8.2 |
 | $\mathcal E=-\Pi_{t}=E-ϙ\digamma_{\mathrm{pot}}$ | the kinetic energy | — | §8.2 |
 | $\rho=A_{\mathrm{mhv}}^{2}=\chi^{2}$ | the density | — | §5.1 |
-| $u_{{\imath}}=\gamma\left(c,-\vec v\right)$ | the four-velocity, all indices low | — | §5.2 |
+| $u_{{\imath}}=\gamma\left(1,-\vec v\right)$ | the four-velocity, all indices low | — | §5.2 |
 | $Q=-\frac{h^{2}}{4\pi^{2}}\Delta A_{\mathrm{mhv}}/(2m\,A_{\mathrm{mhv}})$ | the quantum potential | — | §6.2 |
 | $B_{0}=-\Box_{y}\chi_{0}/\chi_{0}$ | the source at order $\varepsilon_{\mathrm{ad}}^{2}$ | none | §3.8 |
 

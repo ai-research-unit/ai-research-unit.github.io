@@ -151,14 +151,14 @@ $$
 \mathcal{D}:\ \tilde X\longmapsto-\frac{\partial\tilde X}{\partial r'_t}\vec e_x-\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial\tilde X}{\partial R_{\imath}}\vec e_y .
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 The time term carries $e_t$ on the left, and $e_t$ is the unit, so that term is a single right multiplication by $\vec e_x$; each spatial term carries $\vec e_{\imath}$ on the left and $\vec e_y$ on the right, so the spatial part is genuinely two-sided and is the multiplication by no single element. Both elements stand in position in the display, and the operator is never written as a product of two one-sided symbols: a single glyph for the pair of one-sided factors would hide exactly the information the computation below uses. On a plane wave the same operator has the symbol
 
 $$
-\mathcal{D}_p:\ \tilde X\longmapsto i\frac{E_{\vec p}}{c}\,\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}}  p_{\imath}\,\vec e_{\imath}\tilde X\vec e_y,
+\mathcal{D}_p:\ \tilde X\longmapsto iE_{\vec p}\,\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}}  p_{\imath}\,\vec e_{\imath}\tilde X\vec e_y,
 \qquad
-\mathcal{D}_p^2=p_0^2-|\vec p|^2=m^{2}\,c^{2},
+\mathcal{D}_p^2=p_0^2-|\vec p|^2=m^{2},
 $$
 
 because $\exp(-2\pi i(p\cdot x))$ gives $-4\pi^{2} iE_{\vec p}$ to the time derivative and $+2\pi ip_{\imath}$ to the spatial ones. The letter belongs to the two-sided contraction and is not a pair glyph. The pair of *Operator and Calculus Conventions*, §*The Two First-Order Equations and Their Symbol*, is the two lines of the opening display, one gradient per part; the coordinate form above is those two lines carried on one element, where each line occupies one of the two slots, and its square is $\Box_\Phi$. The square is scalar: the cross terms cancel because left and right multiplications commute, the time term contributes $-\partial^2/\partial {r'_t}^2$, and the spatial terms contribute $+\Delta_\Phi$ because $\vec e_y^2=-e_t$ and $\vec e_{\imath}\vec e_l+\vec e_l\vec e_{\imath}=-2\delta_{\imath l}e_t$. Verified on the symbol at random momenta, with $N=-p_0^{2}+|\vec p|^{2}$: $\mathcal{D}_p^2+NI$ to $2.7\times10^{-15}$.
@@ -166,8 +166,8 @@ because $\exp(-2\pi i(p\cdot x))$ gives $-4\pi^{2} iE_{\vec p}$ to the time deri
 The parents' spin sums are the two completeness identities
 
 $$
-\sum_{r=1}^{2}\tilde{Ξ}_{+}^{(r)}\,\mathrm{Sc}\big(\tilde{Ξ}_{+}^{(r)*}\tilde{Ξ}\big)=(\mathcal{D}_p+mc)\big(\tilde{Ξ}\,i\vec e_x\big),\qquad
-\sum_{r=1}^{2}\tilde{Ξ}_{-}^{(r)}\,\mathrm{Sc}\big(\tilde{Ξ}_{-}^{(r)*}\tilde{Ξ}\big)=(\mathcal{D}_p-mc)\big(\tilde{Ξ}\,i\vec e_x\big)
+\sum_{r=1}^{2}\tilde{Ξ}_{+}^{(r)}\,\mathrm{Sc}\big(\tilde{Ξ}_{+}^{(r)*}\tilde{Ξ}\big)=(\mathcal{D}_p+m)\big(\tilde{Ξ}\,i\vec e_x\big),\qquad
+\sum_{r=1}^{2}\tilde{Ξ}_{-}^{(r)}\,\mathrm{Sc}\big(\tilde{Ξ}_{-}^{(r)*}\tilde{Ξ}\big)=(\mathcal{D}_p-m)\big(\tilde{Ξ}\,i\vec e_x\big)
 $$
 
 for every $\tilde{Ξ}\in\mathbb{B}$. The right multiplication by $i\vec e_x$ is the factor that the Dirac adjoint carries, moved onto the argument: $\bar{\tilde{Ξ}}X=\mathrm{Sc}(\tilde{Ξ}^*iX\vec e_x)$, and here it multiplies the test element, not the field, so the identity stays an identity of operators on one element. The identities are operator statements and not statements about solutions, and the second carries the opposite mass sign because the negative-frequency branch has the covariant norm $-2m$. Verified with the parent's covariant normalizations $\langle\tilde{Ξ}_{\pm}^{(r)},\tilde{Ξ}_{\pm}^{(s)}\rangle_{\mathrm D}=\pm2m\delta_{rs}$ at random momenta: the norms to $1.8\times10^{-15}$ and the two identities to $2.1\times10^{-14}$.
@@ -189,7 +189,7 @@ $$
 =2\cos\theta_{\mathrm{pwp}}\,\mathcal{D}_p\big(\tilde{Ξ}\,i\vec e_x\big)+2im\sin\theta_{\mathrm{pwp}}\,\big(\tilde{Ξ}\,i\vec e_x\big).
 $$
 
-The time part of $\mathcal{D}_p$ gives $i\frac{E_{\vec p}}{c}(\tilde{Ξ} i\vec e_x)\vec e_x=\frac{E_{\vec p}}{c}\tilde{Ξ}$, because $i\vec e_x\,i\vec e_x=i^2\vec e_x^2=e_t$; it is even in $\vec p$, and so is $\cos\theta_{\mathrm{pwp}}$. The spatial part $-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}(\tilde{Ξ} i\vec e_x)\vec e_y$ and the mass term $2im\sin\theta_{\mathrm{pwp}}(\tilde{Ξ} i\vec e_x)$ are odd, because $\sin\theta_{\mathrm{pwp}}$ and $p_{\imath}$ are. The odd terms vanish under symmetric integration. Division by $2E_{\vec p}$ leaves $\cos\theta_{\mathrm{pwp}}$ times the identity on the test element, which integrates to $\delta^{(3)}(\vec r_{12})$, so the equal-time relation is the component statement
+The time part of $\mathcal{D}_p$ gives $iE_{\vec p}(\tilde{Ξ} i\vec e_x)\vec e_x=E_{\vec p}\tilde{Ξ}$, because $i\vec e_x\,i\vec e_x=i^2\vec e_x^2=e_t$; it is even in $\vec p$, and so is $\cos\theta_{\mathrm{pwp}}$. The spatial part $-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}(\tilde{Ξ} i\vec e_x)\vec e_y$ and the mass term $2im\sin\theta_{\mathrm{pwp}}(\tilde{Ξ} i\vec e_x)$ are odd, because $\sin\theta_{\mathrm{pwp}}$ and $p_{\imath}$ are. The odd terms vanish under symmetric integration. Division by $2E_{\vec p}$ leaves $\cos\theta_{\mathrm{pwp}}$ times the identity on the test element, which integrates to $\delta^{(3)}(\vec r_{12})$, so the equal-time relation is the component statement
 
 $$
 \boxed{\;\{\tilde{Ξ}_{\mathrm{fop},\imath}(X,r'_t),\tilde{Ξ}_{\mathrm{fop},\jmath}^{\dagger}(Y,r'_t)\}=\delta_{\imath\jmath}\,\delta^{(3)}(\vec r_{12})\;},
@@ -330,7 +330,7 @@ What the framework establishes is that the two pairings which survive the theore
 | $\{\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}\}=e_t$, $[\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}]=i\vec e_z$ | Fermionic mode relation; failure of the bosonic relation |
 | $\tilde\nabla_\Phi$, $(\tilde\nabla_\Phi)^{\natural}$, $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ | Corpus gradient, its quaternion conjugate and the d'Alembertian (*Operator and Calculus Conventions*, §*The Gradient*) |
 | $\mathcal{D}\tilde X=-\partial\tilde X/\partial r'_t\,\vec e_x-\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial\tilde X/\partial R_{\imath}\,\vec e_y$ | The two lines carried on one element (coordinate form); the time term is a single right multiplication, the spatial terms two-sided; $\mathcal{D}^2=\Box_\Phi$ |
-| $\mathcal{D}_p\tilde X=i\frac{E_{\vec p}}{c}\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde X\vec e_y$ | Symbol of the same operator on a plane wave; $\mathcal{D}_p^2=p_0^2-\lvert\vec p\rvert^2=m^{2}c^{2}$ |
+| $\mathcal{D}_p\tilde X=iE_{\vec p}\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde X\vec e_y$ | Symbol of the same operator on a plane wave; $\mathcal{D}_p^2=p_0^2-\lvert\vec p\rvert^2=m^{2}$ |
 | $\nabla_{\imath}=\partial/\partial r_{12,k}$ | Gradient with respect to the spatial separation |
 | $\tilde{Ξ}_{\mathrm{fop}}$, $\bar{\tilde{Ξ}}_{\mathrm{fop}}=\tilde{Ξ}_{\mathrm{fop}}^{\dagger}i\vec e_x$ | Quantized element-valued Dirac field and its Dirac adjoint, $\bar{\tilde{Ξ}}X=\mathrm{Sc}(\tilde{Ξ}^*iX\vec e_x)$ |
 | $a_{\mathrm{fop},r}(\vec p),b_{\mathrm{fop},r}^{\dagger}(\vec p)$ | Annihilation and antiparticle creation operators |

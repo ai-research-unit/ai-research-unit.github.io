@@ -47,10 +47,10 @@ $$
 
 The scalar part is written because the two orderings of the quaternionic product differ by a commutator whose scalar part vanishes, so the scalar part of the marginal is ordering-independent even where the element itself is not; the current is a real vector and it is read from the scalar part.
 
-Temporal slot. With $E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$ and $\gamma=E/(mc^{2})$ the boost factor, the temporal slot of the current is imaginary ($v_{\Phi,t}=ic\gamma$), so
+Temporal slot. With $E=-\partial S_{\tilde\Xi}/\partial r'_t$ and $\gamma=E/m$ the boost factor, the temporal slot of the current is imaginary ($v_{\Phi,t}=i\gamma$), so
 
 $$
-\int d^{3}p\;\frac{E}{c}\tilde W_\Xi=\frac{E}{c}\rho_{\mathrm{num}}=-i\,m\,J_{\Phi,t},\qquad \int d^{3}p\;\Bigl(\frac{E}{c},\vec p\Bigr)\tilde W_\Xi=m\bigl(-iJ_{\Phi,t},\vec j\bigr),
+\int d^{3}p\;E\tilde W_\Xi=E\rho_{\mathrm{num}}=-i\,m\,J_{\Phi,t},\qquad \int d^{3}p\;\Bigl(E,\vec p\Bigr)\tilde W_\Xi=m\bigl(-iJ_{\Phi,t},\vec j\bigr),
 $$
 
 the four-current with the $i$ where the letters put it: the spatial moment is the current density times the mass, the temporal moment the same quantity with the temporal slot's $i$ restored.
@@ -97,13 +97,13 @@ $$
 \mathrm{Var}(p)=\frac{1}{16\pi^{2}\sigma^{2}}=\frac{1}{4\pi^{2}}\frac{1}{4\sigma^{2}},\qquad Q_{\mathrm{qnt}}(r_0)=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}\bigg|_{r_0}=\frac{1}{16\pi^{2}m\sigma^{2}}=\frac{\mathrm{Var}(p)}{m},
 $$
 
-at the packet's centre, the same quantum potential that modifies the shell, $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$: the fluid's momentum is the mean of a distribution of non-zero width, and how far the mean sits off the classical shell is set by that width. The dimension clause: the display is one-dimensional; in three dimensions the Laplacian contributes one term per direction, the ratio at the centre is $-3/(2\sigma^{2})$, and the identity reads $Q_{\mathrm{qnt}}(r_0)=\mathrm{Var}_{\mathrm{tr}}(p)/m$ with $\mathrm{Var}_{\mathrm{tr}}$ the trace of the momentum covariance — per component there is exactly a factor of three and no other. The identity is exact for the Gaussian only: for a general state the relation involves the density's third derivatives, and the Gaussian is the family in which they vanish; the article states the Gaussian identity and does not generalise it.
+at the packet's centre, the same quantum potential that modifies the shell, $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$: the fluid's momentum is the mean of a distribution of non-zero width, and how far the mean sits off the classical shell is set by that width. The dimension clause: the display is one-dimensional; in three dimensions the Laplacian contributes one term per direction, the ratio at the centre is $-3/(2\sigma^{2})$, and the identity reads $Q_{\mathrm{qnt}}(r_0)=\mathrm{Var}_{\mathrm{tr}}(p)/m$ with $\mathrm{Var}_{\mathrm{tr}}$ the trace of the momentum covariance — per component there is exactly a factor of three and no other. The identity is exact for the Gaussian only: for a general state the relation involves the density's third derivatives, and the Gaussian is the family in which they vanish; the article states the Gaussian identity and does not generalise it.
 
 ### 6. Negativity forbids an exact equation of state
 
 The Wigner element of a non-Gaussian pure state is negative somewhere, and that is the precise sense in which the fluid picture is incomplete. By Hudson's theorem a pure state has a non-negative Wigner function if and only if it is Gaussian, a mixed state if and only if it is a mixture of Gaussians; the oscillator ground state is as positive as a distribution can be, and a superposition of two levels is not. A phase-space density is non-negative by definition; the Wigner element is not; so the fluid description is a projection of the Wigner description onto its first moments, and the projected-out part is not zero — the consequence is that no equation of state can be exact.
 
-The numerical checks, with positions in units of $1/\nu_m$, momenta in units of $mc$, $\sigma=0.5$, $x_0=0.3$, $p_0=1.7$, on a grid of $241$ positions, $301$ momenta and $2001$ relative coordinates spanning $\lvert s\rvert\le10$:
+The numerical checks, with positions in units of $1/\nu_m$, momenta in units of $m$, $\sigma=0.5$, $x_0=0.3$, $p_0=1.7$, on a grid of $241$ positions, $301$ momenta and $2001$ relative coordinates spanning $\lvert s\rvert\le10$:
 
 | quantity | value |
 |---|---|

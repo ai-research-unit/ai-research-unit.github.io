@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-The non-relativistic limit of *The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form* truncates one element by a ratio of its own coefficients. The element is $\tilde V_{\Phi}=\gamma\left(ic\,e_{t}+\vec v\right)$ and the ratio is $\beta=\lvert\vec v\rvert$. The parameter, the error and the smallness are all internal to the element.
+The non-relativistic limit of *The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form* truncates one element by a ratio of its own coefficients. The element is $\tilde V_{\Phi}=\gamma\left(i\,e_{t}+\vec v\right)$ and the ratio is $\beta=\lvert\vec v\rvert$. The parameter, the error and the smallness are all internal to the element.
 
 Can a second limit of the same kind remove the quantum? The answer has two halves.
 
@@ -17,7 +17,7 @@ What that removes is a partition, not a wave. *The Quantum–Classical Divide in
 
 On the algebra, no. The algebra carries no action constant. It carries $\nu_m$, which is $2\pi\nu_m$. A limit at fixed mass is a limit on $1/\nu_m$, which deepens the mass term instead of removing it.
 
-The conventions are those of the companions: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, sectors $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, wave-number biquaternion $\tilde\Upsilon_{\Phi}=i\nu_t^{\prime}e_{t}+\vec\nu_{\Phi}$, where $\nu_t^{\prime}=\frac{E}{c}$, $\vec\nu_{\Phi}=\vec p$ and $-\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=\nu_m^{2}$, the three numbers of *The Three Wavenumbers of a Particle*. Throughout, $\nu_m=m\,c$, and $L$ is supplied by the problem.
+The conventions are those of the companions: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, sectors $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, wave-number biquaternion $\tilde\Upsilon_{\Phi}=i\nu_t^{\prime}e_{t}+\vec\nu_{\Phi}$, where $\nu_t^{\prime}=E$, $\vec\nu_{\Phi}=\vec p$ and $-\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=\nu_m^{2}$, the three numbers of *The Three Wavenumbers of a Particle*. Throughout, $\nu_m=m$, and $L$ is supplied by the problem.
 
 What is not new. The corpus has the formal character of the $\varepsilon_{\mathrm{cls}}\to0$ limit in *Similitudes Between the Poisson Bracket and the Quantum Commutator*, the phase forms in two companions, the divide as a count in a third, and the centre as classical sector in a fourth. Added here: the separation of the limit from the approximation, why the limit must be formal, the criterion as one inverse length, the refusal of $1/\nu_m$, the partition it removes, the phase route, the derivation of the equations of motion, the ordering of the three terms, the mass-order rule for a first-order equation, and the sector in which the limit does not exist. The relativistic side of the same expansion is carried out in the companion *Relativistic Mechanics from the Dirac Wave: The Non-Quantum Limit in Biquaternionic Form*.
 
@@ -27,7 +27,7 @@ What is not new. The corpus has the formal character of the $\varepsilon_{\mathr
 
 | where the action constant appears | with the algebra's numbers | a limit on it does this |
 |---|---|---|
-| the mass term | $\nu_m=m\,c$, $\;-\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=4\pi^{2}\nu_m^{2}$ | $\nu_m\to\infty$: the mass term diverges |
+| the mass term | $\nu_m=m$, $\;-\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=4\pi^{2}\nu_m^{2}$ | $\nu_m\to\infty$: the mass term diverges |
 | the phase | $\theta_{\mathrm{phs}}=2\pi\,\mathrm{Sc}\!\left(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural}\right)$ | a pure number; nothing left to move |
 | the bracket | $[x,p]=i\,\frac{1}{2\pi}$ | it vanishes: the Poisson bracket |
 
@@ -57,7 +57,7 @@ Every internal ratio is already one number. The three wave numbers form a right 
 
 The last row is not independent: $\frac{\Omega}{2\pi\nu_m}=\gamma-1=\frac{\beta^{2}}{2}$. Two parameters remain, one internal and one external.
 
-The third row is not a limit. A small $1/(\nu_mL)$ says the region is large against the mass length, the validity of the one-particle description: a precondition of quantum mechanics, not its removal. *The Klein–Gordon Equation in the Non-Quantum Limit* derives the same verdict from the mass shell's sensitivity and states the nesting: $\delta=\epsilon\lvert\vec p\rvert/(mc)<\epsilon$, so the limit implies the window and the window does not imply the limit. The two criteria differ by $\frac{2\pi\nu_m}{2\pi\nu_{\Phi}}=\frac{1}{\gamma\beta}=99.995$, so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $9.532\times10^{21}$ where it lies at $9.532\times10^{23}$.
+The third row is not a limit. A small $1/(\nu_mL)$ says the region is large against the mass length, the validity of the one-particle description: a precondition of quantum mechanics, not its removal. *The Klein–Gordon Equation in the Non-Quantum Limit* derives the same verdict from the mass shell's sensitivity and states the nesting: $\delta=\epsilon\lvert\vec p\rvert/m<\epsilon$, so the limit implies the window and the window does not imply the limit. The two criteria differ by $\frac{2\pi\nu_m}{2\pi\nu_{\Phi}}=\frac{1}{\gamma\beta}=99.995$, so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $9.532\times10^{21}$ where it lies at $9.532\times10^{23}$.
 
 The mass is not the quantum either. Setting $\nu_m=0$ gives $\nu_t^{\prime}=\nu_{\Phi}$, the photon: linear dispersion, exact interference, no particle scale, and more wave-like than the massive case. A plane wave is semiclassical already, so the limit acts only where $A$ varies.
 
@@ -127,7 +127,7 @@ The rule is written for the scalar problem; the criterion does not depend on tha
 | | the $\beta$ limit | this limit |
 |---|---|---|
 | the object limited | the element $\tilde V_{\Phi}$ | the solution $\tilde{Ξ}$ |
-| the parts compared | $\gamma c$ against $\gamma v$ | $\vec\nabla_\Phi S_{\tilde\Xi}$ against $\frac{1}{2\pi}\vec\nabla_\Phi\ln A$ |
+| the parts compared | $\gamma$ against $\gamma\vec v$ | $\vec\nabla_\Phi S_{\tilde\Xi}$ against $\frac{1}{2\pi}\vec\nabla_\Phi\ln A$ |
 | the parameter | internal to the element | external to the algebra |
 | the dropped pieces | $\frac{3}{8}\beta^{4}$ temporal, $\frac{1}{2}\beta^{2}$ vector | order $\epsilon^{2}$ in the amplitude |
 | the error | a number, in closed form | an operator, with changing sign |
@@ -161,7 +161,7 @@ Four sectors, and the free Proca field is the one that refuses. The limit needs 
 
 ## The Classical Equations
 
-Start from the Schrödinger equation. In the corpus's biquaternionic form it is $i\,\frac{1}{2\pi}\,c\partial_{h_t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$, which with $h_t'=c\,t$ reads $i \frac{1}{2\pi}\,\partial_tΞ_{\mathrm{wfn}}=HΞ_{\mathrm{wfn}}$. Take the scalar case $H=\frac{\vec p^{\,2}}{2m}+V$, so that
+Start from the Schrödinger equation. In the corpus's biquaternionic form it is $i\,\frac{1}{2\pi}\,\partial_{h_t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$, which with $h_t'=t$ reads $i \frac{1}{2\pi}\,\partial_tΞ_{\mathrm{wfn}}=HΞ_{\mathrm{wfn}}$. Take the scalar case $H=\frac{\vec p^{\,2}}{2m}+V$, so that
 
 $$
 i \frac{1}{2\pi}\,\partial_tΞ_{\mathrm{wfn}}=-\frac{1}{8\pi^{2}m}\Delta_\PhiΞ_{\mathrm{wfn}}+VΞ_{\mathrm{wfn}} .
@@ -267,8 +267,8 @@ What remains is one external number, $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}$. When 
 | $\rho=\frac{1}{4\pi^{2}\nu_{\Phi}^{2}}\left\lvert\frac{\Delta_\Phi A}{A}\right\rvert$ | The quantum potential over the kinetic energy; the error of the limit |
 | $N$ | The order kept by the approximation; the limit keeps order $0$ in the phase equation and all orders in the continuity equation |
 | $\epsilon^{N+1}$ | The size of the remainder the approximation drops |
-| $Q=-\frac{m\,c^{2}}{8\pi^{2}\nu_m^{2}}\frac{\Delta_\Phi A}{A}$ | The quantum potential; central, real, and the term the limit drops |
-| $\nu_{\Phi}=\lvert\vec p\rvert$, $\nu_m=m\,c$ | The momentum and mass wave numbers; the action constant is one, so a wave number and the momentum it counts are one number |
+| $Q=-\frac{m}{8\pi^{2}\nu_m^{2}}\frac{\Delta_\Phi A}{A}$ | The quantum potential; central, real, and the term the limit drops |
+| $\nu_{\Phi}=\lvert\vec p\rvert$, $\nu_m=m$ | The momentum and mass wave numbers; the action constant is one, so a wave number and the momentum it counts are one number |
 | $\beta=\lvert\vec v\rvert$ | The parameter of the other limit, internal to $\tilde V_{\Phi}$ |
 
 ## Further Reading

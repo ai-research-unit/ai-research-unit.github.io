@@ -9,13 +9,13 @@ This is an exercise in the electromagnetism series. It applies the conventions o
 
 **What is assumed.** The algebra, the sectors, the conjugations, the gradient and the d'Alembertian are those of *Algebra and Element Conventions*, *Operator and Calculus Conventions* and *Frame and Metric Conventions*, and none is restated here. The field-strength biquaternion $\tilde{F} = i\,\vec E - c\,\vec B = i\,\vec E - Z\,\vec H$ (a pure vector), the four-current $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$, whose scaled source is $Z\,\tilde J_{\Phi} = \frac{i\rho}{\epsilon}e_t + Z\,\vec J$, the Maxwell equation $\tilde\nabla_\Phi\tilde{F} = -Z\,\tilde{J}_{\Phi}$, the potential $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$, and the medium speed and impedance
 $$
-c = \frac{1}{\sqrt{\epsilon\mu}}, \qquad Z = \sqrt{\frac{\mu}{\epsilon}}, \qquad c_0 = \frac{1}{\sqrt{\epsilon_0\mu_0}}, \qquad n(\omega) = \frac{c_0}{c(\omega)};
+c = \frac{1}{\sqrt{\epsilon\mu}}, \qquad Z = \sqrt{\frac{\mu}{\epsilon}}, \qquad c_0 = 1, \qquad n(\omega) = \frac{1}{c(\omega)};
 $$
 the constitutive relations $\vec D = \epsilon\vec E$ and $\vec B = \mu\vec H$, so that $\vec H = \vec B/\mu$; the Riemann–Silberstein combination $\tilde{F} = i\,\vec N$ with $\vec N = \vec E + ic\vec B$; the energy density $W = \frac{1}{2}(\epsilon\,\vec E^2 + \mu\,\vec H^2)$, the Poynting vector $\vec S = \vec E\times\vec H$, and the halved Hermitian form
 $$
 \tilde\Sigma_{\Psi} = \frac{1}{2}\tilde{F}\tilde{F}^{*} = \frac{W}{\epsilon}\,e_t + \frac{i}{c\epsilon}\,\vec S;
 $$
-and the Hermitian form with its scalar-part reading is that of *Norm and Pairing Conventions*, with the star inert on $\mathbb{B}_{\Psi}$ and the unstarred reduction $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)$ real, and non-negative when $\tilde H_\Psi\ge0$. Throughout, $c$ is the speed of light in the medium and $c_0$ its vacuum value; $\vec v$ is reserved for particle and frame velocities. 
+and the Hermitian form with its scalar-part reading is that of *Norm and Pairing Conventions*, with the star inert on $\mathbb{B}_{\Psi}$ and the unstarred reduction $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)$ real, and non-negative when $\tilde H_\Psi\ge0$. Throughout, $c$ is the speed of light in the medium and its vacuum value is one; $\vec v$ is reserved for particle and frame velocities.
 
 **What is to be shown.** Five things. (1) The four algebraic plane-wave conditions the parent states, and the dispersion relation $2\pi\nu_{\Phi} = \omega/c$, follow from the single biquaternionic equation $\tilde\nabla_\Phi\tilde{F} = 0$. (2) The amplitude $\tilde{F}_0$ is a null field, hence a zero divisor, and it is annihilated by the (null) four-wavevector biquaternion. (3) The impedance relation and the balance of the two normalised halves of $\tilde{F}_0$. (4) The energy density, the energy flux, their time averages, and the energy–momentum biquaternion of the wave. (5) The dispersive case: phase velocity, group velocity, the spectral complex structure, and the vacuum limit. Each problem is stated and solved in full, and the exercise closes by naming what the parent does not establish.
 
@@ -116,7 +116,7 @@ Finally, take $\vec\nu_\Phi\times(\vec\nu_\Phi\times\vec E_0)$. Expanding the do
 $$
 -4\pi^{2}\nu_{\Phi}^2\vec E_0 = -\omega^2\epsilon\mu\,\vec E_0
 \quad\Longrightarrow\quad
-\boxed{\;4\pi^{2}\nu_{\Phi}^2 = \omega^2\epsilon\mu = \frac{\omega^2}{c^2}, \qquad 2\pi\nu_{\Phi} = \frac{\omega}{c} = \frac{n(\omega)\,\omega}{c_0}\;}
+\boxed{\;4\pi^{2}\nu_{\Phi}^2 = \omega^2\epsilon\mu = \frac{\omega^2}{c^2}, \qquad 2\pi\nu_{\Phi} = \frac{\omega}{c} = n(\omega)\,\omega\;}
 $$
 for a nonzero field. This is the medium dispersion relation, and it is a consequence of the annihilation condition, not an extra assumption.
 
@@ -262,7 +262,7 @@ So the energy–momentum biquaternion of the wave is itself a **zero divisor**, 
 
 ## Problem 4: Dispersion and the Spectral Complex Structure
 
-**Statement.** (a) For a homogeneous medium with frequency-dependent $\epsilon(\omega),\mu(\omega)$, identify the eigenvalue of $\partial/\partial R_t$ at frequency $\omega$ and state the sense in which the complex structure is spectral. (b) Derive the phase velocity and the group velocity from $2\pi\nu_{\Phi} = n(\omega)\omega/c_0$, and verify the group velocity on a two-frequency superposition. (c) Take the vacuum limit and check that every relation of Problems 1–3 reduces correctly.
+**Statement.** (a) For a homogeneous medium with frequency-dependent $\epsilon(\omega),\mu(\omega)$, identify the eigenvalue of $\partial/\partial R_t$ at frequency $\omega$ and state the sense in which the complex structure is spectral. (b) Derive the phase velocity and the group velocity from $2\pi\nu_{\Phi} = n(\omega)\omega$, and verify the group velocity on a two-frequency superposition. (c) Take the vacuum limit and check that every relation of Problems 1–3 reduces correctly.
 
 **Solution (a).** The gradient's temporal component acts on a monochromatic wave as
 $$
@@ -270,14 +270,14 @@ $$
 $$
 a **real** eigenvalue, so that the operator eigenvalue is $-\frac{\omega}{c(\omega)}e_t + i\vec\nu_\Phi$. The imaginary time axis $i r'_t = i\,c(\omega)\,r'_t$ is scaled by $c(\omega)$, which is different at each frequency; the algebra $\mathbb{B}$ and the scalar $i$ are fixed, and only the embedding of physical time into the imaginary direction changes. This is the precise sense in which the local complex structure is spectral as well as spatial, and it is why the dispersion relation must be imposed frequency by frequency.
 
-**Solution (b).** With $n(\omega) = c_0/c(\omega)$ and $2\pi\nu_{\Phi} = \frac{n(\omega)\omega}{c_0}$, the phase velocity is
+**Solution (b).** With $n(\omega) = 1/c(\omega)$ and $2\pi\nu_{\Phi} = n(\omega)\omega$, the phase velocity is
 $$
-v_p = \frac{\omega}{2\pi\nu_{\Phi}} = \frac{c_0}{n(\omega)} = c(\omega),
+v_p = \frac{\omega}{2\pi\nu_{\Phi}} = \frac{1}{n(\omega)} = c(\omega),
 $$
 and the group velocity is
 $$
 \boxed{\;v_g = \frac{d\omega}{dk} = \left(\frac{dk}{d\omega}\right)^{-1}
-= \frac{c_0}{n(\omega) + \omega\,\dfrac{dn}{d\omega}}\;}.
+= \frac{1}{n(\omega) + \omega\,\dfrac{dn}{d\omega}}\;}.
 $$
 The distinction is not bookkeeping: a single monochromatic wave has no envelope and travels at $v_p$, while a narrow superposition travels at $v_g$. For two frequencies $\omega \pm \delta\omega$ with wave numbers $\nu_{\Phi} \pm \delta \nu_{\Phi}$, the sum of the two real waves factors as
 $$
@@ -286,7 +286,7 @@ $$
 $$
 an envelope $\cos(\delta \nu_{\Phi}\,r_z-\delta\omega\,r'_t/c)$ modulating the carrier. The envelope's speed is $\delta\omega/\delta \nu_{\Phi}$, which tends to $v_g = d\omega/dk_\Phi$ as $\delta\omega\to0$. This shows that in a dispersive medium the physically transported energy moves at the group velocity, while the phase of the carrier moves at the phase velocity — a distinction the single-frequency statements of Problems 1–3 cannot display.
 
-**Solution (c).** In vacuum $\epsilon = \epsilon_0$, $\mu = \mu_0$, so $c = c_0$, $Z = Z_0$, $n = 1$, and $dn/d\omega = 0$. Then the dispersion relation becomes $4\pi^{2}\nu_{\Phi}^2 = \omega^2/c_0^2$, the impedance relation becomes $\vec H_0 = Z_0^{-1}\vec u_\Phi\times\vec E_0$, the amplitude relation becomes $|\vec E_0| = Z_0|\vec H_0| = c_0|\vec B_0|$, the nullness $\langle\tilde{F}_0\rangle_{\natural} = 0$ is unchanged, $v_p = v_g = c_0$, and the gradient's temporal eigenvalue becomes $-\omega/c_0$. Every relation reduces to the vacuum statement of the parent articles by the substitution $c\to c_0$, $Z\to Z_0$, as it must.
+**Solution (c).** In vacuum $\epsilon = \epsilon_0$, $\mu = \mu_0$, so $c = 1$, $Z = Z_0$, $n = 1$, and $dn/d\omega = 0$. Then the dispersion relation becomes $4\pi^{2}\nu_{\Phi}^2 = \omega^2$, the impedance relation becomes $\vec H_0 = Z_0^{-1}\vec u_\Phi\times\vec E_0$, the amplitude relation becomes $|\vec E_0| = Z_0|\vec H_0| = |\vec B_0|$, the nullness $\langle\tilde{F}_0\rangle_{\natural} = 0$ is unchanged, $v_p = v_g = 1$, and the gradient's temporal eigenvalue becomes $-\omega$. Every relation reduces to the vacuum statement of the parent articles by the substitution $c\to 1$, $Z\to Z_0$, as it must.
 
 ## Problem 5: The Monochromatic and Stationary Field
 
@@ -338,7 +338,7 @@ An exercise that only confirms its parent has not tested it. The computations ab
 
 **3. The energy density is the non-dispersive one.** The parent's $W = \frac{1}{2}(\epsilon\vec E^2 + \mu\vec H^2)$ is the non-dispersive expression, and the parent notes that the standard dispersive energy density is the Brillouin form $W = \frac{1}{2}\big(\frac{d(\omega\epsilon)}{d\omega}\vec E^2 + \frac{d(\omega\mu)}{d\omega}\vec H^2\big)$. Problems 3 and 4 therefore prove the conservation law $\tilde\nabla_\Phi\tilde\Sigma_{\Psi} = 0$ and the relation $|\langle\vec S\rangle| = c\langle W\rangle$ for the non-dispersive case, and the group-velocity statement of Problem 4(b) is a statement about the envelope of a superposition rather than about a modification of $\tilde\Sigma_{\Psi}$. How the Brillouin density sits with $\tilde\Sigma_{\Psi}$, and whether the dispersive correction also modifies the power–force density $\tilde{\mathcal F}$, are not worked out in the parent and are not worked out here.
 
-**4. The label "Lorentz invariant" is inherited from the vacuum parent and is not established for the medium.** The parent's notation table lists $I_1 = \vec E^2 - c^2\vec B^2$ and $I_2 = \vec E\cdot\vec B$ as "Lorentz invariants of the field". In a medium with $c \neq c_0$ the medium singles out a rest frame, and the physical Lorentz group has invariant speed $c_0$, so the vacuum transformation law that establishes the invariance of these quantities does not carry over as a symmetry claim. The parent's body is careful here — it speaks of the wave cone and the zero-divisor cone and does not assert a medium Lorentz group — so the table's label is broader than the body supports. For the running plane wave the tension is harmless because both invariants vanish, $I_1 = I_2 = 0$, and the nullness is a direct computation (Problem 2); but the label should not be read as an established invariance for a general field in a medium. This is recorded as a gap and a doubt, not as a refutation.
+**4. The label "Lorentz invariant" is inherited from the vacuum parent and is not established for the medium.** The parent's notation table lists $I_1 = \vec E^2 - c^2\vec B^2$ and $I_2 = \vec E\cdot\vec B$ as "Lorentz invariants of the field". In a medium with $c \neq 1$ the medium singles out a rest frame, and the physical Lorentz group has invariant speed one, so the vacuum transformation law that establishes the invariance of these quantities does not carry over as a symmetry claim. The parent's body is careful here — it speaks of the wave cone and the zero-divisor cone and does not assert a medium Lorentz group — so the table's label is broader than the body supports. For the running plane wave the tension is harmless because both invariants vanish, $I_1 = I_2 = 0$, and the nullness is a direct computation (Problem 2); but the label should not be read as an established invariance for a general field in a medium. This is recorded as a gap and a doubt, not as a refutation.
 
 The gap that the exercise most wants to flag is the first: a reader of the parent cannot tell which of its plane-wave statements are inputs and which are consequences without doing the derivation that Problem 1 supplies. That is the work this exercise was written to do.
 
@@ -373,7 +373,7 @@ The gap that the exercise most wants to flag is the first: a reader of the paren
 11. **Its conservation.** $\tilde P_{\Phi}(e_t+i\vec u_\Phi)=\tfrac{i\omega}{c}e_t-\tfrac{\omega}{c}\vec u_\Phi+2\pi\vec\nu_\Phi+i\,2\pi\vec\nu_\Phi\vec u_\Phi$, and $\vec\nu_\Phi\vec u_\Phi=-\nu_{\Phi}e_t$ turns it into $i(\omega/c-2\pi\nu_{\Phi})e_t+2\pi(\vec\nu_\Phi-\nu_{\Phi}\vec u_\Phi)=0$ because $2\pi\nu_{\Phi}=\omega/c$ and $\vec\nu_\Phi=\nu_{\Phi}\vec u_\Phi$.
 12. **Its nullness.** $\langle\tilde\Sigma_{\Psi}\rangle_{\natural}=(W^2/\epsilon^2)(1+(i\vec u_\Phi)^2)=(W^2/\epsilon^2)(1-\vec u_\Phi\cdot\vec u_\Phi)=(W^2/\epsilon^2)(1-1)=0$.
 13. **The standing wave.** $\vec E^2-c^2\vec B^2=4E_0^2(\cos^2\kappa z\cos^2\omega r'_t/c-\sin^2\kappa z\sin^2\omega r'_t/c)$ equals $+2E_0^2$ at $\kappa z=\pi/4$, $\omega r'_t/c=0$ and $-2E_0^2$ at $\kappa z=\pi/4$, $\omega r'_t/c=\pi/2$, so it is not identically zero and the standing wave is not null.
-14. **The dispersive velocities.** $v_p=\omega/(2\pi\nu_{\Phi})=c_0/n$ and $v_g=(dk/d\omega)^{-1}=c_0/(n+\omega\,dn/d\omega)$; in vacuum $n=1$ and $dn/d\omega=0$, so $v_p=v_g=c_0$.
+14. **The dispersive velocities.** $v_p=\omega/(2\pi\nu_{\Phi})=1/n$ and $v_g=(dk/d\omega)^{-1}=1/(n+\omega\,dn/d\omega)$; in vacuum $n=1$ and $dn/d\omega=0$, so $v_p=v_g=1$.
 
 ## Summary
 
@@ -385,7 +385,7 @@ $$
 $$
 from which the transversality conditions $\vec\nu_\Phi\cdot\vec E_0 = \vec\nu_\Phi\cdot\vec H_0 = 0$ and the dispersion relation $2\pi\nu_{\Phi} = \omega/c$ follow. The impedance relation $\vec H_0 = Z^{-1}\vec u_\Phi\times\vec E_0$ gives $|\vec E_0| = Z|\vec H_0| = c|\vec B_0|$, the two halves $i\vec E_0$ and $-c\vec B_0$ have equal magnitude, and the amplitude is the null combination $\tilde{F}_0 = i(\vec E_0 + i\vec u_\Phi\times\vec E_0)$.
 
-The amplitude is a zero divisor: $\langle\tilde{F}_0\rangle_{\natural} = -\,\vec N_0\cdot\vec N_0 = 0$ and $\tilde{F}_0^2 = 0$, and the null four-wavevector annihilates it, $\tilde P_{\Phi}\tilde{F}_0 = 0$, with $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$. A standing wave in the same medium is not null, so the nullness is specific to the single running plane wave. The energy density and flux satisfy $\vec S = cW\vec u_\Phi$ and, on time average, $|\langle\vec S\rangle| = c\langle W\rangle$; the energy–momentum biquaternion is $\tilde\Sigma_{\Psi} = (W/\epsilon)(e_t + i\vec u_\Phi)$, it is conserved, $\tilde\nabla_\Phi\tilde\Sigma_{\Psi} = 0$, and it is itself null, $\langle\tilde\Sigma_{\Psi}\rangle_{\natural} = 0$. In a dispersive medium the temporal eigenvalue of the gradient is $-\omega/c(\omega)$, the phase velocity is $c(\omega)$, the group velocity is $c_0/(n + \omega\,dn/d\omega)$, and the vacuum limit $c\to c_0$, $Z\to Z_0$, $n\to1$ recovers every statement. Problem 5 extends the same complex vector to harmonic and static fields: the complex amplitude obeys a Helmholtz equation with the radiating kernel $\exp(ik_\Phi R)/R$, its static limit is the Poisson equation solved by Newton potentials, and throughout the medium enters only through $2\pi\nu_{\Phi} = \omega/c$ — the "single constant $c$" interpretation made concrete.
+The amplitude is a zero divisor: $\langle\tilde{F}_0\rangle_{\natural} = -\,\vec N_0\cdot\vec N_0 = 0$ and $\tilde{F}_0^2 = 0$, and the null four-wavevector annihilates it, $\tilde P_{\Phi}\tilde{F}_0 = 0$, with $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$. A standing wave in the same medium is not null, so the nullness is specific to the single running plane wave. The energy density and flux satisfy $\vec S = cW\vec u_\Phi$ and, on time average, $|\langle\vec S\rangle| = c\langle W\rangle$; the energy–momentum biquaternion is $\tilde\Sigma_{\Psi} = (W/\epsilon)(e_t + i\vec u_\Phi)$, it is conserved, $\tilde\nabla_\Phi\tilde\Sigma_{\Psi} = 0$, and it is itself null, $\langle\tilde\Sigma_{\Psi}\rangle_{\natural} = 0$. In a dispersive medium the temporal eigenvalue of the gradient is $-\omega/c(\omega)$, the phase velocity is $c(\omega)$, the group velocity is $1/(n + \omega\,dn/d\omega)$, and the vacuum limit $c\to 1$, $Z\to Z_0$, $n\to1$ recovers every statement. Problem 5 extends the same complex vector to harmonic and static fields: the complex amplitude obeys a Helmholtz equation with the radiating kernel $\exp(ik_\Phi R)/R$, its static limit is the Poisson equation solved by Newton potentials, and throughout the medium enters only through $2\pi\nu_{\Phi} = \omega/c$ — the "single constant $c$" interpretation made concrete.
 
 The exercise confirms the parent's plane-wave results on cases the parent did not use, and it reports the parent's gaps rather than closing them: the conditions are derived here but asserted there; the absorbing case lies outside the real normalisation; the energy density used is non-dispersive; and the "Lorentz invariant" label of the notation table is inherited from the vacuum setting and is not established for a medium.
 
@@ -404,14 +404,14 @@ The exercise confirms the parent's plane-wave results on cases the parent did no
 | $\tilde{F}_0$ | Plane-wave amplitude of the field strength |
 | $\vec E_0, \vec H_0, \vec B_0 = \mu\vec H_0$ | Complex amplitudes; $\vec B_0$ the magnetic induction amplitude |
 | $\epsilon, \mu$ | Permittivity and permeability of the medium |
-| $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
+| $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium; the vacuum value is one |
 | $Z = \sqrt{\mu/\epsilon}$, $Z_0$ | Wave impedance of the medium; in vacuum |
-| $n(\omega) = c_0/c(\omega)$ | Refractive index |
+| $n(\omega) = 1/c(\omega)$ | Refractive index |
 | $\vec\nu_\Phi, \omega, \vec u_\Phi = \vec\nu_\Phi/\lvert\vec\nu_\Phi\rvert$ | Wavevector, angular frequency, unit wavevector |
 | $\tilde P_{\Phi} = \frac{i\omega}{c}e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector biquaternion, in $\mathbb{B}_{\Phi}$ |
 | $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$ | Potential biquaternion |
 | $\vec j = Z\,\vec J_{\mathrm{e}} - i\,\vec J_{\mathrm{m}}$ | Complex current of the field equation; both terms one current |
-| $2\pi\nu_{\Phi} = \omega/c=n(\omega)\omega/c_0$ | Wave number in the medium |
+| $2\pi\nu_{\Phi} = \omega/c=n(\omega)\omega$ | Wave number in the medium |
 | $\nu_{\Phi,\pm}=\nu_{\Phi}/(1\pm \nu_{\Phi}\beta)$ | The two chiral wave numbers; $\nu_{\Phi}^{s}$ with $s=\mp1$ |
 | $Ξ, \tilde{Ξ}$ | Scalar and vector potentials of the stationary field |
 | $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$ | Four-current; the source is $Z\,\tilde J_{\Phi} = i\rho/\epsilon + Z\vec J$ |
@@ -421,7 +421,7 @@ The exercise confirms the parent's plane-wave results on cases the parent did no
 | $W = \frac{1}{2}(\epsilon\vec E^2 + \mu\vec H^2)$ | Electromagnetic energy density |
 | $\vec S = \vec E\times\vec H$ | Poynting vector |
 | $\tilde\Sigma_{\Psi} = \frac{1}{2}\tilde{F}\tilde{F}^{*} = \frac{W}{\epsilon}\,e_t + \frac{i}{c\epsilon}\vec S$ | Energy–momentum biquaternion, in $\mathbb{B}_{\Psi}$ |
-| $v_p = \omega/\nu_{\Phi} = c(\omega)$, $v_g = c_0/(n + \omega\,dn/d\omega)$ | Phase and group velocities |
+| $v_p = \omega/\nu_{\Phi} = c(\omega)$, $v_g = 1/(n + \omega\,dn/d\omega)$ | Phase and group velocities |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 

@@ -58,10 +58,10 @@ $$
 in the constant setting. In the operator setting the Hamiltonian term is replaced by the gradient term of *The Lagrangian and the Coupled Schrödinger Equation in Polar Variables* with the connection set to zero,
 
 $$
-S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}(\partial_{\imath}\tilde\Xi)^{*}(\partial_{\imath}\tilde\Xi)\Bigr],
+S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}(\partial_{\imath}\tilde\Xi)^{*}(\partial_{\imath}\tilde\Xi)\Bigr],
 $$
 
-with $\nu_m=mc$.
+with $\nu_m=m$.
 
 The bracket. Because the word is invertible, every derivative of the field is the field times a logarithmic derivative,
 
@@ -76,7 +76,7 @@ Two cases of the substitution, and they are different calculations.
 **The central class.** $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_t$, so the word is three parameters and the kinetic term is $-\frac{1}{2\pi}\varrho^{2}\dot\theta_{\mathrm{pha}}$. The action becomes Madelung's,
 
 $$
-\mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{c}{8\pi^{2}\nu_m}\bigl(\vec\nabla_\Phi\varrho\bigr)^{2},
+\mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{1}{8\pi^{2}\nu_m}\bigl(\vec\nabla_\Phi\varrho\bigr)^{2},
 $$
 
 which is the display of the section above, arrived at from the polar action rather than assumed.
@@ -98,7 +98,7 @@ and the cross term is the part the central class cannot show. In the operator se
 **The four terms, and the one that carries the quantum effect.** In
 
 $$
-\mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{c}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2},
+\mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{1}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2},
 $$
 
 the terms are the phase's rate, the flow's kinetic energy, the external potential, and the density's gradient energy. **The coefficient of the last is fixed by the mass and by nothing else** — $\frac{1}{4\pi^{2}}/8m$ per unit of $(\vec\nabla_\Phi\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$ — so the gradient term has no free coupling to adjust, which is why it is a property of the chart and not a term one might switch off. **Two absences matter as much as the four presences**: there is no term in $\dot\varrho$, so the density carries no kinetic energy of its own, and none in $\vec\nabla_\Phi\theta$ outside the square, so the flow's energy is fixed by the phase's gradient and not by a separate current.
@@ -106,12 +106,12 @@ the terms are the phase's rate, the flow's kinetic energy, the external potentia
 **The quantum potential is the functional derivative of the gradient energy.** Write that term as the functional it is, using $\sum_\imath(\partial_\imath\varrho)^{2}=\tfrac14\sum_\imath(\partial_\imath\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$,
 
 $$
-\mathcal E_{\mathrm{gr}}[\rho_{\mathrm{num}}]=-\frac{c}{32\pi^{2}\nu_m}\int\frac{\sum_\imath(\partial_\imath\rho_{\mathrm{num}})^{2}}{\rho_{\mathrm{num}}},
+\mathcal E_{\mathrm{gr}}[\rho_{\mathrm{num}}]=-\frac{1}{32\pi^{2}\nu_m}\int\frac{\sum_\imath(\partial_\imath\rho_{\mathrm{num}})^{2}}{\rho_{\mathrm{num}}},
 \qquad
 \frac{\delta\mathcal E_{\mathrm{gr}}}{\delta\rho_{\mathrm{num}}}=Q,
 $$
 
-with $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. *Proof.* Varying the displayed form and integrating by parts once turns the two brackets into one, and what survives is $-\frac{c}{8\pi^{2}\nu_m}\int\delta\rho_{\mathrm{num}}\,\Delta_\Phi\varrho/\varrho=\int\delta\rho_{\mathrm{num}}\,Q$. $\blacksquare$
+with $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. *Proof.* Varying the displayed form and integrating by parts once turns the two brackets into one, and what survives is $-\frac{1}{8\pi^{2}\nu_m}\int\delta\rho_{\mathrm{num}}\,\Delta_\Phi\varrho/\varrho=\int\delta\rho_{\mathrm{num}}\,Q$. $\blacksquare$
 
 **Three readings follow, and none of them is a restatement.**
 
@@ -174,7 +174,7 @@ which is the quantum Hamilton–Jacobi equation. The derivation is one line and 
 
 **What the general word changes.** Two things, and they are the reason this article is not the two-field article.
 
-*The quantum potential keeps the Laplacian and the frame adds nothing to it.* The scale's gradient energy in the operator setting is $\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath}\varrho)^{2}$, which is the term that produces $Q$, and it is a term in the scale alone. No frame parameter enters it. The quantum potential of the biquaternionic Schrödinger field is therefore Madelung's, exactly, with no correction from the boost or the rotor. That is a checkable statement and the polar companion states its equation-route form.
+*The quantum potential keeps the Laplacian and the frame adds nothing to it.* The scale's gradient energy in the operator setting is $\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath}\varrho)^{2}$, which is the term that produces $Q$, and it is a term in the scale alone. No frame parameter enters it. The quantum potential of the biquaternionic Schrödinger field is therefore Madelung's, exactly, with no correction from the boost or the rotor. That is a checkable statement and the polar companion states its equation-route form.
 
 *The frame enters the guidance through the potential, and the potential is the only place it enters.* $V$ depends on $\theta_{\mathrm{rpd}}$ and on $\vec u_{\mathrm{b}}$, so the scale's equation contains them, and the pair does not close without the frame's equations when $V$ is not a constant. This is the precise sense in which the biquaternionic field's fluid is a fluid with an internal frame: the guidance equation carries the frame's data in its potential, and the continuity equation does not.
 
@@ -222,9 +222,9 @@ Three quantities disappear in passing from the second-order rung to this one, an
 
 | what the second-order equation supplies | what it does there | what its absence means here |
 |---|---|---|
-| the normalisation $\tilde V\tilde V^{\natural}=-c^{2}-2Q_{\mathrm{qnt}}/m$ | bounds the flow at $\lvert\vec v\rvert<c$ and puts $\gamma$ into the inertia and the density | no norm, no bound and no $\gamma$: $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}$, and the acceleration law carries inertia $m$ with no factor |
+| the normalisation $\tilde V\tilde V^{\natural}=-1-2Q_{\mathrm{qnt}}/m$ | bounds the flow at $\lvert\vec v\rvert<1$ and puts $\gamma$ into the inertia and the density | no norm, no bound and no $\gamma$: $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}$, and the acceleration law carries inertia $m$ with no factor |
 | the sign of the temporal slot of the current | two sheets, future- and past-directed, hence the antiparticle | one sheet; the density is a norm and cannot change sign |
-| a dispersion constraint on the four-momentum | the mass shell, $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$ | none: the Hamilton–Jacobi equation fixes the phase's rate and constrains nothing, and the mass enters only through the kinetic term |
+| a dispersion constraint on the four-momentum | the mass shell, $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$ | none: the Hamilton–Jacobi equation fixes the phase's rate and constrains nothing, and the mass enters only through the kinetic term |
 
 **The reading, and the mistake it prevents.** Each row is a property of the **order of the equation** and not of the correspondence. The correspondence is the same at both rungs — an exact word, a reverse map defined on a class, and a Korteweg stress that makes the fluid a classical medium — so a reader who takes the relativistic fluid's two sheets, its $\gamma$ or its mass shell as features of the fluid-wave map will look for them here and conclude the map has failed. It has not: those three are what the second derivative was doing.
 
@@ -273,7 +273,7 @@ The polar action of the Schrödinger field, varied in its eight coordinates, giv
 | $\vec\Omega$ | rotor's angular velocity, $\partial_{t'}\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{-1}=\frac12\vec\Omega$ |
 | $V$ | polar potential, $h_t\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}(\vec h_\Psi\cdot\vec u_{\mathrm b})$ |
 | $Q$ | quantum potential, $-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ |
-| $\nu_m$ | $mc$ |
+| $\nu_m$ | $m$ |
 
 ## Further Reading
 

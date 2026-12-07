@@ -6,7 +6,7 @@
 **Claim.** At fixed kinetic energy $v\propto1/\sqrt m$: $3.27\times10^{-29}$ gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$. The corner's availability is a property of the process, not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$.
 
 $$
-\boxed{\;v=\sqrt{\frac{2T}{mc^{2}}},
+\boxed{\;v=\sqrt{\frac{2T}{m}},
 \qquad
 \frac{(v)_e}{(v)_t}=\sqrt{\frac{m_t}{m_e}}=582\ \text{at}\ T=3.27\times10^{-29}.\;}
 $$
@@ -17,14 +17,14 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 ### 1. The scaling law
 
 $$
-v=\sqrt{\frac{2T}{mc^{2}}}\quad(T\ll mc^{2}),
+v=\sqrt{\frac{2T}{m}}\quad(T\ll m),
 $$
 
 so the speed falls as the inverse square root of the mass. The layer supplies $m$; the process supplies $T$.
 
 ### 2. The table at $T=3.27\times10^{-29}$
 
-| carrier | $mc^{2}$ | $v$ |
+| carrier | $m$ | $v$ |
 |---|---|---|
 | $e$ | $1.67\times10^{-23}$ | $1.98\times10^{-3}$ |
 | $u$ | $7.06\times10^{-23}$ | $9.62\times10^{-4}$ |
@@ -49,7 +49,7 @@ It is the square root of a mass ratio, computed from two of the ten parameters w
 
 ### 4. A different process gives a different power
 
-At fixed momentum, $v=p/(mc)$, so the ratio becomes $m_t/m_e=3.38\times10^{5}$ instead of $582$. The qualitative statement survives — light carriers are more relativistic — and the number does not. That is the point: the corner's value is the process's.
+At fixed momentum, $v=p/m$, so the ratio becomes $m_t/m_e=3.38\times10^{5}$ instead of $582$. The qualitative statement survives — light carriers are more relativistic — and the number does not. That is the point: the corner's value is the process's.
 
 ### 5. The neutrino is outside
 
@@ -62,16 +62,16 @@ The scalar's mass would give $v=4.0\times10^{-6}$ at $3.27\times10^{-29}$, but i
 ### 7. The ratio is a square root, and the corner is half a time dilation
 
 $$
-v=\sqrt{\frac{2T}{mc^{2}}}\ \propto\ m^{-1/2},
+v=\sqrt{\frac{2T}{m}}\ \propto\ m^{-1/2},
 \qquad
-\gamma-1\approx\frac{v^{2}}{2c^{2}} .
+\gamma-1\approx\frac{v^{2}}{2} .
 $$
 
 So the electron and the top differ by $582=\sqrt{m_t/m_e}$ at fixed kinetic energy, and by the mass ratio itself at
-fixed momentum. The corner's discarded piece has relative size $v^{2}/4c^{2}$, which is exactly half the
+fixed momentum. The corner's discarded piece has relative size $v^{2}/4$, which is exactly half the
 trajectory's own time dilation: a clock on the trajectory runs slow by twice what the corner throws away.
 
-For a neutrino $m=0$ and $v=c$ always, so the corner is unavailable rather than inaccurate: there is no rest frame
+For a neutrino $m=0$ and $v=1$ always, so the corner is unavailable rather than inaccurate: there is no rest frame
 to expand about.
 
 ## What the Article Does Not Claim

@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The action is the five-block density integrated over the four coordinates of the material four-position, divided once by the speed of light,
+**Claim.** The action is the five-block density integrated over the four coordinates of the material four-position in Original Planck Units,
 
 $$
 S\equiv\int d^{4}r_{\Phi}\;\mathcal{L},\qquad [S]=1,\qquad \frac{1}{2\pi}\text{ when a }2\pi\text{ is explicit}.
@@ -22,7 +22,7 @@ The scope is the same as the density article's: this is $S_{\mathrm{SM}}$, the i
 $$
 S_{\mathrm{SM}}=S_{1}+S_{1/2}+S_{0}+S_{1/2\otimes0}+S_{1,\mathrm{top}},
 \qquad
-S_{i}=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L_{i},
+S_{i}=\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L_{i},
 $$
 with the compact integrand of the density article:
 
@@ -49,7 +49,7 @@ The five blocks are the density's own — the strong and electroweak contributio
 
 ### 2. The measure, the conversion, and the dimension
 
-The measure is four lengths: $d^{4}r_\Phi=dr'_t\,dr_x\,dr_y\,dr_z$, the product of the four coordinates of the material four-position, each a length. The older writing $d^{4}x=dt\,d^{3}x=(dr'_t/c)\,d^{3}r=d^{4}r_\Phi/c$ shows that the two displays are the same number, and with $c=1$ the $1/c$ is gone.
+The measure is four lengths: $d^{4}r_\Phi=dr'_t\,dr_x\,dr_y\,dr_z$, the product of the four coordinates of the material four-position, each a length. The older writing $d^{4}x=dt\,d^{3}x=dr'_t\,d^{3}r=d^{4}r_\Phi$ shows that the two displays are the same number.
 
 The dimension is a four-volume:
 
@@ -88,7 +88,7 @@ What the integral does not add: no parameter, because it is linear and carries n
 A total derivative integrates to a surface term,
 
 $$
-\frac{1}{c}\int_\Omega d^{4}r_\Phi\sum_\mu\varepsilon_\mu\frac{\partial V_\mu}{\partial r_\mu}=\oint_{\partial\Omega}\sum_\mu\varepsilon_\mu\,d\Sigma_\mu V_\mu,
+\int_\Omega d^{4}r_\Phi\sum_\mu\varepsilon_\mu\frac{\partial V_\mu}{\partial r_\mu}=\oint_{\partial\Omega}\sum_\mu\varepsilon_\mu\,d\Sigma_\mu V_\mu,
 $$
 
 so such a term contributes nothing to the equations of motion in the interior and a boundary term to the action. The density is truncated at dimension four and counts no total derivative as a separate block.
@@ -96,7 +96,7 @@ so such a term contributes nothing to the equations of motion in the interior an
 The vacuum angle multiplies the topological density, which is a total derivative. It is absent as a separate local term and present as a parameter. Its integral need not vanish: on a finite-action configuration
 
 $$
-\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\frac{g_s^{2}}{32\pi^{2}}\sum\varepsilon\varepsilon G\tilde G=\frac{1}{2\pi}\,n,
+\int_{\Omega}d^{4}r_{\Phi}\;\frac{g_s^{2}}{32\pi^{2}}\sum\varepsilon\varepsilon G\tilde G=\frac{1}{2\pi}\,n,
 \qquad
 S_\theta=\frac{1}{2\pi}\,\theta_{\mathrm{QCD}}\,n,
 $$
@@ -108,7 +108,7 @@ so the phase is $e^{i\theta_{\mathrm{QCD}}n}$ and the parameter is an angle. Onl
 $S_{\mathrm{SM}}$ is the leading term of an effective action,
 
 $$
-S_{\mathrm{SMEFT}}=\frac{1}{c}\int d^{4}r_\Phi\Bigl[\mathcal{L}_{\mathrm{SM}}^{(4)}+\sum_{d\ge5}\sum_i\frac{C_i}{\Lambda^{d-4}}\,\mathcal{O}_i^{(d)}\Bigr],
+S_{\mathrm{SMEFT}}=\int d^{4}r_\Phi\Bigl[\mathcal{L}_{\mathrm{SM}}^{(4)}+\sum_{d\ge5}\sum_i\frac{C_i}{\Lambda^{d-4}}\,\mathcal{O}_i^{(d)}\Bigr],
 $$
 
 with $\Lambda$ the scale of the tower: an operator $\mathcal{O}_i^{(d)}$ has mass dimension $d$ and its coefficient has dimension $4-d$, so the product carries four powers like every term of the truncation — the tower changes the value of $S$, not its dimension.
@@ -132,7 +132,7 @@ The invariance remark: the density before a gauge is fixed is a gauge scalar, an
 
 ## Five-Sentence Summary
 
-1. The action is the five-block density integrated over four lengths and divided once by $c$, with the integrand unchanged from the density article.
+1. The action is the five-block density integrated over four lengths, with the integrand unchanged from the density article.
 2. By linearity it is the sum of five block actions, one per spin block plus the topological term.
 3. Its dimension is fixed by the measure $L^{4}$, the conversion $TL^{-1}$ and the density $ML^{-1}T^{-2}$, giving $ML^{2}T^{-1}$, the dimension of $h$.
 4. The integral adds a functional, a variational principle, a phase coupling with $2\pi S$ an angle, and boundary data, and adds no parameter, vertex, field or block.

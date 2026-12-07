@@ -41,13 +41,13 @@ for a pure boost $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$ (Herm
 
 ### 4. The boost is the square root of the four-velocity
 
-Given the four-velocity $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)$,
+Given the four-velocity $\tilde V_\Phi=\gamma(i\,e_t+\vec v)$,
 
 $$
-\tilde U_{\Psi,\mathrm b}=\sqrt{-\frac{i}{c}\tilde V_\Phi^{\natural}},
+\tilde U_{\Psi,\mathrm b}=\sqrt{-i\tilde V_\Phi^{\natural}},
 $$
 
-because $\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rpd}}+i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}=\gamma+i\gamma\vec v$, and $-i(\tilde V_\Phi/c)^{\natural}=-i\gamma(i e_t-\vec v)=\gamma e_t+i\gamma\vec v$. The square root is multivalued by sign, and the two branches implement the same transformation, since $\tilde U$ and $-\tilde U$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C})\to SO^{+}(1,3)$; a boost by $-\theta_{\mathrm{rpd}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part positive, $\cosh(\theta_{\mathrm{rpd}}/2)>0$.
+because $\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rpd}}+i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}=\gamma+i\gamma\vec v$, and $-i\tilde V_\Phi^{\natural}=-i\gamma(i e_t-\vec v)=\gamma e_t+i\gamma\vec v$. The square root is multivalued by sign, and the two branches implement the same transformation, since $\tilde U$ and $-\tilde U$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C})\to SO^{+}(1,3)$; a boost by $-\theta_{\mathrm{rpd}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part positive, $\cosh(\theta_{\mathrm{rpd}}/2)>0$.
 
 ### 5. The group, and the submanifold that is not a subgroup
 
@@ -55,7 +55,7 @@ The unit-norm biquaternions, $\{\tilde Q:\tilde Q\tilde Q^{\natural}=e_t\}$, for
 
 ### 6. What the algebra does not fix: the angle and the parameterisation
 
-Nothing in the algebra forces the boost's rotation angle to be imaginary — the algebra expresses a boost with a real angle as readily as one with an imaginary angle. That is what the constancy of $c$ forces, at second order; the first-order experiments place the same constraint on the velocity-addition law; and the rapidity with $\tanh\theta_{\mathrm{rpd}}=v_b$ is an interpretation of the experiments and not of the algebra.
+Nothing in the algebra forces the boost's rotation angle to be imaginary — the algebra expresses a boost with a real angle as readily as one with an imaginary angle. That is what the constancy of the light speed forces, at second order; the first-order experiments place the same constraint on the velocity-addition law; and the rapidity with $\tanh\theta_{\mathrm{rpd}}=v_b$ is an interpretation of the experiments and not of the algebra.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -84,7 +84,7 @@ What the experiments do and do not decide: they select the group $SO^{+}(1,3)$, 
 1. The $ir'_t$ convention turns the Minkowski interval into a Euclidean form in complex coordinates, so the Lorentz transformation is a complex rotation.
 2. The boost biquaternion $\cosh(\theta_{\mathrm{rpd}}/2)+i\sinh(\theta_{\mathrm{rpd}}/2)\vec u_{\mathrm b}$ is Hermitian, unit-norm and a rotor, and its imaginary vector part with $(i\vec u_{\mathrm b})^{2}=+e_t$ is exactly what distinguishes a timelike from a spacelike rotation.
 3. Rotor conjugation preserves the anti-Hermitian subspace, preserves the biquaternion norm — the algebraic statement of interval invariance — and composes as a group action.
-4. The boost is the square root of the conjugate four-velocity up to $-i/c$, multivalued by a sign that lies in the kernel of the two-to-one map onto $SO^{+}(1,3)$, with boosts a symmetric submanifold rather than a subgroup and rotations the $SU(2)$ subgroup.
+4. The boost is the square root of the conjugate four-velocity up to $-i$, multivalued by a sign that lies in the kernel of the two-to-one map onto $SO^{+}(1,3)$, with boosts a symmetric submanifold rather than a subgroup and rotations the $SU(2)$ subgroup.
 5. The algebra cannot fix the imaginary angle or the rapidity, and the three optical experiments — aberration at first order, Fizeau at first order with $0.435$, Michelson–Morley at second order with $0.37$ fringe expected and zero seen — select the group, not the representation.
 
 ## One-Sentence Version
