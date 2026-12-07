@@ -181,6 +181,8 @@ article can write it in $\mathbb{B}$ and the embedding as a transcription.
 
 ## The Theta Vacuum, Constructed
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The vacua.** The classical vacua of the Euclidean theory are labelled by an integer $n$, the winding number of the
 gauge transformation that produced them from $G=0$. They are not gauge-equivalent, because the winding number is not
 changed by a small gauge transformation, and they are degenerate, because the action of each is zero.
@@ -200,7 +202,7 @@ are coherently superposed. This is the argument that makes the theta vacuum phys
 
 **The topological susceptibility.** The $\theta$-dependence of the vacuum energy is
 $E(\theta)=\tfrac12\chi_t\theta^2+\dots$ at small angle, with $\chi_t$ the topological susceptibility. The category
-quotes $\chi_t\approx(180\ \mathrm{MeV})^4$ from the lattice, and it is the number that fixes the axion's mass once the
+quotes $\chi_t\approx(5.88\times10^{-21})^{4}$ from the lattice, and it is the number that fixes the axion's mass once the
 axion's decay constant is chosen.
 
 **What the construction assumes.** That the winding number is defined, which requires the configuration space to be
@@ -321,8 +323,8 @@ periodicity. The axion's potential's period is $2\pi f_a$, the same statement re
 **The Derrick scaling.** $\lambda E_2+\lambda^{-1}E_4$ has a minimum at $\lambda_*=\sqrt{E_4/E_2}$ and a minimum value
 $2\sqrt{E_2E_4}$. Setting $E_4\to0$ sends the minimum to $\lambda_*=0$, which is the theorem's content.
 
-**The axion relation.** $m_a^2f_a^2=\chi_t$ with $\chi_t\approx(180\ \mathrm{MeV})^4$ gives
-$m_a\approx6\ \mu\mathrm{eV}\times(10^{12}\ \mathrm{GeV}/f_a)$ in the conventional units, which is the number the
+**The axion relation.** $m_a^2f_a^2=\chi_t$ with $\chi_t\approx(5.88\times10^{-21})^{4}$ gives
+$m_a\approx1.96\times10^{-25}\times(3.27\times10^{-8}/f_a)$, which is the number the
 axion literature quotes.
 
 **The consistency check across articles.** The instanton's action appears in this article, in the coefficient article
