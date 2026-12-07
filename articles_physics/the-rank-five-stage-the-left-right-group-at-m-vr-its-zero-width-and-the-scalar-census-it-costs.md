@@ -5,6 +5,8 @@
 
 ## Introduction
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The domain.** This article is a statement about one point of the ladder, and the point is the one the corpus passes through without dwelling on: the group that exists at $M_{\mathrm{VR}}$ and *only* at $M_{\mathrm{VR}}$. Above the scale the theory is one simple factor; below it the theory is the Standard Model's strong and electroweak groups. At the scale itself there is a third group, of the same dimension as the first and of larger rank than either, and it has no width.
 
 **The question.** Does the restructuring pass through an intermediate stage, does that stage occupy an interval of energy, what is its symmetry, what does it contain, and what carries it from one rung to the next?
@@ -43,7 +45,7 @@ The stage's price is a scalar, and that is the article's main result. The stage 
 
 That is a price, and it is a cheap one, and the article states it as a price and not as a deduction. The corpus already concedes that it cannot derive its scalar content; a right-handed doublet costs one acknowledgement of the same kind and changes no mass, no coupling and no bound. What it changes is a census, and the census is a number that should be printed with the field it counts.
 
-**Why the doublet leaves the running alone, stated because it is the first objection.** The doublet transforms as $(\mathbf4,\mathbf1,\mathbf2)$: the $\mathbf2$ is an $\mathrm{SU}(2)_R$ index, and $\mathrm{SU}(2)_R$ is one of the factors that *arrives* at $M_{\mathrm{VR}}$ and does not exist above it. A field carrying an index the group does not have is not a field of the phase, so the doublet is stage content and not ultraviolet content — it has no bearing on $b_0$ and no bearing on the pole. The running above $M_{\mathrm{VR}}$ therefore stays $b_0=\tfrac{34}{3}$ with the pole at $17\ \mathrm{GeV}$, and that is a statement the arrival picture forces rather than a convenience it allows. Had the doublet been a $\mathrm{SU}(4)$ multiplet with no weak index it would have cost $b_0$; being a weak doublet, it costs a census entry and nothing else.
+**Why the doublet leaves the running alone, stated because it is the first objection.** The doublet transforms as $(\mathbf4,\mathbf1,\mathbf2)$: the $\mathbf2$ is an $\mathrm{SU}(2)_R$ index, and $\mathrm{SU}(2)_R$ is one of the factors that *arrives* at $M_{\mathrm{VR}}$ and does not exist above it. A field carrying an index the group does not have is not a field of the phase, so the doublet is stage content and not ultraviolet content — it has no bearing on $b_0$ and no bearing on the pole. The running above $M_{\mathrm{VR}}$ therefore stays $b_0=\tfrac{34}{3}$ with the pole at $5.56\times10^{-19}$, and that is a statement the arrival picture forces rather than a convenience it allows. Had the doublet been a $\mathrm{SU}(4)$ multiplet with no weak index it would have cost $b_0$; being a weak doublet, it costs a census entry and nothing else.
 
 **What this article establishes.** That the stage is the group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, of dimension fifteen and rank five, the standard left–right symmetric group and not the Pati–Salam group; that its dimension equals $\mathfrak{su}(4)$'s while its rank exceeds it, which is the arithmetic certificate that the weak factors arrive beside the primordial force rather than emerge from it; that the fifteen generators are a six-for-six swap, six leaving as the sextet and six arriving as the weak pair; that its content is $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$ per generation, eight Weyl fields and four weak doublets; that the interval below it is $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ of dimension twelve and rank four; that its zero width follows from the interval's rank and not from a mechanism; and that its nine Goldstones are three more than the content supplies, so the census is $16=6+10$ for the matrix alone and $20=9+11$ once the right doublet is added.
 
@@ -238,7 +240,7 @@ Which means the honest status is this: the stage is not derived, it is named. Th
 
 What the arrival would have to look like to be more than naming. Three things, and the corpus has none of them: **a dynamics** in which the weak couplings are generated rather than inserted; **a criterion** distinguishing a factor that arrived at $M_{\mathrm{VR}}$ from one that was always there with all its bosons at that scale; and **a prediction** at a scale where the two differ. The corpus's own review states the consequence without softening it: *no experiment today separates it from the Standard Model.*
 
-And the observables that do exist are the same under either reading. Six leptoquarks of charge $\pm\tfrac23$ and $B-L=\pm\tfrac43$; a mass ratio $M_{X}/M_{W_{R}}=\sqrt2\,g_{4}/g_{R}$, with the $\sqrt2$ the group's and the ratio free; tree-level $K_{L}\to\mu e$ suppressed by $(M_{W}/M_{X})^{2}\simeq10^{-7}$; and the bound $M_{\mathrm{VR}}\gtrsim250$ TeV, which is a *lower* bound and is met by raising the scale. None of these distinguishes arrival from coincidence of scales at the same threshold, because no experiment reaches the threshold.
+And the observables that do exist are the same under either reading. Six leptoquarks of charge $\pm\tfrac23$ and $B-L=\pm\tfrac43$; a mass ratio $M_{X}/M_{W_{R}}=\sqrt2\,g_{4}/g_{R}$, with the $\sqrt2$ the group's and the ratio free; tree-level $K_{L}\to\mu e$ suppressed by $(M_{W}/M_{X})^{2}\simeq10^{-7}$; and the bound $M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$, which is a *lower* bound and is met by raising the scale. None of these distinguishes arrival from coincidence of scales at the same threshold, because no experiment reaches the threshold.
 
 So the article's claim about the arrival is deliberately weaker than the corpus's rhetoric and stronger than nothing. A factor that is not a subalgebra cannot be reached by breaking — that is a theorem. The fifteen can be read as nine kernel plus six index-borne — that is arithmetic. The step from those two to *the factor is born at $M_{\mathrm{VR}}$* is a postulate, it is the corpus's, and this article marks it as one.
 
@@ -500,8 +502,8 @@ Three sentences in the corpus should be corrected with it, and all three have th
 | --- | --- |
 | $G_{\mathrm{int}}$ | the group at $M_{\mathrm{VR}}$, $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, dim $15$, rank $5$ |
 | 3-2-2-1, 3-2-1, 3-1 | the stage, the interval and the endpoint, by their factor dimensions |
-| $M_{\mathrm{VR}}$ | the restructuring scale, $\gtrsim250$ TeV, bounded below by $K_{L}\to\mu e$ |
-| $v$, $v_{C}$ | the electroweak vacuum $246$ GeV and the restructuring's own value, $v_{C}=\sqrt2\,v/g_{4}$ |
+| $M_{\mathrm{VR}}$ | the restructuring scale, $\gtrsim8.17\times10^{-15}$, bounded below by $K_{L}\to\mu e$ |
+| $v$, $v_{C}$ | the electroweak vacuum $8.04\times10^{-18}$ and the restructuring's own value, $v_{C}=\sqrt2\,v/g_{4}$ |
 | $iD$ | $\operatorname{diag}(-3i,i,i,i)$, the generator direction; $\operatorname{ad}(iD)$ has spectrum $0^{9}\oplus(\pm4i)^{3}$ |
 | the sextet | $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$, $Q=\pm\tfrac23$, $32v^{2}$ in the array normalisation |
 | survives, breaks, arrives | subalgebra annihilated by the vacuum; subalgebra lost; factor borne by an index |
