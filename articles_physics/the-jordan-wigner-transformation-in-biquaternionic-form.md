@@ -343,7 +343,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R} .
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 The two act from the left; what separates them is the conjugation $\natural$, not a change of side. The mass is the one term of the pair that mixes the two chiralities.
 

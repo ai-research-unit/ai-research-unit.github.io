@@ -1,5 +1,8 @@
 # __Congruence Twistors and the Fields They Generate__
 
+<!-- migration: name — the letter $c$ in this article is the curvature coefficient of $\mathrm{Ric}=cF\,I+L$,
+and the source's 'case $c=1$' is a value of that coefficient; not the speed of light. Read at the third pass. -->
+
 ----> <a href="../articles_physics_simplified/congruence-twistors-and-the-fields-they-generate_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

@@ -145,7 +145,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\,\tilde{Ξ}_{R} .
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 The first is the equation of the $R$ part and the second of the $L$ part. They are the two lines of one chiral pair, not two independent dynamics: eliminating one part gives the massive Klein–Gordon equation, and in the massless case the lines decouple into $\tilde\nabla_\Phi\tilde{Ξ}_{R}=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=0$. The pair is complete as written, both lines acting from the left, and $\natural$ is the conjugation that separates them (*Operator and Calculus Conventions*, §*The Two Sides and the Renaming Theorem*).
 

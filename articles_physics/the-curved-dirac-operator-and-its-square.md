@@ -259,7 +259,7 @@ Minimal electromagnetic coupling adds a field-strength–spin term with the same
 | $D_{\imath}\tilde\Xi=\partial_{\imath}\tilde\Xi+\vec\Gamma_{\imath}\tilde\Xi$ | one-sided covariant derivative of the field |
 | $D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+\vec\Gamma_{\imath}\tilde Q+\tilde Q\vec\Gamma_{\imath}^{*}$ | two-sided covariant derivative of a vector |
 | $\tilde F_{\imath} D_{\imath}$ | the curved Dirac operator |
-| $1/(2\pi\,\nu_m)=\frac{1}{2\pi\,mc}$ | mass length |
+| $1/(2\pi\,\nu_m)=\frac{1}{2\pi\,m}$ | mass length |
 | $\Box_{g,\Phi}=\sum_{\imath,\jmath}G_{\imath\jmath}\nabla_{\imath}\nabla_{\jmath}$ | Laplace–Beltrami operator; $\vec\nabla_\Phi^{*}\vec\nabla_\Phi=-\Box_{g,\Phi}$ |
 | $\mathrm{Ric}$ | scalar curvature of the Gram metric |
 | $(\tilde F_{\imath} D_{\imath})^2=-\Box_{g,\Phi}+\tfrac14\mathrm{Ric}$ | Lichnerowicz square, taken on the basis operator |

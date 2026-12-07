@@ -11,7 +11,7 @@
 
 ### 1. Why lattice electrons look relativistic, and the cone
 
-Graphene is bipartite — a triangular Bravais lattice with a two-atom basis $A,B$ — and expanding the tight-binding bands about a zone corner gives $H=v_F\boldsymbol\sigma\cdot\vec p$ with $v_F\approx3.34\times10^{-3}\approx1/300$, the massless Dirac equation in two spatial dimensions with $v_F$ in place of $c$. Its energies are $E(\vec p)=\pm v_F\lvert\vec p\rvert$, linear and vanishing at $\vec p=0$: the bands touch at the Dirac point with no gap; adding $\mathcal G_{\mathrm{gap}}\sigma_z$ gives $E=\pm\sqrt{v_F^{2}p^{2}+\mathcal G_{\mathrm{gap}}^{2}}$, the Dirac equation with rest mass $m=\mathcal G_{\mathrm{gap}}/v_F^{2}$. The two bands meeting linearly form a cone; the six zone corners give six cones, of which two, $K_+$ and $K_-$, are inequivalent and the rest are related by symmetry. The half-integer Hall offset $\sigma_{xy}=\pm4(N+\frac12)e^{2}$ follows: the $\frac12$ is the Berry phase $\pi$ of a massless Dirac fermion winding about the Dirac point, and the factor $4$ is spin degeneracy times the valley degeneracy $g_v=2$.
+Graphene is bipartite — a triangular Bravais lattice with a two-atom basis $A,B$ — and expanding the tight-binding bands about a zone corner gives $H=v_F\boldsymbol\sigma\cdot\vec p$ with $v_F\approx3.34\times10^{-3}\approx1/300$, the massless Dirac equation in two spatial dimensions with $v_F$ in place of the invariant speed. Its energies are $E(\vec p)=\pm v_F\lvert\vec p\rvert$, linear and vanishing at $\vec p=0$: the bands touch at the Dirac point with no gap; adding $\mathcal G_{\mathrm{gap}}\sigma_z$ gives $E=\pm\sqrt{v_F^{2}p^{2}+\mathcal G_{\mathrm{gap}}^{2}}$, the Dirac equation with rest mass $m=\mathcal G_{\mathrm{gap}}/v_F^{2}$. The two bands meeting linearly form a cone; the six zone corners give six cones, of which two, $K_+$ and $K_-$, are inequivalent and the rest are related by symmetry. The half-integer Hall offset $\sigma_{xy}=\pm4(N+\frac12)e^{2}$ follows: the $\frac12$ is the Berry phase $\pi$ of a massless Dirac fermion winding about the Dirac point, and the factor $4$ is spin degeneracy times the valley degeneracy $g_v=2$.
 
 ### 2. Two isospins, and why the framework's two ideals are not them
 
@@ -32,7 +32,7 @@ A $p$–$n$ junction is an electrostatic step for the massless cone, and the mas
 | Material object | Framework object |
 | --- | --- |
 | two-component spinor | minimal left ideal |
-| $v_F\boldsymbol\sigma\cdot\vec p$ | massless Dirac operator with $c\to v_F$ |
+| $v_F\boldsymbol\sigma\cdot\vec p$ | massless Dirac operator with the invariant speed replaced by $v_F$ |
 | $E=\pm v_F\lvert\vec p\rvert$ | mass shell in the massless limit |
 | gap-opening term | mass term, relating the two components of the pair |
 | helical edge states | spinor structure with the Kramers sign |

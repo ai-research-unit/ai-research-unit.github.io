@@ -4563,3 +4563,137 @@ found a real defect in each of the last two passes.
 
 **5. `word = 6`, `angle = 61`, `mixed = 529`.** All verified false; §*item 6* of the previous pass carries the
 arithmetic for `mixed` (`× 3.06×10^{19} GeV` restores every flagged number to a familiar scale).
+
+## The twin as an oracle, and the letters that were never the speed — 2026-12-07, fourth pass at `e718338c0`
+
+The third pass left three blind spots and said the third — *a twin that disagrees with its parent* — was the only
+fittable one. This pass fitted it first, because it is the only check in this note that returns a verdict instead
+of a reading list. It found the misses; and then the same idea that makes it work, **a `c` that the page itself
+defines**, took fifteen pages out of the `open` queue with no sentence read.
+
+### 1. What the twin diff compares, and which direction is an oracle
+
+`articles_internal/migration_twin_diff.py` pairs every `articles_physics/X.md` with `X_simplified.md`, scans both
+with the same scanner, and reports the pair only when the two disagree. 1 045 pairs, 400 live, 192 asymmetric:
+
+| asymmetry | pairs | what it means |
+|---|---|---|
+| twin bare `c`, parent none | 92 | **the twin is behind.** The parent already reads the target, so the twin has a leftover |
+| parent bare `c`, twin none | 87 | the twin dropped the display; **no oracle**, it says nothing about the parent |
+| parent shaped (`c2`, `quo`, `mc`), twin none | 12 | the same, on a shaped site |
+| twin shaped, parent none | 1 | `the-relativistic-central-force-problem`, and it is a declaration (§5) |
+
+**Only the first row is an oracle.** The second row is the larger temptation and the worse one: a twin that
+omits a display usually *simplified it away*, and reading its silence as "the parent is clean" is how a pass
+closes a page it never checked. The third row is the useful half of the same thing: a `c2` in the parent and no
+`c2` in the twin is a display the twin never carried, so the parent's `c2` is the original.
+
+### 2. Six twins that were behind their parents — 16 sites, and every one of them was a leftover
+
+| twin | was | now | why the parent was right |
+|---|---|---|---|
+| `the-functional-integral-in-biquaternionic-form_simplified` | `$ic(-i\tau)=c\tau$`, `$ir'_t e_t\mapsto c\tau e_t$`, "keeping `$h$` and `$c$` explicit" | `$i(-i\tau)=\tau$`, `$\mapsto\tau e_t$`, "with no factor of the speed" | the parent's operator reads `\tau e_t` |
+| `coarse-graining-and-the-biquaternion-entropy-functional_simplified` | `$i\,c\rho_H$` | `$i\,\rho_H$` | the entropy current is `\rho_H` at `c=1` |
+| `nine-carriers-…_simplified` | `$\omega_0r/c$` | `$\omega_0r$` | the mix of conventions the parent had already removed |
+| `the-length-that-exists-only-because-of-the-loop_simplified` | `$1/(4\pi^2 m_i c\lambda)$` | `$1/(4\pi^2 m_i\lambda)$` | the parent's box and summary both read without the speed |
+| `dirac-matter-graphene-…_simplified` | `with $c\to v_F$`, "in place of `$c$`" | "the invariant speed replaced by `$v_F$`", "in place of the invariant speed" | the parent: "with `$v_F$` in place of the invariant speed" |
+| `quantum-gravity-in-the-biquaternion-framework-…_simplified` | `$\beta=2\pi c/\kappa$`, and `$c$ the light speed` in its symbol list | `$\beta=2\pi/\kappa$`, declaration dropped | the parent's own scope line: `$\beta=2\pi/\kappa$` |
+
+**The pattern is exact: in all six the parent was already converted and the twin carried the pre-migration
+expression.** That is what a twin is — the same claim written later — and it is why the diff is cheap and the
+reading is not: the twin told us *what the answer looks like*, not *whether the parent was right*.
+
+### 3. Twelve pages where the parent was behind the twin — 22 sites
+
+The mass-shell family the third pass converted left its tail: `\nu_m=m c` in six parents, `\pm m c`, the `m c`
+coefficient, `1/(2\pi m c)`, `i c\rho_H`, `i\vec E - c\vec B`. Twelve parents, one deletion each, and in every
+case the twin already read the target. **The third pass closed the mass-shell block by shape and missed the
+pages where the same shape was spelled `m\,c` or `i\,c\rho_H`** — a `\nu_m = m c` with a thin space and a
+`\nu_m=mc` without are the same site, and the scanner's `mc` shape sees both, but a human reading a diff of the
+two passes would not have.
+
+### 4. The letter that is a name: a definition is the only thing that scales
+
+Thirteen pages left `open` on a *definition*, not on a reading:
+
+| definition on the page | the letter is | pages |
+|---|---|---|
+| `c=\cos\theta`, `c=\cos 2\theta`, `c^2=1-s^2` | a cosine | 4 |
+| `c=\vec u_b\cdot\vec u_r`, `c=\vec n\cdot\vec e` | a dot product, a cosine without the word | 2 |
+| `c=Q_te_t`, `c=e_t`, `J'=R_c` | the central algebra element | 3 |
+| `c=Z`, `c=V`, `c=L`, `c=Q` | a single capital-letter coefficient | 3 |
+| `a+bi+cj+dk` | the third quaternion coefficient | 2 |
+| `c=0.8+0.3i` | a complex parameter of an exponential | 1 |
+
+**`c` as a name is the majority class in what remains, and it has a signature the scanner can read: the page
+writes the definition down.** `DEF_NAME` and `QUAT` are that signature, and they are the last additions to the
+instrument that paid for themselves — fifteen files moved out of `open` with no sentence read (thirteen here,
+two more in §5).
+
+**Three of those pages say it in prose, and only the marker can carry a prose verdict.** `the-harmonic-analysis-
+a-change-of-description`, `the-solutions-of-the-degenerate-scalar-case` and `congruence-twistors-and-the-fields-
+they-generate` now carry `<!-- migration: name … -->`, and the scanner reads that word and puts them in `name`
+rather than `exempt`. **A marker that names its kind is counted; a marker that says `pending` still is not.**
+
+### 5. `c=1` is not a signature of the speed, and it is sometimes the opposite
+
+`congruence-twistors-and-the-fields-they-generate` has `Ric = c\,F\,I + L` and "the source's (50) is the case
+`c=1`" — the *coefficient's* value, not the constant. `the-relativistic-central-force-problem-in-biquaternionic-
+form` has the notation row `| $c=1$ | Speed of light (the vacuum value in these units) |` — the *declaration*
+form, which the third pass ruled legitimate ("a page may state that a constant is one; it may not print it").
+**One string, two verdicts, and the difference is whether the sentence is about the page or about a parameter.**
+The first is a marker; the second is not an edit and not a defect.
+
+### 6. Two instrument errors, both found by testing a page whose answer was known
+
+**A marker was counted as a site.** `body_of` scanned the whole file, so a page that documented its verdict
+grew *worse* the more carefully it documented it: 3 → 5, 6 → 10, 3 → 6 sites, all of them inside the marker's
+own sentence. Comments are now stripped before the count.
+
+**Two neighbouring displays spelled an expression neither of them contained.** Spans were joined with a space,
+so `$\nu_m=m$` followed by `$c$` read as `\nu_m = m c` — a mass-shell site invented out of a comma. The join is
+now `"$ "`, and the correction removed **12 work sites, 5 `quo` and 1 `c2` from the census** without touching a
+page. (`curved-spacetime-kms-and-modular-flow` and `equilibrium-partition-function-in-a-moving-frame` were the
+two pages that led to it; both had already been converted, and both were being counted as work.)
+
+**A third, smaller one: the previous pass's `medium files 3` was a filtered print, not a bucket.** The same
+scanner with `--all` reports 140. **A census line without its file list is a quotation, not a measurement**, and
+this note has now printed three of them.
+
+### 7. The census, before and after
+
+```
+committed scanner, corpus as it stands      this pass's scanner
+open   726 files  1488 work                 open   711 files  1435 work   c2 68  quo 12
+stated  11        119                       stated  11        116
+exempt   7        104                       exempt   4         67
+medium 138       3639                       medium 140       3612
+ghost   58        304                       ghost   58        303
+field   45        174                       field   45        170
+name     8         99                       name    24        150
+```
+
+**Net: 15 pages reclassified by definition, 38 sites removed by editing across 21 files, 11 pages closed
+outright.** The `open` bucket is now 643 files of bare `c` only and 68 files with a shape.
+
+### 8. What remains, in order
+
+**1. 711 open files, 1 435 work sites: 643 pages where the only thing to read is a bare `c`.** That is the
+queue, and it is a reading list. The 68 shaped pages are the ones a rule can still move.
+
+**2. `medium`, 140 files, 3 612 work sites — the largest bucket and the one no pass has ever read.** It is not a
+defect bucket: a varying local speed is legitimate and the migration has nothing to say about it. But *no page in
+it has been checked*, and the bucket grew by two when a wave speed defined as its own ratio (`c^2=\mathcal T/
+\rho`, the string) was recognised for what it is.
+
+**3. Twelve pairs where the twin is clean and the parent is not** — `nothing-at-tree-level-to-approximate`
+(21 | 7), `minimal-coupling-at-one-loop` (15 | 4 and 14 | 6), `the-operators-of-the-algebra` (13 | 6),
+`landau-levels-in-biquaternionic-form` (7 | 2), `two-ratios-that-are-not-one` (8 | 2). **These are the cheapest
+remaining sites in the corpus**: the twin shows the converted form, so each is a comparison and a deletion.
+
+**4. The counters are unchanged and still false**: `mixed = 529`, `angle = 61`, `word = 6`. Verified in the
+second and third passes; nothing this pass touched that class.
+
+**5. The deploy copy has not been rebuilt.** The build scripts are named `AI_do_not_build*.py`, which reads as an
+instruction, so this pass did not run them; the `.md` sources are ahead of the deploy folder for every page
+edited above.

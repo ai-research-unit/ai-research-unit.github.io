@@ -63,6 +63,8 @@ MEDIUM = re.compile(
     r"|speed of light in the medium"
     r"|in the medium"
     r"|c\s*=\s*c_0"
+    # c^2 = T/rho: a page that defines a wave speed of its own by its ratio
+    r"|c\s*\^\s*2\s*=\s*[A-Za-z\\][^,;$\n]{0,20}/\s*[A-Za-z\\]"
 )
 # A notation table that gives c a meaning answers half the question, and only
 # half: the row is read against the shapes. The prose form ("one factor c is the
@@ -81,6 +83,15 @@ GHOST = re.compile(r"Faddeev|ghost|Grassmann|BRST|antighost")
 # A page that defines c as the cosine of a half angle, c = cos(theta/2), spends
 # every bare c as that name: the page reads as a rotation, not a speed.
 COSINE = re.compile(r"(?<![A-Za-z\\])c\s*=\s*\\cos")
+# A page may define c as something that is neither a cosine nor the speed, and
+# say so in one equation: c = u_b . u_r (a cosine without the word), c = 0.8+0.3i
+# (a complex parameter of an exponential).  Both are names.  c = 1 and c = c_0
+# are excluded because those are the statement that the speed *is* one.
+DEF_NAME = re.compile(
+    r"(?<![A-Za-z\\])c\s*=\s*(?:\\vec|[-+]?\d*\.?\d+\s*[-+]\s*\d*\.?\d*\s*i|[A-Z][A-Za-z]?)"
+)
+# A quaternion coefficient: a+bi+cj+dk names the third basis coefficient c.
+QUAT = re.compile(r"(?<![A-Za-z\\])c\s*[jk](?![A-Za-z])")
 # The "above m c" family spends c as a scalar amplitude of a potential, and the
 # threshold itself as m c: both are one symbol doing two jobs in one family.
 FIELD_FILE = re.compile(r"above-m-c|above-\$m-?c\$")
@@ -117,13 +128,20 @@ def spans(text):
 
 
 def body_of(text):
+    # A marker records a verdict *about* the letter and names it in its own
+    # sentence; counting the marker as a site made a documented page look worse
+    # the more carefully it was documented.
+    text = re.sub(r"<!--.*?-->", " ", text, flags=re.S)
     text = re.sub(r"```.*?```", " ", text, flags=re.S)
-    raw = " ".join(spans(text))
+    # The spans are joined with "$" so that two neighbouring displays cannot
+    # spell an expression that neither of them contains: "\nu_m=m" next to a
+    # display starting "$c$" read as $\nu_m = m c$.
+    raw = "$ ".join(spans(text))
     return NUMBER.sub(r"\1", NOISE.sub(" ", SUB_C.sub(" ", NAME.sub(" ", raw))))
 
 
 def named_of(text):
-    raw = " ".join(spans(re.sub(r"```.*?```", " ", text, flags=re.S)))
+    raw = "$ ".join(spans(re.sub(r"```.*?```", " ", re.sub(r"<!--.*?-->", " ", text, flags=re.S))))
     return len(NAME.findall(raw)) + len(SUB_C.findall(raw))
 
 
@@ -152,11 +170,11 @@ def scan(path):
     elif GHOST.search(text) and re.search(r"\\bar\s*\{?\s*c", text):
         role = "ghost"
     elif (mk := MARKER.search(text)) and "pending" not in mk.group(0):
-        role = "exempt"
-        ev_def = mk.group(0)[19:67].strip()
+        role = "name" if re.search(r"migration:\s*name", mk.group(0)) else "exempt"
+        ev_def = re.sub(r"^<!--\s*migration:\s*", "", mk.group(0)).strip()[:48]
     elif TOLMAN.search(text) or MEDIUM.search(text) or MEDIUM.search(twin_text(path)):
         role = "medium"
-    elif COSINE.search(text):
+    elif COSINE.search(text) or DEF_NAME.search(text) or QUAT.search(text):
         role = "name"
     else:
         role = "open"
@@ -172,7 +190,8 @@ def scan(path):
     elif role == "ghost":
         ev = GHOST.search(text).group(0)
     elif role == "name":
-        ev = COSINE.search(text).group(0)[:48]
+        hit = COSINE.search(text) or DEF_NAME.search(text) or QUAT.search(text)
+        ev = hit.group(0)[:48] if hit else ev_def
     elif role in ("stated", "exempt"):
         ev = ev_def[:48]
     return {"path": str(path), "role": role, "counts": counts, "total": total, "evidence": ev}

@@ -137,7 +137,7 @@ representative** — a fixing condition — and the four-component bracket then 
 condition must remove.
 
 **Why Maxwell cannot simply avoid the potential.** The algebra's preferred object is the field strength
-$\tilde{F}=i\vec E-c\vec B$: it is what the single equation is written for, it is invariant, and the equation is first
+$\tilde{F}=i\vec E-\vec B$: it is what the single equation is written for, it is invariant, and the equation is first
 order. That is exactly what disqualifies it as a canonical variable. A first-order equation admits no Legendre transform,
 and there is no local Lagrangian in four dimensions whose Euler–Lagrange equation is the first-order Maxwell system when
 $\tilde F$ alone is varied — the algebraic invariant $\tilde F\tilde F^{\natural}$ varies to $\tilde F=0$, not to the field
@@ -264,7 +264,7 @@ is the boundary dependence. The regulator rung states the details.
 
 **The photon's two.** $k^{2}=0$ is the masslessness; $k\cdot\epsilon=0$ is the Lorenz condition, removing one of the four components of $\epsilon$ and leaving three; the residual gauge transformation $\epsilon\mapsto\epsilon+ik$ identifies one further direction. Two remain. The three removals are a first-class pair and a gauge choice, and the little group of a null momentum, $E(2)$, is where the two-dimensional representation lives.
 
-**The fermion's two.** The Dirac equation is four equations for four components, but $\slashed p$ has eigenvalues $\pm mc$ on shell and hence rank two, so the solution space is two-dimensional — the two spin projections. The massless case also gives two, because $E(2)$ carries a two-dimensional spin-$\tfrac12$ representation: the one place where massive and massless counts agree.
+**The fermion's two.** The Dirac equation is four equations for four components, but $\slashed p$ has eigenvalues $\pm m$ on shell and hence rank two, so the solution space is two-dimensional — the two spin projections. The massless case also gives two, because $E(2)$ carries a two-dimensional spin-$\tfrac12$ representation: the one place where massive and massless counts agree.
 
 **The scalar's two.** The Klein–Gordon equation is second order, so its solution space at fixed momentum is two-dimensional; for a complex scalar those two real dimensions are particle and antiparticle.
 

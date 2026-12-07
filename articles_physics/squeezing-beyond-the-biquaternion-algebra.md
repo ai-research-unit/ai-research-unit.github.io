@@ -35,7 +35,7 @@ a^\dagger=\sqrt{\pi m\,\omega}\,r_x-i\sqrt{\frac{1}{2\,\frac{1}{2\pi}\,m\,\omega
 [a,a^\dagger]=e_t .
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 Both $x$ and $p=-i\,\frac{1}{2\pi}\partial/\partial r_x$ are central operators: $x$ multiplies by a real scalar and $p$ is the central imaginary times a real derivative. Hence $a$ and $a^\dagger$ are central, and the **squeeze operator**
 
@@ -98,7 +98,7 @@ $$
 
 so the state is a minimum-uncertainty state at every $r$: squeezing redistributes the uncertainty between the quadratures but cannot reduce the product below $\frac{1}{4\pi}$. This is the algebraic reason squeezing is a legitimate operation of the framework: it is a central automorphism of the oscillator algebra, and the uncertainty product is fixed by the central commutator $[r_x,p]=i\,\frac{1}{2\pi}\,e_{t}$.
 
-The variances were verified numerically by direct quadrature in the position representation, in explicit arithmetic with lengths in units of $1/\nu_m$, frequencies in units of $\omega$ and actions in units of $\frac{1}{2\pi}$, and the width convention $\alpha=(\frac{2\pi\omega\nu_m}{c})\exp(2r)$. The squeezed vacuum is not a single oscillator state but a superposition of all the even-numbered states, and the computation used its position wave function in that superposition:
+The variances were verified numerically by direct quadrature in the position representation, in explicit arithmetic with lengths in units of $1/\nu_m$, frequencies in units of $\omega$ and actions in units of $\frac{1}{2\pi}$, and the width convention $\alpha=(2\pi\omega\nu_m)\exp(2r)$. The squeezed vacuum is not a single oscillator state but a superposition of all the even-numbered states, and the computation used its position wave function in that superposition:
 
 $$
 \begin{aligned}
@@ -234,7 +234,7 @@ Two further extensions are outside $\mathbb{B}$ for different reasons. The **inf
 
 The framework's central statement about unitarity — that a central Hamiltonian generates a $*$-unitary flow, $\exp(-i\theta_{\mathrm{evo}})$ with $\tilde H_\Psi$ Hermitian and central — is exactly what fails in each of these cases: a field-theoretic Hamiltonian has no finite trace, and a Lindbladian is not anti-Hermitian. Both are honest extensions, and both are beyond the algebra as the corpus uses it.
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
 ## What the Algebra Cannot Reach
 

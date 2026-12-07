@@ -479,7 +479,7 @@ The warrant. $\varrho\,e^{i\theta_{\mathrm{pha}}}$ is central, so it commutes wi
 
 The reading. The pairing that isolates the invariant is the one whose first factor is central, and it is the only one. For a four-momentum the modulus is the mass: the product of the two light-cone combinations, the one number that a change of frame cannot move. The energy is not that number — it is a component, it is the trace, and the trace is frame-dependent. The phase of the modulus carries the causal character when the norm is real: $0$ for a spacelike element, $\pi/2$ for a timelike one, undefined for a null one; and $\tfrac12\arg N$ in general. *The Hamilton Pairing: Mass as Modulus and the Complex Angle* carries the reading and its boundaries, and *The N Norm: Mass, Angle and the Cone* supplies the norm's own dictionary.
 
-**The limit. The identification of a modulus with a mass is an input of the corpus, not a theorem of the algebra.** The algebra supplies a central invariant and its phase; the name *mass*, the factor $mc$ and the assignment of units are physical choices, and the entry states them as choices.
+**The limit. The identification of a modulus with a mass is an input of the corpus, not a theorem of the algebra.** The algebra supplies a central invariant and its phase; the name *mass*, the factor $m$ and the assignment of units are physical choices, and the entry states them as choices.
 
 ### III.3.d — The Amplitude Is the Hermitian Factor, and Its Exponent Lies in One Sector
 

@@ -8,7 +8,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **Claim.** $\varepsilon=\lambda_m/(2\pi L)$ needs a theory-side length, and the nine massless vectors have none. The corner exists on sixteen of the twenty-five carriers — the three massive vectors, the twelve fermions and the scalar — so its domain is a proper subset of the roster. No other corner in the corpus has a restricted domain of this kind: the others take trivial values outside, this one does not exist.
 
 $$
-\boxed{\;\varepsilon=\frac{1}{2\pi m c L};
+\boxed{\;\varepsilon=\frac{1}{2\pi m L};
 \qquad 3+12+1=16\ \text{of}\ 25;\qquad
 \text{undefined on the nine massless vectors}.\;}
 $$

@@ -42,7 +42,7 @@ $V_{\mathrm{eff}}$.
    justify neglecting the terms that produced it.
 
 6. **The boost identity fails kinematically.** $\gamma$ and $\beta$ need a frame in which the mode is at rest; a
-   massless mode moves at $c$ in every frame, so $1/(\gamma\beta)$ has no referent on any of the sixteen.
+   massless mode moves at the limiting speed in every frame, so $1/(\gamma\beta)$ has no referent on any of the sixteen.
 
 7. **In the broken phase the corner works.** With masses generated, $\varepsilon$ is a number per mode and the
    ordinary expansion applies — the numerator is simply one the corner did not supply.

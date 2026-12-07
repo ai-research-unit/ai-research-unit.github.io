@@ -1,5 +1,8 @@
 # __The Solutions of the Degenerate-Scalar Case: Sixteen Modes at $\mu_{\Xi}$ and the Deformation Toward $\mathbf{15}\oplus\mathbf{1}$__
 
+<!-- migration: name — the letter $c$ in this article is the scalar coefficient of an element, $\Xi=c\mathbb 1$,
+with $\operatorname{tr}\Xi^{2}=4c^{2}$; not the speed of light. Read at the third pass; no site is work. -->
+
 ----> <a
 href="../articles_physics_simplified/the-solutions-of-the-degenerate-scalar-case_simplified.html">Simplified
 version of this article</a>

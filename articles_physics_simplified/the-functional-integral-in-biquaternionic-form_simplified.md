@@ -9,7 +9,7 @@
 
 ### 1. The field, the sector split, and why the action must be a scalar
 
-The field is a map $\tilde\Xi:\mathbb{R}^{3,1}\to\mathbb{B}$ with four complex coefficients — eight real components — at every point, split as $\tilde\Xi=\tilde\Xi_{-}+\tilde\Xi_{+}$ with $\tilde\Xi_{-}=\tfrac12(\tilde\Xi+\tilde\Xi^{\flat})\in\mathbb{B}_{\Phi}$ and $\tilde\Xi_{+}=\tfrac12(\tilde\Xi-\tilde\Xi^{\flat})\in\mathbb{B}_{\Psi}$, where $\flat=-{}^{*}$ is anti-Hermitian conjugation. A biquaternion is not a number, so a Lagrangian built from $\tilde\Xi$ is not automatically an action; the extraction is the trace, whose $e_{t}$ coefficient $\mathrm{Sc}(\tilde Q)=Q_{t}$ is the scalar part, and since that is complex the physical action is its real part, equivalently the real bilinear form $\langle\tilde Q,\tilde Q_{1}\rangle_{\mathbb{R}}=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde Q^{*}\tilde Q_{1})$ — twice the real part of the corpus's Hermitian form with the slots read in the other order, and distinct from the sign split of the biquaternion norm $\langle\cdot\rangle_{\natural}$. Hence for the central kinetic operator $W_{\mathrm{kinetic}}=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$ (with $\Box_{\Phi}=\tilde\nabla_{\Phi}(\tilde\nabla_{\Phi})^{\natural}=\sum_{\imath}\partial^{2}/\partial R_{\imath}^{2}$ and $\nu_{m}=mc$ the mass wave number),
+The field is a map $\tilde\Xi:\mathbb{R}^{3,1}\to\mathbb{B}$ with four complex coefficients — eight real components — at every point, split as $\tilde\Xi=\tilde\Xi_{-}+\tilde\Xi_{+}$ with $\tilde\Xi_{-}=\tfrac12(\tilde\Xi+\tilde\Xi^{\flat})\in\mathbb{B}_{\Phi}$ and $\tilde\Xi_{+}=\tfrac12(\tilde\Xi-\tilde\Xi^{\flat})\in\mathbb{B}_{\Psi}$, where $\flat=-{}^{*}$ is anti-Hermitian conjugation. A biquaternion is not a number, so a Lagrangian built from $\tilde\Xi$ is not automatically an action; the extraction is the trace, whose $e_{t}$ coefficient $\mathrm{Sc}(\tilde Q)=Q_{t}$ is the scalar part, and since that is complex the physical action is its real part, equivalently the real bilinear form $\langle\tilde Q,\tilde Q_{1}\rangle_{\mathbb{R}}=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde Q^{*}\tilde Q_{1})$ — twice the real part of the corpus's Hermitian form with the slots read in the other order, and distinct from the sign split of the biquaternion norm $\langle\cdot\rangle_{\natural}$. Hence for the central kinetic operator $W_{\mathrm{kinetic}}=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$ (with $\Box_{\Phi}=\tilde\nabla_{\Phi}(\tilde\nabla_{\Phi})^{\natural}=\sum_{\imath}\partial^{2}/\partial R_{\imath}^{2}$ and $\nu_{m}=m$ the mass wave number),
 
 $$
 S[\tilde\Xi]=\tfrac12\int d^{4}r\,\bigl\langle\tilde\Xi,W_{\mathrm{kinetic}}\tilde\Xi\bigr\rangle_{\mathbb{R}}+S_{\mathrm{int}}[\tilde\Xi]=\int d^{4}r\,\mathrm{Sc}\bigl(\tilde\Xi^{*}W_{\mathrm{kinetic}}\tilde\Xi\bigr)+S_{\mathrm{int}}[\tilde\Xi].
@@ -56,7 +56,7 @@ $$
 S_{E}[\xi]=\tfrac12\int d^{4}r_{E}\,\xi\bigl(-\Box_{\Phi}+4\pi^{2}\nu_{m}^{2}\bigr)\xi ,
 $$
 
-with kinetic operator $4\pi^{2}\nu_{\mathrm{eu}}^{2}+4\pi^{2}\nu_{m}^{2}$ in wave-number space, since $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ becomes $4\pi^{2}\nu_{\mathrm{eu}}^{2}$ after the rotation; the mass enters only through $\nu_{m}=mc$, the corpus keeping $h$ and $c$ explicit and using no natural units. Then
+with kinetic operator $4\pi^{2}\nu_{\mathrm{eu}}^{2}+4\pi^{2}\nu_{m}^{2}$ in wave-number space, since $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ becomes $4\pi^{2}\nu_{\mathrm{eu}}^{2}$ after the rotation; the mass enters only through $\nu_{m}=m$, with no factor of the speed in the operator. Then
 
 $$
 Z_{0}[J]=\exp\Bigl(\tfrac12\int d^{4}\nu_{\mathrm{eu}}\,\frac{J(-\nu)J(\nu)}{4\pi^{2}(\nu_{\mathrm{eu}}^{2}+\nu_{m}^{2})}\Bigr),
@@ -74,7 +74,7 @@ eight times that of a real scalar and four times that of a complex one; this det
 
 ### 6. The Euclidean rotation is a relabeling, and the measure is the gap
 
-The rotation replaces material time by imaginary time, $r'_{t}\mapsto-i\tau$, in the framework the identification $\mathbb{B}_{\Phi}\to\mathbb{B}_{H}$ with $ir'_{t}e_{t}\mapsto c\tau e_{t}$ — the relabeling $ic(-i\tau)=c\tau$ — under which $Q_{t}=iq'_{t}$ becomes the real $Q_{t}=c\tau$, the interval $-r_{t}^{\prime2}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}$ becomes the sum of squares $\sum_{\imath}Q_{\imath}^{2}$, and
+The rotation replaces material time by imaginary time, $r'_{t}\mapsto-i\tau$, in the framework the identification $\mathbb{B}_{\Phi}\to\mathbb{B}_{H}$ with $ir'_{t}e_{t}\mapsto \tau e_{t}$ — the relabeling $i(-i\tau)=\tau$ — under which $Q_{t}=iq'_{t}$ becomes the real $Q_{t}=\tau$, the interval $-r_{t}^{\prime2}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}$ becomes the sum of squares $\sum_{\imath}Q_{\imath}^{2}$, and
 
 $$
 e^{iS[\tilde\Xi]}\to e^{-S_{E}[\tilde\Xi]},\qquad

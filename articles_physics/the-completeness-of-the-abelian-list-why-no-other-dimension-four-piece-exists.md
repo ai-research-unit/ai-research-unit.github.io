@@ -112,7 +112,7 @@ With $\psi$ and $\bar\psi$ the dimension is three, so exactly one more unit is a
 must be contracted with a gamma matrix to be a Lorentz scalar, and the contraction is unique up to a total derivative
 and the equations of motion.
 
-**No derivative.** $\bar\psi\psi$ with coefficient $m c$ — the mass. The second bilinear, $\bar\psi\gamma_5\psi$, is
+**No derivative.** $\bar\psi\psi$ with coefficient $m$ — the mass. The second bilinear, $\bar\psi\gamma_5\psi$, is
 not independent: a chiral rotation $\psi\mapsto e^{i\beta\gamma_5}\psi$ changes it by a total derivative and leaves
 the kinetic term invariant, so it is a field redefinition. In the massless case it is a genuine symmetry and forbids
 the mass; in the massive case it removes the pseudoscalar from the parameter list.
