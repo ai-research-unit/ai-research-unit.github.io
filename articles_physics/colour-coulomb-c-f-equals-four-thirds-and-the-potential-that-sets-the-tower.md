@@ -11,9 +11,11 @@ effective density, and its colour content is one Casimir.
 
 **The term it exploits.** The quark bilinear's coupling to the time component of the gluon,
 $g_s\bar q\gamma^0T^aqA^a_0$, together with the $G^2$ term that gives the field its propagator. In the static limit
-these two produce $-\tfrac43\alpha_s/r$, and the coefficient comes entirely from $T^aT^a=C_F$.
+these two produce $-\tfrac43\alpha_s/(2\pi\,r)$, and the coefficient comes entirely from $T^aT^a=C_F$.
 
-**The number it prints.** $C_F=\tfrac43$ and $\tfrac43\alpha_s=0.356$ at $2$ GeV. It also prints the tower's size:
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The number it prints.** $C_F=\tfrac43$ and $\tfrac43\alpha_s=0.356$ at $6.5353\times10^{-20}$. It also prints the tower's size:
 four operators at order $1/m^2$, each relative to the Coulomb term by $v^2=0.25$, so the tower is a quarter of the
 leading term in charm and a tenth in bottom.
 
@@ -24,7 +26,7 @@ potential with a fundamental object: the potential is an effective term, and the
 **The answer.**
 
 $$
-\boxed{\;V(r)=-\frac{C_F\alpha_s}{r},\qquad C_F=\tfrac43,\qquad \frac{C_F\alpha_s}{1}=0.356\ \text{at }2\ \mathrm{GeV};
+\boxed{\;V(r)=-\frac{C_F\alpha_s}{2\pi\,r},\qquad C_F=\tfrac43,\qquad \frac{C_F\alpha_s}{2\pi}=0.0567\ \text{at }6.5353\times10^{-20};
 \qquad \text{tower: } 4\ \text{operators at } \mathcal O(1/m^2),\ \text{size } v^2\;}
 $$
 
@@ -40,7 +42,7 @@ potential the second quark feels. Each step is a truncation and each is stated.
 
 **The colour factor, computed.** The exchange between a quark and an antiquark in a colour-singlet state contracts
 $\sum_aT^a_{ij}T^a_{kl}$, and the singlet projector gives $T^aT^a=C_F\mathbf 1$ with $C_F=\tfrac43$ for the triplet.
-So the coefficient of $-1/r$ is $\tfrac43\alpha_s$, and no other colour factor enters at this order.
+So the coefficient of $-1/r$ is $\tfrac43\alpha_s/(2\pi)$, and no other colour factor enters at this order.
 
 **Why the factor is not free.** $C_F$ is fixed by the representation, and the representation is imported from the
 $\mathfrak{su}(3)$ the category uses. A fit to $C_F$ is a fit to the colour group, and the corpus's framing forbids
@@ -58,15 +60,15 @@ $v^2$ the Coulomb solution sets. Remove the Coulomb term and the tower has no sc
 
 **The static equation.** In the static limit the gluon's equation reduces to Gauss's law,
 $\partial_\imath G^{a\imath0}=g_s\bar q\gamma^0T^aq$, linearised in the field. Its solution for a point colour charge
-is $A^a_0=g_sT^a/(4\pi r)$, and the energy of the field is the potential.
+is $A^a_0=g_sT^a/(8\pi^2\,r)$, and the energy of the field is the potential.
 
 **The linearisation's status.** The full equation has the $f^{abc}$ term, and the linearisation drops it. The dropped
 term is of order $\alpha_s$ relative to the kept one, so the Coulomb solution is exact at order $\alpha_s^0$ in the
 potential's normalization and wrong at order $\alpha_s$ in its shape. That is what the next article in this corner
 prices.
 
-**The two channels from one equation.** The same equation with the singlet projector gives $-\tfrac43\alpha_s/r$ and
-with the octet projector gives $+\tfrac16\alpha_s/r$. The sign flip is a property of the projector and not of the
+**The two channels from one equation.** The same equation with the singlet projector gives $-\tfrac43\alpha_s/(2\pi\,r)$ and
+with the octet projector gives $+\tfrac16\alpha_s/(2\pi\,r)$. The sign flip is a property of the projector and not of the
 equation, which is why one equation produces an attractive and a repulsive channel.
 
 **What the equation does not know.** It does not know about confinement, because the linear term is not a solution of
@@ -97,15 +99,15 @@ the algebra and not about the expansion.
 **The tower's rungs.** At order $1/m^2$ the four operators are the magnetic moment $c_F$, the Darwin $c_D$ and the two
 annihilation coefficients $f_1$, $f_2$; each is suppressed relative to the Coulomb term by $v^2$. With $v^2=0.25$ in
 charm the tower's first rung is a quarter of the leading term, and with $v^2=0.1$ in bottom it is a tenth. That is what
-"the potential sets the tower" means: the same $C_F\alpha_s/r$ fixes the size of everything above it.
+"the potential sets the tower" means: the same $C_F\alpha_s/(2\pi\,r)$ fixes the size of everything above it.
 
 **The spacing the Coulomb term predicts.** A Coulombic spectrum has $E_n=-C_F^2\alpha_s^2m/(2n^2)$, so the $1S$ binding
-is $C_F^2\alpha_s^2m/2$. At $2$ GeV, $C_F\alpha_s=0.356$ and its square is $0.127$; with $m_c/2=0.635$ GeV the binding
-is $0.127\times0.635=0.081$ GeV. The observed charmonium spacing is $0.589$ GeV, seven times larger, and that factor is
+is $C_F^2\alpha_s^2m/2$. At $6.5353\times10^{-20}$, $C_F\alpha_s=0.356$ and its square is $0.127$; with $m_c/2=2.0749\times10^{-20}$ the binding
+is $0.127\times0.635=2.6468\times10^{-21}$. The observed charmonium spacing is $1.9246\times10^{-20}$, seven times larger, and that factor is
 the confinement the corner does not have.
 
-**What the solutions establish.** A tower whose rungs are $25$ per cent in charm, a binding of $81$ MeV from the
-Coulomb term alone, and a measured spacing of $589$ MeV. The corner's potential sets the tower and misses the spacing,
+**What the solutions establish.** A tower whose rungs are $25$ per cent in charm, a binding of $2.6468\times10^{-21}$ from the
+Coulomb term alone, and a measured spacing of $1.9246\times10^{-20}$. The corner's potential sets the tower and misses the spacing,
 which is the refusal the next article takes up.
 
 ## The Diagram and the Cross Section
@@ -125,13 +127,15 @@ $v^2$, while the potential's range is capped by $1/\Lambda_3$.
 
 ## The Chain
 
-**The chain from the Casimir to the spacing.** $C_F=\tfrac43$ gives the potential's coefficient $\tfrac43\alpha_s$,
-which at $2$ GeV is $0.356$. The coefficient gives the Bohr radius $1/(C_F\alpha_sm)$, which for charm is
-$1/(0.356\times1.27)=2.21\ \mathrm{GeV}^{-1}=0.44$ fm. The radius gives the binding $C_F\alpha_s/(2r)=0.356/(0.88)=0.40$
-GeV, and the binding gives the tower's rungs at $v^2=0.25$ of itself.
+**The chain from the Casimir to the spacing.** $C_F=\tfrac43$ gives the coupling product $\tfrac43\alpha_s$,
+which at $6.5353\times10^{-20}$ is $0.356$. The coefficient gives the Bohr radius $1/(C_F\alpha_sm)$, which for charm is
+$1/(0.356\times1.27)=2.21$ in units of $1/m_c$, i.e. $1.0764\times10^{19}$ Planck lengths; the page's other
+spelling of the same radius, $0.44$, is $1.0861\times10^{19}$. The radius gives the binding
+$C_F\alpha_s/(2r)=0.356/(0.88)=0.40$, i.e. $1.3071\times10^{-20}$, and the binding gives the tower's rungs at
+$v^2=0.25$ of itself.
 
-**Where the chain breaks.** The last step is the one the data contradict: the observed spacing is $0.589$ GeV against
-the Coulombic $0.081$ GeV, a factor $7.3$. So the chain is exact from the Casimir to the radius and fails from the
+**Where the chain breaks.** The last step is the one the data contradict: the observed spacing is $1.9246\times10^{-20}$ against
+the Coulombic $2.6468\times10^{-21}$, a factor $7.3$. So the chain is exact from the Casimir to the radius and fails from the
 radius to the spacing, and the failure's size is the confinement's.
 
 **What the chain establishes.** A sequence of four steps, three of which the corner controls and one of which it does
@@ -140,9 +144,9 @@ to know which of its predictions to trust.
 
 ## The Particular Cases
 
-**The singlet.** $-\tfrac43\alpha_s/r$: attractive, and the channel in which every quarkonium state lives.
+**The singlet.** $-\tfrac43\alpha_s/(2\pi\,r)$: attractive, and the channel in which every quarkonium state lives.
 
-**The octet.** $+\tfrac16\alpha_s/r$: repulsive, and the channel in which no bound state lives. The two channels'
+**The octet.** $+\tfrac16\alpha_s/(2\pi\,r)$: repulsive, and the channel in which no bound state lives. The two channels'
 coefficients differ by $\tfrac32\alpha_s$.
 
 **The pure-gauge case.** No quark bilinear, no Coulomb potential. The case deletes the term the whole tower is
@@ -154,21 +158,21 @@ which the effective theory is at its best.
 ## Checks
 
 1. **The Casimir.** $T^aT^a=C_F\mathbf 1$ with $C_F=\tfrac43$ for the triplet, so the coefficient is $\tfrac43$.
-2. **The potential's coefficient.** $\tfrac43\times0.2672=0.3563$ at $2$ GeV, in units where $r$ is in
-   $\mathrm{GeV}^{-1}$.
+2. **The potential's coefficient.** $\tfrac43\times0.2672=0.3563$ at $6.5353\times10^{-20}$; with $r$ in Planck lengths the coefficient is
+   $0.3563/(2\pi)=0.0567$.
 3. **The tower's relative size.** $v^2=0.25$ for charm and $0.1$ for bottom, so the tower is $25$ and $10$ per cent of
    the Coulomb term.
 4. **The operator count.** Four operators at $\mathcal O(1/m^2)$ and one Casimir, so the tower has four coefficients
    at leading order.
 5. **The channels' difference.** $\tfrac43+\tfrac16=\tfrac32$, so the octet's potential is the singlet's plus
-   $\tfrac32\alpha_s/r$.
+   $\tfrac32\alpha_s/(2\pi\,r)$.
 6. **The linearisation's error.** The dropped $f^{abc}$ term is $\mathcal O(\alpha_s)$ relative, which at
    $\alpha_s=0.2672$ is $27$ per cent of the kept term.
 
 ## Summary
 
 The Coulomb potential is not a term of the density but the static limit of two of its terms, and its colour content is
-one Casimir: $C_F=\tfrac43$, giving $-\tfrac43\alpha_s/r$ in the singlet and $+\tfrac16\alpha_s/r$ in the octet.
+one Casimir: $C_F=\tfrac43$, giving $-\tfrac43\alpha_s/(2\pi\,r)$ in the singlet and $+\tfrac16\alpha_s/(2\pi\,r)$ in the octet.
 
 The potential's job is to set a scale for a tower: four operators at order $1/m^2$, each a quarter of the Coulomb term
 in charm and a tenth in bottom. The tower has four coefficients and one Casimir at leading order, which is why the

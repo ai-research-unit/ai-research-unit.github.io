@@ -3,10 +3,12 @@
 ----> <a href="../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The Coulomb potential is not a term of the density: it is the static limit of the quark bilinear's coupling plus the curvature square. Its colour content is one Casimir, $C_F=\tfrac43$, giving $-\tfrac43\alpha_s/r$ in the singlet and $+\tfrac16\alpha_s/r$ in the octet. Its job is to set the scale of a tower of four $1/m^2$ operators, each a quarter of it in charm and a tenth in bottom.
+**Claim.** The Coulomb potential is not a term of the density: it is the static limit of the quark bilinear's coupling plus the curvature square. Its colour content is one Casimir, $C_F=\tfrac43$, giving $-\tfrac43\alpha_s/(2\pi\,r)$ in the singlet and $+\tfrac16\alpha_s/(2\pi\,r)$ in the octet. Its job is to set the scale of a tower of four $1/m^2$ operators, each a quarter of it in charm and a tenth in bottom.
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 $$
-\boxed{\;V(r)=-\frac{C_F\alpha_s}{r},\qquad C_F=\tfrac43,\qquad C_F\alpha_s=0.356\ \text{at }2\ \mathrm{GeV};\qquad
+\boxed{\;V(r)=-\frac{C_F\alpha_s}{2\pi\,r},\qquad C_F=\tfrac43,\qquad \frac{C_F\alpha_s}{2\pi}=0.0567\ \text{at }6.5353\times10^{-20};\qquad
 \text{tower: }4\ \text{operators at }\mathcal O(1/m^2),\ \text{size }v^2\;}
 $$
 
@@ -26,7 +28,7 @@ $$
 The bilinear gives $g_s\bar q\gamma^\mu T^aqA^a_\mu$; $A_0$ solves its equation with the charge density as source; the field's energy is the potential. Each step is a truncation and each is stated.
 
 ### 2. The colour factor
-$\sum_aT^a_{ij}T^a_{kl}$ with the singlet projector gives $T^aT^a=C_F\mathbf 1$, $C_F=\tfrac43$. So the coefficient of $-1/r$ is $\tfrac43\alpha_s$ and no other colour factor enters at this order.
+$\sum_aT^a_{ij}T^a_{kl}$ with the singlet projector gives $T^aT^a=C_F\mathbf 1$, $C_F=\tfrac43$. So the coefficient of $-1/r$ is $\tfrac43\alpha_s/(2\pi)$ and no other colour factor enters at this order.
 
 ### 3. Why it cannot be fitted
 $C_F$ is fixed by the representation, and the representation is imported. Fitting $C_F$ is fitting the colour group, which the corpus's framing forbids.
@@ -47,8 +49,8 @@ Each operator's matrix element is smaller than the Coulomb term by $v^2$: a quar
 It refuses $1/m^3$ without new operators, because at that order $d^{abc}$ enters and the colour content is no longer one Casimir.
 
 ### 9. The spacing the Coulomb term predicts
-A Coulombic spectrum has $E_n=-C_F^2\alpha_s^2m/(2n^2)$, so the $1S$ binding is $0.127\times0.635=0.081$ GeV. The observed
-charmonium spacing is $0.589$ GeV, seven times larger, and the factor is the confinement the potential does not have.
+A Coulombic spectrum has $E_n=-C_F^2\alpha_s^2m/(2n^2)$, so the $1S$ binding is $0.127\times0.635=2.6468\times10^{-21}$. The observed
+charmonium spacing is $1.9246\times10^{-20}$, seven times larger, and the factor is the confinement the potential does not have.
 
 ### 10. Where the potential comes from
 It is the static limit of one-gluon exchange between two colour charges, and its coefficient is the Casimir of the pair's
@@ -64,7 +66,7 @@ channel: $C_F=\tfrac43$ in the singlet and $\tfrac12C_A-C_F=\tfrac16$ in the oct
 ## Five-Sentence Summary
 
 1. The Coulomb potential is the static limit of two density terms, and its coefficient is one Casimir, $C_F=\tfrac43$.
-2. The same equation gives $+\tfrac16\alpha_s/r$ in the octet, because the projector's sign flips.
+2. The same equation gives $+\tfrac16\alpha_s/(2\pi\,r)$ in the octet, because the projector's sign flips.
 3. Its role is to set the scale for a tower of four $1/m^2$ operators.
 4. The tower is a quarter of the Coulomb term in charm and a tenth in bottom.
 5. The corner refuses a fitted Casimir, an exact Coulomb term, and a fundamental potential.
