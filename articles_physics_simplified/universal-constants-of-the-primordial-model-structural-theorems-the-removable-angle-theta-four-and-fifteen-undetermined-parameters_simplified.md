@@ -66,6 +66,8 @@ Thirteen of the constants are dimensionless and two have dimension two; the two 
 
 ### 6. Why the counts are forced, and why the values are not derived
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 One coupling and not fifteen, because $\mathrm{SU}(4)$ is one simple factor and a simple factor has one gauge coupling — the covariant derivative sits in all three kinetic terms, so one coupling reaches five of the seven interaction types, while four quartics and the Yukawa entries sit behind one shape each. Two masses and not sixteen, because only $\operatorname{tr}\Xi^2$ and $(\operatorname{tr}\Xi)^2$ are invariant at degree two. Four quartics and not five, because five monomials exist at degree four and the fifth carries a zero.
 
 One coupling with an imported boundary condition: it is matched to the measured strong coupling at the matching scale,
@@ -74,7 +76,7 @@ $$
 \alpha_4(M_X)=\alpha_s(M_X)=0.0581,\qquad b_0=\tfrac{34}{3}=11.333,\qquad \alpha_4(M_P)=0.0135,
 $$
 
-and what the corpus computes is the coefficient, not the value — the coefficient is a property of the content, the value a property of the world. The running is asymptotically free, and the pole the line would reach, $17\ \mathrm{GeV}$, lies far below the restructuring and is therefore outside the theory's claim. None of the constants is derived: a different $\lambda_1$ leaves the same group, the same fifteen directions and the same dimension — which is precisely why these are parameters and the theorems are not.
+and what the corpus computes is the coefficient, not the value — the coefficient is a property of the content, the value a property of the world. The running is asymptotically free, and the pole the line would reach, $5.56\times10^{-19}$, lies far below the restructuring and is therefore outside the theory's claim. None of the constants is derived: a different $\lambda_1$ leaves the same group, the same fifteen directions and the same dimension — which is precisely why these are parameters and the theorems are not.
 
 ### 7. The octet is not a piece of the fifteen
 
@@ -96,4 +98,4 @@ Above $M_{\mathrm{VR}}$ the only universal numbers are the theorems fifteen and 
 
 - The phase table of objects above and below, the objections section, the "numerals that are not structures" section, the verdict section, the summary, and the notation table and further reading.
 
-Kept: the two-part test; the phase's exclusions; both theorems with all three partitions, the identity remark and the three reasons; the three normalisations with both conversions; the $\theta_4$ display, its no-row status, the ledger count of seventeen, the period and both action numbers, the axial-anomaly licence and $\bar\theta_4$; the parameters table with the dimensionless count; both Yukawa counts and the tie; the seven sleeping constants; all three forcing arguments with $\alpha_4$, $b_0$, $\alpha_4(M_P)$ and $17\ \mathrm{GeV}$; and both readings of the eight.
+Kept: the two-part test; the phase's exclusions; both theorems with all three partitions, the identity remark and the three reasons; the three normalisations with both conversions; the $\theta_4$ display, its no-row status, the ledger count of seventeen, the period and both action numbers, the axial-anomaly licence and $\bar\theta_4$; the parameters table with the dimensionless count; both Yukawa counts and the tie; the seven sleeping constants; all three forcing arguments with $\alpha_4$, $b_0$, $\alpha_4(M_P)$ and $5.56\times10^{-19}$; and both readings of the eight.

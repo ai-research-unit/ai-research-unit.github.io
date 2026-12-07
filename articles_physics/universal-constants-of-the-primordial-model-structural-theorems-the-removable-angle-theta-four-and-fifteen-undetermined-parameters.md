@@ -170,6 +170,8 @@ $\theta_{4}$ is free, protected and unphysical at once, and only the first two a
 
 ## The Parameters
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The census counts structures, and the count is a ladder with a stated filter at every rung.
 
 $$
@@ -223,7 +225,7 @@ $$
 b_{0}=\tfrac{34}{3}=11.333,\qquad \alpha_{4}(M_{P})=0.0135 .
 $$
 
-The coefficient is a property of the content; the value is a property of the world. The running is asymptotically free, and the pole the line would reach, $17\ \mathrm{GeV}$, lies far below the restructuring and therefore outside the theory's claim.
+The coefficient is a property of the content; the value is a property of the world. The running is asymptotically free, and the pole the line would reach, $5.56\times10^{-19}$, lies far below the restructuring and therefore outside the theory's claim.
 
 None of the constants is derived. A different $\lambda_{1}$ leaves the same group, the same fifteen directions and the same dimension; that is precisely why these are parameters and the theorems of §*The Theorems* are not.
 
@@ -299,7 +301,7 @@ Two theorems are the universal content. The dimension is $15=4^{2}-1$, counted b
 
 The angle $\theta_{4}$ is not a constant of this phase. It is one coefficient of a total derivative with no row, periodic with period $2\pi$, free, and weighted by an instanton action of $108.2$. But the sixteen fermions are massless here, the axial anomaly is non-zero — eight times a single fundamental Dirac field's, every term in the sum positive — and a chiral rotation carries $\theta_{4}$ to zero, with $\bar\theta_{4}=\theta_{4}+\arg\det m$ fixed at zero by $m=0$. A coefficient a legitimate field redefinition removes is a redundancy, not a constant. It becomes genuine only with massive fermions, which is QCD's situation and not this phase's, and even then its effects carry $e^{-S}=1.1\times10^{-47}$.
 
-The constants of the action are parameters. Nineteen structures descend to eleven written rows and their constants; thirteen are dimensionless and two have dimension two; the counts are forced by simplicity, by the two invariant quadratics, by the fifth quartic's zero, and by $16-8=8$ for the Yukawa pair. The Yukawa block is where the total moves: one matrix carries eight real entries, six are copy-basis rotations, and two survive — so the model as written carries nine constants where the untied census prints fifteen. **The values are not derived**: $\alpha_{4}(M_{X})=\alpha_{s}(M_{X})=0.0581$ is imported, $b_{0}=\tfrac{34}{3}$ is computed, $\alpha_{4}(M_{P})=0.0135$, and the pole at $17\ \mathrm{GeV}$ lies outside the claim.
+The constants of the action are parameters. Nineteen structures descend to eleven written rows and their constants; thirteen are dimensionless and two have dimension two; the counts are forced by simplicity, by the two invariant quadratics, by the fifth quartic's zero, and by $16-8=8$ for the Yukawa pair. The Yukawa block is where the total moves: one matrix carries eight real entries, six are copy-basis rotations, and two survive — so the model as written carries nine constants where the untied census prints fifteen. **The values are not derived**: $\alpha_{4}(M_{X})=\alpha_{s}(M_{X})=0.0581$ is imported, $b_{0}=\tfrac{34}{3}$ is computed, $\alpha_{4}(M_{P})=0.0135$, and the pole at $5.56\times10^{-19}$ lies outside the claim.
 
 Three numerals are refused as structures. The trace norm is one direction printed in one of three normalisations, and every generator array has norm two with the $-3$ surviving only in a sum. The eight is a fermion count or a frame-dependent choice of eight directions, never a part of the boson dimension. And the parameter total is a bookkeeping number that the tie moves.
 
@@ -339,7 +341,7 @@ Three numerals are refused as structures. The trace norm is one direction printe
 - [The Coefficients Above $M_{\mathrm{VR}}$](the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html), for the block table, the eight Yukawa entries and the two constants outside the census.
 - [The Boundary of the List Above $M_{\mathrm{VR}}$](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html), for the seven absences, the six zero rows, and $\theta_{4}$ outside the census rather than declined inside it.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html), for the period, the action, the axial anomaly, and the chiral rotation that removes $\theta_{4}$ above $M_{\mathrm{VR}}$.
-- [The Primordial Coupling](the-primordial-coupling.html), for $b_{0}=\tfrac{34}{3}$, the imported boundary condition, the running to $0.0135$ and the pole at $17\ \mathrm{GeV}$.
+- [The Primordial Coupling](the-primordial-coupling.html), for $b_{0}=\tfrac{34}{3}$, the imported boundary condition, the running to $0.0135$ and the pole at $5.56\times10^{-19}$.
 - [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html), for eleven rows, seven interaction types, and one coupling reaching five of them.
 - [Charge Quantisation from the Fourth Line](charge-quantisation-from-the-fourth-line-one-trace-one-third.html), for the three normalisations of one direction and their norms.
 - [Construction of the Axf Matrices of the Fifteen Generators](construction-of-the-axf-matrices-of-the-fifteen-generators.html), for the printed arrays, the norm two on all fifteen, and the $-3$ that survives only in the sum.
