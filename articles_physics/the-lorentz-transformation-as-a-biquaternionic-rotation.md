@@ -366,17 +366,19 @@ Everything so far derives the transformation; nothing so far says what *selects*
 
 Three nineteenth-century optical experiments bear on the kinematics, at different orders in the velocity ratio $\beta = v/c$.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | Experiment | Order in $\beta$ | What it measures | Result |
 |---|---|---|---|
-| Aberration of starlight, Bradley, 1725 | first | the apparent direction of a star as the Earth's velocity turns through the year | $20.50$ arcsec of annual shift, equal to the classical $\tan\alpha = \beta$ |
+| Aberration of starlight, Bradley, 1725 | first | the apparent direction of a star as the Earth's velocity turns through the year | $9.9387\times10^{-5}$ of annual shift, equal to the classical $\tan\alpha = \beta$ |
 | Light drag in moving water, Fizeau, 1851 | first | the speed of light in water of velocity $v$ | the Fresnel fraction $1-1/n^2$ of $v$, which is $0.435$ at $n = 1.33$ |
-| Ether drift, Michelson 1881, Michelson and Morley 1887 | second | the round-trip light time in two perpendicular arms | null, where about $0.37$ fringe was expected at $3.0\times10^{4}$ m s$^{-1}$ |
+| Ether drift, Michelson 1881, Michelson and Morley 1887 | second | the round-trip light time in two perpendicular arms | null, where about $0.37$ fringe was expected at $1.0\times10^{-4}$ |
 
-**Aberration settles nothing by itself.** The classical value $\tan\alpha = \beta$ follows from a ballistic picture of light as well as from a wave in a stationary ether. At the Earth's orbital speed $v = 2.979\times10^{4}$ m s$^{-1}$ one has $v/c = 9.94\times10^{-5}$, which is $20.50$ arcsec in angle, the observed annual shift; the experiment shows a relative velocity between the Earth and the incoming light, but not which kinematics governs it.
+**Aberration settles nothing by itself.** The classical value $\tan\alpha = \beta$ follows from a ballistic picture of light as well as from a wave in a stationary ether. At the Earth's orbital speed $v = 9.937\times10^{-5}$ one has $v/c = 9.94\times10^{-5}$, which is $9.9387\times10^{-5}$ in angle, the observed annual shift; the experiment shows a relative velocity between the Earth and the incoming light, but not which kinematics governs it.
 
 **Fizeau's drag is first order, and it is a partial drag.** An ether neither dragged nor displaced predicts no dependence on the water's motion, and a fully dragged ether predicts the whole $v$; what is measured is the fraction $1-1/n^2$ of Fresnel's formula, that is $0.435$ for $n = 1.33$. Historically this was accommodated by postulating a partial drag of the ether by the medium — an inserted property, of the same kind as the contraction below — so the experiment does not by itself refute the Galilean kinematics. Its place in the record is different: the relativistic velocity-addition formula reproduces Fresnel's fraction exactly at first order, so the experiment that motivated a drag hypothesis became a confirmation of the Lorentz kinematics.
 
-**Michelson–Morley is second order, and it is the decisive one.** The ether wind enters as $(v/c)^2$, which is $1.0\times10^{-8}$ at $v = 3.0\times10^{4}$ m s$^{-1}$; the expected fringe shift is this factor times the effective optical path divided by the wavelength, which for the standard effective arm of about $11$ m and $\lambda = 590$ nm is $0.37$ fringe, within the interferometer's reach. The measured shift was consistent with zero. The source's summary of the difficulty is that the result made the ether "immobile with respect to the Earth", which is geocentric and contradicts both aberration and Fizeau; what had to be abandoned was the classical interpretation itself.
+**Michelson–Morley is second order, and it is the decisive one.** The ether wind enters as $(v/c)^2$, which is $1.0\times10^{-8}$ at $v = 1.0\times10^{-4}$; the expected fringe shift is this factor times the effective optical path divided by the wavelength, which for the standard effective arm of about $2.71514\times10^{35}$ and $\lambda = 1.4563\times10^{28}$ is $0.37$ fringe, within the interferometer's reach. The measured shift was consistent with zero. The source's summary of the difficulty is that the result made the ether "immobile with respect to the Earth", which is geocentric and contradicts both aberration and Fizeau; what had to be abandoned was the classical interpretation itself.
 
 ### The Classical Rescue and Its Price
 
