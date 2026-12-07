@@ -36,7 +36,7 @@ The two equations of the reading are the algebra's own operators acting on that 
 
 $$
 \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde\Xi=0,
-\qquad \nu_m=mc,
+\qquad \nu_m=m,
 $$
 
 where $\Box_\Phi$ is central with real coefficients, so the one biquaternion equation is four complex equations, one per coefficient. The spinor case is the biquaternionic Dirac equation, one element acting on another by left multiplication,
@@ -51,7 +51,7 @@ Both are the subjects of their own articles (the Klein–Gordon equation in biqu
 
 "Relativistic" is a property of the algebra and not an add-on. A Lorentz transformation is invertible acting by multiplication, $\tilde\Xi\mapsto\tilde M\tilde\Xi$ with $N(\tilde M)=1$, and the quaternionic norm $N=\langle\tilde\Xi\rangle_{\natural}$ is central, so it is carried into itself. The d'Alembertian is central. Nothing is added to make the equation covariant; the covariance is the multiplication.
 
-"Quantum" in this reading is quantum-mechanical and not quantized. The constant $\frac{1}{2\pi}$ enters twice: through the wave number $\nu_m=mc$, and through the phase, which carries the action in units of $\frac{1}{2\pi}$. One field is present. There is no Fock space, no creation operator, no vacuum state and no trace. The reading is first-quantized throughout, and the quantized field is the subject of *Biquaternion Universe Quantum Fields*.
+"Quantum" in this reading is quantum-mechanical and not quantized. The constant $\frac{1}{2\pi}$ enters twice: through the wave number $\nu_m=m$, and through the phase, which carries the action in units of $\frac{1}{2\pi}$. One field is present. There is no Fock space, no creation operator, no vacuum state and no trace. The reading is first-quantized throughout, and the quantized field is the subject of *Biquaternion Universe Quantum Fields*.
 
 ## Why a Fluid Is the Right Word
 
@@ -79,7 +79,7 @@ A fluid at an event is described by a density, a velocity and the internal varia
 | --- | --- | --- | --- | --- |
 | $\varrho$ | real, positive | $\varrho>0$ | density, $\rho_{\mathrm{num}}=\varrho^{2}$ | the scale |
 | $e^{i\theta_{\mathrm{pha}}}$ | central imaginary | $(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ | action, $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | the phase |
-| $\tilde U_{\Psi,\mathrm b}$ | Hermitian positive | $\theta_{\mathrm{rpd}}\ge0$, unit axis $\vec u_{\mathrm b}$ | four-velocity, $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | the boost |
+| $\tilde U_{\Psi,\mathrm b}$ | Hermitian positive | $\theta_{\mathrm{rpd}}\ge0$, unit axis $\vec u_{\mathrm b}$ | four-velocity, $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$ | the boost |
 | $\tilde u_{\mathrm r}$ | real unit | $\theta_{\mathrm{axr}}\in[0,2\pi]$, unit axis $\vec u_{\mathrm r}$ | spin direction, $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | the rotor |
 
 The velocity and the spin are the two non-central factors, and each is read by its own bilinear. The boost is the Hermitian factor and the rotor is the real-unitary factor, so the algebra separates what a fluid separates: the motion and the internal rotation. The current reads the density and the boost. The spin reads the density and the rotor. The phase is read by neither, and it is read only by the argument of the quaternionic norm.
@@ -92,7 +92,7 @@ The velocity and the spin are the two non-central factors, and each is read by i
 
 The three rows are the fluid's whole observable content, and the last row is where the angle lives. The angle enters no current and no spin. That is the precise sense in which the field carries an angle that no bilinear of the algebra sees, and it is the reason the phase can be moved between the factors of the word without consequence.
 
-The velocity row is the spinor row, and the scalar case reads its velocity from the phase. $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$ is the boost's own velocity and it is the four-velocity of the spinor fluid. A central field has $\tilde U_{\Psi,\mathrm b}=e_t$, so the formula returns $i\,e_t$, the velocity of a field at rest, whatever the field's momentum. The scalar fluid's velocity is the phase gradient, $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ with $\tilde P_{\Phi}=\tilde\nabla_\Phi S$, and the two agree in form, $\gamma(i\,e_t+\vec v)$, because the momentum carries in its temporal component the $\gamma$ that the collapsed boost cannot supply. So *the current reads the density and the boost* is the spinor rule; the scalar rule is *the current reads the density and the phase*. The Spin-Zero Fluid works the second, and The Spin-Half Fluid of the Biquaternion Dirac Field the first.
+The velocity row is the spinor row, and the scalar case reads its velocity from the phase. $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$ is the boost's own velocity and it is the four-velocity of the spinor fluid. A central field has $\tilde U_{\Psi,\mathrm b}=e_t$, so the formula returns $i\,e_t$, the velocity of a field at rest, whatever the field's momentum. The scalar fluid's velocity is the phase gradient, $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ with $\tilde P_{\Phi}=\tilde\nabla_\Phi S$, and the two agree in form, $\gamma(i\,e_t+\vec v)$, because the momentum carries in its temporal component the $\gamma$ that the collapsed boost cannot supply. So *the current reads the density and the boost* is the spinor rule; the scalar rule is *the current reads the density and the phase*. The Spin-Zero Fluid works the second, and The Spin-Half Fluid of the Biquaternion Dirac Field the first.
 
 The factor of two in the angle is not decoration. The field carries $e^{i\theta_{\mathrm{pha}}}$ and the norm carries $e^{2i\theta_{\mathrm{pha}}}$, so every bilinear built from the norm runs at twice the field's rate. For a superposition of two branches the density beats at the difference of their rates and the norm's argument runs at their sum, and the density is insensitive to the sign of the angle.
 
@@ -210,15 +210,15 @@ The family is thirty-six articles in three places. This one opens the eight that
 | $\vec u_{\mathrm r}$ | Unit axis of the rotor |
 | $\tilde U_{\Psi,\mathrm b}$ | The Hermitian positive boost factor |
 | $\tilde u_{\mathrm r}$ | The real unit rotor factor |
-| $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-velocity of the fluid |
+| $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-velocity of the fluid |
 | $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor |
-| $\vec v=c\tanh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ | Three-velocity |
+| $\vec v=\tanh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ | Three-velocity |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | The current |
 | $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\tilde S_{\Psi}$ | The spin element, Hermitian |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Sign of the scalar part against the modulus; $\pm1$ on $\Sigma_{10}$, where the scalar case sits; $\varrho\,e^{i\theta_{\mathrm{pha}}}$ |
-| $c$ | The limiting speed of the frame structure |
+| $c$ | The limiting speed of the frame structure, which is one |
 
 ## Further Reading
 

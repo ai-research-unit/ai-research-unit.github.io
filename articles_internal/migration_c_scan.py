@@ -60,6 +60,13 @@ MEDIUM = re.compile(
     r"|in the medium"
     r"|c\s*=\s*c_0"
 )
+# A notation table that gives c a meaning answers half the question, and only
+# half: the row is read against the shapes. The prose form ("one factor c is the
+# whole of the difference") is not a definition and is deliberately not matched.
+DEF_ROW = re.compile(r"^\|\s*\$?c\$?\s*\|\s*([^|]{2,140})\|", re.M)
+LIGHT = re.compile(r"speed of light|light speed|velocity of light|limiting speed", re.I)
+
+
 GHOST = re.compile(r"Faddeev|ghost|Grassmann|BRST|antighost")
 # A page that defines c as the cosine of a half angle, c = cos(theta/2), spends
 # every bare c as that name: the page reads as a rotation, not a speed.
@@ -80,7 +87,10 @@ SHAPES = (
 # subscript is stripped when it holds a letter; a purely numeric one is kept, so
 # that c^{2} is still a square.
 NOISE = re.compile(
-    r"\\mathrm\{[^}]*\}|\\text\{[^}]*\}|\\operatorname\{[^}]*\}|\\[A-Za-z]+"
+    # \mathrm c is a named object (the critical field, the transpose), not the
+    # letter: the unbraced form is written five thousand times in the corpus.
+    r"\\mathrm\s*\{[^}]*\}|\\mathrm\s+[A-Za-z]|\\text\s*\{[^}]*\}|\\text\s+[A-Za-z]"
+    r"|\\operatorname\{[^}]*\}|\\[A-Za-z]+"
     r"|[\^_]\{(?![0-9]+\s*\})(?:[^{}]|\{[^{}]*\})*\}"
 )
 NUMBER = re.compile(r"\{(\d+)\}")
@@ -137,6 +147,11 @@ def scan(path):
         role = "name"
     else:
         role = "open"
+    if role == "open":
+        m = DEF_ROW.search(text)
+        if m and not LIGHT.search(m.group(1)) and len(re.findall(r"[A-Za-z]{3,}", m.group(1))) >= 2:
+            role = "stated"
+            ev_def = m.group(1).strip()
     ev = ""
     if role == "medium":
         hit = MEDIUM.search(text) or MEDIUM.search(twin_text(path))
@@ -145,6 +160,8 @@ def scan(path):
         ev = GHOST.search(text).group(0)
     elif role == "name":
         ev = COSINE.search(text).group(0)[:48]
+    elif role == "stated":
+        ev = ev_def[:48]
     return {"path": str(path), "role": role, "counts": counts, "total": total, "evidence": ev}
 
 
@@ -178,7 +195,7 @@ def main(argv):
               f"bare={c['bare']:4d}  {r['path']}"
               + (f"   [{r['evidence']}]" if r["evidence"] else ""))
     print()
-    for want in ("open", "medium", "ghost", "field", "name"):
+    for want in ("open", "stated", "medium", "ghost", "field", "name"):
         sel = [r for r in rows if r["role"] == want]
         if not sel:
             continue

@@ -13,13 +13,13 @@ $$
 \tilde{\Xi}=\Xi_t e_t+\Xi_x\vec e_x+\Xi_y\vec e_y+\Xi_z\vec e_z,
 $$
 
-with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$: four complex coefficients, eight real numbers. Nothing stands behind the element — no column, no spinor index, no separate state space, no minimal left ideal, no projector, no Clifford algebra; the field is the element and the operator is an element. The two equations of the reading are the algebra's own operators acting on it: the scalar case the biquaternionic Klein–Gordon equation $(\Box_{\Phi}-4\pi^{2}\nu_{m}^{2})\tilde{\Xi}=0$ with $\nu_{m}=mc$ (and $\Box_{\Phi}$ central with real coefficients, so the one biquaternion equation is four complex equations, one per coefficient); the spinor case the biquaternionic Dirac equation, one element acting on another by left multiplication,
+with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$: four complex coefficients, eight real numbers. Nothing stands behind the element — no column, no spinor index, no separate state space, no minimal left ideal, no projector, no Clifford algebra; the field is the element and the operator is an element. The two equations of the reading are the algebra's own operators acting on it: the scalar case the biquaternionic Klein–Gordon equation $(\Box_{\Phi}-4\pi^{2}\nu_{m}^{2})\tilde{\Xi}=0$ with $\nu_{m}=m$ (and $\Box_{\Phi}$ central with real coefficients, so the one biquaternion equation is four complex equations, one per coefficient); the spinor case the biquaternionic Dirac equation, one element acting on another by left multiplication,
 
 $$
 \tilde{\nabla}_{\Phi}\tilde{\Xi}_{R}=2\pi\nu_{m}\tilde{\Xi}_{L},\qquad(\tilde{\nabla}_{\Phi})^{\natural}\tilde{\Xi}_{L}=2\pi\nu_{m}\tilde{\Xi}_{R}.
 $$
 
-"Relativistic" is a property of the algebra and not an add-on: a Lorentz transformation is an invertible multiplication $\tilde{\Xi}\mapsto\tilde{M}\tilde{\Xi}$ with $N(\tilde{M})=1$ (the quaternionic norm unchanged), and $N$ is central so it is carried into itself; the d'Alembertian is central too, so the covariance *is* the multiplication. "Quantum" here is quantum-mechanical and not quantized: $\frac{1}{2\pi}$ enters twice — through $\nu_{m}=mc$ and through the phase, which carries the action in units of $\frac{1}{2\pi}$ — and there is one field, no Fock space, no creation operator, no vacuum, no trace.
+"Relativistic" is a property of the algebra and not an add-on: a Lorentz transformation is an invertible multiplication $\tilde{\Xi}\mapsto\tilde{M}\tilde{\Xi}$ with $N(\tilde{M})=1$ (the quaternionic norm unchanged), and $N$ is central so it is carried into itself; the d'Alembertian is central too, so the covariance *is* the multiplication. "Quantum" here is quantum-mechanical and not quantized: $\frac{1}{2\pi}$ enters twice — through $\nu_{m}=m$ and through the phase, which carries the action in units of $\frac{1}{2\pi}$ — and there is one field, no Fock space, no creation operator, no vacuum, no trace.
 
 ### 2. Why a fluid is the right word: the count, and the four types
 
