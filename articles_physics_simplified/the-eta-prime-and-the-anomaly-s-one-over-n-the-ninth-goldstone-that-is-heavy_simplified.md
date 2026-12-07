@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-eta-prime-and-the-anomaly-s-one-over-n-the-ninth-goldstone-that-is-heavy.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 5's axioms meet the spectrum at one term, the topological one: $\theta g_s^2/(32\pi^2)G\tilde G$. Its strength is the topological susceptibility $\chi_t=\mathcal O(N^0)$ against $f_\pi^2=\mathcal O(N)$, so $m_{\eta'}^2\propto1/N$: the ninth Goldstone becomes massless at $N=\infty$ and is heavy at $N=3$, where $m_{\eta'}/m_\pi=958/135=7.1$. And $\theta$'s coefficient and the $\eta'$'s mass are one parameter.
+**Claim.** Corner 5's axioms meet the spectrum at one term, the topological one: $\theta g_s^2/(32\pi^2)G\tilde G$. Its strength is the topological susceptibility $\chi_t=\mathcal O(N^0)$ against $f_\pi^2=\mathcal O(N)$, so $m_{\eta'}^2\propto1/N$: the ninth Goldstone becomes massless at $N=\infty$ and is heavy at $N=3$, where $m_{\eta'}/m_\pi=3.1304/4.4113=7.1$. And $\theta$'s coefficient and the $\eta'$'s mass are one parameter.
 
 $$
 \boxed{\;m_{\eta'}^2=\frac{2N_f\chi_t}{f_\pi^2}\propto\frac1N;\qquad
@@ -17,7 +17,7 @@ $$
 | corner | 5, the planar corner, with its axioms |
 | coordinate | $1/N\to0$ |
 | term exploited | $\theta g_s^2/(32\pi^2)G\tilde G$ |
-| number printed | $958/135=7.1$; $m_{\eta'}^2\propto1/N$ |
+| number printed | $3.1304/4.4113=7.1$; $m_{\eta'}^2\propto1/N$ |
 | refused | a massless $\eta'$ at $N=3$, an independent $\theta$, a hidden $U(1)_A$ |
 
 ## The Load-Bearing Ideas
@@ -37,8 +37,10 @@ At $N\to\infty$ the mass vanishes and the $\eta'$ joins the octet. The planar li
 ### 5. One parameter, two readings
 $\theta$'s coefficient and the $\eta'$'s mass are the same object: the vacuum energy is $\chi_t\theta^2/2$ and its curvature is the mass.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ### 6. The numbers
-$958/135=7.10$; $1/N=0.333$; $1/\sqrt3=0.577$; at $N=6$ the mass would be $958/\sqrt2=677$ MeV.
+$3.1304/4.4113=7.10$; $1/N=0.333$; $1/\sqrt3=0.577$; at $N=6$ the mass would be $3.1304/\sqrt2=2.2135$.
 
 ### 7. The chiral limit
 The octet's masses vanish as $m_q\to0$; the $\eta'$'s does not. That is why the ninth boson is not in the octet's multiplet.

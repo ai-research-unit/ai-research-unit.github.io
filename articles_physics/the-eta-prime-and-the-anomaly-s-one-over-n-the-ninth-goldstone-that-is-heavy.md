@@ -11,7 +11,9 @@ divergence is the one place where the density's $\theta$ parameter and the spect
 **The term it exploits.** $\theta g_s^2/(32\pi^2)G\tilde G$: the topological term, whose coefficient is the density's
 second parameter and whose physics is the $\eta'$'s mass.
 
-**The number it prints.** $m_{\eta'}=958$ MeV against $m_\pi=135$ MeV, a ratio $7.1$; and the anomaly's scaling
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The number it prints.** $m_{\eta'}=3.1304\times10^{-20}$ against $m_\pi=4.4113\times10^{-21}$, a ratio $7.1$; and the anomaly's scaling
 $m_{\eta'}^2\propto1/N$, so the ninth Goldstone becomes massless as $N\to\infty$ and is heavy at $N=3$.
 
 **What it refuses.** It refuses the $\eta'$ as a ninth Goldstone at $N=3$: it is heavy because the anomaly is not
@@ -22,10 +24,10 @@ refuses the $1/N$ scaling as a prediction of the mass: at $N=3$ the scaling give
 
 $$
 \boxed{\;m_{\eta'}^2=\frac{2N_f\chi_t}{f_\pi^2}\propto\frac{1}{N};\qquad
-\frac{m_{\eta'}}{m_\pi}=\frac{958}{135}=7.1;\qquad \frac{1}{N}=0.333,\quad \frac{1}{\sqrt N}=0.577\;}
+\frac{m_{\eta'}}{m_\pi}=\frac{3.1304}{4.4113}=7.1;\qquad \frac{1}{N}=0.333,\quad \frac{1}{\sqrt N}=0.577\;}
 $$
 
-**Standing.** $m_{\eta'}=958$ MeV, $m_\pi=135$ MeV; $\chi_t$ is the topological susceptibility, of order $N^0$, and
+**Standing.** $m_{\eta'}=3.1304\times10^{-20}$, $m_\pi=4.4113\times10^{-21}$; $\chi_t$ is the topological susceptibility, of order $N^0$, and
 $f_\pi^2$ of order $N$. $N_f=3$.
 
 ## The Gauge Promotion, the Anomaly and the Axioms
@@ -54,11 +56,11 @@ and refuse a $U(1)_A$ symmetry that the spectrum does not show.
 
 ## The Solutions
 
-**The masses.** $m_{\eta'}=958$ MeV, $m_\pi=135$ MeV, ratio $7.1$. The octet's members are at $135$ to $548$ MeV, so
+**The masses.** $m_{\eta'}=3.1304\times10^{-20}$, $m_\pi=4.4113\times10^{-21}$, ratio $7.1$. The octet's members are at $4.4113\times10^{-21}$ to $1.7907\times10^{-20}$, so
 the $\eta'$ sits well above them.
 
-**The scaling's numbers.** $m_{\eta'}^2\propto1/N$: between $N=3$ and $N=6$ the mass falls by $\sqrt2=1.41$, from $958$
-to $677$ MeV.
+**The scaling's numbers.** $m_{\eta'}^2\propto1/N$: between $N=3$ and $N=6$ the mass falls by $\sqrt2=1.41$, from $3.1304\times10^{-20}$
+to $2.2122\times10^{-20}$.
 
 **The susceptibility's order.** $\chi_t=\mathcal O(N^0)$: it does not grow with $N$, which is why the mass is suppressed
 and the anomaly is not.
@@ -72,7 +74,7 @@ $N$, so the mass squared is of order $1/N$. At $N=3$ that is $0.333$ of its larg
 $0.577$ of it: the anomalous contribution shrinks as the colour group grows, which is why the ninth Goldstone is heavy
 here and would be light in a world with more colours.
 
-**The ratio the formula prints.** $m_{\eta'}/m_\pi=958/135=7.1$, and the splitting is the anomaly's. Without the
+**The ratio the formula prints.** $m_{\eta'}/m_\pi=3.1304/4.4113=7.1$, and the splitting is the anomaly's. Without the
 anomaly the $\eta'$ would sit with the pions, at a mass set by the quark masses alone; with it the $\eta'$ is seven
 times heavier, and the seven is the topological susceptibility measured in units of $f_\pi^2m_\pi^2$.
 
@@ -97,7 +99,7 @@ evidence.
 ## The Chain
 
 **The chain from the anomaly to the mass.** The anomaly's coefficient $N_fg_s^2/(16\pi^2)$ gives the topological
-susceptibility $\chi_t$, which gives $m_{\eta'}^2=2N_f\chi_t/f_\pi^2$, which at $N=3$ gives $958$ MeV. The chain has four
+susceptibility $\chi_t$, which gives $m_{\eta'}^2=2N_f\chi_t/f_\pi^2$, which at $N=3$ gives $3.1304\times10^{-20}$. The chain has four
 links and the $1/N$ enters at the third, through $f_\pi^2\propto N$.
 
 **The chain's numbers.** $\chi_t$ is of order $N^0$ and $f_\pi^2$ of order $N$, so the mass squared is $1/N$ and the
@@ -110,7 +112,7 @@ identification's price.
 
 ## The Particular Cases
 
-**The $N=3$ case.** $m_{\eta'}=958$ MeV: the anomaly's full effect.
+**The $N=3$ case.** $m_{\eta'}=3.1304\times10^{-20}$: the anomaly's full effect.
 
 **The large-$N$ case.** $m_{\eta'}\to0$: the ninth Goldstone.
 
@@ -122,10 +124,10 @@ case where the one-parameter statement is most direct.
 
 ## Checks
 
-1. **The mass ratio.** $958/135=7.10$.
+1. **The mass ratio.** $3.1304/4.4113=7.10$.
 2. **The inverse colour number.** $1/3=0.333$.
 3. **The square-root scaling.** $1/\sqrt3=0.577$.
-4. **The six-colour mass.** $958/\sqrt2=677$ MeV.
+4. **The six-colour mass.** $3.1304/\sqrt2=2.2135$.
 5. **The susceptibility's order.** $N^0=1$ at any $N$: unsuppressed.
 6. **The decay-constant's order.** $f_\pi^2\propto N$, so $m_{\eta'}^2\propto1/N$.
 
@@ -133,7 +135,7 @@ case where the one-parameter statement is most direct.
 
 The $\eta'$ is the ninth Goldstone that is heavy: its mass comes from the anomaly, and the anomaly's strength is the
 topological susceptibility, of order $N^0$ against $f_\pi^2$ of order $N$. So $m_{\eta'}^2\propto1/N$: massless at
-$N=\infty$, $958$ MeV at $N=3$, seven times the pion's mass.
+$N=\infty$, $3.1304\times10^{-20}$ at $N=3$, seven times the pion's mass.
 
 The article's attribution is that $\theta$ and the $\eta'$'s mass are one parameter: the vacuum energy's curvature and
 the axial anomaly's strength. The axioms promote the symmetry and the anomaly breaks it, in one place.
@@ -145,8 +147,8 @@ ninth boson is heavy, and its heaviness is the anomaly's.
 
 | Symbol | Meaning |
 |---|---|
-| $m_{\eta'}$ | $958$ MeV |
-| $m_\pi$ | $135$ MeV |
+| $m_{\eta'}$ | $3.1304\times10^{-20}$ |
+| $m_\pi$ | $4.4113\times10^{-21}$ |
 | $\chi_t$ | the topological susceptibility, $\mathcal O(N^0)$ |
 | $f_\pi$ | the decay constant, $f_\pi^2\propto N$ |
 | $\theta$ | the density's second parameter |
