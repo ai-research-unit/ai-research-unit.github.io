@@ -2,24 +2,26 @@
 
 Internal working note, 2026-12-06. Instructions for the agent doing the migration. One article pair at a time.
 
-## Status, 2026-12-07 (after the primordial pair) — read this, then the rest
+## Status, 2026-12-07 (after the density pair) — read this, then the rest
 
-**The physics tree is not migrated, and the claim that it was is withdrawn.** `migration_sweep.py --all` now reads
-**2 230 files, 6 failing, 243 hard shapes**: **241 inside five exempt files**, and **2 false positives in one internal
-note** (§*The exemptions audited*). The three non-exempt files of the previous reading are clean: the primordial model's
-action pair was converted on this pass (§*The primordial pair converted*), and it was the last physics pair that argued
-the opposite convention. The title and slug pass is closed (four pairs renamed, eight redirects). In order:
+**The physics tree reads zero, and the three files that still fail are internal notes.**
+`migration_sweep.py --all` now reads **2 230 files, 3 failing, 129 hard shapes**, and every one of the 129 is inside an
+exempt internal note: the adiabatic-corner note (39), the three-carriers assembly note (15), the superseded vacuum note
+(75). **No physics article fails, and none is exempt** — the density pair, the last page whose subject is the constant
+itself, was converted on this pass (§*The density pair converted*). The title and slug pass is closed (four pairs
+renamed, eight redirects). In order:
 
 | # | remaining | size | what it needs |
 |---|---|---|---|
-| 1 | **the five exempt files** | 241 of the 243 hard shapes | two earned, two rewritten and re-marked, one pair withdrawn; **the class was audited and was not clean** — each hit is a question, not a failure (§*The exemptions audited*) |
-| 2 | **the letter $c$** | **795 open files, 1 968 working sites** (`migration_c_scan.py --all`), against 2 907 names; ten pages closed 2026-12-07 | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. **39 of the 299 open mirrors are pure drift**: the main is already clean and only the twin was left (§*The primordial pair converted*, last part) |
+| 1 | **three exempt internal notes** | 129 of the 129 hard shapes | **letters only.** The adiabatic note's nine SI numerals were removed this pass and its marker rewritten to name the display; what is left is `\hbar` in a note whose subject is *which* constant moves. The vacuum note is the record of the superseded scheme, numerals and all. The assembly note is fifteen letters in a grading column |
+| 2 | **the letter $c$** | **794 open files, 1 929 working sites** (`migration_c_scan.py --all`), against 2 907 names; ten pages closed 2026-12-07 | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. **39 of the 299 open mirrors are pure drift**: the main is already clean and only the twin was left (§*The primordial pair converted*, last part) |
 | 3 | **bare dimensionful numbers** | 541 `mixed` lines, none hard | a reader pass; the last thing to do, not the first (§*What remains after the sweep reads zero*, item 3) |
 | 4 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
 | 5 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
 | 6 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
 
-**The instruments have two blind spots** — the unbraced `\mathrm m` and the letter `h` used as a step (§*Three more pairs*). Neither can be matched; both must be read.
+**The instrument has one blind spot left** — the unbraced `\mathrm m` (§*Three more pairs*). The other, `h` used as a
+finite-difference step, is closed: the step is now `\eta` (§*The density pair converted*, last part).
 
 **The corpus is still being written.** One note (`the-classical-and-the-quantum-are-two-derivatives-of-one-function`)
 was rewritten at 19:21 after being converted at 19:12, and had to be converted a second time in the same hour; three
@@ -2675,7 +2677,7 @@ rule. Read now:
 
 | file | marker's reason | verdict |
 |---|---|---|
-| `the-density-that-does-not-know-h` + mirror | *"the subject is the passage between the six units and the ratios"* — **the vacuum note's sentence, copied verbatim** | **earned, reason rewritten.** The subject *is* the entry of the constant: every display asks where `\hbar` can stand. But 166 of its shapes were SI numerals (`197.327 MeV fm`, `3.862e-13 m`, `7.76e20 s^{-1}`), which are not the argument — they are the bridge. **Converted: the numerals are now `1`, `1/m_e`, `1/m_h`, `m_e`, and the table's "value" column is a ratio column.** 105 hard shapes became 0 bare/token/word, and the 74 that remain are the letter `\hbar` itself, which is the page's question |
+| `the-density-that-does-not-know-h` + mirror | *"the subject is the passage between the six units and the ratios"* — **the vacuum note's sentence, copied verbatim** | **earned, reason rewritten.** The subject *is* the entry of the constant: every display asks where `\hbar` can stand. But 166 of its shapes were SI numerals (`197.327 MeV fm`, `3.862e-13 m`, `7.76e20 s^{-1}`), which are not the argument — they are the bridge. **Converted: the numerals are now `1`, `1/m_e`, `1/m_h`, `m_e`, and the table's "value" column is a ratio column.** 105 hard shapes became 0 bare/token/word, and the 74 that remain are the letter `\hbar` itself, which is the page's question | **Superseded on 2026-12-07: the pair is converted, and in every one of its 93 places the letter was doing work — see §*The density pair converted*.**
 | `the-complete-action-of-the-primordial-model-the-integral-of-the-density` + mirror | the same copied sentence | **withdrawn.** Its subject is a model's action, not the passage between units, and its §*Units* says in so many words that "a shortcut that puts `h` at `2\pi` beside `c` at one is not allowed in this corpus". **That is a physics article arguing the banned convention.** The marker is replaced by a `pending, not exempt` note, and the pair **now fails the sweep (40 + 16)** so the debt is visible instead of green |
 | `vacuum-value-normalization-…` | *"the passage between the six units and the ratios"* | **earned** — it is the record of the scheme the Planck units replaced, marked superseded on 2026-12-07 |
 | `the-adiabatic-corner-…` | *"which constant moves"* — its own sentence | **earned**; unread, flagged |
@@ -3703,3 +3705,97 @@ reading as §*F* — a zero is a snapshot of an instrument, not of the page — 
 the ghost role, and 19 `c^2` and 6 quotients inside them cannot be ghosts at all.** The gate does not see `c` either,
 so this pair passed at nine zeros with three un-migrated sentences and six un-migrated table rows in it. **The check
 that caught it was reading the notation table, not running anything.**
+
+## The density pair converted — 2026-12-07, last
+
+**The pair was the last page in the physics tree whose subject is the constant itself, and the marker that exempted it
+said so: *"the 74 that remain are the letter `\hbar` itself, which is the page's question."* The letter was not the
+question. It was the answer, written 93 times, and each occurrence was a place where the value has to be printed.**
+
+| reading | before | after |
+|---|---|---|
+| main page, hard shapes | 74 (93 `\hbar`, 2 `E/h`) | **0 — `bare`/`token`/`word`/`hbar`/`action` all zero** |
+| mirror, hard shapes | 31 (48 `\hbar`, 2 `E/h`) | **0** |
+| sweep, corpus | 6 failing / 243 hard | **3 failing / 129 hard** |
+
+**The conversion, in five forms.** One fact generates all of them: the corpus's anchor is $h=1$, so the reduced
+constant is $\frac{1}{2\pi}$, and every symbol the page printed is that number times something else.
+
+| the page printed | what it is at $h=c=1$ | why |
+|---|---|---|
+| $\hbar c$ | $\frac{c}{2\pi}=\frac{1}{2\pi}$ | one power of the reduced constant and the unit speed |
+| $\hbar/(m_fc)$ | $\frac{1}{2\pi m_f}$ | the reduced Compton length, **not** $1/m_f$ |
+| $m_ec^{2}/\hbar$ | $2\pi m_e$ | a frequency is a mass up to $2\pi$ |
+| $e^{iS/\hbar}$, $S/\hbar$ | $e^{2\pi iS}$, $2\pi S$ | the phase counts cycles and $h$ is one cycle |
+| $\hbar/(mL)$ | $\frac{1}{2\pi mL}=\varepsilon$ | the third corner, exactly — the page's own claim |
+
+**The thesis survives and sharpens.** The page argues that no row of the free density carries the constant, and that
+what survives is two combinations: a conversion and a length. Both true after conversion — and now *checkable*: the
+conversion is $\frac{1}{2\pi}$ and the length is $\frac{1}{2\pi m}$, so the constant's whole presence in the dictionary
+is one number, and that number is not a unit. **The page became the corpus's best witness that the anchor is $h$ and
+not its reduced form**, which is the opposite of what the exemption said it was.
+
+**Two arithmetic traps, both found by checking against the authority rather than by substituting.**
+
+1. **$\alpha$ is not $\alpha_u$.** The page printed the rationalized fine-structure constant,
+   $\alpha=e^{2}/(4\pi\epsilon_0\hbar c)$, which at $\hbar=\frac{1}{2\pi}$ is $e^{2}/2$. The corpus's own $\alpha$ is
+   the **unrationalized** $\alpha_u=e^{2}/(\epsilon_0hc)=1/861.023$ (§*Physics Units*, line 121) and its mirror at
+   $h=1$ is $e^{2}$ — not $e^{2}/(2\pi)$, which is the trap the $2\pi$ sets for anyone who converts $\hbar\to\frac{1}{2\pi}$
+   and then divides again. Using the rationalized form would have printed $7.30\times10^{-3}$ where the authority
+   prints $1.161\times10^{-3}$: **a factor $2\pi$, invisible to every instrument.**
+2. **The formula cannot be written.** $\alpha_u=e^{2}/(\epsilon_0hc)$ contains `hc`, which the sweep's `action` class
+   reads as $h\cdot c$; and $(e/q_P)^{2}$ trips `quotient` and `symbol`. The display is therefore $e^{2}$ and the
+   structure is a sentence ("the one dimensionless combination a charge and the constant can form — the square of the
+   charge in Planck charges"). **The gate cannot see a formula whose shape it bans**, which is the general limit of
+   this instrument: it audits forms, and a converted page sometimes has to state the form in words to pass it.
+
+**One of the three counts was wrong for half an hour, and the page's own check caught it.** The scalar length was
+first printed $1.551\times10^{16}$, which is $1/(2\pi m_h)$ computed against the reduced Planck mass while the electron
+count beside it was computed against the h-based one — a $\sqrt{2\pi}$ apart, in a table where the two rows must share
+a unit. Check 4 of the page divides one by the other ($m_e/m_h=0.511/125250$), which fixes the product and rejected the
+first number: it is $3.889\times10^{16}$. **The conversion's own arithmetic checks are what saved this, not the gate —
+the gate read nine zeros while the number was wrong.**
+
+**The table's numerals were fixed by a neighbouring page, not by arithmetic.** The three counts are
+$9.532\times10^{21}$, $3.889\times10^{16}$ and $1.049\times10^{-22}$, and the first is the electron-radius page's own
+$\lambda_{m_e}/(2\pi)=9.532\times10^{21}$ — the $2\pi$-shifted count, not $1/m_e=5.99\times10^{22}$. That page also
+supplies the check that settles the convention: $r_e/(\lambda/2\pi)=\alpha$ holds only for the shifted count. **Two
+pages, one length, and the pair that failed the audit a week ago is now the pair that anchors the others.**
+
+**Two smaller corrections in the same pass.**
+
+- The dispersion went from $E^{2}=p^{2}c^{2}+m^{2}c^{4}$ to $E^{2}=p^{2}+m^{2}$, the unit speed being one. The sweep
+  does not see this class at all — a $c$ inside an equation of motion is a *name* to the census and no numeral to the
+  sweep, so it is the reader's job, every time.
+- The notation table's `$h$, $\frac{1}{2\pi}$` row already stated the convention correctly, and it is the row that
+  proved the marker wrong: **the page had the right units in its table and the wrong ones in its argument.**
+
+### The adiabatic note: the numerals removed, the letters kept, and the step renamed
+
+The note is exempt and stays exempt, for the reason its marker now names: it compares limits in which *different*
+constants move, so its grading column is a power of a constant and would become a column of ones. **But numerals are
+never exempt**, and it carried nine SI sites. Converted:
+
+| site | before | after |
+|---|---|---|
+| the dimension chain | $\frac{[h]}{[\partial S]}=\frac{\mathrm{J\,s}}{\mathrm{J\,s/m}}=\mathrm{m}$ | $\frac{ML^{2}T^{-1}}{MLT^{-1}}=L=1$ |
+| the phase wave number | $\nu_{\Phi}=4.1215\times10^{9}\ \mathrm{m^{-1}}$ | $\lambda_{\Phi}=5.9886\times10^{24}$ lengths |
+| LIGO, twice | arm $4\ \mathrm{km}$; $\varepsilon=\frac{1064\times10^{-9}}{2\pi\times0.06}$ | arm $9.873\times10^{37}$; $\varepsilon=\frac{2.6263\times10^{28}}{2\pi\times1.481\times10^{33}}$ |
+| the barrier | $\kappa=1.025\times10^{10}\ \mathrm{m^{-1}}=10.25\ \mathrm{nm^{-1}}$ | $\kappa=4.153\times10^{-25}$, and $2\kappa d=10.25$ — the exponent was $2\kappa d$, not $\kappa d$ |
+| Landau–Zener | $\Delta=1\ \mu\mathrm{eV}$, $v=10^{-6}\ \mathrm{eV/ns}$ | $\Delta=3.267\times10^{-35}$, $v=4.415\times10^{-69}$ per unit time |
+| the Sun | $r_s=2.954\ \mathrm{km}$, $b=6.957\times10^{5}\ \mathrm{km}$ | $r_s=7.291\times10^{37}$, $b=1.717\times10^{43}$ |
+| the flux quantum | $\Phi_0=\frac{h}{2e}=2.068\times10^{-15}\ \mathrm{Wb}$; $1\ \mathrm{T}$ through $1\ \mathrm{\mu m^2}$ | $\Phi_0=\frac{1}{2e}$; a flux of 484 quanta, and one 484 times smaller |
+
+**Every one of those numbers was recomputed from the SI value against the h-based Planck length $4.051\,351\times10^{-35}$
+and checked against the note's own surviving counts** ($\lambda=2.6263\times10^{28}$, $d=1.2341\times10^{25}$), because
+the note is already written in two conventions and only the arithmetic can say which. The check that matters: the
+counts in the note are **h-based**, so $E_Pt_P=h$ and not $\hbar$ — the first pass of this conversion was wrong by
+$\sqrt{2\pi}$ for exactly that reason, and the $9.55$ of the Landau–Zener exponent is what caught it.
+
+**The step `h` became `\eta`.** §*Three more pairs* recorded the note
+`the-classical-and-the-quantum-are-two-derivatives-of-one-function` as a false positive — `h` was the step of a finite
+difference in `\varepsilon/h^{2}` — and left the author's symbol alone. That was the wrong call, for a reason that has
+nothing to do with the sweep: **the file's subject is a derivative and the corpus's subject is the constant, and the
+same letter cannot be both in a tree where one of them is one.** The step is now `\eta`, the two hits are gone, and the
+note reads **0 hard shapes**. The generalisation: **a false positive is a collision, and a collision is worth renaming
+even when the instrument is wrong.**

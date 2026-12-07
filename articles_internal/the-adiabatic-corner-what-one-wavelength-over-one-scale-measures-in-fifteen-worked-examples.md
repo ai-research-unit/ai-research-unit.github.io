@@ -1,6 +1,6 @@
 # __The Adiabatic Corner: What One Wavelength Over One Scale Measures, in Fifteen Worked Examples__
 
-<!-- migration: dimensional audit. The note's subject is which constant moves: its rows compare the classical limit, where the action goes to zero, with the short-wavelength limit, where it does not, and the grading table prints the constants as letters. Setting them to one would delete the comparison. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
+<!-- migration: dimensional audit. The note compares limits in which different constants move -- row 1 sends the action to zero, row 4 sends a ratio of two lengths -- so its grading table must print the constants as letters, and the reduced constant stands as a letter, its value being $1/(2\pi)$ where $h=1$. The display that would break if $h$ were set to one is the grading table of the limits section: its column is a power of a constant and would become a column of ones, which is the comparison. Every SI numeral has been removed -- the lengths and the energies are Planck counts; the letters are the subject. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
 
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
 Model*, whose row 4 this note expands, and to *The Eikonal Limit and the Non-Quantum Limit: A Step-by-Step
@@ -58,7 +58,9 @@ same time, and the reverse. §5.1 puts both in one display.
 
 ### 2.1 The two lengths the theory supplies
 
-The corpus writes $h/2\pi$ for $\hbar$. Two lengths come from the two wave numbers of the state, and both are
+The corpus writes $1/(2\pi)$ for the reduced constant, because its anchor is $h=1$. This note keeps the letter
+$\hbar$ in the places where its subject is *which* constant moves, and declares the deviation here: wherever it prints
+$\hbar$, read $\frac{1}{2\pi}$. Two lengths come from the two wave numbers of the state, and both are
 functions of the parameters and the momentum:
 
 $$
@@ -98,7 +100,7 @@ $L\to\infty$ at fixed $\lambda_{\Phi}$, which is the envelope slow against its o
 **The writing that must not be used.** Row 4 was printed as $h/(2\pi\,\partial S)\to0$. Compute the dimension:
 
 $$
-\frac{[h]}{[\partial S]}=\frac{\mathrm{J\,s}}{\mathrm{J\,s/m}}=\mathrm{m}.
+\frac{[h]}{[\partial S]}=\frac{ML^{2}T^{-1}}{MLT^{-1}}=L=1 .
 $$
 
 So that expression is a length, and a length has no smallness: sending it to zero is a statement about a unit and
@@ -130,7 +132,7 @@ $\lambda_{\Phi}$.
 
 ### 2.4 The three lengths for the electron, numerically
 
-At $\beta=0.01$, $\nu_{\Phi}=4.1215\times10^{9}\ \mathrm{m^{-1}}$, so $\lambda_{\Phi}/(2\pi)=9.5311\times10^{23}$.
+At $\beta=0.01$, $\lambda_{\Phi}=5.9886\times10^{24}$ lengths, so $\lambda_{\Phi}/(2\pi)=9.5311\times10^{23}$.
 
 | $L$ | $\varepsilon_{\mathrm{ad}}$ | verdict |
 |---|---|---|
@@ -362,11 +364,11 @@ corner of §4.6 refuses superpositions of states.
 tree-level diagram: the pattern's *envelope* is present in full at $\ell=0$ and is an $\varepsilon_{\mathrm{ad}}^{2}$ effect in the
 adiabatic counting.
 
-**The sharpest example is an interferometer.** LIGO's arm length is $4\ \mathrm{km}$ and its beam radius is
-$r\simeq1.481\times10^{33}$ at $\lambda=2.6263\times10^{28}$, so
+**The sharpest example is an interferometer.** LIGO's arm length is $9.873\times10^{37}$ lengths and its beam radius
+is $r\simeq1.481\times10^{33}$ at $\lambda=2.6263\times10^{28}$, all counts, so
 
 $$
-\varepsilon_{\mathrm{ad}}=\frac{\lambda}{2\pi r}=\frac{1064\times10^{-9}}{2\pi\times0.06}=2.8\times10^{-6}.
+\varepsilon_{\mathrm{ad}}=\frac{\lambda}{2\pi r}=\frac{2.6263\times10^{28}}{2\pi\times1.481\times10^{33}}=2.8\times10^{-6}.
 $$
 
 The light is a ray to three parts in a million. The instrument is nevertheless an interferometer, and its signal is
@@ -550,10 +552,10 @@ needs the fringe *contrast* as a function of displacement may not, because the c
 
 ### 7.7 LIGO: $\varepsilon_{\mathrm{ad}}=2.8\times10^{-6}$, and it is still an interferometer
 
-Arm $4\ \mathrm{km}$, beam radius $1.481\times10^{33}$, $\lambda=2.6263\times10^{28}$:
+Arm $9.873\times10^{37}$, beam radius $1.481\times10^{33}$, $\lambda=2.6263\times10^{28}$:
 
 $$
-\varepsilon_{\mathrm{ad}}=\frac{1064\times10^{-9}}{2\pi\times0.06}=2.8\times10^{-6}.
+\varepsilon_{\mathrm{ad}}=\frac{2.6263\times10^{28}}{2\pi\times1.481\times10^{33}}=2.8\times10^{-6}.
 $$
 
 Each beam is a ray to three parts in a million. The instrument's signal is a phase difference between two paths.
@@ -590,10 +592,10 @@ $$
 At $V=1.307\times10^{-28}$ and $E\ll V$,
 
 $$
-\kappa=\frac{\sqrt{2m_{e}V}}{h/2\pi}=1.025\times10^{10}\ \mathrm{m^{-1}}=10.25\ \mathrm{nm^{-1}},
+\kappa=\frac{\sqrt{2m_{e}V}}{h/2\pi}=4.153\times10^{-25},
 $$
 
-so at $d=1.2341\times10^{25}$ the exponent is $10.25$ and $\left\lvert T\right\rvert^{2}=3.5\times10^{-5}$. Per
+so at $d=1.2341\times10^{25}$ lengths the exponent $2\kappa d$ is $10.25$ and $\left\lvert T\right\rvert^{2}=3.5\times10^{-5}$. Per
 $2.4683\times10^{24}$ the current changes by a factor $7.8$.
 
 **The reading, and the warning.** The exponent is the corner's phase continued to imaginary momentum, and it is
@@ -658,7 +660,7 @@ $$
 P=\exp\left(-\frac{2\pi\Delta^{2}}{\left(h/2\pi\right)v}\right).
 $$
 
-At $\Delta=1\ \mu\mathrm{eV}$ and $v=10^{-6}\ \mathrm{eV/ns}$,
+At $\Delta=3.267\times10^{-35}$ and $v=4.415\times10^{-69}$ per unit time, in Planck units,
 
 $$
 \frac{2\pi\Delta^{2}}{\left(h/2\pi\right)v}=9.55,\qquad P=7.1\times10^{-5}.
@@ -691,7 +693,7 @@ $$
 \theta=\frac{4GM}{b}=\frac{2r_{s}}{b},
 $$
 
-and the eikonal parameter is the half of it. For the Sun, $r_{s}=2.954\ \mathrm{km}$ and $b=R_{\odot}=6.957\times10^{5}\ \mathrm{km}$:
+and the eikonal parameter is the half of it. For the Sun, $r_{s}=7.291\times10^{37}$ and $b=R_{\odot}=1.717\times10^{43}$:
 
 $$
 \theta=8.49\times10^{-6}\ \mathrm{rad}=1.75^{\prime\prime},\qquad \varepsilon_{\mathrm{ad}}=\frac{r_{s}}{2b}=2.1\times10^{-6}.
@@ -708,11 +710,11 @@ The quantisation condition of §6.3 reproduced the Coulomb and oscillator spectr
 quantum of a ring:
 
 $$
-\Phi_{0}=\frac{h}{2e}=2.068\times10^{-15}\ \mathrm{Wb}.
+\Phi_{0}=\frac{h}{2e}=\frac{1}{2e}.
 $$
 
-A field of $1\ \mathrm{T}$ through $1\ \mathrm{\mu m^{2}}$ gives $\Phi/\Phi_{0}=484$, so the Aharonov–Bohm phase is
-$484$ full turns; a field of $2.07\ \mathrm{mT}$ through the same area gives exactly one.
+A flux of $484$ quanta, $\Phi=484\,\Phi_{0}$, gives an Aharonov–Bohm phase of $484$ full turns; a flux $484$ times
+smaller through the same area gives exactly one.
 
 **The reading, and the fine point.** The two paths of an Aharonov–Bohm ring are both stationary, so the corner keeps
 their interference and gets the phase right at order zero. What it cannot do is *predict* the contrast: the contrast
