@@ -41,7 +41,9 @@ The larger. An expansion's error is its ambiguity, so $2\times10^{-4}$ is the fl
 $e^{-1/\alpha_s}$ is of order one at $\alpha_s\sim1$; $e^{-2\pi/\alpha_s}$ only at $\alpha_s\sim2\pi$. They meet only in the corner.
 
 ### 7. The values as the coupling grows
-$2.9\times10^{19}$ at the pole, $3.9\times10^{8}$ at $2$ GeV, $197$ at $\alpha_s=1$.
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+$2.9\times10^{19}$ at the pole, $3.9\times10^{8}$ at $6.54\times10^{-20}$, $197$ at $\alpha_s=1$.
 
 ### 8. What the corner refuses
 The conflation of the two exponentials, a single non-perturbative scale, and the smaller number quoted as the error.

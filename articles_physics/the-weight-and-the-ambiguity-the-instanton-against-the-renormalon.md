@@ -111,11 +111,13 @@ $7\times10^{-24}$ and the renormalon's $2\times10^{-4}$ are kept in separate col
 
 ## The Particular Cases
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The instanton case.** $7\times10^{-24}$: the weight, and the smaller exponential at accessible couplings.
 
 **The renormalon case.** $2\times10^{-4}$: the ambiguity, and the larger one.
 
-**The $2$ GeV case.** $e^{-3.74}=2.4\times10^{-2}$ and $e^{-23.5}=6.1\times10^{-11}$: the ratio is $3.9\times10^{8}$.
+**The $6.54\times10^{-20}$ case.** $e^{-3.74}=2.4\times10^{-2}$ and $e^{-23.5}=6.1\times10^{-11}$: the ratio is $3.9\times10^{8}$.
 
 **The $\alpha_s=1$ case.** $e^{-1}=0.368$ and $e^{-6.28}=1.9\times10^{-3}$: the ratio is $197$, and the two mechanisms
 are meeting.
@@ -126,14 +128,14 @@ are meeting.
 2. **The weight.** $e^{-53.3}=7.1\times10^{-24}$.
 3. **The ambiguity's parametric size.** $e^{-8.48}=2.08\times10^{-4}$.
 4. **The ratio.** $e^{53.3-8.48}=e^{44.8}=2.9\times10^{19}$.
-5. **At $2$ GeV.** $e^{-3.74}=0.0237$; $e^{-23.5}=6.1\times10^{-11}$; ratio $3.9\times10^{8}$.
+5. **At $6.54\times10^{-20}$.** $e^{-3.74}=0.0237$; $e^{-23.5}=6.1\times10^{-11}$; ratio $3.9\times10^{8}$.
 6. **At $\alpha_s=1$.** $e^{-1}=0.368$; $e^{-6.283}=1.87\times10^{-3}$; ratio $197$.
 
 ## Summary
 
 The corner has two exponentials: the instanton's weight $7\times10^{-24}$ and the truncation's ambiguity
 $2\times10^{-4}$. Their ratio at the $Z$ pole is $2.9\times10^{19}$, and it falls as the coupling grows: $10^{8}$ at
-$2$ GeV and $10^{2}$ at $\alpha_s=1$.
+$6.54\times10^{-20}$ and $10^{2}$ at $\alpha_s=1$.
 
 The $2\pi$ belongs to the action and the $1$ to the factorial growth. The corner's characteristic number is the larger,
 because the ambiguity sets the precision.
