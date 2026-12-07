@@ -143,7 +143,7 @@ The interpretation adds no prediction and no gravity. It is a repackaging of Gor
 | $i$ | Central scalar imaginary, $i^2=-1$ |
 | $\mathbb{B}_{\Phi}$ | Material sector, $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ |
 | $\langle\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}=\sum_{\imath} Q_{\imath}^2$ | Biquaternion norm; null cone $N=0$ |
-| $c=1/\sqrt{\epsilon\mu}$, $c_0=1$ | Medium speed and vacuum speed, the latter the unit |
+| $c=1/\sqrt{\epsilon\mu}$, $c_0=1$ | Medium speed and vacuum speed; $\epsilon$ and $\mu$ are pure numbers, the latter the unit |
 | $n=c_0/c$ | Refractive index |
 | $\delta_{\imath\jmath}=(1,1,1,1)$, $Q_t=i q'_t$ | The one metric; the framework's interval is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |
 | $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$, $\sum_{\imath} v_{\imath} v_{\imath}=-1$ | Gordon's optical metric |

@@ -11,7 +11,7 @@ The question is fair. Real spacetime works. General relativity describes gravity
 
 This article lays out the motivations. They are not proofs. They are structural hints — reasons to suspect that the real slice is a projection of something larger, and that the complex structure is doing work that the real formalism hides.
 
-Throughout, the symbol $c$ denotes the **speed of light in the medium**, $c = 1/\sqrt{\epsilon\mu}$, and $c_0=1$ is the **vacuum speed of light**, with $\epsilon_0=\mu_0=1$ so that $\epsilon$ and $\mu$ are relative. In vacuum, $c = c_0$. In a material medium, $c$ is the local speed of light, and it varies from point to point with the local electromagnetic properties. The symbol $v$ is reserved for particle and frame velocities.
+Throughout, the symbol $c$ denotes the **speed of light in the medium**, $c = 1/\sqrt{\epsilon\mu}$, and $c_0=1$ is the **vacuum speed of light**. The permittivity $\epsilon$ and the permeability $\mu$ are ratios to their Planck units $\epsilon_{0P}$ and $\mu_{0P}$, so they are pure numbers in every medium; in vacuum both are $1$. In vacuum, $c = c_0$. In a material medium, $c$ is the local speed of light, and it varies from point to point with the local electromagnetic properties. The symbol $v$ is reserved for particle and frame velocities.
 
 ## What Minkowski Knew
 

@@ -2899,7 +2899,17 @@ value". Both cannot stand. **The second is adopted**, and the first is amended:
 **The vacuous identity, and the one page that is written in SI.** Four pages of the medium family opened with
 "$c_0$ is the vacuum speed of light, $c_0 = 1/\sqrt{\epsilon_0\mu_0}$". With $\epsilon_0=\mu_0=1$ that reads
 $c_0=1/1$: it is the SI identity carried into a unit system that has already set both roots to one, and it prints the
-number it is supposed to define. All four now read $c_0=1$, with the clause that $\epsilon$ and $\mu$ are relative.
+number it is supposed to define. All four now read $c_0=1$.
+
+**And the trap beside it: $\epsilon$ and $\mu$ without a subscript are not "relative" anything.** The first repair
+said "with $\epsilon_0=\mu_0=1$ so that $\epsilon$ and $\mu$ are relative", which is wrong twice over. It is wrong
+because "relative permittivity" is an SI doublet — $\epsilon_{r}=\epsilon/\epsilon_0$ — and this corpus has no
+doublet: there is one permittivity, and it is a **ratio to its Planck unit** $\epsilon_{0P}=q_P^{2}/(hc_0)$, exactly as
+a length is a ratio to $l_P$ (§*The Unit of Each Object*). It is wrong again because the phrase smuggles a division
+back in under a new name, which is the whole thing the migration deletes. The correct sentence is: *the permittivity and
+the permeability are ratios to their Planck units, so they are pure numbers; in vacuum both are $1$*, and
+$c=1/\sqrt{\epsilon\mu}$ is then a number. **No page may print `relative` as a qualifier on a permittivity, a
+permeability or a speed.**
 The fifth page of the family, `electromagnetism-in-media-the-local-complex-structure-at-work`, is different in kind:
 it quotes $Z_0=\sqrt{\mu_0/\epsilon_0}\approx376.73\ \Omega$ and writes $n=\sqrt{\epsilon\mu/\epsilon_0\mu_0}$, both
 of which are SI. In these units $Z_0=1$ and $n=\sqrt{\epsilon\mu}$, so that page needs a numbers pass and not a
