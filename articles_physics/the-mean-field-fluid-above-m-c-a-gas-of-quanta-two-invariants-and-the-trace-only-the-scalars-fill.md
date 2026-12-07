@@ -97,10 +97,12 @@ The third invariant is absent at leading order and present at the next, and the 
 
 ## The Scale at Which the Mean Field Stops Being Uniform
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 One length, and where it comes from.
 
 $$
-\ell=\frac{1}{\sqrt{\mu_{\Xi}}}\approx5.0\times10^{-21}\ \mathrm{m},
+\ell=\frac{1}{\sqrt{\mu_{\Xi}}}\approx1.23\times10^{14},
 $$
 
 the scalar's Compton wavelength at $M_{\mathrm{VR}}$, as [the corner](../articles_internal/archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html) states it. Below that scale the mean field's uniformity fails and the gradient expansion is what carries the physics; above it a gas description with uniform $V(u,w)$ is the right one.

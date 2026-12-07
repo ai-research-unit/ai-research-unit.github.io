@@ -59,8 +59,10 @@ What collapses it to a curve is the distribution and not the theory: a thermal b
 
 ### 4. The scale at which the mean field stops being uniform
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
-\ell=\frac{1}{\sqrt{\mu_{\Xi}}}\approx5.0\times10^{-21}\ \mathrm{m},
+\ell=\frac{1}{\sqrt{\mu_{\Xi}}}\approx1.23\times10^{14},
 $$
 
 the scalar's Compton wavelength at $M_{\mathrm{VR}}$: below that scale the mean field's uniformity fails and the gradient expansion is what carries the physics, while above it a gas description with uniform $V(u,w)$ is the right one. The number is read at $M_{\mathrm{VR}}$ and is not a value of $\mu_{\Xi}$ — the corpus has no value for $\mu_{\Xi}$ anywhere — so $\ell$ is an illustration of a formula and not a prediction.
@@ -73,7 +75,7 @@ And the comparison with the cut's scale is the closing remark: the derivative cu
 2. For a thermal bath the trace vanishes and $p=\varepsilon/3$ is exact, a line in the $(p,\varepsilon)$ plane rather than a curve.
 3. The thermal weight is $g_*=60$ against $62$ components, the difference being the fermionic $7/8$ weight, and the two numbers must not be substituted for one another.
 4. The state space is the two-invariant plane at leading order in $1/N$, a surface whose third direction appears only in the correction.
-5. The mean field is uniform above $\ell\approx5.0\times10^{-21}$ m, an illustration rather than a prediction, and the fluid is described only between $\ell$ and the unnamed $\Lambda$.
+5. The mean field is uniform above $\ell\approx1.23\times10^{14}$, an illustration rather than a prediction, and the fluid is described only between $\ell$ and the unnamed $\Lambda$.
 
 ## One-Sentence Version
 
@@ -83,4 +85,4 @@ The mean-field phase is a relativistic gas with $p=\varepsilon/3$, its trace is 
 
 - The checks list, the summary, the notation table and further reading; the position paragraph; the received-letter remark.
 
-Kept: the boxed four statements; the $\rho$-versus-$\varepsilon$ convention; both energy and pressure displays with the trace derivation; the four-is-dimensions remark; both readings of the identity; the three-row trace table; the thermometer and one-loop-anomaly statements; the thermal displays with the $30+16+\tfrac78\cdot16$ decomposition; the $62$-versus-$60$ warning; the line-not-a-curve remark; the $V(u,w)$ plane; the distribution-collapses-it argument; the third invariant at $1/N$; $\ell$ with $5.0\times10^{-21}$ m; the no-value-for-$\mu_{\Xi}$ caution; and the two-ends-of-ignorance window.
+Kept: the boxed four statements; the $\rho$-versus-$\varepsilon$ convention; both energy and pressure displays with the trace derivation; the four-is-dimensions remark; both readings of the identity; the three-row trace table; the thermometer and one-loop-anomaly statements; the thermal displays with the $30+16+\tfrac78\cdot16$ decomposition; the $62$-versus-$60$ warning; the line-not-a-curve remark; the $V(u,w)$ plane; the distribution-collapses-it argument; the third invariant at $1/N$; $\ell$ with $1.23\times10^{14}$; the no-value-for-$\mu_{\Xi}$ caution; and the two-ends-of-ignorance window.
