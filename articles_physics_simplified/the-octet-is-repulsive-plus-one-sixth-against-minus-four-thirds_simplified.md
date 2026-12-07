@@ -59,7 +59,7 @@ The absence of coloured asymptotic states is confinement, which is not in this c
 
 ## One-Sentence Version
 
-The octet channel's potential is $+\tfrac16\alpha_s/(2\pi r)$ against the singlet's $-\tfrac43\alpha_s/(2\pi r)$ because $\tfrac12C_A$ exceeds $C_F$, so the corner binds nothing coloured and its spectroscopy is singlet-only.
+The octet channel's potential is $+\tfrac16\alpha_s/(2\pi\,r)$ against the singlet's $-\tfrac43\alpha_s/(2\pi\,r)$ because $\tfrac12C_A$ exceeds $C_F$, so the corner binds nothing coloured and its spectroscopy is singlet-only.
 
 ## What This Simplification Omits
 

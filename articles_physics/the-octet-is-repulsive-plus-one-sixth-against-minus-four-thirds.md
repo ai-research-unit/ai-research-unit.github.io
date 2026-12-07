@@ -14,7 +14,7 @@ coefficient changes from $-C_F=-\tfrac43$ to $+\tfrac16$, and the change is enti
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**The number it prints.** $-\tfrac43\alpha_s/(2\pi r)$ against $+\tfrac16\alpha_s/(2\pi r)$: at $\alpha_s=0.2672$ that is $-0.0567/r$
+**The number it prints.** $-\tfrac43\alpha_s/(2\pi\,r)$ against $+\tfrac16\alpha_s/(2\pi\,r)$: at $\alpha_s=0.2672$ that is $-0.0567/r$
 against $+0.00709/r$, a ratio of $8$ in magnitude, and the two channels are separated by $\tfrac32\alpha_s/(2\pi)=0.0638$.
 
 **What it refuses.** It refuses an octet bound state, and with it any coloured asymptotic state from this corner. It
@@ -63,7 +63,7 @@ octet $+1.455\times10^{-21}$.
 naive reading would call the octet's repulsion a small effect; the article's point is that the two are different
 channels, so the ratio compares two unrelated objects.
 
-**The channel gap.** $V_{\text{octet}}-V_{\text{singlet}}=\tfrac32\alpha_s/(2\pi r)=0.0638/r$: the mass gap between a singlet
+**The channel gap.** $V_{\text{octet}}-V_{\text{singlet}}=\tfrac32\alpha_s/(2\pi\,r)=0.0638/r$: the mass gap between a singlet
 and an octet configuration of the same size, at this order.
 
 **The absence of octet levels.** A repulsive potential's spectrum is continuous and starts at zero, so the corner's
@@ -160,8 +160,8 @@ version of confinement, arriving as an algebraic statement.
 |---|---|
 | $C_F$ | $\tfrac43$, the triplet Casimir |
 | $C_A$ | $3$, the adjoint Casimir |
-| $V_{\text{singlet}}$ | $-C_F\alpha_s/(2\pi r)$ |
-| $V_{\text{octet}}$ | $(\tfrac12C_A-C_F)\alpha_s/(2\pi r)$ |
+| $V_{\text{singlet}}$ | $-C_F\alpha_s/(2\pi\,r)$ |
+| $V_{\text{octet}}$ | $(\tfrac12C_A-C_F)\alpha_s/(2\pi\,r)$ |
 | $\alpha_s$ | $0.2672$ at $6.535\times10^{-20}$ |
 | $r$ | the separation, in Planck lengths |
 
