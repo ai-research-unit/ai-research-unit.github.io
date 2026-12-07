@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-lagrangian-and-the-higgs-field_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 The question. The electroweak sector's scalar is the one field in the corpus whose action is written twice in two places and never as a family article. *The Lagrangian and the Electroweak Theory* writes the full connection action with the doublet inside it, and *Electroweak Symmetry Breaking* reads the masses and the couplings off the mass matrix. Neither asks the spin-zero question on its own: what is the action of the scalar field, what does its variation give, and what does the potential fix that the masses do not. This article asks it.
@@ -15,7 +17,7 @@ What is not done. No loop, no renormalisation, no running, no unitarity computat
 
 ## Conventions
 
-The measure is $\mathrm{d}^{4}x$, with $c$ and $h$ carried. Masses are quoted in kilograms throughout and no unit is set to one: where a mass becomes an energy the factor $c^{2}$ is written, and where an energy becomes an energy density the factor $(h c/(2\pi))^{-3}$ is written, so every density below is in $\mathrm{J\,m^{-3}}$, and in $\mathrm{GeV^{4}}$ with the conversion stated. A repeated low index is summed with the weight $\varepsilon=(1,-1,-1,-1)$, so $\partial_{\imath}\omicron_{\mathrm{hgs}}^{\dagger}\partial_{\imath}\omicron_{\mathrm{hgs}}=\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\omicron_{\mathrm{hgs}}^{\dagger}\partial_{\imath}\omicron_{\mathrm{hgs}}$ carries the sign the mostly-minus literature carries. The doublet is a complex two-component column,
+The measure is $\mathrm{d}^{4}x$. A repeated low index is summed with the weight $\varepsilon=(1,-1,-1,-1)$, so $\partial_{\imath}\omicron_{\mathrm{hgs}}^{\dagger}\partial_{\imath}\omicron_{\mathrm{hgs}}=\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}\omicron_{\mathrm{hgs}}^{\dagger}\partial_{\imath}\omicron_{\mathrm{hgs}}$ carries the sign the mostly-minus literature carries. The doublet is a complex two-component column,
 
 $$
 \omicron_{\mathrm{hgs}}=\frac{1}{\sqrt2}\begin{pmatrix}\xi_{\mathrm{pot},1}+i\xi_{\mathrm{pot},2}\\ \xi_{\mathrm{pot},3}+i\xi_{\mathrm{pot},4}\end{pmatrix},
@@ -28,7 +30,7 @@ V(\omicron_{\mathrm{hgs}})=-\mu^{2}\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\m
 \qquad \mu^{2}>0,\quad \varpi_{\mathrm{cpl}}>0,
 $$
 
-and its minimum sits at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^{2}/2\varpi_{\mathrm{cpl}}\equiv v^{2}/2$, so that $v^{2}=\mu^{2}/\varpi_{\mathrm{cpl}}$ and $v\simeq4.3893\times10^{-25}\ \mathrm{kg}$.
+and its minimum sits at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^{2}/2\varpi_{\mathrm{cpl}}\equiv v^{2}/2$, so that $v^{2}=\mu^{2}/\varpi_{\mathrm{cpl}}$ and $v\simeq8.046\times10^{-18}$.
 
 **The radial variable, named once.** Write $r=\sqrt{2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}}$, a real non-negative field with $\dim r=1$. Every statement in this article that is not about the phase is a statement about $V$ as a function of $r$, and the notation is used to make that visible.
 
@@ -130,11 +132,11 @@ g_{hhhh}=6\varpi_{\mathrm{cpl}}=\frac{3m_h^{2}}{v^{2}},
 \frac{g_{hhhh}}{g_{hhh}}=\frac1v .
 $$
 
-With $m_h\simeq2.2328\times10^{-25}\ \mathrm{kg}$ — that is $m_hc^{2}\simeq125.25\ \mathrm{GeV}$ — and $v\simeq4.3893\times10^{-25}\ \mathrm{kg}$, $\varpi_{\mathrm{cpl}}=m_h^{2}/2v^{2}\simeq0.129$, $g_{hhh}\simeq3.407\times10^{-25}\ \mathrm{kg}$ and $g_{hhhh}\simeq0.78$. The ratio is a number with the dimensions of an inverse mass and no free parameter: a reader who measures the triple coupling and the mass has tested the potential, not fitted it.
+With $m_h\simeq4.093\times10^{-18}$ and $v\simeq8.046\times10^{-18}$, $\varpi_{\mathrm{cpl}}=m_h^{2}/2v^{2}\simeq0.129$, $g_{hhh}\simeq6.245\times10^{-18}$ and $g_{hhhh}\simeq0.78$. The ratio is a pure number and no free parameter: a reader who measures the triple coupling and the mass has tested the potential, not fitted it.
 
 What the claim forbids. It forbids three things. A quartic coupling tuned independently of the mass, because the same $\varpi_{\mathrm{cpl}}$ is both. A cubic coupling treated as a separate parameter, because the expansion of a quartic potential has no other cubic term. And a "Higgs mass" read as $\sqrt{2}\mu$ with $\mu$ chosen freely and $\varpi_{\mathrm{cpl}}$ adjusted afterwards: the theory has $(\mu^{2},\varpi_{\mathrm{cpl}})$ and the observables are $(m_h,g_{hhh},g_{hhhh})$, three functions of two numbers, so one relation among the three is exact at this order.
 
-The consequence the article does not resolve. The same display gives a vacuum energy. At the minimum the natural-unit display $V(v)=-\varpi_{\mathrm{cpl}} v^{4}/4=-m_h^{2}v^{2}/8$ becomes, with $c$ and $h$ restored, $V(v)=-\dfrac{(m_hc^{2})^{2}(vc^{2})^{2}}{8(h/(2\pi))^{3}c^{3}}\simeq-2.5\times10^{45}\ \mathrm{J\,m^{-3}}=-1.19\times10^{8}\ \mathrm{GeV^{4}}$, and nothing in the action makes it zero. That number is more than fifty orders of magnitude above the observed vacuum energy density when both are written as an energy density, and the corpus has no mechanism that removes it. It is recorded here because it is a consequence of the potential and not an assumption about it; the cosmology articles state the problem and do not solve it either.
+The consequence the article does not resolve. The same display gives a vacuum energy. At the minimum $V(v)=-\pi^{3}m_h^{2}v^{2}\simeq-3.36\times10^{-68}$, and nothing in the action makes it zero. That number is more than fifty orders of magnitude above the observed vacuum energy density when both are written as an energy density, and the corpus has no mechanism that removes it. It is recorded here because it is a consequence of the potential and not an assumption about it; the cosmology articles state the problem and do not solve it either.
 
 ## The Noether Currents and the Sign of the Charge
 
@@ -186,14 +188,14 @@ $$
 |---|---|
 | $\omicron_{\mathrm{hgs}}$ | Complex doublet, four real components $\xi_{\mathrm{pot},A}$ |
 | $\mu^{2},\ \varpi_{\mathrm{cpl}}$ | Mass-squared parameter and quartic coupling, both positive |
-| $v=\sqrt{\mu^{2}/\varpi_{\mathrm{cpl}}}$ | Magnitude of the vacuum expectation value, $\simeq4.3893\times10^{-25}\ \mathrm{kg}$ |
+| $v=\sqrt{\mu^{2}/\varpi_{\mathrm{cpl}}}$ | Magnitude of the vacuum expectation value, $\simeq8.046\times10^{-18}$ |
 | $r=\sqrt{2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}}$ | Radial field, the potential's only argument |
 | $h=r-v$ | Physical scalar fluctuation in the unitary chart |
 | $m_h^{2}=2\varpi_{\mathrm{cpl}} v^{2}$ | Curvature of the potential at the minimum |
 | $g_{hhh}=3m_h^{2}/v$ | Cubic self-coupling, $=6\varpi_{\mathrm{cpl}} v$ |
 | $g_{hhhh}=3m_h^{2}/v^{2}$ | Quartic self-coupling, $=6\varpi_{\mathrm{cpl}}$ |
 | $J_{Y,\imath}$ | Hypercharge current of the doublet, vanishing on the radial direction |
-| $V(v)=-m_h^{2}v^{2}/8$ (natural units), $=-\frac{(m_hc^{2})^{2}(vc^{2})^{2}}{8(h/(2\pi))^{3}c^{3}}$ | Depth of the potential at the minimum, $\simeq-1.19\times10^{8}\ \mathrm{GeV^{4}}$ |
+| $V(v)=-\pi^{3}m_h^{2}v^{2}$ | Depth of the potential at the minimum, $\simeq-3.36\times10^{-68}$ |
 
 ## Further Reading
 
