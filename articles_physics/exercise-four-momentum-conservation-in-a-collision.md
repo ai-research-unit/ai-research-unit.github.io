@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/exercise-four-momentum-conservation-in-a-collision_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 This is one of the exercises in the relativity series. It is a set of worked problems in four-momentum conservation for a collision, using the framework and the notation of the companion article *Relativistic Mechanics in Biquaternionic Form*. That article is the parent of this exercise: it defines the four-velocity, the four-momentum, and the mass-shell relation, and what follows applies them. The frame transformations used below are those of *The Lorentz Transformation as a Biquaternionic Rotation*, and the frame-and-translation structure is that of *The Poincaré Group and the Biquaternion Frame*. Nothing new is introduced; every result below is obtained from the tools already defined in those articles.
@@ -243,13 +245,13 @@ E_{1,\rm thr} = \frac{\left(\sum_{f\ge3}m_f\right)^2 - m_1^2 - m_2^2}{2m_2}\,c^2
 \qquad
 T_{\mathrm{kin},1,\rm thr} = E_{1,\rm thr} - m_1c^2 .
 $$
-For $p+p\to p+p+\pi_{0}$, with $m_p = 1.6726\times10^{-27}$ kg and $m_\pi = 2.4063\times10^{-28}$ kg, the final mass sum is $2m_p+m_\pi = 3.5859\times10^{-27}\ \mathrm{kg}$, so
+For $p+p\to p+p+\pi_{0}$, with $m_p = 3.0659\times10^{-20}$ and $m_\pi = 4.4108\times10^{-21}$, the final mass sum is $2m_p+m_\pi = 6.5730\times10^{-20}$, so
 $$
-E_{1,\rm thr} = 1217.9\ \mathrm{MeV},
+E_{1,\rm thr} = 3.9797\times10^{-20},
 \qquad
-T_{\mathrm{kin},1,\rm thr} = 279.66\ \mathrm{MeV}.
+T_{\mathrm{kin},1,\rm thr} = 9.1383\times10^{-21}.
 $$
-A projectile kinetic energy of $200\ \mathrm{MeV}$ is below threshold ($\sqrt{s} = 1.974\ \mathrm{GeV}$ $< \left(\sum_f m_f\right)c^{2} = 2.0115\ \mathrm{GeV}$), and one of $300\ \mathrm{MeV}$ is above it ($\sqrt{s} = 2.021\ \mathrm{GeV}$); the threshold lies at the computed $279.66\ \mathrm{MeV}$, as a direct evaluation of $s(T_{\mathrm{kin},1})$ confirms.
+A projectile kinetic energy of $6.5353\times10^{-21}$ is below threshold ($\sqrt{s} = 6.4503\times10^{-20}$ $< \left(\sum_f m_f\right)c^{2} = 6.5728\times10^{-20}$), and one of $9.8029\times10^{-21}$ is above it ($\sqrt{s} = 6.6039\times10^{-20}$); the threshold lies at the computed $9.1383\times10^{-21}$, as a direct evaluation of $s(T_{\mathrm{kin},1})$ confirms.
 
 **Solution (c).** In a symmetric collider the two initial bodies have equal and opposite momenta, so the laboratory *is* the COM frame and $s = (2E)^2 = 4E^2$, $E$ being the total energy of each beam. The threshold is therefore
 $$
@@ -257,7 +259,7 @@ E_{\rm beam,\rm thr} = \tfrac{1}{2}\left(\sum_{f\ge3}m_f\right)c^2,
 \qquad
 T_{\mathrm{kin},\mathrm{beam},\rm thr} = \tfrac{1}{2}\left(\sum_{f\ge3}m_f\right)c^2 - m_1c^2 .
 $$
-For $p+p\to p+p+\pi_{0}$ this is $E_{\rm beam,\rm thr} = 1.0058\ \mathrm{GeV}$ and $T_{\mathrm{kin},\mathrm{beam},\rm thr} = 67.489\ \mathrm{MeV}$. The collider threshold is lower by the factor
+For $p+p\to p+p+\pi_{0}$ this is $E_{\rm beam,\rm thr} = 3.2866\times10^{-20}$ and $T_{\mathrm{kin},\mathrm{beam},\rm thr} = 2.2053\times10^{-21}$. The collider threshold is lower by the factor
 $$
 \boxed{\;\frac{K_{1,\rm thr}}{K_{\rm beam,\rm thr}} = \frac{279.663}{67.489} = 4.14\;},
 $$
@@ -349,7 +351,7 @@ The scalar part is $i/c$ times (rest energy + kinetic energy), and the vector pa
 $$
 T_{\mathrm{kin},1,\rm thr} = \frac{M_{\rm out}^2 - (m_1+m_2)^2}{2m_2}\,c^2,
 $$
-which for $M_{\rm out} = m_1+m_2+\delta m$ becomes $T_{\mathrm{kin},1,\rm thr}\approx \frac{(m_1+m_2)\delta m}{m_2}c^2$: the projectile must supply the mass excess, diluted by the recoil of the heavy target. For $p+p\to p+p+\pi_{0}$ this gives $T_{\mathrm{kin},1,\rm thr}\approx\frac{2m_p\,m_\pi}{m_p}c^2 = 2m_\pi c^2 = 270\ \mathrm{MeV}$, within $3.5\%$ of the exact $279.66\ \mathrm{MeV}$, the correction being the target's recoil kinetic energy, which the approximation neglects by setting $M_{\rm out}\approx m_1+m_2$ before expanding.
+which for $M_{\rm out} = m_1+m_2+\delta m$ becomes $T_{\mathrm{kin},1,\rm thr}\approx \frac{(m_1+m_2)\delta m}{m_2}c^2$: the projectile must supply the mass excess, diluted by the recoil of the heavy target. For $p+p\to p+p+\pi_{0}$ this gives $T_{\mathrm{kin},1,\rm thr}\approx\frac{2m_p\,m_\pi}{m_p}c^2 = 2m_\pi c^2 = 8.8226\times10^{-21}$, within $3.5\%$ of the exact $9.1383\times10^{-21}$, the correction being the target's recoil kinetic energy, which the approximation neglects by setting $M_{\rm out}\approx m_1+m_2$ before expanding.
 
 **Solution (c).** For elastic equal-mass scattering, expand the laboratory angle relations of Problem 3(c). With $V\ll c$, $\gamma\to1$, and the COM relations $p^* = mV + O(V^3/c^2)$,
 $$
@@ -379,7 +381,7 @@ We have worked four-momentum conservation for a collision as an application of t
 
 3. **COM frame.** The rotor $\tilde U_{\rm CM} = \sqrt{-\frac{ic}{W}\tilde{P}_{\Phi}^{\natural}}$ carries the laboratory to the centre-of-momentum frame, rotating $\tilde{P}_{\Phi}$ to $iW/c\,e_t$; the conjugate rotor carries the data back. The COM energies and momentum magnitudes are $E_a^* = (s+m_a^2c^4-m_b^2c^4)/(2\sqrt{s})$ and $p^{*2}c^2 = [s-(m_1+m_2)^2c^4][s-(m_1-m_2)^2c^4]/(4s)$, and conservation leaves the COM scattering angle free.
 
-4. **Threshold.** Production requires $\sqrt{s}\ge\left(\sum_f m_f\right)c^2$. For a fixed target $s = (m_1^2+m_2^2)c^4+2E_1m_2c^2$, giving $T_{\mathrm{kin},1,\rm thr} = 279.66\ \mathrm{MeV}$ for $p+p\to p+p+\pi_{0}$; a symmetric collider has $s=4E^2$ and needs only $67.489\ \mathrm{MeV}$ per beam, the ratio $4.14$ reflecting the linear versus quadratic growth of $s$.
+4. **Threshold.** Production requires $\sqrt{s}\ge\left(\sum_f m_f\right)c^2$. For a fixed target $s = (m_1^2+m_2^2)c^4+2E_1m_2c^2$, giving $T_{\mathrm{kin},1,\rm thr} = 9.1383\times10^{-21}$ for $p+p\to p+p+\pi_{0}$; a symmetric collider has $s=4E^2$ and needs only $2.2053\times10^{-21}$ per beam, the ratio $4.14$ reflecting the linear versus quadratic growth of $s$.
 
 5. **Numbers.** For equal masses with $E_1=3mc^2$ and $\theta^*=90^\circ$: $s=8m^2$, $W=2\sqrt{2}m$, $E^*=\sqrt{2}m$, $p^*=m$, $V=1/\sqrt{2}$, $\gamma=\sqrt{2}$; the laboratory four-momenta are $i\,2m\,e_t \pm m\,\vec e_x + \sqrt{2}\,m\,\vec e_z$, the laboratory angles are $35.2644^\circ$ each, the opening angle is $70.5288^\circ$, and $s+t+u=4m^2$.
 

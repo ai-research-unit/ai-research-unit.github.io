@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-threshold-scales.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The chain has two scales — $M_W$ measured through the Fermi constant and $M_{\mathrm{VR}}$ bounded below by the null result on $K_L\to\mu e$ — and the model produces only a bound for its one upper scale, because the single equation that would turn that bound into a value is the equation its minimal content fails.
 
 $$
@@ -34,11 +36,11 @@ One equation, one number, no freedom: $v=(\sqrt2G_F)^{-1/2}$, and $M_W=\tfrac12g
 
 ### 3. $M_{\mathrm{VR}}$: bounded, and bounded by one process
 
-The process: $K_L\to\mu e$, mediated at tree level by a leptoquark, $s\bar d\to X\to\mu\bar e$ — flavour-changing, neutral-current and loop-free, so it is suppressed only by $1/M_X^2$ and not by a loop factor as well. The number: the measured null result converts to $M_X\gtrsim250\ \mathrm{TeV}$ when the generation matrix is taken of order one, with a coefficient uncertain by a factor of a few; this article states the number and its band and does not restate the arithmetic.
+The process: $K_L\to\mu e$, mediated at tree level by a leptoquark, $s\bar d\to X\to\mu\bar e$ — flavour-changing, neutral-current and loop-free, so it is suppressed only by $1/M_X^2$ and not by a loop factor as well. The number: the measured null result converts to $M_X\gtrsim8.169\times10^{-15}$ when the generation matrix is taken of order one, with a coefficient uncertain by a factor of a few; this article states the number and its band and does not restate the arithmetic.
 
 Why a tree-level process and not a precision observable: a precision observable is sensitive to $M_{\mathrm{VR}}$ through loop corrections suppressed by $1/M_{\mathrm{VR}}^2$ and by a loop factor, while the flavour-changing decay has the same $1/M_{\mathrm{VR}}^2$ and no loop factor, so it wins by the size of the loop — that is why one rare decay sets the scale and the electroweak precision data do not.
 
-What the bound is not: it is not a measurement of $M_{\mathrm{VR}}$ and it is not a prediction — it is a floor, it can be evaded by generation-dependent couplings, and the corpus says the evasion would be a modification of the frame rather than of the chain. And the stronger bound that may or may not apply: if the scalar sector contains a triplet coupling to two quarks, a diquark, then proton decay bounds that scalar at $M_\Sigma\gtrsim9.99\times10^{11}\ \mathrm{TeV}$, about ten orders above the leptoquark bound — the minimal content has no such scalar, so there the weaker bound stands alone.
+What the bound is not: it is not a measurement of $M_{\mathrm{VR}}$ and it is not a prediction — it is a floor, it can be evaded by generation-dependent couplings, and the corpus says the evasion would be a modification of the frame rather than of the chain. And the stronger bound that may or may not apply: if the scalar sector contains a triplet coupling to two quarks, a diquark, then proton decay bounds that scalar at $M_\Sigma\gtrsim3.264\times10^{-5}$, about ten orders above the leptoquark bound — the minimal content has no such scalar, so there the weaker bound stands alone.
 
 ### 4. Why there is one restructuring and not two
 
@@ -53,7 +55,7 @@ The consequence for counting is one threshold and two groups, with the massless 
 3. The seesaw inversion. If the neutrino mass is generated at $M_{\mathrm{VR}}$, then $m_\nu\sim y_\nu^2v^2/M_{\mathrm{VR}}$ inverts to $M_{\mathrm{VR}}\sim y_\nu^2v^2/m_\nu$; with the measured neutrino mass scale and an order-one Yukawa this gives a number — the one the corpus quotes for the seesaw scale — and the weakness is the Yukawa, since a factor of three in $y_\nu$ is a factor of nine in $M_{\mathrm{VR}}$.
 4. A second scalar. A second field with a vacuum of its own splits the restructuring into two thresholds and gives a scale where there was one; it fixes nothing by itself, but it makes the two separately boundable and it changes the running.
 
-What none of them does: none removes the hierarchy problem — a scale fixed at $62\ \mathrm{TeV}$ by a rare decay and an electroweak scale at $62\ \mathrm{eV}$ is a ratio of $10^{12}$ that nothing in the chain explains, which is the price of the chain rather than a defect of this article.
+What none of them does: none removes the hierarchy problem — a scale fixed at $2.026\times10^{-15}$ by a rare decay and an electroweak scale at $2.026\times10^{-27}$ is a ratio of $1\times10^{12}$ that nothing in the chain explains, which is the price of the chain rather than a defect of this article.
 
 ### 6. The tension
 
@@ -61,7 +63,7 @@ The one prediction and the one failure are the same equation: the running from $
 
 ## Five-Sentence Summary
 
-1. Two scales, one measured ($M_W$, through $v=(\sqrt2G_F)^{-1/2}$) and one bounded ($M_{\mathrm{VR}}$, by $K_L\to\mu e$ giving $M_X\gtrsim250\ \mathrm{TeV}$), and neither is predicted.
+1. Two scales, one measured ($M_W$, through $v=(\sqrt2G_F)^{-1/2}$) and one bounded ($M_{\mathrm{VR}}$, by $K_L\to\mu e$ giving $M_X\gtrsim8.169\times10^{-15}$), and neither is predicted.
 2. The bound is set by a tree-level flavour-changing decay because it carries $1/M_X^2$ without a loop factor, while precision observables carry both.
 3. There is one restructuring, not two: $\mathrm{SU}(4)$ of rank three and dimension fifteen above, $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}$ of dimension twelve below, with the vectors reading $15\to9$.
 4. Four routes could fix a scale rather than bound it — discovery, the unification condition, the seesaw inversion and a second scalar — and only the unification condition is an internal prediction, which is exactly the one the minimal content fails.
@@ -69,10 +71,10 @@ The one prediction and the one failure are the same equation: the running from $
 
 ## One-Sentence Version
 
-The chain's upper scale is bounded, not predicted — $M_X\gtrsim250\ \mathrm{TeV}$ from $K_L\to\mu e$ — because the only internal equation for it fails in the minimal content for reasons of slope rather than of endpoint.
+The chain's upper scale is bounded, not predicted — $M_X\gtrsim8.169\times10^{-15}$ from $K_L\to\mu e$ — because the only internal equation for it fails in the minimal content for reasons of slope rather than of endpoint.
 
 ## What This Simplification Omits
 
 - The checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the arithmetic converting the null result into the bound; and the full argument for one restructuring, which the matching article owns.
 
-Kept: the boxed status display; the two-row table; the bound-versus-value distinction and the four-route inventory; the falsification remark; the definition of $M_{\mathrm{VR}}$ with both regimes; the three kinds of scale; the $v$, $M_W$ and $M_Z$ relations and the precision remark; the running caveat; the $K_L\to\mu e$ process with $s\bar d\to X\to\mu\bar e$ and the missing loop factor; $M_X\gtrsim250\ \mathrm{TeV}$ with the order-one generation matrix and factor-of-a-few uncertainty; the not-a-measurement and evasion caveats; the diquark bound $M_\Sigma\gtrsim9.99\times10^{11}\ \mathrm{TeV}$ with ten orders; the rank-one vacuum and both group dimensions; the $15\to9$ count with $32v_C^2$; all four routes with $g_3=g_{B-L}=g_4$, $m_\nu\sim y_\nu^2v^2/M_{\mathrm{VR}}$, the factor-of-nine remark and the second-scalar consequence; the hierarchy ratio $62\ \mathrm{TeV}$ against $62\ \mathrm{eV}$ and $10^{12}$; and the tension with the slope-versus-endpoint argument.
+Kept: the boxed status display; the two-row table; the bound-versus-value distinction and the four-route inventory; the falsification remark; the definition of $M_{\mathrm{VR}}$ with both regimes; the three kinds of scale; the $v$, $M_W$ and $M_Z$ relations and the precision remark; the running caveat; the $K_L\to\mu e$ process with $s\bar d\to X\to\mu\bar e$ and the missing loop factor; $M_X\gtrsim8.169\times10^{-15}$ with the order-one generation matrix and factor-of-a-few uncertainty; the not-a-measurement and evasion caveats; the diquark bound $M_\Sigma\gtrsim3.264\times10^{-5}$ with ten orders; the rank-one vacuum and both group dimensions; the $15\to9$ count with $32v_C^2$; all four routes with $g_3=g_{B-L}=g_4$, $m_\nu\sim y_\nu^2v^2/M_{\mathrm{VR}}$, the factor-of-nine remark and the second-scalar consequence; the hierarchy ratio $2.026\times10^{-15}$ against $2.026\times10^{-27}$ and $1\times10^{12}$; and the tension with the slope-versus-endpoint argument.

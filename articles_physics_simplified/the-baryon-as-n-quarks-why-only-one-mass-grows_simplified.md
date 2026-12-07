@@ -3,11 +3,13 @@
 ----> <a href="../articles_physics/the-baryon-as-n-quarks-why-only-one-mass-grows.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** In corner 5 the baryon is the epsilon tensor $\epsilon^{i_1\cdots i_N}$ saturated by $N$ quarks, so its constituent count grows with $N$ and its mass does too: $0.313$ GeV per quark at $N=3$. The meson's count does not grow, so its mass does not: $0.776$ GeV at any $N$. The baryon's radius grows as $N^{1/3}$, keeping the density constant.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** In corner 5 the baryon is the epsilon tensor $\epsilon^{i_1\cdots i_N}$ saturated by $N$ quarks, so its constituent count grows with $N$ and its mass does too: $1.023\times10^{-20}$ per quark at $N=3$. The meson's count does not grow, so its mass does not: $2.536\times10^{-20}$ at any $N$. The baryon's radius grows as $N^{1/3}$, keeping the density constant.
 
 $$
 \boxed{\;M_{\text{baryon}}\propto N,\qquad M_{\text{meson}}\propto N^0;\qquad
-\frac{M_B}{N}=0.313\ \mathrm{GeV};\qquad R_B\propto N^{1/3}\;}
+\frac{M_B}{N}=1.023\times10^{-20};\qquad R_B\propto N^{1/3}\;}
 $$
 
 ## The Corner in Brief
@@ -17,7 +19,7 @@ $$
 | corner | 5, the planar corner |
 | coordinate | $1/N\to0$ |
 | term exploited | the epsilon tensor saturated by $N$ quark fields |
-| number printed | $0.313$ GeV per quark; $N^1$, $N^0$, $N^{1/3}$ |
+| number printed | $1.023\times10^{-20}$ per quark; $N^1$, $N^0$, $N^{1/3}$ |
 | refused | a growing meson mass, a growing density, the baryon as a heavy meson |
 
 ## The Load-Bearing Ideas
@@ -35,7 +37,7 @@ Two constituents at any $N$: the mass is $N$-independent. The difference between
 Balance of kinetic and confining energy gives a volume proportional to $N$, so $R\propto N^{1/3}$ and the density is constant.
 
 ### 5. The numbers
-$0.94/3=0.313$ GeV per quark; five colours give $1.57$ GeV; the $\rho$ stays at $0.776$ GeV; the radius is $0.84$ fm at $N=3$.
+$3.072\times10^{-20}/3=1.024\times10^{-20}$ per quark; five colours give $5.130\times10^{-20}$; the $\rho$ stays at $2.536\times10^{-20}$; the radius is $2.073\times10^{19}$ at $N=3$.
 
 ### 6. The three scalings
 $N^1$ for the baryon's mass, $N^0$ for the meson's, $N^{1/3}$ for the radius. They are the sector's signature.
@@ -49,8 +51,8 @@ A growing meson mass, a growing baryon density, and the identification of the ba
 ## Five-Sentence Summary
 
 1. The baryon is the epsilon tensor saturated by $N$ quarks.
-2. Its mass therefore grows as $N$, at $0.313$ GeV per quark at $N=3$.
-3. The meson's mass does not grow: $0.776$ GeV at any $N$.
+2. Its mass therefore grows as $N$, at $1.023\times10^{-20}$ per quark at $N=3$.
+3. The meson's mass does not grow: $2.536\times10^{-20}$ at any $N$.
 4. The radius grows as $N^{1/3}$, so the density is constant.
 5. The corner refuses a growing meson mass, a growing density, and the heavy-meson reading.
 

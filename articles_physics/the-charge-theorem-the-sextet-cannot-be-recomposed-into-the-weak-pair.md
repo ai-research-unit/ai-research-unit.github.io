@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The layer.** The sextet is the complement of a stabiliser in $\mathfrak{su}(4)$, and this article proves two negative results about it. Both are theorems of the model and neither can be repaired by a better calculation, which is why they are collected here rather than scattered as remarks.
@@ -20,8 +22,8 @@ $$
 
 $$
 \boxed{\;
-m_{\text{composite}}\ \gtrsim\ \Lambda_{\text{confine}}=M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}
-\quad\Longrightarrow\quad \text{no }1.426\,13\times10^{-25}\ \mathrm{kg}\text{ composite} ;
+m_{\text{composite}}\ \gtrsim\ \Lambda_{\text{confine}}=M_{\mathrm{VR}}\gtrsim8.169\times10^{-15}
+\quad\Longrightarrow\quad \text{no }2.614\times10^{-18}\text{ composite} ;
 \;}
 $$
 
@@ -174,26 +176,26 @@ $$
 m_{\text{composite}}\ \gtrsim\ \Lambda_{\text{confine}} .
 $$
 
-This is not a dynamical preference; it is what a bound state is. In QCD the lightest vector is $1.383\times10^{-27}\ \mathrm{kg}$ against constituents of about $5.88\times10^{-28}\ \mathrm{kg}$ each, a ratio of $1.18$: the confinement scale is what the mass is made of.
+This is not a dynamical preference; it is what a bound state is. In QCD the lightest vector is $2.535\times10^{-20}$ against constituents of about $1.078\times10^{-20}$ each, a ratio of $1.18$: the confinement scale is what the mass is made of.
 
 In this model the confinement scale is fixed by experiment. The sextet's own bound is
 
 $$
-M_X\ \gtrsim2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV},
+M_X\ \gtrsim8.169\times10^{-15},
 $$
 
 from $K_L\to\mu e$ and not from proton decay, because $B$ moves in thirds and the leading operator is dimension nine.
 
-So any $\mathrm{SU}(4)$-bound object weighs hundreds of teraelectronvolts. A $1.433\,26\times10^{-25}\ \mathrm{kg}$ composite would need a confinement scale of order $1.426\,13\times10^{-25}\ \mathrm{kg}$; this model's confinement scale is above that by at least three and a half decades, and it is not a parameter that can be dialled — lowering it would put the sextet inside the reach of a kaon decay that has not been seen.
+So any $\mathrm{SU}(4)$-bound object weighs hundreds of Planck energies. A $2.627\times10^{-18}$ composite would need a confinement scale of order $2.614\times10^{-18}$; this model's confinement scale is above that by at least three and a half decades, and it is not a parameter that can be dialled — lowering it would put the sextet inside the reach of a kaon decay that has not been seen.
 
 Two numbers, because the scale has a floor and a preference.
 
 | where $M_{\mathrm{VR}}$ sits | $M_{\mathrm{VR}}/M_W$ | decades |
 | --- | --- | --- |
-| the flavour floor, $2.5\times10^{5}$ GeV | $3.1\times10^{3}$ | $3.49$ |
-| the unification preference, $\sim10^{13}$ GeV | $1.2\times10^{11}$ | $11.1$ |
+| the flavour floor, $8.169\times10^{-15}$ | $3.1\times10^{3}$ | $3.49$ |
+| the unification preference, $\sim3.268\times10^{-7}$ | $1.2\times10^{11}$ | $11.1$ |
 
-Both close the route, and the floor is the number quoted above, because the floor holds whatever one believes about unification. **Twenty-two is sometimes quoted**, from a $10^{15}$ GeV proton-decay bound that this sector does not carry.
+Both close the route, and the floor is the number quoted above, because the floor holds whatever one believes about unification. **Twenty-two is sometimes quoted**, from a $3.268\times10^{-5}$ proton-decay bound that this sector does not carry.
 
 ## What the Identities Establish
 
@@ -221,7 +223,7 @@ And one thing they are not good for. They are not a mechanism. Every statement a
 | the identity's angle | equal coefficients | $45^\circ$, $\sin^{2}=0.5$ |
 | the measured angle | $\sin^{2}\theta_W$ | $0.23122$ |
 | the discrepancy | $0.5/0.23122$ | $2.16$ |
-| the confinement bound | $M_{\mathrm{VR}}/M_W$ | $3.49$ at the floor, $11.1$ at $10^{13}$ GeV |
+| the confinement bound | $M_{\mathrm{VR}}/M_W$ | $3.49$ at the floor, $11.1$ at $3.268\times10^{-7}$ |
 | the pair's closure | $[\mathfrak m,\mathfrak m]$ | $\mathfrak u(3)$, dimension $9$ |
 
 ## Distinctions That Are Easy to Lose
@@ -246,7 +248,7 @@ Six for six is a coincidence of dimension. It says nothing about charge, spin, t
 
 **The angle.** Read as a mixing the identities impose $45^\circ$, against the measured $28.7^\circ$; a factor $2.16$ that no adjustment can remove.
 
-**The size.** A bound state weighs at least its confinement scale, and that scale is $250$ TeV. A $1.426\,13\times10^{-25}$ kg composite is at least three and a half decades out of reach.
+**The size.** A bound state weighs at least its confinement scale, and that scale is $8.169\times10^{-15}$. A $2.614\times10^{-18}$ composite is at least three and a half decades out of reach.
 
 **The verdict.** The sextet is the parent of the strong force and the object the flavour bound measures. It is not the parent of the weak force, and the reason is arithmetic.
 
@@ -260,7 +262,7 @@ Six for six is a coincidence of dimension. It says nothing about charge, spin, t
 | $T_{L,a},T_{R,a}$ | the six halves, half leptoquark and half spatial |
 | $n,m$ | numbers of sextet and anti-sextet constituents |
 | $k$ | half the triality count, $n-m=3k$ |
-| $M_{\mathrm{VR}}$ | the Vacuum Restructuring energy, $\gtrsim250$ TeV |
+| $M_{\mathrm{VR}}$ | the Vacuum Restructuring energy, $\gtrsim8.169\times10^{-15}$ |
 | $\sin^{2}\theta_W$ | the measured electroweak mixing, $0.23122$ |
 
 ## Further Reading

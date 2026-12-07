@@ -3,7 +3,9 @@
 ----> <a href="../articles_physics/two-second-order-forms-from-one-dirac-equation-where-the-half-comes-from.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** Squaring the Dirac operator gives a second-order equation with a spin term whose coefficient is one half. The two orders of the double cut give two such equations for the two-component spinor, and they differ by the commutator of two covariant derivatives. The half is the ratio of that commutator to the classical orbital term, so it is fixed by the density and measured at $4.5\times10^{-5}$ eV.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** Squaring the Dirac operator gives a second-order equation with a spin term whose coefficient is one half. The two orders of the double cut give two such equations for the two-component spinor, and they differ by the commutator of two covariant derivatives. The half is the ratio of that commutator to the classical orbital term, so it is fixed by the density and measured at $1.470\times10^{-33}$.
 
 $$
 \boxed{\;
@@ -39,17 +41,17 @@ The half is $(g-1)/2$ with $g=2$; it is the ratio of the antisymmetrised $\gamma
 
 ### 5. The half is measurable
 
-A coefficient of $(g-2)/2$ would predict $25$ MHz instead of $10.9$ GHz, a factor $4.3\times10^{2}$ too
-small; the anomaly's own contribution, $12.6$ MHz, is resolved in the same line, so one measurement fixes
+A coefficient of $(g-2)/2$ would predict $3.378\times10^{-36}$ instead of $1.473\times10^{-33}$, a factor $4.3\times10^{2}$ too
+small; the anomaly's own contribution, $1.703\times10^{-36}$, is resolved in the same line, so one measurement fixes
 the half and measures $\alpha$.
 
 | coefficient | value | predicted $2P$ splitting |
 |---|---|---|
-| naive orbital | $1$ | about $21.8$ GHz |
-| Dirac with Thomas | $\tfrac12$ | $10.9$ GHz |
-| measured | — | $10.9$ GHz |
+| naive orbital | $1$ | about $2.946\times10^{-33}$ |
+| Dirac with Thomas | $\tfrac12$ | $1.473\times10^{-33}$ |
+| measured | — | $1.473\times10^{-33}$ |
 
-The measured $10.9$ GHz splitting, or $4.5\times10^{-5}$ eV, excludes the naive coefficient by a factor of two.
+The measured $1.473\times10^{-33}$ splitting, or $1.470\times10^{-33}$, excludes the naive coefficient by a factor of two.
 
 ### 6. The anomaly is a different number
 
@@ -75,11 +77,11 @@ precession and the measured splitting all give $\tfrac12$, and a convention cann
 2. The spin term comes from the non-commutation of covariant derivatives.
 3. The two orders of the double cut give the particle and antiparticle forms with opposite spin signs.
 4. The half is $(g-1)/2$ at $g=2$, and it is fixed by the density.
-5. The measured $10.9$ GHz splitting excludes the naive coefficient by a factor of two.
+5. The measured $1.473\times10^{-33}$ splitting excludes the naive coefficient by a factor of two.
 
 ## One-Sentence Version
 
-The half in the spin–orbit coupling is the ratio of the covariant commutator to the orbital term, fixed by the Dirac algebra and measured at $4.5\times10^{-5}$ eV.
+The half in the spin–orbit coupling is the ratio of the covariant commutator to the orbital term, fixed by the Dirac algebra and measured at $1.470\times10^{-33}$.
 
 ## What This Simplification Omits
 
@@ -88,4 +90,4 @@ The half in the spin–orbit coupling is the ratio of the covariant commutator t
 Kept: the squared identity; the commutator; the two projections; the three readings; the measurement table; the anomaly distinction; the non-convention argument.
 - The explicit spin–orbit potential for a general central field.
 - The derivation of the Thomas precession rate.
-- The experimental extraction of the $10.9$ GHz splitting.
+- The experimental extraction of the $1.473\times10^{-33}$ splitting.

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/exercise-four-momentum-conservation-in-a-collision.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** An isolated collision conserves four-momentum as the single $\mathbb{B}_\Phi$-valued equation $\tilde P_{\Phi,1}+\tilde P_{\Phi,2}=\tilde P_{\Phi,3}+\dots+\tilde P_{\Phi,n}$ (imaginary scalar and real vector parts), which is exactly energy and three-momentum conservation written once, is linear and frame-covariant, and from which the Mandelstam invariants $s,t,u$ (with $s$ the square of the total centre-of-momentum energy), the centre-of-momentum frame, and the production thresholds all follow.
 
 ## The Load-Bearing Ideas
@@ -95,14 +97,14 @@ $$
 s=(m_1^{2}+m_2^{2})c^{4}+2E_1m_2c^{2},\qquad E_{1,\rm thr}=\frac{\bigl(\sum_{f\ge3}m_f\bigr)^{2}-m_1^{2}-m_2^{2}}{2m_2}c^{2},\qquad T_{\mathrm{kin},1,\rm thr}=E_{1,\rm thr}-m_1c^{2}.
 $$
 
-For $p+p\to p+p+\pi_0$, with $m_p=1.6726\times10^{-27}$ kg and $m_\pi=2.4063\times10^{-28}$ kg so that $2m_p+m_\pi=3.5859\times10^{-27}\ \mathrm{kg}$:
+For $p+p\to p+p+\pi_0$, with $m_p=3.0659\times10^{-20}$ and $m_\pi=4.4108\times10^{-21}$ so that $2m_p+m_\pi=6.5730\times10^{-20}$:
 
 | quantity | fixed target | symmetric collider |
 |---|---|---|
-| required total energy | $E_{1,\rm thr}=1.2179\ \mathrm{GeV}$ | $E_{\rm beam,\rm thr}=1.0058\ \mathrm{GeV}$ |
-| required kinetic energy | $T_{\mathrm{kin},1,\rm thr}=279.66\ \mathrm{MeV}$ | $T_{\mathrm{kin,beam},\rm thr}=67.489\ \mathrm{MeV}$ |
+| required total energy | $E_{1,\rm thr}=3.9797\times10^{-20}$ | $E_{\rm beam,\rm thr}=3.2866\times10^{-20}$ |
+| required kinetic energy | $T_{\mathrm{kin},1,\rm thr}=9.1383\times10^{-21}$ | $T_{\mathrm{kin,beam},\rm thr}=2.2053\times10^{-21}$ |
 
-A projectile kinetic energy of $200\ \mathrm{MeV}$ is below threshold ($\sqrt{s}=1.974\ \mathrm{GeV}<2.0115\ \mathrm{GeV}$) and one of $300\ \mathrm{MeV}$ is above it ($\sqrt{s}=2.021\ \mathrm{GeV}$), the threshold lying at the computed $279.66\ \mathrm{MeV}$. In a symmetric collider the laboratory *is* the COM frame, $s=(2E)^{2}=4E^{2}$, so $E_{\rm beam,\rm thr}=\frac12\bigl(\sum_fm_f\bigr)c^{2}$, and the two kinetic energies stand as $279.663$ against $67.489$ in the source's units, a ratio of $4.14$. The origin is visible in the two expressions: $s$ grows only linearly in $E_1$ with one body at rest but quadratically in $E$ in a collider, so a fixed-target beam must spend most of its energy on the centre-of-mass motion, and only the invariant $s$ is available for production.
+A projectile kinetic energy of $6.5353\times10^{-21}$ is below threshold ($\sqrt{s}=6.4503\times10^{-20}<6.5728\times10^{-20}$) and a beam of $9.8029\times10^{-21}$ is above it ($\sqrt{s}=6.6039\times10^{-20}$), while the threshold lies at the computed threshold value $9.1383\times10^{-21}$. In a symmetric collider the laboratory *is* the COM frame, $s=(2E)^{2}=4E^{2}$, so $E_{\rm beam,\rm thr}=\frac12\bigl(\sum_fm_f\bigr)c^{2}$, and the two kinetic energies stand as $9.1384\times10^{-21}$ against $2.2053\times10^{-21}$, a ratio of $4.14$. The origin is visible in the two expressions: $s$ grows only linearly in $E_1$ with one body at rest but quadratically in $E$ in a collider, so a fixed-target beam must spend most of its energy on the centre-of-mass motion, and only the invariant $s$ is available for production.
 
 ### 5. The numerical instance, in two frames
 
@@ -136,7 +138,7 @@ $$
 T_{\mathrm{kin},1,\rm thr}=\frac{M_{\rm out}^{2}-(m_1+m_2)^{2}}{2m_2}c^{2}\approx\frac{(m_1+m_2)\delta m}{m_2}c^{2}
 $$
 
-for $M_{\rm out}=m_1+m_2+\delta m$: the projectile supplies the mass excess, diluted by the recoil of the heavy target. For $p+p\to p+p+\pi_0$ this gives $2m_\pi c^{2}=270\ \mathrm{MeV}$, within $3.5\%$ of the exact $279.66\ \mathrm{MeV}$, the correction being the target's recoil kinetic energy that the approximation neglects. For elastic equal-mass scattering,
+for $M_{\rm out}=m_1+m_2+\delta m$: the projectile supplies the mass excess, diluted by the recoil of the heavy target. For $p+p\to p+p+\pi_0$ this gives $2m_\pi c^{2}=8.8226\times10^{-21}$, within $3.5\%$ of the exact $9.1383\times10^{-21}$, the correction being the target's recoil kinetic energy that the approximation neglects. For elastic equal-mass scattering,
 
 $$
 \tan\theta_3=\frac{\sin\theta^{*}}{\gamma(1+\cos\theta^{*})}\to\tan\frac{\theta^{*}}{2},\qquad \tan\theta_4=\frac{\sin\theta^{*}}{\gamma(1-\cos\theta^{*})}\to\cot\frac{\theta^{*}}{2},
@@ -158,7 +160,7 @@ so $\theta_3+\theta_4\to\pi/2$: right angles, the Newtonian result; the relativi
 1. Four-momentum conservation is one $\mathbb{B}_\Phi$-valued linear equation that is exactly energy and three-momentum conservation, is preserved by every Lorentz rotor and translation, and whose norm consequence is strictly weaker than itself.
 2. From it follow the invariants $s=-c^{2}\langle\tilde P_{\Phi,1}+\tilde P_{\Phi,2}\rangle_{\natural}$, $t$ and $u$, with the exact sum rule $s+t+u=(m_1^{2}+m_2^{2}+m_3^{2}+m_4^{2})c^{4}$ and, for elastic scattering, $t=-2c^{2}p^{*2}(1-\cos\theta^{*})$.
 3. The rotor $\tilde U_{\rm CM}=\sqrt{-(ic/W)\tilde P_\Phi^{\natural}}$ carries the lab to the COM frame, rotating the total four-momentum to $i(W/c)e_t$, and fixes the COM energies and momentum magnitudes while leaving the scattering angle free.
-4. Production needs $\sqrt{s}\ge(\sum_fm_f)c^{2}$; a fixed target needs $279.66\ \mathrm{MeV}$ of kinetic energy for $p+p\to p+p+\pi_0$ where a collider needs $67.489\ \mathrm{MeV}$ per beam, a ratio of $4.14$ from the linear versus quadratic growth of $s$.
+4. Production needs $\sqrt{s}\ge(\sum_fm_f)c^{2}$; a fixed target needs $9.1383\times10^{-21}$ of kinetic energy for $p+p\to p+p+\pi_0$ where a collider needs $2.2053\times10^{-21}$ per beam, a ratio of $4.14$ from the linear versus quadratic growth of $s$.
 5. The equal-mass instance with $E_1=3mc^{2}$ and $\theta^{*}=90^{\circ}$ gives $s=8m^{2}$, $W=2\sqrt{2}m$, $p^{*}=m$, $V=1/\sqrt{2}$, $\gamma=\sqrt{2}$, lab angles $35.2644^{\circ}$ and opening angle $70.5288^{\circ}$ with $s+t+u=4m^{2}$, and the non-relativistic limit recovers Galilean conservation and the right-angle emergence.
 
 ## One-Sentence Version
@@ -169,4 +171,4 @@ Four-momentum conservation in a collision is a single linear biquaternion equati
 
 - The introduction's account of assumed conventions, the detailed algebra of the bilinear expansion in the sum-rule proof beyond the key substitution, the remark on counting complex versus real dimensions beyond the one line kept, and the Summary of Notation and Further Reading sections.
 
-Kept: the four-momentum, four-velocity and mass-shell definitions with the pairing; the conservation law as one equation with the four real conditions, the dimension count, the linearity, the weak norm consequence with the fixed-$s$ remark, the rotor covariance, the translation argument and the "checked only where suggested" warning; the four-force $\gamma$ trap; the definitions of $s$, $t$, $u$, the $s=W^{2}$ identification, the pairing expressions, the sum-rule derivation and its exactness, the elastic $t$ formula and the $u$ companion, the $s+t+u=4E^{*2}-4c^{2}p^{*2}$ rearrangement and the spacelike-$t$ discussion with $t\le0$; the COM rotor with its Hermiticity, the rotation to $i(W/c)e_t$, the conjugate return, the energies, momentum magnitudes, threshold radicand, free angle, $\vec V$, $\gamma=E/W$ and $E_a$ formula with the null-total exclusion; the threshold condition, fixed-target $s$ and $E_{\rm thr}$ formula, the $p+p\to p+p+\pi_0$ numbers in both configurations with the two test energies and the $4.14$ ratio; the full numerical instance with all values, angles and the two-frame check; the non-relativistic expansion, the mass-excess formula, the $270\ \mathrm{MeV}$ comparison with its $3.5\%$, the angle limits and the $19.5^{\circ}$ deficit; and all six disclaimers.
+Kept: the four-momentum, four-velocity and mass-shell definitions with the pairing; the conservation law as one equation with the four real conditions, the dimension count, the linearity, the weak norm consequence with the fixed-$s$ remark, the rotor covariance, the translation argument and the "checked only where suggested" warning; the four-force $\gamma$ trap; the definitions of $s$, $t$, $u$, the $s=W^{2}$ identification, the pairing expressions, the sum-rule derivation and its exactness, the elastic $t$ formula and the $u$ companion, the $s+t+u=4E^{*2}-4c^{2}p^{*2}$ rearrangement and the spacelike-$t$ discussion with $t\le0$; the COM rotor with its Hermiticity, the rotation to $i(W/c)e_t$, the conjugate return, the energies, momentum magnitudes, threshold radicand, free angle, $\vec V$, $\gamma=E/W$ and $E_a$ formula with the null-total exclusion; the threshold condition, fixed-target $s$ and $E_{\rm thr}$ formula, the $p+p\to p+p+\pi_0$ numbers in both configurations with the two test energies and the $4.14$ ratio; the full numerical instance with all values, angles and the two-frame check; the non-relativistic expansion, the mass-excess formula, the threshold comparison with its $3.5\%$, the angle limits and the $19.5^{\circ}$ deficit; and all six disclaimers.

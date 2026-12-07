@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The framework hosts the Peccei–Quinn symmetry natively — it is the exact central $\mathrm{U}(1)$ of the algebra, and the axion is the phase of a central scalar — but it does not supply the QCD anomaly that gives the axion its mass.
 
 $$
@@ -53,12 +55,12 @@ the geometric mean of the light-quark masses over their sum times the pion mass 
 
 | Quantity | Value |
 |---|---|
-| inputs | $m_\pi=2.41\times10^{-34}$ kg, $f_\pi=1.64\times10^{-34}$ kg, $\sqrt{m_um_d}/(m_u+m_d)=0.466$ |
-| $\Lambda^2$ | $1.84\times10^{-56}\ \mathrm{kg^2}$ |
-| $\Lambda$ | $1.357\times10^{-28}$ kg — the QCD scale, as it must be |
-| $m_a$ | $1.033\times10^{-41}\ \mathrm{kg}\times\frac{1\times10^{9}\ \mathrm{TeV}}{f_a}$ |
+| inputs | $m_\pi=4.418\times10^{-27}$, $f_\pi=3.006\times10^{-27}$, $\sqrt{m_um_d}/(m_u+m_d)=0.466$ |
+| $\Lambda^2$ | $6.182\times10^{-42}$ |
+| $\Lambda$ | $2.487\times10^{-21}$ — the QCD scale, as it must be |
+| $m_a$ | $1.894\times10^{-34}\times\frac{3.268\times10^{-8}}{f_a}$ |
 
-The mass formula matches the standard value of about $1.02\times10^{-41}$ kg at $f_a=1\times10^{9}\ \mathrm{TeV}$, to within the spread of the quark-mass inputs. The couplings are the anomaly's, not the algebra's: $g_{a\gamma\gamma}=\frac{\alpha}{2\pi f_a}\bigl(\frac{E}{N}-1.92\bigr)$ to two photons, and derivative couplings suppressed by $1/f_a$ to fermions, both model-dependent in the anomaly ratio $E/N$; the misalignment abundance $\Omega_ah^2\sim0.1\bigl(f_a/1\times10^{9}\ \mathrm{TeV}\bigr)^{7/6}$ makes $f_a\sim1.6\times10^{1}$–$1\times10^{9}\ \mathrm{TeV}$ the window in which the axion can be the dark matter.
+The mass formula matches the standard value of about $1.870\times10^{-34}$ at $f_a=3.268\times10^{-8}$, to within the spread of the quark-mass inputs. The couplings are the anomaly's, not the algebra's: $g_{a\gamma\gamma}=\frac{\alpha}{2\pi f_a}\bigl(\frac{E}{N}-1.92\bigr)$ to two photons, and derivative couplings suppressed by $1/f_a$ to fermions, both model-dependent in the anomaly ratio $E/N$; the misalignment abundance $\Omega_ah^2\sim0.1\bigl(f_a/3.268\times10^{-8}\bigr)^{7/6}$ makes $f_a\sim5.23\times10^{-16}$–$3.268\times10^{-8}$ the window in which the axion can be the dark matter.
 
 ### 4. The anomalous coupling is compatible with the periodicity
 
@@ -85,7 +87,7 @@ It does not supply the anomaly that breaks the symmetry, the value of $\theta_{\
 1. The strong CP problem is that the theta term is forbidden by no symmetry yet $|\bar\theta|\lesssim10^{-10}$ is required, and the Peccei–Quinn mechanism answers it by making $\bar\theta$ a field.
 2. The framework's centre is a $\mathrm{U}(1)$ of central phases, so the Peccei–Quinn symmetry is native and the axion is the phase $a$ of a central scalar, with $a\mapsto a+2\pi f_a$.
 3. The anomaly generates $V=\Lambda^4[1-\cos(\bar\theta+a/f_a)]$, whose minimum at $a/f_a+\bar\theta=0\pmod{2\pi}$ relaxes $\bar\theta_{\text{eff}}$ to zero and whose curvature gives $m_a=\Lambda^2/f_a$.
-4. Matching to the chiral Lagrangian gives $\Lambda^2=\frac{\sqrt{m_um_d}}{m_u+m_d}m_\pi f_\pi=1.84\times10^{-56}\ \mathrm{kg^2}$ and a mass matching about $1.02\times10^{-41}$ kg at $f_a=1\times10^{9}\ \mathrm{TeV}$.
+4. Matching to the chiral Lagrangian gives $\Lambda^2=\frac{\sqrt{m_um_d}}{m_u+m_d}m_\pi f_\pi=6.182\times10^{-42}$ and a mass matching about $1.870\times10^{-34}$ at $f_a=3.268\times10^{-8}$.
 5. The anomaly's charge is an integer, so the shift changes the action by $2\pi\varkappa$ and the periodicity survives — but the anomaly, $\theta_{\mathrm{vac}}$ and the photon and fermion couplings are imported, not supplied.
 
 ## One-Sentence Version
@@ -96,4 +98,4 @@ The framework supplies the Peccei–Quinn symmetry as its own central phase and 
 
 - The introduction's companion-article list, the theta-parameter section's derivation, the eaten-Goldstone discussion in full, the biquaternion-reading section, the open questions, the summary, the notation table and the further reading.
 
-Kept: the claim with the central-scalar parametrisation and the shift; the strong CP statement with the $10^{-10}$ bound; the central $\mathrm{U}(1)$ and its transformation law; the two-mode kinetic term with $\rho=\sqrt2v_0$ and $f_a$; the global-versus-local distinction and the two fates of the central phase; the potential with its period and minimum; $\bar\theta_{\text{eff}}=0$; $m_a^2=\Lambda^4/f_a^2$; the chiral matching formula and every numerical input and output in the table; the $\sim1.02\times10^{-41}$ kg comparison; $g_{a\gamma\gamma}$ with $E/N$; the derivative fermion couplings; the misalignment abundance with $7/6$ and the $1.6\times10^{1}$–$1\times10^{9}\ \mathrm{TeV}$ window; the anomalous divergence and its total-derivative character; the quantised charge and $2\pi\varkappa$ shift; the theta-vacuum energy identification; and the singlet status of the axion with the three unsupplied items.
+Kept: the claim with the central-scalar parametrisation and the shift; the strong CP statement with the $10^{-10}$ bound; the central $\mathrm{U}(1)$ and its transformation law; the two-mode kinetic term with $\rho=\sqrt2v_0$ and $f_a$; the global-versus-local distinction and the two fates of the central phase; the potential with its period and minimum; $\bar\theta_{\text{eff}}=0$; $m_a^2=\Lambda^4/f_a^2$; the chiral matching formula and every numerical input and output in the table; the $\sim1.870\times10^{-34}$ comparison; $g_{a\gamma\gamma}$ with $E/N$; the derivative fermion couplings; the misalignment abundance with $7/6$ and the $5.23\times10^{-16}$–$3.268\times10^{-8}$ window; the anomalous divergence and its total-derivative character; the quantised charge and $2\pi\varkappa$ shift; the theta-vacuum energy identification; and the singlet status of the axion with the three unsupplied items.
