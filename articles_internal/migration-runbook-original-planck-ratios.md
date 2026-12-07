@@ -19,12 +19,12 @@ corrections listed at the end of this note.
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 681 |
-| pairs failing | 363 — 99 on a unit shape alone, 115 on a unit shape and $\hbar$, 149 on $\hbar$ alone, 0 on the sentence alone |
-| internal files clean | 75 |
-| internal files failing | 62 — 24 on a unit shape alone, 18 on a unit shape and $\hbar$, 20 on $\hbar$ alone, 0 on the sentence alone |
-| files failing | 733 — 671 physics, 62 internal |
-| $\hbar$-bearing files / occurrences | 487 / 2711 |
+| pairs clean | 684 |
+| pairs failing | 360 — 96 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
+| internal files clean | 83 |
+| internal files failing | 54 — 21 on a unit shape alone, 15 on a unit shape and $\hbar$, 18 on $\hbar$ alone, 0 on the sentence alone |
+| files failing | 719 — 665 physics, 54 internal |
+| $\hbar$-bearing files / occurrences | 482 / 2706 |
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
 Failing files 802 → **783**, failing pairs 404 → **391**, class A 141 → **127** pairs, 3399 → **3364** unit numbers.
@@ -48,9 +48,18 @@ residual in a tolerance table (`| check | residual |` … `| $3\times10^{-18}$ |
 no dimensional number, so it belongs in the clean count and takes no sentence — the correction is in the
 instrument, not in the page, and it is listed at the end of this note.
 
+**Measured after the eleventh session** (four physics pairs and five internal D3 files; one instrument correction,
+the multi-letter subscript label). Failing files 733 → **726** on the old rule, 726 → **719** on the new one: seven
+files are the edits and seven are the instrument, and the two are counted separately so the pair of numbers stays
+comparable. Failing pairs 363 → **360**, class A 99 → **96** with its unit numbers 3250 → **3177**; B 115 → **114** and
+1956 → **1947**; C 149 → **150** — one pair whose only non-$\hbar$ hits were subscript labels. Files carrying the
+sentence 107 → **111**. Internal 62 → **54** failing and 75 → **83** clean; D1 24 → 21, D2 18 → 15, D3 20 → 18, and the
+nine done are the five $\hbar$ sites of D3 plus the four files of the earlier sessions. Unit-shape hits fell 75, of
+which 59 are the instrument and 16 the edits; $\hbar$ occurrences 2711 → 2706, all five from D3.
+
 **Four numbers, four different questions, and the first session mixed them.** A *pair* fails if either file does; a
 *file* fails if it has a hard shape or a missing sentence; a *hit* is a line, so one file can carry dozens; and a
-*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 733  hard hits 6942  with sentence 107`), and the JSON
+*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 719  hard hits 6867  with sentence 111`), and the JSON
 carries `fail` per file. Any count quoted without saying which of the four it is has been the source of every
 disagreement in this note.
 
@@ -62,7 +71,9 @@ those the fifth (`f9812855` … `5b0ba4f2`), the eight after those the sixth (`e
 The ninth session's fourteen pairs came in six commits, `c8402274a` … `bd1bb3ad9`, with the instrument commit
 `390897973` between the fourth and the fifth of them. The tenth session's twelve pairs came in twelve commits,
 `07bbbdfe0` … `e23a2f3b6`, with the instrument correction that closed class S (`7a074f03b`) between the tenth and
-the eleventh of them. **Eighty-seven pairs in all.** Reports in `articles_internal/migration-reports/`.
+the eleventh of them. The eleventh session's four pairs came in four commits, `a4d514647` … `1fe8bc5f9`, with the
+instrument commit `831bd1701` carried inside the third of them and five internal D3 files inside the fourth.
+**Ninety-one pairs and nine internal files in all.** Reports in `articles_internal/migration-reports/`.
 
 | pair | what moved |
 |---|---|
@@ -544,24 +555,24 @@ the eighty-five committed pairs. Two corpora, and the second one is the omission
 
 | class | pairs | files | numbers left | $\hbar$ left |
 |---|---|---|---|---|
-| **A.** physics, a unit shape, no $\hbar$ | 99 | 197 | 3250 | 0 |
-| **B.** physics, a unit shape and $\hbar$ | 115 | 220 | 1956 | 1125 |
-| **C.** physics, $\hbar$ only | 149 | 254 | 0 | 1345 |
+| **A.** physics, a unit shape, no $\hbar$ | 96 | 191 | 3177 | 0 |
+| **B.** physics, a unit shape and $\hbar$ | 114 | 219 | 1947 | 1125 |
+| **C.** physics, $\hbar$ only | 150 | 255 | 0 | 1345 |
 | **S.** physics, the sentence alone | 0 | 0 | 0 | 0 |
 | **review only**, false positives read and dismissed | 21 | 42 | 0 | 0 |
-| **D1.** internal, a unit shape, no $\hbar$ | — | 24 | 381 | 0 |
-| **D2.** internal, a unit shape and $\hbar$ | — | 18 | 379 | 154 |
-| **D3.** internal, $\hbar$ only | — | 20 | 0 | 87 |
+| **D1.** internal, a unit shape, no $\hbar$ | — | 21 | 360 | 0 |
+| **D2.** internal, a unit shape and $\hbar$ | — | 15 | 375 | 129 |
+| **D3.** internal, $\hbar$ only | — | 18 | 0 | 107 |
 | **S.** internal, the sentence alone | — | 0 | 0 | 0 |
-| clean | 681 | 1418 | — | — |
+| clean | 684 | 1424 | — | — |
 | clean internal | — | 75 | — | — |
-| **total** | **1044** | **2225** | **5966** | **2711** |
+| **total** | **1044** | **2225** | **5859** | **2706** |
 
-**Read the table as two independent queues that share one rule.** Physics: 363 failing pairs, 671 failing files.
-Internal: 62 failing files out of 137. Together 733 failing files, 5966 unit shapes and 2711 $\hbar$ to remove.
-(The review row counts the pairs and files that pass; it is not work. Its 21 pairs are inside the 681 clean pairs,
+**Read the table as two independent queues that share one rule.** Physics: 360 failing pairs, 665 failing files.
+Internal: 54 failing files out of 137. Together 719 failing files, 5859 unit shapes and 2706 $\hbar$ to remove.
+(The review row counts the pairs and files that pass; it is not work. Its 21 pairs are inside the 684 clean pairs,
 not additional to them. The clean row counts *files good*, 1397, which is not twice the clean pairs: 59 files are
-clean inside a pair whose other file still fails, and that is why 2×681 does not reach it.)
+clean inside a pair whose other file still fails, and that is why 2×684 does not reach it.)
 **No further class exists; there is no exemption list and no blocked set** — a page whose subject is a constant is an
 A, B or C pair (§*E*) and is converted, because the constants are $1$.
 
@@ -570,11 +581,11 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 99 pairs, and the two-to-five band is empty
+### A. Physics, a unit shape and no $\hbar$ — 96 pairs, and the two-to-five band is empty
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 0 | 0 | 30 | 43 | 26 |
+| pairs | 0 | 0 | 28 | 43 | 25 |
 
 **No pair in this class has a single unit any more.** Nineteen singletons are closed: eleven migrated, seven that the
 instrument had been falsely failing, and the last — `the-conformal-group-in-biquaternionic-form` — whose "unit" was the
@@ -586,7 +597,7 @@ established is the one to repeat in every band: find the value in the table or t
 delete the unit, place the sentence at the first Planck number *in each file that has one*, and commit the pair. Five
 of them needed a claim rewritten as well, and §*Corrections* names them.
 
-**The remaining 99 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
+**The remaining 96 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
 not 63 operations. The 26 pairs in the 41+ band are the class's largest single item and its most uniform: they are the
 phenomenology series — running couplings, hadron structure, the Landau pole, the Lamb shift, the proton radius, the
 PMNS matrix, the tree amplitudes — where every page quotes its scales in $\mathrm{GeV}$ and $\mathrm{MeV}$ and the
@@ -599,7 +610,7 @@ the first number of Planck units, which the rewrite can move; placing it first m
 36 / 26 / 12 over 1, 2–5, 6–15, 16–40, 41+ units. Fifteen single-unit pairs are the cheapest entry into this class,
 and they are the queue's next visible step after class A.
 
-### C. Physics, $\hbar$ only — 149 pairs, 1345 occurrences
+### C. Physics, $\hbar$ only — 150 pairs, 1345 occurrences
 
 **Nothing is undecided here.** The convention is in §*The Five Replacements*: $h=1$, so $\hbar=1/2\pi$ printed and never
 $1$; $2\pi\hbar\to1$; $\hbar c\to1/(2\pi)$; $\hbar/2\to1/(4\pi)$. What remains is that it has not been applied to a
@@ -613,38 +624,52 @@ $\hbar$, a $2\pi\hbar$ that must fold, an $\hbar/2$, and an $\hbar c$.
 becomes $1$, and the $2\pi$ must not survive as $2\pi\cdot1/(2\pi)$. A blind substitution leaves a display that is
 arithmetically right and unreadable.
 
-### D. The internal articles — 62 failing files, no pairs, never counted before
+### D. The internal articles — 54 failing files, no pairs, never counted before
 
-**Four are done**, one file per commit, and they set the pattern for the rest: a $\mathrm{J}$ bound, a radian, a
-$\mathrm{kg}$ mass and a $\mathrm{eV}$ energy, each one number in a page of algebra. The radian is the interesting
-one — it is a ratio, so the file takes no sentence once the unit goes — and the $\mathrm{eV}$ is the dangerous one,
-see §*Corrections*.
+**Nine are done**, one file per commit, and they set the pattern for the rest: a $\mathrm{J}$ bound, a radian, a
+$\mathrm{kg}$ mass, an $\mathrm{eV}$ energy, and five $\hbar$ sites written out as $\frac{h}{2\pi}$. The radian is
+the interesting one — it is a ratio, so the file takes no sentence once the unit goes — and the $\mathrm{eV}$ is the
+dangerous one, see §*Corrections*.
 
-**The 24 D1 files are the queue**, smallest first; the first eight are one sitting each (the count is raw hit rows,
-381 in all, which is the number in the table above):
+**The 21 D1 files are the queue**, smallest first; the first eight are one sitting each (the count is raw hard rows,
+360 in all, which is the number in the table above):
 
 ```
-  1 the-rotations-the-boosts-and-the-groups      2 internal-summary-physics-of-the-electroweak-interaction
-  2 the-primordial-model-on-a-frame-block-by-block      3 internal-summary-physics-of-the-primordial-model
-  3 structure-lie-correspondence-su-n      4 the-informational-norm-impurity-entropy-and-the-mirror-of-mass
-  5 flavour-the-neutrino-closure      5 internal-note-on-the-electroweak-interaction-in-the-corpus
-  5 structure-lie-correspondence-so-n-over-the-complexes      5 the-standard-model-on-a-frame-block-by-block
-  9 structure-lie-correspondence-so-n      10 coupling-issues
- 10 internal-note-on-the-strong-interaction-in-the-corpus      11 internal-summary-physics-of-the-strong-interaction
- 12 eight-masses-from-four-numbers      13 internal-summary-physics-of-the-vacuum-restructuring
- 15 flavour-two-coordinates-of-one-vector      15 structure-weak-force-as-side-effect
- 20 Indistinguishable-theories-standard-model      22 approximations-of-the-standard-model
- 24 the-energy-ladder-of-the-primordial-model-what-happens-in-each-interval      40 flavour-research
- 40 flavour-the-ladder-arithmetic      105 the-large-coupling-corner-why-one-over-alpha-s-deletes-the-expansion
+  1 the-rotations-the-boosts-and-the-groups [1]      2 internal-summary-physics-of-the-electroweak-interaction [2]
+  2 the-primordial-model-on-a-frame-block-by-block [2]      3 internal-summary-physics-of-the-primordial-model [3]
+  4 the-informational-norm-impurity-entropy-and-the-mirror-of-mass [4]      5 flavour-the-neutrino-closure [5]
+  5 internal-note-on-the-electroweak-interaction-in-the-corpus [5]      5 the-standard-model-on-a-frame-block-by-block [5]
+  7 internal-summary-physics-of-the-strong-interaction [7]      10 coupling-issues [10]
+ 10 internal-note-on-the-strong-interaction-in-the-corpus [10]      12 eight-masses-from-four-numbers [12]
+ 13 internal-summary-physics-of-the-vacuum-restructuring [13]      15 flavour-two-coordinates-of-one-vector [15]
+ 15 structure-weak-force-as-side-effect [15]      20 Indistinguishable-theories-standard-model [20]
+ 22 approximations-of-the-standard-model [22]      24 the-energy-ladder-of-the-primordial-model [24]
+ 40 flavour-research [40]      40 flavour-the-ladder-arithmetic [40]
+105 the-large-coupling-corner-why-one-over-alpha-s-deletes-the-expansion [105]
+```
+
+**The 18 D3 files are the cheapest queue in the corpus**, and five of them are gone; the rest, by count:
+
+```
+  1 objects-that-split-left-and-right [1]      2 approximations-of-the-primordial-traceless-yukawa-case [2]
+  2 internal-note-on-quantum-field-theory-in-the-corpus [2]      2 internal-summary-…-relativistic-quantum-thermodynamics [2]
+  2 the-hermitian-and-anti-hermitian-inventory-and-the-biquaternion-test [2]      3 approximations-of-the-primordial-force-free-case [3]
+  3 internal-summary-…-relativistic-quantum-fluid-physics [3]      3 plan-of-the-action-category [3]
+  4 internal-summary-…-fluid-physics-and-thermodynamics [4]      5 approximations-of-the-primordial-degenerate-scalar-case [5]
+  5 approximations-of-the-primordial-massless-scalar-case [5]      5 internal-summary-…-relativistic-quantum-theory [5]
+  6 internal-summary-…-non-relativistic-non-quantum-approximation [6]      7 internal-summary-…-relativistic-non-quantum-approximation [7]
+ 10 wave-forms [10]      11 the-eight-families-an-audit-for-the-non-quantum-limit-and-the-approximation [11]
+ 12 internal-summary-…-non-relativistic-approximation-of-quantum-theory [12]
+ 24 how-the-model-of-three-carriers-was-assembled-the-chain-the-two-parents-and-the-integral [24]
 ```
 
 **The last one is the whole internal corpus in a single page**: `the-large-coupling-corner` carries 105 unit shapes, and
-it is the place to test any bulk method before applying it to the twenty-three others.
+it is the place to test any bulk method before applying it to the twenty others.
 
 The task names "the physics **and internal** articles corpus", and `articles_internal/` is in the sweep's scope
-(`**/*.md`, minus `archives/`, `audits/`, `migration-reports/`). It has **137 files, 62 failing**, 760 unit shapes,
-241 $\hbar$ and no sentence-only file; those numbers are inside the `--all` totals and
-outside the pair counts, which is why a pair-only report says "363 failing" while the sweep says 733 failing files.
+(`**/*.md`, minus `archives/`, `audits/`, `migration-reports/`). It has **137 files, 54 failing**, 735 unit shapes,
+236 $\hbar$ and no sentence-only file; those numbers are inside the `--all` totals and
+outside the pair counts, which is why a pair-only report says "360 failing" while the sweep says 719 failing files.
 
 **No file here has a `_simplified` mirror**, so there is no pair to keep in step: **one file per commit**, and the
 report file is named after the file, not after a pair. Everything else is §*Per-Article Steps* unchanged, including the
@@ -652,12 +677,12 @@ sentence — placed once, at the first number of Planck units, and absent if the
 
 | | files | numbers | $\hbar$ |
 |---|---|---|---|
-| D1. a unit shape, no $\hbar$ | 24 | 381 | 0 |
-| D2. a unit shape and $\hbar$ | 18 | 379 | 154 |
-| D3. $\hbar$ only | 20 | 0 | 87 |
+| D1. a unit shape, no $\hbar$ | 21 | 360 | 0 |
+| D2. a unit shape and $\hbar$ | 15 | 375 | 129 |
+| D3. $\hbar$ only | 18 | 0 | 107 |
 | S. the sentence alone | 0 | 0 | 0 |
 
-**Start with D3**: twenty files, 87 occurrences, the rule already written — the cheapest work in the corpus and the
+**Start with D3**: eighteen files, 107 occurrences, the rule already written — the cheapest work in the corpus and the
 right rehearsal for C. Then D1, then D2 ($\hbar$ first, as in B). The three largest are
 `vacuum-value-normalization-energy-mass-wave-number-and-length` (128 units), `the-large-coupling-corner-why-one-over-alpha-s-deletes-the-expansion`
 (105) and `the-adiabatic-corner-what-one-wavelength-over-one-scale-measures-in-fifteen-worked-examples` (45 units and
@@ -733,11 +758,23 @@ because it was force-added. A report that exists on one disk is not an audit tra
 
 ### H. The order, and the check that the queue is moving
 
-1. A, band by band — S is closed, and so are the class-A singletons and the whole two-to-five band, so the **30**
-   six-to-fifteen-unit pairs come first. (`the-darwin-lagrangian` is the head of the queue.)
+1. A, band by band — S is closed, and so are the class-A singletons and the whole two-to-five band, so the **28**
+   six-to-fifteen-unit pairs come first. (`the-force-content-of-the-primordial-model` is the head of the queue;
+   `the-darwin-lagrangian` is the second and is held — see §*H*, item 5.)
 2. D3, then D1, then D2 — the internal queue, cheapest class first.
 3. B, band by band, $\hbar$ first inside each pair.
-4. C, after the one probe. There is no step 5: nothing waits on a decision.
+4. C, after the one probe. There is one decision and it is named in item 5; nothing else waits.
+
+5. **Held: `the-darwin-lagrangian-of-a-massive-scalar-field-…-z-alpha-squared-error`.** Its $\mathrm{eV}$s are the
+   ordinary kind and its $\mathrm{fm}$ is a length, but it counts orders of smallness with $1/c^{2}$: the
+   Lagrangian is written $L_0+L_2/c^{2}+L_4/c^{4}$ and the error is *the coefficient of $1/c^{4}$*. With $c=1$ every
+   one of those labels reads $1$ and the expansion collapses — the page's classification of terms is the series, so
+   stripping the labels deletes the physics, and keeping them keeps a dimensionful symbol. The options are (a) count
+   orders in $(v/c)^{2}=(Z\alpha)^{2}$, which the page already prints and which needs no $c$; (b) keep $1/c^{2}$ as a
+   formal bookkeeping marker and exempt it by name. **(a) is the reading that matches §*E*** — the expansion is in a
+   ratio and a ratio survives — but it is a rewrite of the page's spine, so it waits for a decision rather than being
+   guessed at. The page stays in the queue and is not migrated until then; the band's head passes to
+   `the-force-content-of-the-primordial-model`.
 
 **Inside every pair, and before its commit: the constant read.** The sweep cannot see $c$, $G$, $h$, $k_B$ or
 $\epsilon_0$ (§*D4*); one pass of §*The Five Replacements* against every display is part of the pair, not an extra
@@ -792,6 +829,7 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | nine zeros means the pair is finished for the reader | it means the nine shapes and $\hbar$ are gone. A wrong exponent passes the sweep unchanged: $-4.44\times10^{-19}$ and $-4.44\times10^{-28}$ are both "a Planck number". The arithmetic cross-check in the report is the only screen, and it is why the reports carry the multiplication rather than only the result. |
 | every number is multiplied by its entry | a *rate* is divided. `exercise-the-thomas-precession` prints $0.6\ \mathrm{s^{-1}}$ and the boxed product $0.694\,444\times0.6$; a frequency is $1/t$, so it takes $t_P=1.351\,385\times10^{-43}$, not the time entry $7.399\,816\times10^{42}$. The page's own product is the check: $0.694\,444\times8.108\times10^{-44}=5.630\times10^{-44}$ reproduces the printed $0.4167$. Every $\mathrm{s^{-1}}$, $\mathrm{Hz}$ and $\mathrm{m^{-1}}$ entry in a later page carries the reciprocal and says so in its report. |
 | "in seconds" is a unit word and only that | on `the-effective-optical-metric` it names a *coordinate*, and the page exists to distinguish two readings of one form: in the length coordinate ($r'_t$, coefficient $1$) and in the time coordinate ($t'$, coefficient $c^2$). Renaming it "in Planck times" would collapse the distinction. The repair is "in the time coordinate $t'$" at seven sites, and no sentence follows — the file has no dimensional number. The rule is: rename the object the phrase names, and only fall back to a Planck unit when the phrase names a unit and nothing else. |
+| a multi-letter `\mathrm{}` in a subscript is a unit | `c_{\mathrm{s}}` is a sound speed and `t_{\mathrm{dyn}}` a dynamical time: a *subscript* names the quantity, so a multi-letter unit word there is review (101 sites, 20 files) and a standalone one is still hard. A single letter in a subscript is still hard when it follows a number or a `}` |
 | a Planck-scale number in a table cell calls for the sentence | not when the table's header names the column *residual*. `structure-SU2-worked-cases` prints eight residual cells ($2\times10^{-16}$, $7\times10^{-16}$, and so on) under `| check | residual |`, and one of them, $3\times10^{-18}$, is inside the sweep's exponent window. The sentence trigger now skips any number in a table whose header row carries residual, residue or error; the file has no unit and no $\hbar$, so it leaves the failing set with no edit and becomes the class-S file that closes the class. The rule was tested both ways: a `| particle | mass |` table still demands the sentence. |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.
