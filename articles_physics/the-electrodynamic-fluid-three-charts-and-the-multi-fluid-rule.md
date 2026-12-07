@@ -295,7 +295,7 @@ the background's charge cancels the carrier's.
 ## What It Is Not
 
 It is not the non-relativistic limit. The non-relativistic fluid is another category's, and its equations are this
-article's expanded in $v/c$ with the spin added. The expansion changes the mass shell from $v_\mu v_\mu=1$ to
+article's expanded in $v$ with the spin added. The expansion changes the mass shell from $v_\mu v_\mu=1$ to
 $E=mc^{2}+p^{2}/2m$ and turns the Lorentz force into its electric and magnetic pieces; it does not change the chart
 structure.
 

@@ -15,7 +15,7 @@ $$
 \tilde{P}_{\Phi,a}=m_a\tilde{V}_{\Phi,a}=i\frac{E_a}{c}\,e_t+\vec p_a,\qquad E_a=\gamma_a m_a c^{2},\qquad \vec p_a=\gamma_a m_a\vec v_a,
 $$
 
-with $\gamma_a=(1-\vec v_a^{2}/c^{2})^{-1/2}$, so its scalar part is imaginary, its vector part real, and it lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$; each satisfies the mass-shell relation $\langle\tilde{P}_{\Phi,a}\rangle_{\natural}=-E_a^{2}/c^{2}+\vec p_a^{2}=-m_a^{2}c^{2}$, and each four-velocity $\tilde{V}_{\Phi,a}=\gamma_a(ic\,e_t+\vec v_a)$ has norm $-c^{2}$.
+with $\gamma_a=(1-\vec v_a^{2})^{-1/2}$, so its scalar part is imaginary, its vector part real, and it lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$; each satisfies the mass-shell relation $\langle\tilde{P}_{\Phi,a}\rangle_{\natural}=-E_a^{2}/c^{2}+\vec p_a^{2}=-m_a^{2}c^{2}$, and each four-velocity $\tilde{V}_{\Phi,a}=\gamma_a(ic\,e_t+\vec v_a)$ has norm $-c^{2}$.
 
 To combine two four-momenta one needs the symmetric bilinear form belonging to the quadratic norm: for $\tilde Q_2,\tilde Q_1\in\mathbb{B}_{\Phi}$,
 
@@ -23,7 +23,7 @@ $$
 \langle\tilde Q_2,\tilde Q_1\rangle:=\mathrm{Sc}\bigl(\tilde Q_2\tilde{Q}_1^{\natural}\bigr),
 $$
 
-which for $\tilde Q_2=i\alpha e_t+\vec a$ and $\tilde Q_1=i\beta e_t+\vec b$ (real $\alpha,\beta$ and $\vec a,\vec b$) reads $-\alpha\beta+\vec a\cdot\vec b$. It is real, symmetric, bilinear and non-degenerate, reproduces the norm on the diagonal, $\langle\tilde Q_2,\tilde Q_2\rangle=\langle\tilde Q_2\rangle_{\natural}$, and has inertia $(3,1)$ in the basis $\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$ — the same sign pattern as the norm. On the four-momenta it is the Minkowski inner product $\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle=-E_1E_2/c^{2}+\vec p_1\cdot\vec p_2$, and on the four-velocities $\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle/c^{2}=-\gamma_1\gamma_2(1-\vec v_1\cdot\vec v_2/c^{2})$; it is invariant under rotor conjugation, because the quadratic form is invariant and this is its polarisation.
+which for $\tilde Q_2=i\alpha e_t+\vec a$ and $\tilde Q_1=i\beta e_t+\vec b$ (real $\alpha,\beta$ and $\vec a,\vec b$) reads $-\alpha\beta+\vec a\cdot\vec b$. It is real, symmetric, bilinear and non-degenerate, reproduces the norm on the diagonal, $\langle\tilde Q_2,\tilde Q_2\rangle=\langle\tilde Q_2\rangle_{\natural}$, and has inertia $(3,1)$ in the basis $\{ie_t,\vec e_x,\vec e_y,\vec e_z\}$ — the same sign pattern as the norm. On the four-momenta it is the Minkowski inner product $\langle\tilde{P}_{\Phi,1},\tilde{P}_{\Phi,2}\rangle=-E_1E_2/c^{2}+\vec p_1\cdot\vec p_2$, and on the four-velocities $\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle/c^{2}=-\gamma_1\gamma_2(1-\vec v_1\cdot\vec v_2)$; it is invariant under rotor conjugation, because the quadratic form is invariant and this is its polarisation.
 
 The total four-momentum is the sum, $\tilde{P}_\Phi=\tilde{P}_{\Phi,1}+\tilde{P}_{\Phi,2}=i(E_1+E_2)/c\,e_t+(\vec p_1+\vec p_2)$, which again lies in $\mathbb{B}_{\Phi}$: the total energy is $E_1+E_2$ and the total momentum $\vec p_1+\vec p_2$. The norm, however, is multiplicative but *not* additive: for general elements
 
@@ -94,7 +94,7 @@ The radicand is non-negative when $M\ge m_1+m_2$: a pair with relative motion ha
 The *relative four-velocity* is body 2's four-velocity in the rest frame of body 1, obtained by rotor conjugation with the boost $\tilde U_1=\sqrt{-i(\tilde{V}_{\Phi,1}/c)^{\natural}}$ that carries body 1 to rest:
 
 $$
-\tilde{V}_{\Phi,2|1}=\tilde U_1\tilde{V}_{\Phi,2}\tilde U_1^{*}=ic\,\gamma_{\mathrm{rel}}\,e_t+\gamma_{\mathrm{rel}}\vec v_{\mathrm{rel}},\qquad \gamma_{\mathrm{rel}}=\frac{1}{\sqrt{1-v_{\mathrm{rel}}^{2}/c^{2}}},
+\tilde{V}_{\Phi,2|1}=\tilde U_1\tilde{V}_{\Phi,2}\tilde U_1^{*}=ic\,\gamma_{\mathrm{rel}}\,e_t+\gamma_{\mathrm{rel}}\vec v_{\mathrm{rel}},\qquad \gamma_{\mathrm{rel}}=\frac{1}{\sqrt{1-v_{\mathrm{rel}}^{2}}},
 $$
 
 an element of $\mathbb{B}_{\Phi}$ with $\langle\tilde{V}_{\Phi,2|1}\rangle_{\natural}=-c^{2}$, hence timelike. Because the pairing is invariant under rotor conjugation, the relative Lorentz factor is read off without performing the boost:
@@ -106,7 +106,7 @@ $$
 equal to $1$ exactly when $\vec v_1=\vec v_2$. With the *relative rapidity* defined by $\cosh\theta_{\mathrm{rpd},\mathrm{rel}}=\gamma_{\mathrm{rel}}$, the relative speed is $v_{\mathrm{rel}}=c\tanh\theta_{\mathrm{rpd},\mathrm{rel}}$, and in an arbitrary frame
 
 $$
-v_{\mathrm{rel}}=\frac{\sqrt{\lvert\vec v_1-\vec v_2\rvert^{2}-\frac{1}{c^{2}}\lvert\vec v_1\times\vec v_2\rvert^{2}}}{1-\vec v_1\cdot\vec v_2/c^{2}},
+v_{\mathrm{rel}}=\frac{\sqrt{\lvert\vec v_1-\vec v_2\rvert^{2}-\frac{1}{c^{2}}\lvert\vec v_1\times\vec v_2\rvert^{2}}}{1-\vec v_1\cdot\vec v_2},
 $$
 
 which reduces to the Galilean $\lvert\vec v_2-\vec v_1\rvert$ when both speeds are small. The rapidities compose additively along the common axis, $\theta_{\mathrm{rpd},\mathrm{rel}}=(\theta_{\mathrm{rpd}})^{*}_1+(\theta_{\mathrm{rpd}})^{*}_2$ with $\tanh(\theta_{\mathrm{rpd}})^{*}_a=p^{*}c/E_a^{*}$: the relative rapidity is the sum of the two COM rapidities.
@@ -163,7 +163,7 @@ $$
 
 That single degree of freedom is the kinematic content of "the two-body problem reduces to an effective one-body problem": the total COM motion is free, only the relative motion carries dynamical information. In the non-relativistic limit the dispersion relation is that of a particle of *reduced mass* $\mu=m_1m_2/(m_1+m_2)$, since expanding the square roots gives $Mc^{2}=(m_1+m_2)c^{2}+p^{*2}/(2\mu)+O(p^{*4})$. The exact *dynamical* reduction of two interacting relativistic bodies is more delicate: the interaction and a synchronisation convention between the worldlines must be specified, and different conventions give inequivalent effective equations; the kinematic reduction is independent of such choices.
 
-The non-relativistic limit checks against Newtonian mechanics: expanding $\cosh\theta_{\mathrm{rpd},\mathrm{rel}}=1+(\theta_{\mathrm{rpd}})_{\mathrm{rel}}^{2}/2+O((\theta_{\mathrm{rpd}})_{\mathrm{rel}}^{4})$ with $\theta_{\mathrm{rpd},\mathrm{rel}}\approx v_{\mathrm{rel}}/c$, $Mc^{2}=(m_1+m_2)c^{2}+\frac12\mu v_{\mathrm{rel}}^{2}+O(v_{\mathrm{rel}}^{4}/c^{2})$; the COM velocity becomes $\vec V_{\mathrm{CM}}\approx(m_1\vec v_1+m_2\vec v_2)/(m_1+m_2)$ with $\vec v_1^{*}\approx-m_2\vec v_{\mathrm{rel}}/(m_1+m_2)$, $\vec v_2^{*}\approx m_1\vec v_{\mathrm{rel}}/(m_1+m_2)$ and total kinetic energy $\frac12\mu v_{\mathrm{rel}}^{2}$; the COM momentum is $p^{*}\approx\mu v_{\mathrm{rel}}$ with individual kinetic energies $(E_1^{*}-m_1c^{2})\approx\frac{m_2}{m_1+m_2}\frac12\mu v_{\mathrm{rel}}^{2}$ and $(E_2^{*}-m_2c^{2})\approx\frac{m_1}{m_1+m_2}\frac12\mu v_{\mathrm{rel}}^{2}$; and for a decay with $M=m_1+m_2+Q/c^{2}$, $Q\ll(m_1+m_2)c^{2}$, the released energy splits as $E_1^{*}-m_1c^{2}\approx\frac{m_2}{m_1+m_2}Q$ and $E_2^{*}-m_2c^{2}\approx\frac{m_1}{m_1+m_2}Q$, the light daughter carrying the larger share. Every Newtonian two-body result is recovered.
+The non-relativistic limit checks against Newtonian mechanics: expanding $\cosh\theta_{\mathrm{rpd},\mathrm{rel}}=1+(\theta_{\mathrm{rpd}})_{\mathrm{rel}}^{2}/2+O((\theta_{\mathrm{rpd}})_{\mathrm{rel}}^{4})$ with $\theta_{\mathrm{rpd},\mathrm{rel}}\approx v_{\mathrm{rel}}$, $Mc^{2}=(m_1+m_2)c^{2}+\frac12\mu v_{\mathrm{rel}}^{2}+O(v_{\mathrm{rel}}^{4}/c^{2})$; the COM velocity becomes $\vec V_{\mathrm{CM}}\approx(m_1\vec v_1+m_2\vec v_2)/(m_1+m_2)$ with $\vec v_1^{*}\approx-m_2\vec v_{\mathrm{rel}}/(m_1+m_2)$, $\vec v_2^{*}\approx m_1\vec v_{\mathrm{rel}}/(m_1+m_2)$ and total kinetic energy $\frac12\mu v_{\mathrm{rel}}^{2}$; the COM momentum is $p^{*}\approx\mu v_{\mathrm{rel}}$ with individual kinetic energies $(E_1^{*}-m_1c^{2})\approx\frac{m_2}{m_1+m_2}\frac12\mu v_{\mathrm{rel}}^{2}$ and $(E_2^{*}-m_2c^{2})\approx\frac{m_1}{m_1+m_2}\frac12\mu v_{\mathrm{rel}}^{2}$; and for a decay with $M=m_1+m_2+Q/c^{2}$, $Q\ll(m_1+m_2)c^{2}$, the released energy splits as $E_1^{*}-m_1c^{2}\approx\frac{m_2}{m_1+m_2}Q$ and $E_2^{*}-m_2c^{2}\approx\frac{m_1}{m_1+m_2}Q$, the light daughter carrying the larger share. Every Newtonian two-body result is recovered.
 
 ### 8. The Breit equation is where the dynamics begins
 

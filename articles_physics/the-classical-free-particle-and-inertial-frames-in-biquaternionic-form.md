@@ -47,7 +47,7 @@ whose Lorentzian sign pattern is a consequence of $i^2 = -1$ rather than an inde
 The natural parameter along a timelike worldline is the **proper time** $\tau$, defined by
 
 $$
-d\tau = \frac{dr'_t}{c\,\gamma}, \qquad \gamma = \frac{1}{\sqrt{1 - \vec v^2/c^2}}, \qquad \vec v = c\,\frac{d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}{dr'_t} .
+d\tau = \frac{dr'_t}{c\,\gamma}, \qquad \gamma = \frac{1}{\sqrt{1 - \vec v^{2}}}, \qquad \vec v = c\,\frac{d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}{dr'_t} .
 $$
 
 The four-velocity is the derivative of the four-position with respect to proper time,
@@ -294,7 +294,7 @@ The free particle occupies only the material sector, carries no internal vector,
 | $\mathbb{B}_{\Psi}$ | Hermitian (informational) sector: $h_t\,e_t + i\vec h_\Psi$ |
 | $\mathbb{B}_{H}$ | Real-quaternion subalgebra (rotation rotors) |
 | $\tilde R_\Phi = i r'_{t}\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position, a curve in $\mathbb{B}_{\Phi}$ |
-| $\tau$, $\gamma$ | Proper time; Lorentz factor $1/\sqrt{1-\vec v^2/c^2}$ |
+| $\tau$, $\gamma$ | Proper time; Lorentz factor $1/\sqrt{1-\vec v^{2}}$ |
 | $\vec v$, $\vec V$ | Particle velocity; frame velocity |
 | $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | Four-velocity, in $\mathbb{B}_{\Phi}$; $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -c^2$ |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i(E/c)e_t + \vec p$ | Four-momentum; $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2c^2$ |

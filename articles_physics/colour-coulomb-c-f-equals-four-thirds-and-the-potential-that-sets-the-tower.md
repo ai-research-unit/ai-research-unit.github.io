@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 2, the non-relativistic limit, coordinate $v/c\to0$. The previous article showed that the
+**The corner.** Corner 2, the non-relativistic limit, coordinate $v\to0$. The previous article showed that the
 corner's parameter is tied to the coupling; this one shows what the coupling multiplies. The potential is a term of an
 effective density, and its colour content is one Casimir.
 

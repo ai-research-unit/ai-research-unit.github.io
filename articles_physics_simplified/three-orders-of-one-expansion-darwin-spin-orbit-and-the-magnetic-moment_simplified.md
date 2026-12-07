@@ -20,7 +20,7 @@ $$
 
 ### 1. One series, not three
 
-Each operator is the next term in the expansion of $\sqrt{p^{2}+m^{2}}$ and of the Foldy–Wouthuysen transformation in powers of $p/m$. The orders differ by one factor of $(v/c)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$, and the $1/m^{3}$ term differs from the $1/m$ term by $(Z\alpha)^{4}=2.8\times10^{-9}$.
+Each operator is the next term in the expansion of $\sqrt{p^{2}+m^{2}}$ and of the Foldy–Wouthuysen transformation in powers of $p/m$. The orders differ by one factor of $(v)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$, and the $1/m^{3}$ term differs from the $1/m$ term by $(Z\alpha)^{4}=2.8\times10^{-9}$.
 
 | order | operator | size relative to $1/m$ | isolated by |
 |---|---|---|---|
@@ -55,7 +55,7 @@ The measurements' precisions sit at the orders' sizes: $10^{-3}$ for $a_e$'s own
 
 ### 5. Two readings of the remainder
 
-For a general observable the reduction truncates at $(v/c)^{2}$, so the corner's bar is $(Z\alpha)^{2}$. For the energy, the three orders listed reach $(v/c)^{4}$, and the next term is $(Z\alpha)^{6}=1.5\times10^{-13}$. The article states both numbers and says which is the corner's bar.
+For a general observable the reduction truncates at $(v)^{2}$, so the corner's bar is $(Z\alpha)^{2}$. For the energy, the three orders listed reach $(v)^{4}$, and the next term is $(Z\alpha)^{6}=1.5\times10^{-13}$. The article states both numbers and says which is the corner's bar.
 
 ## The Three Orders
 

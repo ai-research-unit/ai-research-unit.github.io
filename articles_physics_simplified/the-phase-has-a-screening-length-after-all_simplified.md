@@ -48,7 +48,7 @@ Forty-six of 62 components are massless, and the sixteen massive ones are neglig
 
 ### 5. One count, two consequences
 
-The same $46$-of-$62$ count that refuses $v/c\to0$ — a massless population moves at $c$ — is the reason the phase screens well: the massless carriers are hard to slow and easy to polarise. One count, two consequences.
+The same $46$-of-$62$ count that refuses $v\to0$ — a massless population moves at $c$ — is the reason the phase screens well: the massless carriers are hard to slow and easy to polarise. One count, two consequences.
 
 ### 6. Two lengths that move oppositely
 

@@ -194,7 +194,7 @@ then the spin operation would be momentum-independent, the cocycle would be a ho
 
 ### The information imprinted on a single spin
 
-The information content of a boost, in its narrowest sense, is the rotation it imprints on a spin, and the amount is governed by the Wigner angle. For a boost of rapidity $\theta_{\mathrm{rpd}}$ and a particle of rapidity $\xi = \mathrm{atanh}(v/c)$ at angle $\theta$ to the boost axis, the angle vanishes at $\theta = 0,\pi$ and is largest for transverse momentum, and for $\theta = \pi/2$ it is given exactly by
+The information content of a boost, in its narrowest sense, is the rotation it imprints on a spin, and the amount is governed by the Wigner angle. For a boost of rapidity $\theta_{\mathrm{rpd}}$ and a particle of rapidity $\xi = \mathrm{atanh}(v)$ at angle $\theta$ to the boost axis, the angle vanishes at $\theta = 0,\pi$ and is largest for transverse momentum, and for $\theta = \pi/2$ it is given exactly by
 $$
 \boxed{\ \tan\theta_{\mathrm{wgn}} = \frac{\sinh\theta_{\mathrm{rpd}}\,\sinh\xi}{\cosh\theta_{\mathrm{rpd}} + \cosh\xi} .\ }
 $$
@@ -209,7 +209,7 @@ For a particle of speed $0.5c$ this gives the following values, with the dephasi
 | $2.00$ | $23.06780^\circ$ | $0.920042$ | $0.242196$ |
 | $3.00$ | $27.26584^\circ$ | $0.888891$ | $0.309540$ |
 
-The rotation angle grows with the rapidity and saturates at a finite value; the dephasing factor falls and the entropy rises. The asymptotics are worth recording: for large $\theta_{\mathrm{rpd}}$ and fixed $\xi$, $\tan\theta_{\mathrm{wgn}}\to\sinh\xi$, so the angle saturates at $\arctan(\sinh\xi)$ — the same finite angle for every transverse spin of the particle, in agreement with the velocity-addition limit — and the dephasing factor saturates at $\cos(\arctan(\sinh\xi)) = 1/\cosh\xi = \sqrt{1-v^2/c^2}$. Only in the ultrarelativistic limit $\xi\to\infty$ does this reach zero and the entropy approach one bit; for $v = 0.5c$ the saturating angle is $30^\circ$, the dephasing factor $0.8660$, and the entropy $0.3546$. For small rapidities the angle is $\theta_{\mathrm{wgn}}\approx\tfrac12\theta_{\mathrm{rpd}}\xi\sin\theta$, so the information a slow boost imprints on a spin is second order in the velocities.
+The rotation angle grows with the rapidity and saturates at a finite value; the dephasing factor falls and the entropy rises. The asymptotics are worth recording: for large $\theta_{\mathrm{rpd}}$ and fixed $\xi$, $\tan\theta_{\mathrm{wgn}}\to\sinh\xi$, so the angle saturates at $\arctan(\sinh\xi)$ — the same finite angle for every transverse spin of the particle, in agreement with the velocity-addition limit — and the dephasing factor saturates at $\cos(\arctan(\sinh\xi)) = 1/\cosh\xi = \sqrt{1-v^{2}}$. Only in the ultrarelativistic limit $\xi\to\infty$ does this reach zero and the entropy approach one bit; for $v = 0.5c$ the saturating angle is $30^\circ$, the dephasing factor $0.8660$, and the entropy $0.3546$. For small rapidities the angle is $\theta_{\mathrm{wgn}}\approx\tfrac12\theta_{\mathrm{rpd}}\xi\sin\theta$, so the information a slow boost imprints on a spin is second order in the velocities.
 
 **The parameters of a boost and of its rotation.** A boost has three parameters — a direction and a rapidity — while, once the momentum is fixed, its Wigner rotation has its axis determined by the two directions: the axis is perpendicular to both, so the whole rotation is summarised by the single angle $\theta_{\mathrm{wgn}}(\theta_{\mathrm{rpd}},\theta)$. The map from boosts to rotations is therefore not injective, and a spin measurement cannot recover the boost completely: a boost and its rotation share the transverse plane, the rapidity is encoded only through the angle, and many boosts share a Wigner angle. A spin collinear with the boost conveys no information about the boost at all, up to phase.
 
@@ -311,7 +311,7 @@ Because the boost parameter space is curved, a closed path of boosts that return
 | $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | General Lorentz rotor; its boost factor is $\tilde U_{\Psi,\mathrm b}$ and its rotation factor is the Wigner rotation $\tilde u_{\mathrm r}=\tilde U_{\mathrm{Wig}}$ |
 | $\theta_{\mathrm{rpd}}$ | Rapidity |
 | $\vec u_{\mathrm b}$ | Boost direction |
-| $\xi = \mathrm{atanh}(v/c)$ | Particle rapidity |
+| $\xi = \mathrm{atanh}(v)$ | Particle rapidity |
 | $\tfrac12 i\vec e_{\imath}\in\mathbb{B}_{\Psi}^{0}$ | Boost generators (pure elements, informational) |
 | $\tfrac12\vec e_{\imath}\in\mathbb{B}_{\Phi}^{0}$ | Rotation generators (pure elements, material, compact) |
 | $[\tfrac12 i\vec e_j,\tfrac12 i\vec e_{\imath}] = -\epsilon_{j\imath l}\tfrac12\vec e_l$ | Non-closure of the boosts |

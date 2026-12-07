@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-local-entropy-current.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The entropy current is $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma\bigl(e_t+\vec\beta_{\mathrm{vel}}\bigr)$ ($s_{\mathrm{ent}}$ the entropy density, $\gamma$ the boost factor, $e_t$ the temporal basis slot, $\vec\beta_{\mathrm{vel}}=\vec v/c$ the velocity over the light speed), declared Hermitian so that the scalar part of its divergence is a real number — and the second law is that number's sign, $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}}\bigr)\ge0$ ($\mathrm{Sc}$ the scalar part, $(\tilde\nabla_\Phi)^{\natural}$ the algebra's own $\natural$-graded derivative), with the quantum potential entering the mass shell and not the production.
+**Claim.** The entropy current is $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma\bigl(e_t+\vec\beta_{\mathrm{vel}}\bigr)$ ($s_{\mathrm{ent}}$ the entropy density, $\gamma$ the boost factor, $e_t$ the temporal basis slot, $\vec\beta_{\mathrm{vel}}=\vec v$ the velocity over the light speed), declared Hermitian so that the scalar part of its divergence is a real number — and the second law is that number's sign, $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}}\bigr)\ge0$ ($\mathrm{Sc}$ the scalar part, $(\tilde\nabla_\Phi)^{\natural}$ the algebra's own $\natural$-graded derivative), with the quantum potential entering the mass shell and not the production.
 
 ## The Load-Bearing Ideas
 

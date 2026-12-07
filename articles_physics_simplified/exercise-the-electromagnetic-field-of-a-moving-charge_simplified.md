@@ -5,7 +5,7 @@
 
 **Claim.** The Liénard–Wiechert field of a charge splits exactly into a velocity part that falls as $1/R^2$ and is of electric type, and an acceleration part that falls as $1/R$ and is null — a zero divisor $\tilde F_a^2=0$ — so that radiation is the pointwise realisation of the zero-divisor cone.
 
-**Symbols:** $ϙ$ the charge, $\vec v$ and $\vec\beta=\vec v/c$ the velocity, $\gamma=1/\sqrt{1-\beta^2}$; $t_{\mathrm{ret}}^{\prime}=t^{\prime}-R/c$ the retarded time; $\vec R$ the retarded separation, $R=|\vec R|$, $\vec u_R=\vec R/R$; $\kappa=1-\vec u_R\cdot\vec\beta$, $D=R\kappa$; $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)$ the four-velocity with $\langle\tilde V_\Phi\rangle_\natural=-c^2$; $\tilde A_\Phi=ia_t^{\prime}e_t+\vec A$ the potential; $\tilde\Lambda_{\Phi,\mathrm{ret}}=(\tilde\nabla_\Phi)^\natural t_{\mathrm{ret}}^{\prime}$; $g=\mu ϙ/4\pi$; $I_1=\vec E^2-c^2\vec B^2$, $I_2=\vec E\cdot\vec B$.
+**Symbols:** $ϙ$ the charge, $\vec v$ and $\vec\beta=\vec v$ the velocity, $\gamma=1/\sqrt{1-\beta^2}$; $t_{\mathrm{ret}}^{\prime}=t^{\prime}-R/c$ the retarded time; $\vec R$ the retarded separation, $R=|\vec R|$, $\vec u_R=\vec R/R$; $\kappa=1-\vec u_R\cdot\vec\beta$, $D=R\kappa$; $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)$ the four-velocity with $\langle\tilde V_\Phi\rangle_\natural=-c^2$; $\tilde A_\Phi=ia_t^{\prime}e_t+\vec A$ the potential; $\tilde\Lambda_{\Phi,\mathrm{ret}}=(\tilde\nabla_\Phi)^\natural t_{\mathrm{ret}}^{\prime}$; $g=\mu ϙ/4\pi$; $I_1=\vec E^2-c^2\vec B^2$, $I_2=\vec E\cdot\vec B$.
 
 ## The Load-Bearing Ideas
 

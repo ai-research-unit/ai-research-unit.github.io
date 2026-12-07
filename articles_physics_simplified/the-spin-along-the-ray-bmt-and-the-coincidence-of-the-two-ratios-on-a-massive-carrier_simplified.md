@@ -1,9 +1,9 @@
-# __The Spin Along the Ray: BMT and the Coincidence $\varepsilon=v/c$ on a Massive Carrier__
+# __The Spin Along the Ray: BMT and the Coincidence $\varepsilon=v$ on a Massive Carrier__
 
 ----> <a href="../articles_physics/the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The spin's transport along the eikonal ray is the BMT equation. The ratio of the spin's relative precession to the momentum's rotation is $g/2-1$, and on a massive carrier it coincides with the massless helicity's ratio, zero, exactly at $g=2$. One loop breaks the coincidence by $g-2=\alpha/\pi=2.32\times10^{-3}$. The title's other coincidence is kinematical: the de Broglie relation ties $\varepsilon$ to $v/c$, so the short-wavelength limit on a massive carrier is the ultra-relativistic limit.
+**Claim.** The spin's transport along the eikonal ray is the BMT equation. The ratio of the spin's relative precession to the momentum's rotation is $g/2-1$, and on a massive carrier it coincides with the massless helicity's ratio, zero, exactly at $g=2$. One loop breaks the coincidence by $g-2=\alpha/\pi=2.32\times10^{-3}$. The title's other coincidence is kinematical: the de Broglie relation ties $\varepsilon$ to $v$, so the short-wavelength limit on a massive carrier is the ultra-relativistic limit.
 
 $$
 \boxed{\;
@@ -62,12 +62,12 @@ The spin's transport is a correction to the eikonal's leading phase, and its siz
 | leading rate | the field's, along the orbit |
 | Thomas correction | order $\varepsilon$ relative |
 | anomaly's share | order $\alpha$ relative |
-| coincidence | $\varepsilon=v/c$ at $\gamma=1$ |
+| coincidence | $\varepsilon=v$ at $\gamma=1$ |
 | failure | fields near $B_{\mathrm c}=4.4\times10^{9}$ T |
 
 ### 8. What the coincidence means
 
-At $\gamma=1$ the small-wavelength parameter equals $v/c$, so the eikonal's expansion and the velocity's expansion coincide on a slow carrier. The coincidence is an identity of two ratios and not a dynamical statement, and it fails as soon as $\gamma\neq1$.
+At $\gamma=1$ the small-wavelength parameter equals $v$, so the eikonal's expansion and the velocity's expansion coincide on a slow carrier. The coincidence is an identity of two ratios and not a dynamical statement, and it fails as soon as $\gamma\neq1$.
 
 ## What the Article Does Not Claim
 

@@ -32,7 +32,7 @@ with $d\tilde R_\Phi^{\natural}=i\,dr'_t\,e_t-d(r_x\vec e_x+r_y\vec e_y+r_z\vec 
 The four-velocity of a particle with velocity $\vec v$ is
 
 $$
-\tilde{V}_{\Phi}=\gamma\bigl(ic\,e_t+\vec v\bigr),\qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}/c^{2}}},
+\tilde{V}_{\Phi}=\gamma\bigl(ic\,e_t+\vec v\bigr),\qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}},
 $$
 
 with imaginary scalar part $i\gamma c$ and real vector part $\gamma\vec v$, so it too lies in $\mathbb{B}_{\Phi}$; it satisfies the normalisation

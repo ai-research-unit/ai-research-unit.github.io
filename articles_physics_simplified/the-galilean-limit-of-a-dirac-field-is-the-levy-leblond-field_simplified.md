@@ -3,10 +3,10 @@
 ----> <a href="../articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** $v/c\to0$ of the free Dirac equation gives a four-component equation first order in space and time. The two-component Schrödinger equation needs the small component eliminated first. So the non-relativistic limit of a spin-$\tfrac12$ carrier is not Schrödinger's equation, and the difference is a factor of two in the component count.
+**Claim.** $v\to0$ of the free Dirac equation gives a four-component equation first order in space and time. The two-component Schrödinger equation needs the small component eliminated first. So the non-relativistic limit of a spin-$\tfrac12$ carrier is not Schrödinger's equation, and the difference is a factor of two in the component count.
 
 $$
-\boxed{\;\text{Dirac}:4\ \xrightarrow{\ v/c\to0\ }\
+\boxed{\;\text{Dirac}:4\ \xrightarrow{\ v\to0\ }\
 \text{Lévy–Leblond}:4\ \xrightarrow{\ \text{eliminate}\ \chi\ }\
 \text{Schrödinger}:2.\;}
 $$
@@ -77,7 +77,7 @@ algebraic, so the limit of the equation is not the limit of the solution space.
 ## Five-Sentence Summary
 
 1. The free Dirac equation has four components and is first order in space and time.
-2. Its $v/c\to0$ limit is the four-component Lévy–Leblond equation, with the small component algebraic.
+2. Its $v\to0$ limit is the four-component Lévy–Leblond equation, with the small component algebraic.
 3. Eliminating that component gives the two-component Schrödinger equation.
 4. The factor between the two is exactly two, in components and in fields.
 5. The corner's content is the component count, and the antiparticle is what the elimination loses.

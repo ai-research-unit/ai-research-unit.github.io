@@ -13,7 +13,7 @@ $$
 J_{\imath}=\tfrac12\vec e_{\imath}\ (\text{anti-Hermitian},\ J_{\imath}^{*}=-J_{\imath}),\qquad K_{\imath}=\tfrac12i\vec e_{\imath}\ (\text{Hermitian},\ K_{\imath}^{*}=K_{\imath}),
 $$
 
-with $\imath=x,y,z$. Each exponentiates to its transformation: $\exp(\theta_{\mathrm{axr}}J_{\vec u})=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u$, a rotation; $\exp(\theta_{\mathrm{rpd}}K_{\vec u})=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u$ with $\tanh\theta_{\mathrm{rpd}}=v/c$, a boost. The factor $\tfrac12$ in the generator is the half-angle of the rotor, seen infinitesimally. The two kinds differ as types: $J$ lies in $\mathbb{B}_\Phi$ and gives a compact, periodic exponential, $K$ in $\mathbb{B}_\Psi$ and gives a non-compact, monotone one; twice the scalar part of the square is $-\tfrac12$ for $J$ and $+\tfrac12$ for $K$.
+with $\imath=x,y,z$. Each exponentiates to its transformation: $\exp(\theta_{\mathrm{axr}}J_{\vec u})=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u$, a rotation; $\exp(\theta_{\mathrm{rpd}}K_{\vec u})=\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u$ with $\tanh\theta_{\mathrm{rpd}}=v$, a boost. The factor $\tfrac12$ in the generator is the half-angle of the rotor, seen infinitesimally. The two kinds differ as types: $J$ lies in $\mathbb{B}_\Phi$ and gives a compact, periodic exponential, $K$ in $\mathbb{B}_\Psi$ and gives a non-compact, monotone one; twice the scalar part of the square is $-\tfrac12$ for $J$ and $+\tfrac12$ for $K$.
 
 ### 2. The brackets
 

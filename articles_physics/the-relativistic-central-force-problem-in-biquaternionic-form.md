@@ -34,7 +34,7 @@ The companion article *The Central Scalar Field: Classical Dynamics in the Biqua
 Let the particle have rest mass $m$ and move in a static central potential of potential energy $V(r)$. The relativistic Lagrangian is
 
 $$
-\mathcal{L}_{\text{part}}=-\frac{mc^2}{\gamma}-V(r), \qquad \gamma=\frac{1}{\sqrt{1-\vec v^2/c^2}},
+\mathcal{L}_{\text{part}}=-\frac{mc^2}{\gamma}-V(r), \qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}},
 $$
 
 and the two conserved quantities are the **generalized energy**
@@ -381,7 +381,7 @@ In the limit $c\to\infty$ the frequency tends to unity, the orbit becomes the co
 | $\kappa$ | Inverse-square coupling; $\kappa>0$ attractive; $\kappa=GMm$ for gravity |
 | $E=\gamma mc^2+V(r)$ | Conserved total energy, including the rest energy |
 | $\varepsilon=E-mc^2$ | Energy measured from the rest energy |
-| $\gamma=1/\sqrt{1-\vec v^2/c^2}$ | Lorentz factor |
+| $\gamma=1/\sqrt{1-\vec v^{2}}$ | Lorentz factor |
 | $m_{\text{rel}}=\gamma m=(E-V)/c^2$ | Relativistic mass |
 | $p_r=\gamma\,m\,c\,dr/dr'_t=-L\,du/d\theta$ | Radial momentum; the chain-rule identity |
 | $u=1/r$ | Binet variable; derivatives are written explicitly |

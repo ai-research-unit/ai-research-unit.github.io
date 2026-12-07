@@ -21,7 +21,7 @@ $$
 L_{\mathrm{int}}=\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2
 +(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)}{r},
 \qquad
-\frac{\delta L_{\mathrm{int}}}{L_{\mathrm{int}}}\sim\Bigl(\frac{v}{c}\Bigr)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}
+\frac{\delta L_{\mathrm{int}}}{L_{\mathrm{int}}}\sim\Bigl(v\Bigr)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}
 \;}
 $$
 

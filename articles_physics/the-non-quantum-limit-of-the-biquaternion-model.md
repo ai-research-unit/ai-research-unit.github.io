@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The non-relativistic limit of *The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form* truncates one element by a ratio of its own coefficients. The element is $\tilde V_{\Phi}=\gamma\left(ic\,e_{t}+\vec v\right)$ and the ratio is $\beta=\lvert\vec v\rvert/c$. The parameter, the error and the smallness are all internal to the element.
+The non-relativistic limit of *The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form* truncates one element by a ratio of its own coefficients. The element is $\tilde V_{\Phi}=\gamma\left(ic\,e_{t}+\vec v\right)$ and the ratio is $\beta=\lvert\vec v\rvert$. The parameter, the error and the smallness are all internal to the element.
 
 Can a second limit of the same kind remove the quantum? The answer has two halves.
 
@@ -48,7 +48,7 @@ Every internal ratio is already one number. The three wave numbers form a right 
 
 | candidate | electron, $\beta=0.01$, $L=1\times10^{-9}\ \mathrm{m}$ | verdict |
 |---|---|---|
-| $\beta=\lvert\vec v\rvert/c$ | $10^{-2}$ | the other limit |
+| $\beta=\lvert\vec v\rvert$ | $10^{-2}$ | the other limit |
 | $\epsilon=1/(2\pi\nu_{\Phi}L)$ | $3.86\times10^{-2}$ | the non-quantum limit |
 | $1/(\nu_mL)$ | $3.86\times10^{-4}$ | a change of theory |
 | $\frac{\Omega}{2\pi\nu_m}=\gamma-1$ | $5.00\times10^{-5}$ | the other limit again |
@@ -267,7 +267,7 @@ What remains is one external number, $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}$. When 
 | $\epsilon^{N+1}$ | The size of the remainder the approximation drops |
 | $Q=-\frac{m\,c^{2}}{8\pi^{2}\nu_m^{2}}\frac{\Delta_\Phi A}{A}$ | The quantum potential; central, real, and the term the limit drops |
 | $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$, $\nu_m=\frac{m\,c}{h}$ | The momentum and mass wave numbers; $\frac{h}{2\pi}$ is the product $\frac{h}{2\pi}$ |
-| $\beta=\lvert\vec v\rvert/c$ | The parameter of the other limit, internal to $\tilde V_{\Phi}$ |
+| $\beta=\lvert\vec v\rvert$ | The parameter of the other limit, internal to $\tilde V_{\Phi}$ |
 
 ## Further Reading
 

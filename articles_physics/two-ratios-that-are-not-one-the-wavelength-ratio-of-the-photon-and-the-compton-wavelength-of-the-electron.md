@@ -155,7 +155,7 @@ accuracy, and its first correction is $\varepsilon^{2}$.
 **The two carriers, one parameter.** For the photon the parameter is $\lambda/(2\pi L)$ with
 $\lambda=2\pi/k$; for the electron it is $\lambda_{m_e}/(2\pi L)$ times $c/(\gamma v)$. The two are not equal, and
 their ratio is the carrier's momentum in units of its mass, $(p/mc)^{-1}$ for the photon's case and
-$(\gamma v/c)^{-1}$ for the electron's.
+$(\gamma v)^{-1}$ for the electron's.
 
 **What a subtraction would be.** There is nothing divergent to subtract: the phase is finite and exact in $Z\alpha$,
 and the only expansion is in $\varepsilon$. The corner's regulator is therefore kinematic, and its residue is the

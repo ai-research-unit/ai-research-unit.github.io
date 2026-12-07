@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** The parent counts forty-six of its sixty-two real components massless and refuses $v/c\to0$ on that
+**The question.** The parent counts forty-six of its sixty-two real components massless and refuses $v\to0$ on that
 count. The case deletes both scalar masses. How many components are massless now, and what happens to the refusal?
 
 **The answer.**
@@ -17,7 +17,7 @@ $$
 **The claim.** The parent's forty-six is thirty connection states and sixteen Weyl states; the sixteen scalars carry
 $\mu_{\Xi}$ and can be slowed, which is why the parent's refusal needs a consistency condition. At
 $\mu_{\Xi}=\mu_{s}=0$ the sixteen are massless too, so all sixty-two real components are massless and there is no
-massive component at all. The $v/c\to0$ corner on a population therefore loses its last subject along with the
+massive component at all. The $v\to0$ corner on a population therefore loses its last subject along with the
 fifteen — stronger than the massless-traceless case's sixty-one of sixty-two, where the trace at $4\mu_{s}$ survived
 and the refusal still had one component to argue about.
 
@@ -119,7 +119,7 @@ none, and every inertial frame is equivalent.
 frame in which anything is at rest: the four-velocity it defines is null for each component and timelike only for the
 fluid.
 
-| frame | defined by | exists here? | what $v/c\to0$ means in it |
+| frame | defined by | exists here? | what $v\to0$ means in it |
 | --- | --- | --- | --- |
 | the population's rest frame | a massive component at rest | no | nothing |
 | the bath's frame | the radiation's stress tensor | yes | no component has a $v$ |
@@ -178,12 +178,12 @@ article.
 | $62$ | the real components: $30+16+16$ |
 | $46$ | the parent's massless components: $30+16$ |
 | $g_{*}$ | $30+16+\tfrac78\cdot16=60$, the thermal weight |
-| $v/c\to0$ | the non-relativistic corner on a population |
+| $v\to0$ | the non-relativistic corner on a population |
 | $w$ | $p/\rho$, the equation-of-state parameter |
 
 ## Further Reading
 
-- [Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The parent's count and its three refusals.
+- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The parent's count and its three refusals.
 - [Sixty-One of Sixty-Two](sixty-one-of-sixty-two.html). The sibling case, where the trace survived at $4\mu_{s}$.
 - [The Thermodynamics of the Massless-Scalar Case](the-thermodynamics-of-the-massless-scalar-case.html). The species table this article checks.
 - [No Temperature Can Fail the Inequality](no-temperature-can-fail-the-inequality.html). The temperature refusal's vacuity in full.

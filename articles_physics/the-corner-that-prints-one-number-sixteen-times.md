@@ -184,7 +184,7 @@ representation split, because the mass does not carry it.
 | $\lambda$ | the wavelength of the amplitude's variation |
 | $\mu_{\Xi}$ | the surviving scalar mass, sixteen times |
 | $\mu_{s}$ | the deleted trace mass, zero here |
-| $\beta$, $\gamma$ | $v/c$ and $1/\sqrt{1-\beta^{2}}$ |
+| $\beta$, $\gamma$ | $v$ and $1/\sqrt{1-\beta^{2}}$ |
 
 ## Further Reading
 

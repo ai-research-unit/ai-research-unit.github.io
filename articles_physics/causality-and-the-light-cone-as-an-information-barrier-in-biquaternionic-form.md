@@ -182,7 +182,7 @@ The causal order is between events. A second barrier stands between observers, a
 $$
 \tilde{V}_{\Phi} = \gamma\left(ic\,e_t + \vec v\right),
 \qquad
-\gamma = \left(1 - \frac{\vec v^2}{c^2}\right)^{-1/2},
+\gamma = \left(1 - \vec v^{2}\right)^{-1/2},
 \qquad
 \langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2,
 $$
@@ -191,7 +191,7 @@ as in the companion article *Relativistic Mechanics in Biquaternionic Form*. For
 
 $$
 \boxed{\;-\,\frac{1}{c^2}\,\mathrm{Sc}\!\left(\tilde{V}_{\Phi,1}\tilde{V}_{\Phi,2}^{\natural}\right)
-= \gamma_1\gamma_2\left(1 - \frac{\vec v_1\cdot\vec v_2}{c^2}\right)
+= \gamma_1\gamma_2\left(1 - \vec v_1\cdot\vec v_2\right)
 = \gamma_1\gamma_2\left(1 - \beta_1\beta_2\cos\theta\right)
 \equiv \gamma_{\mathrm{rel}}\;}
 $$
@@ -259,7 +259,7 @@ The barrier at $v = c$ has a second, group-theoretic expression, and it is the o
 $$
 \tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u,
 \qquad
-\tanh\theta_{\mathrm{rpd}} = \frac{v}{c},
+\tanh\theta_{\mathrm{rpd}} = v,
 \qquad
 \cosh\theta_{\mathrm{rpd}} = \gamma,
 \qquad
@@ -277,13 +277,13 @@ as verified in the companion article *Exercise: Boosting a Four-Velocity and Rap
 
 $$
 w = c\tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2})
-= \frac{v_1+v_2}{1+v_1v_2/c^2} .
+= \frac{v_1+v_2}{1+v_1v_2} .
 $$
 
 The velocity is therefore a bounded, monotone function of the rapidity,
 
 $$
-\frac{v}{c} = \beta = \tanh\theta_{\mathrm{rpd}} \in (-1,1) \quad \text{for every finite } \theta_{\mathrm{rpd}} \in \mathbb{R},
+v = \beta = \tanh\theta_{\mathrm{rpd}} \in (-1,1) \quad \text{for every finite } \theta_{\mathrm{rpd}} \in \mathbb{R},
 $$
 
 and the bound is approached only as $\theta_{\mathrm{rpd}} \to \infty$:

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 2, coordinate $v/c\to0$. The corner's applicability needs a bound state to exist before the
+**The corner.** Corner 2, coordinate $v\to0$. The corner's applicability needs a bound state to exist before the
 expansion can be organized. For the top quark it does not, and this article prices the failure.
 
 **The term it requires.** The Coulomb term $-\tfrac43\alpha_s/r$ applied at the top's mass. It gives a would-be binding
@@ -32,7 +32,7 @@ contain, and it is quoted as the measured value.
 
 ## Neighbouring Objects
 
-**Why the corner needs a lifetime.** A $v/c$ expansion is an expansion of a stationary state's energy. If the state
+**Why the corner needs a lifetime.** A $v$ expansion is an expansion of a stationary state's energy. If the state
 decays before the expansion's first term is defined, the expansion describes nothing: there is no spectrum to expand.
 
 **The two energies.** The binding energy sets the level spacing, of order $\tfrac14m(C_F\alpha_s)^2$; the width sets

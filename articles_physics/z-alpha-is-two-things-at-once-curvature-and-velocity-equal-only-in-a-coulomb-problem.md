@@ -39,11 +39,11 @@ The symbol $Z\alpha$ appears in two expansions, and each expansion has its own d
 in the loop weight $\alpha/\pi$, and in the Lamb shift. In this reading it is a number fixed by the density and the
 nucleus.
 
-**The velocity reading.** $Z\alpha$ is $v/c$ for the ground-state Coulomb orbit. It appears in the non-relativistic
+**The velocity reading.** $Z\alpha$ is $v$ for the ground-state Coulomb orbit. It appears in the non-relativistic
 expansion, in the fine structure, and in the spin–orbit half. In this reading it is a property of the solution.
 
 **The short-wavelength reading.** The short-wavelength corner expands in $\varepsilon=|\nabla S|/(m_ec)$, the
-action's gradient over the carrier's momentum scale. In a Coulomb problem that ratio is $v/c$ at the orbit, and at
+action's gradient over the carrier's momentum scale. In a Coulomb problem that ratio is $v$ at the orbit, and at
 the Bohr radius it is $Z\alpha$.
 
 **The question restated.** Why should the coupling and the velocity be the same number? They are different objects:
@@ -89,7 +89,7 @@ that only one of the readings survives when the problem changes.
 
 The velocity's ratio to $c$ is the same expression, and the equality is the virial theorem.
 
-**The velocity.** For a circular orbit, $m_ev^{2}/r=Z\alpha\hbar c/r^{2}$, so $v/c=Z\alpha\,(\lambda_C/r)$. At the
+**The velocity.** For a circular orbit, $m_ev^{2}/r=Z\alpha\hbar c/r^{2}$, so $v=Z\alpha\,(\lambda_C/r)$. At the
 Bohr radius this is $Z\alpha$.
 
 **The equality.** The two readings are equal because $\nabla W=\mathbf p=m_e\mathbf v$ for a non-relativistic
@@ -148,7 +148,7 @@ The coincidence holds at the atomic scale. It does not survive a change of scale
 runs while the velocity does not.
 
 **The running coupling.** $\alpha(q^{2})$ grows with $q^{2}$. At $q\to0$ it is $0.007297$, or $1/137.036$. At the
-$Z$ pole it is $0.007816$, or $1/127.95$, a $7\%$ increase. The velocity ratio $v/c$ of a given orbit does not run.
+$Z$ pole it is $0.007816$, or $1/127.95$, a $7\%$ increase. The velocity ratio $v$ of a given orbit does not run.
 
 **The two readings at one scale.** In hydrogen both readings use $\alpha(0)$, because the relevant scale is the
 atomic momentum. The coincidence is therefore a low-energy statement: it holds where the running has not moved.
@@ -174,7 +174,7 @@ are equal, so that the equality is visible as a result rather than assumed as a 
 
 The corner refuses three generalisations of the symbol.
 
-**It refuses "$Z\alpha$ is always $v/c$".** It is $v/c$ at the Coulomb ground-state radius and nowhere else. For
+**It refuses "$Z\alpha$ is always $v$".** It is $v$ at the Coulomb ground-state radius and nowhere else. For
 $n=2$ the velocity is half the coupling.
 
 **It refuses "the short-wavelength corner is the velocity corner".** They coincide in Coulomb because the action's

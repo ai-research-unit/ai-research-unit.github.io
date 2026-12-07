@@ -285,7 +285,7 @@ On a pure rotation the candidate works.
 **Solution (b).** Take now the pure boost along $\vec e_z$ with the parent's boost biquaternion
 $$
 \tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec e_z,
-\qquad \tanh\theta_{\mathrm{rpd}} = \frac{v_b}{c},
+\qquad \tanh\theta_{\mathrm{rpd}} = v_b,
 $$
 which is Hermitian, $\tilde U^{*} = \tilde U$. For simplicity take the vacuum with $\epsilon_r=\mu_r=1$ and quote the magnetic field in units of $\vec E/c$, so that $\vec H$ and $\vec B$ are one array; take the same transverse electric field $\vec E = E_0 \vec e_x$, $\vec B = 0$, so $\tilde F = iE_0 \vec e_x$. The standard boost formulas of the parent give
 $$

@@ -15,7 +15,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 3, the composite |
-| coordinates | $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$ |
+| coordinates | $\varepsilon_{\mathrm{cls}}\to0$, then $v\to0$ |
 | term exploited | the temporal quadratic part of $-\tfrac14G^2$ |
 | number printed | $\lambda_D=0.61$ fm, one length only |
 | refused | magnetic screening, the hierarchy at $g_s=1.5$, a second length |

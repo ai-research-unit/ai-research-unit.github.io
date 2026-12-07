@@ -41,14 +41,14 @@ A third kind exists, and it is the kind the primordial phase owns: some corners 
 
 | Corner needs | The primordial phase has |
 |---|---|
-| a velocity coordinate, which requires a mass and a rest frame | $v/c=1$ for all content, no rest frame; scalars have mass but carry no spin |
+| a velocity coordinate, which requires a mass and a rest frame | $v=1$ for all content, no rest frame; scalars have mass but carry no spin |
 | a ratio of two couplings | one factor, so no angle to limit |
 | a ratio of two masses, which requires values | two masses reducing to one scale and one ratio, neither known |
 | a tower's floor, which requires a particle below the cut-off | content complete by construction, so nothing bounds the tower |
 | a precessing spin, which requires a rest frame | the adiabatic corner keeps its phase and transport but loses its third product |
 | a ray, which requires a product to hold | no scale and one coupling, so the curve degenerates to its endpoint |
 
-The refusals are cheaper to state as requirements than as conclusions: the two non-relativistic corners have nothing to be non-relativistic about, since with $v/c=1$ for all the massless content and no rest frame anywhere the spin–orbit coupling and the Thomas precession have no carrier — a scalar has no spin and a massless fermion has no frame. And an expansion in a number nobody has measured is not an approximation but an empty slot.
+The refusals are cheaper to state as requirements than as conclusions: the two non-relativistic corners have nothing to be non-relativistic about, since with $v=1$ for all the massless content and no rest frame anywhere the spin–orbit coupling and the Thomas precession have no carrier — a scalar has no spin and a massless fermion has no frame. And an expansion in a number nobody has measured is not an approximation but an empty slot.
 
 ### 5. Where the primordial phase is the better-behaved side
 
@@ -72,4 +72,4 @@ A coupling's limit deletes a row and gives an exact smaller theory while a mass'
 
 - The summary, notation table, further reading, the checks section, the section-shape remarks, and the cross-references to the primordial-potential, electromagnetic-projection, derivative-cut, above-VR and primordial-case articles.
 
-Kept: the claim with the kind-of-parameter argument; the not-poorer reading; the counts-nothing remark; the below-VR placement caution; the one-simple-group and algebra-fixed content; the single-coupling argument with all three consequences; the symmetric minimum with both masslessness statements; the short parameter list with its reduction; the display-not-regime reading; the case-as-value-assignment with the coupling exception; all six Standard Model additions; the dimensionality argument for mass versus coupling with the restored invariance and the surviving ratio; the third kind of parameter with all five examples; the six-row requirements table with the $v/c=1$, Thomas-precession and empty-slot remarks; and all four better-behaved points.
+Kept: the claim with the kind-of-parameter argument; the not-poorer reading; the counts-nothing remark; the below-VR placement caution; the one-simple-group and algebra-fixed content; the single-coupling argument with all three consequences; the symmetric minimum with both masslessness statements; the short parameter list with its reduction; the display-not-regime reading; the case-as-value-assignment with the coupling exception; all six Standard Model additions; the dimensionality argument for mass versus coupling with the restored invariance and the surviving ratio; the third kind of parameter with all five examples; the six-row requirements table with the $v=1$, Thomas-precession and empty-slot remarks; and all four better-behaved points.

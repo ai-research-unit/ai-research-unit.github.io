@@ -51,13 +51,13 @@ The eigenvalues are $\pm E$, each doubly degenerate, at every order. The degener
 
 ### 5. The order of two operations
 
-The corner $v/c\to0$ and the ray $e\to0$ do not commute in an interacting theory: the coupled reduction produces the three terms and then $e\to0$ removes them, while the free reduction never produces them. Both routes end at zero here, but the agreement is a coincidence of the endpoint, not a theorem. It is the coincidence that lets the free layer state the corner cleanly.
+The corner $v\to0$ and the ray $e\to0$ do not commute in an interacting theory: the coupled reduction produces the three terms and then $e\to0$ removes them, while the free reduction never produces them. Both routes end at zero here, but the agreement is a coincidence of the endpoint, not a theorem. It is the coincidence that lets the free layer state the corner cleanly.
 
 ### 6. Sizes
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-At $3.27\times10^{-29}$ kinetic energy the electron has $v/c=1.98\times10^{-3}$, so the first correction is $v^{2}/4=9.8\times10^{-7}$ and the second is $v^{4}/8=1.9\times10^{-12}$. The tower converges fast, and every term of it is spin-blind.
+At $3.27\times10^{-29}$ kinetic energy the electron has $v=1.98\times10^{-3}$, so the first correction is $v^{2}/4=9.8\times10^{-7}$ and the second is $v^{4}/8=1.9\times10^{-12}$. The tower converges fast, and every term of it is spin-blind.
 
 ### 7. The reduction is a rotation, and the angle is the corner
 
@@ -70,7 +70,7 @@ $$
 The transformed Hamiltonian is diagonal exactly: no remainder, because $\beta$ and $\boldsymbol\alpha\cdot\vec u_p$
 anticommute and square to one. A field would carry $\beta$-odd pieces the rotation cannot remove at any order.
 
-The angle is the corner: $\theta\approx|\mathbf p|/m\approx v/c$, and $\theta\to0$ is the identity, so at rest the
+The angle is the corner: $\theta\approx|\mathbf p|/m\approx v$, and $\theta\to0$ is the identity, so at rest the
 Dirac Hamiltonian is already $\beta m$. Expanding the square root gives alternating signs, and no term carries a spin
 matrix, because $U$ commutes with $\boldsymbol\Sigma$.
 

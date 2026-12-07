@@ -251,7 +251,7 @@ with $\nu_m=mc/h$ the cyclic wave number in Planck units, in turns per Planck le
 
 **The spin row counts action, and the spin quantum is a fraction of it.** $h$ is the action of one full turn, so a state of spin $s$ carries $S=h\sqrt{s(s+1)}/(2\pi)$, and a spin-$\tfrac12$ object has $S_z=h/(4\pi)$. The row says that spin is an action, not that one quantum of spin is $h$.
 
-**A dimensionless object takes no row and no unit.** $\alpha$, $\beta=v/c$, an angle, a mass ratio, the $g$ factor, a strain and the argument of an exponential are numbers already; a row for one of them would divide a pure number by a Planck unit of a dimension it does not have.
+**A dimensionless object takes no row and no unit.** $\alpha$, $\beta=v$, an angle, a mass ratio, the $g$ factor, a strain and the argument of an exponential are numbers already; a row for one of them would divide a pure number by a Planck unit of a dimension it does not have.
 
 **An angle is a ratio of two lengths, so `rad` is a label on a number and not a unit.** An arc over a radius is a
 length over a length, so the radian is already a pure number in every unit system and takes no row for the same reason
@@ -261,7 +261,7 @@ quoted in another system; an angle has no dimension to quote, so a rule that rem
 name and not a unit.** A frequency is the opposite case: it is the inverse of a time, carries the time row, and is
 converted like any other dimensioned object — which is why a frequency is converted and an angle is not.
 
-**A velocity is the one row the physics had already written as a ratio.** $\beta=v/c$ is a ratio before the convention names it, and it is the model for the rest: the convention creates no ratios, it removes the units in which they were quoted.
+**A velocity is the one row the physics had already written as a ratio.** $\beta=v$ is a ratio before the convention names it, and it is the model for the rest: the convention creates no ratios, it removes the units in which they were quoted.
 
 **A mass and an angular wave number are different rows, and the dispersion box takes the second.** The letter in $(\Box_\Phi-\kappa_m^{2})\tilde\Xi$ is an angular wave number in Planck units, not the mass ratio $m$. One full turn relates the two, and the turn is a conversion that appears where a reader passes between them and nowhere in a display that already carries $\kappa_m$.
 

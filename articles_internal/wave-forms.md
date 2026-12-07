@@ -173,7 +173,7 @@ An exponent may be a sum of such angles, a difference, or a fixed multiple. What
 | $\theta_{\mathrm{vac}}$ | the vacuum angle, coefficient of the topological charge | the charge is an integer |
 | $\theta_{\mathrm{phs}}$ | $\frac{2\pi S_{\tilde\Xi}}{h}$, the phase of a spinor field | the action of the field over $\frac{h}{2\pi}$ |
 | $\theta_{\mathrm{azm}}$ | the azimuth on the polarization sphere or about an axis | an azimuth is an angle of a sphere or a circle |
-| $\theta_{\mathrm{rpd}}$ | the rapidity, $\tanh\theta_{\mathrm{rpd}}=v/c$ | a rapidity is real below $c$ |
+| $\theta_{\mathrm{rpd}}$ | the rapidity, $\tanh\theta_{\mathrm{rpd}}=v$ | a rapidity is real below $c$ |
 | $\theta_{\mathrm{rat}}$ | the rotation angle of a rotor | a rotation has one real angle |
 | $\theta_{\mathrm{spa}}$ | $2\pi\vec\nu_\Phi\cdot\vec r$, the spatial part of the plane-wave phase, and the scalar product $(\vec a,\vec r)$ when it stands in the exponent | a real wave vector dotted with a real position |
 | $\theta_{\mathrm{mat}}$ | $\omega_n\tau$, the Matsubara angle | $\omega_n=2\pi n/\mathcal B$ is real |

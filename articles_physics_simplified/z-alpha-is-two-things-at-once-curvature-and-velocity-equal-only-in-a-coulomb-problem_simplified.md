@@ -17,7 +17,7 @@ $$
 
 ### 1. One symbol, three readings
 
-$Z\alpha$ is the Coulomb vertex strength, it is $v/c$ for the ground-state orbit, and it is the short-wavelength parameter $|\nabla S|/(m_ec)$ at that orbit. The first is a coupling, the second a kinematic ratio, the third a gradient.
+$Z\alpha$ is the Coulomb vertex strength, it is $v$ for the ground-state orbit, and it is the short-wavelength parameter $|\nabla S|/(m_ec)$ at that orbit. The first is a coupling, the second a kinematic ratio, the third a gradient.
 
 ### 2. The action's gradient is the momentum
 
@@ -29,7 +29,7 @@ global and the same for every state: one is a function of position, the other a 
 ### 3. The Coulomb potential fixes the radius
 
 With $a_0=\lambda_C/(Z\alpha)$, the radius $r=a_0/Z$ gives $\varepsilon=Z\alpha$. The same radius gives
-$v/c=Z\alpha$ from $m_ev^{2}/r=Z\alpha\hbar c/r^{2}$. The equality is the virial theorem plus the
+$v=Z\alpha$ from $m_ev^{2}/r=Z\alpha\hbar c/r^{2}$. The equality is the virial theorem plus the
 definition of $a_0$. The work is done by the virial theorem: for $V\propto r^{k}$ the momentum scales as
 $p^{2}\propto r^{k}$, and only $k=-1$ makes $p$ fall as $1/\sqrt{r}$ from $Z\alpha$ at the Bohr radius.
 
@@ -56,7 +56,7 @@ $\alpha(q^{2})$ grows with scale: $0.007297$ at $q\to0$ and $0.007816$ at the $Z
 
 ### 7. The refusal
 
-The corner refuses "$Z\alpha$ is always $v/c$", refuses "the short-wavelength corner is the velocity corner", and refuses a universal reading of one symbol. The symbol's meaning is fixed by the problem, and the corpus's one number is a ground-state Coulomb fact.
+The corner refuses "$Z\alpha$ is always $v$", refuses "the short-wavelength corner is the velocity corner", and refuses a universal reading of one symbol. The symbol's meaning is fixed by the problem, and the corpus's one number is a ground-state Coulomb fact.
 
 ## What Is Not Claimed
 

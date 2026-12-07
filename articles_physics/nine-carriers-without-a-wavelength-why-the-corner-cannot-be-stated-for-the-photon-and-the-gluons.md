@@ -130,7 +130,7 @@ is the article's application to the plan: the corpus must not book the photon's 
 not even a coupling to set a scale. The gluon's corner is undefined twice over.
 
 **The comparison with corner 2.** The non-relativistic corner is stated for every carrier: a massless one has
-$v/c=1$, which is a trivial value but a defined one. The short-wavelength corner is not: its coordinate does not
+$v=1$, which is a trivial value but a defined one. The short-wavelength corner is not: its coordinate does not
 exist. That is the difference between a domain restriction and a trivial value, and it is why the plan says this
 corner alone has a restricted domain.
 

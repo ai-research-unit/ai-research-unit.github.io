@@ -695,10 +695,10 @@ $$
 \tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u = \exp\!\left(\frac{\tilde{Ξ}}{2}\,i\vec u\right),
 $$
 
-with the rapidity $\theta_{\mathrm{rpd}}$ related to the velocity by $\tanh\theta_{\mathrm{rpd}} = v_b/c$, and $\vec u = \vec v_b/v_b$ the unit vector in the direction of the boost. The Lorentz factor — a number, not a frame basis operator, and unrelated to the $\gamma$ names of *The Legacy Pauli Gamma Formulation* below — is
+with the rapidity $\theta_{\mathrm{rpd}}$ related to the velocity by $\tanh\theta_{\mathrm{rpd}} = v_b$, and $\vec u = \vec v_b/v_b$ the unit vector in the direction of the boost. The Lorentz factor — a number, not a frame basis operator, and unrelated to the $\gamma$ names of *The Legacy Pauli Gamma Formulation* below — is
 
 $$
-\gamma = \frac{1}{\sqrt{1 - v_b^2/c^2}} = \cosh\theta_{\mathrm{rpd}} .
+\gamma = \frac{1}{\sqrt{1 - v_b^{2}}} = \cosh\theta_{\mathrm{rpd}} .
 $$
 
 The boost rotor is Hermitian, $\tilde U^{*}=\tilde U$, while its inverse is its quaternion conjugate, $\tilde U^{-1}=\tilde U^{\natural}$; the star in the conjugation law is therefore not an inversion, and the two-sided product is what carries the four-vector. The full development of the boost biquaternion, its relation to the four-velocity, and its action on the four-potential, is the subject of the companion article on the Lorentz transformation. Here we recall the resulting component formulas for the transformation of the scalar and vector potentials:
@@ -923,7 +923,7 @@ The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{C
 8. **The Lorenz condition.** $S=-i\partial(i\,a'_t)/\partial r'_t+\mathrm{div}\,\vec A=\partial a'_t/\partial r'_t+\mathrm{div}\,\vec A=\frac{1}{c}\partial\xi_{\mathrm{scp}}/\partial r'_t+\mathrm{div}\,\vec A$.
 9. **The energy density.** $\tilde F\tilde F^{*}=(i\vec E-c\vec B)(-i\vec E-c\vec B)=\vec E^2+c^2\mu^2\vec H^2$, the cross terms cancelling, and $\tfrac{\epsilon}{2}$ of it is $\tfrac12(\epsilon\vec E^2+\mu\vec H^2)$ because $\epsilon c^2\mu^2=\mu$.
 10. **The flux form.** The same product is $\tfrac{2W}{\epsilon}e_t+\tfrac{2i}{c}\vec S$: scalar part $2W/\epsilon$, vector part $2i\vec S/c$.
-11. **The boost.** $\gamma=\cosh\theta_{\mathrm{rpd}}=1/\sqrt{1-\tanh^2\theta_{\mathrm{rpd}}}=1/\sqrt{1-v_b^2/c^2}$, and $\langle\tilde U\rangle_{\natural}=\cosh^2\frac{\theta_{\mathrm{rpd}}}{2}-\sinh^2\frac{\theta_{\mathrm{rpd}}}{2}=1$, so $\tilde U^{\natural}=\tilde U^{-1}$.
+11. **The boost.** $\gamma=\cosh\theta_{\mathrm{rpd}}=1/\sqrt{1-\tanh^2\theta_{\mathrm{rpd}}}=1/\sqrt{1-v_b^{2}}$, and $\langle\tilde U\rangle_{\natural}=\cosh^2\frac{\theta_{\mathrm{rpd}}}{2}-\sinh^2\frac{\theta_{\mathrm{rpd}}}{2}=1$, so $\tilde U^{\natural}=\tilde U^{-1}$.
 12. **The generator squares.** $(iL_aR_b)^2=-L_{a^2}R_{b^2}$ gives $\gamma_0^2=-L_{e_t}R_{\vec e_x^2}=+I_4$ and $\gamma_1^2=-L_{\vec e_x^2}R_{\vec e_y^2}=-I_4$.
 13. **The four-generator product.** $\vec e_x\vec e_y\vec e_z e_t=-e_t$ on the left, $\vec e_y\vec e_y\vec e_y\vec e_x=\vec e_z$ on the right and $i^4=1$ make $\gamma_0\gamma_1\gamma_2\gamma_3=-L_{e_t}R_{\vec e_z}=-i\gamma_5$.
 14. **The right freedom.** $\tilde\nabla_\Phi(\tilde F\tilde q_0)=(\tilde\nabla_\Phi\tilde F)\tilde q_0=0$: the unit constants are three parameters, the general constant four.

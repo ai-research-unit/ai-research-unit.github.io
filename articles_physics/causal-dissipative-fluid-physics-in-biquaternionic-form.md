@@ -133,7 +133,7 @@ a condition on the relaxation time and not on the diffusivity alone. The article
 
 The front speed was evaluated at four pairs, and one of them is acausal, which is the point of the table. The diffusivity enters as the length $D_{\mathrm{th}}/c$, in fm, because $\sqrt{D_{\mathrm{th}}/\tau_{q}}$ is a speed only when the diffusivity carries its own length$^{2}$/time.
 
-| $D_{\mathrm{th}}/c$ (fm) | $\tau_{q}$ (fm/$c$) | $v_{\mathrm{frt}}/c$ | verdict |
+| $D_{\mathrm{th}}/c$ (fm) | $\tau_{q}$ (fm/$c$) | $v_{\mathrm{frt}}$ | verdict |
 |---|---|---|---|
 | $0.1$ | $0.5$ | $0.4472$ | causal |
 | $0.2$ | $1.0$ | $0.4472$ | causal |
@@ -239,7 +239,7 @@ The equilibrium is stable when the energy's second variation, $\delta^{2}w_{\mat
 | $c$, $\frac{h}{2\pi}$ | Speed of light, Planck constant |
 | $e_t$ | Unit temporal direction |
 | $\gamma$ | Boost factor of the flow |
-| $\vec\beta_{\mathrm{vel}}=\vec v/c$ | Dimensionless velocity of the flow |
+| $\vec\beta_{\mathrm{vel}}=\vec v$ | Dimensionless velocity of the flow |
 | $\mathrm{Sc}$, $\langle\ \rangle_{\natural}$ | Scalar part, quaternionic norm |
 
 ## Further Reading

@@ -56,7 +56,7 @@ A massive fermion. A Yukawa condensate below $M_{\mathrm{VR}}$ would give a rest
 
 ### 7. The ledger lists debts
 
-Every named corner owes a remainder: $1.85\%$, $25\%$, an unpaid $(E/\Lambda)^{2}$, an unstated error, a tower. The static corner owes nothing, because it is exact. In a balance sheet, an entry with no debt is invisible. That is the structural reason it was never named, and the article's repair is one sentence rather than one article: the refusals of $v/c\to0$ should say "for a population".
+Every named corner owes a remainder: $1.85\%$, $25\%$, an unpaid $(E/\Lambda)^{2}$, an unstated error, a tower. The static corner owes nothing, because it is exact. In a balance sheet, an entry with no debt is invisible. That is the structural reason it was never named, and the article's repair is one sentence rather than one article: the refusals of $v\to0$ should say "for a population".
 
 ### 8. What the static limit removes, term by term
 
@@ -72,7 +72,7 @@ The five named limits hold five articles each, and the static limit is a boundar
 
 ### 11. A corner needs an observable, not a formula
 
-The formula exists and is used. What is missing is something only the static corner can supply: the equation of state needs $\Xi\neq0$ (the vacuum is zero), the Hessian is already spent, and Thomas precession needs spin with a rest frame. So the corner is available, exact, and has nothing to measure — the same masslessness that refuses $v/c\to0$.
+The formula exists and is used. What is missing is something only the static corner can supply: the equation of state needs $\Xi\neq0$ (the vacuum is zero), the Hessian is already spent, and Thomas precession needs spin with a rest frame. So the corner is available, exact, and has nothing to measure — the same masslessness that refuses $v\to0$.
 
 ### 12. The static corner composes with the homogeneous limit
 

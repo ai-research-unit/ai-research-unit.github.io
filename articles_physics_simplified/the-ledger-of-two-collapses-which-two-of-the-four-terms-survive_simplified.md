@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The double limit $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$ keeps two of the interaction's four structures — the Coulomb term and the $1/c^{2}$ current–current combination — loses the charge–current term and merges the longitudinal current–current into the Coulomb correction. The remainder is the exact spin label $\frac12$ and $(Z\alpha)^{4}=2.8\times10^{-9}$.
+**Claim.** The double limit $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$ keeps two of the interaction's four structures — the Coulomb term and the $1/c^{2}$ current–current combination — loses the charge–current term and merges the longitudinal current–current into the Coulomb correction. The remainder is the exact spin label $\frac12$ and $(Z\alpha)^{4}=2.8\times10^{-9}$.
 
 $$
 \boxed{\;
@@ -16,14 +16,14 @@ $$
 
 ### 1. Two collapses, in a fixed order
 
-$\varepsilon_{\mathrm{cls}}\to0$ changes the content: the loop goes, the pair channel closes, coefficients lose their $\alpha$ series. $v/c\to0$ changes the representation: the small component goes, the field becomes two-component. The two do not commute in their bookkeeping. Taken in the corpus's order — classical first — the coefficients are exactly one, so the ledger is purely classical and its remainder is $(Z\alpha)^{4}$ rather than an $\alpha/\pi$ series.
+$\varepsilon_{\mathrm{cls}}\to0$ changes the content: the loop goes, the pair channel closes, coefficients lose their $\alpha$ series. $v\to0$ changes the representation: the small component goes, the field becomes two-component. The two do not commute in their bookkeeping. Taken in the corpus's order — classical first — the coefficients are exactly one, so the ledger is purely classical and its remainder is $(Z\alpha)^{4}$ rather than an $\alpha/\pi$ series.
 
 ### 2. The four structures
 
-| term | order | under $v/c\to0$ | fate |
+| term | order | under $v\to0$ | fate |
 |---|---|---|---|
 | Coulomb | $1/c^{0}$ | kept | survives |
-| charge–current | $1/c^{1}$ | odd in $v/c$ | vanishes |
+| charge–current | $1/c^{1}$ | odd in $v$ | vanishes |
 | transverse current–current | $1/c^{2}$ | even | survives |
 | longitudinal current–current | $1/c^{2}$ | even | merges with the Coulomb $O(v^{2})$ correction |
 
@@ -73,7 +73,7 @@ The omitted terms are $1/c^{4}$, and in a Coulomb bound state they are $(Z\alpha
 
 ## Five-Sentence Summary
 
-1. The composite corner is $\varepsilon_{\mathrm{cls}}\to0$ followed by $v/c\to0$, and the order fixes the remainder as classical.
+1. The composite corner is $\varepsilon_{\mathrm{cls}}\to0$ followed by $v\to0$, and the order fixes the remainder as classical.
 2. Of the four interaction structures at order $1/c^{2}$, the Coulomb and the current–current combination survive.
 3. The charge–current term is odd and vanishes; the longitudinal current–current merges into the Coulomb correction.
 4. The remainder is the exact spin label $\frac12$ and the series $(Z\alpha)^{4}=2.8\times10^{-9}$.

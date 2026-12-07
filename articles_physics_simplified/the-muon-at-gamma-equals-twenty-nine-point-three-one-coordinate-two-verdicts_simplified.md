@@ -9,9 +9,9 @@ $$
 \boxed{\;
 \gamma=29.3,
 \qquad
-\frac{v}{c}=0.99942,
+v=0.99942,
 \qquad
-1-\frac{v}{c}=5.8\times10^{-4},
+1-v=5.8\times10^{-4},
 \qquad
 \frac{p}{m_\mu c}=29.28
 \;}

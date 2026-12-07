@@ -461,7 +461,7 @@ because $N(\tilde Q^{*})=\overline{N(\tilde Q)}$. The multiplier is a non-negati
 
 $$
 -\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2}
-=-\gamma^{2}m^{2}c^{2}\Bigl(1-\frac{v^{2}}{c^{2}}\Bigr)
+=-\gamma^{2}m^{2}c^{2}\Bigl(1-v^{2}\Bigr)
 =-m^{2}c^{2},
 $$
 

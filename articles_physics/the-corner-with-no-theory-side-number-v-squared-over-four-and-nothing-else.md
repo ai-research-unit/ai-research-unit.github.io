@@ -24,7 +24,7 @@ $$
 \text{at}\ 3.2676\times10^{-29},\ \frac{v^{2}}{4}=9.8\times10^{-7}\ \text{for the electron}.\;}
 $$
 
-**The four parts.** (1) The corner is $v/c\to0$; the coordinate is the carrier's speed, and the speed is set by the
+**The four parts.** (1) The corner is $v\to0$; the coordinate is the carrier's speed, and the speed is set by the
 process. (2) The term it deletes is the first correction of the tower, $p^{4}/8m^{3}$, relative to the kinetic term
 $p^{2}/2m$. (3) The number it prints is $v^{2}/4$ and nothing else: a formula with no value, because $v$ is not a
 parameter. (4) What it refuses is an error bar independent of the process — the thing every other corner in the
@@ -60,10 +60,10 @@ $$
 is a property of a solution. So the ratio is a formula in the solution's coordinate, and the density cannot evaluate
 it. That is the precise sense in which the budget is empty: the layer owns the coefficient and not the variable.
 
-**The velocity form.** With $p=mv/\sqrt{1-v^{2}/c^{2}}$,
+**The velocity form.** With $p=mv/\sqrt{1-v^{2}}$,
 
 $$
-\frac{p^{2}}{4m^{2}}=\frac{v^{2}}{4c^{2}}\cdot\frac{1}{1-v^{2}/c^{2}}\approx\frac{v^{2}}{4},
+\frac{p^{2}}{4m^{2}}=\frac{v^{2}}{4}\cdot\frac{1}{1-v^{2}}\approx\frac{v^{2}}{4},
 $$
 
 so the ratio is the coordinate squared over four, up to the relativistic correction that the corner is itself
@@ -91,7 +91,7 @@ number exists because the potential supplied $Z$ and $\alpha$; the theory did no
 property of the process, which is [the nine-masses
 article](../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html)'s subject.
 
-**What the solutions do supply.** The mass. At a fixed kinetic energy $T$, $v/c=\sqrt{2T/mc^{2}}$, so the mass
+**What the solutions do supply.** The mass. At a fixed kinetic energy $T$, $v=\sqrt{2T/mc^{2}}$, so the mass
 sets the scale of the coordinate at fixed $T$. That is the one theory-side input the corner has, and it enters
 through the carrier rather than through the corner.
 
@@ -99,16 +99,16 @@ through the carrier rather than through the corner.
 
 The applications are the places where the formula is evaluated, and each evaluation borrows its number from outside.
 
-**The electron at $3.2676\times10^{-29}$.** $T=3.2676\times10^{-29}$, $mc^{2}=1.6698\times10^{-23}$, so $v/c=1.98\times10^{-3}$ and
+**The electron at $3.2676\times10^{-29}$.** $T=3.2676\times10^{-29}$, $mc^{2}=1.6698\times10^{-23}$, so $v=1.98\times10^{-3}$ and
 $v^{2}/4=9.8\times10^{-7}$. The number is small and it is not the layer's.
 
-**The top at $3.2676\times10^{-29}$.** $mc^{2}=5.653\times10^{-18}$, so $v/c=3.40\times10^{-6}$ and $v^{2}/4=2.9\times10^{-12}$.
+**The top at $3.2676\times10^{-29}$.** $mc^{2}=5.653\times10^{-18}$, so $v=3.40\times10^{-6}$ and $v^{2}/4=2.9\times10^{-12}$.
 The same formula, a different process, a different number.
 
-**The atomic case.** A hydrogen electron has $v/c=\alpha=7.3\times10^{-3}$ and $v^{2}/4=1.3\times10^{-5}$. The
+**The atomic case.** A hydrogen electron has $v=\alpha=7.3\times10^{-3}$ and $v^{2}/4=1.3\times10^{-5}$. The
 coincidence with $(Z\alpha)^{2}/4$ is the statement that the atom's momentum is the charge's, not the layer's.
 
-**The thermal case.** At temperature $T$, a non-relativistic carrier has $v/c\sim\sqrt{3k_BT/mc^{2}}$. At room
+**The thermal case.** At temperature $T$, a non-relativistic carrier has $v\sim\sqrt{3k_BT/mc^{2}}$. At room
 temperature and for the electron this is $1.3\times10^{-5}$, and the correction is $4\times10^{-11}$. The bath sets
 the number.
 
@@ -125,7 +125,7 @@ corner has the coordinate but not the scale.
 theory. The expansion parameter is a ratio of a process momentum to a theory scale, and the theory supplies the
 denominator.
 
-**This corner's form.** The denominator would have to be $mc$, and the ratio $p/(mc)$ is $v/c$: the coordinate
+**This corner's form.** The denominator would have to be $mc$, and the ratio $p/(mc)$ is $v$: the coordinate
 itself. So the expansion parameter is the coordinate, and there is no second scale to compare it with. That is why
 the corner is a corner — a limit of the coordinate — rather than an effective-theory truncation with a priced error.
 
@@ -156,7 +156,7 @@ mass.
 **The corner in the trajectory's own terms.** With $\mathbf p=m\mathbf v$ the deleted term's relative size is
 
 $$
-\frac{|\mathbf p|^{4}/8m^{3}}{|\mathbf p|^{2}/2m}=\frac{\mathbf p^{2}}{4m^{2}}=\frac{v^{2}}{4c^{2}},
+\frac{|\mathbf p|^{4}/8m^{3}}{|\mathbf p|^{2}/2m}=\frac{\mathbf p^{2}}{4m^{2}}=\frac{v^{2}}{4},
 $$
 
 so the number is a quarter of the square of the trajectory's speed, measured in units of $c$. Nothing else enters:
@@ -181,8 +181,8 @@ statement about a chosen solution and never about the layer.
 ## Checks
 
 1. The ratio. $(p^{4}/8m^{3})/(p^{2}/2m)=p^{2}/4m^{2}$, and $p=mv$ at leading order gives $v^{2}/4$.
-2. The electron at $3.2676\times10^{-29}$. $v/c=\sqrt{2(3.2676\times10^{-29})/(1.6698\times10^{-23})}=1.98\times10^{-3}$, so $v^{2}/4=9.8\times10^{-7}$.
-3. The top at $3.2676\times10^{-29}$. $v/c=\sqrt{2(3.2676\times10^{-29})/(5.653\times10^{-18})}=3.40\times10^{-6}$, so $v^{2}/4=2.9\times10^{-12}$.
+2. The electron at $3.2676\times10^{-29}$. $v=\sqrt{2(3.2676\times10^{-29})/(1.6698\times10^{-23})}=1.98\times10^{-3}$, so $v^{2}/4=9.8\times10^{-7}$.
+3. The top at $3.2676\times10^{-29}$. $v=\sqrt{2(3.2676\times10^{-29})/(5.653\times10^{-18})}=3.40\times10^{-6}$, so $v^{2}/4=2.9\times10^{-12}$.
 4. QED's value. $p=Z\alpha m$ gives $p^{2}/4m^{2}=(Z\alpha)^{2}/4=1.33\times10^{-5}$, of the order of the fine
    structure's $5.3\times10^{-5}$.
 5. The parameters. The ten are nine masses and $m_h$; $c$ is not among them, and $v$ is not a parameter at all.

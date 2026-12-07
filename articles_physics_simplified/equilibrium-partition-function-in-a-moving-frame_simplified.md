@@ -25,7 +25,7 @@ an element of the material sector $\mathbb{B}_{\Phi}$ ($e_t$ its unit, $\langle\
 
 ### 2. The boost tilts the element and leaves its norm alone
 
-With the velocity element $\tilde V_{\Phi}=\gamma(ice_t+\vec v)=\gamma c(ie_t+\vec\beta_{\mathrm{vel}})$, $\vec\beta_{\mathrm{vel}}=\vec v/c$, $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}$ ($c$ the speed of light), the thermal element of the moving state is
+With the velocity element $\tilde V_{\Phi}=\gamma(ice_t+\vec v)=\gamma c(ie_t+\vec\beta_{\mathrm{vel}})$, $\vec\beta_{\mathrm{vel}}=\vec v$, $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}$ ($c$ the speed of light), the thermal element of the moving state is
 
 $$
 \tilde\beta_{\Phi}=\frac{\beta}{c}\tilde V_{\Phi}=\beta\gamma\bigl(ie_t+\vec\beta_{\mathrm{vel}}\bigr),\qquad \langle\tilde\beta_{\Phi}\rangle_{\natural}=\frac{\beta^{2}}{c^{2}}(-c^{2})=-\beta^{2}.

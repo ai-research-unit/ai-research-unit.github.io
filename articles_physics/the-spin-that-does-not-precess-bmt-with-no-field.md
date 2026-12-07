@@ -22,7 +22,7 @@ $$
 \quad\text{when}\ F=0.\;}
 $$
 
-**The four parts.** (1) The corner is $v/c\to0$; the coordinate is the carrier's speed along its trajectory, and
+**The four parts.** (1) The corner is $v\to0$; the coordinate is the carrier's speed along its trajectory, and
 with no force the trajectory is straight at any speed. (2) The terms it exploits are the two structures of the BMT
 equation, both proportional to $F^{\mu\nu}$; the term it deletes is the precession frequency
 $(g/2)(eB/m)$. (3) The number it prints is $0$, exactly: the precession angle per unit proper time is zero. (4) What
@@ -187,7 +187,7 @@ rad/s at $1.45$ T. The corner prints zero, and the zero is not a small frequency
 whose eigenvalue a frequency would be.
 
 **The scale the layer cannot reach.** For a circular orbit of radius $r$ at speed $v$ the Thomas rate is
-$\Omega_{\mathrm T}\approx\tfrac12 av/c^{2}$ with $a=v^{2}/r$; at $v=0.5c$ and $r=1$ m this is
+$\Omega_{\mathrm T}\approx\tfrac12 av$ with $a=v^{2}/r$; at $v=0.5c$ and $r=1$ m this is
 $\Omega_{\mathrm T}=\tfrac12(2.25\times10^{16})(1.5\times10^{8})/(9\times10^{16})=1.9\times10^{7}$ rad/s. The
 layer's value is zero, and the gap between $1.9\times10^{7}$ and $0$ is the measure of what an accelerator supplies
 and a free trajectory does not.
@@ -229,7 +229,7 @@ not the force, so the response is the identity: the spin that does not precess.
 | $a$ | $(g-2)/2=1.166\times10^{-3}$ for the muon |
 | $\omega$ | the precession frequency |
 | $\tau$ | the proper time along the world line |
-| $\Omega_{\mathrm T}$ | the Thomas rate, $\tfrac12 av/c^{2}$ |
+| $\Omega_{\mathrm T}$ | the Thomas rate, $\tfrac12 av$ |
 | $\mathcal P\exp$ | the path-ordered exponential, the identity here |
 
 ## Further Reading

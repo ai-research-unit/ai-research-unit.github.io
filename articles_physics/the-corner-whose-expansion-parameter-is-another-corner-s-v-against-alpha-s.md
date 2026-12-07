@@ -5,13 +5,13 @@
 
 ## Introduction
 
-**The corner.** Corner 2, the non-relativistic limit, coordinate $v/c\to0$. Its expansion parameter is $v^2$. This
+**The corner.** Corner 2, the non-relativistic limit, coordinate $v\to0$. Its expansion parameter is $v^2$. This
 article's claim is that in this category $v^2$ is not an independent number: the virial theorem ties it to the
 coupling, $v\sim C_F\alpha_s$, so a corner that moves $v$ is a corner that moves $\alpha_s$.
 
 **The term it deletes.** The relativistic correction to the quark kinetic term, $-\vec p^{\,4}/(8m^3)$, whose
 coefficient is $v^2$ relative to the non-relativistic one, together with the pair terms at the same order. Both are
-deleted by $v/c\to0$ and both are counted by the same parameter the coupling sets.
+deleted by $v\to0$ and both are counted by the same parameter the coupling sets.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -19,7 +19,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 the measured $v^2\approx0.25$ for charm. The corner can print the first and must borrow the second, and the difference
 is what the confinement contributes.
 
-**What it refuses.** It refuses to treat $v$ and $\alpha_s$ as independent knobs. It refuses a $v/c\to0$ limit taken at
+**What it refuses.** It refuses to treat $v$ and $\alpha_s$ as independent knobs. It refuses a $v\to0$ limit taken at
 fixed $\alpha_s$, because the virial theorem forbids it. And it refuses to book the measured $v^2$ to the velocity
 alone, because the number belongs to the coupling's scale.
 
@@ -46,7 +46,7 @@ $C_F\alpha_s/n$ for level $n$. So the expansion parameter is a function of the c
 nothing else.
 
 **What this does to the corner.** A corner is a limit in which a coordinate goes to zero at fixed everything else.
-Corner 2 sends $v/c$ to zero; the virial theorem says that at fixed $\alpha_s$ the only way to send $v$ to zero is to
+Corner 2 sends $v$ to zero; the virial theorem says that at fixed $\alpha_s$ the only way to send $v$ to zero is to
 send $n$ to infinity, and at fixed $n$ the only way is to send $\alpha_s$ to zero. So corner 2's own limit, at fixed
 $n$, is also corner 1's limit at the level of the bound state.
 
@@ -101,7 +101,7 @@ energy and the potential are both of order $m v^2$. With $V=-C_F\alpha_s/r$ and 
 $m v\sim1/r$, the two statements solve to $v\sim C_F\alpha_s$: the velocity is not an independent small parameter but
 the coupling in another dress.
 
-**What that does to the limit.** Sending $v/c\to0$ at fixed $\alpha_s$ is forbidden, because the virial relation ties
+**What that does to the limit.** Sending $v\to0$ at fixed $\alpha_s$ is forbidden, because the virial relation ties
 them: a smaller velocity means a larger radius and a weaker binding, and the Coulombic solution moves along the line
 $v=C_F\alpha_s$ instead of approaching the axis. The corner's two coordinates are one line in the plane, and the
 article's number is the line's position, $v=0.356$.
@@ -171,7 +171,7 @@ comfortable; the corner fails there for the width and not for the velocity.
 Corner 2's expansion parameter is $v^2$, and the virial theorem makes it a function of the coupling: $v=C_F\alpha_s/n$.
 At $6.5353\times10^{-20}$ that gives $v^2=0.127$; charm's measured $0.25$ is twice as large, and the difference is confinement.
 
-The consequence is that $v$ and $\alpha_s$ are not independent knobs, so a $v/c\to0$ limit at fixed $\alpha_s$ does
+The consequence is that $v$ and $\alpha_s$ are not independent knobs, so a $v\to0$ limit at fixed $\alpha_s$ does
 not exist and a fit that treats them separately is a one-parameter fit with a systematic. The QED case has the same
 tie with $\alpha$ in place of $C_F\alpha_s$.
 
@@ -183,7 +183,7 @@ splitting is where that is cashed.
 
 | Symbol | Meaning |
 |---|---|
-| $v/c$ | the corner's coordinate |
+| $v$ | the corner's coordinate |
 | $C_F$ | $\tfrac43$, the triplet Casimir |
 | $\alpha_s$ | the coupling, $0.2672$ at $6.5353\times10^{-20}$ |
 | $n$ | the Coulomb level number |

@@ -38,7 +38,7 @@ $$
 \tilde{P}_{\Phi} \;=\; m\tilde{V}_{\Phi} \;=\; \gamma m\left(ic\,e_t + \vec v\right) \;=\; i\,\frac{E}{c}\,e_t + \vec p,
 $$
 
-with $\gamma = (1-\vec v^2/c^2)^{-1/2}$, $E=\gamma mc^2$ the relativistic energy and $\vec p=\gamma m\vec v$ the three-momentum. The scalar part of $\tilde{P}_{\Phi}$ is purely imaginary and the vector part is real, which is exactly the defining shape of the material sector; the same holds for the four-velocity $\tilde{V}_{\Phi}$. The four-velocity is the four-momentum divided by one number, $m$, and that single number is where the mass enters.
+with $\gamma = (1-\vec v^{2})^{-1/2}$, $E=\gamma mc^2$ the relativistic energy and $\vec p=\gamma m\vec v$ the three-momentum. The scalar part of $\tilde{P}_{\Phi}$ is purely imaginary and the vector part is real, which is exactly the defining shape of the material sector; the same holds for the four-velocity $\tilde{V}_{\Phi}$. The four-velocity is the four-momentum divided by one number, $m$, and that single number is where the mass enters.
 
 ### The norm is the shell
 
@@ -103,12 +103,12 @@ The **physical interpretation** is immediate. A rest frame for the photon would 
 The speed follows from the shell. With $E=\left(\vec p^2c^2+m^2c^4\right)^{1/2}$ and $v = |\vec p|c^2/E$,
 
 $$
-\frac{v}{c} = \frac{|\vec p|c}{\sqrt{\vec p^2c^2+m^2c^4}} .
+v = \frac{|\vec p|c}{\sqrt{\vec p^2c^2+m^2c^4}} .
 $$
 
 At $m=0$ the expression is exactly $1$ for every $|\vec p|$, with no limiting procedure: the null shell is $E=c|\vec p|$ at every momentum, so the speed is $c$ at every momentum. For $m>0$ the speed increases monotonically towards $c$ as $m\to0$ but never reaches it, as the table shows at fixed $|\vec p|$ with $m\,c/|\vec p|$ the ratio that varies.
 
-| $m\,c/|\vec p|$ | $E/(|\vec p|c)$ | $v/c$ | $\langle\tilde{P}_{\Phi}\rangle_{\natural}/|\vec p|^{2}$ |
+| $m\,c/|\vec p|$ | $E/(|\vec p|c)$ | $v$ | $\langle\tilde{P}_{\Phi}\rangle_{\natural}/|\vec p|^{2}$ |
 |---|---|---|---|
 | $1$ | $1.414214$ | $0.707107$ | $-1.000000$ |
 | $0.5$ | $1.118034$ | $0.894427$ | $-0.250000$ |

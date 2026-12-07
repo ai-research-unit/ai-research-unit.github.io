@@ -225,7 +225,7 @@ $$
 =\frac{(Z\alpha)^{2}}{4p^{2}\beta^{2}\sin^{4}(\theta/2)},
 $$
 
-with $\beta=v/c$. At $p=1\ \mathrm{MeV}$, $Z=1$ and $\theta=90^\circ$ it is
+with $\beta=v$. At $p=1\ \mathrm{MeV}$, $Z=1$ and $\theta=90^\circ$ it is
 $\alpha^{2}/p^{2}=5.33\times10^{-5}\ \mathrm{MeV}^{-2}=20.7\ \mathrm{mb/sr}$; the $1/\sin^{4}(\theta/2)$ is the
 photon propagator's $1/t^{2}$ rewritten, since $t=-4p^{2}\sin^{2}(\theta/2)$.
 

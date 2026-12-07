@@ -175,7 +175,7 @@ category where a corner does load-bearing work unnumbered.
 Four limits, four structural facts — a named cutoff, an internal hierarchy, a screening length, a declared
 truncation — and no new figure. A theory with one measured quantity absorbs any number of these.
 
-## 5. Why v/c→0 is not one of them
+## 5. Why v→0 is not one of them
 
 The symbol carries two different limits, and only one of them is available.
 
@@ -341,7 +341,7 @@ has more limits because it has coordinates; the phase has fewer because it has o
 supplied by the process rather than by the theory. The Standard Model prints more numbers for the same reason: five
 of its six coordinates carry measured values, and none of the phase's do.
 
-The single line that carries the whole difference is v/c→0: refused above M_VR on a count, and two of the Standard
+The single line that carries the whole difference is v→0: refused above M_VR on a count, and two of the Standard
 Model's seven limits below it.
 
 ## 13. What this note does not claim
@@ -426,7 +426,7 @@ fitted.
 | The Applications | 7 | *The Only Ratio the Phase Owns* | `the-only-ratio-the-phase-owns` | $\mu_\Xi/(\mu_\Xi+4\mu_s)\to0$ is the one limit of the nine whose small parameter is a parameter of the theory rather than a property of a process, and it is a ratio of the two masses $\mu_\Xi$ and $\mu_s$: it freezes one direction of the matrix and lets fifteen fluctuate, a Born–Oppenheimer split inside a single row, and its other end at ratio one is $\mu_s=0$, where an accidental $\mathrm{O}(16)$ appears |
 | The Solutions | 8 | *The Phase Has a Screening Length After All* | `the-phase-has-a-screening-length-after-all` | the corpus's 'no Debye length above $M_{\mathrm{VR}}$' is a statement about $g_4=0$; at $g_4\neq0$ and $T\gg\mu_\Xi$ a Debye mass $m_D^2\propto g_4^2T^2$ appears, $\lambda_D\sim1/(g_4T)$, the only length the phase has besides the Compton wavelength, and the endpoint is a three-dimensional theory |
 | The Effective Theory | 9 | *The Limit the One Computed Number Lives In* | `the-limit-the-one-computed-number-lives-in` | the homogeneous limit keeps $V(\rho)$ to all orders and drops only $Z(\rho)$, the field-dependence of the kinetic normalisation — not the derivative cut, which truncates at dimension four; the phase's single computed quantum number, $0.0570\lambda_1^2$ on $\rho^4\ln\rho^2$, is a constant-background result and therefore exact inside this limit, and the limit's error on that coefficient is nowhere stated |
-| From the Element to the Fluid Equations | — | *Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down* | `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down` | 46 of the phase's 62 real components are massless — fifteen connections at two polarisations and eight Weyl fields at two components — and a massless population moves at $c$ at every temperature, so the composition decides before the temperature does: $v/c\to0$ is missing not for want of a bath but for want of a carrier with a rest frame |
+| From the Element to the Fluid Equations | — | *Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down* | `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down` | 46 of the phase's 62 real components are massless — fifteen connections at two polarisations and eight Weyl fields at two components — and a massless population moves at $c$ at every temperature, so the composition decides before the temperature does: $v\to0$ is missing not for want of a bath but for want of a carrier with a rest frame |
 | Neighbouring Objects, Deformations and Branches Not Taken | — | *Thirteen Refusals, Thirteen Counts* | `thirteen-refusals-thirteen-counts` | every candidate the phase refuses dies on a printed count and not on a taste: $\langle\Xi\rangle=0$ kills the chiral limit, no massive fermion kills the heavy-quark and Thomas corners, one vacuum kills the thin-wall limit, and a simple group kills the coupling ratio and the electromagnetic projection — a refusal that can be printed is a theorem about the content |
 | The Solutions | — | *The Static Corner, Used and Never Named* | `the-static-corner-used-and-never-named` | $v\to0$ on a configuration is available above $M_{\mathrm{VR}}$ — the backgrounds are static — and it is already inside the mean-field trace identity $\rho-3p=2\sum_i m_i^2\Xi_i^2$, yet no article counts it as a corner: what it lacks is not a formula but an observable, because Thomas precession needs spin and the fermions are massless |
 

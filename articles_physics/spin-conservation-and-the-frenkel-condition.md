@@ -287,7 +287,7 @@ The honest limits are three. The connection's equation is not derived here; the 
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | Polar word |
 | $\varrho$, $\theta_{\mathrm{pha}}$, $\tilde U_{\Psi,\mathrm b}$ | Scale, central angle, boost |
 | $\vec e_z$ | Frame's third direction, used by the value test |
-| $\beta_{\mathrm{vel}}=\vec v/c$, $\gamma$ | Velocity and boost factor |
+| $\beta_{\mathrm{vel}}=\vec v$, $\gamma$ | Velocity and boost factor |
 | $\gamma^{2}/(\gamma+1)$ | Thomas factor |
 | $\frac{h}{2\pi}$ | Planck constant |
 | $\langle\ \rangle_{\natural}$, $\mathrm{Sc}$ | Quaternionic norm, scalar part |

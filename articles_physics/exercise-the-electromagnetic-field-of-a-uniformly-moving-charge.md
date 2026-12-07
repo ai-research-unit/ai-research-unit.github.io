@@ -9,7 +9,7 @@ This is an exercise in the electromagnetism series. It is the exactly solvable s
 
 **What is assumed.** The algebra, the sectors, the conjugations, the gradient and the d'Alembertian are those of *Algebra and Element Conventions*, *Operator and Calculus Conventions* and *Frame and Metric Conventions*, and none is restated here. The field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$ (pure vector), the potential $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$, and the source $Z\,\tilde{J}_{\Phi} = \frac{i\rho}{\epsilon}e_t + Z\,\vec J$ (here $\rho$ is the charge density, not a distance). The permittivity and permeability $\epsilon,\mu$ with $c = 1/\sqrt{\epsilon\mu}$, and $\vec H = \vec B/\mu$. No object of the informational sector arises below; the boost rotor is invoked only in Problem 5.
 
-**What is inherited from the parent.** The charge $ϙ$ moves on the worldline $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$ with coordinate velocity $\vec v(t')$ and $\vec\beta = \vec v/c$. The retarded time is defined implicitly by
+**What is inherited from the parent.** The charge $ϙ$ moves on the worldline $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$ with coordinate velocity $\vec v(t')$ and $\vec\beta = \vec v$. The retarded time is defined implicitly by
 $$
 t'_{\mathrm{ret}} = t' - \frac{R}{c},
 \qquad
@@ -39,7 +39,7 @@ $$
 \qquad
 \vec u = \frac{\vec v_b}{v_b},
 \qquad
-\tanh\theta_{\mathrm{rpd},b} = \frac{v_b}{c},
+\tanh\theta_{\mathrm{rpd},b} = v_b,
 $$
 **carries the laboratory to the frame moving with $+\vec v_b$**: applied to the rest four-velocity it produces velocity $-\vec v_b$, i.e. $\tilde U_{\vec v_b}(ic\,e_t)\tilde U_{\vec v_b}^{*}$ has velocity $-\vec v_b$. This is the convention fixed by the boosting and two-body exercises of the relativity series and used by the parent. The field strength is rank two, and under this rotor it transforms by the **similarity** $\tilde{F}_2 = \tilde U^{\natural}_{\vec v_b}\tilde{F}\tilde U_{\vec v_b}$, not by the four-vector rotor conjugation $\tilde U_{\mathrm{lor}}\tilde{F}\tilde U_{\mathrm{lor}}{}^{*}$, where $\tilde U_{\mathrm{lor}}$ is a general Lorentz rotor; that is the parent's Problem 5 and we use its result.
 
@@ -272,7 +272,7 @@ In this precise sense — the pancake at fixed impact parameter — the ultrarel
 $$
 \tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2} + i\,\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\,\vec u,
 \qquad
-\tanh\theta_{\mathrm{rpd},b} = \frac{v_b}{c},
+\tanh\theta_{\mathrm{rpd},b} = v_b,
 $$
 **carries the laboratory to the frame moving with $+\vec v_b$**. On the rest four-velocity $\tilde{V}_{\Phi,0} = ic\,e_t$, using $\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$ (a pure boost is Hermitian),
 $$
@@ -427,7 +427,7 @@ Two things are recorded rather than closed. The first is a clarification: "purel
 | $ϙ$, $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$, $\vec v(t')$ | Charge, worldline, coordinate velocity |
 | $t'_{\mathrm{ret}} = t' - R/c$ | Retarded time (defined implicitly) |
 | $\vec R = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}})$, $R = |\vec R|$, $\vec u_R = \vec R/R$ | Retarded separation, its length and direction |
-| $\vec\beta = \vec v/c$ | Coordinate velocity over $c$ (constant in this exercise) |
+| $\vec\beta = \vec v$ | Coordinate velocity over $c$ (constant in this exercise) |
 | $\kappa = 1-\vec u_R\cdot\vec\beta$, $D = R\kappa$ | Retarded denominator (inherited) |
 | $\vec d = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z)$, $d = |\vec d|$, $\vec u_d = \vec d/d$ | Present separation from the charge's present position |
 | $\vec u_v = \vec v/v$, $d_\parallel = \vec u_v\cdot\vec d$, $\vec d_\perp = \vec d-d_\parallel\vec u_v$, $d_\perp^2 = d^2-d_\parallel^2$ | Unit vector along the motion; components parallel and perpendicular to it |
@@ -436,7 +436,7 @@ Two things are recorded rather than closed. The first is a clarification: "purel
 | $\vec u_R-\vec\beta = \vec d/R$, $\vec u_R\cdot\vec d = D$ | Present-position identities of Problem 1 |
 | $\vec E, \vec B$ | Electric field and magnetic induction; $\vec B = \vec v\times\vec E/c^2$ |
 | $I_1 = \vec E^2-c^2\vec B^2$, $I_2 = \vec E\cdot\vec B$ | Field invariants |
-| $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u$, $\tanh\theta_{\mathrm{rpd},b} = v_b/c$ | Boost rotor; carries the lab to the frame moving with $+\vec v_b$ |
+| $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u$, $\tanh\theta_{\mathrm{rpd},b} = v_b$ | Boost rotor; carries the lab to the frame moving with $+\vec v_b$ |
 | $\tilde{F}_2 = \tilde U^{\natural}_{\vec v_b}\tilde{F}\tilde U_{\vec v_b}$ | Boost of the field (similarity, not rotor conjugation) |
 | $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Scalar-part reading of the plain form (recorded, not used) |

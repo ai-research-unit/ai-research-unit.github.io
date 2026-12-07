@@ -17,7 +17,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 2, the non-relativistic limit |
-| coordinate | $v/c\to0$ |
+| coordinate | $v\to0$ |
 | term exploited | $g_s\bar q\gamma^0T^aqA^a_0$ plus $G^2$, in the static limit |
 | number printed | $C_F=\tfrac43$, $C_F\alpha_s=0.356$, four tower operators |
 | refused | a fitted $C_F$, an exact Coulomb term, a fundamental potential |

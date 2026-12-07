@@ -294,7 +294,7 @@ $$
 \qquad(\theta_{\mathrm{rpd}}\ll1),
 $$
 
-a purely relativistic effect: it vanishes as $v^2/c^2$. For large rapidity, $\sinh(\theta_{\mathrm{rpd}}/2)\approx\cosh(\theta_{\mathrm{rpd}}/2)\approx \exp(\theta_{\mathrm{rpd}}/2)/2$, so the ratio tends to $\sin\theta/(1+\cos\theta) = \tan(\theta/2)$ and
+a purely relativistic effect: it vanishes as $v^{2}$. For large rapidity, $\sinh(\theta_{\mathrm{rpd}}/2)\approx\cosh(\theta_{\mathrm{rpd}}/2)\approx \exp(\theta_{\mathrm{rpd}}/2)/2$, so the ratio tends to $\sin\theta/(1+\cos\theta) = \tan(\theta/2)$ and
 
 $$
 \theta_{\mathrm{wgn}}\ \longrightarrow\ \theta

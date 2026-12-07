@@ -14,19 +14,19 @@ The construction is the hyperbolic geometry of the velocity hyperboloid, in the 
 The findings are stated in advance.
 
 1. **Velocity space is a hyperboloid of curvature $-1/c^2$.** The four-velocity runs over the quadric $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ in $\mathbb{B}_{\Phi}$, where $Q_t=i q'_t$; in Weierstrass coordinates $\tilde{V}_{\Phi} = c(\sinh(\rho/c)\,\vec u+i\cosh(\rho/c)\,e_t)$ the radial coordinate $\rho$ is the geodesic distance from rest and the rapidity is $\theta_{\mathrm{rpd}} = \rho/c$.
-2. **The metric is the Beltrami–Klein metric** in the velocity coordinates, $ds^2 = c^2[(c^2-\vec v^2)|d\vec v|^2+(\vec v\cdot d\vec v)^2]/(c^2-\vec v^2)^2$, and the distance between two velocities is the relative rapidity: $\cosh(d/c) = \gamma_1\gamma_2(1-\vec v_1\cdot\vec v_2/c^2)$.
+2. **The metric is the Beltrami–Klein metric** in the velocity coordinates, $ds^2 = c^2[(c^2-\vec v^2)|d\vec v|^2+(\vec v\cdot d\vec v)^2]/(c^2-\vec v^2)^2$, and the distance between two velocities is the relative rapidity: $\cosh(d/c) = \gamma_1\gamma_2(1-\vec v_1\cdot\vec v_2)$.
 3. **The addition of velocities is hyperbolic trigonometry.** The relative-velocity formula is the hyperbolic law of cosines in velocity space, and the composition law of two boosts is its spherical counterpart, the two being exchanged by $c\mapsto ic$ — the Sommerfeld spherical representation.
 4. **The Wigner rotation is the curvature of the boost connection.** Its angle is the hyperbolic area of the geodesic triangle whose sides are the three rapidities of the loop; the Euclidean area $\tfrac12 ab$ is the leading term, and the correction is $-\tfrac{1}{24}ab(a^2+b^2)$.
 5. **The light cone is the boundary at infinity.** It is at infinite geodesic distance from every velocity while the velocity itself is bounded by $c$: the rapidity is unbounded where the velocity is bounded, and that is the geometric statement that no finite number of boosts reaches $c$.
 
 The notation is that of the foundational articles: the algebra, the invertibles, the sectors, the material coordinate $Q_t=i q'_t$ and the biquaternion norm are those of *Algebra and Element Conventions*, *Physics Units and Common Elements Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-velocity is
 $$
-\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v),\qquad \langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2,\qquad \gamma = \Bigl(1-\frac{\vec v^2}{c^2}\Bigr)^{-1/2},
+\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v),\qquad \langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2,\qquad \gamma = \Bigl(1-\vec v^{2}\Bigr)^{-1/2},
 $$
 and the boost rotor, the Lorentz rotor $\tilde U_{\Psi,\mathrm b}$, is
 $$
 \tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u = \exp((\theta_{\mathrm{rpd}}/2)\,i\vec u),
-\qquad \langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1,\qquad \tanh\theta_{\mathrm{rpd}} = \frac{v_b}{c},
+\qquad \langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1,\qquad \tanh\theta_{\mathrm{rpd}} = v_b,
 $$
 Hermitian and of unit norm. Throughout, $c$ is the speed of light in the medium, $\vec v$ a particle velocity, $\rho$ the geodesic distance in velocity space and $\theta_{\mathrm{rpd}} = \rho/c$ the rapidity.
 
@@ -45,7 +45,7 @@ The companion articles supply the pieces:
 
 The four-velocity is a unit timelike element: $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$, identically in $\vec v$, so as the three components of $\vec v$ range over the open ball $|\vec v|<c$ the tip of $\tilde{V}_{\Phi}$ runs over a three-dimensional quadric in the real four-space $\mathbb{B}_{\Phi}$. Written in the real coordinates $(\gamma c, \gamma\vec v)$ the quadric is
 $$
-(\gamma c)^2-\gamma^2\vec v^2 = c^2\gamma^2\Bigl(1-\frac{\vec v^2}{c^2}\Bigr) = c^2 ,
+(\gamma c)^2-\gamma^2\vec v^2 = c^2\gamma^2\Bigl(1-\vec v^{2}\Bigr) = c^2 ,
 $$
 that is
 $$
@@ -67,7 +67,7 @@ c^2\Bigl(-\cosh^2\frac{\rho}{c}+\sinh^2\frac{\rho}{c}\Bigr) = -c^2 ,
 $$
 so the pair $(\rho,\vec u)$ does parametrise the sheet. Comparing with $\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v)$ gives the dictionary
 $$
-\gamma = \cosh\frac{\rho}{c},\qquad \vec v = c\tanh\frac{\rho}{c}\,\vec u,\qquad \rho = c\,\mathrm{artanh}\frac{v}{c} = c\theta_{\mathrm{rpd}} ,
+\gamma = \cosh\frac{\rho}{c},\qquad \vec v = c\tanh\frac{\rho}{c}\,\vec u,\qquad \rho = c\,\mathrm{artanh}v = c\theta_{\mathrm{rpd}} ,
 $$
 which is the *hyperbolic velocity* of the classical account: it is what the ordinary velocity becomes when the additive variable is used, and it reduces to $v$ for $v\ll c$.
 
@@ -106,11 +106,11 @@ The distance in this metric is the **relative rapidity**, and it has three equiv
 
 **Proposition.** For two velocities $\vec v_1,\vec v_2$ of the ball, the geodesic distance between them is given by
 $$
-\boxed{\ \cosh\frac{d}{c} = \frac{c^2-\vec v_1\cdot\vec v_2}{\sqrt{(c^2-\vec v_1^2)(c^2-\vec v_2^2)}} = \gamma_1\gamma_2\Bigl(1-\frac{\vec v_1\cdot\vec v_2}{c^2}\Bigr)\ } ,
+\boxed{\ \cosh\frac{d}{c} = \frac{c^2-\vec v_1\cdot\vec v_2}{\sqrt{(c^2-\vec v_1^2)(c^2-\vec v_2^2)}} = \gamma_1\gamma_2\Bigl(1-\vec v_1\cdot\vec v_2\Bigr)\ } ,
 $$
-and $d = c\,\mathrm{artanh}(v_{\mathrm{rel}}/c)$, where $v_{\mathrm{rel}}$ is the speed of $\vec v_2$ in the rest frame of $\vec v_1$.
+and $d = c\,\mathrm{artanh}(v_{\mathrm{rel}})$, where $v_{\mathrm{rel}}$ is the speed of $\vec v_2$ in the rest frame of $\vec v_1$.
 
-**Proof.** The first equality is the Beltrami–Klein disc formula of the maths article *Hyperbolic Geometry*; the second is the identity $\gamma = \cosh(\rho/c)$ and $\vec v = c\tanh(\rho/c)\vec u$, which turns the numerator into the hyperbolic cosine rule and the two roots into $\cosh$'s. For the third, the four-velocity of $\vec v_1$ is $\tilde{V}_{\Phi,1} = \gamma_1(ic\,e_t+\vec v_1)$; the speed of $\vec v_2$ in the frame of $\vec v_1$ is $\vec v_{\mathrm{rel}}$, with $\gamma_{\mathrm{rel}} = \gamma_2\gamma_1(1-\vec v_1\cdot\vec v_2/c^2)$, which is the second expression again.
+**Proof.** The first equality is the Beltrami–Klein disc formula of the maths article *Hyperbolic Geometry*; the second is the identity $\gamma = \cosh(\rho/c)$ and $\vec v = c\tanh(\rho/c)\vec u$, which turns the numerator into the hyperbolic cosine rule and the two roots into $\cosh$'s. For the third, the four-velocity of $\vec v_1$ is $\tilde{V}_{\Phi,1} = \gamma_1(ic\,e_t+\vec v_1)$; the speed of $\vec v_2$ in the frame of $\vec v_1$ is $\vec v_{\mathrm{rel}}$, with $\gamma_{\mathrm{rel}} = \gamma_2\gamma_1(1-\vec v_1\cdot\vec v_2)$, which is the second expression again.
 
 The right-hand side is $\ge1$ by the reversed Cauchy inequality, with equality exactly when the two velocities coincide, so the expression is a distance. The cross-ratio form is the same quantity: for the two points of the ball and the two points $a,b$ in which the chord through them meets the boundary $|\vec v| = c$, ordered $a,\vec v_1,\vec v_2,b$,
 $$
@@ -126,7 +126,7 @@ $$
 $$
 and the relative speed is the fourth side of the relation, $v_{\mathrm{rel}} = c\tanh(d/c)$ with
 $$
-v_{\mathrm{rel}} = \frac{\sqrt{(\vec v_1-\vec v_2)^2-\tfrac{1}{c^2}(\vec v_1\times\vec v_2)^2}}{1-\vec v_1\cdot\vec v_2/c^2} .
+v_{\mathrm{rel}} = \frac{\sqrt{(\vec v_1-\vec v_2)^2-\tfrac{1}{c^2}(\vec v_1\times\vec v_2)^2}}{1-\vec v_1\cdot\vec v_2} .
 $$
 Read as a statement of geometry rather than of kinematics, this is the **hyperbolic law of cosines** of the geodesic triangle whose vertices are the rest point and the two velocity points, with the angle $\theta$ at the rest point. The third side of that triangle is the distance between the two velocities; the formula is the law of cosines written for it; and the law holds because the space in which the triangle is drawn has constant curvature $-1/c^2$. The three vertices are the rest frame and the two particles' frames, and the side lengths are the three rapidities — a triangle in velocity space is the picture of the relative motion of three frames.
 
@@ -138,7 +138,7 @@ Read as a statement of geometry rather than of kinematics, this is the **hyperbo
 
 For two boosts along the same line the composition is the degenerate triangle in which the three vertices are collinear in the geometry and the sides add. The rapidity is additive,
 $$
-\theta_{\mathrm{rpd},\mathrm{tot}} = \theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2},\qquad v_{\mathrm{tot}} = c\tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2}) = \frac{v_1+v_2}{1+v_1v_2/c^2},
+\theta_{\mathrm{rpd},\mathrm{tot}} = \theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2},\qquad v_{\mathrm{tot}} = c\tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2}) = \frac{v_1+v_2}{1+v_1v_2},
 $$
 which is Einstein's addition law, and the statement that the additive variable is the *arc length* in velocity space and not the velocity is the statement that the composition is not vector addition: a vector space would give $\vec v_{\mathrm{tot}} = \vec v_1+\vec v_2$, and the geodesic parametrised by arc length gives the formula above instead. The bound $v<c$ is the statement that the geodesic does not reach the boundary in finite arc length.
 
@@ -230,7 +230,7 @@ For a spin the area statement has the operational interpretation of the companio
 
 ## Summary
 
-The velocity space of a massive particle is a hyperbolic three-space of curvature $-1/c^2$. Its carrying manifold is the quadric $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ in the material sector, the future sheet of the mass-shell hyperboloid; parametrised in Weierstrass coordinates $\tilde{V}_{\Phi} = c(\sinh(\rho/c)\vec u+i\cosh(\rho/c)e_t)$, the geodesic distance $\rho$ is $c$ times the rapidity and the metric is $ds^2 = d\rho^2+c^2\sinh^2(\rho/c)d\Omega^2$. In the velocity coordinates the metric is the Beltrami–Klein metric $ds^2 = c^2[(c^2-\vec v^2)|d\vec v|^2+(\vec v\cdot d\vec v)^2]/(c^2-\vec v^2)^2$, the geodesics are the straight chords of the ball $|\vec v|<c$, and the distance between two velocities is the relative rapidity, $\cosh(d/c) = \gamma_1\gamma_2(1-\vec v_1\cdot\vec v_2/c^2)$, equivalently the Cayley–Klein cross-ratio against the two lightlike ends of the chord.
+The velocity space of a massive particle is a hyperbolic three-space of curvature $-1/c^2$. Its carrying manifold is the quadric $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ in the material sector, the future sheet of the mass-shell hyperboloid; parametrised in Weierstrass coordinates $\tilde{V}_{\Phi} = c(\sinh(\rho/c)\vec u+i\cosh(\rho/c)e_t)$, the geodesic distance $\rho$ is $c$ times the rapidity and the metric is $ds^2 = d\rho^2+c^2\sinh^2(\rho/c)d\Omega^2$. In the velocity coordinates the metric is the Beltrami–Klein metric $ds^2 = c^2[(c^2-\vec v^2)|d\vec v|^2+(\vec v\cdot d\vec v)^2]/(c^2-\vec v^2)^2$, the geodesics are the straight chords of the ball $|\vec v|<c$, and the distance between two velocities is the relative rapidity, $\cosh(d/c) = \gamma_1\gamma_2(1-\vec v_1\cdot\vec v_2)$, equivalently the Cayley–Klein cross-ratio against the two lightlike ends of the chord.
 
 The composition of two boosts is the trigonometry of geodesic triangles. The rapidity is additive on a line and Einstein's addition law is the geodesic parametrisation; the relative-velocity formula is the hyperbolic law of cosines for the triangle of the three frames; and the composition law of two boosts of rapidities $a,b$ at an angle $\theta$ is the spherical-type relation $\cosh\rho = \cosh a\cosh b+\cos\theta\sinh a\sinh b$, the two laws being exchanged by $c\mapsto ic$, the Sommerfeld representation on a sphere of imaginary radius. The Wigner rotation of the product is the holonomy of the boost connection, and its angle is the hyperbolic area of the geodesic triangle whose sides are the three rapidities of the loop; the Euclidean area $\tfrac12 ab$ is the leading term and the correction is $-\tfrac{1}{24}ab(a^2+b^2)$, which reproduces the drift recorded in the companion article on the Wigner rotation. The light cone is the boundary at infinity — the absolute of the Cayley–Klein model — at infinite geodesic distance from every velocity while the velocity is bounded by $c$, and in the algebra it is the zero-divisor cone, so the ideal points of the geometry are the elements the algebra cannot invert. The area statement is the one place where a geometric quantity of the material sector equals an operator quantity of the informational sector, because the curvature of the boost connection is an area and the holonomy is a rotation angle.
 
@@ -239,12 +239,12 @@ The composition of two boosts is the trigonometry of geodesic triangles. The rap
 | Symbol | Meaning |
 |---|---|
 | $\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$, future sheet of the hyperboloid in $\mathbb{B}_{\Phi}$ |
-| $\rho$ | Geodesic distance in velocity space from rest; $\rho = c\,\mathrm{artanh}(v/c)$ |
+| $\rho$ | Geodesic distance in velocity space from rest; $\rho = c\,\mathrm{artanh}(v)$ |
 | $\theta_{\mathrm{rpd}} = \rho/c$ | Rapidity; additive along a line |
 | $\tilde{V}_{\Phi} = c(\sinh\frac{\rho}{c}\vec u+i\cosh\frac{\rho}{c}e_t)$ | Weierstrass coordinates of the velocity hyperboloid |
 | $ds^2 = d\rho^2+c^2\sinh^2\frac{\rho}{c}\,d\Omega^2$ | Metric of velocity space, curvature $-1/c^2$ |
 | $ds^2 = c^2\frac{(c^2-\vec v^2)\lvert d\vec v\rvert^2+(\vec v\cdot d\vec v)^2}{(c^2-\vec v^2)^2}$ | The same metric in the velocity (Beltrami–Klein) coordinates |
-| $\cosh\frac{d}{c} = \gamma_1\gamma_2(1-\frac{\vec v_1\cdot\vec v_2}{c^2})$ | Distance between two velocities = relative rapidity |
+| $\cosh\frac{d}{c} = \gamma_1\gamma_2(1-\vec v_1\cdot\vec v_2)$ | Distance between two velocities = relative rapidity |
 | $d = \frac{c}{2}\lvert\log\frac{\lvert\vec v_1a\rvert\lvert\vec v_2b\rvert}{\lvert\vec v_1b\rvert\lvert\vec v_2a\rvert}\rvert$ | The same as a Cayley–Klein cross-ratio with the boundary |
 | $v_{\mathrm{tot}} = c\tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2})$ | Einstein addition, as the geodesic parametrisation |
 | $\cosh\rho = \cosh a\cosh b+\cos\theta\sinh a\sinh b$ | Composition law of two boosts (spherical type) |

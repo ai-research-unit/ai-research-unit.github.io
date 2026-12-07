@@ -45,7 +45,7 @@ A **pure boost** along the unit direction $\vec u_{\mathrm b}\in\mathbb{B}_{H}$ 
 $$
 \tilde U_{\Psi,\mathrm b}=\exp\!\left(\frac{\theta_{\mathrm{rpd}}}{2}\,i\vec u_{\mathrm b}\right)
 =\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},
-\qquad \tanh\theta_{\mathrm{rpd}}=\frac{v_b}{c},
+\qquad \tanh\theta_{\mathrm{rpd}}=v_b,
 $$
 where $v_b=|\vec v_b|$ is the speed of the boosted frame. It is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$, hence lies in $\mathbb{B}_{\Psi}$, and it has unit norm; with the positivity required by the complete polar decomposition it is the boost factor of a general rotor. A **pure spatial rotation** about $\vec u_{\mathrm r}\in\mathbb{B}_{H}$ by angle $\theta_{\mathrm{axr}}$ is
 $$
@@ -453,7 +453,7 @@ The group that carries the transformations is represented as follows. The group 
 | $\mathrm{Ad}:SL(2,\mathbb{C})\to SO^+(1,3)$ | Two-to-one covering homomorphism, kernel $\{\pm e_t\}$ |
 | $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | Boost rotor (Hermitian positive, in $\mathbb{B}_{\Psi}$) |
 | $\tilde u_{\mathrm r}=\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$ | Rotation rotor (unit real quaternion, in $SU(2)$) |
-| $\theta_{\mathrm{rpd}}$ | Rapidity, $\tanh\theta_{\mathrm{rpd}}=v_b/c$ |
+| $\theta_{\mathrm{rpd}}$ | Rapidity, $\tanh\theta_{\mathrm{rpd}}=v_b$ |
 | $\theta_{\mathrm{wgn}}$ | Thomas–Wigner rotation angle |
 | $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | Cartan (polar) decomposition: boost times rotation |
 | $\vec e_{\imath}$, $B_{\mathrm{boost},k}=i\vec e_{\imath}$ | Rotation and boost generators |

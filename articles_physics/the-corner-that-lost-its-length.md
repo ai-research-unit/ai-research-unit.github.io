@@ -85,7 +85,7 @@ one on which the corner states anything at the vacuum.
 
 ## No Rest Frame
 
-**The definition of the velocity ratio.** $\gamma=1/\sqrt{1-\beta^{2}}$ with $\beta=v/c$ requires a frame in which the
+**The definition of the velocity ratio.** $\gamma=1/\sqrt{1-\beta^{2}}$ with $\beta=v$ requires a frame in which the
 mode is at rest, so that $v$ is measured from it. A massive particle has such a frame; a massless one does not,
 because it moves at $c$ in every inertial frame. So $\gamma$ is not merely large on a massless mode: it is not
 defined, and $\varepsilon=1/(\gamma\beta)$ has no value to assign.
@@ -184,7 +184,7 @@ parent's length no.
 | $\varepsilon$ | $\bar\lambda_{C}/\lambda$, the corner's small parameter |
 | $\bar\lambda_{C}$ | $\hbar/2\pi mc$, the reduced Compton wavelength |
 | $\lambda$ | the wavelength of the amplitude's variation |
-| $\beta$, $\gamma$ | $v/c$ and $1/\sqrt{1-\beta^{2}}$ |
+| $\beta$, $\gamma$ | $v$ and $1/\sqrt{1-\beta^{2}}$ |
 | $\mu_{\Xi}$, $\mu_{s}$ | the deleted scalar mass; the trace mass, giving $4\mu_{s}$ |
 | $h_{i}$ | the fifteen's mass coefficients at $\phi=1$ |
 

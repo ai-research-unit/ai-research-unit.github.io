@@ -21,9 +21,9 @@ $$
 \mathbf a=0\ \Longrightarrow\ \Omega_{\mathrm{Thomas}}=0.\;}
 $$
 
-**The four parts.** (1) The corner is $v/c\to0$; the coordinate is the carrier's speed, and the composite would need
+**The four parts.** (1) The corner is $v\to0$; the coordinate is the carrier's speed, and the composite would need
 a second coordinate to interleave with it. (2) The term it exploits is the boost generator's commutator; the term it
-deletes is the Thomas term $\tfrac12\mathbf a\times\mathbf v/c^{2}$ of the spin's transport. (3) The number it
+deletes is the Thomas term $\tfrac12\mathbf a\times\mathbf v$ of the spin's transport. (3) The number it
 prints is $0$: the Thomas coefficient $\tfrac12$ multiplies an acceleration that is zero. (4) What it refuses is a
 composite corner: with no acceleration there is no ordering to fix, and the two limits commute.
 
@@ -97,7 +97,7 @@ form, and the article needs only the two statements above: the axis, and the coe
 **The free trajectory.** Its rapidity is constant, so one of $\theta_1,\theta_2$ is zero at every step and $\Omega$
 is zero. The trajectory samples one frame, not a sequence of frames.
 
-**The order of limits.** The composite corner is the statement that $v/c\to0$ and the second limit do not commute.
+**The order of limits.** The composite corner is the statement that $v\to0$ and the second limit do not commute.
 Here the second limit — whatever it is — acts on a trajectory with no acceleration, so it commutes with the first
 exactly. The composite degenerates to the intersection.
 
@@ -186,7 +186,7 @@ layer's count is four on four for that reason and not for a reason of taste.
 ## Checks
 
 1. The commutator. $[K_i,K_j]=-i\epsilon_{ijk}J_k$, so two non-collinear boosts close onto a rotation.
-2. The Thomas rate. $\Omega=\tfrac12\mathbf a\times\mathbf v/c^{2}=0$ when $\mathbf a=0$.
+2. The Thomas rate. $\Omega=\tfrac12\mathbf a\times\mathbf v=0$ when $\mathbf a=0$.
 3. The small-rapidity rotation. $\Omega\approx\tfrac12\theta_1\theta_2\sin\phi$, zero when either rapidity is zero.
 4. The collinear case. Two boosts along one direction commute exactly; the composition is symmetric.
 5. The counts. $7-6=1$, $5-4=1$, $6-5=1$, $4-4=0$.
@@ -195,7 +195,7 @@ layer's count is four on four for that reason and not for a reason of taste.
 ## Summary
 
 Thomas precession is the Wigner rotation of a sequence of non-collinear boosts, and its rate is
-$\tfrac12\mathbf a\times\mathbf v/c^{2}$. It needs an acceleration.
+$\tfrac12\mathbf a\times\mathbf v$. It needs an acceleration.
 
 The free trajectory has no acceleration, so the two limits of any composite commute exactly, and the composite
 degenerates to an intersection. The layer therefore counts four corners on four coordinates, with no excess.

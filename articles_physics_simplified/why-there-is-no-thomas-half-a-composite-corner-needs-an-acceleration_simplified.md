@@ -20,7 +20,7 @@ $$
 
 The Baker–Campbell–Hausdorff second-order term is a rotation, and its coefficient is $\tfrac12$ — the number the
 composite corner prints. Thomas precession is that rotation's rate,
-$\Omega=\tfrac12\mathbf a\times\mathbf v/c^{2}$.
+$\Omega=\tfrac12\mathbf a\times\mathbf v$.
 
 ### 2. No acceleration, no rotation
 
@@ -38,7 +38,7 @@ rapidities is always zero.
 
 ### 4. The limits commute
 
-The composite corner exists because $v/c\to0$ and the second limit do not commute. Here the second limit acts on a
+The composite corner exists because $v\to0$ and the second limit do not commute. Here the second limit acts on a
 trajectory that never changes frame, so it commutes exactly. The composite degenerates to an intersection.
 
 ### 5. The count
@@ -83,14 +83,14 @@ value is zero. A composite corner needs two limits that fail to commute, so the 
 ## Five-Sentence Summary
 
 1. Thomas precession is the rotation that a sequence of non-collinear boosts composes to.
-2. Its rate is $\tfrac12\mathbf a\times\mathbf v/c^{2}$, so it needs an acceleration.
+2. Its rate is $\tfrac12\mathbf a\times\mathbf v$, so it needs an acceleration.
 3. The free trajectory has no acceleration, so the rotation is zero.
 4. The two limits of any composite therefore commute, and the composite is an intersection.
 5. The layer counts four corners on four coordinates, with no excess.
 
 ## One-Sentence Version
 
-With no force there is no acceleration, the Thomas rotation $\tfrac12\mathbf a\times\mathbf v/c^{2}$ vanishes, the two limits of any composite commute, and the layer has four corners on four coordinates with no composite.
+With no force there is no acceleration, the Thomas rotation $\tfrac12\mathbf a\times\mathbf v$ vanishes, the two limits of any composite commute, and the layer has four corners on four coordinates with no composite.
 
 ## What This Simplification Omits
 

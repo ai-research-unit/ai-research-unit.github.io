@@ -7,11 +7,11 @@
 
 **The question.** This is the *Density and the Action from the Force* slot of the composite corner, and its question
 is what is left of the interaction when the two limits are taken in order. Corner 3 is not a new coordinate: it is
-the composition $\varepsilon_{\mathrm{cls}}\to0$ followed by $v/c\to0$. The article keeps the ledger of what the first collapse leaves,
+the composition $\varepsilon_{\mathrm{cls}}\to0$ followed by $v\to0$. The article keeps the ledger of what the first collapse leaves,
 what the second removes, and what remains when both have been paid.
 
 **The claim.** The double limit keeps two of the four interaction terms: the instantaneous Coulomb term and the
-$1/c^{2}$ current–current term. The charge–current term is odd in $v/c$ and vanishes; the longitudinal current–current
+$1/c^{2}$ current–current term. The charge–current term is odd in $v$ and vanishes; the longitudinal current–current
 term is absorbed into the Coulomb term's $O(v^{2})$ correction. The two losses are of different kinds and at
 different orders: the loop cut deletes the magnetic field's own dynamics exactly — with no loop there is no
 correction to the $\frac12|\nabla\times\mathbf A|^{2}$ coefficient and none to the $\frac12(\nabla A_0)^{2}$ one, and the
@@ -35,7 +35,7 @@ $$
 the non-relativistic corner's reduction, which removes the antiparticle in one step; and it is not a new corner of
 the density. It is the composition of two corners already taken, and the ledger of the double deletion.
 
-**Standing.** The charge is $e$, the masses $m_a$, and the two limits are $\varepsilon_{\mathrm{cls}}\to0$ and $v/c\to0$. The
+**Standing.** The charge is $e$, the masses $m_a$, and the two limits are $\varepsilon_{\mathrm{cls}}\to0$ and $v\to0$. The
 $(Z\alpha)^{4}$ remainder is $2.8\times10^{-9}$ of $m_ec^{2}$, and the spin label is exactly $\frac12$. The
 interaction is expanded to order $1/c^{2}$; the terms beyond it are the next order's.
 
@@ -47,11 +47,11 @@ The two collapses are operations on different objects, and the order matters.
 closes, and the coefficients of the effective action lose their $\alpha$ series. The first collapse changes the
 *content*: what diagrams exist.
 
-**The second collapse.** $v/c\to0$ removes the small component. The Dirac field becomes a two-component Pauli field,
+**The second collapse.** $v\to0$ removes the small component. The Dirac field becomes a two-component Pauli field,
 the antiparticle leaves the spectrum if it had not already, and the interaction's expansion begins. The second
 collapse changes the *representation*: which components exist.
 
-**Why the order is fixed.** The two collapses do not commute in their bookkeeping. If $v/c\to0$ is taken first, the
+**Why the order is fixed.** The two collapses do not commute in their bookkeeping. If $v\to0$ is taken first, the
 theory is still quantum and the reduction's coefficients carry the loop's $\alpha/\pi$; if $\varepsilon_{\mathrm{cls}}\to0$ is taken
 first, the coefficients are exactly one and the reduction is the classical Darwin one. The corpus takes the
 classical limit first, and the ledger is written for that order. The composition's remainder is therefore the
@@ -71,10 +71,10 @@ $-\frac{e^{2}}{4\pi r}$, is the $1/c^{0}$ term. It survives: the second collapse
 term of the interaction.
 
 **The charge–current term.** The term $\mathbf j\cdot\mathbf A$ with the vector potential of a moving charge is odd in
-$v/c$: it changes sign when the current is reversed. For a static pair it vanishes, and the second collapse removes
+$v$: it changes sign when the current is reversed. For a static pair it vanishes, and the second collapse removes
 it. Its absence is the statement that a static charge does not couple to the other's vector potential at this order.
 
-**The transverse current–current term.** The magnetic interaction between two current elements is even in $v/c$ and
+**The transverse current–current term.** The magnetic interaction between two current elements is even in $v$ and
 of order $1/c^{2}$. It survives: it is the term that the Darwin Lagrangian carries, and it is the one that the next
 article computes exactly at its order.
 
@@ -86,10 +86,10 @@ and it is the second survivor.
 
 **The ledger in one table.**
 
-| term | order | under $v/c\to0$ | fate |
+| term | order | under $v\to0$ | fate |
 |---|---|---|---|
 | Coulomb | $1/c^{0}$ | kept | survives |
-| charge–current | $1/c^{1}$ | odd in $v/c$ | vanishes |
+| charge–current | $1/c^{1}$ | odd in $v$ | vanishes |
 | transverse current–current | $1/c^{2}$ | even | survives |
 | longitudinal current–current | $1/c^{2}$ | even | merges with Coulomb's $O(v^{2})$ |
 
@@ -154,7 +154,7 @@ starts from the density and takes two limits in a fixed order, and the order is 
 interaction and the vacuum polarisation gone. The Dirac field survives with four components, so the second link has
 something to act on.
 
-**The second link.** $v/c\to0$ eliminates the small component and expands the interaction in $1/c$. The expansion
+**The second link.** $v\to0$ eliminates the small component and expands the interaction in $1/c$. The expansion
 keeps the instantaneous Coulomb term and the $1/c^{2}$ current–current term, and it discards the terms that need the
 field's retardation.
 
@@ -169,14 +169,14 @@ accuracy is that one number.
 ## Neighbouring Objects, Deformations and Branches Not Taken
 
 **The deformation to $1/c^{4}$.** Keeping the next term adds the retardation's first correction and the
-$(v/c)^{4}$ kinetic terms, and it makes the Lagrangian a function of accelerations unless the field is kept. The
+$(v)^{4}$ kinetic terms, and it makes the Lagrangian a function of accelerations unless the field is kept. The
 deformation is legitimate and it costs the closed two-body form, which is why the corner stops where it does.
 
 **The deformation that keeps the loop.** Restoring $h/2\pi$ restores the vacuum polarisation and the anomalous
 moment, and the Coulomb potential becomes a running one at short distances. The deformation's first effect is a
 $(Z\alpha)^{2}\alpha$ correction to the levels, smaller than the corner's truncation by one power of $\alpha$.
 
-**The branch with the collapses reversed.** Taking $v/c\to0$ first gives the non-relativistic corner with the loop
+**The branch with the collapses reversed.** Taking $v\to0$ first gives the non-relativistic corner with the loop
 present, and then $\varepsilon_{\mathrm{cls}}\to0$ gives the same Darwin Lagrangian with the loop's coefficients frozen at their
 one-loop values. The two orders agree on the terms and differ on the coefficients, which is the commutativity
 statement the ledger's introduction makes.
@@ -187,7 +187,7 @@ electrodynamics the corpus already holds, and the corner takes the other to obta
 
 **The two survivors' orders.** The Coulomb term is order $1$ in the $1/c$ counting and the current–current term is
 order $1/c^{2}$, so the ledger's two entries are not of the same order. The count "two of four" counts structures,
-not powers, and the two structures differ by two powers of $v/c$.
+not powers, and the two structures differ by two powers of $v$.
 
 **The two casualties' orders.** The transverse retardation and the longitudinal current–current pieces are both order
 $1/c^{2}$ in their coefficients and both require the field's propagation, so the velocity collapse removes them by
@@ -196,10 +196,10 @@ which powers are large.
 
 ## Checks
 
-1. The two limits. $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$.
+1. The two limits. $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$.
 2. The order's effect. Classical coefficients first, then the reduction; the remainder is classical.
 3. The Coulomb term. $-\frac{e^{2}}{4\pi r}$, $1/c^{0}$, survives.
-4. The charge–current term. Odd in $v/c$, vanishes for a static pair.
+4. The charge–current term. Odd in $v$, vanishes for a static pair.
 5. The transverse current–current term. Even, $1/c^{2}$, survives.
 6. The longitudinal current–current term. Merges with the Coulomb $O(v^{2})$ correction.
 7. The Darwin interaction. $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$.
@@ -236,7 +236,7 @@ spin as an exact label and the next relativistic order as its error.
 | symbol | meaning |
 |---|---|
 | $\varepsilon_{\mathrm{cls}}\to0$ | the first collapse |
-| $v/c\to0$ | the second collapse |
+| $v\to0$ | the second collapse |
 | $\mathbf r_{ab}$ | the separation of charges $a$ and $b$ |
 | $\vec u_r$ | the unit separation |
 | Darwin interaction | the $1/c^{2}$ survivor |

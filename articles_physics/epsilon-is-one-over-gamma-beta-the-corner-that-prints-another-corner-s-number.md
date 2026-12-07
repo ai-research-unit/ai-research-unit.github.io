@@ -46,7 +46,7 @@ Two coordinates are on the table.
 - The **adiabatic ratio** $\varepsilon=\lambda\,|\partial^{2}S|/|\partial S|^{2}=\lambda/L$ compares the mode's
   wavelength $\lambda$ with the length $L$ over which the amplitude varies. It is the short-wavelength corner's
   coordinate, and the corner is good when it is small.
-- The **velocity ratio** $\beta=v/c$ compares the mode's speed with the speed of light. It is the non-relativistic
+- The **velocity ratio** $\beta=v$ compares the mode's speed with the speed of light. It is the non-relativistic
   corner's coordinate, and that corner is good when it is small.
 
 They are not obviously the same number. One is a ratio of lengths; the other is a ratio of speeds. The claim is that
@@ -106,7 +106,7 @@ $p=\gamma mv=\gamma mc\beta$, so $p/(mc)=\gamma\beta$ and its reciprocal is $mc/
 not an approximation and holds at every speed.
 
 **The direction of the limit.** $\varepsilon\to0$ is $p\to\infty$, which is $\beta\to1$: the short-wavelength corner
-is the ultra-relativistic end. The velocity corner $v/c\to0$ is $\beta\to0$, which is $\varepsilon\to\infty$: the
+is the ultra-relativistic end. The velocity corner $v\to0$ is $\beta\to0$, which is $\varepsilon\to\infty$: the
 opposite end of the same coordinate. This is the sense in which the corner prints the velocity ratio *backwards*.
 The two corners are good at opposite speeds, and a reader who quotes both as independent errors has counted one
 number twice.
@@ -121,7 +121,7 @@ $\varepsilon$, and the definition is what the table above uses.
 The ratio depends on $\beta$ and on nothing else — no mass, no scale, no coupling. That is the whole content of the
 word *duplicate*.
 
-| $\beta=v/c$ | $\gamma$ | $\gamma\beta$ | $\varepsilon=1/(\gamma\beta)$ | regime |
+| $\beta=v$ | $\gamma$ | $\gamma\beta$ | $\varepsilon=1/(\gamma\beta)$ | regime |
 |---|---|---|---|---|
 | $0.01$ | $1.00005$ | $0.0100$ | $99.995$ | non-relativistic: corner useless |
 | $0.5$ | $1.1547$ | $0.5774$ | $1.732$ | neither corner applies |
@@ -315,7 +315,7 @@ wavelength, one ratio.
 | $\lambda$ | the mode's reduced de Broglie length, $h/2\pi p$ |
 | $\bar\lambda_C$ | the reduced Compton wavelength, $h/2\pi mc$ |
 | $L$ | the length over which the amplitude varies |
-| $\beta$ | $v/c$ |
+| $\beta$ | $v$ |
 | $\gamma$ | $(1-\beta^{2})^{-1/2}$ |
 | $\mu_\Xi$ | the common scalar mass, fifteen times |
 

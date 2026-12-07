@@ -56,7 +56,7 @@ not a statement about this note's subject.
 | # | coordinate | small when | what vanishes with it | this Lagrangian's value |
 |---|---|---|---|---|
 | 1 | $\varepsilon_{\mathrm{cls}}$ | the loop is off | vacuum polarisation, the vertex correction, the running, the anomaly, every width | $\alpha/\pi=2.32\times10^{-3}$ |
-| 2 | $v/c$, or $p^2/m^2$ | the fermion is slow | pairs, antiparticles, the small component; the positron into coefficients | $(Z\alpha)^2=5.3\times10^{-5}$ |
+| 2 | $v$, or $p^2/m^2$ | the fermion is slow | pairs, antiparticles, the small component; the positron into coefficients | $(Z\alpha)^2=5.3\times10^{-5}$ |
 | 3 | $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)$ | the wavelength is short | interference, the wave-optical correction; the amplitude's second derivative | $Z\alpha=7.3\times10^{-3}$ |
 | 4 | $p/\Lambda$ | the momentum is low | every operator above dimension four | $(p/m_e)^4$, with $\Lambda=m_e$ named |
 
@@ -70,8 +70,8 @@ coordinate, and corner 3 moves it after the loop coordinate. The order is the co
 | # | corner | coordinates moved | endpoint | the number it prints |
 |---|---|---|---|---|
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | 0 | $\alpha/\pi=2.32\times10^{-3}$, a remainder |
-| 2 | non-relativistic QED | $v/c\to0$ | 0 | $(Z\alpha)^2=5.3\times10^{-5}$, a remainder |
-| 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$ | $(0,0)$ | the exact $\tfrac12$, plus $(Z\alpha)^4=2.8\times10^{-9}$ |
+| 2 | non-relativistic QED | $v\to0$ | 0 | $(Z\alpha)^2=5.3\times10^{-5}$, a remainder |
+| 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$ | $(0,0)$ | the exact $\tfrac12$, plus $(Z\alpha)^4=2.8\times10^{-9}$ |
 | 4 | short wavelength | $\varepsilon_{\mathrm{ad}}\to0$ | 0 | $Z\alpha=7.3\times10^{-3}$, a remainder |
 | 5 | low energy | $p/\Lambda\to0$ | 0 | $(p/m_e)^4$, the one bar with a named cut |
 
@@ -89,8 +89,8 @@ Each corner below begins one step later, and no article in this note repeats wha
 | corner | archived article | what it already establishes |
 |---|---|---|
 | 1 | *Classical Relativity: The Corner with No Quanta* | $\varepsilon_{\mathrm{cls}}\to0$ on this density; what a classical field equation is; the remainder $\alpha/\pi$ |
-| 2 | *Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive* | the NRQED Lagrangian written out; the positron integrated out; $c_F$ and $c_D$ at order $1/m$ |
-| 3 | *Classical Non-Relativistic: $\varepsilon_{\mathrm{cls}}\to0$ First, Then $v/c\to0$* | the order's content; the Thomas half derived; the naive coefficient's factor two |
+| 2 | *Quantum Non-Relativistic: $v\to0$ Alone, and the Terms That Survive* | the NRQED Lagrangian written out; the positron integrated out; $c_F$ and $c_D$ at order $1/m$ |
+| 3 | *Classical Non-Relativistic: $\varepsilon_{\mathrm{cls}}\to0$ First, Then $v\to0$* | the order's content; the Thomas half derived; the naive coefficient's factor two |
 | 4 | *WKB and Eikonal: The Adiabatic Corner and the Spin That Precesses* | the phase, the trajectory, the BMT spin along it |
 | 5 | *Local and Low Energy: The Derivative Cut and the Fermi Theory* | the derivative cut as a truncation; the shape of the remainder |
 
@@ -122,7 +122,7 @@ there. The promotion is one paragraph in *The Promotion of the Coupled Maxwell�
 survives and the commutator has no classical image. The four-term list and the stationary phase are in *The Complete
 Action*, and Thomson's $8\pi r_e^2/3$ is in *The Tree Amplitudes of QED*.
 
-## 5. Corner 2: non-relativistic QED, $v/c\to0$ — nine articles
+## 5. Corner 2: non-relativistic QED, $v\to0$ — nine articles
 
 The only corner where the loop survives, and therefore the only one whose numbers the corpus does not already hold:
 there is no Lamb-shift article, no fine-structure article, no positronium article and no proton-radius article
@@ -144,7 +144,7 @@ anywhere in the shelf.
 Non-Relativistic Case*; the Foldy–Wouthuysen transformation is *The Lagrangian and the Pauli Equation*; Stern–Gerlach,
 Landau levels, Compton at order $1/m$ and the fixed-$N$ Fock space are written.
 
-## 6. Corner 3: the composite, $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$ — five articles
+## 6. Corner 3: the composite, $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$ — five articles
 
 The archived origin derives the Thomas half and the factor two. What it does not do is price the two collapses on this
 Lagrangian, and that is where the corner is still productive: it is the only corner whose deletions are *exact*, so
@@ -173,7 +173,7 @@ numbers, and only the electron's is $Z\alpha$.
 | Origin of the Model | *Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=Z\alpha$ for the Electron* | `two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron` | the corner's coordinate is $\varepsilon_{\mathrm{ad}}$, but the photon's is $\lambda/L$ and the electron's is $\lambda_m/(2\pi L)$; in hydrogen the second is $7.3\times10^{-3}$ and the first is not, and no other category can state the difference because no other has a massive carrier and a massless one in the same density |
 | The Solutions | *The Coulomb Phase Exact in $Z\alpha$: The Eikonal That Reproduces Rutherford* | `the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford` | $\chi=-2\eta\ln b$ with $\eta=Z\alpha/v$ gives the exact Coulomb cross section at every $Z\alpha$, so the corner's expansion in $\varepsilon_{\mathrm{ad}}$ is exact in the coupling; that accident belongs to $1/r$ alone, and the article says what fails when the potential is not Coulombic |
 | The Chain | *The Ladder and the Cancelling Log: The Eikonal as Exponentiated Exchange* | `the-ladder-and-the-cancelling-log-the-eikonal-as-exponentiated-exchange` | the eikonal is the sum of ladder exchanges in the impact-parameter representation, and its infrared log cancels between the real and the virtual contributions; the corner carries its own exponentiation, which no finite-order diagram article can show |
-| The Force on a Trajectory from the Guidance Equation | *The Spin Along the Ray: BMT and the Coincidence $\varepsilon_{\mathrm{ad}}=v/c$ on a Massive Carrier* | `the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier` | on a massive carrier the short-wavelength ratio and the velocity ratio are the same number, which is why the primordial note's spin refusal becomes usable here; the coincidence is the bridge between the two notes and exists in no other corner |
+| The Force on a Trajectory from the Guidance Equation | *The Spin Along the Ray: BMT and the Coincidence $\varepsilon_{\mathrm{ad}}=v$ on a Massive Carrier* | `the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier` | on a massive carrier the short-wavelength ratio and the velocity ratio are the same number, which is why the primordial note's spin refusal becomes usable here; the coincidence is the bridge between the two notes and exists in no other corner |
 | The One-Loop Coefficient | *Bloch–Nordsieck at One Loop: The Double Log the Corner Produces* | `bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces` | the soft double log $-\frac{\alpha}{\pi}\ln^2$ falls out of the eikonal at one loop without a diagram being drawn, which is the corner's own route to a loop coefficient and the reason its exponentiation is not an assumption |
 
 **What this corner no longer needs.** Geometric optics, the ray equation, amplitude transport, the optical metric,
@@ -220,7 +220,7 @@ the four coefficients.
 **Heavy-flavour limits.** No confined quark, so no HQET corner and no $1/m_Q$ expansion. The heavy carriers here are
 $W$, $Z$ and the top, and they are not in this density.
 
-**$v/c\to0$ on a population.** The bath is photons, which move at $c$ at every temperature. The ratio points the wrong
+**$v\to0$ on a population.** The bath is photons, which move at $c$ at every temperature. The ratio points the wrong
 way, as above $M_{\mathrm{VR}}$.
 
 **The sudden corner, $\varepsilon_{\mathrm{ad}}\to\infty$.** The complement of corner 4: a formula and no licensed background.
@@ -230,8 +230,8 @@ way, as above $M_{\mathrm{VR}}$.
 | # | corner | coordinate | endpoint | deleted or corrected | the number | articles |
 |---|---|---|---|---|---|---|
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}$ | 0 | every loop correction; the $F^4$ tower | $\alpha/\pi=2.32\times10^{-3}$ | 7 |
-| 2 | non-relativistic QED | $v/c$ | 0 | the small component, the pair; the positron into four coefficients | $(Z\alpha)^2=5.3\times10^{-5}$ | 9 |
-| 3 | classical non-relativistic | $h/2\pi$ then $v/c$ | $(0,0)$ | radiation, induction, the dynamical magnetic field | $\tfrac12$ exact, $(Z\alpha)^4=2.8\times10^{-9}$ | 5 |
+| 2 | non-relativistic QED | $v$ | 0 | the small component, the pair; the positron into four coefficients | $(Z\alpha)^2=5.3\times10^{-5}$ | 9 |
+| 3 | classical non-relativistic | $h/2\pi$ then $v$ | $(0,0)$ | radiation, induction, the dynamical magnetic field | $\tfrac12$ exact, $(Z\alpha)^4=2.8\times10^{-9}$ | 5 |
 | 4 | short wavelength | $\varepsilon_{\mathrm{ad}}$ | 0 | interference and the amplitude's second derivative | $Z\alpha=7.3\times10^{-3}$ | 5 |
 | 5 | low energy | $p/\Lambda$ | 0 | every operator above dimension four | $(p/m_e)^4$, $\Lambda$ named | 6 |
 
@@ -280,7 +280,7 @@ $\mathrm{U}(1)_{\mathrm{em}}$, the decoupling at $M_W$ and the de-gauging to the
 [The Approximations of the Standard Model](approximations-of-the-standard-model.md). The seven corners of the
 49-row display, of which this note's five survive the restriction to one abelian group.
 [The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.md). The same job above
-$M_{\mathrm{VR}}$, where the corner that fails is $v/c\to0$.
+$M_{\mathrm{VR}}$, where the corner that fails is $v\to0$.
 [The Approximation Lattice](archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.md).
 The six coordinates and why the limits do not commute.
 [The Electromagnetic Projection](../articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.md).

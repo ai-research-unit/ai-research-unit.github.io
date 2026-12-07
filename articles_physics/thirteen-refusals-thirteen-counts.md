@@ -28,7 +28,7 @@ $$
 **What this article is not.** It is not a list of what the phase lacks; it is a list of what each lack makes
 impossible, with the quantity that is zero or fixed named in each case. It is not a claim that the refusals are
 permanent: each would be lifted by adding a field or a scale, and the article says which. It is not the
-$v/c\to0$ article, although that refusal is one of the thirteen and is counted here in one line.
+$v\to0$ article, although that refusal is one of the thirteen and is counted here in one line.
 
 **Standing.** Eleven rows, seven vertex types, ten constants. Every count in the article is a count of fields,
 representations, vacua or scales, and none of them depends on a constant's value. The corpus's statistics — 67
@@ -135,7 +135,7 @@ is fixed by the algebra: four Dirac fields, eight Weyl, no family index. The cou
 refusal is different. Thomas–Fermi fails because four is too few to be a gas; large $N_f$ fails because four is not a
 variable. One zero would not distinguish them; the distinction is what the integer is used for.
 
-**The non-relativistic population.** It needs $v/c$ small, which needs $\sqrt{T/m}$ small, which needs $m\gg T$ for a
+**The non-relativistic population.** It needs $v$ small, which needs $\sqrt{T/m}$ small, which needs $m\gg T$ for a
 populated species. Forty-six of 62 components are massless at every temperature, and the sixteen massive ones sit at
 $T\gtrsim\mu_\Xi$. The count is $46=30+16$, and the ratio has no small parameter. This is the one refusal that is
 counted twice — once as a composition, once as an inequality — and both counts are printed.
@@ -228,7 +228,7 @@ is what makes the refusal a statement about content rather than a mood.
 | strong coupling | $1/\alpha_4\to0$ | bound | $e^{-2\pi/\alpha_4}=9.0\times10^{-48}$ |
 | mean field | $1/N$ | warning | $25\%$ |
 | derivative cut | $(E/\Lambda)^{2}$ | unpaid remainder | $3.6\times10^{-28}$ at $\Lambda=M_P$ |
-| adiabatic | $\varepsilon=\bar\lambda_C/\lambda$ | duplicate of $v/c$ | $\varepsilon^{2}$ |
+| adiabatic | $\varepsilon=\bar\lambda_C/\lambda$ | duplicate of $v$ | $\varepsilon^{2}$ |
 | decoupling | $E/\mu_\Xi$ | symbol | none: $\mu_\Xi$ unvalued |
 | trace mode | $\mu_\Xi/(\mu_\Xi+4\mu_s)$ | symbol | none: a ratio |
 | high temperature | $\mu_\Xi/T$ | symbol | $m_D^{2}\propto g_4^{2}T^{2}$ |
@@ -353,4 +353,4 @@ lacks.
 - [The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html). The projection from below, and why there is no ratio above.
 - [The De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html). The ray that degenerates to a case.
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$: No Condensate, a Quantised Helicity, and a Trace That Stays Zero](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). The weight without the degeneracy.
-- [Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The thirteenth refusal, counted twice.
+- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The thirteenth refusal, counted twice.

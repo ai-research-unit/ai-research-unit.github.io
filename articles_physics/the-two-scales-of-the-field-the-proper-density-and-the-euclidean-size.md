@@ -120,7 +120,7 @@ $$
 
 for an element off the cone and $N$-regular.
 
-What the second display says and does not say. It says that the parametrisation is hyperbolic: the pair $(\langle\cdot\rangle_{*},2A)$ lies on a hyperbola of radius $\lvert N\rvert$, and $\tanh\theta\le1$ is a property of that hyperbola. **It does not derive physical causality.** A velocity bound follows only after the identification of $\vec v/c$ with a tangent of this angle, which is the fluid reading's input and not the algebra's output. Within the reading the bound is automatic; as a statement about Nature it is a statement about the reading.
+What the second display says and does not say. It says that the parametrisation is hyperbolic: the pair $(\langle\cdot\rangle_{*},2A)$ lies on a hyperbola of radius $\lvert N\rvert$, and $\tanh\theta\le1$ is a property of that hyperbola. **It does not derive physical causality.** A velocity bound follows only after the identification of $\vec v$ with a tangent of this angle, which is the fluid reading's input and not the algebra's output. Within the reading the bound is automatic; as a statement about Nature it is a statement about the reading.
 
 Measured on three boosted elements with $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$. The second column is computed from the eight real coordinates alone, the third from the word's parameter:
 
@@ -291,7 +291,7 @@ The identities are algebraic and need no dynamics. All of them hold for one elem
 
 The identification of $\langle\tilde\Xi\rangle_{*}$ with $j_0/c$ needs a rung. It is exact at the spinor rung because the current there is $\rho_{\mathrm{num}}\tilde V_\Phi$; at the vector rung the current is the field strength's and the Euclidean size is not its time component. The identity between the two numbers is a theorem; the reading of one of them as $j_0/c$ is rung-specific and is proved only where it is stated.
 
-The speed bound is the reading's, not the algebra's. $\tanh\theta\le1$ is a property of the hyperbola $(\langle\cdot\rangle_{*},2A)$. Causality follows once $\vec v/c$ is identified with a tangent of the parametrisation, which is the fluid reading's input. **The algebra cannot be used to argue for causality and this article does not.**
+The speed bound is the reading's, not the algebra's. $\tanh\theta\le1$ is a property of the hyperbola $(\langle\cdot\rangle_{*},2A)$. Causality follows once $\vec v$ is identified with a tangent of the parametrisation, which is the fluid reading's input. **The algebra cannot be used to argue for causality and this article does not.**
 
 The factor of two belongs to the carrier. A spinor transforms by left multiplication and a four-vector by congruence, so one and the same boost sits at half-rapidity in the first and at full rapidity in the second. **No normalisation is fixed here that another article could fix differently**; a reader who compares the two without the carrier's action finds the factor of two and no explanation, which is the difficulty the Hamilton article records.
 

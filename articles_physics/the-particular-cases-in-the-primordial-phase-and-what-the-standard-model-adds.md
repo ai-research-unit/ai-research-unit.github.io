@@ -57,7 +57,7 @@ A third kind, and it is the kind the primordial phase owns. Some corners expand 
 
 The refusals are cheaper to state as requirements than as conclusions.
 
-A velocity coordinate requires a mass. With $v/c=1$ for all the massless content and no rest frame anywhere, the two non-relativistic corners have nothing to be non-relativistic about. **The scalars do have a mass**, and a scalar's non-relativistic reading exists; but the term that defines those corners — the spin–orbit coupling, the Thomas precession — has no carrier, because a scalar has no spin and a massless fermion has no frame.
+A velocity coordinate requires a mass. With $v=1$ for all the massless content and no rest frame anywhere, the two non-relativistic corners have nothing to be non-relativistic about. **The scalars do have a mass**, and a scalar's non-relativistic reading exists; but the term that defines those corners — the spin–orbit coupling, the Thomas precession — has no carrier, because a scalar has no spin and a massless fermion has no frame.
 
 A ratio of two couplings requires two. With one factor there is no angle to take a limit of, so the projection has no object.
 

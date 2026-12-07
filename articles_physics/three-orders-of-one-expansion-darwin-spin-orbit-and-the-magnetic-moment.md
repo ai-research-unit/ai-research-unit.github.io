@@ -36,8 +36,8 @@ measurement sits at which order.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Standing.** The charge is $e$, the mass $m_e=1.6698\times10^{-23}$, and the expansion parameter is $v/c\sim Z\alpha$. The
-orders differ by one factor of $(v/c)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ each, because the expansion is in powers of
+**Standing.** The charge is $e$, the mass $m_e=1.6698\times10^{-23}$, and the expansion parameter is $v\sim Z\alpha$. The
+orders differ by one factor of $(v)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ each, because the expansion is in powers of
 $p/m$ and the momenta are atomic. The fine-structure scale is $(Z\alpha)^{4}m_ec^{2}=4.7381\times10^{-32}$, the
 $2P$ splitting is one thirty-second of it, $1.4704\times10^{-33}$, and the Lamb splitting is
 $1.4280\times10^{-34}$.
@@ -54,11 +54,11 @@ $c_F=1+\alpha/\pi$ at one loop. In the expansion of the energy in powers of $1/m
 **The $1/m^{2}$ terms.** There are two: the Darwin term $\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E$, which is a
 contact interaction at the origin, and the spin–orbit term
 $\frac{e}{4m^{2}}\boldsymbol\sigma\cdot(\mathbf E\times\mathbf p)$, which couples the spin to the orbital motion. Both
-are suppressed by one factor of $(v/c)^{2}$ relative to the magnetic term. The spin–orbit term's coefficient is
+are suppressed by one factor of $(v)^{2}$ relative to the magnetic term. The spin–orbit term's coefficient is
 $c_S$; the Darwin's is $c_D$; both equal one at tree level and receive $\alpha/\pi$ corrections at one loop.
 
 **The $1/m^{3}$ term.** The relativistic kinetic correction $-\frac{p^{4}}{8m^{3}}$ is the first correction to the
-kinetic energy. It carries no spin and no field, and it is suppressed by two factors of $(v/c)^{2}$ relative to the
+kinetic energy. It carries no spin and no field, and it is suppressed by two factors of $(v)^{2}$ relative to the
 leading kinetic term.
 
 **Why the three are one series.** Each is the next term in the expansion of $\sqrt{p^{2}+m^{2}}$ and of the
@@ -86,8 +86,8 @@ $(Z\alpha)^{2}=5.3\times10^{-5}$, which is why the one-loop terms must be kept e
 accuracy.
 
 **The remainder.** The corner's systematic error is $(Z\alpha)^{2}$ relative to the leading term for a general
-observable, because the reduction truncates at $(v/c)^{2}$; for the energy, the three orders listed reach
-$(v/c)^{4}$, and the next term is $(v/c)^{6}=(Z\alpha)^{6}=1.5\times10^{-13}$. The article states both numbers and
+observable, because the reduction truncates at $(v)^{2}$; for the energy, the three orders listed reach
+$(v)^{4}$, and the next term is $(v)^{6}=(Z\alpha)^{6}=1.5\times10^{-13}$. The article states both numbers and
 says which one is the corner's bar.
 
 ## The Field Equation

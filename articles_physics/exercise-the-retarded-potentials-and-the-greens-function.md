@@ -353,7 +353,7 @@ with all sources at the retarded time $r'_t - R$; the retarded solution is autom
 | $R = \lvert r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y\rvert$ | Retarded separation (spatial) |
 | $r'_t - R$ | Retarded time |
 | $S = \mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ | Scalar part; $S = 0$ is the Lorenz fixing condition |
-| $\vec u_R = \vec R/R$, $\vec\beta = \vec v/c$ | Unit retarded separation; dimensionless velocity (radiation article) |
+| $\vec u_R = \vec R/R$, $\vec\beta = \vec v$ | Unit retarded separation; dimensionless velocity (radiation article) |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Pairing formula |
 
 ## Further Reading

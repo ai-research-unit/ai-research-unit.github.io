@@ -9,10 +9,10 @@ This is one of the worked exercises in the relativity series. It applies the boo
 
 The discrete Thomas–Wigner rotation is already in the corpus: the product of two non-collinear boost rotors is a boost times a rotation, and its angle is known. This exercise takes only the distinct part of the subject — the **continuous limit**. A particle that is accelerated has a different instantaneous rest frame at every instant. Two rest frames a lab-time interval $dr'_t$ apart are related by a Wigner rotation, and the limit $dr'_t\to0$ defines an angular velocity, the **Thomas precession** $\vec\omega_T$. The exercise derives that rate, fixes its direction by a computation on a geometry that can actually see the direction, and connects it to the factor $\tfrac12$ in the spin–orbit coupling.
 
-**What is assumed.** The algebra, the sectors, the conjugations, the biquaternion norm and the pairing formula are those of *Algebra and Element Conventions*, *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and none is restated here; no object of the informational sector arises below, so the trace reading is recorded and not used. The four-velocity $\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ and $\gamma=(1-\vec v^2/c^2)^{-1/2}$, the four-momentum $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p$, and the four-force $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau \in \mathbb{B}_{\Phi}$. The boost biquaternion
+**What is assumed.** The algebra, the sectors, the conjugations, the biquaternion norm and the pairing formula are those of *Algebra and Element Conventions*, *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and none is restated here; no object of the informational sector arises below, so the trace reading is recorded and not used. The four-velocity $\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ and $\gamma=(1-\vec v^{2})^{-1/2}$, the four-momentum $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p$, and the four-force $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau \in \mathbb{B}_{\Phi}$. The boost biquaternion
 $$
 \tilde U_{\vec v_b}=\cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u,
-\qquad \tanh\theta_{\mathrm{rpd},b}=\frac{v_b}{c},
+\qquad \tanh\theta_{\mathrm{rpd},b}=v_b,
 $$
 which is Hermitian, lies in $\mathbb{B}_{\Psi}$, and has unit norm. Throughout, $c=1/\sqrt{\epsilon\mu}$ is the speed of light in the medium and $c_0$ the vacuum value; $\vec v$ is the particle velocity, $\vec a=c\,d\vec v/dr'_t$ its lab acceleration, and $\vec u$ is a unit direction. The clock is the material length $r'_t=c\,t'$, so a step of the clock is $dt'=dr'_t/c$; every rate below is $c$ times a derivative in $r'_t$. Components are taken in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$.
 
@@ -22,7 +22,7 @@ which is Hermitian, lies in $\mathbb{B}_{\Psi}$, and has unit norm. Throughout, 
 
 ## Problem 1: The Rotor Between Two Neighbouring Rest Frames
 
-**Statement.** Let a particle have lab velocity $\vec v(r'_t)$ and let $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_v$, with $\tanh\theta_{\mathrm{rpd}}=v/c$, be its lab-to-rest boost rotor.
+**Statement.** Let a particle have lab velocity $\vec v(r'_t)$ and let $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_v$, with $\tanh\theta_{\mathrm{rpd}}=v$, be its lab-to-rest boost rotor.
 
 **(a)** Show that the rest frame one clock step later, at $t'+dr'_t/c$, is related to the rest frame at $t'=r'_t/c$ by the rotor
 $$
@@ -55,7 +55,7 @@ which is (1). The direction matters: $\tilde U_{\vec v}^{-1}=\tilde U_{\vec v}^{
 
 **(b)** The product of two unit-norm biquaternions is unit-norm, so $\langle\tilde U_{\mathrm{int}}\rangle_{\natural}=e_t$. The parent's polar decomposition theorem gives the unique Cartan form $\tilde U_{\mathrm{int}}=\tilde U_{\Psi,\mathrm b}\tilde{u}$ with $\tilde U_{\Psi,\mathrm b}$ a boost of positive-definite matrix image and $\tilde{u}$ a unit real quaternion, i.e. a spatial rotation. The factor $\tilde{u}$ is the rotation of the rest frame at $r'_t+dr'_t$ relative to the rest frame at $r'_t$; it is the **Thomas–Wigner rotation** of the interval. It is a rotation and not a boost because the transformation between two frames with the same four-velocity direction of motion but different orientation is a rotation of their spatial triads.
 
-**(c)** Write (1) as a product in the order written, $\tilde U_{\mathrm{int}}=\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$, with $\tilde U_{\mathrm{lor},1}=\tilde U_{\vec v+d\vec v}$ the first factor and $\tilde U_{\mathrm{lor},2}=\tilde U_{\vec v}^{\natural}=\tilde U_{-\vec v}$ the second. Let $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_v$ be their directions and $\theta_{\mathrm{rpd},1},\theta_{\mathrm{rpd},2}$ their rapidities, $\tanh\theta_{\mathrm{rpd},1}=|\vec v+d\vec v|/c$, $\tanh\theta_{\mathrm{rpd},2}=v/c$. The parent's boxed result for the product $\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$ of two boost rotors then applies with the rotation angle $\theta_W$ of $\tilde{u}$ given by
+**(c)** Write (1) as a product in the order written, $\tilde U_{\mathrm{int}}=\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$, with $\tilde U_{\mathrm{lor},1}=\tilde U_{\vec v+d\vec v}$ the first factor and $\tilde U_{\mathrm{lor},2}=\tilde U_{\vec v}^{\natural}=\tilde U_{-\vec v}$ the second. Let $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_v$ be their directions and $\theta_{\mathrm{rpd},1},\theta_{\mathrm{rpd},2}$ their rapidities, $\tanh\theta_{\mathrm{rpd},1}=|\vec v+d\vec v|/c$, $\tanh\theta_{\mathrm{rpd},2}=v$. The parent's boxed result for the product $\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$ of two boost rotors then applies with the rotation angle $\theta_W$ of $\tilde{u}$ given by
 $$
 \tan\frac{\theta_W}{2}
 =\frac{\sinh\frac{\theta_{\mathrm{rpd},1}}{2}\,\sinh\frac{\theta_{\mathrm{rpd},2}}{2}\,\sin\theta_{\mathrm{btw}}}
@@ -96,9 +96,9 @@ $$
 \tag{8}
 $$
 
-*The rapidity $\theta_{\mathrm{rpd},1}$.* Since $\tanh\theta_{\mathrm{rpd}}=v/c$, the change of rapidity under $v\mapsto v+(\vec a\cdot\vec u_v)dr'_t$ is
+*The rapidity $\theta_{\mathrm{rpd},1}$.* Since $\tanh\theta_{\mathrm{rpd}}=v$, the change of rapidity under $v\mapsto v+(\vec a\cdot\vec u_v)dr'_t$ is
 $$
-d\theta_{\mathrm{rpd}}=\frac{d(v/c)}{1-v^2/c^2}=\frac{\gamma^2}{c^{2}}(\vec a\cdot\vec u_v)\,dr'_t+O((dr'_t/c)^2),
+d\theta_{\mathrm{rpd}}=\frac{dv}{1-v^{2}}=\frac{\gamma^2}{c^{2}}(\vec a\cdot\vec u_v)\,dr'_t+O((dr'_t/c)^2),
 \qquad\text{so}\qquad \theta_{\mathrm{rpd},1}=\theta_{\mathrm{rpd}}+d\theta_{\mathrm{rpd}},\quad \theta_{\mathrm{rpd},2}=\theta_{\mathrm{rpd}} .
 \tag{9}
 $$
@@ -152,7 +152,7 @@ $$
 \frac{\gamma-1}{v^2}=\frac{\gamma^2}{c^2(\gamma+1)},
 \tag{14}
 $$
-which follows from $v^2/c^2=1-\gamma^{-2}$ and $\gamma^2-1=(\gamma-1)(\gamma+1)$. Substituting (14) into (13) gives the magnitude in (5).
+which follows from $v^{2}=1-\gamma^{-2}$ and $\gamma^2-1=(\gamma-1)(\gamma+1)$. Substituting (14) into (13) gives the magnitude in (5).
 
 *The direction.* In the notation of Problem 1(c), the parent's axis rule for the product $\tilde U_{\mathrm{int}}=\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$ in the order written gives the axis $-\vec u_{\vec u_x\times\vec u_y}$, where $\vec u_x=\vec u_{\vec v+d\vec v}$ and $\vec u_y=-\vec u_v$. Then
 $$
@@ -210,7 +210,7 @@ $$
 $$
 which is the direction of $\vec a\times\vec v=a\,\vec e_y\times v\,\vec e_x=-av\,\vec e_z$. The sign in (16) is therefore not a convention chosen at the end: it is what the parent's own formula produces, once the composition order is the one in (1).
 
-For $v=0.6c$ and $a$ such that $av/c^{2}=|a\times v|/c^{2}=8.11\times10^{-44}$, $\gamma=1.25$, $\gamma^2/(\gamma+1)=0.694444$, and
+For $v=0.6c$ and $a$ such that $av=|a\times v|/c^{2}=8.11\times10^{-44}$, $\gamma=1.25$, $\gamma^2/(\gamma+1)=0.694444$, and
 $$
 \boxed{\;|\vec\omega_T|=0.694444\times8.11\times10^{-44}=5.63\times10^{-44}\;,\qquad \text{direction }-\vec e_z\;}.
 $$
@@ -231,7 +231,7 @@ $$
 \vec\omega_T=-(\gamma-1)\Omega\,\vec e_z .
 \tag{17}
 $$
-**(b)** Show that over one orbit the frame precesses by $\delta\theta=-2\pi(\gamma-1)$, i.e. *retrograde*, and that in the non-relativistic limit the ratio of the Thomas precession to the orbital angular velocity is $-\tfrac12 v^2/c^2$.
+**(b)** Show that over one orbit the frame precesses by $\delta\theta=-2\pi(\gamma-1)$, i.e. *retrograde*, and that in the non-relativistic limit the ratio of the Thomas precession to the orbital angular velocity is $-\tfrac12 v^{2}$.
 
 **(c)** Relate the rate to the factor $\tfrac12$ in the spin–orbit coupling.
 
@@ -241,7 +241,7 @@ $$
 =-\Omega^2 R^2\,\vec\Omega
 =-\Omega v^2\,\vec e_z .
 $$
-Equation (5) gives $\vec\omega_T=\frac{\gamma^2}{\gamma+1}(-\Omega v^2/c^2)\vec e_z$. Using $v^2/c^2=1-\gamma^{-2}$,
+Equation (5) gives $\vec\omega_T=\frac{\gamma^2}{\gamma+1}(-\Omega v^{2})\vec e_z$. Using $v^{2}=1-\gamma^{-2}$,
 $$
 \frac{\gamma^2}{\gamma+1}\left(1-\frac{1}{\gamma^2}\right)
 =\frac{\gamma^2-1}{\gamma+1}=\gamma-1,
@@ -253,9 +253,9 @@ $$
 \boxed{\;\delta\theta=|\vec\omega_T|\,T=(\gamma-1)\,\Omega\,\frac{2\pi}{\Omega}=2\pi(\gamma-1)
 \quad\text{with the sense opposite to }\vec\Omega\;},
 $$
-i.e. $\delta\theta=-2\pi(\gamma-1)$. In the non-relativistic limit $\gamma-1\approx v^2/2c^2$, so $\omega_T/\Omega\approx-\tfrac12 v^2/c^2$: the precession is half the orbital rate, to leading order, and opposite in sense. Formally the factor $\tfrac12$ is the value of $\gamma^2/(\gamma+1)$ at $\gamma=1$, first displayed in (15).
+i.e. $\delta\theta=-2\pi(\gamma-1)$. In the non-relativistic limit $\gamma-1\approx v^2/2c^2$, so $\omega_T/\Omega\approx-\tfrac12 v^{2}$: the precession is half the orbital rate, to leading order, and opposite in sense. Formally the factor $\tfrac12$ is the value of $\gamma^2/(\gamma+1)$ at $\gamma=1$, first displayed in (15).
 
-**(c)** The four-force of the parent article is $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=i\gamma\frac{ϙ}{c}(\vec E\cdot\vec v)e_t+\gamma ϙ(\vec E+\vec v\times\vec B)\in\mathbb{B}_{\Phi}$, and under a magnetic field a spin is torqued at the Larmor rate. The kinematic precession (5) is a separate, purely kinematical contribution, present even with no torque: it is the rotation of the instantaneous rest frame relative to a non-rotating one. In the standard non-relativistic treatment of the spin–orbit coupling, the naive boost of the electron to its instantaneous rest frame gives a rest-frame magnetic field and hence a spin–orbit term twice as large as the observed one; the Thomas precession contributes $-\tfrac12$ of the naive Larmor precession, leaving the observed $\tfrac12$. *Exercise: The Non-Relativistic Limit and the Pauli Equation* records exactly this: the coefficient of the spin–orbit term carries the "Thomas factor of $\tfrac12$", and "a naive Lorentz transformation to the instantaneous rest frame of the electron would give twice this value." The present exercise supplies the kinematics behind that factor: (15) is the leading rate, half of $\vec a\times\vec v/c^2$, and (17) is its exact circular-orbit form.
+**(c)** The four-force of the parent article is $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=i\gamma\frac{ϙ}{c}(\vec E\cdot\vec v)e_t+\gamma ϙ(\vec E+\vec v\times\vec B)\in\mathbb{B}_{\Phi}$, and under a magnetic field a spin is torqued at the Larmor rate. The kinematic precession (5) is a separate, purely kinematical contribution, present even with no torque: it is the rotation of the instantaneous rest frame relative to a non-rotating one. In the standard non-relativistic treatment of the spin–orbit coupling, the naive boost of the electron to its instantaneous rest frame gives a rest-frame magnetic field and hence a spin–orbit term twice as large as the observed one; the Thomas precession contributes $-\tfrac12$ of the naive Larmor precession, leaving the observed $\tfrac12$. *Exercise: The Non-Relativistic Limit and the Pauli Equation* records exactly this: the coefficient of the spin–orbit term carries the "Thomas factor of $\tfrac12$", and "a naive Lorentz transformation to the instantaneous rest frame of the electron would give twice this value." The present exercise supplies the kinematics behind that factor: (15) is the leading rate, half of $\vec a\times\vec v$, and (17) is its exact circular-orbit form.
 
 ## Problem 5: What the Parents Supply, and Where the Gap Is
 
@@ -304,8 +304,8 @@ along $\vec a\times\vec v$, and the non-relativistic limit $\vec\omega_T\approx\
 | $\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ |
 | $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p$ | Four-momentum |
 | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau$ | Four-force, in $\mathbb{B}_{\Phi}$ |
-| $\gamma=(1-\vec v^2/c^2)^{-1/2}$ | Lorentz factor |
-| $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=v/c$ | Rapidity; $v=\lvert\vec v\rvert$, $\vec u_v=\vec v/v$ |
+| $\gamma=(1-\vec v^{2})^{-1/2}$ | Lorentz factor |
+| $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=v$ | Rapidity; $v=\lvert\vec v\rvert$, $\vec u_v=\vec v/v$ |
 | $\tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_v$ | Lab-to-rest boost rotor, Hermitian, in $\mathbb{B}_{\Psi}$ |
 | $\vec a=c\,d\vec v/dr'_t$, $\vec a_\perp$ | Lab acceleration; its part perpendicular to $\vec v$ |
 | $\tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\tilde U_{\vec v}^{-1}$ | Rotor between neighbouring rest frames |

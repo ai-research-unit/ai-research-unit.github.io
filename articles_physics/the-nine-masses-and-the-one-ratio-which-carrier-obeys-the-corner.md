@@ -5,24 +5,24 @@
 
 ## Introduction
 
-**The question.** The non-relativistic corner's coordinate is $v/c$, and $v$ is not a parameter. Which of the
+**The question.** The non-relativistic corner's coordinate is $v$, and $v$ is not a parameter. Which of the
 layer's carriers can obey the corner, and does the answer belong to the carrier or to the process that puts it in
 motion?
 
-**The claim.** At a fixed kinetic energy, $v/c\propto1/\sqrt m$: $1$ eV gives $2.0\times10^{-3}$ for the electron and
+**The claim.** At a fixed kinetic energy, $v\propto1/\sqrt m$: $1$ eV gives $2.0\times10^{-3}$ for the electron and
 $3.4\times10^{-6}$ for the top, a factor $582$. The corner's availability is a property of the process and not of
 the carrier, and the free layer is the only place this can be said without a binding energy setting $v$.
 
 **The answer.**
 
 $$
-\boxed{\;\frac{v}{c}=\sqrt{\frac{2T}{mc^{2}}}\ \text{at fixed}\ T
+\boxed{\;v=\sqrt{\frac{2T}{mc^{2}}}\ \text{at fixed}\ T
 \quad\Longrightarrow\quad
-\frac{(v/c)_e}{(v/c)_t}=\sqrt{\frac{m_t}{m_e}}=582
+\frac{(v)_e}{(v)_t}=\sqrt{\frac{m_t}{m_e}}=582
 \quad\text{at}\ T=1\ \mathrm{eV}.\;}
 $$
 
-**The four parts.** (1) The corner is $v/c\to0$; the coordinate is the carrier's speed, and the speed is set by the
+**The four parts.** (1) The corner is $v\to0$; the coordinate is the carrier's speed, and the speed is set by the
 process. (2) The term it deletes is the tower above $p^{2}/2m$, whose first member is $p^{4}/8m^{3}$. (3) The number
 it prints is the pair $2.0\times10^{-3}$ and $3.4\times10^{-6}$ and their ratio $582$. (4) What it refuses is a
 carrier-independent expansion parameter: the same carrier obeys the corner in one process and not in another.
@@ -38,12 +38,12 @@ The applications are the table, and the table is the article.
 **At fixed kinetic energy.** For $T\ll mc^{2}$,
 
 $$
-\frac{v}{c}=\sqrt{\frac{2T}{mc^{2}}},
+v=\sqrt{\frac{2T}{mc^{2}}},
 $$
 
 so the speed falls as the inverse square root of the mass. At $T=1$ eV:
 
-| carrier | $mc^{2}$ | $v/c$ | $v^{2}/4$ |
+| carrier | $mc^{2}$ | $v$ | $v^{2}/4$ |
 |---|---|---|---|
 | $u$ | $2.16$ MeV | $9.62\times10^{-4}$ | $2.3\times10^{-7}$ |
 | $d$ | $4.67$ MeV | $6.54\times10^{-4}$ | $1.1\times10^{-7}$ |
@@ -55,7 +55,7 @@ so the speed falls as the inverse square root of the mass. At $T=1$ eV:
 | $\tau$ | $1.777$ GeV | $3.35\times10^{-5}$ | $2.8\times10^{-10}$ |
 | $t$ | $172.8$ GeV | $3.40\times10^{-6}$ | $2.9\times10^{-12}$ |
 
-The spread is five orders of magnitude in $v/c$ and eleven in $v^{2}/4$, from the lightest to the heaviest.
+The spread is five orders of magnitude in $v$ and eleven in $v^{2}/4$, from the lightest to the heaviest.
 
 **The ratio.** The largest and smallest entries differ by
 
@@ -66,7 +66,7 @@ $$
 The ratio is a square root of a mass ratio, and the mass ratio is $3.38\times10^{5}$ — one of the few numbers the
 layer computes from two of its ten parameters without a knob.
 
-**The neutrino.** A massless carrier has $v/c=1$ at every energy. The corner is not merely inaccurate for it; it is
+**The neutrino.** A massless carrier has $v=1$ at every energy. The corner is not merely inaccurate for it; it is
 unavailable, because there is no frame in which a massless carrier is slow. The three neutrinos are the layer's only
 carriers for which the coordinate never leaves its endpoint.
 
@@ -85,13 +85,13 @@ process's.
 **At fixed momentum.** For $p\ll mc$,
 
 $$
-\frac{v}{c}=\frac{p}{mc},
+v=\frac{p}{mc},
 $$
 
 so the speed falls with the first power of the mass, and the electron-to-top ratio becomes $m_t/m_e=3.38\times10^{5}$
 instead of $582$. The same pair of carriers, a different process, a different ratio.
 
-**At fixed temperature.** A thermal carrier has $v/c\sim\sqrt{3k_BT/(mc^{2})}$, the same square-root law as fixed
+**At fixed temperature.** A thermal carrier has $v\sim\sqrt{3k_BT/(mc^{2})}$, the same square-root law as fixed
 energy with $T$ replaced by $\tfrac32k_BT$. The bath is the process.
 
 **Why the choice matters.** The corner's coordinate is the solution's, and a solution is specified by the process:
@@ -116,10 +116,10 @@ so the mass term cannot be written, and the corner's coordinate is stuck at one.
 twelve for this reason, and the corner's domain is nine carriers and not twelve.
 
 **The colour multiplicity.** A quark field has three colours, and the multiplicity triples the number of copies and
-not the mass. The corner is obeyed by each copy with the same $v/c$, so colour multiplies the count of carriers and
+not the mass. The corner is obeyed by each copy with the same $v$, so colour multiplies the count of carriers and
 not the ratio.
 
-**The scalar.** The Higgs field's mass $m_h=125.25$ GeV would give $v/c=4.0\times10^{-6}$ at $1$ eV, but the
+**The scalar.** The Higgs field's mass $m_h=125.25$ GeV would give $v=4.0\times10^{-6}$ at $1$ eV, but the
 scalar's non-relativistic limit has no spin structure, so the corner's content for it is the kinetic tower alone.
 The article lists it for completeness and not as one of the nine.
 
@@ -128,10 +128,10 @@ The article lists it for completeness and not as one of the nine.
 The corner's particular cases are the limits of its coordinate, and they are where the carrier dependence becomes
 visible.
 
-**The massless case.** $m\to0$ at fixed $T$ sends $v/c\to1$. The corner's domain loses the carrier. The three
+**The massless case.** $m\to0$ at fixed $T$ sends $v\to1$. The corner's domain loses the carrier. The three
 neutrinos and the nine massless vectors are the cases.
 
-**The heavy case.** $m\to\infty$ at fixed $T$ sends $v/c\to0$. The corner becomes exact, and its first correction
+**The heavy case.** $m\to\infty$ at fixed $T$ sends $v\to0$. The corner becomes exact, and its first correction
 $v^{2}/4$ becomes negligible. The top at $1$ eV is the layer's best non-relativistic carrier, and it is also the one
 whose lifetime is shortest — a fact the free layer cannot see, because there is no decay.
 
@@ -145,14 +145,14 @@ cleanly: there is nothing else to set it.
 
 ## The Force on a Trajectory from the Guidance Equation
 
-The corner's coordinate is $v/c$, and the guidance equation is where $v$ comes from, so the article's ratio is a
+The corner's coordinate is $v$, and the guidance equation is where $v$ comes from, so the article's ratio is a
 statement about trajectories and not about fields.
 
 **The velocity.** For a plane wave the guidance velocity is $\mathbf v=\mathbf p/m$, so at fixed kinetic energy
 $T$,
 
 $$
-\frac{v}{c}=\sqrt{\frac{2T}{mc^{2}}}\ \propto\ m^{-1/2},
+v=\sqrt{\frac{2T}{mc^{2}}}\ \propto\ m^{-1/2},
 $$
 
 and the inverse square root is the whole of the ratio's origin. Two carriers at the same $T$ differ in $v$ by the
@@ -170,7 +170,7 @@ dilation. A clock carried along the trajectory runs slow by exactly twice the am
 the cleanest statement of the corner's size that the layer admits: it is a fraction of an effect the trajectory
 already has.
 
-**The fixed-momentum case.** At fixed momentum the relation is $v/c=p/(mc)$, linear in $1/m$, and the ratio between
+**The fixed-momentum case.** At fixed momentum the relation is $v=p/(mc)$, linear in $1/m$, and the ratio between
 the electron and the top becomes the mass ratio itself. So the same pair of carriers gives $582$ or
 $3.4\times10^{5}$ depending on which quantity is held fixed. The corner's availability is a property of the
 *process*: "at $1$ eV" and "at $1$ eV$/c$" are different preparations, and they give different answers.
@@ -185,12 +185,12 @@ roster is only the menu from which a preparation is chosen.
 
 ## Checks
 
-1. The formula. $v/c=\sqrt{2T/(mc^{2})}$ at fixed $T$, so $v/c\propto m^{-1/2}$.
+1. The formula. $v=\sqrt{2T/(mc^{2})}$ at fixed $T$, so $v\propto m^{-1/2}$.
 2. The electron. $\sqrt{2(1)/(0.511\times10^{6})}=1.98\times10^{-3}$.
 3. The top. $\sqrt{2(1)/(172.8\times10^{9})}=3.40\times10^{-6}$.
 4. The ratio. $1.98\times10^{-3}/3.40\times10^{-6}=582$, and $582^{2}=3.39\times10^{5}\approx m_t/m_e$.
-5. The neutrino. $m=0$ gives $v/c=1$ for every $T$; the corner is unavailable, not merely inaccurate.
-6. The fixed-momentum case. $v/c=pc/(mc^{2})$ at $pc=1$ eV gives $1.96\times10^{-6}$ for the electron and
+5. The neutrino. $m=0$ gives $v=1$ for every $T$; the corner is unavailable, not merely inaccurate.
+6. The fixed-momentum case. $v=pc/(mc^{2})$ at $pc=1$ eV gives $1.96\times10^{-6}$ for the electron and
    $5.8\times10^{-12}$ for the top, a ratio $3.38\times10^{5}$ — the mass ratio, as it must be.
 
 ## Summary
@@ -202,7 +202,7 @@ The scaling law depends on what the process holds fixed, and the layer supplies 
 availability belongs to the process and not to the carrier, and the free layer is the only place the statement can be
 made without a binding energy setting the speed.
 
-The three neutrinos are the exception that proves the rule: massless, they sit at $v/c=1$ and never obey the corner
+The three neutrinos are the exception that proves the rule: massless, they sit at $v=1$ and never obey the corner
 at all.
 
 ## Summary of Notation
@@ -210,13 +210,13 @@ at all.
 | symbol | meaning |
 |---|---|
 | $T$ | the kinetic energy held fixed |
-| $v/c$ | the corner's coordinate |
+| $v$ | the corner's coordinate |
 | $m_f$ | one of the nine charged-fermion masses |
 | $582$ | $\sqrt{m_t/m_e}$, the electron-to-top ratio at $1$ eV |
 | $3.38\times10^{5}$ | $m_t/m_e$, the same ratio at fixed momentum |
 | $m_h$ | the scalar mass, outside the nine |
 | $T$ | the kinetic energy, the process's input |
-| $\gamma$ | the Lorentz factor, $1/\sqrt{1-v^{2}/c^{2}}$ |
+| $\gamma$ | the Lorentz factor, $1/\sqrt{1-v^{2}}$ |
 | $582$ | $\sqrt{m_t/m_e}$, the ratio at fixed $T$ |
 
 ## Further Reading

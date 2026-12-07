@@ -31,7 +31,7 @@ E_1 = \gamma_1 m_1 c^2,
 \vec p_1 = \gamma_1 m_1 \vec v_1,
 $$
 
-with $\gamma_1 = (1 - \vec v_1^2/c^2)^{-1/2}$. The second body is described identically with label $2$. Since the scalar part is imaginary and the vector part is real, both $\tilde{P}_{\Phi,1}$ and $\tilde{P}_{\Phi,2}$ lie in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, as required of every four-momentum.
+with $\gamma_1 = (1 - \vec v_1^{2})^{-1/2}$. The second body is described identically with label $2$. Since the scalar part is imaginary and the vector part is real, both $\tilde{P}_{\Phi,1}$ and $\tilde{P}_{\Phi,2}$ lie in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, as required of every four-momentum.
 
 Each four-momentum satisfies the **mass-shell relation**
 
@@ -81,7 +81,7 @@ $$
 which is the Minkowski inner product of the two four-momenta in the $i r'_t$ convention, with real time components $E_a/c$. In particular, for the four-velocities,
 
 $$
-\frac{\langle \tilde{V}_{\Phi,1}, \tilde{V}_{\Phi,2}\rangle}{c^2} = -\gamma_1\gamma_2\left(1 - \frac{\vec v_1\cdot\vec v_2}{c^2}\right).
+\frac{\langle \tilde{V}_{\Phi,1}, \tilde{V}_{\Phi,2}\rangle}{c^2} = -\gamma_1\gamma_2\left(1 - \vec v_1\cdot\vec v_2\right).
 $$
 
 The pairing is invariant under rotor conjugation. Indeed $\langle\tilde Q,\tilde Q\rangle_{\natural}$ is invariant, and $\langle\cdot,\cdot\rangle$ is the polarization of $\langle\cdot,\cdot\rangle_{\natural}$; since rotor conjugation is linear on $\mathbb{B}_{\Phi}$, the invariance of the quadratic form implies the invariance of its polarization.
@@ -252,7 +252,7 @@ $$
 where $\vec v_{\rm rel}$ is the velocity of body 2 in the rest frame of body 1 and
 
 $$
-\gamma_{\rm rel} = \frac{1}{\sqrt{1 - v_{\rm rel}^2/c^2}}
+\gamma_{\rm rel} = \frac{1}{\sqrt{1 - v_{\rm rel}^{2}}}
 $$
 
 is the corresponding Lorentz factor. The four-vector lies in $\mathbb{B}_{\Phi}$ with $\langle\tilde{V}_{\Phi,2|1}\rangle_{\natural} = -c^2$, hence is timelike.
@@ -261,13 +261,13 @@ Because the pairing is invariant under rotor conjugation, the relative Lorentz f
 
 $$
 \gamma_{\rm rel} = -\frac{\langle \tilde{V}_{\Phi,1}, \tilde{V}_{\Phi,2}\rangle}{c^2}
-= \gamma_1\gamma_2\left(1 - \frac{\vec v_1\cdot\vec v_2}{c^2}\right).
+= \gamma_1\gamma_2\left(1 - \vec v_1\cdot\vec v_2\right).
 $$
 
 This quantity is $\ge 1$, since it is a Lorentz factor, and it equals $1$ exactly when $\vec v_1 = \vec v_2$. Introducing the **relative rapidity** $\theta_{\mathrm{rpd},\rm rel}$ by $\cosh\theta_{\mathrm{rpd},\rm rel} = \gamma_{\rm rel}$, the relative speed is $v_{\rm rel} = c\tanh\theta_{\mathrm{rpd},\rm rel}$. In terms of the two velocities in an arbitrary frame,
 
 $$
-v_{\rm rel} = \frac{\sqrt{\left|\vec v_1-\vec v_2\right|^2 - \frac{1}{c^2}\left|\vec v_1\times\vec v_2\right|^2}}{1 - \vec v_1\cdot\vec v_2/c^2},
+v_{\rm rel} = \frac{\sqrt{\left|\vec v_1-\vec v_2\right|^2 - \frac{1}{c^2}\left|\vec v_1\times\vec v_2\right|^2}}{1 - \vec v_1\cdot\vec v_2},
 $$
 
 which reduces to the Galilean $|\vec v_2-\vec v_1|$ when both speeds are small compared with $c$. The rapidities compose additively along the common axis of relative motion:

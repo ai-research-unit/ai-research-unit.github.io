@@ -46,7 +46,7 @@ one of them is a limit.
 
 ### 6. The structural statement
 
-The layer has four coordinates — $\hbar$, $v/c$, $\varepsilon$, $1/N$ — and one premise. The premise is the corner
+The layer has four coordinates — $\hbar$, $v$, $\varepsilon$, $1/N$ — and one premise. The premise is the corner
 the other categories take as a limit, and a premise prints no number.
 
 ### 7. The cases are the four leaves, taken one at a time

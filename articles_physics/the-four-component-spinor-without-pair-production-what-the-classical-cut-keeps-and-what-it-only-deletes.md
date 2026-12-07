@@ -59,7 +59,7 @@ Hamiltonian between two states of the quantised field. With no quantisation ther
 between, and with no loop there is no amplitude. The deletion is therefore of the *rate*, not of the solutions:
 the negative-energy mode is still a mode of the same classical equation.
 
-**The two deletions are not the same operation.** Corner 2's $v/c\to0$ removes the lower two components by the
+**The two deletions are not the same operation.** Corner 2's $v\to0$ removes the lower two components by the
 Foldy–Wouthuysen transformation, and with them the negative-energy branch as a dynamical object. Corner 1's
 $\varepsilon_{\mathrm{cls}}\to0$ leaves the branch in place and removes the transition. A reader who conflates the two will think the
 classical spinor is two-component, which it is not.
@@ -142,7 +142,7 @@ statement: the corner has the kinematics of the Klein step and not the dynamics 
 corner needs is a link of this density, and none is added.
 
 **The reduction the corner does not perform.** Corner 2 writes the spinor as two components and eliminates the small
-one through the field equation. That elimination is a truncation in $v/c$, and it removes the negative-energy
+one through the field equation. That elimination is a truncation in $v$, and it removes the negative-energy
 solutions as a by-product. The classical corner performs no elimination, which is why the two corners are siblings
 and not a chain: one cannot be reached from the other by taking a limit at fixed field content, because the field
 content itself differs.

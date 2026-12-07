@@ -43,7 +43,7 @@ $a_e$ is measured to a few parts in $10^{10}$ and isolates $c_F$ in a Penning tr
 
 ### 5. The remainder is one number for all four
 
-The truncation at $1/m^{3}$ leaves $(v/c)^{2}\sim(Z\alpha)^{2}=5.3\times10^{-5}$ relative to the leading binding. No coefficient is known better than that, because the corner's error is the expansion's and not any single entry's. Improving one coefficient without improving the order is not a possible move inside the corner.
+The truncation at $1/m^{3}$ leaves $(v)^{2}\sim(Z\alpha)^{2}=5.3\times10^{-5}$ relative to the leading binding. No coefficient is known better than that, because the corner's error is the expansion's and not any single entry's. Improving one coefficient without improving the order is not a possible move inside the corner.
 
 ### 6. What each coefficient does to a solution
 

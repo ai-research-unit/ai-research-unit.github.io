@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** The parent counts 46 of 62 real components massless and refuses $v/c\to0$ on that count. The case
+**The question.** The parent counts 46 of 62 real components massless and refuses $v\to0$ on that count. The case
 deletes one scalar mass. How many components are massless now, and what happens to the refusal?
 
 **The answer.**
@@ -171,7 +171,7 @@ the bath.
 about a population, and the two must not be conflated.
 
 **The limit elsewhere.** Below $M_{\mathrm{VR}}$ the neighbouring category has massive fermions and a condensate, and
-$v/c\to0$ is a limit of that theory. The refusal is a statement about this phase's content and not about the corpus.
+$v\to0$ is a limit of that theory. The refusal is a statement about this phase's content and not about the corpus.
 
 **The fluid description.** A radiation fluid is a perfectly good fluid. Nothing in the article says the phase has no
 hydrodynamics; it says the hydrodynamics is relativistic, with $w=1/3$ and a sound speed of $1/\sqrt3$.
@@ -197,7 +197,7 @@ carrier in view without letting a single Boltzmann-suppressed component stand in
 
 ## Further Reading
 
-- [Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The parent's count and its three refusals.
+- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The parent's count and its three refusals.
 - [The Thermodynamics of the Massless-Traceless Case](the-thermodynamics-of-the-massless-traceless-case.html). The species table, $g_{*}=60$ and the two baths.
 - [The Screening Length Without the Regime](the-screening-length-without-the-regime.html). The other corner whose selector vanishes.
 - [The Solutions of the Massless-Traceless Case](the-solutions-of-the-massless-traceless-case.html). Fifteen at $k^{2}=0$ and one at $k^{2}+4\mu_{s}=0$.

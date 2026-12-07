@@ -49,7 +49,7 @@ $$
 where
 
 $$
-\gamma = \frac{1}{\sqrt{1 - \vec v^2/c^2}}
+\gamma = \frac{1}{\sqrt{1 - \vec v^{2}}}
 $$
 
 is the Lorentz factor. The scalar part is purely imaginary and the vector part is real, so $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, like the four-velocity $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ and the four-momentum $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$. Writing $\vec f = ϙ(\vec E + \vec v\times\vec B)$ for the (relativistic) three-force and $P_{\text{mech}} = \vec f\cdot\vec v = ϙ\,\vec E\cdot\vec v$ for the mechanical power, the component form reads
@@ -473,9 +473,9 @@ For a pure boost with velocity $\vec v_b$ — a frame boost, distinct from the p
 $$
 \tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u,
 \qquad
-\tanh\theta_{\mathrm{rpd}} = \frac{v_b}{c},
+\tanh\theta_{\mathrm{rpd}} = v_b,
 \qquad
-\gamma_b = \cosh\theta_{\mathrm{rpd}} = \frac{1}{\sqrt{1 - \vec v_b^2/c^2}},
+\gamma_b = \cosh\theta_{\mathrm{rpd}} = \frac{1}{\sqrt{1 - \vec v_b^{2}}},
 $$
 
 an element of $\mathbb{B}_{\Psi}$ (Hermitian, unit norm). The rotor conjugation then reproduces the standard component transformation
@@ -664,8 +664,8 @@ At the level of densities the companion programme replaces the per-particle forc
 | $ϙ$ | Particle charge |
 | $\vec v$ | Particle three-velocity |
 | $\vec v_b$ | Frame (boost) three-velocity |
-| $\gamma = 1/\sqrt{1-\vec v^2/c^2}$ | Lorentz factor of the particle |
-| $\gamma_b = 1/\sqrt{1-\vec v_b^2/c^2}$ | Lorentz factor of the boost |
+| $\gamma = 1/\sqrt{1-\vec v^{2}}$ | Lorentz factor of the particle |
+| $\gamma_b = 1/\sqrt{1-\vec v_b^{2}}$ | Lorentz factor of the boost |
 | $\tau$ | Proper time |
 | $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | Four-velocity biquaternion |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ | Four-momentum biquaternion |

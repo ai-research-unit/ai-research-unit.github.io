@@ -60,8 +60,8 @@ version of an interacting theory; several of the theory's instruments have nothi
 | # | Standard Model corner | coordinate | verdict here | why |
 |---|---|---|---|---|
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | **survives, with a remainder that is a constant** | there is no diagram to draw, so the only $\hbar$-dependent piece is the Gaussian determinant; it shifts no row, and every quantity built from the rows is exact |
-| 2 | non-relativistic limit | $v/c\to0$ | **survives, and cannot print a value** | the free reduction gives $m+p^2/2m-p^4/8m^3$; the Darwin, spin–orbit and magnetic terms all vanish with the field, and the remainder $v^2/4$ has no theory-side coefficient |
-| 3 | classical non-relativistic | $h/2\pi$ then $v/c$ | **dies** | the $\tfrac12$ is Thomas precession, and precession needs an acceleration; with no force the two limits commute and the composite is their intersection |
+| 2 | non-relativistic limit | $v\to0$ | **survives, and cannot print a value** | the free reduction gives $m+p^2/2m-p^4/8m^3$; the Darwin, spin–orbit and magnetic terms all vanish with the field, and the remainder $v^2/4$ has no theory-side coefficient |
+| 3 | classical non-relativistic | $h/2\pi$ then $v$ | **dies** | the $\tfrac12$ is Thomas precession, and precession needs an acceleration; with no force the two limits commute and the composite is their intersection |
 | 4 | short-wavelength limit | $\varepsilon_{\mathrm{ad}}\to0$ | **survives on sixteen of twenty-five carriers** | a ratio needs a theory-side length, and the nine massless vectors have none; on the massive ones the corner is the ray limit, exact for a plane wave |
 | 5 | decoupling limit | $p/\Lambda\to0$ | **becomes the origin** | the layer has no tower and no running, so the cut is its definition rather than a limit taken inside it |
 | 6 | mean-field limit | $1/N\to0$ | **survives, degenerately** | the constraint $g^2N$ fixed cannot be imposed at $g=0$; what the corner still deletes is the quantum potential, and that is all it deletes |
@@ -74,8 +74,8 @@ its strong-coupling corner was empty above $M_{\mathrm{VR}}$ and full in the str
 empty but written with a denominator of zero.
 
 **Why the composite dies, exactly.** The Standard Model's argument for seven corners from six coordinates is that
-$\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$ gives a spin–orbit coefficient of $\tfrac12$ while the reverse order gives $1$, and no higher
-order restores the missing factor because a Galilean boost is exact at every order in $v/c$. The factor of $\tfrac12$
+$\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$ gives a spin–orbit coefficient of $\tfrac12$ while the reverse order gives $1$, and no higher
+order restores the missing factor because a Galilean boost is exact at every order in $v$. The factor of $\tfrac12$
 is Thomas precession, and Thomas precession is what a spin does when its frame is accelerated. In this layer nothing
 is accelerated: the world lines are straight. The two limits therefore commute, the composite is the intersection of
 two corners and not a third object, and the arithmetic of the layer is four corners on four coordinates.
@@ -115,7 +115,7 @@ fails for a sharper reason than in the Standard Model.
 | # | coordinate | small when | what goes with it | the layer's value |
 |---|---|---|---|---|
 | 1 | $\varepsilon_{\mathrm{cls}}$ | one history replaces a superposition | the Fock structure; nothing in the density | no value: the remainder is a constant |
-| 2 | $v/c$ | the carrier is slow | pairs, the small component, the kinetic tower above $p^2/2m$ | the formula $v^2/4$; no theory-side value |
+| 2 | $v$ | the carrier is slow | pairs, the small component, the kinetic tower above $p^2/2m$ | the formula $v^2/4$; no theory-side value |
 | 3 | $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)$ | the wavelength is short against the envelope | interference between separated paths | $6.1\times10^{-12}$ for the electron at $L=1$ cm |
 | 4 | $1/N$ | the count is large | the quantum potential, and nothing else | $1/N=0.333$, a counting |
 
@@ -124,7 +124,7 @@ fails for a sharper reason than in the Standard Model.
 | # | corner | what it prints | the kind of number |
 |---|---|---|---|
 | 1 | $\varepsilon_{\mathrm{cls}}\to0$ | $0$ | an exact zero: the remainder is a constant |
-| 2 | $v/c\to0$ | $v^2/4$ | a formula with no coefficient |
+| 2 | $v\to0$ | $v^2/4$ | a formula with no coefficient |
 | 3 | $\varepsilon_{\mathrm{ad}}\to0$ | $6.1\times10^{-12}$ | a bar that carries the length $L$ |
 | 4 | $1/N\to0$ | $0.333$ | a counting |
 
@@ -185,7 +185,7 @@ the Casimir difference are *The Free Regulator*; the four quantisations are *The
 four here are what none of those asks: where the corner's remainder sits in a budget, why the density is silent
 about the constant, why the fermions stay Grassmann, and what the promotion's object becomes on the other side.
 
-## 7. Corner 2: the non-relativistic corner, $v/c\to0$ — five articles
+## 7. Corner 2: the non-relativistic corner, $v\to0$ — five articles
 
 The corner is the strongest in the layer and the poorest in numbers: it has a clean reduction, an exact statement
 about spin, and no coefficient to attach to any of it.
@@ -195,8 +195,8 @@ about spin, and no coefficient to attach to any of it.
 | The Solutions | *Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not* | `foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not` | the free reduction keeps the mass, the kinetic term and the two relativistic corrections $p^4/8m^3$ and $p^6/16m^5$, while the Darwin term, the spin–orbit term and the magnetic-moment term all carry $\mathbf E$ or $\mathbf B$ and vanish identically: the corner keeps the kinetic tower and loses every term through which the reduction would touch the spin |
 | The Force on a Trajectory from the Guidance Equation | *The Spin That Does Not Precess: BMT With No Field* | `the-spin-that-does-not-precess-bmt-with-no-field` | the BMT equation reduces to $dS/d\tau=0$ when the field strength vanishes, so the corner's spin content is one constant vector along the trajectory: helicity is conserved exactly and the precession that the guidance equation's slot is named for has nothing to act on |
 | The Density and the Action from the Force | *The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else* | `the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else` | the relative size of the first deleted term is $p^2/4m^2\approx v^2/4$, a formula in the coordinate with no coefficient from the layer: QED's version printed $(Z\alpha)^2$ because a Coulomb problem supplied $Z$, and here the theory supplies only $c$, which sits in the arena and in none of the ten parameters — so the corner cannot print a value: it is the first corner in the corpus whose budget is empty for want of a quantity rather than for want of a symbol |
-| Fields, Representations and Admissible Terms | *The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field* | `the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field` | $v/c\to0$ of the free Dirac equation gives a four-component equation first order in space and time, and the two-component Schrödinger equation requires the further elimination of the small component: the corner's own content is that the non-relativistic limit of a spin-$\tfrac12$ carrier is not the Schrödinger equation, and the difference is a factor of two in the component count |
-| The Applications | *The Nine Masses and the One Ratio: Which Carrier Obeys the Corner* | `the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner` | at a fixed kinetic energy $v/c\propto 1/\sqrt m$, so $1$ eV gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$: the corner's availability is a property of the process and not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$ |
+| Fields, Representations and Admissible Terms | *The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field* | `the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field` | $v\to0$ of the free Dirac equation gives a four-component equation first order in space and time, and the two-component Schrödinger equation requires the further elimination of the small component: the corner's own content is that the non-relativistic limit of a spin-$\tfrac12$ carrier is not the Schrödinger equation, and the difference is a factor of two in the component count |
+| The Applications | *The Nine Masses and the One Ratio: Which Carrier Obeys the Corner* | `the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner` | at a fixed kinetic energy $v\propto 1/\sqrt m$, so $1$ eV gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$: the corner's availability is a property of the process and not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$ |
 
 **What this corner no longer needs.** The free Dirac solutions and the plane-wave basis are *The Solutions* slot of
 the category; the helicity arithmetic is *Helicity in Biquaternionic Form*; the massless limit is *Conformal
@@ -287,10 +287,10 @@ coefficients would be constants rather than running quantities.
 | # | corner | coordinate | endpoint | deleted or corrected | the number | articles |
 |---|---|---|---|---|---|---|
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}$ | 0 | the Fock structure; nothing in the density | $0$, exact | 4 |
-| 2 | non-relativistic | $v/c$ | 0 | pairs, the small component, $p^4/8m^3$ and above | $v^2/4$, no value | 5 |
+| 2 | non-relativistic | $v$ | 0 | pairs, the small component, $p^4/8m^3$ and above | $v^2/4$, no value | 5 |
 | 3 | short wavelength | $\varepsilon_{\mathrm{ad}}$ | 0 | interference; the diffraction of a packet | $6.1\times10^{-12}$ at $1$ cm | 4 |
 | 4 | mean-field | $1/N$ | 0 | the quantum potential | $0.333$, a counting | 4 |
-| — | the composite | $h/2\pi$ then $v/c$ | does not exist | — | — | 2 |
+| — | the composite | $h/2\pi$ then $v$ | does not exist | — | — | 2 |
 | — | the cut | $p/\Lambda$ | is the premise | — | — | 2 |
 | — | the strong coupling | $1/\alpha$ | is undefined | — | — | 1 |
 

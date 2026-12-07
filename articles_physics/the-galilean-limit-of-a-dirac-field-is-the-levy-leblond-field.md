@@ -6,7 +6,7 @@
 ## Introduction
 
 **The question.** The non-relativistic limit of the Dirac equation is usually said to be the Schrödinger equation.
-The saying is wrong in a way that matters: $v/c\to0$ of the free Dirac equation gives a **four-component** equation
+The saying is wrong in a way that matters: $v\to0$ of the free Dirac equation gives a **four-component** equation
 first order in space and in time, and the two-component Schrödinger equation needs the small component eliminated
 first. What is the object the corner actually produces?
 
@@ -18,12 +18,12 @@ factor of two in the component count.
 **The answer.**
 
 $$
-\boxed{\;\text{Dirac}:4\ \text{components}\ \xrightarrow{\ v/c\to0\ }\
+\boxed{\;\text{Dirac}:4\ \text{components}\ \xrightarrow{\ v\to0\ }\
 \text{Lévy–Leblond}:4\ \text{components}\ \xrightarrow{\ \text{eliminate}\ \chi\ }\
 \text{Schrödinger}:2\ \text{components}.\;}
 $$
 
-**The four parts.** (1) The corner is $v/c\to0$; the coordinate is the carrier's speed. (2) The term it exploits is
+**The four parts.** (1) The corner is $v\to0$; the coordinate is the carrier's speed. (2) The term it exploits is
 the small component of the Dirac spinor, which stops being dynamical and becomes the algebraic image of the large
 one; the term it deletes is the antiparticle's kinetic structure above the rest energy. (3) The number it prints is a
 counting: four components in, four out, two after the elimination, so the factor is $2$. (4) What it refuses is the
@@ -49,7 +49,7 @@ statement about the algebra, not about the physics.
 **Why the count does not drop.** A limit of an equation cannot change the dimension of the space the equation acts
 on unless the limit is singular. Here it is not: the four components survive, one of them becomes algebraic, and the
 equation stays first order. The reduction to two components is a further step — the elimination of the algebraic
-component — and the step is not part of $v/c\to0$.
+component — and the step is not part of $v\to0$.
 
 **The factor of two.** The eliminated pair is the small component. In the Dirac theory it is the antiparticle's
 large component; in the Galilean theory it is an auxiliary field with no dynamics. Either way it is two components,
@@ -60,7 +60,7 @@ and the factor between the corner's output and Schrödinger's input is exactly t
 The solutions show the algebra at work, and the dispersion is the cleanest place to see it.
 
 **The plane waves.** Write the Dirac spinor as $\psi=e^{-imc^{2}t/\hbar}(\varphi,\chi)$ and insert it into the free
-equation. The time derivative of $\chi$ is of order $v^{2}/c^{2}$ relative to the mass term, so at leading order
+equation. The time derivative of $\chi$ is of order $v^{2}$ relative to the mass term, so at leading order
 
 $$
 \chi=\frac{\boldsymbol\sigma\cdot\mathbf p}{2m}\varphi ,
@@ -114,9 +114,9 @@ phase removed and the $1/c$ terms kept to leading order, becomes the Lévy–Leb
 coefficient of the constraint, not as a term of the dispersion; the dispersion is $p^{2}/2m$ and the mass is what
 multiplies it.
 
-**What is deleted.** The terms of order $v^{2}/c^{2}$ in the Lagrangian: the relativistic corrections, the
+**What is deleted.** The terms of order $v^{2}$ in the Lagrangian: the relativistic corrections, the
 antiparticle's kinetic structure, and every term that would need a field. The deletion is not a truncation with a
-priced error, because the limit is exact at leading order in $v/c$; it is the definition of the corner's object.
+priced error, because the limit is exact at leading order in $v$; it is the definition of the corner's object.
 
 **The comparison with Klein–Gordon.** The scalar's non-relativistic limit is one component, because the
 Klein–Gordon equation is second order and its limit is the Schrödinger equation directly. The spin-$\tfrac12$

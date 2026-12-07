@@ -63,7 +63,7 @@ The boost is therefore reproduced by $\tilde U^{-1}\tilde F\tilde U$, while the 
 
 ### 2. [The Eigenspinor](../articles_physics/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html), line 77
 
-**The four-momentum and the four-velocity.** For this boost the rotor is Hermitian, $\tilde U^{*} = \tilde U$, and of unit biquaternion norm, $\langle\tilde U\rangle_{\natural} = 1$, so $\tilde U\tilde U^{*} = \tilde U^2 = \gamma(e_t - i\beta\vec u)$ with $\beta = v/c$. Hence
+**The four-momentum and the four-velocity.** For this boost the rotor is Hermitian, $\tilde U^{*} = \tilde U$, and of unit biquaternion norm, $\langle\tilde U\rangle_{\natural} = 1$, so $\tilde U\tilde U^{*} = \tilde U^2 = \gamma(e_t - i\beta\vec u)$ with $\beta = v$. Hence
 
 $$
 \tilde{P} = imc\,\tilde U^2 = i\gamma mc\,(e_t - i\beta\vec u) = m\gamma(ic\,e_t + \vec v),

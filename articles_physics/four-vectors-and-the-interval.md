@@ -432,7 +432,7 @@ The sector carries the standard four-vectors, and each one is a different invari
 | four-wavevector | $\tilde\Upsilon_{\Phi}=i\frac{\omega}{c}e_t+2\pi\vec\nu_\Phi$ | $(\omega/c,\vec\nu_\Phi)$ | $0$ for light | the dispersion relation |
 | four-potential | $\tilde A_{\Phi}=i a'_t e_t+\vec A$ | $(a'_t,\vec A)$ | representative-dependent | not an invariant |
 | four-current | $\tilde J_{\Phi}=i c\rho\,e_t+\vec j$ | $(c\rho,\vec j)$ | not fixed | not an invariant |
-| four-force | $\tilde{\mathcal F}_{\Phi}=i\frac{\gamma\vec f\cdot\vec v}{c}e_t+\gamma\vec f$ | $(\gamma\vec f\cdot\vec v/c,\gamma\vec f)$ | not fixed | orthogonality to $\tilde V_{\Phi}$ |
+| four-force | $\tilde{\mathcal F}_{\Phi}=i\frac{\gamma\vec f\cdot\vec v}{c}e_t+\gamma\vec f$ | $(\gamma\vec f\cdot\vec v,\gamma\vec f)$ | not fixed | orthogonality to $\tilde V_{\Phi}$ |
 
 **Three of the seven have a fixed norm and four do not, and the difference is the physical content.** The position has its interval, the velocity has its normalisation, and the momentum has its mass shell; those three are level sets that the motion cannot leave. The wavevector's norm vanishes exactly for light, which is a constraint and not a level set. The potential, the current and the force have norms that depend on the configuration, and for those three the sector supplies the carrier and not the invariant.
 

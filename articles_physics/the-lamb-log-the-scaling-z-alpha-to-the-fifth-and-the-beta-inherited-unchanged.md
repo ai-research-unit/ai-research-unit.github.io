@@ -161,7 +161,7 @@ rather than a coincidence.
 
 **The theory's boundary.** Below the atomic scale the effective theory is a theory of the Coulomb field and the
 nucleus, with the electron's loops frozen into coefficients. Its accuracy is set by the next omitted scale, which is
-the atomic scale itself, and its expansion parameter is $\alpha$, not $v/c$.
+the atomic scale itself, and its expansion parameter is $\alpha$, not $v$.
 
 ## Neighbouring Objects, Deformations and Branches Not Taken
 

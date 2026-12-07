@@ -103,7 +103,7 @@ $$
 
 and the three pieces are the three objects of the algebra. The coefficient of $e_t$ is the **Minkowski inner product** of the two spacetime vectors; the rest is **pure**, a biparavector, with the real vector part $\vec p\times\vec q$ and the imaginary part $i(q_t\vec p-p_t\vec q)$. Setting $q=p$ kills the pure part and leaves the interval, which is why $p\,p^{\natural}$ is the form and not a coincidence of the notation; setting the two vectors orthogonal, $p_tq_t=\vec p\cdot\vec q$, kills the scalar part and leaves the plane they span. The signs are worth checking once against the computation: the real vector $\vec p\times\vec q$ carries a plus, because the two factors of $i$ in the term $(i\vec p)(-i\vec q)$ cancel, and each mixed term carries a single $i$, since only one factor of the pair is imaginary.
 
-**Proper velocity.** For a particle of velocity $\vec v=v\vec u_v$, with $\beta=v/c$ and $\gamma=(1-\beta^2)^{-1/2}$, the **proper velocity** is the paravector
+**Proper velocity.** For a particle of velocity $\vec v=v\vec u_v$, with $\beta=v$ and $\gamma=(1-\beta^2)^{-1/2}$, the **proper velocity** is the paravector
 
 $$
 \tilde V_{\Phi,\mathrm p}=\gamma\left(e_t+\beta\,i\vec u_v\right),

@@ -25,7 +25,7 @@ $$
 v\to0\ \text{on a configuration is exact above }M_{\mathrm{VR}}\ \text{and appears in no ledger}\;}
 $$
 
-**What this article is not.** It is not the non-relativistic-population article: that one refuses $v/c\to0$ for the
+**What this article is not.** It is not the non-relativistic-population article: that one refuses $v\to0$ for the
 46 massless states, and this one accepts $v\to0$ for a configuration. The two readings of $v$ are different, and the
 next section keeps them apart. It is not a claim that the static corner is useful; the article's claim is that it is
 exact and unused, and that the reason is a missing observable rather than a missing formula.
@@ -44,7 +44,7 @@ overlook.
 backgrounds are static: $\Xi_{0}=(\rho/2)\mathbb{1}$ with $\rho$ constant and every other field zero. So the limit
 $v\to0$ is not an approximation applied to the background; it is the statement that the background is what it is.
 
-**A population's mean speed.** A gas of quanta has a mean speed $\sqrt{T/m}$, and $v/c\to0$ for the gas needs
+**A population's mean speed.** A gas of quanta has a mean speed $\sqrt{T/m}$, and $v\to0$ for the gas needs
 $m\gg T$. That limit is refused: 46 of 62 states are massless at every temperature, and the sixteen massive ones are
 relativistic at the phase's scale. That is a separate article's subject and it stands.
 
@@ -79,7 +79,7 @@ tensor; the right side is twice the mass term. For a scale-invariant theory the 
 
 **What it says at $\Xi=0$.** At the phase's vacuum the right side is zero, so $\rho=3p$: the radiation equation of
 state. That is the content's statement, not a coincidence — the content is massless, so its trace vanishes, and the
-identity is the thermodynamic shadow of the same count that refuses $v/c\to0$.
+identity is the thermodynamic shadow of the same count that refuses $v\to0$.
 
 **What it says at $\Xi\neq0$.** A nonzero background makes the right side nonzero, and the equation of state departs
 from radiation. The size of the departure is the mass term, and the mass term is what a static configuration
@@ -194,7 +194,7 @@ named, and it is not a criticism of the ledger; a balance sheet is not an invent
 articles say "the phase has no $v\to0$" without qualifying which $v$, and a reader can come away thinking the phase
 has no rest frame at all. It has one: the background's. The qualification is the article's contribution.
 
-**The repair is one sentence, not one article.** Every place the corpus refuses $v/c\to0$ could add "for a
+**The repair is one sentence, not one article.** Every place the corpus refuses $v\to0$ could add "for a
 population". The article's own existence is the longer version of that sentence, and its claim is that the sentence is
 worth having.
 
@@ -258,7 +258,7 @@ is the same 16 that the previous section's inventory left standing.
 
 **Why the massless rows are zero and not small.** A massless mode contributes $m^{2}\Xi^{2}=0$ however large its
 amplitude, so the four massless sectors are absent from the sum exactly. That is the same count as $46$ of $62$
-appearing a third time — as a count of components, as a refusal of $v/c\to0$, and now as a set of vanishing terms in
+appearing a third time — as a count of components, as a refusal of $v\to0$, and now as a set of vanishing terms in
 an identity. One count, three uses, and the corpus keeps them apart because they answer different questions.
 
 **What the identity is not.** It is not the full quantum trace anomaly. The anomaly adds a term proportional to
@@ -327,7 +327,7 @@ even when the entry is real.
 configuration *rotating* in a way an experiment could see, and it needs a spin with a rest frame. The phase's fermions
 have helicity and no rest frame, so the precession angle has no field to be computed for. The static corner therefore
 lacks the one observable that would have made it a corner rather than a hypothesis, and the lack is the same
-masslessness that refuses $v/c\to0$.
+masslessness that refuses $v\to0$.
 
 **What would change the verdict.** A condensate, a massive fermion, or a second vacuum — any one of the three would
 give the static corner an observable, and any one of them is a change of content. So the corner's status is a
@@ -336,7 +336,7 @@ has nothing to measure.
 
 ## What This Article Adds
 
-The corpus uses $v\to0$ on configurations in the trace identity and refuses $v/c\to0$ for populations, and never
+The corpus uses $v\to0$ on configurations in the trace identity and refuses $v\to0$ for populations, and never
 separates the two. This article separates them, names the static corner, and explains why it was never named: it is
 exact, so it owes nothing, and the ledger tracks debts. Its product is the trace identity, its structure is the
 Hessian, and its missing observable is a spin — the same zero of $m_f$ that refuses the heavy-quark corner. The static
@@ -356,7 +356,7 @@ corner is used, exact and unnamed, and now it is named.
 
 ## Further Reading
 
-- [Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The population reading, refused on the count.
+- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The population reading, refused on the count.
 - [The Mean-Field Fluid Above $M_{\mathrm{VR}}$: A Gas of Quanta, Two Invariants and the Trace Only the Scalars Fill](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html). The identity, derived and read as thermodynamics.
 - [Thirteen Refusals, Thirteen Counts](thirteen-refusals-thirteen-counts.html). The full ledger of what the phase refuses, including the precession corner.
 - [The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$](the-primordial-potential-one-symmetric-minimum-above-m-c.html). Why the only background is the identity direction.

@@ -10,7 +10,7 @@ The current is
 $$
 \tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right),
 \qquad
-\vec\beta_{\mathrm{vel}}=\frac{\vec v}{c},
+\vec\beta_{\mathrm{vel}}=\vec v,
 $$
 
 an element of the material sector with a real temporal coefficient and a real vector part, and the second law reads
@@ -220,7 +220,7 @@ The functional of [Coarse-Graining and the Biquaternion Entropy Functional](coar
 | $\sigma_{\mathrm{ent}}$ | Entropy production |
 | $n_{\mathrm{num}}$, $\tilde J_{\Phi,\mathrm{num}}$ | Number density and particle current |
 | $\tilde V_\Phi$ | Flow element, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
-| $\vec\beta_{\mathrm{vel}}=\vec v/c$ | Dimensionless velocity |
+| $\vec\beta_{\mathrm{vel}}=\vec v$ | Dimensionless velocity |
 | $\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}$ | Boost factor |
 | $\langle\ \rangle_{\natural}$ | Quaternionic norm, $\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, a sum of squares |
 | $J_{\Phi,\mathrm{ent},t}^{2}-\lvert\vec J_{\Phi,\mathrm{ent}}\rvert^{2}$ | The contraction of the current with itself, the invariant this article uses |

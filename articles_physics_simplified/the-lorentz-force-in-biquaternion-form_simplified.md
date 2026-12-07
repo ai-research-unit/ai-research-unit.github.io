@@ -5,7 +5,7 @@
 
 **Claim.** The Lorentz four-force is, up to the constant $ϙ/c$, the projection of the product of the four-velocity and the field strength onto the material sector: $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=-\frac{ϙ}{c}P_{\mathbb{B}_\Phi}(\tilde V_\Phi\tilde F)$ with $P_{\mathbb{B}_\Phi}(\tilde Q)=\frac12(\tilde Q-\tilde Q^*)$.
 
-**Symbols:** $ϙ$ the charge; $m$ the mass; $\vec v$ the velocity, $\gamma=1/\sqrt{1-\vec v^2/c^2}$; $\tilde V_\Phi=ic\gamma e_t+\gamma\vec v$ the four-velocity and $\tilde P_\Phi=m\tilde V_\Phi$ the four-momentum, both in the material sector $\mathbb{B}_\Phi$; $\tilde F=i\vec E-c\vec B$, $\tilde F^*=i\vec E+c\vec B$ and $\bar{\tilde F}$ its complex conjugate; $^{\natural}$ the quaternion conjugate; $^{*}$ the Hermitian conjugate; $I_1=\vec E^2-c^2\vec B^2$, $I_2=\vec E\cdot\vec B$; $\tau$ proper time.
+**Symbols:** $ϙ$ the charge; $m$ the mass; $\vec v$ the velocity, $\gamma=1/\sqrt{1-\vec v^{2}}$; $\tilde V_\Phi=ic\gamma e_t+\gamma\vec v$ the four-velocity and $\tilde P_\Phi=m\tilde V_\Phi$ the four-momentum, both in the material sector $\mathbb{B}_\Phi$; $\tilde F=i\vec E-c\vec B$, $\tilde F^*=i\vec E+c\vec B$ and $\bar{\tilde F}$ its complex conjugate; $^{\natural}$ the quaternion conjugate; $^{*}$ the Hermitian conjugate; $I_1=\vec E^2-c^2\vec B^2$, $I_2=\vec E\cdot\vec B$; $\tau$ proper time.
 
 ## The Load-Bearing Ideas
 

@@ -339,9 +339,9 @@ as the sum rule requires.
 
 **Statement.** Expand the results above for $\vec v\ll c$ and recover (a) the separate Galilean conservation laws, (b) the fixed-target threshold as a rest-energy balance, and (c) the $90^\circ$ opening angle for equal-mass elastic scattering. Quantify why the example of Problem 5 is far from the limit.
 
-**Solution (a).** For $\vec v_a\ll c$, $\gamma_a = 1 + \frac{1}{2}v_a^2/c^2 + O(v^4/c^4)$, and the four-momentum is
+**Solution (a).** For $\vec v_a\ll c$, $\gamma_a = 1 + \frac{1}{2}v_a^{2} + O(v^{4})$, and the four-momentum is
 $$
-\tilde{P}_{\Phi,a} = i\left(m_ac + \frac{1}{2}\frac{m_av_a^2}{c}\right)e_t + m_a\vec v_a + O(v^3/c^3).
+\tilde{P}_{\Phi,a} = i\left(m_ac + \frac{1}{2}\frac{m_av_a^2}{c}\right)e_t + m_a\vec v_a + O(v^{3}).
 $$
 The scalar part is $i/c$ times (rest energy + kinetic energy), and the vector part is the Newtonian momentum. Four-momentum conservation therefore splits into the separate conservation of total rest-plus-kinetic energy and of total Newtonian momentum. Because the rest masses are separately conserved in a non-relativistic collision, this is the Newtonian conservation of kinetic energy and momentum. The single biquaternion equation reproduces both, with the $i r'_t$ convention packing them into one element of $\mathbb{B}_{\Phi}$.
 

@@ -36,6 +36,12 @@ $\varepsilon_{\mathrm{cls}}\to0$ (§*A Limit Is a Ratio*). Because $\hbar$ is on
 removing a limit site moves pairs between classes — A 43 → **57**, B 112 → **99**, C 160 → **152** — and one internal
 note now fails on the sentence alone, its only candidate number being the dimensionless weight $9.0\times10^{-48}$.
 
+**Measured after the velocity pass, 2026-12-06.** One hundred and eighty-six files, six hundred and thirty-five tokens
+of `$v/c$` and its forms removed (§*The Velocity Corner Is $v$*), no pair accepted, and **every number in the table above
+is unchanged**: the sweep does not count $c$, so a velocity corner can leave a page that the report calls clean and
+nothing in the report moves. The instrument for this queue is the `grep` in that section, and it now returns sixty-three
+tokens, each named with its reason.
+
 **Remeasured before the $\varepsilon_{\mathrm{cls}}$ pass** — at that point the table read 315 failing / 729 clean pairs and 625 failing files, not 320 / 724 / 632. No pair was edited between the two counts: the five pairs committed in the previous session had already moved the failing set and the table was not re-derived after them. The three pairs this session's $c$-pass touches (`the-darwin-lagrangian…`, `forty-six-of-sixty-two…`, `the-non-relativistic-limit…`) were **already sweep-clean** and sit inside the 729 — they are §*F*'s case exactly, because neither instrument reads a $c$.
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
@@ -791,6 +797,7 @@ difference is pages whose only $h$ is $\hbar$'s own numerator.
 | $h\nu\to\nu$, $hf\to f$ | $E=h\nu$ | the energy entry, unchanged |
 | a limit $h/2\pi\to0$ | $\varepsilon_{\mathrm{cls}}\equiv\frac{h/(2\pi)}{S}\to0$ | the page's own definition of the action it divides by |
 | a sentence that *varies the constant* | **write it in words** — "vary the constant down" | no letter is sent to zero, because $\hbar=1/(2\pi)$ is a value |
+| $v/c$ or $(v/c)^{2}$ | $v$ or $v^{2}$ | $c=1$, so the quotient prints a division by one (§*The Velocity Corner Is $v$*) |
 
 **A limit is a ratio and not a value, and this is the one substitution that is not arithmetic.** "It exists at
 $h/2\pi=0$" is a classical limit written as a value of the constant; with $\hbar=1/(2\pi)$ the constant cannot be varied,
@@ -854,6 +861,44 @@ returns zero on every line, and over `articles_internal/` it returns the runbook
 the informational field above. The sweep cannot enforce this rule — $\varepsilon_{\mathrm{cls}}$ is not a unit and not an
 $\hbar$ — which is why the classes moved when the sites went: the instrument saw the old writing as a value of the
 constant and does not see the new one at all.
+
+## The Velocity Corner Is $v$: $\beta = v/c$
+
+**With $c=1$ the quotient prints a division by one, so the division goes.** The Planck velocity is
+$l_P/t_P=1$, and the letter $v$ in this corpus is already the speed in units of it; $\beta=v/c$ **is** $v$, and
+$(v/c)^{2}$ is $v^{2}$. The ruling deletes no symbol, only a division nobody performs: `$v/c\to0$` is `$v\to0$`, and the
+menus already print the corners that way. Like the $\varepsilon_{\mathrm{cls}}$ pass this is invisible to the sweep —
+`AUX = {"c"}` in `migration_sweep.py` makes $c$ a symbol the instrument does not count (§*F*) — so the instrument is a
+`grep`, not the report.
+
+**The rewrite, measured.** Six hundred and forty-seven tokens in one hundred and eighty-six files before the pass,
+twelve after: **six hundred and thirty-five removed**, on six hundred and forty-four lines, each line checked for an
+unchanged brace balance and an even `$` count. The forms:
+
+| written before | written now | sites |
+|---|---|---|
+| `v/c` in prose, tables, headings and corner lists | `v` | 449 |
+| `v/c^{2}`, the Thomas rate $\tfrac12 av/c^{2}$ | `v` | 15 |
+| `\frac{v}{c}`, `\frac{\vec v}{c}`, `\frac{v_b}{c}` | `v`, $\vec v$, $v_b$ | 50 |
+| `v_b/c`, `v_{\mathrm{rel}}/c`, `v_{\mathrm{frt}}/c`, `v_{b_i}/c` | the same letter without the divisor | 32 |
+| `v_1v_2/c^{2}`, `v_bv/c^{2}`, `\frac{\vec v_1\cdot\vec v_2}{c^2}` (velocity addition) | `v_1v_2`, `v_bv`, $\vec v_1\cdot\vec v_2$ | 11 |
+| `\lvert\vec v\rvert/c`, `\lvert\vec v_i\rvert/c` | `\lvert\vec v\rvert`, $\lvert\vec v_i\rvert$ | 6 |
+| `v^{2}/c^{2}`, `v^{4}/c^{4}`, `v_a^{2}/c^{2}` — squared ratios, exponents equal | `v^{2}`, $v^{4}$, $v_a^{2}$ | 42 |
+| `d(v/c)` | `dv` | 2 |
+
+**Two things are held, and each is a reason.** (1) **A medium is not the vacuum.** Twenty tokens in fifteen files sit on
+a line that names $\epsilon$, $\mu$ or a medium, where $c=1/\sqrt{\epsilon\mu}$ is the *material* speed and $v/c$ is a
+local $\beta$ — the Lorentz-transformation page says so in words ("the rapidity and the boost biquaternion are **local**
+quantities"). Collapsing those would delete the argument, so they wait for a ruling, and the sweep cannot see the
+difference either way. (2) **A numerator that is not a speed** is not this queue: forty-three tokens in twenty-four files
+carry $\lvert E\rvert/c$, $\lvert\vec p\rvert=\lvert E\rvert/c$, $\varepsilon/c^{2}$, $\varrho/c$,
+$v_{\mathrm{vev}}/c$, $vL/c^{2}$, $\lvert\xi_{\mathrm{scl}}\rvert^{2}/c^{2}$. They are the same one substitution — put
+$c=1$ into a formula — but they belong to the five-constants queue, not to the velocity corner.
+
+**The check, one line.** `grep -rnoE 'v[A-Za-z0-9_{}^\\]*?/c[A-Za-z0-9_{}^\\]*'` over the two physics trees and
+`articles_internal/` returns the sixty-three tokens above, the medium lines first. It returns nothing else, and the
+sweep's own numbers do not move between the before and after of this pass — a $v/c$ can be removed from a page the
+report calls clean, and a page can be called clean while printing it.
 
 ## The Four Deletions
 
@@ -1075,6 +1120,7 @@ The sweep is only worth the gate if it is quiet on finished files and loud on br
 - No $\mathrm{...}$ unit token, no bare unit after math, no hybrid unit, no unit word, no unit in a header, caption or section heading.
 - No $\hbar$, and no $h/2\pi$ left unfolded: $\hbar$ reads $1/2\pi$ where it stands alone, and the turn is cancelled where it is printed beside one.
 - No limit written as a value of the constant: the classical limit is $\varepsilon_{\mathrm{cls}}\to0$, and a sentence that varies the constant is written in words (§*A Limit Is a Ratio*).
+- No $v/c$: the Planck velocity is $c=1$, so the velocity corner prints $v$ (§*The Velocity Corner Is $v$*).
 - No per-unit symbol in a display: no $l_P$, $t_P$, $m_P$, $E_P$, $T_P$, $q_P$, $p_P$, $F_P$, $A_P$.
 - No quotient over a Planck unit: no $m/m_P$, $E/E_P$, $r/l_P$, $Q/Q_P$.
 - Every quantity is a number; every rewritten display dimensions on both sides.
@@ -1151,8 +1197,9 @@ clean pairs: 59 files are clean inside a pair whose other file still fails, and 
 with twenty-three $c$s in it, which is §*F*'s lesson stated as a number — a page can be clean and not be done.)
 **The $\varepsilon_{\mathrm{cls}}$ pass leaves four things open, and none of them is a unit.** (1) **$v/c$ is $v$**:
 with $c=1$ the quotient prints a division by one, so `$v/c$` in prose, tables and headings is `$v$`, and `$(v/c)^{2}$` is
-$v^{2}$. 518 sites in 151 files still print it; the three pairs the sixth session touched are done, and the sweep cannot
-see the rest because `AUX = {"c"}` makes $c$ invisible (§*F*). (2) **The values**: $\hbar=1/(2\pi)$ where it is spent,
+$v^{2}$. 635 tokens were taken this session (§*The Velocity Corner Is $v$*); sixty-three remain — forty-three whose
+numerator is not a speed, twenty on lines that name a medium — and the sweep sees none of them because `AUX = {"c"}`
+makes $c$ invisible (§*F*). (2) **The values**: $\hbar=1/(2\pi)$ where it is spent,
 152 pairs, class C. (3) **One field**: $h\to0_{\pm}$ in the informational sector, which names a component and not the
 constant. (4) **One decision**: `approximations-of-the-primordial-massless-scalar-case` now fails on the sentence alone,
 its only candidate being the dimensionless weight $e^{-2\pi/\alpha_4}=9.0\times10^{-48}$; its six sibling notes are in
@@ -1453,7 +1500,7 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a page's claim survives a unit deletion untouched | three pages needed the claim rewritten, not just the number: `the-newtonian-limit-closing-the-chain` ("it is what makes the chain end at the measured $G$" — with $G=1$ there is no measured $G$, so it ends at the measured potential), `the-lagrangian-and-the-nonlinear-sigma-model` ("real and dimensionful … $f^2$ has dimension of mass squared" → "real, the square of a mass"), and `the-subtraction-and-the-nineteen-parameters` (a count). **The read is for words that assert dimensionfulness or measurement, not only for units.** |
 | the classical limit is "$h/2\pi\to0$" | it is $\varepsilon_{\mathrm{cls}}\to0$: $\hbar=1/(2\pi)$ is a value and cannot be varied, so the limit is on the quotient $(h/2\pi)/S$. 442 sites in 133 files rewritten; §*A Limit Is a Ratio* |
 | the $\varepsilon_{\mathrm{cls}}$ campaign of `30a036506` is in the corpus | it was reverted. `fd00a73b3` ("Restore the physics corpus to its pre-migration state, keep two articles") set `articles_physics/` and `articles_physics_simplified/` back to `4e16d6a4e` and took 540 files with it, the $\varepsilon_{\mathrm{cls}}$ sites included; the survivors were five sites in `articles_internal/approximation-Quantum-Chromodynamics.md`. Re-applied here to 133 files, and the count of `h/2\pi\to0`, `h/2\pi=0`, `\hbar\to0`, `\hbar=0` in the physics trees is now **zero** |
-| `v/c` is a legal quotient when the sweep passes | it is not: $c=1$, so the quotient prints a division by one and $v$ **is** $\beta$. `AUX = {"c"}` in `migration_sweep.py` makes $c$ invisible, so 44 clean pages that print $v/c$ are clean because the instrument is blind. The "184 sites in 44 clean pages" argument for keeping it was circular. 518 sites in 151 files remain |
+| `v/c` is a legal quotient when the sweep passes | it is not: $c=1$, so the quotient prints a division by one and $v$ **is** $\beta$. `AUX = {"c"}` in `migration_sweep.py` makes $c$ invisible, so 44 clean pages that print $v/c$ are clean because the instrument is blind. The "184 sites in 44 clean pages" argument for keeping it was circular. 635 taken this session, 63 held with reasons (§*The Velocity Corner Is $v$*) |
 | the sweep can check the corner once it is written as $\varepsilon_{\mathrm{cls}}$ | it cannot. The old writing was read as a value of the constant and failed class B or C; the new one is neither a unit nor an $\hbar$, so the check is the one-line grep in §*A Limit Is a Ratio*, and the pair classes move as the sites go |
 | the sentence is placed once per pair | once per **file that has a number**. `the-one-loop-coefficient-of-the-case-with-no-force`'s mirror carried no number before the edit and carried $5.56\times10^{-19}$ after it, so the edit created the trigger and the mirror needed its own sentence. The reverse case (mirror has no number, article does) is `the-thermodynamics-of-the-massless-scalar-case`. |
 | the mixed-scheme review is a defect | it is a heuristic: a Planck number next to small integers fires it. `the-eight-weyl-fields-above-m-c`'s mirror fires on "$g_*=44$; the electron mass $1.67\times10^{-23}$", where the neighbours are counts of states. Review hits are read and dismissed one at a time, and the dismissal is written in the report. |

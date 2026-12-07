@@ -45,7 +45,7 @@ $$
 \tilde V_{\Phi}=\gamma\left(i c\,e_t+\vec v\right)
 =\gamma c\left(i e_t+\vec\beta_{\mathrm{vel}}\right),
 \qquad
-\vec\beta_{\mathrm{vel}}=\frac{\vec v}{c},
+\vec\beta_{\mathrm{vel}}=\vec v,
 \qquad
 \langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2},
 $$
@@ -263,7 +263,7 @@ The article is transcription: standard relativistic thermodynamics in the corpus
 | $\beta_{\mathrm{obs}}=\gamma\beta$ | Period the boosted observer measures |
 | $T_{\mathrm{obs}}=T/\gamma$ | Temperature the boosted observer measures |
 | $\tilde V_\Phi$ | Flow (velocity) element, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
-| $\vec v$, $\vec\beta_{\mathrm{vel}}=\vec v/c$ | Velocity and its dimensionless form |
+| $\vec v$, $\vec\beta_{\mathrm{vel}}=\vec v$ | Velocity and its dimensionless form |
 | $\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}$ | Boost factor |
 | $p_{\Phi,\jmath}$ | Flow momentum components, $p_{\Phi,t}=iE/c$ |
 | $E$ | Energy |

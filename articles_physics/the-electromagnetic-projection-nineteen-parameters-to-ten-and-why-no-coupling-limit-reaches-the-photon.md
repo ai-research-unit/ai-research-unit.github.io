@@ -154,8 +154,8 @@ Each of the eight corners has an electromagnetic face, and the category's own se
 |---|---|---|---|
 | $1$ | none | the sector itself, rows $2$, $13$–$21$, $26$, $30$–$38$ | *Generalities*, the field and its invariants |
 | $2$ | $\varepsilon_{\mathrm{cls}}\to0$ | classical Maxwell, and the Lorentz force on a worldline | *The Lorentz Force*, *Radiation from Accelerated Charges* |
-| $3$ | $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$ | electrostatics and magnetostatics, then their union | the static limits, Coulomb and Biot–Savart |
-| $4$ | $v/c\to0$ | the non-relativistic field of a moving charge | *The Field of a Uniformly Moving Charge* |
+| $3$ | $\varepsilon_{\mathrm{cls}}\to0$, then $v\to0$ | electrostatics and magnetostatics, then their union | the static limits, Coulomb and Biot–Savart |
+| $4$ | $v\to0$ | the non-relativistic field of a moving charge | *The Field of a Uniformly Moving Charge* |
 | $5$ | $\varepsilon_{\mathrm{cls}}\to0$, $\partial S$ large | geometric optics: the eikonal, the ray, the optical metric | *The Effective Optical Metric* |
 | $6$ | $p/\Lambda\to0$ | the sector as the leading term, with no Euler–Heisenberg correction | *Local and Low Energy*, and this article's decoupling |
 | $7$ | $1/N\to0$, gradients | the fluid form of Maxwell, and the plasma | *Shock Electromagnetic Waves*, the fluid reading |

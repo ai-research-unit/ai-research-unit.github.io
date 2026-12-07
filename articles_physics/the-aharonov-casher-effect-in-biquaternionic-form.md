@@ -16,7 +16,7 @@ which likewise depends on the path and the field but not on the speed at which t
 This article treats the AC effect in the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ of the read-list articles. The effect is standard and is reproduced exactly. What the framework contributes is the placement of the AC phase within the same algebraic structure as the geometric phases of spin:
 
 1. **The AC phase is a holonomy of the spinor.** It is the integral of a spin-space connection whose values are Hermitian elements of $\mathbb{B}_{\Psi}$ built from the electric field and the spin operator. It is therefore the same kind of object as the Berry and Aharonov–Anandan phases of non-relativistic spin.
-2. **The coupling is a rest-frame magnetic field.** A magnetic dipole moving through an electric field sees, in its rest frame, the effective magnetic field $\vec B_2 = \vec B - \frac{1}{c^2}\vec v\times\vec E$; the AC phase is the first-order term in $v/c$ of the Zeeman coupling to that field. The derivation uses only the first-order rest-frame transformation, which is the non-relativistic approximation; the exact treatment belongs to the relativistic series.
+2. **The coupling is a rest-frame magnetic field.** A magnetic dipole moving through an electric field sees, in its rest frame, the effective magnetic field $\vec B_2 = \vec B - \frac{1}{c^2}\vec v\times\vec E$; the AC phase is the first-order term in $v$ of the Zeeman coupling to that field. The derivation uses only the first-order rest-frame transformation, which is the non-relativistic approximation; the exact treatment belongs to the relativistic series.
 3. **For a spin-1/2 the connection is an $SU(2)$ connection.** With $\vec\mu = \gamma\vec S$ and $\tilde S_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$, the connection is proportional to the spin operator, and its holonomy is a rotor in $\mathbb{B}_{H}$ together with a central phase — the same two faces as the geometric phase of non-relativistic spin.
 4. **The AC effect and the AB effect are electric–magnetic duals.** The AB phase is $\frac{2\pi ϙ}{h}\oint\vec A\cdot d\vec r$ for a charge; the AC phase is $\frac{2\pi}{h\,c^{2}}\oint(\vec E\times\vec\mu)\cdot d\vec r$ for a dipole. The electric dipole analogue is the He–McKellar–Wilkens phase.
 5. **The phase is measurable and has been measured.** Neutron interferometry, atom interferometry and electron interferometry all exhibit the AC phase; orders of magnitude are given below.
@@ -32,7 +32,7 @@ The companion articles supply the pieces:
 
 ### A Magnetic Dipole in an Electric Field
 
-A magnetic dipole $\vec\mu$ at rest in a magnetic field $\vec B$ has Zeeman energy $-\vec\mu\cdot\vec B$ and, if the field is constant and the dipole state is an eigenstate, its state carries the exponent phase $-\frac{2\pi}{h}\int  E\,dr'_t = +\frac{2\pi}{h}\int\vec\mu\cdot\vec B\,dr'_t$. For a dipole **moving** through an electric field, the relevant field is the one in its own rest frame. To first order in $v/c$ the rest-frame magnetic field is
+A magnetic dipole $\vec\mu$ at rest in a magnetic field $\vec B$ has Zeeman energy $-\vec\mu\cdot\vec B$ and, if the field is constant and the dipole state is an eigenstate, its state carries the exponent phase $-\frac{2\pi}{h}\int  E\,dr'_t = +\frac{2\pi}{h}\int\vec\mu\cdot\vec B\,dr'_t$. For a dipole **moving** through an electric field, the relevant field is the one in its own rest frame. To first order in $v$ the rest-frame magnetic field is
 
 $$
 \vec B_2 = \vec B - \frac{1}{c^2}\,\vec v\times\vec E,
@@ -264,7 +264,7 @@ The geometric character of the phase is established by the **reversal tests**. R
 
 1. **Non-abelian AC phases.** For a spin-1/2 in a spatially varying electric field the AC connection is $SU(2)$-valued, and a path that returns the spin direction to itself can nonetheless return the spinor with a non-abelian holonomy. Is there a natural experimental configuration in which the non-abelian character is manifest? The question is the electric analogue of the non-abelian AB phase in degenerate systems.
 
-2. **The exact relativistic treatment.** The rest-frame field used here is first order in $v/c$. The exact AC phase for a Dirac particle, including the Thomas precession and the spinor structure, belongs to the relativistic series; whether the first-order formula acquires corrections that are algebraically natural is open.
+2. **The exact relativistic treatment.** The rest-frame field used here is first order in $v$. The exact AC phase for a Dirac particle, including the Thomas precession and the spinor structure, belongs to the relativistic series; whether the first-order formula acquires corrections that are algebraically natural is open.
 
 3. **Topological robustness.** The AB phase is robust because the enclosed flux is quantised in a superconducting ring; the AC phase has no analogous quantisation of the enclosed charge in ordinary matter. Is there a physical configuration in which the AC phase is quantised, and does the algebra single it out?
 
@@ -304,7 +304,7 @@ The AC effect is the electric dual of the Aharonov–Bohm effect and the magneti
 | $\mathbb{B}_{H}$ | Unit real quaternions; the holonomy rotors |
 | $\tilde S_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$ | Spin-1/2 operator |
 | $\vec\mu = \gamma\vec S$ | Magnetic dipole moment |
-| $\vec B_2 = \vec B - \tfrac{1}{c^2}\vec v\times\vec E$ | Rest-frame magnetic field (first order in $v/c$) |
+| $\vec B_2 = \vec B - \tfrac{1}{c^2}\vec v\times\vec E$ | Rest-frame magnetic field (first order in $v$) |
 | $\theta_{\mathrm{pha},AC} =\frac{2\pi}{h\,c^{2}}\oint(\vec E\times\vec\mu)\cdot d\vec r$ | Aharonov–Casher phase |
 | $\mathcal{A}_{AC} =\frac{2\pi}{h\,c^{2}}(\vec E\times\vec\mu)\cdot d\vec r$ | AC connection one-form |
 | $\theta_{\mathrm{pha},AB} =\frac{2\pi ϙ}{h}\oint\vec A\cdot d\vec r$ | Aharonov–Bohm phase |

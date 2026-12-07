@@ -25,7 +25,7 @@ The spinor stays four-component: two Weyl halves $\psi_{\mathrm L}\oplus\psi_{\m
 
 A pair is a transition between a negative-energy and a positive-energy solution, and its amplitude is a matrix element of the quantised interaction. With no quantisation there are no states to transition between, and with no loop no amplitude. The negative-energy mode remains a solution of the same classical equation.
 
-| | corner 1, $\varepsilon_{\mathrm{cls}}\to0$ | corner 2, $v/c\to0$ |
+| | corner 1, $\varepsilon_{\mathrm{cls}}\to0$ | corner 2, $v\to0$ |
 |---|---|---|
 | components | four | two after Foldy–Wouthuysen |
 | negative-energy states | present as solutions | integrated out |

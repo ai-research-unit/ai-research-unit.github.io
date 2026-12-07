@@ -31,7 +31,7 @@ The relaxation time is a transport coefficient of the same standing as the visco
 
 ### 3. What changes, and what does not
 
-Changes — the number of coefficients: six where the first-order theory has three (the three coefficients and their three relaxation times); a model with fewer is first-order in disguise. Changes — the order of the equations: second order in time for the fluxes, so initial data for the fluxes is needed and not only for the conserved densities — the price of causality, and not optional: a hyperbolic system needs more data than a parabolic one. Does not change — the conservation laws (the energy-momentum element's conservation is the same display): the relaxation equations modify the constitutive relations, not the conservation laws. Does not change — the equation of state ($p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ stands; relaxation affects how fast the pressure reaches its value, not what the value is). Does not change — the entropy current's form, $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$ ($s_{\mathrm{ent}}$ the entropy density, $\beta_{\mathrm{vel}}=\vec v/c$), with the production gaining the relaxation terms; the current is Hermitian before and after, which is why the positivity section writes no new declaration.
+Changes — the number of coefficients: six where the first-order theory has three (the three coefficients and their three relaxation times); a model with fewer is first-order in disguise. Changes — the order of the equations: second order in time for the fluxes, so initial data for the fluxes is needed and not only for the conserved densities — the price of causality, and not optional: a hyperbolic system needs more data than a parabolic one. Does not change — the conservation laws (the energy-momentum element's conservation is the same display): the relaxation equations modify the constitutive relations, not the conservation laws. Does not change — the equation of state ($p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ stands; relaxation affects how fast the pressure reaches its value, not what the value is). Does not change — the entropy current's form, $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$ ($s_{\mathrm{ent}}$ the entropy density, $\beta_{\mathrm{vel}}=\vec v$), with the production gaining the relaxation terms; the current is Hermitian before and after, which is why the positivity section writes no new declaration.
 
 ### 4. The relaxation time against the fluid scale, and what it is not
 
@@ -61,7 +61,7 @@ the speed of the shortest wavelengths and hence the fastest signal the theory pe
 
 Evaluated at four pairs, one of them acausal (diffusivity as the length $D_{\mathrm{th}}/c$ in fm, $\tau_q$ in fm/$c$):
 
-| $D_{\mathrm{th}}/c$ (fm) | $\tau_q$ (fm/$c$) | $v_{\mathrm{frt}}/c$ | verdict |
+| $D_{\mathrm{th}}/c$ (fm) | $\tau_q$ (fm/$c$) | $v_{\mathrm{frt}}$ | verdict |
 |---|---|---|---|
 | $0.1$ | $0.5$ | $0.4472$ | causal |
 | $0.2$ | $1.0$ | $0.4472$ | causal |

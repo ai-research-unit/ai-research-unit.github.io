@@ -39,7 +39,7 @@ $$
 with $\tilde R_{\Phi}=ir'_{t}e_{t}+r_{x}\vec e_{x}+r_{y}\vec e_{y}+r_{z}\vec e_{z}$ the four-position biquaternion, so that the integrand is the invariant interval; parametrising by coordinate time gives
 
 $$
-S=-mc^{2}\int\frac{dr'_{t}}{\gamma}=\int\mathrm{Lag}\,dr'_{t},\qquad \mathrm{Lag}=-mc^{2}\sqrt{1-\frac{\vec v^{2}}{c^{2}}},\qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}/c^{2}}} .
+S=-mc^{2}\int\frac{dr'_{t}}{\gamma}=\int\mathrm{Lag}\,dr'_{t},\qquad \mathrm{Lag}=-mc^{2}\sqrt{1-\vec v^{2}},\qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}} .
 $$
 
 The reduction from the invariant to the standard Lagrangian was checked at three velocities, the two expressions agreeing to six decimal places in each case; the action is a Lorentz scalar because a rotor acts on $d\tilde R_{\Phi}$ and its conjugate in the same way and $\langle d\tilde R_{\Phi}\rangle_{\natural}$ is invariant. Parametrised by proper time with $\tilde V_{\Phi}=d\tilde R_{\Phi}/d\tau$, the four-velocity obeys $\tilde V_{\Phi}=\gamma(ic\,e_{t}+\vec v)\in\mathbb{B}_{\Phi}$ and
@@ -84,7 +84,7 @@ The article is general and the worked case is the scalar, so one table says what
 1. A model is four declarations — carrier roster, accepted group, field content with reality type, and coefficients — after which three filters leave one real scalar density.
 2. That density always has one shape, kinetic pairing of derivatives against itself minus one algebraic term, and only the equation's order and the algebraic term's content vary across the five rungs.
 3. The kinetic term carries at most one derivative because Ostrogradsky's theorem gives any second-derivative density a Hamiltonian linear in a momentum and hence no ground state.
-4. The particle action is $-mc\int\sqrt{-\langle d\tilde R_{\Phi}\rangle_{\natural}}$, reducing to $-mc^{2}\sqrt{1-\vec v^{2}/c^{2}}$ and checked at three velocities to six decimal places, with the four-velocity normalised to $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}$.
+4. The particle action is $-mc\int\sqrt{-\langle d\tilde R_{\Phi}\rangle_{\natural}}$, reducing to $-mc^{2}\sqrt{1-\vec v^{2}}$ and checked at three velocities to six decimal places, with the four-velocity normalised to $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}$.
 5. The scalar field density $\mathrm{Sc}[((\tilde\nabla_{\Phi})^{\natural}\tilde\Xi^{*})(\tilde\nabla_{\Phi}\tilde\Xi)]+(2\pi\nu_{m})^{2}\mathrm{Sc}[\tilde\Xi^{*}\tilde\Xi]$ varies to the Klein–Gordon equation, as a grid check converging at ratio four confirms.
 
 ## One-Sentence Version

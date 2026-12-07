@@ -3,10 +3,10 @@
 ----> <a href="../articles_physics/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 2, coordinate $v/c\to0$, deletes pair creation by removing the spinor's lower components. Three substitutes stand in for the corner: general symmetry, the lattice and the large-$N$ limit. Each supplies something the corner deleted, and none is the corner: symmetry has no small parameter and prints no number, the lattice's parameter is $a\Lambda$ and it prints $\sqrt\sigma=420$ MeV, large $N$'s parameter is $1/N$ and it prints $1/N=0.333$.
+**Claim.** Corner 2, coordinate $v\to0$, deletes pair creation by removing the spinor's lower components. Three substitutes stand in for the corner: general symmetry, the lattice and the large-$N$ limit. Each supplies something the corner deleted, and none is the corner: symmetry has no small parameter and prints no number, the lattice's parameter is $a\Lambda$ and it prints $\sqrt\sigma=420$ MeV, large $N$'s parameter is $1/N$ and it prints $1/N=0.333$.
 
 $$
-\boxed{\;\text{corner 2: } \frac{v}{c}\to0;\quad
+\boxed{\;\text{corner 2: } v\to0;\quad
 \text{symmetry: no parameter};\quad
 \text{lattice: } a\Lambda\to0,\ \sqrt{\sigma}=420\ \mathrm{MeV};\quad
 \text{large } N:\ \frac1N\to0,\ \frac{1}{3}=0.333\;}
@@ -17,8 +17,8 @@ $$
 | item | answer |
 |---|---|
 | corner | 2, the non-relativistic limit |
-| coordinate | $v/c\to0$ |
-| term deleted | the $\bar qq$ production amplitude, of order $v^2/c^2$ |
+| coordinate | $v\to0$ |
+| term deleted | the $\bar qq$ production amplitude, of order $v^{2}$ |
 | number printed | the corner's $-\tfrac43\alpha_s/r$; the substitutes print none, $\sigma$, $1/N$ |
 | refused | each substitute as a replacement for the corner |
 
@@ -37,7 +37,7 @@ The path integral on a grid with spacing $a$: parameter $a\Lambda$, bare couplin
 $N_c\to\infty$ at fixed $g_s^2N_c$: colour-singlet $n$-gluon amplitudes scale as $N^{2-n}$, meson widths as $1/N$, baryon masses as $N$. It restores a power counting the corner lacks and it is not the physical point.
 
 ### 5. Three different small parameters
-Corner 2 has $v/c\approx0.5$; the lattice has $a\Lambda\approx0.1$; large $N$ has $1/N=0.333$. Only the first is the corner's, and translating between any two costs a matching.
+Corner 2 has $v\approx0.5$; the lattice has $a\Lambda\approx0.1$; large $N$ has $1/N=0.333$. Only the first is the corner's, and translating between any two costs a matching.
 
 ### 6. The numbers, side by side
 $\sigma=(0.420\ \mathrm{GeV})^2=0.1764\ \mathrm{GeV}^2$, so at $1$ fm $=5.068\ \mathrm{GeV}^{-1}$ the linear term is $0.894$ GeV. The corner's Coulomb term there is $-\tfrac43\times0.2672/5.068=-0.0703$ GeV. The ratio is $12.7$.
@@ -75,7 +75,7 @@ three entries and no fourth.
 
 ## One-Sentence Version
 
-Symmetry, the lattice and large $N$ each substitute a different small parameter for $v/c$ and supply part of what the corner deleted, but none supplies the corner's coefficient, so none is the corner.
+Symmetry, the lattice and large $N$ each substitute a different small parameter for $v$ and supply part of what the corner deleted, but none supplies the corner's coefficient, so none is the corner.
 
 ## What This Simplification Omits
 

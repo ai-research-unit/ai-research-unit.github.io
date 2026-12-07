@@ -23,7 +23,7 @@ $$
 
 ### 1. Only one of the two collapses touches the field
 
-$\varepsilon_{\mathrm{cls}}\to0$ changes the matter's currents and not the field's equations: the photon is classical at every $h/2\pi$. The $v/c\to0$ collapse does everything. The magnetic field is order $v/c$ relative to the electric one and its time derivative order $(v/c)^{2}$, so Faraday's law becomes $\nabla\times\mathbf E=0$ and Ampère's law loses its displacement current, which is of the same order.
+$\varepsilon_{\mathrm{cls}}\to0$ changes the matter's currents and not the field's equations: the photon is classical at every $h/2\pi$. The $v\to0$ collapse does everything. The magnetic field is order $v$ relative to the electric one and its time derivative order $(v)^{2}$, so Faraday's law becomes $\nabla\times\mathbf E=0$ and Ampère's law loses its displacement current, which is of the same order.
 
 ### 2. The equation that changes
 
@@ -43,7 +43,7 @@ The equations are elliptic: $\nabla^{2}\phi=-\rho/\epsilon_0$ has no $\partial_t
 
 | statement | corner | validity |
 |---|---|---|
-| DC circuit | Kirchhoff's node law | error $\sim(v/c)^{2}\sim10^{-23}$ for a drift velocity of $10^{-3}$ m/s |
+| DC circuit | Kirchhoff's node law | error $\sim(v)^{2}\sim10^{-23}$ for a drift velocity of $10^{-3}$ m/s |
 | magnetostatics | Biot–Savart | same |
 | charging capacitor | $\nabla\!\cdot\!\mathbf j\neq0$ | no solution; the displaced term is the repair |
 | antenna | no radiation | the $1/c^{3}$ field is omitted |
@@ -80,11 +80,11 @@ An elliptic equation needs a boundary condition and no initial condition, so the
 
 ## Five-Sentence Summary
 
-1. The double limit leaves electrostatics and magnetostatics, with the displacement current dropped because it is order $(v/c)^{2}$.
+1. The double limit leaves electrostatics and magnetostatics, with the displacement current dropped because it is order $(v)^{2}$.
 2. The equations are elliptic: infinite signal speed, no waves, instantaneous Coulomb and Biot–Savart fields.
 3. Taking the divergence of Ampère's law forces $\nabla\!\cdot\!\mathbf j=0$, so the continuity equation fails whenever charge accumulates.
 4. Maxwell's displacement current is exactly the term that restores continuity.
-5. The corner is the DC circuit theory, exact to $(v/c)^{2}\sim10^{-23}$, and its cleanest failure is the charging capacitor.
+5. The corner is the DC circuit theory, exact to $(v)^{2}\sim10^{-23}$, and its cleanest failure is the charging capacitor.
 
 ## One-Sentence Version
 

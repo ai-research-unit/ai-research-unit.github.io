@@ -41,7 +41,7 @@ $g=2$ coupling, so $c_F$ is $g/2$ and $c_F-1$ is the anomaly itself: $c_F-1=a_e=
 while $g-2=\alpha/\pi=2.32\times10^{-3}$ is twice that. A shorthand writes the one-loop coefficient as
 $c_F=1+\alpha/\pi$; that is $g$'s own expansion written into $c_F$'s slot, and the two differ by exactly the factor
 of two in $g=2c_F$. With $c_F$ multiplying $(e/2m)\boldsymbol\sigma\cdot\mathbf B$ once, the value is
-$1+\alpha/2\pi$ and the moment is $g=2+\alpha/\pi$. The expansion parameter is $v/c\sim Z\alpha$, so the
+$1+\alpha/2\pi$ and the moment is $g=2+\alpha/\pi$. The expansion parameter is $v\sim Z\alpha$, so the
 truncation error is $(Z\alpha)^{2}=5.3\times10^{-5}$.
 
 ## Fields, Representations and Admissible Terms
@@ -89,7 +89,7 @@ $10^{10}$. The other two coefficients' one-loop constants are not separately mea
 enters the hydrogen spectrum, and the combination is not a single coefficient. That asymmetry is the reason the
 table is worth printing: it separates a coefficient that is an observable from two that are bookkeeping.
 
-**The remainder.** The truncation at order $1/m^{3}$ leaves an error of order $(v/c)^{2}$ relative to the leading
+**The remainder.** The truncation at order $1/m^{3}$ leaves an error of order $(v)^{2}$ relative to the leading
 binding, which at the atomic scale is $(Z\alpha)^{2}=5.3\times10^{-5}$. The error is uniform in the coefficients: all
 four are known to that relative accuracy at the atomic scale, and none is known better.
 

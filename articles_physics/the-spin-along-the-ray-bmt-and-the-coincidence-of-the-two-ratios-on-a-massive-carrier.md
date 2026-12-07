@@ -1,4 +1,4 @@
-# __The Spin Along the Ray: BMT and the Coincidence $\varepsilon=v/c$ on a Massive Carrier__
+# __The Spin Along the Ray: BMT and the Coincidence $\varepsilon=v$ on a Massive Carrier__
 
 ----> <a href="../articles_physics_simplified/the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -79,7 +79,7 @@ $\lambda=2\pi/p$ with $p=\gamma mv$, so the short-wavelength parameter is
 $\varepsilon=1/(pL)=(\lambda_{m_e}/(2\pi L))\,c/(\gamma v)$. For a Coulomb centre the bracket is $Z\alpha$, so
 $\varepsilon=Z\alpha\,c/(\gamma v)$: at $\gamma=1$ the parameter is larger than $Z\alpha$ and grows as the
 carrier slows, and it falls only as the carrier becomes ultra-relativistic. The short-wavelength corner is therefore
-a high-velocity corner on a massive carrier, and $\varepsilon$ and $v/c$ are one number up to the factor
+a high-velocity corner on a massive carrier, and $\varepsilon$ and $v$ are one number up to the factor
 $\lambda_{m_e}/(2\pi L)$ — the identity the title calls the coincidence. On a massless carrier the wavelength and
 the speed are both fixed by the energy, and the two parameters collapse into the single statement $v=c$.
 

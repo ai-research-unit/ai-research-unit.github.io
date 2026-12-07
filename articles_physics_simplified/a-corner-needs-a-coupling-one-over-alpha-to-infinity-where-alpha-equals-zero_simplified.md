@@ -51,7 +51,7 @@ Three categories, three verdicts on one corner.
 
 ### 6. Why it is the fifth corner
 
-The four coordinates $\hbar$, $v/c$, $\varepsilon$, $1/N$ are all ratios the layer can form. $1/\alpha$ is not.
+The four coordinates $\hbar$, $v$, $\varepsilon$, $1/N$ are all ratios the layer can form. $1/\alpha$ is not.
 That is why the layer counts four corners and not five, seen from the coupling side.
 
 ### 7. A coupling's only seat is a vertex, and the layer has none

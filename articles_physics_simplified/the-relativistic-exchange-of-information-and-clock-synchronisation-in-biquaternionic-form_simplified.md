@@ -50,7 +50,7 @@ $$
 the positive root taken because $d\tilde R_\Phi$ is timelike along a physical worldline, so $\langle d\tilde R_\Phi\rangle_{\natural}<0$; factoring the coordinate time,
 
 $$
-d\tau=\sqrt{1-\frac{\vec v^{2}}{c^{2}}}\,dr'_t=\frac{dr'_t}{\gamma},\qquad \vec v=\frac{d(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z)}{dr'_t},\qquad \gamma=\Bigl(1-\frac{\vec v^{2}}{c^{2}}\Bigr)^{-1/2},
+d\tau=\sqrt{1-\vec v^{2}}\,dr'_t=\frac{dr'_t}{\gamma},\qquad \vec v=\frac{d(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z)}{dr'_t},\qquad \gamma=\Bigl(1-\vec v^{2}\Bigr)^{-1/2},
 $$
 
 which is the standard time-dilation relation, the clock's reading between two events being $\delta\tau=\int_{A}^{B}\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}/c=\int_{r'_{t,A}}^{r'_{t,B}}\sqrt{1-\vec v(r'_t)^{2}/c^{2}}\,dr'_t$.
@@ -83,7 +83,7 @@ independent of $\varepsilon$. So the one-way speed of light is conventional and 
 
 ### 4. The k-factor is the exchange ratio
 
-For two observers receding at relative speed $v_b$, with emission interval $\delta\tau_A$ and reception interval $\delta\tau_B$, Bondi's *k-factor* is $k=\delta\tau_B/\delta\tau_A$ — the complete description of the exchange, since from $k$ and the direction both the relative speed and the relative clock rate are recovered. The receding observer receives $\omega_{\mathrm{rec}}=\gamma\omega_0(1-\beta)$ with $\beta=v_b/c$, so
+For two observers receding at relative speed $v_b$, with emission interval $\delta\tau_A$ and reception interval $\delta\tau_B$, Bondi's *k-factor* is $k=\delta\tau_B/\delta\tau_A$ — the complete description of the exchange, since from $k$ and the direction both the relative speed and the relative clock rate are recovered. The receding observer receives $\omega_{\mathrm{rec}}=\gamma\omega_0(1-\beta)$ with $\beta=v_b$, so
 
 $$
 k=\frac{1}{\gamma(1-\beta)}=\sqrt{\frac{1+\beta}{1-\beta}},
@@ -95,7 +95,7 @@ Factors multiply under composition: for collinear legs, $2\pi\nu_{AC}=2\pi\nu_{A
 
 ### 5. Simultaneity is frame-dependent
 
-Let frame $S_2$ move with $\vec v_b=v_b\vec u_x$ relative to $S$, each synchronising by the Einstein rule, the boost biquaternion being $\tilde U=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_x$ with $\tanh\theta_{\mathrm{rpd}}=v_b/c$. For a displacement $i a\,e_t+\vec A$ with $a=c\,\delta r'_t$, the scalar component transforms as
+Let frame $S_2$ move with $\vec v_b=v_b\vec u_x$ relative to $S$, each synchronising by the Einstein rule, the boost biquaternion being $\tilde U=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_x$ with $\tanh\theta_{\mathrm{rpd}}=v_b$. For a displacement $i a\,e_t+\vec A$ with $a=c\,\delta r'_t$, the scalar component transforms as
 
 $$
 a=\gamma\bigl(a_2+\beta A_{2,\parallel}\bigr),\qquad A_{2,\parallel}=\vec u_x\cdot\vec A_2,
@@ -111,7 +111,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 the events are not simultaneous in $S$, their time separation being proportional to their spatial separation in $S_2$. A direct rotor computation reproduces this for $\beta=0.3,0.6,-0.8$ and both signs of $\delta x_2$; two clocks $2.4683\times10^{34}$ apart in a frame moving at $\beta=0.6$ are desynchronised, as seen from the rest frame, by $\gamma v_b\,L/c^{2}\approx1.8500\times10^{34}$.
 
-This is the quantitative *relativity of simultaneity*: the set of events $S_2$ calls simultaneous — a surface of constant $r'_{t,2}$ — is tilted with respect to the surfaces of constant $r'_t$ by an amount proportional to the separation along the motion, so a grid of clocks synchronised by the radar method in $S_2$ is not a grid of synchronised clocks as judged by $S$, the difference being first order in $v_b/c$ and linear in the separation. The invariant statement that survives is that the round-trip time between two clocks is the same in every frame, and so is the proper time along a given worldline; the relativity of simultaneity is the price of converting these invariants into a global time coordinate, and the conversion is a convention.
+This is the quantitative *relativity of simultaneity*: the set of events $S_2$ calls simultaneous — a surface of constant $r'_{t,2}$ — is tilted with respect to the surfaces of constant $r'_t$ by an amount proportional to the separation along the motion, so a grid of clocks synchronised by the radar method in $S_2$ is not a grid of synchronised clocks as judged by $S$, the difference being first order in $v_b$ and linear in the separation. The invariant statement that survives is that the round-trip time between two clocks is the same in every frame, and so is the proper time along a given worldline; the relativity of simultaneity is the price of converting these invariants into a global time coordinate, and the conversion is a convention.
 
 ### 6. Transport, the twin effect, and the failure of transitivity
 
@@ -124,7 +124,7 @@ $$
 the integrand being at most unity, with equality only for a clock at rest in the frame. A clock carried from $A$ to $B$ and back reads less than one that stayed, the deficit being
 
 $$
-r'_{t,B}-r'_{t,A}-\delta\tau=\int\Bigl(1-\sqrt{1-\frac{\vec v^{2}}{c^{2}}}\Bigr)dr'_t\approx\int\frac{\vec v^{2}}{2c^{2}}\,dr'_t
+r'_{t,B}-r'_{t,A}-\delta\tau=\int\Bigl(1-\sqrt{1-\vec v^{2}}\Bigr)dr'_t\approx\int\frac{\vec v^{2}}{2c^{2}}\,dr'_t
 $$
 
 for a slow journey. For $v(r'_t)=0.8c\sin(2\pi\,r'_t/T)$ over $T=10$, which carries the clock away and back, a direct quadrature gives $\delta\tau\approx8.125496$ against the staying clock's $T=10$: the travelled clock reads about $1.87$ units less, and since the clocks meet again the deficit needs no synchronisation convention. This is the *twin effect*, a statement about worldlines and not about frames: the two clocks are not symmetric, since only one has a worldline that is not a single inertial straight line, and the inertial worldline between two timelike-separated events *maximizes* the proper time. Transport gives a synchronisation depending on the clock's history, so it is not by itself a definition of distant simultaneity; in the limit of arbitrarily slow transport the accumulated dilation vanishes, an amount of order $vL/c^{2}$ over a distance $L$ at speed $v$, and the two conventions coincide — the standard *slow clock transport* result. The radar convention is preferred not because transport is wrong, but because the radar rule is defined directly in terms of the null exchanges the algebra supplies, while transport introduces an additional dynamical assumption about the clock's response to acceleration.

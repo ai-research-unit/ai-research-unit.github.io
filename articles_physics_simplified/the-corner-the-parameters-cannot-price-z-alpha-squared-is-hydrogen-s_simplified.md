@@ -19,7 +19,7 @@ $$
 
 ### 1. The velocity is the parameter
 
-A Coulomb bound state has $v=Z\alpha c$, so in hydrogen $v/c=7.3\times10^{-3}$ and $(v/c)^2=5.3\times10^{-5}$. The binding energy is $E=-Z^2\alpha^2m_ec^2/2$, so the corner's small number and the bound state's binding are one number seen twice.
+A Coulomb bound state has $v=Z\alpha c$, so in hydrogen $v=7.3\times10^{-3}$ and $(v)^2=5.3\times10^{-5}$. The binding energy is $E=-Z^2\alpha^2m_ec^2/2$, so the corner's small number and the bound state's binding are one number seen twice.
 
 ### 2. The corner is tested at its second order
 

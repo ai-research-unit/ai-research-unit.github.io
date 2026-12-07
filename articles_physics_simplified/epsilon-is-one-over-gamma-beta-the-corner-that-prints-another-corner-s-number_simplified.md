@@ -16,7 +16,7 @@ $$
 | corner | coordinate | good when | which end of $\beta$ |
 |---|---|---|---|
 | short-wavelength | $\varepsilon=1/(\gamma\beta)$ | $\varepsilon\to0$ | $\beta\to1$ |
-| non-relativistic | $v/c=\beta$ | $\beta\to0$ | $\beta\to0$ |
+| non-relativistic | $v=\beta$ | $\beta\to0$ | $\beta\to0$ |
 
 The map $\beta\mapsto1/(\gamma\beta)$ is monotone on $(0,1)$, so it reparametrises the interval rather than adding a second one. The two corners are good at opposite ends of the same coordinate.
 
@@ -46,7 +46,7 @@ The momentum is $p=\gamma mc\beta$, so $p/(mc)=\gamma\beta$ and $mc/p=1/(\gamma\
 
 ### 4. The limit runs backwards
 
-$\varepsilon\to0$ is $p\to\infty$, so it is $\beta\to1$: the short-wavelength corner is the ultra-relativistic end. The velocity corner $v/c\to0$ is $\beta\to0$, the opposite end of the same coordinate. The two corners are good at opposite speeds.
+$\varepsilon\to0$ is $p\to\infty$, so it is $\beta\to1$: the short-wavelength corner is the ultra-relativistic end. The velocity corner $v\to0$ is $\beta\to0$, the opposite end of the same coordinate. The two corners are good at opposite speeds.
 
 ### 5. The values depend on one column
 

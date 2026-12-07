@@ -45,7 +45,7 @@ The gravitational coupling enters once, through $\kappa^{2}=16\pi$, and $r_{s}=2
 
 ## The Source in the Static Weak Field
 
-**The source.** A static, non-relativistic distribution of matter has one component that matters: the energy density. In the frame letters, $T_{00}=\rho$, where $\rho$ is the mass density, and every other component is smaller than $T_{00}$ by at least one power of $v/c$ or is zero. This is the standard Newtonian truncation, and it is where the corpus's transcription begins.
+**The source.** A static, non-relativistic distribution of matter has one component that matters: the energy density. In the frame letters, $T_{00}=\rho$, where $\rho$ is the mass density, and every other component is smaller than $T_{00}$ by at least one power of $v$ or is zero. This is the standard Newtonian truncation, and it is where the corpus's transcription begins.
 
 **The equation.** The corpus's linearised equation, as written in *Linearized Gravity in Biquaternionic Form* and used again in *Gravitational Waves in Biquaternionic Form*, is
 

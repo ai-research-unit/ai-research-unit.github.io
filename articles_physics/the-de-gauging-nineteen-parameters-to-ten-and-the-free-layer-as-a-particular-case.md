@@ -212,8 +212,8 @@ De-gauging does not replace the six coordinates; it composes with them. Each cor
 |---|---|---|---|
 | $1$ | none, the general display | the free list itself | yes, and it is the layer's own definition |
 | $2$ | $\varepsilon_{\mathrm{cls}}\to0$ | free Maxwell, Proca, Dirac, Klein–Gordon | yes, the canonical case |
-| $3$ | $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$ | a free Newtonian particle with a spin that does not precess | yes, at $v/c\to0$ |
-| $4$ | $v/c\to0$ | free Pauli, then free Schrödinger | yes, at $v/c\to0$ |
+| $3$ | $\varepsilon_{\mathrm{cls}}\to0$, then $v\to0$ | a free Newtonian particle with a spin that does not precess | yes, at $v\to0$ |
+| $4$ | $v\to0$ | free Pauli, then free Schrödinger | yes, at $v\to0$ |
 | $5$ | $\varepsilon_{\mathrm{cls}}\to0$, $\partial S$ large | a straight-line phase with no potential | yes, kinematic face only |
 | $6$ | $p/\Lambda\to0$ | the free $d\le4$ theory, with no contact term | yes, but the corner's own content dies |
 | $7$ | $1/N\to0$, gradients | the free-streaming relativistic spin fluid, $p=\varepsilon/3$ | yes, the fluid face |
@@ -223,7 +223,7 @@ A "yes" in the last column means the layer, and the category is one step further
 
 Case 2 is the canonical one, and the reason is structural. It is the only corner whose own move already reaches the free *field equations*, so composing it with de-gauging yields the four free Lagrangians as equations rather than as a list of rows. Case 2 alone gives classical Yang–Mills, a nonlinear Klein–Gordon and a Dirac field coupled to a connection, all of which are interacting; de-gauging is what removes the interaction, and the composition is the layer proper.
 
-Cases 3 and 4 land on the layer's non-relativistic faces, and that is a statement about the layer, not a failure of the composition. The free layer is relativistic; its $v/c\to0$ is free Newtonian mechanics and free Schrödinger, and those are particular cases *of the layer* rather than substitutes for it. The corpus keeps them in their own corners — *the Standard Model's composite corner* and *the non-relativistic limit* — and files the relativistic free equations here, which is the same partition seen from the menu.
+Cases 3 and 4 land on the layer's non-relativistic faces, and that is a statement about the layer, not a failure of the composition. The free layer is relativistic; its $v\to0$ is free Newtonian mechanics and free Schrödinger, and those are particular cases *of the layer* rather than substitutes for it. The corpus keeps them in their own corners — *the Standard Model's composite corner* and *the non-relativistic limit* — and files the relativistic free equations here, which is the same partition seen from the menu.
 
 Case 6 is the composition that is well defined and empty. The Fermi theory's entire content is $G_F$, and $G_F/\sqrt2=g^2/8M_W^2$ goes to zero under the ray at fixed $M_W$. So the composition is the free $d\le4$ theory, which is Force-Free, and it is empty of the corner's characteristic result: the muon lifetime is not merely inaccurately predicted, it is not predicted. A composition can be correct and useless, and saying so is cheaper than hiding it.
 

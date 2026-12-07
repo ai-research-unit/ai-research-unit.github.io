@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 2, coordinate $v/c\to0$. The number this article examines, $113$ MeV, does not exist in the
+**The corner.** Corner 2, coordinate $v\to0$. The number this article examines, $113$ MeV, does not exist in the
 density: it needs a wavefunction, and the wavefunction needs the corner's potential. So the number is corner-only, and
 the article's claim is that it is also the number that shows the corner's scaling failing.
 
@@ -36,7 +36,7 @@ has no leptonic coupling.
 ## What the Coefficient Is For
 
 **Why the number is corner-only.** The gap is the difference of two energies of two states of one potential. Without
-the potential there are no states; without $v/c\to0$ there is no two-state description. So the number is a property of
+the potential there are no states; without $v\to0$ there is no two-state description. So the number is a property of
 the corner's model and not of the density, and that is why it is quoted in this slot.
 
 **The gap's two factors.** It is proportional to $\alpha_s$ from the operator and to $\lvert\psi(0)\rvert^2$ from the

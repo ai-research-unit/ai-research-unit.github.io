@@ -125,7 +125,7 @@ Transcribed: Israel–Stewart theory. Three relaxation equations, six transport 
 
 Added: nothing but the notation and the inheritance. The relaxation equations are written on elements with low indices; the comoving derivative is a contraction with the flow's components; and the positivity section inherits the Hermiticity declaration of [The Local Entropy Current](the-local-entropy-current.html) rather than writing a fresh $\mathrm{Re}$, which is the one respect in which the article is more than a transcription.
 
-$v_{\mathrm{frt}}/c$ is $0.4472$ at $(0.1,0.5)$ and $(0.2,1.0)$, $1.0000$ at $(0.5,0.5)$ and $1.4142$ at $(1.0,0.5)$ — the last is acausal and the article says so. At $k=2\times10^{15}\,\mathrm{m^{-1}}$ with $D_{\mathrm{th}}=2\times10^{-16}\,\mathrm{m}$ and $\tau_q=3.3356\times10^{-24}\,\mathrm{s}$ the root is $0.741\,620-0.500\,000\,i$; at $D_{\mathrm{th}}=5\times10^{-17}\,\mathrm{m}$ the roots are purely imaginary and the mode is over-damped, with the threshold at $6.25\times10^{-17}\,\mathrm{m}$.
+$v_{\mathrm{frt}}$ is $0.4472$ at $(0.1,0.5)$ and $(0.2,1.0)$, $1.0000$ at $(0.5,0.5)$ and $1.4142$ at $(1.0,0.5)$ — the last is acausal and the article says so. At $k=2\times10^{15}\,\mathrm{m^{-1}}$ with $D_{\mathrm{th}}=2\times10^{-16}\,\mathrm{m}$ and $\tau_q=3.3356\times10^{-24}\,\mathrm{s}$ the root is $0.741\,620-0.500\,000\,i$; at $D_{\mathrm{th}}=5\times10^{-17}\,\mathrm{m}$ the roots are purely imaginary and the mode is over-damped, with the threshold at $6.25\times10^{-17}\,\mathrm{m}$.
 
 Why the four transcriptions are the category's spine. Each is the point at which the framework touches a standard result and can be checked against it; a category with no such points would be unfalsifiable, and the ledger's first recommendation to a reader is to read the four first.
 
@@ -246,7 +246,7 @@ Ten questions are open, and the ledger names them so that the next article need 
 | $\omega_{\mathrm{vrt},\imath\jmath}$ | Vorticity |
 | $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$ | Causal front speed |
 | $\tau_q$, $\tau_\pi$, $\tau_\Pi$ | Relaxation times |
-| $\beta_{\mathrm{vel}}=\vec v/c$, $\gamma$ | Velocity and boost factor |
+| $\beta_{\mathrm{vel}}=\vec v$, $\gamma$ | Velocity and boost factor |
 | $\zeta$, $\digamma_{\mathrm{vis}}$, $\kappa_{\mathrm{th}}$ | Bulk viscosity, shear viscosity, conductivity |
 | $k_B$ | Boltzmann's constant |
 | $\mathrm{Sc}$, $\langle\ \rangle_{\natural}$ | Scalar part, quaternionic norm |

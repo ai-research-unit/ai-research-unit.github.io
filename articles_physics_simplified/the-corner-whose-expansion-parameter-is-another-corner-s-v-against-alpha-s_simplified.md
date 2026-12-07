@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** Corner 2's expansion parameter is $v^2$, but the virial theorem ties it to the coupling: $v=C_F\alpha_s/n$. So $v$ and $\alpha_s$ are not independent, a $v/c\to0$ limit at fixed $\alpha_s$ does not exist, and the number $v^2$ is booked to the coupling at the state's scale. At $6.5353\times10^{-20}$, $v^2=0.127$; at the bound state's $0.539$, $v^2=0.517$; charm's measured $0.25$ sits between them.
+**Claim.** Corner 2's expansion parameter is $v^2$, but the virial theorem ties it to the coupling: $v=C_F\alpha_s/n$. So $v$ and $\alpha_s$ are not independent, a $v\to0$ limit at fixed $\alpha_s$ does not exist, and the number $v^2$ is booked to the coupling at the state's scale. At $6.5353\times10^{-20}$, $v^2=0.127$; at the bound state's $0.539$, $v^2=0.517$; charm's measured $0.25$ sits between them.
 
 $$
 \boxed{\;v_n=\frac{C_F\alpha_s}{n},\qquad
@@ -18,7 +18,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 2, the non-relativistic limit |
-| coordinate | $v/c\to0$ |
+| coordinate | $v\to0$ |
 | term deleted | $-\vec p^{\,4}/(8m^3)$ and the pair terms at order $v^2$ |
 | number printed | $v^2=0.127$ at $6.5353\times10^{-20}$, $0.517$ at $1.7645\times10^{-20}$ |
 | refused | independence of $v$ and $\alpha_s$ |

@@ -69,7 +69,7 @@ $$
 where
 
 $$
-\gamma = \frac{1}{\sqrt{1 - \vec v^2/c^2}}
+\gamma = \frac{1}{\sqrt{1 - \vec v^{2}}}
 $$
 
 is the Lorentz factor. The scalar part of $\tilde{V}_{\Phi}$ is imaginary ($i\gamma c$) and the vector part is real ($\gamma\vec v$), so $\tilde{V}_{\Phi}$ lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, like the four-position. In compact form,
@@ -261,7 +261,7 @@ These identities are algebraic, not physical. They are the reason the biquaterni
 | $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
 | $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | Speed of light in vacuum |
 | $\vec v$ | Particle three-velocity |
-| $\gamma = 1/\sqrt{1 - \vec v^2/c^2}$ | Lorentz factor |
+| $\gamma = 1/\sqrt{1 - \vec v^{2}}$ | Lorentz factor |
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position biquaternion |
 | $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | Four-velocity biquaternion |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ | Four-momentum biquaternion |

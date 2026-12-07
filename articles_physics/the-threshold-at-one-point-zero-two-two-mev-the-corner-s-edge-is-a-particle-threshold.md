@@ -153,7 +153,7 @@ Every corner ends somewhere. The question is what kind of object ends it.
 | corner | lower edge | upper ceiling | kind of ceiling |
 |---|---|---|---|
 | loop | $\varepsilon_{\mathrm{cls}}\to0$ | Landau pole at $\Lambda_{\mathrm{QCD}}$ | a coupling's breakdown |
-| non-relativistic | $v/c\to0$ | $2m_ec^{2}=1.022$ MeV | a particle threshold |
+| non-relativistic | $v\to0$ | $2m_ec^{2}=1.022$ MeV | a particle threshold |
 | decoupling | $p/\Lambda\to0$ | $\Lambda$, unnamed | a matching scale |
 | mean-field | $1/N\to0$ | $N=3$ | a count |
 | short-wavelength | $\varepsilon\to0$ | the apparatus's resolution | an experimental limit |

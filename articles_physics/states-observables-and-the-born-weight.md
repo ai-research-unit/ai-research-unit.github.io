@@ -45,7 +45,7 @@ The sixth claim is that the state space is a slice, and that the slice is not Lo
 The seventh claim is that a particle of definite velocity has a state, and the velocity is its Bloch vector. For a particle of mass $m$ and velocity $\vec v$ the state element is $\tfrac12(e_t+i\vec s_{\Psi})$, with
 
 $$
-\vec s_{\Psi}=-\frac{\vec v}{c},
+\vec s_{\Psi}=-\vec v,
 \qquad
 N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{mc^{2}}{E}\Bigr)^{2},
 \qquad
@@ -646,14 +646,14 @@ A particle of definite velocity has a state, and the velocity fixes the state. F
 $$
 \tilde{Ϛ}_\Psi=\tfrac12\Bigl(e_t+i\vec s_{\Psi}\Bigr),
 \qquad
-\vec s_{\Psi}=-\frac{\vec v}{c},
+\vec s_{\Psi}=-\vec v,
 \qquad
 N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{mc^{2}}{E}\Bigr)^{2},
 \qquad
 S_{\mathrm{lin}}(\tilde{Ϛ}_\Psi)=\tfrac12\Bigl(\frac{mc^{2}}{E}\Bigr)^{2}.
 $$
 
-The state's radius is $\beta=\lvert\vec v\rvert/c$ and its axis is the direction of motion reversed. The sign is the sign of the phase in the wave function; the magnitude is not a convention.
+The state's radius is $\beta=\lvert\vec v\rvert$ and its axis is the direction of motion reversed. The sign is the sign of the phase in the wave function; the magnitude is not a convention.
 
 **The positivity of the state and the causality of the momentum are one condition.** The state is positive exactly when $\lvert\vec s_{\Psi}\rvert\le1$, which is $\lvert\vec v\rvert\le c$, which is $E\ge\lvert\vec p\rvert c$, which is the statement that the four-momentum is future timelike or null. A spacelike momentum gives an element with $\lvert\vec s_{\Psi}\rvert>1$, which is not a state, and a past-pointing momentum gives a negative scalar part. **The state space is the future cone of the material sector**, and the ball's boundary is the light cone:
 
@@ -680,7 +680,7 @@ A boost acts on the ball as velocity addition, which is the statement that the b
 The velocity is read off the state, and the two differ only by the factor $c$.
 
 $$
-\frac{\tilde V_\Phi}{c}=i\,e_t+\frac{\vec v}{c}=i\,e_t-\vec s_{\Psi},
+\frac{\tilde V_\Phi}{c}=i\,e_t+\vec v=i\,e_t-\vec s_{\Psi},
 \qquad
 \tilde V_\Phi=ic\,e_t+\vec v .
 $$
@@ -712,7 +712,7 @@ The correspondence explains the asymmetry of the two preserved groups. The mater
 
 ### I.12.m — The State Is a Ray and Not a Vector
 
-Read: the state $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_{\Psi})$, the idempotents $\tilde\Pi_{\mathrm{id},1}(\vec u)$, and the Bloch vector $\vec s_{\Psi}=-\vec v/c$.
+Read: the state $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_{\Psi})$, the idempotents $\tilde\Pi_{\mathrm{id},1}(\vec u)$, and the Bloch vector $\vec s_{\Psi}=-\vec v$.
 
 The two objects that the standard formalism calls a state are different here, and only one of them is in this sector. A state vector is an element of the spinor module; the state of this entry is an element of the sector. The map between them is the rank-one construction, $\xi\mapsto\xi\xi^{*}$, and it is not injective: two spinors that differ by a central phase give the same idempotent. The phase is the one thing the map loses, and it is lost because it is central.
 
@@ -858,7 +858,7 @@ Boundary. The statement is about the normalised state space, not about the algeb
 
 ### I.12.y — The Ball Is the Velocity Space
 
-Read: $\tilde V_\Phi/c=i\,e_t+\vec v/c=i\,e_t-\vec s_{\Psi}$, and $N(\tilde{Ϛ}_\Psi)=\tfrac14\gamma^{-2}$.
+Read: $\tilde V_\Phi/c=i\,e_t+\vec v=i\,e_t-\vec s_{\Psi}$, and $N(\tilde{Ϛ}_\Psi)=\tfrac14\gamma^{-2}$.
 
 The dictionary makes the ball the set of velocities. Inverting the preparation map turns a normalised state into a four-velocity over $c$, and the inverse is defined on the whole ball. The centre is the rest frame, the boundary is the speed of light, and the radius is the speed fraction. The positivity of the state and the causal bound on a velocity are the same inequality, and this is the entry's sharpest structural statement.
 
@@ -882,7 +882,7 @@ The interior metric is not supplied. The algebra gives the Fubini–Study metric
 
 The entanglement reading is a reading. The identity $\mathcal{C}=2\sqrt{N}$ is exact for a pure state of two carrier copies and uses the standard concurrence formula; the framework computes $N$ and does not define an entanglement measure. The thermal reading likewise requires the Gibbs construction, which is an assumption about the state and not a theorem about the sector.
 
-There is no element that is both a position and a state. The state is $\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}=-\vec v/c$, and the velocity is read from it as $\tilde V_\Phi/c=i\,e_t-\vec s_{\Psi}$. The four-position is a different element with different numbers, and no factor carries one into the other. The naming of that state as the state of a particle of that velocity is an interpretation, and its scope is stated in §*The State of a Particle of Definite Velocity*.
+There is no element that is both a position and a state. The state is $\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}=-\vec v$, and the velocity is read from it as $\tilde V_\Phi/c=i\,e_t-\vec s_{\Psi}$. The four-position is a different element with different numbers, and no factor carries one into the other. The naming of that state as the state of a particle of that velocity is an interpretation, and its scope is stated in §*The State of a Particle of Definite Velocity*.
 
 No claim is made about the measurement problem. The entry computes weights and states that the update of a state after a measurement requires Kraus operators that the interval does not fix. It says nothing about when a measurement occurs, about the reality of the state before it, or about the interpretation of the probability beyond its algebraic form.
 
@@ -940,8 +940,8 @@ The two entries of this section are one statement about one cone. A particle of 
 | the complex structure | $J_{\vec u}$ | $\tfrac12[\vec u,\cdot]=\vec u\times$ |
 | the Fubini–Study distance | $d_{\mathrm{FS}}$ | $\theta/2$ |
 | the trace distance | $D$ | $\sin d_{\mathrm{FS}}$ |
-| the state of a momentum | $\vec s_{\Psi}=-\vec v/c$ | radius $\beta$, axis reversed |
-| the velocity of a state | $\tilde V_\Phi/c=i\,e_t-\vec s_{\Psi}$ | $i\,e_t+\vec v/c$, read off the Bloch vector |
+| the state of a momentum | $\vec s_{\Psi}=-\vec v$ | radius $\beta$, axis reversed |
+| the velocity of a state | $\tilde V_\Phi/c=i\,e_t-\vec s_{\Psi}$ | $i\,e_t+\vec v$, read off the Bloch vector |
 
 ## Further Reading
 

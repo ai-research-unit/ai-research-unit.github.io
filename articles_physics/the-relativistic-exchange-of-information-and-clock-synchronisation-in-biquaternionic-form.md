@@ -16,7 +16,7 @@ The article develops the following.
 - **Einstein synchronisation is the round trip.** The reflection event is assigned the mid-time, $r'_{t,2} = (r'_{t,1}+r'_{t,3})/2$, and the distance is $L = c(r'_{t,3}-r'_{t,1})/2$. The assignment fixes the one-way speed of light by convention; only the round-trip speed is directly measured.
 - **The exchange of frequency is the k-factor.** The ratio of received to emitted intervals between two relatively moving observers is Bondi's $k = \sqrt{(1+\beta)/(1-\beta)}$, the reciprocal of the longitudinal Doppler factor of the companion article *Exercise: The Relativistic Doppler Effect*, and $k$-factors multiply under composition.
 - **Simultaneity is frame-dependent.** Under a boost the scalar component of a displacement transforms so that a set of clocks synchronised in one frame is desynchronised in another by $\delta r'_t = \gamma v_b\,\delta x_2/c^2$.
-- **A transported clock runs slow.** The interpretation of a clock carried along a worldline is the proper time of that worldline, $\delta\tau = \int\sqrt{1-\vec v^2/c^2}\,dr'_t \le r'_{t,B}-r'_{t,A}$, so a clock carried away and back reads less than one that stayed, and the inertial worldline between two events maximizes the proper time.
+- **A transported clock runs slow.** The interpretation of a clock carried along a worldline is the proper time of that worldline, $\delta\tau = \int\sqrt{1-\vec v^{2}}\,dr'_t \le r'_{t,B}-r'_{t,A}$, so a clock carried away and back reads less than one that stayed, and the inertial worldline between two events maximizes the proper time.
 - **Synchronisation is not transitive on a rotating platform.** The Sagnac effect makes the round trip directional, $\delta r'_t \simeq 4\vec\Omega\cdot\vec A/c^2$, so synchronising around a closed loop in the two directions gives two different results.
 
 The exchange discussed here is the classical exchange of signals. It is not the operator-theoretic content of the Hermitian sector $\mathbb{B}_{\Psi}$ treated in the companion article *States, Observables and the Born Weight*; the two share the algebra, and the information in question is carried by null displacements of $\mathbb{B}_{\Phi}$.
@@ -101,11 +101,11 @@ $$
 the positive root being taken because $d\tilde R_\Phi$ is timelike along a physical worldline, so that $\langle d\tilde R_\Phi\rangle_{\natural} < 0$ and $-\langle d\tilde R_\Phi\rangle_{\natural} > 0$. Factoring the coordinate time,
 
 $$
-\boxed{\;d\tau = \sqrt{1 - \frac{\vec v^2}{c^2}}\;dr'_t = \frac{dr'_t}{\gamma},
+\boxed{\;d\tau = \sqrt{1 - \vec v^{2}}\;dr'_t = \frac{dr'_t}{\gamma},
 \qquad
 \vec v = \frac{d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}{dr'_t},
 \qquad
-\gamma = \left(1-\frac{\vec v^2}{c^2}\right)^{-1/2}\;}
+\gamma = \left(1-\vec v^{2}\right)^{-1/2}\;}
 $$
 
 which is the standard time-dilation relation. The interpretation of the clock between two events on the worldline is the integral
@@ -206,7 +206,7 @@ so the received interval is longer by the reciprocal factor,
 $$
 \boxed{\;k = \frac{1}{\gamma(1-\beta)} = \sqrt{\frac{1+\beta}{1-\beta}},
 \qquad
-\beta = \frac{v_b}{c}\;}
+\beta = v_b\;}
 $$
 
 where the last equality uses $\gamma(1-\beta) = \sqrt{(1-\beta)/(1+\beta)}$. An approaching observer ($\theta = \pi$) receives at the reciprocal factor $k^{-1} = \sqrt{(1-\beta)/(1+\beta)}$. The two cases are the two signs of the exchange, and their product is unity, as it must be since reversing the relative velocity interchanges emission and reception.
@@ -248,7 +248,7 @@ Let frame $S_2$ move with velocity $\vec v_b = v_b\,\vec u_x$ relative to frame 
 $$
 \tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_x,
 \qquad
-\tanh\theta_{\mathrm{rpd}} = \frac{v_b}{c},
+\tanh\theta_{\mathrm{rpd}} = v_b,
 $$
 
 of the companion article *The Lorentz Transformation as a Biquaternionic Rotation*. For a displacement $\tilde{A}_{\Phi} = i a\,e_t + \vec A$ of $\mathbb{B}_{\Phi}$, with $a = c\,\delta r'_t$ and $\vec A = \delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, the scalar component transforms by the component action verified in the companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*:
@@ -273,7 +273,7 @@ The two events are not simultaneous in $S$: their time separation is proportiona
 
 ### What the Desynchronisation Means
 
-The relation $\delta r'_t = \gamma v_b\,\delta x_2/c^2$ is the quantitative form of the **relativity of simultaneity**. Its content is that the set of events that $S_2$ calls simultaneous — a surface of constant $r'_{t,2}$ — is tilted with respect to the surfaces of constant $r'_t$, by an amount proportional to the separation along the motion. A grid of clocks that $S_2$ has synchronised by the radar method is therefore not a grid of synchronised clocks as judged by $S$, and the two judgements differ by a term that is first order in $v_b/c$ and linear in the separation. This is the reason a boost cannot be a Galilean transformation, and the reason the composition of two non-collinear boosts carries a rotation; the latter belongs to the kinematics of the relativity series and is not developed here.
+The relation $\delta r'_t = \gamma v_b\,\delta x_2/c^2$ is the quantitative form of the **relativity of simultaneity**. Its content is that the set of events that $S_2$ calls simultaneous — a surface of constant $r'_{t,2}$ — is tilted with respect to the surfaces of constant $r'_t$, by an amount proportional to the separation along the motion. A grid of clocks that $S_2$ has synchronised by the radar method is therefore not a grid of synchronised clocks as judged by $S$, and the two judgements differ by a term that is first order in $v_b$ and linear in the separation. This is the reason a boost cannot be a Galilean transformation, and the reason the composition of two non-collinear boosts carries a rotation; the latter belongs to the kinematics of the relativity series and is not developed here.
 
 There is one invariant statement that survives the frame dependence: the round-trip time between two clocks is the same in every frame, and so is the proper time along a given worldline. The relativity of simultaneity is the price of converting these invariants into a global time coordinate, and the conversion is a convention. Once the convention is fixed by the radar rule in each frame, the two frames differ by exactly the desynchronisation computed above.
 
@@ -292,7 +292,7 @@ because the integrand is at most unity, with equality if and only if the clock i
 
 $$
 r'_{t,B} - r'_{t,A} - \delta\tau
-= \int\left(1-\sqrt{1-\frac{\vec v^2}{c^2}}\right)dr'_t
+= \int\left(1-\sqrt{1-\vec v^{2}}\right)dr'_t
 \;\approx\; \int\frac{\vec v^2}{2c^2}\,dr'_t
 $$
 
@@ -348,7 +348,7 @@ The exchange of information and the synchronisation of clocks are built from the
 
 1. **Signals are null displacements.** Two events are joined by a light signal exactly when their displacement is null, $|\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)| = c\,\delta r'_t$, that is, when it is a zero divisor of $\mathbb{B}$. The signal direction satisfies $\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \pm c\,\delta r'_t\,\vec u_{\mathrm s}$, and the retarded coordinate $r'_{\mathrm{ret},t} = r'_t-\vec u_{\mathrm s}\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/c$ is constant along an outgoing ray. A null plane wave has phase $Ξ = -\omega r'_{\mathrm{ret},t}/c$.
 
-2. **Clocks read proper time.** The proper time is $\delta\tau = \int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}/c = \int\sqrt{1-\vec v^2/c^2}\,dr'_t$, and the clock four-velocity is $\tilde{V}_{\Phi} = d\tilde R_\Phi/d\tau = \gamma(ic\,e_t+\vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$.
+2. **Clocks read proper time.** The proper time is $\delta\tau = \int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}/c = \int\sqrt{1-\vec v^{2}}\,dr'_t$, and the clock four-velocity is $\tilde{V}_{\Phi} = d\tilde R_\Phi/d\tau = \gamma(ic\,e_t+\vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$.
 
 3. **Einstein synchronisation is the round trip.** For emission at $r'_{t,1}$, reflection at $r'_{t,2}$, reception at $r'_{t,3}$, the null conditions give $r'_{t,2} = (r'_{t,1}+r'_{t,3})/2$ and the distance $L = c(r'_{t,3}-r'_{t,1})/2$. The split of the round trip into one-way times is fixed by the convention $r'_{t,2} = r'_{t,1}+\varepsilon(r'_{t,3}-r'_{t,1})$; the round-trip time is independent of $\varepsilon$, and only the two-way speed of light is measured.
 
@@ -356,7 +356,7 @@ The exchange of information and the synchronisation of clocks are built from the
 
 5. **Simultaneity is frame-dependent.** Under a boost the scalar component of a displacement transforms so that two events simultaneous in the moving frame are separated in time in the rest frame by $\delta r'_t = \gamma v_b\,\delta x_2/c^2$. A synchronised grid in one frame is desynchronised in another.
 
-6. **Transport and the twin effect.** A transported clock reads $\delta\tau = \int\sqrt{1-\vec v^2/c^2}\,dr'_t \le r'_{t,B}-r'_{t,A}$, with equality only for a clock at rest. Between two timelike-separated events the inertial worldline maximizes the proper time. Slow transport agrees with Einstein synchronisation in the limit of vanishing transport speed.
+6. **Transport and the twin effect.** A transported clock reads $\delta\tau = \int\sqrt{1-\vec v^{2}}\,dr'_t \le r'_{t,B}-r'_{t,A}$, with equality only for a clock at rest. Between two timelike-separated events the inertial worldline maximizes the proper time. Slow transport agrees with Einstein synchronisation in the limit of vanishing transport speed.
 
 7. **Non-transitivity on a rotating platform.** The Sagnac round-trip difference is $\delta r'_t = 4\vec\Omega\cdot\vec A/c^2$ to first order, so Einstein synchronisation is not transitive around a closed loop and no single-valued global time exists on the rotating platform, although every individual exchange remains well defined.
 
@@ -380,7 +380,7 @@ The exchange of information and the synchronisation of clocks are built from the
 | $Ξ = \mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural}) = -\omega r'_{\mathrm{ret},t}/c$ | Plane-wave phase |
 | $\tau$, $\delta\tau$ | Proper time |
 | $\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v)$, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ | Clock four-velocity |
-| $\beta = v_b/c$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |
+| $\beta = v_b$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |
 | $\tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | Boost rotor, $\tanh\theta_{\mathrm{rpd}}=\beta$ |
 | $r'_{t,1},r'_{t,2},r'_{t,3}$ | Emission, reflection and reception times of the radar round trip |
 | $\varepsilon$ | Reichenbach synchronisation parameter, $r'_{t,2}=r'_{t,1}+\varepsilon(r'_{t,3}-r'_{t,1})$ |

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/exercise-the-relativistic-doppler-effect.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The frequency an observer measures is an invariant contraction of the light's four-wavevector with the observer's four-velocity, $\omega_{\mathrm{obs}}=-\mathrm{Sc}(\tilde P_\Phi\tilde V_\Phi^{\natural})$ (scalar part of the product with the quaternion conjugate), which evaluates to $\omega_{\mathrm{obs}}=\gamma\omega_0(1-\beta\cos\theta)$ — so one formula, with $\gamma$ the Lorentz factor, $\beta=v_b/c$ the observer's speed in units of $c$, and $\theta$ the angle between the observer's velocity and the ray measured in the *source* frame, contains the longitudinal, transverse, aberration and beaming results.
+**Claim.** The frequency an observer measures is an invariant contraction of the light's four-wavevector with the observer's four-velocity, $\omega_{\mathrm{obs}}=-\mathrm{Sc}(\tilde P_\Phi\tilde V_\Phi^{\natural})$ (scalar part of the product with the quaternion conjugate), which evaluates to $\omega_{\mathrm{obs}}=\gamma\omega_0(1-\beta\cos\theta)$ — so one formula, with $\gamma$ the Lorentz factor, $\beta=v_b$ the observer's speed in units of $c$, and $\theta$ the angle between the observer's velocity and the ray measured in the *source* frame, contains the longitudinal, transverse, aberration and beaming results.
 
 ## The Load-Bearing Ideas
 

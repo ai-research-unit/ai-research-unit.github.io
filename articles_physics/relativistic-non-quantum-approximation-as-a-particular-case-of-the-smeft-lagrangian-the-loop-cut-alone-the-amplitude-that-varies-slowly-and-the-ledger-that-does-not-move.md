@@ -32,12 +32,12 @@ The four corners that share the pair of coordinates are the four quadrants of on
 
 | | $h$ kept | $\varepsilon_{\mathrm{cls}}\to0$ |
 |---|---|---|
-| $v/c$ kept | *Relativistic Quantum Theory*, Case $1$ | this category, Case $2$ |
-| $v/c\to0$ | *the non-relativistic limit*, Case $4$ | *the composite corner*, Case $3$ |
+| $v$ kept | *Relativistic Quantum Theory*, Case $1$ | this category, Case $2$ |
+| $v\to0$ | *the non-relativistic limit*, Case $4$ | *the composite corner*, Case $3$ |
 
 The two checks that fix the row and the column.
 
-*The row.* No article here sets $v/c$ to zero as a definition. The Dirac equation is kept with $\gamma_{0}$ and $\gamma_i$ on the same footing, the Proca equation is kept with its four-vector, and the fluid articles keep the relativistic transport. A category that had cut the velocity would begin with the Pauli equation rather than end at it.
+*The row.* No article here sets $v$ to zero as a definition. The Dirac equation is kept with $\gamma_{0}$ and $\gamma_i$ on the same footing, the Proca equation is kept with its four-vector, and the fluid articles keep the relativistic transport. A category that had cut the velocity would begin with the Pauli equation rather than end at it.
 
 *The column.* Every result is at tree order. The anomalous moment is **zero** here against $1.1597\times10^{-3}$ measured, the couplings are constants rather than functions of scale, and the $h\to\gamma\gamma$ amplitude is exactly zero. The absence of these three is the column's signature, and no velocity cut produces it.
 
@@ -61,9 +61,9 @@ Four things a reader expects to lose and does not.
 
 | Kept | Because |
 |---|---|
-| Lorentz invariance | $v/c$ has not moved |
+| Lorentz invariance | $v$ has not moved |
 | spin and its precession | the BMT equation is a tree-level equation, and Thomas precession is a tree-level kinematic effect |
-| antiparticles | $v/c$ has not moved, so the Dirac sea and pair creation remain |
+| antiparticles | $v$ has not moved, so the Dirac sea and pair creation remain |
 | the interaction | every vertex of the display is a tree-level vertex |
 
 The fourth is the one that separates this corner from the free layer, and the separation is easy to get wrong. [De-Gauging](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html) reaches *Biquaternion Universe Standard Model Force-Free* by taking the couplings to zero along a ray, and that is a **specialisation**: parameters move and the charge decouples. Case $2$ is an expansion: no parameter moves and nothing decouples. The two operations compose without commuting in content — the free layer at tree level is a legitimate further corner, but it is not this one.
@@ -200,7 +200,7 @@ The fluid subsections are the one place where the category's menu does not yet c
 
 ## Checks
 
-1. The quadrant. $\frac{h}{2\pi}$ cut and $v/c$ kept; the row is fixed by the relativistic equations, the column by the vanishing of $a_e$, the running and $h\to\gamma\gamma$.
+1. The quadrant. $\frac{h}{2\pi}$ cut and $v$ kept; the row is fixed by the relativistic equations, the column by the vanishing of $a_e$, the running and $h\to\gamma\gamma$.
 2. The cut. The loop sum is struck; no row of the census is a loop correction, so no row moves.
 3. The row count. $49\to49$ at the corner, and five rows in all across the three carriers — the same five as *Relativistic Quantum Theory*: two curvatures-or-kinetics, one scalar kinetic, one fermion kinetic, one vertex, one mass, as the carrier requires.
 4. The parameter count. $19\to19$ at the corner, and four in all across the three carriers: one mass per carrier and $e$.

@@ -43,7 +43,7 @@ plane. §9 is the mirror above $M_{VR}$. §10 is the checks.
 
 ### 1.1 The convention
 
-The other six coordinates are ratios whose small side is the physical one: $v/c$, $\alpha/\pi$, $\varepsilon_{\mathrm{ad}}$,
+The other six coordinates are ratios whose small side is the physical one: $v$, $\alpha/\pi$, $\varepsilon_{\mathrm{ad}}$,
 $p/\Lambda$, $1/N$. This one is written with the physical quantity in the denominator:
 
 $$

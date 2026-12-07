@@ -5,7 +5,7 @@
 
 **Claim.** In the relativistic central-force problem the inertial factor resisting the force is the relativistic mass $\gamma m$, not the rest mass $m$, and the mass-shell relation therefore produces a Binet equation $\frac{d^2u}{d\theta^2}+u=-\frac{(E-V)F(1/u)}{c^2L^2u^2}$ that is the non-relativistic one with $m$ replaced by $m_{\mathrm{rel}}=(E-V)/c^2$, whose inverse-square solution is a conic that precesses.
 
-**Symbols:** $\mathcal L_{\mathrm{part}}=-\frac{mc^2}{\gamma}-V(r)$ with $\gamma=1/\sqrt{1-\vec v^2/c^2}$; $E=\gamma mc^2+V(r)$ the generalized energy including rest energy; $\vec L=\vec r\times\vec p$ with $\vec p=\gamma m\vec v$ and $L=\lvert\vec L\rvert$; $V$ the potential energy, $F=-dV/dr$ the radial force, $\kappa$ the inverse-square coupling ($\kappa>0$ attractive); $m_{\mathrm{rel}}=(E-V)/c^2=\gamma m$; $u=1/r$; $p$ the semi-latus rectum, $e$ the eccentricity, $\omega^2=1-\kappa^2/(c^2L^2)$; $\mathcal A_{\mathrm{adv}}$ the apsidal advance per revolution; $\varepsilon=E-mc^2$; $c$ the speed of light.
+**Symbols:** $\mathcal L_{\mathrm{part}}=-\frac{mc^2}{\gamma}-V(r)$ with $\gamma=1/\sqrt{1-\vec v^{2}}$; $E=\gamma mc^2+V(r)$ the generalized energy including rest energy; $\vec L=\vec r\times\vec p$ with $\vec p=\gamma m\vec v$ and $L=\lvert\vec L\rvert$; $V$ the potential energy, $F=-dV/dr$ the radial force, $\kappa$ the inverse-square coupling ($\kappa>0$ attractive); $m_{\mathrm{rel}}=(E-V)/c^2=\gamma m$; $u=1/r$; $p$ the semi-latus rectum, $e$ the eccentricity, $\omega^2=1-\kappa^2/(c^2L^2)$; $\mathcal A_{\mathrm{adv}}$ the apsidal advance per revolution; $\varepsilon=E-mc^2$; $c$ the speed of light.
 
 ## The Load-Bearing Ideas
 

@@ -5,14 +5,14 @@
 
 ## Introduction
 
-**The claim.** This band is the Standard Model's composite corner — the corner that cuts $\varepsilon_{\mathrm{cls}}\to0$ first and $v/c\to0$ second — and it is the only corner defined as an **ordered composition**: $\varepsilon_{\mathrm{cls}}\to0$ first, then $v/c\to0$. Move the two coordinates the other way round and the result is a different theory — Newtonian mechanics with a Galilean spin that does not precess — so the corner's content is not "both limits" but "both limits in this order". The result is the ground floor: $p^2/2m+V$ with a spin, and a spin–orbit coupling of one half the value a naive substitution gives.
+**The claim.** This band is the Standard Model's composite corner — the corner that cuts $\varepsilon_{\mathrm{cls}}\to0$ first and $v\to0$ second — and it is the only corner defined as an **ordered composition**: $\varepsilon_{\mathrm{cls}}\to0$ first, then $v\to0$. Move the two coordinates the other way round and the result is a different theory — Newtonian mechanics with a Galilean spin that does not precess — so the corner's content is not "both limits" but "both limits in this order". The result is the ground floor: $p^2/2m+V$ with a spin, and a spin–orbit coupling of one half the value a naive substitution gives.
 
 **The answer.**
 
 $$
 \boxed{\;
 \begin{aligned}
-&\varepsilon_{\mathrm{cls}}\to0\ \text{then}\ v/c\to0 &&\text{the order is the case}\\
+&\varepsilon_{\mathrm{cls}}\to0\ \text{then}\ v\to0 &&\text{the order is the case}\\
 &H=\frac{p^{2}}{2m}+V(r)+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S &&\text{the Thomas half}\\
 &\text{three collapses: one spinor component, electrostatics, no loops} &&\text{the ledger}\\
 &\text{every other category lands here in a limit} &&\text{the corner is the floor}
@@ -28,12 +28,12 @@ The reconciliation in one sentence. The category is Case $3$ in the section's co
 
 ## The Corner and the Category
 
-The four quadrants of the $(h,\,v/c)$ plane, and this is the one with both coordinates cut.
+The four quadrants of the $(h,\,v)$ plane, and this is the one with both coordinates cut.
 
 | | $h$ kept | $\varepsilon_{\mathrm{cls}}\to0$ |
 |---|---|---|
-| $v/c$ kept | *Relativistic Quantum Theory*, Case $1$ | *the classical limit*, Case $2$ |
-| $v/c\to0$ | *the non-relativistic limit*, Case $4$ | this category, Case $3$ |
+| $v$ kept | *Relativistic Quantum Theory*, Case $1$ | *the classical limit*, Case $2$ |
+| $v\to0$ | *the non-relativistic limit*, Case $4$ | this category, Case $3$ |
 
 Two checks fix the row and the column, and the second is the one that matters.
 
@@ -51,20 +51,20 @@ $$
 \bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi
 \;\xrightarrow{\ \varepsilon_{\mathrm{cls}}\to0\ }\;
 \bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi\Big|_{\text{tree}}
-\;\xrightarrow{\ v/c\to0\ }\;
+\;\xrightarrow{\ v\to0\ }\;
 \tilde\Xi^\dagger\Bigl(\frac{\mathbf p^{2}}{2m}+V+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi .
 $$
 
-The first arrow leaves a classical spinning particle: a worldline, a four-velocity, a spin four-vector with $s\cdot u=0$, and the BMT equation for its precession. The second expands the BMT equation and the spin into powers of $v/c$, and the precession splits into two pieces with different origins and opposite signs:
+The first arrow leaves a classical spinning particle: a worldline, a four-velocity, a spin four-vector with $s\cdot u=0$, and the BMT equation for its precession. The second expands the BMT equation and the spin into powers of $v$, and the precession splits into two pieces with different origins and opposite signs:
 
 | Piece | Origin | Order |
 |---|---|---|
-| Larmor precession | the magnetic field in the particle's rest frame | $\mathcal O(v/c)$ |
-| Thomas precession | the rotation of the comoving frame, i.e. the Wigner rotation | $\mathcal O(v^{2}/c^{2})$, opposite sign |
+| Larmor precession | the magnetic field in the particle's rest frame | $\mathcal O(v)$ |
+| Thomas precession | the rotation of the comoving frame, i.e. the Wigner rotation | $\mathcal O(v^{2})$, opposite sign |
 
 Their sum is one half the Larmor value, and that half is the whole reason the corner exists as a separate case.
 
-The reversed order gives a different Hamiltonian, and the section's own table says so by writing "then". Read $\varepsilon_{\mathrm{cls}}\to0$ after $v/c\to0$ and the spin has become Galilean before the frame became non-relativistic: there is no comoving frame left to rotate, so there is no Thomas term, and the spin–orbit coefficient comes out twice too large.
+The reversed order gives a different Hamiltonian, and the section's own table says so by writing "then". Read $\varepsilon_{\mathrm{cls}}\to0$ after $v\to0$ and the spin has become Galilean before the frame became non-relativistic: there is no comoving frame left to rotate, so there is no Thomas term, and the spin–orbit coefficient comes out twice too large.
 
 Both routes are legitimate limits of the same Lagrangian and they do not reach the same number. That is not a remainder and not an error: it is the section's **exact demonstration** that two coordinates can fail to commute, and the difference is a physical term of the same order as the effect being computed. **The corpus's rule follows from it**: an article in this category must state which order produced its result, and this one is the order in which the spin is relativistic before the frame is.
 
@@ -107,7 +107,7 @@ One quantity survives the second collapse unchanged and it is worth naming, beca
 
 The corner's characteristic piece is not a row of the census, and this is the sharpest structural difference between this case and its neighbour.
 
-Rows $1$–$49$ contain no spin–orbit term. The display is written at dimension four, and a spin–orbit coupling is what appears when the fermion row is expanded to order $v^{2}/c^{2}$: it is a derived correction inside a row and not a piece added to the list. So Case $3$ produces a term the display does not carry as a row, while Case $2$ produced none at all.
+Rows $1$–$49$ contain no spin–orbit term. The display is written at dimension four, and a spin–orbit coupling is what appears when the fermion row is expanded to order $v^{2}$: it is a derived correction inside a row and not a piece added to the list. So Case $3$ produces a term the display does not carry as a row, while Case $2$ produced none at all.
 
 Compare the two ledgers, which is the section's own way of telling the moves apart.
 
@@ -169,8 +169,8 @@ Three coordinates contribute to any number computed here, and the largest is not
 
 | Source | Size in hydrogen |
 |---|---|
-| the velocity expansion at $\mathcal O(v^{2}/c^{2})$ | $5.3\times10^{-5}$ |
-| the next order, $\mathcal O(v^{4}/c^{4})$ | $2.8\times10^{-9}$ |
+| the velocity expansion at $\mathcal O(v^{2})$ | $5.3\times10^{-5}$ |
+| the next order, $\mathcal O(v^{4})$ | $2.8\times10^{-9}$ |
 | the loop, absent by construction | $1.2\times10^{-3}$ |
 
 The table is the category's most useful single statement, and it inverts the natural reading. A reader who takes this corner's fine structure as "hydrogen to $10^{-5}$" has quoted **the smallest of the three numbers**. The corner is a fine-structure calculation at $10^{-5}$ *of the fine structure*, and the loop correction it omits is a hundred times larger than the term it keeps beyond leading order.
@@ -199,9 +199,9 @@ A reader should read these blocks as the answer to a question the lattice raises
 
 ## Checks
 
-1. The quadrant. Both coordinates cut, in the order $\frac{h}{2\pi}$ then $v/c$; the section's table writes "then", and this article is that order.
+1. The quadrant. Both coordinates cut, in the order $\frac{h}{2\pi}$ then $v$; the section's table writes "then", and this article is that order.
 2. The corner. $H=p^{2}/2m+V+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\mathbf L\cdot\mathbf S$.
-3. The two precessions. Larmor at $\mathcal O(v/c)$ and Thomas at $\mathcal O(v^{2}/c^{2})$, opposite in sign, summing to one half.
+3. The two precessions. Larmor at $\mathcal O(v)$ and Thomas at $\mathcal O(v^{2})$, opposite in sign, summing to one half.
 4. The order. Reversed, the spin is Galilean, there is no comoving frame, and the coefficient is twice too large.
 5. The half is kinematic. It comes from the Lorentz group, so it is the same for a classical vector and a Pauli matrix.
 6. The terminality. Cases $2$ and $4$ both flow in; Case $3$ flows nowhere.
@@ -212,13 +212,13 @@ A reader should read these blocks as the answer to a question the lattice raises
 11. The rule. It is not a potential, so the selection rule against added potentials is not violated.
 12. $g=2$. Derived as the double-cover ratio; $\mu_B$ imported, because it needs $\frac{h}{2\pi}$.
 13. The refusals. The Lamb shift, $a_e$, the antiparticle, radiation — four, each counted from two cuts.
-14. The budget. $5.3\times10^{-5}$ from $v^{2}/c^{2}$, $2.8\times10^{-9}$ from $v^{4}/c^{4}$, $1.2\times10^{-3}$ from the absent loop.
+14. The budget. $5.3\times10^{-5}$ from $v^{2}$, $2.8\times10^{-9}$ from $v^{4}$, $1.2\times10^{-3}$ from the absent loop.
 15. The quadrature. $\epsilon$ and $\beta$ are one series and do not add in quadrature; the loop is independent and is absent.
 16. The neighbouring objects. The fluid block at Case $7$, the geometric-phase block at Case $5$, Larmor and $g=2$ at Cases $2$ and $4$.
 
 ## Summary
 
-This category is Case $3$: both coordinates cut, and cut in an order that is part of the case. $\varepsilon_{\mathrm{cls}}\to0$ first leaves a classical spinning particle; $v/c\to0$ second expands it into Newtonian mechanics with a spin, and the precession splits into Larmor and Thomas, which sum to one half the Larmor rate. Reversed, the spin is Galilean before the frame is non-relativistic, there is no comoving frame to rotate, and the coefficient is twice too large. Both orders are limits of the same Lagrangian and they do not reach the same Hamiltonian — the section's exact demonstration that the coordinates do not commute.
+This category is Case $3$: both coordinates cut, and cut in an order that is part of the case. $\varepsilon_{\mathrm{cls}}\to0$ first leaves a classical spinning particle; $v\to0$ second expands it into Newtonian mechanics with a spin, and the precession splits into Larmor and Thomas, which sum to one half the Larmor rate. Reversed, the spin is Galilean before the frame is non-relativistic, there is no comoving frame to rotate, and the coefficient is twice too large. Both orders are limits of the same Lagrangian and they do not reach the same Hamiltonian — the section's exact demonstration that the coordinates do not commute.
 
 The corner is the section's **only terminal one**: Cases $2$ and $4$ both flow into it and it flows nowhere, and the corpus's summary calls it the ground floor to which every later category returns. So its articles are not limits of anything; they are the destination, and the Coulomb problem's exact $\mathrm{SO}(4)$ symmetry is the proof that the floor can hold structure the categories above it only approximate.
 
@@ -230,9 +230,9 @@ Of the constants, $g=2$ is derived as the double-cover ratio of the rotor and th
 
 | Symbol | Meaning |
 |---|---|
-| Case $3$ | both coordinates cut, $\frac{h}{2\pi}$ then $v/c$; this category |
+| Case $3$ | both coordinates cut, $\frac{h}{2\pi}$ then $v$; this category |
 | $\epsilon=1/(2\pi\nu_\Phi L)$ | the quantum cut's realization, on the amplitude's gradient |
-| $\beta=v/c$ | the velocity cut's ratio |
+| $\beta=v$ | the velocity cut's ratio |
 | Thomas precession | the Wigner rotation of the comoving frame, $-\tfrac12$ of Larmor |
 | $g=2$ | the double-cover factor of the rotor; derived, not a parameter |
 | $\mu_B=ec/(4\pi\nu_{m_e})$ | the moment's magnitude; imported, since it needs $\frac{h}{2\pi}$ |
@@ -240,9 +240,9 @@ Of the constants, $g=2$ is derived as the double-cover ratio of the rotor and th
 
 ## Further Reading
 
-- [Classical Non-Relativistic: $\varepsilon_{\mathrm{cls}}\to0$ First, Then $v/c\to0$](../articles_internal/archives/Approximations/classical-non-relativistic-planck-first-then-velocity.html). The same corner for the display's fermion line: the two arrows, the Thomas half, and the three error bars.
+- [Classical Non-Relativistic: $\varepsilon_{\mathrm{cls}}\to0$ First, Then $v\to0$](../articles_internal/archives/Approximations/classical-non-relativistic-planck-first-then-velocity.html). The same corner for the display's fermion line: the two arrows, the Thomas half, and the three error bars.
 - [Classical Relativity: The Corner with No Quanta](../articles_internal/archives/Approximations/classical-relativity-the-corner-with-no-quanta.html). Step one of this arrow, for the whole display.
-- [Quantum Non-Relativistic: $v/c\to0$ Alone](../articles_internal/archives/Approximations/quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The other order, and the corner the error budget selects.
+- [Quantum Non-Relativistic: $v\to0$ Alone](../articles_internal/archives/Approximations/quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The other order, and the corner the error budget selects.
 - [The Approximation Lattice](../articles_internal/archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). Case $3$ among the eight, and the non-commutation this corner demonstrates.
 - [Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian](relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move.html). The neighbouring quadrant, where the ledger does not move at all.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html). Why the first cut is on a gradient and not on $\frac{h}{2\pi}$, and the selection rule that forbids added potentials.

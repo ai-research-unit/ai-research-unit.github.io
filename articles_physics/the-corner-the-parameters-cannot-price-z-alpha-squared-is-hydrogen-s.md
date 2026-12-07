@@ -39,10 +39,10 @@ does carry.
 
 ## The Corner and Its Number
 
-The non-relativistic corner is reached by $v/c\to0$, and in a hydrogenic atom the velocity is fixed by the coupling.
+The non-relativistic corner is reached by $v\to0$, and in a hydrogenic atom the velocity is fixed by the coupling.
 
 **The velocity.** A Coulomb bound state has $v=Z\alpha c$ in the Bohr model, and the virial theorem makes the same
-statement for the expectation values. For hydrogen, $v/c=7.3\times10^{-3}$ and $(v/c)^{2}=5.3\times10^{-5}$. The
+statement for the expectation values. For hydrogen, $v=7.3\times10^{-3}$ and $(v)^{2}=5.3\times10^{-5}$. The
 corner is turned by a factor $2\times10^{4}$ in the squared ratio, which is why hydrogen is the corner's showcase.
 
 **The energy.** The binding energy is

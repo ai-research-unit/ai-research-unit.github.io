@@ -130,7 +130,7 @@ The lab energies are $E_3=E_4=2m$ and the lab angles from $\vec V$ are $\tan\the
 
 ### 6. The non-relativistic limit
 
-For $\vec v_a\ll c$, $\tilde P_{\Phi,a}=i(m_ac+\frac12m_av_a^{2}/c)e_t+m_a\vec v_a+O(v^{3}/c^{3})$: the scalar part is $i/c$ times rest plus kinetic energy and the vector part the Newtonian momentum, so the single equation splits into the separate conservation of total rest-plus-kinetic energy and total Newtonian momentum — and since rest masses are separately conserved, into the Newtonian conservation of kinetic energy and momentum. Writing $E_1=m_1c^{2}+T_{\mathrm{kin},1}$ in the fixed-target $s$ gives $s=(m_1+m_2)^{2}c^{4}+2T_{\mathrm{kin},1}m_2c^{2}$, and at threshold $s=M_{\rm out}^{2}c^{4}$ so
+For $\vec v_a\ll c$, $\tilde P_{\Phi,a}=i(m_ac+\frac12m_av_a^{2}/c)e_t+m_a\vec v_a+O(v^{3})$: the scalar part is $i/c$ times rest plus kinetic energy and the vector part the Newtonian momentum, so the single equation splits into the separate conservation of total rest-plus-kinetic energy and total Newtonian momentum — and since rest masses are separately conserved, into the Newtonian conservation of kinetic energy and momentum. Writing $E_1=m_1c^{2}+T_{\mathrm{kin},1}$ in the fixed-target $s$ gives $s=(m_1+m_2)^{2}c^{4}+2T_{\mathrm{kin},1}m_2c^{2}$, and at threshold $s=M_{\rm out}^{2}c^{4}$ so
 
 $$
 T_{\mathrm{kin},1,\rm thr}=\frac{M_{\rm out}^{2}-(m_1+m_2)^{2}}{2m_2}c^{2}\approx\frac{(m_1+m_2)\delta m}{m_2}c^{2}

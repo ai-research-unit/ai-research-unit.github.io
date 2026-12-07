@@ -77,13 +77,13 @@ where:
 The rapidity is related to the velocity $\vec v_b = v_b\,\vec u_{\mathrm b}$ of the boost by
 
 $$
-\cosh\theta_{\mathrm{rpd}} = \gamma, \qquad \sinh\theta_{\mathrm{rpd}} = \gamma\frac{v_b}{c}, \qquad \tanh\theta_{\mathrm{rpd}} = \frac{v_b}{c},
+\cosh\theta_{\mathrm{rpd}} = \gamma, \qquad \sinh\theta_{\mathrm{rpd}} = \gamma v_b, \qquad \tanh\theta_{\mathrm{rpd}} = v_b,
 $$
 
 where
 
 $$
-\gamma = \frac{1}{\sqrt{1 - v_b^2/c^2}}
+\gamma = \frac{1}{\sqrt{1 - v_b^{2}}}
 $$
 
 is the Lorentz factor.
@@ -209,7 +209,7 @@ $$
 \mathrm{Sc}(\tilde U_{\Psi,\mathrm b}\tilde{A}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}) = i\gamma\left(\frac{\xi}{c} - \frac{\vec v_b\cdot\vec A}{c}\right) = i\frac{\xi_2}{c},
 $$
 
-where the standard relations $\cosh\theta_{\mathrm{rpd}} = \gamma$ and $\sinh\theta_{\mathrm{rpd}} = \gamma v_b/c$ have been used. This gives
+where the standard relations $\cosh\theta_{\mathrm{rpd}} = \gamma$ and $\sinh\theta_{\mathrm{rpd}} = \gamma v_b$ have been used. This gives
 
 $$
 \xi_2 = \gamma(\xi - \vec v_b\cdot\vec A),
@@ -245,19 +245,19 @@ where the square root is the biquaternion square root (multivalued by sign) and 
 
 ### Derivation
 
-The derivation is a direct computation. Define the unit four-velocity $\tilde{V}_{\Phi}/c = \gamma(i\,e_t + \vec v/c)$, so that $(\tilde{V}_{\Phi}/c)^{\natural} = \gamma(i\,e_t - \vec v/c)$. Then
+The derivation is a direct computation. Define the unit four-velocity $\tilde{V}_{\Phi}/c = \gamma(i\,e_t + \vec v)$, so that $(\tilde{V}_{\Phi}/c)^{\natural} = \gamma(i\,e_t - \vec v)$. Then
 
 $$
--i(\tilde{V}_{\Phi}/c)^{\natural} = -i\gamma(i\,e_t - \vec v/c) = \gamma\,e_t + i\gamma\frac{\vec v}{c}.
+-i(\tilde{V}_{\Phi}/c)^{\natural} = -i\gamma(i\,e_t - \vec v) = \gamma\,e_t + i\gamma\vec v.
 $$
 
 On the other hand, the square of the boost biquaternion is
 
 $$
-\tilde U_{\Psi,\mathrm b}^2 = \exp\!\left(\theta_{\mathrm{rpd}}\,i\vec u_{\mathrm b}\right) = \cosh\theta_{\mathrm{rpd}} + i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b} = \gamma + i\gamma\frac{\vec v}{c},
+\tilde U_{\Psi,\mathrm b}^2 = \exp\!\left(\theta_{\mathrm{rpd}}\,i\vec u_{\mathrm b}\right) = \cosh\theta_{\mathrm{rpd}} + i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b} = \gamma + i\gamma\vec v,
 $$
 
-where the identification $\vec u_{\mathrm b} = \vec u_v$ (boost direction aligned with particle velocity) and the relations $\cosh\theta_{\mathrm{rpd}} = \gamma$, $\sinh\theta_{\mathrm{rpd}} = \gamma v/c$ have been used.
+where the identification $\vec u_{\mathrm b} = \vec u_v$ (boost direction aligned with particle velocity) and the relations $\cosh\theta_{\mathrm{rpd}} = \gamma$, $\sinh\theta_{\mathrm{rpd}} = \gamma v$ have been used.
 
 Comparing the two expressions,
 
@@ -364,7 +364,7 @@ Everything so far derives the transformation; nothing so far says what *selects*
 
 ### The Three Optical Experiments and Their Orders in $\beta$
 
-Three nineteenth-century optical experiments bear on the kinematics, at different orders in the velocity ratio $\beta = v/c$.
+Three nineteenth-century optical experiments bear on the kinematics, at different orders in the velocity ratio $\beta = v$.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -374,11 +374,11 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | Light drag in moving water, Fizeau, 1851 | first | the speed of light in water of velocity $v$ | the Fresnel fraction $1-1/n^2$ of $v$, which is $0.435$ at $n = 1.33$ |
 | Ether drift, Michelson 1881, Michelson and Morley 1887 | second | the round-trip light time in two perpendicular arms | null, where about $0.37$ fringe was expected at $1.0\times10^{-4}$ |
 
-**Aberration settles nothing by itself.** The classical value $\tan\alpha = \beta$ follows from a ballistic picture of light as well as from a wave in a stationary ether. At the Earth's orbital speed $v = 9.937\times10^{-5}$ one has $v/c = 9.94\times10^{-5}$, which is $9.9387\times10^{-5}$ in angle, the observed annual shift; the experiment shows a relative velocity between the Earth and the incoming light, but not which kinematics governs it.
+**Aberration settles nothing by itself.** The classical value $\tan\alpha = \beta$ follows from a ballistic picture of light as well as from a wave in a stationary ether. At the Earth's orbital speed $v = 9.937\times10^{-5}$ the aberration angle is $9.9387\times10^{-5}$, the observed annual shift; the experiment shows a relative velocity between the Earth and the incoming light, but not which kinematics governs it.
 
 **Fizeau's drag is first order, and it is a partial drag.** An ether neither dragged nor displaced predicts no dependence on the water's motion, and a fully dragged ether predicts the whole $v$; what is measured is the fraction $1-1/n^2$ of Fresnel's formula, that is $0.435$ for $n = 1.33$. Historically this was accommodated by postulating a partial drag of the ether by the medium — an inserted property, of the same kind as the contraction below — so the experiment does not by itself refute the Galilean kinematics. Its place in the record is different: the relativistic velocity-addition formula reproduces Fresnel's fraction exactly at first order, so the experiment that motivated a drag hypothesis became a confirmation of the Lorentz kinematics.
 
-**Michelson–Morley is second order, and it is the decisive one.** The ether wind enters as $(v/c)^2$, which is $1.0\times10^{-8}$ at $v = 1.0\times10^{-4}$; the expected fringe shift is this factor times the effective optical path divided by the wavelength, which for the standard effective arm of about $2.71514\times10^{35}$ and $\lambda = 1.4563\times10^{28}$ is $0.37$ fringe, within the interferometer's reach. The measured shift was consistent with zero. The source's summary of the difficulty is that the result made the ether "immobile with respect to the Earth", which is geocentric and contradicts both aberration and Fizeau; what had to be abandoned was the classical interpretation itself.
+**Michelson–Morley is second order, and it is the decisive one.** The ether wind enters as $(v)^2$, which is $1.0\times10^{-8}$ at $v = 1.0\times10^{-4}$; the expected fringe shift is this factor times the effective optical path divided by the wavelength, which for the standard effective arm of about $2.71514\times10^{35}$ and $\lambda = 1.4563\times10^{28}$ is $0.37$ fringe, within the interferometer's reach. The measured shift was consistent with zero. The source's summary of the difficulty is that the result made the ether "immobile with respect to the Earth", which is geocentric and contradicts both aberration and Fizeau; what had to be abandoned was the classical interpretation itself.
 
 ### The Classical Rescue and Its Price
 
@@ -395,7 +395,7 @@ That sentence is the one that matters for the corpus. The two postulates of 1905
 The formal derivation above decides neither of the two things the experiments decide:
 
 1. **The angle.** Nothing in the algebra forces the boost's rotation angle to be imaginary; that is what the constancy of $c$ forces, at second order, and the first-order experiments place the same constraint on the velocity-addition law.
-2. **The parameterisation.** The rapidity $\theta_{\mathrm{rpd}}$, with $\tanh\theta_{\mathrm{rpd}} = v_b/c$ and the $\cosh(\theta_{\mathrm{rpd}}/2)$ and $\sinh(\theta_{\mathrm{rpd}}/2)$ of the boost biquaternion, is an interpretation of the experiments and not of the algebra.
+2. **The parameterisation.** The rapidity $\theta_{\mathrm{rpd}}$, with $\tanh\theta_{\mathrm{rpd}} = v_b$ and the $\cosh(\theta_{\mathrm{rpd}}/2)$ and $\sinh(\theta_{\mathrm{rpd}}/2)$ of the boost biquaternion, is an interpretation of the experiments and not of the algebra.
 
 Conversely, the experiments do not decide between the biquaternion formulation and the matrix one. They are experiments on the group, and a faithful representation cannot fail them; a reformulation must be judged by what it predicts beyond the group. That is the same point the empirical-status article makes from the other direction.
 
@@ -455,7 +455,7 @@ $$
 \tilde U_{\Psi,\mathrm b} = \exp\!\left(\frac{\theta_{\mathrm{rpd}}}{2}\,i\vec u_{\mathrm b}\right) = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}.
 $$
 
-For a pure boost, $\tilde U_{\Psi,\mathrm b} \in \mathbb{B}_{\Psi}$ (Hermitian, unit norm). The rapidity $\theta_{\mathrm{rpd}}$ is related to the velocity $\vec v_b$ by $\tanh\theta_{\mathrm{rpd}} = v_b/c$.
+For a pure boost, $\tilde U_{\Psi,\mathrm b} \in \mathbb{B}_{\Psi}$ (Hermitian, unit norm). The rapidity $\theta_{\mathrm{rpd}}$ is related to the velocity $\vec v_b$ by $\tanh\theta_{\mathrm{rpd}} = v_b$.
 
 The **four-velocity biquaternion** $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$, which lives in $\mathbb{B}_{\Phi}$, is related to the boost biquaternion by
 
@@ -481,11 +481,11 @@ The transformation itself is fixed by experiment, not by the algebra: aberration
 | $\mathbb{B}_{H}$ | Quaternion subspace (home of the spatial rotation rotors) |
 | $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
 | $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | Speed of light in vacuum |
-| $\beta = v/c$ | Velocity ratio of a frame or particle |
+| $\beta = v$ | Velocity ratio of a frame or particle |
 | $\gamma = 1/\sqrt{1-\beta^2}$ | Lorentz factor |
 | $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | Four-velocity biquaternion |
 | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | Boost biquaternion (Hermitian for pure boosts) |
-| $\theta_{\mathrm{rpd}}$ | Rapidity, $\tanh\theta_{\mathrm{rpd}} = v_b/c$ |
+| $\theta_{\mathrm{rpd}}$ | Rapidity, $\tanh\theta_{\mathrm{rpd}} = v_b$ |
 | $\vec u_{\mathrm b}$ | Unit vector in boost direction |
 | $\tilde{Q}_2 = \tilde U_{\Psi,\mathrm b}\tilde{Q}\tilde U_{\Psi,\mathrm b}^{*}$ | Rotor conjugation |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |

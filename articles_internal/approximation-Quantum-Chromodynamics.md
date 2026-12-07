@@ -87,8 +87,8 @@ corner of *this* density, and what it costs.
 | # | Standard Model corner | coordinate | verdict here | why |
 |---|---|---|---|---|
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | **survives, and becomes the corpus's worst** | $\alpha_s/\pi=3.75\times10^{-2}$ against QED's $2.32\times10^{-3}$, a factor $16.2$; and the series is asymptotic, so the first neglected term is not a bound |
-| 2 | non-relativistic limit | $v/c\to0$ | **survives on two of six flavours** | $v^2\approx0.25$ for charm and $0.1$ for bottom; the top decays before it binds; and $v\sim\alpha_s$, so the coordinate is not independent |
-| 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}$ then $v/c$ | **survives and gains** | the survivor is a colour vector that precesses (Wong), which no abelian composite can hold |
+| 2 | non-relativistic limit | $v\to0$ | **survives on two of six flavours** | $v^2\approx0.25$ for charm and $0.1$ for bottom; the top decays before it binds; and $v\sim\alpha_s$, so the coordinate is not independent |
+| 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}$ then $v$ | **survives and gains** | the survivor is a colour vector that precesses (Wong), which no abelian composite can hold |
 | 4 | short-wavelength limit | $\varepsilon_{\mathrm{ad}}\to0$ | **survives, re-valued** | there is no $Z$ in this density, so the value cannot be $Z\alpha$: the remainder is $\alpha_s\ln(1/x)$ |
 | 5 | decoupling limit | $p/\Lambda\to0$ | **loses its independence** | $\Lambda$ is computed from $\alpha_s$, so $p/\Lambda\to0$ and $1/\alpha_s\to0$ are one move; the tower's content moves to the matching at $m_Q$, which is refused as a parameter limit |
 | 6 | mean-field limit | $1/N\to0$ | **survives, with a job** | planar dominance, OZI, meson narrowness, baryon mass $\mathcal O(N)$ — the corner explains structure rather than truncating a series |
@@ -144,7 +144,7 @@ and neither is the $N_c\to\infty$ limit, which keeps every row and appears as co
 | # | coordinate | small when | what vanishes with it | this density's value |
 |---|---|---|---|---|
 | 1 | $\varepsilon_{\mathrm{cls}}$ | the loop is off | running, the anomaly, the widths, every loop-induced operator | $\alpha_s/\pi=3.75\times10^{-2}$ |
-| 2 | $v/c$, or $p^2/m_Q^2$ | the quark is slow | pairs, the small component, the magnetic exchange | $v^2\approx0.25$ (charm), $0.1$ (bottom) |
+| 2 | $v$, or $p^2/m_Q^2$ | the quark is slow | pairs, the small component, the magnetic exchange | $v^2\approx0.25$ (charm), $0.1$ (bottom) |
 | 3 | $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)$ | the wavelength is short | interference, the longitudinal exchange | $\alpha_s\ln(1/x)$, order one at $x=10^{-2}$ |
 | 4 | $1/N$ | the rank is large | non-planar diagrams, meson widths, OZI violations | $1/N=0.333$ |
 | 5 | $p/\Lambda$, equivalently $1/\alpha_s$ | the coupling is large | the expansion itself and not a term of it | $\alpha_s(M_Z)=0.1179$; $\Lambda_3=2.53\times10^{-28}$ kg |
@@ -159,16 +159,16 @@ Standard Model could keep them apart only because it could not name $\Lambda$.
 | # | corner | coordinates moved | endpoint | the number it prints |
 |---|---|---|---|---|
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | 0 | $\alpha_s/\pi=3.75\times10^{-2}$ |
-| 2 | non-relativistic | $v/c\to0$ | 0 | $v^2=0.25$ and $0.1$; $(C_F\alpha_s)^2$ for the Coulombic pair |
-| 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$ | $(0,0)$ | the exact $\tfrac12$, with the colour multiplying it |
+| 2 | non-relativistic | $v\to0$ | 0 | $v^2=0.25$ and $0.1$; $(C_F\alpha_s)^2$ for the Coulombic pair |
+| 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$ | $(0,0)$ | the exact $\tfrac12$, with the colour multiplying it |
 | 4 | short wavelength | $\varepsilon_{\mathrm{ad}}\to0$ | 0 | $\alpha_s\ln(1/x)$ |
 | 5 | planar | $1/N\to0$ | 0 | $1/N=0.333$, a counting and not a bar |
 | 6 | strong coupling | $1/\alpha_s\to0$ | 0 | none: the series is deleted |
 
 **The excess is one, and the test is the Standard Model's.** Two limits commute if a further order in the same
 coordinate restores what the wrong order lost. Send $\varepsilon_{\mathrm{cls}}\to0$ first and the classical colour vector precesses; send
-$v/c\to0$ first and a Galilean colour charge does not. Can a further order restore the precession? No: a Galilean
-boost is exact at every order in $v/c$, so no higher term brings back a frame that turns. That is an irrecoverable
+$v\to0$ first and a Galilean colour charge does not. Can a further order restore the precession? No: a Galilean
+boost is exact at every order in $v$, so no higher term brings back a frame that turns. That is an irrecoverable
 deficit, and it makes two corners out of two coordinates.
 
 **Two lost independencies, and they are not the same kind.** The first is $p/\Lambda$ against $1/\alpha_s$: exact,
@@ -219,7 +219,7 @@ order lower. What it deletes is the correction to every coefficient, and here th
 Action of QCD*; the instantons are *The Solutions of QCD*. The corner's own expense — that $\alpha_s/\pi$ is the
 largest loop weight in the corpus and that its series does not converge — is what the six add.
 
-## 7. Corner 2: the non-relativistic corner, $v/c\to0$ — six articles
+## 7. Corner 2: the non-relativistic corner, $v\to0$ — six articles
 
 The corner is available on two flavours and refused on a third, and on the two it acts the coordinate is not
 independent of corner 1's. That double restriction is the corner's content, and no QED article can state it because
@@ -239,7 +239,7 @@ abelian case and carry over term by term; the hydrogen solution's structure is *
 Form*. What is new here is that every coefficient acquires a Casimir, that the singlet and the octet have opposite
 signs, and that the expansion parameter is the coupling itself.
 
-## 8. Corner 3: the composite, $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$ — six articles
+## 8. Corner 3: the composite, $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$ — six articles
 
 The order is the content, as in QED, and the survivor is different: not a static Coulomb plus a current, but a
 Coulomb plus a charge that turns. Wong's equation is the corpus's statement of the turning, and the corner's six
@@ -248,7 +248,7 @@ articles are what the two collapses do to it.
 | slot | article | slug | the claim, and why it is only here |
 |---|---|---|---|
 | Origin of the Model | *The Ledger of Two Collapses in a Non-Abelian Theory: Terms That Survive and Charges That Precess* | `the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess` | the two collapses remove the magnetic half and then its dynamics, and what is left is not QED's Coulomb plus a static current but a theory whose colour vector turns while it moves: the survivor of the double cut is a precessing charge, which the abelian composite cannot have |
-| The Force on a Trajectory from the Guidance Equation | *Wong's Equation as the Thomas Half's Non-Abelian Twin* | `wong-s-equation-as-the-thomas-half-s-non-abelian-twin` | the composite corner's whole content is the order: $\varepsilon_{\mathrm{cls}}\to0$ first keeps the classical colour precession that $v/c\to0$ first destroys, exactly as it keeps the Thomas half in QED, and the precession is measurable whereas $e$ is not a vector |
+| The Force on a Trajectory from the Guidance Equation | *Wong's Equation as the Thomas Half's Non-Abelian Twin* | `wong-s-equation-as-the-thomas-half-s-non-abelian-twin` | the composite corner's whole content is the order: $\varepsilon_{\mathrm{cls}}\to0$ first keeps the classical colour precession that $v\to0$ first destroys, exactly as it keeps the Thomas half in QED, and the precession is measurable whereas $e$ is not a vector |
 | The Solutions | *Static Chromo–Coulomb: Exact at Zeroth Order and Wrong at First* | `static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first` | dropping $\partial\mathbf E/\partial t$ makes the static potential exact rather than approximate, so the corner's error is not in the $1/r$ but in the $v^2$ correction it cannot represent: the first thing it gets wrong is the magnetic exchange, at order $v^2$ and never at order zero |
 | The Field Equation | *The Factor of Two Survives and the Coefficient Does Not* | `the-factor-of-two-survives-and-the-coefficient-does-not` | the Thomas half is kinematical and comes through the double cut unchanged, while everything multiplying it acquires a colour factor: the corner separates what is a property of boosts from what is a property of the group, and that separation is the article |
 | From the Element to the Fluid Equations | *The Undamped Colour Plasmon and the Eight Directions It Oscillates In* | `the-undamped-colour-plasmon-and-the-eight-directions-it-oscillates-in` | the corner's one collective mode is degenerate across the eight adjoint directions at the abelian frequency with $e\to g_s$, and it cannot decay because the corner deleted the transverse modes it would decay into: the plasmon is a signature of the double cut, not of a plasma |
@@ -345,8 +345,8 @@ one theory.
 | # | corner | coordinate | endpoint | deleted or corrected | the number | articles |
 |---|---|---|---|---|---|---|
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}$ | 0 | every loop correction; the dimension-six tower | $\alpha_s/\pi=3.75\times10^{-2}$ | 6 |
-| 2 | non-relativistic | $v/c$ | 0 | pairs, the small component, the magnetic exchange | $v^2=0.25$, $0.1$ | 6 |
-| 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}$ then $v/c$ | $(0,0)$ | radiation, induction, the dynamical colour field | $\tfrac12$ exact, times a Casimir | 6 |
+| 2 | non-relativistic | $v$ | 0 | pairs, the small component, the magnetic exchange | $v^2=0.25$, $0.1$ | 6 |
+| 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}$ then $v$ | $(0,0)$ | radiation, induction, the dynamical colour field | $\tfrac12$ exact, times a Casimir | 6 |
 | 4 | short wavelength | $\varepsilon_{\mathrm{ad}}$ | 0 | interference and the longitudinal exchange | $\alpha_s\ln(1/x)$ | 5 |
 | 5 | planar | $1/N$ | 0 | non-planar diagrams; the meson's width | $1/N=0.333$, a counting | 5 |
 | 6 | strong coupling | $1/\alpha_s$ | 0 | the expansion itself | none; the series is deleted | 6 |

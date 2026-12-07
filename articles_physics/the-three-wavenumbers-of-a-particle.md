@@ -666,7 +666,7 @@ The same count for a gas of atoms. Cool a gas until its wave number grows to the
 The wave number is proportional to the momentum. Since $p=\gamma mv$,
 
 $$
-\nu_{\Phi} =\gamma\,\frac{v}{c}\,\nu_m = \gamma\beta\,\nu_m .
+\nu_{\Phi} =\gamma\,v\,\nu_m = \gamma\beta\,\nu_m .
 $$
 
 At rest it vanishes; at $\beta=1/\sqrt{2}$ it equals the mass wave number; at $\beta\to1$ it approaches $\gamma \nu_m$ and grows without bound as the energy rises. The momentum and energy wave numbers can both be made arbitrarily large by raising the energy; only the mass wave number is fixed. At $1\ \mathrm{TeV}$ an electron's momentum wave number is $8.07\times10^{17}\ \mathrm{m^{-1}}$, and its energy wave number is the same number.

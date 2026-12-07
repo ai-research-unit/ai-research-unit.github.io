@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** This band is the Standard Model's composite corner, the only corner defined as an ordered composition — $\varepsilon_{\mathrm{cls}}\to0$ first, then $v/c\to0$ — and that order is the content: the first move leaves a classical spinning particle and the second expands it into $H=\frac{p^{2}}{2m}+V(r)+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\mathbf L\cdot\mathbf S$, whose spin–orbit term is the Thomas half.
+**Claim.** This band is the Standard Model's composite corner, the only corner defined as an ordered composition — $\varepsilon_{\mathrm{cls}}\to0$ first, then $v\to0$ — and that order is the content: the first move leaves a classical spinning particle and the second expands it into $H=\frac{p^{2}}{2m}+V(r)+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\mathbf L\cdot\mathbf S$, whose spin–orbit term is the Thomas half.
 
 **Symbols:** $h$ the quantum of action (the algebra carries no $h/2\pi$ to set to zero, so the cut is a two-parameter truncation $\epsilon$ for amplitude and $\beta$ for velocity); $\bar{\tilde\Xi}(i\sum_\mu\varepsilon_\mu\gamma_\mu D_\mu-m)\tilde\Xi$ the fermion row with $\gamma_\mu$ the Dirac matrices, $D_\mu$ the covariant derivative, $\varepsilon=(1,-1,-1,-1)$; $\mathbf p$ momentum, $m$ mass, $V(r)$ potential, $\mathbf L$ orbital angular momentum, $\mathbf S$ spin; $c$ light speed; $\mathbf A$ vector potential, $A_0$ scalar potential, $\vec B$ magnetic field; $g$ the gyromagnetic ratio, $\mu_B=ec/(4\pi\nu_{m_e})$ the Bohr magneton; $a_e$ the anomalous moment; $\alpha$ the fine-structure constant.
 
@@ -15,7 +15,7 @@ The two limits act on one row, and the second deletes rather than corrects: $\ba
 
 ### 2. The Thomas half and why it is kinematic
 
-The precession splits into two pieces: Larmor precession from the magnetic field in the particle's rest frame at $\mathcal O(v/c)$, and Thomas precession from the rotation of the comoving frame, i.e. the Wigner rotation, at $\mathcal O(v^{2}/c^{2})$ with the opposite sign. Their sum is one half the Larmor value, and that half is the whole reason the corner exists as a separate case. The half is kinematic: it comes from the Lorentz group and not from the quantisation, so it is the same number whether the spin is a classical vector or a Pauli matrix — which makes the corner a corner of the display and not of the quantisation.
+The precession splits into two pieces: Larmor precession from the magnetic field in the particle's rest frame at $\mathcal O(v)$, and Thomas precession from the rotation of the comoving frame, i.e. the Wigner rotation, at $\mathcal O(v^{2})$ with the opposite sign. Their sum is one half the Larmor value, and that half is the whole reason the corner exists as a separate case. The half is kinematic: it comes from the Lorentz group and not from the quantisation, so it is the same number whether the spin is a classical vector or a Pauli matrix — which makes the corner a corner of the display and not of the quantisation.
 
 ### 3. The terminal corner
 
@@ -23,7 +23,7 @@ Cases $2$ and $4$ both flow into Case $3$, and Case $3$ flows nowhere; the other
 
 ### 4. Three collapses, not a count
 
-The corner rewrites the display rather than deleting rows, and three structures collapse, each a named loss: a four-component spinor becomes one component, the large one, costing the small component and hence the antiparticle; four curvatures become one electrostatic term $\frac12(\nabla A_0)^{2}$, costing $\mathbf A$, hence the magnetic field as a dynamical object and all radiation; and the loop sum $\sum_n\varepsilon_n\frac{h_n}{2\pi}\mathcal L_n$ is struck, costing $a_e$, the running, the Lamb shift and $h\to\gamma\gamma$. The second collapse needs a qualification: the corner has no dynamical magnetic field — no $\mathbf A$ to vary, no $\nabla\times\mathbf A$ to propagate and no radiation — but a prescribed $\vec B$ still enters through $-\vec\mu\cdot\vec B$, which is how Larmor precession and $g=2$ live here. One quantity survives the second collapse: $c$ does not vanish, appearing only in $\frac{1}{2m^{2}c^{2}}$, so the non-relativistic corner still carries $c$ as a conversion and as the record of the removed relativity. The spin–orbit term is not a row of the census at all: the display is written at dimension four, and the coupling appears when the fermion row is expanded to order $v^{2}/c^{2}$ — a derived correction inside a row, not a piece added to the list. An expansion can therefore be generative: cutting a coefficient cannot create a term, but cutting a coordinate can, because expanding one row generates terms the row did not display; the Thomas half is the clearest example, and the selection rule against added potentials is not violated because this is not a potential.
+The corner rewrites the display rather than deleting rows, and three structures collapse, each a named loss: a four-component spinor becomes one component, the large one, costing the small component and hence the antiparticle; four curvatures become one electrostatic term $\frac12(\nabla A_0)^{2}$, costing $\mathbf A$, hence the magnetic field as a dynamical object and all radiation; and the loop sum $\sum_n\varepsilon_n\frac{h_n}{2\pi}\mathcal L_n$ is struck, costing $a_e$, the running, the Lamb shift and $h\to\gamma\gamma$. The second collapse needs a qualification: the corner has no dynamical magnetic field — no $\mathbf A$ to vary, no $\nabla\times\mathbf A$ to propagate and no radiation — but a prescribed $\vec B$ still enters through $-\vec\mu\cdot\vec B$, which is how Larmor precession and $g=2$ live here. One quantity survives the second collapse: $c$ does not vanish, appearing only in $\frac{1}{2m^{2}c^{2}}$, so the non-relativistic corner still carries $c$ as a conversion and as the record of the removed relativity. The spin–orbit term is not a row of the census at all: the display is written at dimension four, and the coupling appears when the fermion row is expanded to order $v^{2}$ — a derived correction inside a row, not a piece added to the list. An expansion can therefore be generative: cutting a coefficient cannot create a term, but cutting a coordinate can, because expanding one row generates terms the row did not display; the Thomas half is the clearest example, and the selection rule against added potentials is not violated because this is not a potential.
 
 ### 5. What is derived and what is imported
 
@@ -45,8 +45,8 @@ The category cannot produce the Lamb shift or $a_e$ (both need a loop, absent at
 
 | Source | Size in hydrogen |
 | --- | --- |
-| the velocity expansion at $\mathcal O(v^{2}/c^{2})$ | $5.3\times10^{-5}$ |
-| the next order, $\mathcal O(v^{4}/c^{4})$ | $2.8\times10^{-9}$ |
+| the velocity expansion at $\mathcal O(v^{2})$ | $5.3\times10^{-5}$ |
+| the next order, $\mathcal O(v^{4})$ | $2.8\times10^{-9}$ |
 | the loop, absent by construction | $1.2\times10^{-3}$ |
 
 The largest of the three is the loop, the term the corner has just set to zero: a reader who quotes "hydrogen to $10^{-5}$" has quoted the smallest number, and this corner is a fine-structure calculation at $10^{-5}$ of the fine structure. That is why Case $4$ exists: an error budget dominated by a coordinate just cut says keep the loop and drop the antiparticle instead. $\epsilon$ and $\beta$ belong to one series, so their remainders do not add in quadrature; the loop is independent and is absent.
@@ -57,7 +57,7 @@ It does not claim a dynamical magnetic field: $\vec B$ is prescribed. It does no
 
 ## Five-Sentence Summary
 
-1. The case is the ordered double cut, $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$, and reversing the order changes the Hamiltonian.
+1. The case is the ordered double cut, $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$, and reversing the order changes the Hamiltonian.
 2. The first cut leaves a classical spinning particle and the second produces the spin–orbit term, Larmor plus Thomas summing to one half the Larmor value.
 3. The corner is terminal: Cases $2$ and $4$ flow into it and it feeds nothing.
 4. Three collapses cost the antiparticle, the dynamical magnetic field and radiation, while $c$ survives in the spin–orbit coefficient.

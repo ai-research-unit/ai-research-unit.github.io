@@ -139,7 +139,7 @@ part" without saying which subtraction it used has quoted two numbers that are n
 composite's contribution is to insist that only the sum is an observable.
 
 
-**The size in quarkonium.** For charmonium the velocity is about $0.5c$, so $v^{2}/c^{2}$ is $0.24$, and
+**The size in quarkonium.** For charmonium the velocity is about $0.5c$, so $v^{2}$ is $0.24$, and
 $\alpha_s(m_c)/\pi$ is about $0.08$. Their product is $0.019$: the mixed correction is two per cent, which is the size
 of the discrepancy between a leading-order potential-model calculation and the measured spectrum. The strong sector
 does not have the luxury of dropping the product, because the product is not small. That is the same statement as
@@ -178,10 +178,10 @@ The multiplication is not special to hydrogen. It is what any composite of two c
 sector the product is not small.
 
 **The analogue.** For a heavy quarkonium state the two corners are the loop weight $\alpha_s/\pi$ and the velocity
-weight $v^{2}/c^{2}$. For charmonium, $v^{2}/c^{2}\approx0.2$ and $\alpha_s/\pi\approx0.035$, so the product is
+weight $v^{2}$. For charmonium, $v^{2}\approx0.2$ and $\alpha_s/\pi\approx0.035$, so the product is
 $7\times10^{-3}$: thirteen orders larger than the hydrogen product.
 
-**Why the product is large there.** The velocity corner in charmonium is not a small parameter; $v/c\approx0.45$. The
+**Why the product is large there.** The velocity corner in charmonium is not a small parameter; $v\approx0.45$. The
 composite's mixed term is then comparable to the leading corrections, and the double expansion is badly ordered.
 
 **The lesson.** The product $\alpha/\pi\,(Z\alpha)^{2}=1.2\times10^{-7}$ is small because hydrogen is doubly

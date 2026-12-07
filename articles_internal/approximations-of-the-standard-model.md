@@ -46,7 +46,7 @@ Each coordinate is an independent small quantity, and each suppresses a differen
 | coordinate | small when | what vanishes with it | the theory's own value |
 |---|---|---|---|
 | ε_cls, the loop order | classical limit | loops, running, anomalies, vacuum polarisation, every loop-generated width | α_s/π = 3.75×10⁻² at the Z mass; α/π = 2.32×10⁻³ |
-| v/c, or p²/m² | non-relativistic limit | antiparticles, pairs, spin–orbit, Thomas | (Zα)² = 5.3×10⁻⁵ in hydrogen; v/c = 0.99942 for a muon at γ = 29.3 |
+| v, or p²/m² | non-relativistic limit | antiparticles, pairs, spin–orbit, Thomas | (Zα)² = 5.3×10⁻⁵ in hydrogen; v = 0.99942 for a muon at γ = 29.3 |
 | p/Λ | low energy | every operator of dimension five and above | 1.2×10⁻³ at p = 100 MeV if Λ = M_W; Λ unnamed |
 | α_s, α, y | perturbative | solitons, instantons, monopoles, confinement | α_s = 0.118 at the Z mass, order one at Λ_QCD |
 | 1/N with the gradient | mean-field limit | the quantum potential, fluctuations, the discrete spectrum | N = 3, so 1/N = 0.333 |
@@ -58,7 +58,7 @@ four inputs — α_s twice (as the loop weight α_s/π and as the coupling itsel
 N=3 — and the values span two orders, from 5.3×10⁻⁵ to 0.333. That spread is the first reason the six are not one
 coordinate.
 
-**The second reason is that they do not move together.** A muon in a storage ring has γ=29.3, so v/c=0.99942:
+**The second reason is that they do not move together.** A muon in a storage ring has γ=29.3, so v=0.99942:
 coordinate 2 is not small there while coordinate 1 is as small as ever. A calculation that quotes one error and
 means "the expansion parameter" has silently assumed that all six shrink at once.
 
@@ -80,8 +80,8 @@ Seven corners from six coordinates, and the arithmetic of that seven against tha
 | # | corner | the limit | endpoint | the theory's own value |
 |---|---|---|---|---|
 | 1 | classical limit | ε_cls → 0 | 0 | α_s/π = 3.75×10⁻²: the dial turned to 1/27 of the way |
-| 2 | non-relativistic limit | v/c → 0 | 0 | (Zα)² = 5.3×10⁻⁵: turned, and turned hard |
-| 3 | classical non-relativistic limit | ε_cls → 0 then v/c → 0 | (0, 0) | α and Zα: both turned, order carries ½ |
+| 2 | non-relativistic limit | v → 0 | 0 | (Zα)² = 5.3×10⁻⁵: turned, and turned hard |
+| 3 | classical non-relativistic limit | ε_cls → 0 then v → 0 | (0, 0) | α and Zα: both turned, order carries ½ |
 | 4 | short-wavelength limit | ε_ad = λ_Φ/(2πL) → 0 | 0 | Zα = 7.3×10⁻³: turned |
 | 5 | decoupling limit | p/Λ → 0 | 0 | 1.2×10⁻³ at 100 MeV if Λ = M_W; real distance unknown |
 | 6 | mean-field limit | 1/N → 0 at fixed g_s²N | 0 | 1/N = 0.333: the dial is stuck, and no experiment moves it |
@@ -110,19 +110,19 @@ error set by the larger and no amount of QED work recovers what the strong secto
 zero at the corner because the corner is a truncation and not a case: the neglected term is α_s²/π², and its size is
 a property of the coupling.
 
-**4.2 Non-relativistic limit, v/c→0.** Equivalently c→∞ at fixed momenta, or p²/m²→0. Antiparticles and pairs go first,
+**4.2 Non-relativistic limit, v→0.** Equivalently c→∞ at fixed momenta, or p²/m²→0. Antiparticles and pairs go first,
 then every relativistic correction to the one-particle kinematics: the γ factor, the spin–orbit term, and the Thomas
 precession that spin–orbit absorbs. The corner keeps the spin as a quantum number and loses the frame that makes it
 precess. Its value, (Zα)²=5.3×10⁻⁵ for the electron in hydrogen, makes it the most accurately tested corner in
 physics — the dial turned by a factor 2×10⁴ in the squared ratio. For a muon at γ=29.3 the same coordinate reads
 0.999 and the corner is not available at all: one coordinate, two opposite verdicts, decided by the process. What it
-cannot state is a general error, because (v/c)²=(Zα)² only for a hydrogenic system; for a many-electron atom the
+cannot state is a general error, because (v)²=(Zα)² only for a hydrogenic system; for a many-electron atom the
 ratio is the mean p² over m² and has no closed form, which is why the corpus states the hydrogen value and leaves
 the general one to the matching.
 
-**4.3 Classical non-relativistic limit, ε_cls→0 then v/c→0.** The composite, in that order, endpoint (0,0). The order is
+**4.3 Classical non-relativistic limit, ε_cls→0 then v→0.** The composite, in that order, endpoint (0,0). The order is
 what buys the corner: taking h→0 first keeps the spin relativistic so the BMT equation survives, and expanding that
-equation in v/c leaves a spin–orbit term whose coefficient is 1/2 of the naive value. Taking v/c→0 first gives a
+equation in v leaves a spin–orbit term whose coefficient is 1/2 of the naive value. Taking v→0 first gives a
 Galilean vector that does not precess, and the 1/2 has nowhere to come from because there is no comoving frame to
 rotate. It is a corner and not a composition of two, because a composition of commuting limits is the intersection
 of two corners, while a composition of non-commuting limits is a third object — and the Thomas factor is that
@@ -182,7 +182,7 @@ The excess is one, and it is not bookkeeping.
 Six coordinates would give six limits if limits commuted. They do not, and one failure is recoverable while the
 other is not. Take the loop limit first and then the velocity limit: the spin–orbit coefficient is 1/2. Take them
 the other way: it is 1. The difference is Thomas precession, it is measurable, and it exists because a Galilean
-boost is exact at every order in v/c, so no higher order restores the frame that precesses. That is an irrecoverable
+boost is exact at every order in v, so no higher order restores the frame that precesses. That is an irrecoverable
 deficit, and it makes two limits out of two coordinates.
 
 The loop limit and the decoupling limit also fail to commute: one order gives the anomalous moment a=α/2π, the other
@@ -290,7 +290,7 @@ on the knob requirement (8), two on the origin (2, 7), two on content (4, 6), an
 The overlap is real: row 7 fails twice, because a missing origin is also a missing count.
 
 **The one refusal shared and the one not.** Both notes refuse the thermal corner above a vacuum, and both refuse a
-mass-ratio coordinate. They differ on v/c: the primordial phase refuses it by a count, since there is no rest frame
+mass-ratio coordinate. They differ on v: the primordial phase refuses it by a count, since there is no rest frame
 without a condensate, and here it is two of the seven. That single line is the comparison §12 draws.
 
 ## 10. Seven requirements, applied twice
@@ -315,8 +315,8 @@ one is not the number of corners but the number that clear R6.
 | # | corner | the limit | endpoint | coordinate | discarded | what it can state |
 |---|---|---|---|---|---|---|
 | 1 | classical limit | ε_cls → 0 | 0 | 1 | corrections to coefficients | α_s/π = 3.75×10⁻²; α/π = 2.32×10⁻³ |
-| 2 | non-relativistic limit | v/c → 0 | 0 | 2 | antiparticles, pairs, spin–orbit | (Zα)² = 5.3×10⁻⁵ |
-| 3 | classical non-relativistic limit | ε_cls → 0 then v/c → 0 | (0, 0) | 1 then 2 | as 1 and 2, order carrying ½ | α and (Zα)², in quadrature |
+| 2 | non-relativistic limit | v → 0 | 0 | 2 | antiparticles, pairs, spin–orbit | (Zα)² = 5.3×10⁻⁵ |
+| 3 | classical non-relativistic limit | ε_cls → 0 then v → 0 | (0, 0) | 1 then 2 | as 1 and 2, order carrying ½ | α and (Zα)², in quadrature |
 | 4 | short-wavelength limit | ε_ad = λ_Φ/(2πL) → 0 | 0 | 6 | interference between separated amplitudes | Zα = 7.3×10⁻³ |
 | 5 | decoupling limit | p/Λ → 0 | 0 | 3 | the dimension-five and six tower | (E/Λ)², Λ unnamed |
 | 6 | mean-field limit | 1/N → 0 | 0 | 5 | the quantum potential | 1/N = 0.333, a warning |
@@ -359,7 +359,7 @@ phase's nine does. A corner with a value prints a number; a corner without one p
 note's count of two printed numbers against nine corners — one a remainder, one a bound — is that sentence stated as
 arithmetic.
 
-**The single line that carries the difference.** v/c→0 is refused above M_VR by a count and is two of the seven
+**The single line that carries the difference.** v→0 is refused above M_VR by a count and is two of the seven
 below it. The count is exact: the fields that carry the spin are massless and have no rest frame, and the one field
 that has a mass has no spin to precess. Everything else in the two columns follows from the presence or absence of
 one expectation value.
@@ -421,7 +421,7 @@ corner, and the one process where the corner is unavailable for the carrier that
 |---|---|---|---|
 | The Applications | *The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density* | `the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s` | the corner's value $5.3\times10^{-5}$ is a fact about a bound state bound by $13.6$ eV inside a carrier of $938$ MeV, a ratio $1.4\times10^{-8}$ that none of the nineteen parameters fixes: the best-tested corner in physics is the one this density cannot state without leaving itself, and the missing object is the proton |
 | The Applications | *The Threshold at 1.022 MeV: The Corner's Edge Is a Particle Threshold* | `the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold` | the corner deletes pairs, so it has an upper edge as well as a small parameter: above $2m_ec^2=1.022$ MeV the deleted antiparticle returns and the expansion is not inaccurate but inapplicable, the one corner in the corpus whose ceiling is a particle threshold rather than a matching scale |
-| Neighbouring Objects, Deformations and Branches Not Taken | *The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts* | `the-muon-at-gamma-equals-twenty-nine-point-three-one-coordinate-two-verdicts` | a muon in a storage ring at $\gamma=29.3$ has $v/c=0.99942$, so the same particle that supplies the most precise test of the loop corner sits $0.06\%$ from the speed of light and outside the velocity corner entirely: the corner's availability is a property of the process and not of the carrier, which is why an error bar quoted without its process is not an error bar |
+| Neighbouring Objects, Deformations and Branches Not Taken | *The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts* | `the-muon-at-gamma-equals-twenty-nine-point-three-one-coordinate-two-verdicts` | a muon in a storage ring at $\gamma=29.3$ has $v=0.99942$, so the same particle that supplies the most precise test of the loop corner sits $0.06\%$ from the speed of light and outside the velocity corner entirely: the corner's availability is a property of the process and not of the carrier, which is why an error bar quoted without its process is not an error bar |
 
 ### 14.3 Corner 3, the composite — three articles
 

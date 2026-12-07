@@ -276,7 +276,7 @@ The acceleration field opposes the retarded transverse acceleration, and it is $
 $$
 \tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2} + i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u,
 \qquad
-\tanh\theta_{\mathrm{rpd},b} = \frac{v_b}{c},
+\tanh\theta_{\mathrm{rpd},b} = v_b,
 $$
 carries the *laboratory* to the frame moving with $+\vec v_b$. Applied to the rest four-velocity $\tilde{V}_{\Phi,0} = ic\,e_t$ it gives
 $$
@@ -352,7 +352,7 @@ again with $|D-R\kappa| = 0$ and the field identity holding to $7\times10^{-12}$
 
 ## Checks
 
-1. **The retarded-time derivative.** $\partial t'_{\mathrm{ret}}/\partial t'=1+(\vec u_R\cdot\vec v/c)\,\partial t'_{\mathrm{ret}}/\partial t'$ rearranges to $(1-\vec u_R\cdot\vec\beta)\,\partial t'_{\mathrm{ret}}/\partial t'=1$, that is $\partial t'_{\mathrm{ret}}/\partial t'=1/\kappa$ with $\kappa=1-\vec u_R\cdot\vec\beta$.
+1. **The retarded-time derivative.** $\partial t'_{\mathrm{ret}}/\partial t'=1+(\vec u_R\cdot\vec v)\,\partial t'_{\mathrm{ret}}/\partial t'$ rearranges to $(1-\vec u_R\cdot\vec\beta)\,\partial t'_{\mathrm{ret}}/\partial t'=1$, that is $\partial t'_{\mathrm{ret}}/\partial t'=1/\kappa$ with $\kappa=1-\vec u_R\cdot\vec\beta$.
 2. **The retarded gradient.** $\vec\nabla_\Phi R=\vec u_R-(\vec u_R\cdot\vec v)\vec\nabla_\Phi t'_{\mathrm{ret}}$ and $\kappa\vec\nabla_\Phi t'_{\mathrm{ret}}=-\vec u_R/c$ give $\vec\nabla_\Phi t'_{\mathrm{ret}}=-\vec u_R/(c\kappa)$.
 3. **The denominator.** $D=R-\vec R\cdot\vec\beta=R(1-\vec u_R\cdot\vec\beta)=R\kappa$.
 4. **The scalar pairing.** $\mathrm{Sc}((ic\,e_t+\vec v)(iRe_t-\vec R))=(ic)(iR)-\vec v\cdot(-\vec R)=-cR+\vec v\cdot\vec R=-cD$, so $D=-\mathrm{Sc}((\tilde V_{\Phi}/\gamma)(iRe_t+\vec R)^{\natural})/c$.
@@ -401,7 +401,7 @@ The exercise confirms the parent's field formulas on accelerated worldlines and 
 | $ϙ$, $x_q(t')\,\vec e_x+y_q(t')\,\vec e_y+z_q(t')\,\vec e_z$, $\vec v(t')$ | Charge, worldline, coordinate velocity |
 | $t'_{\mathrm{ret}} = t' - R/c$ | Retarded time (implicit) |
 | $\vec R = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-(x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z)(t'_{\mathrm{ret}})$, $R = |\vec R|$, $\vec u_R = \vec R/R$ | Retarded separation, its length and direction |
-| $\vec\beta = \vec v/c$ | Retarded coordinate velocity over $c$ |
+| $\vec\beta = \vec v$ | Retarded coordinate velocity over $c$ |
 | $d\vec\beta/dt'_{\mathrm{ret}}$ | Retarded-time acceleration (derivative $d/dt'_{\mathrm{ret}}$ throughout) |
 | $\gamma = (1-\beta^2)^{-1/2}$ | Lorentz factor of the retarded velocity |
 | $\kappa = 1-\vec u_R\cdot\vec\beta$ | Retarded denominator; $D = R\kappa$ |

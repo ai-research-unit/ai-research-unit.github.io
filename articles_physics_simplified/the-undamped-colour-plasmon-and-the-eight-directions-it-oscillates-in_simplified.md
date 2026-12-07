@@ -15,7 +15,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 3, the composite |
-| coordinates | $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$ |
+| coordinates | $\varepsilon_{\mathrm{cls}}\to0$, then $v\to0$ |
 | term exploited | the quadratic part of $-\tfrac14G^2$ around a background charge density |
 | number printed | $\omega_p=187$ MeV, eight directions, zero damping |
 | refused | damping at leading order, the abelian identification, use at large $g_s$ |

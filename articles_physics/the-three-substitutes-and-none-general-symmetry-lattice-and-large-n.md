@@ -5,14 +5,14 @@
 
 ## Introduction
 
-**The corner.** Corner 2, the non-relativistic limit, coordinate $v/c\to0$. This article is about what people do
+**The corner.** Corner 2, the non-relativistic limit, coordinate $v\to0$. This article is about what people do
 instead of taking it. Three substitutes are in routine use: general symmetry, the lattice, and the large-$N$
 limit. Each one supplies something the corner deletes, and none of them is the corner.
 
-**The term it deletes.** Pair creation. Sending $v/c\to0$ removes the lower components of the quark spinor, so an
+**The term it deletes.** Pair creation. Sending $v\to0$ removes the lower components of the quark spinor, so an
 antiquark cannot be produced from the negative-energy sea, and the Fock space is truncated to a fixed particle
-number. The deleted term is the $\bar qq$ production amplitude, of order $v^2/c^2$ in the amplitude and
-$v^4/c^4$ in a rate.
+number. The deleted term is the $\bar qq$ production amplitude, of order $v^{2}$ in the amplitude and
+$v^{4}$ in a rate.
 
 **The number it prints.** The corner prints $-\tfrac43\alpha_s/r$. The three substitutes print, respectively, no
 number at all (symmetry), a string tension $\sigma=(420\ \mathrm{MeV})^2=0.176\ \mathrm{GeV}^2$ (the lattice), and
@@ -20,12 +20,12 @@ $1/N=0.333$ (large $N$). None prints the corner's coefficient, and that is the a
 
 **What it refuses.** It refuses each substitution as a replacement for the corner. Symmetry restores the quantum
 numbers and not the dynamics; the lattice restores the dynamics and not the analytic potential; large $N$ restores a
-controlled limit and not three colours. Each is a different small parameter, and only one of the three is $v/c$.
+controlled limit and not three colours. Each is a different small parameter, and only one of the three is $v$.
 
 **The answer.**
 
 $$
-\boxed{\;\text{corner 2: } \frac{v}{c}\to0;\quad
+\boxed{\;\text{corner 2: } v\to0;\quad
 \text{symmetry: no parameter};\quad
 \text{lattice: } a\Lambda\to0,\ \sqrt{\sigma}=420\ \mathrm{MeV};\quad
 \text{large } N:\ \frac1N\to0,\ \frac{1}{3}=0.333\;}
@@ -52,11 +52,11 @@ substitute that recovers the deleted information's labels, and it recovers no nu
 **Substitute two: the lattice.** Instead of a potential, one evaluates the path integral on a grid with spacing $a$
 and volume $V$. The substitution has a small parameter of its own, $a\Lambda$, and a coupling that is the bare one at
 the cutoff. It supplies the spectrum, the string tension and the matrix elements; it supplies the confining potential
-that the corner deleted, because the lattice does not expand in $v/c$.
+that the corner deleted, because the lattice does not expand in $v$.
 
 **What the lattice supplies that the corner lost.** It restores pair creation: the lattice fermion has both
 components and the determinant is kept. So the lattice's small parameter $a\Lambda$ is the opposite kind of cut from
-$v/c$: it removes short distances and keeps the antiparticles, while the corner removes the antiparticles and keeps
+$v$: it removes short distances and keeps the antiparticles, while the corner removes the antiparticles and keeps
 all distances.
 
 **Substitute three: large $N$.** Instead of three colours, one takes $N_c\to\infty$ with $g_s^2N_c$ fixed. The
@@ -67,9 +67,9 @@ lacks, and it supplies it in a limit that is not the physical one.
 **What large $N$ supplies that the corner lost.** It restores a controlled expansion in a different variable, and it
 makes the corner's Coulomb problem exact in a specific sense: in the large-$N$ limit the leading potential is the
 tree-level one with $\alpha_s\propto1/N$ held fixed, and the corner's coefficient becomes the leading term of a
-$1/N$ expansion rather than the leading term of a $v/c$ expansion.
+$1/N$ expansion rather than the leading term of a $v$ expansion.
 
-**Why each is a substitute and not the corner.** The corner's coordinate is $v/c$; symmetry has no coordinate at all,
+**Why each is a substitute and not the corner.** The corner's coordinate is $v$; symmetry has no coordinate at all,
 the lattice's is $a\Lambda$, and large $N$'s is $1/N$. A calculation done in one of the three can be translated into
 the others only through a matching that costs the very term the translation is meant to supply.
 
@@ -146,7 +146,7 @@ as three, and the article's number is the inventory.
 potential all give the same static potential at short distance, because all three reduce to one-gluon exchange. The
 agreement is the matching's content and not a coincidence.
 
-**The case of the light quark, where all three fail.** For $u$ and $d$ the corner's $v/c$ is not small, the lattice's
+**The case of the light quark, where all three fail.** For $u$ and $d$ the corner's $v$ is not small, the lattice's
 continuum extrapolation is hardest, and the $1/N$ corrections are largest. The three failures are different and the
 case is the one in which no substitute is quantitative.
 
@@ -167,7 +167,7 @@ corpus's large-$N$ article states the refusal, and this article only inherits it
 4. **The large-$N$ counting.** $1/N=1/3=0.333$, and the first correction is a third of the leading term.
 5. **The corner's radius.** $a=2/(1.27\times0.3563)=4.42\ \mathrm{GeV}^{-1}=0.87$ fm, inside the region where the
    linear term is already thirteen times the Coulomb one at $1$ fm.
-6. **The three parameters.** $v/c\approx0.5$ for charm, $a\Lambda\approx0.1$ for a typical lattice, $1/N=0.333$:
+6. **The three parameters.** $v\approx0.5$ for charm, $a\Lambda\approx0.1$ for a typical lattice, $1/N=0.333$:
    only the first is the corner's.
 
 ## Summary
@@ -180,14 +180,14 @@ The corner's own content is the Coulomb potential with coefficient $-\tfrac43\al
 linear term is thirteen times it. That ratio is the price of the corner's coordinate and the reason the substitutes
 exist.
 
-The corner refuses all three as replacements. Each has a different small parameter, and only the corner's is $v/c$;
+The corner refuses all three as replacements. Each has a different small parameter, and only the corner's is $v$;
 the matching between any two of them costs exactly the term the substitution was meant to supply.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $v/c$ | the corner's coordinate |
+| $v$ | the corner's coordinate |
 | $a$ | the lattice spacing, a regulator |
 | $\Lambda$ | the QCD scale |
 | $\sqrt\sigma$ | the string tension's root, $420$ MeV |

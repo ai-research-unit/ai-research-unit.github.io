@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 2, coordinate $v/c\to0$, expands a stationary state's energy, so it needs a state to exist. For the top the would-be Coulomb binding is $1.27$ GeV against a measured width of $1.4$ GeV: the levels overlap and the pair decays before completing one orbit. The failure is not the velocity, which is the smallest in the series ($v^2=0.030$), but the lifetime.
+**Claim.** Corner 2, coordinate $v\to0$, expands a stationary state's energy, so it needs a state to exist. For the top the would-be Coulomb binding is $1.27$ GeV against a measured width of $1.4$ GeV: the levels overlap and the pair decays before completing one orbit. The failure is not the velocity, which is the smallest in the series ($v^2=0.030$), but the lifetime.
 
 $$
 \boxed{\;E_{\text{bind}}=\tfrac14m_t(C_F\alpha_s)^2=\tfrac14\times172.7\times0.1716^2=1.27\ \mathrm{GeV}
@@ -16,7 +16,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 2, the non-relativistic limit |
-| coordinate | $v/c\to0$ |
+| coordinate | $v\to0$ |
 | term required | the Coulomb potential at the top's mass |
 | number printed | $1.27$ GeV of binding against $1.4$ GeV of width |
 | refused | toponium, "heavy" as sufficient, the expansion past the width |
@@ -24,7 +24,7 @@ $$
 ## The Load-Bearing Ideas
 
 ### 1. Why the corner needs a lifetime
-A $v/c$ expansion is an expansion of a stationary state's energy. If the state decays before the first term is defined, there is no spectrum to expand.
+A $v$ expansion is an expansion of a stationary state's energy. If the state decays before the first term is defined, there is no spectrum to expand.
 
 ### 2. The two energies
 The binding sets the level spacing, $\tfrac14m(C_F\alpha_s)^2$; the width sets the broadening, $\Gamma$. The corner needs the first to exceed the second.

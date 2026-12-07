@@ -238,14 +238,14 @@ $N=\tfrac14(1-1)=0$ to $10^{-17}$; eigenvalues $1$ and $0$; $\tilde{Ϛ}_\Psi^{2}
 **The corpus's own reading, and its numbers.** For a particle of mass $m$ and velocity $\vec v$,
 
 $$
-\vec s_\Psi=-\frac{\vec v}{c},\qquad N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{mc^{2}}{E}\Bigr)^{2}=\tfrac14\gamma^{-2},\qquad S_{\mathrm{lin}}=\tfrac12\gamma^{-2}.
+\vec s_\Psi=-\vec v,\qquad N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{mc^{2}}{E}\Bigr)^{2}=\tfrac14\gamma^{-2},\qquad S_{\mathrm{lin}}=\tfrac12\gamma^{-2}.
 $$
 
 **At $\beta=0.6$**: $\gamma=1.25$, $r=0.6$, $N=\tfrac14(0.8)^{2}=0.16$, $S_{\mathrm{lin}}=0.32$. The state is mixed, the ball's radius is the speed fraction, and the centre of the ball is the particle at rest with $S_{\mathrm{lin}}=\tfrac12$.
 
 **The positivity of the state and the causality of the momentum are one inequality.** $\lvert\vec s_\Psi\rvert\le1\iff\lvert\vec v\rvert\le c\iff E\ge\lvert\vec p\rvert c\iff$ the four-momentum is future timelike or null. **A spacelike momentum gives $\lvert\vec s\rvert>1$, which is not a state; a null momentum gives a pure state; the boundary of the ball is the speed of light.** The ball is the Klein model of hyperbolic three-space and a boost is a hyperbolic translation.
 
-**This is the sharpest statement in the whole construction and it is worth pausing on.** The same cone that Step 3 identified with the positivity of an observable is, under the reading $\vec s_\Psi=-\vec v/c$, the causal cone of relativistic kinematics. The two readings are not analogous; they are the same inequality on the same coordinates.
+**This is the sharpest statement in the whole construction and it is worth pausing on.** The same cone that Step 3 identified with the positivity of an observable is, under the reading $\vec s_\Psi=-\vec v$, the causal cone of relativistic kinematics. The two readings are not analogous; they are the same inequality on the same coordinates.
 
 ## Step 5 — The Born Weight
 
@@ -573,11 +573,11 @@ $$
 
 **6. "The probabilities are the squared overlap, so something is still postulated."** What is derived is reality, positivity, normalisation and the half-angle form. What is postulated is that these numbers are observed frequencies. **The corpus states both halves of that sentence in the same paragraph**, and a reader who takes only the second half will think the framework claims more than it does.
 
-**7. "Positivity of a state and causality of a momentum are two conditions."** One inequality, two readings: $\lvert\vec s_\Psi\rvert\le1$ is $\lvert\vec v\rvert\le c$ under $\vec s_\Psi=-\vec v/c$.
+**7. "Positivity of a state and causality of a momentum are two conditions."** One inequality, two readings: $\lvert\vec s_\Psi\rvert\le1$ is $\lvert\vec v\rvert\le c$ under $\vec s_\Psi=-\vec v$.
 
 **8. "The generator is anti-Hermitian by assumption."** It is anti-Hermitian because the unit is central, and the unit is central because a non-central root fails to commute with the sector. **Worked case 12 measures the failure: $0.8$.**
 
-**9. "Why is the state's radius $\vec s_\Psi=-\vec v/c$ with a minus?"** Because the series uses $-i$ for the map from an object to its observable, the sign that makes a four-momentum's scalar part positive. **The minus sign in the Bloch vector and the plus sign of the energy are the same convention.**
+**9. "Why is the state's radius $\vec s_\Psi=-\vec v$ with a minus?"** Because the series uses $-i$ for the map from an object to its observable, the sign that makes a four-momentum's scalar part positive. **The minus sign in the Bloch vector and the plus sign of the energy are the same convention.**
 
 **10. "The variance is the standard deviation of a distribution."** It is, and its two factors are structural: a wrong axis and a mixed preparation. **Only a pure state on the observable's axis has zero variance**, which is why only a pure state is an eigenstate.
 

@@ -58,7 +58,7 @@ term is bounded by the precision of the Lamb shift, not by the precision of eith
 
 ### 7. The same product elsewhere
 
-For charmonium the two weights are $\alpha_s/\pi\approx0.035$ and $v^2/c^2\approx0.2$, so the product is $7\times10^{-3}$: thirteen orders larger. The hydrogen product is small because hydrogen is doubly non-relativistic and weakly coupled.
+For charmonium the two weights are $\alpha_s/\pi\approx0.035$ and $v^{2}\approx0.2$, so the product is $7\times10^{-3}$: thirteen orders larger. The hydrogen product is small because hydrogen is doubly non-relativistic and weakly coupled.
 
 ## What Is Not Claimed
 

@@ -54,10 +54,10 @@ The identity's two branches: since $c_b\ge1$ and $\lvert c_a\rvert\le1$, $\lvert
 From $c_bc_a=\pm1$: $c_b=1/\lvert c_a\rvert$ and $\cosh\theta_{\mathrm{rpd}}=2c_b^{2}-1$, so
 
 $$
-\gamma=2\sec^{2}\frac{\theta_{\mathrm{axr}}}{2}-1,\qquad \frac{v}{c}=\tanh\theta_{\mathrm{rpd}},\qquad \beta=\sqrt{1-\frac{1}{\gamma^{2}}}.
+\gamma=2\sec^{2}\frac{\theta_{\mathrm{axr}}}{2}-1,\qquad v=\tanh\theta_{\mathrm{rpd}},\qquad \beta=\sqrt{1-\frac{1}{\gamma^{2}}}.
 $$
 
-| $\theta_{\mathrm{axr}}$ | $\cos\frac{\theta_{\mathrm{axr}}}{2}$ | $\theta_{\mathrm{rpd}}$ | $\gamma$ | $v/c$ |
+| $\theta_{\mathrm{axr}}$ | $\cos\frac{\theta_{\mathrm{axr}}}{2}$ | $\theta_{\mathrm{rpd}}$ | $\gamma$ | $v$ |
 |---|---|---|---|---|
 | $0$ | $1$ | $0$ | $1$ | $0$ |
 | $\pi/2$ | $0.707107$ | $1.76275$ | $3$ | $0.942809$ |

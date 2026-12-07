@@ -7,11 +7,11 @@
 
 This is one of the exercises in the relativity series. It applies the apparatus of two companion articles: *The Lorentz Transformation as a Biquaternionic Rotation*, which defines the boost biquaternion, the rotor conjugation, and the square-root relation between the rotor and the four-velocity; and *Relativistic Mechanics in Biquaternionic Form*, which fixes the four-velocity and the four-momentum in $\mathbb{B}_{\Phi}$. Those two articles are the parents of this exercise: every result below is obtained from the tools already defined there, and no new formalism is introduced. The sequence is: boost a general four-velocity (Problem 1); compose two collinear boosts and recover rapidity addition and velocity addition (Problem 2); compose two non-collinear boosts and extract the Thomas–Wigner rotation (Problem 3); and examine the parent's square-root relation between the four-velocity and the boost rotor, whose direction the parent does not state (Problem 4). A set of further problems is left to the reader.
 
-**What is assumed.** The algebra, the sectors, the conjugations, the biquaternion norm and the rotor conjugation are those of *Algebra and Element Conventions*, *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and none is restated here. The pure boost is written $\tilde U_{\Psi,\mathrm b}$ and the rotation factor $\tilde u_{\mathrm r}$, with the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$. No object of the informational sector arises below, so the pairing formula of *Norm and Pairing Conventions* is recorded but not used. The four-velocity $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ and $\gamma = (1-\vec v^2/c^2)^{-1/2}$, the four-momentum $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE/c\,e_t + \vec p$, and the boost biquaternion
+**What is assumed.** The algebra, the sectors, the conjugations, the biquaternion norm and the rotor conjugation are those of *Algebra and Element Conventions*, *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and none is restated here. The pure boost is written $\tilde U_{\Psi,\mathrm b}$ and the rotation factor $\tilde u_{\mathrm r}$, with the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$. No object of the informational sector arises below, so the pairing formula of *Norm and Pairing Conventions* is recorded but not used. The four-velocity $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ and $\gamma = (1-\vec v^{2})^{-1/2}$, the four-momentum $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE/c\,e_t + \vec p$, and the boost biquaternion
 $$
 \tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2} + i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u_x,
 \qquad
-\tanh\theta_{\mathrm{rpd},b} = \frac{v_b}{c},
+\tanh\theta_{\mathrm{rpd},b} = v_b,
 $$
 which is Hermitian ($\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$), lies in $\mathbb{B}_{\Psi}$, and has unit norm. Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium and $c_0$ the vacuum value; $\vec v$ is a particle velocity, and $\vec u_x, \vec u_y$ are unit frame or boost directions. The components of a biquaternion are taken in the basis $(e_t,\vec e_x,\vec e_y,\vec e_z)$.
 
@@ -19,15 +19,15 @@ which is Hermitian ($\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$), lies in $\
 
 ## Problem 1: The Boost of a General Four-Velocity
 
-**Statement.** Let $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ be the four-velocity of a particle, and let $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2} + i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u_x$, with $\tanh\theta_{\mathrm{rpd},b} = v_b/c$, be a boost biquaternion. Compute $\tilde{V}_{\Phi,2} = \tilde U_{\vec v_b}\tilde{V}_{\Phi}\tilde U_{\vec v_b}^{*}$ and show that:
+**Statement.** Let $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ be the four-velocity of a particle, and let $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2} + i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u_x$, with $\tanh\theta_{\mathrm{rpd},b} = v_b$, be a boost biquaternion. Compute $\tilde{V}_{\Phi,2} = \tilde U_{\vec v_b}\tilde{V}_{\Phi}\tilde U_{\vec v_b}^{*}$ and show that:
 
 **(a)** $\tilde{V}_{\Phi,2}$ lies in $\mathbb{B}_{\Phi}$ and has $\langle\tilde{V}_{\Phi,2}\rangle_{\natural} = -c^2$;
 
-**(b)** its scalar part is $ic\,\gamma_2$ with $\gamma_2 = \gamma_b\gamma\left(1 - \vec v_b\cdot\vec v/c^2\right)$, where $\gamma_b = (1-v_b^2/c^2)^{-1/2}$;
+**(b)** its scalar part is $ic\,\gamma_2$ with $\gamma_2 = \gamma_b\gamma\left(1 - \vec v_b\cdot\vec v\right)$, where $\gamma_b = (1-v_b^{2})^{-1/2}$;
 
 **(c)** its vector part is $\gamma\left[\vec v + (\gamma_b-1)\dfrac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b - \gamma_b\vec v_b\right]$, so that the induced velocity is the standard parallel–perpendicular transformation;
 
-**(d)** in the collinear case $\vec v\parallel\vec v_b$ the induced velocity is $v_2 = (v-v_b)/(1-v_b v/c^2)$, i.e. the rapidities subtract.
+**(d)** in the collinear case $\vec v\parallel\vec v_b$ the induced velocity is $v_2 = (v-v_b)/(1-v_b v)$, i.e. the rapidities subtract.
 
 **Solution.** Because a pure-boost rotor is Hermitian, $\tilde U_{\vec v_b}^{*} = \tilde U_{\vec v_b}$, and the transformation is the two-sided product $\tilde U_{\vec v_b}\tilde{V}_{\Phi}\tilde U_{\vec v_b}$. Write $a = \cosh\frac{\theta_{\mathrm{rpd},b}}{2}$, $b = \sinh\frac{\theta_{\mathrm{rpd},b}}{2}$, and $\vec{Ζ} = \vec u_x$, a real unit pure quaternion with $\vec{Ζ}^2 = -e_t$. Split the velocity into parts parallel and perpendicular to $\vec{Ζ}$,
 $$
@@ -45,7 +45,7 @@ $$
 + \gamma\left[\vec v + (\gamma_b-1)\frac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b - \gamma_b\vec v_b\right]\;}
 \tag{1}
 $$
-The identity $\sinh\theta_{\mathrm{rpd},b} = \gamma_b v_b/c$ and the expansion of the parallel component have been used. The result is the biquaternion form of the standard Lorentz transformation of a four-velocity from the lab to the frame moving with velocity $\vec v_b$.
+The identity $\sinh\theta_{\mathrm{rpd},b} = \gamma_b v_b$ and the expansion of the parallel component have been used. The result is the biquaternion form of the standard Lorentz transformation of a four-velocity from the lab to the frame moving with velocity $\vec v_b$.
 
 **(a)** In (1) the scalar coefficient is purely imaginary and the vector coefficient is real, so $\tilde{V}_{\Phi,2}\in\mathbb{B}_{\Phi}$. Its biquaternion norm is preserved because $\langle\cdot\rangle_{\natural}$ is multiplicative and $\langle\tilde U_{\vec v_b}\rangle_{\natural} = 1$:
 $$
@@ -53,19 +53,19 @@ $$
 $$
 The transformation therefore maps four-velocities to four-velocities; this is the algebraic content of Lorentz covariance in $\mathbb{B}_{\Phi}$.
 
-**(b)** Reading off the scalar coefficient of (1), $\gamma_2 = \gamma_b\gamma(1-\vec v_b\cdot\vec v/c^2)$. This is positive for $v_b,v<c$, since $\vec v_b\cdot\vec v\le v_b v < c^2$. It is the standard transformation of energy, $E_2/c = \gamma_b(E/c - \vec v_b\cdot\vec p/c)$, written for the four-velocity.
+**(b)** Reading off the scalar coefficient of (1), $\gamma_2 = \gamma_b\gamma(1-\vec v_b\cdot\vec v)$. This is positive for $v_b,v<c$, since $\vec v_b\cdot\vec v\le v_b v < c^2$. It is the standard transformation of energy, $E_2/c = \gamma_b(E/c - \vec v_b\cdot\vec p/c)$, written for the four-velocity.
 
 **(c)** The induced velocity is the vector coefficient divided by $\gamma_2$,
 $$
-\vec v_2 = \frac{\vec v + (\gamma_b-1)\dfrac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b - \gamma_b\vec v_b}{\gamma_b\left(1 - \vec v_b\cdot\vec v/c^2\right)}
-= \frac{\vec v_\parallel - \vec v_b}{1 - \vec v_b\cdot\vec v/c^2} + \frac{\vec v_\perp}{\gamma_b\left(1 - \vec v_b\cdot\vec v/c^2\right)},
+\vec v_2 = \frac{\vec v + (\gamma_b-1)\dfrac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b - \gamma_b\vec v_b}{\gamma_b\left(1 - \vec v_b\cdot\vec v\right)}
+= \frac{\vec v_\parallel - \vec v_b}{1 - \vec v_b\cdot\vec v} + \frac{\vec v_\perp}{\gamma_b\left(1 - \vec v_b\cdot\vec v\right)},
 \tag{2}
 $$
 which is the standard transformation. The second equality uses $\vec v_\parallel = \frac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b$ and the rearrangement $\vec v + (\gamma_b-1)\vec v_\parallel - \gamma_b\vec v_b = \vec v_\perp + \gamma_b(\vec v_\parallel-\vec v_b)$.
 
 **(d)** If $\vec v = v\vec u_x$ then $\vec v_\perp = 0$ and (2) reduces to
 $$
-v_2 = \frac{v-v_b}{1-v_b v/c^2},
+v_2 = \frac{v-v_b}{1-v_b v},
 $$
 so that in rapidities $v_2 = c\tanh(\theta_{\mathrm{rpd},v} - \theta_{\mathrm{rpd},b})$: **a boost subtracts its rapidity from the rapidity of the four-velocity it acts on.** This is the statement that the transformation (1) is the lab-to-moving-frame map, and it fixes the direction convention used throughout: the rotor $\tilde U_{\vec v_b}$ carries the lab to the frame moving with $+\vec v_b$, so the particle's speed is reduced by $v_b$.
 
@@ -82,7 +82,7 @@ The norm is preserved: $\langle\tilde{V}_{\Phi,2}\rangle_{\natural} = -1$ in the
 
 **(a)** Show that $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ is itself a pure boost along $\vec u_y$, of rapidity $\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2}$.
 
-**(b)** Deduce the velocity-addition formula $w = \dfrac{v_{b_1}+v_{b_2}}{1+v_{b_1}v_{b_2}/c^2}$.
+**(b)** Deduce the velocity-addition formula $w = \dfrac{v_{b_1}+v_{b_2}}{1+v_{b_1}v_{b_2}}$.
 
 **(c)** Reconcile the addition here with the subtraction found in Problem 1.
 
@@ -100,10 +100,10 @@ $$
 $$
 The cross terms combine by the addition formulas for $\cosh$ and $\sinh$. The product is Hermitian, lies in $\mathbb{B}_{\Psi}$, and has unit norm, so it is a pure boost along $\vec u_y$: **boosts in a common direction form a one-parameter subgroup**, and their rapidities add.
 
-**(b)** The product rotor has rapidity $\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2}$, and the velocity it represents is $w = c\tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2})$. Using $\tanh\theta_{\mathrm{rpd},i} = v_{b_i}/c$,
+**(b)** The product rotor has rapidity $\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2}$, and the velocity it represents is $w = c\tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2})$. Using $\tanh\theta_{\mathrm{rpd},i} = v_{b_i}$,
 $$
 \boxed{\;w = c\,\frac{\tanh\theta_{\mathrm{rpd},1} + \tanh\theta_{\mathrm{rpd},2}}{1 + \tanh\theta_{\mathrm{rpd},1}\tanh\theta_{\mathrm{rpd},2}}
-= \frac{v_{b_1}+v_{b_2}}{1 + v_{b_1}v_{b_2}/c^2}\;}
+= \frac{v_{b_1}+v_{b_2}}{1 + v_{b_1}v_{b_2}}\;}
 \tag{4}
 $$
 For $v_{b_1} = 0.5c$, $v_{b_2} = 0.6c$ this gives $w = 1.1c/1.3 = 0.8461538c$, which is $\tanh(\operatorname{atanh}0.5 + \operatorname{atanh}0.6)$ to machine precision.
@@ -243,9 +243,9 @@ with the square root branch selected by $\mathrm{Sc}(\tilde U_{\Psi,\mathrm b})>
 **Solution. (a)** With $\tilde{V}_{\Phi}^{\natural} = \gamma(ic\,e_t - \vec v)$,
 $$
 -\frac{i}{c}\tilde{V}_{\Phi}^{\natural} = -\frac{i}{c}\gamma\left(ic\,e_t - \vec v\right)
-= \gamma\,e_t + i\gamma\frac{\vec v}{c}.
+= \gamma\,e_t + i\gamma\vec v.
 $$
-Writing $\gamma = \cosh\theta_{\mathrm{rpd}}$, $\gamma v/c = \sinh\theta_{\mathrm{rpd}}$, this is
+Writing $\gamma = \cosh\theta_{\mathrm{rpd}}$, $\gamma v = \sinh\theta_{\mathrm{rpd}}$, this is
 $$
 -\frac{i}{c}\tilde{V}_{\Phi}^{\natural} = \cosh\theta_{\mathrm{rpd}} + i\sinh\theta_{\mathrm{rpd}}\,\vec u_6
 = \exp\!\left(\theta_{\mathrm{rpd}}\,i\vec u_6\right),
@@ -254,7 +254,7 @@ where the exponential is hyperbolic because $(i\vec u_6)^2 = i^2\vec u_6^2 = (-1
 $$
 \tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_6,
 $$
-which is precisely the boost biquaternion of *The Lorentz Transformation as a Biquaternionic Rotation* with $\vec u_x = \vec u_6$ and rapidity $\theta_{\mathrm{rpd}} = \operatorname{atanh}(v/c)$. It is Hermitian and of unit norm. The element $-\tfrac{i}{c}\tilde{V}_{\Phi}^{\natural}$ has eigenvalues $\exp(\pm\theta_{\mathrm{rpd}})>0$ in the matrix representation, so its two square roots are $\pm\tilde U_{\Psi,\mathrm b}$; the choice $\mathrm{Sc}>0$ selects $+\tilde U_{\Psi,\mathrm b}$. Note that the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$, the boost of rapidity $-\theta_{\mathrm{rpd}}$, is **not** a square root of $-\tfrac{i}{c}\tilde{V}_{\Phi}^{\natural}$: it squares to $\cosh\theta_{\mathrm{rpd}} - i\sinh\theta_{\mathrm{rpd}}\vec u_6$. The two square roots differ by the kernel element $-1$ of $SL(2,\mathbb{C})\to SO^+(1,3)$ and generate the same Lorentz transformation; the conjugate is a different transformation.
+which is precisely the boost biquaternion of *The Lorentz Transformation as a Biquaternionic Rotation* with $\vec u_x = \vec u_6$ and rapidity $\theta_{\mathrm{rpd}} = \operatorname{atanh}(v)$. It is Hermitian and of unit norm. The element $-\tfrac{i}{c}\tilde{V}_{\Phi}^{\natural}$ has eigenvalues $\exp(\pm\theta_{\mathrm{rpd}})>0$ in the matrix representation, so its two square roots are $\pm\tilde U_{\Psi,\mathrm b}$; the choice $\mathrm{Sc}>0$ selects $+\tilde U_{\Psi,\mathrm b}$. Note that the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$, the boost of rapidity $-\theta_{\mathrm{rpd}}$, is **not** a square root of $-\tfrac{i}{c}\tilde{V}_{\Phi}^{\natural}$: it squares to $\cosh\theta_{\mathrm{rpd}} - i\sinh\theta_{\mathrm{rpd}}\vec u_6$. The two square roots differ by the kernel element $-1$ of $SL(2,\mathbb{C})\to SO^+(1,3)$ and generate the same Lorentz transformation; the conjugate is a different transformation.
 
 **(b)** Since $\tilde U_{\Psi,\mathrm b}$ is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b}$, and $P\,\tilde{V}_{\Phi}\,P^\dagger$ for the pure boost reduces to a computation already made in Problem 1 with $\vec v_b = \vec v$ and $\theta_{\mathrm{rpd},b} = \theta_{\mathrm{rpd},v}$; by part (d) there, the rapidities subtract, $\theta_{\mathrm{rpd},v}-\theta_{\mathrm{rpd},v} = 0$, giving
 $$
@@ -335,11 +335,11 @@ The following are left to the reader; they extend the same tools and use the sam
 
 1. **Boosting a four-momentum.** Starting from $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ and Problem 1, show that $\tilde U_{\vec v_b}\tilde{P}_{\Phi}\tilde U_{\vec v_b}^{*} = iE_2/c\,e_t + \vec p_2$ with $E_2 = \gamma_b(E-\vec v_b\cdot\vec p)$ and $\vec p_2 = \vec p + (\gamma_b-1)\frac{\vec v_b\cdot\vec p}{v_b^2}\vec v_b - \gamma_b\frac{E}{c^2}\vec v_b$. Verify the mass shell $\tilde P_{\Phi,2}{\tilde P_{\Phi,2}^{\natural}} = -m^2c^2$ and recover the aberration of light by setting $m=0$.
 
-2. **Antiparallel boosts.** For $\vec u_z = -\vec u_y$, show that $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ is a pure boost of rapidity $|\theta_{\mathrm{rpd},1}-\theta_{\mathrm{rpd},2}|$ (with the sign determined by which rapidity is larger) and that the Wigner angle (10) vanishes. Deduce the subtraction formula $w = |v_{b_1}-v_{b_2}|/(1-v_{b_1}v_{b_2}/c^2)$ and compare with Problem 1(d).
+2. **Antiparallel boosts.** For $\vec u_z = -\vec u_y$, show that $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ is a pure boost of rapidity $|\theta_{\mathrm{rpd},1}-\theta_{\mathrm{rpd},2}|$ (with the sign determined by which rapidity is larger) and that the Wigner angle (10) vanishes. Deduce the subtraction formula $w = |v_{b_1}-v_{b_2}|/(1-v_{b_1}v_{b_2})$ and compare with Problem 1(d).
 
 3. **The two orderings.** Show that $\tilde U_{\Psi,\mathrm b,1}\tilde U_{\Psi,\mathrm b,2}$ and $\tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ are related by conjugation with a unit quaternion, and determine the relative rotation. For equal projected rapidities show that the relative rotation is by $2\theta_W$ about $\vec u_{\vec v_{b_2}\times\vec v_{b_3}}$.
 
-4. **The non-relativistic limit.** Expand (8) and (10) for $v_{b_i}/c\ll 1$. Show that the composed velocity tends to $\vec v_{b_1}+\vec v_{b_2}$ and that $\theta_W = O(v_{b_1}v_{b_2}/c^2)$, giving the leading correction to Galilean velocity addition. Identify which term in (5) is responsible for the Wigner rotation in this limit.
+4. **The non-relativistic limit.** Expand (8) and (10) for $v_{b_i}\ll 1$. Show that the composed velocity tends to $\vec v_{b_1}+\vec v_{b_2}$ and that $\theta_W = O(v_{b_1}v_{b_2})$, giving the leading correction to Galilean velocity addition. Identify which term in (5) is responsible for the Wigner rotation in this limit.
 
 5. **Boost in a medium.** Redo Problems 1–3 with the local speed of light $c = 1/\sqrt{\epsilon\mu}$ in place of $c_0$, treating $c$ as a fixed local constant. Which of the results (1)–(12) change, and which are invariant? Discuss the sense in which the rotor becomes a field when $\epsilon$ and $\mu$ vary from point to point.
 
@@ -349,9 +349,9 @@ The following are left to the reader; they extend the same tools and use the sam
 
 We have applied the boost biquaternion and the rotor conjugation to four-velocities and to the composition of boosts.
 
-1. **Boosting a four-velocity.** For $\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v)$ and $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u_x$, the rotor conjugation gives (1): a four-velocity in $\mathbb{B}_{\Phi}$ with $N = -c^2$, scalar part $ic\gamma_b\gamma(1-\vec v_b\cdot\vec v/c^2)$, and vector part $\gamma[\vec v+(\gamma_b-1)\frac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b-\gamma_b\vec v_b]$. The induced velocity is the standard parallel–perpendicular transformation (2); in the collinear case it is the rapidity subtraction $v_2 = (v-v_b)/(1-v_b v/c^2)$.
+1. **Boosting a four-velocity.** For $\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v)$ and $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u_x$, the rotor conjugation gives (1): a four-velocity in $\mathbb{B}_{\Phi}$ with $N = -c^2$, scalar part $ic\gamma_b\gamma(1-\vec v_b\cdot\vec v)$, and vector part $\gamma[\vec v+(\gamma_b-1)\frac{\vec v_b\cdot\vec v}{v_b^2}\vec v_b-\gamma_b\vec v_b]$. The induced velocity is the standard parallel–perpendicular transformation (2); in the collinear case it is the rapidity subtraction $v_2 = (v-v_b)/(1-v_b v)$.
 
-2. **Collinear composition.** Two boosts along one direction multiply to a pure boost of summed rapidity, (3), giving rapidity addition and the velocity-addition formula $w = (v_{b_1}+v_{b_2})/(1+v_{b_1}v_{b_2}/c^2)$.
+2. **Collinear composition.** Two boosts along one direction multiply to a pure boost of summed rapidity, (3), giving rapidity addition and the velocity-addition formula $w = (v_{b_1}+v_{b_2})/(1+v_{b_1}v_{b_2})$.
 
 3. **Non-collinear composition.** The product $P = \tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1}$ is Hermitian only for parallel or antiparallel directions; otherwise it is a boost times a rotation, with total rapidity (8) and Thomas–Wigner angle (9)–(10), $\tan\frac{\theta_W}{2} = \frac{\sinh\frac{\theta_{\mathrm{rpd},1}}{2}\sinh\frac{\theta_{\mathrm{rpd},2}}{2}\sin\theta_{\mathrm{btw}}}{\cosh\frac{\theta_{\mathrm{rpd},1}}{2}\cosh\frac{\theta_{\mathrm{rpd},2}}{2}+\sinh\frac{\theta_{\mathrm{rpd},1}}{2}\sinh\frac{\theta_{\mathrm{rpd},2}}{2}\cos\theta_{\mathrm{btw}}}$, about the axis $\vec u_{\vec v_{b_2}\times\vec v_{b_3}}$ (11). For equal orthogonal rapidities $\tan\frac{\theta_W}{2} = \tanh^2\frac{\theta_{\mathrm{rpd}}}{2}$ exactly. The numerical instance $\theta_{\mathrm{rpd},1}=\theta_{\mathrm{rpd},2}=\operatorname{atanh}0.6$, orthogonal, has composed speed $0.7683749c$ and Wigner angle $12.68038^{\circ}$.
 
@@ -375,8 +375,8 @@ The exercise has also tested the parent. The parent's formula (14) is correct on
 | $\tilde{Q}^{\natural}$, $\tilde{Q}^{*} = \overline{\tilde{Q}^{\natural}}$ | Quaternion conjugate, Hermitian conjugate |
 | $\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE/c\,e_t+\vec p$ | Four-momentum |
-| $\gamma = (1-\vec v^2/c^2)^{-1/2}$, $\gamma_b$ | Lorentz factors |
-| $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u_x$ | Boost biquaternion, $\tanh\theta_{\mathrm{rpd},b} = v_b/c$ |
+| $\gamma = (1-\vec v^{2})^{-1/2}$, $\gamma_b$ | Lorentz factors |
+| $\tilde U_{\vec v_b} = \cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u_x$ | Boost biquaternion, $\tanh\theta_{\mathrm{rpd},b} = v_b$ |
 | $\theta_{\mathrm{rpd},v}$, $\theta_{\mathrm{rpd},1}$, $\theta_{\mathrm{rpd},2}$ | Rapidities |
 | $\vec v_b$, $\vec {u_y}_i$ | Boost velocity, boost directions |
 | $\theta_{\mathrm{btw}}$ | Angle between $\vec u_y$ and $\vec u_z$ |

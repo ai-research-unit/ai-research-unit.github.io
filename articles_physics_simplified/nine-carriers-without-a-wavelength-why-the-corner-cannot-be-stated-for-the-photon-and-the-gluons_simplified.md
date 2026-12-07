@@ -46,7 +46,7 @@ Sixteen of twenty-five. The last column spans five orders of magnitude, and the 
 
 ### 4. A restricted domain, not a trivial value
 
-The non-relativistic corner is defined for every carrier: a massless one has $v/c=1$, a trivial value but a value. The mean-field coordinate $1/N$ is defined for every carrier, with $N=1$ for the leptons. Only the short-wavelength coordinate needs a mass to exist at all. That is the difference between a domain restriction and a trivial endpoint.
+The non-relativistic corner is defined for every carrier: a massless one has $v=1$, a trivial value but a value. The mean-field coordinate $1/N$ is defined for every carrier, with $N=1$ for the leptons. Only the short-wavelength coordinate needs a mass to exist at all. That is the difference between a domain restriction and a trivial endpoint.
 
 ### 5. The physics of the difference
 

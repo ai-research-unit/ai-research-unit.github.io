@@ -35,7 +35,7 @@ A glyph whose element lies in a sector carries the sector as the first element o
 | $\tilde U$ | $N$-norm-one element, $\langle\tilde U\rangle_{\natural}=e_t$ | $1$ | $\mathbb{B}$: $\mathbb{B}^{\times}_1\cong\mathrm{SL}(2,\mathbb{C})$, not $*$-unitary |
 | $\tilde U_{\Psi,\mathrm b}$ | Hermitian positive boost, frame rotor | $1$ | $\mathbb{B}_\Psi$: $\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$, $\tilde U_{\Psi,\mathrm b}^{*}\tilde U_{\Psi,\mathrm b}\neq e_t$ |
 | $\mathcal B_\Psi$ | four-vector boost factor | $1$ | $\mathbb{B}_\Psi$: $\tilde U_{\Psi,\mathrm b}^{-2}$, the factor a four-vector element carries |
-| $\tilde R_\Phi$ | material four-position | $\mathrm{L}$ | $\mathbb{B}_\Phi$: $ir'_te_t+\vec r_\Phi=r'_t(ie_t+\vec\beta)$, $\vec\beta=\vec v/c$ |
+| $\tilde R_\Phi$ | material four-position | $\mathrm{L}$ | $\mathbb{B}_\Phi$: $ir'_te_t+\vec r_\Phi=r'_t(ie_t+\vec\beta)$, $\vec\beta=\vec v$ |
 | $\tilde H_\Psi$ | informational four-position | $\mathrm{L}$ | $\mathbb{B}_\Psi$: $h_te_t+i\vec h_\Psi$, $\langle\tilde H_\Psi\rangle_{\natural}=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$ |
 | $\tilde P_\Phi$ | four-momentum | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $i(E/c)e_t+\gamma m\vec v$, $\langle\tilde P_\Phi\rangle_{\natural}=-m^{2}c^{2}$ |
 | $\tilde\Upsilon_\Phi$ | wave-number biquaternion | $\mathrm{L}^{-1}$ | $\mathbb{B}_\Phi$: $\tilde P_\Phi/h$; the gradient multiplies by $2\pi i\tilde\Upsilon_\Phi$ |

@@ -237,7 +237,7 @@ with $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ t
 $$
 \boxed{\;
 S = -mc^2\int\frac{dr'_t}{\gamma} = \int \mathrm{Lag}\,dr'_t , \qquad
-\mathrm{Lag} = -mc^2\sqrt{1 - \frac{\vec v^2}{c^2}} , \qquad \gamma = \frac{1}{\sqrt{1-\vec v^2/c^2}}\;},
+\mathrm{Lag} = -mc^2\sqrt{1 - \vec v^{2}} , \qquad \gamma = \frac{1}{\sqrt{1-\vec v^{2}}}\;},
 $$
 as the companion *Relativistic Mechanics in Biquaternionic Form* records. The reduction from the invariant to the standard Lagrangian was checked at three velocities, the two expressions agreeing to six decimal places in each case. The integrand is built from the biquaternion norm of the displacement, which is what makes the action a Lorentz scalar: a rotor acts on $d\tilde R_\Phi$ and its conjugate in the same way, and $\langle d\tilde R_\Phi\rangle_{\natural}$ is invariant.
 
@@ -490,7 +490,7 @@ $$
 \qquad
 \tilde U\,\tilde U^{\natural} = e_t ,
 $$
-the second statement being the unit-norm condition. Its dagger is the companion condition $\tilde U^{*}\overline{\tilde U} = e_t$, which is a separate statement and not the same one: for the boost rotor $\tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ of the companion *The Lorentz Transformation as a Biquaternionic Rotation* one has $\tilde U^{*} = \tilde U$ while $\tilde U^{\natural} = \tilde U^{-1}$, so $\tilde U^{*}\tilde U = \tilde U^2 = \gamma + i\gamma\vec v/c$ is **not** the identity. What is needed for the invariance is the pair of conditions, not the single one. The biquaternion norm is the invariant,
+the second statement being the unit-norm condition. Its dagger is the companion condition $\tilde U^{*}\overline{\tilde U} = e_t$, which is a separate statement and not the same one: for the boost rotor $\tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ of the companion *The Lorentz Transformation as a Biquaternionic Rotation* one has $\tilde U^{*} = \tilde U$ while $\tilde U^{\natural} = \tilde U^{-1}$, so $\tilde U^{*}\tilde U = \tilde U^2 = \gamma + i\gamma\vec v$ is **not** the identity. What is needed for the invariance is the pair of conditions, not the single one. The biquaternion norm is the invariant,
 $$
 \langle\tilde U\tilde R_\Phi\tilde U^{*}\rangle_{\natural} = \langle\tilde R_\Phi\rangle_{\natural} ,
 $$
@@ -550,7 +550,7 @@ The principle is a system, not one equation. Reality makes the Lagrangian a func
 The particle action is
 $$
 S = -mc\int\sqrt{-\,\langle d\tilde R_\Phi\rangle_{\natural}} = -mc^2\int\frac{dr'_t}{\gamma} ,
-\qquad \mathrm{Lag} = -mc^2\sqrt{1-\vec v^2/c^2} ,
+\qquad \mathrm{Lag} = -mc^2\sqrt{1-\vec v^{2}} ,
 $$
 whose four-velocity obeys $\langle\tilde{V}_{\Phi}\rangle_{\natural} = \langle\tilde{V}_{\Phi},\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ and whose canonical momentum obeys the mass shell $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$; the reduction to the standard Lagrangian was checked at three velocities, the worldline stationarity by a discrete functional derivative, and the mass shell to machine precision. Coupling to an external potential gives the Lorentz force in component form, $m\,du_{\imath}/d\tau = ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$; the index-free biquaternion product form of that force remains the open question flagged by the companion article on relativistic mechanics.
 
@@ -573,7 +573,7 @@ The symmetries of the action are the central phase, giving the material-sector c
 | $\delta S = 0$ | Stationary-action principle; variations vanish on the boundary |
 | $\langle d\tilde R_\Phi\rangle_{\natural} = d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}$ | Quaternionic norm of the displacement; $=-dr'^2_t+d\vec r^{2}$ |
 | $S = -mc\int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}$ | Free relativistic particle action |
-| $\mathrm{Lag} = -mc^2\sqrt{1-\vec v^2/c^2}$ | Standard relativistic Lagrangian |
+| $\mathrm{Lag} = -mc^2\sqrt{1-\vec v^{2}}$ | Standard relativistic Lagrangian |
 | $\tilde{V}_{\Phi} = d\tilde R_\Phi/d\tau$, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ | Four-velocity and its normalisation |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$ | Four-momentum and the mass shell |
 | $\tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A$ | External four-potential |

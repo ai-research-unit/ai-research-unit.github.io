@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 2, coordinate $v/c\to0$. The corner's field content is a two-component coloured spinor, and
+**The corner.** Corner 2, coordinate $v\to0$. The corner's field content is a two-component coloured spinor, and
 this article lists what may be built from it at the first non-trivial order and what each term costs.
 
 **The term it deletes.** The lower components of the Dirac spinor and, with them, every operator that needs an

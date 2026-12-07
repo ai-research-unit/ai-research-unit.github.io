@@ -12,13 +12,13 @@
 With the four-velocity
 
 $$
-\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v),\qquad \langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^{2},\qquad \gamma=\Bigl(1-\frac{\vec v^{2}}{c^{2}}\Bigr)^{-1/2},
+\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v),\qquad \langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^{2},\qquad \gamma=\Bigl(1-\vec v^{2}\Bigr)^{-1/2},
 $$
 
 the normalisation holds identically in $\vec v$ (the particle velocity, in units where $c$ is the speed of light in the medium), so as $\vec v$ ranges over the open ball $\lvert\vec v\rvert<c$ the tip runs over a three-dimensional quadric in the real four-space $\mathbb{B}_{\Phi}$ (the material sector). In the real coordinates $(\gamma c,\gamma\vec v)$ that quadric is
 
 $$
-(\gamma c)^{2}-\gamma^{2}\vec v^{2}=c^{2}\gamma^{2}\Bigl(1-\frac{\vec v^{2}}{c^{2}}\Bigr)=c^{2},\qquad\text{i.e.}\qquad {r'_t}^{2}-(r_x^{2}+r_y^{2}+r_z^{2})=c^{2},
+(\gamma c)^{2}-\gamma^{2}\vec v^{2}=c^{2}\gamma^{2}\Bigl(1-\vec v^{2}\Bigr)=c^{2},\qquad\text{i.e.}\qquad {r'_t}^{2}-(r_x^{2}+r_y^{2}+r_z^{2})=c^{2},
 $$
 
 the *future sheet* of the hyperboloid of unit timelike vectors, whose vertex is the rest point $\tilde{V}_{\Phi,0}=ic\,e_t$.
@@ -36,10 +36,10 @@ $$
 and the normalisation is an identity, $c^{2}(-\cosh^{2}\tfrac{\rho}{c}+\sinh^{2}\tfrac{\rho}{c})=-c^{2}$, so $(\rho,\vec u)$ does parametrise the sheet. Comparing with $\gamma(ic\,e_t+\vec v)$ gives the dictionary
 
 $$
-\gamma=\cosh\frac{\rho}{c},\qquad \vec v=c\tanh\frac{\rho}{c}\,\vec u,\qquad \rho=c\,\mathrm{artanh}\frac{v}{c}=c\theta_{\mathrm{rpd}},
+\gamma=\cosh\frac{\rho}{c},\qquad \vec v=c\tanh\frac{\rho}{c}\,\vec u,\qquad \rho=c\,\mathrm{artanh}v=c\theta_{\mathrm{rpd}},
 $$
 
-the *hyperbolic velocity* of the classical account: what the ordinary velocity becomes when the additive variable is used, reducing to $v$ for $v\ll c$. Here $\theta_{\mathrm{rpd}}=\rho/c$ is the rapidity, and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u=\exp((\theta_{\mathrm{rpd}}/2)i\vec u)$, Hermitian of unit norm, with $\tanh\theta_{\mathrm{rpd}}=v_b/c$.
+the *hyperbolic velocity* of the classical account: what the ordinary velocity becomes when the additive variable is used, reducing to $v$ for $v\ll c$. Here $\theta_{\mathrm{rpd}}=\rho/c$ is the rapidity, and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u=\exp((\theta_{\mathrm{rpd}}/2)i\vec u)$, Hermitian of unit norm, with $\tanh\theta_{\mathrm{rpd}}=v_b$.
 
 The metric in these coordinates is $ds^{2}=d\rho^{2}+c^{2}\sinh^{2}(\rho/c)\,d\Omega^{2}$.
 
@@ -59,7 +59,7 @@ $$
 \cosh\frac{d}{c}=\frac{c^{2}-\vec v_1\cdot\vec v_2}{\sqrt{(c^{2}-\vec v_1^{2})(c^{2}-\vec v_2^{2})}}=\gamma_1\gamma_2\Bigl(1-\frac{\vec v_1\cdot\vec v_2}{c^{2}}\Bigr),
 $$
 
-with $d=c\,\mathrm{artanh}(v_{\mathrm{rel}}/c)$, where $v_{\mathrm{rel}}$ is the speed of $\vec v_2$ in the rest frame of $\vec v_1$: the first form is the Beltrami–Klein disc formula, the second follows from $\gamma=\cosh(\rho/c)$ and $\vec v=c\tanh(\rho/c)\vec u$, and in the third the four-velocity of $\vec v_1$ gives $\gamma_{\mathrm{rel}}=\gamma_2\gamma_1(1-\vec v_1\cdot\vec v_2/c^{2})$, the second expression again. The right-hand side is $\geq1$ by the reversed Cauchy inequality, with equality exactly when the velocities coincide, so it is a distance. The cross-ratio form is the same quantity: for the two points of the ball and the two points $a,b$ where their chord meets the boundary $\lvert\vec v\rvert=c$, ordered $a,\vec v_1,\vec v_2,b$,
+with $d=c\,\mathrm{artanh}(v_{\mathrm{rel}})$, where $v_{\mathrm{rel}}$ is the speed of $\vec v_2$ in the rest frame of $\vec v_1$: the first form is the Beltrami–Klein disc formula, the second follows from $\gamma=\cosh(\rho/c)$ and $\vec v=c\tanh(\rho/c)\vec u$, and in the third the four-velocity of $\vec v_1$ gives $\gamma_{\mathrm{rel}}=\gamma_2\gamma_1(1-\vec v_1\cdot\vec v_2)$, the second expression again. The right-hand side is $\geq1$ by the reversed Cauchy inequality, with equality exactly when the velocities coincide, so it is a distance. The cross-ratio form is the same quantity: for the two points of the ball and the two points $a,b$ where their chord meets the boundary $\lvert\vec v\rvert=c$, ordered $a,\vec v_1,\vec v_2,b$,
 
 $$
 d(\vec v_1,\vec v_2)=\frac{c}{2}\Bigl\lvert\log\frac{\lvert\vec v_1a\rvert\,\lvert\vec v_2b\rvert}{\lvert\vec v_1b\rvert\,\lvert\vec v_2a\rvert}\Bigr\rvert ,
@@ -76,7 +76,7 @@ $$
 $$
 
 $$
-v_{\mathrm{rel}}=\frac{\sqrt{(\vec v_1-\vec v_2)^{2}-\tfrac{1}{c^{2}}(\vec v_1\times\vec v_2)^{2}}}{1-\vec v_1\cdot\vec v_2/c^{2}} .
+v_{\mathrm{rel}}=\frac{\sqrt{(\vec v_1-\vec v_2)^{2}-\tfrac{1}{c^{2}}(\vec v_1\times\vec v_2)^{2}}}{1-\vec v_1\cdot\vec v_2} .
 $$
 
 Read geometrically rather than kinematically, this is the *hyperbolic law of cosines* of the geodesic triangle whose vertices are the rest point and the two velocity points, with the angle $\theta$ at the rest point: the third side is the distance between the two velocities, and the law holds because the space has constant curvature $-1/c^{2}$. The three vertices are the rest frame and the two particles' frames, and the side lengths are the three rapidities — a triangle in velocity space is the picture of the relative motion of three frames.
@@ -84,7 +84,7 @@ Read geometrically rather than kinematically, this is the *hyperbolic law of cos
 For two boosts along the same line the composition is the degenerate collinear triangle and the rapidity is additive:
 
 $$
-\theta_{\mathrm{rpd},\mathrm{tot}}=\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2},\qquad v_{\mathrm{tot}}=c\tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2})=\frac{v_1+v_2}{1+v_1v_2/c^{2}},
+\theta_{\mathrm{rpd},\mathrm{tot}}=\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2},\qquad v_{\mathrm{tot}}=c\tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2})=\frac{v_1+v_2}{1+v_1v_2},
 $$
 
 Einstein's addition law — the statement that the additive variable is the *arc length* in velocity space and not the velocity, so the composition is not vector addition, and the bound $v<c$ is the statement that the geodesic does not reach the boundary in finite arc length. In the algebra the same law is a single product: the proper velocity $\tilde V_{\Phi,\mathrm p}=\gamma(e_t+\beta i\vec u)$ (with $\vec u$ the unit real velocity direction) is a unimodular paravector, and $\tilde V_{\Phi,\mathrm{tot},\mathrm p}=\tilde V_{\Phi,\mathrm p,2}\tilde V_{\Phi,\mathrm p,1}$ has the composed Lorentz factor as scalar part and the composed velocity as vector part.
@@ -174,4 +174,4 @@ Velocity space is the hyperbolic three-space of curvature $-1/c^{2}$ whose dista
 
 - The historical and bibliographic introduction (Varićak, Sommerfeld, Ungar, Rhodes and Semon, Barrett, Borel's epigraph), the list of companion articles, the open questions, and the Summary of Notation and Further Reading.
 
-Kept: the four-velocity with its normalisation and Lorentz factor; the quadric computation in real coordinates and the vertex; the restriction's Riemannian sign with $Q_t=iq'_t$ and the mirror convention; the Weierstrass parametrisation with its identity, the dictionary $\gamma=\cosh$, $\vec v=c\tanh$, $\rho=c\,\mathrm{artanh}(v/c)=c\theta_{\mathrm{rpd}}$, and the hyperbolic-velocity remark; the boost rotor with $\tanh\theta_{\mathrm{rpd}}=v_b/c$; $ds^{2}=d\rho^{2}+c^{2}\sinh^{2}(\rho/c)d\Omega^{2}$; the Beltrami–Klein coordinate reading; the velocity-coordinate metric and the non-flatness statement; all three forms of $\cosh(d/c)$ with their derivations and the reversed Cauchy inequality; the cross-ratio distance with the absolute; the hyperbolic law of cosines and the explicit $v_{\mathrm{rel}}$; the triangle reading; the collinear law with the paravector product; the spherical-type law with both limits, the $a^{2}b^{2}$ gap and the Wigner factor in the polar decomposition; both numerical checks with all figures ($2.08333$, $1.36379c$, $0.87727c$, $2.38110$, $1.51337$, $1.41421$, $0.09916$); the holonomy proposition with $\pi-(A+B+C)$, $A_{\mathrm{hyp}}/c^{2}$ and $\rho<a+b$; the rapidity-triangle versus image-triangle distinction with $1.3472$, $22.46849^\circ$, $19.11370^\circ$, $\rho=1.36975$; the expansion and the three-row drift table; the Thomas-precession rate with $\vec\omega_{\mathrm{T}}=c\,d\vec\Omega_{\mathrm{T}}/dr'_t$ and the rank-one remark; the infinite distance to the boundary with the $\sinh^{2}$ growth and the energy divergence; the zero-divisor reading with the cross-ratio against singular elements; the two-sector account with $\mathbb{B}_{\Psi}$, $*$-unitarity and $h((1+\cos\theta_{\mathrm{wgn}})/2)$; the supplied-versus-transcribed division; and all four disclaimers.
+Kept: the four-velocity with its normalisation and Lorentz factor; the quadric computation in real coordinates and the vertex; the restriction's Riemannian sign with $Q_t=iq'_t$ and the mirror convention; the Weierstrass parametrisation with its identity, the dictionary $\gamma=\cosh$, $\vec v=c\tanh$, $\rho=c\,\mathrm{artanh}(v)=c\theta_{\mathrm{rpd}}$, and the hyperbolic-velocity remark; the boost rotor with $\tanh\theta_{\mathrm{rpd}}=v_b$; $ds^{2}=d\rho^{2}+c^{2}\sinh^{2}(\rho/c)d\Omega^{2}$; the Beltrami–Klein coordinate reading; the velocity-coordinate metric and the non-flatness statement; all three forms of $\cosh(d/c)$ with their derivations and the reversed Cauchy inequality; the cross-ratio distance with the absolute; the hyperbolic law of cosines and the explicit $v_{\mathrm{rel}}$; the triangle reading; the collinear law with the paravector product; the spherical-type law with both limits, the $a^{2}b^{2}$ gap and the Wigner factor in the polar decomposition; both numerical checks with all figures ($2.08333$, $1.36379c$, $0.87727c$, $2.38110$, $1.51337$, $1.41421$, $0.09916$); the holonomy proposition with $\pi-(A+B+C)$, $A_{\mathrm{hyp}}/c^{2}$ and $\rho<a+b$; the rapidity-triangle versus image-triangle distinction with $1.3472$, $22.46849^\circ$, $19.11370^\circ$, $\rho=1.36975$; the expansion and the three-row drift table; the Thomas-precession rate with $\vec\omega_{\mathrm{T}}=c\,d\vec\Omega_{\mathrm{T}}/dr'_t$ and the rank-one remark; the infinite distance to the boundary with the $\sinh^{2}$ growth and the energy divergence; the zero-divisor reading with the cross-ratio against singular elements; the two-sector account with $\mathbb{B}_{\Psi}$, $*$-unitarity and $h((1+\cos\theta_{\mathrm{wgn}})/2)$; the supplied-versus-transcribed division; and all four disclaimers.

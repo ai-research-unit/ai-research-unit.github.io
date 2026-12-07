@@ -24,7 +24,7 @@ $$
 \text{no spin term at any order}.\;}
 $$
 
-**The four parts.** (1) The corner is $v/c\to0$; the coordinate is the carrier's speed. (2) The terms it keeps are the
+**The four parts.** (1) The corner is $v\to0$; the coordinate is the carrier's speed. (2) The terms it keeps are the
 odd–odd parts of the free Hamiltonian; the terms it deletes are the field-dependent ones — Darwin
 $(e/8m^{2})\nabla\cdot\mathbf E$, spin–orbit $(e/4m^{2})\boldsymbol\sigma\cdot(\mathbf E\times\mathbf p)$ and magnetic
 $-(e/2m)\boldsymbol\sigma\cdot\mathbf B$. (3) The number it prints is the tower's coefficients, $1$, $\tfrac12$,
@@ -32,7 +32,7 @@ $-\tfrac18$, $\tfrac1{16}$, with no value attached — the first correction is $
 spin-dependent non-relativistic Hamiltonian: without a field there is none.
 
 **Standing.** The carrier is one of the twelve Dirac fields with mass $m_f$; the result is the same for all twelve
-and for the antiparticle. The expansion parameter is $v/c$, and the two corrections are the first two terms of the
+and for the antiparticle. The expansion parameter is $v$, and the two corrections are the first two terms of the
 tower above $p^{2}/2m$. The field-dependent terms are stated with their display coefficients so that their vanishing
 is visible term by term.
 
@@ -131,7 +131,7 @@ $i\partial_\mu\to i\partial_\mu-eA_\mu$ followed by the elimination of the small
 substitution there is no $A_\mu$ in the fermion row, so the elimination produces no field-dependent term. The three
 terms are not "small" in the free layer; they are absent from the operator that would generate them.
 
-**The order of the two operations.** This is the one place the article has to be careful. The corner $v/c\to0$ and
+**The order of the two operations.** This is the one place the article has to be careful. The corner $v\to0$ and
 the ray $e\to0$ are different operations, and they do not commute in an interacting theory: the reduction of the
 coupled Dirac equation produces the three terms, and then $e\to0$ removes them; the free reduction never produces
 them. The results agree here because both routes end at zero, but the agreement is a coincidence of the endpoint and
@@ -156,7 +156,7 @@ positronium's hyperfine structure needs the magnetic term; the muon's $g-2$ need
 of the three is available here, not because the corner is bad but because the field that would supply it is absent.
 
 **The carrier comparison.** All twelve Dirac fields reduce by the same formula, so the tower's coefficients are
-universal. What differs between carriers is the value of $v/c$ at a given energy, which is [the nine-masses
+universal. What differs between carriers is the value of $v$ at a given energy, which is [the nine-masses
 article](../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html)'s subject.
 
 **The one term the corner keeps that is spin-dependent.** None. The exact square root is $\beta E$ times the
@@ -185,9 +185,9 @@ separated exactly, with no remainder. A field would spoil this, because a field'
 pieces the rotation cannot remove at any finite order; the free case is the one case where the series terminates.
 
 **The angle is the corner.** $\theta=\arctan(|\mathbf p|/m)$ is small exactly when the momentum is small, and at small
-momentum $\theta\approx|\mathbf p|/m=\gamma v/c\approx v/c$. So the Foldy–Wouthuysen angle *is* the corner's
+momentum $\theta\approx|\mathbf p|/m=\gamma v\approx v$. So the Foldy–Wouthuysen angle *is* the corner's
 coordinate, and the expansion of $\beta\sqrt{m^{2}+\mathbf p^{2}}$ in powers of $\mathbf p/m$ is the expansion in
-$v/c$. The corner $\theta\to0$ is the identity transformation: at rest the Dirac Hamiltonian is already
+$v$. The corner $\theta\to0$ is the identity transformation: at rest the Dirac Hamiltonian is already
 $\beta m$ and nothing needs rotating.
 
 **The expansion.** Expanding the exact eigenvalue gives
@@ -198,7 +198,7 @@ $$
 $$
 
 and the signs alternate because the expansion is that of a square root. The first three terms are what the article
-keeps; the fourth is $O(v^{6}/c^{6})$ and is not kept. No term of this series carries a spin matrix, because
+keeps; the fourth is $O(v^{6})$ and is not kept. No term of this series carries a spin matrix, because
 $U$ commutes with the spin operator $\boldsymbol\Sigma$: the rotation mixes upper and lower components and leaves the
 spin direction alone. That is the structural reason the corner can keep a kinetic tower and lose every spin term at
 once.
@@ -213,7 +213,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 1. The square root. $\sqrt{m^{2}+p^{2}}=m(1+p^{2}/2m^{2}-p^{4}/8m^{4}+p^{6}/16m^{6}-\cdots)$, so the coefficients
    are $1,\tfrac12,-\tfrac18,\tfrac1{16}$.
-2. The first correction's size. At $3.27\times10^{-29}$ kinetic energy the electron has $v/c=1.98\times10^{-3}$, so
+2. The first correction's size. At $3.27\times10^{-29}$ kinetic energy the electron has $v=1.98\times10^{-3}$, so
    $p^{2}/4m^{2}=v^{2}/4=9.8\times10^{-7}$.
 3. The second correction. $p^{6}/16m^{5}$ relative to $p^{2}/2m$ is $p^{4}/8m^{4}=v^{4}/8=1.9\times10^{-12}$.
 4. The Darwin term. $(e/8m^{2})\nabla\cdot\mathbf E$; with $\mathbf E=0$ and $e=0$ it is zero twice over.

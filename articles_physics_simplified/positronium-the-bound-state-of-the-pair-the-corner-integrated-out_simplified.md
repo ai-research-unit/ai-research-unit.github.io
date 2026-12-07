@@ -51,7 +51,7 @@ The energy's chain — density, Pauli field, Coulomb problem, matched coefficien
 
 ### 5. The boundary, stated once
 
-Positronium is where the corner's subtraction ends. It can subtract the antiparticle from the energy's leading term and not from the state's existence. That is the cleanest example in the category of the difference between a limit of a number and a limit of a Hilbert space: the same coordinate, $v/c\to0$, that turns the Dirac field into a Pauli field leaves the energy's leading term intact and removes the state's identity entirely.
+Positronium is where the corner's subtraction ends. It can subtract the antiparticle from the energy's leading term and not from the state's existence. That is the cleanest example in the category of the difference between a limit of a number and a limit of a Hilbert space: the same coordinate, $v\to0$, that turns the Dirac field into a Pauli field leaves the energy's leading term intact and removes the state's identity entirely.
 
 ### 6. The corner's real role
 

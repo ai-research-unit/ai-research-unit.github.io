@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 2, coordinate $v/c\to0$, replaces the Dirac field with a two-component coloured spinor and deletes every operator that needs a separate antiquark field. What remains at order $1/m^2$ is four operators – magnetic moment $c_F$, Darwin $c_D$, and two annihilation coefficients $f_1,f_2$ – all carrying one Casimir $C_F=\tfrac43$, each coefficient being $1$ plus a correction of order $\alpha_s/\pi$. The table is closed here and open above, where $d^{abc}$ enters.
+**Claim.** Corner 2, coordinate $v\to0$, replaces the Dirac field with a two-component coloured spinor and deletes every operator that needs a separate antiquark field. What remains at order $1/m^2$ is four operators – magnetic moment $c_F$, Darwin $c_D$, and two annihilation coefficients $f_1,f_2$ – all carrying one Casimir $C_F=\tfrac43$, each coefficient being $1$ plus a correction of order $\alpha_s/\pi$. The table is closed here and open above, where $d^{abc}$ enters.
 
 $$
 \boxed{\;\mathcal L_{\mathrm{NR}}=\psi^\dagger\Big(iD_0+\frac{\vec D^{\,2}}{2m}\Big)\psi
@@ -17,7 +17,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 2, the non-relativistic limit |
-| coordinate | $v/c\to0$ |
+| coordinate | $v\to0$ |
 | term deleted | the lower spinor components and every antiquark operator |
 | number printed | four coefficients, one Casimir $C_F=\tfrac43$ |
 | refused | a fifth operator, four numbers from one, a coloured asymptotic state |

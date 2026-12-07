@@ -113,14 +113,14 @@ Eliminating the rapidity gives the Lorentz factor directly in the spin angle. Fr
 $$
 \gamma=2\sec^{2}\frac{\theta_{\mathrm{axr}}}{2}-1,
 \qquad
-\frac{v}{c}=\tanh\theta_{\mathrm{rpd}},
+v=\tanh\theta_{\mathrm{rpd}},
 \qquad
 \beta=\sqrt{1-\frac{1}{\gamma^{2}}}.
 $$
 
 Each row is a spin angle, and the speed is not a free entry.
 
-| $\theta_{\mathrm{axr}}$ | $\cos\frac{\theta_{\mathrm{axr}}}{2}$ | $\theta_{\mathrm{rpd}}$ | $\gamma$ | $v/c$ |
+| $\theta_{\mathrm{axr}}$ | $\cos\frac{\theta_{\mathrm{axr}}}{2}$ | $\theta_{\mathrm{rpd}}$ | $\gamma$ | $v$ |
 | --- | --- | --- | --- | --- |
 | $0$ | $1$ | $0$ | $1$ | $0$ |
 | $\pi/2$ | $0.707107$ | $1.76275$ | $3$ | $0.942809$ |

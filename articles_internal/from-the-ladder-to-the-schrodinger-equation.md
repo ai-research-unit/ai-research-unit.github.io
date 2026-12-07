@@ -240,7 +240,7 @@ The rate is $\Omega_{\mathrm{trunc}}-\Omega=-\frac{3}{8}\nu_m\beta^{4}+O\left(\b
 | $\nu_m=\frac{mc}{h}$ | Mass wave number, $1/\lambda_C$; the scale that carries $m$ |
 | $\tilde\Upsilon_{\Phi,1}=i\left(\nu_m+\Omega\right)e_{t}+\vec\nu_\Phi$ | The rung: temporal slot to order $\beta^{2}$, vector slot to order $\beta$ |
 | $\Omega=\nu_m\beta^{2}/2$ | Excess wave number; the kinetic energy over $h\,c$ |
-| $\vec\nu_\Phi=\nu_m\vec\beta$, $\beta=\lvert\vec v\rvert/c$ | Momentum wave number of the rung |
+| $\vec\nu_\Phi=\nu_m\vec\beta$, $\beta=\lvert\vec v\rvert$ | Momentum wave number of the rung |
 | $2\nu_m\Omega=\nu_\Phi^{2}$ | The box; algebra on the rung, used twice |
 | $\tilde R_{\Phi}=ir'_{t}e_{t}+\vec r$, $r'_{t}=ct$ | Four-position; material time |
 | $\theta_{\mathrm{phs}}=2\pi\left[\vec\nu_\Phi\cdot\vec r-\left(\nu_m+\Omega\right)r'_{t}\right]$ | The phase in radians; $2\pi$ times the scalar part of $\tilde\Upsilon\tilde R^{\natural}$ |

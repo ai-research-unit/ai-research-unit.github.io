@@ -141,7 +141,7 @@ A rotational flow is the generic case, and its vorticity is conserved in two dim
 | $\vec\omega_{\mathrm{vrt}}=\vec\nabla_\Phi\times\vec v$ | Galilean vorticity, the curl |
 | $\omega_{\imath\jmath}=\partial_{\imath} u_{\jmath}-\partial_{\jmath} u_{\imath}$ | Relativistic vorticity 2-form |
 | $u_{\imath}$ | Components of the normalised four-velocity |
-| $\gamma=1/\sqrt{1-\lvert\vec v\rvert^{2}/c^{2}}$ | Lorentz factor |
+| $\gamma=1/\sqrt{1-\lvert\vec v\rvert^{2}}$ | Lorentz factor |
 | $\digamma_{\mathrm{vel}}$ | Velocity potential; $\vec v=\vec\nabla_\Phi\digamma_{\mathrm{vel}}$ |
 | $\vec A$ | Vector potential of the rotational part |
 | $\Gamma_{\mathrm{cir}}=\oint\vec v\cdot\mathrm{d}\vec r$ | Circulation around a loop |

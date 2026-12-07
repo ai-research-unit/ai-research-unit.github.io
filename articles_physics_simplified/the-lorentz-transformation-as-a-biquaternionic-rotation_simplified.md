@@ -24,7 +24,7 @@ $$
 with rapidity $\theta_{\mathrm{rpd}}$ and unit boost direction $\vec u_{\mathrm b}$, tied to the velocity $\vec v_b=v_b\vec u_{\mathrm b}$ by
 
 $$
-\cosh\theta_{\mathrm{rpd}}=\gamma,\qquad \sinh\theta_{\mathrm{rpd}}=\gamma\frac{v_b}{c},\qquad \tanh\theta_{\mathrm{rpd}}=\frac{v_b}{c},\qquad \gamma=\frac{1}{\sqrt{1-v_b^{2}/c^{2}}}.
+\cosh\theta_{\mathrm{rpd}}=\gamma,\qquad \sinh\theta_{\mathrm{rpd}}=\gamma v_b,\qquad \tanh\theta_{\mathrm{rpd}}=v_b,\qquad \gamma=\frac{1}{\sqrt{1-v_b^{2}}}.
 $$
 
 Four properties: it lies in the Hermitian subspace $\mathbb{B}_\Psi$ (real scalar part, purely imaginary vector part); it is Hermitian, $\tilde U_{\Psi,\mathrm b}^{*}=\tilde U_{\Psi,\mathrm b}$; it has unit norm, since $\tilde U\tilde U^{\natural}=(\cosh^{2}\tfrac{\theta}{2}-\sinh^{2}\tfrac{\theta}{2})e_t=e_t$ using $\vec u_{\mathrm b}^{2}=-e_t$; and it is a rotor — an even element that generates a rotation by conjugation.
@@ -47,7 +47,7 @@ $$
 \tilde U_{\Psi,\mathrm b}=\sqrt{-\frac{i}{c}\tilde V_\Phi^{\natural}},
 $$
 
-because $\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rpd}}+i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}=\gamma+i\gamma\vec v/c$, and $-i(\tilde V_\Phi/c)^{\natural}=-i\gamma(i e_t-\vec v/c)=\gamma e_t+i\gamma\vec v/c$. The square root is multivalued by sign, and the two branches implement the same transformation, since $\tilde U$ and $-\tilde U$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C})\to SO^{+}(1,3)$; a boost by $-\theta_{\mathrm{rpd}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part positive, $\cosh(\theta_{\mathrm{rpd}}/2)>0$.
+because $\tilde U_{\Psi,\mathrm b}^{2}=\cosh\theta_{\mathrm{rpd}}+i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}=\gamma+i\gamma\vec v$, and $-i(\tilde V_\Phi/c)^{\natural}=-i\gamma(i e_t-\vec v)=\gamma e_t+i\gamma\vec v$. The square root is multivalued by sign, and the two branches implement the same transformation, since $\tilde U$ and $-\tilde U$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C})\to SO^{+}(1,3)$; a boost by $-\theta_{\mathrm{rpd}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part positive, $\cosh(\theta_{\mathrm{rpd}}/2)>0$.
 
 ### 5. The group, and the submanifold that is not a subgroup
 
@@ -55,7 +55,7 @@ The unit-norm biquaternions, $\{\tilde Q:\tilde Q\tilde Q^{\natural}=e_t\}$, for
 
 ### 6. What the algebra does not fix: the angle and the parameterisation
 
-Nothing in the algebra forces the boost's rotation angle to be imaginary — the algebra expresses a boost with a real angle as readily as one with an imaginary angle. That is what the constancy of $c$ forces, at second order; the first-order experiments place the same constraint on the velocity-addition law; and the rapidity with $\tanh\theta_{\mathrm{rpd}}=v_b/c$ is an interpretation of the experiments and not of the algebra.
+Nothing in the algebra forces the boost's rotation angle to be imaginary — the algebra expresses a boost with a real angle as readily as one with an imaginary angle. That is what the constancy of $c$ forces, at second order; the first-order experiments place the same constraint on the velocity-addition law; and the rapidity with $\tanh\theta_{\mathrm{rpd}}=v_b$ is an interpretation of the experiments and not of the algebra.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -65,7 +65,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | Light drag in moving water, Fizeau, 1851 | first | the speed of light in water of velocity $v$ | the Fresnel fraction $1-1/n^{2}$ of $v$, which is $0.435$ at $n=1.33$ |
 | Ether drift, Michelson 1881, Michelson and Morley 1887 | second | the round-trip light time in two perpendicular arms | null, where about $0.37$ fringe was expected at $1.0\times10^{-4}$ |
 
-Aberration settles nothing by itself: at $v=9.937\times10^{-5}$ one has $v/c=9.94\times10^{-5}$, which is $9.9387\times10^{-5}$, the observed shift, and the classical $\tan\alpha=\beta$ follows from a ballistic picture of light as well as from a wave in a stationary ether — the experiment shows a relative velocity, not which kinematics governs it. Fizeau's drag is first order and partial: an ether neither dragged nor displaced predicts no dependence, a fully dragged ether the whole $v$, and what is measured is $0.435$ at $n=1.33$ — accommodated historically by postulating a partial drag, so the experiment does not by itself refute Galilean kinematics, though the relativistic velocity-addition formula reproduces Fresnel's fraction exactly at first order. Michelson–Morley is second order and decisive: the ether wind enters as $(v/c)^{2}=1.0\times10^{-8}$ at $1.0\times10^{-4}$, the expected shift is that factor times the effective optical path over the wavelength — $0.37$ fringe for an arm of about $2.71514\times10^{35}$ and $\lambda=1.4563\times10^{28}$, within the interferometer's reach — and the measured shift was consistent with zero, which made the ether immobile with respect to the Earth and so contradicted both aberration and Fizeau.
+Aberration settles nothing by itself: at $v=9.937\times10^{-5}$ the aberration angle is $9.9387\times10^{-5}$, the observed shift, and the classical $\tan\alpha=\beta$ follows from a ballistic picture of light as well as from a wave in a stationary ether — the experiment shows a relative velocity, not which kinematics governs it. Fizeau's drag is first order and partial: an ether neither dragged nor displaced predicts no dependence, a fully dragged ether the whole $v$, and what is measured is $0.435$ at $n=1.33$ — accommodated historically by postulating a partial drag, so the experiment does not by itself refute Galilean kinematics, though the relativistic velocity-addition formula reproduces Fresnel's fraction exactly at first order. Michelson–Morley is second order and decisive: the ether wind enters as $(v)^{2}=1.0\times10^{-8}$ at $1.0\times10^{-4}$, the expected shift is that factor times the effective optical path over the wavelength — $0.37$ fringe for an arm of about $2.71514\times10^{35}$ and $\lambda=1.4563\times10^{28}$, within the interferometer's reach — and the measured shift was consistent with zero, which made the ether immobile with respect to the Earth and so contradicted both aberration and Fizeau.
 
 The classical rescue and its price: the FitzGerald–Lorentz contraction by $1/\gamma$, of order $\beta^{2}/2$, which is $5.0\times10^{-9}$ at the orbital speed, hides the ether wind and is a deformation inserted against the kinematics, not derived from anything — which is why it is not the ancestor of the biquaternionic rotor.
 

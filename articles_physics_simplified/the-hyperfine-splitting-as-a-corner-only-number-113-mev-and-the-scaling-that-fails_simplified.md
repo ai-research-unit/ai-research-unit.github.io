@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 2, coordinate $v/c\to0$, is the only place the $113$ MeV $J/\psi$–$\eta_c$ gap exists: it needs a potential, a wavefunction and a two-state description, none of which is in the density. In the Coulombic wavefunction it is $1.0535\,m_c\alpha_s^4$, giving $\alpha_s=0.539$ at $0.54$ GeV. The naive $1/m^2$ scaling predicts $10.8$ between charm and bottom where $1.9$ is observed; the failure is the fixed coupling, and $m\alpha_s^4$ gives $1.87$.
+**Claim.** Corner 2, coordinate $v\to0$, is the only place the $113$ MeV $J/\psi$–$\eta_c$ gap exists: it needs a potential, a wavefunction and a two-state description, none of which is in the density. In the Coulombic wavefunction it is $1.0535\,m_c\alpha_s^4$, giving $\alpha_s=0.539$ at $0.54$ GeV. The naive $1/m^2$ scaling predicts $10.8$ between charm and bottom where $1.9$ is observed; the failure is the fixed coupling, and $m\alpha_s^4$ gives $1.87$.
 
 $$
 \boxed{\;\Delta M=\frac{32\pi}{9}\frac{\alpha_s}{m_c^2}\lvert\psi(0)\rvert^2
@@ -16,7 +16,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 2, the non-relativistic limit |
-| coordinate | $v/c\to0$ |
+| coordinate | $v\to0$ |
 | term exploited | the magnetic moment $c_F$, spin–spin part |
 | number printed | $113$ MeV $\to$ $\alpha_s=0.539$ at $0.54$ GeV |
 | refused | a mass measurement, a $Z$-pole determination, precision |
@@ -24,7 +24,7 @@ $$
 ## The Load-Bearing Ideas
 
 ### 1. Why the number is corner-only
-Without the potential there are no states; without $v/c\to0$ there is no two-state description. So the gap is a property of the corner's model, not of the density.
+Without the potential there are no states; without $v\to0$ there is no two-state description. So the gap is a property of the corner's model, not of the density.
 
 ### 2. The fourth power
 Proportional to $\alpha_s$ from the operator and to $\lvert\psi(0)\rvert^2\propto(m\alpha_s)^3$ from the Coulombic wavefunction: $1.0535\,m_c\alpha_s^4$. A ten per cent error in $\alpha_s$ moves the gap forty per cent.
