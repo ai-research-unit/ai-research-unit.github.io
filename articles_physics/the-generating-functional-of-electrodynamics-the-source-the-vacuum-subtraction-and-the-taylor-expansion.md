@@ -31,7 +31,7 @@ case.
 loop's business, and it does not renormalise. It defines the object and computes the case that can be computed.
 
 **Standing.** The conventions are the corpus's: the metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is
-$\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the action's $1/c$ in front, the charge is
+$\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with a unit coefficient in front, the charge is
 $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$ and with $\kappa=2\piϙ$ as the covariant derivative's
 coefficient, and the constant of action enters only through the angle $\theta=2\pi S$.
 

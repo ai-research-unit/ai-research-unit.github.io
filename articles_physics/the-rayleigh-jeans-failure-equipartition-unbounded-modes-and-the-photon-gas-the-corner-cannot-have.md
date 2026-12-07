@@ -13,7 +13,7 @@ Every other slot of the corner states a small correction. This one states a dive
 a correction to a classical answer but the absence of any classical answer.
 
 **The claim.** Equipartition assigns $kT$ to every mode of the Maxwell field, and the mode density
-$8\pi\nu^{2}/c^{3}$ is unbounded, so the energy density $u=8\pi\nu^{2}kT/c^{3}$ integrates to infinity at every
+$8\pi\nu^{2}$ is unbounded, so the energy density $u=8\pi\nu^{2}kT$ integrates to infinity at every
 positive temperature. The corner's radiation thermodynamics fails by a mechanism and not by a correction, and the
 mechanism locates the action quantum in the count of accessible states of a mode rather than in the field's dynamics.
 
@@ -21,9 +21,9 @@ mechanism locates the action quantum in the count of accessible states of a mode
 
 $$
 \boxed{\;
-u(\nu)\,\mathrm d\nu=\frac{8\pi\nu^{2}}{c^{3}}\,kT\,\mathrm d\nu,
+u(\nu)\,\mathrm d\nu=8\pi\nu^{2}\,kT\,\mathrm d\nu,
 \qquad
-u=\int_{0}^{\infty}\frac{8\pi\nu^{2}kT}{c^{3}}\,\mathrm d\nu=\infty
+u=\int_{0}^{\infty}8\pi\nu^{2}kT\,\mathrm d\nu=\infty
 \;}
 $$
 
@@ -33,25 +33,25 @@ it is not a statement that the classical field has no thermodynamics. It is the 
 thermodynamics has no equilibrium, and the diagnosis of where the missing constant sits.
 
 **Standing.** The corner is $\varepsilon_{\mathrm{cls}}\to0$ at fixed $e$ and fixed masses, so the Maxwell field is the classical field
-of the density and the modes are its normal modes. The mode density $8\pi\nu^{2}/c^{3}$ counts two polarisations
+of the density and the modes are its normal modes. The mode density $8\pi\nu^{2}$ counts two polarisations
 per wave vector; $k$ is Boltzmann's constant and $T$ the temperature. The classical result is the Rayleigh–Jeans
 law, and the comparison is with $u=aT^{4}$ with $a=163.3$.
 
 ## From the Element to the Fluid Equations
 
 The radiation field's modes are the normal modes of the Maxwell equation in a box. In a volume $V$ the number of
-modes with wave number below $\nu$ is $2\cdot4\pi\nu^{3}V/(3c^{3})$, the two counting the polarisations and the
+modes with wave number below $\nu$ is $2\cdot4\pi\nu^{3}V/(3)$, the two counting the polarisations and the
 $4\pi/3$ the sphere. Differentiating gives the density of modes
 
 $$
-\frac{1}{V}\frac{\mathrm dN}{\mathrm d\nu}=\frac{8\pi\nu^{2}}{c^{3}} ,
+\frac{1}{V}\frac{\mathrm dN}{\mathrm d\nu}=8\pi\nu^{2} ,
 $$
 
-and it is a purely classical object: it depends on $c$ and on the geometry and on nothing else.
+and it is a purely classical object: it depends on the geometry and on nothing else.
 
 **The fluid limit.** The radiation field's stress tensor is $\Theta_{\mu\nu}$, and for an isotropic distribution of
 modes the fluid is perfect with $p=u/3$. The equation of state is the classical one, and it is exact for the
-Maxwell field. The corner's radiation fluid therefore has a sound speed $c/\sqrt3$, and its stress is traceless.
+Maxwell field. The corner's radiation fluid therefore has a sound speed $1/\sqrt3$, and its stress is traceless.
 None of that is in question. What is in question is the energy density $u$.
 
 **The element's energy.** Each normal mode is a harmonic oscillator of frequency $\nu$. A classical harmonic
@@ -73,7 +73,7 @@ infinite at every $T>0$. The divergence is not logarithmic and not soft: it is c
 ultraviolet divergence a local field theory can produce in a thermodynamic quantity. Every extensive quantity
 follows: the heat capacity is infinite, the pressure is infinite, and the free energy is minus infinity.
 
-**A cutoff, for scale.** Cutting the integral at the inverse of a lattice spacing, $\nu_{\max}=c/a$ with
+**A cutoff, for scale.** Cutting the integral at the inverse of a lattice spacing, $\nu_{\max}=1/a$ with
 $a=2.468\times10^{24}$, gives $\nu_{\max}=4.053\times10^{-25}$ and
 
 $$
@@ -109,7 +109,7 @@ excited states are spaced by $\nu$. A mode with $\nu\gg kT$ has no accessible ex
 frozen out and contributes nothing.
 
 **Where the action quantum sits.** It sits in the size of the cell in the mode's action, which is the count of accessible states
-per mode. The density of modes is untouched: $8\pi\nu^{2}/c^{3}$ is the same number in the classical and the
+per mode. The density of modes is untouched: $8\pi\nu^{2}$ is the same number in the classical and the
 quantised theory. The corpus's phrasing — that the mechanism locates the action quantum in the mode count rather than in the
 dynamics — is exact in this sense: the count of *accessible* modes is finite at temperature $T$, and the number of
 accessible modes with $\nu\lesssim kT$ is of order $(kT)^{3}$ per unit volume. The dynamics of the Maxwell
@@ -189,7 +189,7 @@ mechanism, which is exactly the difference between a cutoff and a quantum: one t
 changes it.
 
 **The thermal wavelength.** The length at which the mode count must be replaced is
-$\lambda_T=c/(2\pi kT)^{1/2}$-scale, the thermal de Broglie wavelength of the photon gas; comparing it with the
+$\lambda_T=1/(2\pi kT)^{1/2}$-scale, the thermal de Broglie wavelength of the photon gas; comparing it with the
 interparticle spacing gives the degeneracy parameter, and the corner's classical count is the limit in which that
 parameter is small.
 
@@ -207,9 +207,9 @@ compared with $kT$, and wrong everywhere else. The regime's boundary is the one 
 
 ## Checks
 
-1. The mode density. $8\pi\nu^{2}/c^{3}$, two polarisations per wave vector.
+1. The mode density. $8\pi\nu^{2}$, two polarisations per wave vector.
 2. The equipartition energy. $kT$ per mode, frequency-independent.
-3. The Rayleigh–Jeans law. $u(\nu)=8\pi\nu^{2}kT/c^{3}$.
+3. The Rayleigh–Jeans law. $u(\nu)=8\pi\nu^{2}kT$.
 4. The integral. $\int_{0}^{\infty}\nu^{2}\,\mathrm d\nu$ diverges as $\nu^{3}$.
 5. The energy density. Infinite at every $T>0$.
 6. The heat capacity. Infinite; the free energy is minus infinity.
@@ -221,7 +221,7 @@ compared with $kT$, and wrong everywhere else. The regime's boundary is the one 
 12. The Stefan–Boltzmann coefficient. Absent; no $a$ from the corner.
 13. The crossover frequency. The crossover of the corner sits at $T=8.447\times10^{-31}$ and equals $kT$ there.
 14. The accessible-mode count. Of order $(kT)^{3}$ per unit volume.
-15. The mode density's invariance. $8\pi\nu^{2}/c^{3}$ in both the classical and the quantised theory.
+15. The mode density's invariance. $8\pi\nu^{2}$ in both the classical and the quantised theory.
 
 ## Summary
 
@@ -232,7 +232,7 @@ accessible states is infinite.
 
 | statement | classical corner | quantised theory |
 |---|---|---|
-| mode density | $8\pi\nu^{2}/c^{3}$ | $8\pi\nu^{2}/c^{3}$ |
+| mode density | $8\pi\nu^{2}$ | $8\pi\nu^{2}$ |
 | mean energy per mode | $kT$ | $\nu/(e^{\nu/kT}-1)$ |
 | energy density | $\infty$ | $aT^{4}$ |
 | peak | none | $\nu_{\max}=2.82kT$ |

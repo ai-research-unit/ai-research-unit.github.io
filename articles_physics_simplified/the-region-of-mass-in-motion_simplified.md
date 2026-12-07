@@ -41,35 +41,35 @@ The norm is multiplicative, so a product of two elements of the region is invert
 
 ### 4. The material face: the Doppler pair
 
-On the material sector, with $\tilde P_\Phi=i\frac{E}{c}e_t+\vec p$, the invariants are $N=-E^{2}/c^{2}+\lvert\vec p\rvert^{2}$ and $B^{2}=\lvert\vec p\rvert^{2}\geq0$, so the material part of the region is the sector minus its two walls,
+On the material sector, with $\tilde P_\Phi=iEe_t+\vec p$, the invariants are $N=-E^{2}+\lvert\vec p\rvert^{2}$ and $B^{2}=\lvert\vec p\rvert^{2}\geq0$, so the material part of the region is the sector minus its two walls,
 
 $$
-\Sigma_{11}\cap\mathbb{B}_\Phi=\bigl\{\vec p\neq0,\ \lvert\vec p\rvert\neq\lvert E\rvert/c\bigr\},
+\Sigma_{11}\cap\mathbb{B}_\Phi=\bigl\{\vec p\neq0,\ \lvert\vec p\rvert\neq\lvert E\rvert\bigr\},
 $$
 
-the rest point $\vec p=0$ and the light cone — checked on a hundred random real pairs $(E,\vec p)$, the membership rule agreeing with the two predicates on all hundred, with the two walls the only failures. The region is not a causal class: it contains both the timelike momenta $\lvert\vec p\rvert<\lvert E\rvert/c$ and the spacelike ones $\lvert\vec p\rvert>\lvert E\rvert/c$, differing only in the sign of $N$.
+the rest point $\vec p=0$ and the light cone — checked on a hundred random real pairs $(E,\vec p)$, the membership rule agreeing with the two predicates on all hundred, with the two walls the only failures. The region is not a causal class: it contains both the timelike momenta $\lvert\vec p\rvert<\lvert E\rvert$ and the spacelike ones $\lvert\vec p\rvert>\lvert E\rvert$, differing only in the sign of $N$.
 
-| branch | condition | eigenvalues | mass $mc=\sqrt{-N}$ | reading |
+| branch | condition | eigenvalues | mass $m=\sqrt{-N}$ | reading |
 | --- | --- | --- | --- | --- |
-| timelike | $\lvert\vec p\rvert<\lvert E\rvert/c$ | both on the same imaginary half | real $mc>0$ | a massive particle in motion |
-| light | $\lvert\vec p\rvert=\lvert E\rvert/c$ | one eigenvalue zero | $mc=0$ | the wall, not the region |
-| spacelike | $\lvert\vec p\rvert>\lvert E\rvert/c$ | on opposite imaginary halves | imaginary $mc$ | a spacelike momentum |
+| timelike | $\lvert\vec p\rvert<\lvert E\rvert$ | both on the same imaginary half | real $m>0$ | a massive particle in motion |
+| light | $\lvert\vec p\rvert=\lvert E\rvert$ | one eigenvalue zero | $m=0$ | the wall, not the region |
+| spacelike | $\lvert\vec p\rvert>\lvert E\rvert$ | on opposite imaginary halves | imaginary $m$ | a spacelike momentum |
 
 The spectrum *is* the Doppler pair:
 
 $$
-\eta_{\pm}=i\Bigl(\frac{E}{c}\pm\lvert\vec p\rvert\Bigr)=i\,mc\,e^{\pm\theta_{\mathrm{rpd}}},\qquad \cosh\theta_{\mathrm{rpd}}=\frac{E}{mc^{2}},\quad \sinh\theta_{\mathrm{rpd}}=\frac{\lvert\vec p\rvert}{mc},
+\eta_{\pm}=i\Bigl(E\pm\lvert\vec p\rvert\Bigr)=i\,m\,e^{\pm\theta_{\mathrm{rpd}}},\qquad \cosh\theta_{\mathrm{rpd}}=\frac{E}{m},\quad \sinh\theta_{\mathrm{rpd}}=\frac{\lvert\vec p\rvert}{m},
 $$
 
 and the four elementary readings of the pair are
 
 $$
-\eta_{+}+\eta_{-}=2i\frac{E}{c},\qquad \eta_{+}-\eta_{-}=2i\lvert\vec p\rvert,\qquad \eta_{+}\eta_{-}=-m^{2}c^{2},\qquad \frac{\eta_{+}}{\eta_{-}}=e^{2\theta_{\mathrm{rpd}}}.
+\eta_{+}+\eta_{-}=2iE,\qquad \eta_{+}-\eta_{-}=2i\lvert\vec p\rvert,\qquad \eta_{+}\eta_{-}=-m^{2},\qquad \frac{\eta_{+}}{\eta_{-}}=e^{2\theta_{\mathrm{rpd}}}.
 $$
 
-The sum is twice the energy, the difference twice the momentum, the product minus the mass squared, and the ratio the square of the Doppler factor — which is why the pair is called the Doppler pair: the two eigenvalues are what one frequency becomes when read in the two null directions of the momentum. The fourth reading couples the other three: a boost preserves the product and shifts the logarithm of the ratio by twice the rapidity, which is rapidity addition, a statement about the spectral pair and not about a coordinate transformation. On the spacelike branch $\varrho=\lvert N\rvert^{1/2}$ is a proper length rather than a mass, and the mass column above is $mc=\sqrt{-N}$, the reading the causal sign gives and not the modulus of the polar word.
+The sum is twice the energy, the difference twice the momentum, the product minus the mass squared, and the ratio the square of the Doppler factor — which is why the pair is called the Doppler pair: the two eigenvalues are what one frequency becomes when read in the two null directions of the momentum. The fourth reading couples the other three: a boost preserves the product and shifts the logarithm of the ratio by twice the rapidity, which is rapidity addition, a statement about the spectral pair and not about a coordinate transformation. On the spacelike branch $\varrho=\lvert N\rvert^{1/2}$ is a proper length rather than a mass, and the mass column above is $m=\sqrt{-N}$, the reading the causal sign gives and not the modulus of the polar word.
 
-A boost preserves $N$ and moves $B^{2}$: over nine rapidities from $-2$ to $2$ applied to $E=1.6$, $\lvert\vec p\rvert=1.249$ (in units of $mc^{2}$ and $mc$), the norm was preserved to $9\times10^{-16}$ and $B^{2}$ ran from $0.0022$ to $110.3$. At the single rapidity $\theta_{\mathrm{rest}}=\operatorname{artanh}(\lvert\vec p\rvert c/E)$ the vector part vanishes and $B^{2}=0$; there the computed momentum was $0$ to machine precision, the energy $1.0000000000$, the norm unchanged — so the boost lands exactly on the wall, on its scalar part. That is the precise sense in which the wall is the rest frame, not an obstruction a motion cannot reach but the endpoint of the boost that removes the motion: a particle in motion is in the region, its rest frame is on the wall, and the passage is a limit, not a jump, since for every other rapidity the element is still in the region. So the mass shell survives every boost, and the two-mode splitting survives every boost except the one that reaches the wall.
+A boost preserves $N$ and moves $B^{2}$: over nine rapidities from $-2$ to $2$ applied to $E=1.6$, $\lvert\vec p\rvert=1.249$ (in units of $m$ and $m$), the norm was preserved to $9\times10^{-16}$ and $B^{2}$ ran from $0.0022$ to $110.3$. At the single rapidity $\theta_{\mathrm{rest}}=\operatorname{artanh}(\lvert\vec p\rvert/E)$ the vector part vanishes and $B^{2}=0$; there the computed momentum was $0$ to machine precision, the energy $1.0000000000$, the norm unchanged — so the boost lands exactly on the wall, on its scalar part. That is the precise sense in which the wall is the rest frame, not an obstruction a motion cannot reach but the endpoint of the boost that removes the motion: a particle in motion is in the region, its rest frame is on the wall, and the passage is a limit, not a jump, since for every other rapidity the element is still in the region. So the mass shell survives every boost, and the two-mode splitting survives every boost except the one that reaches the wall.
 
 Mass is not additive: for two null momenta $\tilde P_1=iE_1+E_1\vec n_1$ and $\tilde P_2=iE_2+E_2\vec n_2$ with unit $\vec n$,
 
@@ -89,7 +89,7 @@ $$
 
 a modulus, a central phase, a Hermitian boost and a real rotor — the check $N(\tilde Q/(\varrho e^{i\theta_{\mathrm{pha}}}))=1$ closing to $1\times10^{-15}$ over a hundred elements. The region is the only stratum on which both decompositions exist: on $\Sigma_{01}$ the modulus vanishes and the polar word fails while the spectral decomposition survives, and on $\Sigma_{10}$ the modulus survives while the spectral decomposition fails.
 
-The flow $\tilde X\mapsto e^{\theta\tilde Q}$ is unitary exactly on the material sector: for a material element $\tilde Q^{*}=-\tilde Q$, so the flow is $*$-unitary and the Hermitian norm constant — measured over $0\leq\theta\leq3$, the norm of $i\,1.3e_t+0.2\vec e_x+0.6\vec e_y-0.4\vec e_z$ had spread $7\times10^{-16}$, while for a complex element the norm grew by a factor $302$ — the general growth being
+The flow $\tilde X\mapsto e^{\theta\tilde Q}$ is unitary exactly on the material sector: for a material element $\tilde Q^{*}=-\tilde Q$, so the flow is $*$-unitary and the Hermitian norm constant — measured over $0\leq\theta\leq3$, the norm of $i.3e_t+0.2\vec e_x+0.6\vec e_y-0.4\vec e_z$ had spread $7\times10^{-16}$, while for a complex element the norm grew by a factor $302$ — the general growth being
 
 $$
 \langle e^{\theta\tilde Q}\rangle_{*}=\lvert e^{\theta Q_t}\rvert^{2}\bigl(\lvert\cos B\theta\rvert^{2}+\lvert\sin B\theta\rvert^{2}\lVert\vec U\rVert^{2}\bigr),\qquad \lVert\vec U\rVert^{2}\geq1,
@@ -103,7 +103,7 @@ The centre $\mathbb{C}e_t$ has real dimension $2$ and $B^{2}=0$ at every point, 
 
 ## What the Article Does Not Claim
 
-- The region is not a causal class: it contains the spacelike branch, whose mass $mc=\sqrt{-N}$ is imaginary.
+- The region is not a causal class: it contains the spacelike branch, whose mass $m=\sqrt{-N}$ is imaginary.
 - The two eigenvalues are not two energies, and the two minimal ideals are not the two chiralities.
 - No dynamics is supplied: no evolution equation, no mass spectrum, no particle count.
 - The region is not a subgroup and does not contain the identity; rest is a limit, not an interior point.
@@ -114,7 +114,7 @@ The centre $\mathbb{C}e_t$ has real dimension $2$ and $B^{2}=0$ at every point, 
 1. The region is the complement of the two cones $N=0$ and $B^{2}=0$: open, dense, connected but not simply connected, of real dimension eight, containing no group because it excludes the identity.
 2. On it the spectrum is a distinct non-zero pair $\eta_\pm=Q_t\pm iB$, the two-term writing is unique with both terms null, and the invariants are the product and minus a quarter of the squared difference.
 3. The spectrum fixes the invariants only; the direction is a second datum carried by the eigenprojections, so an element is a spectrum plus a frame.
-4. On the material sector the pair is the Doppler pair $i\,mc\,e^{\pm\theta_{\mathrm{rpd}}}$, whose sum, difference, product and ratio are energy, momentum, mass and rapidity.
+4. On the material sector the pair is the Doppler pair $i\,m\,e^{\pm\theta_{\mathrm{rpd}}}$, whose sum, difference, product and ratio are energy, momentum, mass and rapidity.
 5. A boost preserves the norm and moves the vector square, reaching the wall at exactly one rapidity — the rest frame — while the sum of two null momenta carries a mass that belongs to neither.
 
 ## One-Sentence Version
@@ -125,4 +125,4 @@ The region where both invariants are non-zero is the only place where an element
 
 - The source table of mathematical articles, most of the twelve interpretation labels I.10.m–I.10.x, the explicit Peirce-corner and nilpotent constructions, and the Summary of Notation and Further Reading.
 
-Kept: the region as complement of two cones with the degree-four product; both dimension counts for the region and its complement with codimension two and measure zero; the hundred-draw check; the non-separation argument; the identity exclusion and the no-subgroup consequence; the winding loop with both invariant values and the squares explanation; the characteristic polynomial, discriminant $-4B^{2}$, both eigenvalues and the two-term writing with the null terms and the symmetric-function reading; the Peirce basis with the axis, the unit $\vec\varXi$, both idempotents, both nilpotents with their products and nilpotency, and the left and right diagonal forms; the element-dependence, the rescaling freedom and the four-extra-dimensions fibre; the eigenvalue map's surjectivity and non-homomorphism; the two ideals with both eigenvalues and the Peirce index; inverse-closure versus product-closure with the $Q_t=0$ squaring condition; the material invariants and the material region with its two walls and the hundred-pair check; the timelike/spacelike inclusion; the three-row branch table with $mc=\sqrt{-N}$; the Doppler pair with both hyperbolic relations and all four readings; the rapidity-addition reading; the proper-length remark on the spacelike branch; the boost's preservation of $N$ with $9\times10^{-16}$, the $B^{2}$ range $0.0022$ to $110.3$ and the rest rapidity with $1.0000000000$; the limit-not-jump reading; the two-null-momentum formula with $1.4\times10^{-14}$ and the non-additivity; the polar word with $1\times10^{-15}$; the one-stratum argument with both failures; the flow with $7\times10^{-16}$, the factor $302$ and the growth law with both $\lVert\vec U\rVert^{2}$ values; the emptiness of the centre and ideal intersections; and all five disclaimers.
+Kept: the region as complement of two cones with the degree-four product; both dimension counts for the region and its complement with codimension two and measure zero; the hundred-draw check; the non-separation argument; the identity exclusion and the no-subgroup consequence; the winding loop with both invariant values and the squares explanation; the characteristic polynomial, discriminant $-4B^{2}$, both eigenvalues and the two-term writing with the null terms and the symmetric-function reading; the Peirce basis with the axis, the unit $\vec\varXi$, both idempotents, both nilpotents with their products and nilpotency, and the left and right diagonal forms; the element-dependence, the rescaling freedom and the four-extra-dimensions fibre; the eigenvalue map's surjectivity and non-homomorphism; the two ideals with both eigenvalues and the Peirce index; inverse-closure versus product-closure with the $Q_t=0$ squaring condition; the material invariants and the material region with its two walls and the hundred-pair check; the timelike/spacelike inclusion; the three-row branch table with $m=\sqrt{-N}$; the Doppler pair with both hyperbolic relations and all four readings; the rapidity-addition reading; the proper-length remark on the spacelike branch; the boost's preservation of $N$ with $9\times10^{-16}$, the $B^{2}$ range $0.0022$ to $110.3$ and the rest rapidity with $1.0000000000$; the limit-not-jump reading; the two-null-momentum formula with $1.4\times10^{-14}$ and the non-additivity; the polar word with $1\times10^{-15}$; the one-stratum argument with both failures; the flow with $7\times10^{-16}$, the factor $302$ and the growth law with both $\lVert\vec U\rVert^{2}$ values; the emptiness of the centre and ideal intersections; and all five disclaimers.

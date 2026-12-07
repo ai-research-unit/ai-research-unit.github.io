@@ -152,7 +152,7 @@ Real dimension. $\mathbb{B}_{\Psi}$ has real dimension 4, matching the dimension
 
 Basis. The four elements $e_t, i\vec e_x, i\vec e_y, i\vec e_z$ of $\mathbb{B}_{\Psi}$ map to $I_2, \sigma_1, \sigma_2, \sigma_3$ respectively. These are the standard generators of the observable algebra.
 
-The identity and the traceless part. The scalar part $h_t e_t$ maps to the identity component $h_t I_2$, which is the "trivial" observable. The vector part $i(h'_x \vec e_x + h'_y \vec e_y + h'_z \vec e_z)$ maps to the scalar-free part $h'_x\sigma_1 + h'_y\sigma_2 + h'_z\sigma_3$. The trace of an element of $\mathbb{B}_{\Psi}$ is $2c h_t$ (twice the scalar part), which corresponds to the trace of the matrix.
+The identity and the traceless part. The scalar part $h_t e_t$ maps to the identity component $h_t I_2$, which is the "trivial" observable. The vector part $i(h'_x \vec e_x + h'_y \vec e_y + h'_z \vec e_z)$ maps to the scalar-free part $h'_x\sigma_1 + h'_y\sigma_2 + h'_z\sigma_3$. The trace of an element of $\mathbb{B}_{\Psi}$ is $2 h_t$ (twice the scalar part), which corresponds to the trace of the matrix.
 
 ## The Idempotents as Pure States
 
@@ -311,7 +311,7 @@ $$
 \tilde\nabla_\Phi\tilde{Ξ} = 0,
 $$
 
-which is a first-order equation for the field $\tilde{Ξ}$. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+which is a first-order equation for the field $\tilde{Ξ}$. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 ### The Interpretation as a Spinor Field
 
@@ -323,7 +323,7 @@ The Dirac equation is the equation of motion for a single spin-1/2 field. Its so
 
 The biquaternionic Dirac equation contains:
 
-- The kinematics of a relativistic spin-1/2 particle: the mass-shell condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2}$ for plane-wave solutions.
+- The kinematics of a relativistic spin-1/2 particle: the mass-shell condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$ for plane-wave solutions.
 - The spin structure: the polarization biquaternion $\tilde{Ξ}_{0}$ in the plane-wave solution has two independent components, corresponding to the two spin states.
 - The mass term: the linear, chirality-off-diagonal mass term $\nu_m\tilde{Ξ}_{L,R}$, which couples the two chiral components of the spinor.
 

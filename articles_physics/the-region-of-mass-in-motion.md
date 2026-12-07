@@ -177,20 +177,20 @@ $$
 On the material sector the chart is a four-momentum.
 
 $$
-\tilde P_\Phi=i\frac{E}{c}e_t+\vec p,\qquad
-N=-\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2},\qquad
+\tilde P_\Phi=iEe_t+\vec p,\qquad
+N=-E^{2}+\lvert\vec p\rvert^{2},\qquad
 B^{2}=\lvert\vec p\rvert^{2}.
 $$
 
 The material part of the region is $\{\vec r\neq0,\ \lvert\vec r\rvert\neq\lvert q'_t\rvert\}$ in the coordinates $\tilde Q=iq'_te_t+\vec r$, and the spectrum is
 
 $$
-\eta_{\pm}=i\left(\frac{E}{c}\pm\lvert\vec p\rvert\right)=i\,mc\,e^{\pm\theta_{\mathrm{rpd}}},
+\eta_{\pm}=i\left(E\pm\lvert\vec p\rvert\right)=i\,m\,e^{\pm\theta_{\mathrm{rpd}}},
 \qquad
-\cosh\theta_{\mathrm{rpd}}=\frac{E}{mc^{2}}.
+\cosh\theta_{\mathrm{rpd}}=\frac{E}{m}.
 $$
 
-A boost preserves $N$ and moves $B^{2}$. Over nine rapidities the norm was preserved to $9\times10^{-16}$ while $B^{2}$ ran from $0.0022$ to $110.3$. At the single rapidity $\theta=\operatorname{artanh}(\lvert\vec p\rvert c/E)$ the momentum vanishes and $B^{2}$ vanishes with it: the boost lands on the wall.
+A boost preserves $N$ and moves $B^{2}$. Over nine rapidities the norm was preserved to $9\times10^{-16}$ while $B^{2}$ ran from $0.0022$ to $110.3$. At the single rapidity $\theta=\operatorname{artanh}(\lvert\vec p\rvert/E)$ the momentum vanishes and $B^{2}$ vanishes with it: the boost lands on the wall.
 
 The sum of two null momenta is in the region unless the two are parallel.
 
@@ -590,46 +590,46 @@ The region is symmetric and not a subgroup. It is closed under inversion, it exc
 The material sector is the chart in which the region reads as kinematics. With
 
 $$
-\tilde P_\Phi=i\frac{E}{c}e_t+\vec p,\qquad
+\tilde P_\Phi=iEe_t+\vec p,\qquad
 E\in\mathbb{R},\quad\vec p\in\mathbb{R}^{3},
 $$
 
 the two invariants are
 
 $$
-N=-\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2},\qquad
+N=-E^{2}+\lvert\vec p\rvert^{2},\qquad
 B^{2}=\lvert\vec p\rvert^{2}\ge0 .
 $$
 
 So the material part of the region is
 
 $$
-\Sigma_{11}\cap\mathbb{B}_{\Phi}=\left\{\vec p\neq0,\ \lvert\vec p\rvert\neq\frac{\lvert E\rvert}{c}\right\},
+\Sigma_{11}\cap\mathbb{B}_{\Phi}=\left\{\vec p\neq0,\ \lvert\vec p\rvert\neq\lvert E\rvert\right\},
 $$
 
-which is the material sector minus its two walls: the rest point $\vec p=0$ and the light cone $\lvert\vec p\rvert=\lvert E\rvert/c$.
+which is the material sector minus its two walls: the rest point $\vec p=0$ and the light cone $\lvert\vec p\rvert=\lvert E\rvert$.
 
 The chart was checked on a hundred random real pairs $(E,\vec p)$. The membership rule agreed with the two predicates on all hundred, and the two walls were the only failures.
 
-The region is not a causal class. It contains the timelike momenta $\lvert\vec p\rvert<\lvert E\rvert/c$ and the spacelike momenta $\lvert\vec p\rvert>\lvert E\rvert/c$, and they differ only in the sign of $N$. The name *mass in motion* describes the first; the second is in the same region, with an imaginary mass, $mc=\sqrt{-N}$, and a real polar scale $\varrho=\lvert N\rvert^{1/2}$, which on that branch is a proper length and not a mass.
+The region is not a causal class. It contains the timelike momenta $\lvert\vec p\rvert<\lvert E\rvert$ and the spacelike momenta $\lvert\vec p\rvert>\lvert E\rvert$, and they differ only in the sign of $N$. The name *mass in motion* describes the first; the second is in the same region, with an imaginary mass, $m=\sqrt{-N}$, and a real polar scale $\varrho=\lvert N\rvert^{1/2}$, which on that branch is a proper length and not a mass.
 
 ### The Doppler Pair
 
 The two eigenvalues are the two light-cone frequencies of one momentum.
 
 $$
-\eta_{\pm}=i\left(\frac{E}{c}\pm\lvert\vec p\rvert\right)=i\,mc\,e^{\pm\theta_{\mathrm{rpd}}},
+\eta_{\pm}=i\left(E\pm\lvert\vec p\rvert\right)=i\,m\,e^{\pm\theta_{\mathrm{rpd}}},
 \qquad
-\cosh\theta_{\mathrm{rpd}}=\frac{E}{mc^{2}},\qquad
-\sinh\theta_{\mathrm{rpd}}=\frac{\lvert\vec p\rvert}{mc}.
+\cosh\theta_{\mathrm{rpd}}=\frac{E}{m},\qquad
+\sinh\theta_{\mathrm{rpd}}=\frac{\lvert\vec p\rvert}{m}.
 $$
 
 The four elementary readings of the pair are then
 
 $$
-\eta_{+}+\eta_{-}=2i\frac{E}{c},\qquad
+\eta_{+}+\eta_{-}=2iE,\qquad
 \eta_{+}-\eta_{-}=2i\lvert\vec p\rvert,\qquad
-\eta_{+}\eta_{-}=-m^{2}c^{2},\qquad
+\eta_{+}\eta_{-}=-m^{2},\qquad
 \frac{\eta_{+}}{\eta_{-}}=e^{2\theta_{\mathrm{rpd}}}.
 $$
 
@@ -641,17 +641,17 @@ The fourth reading is the coupling between the first three. A rapidity is a boos
 
 The sign of $N$ separates the two branches of the region on the material sector.
 
-| branch | condition | eigenvalues | mass $mc=\sqrt{-N}$ | reading |
+| branch | condition | eigenvalues | mass $m=\sqrt{-N}$ | reading |
 | --- | --- | --- | --- | --- |
-| timelike | $\lvert\vec p\rvert<\lvert E\rvert/c$ | both on the same imaginary half | real $mc>0$ | a massive particle in motion |
-| light | $\lvert\vec p\rvert=\lvert E\rvert/c$ | one eigenvalue zero | $mc=0$ | the wall, not the region |
-| spacelike | $\lvert\vec p\rvert>\lvert E\rvert/c$ | on opposite imaginary halves | imaginary $mc$ | a spacelike momentum |
+| timelike | $\lvert\vec p\rvert<\lvert E\rvert$ | both on the same imaginary half | real $m>0$ | a massive particle in motion |
+| light | $\lvert\vec p\rvert=\lvert E\rvert$ | one eigenvalue zero | $m=0$ | the wall, not the region |
+| spacelike | $\lvert\vec p\rvert>\lvert E\rvert$ | on opposite imaginary halves | imaginary $m$ | a spacelike momentum |
 
-One real letter, two readings, and the branch chooses. On the spacelike branch $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ is real and positive, and $\varrho=\lvert N\rvert^{1/2}$ is a proper length; on the timelike branch $\varrho\,e^{i\theta_{\mathrm{pha}}}=imc$ is purely imaginary and $\varrho=mc$. The mass column above is $mc=\sqrt{-N}$, which is the reading the causal sign gives and not the modulus of the polar word.
+One real letter, two readings, and the branch chooses. On the spacelike branch $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt N$ is real and positive, and $\varrho=\lvert N\rvert^{1/2}$ is a proper length; on the timelike branch $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$ is purely imaginary and $\varrho=m$. The mass column above is $m=\sqrt{-N}$, which is the reading the causal sign gives and not the modulus of the polar word.
 
 The two branches are the same spectral type. Both have $N\neq0$ and $B^{2}\neq0$, both have two distinct eigenvalues, and both admit the two-term writing. The difference is the position of the eigenvalues on the imaginary axis and the sign of $N$.
 
-The branch cannot be changed inside the real material sector without crossing the wall. A path from a timelike momentum to a spacelike one has $\lvert\vec p\rvert=\lvert E\rvert/c$ somewhere, and there $N=0$. In the complex algebra the two branches are connected, and the path passes through complex momenta; on the real chart they are two halves of one region separated by a wall.
+The branch cannot be changed inside the real material sector without crossing the wall. A path from a timelike momentum to a spacelike one has $\lvert\vec p\rvert=\lvert E\rvert$ somewhere, and there $N=0$. In the complex algebra the two branches are connected, and the path passes through complex momenta; on the real chart they are two halves of one region separated by a wall.
 
 ### The Boost Reaches the Wall Once
 
@@ -662,12 +662,12 @@ N(L\tilde P L^{*})=N(\tilde P),\qquad
 B^{2}(L\tilde P L^{*})\neq B^{2}(\tilde P)\ \text{in general},
 $$
 
-for a boost rotor $L=\cosh\frac{\theta}{2}+i\sinh\frac{\theta}{2}\vec u$. Over nine rapidities from $-2$ to $2$, applied to the momentum with the energy in units of $mc^2$ and the momentum in units of $mc$, $E=1.6$ and $\lvert\vec p\rvert=1.249$, the norm was preserved to $9\times10^{-16}$ and $B^{2}$ ran from $0.0022$ to $110.3$.
+for a boost rotor $L=\cosh\frac{\theta}{2}+i\sinh\frac{\theta}{2}\vec u$. Over nine rapidities from $-2$ to $2$, applied to the momentum with the energy in units of $m$ and the momentum in units of $m$, $E=1.6$ and $\lvert\vec p\rvert=1.249$, the norm was preserved to $9\times10^{-16}$ and $B^{2}$ ran from $0.0022$ to $110.3$.
 
 At one rapidity the vector part vanishes.
 
 $$
-\theta_{\mathrm{rest}}=\operatorname{artanh}\frac{\lvert\vec p\rvert c}{E},
+\theta_{\mathrm{rest}}=\operatorname{artanh}\frac{\lvert\vec p\rvert}{E},
 \qquad
 B^{2}\bigl(L(\theta_{\mathrm{rest}})\tilde P L(\theta_{\mathrm{rest}})^{*}\bigr)=0 .
 $$
@@ -708,7 +708,7 @@ All hundred random sums had $B^{2}>0$ and $N<0$, with $N$ between $-73.6$ and $-
 The mass of the sum is not the sum of the masses. Neither addend has a mass, and the sum has the mass
 
 $$
-m^{2}c^{4}=2E_1E_2\left(1-\cos\theta\right),
+m^{2}=2E_1E_2\left(1-\cos\theta\right),
 $$
 
 which is the invariant mass of the pair. At fixed energies it is largest for antiparallel directions, and it vanishes for parallel rays. So a region element with a mass can be built by adding two wall elements with no mass, and the mass belongs to the addition.
@@ -739,7 +739,7 @@ $$
 \langle e^{\theta\tilde Q}\rangle_{*}=\operatorname{Sc}\left(e^{\theta\tilde Q}e^{\theta\tilde Q^{*}}\right).
 $$
 
-For a material element, $\tilde Q^{*}=-\tilde Q$, so the flow is $*$-unitary and the Hermitian norm is constant. Measured over the parameter range $0\le\theta\le3$: for the material element $i\,1.3e_t+0.2\vec e_x+0.6\vec e_y-0.4\vec e_z$ the norm had spread $7\times10^{-16}$; for the complex element $0.3+0.2i$ on $e_t$ and complex vector part the norm grew by a factor $302$.
+For a material element, $\tilde Q^{*}=-\tilde Q$, so the flow is $*$-unitary and the Hermitian norm is constant. Measured over the parameter range $0\le\theta\le3$: for the material element $i.3e_t+0.2\vec e_x+0.6\vec e_y-0.4\vec e_z$ the norm had spread $7\times10^{-16}$; for the complex element $0.3+0.2i$ on $e_t$ and complex vector part the norm grew by a factor $302$.
 
 The general formula is a growth law.
 
@@ -782,9 +782,9 @@ which is non-zero in general. So the mass of a spinor field is in the sum and in
 
 ### I.10.m — The Two Eigenvalues Are the Two Light-Cone Frequencies
 
-Read: the spectrum $\{\eta_{+},\eta_{-}\}$ on the material sector, with $\eta_{\pm}=i(E/c\pm\lvert\vec p\rvert)$.
+Read: the spectrum $\{\eta_{+},\eta_{-}\}$ on the material sector, with $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$.
 
-One momentum has two light-cone frequencies. A momentum with energy $E$ and magnitude $\lvert\vec p\rvert$ is crossed by two null directions, and the two frequencies $E/c+\lvert\vec p\rvert$ and $E/c-\lvert\vec p\rvert$ are the Doppler-shifted readings of one frequency in those two directions. The algebra produces exactly this pair, multiplied by $i$, and it produces nothing else: the pair is the whole spectrum.
+One momentum has two light-cone frequencies. A momentum with energy $E$ and magnitude $\lvert\vec p\rvert$ is crossed by two null directions, and the two frequencies $E+\lvert\vec p\rvert$ and $E-\lvert\vec p\rvert$ are the Doppler-shifted readings of one frequency in those two directions. The algebra produces exactly this pair, multiplied by $i$, and it produces nothing else: the pair is the whole spectrum.
 
 The interpretation is that the region's spectrum is relativistic kinematics and not a model of it. Sum, difference, product and ratio are energy, momentum, mass and rapidity. There is no free parameter: once the element is given, all four numbers are fixed, and the four relations between them are the ones special relativity requires.
 
@@ -820,9 +820,9 @@ The boundary. The fibre is not an orbit. Its points are distinct elements of the
 
 Read: $N=\eta_{+}\eta_{-}$ and $2Q_t=\eta_{+}+\eta_{-}$ on the material chart.
 
-The two invariants of the spectral pair are the two invariants of the momentum. The product of the eigenvalues is minus the mass squared, and their sum is twice the energy over $c$. So the mass and the energy are not two independent inputs that the algebra then combines: they are the product and the sum of one pair, and the pair is the element.
+The two invariants of the spectral pair are the two invariants of the momentum. The product of the eigenvalues is minus the mass squared, and their sum is twice the energy. So the mass and the energy are not two independent inputs that the algebra then combines: they are the product and the sum of one pair, and the pair is the element.
 
-The interpretation is that the mass is the geometric mean of the two frequencies and the energy is their arithmetic mean. With $\eta_{\pm}=i\omega_\pm$ and $\omega_\pm=E/c\pm\lvert\vec p\rvert$, the product is $-\omega_+\omega_-=-m^{2}c^{2}$ and the sum is $2E/c$. The mass is the geometric mean of the two light-cone frequencies, and the energy is their arithmetic mean. On the timelike branch the two frequencies are positive, and the inequality $mc^{2}\le E$ is then the arithmetic–geometric mean inequality: it is strict exactly when the two frequencies differ, that is when $\vec p\neq0$.
+The interpretation is that the mass is the geometric mean of the two frequencies and the energy is their arithmetic mean. With $\eta_{\pm}=i\omega_\pm$ and $\omega_\pm=E\pm\lvert\vec p\rvert$, the product is $-\omega_+\omega_-=-m^{2}$ and the sum is $2E$. The mass is the geometric mean of the two light-cone frequencies, and the energy is their arithmetic mean. On the timelike branch the two frequencies are positive, and the inequality $m\le E$ is then the arithmetic–geometric mean inequality: it is strict exactly when the two frequencies differ, that is when $\vec p\neq0$.
 
 The inequality is the reason the wall is the rest frame. Equality in the mean inequality holds exactly when the two frequencies coincide, which is $\vec p=0$, which is $B^{2}=0$. So the wall is not an extra condition: it is the equality case of the mean inequality.
 
@@ -832,7 +832,7 @@ The boundary. The means are means of the two eigenvalues and not of two measurem
 
 Read: $e_t\notin\Sigma_{11}$, so the region contains no subgroup and no identity.
 
-The rest frame is not an element of the region. The rest momentum $imc\,e_t$ is a pure scalar multiple of $e_t$, so $B^{2}=0$, so it is on the wall. The region is the set of momenta with a non-zero spatial part.
+The rest frame is not an element of the region. The rest momentum $im\,e_t$ is a pure scalar multiple of $e_t$, so $B^{2}=0$, so it is on the wall. The region is the set of momenta with a non-zero spatial part.
 
 The interpretation is that rest is a boundary case of motion and not the base case. A treatment that begins from the rest frame begins on a wall, and the generic element is not the one at rest. That is the opposite of the usual order of exposition, where the rest frame is the simple case and motion is a transformation of it. In the algebra the simple case is the wall, and the generic case has two modes.
 
@@ -842,7 +842,7 @@ The boundary. The word *generic* is algebraic. A physical system can sit at rest
 
 ### I.10.r — One Rapidity Reaches the Wall, and It Is the Rest Frame
 
-Read: $N$ is boost-invariant, $B^{2}$ is not, and $B^{2}$ vanishes at $\theta_{\mathrm{rest}}=\operatorname{artanh}(\lvert\vec p\rvert c/E)$.
+Read: $N$ is boost-invariant, $B^{2}$ is not, and $B^{2}$ vanishes at $\theta_{\mathrm{rest}}=\operatorname{artanh}(\lvert\vec p\rvert/E)$.
 
 The region is crossed by boosts and the crossing is a single point. A boost moves the element along a curve of constant $N$, and that curve meets the wall exactly once, at the rapidity that removes the momentum. The measured curve ran from $B^{2}=110.3$ to $B^{2}=0.0022$ over the sampled range, through zero at the rest rapidity.
 
@@ -856,7 +856,7 @@ The boundary. The statement is about one boost orbit. A general element of the r
 
 Read: $N(\tilde P_1+\tilde P_2)=-2E_1E_2(1-\cos\theta)$ for two null momenta.
 
-The mass of a sum is not the sum of the masses. Two null momenta have no mass; their sum has the mass $mc^{2}=\sqrt{2E_1E_2(1-\cos\theta)}$, which vanishes only when the two are parallel. So an addition can produce a mass where neither addend had one, and it can destroy a mass when the addends are antiparallel and equal.
+The mass of a sum is not the sum of the masses. Two null momenta have no mass; their sum has the mass $m=\sqrt{2E_1E_2(1-\cos\theta)}$, which vanishes only when the two are parallel. So an addition can produce a mass where neither addend had one, and it can destroy a mass when the addends are antiparallel and equal.
 
 The interpretation is that the invariant mass is a property of a system and not of its parts. This is the algebraic form of the statement that the invariant mass of a system of two photons is not zero unless they are collinear. The algebra produces the formula from the norm alone: $N$ is a quadratic form, so $N(X+Y)=N(X)+N(Y)+2\langle X,Y\rangle$, and on the null cone the first two terms vanish and the pairing is all that is left.
 
@@ -930,7 +930,7 @@ The names need the material chart. *Mass in motion* is the reading of a four-mom
 
 The two eigenvalues are not two energies. Their sum is twice the energy and their product is minus the mass squared; each of them separately is a frame-dependent null frequency with no independent meaning.
 
-The region contains the spacelike branch. The name describes the timelike branch; a spacelike momentum is in the same region and has an imaginary mass, $mc=\sqrt{-N}$. The region is a spectral type, and the causal class is a second invariant read from the same element.
+The region contains the spacelike branch. The name describes the timelike branch; a spacelike momentum is in the same region and has an imaginary mass, $m=\sqrt{-N}$. The region is a spectral type, and the causal class is a second invariant read from the same element.
 
 The spinor reading is algebraic. The two minimal ideals are two embeddings of one module and are not the two chiralities. The reading gives the form of a two-component spinor and stops there.
 
@@ -948,9 +948,9 @@ The numerical checks are checks of identities, not of the reading. Every identit
 - The pair of nilpotents needs an auxiliary direction, because no rotation-natural rational formula exists; the pair is unique up to one complex rescaling.
 - Each minimal left ideal carries both eigenvalues under left multiplication; the Peirce index is the right eigenvalue.
 - The region is inverse-closed and not product-closed: a product lands in the region or on the wall $B^{2}=0$, and squaring leaves the region exactly when $Q_t=0$.
-- On the material sector the spectrum is the Doppler pair $i\,mc\,e^{\pm\theta_{\mathrm{rpd}}}$; sum, difference, product and ratio are energy, momentum, mass and rapidity.
-- A boost preserves $N$ and moves $B^{2}$, and the single rapidity $\operatorname{artanh}(\lvert\vec p\rvert c/E)$ lands the element on the wall: the rest frame is the vertex of the mass shell.
-- Two null momenta sum to a region element unless they are parallel, with invariant mass $m^{2}c^{4}=2E_1E_2(1-\cos\theta)$; the mass belongs to the sum.
+- On the material sector the spectrum is the Doppler pair $i\,m\,e^{\pm\theta_{\mathrm{rpd}}}$; sum, difference, product and ratio are energy, momentum, mass and rapidity.
+- A boost preserves $N$ and moves $B^{2}$, and the single rapidity $\operatorname{artanh}(\lvert\vec p\rvert/E)$ lands the element on the wall: the rest frame is the vertex of the mass shell.
+- Two null momenta sum to a region element unless they are parallel, with invariant mass $m^{2}=2E_1E_2(1-\cos\theta)$; the mass belongs to the sum.
 - The region is the domain of the polar word, and its flow is unitary exactly on the material sector.
 - **Only the material sector reaches the region: the centre has $B^{2}=0$ identically and the ideals have $N=0$ identically.**
 
@@ -979,8 +979,8 @@ The mass of a sum is not the sum of the masses. Two massless addends can have a 
 | $\vec\Pi_{\mathrm{nil},\pm}$ | the two corner nilpotents, $\vec\Pi_{\mathrm{nil},+}\vec\Pi_{\mathrm{nil},-}=\tilde\Pi_{\mathrm{id},-}$ |
 | $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ | the two minimal left ideals, the spinor spaces |
 | $\mathsf M_2^{Q}$ | the matrix of an element in the eigenbasis |
-| $\tilde P_\Phi=i\frac{E}{c}e_t+\vec p$ | a material four-momentum |
-| $\theta_{\mathrm{rpd}}$ | the rapidity, $\cosh\theta_{\mathrm{rpd}}=E/(mc^{2})$ |
+| $\tilde P_\Phi=iEe_t+\vec p$ | a material four-momentum |
+| $\theta_{\mathrm{rpd}}$ | the rapidity, $\cosh\theta_{\mathrm{rpd}}=E/(m)$ |
 | $\theta_{\mathrm{rest}}$ | the rapidity that carries the momentum to rest |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{N}$, $\varrho=\lvert N\rvert^{1/2}$ | the modulus of the polar word |
 | $\theta_{\mathrm{pha}}$ | the central phase of the polar word |

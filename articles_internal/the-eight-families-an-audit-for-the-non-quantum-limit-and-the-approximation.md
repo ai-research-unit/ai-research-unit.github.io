@@ -36,7 +36,7 @@ where $L$ is the length over which $A$ varies and $\nu_{\Phi}=\frac{|\vec p|}{h}
 
 **What fails, and the refusals are part of the definition.** The limit does not commute with superposition: the sum of two rays is not a ray. It does not select a subalgebra of $\mathbb{B}$, so it is not a contraction to the centre. It does not produce a state: a ray and a density are not elements of the module. At a caustic the amplitude diverges, $\varepsilon_{\mathrm{ad}}$ is not small, and the ray picture ends.
 
-**Three things the limit is not.** It is not $\varepsilon_{\mathrm{cls}}\to0$ at fixed mass, which deepens the mass term, $\nu_m=\frac{mc}{h}\to\infty$, while it softens the bracket. It is not $\varepsilon_{\mathrm{cls}}\to0$ at fixed wave number, which drives $\beta=|v|/c\to0$ and returns a member of the non-relativistic family. It is not the statement that the equation is classical, because a classical field equation is still a wave equation and still has rays to be found.
+**Three things the limit is not.** It is not $\varepsilon_{\mathrm{cls}}\to0$ at fixed mass, which deepens the mass term, $\nu_m=\frac{m}{h}\to\infty$, while it softens the bracket. It is not $\varepsilon_{\mathrm{cls}}\to0$ at fixed wave number, which drives $\beta=|v|\to0$ and returns a member of the non-relativistic family. It is not the statement that the equation is classical, because a classical field equation is still a wave equation and still has rays to be found.
 
 ### The Non-Quantum Approximation
 
@@ -75,14 +75,14 @@ $$
 
 For the Dirac field the word keeps all four factors, $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$. For the Proca field the free word is $\varrho\tilde U_{\Psi,\mathrm b}$ on the spacelike branch and $\varepsilon_{\mathrm{wrd}} ir\tilde U_{\Psi,\mathrm b}$ on the timelike one, with no phase; the coupled word is $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, with one.
 
-**Step two: name the three wave numbers and the two lengths.** $\nu_m=\frac{mc}{h}$, $\nu_t'=\frac{E}{h\,c}$, $\vec\nu_{\Phi}=\frac{\vec p}{h}$, then the length of one radian of the phase, $1/(2\pi\nu_{\Phi})$, and $L$. Introduce no wave number that absorbs none of the mass, the momentum or the energy.
+**Step two: name the three wave numbers and the two lengths.** $\nu_m=\frac{m}{h}$, $\nu_t'=\frac{E}{h}$, $\vec\nu_{\Phi}=\frac{\vec p}{h}$, then the length of one radian of the phase, $1/(2\pi\nu_{\Phi})$, and $L$. Introduce no wave number that absorbs none of the mass, the momentum or the energy.
 
 **Step three: rescale, and rescale nothing else.** Write
 
 $$
 y_k=\frac{r_k}{L} ,
 \qquad
-\tau=\frac{r'_t}{L}=\frac{c\,t}{L} ,
+\tau=\frac{r'_t}{L}=\frac{t}{L} ,
 \qquad
 \Theta=\varepsilon_{\mathrm{ad}}\,\theta_{\mathrm{pha}}=\frac{2\pi \varepsilon_{\mathrm{ad}}\,S}{h} ,
 \qquad
@@ -398,7 +398,7 @@ which is the Lorentz force: the two terms that do not fit its pattern cancel bec
 
 | article | what it carries for the limit | worth |
 |---|---|---|
-| *The Klein–Gordon Equation in Biquaternionic Polar Variables* | the exact pair with $Q$: $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ$, the reduction to the WKB pair, the current and the two sheets | the limit's whole content |
+| *The Klein–Gordon Equation in Biquaternionic Polar Variables* | the exact pair with $Q$: $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ$, the reduction to the WKB pair, the current and the two sheets | the limit's whole content |
 | *The Fourier Transform and the Klein–Gordon Equation in Biquaternionic Polar Variables* | $Q$ measured on the amplitude's shape: $0.000$, $0.999$, $3.775$ and $1155.53$; the quantum potential measures curvature and a symbol needs flatness | the error, quantified |
 | *The Lagrangian and the Klein–Gordon Equation in Polar Variables* | the chart action with the frame metric $g_{ab}$, the $\cosh$/$\sinh$ structure, the regular Legendre transform | the limit from the action |
 | *The Fourier Transform and the Klein–Gordon Equation in Biquaternionic Form* | the symbol is a scalar, $\nu^{2}-\nu_m^{2}$; a symbol exists only for a constant amplitude | the approximation's structure |
@@ -408,7 +408,7 @@ which is the Lorentz force: the two terms that do not fit its pattern cancel bec
 
 ### The Verdict
 
-**The polar article is the family's limit article, and it gives more than the Schrödinger one.** The second-order equation supplies a mass shell, so the eikonal is a dispersion and not only a Hamilton–Jacobi equation. The pair is exact, and the reduction to WKB is one substitution: the action dominated by its rest term $-mc\,r'_t$, and $\Box \varrho$ replaced by $\Delta \varrho$.
+**The polar article is the family's limit article, and it gives more than the Schrödinger one.** The second-order equation supplies a mass shell, so the eikonal is a dispersion and not only a Hamilton–Jacobi equation. The pair is exact, and the reduction to WKB is one substitution: the action dominated by its rest term $-m\,r'_t$, and $\Box \varrho$ replaced by $\Delta \varrho$.
 
 **The Fourier polar article is the most useful in the family for the approximation.** It prices the error on four shapes of amplitude. The value $1155.53$ for a narrow Gaussian is the reason the limit is a statement about a state and not about a system.
 
@@ -427,7 +427,7 @@ $$
 **The pair, exact.**
 
 $$
-\left(\frac{\partial S}{\partial r'_t}\right)^{2}-|\nabla S|^{2}=m^{2}c^{2}-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi \varrho}{r} ,
+\left(\frac{\partial S}{\partial r'_t}\right)^{2}-|\nabla S|^{2}=m^{2}-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi \varrho}{r} ,
 \qquad
 \nabla\cdot\left(\rho_{\mathrm{num}}\nabla S\right)-\frac{\partial}{\partial r'_t}\left(\rho_{\mathrm{num}}\frac{\partial S}{\partial r'_t}\right)=0 .
 $$
@@ -435,12 +435,12 @@ $$
 **The eikonal is the mass shell, and the error is the same bracketed term.** In momentum variables,
 
 $$
-\frac{E^{2}}{c^{2}}-|\vec p|^{2}=m^{2}c^{2}+2mQ ,
+E^{2}-|\vec p|^{2}=m^{2}+2mQ ,
 $$
 
 so the truncation is a shift of the mass shell by the quantum potential, and the relative size is $\varepsilon_{\mathrm{ad}}^{2}$ as in the Schrödinger case.
 
-**Write the sign of the energy as a sheet and not as a square root.** The mass shell is a two-sheeted hyperboloid here, so the eikonal determines $E$ up to a sign and the charge density changes sign with the energy. A limit that writes $E=c\sqrt{\vec p^{2}+m^{2}c^{2}}$ has chosen a sheet.
+**Write the sign of the energy as a sheet and not as a square root.** The mass shell is a two-sheeted hyperboloid here, so the eikonal determines $E$ up to a sign and the charge density changes sign with the energy. A limit that writes $E=\sqrt{\vec p^{2}+m^{2}}$ has chosen a sheet.
 
 ## Family 4: The Klein–Gordon Equation, Coupled
 
@@ -475,7 +475,7 @@ $$
 so the pair is the free pair with $\pi$.
 
 $$
-\left(\partial_{r'_t}S-ϙ a'_t\right)^{2}-\left|\nabla S+ϙ\vec A\right|^{2}=m^{2}c^{2}-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi \varrho}{r} ,
+\left(\partial_{r'_t}S-ϙ a'_t\right)^{2}-\left|\nabla S+ϙ\vec A\right|^{2}=m^{2}-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi \varrho}{r} ,
 $$
 
 $$
@@ -531,7 +531,7 @@ whose square is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$. Expand the square, n
 $$
 \tilde\Upsilon_{\Phi}=\frac{1}{2\pi}\tilde\nabla_\Phi\theta_{\mathrm{pha}} ,
 \qquad
-\tilde V_{\Phi}=ic\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\left(ic\,e_t+\vec v\right) ,
+\tilde V_{\Phi}=i\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\left(i\,e_t+\vec v\right) ,
 \qquad
 \tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2} .
 $$
@@ -587,7 +587,7 @@ $$
 $$
 \kappa_t^{2}-|\vec\kappa|^{2}=-\nu_m^{2} ,
 \qquad
-\kappa_t=\frac{E+ϙ c a'_t}{h c} ,
+\kappa_t=\frac{E+ϙ a'_t}{h} ,
 \qquad
 \vec\kappa=\frac{\vec p+ϙ\vec A}{h} .
 $$
@@ -668,7 +668,7 @@ so on the shell three amplitudes are annihilated and the fourth is multiplied by
 |---|---|---|
 | *The Fourier Transform and the Coupled Proca Equation in Biquaternionic Form* | the symbol is the free symbol's principal part at $\pi$ plus $\frac{2\pi iϙ}{h}F$; the curvature is multiplication and carries no $\pi$, so it stays out of the principal symbol; the mass sign is the flag below | the limit's structure |
 | *The Fourier Transform and the Coupled Proca Equation in Biquaternionic Polar Variables* | the symbol's locally invariant content is its obstruction; the symbol is even in $\pi$, so the ray dispersion has no preferred sign | the limit's connection structure |
-| *The Lagrangian and the Coupled Proca Equation in Momentum Space* | the Legendre inversion is two-valued, roots reflected about $\omega=-\frac{2\pi ϙ c\digamma_{\mathrm{pot}}}{h}$; the constraint $a'_t=\vec\nu_{\Phi}\cdot\vec a/\nu_t'$; the absent $\pi_t^{2}$ | the limit's ray facts |
+| *The Lagrangian and the Coupled Proca Equation in Momentum Space* | the Legendre inversion is two-valued, roots reflected about $\omega=-\frac{2\pi ϙ\digamma_{\mathrm{pot}}}{h}$; the constraint $a'_t=\vec\nu_{\Phi}\cdot\vec a/\nu_t'$; the absent $\pi_t^{2}$ | the limit's ray facts |
 | *The Coupled Proca Equation in Biquaternionic Polar Variables* | the four-factor word with a phase; the momentum shift $\frac{h}{2\pi}\kappa_{\imath}=p_{\imath}+ϙ A_{\imath}$; the local transformation as one coordinate's translation; the equation is second order with no primary constraint | the limit's precondition, then its word |
 | *The Lagrangian and the Coupled Proca Equation in Polar Variables* | the action as a quadratic form in the eight gradients with a frame metric and mass potential $Rr^{2}$ | the limit's principal symbol in the chart |
 | *The Coupled Proca Equation in Biquaternionic Form* | the complex carrier, the covariant Lorenz condition, the two currents | the limit's precondition |
@@ -680,7 +680,7 @@ so on the shell three amplitudes are annihilated and the fourth is multiplied by
 
 **The Fourier element article carries the theorem.** The curvature term is a multiplication operator. It carries no $\pi$, so it cannot enter the principal symbol, so the eikonal is the free eikonal at $\pi$ and the curvature enters one order later. That is the limit and the approximation separated by the algebra, before any expansion is written.
 
-**The triple carries the ray facts in closed form.** Two roots reflected about $\omega=-\frac{2\pi ϙ c\digamma_{\mathrm{pot}}}{h}$; the constraint $a'_t=\vec\nu_{\Phi}\cdot\vec a/\nu_t'$; the absent $\pi_t^{2}$. The first is the two-branch ray Hamiltonian with the classical energy shift. The second says the longitudinal amplitude has no independent ray. The third is the primary constraint.
+**The triple carries the ray facts in closed form.** Two roots reflected about $\omega=-\frac{2\pi ϙ\digamma_{\mathrm{pot}}}{h}$; the constraint $a'_t=\vec\nu_{\Phi}\cdot\vec a/\nu_t'$; the absent $\pi_t^{2}$. The first is the two-branch ray Hamiltonian with the classical energy shift. The second says the longitudinal amplitude has no independent ray. The third is the primary constraint.
 
 **The polar equation article carries the word, and the word is the limit's ansatz.** Its four factors are the amplitude, the phase, the boost and the rotor; the central brackets are the scale and the phase; the connection merges with them and cannot reach the frame. A limit written in this word has two orders and two frame constraints.
 
@@ -699,7 +699,7 @@ $$
 **The momentum shift is one substitution.**
 
 $$
-h\,c\,\kappa_t=E+ϙ c\,a'_t ,
+h\,\kappa_t=E+ϙ a'_t ,
 \qquad
  h\,\vec\kappa=\vec p+ϙ\vec A ,
 \qquad
@@ -771,7 +771,7 @@ The first is the Lorenz plane, the second says the wave number is multiplied and
 |---|---|
 | $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$ | the parameter of the non-quantum limit |
 | $L$ | the length over which the amplitude varies; from the state, not from the algebra |
-| $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$, $\nu_m=\frac{mc}{h}$, $\nu_t'=\frac{E}{h\,c}$ | the three wave numbers |
+| $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$, $\nu_m=\frac{m}{h}$, $\nu_t'=\frac{E}{h}$ | the three wave numbers |
 | $\mu=\nu_m/\nu_{\Phi}=1/(\gamma\beta)$ | the coefficient of the mass; a parameter, never an order in $\varepsilon_{\mathrm{ad}}$ |
 | $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}$ | the phase in radians |
 | $A$, $\varrho$ | the amplitude, real and positive |

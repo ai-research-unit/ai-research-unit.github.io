@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 A charged particle that encircles a region of magnetic flux acquires a phase that depends on the enclosed flux and not on the details of its path; this is the **Aharonov–Bohm (AB) effect**. In 1984 Aharonov and Casher pointed out the electric dual: a **neutral particle carrying a magnetic dipole moment** and moving in a region of electric field acquires a phase
 
 $$
-\theta_{\mathrm{pha},AC} =\frac{2\pi}{c^{2}}\oint_{\mathcal{C}}\left(\vec E\times\vec\mu\right)\cdot  d\vec r,
+\theta_{\mathrm{pha},AC} =2\pi\oint_{\mathcal{C}}\left(\vec E\times\vec\mu\right)\cdot d\vec r,
 $$
 
 which likewise depends on the path and the field but not on the speed at which the path is traversed. This is the **Aharonov–Casher (AC) effect**. The two effects have the same structure — a geometric phase from a connection — with the electric displacement field and the magnetic dipole moment exchanged for the vector potential and the electric charge.
@@ -18,9 +18,9 @@ which likewise depends on the path and the field but not on the speed at which t
 This article treats the AC effect in the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ of the read-list articles. The effect is standard and is reproduced exactly. What the framework contributes is the placement of the AC phase within the same algebraic structure as the geometric phases of spin:
 
 1. **The AC phase is a holonomy of the spinor.** It is the integral of a spin-space connection whose values are Hermitian elements of $\mathbb{B}_{\Psi}$ built from the electric field and the spin operator. It is therefore the same kind of object as the Berry and Aharonov–Anandan phases of non-relativistic spin.
-2. **The coupling is a rest-frame magnetic field.** A magnetic dipole moving through an electric field sees, in its rest frame, the effective magnetic field $\vec B_2 = \vec B - \frac{1}{c^2}\vec v\times\vec E$; the AC phase is the first-order term in $v$ of the Zeeman coupling to that field. The derivation uses only the first-order rest-frame transformation, which is the non-relativistic approximation; the exact treatment belongs to the relativistic series.
+2. **The coupling is a rest-frame magnetic field.** A magnetic dipole moving through an electric field sees, in its rest frame, the effective magnetic field $\vec B_2 = \vec B - \vec v\times\vec E$; the AC phase is the first-order term in $v$ of the Zeeman coupling to that field. The derivation uses only the first-order rest-frame transformation, which is the non-relativistic approximation; the exact treatment belongs to the relativistic series.
 3. **For a spin-1/2 the connection is an $SU(2)$ connection.** With $\vec\mu = \gamma\vec S$ and $\tilde S_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, the connection is proportional to the spin operator, and its holonomy is a rotor in $\mathbb{B}_{H}$ together with a central phase — the same two faces as the geometric phase of non-relativistic spin.
-4. **The AC effect and the AB effect are electric–magnetic duals.** The AB phase is $2\pi ϙ\oint\vec A\cdot d\vec r$ for a charge; the AC phase is $\frac{2\pi}{c^{2}}\oint(\vec E\times\vec\mu)\cdot d\vec r$ for a dipole. The electric dipole analogue is the He–McKellar–Wilkens phase.
+4. **The AC effect and the AB effect are electric–magnetic duals.** The AB phase is $2\pi ϙ\oint\vec A\cdot d\vec r$ for a charge; the AC phase is $2\pi\oint(\vec E\times\vec\mu)\cdot d\vec r$ for a dipole. The electric dipole analogue is the He–McKellar–Wilkens phase.
 5. **The phase is measurable and has been measured.** Neutron interferometry, atom interferometry and electron interferometry all exhibit the AC phase; orders of magnitude are given below.
 
 The notation is that of the read-list articles: $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t\pm i\vec u)$, $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$, with $\mathbf e=(\vec e_x,\vec e_y,\vec e_z)$ the vector of quaternion units, and the reduction formula $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$.
@@ -37,28 +37,28 @@ The companion articles supply the pieces:
 A magnetic dipole $\vec\mu$ at rest in a magnetic field $\vec B$ has Zeeman energy $-\vec\mu\cdot\vec B$ and, if the field is constant and the dipole state is an eigenstate, its state carries the exponent phase $-2\pi\int  E\,dr'_t = +2\pi\int\vec\mu\cdot\vec B\,dr'_t$. For a dipole **moving** through an electric field, the relevant field is the one in its own rest frame. To first order in $v$ the rest-frame magnetic field is
 
 $$
-\vec B_2 = \vec B - \frac{1}{c^2}\,\vec v\times\vec E,
+\vec B_2 = \vec B - \vec v\times\vec E,
 $$
 
 the standard field transformation of a low-velocity Lorentz boost (the electric field in turn acquires a term $\vec E_2 = \vec E + \vec v\times\vec B$, which does not couple to a magnetic dipole at this order). The additional coupling from the motional term is therefore
 
 $$
-\frac{1}{c^2}\,\vec\mu\cdot\left(\vec v\times\vec E\right)
-= \frac{1}{c^2}\left(\vec E\times\vec\mu\right)\cdot\vec v,
+\vec\mu\cdot\left(\vec v\times\vec E\right)
+= \left(\vec E\times\vec\mu\right)\cdot\vec v,
 $$
 
 using the cyclic invariance of the scalar triple product. A term linear in the velocity enters the action as a coupling of the same kind as the minimal coupling $ϙ\vec A\cdot\vec v$ of a charge, and it is the action that fixes the phase. Writing the coupling with the sign convention that makes the magnetic-dipole phase the electric–magnetic analogue of the Aharonov–Bohm phase,
 
 $$
-L_{AC} = \frac{1}{c^2}\,\vec\mu\cdot\left(\vec v\times\vec E\right)
-= \frac{1}{c^2}\left(\vec E\times\vec\mu\right)\cdot\vec v,
+L_{AC} = \vec\mu\cdot\left(\vec v\times\vec E\right)
+= \left(\vec E\times\vec\mu\right)\cdot\vec v,
 $$
 
 the phase accumulated along the path is
 
 $$
 \delta\theta_{\mathrm{pha}} =2\pi\int  L_{AC}\,dr'_t
-=\frac{2\pi}{c^{2}}\int_{\mathcal{C}}\left(\vec E\times\vec\mu\right)\cdot  d\vec r,
+=2\pi\int_{\mathcal{C}}\left(\vec E\times\vec\mu\right)\cdot d\vec r,
 $$
 
 using $\vec v\,dr'_t = d\vec r$. For a closed path $\mathcal{C}$ this is the AC phase quoted above — the standard result of Aharonov and Casher, with the same sign convention that gives the Aharonov–Bohm phase $+2\pi ϙ\oint\vec A\cdot d\vec r$. It is independent of the duration of the journey and of the speed profile, which is what makes it geometric; reversing the direction of travel reverses the sign of $\theta_{\mathrm{pha},AC}$, as a geometric phase must.
@@ -68,7 +68,7 @@ using $\vec v\,dr'_t = d\vec r$. For a closed path $\mathcal{C}$ this is the AC 
 The AC phase is the integral of a connection on parameter space, in the sense of the preceding article. Define the **AC connection one-form**
 
 $$
-\mathcal{A}_{AC} =\frac{2\pi}{c^{2}}\left(\vec E(\vec r)\times\vec\mu\right)\cdot  d\vec r,
+\mathcal{A}_{AC} =2\pi\left(\vec E(\vec r)\times\vec\mu\right)\cdot d\vec r,
 $$
 
 whose values are generators acting on the spin degrees of freedom. Then $\theta_{\mathrm{pha},AC} = \oint\mathcal{A}_{AC}$, and for a path that is not closed the same integral defines a relative phase between the endpoints, exactly as the Pancharatnam connection does. The connection is **neither flat nor exact**: away from the charges $\vec E$ is curl-free, but that is not enough to make the closed integral vanish, and $\mathcal{A}_{AC}$ is not the differential of a single-valued function. Two features are responsible — the curvature of the connection in a general field, and the linking of the path with a charge — and they are separated in the subsection below. The AC effect is the statement that a magnetic dipole is sensitive to the electric field through this connection.
@@ -84,13 +84,13 @@ $$
 so the AC connection is
 
 $$
-\boxed{\;\mathcal{A}_{AC} = \frac{\gamma}{2c^2}\left(\vec E\times i\mathbf e\right)\cdot d\vec r\;},
+\boxed{\;\mathcal{A}_{AC} = \frac{\gamma}{2}\left(\vec E\times i\mathbf e\right)\cdot d\vec r\;},
 $$
 
 a one-form with values in the Hermitian subspace $\mathbb{B}_{\Psi}$ (the spin components $i \vec e_{\imath}$ are Hermitian). Its integral is the generator of a rotor; the phase for a given spin state is the expectation
 
 $$
-\theta_{\mathrm{pha},AC} = \left\langle \frac{\gamma}{2c^2}\oint\left(\vec E\times i\mathbf e\right)\cdot d\vec r\right\rangle,
+\theta_{\mathrm{pha},AC} = \left\langle \frac{\gamma}{2}\oint\left(\vec E\times i\mathbf e\right)\cdot d\vec r\right\rangle,
 $$
 
 evaluated in the state through the Hermitian form $\langle\tilde{Ϛ}_{\Psi},\mathcal{A}_{AC}\rangle_{*}=\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\mathcal{A}_{AC}^{*})$, whose trace reading at normalisation is $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\,\mathcal{A}_{AC}^{*})$. The star is inert on $\mathbb{B}_{\Psi}$ and the unstarred trace is real; it is non-negative only when $\mathcal{A}_{AC}\ge0$. For a spin eigenstate along a fixed axis the expectation is $\pm$ the corresponding scalar integral; for a superposition the two components accumulate opposite phases, and the holonomy is a full rotor rather than a central phase.
@@ -136,8 +136,8 @@ In the line-charge geometry below the three mechanisms separate cleanly. The fie
 For a spin prepared in an eigenstate of the effective field the AC phase is a single number, the expectation of the connection. For a superposition of the two spin states the two components acquire opposite phases, and the spinor transforms by a genuine $SU(2)$ element. Concretely, a spin-1/2 traversing a region in which the effective field direction rotates is described by a path-ordered exponential
 
 $$
-\tilde{U} = \mathcal{P}\exp\!\left(\frac{2\pi i}{c^{2}}\oint\left(\vec E\times\vec\mu\right)\cdot  d\vec r\right)
-= \mathcal{P}\exp\!\left(\frac{i\gamma}{2c^2}\oint \vec E\times i\mathbf e\cdot d\vec r\right),
+\tilde{U} = \mathcal{P}\exp\!\left(2\pi i\oint\left(\vec E\times\vec\mu\right)\cdot d\vec r\right)
+= \mathcal{P}\exp\!\left(\frac{i\gamma}{2}\oint \vec E\times i\mathbf e\cdot d\vec r\right),
 $$
 
 where the factor $i$ makes the exponent anti-Hermitian: the connection $\mathcal{A}_{AC}$ is $\mathbb{B}_{\Psi}$-valued, and it is $i\mathcal{A}_{AC}$ that generates a $*$-unitary transport, exactly as $-2\pi i\,H$ does for the Schrödinger evolution. The holonomy is therefore a genuine $*$-unitary, and the cycle-averaged phase for each eigen-component is the corresponding diagonal entry, while the off-diagonal entries rotate the superpositions. On an eigenstate the holonomy reduces to the phase factor $\exp(i\theta_{\mathrm{pha},AC})$, with $\theta_{\mathrm{pha},AC}$ the real eigenvalue of $\oint\mathcal{A}_{AC}$. In the biquaternion language $\tilde Q$ is a general element of $\mathbb{B}_{H}$ up to a central phase: a rotor in $\mathrm{SU}(2)$ that acts on the two-component spinor. The abelian AC phase measured with a polarised beam is the trace of $\tilde Q$ in the eigenbasis; the non-abelian content appears when the spin is prepared in a superposition and recombined.
@@ -157,13 +157,13 @@ $$
 =2\pi ϙΞ_B,
 $$
 
-the enclosed magnetic flux; the connection is $2\pi ϙ\vec A\cdot d\vec r$, with values in the Lie algebra of $\mathrm{U}(1)$. In the AC effect a magnetic dipole $\vec\mu$ moving in an electric field acquires $\theta_{\mathrm{pha},AC}$ as above; the connection is $\frac{2\pi}{c^{2}}(\vec E\times\vec\mu)\cdot d\vec r$, with values in the spin algebra. The dictionary is
+the enclosed magnetic flux; the connection is $2\pi ϙ\vec A\cdot d\vec r$, with values in the Lie algebra of $\mathrm{U}(1)$. In the AC effect a magnetic dipole $\vec\mu$ moving in an electric field acquires $\theta_{\mathrm{pha},AC}$ as above; the connection is $2\pi(\vec E\times\vec\mu)\cdot d\vec r$, with values in the spin algebra. The dictionary is
 
 | | Aharonov–Bohm | Aharonov–Casher |
 |---|---|---|
 | Source | magnetic flux $Ξ_B$ | electric field $\vec E$ |
 | Coupling | electric charge $ϙ$ | magnetic dipole $\vec\mu$ |
-| Connection | $2\pi ϙ\vec A\cdot d\vec r$ | $\frac{2\pi}{c^{2}}(\vec E\times\vec\mu)\cdot d\vec r$ |
+| Connection | $2\pi ϙ\vec A\cdot d\vec r$ | $2\pi(\vec E\times\vec\mu)\cdot d\vec r$ |
 | Structure group | $\mathrm{U}(1)$ | $SU(2)$ for spin-1/2 |
 | Observability | interference of charged beams | interference of neutral dipoles |
 
@@ -174,10 +174,10 @@ Both phases are geometric: neither depends on the speed of traversal, and both a
 The further dual is the **He–McKellar–Wilkens (HMW) effect**: a neutral particle carrying an **electric** dipole moment $\vec d$ moving in a **magnetic** field acquires
 
 $$
-\theta_{\mathrm{pha},HMW} =2\pi\oint\left(\vec B\times\vec d\right)\cdot  d\vec r.
+\theta_{\mathrm{pha},HMW} =2\pi\oint\left(\vec B\times\vec d\right)\cdot d\vec r.
 $$
 
-The coupling is to the **motional electric field** $\vec E_{\mathrm{mot}} = \vec v\times\vec B$ seen by the dipole in its own rest frame. The asymmetry with the AC case is the asymmetry of the Lorentz field transformation in SI: the motional magnetic field is $\vec v\times\vec E/c^2$, while the motional electric field is $\vec v\times\vec B$, so the magnetic-dipole coupling carries the $1/c^2$ and the electric-dipole coupling does not.
+The coupling is to the **motional electric field** $\vec E_{\mathrm{mot}} = \vec v\times\vec B$ seen by the dipole in its own rest frame. The asymmetry with the AC case is the asymmetry of the Lorentz field transformation in SI: the motional magnetic field is $\vec v\times\vec E$, while the motional electric field is $\vec v\times\vec B$, in these units the two couplings carry the same normalization.
 
 The three effects — AB, AC and HMW — form the electric–magnetic dual triangle: charge is dual to magnetic flux, the magnetic dipole to the electric field, and the electric dipole to the magnetic field. In the biquaternion framework all three are integrals of $\mathbb{B}_{\Psi}$-valued or central connections; the spin-1/2 content is the AC case, and the HMW case couples to the electric dipole, which for a bare spin-1/2 vanishes by parity, as the treatment of the Zeeman and Stark effects records.
 
@@ -186,11 +186,11 @@ The three effects — AB, AC and HMW — form the electric–magnetic dual trian
 The AC phase can also be obtained from the coupling Lagrangian of a moving dipole, which is the form in which it appears in the path integral. For a point charge in a vector potential the minimal coupling is $L_{AB} = ϙ\,\vec A\cdot\vec v$, whose integral over a closed path is the AB phase $2\pi ϙ\oint\vec A\cdot d\vec r$. The magnetic dipole has the analogous coupling
 
 $$
-L_{AC} = \frac{1}{c^2}\,\vec\mu\cdot\left(\vec v\times\vec E\right)
-= \frac{1}{c^2}\left(\vec E\times\vec\mu\right)\cdot\vec v,
+L_{AC} = \vec\mu\cdot\left(\vec v\times\vec E\right)
+= \left(\vec E\times\vec\mu\right)\cdot\vec v,
 $$
 
-whose action integral over a closed path is exactly $\frac{1}{2\pi}\,\theta_{\mathrm{pha},AC}$. The electric dipole coupling in a magnetic field is $L_{HMW} = \vec d\cdot(\vec v\times\vec B)$, with no $1/c^2$, consistently with the phase above. In each case the coupling is a one-form in velocity contracted with the appropriate moment and field, and the phase is its holonomy. In the biquaternion framework the couplings are elements of $\mathbb{B}_{\Psi}$ for the dipole cases (they involve the spin or dipole operator) and central for the charge case; the path integral of the companion article *The Path Integral in Biquaternionic Form* is the natural home for the action formulation, and the AC phase is the holonomy that survives the sum over paths.
+whose action integral over a closed path is exactly $\frac{1}{2\pi}\,\theta_{\mathrm{pha},AC}$. The electric dipole coupling in a magnetic field is $L_{HMW} = \vec d\cdot(\vec v\times\vec B)$, with no extra velocity factor, consistently with the phase above. In each case the coupling is a one-form in velocity contracted with the appropriate moment and field, and the phase is its holonomy. In the biquaternion framework the couplings are elements of $\mathbb{B}_{\Psi}$ for the dipole cases (they involve the spin or dipole operator) and central for the charge case; the path integral of the companion article *The Path Integral in Biquaternionic Form* is the natural home for the action formulation, and the AC phase is the holonomy that survives the sum over paths.
 
 ## Explicit Geometries
 
@@ -212,19 +212,19 @@ $$
 and the AC phase is independent of $R$:
 
 $$
-\boxed{\;\theta_{\mathrm{pha},AC} = -\frac{2\pi}{c^{2}}\cdot  2\pi R E\,\mu_z
-= -\frac{2\pi \digamma_{\mathrm{chg}}\,\mu_{z}}{c^{2}\,\epsilon_{0}}\;}
+\boxed{\;\theta_{\mathrm{pha},AC} = -2\pi\cdot 2\pi R E\,\mu_z
+= -\frac{2\pi \digamma_{\mathrm{chg}}\,\mu_{z}}{\,\epsilon_{0}}\;}
 $$
 
 for the counterclockwise traversal, using $2\pi R E = \digamma_{\mathrm{chg}}/\epsilon_0$. The magnitude depends on the enclosed line charge and on the axial component of the dipole moment, and not on the radius or the speed; the sign is reversed by reversing the traversal. This is the cleanest closed-form instance of the effect, and it is the exact electric dual of the AB phase of a charge encircling a flux line.
 
 ### Orders of Magnitude
 
-With $\frac{1}{2\pi}\,c^{2}=\frac{1}{2\pi}$ in the Planck units:
+In the Planck units:
 
-- **Neutron.** $\mu_n \approx 1.913\,\mu_N \approx 1.6925\times10^{17}$. For a path of length $L=2.468\times10^{33}$ with $\vec E\perp d\vec r$ and $E=3.884\times10^{-55}$, the phase is $\theta_{\mathrm{pha},AC} =\frac{2\pi  \mu_n E L}{c^{2}} \approx  1.02\times10^{-3}\,\mathrm{rad}$, a milliradian-scale phase readily measured by interferometry.
+- **Neutron.** $\mu_n \approx 1.913\,\mu_N \approx 1.6925\times10^{17}$. For a path of length $L=2.468\times10^{33}$ with $\vec E\perp d\vec r$ and $E=3.884\times10^{-55}$, the phase is $\theta_{\mathrm{pha},AC} =2\pi \mu_n E L \approx  1.02\times10^{-3}\,\mathrm{rad}$, a milliradian-scale phase readily measured by interferometry.
 - **Electron.** $\mu_e \approx 1.6246\times10^{20}$, giving $\theta_{\mathrm{pha},AC} \approx 0.98\,\mathrm{rad}$ for the same field and path — the effect is roughly a thousand times larger for the electron because of the mass ratio in the Bohr magneton.
-- **Line charge.** For $\digamma_{\mathrm{chg}}=8.618\times10^{-26}$ and the neutron moment, $\theta_{\mathrm{pha},AC} =\frac{2\pi  \digamma_{\mathrm{chg}}\mu_n}{c^{2}\,\epsilon_{0}} \approx  1.15\times10^{-6}\,\mathrm{rad}$; the smallness reflects the small enclosed charge.
+- **Line charge.** For $\digamma_{\mathrm{chg}}=8.618\times10^{-26}$ and the neutron moment, $\theta_{\mathrm{pha},AC} =\frac{2\pi \digamma_{\mathrm{chg}}\mu_n}{\,\epsilon_{0}} \approx  1.15\times10^{-6}\,\mathrm{rad}$; the smallness reflects the small enclosed charge.
 
 These are order-of-magnitude estimates; the point is that the phase is linear in the field, the moment and the path length, so it can be tuned into the detectable range.
 
@@ -240,7 +240,7 @@ The AC phase is not an overall phase of the beam; it is a **spin-dependent** pha
 
 $$
 \delta\theta_{\mathrm{pha},\uparrow\downarrow} = 2\theta_{\mathrm{pha},AC}
-=\frac{2\pi 2}{c^{2}}\oint\left(\vec E\times\vec\mu\right)\cdot  d\vec r.
+=2\pi 2\oint\left(\vec E\times\vec\mu\right)\cdot d\vec r.
 $$
 
 This doubling is what makes the effect accessible: for the neutron example above, the single-spin phase $\approx 1.0\times10^{-3}\,\mathrm{rad}$ corresponds to a fringe shift of $\approx 1.6\times10^{-4}$ of a period, and the spin-flip difference is twice that, $\approx 3.2\times10^{-4}$ of a period. Neutron interferometers resolve phase shifts at this level by counting the full interference pattern, and the experiments use the spin-flip (or the reversal of the field) to isolate the AC term from the ordinary dynamical phases.
@@ -279,21 +279,21 @@ The geometric character of the phase is established by the **reversal tests**. R
 A neutral particle carrying a magnetic dipole moment $\vec\mu$ and moving along a path $\mathcal{C}$ in an electric field acquires the **Aharonov–Casher phase**
 
 $$
-\boxed{\;\theta_{\mathrm{pha},AC} =\frac{2\pi}{c^{2}}\oint_{\mathcal{C}}\left(\vec E\times\vec\mu\right)\cdot  d\vec r\;},
+\boxed{\;\theta_{\mathrm{pha},AC} =2\pi\oint_{\mathcal{C}}\left(\vec E\times\vec\mu\right)\cdot d\vec r\;},
 $$
 
-which follows from the rest-frame field $\vec B_2 = \vec B - \frac{1}{c^2}\vec v\times\vec E$ and the Zeeman coupling $-\vec\mu\cdot\vec B_2$. The phase is geometric: it depends on the path and the field but not on the speed, and it reverses sign when the traversal is reversed.
+which follows from the rest-frame field $\vec B_2 = \vec B - \vec v\times\vec E$ and the Zeeman coupling $-\vec\mu\cdot\vec B_2$. The phase is geometric: it depends on the path and the field but not on the speed, and it reverses sign when the traversal is reversed.
 
 In the biquaternion algebra the phase is the integral of the $\mathbb{B}_{\Psi}$-valued connection
 
 $$
-\mathcal{A}_{AC} =\frac{2\pi}{c^{2}}\left(\vec E\times\vec\mu\right)\cdot  d\vec r
-= \frac{\gamma}{2c^2}\left(\vec E\times i\mathbf e\right)\cdot  d\vec r
+\mathcal{A}_{AC} =2\pi\left(\vec E\times\vec\mu\right)\cdot d\vec r
+= \frac{\gamma}{2}\left(\vec E\times i\mathbf e\right)\cdot d\vec r
 $$
 
 for a spin-1/2 of magnetic moment $\vec\mu = \gamma\vec S$, with the phase given by the Hermitian form of the state, read through the trace. In the adiabatic limit it reduces to the solid-angle phase $-\tfrac12\Omega_{\mathrm{sgn}}$ of non-relativistic spin.
 
-The AC effect is the electric dual of the Aharonov–Bohm effect and the magnetic-field dual of the He–McKellar–Wilkens effect: charge is dual to flux, the magnetic dipole to the electric field, and the electric dipole to the magnetic field. For a dipole encircling a line charge of density $\digamma_{\mathrm{chg}}$, the phase is $\theta_{\mathrm{pha},AC} = -\frac{2\pi \digamma_{\mathrm{chg}}\mu_z}{c^{2}\,\epsilon_{0}}$ for counterclockwise traversal, independent of radius and speed. For a neutron over $2.468\times10^{33}$ in a field of $3.884\times10^{-55}$ the magnitude of the phase is $\approx 1.0\times10^{-3}\,\mathrm{rad}$; for an electron it is $\approx 0.98\,\mathrm{rad}$. The phase has been measured by neutron, atom and electron interferometry, and the framework reproduces the standard result without modification.
+The AC effect is the electric dual of the Aharonov–Bohm effect and the magnetic-field dual of the He–McKellar–Wilkens effect: charge is dual to flux, the magnetic dipole to the electric field, and the electric dipole to the magnetic field. For a dipole encircling a line charge of density $\digamma_{\mathrm{chg}}$, the phase is $\theta_{\mathrm{pha},AC} = -\frac{2\pi \digamma_{\mathrm{chg}}\mu_z}{\,\epsilon_{0}}$ for counterclockwise traversal, independent of radius and speed. For a neutron over $2.468\times10^{33}$ in a field of $3.884\times10^{-55}$ the magnitude of the phase is $\approx 1.0\times10^{-3}\,\mathrm{rad}$; for an electron it is $\approx 0.98\,\mathrm{rad}$. The phase has been measured by neutron, atom and electron interferometry, and the framework reproduces the standard result without modification.
 
 ## Summary of Notation
 
@@ -306,9 +306,9 @@ The AC effect is the electric dual of the Aharonov–Bohm effect and the magneti
 | $\mathbb{B}_{H}$ | Unit real quaternions; the holonomy rotors |
 | $\tilde S_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$ | Spin-1/2 operator |
 | $\vec\mu = \gamma\vec S$ | Magnetic dipole moment |
-| $\vec B_2 = \vec B - \tfrac{1}{c^2}\vec v\times\vec E$ | Rest-frame magnetic field (first order in $v$) |
-| $\theta_{\mathrm{pha},AC} =\frac{2\pi}{c^{2}}\oint(\vec E\times\vec\mu)\cdot d\vec r$ | Aharonov–Casher phase |
-| $\mathcal{A}_{AC} =\frac{2\pi}{c^{2}}(\vec E\times\vec\mu)\cdot d\vec r$ | AC connection one-form |
+| $\vec B_2 = \vec B - \vec v\times\vec E$ | Rest-frame magnetic field (first order in $v$) |
+| $\theta_{\mathrm{pha},AC} =2\pi\oint(\vec E\times\vec\mu)\cdot d\vec r$ | Aharonov–Casher phase |
+| $\mathcal{A}_{AC} =2\pi(\vec E\times\vec\mu)\cdot d\vec r$ | AC connection one-form |
 | $\theta_{\mathrm{pha},AB} =2\pi ϙ\oint\vec A\cdot d\vec r$ | Aharonov–Bohm phase |
 | $\theta_{\mathrm{pha},HMW} =2\pi\oint(\vec B\times\vec d)\cdot d\vec r$ | He–McKellar–Wilkens phase |
 | $\digamma_{\mathrm{chg}}$ | Linear charge density of the line-charge geometry |

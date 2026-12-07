@@ -13,13 +13,13 @@ $$
 \langle\tilde R_\Phi\rangle_{\natural} = \langle\tilde R_\Phi,\tilde R_\Phi\rangle_{\natural} = \tilde R_\Phi\,\tilde{R}_\Phi^{\natural} = -{r'_{t}}^2 +r_x^2+r_y^2+r_z^2 ,
 $$
 
-so the equation $\langle\tilde{Q}\rangle_{\natural} = 0$ is exactly the equation of the light cone, $|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z| = c|r'_t|$. The Minkowski interval is not imported into the algebra and then made to vanish; it is the algebra's own quadratic form, and the cone is its zero set. What the zero-divisor structure adds is a classification of the points of the cone and a reason why the cone is special: it is the locus where elements of the algebra fail to be invertible, and the failure is precisely the existence of lightlike propagation.
+so the equation $\langle\tilde{Q}\rangle_{\natural} = 0$ is exactly the equation of the light cone, $|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z| = |r'_t|$. The Minkowski interval is not imported into the algebra and then made to vanish; it is the algebra's own quadratic form, and the cone is its zero set. What the zero-divisor structure adds is a classification of the points of the cone and a reason why the cone is special: it is the locus where elements of the algebra fail to be invertible, and the failure is precisely the existence of lightlike propagation.
 
 Three threads are developed below.
 
 - **The algebraic criterion.** A nonzero biquaternion has vanishing biquaternion norm if and only if it is a zero divisor, and the zero divisors split into two families — the **nilpotents**, whose scalar part vanishes and whose square is zero, written $\tilde\Pi_{\mathrm{nil}}$ where the nilpotency is the point (§*The Nilpotent Convention* of *Special Element Conventions*), and the **idempotent multiples**, whose scalar part does not. The cone of the material sector is made of the second family, and that is the family that generates the algebra's minimal ideals.
 - **The cone in the remarkable subspaces.** The complex scalar line and the real-quaternion subspace are division algebras and contain no zero divisors. The two Hermitian-type subspaces $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ each contain a cone, and the $\mathbb{B}_{\Phi}$ cone is the physical light cone.
-- **The cone as the locus of propagation.** The d'Alembertian is the biquaternion norm of the gradient, $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, and a four-wavevector $\tilde P_{\Phi}$ is null exactly when $\langle\tilde P_{\Phi}\rangle_{\natural} = \langle\tilde P_{\Phi},\tilde P_{\Phi}\rangle_{\natural} = 0$. For such a $\tilde P_{\Phi}$ every function of the phase $\mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural}) = \langle\tilde P_{\Phi},\tilde{Q}\rangle_{\natural}$ solves the wave equation, so the null directions are the directions in which the algebra propagates without dispersion. The light cone is where the biquaternion norm degenerates, the wave operator factorizes, and signals travel at $c$.
+- **The cone as the locus of propagation.** The d'Alembertian is the biquaternion norm of the gradient, $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, and a four-wavevector $\tilde P_{\Phi}$ is null exactly when $\langle\tilde P_{\Phi}\rangle_{\natural} = \langle\tilde P_{\Phi},\tilde P_{\Phi}\rangle_{\natural} = 0$. For such a $\tilde P_{\Phi}$ every function of the phase $\mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural}) = \langle\tilde P_{\Phi},\tilde{Q}\rangle_{\natural}$ solves the wave equation, so the null directions are the directions in which the algebra propagates without dispersion. The light cone is where the biquaternion norm degenerates, the wave operator factorizes, and signals travel on the same cone.
 
 ## The Biquaternion Norm and Its Vanishing Set
 
@@ -55,7 +55,7 @@ $$
 \text{spacelike}: \langle\tilde{Q}\rangle_{\natural} > 0 .
 $$
 
-The vanishing set is therefore the pair of cones $|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z| = c|r'_t|$, and the future timelike region, the past timelike region and the spacelike exterior are, respectively, the interior of the future cone, the interior of the past cone, and the exterior of both. In the $i r'_t$ convention the minus sign in $\langle\cdot\rangle_{\natural}$ is carried by the coordinate itself: $(i r'_{t})^2 = -{r'_{t}}^2$. This is the level-2 Minkowski interval appearing as the restriction of the level-1 identity form of the algebra. The cone is not put into the algebra; it is where the algebra's form degenerates.
+The vanishing set is therefore the pair of cones $|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z| = |r'_t|$, and the future timelike region, the past timelike region and the spacelike exterior are, respectively, the interior of the future cone, the interior of the past cone, and the exterior of both. In the $i r'_t$ convention the minus sign in $\langle\cdot\rangle_{\natural}$ is carried by the coordinate itself: $(i r'_{t})^2 = -{r'_{t}}^2$. This is the level-2 Minkowski interval appearing as the restriction of the level-1 identity form of the algebra. The cone is not put into the algebra; it is where the algebra's form degenerates.
 
 ## Zero Divisors: the Criterion and the Two Families
 
@@ -167,15 +167,15 @@ because the cross terms cancel and the spatial part gives $+\sum_{\imath\in\{x,r
 Now let $\tilde P_{\Phi}$ be a four-wavevector, meaning an element of $\mathbb{B}_{\Phi}$ written as
 
 $$
-\tilde P_{\Phi} = i\,\frac{\omega}{c}\,e_t + 2\pi\vec\nu_\Phi,
+\tilde P_{\Phi} = i\,\omega\,e_t + 2\pi\vec\nu_\Phi,
 \qquad
-\langle\tilde P_{\Phi}\rangle_{\natural} = -\frac{\omega^2}{c^2} + 4\pi^{2}\nu_{\Phi}^{2} .
+\langle\tilde P_{\Phi}\rangle_{\natural} = -\omega^2 + 4\pi^{2}\nu_{\Phi}^{2} .
 $$
 
-For a plane wave $Ξ = f(s)$ with $s = \mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural}) = -\omega r'_t/c + 2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, the chain rule gives
+For a plane wave $Ξ = f(s)$ with $s = \mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural}) = -\omega r'_t + 2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, the chain rule gives
 
 $$
-\partial/\partial R_t\,s = \frac{-\omega}{ic} = \frac{i\omega}{c} = K_0,
+\partial/\partial R_t\,s = i\omega = K_0,
 \qquad
 \partial/\partial R_{\imath} s = 2\pi\nu_{\Phi k} ,
 $$
@@ -185,7 +185,7 @@ so that
 $$
 \Box_\Phi f(s) = \left[(\partial/\partial R_t\,s)^2 + \sum_{\imath\in\{x,r_y,r_z\}}(\partial/\partial R_{\imath} s)^2\right] \frac{d^2f}{ds^2}(s)
 + \bigl(\Box_\Phi s\bigr) \frac{df}{ds}(s)
-= \left[-\frac{\omega^2}{c^2} + 4\pi^{2}\nu_{\Phi}^{2}\right] \frac{d^2f}{ds^2}(s)
+= \left[-\omega^2 + 4\pi^{2}\nu_{\Phi}^{2}\right] \frac{d^2f}{ds^2}(s)
 = \langle\tilde P_{\Phi}\rangle_{\natural}\,\frac{d^2f}{ds^2}(s),
 $$
 
@@ -197,7 +197,7 @@ $$
 \langle\tilde P_{\Phi}\rangle_{\natural} = 0 .
 $$
 
-A four-wavevector supports a dispersionless wave precisely when it is null, and the null condition is the zero-divisor condition: $\tilde P_{\Phi}\in\mathcal{Z}$. The wave travels at the speed $c$ because $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$ reads $\omega = c|2\pi\vec\nu_\Phi|$, and it is the biquaternion norm of the wavevector, not a separate postulate, that fixes $c$ as the propagation speed. Equivalently, the lightlike $\tilde P_{\Phi} = i(\omega/c)e_t + 2\pi\vec\nu_\Phi$ with $\omega = c|2\pi\vec\nu_\Phi|$ has the form $i(\omega/c)(e_t - i\vec u_\Phi) = 2i(\omega/c)\tilde\Pi_{\mathrm{id}}(-\vec u_\Phi)$, an idempotent multiple, so the null wavevectors are exactly the non-pure zero divisors of the material sector, in parallel with the null positions of the previous section.
+A four-wavevector supports a dispersionless wave precisely when it is null, and the null condition is the zero-divisor condition: $\tilde P_{\Phi}\in\mathcal{Z}$. The wave is null because $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$ reads $\omega = |2\pi\vec\nu_\Phi|$, and it is the biquaternion norm of the wavevector, not a separate postulate, that fixes the propagation speed at one. Equivalently, the lightlike $\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ with $\omega = |2\pi\vec\nu_\Phi|$ has the form $i\omega(e_t - i\vec u_\Phi) = 2i\omega\,\tilde\Pi_{\mathrm{id}}(-\vec u_\Phi)$, an idempotent multiple, so the null wavevectors are exactly the non-pure zero divisors of the material sector, in parallel with the null positions of the previous section.
 
 A superposition of three such modes checks the cancellation explicitly. Let
 $$
@@ -206,7 +206,7 @@ $$
 \vec\nu_1 = (1,0,0),\quad \vec\nu_2 = (0,1,0),\quad \vec\nu_3 = (0.6,0.8,0),
 $$
 
-with $\omega_i = c|2\pi\vec\nu_i|$, so that each $\langle\tilde P_{\Phi,i}\rangle_{\natural} = 0$. Evaluating $\Box_\PhiΞ = \partial^2/\partial R_t^2Ξ + \Delta_\PhiΞ$ numerically at a generic event gives $|\Box_\PhiΞ| \sim 10^{-8}$ at the finite-difference resolution used, i.e. zero. The cross terms between different modes, which the single-mode test cannot see, are the content of the check and they cancel because each mode is separately in the kernel of $\Box_\Phi$.
+with $\omega_i = |2\pi\vec\nu_i|$, so that each $\langle\tilde P_{\Phi,i}\rangle_{\natural} = 0$. Evaluating $\Box_\PhiΞ = \partial^2/\partial R_t^2Ξ + \Delta_\PhiΞ$ numerically at a generic event gives $|\Box_\PhiΞ| \sim 10^{-8}$ at the finite-difference resolution used, i.e. zero. The cross terms between different modes, which the single-mode test cannot see, are the content of the check and they cancel because each mode is separately in the kernel of $\Box_\Phi$.
 
 The factorization has a second face. Because $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ and the two factors commute, the wave equation is also $\tilde\nabla_\Phi((\tilde\nabla_\Phi)^{\natural}Ξ) = 0$, and the cone is the set of directions in which the first-order operator $(\tilde\nabla_\Phi)^{\natural}$ has a nontrivial kernel of the special form $f(\mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural}))$. The light cone is the characteristic cone of the operator, and it is the same object as the zero set of the biquaternion norm.
 
@@ -228,14 +228,14 @@ $$
 
 using the multiplicativity of the biquaternion norm and $\langle\tilde{U}\rangle_{\natural} = 1$, $\langle\tilde{U}^{*}\rangle_{\natural} = 1$, the action carries a null element to a null element and a timelike (or spacelike) element to one of the same type. The rotor also maps $\mathbb{B}_{\Phi}$ to itself, because $(\tilde{U}\tilde{Q}\tilde{U}^{*})^{*} = \tilde{U}\tilde{Q}^{*}\tilde{U}^{*} = -\tilde{U}\tilde{Q}\tilde{U}^{*}$ for $\tilde{Q}\in\mathbb{B}_{\Phi}$. The cone is therefore a Lorentz-invariant set, and the causal classification is frame-independent. Conversely, the cone determines the causal structure, and the group that preserves the cone is the group generated by the rotors together with the discrete transformations that do not preserve the arrows of time and space; the identity component is exactly the connected Lorentz group.
 
-Two consequences are worth stating because they are the reason the cone is a physical object and not a coordinate artefact. First, the cone has an intrinsic characterization: it is the set where the algebra's biquaternion norm degenerates, and this characterization is invariant under every algebra automorphism, not merely under the rotors. Second, the cone is the boundary of the region in which the free particle of the companion article *The Relativistic Particle in Biquaternionic Form* can move: its timelike worldline stays strictly inside, and the mass-shell hyperboloid $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$ approaches the cone as $m\to 0$. In this precise sense the zero-divisor cone is the boundary of the massive, invertible, subluminal sector of the algebra.
+Two consequences are worth stating because they are the reason the cone is a physical object and not a coordinate artefact. First, the cone has an intrinsic characterization: it is the set where the algebra's biquaternion norm degenerates, and this characterization is invariant under every algebra automorphism, not merely under the rotors. Second, the cone is the boundary of the region in which the free particle of the companion article *The Relativistic Particle in Biquaternionic Form* can move: its timelike worldline stays strictly inside, and the mass-shell hyperboloid $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$ approaches the cone as $m\to 0$. In this precise sense the zero-divisor cone is the boundary of the massive, invertible, subluminal sector of the algebra.
 
 ## The Cone in the Algebra's Other Guises
 
 The same set appears wherever the biquaternion norm is evaluated, and three guises are worth naming, because they show that the cone is one object seen in different variables.
 
-- **Momentum space.** The four-momentum $\tilde{P}_{\Phi} = iE/c\,e_t + \vec p$ is null when $E = c|\vec p|$: the massless shell. The zero-divisor condition on momentum is the statement that the particle is massless, and for a massive particle $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2 < 0$ keeps the momentum strictly timelike.
-- **Field space.** The field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$ is a pure vector $(F_0 = 0)$, so its biquaternion norm is $\langle\tilde{F}\rangle_{\natural} = \langle\tilde{F},\tilde{F}\rangle_{\natural} = \tilde{F}\tilde{F}^{\natural} = \sum_{\imath\in\{x,y,z\}} F_{\imath}^2$, and it vanishes exactly for a **null (radiative) field**: $\vec E\perp\vec H$ and $|\vec E| = c|\vec B|$. This is the zero-divisor cone realized inside the six-dimensional complex vector space of the field strength, and it is developed in the companion article *The Field-Strength Biquaternion and Its Invariants*. The energy–momentum tensor of such a field has rank one, as the companion exercise *Exercise: The Electromagnetic Energy–Momentum Tensor* shows.
+- **Momentum space.** The four-momentum $\tilde{P}_{\Phi} = iE\,e_t + \vec p$ is null when $E = |\vec p|$: the massless shell. The zero-divisor condition on momentum is the statement that the particle is massless, and for a massive particle $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2 < 0$ keeps the momentum strictly timelike.
+- **Field space.** The field-strength biquaternion $\tilde{F} = i\vec E - \vec B$ is a pure vector $(F_0 = 0)$, so its biquaternion norm is $\langle\tilde{F}\rangle_{\natural} = \langle\tilde{F},\tilde{F}\rangle_{\natural} = \tilde{F}\tilde{F}^{\natural} = \sum_{\imath\in\{x,y,z\}} F_{\imath}^2$, and it vanishes exactly for a **null (radiative) field**: $\vec E\perp\vec H$ and $|\vec E| = |\vec B|$. This is the zero-divisor cone realized inside the six-dimensional complex vector space of the field strength, and it is developed in the companion article *The Field-Strength Biquaternion and Its Invariants*. The energy–momentum tensor of such a field has rank one, as the companion exercise *Exercise: The Electromagnetic Energy–Momentum Tensor* shows.
 - **Wave space.** The four-wavevector $\tilde P_{\Phi}$ is null when the plane wave is dispersionless, as derived above.
 
 **A fourth guise is the cone of squares, and it is the one the cone comes from.** The vanishing set is not the only cone the algebra carries. On the Hermitian sector the symmetrised plain product has a cone of squares, $C=\{\tilde Q\bullet\tilde Q\}$, which is the Lorentz cone $\{te_t+i\vec s : t\geq\lvert\vec s\rvert\}$ of *The Biquaternion Algebra as a JB-Algebra*; and the zero-divisor cone of this article is its boundary under the exchange of the two sectors,
@@ -258,13 +258,13 @@ $$
 
 and the corresponding right inverse is the same expression. Off the cone the biquaternion norm is a nonzero complex number, the inverse exists, and the element is invertible that generates the whole algebra as a two-sided ideal. On the cone the inverse does not exist, and the failure is not a limit that can be repaired: $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural} = 0$ makes every candidate inverse of the form $\tilde{Q}^{\natural}/\langle\tilde{Q}\rangle_{\natural}$ undefined, and the existence of a nonzero annihilator is exactly the statement that multiplication by $\tilde{Q}$ has a nontrivial kernel.
 
-The **physical interpretation** of this algebraic boundary is the content of the preceding sections. A massive particle has $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2 \neq 0$, so its momentum is invertible and its worldline lies in the interior of the cone; a massless particle has $\langle\tilde{P}_{\Phi}\rangle_{\natural} = 0$, so its momentum is a zero divisor and lies on the boundary. A timelike worldline can be continuously deformed into a lightlike one only at the cost of sending $m\to 0$, where the invertibility of the momentum is lost. The cone is therefore not merely the set of paths that light follows; it is the locus where the algebra's multiplication loses invertibility, and the two statements are the same statement in this framework.
+The **physical interpretation** of this algebraic boundary is the content of the preceding sections. A massive particle has $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2 \neq 0$, so its momentum is invertible and its worldline lies in the interior of the cone; a massless particle has $\langle\tilde{P}_{\Phi}\rangle_{\natural} = 0$, so its momentum is a zero divisor and lies on the boundary. A timelike worldline can be continuously deformed into a lightlike one only at the cost of sending $m\to 0$, where the invertibility of the momentum is lost. The cone is therefore not merely the set of paths that light follows; it is the locus where the algebra's multiplication loses invertibility, and the two statements are the same statement in this framework.
 
 ## What the Algebra Supplies and What It Is Standard
 
 **Supplied by the algebra.** The identification of the interval with the biquaternion norm, hence of the light cone with the zero set of the algebra's quadratic form; the criterion that the non-pure zero divisors are exactly the idempotent multiples, with the identity $\tilde{Q}^2 = 2Q_t\tilde{Q}$; the placement of the real light cone in the non-pure family; the factorization $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ and the resulting characterization of null propagation as the kernel of the first-order operator; and the invariance of the cone under rotor conjugation, which is multiplicativity of the biquaternion norm.
 
-**Standard physics transcribed.** The light-cone structure of Minkowski space, the dispersion relation $\omega = c|2\pi\vec\nu_\Phi|$, the classification of the electromagnetic field as null/radiative when both invariants vanish, and the characteristic-cone interpretation of a second-order hyperbolic operator are all standard. The algebra reproduces them; it does not add a new propagation law.
+**Standard physics transcribed.** The light-cone structure of Minkowski space, the dispersion relation $\omega = |2\pi\vec\nu_\Phi|$, the classification of the electromagnetic field as null/radiative when both invariants vanish, and the characteristic-cone interpretation of a second-order hyperbolic operator are all standard. The algebra reproduces them; it does not add a new propagation law.
 
 **Interpretation.** The interpretation of the material cone as physical spacetime's causal structure, and of its zero-divisor character as the boundary of the invertible sector, is the framework's structural hypothesis. The mathematics is exact and standard; the physical assignment is the hypothesis.
 
@@ -297,9 +297,9 @@ $$
 \langle\tilde R_\Phi\rangle_{\natural} = -{r'_{t}}^2 +r_x^2+r_y^2+r_z^2 ,
 $$
 
-so $\mathcal{Z}$ meets the material sector exactly in the light cone $|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z| = c|r'_t|$, and every nonzero real null point is a real multiple of an idempotent $\tilde\Pi_{\mathrm{id}}(-\vec u_x) = \tfrac12(e_t - i\vec u_x)$. The division subalgebras $\mathbb{B}_{C}$ and $\mathbb{B}_{H}$ contain no zero divisors; the cones in the two Hermitian-type sectors $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ are the two real faces of $\mathcal{Z}$, of which the material one is the physical light cone.
+so $\mathcal{Z}$ meets the material sector exactly in the light cone $|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z| = |r'_t|$, and every nonzero real null point is a real multiple of an idempotent $\tilde\Pi_{\mathrm{id}}(-\vec u_x) = \tfrac12(e_t - i\vec u_x)$. The division subalgebras $\mathbb{B}_{C}$ and $\mathbb{B}_{H}$ contain no zero divisors; the cones in the two Hermitian-type sectors $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ are the two real faces of $\mathcal{Z}$, of which the material one is the physical light cone.
 
-The cone is also the locus of propagation. Because $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is the biquaternion norm of the gradient, a four-wavevector $\tilde P_{\Phi}$ satisfies $\Box_\Phi f(\mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural})) = \langle\tilde P_{\Phi}\rangle_{\natural}\frac{d^2f}{ds^2}$ for every smooth $f$; the wave equation holds for every such phase precisely when $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$, which is $\omega = c|2\pi\vec\nu_\Phi|$ and the zero-divisor condition on $\tilde P_{\Phi}$. The cone is invariant under rotor conjugation because the biquaternion norm is multiplicative, and its three physical guises — the massless shell in momentum space, the null field in field space, and the dispersionless wavevector in wave space — are one algebraic locus.
+The cone is also the locus of propagation. Because $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is the biquaternion norm of the gradient, a four-wavevector $\tilde P_{\Phi}$ satisfies $\Box_\Phi f(\mathrm{Sc}(\tilde P_{\Phi}\tilde{Q}^{\natural})) = \langle\tilde P_{\Phi}\rangle_{\natural}\frac{d^2f}{ds^2}$ for every smooth $f$; the wave equation holds for every such phase precisely when $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$, which is $\omega = |2\pi\vec\nu_\Phi|$ and the zero-divisor condition on $\tilde P_{\Phi}$. The cone is invariant under rotor conjugation because the biquaternion norm is multiplicative, and its three physical guises — the massless shell in momentum space, the null field in field space, and the dispersionless wavevector in wave space — are one algebraic locus.
 
 The light cone is the set on which elements of the biquaternion algebra cease to be invertible; the algebra's failure of division is the algebraic form of the existence of lightlike propagation.
 
@@ -318,8 +318,8 @@ The light cone is the set on which elements of the biquaternion algebra cease to
 | $\tilde\Pi_{\mathrm{id}}(\vec u) = \tfrac12(e_t + i\vec u)$ | Idempotent; $N=0$, $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ |
 | $\tilde{Q}^2 = 2Q_t\tilde{Q}$ | Non-pure zero-divisor identity |
 | $\tilde\nabla_\Phi, (\tilde\nabla_\Phi)^{\natural}$, $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= \Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ | Gradient, conjugate gradient, d'Alembertian |
-| $\tilde P_{\Phi} = i\frac{\omega}{c}e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector, $\mathbb{B}_{\Phi}$ |
-| $\langle\tilde P_{\Phi}\rangle_{\natural} = -\omega^2/c^2 + 4\pi^{2}\nu_{\Phi}^{2}$ | Null condition $\Leftrightarrow$ dispersionless wave |
+| $\tilde P_{\Phi} = i\omega e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector, $\mathbb{B}_{\Phi}$ |
+| $\langle\tilde P_{\Phi}\rangle_{\natural} = -\omega^2 + 4\pi^{2}\nu_{\Phi}^{2}$ | Null condition $\Leftrightarrow$ dispersionless wave |
 | $\tilde{U}\tilde{U}^{\natural} = e_t$ | Lorentz rotor (unit norm) |
 | $\tilde{Q}\mapsto\tilde{U}\tilde{Q}\tilde{U}^{*}$ | Rotor conjugation; preserves the cone |
 | $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |

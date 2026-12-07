@@ -59,10 +59,10 @@ holds as an algebra identity, not merely in expectation: the contraction is $\ve
 
 ### 4. The contraction is the propagator, and the contraction is central
 
-For a field the contraction is the Feynman propagator: on the spinor module the Dirac propagator satisfies $(\mathcal{D}-m)S_{F}(x-y)=\delta^{(4)}(x-y)$, and its biquaternion content is that of the scalar $D_{F}$ — four-momentum space a function of the wave biquaternion $\tilde P_{\Phi}=i(E/c)e_{t}+\vec p$, with the pole on the mass shell
+For a field the contraction is the Feynman propagator: on the spinor module the Dirac propagator satisfies $(\mathcal{D}-m)S_{F}(x-y)=\delta^{(4)}(x-y)$, and its biquaternion content is that of the scalar $D_{F}$ — four-momentum space a function of the wave biquaternion $\tilde P_{\Phi}=i(E)e_{t}+\vec p$, with the pole on the mass shell
 
 $$
-\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}c^{2}
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}
 $$
 
 in the $ir'_{t}$ coordinate — and the algebra names the axis of the $i\epsilon$ deformation (the $ir'_{t}$ direction of $\mathbb{B}_{\Phi}$) but does not choose its orientation, which is the choice of Feynman contour: the Wick theorem uses the propagator and does not produce it. Within the one-mode truncation the contraction is a central scalar times $e_{t}$ — $\langle\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}\rangle_{t}=1\in\mathbb{B}_{C}$ — the algebraic shadow of the field statement that a contraction is a $c$-number, which is why the contracted products in the table are scalars; and the mode algebra's contractions are the entries of a positive semidefinite matrix, the covariance of the state.

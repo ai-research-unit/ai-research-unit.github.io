@@ -13,7 +13,7 @@ $$
 T =\frac{\kappa}{2\pi},
 $$
 
-where $\kappa$ is the **surface gravity** of the horizon and the action of one radian of phase is $\frac{1}{2\pi}$; $c$ is the speed of light and $k_B$ the Boltzmann constant. For the Schwarzschild horizon $\kappa=1/(4GM)$, so
+where $\kappa$ is the **surface gravity** of the horizon and the action of one radian of phase is $\frac{1}{2\pi}$; $k_B$ is the Boltzmann constant. For the Schwarzschild horizon $\kappa=1/(4GM)$, so
 
 $$
 T_{\mathrm H} =\frac{1}{8\pi G M},
@@ -21,7 +21,7 @@ $$
 
 inversely proportional to the mass. This article develops that statement in the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, in the notation of the companion articles, and states precisely its relation to the Unruh effect.
 
-**The relation is an identity, not an analogy.** The Unruh effect and Hawking radiation are the *same* KMS statement seen in different coordinates. *The Unruh Effect in Biquaternionic Form* established that the Minkowski vacuum restricted to a Rindler wedge is a KMS state at inverse temperature $\beta=2\pi c/a$ with respect to the boost flow, where $a$ is the proper acceleration of the redshift-normalized boost; the temperature is $T=\frac{a}{2\pi}$. Hawking radiation is that same statement for the vacuum of a collapsing background restricted to the exterior of a black-hole horizon, with respect to the horizon-generating Killing flow, at inverse temperature $\beta=2\pi/\kappa$, where $\kappa$ is the horizon's surface gravity. The two differ in which coordinates the horizon is drawn in, not in the structure of the statement. The near-horizon region of any non-extremal horizon *is* a Rindler wedge to leading order, with Rindler acceleration equal to the surface gravity; that is the sense in which the Unruh effect and Hawking radiation are one result.
+**The relation is an identity, not an analogy.** The Unruh effect and Hawking radiation are the *same* KMS statement seen in different coordinates. *The Unruh Effect in Biquaternionic Form* established that the Minkowski vacuum restricted to a Rindler wedge is a KMS state at inverse temperature $\beta=2\pi/a$ with respect to the boost flow, where $a$ is the proper acceleration of the redshift-normalized boost; the temperature is $T=\frac{a}{2\pi}$. Hawking radiation is that same statement for the vacuum of a collapsing background restricted to the exterior of a black-hole horizon, with respect to the horizon-generating Killing flow, at inverse temperature $\beta=2\pi/\kappa$, where $\kappa$ is the horizon's surface gravity. The two differ in which coordinates the horizon is drawn in, not in the structure of the statement. The near-horizon region of any non-extremal horizon *is* a Rindler wedge to leading order, with Rindler acceleration equal to the surface gravity; that is the sense in which the Unruh effect and Hawking radiation are one result.
 
 **The trap that hides the identity.** The quantity $a$ in the Unruh formula is a proper acceleration, and the temptation is to carry it over to the black-hole horizon by computing the proper acceleration of a static observer there. That quantity **diverges** at the horizon and is not the Hawking temperature's argument. What enters is the surface gravity $\kappa$, which is the *redshifted* acceleration, finite at the horizon. Section "The Schwarzschild Horizon and Its Surface Gravity" computes both, shows that $a(r)\,\sqrt{f}\to\kappa$ while $a(r)\to\infty$, and states the identification in a form that uses the divergent quantity nowhere. The Hawking temperature is the Unruh temperature of the near-horizon static observer, redshifted from the horizon to infinity; the divergence of the local Unruh temperature is exactly cancelled by the redshift.
 
@@ -35,7 +35,7 @@ Three structures carry the effect, and their homes in the framework differ.
 
 **Relation to the sibling and the parent.** *The Unruh Effect in Biquaternionic Form* is the nearest sibling, and this article does not rederive its result. It takes the sibling's KMS strip, its Planck factor, and its identification of the modular flow with the boost, and asks what changes when the boost's horizon is the horizon of a black hole rather than the edge of a Rindler wedge. What changes is the surface gravity and the global redshift; what does not change is the KMS statement. *The KMS Condition and the Biquaternion Framework* is the parent, and it leaves the same gap the sibling records: its modular Hamiltonian is finite-dimensional and does not extend to a field algebra; the identification of the modular flow with the horizon flow is imported. The gap is stated here rather than filled.
 
-- **Established, and recomputed below.** For Schwarzschild, the surface gravity is $\kappa=\frac{df}{dr}(r_s)/2=1/(4GM)$ with $f=1-r_s/r$, $r_s=2GM/c^2$; the static observer's proper acceleration is $a(r)=c^2 \frac{df}{dr}/(2\sqrt f)=GM/(r^2\sqrt f)$, which diverges at $r_s$, while its redshifted product $a(r)\sqrt f=c^2\frac{df}{dr}/2=GM/r^2$ tends to $\kappa$ as $r\to r_s$. The Euclidean Schwarzschild section is regular at the horizon only if the imaginary time has period $8\pi GM/c^3=2\pi c/\kappa=2\pi/\kappa_\omega$, which is the inverse Hawking temperature. Tractable pieces of the Bogoliubov formalism are recomputed: the coefficients' consistency relations, the particle number $\sum_i|\beta_{ji}|^2$, the branch-point factor $\exp(-\pi\omega/\kappa)$, the two-mode squeeze identity $\sinh^2 r=1/(\exp(2\pi\omega/\kappa)-1)$ with $\tanh r=\exp(-\pi\omega/\kappa)$, the Bose and Fermi geometric sums, and the $M^{-1}$ scaling of $T_{\mathrm H}$.
+- **Established, and recomputed below.** For Schwarzschild, the surface gravity is $\kappa=\frac{df}{dr}(r_s)/2=1/(4GM)$ with $f=1-r_s/r$, $r_s=2GM$; the static observer's proper acceleration is $a(r)=\frac{df}{dr}/(2\sqrt f)=GM/(r^2\sqrt f)$, which diverges at $r_s$, while its redshifted product $a(r)\sqrt f=\frac{df}{dr}/2=GM/r^2$ tends to $\kappa$ as $r\to r_s$. The Euclidean Schwarzschild section is regular at the horizon only if the imaginary time has period $8\pi GM=2\pi/\kappa=2\pi/\kappa_\omega$, which is the inverse Hawking temperature. Tractable pieces of the Bogoliubov formalism are recomputed: the coefficients' consistency relations, the particle number $\sum_i|\beta_{ji}|^2$, the branch-point factor $\exp(-\pi\omega/\kappa)$, the two-mode squeeze identity $\sinh^2 r=1/(\exp(2\pi\omega/\kappa)-1)$ with $\tanh r=\exp(-\pi\omega/\kappa)$, the Bose and Fermi geometric sums, and the $M^{-1}$ scaling of $T_{\mathrm H}$.
 - **Standard, and imported.** Hawking's calculation; the metric and its surface gravity; the Kruskal extension and the in/out mode decomposition; the identification of the horizon mode's analytic continuation with the Bogoliubov coefficient ratio; the Hartle–Hawking and Unruh vacua; the KMS characterization of thermal equilibrium; the Bisognano–Wichmann theorem.
 - **Interpretation.** Reading the KMS imaginary time as the intrinsic imaginary time of $\mathbb{B}_{\Phi}$; reading the local light cone as the zero-divisor cone; reading the modular Hamiltonian as the Hermitian generator in $\mathbb{B}_{\Psi}$. These are structural interpretations of the imported construction; the algebra is consistent with them and does not force them.
 - **Gaps, left visible.** The framework contains no black-hole geometry and generates no dynamics; the Schwarzschild metric is imported as a frame field that nothing selects. The framework does not derive the mode mixing, the exponential factor, or the KMS property; it houses them. Hawking radiation has never been observed, and no claim of observation is made here. The thermodynamics of the horizon — its entropy, its laws, its evaporation — is the subject of a separate planned article and is not developed here.
@@ -49,11 +49,11 @@ The article is organized as follows. The next section fixes the Schwarzschild ho
 The exterior Schwarzschild line element, in the coordinates $(r'_t,r,\theta,\xi_{\mathrm{scl}})$, is
 
 $$
-ds^2 = -f c^2\,d{r'_{t}}^2 + f^{-1}dr^2 + r^2\,d\Omega^2,
+ds^2 = -f\,d{r'_{t}}^2 + f^{-1}dr^2 + r^2\,d\Omega^2,
 \qquad
 f(r) = 1-\frac{r_s}{r},
 \qquad
-r_s = \frac{2GM}{c^2}.
+r_s = 2GM.
 $$
 
 The metric is **imported**: nothing in the biquaternion algebra produces it. *Curved Spacetime and the Biquaternion Framework* records that the framework's own local-scale route is too rigid to contain black-hole exteriors (within its metric class Ricci-flatness forces flatness), and that a general metric can be carried only by a frame field $\tilde E_{\Phi,\imath}(x)\in\mathbb{B}_{\Phi}$, with $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$, which the algebra accepts but does not determine. What the algebra carries at each point is the local tangent structure — the light cone of $\mathbb{B}_{\Phi}$ in that point's frame, the zero-divisor cone — and the four-vector kinematics of the field. It does not carry the global horizon.
@@ -67,61 +67,61 @@ $$
 a null hypersurface. It is generated by the Killing field
 
 $$
-\zeta = \partial/\partial r'_t ,
+\zeta = \partial/\partial r'_t,
 $$
 
-which is tangent to the horizon, null on it, time-translation outside it, and normalized so that $\zeta\cdot\zeta=-c^2$ at spatial infinity (the normalization that fixes $\kappa$ below). In the local frame at a point of the horizon, $\zeta$ lies on the zero-divisor cone of that frame — the local light cone — but the horizon as a whole is a global object the pointwise algebra does not see.
+which is tangent to the horizon, null on it, time-translation outside it, and normalized so that $\zeta\cdot\zeta=-1$ at spatial infinity (the normalization that fixes $\kappa$ below). In the local frame at a point of the horizon, $\zeta$ lies on the zero-divisor cone of that frame — the local light cone — but the horizon as a whole is a global object the pointwise algebra does not see.
 
 ### The Static Observer's Proper Acceleration
 
 A static observer outside the horizon has four-velocity proportional to $\zeta$,
 
 $$
-v_{\imath} \propto \delta_{\imath t}, \qquad \sum_{\imath}\varepsilon_{\imath} v_{\imath} v_{\imath} = -c^2,
+v_{\imath} \propto \delta_{\imath t}, \qquad \sum_{\imath}\varepsilon_{\imath} v_{\imath} v_{\imath} = -1,
 $$
 
 with proper time $d\tau = \sqrt f\,dr'_t$. Its proper acceleration is
 
 $$
-a(r) = \frac{c^2 \frac{df}{dr}(r)}{2\sqrt{f(r)}} = \frac{GM}{r^2\sqrt{1-r_s/r}} .
+a(r) = \frac{\frac{df}{dr}(r)}{2\sqrt{f(r)}} = \frac{GM}{r^2\sqrt{1-r_s/r}} .
 $$
 
-This **diverges** as $r\to r_s$: the observer must accelerate without bound to remain static at the horizon. It is the natural quantity locally — it is what an accelerometer on the static observer reads — and it is exactly the wrong quantity for the Hawking temperature. The reason is that the temperature the far observer sees is not the local proper acceleration but its **redshifted** value. The redshift factor from $r$ to infinity for a static observer is $\sqrt{-g_{00}}/c=\sqrt f$, and
+This **diverges** as $r\to r_s$: the observer must accelerate without bound to remain static at the horizon. It is the natural quantity locally — it is what an accelerometer on the static observer reads — and it is exactly the wrong quantity for the Hawking temperature. The reason is that the temperature the far observer sees is not the local proper acceleration but its **redshifted** value. The redshift factor from $r$ to infinity for a static observer is $\sqrt{-g_{00}}=\sqrt f$, and
 
 $$
-a(r)\,\sqrt{f(r)} = \frac{c^2 \frac{df}{dr}(r)}{2} \;\xrightarrow[r\to r_s]{}\; \frac{c^2 \frac{df}{dr}(r_s)}{2} = \frac{c^2}{2r_s},
+a(r)\,\sqrt{f(r)} = \frac{\frac{df}{dr}(r)}{2} \;\xrightarrow[r\to r_s]{}\; \frac{\frac{df}{dr}(r_s)}{2} = \frac{1}{2r_s},
 $$
 
 which is finite. This product is the surface gravity in the acceleration normalization; it is computed next and used throughout. The divergence of $a(r)$ and the finiteness of $a(r)\sqrt f$ are the algebraic content of the statement that the Hawking temperature is the near-horizon Unruh temperature *redshifted to infinity*: the local Unruh temperature $\frac{a\,r}{2\pi}$ grows without bound as the horizon is approached, the redshift factor $\sqrt f$ shrinks without bound, and their product is the finite Hawking temperature.
 
 ### The Surface Gravity
 
-The **surface gravity** $\kappa$ of a Killing horizon generated by $\xi$ is defined on the horizon by the antisymmetric part of the derivative of $\xi$. Only two of the sixteen components are nonzero, and they are equal and opposite. With $\xi_{r'_t}=-fc^2$, $\partial\xi_r/\partial r'_t=0$ and $\partial\xi_{r'_t}/\partial r=-c^2\,df/dr$, and with $\Gamma_{r r'_t r'_t}=\tfrac12 fc^2\,df/dr$ and $\Gamma_{r'_t r\,r'_t}=\frac{1}{2f}df/dr$,
+The **surface gravity** $\kappa$ of a Killing horizon generated by $\xi$ is defined on the horizon by the antisymmetric part of the derivative of $\xi$. Only two of the sixteen components are nonzero, and they are equal and opposite. With $\xi_{r'_t}=-f$, $\partial\xi_r/\partial r'_t=0$ and $\partial\xi_{r'_t}/\partial r=-df/dr$, and with $\Gamma_{r r'_t r'_t}=\tfrac12 f\,df/dr$ and $\Gamma_{r'_t r\,r'_t}=\frac{1}{2f}df/dr$,
 
 $$
-\frac{\partial\xi_r}{\partial r'_t}-\Gamma_{r'_t r'_t r}\xi_{r'_t}=\frac{c^2}{2}\frac{df}{dr},
+\frac{\partial\xi_r}{\partial r'_t}-\Gamma_{r'_t r'_t r}\xi_{r'_t}=\frac{1}{2}\frac{df}{dr},
 \qquad
-\frac{\partial\xi_{r'_t}}{\partial r}-\Gamma_{r r\,r'_t}\xi_r=-\frac{c^2}{2}\frac{df}{dr},
+\frac{\partial\xi_{r'_t}}{\partial r}-\Gamma_{r r\,r'_t}\xi_r=-\frac{1}{2}\frac{df}{dr},
 $$
 
 so the definition reads
 
 $$
-\kappa^2 = -\tfrac12\left[\varepsilon_{r'_t}\varepsilon_r\left(\frac{c^2}{2}\frac{df}{dr}\right)^{2}
-+\varepsilon_r\varepsilon_{r'_t}\left(\frac{c^2}{2}\frac{df}{dr}\right)^{2}\right]\Big|_{\mathcal H}
-=\frac{1}{4}\left(c^2\frac{df}{dr}\right)^{2},
+\kappa^2 = -\tfrac12\left[\varepsilon_{r'_t}\varepsilon_r\left(\frac{1}{2}\frac{df}{dr}\right)^{2}
++\varepsilon_r\varepsilon_{r'_t}\left(\frac{1}{2}\frac{df}{dr}\right)^{2}\right]\Big|_{\mathcal H}
+=\frac{1}{4}\left(\frac{df}{dr}\right)^{2},
 $$
 
 with $\xi$ normalized at infinity and the sign fixed so that $\kappa\ge0$. For Schwarzschild, evaluating the definition with $\xi=\zeta$ gives
 
 $$
-\kappa_\omega = \frac{c\,\frac{df}{dr}(r_s)}{2} = \frac{c}{2r_s} = \frac{c^3}{4GM},
+\kappa_\omega = \frac{\frac{df}{dr}(r_s)}{2} = \frac{1}{2r_s} = \frac{1}{4GM},
 $$
 
 which has the dimensions of a frequency ($1/\text{time}$). The **acceleration-normalized** surface gravity is
 
 $$
-\boxed{\;\kappa = c\,\kappa_\omega = \frac{c^2 \frac{df}{dr}(r_s)}{2} = \frac{c^2}{2r_s} = \frac{c^4}{4GM}\;},
+\boxed{\;\kappa = \kappa_\omega = \frac{\frac{df}{dr}(r_s)}{2} = \frac{1}{2r_s} = \frac{1}{4GM}\;},
 $$
 
 which is the finite limit of $a(r)\sqrt f$ found above, and has the dimensions of an acceleration. The temperature formula of the Introduction uses this normalization,
@@ -130,13 +130,13 @@ $$
 T =\frac{\kappa}{2\pi} =\frac{1}{8\pi G M},
 $$
 
-while in the frequency normalization the same temperature reads $T=\frac{\kappa_\omega}{2\pi}$. The two normalizations are the only place a factor of $c$ can go wrong, and the article states which one is in use whenever $\kappa$ appears.
+while in the frequency normalization the same temperature reads $T=\frac{\kappa_\omega}{2\pi}$. The two normalizations are the only place a velocity factor can enter, and the article states which one is in use whenever $\kappa$ appears.
 
 $\kappa$ is constant over the horizon — the zeroth law of black-hole mechanics — which is why a single temperature characterizes the whole surface despite the observer-dependent divergence of $a(r)$ along it.
 
 ### A Remark on the Unruh Value $\kappa_\omega=a$
 
-The sibling article's Unruh temperature is $T=\frac{a}{2\pi}$ with $a$ the proper acceleration of the uniformly accelerated observer, and its surface gravity in the acceleration normalization is $\kappa=a$. In the frequency normalization the same Unruh value is $\kappa_\omega=a$. This is the sense in which the Unruh surface gravity may be quoted as $a/c$: it is the frequency-normalized value. With that understood, the Unruh statement and the Hawking statement have the *same* form,
+The sibling article's Unruh temperature is $T=\frac{a}{2\pi}$ with $a$ the proper acceleration of the uniformly accelerated observer, and its surface gravity in the acceleration normalization is $\kappa=a$. In the frequency normalization the same Unruh value is $\kappa_\omega=a$. This is the sense in which the Unruh surface gravity may be quoted as $a$: it is the frequency-normalized value. With that understood, the Unruh statement and the Hawking statement have the *same* form,
 
 $$
 T =\frac{\kappa_\omega}{2\pi}\quad(\text{frequency normalization}),
@@ -144,7 +144,7 @@ T =\frac{\kappa_\omega}{2\pi}\quad(\text{frequency normalization}),
 T =\frac{\kappa}{2\pi}\quad(\text{acceleration normalization}),
 $$
 
-with $\kappa_\omega=a$ for the accelerated observer and $\kappa_\omega=c^3/(4GM)$ for the Schwarzschild horizon. The identification is therefore not a similarity of formulas; it is the same formula applied to the same kind of object, the surface gravity of a horizon.
+with $\kappa_\omega=a$ for the accelerated observer and $\kappa_\omega=1/(4GM)$ for the Schwarzschild horizon. The identification is therefore not a similarity of formulas; it is the same formula applied to the same kind of object, the surface gravity of a horizon.
 
 ## The Near-Horizon Region and the Unruh Identification
 
@@ -169,16 +169,16 @@ $$
 The $(r'_t,r)$ part of the line element becomes
 
 $$
-ds^2_{(r'_t,r)} = -f c^2 d{r'_{t}}^2 + f^{-1}dr^2
-= -\rho^2\left(\frac{c\,dr'_t}{2r_s}\right)^2 + d\rho^2
-= -\rho^2\,d(\kappa_\omega r'_t/c)^2 + d\rho^2,
+ds^2_{(r'_t,r)} = -f\,d{r'_{t}}^2 + f^{-1}dr^2
+= -\rho^2\left(\frac{dr'_t}{2r_s}\right)^2 + d\rho^2
+= -\rho^2\,d(\kappa_\omega r'_t)^2 + d\rho^2,
 $$
 
-with $\kappa_\omega=c/(2r_s)$ the surface gravity in the frequency normalization. This is the Rindler metric of a uniformly accelerated frame, with Rindler time $\kappa_\omega r'_t/c$ and proper acceleration parameter equal to the surface gravity. The near-horizon region of the Schwarzschild horizon is therefore a Rindler wedge, and its horizon is the Rindler horizon; the angular part is a sphere of radius $r_s$ at leading order and does not affect the argument. This is the local statement that makes the identification of Hawking radiation with the Unruh effect exact rather than approximate.
+with $\kappa_\omega=1/(2r_s)$ the surface gravity in the frequency normalization. This is the Rindler metric of a uniformly accelerated frame, with Rindler time $\kappa_\omega r'_t$ and proper acceleration parameter equal to the surface gravity. The near-horizon region of the Schwarzschild horizon is therefore a Rindler wedge, and its horizon is the Rindler horizon; the angular part is a sphere of radius $r_s$ at leading order and does not affect the argument. This is the local statement that makes the identification of Hawking radiation with the Unruh effect exact rather than approximate.
 
 ### The Same KMS Statement in Different Coordinates
 
-The sibling article's result, in the notation of this series, is this. The Minkowski vacuum restricted to the right Rindler wedge $R=\{x>|r'_{t}|\}$ satisfies the KMS condition with respect to the boost flow at inverse temperature $\beta=2\pi c/a$ in the acceleration normalization, equivalently $\beta=2\pi/a_\omega$ with $a_\omega=a/c$ the frequency-normalized acceleration; the temperature is $T=\frac{a}{2\pi}$. The KMS condition is the parent's boundary relation $F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t')$ with the strip $0<\mathrm{Im}\,t'<\beta$.
+The sibling article's result, in the notation of this series, is this. The Minkowski vacuum restricted to the right Rindler wedge $R=\{x>|r'_{t}|\}$ satisfies the KMS condition with respect to the boost flow at inverse temperature $\beta=2\pi/a$ in the acceleration normalization, equivalently $\beta=2\pi/a_\omega$ with $a_\omega=a$ the frequency-normalized acceleration; the temperature is $T=\frac{a}{2\pi}$. The KMS condition is the parent's boundary relation $F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t')$ with the strip $0<\mathrm{Im}\,t'<\beta$.
 
 The Hawking statement is the same condition, stated on the same kind of flow. For the vacuum of a collapsing background — the **Unruh vacuum**, empty on past null infinity, or the **Hartle–Hawking vacuum**, regular on the horizon and thermal on both sides — restricted to the exterior region, the KMS condition holds with respect to the horizon-generating Killing flow $\partial/\partial r'_t$ at
 
@@ -190,7 +190,7 @@ $$
 
 The flow is the boost near the horizon established by the preceding subsection; the state is the vacuum of the imported quantization; the only differences from the Rindler case are the global metric and the value of the surface gravity. This is the precise sense in which **the Unruh effect and Hawking radiation are the same KMS statement seen in different coordinates**: Rindler coordinates cover the wedge and make the boost flow manifest; Schwarzschild coordinates cover the exterior and make $\partial/\partial r'_t$ manifest; in both, the state is KMS at inverse temperature $\beta=2\pi/\kappa$, with $\kappa$ the acceleration-normalized surface gravity.
 
-The identification can also be read locally, and this is the form that uses the divergence of $a(r)$ correctly. A static observer at radius $r$ has proper acceleration $a(r)=c^2\frac{df}{dr}/(2\sqrt f)$, which equals $\kappa/\sqrt{f(r)}$ at $r=r_s$ and is smaller elsewhere by the factor $(r_s/r)^2$. By the Unruh effect *as applied in the observer's local inertial frame*, the local temperature it registers is
+The identification can also be read locally, and this is the form that uses the divergence of $a(r)$ correctly. A static observer at radius $r$ has proper acceleration $a(r)=\frac{df}{dr}/(2\sqrt f)$, which equals $\kappa/\sqrt{f(r)}$ at $r=r_s$ and is smaller elsewhere by the factor $(r_s/r)^2$. By the Unruh effect *as applied in the observer's local inertial frame*, the local temperature it registers is
 
 $$
 T_{\mathrm{loc}}(r) =\frac{a\,r}{2\pi} \;\xrightarrow[r\to  r_s]{}\;\frac{\kappa}{2\pi\sqrt{f(r)}},
@@ -323,7 +323,7 @@ $$
 
 $$
 
-The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t/c$ for a length and $\omega r'_t$ for a time, so the angle is real.
+The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t$, so the angle is real.
 
 The two branches of the continuation differ by the factor $\exp(2\pi\omega/\kappa)$, and the combination that is positive-frequency with respect to Kruskal time — the one that defines the vacuum — has its negative-frequency component suppressed relative to its positive-frequency component by
 
@@ -415,9 +415,9 @@ $$
 T_{\mathrm H}=\frac{\kappa}{2\pi}
 =\frac{\kappa_\omega}{2\pi},
 \qquad
-\kappa=\frac{c^2 \frac{df}{dr}(r_s)}{2}=\frac{c^4}{4GM},
+\kappa=\frac{\frac{df}{dr}(r_s)}{2}=\frac{1}{4GM},
 \qquad
-\kappa_\omega=\frac{\kappa}{c}=\frac{c\,\frac{df}{dr}(r_s)}{2}=\frac{c^3}{4GM},
+\kappa_\omega=\kappa=\frac{\frac{df}{dr}(r_s)}{2}=\frac{1}{4GM},
 $$
 
 and for Schwarzschild
@@ -431,22 +431,22 @@ $$
 The temperature can be obtained a second time without computing the surface gravity from the proper acceleration, by asking when the Euclidean continuation of the metric is regular at the horizon. Continue $r'_t\to-ir'_t$, so that $d\tau=dr'_t$ is real and the line element becomes
 
 $$
-ds^2_{\mathrm E}=f c^2\,d\tau^2+f^{-1}dr^2+r^2 d\Omega^2 .
+ds^2_{\mathrm E}=f \,d\tau^2+f^{-1}dr^2+r^2 d\Omega^2 .
 $$
 
 Near the horizon, with $\rho$ the proper distance and $f=\rho^2/(4r_s^2)$ from the near-horizon expansion,
 
 $$
-ds^2_{\mathrm E}\to d\rho^2+\rho^2\,d\!\left(\frac{c\,\tau}{2r_s}\right)^2+\ldots
+ds^2_{\mathrm E}\to d\rho^2+\rho^2\,d\!\left(\frac{\tau}{2r_s}\right)^2+\ldots
 $$
 
-The $(\rho,\tau)$ part is the metric of a plane in polar coordinates — free of a conical singularity — precisely when the angular variable $c\tau/(2r_s)$ has period $2\pi$, that is when
+The $(\rho,\tau)$ part is the metric of a plane in polar coordinates — free of a conical singularity — precisely when the angular variable $\tau/(2r_s)$ has period $2\pi$, that is when
 
 $$
-\tau\sim\tau+\frac{4\pi r_s}{c}=\frac{8\pi GM}{c^3}=\frac{2\pi}{\kappa_\omega}=\frac{2\pi}{\kappa},
+\tau\sim\tau+4\pi r_s=8\pi GM=\frac{2\pi}{\kappa_\omega}=\frac{2\pi}{\kappa},
 $$
 
-and then the Euclidean section is a smooth manifold with a compact imaginary-time direction of circumference $\beta=8\pi GM/c^3$. The corresponding temperature is
+and then the Euclidean section is a smooth manifold with a compact imaginary-time direction of circumference $\beta=8\pi GM$. The corresponding temperature is
 
 $$
 T=\frac{1}{\beta}=\frac{1}{8\pi G M},
@@ -454,7 +454,7 @@ $$
 
 in agreement with the surface-gravity route. The two computations are independent: one differentiates the metric function on the horizon, the other asks for the periodicity of the Euclidean section; that they agree is a check on the whole construction and not a restatement.
 
-This is also the point where the framework's intrinsic imaginary time does real work. The circumference $\beta$ is a period along the **imaginary time direction of $\mathbb{B}_{\Phi}$**, the direction of the $i r'_t$ coefficient; the parent's KMS strip has width $\beta=\frac{1}{T}$, and the Euclidean regularity condition fixes that width from the metric alone. The framework does not produce the periodicity, but it is the sector in which the periodicity is expressed as a geometric property of the material coordinate rather than as an analytic continuation introduced by hand. This was checked on the explicit near-horizon expansion: $f=\rho^2/(4r_s^2)$ and the coefficient $c\tau/(2r_s)$ reproduce $\beta=8\pi GM=2\pi/\kappa$ exactly.
+This is also the point where the framework's intrinsic imaginary time does real work. The circumference $\beta$ is a period along the **imaginary time direction of $\mathbb{B}_{\Phi}$**, the direction of the $i r'_t$ coefficient; the parent's KMS strip has width $\beta=\frac{1}{T}$, and the Euclidean regularity condition fixes that width from the metric alone. The framework does not produce the periodicity, but it is the sector in which the periodicity is expressed as a geometric property of the material coordinate rather than as an analytic continuation introduced by hand. This was checked on the explicit near-horizon expansion: $f=\rho^2/(4r_s^2)$ and the coefficient $\tau/(2r_s)$ reproduce $\beta=8\pi GM=2\pi/\kappa$ exactly.
 
 ### Independent Check: the Mass Scaling
 
@@ -468,7 +468,7 @@ T_{\mathrm H}(2M_\odot)\approx 8.701\times10^{-41},
 \frac{T_{\mathrm H}(M_\odot)}{T_{\mathrm H}(2M_\odot)}=2.000,
 $$
 
-and for a primordial hole of mass $1.833\times10^{19}$, $T_{\mathrm H}\approx 3.463\times10^{-22}$. The $M^{-1}$ scaling is a consistency check on the surface gravity: it uses only $r_s\propto M$ and $\kappa=c^2 \frac{df}{dr}(r_s)/2\propto 1/r_s\propto 1/M$. The same scaling has a **physical interpretation** that is worth stating but is **not** used as evidence here: the lighter the hole, the hotter it is, and the temperature of an astrophysical hole is far below the cosmic microwave background temperature, which is why the effect is invisible for stellar-mass and heavier black holes.
+and for a primordial hole of mass $1.833\times10^{19}$, $T_{\mathrm H}\approx 3.463\times10^{-22}$. The $M^{-1}$ scaling is a consistency check on the surface gravity: it uses only $r_s\propto M$ and $\kappa=\frac{df}{dr}(r_s)/2\propto 1/r_s\propto 1/M$. The same scaling has a **physical interpretation** that is worth stating but is **not** used as evidence here: the lighter the hole, the hotter it is, and the temperature of an astrophysical hole is far below the cosmic microwave background temperature, which is why the effect is invisible for stellar-mass and heavier black holes.
 
 ### Observational Status
 
@@ -529,9 +529,9 @@ The framework reproduces $T_{\mathrm H}$ and supplies no correction to it. There
 
 A black hole formed by collapse radiates thermally at the Hawking temperature $T=\frac{\kappa}{2\pi}$, where $\kappa$ is the surface gravity of the horizon; for Schwarzschild, $\kappa=\frac{df}{dr}(r_s)/2=1/(4GM)$ and $T=\frac{1}{8\pi G M}$, inversely proportional to the mass.
 
-The Unruh effect and Hawking radiation are the **same KMS statement seen in different coordinates**, not analogous phenomena. The Minkowski vacuum restricted to a Rindler wedge is KMS with respect to the boost flow at inverse temperature $2\pi c/a$; the vacuum of a collapsing background restricted to the exterior of a horizon is KMS with respect to the horizon-generating Killing flow at inverse temperature $2\pi c/\kappa$. The near-horizon region of a non-extremal horizon is a Rindler wedge with acceleration equal to the surface gravity, so Hawking radiation is the Unruh effect at the horizon's surface gravity, redshifted to infinity.
+The Unruh effect and Hawking radiation are the **same KMS statement seen in different coordinates**, not analogous phenomena. The Minkowski vacuum restricted to a Rindler wedge is KMS with respect to the boost flow at inverse temperature $2\pi/a$; the vacuum of a collapsing background restricted to the exterior of a horizon is KMS with respect to the horizon-generating Killing flow at inverse temperature $2\pi/\kappa$. The near-horizon region of a non-extremal horizon is a Rindler wedge with acceleration equal to the surface gravity, so Hawking radiation is the Unruh effect at the horizon's surface gravity, redshifted to infinity.
 
-The trap of confusing the proper acceleration with the surface gravity is stated and avoided: the static observer's proper acceleration $a(r)=c^2\frac{df}{dr}/(2\sqrt f)$ diverges at the horizon, while the redshifted product $a(r)\sqrt f=c^2\frac{df}{dr}/2=GM/r^2$ is finite and equals $\kappa$ at the horizon. The local Unruh temperature diverges; the redshift cancels it; the surface gravity is what remains.
+The trap of confusing the proper acceleration with the surface gravity is stated and avoided: the static observer's proper acceleration $a(r)=\frac{df}{dr}/(2\sqrt f)$ diverges at the horizon, while the redshifted product $a(r)\sqrt f=\frac{df}{dr}/2=GM/r^2$ is finite and equals $\kappa$ at the horizon. The local Unruh temperature diverges; the redshift cancels it; the surface gravity is what remains.
 
 The trap of asserting the thermal spectrum is avoided by deriving it. The in and out modes are related by a Bogoliubov transformation; the negative-frequency coefficient $\beta_{ji}$ gives the particle number $\sum_i|\beta_{ji}|^2$; the horizon's branch point at $U=0$ produces the logarithmic phase $\exp(-i\theta_{\mathrm{pwt}})=(-U)^{i\omega/\kappa}$ and the exponential ratio $|\beta/\alpha|=\exp(-\pi\omega/\kappa)$; the in-vacuum is a two-mode squeezed state with that squeeze parameter; and the resulting geometric sums are exactly the Bose–Einstein and Fermi–Dirac distributions at temperature $\frac{\kappa}{2\pi}$. The temperature is checked independently against the Euclidean period $\beta=8\pi GM=2\pi/\kappa$ and against the $M^{-1}$ scaling.
 
@@ -551,10 +551,10 @@ The biquaternion framework supplies the algebraic home for the effect — the ma
 | $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}$ | Biquaternion norm, $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Pairing formula |
 | $M$ | Black-hole mass |
-| $r_s=2GM/c^2$ | Schwarzschild radius |
+| $r_s=2GM$ | Schwarzschild radius |
 | $f=1-r_s/r$ | Metric function |
 | $\zeta=\partial/\partial r'_t$ | Horizon-generating Killing field |
-| $a(r)=c^2\frac{df}{dr}/(2\sqrt f)$ ($=\kappa/\sqrt f$ at $r=r_s$) | Static observer's proper acceleration (diverges at $r_s$) |
+| $a(r)=\frac{df}{dr}/(2\sqrt f)$ ($=\kappa/\sqrt f$ at $r=r_s$) | Static observer's proper acceleration (diverges at $r_s$) |
 | $\kappa=\frac{df}{dr}(r_s)/2=1/(4GM)$ | Surface gravity, acceleration normalization |
 | $\kappa_\omega=\kappa=1/(4GM)$ | Surface gravity, frequency normalization |
 | $T_{\mathrm H}=\frac{\kappa}{2\pi}$ | Hawking temperature |

@@ -78,7 +78,7 @@ The eight real units, and nothing else, generate every row below. **The class of
 | object | class | layer | quaternion? | source |
 | --- | --- | --- | --- | --- |
 | $\tilde R_{\Phi}=ir'_te_t+\vec r_{\Phi}$ | anti-Hermitian | $1$ | part: position is a quaternion, $ir'_t$ is not | four-vectors |
-| $\tilde P_{\Phi}=i\frac{E}{c}e_t+\vec p$ | anti-Hermitian | $1$ | part: momentum is a quaternion, energy is not | four-vectors |
+| $\tilde P_{\Phi}=iE e_t+\vec p$ | anti-Hermitian | $1$ | part: momentum is a quaternion, energy is not | four-vectors |
 | $i\tilde P_{\Phi}$ (its Hermitian representative) | Hermitian | $1$ | no | derived, sense 5 |
 | $\tilde\nabla_{\Phi}=\sum_{\imath}e_{\imath}\frac{\partial}{\partial r_{\imath}}$ | **neither** | $1$ | **yes**, a real quaternion with scalar and vector parts | operator conventions |
 | $\Box_{\Phi}=\Delta_{\Phi}-\frac{\partial^{2}}{\partial{r'_t}^{2}}$ | scalar operator | $0$ | no, not an element | operator conventions |
@@ -86,17 +86,17 @@ The eight real units, and nothing else, generate every row below. **The class of
 
 **The gradient is the row that breaks the binary.** $\tilde\nabla_{\Phi}=\partial_t+\vec\nabla$ is a *real* quaternion — real scalar part plus real vector part — and it is therefore neither Hermitian nor anti-Hermitian. **It is the one named object of the material calculus that is a genuine quaternion and belongs to neither half**, because it is the one that carries a real coefficient on both $e_t$ and $\vec e_{\imath}$; and that is why the corpus never assigns it a sector glyph while it assigns one to $\tilde P_{\Phi}$.
 
-**The spectrum of the four-momentum is the mathematical corpus's anti-Hermitian theorem.** For $\tilde P_{\Phi}$ the characteristic equation gives $\eta_{\pm}=i(E/c\pm\lvert\vec p\rvert)$: **purely imaginary eigenvalues, symmetric about zero**, which is exactly [The Spectral Theorem: the Anti-Hermitian Case](../articles_maths/the-spectral-theorem-the-anti-hermitian-case-and-the-two-imaginary-eigenvalues.html). Under the Hermitian representative the two eigenvalues become $-(E/c)\pm\lvert\vec p\rvert$ and their product is $m^{2}c^{2}$ — **the mass shell is the determinant of the Hermitian representative of the four-momentum**, and it is positive where the norm of $\tilde P_{\Phi}$ is $-m^{2}c^{2}$.
+**The spectrum of the four-momentum is the mathematical corpus's anti-Hermitian theorem.** For $\tilde P_{\Phi}$ the characteristic equation gives $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$: **purely imaginary eigenvalues, symmetric about zero**, which is exactly [The Spectral Theorem: the Anti-Hermitian Case](../articles_maths/the-spectral-theorem-the-anti-hermitian-case-and-the-two-imaginary-eigenvalues.html). Under the Hermitian representative the two eigenvalues become $-(E)\pm\lvert\vec p\rvert$ and their product is $m^{2}$ — **the mass shell is the determinant of the Hermitian representative of the four-momentum**, and it is positive where the norm of $\tilde P_{\Phi}$ is $-m^{2}$.
 
 ### The field strength, and the one object that straddles the split
 
 | object | class | layer | quaternion? | source |
 | --- | --- | --- | --- | --- |
-| $\tilde F=i\vec E-c\vec B$ | **mixed**, $\mathbb{B}_{V}$ | $1$ | no, complex vector | Maxwell; electromagnetism in media |
+| $\tilde F=i\vec E-\vec B$ | **mixed**, $\mathbb{B}_{V}$ | $1$ | no, complex vector | Maxwell; electromagnetism in media |
 | $i\vec E$ | Hermitian | $1$ | no | electromagnetism in media |
-| $-c\vec B=-Z\vec H$ | anti-Hermitian | $1$ | yes, real pure quaternion | electromagnetism in media |
+| $-\vec B=-Z\vec H$ | anti-Hermitian | $1$ | yes, real pure quaternion | electromagnetism in media |
 
-**The electromagnetic field strength is the only named physical object of the algebra that is exactly half in each sector**, and the corpus says so: *"The split into the two sectors is structural and does not depend on the medium: $i\vec E$ lies in $\mathbb{B}_{\Psi}$ and $-c\vec B=-Z\vec H$ lies in $\mathbb{B}_{\Phi}$."* It has no scalar part, so it is a pure vector; it is neither Hermitian nor anti-Hermitian; and its two halves are the two sectors.
+**The electromagnetic field strength is the only named physical object of the algebra that is exactly half in each sector**, and the corpus says so: *"The split into the two sectors is structural and does not depend on the medium: $i\vec E$ lies in $\mathbb{B}_{\Psi}$ and $-\vec B=-Z\vec H$ lies in $\mathbb{B}_{\Phi}$."* It has no scalar part, so it is a pure vector; it is neither Hermitian nor anti-Hermitian; and its two halves are the two sectors.
 
 | object | class | layer | quaternion? | source |
 | --- | --- | --- | --- | --- |
@@ -159,7 +159,7 @@ The eight real units, and nothing else, generate every row below. **The class of
 
 **This is the table that decides the question "is the primordial action written in biquaternions".** The carrier is $\mathbb{B}$, the exponent is central, and the measure is material — but **every Hermitian object inside the density lives at layer two**: $\Xi$ is a $4\times4$, the fifteen connections are $4\times4$, and the non-Abelian $F$ is $4\times4$. The corpus builds the fifteen as $i$ times the fifteen words $W_{\mu\nu}=L(e_{\mu})R(e_{\nu})$, which are *operators on* $\mathbb{B}$ and not elements of it, and $\mathbb{B}$ is eight real dimensional and cannot hold fifteen independent objects.
 
-**The contrast that matters is between the two field strengths.** $\tilde F=i\vec E-c\vec B$ is a layer-one element, mixed, and it straddles the sectors. $F_{a,\imath\jmath}$ is a layer-two Hermitian matrix. **They share a name, a symbol and a physical role, and they are not the same kind of object**; an article that says "the field strength is a Hermitian element of the algebra" is true of the second only in the sense of layer two.
+**The contrast that matters is between the two field strengths.** $\tilde F=i\vec E-\vec B$ is a layer-one element, mixed, and it straddles the sectors. $F_{a,\imath\jmath}$ is a layer-two Hermitian matrix. **They share a name, a symbol and a physical role, and they are not the same kind of object**; an article that says "the field strength is a Hermitian element of the algebra" is true of the second only in the sense of layer two.
 
 **$L(\mathbb{B}_{\Psi})$ is the bridge between the layers, and it is thin.** $L(\tilde Q)^{\dagger}=L(\tilde Q^{*})$ makes $L$ a $\ast$-homomorphism, so a Hermitian element of $\mathbb{B}$ becomes a Hermitian $4\times4$ (verified numerically: residual $0$ on random elements). **The image of the whole informational sector is a four-real-dimensional plane inside the sixteen of $\mathrm{Herm}(4)$** — the algebra's own observables, sitting as a 4-plane in the primordial field's observable space, and the remaining twelve directions are reached by no left multiplication at all.
 
@@ -184,7 +184,7 @@ The eight real units, and nothing else, generate every row below. **The class of
 | adjoints | Hermitian adjoint on a Clifford module, the twisted $J$-representation | $2$ | no | Adjoints on a Clifford Module; Krein–von Neumann Algebras |
 | Hermitian analysis | the conjugate Cauchy–Riemann operator, Hermitian Fueter theory | $1$–$2$ | — | Hermitian Quaternionic Analysis; Hermitian Fueter Theory |
 
-**Two rows of this table are the physics collection's own theorems stated first.** The sphere of Hermitian idempotents is the Bloch sphere, and the anti-Hermitian imaginary spectrum is the four-momentum's $\eta_{\pm}=i(E/c\pm\lvert\vec p\rvert)$. **The physics articles derive both independently and never cite them**, which is the pattern this note is written to record.
+**Two rows of this table are the physics collection's own theorems stated first.** The sphere of Hermitian idempotents is the Bloch sphere, and the anti-Hermitian imaginary spectrum is the four-momentum's $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$. **The physics articles derive both independently and never cite them**, which is the pattern this note is written to record.
 
 **The derivations are the trap of the mathematical collection.** $\mathrm{ad}_v$ is anti-Hermitian *for the Hermitian form* and its indexing element $v$ is anti-Hermitian — two anti-Hermitian objects, one an operator and one an element, in one sentence. **The class of the operator is not the class of its parameter**, and the two are separated only by the word *derivation*.
 
@@ -192,11 +192,11 @@ The eight real units, and nothing else, generate every row below. **The class of
 
 **The three answers, with the population of each.**
 
-**Yes, at layer one — a biquaternion.** $e_t$, $ie_t$, $\vec e_{\imath}$, $i\vec e_{\imath}$; $\tilde R_{\Phi}$ and $\tilde P_{\Phi}$ (anti-Hermitian) with their Hermitian representatives (Hermitian); $\tilde H_{\Psi}$, $\tilde\varrho_{\Psi}$, $\tilde S_{\Psi,k}$, $\alpha=i\vec u$, $i\vec E$, $\tilde\Gamma$ (Hermitian); $-c\vec B$, $\tilde L$, $\vec e_{\imath}$, $\tfrac12e^{\natural}_{\imath}e_{\jmath}$, $-\vec e_{\imath}$ (anti-Hermitian); $\tilde F$ and $G$ (mixed); $\tilde U_{\Psi,\mathrm b}$, $-i\vec e_z$, $G_1$ (Hermitian); $\tilde\nabla_{\Phi}$ (neither). **All of these are elements of $\mathbb{B}$ and are biquaternions. Of them, only $\vec e_{\imath}$, $\tfrac12e^{\natural}_{\imath}e_{\jmath}$, $-c\vec B$, $-\vec e_{\imath}$, $\tilde L$ and $\tilde\nabla_{\Phi}$ are quaternions, and only $\tilde\nabla_{\Phi}$ is a quaternion of neither class.**
+**Yes, at layer one — a biquaternion.** $e_t$, $ie_t$, $\vec e_{\imath}$, $i\vec e_{\imath}$; $\tilde R_{\Phi}$ and $\tilde P_{\Phi}$ (anti-Hermitian) with their Hermitian representatives (Hermitian); $\tilde H_{\Psi}$, $\tilde\varrho_{\Psi}$, $\tilde S_{\Psi,k}$, $\alpha=i\vec u$, $i\vec E$, $\tilde\Gamma$ (Hermitian); $-\vec B$, $\tilde L$, $\vec e_{\imath}$, $\tfrac12e^{\natural}_{\imath}e_{\jmath}$, $-\vec e_{\imath}$ (anti-Hermitian); $\tilde F$ and $G$ (mixed); $\tilde U_{\Psi,\mathrm b}$, $-i\vec e_z$, $G_1$ (Hermitian); $\tilde\nabla_{\Phi}$ (neither). **All of these are elements of $\mathbb{B}$ and are biquaternions. Of them, only $\vec e_{\imath}$, $\tfrac12e^{\natural}_{\imath}e_{\jmath}$, $-\vec B$, $-\vec e_{\imath}$, $\tilde L$ and $\tilde\nabla_{\Phi}$ are quaternions, and only $\tilde\nabla_{\Phi}$ is a quaternion of neither class.**
 
 **Yes, at layer two — a biquaternion of biquaternions.** $\Xi$, the fifteen $t_a$ and $A_{a,\imath}$, $F_{a,\imath\jmath}$, the fifteen words $W_{\mu\nu}$, and the operator $L$ applied to anything. **These are elements of $\mathbb{B}\otimes\mathbb{B}^{\mathrm{opp}}\cong M_4(\mathbb{C})$, and they are not elements of $\mathbb{B}$.** The distinction is not pedantry: $\dim_{\mathbb{R}}\mathbb{B}=8$, the fifteen need fifteen independent directions, and the corpus's own count, $16-1=15$, is taken on the *carrier* of $\mathbb{B}$ and not on $\mathbb{B}$.
 
-**No — not a biquaternion at all.** The forms $H(\cdot,\cdot)$, $\langle\cdot,\cdot\rangle_{*}$, $\langle\cdot\rangle_{\natural}$, the Hilbert–Schmidt form; the operators $L$, $R$, $\mathrm{Hp}$, $\mathrm{ad}_v$, $J=L_{ie_t}$; the tensors $T_{\imath\jmath}$ (rank two) and $L_{\imath\jmath\rho}$ (rank three); the measure $d^{4}r_{\Phi}$; the scalars $S$, $\mathcal{S}$, $c$, $h$, $\mu_{\Xi}$, $\lambda_{a}$; and the metric $\delta_{\imath\jmath}$ and the weight $\varepsilon_{\imath}$. **A form pairs two elements and is not one; an operator acts on an element and is not one; a tensor of rank $r\ge2$ has the wrong dimension; a scalar is a coefficient.**
+**No — not a biquaternion at all.** The forms $H(\cdot,\cdot)$, $\langle\cdot,\cdot\rangle_{*}$, $\langle\cdot\rangle_{\natural}$, the Hilbert–Schmidt form; the operators $L$, $R$, $\mathrm{Hp}$, $\mathrm{ad}_v$, $J=L_{ie_t}$; the tensors $T_{\imath\jmath}$ (rank two) and $L_{\imath\jmath\rho}$ (rank three); the measure $d^{4}r_{\Phi}$; the scalars $S$, $\mathcal{S}$, $h$, $\mu_{\Xi}$, $\lambda_{a}$; and the metric $\delta_{\imath\jmath}$ and the weight $\varepsilon_{\imath}$. **A form pairs two elements and is not one; an operator acts on an element and is not one; a tensor of rank $r\ge2$ has the wrong dimension; a scalar is a coefficient.**
 
 **The single test, applied to all of them.** *Is the object a $2\times2$ complex matrix with a definite class under the conjugate transpose?* If yes it is a biquaternion and the corpus's sector is the class. If it is a $4\times4$ it is layer two. If it is a map or a number it is neither. **No object in the corpus needs a fourth answer.**
 
@@ -229,7 +229,7 @@ The eight real units, and nothing else, generate every row below. **The class of
 | $\mathbb{B}_{\Phi}\cong i\,\mathrm{Herm}(2)$ | the anti-Hermitian sector, $i\mathbb{R}e_t\oplus\mathbb{R}^{3}$ |
 | $i\vec e_{\imath}$ | Hermitian, spectrum $\pm1$: the spin, the boost generator in the state's bracket, $i$ times a quaternion |
 | $\tfrac12e^{\natural}_{\imath}e_{\jmath}$ | anti-Hermitian, a real bivector: the $\mathfrak{so}(1,3)$ generator, a genuine quaternion |
-| $\tilde F=i\vec E-c\vec B$ | the Abelian field strength, layer one, mixed: $i\vec E\in\mathbb{B}_{\Psi}$, $-c\vec B\in\mathbb{B}_{\Phi}$ |
+| $\tilde F=i\vec E-\vec B$ | the Abelian field strength, layer one, mixed: $i\vec E\in\mathbb{B}_{\Psi}$, $-\vec B\in\mathbb{B}_{\Phi}$ |
 | $F_{a,\imath\jmath}$ | the non-Abelian field strength, layer two, Hermitian $4\times4$ |
 | $L(\tilde Q)$ | left multiplication, a $4\times4$ operator; $L(\tilde Q)^{\dagger}=L(\tilde Q^{*})$ |
 | layer $1$ / layer $2$ / $0$ | element of $\mathbb{B}$ / element of $\mathbb{B}\otimes\mathbb{B}^{\mathrm{opp}}\cong M_4(\mathbb{C})$ / neither |
