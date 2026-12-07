@@ -12,12 +12,14 @@ $$
 
 ## The Corner in Brief
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | item | answer |
 |---|---|
 | corner | 6, the strong-coupling corner |
 | coordinate | $1/\alpha_s\to0$, i.e. $p/\Lambda\to0$ |
 | term exploited | the coupling's running |
-| number printed | $b_0=9$; $\Lambda_3=142$ MeV; $2.64$ against $2.61$ |
+| number printed | $b_0=9$; $\Lambda_3=4.6400\times10^{-21}$; $2.64$ against $2.61$ |
 | refused | $\Lambda$ as a ninth parameter, two corners, the SM's accounting |
 
 ## The Load-Bearing Ideas
@@ -29,7 +31,7 @@ A dimensionless coupling and a dimensionful scale are traded. The eight paramete
 $\alpha_s(p)=2\pi/(b_0\ln(p/\Lambda))$: small coupling at $p$ means $p$ far above $\Lambda$, and $1/\alpha_s\to0$ means $\Lambda\to p$ from below.
 
 ### 3. The checks
-At $2$ GeV: $\ln(2/0.142)=2.64$ against $2\pi/(9\times0.2672)=2.61$, one per cent. At $M_Z$: $6.95$ against $5.92$, the two-loop gap.
+At $6.5353\times10^{-20}$: $\ln(6.5353\times10^{-20}/4.6400\times10^{-21})=2.64$ against $2\pi/(9\times0.2672)=2.61$, one per cent. At $M_Z$: $6.95$ against $5.92$, the two-loop gap.
 
 ### 4. What the identification buys
 One corner, one expansion parameter, and a statement about the parameter count that a Higgs sector cannot make.
@@ -50,7 +52,7 @@ $\Lambda$ as a ninth parameter, two independent corners, and a cut that is count
 
 1. The corner's two coordinates are one: coupling below one, momentum below $\Lambda$.
 2. The running's solution relates them through $\ln(p/\Lambda)$.
-3. At $2$ GeV the relation holds to one per cent.
+3. At $6.5353\times10^{-20}$ the relation holds to one per cent.
 4. $\Lambda$ is a rewritten parameter and not a ninth one.
 5. The corner refuses the extra parameter, two corners, and the SM's accounting.
 
