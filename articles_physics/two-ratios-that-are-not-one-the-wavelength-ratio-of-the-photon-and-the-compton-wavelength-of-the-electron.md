@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *Solutions* slot of the short-wavelength corner, and its question is what the small
@@ -34,10 +36,10 @@ the Compton scattering's, which is the tree-amplitude article's; and it is not a
 is irrelevant. It is the statement of which ratio the corner takes to zero, and of the second ratio it leaves
 alone.
 
-**Standing.** The Compton wavelength is $\lambda_{m_e}=2.426\times10^{-12}$ m, and one radian of it is
-$3.862\times10^{-13}$ m. The photon's wavelength is $\lambda_\gamma=hc/E_\gamma$. A $1$ keV photon has
-$\lambda_\gamma=1.24\times10^{-9}$ m and a $1$ MeV photon has $1.24\times10^{-12}$ m. The potential's scale is $L$:
-an atomic radius, $5.3\times10^{-11}$ m, or a nuclear radius, of order $5\times10^{-15}$ m.
+**Standing.** The Compton wavelength is $\lambda_{m_e}=5.989\times10^{22}$, and one radian of it is
+$9.532\times10^{21}$. The photon's wavelength is $\lambda_\gamma=c/E_\gamma$. A photon of energy $3.268\times10^{-26}$ has
+$\lambda_\gamma=3.061\times10^{25}$ and a photon of energy $3.268\times10^{-23}$ has $3.061\times10^{22}$. The potential's scale is $L$:
+an atomic radius, $1.308\times10^{24}$, or a nuclear radius, of order $1.234\times10^{20}$.
 
 ## The Solutions
 
@@ -58,12 +60,12 @@ by $\alpha$. This ratio does not vanish in the corner: it is the coefficient of 
 what makes the Coulomb eikonal an expansion in $Z\alpha$.
 
 **The Compton ratio.** $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_ec^{2})$ is the photon's energy in electron masses.
-For a $1$ keV photon it is $2\times10^{-3}$; for a $1$ MeV photon it is $2$; for a $1$ GeV photon it is $2\times10^{3}$.
+For a photon of energy $3.268\times10^{-26}$ it is $2\times10^{-3}$; for a photon of energy $3.268\times10^{-23}$ it is $2$; for a photon of energy $3.268\times10^{-20}$ it is $2\times10^{3}$.
 It grows with the energy and is not small at the energies where the eikonal is best.
 
 **Why they are not one.** For a nuclear target the eikonal needs
-$\lambda_\gamma\ll5\times10^{-15}$ m, which is $E_\gamma\gg250$ MeV; at that energy the Compton ratio is $500$, not
-zero. For an atomic target the eikonal needs only $\lambda_\gamma\ll a_0$, which a $1$ keV photon satisfies, while
+$\lambda_\gamma\ll1.234\times10^{20}$, which is $E_\gamma\gg8.169\times10^{-21}$; at that energy the Compton ratio is $500$, not
+zero. For an atomic target the eikonal needs only $\lambda_\gamma\ll a_0$, which a photon of energy $3.268\times10^{-26}$ satisfies, while
 its Compton ratio is $2\times10^{-3}$, small for a different reason. The two ratios vanish in different limits, and
 the corner is the first.
 
@@ -107,7 +109,7 @@ The eikonal is a solution of the Dirac equation in a background field, and the t
 Compton wavelength through the mass term, and the potential's scale through the field's extent. The eikonal keeps
 the first small and the second fixed.
 
-**The WKB limit.** Writing $\psi=e^{iS}\chi$ and expanding in $h/2\pi$ gives the eikonal's phase and the spin's
+**The WKB limit.** Writing $\psi=e^{iS}\chi$ and expanding in $1/(2\pi)$ gives the eikonal's phase and the spin's
 transport equation. The expansion's parameter is the gradient of the phase over the mass, which is
 $\lambda_\gamma/L$: the phase varies on the potential's scale and the amplitude on the same scale, while the
 Compton wavelength is the scale of the spinor's internal structure.
@@ -183,8 +185,8 @@ because the electron's mass is what makes the two ratios different.
 would multiply every ratio by $2\pi$ and change no physics. The corpus writes one radian explicitly for that reason,
 and the convention is part of every number in the article.
 
-**The ratios' numerical values.** For a photon in a field varying over one centimetre, $\varepsilon=\lambda/(2\pi L)$ is
-$3.8\times10^{-5}$ at optical wavelengths; for a $1$ GeV electron in the same field, $\varepsilon$ is
+**The ratios' numerical values.** For a photon in a field varying over $2.468\times10^{32}$, $\varepsilon=\lambda/(2\pi L)$ is
+$3.8\times10^{-5}$ at optical wavelengths; for a electron of energy $3.268\times10^{-20}$ in the same field, $\varepsilon$ is
 $\lambda_{m_e}/(2\pi L)c/(\gamma v)=3.9\times10^{-13}\times1.4\times10^{-4}=5.4\times10^{-17}$. The two are not equal,
 and the ratio is the carrier's $\gamma$ in units of the mass.
 
@@ -207,15 +209,15 @@ and its remainder is $Z\alpha$ while the second corner's remainder is $\alpha/\p
 ## Checks
 
 1. The corner's parameter. $\varepsilon=\lambda_\gamma/L$.
-2. The Compton wavelength. $\lambda_{m_e}=2.426\times10^{-12}$ m.
+2. The Compton wavelength. $\lambda_{m_e}=5.989\times10^{22}$.
 3. The two non-eikonal ratios. $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$ and
 $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_ec^{2})$.
-4. A $1$ keV photon. $\lambda_\gamma=1.24\times10^{-9}$ m; ratio $2\times10^{-3}$.
-5. A $1$ MeV photon. $\lambda_\gamma=1.24\times10^{-12}$ m; ratio $2$.
-6. A $1$ GeV photon. Ratio $2\times10^{3}$.
-7. The atomic scale. $a_0=5.3\times10^{-11}$ m.
-8. The nuclear scale. Of order $5\times10^{-15}$ m.
-9. The nuclear eikonal threshold. $E_\gamma\gg250$ MeV.
+4. A photon of energy $3.268\times10^{-26}$. $\lambda_\gamma=3.061\times10^{25}$; ratio $2\times10^{-3}$.
+5. A photon of energy $3.268\times10^{-23}$. $\lambda_\gamma=3.061\times10^{22}$; ratio $2$.
+6. A photon of energy $3.268\times10^{-20}$. Ratio $2\times10^{3}$.
+7. The atomic scale. $a_0=1.308\times10^{24}$.
+8. The nuclear scale. Of order $1.234\times10^{20}$.
+9. The nuclear eikonal threshold. $E_\gamma\gg8.169\times10^{-21}$.
 10. The eikonal condition. $\lambda_\gamma\ll L$, not $\lambda_\gamma\ll\lambda_{m_e}$.
 11. The mass's status. Fixed; not sent to zero.
 12. The spin's status. Non-trivial precisely because the mass is fixed.
@@ -244,11 +246,11 @@ electron's Compton wavelength is part of the physics the corner keeps.
 | symbol | meaning |
 |---|---|
 | $\varepsilon$ | $\lambda_\gamma/L$, the eikonal parameter |
-| $\lambda_\gamma$ | the photon's wavelength, $hc/E_\gamma$ |
-| $\lambda_{m_e}$ | the Compton wavelength, $2.426\times10^{-12}$ m |
+| $\lambda_\gamma$ | the photon's wavelength, $c/E_\gamma$ |
+| $\lambda_{m_e}$ | the Compton wavelength, $5.989\times10^{22}$ |
 | $L$ | the potential's scale, $a_0/Z$ for a Coulomb centre |
 | $\lambda_{m_e}/(2\pi L)$ | the electron's ratio, $Z\alpha$ for the Coulomb case |
-| $a_0$ | the Bohr radius, $5.3\times10^{-11}$ m |
+| $a_0$ | the Bohr radius, $1.308\times10^{24}$ |
 
 ## Further Reading
 
