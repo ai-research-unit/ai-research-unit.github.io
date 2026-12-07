@@ -57,7 +57,7 @@ $$
 w_{\mathrm{fl}}+p_{\mathrm{th}}=Ts_{\mathrm{ent}}+\mu_{\mathrm{chm}}n_{\mathrm{num}},\qquad dp_{\mathrm{th}}=s_{\mathrm{ent}}dT+n_{\mathrm{num}}d\mu_{\mathrm{chm}},
 $$
 
-Euler and Gibbs–Duhem, both local, every symbol carrying a suppressed $x$. Since $\beta=A/T$ with $A=\frac{h}{2\pi k_B}$ constant and $dT=-(T/\beta)d\beta$,
+Euler and Gibbs–Duhem, both local, every symbol carrying a suppressed $x$. Since $\beta=A/T$ with $A=\frac{1}{2\pi k_B}$ constant and $dT=-(T/\beta)d\beta$,
 
 $$
 \frac{\partial p_{\mathrm{th}}}{\partial\beta}=-\frac{\beta}{T}s_{\mathrm{ent}}\quad(\text{fixed }\mu_{\mathrm{chm}}),\qquad\text{i.e.}\quad s_{\mathrm{ent}}=-\frac{\beta}{T}\frac{\partial p_{\mathrm{th}}}{\partial\beta}.
@@ -78,7 +78,7 @@ one object read four ways — the mixed derivatives of $f$ commute, so the respo
 ### 6. What the quantum part does to all three, and the numbers
 
 $$
-p_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}=-\frac{hc}{16\pi^{2}\nu_m}\Box_\Phi\rho_{\mathrm{num}}+\frac{hc}{32\pi^{2}\nu_m}\frac{\partial_{\imath}\rho_{\mathrm{num}}\,\partial_{\imath}\rho_{\mathrm{num}}}{\rho_{\mathrm{num}}}
+p_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}=-\frac{1}{16\pi^{2}\nu_m}\Box_\Phi\rho_{\mathrm{num}}+\frac{1}{32\pi^{2}\nu_m}\frac{\partial_{\imath}\rho_{\mathrm{num}}\,\partial_{\imath}\rho_{\mathrm{num}}}{\rho_{\mathrm{num}}}
 $$
 
 ($Q_{\mathrm{qnt}}$ the quantum potential with its minus sign, $\Box_\Phi$ the spatial Laplacian). The pressure at an event depends on the second derivative of the density there; a second derivative is a property of the neighbourhood, so $p_{\mathrm{qnt}}$ is not a function of the local data in the sense of requirement 1 — it is a functional of the density field's germ at the event. So determinacy is replaced by determinacy *to a stated gradient order*; consistency is kept for the thermal part and abandoned for the quantum part — precisely why the corpus keeps the two labels apart; integrability is kept for the thermal part, and the quantum part is derived from the field rather than from a potential, so it does not need one. The honest statement: the effective pressure is local to order $\frac{1}{4\pi^{2}}$ and not exactly, and a reader who wants an exactly local equation of state must drop the quantum part and with it every effect the framework adds. The failure is the framework's content and not its defect: a strictly local equation of state is a classical statement, and a quantum fluid is not classical — the contribution is to say exactly which requirement fails, at which order, and why.

@@ -20,17 +20,17 @@ number; see the seventeenth-session block for the switch and its cost.
 |---|---|
 | files in scope | 2226 — 2088 in the physics pairs, 138 internal (the brief's 137 plus one page added since) |
 | physics pairs | 1044 |
-| pairs clean | 808 — of the 236 that fail, 44 fail on markup alone and 2 on the sentence alone |
-| pairs failing | 236 — **190 on a shape** (52 on a unit shape alone, 99 on a unit shape and the constant of action, 39 on the constant of action alone), **44 on markup alone**, 2 on the sentence alone. Counted **any-side**: 173 fail on both files |
+| pairs clean | 809 — of the 235 that fail, 44 fail on markup alone and 2 on the sentence alone |
+| pairs failing | 235 — **189 on a shape** (52 on a unit shape alone, 99 on a unit shape and the constant of action, 38 on the constant of action alone), **44 on markup alone**, 2 on the sentence alone. Counted **any-side**: 173 fail on both files |
 | internal files clean | 89 |
 | internal files failing | 49 — 18 on a unit shape alone, 15 on a unit shape and the constant of action, 15 on the constant of action alone, 1 on the sentence alone |
-| files failing | 458 — 409 physics, 49 internal. Decomposed by cause: **404 on a unit shape**, **53 on markup**, **7 on the sentence alone**; six files carry both a unit shape and markup |
-| the constant of action, files / occurrences | 248 $\hbar$ + 182 $h$ / 1 655 + 1 600 |
+| files failing | 457 — 408 physics, 49 internal. Decomposed by cause: **403 on a unit shape**, **53 on markup**, **7 on the sentence alone**; six files carry both a unit shape and markup |
+| the constant of action, files / occurrences | 247 $\hbar$ + 182 $h$ / 1 654 + 1 598 |
 | files carrying the sentence | 223 |
 
 **Reading the table.** A *pair* fails if either file does; a *file* fails if it has a hard shape or a missing sentence;
-a *class* is a pair, and the three classes sum to the 190: 52 + 99 + 39 — plus 44 pairs that fail on markup alone and
-two on the sentence alone, which is 236. The class split is computed on the **union**
+a *class* is a pair, and the three classes sum to the 189: 52 + 99 + 38 — plus 44 pairs that fail on markup alone and
+two on the sentence alone, which is 235. The class split is computed on the **union**
 of both files' hard shapes, which is why clearing one side of a pair does not move the class — the pair is the unit,
 the file is the work. **Markup is a file's shape, not a pair's class**: a `$` written in the wrong place is the same
 defect whether or not the page still carries a constant, so it is counted once per file and never inside the three
@@ -417,20 +417,20 @@ on nothing else, in both files. The rule now refuses `h\nu` followed by another 
 to either page — one more pair the instrument has closed with no line written, which is why each false positive is
 read and named rather than tolerated.
 
-**Measured after the twenty-fifth session** (four render repairs, six pairs closed, one instrument check added). The
+**Measured after the twenty-fifth session** (four render repairs, seven pairs closed, one instrument check added). The
 session was asked to correct the defects, continue the pass and say what remains, and it did them in that order; the
 second changed the failing count more than the first.
 
 | | at the start of the session | now |
 |---|---|---|
-| failing files | 423 — 374 physics, 49 internal | **458 — 409 physics, 49 internal** |
+| failing files | 423 — 374 physics, 49 internal | **457 — 408 physics, 49 internal** |
 | failing files by cause | 416 unit, 0 markup, 7 sentence | **404 unit, 53 markup, 7 sentence** — six carry both |
-| failing pairs (any-side / both-side) | 198 / 176 | **236 / 173** |
-| pairs failing on a shape (A / B / C) | 52 / 101 / 43 | **52 / 99 / 39** |
-| their sites | 1 581 / 2 520 / 988 | **1 581 / 2 507 / 945** |
-| pairs clean | 846 | **808** — all 38 that left the clean count left it on markup |
-| $\hbar$ occurrences / files | 1 687 / 258 | **1 655 / 248** |
-| $h$ occurrences / files | 1 627 / 191 | **1 600 / 182** |
+| failing pairs (any-side / both-side) | 198 / 176 | **235 / 173** |
+| pairs failing on a shape (A / B / C) | 52 / 101 / 43 | **52 / 99 / 38** |
+| their sites | 1 581 / 2 520 / 988 | **1 581 / 2 507 / 943** |
+| pairs clean | 846 | **809** — all 37 that left the clean count left it on markup |
+| $\hbar$ occurrences / files | 1 687 / 258 | **1 654 / 247** |
+| $h$ occurrences / files | 1 627 / 191 | **1 598 / 182** |
 | sentences | 223 | 223 |
 | render failures | 4 files | **0 files, 2 226 checked** |
 
@@ -455,14 +455,16 @@ markup-only. The unit queue is not larger — it is smaller by the six pairs bel
 markup, 7 on the sentence alone, and six carry both. **Two instruments, and neither sees the other's half**: this check
 cannot see the glued command or the lost brace, and KaTeX cannot see a parity break that still parses as prose.
 
-**Six pairs closed, all by substitution with both instruments returning zero on the candidate text.** Five were class C
+**Seven pairs closed, all by substitution with both instruments returning zero on the candidate text.** Six were class C
 and one was B: `addition-of-angular-momenta-and-clebsch-gordan-coefficients…` ($h^{2}/8\pi^{2}\to1/8\pi^{2}$ and
 $3h^{2}/16\pi^{2}\to3/16\pi^{2}$ — the $\hbar^{2}$ of the Casimir, twelve sites), `spin-conservation-and-the-frenkel-condition`
 ($h/4\pi\to1/4\pi$, the spin vector's $\hbar/2$, and $\frac{h}{2\pi\,2}$ in the prose that quotes it),
 `the-klein-gordon-propagator-and-its-greens-functions…` ($p\cdot x/h\to2\pi\,p\cdot x$ and $h/2\pi\to1/2\pi$),
 `why-biquaternions` ($\frac{h}{2\pi}c\to\frac{1}{2\pi}c$ and $\frac{2\pi}{hc}\to2\pi$),
 `the-chain-of-the-traceless-yukawa-case` ($i/\hbar\to2\pi i$), `the-length-that-exists-only-because-of-the-loop`
-($\hbar/2\pi mc\to1/4\pi^{2}mc$). The last four were written earlier in the session; the table below records them.
+($\hbar/2\pi mc\to1/4\pi^{2}mc$), and `the-local-thermal-state-of-a-fluid` (three sites: $h/(2\pi k_B)\to1/(2\pi k_B)$
+and $h\,c\to1$ twice, in the quantum pressure). The last four were written earlier in the session; the table records
+them all.
 
 | pair | sites | conversions |
 |---|---|---|
@@ -471,6 +473,7 @@ $3h^{2}/16\pi^{2}\to3/16\pi^{2}$ — the $\hbar^{2}$ of the Casimir, twelve site
 | `the-chain-of-the-traceless-yukawa-case` | 10 | $\frac{i}{\hbar}\to2\pi i$; $i\hbar\to\frac{i}{2\pi}$; $-\frac{i\hbar}{2}\to-\frac{i}{4\pi}$ |
 | `the-length-that-exists-only-because-of-the-loop` | 10 | $\frac{\hbar}{2\pi mc}\to\frac{1}{4\pi^{2}mc}$; $\hbar/2\pi mc\to1/4\pi^{2}mc$ |
 | `addition-of-angular-momenta-and-clebsch-gordan-coefficients-in-biquaternionic-form` | 12 | $\frac{3\,h^{2}}{16\pi^{2}}\to\frac{3}{16\pi^{2}}$; $\frac{h^{2}}{8\pi^{2}}\to\frac{1}{8\pi^{2}}$ |
+| `the-local-thermal-state-of-a-fluid` | 3 | $A=\frac{h}{2\pi k_{B}}\to\frac{1}{2\pi k_{B}}$; $\frac{hc}{16\pi^{2}\nu_m}\to\frac{1}{16\pi^{2}\nu_m}$; $\frac{hc}{32\pi^{2}\nu_m}\to\frac{1}{32\pi^{2}\nu_m}$ |
 | `spin-conservation-and-the-frenkel-condition` | 9 | $\frac{h}{4\pi}\to\frac{1}{4\pi}$ in four displays; the table row $\frac{h}{2\pi}\to\frac{1}{2\pi}$; $\frac{h}{2\pi\,2}\to\frac{1}{4\pi}$ |
 
 **One false positive, found by reading a page that failed on a symbol.** `spin-conservation` also failed on
@@ -482,7 +485,7 @@ correction alone. The movement is visible in the classes: that pair was B, and t
 union of its failing files' hard shapes — run on the corpus **as it stood at the start of this session** gives
 A 52 / B 101 / C 43: C exactly as the header said, A five pairs below the header's 57 and B five above its 96. **The
 header's A/B line cannot be reproduced from the sweep artifacts**, and the note now quotes the counter instead of the
-header: **A 52 / B 99 / C 39**, sites 1 581 / 2 507 / 945. The five-pair difference is left visible rather than smoothed,
+header: **A 52 / B 99 / C 38**, sites 1 581 / 2 507 / 943. The five-pair difference is left visible rather than smoothed,
 because a split that cannot be recomputed is the failure this note exists to prevent.
 
 **Four shapes the sweep still cannot see, all four found by reading pages it called nearly done.** (1) **The constant
@@ -1453,7 +1456,7 @@ only, its $c$-pass still open, so the instrument calls it clean and the count do
 have moved it since: the $\varepsilon_{\mathrm{cls}}$ rewriting, the velocity quotient, the two value passes on the
 action constant, the twenty-third session's pass on the constant in a denominator, the twenty-fourth session's
 nineteen pages and two bulk forms, and the twenty-fifth session's six pairs and one new check. 308 failing pairs read
-**236** today, 606 failing files read **458**, and the constant-only class reads **39 pairs, 73 failing files, 945
+**235** today, 606 failing files read **457**, and the constant-only class reads **38 pairs, 72 failing files, 943
 sites** (§*C*). The rise in both totals is the markup check, not unit work: 44 pairs and 47 files now fail on a `$`
 and nothing else (§*M*). The rows are left as they were measured so that each session's delta stays checkable against the
 paragraph that records it. The internal rows move with the same passes: 50 failing internal files read **49**, fifteen
@@ -1487,21 +1490,21 @@ countings are the hard ones), and a small tail of $h^{2}$ under $d^{3}p$. **No p
 its claim except the seven power-counting pages and `the-chain-after-the-action-from-the-integral`.** That is the
 measure of how much of the corpus is arithmetic and how little is argument.
 
-**Where the queue stands after the twenty-fifth session.** A reads 52 pairs, B 99 and C 39, and C carries 945 sites
+**Where the queue stands after the twenty-fifth session.** A reads 52 pairs, B 99 and C 38, and C carries 943 sites
 — the counter's union rule, which reproduces last session's C exactly (43) and puts five of its A/B pairs on the other
 side of that line (§*Status*). Class A's 52 pairs hold 1 581 sites in 101 files: 1 / 5 / 3 / 32 / 11 over 1 / 2–5 /
 6–15 / 16–40 / 41+, so **the class is eight tenths in the 16–40 and 41+ bands**, beginning at
 `the-landau-pole-triviality-and-vacuum-stability` (103), `the-lamb-shift-in-three-terms` (71) and
 `hadron-structure-from-qcd-the-bound-state-problem` (70). The 2–5 band's five pairs are still the two held pages of
 §*H* item 5 and three others. Class B is 99 pairs in 184 files and 2 507 sites — 10 / 33 / 42 / 14 over 2–5 / 6–15 /
-16–40 / 41+ — and still spends *more* of the constant than C does. Class C's 39 pairs are 73 files and 945 sites:
-1 / 12 / 20 / 6 over 2 / 6–15 / 16–40 / 41+, its cheapest page at two sites and its head at 56
+16–40 / 41+ — and still spends *more* of the constant than C does. Class C's 38 pairs are 72 files and 943 sites:
+0 / 12 / 20 / 6 over 2 / 6–15 / 16–40 / 41+, its cheapest page at nine sites and its head at 56
 (`the-schrodinger-equation-in-biquaternionic-form`), so the cheap tail the twenty-fourth session emptied has not grown
 back. Internal is 49 failing files: 18 / 15 / 15 / 1 sentence, and no markup file at all.
 
-**Read the table as two independent queues that share one rule.** Physics: 236 failing pairs, 409 failing files.
-Internal: 49 failing files out of 138. Together 458 failing files — of which 404 carry a unit shape and 53 a markup
-break — and, on the unit side, 5 033 sites to remove.
+**Read the table as two independent queues that share one rule.** Physics: 235 failing pairs, 408 failing files.
+Internal: 49 failing files out of 138. Together 457 failing files — of which 403 carry a unit shape and 53 a markup
+break — and, on the unit side, 5 030 sites to remove.
 **The class split is the $\varepsilon_{\mathrm{cls}}$ pass, not new work**: a pair whose only action constant was the
 classical-limit writing has no constant left to remove and has moved from B or C into A or into the clean count.
 (The review row counts the pairs and files that pass: 19 files, all physics, and it is not work. Its pairs are
@@ -1569,7 +1572,7 @@ the first number of Planck units, which the rewrite can move; placing it first m
 36 / 26 / 12 over 1, 2–5, 6–15, 16–40, 41+ units. Fifteen single-unit pairs are the cheapest entry into this class,
 and they are the queue's next visible step after class A.
 
-### C. Physics, the action constant only — 39 pairs after six passes
+### C. Physics, the action constant only — 38 pairs after seven passes
 
 **The convention is in §*The Five Replacements*, and it is now applied wherever the substitution is the whole job.**
 The constant is a *number* here, so every site is one of nine turns:
@@ -1613,14 +1616,14 @@ dimensionful and is not small or large in itself" becomes "a fixed number, neith
 page prints no number of Planck units after the pass, so it takes **no sentence**: the sweep reports `sentence: absent`
 and passes, and the rule that a page with no dimensional quantity takes no sentence is what decides it.
 
-**What is left: 39 pairs, 73 failing files, 945 sites.** Thirty-four pairs fail on both files and five on one.
-Seventy of the 73 files still carry $\hbar$ and sixty-four an $h$ product; the overlap is the reading queue. The
-dimension of the class has changed under it again: the one- and two-site pairs are gone but for one page at two sites,
+**What is left: 38 pairs, 72 failing files, 943 sites.** Thirty-four pairs fail on both files and four on one.
+Sixty-nine of the 72 files still carry $\hbar$ and sixty-four an $h$ product; the overlap is the reading queue. The
+dimension of the class has changed under it again: the one- and two-site pairs are gone and nothing sits below nine,
 four pairs sit at nine or ten sites and thirty-four at eleven or more, so the next session's cost per pair is a reading,
 not a fold. The power-counting pages carry $\hbar^{L}$ or $\hbar^{0}$ and are last for the reason above. **The
 twenty-fifth session took the two cheapest remaining pairs that needed no reading** — the Casimir's $\hbar^{2}$ and
-the spin vector's $\hbar/2$ — and both left the class by substitution alone; the six-to-ten band is now one page
-(`the-bound-that-becomes-zero`, at two sites) and the nine-to-ten four.
+the spin vector's $\hbar/2$ — and both left the class by substitution alone; the six-to-ten band is now four pages
+at nine or ten sites and nothing cheaper.
 **Order:** the $h$-product pages (plain arithmetic, the Zeeman idiom as the model), then the counter and denominator
 families that remain, then the power counting. A page with a one-sided pair is opened from the failing side and its
 clean mirror is re-checked, not assumed.
@@ -1865,7 +1868,7 @@ because it was force-added. A report that exists on one disk is not an audit tra
 
 **The counter's reading, 2026-12-06, against the recounts in this section.** The distributions quoted in items 1 and 4
 were measured with the note's own recount; the instrument now reads A **1 / 5 / 3 / 32 / 11** over 1 / 2–5 / 6–15 /
-16–40 / 41+ and C **1 / 12 / 20 / 6** over 2 / 6–15 / 16–40 / 41+, with the head names in §*Status*. **Where the two
+16–40 / 41+ and C **0 / 12 / 20 / 6** over 2 / 6–15 / 16–40 / 41+, with the head names in §*Status*. **Where the two
 disagree, the counter is the measurement and the recount is the history**: the queue's order is unchanged — the 16–40
 band is still the head of A and the power counting still closes C — but the band sizes in item 1 are the note's, not
 today's.
