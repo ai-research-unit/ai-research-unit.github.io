@@ -103,8 +103,8 @@ defined.
 
 **What is promoted.** The promotion assigns a Fock space to the linearised theory: one oscillator per mode, with
 the mode's frequency, its statistics, and its normalisation. The case's fifteen are bosonic with
-$\omega_{\mathbf k}=\lvert\mathbf k\rvert$, the trace is bosonic with $\omega_{\mathbf k}=\sqrt{\mathbf
-k^{2}+4\mu_{s}}$, the connections are bosonic with two polarisations each, and the eight Weyl fields are
+$\omega_{\mathbf k}=\lvert\mathbf k\rvert$, the trace is bosonic with $\omega_{\mathbf k}=\sqrt{\mathbf k^{2}+4\mu_{s}}$,
+the connections are bosonic with two polarisations each, and the eight Weyl fields are
 fermionic with two helicities each.
 
 | sector | oscillators | frequency | statistics |
@@ -122,9 +122,9 @@ article's "a row is a term, not a field".
 
 **What degeneracy does to the promotion.** Fifteen oscillators with the same frequency means the Fock space is a
 fifteen-fold tensor product with a common energy ladder, so every level of the fifteen's tower is
-fifteen-fold degenerate and the partition function is $\bigl(\prod_{\mathbf k}(1-e^{-\beta\lvert\mathbf
-k\rvert})^{-1}\bigr)^{15}$. Comparing with the parent's $\prod_{\mathbf k}(1-e^{-\beta\sqrt{\mathbf
-k^{2}+\mu_{\Xi}}})^{-15}$ shows the only change: the exponent's mass is gone. A one-line substitution in the
+fifteen-fold degenerate and the partition function is $\bigl(\prod_{\mathbf k}(1-e^{-\beta\lvert\mathbf k\rvert})^{-1}\bigr)^{15}$.
+Comparing with the parent's $\prod_{\mathbf k}(1-e^{-\beta\sqrt{\mathbf k^{2}+\mu_{\Xi}}})^{-15}$ shows the only
+change: the exponent's mass is gone. A one-line substitution in the
 partition function and a completely different low-temperature behaviour — which is the subject of the
 thermodynamics article.
 

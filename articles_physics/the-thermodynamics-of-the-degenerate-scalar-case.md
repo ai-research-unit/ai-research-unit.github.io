@@ -174,8 +174,8 @@ internal space. So all four quartics give a common shift: the quartics cannot sp
 order, however they are chosen.
 
 **The gauge part splits.** The connection couples to the fifteen with $C_{2}=4$ and to the singlet with
-$C_{2}=0$, so the gauge tadpole shifts the two blocks differently: $\delta m^{2}_{15}-\delta m^{2}_{1}\propto
-g_{4}^{2}T^{2}$. The split is present for every $g_{4}\neq0$, it is of order $g_{4}^{2}T^{2}$, and it is
+$C_{2}=0$, so the gauge tadpole shifts the two blocks differently: $\delta m^{2}_{15}-\delta m^{2}_{1}\propto g_{4}^{2}T^{2}$.
+The split is present for every $g_{4}\neq0$, it is of order $g_{4}^{2}T^{2}$, and it is
 therefore much larger than $4\mu_{s}$ at high temperature.
 
 **The Yukawa part splits too.** The two Yukawa structures weigh $\Xi_{0}$ and $\operatorname{tr}\Xi$ by $y$ and

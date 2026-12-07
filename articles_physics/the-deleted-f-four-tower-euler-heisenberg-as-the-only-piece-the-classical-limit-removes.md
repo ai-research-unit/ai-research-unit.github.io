@@ -96,8 +96,8 @@ strongest laboratory field, some $10^{2}$ T, improves the ratio by $10^{4}$ and 
 The magnetar field, $10^{11}$ T, is the first astrophysical field within a factor $10^{3}$ of $B_{\mathrm c}$, and
 there the ratio is $2.4\times10^{-7}$.
 
-**The fourth-power reading.** The plan for this corner quotes the deleted piece as $\alpha^{2}(F/F_{\mathrm
-c})^{4}$. Read as the ratio of a dimension-twelve operator to the Maxwell term, that is the next rung of the
+**The fourth-power reading.** The plan for this corner quotes the deleted piece as $\alpha^{2}(F/F_{\mathrm c})^{4}$.
+Read as the ratio of a dimension-twelve operator to the Maxwell term, that is the next rung of the
 same tower: with $B/B_{\mathrm c}=2.27\times10^{-10}$ the fourth power is $2.66\times10^{-39}$ and the ratio is
 $\alpha^{2}(B/B_{\mathrm c})^{4}=1.4\times10^{-43}$ . Both readings agree on the statement that matters — the
 deleted piece is unobservably small at laboratory fields — and they differ by eighteen orders, which is the

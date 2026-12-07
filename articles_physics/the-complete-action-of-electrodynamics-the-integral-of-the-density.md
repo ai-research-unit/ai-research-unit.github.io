@@ -47,8 +47,8 @@ The action is one integral, and four things stand in it.
 | $1/c$ | the conversion of a temporal length into a time | this article, §*The Dimension* |
 | $\Omega$ | the region, with boundary $\partial\Omega$ | this article, §*The Boundary* |
 
-The older writing is the same number. With $\mathrm d^{4}x=\mathrm dt'\,\mathrm d^{3}r=(\mathrm dr'_{t}/c)\mathrm d^{3}r
-=\mathrm d^{4}r_{\Phi}/c$, the integral $\int\mathrm d^{4}x\,\mathcal L$ and $\tfrac1c\int\mathrm d^{4}r_{\Phi}\mathcal L$
+The older writing is the same number. With $\mathrm d^{4}x=\mathrm dt'\,\mathrm d^{3}r=(\mathrm dr'_{t}/c)\mathrm d^{3}r =\mathrm d^{4}r_{\Phi}/c$,
+the integral $\int\mathrm d^{4}x\,\mathcal L$ and $\tfrac1c\int\mathrm d^{4}r_{\Phi}\mathcal L$
 differ only in where the conversion sits. The corpus integrates in $\mathrm d^{4}r_{\Phi}$, because $r'_{t}$ is a
 coefficient of the element and the element keeps four lengths — and because a measure of four lengths is what makes the
 dimension check below a count of four factors of one kind.
@@ -222,8 +222,9 @@ J_{\jmath}=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_{\jmath} Q_f\psi_f ,
 $$
 
 so the total variation gives $\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$. The sign of the right-hand side is fixed by
-the sign inside the covariant derivative, and the two signs are one sign: changing $D_{\imath}=\partial_{\imath}+\kappa
-A_{\imath}$ to $\partial_{\imath}-\kappa A_{\imath}$ flips both the vertex and the current and leaves Maxwell's equation
+the sign inside the covariant derivative, and the two signs are one sign: changing
+$D_{\imath}=\partial_{\imath}+\kappa A_{\imath}$ to $\partial_{\imath}-\kappa A_{\imath}$ flips both the vertex and
+the current and leaves Maxwell's equation
 unchanged.
 
 **The sign check.** With the density $-\tfrac14F^{2}$ and the source term $-\kappa\bar\psi\gamma A\psi$, the variation
@@ -235,9 +236,7 @@ gets $\partial F=-J$ has used the opposite sign in the covariant derivative and 
 A second exact evaluation, this one for a field expanded in modes, because it shows how the action becomes a sum and
 where the factor $1/c$ sits in a discrete setting.
 
-**The modes.** On a box of side $L$ with periodic boundary conditions, $\vec A=\sum_{\vec k,\lambda}
-\sqrt{\tfrac{hc}{2\omega_{\vec k}L^{3}}}\,\vec\epsilon_{\vec k\lambda}\,
-\bigl(a_{\vec k\lambda}e^{i(\vec k\cdot\vec r-\omega t)}+a^{\dagger}_{\vec k\lambda}e^{-i(\vec k\cdot\vec r-\omega t)}\bigr)$,
+**The modes.** On a box of side $L$ with periodic boundary conditions, $\vec A=\sum_{\vec k,\lambda} \sqrt{\tfrac{hc}{2\omega_{\vec k}L^{3}}}\,\vec\epsilon_{\vec k\lambda}\, \bigl(a_{\vec k\lambda}e^{i(\vec k\cdot\vec r-\omega t)}+a^{\dagger}_{\vec k\lambda}e^{-i(\vec k\cdot\vec r-\omega t)}\bigr)$,
 with $\omega_{\vec k}=c\lvert\vec k\rvert$ and two transverse polarisations $\lambda=1,2$.
 
 **The action.** Substituting and integrating, the cross terms vanish by orthogonality and

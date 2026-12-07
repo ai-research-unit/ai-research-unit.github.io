@@ -141,8 +141,8 @@ rise is the transition's thermodynamic signature.
 
 ## The Polyakov Loop, Written
 
-**The definition.** $L(\vec x)=\dfrac1{N_c}\mathrm{Tr}\,\mathcal P\exp\Bigl(ig_s\int_0^{1/T}\mathrm d\tau\,
-G_{a,4}(\tau,\vec x)T_a\Bigr)$, the trace of the Wilson line along the Euclidean time direction.
+**The definition.** $L(\vec x)=\dfrac1{N_c}\mathrm{Tr}\,\mathcal P\exp\Bigl(ig_s\int_0^{1/T}\mathrm d\tau\, G_{a,4}(\tau,\vec x)T_a\Bigr)$,
+the trace of the Wilson line along the Euclidean time direction.
 
 **What it measures.** The free energy of a static colour source: $\langle L\rangle=e^{-F_q/T}$. In the confined phase
 $F_q=\infty$ and $\langle L\rangle=0$; in the deconfined phase $F_q$ is finite and $\langle L\rangle\neq0$.

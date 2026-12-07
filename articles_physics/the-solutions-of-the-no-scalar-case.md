@@ -33,8 +33,8 @@ in the vacuum to this article's own last section.
 
 ## The Gauge Plane Waves
 
-**The dispersion.** Linearising the connection equation around $A=0$ gives $\square A_{a,\jmath}
--\partial_{\jmath}\sum_{\imath}\partial_{\imath}A_{a,\imath}=0$, which on a plane wave
+**The dispersion.** Linearising the connection equation around $A=0$ gives $\square A_{a,\jmath} -\partial_{\jmath}\sum_{\imath}\partial_{\imath}A_{a,\imath}=0$,
+which on a plane wave
 $A_{a,\jmath}=\epsilon_{a,\jmath}e^{ik\cdot r}$ reads $k^{2}\epsilon_{a,\jmath}-k_{\jmath}(k\cdot\epsilon_{a})=0$.
 Two cases: $\epsilon\propto k$, which is pure gauge and carries no field strength, and $k^{2}=0$ with
 $k\cdot\epsilon=0$, which is physical.
@@ -48,8 +48,8 @@ mass is forbidden by the Proca obstruction, and no expectation value exists to g
 massless in the strong sense — the pole is at zero and stays there at every order, because the mass operator is
 not in the theory to be renormalised.
 
-**The polarisation sum.** $\sum_{\lambda}\epsilon_{\jmath}^{(\lambda)}\epsilon_{\kappa}^{(\lambda)}
-=-g_{\jmath\kappa}+(k_{\jmath}n_{\kappa}+n_{\jmath}k_{\kappa})/(k\cdot n)$, with $n$ a reference vector,
+**The polarisation sum.** $\sum_{\lambda}\epsilon_{\jmath}^{(\lambda)}\epsilon_{\kappa}^{(\lambda)} =-g_{\jmath\kappa}+(k_{\jmath}n_{\kappa}+n_{\jmath}k_{\kappa})/(k\cdot n)$,
+with $n$ a reference vector,
 the standard two-state sum. Nothing in the case modifies it, because nothing in the case couples to a third
 polarisation.
 
@@ -93,8 +93,8 @@ block diagonal with no off-diagonal entry, so each block has its own single pole
 The parent's scalar block and its mixing with the trace direction are what supplied the extra branches, and
 they are gone.
 
-**The counting check.** Fifteen transverse gauge modes and eight Weyl fields' two states each: $15\cdot2+8\cdot2
-=46$. The count is the same arithmetic as the thermodynamics' and the informational sector's, and it is the
+**The counting check.** Fifteen transverse gauge modes and eight Weyl fields' two states each: $15\cdot2+8\cdot2 =46$.
+The count is the same arithmetic as the thermodynamics' and the informational sector's, and it is the
 case's most repeated number.
 
 ## The Vacuum
@@ -178,8 +178,8 @@ about a phase below $M_{\mathrm{VR}}$ in which the fermions have condensed. The 
 $\langle\bar\xi\xi\rangle=0$ by definition, and the nonzero value belongs to the chiral theory of *The Effective
 Theory*.
 
-**No Goldstone.** The fifteen would-be Goldstones of $\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}\to
-\mathrm{SU}(4)_{V}$ are not solutions: they are the low-energy fields of a broken phase, and the phase the case
+**No Goldstone.** The fifteen would-be Goldstones of $\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}\to \mathrm{SU}(4)_{V}$
+are not solutions: they are the low-energy fields of a broken phase, and the phase the case
 describes is unbroken.
 
 **No monopole, no string, no domain wall.** The case's content has no scalar whose winding would define them.

@@ -93,8 +93,8 @@ S_{\mathrm{free}}=\int\mathrm d^4r\,\mathcal L_{\mathrm{free}},
 \mathcal L_{\mathrm{free}}=\mathcal L_1+\mathcal L_{1/2}+\mathcal L_0 .
 $$
 
-The measure is the flat measure of the frame, $\mathrm d^4r=\mathrm d r_t\,\mathrm d r_x\,\mathrm d r_y\,\mathrm d
-r_z$, and each coordinate is a length. The density has dimension four (energy per volume), and the measure has
+The measure is the flat measure of the frame, $\mathrm d^4r=\mathrm d r_t\,\mathrm d r_x\,\mathrm d r_y\,\mathrm d r_z$,
+and each coordinate is a length. The density has dimension four (energy per volume), and the measure has
 dimension four (length to the fourth), so the action has dimension one in the units where $\frac{1}{2\pi}=1$; with $\frac{1}{2\pi}$
 kept, the action has the dimension of $\frac{1}{2\pi}$.
 

@@ -167,8 +167,7 @@ is the chart's definition.
 
 **The currents.** The particle current $j_{\imath}=\bar q\gamma_{\imath} q$, the axial current
 $j^5_{\imath}=\bar q\gamma_{\imath}\gamma_5q$, and the energy-momentum tensor
-$T_{\imath\jmath}=\tfrac{i}{4}\bar q(\gamma_{\imath}\overleftrightarrow{D}_{\jmath}+\gamma_{\jmath}
-\overleftrightarrow{D}_{\imath})q$.
+$T_{\imath\jmath}=\tfrac{i}{4}\bar q(\gamma_{\imath}\overleftrightarrow{D}_{\jmath}+\gamma_{\jmath} \overleftrightarrow{D}_{\imath})q$.
 
 **The frame.** A Dirac fluid has a four-velocity and a spin, and the spin's transport is governed by the
 Bargmann–Michel–Telegdi equation in the abelian case. The category's statement is that the colour connection does not
@@ -230,8 +229,8 @@ are separately conserved. The gluon's is not, the quark's is not, and the exchan
 are solved together. The sum is a conserved total and the individual pieces are not, which is exactly the structure the
 field-equation article's covariant conservation states.
 
-**The total current.** $\partial_{\imath}\bigl(T^{\text{gluon}}+T^{\text{quark}}+T^{\text{condensate}}\bigr)_{\imath
-\jmath}=0$, with the exchange terms cancelling pairwise. The statement is the energy-momentum conservation of the
+**The total current.** $\partial_{\imath}\bigl(T^{\text{gluon}}+T^{\text{quark}}+T^{\text{condensate}}\bigr)_{\imath \jmath}=0$,
+with the exchange terms cancelling pairwise. The statement is the energy-momentum conservation of the
 coupled system and it is the multi-fluid rule's content.
 
 **The equilibrium limit.** When the three charts share a four-velocity and a temperature, the system is one fluid with

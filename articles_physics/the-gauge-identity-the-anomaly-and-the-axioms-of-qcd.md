@@ -117,8 +117,8 @@ consequence.
 **The identity for the three-gluon vertex.** $k^{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho}(k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$, with $\Pi$ the transverse part of the inverse
 propagator. The longitudinal part of the vertex is fixed by the propagator's transverse projection.
 
-**Why the ghost is the price.** The non-abelian gauge transformation is $G\mapsto\Omega G\Omega^{-1}+\Omega\partial
-\Omega^{-1}$, and the inhomogeneous term's derivative structure is not the same as the abelian one. The ghost carries
+**Why the ghost is the price.** The non-abelian gauge transformation is $G\mapsto\Omega G\Omega^{-1}+\Omega\partial \Omega^{-1}$,
+and the inhomogeneous term's derivative structure is not the same as the abelian one. The ghost carries
 the difference, and its coupling through $f_{abc}$ is the statement.
 
 **What the identities enforce.** That the four vertices' renormalisations are equal to the wavefunction's:
@@ -138,8 +138,8 @@ the ghost's contribution.
 what the anomaly's coefficient is, and the computation is the category's one exact perturbative result that is not a
 running.
 
-**The result.** $\partial_{\imath} j^5_{\imath}=\dfrac{g_s^2N_f}{16\pi^2}\sum_aG_{a,\imath\jmath}\tilde G_{a,\imath\jmath}
-+2\sum_fm_f\bar q_fi\gamma_5q_f$, and the first term is not multiplied by any coupling that could make it small.
+**The result.** $\partial_{\imath} j^5_{\imath}=\dfrac{g_s^2N_f}{16\pi^2}\sum_aG_{a,\imath\jmath}\tilde G_{a,\imath\jmath} +2\sum_fm_f\bar q_fi\gamma_5q_f$,
+and the first term is not multiplied by any coupling that could make it small.
 
 **Why the coefficient is exact.** Adler and Bardeen showed that the anomaly's coefficient receives no corrections
 beyond one loop: the diagram's divergence is fixed by the topology of the fermion triangle, and higher-loop diagrams
@@ -164,8 +164,8 @@ writes the density; the topology supplies the integral; and the coefficient is t
 
 ## The $\mathrm{U}(1)$ Problem, and the $\eta'$
 
-**The problem.** With $N_f$ massless flavours the chiral symmetry is $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R\times
-\mathrm{U}(1)_A$. Spontaneous breaking of the first factor gives $N_f^2-1$ Goldstones; breaking of the $\mathrm{U}(1)_A$
+**The problem.** With $N_f$ massless flavours the chiral symmetry is $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R\times \mathrm{U}(1)_A$.
+Spontaneous breaking of the first factor gives $N_f^2-1$ Goldstones; breaking of the $\mathrm{U}(1)_A$
 would give one more, and the spectrum has none.
 
 **The resolution.** The $\mathrm{U}(1)_A$ is not a symmetry of the quantum theory: the anomaly breaks it explicitly.

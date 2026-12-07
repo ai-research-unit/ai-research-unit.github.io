@@ -98,8 +98,7 @@ statement about the two invariants and not about a fine tuning: it is the one co
 the stress, and the density is $-\tfrac12(\vec E^{2}-\vec B^{2})$ plus the matter's terms. A configuration can have
 zero density and nonzero energy, and the plane wave is exactly that configuration. The classical field with the
 largest energy per unit density is the wave; the one with zero energy and nonzero density does not exist, because
-$\vec E^{2}+\vec B^{2}\ge 2\lvert\vec E\cdot\vec B\rvert$ and the density is bounded below by $-\tfrac12(\vec
-E^{2}+\vec B^{2})$.
+$\vec E^{2}+\vec B^{2}\ge 2\lvert\vec E\cdot\vec B\rvert$ and the density is bounded below by $-\tfrac12(\vec E^{2}+\vec B^{2})$.
 
 ## The Status of Each Coefficient
 

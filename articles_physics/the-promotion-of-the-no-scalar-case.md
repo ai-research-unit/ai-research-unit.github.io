@@ -127,8 +127,8 @@ free and the phase is unobservable; that is the promotion's version of the theta
 **The starting integral.** $\int\mathcal D A\,\mathcal D\xi\,\mathcal D\bar\xi\;e^{iS[A,\xi,\bar\xi]}$, over the
 fifteen connections and the eight Weyl fields, with the gauge orbit's volume divided out.
 
-**The insertion.** The Faddeev–Popov identity inserts $1=\int\mathcal D\omega\,\delta\bigl(F(A^{\omega})\bigr)
-\det\bigl(\delta F/\delta\omega\bigr)$ and splits the orbit's volume off. The result is
+**The insertion.** The Faddeev–Popov identity inserts $1=\int\mathcal D\omega\,\delta\bigl(F(A^{\omega})\bigr) \det\bigl(\delta F/\delta\omega\bigr)$
+and splits the orbit's volume off. The result is
 
 $$
 Z=\int\mathcal D A\,\mathcal D\xi\,\mathcal D\bar\xi\;\delta\!\left(\sum_{\imath}\partial_{\imath}A_{a,\imath}\right)

@@ -168,8 +168,8 @@ bounded region, and §*The Effective Theory* states the Hessian that the loop us
 ## The Potential Expanded in the Basis
 
 **From the four monomials to one line.** With the split $\Xi=\Xi_{0}+\tfrac{s}{4}\mathbb 1$ of the fields
-article, the potential $V=\mu_{s}s^{2}+\lambda_{1}\operatorname{tr}\Xi^{4}
-+\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}+\lambda_{3}s^{2}\operatorname{tr}\Xi^{2}+\lambda_{4}s^{4}$ becomes
+article, the potential $V=\mu_{s}s^{2}+\lambda_{1}\operatorname{tr}\Xi^{4} +\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}+\lambda_{3}s^{2}\operatorname{tr}\Xi^{2}+\lambda_{4}s^{4}$
+becomes
 
 $$
 V=\mu_{s}s^{2}+\lambda_{1}\operatorname{tr}\Xi_{0}^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi_{0}^{2}\bigr)^{2}

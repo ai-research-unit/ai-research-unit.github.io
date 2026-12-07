@@ -105,8 +105,8 @@ two, and the second's absence is the deletion read as a constraint.
 
 ## The Vorticity's Transport Equation
 
-**The object.** The vorticity is the curl of the connection, $\omega_{a,\imath}=\epsilon_{\imath\jmath k}
-\partial_{\jmath}A_{a,k}$, one three-vector per generator: forty-five components in all, fifteen vorticities.
+**The object.** The vorticity is the curl of the connection, $\omega_{a,\imath}=\epsilon_{\imath\jmath k} \partial_{\jmath}A_{a,k}$,
+one three-vector per generator: forty-five components in all, fifteen vorticities.
 
 **The equation's shape.** Taking the curl of the Yang–Mills equation gives
 
@@ -117,8 +117,8 @@ $$
 with $v$ the connection's own velocity reading and the commutator the non-abelian stirring. The three terms are
 the parent's three: advection, stretching and the source's curl.
 
-**What is missing.** The baroclinic term. In the parent it came from the condensate's frame, $\nabla\rho\times
-\nabla p$ with $\rho$ the condensate density; the case has no condensate density, so the term is absent. The
+**What is missing.** The baroclinic term. In the parent it came from the condensate's frame, $\nabla\rho\times \nabla p$
+with $\rho$ the condensate density; the case has no condensate density, so the term is absent. The
 fluid is barotropic by construction and not by assumption.
 
 **Why the stirring does not freeze the vorticity in.** In an ideal barotropic fluid the vorticity is frozen into
@@ -147,12 +147,12 @@ potentials.
 
 ## The Energy Flux
 
-**The fifteen Poynting vectors.** Each generator has its own, $S_{a,\imath}=\epsilon_{\imath\jmath k}E_{a,\jmath}
-B_{a,k}$, and the total flux is their sum. With no scalar there is no scalar contribution to the stress tensor at
+**The fifteen Poynting vectors.** Each generator has its own, $S_{a,\imath}=\epsilon_{\imath\jmath k}E_{a,\jmath} B_{a,k}$,
+and the total flux is their sum. With no scalar there is no scalar contribution to the stress tensor at
 tree level, so the flux is the gauge and fermion parts and nothing else.
 
-**The fermion's part.** The Dirac stress tensor, $\tfrac{i}{2}\bar\xi\gamma_{(\imath}
-\overleftrightarrow{D}_{\jmath)}\xi$, traceless at tree level because the fermion is massless. Its tracelessness is
+**The fermion's part.** The Dirac stress tensor, $\tfrac{i}{2}\bar\xi\gamma_{(\imath} \overleftrightarrow{D}_{\jmath)}\xi$,
+traceless at tree level because the fermion is massless. Its tracelessness is
 the fluid's tree-level radiation equation of state read locally.
 
 **The conservation.** $\partial_{\imath}T^{\imath\jmath}=0$ holds on shell and is the fluid's energy continuity;

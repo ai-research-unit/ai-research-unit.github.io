@@ -25,8 +25,9 @@ The semiclassical parameter is $1/g_s^2$, small only at short distances. Every s
 A case deletes rows (section 19); a solution satisfies the equation. Conflating them sends a reader looking for the instanton in the case lattice.
 
 ### 6. The BPST instanton, written
-In singular gauge, $G_{a,\imath\jmath}(x)=\dfrac{2}{g_s}\dfrac{\rho^2}{(x-x_0)^2\bigl((x-x_0)^2+\rho^2\bigr)}
-\bar\eta_{a\imath\jmath}$, with $\rho$ the size and $\bar\eta$ the 't Hooft symbol. Its action is $8\pi^2/g_s^2$ and its topological charge is one.
+In singular gauge, $G_{a,\imath\jmath}(x)=\dfrac{2}{g_s}\dfrac{\rho^2}{(x-x_0)^2\bigl((x-x_0)^2+\rho^2\bigr)} \bar\eta_{a\imath\jmath}$,
+with $\rho$ the size and $\bar\eta$ the 't Hooft symbol. Its action is $8\pi^2/g_s^2$ and its topological charge is
+one.
 
 ### 7. Why the action is $8\pi^2/g_s^2$
 Because the configuration saturates the Bogomolny bound $S\ge(8\pi^2/g_s^2)|Q|$ with $Q=1$. The bound is the statement that the curvature is (anti)self-dual, so the square is a total derivative and the integral is the topological charge.

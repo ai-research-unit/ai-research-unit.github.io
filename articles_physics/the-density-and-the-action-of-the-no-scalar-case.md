@@ -144,8 +144,8 @@ kinetic term for each of the fifteen connections. A Lorentzian reading flips the
 $\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ and not $F_{a,\imath\jmath}F_{a}^{\ \imath\jmath}$:
 with the unit metric the two writings coincide and the first is the one that shows the sum of squares.
 
-**The $\varepsilon$ weight.** The fermion row carries $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}
-D_{\imath}$, the corpus's weighted contraction, with $\varepsilon$ the sign pattern that makes the bilinear
+**The $\varepsilon$ weight.** The fermion row carries $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}$,
+the corpus's weighted contraction, with $\varepsilon$ the sign pattern that makes the bilinear
 Hermitian in the biquaternionic representation. The weight is the parent's and is not a choice the case makes.
 
 **The generator normalisation.** $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ fixes the adjoint's

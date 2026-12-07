@@ -68,8 +68,8 @@ three polarisations and not two.
 
 The free layer's fields sit in Lorentz representations, and the representations fix the kinetic terms.
 
-**Spin 1.** The vector representation. The field is $A_\mu$, the curvature is $F_{\mu\nu}=\partial_\mu A_\nu-
-\partial_\nu A_\mu$, and the kinetic term is $-\tfrac14F_{\mu\nu}F_{\mu\nu}$. The mass term is $\tfrac12m^2A_\mu A_\mu$
+**Spin 1.** The vector representation. The field is $A_\mu$, the curvature is $F_{\mu\nu}=\partial_\mu A_\nu- \partial_\nu A_\mu$,
+and the kinetic term is $-\tfrac14F_{\mu\nu}F_{\mu\nu}$. The mass term is $\tfrac12m^2A_\mu A_\mu$
 for a real vector, or $m^2W^+_\mu W^-_\mu$ for a complex one.
 
 **Spin 1/2.** The Dirac representation. The field is $\psi$, the kinetic term is $\bar\psi i\gamma_\mu\partial_\mu\psi$,

@@ -77,8 +77,7 @@ The instanton's action is quoted above as $8\pi^2/g_s^2$ and the bound as $S\ge8
 three lines and it is worth having, because the bound is the reason the solution is stable under the classical scaling
 that would otherwise shrink it.
 
-**The square.** In Euclidean signature, with $\tilde G_{a,\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\varkappa\lambda}
-G_{a,\varkappa\lambda}$,
+**The square.** In Euclidean signature, with $\tilde G_{a,\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\varkappa\lambda} G_{a,\varkappa\lambda}$,
 
 $$
 \sum_{a,\imath\jmath}\bigl(G_{a,\imath\jmath}\mp\tilde G_{a,\imath\jmath}\bigr)^2

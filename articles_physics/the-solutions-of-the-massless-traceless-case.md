@@ -188,8 +188,8 @@ condensate, and the size of the gap is the curvature of $V_{\text{eff}}$ at $\ph
 $h_{i}\phi_{*}^{2}\sim A\phi_{*}^{2}$ — a number the classical theory cannot supply.
 
 **The trace's dispersion.** $\omega^{2}=\mathbf k^{2}+4\mu_{s}$ with $4\mu_{s}$ the coefficient of
-$\tfrac12 s^{2}$ past the canonical rescaling. In the non-relativistic limit $\omega\simeq2\sqrt{\mu_{s}}
-+\mathbf k^{2}/(4\sqrt{\mu_{s}})$, a non-relativistic dispersion with a mass $2\sqrt{\mu_{s}}$; in the
+$\tfrac12 s^{2}$ past the canonical rescaling. In the non-relativistic limit $\omega\simeq2\sqrt{\mu_{s}} +\mathbf k^{2}/(4\sqrt{\mu_{s}})$,
+a non-relativistic dispersion with a mass $2\sqrt{\mu_{s}}$; in the
 ultra-relativistic limit $\omega\simeq\lvert\mathbf k\rvert(1+2\mu_{s}/\mathbf k^{2})$, the fifteen's
 dispersion plus a correction. So the trace interpolates between a non-relativistic mode and a fifteenth
 massless direction, and the crossover is at $\lvert\mathbf k\rvert\sim2\sqrt{\mu_{s}}$.

@@ -30,8 +30,8 @@ the integral, not to describe a force.
 
 ### 3. The ghosts
 
-Fifteen $c_{a}$ and fifteen $\bar c_{a}$, with $\mathcal L_{\mathrm{gh}}=\sum_{a}\bar c_{a}\partial_{\imath}
-D_{\imath}c_{a}$. Unchanged from the parent, because the orbit is the parent's. They cancel the unphysical gauge
+Fifteen $c_{a}$ and fifteen $\bar c_{a}$, with $\mathcal L_{\mathrm{gh}}=\sum_{a}\bar c_{a}\partial_{\imath} D_{\imath}c_{a}$.
+Unchanged from the parent, because the orbit is the parent's. They cancel the unphysical gauge
 polarisations in every physical quantity.
 
 ### 4. The fermion determinant

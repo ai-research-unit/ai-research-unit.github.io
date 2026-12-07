@@ -238,8 +238,8 @@ The case's content is fifteen connections in the adjoint and eight Weyl fields i
 Majorana mass and a gauge mass; the case declares the Dirac mass zero, which is a value and not a protection.
 The scalar-free census leaves four structures, of which the theta term is removed by a total derivative and the
 bare mass is set to zero, so the display is two rows and the interaction types are three. The gauge symmetry is
-vector-like and anomaly-free; the flavour symmetry $\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}\times
-\mathrm{U}(1)_{V}$ is exact, and only its singlet axial part is anomalous.
+vector-like and anomaly-free; the flavour symmetry $\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}\times \mathrm{U}(1)_{V}$
+is exact, and only its singlet axial part is anomalous.
 
 ## Summary of Notation
 

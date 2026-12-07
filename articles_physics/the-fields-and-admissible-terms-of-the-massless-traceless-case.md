@@ -134,8 +134,8 @@ $$
 $$
 
 and the quartic, closed,
-$\operatorname{tr}\Xi^{4}=\tfrac18(\chi^{2})^{2}-4\det\Xi_{0}+\tfrac{s}{4}d_{abc}\chi_{a}\chi_{b}\chi_{c}
-+\tfrac{3s^{2}}{16}\chi^{2}+\tfrac{s^{4}}{64}$ — whose four pieces are, in order, the adjoint's
+$\operatorname{tr}\Xi^{4}=\tfrac18(\chi^{2})^{2}-4\det\Xi_{0}+\tfrac{s}{4}d_{abc}\chi_{a}\chi_{b}\chi_{c} +\tfrac{3s^{2}}{16}\chi^{2}+\tfrac{s^{4}}{64}$
+— whose four pieces are, in order, the adjoint's
 self-interaction, its determinant, the mixing, and the trace's own. The systematic way to write it is the *shift*
 of the traceless part, $\Xi=\Xi_{0}+\tfrac{s}{4}\mathbb 1$ with $\operatorname{tr}\Xi_{0}=0$:
 

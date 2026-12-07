@@ -33,8 +33,8 @@ $$
 \partial_{a}V=\mu_{\Xi}\partial_{a}\operatorname{tr}\Xi^{2}+\bigl(\text{quartic gradient}\bigr)
 $$
 
-instead of the parent's $\mu_{\Xi}\partial_{a}\operatorname{tr}\Xi^{2}
-+2\mu_{s}(\operatorname{tr}\Xi)\partial_{a}\operatorname{tr}\Xi+\bigl(\text{quartic gradient}\bigr)$. The
+instead of the parent's $\mu_{\Xi}\partial_{a}\operatorname{tr}\Xi^{2} +2\mu_{s}(\operatorname{tr}\Xi)\partial_{a}\operatorname{tr}\Xi+\bigl(\text{quartic gradient}\bigr)$.
+The
 quadratic force is one restoring force for all sixteen components; the quartic force still distinguishes the
 trace.
 

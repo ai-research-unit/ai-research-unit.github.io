@@ -145,8 +145,8 @@ splitting into a quark pair; $P_{gq}$ is a quark radiating a gluon and leaving a
 a gluon splitting into two gluons, with the $11/6$ the piece the gluon's own self-coupling contributes and the $-2/3N_f$
 that quarks contribute.
 
-**The evolution equation.** $\dfrac{\partial q_f(x,\mu^2)}{\partial\ln\mu^2}=\dfrac{\alpha_s(\mu^2)}{2\pi}
-\bigl[P_{qq}\otimes q_f+P_{qg}\otimes g\bigr]$, and the gluon's equation with the other two functions. The convolution
+**The evolution equation.** $\dfrac{\partial q_f(x,\mu^2)}{\partial\ln\mu^2}=\dfrac{\alpha_s(\mu^2)}{2\pi} \bigl[P_{qq}\otimes q_f+P_{qg}\otimes g\bigr]$,
+and the gluon's equation with the other two functions. The convolution
 $\otimes$ is over momentum fractions.
 
 **The moment check, and where $b_0$ comes from.** Taking the first moment of the sum of the four functions gives
@@ -187,8 +187,8 @@ category's simplest example of the cancellation that makes the perturbative expa
 only the real emission gets a divergent answer and concludes that the theory is sick; the conclusion is the standard
 error the theorem corrects.
 
-**The thrust distribution, as an example.** Thrust measures how collimated the energy is, $T=\max_{\vec u_n}
-\sum_i|\vec p_i\cdot\vec u_n|/\sum_i|\vec p_i|$. Its distribution has a peak in the two-jet region, a tail in the
+**The thrust distribution, as an example.** Thrust measures how collimated the energy is, $T=\max_{\vec u_n} \sum_i|\vec p_i\cdot\vec u_n|/\sum_i|\vec p_i|$.
+Its distribution has a peak in the two-jet region, a tail in the
 three-jet region, and the tail's normalisation is $\alpha_s$-suppressed. The measured tail gives one of the most
 precise determinations of $\alpha_s(M_Z)$, and the precision is limited by the same hadronisation corrections the
 category does not compute.

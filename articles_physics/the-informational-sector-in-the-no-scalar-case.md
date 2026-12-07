@@ -186,8 +186,6 @@ And it does not claim a grading change, because the grading is the algebra's.
 5. The entropy is the gauge–fermion entropy, with no scalar term.
 6. The composition answer is the parent's, because the fermion representation did not move.
 7. The fermionic Fock space is $2^{16}=65536$; the same in the parent and the case.
-8. The case's algebra is a strict subalgebra; $S(
-ho|_{\mathfrak A})\ge S(
 8. The case's algebra is a strict subalgebra; $S(\rho|_{\mathfrak A})\ge S(\rho)$ and no subtraction is claimed.
 9. No degeneracy: the degenerate-scalar leaf's sixteen flat directions have no counterpart.
 

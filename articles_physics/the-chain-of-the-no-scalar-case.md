@@ -85,8 +85,8 @@ $$
 and the three terms' coefficients sum to $b_{0}=12$. The gauge and ghost terms give the $+44/3$; the fermion
 term gives the $-8/3$. No fourth term exists, because there is no scalar determinant to contribute the $-2/3$.
 
-**Why the fermion term is the whole of the matter.** In the parent the exponent also has $-\operatorname{Tr}\ln
-K_{\Xi}$, the scalar's determinant, and a mixed term from the Yukawa coupling's expansion. Both are absent. The
+**Why the fermion term is the whole of the matter.** In the parent the exponent also has $-\operatorname{Tr}\ln K_{\Xi}$,
+the scalar's determinant, and a mixed term from the Yukawa coupling's expansion. Both are absent. The
 case's matter content in the exponent is a single trace-log, and that is the chain's structural simplification.
 
 ## The Connected Functional

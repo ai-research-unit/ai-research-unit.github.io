@@ -30,8 +30,8 @@ computation. $\Gamma$'s derivatives are the 1PI vertices; LSZ puts the external 
 
 ### 4. The amplitudes
 
-$gg\to gg$ from $AAA$ and $AAAA$; $q\bar q\to gg$ from two $\bar\xi A\xi$; $qg\to qg$ from one of each; $q\bar
-q\to q\bar q$. No scalar channel and no longitudinal gauge state to include.
+$gg\to gg$ from $AAA$ and $AAAA$; $q\bar q\to gg$ from two $\bar\xi A\xi$; $qg\to qg$ from one of each; $q\bar q\to q\bar q$.
+No scalar channel and no longitudinal gauge state to include.
 
 ### 5. Simpler on the matter side only
 

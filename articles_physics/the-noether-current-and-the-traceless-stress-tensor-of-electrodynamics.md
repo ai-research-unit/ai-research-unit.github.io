@@ -46,8 +46,8 @@ $$
 
 the last equality because $A_{\imath}$ appears only through $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$, so
 $\partial\mathcal L_{\mathrm{em}}/\partial A_{\imath}=-2\piϙQ\bar\psi\gamma_{\imath}\psi$, the $i$ of the
-kinetic term cancelling the $i$ inside the covariant derivative. The scalar, when present, adds its own term, $ϙ\,\Xi^{\natural}i\overleftrightarrow{\partial}
-_{\imath}\Xi$.
+kinetic term cancelling the $i$ inside the covariant derivative. The scalar, when present, adds its own term,
+$ϙ\,\Xi^{\natural}i\overleftrightarrow{\partial} _{\imath}\Xi$.
 
 **Why it is the source.** The field equation of the connection is $\partial_{\jmath} F_{\jmath\imath}=J_{\imath}$: the
 current the theorem produces is exactly the right-hand side of Maxwell's equation, not a different object that happens
@@ -121,8 +121,8 @@ T_{\imath\jmath}=T^{\text{can}}_{\imath\jmath}
 \Sigma_{\alpha\imath\jmath}=-\Sigma_{\imath\alpha\jmath}.
 $$
 
-Because $\Sigma$ is antisymmetric in its first two indices, $\partial_{\jmath} T_{\imath\jmath}=\partial_{\jmath}
-T^{\text{can}}_{\imath\jmath}$: the divergence of the improvement vanishes identically, so the conserved densities are
+Because $\Sigma$ is antisymmetric in its first two indices, $\partial_{\jmath} T_{\imath\jmath}=\partial_{\jmath} T^{\text{can}}_{\imath\jmath}$:
+the divergence of the improvement vanishes identically, so the conserved densities are
 unchanged. What changes is the distribution of the stress, and the change is exactly what is needed to make it
 symmetric and gauge invariant.
 
@@ -145,10 +145,10 @@ The three lines are the reason the improvement is not cosmetic: the canonical te
 $T_{0i}$ is $-E_j\partial_iA_j$, which is not the Poynting vector and is not gauge invariant. The improved object is
 the one that appears in the fluid slot and in the gravity coupling.
 
-**The check by components.** $T_{00}=F_{0\alpha}F_{0\alpha}-\tfrac14F^{2}=|\vec E|^{2}-\tfrac14\cdot
-2(|\vec B|^{2}-|\vec E|^{2})=\tfrac12(|\vec E|^{2}+|\vec B|^{2})$, using $F_{0i}=E_i$, $F_{ij}=\epsilon_{ijk}B_k$ and
-$F^{2}=2(|\vec B|^{2}-|\vec E|^{2})$. $T_{0i}=F_{0\alpha}F_{i\alpha}=F_{0j}F_{ij}=E_j\epsilon_{ijk}B_k=(\vec E\times
-\vec B)_i$. Both are the textbook expressions, and both come out of the same display.
+**The check by components.** $T_{00}=F_{0\alpha}F_{0\alpha}-\tfrac14F^{2}=|\vec E|^{2}-\tfrac14\cdot 2(|\vec B|^{2}-|\vec E|^{2})=\tfrac12(|\vec E|^{2}+|\vec B|^{2})$,
+using $F_{0i}=E_i$, $F_{ij}=\epsilon_{ijk}B_k$ and $F^{2}=2(|\vec B|^{2}-|\vec E|^{2})$.
+$T_{0i}=F_{0\alpha}F_{i\alpha}=F_{0j}F_{ij}=E_j\epsilon_{ijk}B_k=(\vec E\times \vec B)_i$. Both are the textbook
+expressions, and both come out of the same display.
 
 **The symmetry demanded three times.** The gravity coupling needs a symmetric tensor because it contracts with a
 symmetric metric; the fluid slot needs one because a stress that is not symmetric has a spurious couple; and the
@@ -196,8 +196,8 @@ a consistency condition and not a coincidence, and it is checked by computing bo
 
 ## The Matter's Stress
 
-**The fermion's canonical tensor.** $T^{\text{can}}_{\imath\jmath}=\tfrac{i}{2}\bigl(\bar\psi\gamma_{\imath}
-\partial_{\jmath}\psi-\partial_{\jmath}\bar\psi\gamma_{\imath}\psi\bigr)-\delta_{\imath\jmath}\mathcal L$ is not
+**The fermion's canonical tensor.** $T^{\text{can}}_{\imath\jmath}=\tfrac{i}{2}\bigl(\bar\psi\gamma_{\imath} \partial_{\jmath}\psi-\partial_{\jmath}\bar\psi\gamma_{\imath}\psi\bigr)-\delta_{\imath\jmath}\mathcal L$
+is not
 symmetric either; the Belinfante improvement with the spin current of the spinor makes it symmetric, and the result is
 the standard symmetric tensor whose $T_{00}$ is $\psi^{\dagger}H\psi$.
 
@@ -206,8 +206,8 @@ pressure and a shear. A spin fluid adds a couple stress, and the Frenkel conditi
 current is divergence-free in the right sense. The Korteweg stress of a density gradient is constitutive and not
 bookkeeping, and the article records it here because it is the one place where the fluid's stress is not the field's.
 
-**The conservation law.** $\partial_{\jmath} T_{\imath\jmath}=F_{\imath\alpha}\partial_{\jmath} F_{\jmath\alpha}
--\tfrac12F_{\alpha\beta}\partial_{\imath} F_{\alpha\beta}$. Using $\partial_{\jmath} F_{\jmath\alpha}=J_\alpha$ and the
+**The conservation law.** $\partial_{\jmath} T_{\imath\jmath}=F_{\imath\alpha}\partial_{\jmath} F_{\jmath\alpha} -\tfrac12F_{\alpha\beta}\partial_{\imath} F_{\alpha\beta}$.
+Using $\partial_{\jmath} F_{\jmath\alpha}=J_\alpha$ and the
 Bianchi identity, the right-hand side is $F_{\imath\alpha}J_\alpha$: the divergence of the field's stress equals minus
 the force density on the matter, and the total — field plus matter — is conserved. That is the balance the force slot
 uses, and it is the same identity as the Lorentz force written as a divergence.

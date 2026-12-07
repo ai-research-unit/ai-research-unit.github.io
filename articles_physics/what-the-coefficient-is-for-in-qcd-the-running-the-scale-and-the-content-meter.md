@@ -226,8 +226,8 @@ category's three statements of this number agree.
 **The transmutation check.** $\Lambda=\mu_0e^{-2\pi/b_0\alpha_s(\mu_0)}$ with $\alpha_s(M_Z)=0.1179$, $b_0=\tfrac{23}{3}$
 gives $\Lambda$ of order $3.27\times10^{-18}$, which is the quoted value. The check is dimensional and numerical.
 
-**The trace-anomaly check.** $\langle\Theta\rangle=(\beta/2g_s)\langle G^2\rangle+\sum m_f(1+\gamma_{m_f})
-\langle\bar qq\rangle$ reproduces the lattice's mass decomposition to the accuracy of the truncation. The check is the
+**The trace-anomaly check.** $\langle\Theta\rangle=(\beta/2g_s)\langle G^2\rangle+\sum m_f(1+\gamma_{m_f}) \langle\bar qq\rangle$
+reproduces the lattice's mass decomposition to the accuracy of the truncation. The check is the
 sum's normalisation, which is fixed by the same convention as the density's.
 
 **The threshold check.** Each flavour changes $b_0$ by $2/3$ and each change is visible in the measured slope. The check

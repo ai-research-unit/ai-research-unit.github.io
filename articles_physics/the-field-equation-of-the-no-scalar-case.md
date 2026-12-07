@@ -35,8 +35,8 @@ the solutions to *The Solutions* and the identities to *The Gauge Identity, the 
 
 ## The Connection Equation
 
-**The variation.** Varying $\mathcal L_{1}$ with respect to $A_{a,\jmath}$ gives $\sum_{\imath}D_{\imath}
-F_{a,\imath\jmath}$, the covariant divergence of the curvature, with no scalar contribution because
+**The variation.** Varying $\mathcal L_{1}$ with respect to $A_{a,\jmath}$ gives $\sum_{\imath}D_{\imath} F_{a,\imath\jmath}$,
+the covariant divergence of the curvature, with no scalar contribution because
 $\mathcal L_{1}$ contains no scalar. Varying $\mathcal L_{2}$ gives the current: the fermion bilinear
 $\bar\xi\gamma_{\jmath}t_{a}\xi$, multiplied by $g_{4}$ from the vertex.
 
@@ -116,9 +116,7 @@ adjoint. The article states the current here and does not differentiate it.
 
 ## The Energy-Momentum's Conservation
 
-**The tensor.** $\Theta_{\imath\jmath}=F_{a,\imath\kappa}F_{a,\jmath}^{\ \ \kappa}-\tfrac14g_{\imath\jmath}
-F_{a,\kappa\lambda}F_{a}^{\ \kappa\lambda}+\tfrac{i}{2}\bar\xi\gamma_{(\imath}
-\overleftrightarrow{D}_{\jmath)}\xi$, the gauge and fermion parts and no scalar part.
+**The tensor.** $\Theta_{\imath\jmath}=F_{a,\imath\kappa}F_{a,\jmath}^{\ \ \kappa}-\tfrac14g_{\imath\jmath} F_{a,\kappa\lambda}F_{a}^{\ \kappa\lambda}+\tfrac{i}{2}\bar\xi\gamma_{(\imath} \overleftrightarrow{D}_{\jmath)}\xi$, the gauge and fermion parts and no scalar part.
 
 **The divergence.** $\sum_{\jmath}\partial_{\jmath}\Theta_{\imath\jmath}=0$ on shell: the gauge part's
 divergence is the connection equation contracted with $F$, and the fermion part's is the Dirac equation

@@ -154,8 +154,8 @@ article's subject in one sentence.
 
 ## The Axioms
 
-**Which axioms.** The corpus's axioms of biquaternionic analysis — the algebra, the derivative $\partial/\partial
-R_{\imath}$, the single-valuedness of the functions, the unit metric $g=\mathrm{diag}(1,1,1,1)$ — and the model's
+**Which axioms.** The corpus's axioms of biquaternionic analysis — the algebra, the derivative $\partial/\partial R_{\imath}$,
+the single-valuedness of the functions, the unit metric $g=\mathrm{diag}(1,1,1,1)$ — and the model's
 axioms built on them.
 
 **Why they survive.** Because they are statements about the arena: the algebra of the coordinates, the definition

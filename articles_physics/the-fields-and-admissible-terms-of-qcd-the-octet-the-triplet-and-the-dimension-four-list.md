@@ -334,8 +334,8 @@ triplet and antitriplet indices are contracted; $G\tilde G$ is invariant and add
 dimension; the magnetic moment fails by dimension; the pseudoscalar fails by parity.
 
 **The representation checks.** $\mathbf 3\otimes\bar{\mathbf 3}=\mathbf 1\oplus\mathbf 8$ gives the singlet mass
-operator and the octet current; $\mathbf 8\otimes\mathbf 8=\mathbf 1\oplus\mathbf 8\oplus\mathbf 8\oplus\mathbf{10}
-\oplus\overline{\mathbf{10}}\oplus\mathbf{27}$ gives the gluon's self-couplings and the reason the four-gluon vertex has
+operator and the octet current; $\mathbf 8\otimes\mathbf 8=\mathbf 1\oplus\mathbf 8\oplus\mathbf 8\oplus\mathbf{10} \oplus\overline{\mathbf{10}}\oplus\mathbf{27}$
+gives the gluon's self-couplings and the reason the four-gluon vertex has
 two independent colour structures.
 
 ## Summary of Notation

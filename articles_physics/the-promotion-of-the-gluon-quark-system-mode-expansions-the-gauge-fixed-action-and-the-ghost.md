@@ -149,15 +149,14 @@ G_{a,\imath}(x)=\int\!\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}\su
 $$
 
 with $\omega_k=|\vec k|$, two transverse polarisation vectors per colour, and the commutator
-$[a_{a,\lambda}(\vec k),a^\dagger_{b,\lambda'}(\vec k')]=(2\pi)^3\delta_{ab}\delta_{\lambda\lambda'}
-\delta^{(3)}(\vec k-\vec k')$.
+$[a_{a,\lambda}(\vec k),a^\dagger_{b,\lambda'}(\vec k')]=(2\pi)^3\delta_{ab}\delta_{\lambda\lambda'} \delta^{(3)}(\vec k-\vec k')$.
 
 **What the expansion shows.** Two things at once: the eight colour states are a label on the ladder operators and not a
 spacetime structure, and the two polarisations are the transverse directions of the momentum. The colour index does
 nothing to the mode functions, which is the canonical-road version of the dictionary's boundary.
 
-**The quark's modes.** $q_f(x)=\int\!\frac{\mathrm d^3p}{(2\pi)^3}\frac{1}{\sqrt{2E_p}}\sum_s
-\bigl[b_{f,i,s}(\vec p)u_{i,s}(p)e^{-ipx}+d^\dagger_{f,i,s}(\vec p)v_{i,s}(p)e^{ipx}\bigr]$ with the triplet index
+**The quark's modes.** $q_f(x)=\int\!\frac{\mathrm d^3p}{(2\pi)^3}\frac{1}{\sqrt{2E_p}}\sum_s \bigl[b_{f,i,s}(\vec p)u_{i,s}(p)e^{-ipx}+d^\dagger_{f,i,s}(\vec p)v_{i,s}(p)e^{ipx}\bigr]$
+with the triplet index
 $i$ carried by the operators and the spinors carrying the spin. The anticommutators are the standard ones, and the
 colour index is inert.
 
@@ -296,8 +295,8 @@ check that the measure's story and the diagram's story are the same story.
 
 ## Checks
 
-**The commutator check.** $[G_{a,\imath}(\vec x),\Pi_{b,\jmath}(\vec y)]=i\delta_{ab}\delta_{\imath\jmath}
-\delta^{(3)}(\vec x-\vec y)$ with $\Pi$ the canonical momentum, which the gauge-fixed action produces. The check is
+**The commutator check.** $[G_{a,\imath}(\vec x),\Pi_{b,\jmath}(\vec y)]=i\delta_{ab}\delta_{\imath\jmath} \delta^{(3)}(\vec x-\vec y)$
+with $\Pi$ the canonical momentum, which the gauge-fixed action produces. The check is
 that the interaction does not change the equal-time bracket, which it does not because it contains no time derivatives
 of the connection.
 

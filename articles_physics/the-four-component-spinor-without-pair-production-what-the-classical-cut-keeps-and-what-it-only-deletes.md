@@ -77,8 +77,8 @@ energy–momentum tensor is the Dirac stress tensor. Nothing in this paragraph c
 a classical functional of a commuting (or anticommuting) spinor, and it is the same functional for every value of
 the constant.
 
-**The energy's sign.** The energy density of a plane-wave mode of momentum $\mathbf p$ is $\pm\sqrt{\mathbf
-p^{2}+m^{2}}$, and the sign is the sign of the mode. A classical field built from both signs therefore has an
+**The energy's sign.** The energy density of a plane-wave mode of momentum $\mathbf p$ is $\pm\sqrt{\mathbf p^{2}+m^{2}}$,
+and the sign is the sign of the mode. A classical field built from both signs therefore has an
 energy that is not bounded below: the negative-energy modes can be excited without limit, because there is no
 Pauli principle to fill them and no Fermi sea to make the vacuum stable. That is the corner's real price, and it
 is not the pair-production rate. The quantised theory pays it by filling the sea; the classical corner either

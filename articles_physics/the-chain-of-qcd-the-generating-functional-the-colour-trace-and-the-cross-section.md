@@ -73,8 +73,8 @@ partons to hadrons is outside it, which is why section 6 needed a separate artic
 
 ## The Generating Functional, Written
 
-**The definition.** $Z[J,\bar\eta,\eta]=\int\mathcal DG\,\mathcal Dq\,\mathcal D\bar q\,
-\exp\{iS_{\mathrm{gf}}+i\!\int\!\bigl(G_{a,\imath}J_{a,\imath}+\bar\eta q+\bar q\eta\bigr)\bigr\}$, with the sources
+**The definition.** $Z[J,\bar\eta,\eta]=\int\mathcal DG\,\mathcal Dq\,\mathcal D\bar q\, \exp\{iS_{\mathrm{gf}}+i\!\int\!\bigl(G_{a,\imath}J_{a,\imath}+\bar\eta q+\bar q\eta\bigr)\bigr\}$,
+with the sources
 in the adjoint and the triplet respectively and $S_{\mathrm{gf}}$ the gauge-fixed action of the promotion article.
 
 **The sources' index structure.** $J_{a,\imath}$ carries the same two indices as the gluon, so the source is an octet
@@ -135,8 +135,8 @@ the amplitude a scalar in colour. For two generators the trace is $\tfrac12\delt
 $\tfrac14(d_{abc}+if_{abc})$; for four it is a combination of the two invariant tensors.
 
 **In the squared amplitude.** Squaring and summing over colours produces $\sum_a\mathrm{Tr}(T_aXT_aY)$, which is the
-colour factor of the exchange. The identity $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij}
-\delta_{kl})$ is what evaluates it, and the second term is the one that distinguishes $\mathrm{SU}(N_c)$ from
+colour factor of the exchange. The identity $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij} \delta_{kl})$
+is what evaluates it, and the second term is the one that distinguishes $\mathrm{SU}(N_c)$ from
 $\mathrm{U}(N_c)$.
 
 **In the loop.** A closed gluon loop gives $\mathrm{Tr}(T_aT_b)=T_R\delta_{ab}$ with the trace over the adjoint
@@ -217,8 +217,8 @@ $\Gamma$ have the same dimension — none — and the loop terms carry powers of
 coupling over $16\pi^{2}$.
 
 **The trace identities.** $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$, $\mathrm{Tr}(T_a)=0$,
-$\mathrm{Tr}(T_aT_bT_c)=\tfrac14(d_{abc}+if_{abc})$, $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c}
-\delta_{ij}\delta_{kl})$. Four identities, consistent with one another, and all four are used in the Feynman-rules
+$\mathrm{Tr}(T_aT_bT_c)=\tfrac14(d_{abc}+if_{abc})$, $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c} \delta_{ij}\delta_{kl})$.
+Four identities, consistent with one another, and all four are used in the Feynman-rules
 article.
 
 **The average factors.** A gluon's $2(N_c^2-1)=16$, a quark's $2N_c=6$. The two numbers reproduce the $R$ ratio's

@@ -234,8 +234,8 @@ $$
 +\Bigl(2\piϙ\Bigr)^{2}A_{\imath} A_{\imath}\,\Xi^{\natural}\Xi ,
 $$
 
-with $\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi=\Xi^{\natural}i\partial_{\imath}\Xi-(\partial_{\imath}
-\Xi^{\natural})i\Xi$. The middle term is the scalar's three-point vertex, with a momentum factor where the fermion's
+with $\Xi^{\natural}i\overleftrightarrow{\partial}_{\imath}\Xi=\Xi^{\natural}i\partial_{\imath}\Xi-(\partial_{\imath} \Xi^{\natural})i\Xi$.
+The middle term is the scalar's three-point vertex, with a momentum factor where the fermion's
 has none; the last is the **seagull**, a four-point structure with two photons and no derivative.
 
 **Why the seagull is not a new row.** It is the second-order term of one expansion, so its coefficient is fixed by the

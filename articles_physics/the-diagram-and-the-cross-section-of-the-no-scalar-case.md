@@ -53,8 +53,8 @@ S_{f}(k)=\frac{i\,\varepsilon\!\cdot\!\gamma k}{k^{2}},
 $$
 
 with the corpus's $\varepsilon$-weighted contraction. It is the inverse of the quadratic kernel
-$\mathcal K_{f}=-i\varepsilon\!\cdot\!\gamma k$, and it is massless: the numerator is $\varepsilon\!\cdot\!\gamma
-k$ and there is no $m$ to add to it.
+$\mathcal K_{f}=-i\varepsilon\!\cdot\!\gamma k$, and it is massless: the numerator is $\varepsilon\!\cdot\!\gamma k$
+and there is no $m$ to add to it.
 
 **The missing fourth.** The parent's scalar propagator $i/(k^{2}-\mu_{\Xi})$ and its trace-direction partner are
 absent, and with them the mixed propagators that the scalar's mass matrix produces. The case's propagator matrix

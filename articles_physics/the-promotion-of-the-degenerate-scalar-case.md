@@ -97,8 +97,7 @@ determinants and the scalar determinant. The promotion does not remove them; *Th
 
 ## The Sixteen-Fold Multiplet and the Fock Space
 
-**The one-particle space.** The free theory's one-particle space is $\mathbb C^{16}\otimes L^{2}(\mathbb
-R^{3})$,
+**The one-particle space.** The free theory's one-particle space is $\mathbb C^{16}\otimes L^{2}(\mathbb R^{3})$,
 with the mass $\mu_{\Xi}$ on every factor. The free Hamiltonian is $\mu_{\Xi}$ times the identity on the
 internal
 factor plus the kinetic term, so $\mathrm{O}(16)$ commutes with it and the multiplet is exact at the free level.

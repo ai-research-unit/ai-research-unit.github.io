@@ -103,8 +103,8 @@ to be told that the strong one is different in kind.
 colour generators annihilate the physical states, so an observable is an operator that commutes with them and the
 algebra is the commutant of the colour algebra's representation.
 
-**Why the commutant is not a tensor factor.** A tensor factor would require $\mathcal H=\mathcal H_{\mathrm{obs}}
-\otimes\mathcal H_{\mathrm{colour}}$ with the algebra acting on the first factor alone. The physical states are the
+**Why the commutant is not a tensor factor.** A tensor factor would require $\mathcal H=\mathcal H_{\mathrm{obs}} \otimes\mathcal H_{\mathrm{colour}}$
+with the algebra acting on the first factor alone. The physical states are the
 colour-singlets, and the singlet subspace is not of that form: a singlet is a sum of products,
 $|q\bar q\rangle=\tfrac1{\sqrt3}\sum_i|i\rangle|\bar i\rangle$, and the sum is not a product. The entanglement is
 built in.

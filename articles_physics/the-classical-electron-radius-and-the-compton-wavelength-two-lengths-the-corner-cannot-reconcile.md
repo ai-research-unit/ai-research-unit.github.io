@@ -100,8 +100,8 @@ quantum and the other carries the coupling.
 has one length unit and must import the second, and the import is $\alpha$: a number the corner cannot compute but
 can measure.
 
-**The chain through the cross section.** $r_e$ fixes Thomson's $\sigma_T=8\pi r_e^{2}/3=6.652\times10^{-29}\ \mathrm
-m^{2}$. $\lambda_{m_e}$ fixes the scale at which the photon's wavelength becomes comparable with the electron's
+**The chain through the cross section.** $r_e$ fixes Thomson's $\sigma_T=8\pi r_e^{2}/3=6.652\times10^{-29}\ \mathrm m^{2}$.
+$\lambda_{m_e}$ fixes the scale at which the photon's wavelength becomes comparable with the electron's
 phase, and therefore where the classical Thomson formula must fail. The two ends of the chain are the corner's two
 lengths, and the middle link is a measurement.
 

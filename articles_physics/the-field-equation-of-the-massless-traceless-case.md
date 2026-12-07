@@ -174,11 +174,11 @@ $\delta\Xi=\varepsilon\,e^{ikx}$ the symbol is $k^{2}\mathbb 1+H$, and the dispe
 $\omega^{2}=\mathbf k^{2}+h_{i}$ with $h_{i}$ the eigenvalues of $H$.
 
 **Three backgrounds, three symbols.** At $\bar\Xi=0$ the mass matrix vanishes and the symbol is $k^{2}$ on all
-sixteen components: the dispersion is $\omega=\lvert\mathbf k\rvert$ fifteen times and $\omega=\sqrt{\mathbf
-k^{2}+4\mu_{s}}$ once. At $\bar\Xi=\phi D$ the symbol is $k^{2}+H(D)$, whose fifteen eigenvalues are the pattern
+sixteen components: the dispersion is $\omega=\lvert\mathbf k\rvert$ fifteen times and $\omega=\sqrt{\mathbf k^{2}+4\mu_{s}}$
+once. At $\bar\Xi=\phi D$ the symbol is $k^{2}+H(D)$, whose fifteen eigenvalues are the pattern
 of the solutions article; the modes with $h_{i}>0$ have a gap and the ones with $h_{i}=0$ do not. At a
-background on an edge of the bounded cone the gap closes on a whole subspace, and $\omega=\lvert\mathbf
-k\rvert$ on it — the massless directions are not a point but a manifold, and the fluctuation operator's kernel
+background on an edge of the bounded cone the gap closes on a whole subspace, and $\omega=\lvert\mathbf k\rvert$ on it
+— the massless directions are not a point but a manifold, and the fluctuation operator's kernel
 has the dimension of that manifold's tangent space.
 
 **Why the symbol is enough for the loop.** The one-loop effective action is

@@ -89,8 +89,8 @@ F_{\imath\jmath}F_{\imath\jmath},\qquad
 $$
 
 Every other two-derivative contraction of $A$ is either $F^{2}$ rewritten (because $\partial A\partial A$ splits into
-the antisymmetric part, which is $F^{2}/4$, and the symmetric part, which is $\partial_{\imath} A_{\jmath}\partial_{\imath}
-A_{\jmath}$ and is not invariant on its own but combines with $(\partial\cdot A)^{2}$ into a total derivative plus
+the antisymmetric part, which is $F^{2}/4$, and the symmetric part, which is $\partial_{\imath} A_{\jmath}\partial_{\imath} A_{\jmath}$
+and is not invariant on its own but combines with $(\partial\cdot A)^{2}$ into a total derivative plus
 $F^{2}$), or a gauge-dependent quantity. The split is worth writing, because it is where a naive count goes wrong:
 
 $$

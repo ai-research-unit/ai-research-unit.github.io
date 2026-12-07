@@ -243,8 +243,8 @@ velocity is therefore gauge invariant, and the phase is not; the phase's only ga
 modulo the connection. A closed loop in space encloses a phase winding of $2\pi$ per flux quantum $h/ϙ$; for the
 electron that quantum is $h/e=4.136\times10^{-15}\ \mathrm{Wb}$.
 
-**The canonical bracket.** The phase and the number are conjugate, $[\varsigma(\vec x),n(\vec y)]=i(h/2\pi)\delta^{3}
-(\vec x-\vec y)$, and the bracket is the chart's definition of the density as the momentum of the phase. Integrating it
+**The canonical bracket.** The phase and the number are conjugate, $[\varsigma(\vec x),n(\vec y)]=i(h/2\pi)\delta^{3} (\vec x-\vec y)$,
+and the bracket is the chart's definition of the density as the momentum of the phase. Integrating it
 against the charge gives
 
 $$

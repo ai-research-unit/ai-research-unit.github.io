@@ -160,8 +160,8 @@ result is exact and simple.
 logarithm is the sum over the sixteen eigenvalues and not sixteen times one logarithm. The sixteenth power
 survives only where the sixteen eigenvalues coincide, and they coincide only at the origin.
 
-**The consistency check.** At the origin the two expressions must agree, and they do: $M^{2}=\mu_{\Xi}\mathbb
-1$, sixteen equal eigenvalues, sixteen equal logarithms. That the agreement is exact is the statement that the
+**The consistency check.** At the origin the two expressions must agree, and they do: $M^{2}=\mu_{\Xi}\mathbb 1$,
+sixteen equal eigenvalues, sixteen equal logarithms. That the agreement is exact is the statement that the
 deletion's tree-level spectrum is degenerate; that it fails away from the origin is the statement that the
 degeneracy is a point.
 

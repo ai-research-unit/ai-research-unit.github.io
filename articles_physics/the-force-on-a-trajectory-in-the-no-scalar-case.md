@@ -131,8 +131,8 @@ The precession's right-hand side is zero and $Q$ is constant; the trajectory is 
 charge vector. The case's non-abelian content is invisible in this background, which is why it is the wrong
 example for the precession and the right one for the Lorentz term.
 
-**A plane wave.** Take $A_{a,\imath}=\varepsilon_{a,\imath}f(k\!\cdot\!r)$ with $k^{2}=0$ and $k\!\cdot\!
-\varepsilon_{a}=0$. The transport's generator is $\dot r^{\jmath}A_{b,\jmath}$, and on a null trajectory parallel
+**A plane wave.** Take $A_{a,\imath}=\varepsilon_{a,\imath}f(k\!\cdot\!r)$ with $k^{2}=0$ and $k\!\cdot\! \varepsilon_{a}=0$.
+The transport's generator is $\dot r^{\jmath}A_{b,\jmath}$, and on a null trajectory parallel
 to $k$ the contraction $k^{\jmath}A_{b,\jmath}$ vanishes in the light-cone gauge. The charge is then constant
 along the curve, and the trajectory is the classical null geodesic of the wave. The example is the case's
 cleanest exact solution of the pair, and it is the one the eikonal approximation uses.
@@ -161,8 +161,8 @@ applications article's elastic table.
 
 ## The Covariant Conservation, Read on a Trajectory
 
-**The current.** The trajectory's charge defines a current $j_{a,\jmath}(r)=\int\mathrm ds\;Q_{a}(s)
-\dot r_{\jmath}\delta^{4}(r-r(s))$, and the two Wong equations are exactly the statement that this current is
+**The current.** The trajectory's charge defines a current $j_{a,\jmath}(r)=\int\mathrm ds\;Q_{a}(s) \dot r_{\jmath}\delta^{4}(r-r(s))$,
+and the two Wong equations are exactly the statement that this current is
 covariantly conserved: $\sum_{\jmath}D_{\jmath}j_{a,\jmath}=0$.
 
 **Why this is the same statement as the field equation's.** The field equation's consistency required

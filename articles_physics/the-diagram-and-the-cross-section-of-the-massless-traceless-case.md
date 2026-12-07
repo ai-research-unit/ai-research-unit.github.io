@@ -166,8 +166,8 @@ potential's logarithm are the same running seen from two sides. That identity is
 the case's only consistency condition between its amplitude article and its coefficient article.
 
 **The resummation.** The logarithm is large when $s\gg m_{\text{IR}}^{2}$, and the resummation is the standard
-one: the cross section is the exponential of the integrated anomalous dimension, $\sigma\sim\sigma_{0}
-(s/m_{\text{IR}}^{2})^{\gamma}$ with $\gamma=g_{\text{eff}}^{2}/16\pi^{2}$. In the case $m_{\text{IR}}$ is not a
+one: the cross section is the exponential of the integrated anomalous dimension, $\sigma\sim\sigma_{0} (s/m_{\text{IR}}^{2})^{\gamma}$
+with $\gamma=g_{\text{eff}}^{2}/16\pi^{2}$. In the case $m_{\text{IR}}$ is not a
 parameter but the curvature at the minimum, so the resummed cross section is a function of $\phi_{*}$ and
 therefore of the direction — the one place where a cross section knows about the condensate.
 

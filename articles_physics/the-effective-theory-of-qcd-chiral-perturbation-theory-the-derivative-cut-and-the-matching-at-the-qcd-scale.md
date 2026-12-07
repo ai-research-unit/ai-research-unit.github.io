@@ -193,8 +193,8 @@ inside the gauge theory.
 **The field.** $h_v(x)$ with $v$ the quark's four-velocity and $\slashed v\,h_v=h_v$. The propagator is
 $i(1+\slashed v)/2(v\cdot k+i\epsilon)$: no mass in the denominator, and the residual momentum $k$ is small.
 
-**The Lagrangian.** $\mathcal L_{\mathrm{HQET}}=\bar h_v(iv\cdot D)h_v+\dfrac{1}{2m_Q}\bar h_v(i\slashed D_\perp)^2h_v
-+\dfrac{g_s}{4m_Q}\bar h_v\sigma_{\imath\jmath}G_{\imath\jmath}h_v+\dots$, with the first correction the kinetic energy
+**The Lagrangian.** $\mathcal L_{\mathrm{HQET}}=\bar h_v(iv\cdot D)h_v+\dfrac{1}{2m_Q}\bar h_v(i\slashed D_\perp)^2h_v +\dfrac{g_s}{4m_Q}\bar h_v\sigma_{\imath\jmath}G_{\imath\jmath}h_v+\dots$,
+with the first correction the kinetic energy
 and the second the chromomagnetic moment.
 
 **What the expansion explains.** That the heavy quark's spin and the light degrees of freedom decouple at leading

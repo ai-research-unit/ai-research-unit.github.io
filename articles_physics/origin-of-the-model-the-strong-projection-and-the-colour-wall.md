@@ -250,8 +250,8 @@ $\mathbb{B}\otimes\mathfrak{su}(3)$. The algebra acts on the spacetime index and
 every operation that touches the spacetime index alone — the exterior derivative, the Hodge star on a fixed colour
 component, the split into electric and magnetic parts — is the algebra's and is exact.
 
-**Reachable: the curvature's definition.** $\tilde G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-
-\partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$ is a definition, and the only part of it the algebra
+**Reachable: the curvature's definition.** $\tilde G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}- \partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$
+is a definition, and the only part of it the algebra
 supplies is the antisymmetrised derivative. The commutator term is a matrix product in the colour space, which is
 associativity applied to an imported product.
 
@@ -260,8 +260,8 @@ identity, and the identity $\sum_{\imath} D_{\imath}\tilde G_{a,\imath\jmath}=0$
 this for free and it is worth naming as free: it is the one structural result that an imported non-abelian group
 supplies without any extra input.
 
-**Reachable: minimal coupling.** The prescription $\partial_{\imath}\mapsto D_{\imath}=\partial_{\imath}-ig_sG_{a,\imath}
-T_a$ is the same prescription the electrodynamic category uses with $T_a=1$, and the algebra's role in it is to
+**Reachable: minimal coupling.** The prescription $\partial_{\imath}\mapsto D_{\imath}=\partial_{\imath}-ig_sG_{a,\imath} T_a$
+is the same prescription the electrodynamic category uses with $T_a=1$, and the algebra's role in it is to
 provide the derivative. The tensor structure is the colour space's.
 
 **Unreachable: the triplet.** $\mathbb{B}\cong M_2(\mathbb{C})$ has one simple module, $\mathbb{C}^2$, and every
