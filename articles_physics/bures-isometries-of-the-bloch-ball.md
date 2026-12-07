@@ -158,7 +158,7 @@ So the boundary is near in the Bures metric and unreachable in the group. Every 
 
 The group survives on the boundary, where it acts conformally and not isometrically. The boundary is the set of pure states, a sphere, and the congruence group acts on it by Möbius transformations. A Möbius map scales the round metric by a point-dependent factor and preserves every angle. The check is the isotropy of the scale factor: at a hundred random points and boosts, the two principal scale factors of the map agree to $1.2\times10^{-6}$, which is the accuracy of the finite-difference probe and not a defect of the map.
 
-The lengths change, and the change is large. Two orthogonal pure states are at $1.570796$ rad on the sphere; after a boost of rapidity $1$ they are at $0.952036$ rad. So the boundary metric is not preserved and its conformal class is.
+The lengths change, and the change is large. Two orthogonal pure states are at $1.570796$ on the sphere; after a boost of rapidity $1$ they are at $0.952036$. So the boundary metric is not preserved and its conformal class is.
 
 This is the resolution of the apparent contradiction between the two pictures. The Bures metric sees no boost inside the ball, and the group sees every boost on the boundary up to scale. The two statements are consistent because a conformal map is not an isometry: it preserves the angles and the circles, which is what the celestial-sphere article uses, and it does not preserve the distances, and distance is what the Bures metric measures.
 
@@ -198,7 +198,7 @@ The Bures metric is the metric of the channel category, and a boost is not a cha
 
 Four consequences follow, and each is a number. The pole moves to latitude $\arcsin(\tanh\theta_{\mathrm{rpd}})$, so purity is a frame-dependent coordinate. Two states at radii $0.30$ and $0.35$ reverse their order under a boost of rapidity one, becoming $0.8642$ and $0.5612$. The pure boundary is at the finite Bures distance $\pi/4$, and the gap along such a path closes as $e^{-\theta_{\mathrm{rpd}}}$, so the third law is a statement about the group parameter and not about distance.
 
-What survives is the conformal class of the boundary. A boost scales the round metric of the pure-state sphere by a point-dependent factor and by the same factor in every direction at a point — the two principal scale factors agree to $1.2\times10^{-6}$ — while the lengths change, from $1.570796$ to $0.952036$ rad on the sample pair. So the group acts on the boundary by conformal maps, and that is the only place where the full six-dimensional action is visible in the geometry of the state space.
+What survives is the conformal class of the boundary. A boost scales the round metric of the pure-state sphere by a point-dependent factor and by the same factor in every direction at a point — the two principal scale factors agree to $1.2\times10^{-6}$ — while the lengths change, from $1.570796$ to $0.952036$ on the sample pair. So the group acts on the boundary by conformal maps, and that is the only place where the full six-dimensional action is visible in the geometry of the state space.
 
 ## Summary of Notation
 
