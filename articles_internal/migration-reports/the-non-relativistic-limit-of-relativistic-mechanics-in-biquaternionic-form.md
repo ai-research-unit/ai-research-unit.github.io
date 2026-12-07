@@ -1,6 +1,6 @@
 # the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form
 
-**Units: done and committed. The $c$-pass: held, and written out here.** Twenty-three $c$ sites in the article,
+**Units: done and committed. The $c$-pass: applied 2026-12-06 — see the last section, which supersedes the "held" wording below.** Twenty-three $c$ sites in the article,
 nineteen in the mirror; the pair now prints nine zeros and one sentence in each file, which is §*F*'s case exactly —
 a page can be clean and not be migrated.
 
@@ -51,3 +51,40 @@ The remaining fifteen sites are $\beta=v/c\to\beta=v$ and the $ic\,e_t$ in the e
 two summary sections — mechanical once the six above are decided. **The decisions are the six above and none needs a
 new rule**: $c$ is the vacuum anchor throughout this page (there is no medium in it), so §*E* applies without
 exception. The pass is queued, not blocked.
+
+## The $c$-pass, applied 2026-12-06
+
+**The anchor goes, the ratio stays — and that corrects the list this report wrote earlier.** The earlier section said
+"$c$ is the vacuum anchor throughout this page" and listed $\beta=v/c\to\beta=v$. The second half is wrong: $v/c$ is
+a ratio before the convention names it, so it survives (the authority article, *A velocity is the one row the physics had
+already written as a ratio*; 343 sites in the corpus, 184 of them on sweep-clean pages). $\beta=\lvert\vec v\rvert/c$
+stays everywhere, including the notation table and both summaries.
+
+What collapses is `c` multiplying a slot, or standing for a speed:
+
+| site | before | after | article / mirror |
+|---|---|---|---|
+| element | $\gamma(ic\,e_t+\vec v)$ | $\gamma(i\,e_t+\vec v)$ | 6 / 5 |
+| the two parts | "$\gamma c$ and $\gamma v$" | "$\gamma$ and $\gamma v$" | 1 / 1 |
+| norm | $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ | $=-1$ | 4 / 3 |
+| difference of squares | $\gamma^{2}(-c^{2}+\vec v^{2})=-c^{2}$ | $\gamma^{2}(-1+\vec v^{2})=-1$ | 1 / 1 |
+| excess | $\tfrac{1}{c}\lvert i\gamma c\,e_t\rvert=\gamma$ | $\lvert i\gamma\,e_t\rvert=\gamma$ | 1 / 1 |
+| the rule | $i\,c(1+\beta^{2}/2)e_t$ | $i(1+\beta^{2}/2)e_t$ | 1 / 1 |
+| table, four rows | $ic\rho$, $imc$, $\frac{3}{8}ic\beta^{4}$, $a'_{t,0}/c$, $\vec v/c$ | $i\rho$, $im$, $\frac{3}{8}i\beta^{4}$, $a'_{t,0}$, $\vec v$ | 4 / 4 |
+| energy and momentum | $E=\gamma mc^{2}$, $E=mc^{2}(1+\beta^{2}/2)$, $\mathcal{E}=E-mc^{2}$ | $E=\gamma m$, $E=m(1+\beta^{2}/2)$, $\mathcal{E}=E-m$ | 3 / 2 |
+| constraint squared | $E^{2}=p^{2}c^{2}+m^{2}c^{4}$ | $E^{2}=p^{2}+m^{2}$ | 1 / 1 |
+| field ratio | $\lvert\vec B\rvert/\lvert\vec E\rvert=\beta/c$ | $=\beta$ | 1 / 1 |
+| electron scale | $mc^{2}=1.670\times10^{-23}$ | $m=1.670\times10^{-23}$ | 1 / 1 |
+| material time | $r'_t=c\,t$ | $r'_t=t$ | 1 / 1 |
+| "in units of $c$" | the excess, and the norm's units | dropped, the quantity is the fraction | 2 / 1 |
+
+**Three sentences needed rewriting, not substituting.** (1) The convention clause "$c=1/\sqrt{\epsilon\mu}$ is the
+speed of light in the medium, $c_{0}$ its vacuum value" became "Throughout, $c$ is the light speed, $\beta=\lvert\vec
+v\rvert/c$": no value is asserted, no medium is claimed, and the unused $c_0$ is gone — writing $c=1$ there would assert
+$\epsilon\mu=1$ for every medium, the error recorded on the Lorentz-force page. (2) "The constant is not a knob … not on
+$c$; setting $c\to\infty$ would contradict the Maxwell equations" now says $c$ is fixed at $1$ and is not varied, which
+is the same argument without the counterfactual that these units forbid. (3) A mechanical pass left "the square of the
+vector part, in units of $c^{2}$, is twice the excess" with its comma and no preposition; the read caught it.
+
+Sweep `PASS (0 hard, 0 review)` article, `PASS (0 hard, 1 review)` mirror — the review hit is the documented `mixed`
+false positive on a Planck number beside $\beta=0.01$, $0.10$, $0.50$, $0.90$. Gate `PASS (0 hard hits)` on both.
