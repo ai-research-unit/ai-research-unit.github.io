@@ -69,12 +69,14 @@ decomposition and a lattice number, and the article on hadron structure says so 
 
 ## The Chiral Condensate
 
-**The observable.** The order parameter of the broken chiral symmetry, of order $-(250\ \mathrm{MeV})^3$, extracted
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The observable.** The order parameter of the broken chiral symmetry, of order $-2\times5.452\times10^{-61}$, extracted
 from the Gell-Mann–Oakes–Renner relation and from the lattice.
 
 **What the category supplies.** Its role, not its value. The condensate is what breaks
 $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$, what makes the pions Goldstone bosons, and what gives the quark a
-constituent mass of order $300\ \mathrm{MeV}$ rather than its current mass of a few.
+constituent mass of order $9.803\times10^{-21}$ rather than its current mass of a few.
 
 **What it does not supply.** The dynamics that forms it. The gap is the same gap as the bound-state problem's: a
 non-perturbative condensation is not visible at any order of the perturbation series, which is precisely why it is
@@ -201,8 +203,8 @@ theorem of the category.
 The proton's mass, spin and radius are the three quantities every popular account of QCD quotes, and the category's
 relation to each is different.
 
-**The mass.** The proton's mass is $938.27\ \mathrm{MeV}$, and the sum of its valence quark masses is about
-$9\ \mathrm{MeV}$. The rest comes from the field energy and from the trace anomaly: the decomposition
+**The mass.** The proton's mass is $3.066\times10^{-20}$, and the sum of its valence quark masses is about
+$2.941\times10^{-22}$. The rest comes from the field energy and from the trace anomaly: the decomposition
 $M=\sum_qM_q+M_g+M_a$ attributes a fraction to the quark kinetic and mass terms, a fraction to the gluon's
 energy-momentum, and a fraction to the anomaly. The lattice supplies the fractions; the category supplies the
 operators whose matrix elements they are.
@@ -230,7 +232,7 @@ not, because it follows from the chiral Lagrangian's coefficients and the measur
 The condensate is the one vacuum expectation value the category uses quantitatively, and its relation to the pion mass
 is the category's cleanest non-perturbative statement that is also a theorem.
 
-**The order parameter.** $\langle\bar qq\rangle=\langle\bar uu+\bar dd\rangle\approx-2(250\ \mathrm{MeV})^3$. It is
+**The order parameter.** $\langle\bar qq\rangle=\langle\bar uu+\bar dd\rangle\approx-1.090\times10^{-60}$. It is
 nonzero in the vacuum and it vanishes above the chiral transition, which is what makes it an order parameter for the
 chiral symmetry's breaking.
 
@@ -243,8 +245,8 @@ $$
 ties the pion mass, the decay constant, the quark masses and the condensate in one line. Every factor is separately
 defined and the relation is a consequence of the chiral symmetry's breaking pattern, not a model assumption.
 
-**What the relation tests.** Take $f_\pi=92\ \mathrm{MeV}$, $m_\pi=139\ \mathrm{MeV}$, and $m_u+m_d\approx7\ \mathrm{MeV}$:
-the relation gives $\langle\bar qq\rangle\approx-(270\ \mathrm{MeV})^3$, consistent with the lattice. A reader who
+**What the relation tests.** Take $f_\pi=3.006\times10^{-21}$, $m_\pi=4.542\times10^{-21}$, and $m_u+m_d\approx2.287\times10^{-22}$:
+the relation gives $\langle\bar qq\rangle\approx-6.867\times10^{-61}$, consistent with the lattice. A reader who
 wants a single number showing that the chiral picture is quantitatively right should check this one.
 
 **Why the condensate is in this article and not in the density.** It is not a parameter of the density; it is a
@@ -256,7 +258,7 @@ computing them.
 scale $\Lambda_{\mathrm{QCD}}$, and the category states the phenomenon and refuses the mechanism. The lattice computes
 the condensate as a function of the quark masses; the category takes the result.
 
-**The temperature dependence, in one sentence.** The condensate falls to zero at $T\approx156\ \mathrm{MeV}$, which is
+**The temperature dependence, in one sentence.** The condensate falls to zero at $T\approx5.098\times10^{-21}$, which is
 the chiral transition the thermodynamics article describes, and its vanishing is what makes the pion massive and the
 chiral symmetry restored in the plasma.
 
@@ -298,8 +300,7 @@ $b_0=11-\tfrac23N_f$, matching the one-loop article's diagrammatic result. Two c
 **The Callan–Gross check.** $2xF_1=F_2$ holds at leading order for spin-half partons, and the measured violation is
 proportional to $\alpha_s$ with the computed coefficient.
 
-**The GMOR check.** $m_\pi^2f_\pi^2=-2(m_u+m_d)\langle\bar qq\rangle$ gives $\langle\bar qq\rangle\approx-(270\
-\mathrm{MeV})^3$ from measured inputs, consistent with the lattice's $-(250\ \mathrm{MeV})^3$ within the truncation.
+**The GMOR check.** $m_\pi^2f_\pi^2=-2(m_u+m_d)\langle\bar qq\rangle$ gives $\langle\bar qq\rangle\approx-6.867\times10^{-61}$ from measured inputs, consistent with the lattice's $-2\times5.452\times10^{-61}$ within the truncation.
 
 **The mass-decomposition check.** The quark-mass contribution to the proton is $\approx1\%$, the quark energy
 $\approx30\%$, the gluon energy $\approx40\%$, and the anomaly the remainder. The sum is the proton mass, and no term

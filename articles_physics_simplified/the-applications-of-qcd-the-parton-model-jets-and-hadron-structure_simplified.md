@@ -42,7 +42,9 @@ A cross section for exactly $n$ partons is infrared divergent; a jet cross secti
 Mass: a few per cent from quark masses, the rest from the trace anomaly. Spin: the sum rule defines the terms, the lattice measures them. Radius: a form factor's slope. All three are matrix elements in a state the category cannot produce.
 
 ### 11. The chiral condensate and GMOR
-$m_\pi^2f_\pi^2=-2(m_u+m_d)\langle\bar qq\rangle$ ties the pion's mass to the condensate. With measured inputs it gives $\langle\bar qq\rangle\approx-(270\ \mathrm{MeV})^3$, consistent with the lattice.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+$m_\pi^2f_\pi^2=-2(m_u+m_d)\langle\bar qq\rangle$ ties the pion's mass to the condensate. With measured inputs it gives $\langle\bar qq\rangle\approx-6.867\times10^{-61}$, consistent with the lattice.
 
 ### 12. What the parton model assumes and what it proves
 Assumes incoherence, universality and perturbativity; proves asymptotic freedom, factorisation and the cancellation theorems. The interpretive gloss — "the proton is made of partons" — is neither a theorem nor a measurement.
