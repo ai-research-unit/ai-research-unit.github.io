@@ -37,7 +37,9 @@ $$
 
 ## How to Read the Table
 
-**The rule for a band.** A vector is gapped in a band when its energy lies between the band's floor and its ceiling. A band also inherits the vectors that earlier stages made heavy. Apply the rule to the third row and the six leptoquarks at $233\ \mathrm{TeV}$ fall inside it, not above it.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The rule for a band.** A vector is gapped in a band when its energy lies between the band's floor and its ceiling. A band also inherits the vectors that earlier stages made heavy. Apply the rule to the third row and the six leptoquarks at $7.6136\times10^{-15}$ fall inside it, not above it.
 
 **Why gapless plus gapped exceeds the dimension.** The gapless column is the group's own vectors. The gapped column is everything heavy that is still in the spectrum. In the third row the counts are twelve and nine; their sum is twenty-one, which is the number of vector fields below the point. The group's dimension, twelve, counts only the first column.
 
@@ -57,11 +59,11 @@ $$
 
 **The charges.** $B-L$ is a gauge direction here, and it is the direction $iD$ that the vacuum will later take. There is no colour, no weak isospin and no hypercharge to speak of, because none of those groups exists.
 
-**What the universe is like.** A plasma in which every field is gapless. Nothing is heavy, so nothing decouples. There is no confinement: $b_0>0$ makes the coupling grow downward, but it reaches order one only at $29\ \mathrm{GeV}$, four decades below the phase's floor, where $\mathrm{SU}(4)$ is no longer the symmetry. The phase is perturbative throughout, with $\alpha_4/\pi=0.018$ at its lower end. There are no hadrons, no nuclei and no atoms, and no stable composite of any kind. Baryon number is not a symmetry of the spectrum: the sextet that would violate it is gapless, and only $B-L$ is a charge.
+**What the universe is like.** A plasma in which every field is gapless. Nothing is heavy, so nothing decouples. There is no confinement: $b_0>0$ makes the coupling grow downward, but it reaches order one only at $9.4761\times10^{-19}$, four decades below the phase's floor, where $\mathrm{SU}(4)$ is no longer the symmetry. The phase is perturbative throughout, with $\alpha_4/\pi=0.018$ at its lower end. There are no hadrons, no nuclei and no atoms, and no stable composite of any kind. Baryon number is not a symmetry of the spectrum: the sextet that would violate it is gapless, and only $B-L$ is a charge.
 
 ## The Restructuring: A Group of Zero Width
 
-**The event.** $\mu_\Xi$ crosses zero and the origin becomes a maximum. The minimum moves to $\langle\Xi\rangle=v_CD$ with $D=\operatorname{diag}(-3,1,1,1)$ the direction and $v_C$ the magnitude. The lepton-line declaration and the trace condition $\ell+3q=0$ force the direction; the magnitude, $v_C=68.2\ \mathrm{TeV}$, is the one free number.
+**The event.** $\mu_\Xi$ crosses zero and the origin becomes a maximum. The minimum moves to $\langle\Xi\rangle=v_CD$ with $D=\operatorname{diag}(-3,1,1,1)$ the direction and $v_C$ the magnitude. The lepton-line declaration and the trace condition $\ell+3q=0$ force the direction; the magnitude, $v_C=2.2285\times10^{-15}$, is the one free number.
 
 **The group at the point.** $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$: dimension $8+1+3+3=15$, rank $2+1+1+1=5$. This is the left–right symmetric group. Its dimension equals $\mathfrak{su}(4)$'s and its rank exceeds it by two.
 
@@ -78,12 +80,12 @@ $$
 **The sextet's mass.** The vacuum lifts the six to
 
 $$
-m^{2}=32v^{2}=16g_4^{2}v_C^{2}=M_X^{2},\qquad M_X=4g_4v_C=233\ \mathrm{TeV}.
+m^{2}=32v^{2}=16g_4^{2}v_C^{2}=M_X^{2},\qquad M_X=4g_4v_C=7.6136\times10^{-15}.
 $$
 
 The factor $32=2\cdot(1-(-3))^{2}$ is the vacuum's spread of eigenvalues, and $4g_4=3.41$ is the coupling's factor. The sextet is massless above the point and heavy below it; it is not heavy above.
 
-**The bound.** $K_L\to\mu e$ at tree level, through one leptoquark propagator, gives $M_X\gtrsim271\,C\ \mathrm{TeV}$, with $C$ the generation mixing. At $C=1$ the floor is $271\ \mathrm{TeV}$; the adopted $233\ \mathrm{TeV}$ is $C=0.86$.
+**The bound.** $K_L\to\mu e$ at tree level, through one leptoquark propagator, gives $M_X\gtrsim8.8553\times10^{-15}\,C$, with $C$ the generation mixing. At $C=1$ the floor is $8.8553\times10^{-15}$; the adopted $7.6136\times10^{-15}$ is $C=0.86$.
 
 ### The Goldstones
 
@@ -107,7 +109,7 @@ The factor $32=2\cdot(1-(-3))^{2}$ is the vacuum's spread of eigenvalues, and $4
 
 **Gapless.** Twelve: eight gluons, three weak vectors, one hypercharge vector.
 
-**Gapped.** Nine: the six leptoquarks at $233\ \mathrm{TeV}$, and $W_R^{\pm}$ and $Z_R$ at the restructuring. The three right-handed vectors are heavy at the point's own scale, which is why the band's group is twelve-dimensional and not fifteen.
+**Gapped.** Nine: the six leptoquarks at $7.6136\times10^{-15}$, and $W_R^{\pm}$ and $Z_R$ at the restructuring. The three right-handed vectors are heavy at the point's own scale, which is why the band's group is twelve-dimensional and not fifteen.
 
 **The content is chiral.** Left-handed fields are doublets of $\mathrm{SU}(2)_L$; right-handed fields are singlets. Above the point both chiralities sat in the same multiplets. This is the band in which the word *chiral* first has content. The electric charge is not yet formed: it is $Q_{\mathrm{em}}=T_{3L}+Y$, and $Y$ is still a symmetry.
 
@@ -117,13 +119,13 @@ $$
 \frac{1}{g_Y^{2}}=\frac{1}{g_R^{2}}+\frac{1}{4g_{B-L}^{2}} .
 $$
 
-**The prediction that fails.** Equal couplings at the boundary, $g_3=g_{B-L}=g_4$ with $g_R=g_L$, force $\sin^{2}\theta_W=\tfrac38$ at the threshold. The measured couplings are met, instead, four decades apart — at $1.0\times10^{13}\ \mathrm{GeV}$ and $9.8\times10^{16}\ \mathrm{GeV}$. No single threshold satisfies the condition. The band's couplings are therefore parameters and not predictions.
+**The prediction that fails.** Equal couplings at the boundary, $g_3=g_{B-L}=g_4$ with $g_R=g_L$, force $\sin^{2}\theta_W=\tfrac38$ at the threshold. The measured couplings are met, instead, four decades apart — at $3.2676\times10^{-7}$ and $3.2023\times10^{-3}$. No single threshold satisfies the condition. The band's couplings are therefore parameters and not predictions.
 
 **What the universe is like.** A deconfined plasma of quarks, leptons, gluons and weak vectors. Electroweak symmetry is unbroken, so no fermion has a mass and the photon does not exist as a distinct state; the neutral vectors are unrotated. The sextet and the right-handed triplet are heavy and integrated out, so their effects are contact terms suppressed by $1/M_X^{2}$. There are no hadrons: the band's floor is two to six decades above the confinement scale. The proton is stable, and not because $B$ is a symmetry: the sextet carries $B-L=\pm\tfrac43$ and cannot couple two quarks, so no diquark vertex exists. $B$ itself survives by accident of the content.
 
 ## Below the Weak Scale
 
-**The event.** The electroweak vacuum value $v=246\ \mathrm{GeV}$ breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ to $\mathrm{U}(1)_{\mathrm{em}}$. Three Goldstones are eaten and become the longitudinal modes of $W^{\pm}$ and $Z$.
+**The event.** The electroweak vacuum value $v=8.0384\times10^{-18}$ breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ to $\mathrm{U}(1)_{\mathrm{em}}$. Three Goldstones are eaten and become the longitudinal modes of $W^{\pm}$ and $Z$.
 
 **The group.** $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$: dimension $8+1=9$, rank $2+1=3$. The rank falls by one because two rank-one factors have become one.
 
@@ -133,7 +135,7 @@ $$
 
 **The charges.** $T_{3L}$ and $Y$ are lost at $v$. The electric charge and the strong charge survive, and they are the only two. Lepton number is broken just below the restructuring, by the right-handed neutrino's Majorana mass.
 
-**What the universe is like.** Above $\Lambda_{\mathrm{QCD}}\approx300\ \mathrm{MeV}$ it is still a plasma, now with massive weak vectors and massive fermions. Below it, $\alpha_s$ reaches order one, colour confines, and hadrons form; then nuclei and atoms. The model adds nothing to this band. Its content is the Standard Model's, its group is the Standard Model's, and every prediction it makes here is the Standard Model's.
+**What the universe is like.** Above $\Lambda_{\mathrm{QCD}}\approx9.8029\times10^{-21}$ it is still a plasma, now with massive weak vectors and massive fermions. Below it, $\alpha_s$ reaches order one, colour confines, and hadrons form; then nuclei and atoms. The model adds nothing to this band. Its content is the Standard Model's, its group is the Standard Model's, and every prediction it makes here is the Standard Model's.
 
 ## The Two Ledgers
 
@@ -189,7 +191,7 @@ The scalar term is the trap. $\Xi$ has sixteen real components but is one real f
 
 **Between the restructuring and the weak scale.** $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, twelve gapless vectors and nine heavy, chiral fermions, a deconfined plasma, and a unification condition that fails by four decades.
 
-**Below the weak scale.** $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, nine gapless and twelve heavy, confinement at $300\ \mathrm{MeV}$, and nothing the Standard Model does not already have.
+**Below the weak scale.** $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, nine gapless and twelve heavy, confinement at $9.8029\times10^{-21}$, and nothing the Standard Model does not already have.
 
 **The one sentence.** The universe has three phases and one transition; the transition is a point because the group it passes through has a rank that no band could hold.
 
@@ -198,8 +200,8 @@ The scalar term is the trap. $\Xi$ has sixteen real components but is one real f
 | symbol | meaning |
 | --- | --- |
 | $Q$ | the energy at which the ladder is read; the electric charge is written $Q_{\mathrm{em}}$ |
-| $M_{\mathrm{VR}}$ | the restructuring energy, $2.5\times10^{2}\ \mathrm{TeV}$, bounded below |
-| $M_X$ | the sextet energy, $233\ \mathrm{TeV}$ |
+| $M_{\mathrm{VR}}$ | the restructuring energy, $8.1691\times10^{-15}$, bounded below |
+| $M_X$ | the sextet energy, $7.6136\times10^{-15}$ |
 | $v_C$, $v$ | the restructuring and electroweak vacuum values |
 | $g_4$, $\alpha_4$ | the primordial coupling and its fine-structure constant |
 | $b_0$ | the one-loop coefficient, $34/3$ |
