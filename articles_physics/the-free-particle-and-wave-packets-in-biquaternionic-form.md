@@ -2,6 +2,8 @@
 
 ----> <a href="../articles_physics_simplified/the-free-particle-and-wave-packets-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 
 ## Introduction
 
@@ -26,7 +28,7 @@ The conventions are those of the companion articles and of `Conventions in the B
 The momentum operator is
 
 $$
-\tilde p = -i\,\frac{h}{2\pi}\vec\nabla_\Phi  = \sum_{\imath\in\{x,y,z\}}  \vec e_{\imath} p_{\imath}, \qquad p_{\imath} = -i\,\frac{h}{2\pi}\partial/\partial R_{\imath}.
+\tilde p = -i\,\frac{1}{2\pi}\vec\nabla_\Phi  = \sum_{\imath\in\{x,y,z\}}  \vec e_{\imath} p_{\imath}, \qquad p_{\imath} = -i\,\frac{1}{2\pi}\partial/\partial R_{\imath}.
 $$
 
 Each coefficient $p_{\imath}$ is purely imaginary as a complex scalar, and each is paired with a real quaternion unit, so $\tilde p$ has a purely imaginary vector part: it is **Hermitian**,
@@ -64,22 +66,22 @@ This is the first instance of a pattern that recurs throughout the subcategory: 
 The free biquaternion Schrödinger equation is
 
 $$
-\boxed{\;i\,\frac{h}{2\pi}\partial/\partial r'_t \tilde{Ξ} = H \tilde{Ξ},
+\boxed{\;i\,\frac{1}{2\pi}\partial/\partial r'_t \tilde{Ξ} = H \tilde{Ξ},
 \qquad
-H =\frac{p^{2}}{2\,m}\,e_t = -\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi  e_t\;},
+H =\frac{p^{2}}{2\,m}\,e_t = -\frac{1}{8\pi^{2}\nu_m}\Delta_\Phi  e_t\;},
 $$
 
 Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
-with $\tilde{Ξ}$ a field on space taking values in the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}$. The Hamiltonian is central. Writing $H = h_t e_t$ with $h_t = -\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi$, the equation reads
+with $\tilde{Ξ}$ a field on space taking values in the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}$. The Hamiltonian is central. Writing $H = h_t e_t$ with $h_t = -\frac{1}{8\pi^{2}\nu_m}\Delta_\Phi$, the equation reads
 
-$$i\,\frac{h}{2\pi}\partial/\partial r'_t \tilde{Ξ} = h_t e_t \tilde{Ξ} = h_t \tilde{Ξ},
+$$i\,\frac{1}{2\pi}\partial/\partial r'_t \tilde{Ξ} = h_t e_t \tilde{Ξ} = h_t \tilde{Ξ},
 $$
 
 and because $e_t$ acts as the identity on every module, the biquaternion equation is componentwise the ordinary scalar Schrödinger equation. Under the isomorphism $\mathsf{M}_2$, the Hamiltonian is $\mathsf{M}_2(H) = h_t I_2$. The generator of the free evolution,
 
 $$
--\frac{2\pi iH}{h}= \frac{i\,c}{4\pi\nu_m}\Delta_\Phi e_t \in \mathbb{B}_{\Phi},
+-2\pi iH= \frac{i\,c}{4\pi\nu_m}\Delta_\Phi e_t \in \mathbb{B}_{\Phi},
 $$
 
 lies in the **material sector**, as every generator of a $*$-unitary flow does in this framework: it is imaginary in the scalar direction and real in the vector direction, with vanishing vector part here.
@@ -98,27 +100,27 @@ $$
 
 so that $\vec\nu_\Phi = \nu_{\Phi x} \vec e_x + \nu_{\Phi y} \vec e_y + \nu_{\Phi z} \vec e_z$ is a real quaternion. The exponential is a central element of $\mathbb{B}$, because its exponent is a purely imaginary scalar. Substitution gives
 
-$$i\,\frac{h}{2\pi}\,c\partial/\partial r'_t \tilde{Ξ}_{2\pi\vec\nu_\Phi} =hf_{\mathrm{frq}}\,\tilde{Ξ}_{2\pi\vec\nu_\Phi},
+$$i\,\frac{1}{2\pi}\partial/\partial r'_t \tilde{Ξ}_{2\pi\vec\nu_\Phi} =f_{\mathrm{frq}}\,\tilde{Ξ}_{2\pi\vec\nu_\Phi},
 \qquad
-H \tilde{Ξ}_{2\pi\vec\nu_\Phi} =\frac{h^{2}\,4\pi^{2}\nu_{\Phi}^{2}}{8\pi^{2}\,m}\,\tilde{Ξ}_{2\pi\vec\nu_\Phi},
+H \tilde{Ξ}_{2\pi\vec\nu_\Phi} =\frac{4\pi^{2}\nu_{\Phi}^{2}}{8\pi^{2}\,m}\,\tilde{Ξ}_{2\pi\vec\nu_\Phi},
 $$
 
 so the equation is satisfied for every constant $\xi$ provided
 
 $$
-\boxed{\;hf_{\mathrm{frq}}=\frac{h^{2}\,4\pi^{2}\nu_{\Phi}^{2}}{8\pi^{2}\,m}
+\boxed{\;f_{\mathrm{frq}}=\frac{4\pi^{2}\nu_{\Phi}^{2}}{8\pi^{2}\,m}
 \qquad\Longleftrightarrow\qquad
 \omega(2\pi\vec\nu_\Phi) = \frac{c 4\pi^{2}\nu_{\Phi}^2}{4\pi\nu_m}\;}.
 $$
 
 Two features of the solution are the whole content of the plane-wave section. First, the **energy does not depend on $\xi$**: the two components of the spinor are degenerate, because the Hamiltonian is central. Second, the phase is central, so it multiplies both components equally and generates no relative phase. Neither of these is an assumption; both follow from $H \in \mathbb{B}_{C}$.
 
-The momentum acts on the plane wave as a left multiplication by a fixed algebra element. Using $p_{\imath} \exp(i\theta_{\mathrm{spa}}) =h\,2\pi\nu_{\Phi}\exp(i\theta_{\mathrm{spa}})$,
+The momentum acts on the plane wave as a left multiplication by a fixed algebra element. Using $p_{\imath} \exp(i\theta_{\mathrm{spa}}) =2\pi\nu_{\Phi}\exp(i\theta_{\mathrm{spa}})$,
 
 $$
 \tilde p\,\tilde{Ξ}_{\vec\nu_\Phi} = \sum_{\imath\in\{x,y,z\}}  \vec e_{\imath} p_{\imath} \tilde{Ξ}_{\vec\nu_\Phi}
-=\frac{h}{2\pi}\sum_{\imath\in\{x,y,z\}}  \nu_{\Phi k} \vec e_{\imath}\, \tilde{Ξ}_{\vec\nu_\Phi}
-=h\,\vec\nu_\Phi\,\tilde{Ξ}_{\vec\nu_\Phi},
+=\frac{1}{2\pi}\sum_{\imath\in\{x,y,z\}}  \nu_{\Phi k} \vec e_{\imath}\, \tilde{Ξ}_{\vec\nu_\Phi}
+=\vec\nu_\Phi\,\tilde{Ξ}_{\vec\nu_\Phi},
 $$
 
 and therefore
@@ -159,11 +161,11 @@ $$
 whose biquaternion norm is
 
 $$
-\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}  = \langle\tilde P_{\Phi},\tilde P_{\Phi}\rangle_{\natural}/\frac{1}{4\pi^{2}}=\frac{(2\pi)^{2} \tilde{P}_{\Phi}\,\tilde{P}_{\Phi}^{\natural}}{h^{2}}= -\frac{\omega^2}{c^2} + 4\pi^{2}\nu_{\Phi}^2
+\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}  = \langle\tilde P_{\Phi},\tilde P_{\Phi}\rangle_{\natural}/\frac{1}{4\pi^{2}}=\frac{(2\pi)^{2} \tilde{P}_{\Phi}\,\tilde{P}_{\Phi}^{\natural}}= -\frac{\omega^2}{c^2} + 4\pi^{2}\nu_{\Phi}^2
 = 4\pi^{2}\nu_{\Phi}^2\left(1 - \frac{4\pi^{2}\nu_{\Phi}^2}{4\,4\pi^{2}\nu_m^{2}}\right).
 $$
 
-For the non-relativistic dispersion the wave four-vector is **spacelike** for every $\nu_{\Phi} < 2\nu_m$, so the free non-relativistic particle never sits on the light cone: its wave four-vector is not a zero divisor. It touches the null cone only at $\nu_{\Phi} = 2\nu_m$, where $h\,2\pi\nu_{\Phi}= 2mc$ and the non-relativistic dispersion is already outside its domain. The free non-relativistic solutions therefore live strictly inside the invertible (spacelike) region of $\mathbb{B}_{\Phi}$; the null cone, which the last article of this subcategory treats as a physical locus, is reached only by genuinely massless propagation. This is the material-sector counterpart of the fact that the free particle has $E = p^2 c/(2\,m\,c)$ rather than $E = pc$. Here $\nu_{\Phi}=\frac{p}{h}$ is the momentum wave number.
+For the non-relativistic dispersion the wave four-vector is **spacelike** for every $\nu_{\Phi} < 2\nu_m$, so the free non-relativistic particle never sits on the light cone: its wave four-vector is not a zero divisor. It touches the null cone only at $\nu_{\Phi} = 2\nu_m$, where $2\pi\nu_{\Phi}= 2mc$ and the non-relativistic dispersion is already outside its domain. The free non-relativistic solutions therefore live strictly inside the invertible (spacelike) region of $\mathbb{B}_{\Phi}$; the null cone, which the last article of this subcategory treats as a physical locus, is reached only by genuinely massless propagation. This is the material-sector counterpart of the fact that the free particle has $E = p^2 c/(2\,m\,c)$ rather than $E = pc$. Here $\nu_{\Phi}=p$ is the momentum wave number.
 
 ### Normalisation
 
@@ -186,7 +188,7 @@ $$
 In the continuum, with the normalisation factor $(2\pi)^{-3/2}$,
 
 $$
-\int d^3r\;2\,\mathrm{Sc}\!\left(\tilde{Ξ}_{\vec\nu_\Phi}^{\dagger} \tilde{Ξ}_{\vec\nu_2}\right) = h^{3} \delta^{(3)}(\vec\nu_\Phi - \vec\nu_2).
+\int d^3r\;2\,\mathrm{Sc}\!\left(\tilde{Ξ}_{\vec\nu_\Phi}^{\dagger} \tilde{Ξ}_{\vec\nu_2}\right) = \delta^{(3)}(\vec\nu_\Phi - \vec\nu_2).
 $$
 
 Two norms must be kept apart here. The **probability density** of a spinor field is
@@ -233,18 +235,18 @@ for all times, where $Ξ$ solves the **scalar** free Schrödinger equation. The 
 
 ### The continuity equation and the current
 
-The probability current is obtained from the equation and its adjoint. Since $H$ is Hermitian and central, $\tilde{Ξ}^{\dagger}$ obeys $i\,\frac{h}{2\pi}\partial/\partial r'_t\,\tilde{Ξ}^{\dagger} = -\tilde{Ξ}^{\dagger} H$, and combining the two equations gives
+The probability current is obtained from the equation and its adjoint. Since $H$ is Hermitian and central, $\tilde{Ξ}^{\dagger}$ obeys $i\,\frac{1}{2\pi}\partial/\partial r'_t\,\tilde{Ξ}^{\dagger} = -\tilde{Ξ}^{\dagger} H$, and combining the two equations gives
 
 $$
 \partial/\partial r'_t\!\left(\tilde{Ξ}^{\dagger}\tilde{Ξ}\right)
-=\frac{1}{i\,\frac{h}{2\pi}}\left(\tilde{Ξ}^{\dagger} H\tilde{Ξ} - (H\tilde{Ξ})^\dagger\tilde{Ξ}\right)
+=\frac{2\pi}{i}\left(\tilde{Ξ}^{\dagger} H\tilde{Ξ} - (H\tilde{Ξ})^\dagger\tilde{Ξ}\right)
 =\frac{c}{4\pi i\nu_m}\sum_{\imath\in\{x,y,z\}}\left(\tilde{Ξ}^{\dagger} \partial^2/\partial R_{\imath}^2\,\tilde{Ξ} - (\partial^2/\partial R_{\imath}^2\,\tilde{Ξ})^\dagger\tilde{Ξ}\right).
 $$
 
 Each term is a divergence. Defining the **current vector**
 
 $$
-J_{\imath} =\frac{h}{2\pi i\,m}\,\mathrm{Sc}\!\left(\tilde{Ξ}^{\dagger} \partial/\partial R_{\imath}\,\tilde{Ξ} - (\partial/\partial R_{\imath}\,\tilde{Ξ})^\dagger\tilde{Ξ}\right),
+J_{\imath} =\frac{1}{2\pi i\,m}\,\mathrm{Sc}\!\left(\tilde{Ξ}^{\dagger} \partial/\partial R_{\imath}\,\tilde{Ξ} - (\partial/\partial R_{\imath}\,\tilde{Ξ})^\dagger\tilde{Ξ}\right),
 $$
 
 one obtains the continuity equation
@@ -255,7 +257,7 @@ $$
 \rho = 2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ}).
 $$
 
-For a plane wave of momentum $h\,\vec\nu_\Phi$ the current is $\vec J =\frac{h\,\rho\,2\pi\vec\nu_\Phi}{2\pi m}= \rho\,\vec v_g$, as it must be. For a general packet, $\vec J = \rho\,\vec v_g$ holds only where the packet is locally monochromatic, which is the usual situation for a broad packet.
+For a plane wave of momentum $h\,\vec\nu_\Phi$ the current is $\vec J =\frac{\rho\,2\pi\vec\nu_\Phi}{2\pi m}= \rho\,\vec v_g$, as it must be. For a general packet, $\vec J = \rho\,\vec v_g$ holds only where the packet is locally monochromatic, which is the usual situation for a broad packet.
 
 The current is a **material-sector** object in the following sense: it is built from the plain form of the spinor with its gradient, read as the plain pairing, and it is a real spatial vector, hence the spatial part of an element of $\mathbb{B}_{\Phi}$; the density is twice the scalar part of a Hermitian element of $\mathbb{B}_{\Psi}$. The continuity equation thus pairs an $\mathbb{B}_{\Psi}$ density with an $\mathbb{B}_{\Phi}$ current, exactly as the sector assignment of the framework requires.
 
@@ -292,7 +294,7 @@ $$
 s(r'_t) = s_0\sqrt{1 + \left(\frac{r'_t}{2s_0^2\,2\pi\nu_m}\right)^2}\;}.
 $$
 
-The centre moves at the group velocity $v_0 =\frac{h\,k_{0}}{2\pi m}$, and the width grows as $s(r'_t)$. The spreading is negligible for $r'_t \ll \tau$ and linear for $r'_t \gg \tau$, where
+The centre moves at the group velocity $v_0 =\frac{k_{0}}{2\pi m}$, and the width grows as $s(r'_t)$. The spreading is negligible for $r'_t \ll \tau$ and linear for $r'_t \gg \tau$, where
 
 $$
 \tau = \dfrac{2s_0^2\,2\pi\nu_m}{c}
@@ -304,7 +306,7 @@ The closed forms above were checked numerically. Using the density-width normali
 
 ### Stationary phase and the classical trajectory
 
-The packet integral is dominated, for large $r'_t$ or small $\frac{h}{2\pi}$, by the stationary points of its phase. Writing the exponent for the free case,
+The packet integral is dominated, for large $r'_t$ or a small action quantum, by the stationary points of its phase. Writing the exponent for the free case,
 
 $$
 \theta_{\mathrm{pha}}(\vec\nu_\Phi) = \vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) - \frac{c \nu_{\Phi}^2}{2\,\nu_m}r'_t,
@@ -318,7 +320,7 @@ $$
 (r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = c\,2\pi\vec\nu_\Phi/\nu_mr'_t = \vec v_g r'_t .
 $$
 
-The stationary wave vector is the one whose group velocity carries it to the observation point, so the stationary phase is the **classical free trajectory**: the packet centre moves uniformly at $\vec v_g = \vec p/m$. This is the free-particle case of the general semiclassical statement that the phase of the wave function at a point is the classical action accumulated along the trajectory reaching it. For a packet of mean momentum $h\,k_{0}$, the phase at the centre is $\frac{h\,k_{0}^{2}\,r'_{t}}{4\pi \,m}$ up to the $ik_{t}^{\prime}x$ term, which is the classical action $S_{\mathrm{cl}} = p_0^2r'_t/2m$; the exact Gaussian envelope above carries precisely this phase, as the term $-\frac{i\,h\,k_{0}^{2}\,r'_{t}}{4\pi \,m}$ in $Ξ(r_x,r'_t)$ shows.
+The stationary wave vector is the one whose group velocity carries it to the observation point, so the stationary phase is the **classical free trajectory**: the packet centre moves uniformly at $\vec v_g = \vec p/m$. This is the free-particle case of the general semiclassical statement that the phase of the wave function at a point is the classical action accumulated along the trajectory reaching it. For a packet of mean momentum $h\,k_{0}$, the phase at the centre is $\frac{k_{0}^{2}\,r'_{t}}{4\pi \,m}$ up to the $ik_{t}^{\prime}x$ term, which is the classical action $S_{\mathrm{cl}} = p_0^2r'_t/2m$; the exact Gaussian envelope above carries precisely this phase, as the term $-\frac{i\,h\,k_{0}^{2}\,r'_{t}}{4\pi \,m}$ in $Ξ(r_x,r'_t)$ shows.
 
 ## The Free Propagator
 
@@ -328,7 +330,7 @@ The free propagator is the inverse Fourier transform of the free phase,
 
 $$
 \boxed{\;G_{\mathrm{prop},0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z, r'_t) = \int  d^{3}\nu_{\Phi}\,
-\exp(i\theta_{\mathrm{fre}}),\qquad \theta_{\mathrm{fre}}=2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)-\frac{h\,\nu_{\Phi}^{2}\,r'_{t}}{4\pi \,m}\in\mathbb{R}
+\exp(i\theta_{\mathrm{fre}}),\qquad \theta_{\mathrm{fre}}=2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)-\frac{\nu_{\Phi}^{2}\,r'_{t}}{4\pi \,m}\in\mathbb{R}
 = \left(\frac{2\pi\nu_m}{2\pi i r'_t}\right)^{3/2}
 \exp\!\left(\frac{im|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|^2}{\frac{2\,h\,r'_{t}}{2\pi c}}\right)\;},
 $$
@@ -339,7 +341,7 @@ $$
 \tilde P_{\Phi,0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z, r'_t) = G_{\mathrm{prop},0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t)\,e_t \in \mathbb{B}_{C}.
 $$
 
-The kernel is **central**, its phase is the classical action $S_{\mathrm{cl}} = m|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|^2/2r'_t$ divided by $\frac{h}{2\pi}$, and its prefactor is a function of the central $i$ and of the central real numbers $m,\frac{h}{2\pi},r'_t$. The square root $\sqrt{i}$ appearing in the prefactor is taken inside the centre, since the centre is a copy of $\mathbb{C}$; the measure factor does not leave the centre.
+The kernel is **central**, its phase is the classical action $S_{\mathrm{cl}} = m|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|^2/2r'_t$ divided by $\frac{1}{2\pi}$, and its prefactor is a function of the central $i$ and of the central real numbers $m,\frac{1}{2\pi},r'_t$. The square root $\sqrt{i}$ appearing in the prefactor is taken inside the centre, since the centre is a copy of $\mathbb{C}$; the measure factor does not leave the centre.
 
 ### Composition
 
@@ -354,10 +356,10 @@ which is the statement that a free flight of duration $T_1 + T_2$ is a free flig
 
 $$
 \int  dy\;\exp(A(x-y)^2)\exp(By^2) = \sqrt{\frac{-\pi}{A+B}}\;\exp\!\left(\frac{AB}{A+B}x^2\right),
-\qquad A =\frac{i\,m}{2\,\frac{h}{2\pi}\,T_{2}},\quad  B =\frac{i\,m}{2\,\frac{h}{2\pi}\,T_{1}},
+\qquad A =\frac{i\,m\,\pi}{T_{2}},\quad  B =\frac{i\,m\,\pi}{T_{1}},
 $$
 
-which gives $A + B =\frac{i\,m}{2\,\frac{h}{2\pi}}\frac{T_1+T_2}{T_1T_2}$ and $\frac{AB}{A+B} =\frac{i\,m}{2\,\frac{h}{2\pi}\,(T_1+T_2)}$, reproducing the kernel of the longer flight including its prefactor. The composition was verified numerically on a **superposition of two Gaussian packets**, in one dimension, by evaluating the convolution with the free kernel against the exact evolution of the superposition; for $(T_1,T_2) = (0.4,0.7)$, $(1.1,0.6)$, $(0.15,0.35)$ the relative error was $4.6\times10^{-15}$, $2.1\times10^{-14}$, and $4.1\times10^{-15}$ respectively, at sample points away from the origin. The quadrature was performed on the rotated contour $y = \exp(i\pi/4)s$, which makes the quadratic phases decay.
+which gives $A + B =i\,m\,\pi\frac{T_1+T_2}{T_1T_2}$ and $\frac{AB}{A+B} =\frac{i\,m\,\pi}{T_1+T_2}$, reproducing the kernel of the longer flight including its prefactor. The composition was verified numerically on a **superposition of two Gaussian packets**, in one dimension, by evaluating the convolution with the free kernel against the exact evolution of the superposition; for $(T_1,T_2) = (0.4,0.7)$, $(1.1,0.6)$, $(0.15,0.35)$ the relative error was $4.6\times10^{-15}$, $2.1\times10^{-14}$, and $4.1\times10^{-15}$ respectively, at sample points away from the origin. The quadrature was performed on the rotated contour $y = \exp(i\pi/4)s$, which makes the quadratic phases decay.
 
 Because the kernel is central, it commutes with every biquaternion. The evolution of an arbitrary initial spinor field is therefore
 
@@ -372,7 +374,7 @@ in which the kernel acts on the body of the field and multiplies the module fact
 The evolution operator is the exponential of the generator,
 
 $$
-\tilde Q(r'_t) = \exp(-i\theta_{\mathrm{evo}}) = \exp(-\frac{i\,p^{2}\,r'_{t}}{2\,\frac{h}{2\pi}\,m})\,e_t \in  \mathbb{B}_{C},
+\tilde Q(r'_t) = \exp(-i\theta_{\mathrm{evo}}) = \exp(-\frac{i\,\pi\,p^{2}\,r'_{t}}{m})\,e_t \in  \mathbb{B}_{C},
 $$
 
 a central $*$-unitary element in the framework's sense,
@@ -382,7 +384,7 @@ $$
 
 $$
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{h}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
 It is not invertible-norm element of the Lorentz group: the Lorentz rotor $\tilde U_{\mathrm{lor}}$ satisfies $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural} = e_t$, and for a central element $Q_te_t$ this condition reads $Q_t^2 = 1$, so $Q_t = \pm1$, whereas $\exp(-i\theta_{\mathrm{pwt}})$ has unit modulus but is not $\pm1$ at generic times. The two notions of unit — $\tilde U\tilde U^{*} = e_t$ for the $*$-unitary group and $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural} = e_t$ for $SU(2)$ — must be kept apart, and the free evolution belongs to the first, exactly as the path-integral phase does. In particular, the free evolution operator preserves the probability density $2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ})$ and preserves the sector assignment of a field that begins in $\mathbb{B}_{\Psi}$.
 
@@ -392,11 +394,11 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 
 The free problem displays the subcategory's central convention most clearly, so it is worth stating in full.
 
-The framework's state module $\mathbb{B}\tilde\Pi_{\mathrm{id}} \cong \mathbb{C}^2$ is the algebra's generic two-state module. The free Hamiltonian is central, so the free dynamics acts on it as the identity; the two components are exactly degenerate and no relative phase accumulates. For a spin-0 problem the module factor can therefore be fixed once and for all, and the physical content is carried by the scalar envelope. The vector-slot elements $\tilde S_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$, which the companion articles on angular momentum and on the hydrogen atom use as the algebra's spin operators, are conserved by the free evolution and generate no motion; a spin orientation, if one is attached to the module, is a spectator of the free dynamics. The genuinely spinorial effects — precession in a magnetic field, Stern–Gerlach splitting, resonance — require a Hamiltonian that is **not** central, and they belong to the sibling spin subcategories, not here.
+The framework's state module $\mathbb{B}\tilde\Pi_{\mathrm{id}} \cong \mathbb{C}^2$ is the algebra's generic two-state module. The free Hamiltonian is central, so the free dynamics acts on it as the identity; the two components are exactly degenerate and no relative phase accumulates. For a spin-0 problem the module factor can therefore be fixed once and for all, and the physical content is carried by the scalar envelope. The vector-slot elements $\tilde S_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, which the companion articles on angular momentum and on the hydrogen atom use as the algebra's spin operators, are conserved by the free evolution and generate no motion; a spin orientation, if one is attached to the module, is a spectator of the free dynamics. The genuinely spinorial effects — precession in a magnetic field, Stern–Gerlach splitting, resonance — require a Hamiltonian that is **not** central, and they belong to the sibling spin subcategories, not here.
 
 Two further structural points belong to this section.
 
-**The position is not an algebraic observable.** The field $\tilde{Ξ}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ is a function on the material sector's configuration space; $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ labels points of that space. There is no pair $\tilde{H}_{\Psi,1},\tilde{H}_{\Psi,2} \in \mathbb{B}_{\Psi}$ whose commutator is $i\,\frac{h}{2\pi}\,e_{t}$: the companion article on the harmonic oscillator shows that the equation $[\tilde{H}_{\Psi,1}, \tilde{H}_{\Psi,2}] =i\,\frac{h}{2\pi}\,e_{t}$ has no solution for Hermitian $\tilde{H}_{\Psi,1}$ and $\tilde{H}_{\Psi,2}$ in the finite-dimensional algebra. The position-space description is thus an extension of the framework — the algebra supplies the fiber and the phase, and the configuration space supplies the base. This is the same status that the position has in the hydrogen article, and the same gap that the path-integral article records for the space of paths.
+**The position is not an algebraic observable.** The field $\tilde{Ξ}(r'_t, r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ is a function on the material sector's configuration space; $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ labels points of that space. There is no pair $\tilde{H}_{\Psi,1},\tilde{H}_{\Psi,2} \in \mathbb{B}_{\Psi}$ whose commutator is $i\,\frac{1}{2\pi}\,e_{t}$: the companion article on the harmonic oscillator shows that the equation $[\tilde{H}_{\Psi,1}, \tilde{H}_{\Psi,2}] =i\,\frac{1}{2\pi}\,e_{t}$ has no solution for Hermitian $\tilde{H}_{\Psi,1}$ and $\tilde{H}_{\Psi,2}$ in the finite-dimensional algebra. The position-space description is thus an extension of the framework — the algebra supplies the fiber and the phase, and the configuration space supplies the base. This is the same status that the position has in the hydrogen article, and the same gap that the path-integral article records for the space of paths.
 
 **The module is not the spin.** The two components of $\tilde{Ξ}$ are a kinematic doubling of the scalar amplitude. A spin-0 particle has one amplitude; the framework's module has two components because the algebra acts on a two-dimensional space. The reduction from the module to a single scalar is effected by fixing a constant spinor $\xi$, and the free dynamics does not distinguish the resulting one-component descriptions. This is why the free problem, and every problem with a central Hamiltonian treated in this subcategory, has a scalar read-off: the module is present but idle.
 
@@ -431,19 +433,19 @@ Two further structural points belong to this section.
 
 ## Summary
 
-The free biquaternion Schrödinger equation is $i\,\frac{h}{2\pi}\partial/\partial r'_t\,\tilde{Ξ} = H\tilde{Ξ}$ with
+The free biquaternion Schrödinger equation is $i\,\frac{1}{2\pi}\partial/\partial r'_t\,\tilde{Ξ} = H\tilde{Ξ}$ with
 
 $$
 H =\frac{p^{2}}{2\,m}\,e_t =\frac{\tilde{p}\,\tilde{p}^{\natural}}{2\,m} = -\frac{\tilde{p}^{2}}{2\,m} \in  \mathbb{R}e_t \subset  \mathbb{B}_{\Psi},
 \qquad
-\tilde p = -i\,\frac{h}{2\pi}\vec\nabla_\Phi,
+\tilde p = -i\,\frac{1}{2\pi}\vec\nabla_\Phi,
 $$
 
-and the kinetic energy is the **biquaternion norm of the momentum**. Because $H$ is central, the free dynamics is a scalar dynamics: plane waves $\tilde{Ξ}_{2\pi\vec\nu_\Phi} = \xi \exp(i\theta_{\mathrm{pwp}})$ have the dispersion $\omega =\frac{h\,\nu_{\Phi}^{2}}{4\pi \,m}$ for every constant module element $\xi$, the two components are exactly degenerate, the phase is central, and the module orientation is frozen for all time. The generator $-\frac{2\pi i\,H}{h\,c}$ lies in the material sector $\mathbb{B}_{\Phi}$.
+and the kinetic energy is the **biquaternion norm of the momentum**. Because $H$ is central, the free dynamics is a scalar dynamics: plane waves $\tilde{Ξ}_{2\pi\vec\nu_\Phi} = \xi \exp(i\theta_{\mathrm{pwp}})$ have the dispersion $\omega =\frac{\nu_{\Phi}^{2}}{4\pi \,m}$ for every constant module element $\xi$, the two components are exactly degenerate, the phase is central, and the module orientation is frozen for all time. The generator $-2\pi i\,H$ lies in the material sector $\mathbb{B}_{\Phi}$.
 
-The wave four-vector $\tilde\Upsilon_{\Phi} = i\omega/c\,e_t + 2\pi\vec\nu_\Phi$ has biquaternion norm $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}  = \nu_{\Phi}^2(1-\frac{\nu_{\Phi}^{2}}{4\,\nu_m^{2}})$, so the free non-relativistic solutions are spacelike and strictly off the null (zero divisor) cone. The probability density is $\rho = 2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ})$, positive definite, while the biquaternion norm of the same spinor vanishes identically because the state module consists of zero divisors; probabilities come from the normalised Hermitian form, read through the scalar part, not from $\langle\cdot\rangle_{\natural}$. The continuity equation $\partial/\partial r'_t\,\rho + \vec\nabla_\Phi\cdot\vec J = 0$ holds with $J_{\imath} =\frac{h}{2\pi i\,m}\mathrm{Sc}(\tilde{Ξ}^{\dagger}\partial/\partial R_{\imath}\,\tilde{Ξ} - (\partial/\partial R_{\imath}\,\tilde{Ξ})^\dagger\tilde{Ξ})$, pairing an $\mathbb{B}_{\Psi}$ density with an $\mathbb{B}_{\Phi}$ current.
+The wave four-vector $\tilde\Upsilon_{\Phi} = i\omega/c\,e_t + 2\pi\vec\nu_\Phi$ has biquaternion norm $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}  = \nu_{\Phi}^2(1-\frac{\nu_{\Phi}^{2}}{4\,\nu_m^{2}})$, so the free non-relativistic solutions are spacelike and strictly off the null (zero divisor) cone. The probability density is $\rho = 2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ})$, positive definite, while the biquaternion norm of the same spinor vanishes identically because the state module consists of zero divisors; probabilities come from the normalised Hermitian form, read through the scalar part, not from $\langle\cdot\rangle_{\natural}$. The continuity equation $\partial/\partial r'_t\,\rho + \vec\nabla_\Phi\cdot\vec J = 0$ holds with $J_{\imath} =\frac{1}{2\pi i\,m}\mathrm{Sc}(\tilde{Ξ}^{\dagger}\partial/\partial R_{\imath}\,\tilde{Ξ} - (\partial/\partial R_{\imath}\,\tilde{Ξ})^\dagger\tilde{Ξ})$, pairing an $\mathbb{B}_{\Psi}$ density with an $\mathbb{B}_{\Phi}$ current.
 
-A Gaussian packet of initial density width $s_0$ evolves to a Gaussian of width $s(r'_t) = s_0\sqrt{1+(\frac{h\,r'_{t}}{4\pi \,m\,c\,s_{0}^{2}})^2}$ whose centre moves at the group velocity $\frac{h\,k_{0}}{2\pi m}$, with spreading time $\tau = 2s_0^2/(c/\nu_m)$; the closed forms were verified against direct momentum-space quadrature to relative errors below $10^{-13}$, and the density, mean, and variance to machine precision, on a superposition rather than a single plane wave. The free kernel
+A Gaussian packet of initial density width $s_0$ evolves to a Gaussian of width $s(r'_t) = s_0\sqrt{1+(\frac{r'_{t}}{4\pi \,m\,c\,s_{0}^{2}})^2}$ whose centre moves at the group velocity $\frac{k_{0}}{2\pi m}$, with spreading time $\tau = 2s_0^2/(c/\nu_m)$; the closed forms were verified against direct momentum-space quadrature to relative errors below $10^{-13}$, and the density, mean, and variance to machine precision, on a superposition rather than a single plane wave. The free kernel
 
 $$
 G_{\mathrm{prop},0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t) = \left(\frac{2\pi\nu_m}{2\pi i r'_t}\right)^{3/2}\exp\!\left(\frac{im|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|^2}{\frac{2\,h\,r'_{t}}{2\pi c}}\right)
@@ -462,22 +464,22 @@ is central, is a complex scalar times $e_t$, and satisfies the composition law, 
 | $\mathbb{B}_{\Psi}$ | Hermitian (informational) sector; observables and the kinetic term |
 | $\mathbb{B}_{\Phi}$ | Anti-Hermitian (material) sector; generator and current |
 | $\mathbb{B}\tilde\Pi_{\mathrm{id}} \cong \mathbb{C}^2$ | State module, $\tilde\Pi_{\mathrm{id}} = \tfrac12(e_t + i\vec u)$ |
-| $\tilde p = -i\,\frac{h}{2\pi}\vec\nabla_\Phi  = \sum_{\imath\in\{x,y,z\}}  \vec e_{\imath} p_{\imath}$ | Momentum operator; Hermitian, $\tilde p \in \mathbb{B}_{\Psi}$ |
-| $p_{\imath} = -i\,\frac{h}{2\pi}\partial/\partial R_{\imath}$ | Momentum component |
+| $\tilde p = -i\,\frac{1}{2\pi}\vec\nabla_\Phi  = \sum_{\imath\in\{x,y,z\}}  \vec e_{\imath} p_{\imath}$ | Momentum operator; Hermitian, $\tilde p \in \mathbb{B}_{\Psi}$ |
+| $p_{\imath} = -i\,\frac{1}{2\pi}\partial/\partial R_{\imath}$ | Momentum component |
 | $\tilde p^2 = -p^{2} e_t$, $\tilde p\tilde p^{\natural} = p^{2} e_t$ | Quaternion square and biquaternion norm of the momentum |
 | $H = p^{2} e_t/2m$ | Free Hamiltonian; central |
 | $T = -\tilde p^2 c/(2\,m\,c) = \tilde p\tilde p^{\natural}/2m$ | Kinetic energy as a biquaternion norm |
 | $\tilde{Ξ}_{2\pi\vec\nu_\Phi} = \xi \exp(i\theta_{\mathrm{pwp}})$ | Plane wave; $\xi \in \mathbb{B}\tilde\Pi_{\mathrm{id}}$ constant |
-| $\omega(\vec\nu_\Phi) =\frac{h\,\nu_{\Phi}^{2}}{4\pi \,m}$ | Dispersion relation |
-| $\vec v_g = \partial\omega/\partial2\pi\vec\nu_\Phi =\frac{h\,\vec\nu_\Phi}{2\pi m}$ | Group velocity; classical velocity |
+| $\omega(\vec\nu_\Phi) =\frac{\nu_{\Phi}^{2}}{4\pi \,m}$ | Dispersion relation |
+| $\vec v_g = \partial\omega/\partial2\pi\vec\nu_\Phi =\frac{\vec\nu_\Phi}{2\pi m}$ | Group velocity; classical velocity |
 | $\tilde\Upsilon_{\Phi} = i\omega/c\,e_t + 2\pi\vec\nu_\Phi$ | Wave four-vector in $\mathbb{B}_{\Phi}$ |
 | $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural} = -\omega^2/c^2 + 4\pi^{2}\nu_{\Phi}^2$ | Biquaternion norm of the wave four-vector; spacelike |
 | $\rho = 2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\tilde{Ξ})$ | Probability density, the Hermitian norm of the spinor |
-| $J_{\imath} =\frac{h}{2\pi i\,m}\mathrm{Sc}(\tilde{Ξ}^{\dagger}\partial/\partial R_{\imath}\,\tilde{Ξ} - (\partial/\partial R_{\imath}\,\tilde{Ξ})^\dagger\tilde{Ξ})$ | Probability current |
+| $J_{\imath} =\frac{1}{2\pi i\,m}\mathrm{Sc}(\tilde{Ξ}^{\dagger}\partial/\partial R_{\imath}\,\tilde{Ξ} - (\partial/\partial R_{\imath}\,\tilde{Ξ})^\dagger\tilde{Ξ})$ | Probability current |
 | $Ξ(r_x,r'_t)$ | Scalar envelope; module factor frozen |
-| $s_0$, $s(r'_t) = s_0\sqrt{1+(\frac{h\,r'_{t}}{4\pi \,m\,c\,s_{0}^{2}})^2}$ | Initial and time-dependent density width |
+| $s_0$, $s(r'_t) = s_0\sqrt{1+(\frac{r'_{t}}{4\pi \,m\,c\,s_{0}^{2}})^2}$ | Initial and time-dependent density width |
 | $\tau = 2s_0^2/(c/\nu_m)$ | Spreading time |
-| $G_{\mathrm{prop},0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t) = (\frac{m}{2\,\pi\,i\,\frac{h}{2\pi}\,r'_{t}})^{3/2}\exp(im|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|^\frac{2\pi c}{h\,r'_{t}})$ | Free propagator; central |
+| $G_{\mathrm{prop},0}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,r'_t) = (\frac{m}{i\,r'_{t}})^{3/2}\exp(im|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|^\frac{2\pi c}{h\,r'_{t}})$ | Free propagator; central |
 | $\tilde Q(r'_t) = \exp(-i\theta_{\mathrm{evo}})$ | Free evolution; central $*$-unitary |
 | $2\,\mathrm{Sc}(\tilde H_\Psi)$ | Doubled scalar part |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
