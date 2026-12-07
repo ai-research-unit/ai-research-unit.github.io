@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/every-resonance-is-infinitely-narrow-the-width-the-corner-deletes_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *Neighbouring Objects, Deformations and Branches Not Taken* sub-slot of the classical
@@ -89,10 +91,10 @@ The measured ratios span three orders, and none of them is a parameter.
 
 | carrier | mass | width | ratio | what sets it |
 |---|---|---|---|---|
-| $Z$ | $91.19$ GeV | $2.495$ GeV | $2.7\times10^{-2}$ | electroweak coupling and colour count |
-| $W$ | $80.38$ GeV | $2.085$ GeV | $2.6\times10^{-2}$ | electroweak coupling and flavour count |
-| top | $172.7$ GeV | $1.42$ GeV | $8.2\times10^{-3}$ | $y_t$ and $V_{tb}$ |
-| Higgs | $125.25$ GeV | $4.07$ MeV | $3.2\times10^{-5}$ | $y_f$ and the loop-induced $gg$, $\gamma\gamma$ |
+| $Z$ | $2.98\times10^{-18}$ | $8.15\times10^{-20}$ | $2.7\times10^{-2}$ | electroweak coupling and colour count |
+| $W$ | $2.63\times10^{-18}$ | $6.81\times10^{-20}$ | $2.6\times10^{-2}$ | electroweak coupling and flavour count |
+| top | $5.64\times10^{-18}$ | $4.64\times10^{-20}$ | $8.2\times10^{-3}$ | $y_t$ and $V_{tb}$ |
+| Higgs | $4.09\times10^{-18}$ | $1.33\times10^{-22}$ | $3.2\times10^{-5}$ | $y_f$ and the loop-induced $gg$, $\gamma\gamma$ |
 
 **What each ratio is made of.** The $Z$ width is a sum over fermion pairs weighted by the vector and axial couplings;
 the $W$ width is a sum over lepton and quark doublets weighted by the mixing matrix; the top width is a two-body
@@ -163,7 +165,7 @@ move on the density.
 ratio were a coordinate, the span would be a budget; because it is a reading, the span is a fact about four
 different carriers. The distinction is the one
 [the strong-running article](../articles_physics/the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter.html)
-draws between a coefficient and a meter reading.
+draws between a coefficient and a reading off a dial.
 
 **What a width can do.** It can justify the narrow-width approximation for a particular process. It can be compared
 with a measurement. It cannot be used to order a series in the density, because there is no series in $\Gamma/M$.

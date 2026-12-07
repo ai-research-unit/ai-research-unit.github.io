@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/every-resonance-is-infinitely-narrow-the-width-the-corner-deletes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The deletion that makes every resonance a delta function is the de-gauged free layer, where all fifty-three vertices vanish. With no vertex there is no decay. The physical ratios $\Gamma/M$, from $2.7\times10^{-2}$ for the $Z$ to $3.2\times10^{-5}$ for the Higgs, are what the vertices restore. The narrow-width approximation is exact at the free layer, not at the loop corner, because tree decays survive the loop limit.
 
 $$
@@ -39,12 +41,12 @@ The loop corner sends $\varepsilon_{\mathrm{cls}}\to0$ at fixed couplings. The $
 
 | carrier | width | mass | ratio |
 |---|---|---|---|
-| $Z$ | $2.495$ GeV | $91.19$ GeV | $2.7\times10^{-2}$ |
-| $W$ | $2.085$ GeV | $80.38$ GeV | $2.6\times10^{-2}$ |
-| top | $1.42$ GeV | $172.7$ GeV | $8.2\times10^{-3}$ |
-| Higgs | $4.07$ MeV | $125.25$ GeV | $3.2\times10^{-5}$ |
+| $Z$ | $8.15\times10^{-20}$ | $2.98\times10^{-18}$ | $2.7\times10^{-2}$ |
+| $W$ | $6.81\times10^{-20}$ | $2.63\times10^{-18}$ | $2.6\times10^{-2}$ |
+| top | $4.64\times10^{-20}$ | $5.64\times10^{-18}$ | $8.2\times10^{-3}$ |
+| Higgs | $1.33\times10^{-22}$ | $4.09\times10^{-18}$ | $3.2\times10^{-5}$ |
 
-The quoted numbers are ratios, not widths in GeV, which is why they are pure numbers and can be read against a loop
+The quoted numbers are ratios and not widths, which is why they are pure numbers and can be read against a loop
 weight. They span a factor $800$, and the span is a fact about four carriers, not a budget.
 
 ### 6. The ratio is a reading, not a knob
