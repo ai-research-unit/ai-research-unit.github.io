@@ -34,11 +34,11 @@ $$
 
 because $\nu_\Phi^{2}=\nu_m^{2}\beta^{2}$ and $2\nu_m\Omega=\nu_m^{2}\beta^{2}$.
 
-The energy above rest is $h\,c\,\Omega$; the momentum is $h\,\vec\nu_\Phi$; the box says the first is the second squared over $2m$. Everything below is the conversion of that one relation into a differential equation, and the box enters once: in step 4, where it supplies the eigenvalue of the Laplacian.
+The energy above rest is $h\,\Omega$; the momentum is $h\,\vec\nu_\Phi$; the box says the first is the second squared over $2m$. Everything below is the conversion of that one relation into a differential equation, and the box enters once: in step 4, where it supplies the eigenvalue of the Laplacian.
 
 ## 2. The Phase Is One Scalar Part
 
-The phase of a plane wave is $2\pi$ times the scalar part of $\tilde\Upsilon\tilde R^{\natural}$, with $\tilde R_{\Phi}=i\,r'_{t}e_{t}+\vec r$ and $r'_{t}=c\,t$. On the rung,
+The phase of a plane wave is $2\pi$ times the scalar part of $\tilde\Upsilon\tilde R^{\natural}$, with $\tilde R_{\Phi}=i\,r'_{t}e_{t}+\vec r$ and $r'_{t}=t$. On the rung,
 
 $$
 \tilde\Upsilon_{\Phi,1}\tilde R_{\Phi}^{\natural}
@@ -99,15 +99,15 @@ $$
 i\,\frac{\partial\chi}{\partial r'_{t}}=-\frac{1}{4\pi\nu_m}\,\Delta\chi .
 $$
 
-Multiply by $\frac{h}{2\pi} c$ and use $r'_{t}=c\,t$ and $\nu_m=\frac{mc}{h}$:
+Multiply by $\frac{h}{2\pi}$ and use $r'_{t}=t$ and $\nu_m=\frac{m}{h}$:
 
 $$
 i \frac{h}{2\pi}\,\frac{\partial\chi}{\partial t}
-=-\frac{h c}{8\pi^{2}\nu_m}\,\Delta\chi
+=-\frac{h}{8\pi^{2}\nu_m}\,\Delta\chi
 =-\frac{h^{2}}{8\pi^{2}m}\,\Delta\chi .
 $$
 
-**The free Schrödinger equation.** The two constants are the ones the framework already had: $m$ entered once, in $\nu_m=\frac{mc}{h}$, and $h$ entered with it.
+**The free Schrödinger equation.** The two constants are the ones the framework already had: $m$ entered once, in $\nu_m=\frac{m}{h}$, and $h$ entered with it.
 
 **Dimensional check.** $\frac{h}{2\pi}\,\partial_t$ is an energy; $\frac{h^{2}}{8\pi^{2}m}\Delta$ is $\frac{\left(\mathrm{J\,s}\right)^{2}}{\mathrm{kg}\,\mathrm{m}^{2}}=\mathrm{J}$.
 
@@ -139,7 +139,7 @@ The dropped term is therefore the term that created the second root, at $\Omega\
 2. $2\nu_m\Omega=\nu_\Phi^{2}$ — algebra on the rung.
 3. $\theta_{\mathrm{phs}}=2\pi\left[\vec\nu_\Phi\cdot\vec r-\left(\nu_m+\Omega\right)r'_{t}\right]$, and $\theta_{\mathrm{phs}}$ splits into rest clock times envelope.
 4. $i\,\partial_{r'_{t}}\chi=2\pi\Omega\chi$ and $-\Delta\chi=4\pi^{2}\nu_\Phi^{2}\chi=8\pi^{2}\nu_m\Omega\chi$.
-5. Eliminate $\Omega$ and multiply by $\frac{h}{2\pi} c$: $i \frac{h}{2\pi}\,\partial_t\chi=-\frac{h^{2}}{8\pi^{2}m}\Delta\chi$.
+5. Eliminate $\Omega$ and multiply by $\frac{h}{2\pi}$: $i \frac{h}{2\pi}\,\partial_t\chi=-\frac{h^{2}}{8\pi^{2}m}\Delta\chi$.
 
 **One approximation, and it is already in the rung.** Everything after step 1 is algebra, one projection, and two exact identifications.
 
@@ -171,7 +171,7 @@ The third column is $\Omega/\left(2\nu_m\right)=\left(\gamma-1\right)/2$, the si
 
 **The three errors are not interchangeable.** The temporal-slot error $\frac{3}{4}\beta^{2}$ is the phase drift, the vector-slot error $\frac{1}{2}\beta^{2}$ is the momentum error, and the third is the error of the differential equation itself. A statement about "the error of the approximation" must name which.
 
-**The packet velocity, which is a fourth number.** The group velocity is $c\,\partial\Omega/\partial\nu_{\Phi}$. Reading the exact and the truncated dispersion at the same exact wave number $\nu_{\Phi}=\gamma\nu_m\beta$ gives
+**The packet velocity, which is a fourth number.** The group velocity is $\partial\Omega/\partial\nu_{\Phi}$. Reading the exact and the truncated dispersion at the same exact wave number $\nu_{\Phi}=\gamma\nu_m\beta$ gives
 
 $$
 \frac{v_{g,1}}{v_{g}}=\frac{\sqrt{\nu_{\Phi}^{2}+\nu_m^{2}}}{\nu_m}=\gamma ,
@@ -217,7 +217,7 @@ The rate is $\Omega_{\mathrm{trunc}}-\Omega=-\frac{3}{8}\nu_m\beta^{4}+O\left(\b
 
 **2. Cutting the exponential instead of its generator.** $\lvert 1-i\Omega\,\delta r'_{t}\rvert^{2}=1+\Omega^{2}\left(\delta r'_{t}\right)^{2}\neq1$: a cut at a finite step destroys unitarity. The correct statement is about the infinitesimal step, and the ladder of step 1 truncates the generator, so the evolution stays unitary with a slightly wrong frequency.
 
-**3. Keeping $\gamma$ in the vector slot.** This gives the closer energy $E=mc^{2}+\lvert\vec p\rvert^{2}/2m$ with $\lvert\vec p\rvert=\gamma m\lvert\vec v\rvert$, and it destroys the box of step 1: the symbol is then not a polynomial, step 4 fails, and no differential equation of finite order follows.
+**3. Keeping $\gamma$ in the vector slot.** This gives the closer energy $E=m+\lvert\vec p\rvert^{2}/2m$ with $\lvert\vec p\rvert=\gamma m\lvert\vec v\rvert$, and it destroys the box of step 1: the symbol is then not a polynomial, step 4 fails, and no differential equation of finite order follows.
 
 **4. Expanding $\Omega$ in the wrong variable.** With $r:=\nu_{\Phi}/\nu_m$, the expansion is $\Omega=\nu_m\left(\frac{r^{2}}{2}-\frac{r^{4}}{8}+\cdots\right)$, not $\frac{\beta^{2}}{2}+\frac{3\beta^{4}}{8}$; the fourth-order coefficients have opposite signs because $\beta$ and $r$ differ by $\gamma$. The leading $\frac{1}{2}$ is the same in both, which is why the mistake survives a check at first order.
 
@@ -235,14 +235,14 @@ The rate is $\Omega_{\mathrm{trunc}}-\Omega=-\frac{3}{8}\nu_m\beta^{4}+O\left(\b
 
 | Symbol | Meaning |
 |---|---|
-| $\tilde V_{\Phi}=\gamma\left(ic\,e_{t}+\vec v\right)$ | Four-velocity, in $\mathbb{B}_{\Phi}$; norm $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}$ |
+| $\tilde V_{\Phi}=\gamma\left(i\,e_{t}+\vec v\right)$ | Four-velocity, in $\mathbb{B}_{\Phi}$; norm $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$ |
 | $\tilde\Upsilon_{\Phi}=\frac{1}{h}\tilde P_{\Phi}=i\nu'_{t}e_{t}+\vec\nu_{\Phi}$ | Four-wavenumber; the momentum over $h$ |
-| $\nu_m=\frac{mc}{h}$ | Mass wave number, $1/\lambda_C$; the scale that carries $m$ |
+| $\nu_m=\frac{m}{h}$ | Mass wave number, $1/\lambda_C$; the scale that carries $m$ |
 | $\tilde\Upsilon_{\Phi,1}=i\left(\nu_m+\Omega\right)e_{t}+\vec\nu_\Phi$ | The rung: temporal slot to order $\beta^{2}$, vector slot to order $\beta$ |
-| $\Omega=\nu_m\beta^{2}/2$ | Excess wave number; the kinetic energy over $h\,c$ |
+| $\Omega=\nu_m\beta^{2}/2$ | Excess wave number; the kinetic energy over $h$ |
 | $\vec\nu_\Phi=\nu_m\vec\beta$, $\beta=\lvert\vec v\rvert$ | Momentum wave number of the rung |
 | $2\nu_m\Omega=\nu_\Phi^{2}$ | The box; algebra on the rung, used twice |
-| $\tilde R_{\Phi}=ir'_{t}e_{t}+\vec r$, $r'_{t}=ct$ | Four-position; material time |
+| $\tilde R_{\Phi}=ir'_{t}e_{t}+\vec r$, $r'_{t}=t$ | Four-position; material time |
 | $\theta_{\mathrm{phs}}=2\pi\left[\vec\nu_\Phi\cdot\vec r-\left(\nu_m+\Omega\right)r'_{t}\right]$ | The phase in radians; $2\pi$ times the scalar part of $\tilde\Upsilon\tilde R^{\natural}$ |
 | $f=e^{-2\pi i\nu_m r'_{t}}$ | Rest clock; the $\vec\nu_\Phi=0$ solution; modulus one |
 | $\chi=e^{2\pi i\left(\vec\nu_\Phi\cdot\vec r-\Omega r'_{t}\right)}$ | Envelope; the object that obeys the wave equation |

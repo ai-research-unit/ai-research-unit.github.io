@@ -13,7 +13,7 @@ $$
 \xi=\frac{1}{\sqrt2}\bigl(\xi_1+i\xi_2\bigr),\qquad \mathrm{Sc}\bigl(\tilde{\Xi}^{*}\tilde{\Xi}\bigr)=\frac12\bigl(\xi_1^2+\xi_2^2\bigr),
 $$
 
-so $\xi_1,\xi_2$ are the two real scalar fields and the kinetic term is $\tfrac12[(\partial\xi_1)^2+(\partial\xi_2)^2]$, with the mass entering as the length $\nu_m=mc$ where it appears.
+so $\xi_1,\xi_2$ are the two real scalar fields and the kinetic term is $\tfrac12[(\partial\xi_1)^2+(\partial\xi_2)^2]$, with the mass entering as the length $\nu_m=m$ where it appears.
 
 ## The Load-Bearing Ideas
 
@@ -83,7 +83,7 @@ $$
 \tilde J_\Phi=-f\,\tilde\nabla_\Phi\vartheta_{\mathrm{fld}}+O(\text{two fields}),\qquad f=\sqrt2\,v,
 $$
 
-the current being the derivative of the Goldstone field times the decay constant $f$. The charge is the spatial integral, $\varrho=-f\int d^3r\,d\vartheta_{\mathrm{fld}}/dt'$ to leading order with the clock $t'=r'_t/c$, and it is conserved because the current is.
+the current being the derivative of the Goldstone field times the decay constant $f$. The charge is the spatial integral, $\varrho=-f\int d^3r\,d\vartheta_{\mathrm{fld}}/dt'$ to leading order with the clock $t'=r'_t$, and it is conserved because the current is.
 
 The matrix element that defines $f$ is the standard one,
 
@@ -107,7 +107,7 @@ $$
 \langle0|\bigl[\varrho_{\mathrm{fop}},\xi_{\mathrm{fop}}(0)\bigr]|0\rangle\ne0,
 $$
 
-and since $\varrho_{\mathrm{fop}}=\int d^3r\,J_0$ the current–field commutator cannot vanish identically. Defining $F(x-y)=\langle0|[\tilde J_\Phi(x),\xi_{\mathrm{fop}}(y)]|0\rangle$, translation invariance makes it depend on the difference and Lorentz covariance makes it a sum of terms proportional to $p_{\imath}$; its Fourier transform carries a spectral weight $\rho(N)$, and conservation of the current, $\sum_{\imath}\partial F_{\imath}/\partial R_{\imath}=0$, requires $N\rho(N)=0$ — so the weight is supported at $N=0$, on the massless shell, since a massive intermediate state would give a pole at $N=-m^2c^2\ne0$ that conservation forbids.
+and since $\varrho_{\mathrm{fop}}=\int d^3r\,J_0$ the current–field commutator cannot vanish identically. Defining $F(x-y)=\langle0|[\tilde J_\Phi(x),\xi_{\mathrm{fop}}(y)]|0\rangle$, translation invariance makes it depend on the difference and Lorentz covariance makes it a sum of terms proportional to $p_{\imath}$; its Fourier transform carries a spectral weight $\rho(N)$, and conservation of the current, $\sum_{\imath}\partial F_{\imath}/\partial R_{\imath}=0$, requires $N\rho(N)=0$ — so the weight is supported at $N=0$, on the massless shell, since a massive intermediate state would give a pole at $N=-m^2\ne0$ that conservation forbids.
 
 The effective-potential form: if the symmetry is broken, the order parameter is a nonzero minimum of the effective potential, which is a function of the fields invariant under the symmetry, hence of $|\xi|^2$ alone at the renormalisable level; along the orbit it is constant, so the second derivative along the orbit vanishes, and since that second derivative is the mass-squared matrix at zero momentum, the mode along the orbit has zero mass. This is the version verified numerically, and the one the central-valued potential most directly supports.
 
@@ -157,4 +157,4 @@ A central $\mathrm{U}(1)$ broken by a central condensate gives one exactly massl
 
 - The summary, the notation table and further reading; the companion-article list; the detailed display of the potential's expansion about the minimum beyond second order; and the full effective-action functional, which the Goldstone effective-action article owns.
 
-Kept: the claim with $m_h$ and $m_G$; the delimiting role and the excluded connection-theoretic extension; the three organising statements with the numerical verification; the component normalisation; the symmetry display with $\varrho_{\mathrm{fop}}$ and the expectation value; the $\langle\xi\rangle=v$ and $v\exp(i\theta_{\mathrm{cen},0})e_t$ statements; the three conflated consequences with cluster property and non-implementation; the potential display with $\digamma_{\mathrm{qtc}}>0$; the circle of radius $\sqrt2\,v$; the $\mathbb{S}^1$ manifold and the choice of phase; the expansion, kinetic term, mass display, $(m_h^2,0)$ and the exact-flatness argument; the $h\vartheta_{\mathrm{fld}}^2$ and $\vartheta_{\mathrm{fld}}^4$ terms; the current in complex and real components with the expansion; $f=\sqrt2\,v$; the $ifp_{\imath}$ matrix element; the $f\propto\langle\xi_{\mathrm{fop}}\rangle$ statement; the two-field remainder with $h\equiv0$ and the machine-precision check; both proofs with $N\rho(N)=0$ and the pole at $-m^2c^2$; the count display and all three cases; the derivative tower with $p/\Lambda$; the soft limit and Adler zero; the commutators with $i(\sqrt2\,v+h)$; all four biquaternion-reading statements; and the $\mathbb{Z}/2$ contrast.
+Kept: the claim with $m_h$ and $m_G$; the delimiting role and the excluded connection-theoretic extension; the three organising statements with the numerical verification; the component normalisation; the symmetry display with $\varrho_{\mathrm{fop}}$ and the expectation value; the $\langle\xi\rangle=v$ and $v\exp(i\theta_{\mathrm{cen},0})e_t$ statements; the three conflated consequences with cluster property and non-implementation; the potential display with $\digamma_{\mathrm{qtc}}>0$; the circle of radius $\sqrt2\,v$; the $\mathbb{S}^1$ manifold and the choice of phase; the expansion, kinetic term, mass display, $(m_h^2,0)$ and the exact-flatness argument; the $h\vartheta_{\mathrm{fld}}^2$ and $\vartheta_{\mathrm{fld}}^4$ terms; the current in complex and real components with the expansion; $f=\sqrt2\,v$; the $ifp_{\imath}$ matrix element; the $f\propto\langle\xi_{\mathrm{fop}}\rangle$ statement; the two-field remainder with $h\equiv0$ and the machine-precision check; both proofs with $N\rho(N)=0$ and the pole at $-m^2$; the count display and all three cases; the derivative tower with $p/\Lambda$; the soft limit and Adler zero; the commutators with $i(\sqrt2\,v+h)$; all four biquaternion-reading statements; and the $\mathbb{Z}/2$ contrast.

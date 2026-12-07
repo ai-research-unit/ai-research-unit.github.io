@@ -331,7 +331,7 @@ Two things are left visible. First, a **defect in the parent**: the curvature fo
 | $D_{\imath} F_{\imath\jmath} + \text{cyclic} = 0$ | Bianchi identity |
 | $\mathcal{F} = \tfrac12\sum_{\imath\jmath}F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$ | Biquaternion representative of the curvature (a definition) |
 | $-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ | Invariant Yang–Mills density |
-| $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
+| $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium; it is $1$ in vacuum |
 
 ## Further Reading
 

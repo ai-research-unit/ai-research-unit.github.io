@@ -16,7 +16,7 @@ later slot operates on?
 $$
 \boxed{\;
 S=\int\mathrm d^{4}r\;\mathcal L_{\mathrm{em}}
-=\frac{1}{c}\int\mathrm d^{4}r_{\Phi}\;\mathcal L_{\mathrm{em}},
+=\int\mathrm d^{4}r_{\Phi}\;\mathcal L_{\mathrm{em}},
 \qquad
 \theta=2\pi S,
 \qquad
@@ -26,7 +26,7 @@ $$
 
 and the three statements the article defends are these. The integral is linear, so it changes no count: the rows,
 the vertices and the parameters are counts of the integrand. The dimension is fixed twice over — by the density, an
-energy per volume, and by the measure, four lengths with the conversion $1/c$ — and the product is an action. And the
+energy per volume, and by the measure, four lengths, the conversion being one — and the product is an action. And the
 integrand supports none of the operations the rest of the corpus performs: stationarity, the boundary, the phase, the
 Legendre transform and the continuation all begin with the integral.
 
@@ -36,7 +36,7 @@ slots act on, and it computes its value on two configurations so that the functi
 
 **Standing.** The conventions are those of *Frame and Metric Conventions*: the metric is $\delta_{\imath\jmath}$ with
 four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the temporal coordinate of the material frame is the length
-$r'_{t}=ct'$, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$.
+$r'_{t}=t'$, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$.
 
 ## The Expression
 
@@ -44,13 +44,13 @@ The action is one integral, and four things stand in it.
 
 | the piece | what it is | where it is fixed |
 |---|---|---|
-| $\mathcal L_{\mathrm{em}}$ | one real scalar density, an energy per volume | the fields slot; $\mathcal L_{\mathrm{em}}=-\tfrac14F^{2}+\bar\psi(i\gamma D-mc)\psi+\cdots$ |
+| $\mathcal L_{\mathrm{em}}$ | one real scalar density, an energy per volume | the fields slot; $\mathcal L_{\mathrm{em}}=-\tfrac14F^{2}+\bar\psi(i\gamma D-m)\psi+\cdots$ |
 | $\mathrm d^{4}r_{\Phi}$ | the volume element, four lengths | this article, §*The Two Frames* |
-| $1/c$ | the conversion of a temporal length into a time | this article, §*The Dimension* |
+| $1$ | the conversion of a temporal length into a time, which is one | this article, §*The Dimension* |
 | $\Omega$ | the region, with boundary $\partial\Omega$ | this article, §*The Boundary* |
 
-The older writing is the same number. With $\mathrm d^{4}x=\mathrm dt'\,\mathrm d^{3}r=(\mathrm dr'_{t}/c)\mathrm d^{3}r =\mathrm d^{4}r_{\Phi}/c$,
-the integral $\int\mathrm d^{4}x\,\mathcal L$ and $\tfrac1c\int\mathrm d^{4}r_{\Phi}\mathcal L$
+The older writing is the same number. With $\mathrm d^{4}x=\mathrm dt'\,\mathrm d^{3}r=(\mathrm dr'_{t})\mathrm d^{3}r =\mathrm d^{4}r_{\Phi}$,
+the integral $\int\mathrm d^{4}x\,\mathcal L$ and $\int\mathrm d^{4}r_{\Phi}\mathcal L$
 differ only in where the conversion sits. The corpus integrates in $\mathrm d^{4}r_{\Phi}$, because $r'_{t}$ is a
 coefficient of the element and the element keeps four lengths — and because a measure of four lengths is what makes the
 dimension check below a count of four factors of one kind.
@@ -58,8 +58,8 @@ dimension check below a count of four factors of one kind.
 **Linearity.** For any finite set of rows $\mathcal L=\sum_k\mathcal L^{(k)}$,
 
 $$
-S=\frac1c\int_\Omega\mathrm d^{4}r_{\Phi}\sum_k\mathcal L^{(k)}
-=\sum_k\frac1c\int_\Omega\mathrm d^{4}r_{\Phi}\,\mathcal L^{(k)}
+S=\int_\Omega\mathrm d^{4}r_{\Phi}\sum_k\mathcal L^{(k)}
+=\sum_k\int_\Omega\mathrm d^{4}r_{\Phi}\,\mathcal L^{(k)}
 =\sum_k S^{(k)} .
 $$
 
@@ -109,17 +109,17 @@ the $T$ leaves $T^{-1}$, and the mass is untouched because neither factor carrie
 once in the length count of the density, where three inverse lengths are divided out. No row is multiplied by four,
 and a reader who finds a four in a coefficient has found a group dimension or a count of fields and not the measure.
 
-**The integral before the division by $c$.** It is worth reading the object four lengths and a density make on their
+**The measure alone.** It is worth reading the object four lengths and a density make on their
 own:
 
 $$
-\int_\Omega\mathrm d^{4}r_{\Phi}\,\mathcal L=cS,
+\int_\Omega\mathrm d^{4}r_{\Phi}\,\mathcal L=S,
 \qquad
 \left[\int\mathrm d^{4}r_{\Phi}\,\mathcal L\right]=LT^{-1}\cdot ML^{2}T^{-1}=ML^{3}T^{-2},
 $$
 
 an action times a velocity, $[h][c]$: an energy times a length, a joule-metre. The velocity in it is the speed of
-light and nothing else, and the division by $c$ is precisely what removes it.
+light and nothing else, and it is one, so the four-volume integral and the action are the same number.
 
 **The action is one constant** in these units: the action $S$ has the same dimensions as the quantum, so $[2\pi S]=1$.
 The angle $\theta=2\pi S$ is dimensionless, and that is the only place the
@@ -236,15 +236,15 @@ gets $\partial F=-J$ has used the opposite sign in the covariant derivative and 
 ## The Action on a Periodic Box
 
 A second exact evaluation, this one for a field expanded in modes, because it shows how the action becomes a sum and
-where the factor $1/c$ sits in a discrete setting.
+where the conversion sits in a discrete setting.
 
-**The modes.** On a box of side $L$ with periodic boundary conditions, $\vec A=\sum_{\vec k,\lambda} \sqrt{\tfrac{c}{2\omega_{\vec k}L^{3}}}\,\vec\epsilon_{\vec k\lambda}\, \bigl(a_{\vec k\lambda}e^{i(\vec k\cdot\vec r-\omega t)}+a^{\dagger}_{\vec k\lambda}e^{-i(\vec k\cdot\vec r-\omega t)}\bigr)$,
-with $\omega_{\vec k}=c\lvert\vec k\rvert$ and two transverse polarisations $\lambda=1,2$.
+**The modes.** On a box of side $L$ with periodic boundary conditions, $\vec A=\sum_{\vec k,\lambda} \sqrt{\tfrac{1}{2\omega_{\vec k}L^{3}}}\,\vec\epsilon_{\vec k\lambda}\, \bigl(a_{\vec k\lambda}e^{i(\vec k\cdot\vec r-\omega t)}+a^{\dagger}_{\vec k\lambda}e^{-i(\vec k\cdot\vec r-\omega t)}\bigr)$,
+with $\omega_{\vec k}=\lvert\vec k\rvert$ and two transverse polarisations $\lambda=1,2$.
 
 **The action.** Substituting and integrating, the cross terms vanish by orthogonality and
 
 $$
-S=\frac{1}{c}\int\mathrm d^{4}r_{\Phi}\;\mathcal L_{\mathrm{em}}
+S=\int\mathrm d^{4}r_{\Phi}\;\mathcal L_{\mathrm{em}}
 =\int\mathrm dt\sum_{\vec k,\lambda}\frac{1}{2\pi}\,
 \frac{i}{2}\bigl(a^{\dagger}_{\vec k\lambda}\dot a_{\vec k\lambda}-\dot a^{\dagger}_{\vec k\lambda}a_{\vec k\lambda}\bigr)
 +\text{(a constant)},
@@ -267,7 +267,7 @@ and the infinite-volume limit is taken after the variation rather than before it
 
 **Variation.** The field equations are the stationarity conditions of the functional, and a functional is what has
 stationarity conditions. Setting $\delta S=0$ for every $\delta\phi$ vanishing on $\partial\Omega$ gives
-$\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$ and $(i\gamma_{\imath} D_{\imath}-mc)\psi=0$.
+$\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$ and $(i\gamma_{\imath} D_{\imath}-m)\psi=0$.
 
 **The path integral.** The quantum weight is $\exp(i\theta)=\exp(2\pi iS)$, so the action is the exponent's
 argument. The generating functional is an integral over configurations weighted by it, and no weight can be written
@@ -286,13 +286,13 @@ and the integrand alone supports none of them.
 ## The Two Frames
 
 In the $\mathbb{B}$ frame the measure is $\mathrm d^{4}r$ with the complex coordinate; in the $\mathbb{B}_{\Phi}$
-frame it is $\mathrm d^{4}r_{\Phi}=\mathrm dr'_{t}\,\mathrm d^{3}r$ with the material time, and the $1/c$ converts the
+frame it is $\mathrm d^{4}r_{\Phi}=\mathrm dr'_{t}\,\mathrm d^{3}r$ with the material time, and the conversion converts the
 time to a length.
 
-**What changes.** The measure, the $1/c$, and the signs of the interval's terms. **What does not.** The action's
+**What changes.** The measure, the conversion, and the signs of the interval's terms. **What does not.** The action's
 value, the equations of motion and the physical predictions. A frame is a coordinate, not a theory.
 
-**The check.** The dimension is the same in both frames, and the $1/c$ is what makes it so. A display that changes
+**The check.** The dimension is the same in both frames, and the conversion is what makes it so. A display that changes
 the dimension between frames has mixed the coordinates.
 
 ## What the Action Does Not Fix
@@ -313,9 +313,9 @@ argued.
 ## Checks
 
 1. The integral. Four-volume; $\mathrm d^{4}r$ or $\mathrm d^{4}r_{\Phi}$.
-2. The frame factor. $1/c$ in the material frame; $L^{4}\cdot TL^{-1}=L^{3}T$.
+2. The frame factor. The conversion in the material frame; $L^{4}\cdot TL^{-1}=L^{3}T$.
 3. The dimension. $[S]=ML^{2}T^{-1}$; $\theta$ dimensionless.
-4. The measure alone. $cS$, dimension $ML^{3}T^{-2}$, a joule-metre.
+4. The measure alone. $S$, dimension $ML^{3}T^{-2}$, a joule-metre.
 5. Linearity. $S=\sum_kS^{(k)}$; no count changed.
 6. The plane wave. $F^{2}=0$ pointwise, $S=0$ over every region.
 7. The Coulomb field. $S=-ϙ^{2}T/(8\pi r_0)$; energy $+ϙ^{2}/(8\pi r_0)$.
@@ -329,7 +329,7 @@ argued.
 
 ## Summary
 
-The action is the four-volume integral of the density, with $1/c$ in the material frame and the angle $2\pi S$
+The action is the four-volume integral of the density, with the conversion in the material frame and the angle $2\pi S$
 dimensionless. Its boundary is where the total derivatives live, and the $\theta$ term is one of them. On a plane
 wave it vanishes pointwise; on a Coulomb field it is minus the energy times the time.
 

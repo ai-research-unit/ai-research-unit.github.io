@@ -9,29 +9,29 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 The limit in one sentence. Take the parent's polar word, count one spatial derivative of the scale as the small parameter, and the parent's boxed pair separates into a mass shell at order zero, a continuity equation that no order touches, and a quantum potential at order two.
 
-The parent prints the pair and the mass shell. [The Klein–Gordon Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-polar-variables.html) writes the central field as $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$, prints boxed the amplitude equation $\left(\partial_{r'_{t}}S\right)^{2}-\lvert\nabla S\rvert^{2}=m^{2}c^{2}-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ and the transport equation, and reads the first as the mass shell shifted by a quantum potential. This article orders the two lines and states what each order is.
+The parent prints the pair and the mass shell. [The Klein–Gordon Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-polar-variables.html) writes the central field as $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$, prints boxed the amplitude equation $\left(\partial_{r'_{t}}S\right)^{2}-\lvert\nabla S\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ and the transport equation, and reads the first as the mass shell shifted by a quantum potential. This article orders the two lines and states what each order is.
 
 What the second order changes against the first-order family, in one paragraph. The Schrödinger article's eikonal is an energy balance: one condition on the three-momentum, produced by a first-order equation in time. Here the eikonal is a normalisation: one condition on the four-momentum, and it says that the flow is a unit timelike vector. The classical object the limit produces is therefore not a particle with a given energy but a congruence of timelike lines, and the difference is the order of the equation and not a choice of analysis.
 
-A second parameter appears, and it is not the first. $\epsilon=1/(2\pi\nu_{\Phi}L)$ measures the scale's gradient against the phase's. But the mass shell is a relation among quantities of size $mc^{2}$, and the shift produced by the quantum potential can be measured against that too, which gives
+A second parameter appears, and it is not the first. $\epsilon=1/(2\pi\nu_{\Phi}L)$ measures the scale's gradient against the phase's. But the mass shell is a relation among quantities of size $m$, and the shift produced by the quantum potential can be measured against that too, which gives
 
 $$
-\delta=\frac{1}{2\pi\nu_mL}=\frac{1}{2\pi mcL}=\epsilon\,\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\epsilon\,\gamma\beta ,
+\delta=\frac{1}{2\pi\nu_mL}=\frac{1}{2\pi mL}=\epsilon\,\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\epsilon\,\gamma\beta ,
 $$
 
 the Compton wavelength over the length on which the scale varies. **$\delta\ll1$ says the amplitude varies slowly on the Compton scale**, and that is the one-particle precondition: the region must be large against the length at which pairs are made.
 
-The two conditions are not the same condition, and the ordering matters. $\delta<\epsilon$ exactly when the particle is non-relativistic, $\lvert\vec p\rvert<mc$, because $\gamma\beta<1$ there; for an ultra-relativistic particle $\delta>\epsilon$. So the semiclassical limit and the one-particle limit are independent, and a statement that takes $\epsilon\to0$ while holding $\gamma\beta$ fixed says nothing about $\delta$. **Both are needed and neither implies the other.**
+The two conditions are not the same condition, and the ordering matters. $\delta<\epsilon$ exactly when the particle is non-relativistic, $\lvert\vec p\rvert<m$, because $\gamma\beta<1$ there; for an ultra-relativistic particle $\delta>\epsilon$. So the semiclassical limit and the one-particle limit are independent, and a statement that takes $\epsilon\to0$ while holding $\gamma\beta$ fixed says nothing about $\delta$. **Both are needed and neither implies the other.**
 
 The criterion is written on what the equation differentiates. The covariant derivative acts on the phase, so the large number is $\nu_{\Phi}=\lvert\vec p\rvert$ and the small one is $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$. In the coupled families the same rule has to be applied to the mechanical momentum; here the potential is absent and the two coincide.
 
-What the article establishes, in five sentences. The parent's pair is exact, and its two lines are ordered differently: the amplitude line is a series whose order-two term is the quantum potential, and the transport line is a divergence and not a series. Order zero is the mass shell, read in the algebra as $\langle\tilde\Upsilon_\Phi\rangle_{\natural}=-\nu_m^{2}$, whose characters are straight timelike lines and whose flow is $\vec v=c^{2}\vec p/E$. Order one is the transport equation, which the limit neither produces nor spoils, and which says the current is the density times the four-velocity. Order two is the quantum potential, and its size depends on the denominator chosen: $\delta^{2}$ against the rest energy and $\epsilon^{2}$ against the kinetic energy.
+What the article establishes, in five sentences. The parent's pair is exact, and its two lines are ordered differently: the amplitude line is a series whose order-two term is the quantum potential, and the transport line is a divergence and not a series. Order zero is the mass shell, read in the algebra as $\langle\tilde\Upsilon_\Phi\rangle_{\natural}=-\nu_m^{2}$, whose characters are straight timelike lines and whose flow is $\vec v=\vec p/E$. Order one is the transport equation, which the limit neither produces nor spoils, and which says the current is the density times the four-velocity. Order two is the quantum potential, and its size depends on the denominator chosen: $\delta^{2}$ against the rest energy and $\epsilon^{2}$ against the kinetic energy.
 
 What is not new. The relativistic Madelung pair is Takabayasi's, the mass shell is the parent's, and the quantum potential's density-functional form is standard. Added here: the separation of the criterion from the one-particle ratio $\delta$, the window between them and the statement that neither implies the other, the norm reading of the mass shell as a normalisation rather than an energy balance, and the two denominators of the discarded term's size.
 
 The restriction is the parent's. The pair is the central field's, $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_{t}$, and the parent proves that class is invariant only under a central Hamiltonian. The limit is defined there, as in the first-order family.
 
-Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ with $\varrho>0$; $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ on the material sector, with $r'_{t}=ct'$ and no setting of $c=1$; $\rho_{\mathrm{num}}=\varrho^{2}$ the proper density; $\nu_m=mc$ and $\nu_{\Phi}=\lvert\vec p\rvert$; $\tilde P_\Phi=i(E/c)e_{t}+\vec p$ with $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=-c\,\partial_{r'_{t}}S_{\tilde\Xi}$.
+Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ with $\varrho>0$; $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ on the material sector, with $r'_{t}=t'$; $\rho_{\mathrm{num}}=\varrho^{2}$ the proper density; $\nu_m=m$ and $\nu_{\Phi}=\lvert\vec p\rvert$; $\tilde P_\Phi=iE e_{t}+\vec p$ with $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=-\partial_{r'_{t}}S_{\tilde\Xi}$.
 
 ## The Word, the Pair, and the Norm
 
@@ -40,7 +40,7 @@ The word and the two functions. On the central class the word is $\varrho\,e^{i\
 The two boxed lines.
 
 $$
-\left(\frac{\partial S_{\tilde\Xi}}{\partial r'_{t}}\right)^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}c^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
+\left(\frac{\partial S_{\tilde\Xi}}{\partial r'_{t}}\right)^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
 \qquad
 \vec\nabla_\Phi\cdot\!\left(\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi}\right)-\frac{\partial}{\partial r'_{t}}\!\left(\rho_{\mathrm{num}}\frac{\partial S_{\tilde\Xi}}{\partial r'_{t}}\right)=0 .
 $$
@@ -56,7 +56,7 @@ $$
 \qquad
 \tilde V_\Phi=\frac{\tilde P_\Phi}{m},
 \qquad
-\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}E}{mc^{2}}=\gamma\rho_{\mathrm{num}} .
+\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}E}{m}=\gamma\rho_{\mathrm{num}} .
 $$
 
 The current is the proper density times the four-velocity, and the charge density is its temporal component. **The charge density's sign is the energy's sign**, which is the parent's recorded defect of the equation: the amplitude carries neither sign, and the two sheets differ in the sign of $E$.
@@ -69,41 +69,41 @@ The second is the one-particle one. $\delta=1/(2\pi\nu_mL)$, and it compares the
 
 The order table, with the two columns that matter.
 
-| object | order in $\epsilon$ | order against $m^{2}c^{2}$ | kept by the limit |
+| object | order in $\epsilon$ | order against $m^{2}$ | kept by the limit |
 |---|---|---|---|
 | $\left(\partial S/\partial r'_{t}\right)^{2}-\lvert\nabla S\rvert^{2}$ | $0$ | $1$ | yes |
 | $\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ | $2$ | $\delta^{2}$ | no |
 
 The second column is the reason a reader can be misled. The discarded term is order $\epsilon^{2}$ against the kinetic energy and order $\delta^{2}$ against the rest energy, and it is the same term. A claim that the limit is good at order $\epsilon^{2}$ and a claim that it is good at order $\delta^{2}$ are claims about two different denominators, and only the first is a statement about the phase.
 
-Which denominator is the right one. The mass shell is a difference of two terms, each of size $m^{2}c^{2}$ for a slow particle, so the error of the relation is not the size of the shift against the largest term. Holding $E$ fixed and shifting the right side by $2mQ_{\mathrm{qnt}}$ moves the momentum by $\delta p/p=mQ/p^{2}=Q/(2T_{\mathrm{kin}})\sim\epsilon^{2}/2$. The momentum is what the limit's equations use, and against the momentum the error is $\epsilon^{2}$.
+Which denominator is the right one. The mass shell is a difference of two terms, each of size $m^{2}$ for a slow particle, so the error of the relation is not the size of the shift against the largest term. Holding $E$ fixed and shifting the right side by $2mQ_{\mathrm{qnt}}$ moves the momentum by $\delta p/p=mQ/p^{2}=Q/(2T_{\mathrm{kin}})\sim\epsilon^{2}/2$. The momentum is what the limit's equations use, and against the momentum the error is $\epsilon^{2}$.
 
 ## Order Zero: the Mass Shell as a Normalisation
 
 Delete the quantum potential from the amplitude line.
 
 $$
-\left(\frac{\partial S_{\tilde\Xi}}{\partial r'_{t}}\right)^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}c^{2},
+\left(\frac{\partial S_{\tilde\Xi}}{\partial r'_{t}}\right)^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2},
 \qquad\text{that is}\qquad
-\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}.
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}.
 $$
 
 In the algebra it is a norm, and this is the family's characteristic statement. The parent's display is
 
 $$
-\boxed{\ \langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}c^{2}\ },
+\boxed{\ \langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}\ },
 $$
 
-the exact form being $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}c^{2}+\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$, so the shell is the statement that the phase gradient has a fixed norm. **The eikonal is a normalisation and not an energy balance**: the Schrödinger family's eikonal fixes one component given the other three, and this one fixes the norm of all four.
+the exact form being $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}+\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$, so the shell is the statement that the phase gradient has a fixed norm. **The eikonal is a normalisation and not an energy balance**: the Schrödinger family's eikonal fixes one component given the other three, and this one fixes the norm of all four.
 
-Why the sign is negative and what it selects. The field is an element of $\mathbb{B}_\Phi$, the anti-Hermitian sector, where the quaternionic norm of a timelike element is negative; the parent's own display for the four-velocity carries the same sign, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}+\frac{h^{2}}{(2\pi)^{2} m^{2}}\Box_\Phi \varrho/\varrho$. So the shell condition says the four-momentum is timelike and of length $mc$. A spacelike four-momentum would give a norm of the other sign and no solution, which is the algebraic form of the statement that the mass shell has two sheets and no third.
+Why the sign is negative and what it selects. The field is an element of $\mathbb{B}_\Phi$, the anti-Hermitian sector, where the quaternionic norm of a timelike element is negative; the parent's own display for the four-velocity carries the same sign, $\langle\tilde V_\Phi\rangle_{\natural}=-1+\frac{h^{2}}{(2\pi)^{2} m^{2}}\Box_\Phi \varrho/\varrho$. So the shell condition says the four-momentum is timelike and of length $m$. A spacelike four-momentum would give a norm of the other sign and no solution, which is the algebraic form of the statement that the mass shell has two sheets and no third.
 
-The characters are straight timelike lines. With $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=-c\,\partial_{r'_{t}}S_{\tilde\Xi}$ constant on the shell,
+The characters are straight timelike lines. With $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=-\partial_{r'_{t}}S_{\tilde\Xi}$ constant on the shell,
 
 $$
-\frac{d\vec r}{dt'}=\frac{c^{2}\vec p}{E}=\vec v ,
+\frac{d\vec r}{dt'}=\frac{\vec p}{E}=\vec v ,
 \qquad
-\lvert\vec v\rvert<c ,
+\lvert\vec v\rvert<1 ,
 $$
 
 so the rays are straight, and the flow is the four-velocity's spatial part. This is the whole of the free order-zero content: a congruence of timelike lines, and the statement that a particle's velocity is its momentum over its energy.
@@ -118,7 +118,7 @@ $$
 \frac{\partial}{\partial r'_{t}}\!\left(\rho_{\mathrm{num}}\frac{\partial S_{\tilde\Xi}}{\partial r'_{t}}\right)-\vec\nabla_\Phi\cdot\!\left(\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi}\right)=0 ,
 $$
 
-which is $c\,\partial\rho_{\mathrm{chg}}/\partial t'+\vec\nabla_\Phi\cdot\vec j=0$ with $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(mc^{2})$ and $\vec j=\rho_{\mathrm{num}}\vec p/m$. The density is the proper density and the charge density is the proper density times $\gamma$; the two differ by the factor the four-velocity's temporal component supplies.
+which is $\partial\rho_{\mathrm{chg}}/\partial t'+\vec\nabla_\Phi\cdot\vec j=0$ with $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(m)$ and $\vec j=\rho_{\mathrm{num}}\vec p/m$. The density is the proper density and the charge density is the proper density times $\gamma$; the two differ by the factor the four-velocity's temporal component supplies.
 
 It is exact and the limit cannot spoil it. No term of it is dropped at any order, and it is invariant under $S_{\tilde\Xi}\to-S_{\tilde\Xi}$ because it is linear in the gradient on both sides. That invariance is why the two sheets satisfy the same transport equation while their charge densities have opposite signs: the sign lives in $E$ and the equation never sees it.
 
@@ -131,13 +131,13 @@ The fluid reading, and where it stops. Density $\rho_{\mathrm{num}}$, four-veloc
 The discarded term.
 
 $$
-Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
 $$
 
 and the parent's second form of it, which is the sharper one:
 
 $$
-Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\left[\frac{1}{2}\Box_\Phi\ln\rho_{\mathrm{num}}+\frac{1}{4}\left(\partial\ln\rho_{\mathrm{num}}\right)^{2}\right].
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\left[\frac{1}{2}\Box_\Phi\ln\rho_{\mathrm{num}}+\frac{1}{4}\left(\partial\ln\rho_{\mathrm{num}}\right)^{2}\right].
 $$
 
 The second form says the quantum potential is a functional of the density alone. It is the curvature of the density on a logarithmic scale, so it is large where the density varies rapidly in proportion, and it is defined without reference to the phase, hence at a node as well.
@@ -147,7 +147,7 @@ The operator is the d'Alembertian and not the Laplacian, and that is the family'
 Its size has two readings.
 
 $$
-\frac{\lvert 2mQ_{\mathrm{qnt}}\rvert}{m^{2}c^{2}}=\frac{h^{2}}{(2\pi)^{2} m^{2}c^{2}L^{2}}=\delta^{2},
+\frac{\lvert 2mQ_{\mathrm{qnt}}\rvert}{m^{2}}=\frac{h^{2}}{(2\pi)^{2} m^{2}L^{2}}=\delta^{2},
 \qquad
 \frac{\lvert Q_{\mathrm{qnt}}\rvert}{T_{\mathrm{kin}}}\sim\epsilon^{2} .
 $$
@@ -158,7 +158,7 @@ Where the approximation stops. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ the ratio
 
 ## What the Second Order Changes, and What It Does Not
 
-It changes the eikonal's character. An energy balance becomes a normalisation; a particle's energy becomes a congruence's norm. It changes the classical object: order zero now delivers relativistic mechanics, with $\vec v=c^{2}\vec p/E$, and a Galilean flow would be a contradiction with the covariance of the equation.
+It changes the eikonal's character. An energy balance becomes a normalisation; a particle's energy becomes a congruence's norm. It changes the classical object: order zero now delivers relativistic mechanics, with $\vec v=\vec p/E$, and a Galilean flow would be a contradiction with the covariance of the equation.
 
 It does not change the transport equation's status. That equation is exact in both families, and in both it is the statement that a density is carried by a velocity field. The velocity is the four-velocity's spatial part here and the phase gradient over the mass there, and the difference is one factor of $\gamma$.
 
@@ -171,17 +171,17 @@ It does not produce a non-relativistic theory by itself. The second truncation, 
 The parent's pair was checked against the equation. With $\tilde\Xi=\varrho\exp(2\pi iS)$, a real $\varrho>0$ and a real $S$, the residual of $\Box_\Phi\tilde\Xi-4\pi^{2}\nu_m^{2}\tilde\Xi$, divided by the exponential, is
 
 $$
-\frac{(2\pi)^{2} \varrho}{h^{2}}\left[\left(\frac{\partial S}{\partial r'_{t}}\right)^{2}-\lvert\nabla S\rvert^{2}-m^{2}c^{2}+\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho}\right]
+\frac{(2\pi)^{2} \varrho}{h^{2}}\left[\left(\frac{\partial S}{\partial r'_{t}}\right)^{2}-\lvert\nabla S\rvert^{2}-m^{2}+\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho}\right]
 +\frac{2\pi i}{h \varrho}\left[\vec\nabla_\Phi\cdot\!\left(\rho_{\mathrm{num}}\vec\nabla_\Phi S\right)-\frac{\partial}{\partial r'_{t}}\!\left(\rho_{\mathrm{num}}\frac{\partial S}{\partial r'_{t}}\right)\right],
 $$
 
 so the real part vanishes exactly on the parent's amplitude line and the imaginary part exactly on its transport line. The equivalence runs both ways and was confirmed as an identity.
 
-The norm reading was checked against the pair. The scalar part of $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}$ is $\left(\partial S/\partial r'_{t}\right)^{2}-\lvert\nabla S\rvert^{2}$, which is the left side of the amplitude line, and the parent's right side is $-m^{2}c^{2}+\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ with the sector's sign. The two agree at order zero, which is the statement that the shell is the norm's leading value.
+The norm reading was checked against the pair. The scalar part of $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}$ is $\left(\partial S/\partial r'_{t}\right)^{2}-\lvert\nabla S\rvert^{2}$, which is the left side of the amplitude line, and the parent's right side is $-m^{2}+\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ with the sector's sign. The two agree at order zero, which is the statement that the shell is the norm's leading value.
 
-The two parameters were checked against each other. $\delta=\frac{1}{2\pi mcL}$ and $\epsilon=\frac{1}{2\pi (\lvert\vec p\rvert L)}$ give $\delta/\epsilon=\lvert\vec p\rvert/(mc)=\gamma\beta$, so $\delta<\epsilon$ exactly when $\gamma\beta<1$. The relation was checked for $\beta=0.1$ and $\beta=0.9$.
+The two parameters were checked against each other. $\delta=\frac{1}{2\pi mL}$ and $\epsilon=\frac{1}{2\pi (\lvert\vec p\rvert L)}$ give $\delta/\epsilon=\lvert\vec p\rvert/m=\gamma\beta$, so $\delta<\epsilon$ exactly when $\gamma\beta<1$. The relation was checked for $\beta=0.1$ and $\beta=0.9$.
 
-The discarded term's two sizes were checked. $2m\lvert Q_{\mathrm{qnt}}\rvert/(m^{2}c^{2})=\frac{1}{4\pi^{2}}/(m^{2}c^{2}L^{2})=\delta^{2}$ and $\lvert Q_{\mathrm{qnt}}\rvert/T_{\mathrm{kin}}=\frac{1}{4\pi^{2}}|\Box_\Phi \varrho|/(2m\varrho\,T_{\mathrm{kin}})\sim\epsilon^{2}$, the second with the Gaussian profile.
+The discarded term's two sizes were checked. $2m\lvert Q_{\mathrm{qnt}}\rvert/(m^{2})=\frac{1}{4\pi^{2}}/(m^{2}L^{2})=\delta^{2}$ and $\lvert Q_{\mathrm{qnt}}\rvert/T_{\mathrm{kin}}=\frac{1}{4\pi^{2}}|\Box_\Phi \varrho|/(2m\varrho\,T_{\mathrm{kin}})\sim\epsilon^{2}$, the second with the Gaussian profile.
 
 What was not checked. No numerical solution of the time-dependent Klein–Gordon equation was run and no flux was computed. The claims are about terms and identities, and both were verified as algebra.
 
@@ -189,7 +189,7 @@ What was not checked. No numerical solution of the time-dependent Klein–Gordon
 
 The parent's central field is $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$, and its boxed pair is the amplitude equation and the transport equation, exact and equivalent to the equation. The limit assigns one power of $\epsilon=1/(2\pi\nu_{\Phi}L)$ to each spatial derivative of the scale.
 
-Order zero is the mass shell, and in the algebra it is the parent's statement that the phase gradient has norm $mc$, $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}c^{2}$. The eikonal is a normalisation and not an energy balance, its characters are straight timelike lines, and its flow is $\vec v=c^{2}\vec p/E$: relativistic mechanics, not Newton's.
+Order zero is the mass shell, and in the algebra it is the parent's statement that the phase gradient has norm $m$, $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}$. The eikonal is a normalisation and not an energy balance, its characters are straight timelike lines, and its flow is $\vec v=\vec p/E$: relativistic mechanics, not Newton's.
 
 Order one is the transport equation, exact and untouched, which says the current is the proper density times the four-velocity and the charge density is that density times $\gamma$. The charge density's sign is the energy's sign, and the limit inherits the defect and does not repair it.
 
@@ -204,11 +204,11 @@ Order two is the quantum potential, a functional of the density alone and built 
 | $\varepsilon=\pm1$ | The branch of the modulus |
 | $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The action |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ | The d'Alembertian of the material sector |
-| $r'_{t}=ct'$ | The material length |
-| $\nu_m=mc$, $\nu_{\Phi}=\lvert\vec p\rvert$ | Mass and momentum wave numbers |
-| $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}c^{2}$ | The mass shell as a norm |
+| $r'_{t}=t'$ | The material length |
+| $\nu_m=m$, $\nu_{\Phi}=\lvert\vec p\rvert$ | Mass and momentum wave numbers |
+| $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}$ | The mass shell as a norm |
 | $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde P_\Phi/m$ | The conserved current |
-| $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(mc^{2})=\gamma\rho_{\mathrm{num}}$ | The charge density |
+| $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(m)=\gamma\rho_{\mathrm{num}}$ | The charge density |
 | $\epsilon=1/(2\pi\nu_{\Phi}L)$ | The semiclassical parameter |
 | $\delta=1/(2\pi\nu_mL)=\epsilon\gamma\beta$ | The one-particle parameter |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential |

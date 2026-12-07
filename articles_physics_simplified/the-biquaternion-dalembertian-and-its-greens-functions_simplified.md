@@ -5,7 +5,7 @@
 
 **Claim.** The d'Alembertian $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^2/\partial r_t^{\prime2}$ is the biquaternion norm of the gradient and is central, so its inversion is the classical theory of the Laplacian's fundamental solutions — $G_{\mathrm{inv}}=1/(4\pi^2\rho^2)$, $G_{\mathrm{ret}}=\frac{1}{4\pi R}\delta(r_t^{\prime}-R)$, $G_F=\frac{1}{4\pi^2}\frac{1}{\rho^2-i\epsilon}$ and the massive Yukawa $\frac{\nu_m}{2\pi\rho}\mathrm{Ki}_1(2\pi\rho\nu_m)$ — while the first-order kernel $(\tilde\nabla_\Phi)^{\natural}G$ is biquaternion-valued and does not commute.
 
-**Symbols:** $\tilde\nabla_\Phi$ the biquaternionic gradient; $\natural$ the quaternion conjugate; $\Box_\Phi$ the d'Alembertian; $\Delta_\Phi$ the spatial Laplacian; $r_t^{\prime}$ the time coordinate (the operator uses $i r_t^{\prime}$); $\tilde{R}_\Phi=i r_t^{\prime}e_t+\vec r$ the position element; $\rho^2=\langle\tilde{R}_\Phi\rangle_{\natural}=-r_t^{\prime2}+R^2$ its norm; $R$ the spatial radius; $H_{\mathrm{hvs}}$ the step function; $\nu_\Phi$ the momentum wave number; $\nu_m=mc$ the mass wave number; $\mathrm{Ki}_1$ the modified Bessel function; $G_{\mathrm{inv}},G_{\mathrm{ret}},G_{\mathrm{adv}},\mathcal{G}_{\mathrm{PJ}},G_F$ the invariant, retarded, advanced, Pauli–Jordan and Feynman kernels; $\epsilon\to0^+$.
+**Symbols:** $\tilde\nabla_\Phi$ the biquaternionic gradient; $\natural$ the quaternion conjugate; $\Box_\Phi$ the d'Alembertian; $\Delta_\Phi$ the spatial Laplacian; $r_t^{\prime}$ the time coordinate (the operator uses $i r_t^{\prime}$); $\tilde{R}_\Phi=i r_t^{\prime}e_t+\vec r$ the position element; $\rho^2=\langle\tilde{R}_\Phi\rangle_{\natural}=-r_t^{\prime2}+R^2$ its norm; $R$ the spatial radius; $H_{\mathrm{hvs}}$ the step function; $\nu_\Phi$ the momentum wave number; $\nu_m=m$ the mass wave number; $\mathrm{Ki}_1$ the modified Bessel function; $G_{\mathrm{inv}},G_{\mathrm{ret}},G_{\mathrm{adv}},\mathcal{G}_{\mathrm{PJ}},G_F$ the invariant, retarded, advanced, Pauli–Jordan and Feynman kernels; $\epsilon\to0^+$.
 
 ## The Load-Bearing Ideas
 
@@ -43,13 +43,13 @@ The Pauli–Jordan function is antisymmetric in time, supported on the full cone
 
 ### 4. The massive operator
 
-Adding the mass term shifts the operator by a central scalar, $\Box_\Phi-4\pi^2\nu_m^2$ with $\nu_m=mc$; in the $i r_t^{\prime}$ variables this is Helmholtz's operator $-\Delta_\Phi+4\pi^2\nu_m^2$, whose invariant fundamental solution is the four-dimensional Yukawa kernel
+Adding the mass term shifts the operator by a central scalar, $\Box_\Phi-4\pi^2\nu_m^2$ with $\nu_m=m$; in the $i r_t^{\prime}$ variables this is Helmholtz's operator $-\Delta_\Phi+4\pi^2\nu_m^2$, whose invariant fundamental solution is the four-dimensional Yukawa kernel
 
 $$
 G^{(1/(2\pi\nu_m))}_{\mathrm{inv}}(\tilde R_\Phi)=\frac{\nu_m}{2\pi\rho}\,\mathrm{Ki}_1(2\pi\rho\nu_m),\qquad (-\Delta_\Phi+4\pi^2\nu_m^2)G^{(1/(2\pi\nu_m))}_{\mathrm{inv}}=\delta^{(4)}(\tilde R_\Phi),
 $$
 
-with Fourier transform $\frac{1}{k_4^2+4\pi^2\vec\nu_\Phi^2+4\pi^2\nu_m^2}$. The short-distance behaviour is the massless kernel, $G^{(1/(2\pi\nu_m))}_{\mathrm{inv}}\to1/(4\pi^2\rho^2)$ as $2\pi\rho\nu_m\to0$, and the large-distance behaviour is exponentially damped. The mass shell is the symbol condition $\langle\tilde P_\Phi\rangle_{\natural}=-(\omega^2/c^2-4\pi^2\nu_\Phi^2)|_{\text{on shell}}=-4\pi^2\nu_m^2$: off shell the operator is invertible on the algebra, on shell the symbol is not.
+with Fourier transform $\frac{1}{k_4^2+4\pi^2\vec\nu_\Phi^2+4\pi^2\nu_m^2}$. The short-distance behaviour is the massless kernel, $G^{(1/(2\pi\nu_m))}_{\mathrm{inv}}\to1/(4\pi^2\rho^2)$ as $2\pi\rho\nu_m\to0$, and the large-distance behaviour is exponentially damped. The mass shell is the symbol condition $\langle\tilde P_\Phi\rangle_{\natural}=-(\omega^2-4\pi^2\nu_\Phi^2)|_{\text{on shell}}=-4\pi^2\nu_m^2$: off shell the operator is invertible on the algebra, on shell the symbol is not.
 
 ### 5. The first-order kernel is biquaternion-valued
 

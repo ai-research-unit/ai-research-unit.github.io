@@ -109,7 +109,7 @@ What the three checks do not cover. They are checks of the trace, not of the ful
 
 This is the part worth writing down, because it is where a transcription would go wrong.
 
-The corpus's legs carry lapse and scale factors. A frame leg is not normalised; the interval's $c^{2}dr_{t}^{2}$ and the spatial legs' scale factors sit inside the legs. So a leg pointing along the normal is $N n$ with $N$ a function, not $n$.
+The corpus's legs carry lapse and scale factors. A frame leg is not normalised; the interval's $dr_{t}^{2}$ and the spatial legs' scale factors sit inside the legs. So a leg pointing along the normal is $N n$ with $N$ a function, not $n$.
 
 The naive divergence is wrong twice over. For a leg $Nn_{a}$,
 

@@ -23,7 +23,7 @@ The other three readings are companions. *The Fourier Transform and the Schrödi
 
 The algebra and its units are those of *Algebra and Element Conventions*, the gradient and the symbol rule those of *Operator and Calculus Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and Common Elements Conventions*.
 
-The bookkeeping is quoted once. With $t'$ the time and $r'_t=c\,t'$ the material time, a positive-frequency plane wave is $\tilde\Xi=\tilde\Xi_0\exp(-i\omega t'+2\pi i\vec\nu_\Phi\cdot\vec r)$, so
+The bookkeeping is quoted once. With $t'$ the time and $r'_t=t'$ the material time, a positive-frequency plane wave is $\tilde\Xi=\tilde\Xi_0\exp(-i\omega t'+2\pi i\vec\nu_\Phi\cdot\vec r)$, so
 
 $$
 \partial_{t'}\longmapsto-i\omega,
@@ -32,7 +32,7 @@ $$
 \qquad
 i \frac{1}{2\pi}\,\partial_{t'}\longmapsto f_{\mathrm{frq}},
 \qquad
-r'_t\longmapsto f_{\mathrm{frq}}/c\ \text{as a wave number}.
+r'_t\longmapsto f_{\mathrm{frq}}\ \text{as a wave number}.
 $$
 
 The constant setting is the licence. The Hamiltonian is a constant element $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t$ and $\vec h_\Psi$ real. A symbol exists only for constant coefficients. The operator setting replaces the symbol by a convolution, and §*Limits* states that boundary.
@@ -126,7 +126,7 @@ The count. Over one hundred draws: all four roots real in $32$ draws for $\vec e
 
 A first-order equation has no dispersion surface. The symbol depends on $\omega$ alone, because the constant setting carries no spatial derivative. Its zero set is therefore a subset of the real line, not a hypersurface in $(\omega,\vec\nu_\Phi)$.
 
-The contrast is with the second-order case. The Klein–Gordon symbol is $\nu_t'{}^{2}-\nu_{\Phi}^{2}-\nu_m^{2}$ with $2\pi\nu_t'=\omega/c$, and its zero set is a two-sheeted hyperboloid in four variables. The Dirac symbol's determinant is a power of the same quadric. Those equations have a mass shell; this one has two frequencies, and the polar companion draws the same conclusion from the absence of a second time derivative.
+The contrast is with the second-order case. The Klein–Gordon symbol is $\nu_t'{}^{2}-\nu_{\Phi}^{2}-\nu_m^{2}$ with $2\pi\nu_t'=\omega$, and its zero set is a two-sheeted hyperboloid in four variables. The Dirac symbol's determinant is a power of the same quadric. Those equations have a mass shell; this one has two frequencies, and the polar companion draws the same conclusion from the absence of a second time derivative.
 
 What replaces the shell is a definition. The dispersion relation of a first-order equation defines the frequency rather than constraining the field. Given $\vec\nu_\Phi$, the equation returns $\omega$; nothing is required of the initial data beyond the field's value at one time.
 
@@ -136,7 +136,7 @@ The dimension count says the same. The symbol is one element times one number: f
 
 What the determinant is even in. $\det\sigma(\omega)$ is a quadratic in $(f_{\mathrm{frq}}-h_t)^{2}$, so it is even about $\omega=2\pi h_t$ and not about zero. A change of the sign of the frequency is not a symmetry of the symbol unless $h_t=0$.
 
-The numbers. With $h_t=0.4$, $\lvert\vec h_\Psi\rvert=0.616441$ and the frequency in units of $\nu_m c$ the zeros are at $\omega=-0.2164$ and $\omega=1.0164$. At $\omega=1.2$ the elementary determinant is $0.2600$ and at $\omega=-1.2$ it is $2.1800$; the symbol's determinant, being its square, is $0.0676$ at the first and $4.7524$ at the second, a ratio of $70.3$. The two frequencies are not images of one another, and the asymmetry is the mass term's.
+The numbers. With $h_t=0.4$, $\lvert\vec h_\Psi\rvert=0.616441$ and the frequency in units of $\nu_m$ the zeros are at $\omega=-0.2164$ and $\omega=1.0164$. At $\omega=1.2$ the elementary determinant is $0.2600$ and at $\omega=-1.2$ it is $2.1800$; the symbol's determinant, being its square, is $0.0676$ at the first and $4.7524$ at the second, a ratio of $70.3$. The two frequencies are not images of one another, and the asymmetry is the mass term's.
 
 The second-order equations are even. The Klein–Gordon and Dirac determinants are functions of $N$, so their zero sets are invariant under $\omega\mapsto-\omega$. That invariance is what makes a negative-frequency mode a solution of the same equation with the same $|p|$, and it is the kinematic half of the antiparticle statement.
 
@@ -191,7 +191,7 @@ The second is the sign of the imaginary part. For a non-central root the zeros a
 
 The third is the relation to the spectral theorem. The symbol's two eigenvalues are the spectrum of a self-adjoint array. The operator setting's spectrum is a set of real numbers with accumulation points, and the passage from one to the other is the spectral theorem for $L^{2}$ sections of a bundle, which this article does not construct.
 
-The fourth is the physical status of the second writing. The symbol uses $i \frac{1}{2\pi}\partial_{t'}-\tilde H_\Psi$, and the parent's second writing divides by $i \frac{1}{2\pi} c$. The two give symbols that differ by the real factor $c$ in the frequency; that factor is invertible and not a structure, and no statement here depends on it.
+The fourth is the physical status of the second writing. The symbol uses $i \frac{1}{2\pi}\partial_{t'}-\tilde H_\Psi$, and the parent's second writing divides by $i \frac{1}{2\pi}$. The two give symbols that differ by a real factor in the frequency; that factor is one here and is not a structure, and no statement here depends on it.
 
 ## Summary
 

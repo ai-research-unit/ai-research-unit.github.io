@@ -17,10 +17,10 @@ The Lorentz group preserves $N$ and nothing else continuous: the orbit of a poin
 
 ### 2. Three orbits, by the sign of the invariant
 
-Timelike. $N=-m^{2}c^{2}<0$ with $p_0>0$: the future hyperboloid, a three-dimensional sheet, the momentum space of a massive particle, labelled by the mass:
+Timelike. $N=-m^{2}<0$ with $p_0>0$: the future hyperboloid, a three-dimensional sheet, the momentum space of a massive particle, labelled by the mass:
 
 $$
-\mathcal{O}_{m}=\{p:N=-m^{2}c^{2},\ p_0>0\}\cong\mathbb{H}^{3}.
+\mathcal{O}_{m}=\{p:N=-m^{2},\ p_0>0\}\cong\mathbb{H}^{3}.
 $$
 
 Null. $N=0$ with $p_0>0$: the future cone minus its vertex, three-dimensional, whose rays are the sky; a point of the orbit is a ray plus a positive scale, so the orbit is a principal $\mathbb{R}_{>0}$-bundle over $S^{2}$:
@@ -51,7 +51,7 @@ That vanishing is forced by the orbit's geometry, not by a choice of representat
 
 | orbit | $C_1$ | $C_2$ | representative momentum | little group (dimension) | labels |
 |---|---|---|---|---|---|
-| timelike | $m^{2}c^{2}$ | $m^{2}c^{2}j(j+1)$, $j$ the spin | $(m,\vec 0)$ | $SU(2)$, rotations ($3$) | $(m,j)$ |
+| timelike | $m^{2}$ | $m^{2}j(j+1)$, $j$ the spin | $(m,\vec 0)$ | $SU(2)$, rotations ($3$) | $(m,j)$ |
 | null | $0$ | $0$ for all physical representations | $(\omega,0,0,\omega)$ | $E(2)$, double covered ($3$) | $(0,h)$ |
 | spacelike | $-\mu^{2}$ | takes both signs | $(0,0,0,\mu)$ | $SU(1,1)$ ($3$) | none physical |
 

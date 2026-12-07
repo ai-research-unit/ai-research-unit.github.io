@@ -31,7 +31,7 @@ $$
 \mathrm{Sc}\!\left(\tilde{Ξ}^{*}\tilde{Ξ}\right)=\frac12\left(\xi_1^2+\xi_2^2\right),
 $$
 
-so that $\xi_1,\xi_2$ are the two real scalar fields of the sector and the kinetic term is $\frac12[(\partial\xi_1)^2+(\partial\xi_2)^2]$, each derivative an inverse length and the temporal one differentiating $r'_t$. The $\mathrm{U}(1)$ charge and current are those of the companion Noether article; the mass enters as the length $\nu_m=mc$ where it appears.
+so that $\xi_1,\xi_2$ are the two real scalar fields of the sector and the kinetic term is $\frac12[(\partial\xi_1)^2+(\partial\xi_2)^2]$, each derivative an inverse length and the temporal one differentiating $r'_t$. The $\mathrm{U}(1)$ charge and current are those of the companion Noether article; the mass enters as the length $\nu_m=m$ where it appears.
 
 ## The Symmetry and Its Spontaneous Breaking
 
@@ -157,7 +157,7 @@ $$
 f=\sqrt2\,v\;},
 $$
 
-so the current is the derivative of the Goldstone field times the **decay constant** $f$. The charge is the spatial integral, $Ϙ=-f\int d^3r\,d\vartheta_{\mathrm{fld}}/dt' = -fc\int d^3r\,d\vartheta_{\mathrm{fld}}/dr'_t$ to leading order, the clock being $t'=r'_t/c$, and it is conserved because the current is. The algebraic identity below is homogeneous in the parameter, so it holds verbatim with either $d/dr'_t$ or $d/dt'$. The matrix element that defines $f$ is the standard one,
+so the current is the derivative of the Goldstone field times the **decay constant** $f$. The charge is the spatial integral, $Ϙ=-f\int d^3r\,d\vartheta_{\mathrm{fld}}/dt' = -f\int d^3r\,d\vartheta_{\mathrm{fld}}/dr'_t$ to leading order, the clock being $t'=r'_t$, and it is conserved because the current is. The algebraic identity below is homogeneous in the parameter, so it holds verbatim with either $d/dr'_t$ or $d/dt'$. The matrix element that defines $f$ is the standard one,
 
 $$
 \boxed{\;\langle0|\tilde J_{\Phi}(0)|\vartheta_{\mathrm{fld}}(p)\rangle=i f\,p_{\imath}\;},
@@ -190,7 +190,7 @@ $$
 F(x-y)=\langle0|\big[\tilde J_{\Phi}(x),\xi_{\mathrm{fop}}(y)\big]|0\rangle ,
 $$
 
-which by translation invariance depends on the difference, and by Lorentz covariance is a sum of terms proportional to $p_{\imath}$ with Lorentz-invariant coefficients. Its Fourier transform carries a spectral weight $\rho(N)$, and the conservation of the current, $\sum_{\imath}\partial F_{\imath}/\partial R_{\imath}=0$, requires $N\rho(N)=0$: the spectral weight is supported at $N=0$, that is, on the massless shell. A massive intermediate state would give a pole at $N=-m^{2}c^{2}\ne0$, which conservation forbids; only a massless state can saturate the non-vanishing commutator. The particle so forced into the spectrum is the Goldstone boson, and it couples to the current with the strength measured by the matrix element $\langle0|J_{\imath}(0)|\vartheta_{\mathrm{fld}}(p)\rangle=ifp_{\imath}$ discussed below. This is the standard spectral argument and is transcribed rather than re-derived.
+which by translation invariance depends on the difference, and by Lorentz covariance is a sum of terms proportional to $p_{\imath}$ with Lorentz-invariant coefficients. Its Fourier transform carries a spectral weight $\rho(N)$, and the conservation of the current, $\sum_{\imath}\partial F_{\imath}/\partial R_{\imath}=0$, requires $N\rho(N)=0$: the spectral weight is supported at $N=0$, that is, on the massless shell. A massive intermediate state would give a pole at $N=-m^{2}\ne0$, which conservation forbids; only a massless state can saturate the non-vanishing commutator. The particle so forced into the spectrum is the Goldstone boson, and it couples to the current with the strength measured by the matrix element $\langle0|J_{\imath}(0)|\vartheta_{\mathrm{fld}}(p)\rangle=ifp_{\imath}$ discussed below. This is the standard spectral argument and is transcribed rather than re-derived.
 
 **The effective-potential form.** If the symmetry is broken, the order parameter is a nonzero minimum of the effective potential. The effective potential is a function of the fields invariant under the symmetry, hence of $|\xi|^2$ alone at the renormalizable level; along the symmetry orbit it is constant, so the second derivative along the orbit vanishes. The second derivative of the effective potential is the mass-squared matrix at zero momentum, so the mode along the orbit has zero mass. This is the version verified numerically above, and it is the version that the framework's central-valued potential most directly supports: the potential is a function of the central invariant $\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})$, the orbit is the central circle of phases, and the flatness is exact.
 

@@ -54,7 +54,7 @@ $$
 \mathbb{B}_{\Psi} = \{h_t\,e_t + i(h'_{x}\vec e_x + h'_{y}\vec e_y + h'_{z}\vec e_z)\},
 $$
 
-with $c$ the speed of light and $r'_t,r_x,r_y,r_z$ and $h_t,h'_{x},h'_{y},h'_{z}$ all real. The material sector is the Minkowski four-vector; the informational sector is its counterpart with the time real and the three space directions imaginary. The two coordinate quadruples are independent, which is why the algebra carries the times $i r'_t$ and $h_t$ and the spaces $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ and $i(h'_{x}\,\vec e_x+h'_{y}\,\vec e_y+h'_{z}\,\vec e_z)$ without identifying them.
+with $r'_t,r_x,r_y,r_z$ and $h_t,h'_{x},h'_{y},h'_{z}$ all real. The material sector is the Minkowski four-vector; the informational sector is its counterpart with the time real and the three space directions imaginary. The two coordinate quadruples are independent, which is why the algebra carries the times $i r'_t$ and $h_t$ and the spaces $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ and $i(h'_{x}\,\vec e_x+h'_{y}\,\vec e_y+h'_{z}\,\vec e_z)$ without identifying them.
 
 Each sector is four-real-dimensional, they meet only at $0$, together they span the algebra, and multiplication by $i$ exchanges them:
 
@@ -188,16 +188,16 @@ The identity. Conjugation by a $*$-unitary element fixes two numbers of everythi
 
 | Sector | $2\,\mathrm{Sc}$ | $\langle\cdot\rangle_\natural$ |
 |---|---|---|
-| $\mathbb{B}_{\Phi}$ | energy, $E=-ic\,\mathrm{Sc}\,\tilde P_{\Phi}$ for $\tilde P_{\Phi}=i(E/c)e_t+\vec p$ | mass, $\langle\tilde P_{\Phi}\rangle_\natural=-E^{2}/c^{2}+p^{2}=-m^{2}c^{2}$ |
+| $\mathbb{B}_{\Phi}$ | energy, $E=-i\,\mathrm{Sc}\,\tilde P_{\Phi}$ for $\tilde P_{\Phi}=iE e_t+\vec p$ | mass, $\langle\tilde P_{\Phi}\rangle_\natural=-E^{2}+p^{2}=-m^{2}$ |
 | $\mathbb{B}_{\Psi}$ | normalisation, $2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}=1$ | information, $\langle\tilde{Ϛ}_{\Psi}\rangle_\natural=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$ |
 
-**Conservation is not invariance.** This is the sharpest consequence, and it separates the two numbers. The $*$-unitary flow fixes both. A boost does not: it is Hermitian and of unit norm, not $*$-unitary, so it fixes the norm and moves the doubled scalar part, $E=mc^{2}\cosh\theta_{\mathrm{rpd}}$. Energy is therefore conserved and frame-dependent, and mass is conserved and frame-independent. On the informational side the mirror is exact: the reversible group fixes both numbers, so the norm — the entropy, which is a function of that norm alone — moves only under a loss of information and never under an evolution.
+**Conservation is not invariance.** This is the sharpest consequence, and it separates the two numbers. The $*$-unitary flow fixes both. A boost does not: it is Hermitian and of unit norm, not $*$-unitary, so it fixes the norm and moves the doubled scalar part, $E=m\cosh\theta_{\mathrm{rpd}}$. Energy is therefore conserved and frame-dependent, and mass is conserved and frame-independent. On the informational side the mirror is exact: the reversible group fixes both numbers, so the norm — the entropy, which is a function of that norm alone — moves only under a loss of information and never under an evolution.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 What the identity does not supply. Neither number identifies an object. An electron and a proton at $3.2676\times10^{-20}$ share $2\,\mathrm{Sc}\,\tilde P_{\Phi}$, and a pure and a maximally mixed state share $2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}$. The norm is the identifying number on both sides, which is why one algebraic quantity carries the interval on $\mathbb{B}_{\Phi}$ and the entropy on $\mathbb{B}_{\Psi}$. Mass is not additive either: the norm of a sum carries the cross term $2\langle\tilde P_{\Phi,1},\tilde P_{\Phi,2}\rangle_\natural$, so the mass of two bodies is not the sum of their masses.
 
-The slogan. "Energy equals mass plus information" is exact as a duality of readings, and false as an additive decomposition. The exact additive split is rest energy plus kinetic energy, $E=mc^{2}+T$. The duality is the thesis: on the material side the norm is fixed and the doubled scalar part free, on the informational side the doubled scalar part is fixed and the norm free.
+The slogan. "Energy equals mass plus information" is exact as a duality of readings, and false as an additive decomposition. The exact additive split is rest energy plus kinetic energy, $E=m+T$. The duality is the thesis: on the material side the norm is fixed and the doubled scalar part free, on the informational side the doubled scalar part is fixed and the norm free.
 
 ### The interlock
 
@@ -210,7 +210,7 @@ $$
 The commutator always lands in the material sector and the anticommutator in the informational one. On $\mathbb{B}_{\Phi}$ the commutator is explicit and minimal,
 
 $$
-[\tilde R_{\Phi,1},\tilde R_{\Phi,2}] = 2\,\vec r_{\Phi,1}\times\vec r_{\Phi,2} \qquad (\tilde R_{\Phi,1} = i c r'_{1t}e_t+\vec r_{\Phi,1},\ \tilde R_{\Phi,2} = i c r'_{2t}e_t+\vec r_{\Phi,2}),
+[\tilde R_{\Phi,1},\tilde R_{\Phi,2}] = 2\,\vec r_{\Phi,1}\times\vec r_{\Phi,2} \qquad (\tilde R_{\Phi,1} = i r'_{1t}e_t+\vec r_{\Phi,1},\ \tilde R_{\Phi,2} = i r'_{2t}e_t+\vec r_{\Phi,2}),
 $$
 
 twice the spatial cross product, with the time direction absent: the time axis is central for the bracket. Hence $\mathbb{B}_{\Phi}$ is closed under the commutator and is a Lie algebra, $\mathfrak{u}(2) = \mathbb{R}ie_t\oplus\mathfrak{su}(2)$, of dimension four; $\mathbb{B}_{\Psi}$ is closed under the anticommutator and is a Jordan algebra, not a Lie algebra. Neither sector is closed under the product, so both $SU(2)$ and the state module live in the full algebra.
@@ -330,7 +330,7 @@ $$
 
 which is zero at $\theta_{\mathrm{rpd}}=0$ and tends to one at infinite rapidity. The most mixed state of one frame is a partially polarised state of another, and a fast enough observer reads every state as nearly pure. Along the axis of a Gibbs state, whose magnetisation is antiparallel to the field, the read impurity runs as $\tfrac14\operatorname{sech}^{2}(\Theta-\theta_{\mathrm{rpd}})$, maximal at $\theta_{\mathrm{rpd}}=\Theta$: the boost that equalises the thermal rapidity and the frame rapidity makes the state read as maximally mixed, and the entropy read is one bit.
 
-Two impurities, and the mirror of the mass. $N$ is the object's number and does not move; $N'$ is the observer's and does. The pair is the exact image of the pair $(m^{2},E)$ in relativity: the group preserves $m^{2}$, which multiplies, and transforms the energy, which is read. The two cases look different only because the quantum object is normalised by a form that does not multiply, so the invariant and the reading are different functions of the same element — here $N'=N/t'{}^{2}$ with $t'$ the image scalar part, and in the material sector $E=\gamma mc^{2}$ with $\gamma$ the image scalar part.
+Two impurities, and the mirror of the mass. $N$ is the object's number and does not move; $N'$ is the observer's and does. The pair is the exact image of the pair $(m^{2},E)$ in relativity: the group preserves $m^{2}$, which multiplies, and transforms the energy, which is read. The two cases look different only because the quantum object is normalised by a form that does not multiply, so the invariant and the reading are different functions of the same element — here $N'=N/t'{}^{2}$ with $t'$ the image scalar part, and in the material sector $E=\gamma m$ with $\gamma$ the image scalar part.
 
 ### Entanglement and the normalisation
 
@@ -384,7 +384,7 @@ This is what the algebra supplies. Two rows are the biquaternion rewriting prope
 
 | Result | Content |
 |---|---|
-| Maxwell's equations | The four collapse into one, $\tilde\nabla_\Phi\tilde{F} = -Z\tilde{J}_{\Phi}$, with the field strength $\tilde{F} = i\vec E - c\vec B$, of vanishing scalar part and mixed real and imaginary vector part, so it lies in neither sector |
+| Maxwell's equations | The four collapse into one, $\tilde\nabla_\Phi\tilde{F} = -Z\tilde{J}_{\Phi}$, with the field strength $\tilde{F} = i\vec E-\vec B$, of vanishing scalar part and mixed real and imaginary vector part, so it lies in neither sector |
 | The Klein–Gordon and Dirac equations | The two relativistic wave equations are the one factorisation $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= \Box_\Phi$: the Dirac pair $\mathcal{D}_{\mp}$ is the first-order factor, a $2\times2$ matrix of gradients with $\mathcal{D}_{-}\mathcal{D}_{+} = (\Box_\Phi-4\pi^{2}\nu_m^{2})I$, and the mass is the term that splits the massive case from the massless one |
 | The interval and its group | $\langle i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\rangle_{\natural} = -{r'_{t}}^2+r_x^2+r_y^2+r_z^2$; the unit-norm elements are $SL(2,\mathbb{C})$ acting by $\Gamma$, the double cover of the Lorentz group |
 | The Lorentz group is exactly the operator group | Write $\Theta_{\tilde U}(\tilde X)=\tilde U\tilde X\tilde U^{*}$ on the anti-Hermitian elements, for $N(\tilde U)=1$. Then $\Theta$ is a homomorphism, $\Theta_{\tilde U}=\Theta_{\tilde V}$ if and only if $\tilde V=\pm\tilde U$, and the operators obtained are the whole of $\mathrm{SO}^{+}(1,3)$ and no more: the image is a subgroup of dimension six inside a connected group of dimension six, hence open, hence the whole group, so $G/\{\pm e_t\}\cong\mathrm{SO}^{+}(1,3)$. The unit norm is therefore the entire preimage of the Lorentz group inside $\mathbb{B}$, and no unit element falls outside it |
@@ -396,7 +396,7 @@ This is what the algebra supplies. Two rows are the biquaternion rewriting prope
 | Spin one is the adjoint action | The inner derivations of $\mathbb{B}$, the maps $X\mapsto[\tilde{Q},X]$, acting on the vector part of $\mathbb{B}_{\Phi}$ span the three-dimensional spin-one representation, with quadratic Casimir $2 = s(s+1)$ at $s = 1$, and its weight basis is the polarisation triad of a massive vector; the identification with polarisation is an interpretation, not a theorem |
 | The invariant and the normalised concurrence | The antisymmetric bilinear pairing of two spinors is exactly invariant under a boost, because the boost acts on each spinor with unit determinant. The frame dependence of entanglement enters only through the normalisation, so it appears only when the momentum is spread: the boost changes the norm that normalises the state, and not the invariant pairing |
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 ### In mathematics
 
@@ -525,7 +525,7 @@ The limits are as sharp as the results. The algebra contains no scale, no time d
 | $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$, $\lvert\vec s_{\Psi}\rvert\le1$ | State: positive, normalised by $\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\tfrac12$; unit matrix trace in the $2\times2$ reading; the Bloch ball |
 | $\tilde H_\Psi = h_t\,e_t+i(h'_x\vec e_x+h'_y\vec e_y+h'_z\vec e_z)$ | Observable: Hermitian, real spectrum $h_t\pm\lvert\vec h_\Psi\rvert$ |
 | $\tilde\Pi_{\mathrm{nil}} = \tfrac12(i\vec e_x+\vec e_y)$ | Nilpotent partner of the idempotent $\tilde\Pi_{\mathrm{id}}$ in the state module |
-| $c$ | Speed of light; $i c t'$ is the material time coordinate, with $t'=r'_t/c$ |
+| $c$ | Speed of light, which is one; the material time coordinate is $i r'_t$, with $t'=r'_t$ |
 | $\mathbb{B}_{H}$ | Quaternion subspace: real scalar, real vector, inertia $(4,0)$, elliptic; the Wick target |
 | $\varsigma$ | An involution of the base ring; part of the datum of a sesqualgebra |
 | $S^{\otimes n}=\mathbb{C}^{2^{n}}$ | The $n$-qubit state space: the tensor power of the defining module, with joint algebra $M_{2^{n}}(\mathbb{C})$; $\mathsf J=i\otimes i$ is its central involution over $\mathbb{R}$ |

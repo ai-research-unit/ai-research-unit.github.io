@@ -59,14 +59,14 @@ The block treats the first two; the third is the same algebra with the sign of t
 
 The corpus writes the norm of a four-momentum in two ways because it works on two real slices.
 
-- On the **Hermitian** slice, where the norm is the interval $q_t^{2}-\lvert\vec q\rvert^{2}$ of *The Null Cone: The Massless Boundary*, a timelike momentum has norm $+m^{2}c^{2}$. This is the convention this article uses for $C_1$ and $C_2$, and it is the one the other articles of the block use, so that the rest momentum is $\tilde P_{\mathrm{rest}}=mc\,e_t$ and $N=+m^{2}c^{2}$.
-- On the **material** slice the four-momentum has $\langle\tilde P\rangle_{\natural}=-m^{2}c^{2}$, the convention of *The Determination of the Possible Spins in Biquaternionic Form*; the two readings differ by the sign of the norm.
+- On the **Hermitian** slice, where the norm is the interval $q_t^{2}-\lvert\vec q\rvert^{2}$ of *The Null Cone: The Massless Boundary*, a timelike momentum has norm $+m^{2}$. This is the convention this article uses for $C_1$ and $C_2$, and it is the one the other articles of the block use, so that the rest momentum is $\tilde P_{\mathrm{rest}}=m\,e_t$ and $N=+m^{2}$.
+- On the **material** slice the four-momentum has $\langle\tilde P\rangle_{\natural}=-m^{2}$, the convention of *The Determination of the Possible Spins in Biquaternionic Form*; the two readings differ by the sign of the norm.
 
 Both are statements about $N$; the difference is the sign of the norm on the slice, and a formula transplanted from one slice to the other needs a sign. Nothing in the labelling depends on which is used, because the labels are the eigenvalues of Casimirs and not the norms themselves.
 
 ### The Shell
 
-$C_1=m^{2}c^{2}$ defines the mass shell: a three-dimensional hyperboloid in momentum space for $m\neq0$, and the cone for $m=0$. The shell is the orbit, and the label $m$ is the orbit's name.
+$C_1=m^{2}$ defines the mass shell: a three-dimensional hyperboloid in momentum space for $m\neq0$, and the cone for $m=0$. The shell is the orbit, and the label $m$ is the orbit's name.
 
 ## The Pauli–Lubanski Vector
 
@@ -91,20 +91,20 @@ The second property is what makes $C_2$ a Casimir: a quantity built from $P$ and
 $C_2=-\sum_{\imath}\varepsilon_{\imath}\tilde W_{\imath}\tilde W_{\imath}$ is the invariant content of the vector. On the rest frame of a massive particle,
 
 $$
-W_0=0,\qquad \vec W=\pm mc\vec S,
+W_0=0,\qquad \vec W=\pm m\vec S,
 $$
 
 with the sign fixed by the orientation convention of $\epsilon$. The spin operator $\vec S$ is dimensionless, being the generators of the rest-frame rotation group, so its square is $s(s+1)$ on the spin-$s$ module and carries no unit:
 
 $$
-C_2=m^{2}c^{2}\lvert\vec S\rvert^{2}=m^{2}c^{2}\,s(s+1).
+C_2=m^{2}\lvert\vec S\rvert^{2}=m^{2}\,s(s+1).
 $$
 
-The computation is verified in the spin-$\tfrac12$ representation of the Lorentz algebra: with $\tilde P=(mc,0,0,0)$, the four Pauli–Lubanski generators come out as $W_0=0$ and $\vec W=mc\vec S$, with $\vec S$ the Hermitian spin operator so that $\vec S^{2}=+s(s+1)$, and $C_2=\tfrac34 m^{2}c^{2}$, which is $s(s+1)$ at $s=\tfrac12$.
+The computation is verified in the spin-$\tfrac12$ representation of the Lorentz algebra: with $\tilde P=(m,0,0,0)$, the four Pauli–Lubanski generators come out as $W_0=0$ and $\vec W=m\vec S$, with $\vec S$ the Hermitian spin operator so that $\vec S^{2}=+s(s+1)$, and $C_2=\tfrac34 m^{2}$, which is $s(s+1)$ at $s=\tfrac12$.
 
 ### Why $C_2$ Is the Spin
 
-$\vec W/(mc)$ is the spin vector in the rest frame, so $C_2/(m^{2}c^{2})$ is the Casimir of the rest-frame rotation group. That is the content of the next section's little-group reading, and it is the reason the spin label is not an independent input: it is what $C_2$ measures.
+$\vec W/m$ is the spin vector in the rest frame, so $C_2/(m^{2})$ is the Casimir of the rest-frame rotation group. That is the content of the next section's little-group reading, and it is the reason the spin label is not an independent input: it is what $C_2$ measures.
 
 ## The Two Labels
 
@@ -119,12 +119,12 @@ $$
 and the module has dimension $2j+1$ times the dimension of the momentum space's orbit measure. The two numbers are the eigenvalues of the two Casimirs:
 
 $$
-C_1=m^{2}c^{2},\qquad C_2=m^{2}c^{2}\,j(j+1).
+C_1=m^{2},\qquad C_2=m^{2}\,j(j+1).
 $$
 
 ### The Rest Frame
 
-In the rest frame the momentum is $(mc,\vec 0)$ and the little group is the rotation group; the module restricts to the spin-$j$ representation of $SU(2)$, of dimension $2j+1$. So the label $j$ is the spin of the rest-frame state, and the momentum label is the orbit.
+In the rest frame the momentum is $(m,\vec 0)$ and the little group is the rotation group; the module restricts to the spin-$j$ representation of $SU(2)$, of dimension $2j+1$. So the label $j$ is the spin of the rest-frame state, and the momentum label is the orbit.
 
 ### The Counting
 
@@ -210,7 +210,7 @@ A representation of the Poincaré group is a representation of the little group,
 
 ### Why the Two Readings Agree
 
-The Casimir reading says the labels are the eigenvalues of central operators. The little-group reading says they are the labels of the stabiliser's representations. They agree because a Casimir restricted to the stabiliser is a Casimir of the stabiliser: $C_2$ becomes $m^{2}c^{2}\vec S^{2}$ on the rest frame, which is the $SU(2)$ Casimir, and on the cone it collapses to zero while the helicity becomes the label of $E(2)$'s compact part.
+The Casimir reading says the labels are the eigenvalues of central operators. The little-group reading says they are the labels of the stabiliser's representations. They agree because a Casimir restricted to the stabiliser is a Casimir of the stabiliser: $C_2$ becomes $m^{2}\vec S^{2}$ on the rest frame, which is the $SU(2)$ Casimir, and on the cone it collapses to zero while the helicity becomes the label of $E(2)$'s compact part.
 
 ### The Consistency of the Block
 
@@ -218,7 +218,7 @@ The two readings are used in different articles of the block for different purpo
 
 ## Summary
 
-The Poincaré algebra has two Casimirs, $C_1=N$ and $C_2=-\sum_{\imath}\varepsilon_{\imath} W_{\imath} W_{\imath}$ with $W_{\imath}$ the Pauli–Lubanski vector. Their eigenvalues label an irreducible module by $(m,j)$, with $C_1=m^{2}c^{2}$ and $C_2=m^{2}c^{2}\,j(j+1)$; in the rest frame $\vec W=\pm mc\vec S$, which is why $j$ is the spin. On the null cone $W_{\imath}=hP_{\imath}$, $C_2$ vanishes, and the labels become $(0,h)$ with $h$ the helicity, because the little group has grown from $SU(2)$ to $E(2)$. The two readings, by Casimirs and by little groups, agree on both orbits. $PT$ preserves the momentum and reverses the spin, so it fixes $(m,j)$ and flips $h$: the Casimir labels are untouchable and the helicity is not one.
+The Poincaré algebra has two Casimirs, $C_1=N$ and $C_2=-\sum_{\imath}\varepsilon_{\imath} W_{\imath} W_{\imath}$ with $W_{\imath}$ the Pauli–Lubanski vector. Their eigenvalues label an irreducible module by $(m,j)$, with $C_1=m^{2}$ and $C_2=m^{2}\,j(j+1)$; in the rest frame $\vec W=\pm m\vec S$, which is why $j$ is the spin. On the null cone $W_{\imath}=hP_{\imath}$, $C_2$ vanishes, and the labels become $(0,h)$ with $h$ the helicity, because the little group has grown from $SU(2)$ to $E(2)$. The two readings, by Casimirs and by little groups, agree on both orbits. $PT$ preserves the momentum and reverses the spin, so it fixes $(m,j)$ and flips $h$: the Casimir labels are untouchable and the helicity is not one.
 
 ## Summary of Notation
 

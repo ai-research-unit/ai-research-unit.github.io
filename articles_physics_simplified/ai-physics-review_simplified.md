@@ -63,10 +63,10 @@ A single formula acts on the algebra, $\Gamma_{\tilde Q_1}(\tilde Q_2)=\tilde Q_
 
 So the reversible and the irreversible are one algebraic operation under two normalisations, and measurement differs from evolution by a property of the acting element — it is not invertible — rather than by a separate axiom. The same conjugation fixes two numbers of whatever it acts on — the doubled scalar part $2\,\mathrm{Sc}$ and the biquaternion norm $\langle\cdot\rangle_{\natural}$, the sum and the product of the eigenvalues. Read once per sector, that is four conservation laws:
 
-- On $\mathbb{B}_{\Phi}$: $2\,\mathrm{Sc}$ is energy, $E=-ic\,\mathrm{Sc}\,\tilde P_{\Phi}$ for $\tilde P_{\Phi}=i(E/c)e_t+\vec p$; the norm is mass, $\langle\tilde P_{\Phi}\rangle_{\natural}=-E^{2}/c^{2}+p^{2}=-m^{2}c^{2}$.
+- On $\mathbb{B}_{\Phi}$: $2\,\mathrm{Sc}$ is energy, $E=-i\,\mathrm{Sc}\,\tilde P_{\Phi}$ for $\tilde P_{\Phi}=iE e_t+\vec p$; the norm is mass, $\langle\tilde P_{\Phi}\rangle_{\natural}=-E^{2}+p^{2}=-m^{2}$.
 - On $\mathbb{B}_{\Psi}$: $2\,\mathrm{Sc}$ is normalisation, $2\,\mathrm{Sc}\,\tilde{Ϛ}_{\Psi}=1$; the norm is information, $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$, and the von Neumann entropy is a function of that norm alone, $S=h\bigl(\tfrac{1+\sqrt{1-4\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}}}{2}\bigr)$, with $h$ the binary entropy.
 
-Conservation is not invariance. A $*$-unitary flow fixes both numbers. A boost does not: it is Hermitian and of unit norm, not $*$-unitary, so it fixes the norm and moves the doubled scalar part, $E=mc^{2}\cosh\theta_{\mathrm{rpd}}$ (with $\theta_{\mathrm{rpd}}$ the rapidity). Energy is therefore conserved and frame-dependent; mass is conserved and frame-independent. The slogan "energy equals mass plus information" is exact as a duality of readings and false as an additive decomposition; the exact additive split is rest energy plus kinetic energy, $E=mc^{2}+T$.
+Conservation is not invariance. A $*$-unitary flow fixes both numbers. A boost does not: it is Hermitian and of unit norm, not $*$-unitary, so it fixes the norm and moves the doubled scalar part, $E=m\cosh\theta_{\mathrm{rpd}}$ (with $\theta_{\mathrm{rpd}}$ the rapidity). Energy is therefore conserved and frame-dependent; mass is conserved and frame-independent. The slogan "energy equals mass plus information" is exact as a duality of readings and false as an additive decomposition; the exact additive split is rest energy plus kinetic energy, $E=m+T$.
 
 ### 5. A boost moves the reading and leaves the invariant
 
@@ -95,7 +95,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Object and Reading
 
-The distinction is the spine of the review. The biquaternion norm is the object's number: it multiplies, and it is the interval $-{r'_{t}}^{2}+r_x^{2}+r_y^{2}+r_z^{2}$ on $\mathbb{B}_{\Phi}$ and the information $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$ on $\mathbb{B}_{\Psi}$. The doubled scalar part is the reading: a boost moves it, so energy is frame-dependent ($E=mc^{2}\cosh\theta_{\mathrm{rpd}}$) and the read impurity moves with it ($N'=N/t^{2}$, with $t$ the image scalar part), while the mass and $N$ stay fixed. The two cases differ only because the quantum object is normalised by a form that does not multiply.
+The distinction is the spine of the review. The biquaternion norm is the object's number: it multiplies, and it is the interval $-{r'_{t}}^{2}+r_x^{2}+r_y^{2}+r_z^{2}$ on $\mathbb{B}_{\Phi}$ and the information $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$ on $\mathbb{B}_{\Psi}$. The doubled scalar part is the reading: a boost moves it, so energy is frame-dependent ($E=m\cosh\theta_{\mathrm{rpd}}$) and the read impurity moves with it ($N'=N/t^{2}$, with $t$ the image scalar part), while the mass and $N$ stay fixed. The two cases differ only because the quantum object is normalised by a form that does not multiply.
 
 ## Numbers Kept From the Original
 
@@ -106,7 +106,7 @@ The distinction is the spine of the review. The biquaternion norm is the object'
 | Inertias | material norm $(3,1)$; Hermitian form $(4,0)$ on the whole algebra; plain form $(4,0)$ on $\mathbb{B}_{\Psi}$ and $(0,4)$ on $\mathbb{B}_{\Phi}$ |
 | Light cone | $\langle\tilde Q\rangle_{\natural}=0$; witness $3ie_t+\vec e_x+2\vec e_y+2\vec e_z$ with $-9+1+4+4=0$ |
 | Lorentz group | $SL(2,\mathbb{C})$ of unit norm, dimension six, $G/\{\pm e_t\}\cong SO^{+}(1,3)$ |
-| Conservation | $E=-ic\,\mathrm{Sc}\,\tilde P_{\Phi}$; $\langle\tilde P_{\Phi}\rangle_{\natural}=-E^{2}/c^{2}+p^{2}=-m^{2}c^{2}$; $E=mc^{2}\cosh\theta_{\mathrm{rpd}}$; $E=mc^{2}+T$ |
+| Conservation | $E=-i\,\mathrm{Sc}\,\tilde P_{\Phi}$; $\langle\tilde P_{\Phi}\rangle_{\natural}=-E^{2}+p^{2}=-m^{2}$; $E=m\cosh\theta_{\mathrm{rpd}}$; $E=m+T$ |
 | Information | $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}=\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$; $S=h\bigl(\tfrac{1+\sqrt{1-4\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}}}{2}\bigr)$ |
 | States | pure $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t\pm i\vec u)$, norm $0$; mixed $\tfrac12(e_t+i\vec s_{\Psi})$ with $\lvert\vec s_{\Psi}\rvert\le1$; $\det\mathsf{M}_2=(1-\lvert\vec s_{\Psi}\rvert^{2})/4\ge0$; $\mathrm{Sc}=\tfrac12$ |
 | Boost | scalar part of image $\tfrac12(\cosh\theta_{\mathrm{rpd}}+s_{\Psi\parallel}\sinh\theta_{\mathrm{rpd}})$; $N'=N/(\cosh\theta_{\mathrm{rpd}}+s_{\Psi\parallel}\sinh\theta_{\mathrm{rpd}})^{2}$; radius $\tanh\theta_{\mathrm{rpd}}$ from the maximally mixed state |

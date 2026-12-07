@@ -330,7 +330,7 @@ $$
 \langle\tilde R_{\Phi}\rangle_{\natural}=-{r'_t}^{2}+x^{2}+y^{2}+z^{2}.
 $$
 
-On the material sector the inertia is $(3,1)$ and the zero set is the light cone. The level set $\{\langle\tilde Q\rangle_{\natural}=-m^{2}c^{2}\}$ is the mass shell; the value is multiplicative,
+On the material sector the inertia is $(3,1)$ and the zero set is the light cone. The level set $\{\langle\tilde Q\rangle_{\natural}=-m^{2}\}$ is the mass shell; the value is multiplicative,
 
 $$
 \langle\tilde Q_1^{\natural}\tilde Q_2\rangle_{\natural}=\langle\tilde Q_1\rangle_{\natural}\langle\tilde Q_2\rangle_{\natural},
