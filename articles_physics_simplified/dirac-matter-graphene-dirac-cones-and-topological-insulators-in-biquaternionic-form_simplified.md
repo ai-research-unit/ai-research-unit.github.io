@@ -11,7 +11,7 @@
 
 ### 1. Why lattice electrons look relativistic, and the cone
 
-Graphene is bipartite — a triangular Bravais lattice with a two-atom basis $A,B$ — and expanding the tight-binding bands about a zone corner gives $H=v_F\boldsymbol\sigma\cdot\vec p$ with $v_F\approx10^{6}\,\mathrm{m/s}\approx c/300$, the massless Dirac equation in two spatial dimensions with $v_F$ in place of $c$. Its energies are $E(\vec p)=\pm v_F\lvert\vec p\rvert$, linear and vanishing at $\vec p=0$: the bands touch at the Dirac point with no gap; adding $\mathcal G_{\mathrm{gap}}\sigma_z$ gives $E=\pm\sqrt{v_F^{2}p^{2}+\mathcal G_{\mathrm{gap}}^{2}}$, the Dirac equation with rest mass $m=\mathcal G_{\mathrm{gap}}/v_F^{2}$. The two bands meeting linearly form a cone; the six zone corners give six cones, of which two, $K_+$ and $K_-$, are inequivalent and the rest are related by symmetry. The half-integer Hall offset $\sigma_{xy}=\pm4(N+\frac12)\frac{e^{2}}{h}$ follows: the $\frac12$ is the Berry phase $\pi$ of a massless Dirac fermion winding about the Dirac point, and the factor $4$ is spin degeneracy times the valley degeneracy $g_v=2$.
+Graphene is bipartite — a triangular Bravais lattice with a two-atom basis $A,B$ — and expanding the tight-binding bands about a zone corner gives $H=v_F\boldsymbol\sigma\cdot\vec p$ with $v_F\approx3.34\times10^{-3}\approx1/300$, the massless Dirac equation in two spatial dimensions with $v_F$ in place of $c$. Its energies are $E(\vec p)=\pm v_F\lvert\vec p\rvert$, linear and vanishing at $\vec p=0$: the bands touch at the Dirac point with no gap; adding $\mathcal G_{\mathrm{gap}}\sigma_z$ gives $E=\pm\sqrt{v_F^{2}p^{2}+\mathcal G_{\mathrm{gap}}^{2}}$, the Dirac equation with rest mass $m=\mathcal G_{\mathrm{gap}}/v_F^{2}$. The two bands meeting linearly form a cone; the six zone corners give six cones, of which two, $K_+$ and $K_-$, are inequivalent and the rest are related by symmetry. The half-integer Hall offset $\sigma_{xy}=\pm4(N+\frac12)\frac{e^{2}}{h}$ follows: the $\frac12$ is the Berry phase $\pi$ of a massless Dirac fermion winding about the Dirac point, and the factor $4$ is spin degeneracy times the valley degeneracy $g_v=2$.
 
 ### 2. Two isospins, and why the framework's two ideals are not them
 
@@ -54,7 +54,7 @@ A step and a well create the same pair by the same mass shift, and differ afterw
 
 ## Five-Sentence Summary
 
-1. Graphene's low-energy electrons obey $H=v_F\boldsymbol\sigma\cdot\vec p$ with $v_F\approx10^{6}\,\mathrm{m/s}$, giving gapless cones $E=\pm v_F\lvert\vec p\rvert$.
+1. Graphene's low-energy electrons obey $H=v_F\boldsymbol\sigma\cdot\vec p$ with $v_F\approx3.34\times10^{-3}$, giving gapless cones $E=\pm v_F\lvert\vec p\rvert$.
 2. A gap term $\mathcal G_{\mathrm{gap}}\sigma_z$ is a Dirac mass $m=\mathcal G_{\mathrm{gap}}/v_F^{2}$, and the half-integer Hall offset records a Berry phase $\pi$ with degeneracy $4$.
 3. Sublattice pseudospin, valley isospin and spin are three distinct labels, and the framework's two ideals are copies, so they do not supply the valley.
 4. Topological insulators have bulk gaps and protected boundary states, classified by $\mathbb Z_2$ with $\mathcal T^{2}=-1$ Kramers degeneracy and helical locking.
