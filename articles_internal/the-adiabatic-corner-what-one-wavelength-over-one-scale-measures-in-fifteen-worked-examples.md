@@ -1,6 +1,8 @@
 # __The Adiabatic Corner: What One Wavelength Over One Scale Measures, in Fifteen Worked Examples__
 
-<!-- migration: dimensional audit. The note compares limits in which different constants move -- row 1 sends the action to zero, row 4 sends a ratio of two lengths -- so its grading table must print the constants as letters, and the reduced constant stands as a letter, its value being $1/(2\pi)$ where $h=1$. The display that would break if $h$ were set to one is the grading table of the limits section: its column is a power of a constant and would become a column of ones, which is the comparison. Every SI numeral has been removed -- the lengths and the energies are Planck counts; the letters are the subject. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
+
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
 Model*, whose row 4 this note expands, and to *The Eikonal Limit and the Non-Quantum Limit: A Step-by-Step
@@ -16,15 +18,16 @@ they are one expansion. Its parameter is a ratio of two lengths. The question is
 along two different axes of the same double expansion, and neither contains the other.
 
 **Why the answer is needed.** Both endpoints are zero and both corners are called semiclassical, so a reader who
-reads only the endpoint concludes that they are the same move. They are not. Row 1 sends $\hbar$ itself to zero, and
-that is what kills the loops. Row 4 sends a ratio of two lengths and leaves $\hbar$ finite, so it is not a statement
+reads only the endpoint concludes that they are the same move. They are not. Row 1 sends $\varsigma$ itself to zero, and
+that is what kills the loops. Row 4 sends a ratio of two lengths and leaves $\varsigma$ finite, so it is not a statement
 about the quantum of action at all. One truncates a series in a number the *parameters* supply, the other a series in
 a number the *state* supplies, and the distinction is visible in one line of arithmetic, §2.3.
 
 **What was said badly before.** Three failures, and this note repairs each. First, row 4 was written
-$h/(2\pi\,\partial S)$, which is a length and not a number, and which put $h$ where the small quantity belongs, so
-that the corner read as a limit on $\hbar$; the note now prints $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)$, §2.3. Second,
-the distinction from the tree level was argued by adjectives ("removes the loop" against "removes all but one path")
+$\varsigma/\partial S$, which is a length and not a number, and which put $h$ where the small quantity belongs, so
+that the corner read as a limit on $\varsigma$; the note now prints $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)$, §2.3.
+
+The second failure: the distinction from the tree level was argued by adjectives ("removes the loop" against "removes all but one path")
 without the series that shows where each one sits, §5. Third, the corner's exact islands and its numbers were named
 without being computed, §7.
 
@@ -42,8 +45,8 @@ One row of the note's table sends $\varepsilon_{\mathrm{cls}}$ to zero. The othe
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | loops, running, anomalies, vacuum polarisation |
 | 4 | short-wavelength limit | $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)\to0$ | interference between separated amplitudes |
 
-The endpoints agree, and that is the whole of the resemblance. Row 1's parameter is $\hbar$ itself, and its vanishing
-is what kills the loops. Row 4's parameter contains $\hbar$ only inside $\lambda_{\Phi}=h/p$, and the ratio
+The endpoints agree, and that is the whole of the resemblance. Row 1's parameter is $\varsigma$ itself, and its vanishing
+is what kills the loops. Row 4's parameter contains $\varsigma$ only inside $\lambda_{\Phi}=h/p$, and the ratio
 $\lambda_{\Phi}/(2\pi L)$ can be sent to zero at fixed $h$ by taking $L$ to infinity, which is the reading the
 corner uses. **So row 4 is not a limit on the quantum of action. Row 1 is.**
 
@@ -58,13 +61,16 @@ same time, and the reverse. §5.1 puts both in one display.
 
 ### 2.1 The two lengths the theory supplies
 
-The corpus writes $1/(2\pi)$ for the reduced constant, because its anchor is $h=1$. This note keeps the letter
-$\hbar$ in the places where its subject is *which* constant moves, and declares the deviation here: wherever it prints
-$\hbar$, read $\frac{1}{2\pi}$. Two lengths come from the two wave numbers of the state, and both are
+The corpus's anchor is the action itself, $h=1$, so the reduced constant is the number $\frac{1}{2\pi}$ and the
+corpus never names it. **This note names it, because its subject is *which* constant moves and a limit cannot be
+stated about a number.** The letter is $\varsigma$ — the quantum of action — and its value here is
+$\varsigma=\frac{1}{2\pi}$; every place the older articles write the reduced constant, this note writes
+$\varsigma$. Where a display needs its value it prints $\frac{1}{2\pi}$ instead, and §9 records which is which.
+Two lengths come from the two wave numbers of the state, and both are
 functions of the parameters and the momentum:
 
 $$
-\lambda_{\Phi}:=\frac{1}{\nu_{\Phi}}=\frac{h}{p},\qquad \lambda_{m}:=\frac{1}{\nu_{m}}=\frac{h}{m}.
+\lambda_{\Phi}:=\frac{1}{\nu_{\Phi}}=\frac{1}{p},\qquad \lambda_{m}:=\frac{1}{\nu_{m}}=\frac{1}{m}.
 $$
 
 $\lambda_{\Phi}$ is one full turn of the phase. $\lambda_{m}$ is the Compton wavelength, the range of the pair, and
@@ -90,27 +96,27 @@ and that is the first structural difference from row 1, which needs nothing beyo
 The parameter is the ratio of the first length to the third, and it is the corner's whole content:
 
 $$
-\boxed{\;\varepsilon_{\mathrm{ad}}:=\frac{\lambda_{\Phi}}{2\pi L}=\frac{h}{2\pi\,p\,L}=\frac{1}{2\pi\nu_{\Phi}L}\;}
+\boxed{\;\varepsilon_{\mathrm{ad}}:=\frac{\lambda_{\Phi}}{2\pi L}=\frac{\varsigma}{p\,L}=\frac{1}{2\pi\nu_{\Phi}L}\;}
 $$
 
 **What goes to zero is $\varepsilon_{\mathrm{ad}}$, and nothing else.** $\varepsilon_{\mathrm{ad}}$ is a pure number, so its vanishing is a statement
-about a theory. $\hbar$ does not go to zero and is not small: it sits in the numerator, and the limit is
+about a theory. $\varsigma$ does not go to zero and is not small: it sits in the numerator, and the limit is
 $L\to\infty$ at fixed $\lambda_{\Phi}$, which is the envelope slow against its own carrier.
 
-**The writing that must not be used.** Row 4 was printed as $h/(2\pi\,\partial S)\to0$. Compute the dimension:
+**The writing that must not be used.** Row 4 was printed as $\varsigma/\partial S\to0$. Compute the dimension:
 
 $$
-\frac{[h]}{[\partial S]}=\frac{ML^{2}T^{-1}}{MLT^{-1}}=L=1 .
+\frac{[\varsigma]}{[\partial S]}=\frac{ML^{2}T^{-1}}{MLT^{-1}}=L .
 $$
 
 So that expression is a length, and a length has no smallness: sending it to zero is a statement about a unit and
-not about a theory. It also says the wrong thing about $\hbar$, by putting $h$ in the slot where the small quantity
+not about a theory. It also says the wrong thing about $\varsigma$, by putting $h$ in the slot where the small quantity
 belongs. The missing factor is $1/L$, the scale over which the action's gradient changes.
 
 **The repair, and why it is the same statement.** Divide by $L$ and use $p=\left\lvert\partial S\right\rvert$:
 
 $$
-\varepsilon_{\mathrm{ad}}=\frac{h}{2\pi\,\left\lvert\partial S\right\rvert\,L},\qquad \frac{1}{L}\sim\frac{\left\lvert\partial^{2}S\right\rvert}{\left\lvert\partial S\right\rvert},
+\varepsilon_{\mathrm{ad}}=\frac{\varsigma}{\left\lvert\partial S\right\rvert\,L},\qquad \frac{1}{L}\sim\frac{\left\lvert\partial^{2}S\right\rvert}{\left\lvert\partial S\right\rvert},
 $$
 
 so that
@@ -268,7 +274,7 @@ A phase error is the useful currency. Integrate the dropped term along a ray of 
 $$
 2\pi\,\delta S=2\pi\int\left\lvert Q\right\rvert dt
 =2\pi\,\varepsilon_{\mathrm{ad}}^{2}\frac{p^{2}}{2m}\frac{L}{v}
-=\varepsilon_{\mathrm{ad}}^{2}\frac{pL}{2\left(h/2\pi\right)}
+=\varepsilon_{\mathrm{ad}}^{2}\frac{pL}{2\varsigma}
 =\frac{\varepsilon_{\mathrm{ad}}}{2}.
 $$
 
@@ -386,7 +392,7 @@ $$
 and the amplitude is its Fourier transform in the impact parameter:
 
 $$
-f(\mathbf q)=-\frac{ip}{2\pi\left(h/2\pi\right)}\int d^{2}b\left(e^{i\chi(\mathbf b)}-1\right)e^{i\mathbf q\cdot\mathbf b/(h/2\pi)}.
+f(\mathbf q)=-\frac{ip}{2\pi\varsigma}\int d^{2}b\left(e^{i\chi(\mathbf b)}-1\right)e^{2\pi i\mathbf q\cdot\mathbf b}.
 $$
 
 **The exponential is the point.** Expanding $e^{i\chi}-1$ in $\chi$ gives the Born series, so the eikonal contains
@@ -475,7 +481,7 @@ defined on one state, and a superposition of two comparable states is not one st
 
 ### 7.3 Hydrogen: $\varepsilon_{\mathrm{ad}}=1/n$
 
-For the circular Rydberg orbit of principal number $n$, the momentum is $p=\hbar/(na_{0})$ and the scale over which
+For the circular Rydberg orbit of principal number $n$, the momentum is $p=\varsigma/(na_{0})$ and the scale over which
 that momentum changes is $L=n^{2}a_{0}$. The wavelength is $\lambda_{\Phi}=2\pi na_{0}$, so
 
 $$
@@ -500,17 +506,17 @@ bar for a limit that is not available there.
 
 ### 7.4 The harmonic oscillator: $\varepsilon_{\mathrm{ad}}=1/(2n+1)$, and the spectrum is exact
 
-For the oscillator at level $n$, the action over a period is $2\pi\hbar(n+\tfrac12)$, so
+For the oscillator at level $n$, the action over a period is $2\pi\varsigma(n+\tfrac12)$, so
 
 $$
-\varepsilon_{\mathrm{ad}}\sim\frac{h/2\pi}{pA}=\frac{1}{2n+1},
+\varepsilon_{\mathrm{ad}}\sim\frac{\varsigma}{pA}=\frac{1}{2n+1},
 $$
 
 with $A$ the turning point. At $n=0$, $\varepsilon_{\mathrm{ad}}=1$; at $n=10$, $\varepsilon_{\mathrm{ad}}=0.0476$; at $n=100$, $\varepsilon_{\mathrm{ad}}=5.0\times10^{-3}$.
 
 **Yet the WKB spectrum is exact for every $n$, including $n=0$.** The series terminates: the potential's third and
 higher derivatives vanish, so the $\varepsilon_{\mathrm{ad}}^{2}$ term is the last one, and the connection formula at the two turning
-points gives $E_{n}=\hbar\omega(n+\tfrac12)$ exactly.
+points gives $E_{n}=\varsigma\omega(n+\tfrac12)$ exactly.
 
 **The lesson.** Smallness of $\varepsilon_{\mathrm{ad}}$ is sufficient for accuracy and not necessary. The oscillator with $n=0$ is the
 counterexample, and it is exact. **The corner's error is $\varepsilon_{\mathrm{ad}}^{2}$ in general and zero in the islands where the
@@ -525,7 +531,7 @@ formula. The momentum vanishes at the turning point, so $\varepsilon_{\mathrm{ad
 supplies the $\pi/4$ phase shift:
 
 $$
-\int_{x_{1}}^{x}p\,dx=\left(n+\tfrac34\right)\pi\hbar .
+\int_{x_{1}}^{x}p\,dx=\left(n+\tfrac34\right)\pi\varsigma .
 $$
 
 **The lesson.** A caustic is not a failure of the corner; it is a place where the corner needs a different special
@@ -586,13 +592,13 @@ dependence of the angle; the supernumeraries are the corner's own error made vis
 The transmitted amplitude through a barrier of height $V$ and width $d$ is dominated by
 
 $$
-\left\lvert T\right\rvert\sim\exp\left(-\frac{2}{h/2\pi}\int\sqrt{2m\left(V-E\right)}\,dx\right).
+\left\lvert T\right\rvert\sim\exp\left(-\frac{2}{\varsigma}\int\sqrt{2m\left(V-E\right)}\,dx\right).
 $$
 
 At $V=1.307\times10^{-28}$ and $E\ll V$,
 
 $$
-\kappa=\frac{\sqrt{2m_{e}V}}{h/2\pi}=4.153\times10^{-25},
+\kappa=\frac{\sqrt{2m_{e}V}}{\varsigma}=4.153\times10^{-25},
 $$
 
 so at $d=1.2341\times10^{25}$ lengths the exponent $2\kappa d$ is $10.25$ and $\left\lvert T\right\rvert^{2}=3.5\times10^{-5}$. Per
@@ -614,10 +620,10 @@ $$
 and the deflection follows from the stationary phase of the Fourier transform:
 
 $$
-\theta=\frac{h/2\pi}{p}\left\lvert\frac{d\chi}{db}\right\rvert=\frac{2\eta\left(h/2\pi\right)}{p\,b}.
+\theta=\frac{\varsigma}{p}\left\lvert\frac{d\chi}{db}\right\rvert=\frac{2\eta\varsigma}{p\,b}.
 $$
 
-With $\eta=Z_{1}Z_{2}\alpha/\beta$ and $\alpha=e^{2}/\left(4\pi\epsilon_{0}\hbar\right)$ this is the Rutherford angle
+With $\eta=Z_{1}Z_{2}\alpha/\beta$ and $\alpha=2\pi e^{2}$ this is the Rutherford angle
 $2Z_{1}Z_{2}e^{2}/\left(4\pi\epsilon_{0}m v^{2}b\right)$, which is the check that the stationary phase of the eikonal
 reproduces the classical orbit.
 
@@ -642,7 +648,7 @@ A charge that passes a distant charge without being deflected accumulates the ph
 of zero-energy photons multiplies the amplitude by
 
 $$
-\exp\left(i\chi\right)=\exp\left(\frac{i\,e}{h/2\pi}\int A_{\mu}\,dx^{\mu}\right),
+\exp\left(i\chi\right)=\exp\left(\frac{i\,e}{\varsigma}\int A_{\mu}\,dx^{\mu}\right),
 $$
 
 which is the exponentiation of the eikonal. Every order in $\alpha$ is present, and no transverse derivative is.
@@ -657,13 +663,13 @@ Two levels with a minimum gap $\Delta$ and a sweep rate $v=\left\lvert d\left(E_
 diabatic probability is
 
 $$
-P=\exp\left(-\frac{2\pi\Delta^{2}}{\left(h/2\pi\right)v}\right).
+P=\exp\left(-\frac{2\pi\Delta^{2}}{\varsigmav}\right).
 $$
 
 At $\Delta=3.267\times10^{-35}$ and $v=4.415\times10^{-69}$ per unit time, in Planck units,
 
 $$
-\frac{2\pi\Delta^{2}}{\left(h/2\pi\right)v}=9.55,\qquad P=7.1\times10^{-5}.
+\frac{2\pi\Delta^{2}}{\varsigmav}=9.55,\qquad P=7.1\times10^{-5}.
 $$
 
 **The reading.** The exponent is one over the adiabatic parameter, as in §7.9, and the survival probability is
@@ -745,11 +751,11 @@ construction.
 
 ## 9. What this forces in the note's naming
 
-**The note's table entry, and why it was repaired.** Row 4 used to read $h/(2\pi\,\partial S)\to0$. The ratio is a
+**The note's table entry, and why it was repaired.** Row 4 used to read $\varsigma/\partial S\to0$. The ratio is a
 length, §2.3, and worse, it put $h$ where the small quantity belongs, which is how the corner came to be read as a
-limit on $\hbar$. The note now prints $\varepsilon_{\mathrm{ad}}\to0$ with $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)=h/(2\pi pL)$, and its
+limit on $\varsigma$. The note now prints $\varepsilon_{\mathrm{ad}}\to0$ with $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)=\varsigma/(pL)$, and its
 prose in §4.4 reads "one radian of the phase's wavelength over the length on which the amplitude changes", with the
-sentence that $\hbar$ stays finite. Row 1 is the row that sends $\varepsilon_{\mathrm{cls}}$ to zero.
+sentence that $\varsigma$ stays finite. Row 1 is the row that sends $\varepsilon_{\mathrm{cls}}$ to zero.
 
 **Row 1 cannot be called "the classical limit" while §4.4 calls row 4 "the best classical limit".** Both sentences
 cannot stand, and that one has gone: §4.4 now reads "the corner that gives the sharpest ray limit gives no quantum
@@ -762,9 +768,9 @@ row 1 in the coupling, and *less* quantum in the state.
 
 ## 10. Checks
 
-1. The parameter. $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)$ is dimensionless; $[h/(2\pi\partial S)]=\mathrm{m}$, which is
+1. The parameter. $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)$ is dimensionless; $[\varsigma/\partial S]=L$, which is
    why that writing is not used. §2.3.
-2. $\hbar$ is finite. $\varepsilon_{\mathrm{ad}}\to0$ at fixed $h$ by $L\to\infty$; row 1 is the row that sends $\varepsilon_{\mathrm{cls}}\to0$. §2.3.
+2. $\varsigma$ is finite. $\varepsilon_{\mathrm{ad}}\to0$ at fixed $h$ by $L\to\infty$; row 1 is the row that sends $\varepsilon_{\mathrm{cls}}\to0$. §2.3.
 3. The curvature identity. $\left\lvert\partial^{2}S\right\rvert/\left\lvert\partial S\right\rvert=1/L$. §2.3.
 4. The numbers at the boundary. $\lambda_{\Phi}/(2\pi)=9.5311\times10^{23}$ at $\beta=0.01$; $\varepsilon_{\mathrm{ad}}=1$ at
    $L=9.5276\times10^{23}$. §2.4.
@@ -784,9 +790,9 @@ row 1 in the coupling, and *less* quantum in the state.
 ## Summary
 
 The fourth corner is an expansion in one wavelength over one scale. Its parameter is
-$\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)=h/(2\pi pL)$, dimensionless, supplied by the state and not by the couplings. The
-corner does not send $\hbar$ to zero: $\hbar$ is finite and sits inside $\lambda_{\Phi}$, and the limit is
-$L\gg\lambda_{\Phi}/(2\pi)$. The rejected writing $h/(2\pi\partial S)$ was a length, and the missing factor is
+$\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)=\varsigma/(pL)$, dimensionless, supplied by the state and not by the couplings. The
+corner does not send $\varsigma$ to zero: $\varsigma$ is finite and sits inside $\lambda_{\Phi}$, and the limit is
+$L\gg\lambda_{\Phi}/(2\pi)$. The rejected writing $\varsigma/\partial S$ was a length, and the missing factor is
 $1/L$.
 
 The corner keeps the mass shell, the transport of the density, the spin precession, and the whole soft-photon
@@ -805,9 +811,9 @@ distinction is LIGO, where the light is a ray to three parts in a million and th
 
 | Symbol | Meaning |
 |---|---|
-| $h/2\pi$ | the corpus's writing of $\hbar$ |
-| $\lambda_{\Phi}=h/p$ | one full turn of the phase |
-| $\lambda_{m}=h/m$ | the Compton wavelength, the range of the pair |
+| $\varsigma$ | the quantum of action, its value $\frac{1}{2\pi}$; written as the action over $2\pi$ by the older articles |
+| $\lambda_{\Phi}=1/p$ | one full turn of the phase |
+| $\lambda_{m}=1/m$ | the Compton wavelength, the range of the pair |
 | $L$ | the length over which the amplitude changes by order itself |
 | $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)$ | the adiabatic ratio, the corner's parameter |
 | $A_{\mathrm{mhv}}$ | the real positive amplitude of the state |

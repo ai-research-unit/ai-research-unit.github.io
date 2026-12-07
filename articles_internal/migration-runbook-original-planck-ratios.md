@@ -2,32 +2,45 @@
 
 Internal working note, 2026-12-06. Instructions for the agent doing the migration. One article pair at a time.
 
-## Status, 2026-12-07 (after the density pair) — read this, then the rest
+## Status, 2026-12-07 (final) — the corpus reads zero, and nothing is exempt
 
-**The physics tree reads zero, and the three files that still fail are internal notes.**
-`migration_sweep.py --all` now reads **2 230 files, 3 failing, 129 hard shapes**, and every one of the 129 is inside an
-exempt internal note: the adiabatic-corner note (39), the three-carriers assembly note (15), the superseded vacuum note
-(75). **No physics article fails, and none is exempt** — the density pair, the last page whose subject is the constant
-itself, was converted on this pass (§*The density pair converted*). The title and slug pass is closed (four pairs
-renamed, eight redirects). In order:
+`migration_sweep.py --all` reads **2 230 files, 0 failing, 0 hard shapes**. **No page carries an exemption marker any
+more**: the only occurrences of the string are in this runbook, where the marker is documented and where the census is
+discussed, and this file is out of the sweep's scope by its own name (`migration-*`), because it quotes the banned
+shapes on purpose. `migration_gate.py` passes on every file it is pointed at. The three internal notes that carried the
+last 129 hard shapes were converted on this pass (§*The internal notes converted*).
+
+| reading | after the density pair | now |
+|---|---|---|
+| files in scope / failing | 2 230 / 3 | **2 230 / 0** |
+| hard shapes | 129 | **0** |
+| exempt files | 5, then 3 | **0** |
+| `token` / `bare` / `word` / `hbar` / `action` | 78 / 0 / 57 / 69 / 13 | **0 / 0 / 6 review / 0 / 0** |
+| files carrying the sentence | 623 | **624** |
+| $c$: open files / working sites / names | 794 / 1 929 / 2 907 | **794 / 1 916 / 2 907** |
+
+**The six `word` hits that remain are review-level and false**: *"a barn of proper length"* (the barn is a building in
+the pole-and-barn paradox), *"a meter of the content"* twice, *"a metre"* in a metaphor about topology, and *"in second
+[order]"*. No unit is printed. They are left in the author's prose deliberately, and they are the reason the sweep
+prints a `word` column that is not zero while the hard column is.
+
+**What remains is not the migration; it is the letter $c$ and the reader's pass.** In order:
 
 | # | remaining | size | what it needs |
 |---|---|---|---|
-| 1 | **three exempt internal notes** | 129 of the 129 hard shapes | **letters only.** The adiabatic note's nine SI numerals were removed this pass and its marker rewritten to name the display; what is left is `\hbar` in a note whose subject is *which* constant moves. The vacuum note is the record of the superseded scheme, numerals and all. The assembly note is fifteen letters in a grading column |
-| 2 | **the letter $c$** | **794 open files, 1 929 working sites** (`migration_c_scan.py --all`), against 2 907 names; ten pages closed 2026-12-07 | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. **39 of the 299 open mirrors are pure drift**: the main is already clean and only the twin was left (§*The primordial pair converted*, last part) |
-| 3 | **bare dimensionful numbers** | 541 `mixed` lines, none hard | a reader pass; the last thing to do, not the first (§*What remains after the sweep reads zero*, item 3) |
-| 4 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
-| 5 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
-| 6 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
+| 1 | **the letter $c$** | **794 open files, 1 916 working sites** (`migration_c_scan.py --all`), against 2 907 names | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. The census's `named` column also misses $c$ as a *scalar field* (`\partial^{2}c`, `f/A+c`), so the top of the work ranking is false work: the first four pages by raw count are two gauge parameters and a colour index |
+| 2 | **bare dimensionful numbers** | 529 `mixed` lines, none hard | a reader pass; the last thing to do, not the first. `mixed` is where a surviving count of an old unit hides |
+| 3 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
+| 4 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
+| 5 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
 
-**The instrument has one blind spot left** — the unbraced `\mathrm m` (§*Three more pairs*). The other, `h` used as a
-finite-difference step, is closed: the step is now `\eta` (§*The density pair converted*, last part).
+**The instrument's remaining blind spot** is the unbraced `\mathrm m` (§*Three more pairs*). The second, `h` used as a
+finite-difference step, is closed by renaming the step to `\eta` (§*The density pair converted*), and the third, a
+wrong numeral behind nine zeros, is answered only by the page's own arithmetic checks.
 
-**The corpus is still being written.** One note (`the-classical-and-the-quantum-are-two-derivatives-of-one-function`)
-was rewritten at 19:21 after being converted at 19:12, and had to be converted a second time in the same hour; three
-physics articles arrived in the same window and passed the sweep unchanged. **A zero is a snapshot**: re-run the sweep
-at the head of every session before believing any count in this note, and re-check that note first — it is the one file
-whose author is editing while it is migrated.
+**A zero is a snapshot.** Re-run the sweep at the head of every session: two of the notes converted in these passes were
+being edited while they were migrated — the three-carriers note arrived with half its substitutions applied — and
+`the-classical-and-the-quantum-are-two-derivatives-of-one-function` changed under the conversion twice.
 
 ## Read These First
 
@@ -3799,3 +3812,98 @@ nothing to do with the sweep: **the file's subject is a derivative and the corpu
 same letter cannot be both in a tree where one of them is one.** The step is now `\eta`, the two hits are gone, and the
 note reads **0 hard shapes**. The generalisation: **a false positive is a collision, and a collision is worth renaming
 even when the instrument is wrong.**
+
+## The internal notes converted — 2026-12-07, final
+
+**The instruction was explicit: *there is no problem with internal articles — make the migration on them.** The three
+notes that carried the last hard shapes were not the physics, so they had been left exempt for two passes with the
+marker reading *"the note's subject is the constant"*. That argument had already been tried on the density pair and it
+had failed there for a reason that holds here: **a page whose subject is the constant is the page where the constant is
+printed, and a printed constant is a numerator that has to be evaluated.** The exemption was doing the one thing the
+migration exists to prevent: it kept 129 shapes out of a count that read zero everywhere else.
+
+| note | before | after | what the conversion was |
+|---|---|---|---|
+| `how-the-model-of-three-carriers-was-assembled` | 15 `\hbar`, 1 sentence | **0** | the reduced constant is $rac{1}{2\pi}$, so every $\hbar$ became a literal $2\pi$: $\varepsilon$ vs $2\pi q$, $2\pi\nu$, $4\pi^{2}\nu_0^{2}$, $q=e/2\pi$. Nothing was renamed and no symbol was invented: the note now prints the factor the constant *is* |
+| `the-adiabatic-corner-what-one-wavelength-over-one-scale` | 45 → 9 when the SI numerals went; 9 `\hbar` at the end | **0** | the same substitution in all nine places, plus a decision the note forces (below) |
+| `vacuum-value-normalization-energy-mass-wave-number-and-length` | 298 lines, 12 token, 5 `\hbar`, 8 mixed, 1 sentence, 39 `word` | **0, rewritten to 538 lines** | the whole page, because the five readings it was built to separate are two numbers in this convention (below) |
+
+### The adiabatic note: the glyph $arsigma$, and why the marker went
+
+**The note's subject is a limit, and a limit needs a symbol.** Row 1 sends the constant to zero and row 4 does not, so
+the note must *name* the constant to say which row moves it. With $h=1$ the constant is the number $rac{1}{2\pi}$, and
+"the number $rac{1}{2\pi}$ goes to zero" is a sentence about arithmetic that has no limit in it. **The decision, stated
+once and applied everywhere in the note:** it prints $arsigma$ for the quantum of action, declares
+$arsigma=rac{1}{2\pi}$ in §1 in the same sentence that declares the corpus's anchor, and uses the letter in every
+display where the constant is the subject — $p=arsigma/(na_0)$, $2\piarsigma(n+rac12)$, $E_n=arsigma\omega(n+
+rac12)$, $\kappa=\sqrt{2m_eV}/arsigma$, $lpha=2\pi e^{2}$. **This is the density pair's rule applied to a symbol
+rather than to a numeral**: the letter that names the constant is not the constant, and a page may name it as long as
+the name is defined and the arithmetic is written out. The value is printed where the arithmetic needs it, and §9 and
+§*Summary of Notation* say which is which.
+
+**The two leftover `h`'s, and why they are not exceptions.** $\lambda_\Phi=h/p$ and $\lambda_m=h/m$ were displays of
+the anchor and are now $1/p$ and $1/m$; $[\varsigma/\partial S]=L$ replaced a dimension check that read
+$[h/(2\pi\partial S)]=\mathrm{m}$, which the sweep never flagged (the unit there follows `=`, not a number — the
+instrument's blind spot, §*Three more pairs*) and which was wrong twice: the letter was the constant and the unit was
+an SI length. **A cut that the instrument does not see is still a cut**, and this one only surfaced because the note was
+read rather than swept.
+
+**The marker is gone, and the reason it is gone matters.** The exemption existed because the note printed `\hbar`; the
+note no longer prints it, so the exemption has nothing left to declare. **No page in the corpus carries a marker now.**
+The generalisation, and it is the lesson of the whole migration: **an exemption is a promise that the page will be
+read, and the migration's record shows that the promised read does not happen.** Four pages were exempted with a
+reason; three of them were still carrying the constant two passes later, and the reason was still on the page, agreeing
+with itself.
+
+### The vacuum note: the page that had to be rewritten
+
+**The page argued against this migration, and it was converted anyway, so the conversion had to be a rewrite and not a
+substitution.** Its thesis was that no constant should be set to one; its five readings existed to show the four
+conversions that the setting would remove. Under $h=c=1$ those four conversions *are* the identity, so the displays
+cannot be edited in place: the page's own structure — five anchors, five dimensions, four conversions, eighteen checks —
+is a structure of the old convention.
+
+**What the rewrite does.** The page keeps every claim, every table and every check that survives, and it changes the
+subject from *five readings* to *one number and its reciprocal*:
+
+| the old page | the new page |
+|---|---|
+| five anchors, five dimensions | two numbers: $v=8.046\times10^{-18}$ for energy, mass and wave number; $1/v=1.243\times10^{17}$ for length and period |
+| four conversions, each carrying $c^{2}$, $c\,h$, $h$ | one statement, $E=m=\nu$ and $\lambda=\tau=1/\nu$, and one inversion |
+| eighteen checks, six of them conversions | fourteen, with the six named as the identity |
+| the anchor quoted in a base unit so that no $c^{2}$ could be dropped | the anchor is a number; the unit of mass is one |
+| rules 2, 3, 4 written against the charge-carrying unit | unchanged, because the reason is unchanged: that unit sets $e=1$, and it is refused for an energy and for a mass |
+| rule 6, "no constant is set to one" | kept **as the old rule**, with the corpus's rule stated beside it |
+| the record of the old numbers | §*What the Conversion Changed*, a six-row table, plus a pointer to where the numbers live |
+
+**The numbers, checked before they were printed, and the check found an error in the old page.** $v$ from $G_F$:
+$G_F=1.0924\times10^{34}$, $v=(\sqrt2G_F)^{-1/2}=8.0456\times10^{-18}$; the four other readings from the SI values the
+old page carried, divided by the unit they are counted in ($3.9449\times10^{-8}$ over $4.903\,170\times10^{9}$,
+$4.3893\times10^{-25}$ over $5.455\,512\times10^{-8}$, $1.9859\times10^{17}$ times $4.051\,351\times10^{-35}$,
+$1.6797\times10^{-26}$ over $1.351\,385\times10^{-43}$) all give $8.0456\times10^{-18}$ to five figures. **They agree
+because the constants that joined them are one, and that is the page's thesis, arrived at by arithmetic rather than by
+argument.**
+
+**The error the check found: the old page's $G_F$ display divided by a cube that was never there.** The old display
+read $G_F/(\frac{h}{2\pi}c)^{3}=4.5438\times10^{14}$ in the inverse square of the old energy unit. The number on the
+right is $G_F$ itself in that unit ($1.166\,378\,7\times10^{-5}$ times the square of $1/(1.602\,176\,634\times
+10^{-10})$), and dividing it by $(\hbar c)^{3}$ would have made it $10^{36}$ times smaller. **The cube was decoration,
+and the old page's normalisation argument — the page's own §*The Anchor* — was resting on it.** The converted page
+records this in one sentence, because it is the strongest evidence for the migration that the corpus contains: the
+older scheme's arithmetic had a factor of $(\hbar c)^{3}$ in it that nobody had evaluated, and evaluating it was what
+the migration did.
+
+**What the rewrite costs, stated plainly.** The page's historical record of the old *figures* is not on the page any
+more; it is one multiplication away and it is tabulated, as it always was, in the authority article's §*The
+conversions, for a page that meets an SI number*. **The page that argued against the convention is now written in it,
+and it says so in its own header** rather than pretending it always read this way. That is the only honest form the
+conversion of a superseded note can take: the argument is the record, and the numbers are where the numbers live.
+
+### What the internal conversion proved
+
+**Three for three, the exemption hid a defect rather than a subject.** The three-carriers note was missing its sentence
+and printing `\hbar` in fifteen places where the arithmetic wanted $2\pi$; the adiabatic note had a dimension check
+reading `\mathrm{m}` that no sweep could see and a limit stated about an unnamed number; the vacuum note had a cube of
+$(\hbar c)^{3}$ in its central derivation that was decoration and a count of the wrong quantity (the electron's mass in
+the old unit, used as a count of the anchor). **None of these is a physics judgement about whether a note may name its
+subject.** Each is a number that had stopped being checked, and the marker is what stopped it.

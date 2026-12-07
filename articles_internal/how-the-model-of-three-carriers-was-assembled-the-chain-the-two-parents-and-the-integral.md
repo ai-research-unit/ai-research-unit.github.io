@@ -1,11 +1,11 @@
 # __How the Model of Three Carriers Was Assembled: The Chain, the Two Parents, and the Integral__
 
-<!-- migration: dimensional audit. The note records how the convention was assembled: its table grades each parameter by dimension and prints $1/\hbar$ and $[e][h]$ in the grading column, and its subject is which letter multiplies a row. Setting the constants to one would delete the grading. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
-
 > **Internal note, 2026-12-02.** Not an article: no menu links it and no sitemap lists it, though it builds like a
 > reference page in the internal collection. It exists because the two public articles that produce this object do not
 > cite each other, and a reader who holds both in hand still has to reconstruct the step between them. The work is the
 > reconstruction, written once.
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. The one symbol this note had to change is the reduced constant: it is $\frac{1}{2\pi}$ here, because the anchor is the action and not its reduced form. Where the pre-migration articles wrote the reduced constant as the action over $2\pi$, this note writes $\frac{1}{2\pi}$, which is the same statement with the constant evaluated.
 
 **What this note answers.** *The Complete Action of the Standard Model: The Integral of the Density* writes one
 integral and says what an integral does to any density. *The Model: One Lagrangian, Three Carriers, and One Charge*
@@ -207,7 +207,7 @@ zero. The Model's branch sets the vector mass to zero and keeps the quartic.
 | $q$ | every covariant derivative | $M^{1/2}L^{1/2}=[e]\,[h]$ | free, measured |
 | $m_{1/2}$ | $\bar\psi\psi$, through $2\pi\nu_{1/2}$ | $M$ | free, measured |
 | $m_0$ | $\tilde\Xi^{\natural}\tilde\Xi$, through $4\pi^{2}\nu_0^{2}$ | $M$ | free, unmeasured |
-| $\varpi_{\mathrm{cpl}}$ | $(\mathrm{Sc}\,\tilde\Xi^{\natural}\tilde\Xi)^{2}$ | $M^{-1}L^{-3}T^{2}=1/\hbar$ | free; sign fixed positive |
+| $\varpi_{\mathrm{cpl}}$ | $(\mathrm{Sc}\,\tilde\Xi^{\natural}\tilde\Xi)^{2}$ | $M^{-1}L^{-3}T^{2}=2\pi$ | free; sign fixed positive |
 | $m_1$ | $\tilde A\tilde A^{\natural}$ | $M$ | $0$ in this branch |
 
 **Why four and not five.** The two branches are the two ways to print four from five. The Model keeps the quartic and
@@ -226,10 +226,10 @@ two symbols are the same physical coupling in two normalisations,
 $$
 2\pi q=e
 \qquad\Longrightarrow\qquad
-q=\frac{1}{2\pi}\,e=\hbar e ,
+q=\frac{1}{2\pi}\,e ,
 $$
 
-which is why the Model's $q$ carries $[e][h]$ in the table above and why "one charge" is a statement about *one
+which is why the Model's $q$ carries $[e][h]$ in the table above, the factor $2\pi$ being the reduced constant read backwards and why "one charge" is a statement about *one
 constant*, not about a value shared with the display's $e$. This is open point **O3**: the relation is correct and
 nowhere written, so a reader comparing "four numbers" with the parent ledger's "four" cannot tell whether the two
 counts are comparable. They are: the conversion is the same for all three carriers, which is exactly what makes
@@ -262,7 +262,7 @@ $$
 **Why minimal coupling is the unique local choice.** Replace the phase locally,
 $\tilde\Xi\mapsto e^{i\Lambda}\tilde\Xi$, $\psi\mapsto e^{i\Lambda}\psi$. The kinetic terms shift by a term in
 $\partial\Lambda$, and the shift is cancelled exactly by
-$\tilde A_\Phi\mapsto\tilde A_\Phi-\frac{h}{2\pi q}\partial\Lambda$. Nothing else cancels it: a coupling outside the
+$\tilde A_\Phi\mapsto\tilde A_\Phi-\frac{1}{2\pi q}\partial\Lambda$. Nothing else cancels it: a coupling outside the
 derivative would leave a term in $\partial\Lambda$ that no shift of $\tilde A_\Phi$ can absorb, because the shift can
 only enter through the derivative; and a coupling with a different power of $\tilde A_\Phi$ would leave a mismatch at
 order $q^{2}$. So the placement is forced, and $q$ is the constant in both the shift and the current.
@@ -293,9 +293,9 @@ has two real components, and the $\tfrac12$ is absorbed into the pair. The row i
 same coefficient; the degree-of-freedom count has doubled. That is open point **O4**, and it is the reason the
 Model's scalar carries "the particle and its antiparticle" as two polarisations.
 
-*The mass as a wave number.* $2\pi\nu_{1/2}$ and $4\pi^{2}\nu_0^{2}$ are $m_{1/2}/\hbar$ and $(m_0/\hbar)^{2}$ with
-$\hbar=h/2\pi$. The corpus refuses to name $\hbar$, so the mass enters as a frequency and the $2\pi$'s are carried
-explicitly. This is not a choice of units; it is the bookkeeping that makes $\bar\psi\psi$ — dimension $MT^{-2}$ in the
+*The mass as a wave number.* $2\pi\nu_{1/2}$ and $4\pi^{2}\nu_0^{2}$ are $2\pi m_{1/2}$ and $(2\pi m_0)^{2}$. The
+corpus refuses to name the reduced constant, and at $h=1$ it is the number $\frac{1}{2\pi}$, so naming it would print a
+number where $2\pi$ already is: the mass enters as a frequency and the $2\pi$'s are carried explicitly. This is not a choice of units; it is the bookkeeping that makes $\bar\psi\psi$ — dimension $MT^{-2}$ in the
 corpus's grading — close on an energy density when multiplied by an inverse length.
 
 *The quartic's ancestry.* The display's row $12$ is $\lambda h^{4}$. The Model's quartic is
@@ -345,10 +345,11 @@ article that does is *A Particular Case of the SMEFT Lagrangian*.
 
 Each check is arithmetic a reader can repeat. All are made with $h$ carried.
 
-1. **One constant of action, four disguises.** $2\pi\nu_{1/2}=m_{1/2}/\hbar$,
-   $4\pi^{2}\nu_0^{2}=(m_0/\hbar)^{2}$, $2\pi q=q/\hbar$, and the phase $e^{2\pi iS}=e^{iS/\hbar}$, with
-   $\hbar=h/2\pi$. The Model writes every $2\pi$ explicitly and never names $\hbar$. That is the corpus's convention
-   and it is internally consistent — except in the phase, which is **O1**.
+1. **One constant of action, four disguises.** $2\pi\nu_{1/2}=2\pi m_{1/2}$,
+   $4\pi^{2}\nu_0^{2}=(2\pi m_0)^{2}$, $2\pi q=2\pi q$, and the phase $e^{2\pi iS}=e^{2\pi iS}$. The Model writes
+   every $2\pi$ explicitly and never names the reduced constant, which at $h=1$ is the number $\frac{1}{2\pi}$; naming
+   it would replace a printed $2\pi$ by its own value. That is the corpus's convention and it is internally consistent —
+   except in the phase, which is **O1**.
 2. **The row arithmetic.** $5+1+43=49$, and the sibling ledger's $5+3+41=49$. The difference is rows $48$–$49$, which
    is the vector mass: borrowed there, absent here.
 3. **The projection, one species at a time.** $1+(1+1)+1=4$ out of $20$. The four are the curvature, a kinetic with its
@@ -363,7 +364,7 @@ Each check is arithmetic a reader can repeat. All are made with $h$ carried.
 7. **The mass terms close.** $[\bar\psi\psi]=MT^{-2}$ and $[2\pi\nu]=L^{-1}$, so the row is $ML^{-1}T^{-2}$;
    $[\tilde\Xi^{\natural}\tilde\Xi]=MLT^{-2}$ and $[4\pi^{2}\nu^{2}]=L^{-2}$, so that row closes too.
 8. **The quartic closes.** $[(\mathrm{Sc}\,\tilde\Xi^{\natural}\tilde\Xi)^{2}]=M^{2}L^{2}T^{-4}$ and
-   $[\varpi_{\mathrm{cpl}}]=M^{-1}L^{-3}T^{2}=1/\hbar$, so the row is $ML^{-1}T^{-2}$.
+   $[\varpi_{\mathrm{cpl}}]=M^{-1}L^{-3}T^{2}=2\pi$, so the row is $ML^{-1}T^{-2}$.
 
 ## 10. Open Points
 
@@ -383,7 +384,7 @@ corpus therefore has three densities of this kind and a general article that lis
 third instance, and one Further Reading line in the Model article.
 
 **O3. $q$ and $e$ are one coupling in two normalisations.** The Model's vertex is $2\pi q$, the display's is $e$, so
-$q=\hbar e$. "One charge" is true and the count "four" is right, but a reader comparing the Model's four to the parent
+$q=\frac{1}{2\pi}e$. "One charge" is true and the count "four" is right, but a reader comparing the Model's four to the parent
 ledger's four cannot see that the charge entries are the same number in two units. *Action:* one sentence in the
 Model's Conventions giving the relation.
 
@@ -397,7 +398,7 @@ outside the census. *Action:* say so, once, where the five lines are counted.
 
 **O6. The quartic's dimension, recomputed.** *Four Numbers* gives $\varpi_{\mathrm{cpl}}$ the dimension
 $(\text{field})^{-2}(\text{length})^{-4}$. With $[\tilde\Xi]=M^{1/2}L^{1/2}T^{-1}$ that is $M^{-1}L^{-5}T^{2}$, while
-the monomial fixes $M^{-1}L^{-3}T^{2}=1/\hbar$ — a difference of $L^{-2}$. *Action:* confirm which is intended;
+the monomial fixes $M^{-1}L^{-3}T^{2}=2\pi$ — a difference of $L^{-2}$. *Action:* confirm which is intended;
 the monomial's value is the one the row check accepts.
 
 **O7. Two fives, and they are different lists.** The Model's "five terms" counts lines; *Four Numbers*' "five
@@ -414,7 +415,7 @@ claim.
 | $\mathrm{d}^{4}r$ | the four-volume element of the Model's and QED's writing, $\mathrm{d}^{4}r_\Phi$, dimension $L^{3}T$ |
 | $\mathrm{d}^{4}r_\Phi$ | the corpus's measure, four lengths, dimension $L^{4}$ |
 | $\tilde\nabla_{\mathrm{gco},\Phi}$ | $\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$, the one covariant derivative |
-| $\nu_{1/2},\ \nu_0$ | $m_{1/2}$, $m_0$; $2\pi\nu=m/\hbar$ |
-| $\varpi_{\mathrm{cpl}}$ | the quartic coupling, $1/\hbar$ in the corpus's grading |
-| $\hbar$ | written $h/2\pi$ everywhere in the corpus and named here only because this note is internal |
+| $\nu_{1/2},\ \nu_0$ | $m_{1/2}$, $m_0$; $2\pi\nu=m$ |
+| $\varpi_{\mathrm{cpl}}$ | the quartic coupling, $2\pi$ in the corpus's grading |
+| the reduced constant | $\frac{1}{2\pi}$; written as the action over $2\pi$ in the pre-migration articles and never named there |
 | $5+1+43$ | the census arithmetic of this branch; the sibling's is $5+3+41$ |
