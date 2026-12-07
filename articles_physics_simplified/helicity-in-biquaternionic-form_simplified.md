@@ -3,21 +3,21 @@
 ----> <a href="../articles_physics/helicity-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Helicity is met on two levels and they are one object seen from two sides: on a carrier it is the operator $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ — the spin projected on a declared momentum axis, with spectrum $\frac{h}{2\pi}h$, $h\in\{-s,\dots,s\}$ — and on a null momentum it is the weight of the little group's scaling, because a rank-one momentum factors as $\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^T$ and an object of helicity $h$ scales as $r_t^{\prime-2h}$.
+**Claim.** Helicity is met on two levels and they are one object seen from two sides: on a carrier it is the operator $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ — the spin projected on a declared momentum axis, with spectrum $\frac{1}{2\pi}h$, $h\in\{-s,\dots,s\}$ — and on a null momentum it is the weight of the little group's scaling, because a rank-one momentum factors as $\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^T$ and an object of helicity $h$ scales as $r_t^{\prime-2h}$.
 
-**Symbols:** $\vec p$ the momentum; $\vec u_p=\vec p/|\vec p|$ the declared axis; $\vec S$ the rotation generator on the carrier; $\digamma_{\mathrm{hlc}}$ the helicity operator; $h$ the helicity eigenvalue (and, separately, Planck's constant in $\frac{h}{2\pi}$); $s$ the spin; $\tilde P_\Phi=\frac{iE}{c}e_t+\vec p$ the momentum element; $\langle\tilde Q\rangle_{\natural}$ the biquaternion norm; $\mathsf{M}_2$ the $2\times2$ matrix representation; $\varpi_{\mathrm{twz}},\bar\varpi_{\mathrm{twz}}$ the two spinor factors; $r_t^{\prime}$ the scaling; $d_\imath,d_{\bar k}$ the spinor degrees; $\epsilon$ the symplectic form.
+**Symbols:** $\vec p$ the momentum; $\vec u_p=\vec p/|\vec p|$ the declared axis; $\vec S$ the rotation generator on the carrier; $\digamma_{\mathrm{hlc}}$ the helicity operator; $h$ the helicity eigenvalue (and, separately, Planck's constant in $\frac{1}{2\pi}$); $s$ the spin; $\tilde P_\Phi=\frac{iE}{c}e_t+\vec p$ the momentum element; $\langle\tilde Q\rangle_{\natural}$ the biquaternion norm; $\mathsf{M}_2$ the $2\times2$ matrix representation; $\varpi_{\mathrm{twz}},\bar\varpi_{\mathrm{twz}}$ the two spinor factors; $r_t^{\prime}$ the scaling; $d_\imath,d_{\bar k}$ the spinor degrees; $\epsilon$ the symplectic form.
 
 ## The Load-Bearing Ideas
 
 ### 1. The operator, the axis, and the spectrum
 
-The axis $\vec u_p=\vec p/|\vec p|$ is declared — a datum of the state and not a property of the algebra — and with it the helicity operator is $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$, Hermitian, belonging to $\mathbb{B}_\Psi$, with the helicity the eigenvalue $\frac{h}{2\pi}h$ in units of $\frac{h}{2\pi}$.
+The axis $\vec u_p=\vec p/|\vec p|$ is declared — a datum of the state and not a property of the algebra — and with it the helicity operator is $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$, Hermitian, belonging to $\mathbb{B}_\Psi$, with the helicity the eigenvalue $\frac{1}{2\pi}h$ in units of $\frac{1}{2\pi}$.
 
-On a carrier of spin $s$ the spectrum is $\frac{h}{2\pi}h$ with $h\in\{-s,-s+1,\dots,s\}$, the largest $h$ being the spin, because the spectrum of $\vec u\cdot\vec S$ is independent of the unit vector and its maximum is the carrier's spin. So spin is a property of the carrier and helicity a property of the state: the carrier fixes the list, the axis orders it, the state selects a member — and the list is the same at every axis, so a rotation cannot change the values available, only which of them a given state holds.
+On a carrier of spin $s$ the spectrum is $\frac{1}{2\pi}h$ with $h\in\{-s,-s+1,\dots,s\}$, the largest $h$ being the spin, because the spectrum of $\vec u\cdot\vec S$ is independent of the unit vector and its maximum is the carrier's spin. So spin is a property of the carrier and helicity a property of the state: the carrier fixes the list, the axis orders it, the state selects a member — and the list is the same at every axis, so a rotation cannot change the values available, only which of them a given state holds.
 
 ### 2. The orbital part contributes nothing
 
-$\vec L\cdot\vec p=(\vec r\times\vec p)\cdot\vec p=0$, and in the algebra this is one line: the orbital operator is $\vec L=\mathrm{Vect}(\vec r\tilde p)$ with $\tilde p=-i\frac{h}{2\pi}\vec\nabla_\Phi$, so its projection on the momentum vanishes identically.
+$\vec L\cdot\vec p=(\vec r\times\vec p)\cdot\vec p=0$, and in the algebra this is one line: the orbital operator is $\vec L=\mathrm{Vect}(\vec r\tilde p)$ with $\tilde p=-i\frac{1}{2\pi}\vec\nabla_\Phi$, so its projection on the momentum vanishes identically.
 
 The orbital part occupies the central scalar slot $e_t$ and the spin part the vector slots $i\vec e_\imath$; the vanishing is what makes that asymmetry harmless for this one projection.
 
@@ -53,7 +53,7 @@ So they differ in kind: chirality is a fixed side, the same in every frame and f
 
 ## Five-Sentence Summary
 
-1. Helicity is the projection $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ on a declared momentum axis, with spectrum $\frac{h}{2\pi}h$ for $h$ from $-s$ to $s$, so the carrier fixes the list and the state selects a member.
+1. Helicity is the projection $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ on a declared momentum axis, with spectrum $\frac{1}{2\pi}h$ for $h$ from $-s$ to $s$, so the carrier fixes the list and the state selects a member.
 2. The orbital part contributes nothing, $\vec L\cdot\vec p=0$, because the orbital operator's projection on the momentum vanishes identically in the algebra.
 3. At $m=0$ the momentum is a zero divisor of rank one and therefore factorises as $\varpi\bar\varpi^T$, which is the spinor-helicity construction rather than an analogy, with the brackets being the symplectic form's antisymmetry.
 4. The little group's scaling $r_t^{\prime}$ gives helicity as a weight, $h=\frac12(d_{\bar k}-d_\imath)$, so the fundamental spinor has $h=-\frac12$ and its conjugate $+\frac12$.

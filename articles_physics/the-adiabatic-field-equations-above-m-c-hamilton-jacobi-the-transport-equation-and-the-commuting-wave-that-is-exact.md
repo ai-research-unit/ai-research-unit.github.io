@@ -18,7 +18,7 @@ The answer, in one table. Each sector gives a Hamilton–Jacobi equation, a tran
 
 The article's thesis is the last column: the corner is exact where the field is free and approximate where it is not, and the dividing line is the commutator. A wave along a single generator has no self-interaction, and there the corner is not an approximation at all. A wave spanning non-commuting directions carries the exchange term at the same order as the potential, so the corner's two equations become three and the third is the phase's own transport.
 
-**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen massless connections, sixteen massless Weyl fields, sixteen real scalars. In the units of $\frac{h}{2\pi}$ that [the action article](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html) fixes, $\partial_{\imath}S$ is the momentum and no power of the constant appears in any display.
+**The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen massless connections, sixteen massless Weyl fields, sixteen real scalars. In the units of $\frac{1}{2\pi}$ that [the action article](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html) fixes, $\partial_{\imath}S$ is the momentum and no power of the constant appears in any display.
 
 **Position.** Second article of this series: [the action](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html) writes the functional, this one varies it and reads the corner, and [the fluid](the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic.html) reads the corner as a flow.
 
@@ -148,7 +148,7 @@ The fermion's conserved helicity is not the corner's. It is the truncation's: th
 
 | symbol | meaning |
 |---|---|
-| $A$, $S$ | the amplitude and the phase, $\Xi=Ae^{2\pi iS/h}$, with the action in units of $\frac{h}{2\pi}$ |
+| $A$, $S$ | the amplitude and the phase, $\Xi=Ae^{2\pi iS/h}$, with the action in units of $\frac{1}{2\pi}$ |
 | $p_{\imath}$ | the momentum $\partial_{\imath}S$ |
 | Wilson transport | $\partial_{\lambda}u=\tfrac{i}{2}g_{4}\gamma\!\cdot\!A\,u$, the fermion's amplitude transport |
 | commuting wave | a connection along one generator or the Cartan, exact at any amplitude |

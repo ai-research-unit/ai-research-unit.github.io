@@ -157,7 +157,7 @@ The density is the framework's in the abelian case and the matrix trace otherwis
 
 The moduli are the framework's: the collective-coordinate measure integrates over the ADHM moduli space, whose dimension $8k$ and physical dimension $8k-3$ come from the quaternionic quotient, the five collective coordinates of the charge-one saddle being the datum $\rho$ together with the translations of the quaternionic coordinate.
 
-The dynamics is imported: the measure, the Faddeev–Popov procedure, the one-loop determinants, the beta function and the numerical prefactors are quantum field theory — the algebra is a complexified classical structure, containing no $h/2\pi$, no running coupling and no action principle of its own, so the semiclassical expansion is a physical use of the framework's topology that the framework itself cannot validate, and it is validated by the standard quantum field theory of the companion quantisation articles.
+The dynamics is imported: the measure, the Faddeev–Popov procedure, the one-loop determinants, the beta function and the numerical prefactors are quantum field theory — the algebra is a complexified classical structure, containing no $\frac{1}{2\pi}$, no running coupling and no action principle of its own, so the semiclassical expansion is a physical use of the framework's topology that the framework itself cannot validate, and it is validated by the standard quantum field theory of the companion quantisation articles.
 
 ## Five-Sentence Summary
 

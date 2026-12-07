@@ -43,7 +43,7 @@ $$
 $$
 and the $n$-th derivative is a section of $\tilde\Xi^{\otimes n}$. A correlator is therefore not a scalar function of $n$ points but a module-valued one, and every later rung — the contraction, the propagator, the vertex — inherits the type. A treatment that writes $G_n(x_1,\ldots,x_n)$ as a scalar has silently chosen the scalar column and cannot say what changes for the vector or matrix columns.
 
-**The source's angle.** $\theta_{\mathrm{src}}=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle/h$ is real because the bilinear form is real, and it is dimensionless because $h$ carries the action's dimension. Both of the exponent's angles are therefore real and dimensionless and both are divided by the same $h$; there is no second constant. This is the convention the whole second half is written in, and it is stated here once because it is the one place a factor of $2\pi$ can enter a result that never had one. In particular there is no $\hbar$ in any display of this article: the corpus's quantum is $\frac{h}{2\pi}$, it appears as a single factor, and $\frac{h}{2\pi}$ and $h$ are related by the one identity $\frac{h}{2\pi}=\hbar$ that the corpus never needs to write.
+**The source's angle.** $\theta_{\mathrm{src}}=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle/h$ is real because the bilinear form is real, and it is dimensionless because $h$ carries the action's dimension. Both of the exponent's angles are therefore real and dimensionless and both are divided by the same $h$; there is no second constant. This is the convention the whole second half is written in, and it is stated here once because it is the one place a factor of $2\pi$ can enter a result that never had one. In particular there is no $\frac{1}{2\pi}$ in any display of this article: the corpus's quantum is $\frac{1}{2\pi}$, it appears as a single factor, and $\frac{1}{2\pi}$ and $h$ are related by the one identity $\frac{1}{2\pi}=\frac{1}{2\pi}$ that the corpus never needs to write.
 
 ## $Z[0]$ and the Third Sense of the Vacuum
 
@@ -71,12 +71,12 @@ the amplitude for the field to do anything at all and return to nothing. For the
 
 **The definition.** With the source's angle as above, one derivative of $Z$ brings down $i\frac{2\pi}{h}\tilde\Xi$, so the $n$-th derivative brings down $n$ fields and $n$ factors, and the correlator is
 $$
-G_n(\tilde J_{\Phi};x_1,\ldots,x_n)=\Big(-i\frac{h}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,
+G_n(\tilde J_{\Phi};x_1,\ldots,x_n)=\Big(-i\frac{1}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,
 \frac{\delta^{n}Z[\tilde J_{\Phi}]}{\delta\tilde J_{\Phi}(x_1)\cdots\delta\tilde J_{\Phi}(x_n)} ,
 $$
 a section of $\tilde\Xi^{\otimes n}$. At $\tilde J_{\Phi}=0$ it is the vacuum expectation of the time-ordered product of $n$ fields; at $\tilde J_{\Phi}\ne0$ it is the same object in the presence of the source, and the subscript says which. Both are used and neither is the default: the corpus's convention is that an unmarked $G_n$ is at $\tilde J_{\Phi}=0$, and the article says so once here rather than at every occurrence.
 
-The factor $(-i\frac{h}{2\pi})^{n}$ is the entire content of "the derivative generates the correlator" and it is easy to lose: the derivative produces $\big(i\frac{2\pi}{h}\big)^{n}$, and multiplying by $(-i\frac{h}{2\pi})^{n}$ removes it. With $\frac{h}{2\pi}=1$ — the convention in which the action is measured in units of the quantum — the display reduces to $G_n=(-i)^{n}Z^{-1}[0]\,\delta^{n}Z/\delta\tilde J^{n}$, which is the form in which the identity is usually quoted; the article keeps the factor because the corpus keeps it, and because a display that drops it and a display that keeps it cannot be mixed inside one derivation.
+The factor $(-i\frac{1}{2\pi})^{n}$ is the entire content of "the derivative generates the correlator" and it is easy to lose: the derivative produces $\big(i\frac{2\pi}{h}\big)^{n}$, and multiplying by $(-i\frac{1}{2\pi})^{n}$ removes it. With $\frac{1}{2\pi}=1$ — the convention in which the action is measured in units of the quantum — the display reduces to $G_n=(-i)^{n}Z^{-1}[0]\,\delta^{n}Z/\delta\tilde J^{n}$, which is the form in which the identity is usually quoted; the article keeps the factor because the corpus keeps it, and because a display that drops it and a display that keeps it cannot be mixed inside one derivation.
 
 **What the division removes.** Write the integral as a sum over diagrams. A diagram either carries at least one external point — at least one of its legs ends at one of the $n$ derivatives — or it does not. The ones that do not are the *vacuum bubbles*: closed pieces with no leg to any source. They factor out of the sum, because a closed piece is independent of the external points, and what factors out is exactly $Z[0]$:
 $$
@@ -130,11 +130,11 @@ and the four rows close: $-\frac{\lambda}{K^{4}}+\frac{3}{K^{2}}-\frac{3\lambda}
 
 **The statement.** The logarithm of the generating functional is the connected generating functional,
 $$
-W[\tilde J_{\Phi}]=-i\frac{h}{2\pi}\log Z[\tilde J_{\Phi}],
+W[\tilde J_{\Phi}]=-i\frac{1}{2\pi}\log Z[\tilde J_{\Phi}],
 \qquad\text{equivalently}\qquad
 Z[\tilde J_{\Phi}]=\exp\Big(\frac{2\pi i}{h}W[\tilde J_{\Phi}]\Big),
 $$
-and its Taylor coefficients are the connected correlators. The factor $-i\frac{h}{2\pi}$ is what makes $W$ carry the action's dimension and its source-derivative a field; a display that writes $W=\log Z$ is this relation with the unit of action set to one, which is legitimate and is what the effective-action article does, and the two must not be mixed in one derivation.
+and its Taylor coefficients are the connected correlators. The factor $-i\frac{1}{2\pi}$ is what makes $W$ carry the action's dimension and its source-derivative a field; a display that writes $W=\log Z$ is this relation with the unit of action set to one, which is legitimate and is what the effective-action article does, and the two must not be mixed in one derivation.
 
 **Why the logarithm and not the division.** A correlator's diagrams split into connected components, and each component carries some of the $n$ external points. The number of ways to split $n$ points into groups is the multinomial coefficient, and a sum over diagrams whose count factorises over the groups is the exponential of a sum over the groups. The logarithm inverts the exponential, so $W$'s coefficients are the counts of the components. **The division by $Z[0]$ removes the components with no external point; the logarithm removes the products of components that each have some.** The first is a normalisation; the second is a change of bookkeeping. Neither implies the other, and a correlator written with $Z^{-1}[0]$ is not a connected correlator — the table above is the counter-example, since $\langle\phi^{4}\rangle$ is divided by $Z[0]$ and is not connected.
 
@@ -180,7 +180,7 @@ the last because the Legendre transform of a sum of independent functionals is t
 
 ## What Is Established and What Is Interpretation
 
-**Established.** The identity $G_n=(-i\frac{h}{2\pi})^{n}Z^{-1}[0]\delta^{n}Z/\delta\tilde J^{n}$ and the values it produces on the finite-dimensional instance; the factorisation of the free functional over the sectors and of the interacting one under the stated condition; the exponential formula and the Legendre identity, both checked exactly; the three-level identification of the vacuum as a statement about the corpus's chain and not as a new claim.
+**Established.** The identity $G_n=(-i\frac{1}{2\pi})^{n}Z^{-1}[0]\delta^{n}Z/\delta\tilde J^{n}$ and the values it produces on the finite-dimensional instance; the factorisation of the free functional over the sectors and of the interacting one under the stated condition; the exponential formula and the Legendre identity, both checked exactly; the three-level identification of the vacuum as a statement about the corpus's chain and not as a new claim.
 
 **Standard, transcribed.** The analyticity of $Z$ in the source, the perturbative expansion in the coupling, the diagrammatic counting, the symmetry-factor rule, and the identification of $Z[0]$ with the vacuum-to-vacuum amplitude. None of these is derived here; the article states them so that the chain's second rung has a written content and not a citation only.
 
@@ -195,11 +195,11 @@ The generating functional is the field integral with an external, non-dynamical 
 | Symbol | Meaning |
 |---|---|
 | $\tilde J_{\Phi}$ | the source: external, non-dynamical, module-valued |
-| $\theta_{\mathrm{act}},\theta_{\mathrm{src}}$ | the action's and the source's angles, both over $\frac{h}{2\pi}$ |
+| $\theta_{\mathrm{act}},\theta_{\mathrm{src}}$ | the action's and the source's angles, both over $\frac{1}{2\pi}$ |
 | $Z[\tilde J_{\Phi}]$ | the generating functional |
 | $Z[0]$ | the vacuum amplitude, the normalisation of every correlator |
 | $G_n$ | the $n$-point correlator, a section of $\tilde\Xi^{\otimes n}$ |
-| $W[\tilde J_{\Phi}]$ | $-i\frac{h}{2\pi}\log Z$, the connected generating functional |
+| $W[\tilde J_{\Phi}]$ | $-i\frac{1}{2\pi}\log Z$, the connected generating functional |
 | $\tilde\Xi_{\mathrm{cl}}$ | $\delta W/\delta\tilde J_{\Phi}$, the classical field |
 | $S$ | the order of a diagram's automorphism group, external points fixed |
 | $K$ | the finite-dimensional kinetic matrix of the check |

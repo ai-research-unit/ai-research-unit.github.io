@@ -21,7 +21,7 @@
 
 **The one-loop term, and where its infinity sits.** The first quantum correction to the effective action is [The Generating Functional and the Effective Action](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html)'s
 $$
-\Gamma_1[\tilde\Xi_{\mathrm{cl}}]=\frac{h}{4\pi}\,\mathrm{Tr}\log S^{(2)}[\tilde\Xi_{\mathrm{cl}}],
+\Gamma_1[\tilde\Xi_{\mathrm{cl}}]=\frac{1}{4\pi}\,\mathrm{Tr}\log S^{(2)}[\tilde\Xi_{\mathrm{cl}}],
 $$
 and $\mathrm{Tr}\log S^{(2)}$ is a sum over the operator's spectrum. For the free scalar column the spectrum is labelled by the momentum, and a momentum is continuous: the sum is an integral over $\mathbb{R}^{4}$, of a logarithm of a polynomial in the momentum, and the integral diverges at large momentum. Each term of the sum is finite. The number of terms is not.
 

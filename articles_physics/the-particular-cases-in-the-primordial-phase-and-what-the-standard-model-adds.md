@@ -51,7 +51,7 @@ A mass is an energy. A limit of it is therefore a comparison with another energy
 
 A coupling is a number without dimension. A limit of it is not a comparison with anything, so nothing survives the limit: the expansion parameter was the coupling itself, and at zero there is no small number left to order by. What remains is an exact statement about a smaller display, and an exact statement needs no error bar. That is why a coupling's limit is a case and a mass's limit is an approximation, and it is why the two sections read differently even where they describe the same move.
 
-A third kind, and it is the kind the primordial phase owns. Some corners expand in a parameter that belongs to neither list: $\frac{h}{2\pi}$, the ratio of a wavelength to the scale on which a solution varies, the ratio of a momentum to a cut-off, the inverse of the number of lines, or the value of a coupling the theory computes for itself. These are properties of a solution, of a process, of the group, or of a number that follows from the parameters rather than being one of them, and that is why they survive the change of phase. Every corner the primordial phase has is of this kind, except the force-free case, which is a case proper.
+A third kind, and it is the kind the primordial phase owns. Some corners expand in a parameter that belongs to neither list: $\frac{1}{2\pi}$, the ratio of a wavelength to the scale on which a solution varies, the ratio of a momentum to a cut-off, the inverse of the number of lines, or the value of a coupling the theory computes for itself. These are properties of a solution, of a process, of the group, or of a number that follows from the parameters rather than being one of them, and that is why they survive the change of phase. Every corner the primordial phase has is of this kind, except the force-free case, which is a case proper.
 
 ## What Does Not Transfer, Stated as a Property
 
@@ -97,7 +97,7 @@ The two sections are therefore not two sizes of the same list. They are two answ
 2. The group. One simple factor, so no corner that needs a ratio of couplings is available.
 3. The fermions. Massless, so no corner that needs a rest frame is available.
 4. The content. Complete at dimension four, so the derivative cut has no floor.
-5. The surviving corners. Each expands in $\frac{h}{2\pi}$, in the adiabatic ratio, in a momentum over a cut-off, in an inverse number of lines, or in the running coupling.
+5. The surviving corners. Each expands in $\frac{1}{2\pi}$, in the adiabatic ratio, in a momentum over a cut-off, in an inverse number of lines, or in the running coupling.
 6. The refusals. A velocity, a coupling ratio, a mass ratio, a tower floor, a spin precession and a de-gauging ray each require a property the phase does not have.
 7. The one structural case. The coupling set to zero changes the symmetry of the display and keeps every row.
 8. The direction of the comparison. The phase is bounded where the Standard Model is not, in the strong-coupling corner and in the vacuum angle.
@@ -117,7 +117,7 @@ The article's one warning is the scope. A corner carried across $M_{\mathrm{VR}}
 | case | a value assigned to a coefficient, with the row it owns deleted when the value is zero |
 | approximation | a limit that changes the theory while keeping the content, and leaves a small ratio behind |
 | the phase's parameters | the coupling, the quartics, the Yukawa numbers and the two scalar masses |
-| external parameter | one that is not a parameter of the theory: $\frac{h}{2\pi}$, an adiabatic ratio, a momentum over a cut-off, an inverse number of lines, a computed coupling |
+| external parameter | one that is not a parameter of the theory: $\frac{1}{2\pi}$, an adiabatic ratio, a momentum over a cut-off, an inverse number of lines, a computed coupling |
 | the force-free case | the coupling set to zero, which keeps every row and changes the symmetry of the display |
 | $M_{\mathrm{VR}}$ | the scale above which the phase is the description, and the boundary no statement here crosses |
 

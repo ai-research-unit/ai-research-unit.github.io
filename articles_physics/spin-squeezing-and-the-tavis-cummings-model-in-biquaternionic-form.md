@@ -5,18 +5,18 @@
 
 ## Introduction
 
-A single spin-1/2 is the smallest quantum system with an orientation, and its noise is the smallest quantum noise: a coherent spin state has fluctuations $\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp} =\frac{h}{4\pi}\sqrt{N}$ distributed isotropically in the plane transverse to the mean spin. This is the **standard quantum limit**. When $N$ spin-1/2 particles are coupled collectively — to one another or to a common field — the noise can be redistributed: one transverse component can be squeezed below the standard quantum limit at the expense of the conjugate component. This is **spin squeezing**, and it is the resource of quantum metrology.
+A single spin-1/2 is the smallest quantum system with an orientation, and its noise is the smallest quantum noise: a coherent spin state has fluctuations $\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp} =\frac{1}{4\pi}\sqrt{N}$ distributed isotropically in the plane transverse to the mean spin. This is the **standard quantum limit**. When $N$ spin-1/2 particles are coupled collectively — to one another or to a common field — the noise can be redistributed: one transverse component can be squeezed below the standard quantum limit at the expense of the conjugate component. This is **spin squeezing**, and it is the resource of quantum metrology.
 
 The model in which the collective coupling is cleanest is the **Tavis–Cummings model**: $N$ two-level systems (the spins) coupled with a common strength $g$ to a single bosonic mode. It is the $N$-atom generalisation of the Jaynes–Cummings model, and it exhibits the collective enhancement $g\sqrt{N}$ that underlies superradiance and the collective Rabi splitting. It is a driven multi-spin-1/2 system, and it is the subject of this article, in the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ of the read-list articles.
 
 The article establishes:
 
 1. **The collective spin.** The operators $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{i=1}^N\tilde{S}_{\Psi,\alpha}^{(i)}$ are Hermitian elements of $\mathbb{B}_{\Psi}$ on the $N$-spin space; the symmetric states are the Dicke states, and the collective coherent state is the highest-weight state of a rotor.
-2. **The Tavis–Cummings Hamiltonian and its collective coupling.** In the rotating-wave approximation the interaction is $g(a^\dagger \tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+})$, and in the single-excitation sector the collective coupling is $\frac{h}{2\pi}\,g\sqrt{N}$, giving the collective Rabi splitting $2\,\frac{h}{2\pi}\,g\sqrt{N}$. Both statements are verified below.
+2. **The Tavis–Cummings Hamiltonian and its collective coupling.** In the rotating-wave approximation the interaction is $g(a^\dagger \tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+})$, and in the single-excitation sector the collective coupling is $\frac{1}{2\pi}\,g\sqrt{N}$, giving the collective Rabi splitting $2\,\frac{1}{2\pi}\,g\sqrt{N}$. Both statements are verified below.
 3. **Spin squeezing.** The Wineland parameter $\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2/|\langle\vec S_{\mathrm{tot}}\rangle|^2$ defines the noise relative to the standard quantum limit; the one-axis twisting Hamiltonian $\frac{2\pi \xi}{h}\tilde S_{\Psi,\mathrm{tot},3}^2$ drives $\zeta_R^2$ below $1$. The exact diagonalisation in the Dicke basis gives $\zeta^2_{\min}$ decreasing with $N$, consistent with the standard $N^{-2/3}$ scaling.
 4. **The algebra's interpretation.** The collective observables are elements of $\mathbb{B}_{\Psi}$, the mean spin and the covariance are readings of the Hermitian form, the squeezing ellipsoid is the image of the coherent-state noise ball under the non-uniform rotor that implements the twist — a shear, not a rigid rotation — and the Tavis–Cummings interaction is an $\mathbb{B}_{\Psi}$ coupling between the spin and the mode.
 
-The notation is that of the read-list articles: $\tilde{S}_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$, $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t\pm i\vec u)$, $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$, the reduction formula $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, and the isomorphism $\mathsf{M}_2$ with $i\vec e_{\imath}\mapsto\sigma_{\imath}$.
+The notation is that of the read-list articles: $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t\pm i\vec u)$, $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$, the reduction formula $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, and the isomorphism $\mathsf{M}_2$ with $i\vec e_{\imath}\mapsto\sigma_{\imath}$.
 
 The companion articles supply the pieces:
 - Companion article *Angular Momentum and Spin in Biquaternionic Form*, for the collective spin, the ladder operators and the Dicke states.
@@ -30,11 +30,11 @@ The companion articles supply the pieces:
 For $N$ spin-1/2 particles label the spin operators by particle and component,
 
 $$
-\tilde{S}_{\Psi,\alpha}^{(i)} =\frac{h}{4\pi}ie_\alpha^{(i)},
+\tilde{S}_{\Psi,\alpha}^{(i)} =\frac{1}{4\pi}ie_\alpha^{(i)},
 \qquad \alpha = 1,2,3,
 $$
 
-with $[\tilde{S}_{\Psi,\alpha}^{(i)},\tilde{S}_{\Psi,\beta}^{(j)}] =i\,\frac{h}{2\pi}\,\delta_{ij}\,\epsilon_{\alpha\beta\gamma}\,\tilde{S}_{\Psi,\gamma(i)}$. The **collective spin** is the sum over the particles,
+with $[\tilde{S}_{\Psi,\alpha}^{(i)},\tilde{S}_{\Psi,\beta}^{(j)}] =i\,\frac{1}{2\pi}\,\delta_{ij}\,\epsilon_{\alpha\beta\gamma}\,\tilde{S}_{\Psi,\gamma(i)}$. The **collective spin** is the sum over the particles,
 
 $$
 \tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_{i=1}^N \tilde{S}_{\Psi,\alpha}^{(i)},
@@ -47,9 +47,9 @@ so that $\tilde S_{\Psi,\mathrm{tot},\alpha}$ is again an element of $\mathbb{B}
 The symmetric subspace is spanned by the **Dicke states** $|s_{\mathrm{tot}} = N/2,\,s_{\mathrm{tot},z}\rangle$, $s_{\mathrm{tot},z} = -N/2,\dots,N/2$, in which $s_{\mathrm{tot}}+s_{\mathrm{tot},z}$ particles are up and $s_{\mathrm{tot}}-s_{\mathrm{tot},z}$ are down, in the fully symmetric combination. They satisfy
 
 $$
-\tilde S_{\Psi,\mathrm{tot},3}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle  =\frac{h}{2\pi}\,s_{\mathrm{tot},z}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle,
+\tilde S_{\Psi,\mathrm{tot},3}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle  =\frac{1}{2\pi}\,s_{\mathrm{tot},z}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle,
 \qquad
-\tilde S_{\Psi,\mathrm{tot},\pm}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle  =\frac{h}{2\pi}\sqrt{s_{\mathrm{tot}}(s_{\mathrm{tot}}+1)-s_{\mathrm{tot},z}(s_{\mathrm{tot},z}\pm1)}\,|s_{\mathrm{tot}},s_{\mathrm{tot},z}\pm1\rangle  .
+\tilde S_{\Psi,\mathrm{tot},\pm}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle  =\frac{1}{2\pi}\sqrt{s_{\mathrm{tot}}(s_{\mathrm{tot}}+1)-s_{\mathrm{tot},z}(s_{\mathrm{tot},z}\pm1)}\,|s_{\mathrm{tot}},s_{\mathrm{tot},z}\pm1\rangle  .
 $$
 
 The subspace has dimension $N+1$, while the full $N$-spin space has dimension $2^N$; the non-symmetric states carry total angular momentum $s_{\mathrm{tot}} < N/2$ and are not reached by the collective operators. The collective dynamics generated by $\tilde S_{\Psi,\mathrm{tot},\alpha}$ — and in particular the Tavis–Cummings interaction and the twisting Hamiltonians below — stays within the symmetric subspace if the initial state is symmetric.
@@ -103,16 +103,16 @@ The interaction kept is the **rotating-wave** term: the mode annihilates a photo
 Restrict to the manifold with one excitation, spanned by the states $|1,\text{all down}\rangle$ (one photon, no excited spin) and $|0,\text{one excited}\rangle$ (no photon, one spin excited, in the symmetric combination). On resonance $\omega_a = \omega_c = \omega$ the two states are degenerate at energy $hf_{\mathrm{frq}}\,(1-N/2)$, and the interaction couples them with the matrix element
 
 $$
-\langle  1,\text{all down}|g\,a\,\tilde S_{\Psi,\mathrm{tot},+}^{\vphantom{}^{*}}|0,\text{one excited}\rangle  =\frac{h}{2\pi}\,g\sqrt{N},
+\langle  1,\text{all down}|g\,a\,\tilde S_{\Psi,\mathrm{tot},+}^{\vphantom{}^{*}}|0,\text{one excited}\rangle  =\frac{1}{2\pi}\,g\sqrt{N},
 $$
 
-because $\tilde S_{\Psi,\mathrm{tot},+}|s_{\mathrm{tot}},-s_{\mathrm{tot}}\rangle  =\frac{h}{2\pi}\sqrt{N}\,|s_{\mathrm{tot}},-s_{\mathrm{tot}}+1\rangle$ with $s_{\mathrm{tot}} = N/2$. The two eigenvalues are therefore separated by
+because $\tilde S_{\Psi,\mathrm{tot},+}|s_{\mathrm{tot}},-s_{\mathrm{tot}}\rangle  =\frac{1}{2\pi}\sqrt{N}\,|s_{\mathrm{tot}},-s_{\mathrm{tot}}+1\rangle$ with $s_{\mathrm{tot}} = N/2$. The two eigenvalues are therefore separated by
 
 $$
-\boxed{\;\delta E =2\,\frac{h}{2\pi}\,g\sqrt{N}\;}
+\boxed{\;\delta E =2\,\frac{1}{2\pi}\,g\sqrt{N}\;}
 $$
 
-the **collective Rabi splitting**. The square-root enhancement is the mark of the collective coupling: it is the same $\sqrt{N}$ that appears in superradiance and in the collective Lamb shift. The result was verified numerically: for $N = 1,4,16,100$ the eigenvalue splitting of the $2\times2$ block equals $2\,\frac{h}{2\pi}\,g\sqrt{N}$ exactly.
+the **collective Rabi splitting**. The square-root enhancement is the mark of the collective coupling: it is the same $\sqrt{N}$ that appears in superradiance and in the collective Lamb shift. The result was verified numerically: for $N = 1,4,16,100$ the eigenvalue splitting of the $2\times2$ block equals $2\,\frac{1}{2\pi}\,g\sqrt{N}$ exactly.
 
 The eigenstates of the block are the **polaritons**, the symmetric and antisymmetric combinations of "photon" and "excited spin", which are the collective analogues of the dressed states of the single-spin Rabi problem.
 
@@ -123,21 +123,21 @@ The eigenstates of the block are the **polaritons**, the symmetric and antisymme
 Near the fully polarised state $|s_{\mathrm{tot}},\,s_{\mathrm{tot}}\rangle$ (all spins up) the collective operators can be represented by a single bosonic mode,
 
 $$
-\tilde S_{\Psi,\mathrm{tot},3} =\frac{h}{2\pi}\left(\frac{N}{2} - b^\dagger b\right) + O(1/N),
+\tilde S_{\Psi,\mathrm{tot},3} =\frac{1}{2\pi}\left(\frac{N}{2} - b^\dagger b\right) + O(1/N),
 \qquad
-\tilde S_{\Psi,\mathrm{tot},+} \approx  \frac{h}{2\pi}\sqrt{N}\,b^\dagger,
+\tilde S_{\Psi,\mathrm{tot},+} \approx  \frac{1}{2\pi}\sqrt{N}\,b^\dagger,
 \qquad
-\tilde S_{\Psi,\mathrm{tot},-} \approx  \frac{h}{2\pi}\sqrt{N}\,b,
+\tilde S_{\Psi,\mathrm{tot},-} \approx  \frac{1}{2\pi}\sqrt{N}\,b,
 $$
 
 the **Holstein–Primakoff** transformation truncated at leading order. Substituting into the Tavis–Cummings Hamiltonian gives a quadratic two-mode problem,
 
 $$
 \tilde H_\Psi \approx  hf_{\mathrm{frq},c}\,a^{\dagger}\,a+hf_{\mathrm{frq},a}\left(\frac{N}{2}-b^\dagger b\right)
-+\frac{h}{2\pi}\,g\sqrt{N}\left(a^\dagger b + a b^\dagger\right),
++\frac{1}{2\pi}\,g\sqrt{N}\left(a^\dagger b + a b^\dagger\right),
 $$
 
-whose normal modes are obtained by diagonalising the $2\times2$ coupling. On resonance the normal-mode splitting is again $2\,\frac{h}{2\pi}\,g\sqrt{N}$; the linearised theory is the large-$N$ limit of the exact single-excitation result, and it is the standard route to the collective normal modes.
+whose normal modes are obtained by diagonalising the $2\times2$ coupling. On resonance the normal-mode splitting is again $2\,\frac{1}{2\pi}\,g\sqrt{N}$; the linearised theory is the large-$N$ limit of the exact single-excitation result, and it is the standard route to the collective normal modes.
 
 ### Superradiance and the $\sqrt{N}$ Enhancement
 
@@ -176,7 +176,7 @@ $$
 with the squeezing angle $\theta_{\mathrm{sqz}}=\xi\,r'_t$ real because the coupling and the time are real, and it is diagonal in the Dicke basis and therefore exactly solvable. Starting from the coherent state along $+x$, the evolution
 
 $$
-|\tilde{Ξ}(\xi r'_t)\rangle  = \exp(-i\theta_{\mathrm{sqz}}\tilde{S}_{\Psi,\mathrm{tot},3}^{2}/\frac{h^{2}}{4\pi^{2}})|\theta=\tfrac{\pi}{2},\theta_{\mathrm{azm}}=0\rangle
+|\tilde{Ξ}(\xi r'_t)\rangle  = \exp(-i\theta_{\mathrm{sqz}}\tilde{S}_{\Psi,\mathrm{tot},3}^{2}/\frac{1}{4\pi^{2}})|\theta=\tfrac{\pi}{2},\theta_{\mathrm{azm}}=0\rangle
 $$
 
 shears the noise ellipse: the variance in the $y$–$z$ plane develops an off-diagonal covariance, the smaller principal variance drops below $\frac{h^{2}\,N}{16\pi^{2}}$, and $\zeta_R^2$ falls below $1$. The mean spin also decreases, since the twisting rotates different Dicke components at different rates; the competition between the shrinking variance and the shrinking mean spin fixes an optimal twisting time.
@@ -200,7 +200,7 @@ The **two-axis countertwisting** Hamiltonian $\frac{2\pi \xi}{h}(\tilde S_{\Psi,
 
 ### Collective Observables in $\mathbb{B}_{\Psi}$
 
-Each $\tilde S_{\Psi,\mathrm{tot},\alpha}$ is a sum of the Hermitian elements $\tilde{S}_{\Psi,\alpha}^{(i)}=\frac{h}{4\pi}i\vec e_\alpha^{(i)}$ and is Hermitian; the mean spin is the normalised Hermitian form, whose trace reading at normalisation is
+Each $\tilde S_{\Psi,\mathrm{tot},\alpha}$ is a sum of the Hermitian elements $\tilde{S}_{\Psi,\alpha}^{(i)}=\frac{1}{4\pi}i\vec e_\alpha^{(i)}$ and is Hermitian; the mean spin is the normalised Hermitian form, whose trace reading at normalisation is
 
 $$
 \boxed{\;\langle \tilde S_{\Psi,\mathrm{tot},\alpha}\rangle = \frac{\langle\tilde{Ϛ}_{\Psi},\tilde S_{\Psi,\mathrm{tot},\alpha}\rangle_{*}}{\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}}
@@ -214,11 +214,11 @@ and the covariance is the trace reading of the symmetrised plain form of $\tilde
 
 ### The Twisting as a Rotor
 
-One-axis twisting is conjugation by a **non-uniform** rotor. In the Dicke basis the evolution operator $\exp(-i\theta_{\mathrm{sqz}}\tilde{S}_{\Psi,\mathrm{tot},3}^{2}/\frac{h^{2}}{4\pi^{2}})$ acts on each $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ with a phase depending on $s_{\mathrm{tot},z}^2$; written on the spinor it is a diagonal rotor whose angle is proportional to $s_{\mathrm{tot},z}^2$. It is not a rigid rotation of the collective Bloch ball — rigid rotations are generated by the linear $\tilde S_{\Psi,\mathrm{tot},\alpha}$ and are the unit quaternions of $\mathbb{B}_{H}$ — but a **shear** of the ball, generated by the quadratic $\tilde S_{\Psi,\mathrm{tot},3}^2$. The distinction is the algebraic content of the difference between a rotation (which preserves the noise ellipse) and a squeezing (which shears it). The squeezing ellipsoid is the image of the coherent-state noise ball under this shear.
+One-axis twisting is conjugation by a **non-uniform** rotor. In the Dicke basis the evolution operator $\exp(-i\theta_{\mathrm{sqz}}\tilde{S}_{\Psi,\mathrm{tot},3}^{2}/\frac{1}{4\pi^{2}})$ acts on each $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ with a phase depending on $s_{\mathrm{tot},z}^2$; written on the spinor it is a diagonal rotor whose angle is proportional to $s_{\mathrm{tot},z}^2$. It is not a rigid rotation of the collective Bloch ball — rigid rotations are generated by the linear $\tilde S_{\Psi,\mathrm{tot},\alpha}$ and are the unit quaternions of $\mathbb{B}_{H}$ — but a **shear** of the ball, generated by the quadratic $\tilde S_{\Psi,\mathrm{tot},3}^2$. The distinction is the algebraic content of the difference between a rotation (which preserves the noise ellipse) and a squeezing (which shears it). The squeezing ellipsoid is the image of the coherent-state noise ball under this shear.
 
 ### The Tavis–Cummings Coupling
 
-The interaction term $g(a^\dagger\tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+})$ is an $\mathbb{B}_{\Psi}$ coupling between the spin sector and the mode: $a^\dagger\tilde S_{\Psi,\mathrm{tot},-}$ and its adjoint are conjugate elements, and their sum is Hermitian. Its matrix element in the single-excitation sector, $\frac{h}{2\pi}\,g\sqrt{N}$, is the plain form evaluated between the two collective idempotents, read as the plain pairing, and the collective Rabi splitting $2\,\frac{h}{2\pi}\,g\sqrt{N}$ is the associated spectral gap. The algebra thus places the collective coupling on the same footing as the single-spin Rabi coupling of the magnetic-resonance problem, with the collective operator replacing the single spin.
+The interaction term $g(a^\dagger\tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+})$ is an $\mathbb{B}_{\Psi}$ coupling between the spin sector and the mode: $a^\dagger\tilde S_{\Psi,\mathrm{tot},-}$ and its adjoint are conjugate elements, and their sum is Hermitian. Its matrix element in the single-excitation sector, $\frac{1}{2\pi}\,g\sqrt{N}$, is the plain form evaluated between the two collective idempotents, read as the plain pairing, and the collective Rabi splitting $2\,\frac{1}{2\pi}\,g\sqrt{N}$ is the associated spectral gap. The algebra thus places the collective coupling on the same footing as the single-spin Rabi coupling of the magnetic-resonance problem, with the collective operator replacing the single spin.
 
 ## What the Algebra Adds and What It Does Not
 
@@ -229,7 +229,7 @@ The interaction term $g(a^\dagger\tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Ps
 - **Collective observables are elements of one algebra.** The $N$-spin collective operators are sums of $\mathbb{B}_{\Psi}$ elements and remain in $\mathbb{B}_{\Psi}$; the collective dynamics is described by the same readings of the plain form as the single-spin dynamics.
 - **Squeezing is a tensor property.** The mean spin is a linear reading of the plain form and the covariance a quadratic one; squeezing is the anisotropy of the quadratic pairing, and the algebra's pairing formula expresses both.
 - **Rotation versus shear.** Rigid rotations of the collective state are rotors in $\mathbb{B}_{H}$; squeezing is generated by the quadratic $\tilde S_{\Psi,\mathrm{tot},3}^2$ and is a shear, not a rotation. The algebraic distinction matches the physical one.
-- **The collective coupling is a reading of the plain form.** The $\frac{h}{2\pi}\,g\sqrt{N}$ matrix element and the $2\,\frac{h}{2\pi}\,g\sqrt{N}$ splitting are the same spectral structure as in the single-spin case, with the collective operator in place of the spin.
+- **The collective coupling is a reading of the plain form.** The $\frac{1}{2\pi}\,g\sqrt{N}$ matrix element and the $2\,\frac{1}{2\pi}\,g\sqrt{N}$ splitting are the same spectral structure as in the single-spin case, with the collective operator in place of the spin.
 
 **What the algebra does not supply.** The number of spins $N$, the coupling $g$, the frequencies and the initial state are external data. The algebra supplies the collective structure and the pairings; it does not select the Hamiltonian.
 
@@ -255,10 +255,10 @@ $$
 \tilde H_\Psi =hf_{\mathrm{frq},c}\,a^{\dagger}\,a+ \omega_a\,\tilde S_{\Psi,\mathrm{tot},3} + g\left(a^\dagger\tilde S_{\Psi,\mathrm{tot},-} + a\tilde S_{\Psi,\mathrm{tot},+}\right),
 $$
 
-conserves the excitation number $a^\dagger a +\frac{2\pi \tilde{S}_{\Psi,\mathrm{tot},3}}{h}+ N/2$. In its single-excitation sector the collective coupling is $\frac{h}{2\pi}\,g\sqrt{N}$ and the collective Rabi splitting is
+conserves the excitation number $a^\dagger a +\frac{2\pi \tilde{S}_{\Psi,\mathrm{tot},3}}{h}+ N/2$. In its single-excitation sector the collective coupling is $\frac{1}{2\pi}\,g\sqrt{N}$ and the collective Rabi splitting is
 
 $$
-\delta E =2\,\frac{h}{2\pi}\,g\sqrt{N},
+\delta E =2\,\frac{1}{2\pi}\,g\sqrt{N},
 $$
 
 verified numerically for $N = 1,4,16,100$. The Holstein–Primakoff linearisation reproduces this at large $N$, and the same $\sqrt{N}$ governs superradiance.
@@ -282,7 +282,7 @@ In the algebra the mean spin is a linear reading of the plain form $2\,\mathrm{S
 | $i$ | Central scalar imaginary |
 | $\mathbb{B}_{\Psi}$ | Hermitian (informational) subspace |
 | $\mathbb{B}_{H}$ | Unit real quaternions; rigid rotations |
-| $\tilde{S}_{\Psi,\alpha}^{(i)} =\frac{h}{4\pi}ie_\alpha^{(i)}$ | Spin operator of particle $i$ |
+| $\tilde{S}_{\Psi,\alpha}^{(i)} =\frac{1}{4\pi}ie_\alpha^{(i)}$ | Spin operator of particle $i$ |
 | $\tilde S_{\Psi,\mathrm{tot},\alpha} = \sum_i\tilde{S}_{\Psi,\alpha}^{(i)}$ | Collective spin |
 | $\tilde S_{\Psi,\mathrm{tot},\pm} = \tilde S_{\Psi,\mathrm{tot},1}\pm i\tilde S_{\Psi,\mathrm{tot},2}$ | Collective raising/lowering operators |
 | $|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$, $s_{\mathrm{tot}} = N/2$ | Dicke states |
@@ -291,7 +291,7 @@ In the algebra the mean spin is a linear reading of the plain form $2\,\mathrm{S
 | $g$ | Single-spin coupling to the mode |
 | $\tilde H_\Psi =hf_{\mathrm{frq},c}\,a^{\dagger}\,a+ \omega_a\tilde S_{\Psi,\mathrm{tot},3} + g(a^\dagger\tilde S_{\Psi,\mathrm{tot},-}+a\tilde S_{\Psi,\mathrm{tot},+})$ | Tavis–Cummings Hamiltonian |
 | $a^\dagger a +\frac{2\pi \tilde{S}_{\Psi,\mathrm{tot},3}}{h}+ N/2$ | Conserved excitation number |
-| $\delta E =2\,\frac{h}{2\pi}\,g\sqrt{N}$ | Collective Rabi splitting |
+| $\delta E =2\,\frac{1}{2\pi}\,g\sqrt{N}$ | Collective Rabi splitting |
 | $\zeta_R^2 = N(\mathcal{V}_{\mathrm{var}} \tilde S_{\Psi,\mathrm{tot},\perp})^2_{\min}/|\langle\vec S_{\mathrm{tot}}\rangle|^2$ | Wineland squeezing parameter |
 | $\tilde{H}_{\Psi,OAT} =\frac{2\pi \xi}{h}\tilde S_{\Psi,\mathrm{tot},3}^2$ | One-axis twisting Hamiltonian |
 | $\mathrm{Cov}(\tilde S_{\Psi,\mathrm{tot},\alpha},\tilde S_{\Psi,\mathrm{tot},\beta})$ | Collective covariance; the squeezing ellipse |

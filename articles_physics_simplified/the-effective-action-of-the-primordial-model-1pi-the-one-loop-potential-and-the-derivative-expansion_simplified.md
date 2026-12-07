@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The effective action of the primordial phase is the classical density plus two independent series — the loop series in $\frac{h}{2\pi}$ and the derivative series in $\partial$ — and the second is what joins the model and its effective theory: the eleven rows are $\Gamma$'s leading term and the tower above dimension four is the rest of $\Gamma$.
+**Claim.** The effective action of the primordial phase is the classical density plus two independent series — the loop series in $\frac{1}{2\pi}$ and the derivative series in $\partial$ — and the second is what joins the model and its effective theory: the eleven rows are $\Gamma$'s leading term and the tower above dimension four is the rest of $\Gamma$.
 
 ## The Load-Bearing Ideas
 
@@ -31,7 +31,7 @@ Two things the number is not. It is not a minimum and not a mass: it is the coef
 
 ### 4. Mean field is a truncation of $\Gamma$, not a rival
 
-The mean-field series keeps the terms of $\Gamma$ that dominate at large $N$ and drops the multi-directional quartics. Two routes to $0.0570$ agreeing is what makes it a number; the two cuts — in components and in $\frac{h}{2\pi}$ — are different cuts and neither orders the other.
+The mean-field series keeps the terms of $\Gamma$ that dominate at large $N$ and drops the multi-directional quartics. Two routes to $0.0570$ agreeing is what makes it a number; the two cuts — in components and in $\frac{1}{2\pi}$ — are different cuts and neither orders the other.
 
 Three things the comparison settles. The $0.0570$ is not a mean-field artefact, because two routes agree on it. A result can be exact in one cut and leading in the other. And where the two disagree is exactly the multi-directional quartics that the mean field replaces by one invariant — which is the eleven-row structure and not a detail of the approximation.
 

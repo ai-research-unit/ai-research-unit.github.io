@@ -4,13 +4,13 @@
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
 **Claim.** The short-wavelength corner uses $\varepsilon=\bar\lambda_{C}/\lambda$ with
-$\bar\lambda_{C}=\hbar/2\pi mc$. In the parent the sixteen scalars have two masses, fifteen at $\mu_{\Xi}$ and one
+$\bar\lambda_{C}=\frac{1}{4\pi}\pi mc$. In the parent the sixteen scalars have two masses, fifteen at $\mu_{\Xi}$ and one
 at $\mu_{\Xi}+4\mu_{s}$, so the corner prints two numbers and the identity $\varepsilon=1/(\gamma\beta)$ holds
 twice. Here all sixteen have $\mu_{\Xi}$, so it prints one number sixteen times. Nothing is absent: every
 component keeps a mass and a length. The deletion shows as a collapse of a dispersion, not as an absence.
 
 $$
-\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }\hbar/2\pi\mu_{\Xi}c,\ \text{so }\varepsilon=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
+\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }\frac{1}{4\pi}\pi\mu_{\Xi}c,\ \text{so }\varepsilon=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
 $$
 
 | quantity | the parent | this case |

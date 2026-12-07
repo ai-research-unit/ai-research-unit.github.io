@@ -15,7 +15,7 @@ $$
 \qquad
 \tilde{Ξ}_{\mathrm{cl}} = \frac{\delta W}{\delta \tilde J}_{\Phi},
 $$
-the **effective action**, whose derivatives give the one-particle-irreducible (1PI) correlation functions, and whose expansion in powers of $\frac{h}{2\pi}$ is the loop expansion. This article asks what the biquaternion algebra $\mathbb{B}$ contributes to that pair of objects.
+the **effective action**, whose derivatives give the one-particle-irreducible (1PI) correlation functions, and whose expansion in powers of $\frac{1}{2\pi}$ is the loop expansion. This article asks what the biquaternion algebra $\mathbb{B}$ contributes to that pair of objects.
 
 The answer is a factorization statement and a convexity statement, both inherited from the plain form, and both sharpened by the sector split.
 
@@ -33,7 +33,7 @@ $$
 since the Legendre transform of a sum of independent functionals is the sum of the Legendre transforms.
 - **The one-loop term.** The first quantum correction to the effective action is the functional determinant,
 $$
-\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = S[\tilde{Ξ}_{\mathrm{cl}}] +\frac{h}{4\pi}\,\mathrm{Tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{h^{2}}{4\pi^{2}}),
+\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = S[\tilde{Ξ}_{\mathrm{cl}}] +\frac{1}{4\pi}\,\mathrm{Tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}}),
 $$
 where $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ is the second variation of the action about the classical field. In the biquaternion framework $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ is an operator on the module, and the trace is taken in the scalar pairing; the determinant is the subject of *The Functional Determinant in Biquaternionic Form*.
 - **The vacuum condition.** The classical field that extremizes $\Gamma$ is the theory's vacuum expectation value, and in the framework the tree-level vacuum is a **minimal idempotent** of $\mathbb{B}_{\Psi}$, selected by the sign of the quadratic term, as *The Biquaternion Vacuum as a Minimal Idempotent* establishes. The effective-action version of that statement is that the vacuum minimizes the effective potential on the manifold of normalizable states.
@@ -46,14 +46,14 @@ Write the functional integral with a source as in [the generating-functional art
 $$
 Z[\tilde J_{\Phi}] = \int\mathcal{D}\tilde{Ξ}\; \exp(\,i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}),\qquad \theta_{\mathrm{act}}:=\frac{2\pi \mathrm{Re}\,S[\tilde{Ξ}]}{h},\quad \theta_{\mathrm{src}}:=\frac{2\pi \langle\tilde J_{\Phi},\tilde{Ξ}\rangle}{h},
 $$
-with $\tilde J_{\Phi}$ valued in the module and the pairing as above. The exponent holds two real angles, not one: $\theta_{\mathrm{act}}$ is the action over $\frac{h}{2\pi}$ and $\theta_{\mathrm{src}}$ is the source pairing over $\frac{h}{2\pi}$. Each is dimensionless because an action and a bilinear form are divided by the same $\frac{h}{2\pi}$, and each is real because the action and the form are real.
+with $\tilde J_{\Phi}$ valued in the module and the pairing as above. The exponent holds two real angles, not one: $\theta_{\mathrm{act}}$ is the action over $\frac{1}{2\pi}$ and $\theta_{\mathrm{src}}$ is the source pairing over $\frac{1}{2\pi}$. Each is dimensionless because an action and a bilinear form are divided by the same $\frac{1}{2\pi}$, and each is real because the action and the form are real.
 $$
-W[\tilde J_{\Phi}] = -i\,\frac{h}{2\pi}\log  Z[\tilde J_{\Phi}].
+W[\tilde J_{\Phi}] = -i\,\frac{1}{2\pi}\log  Z[\tilde J_{\Phi}].
 $$
 
 **Two signs, one content.** The display is the Minkowski sign. The transform, the identities and the finite-dimensional check below are written in the Euclidean sign, so the dictionary is fixed here once. In the Euclidean sign the exponent is $-\theta_{\mathrm{act}}+\theta_{\mathrm{src}}$ and
 $$
-Z_E[\tilde J_{\Phi}] = \int\mathcal{D}\tilde{Ξ}\;\exp(-\theta_{\mathrm{act}}+\theta_{\mathrm{src}}),\qquad W_E = \frac{h}{2\pi}\log Z_E ,
+Z_E[\tilde J_{\Phi}] = \int\mathcal{D}\tilde{Ξ}\;\exp(-\theta_{\mathrm{act}}+\theta_{\mathrm{src}}),\qquad W_E = \frac{1}{2\pi}\log Z_E ,
 $$
 so that $\tilde{Ξ}_{\mathrm{cl}}=\delta W_E/\delta\tilde J_{\Phi}$ and $\Gamma=\langle\tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle-W_E$, with $W_E+\Gamma=\langle\tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle$. In the Minkowski sign the last two relations read $\Gamma=W-\langle\tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle$ and $W-\Gamma=\langle\tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle$. Each sign gives $\Gamma_{\mathrm{tree}}=S$, with $S$ the action of that sign, and that is the statement the loop expansion rests on.
 
@@ -89,7 +89,7 @@ $$
 \frac{\delta\Gamma}{\delta\tilde{Ξ}_{\mathrm{cl}}} = \tilde J_{\Phi} .
 $$
 
-**The quantum equation of motion.** Setting the source to zero leaves $\delta\Gamma/\delta\tilde{Ξ}_{\mathrm{cl}}=0$, and its solutions are the configurations the theory actually sits at: the classical equation of motion corrected by every loop the effective action contains. The expansion of $\Gamma$ in powers of $\frac{h}{2\pi}$ makes the statement a series — the tree equation first, then the one-loop correction from the determinant — and it is the third object the title names, beside the Legendre transform and the 1PI correlators, which are the same variation's two other readings.
+**The quantum equation of motion.** Setting the source to zero leaves $\delta\Gamma/\delta\tilde{Ξ}_{\mathrm{cl}}=0$, and its solutions are the configurations the theory actually sits at: the classical equation of motion corrected by every loop the effective action contains. The expansion of $\Gamma$ in powers of $\frac{1}{2\pi}$ makes the statement a series — the tree equation first, then the one-loop correction from the determinant — and it is the third object the title names, beside the Legendre transform and the 1PI correlators, which are the same variation's two other readings.
 The two functionals $\Gamma$ and $W$ differ by the product of the conjugate variables, and the map $\tilde J_{\Phi}\leftrightarrow\tilde{Ξ}_{\mathrm{cl}}$ is inverted by the second relation. The Legendre transform is defined by a supremum over $\tilde J_{\Phi}$, and it is finite exactly when $W$ is convex.
 
 **Convexity is convexity in the real form.** In this framework the appropriate notion of convexity is with respect to the real bilinear form $\langle\cdot,\cdot\rangle$: a functional $F[\tilde{Ξ}_{\mathrm{cl}}]$ is convex if, on the module,
@@ -129,9 +129,9 @@ The effective action is the generating functional of the 1PI correlation functio
 $$
 \Gamma^{(n)}[\tilde{Ξ}_{\mathrm{cl}}=0] = \big\langle \tilde{Ξ}\cdots\tilde{Ξ}\big\rangle_{\!1\text{PI}} ,
 $$
-and it has a loop expansion in powers of $\frac{h}{2\pi}$,
+and it has a loop expansion in powers of $\frac{1}{2\pi}$,
 $$
-\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = S[\tilde{Ξ}_{\mathrm{cl}}] +\frac{h}{2\pi}\,\Gamma_{1}[\tilde{Ξ}_{\mathrm{cl}}] +\frac{h^{2}}{4\pi^{2}}\,\Gamma_{2}[\tilde{Ξ}_{\mathrm{cl}}] + \cdots .
+\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = S[\tilde{Ξ}_{\mathrm{cl}}] +\frac{1}{2\pi}\,\Gamma_{1}[\tilde{Ξ}_{\mathrm{cl}}] +\frac{1}{4\pi^{2}}\,\Gamma_{2}[\tilde{Ξ}_{\mathrm{cl}}] + \cdots .
 $$
 The tree term is the classical action. The one-loop term is the functional determinant of the second variation,
 $$
@@ -188,7 +188,7 @@ whose minimum is $\tilde{Ξ}_{\mathrm{cl}}=0$ for $4\pi^{2}\nu_m^{2}>0$, the sym
 
 **The one-loop potential and convexity.** The one-loop correction
 $$
-V_{\mathrm{eff}}(\tilde{Ξ}_{\mathrm{cl}}) = V(\tilde{Ξ}_{\mathrm{cl}}) +\frac{h}{4\pi}\int\frac{d^4k}{(2\pi)^4}\log\big(k^2+\frac{\delta^2V}{\delta\tilde{Ξ}^{2}}(\tilde{Ξ}_{\mathrm{cl}})\big) + \cdots
+V_{\mathrm{eff}}(\tilde{Ξ}_{\mathrm{cl}}) = V(\tilde{Ξ}_{\mathrm{cl}}) +\frac{1}{4\pi}\int\frac{d^4k}{(2\pi)^4}\log\big(k^2+\frac{\delta^2V}{\delta\tilde{Ξ}^{2}}(\tilde{Ξ}_{\mathrm{cl}})\big) + \cdots
 $$
 is the standard Coleman–Weinberg form, and it is manifestly convex in the region where $\frac{d^2V}{d\xi^2}>0$; where the tree potential is non-convex the one-loop potential is amended by the Maxwell construction, which is exactly the statement that the Legendre transform is the convex envelope of $W$. The framework's contribution is again the real form with respect to which the convexity is taken, and the orthogonality of the sectors. The standard results are transcribed and cited.
 
@@ -204,13 +204,13 @@ S[\tilde{Ξ}_{\mathrm{cl}}+\delta\tilde{Ξ}] = S[\tilde{Ξ}_{\mathrm{cl}}] + \tf
 $$
 where the linear term vanishes by the classical equation of motion, $\delta S/\delta\tilde{Ξ}_{\mathrm{cl}}=0$. The Gaussian integral over the fluctuation $\delta\tilde{Ξ}$ gives
 $$
-W[\tilde J_{\Phi}] = S[\tilde{Ξ}_{\mathrm{cl}}] + \tfrac12\big\langle  \tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\big\rangle  -\frac{i\,h}{4\pi}\,\mathrm{Tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{h^{2}}{4\pi^{2}}) ,
+W[\tilde J_{\Phi}] = S[\tilde{Ξ}_{\mathrm{cl}}] + \tfrac12\big\langle  \tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\big\rangle  -\frac{i}{4\pi}\,\mathrm{Tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}}) ,
 $$
 so that
 $$
-\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = S[\tilde{Ξ}_{\mathrm{cl}}] -\frac{i\,h}{4\pi}\,\mathrm{Tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{h^{2}}{4\pi^{2}})
+\Gamma[\tilde{Ξ}_{\mathrm{cl}}] = S[\tilde{Ξ}_{\mathrm{cl}}] -\frac{i}{4\pi}\,\mathrm{Tr}\log  S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}})
 \;\;\xrightarrow[\text{Euclidean}]{}\;\;
-S_E[\tilde{Ξ}_{\mathrm{cl}}] +\frac{h}{4\pi}\,\mathrm{Tr}\log  S_E^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{h^{2}}{4\pi^{2}}),
+S_E[\tilde{Ξ}_{\mathrm{cl}}] +\frac{1}{4\pi}\,\mathrm{Tr}\log  S_E^{(2)}[\tilde{Ξ}_{\mathrm{cl}}] + O(\frac{1}{4\pi^{2}}),
 $$
 the last form under the Wick rotation that turns $iS$ into $-S_E$. The logarithm of the fluctuation operator's determinant is thus the whole of the one-loop effective action, and its regularization is the source of the conformal anomaly of *The Conformal Anomaly in Biquaternionic Form*.
 
@@ -248,7 +248,7 @@ $$
 \tilde{Ξ}_{\mathrm{cl}}=\frac{\delta W}{\delta\tilde J_{\Phi}},\qquad
 \Gamma[\tilde{Ξ}_{\mathrm{cl}}]=\langle\tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle-W[\tilde J_{\Phi}],
 $$
-in the Euclidean sign fixed in the previous section. Both $W$ and $\Gamma$ are exact quantum objects. Both carry $\frac{h}{2\pi}$, both carry every loop, and neither is a truncation of the other. What differs is what each makes manifest.
+in the Euclidean sign fixed in the previous section. Both $W$ and $\Gamma$ are exact quantum objects. Both carry $\frac{1}{2\pi}$, both carry every loop, and neither is a truncation of the other. What differs is what each makes manifest.
 
 | Statement | Object it is read off |
 |---|---|
@@ -264,7 +264,7 @@ in the Euclidean sign fixed in the previous section. Both $W$ and $\Gamma$ are e
 
 **Three places the analogy stops.**
 
-- **Both classical against both quantum.** $\mathrm{Lag}$ and $H$ are functions of numbers, and $\frac{h}{2\pi}$ appears in neither. $W$ and $\Gamma$ carry $\frac{h}{2\pi}$ in their definitions, and the step that inserts it, $S\to Z$, is the functional integral, which has no mechanical counterpart. The mechanical transform is a change of variables between two classical descriptions; this one is a change of variables between two quantum ones.
+- **Both classical against both quantum.** $\mathrm{Lag}$ and $H$ are functions of numbers, and $\frac{1}{2\pi}$ appears in neither. $W$ and $\Gamma$ carry $\frac{1}{2\pi}$ in their definitions, and the step that inserts it, $S\to Z$, is the functional integral, which has no mechanical counterpart. The mechanical transform is a change of variables between two classical descriptions; this one is a change of variables between two quantum ones.
 - **Local against non-local.** $H$ is a function of the variables at one point, and the constraint count is read at that point. $\Gamma$ is non-local at every loop: the one-loop term $\Gamma_1=\tfrac12\mathrm{Tr}\log S^{(2)}$ is the logarithm of the determinant of the fluctuation operator, so in momentum space it is a logarithm of the inverse propagator, and the term is a functional of the field at separated points. That is why *The Effective Action of the Standard Model* calls each loop term a nonlocal functional at fixed dimension. The non-locality belongs to the loop and not to the transform, and it has no counterpart in $H$.
 - **The anomaly has no mechanical analogue.** A symmetry of $S$ that fails in $\Gamma$ fails through the regulated measure, as *The Conformal Anomaly in Biquaternionic Form* records. $\mathrm{Lag}$ and $H$ share their symmetries exactly, since Noether's theorem holds in both, and no transform alone can break one.
 
@@ -297,7 +297,7 @@ The connected functional and the effective action of a biquaternion field are fu
 
 Because a central kinetic operator does not mix the material and informational sectors, the effective action factorizes, $\Gamma=\Gamma_-+\Gamma_+$, at tree level and at one loop, with the determinant factorizing with it; any non-central term — an interaction, a non-central kinetic operator, or the chirality-off-diagonal Dirac mass — breaks the factorization. The tree-level effective potential $V=\tfrac12 m^2\langle\tilde{Ξ}_{\mathrm{cl}},\tilde{Ξ}_{\mathrm{cl}}\rangle$ has its minimum at the symmetric point $\tilde{Ξ}_{\mathrm{cl}}=0$; in a one-mode truncation the ground state is a minimal idempotent of $\mathbb{B}_{\Psi}$, the field-theoretic counterpart of the vacuum-selection rule of *The Biquaternion Vacuum as a Minimal Idempotent*.
 
-The transform is the same operation as the passage from a Lagrangian to a Hamiltonian. The correspondence is $\mathrm{Lag}\leftrightarrow W$ and $H\leftrightarrow\Gamma$. $S$ is the tree term of $\Gamma$ and the transform of $W$'s tree term, so it is the skeleton beneath the pair and not a member of it. The analogy holds where it is a statement about which results are manifest, and it stops at three places: both quantum objects carry $\frac{h}{2\pi}$ and both classical ones do not, the loop terms of $\Gamma$ are non-local while $H$ is local, and the anomaly has no classical-mechanical analogue.
+The transform is the same operation as the passage from a Lagrangian to a Hamiltonian. The correspondence is $\mathrm{Lag}\leftrightarrow W$ and $H\leftrightarrow\Gamma$. $S$ is the tree term of $\Gamma$ and the transform of $W$'s tree term, so it is the skeleton beneath the pair and not a member of it. The analogy holds where it is a statement about which results are manifest, and it stops at three places: both quantum objects carry $\frac{1}{2\pi}$ and both classical ones do not, the loop terms of $\Gamma$ are non-local while $H$ is local, and the anomaly has no classical-mechanical analogue.
 
 ## Summary of Notation
 
@@ -308,7 +308,7 @@ The transform is the same operation as the passage from a Lagrangian to a Hamilt
 | $\langle\tilde{Q},\tilde{Q}_1\rangle=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Q}^{*}\tilde{Q}_1)$ | Real bilinear form; positive definite on the algebra, with the sectors orthogonal |
 | $Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde{Ξ}\,\exp(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}})$ | Generating functional |
 | $\theta_{\mathrm{act}}:=\frac{2\pi \mathrm{Re}\,S}{h}$, $\theta_{\mathrm{src}}:=\frac{2\pi\langle\tilde J_{\Phi},\tilde{Ξ}\rangle}{h}$ | The two real angles of the exponent |
-| $W[\tilde J_{\Phi}]=-i\,\frac{h}{2\pi}\log  Z[\tilde J_{\Phi}]$ | Connected generating functional |
+| $W[\tilde J_{\Phi}]=-i\,\frac{1}{2\pi}\log  Z[\tilde J_{\Phi}]$ | Connected generating functional |
 | $\tilde{Ξ}_{\mathrm{cl}}=\delta W/\delta\tilde J_{\Phi}$ | Classical field (module-valued) |
 | $\delta\tilde{Ξ}$ | Fluctuation about the classical field, $\tilde{Ξ}_{\mathrm{cl}}+\delta\tilde{Ξ}$ |
 | $\Gamma[\tilde{Ξ}_{\mathrm{cl}}]=\langle\tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle-W[\tilde J_{\Phi}]$ | Effective action (Legendre transform), Euclidean sign |
@@ -316,7 +316,7 @@ The transform is the same operation as the passage from a Lagrangian to a Hamilt
 | $\tilde p=\partial\mathrm{Lag}/\partial(d\tilde q/dt')$, $H=\mathrm{Sc}(\tilde p^{\natural}d\tilde q/dt')-\mathrm{Lag}$ | Mechanical Legendre transform |
 | $\mathrm{Lag}\leftrightarrow W$, $H\leftrightarrow\Gamma$ | Correspondence with the mechanical transform; $S$ is the skeleton beneath the pair |
 | $\Gamma^{(2)}W^{(2)}=I$, $W+\Gamma=\langle\tilde J_{\Phi},\tilde{Ξ}_{\mathrm{cl}}\rangle$ | Inverse-Hessian relation; Legendre identity |
-| $\Gamma=S+\frac{h}{2\pi}\,\Gamma_{1}+\cdots$ | Loop expansion |
+| $\Gamma=S+\frac{1}{2\pi}\,\Gamma_{1}+\cdots$ | Loop expansion |
 | $\Gamma_1=\tfrac12\mathrm{Tr}\log S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ | One-loop effective action |
 | $S^{(2)}[\tilde{Ξ}_{\mathrm{cl}}]$ | Second variation of the action on the module |
 | $\Gamma=\Gamma_-+\Gamma_+$ | Sector factorization for a central (sector-diagonal) action |

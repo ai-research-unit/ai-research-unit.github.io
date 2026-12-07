@@ -43,7 +43,7 @@ $$
 W[\tilde J]=\tfrac12\bigl\langle J_{\Xi},K_{\Xi}^{-1}J_{\Xi}\bigr\rangle+\tfrac12\bigl\langle J_{A},K_{A}^{-1}J_{A}\bigr\rangle+\bigl\langle \bar J_{\bar\xi},K_{\xi}^{-1}J_{\xi}\bigr\rangle+\mathcal{O}\bigl(y,\lambda_{1},\dots,\lambda_{4}\bigr),
 $$
 
-with the fermionic term carrying the Berezin pairing and the sign that goes with it. The $\mathcal{O}$ is not small in the model — the quartics are not parametrically weak — it is the loop order, and it is the expansion in $\frac{h}{2\pi}$ and not in a coupling.
+with the fermionic term carrying the Berezin pairing and the sign that goes with it. The $\mathcal{O}$ is not small in the model — the quartics are not parametrically weak — it is the loop order, and it is the expansion in $\frac{1}{2\pi}$ and not in a coupling.
 
 **The inverse kernels are the propagators, and they are the band's.** Fifteen massless connections, eight massless Weyl fields, sixteen scalars: fifteen at $m^{2}=\mu_{\Xi}$ and the trace direction at $m^{2}=\mu_{\Xi}+4\mu_{s}$. The list is [the tree-level apparatus](the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html)'s, and this article cites it rather than writing sixteen propagators again: what the connected functional adds is the statement that these sixteen masses are the eigenvalues of one block, and that the block's two values are the two masses of [the mass article](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html).
 
@@ -51,7 +51,7 @@ with the fermionic term carrying the Berezin pairing and the sign that goes with
 
 ## The Classical Limit
 
-**$W$ at tree level is a Legendre transform, and the transform of the action is the action.** At order zero in $\frac{h}{2\pi}$ the integral is its saddle,
+**$W$ at tree level is a Legendre transform, and the transform of the action is the action.** At order zero in $\frac{1}{2\pi}$ the integral is its saddle,
 
 $$
 Z[\tilde J]\;\longrightarrow\;\exp\Bigl(i\frac{2\pi}{h}\bigl(S[\Xi_{\mathrm{cl}}]+\langle J,\Xi_{\mathrm{cl}}\rangle\bigr)\Bigr),

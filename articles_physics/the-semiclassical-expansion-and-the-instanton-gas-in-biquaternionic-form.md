@@ -204,7 +204,7 @@ $$
 and for a well bounded by a hard wall on one side the offset becomes $3/4$:
 
 $$
-\int_{x_1}^{x_2}p\,dx=\pi \frac{h}{2\pi}\left(n+\tfrac34\right).
+\int_{x_1}^{x_2}p\,dx=\pi \frac{1}{2\pi}\left(n+\tfrac34\right).
 $$
 
 **The condition is exact where the potential is shape-invariant.** For the harmonic oscillator the integral evaluates to $2\pi E/\omega$, so the condition returns $E_n=hf_{\mathrm{frq}}(n+\tfrac12)$; a direct quadrature at those energies reproduced $h(n+\tfrac12)$ to a relative error below $5\times10^{-9}$ for $n=0,\dots,4$. For the Morse potential the same condition reproduced the exact spectrum to a relative error below $2\times10^{-9}$ for the four lowest levels, at $D=5$, $a=0.7$, in units $2\pi\nu_m=2\pi\nu'_t=1$.
@@ -230,7 +230,7 @@ The framework's role in the semiclassical expansion is the supply of the saddle 
 - **The saddle is the framework's.** The self-dual connection is the BPST instanton built in $\mathrm{SU}(2)=\mathrm{span}_{\mathbb R}\{\vec e_x,\vec e_y,\vec e_z\}\subset\mathbb{B}_{\Phi}$, and its action is fixed by the Bogomolny bound. The instanton is an object of the algebra's non-abelian factor and not of the abelian centre: the companion article *Instantons and Solitons in Biquaternionic Form* showed that a smooth abelian configuration of finite action has $Ϙ=0$ on $\mathbb R^4$, so the semiclassical expansion of the Maxwell sector has no instanton saddle at all.
 - **The density is the framework's in the abelian case and the matrix trace otherwise.** The theta term's integrand is the topological density. In the abelian sector it is proportional to the invariant $I_2=\vec E\cdot\vec B$; in the non-abelian sector it is $\mathrm{Tr}(F\wedge F)$ with the matrix trace, which the rank-two, single-slot biquaternion norm does not supply. The semiclassical sum over sectors is therefore written in components rather than in the biquaternion-norm invariant calculus.
 - **The moduli are the framework's.** The collective-coordinate measure integrates over the ADHM moduli space, whose dimension $8k$ and physical dimension $8k-3$ come from the quaternionic quotient of *The ADHM Construction and Biquaternion Instanton Data*. The five collective coordinates of the charge-one saddle are the quaternionic datum $\rho$ together with the translations of the quaternionic coordinate.
-- **The dynamics is imported.** The measure, the Faddeev–Popov procedure, the one-loop determinants, the beta function and the numerical prefactors are quantum field theory. The algebra is a complexified classical structure; it contains no $\frac{h}{2\pi}$, no running coupling and no action principle of its own. The semiclassical expansion is thus a physical use of the framework's topology that the framework itself cannot validate; it is validated by the standard quantum field theory of the companion quantisation articles.
+- **The dynamics is imported.** The measure, the Faddeev–Popov procedure, the one-loop determinants, the beta function and the numerical prefactors are quantum field theory. The algebra is a complexified classical structure; it contains no $\frac{1}{2\pi}$, no running coupling and no action principle of its own. The semiclassical expansion is thus a physical use of the framework's topology that the framework itself cannot validate; it is validated by the standard quantum field theory of the companion quantisation articles.
 
 ## Summary
 

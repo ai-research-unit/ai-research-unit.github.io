@@ -58,7 +58,7 @@ where $T$ orders the factors by the material time $r'_t$ and supplies, for each 
 
 **The definition, functional side.** The same object is the source-derivative of the generating functional,
 $$
-G_n(x_1,\ldots,x_n)=\Big(-i\frac{h}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,
+G_n(x_1,\ldots,x_n)=\Big(-i\frac{1}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,
 \frac{\delta^{n}Z[\tilde J_{\Phi}]}{\delta\tilde J_{\Phi}(x_1)\cdots\delta\tilde J_{\Phi}(x_n)}\Bigg|_{\tilde J_{\Phi}=0},
 $$
 which is [The Generating Functional](the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html)'s definition. **The equality of the two is the content of the functional-integral representation**, and the corpus does not derive it: it is the standard equivalence of the operator and the sum-over-histories formulations, transcribed. What the corpus does contribute is the statement that both sides live on the same module, so the equality is an equality of module-valued sections and not of scalar functions.
@@ -129,7 +129,7 @@ which is the Legendre relation of [The Generating Functional and the Effective A
 
 **It is not the wavefunction renormalisation.** The residue of $G_2$'s pole at the physical mass is the field's normalisation, $\sqrt{\mathcal Z}$ per leg, and it is what LSZ divides out. The residue is a property of $G_2$'s analytic structure and not of $G_2$ itself; the article states it because the subtraction of *The Regulator and the Subtraction* changes it and the amplitude does not depend on it.
 
-**Where the corpus already used it.** [The Leading-Order Tree Diagrams](the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables.html) writes the observables ladder in terms of $G_n$ without defining it, and the ladder's entries are the tree-level values of the objects above: $G_2$ contracted into lines, $G_n$'s amputated boundary values, the residue at the pole. The definitions of this article are what the ladder silently assumes, and the three qualifications above are what makes the ladder's "tree-level" a statement about the order in $rac{h}{2\pi}$ and not about the objects.
+**Where the corpus already used it.** [The Leading-Order Tree Diagrams](the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables.html) writes the observables ladder in terms of $G_n$ without defining it, and the ladder's entries are the tree-level values of the objects above: $G_2$ contracted into lines, $G_n$'s amputated boundary values, the residue at the pole. The definitions of this article are what the ladder silently assumes, and the three qualifications above are what makes the ladder's "tree-level" a statement about the order in $\frac{1}{2\pi}$ and not about the objects.
 
 ## What Is Established and What Is Interpretation
 

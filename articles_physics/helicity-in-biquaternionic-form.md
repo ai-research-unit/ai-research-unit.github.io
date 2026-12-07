@@ -23,7 +23,7 @@ $$
 
 be the unit along it, a pure real quaternion of square $-e_t$. The axis is **declared**: it is a datum of the state and not a property of the algebra, and no statement below is about the algebra until an axis is named.
 
-Let $\vec S$ be the rotation generator on the carrier of the state, read as one vector, so that its components are $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$ on the fundamental carrier (*Angular Momentum and Spin in Biquaternionic Form*, §*The Spin Operators Under the Isomorphism*) and the corresponding generator on any other.
+Let $\vec S$ be the rotation generator on the carrier of the state, read as one vector, so that its components are $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$ on the fundamental carrier (*Angular Momentum and Spin in Biquaternionic Form*, §*The Spin Operators Under the Isomorphism*) and the corresponding generator on any other.
 
 **Definition (helicity).** With the axis $\vec u_p$ declared, the **helicity operator** is the projection
 
@@ -31,9 +31,9 @@ $$
 \digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S ,
 $$
 
-and the **helicity** of a state is its eigenvalue $\frac{h}{2\pi}\,h$, in units of $\frac{h}{2\pi}$. The operator is Hermitian and belongs to $\mathbb{B}_{\Psi}$; the number $h$ is real and labels the state, not the carrier.
+and the **helicity** of a state is its eigenvalue $\frac{1}{2\pi}\,h$, in units of $\frac{1}{2\pi}$. The operator is Hermitian and belongs to $\mathbb{B}_{\Psi}$; the number $h$ is real and labels the state, not the carrier.
 
-**Proposition (the spectrum, and what the two words mean).** On a carrier of spin $s$ the spectrum of $\digamma_{\mathrm{hlc}}$ is $\frac{h}{2\pi}\,h$ with $h\in\{-s,-s+1,\dots,s\}$. The largest $h$ is the spin.
+**Proposition (the spectrum, and what the two words mean).** On a carrier of spin $s$ the spectrum of $\digamma_{\mathrm{hlc}}$ is $\frac{1}{2\pi}\,h$ with $h\in\{-s,-s+1,\dots,s\}$. The largest $h$ is the spin.
 
 *Proof.* The spectrum of $\vec u\cdot\vec S$ is independent of the unit vector $\vec u$, and its maximum is the spin, which is the dimension of the carrier's representation space read on the generators (*From the Spin to the Carriers and the Closures*, §*The Spin Table*). The operator at the declared axis is that same operator, so it has that same string, ordered along $\vec u_p$ rather than along a fixed axis.
 
@@ -56,42 +56,42 @@ $$
 \vec L\cdot\vec p=(\vec r\times\vec p)\cdot\vec p=0 .
 $$
 
-In the algebra this is one line. The orbital operator is the vector part of the quaternionic product of position and momentum, $\vec L=\mathrm{Vect}(\vec r\,\tilde p)$ with $\tilde p=-i\,\frac{h}{2\pi}\vec\nabla_\Phi$ (*Angular Momentum and Spin in Biquaternionic Form*, §*The Orbital Angular Momentum Operator*), and the scalar triple product carrying $\vec p$ twice vanishes identically. The projection of $\vec J$ on $\vec u_p$ is therefore the projection of $\vec S$, which is why the quantity has a name of its own and is not called one component of the total angular momentum.
+In the algebra this is one line. The orbital operator is the vector part of the quaternionic product of position and momentum, $\vec L=\mathrm{Vect}(\vec r\,\tilde p)$ with $\tilde p=-i\,\frac{1}{2\pi}\vec\nabla_\Phi$ (*Angular Momentum and Spin in Biquaternionic Form*, §*The Orbital Angular Momentum Operator*), and the scalar triple product carrying $\vec p$ twice vanishes identically. The projection of $\vec J$ on $\vec u_p$ is therefore the projection of $\vec S$, which is why the quantity has a name of its own and is not called one component of the total angular momentum.
 
 **The consequence for the slots.** The orbital part occupies the central scalar slot $e_t$ and the spin part the vector slots $i\vec e_{\imath}$, the asymmetry that article records. The vanishing above is what makes the asymmetry harmless for this one projection: the orbital slot contributes nothing to it, so the projection of $\vec J$ on $\vec u_p$ is the projection of $\vec S$ alone.
 
 ## The Fundamental Carrier
 
-On the spin-$\tfrac12$ carrier the generator is $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$, so the operator is the left multiplication by
+On the spin-$\tfrac12$ carrier the generator is $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, so the operator is the left multiplication by
 
 $$
-\digamma_{\mathrm{hlc}}=\frac{h}{4\pi}\,i\vec u_p\in\mathbb{B}_{\Psi} .
+\digamma_{\mathrm{hlc}}=\frac{1}{4\pi}\,i\vec u_p\in\mathbb{B}_{\Psi} .
 $$
 
 The carrier is a minimal left ideal, and the two helicity values are its two weights. The vectors that carry them are named by the idempotents at the axis.
 
-**Proposition (the two weights and their vectors).** In the carrier $S_+(\vec u_p)=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_p)$, with $\tilde\Pi_{\mathrm{id},\pm}(\vec u_p)=\tfrac12(e_t\pm i\vec u_p)$, the operator has the two values $\pm\frac{h}{4\pi}$, once each. The vector of the value $+\frac{h}{4\pi}$ is $\tilde\Pi_{\mathrm{id},+}(\vec u_p)$; the vector of $-\frac{h}{4\pi}$ is the companion corner $\tilde\Pi_{\mathrm{id},-}(\vec u_p)\,\mathbb{B}\,\tilde\Pi_{\mathrm{id},+}(\vec u_p)$, which is one-dimensional and nilpotent.
+**Proposition (the two weights and their vectors).** In the carrier $S_+(\vec u_p)=\mathbb{B}\tilde\Pi_{\mathrm{id},+}(\vec u_p)$, with $\tilde\Pi_{\mathrm{id},\pm}(\vec u_p)=\tfrac12(e_t\pm i\vec u_p)$, the operator has the two values $\pm\frac{1}{4\pi}$, once each. The vector of the value $+\frac{1}{4\pi}$ is $\tilde\Pi_{\mathrm{id},+}(\vec u_p)$; the vector of $-\frac{1}{4\pi}$ is the companion corner $\tilde\Pi_{\mathrm{id},-}(\vec u_p)\,\mathbb{B}\,\tilde\Pi_{\mathrm{id},+}(\vec u_p)$, which is one-dimensional and nilpotent.
 
 *Proof.* For the first, $i\vec u_p\,\tilde\Pi_{\mathrm{id},+}=\tfrac12\bigl(i\vec u_p+(i\vec u_p)^2\bigr)=\tfrac12\bigl(i\vec u_p+e_t\bigr)=\tilde\Pi_{\mathrm{id},+}$, using $(i\vec u_p)^2=e_t$ for a unit pure direction. For the second, every $\digamma_{\mathrm{spn}}$ of the companion corner satisfies $\digamma_{\mathrm{spn}}=\tilde\Pi_{\mathrm{id},-}(\vec u_p)\digamma_{\mathrm{spn}}$ and $\digamma_{\mathrm{spn}}=\digamma_{\mathrm{spn}}\tilde\Pi_{\mathrm{id},+}(\vec u_p)$; the first gives $i\vec u_p\digamma_{\mathrm{spn}}=-\digamma_{\mathrm{spn}}$, the second gives $\digamma_{\mathrm{spn}}^2=\digamma_{\mathrm{spn}}\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}\digamma_{\mathrm{spn}}=0$, and the corner is one-dimensional because two idempotents of rank one, one on each side, leave a single matrix entry. Two independent vectors exhaust a two-dimensional carrier.
 
-This is the proposition of *Spinors and Dirac Spinors in the Biquaternion Algebra*, §*The Three Levels of a Spinor*, read at the momentum axis, and the vocabulary there is the one to keep: the **elementary spinor** is an element of a minimal left ideal $S_\pm(\vec u_p)$, of complex dimension two, with the weights $\pm\tfrac12$, and the factor $\frac{h}{2\pi}$ is the only difference of units between the two statements. The idempotent $\tilde\Pi_{\mathrm{id},+}(\vec u_p)$ is the **pure state** of the carrier, its rank-one Hermitian projector (*Special Element Conventions*, §*The Idempotent Convention*); it is not the only element that carries the weight, since every element of $S_+(\vec u_p)$ does.
+This is the proposition of *Spinors and Dirac Spinors in the Biquaternion Algebra*, §*The Three Levels of a Spinor*, read at the momentum axis, and the vocabulary there is the one to keep: the **elementary spinor** is an element of a minimal left ideal $S_\pm(\vec u_p)$, of complex dimension two, with the weights $\pm\tfrac12$, and the factor $\frac{1}{2\pi}$ is the only difference of units between the two statements. The idempotent $\tilde\Pi_{\mathrm{id},+}(\vec u_p)$ is the **pure state** of the carrier, its rank-one Hermitian projector (*Special Element Conventions*, §*The Idempotent Convention*); it is not the only element that carries the weight, since every element of $S_+(\vec u_p)$ does.
 
 **One refinement, on the word eigenvector.** The operator is a left multiplication, and on the whole algebra its eigenspaces are not the left ideals but the right ideals $\tilde\Pi_{\mathrm{id},\pm}(\vec u_p)\mathbb{B}$, each of complex dimension two. The left ideals are the eigenspaces of the right multiplier $R(i\vec u_p)$, with the value $+1$ on $S_+(\vec u_p)$ and $-1$ on $S_-(\vec u_p)$ (*Spinors and Dirac Spinors in the Biquaternion Algebra*, §*The Dirac Spinor Is a Pair*). A state lives in a left ideal, so the statement above is the physical one: inside its own carrier the state's operator has the two values, and their vectors are the pure state and its companion nilpotent.
 
 **The Dirac carrier.** A Dirac spinor is $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$, an element of $\mathbb{B}$ with its two parts in the two left ideals at a declared axis (*Spinors and Dirac Spinors in the Biquaternion Algebra*, §*The Dirac Spinor Is a Pair*). Two things follow, and the second is the one usually got wrong.
 
 - The two parts are two copies of one carrier, not two different carriers: the index that separates them is a copy index, and in adapted bases the same left multiplication has the same matrix on both.
-- The two helicity values **cut each part into two lines**; they do not name the two parts. Inside $\tilde{Ξ}_{L}$, which is two-dimensional, the operator has the values $\pm\frac{h}{4\pi}$ once each, and the same inside $\tilde{Ξ}_{R}$. The parts are separated by the side of a multiplication, the right multiplier $R(i\vec u_p)$; the helicity by a left multiplier. **A helicity eigenstate is a line in a part, not a part.**
+- The two helicity values **cut each part into two lines**; they do not name the two parts. Inside $\tilde{Ξ}_{L}$, which is two-dimensional, the operator has the values $\pm\frac{1}{4\pi}$ once each, and the same inside $\tilde{Ξ}_{R}$. The parts are separated by the side of a multiplication, the right multiplier $R(i\vec u_p)$; the helicity by a left multiplier. **A helicity eigenstate is a line in a part, not a part.**
 
 **Why the mass does not undo the cut.** The mass term is the only term of the Dirac equation that names the other part, and it does so on the right, while the helicity element multiplies on the left (*Exercise: Plane-Wave Solutions of the Biquaternion Dirac Equation*, §*The Gradient and the Two Parts*). Left and right multiplications commute, so the mass couples the two parts and leaves the helicity split of each intact. At $m=0$ the parts decouple altogether into two Weyl equations, one per part, and the helicity is then locked to the part.
 
 **The spinor form.** The same element is written in that exercise with the root $\tilde{Ζ}=i\vec u_p$ of the central value $+1$, and the two are proportional,
 
 $$
-\digamma_{\mathrm{hlc}}=\frac{h}{4\pi}\,\tilde{Ζ} .
+\digamma_{\mathrm{hlc}}=\frac{1}{4\pi}\,\tilde{Ζ} .
 $$
 
-The values $\pm1$ of $\tilde{Ζ}$ are therefore the helicity values in units of $\frac{h}{4\pi}$, and the exercise quotes them under the name of the helicity. The pair is the same pair; the factor is invertible.
+The values $\pm1$ of $\tilde{Ζ}$ are therefore the helicity values in units of $\frac{1}{4\pi}$, and the exercise quotes them under the name of the helicity. The pair is the same pair; the factor is invertible.
 
 ## The Higher Carriers
 
@@ -100,18 +100,18 @@ The fundamental carrier is a minimal left ideal. The integer carriers are not: s
 **Spin one.** In the adjoint action, with $\vec u_p$ the axis,
 
 $$
-\digamma_{\mathrm{hlc}}=\frac{i\,h}{4\pi}\,\mathrm{ad}_{\vec u_p},
+\digamma_{\mathrm{hlc}}=\frac{i}{4\pi}\,\mathrm{ad}_{\vec u_p},
 $$
 
-whose representative is the Hermitian element $i\,\frac{h}{2\pi}\,\vec u_{p}\in\mathbb{B}_{\Psi}$, with the spectrum $\{+\frac{h}{2\pi},0,-\frac{h}{2\pi}\}$ on the complexified vector part. The corpus states this spectrum in units of $\frac{h}{2\pi}$, as $\{+1,0,-1\}$, and writes the dimensionless $\tfrac{i}{2}\mathrm{ad}_{\vec u_\Phi}$ (*The Photon in Biquaternionic Form*, §*Helicity as an Observable in the Informational Sector*) or $\tilde S_{\Psi,\mathrm{adj},3}$ (*Integer-Spin Quantization and the Adjoint Action on the Material Sector in Biquaternionic Form*); the two are the same operator in different units, and the $\frac{h}{2\pi}$ above restores the invertibles of the spin-$\tfrac12$ case. The $\pm \frac{h}{2\pi}$ eigenvectors are the two circular polarizations, and the $0$ eigenvector is the direction $\vec u_p$ itself, since $\mathrm{ad}_{\vec u_p}(\vec u_p)=0$. The one qualification is a matter of sides: the observable is an element of $\mathbb{B}_{\Psi}$ and the carrier is the vector part, so the operator is a left multiplication on the algebra of which the carrier is a subspace, and it is not itself a state.
+whose representative is the Hermitian element $i\,\frac{1}{2\pi}\,\vec u_{p}\in\mathbb{B}_{\Psi}$, with the spectrum $\{+\frac{1}{2\pi},0,-\frac{1}{2\pi}\}$ on the complexified vector part. The corpus states this spectrum in units of $\frac{1}{2\pi}$, as $\{+1,0,-1\}$, and writes the dimensionless $\tfrac{i}{2}\mathrm{ad}_{\vec u_\Phi}$ (*The Photon in Biquaternionic Form*, §*Helicity as an Observable in the Informational Sector*) or $\tilde S_{\Psi,\mathrm{adj},3}$ (*Integer-Spin Quantization and the Adjoint Action on the Material Sector in Biquaternionic Form*); the two are the same operator in different units, and the $\frac{1}{2\pi}$ above restores the invertibles of the spin-$\tfrac12$ case. The $\pm \frac{1}{2\pi}$ eigenvectors are the two circular polarizations, and the $0$ eigenvector is the direction $\vec u_p$ itself, since $\mathrm{ad}_{\vec u_p}(\vec u_p)=0$. The one qualification is a matter of sides: the observable is an element of $\mathbb{B}_{\Psi}$ and the carrier is the vector part, so the operator is a left multiplication on the algebra of which the carrier is a subspace, and it is not itself a state.
 
 **The massive field.** The same carrier carries the Proca field, and there all three states are physical. Along the momentum the two transverse states carry $\pm1$ and the longitudinal one carries $0$, and a boost rotates a transverse polarization into the longitudinal one. The label is therefore not invariant at $m\neq0$, which is the massive case of the boost law below (*The Proca Equation: Massive Spin 1 in Biquaternionic Form*, §*The Massive Field Strength and the Self-Dual Split*). The algebra represents both cases on the same carrier, and the value of $m$ decides which states are physical.
 
 **The self-dual split.** For the massless field the two nonzero labels are the two self-dual halves of the field strength. With $\vec N=\vec E+ic\vec B$ the self-dual half and $\vec N^*$ its conjugate, Faraday's law gives $\vec B=\vec u_\Phi\times\vec E$ and $\vec u_\Phi\times\varepsilon_{\mathrm{fop},\pm}=\mp i\varepsilon_{\mathrm{fop},\pm}$, so each half carries one sign of $\digamma_{\mathrm{hlc}}$ (*The Photon in Biquaternionic Form*, §*Helicity and the Self-Dual Split of the Field Strength*). That is the field-theoretic face of the same operator: the weight of the little group is the label of one of the two complex three-dimensional representations of the Lorentz group.
 
-**Spin two.** On the symmetric traceless square the spectrum is $\{-2,-1,0,1,2\}$ in units of $\frac{h}{2\pi}$, and the redundancy and trace removals leave the two of $\pm2$ ([*Linearized Gravity in Biquaternionic Form*](linearized-gravity-in-biquaternionic-form.html), §*The Plane Wave and the Two Polarizations*). The algebra supplies the five-dimensional carrier and the projector; it does not supply the removal.
+**Spin two.** On the symmetric traceless square the spectrum is $\{-2,-1,0,1,2\}$ in units of $\frac{1}{2\pi}$, and the redundancy and trace removals leave the two of $\pm2$ ([*Linearized Gravity in Biquaternionic Form*](linearized-gravity-in-biquaternionic-form.html), §*The Plane Wave and the Two Polarizations*). The algebra supplies the five-dimensional carrier and the projector; it does not supply the removal.
 
-**General $s$.** On any carrier the spectrum is the weight string $\frac{h}{2\pi}\,h$ with $h\in\{-s,\dots,s\}$, and the largest $h$ is the spin. Nothing in the operator depends on the carrier: it is the same projection, on a different module.
+**General $s$.** On any carrier the spectrum is the weight string $\frac{1}{2\pi}\,h$ with $h\in\{-s,\dots,s\}$, and the largest $h$ is the spin. Nothing in the operator depends on the carrier: it is the same projection, on a different module.
 
 ## Reversal, Rotation and Boost
 
@@ -223,7 +223,7 @@ $$
 h=\tfrac12\bigl(d_{\bar k}-d_{\imath}\bigr).
 $$
 
-The spinor $\digamma_{\mathrm{hlc}}$ has $d_{\imath}=+1$ and therefore $h=-\tfrac12$; its conjugate has $h=+\tfrac12$. The fundamental carrier is the object of weight $\pm\tfrac12$, which is the operator's own statement at the momentum axis, $\digamma_{\mathrm{hlc}}=\pm\frac{h}{4\pi}$ on the two lines of the carrier. **The two levels agree because both are the projection on $\vec u_p$, read in the two descriptions of the same spinor: as an element of a left ideal, and as a factor of a null momentum.**
+The spinor $\digamma_{\mathrm{hlc}}$ has $d_{\imath}=+1$ and therefore $h=-\tfrac12$; its conjugate has $h=+\tfrac12$. The fundamental carrier is the object of weight $\pm\tfrac12$, which is the operator's own statement at the momentum axis, $\digamma_{\mathrm{hlc}}=\pm\frac{1}{4\pi}$ on the two lines of the carrier. **The two levels agree because both are the projection on $\vec u_p$, read in the two descriptions of the same spinor: as an element of a left ideal, and as a factor of a null momentum.**
 
 Two qualifications are kept explicit. The full little group of a massless particle is $ISO(2)$ and not $U(1)$; the compact part is what acts nontrivially on finite-helicity states, and it is the part the factorisation exhibits. And the identification of helicity with the $U(1)$ weight is standard representation theory: the algebra supplies the $U(1)$ action through its rotation rotors, and it does not select which weight is physical.
 
@@ -268,7 +268,7 @@ In the algebra the mass is the off-diagonal pair that exchanges the two chiral p
 **Supplied by the algebra.**
 
 - The operator $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ as a Hermitian element of $\mathbb{B}_{\Psi}$ on every carrier, and its action as a left multiplication.
-- Its spectrum, the weight string $\frac{h}{2\pi}\,h$ of the carrier, and the two carrier vectors of the fundamental case: the pure state at the axis and its companion nilpotent.
+- Its spectrum, the weight string $\frac{1}{2\pi}\,h$ of the carrier, and the two carrier vectors of the fundamental case: the pure state at the axis and its companion nilpotent.
 - The reversal law and the rotation law, as statements about the idempotents at an axis.
 - The identification of the null momentum with a zero divisor, of the zero divisor with a rank-one matrix, and of the rank-one matrix with the factorisation into two spinors.
 - The brackets as the invariant symplectic pairing, and their antisymmetry as the antisymmetry of that pairing.
@@ -286,7 +286,7 @@ In the algebra the mass is the off-diagonal pair that exchanges the two chiral p
 
 ## Summary
 
-Helicity is the projection of the spin on the direction of motion, $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$, a Hermitian element of $\mathbb{B}_{\Psi}$ acting by left multiplication on every carrier of the algebra. On a carrier of spin $s$ its spectrum is the weight string $\frac{h}{2\pi}\,h$, $h\in\{-s,\dots,s\}$, and the largest value is the spin: the carrier fixes the list, the axis orders it, the state selects a member. The orbital part drops out identically, $\vec L\cdot\vec p=0$, which is why the projection is a name and not a component of $\vec J$. On the fundamental carrier the two values are $\pm\frac{h}{4\pi}$, carried by the pure state $\tilde\Pi_{\mathrm{id},+}(\vec u_p)$ and its companion nilpotent; on the adjoint the spectrum is $\{+1,0,-1\}$ in units of $\frac{h}{2\pi}$, with the propagation direction at zero; on the symmetric square it is $\{-2,-1,0,1,2\}$. The reversal law is exact and the rotation law is a conjugation by the rotor; a boost is what breaks the label, and only for a particle slower than light.
+Helicity is the projection of the spin on the direction of motion, $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$, a Hermitian element of $\mathbb{B}_{\Psi}$ acting by left multiplication on every carrier of the algebra. On a carrier of spin $s$ its spectrum is the weight string $\frac{1}{2\pi}\,h$, $h\in\{-s,\dots,s\}$, and the largest value is the spin: the carrier fixes the list, the axis orders it, the state selects a member. The orbital part drops out identically, $\vec L\cdot\vec p=0$, which is why the projection is a name and not a component of $\vec J$. On the fundamental carrier the two values are $\pm\frac{1}{4\pi}$, carried by the pure state $\tilde\Pi_{\mathrm{id},+}(\vec u_p)$ and its companion nilpotent; on the adjoint the spectrum is $\{+1,0,-1\}$ in units of $\frac{1}{2\pi}$, with the propagation direction at zero; on the symmetric square it is $\{-2,-1,0,1,2\}$. The reversal law is exact and the rotation law is a conjugation by the rotor; a boost is what breaks the label, and only for a particle slower than light.
 
 At $m=0$ a second description opens. The null momentum is a zero divisor, hence a rank-one matrix, hence a product of two spinors, and the ambiguity of that product is the little-group scaling, a $U(1)$ for real momenta, realized as the rotation about $\vec p$. Helicity is the weight of that scaling, $h=\tfrac12(d_{\bar k}-d_{\imath})$, and the factors $\varpi_{\mathrm{twz}}$ and $\bar\varpi_{\mathrm{twz}}$ carry $\mp\tfrac12$: the two levels of the article agree. The limit $m\to0$ is singular in the factorisation — rank, number of terms and little group all change — while the operator passes through it untouched, so the weight is not derived from the operator but identified with it where both exist. Chirality is a different object: a right multiplier, a slot, invariant at every mass, coinciding with helicity only in the massless case.
 
@@ -296,16 +296,16 @@ At $m=0$ a second description opens. The null momentum is a zero divisor, hence 
 |---|---|
 | $\vec u_p=\vec p/\lvert\vec p\rvert$ | The unit along the momentum, declared; a pure real quaternion, $\vec u_p^2=-e_t$ |
 | $\vec u_\Phi=2\pi\vec\nu_\Phi/\lvert2\pi\vec\nu_\Phi\rvert$ | The unit along the wave vector; the same element as $\vec u_p$, since $\vec p=h\,\vec\nu_\Phi$ |
-| $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ | The helicity operator, $\in\mathbb{B}_{\Psi}$, acting by left multiplication; $\frac{h}{2\pi}$ times the dimensionless $\tfrac{i}{2}\mathrm{ad}_{\vec u_p}$ on the adjoint |
-| $\vec S$ | The rotation generator read as one vector, $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$ on the fundamental carrier |
-| $\tilde\Pi_{\mathrm{id},\pm}(\vec u_p)=\tfrac12(e_t\pm i\vec u_p)$ | The idempotents at the momentum axis; $\tilde\Pi_{\mathrm{id},+}$ is the vector of the value $+\frac{h}{4\pi}$ in $S_+(\vec u_p)$ |
+| $\digamma_{\mathrm{hlc}}=\vec u_p\cdot\vec S$ | The helicity operator, $\in\mathbb{B}_{\Psi}$, acting by left multiplication; $\frac{1}{2\pi}$ times the dimensionless $\tfrac{i}{2}\mathrm{ad}_{\vec u_p}$ on the adjoint |
+| $\vec S$ | The rotation generator read as one vector, $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$ on the fundamental carrier |
+| $\tilde\Pi_{\mathrm{id},\pm}(\vec u_p)=\tfrac12(e_t\pm i\vec u_p)$ | The idempotents at the momentum axis; $\tilde\Pi_{\mathrm{id},+}$ is the vector of the value $+\frac{1}{4\pi}$ in $S_+(\vec u_p)$ |
 | $S_\pm(\vec u_p)=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}(\vec u_p)$ | The minimal left ideals at the axis; an elementary spinor is an element of one of them |
-| $\tilde{Ζ}=i\vec u_p$ | The root of $+1$ on the fundamental carrier; $\digamma_{\mathrm{hlc}}=\frac{h}{4\pi}\tilde{Ζ}$ |
+| $\tilde{Ζ}=i\vec u_p$ | The root of $+1$ on the fundamental carrier; $\digamma_{\mathrm{hlc}}=\frac{1}{4\pi}\tilde{Ζ}$ |
 | $\tilde P_{\Phi}=\frac{iE}{c}e_t+\vec p$ | The four-momentum, null when $\langle\tilde P_{\Phi}\rangle_{\natural}=0$ |
 | $\varpi_{\mathrm{twz}},\ \bar\varpi_{\mathrm{twz}}$ | In the factorisation sections only: the two spinors with $\mathsf{M}_2(\tilde P_{\Phi})=\varpi_{\mathrm{twz}}\bar\varpi_{\mathrm{twz}}^{T}$; not the operator |
 | $\langle ij\rangle,\ [ij]$ | The brackets, the symplectic pairing on $S$ and on $\bar S$ |
 | $r'_t$ | The little-group scaling, $\varpi_{\mathrm{twz}}\mapsto r'_t\varpi_{\mathrm{twz}}$, $\bar\varpi_{\mathrm{twz}}\mapsto {r'_{t}}^{-1}\bar\varpi_{\mathrm{twz}}$; $\lvert r'_t\rvert=1$ for a real momentum |
-| $h$ | The helicity, the weight; the operator's eigenvalue is $\frac{h}{2\pi}\,h$ |
+| $h$ | The helicity, the weight; the operator's eigenvalue is $\frac{1}{2\pi}\,h$ |
 | $\xi=-iR_{\mathrm{axf},\vec e_z}$ | The chirality basis operator, a pure right multiplier; not the helicity |
 
 ## Further Reading

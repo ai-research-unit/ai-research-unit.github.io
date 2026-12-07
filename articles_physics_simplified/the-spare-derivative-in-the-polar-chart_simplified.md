@@ -52,7 +52,7 @@ $$
 \vec v=\frac{1}{m}\vec\nabla_{\Phi}S ,
 $$
 
-first order in $S$ (the action, $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$). Differentiating with respect to $r'_{t}$ and eliminating $\partial_{t'}S$ with the field equation,
+first order in $S$ (the action, $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$). Differentiating with respect to $r'_{t}$ and eliminating $\partial_{t'}S$ with the field equation,
 
 $$
 \partial_{t'}\vec v=\frac{1}{m}\vec\nabla_{\Phi}\partial_{t'}S

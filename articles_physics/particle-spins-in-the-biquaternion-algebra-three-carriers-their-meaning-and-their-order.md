@@ -116,7 +116,7 @@ What the physics does with it. The vacuum value of the corpus's scalar sector is
 **The definition, stated so that it cannot be read as a picture.** Spin is the highest weight $s$ of the rotation action on a carrier, defined by the Casimir
 
 $$
-\tilde S_{\Psi}^{2}=\frac{h^{2}}{4\pi^{2}}\,s(s+1)\,e_{t}.
+\tilde S_{\Psi}^{2}=\frac{1}{4\pi^{2}}\,s(s+1)\,e_{t}.
 $$
 
 On an irreducible carrier the Casimir is a **scalar**, so $s$ is one number for the whole carrier and the number of states is $2s+1$. Two consequences follow immediately and are worth separating from the arithmetic: **$s$ is a label of the carrier, not a property of a state**, and **a direction cannot be its definition**, since at $s=0$ the axis labels nothing.
@@ -124,22 +124,22 @@ On an irreducible carrier the Casimir is a **scalar**, so $s$ is one number for 
 **The arrow, and the size of its error.** A coherent state of maximal spin along a unit vector $\vec u$ has
 
 $$
-\langle\vec S\rangle=\frac{h}{2\pi}\,s\,\vec u,
+\langle\vec S\rangle=\frac{1}{2\pi}\,s\,\vec u,
 \qquad
-\langle\vec S^{2}\rangle=\frac{h^{2}}{4\pi^{2}}\,s(s+1),
+\langle\vec S^{2}\rangle=\frac{1}{4\pi^{2}}\,s(s+1),
 $$
 
-so the expectation is a vector of length $\frac{h}{2\pi}s$ while the Casimir's length is $\frac{h}{2\pi}\sqrt{s(s+1)}$. **The two agree only as $s\gg1$**, and the disagreement is largest where the corpus works:
+so the expectation is a vector of length $\frac{1}{2\pi}s$ while the Casimir's length is $\frac{1}{2\pi}\sqrt{s(s+1)}$. **The two agree only as $s\gg1$**, and the disagreement is largest where the corpus works:
 
 | $s$ | $\langle|\vec S|\rangle$ | Casimir $|\vec S|$ | ratio |
 |---|---|---|---|
-| $\tfrac12$ | $0.500\,h/2\pi$ | $0.866\,h/2\pi$ | $0.577$ |
+| $\tfrac12$ | $0.500\,\frac{1}{2\pi}$ | $0.866\,\frac{1}{2\pi}$ | $0.577$ |
 | $1$ | $1.000$ | $1.414$ | $0.707$ |
 | $2$ | $2.000$ | $2.449$ | $0.816$ |
 
 **At spin one half the arrow is 58 per cent of the spin.** A picture that draws spin as a little vector is therefore not merely imprecise — it is wrong by a factor that no scheme removes, and it is wrong **most** for the carrier that carries the electron. The vector is a **shadow** of the representation, cast only by the coherent states, and the shadow is faithful only in the classical band. This is why the corpus writes the spin as an element of the informational sector with a magnitude $h/4\pi$ per unit of $\vec u_s$ and never as a classical angular momentum: the magnitude is exact, the direction is a state label, and the classical vector is the $s\to\infty$ limit of a pair of different numbers.
 
-**Spin is not a length either, in the naive sense.** $\langle\vec S^{2}\rangle=\frac{h^{2}}{4\pi^{2}}s(s+1)$ is not the square of $\langle|\vec S|\rangle$; the gap is the variance, and it is a representation-theoretic fact, not an uncertainty of measurement. **The spin of a carrier is one number; the spin of a state is a direction; the classical spin is neither**, and the three are related by a limit and not by an identity.
+**Spin is not a length either, in the naive sense.** $\langle\vec S^{2}\rangle=\frac{1}{4\pi^{2}}s(s+1)$ is not the square of $\langle|\vec S|\rangle$; the gap is the variance, and it is a representation-theoretic fact, not an uncertainty of measurement. **The spin of a carrier is one number; the spin of a state is a direction; the classical spin is neither**, and the three are related by a limit and not by an identity.
 
 ## Why These Two Structures and Not Another Pair
 

@@ -9,7 +9,7 @@
 
 ### 1. The two functionals, and the two angles in the exponent
 
-With the source-valued integral $Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\,e^{i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}}$, where $\theta_{\mathrm{act}}:=2\pi\mathrm{Re}\,S[\tilde\Xi]/h$ and $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle/h$, the exponent holds two real dimensionless angles, not one, each an action or a bilinear form divided by the same $h/2\pi$ and each real because the action and the form are real. The connected functional is $W[\tilde J_{\Phi}]=-i\tfrac{h}{2\pi}\log Z[\tilde J_{\Phi}]$, its functional derivatives give the connected correlation functions, and because the source is module-valued the derivatives take values in tensor powers of the module. For the Gaussian integral of the free theory the connected functional is exact:
+With the source-valued integral $Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\,e^{i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}}$, where $\theta_{\mathrm{act}}:=2\pi\mathrm{Re}\,S[\tilde\Xi]/h$ and $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle/h$, the exponent holds two real dimensionless angles, not one, each an action or a bilinear form divided by the same $\frac{1}{2\pi}$ and each real because the action and the form are real. The connected functional is $W[\tilde J_{\Phi}]=-i\tfrac{h}{2\pi}\log Z[\tilde J_{\Phi}]$, its functional derivatives give the connected correlation functions, and because the source is module-valued the derivatives take values in tensor powers of the module. For the Gaussian integral of the free theory the connected functional is exact:
 
 $$
 W[\tilde J_{\Phi}]=\tfrac12\bigl\langle\tilde J_{\Phi},W_{\mathrm{kinetic}}^{-1}\tilde J_{\Phi}\bigr\rangle
@@ -51,10 +51,10 @@ with $K\cdot A_{\mathrm{cph}}^{-1}=I$ to machine precision — the quadratic cas
 
 ### 4. The loop expansion and the trace on the fibre
 
-$\Gamma$ generates the one-particle-irreducible correlators and expands in powers of $h/2\pi$,
+$\Gamma$ generates the one-particle-irreducible correlators and expands in powers of $\frac{1}{2\pi}$,
 
 $$
-\Gamma[\tilde\Xi_{\mathrm{cl}}]=S[\tilde\Xi_{\mathrm{cl}}]+\frac{h}{2\pi}\Gamma_{1}[\tilde\Xi_{\mathrm{cl}}]+\frac{h^{2}}{4\pi^{2}}\Gamma_{2}[\tilde\Xi_{\mathrm{cl}}]+\cdots,
+\Gamma[\tilde\Xi_{\mathrm{cl}}]=S[\tilde\Xi_{\mathrm{cl}}]+\frac{1}{2\pi}\Gamma_{1}[\tilde\Xi_{\mathrm{cl}}]+\frac{1}{4\pi^{2}}\Gamma_{2}[\tilde\Xi_{\mathrm{cl}}]+\cdots,
 $$
 
 with the tree term the classical action and the one-loop term the functional determinant of the second variation,
@@ -66,9 +66,9 @@ $$
 evaluated on the module. Two features are the algebra's: $S^{(2)}[\tilde\Xi_{\mathrm{cl}}]$ acts on the field's fibre, so its determinant is taken on four complex dimensions — eight real — per mode, and the trace in $\mathrm{Tr}\log$ is the trace of the image on the algebra, namely $4\,\mathrm{Sc}$, the $2\times2$ trace of one minimal left ideal ($2\,\mathrm{Sc}$) doubled by the second ideal; and when $S^{(2)}$ is central the logarithm factorizes over the sectors. Everything else — the loop integral, the regularization, the renormalization — is standard (Weinberg, Peskin–Schroeder, Zinn-Justin) and is not rebuilt; conversely, for a fermionic field the mass is a right multiplication, $S^{(2)}$ is not central, and $\Gamma_{1}$ does mix the chiralities, which is where the anomaly and index structure enters. Expanding $S[\tilde\Xi_{\mathrm{cl}}+\delta\tilde\Xi]=S[\tilde\Xi_{\mathrm{cl}}]+\tfrac12\langle\delta\tilde\Xi,S^{(2)}\delta\tilde\Xi\rangle+O(\delta\tilde\Xi^{3})$ (the linear term vanishing by the equation of motion) gives
 
 $$
-\Gamma[\tilde\Xi_{\mathrm{cl}}]=S[\tilde\Xi_{\mathrm{cl}}]-\frac{ih}{4\pi}\mathrm{Tr}\log S^{(2)}[\tilde\Xi_{\mathrm{cl}}]+O\Bigl(\frac{h^{2}}{4\pi^{2}}\Bigr)
+\Gamma[\tilde\Xi_{\mathrm{cl}}]=S[\tilde\Xi_{\mathrm{cl}}]-\frac{i}{4\pi}\mathrm{Tr}\log S^{(2)}[\tilde\Xi_{\mathrm{cl}}]+O\Bigl(\frac{1}{4\pi^{2}}\Bigr)
 \;\xrightarrow[\text{Euclidean}]{}\;
-S_{E}[\tilde\Xi_{\mathrm{cl}}]+\frac{h}{4\pi}\mathrm{Tr}\log S_{E}^{(2)}[\tilde\Xi_{\mathrm{cl}}]+O\Bigl(\frac{h^{2}}{4\pi^{2}}\Bigr),
+S_{E}[\tilde\Xi_{\mathrm{cl}}]+\frac{1}{4\pi}\mathrm{Tr}\log S_{E}^{(2)}[\tilde\Xi_{\mathrm{cl}}]+O\Bigl(\frac{1}{4\pi^{2}}\Bigr),
 $$
 
 the last form under the Wick rotation that turns $iS$ into $-S_{E}$.
@@ -101,7 +101,7 @@ whose integrand is the one-loop heat kernel $K(s)$ on the module with small-$s$ 
 
 ### 7. The two Legendre transforms
 
-The transform is the mechanical one one level up. With $p=\partial\mathrm{Lag}/\partial(dq/dt)$ and $H=p\,dq/dt-\mathrm{Lag}$ on the one side, and $\tilde\Xi_{\mathrm{cl}}=\delta W/\delta\tilde J_{\Phi}$ and $\Gamma=\langle\tilde J_{\Phi},\tilde\Xi_{\mathrm{cl}}\rangle-W$ on the other, the correspondence is $\mathrm{Lag}\leftrightarrow W$ and $H\leftrightarrow\Gamma$. It is not $S\leftrightarrow\mathrm{Lag}$: $S$ is the tree term of $\Gamma$ and the transform of $W$'s tree term, so it is the skeleton beneath both and a member of neither. The analogy holds in what it says about what is manifest — energy and phase space in $H$, 1PI correlators, the quantum equation of motion, the true vacuum and the anomaly in $\Gamma$ — and it stops in three places. Both quantum objects carry $\frac{h}{2\pi}$ and both classical ones do not, the step that inserts it being the functional integral. The loop terms of $\Gamma$ are non-local through the inverse of $S^{(2)}$, while $H$ is local. And the anomaly, the failure of a symmetry of $S$ in the regulated determinant, has no classical-mechanical analogue, because $\mathrm{Lag}$ and $H$ share their symmetries. One row of the standard table does not carry over: the Hamiltonian is where $\{q,p\}=1$ becomes a commutator, and no pair inside $\mathbb{B}$ has a nonzero central commutator, so the effective action supplies no canonical algebra.
+The transform is the mechanical one one level up. With $p=\partial\mathrm{Lag}/\partial(dq/dt)$ and $H=p\,dq/dt-\mathrm{Lag}$ on the one side, and $\tilde\Xi_{\mathrm{cl}}=\delta W/\delta\tilde J_{\Phi}$ and $\Gamma=\langle\tilde J_{\Phi},\tilde\Xi_{\mathrm{cl}}\rangle-W$ on the other, the correspondence is $\mathrm{Lag}\leftrightarrow W$ and $H\leftrightarrow\Gamma$. It is not $S\leftrightarrow\mathrm{Lag}$: $S$ is the tree term of $\Gamma$ and the transform of $W$'s tree term, so it is the skeleton beneath both and a member of neither. The analogy holds in what it says about what is manifest — energy and phase space in $H$, 1PI correlators, the quantum equation of motion, the true vacuum and the anomaly in $\Gamma$ — and it stops in three places. Both quantum objects carry $\frac{1}{2\pi}$ and both classical ones do not, the step that inserts it being the functional integral. The loop terms of $\Gamma$ are non-local through the inverse of $S^{(2)}$, while $H$ is local. And the anomaly, the failure of a symmetry of $S$ in the regulated determinant, has no classical-mechanical analogue, because $\mathrm{Lag}$ and $H$ share their symmetries. One row of the standard table does not carry over: the Hamiltonian is where $\{q,p\}=1$ becomes a commutator, and no pair inside $\mathbb{B}$ has a nonzero central commutator, so the effective action supplies no canonical algebra.
 
 ## What the Article Does Not Claim
 

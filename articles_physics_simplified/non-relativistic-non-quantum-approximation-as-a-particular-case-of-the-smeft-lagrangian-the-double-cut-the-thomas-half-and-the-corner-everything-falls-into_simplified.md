@@ -5,7 +5,7 @@
 
 **Claim.** This band is the Standard Model's composite corner, the only corner defined as an ordered composition — $\varepsilon_{\mathrm{cls}}\to0$ first, then $v\to0$ — and that order is the content: the first move leaves a classical spinning particle and the second expands it into $H=\frac{p^{2}}{2m}+V(r)+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\mathbf L\cdot\mathbf S$, whose spin–orbit term is the Thomas half.
 
-**Symbols:** $h$ the quantum of action (the algebra carries no $h/2\pi$ to set to zero, so the cut is a two-parameter truncation $\epsilon$ for amplitude and $\beta$ for velocity); $\bar{\tilde\Xi}(i\sum_\mu\varepsilon_\mu\gamma_\mu D_\mu-m)\tilde\Xi$ the fermion row with $\gamma_\mu$ the Dirac matrices, $D_\mu$ the covariant derivative, $\varepsilon=(1,-1,-1,-1)$; $\mathbf p$ momentum, $m$ mass, $V(r)$ potential, $\mathbf L$ orbital angular momentum, $\mathbf S$ spin; $c$ light speed; $\mathbf A$ vector potential, $A_0$ scalar potential, $\vec B$ magnetic field; $g$ the gyromagnetic ratio, $\mu_B=ec/(4\pi\nu_{m_e})$ the Bohr magneton; $a_e$ the anomalous moment; $\alpha$ the fine-structure constant.
+**Symbols:** $h$ the quantum of action (the algebra carries no $\frac{1}{2\pi}$ to set to zero, so the cut is a two-parameter truncation $\epsilon$ for amplitude and $\beta$ for velocity); $\bar{\tilde\Xi}(i\sum_\mu\varepsilon_\mu\gamma_\mu D_\mu-m)\tilde\Xi$ the fermion row with $\gamma_\mu$ the Dirac matrices, $D_\mu$ the covariant derivative, $\varepsilon=(1,-1,-1,-1)$; $\mathbf p$ momentum, $m$ mass, $V(r)$ potential, $\mathbf L$ orbital angular momentum, $\mathbf S$ spin; $c$ light speed; $\mathbf A$ vector potential, $A_0$ scalar potential, $\vec B$ magnetic field; $g$ the gyromagnetic ratio, $\mu_B=ec/(4\pi\nu_{m_e})$ the Bohr magneton; $a_e$ the anomalous moment; $\alpha$ the fine-structure constant.
 
 ## The Load-Bearing Ideas
 
@@ -32,12 +32,12 @@ $g=2$ is derived as a ratio, algebraically: it is the double-cover factor of the
 | Quantity | At this corner |
 | --- | --- |
 | the ratio $g$ | derived: the double-cover factor, $2$ |
-| the magnitude $\mu_B$ | imported: needs $h/2\pi$, absent here |
+| the magnitude $\mu_B$ | imported: needs $\frac{1}{2\pi}$, absent here |
 | the mass $m$ | a parameter, as everywhere |
 | the charge $q$ | a parameter, inherited from the projection |
 | $c$ | a conversion, surviving only inside $\frac{1}{2m^{2}c^{2}}$ |
 
-The magnitude is imported: one Bohr magneton, $\mu_B=ec/(4\pi\nu_{m_e})$, is not fixed by the classical algebra, which has no $h/2\pi$, and is taken from the quantum normalisation. So the corner has the shape of the moment and not its size; the first row is the headline claim and the second is the honesty. A parameter count is therefore $m$, $q$ and the potential's coefficients.
+The magnitude is imported: one Bohr magneton, $\mu_B=ec/(4\pi\nu_{m_e})$, is not fixed by the classical algebra, which has no $\frac{1}{2\pi}$, and is taken from the quantum normalisation. So the corner has the shape of the moment and not its size; the first row is the headline claim and the second is the honesty. A parameter count is therefore $m$, $q$ and the potential's coefficients.
 
 ### 6. Four refusals and the error budget
 
@@ -53,7 +53,7 @@ The largest of the three is the loop, the term the corner has just set to zero: 
 
 ## What the Article Does Not Claim
 
-It does not claim a dynamical magnetic field: $\vec B$ is prescribed. It does not claim the antiparticle, pair creation, radiation, the Lamb shift or $a_e$. It does not claim an absolute scale for a quantised number, nor quantum interference. It does not claim $h/2\pi$ is present: the algebra has none, and the cut is a two-parameter truncation in the corpus's language. It does not claim the two orders agree: they are different legitimate limits with a physical difference. It does not claim the spin–orbit term is a new potential. The projections and restrictions of the section are not cases of this kind: they reduce rows $49\to20$ and $49\to5$, while this is an expansion of two coordinates in order.
+It does not claim a dynamical magnetic field: $\vec B$ is prescribed. It does not claim the antiparticle, pair creation, radiation, the Lamb shift or $a_e$. It does not claim an absolute scale for a quantised number, nor quantum interference. It does not claim $\frac{1}{2\pi}$ is present: the algebra has none, and the cut is a two-parameter truncation in the corpus's language. It does not claim the two orders agree: they are different legitimate limits with a physical difference. It does not claim the spin–orbit term is a new potential. The projections and restrictions of the section are not cases of this kind: they reduce rows $49\to20$ and $49\to5$, while this is an expansion of two coordinates in order.
 
 ## Five-Sentence Summary
 

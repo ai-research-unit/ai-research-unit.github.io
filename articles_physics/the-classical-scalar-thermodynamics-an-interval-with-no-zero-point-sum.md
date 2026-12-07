@@ -13,7 +13,7 @@ $$
 \boxed{\;w\in[-1,+1]\ \text{(the roll)};\qquad \text{no zero-point sum, hence no vacuum energy};\qquad \sigma\ \text{undefined}.\;}
 $$
 
-Two statements, and the second is the band's advantage. The equation of state sweeps the same interval the quantised scalar's does, because the interval is the ratio of kinetic to potential and carries no $h$. And the band has no zero-point sum, because a zero-point sum is $\frac{h}{4\pi}\omega$ per mode and the band has no $h$: its vacuum energy is zero by construction and not by a subtraction.
+Two statements, and the second is the band's advantage. The equation of state sweeps the same interval the quantised scalar's does, because the interval is the ratio of kinetic to potential and carries no $h$. And the band has no zero-point sum, because a zero-point sum is $\frac{1}{4\pi}\omega$ per mode and the band has no $h$: its vacuum energy is zero by construction and not by a subtraction.
 
 **The article's thesis.** Every other band in the block either refuses the zero-point sum or leaves it open. **This one cannot have one**, and that makes it the only band where the cosmological constant problem does not appear — as an artefact of the limit and not as a solution.
 
@@ -40,7 +40,7 @@ What the limit removes is the gradient's quantum part. The classical stress stil
 One sentence, and it is arithmetic.
 
 $$
-E_{\mathrm{zp}}=\sum_{\text{modes}}\frac{h}{4\pi}\omega\ \xrightarrow{\ \varepsilon_{\mathrm{cls}}\to0\ }\ 0 .
+E_{\mathrm{zp}}=\sum_{\text{modes}}\frac{1}{4\pi}\omega\ \xrightarrow{\ \varepsilon_{\mathrm{cls}}\to0\ }\ 0 .
 $$
 
 Every mode's zero-point energy is proportional to $h$, so the classical vacuum's energy is exactly zero and no subtraction is needed. The block's other bands either refuse the sum, as [the tree-level corner](the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows.html) does, or leave it open, as the free bands do; this one has nothing to refuse.
@@ -81,7 +81,7 @@ That combination — the block's most robust equation of state and its only unco
 | symbol | meaning |
 |---|---|
 | $w\in[-1,1]$ | the interval, $h$-independent |
-| $E_{\mathrm{zp}}=\sum\frac{h}{4\pi}\omega$ | the zero-point sum, vanishing as $\varepsilon_{\mathrm{cls}}\to0$ |
+| $E_{\mathrm{zp}}=\sum\frac{1}{4\pi}\omega$ | the zero-point sum, vanishing as $\varepsilon_{\mathrm{cls}}\to0$ |
 
 ## Further Reading
 

@@ -39,7 +39,7 @@ and the rotor $R_{\vec B}(-\gamma Bt)$ is the band's propagator-shaped object. I
 
 The rotor is not a path integral. It is the exponential of the generator $\vec B\cdot\vec J$, and it acts on a single vector; there is no sum over histories, no coherent state and no phase space. The equation is an ODE, not a field equation, and its solution is a one-parameter family of rotations.
 
-The angle is the Larmor phase, and it is a classical angle: it is the product $\pm\omega_L t$, not an action over $\frac{h}{2\pi}$. **The band has no $h$**, so the phase cannot be split into a quantum phase and a classical correction.
+The angle is the Larmor phase, and it is a classical angle: it is the product $\pm\omega_L t$, not an action over $\frac{1}{2\pi}$. **The band has no $h$**, so the phase cannot be split into a quantum phase and a classical correction.
 
 ## The Moment Without a Density
 
@@ -65,7 +65,7 @@ The measured anomaly is outside the band. The classical rotor gives $g=2$ and no
 
 **No coherent state.** The moment is a classical vector, and its orientations are a sphere; a coherent state would be a quantum state over that sphere, and the band has no quantum state.
 
-**No Planck constant.** The Larmor frequency is $\gamma B$, not an energy over $\frac{h}{2\pi}$; no equation of motion carries $h$, and the precession angle is a classical phase.
+**No Planck constant.** The Larmor frequency is $\gamma B$, not an energy over $\frac{1}{2\pi}$; no equation of motion carries $h$, and the precession angle is a classical phase.
 
 No density and no flow. The moment is primitive; the magnetization is a fluid object and the band does not write the fluid.
 

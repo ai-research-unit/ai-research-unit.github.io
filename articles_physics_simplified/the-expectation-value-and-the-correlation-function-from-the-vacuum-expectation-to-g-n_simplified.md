@@ -29,7 +29,7 @@ The vanishing is at the point about which the density is expanded. A model whose
 
 $$
 G_n(x_1,\dots,x_n)=\Big\langle 0\,\Big|\,T\{\tilde{Ξ}_{\mathrm{fop}}(x_1)\cdots\tilde{Ξ}_{\mathrm{fop}}(x_n)\}\,\Big|\,0\Big\rangle
-=\Big(-i\frac{h}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,\frac{\delta^{n}Z}{\delta\tilde J_{\Phi}^{\,n}}\Big|_{\tilde J_{\Phi}=0}.
+=\Big(-i\frac{1}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,\frac{\delta^{n}Z}{\delta\tilde J_{\Phi}^{\,n}}\Big|_{\tilde J_{\Phi}=0}.
 $$
 
 The equality of the two sides is imported, not derived. The ordering is not the algebra's: $T$ orders along the material time, and the deformation sits on the $i r'_t$ axis of $\mathbb{B}_{\Phi}$ — the algebra supplies the complex plane and the axis, **not the orientation**. Feynman, retarded and advanced differ only in a boundary condition, and no algebraic property selects among them. The sign for exchanging two odd factors is imported with the canonical quantisation; the graded Koszul sign is not the one the corpus uses.

@@ -32,7 +32,7 @@ The fixing is not a convenience; it is the unique term of the required type.
 ### 3. What is invariant, precisely
 
 $$
-\Gamma[\tilde B]=-i\frac{h}{2\pi}\log Z[\tilde B],\qquad
+\Gamma[\tilde B]=-i\frac{1}{2\pi}\log Z[\tilde B],\qquad
 Z[\tilde B]=\int\mathcal{D}\tilde a\,e^{i\theta_{\mathrm{act}}[\tilde B+\tilde a]+i\theta_{\mathrm{gf}}+i\theta_{\mathrm{ghost}}},
 $$
 

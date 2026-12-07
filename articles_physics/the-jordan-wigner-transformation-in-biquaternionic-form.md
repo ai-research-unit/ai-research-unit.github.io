@@ -9,7 +9,7 @@ A spin-$\tfrac12$ chain and a chain of fermionic modes obey different commutatio
 
 This article establishes:
 
-- **The one-site case is the algebra's own identity.** The ladder of a site is nilpotent, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{h^{2}}{4\pi^{2}}\,e_{t}$ and $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\,\frac{h^{2}}{4\pi^{2}}\,\vec e_{z}$, so a one-site spin ladder *is* a fermionic mode with no string attached. There is nothing to transform at one site.
+- **The one-site case is the algebra's own identity.** The ladder of a site is nilpotent, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{1}{4\pi^{2}}\,e_{t}$ and $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\,\frac{1}{4\pi^{2}}\,\vec e_{z}$, so a one-site spin ladder *is* a fermionic mode with no string attached. There is nothing to transform at one site.
 - **The string.** For $N$ sites the extension must carry a string, and the string is the tensor product of the one-site parities, $\prod_{k<j}i\vec e_z=\prod_{k<j}(-1)^{n_{\imath}}$. It lies in $\bigotimes_j\mathbb{B}_j$ and not in $\mathbb{B}$, and at one site it is the empty product, the identity.
 - **The transformation, its parity and its nonlocality.** The two lists generate one algebra, of complex dimension $4^N$, and the change between them is the transformation. It respects the parity, which is one element on both lists, and it is not local: a one-site element of the spin list becomes a string-laden element of the mode list. The transformation is a choice of square root of the chain algebra, and the ordering of the sites is the branch.
 - **The consequences.** The hopping identity, the number and parity identities, the inverse map, the free solution of the XY chain, and the boundary term that distinguishes the two parity sectors.
@@ -28,12 +28,12 @@ with $\tilde Z_{\imath}=i\vec e_z$ the parity of site $k$ and the spin-down valu
 
 ## The One-Site Case
 
-The chain's algebra contains a fermionic mode, and it contains it with no string and no extension. The spin of a site is $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$, the element the conventions fix (*Algebra and Element Conventions*, §*The Observables, the States and the Quantum Objects*), and the ladder is the derived pair
+The chain's algebra contains a fermionic mode, and it contains it with no string and no extension. The spin of a site is $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, the element the conventions fix (*Algebra and Element Conventions*, §*The Observables, the States and the Quantum Objects*), and the ladder is the derived pair
 
 $$
-\tilde S_{\Psi,+}=\tilde S_{\Psi,x}+i\tilde S_{\Psi,y}=\frac{h}{4\pi}\bigl(i\vec e_x-\vec e_y\bigr) ,
+\tilde S_{\Psi,+}=\tilde S_{\Psi,x}+i\tilde S_{\Psi,y}=\frac{1}{4\pi}\bigl(i\vec e_x-\vec e_y\bigr) ,
 \qquad
-\tilde S_{\Psi,-}=\tilde S_{\Psi,x}-i\tilde S_{\Psi,y}=\frac{h}{4\pi}\bigl(i\vec e_x+\vec e_y\bigr) .
+\tilde S_{\Psi,-}=\tilde S_{\Psi,x}-i\tilde S_{\Psi,y}=\frac{1}{4\pi}\bigl(i\vec e_x+\vec e_y\bigr) .
 $$
 
 **The two squares vanish, and the two products are two elements of $\mathbb{B}_{\Psi}$.** From $i^2=-1$, $\vec e_x^2=\vec e_y^2=-e_t$ and $\vec e_x\vec e_y=-\vec e_y\vec e_x=\vec e_z$,
@@ -55,9 +55,9 @@ $$
 \qquad
 \tilde S_{\Psi,-}^2=0 ,
 \qquad
-\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{h^{2}}{4\pi^{2}}\,e_{t},
+\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{1}{4\pi^{2}}\,e_{t},
 \qquad
-[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\,\frac{h^{2}}{4\pi^{2}}\,\vec e_{z}}.
+[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\,\frac{1}{4\pi^{2}}\,\vec e_{z}}.
 $$
 
 **The pair is fermionic, and the commutator is not central.** The anticommutator is a multiple of the identity and the commutator is not: the centre of $\mathbb{B}$ is $\mathbb{C}e_t$, while $i\vec e_z$ is a Hermitian element of $\mathbb{B}_{\Psi}$ outside it. The ladder therefore cannot satisfy a bosonic relation with a scalar right-hand side, and there is nothing here to bosonize. Two nilpotent elements that anticommute to the identity are all the algebra needs for one mode.
@@ -234,7 +234,7 @@ The biquaternion reading is the same as before: the increments of the cochain ar
 
 **The algebra's own.**
 
-- *The one-site identity.* The ladder of a site is a pair of nilpotents with $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{h^{2}}{4\pi^{2}}\,e_{t}$ inside $\mathbb{B}$, and the transformation has a one-site fixed point.
+- *The one-site identity.* The ladder of a site is a pair of nilpotents with $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{1}{4\pi^{2}}\,e_{t}$ inside $\mathbb{B}$, and the transformation has a one-site fixed point.
 - *The string as the product of one-site parities.* $\prod_{k<j}\tilde Z_{\imath}$, with $\tilde Z_{\imath}=i\vec e_z$ the parity element of a site. The string is the tensor product of the parities of the algebra, and its non-diagonality is the external grading the spin–statistics companion records.
 - *The parity statement.* The parity is one element, $\prod_j\tilde Z_j$, on both lists, and the transformation respects it: the site parities are even and the modes are odd. What the transformation does not preserve is the site structure, since a one-site spin element becomes a string-laden mode element.
 - *The declared axis.* The parity is diagonal in the frame built on the declared unit and not in the coefficient basis, and the diagonal products of the two bases are different fours. The axis is a property of the basis, and no unit is privileged by the algebra.
@@ -353,7 +353,7 @@ The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{C
 
 ## Summary
 
-The Jordan–Wigner transformation in biquaternion form has a one-site fixed point inside the algebra and is extended over sites by the product of the algebra's parities. At one site the ladder $\tilde S_{\Psi,\pm}=\frac{h}{4\pi}(i\vec e_x\mp\vec e_y)$ satisfies $\tilde S_{\Psi,\pm}^2=0$, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{h^{2}}{4\pi^{2}}\,e_{t}$ and $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\,\frac{h^{2}}{4\pi^{2}}\,\vec e_{z}$, so a one-site spin ladder *is* a fermionic mode and the string is the empty product.
+The Jordan–Wigner transformation in biquaternion form has a one-site fixed point inside the algebra and is extended over sites by the product of the algebra's parities. At one site the ladder $\tilde S_{\Psi,\pm}=\frac{1}{4\pi}(i\vec e_x\mp\vec e_y)$ satisfies $\tilde S_{\Psi,\pm}^2=0$, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{1}{4\pi^{2}}\,e_{t}$ and $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\,\frac{1}{4\pi^{2}}\,\vec e_{z}$, so a one-site spin ladder *is* a fermionic mode and the string is the empty product.
 
 For $N$ sites, with $\tilde C_j=\frac{2\pi \tilde{Z}_{<j}\,\tilde{S}_{\Psi,+,j}}{h}$ and the spin-down value occupied,
 
@@ -380,8 +380,8 @@ The transformation is a change of generators of one algebra — both lists gener
 
 | Symbol | Meaning |
 |---|---|
-| $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$, $\tilde S_{\Psi,\pm}=\frac{h}{4\pi}(i\vec e_x\mp\vec e_y)$ | Spin of a site; the ladder is derived from it |
-| $\tilde S_{\Psi,\pm}^2=0$, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{h^{2}}{4\pi^{2}}\,e_{t}$, $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\,\frac{h^{2}}{4\pi^{2}}\,\vec e_{z}$ | Canonical anticommutator inside the algebra; the commutator is not central |
+| $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, $\tilde S_{\Psi,\pm}=\frac{1}{4\pi}(i\vec e_x\mp\vec e_y)$ | Spin of a site; the ladder is derived from it |
+| $\tilde S_{\Psi,\pm}^2=0$, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{1}{4\pi^{2}}\,e_{t}$, $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\,\frac{1}{4\pi^{2}}\,\vec e_{z}$ | Canonical anticommutator inside the algebra; the commutator is not central |
 | $\tilde Z_j=i\vec e_z$ at site $j$ | Parity of a site, $=\frac{2\pi 2\,\tilde{S}_{\Psi,z,j}}{h}=(-1)^{n_j}$ |
 | $\tilde Z_{<j}=\prod_{k<j}\tilde Z_{\imath}$ | The string, $e_t$ at $j=1$; Hermitian, of square $e_t$ |
 | $\tilde C_j=\frac{2\pi \tilde{Z}_{<j}\,\tilde{S}_{\Psi,+,j}}{h}$, $\tilde C_j^{*}=\frac{2\pi \tilde{Z}_{<j}\,\tilde{S}_{\Psi,-,j}}{h}$ | Mode and its star |

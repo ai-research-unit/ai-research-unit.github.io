@@ -123,7 +123,7 @@ The model of the next subsection does not use the strong group at all. It uses t
 
 ### The Restricted State and the Vanishing Relative Entropy
 
-The superselection statement can be made exact without a strong group, on the framework's own state space, by using the commutant structure that any charge superselection rule produces. Let the charge along the axis $\vec u$ be the Hermitian element $\vec u\cdot\vec S$ of $\mathbb{B}_{\Psi}$, the generator of *Special Element Conventions*, with the spin measured in units of $\frac{h}{2\pi}$, so that the charge rotation is rotor conjugation,
+The superselection statement can be made exact without a strong group, on the framework's own state space, by using the commutant structure that any charge superselection rule produces. Let the charge along the axis $\vec u$ be the Hermitian element $\vec u\cdot\vec S$ of $\mathbb{B}_{\Psi}$, the generator of *Special Element Conventions*, with the spin measured in units of $\frac{1}{2\pi}$, so that the charge rotation is rotor conjugation,
 
 $$
 \tilde{Ϛ}_{\Psi}\;\longmapsto\;U\tilde{Ϛ}_{\Psi}\,U^{*},

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-sector.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Take the algebra and the derivative as the only input, and the demand that a function be differentiable forces its gradient to be null — $\left(\frac{\partial\Sigma}{\partial z_0}\right)^2-\left(\frac{\partial\Sigma}{\partial z_1}\right)^2-\left(\frac{\partial\Sigma}{\partial z_2}\right)^2-\left(\frac{\partial\Sigma}{\partial z_3}\right)^2=0$ — so the light cone, the celestial sphere, the shear-free congruence and the field equations all follow as consequences rather than postulates, at the price of no action principle, no superposition, and an imported $\frac{h}{2\pi}$.
+**Claim.** Take the algebra and the derivative as the only input, and the demand that a function be differentiable forces its gradient to be null — $\left(\frac{\partial\Sigma}{\partial z_0}\right)^2-\left(\frac{\partial\Sigma}{\partial z_1}\right)^2-\left(\frac{\partial\Sigma}{\partial z_2}\right)^2-\left(\frac{\partial\Sigma}{\partial z_3}\right)^2=0$ — so the light cone, the celestial sphere, the shear-free congruence and the field equations all follow as consequences rather than postulates, at the price of no action principle, no superposition, and an imported $\frac{1}{2\pi}$.
 
 **Symbols:** $\mathbb{B}$ the biquaternion algebra; $\Sigma$ the generating function (the eikonal); $z_0,\vec z$ the trace and traceless parts; $\digamma_{\mathrm{frm}},\digamma_{\mathrm{scl}},\digamma_{\mathrm{cfm}}$ the frame, scale and conformal factors of the rescaled object; $\Xi$ the left semi-derivative carrying the field; $\zeta$ a spinor; $A$ the potential; $F=dA+[A,A]$ the field tensor; $N$ the quaternion norm and, separately, an integer winding number; $q$ the charge; $\natural$ the quaternion conjugation; $\sigma=z_1^2+z_2^2+z_3^2$; $T,\vec X$ the real combinations below.
 
@@ -11,7 +11,7 @@
 
 ### 1. Two ways to use the algebra, and only one of them is a derivation
 
-Translation takes an equation of physics as given, writes it in $\mathbb{B}$ and reads what the algebra adds; derivation takes the algebra and a definition of the derivative as the only input, asks what a differentiable function must obey, and reads the equations of physics as consequences. The corpus has committed to translation — the arena is derived and the dynamics is imported: the interval, the Lorentz group, the cone and the state space follow from the algebra, while the Dirac and Maxwell equations are transcribed and $\frac{h}{2\pi}$ is imported, nowhere derived.
+Translation takes an equation of physics as given, writes it in $\mathbb{B}$ and reads what the algebra adds; derivation takes the algebra and a definition of the derivative as the only input, asks what a differentiable function must obey, and reads the equations of physics as consequences. The corpus has committed to translation — the arena is derived and the dynamics is imported: the interval, the Lorentz group, the cone and the state space follow from the algebra, while the Dirac and Maxwell equations are transcribed and $\frac{1}{2\pi}$ is imported, nowhere derived.
 
 The derivation route closes that gap from the differentiable side, and the two routes are not rivals: a translation is the dictionary in which a derived equation set can be compared with the known one.
 

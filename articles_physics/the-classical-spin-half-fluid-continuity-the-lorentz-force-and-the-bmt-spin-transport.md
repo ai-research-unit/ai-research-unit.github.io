@@ -38,7 +38,7 @@ $$
 \qquad
 \tilde V_\Phi=ic\,\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
-\tilde S_\Psi=\rho_{\mathrm{num}}\,\frac{h}{4\pi}\,i\,\vec u_s,
+\tilde S_\Psi=\rho_{\mathrm{num}}\,\frac{1}{4\pi}\,i\,\vec u_s,
 \qquad
 \vec u_s=\tilde u_{\mathrm r}\,\vec e_z\,\tilde u_{\mathrm r}^{\natural}.
 $$
@@ -122,7 +122,7 @@ The spin current is the density times the velocity times the spin. Its divergenc
 The Dirac stress is the parent's, and its isotropic part is the pressure.
 
 $$
-T_{\imath\jmath}=\frac{h}{2\pi}\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde\Xi^{*}\gamma_{\imath}\partial_{\jmath}\tilde\Xi\bigr)
+T_{\imath\jmath}=\frac{1}{2\pi}\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde\Xi^{*}\gamma_{\imath}\partial_{\jmath}\tilde\Xi\bigr)
 -\eta_{\imath\jmath}L,
 \qquad
 p=\tfrac13\sum_{\imath}T_{\imath\imath}.

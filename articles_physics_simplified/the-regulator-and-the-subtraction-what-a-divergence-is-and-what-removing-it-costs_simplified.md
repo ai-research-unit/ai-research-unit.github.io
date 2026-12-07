@@ -9,7 +9,7 @@
 
 ### 1. The divergence is in the count
 
-$\Gamma_1=\frac{h}{4\pi}\mathrm{Tr}\log S^{(2)}$, and $\mathrm{Tr}\log S^{(2)}$ is a sum over a continuum of modes of a logarithm of a polynomial. Each summand is finite; the number of summands is not. Two features fix the shape:
+$\Gamma_1=\frac{1}{4\pi}\mathrm{Tr}\log S^{(2)}$, and $\mathrm{Tr}\log S^{(2)}$ is a sum over a continuum of modes of a logarithm of a polynomial. Each summand is finite; the number of summands is not. Two features fix the shape:
 
 - **the degree** is the term's dimension minus the spacetime's — it is a property of term and measure together;
 - **the locality** is that the divergence comes from the region where every loop momentum is large, and there the external dependence is polynomial — that is, *local*.

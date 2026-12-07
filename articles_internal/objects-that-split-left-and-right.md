@@ -22,7 +22,7 @@
 
 **Second, the label of an element.** The fifth basis operator $\mathsf{V}^{\mathrm{vol}}=-iR_{\vec e_z}$ is an involution of spectrum $+1,+1,-1,-1$, so every element $\tilde Q$ splits into $\tilde Q_+$ and $\tilde Q_-$, written $\tilde{Ξ}^{\mathrm{sp}}_R$ and $\tilde{Ξ}^{\mathrm{sp}}_L$ in the letters of the Dirac literature. This is the **value** or **subscript** of an element, and it splits the algebra, two complex dimensions on each side.
 
-**Third, the helicity of a field.** The projection $\lambda=\vec u_p\cdot\vec S$ of the spin on a declared axis has the spectrum $\frac{h}{2\pi} h$ on a carrier of spin $s$. This is a label of a **state**, and it needs an axis that the algebra does not supply.
+**Third, the helicity of a field.** The projection $\lambda=\vec u_p\cdot\vec S$ of the spin on a declared axis has the spectrum $\frac{1}{2\pi} h$ on a carrier of spin $s$. This is a label of a **state**, and it needs an axis that the algebra does not supply.
 
 | Name | Where it lives | The two sides | What fixes the side |
 | --- | --- | --- | --- |

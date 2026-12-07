@@ -51,9 +51,9 @@ This is why module membership tracks integrality. Integer spin lives on the **ad
 
 ### 6. Spin is the Casimir label, and the arrow is a shadow
 
-Spin is the highest weight $s$ of the rotation action, defined by the Casimir $\tilde S_\Psi^2=\frac{h^2}{4\pi^2}s(s+1)e_t$. On an irreducible carrier the Casimir is a **scalar**, so $s$ is one number for the carrier and the state count is $2s+1$; **a direction cannot define it**, since at $s=0$ the axis labels nothing.
+Spin is the highest weight $s$ of the rotation action, defined by the Casimir $\tilde S_\Psi^2=\frac{1}{4\pi^{2}}s(s+1)e_t$. On an irreducible carrier the Casimir is a **scalar**, so $s$ is one number for the carrier and the state count is $2s+1$; **a direction cannot define it**, since at $s=0$ the axis labels nothing.
 
-The arrow is a coherent-state shadow with a measurable error: $\langle\vec S\rangle=\frac{h}{2\pi}s\vec u$ against a Casimir length $\frac{h}{2\pi}\sqrt{s(s+1)}$. At $s=\tfrac12$ the ratio is $0.577$, at $s=1$ it is $0.707$, at $s=2$ it is $0.816$ — **the two agree only as $s\gg1$**. So drawing spin as a little vector is wrong by a factor no scheme removes, and wrong **most** for the electron's carrier. The magnitude is exact, the direction is a state label, and the classical vector is the $s\to\infty$ limit of two different numbers.
+The arrow is a coherent-state shadow with a measurable error: $\langle\vec S\rangle=\frac{1}{2\pi}s\vec u$ against a Casimir length $\frac{1}{2\pi}\sqrt{s(s+1)}$. At $s=\tfrac12$ the ratio is $0.577$, at $s=1$ it is $0.707$, at $s=2$ it is $0.816$ — **the two agree only as $s\gg1$**. So drawing spin as a little vector is wrong by a factor no scheme removes, and wrong **most** for the electron's carrier. The magnitude is exact, the direction is a state label, and the classical vector is the $s\to\infty$ limit of two different numbers.
 
 ### 7. Why these two structures and not another pair
 

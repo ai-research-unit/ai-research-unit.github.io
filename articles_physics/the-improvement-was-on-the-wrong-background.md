@@ -51,7 +51,7 @@ empties; the other two are the remainder of a sector it leaves alone, and they a
 independent numbers because they compete for the same sign.
 
 **The shape of a loop remainder.** All three rows are one-loop coefficients of the effective action, so all three are
-of the same order in $h/2\pi$ and all three are evaluated at the same field. That is what makes the comparison
+of the same order in $\frac{1}{2\pi}$ and all three are evaluated at the same field. That is what makes the comparison
 legitimate: the article is not comparing a loop term with a tree term, or a remainder with a truncation. It is
 comparing the first neglected term on one branch of the theory with the first neglected term on another.
 
@@ -81,7 +81,7 @@ statement that the object which would have carried the error does not exist at t
 ## What the Error Bar Is Made Of
 
 **Two contributions, one of which is being compared.** The corner's error has a loop part and a cut part. The loop
-part is the first omitted term of the $h/2\pi$ series, and it is the one the table above breaks into sectors. The cut
+part is the first omitted term of the $\frac{1}{2\pi}$ series, and it is the one the table above breaks into sectors. The cut
 part is the first operator omitted by the eleven-row dimension-four display, and it is the same on both branches
 because setting a coupling to zero moves no dimension.
 
@@ -256,7 +256,7 @@ counterterm exists that could be large. Nor that the note's arithmetic is wrong,
 illegitimate, since a slice is what makes a Hessian diagonal. It claims one thing: the transfer is invalid, and the
 improvement reverses on the branch the model occupies.
 
-**What is left of the corner.** The small parameter $h/2\pi$ is intact, the series is intact, and the first
+**What is left of the corner.** The small parameter $\frac{1}{2\pi}$ is intact, the series is intact, and the first
 neglected term is named on both branches, by a coefficient the corpus prints. The corner survives; the thirty-fold
 improvement does not.
 

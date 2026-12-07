@@ -67,7 +67,7 @@ For a pure state $\rho_{\mathrm{sp}} = |\tilde{Ξ}\rangle\langle\tilde{Ξ}|$ and
 The spin-1/2 system is the specific physical realization of a two-state system in which the observables are the spin components
 
 $$
-S_{\imath} =\frac{h}{4\pi}\sigma_{\imath}, \qquad k=1,2,3.
+S_{\imath} =\frac{1}{4\pi}\sigma_{\imath}, \qquad k=1,2,3.
 $$
 
 The state space is the spinor space $\mathbb{C}^2$, and the spin states are the eigenstates of $\vec S\cdot\vec u$ for a unit vector $\vec u$. The spin-up and spin-down projectors along the direction $\vec u$ are
@@ -227,7 +227,7 @@ $$
 2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},+} \tilde H_\Psi^{*}) = 2 \cdot \tfrac{1}{2} = 1,
 $$
 
-which is the correct expectation $\langle \uparrow_z | S_z | \uparrow_z \rangle$ (up to the factor $\frac{h}{4\pi}$, which is absorbed in the normalization).
+which is the correct expectation $\langle \uparrow_z | S_z | \uparrow_z \rangle$ (up to the factor $\frac{1}{4\pi}$, which is absorbed in the normalization).
 
 So the normalised Hermitian form reproduces the standard spin-1/2 expectation values; its $2\times2$ reading is the reduction formula.
 

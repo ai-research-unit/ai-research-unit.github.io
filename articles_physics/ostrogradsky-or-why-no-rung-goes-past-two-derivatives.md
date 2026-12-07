@@ -67,7 +67,7 @@ The corpus's rungs occupy the third row and its first-order density the second. 
 This is the point most easily missed, and it is the article's practical use. The polar reading of the wave equation produces
 
 $$
-p_{\mathrm{qnt}}\ \propto\ \frac{h^{2}}{4\pi^{2}}\,\frac{\nabla^{2}\varrho}{\varrho},
+p_{\mathrm{qnt}}\ \propto\ \frac{1}{4\pi^{2}}\,\frac{\nabla^{2}\varrho}{\varrho},
 $$
 
 a second derivative of the amplitude, and a reader may conclude that the fluid's equation has a higher-derivative origin. **It does not.** The quantum pressure comes from a gradient energy in the density,
@@ -98,7 +98,7 @@ The same test reads the other way when the theory is written in fluid variables,
 
 **Escape one: degeneracy.** If the highest derivative's coefficient is a constraint, the extra pair is removed. The Dirac density is the corpus's case and $f(R)$ gravity is the standard one — a fourth-order-looking theory that is a scalar-tensor theory with no extra state. The corpus's first-order rungs are degenerate in exactly this sense, and the Dirac–Bergmann article is where the removal is performed.
 
-**Escape two: the cutoff.** If the higher-derivative term is a correction rather than a fundamental term, the ghost's mass sits at the cutoff and the state is not in the low-energy theory. The corpus's $\frac{h^{2}}{4\pi^{2}}$ corrections are of this kind: they are what integrating out a scale produces, and the expansion is truncated where the ghost would appear. The corpus uses this escape every time it keeps a gradient correction and drops the next one, and the price is that the truncation must come with a power counting that says when the next term matters.
+**Escape two: the cutoff.** If the higher-derivative term is a correction rather than a fundamental term, the ghost's mass sits at the cutoff and the state is not in the low-energy theory. The corpus's $\frac{1}{4\pi^{2}}$ corrections are of this kind: they are what integrating out a scale produces, and the expansion is truncated where the ghost would appear. The corpus uses this escape every time it keeps a gradient correction and drops the next one, and the price is that the truncation must come with a power counting that says when the next term matters.
 
 **Neither is an evasion.** The theorem forbids a nondegenerate higher-derivative *fundamental* density; it says nothing about a degenerate one or about an effective expansion. A reader who invokes Ostrogradsky to forbid every gradient correction has misread it, and a reader who keeps a gradient correction without a cutoff has misread the other half.
 
@@ -108,7 +108,7 @@ The discrete face of the same trade. On the lattice the derivative is a differen
 
 It does not forbid a higher-derivative rung in principle. It says what such a rung would cost: an extra canonical pair with unbounded energy, removable only by degeneracy or by a cutoff. A future rung with four derivatives would be legitimate if it were degenerate or effective, and this article states the condition rather than a ban.
 
-It does not establish that the corpus's truncation is controlled. That needs a power counting for $\frac{h}{2\pi}$ and a statement of which scale is integrated out; the corpus has the expansion and not the counting, and this article does not supply it.
+It does not establish that the corpus's truncation is controlled. That needs a power counting for $\frac{1}{2\pi}$ and a statement of which scale is integrated out; the corpus has the expansion and not the counting, and this article does not supply it.
 
 It does not address the ghost's own quantisation. A ghost field's propagator has the wrong sign, and its treatment — indefinite metric, or a PT-symmetric reading, or a Lee–Wick contour — is a subject of its own. The corpus does not need it, because it has no ghost.
 
@@ -136,9 +136,9 @@ Two escapes are available and the corpus uses both: degeneracy, which removes th
 | $H=p_1\dot q+p_2\ddot q-\mathcal L$ | The Ostrogradsky Hamiltonian; linear in $p_1$ |
 | $2N$ | The canonical data of a density of order $N$; a ghost per pair beyond the first |
 | $\mathrm{Sc}(\tilde\Sigma_\Psi)=\mathcal H$ | The energy as the scalar part; the display in which a ghost's sign is read |
-| $p_{\mathrm{qnt}}\propto\frac{h^{2}}{4\pi^{2}}\frac{\nabla^{2}\varrho}{\varrho}$ | The quantum pressure; second order in the equation, first order in the density |
+| $p_{\mathrm{qnt}}\propto\frac{1}{4\pi^{2}}\frac{\nabla^{2}\varrho}{\varrho}$ | The quantum pressure; second order in the equation, first order in the density |
 | $\mathcal E_{\mathrm{grad}}\propto|\vec\nabla_\Phi\varrho|^{2}$ | The gradient energy behind it; the third row of the ladder |
-| $\frac{h^{2}}{4\pi^{2}}$ | The expansion parameter of the gradient corrections; the cutoff's bookkeeping |
+| $\frac{1}{4\pi^{2}}$ | The expansion parameter of the gradient corrections; the cutoff's bookkeeping |
 | $f(R)$ | The degenerate higher-derivative case, a scalar-tensor theory with no extra state |
 
 ## Further Reading

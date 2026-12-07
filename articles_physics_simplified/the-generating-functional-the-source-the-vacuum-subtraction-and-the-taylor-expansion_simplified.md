@@ -17,7 +17,7 @@ $$
 Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\big),
 $$
 
-both angles real and both over the same $h$. There is no $\hbar$ in any display of the chain.
+both angles real and both over the same $h$. There is no $\frac{1}{2\pi}$ in any display of the chain.
 
 ### 2. $Z[0]$ is the vacuum at its third level
 
@@ -26,7 +26,7 @@ The corpus calls three things *the vacuum*: the minimal idempotent of $\mathbb{B
 ### 3. The division removes closed pieces only
 
 $$
-G_n(\tilde J_{\Phi};x_1,\dots,x_n)=\Big(-i\frac{h}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,\frac{\delta^{n}Z[\tilde J_{\Phi}]}{\delta\tilde J_{\Phi}(x_1)\cdots\delta\tilde J_{\Phi}(x_n)},
+G_n(\tilde J_{\Phi};x_1,\dots,x_n)=\Big(-i\frac{1}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,\frac{\delta^{n}Z[\tilde J_{\Phi}]}{\delta\tilde J_{\Phi}(x_1)\cdots\delta\tilde J_{\Phi}(x_n)},
 $$
 
 a section of $\tilde\Xi^{\otimes n}$. The sum over diagrams splits into closed pieces and open ones, and the closed ones factor as $Z[0]$; the division is therefore a combinatorial identity, not a normalisation convention. **But it removes only the pieces with no external point.** A diagram in which every component carries at least one leg survives the division and is still disconnected.
@@ -51,7 +51,7 @@ and $-\frac{\lambda}{K^{4}}+\frac{3}{K^{2}}-\frac{3\lambda}{K^{4}}=\frac{3}{K^{2
 ### 6. The logarithm is a second, different removal
 
 $$
-W[\tilde J_{\Phi}]=-i\frac{h}{2\pi}\log Z[\tilde J_{\Phi}],\qquad Z=\exp\Big(\frac{2\pi i}{h}W\Big),
+W[\tilde J_{\Phi}]=-i\frac{1}{2\pi}\log Z[\tilde J_{\Phi}],\qquad Z=\exp\Big(\frac{2\pi i}{h}W\Big),
 $$
 
 and $W$'s coefficients are the connected correlators: the division removes components with no external point, the logarithm removes products of components that each have one. On the $3\times3$ instance with $K=\begin{pmatrix}2&0.3&0\\0.3&1.4&0.2\\0&0.2&1.1\end{pmatrix}$ and $J=(0.5,-0.4,0.9)$: $\xi=K^{-1}J=(0.322647,-0.484316,0.906239)$, $W=\frac12J^{\mathsf T}K^{-1}J=0.58533264$, the second derivative of $\log Z$ is $K^{-1}$, and the second derivative of $Z$ over $Z$ is $K^{-1}+\xi\xi^{\mathsf T}$. **At $J=0$ they coincide and the correlator is the propagator; at $J\ne0$ they differ by exactly the disconnected product.** The Legendre identity then gives $W+\Gamma=1.17066529=J^{\mathsf T}\xi$.

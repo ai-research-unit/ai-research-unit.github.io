@@ -1,4 +1,4 @@
-# __The Two Cuts' Order: $p/\Lambda$ Before $h/2\pi$ and the Anomaly It Buys__
+# __The Two Cuts' Order: $p/\Lambda$ Before $\frac{1}{2\pi}$ and the Anomaly It Buys__
 
 ----> <a href="../articles_physics_simplified/the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->

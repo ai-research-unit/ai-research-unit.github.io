@@ -10,18 +10,18 @@
 **The answer.**
 
 $$
-\boxed{\;\Gamma[\Xi_{\mathrm{cl}}]=S[\Xi_{\mathrm{cl}}]+\frac{h}{2\pi}\,\Gamma_{1}[\Xi_{\mathrm{cl}}]+\cdots,
+\boxed{\;\Gamma[\Xi_{\mathrm{cl}}]=S[\Xi_{\mathrm{cl}}]+\frac{1}{2\pi}\,\Gamma_{1}[\Xi_{\mathrm{cl}}]+\cdots,
 \qquad
 \Gamma_{1}=\tfrac12\operatorname{STr}\ln K[\Xi_{\mathrm{cl}}],
 \qquad
 \Gamma=S^{(4)}+S^{(6)}+S^{(8)}+\cdots\;}
 $$
 
-and the two series are the same object in two parameters: the loop series in $\frac{h}{2\pi}$, the derivative series in the number of derivatives. Dimension four is the first term of the second, which is why the eleven rows are not the whole of $\Gamma$ and are exactly its leading order.
+and the two series are the same object in two parameters: the loop series in $\frac{1}{2\pi}$, the derivative series in the number of derivatives. Dimension four is the first term of the second, which is why the eleven rows are not the whole of $\Gamma$ and are exactly its leading order.
 
 **Three statements the article defends.** The 1PI set at this rung is a set of fifteen-index objects whose normalisation is fixed once and is the machinery's, and the factor of four that appears in every trace is the one place the corpus can get the number wrong. The one-loop potential is $0.0570\lambda_{1}^{2}$ and is a ceiling, not the model's number. And the derivative expansion is what makes the model and its effective theory one chain: the tower above dimension four is not a rival of the eleven rows, it is the rest of $\Gamma$.
 
-**The scope.** Above $M_{\mathrm{VR}}$, at $\Xi=0$ and at backgrounds proportional to the identity, one loop in $\frac{h}{2\pi}$ and the first terms of the derivative expansion.
+**The scope.** Above $M_{\mathrm{VR}}$, at $\Xi=0$ and at backgrounds proportional to the identity, one loop in $\frac{1}{2\pi}$ and the first terms of the derivative expansion.
 
 **Position.** The third article of the pack, after [the connected functional](the-connected-functional-of-the-primordial-model-the-free-gaussian-and-the-classical-limit.html). The general object is [The Effective Action](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html)'s, the subtraction is [The Regulator and the Subtraction](the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html)'s, and the background that makes the gauge sector silent is [the background-field article](the-background-field-method-the-split-the-background-covariant-derivative-and-the-gauge-invariant-effective-action.html)'s.
 
@@ -78,7 +78,7 @@ so the matrix's coefficient is $0.0570\,\lambda_{1}^{2}$ and is **three** times 
 **The three things the comparison settles.**
 
 - **The $0.0570$ is not a mean-field artefact.** The matrix coefficient is computed from the full Hessian, and the mean-field series reproduces it in the large-$N$ corner; a number that two routes agree on is a number and not a scheme.
-- **The large-$N$ corner and the one-loop corner are different cuts.** One cuts in the number of components, the other in $\frac{h}{2\pi}$; a result can be exact in one and leading in the other, and the corpus's mean-field article says which cut it makes.
+- **The large-$N$ corner and the one-loop corner are different cuts.** One cuts in the number of components, the other in $\frac{1}{2\pi}$; a result can be exact in one and leading in the other, and the corpus's mean-field article says which cut it makes.
 - **Where the two disagree is where the truncation lives.** The disagreement is in the multi-directional quartics that the mean-field treatment replaces by a single invariant, which is the content of the eleven-row structure and not a detail of the approximation.
 
 ## The Derivative Expansion Is the Tower
@@ -137,7 +137,7 @@ the coefficient of the gauge density in the trace of the stress, and the coeffic
 
 ## Checks
 
-1. **The two series are one object.** $\Gamma=S^{(4)}+S^{(6)}+\cdots$ and $\Gamma=S+\frac{h}{2\pi}\Gamma_{1}+\cdots$; the first term of each is the classical density, and neither series orders the other. $\checkmark$
+1. **The two series are one object.** $\Gamma=S^{(4)}+S^{(6)}+\cdots$ and $\Gamma=S+\frac{1}{2\pi}\Gamma_{1}+\cdots$; the first term of each is the classical density, and neither series orders the other. $\checkmark$
 2. **The factor of four.** $\operatorname{tr}\mathbb 1=4$ in the scalar block; the matrix coefficient $0.0570\lambda_{1}^{2}$ is three times a doublet's $3\lambda^{2}/16\pi^{2}$ at equal coupling, and the three is not the four. $\checkmark$
 3. **The ceiling.** $\mathcal{C}_{\mathrm{scalar}}=9\lambda_{1}^{2}/16\pi^{2}$; with the fermion, $\bigl(9\lambda_{1}^{2}-\tfrac14y^{4}\bigr)/16\pi^{2}$; sign flips at $y=2.449\sqrt{\lambda_{1}}$. $\checkmark$
 4. **The anomaly's arithmetic.** $34/3\times0.730/78.957=0.1048$, and $0.1048/4=0.0262$ for the coefficient of $F^{2}$. $\checkmark$

@@ -12,7 +12,7 @@ This article carries the experiment into the biquaternion algebra $\mathbb{B} = 
 The findings are stated here in advance, so that the reader can hold them against the text.
 
 1. **The field coupling is a Hermitian element of $\mathbb{B}_{\Psi}$.** The magnetic Hamiltonian $\tilde H_\Psi = -\gamma B_z\,\tilde{S}_{\Psi,3}$ is an element of the Hermitian subspace, as are the force operator and the observable whose measurement the apparatus performs. The field does not couple to the material sector directly; it couples to the informational sector, and the material sector carries only the resulting centre-of-mass motion.
-2. **The two beams are the two idempotents of $\tilde{S}_{\Psi,3}$.** The spin part of the apparatus performs the spectral decomposition $\tilde{S}_{\Psi,3} =\frac{h}{4\pi}\tilde\Pi_{\mathrm{id},1}(\vec u_z) -\frac{h}{4\pi}\tilde\Pi_{\mathrm{id},2}(\vec u_z)$, and the two outgoing beams are the two idempotents, correlated with the two spatial directions of deflection. The force eigenvalues are the eigenvalues of $\tilde{S}_{\Psi,3}$, which is the algebraic content of space quantisation.
+2. **The two beams are the two idempotents of $\tilde{S}_{\Psi,3}$.** The spin part of the apparatus performs the spectral decomposition $\tilde{S}_{\Psi,3} =\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},1}(\vec u_z) -\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},2}(\vec u_z)$, and the two outgoing beams are the two idempotents, correlated with the two spatial directions of deflection. The force eigenvalues are the eigenvalues of $\tilde{S}_{\Psi,3}$, which is the algebraic content of space quantisation.
 3. **The beam intensities are the Born pair.** For an incident state $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$, the two intensities are $\langle\tilde\Pi_{\mathrm{id},1,2},\tilde{Ϛ}_{\Psi}\rangle_{*}/\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}=\mathrm{Sc}(\tilde\Pi_{\mathrm{id},1,2}\tilde{Ϛ}_{\Psi}^{*})/\mathrm{Sc}(\tilde{Ϛ}_{\Psi})=\tfrac12(1\pm r_3)$, the star being inert on $\mathbb{B}_{\Psi}$ and the scalar part of the product real and non-negative.
 4. **The measurement destroys the transverse coherence.** The Stern–Gerlach apparatus entangles the spin with the centre-of-mass coordinate; tracing the position out leaves the spin state with its off-diagonal (transverse) Bloch components erased, $\vec s_{\Psi} = (0,0,r_3)$. The coherence that survives is exactly the component along the field, and the lost components are the ones the apparatus cannot read.
 5. **A rotated apparatus gives the $\cos^2(\theta/2)$ law**, and the rotation that carries one analyser direction into another is a rotor in the real-quaternion subspace $\mathbb{B}_{H}$ acting by conjugation.
@@ -50,7 +50,7 @@ $$
 
 Strictly, a field of the form $\vec B = B(z)\vec u_z$ alone is not a static magnetic field: $\vec\nabla_\Phi\cdot\vec B = 0$ requires $\partial B_z/\partial r_z = -\partial B_x/\partial r_x - \partial B_y/\partial r_y$, so a longitudinal gradient must be accompanied by transverse components, which make the direction of the local field depend on position. Across the width of the beam in the Stern–Gerlach geometry those components are small, and the standard treatment retains $F_z = \gamma (dB/dz) S_z$ for the deflection; the same idealisation is made here.
 
-This is the standard result, and it is standard in a second sense: $S_z$ is an operator, so the force is an operator. Its eigenvalues are $\pm\frac{h}{4\pi}\gamma (dB/dz)$, and a beam with its spin in an eigenstate of $S_z$ is deflected by an amount proportional to that eigenvalue.
+This is the standard result, and it is standard in a second sense: $S_z$ is an operator, so the force is an operator. Its eigenvalues are $\pm\frac{1}{4\pi}\gamma (dB/dz)$, and a beam with its spin in an eigenstate of $S_z$ is deflected by an amount proportional to that eigenvalue.
 
 ### Deflection and the Two Beams
 
@@ -62,7 +62,7 @@ $$
 
 Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
 
-With $S_z = \pm\frac{h}{4\pi}$ the two displacements are
+With $S_z = \pm\frac{1}{4\pi}$ the two displacements are
 
 $$
 \delta z_\pm = \pm\frac{h\,\gamma\,B\,L^{2}}{8\pi \,m\,z\,v^{2}},
@@ -72,7 +72,7 @@ so the two beams are separated by $\frac{h\,\gamma\,B\,L^{2}}{4\pi \,m\,z\,v^{2}
 
 ### Two Remarks on the Classical Limit
 
-Two remarks on the classical limit clarify what is and is not quantum about the experiment. First, the force formula $F_z = \gamma (dB/dz) S_z$ is classical in form; only the spectrum of $S_z$ is quantum. Second, the separation of the two spots is proportional to $\frac{h}{2\pi}$, so the two beams coalesce in the formal limit $\varepsilon_{\mathrm{cls}}\to0$, when the quantum of action disappears. In the biquaternion framework this is the statement that the two idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u_z)$, whose difference produces the splitting, are constructed from the algebra's complex structure: the $\frac{h}{2\pi}$ enters only in the scale of the observable $\tilde{S}_{\Psi,3} =\frac{h}{4\pi} i \vec e_z$, and it is supplied to the framework from outside.
+Two remarks on the classical limit clarify what is and is not quantum about the experiment. First, the force formula $F_z = \gamma (dB/dz) S_z$ is classical in form; only the spectrum of $S_z$ is quantum. Second, the separation of the two spots is proportional to $\frac{1}{2\pi}$, so the two beams coalesce in the formal limit $\varepsilon_{\mathrm{cls}}\to0$, when the quantum of action disappears. In the biquaternion framework this is the statement that the two idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u_z)$, whose difference produces the splitting, are constructed from the algebra's complex structure: the $\frac{1}{2\pi}$ enters only in the scale of the observable $\tilde{S}_{\Psi,3} =\frac{1}{4\pi} i \vec e_z$, and it is supplied to the framework from outside.
 
 ## The Field Coupling in the Informational Sector
 
@@ -81,10 +81,10 @@ Two remarks on the classical limit clarify what is and is not quantum about the 
 In the biquaternion framework the spin operators are the Hermitian elements
 
 $$
-\tilde{S}_{\Psi,k} =\frac{h}{4\pi}\,i \vec e_{\imath} \in  \mathbb{B}_{\Psi}, \qquad k=1,2,3,
+\tilde{S}_{\Psi,k} =\frac{1}{4\pi}\,i \vec e_{\imath} \in  \mathbb{B}_{\Psi}, \qquad k=1,2,3,
 $$
 
-which under the isomorphism $e_t \mapsto I$, $\vec e_j \mapsto -i_{\mathrm{mat}}\sigma_j$ (where $i_{\mathrm{mat}}$ is the matrix imaginary, the image of the scalar imaginary $i$) map to $\frac{h}{4\pi}\sigma_{\imath}$. The Hamiltonian of the atom in the field $\vec B = B(z)\vec u_z$ is the Hermitian element
+which under the isomorphism $e_t \mapsto I$, $\vec e_j \mapsto -i_{\mathrm{mat}}\sigma_j$ (where $i_{\mathrm{mat}}$ is the matrix imaginary, the image of the scalar imaginary $i$) map to $\frac{1}{4\pi}\sigma_{\imath}$. The Hamiltonian of the atom in the field $\vec B = B(z)\vec u_z$ is the Hermitian element
 
 $$
 \tilde H_\Psi = -\gamma B(z)\,\tilde{S}_{\Psi,3} = -\frac{h\,\gamma\,B\,z}{4\pi}\,i \vec e_z \in  \mathbb{B}_{\Psi} .
@@ -110,10 +110,10 @@ Each of the two eigenspaces is one-dimensional (the two idempotents are rank one
 
 ## The Spectral Decomposition of $\tilde{S}_{\Psi,3}$
 
-The observable $\tilde{S}_{\Psi,3} =\frac{h}{4\pi}i \vec e_z$ has the spectral decomposition
+The observable $\tilde{S}_{\Psi,3} =\frac{1}{4\pi}i \vec e_z$ has the spectral decomposition
 
 $$
-\boxed{\;\tilde{S}_{\Psi,3} =\frac{h}{4\pi}\,\tilde\Pi_{\mathrm{id},1}(\vec u_z) -\frac{h}{4\pi}\,\tilde\Pi_{\mathrm{id},2}(\vec u_z),
+\boxed{\;\tilde{S}_{\Psi,3} =\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},1}(\vec u_z) -\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},2}(\vec u_z),
 \qquad
 \tilde\Pi_{\mathrm{id},1,2}(\vec u_z) = \tfrac12\left(e_t \pm  i \vec e_z\right)\;}.
 $$
@@ -121,13 +121,13 @@ $$
 The verification is a direct multiplication. Using $\vec e_z^2 = -e_t$,
 
 $$
-\tilde{S}_{\Psi,3}\,\tilde\Pi_{\mathrm{id},1}(\vec u_z) =\frac{h}{8\pi}\,i \vec e_z\left(e_t + i \vec e_z\right)
-=\frac{h}{8\pi}\left(i \vec e_z - \vec e_z^2\right)
-=\frac{h}{8\pi}\left(i \vec e_z + e_t\right)
-=\frac{h}{4\pi}\,\tilde\Pi_{\mathrm{id},1}(\vec u_z),
+\tilde{S}_{\Psi,3}\,\tilde\Pi_{\mathrm{id},1}(\vec u_z) =\frac{1}{8\pi}\,i \vec e_z\left(e_t + i \vec e_z\right)
+=\frac{1}{8\pi}\left(i \vec e_z - \vec e_z^2\right)
+=\frac{1}{8\pi}\left(i \vec e_z + e_t\right)
+=\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},1}(\vec u_z),
 $$
 
-and the same computation with $\vec e_z \to -\vec e_z$ gives $\tilde{S}_{\Psi,3}\tilde\Pi_{\mathrm{id},2} = -\frac{h}{4\pi}\tilde\Pi_{\mathrm{id},2}$. The idempotents are Hermitian, idempotent, and of trace one, as required of pure-state idempotents; their sum is $\tilde\Pi_{\mathrm{id},1} + \tilde\Pi_{\mathrm{id},2} = e_t$ and their product vanishes, so they are the two complementary outcomes of the measurement.
+and the same computation with $\vec e_z \to -\vec e_z$ gives $\tilde{S}_{\Psi,3}\tilde\Pi_{\mathrm{id},2} = -\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},2}$. The idempotents are Hermitian, idempotent, and of trace one, as required of pure-state idempotents; their sum is $\tilde\Pi_{\mathrm{id},1} + \tilde\Pi_{\mathrm{id},2} = e_t$ and their product vanishes, so they are the two complementary outcomes of the measurement.
 
 ### The General State and Its Resolution
 
@@ -212,10 +212,10 @@ $$
 \vec u = \sin\theta\, \vec e_x + \cos\theta\, \vec e_z .
 $$
 
-The observable measured by the rotated analyser is $\tilde{S}_{\Psi}(\vec u) = \sum_{\imath\in\{x,y,z\}}  \vec u_{\imath}\tilde{S}_{\Psi,k} =\frac{h}{4\pi} i\vec u$, whose eigenstates are the idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t \pm i\vec u)$:
+The observable measured by the rotated analyser is $\tilde{S}_{\Psi}(\vec u) = \sum_{\imath\in\{x,y,z\}}  \vec u_{\imath}\tilde{S}_{\Psi,k} =\frac{1}{4\pi} i\vec u$, whose eigenstates are the idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t \pm i\vec u)$:
 
 $$
-\tilde{S}_{\Psi}(\vec u)\,\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \pm\frac{h}{4\pi}\,\tilde\Pi_{\mathrm{id},1,2}(\vec u).
+\tilde{S}_{\Psi}(\vec u)\,\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \pm\frac{1}{4\pi}\,\tilde\Pi_{\mathrm{id},1,2}(\vec u).
 $$
 
 The rotation that carries the $z$-direction into $\vec u$ is the real-quaternion rotor
@@ -228,7 +228,7 @@ and it acts on the observables by conjugation. Direct multiplication gives
 
 $$
 \tilde u(\theta)\,\tilde{S}_{\Psi,3}\,\tilde u(\theta)^{*}
-=\frac{h}{4\pi}\,i\left(\sin\theta\, \vec e_x + \cos\theta\, \vec e_z\right)
+=\frac{1}{4\pi}\,i\left(\sin\theta\, \vec e_x + \cos\theta\, \vec e_z\right)
 = \tilde{S}_{\Psi}(\vec u),
 $$
 
@@ -284,7 +284,7 @@ so the last analyser finds "up" and "down" with equal probability: the intermedi
 - **Decoherence as a reduction over orthogonal labels.** The loss of the transverse Bloch components is the vanishing of the cross terms between two orthogonal spatial wavepackets. The algebra makes it visible that what is destroyed is exactly the coherence term $\tfrac12 i(r_1\vec e_x+r_2\vec e_y)$, and that the surviving component is the one along the field.
 - **The rotation of the apparatus is a rotor.** The analyser direction is the axis $\vec u$ of the idempotent, and the passage from one axis to another is conjugation by a unit real quaternion. The analyser's parameter space is the Bloch sphere, the same sphere on which the states live.
 
-**What the algebra does not provide.** The deflection formula contains the mass $m$, the beam speed $v$ and the field length $L$; these are properties of the centre-of-mass motion in the material sector and of the apparatus, not of the informational sector. The framework labels the material coordinate in which the deflection is measured but does not supply the deflection itself. Similarly, the scale $\frac{h}{2\pi}$ of the observable $\tilde{S}_{\Psi,3}$ is supplied to the framework from outside; the algebra fixes the form of the observable but not the value of the quantum of action. The Stern–Gerlach experiment, like the rest of non-relativistic quantum physics in this series, is a transcription into the algebra and not a new prediction.
+**What the algebra does not provide.** The deflection formula contains the mass $m$, the beam speed $v$ and the field length $L$; these are properties of the centre-of-mass motion in the material sector and of the apparatus, not of the informational sector. The framework labels the material coordinate in which the deflection is measured but does not supply the deflection itself. Similarly, the scale $\frac{1}{2\pi}$ of the observable $\tilde{S}_{\Psi,3}$ is supplied to the framework from outside; the algebra fixes the form of the observable but not the value of the quantum of action. The Stern–Gerlach experiment, like the rest of non-relativistic quantum physics in this series, is a transcription into the algebra and not a new prediction.
 
 ## Open Questions
 
@@ -300,10 +300,10 @@ so the last analyser finds "up" and "down" with equal probability: the intermedi
 
 ## Summary
 
-The Stern–Gerlach experiment passes a beam of spin-1/2 atoms through an inhomogeneous magnetic field and finds it split into two. In the biquaternion framework the magnetic coupling is the Hermitian element $\tilde H_\Psi = -\gamma B(z)\tilde{S}_{\Psi,3} \in \mathbb{B}_{\Psi}$, with $\tilde{S}_{\Psi,3} =\frac{h}{4\pi}i\vec e_z$; the force is $\tilde{F}_3 = \gamma (dB/dz)\tilde{S}_{\Psi,3}$; and the two beams are the two idempotents in the spectral decomposition
+The Stern–Gerlach experiment passes a beam of spin-1/2 atoms through an inhomogeneous magnetic field and finds it split into two. In the biquaternion framework the magnetic coupling is the Hermitian element $\tilde H_\Psi = -\gamma B(z)\tilde{S}_{\Psi,3} \in \mathbb{B}_{\Psi}$, with $\tilde{S}_{\Psi,3} =\frac{1}{4\pi}i\vec e_z$; the force is $\tilde{F}_3 = \gamma (dB/dz)\tilde{S}_{\Psi,3}$; and the two beams are the two idempotents in the spectral decomposition
 
 $$
-\tilde{S}_{\Psi,3} =\frac{h}{4\pi}\tilde\Pi_{\mathrm{id},1}(\vec u_z) -\frac{h}{4\pi}\tilde\Pi_{\mathrm{id},2}(\vec u_z),
+\tilde{S}_{\Psi,3} =\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},1}(\vec u_z) -\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},2}(\vec u_z),
 \qquad
 \tilde\Pi_{\mathrm{id},1,2}(\vec u_z) = \tfrac12\left(e_t \pm  i\vec e_z\right).
 $$
@@ -312,7 +312,7 @@ The deflection of each beam is the corresponding eigenvalue, $\pm\frac{h\,\gamma
 
 The apparatus entangles the spin with the centre-of-mass coordinate, which lives in the material sector. When the position factor is reduced over, the orthogonal spatial wavepackets erase the cross terms and the reduced spin state is $\tfrac12(e_t + ir_3\vec e_z)$: the transverse Bloch components are lost, and only the component along the field survives. The coherence that is destroyed is the term $\tfrac12 i(r_1\vec e_x + r_2\vec e_y)$; the biquaternion form of the measurement shows this without an additional decoherence postulate.
 
-A rotated analyser measures $\tilde{S}_{\Psi}(\vec u) =\frac{h}{4\pi}i\vec u$ for $\vec u = \sin\theta\,\vec e_x + \cos\theta\,\vec e_z$, and the rotation from the $z$-axis to $\vec u$ is the real-quaternion rotor $\tilde u(\theta) = \exp(\theta \vec e_y/2)$ acting by conjugation, $\tilde u\tilde{S}_{\Psi,3}\tilde u^{*} = \tilde{S}_{\Psi}(\vec u)$. The single-beam probability is $\cos^2(\theta/2)$, and the intermediate measurement in the $z$–$x$–$z$ sequence destroys the coherence and reduces the joint probability to $1/4$, whereas a rotation without an intermediate measurement leaves it at $1$. The experiment is a physical realisation of the two primitive operations of the algebraic formalism: projective measurement onto an idempotent, and reversible evolution by a rotor.
+A rotated analyser measures $\tilde{S}_{\Psi}(\vec u) =\frac{1}{4\pi}i\vec u$ for $\vec u = \sin\theta\,\vec e_x + \cos\theta\,\vec e_z$, and the rotation from the $z$-axis to $\vec u$ is the real-quaternion rotor $\tilde u(\theta) = \exp(\theta \vec e_y/2)$ acting by conjugation, $\tilde u\tilde{S}_{\Psi,3}\tilde u^{*} = \tilde{S}_{\Psi}(\vec u)$. The single-beam probability is $\cos^2(\theta/2)$, and the intermediate measurement in the $z$–$x$–$z$ sequence destroys the coherence and reduces the joint probability to $1/4$, whereas a rotation without an intermediate measurement leaves it at $1$. The experiment is a physical realisation of the two primitive operations of the algebraic formalism: projective measurement onto an idempotent, and reversible evolution by a rotor.
 
 ## Summary of Notation
 
@@ -324,7 +324,7 @@ A rotated analyser measures $\tilde{S}_{\Psi}(\vec u) =\frac{h}{4\pi}i\vec u$ fo
 | $\mathbb{B}_{\Psi}$ | Hermitian (informational) subspace: observables, states, Hamiltonians |
 | $\mathbb{B}_{\Phi}$ | Anti-Hermitian (material) subspace: the centre-of-mass coordinate |
 | $\mathbb{B}_{H}$ | Real-quaternion subspace; home of the rotation rotors |
-| $\tilde{S}_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$ | Spin observable along $\vec e_{\imath}$ |
+| $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$ | Spin observable along $\vec e_{\imath}$ |
 | $\tilde H_\Psi = -\gamma B(z)\tilde{S}_{\Psi,3}$ | Magnetic Hamiltonian in the field $\vec B = B\vec u_z$ |
 | $\tilde{F}_3 = \gamma (dB/dz)\tilde{S}_{\Psi,3}$ | Stern–Gerlach force operator |
 | $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t \pm i\vec u)$ | Pure-state idempotent |

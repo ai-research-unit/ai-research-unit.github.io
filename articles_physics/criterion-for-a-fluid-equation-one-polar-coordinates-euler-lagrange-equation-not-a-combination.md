@@ -382,7 +382,7 @@ The primordial rung is the strong case because it is the same decomposition at $
 | --- | --- |
 | $\tilde\Xi$ | the field element of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, one per event — the object at the eight rungs |
 | $\varrho$ | the amplitude, $\varrho>0$ real; the density's square root at the scalar rungs |
-| $\theta_{\mathrm{pha}}$ | the phase, a central imaginary coordinate; the action is $\frac{h}{2\pi}\theta_{\mathrm{pha}}$ |
+| $\theta_{\mathrm{pha}}$ | the phase, a central imaginary coordinate; the action is $\frac{1}{2\pi}\theta_{\mathrm{pha}}$ |
 | $\tilde U_{\Psi,\mathrm b}$ | the boost, Hermitian positive; the four-velocity is $ic\tilde U_{\Psi,\mathrm b}^{-2}$ |
 | $\tilde u_{\mathrm r}$ | the rotor, real unitary; the spin direction |
 | $\mathcal A_{\imath}$ | $\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$, the logarithmic derivative, of four algebraic types |
@@ -393,7 +393,7 @@ The primordial rung is the strong case because it is the same decomposition at $
 | $\Omega_{\imath}$ | $U^{\dagger}D_{\imath}U$, the covariant frame derivative; the fluid's velocity at the primordial rung |
 | $\Xi$ | the $4\times4$ Hermitian scalar of the primordial rung — a different object from $\tilde\Xi$, and the tilde is the whole of the distinction |
 | $P$ | $\mathrm{diag}(\rho_{1},\dots,\rho_{4})$, the eigenvalues of $\Xi$; the four densities |
-| $Q_{\mathrm{qnt}}$ | the quantum potential, $-\frac{h^{2}}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$; the corpus writes the action quantum as $\frac{h}{2\pi}$ and never by a letter of its own, so $h^{2}/4\pi^{2}=(h/2\pi)^{2}$ is the action quantum squared and the $4\pi^{2}$ is not a stray factor |
+| $Q_{\mathrm{qnt}}$ | the quantum potential, $-\frac{1}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$; the corpus writes the action quantum as $\frac{1}{2\pi}$ and never by a letter of its own, so $h^{2}/4\pi^{2}=(\frac{1}{2\pi})^{2}$ is the action quantum squared and the $4\pi^{2}$ is not a stray factor |
 | $D_{\imath}$ | $\partial_{\imath}-ig_{4}A_{\imath}$, the covariant derivative; $F$ its curvature |
 | slot | one of the six places a fluid equation can fill: density, continuity, velocity, vorticity, acceleration, state |
 

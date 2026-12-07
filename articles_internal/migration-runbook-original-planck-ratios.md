@@ -42,6 +42,15 @@ is unchanged**: the sweep does not count $c$, so a velocity corner can leave a p
 nothing in the report moves. The instrument for this queue is the `grep` in that section, and it now returns sixty-three
 tokens, each named with its reason.
 
+**Measured after the value pass, 2026-12-06.** One hundred and forty-six files, six hundred and seventy-four lines, six
+hundred and sixty-seven sites of the constant: $\hbar$ 2 339 → **1 828**, $h$ 559 → **403**. Failing files 604 → **463**
+(physics 554 → 418, internal 50 → 45), failing pairs 307 → **221**, and the class split moves in one place only — **the
+constant-only class 172 → 84 pairs**, 274 → 135 files, its occurrences 1 618 → **971**, while A stays at 57 and B at 96.
+That is the check that the pass stayed inside C, which the $\varepsilon_{\mathrm{cls}}$ pass could not make. One hundred
+and forty-one files that failed on the constant and on nothing else now pass. Nothing in class A or B moved, and the
+sentence count moved by nothing: a page that spends its $\hbar$ usually still prints a number of Planck units somewhere
+else, and the two of the probe that do not take no sentence.
+
 **Remeasured before the $\varepsilon_{\mathrm{cls}}$ pass** — at that point the table read 315 failing / 729 clean pairs and 625 failing files, not 320 / 724 / 632. No pair was edited between the two counts: the five pairs committed in the previous session had already moved the failing set and the table was not re-derived after them. The three pairs this session's $c$-pass touches (`the-darwin-lagrangian…`, `forty-six-of-sixty-two…`, `the-non-relativistic-limit…`) were **already sweep-clean** and sit inside the 729 — they are §*F*'s case exactly, because neither instrument reads a $c$.
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
@@ -1179,6 +1188,13 @@ only, its $c$-pass still open, so the instrument calls it clean and the count do
 | clean internal | — | 87 | — | — |
 | **total** | **1044** | **2225** | **5050** | **3010** |
 
+**The table is the baseline taken after the one hundred committed pairs; the running count is §*Status*.** Three passes
+have moved it since: the $\varepsilon_{\mathrm{cls}}$ rewriting, the velocity quotient, and the value of the action
+constant. 308 failing pairs read **226** today, 606 failing files (604 at this session's first count) read **470**, and
+the constant-only class reads **84 pairs, 135 files, 971 occurrences** (§*C*). The rows are left as they were measured so
+that each session's delta stays checkable against the paragraph that records it. The internal rows move with the same
+passes: 50 failing internal files read **45**, eleven of them still spending the constant and nothing else.
+
 **Where the queue stands after the twenty-first session.** Class A is 46 pairs and 2 408 units, unchanged: the two pairs
 edited in the session were a B and a clean one. Its head is the 41+ band, which begins at
 `the-landau-pole-triviality-and-vacuum-stability` (173) and `hadron-structure-from-qcd-the-bound-state-problem` (115);
@@ -1251,19 +1267,50 @@ the first number of Planck units, which the rewrite can move; placing it first m
 36 / 26 / 12 over 1, 2–5, 6–15, 16–40, 41+ units. Fifteen single-unit pairs are the cheapest entry into this class,
 and they are the queue's next visible step after class A.
 
-### C. Physics, $\hbar$ only — 152 pairs, 1 538 occurrences
+### C. Physics, the action constant only — 84 pairs after the value pass
 
-**Nothing is undecided here.** The convention is in §*The Five Replacements*: $h=1$, so $\hbar=1/2\pi$ printed and never
-$1$; $2\pi\hbar\to1$; $\hbar c\to1/(2\pi)$; $\hbar/2\to1/(4\pi)$. What remains is that it has not been applied to a
-single page.
+**The convention is in §*The Five Replacements*, and it is now applied wherever the substitution is the whole job.**
+The constant is a *number* here, so every site is one of six turns:
 
-**Probe once before any bulk pass**: `similitudes-between-the-poisson-bracket-and-the-quantum-commutator`, 103
-occurrences, the largest in the corpus and the one page where all four cases appear together — a commutator carrying
-$\hbar$, a $2\pi\hbar$ that must fold, an $\hbar/2$, and an $\hbar c$.
+| printed before | printed after | where it sits |
+|---|---|---|
+| `\frac{h}{2\pi}`, `h/2\pi`, `\hbar` | `\frac{1}{2\pi}` | the constant in a product |
+| `\frac{h}{4\pi}`, `\hbar/2` | `\frac{1}{4\pi}` | the spin of a two-state system |
+| `\frac{i\,h}{4\pi}`, `\frac{ih}{4\pi}` | `\frac{i}{4\pi}` | the Moyal coefficient |
+| `\frac{h^{2}}{4\pi^{2}}`, `\hbar^{2}` | `\frac{1}{4\pi^{2}}` | the second-order residual |
+| `\frac{h/(2\pi)}{S}` | `\frac{1}{2\pi S}` | $\varepsilon_{\mathrm{cls}}$ |
+| `1/(i\,\frac{h}{2\pi})` | `\frac{2\pi}{i}` | the normalisation of the commutator |
 
-**The trap, and the only one**: this is not search-and-replace. $[x,p]=i\hbar$ becomes $[x,p]=i/(2\pi)$; $2\pi\hbar$
-becomes $1$, and the $2\pi$ must not survive as $2\pi\cdot1/(2\pi)$. A blind substitution leaves a display that is
-arithmetically right and unreadable.
+**One turn stays unfolded.** $n\,\frac{1}{2\pi}$ is a coefficient times the printed value, not the product
+$2\pi\cdot1/(2\pi)$, and it is left as it stands. What must not survive is $1/(2\pi)$ *inside a denominator*: a
+fraction over a fraction is the unreadable turn, and the page that needs it folded is held rather than patched.
+
+**A pair is written only if both files pass four tests on the result**: no action form left (`\hbar`, `\frac{h}{4\pi}`,
+`h/2\pi`), no unfolded turn, no brace imbalance, no new odd-`$` line. The tests run on the rewritten text and not on the
+rules, so a form the rules did not anticipate stops the pair instead of half-converting it. Seventy-four slugs were held
+at that gate, not patched: **26** with the constant in a denominator that carries other symbols
+(`\frac{h}{4\pi c M}`, `\frac{h}{2\pi k_B T}`), **32** in a compound denominator (`\frac{i\,e\,\Xi}{2\,\frac{h}{2\pi}}`,
+`\frac{h}{2\pi m}`), **15** needing a fold the rules do not make, and **one page**
+(`the-chain-after-the-action-from-the-integral`) whose claim is that $e^{iS/\hbar}$ and $e^{2\pi iS/h}$ are *one* symbol
+written twice — a substitution would quietly make the page's own comparison a tautology. That page is the class's
+authority case: the constant is not always a number to be spent, sometimes it is the thing being named.
+
+**The probe did what it was for.** `similitudes-between-the-poisson-bracket-and-the-quantum-commutator` (103
+occurrences, all four cases) took the substitution everywhere but two places, and both needed words. The paragraph
+headed **Dimensions** says the commutator has dimension $[f][g]$ and the bracket $[f][g]/(\text{action})$, and that
+dividing by $\hbar$ supplies the missing inverse action; with the action a number that sentence is not true, and it is
+rewritten as *the two sides differ by the factor $1/(2\pi)$ and by nothing else*. The clause "because $\hbar$ is
+dimensionful and is not small or large in itself" becomes "a fixed number, neither small nor large in itself". The
+page prints no number of Planck units after the pass, so it takes **no sentence**: the sweep reports `sentence: absent`
+and passes, and the rule that a page with no dimensional quantity takes no sentence is what decides it.
+
+**What is left: 84 pairs, 135 files, 971 sites.** Twenty-eight pairs are plain and go through the same rules untouched
+by a second run. Fifty-six are held for reading: 32 in a compound denominator, 29 with the constant over other symbols
+(`\frac{h}{2\pi m}\nabla S`, the fluid guidance equation), 2 needing a fold. These are files that fail on the constant
+and on nothing else, so they include the one-sided pair — a full version still failing beside a mirror already clean —
+and that is the shape most of them are in: 51 fail on both sides, 33 on one.
+**Order:** the plain 28, then the compound denominators, then the power-counting pages last — $\hbar^{L}$ there counts
+loops and is not a value at all, so the page's claim, not the arithmetic, decides what it prints.
 
 ### D. The internal articles — 50 failing files, no pairs, never counted before
 
@@ -1387,6 +1434,12 @@ The sweep counts shapes. §*The Shapes a Unit Takes* lists nine, and the last th
 than measured ("in seconds"), the bare magnitude that takes its unit from the antecedent ("divergence at $17$"), and the
 chain whose rounding the page owns. A file is done when the sweep prints nine zeros **and** the read against
 §*What Is Left Alone*, §*Check* and §*Done Means* passes. The zeros are necessary and never sufficient.
+
+**And the sweep cannot see damage that is not a shape.** One page of the class carried, in the middle of a sentence, a span that
+should read `\frac{h}{2\pi}` but whose `\f` had been replaced by a form feed — left by an earlier automated pass. No shape matches it, no
+brace is unbalanced, no `$` is odd: it was found by the KaTeX span check and by nothing else, and it is the one case in
+the corpus (`grep -rlP '\x0c'` returns that file and three committed archives). A display is checked by being rendered,
+not by being counted.
 
 **And the sweep cannot see a dimensionful number whose unit is not written.** A logarithm's argument is the standing
 example: `\ln(91.2/0.087)` is two energies with no token and no shape. The check that finds it is a **value scan** — the

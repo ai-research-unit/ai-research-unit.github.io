@@ -158,7 +158,7 @@ the later articles refer to this one.
 
 ## The Action's Dimensions
 
-**The assignments.** With $\hbar=c=1$ and the corpus's unit metric, $[r]=-1$, $[A]=1$, $[\xi]=\tfrac32$, and
+**The assignments.** With $\frac{1}{2\pi}=c=1$ and the corpus's unit metric, $[r]=-1$, $[A]=1$, $[\xi]=\tfrac32$, and
 $[g_{4}]=0$: the connection is a vector potential and the fermion is a spinor of dimension three halves.
 
 **The consequence.** Every term of the two rows has dimension four, and the only dimensionful quantities in the

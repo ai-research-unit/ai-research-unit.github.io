@@ -52,9 +52,9 @@ massive mode at $4\mu_{s}$ is a tree mass and owes nothing to the loop. What the
 whose value is a logarithm: the running, the potential's curvature in $\ln\phi$, and the anomaly. A reader who
 expects the classical corner to simplify the spectrum has misread which quantities are quantum here.
 
-**The parameter is not in the action.** $h/2\pi$ is not a coupling of the density and occurs in no coefficient. That
+**The parameter is not in the action.** $\frac{1}{2\pi}$ is not a coupling of the density and occurs in no coefficient. That
 is the occurrence test's verdict, and it is why the corner's formulas are untouched: nothing in the action carries
-an $\hbar$, so setting it to zero cannot move a coefficient. The corner acts on the class of diagrams admitted and
+an $\frac{1}{2\pi}$, so setting it to zero cannot move a coefficient. The corner acts on the class of diagrams admitted and
 not on the ledger. This is the one corner of the case's nine whose number the deletion cannot reach and whose
 formula the classical limit cannot reach either.
 
@@ -172,7 +172,7 @@ where the loop has already chosen an amplitude.
 
 **One corner out of nine.** The case has nine corners, and eight of them are ratios of two of the theory's own
 quantities: an energy to a scale, a mass to a temperature, one mass to another. The classical corner's parameter is
-$h/2\pi$ itself, and the corner does not make it small: it sets it to zero and removes a class of diagrams.
+$\frac{1}{2\pi}$ itself, and the corner does not make it small: it sets it to zero and removes a class of diagrams.
 
 | corner | its parameter | what happens to the parameter here |
 |---|---|---|

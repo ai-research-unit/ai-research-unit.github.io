@@ -6,7 +6,7 @@
 **Claim.** The eikonal corner supplies exactly one of the closure's three independent data — the frequency, hence the chemical potential, computed and on shell — and cannot supply the other two, because a phase carries one frequency and no occupation; its transport equation is a number current and not the entropy current.
 
 $$
-\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_{\mu}\ \text{(supplied)},\qquad \partial\!\cdot\!\bigl(A^2\partial S\bigr)=0\ \text{is the number current, not }\nabla\!\cdot\!s\ \text{(not supplied)}.
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu}\ \text{(supplied)},\qquad \partial\!\cdot\!\bigl(A^2\partial S\bigr)=0\ \text{is the number current, not }\nabla\!\cdot\!s\ \text{(not supplied)}.
 $$
 
 A reader who identifies the transport with the entropy current has read a conservation law as a closure.
@@ -28,7 +28,7 @@ Above $M_{\mathrm{VR}}$ that regime exists for a stated reason: the equation of 
 ### 2. The chemical potential, and the half it does not supply
 
 $$
-\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_{\mu},\qquad \omega_{\mu}=\partial_{t'}S,
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu},\qquad \omega_{\mu}=\partial_{t'}S,
 $$
 
 with $\omega_{\mu}$ the mode's frequency, so a state with one frequency has one chemical potential and no entropy — the $n\to0$ limit of a Bose gas. The corner therefore supplies the $T\to0$, $n\to0$ edge of the closure exactly and supplies nothing at finite occupation.
@@ -37,7 +37,7 @@ What it cannot supply is the distribution: the transport equation conserves the 
 
 ### 3. Their solutions
 
-A plane wave in vacuum: $S=k\!\cdot\!x$ with $A$ constant, so $\mu=\frac{h}{2\pi}\omega$, $\sigma=0$ and $\varepsilon=0$ — every relation of the closure holds trivially and none is tested. A slowly varying amplitude: with $A=A(x)$ and $\varepsilon\ll1$ the phase is unchanged to first order and the current is conserved to $O(\varepsilon^2)$, but the state is still a single mode, so the entropy is still zero and the thermodynamics is the degenerate one.
+A plane wave in vacuum: $S=k\!\cdot\!x$ with $A$ constant, so $\mu=\frac{1}{2\pi}\omega$, $\sigma=0$ and $\varepsilon=0$ — every relation of the closure holds trivially and none is tested. A slowly varying amplitude: with $A=A(x)$ and $\varepsilon\ll1$ the phase is unchanged to first order and the current is conserved to $O(\varepsilon^2)$, but the state is still a single mode, so the entropy is still zero and the thermodynamics is the degenerate one.
 
 A narrow distribution: if the state is a spread of modes of width $\Delta\omega/\omega\sim\varepsilon$ — the widest the corner can resolve — then the phase is smeared by $\varepsilon$, and the thermal correction and the eikonal error are the same order. That is the corner's one quantitative thermal statement, and it is a statement about the approximation rather than about the world.
 
@@ -48,7 +48,7 @@ Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, one fast phase,
 ## Five-Sentence Summary
 
 1. Mechanical adiabaticity (slow amplitude against fast phase) and thermodynamic adiabaticity ($T\,\mathrm{d}\sigma=0$) coincide only at small Knudsen number, which the corner can state but not evaluate without the loop's relaxation time.
-2. The chemical potential is exact, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_{\mu}$, and corresponds to the $T\to0$, $n\to0$ limit of a Bose gas.
+2. The chemical potential is exact, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu}$, and corresponds to the $T\to0$, $n\to0$ limit of a Bose gas.
 3. The transport equation conserves a number current rather than the entropy current, which is a functional of the occupation.
 4. The two currents agree only in the degenerate single-mode limit, so the closure's determinacy test fails by one whole function.
 5. A distribution of the corner's own resolvable width smears the phase by the same order as the eikonal error, which is the corner's one quantitative thermal statement and is about the approximation.

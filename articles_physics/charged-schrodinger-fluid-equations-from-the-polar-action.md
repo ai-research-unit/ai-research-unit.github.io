@@ -40,7 +40,7 @@ The two settings. In the **constant setting** the connection's coefficients are 
 The action. The polar companion's functional is
 
 $$
-S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i h}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)
+S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)
 -\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\bigl(D_{\imath}\tilde\Xi\bigr)^{*}\bigl(D_{\imath}\tilde\Xi\bigr)
 +ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi^{*}\tilde\Xi\Bigr],
 $$
@@ -63,7 +63,7 @@ $$
 V_{\mathrm{gco}}=(h_t-ϙ\omicron_{\mathrm{pot}})\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,\bigl((\vec h_\Psi-q\vec A)\cdot\vec u_{\mathrm b}\bigr),
 $$
 
-and every other term of the Lagrangian is the free one letter for letter. The phase coefficient $-\frac{h}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ is untouched, the cross term $\frac{h}{4\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}(\vec\Omega\cdot\vec u_{\mathrm b})$ is untouched, and the four vanishing momenta stay vanishing.
+and every other term of the Lagrangian is the free one letter for letter. The phase coefficient $-\frac{1}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ is untouched, the cross term $\frac{1}{4\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}(\vec\Omega\cdot\vec u_{\mathrm b})$ is untouched, and the four vanishing momenta stay vanishing.
 
 ## The Variation: The Phase Equation Is the Covariant Continuity
 
@@ -99,7 +99,7 @@ Varying $\varrho$ gives the covariant Hamilton–Jacobi equation, and the articl
 $$
 \mathcal E+\frac{\vec\pi^{2}}{2m}+V+Q=0,
 \qquad
-Q=-\frac{h^{2}}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho},
+Q=-\frac{1}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho},
 $$
 
 with $\mathcal E$ and $\vec\pi$ the mechanical energy and momentum and $V$ the potential. $Q$ is Madelung's, letter for letter.
@@ -184,7 +184,7 @@ $$
 
 A fifth direction appears, and it is the phase. The local transformation translates $\theta_{\mathrm{pha}}$ and leaves the other seven parameters alone, so the coupled chart has a direction along which field and connection together are unchanged. The free chart has no such direction: all eight parameters are physical.
 
-The two statements are one. The momentum conjugate to the redundant direction is $-\frac{h}{2\pi}\rho_{\mathrm{chg}}$, and the charge is the source the connection's own equation needs. So the redundant direction of the chart is the charge, and the Noether current of the phase shift is the current that sources the field. The action route displays this in one line; the equation route needs the equation and its conjugate.
+The two statements are one. The momentum conjugate to the redundant direction is $-\frac{1}{2\pi}\rho_{\mathrm{chg}}$, and the charge is the source the connection's own equation needs. So the redundant direction of the chart is the charge, and the Noether current of the phase shift is the current that sources the field. The action route displays this in one line; the equation route needs the equation and its conjugate.
 
 **The count, honestly.** The free system has four constraints and no redundancy. The coupled system has four constraints and one redundancy. The difference is one, and it is the phase, and the phase is where the connection sits.
 

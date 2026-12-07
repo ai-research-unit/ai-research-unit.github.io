@@ -48,7 +48,7 @@ is the same number in the parent and the case because of where it comes from, no
 
 ### 6. Corner 1's split
 
-The parameter $h/2\pi$ holds no mass; the endpoint does. The classical limit "keeps the sixteen tree masses, fifteen at
+The parameter $\frac{1}{2\pi}$ holds no mass; the endpoint does. The classical limit "keeps the sixteen tree masses, fifteen at
 $\mu_{\Xi}$ and the trace at $\mu_{\Xi}+4\mu_{s}$", which becomes fifteen at $0$ and one at $4\mu_{s}$. What stands: the
 bar $\alpha_{4}/\pi=1.85\%$, because $b_{0}=34/3$ counts representations, and the scalar coefficient
 $0.0570\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$. What moves is the inventory. A reader who checks only the parameter

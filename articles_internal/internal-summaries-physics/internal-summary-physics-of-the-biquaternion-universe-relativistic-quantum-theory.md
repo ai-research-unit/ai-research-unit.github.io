@@ -12,7 +12,7 @@
 
 | Subsection | Settles |
 |---|---|
-| Generalities | the category as a particular case of the SMEFT Lagrangian selected by content and not by truncation, the four quadrants of $(\hbar,v/c)$, and the content drawn from the projection and the free layer; then states, observables, spin, the three wavenumbers, the d'Alembertian, the action, the path integral, the measurement problem, helicity |
+| Generalities | the category as a particular case of the SMEFT Lagrangian selected by content and not by truncation, the four quadrants of $(\frac{1}{2\pi},v/c)$, and the content drawn from the projection and the free layer; then states, observables, spin, the three wavenumbers, the d'Alembertian, the action, the path integral, the measurement problem, helicity |
 | Spin 0 | the Klein–Gordon equation, its polar form, its variational and path-integral forms, the coupled case, the first-order root, the propagator |
 | Spin 1/2 | the Dirac equation, its polar form, the Gordon decomposition, minimal coupling, the antilinear structure, Foldy–Wouthuysen, Zitterbewegung, hydrogen, scattering |
 | Spin 1 | the Proca equation, the third polarisation, the ceiling at spin one, Rarita–Schwinger |
@@ -47,22 +47,22 @@ The Hermitian pairing is positive; the quaternionic norm is indefinite. The stat
 **The spin and the possible values.** The spin operator is the adjoint action of the vector part, and the eigenvalue equation gives the half-integers and the integers:
 
 $$
-\tilde S_\Psi^{2}=\frac{h^{2}}{4\pi^{2}}s(s+1)e_t,\qquad \langle\vec S\rangle=\frac{h}{2\pi}\,s\,\vec u,\qquad \langle\vec S^{2}\rangle=\frac{h^{2}}{4\pi^{2}}s(s+1),
+\tilde S_\Psi^{2}=\frac{1}{4\pi^{2}}s(s+1)e_t,\qquad \langle\vec S\rangle=\frac{1}{2\pi}\,s\,\vec u,\qquad \langle\vec S^{2}\rangle=\frac{1}{4\pi^{2}}s(s+1),
 $$
 
 $$
-\tilde S_{\Psi}^{2}=\tfrac34\frac{h^{2}}{4\pi^{2}}e_t\quad\text{on the spin-}\tfrac12\text{ carrier},\qquad
-\tilde S_{\Psi,\mathrm{adj}}^{2}=2\frac{h^{2}}{4\pi^{2}}\operatorname{id}_V\quad\text{on the adjoint (spin-1) carrier}.
+\tilde S_{\Psi}^{2}=\tfrac34\frac{1}{4\pi^{2}}e_t\quad\text{on the spin-}\tfrac12\text{ carrier},\qquad
+\tilde S_{\Psi,\mathrm{adj}}^{2}=2\frac{1}{4\pi^{2}}\operatorname{id}_V\quad\text{on the adjoint (spin-1) carrier}.
 $$
 
-**The non-trivial claim.** The possible spins are determined and not assumed: the spin-$\tfrac12$ carrier is the idempotent-and-nilpotent module, whose two states are $\tfrac{h}{4\pi}$ and $-\tfrac{h}{4\pi}$; the spin-1 carrier is the adjoint action on $\mathbb{B}_V$, and its three states are $\pm \frac{h}{2\pi}$ and $0$. No other finite carrier occurs.
+**The non-trivial claim.** The possible spins are determined and not assumed: the spin-$\tfrac12$ carrier is the idempotent-and-nilpotent module, whose two states are $\tfrac{h}{4\pi}$ and $-\tfrac{h}{4\pi}$; the spin-1 carrier is the adjoint action on $\mathbb{B}_V$, and its three states are $\pm \frac{1}{2\pi}$ and $0$. No other finite carrier occurs.
 
 $$
-\tilde S_{\Psi,3}\tilde\Pi_{\mathrm{id},+}=\frac{h}{4\pi}\tilde\Pi_{\mathrm{id},+},\qquad \tilde S_{\Psi,3}\vec\Pi_{\mathrm{nil},-+}=-\frac{h}{4\pi}\vec\Pi_{\mathrm{nil},-+},
+\tilde S_{\Psi,3}\tilde\Pi_{\mathrm{id},+}=\frac{1}{4\pi}\tilde\Pi_{\mathrm{id},+},\qquad \tilde S_{\Psi,3}\vec\Pi_{\mathrm{nil},-+}=-\frac{1}{4\pi}\vec\Pi_{\mathrm{nil},-+},
 $$
 
 $$
-\tilde S_{\Psi,\mathrm{adj},3}\varepsilon_\pm=\pm \frac{h}{2\pi}\,\varepsilon_\pm,\qquad \tilde S_{\Psi,\mathrm{adj},3}\varepsilon_0=0 .
+\tilde S_{\Psi,\mathrm{adj},3}\varepsilon_\pm=\pm \frac{1}{2\pi}\,\varepsilon_\pm,\qquad \tilde S_{\Psi,\mathrm{adj},3}\varepsilon_0=0 .
 $$
 
 **The three wavenumbers.** One four-momentum, divided by $h$, gives three numbers:
@@ -140,7 +140,7 @@ which is the polar decomposition read as the split between the *strength* of the
 
 $$
 \lambda=\vec u_p\!\cdot\!\vec S,\qquad \vec u_p=\frac{\vec p}{|\vec p|},\qquad
-\lambda=\frac{h}{4\pi}i\vec u_p\in\mathbb{B}_{\Psi},\qquad \lambda=\frac{i h}{4\pi}\mathrm{ad}_{\vec u_p},
+\lambda=\frac{1}{4\pi}i\vec u_p\in\mathbb{B}_{\Psi},\qquad \lambda=\frac{i}{4\pi}\mathrm{ad}_{\vec u_p},
 $$
 
 $$
@@ -284,12 +284,12 @@ $$
 \boxed{\;\vec r(r'_t)=\vec r(0)+\frac{c^{2}\vec p}{H}r'_t-\frac{i h c}{4\pi H}\bigl(e^{2i\theta_{\mathrm{evo}}}-1\bigr)\vec A\;}
 $$
 
-with $\theta_{\mathrm{evo}}=\mathrm{Sc}(\tilde H_\Psi)\frac{2\pi \,r'_t}{h\,c}$ and $\vec A=\vec\alpha(0)-c\vec p/H$. Because $\{\alpha_k,H\}=2cp_k\,\mathrm{id}$, the velocity splits exactly into a drift and a trembling term, and the trembling frequency is $\frac{2\pi 2E}{h}$. The non-trivial point is that the frequency is twice the energy over $\frac{h}{2\pi}$: the interference is between the two branches.
+with $\theta_{\mathrm{evo}}=\mathrm{Sc}(\tilde H_\Psi)4\pi^{2} \,r'_t$ and $\vec A=\vec\alpha(0)-c\vec p/H$. Because $\{\alpha_k,H\}=2cp_k\,\mathrm{id}$, the velocity splits exactly into a drift and a trembling term, and the trembling frequency is $\frac{2\pi 2E}{h}$. The non-trivial point is that the frequency is twice the energy over $\frac{1}{2\pi}$: the interference is between the two branches.
 
 **The hydrogen atom.** The Dirac equation with the Coulomb potential $V(r)=-\kappa/r$, $\kappa=\mathfrak{Z}e^{2}/(4\pi\epsilon_0)$, gives the exact fine structure. The spin–orbit coupling is written with the spin generator
 
 $$
-\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_k,
+\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_k,
 $$
 
 and the $\vec\pi$-expansion carries the relativistic kinetic correction, the Darwin term and the spin–orbit term in one bracket. The energy levels are the Dirac levels; the degeneracy in $\ell$ is lifted by the spin–orbit term.

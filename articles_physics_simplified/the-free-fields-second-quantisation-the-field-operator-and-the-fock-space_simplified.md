@@ -73,7 +73,7 @@ The commutator gives Bose–Einstein; the anticommutator gives Fermi–Dirac. Th
 
 ### 9. The classical limit is bosonic
 
-The classical field is a coherent state's expectation: the mean is $O(1)$ and the spread is $\sqrt{\hbar}$, so the limit is a statement about the state and not an extra axiom. For a fermion the eigenvalue must anticommute with its operator, so the label is a Grassmann number and the "classical" field is nilpotent. The fermion therefore has **no ordinary classical limit**, and the spinor that solves the Dirac equation is a one-particle object, not a field's expectation. This is the statistics being consistent, not failing.
+The classical field is a coherent state's expectation: the mean is $O(1)$ and the spread is $\sqrt{\frac{1}{2\pi}}$, so the limit is a statement about the state and not an extra axiom. For a fermion the eigenvalue must anticommute with its operator, so the label is a Grassmann number and the "classical" field is nilpotent. The fermion therefore has **no ordinary classical limit**, and the spinor that solves the Dirac equation is a one-particle object, not a field's expectation. This is the statistics being consistent, not failing.
 
 ## What the Article Does Not Do
 

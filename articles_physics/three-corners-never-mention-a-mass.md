@@ -104,7 +104,7 @@ alone.
 
 ## Corner One: Silent in Its Parameter, Loud in Its Endpoint
 
-**The parameter.** The classical limit is $\varepsilon_{\mathrm{cls}}\to0$, and $h/2\pi$ contains no mass: it is Planck's constant over a
+**The parameter.** The classical limit is $\varepsilon_{\mathrm{cls}}\to0$, and $\frac{1}{2\pi}$ contains no mass: it is Planck's constant over a
 circumference, a statement about loops. A reader who checks only the parameter will certify corner $1$ as untouched,
 and the parameter's census is correct.
 
@@ -115,7 +115,7 @@ the part no parameter mentions.
 
 | object | parent | case | does the deletion move it? |
 | --- | --- | --- | --- |
-| the parameter $h/2\pi$ | no mass | no mass | no |
+| the parameter $\frac{1}{2\pi}$ | no mass | no mass | no |
 | the loop bar $\alpha_{4}/\pi$ | $1.85\%$ at $M_{X}$ | $1.85\%$ at $M_{X}$ | no: $b_{0}=34/3$ counts representations |
 | the scalar coefficient $0.0570\lambda_{1}^{2}$ | $9\lambda_{1}^{2}/16\pi^{2}$ | $9\lambda_{1}^{2}/16\pi^{2}$ | no: the quartic and the scalar count are unchanged |
 | the inventory of tree masses | fifteen at $\mu_{\Xi}$, one at $\mu_{\Xi}+4\mu_{s}$ | fifteen at $0$, one at $4\mu_{s}$ | **yes** |
@@ -143,7 +143,7 @@ reached by the same rule applied to a different syntactic position.
 
 | corner | where $\mu_{\Xi}$ sits | the rule's verdict |
 | --- | --- | --- |
-| $1$ | not in $h/2\pi$; in the inventory the endpoint keeps | the bar stands, the inventory moves |
+| $1$ | not in $\frac{1}{2\pi}$; in the inventory the endpoint keeps | the bar stands, the inventory moves |
 | $2$ | in $\varepsilon=mc/p$, through the mass | the comparator is gone for fifteen scalars |
 | $6$ | wholly, in $E/\mu_{\Xi}$ | the parameter is undefined, not small |
 | $7$ | wholly, in $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$ | the parameter is its own endpoint |

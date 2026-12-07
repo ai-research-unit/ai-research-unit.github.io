@@ -33,7 +33,7 @@ A=A^{\dagger},
 S\ \text{real},
 $$
 
-with $A$ varying on a scale long compared with $1/|\partial S|$, in the units of $\frac{h}{2\pi}$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. The corpus's corner writes the same object with $h$ — its ansatz is $|\mathbf p|^{-1/2}\exp(\frac{2\pi i}{h}\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, the phase being $2\pi S/h$: the displays below fold the constant into the units and carry no explicit factor, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; the two orders that survive are the two equations of the box, and the next order is the corner's error.
+with $A$ varying on a scale long compared with $1/|\partial S|$, in the units of $\frac{1}{2\pi}$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. The corpus's corner writes the same object with $h$ — its ansatz is $|\mathbf p|^{-1/2}\exp(\frac{2\pi i}{h}\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, the phase being $2\pi S/h$: the displays below fold the constant into the units and carry no explicit factor, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; the two orders that survive are the two equations of the box, and the next order is the corner's error.
 
 The substitution is made one mode at a time, and that is a fact about this phase rather than about the method. $\Xi$ is Hermitian and its frame is quotiented by the four diagonal phases, so the matrix has no phase coordinate; what the corner approximates is each of the sixteen real modes separately, which is [the corner](../articles_internal/archives/Approximations/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html)'s phrase *one scalar mode at a time*. The complex form is then a bookkeeping device for a real mode's two quadratures, the real solution being the real part, and the fast average over the phase is what makes the two orders of the box separate. A reader who reads the substitution as a decomposition of $\Xi$ has read it as a chart, and this is not a chart.
 
@@ -91,7 +91,7 @@ $$
 \chi=-\frac{2\pi}{h v}\int V\,dz,
 $$
 
-with $v$ the velocity along the ray; the $h$ is the one factor a normalisation cannot drop, since $\int V\,dz/v$ is an action and a phase is a number. With the action measured in units of $\frac{h}{2\pi}$ the display reads $\chi=-\int V\,dz/v$, and the additive form is the content. A potential therefore does not bend the ray in this approximation; it shifts the phase, and the bending is the next order.
+with $v$ the velocity along the ray; the $h$ is the one factor a normalisation cannot drop, since $\int V\,dz/v$ is an action and a phase is a number. With the action measured in units of $\frac{1}{2\pi}$ the display reads $\chi=-\int V\,dz/v$, and the additive form is the content. A potential therefore does not bend the ray in this approximation; it shifts the phase, and the bending is the next order.
 
 Above $M_{\mathrm{VR}}$ the potential is the scalar's own, so the phase shift is the field's self-interaction, and it vanishes where the amplitude does. Below $M_{\mathrm{VR}}$ the same formula would carry the condensate's potential, which is why the corner is written above $M_{\mathrm{VR}}$ and not at a vacuum.
 
@@ -179,7 +179,7 @@ What the corner cannot supply are the caustic, the interference, and the amplitu
 | $A$, $S$ | the slow amplitude and the fast phase, $\Xi=Ae^{2\pi iS/h}$ |
 | eikonal equation | $(\partial S)^{2}=V'(A)/A$, the local mass shell |
 | transport equation | $\partial\!\cdot\!(A^{2}\partial S)=0$, the current's conservation |
-| $\chi$ | the accumulated phase, $-(2\pi/hv)\int V\,dz$, which is $-\int V\,dz/v$ with the action in units of $\frac{h}{2\pi}$ |
+| $\chi$ | the accumulated phase, $-(2\pi/hv)\int V\,dz$, which is $-\int V\,dz/v$ with the action in units of $\frac{1}{2\pi}$ |
 | $\partial^{2}A/A$ | the corner's error, the quantum potential |
 | commuting wave | a connection along one generator or the Cartan, where the exchange vanishes |
 

@@ -34,7 +34,7 @@ And the surprise: **the zero of the action is not conventional on a frame.** In 
 
 ## Conventions
 
-The conventions are *The Complete Action*'s and the frame articles', and none is redefined. Time, length and mass are three separate dimensions, $M$, $L$ and $T$; neither $c$ nor $h$ is set to one, and the constant of action is written $\frac{h}{2\pi}$ and never given a private name.
+The conventions are *The Complete Action*'s and the frame articles', and none is redefined. Time, length and mass are three separate dimensions, $M$, $L$ and $T$; neither $c$ nor $h$ is set to one, and the constant of action is written $\frac{1}{2\pi}$ and never given a private name.
 
 The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the material sector $\mathbb{B}_{\Phi}$ with $e_{0}=ie_{t}$, $e_{1}=\vec e_{x}$, $e_{2}=\vec e_{y}$, $e_{3}=\vec e_{z}$; the pairing $\langle\tilde Q_{1},\tilde Q_{2}\rangle_{\natural}=\mathrm{Sc}(\tilde Q_{1}\tilde Q_{2}^{\natural})$; and the flat array $(\digamma_{\mathrm{met}})_{ab}=\mathrm{diag}(-1,1,1,1)$.
 
@@ -76,7 +76,7 @@ which is *The Complete Action*'s expression and not a new one. The check is not 
 
 $$
 [S]=\underbrace{\left[\mathcal L\right]}_{ML^{-1}T^{-2}}\cdot\underbrace{\left[d^{4}r_{\Phi}\right]}_{L^{4}}\cdot\underbrace{\left[\frac{1}{c}\right]}_{TL^{-1}}\cdot\underbrace{\left[\sqrt{|g|}\right]}_{1}
-=ML^{2}T^{-1}=[h]=\left[\frac{h}{2\pi}\right].
+=ML^{2}T^{-1}=[h]=\left[\frac{1}{2\pi}\right].
 $$
 
 The exponent of $L$ closes as $-1+4-1=2$, the exponent of $T$ as $-2+1=-1$, and the exponent of $M$ as one. A frame cannot move any of the three, because it is the one factor whose dimension is zero — and that is the whole content of the previous section read as arithmetic.

@@ -69,7 +69,7 @@ $$
 
 and for a part of value $R$ one has $Q\vec e_z=+iQ$ and the same line returns $ϙ_RQ$. Repeated, it returns $Qb^n=ϙ_{L,R}^{\,n}Q$, so the exponential returns the phase of the same charge on each part. No matrix and no charge symbol is needed: the two charges are the two coefficients of one element, and the value selects which of the two the multiplication returns.
 
-The angle is $\theta_{\mathrm{cph}}$, the integrated phase function over $\frac{h}{2\pi}$: the charge and the potential are real, so the angle is real.
+The angle is $\theta_{\mathrm{cph}}$, the integrated phase function over $\frac{1}{2\pi}$: the charge and the potential are real, so the angle is real.
 
 **Vector-like is the case of one factor.** The element $b$ is central if and only if its $\vec e_z$ coefficient vanishes, that is, if and only if $ϙ_L=ϙ_R$; the action is then a central phase and both parts read the same coefficient, $ϙ_L=ϙ_R=ϙ$.
 

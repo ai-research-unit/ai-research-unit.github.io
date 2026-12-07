@@ -122,7 +122,7 @@ and $\tilde M_{\mathrm{kraus}}$ is $*$-unitary. Conversely, if $\tilde M_{\mathr
 
 This is the reversible case of *Quantum Channels and the Reversible/Irreversible Dichotomy*, read in the polar language. The Hamiltonian $\tilde{H}_{\Psi,R}\in\mathbb{B}_{\Psi}$ generates the $*$-unitary factor through $\tilde M_{\mathrm{kraus},0}=\exp(-i\theta_{\mathrm{evo}})$, and the generator $-\frac{2\pi i\,H_{R}}{h}$ lies in $\mathbb{B}_{\Phi}$. The polar factor $\tilde M_{\mathrm{kraus},0}$ is the evolution itself; its logarithm is the material generator. The condition $\tilde M_{\mathrm{kraus},H}=e_t$ says that the evolution attenuates nothing.
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{h}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
 ### What Trace Preservation Does Not Say
 

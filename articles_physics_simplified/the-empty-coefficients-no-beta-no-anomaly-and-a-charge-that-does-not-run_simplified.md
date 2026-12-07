@@ -23,12 +23,12 @@ $$
 
 | slot | full theory | corner | kind of zero |
 |---|---|---|---|
-| $\beta$ | $\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$ | $0$ | a power of $h/2\pi$ |
-| $\gamma_m$ | $3\alpha/2\pi$ | $0$ | a power of $h/2\pi$ |
+| $\beta$ | $\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$ | $0$ | a power of $\frac{1}{2\pi}$ |
+| $\gamma_m$ | $3\alpha/2\pi$ | $0$ | a power of $\frac{1}{2\pi}$ |
 | widths | loop amplitudes | $0$ | no quanta in the final state |
 | anomaly | $e^{2}/4\pi^{2}$, exact | absent | the triangle does not exist |
 
-The first two vanish because they are loops: the loop expansion is an expansion in $h/2\pi$ and the corner keeps the zeroth term. The widths vanish because every one of them ends in a set of quanta the corner does not have. The fourth is not a zero of the same kind.
+The first two vanish because they are loops: the loop expansion is an expansion in $\frac{1}{2\pi}$ and the corner keeps the zeroth term. The widths vanish because every one of them ends in a set of quanta the corner does not have. The fourth is not a zero of the same kind.
 
 ### 2. The anomaly is not a small number
 
@@ -54,7 +54,7 @@ $Z_1=Z_2=Z_3=1$ and $\delta m=0$. The classical Maxwell stress is traceless and 
 
 ### 6. The restoration is one move
 
-Restoring $h/2\pi$ fills all four slots at once: $\beta=\frac{2}{3\pi}\sum Q^{2}\alpha^{2}=1.13\times10^{-5}$ at $m_e$, $\gamma_m=3\alpha/2\pi=3.48\times10^{-3}$, the widths, and the anomaly. The emptiness is a property of the coordinate, not of the density. And it is not transferable: corner 2 keeps the loop, so its $\beta$ slot is full and only its anomaly slot is carry-only.
+Restoring $\frac{1}{2\pi}$ fills all four slots at once: $\beta=\frac{2}{3\pi}\sum Q^{2}\alpha^{2}=1.13\times10^{-5}$ at $m_e$, $\gamma_m=3\alpha/2\pi=3.48\times10^{-3}$, the widths, and the anomaly. The emptiness is a property of the coordinate, not of the density. And it is not transferable: corner 2 keeps the loop, so its $\beta$ slot is full and only its anomaly slot is carry-only.
 
 ### 7. Where the three zeros come from
 

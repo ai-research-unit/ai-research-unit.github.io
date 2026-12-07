@@ -34,7 +34,7 @@ That is the consistency test and the band passes it structurally: the four $\pi_
 The chart's $\rho_k$ is $\lvert\Xi_k\rvert^2$ for a matrix eigenvalue, and the equilibrium occupation of a mode at temperature $T$ is $(e^{\beta\omega}-1)^{-1}$ — two different functions of the same state, and no manipulation of $\rho_k$ produces the second. So the thermal parameter is an input: $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ is the rapidity of the thermal family, a datum of a state and not of an action, and the phase supplies $\beta$ nowhere. The one exception is the chemical potential, and it is exact:
 
 $$
-\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_{\mu},
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu},
 $$
 
 the phase's frequency, which the eikonal corner computes and the action therefore determines; a charged band couples to this object and to nothing else thermal, which is why the corpus can say "three independent local data" and mean the density, the flow and this frequency.

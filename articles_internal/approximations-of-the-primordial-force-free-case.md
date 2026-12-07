@@ -139,7 +139,7 @@ does not have.
 the branch fixes the sign of $\lambda_{1}$, so the factor-of-thirty comparison and the vacuum cannot be held at one
 coupling. Stating the first as *the* case's error is what confuses a slice with a vacuum.
 
-**What is left of the corner.** The small parameter $h/2\pi$ is intact, the series is intact, and the first neglected
+**What is left of the corner.** The small parameter $\frac{1}{2\pi}$ is intact, the series is intact, and the first neglected
 term is named — by a coefficient the corpus prints on both branches. The corner survives; the improvement does not.
 
 ## 5. The high-temperature corner: a length made of the coupling

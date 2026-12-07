@@ -52,7 +52,7 @@ A density is an amplitude; an occupation is a number. The chart's $\rho_{k}$ is 
 So the thermal parameter is an input, and the corpus says which one. $\Theta=\beta\lvert\vec h_{\Psi}\rvert$ is the rapidity of the thermal family, a datum of a state and not of an action; the phase supplies $\beta$ nowhere. The one exception is the chemical potential, and it is exact:
 
 $$
-\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_{\mu},
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu},
 $$
 
 the phase's frequency, which the eikonal corner computes and the action therefore determines. A charged band couples to this object and to nothing else thermal, which is why the corpus can say "three independent local data" and mean the density, the flow and this frequency.

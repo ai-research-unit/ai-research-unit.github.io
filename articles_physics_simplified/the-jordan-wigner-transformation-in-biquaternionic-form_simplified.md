@@ -5,13 +5,13 @@
 
 **Claim.** A spin-$\frac12$ chain and a chain of fermionic modes are one algebra read through two lists of generators, and the change between them is the map $\tilde C_j=(\prod_{k<j}\tilde Z_\imath)\frac{2\pi\tilde S_{\Psi,+,j}}{h}$ with $\tilde Z_\imath=i\vec e_z$ the site parity: the one-site case is an identity of the algebra, while the string is the tensor product of the one-site parities and is therefore not in $\mathbb B$ for $N\ge2$ — the biquaternion content of the transformation.
 
-**Symbols:** $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_k$ the spin of a site; $\tilde S_{\Psi,\pm}=\tilde S_{\Psi,x}\pm i\tilde S_{\Psi,y}$ the ladder elements; $\tilde Z_\imath=i\vec e_z$ the site parity, spin-down value $-1$ occupied; $\tilde Z_{<j}=\prod_{k<j}\tilde Z_\imath$ the string, $\tilde Z_{<1}=e_t$; $\tilde C_j$ the mode and $\tilde C_j^{*}$ its star; $\tilde N_j=\tilde C_j^{*}\tilde C_j$ the site number; $J$ the XY coupling; $\bigotimes_j\mathbb B_j$ the chain algebra.
+**Symbols:** $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_k$ the spin of a site; $\tilde S_{\Psi,\pm}=\tilde S_{\Psi,x}\pm i\tilde S_{\Psi,y}$ the ladder elements; $\tilde Z_\imath=i\vec e_z$ the site parity, spin-down value $-1$ occupied; $\tilde Z_{<j}=\prod_{k<j}\tilde Z_\imath$ the string, $\tilde Z_{<1}=e_t$; $\tilde C_j$ the mode and $\tilde C_j^{*}$ its star; $\tilde N_j=\tilde C_j^{*}\tilde C_j$ the site number; $J$ the XY coupling; $\bigotimes_j\mathbb B_j$ the chain algebra.
 
 ## The Load-Bearing Ideas
 
 ### 1. The one-site case is an identity, not a transformation
 
-With $\tilde S_{\Psi,\pm}=\frac{h}{4\pi}(i\vec e_x\mp\vec e_y)$, the squares vanish because $(i\vec e_x\pm\vec e_y)^{2}=i^{2}\vec e_x^{2}\pm i(\vec e_x\vec e_y+\vec e_y\vec e_x)+\vec e_y^{2}=(-1)(-e_t)\pm0-e_t=0$, and the products are $\tilde S_{\Psi,+}\tilde S_{\Psi,-}=\frac{h^{2}}{8\pi^{2}}(e_t+i\vec e_z)$, $\tilde S_{\Psi,-}\tilde S_{\Psi,+}=\frac{h^{2}}{8\pi^{2}}(e_t-i\vec e_z)$. Hence $\tilde S_{\Psi,+}^{2}=0$, $\tilde S_{\Psi,-}^{2}=0$, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{h^{2}}{4\pi^{2}}e_t$ and $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\frac{h^{2}}{4\pi^{2}}\vec e_z$. The pair is fermionic, and the commutator is not central: the centre is $\mathbb C e_t$, while $i\vec e_z$ is a Hermitian element of $\mathbb B_\Psi$. The one-site mode is $\frac{2\pi\tilde S_{\Psi,+}}{h}$: this is the one-site Jordan–Wigner transformation, an identity inside $\mathbb B$ rather than a transformation.
+With $\tilde S_{\Psi,\pm}=\frac{1}{4\pi}(i\vec e_x\mp\vec e_y)$, the squares vanish because $(i\vec e_x\pm\vec e_y)^{2}=i^{2}\vec e_x^{2}\pm i(\vec e_x\vec e_y+\vec e_y\vec e_x)+\vec e_y^{2}=(-1)(-e_t)\pm0-e_t=0$, and the products are $\tilde S_{\Psi,+}\tilde S_{\Psi,-}=\frac{h^{2}}{8\pi^{2}}(e_t+i\vec e_z)$, $\tilde S_{\Psi,-}\tilde S_{\Psi,+}=\frac{h^{2}}{8\pi^{2}}(e_t-i\vec e_z)$. Hence $\tilde S_{\Psi,+}^{2}=0$, $\tilde S_{\Psi,-}^{2}=0$, $\{\tilde S_{\Psi,+},\tilde S_{\Psi,-}\}=\frac{1}{4\pi^{2}}e_t$ and $[\tilde S_{\Psi,+},\tilde S_{\Psi,-}]=i\frac{1}{4\pi^{2}}\vec e_z$. The pair is fermionic, and the commutator is not central: the centre is $\mathbb C e_t$, while $i\vec e_z$ is a Hermitian element of $\mathbb B_\Psi$. The one-site mode is $\frac{2\pi\tilde S_{\Psi,+}}{h}$: this is the one-site Jordan–Wigner transformation, an identity inside $\mathbb B$ rather than a transformation.
 
 ### 2. The many-site map, its anticommutators, and the inverse
 
@@ -31,7 +31,7 @@ The hopping identity makes the XY Hamiltonian $H_{XY}=-J\sum_j((\vec e_x)_j(\vec
 
 ## Five-Sentence Summary
 
-1. One site already contains a fermionic mode: the ladder squares vanish and the anticommutator is $\frac{h^{2}}{4\pi^{2}}e_t$, so the one-site map is an identity.
+1. One site already contains a fermionic mode: the ladder squares vanish and the anticommutator is $\frac{1}{4\pi^{2}}e_t$, so the one-site map is an identity.
 2. For $N$ sites the mode carries the string $\tilde Z_{<j}=\prod_{k<j}i\vec e_z$, giving the anticommutators $\{\tilde C_i,\tilde C_j\}=0$ and $\{\tilde C_i,\tilde C_j^{*}\}=\delta_{ij}e_t$.
 3. Number and parity are one element, $\tilde Z_j=e_t-2\tilde N_j$, and the inverse map needs the same string.
 4. The string is the tensor product of one-site parities, which is why one site needs none and why it lies outside $\mathbb B$ for $N\ge2$.

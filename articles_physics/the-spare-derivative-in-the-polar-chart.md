@@ -22,7 +22,7 @@ The algebra and the word are [The Algebraic Vocabulary](the-algebraic-vocabulary
 $$
 \tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r},
 \qquad
-S=\frac{h}{2\pi}\,\theta_{\mathrm{pha}},
+S=\frac{1}{2\pi}\,\theta_{\mathrm{pha}},
 \qquad
 \mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi .
 $$

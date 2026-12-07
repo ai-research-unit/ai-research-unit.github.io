@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_{\mu}\ \text{(supplied)},\qquad \partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0\ \text{is the number current, not }\nabla\!\cdot\!s\ \text{(not supplied)}.\;}
+\boxed{\;\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu}\ \text{(supplied)},\qquad \partial\!\cdot\!\bigl(A^{2}\partial S\bigr)=0\ \text{is the number current, not }\nabla\!\cdot\!s\ \text{(not supplied)}.\;}
 $$
 
 Two statements, and the second corrects a natural mistake. The **chemical potential is exact and computed**: the phase's frequency is a thermodynamic datum, and this is the one corner where it is on shell. The transport equation is not the entropy current, and a reader who identifies the two has read a conservation law as a closure.
@@ -40,7 +40,7 @@ The corner does not know the Knudsen number. Its parameter is $\varepsilon$, and
 The frequency is exact, and it is the closure's third datum.
 
 $$
-\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_{\mu},\qquad \omega_{\mu}=\partial_{t'}S .
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_{\mu},\qquad \omega_{\mu}=\partial_{t'}S .
 $$
 
 For a single mode the identification is complete: a state with one frequency has one chemical potential and no entropy, and it is the $n\to0$ limit of a Bose gas. So the corner supplies the $T\to0$, $n\to0$ edge of the closure exactly, and supplies nothing at finite occupation.
@@ -59,7 +59,7 @@ This is why the corner is not a thermodynamics. The master section's first test,
 
 Three cases, and the third is the corner's error statement.
 
-A plane wave in vacuum. $S=k\!\cdot\!x$, $A$ constant: $\mu=\frac{h}{2\pi}\omega$, $\sigma=0$, $\varepsilon=0$. The closure's every relation holds trivially and none of them is tested.
+A plane wave in vacuum. $S=k\!\cdot\!x$, $A$ constant: $\mu=\frac{1}{2\pi}\omega$, $\sigma=0$, $\varepsilon=0$. The closure's every relation holds trivially and none of them is tested.
 
 **A slowly varying amplitude.** $A=A(x)$ with $\varepsilon\ll1$: the phase is unchanged to first order and the current is conserved to $O(\varepsilon^{2})$. The state is still a single mode, so the entropy is still zero and the "thermodynamics" is the degenerate one.
 
@@ -67,7 +67,7 @@ A plane wave in vacuum. $S=k\!\cdot\!x$, $A$ constant: $\mu=\frac{h}{2\pi}\omega
 
 ## Checks
 
-1. $\mu_{\mathrm{chm}}=-\partial_{t'}S$ is a frequency in units of $h/2\pi$, so no amplitude enters it.
+1. $\mu_{\mathrm{chm}}=-\partial_{t'}S$ is a frequency in units of $\frac{1}{2\pi}$, so no amplitude enters it.
 2. $\partial\!\cdot\!(A^{2}\partial S)=0$ follows from the imaginary part of the substituted equation and carries $A^{2}$ only.
 3. For a plane wave, $\partial S$ is constant, the transport is trivial and $\sigma=0$.
 4. The eikonal error is $\partial^{2}A/A$ against $(\partial S)^{2}$, i.e. $O(\varepsilon^{2})$ in the phase.
@@ -87,7 +87,7 @@ The two senses of "adiabatic" coincide in one regime, small Knudsen number, and 
 | $S$, $A$ | the fast phase and the slow amplitude |
 | $\varepsilon$ | the corner's parameter, $\lvert\partial A/A\rvert/\lvert\partial S\rvert$ |
 | $\mathrm{Kn}=\tau_{\mathrm{rel}}\partial\!\cdot\!u$ | the Knudsen number at which the two adiabaticities agree |
-| $\mu_{\mathrm{chm}}=\frac{h}{2\pi}\omega_{\mu}$ | the chemical potential the phase supplies |
+| $\mu_{\mathrm{chm}}=\frac{1}{2\pi}\omega_{\mu}$ | the chemical potential the phase supplies |
 
 ## Further Reading
 

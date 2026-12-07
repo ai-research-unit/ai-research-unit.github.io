@@ -83,7 +83,7 @@ The $T$ generator leaves $g$ fixed and shifts $\theta_{\mathrm{dua}}\to\theta_{\
 
 ### 3. The charge lattice and the quantisation condition
 
-A dyon carries electric charge $\varkappa_e$ and magnetic charge $\varkappa_m$, and the charge product carries the dimensions of an action, so the Dirac–Schwinger–Zwanziger condition for two dyons $i=1,2$, divided by $h/2\pi$, is
+A dyon carries electric charge $\varkappa_e$ and magnetic charge $\varkappa_m$, and the charge product carries the dimensions of an action, so the Dirac–Schwinger–Zwanziger condition for two dyons $i=1,2$, divided by $\frac{1}{2\pi}$, is
 
 $$
 \frac{2\pi}{h}\bigl(\varkappa_e^{(1)}\varkappa_m^{(2)}-\varkappa_e^{(2)}\varkappa_m^{(1)}\bigr)=2\pi\digamma_{\mathrm{drc}},\qquad \digamma_{\mathrm{drc}}\in\mathbb{Z},

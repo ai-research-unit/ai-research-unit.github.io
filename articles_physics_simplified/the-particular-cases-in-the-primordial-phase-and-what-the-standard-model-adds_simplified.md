@@ -35,7 +35,7 @@ A mass is an energy, so a limit of it is a comparison with another energy, and t
 
 A coupling is a number without dimension, so a limit of it is not a comparison with anything and nothing survives: the expansion parameter was the coupling itself, and at zero there is no small number left to order by — what remains is an exact statement about a smaller display, and an exact statement needs no error bar. That is why a coupling's limit is a case and a mass's limit is an approximation.
 
-A third kind exists, and it is the kind the primordial phase owns: some corners expand in a parameter belonging to neither list — $\frac{h}{2\pi}$, the ratio of a wavelength to the scale on which a solution varies, the ratio of a momentum to a cut-off, the inverse of the number of lines, or the value of a coupling the theory computes for itself — these being properties of a solution, a process, the group, or a number that follows from them.
+A third kind exists, and it is the kind the primordial phase owns: some corners expand in a parameter belonging to neither list — $\frac{1}{2\pi}$, the ratio of a wavelength to the scale on which a solution varies, the ratio of a momentum to a cut-off, the inverse of the number of lines, or the value of a coupling the theory computes for itself — these being properties of a solution, a process, the group, or a number that follows from them.
 
 ### 4. What does not transfer, stated as requirements
 

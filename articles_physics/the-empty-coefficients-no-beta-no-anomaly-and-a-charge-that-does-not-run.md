@@ -42,12 +42,12 @@ and the axial anomaly's coefficient, which is exact and is not a power series in
 
 ## The One-Loop Coefficient
 
-The one-loop coefficient is a function of the loop measure, and the loop measure is a function of $h/2\pi$. Every
+The one-loop coefficient is a function of the loop measure, and the loop measure is a function of $\frac{1}{2\pi}$. Every
 slot is proportional to at least one power of it.
 
 **The beta function.** $\beta(\alpha)=\frac{2}{3\pi}\sum_fQ_f^{2}\alpha^{2}$ comes from the fermion bubble on the
 photon line. The bubble is a closed fermion loop; with no loop there is no bubble, and the coefficient is zero. The
-vanishing is a power of $h/2\pi$, not a cancellation: the loop expansion is an expansion in $h/2\pi$, and the
+vanishing is a power of $\frac{1}{2\pi}$, not a cancellation: the loop expansion is an expansion in $\frac{1}{2\pi}$, and the
 corner keeps the zeroth term.
 
 **The anomalous dimension.** $\gamma_m=3\alpha/2\pi$ comes from the fermion self-energy, another closed loop. It
@@ -62,7 +62,7 @@ reason: the final state is a set of quanta, and the corner has no quanta.
 
 **The one slot that is not a power series.** The anomaly's coefficient is not $\alpha$ times a logarithm; it is an
 integer times $e^{2}/4\pi^{2}$, fixed by the triangle's topology and not by the loop's size. It does not vanish as
-a power of $h/2\pi$ in the same way, because it is not the zeroth-order term of a series that the corner is
+a power of $\frac{1}{2\pi}$ in the same way, because it is not the zeroth-order term of a series that the corner is
 keeping: it is a coefficient that exists only when the triangle exists. The corner's slot is therefore empty
 because the object is absent, not because the object's series starts at a higher order. The distinction is the
 article's main structural point.
@@ -150,7 +150,7 @@ carries the triangle's coefficient without deriving it. The branch not taken is 
 running to zero: that is not a corner but a fine-tuning of the theory's content, and it would require the
 coefficients of the bubble to vanish species by species.
 
-**The deformation that fills the slot.** Restoring $h/2\pi$ restores every entry in the table at once. The
+**The deformation that fills the slot.** Restoring $\frac{1}{2\pi}$ restores every entry in the table at once. The
 $\beta$ slot fills with $\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$, the anomalous dimension with $3\alpha/2\pi$, the
 widths with the loop amplitudes, and the anomaly with $e^{2}/4\pi^{2}$. The restoration is one move, and it is the
 promotion's. The corner's emptiness is therefore not a property of the density but of the coordinate.
@@ -211,19 +211,19 @@ problem of the kind the word names.
 12. The corner's discrepancy. The full $9.09$, seven per cent in $\alpha$.
 13. The counterterms. $Z_1=Z_2=Z_3=1$, $\delta m=0$.
 14. The trace. Classical Maxwell stress traceless; the trace anomaly is loop-induced and absent.
-15. The restoration. One move, $h/2\pi\neq0$, fills all four slots.
+15. The restoration. One move, $\frac{1}{2\pi}\neq0$, fills all four slots.
 
 ## Summary
 
 The corner's one-loop coefficient is empty in four places, and the emptiness has two kinds. The $\beta$ function,
-the anomalous dimension and the widths vanish as powers of $h/2\pi$, because they are loop objects. The anomaly's
+the anomalous dimension and the widths vanish as powers of $\frac{1}{2\pi}$, because they are loop objects. The anomaly's
 slot is empty because the triangle is absent, not because the coefficient is small: the coefficient is exact and
 the corner can carry it but not compute it.
 
 | slot | full theory | corner | kind of zero |
 |---|---|---|---|
-| $\beta$ | $\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$ | $0$ | a power of $h/2\pi$ |
-| $\gamma_m$ | $3\alpha/2\pi$ | $0$ | a power of $h/2\pi$ |
+| $\beta$ | $\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$ | $0$ | a power of $\frac{1}{2\pi}$ |
+| $\gamma_m$ | $3\alpha/2\pi$ | $0$ | a power of $\frac{1}{2\pi}$ |
 | widths | loop amplitudes | $0$ | no quanta in the final state |
 | anomaly | $e^{2}/4\pi^{2}$, exact | absent | the triangle does not exist |
 

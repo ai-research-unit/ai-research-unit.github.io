@@ -149,7 +149,7 @@ the condensate is two per cent of the couplings' scale.
 
 ## A Limit That Changes Nothing
 
-**The trivial case of a limit.** $\varepsilon_{\mathrm{cls}}\to0$ removes loop corrections. In a theory whose answers carry no $h/2\pi$
+**The trivial case of a limit.** $\varepsilon_{\mathrm{cls}}\to0$ removes loop corrections. In a theory whose answers carry no $\frac{1}{2\pi}$
 already, the limit removes nothing: the map is the identity, and the classical theory *is* the theory.
 
 **Why that is not a compliment.** A leading term is identified by surviving when the loop is switched off. Here every

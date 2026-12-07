@@ -276,7 +276,7 @@ dimension one; $[f]=0$ and $[G]=1$, so both sides of the charge equation have di
 consistent with the density's assignments.
 
 **The bracket check.** $\{Q_a,Q_b\}=f_{abc}Q_c$ reproduces the algebra, and the Jacobi identity for the bracket is
-the Jacobi identity for the structure constants. The classical algebra is the quantum algebra's, without $\hbar$.
+the Jacobi identity for the structure constants. The classical algebra is the quantum algebra's, without $\frac{1}{2\pi}$.
 
 **The sign check.** Reversing the sign of $g_s$ reverses both the precession's direction and the force, so the
 trajectory is unchanged. The check is that the two reversals cancel, and the article's convention section fixes which

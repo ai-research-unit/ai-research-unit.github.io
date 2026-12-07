@@ -7,9 +7,9 @@
 
 **What this file is.** A compressed map of the category *Biquaternion Universe Relativistic Non Quantum Approximation*, thirty articles. It gives the objects, the boxed equations and the non-trivial claims. No proofs: an agent re-derives them. Every formula is copied from the source article named in the section.
 
-**What the category does.** It takes the relativistic quantum equations and removes $\frac{h}{2\pi}$. The result is classical relativistic mechanics, classical field theory and the classical spinning particle, all in the algebra. The method is one and the same in every article: write the field in polar form, let the amplitude vary slowly, collect the leading order.
+**What the category does.** It takes the relativistic quantum equations and removes $\frac{1}{2\pi}$. The result is classical relativistic mechanics, classical field theory and the classical spinning particle, all in the algebra. The method is one and the same in every article: write the field in polar form, let the amplitude vary slowly, collect the leading order.
 
-**What the limit is, exactly.** It is a limit on the gradients of the amplitude, not a limit on $\frac{h}{2\pi}$:
+**What the limit is, exactly.** It is a limit on the gradients of the amplitude, not a limit on $\frac{1}{2\pi}$:
 
 $$
 \frac{|\vec\nabla_\Phi\ln A|}{2\pi\nu_\Phi}\sim\varepsilon_{\mathrm{ad}},\qquad
@@ -22,13 +22,13 @@ The first inequality drops the quantum term from the momentum; the second drops 
 
 | Subsection | Settles |
 |---|---|
-| Generalities | the category's placement as Case $2$ of the lattice, the corner as the display's tree value with the ledger that does not move, and why the cut falls on the amplitude's gradient rather than on $\hbar$; then the relativistic particle, the Dirac wave's limit, the light cone, the null momentum |
+| Generalities | the category's placement as Case $2$ of the lattice, the corner as the display's tree value with the ledger that does not move, and why the cut falls on the amplitude's gradient rather than on $\frac{1}{2\pi}$; then the relativistic particle, the Dirac wave's limit, the light cone, the null momentum |
 | Spin 0 origin | central forces, the central scalar field, the Klein–Gordon limits |
 | Spin $\tfrac12$ origin | Thomas precession, the Bargmann–Michel–Telegdi equation, the Dirac limits |
 | Spin 1 origin | the Proca limits |
 | Focus on informational aspects | causality as an information barrier, relational time from the sector exchange |
 
-**The one-sentence version.** Remove $\frac{h}{2\pi}$ from the polar form and the algebra returns the classical world.
+**The one-sentence version.** Remove $\frac{1}{2\pi}$ from the polar form and the algebra returns the classical world.
 
 ## 1. Generalities
 
@@ -74,13 +74,13 @@ $$
 \tilde P_\Phi=2i\frac{E}{c}\tilde\Pi_{\mathrm{id}}(-\vec u),\qquad \tilde\Pi_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u).
 $$
 
-**The non-trivial claim.** The mass is the norm, and the norm of a null momentum is zero. For the null case the mass term is not supplied by the cone: the corpus states explicitly what the cone derives (the dispersion relation at $m=0$) and what must be added (the identification of $E$ with a frequency, and therefore $\frac{h}{2\pi}$).
+**The non-trivial claim.** The mass is the norm, and the norm of a null momentum is zero. For the null case the mass term is not supplied by the cone: the corpus states explicitly what the cone derives (the dispersion relation at $m=0$) and what must be added (the identification of $E$ with a frequency, and therefore $\frac{1}{2\pi}$).
 
 **The action, and the Hamilton–Jacobi equation.**
 
 $$
 S=-mc\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}},\qquad
-\tilde p\,\tilde\Xi=\bigl(\vec\nabla_\Phi S-i \frac{h}{2\pi}\vec\nabla_\Phi\ln A\bigr)\tilde\Xi,
+\tilde p\,\tilde\Xi=\bigl(\vec\nabla_\Phi S-i \frac{1}{2\pi}\vec\nabla_\Phi\ln A\bigr)\tilde\Xi,
 $$
 
 $$
@@ -276,7 +276,7 @@ $$
 \sum_{\imath}\partial_{\imath} T_{{\imath}{\jmath}}=0 .
 $$
 
-**Three results to keep.** The mass is the norm of the four-momentum, and the null case needs $\frac{h}{2\pi}$ added from outside. Thomas precession is the non-closure of the boost subgroup, not a force. The quadrupole is the first multipole the algebra cannot index.
+**Three results to keep.** The mass is the norm of the four-momentum, and the null case needs $\frac{1}{2\pi}$ added from outside. Thomas precession is the non-closure of the boost subgroup, not a force. The quadrupole is the first multipole the algebra cannot index.
 
 **Two refusals.** The category does not derive the Lorentz force from a minimal-coupling principle; it derives it from the Hamilton–Jacobi equation of a minimally coupled particle. It does not claim that relational time is forced: it states that the algebra supplies the two clocks and one complex number, and that the identification is a reading.
 

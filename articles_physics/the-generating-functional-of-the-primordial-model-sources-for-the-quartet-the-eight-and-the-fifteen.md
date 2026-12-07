@@ -97,7 +97,7 @@ Z[\tilde J]=\int\mathcal{D}\Xi\,\mathcal{D}A\,\mathcal{D}\xi\,\mathcal{D}\bar\xi
 \theta_{\mathrm{act}}:=\frac{2\pi\,\mathrm{Re}\,S[\Xi,A,\xi]}{h},
 $$
 
-with $\theta_{\mathrm{src}}$ the sum of the four pairings over the same $\frac{h}{2\pi}$. One factor of $\frac{h}{2\pi}$ per exponent, never two, and the two angles are real by the reality of the action and of the form.
+with $\theta_{\mathrm{src}}$ the sum of the four pairings over the same $\frac{1}{2\pi}$. One factor of $\frac{1}{2\pi}$ per exponent, never two, and the two angles are real by the reality of the action and of the form.
 
 **The connection's measure is flat, and that is a theorem about the configuration space.** The space of connections on a fixed bundle is an affine space: the difference of two connections is an algebra-valued one-form, and the set of one-forms is a vector space. There is therefore a translation-invariant measure on it, and no metric is needed to write one. This is the measure the general article uses and it is the same here; the gauge volume is not divided out of it but removed by the Faddeev–Popov insertion, which is the next section's subject.
 
@@ -160,7 +160,7 @@ and the scalar-only coefficient $0.0570\lambda_{1}^{2}$ is a ceiling and not the
 
 1. **The roster closes.** Even slots $16+15=31$, odd slots $16+30=46$, total $77$; and the same content gives $30+16+16=62$ degrees of freedom before constraints, which is the census's number. $\checkmark$
 2. **The dimensions agree.** $[\Xi]=[A]=M$, $[\xi]=M^{3/2}$, $[J]=M^{3}$ for each source; the ghost is $M$ and its source $M^{3}$. Four carriers, one source dimension. $\checkmark$
-3. **The phase has one $\frac{h}{2\pi}$.** $\theta_{\mathrm{act}}=2\pi\,\mathrm{Re}\,S/h$ and $\theta_{\mathrm{src}}$ the pairings over the same constant; no exponent in this article carries a second one. $\checkmark$
+3. **The phase has one $\frac{1}{2\pi}$.** $\theta_{\mathrm{act}}=2\pi\,\mathrm{Re}\,S/h$ and $\theta_{\mathrm{src}}$ the pairings over the same constant; no exponent in this article carries a second one. $\checkmark$
 4. **The two silent determinants are silent for one reason.** Both vanish because $[\mathbb 1,t_{a}]=0$; the ghost's vanishing is the same commutator through the Faddeev–Popov operator. $\checkmark$
 5. **The count $13=11+2$.** The exponent carries the eleven ledger rows, the fixing and the ghosts; the angle is not a row and is not in the count of rows, it is a phase on each winding sector. $\checkmark$
 
@@ -176,7 +176,7 @@ The primordial generating functional is the general one written on this model's 
 | $J_{\xi},\bar J_{\bar\xi}$ | odd sources on the eight Weyl fields |
 | $J_{A}$ | source in the Lie algebra, on the fifteen connections |
 | $J_{c},\bar J_{\bar c}$ | odd sources on the fifteen ghosts and antighosts |
-| $\theta_{\mathrm{act}},\theta_{\mathrm{src}}$ | the action angle and the source angle, both over $\frac{h}{2\pi}$ |
+| $\theta_{\mathrm{act}},\theta_{\mathrm{src}}$ | the action angle and the source angle, both over $\frac{1}{2\pi}$ |
 | $\theta_{4}$ | the vacuum angle, no row, a phase per winding |
 | $\zeta$ | the one gauge parameter of the fixing |
 | $\mathcal{C}_{\mathrm{tot}}$ | the one-loop coefficient of $\rho^{4}\ln\rho^{2}$ |
