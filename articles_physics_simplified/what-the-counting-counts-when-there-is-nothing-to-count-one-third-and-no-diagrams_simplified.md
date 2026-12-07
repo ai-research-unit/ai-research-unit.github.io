@@ -30,10 +30,12 @@ The entropy is additive across factors because the Gaussian measure factorises. 
 The corner's coordinate is $1/N$. Its only deletion is the quantum potential
 
 $$
-\mathcal Q=-\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+\mathcal Q=-\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
-which carries $\hbar^{2}$ and no colour factor. The distance and the deletion are indexed by different quantities.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+which carries $\frac{1}{4\pi^{2}}$ and no colour factor. The distance and the deletion are indexed by different quantities.
 
 ### 4. What the counting counts
 
@@ -84,12 +86,12 @@ term rather than a series.
 1. The mean-field coordinate is $1/N=0.333$, a ratio of integers.
 2. No diagram is non-planar because there are no diagrams, so the number is not a truncation parameter.
 3. The colour entropy is $\ln3=1.0986$ nats, exact and additive.
-4. The corner's only deletion is the quantum potential, which carries $\hbar^{2}$ and no colour factor.
+4. The corner's only deletion is the quantum potential, which carries $\frac{1}{4\pi^{2}}$ and no colour factor.
 5. So the corner's distance does not measure its deletion: the numbering survives and the meaning does not.
 
 ## One-Sentence Version
 
-The mean-field corner's coordinate is $1/3$, a fact about content, while its only deletion is the quantum potential, a fact about $\hbar^{2}$, so the number that names the corner no longer measures what the corner removes.
+The mean-field corner's coordinate is $1/3$, a fact about content, while its only deletion is the quantum potential, a fact about $\frac{1}{4\pi^{2}}$, so the number that names the corner no longer measures what the corner removes.
 
 ## What This Simplification Omits
 

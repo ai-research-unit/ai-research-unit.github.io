@@ -20,17 +20,17 @@ number; see the seventeenth-session block for the switch and its cost.
 |---|---|
 | files in scope | 2226 — 2088 in the physics pairs, 138 internal (the brief's 137 plus one page added since) |
 | physics pairs | 1044 |
-| pairs clean | 854 — of the 190 that fail, 0 fail on markup alone and 2 on the sentence alone |
-| pairs failing | 190 — **188 on a shape** (52 on a unit shape alone, 99 on a unit shape and the constant of action, 37 on the constant of action alone), **0 on markup alone**, 2 on the sentence alone. Counted **any-side**: 170 fail on both files |
-| internal files clean | 89 |
-| internal files failing | 49 — 18 on a unit shape alone, 15 on a unit shape and the constant of action, 15 on the constant of action alone, 1 on the sentence alone |
-| files failing | 409 — 360 physics, 49 internal. Decomposed by cause: **402 on a unit shape**, **0 on markup**, **7 on the sentence alone** |
-| the constant of action, files / occurrences | 247 $\hbar$ + 180 $h$ / 1 654 + 1 660 |
-| files carrying the sentence | 223 |
+| pairs clean | 863 — of the 181 that fail, 0 fail on markup alone and 0 on the sentence alone |
+| pairs failing | 181 — **181 on a shape** (48 on a unit shape alone, 96 on a unit shape and the constant of action, 37 on the constant of action alone), **0 on markup alone**, 0 on the sentence alone. Counted **any-side**: 163 fail on both files |
+| internal files clean | 90 |
+| internal files failing | 48 — 18 on a unit shape alone, 15 on a unit shape and the constant of action, 15 on the constant of action alone, 0 on the sentence alone |
+| files failing | 392 — 344 physics, 48 internal. Decomposed by cause: **391 on a shape**, **0 on markup**, **1 on the sentence alone** |
+| the constant of action, files / occurrences | 243 $\hbar$ + 180 $h$ / 1 644 + 1 660 |
+| files carrying the sentence | 240 |
 
 **Reading the table.** A *pair* fails if either file does; a *file* fails if it has a hard shape or a missing sentence;
-a *class* is a pair, and the three classes sum to the 188: 52 + 99 + 37 — plus two pairs that fail on the sentence alone,
-which is 190. **No pair fails on markup any more.** The class split is computed on the **union**
+a *class* is a pair, and the three classes sum to the 181: 48 + 96 + 37, and every failing pair still fails on a shape —
+the last two sentence-only pairs closed in the twenty-seventh session. **No pair fails on markup any more.** The class split is computed on the **union**
 of both files' hard shapes, which is why clearing one side of a pair does not move the class — the pair is the unit,
 the file is the work. **Markup is a file's shape, not a pair's class**: a `$` written in the wrong place is the same
 defect whether or not the page still carries a constant, so it is counted once per file and never inside the three
@@ -499,6 +499,76 @@ Class B's sites rose 2 507 → 2 544 for the same reason — the Hawking, black-
 $\frac{h\,\kappa}{4\pi\,\pi\,c\,k_{B}}$ in every display and every table row, and none of those sites was counted
 before this session.
 
+**Measured after the twenty-seventh session** (ten pairs closed, five sentences written, and the sentence rule
+questioned before it was used). The session was asked to use its judgment on the one open question in the note — whether
+the brief's "every migrated page carries the sentence" or §*The Sentence, Once*'s "only a page with a number of Planck
+units" is authoritative — and the judgment is that the second is the brief read correctly, for a reason that had to be
+measured rather than argued.
+
+**The sentence question, and the measurement that answered it.** The test of "a page with a number" is not "a page with
+an exponent": the first count taken this session read **365 clean files carrying a power-of-ten number and no
+sentence**, which looked like a compliance gap big enough to force a policy choice. Reading nine of them showed what the
+exponent rule had swept up — `verified to $3.3\times10^{-16}$`, `preserved to $9\times10^{-16}$`, `agree with relative
+difference $3.3\times10^{-4}$`, `a residual of $3.1\times10^{-42}$` — **numerical residuals, which are tolerances and not
+quantities, and which the instrument already excludes by context** (`RESIDUAL`, and the `to`-preposition rule). The
+honest count is nine files, not 365: eight are residuals of exactly that kind, and the ninth
+(`fixing-the-representative-in-the-electroweak-theory…`) is failing on its own $\mathrm{kg}$ and $\mathrm{TeV}$ sites
+and takes no sentence until they are converted. **There is no sentence gap, and the rule is unchanged**: the trigger is
+the first number of Planck units, the placement is the first display or table where a reader meets one, and a page with
+no such number takes none. My 365 was a regex, not a measurement; it is in the corrections log with the reason.
+
+**Ten pairs closed, all by substitution, both instruments at zero on every candidate.** Eight needed a conversion and two
+needed only the sentence.
+
+| pair | sites | conversions |
+|---|---|---|
+| `two-thresholds-in-one-row-the-decoupling-limit-above-m-vr` | 1 | $250\ \mathrm{TeV}\to8.17\times10^{-15}$ |
+| `the-factor-of-two-survives-and-the-coefficient-does-not` | 2 + 2 | $2\ \mathrm{GeV}\to6.54\times10^{-20}$, $1.27\ \mathrm{GeV}\to4.15\times10^{-20}$; **$\ln(1.27/2)$ does not move** — a ratio of two energies is the same ratio in any units, which is the check that the two conversions agree |
+| `the-quark-loop-is-the-whole-difference…` | 3 + 0 | $2.53\times10^{-28}\ \mathrm{kg}\to4.64\times10^{-21}$, and the page's own equality survives: $142\ \mathrm{MeV}$ gives $4.64\times10^{-21}$ too; $87\ \mathrm{MeV}\to2.84\times10^{-21}$ in prose and in the table |
+| `four-corners-on-four-coordinates…` | 2 | $\hbar^{2}/2m\to\frac{1}{8\pi^{2}m}$; one centimetre $\to2.47\times10^{32}$, and the page's $6.1\times10^{-12}$ is unchanged by it |
+| `the-euler-and-continuity-equations-in-biquaternionic-form` | 2 | "there is no $\frac{h}{2\pi}$" $\to$ "there is no $\frac{1}{2\pi}$" — the remark is about a factor, and the factor is now a number; $t'=r'_{t}/c$ "the time in seconds" $\to t'=r'_{t}$, because $c=1$ is what made the two the same number |
+| `what-the-counting-counts…` | 6 + 5 | every $\hbar^{2}\to\frac{1}{4\pi^{2}}$; every $\hbar^{2}/2m\to\frac{1}{8\pi^{2}m}$, including the display and the "coefficient" sentence that names it |
+| `two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget` | 2 + 1 | $1\ \mathrm{GeV}\to3.27\times10^{-20}$; $\frac{h}{2\pi}\to\frac{1}{2\pi}$, the form the corpus already prints for the loop expansion (`the-empty-coefficients…`: "the loop expansion is an expansion in $\frac{1}{2\pi}$") |
+| `why-the-angle-is-a-parameter-and-not-a-corner` | 2 + 1 | $10^{-26}\ e\,\mathrm{cm}\to8.4\times10^{4}$: one $e\,\mathrm{cm}$ is $8.4119\times10^{30}$ in Planck units ($q_{P}=11.7e$, one centimetre $=2.47\times10^{32}l_{P}$), so the bound the page compares against becomes a number it can print |
+| `the-angle-the-classical-limit-cannot-see…` | 0 + 0 | sentence only, at the paragraph that first quotes $7\times10^{-24}$ |
+| `three-corners-never-mention-a-mass` | 0 + 0 | sentence only, before the table row that first quotes $9.0\times10^{-48}$ |
+
+**The counting pair is why the pair, not the file, is the unit.** Its physics side closed in one pass and the mirror
+carried the same five $\hbar$ sites; the sweep read the pair at four sites after the first edit, and the session nearly
+booked it closed. The gate is right and the habit was wrong: **a pair is clean when both sides are.**
+
+**A third sentence-only pair was left open, and deliberately.** `the-bound-that-becomes-zero` took the sentence on its
+mirror, and its physics side still carries five $\mathrm{GeV}$ sites in a table that the sentence does not answer. A
+sentence written to close a file whose units are still dimensionful would be the note's own warning made concrete — a
+page can be clean and not be done — so the mirror is written and the pair stays in the queue.
+
+**Two instrument corrections, both found by the runbook failing its own check.** (1) **The span checker counted dollars
+inside inline code.** A `$` in a code span is a quotation of the character — the corpus's rule since §*M*, and what the
+sweep's masking step already does — but the checker stripped only fenced blocks, so the note's own quotations of the
+defect paired with the prose around them and reported three failures that no renderer would produce. With inline code
+stripped the note reads **1 749 spans, 0 failed**, and the corpus files do not move (155 and 221 spans on the two pages
+re-checked, both unchanged): the correction removes false failures and no real one. (2) **The `mixed` shape hides
+tesla.** `the-deleted-f-four-tower…` prints `$10^{2}$ T` in prose and `$cB_{\mathrm c}=1.3\times10^{18}$ V/m` in a
+notation table; both are dimensionful numbers, the first is scored `mixed` and therefore review-level, and the second is
+`bare`. The pair is now the only file in the corpus failing on the sentence alone, and it is left failing on purpose:
+**no entry in §*The Conversion Entries* covers tesla or the volt per metre**, so the field unit has to be derived
+($E_{P}$ from $q_{P}$ and $l_{P}$, and unrationalized $\epsilon_{0}$ decides whether a $4\pi$ belongs), and that is a
+reading pass rather than a substitution.
+
+| | after the twenty-sixth session | after the twenty-seventh |
+|---|---|---|
+| failing files | 409 — 360 physics, 49 internal | **391 — 343 physics, 48 internal** |
+| failing files by cause | 402 unit, 0 markup, 7 sentence | **390 unit, 0 markup, 1 sentence** |
+| failing pairs (any-side / both-side) | 190 / 170 | **180 / 163** |
+| pairs failing on a shape (A / B / C) | 52 / 99 / 37 | **48 / 96 / 36** |
+| their sites | 1 581 / 2 544 / 942 | **1 573 / 2 537 / 932** |
+| their files | 101 / 184 / 71 | **94 / 180 / 69** |
+| pairs clean | 854 | **864** |
+| $\hbar$ occurrences / files | 1 654 / 247 | **1 640 / 242** |
+| $h$ occurrences / files | 1 660 / 180 | 1 660 / 180 |
+| sentences | 223 | **240** |
+| markup sites / files | 0 / 0 | 0 / 0 |
+
 **Measured after the twenty-fifth session** (four render repairs, seven pairs closed, one instrument check added). The
 session was asked to correct the defects, continue the pass and say what remains, and it did them in that order; the
 second changed the failing count more than the first.
@@ -518,7 +588,8 @@ second changed the failing count more than the first.
 
 **The four render repairs, and what each one was.** The KaTeX pass over every span failed on four files when the session
 began; all four were markup, none was a unit. (1) `the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant`
-and its mirror: `8.2527\times10^{-61}$$,` — one `$` too many closing an inline span in paragraph prose. **The pair had
+and its mirror: an inline span holding `8.2527\times10^{-61}` and then two closing dollar signs, one too many, in
+paragraph prose. **The pair had
 been held for two sessions over that single character**, because no sweep shape can see it and the renderer was not part
 of the gate. It now reads 321 spans and no failure, and its mirror 61. (2) `the-newtonian-limit-closing-the-chain_simplified`: `16\piM`,
 where a substitution of `\pi\,M` lost its thin space and glued a capital onto the command; KaTeX reads `\piM` as an
@@ -1538,8 +1609,9 @@ only, its $c$-pass still open, so the instrument calls it clean and the count do
 have moved it since: the $\varepsilon_{\mathrm{cls}}$ rewriting, the velocity quotient, the two value passes on the
 action constant, the twenty-third session's pass on the constant in a denominator, the twenty-fourth session's
 nineteen pages and two bulk forms, the twenty-fifth session's six pairs and one new check, and the twenty-sixth's
-eighth `action` alternative, six pairs and the whole markup class. 308 failing pairs read **190** today, 606 failing
-files read **409**, and the constant-only class reads **37 pairs, 71 failing files, 942 sites** (§*C*). **The markup
+eighth `action` alternative, six pairs and the whole markup class, and the twenty-seventh's ten substitutions and
+five sentences. 308 failing pairs read **180** today, 606 failing files read **391**, and the constant-only class reads
+**36 pairs, 69 failing files, 932 sites** (§*C*). **The markup
 row is empty for the first time**: no pair and no file fails on a `$` (§*M*), so the difference between 308 and 190 is
 unit work and the instrument, not parity. The rows are left as they were measured so that each session's delta stays
 checkable against the paragraph that records it. The internal rows move with the same passes: 50 failing internal files
@@ -1573,21 +1645,20 @@ countings are the hard ones), and a small tail of $h^{2}$ under $d^{3}p$. **No p
 its claim except the seven power-counting pages and `the-chain-after-the-action-from-the-integral`.** That is the
 measure of how much of the corpus is arithmetic and how little is argument.
 
-**Where the queue stands after the twenty-fifth session.** A reads 52 pairs, B 99 and C 38, and C carries 943 sites
-— the counter's union rule, which reproduces last session's C exactly (43) and puts five of its A/B pairs on the other
-side of that line (§*Status*). Class A's 52 pairs hold 1 581 sites in 101 files: 1 / 5 / 3 / 32 / 11 over 1 / 2–5 /
-6–15 / 16–40 / 41+, so **the class is eight tenths in the 16–40 and 41+ bands**, beginning at
-`the-landau-pole-triviality-and-vacuum-stability` (103), `the-lamb-shift-in-three-terms` (71) and
-`hadron-structure-from-qcd-the-bound-state-problem` (70). The 2–5 band's five pairs are still the two held pages of
-§*H* item 5 and three others. Class B is 99 pairs in 184 files and 2 507 sites — 10 / 33 / 42 / 14 over 2–5 / 6–15 /
-16–40 / 41+ — and still spends *more* of the constant than C does. Class C's 37 pairs are 71 files and 942 sites:
-0 / 12 / 20 / 6 over 2 / 6–15 / 16–40 / 41+, its cheapest page at nine sites and its head at 56
-(`the-schrodinger-equation-in-biquaternionic-form`), so the cheap tail the twenty-fourth session emptied has not grown
-back. Internal is 49 failing files: 18 / 15 / 15 / 1 sentence, and no markup file at all.
+**Where the queue stands after the twenty-seventh session.** A reads 48 pairs in 94 files and 1 573 sites —
+0 / 2 / 3 / 32 / 11 over 1 / 2–5 / 6–15 / 16–40 / 41+, so **the 16–40 band is still the head and the 41+ band has
+grown**; `the-landau-pole-triviality-and-vacuum-stability` is still the largest page at 103, then
+`the-lamb-shift-in-three-terms` at 71, and the cheapest pair left is `the-deleted-f-four-tower…` at two, held for its
+field unit (§*The Conversion Entries*). B is 96 pairs in 180 files and 2 537 sites — 0 / 7 / 32 / 41 / 16 — and still
+spends more of the constant than C does; its head is `the-three-wavenumbers-of-a-particle` at 214 and its cheapest
+`the-spin-that-does-not-precess-bmt-with-no-field` at two, which is two review-level sites and one bare metre away from
+being a substitution. C is 36 pairs in 69 files and 932 sites — 0 / 1 / 10 / 19 / 7 — with `the-chain-of-the-massless-scalar-case`
+at nine as the cheap end and `the-schrodinger-equation-in-biquaternionic-form` at 56 as the head. Internal is 48 failing
+files: 18 / 15 / 15 / 0 sentence, and no markup file at all.
 
-**Read the table as two independent queues that share one rule.** Physics: 235 failing pairs, 408 failing files.
-Internal: 49 failing files out of 138. Together 457 failing files — of which 403 carry a unit shape and 53 a markup
-break — and, on the unit side, 5 030 sites to remove.
+**Read the table as two independent queues that share one rule.** Physics: 180 failing pairs, 343 failing files.
+Internal: 48 failing files out of 138. Together 391 failing files — of which 390 carry a unit shape and 1 the missing
+sentence — and, on the unit side, 5 042 sites to remove.
 **The class split is the $\varepsilon_{\mathrm{cls}}$ pass, not new work**: a pair whose only action constant was the
 classical-limit writing has no constant left to remove and has moved from B or C into A or into the clean count.
 (The review row counts the pairs and files that pass: 19 files, all physics, and it is not work. Its pairs are
@@ -1614,7 +1685,7 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 52 pairs, 1 581 sites, and the 16–40 band is the head
+### A. Physics, a unit shape and no $\hbar$ — 48 pairs, 1 573 sites, and the 16–40 band is the head
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
@@ -1648,7 +1719,7 @@ phenomenology series — running couplings, hadron structure, the Landau pole, t
 PMNS matrix, the tree amplitudes — where every page quotes its scales in $\mathrm{GeV}$ and $\mathrm{MeV}$ and the
 band counts the occurrences, not the difficulty.
 
-### B. Physics, a unit shape and $\hbar$ — 99 pairs, 2 544 sites, order inside the pair
+### B. Physics, a unit shape and $\hbar$ — 96 pairs, 2 537 sites, order inside the pair
 
 **$\hbar$ first, then the units, then the sentence.** The $\hbar$ pass rewrites displays, and the sentence must land at
 the first number of Planck units, which the rewrite can move; placing it first means moving it twice. Bands: 0 / 10 /
@@ -1659,7 +1730,7 @@ and `the-spin-that-does-not-precess-bmt-with-no-field` — and its head is 214 s
 session without a line being written to most of it: the new action rule sees the $h\kappa$ and $h a$ of the Hawking,
 black-hole and Unruh pages, in every display and every table row, and none of those was counted before.
 
-### C. Physics, the action constant only — 37 pairs after eight passes
+### C. Physics, the action constant only — 36 pairs after eight passes
 
 **The convention is in §*The Five Replacements*, and it is now applied wherever the substitution is the whole job.**
 The constant is a *number* here, so every site is one of nine turns:
@@ -1755,9 +1826,9 @@ paragraph breaks, so it is committed on its own, apart from any unit change, and
 
 **This note had five of them**, in its own prose, at the energy density, the $e\cdot\mathrm{cm}$ unit, the Doppler
 $u=1/\lambda$, and the two halves of the Weinberg conversion — running the new check on the file that describes it was
-the cheapest possible test, and it found them all. A sixth was a literal `$` quoted in a correction row (`"5\$ GeV"`);
-that one is escaped, not joined, which is the other repair rule: **a `$` that means the character takes a backslash, a
-`$` that means a delimiter takes a line.**
+the cheapest possible test, and it found them all. A sixth was a literal dollar sign quoted from a correction row;
+that one is escaped, not joined, which is the other repair rule: **a dollar sign that means the character takes a
+backslash, one that means a delimiter takes a line.**
 
 ### D. The internal articles — 49 failing files, no pairs, never counted before
 
@@ -1984,8 +2055,8 @@ because it was force-added. A report that exists on one disk is not an audit tra
    three repair rules were not obvious: the two-line join, the three-line join, and the bracket that holds two spans.
 
 **The counter's reading, 2026-12-06, against the recounts in this section.** The distributions quoted in items 1 and 4
-were measured with the note's own recount; the instrument now reads A **1 / 5 / 3 / 32 / 11** over 1 / 2–5 / 6–15 /
-16–40 / 41+, B **0 / 10 / 32 / 41 / 16** and C **0 / 0 / 11 / 19 / 7**, with the head names in §*Status*. **Where the two
+were measured with the note's own recount; the instrument now reads A **0 / 2 / 3 / 32 / 11** over 1 / 2–5 / 6–15 /
+16–40 / 41+, B **0 / 7 / 32 / 41 / 16** and C **0 / 1 / 10 / 19 / 7**, with the head names in §*Status*. **Where the two
 disagree, the counter is the measurement and the recount is the history**: the queue's order is unchanged — the 16–40
 band is still the head of A and the power counting still closes C — but the band sizes in item 1 are the note's, not
 today's.
@@ -2121,6 +2192,9 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a mirror's migrated value is its article's | not when the pair was migrated on one side only. `the-lagrangian-and-the-weak-force_simplified` carried $M_W=1.2878\times10^{-8}$ **J** from a pre-queue commit while its article still read $80.378\ \mathrm{GeV}$ — the same constant in two systems, in one pair. The sweep had been printing it as `bare 8: J` for two sessions and no session opened the pair. **A `bare` hit in a mirror is a disagreement with the article, not a formatting slip.** |
 | `\pi` followed by a letter is the gate's business only when it closes a bracket | the rule fires on any letter, so products with a *variable* need the thin space too: `2\pi i\nu`, `2\pi\nu`, `2\pi\,n/\beta`, `4\pi\,M_W/g`. Six occurrences across two table rows of `ai-physics-review` and one display of the weak-force page; the gate is right and the space is the fix. |
 | a logarithm's argument is a dimensionful number | and it carries no unit token, so neither instrument sees it. `dimensional-transmutation` prints `\ln(91.2/0.087)=6.95` with the energies bare: the sweep sees no shape and the gate no token, and the pair shipped both on the first pass. **After the units are gone, scan the old numerals by value**; a logarithm takes a ratio, so its value is also the check that the entries are right (`\ln(6.5353e-20/4.6400e-21)=2.6451`, `\ln(2.9801e-18/2.8428e-21)=6.9549`) |
+| a power-of-ten number is a number of Planck units | it is not, and the mistake was mine. A regex for any `\times10^{n}` found 365 clean files "carrying a quantity and no sentence"; every one of the nine read was a **residual** — verified to $3.3\times10^{-16}$, preserved to $9\times10^{-16}$, agreement to $3.3\times10^{-4}$ — and the instrument's `has_quantity` already excludes them by context. The true count of files with a Planck-scale literal and no sentence is **nine**, eight residuals and one page failing on its own units. The sentence rule was right; the count was a regex |
+| the span checker reads inline code | it does not, and no renderer does. A dollar sign inside backticks is a quotation of the character, and the sweep's masking step strips those spans; the checker stripped fenced blocks only, so the note's own three quotations of the defect were reported as three KaTeX failures. With inline code stripped: 1 749 spans, 0 failed, and the corpus counts unchanged |
+| a review-level `mixed` hit is not work | it can be the only shape that sees a dimensionful number. `$10^{2}$ T` on `the-deleted-f-four-tower…` is a tesla and scores `mixed`, while the same page's `$cB_{\mathrm c}=1.3\times10^{18}$ V/m` scores `bare`. Tesla has no entry in §*The Conversion Entries*, so the page waits for a derived field unit rather than closing on the sentence alone |
 | a number's unit can sit on its neighbour | "the two numbers `$87$` and `$142$` MeV": the unit closes the second number only, and a string replace of `142 MeV` leaves `87` standing. The sweep's `mixed` row caught the half-converted line and a scan for the old numeral caught the rest. **When a sentence lists numbers and one unit, convert them as a group** |
 | a reciprocal unit takes the reciprocal entry | `\mathrm{MeV^{-4}}` coefficients of the Wilson page multiply by `1/(3.267634e-14)^{4}=8.77e53`, not by `1e-56`; the page's own ratio `1.2e8/2.54e-47=4.7e54` is the check. The same rule in reverse for a potential in `\mathrm{GeV^{-1}}`: `4.8706e18` per inverse GeV, because that entry is `1/(2\pi l_P)` |
 | a `\mathrm{J}` followed by `(` or `_` is an involution, not a joule | `\mathrm{J}_{0}`, `\mathrm{J}_{J}`, `\mathrm{J}(T)` are the involution of the rotations page, and a joule is never subscripted. The gate masks that form only; measured, eight files carry it and every unsubscripted `\mathrm{J}` in the corpus is a joule. `the-rotations-the-boosts-and-the-groups` |
