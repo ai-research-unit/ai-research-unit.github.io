@@ -1,6 +1,6 @@
 # electroweak-precision-observables-the-oblique-parameters-s-t-u
 
-Class A, **14 hard rows and 19 unit sites** (article 14/15, mirror 5/9). Every scale on the page is in kilograms, one
+Class A, **14 hard rows and **25 hard unit sites** (19 replacement strings)** (article 14/15, mirror 5/9). Every scale on the page is in kilograms, one
 bracket is in $\mathrm{kg}^2$, one table header declares a unit, and the prose says "quoted to the kilogram".
 
 ## Values

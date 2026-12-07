@@ -1,6 +1,6 @@
 # the-weak-force-in-biquaternionic-form
 
-Class A, **14 hard rows and 21 unit sites** (article 14 / 15, mirror 7 / 7). Two rates in seconds, a contact in
+Class A, **14 hard rows and **25 hard unit sites** (21 replacement strings)** (article 14 / 15, mirror 7 / 7). Two rates in seconds, a contact in
 $\mathrm{TeV}^{-2}$, and a mass in kilograms printed beside a coupling in $\mathrm{TeV}^{-2}$ in one sentence.
 
 ## Values

@@ -20,11 +20,11 @@ number; see the seventeenth-session block for the switch and its cost.
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 730 |
-| pairs failing | 314 — 50 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
+| pairs clean | 733 |
+| pairs failing | 311 — 47 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
 | internal files clean | 85 |
 | internal files failing | 52 — 19 on a unit shape alone, 15 on a unit shape and $\hbar$, 18 on $\hbar$ alone, 0 on the sentence alone |
-| files failing | 625 — 573 physics (two of them the sentence alone), 52 internal |
+| files failing | 619 — 567 physics (two of them the sentence alone), 52 internal |
 | $\hbar$-bearing files / occurrences | 482 / 2706 |
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
@@ -238,6 +238,62 @@ Weinberg page carried $M_Z=1.6256\times10^{-25}$ **kg** — an SI mass that is t
 **The gate threw one false failure.** `§V.B` in a reference lists was read as "section mark followed by $V$", i.e.
 volts. The placeholder is now a private-use character; the old rule's measured cost over the whole corpus was
 **one file**, the Lorentz-rotation page, so the correction moves no other page's status.
+
+**Measured after the twentieth session** (three physics pairs, six files: 25 + 25 + 25 = **75 hard unit sites**, all
+measured on the blobs at `2c06d2699`). Failing files 625 → **619**, failing pairs 314 → **311**, class A 50 → **47** with
+its unit numbers 2522 → **2447** (= 2522 − 75). B and C are untouched. Sweep hard rows 6 220 distinct (line, shape);
+files carrying the sentence 205 → **211**.
+
+**The three pairs.** `the-weak-force-in-biquaternionic-form` (two lifetimes in seconds, a contact in $\mathrm{TeV}^{-2}$,
+and a companion page that had already been migrated); `electroweak-precision-observables-the-oblique-parameters-s-t-u`
+(kilograms throughout, one bracket in $\mathrm{kg}^2$, a table header declaring a unit);
+`the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet` (**the first page written in
+lengths** — cm, mm, m — plus a phase in `rad`).
+
+**Ten findings.**
+
+1. **A length page converts itself, four times over.** The ray-limit page's central line is
+   $\varepsilon=\lambda/(2\pi L)$ with $\lambda$ in metres and $L$ in centimetres. Converted, both numbers change by
+   $2.468\times10^{34}$ and the answer does not move: $6.1466\times10^{-12}$ against the printed $6.1\times10^{-12}$. Do
+   it for the electron, the proton, the top and $N_F$, and **any single mis-entry shows up in at least three of the
+   four**.
+2. **A column divided by one length tests every row of it.** The mirror's carrier table has $\lambda_m$ in one column and
+   $\varepsilon$ in the next; dividing each converted wavelength by the same converted $L$ reproduces $6.1$, $3.3$,
+   $1.8\times10^{-12..-17}$ — the printed column. A table is the cheapest check in the corpus, because one apparatus
+   number is shared by every row.
+3. **`rad` is not converted, it is deleted.** A radian is a ratio of two lengths, so the number is already a pure number;
+   "$3.8\times10^{-11}$ rad" becomes "$3.8\times10^{-11}$" and "the budget in radians" becomes "the budget, a pure
+   number". **A banned unit word can be dropped rather than replaced when the quantity never had a dimension.**
+4. **A reciprocal pair of entries must multiply to one.** $\delta\rho=N_cG_Fm_t^2/(8\sqrt2\pi^2)$ is dimensionless, so
+   $G_F$ in $\mathrm{TeV}^{-2}$ and $m_t^2$ must carry reciprocal entries: $1.0924\times10^{34}\times(5.6429\times10^{-18})^{2}=0.3478$,
+   and the page's own $9.3\times10^{-3}$ follows. **When a page multiplies an inverse squared energy by a squared mass,
+   the conversion has a built-in check that no single number can give.**
+5. **$\mathrm{kg}^2$ is the square of the entry, and the page's bracket proves the exponent.** $9.47\times10^{-50}\ \mathrm{kg}^2$
+   $\to3.1818\times10^{-35}$ against $m_t^2=3.1842\times10^{-35}$: the printed bracket *is* $m_t^2$ to the page's two
+   figures. Same rule as $\mathrm{eV}^2$ and $\mathrm{kg}^3$; **the third power-or-square page in a row, and the first
+   where the squared quantity is printed beside its own base.**
+6. **A table can put two units on one line and say nothing.** `$M_W$, $M_Z$ | $80.377$ and $1.62557\times10^{-25}$ kg`:
+   one mass in $\mathrm{GeV}$, one in $\mathrm{kg}$, no label. The conversion resolves it — $1.62557\times10^{-25}$ kg is
+   $2.97968\times10^{-18}=91.1876$ GeV exactly, so the kilogram belongs to $M_Z$ and the $\mathrm{GeV}$ to $M_W$.
+   **Where a row mixes units, the converted numbers say which is which; a migration that guessed would have swapped two
+   particles.**
+7. **A page already migrated is the reference for its neighbour.** The weak-force page defers to the $W$/$Z$ page for
+   the bosons, and that page is done. Its $G_{\mathrm F}\to1.0924\times10^{34}$ and $v\to8.0456\times10^{-18}$ are adopted
+   **digit for digit** instead of recomputed, so two companion pages cannot drift apart — and $M_W$ in kilograms, the one
+   entry the companion already converted, now agrees with it.
+8. **Prose says the unit too.** "the reference mass must be quoted to the kilogram" is not a shape either instrument
+   sees; it becomes "to four figures", which is what the sentence means (**a tolerance on a mass is not a unit**).
+9. **"a meter of chiral structure" is a gauge.** The `word` shape fires on a synonym, not a unit. It is reworded to "a
+   measure of": **a word that reads as a unit is worth a synonym even when it is innocent.**
+10. **The class B and C rows of the status table had been counting soft hits.** B's 1 979 and C's 1 310 included 32
+    review-level tokens that the `hard` flag marks false, while the A row had always been measured on hard. All four rows
+    are now on one basis — **A 2 447, B 1 947 + 1 120, C 1 350, internal 357 + 375 + 129 + 107** — and the block says so.
+    This is the same class of artifact as the eighteenth session's shape-sum, found the same way: by a total that would
+    not reconcile with its parts.
+
+**A gate family, unchanged.** Six `\pi`-followed-by-a-letter hits on the ray page (`2\pi L`, `2\pi w`,
+$\lambda/(2\pi L)$) and two in the weak-force page (`m_\pi m_l`) — all products, all fixed by the thin space, all
+invisible to the sweep. Gate `[6]` is the most frequent failure left in a page that has been through the units.
 
 **Measured after the nineteenth session** (five physics pairs, both sides each: 10 files; no gate change). Failing files
 635 → **625**, failing pairs 319 → **314**, class A 55 → **50** with its unit numbers 2635 → **2522**. The five pairs'
@@ -945,28 +1001,29 @@ only, its $c$-pass still open, so the instrument calls it clean and the count do
 
 | class | pairs | files | numbers left | $\hbar$ left |
 |---|---|---|---|---|
-| **A.** physics, a unit shape, no $\hbar$ | 50 | 99 | 2522 | 0 |
-| **B.** physics, a unit shape and $\hbar$ | 116 | 221 | 1979 | 1160 |
-| **C.** physics, $\hbar$ only | 148 | 251 | 0 | 1310 |
+| **A.** physics, a unit shape, no $\hbar$ | 47 | 93 | 2447 | 0 |
+| **B.** physics, a unit shape and $\hbar$ | 114 | 219 | 1947 | 1120 |
+| **C.** physics, $\hbar$ only | 150 | 255 | 0 | 1350 |
 | **S.** physics, the sentence alone | 0 | 0 | 0 | 0 |
 | **review only**, false positives read and dismissed | 21 | 42 | 0 | 0 |
 | **D1.** internal, a unit shape, no $\hbar$ | — | 19 | 357 | 0 |
 | **D2.** internal, a unit shape and $\hbar$ | — | 15 | 375 | 129 |
 | **D3.** internal, $\hbar$ only | — | 18 | 0 | 107 |
 | **S.** internal, the sentence alone | — | 0 | 0 | 0 |
-| clean | 730 | 1515 | — | — |
+| clean | 733 | 1521 | — | — |
 | clean internal | — | 85 | — | — |
-| **total** | **1044** | **2225** | **5249** | **2706** |
+| **total** | **1044** | **2225** | **4394** | **2470** |
 
-**Where the queue stands after the nineteenth session.** Class A's head is the 16–40 band, twenty-three pairs, and it
-now begins at 25: `electroweak-precision-observables-the-oblique-parameters-s-t-u`,
-`the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet` and
-`the-weak-force-in-biquaternionic-form`, then 26 and two at 28. The 21–24 pairs are gone. The 6–15 band is still the two
-held pages in §*H* item 5; the 41+ band is twenty-five pairs and begins at `no-confinement-above-m-c` (41). Class B and
-class C have not been touched at all, and the internal corpus is unchanged at 52.
+**Where the queue stands after the twentieth session.** Class A is 47 pairs and 2 447 units. Its head is the 16–40 band,
+now twenty pairs beginning at 26: `the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form`, then
+`the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged`, `the-parton-model-and-deep-inelastic-scattering`
+and `the-threshold-scales` at 28 each. **The 21–25 range is empty**: three sessions have taken 21, 22, 24 and 25, and the
+cheap end of the band is gone. The 6–15 band is still the two held pages of §*H* item 5; the 41+ band is twenty-five
+pairs and begins at `no-confinement-above-m-c` (41). Class B (114 pairs, 1 947 units and 1 120 $\hbar$) and class C
+(150 pairs, 1 350 $\hbar$) have not been touched at all, and the internal corpus is unchanged at 52.
 
-**Read the table as two independent queues that share one rule.** Physics: 314 failing pairs, 573 failing files.
-Internal: 52 failing files out of 137. Together 625 failing files, 5249 unit shapes and 2706 $\hbar$ to remove.
+**Read the table as two independent queues that share one rule.** Physics: 311 failing pairs, 567 failing files.
+Internal: 52 failing files out of 137. Together 619 failing files, 4 394 unit shapes and 2 470 $\hbar$ to remove.
 (The review row counts the pairs and files that pass: 19 files, all physics, and it is not work. Its pairs are
 inside the 714 clean pairs, not additional to them. The clean row counts *files good*, 1487, which is not twice the
 clean pairs: 59 files are clean inside a pair whose other file still fails, and that is why 2×714 does not reach it.
@@ -980,13 +1037,13 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 50 pairs, and the 16–40 band is the head
+### A. Physics, a unit shape and no $\hbar$ — 47 pairs, and the 16–40 band is the head
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 0 | 0 | 2 | 23 | 25 |
+| pairs | 0 | 0 | 2 | 20 | 25 |
 
-Measured at the nineteenth session's head, on the hard flag. The one- and two-to-five bands are **empty**:
+Measured at the twentieth session's head, on the hard flag. The one- and two-to-five bands are **empty**:
 `su4-fluid-equations-from-the-primordial-action` (1 hit) and `the-content-meter-and-the-size-of-the-truncation`
 (2 hits) were review-only and left the class with the definition switch, which is why the old row read 1 / 1. The
 6–15 band holds only the two held pages, and the
@@ -1319,6 +1376,14 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a prefactor in an exponential is converted, the exponent is not | `M_pole=2.33e5 e^{-9.014}` → `7.6136e-15 e^{-9.014}`, and `e^{645.8}=10^{280.5}` stays whole while `10^{280}` GeV → `3.2676e260`. Split one display into scale and exponent and convert only the scale |
 | two units, one scale | `200 MeV` and `0.2 GeV` are the same `Λ_QCD` and both become `6.5353e-21`; `250 TeV` is `M_VR`. The dimensionless form **merges scales a page wrote twice without saying so**, and a mismatch is an error in one entry |
 | an SI unit among high-energy units is a stopped conversion | `$1.426\,13\times10^{-25}$ kg` on a page whose every other scale is TeV is the $M_Z$-in-kg fingerprint again: a unit that is not the page's native one is where a pass stopped. Check it against the page's own entry, $1.426\,13\times10^{-25}\times1.833\,009\times10^{7}=2.6141\times10^{-18}$, which is the $W$'s mass, and against $M_{\mathrm{VR}}/m_{\text{composite}}=3125$, the "more than three orders" the page claims |
+| a length page checks itself several times over | $\varepsilon=\lambda/(2\pi L)$ converts both lengths and the answer is unchanged; four such ratios on one page (`the-ray-limit…`). **Convert every length on a length page and read the ratios** — one wrong entry fails three of them |
+| `rad` is deleted, not converted | a radian is a length over a length, so $3.8\times10^{-11}$ rad is already a pure number. Delete the word; do not multiply by anything |
+| a reciprocal pair of entries must multiply to one | $\delta\rho=N_cG_Fm^2/(8\sqrt2\pi^2)$ needs $G_F$ in $\mathrm{TeV}^{-2}$ and $m^2$ in mass²: $1.0924e34\times(5.64e-18)^2=0.3478$. **A dimensionless combination of two converted numbers is a test neither number can pass alone** |
+| a squared or cubed unit is checked by its own base | $9.47e-50\ \mathrm{kg}^2\to3.1818e-35$ against $m_t^2=3.1842e-35$; $1.34e-82\ \mathrm{kg}^3$ checked by the page's cube root. **Fold the power into the entry and look for the page's own base or root** |
+| a table row can mix two units on one line | `$M_W$, $M_Z$ | $80.377$ and $1.62557e-25$ kg`: the conversion says which is which ($M_Z$ = $91.1876$ GeV exactly). **Never assign the unit by position** |
+| a page already migrated fixes its neighbours' digits | adopt $G_F\to1.0924e34$, $v\to8.0456e-18$ from the $W/Z$ page rather than recomputing, so companion pages cannot drift |
+| prose states a unit as a tolerance | "quoted to the kilogram" is not a shape either instrument sees; it becomes "to four figures" |
+| a word that reads as a unit is worth a synonym | "a meter of chiral structure" is a gauge; "a measure of" is correct and unambiguous |
 | a mixing factor is not a unit | `$M_X\gtrsim271\,C\ \mathrm{TeV}$` is $271$ TeV times a generation-mixing factor, so it becomes `$M_X\gtrsim8.8553\times10^{-15}\,C$` and $C$ stays outside the number. **Pattern the whole product, not the number and its unit**; a replace of `271 TeV` alone leaves the factor on the wrong side of the number |
 | a statement about printed numbers is rewritten, not converted | `$\gamma=5/3$, $10/\gamma=6$, $6/\gamma=3.6$` is a relation among numbers the page prints, so it takes the converted numbers on both sides: `$2.4683\times10^{35}/\gamma=1.4810\times10^{35}$`, `$1.4810\times10^{35}/\gamma=8.8859\times10^{34}$`. Leaving `10` and `6` states a relation the page no longer contains |
 | the convention sentence must not land inside a list | on the gauge-groups mirror the first Planck number is inside a list of band descriptions; the first insertion sat between items 1 and 2. **Put it above the structure**, never between two items of it |
