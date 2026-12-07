@@ -223,12 +223,10 @@ the session, so the five pages were the only lapses and no earlier session left 
 **What the six pairs were, in the order of the queue.** (1) `the-applications-of-qcd` — nine MeV energies, one of them
 cubed, and a GMOR check that does not close on the page's own inputs: $139^{2}92^{2}/(2\cdot7)=1.168\times10^{7}$ is
 $(227\ \mathrm{MeV})^{3}$, not $(270\ \mathrm{MeV})^{3}$, a factor $0.593$ no conversion moves. (2) `the-qcd-thermodynamics`
-— the first **energy density**, $0.42\ \mathrm{GeV/fm}^{3}$, where the length unit enters as $(2.468\,312\times
-10^{19})^{3}$ and the page's "factor of thirty" is the check. (3) `the-muon-at-gamma-…` — units **and** the $c$-pass in
+— the first **energy density**, $0.42\ \mathrm{GeV/fm}^{3}$, where the length unit enters as $(2.468\,312\times 10^{19})^{3}$ and the page's "factor of thirty" is the check. (3) `the-muon-at-gamma-…` — units **and** the $c$-pass in
 one edit, because $v/c$ is the page's coordinate: five shapes, every one a cancellation, every ratio after the arrow
 unchanged, which is the proof $c$ was not lost. (4) `ai-physics-review` — the index page, four scales in summary
-tables, and six `\pi`-adjacency thin spaces the gate required on two rows. (5) `the-gauge-identity` — $e\cdot
-\mathrm{cm}$, a unit that is charge **times** length, both factors moving; and an $\eta'$ check that does not close
+tables, and six `\pi`-adjacency thin spaces the gate required on two rows. (5) `the-gauge-identity` — $e\cdot \mathrm{cm}$, a unit that is charge **times** length, both factors moving; and an $\eta'$ check that does not close
 either ($\sqrt6\cdot180^{2}/92=862.6$ MeV against the printed $950$). (6) `the-lagrangian-and-the-weak-force` —
 $M_W$, $G_F$ in two units, and the mirror carrying $1.2878\times10^{-8}$ **J**.
 
@@ -291,8 +289,7 @@ in fact failing on $\hbar$, and two more that it put in C belong in B. The error
 the hand that wrote them; from this session the table is quoted from the sweep's own JSON, not from a note.
 
 **What the six pairs were.** `exercise-the-relativistic-doppler-effect` (16 — the first *wavelength* page: nm and one
-Hz, and $
-u=1/\lambda$ as the check, since $c=1$); `the-lorentz-transformation-as-a-biquaternionic-rotation` (16 — the
+Hz, and $u=1/\lambda$ as the check, since $c=1$); `the-lorentz-transformation-as-a-biquaternionic-rotation` (16 — the
 Earth's orbital speed, an arm, a wavelength and an **angle in arcseconds**, where $20.50''$ converts to
 $9.9387\times10^{-5}$ and that is exactly the page's own $v/c$); `three-orders-of-one-expansion…` (16 — five energies
 and two frequencies that **collapse**, because $h=1$ makes an energy and a frequency one number);
@@ -312,10 +309,8 @@ numbers it no longer prints. (4) **A number and its unit can be split by a newli
 line and `GeV` at the start of the next is a site no single-string replace can find, and this pair had three of them.
 
 **A half-migration found by its unit.** The $\eta'$ page's mirror carried a joule last session; this session the
-Weinberg page carried $M_Z=1.6256\times10^{-25}$ **kg** — an SI mass that is the middle of a $\mathrm{GeV}\to
-\mathrm{kg}$ conversion someone stopped. It converts twice over, and the two routes agree
-($1.6256\times10^{-25}\times1.833\,009\times10^{7}=2.9800\times10^{-18}$ and $91.1876\times3.267\,634\times10^{-20}
-=2.9798\times10^{-18}$). **An SI unit that is not the page's native one is a fingerprint of a stopped conversion.**
+Weinberg page carried $M_Z=1.6256\times10^{-25}$ **kg** — an SI mass that is the middle of a $\mathrm{GeV}\to\mathrm{kg}$ conversion someone stopped. It converts twice over, and the two routes agree
+($1.6256\times10^{-25}\times1.833\,009\times10^{7}=2.9800\times10^{-18}$ and $91.1876\times3.267\,634\times10^{-20}=2.9798\times10^{-18}$). **An SI unit that is not the page's native one is a fingerprint of a stopped conversion.**
 
 **The gate threw one false failure.** `§V.B` in a reference lists was read as "section mark followed by $V$", i.e.
 volts. The placeholder is now a private-use character; the old rule's measured cost over the whole corpus was
@@ -1654,6 +1649,12 @@ uses only the second is why the chiral pair was held.
 **The pass, when it is taken.** The sweep prints the line numbers, the repair is one rule (join the span, do not rewrap
 the paragraph), and the check re-runs in seconds. It is last in the queue only because it is the cheapest.
 
+**This note had five of them**, in its own prose, at the energy density, the $e\cdot\mathrm{cm}$ unit, the Doppler
+$u=1/\lambda$, and the two halves of the Weinberg conversion — running the new check on the file that describes it was
+the cheapest possible test, and it found them all. A sixth was a literal `$` quoted in a correction row (`"5\$ GeV"`);
+that one is escaped, not joined, which is the other repair rule: **a `$` that means the character takes a backslash, a
+`$` that means a delimiter takes a line.**
+
 ### D. The internal articles — 49 failing files, no pairs, never counted before
 
 **The split today is 18 A, 15 B, 15 C, 1 sentence**, and the two summaries this pass touched are the first of the twelve:
@@ -1972,7 +1973,7 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a Planck-scale number calls for the sentence | a *residual* does not. `exercise-the-electromagnetic-field-of-a-moving-charge` prints $7\times10^{-12}$ only as "maximum componentwise discrepancy" and $4\times10^{-18}$ as "matched to"; `the-modular-hamiltonian-in-biquaternionic-form` prints $4\times10^{-39}$ as "vanishes to" and $1.0$ "to $10^{-39}$". The sweep now skips a Planck-scale number whose own line says discrepancy, residual, matched, vanishing, agreement or tolerance, or whose number is preceded by "to". Both sentences were left in place: true of the page, uncalled for by the instrument. |
 | a single-letter `\mathrm{}` is a unit | only after a number. `$\mathrm{J}$` is the reflection operator and `$\mathrm{J}_{\mathrm{rfl}}$` its matrix; `$5\,\mathrm{J}$` is joules. The test reads the four characters before the command and accepts a digit, a closing brace or an exponent followed by a space, `\,`, `\;` or `\ `. Six files left the failing set with no edit. |
 | a single-letter table header is a unit column | it is a symbol column. `the-conformal-group-in-biquaternionic-form` failed on `| Locus | Condition on $\tilde U_{\mathrm C}$ | Character |`, where the $C$ is the conformal generator. A real unit header is written "(GeV)" or "in GeV", which `HEADER_UNIT` still catches; the last A-class singleton closed with no edit. |
-| a plural is a unit | "$\mathfrak{su}(2)$s", "$SO(4)$s" and "two $1$s" are suffixes: glued to the closing delimiter with no space, they continue the word. A unit is spaced ("5$ GeV") or carries its own prefix ("$\mu$s", which stays hard). 21 bare hits left the count, four files passed with no edit, and two pairs closed — `the-algebras-of-the-two-sectors` and `the-15-axf-matrices` |
+| a plural is a unit | "$\mathfrak{su}(2)$s", "$SO(4)$s" and "two $1$s" are suffixes: glued to the closing delimiter with no space, they continue the word. A unit is spaced ("5\$ GeV") or carries its own prefix ("$\mu$s", which stays hard). 21 bare hits left the count, four files passed with no edit, and two pairs closed — `the-algebras-of-the-two-sectors` and `the-15-axf-matrices` |
 | a page about letters migrates like a page about numbers | it does, but the letter's *role* has to be restated. `reserved-letters-conventions` printed "$c$ is the conversion between the temporal slot and the time **in seconds**" and "$c$ appears where a time in seconds is written". With $c=1$ both sentences are false as written, so the section now says $c=1$, $t'=r'_t$ is the identity, and the letter is spent where a *speed* is named. Deleting the unit was not enough; the claim had to move with it. Four of the session's pairs were of this shape — the three "unit named" rows and this one |
 | nine zeros means the pair is finished for the reader | it means the nine shapes and $\hbar$ are gone. A wrong exponent passes the sweep unchanged: $-4.44\times10^{-19}$ and $-4.44\times10^{-28}$ are both "a Planck number". The arithmetic cross-check in the report is the only screen, and it is why the reports carry the multiplication rather than only the result. |
 | every number is multiplied by its entry | a *rate* is divided. `exercise-the-thomas-precession` prints $0.6\ \mathrm{s^{-1}}$ and the boxed product $0.694\,444\times0.6$; a frequency is $1/t$, so it takes $t_P=1.351\,385\times10^{-43}$, not the time entry $7.399\,816\times10^{42}$. The page's own product is the check: $0.694\,444\times8.108\times10^{-44}=5.630\times10^{-44}$ reproduces the printed $0.4167$. Every $\mathrm{s^{-1}}$, $\mathrm{Hz}$ and $\mathrm{m^{-1}}$ entry in a later page carries the reciprocal and says so in its report. |
