@@ -2935,12 +2935,39 @@ mass-shell operator and the spin operators now read $p'_t=E$, $\langle\tilde P_\
 $v'_t=\gamma$, $\langle\tilde V_\Phi\rangle_{\natural}=-1$, $\nu_m=m$, $s=m/(4\pi\nu_m)$. The numerals did not
 move: with $m_{P}=\sqrt{2\pi}$-scaled, $1/m_e=5.989\times10^{22}$ and its radian $9.532\times10^{21}$ either way.
 
-**What was left on that page, and why it is left.** The rows that keep a $c$ are the ones coupled to
-$\tilde F=i\vec E-c\vec B$: the field strength, the four-potential $\xi_{\mathrm{scp}}/c$, the stress–energy
-$\frac{i}{c}\vec S_{\mathrm P}$ and $T_{0k}=S_{\mathrm P\nu_\Phi}/c$, the power–force source $c\mu\vec j_E$ and
-the four-force prefactor $ϙ/c$. They move together or not at all, and 44 articles print $i\vec E-c\vec B$; converting
-the row alone would have put the conventions page ahead of the corpus it defines. That block is the
-**field-strength job**, and it is the next one.
+#### The field strength is a medium object, and its $c$ is not a defect
+
+This was queued as the "field-strength block" — 291 $c\vec B$ sites in 52 files, with 44 of them printing
+$i\vec E-c\vec B$ — and queued as *work*. It is not work. The chain settles it:
+
+$$\tilde F=i\vec E-c\vec B,\qquad \vec B=\mu\vec H,\qquad c=1/\sqrt{\epsilon\mu},\qquad Z=\sqrt{\mu/\epsilon}=c\mu ,$$
+
+so $c\vec B=c\mu\vec H=Z\vec H$, and the magnetic half lands in the unit of $\vec E$ only **because** $c$ is there.
+The energy density confirms the reading: $W=\frac{\epsilon}{2}\|\tilde F\|^{2}=\tfrac12(\epsilon\vec E^{2}+\mu\vec H^{2})$
+holds with $\|\tilde F\|^{2}=\vec E^{2}+c^{2}\vec B^{2}$, and fails without the $c$. $c$ in the field strength is the
+medium speed, which is exactly what bare $c$ is licensed to be. **Those 291 sites are correct as they stand, and the
+queue item was false work.** The defect was the sentence on the field-strength page that called the field medium-free;
+that sentence is gone, and the paragraph now states the chain above and its vacuum limit.
+
+**The vacuum case is a different page, and it was a defect.** $c=1$ makes $\tilde F=i\vec E-\vec B$ and
+$\vec N=\vec E+i\vec B$. `the-photon-in-biquaternionic-form` declares the free field ($\epsilon=\epsilon_0$,
+$\mu=\mu_0$) and printed the medium form in all nine places; it now prints the vacuum form throughout, with the Hodge
+map $\star(\vec E,\vec B)=(\vec B,-\vec E)$ and $\vec B=\vec u_\Phi\times\vec E$. Its twin follows. The rule for the
+rest of the family: **a page that sets $\epsilon=\mu=1$ prints the $c$-free form; a page that carries $\epsilon$, $\mu$
+prints $c$ and is right.**
+
+#### `\epsilon_r` and `\mu_r` are the relative doublet, and it is now retired
+
+Eight files still printed $\epsilon_r=\mu_r=1$ for the vacuum, $N^{2}=\mu_r\epsilon_r$ for the refractive index, and
+$\epsilon_r=-1$ for the plasma point. There is no relative permittivity in this corpus, so the subscript named nothing.
+All are now $\epsilon$ and $\mu$: the four "vacuum, $\epsilon_r=\mu_r=1$" declarations read "vacuum, $\epsilon=\mu=1$",
+the index is $N^{2}=\mu\epsilon$, and the plasma point is $\epsilon=-1$. The Kramers–Kronig pair on the media page used
+$\mathrm r$ and $\mathrm i$ for *real* and *imaginary*; since $\mathrm r$ now reads *relative* and means nothing, those
+subscripts are written as $\operatorname{Re}\epsilon$ and $\operatorname{Im}\epsilon$.
+
+**Two $\varepsilon_r$ that look like the doublet and are not.** The Hawking-radiation pair prints
+$\varepsilon_{r'_t}\varepsilon_r$ and $\varepsilon_r\varepsilon_{r'_t}$: those are metric components on the
+$(r'_t,r)$ chart, not permittivities, and they stay.
 
 **The declaration sentence tells you which queue a page is in — that is the useful part.** Sixteen published pages
 still open by declaring what bare $c$ means, and the declaration is the test:

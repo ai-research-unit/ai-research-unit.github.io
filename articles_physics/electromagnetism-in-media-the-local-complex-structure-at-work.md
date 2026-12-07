@@ -7,7 +7,7 @@
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 ## Introduction
 
-Maxwell's equations in a material medium are usually introduced as a small modification of the vacuum equations: replace $\epsilon_0$ and $\mu_0$ by the permittivity $\epsilon$ and the permeability $\mu$ of the medium, and read off the consequences. In the biquaternionic formulation the emphasis is reversed. The medium is the general case and the vacuum is its limit, because the complex structure of the algebra is **local**. The material subspace $\mathbb{B}_{\Phi}$ is coordinatised by $(i r'_t,\,r_x,\,r_y,\,r_z)$, and the factor $i$ that marks the temporal direction is paired with the **speed of light in the medium**,
+Maxwell's equations in a material medium are usually introduced as a small modification of the vacuum equations: replace the vacuum values $\epsilon=\mu=1$ by the permittivity $\epsilon$ and the permeability $\mu$ of the medium, and read off the consequences. In the biquaternionic formulation the emphasis is reversed. The medium is the general case and the vacuum is its limit, because the complex structure of the algebra is **local**. The material subspace $\mathbb{B}_{\Phi}$ is coordinatised by $(i r'_t,\,r_x,\,r_y,\,r_z)$, and the factor $i$ that marks the temporal direction is paired with the **speed of light in the medium**,
 $$
 c=\frac{1}{\sqrt{\epsilon\mu}},
 $$
@@ -23,7 +23,7 @@ The algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, its units $e_
 
 **An action is a product, and the side is position.** The operator is the element it multiplies by, so the gradient acting from the left is written $\tilde\nabla_\Phi\tilde{F}$, a coefficient acting from the right is written $g\,\vec{\alpha}$, and a two-sided action is $a\,\tilde{Ξ}\,b$. No array is written in the body of this article. The gamma arrays of the older Dirac literature are collected in §*The Legacy Pauli Gamma Formulation* and used nowhere else.
 
-The biquaternionic gradient $\tilde\nabla_\Phi$ and its quaternion conjugate $(\tilde\nabla_\Phi)^{\natural}$ are those of *Operator and Calculus Conventions*, the d'Alembertian is $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, and on the material sector the time derivative is $\partial/\partial R_t=-i\,\partial/\partial r'_t$, with $r'_t$ the temporal length, a number in these units. The gradient carries no medium factor: the medium enters through the conversion $r'_t=c\,t'$ between that length and the clock, and through the normalisations of the field. Throughout, $c$ denotes the speed of light **in the medium** and $c_0$ the vacuum speed; the divergence and curl are written $\mathrm{div}$ and $\mathrm{rot}$.
+The biquaternionic gradient $\tilde\nabla_\Phi$ and its quaternion conjugate $(\tilde\nabla_\Phi)^{\natural}$ are those of *Operator and Calculus Conventions*, the d'Alembertian is $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, and on the material sector the time derivative is $\partial/\partial R_t=-i\,\partial/\partial r'_t$, with $r'_t$ the temporal length, a number in these units. The gradient carries no medium factor: the medium enters through the conversion $r'_t=c\,t'$ between that length and the clock, and through the normalisations of the field. Throughout, $c$ denotes the speed of light **in the medium**, and the vacuum speed is the unit, $1$; the divergence and curl are written $\mathrm{div}$ and $\mathrm{rot}$.
 
 ## Constitutive Relations and the Two Parameters of a Medium
 
@@ -55,13 +55,13 @@ $$
 $$
 The speed $c$ controls propagation, while the impedance $Z$ controls the ratio of the electric to the magnetic amplitude of a wave. Together they carry everything the medium contributes to the linear problem, and they are the natural variables in terms of which the biquaternionic field strength is normalised.
 
-The vacuum is the special case $\epsilon=\epsilon_0$, $\mu=\mu_0$, for which
+The vacuum is the special case $\epsilon=\mu=1$, for which
 $$
-c_0=\frac{1}{\sqrt{\epsilon_0\mu_0}},
+c=1,
 \qquad
-Z_0=\sqrt{\frac{\mu_0}{\epsilon_0}}\approx 376.73\ \Omega .
+Z=1 .
 $$
-The vacuum speed $c_0$ is a global constant. The medium speed $c$ is not: in an inhomogeneous medium $\epsilon=\epsilon(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ and $\mu=\mu(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, so that $c=c(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ and $Z=Z(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ are fields, and in a dispersive medium they depend on frequency as well. The rest of this article treats the homogeneous non-dispersive case first, then relaxes these assumptions in turn.
+The vacuum speed is the unit and a global constant: $1$. The medium speed $c$ is not: in an inhomogeneous medium $\epsilon=\epsilon(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ and $\mu=\mu(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, so that $c=c(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ and $Z=Z(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ are fields, and in a dispersive medium they depend on frequency as well. The rest of this article treats the homogeneous non-dispersive case first, then relaxes these assumptions in turn.
 
 ## The Biquaternionic Gradient and the Local Complex Structure
 
@@ -69,11 +69,11 @@ The gradient is the one fixed in *Operator and Calculus Conventions*. On the mat
 $$
 \Box_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2,
 $$
-the d'Alembertian in the temporal length $r'_t$. Written in the clock time it is $\Delta_\Phi-c^{-2}\,\partial^2/\partial {t'}^2$, the d'Alembertian of a medium with speed $c$, and there it reduces to the vacuum value with $c$ in place of $c_0$.
+the d'Alembertian in the temporal length $r'_t$. Written in the clock time it is $\Delta_\Phi-c^{-2}\,\partial^2/\partial {t'}^2$, the d'Alembertian of a medium with speed $c$, and there it reduces to the vacuum value on putting $c=1$.
 
 The medium enters this operator in exactly one way: through the conversion $r'_t=c\,t'$ with which the temporal slot is measured. The algebra — the quaternion units, the scalar imaginary $i$, the decomposition $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$ — is fixed and medium-independent, and in the length coordinate the operator carries no medium factor at all. What the medium changes is the **embedding of physical time into the algebra**. The material time coordinate is $i r'_t=i\,c\,t'$, so the map from the physical second to the imaginary scalar direction of $\mathbb{B}$ carries the local factor $c(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$.
 
-Because $c>0$ is real, the medium rescales that embedding but does not rotate it. The phase of the complex structure is the fixed $i$; its unit is the local $c$. This is the precise sense in which the complex structure is local. In the language of the introduction to the framework, $c$ plays the role of the local conversion of the temporal coordinate, and the constant vacuum value $c_0$ is the special case in which that conversion does not vary. The classical $i r'_t$ convention of Minkowski space is the vacuum limit of the local structure.
+Because $c>0$ is real, the medium rescales that embedding but does not rotate it. The phase of the complex structure is the fixed $i$; its unit is the local $c$. This is the precise sense in which the complex structure is local. In the language of the introduction to the framework, $c$ plays the role of the local conversion of the temporal coordinate, and the vacuum case, where that conversion is the unit, is the special case in which it does not vary. The classical $i r'_t$ convention of Minkowski space is the vacuum limit of the local structure.
 
 Two comments are worth making. First, the factorization $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ holds for any real positive $c$, so the algebraic fact on which the biquaternionic Maxwell equation rests is insensitive to the medium. Second, passing from vacuum to medium does not change the algebra $\mathbb{B}$; a medium is not a deformation of the complex structure but a different local conversion for its imaginary direction.
 
@@ -125,7 +125,7 @@ $$
 $$
 so the projection of $\tilde{F}$ onto the informational sector $\mathbb{B}_{\Psi}$ measures the electric field, and its projection onto the material sector $\mathbb{B}_{\Phi}$ measures the magnetic field.
 
-The split into the two sectors is structural and does not depend on the medium: $i\vec E$ lies in $\mathbb{B}_{\Psi}$ and $-c\vec B=-Z\vec H$ lies in $\mathbb{B}_{\Phi}$ for every real $\epsilon,\mu>0$. What the medium fixes is the **relative weight** of the two halves, through the impedance: the magnetic half is $Z$ times $\vec H$ while the electric half is $\vec E$ itself, and in vacuum the ratio is $Z_0\approx376.73\ \Omega$. This is one concrete sense in which the local complex structure is at work: the field strength is not a vector of a single sector but the sum of a Hermitian and an anti-Hermitian piece, and the medium sets their balance.
+The split into the two sectors is structural and does not depend on the medium: $i\vec E$ lies in $\mathbb{B}_{\Psi}$ and $-c\vec B=-Z\vec H$ lies in $\mathbb{B}_{\Phi}$ for every real $\epsilon,\mu>0$. What the medium fixes is the **relative weight** of the two halves, through the impedance: the magnetic half is $Z$ times $\vec H$ while the electric half is $\vec E$ itself, and in vacuum the ratio is $Z=1$. This is one concrete sense in which the local complex structure is at work: the field strength is not a vector of a single sector but the sum of a Hermitian and an anti-Hermitian piece, and the medium sets their balance.
 
 The energy is carried by the Hermitian form. In the parent article,
 $$
@@ -214,20 +214,19 @@ c(\omega)=\frac{1}{\sqrt{\epsilon(\omega)\mu(\omega)}}.
 $$
 The refractive index relative to vacuum is
 $$
-n(\omega)=\frac{c_0}{c(\omega)}
-=c_0\sqrt{\epsilon(\omega)\mu(\omega)}
-=\sqrt{\frac{\epsilon(\omega)\mu(\omega)}{\epsilon_0\mu_0}},
+n(\omega)=\frac{1}{c(\omega)}
+=\sqrt{\epsilon(\omega)\mu(\omega)},
 $$
 and the dispersion relation of a plane wave in the medium is
 $$
 \nu_{\Phi}^2=\omega^2\,\epsilon(\omega)\mu(\omega),
 \qquad
-\nu_{\Phi}=\frac{\omega}{c(\omega)}=\frac{n(\omega)\,\omega}{c_0}.
+\nu_{\Phi}=\frac{\omega}{c(\omega)}=n(\omega)\,\omega.
 $$
 The phase velocity is $v_p=\omega/\nu_{\Phi}=c(\omega)$, and the group velocity is
 $$
 v_g=\frac{d\omega}{dk_\Phi}=\left(\frac{dk_\Phi}{d\omega}\right)^{-1}
-=\frac{c_0}{n(\omega)+\omega\,\dfrac{dn}{d\omega}}.
+=\frac{1}{n(\omega)+\omega\,\dfrac{dn}{d\omega}}.
 $$
 All of this is standard, and it is what fixes the meaning of a "plane wave in a medium" for the later exercise.
 
@@ -403,7 +402,7 @@ $$
 $$
 the two readings differing only in the side on which the scalar is attached, because $\xi$ passes through $g$. Write $\vec{\alpha}=\mathrm{grad}\,\xi/\xi$ for the coefficient, which stands on the **left** of $g$ in both readings. A coefficient of exactly this form is therefore **removable**: it is $D$ conjugated by multiplication by $\xi$, from the left in the first reading and from the right in the second. This is why the fields below are normalised by the **square roots of the ratios** $\epsilon/\epsilon_\star$ and $\mu/\mu_\star$: the gradients the divergence equations produce are $\mathrm{grad}\,\epsilon/\epsilon=2\,\mathrm{grad}\,\xi_\epsilon/\xi_\epsilon$, so the carrier itself is the factor that absorbs them, and dividing by a fixed reference permittivity $\epsilon_\star$ before taking that square root costs nothing, because a constant factor is absorbed by the identity just as well as a variable one. The two carriers are therefore **dimensionless**, and the normalised fields keep the dimensions of the fields they came from. We call $\xi$ a **carrier function** and the identity the **carrier identity**.
 
-The reference values $\epsilon_\star$ and $\mu_\star$ are any fixed constants of the dimensions of permittivity and permeability — the vacuum values are the natural choice, $\epsilon_\star=\epsilon_0$, $\mu_\star=\mu_0$, and the reference impedance $Z_\star=\sqrt{\mu_\star/\epsilon_\star}$ is then $377\ \Omega$; the reduction below is independent of which constants are chosen, since only ratios of the carriers and their logarithmic gradients enter. Writing the carrier as a ratio rather than as the square root of the permittivity itself is what keeps every field, coefficient and source below in SI units of integer dimension.
+The reference values $\epsilon_\star$ and $\mu_\star$ are any fixed positive numbers — the vacuum values are the natural choice, $\epsilon_\star=\mu_\star=1$, and the reference impedance $Z_\star=\sqrt{\mu_\star/\epsilon_\star}$ is then $1$; the reduction below is independent of which constants are chosen, since only ratios of the carriers and their logarithmic gradients enter. Writing the carrier as a ratio rather than as the square root of the permittivity itself keeps the reduction independent of the reference; the fields, coefficients and sources below are dimensionless in these units whether or not the ratio is written.
 
 The right product appears as well, and it is a different operator. The divergence equations produce $\vec E\,\ell_\epsilon$, with the coefficient on the **right** of the field, and the operator that carries it is
 $$
@@ -526,7 +525,7 @@ $$
 \tilde{F}=i\,\xi_\epsilon^{-1}\,\mathcal{F},
 $$
 
-the factor $\xi_\epsilon$ being the dimensionless carrier, which is $1$ in the reference medium. In that medium the two coincide up to the factor $-i$: the normalised field is the Riemann–Silberstein vector, $\mathcal F=\vec N$, and $\tilde F=i\mathcal F$. The two fields describe the same Maxwell system, one in the normalisation that makes the medium gradient removable and one in the normalisation that keeps every quantity in integer SI units. In this dictionary the equation above is the inhomogeneous-medium member of the family whose constant-coefficient member is the single equation $\tilde\nabla_\Phi\tilde{F}=-Z\,\tilde{J}_{\Phi}$ of the earlier sections.
+the factor $\xi_\epsilon$ being the dimensionless carrier, which is $1$ in the reference medium. In that medium the two coincide up to the factor $-i$: the normalised field is the Riemann–Silberstein vector, $\mathcal F=\vec N$, and $\tilde F=i\mathcal F$. The two fields describe the same Maxwell system, one in the normalisation that makes the medium gradient removable and one in the normalisation the parent article uses. In this dictionary the equation above is the inhomogeneous-medium member of the family whose constant-coefficient member is the single equation $\tilde\nabla_\Phi\tilde{F}=-Z\,\tilde{J}_{\Phi}$ of the earlier sections.
 
 **The same reduction read from the Dirac side.** The carrier identity of this section has a counterpart that reads it as a Dirac potential, and the counterpart is exact only on one of the two Dirac equations the corpus carries. They must be kept apart.
 
@@ -892,13 +891,13 @@ and in the non-dispersive case these satisfy $|\langle\vec S\rangle|=c\,\langle 
 
 ## The Vacuum Limit
 
-The vacuum is the special case $\epsilon=\epsilon_0$, $\mu=\mu_0$, $c=c_0$, $Z=Z_0$, and every formula above must reduce to the corresponding vacuum statement. The field strength becomes
+The vacuum is the special case $\epsilon=\mu=1$, $c=1$, $Z=1$, and every formula above must reduce to the corresponding vacuum statement. The field strength becomes
 $$
-\tilde{F}=i\,\vec E-c_0\,\vec B,
+\tilde{F}=i\,\vec E-\,\vec B,
 $$
-the gradient becomes $\tilde\nabla_\Phi=e_t\,\partial/\partial R_t+\vec e_x\,\partial/\partial R_x+\vec e_y\,\partial/\partial R_y+\vec e_z\,\partial/\partial R_z$ with $\partial/\partial R_t=-i\,\partial/\partial r'_t$, and the d'Alembertian becomes $\Box_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$, which in the clock time is $\Delta_\Phi-c_0^{-2}\partial^2/\partial {t'}^2$. The complex time coordinate becomes $i r'_t$, recovering the familiar $i r'_t$ form with the vacuum speed of light, and the local complex structure becomes constant. The invariants become $I_1=\vec E^2-c_0^2\vec B^2$ and $I_2=\vec E\cdot\vec B$, the Riemann–Silberstein vector becomes $\vec N=\vec E+ic_0\vec B$, and the plane-wave conditions become $4\pi^{2}\nu_{\Phi}^2=\omega^2/c_0^2$, $|\vec E_0|=c_0|\vec B_0|$, and $\langle\tilde{F}_0\rangle_{\natural}=0$, all as in the parent article. The impedance becomes $Z_0=\sqrt{\mu_0/\epsilon_0}$, and the refractive index becomes $n=1$.
+the gradient becomes $\tilde\nabla_\Phi=e_t\,\partial/\partial R_t+\vec e_x\,\partial/\partial R_x+\vec e_y\,\partial/\partial R_y+\vec e_z\,\partial/\partial R_z$ with $\partial/\partial R_t=-i\,\partial/\partial r'_t$, and the d'Alembertian becomes $\Box_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$, which in the clock time is $\Delta_\Phi-\partial^2/\partial {t'}^2$. The complex time coordinate becomes $i r'_t$, recovering the familiar $i r'_t$ form with the vacuum speed of light, and the local complex structure becomes constant. The invariants become $I_1=\vec E^2-\vec B^2$ and $I_2=\vec E\cdot\vec B$, the Riemann–Silberstein vector becomes $\vec N=\vec E+i\vec B$, and the plane-wave conditions become $4\pi^{2}\nu_{\Phi}^2=\omega^2$, $|\vec E_0|=|\vec B_0|$, and $\langle\tilde{F}_0\rangle_{\natural}=0$, all as in the parent article. The impedance becomes $Z=1$, and the refractive index becomes $n=1$.
 
-This is the check that the medium conventions are consistent. Every medium result is the general one, and the vacuum results are recovered by setting the two medium parameters to their vacuum values. In particular, the null condition and the zero-divisor structure of the field strength are not special to vacuum; they hold in every medium, with the medium speed defining the cone. The question of which of $c_0$ and $(\epsilon_0,\mu_0)$ is fundamental — whether the vacuum has electromagnetic properties in the same sense that a medium does — is discussed in the Maxwell article and is not settled here.
+This is the check that the medium conventions are consistent. Every medium result is the general one, and the vacuum results are recovered by setting the two medium parameters to their vacuum values. In particular, the null condition and the zero-divisor structure of the field strength are not special to vacuum; they hold in every medium, with the medium speed defining the cone. The question of which of $c$ and $(\epsilon,\mu)$ is fundamental — whether the vacuum has electromagnetic properties in the same sense that a medium does — is discussed in the Maxwell article and is not settled here.
 
 ## Beyond the Linear Constitutive Relation
 
@@ -971,14 +970,14 @@ The product of the four is taken in the order in which the basis operators stand
 ## Checks
 
 1. **The two parameters.** $c=1/\sqrt{\epsilon\mu}$ and $Z=\sqrt{\mu/\epsilon}$ invert to $\epsilon=1/(cZ)$ and $\mu=Z/c$, whose product is $\epsilon\mu=1/c^2$.
-2. **The vacuum impedance.** $Z_0=\sqrt{\mu_0/\epsilon_0}\approx376.73\ \Omega$, with $c_0=1/\sqrt{\epsilon_0\mu_0}$, so $\epsilon_0\mu_0=1/c_0^2$.
+2. **The vacuum impedance.** $Z=\sqrt{\mu/\epsilon}=1$ in vacuum, with $c=1/\sqrt{\epsilon\mu}=1$, so $\epsilon\mu=1/c^{2}=1$.
 3. **The d'Alembertian sign.** $\partial/\partial R_t=-i\,\partial/\partial r'_t$ squares to $-\partial^2/\partial {r'_{t}}^2$, so $\Box_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$.
 4. **The two halves.** $\tfrac12(\tilde{F}+\tilde{F}^{*})=i\,\vec E$ and $\tfrac12(\tilde{F}-\tilde{F}^{*})=-c\,\vec B$; adding gives $\tilde{F}=i\,\vec E-c\,\vec B$.
 5. **The energy weight.** $\|\tilde F\|^2=\vec E^2+c^2\vec B^2$ and $\tfrac{\epsilon}{2}c^2\vec B^2=\tfrac{\epsilon}{2}\tfrac{\mu}{\epsilon}\vec H^2=\tfrac{\mu}{2}\vec H^2$, so $\tfrac{\epsilon}{2}\|\tilde F\|^2=\tfrac12(\epsilon\vec E^2+\mu\vec H^2)=W$.
 6. **The source normalisation.** $Z=1/(c\epsilon)$ gives $Zc=1/\epsilon$, hence $Z\,\tilde J_{\Phi}=R_0+\vec R$ with $R_0=iZc\,\rho=i\rho/\epsilon$ and $\vec R=Z\vec J$.
 7. **The four equations.** $\tilde\nabla_\Phi\tilde{F}=-Z\tilde{J}_{\Phi}$ splits into $\mathrm{div}\,\vec E=\rho/\epsilon$, $\mathrm{div}\,\vec H=0$, $\mathrm{rot}\,\vec H=c\,\partial\vec D/\partial r'_t+\vec J$, $\mathrm{rot}\,\vec E=-c\,\partial\vec B/\partial r'_t$.
 8. **The spectral eigenvalue.** $\partial/\partial R_t=-i\,\partial/\partial r'_t\to-i\,(-i\omega/c)=-\omega/c$, real at every $\omega$.
-9. **The dispersion.** $4\pi^{2}\nu_{\Phi}^2=\omega^2\epsilon\mu=\omega^2/c^2$ with $\nu_{\Phi}=n(\omega)\omega/c_0$; the phase velocity is $\omega/\nu_{\Phi}=c$ and the group velocity $c_0/(n+\omega\,dn/d\omega)$.
+9. **The dispersion.** $4\pi^{2}\nu_{\Phi}^2=\omega^2\epsilon\mu=\omega^2/c^2$ with $\nu_{\Phi}=n(\omega)\omega$; the phase velocity is $\omega/\nu_{\Phi}=c$ and the group velocity $1/(n+\omega\,dn/d\omega)$.
 10. **The Fresnel coefficients.** $r=(Z_2-Z_1)/(Z_2+Z_1)$ and $t_{\mathrm{tr}}=2Z_2/(Z_1+Z_2)$; at $Z_1=Z_2$ they give $r=0$, $t_{\mathrm{tr}}=1$, and $R+T=1$.
 11. **The interface jump.** $\vec u\times\tilde{F}=i(\vec u\times\vec E)-c(\vec u\times\vec B)$: the two tangential vectors are continuous, so the jump of $\vec u\times\tilde{F}$ is carried by the jump of $c$ alone.
 12. **The plane-wave amplitudes.** $\vec H_0=Z^{-1}\vec u_\Phi\times\vec E_0$ with $|\vec u_\Phi\times\vec E_0|=|\vec E_0|$ gives $|\vec E_0|=Z|\vec H_0|=c|\vec B_0|$, so the two halves $i\vec E_0$ and $-c\vec B_0$ have equal magnitude and $\langle\tilde{F}_0\rangle_{\natural}=\sum_k(F_{0k})^2=-(\vec E_0^2-c^2\vec B_0^2)=0$.
@@ -993,11 +992,11 @@ The medium enters the biquaternionic structure in two places and nowhere else. F
 $$
 \tilde{F}=i\,\vec E-c\,\vec B=i\,\vec E-Z\,\vec H,
 $$
-which is fixed by the parent article and splits $\tilde{F}$ into a Hermitian electric half in $\mathbb{B}_{\Psi}$ and an anti-Hermitian magnetic half in $\mathbb{B}_{\Phi}$; the medium sets the relative weight $Z$ of the two halves. Neither half carries a square root of a medium constant, so every quantity in the article is in integer SI units.
+which is fixed by the parent article and splits $\tilde{F}$ into a Hermitian electric half in $\mathbb{B}_{\Psi}$ and an anti-Hermitian magnetic half in $\mathbb{B}_{\Phi}$; the medium sets the relative weight $Z$ of the two halves. Neither half carries a square root of a medium constant, so every quantity in the article is a dimensionless ratio.
 
-The single biquaternionic Maxwell equation $\tilde\nabla_\Phi\tilde{F}=-Z\,\tilde{J}_{\Phi}$ is the same in every medium: the field factors cancel through $c/(c\mu)=1/\mu$ and $1/(c\mu)=1/Z$, and the only medium factor left explicit in the equation is $Z$. Dispersion makes the local complex structure spectral: each frequency carries its own speed $c(\omega)=1/\sqrt{\epsilon(\omega)\mu(\omega)}$, refractive index $n(\omega)=c_0/c(\omega)$, dispersion relation $4\pi^{2}\nu_{\Phi}^2=\omega^2\epsilon(\omega)\mu(\omega)$, and group velocity $v_g=c_0/(n+\omega\,dn/d\omega)$, at least while $c(\omega)$ is real. At an interface the local complex structure jumps, and the field strength is discontinuous even though the physical fields satisfy the standard tangential and normal continuity conditions. The vacuum limit $c\to c_0$, $Z\to Z_0$ recovers every object of the parent article, and the zero-divisor cone of the algebra coincides with the wave cone of the medium at every value of $c$.
+The single biquaternionic Maxwell equation $\tilde\nabla_\Phi\tilde{F}=-Z\,\tilde{J}_{\Phi}$ is the same in every medium: the field factors cancel through $c/(c\mu)=1/\mu$ and $1/(c\mu)=1/Z$, and the only medium factor left explicit in the equation is $Z$. Dispersion makes the local complex structure spectral: each frequency carries its own speed $c(\omega)=1/\sqrt{\epsilon(\omega)\mu(\omega)}$, refractive index $n(\omega)=1/c(\omega)$, dispersion relation $4\pi^{2}\nu_{\Phi}^2=\omega^2\epsilon(\omega)\mu(\omega)$, and group velocity $v_g=1/(n+\omega\,dn/d\omega)$, at least while $c(\omega)$ is real. At an interface the local complex structure jumps, and the field strength is discontinuous even though the physical fields satisfy the standard tangential and normal continuity conditions. The vacuum limit $c\to 1$, $Z\to 1$ recovers every object of the parent article, and the zero-divisor cone of the algebra coincides with the wave cone of the medium at every value of $c$.
 
-For a plane wave in the medium, the conventions fixed above are: complex amplitudes in the $\exp(i\theta_{\mathrm{pwp}})$ convention, transversality $\vec\nu_\Phi\cdot\vec E_0=\vec\nu_\Phi\cdot\vec H_0=0$, the relations $2\pi\vec\nu_\Phi\times\vec E_0=\omega\mu\vec H_0$ and $2\pi\vec\nu_\Phi\times\vec H_0=-\omega\epsilon\vec E_0$, the dispersion relation $2\pi\nu_{\Phi}=\omega/c(\omega)=n(\omega)\omega/c_0$, and the impedance relation $\vec H_0=Z^{-1}\vec u_\Phi\times\vec E_0$. In these conventions $|\vec E_0|=Z|\vec H_0|=c|\vec B_0|$, the two halves of $\tilde{F}_0$ have equal magnitude, and $\langle\tilde{F}_0\rangle_{\natural}=0$.
+For a plane wave in the medium, the conventions fixed above are: complex amplitudes in the $\exp(i\theta_{\mathrm{pwp}})$ convention, transversality $\vec\nu_\Phi\cdot\vec E_0=\vec\nu_\Phi\cdot\vec H_0=0$, the relations $2\pi\vec\nu_\Phi\times\vec E_0=\omega\mu\vec H_0$ and $2\pi\vec\nu_\Phi\times\vec H_0=-\omega\epsilon\vec E_0$, the dispersion relation $2\pi\nu_{\Phi}=\omega/c(\omega)=n(\omega)\omega$, and the impedance relation $\vec H_0=Z^{-1}\vec u_\Phi\times\vec E_0$. In these conventions $|\vec E_0|=Z|\vec H_0|=c|\vec B_0|$, the two halves of $\tilde{F}_0$ have equal magnitude, and $\langle\tilde{F}_0\rangle_{\natural}=0$.
 
 A chiral medium is the one constitutive case recorded here that changes the *order* of the reduction rather than only its parameters. With the Drude–Born–Fedorov relations $\vec D=\epsilon(\vec E+\beta\,\mathrm{rot}\,\vec E)$ and $\vec B=\mu(\vec H+\beta\,\mathrm{rot}\,\vec H)$ the time-dependent Maxwell system still reduces to a single quaternionic equation, but its operator $\mathcal{M}=(\beta/c)\,\partial/\partial t'\,D+c^{-1}\,\partial/\partial t'-iD$ is of second order, its wave equations are of fourth order, and its frequency symbol factors as $i(\beta\omega/c-1)(D+\alpha(\omega))$ with a frequency-dependent $\alpha$ that degenerates at $\omega=c/\beta$. The non-chiral reduction $c^{-1}\,\partial/\partial t'-iD$ is the $\beta=0$ member of that family. The same fourth-order equation carries the medium's birefringence, with the two refractive indices $n_\pm(\omega)=1/(1\mp\beta\omega/c)$; and the fundamental solution of $\mathcal{M}$ is causal by construction, built from the retarded kernel $V_{\mathrm{vek},\alpha}$ with a displaced pole in the upper half-frequency plane.
 
@@ -1047,12 +1046,12 @@ The equation that the reduction produces has a solution theory of its own, and i
 | $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$ | d'Alembertian in the medium |
 | $t'=r'_t/c$ | The clock; the chiral section is written in it, its spectral variable being a rate |
 | $\epsilon,\mu$ | Permittivity and permeability of the medium |
-| $\epsilon_0,\mu_0$ | Vacuum permittivity and permeability |
+| $\epsilon,\mu$ | Permittivity and permeability of the medium; each is $1$ in vacuum |
 | $\vec D=\epsilon\vec E,\ \vec B=\mu\vec H$ | Constitutive relations |
 | $c=1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
-| $c_0=1/\sqrt{\epsilon_0\mu_0}$ | Vacuum speed of light |
-| $Z=\sqrt{\mu/\epsilon}$ | Wave impedance of the medium; $Z_0=\sqrt{\mu_0/\epsilon_0}\approx376.73\,\Omega$ |
-| $n(\omega)=c_0/c(\omega)$ | Refractive index |
+| $c=1/\sqrt{\epsilon\mu}$ | Speed of light in the medium; $c=1$ in vacuum |
+| $Z=\sqrt{\mu/\epsilon}$ | Wave impedance of the medium; $Z=1$ in vacuum |
+| $n(\omega)=1/c(\omega)$ | Refractive index |
 | $\tilde{F}=i\,\vec E-c\,\vec B=i\,\vec E-Z\,\vec H=i\,\vec N$ | Field-strength biquaternion (pure vector) |
 | $\tilde{A}_{\Phi}=i\,a'_t+\vec A$ | Potential biquaternion |
 | $\tilde J_{\Phi}=ic\rho\,e_t+\vec J$ | Four-current, of the potential equation; the Maxwell source is $Z\,\tilde J_{\Phi}=i\rho/\epsilon+Z\,\vec J$ |

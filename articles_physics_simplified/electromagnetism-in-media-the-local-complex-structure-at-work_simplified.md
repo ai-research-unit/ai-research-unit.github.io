@@ -22,7 +22,7 @@ Neither half of $\tilde F$ carries a medium factor: $i\vec E$ is the measured el
 | medium | what is changed | what survives |
 | --- | --- | --- |
 | homogeneous, non-dispersive | nothing: constant $\epsilon$, $\mu$ | the single equation with constant $c$, $Z$ |
-| dispersive | $\epsilon=\epsilon(\omega)$, $\mu=\mu(\omega)$, hence $c(\omega)=1/\sqrt{\epsilon(\omega)\mu(\omega)}$ and $n(\omega)=c_0\sqrt{\epsilon(\omega)\mu(\omega)}$ | the same operator at each frequency |
+| dispersive | $\epsilon=\epsilon(\omega)$, $\mu=\mu(\omega)$, hence $c(\omega)=1/\sqrt{\epsilon(\omega)\mu(\omega)}$ and $n(\omega)=\sqrt{\epsilon(\omega)\mu(\omega)}$ | the same operator at each frequency |
 | chiral | $\vec B=\mu(\vec H+\beta\operatorname{rot}\vec H)$, $\vec D=\epsilon(\vec E+\beta\operatorname{rot}\vec E)$ | one quaternionic equation, but of higher order |
 | inhomogeneous | $\epsilon$, $\mu$ differentiable positive functions of position, so $c$ and $Z$ vary | a Vekua equation, not the free equation |
 | nonlinear | $\vec D$, $\vec B$ acquire terms quadratic in the fields | first order kept, linearity and the reduction lost |
@@ -39,11 +39,11 @@ Across a surface between two media the physical fields obey the standard conditi
 
 ### 6. The vacuum limit, and the limits of the linear scheme
 
-The vacuum is the case $\epsilon=\epsilon_0$, $\mu=\mu_0$, $c=c_0$, $Z=Z_0$, and every formula must reduce to its vacuum statement — the consistency check on all the conventions. Beyond a linear constitutive map there are three departures: rescale the parameters (position or frequency dependence), which keeps order and kernel and recovers the vacuum limit point by point; raise the order (the chiral relations), which is why that case is developed separately; and lose linearity, where the displacement and induction acquire quadratic terms, the equations keep their first order but the reduction performed here does not apply. Two warnings follow: plane waves can survive a nonlinearity, so "plane wave" does not imply a linear theory; and an energy density exists only if the constitutive map is integrable, that is only if $\vec E\cdot\delta\vec D+\vec H\cdot\delta\vec B$ is an exact one-form.
+The vacuum is the case $\epsilon=\mu=1$, $c=1$, $Z=1$, and every formula must reduce to its vacuum statement — the consistency check on all the conventions. Beyond a linear constitutive map there are three departures: rescale the parameters (position or frequency dependence), which keeps order and kernel and recovers the vacuum limit point by point; raise the order (the chiral relations), which is why that case is developed separately; and lose linearity, where the displacement and induction acquire quadratic terms, the equations keep their first order but the reduction performed here does not apply. Two warnings follow: plane waves can survive a nonlinearity, so "plane wave" does not imply a linear theory; and an energy density exists only if the constitutive map is integrable, that is only if $\vec E\cdot\delta\vec D+\vec H\cdot\delta\vec B$ is an exact one-form.
 
 ## What the Article Does Not Claim
 
-- It does not settle whether $c_0$ or $(\epsilon_0,\mu_0)$ is fundamental.
+- It does not settle whether $c$ or $(\epsilon,\mu)$ is fundamental.
 - It does not apply its reduction to a non-linear constitutive map.
 - It does not replace the four interface conditions with a single biquaternionic statement.
 - It does not repeat the time-harmonic chiral reduction.
