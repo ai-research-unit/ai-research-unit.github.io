@@ -1540,7 +1540,7 @@ medium**"; `the-adiabatic-fluid-above-m-c` spends $c$ as a **field amplitude** (
 on bare-$c$ count alone and never read.
 
 **What the residual actually is.** After the pass the corpus carries 827 $c^{2}$, 77 $c\,t'$ and 689 $/c$ inside math
-spans, in 141 + 30 + 94 files. The 827 classify: **536 medium** (55 files that declare $c=1/\sqrt{\epsilon\mu}$),
+spans, in 141 + 30 + 94 files — **800 / 76 / 666** once the free-particle pair below is written. The 827 classify: **536 medium** (55 files that declare $c=1/\sqrt{\epsilon\mu}$),
 **28 ghost** (14 files), **21 subject** (the three pairs of §*Three pairs*), and **242 in 69 files** that are a mixed
 bag — the $c$ field of the "above $m c$" family, the coefficient $c$ of a matrix, the pages whose parent is still
 open. **The old count of 2 494 $c^{2}$ was a glyph count.** The letter $c$ in this corpus is the ghost, the Wilson
@@ -2086,7 +2086,7 @@ repairing unit tokens the pages also carried.
 | queue | files | what is left | the move |
 |---|---|---|---|
 | **1. internal, unit shapes** | 31 | token 398 (17 files), bare 196 (16), mixed 96 (18), word 69 (11), header 15 (9), angle 29 (5), ħ 160 (17), action 198 (12) | the value conversion with the table, page by page; mechanical, no decision |
-| **2. the constant $c$** | 398 written, 141 holding | 827 $c^{2}$ — of which **536 medium, 28 ghost, 21 subject, 242 open** — and 77 $c\,t'$, 689 $/c$ | **two groups only**: the pages of §*The General-$c$ Group* and the subject pairs; the medium and the names are closed |
+| **2. the constant $c$** | 400 written, 140 holding | 800 $c^{2}$ — of which **536 medium, 28 ghost, 21 subject, 215 open** — and 76 $c\,t'$, 666 $/c$ | **two groups only**: the pages of §*The General-$c$ Group* and the subject pairs; the medium and the names are closed |
 | **3. $k_B$** | 71 | 656 sites | $T$ becomes an energy; per page, with the temperature's own definition |
 | **4. the action constant** | 3 + 17 | ħ 126 + 60 + 160, action 80 + 28 + 198 | the internal 17 are queue 1; the six physics files are queue 5 |
 | **5. the six subject files** | 6 | three pairs, 221 + 55 token hits and 126 + 60 ħ | decisions, not edits (§*Three pairs*) |
