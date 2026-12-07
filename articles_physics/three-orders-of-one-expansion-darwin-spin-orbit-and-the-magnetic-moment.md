@@ -34,11 +34,13 @@ tabulates; it is not the calculation of the fine structure, which belongs to the
 the Lamb shift's three terms, which are the next article's. It is the ordering itself, and the statement of which
 measurement sits at which order.
 
-**Standing.** The charge is $e$, the mass $m_e=0.511$ MeV, and the expansion parameter is $v/c\sim Z\alpha$. The
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Standing.** The charge is $e$, the mass $m_e=1.6698\times10^{-23}$, and the expansion parameter is $v/c\sim Z\alpha$. The
 orders differ by one factor of $(v/c)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$ each, because the expansion is in powers of
-$p/m$ and the momenta are atomic. The fine-structure scale is $(Z\alpha)^{4}m_ec^{2}=1.45\times10^{-3}$ eV, the
-$2P$ splitting is one thirty-second of it, $4.5\times10^{-5}$ eV, and the Lamb splitting is
-$4.37\times10^{-6}$ eV.
+$p/m$ and the momenta are atomic. The fine-structure scale is $(Z\alpha)^{4}m_ec^{2}=4.7381\times10^{-32}$, the
+$2P$ splitting is one thirty-second of it, $1.4704\times10^{-33}$, and the Lamb splitting is
+$1.4280\times10^{-34}$.
 
 ## Fields, Representations and Admissible Terms
 
@@ -134,7 +136,7 @@ is the sum of the other two.
 **The fine structure.** The difference between the $p$-levels' two $j$ values is pure spin–orbit (the $p^{4}$ and
 Darwin terms are $j$-independent for fixed $l$). That is why the fine-structure splitting isolates $c_S$ better than
 any other measurement: the other two orders cancel in the difference. The $2P$ splitting is
-$\frac{1}{32}(Z\alpha)^{4}m_ec^{2}=4.5\times10^{-5}$ eV $=10.9$ GHz.
+$\frac{1}{32}(Z\alpha)^{4}m_ec^{2}=1.4704\times10^{-33}$.
 
 **The Lamb shift.** The $2S_{1/2}$–$2P_{1/2}$ difference is not pure spin–orbit, because the Dirac equation makes
 the two levels degenerate. The difference is the Lamb shift, and its leading term is the loop's
@@ -207,9 +209,9 @@ the proton-radius article prices the closure's failure.
 1. The orders. $1/m$ magnetic, $1/m^{2}$ Darwin and spin–orbit, $1/m^{3}$ relativistic kinetic.
 2. The successive ratio. One factor of $(Z\alpha)^{2}=5.3\times10^{-5}$ per order.
 3. The $1/m^{3}$-to-$1/m$ ratio. $(Z\alpha)^{4}=2.8\times10^{-9}$.
-4. The fine-structure scale. $(Z\alpha)^{4}m_ec^{2}=1.45\times10^{-3}$ eV.
-5. The $2P$ splitting. $\frac{1}{32}(Z\alpha)^{4}m_ec^{2}=4.5\times10^{-5}$ eV $=10.9$ GHz.
-6. The Lamb splitting. $4.37\times10^{-6}$ eV $=1057.5$ MHz.
+4. The fine-structure scale. $(Z\alpha)^{4}m_ec^{2}=4.7381\times10^{-32}$.
+5. The $2P$ splitting. $\frac{1}{32}(Z\alpha)^{4}m_ec^{2}=1.4704\times10^{-33}$.
+6. The Lamb splitting. $1.4280\times10^{-34}$.
 7. The tree coefficients. $c_F=c_D=c_S=1$.
 8. The one-loop magnetic. $c_F-1=\alpha/\pi=2.32\times10^{-3}$.
 9. The loop's size against the order spacing. $\alpha/\pi>(Z\alpha)^{2}$.
@@ -247,7 +249,7 @@ general observable and $(Z\alpha)^{6}$ for the energy after three orders.
 | $\boldsymbol\sigma\cdot\mathbf B$ | the magnetic structure at order $1/m$ |
 | $c_F,c_D,c_S$ | the three coefficients |
 | $(Z\alpha)^{2}$ | $5.3\times10^{-5}$, the order spacing |
-| $10.9$ GHz | the $2P$ fine-structure splitting |
+| $1.4704\times10^{-33}$ | the $2P$ fine-structure splitting |
 
 ## Further Reading
 

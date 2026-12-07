@@ -45,8 +45,10 @@ and the second correction is the sum of the three orders: $p^{4}$ plus Darwin (f
 
 ### 4. Three numbers, three precisions
 
-- The $2P$ fine-structure splitting: $\frac{1}{32}(Z\alpha)^{4}m_ec^{2}=4.5\times10^{-5}$ eV $=10.9$ GHz.
-- The Lamb splitting: $4.37\times10^{-6}$ eV $=1057.5$ MHz.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+- The $2P$ fine-structure splitting: $\frac{1}{32}(Z\alpha)^{4}m_ec^{2}=1.4704\times10^{-33}$.
+- The Lamb splitting: $1.4280\times10^{-34}$.
 - The anomaly: $a_e=\alpha/2\pi=1.1614\times10^{-3}$ from a single electron in a Penning trap.
 
 The measurements' precisions sit at the orders' sizes: $10^{-3}$ for $a_e$'s own scale, $10^{-5}$ for the fine structure relative to the binding, $10^{-6}$ for the Lamb shift. That matching is why the corner is testable at all.
