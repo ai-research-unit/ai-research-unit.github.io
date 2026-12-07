@@ -3,10 +3,12 @@
 ----> <a href="../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** $\varepsilon=\lambda_m/(2\pi L)$ needs a theory-side length, and the nine massless vectors have none. The corner exists on sixteen of the twenty-five carriers — the three massive vectors, the twelve fermions and the scalar — so its domain is a proper subset of the roster. No other corner in the corpus has a restricted domain of this kind: the others take trivial values outside, this one does not exist.
 
 $$
-\boxed{\;\varepsilon=\frac{\hbar}{2\pi m c L};
+\boxed{\;\varepsilon=\frac{1}{2\pi m c L};
 \qquad 3+12+1=16\ \text{of}\ 25;\qquad
 \text{undefined on the nine massless vectors}.\;}
 $$
@@ -18,7 +20,7 @@ $$
 $$
 \phi=A(x)\,e^{iS(x)/\varepsilon},
 \qquad
-\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{\hbar}{2\pi mcL}.
+\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{1}{2\pi mcL}.
 $$
 
 The envelope varies on the apparatus's scale $L$, the phase on the carrier's Compton scale $\lambda_m$. The theory must supply one of the two, and it supplies $\lambda_m$ through the mass.
@@ -35,12 +37,12 @@ The coordinate is pinned at order one, and no process makes it small without cha
 
 ### 3. The domain table
 
-| group | carriers | $\lambda_m$ | $\varepsilon$ at $1$ cm |
+| group | carriers | $\lambda_m$ | $\varepsilon$ at $L=2.468\times10^{32}$ |
 |---|---|---|---|
 | photon, gluons | $9$ | $\infty$ | undefined |
-| $W^{\pm}$, $Z$ | $3$ | $2.5\times10^{-18}$ m | $3.9\times10^{-17}$ |
-| fermions | $12$ | $1.1\times10^{-18}$–$3.9\times10^{-13}$ m | $1.8\times10^{-17}$–$6.1\times10^{-12}$ |
-| scalar | $1$ | $1.6\times10^{-18}$ m | $2.5\times10^{-17}$ |
+| $W^{\pm}$, $Z$ | $3$ | $6.171\times10^{16}$ | $3.9\times10^{-17}$ |
+| fermions | $12$ | $2.715\times10^{16}$–$9.626\times10^{21}$ | $1.8\times10^{-17}$–$6.1\times10^{-12}$ |
+| scalar | $1$ | $3.949\times10^{16}$ | $2.5\times10^{-17}$ |
 
 Sixteen of twenty-five. The last column spans five orders of magnitude, and the first row has no entry.
 

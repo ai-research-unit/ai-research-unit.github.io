@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The short-wavelength corner's coordinate is $\varepsilon=\lambda_m/(2\pi L)$, the carrier's
@@ -17,7 +19,7 @@ others are defined for every carrier and merely take a trivial value outside.
 **The answer.**
 
 $$
-\boxed{\;\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{\hbar}{2\pi m c L};
+\boxed{\;\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{1}{2\pi m c L};
 \qquad
 \text{defined on}\ 3+12+1=16\ \text{of}\ 25\ \text{carriers};
 \qquad
@@ -27,7 +29,7 @@ $$
 **The four parts.** (1) The corner is $\varepsilon\to0$, the short-wavelength limit; the coordinate is the carrier's
 wavelength over the apparatus's length. (2) The term it deletes is the diffraction of a packet, of order
 $\varepsilon$; on a massless carrier there is no term to delete because there is no packet scale. (3) The number it
-prints is $6.1\times10^{-12}$ for the electron at $L=1$ cm, and nothing at all for the photon. (4) What it refuses is
+prints is $6.1\times10^{-12}$ for the electron at $L=2.468\times10^{32}$, and nothing at all for the photon. (4) What it refuses is
 a universal domain: it is the only corner whose coordinate does not exist for every carrier.
 
 **Standing.** The roster is twenty-five carriers: one photon, eight gluons, $W^{+}$, $W^{-}$, $Z$, twelve Dirac
@@ -44,13 +46,13 @@ $\lambda_m$:
 $$
 \phi(x)=A(x)\,e^{iS(x)/\varepsilon},
 \qquad
-\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{\hbar}{2\pi m c L}.
+\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{1}{2\pi m c L}.
 $$
 
 The envelope varies on the scale $L$, the phase on the scale $\lambda_m$, and $\varepsilon$ is the ratio. The corner
 $\varepsilon\to0$ is the statement that the phase varies much faster than the envelope.
 
-**Where the theory-side length comes from.** From the mass: $\lambda_m=\hbar/(mc)$ is the Compton wavelength, the only
+**Where the theory-side length comes from.** From the mass: $\lambda_m=1/(2\pi mc)$ is the Compton wavelength, the only
 length the layer can build without an apparatus. It exists for the massive vectors, for the twelve fermions and for
 the scalar, and for nothing else. A massless carrier has $\lambda_m=\infty$, so the ratio is infinite for every
 finite $L$.
@@ -82,12 +84,12 @@ and the coordinate is exactly undefined.
 
 **The table.**
 
-| group | carriers | mass | $\lambda_m$ | $\varepsilon$ at $L=1$ cm |
+| group | carriers | mass | $\lambda_m$ | $\varepsilon$ at $L=2.468\times10^{32}$ |
 |---|---|---|---|---|
 | photon, gluons | $9$ | $0$ | $\infty$ | undefined |
-| $W^{\pm}$, $Z$ | $3$ | $80$–$91$ GeV | $2.5\times10^{-18}$ m | $3.9\times10^{-17}$ |
-| fermions | $12$ | $0.511$ MeV–$173$ GeV | $1.1\times10^{-18}$–$3.9\times10^{-13}$ m | $1.8\times10^{-17}$–$6.1\times10^{-12}$ |
-| scalar | $1$ | $125$ GeV | $1.6\times10^{-18}$ m | $2.5\times10^{-17}$ |
+| $W^{\pm}$, $Z$ | $3$ | $2.614$–$2.974\times10^{-18}$ | $6.171\times10^{16}$ | $3.9\times10^{-17}$ |
+| fermions | $12$ | $1.670\times10^{-23}$–$5.653\times10^{-18}$ | $2.715\times10^{16}$–$9.626\times10^{21}$ | $1.8\times10^{-17}$–$6.1\times10^{-12}$ |
+| scalar | $1$ | $4.085\times10^{-18}$ | $3.949\times10^{16}$ | $2.5\times10^{-17}$ |
 
 The table's last column spans five orders of magnitude, and the first row has no entry at all.
 
@@ -110,12 +112,12 @@ allows. Its diffraction angle is $\lambda/L$ with $\lambda$ the apparatus's wave
 theory-side scale to compare it with. So the corner's remainder is of order one, not of order $\varepsilon$.
 
 **The phase.** For a massive carrier the accumulated phase over $L$ is $2\pi L/\lambda_m=1/\varepsilon$, which is
-$1.6\times10^{11}$ for the electron at $1$ cm. For a photon the accumulated phase is $2\pi L/\lambda$, of order
+$1.6\times10^{11}$ for the electron at $L=2.468\times10^{32}$. For a photon the accumulated phase is $2\pi L/\lambda$, of order
 $2\pi$. The two numbers are the same formula with different $\lambda$, and only the first is a large parameter.
 
 **What the solutions do not supply.** They do not supply a $\lambda$ for the photon that is independent of the
 apparatus. Every photon wavelength is a boundary condition; every electron wavelength has a floor at
-$\lambda_e=3.86\times10^{-13}$ m. That floor is the theory-side length, and it is the whole difference.
+$\lambda_e=9.53\times10^{21}$. That floor is the theory-side length, and it is the whole difference.
 
 ## The Applications
 
@@ -175,12 +177,12 @@ that its coordinate does not exist.
 
 ## Checks
 
-1. The electron. $\lambda_e=3.862\times10^{-13}$ m gives
-   $\varepsilon=6.1\times10^{-12}$ at $L=1$ cm.
-2. The $W$. $\lambda_W=1.973\times10^{-13}/8.038\times10^{4}=2.45\times10^{-18}$ m (MeV·m over MeV), so
-   $\varepsilon=3.9\times10^{-17}$ at $1$ cm.
-3. The top. $\lambda_t=1.973\times10^{-13}/172760=1.14\times10^{-18}$ m, so $\varepsilon=1.8\times10^{-17}$.
-4. The scalar. $\lambda_h=1.973\times10^{-13}/125250=1.58\times10^{-18}$ m, so $\varepsilon=2.5\times10^{-17}$.
+1. The electron. $\lambda_e=9.533\times10^{21}$ gives
+   $\varepsilon=6.1\times10^{-12}$ at $L=2.468\times10^{32}$.
+2. The $W$. $\lambda_W=1/(2\pi\times2.614\times10^{-18})=6.086\times10^{16}$, so
+   $\varepsilon=3.9\times10^{-17}$ at $L=2.468\times10^{32}$.
+3. The top. $\lambda_t=1/(2\pi\times5.653\times10^{-18})=2.815\times10^{16}$, so $\varepsilon=1.8\times10^{-17}$.
+4. The scalar. $\lambda_h=1/(2\pi\times4.085\times10^{-18})=3.895\times10^{16}$, so $\varepsilon=2.5\times10^{-17}$.
 5. The photon. $\lambda\sim2L$, so $\varepsilon\sim1/\pi=0.32$; the coordinate is of order one at every $L$.
 6. The domain. $3+12+1=16$ of $25$; the nine massless vectors are the complement.
 
@@ -202,7 +204,7 @@ expansion parameter is the apparatus's, not the layer's.
 | symbol | meaning |
 |---|---|
 | $\varepsilon$ | $\lambda_m/(2\pi L)$, the corner's coordinate |
-| $\lambda_m$ | $\hbar/(mc)$, the carrier's Compton wavelength |
+| $\lambda_m$ | $1/(2\pi mc)$, the carrier's Compton wavelength |
 | $L$ | the apparatus's length |
 | $m$ | the carrier mass, absent for the nine massless vectors |
 | $\phi,A,S$ | the field, its envelope and its phase |
