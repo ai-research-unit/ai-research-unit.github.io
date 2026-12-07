@@ -19,11 +19,11 @@ corrections listed at the end of this note.
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 704 |
-| pairs failing | 340 — 76 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
+| pairs clean | 710 |
+| pairs failing | 334 — 70 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
 | internal files clean | 83 |
 | internal files failing | 54 — 21 on a unit shape alone, 15 on a unit shape and $\hbar$, 18 on $\hbar$ alone, 0 on the sentence alone |
-| files failing | 679 — 625 physics, 54 internal |
+| files failing | 667 — 613 physics, 54 internal |
 | $\hbar$-bearing files / occurrences | 482 / 2706 |
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
@@ -155,6 +155,45 @@ sessions and no session opened the pair. A *unit that is the coordinate*: the mu
 $v/c\to v$, which is the second page in the corpus (after `forty-six-of-sixty-two`) whose thesis is a ratio and whose
 migration is therefore a rewrite, not a factor.
 
+**Measured after the fifteenth session** (six pairs of class A: the W–Z, the $\eta'$, the Einstein–de Haas, the
+one-loop coefficient, fifty-nine-and-one and the corner). Failing files 679 → **667**, failing pairs 340 → **334**,
+class A 76 → **70** with its unit numbers 3010 → **2925**, the sum of the six migrated pairs being exactly $85$; over the whole corpus $4877+736=5613$
+(physics 4962 → **4877**, internal unchanged at 736); B and C untouched to the pair and to the occurrence
+(114 / 1949 / 0), which is the check that the session stayed inside one class. Files carrying the sentence
+151 → **163**, which is exactly the twelve edited files. $\hbar$ total 2706 → 2706. **The file arithmetic closes**:
+679 − 12 = 667, and the twelve are six pairs of two.
+
+**The A band table now reads 0 / 0 / 2 / 42 / 26 over 1 / 2–5 / 6–15 / 16–40 / 41+.** All six pairs were in the
+6–15 band, 8 → 2 — and the two that remain are the two held pages, `the-darwin-lagrangian` (6) and
+`electromagnetism-in-media` (10). **The unheld class-A queue therefore now starts at 16–40**: no page below that
+band can be opened without a decision first. That is the session's structural result, and it moves the queue's head
+to `the-force-content-of-the-primordial-model` and the twenty-five other 41+ pages.
+
+**What the six pairs cost, and the one new unit.** Four of the six were energies only — five scales on the one-loop
+page, five on fifty-nine-and-one, four repeated MeV numbers on $\eta'$, two on the W–Z page — and all four closed
+with a single table entry each. The two that did not: the Einstein–de Haas page needed **amperes and tesla**, neither
+of which the eight entries carry, and both were derived from them
+($1\ \mathrm A=1\ \mathrm C/1\ \mathrm s=2.874\times10^{-26}$,
+$1\ \mathrm T=1\ \mathrm{kg}/(1\ \mathrm C\cdot1\ \mathrm s)=1.165\times10^{-53}$) and then checked against the
+page's own product $2M_sV$; and fifty-nine-and-one needed a **year**
+($3.1557\times10^{7}\ \mathrm s$, so $10^{34}$ yr $=2.335\times10^{84}$). The derivation is in §*Corrections*, so
+the next page with an ampere, a tesla or a volt does not invent a different number.
+
+**Three arithmetic traps, all found on pages that passed the instruments.** (1) A page can be migrated *halfway*: the
+W–Z mirror carried $v=3.9449\times10^{-8}$ **J** beside its own $v=246.22\ \mathrm{GeV}$ in the symbols line — the
+same one-sided class as the weak-force mirror, and the second time it has appeared, so it is now a named check. (2) A
+ratio whose two sides are both dimensionful is still a ratio, and the ratio must be *preserved*: $958/135$ became
+$3.1304/4.4113$, $v/c$ kept $1.98\times10^{-3}$, $M_Z/M_W$ kept $1.1345$ — the number is the proof, not the
+conversion. (3) A page's own rounded arithmetic does not have to close after conversion, and the report must say so
+rather than "fix" it: $958/\sqrt2=677$ is $0.06\%$ off $1/\sqrt2$, the Einstein–de Haas $\delta L/I$ is $5\%$ off its
+"of order" value, and $m_\nu=v^{2}/\Lambda$ is $21\%$ off the page's own rounding of $0.05$ eV.
+
+**One page in the six needed a $c$-pass of thirteen sites.** The Einstein–de Haas page writes its clock as
+$r'_t=c\,t$ and every derivative as $c\,d/dr'_t$; with $c=1$, $r'_t$ *is* the time and the factor is $1$. That is
+§*E* applied to a page whose subject is the rotor, not the constant — the opposite of `the-effective-optical-metric`,
+where $c$ was the metric. The distinction, now stated: **$c$ is deleted when it converts two coordinates, kept when it
+is what the equation is about.**
+
 **Committed, one pair per commit.** The first five (`0b7bcf3` … `bdc6bb6`) were the pilot set; the fifteen below
 are the second and third sessions, `13c4118` … `4c101e8`; the five after them are the fourth, the eleven after
 those the fifth (`f9812855` … `5b0ba4f2`), the eight after those the sixth (`e62b3891` … `43d6bdc5`), the thirteen of the seventh
@@ -164,12 +203,14 @@ of the twelfth (`9e33d1926` … `1d5a142f6`, no instrument commit among them), a
 (the octet pair, the Yukawa pair, the field-strength pair, the Gell-Mann–Okubo pair with the header fix inside it, and
 the non-relativistic-limit pair units-only). The fourteenth session's six pairs came in six commits,
 `04229b989` … `4af382d92`, the last of them carrying the five corrected pages and the weak-force pair together.
+The fifteenth session's six pairs came in six commits, `3557305ff` … `b90eef60b`, one pair each, and the
+Einstein–de Haas commit is the only one carrying a $c$-pass as well as units.
 The ninth session's fourteen pairs came in six commits, `c8402274a` … `bd1bb3ad9`, with the instrument commit
 `390897973` between the fourth and the fifth of them. The tenth session's twelve pairs came in twelve commits,
 `07bbbdfe0` … `e23a2f3b6`, with the instrument correction that closed class S (`7a074f03b`) between the tenth and
 the eleventh of them. The eleventh session's four pairs came in four commits, `a4d514647` … `1fe8bc5f9`, with the
 instrument commit `831bd1701` carried inside the third of them and five internal D3 files inside the fourth.
-**Ninety-seven pairs and nine internal files in all.** Reports in `articles_internal/migration-reports/`.
+**One hundred and three pairs and nine internal files in all.** Reports in `articles_internal/migration-reports/`.
 
 | pair | what moved |
 |---|---|
@@ -269,6 +310,17 @@ them); all class A, two closed by the instrument and twelve by an edit, and ever
 | [the-corner-that-was-made-of-the-coupling](../articles_physics/the-corner-that-was-made-of-the-coupling.html) | $250\ \mathrm{TeV}$ → $8.17\times10^{-15}$; $8\times10^{-22}\ \mathrm{m}$ → $2.0\times10^{13}$ |
 | [the-effective-theory-of-the-no-scalar-case](../articles_physics/the-effective-theory-of-the-no-scalar-case.html) | $2.33\times10^{5}$ GeV, $2.5\times10^{5}$ GeV → $7.61\times10^{-15}$, $8.17\times10^{-15}$ |
 | [the-ozi-rule](../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html) | $m_Q=1.5$ GeV → $4.90\times10^{-20}$; $0.44\ \mathrm{GeV}^{-2}$ → $4.12\times10^{38}$; $0.25\ \mathrm{GeV}^{2}$ → $2.67\times10^{-40}$ |
+
+The six below are the fifteenth session, `3557305ff` … `b90eef60b`; all class A, one pair per commit:
+
+| pair | what moved |
+|---|---|
+| [the-w-and-z-bosons-in-biquaternionic-form](../articles_physics/the-w-and-z-bosons-in-biquaternionic-form.html) | $246.22\ \mathrm{GeV}$ ×4 → $8.0456\times10^{-18}$; $11.6638\ \mathrm{TeV}^{-2}$ → $1.0924\times10^{34}$; $M_W$, $M_Z$ in kg ×4 → $2.627$, $2.980\times10^{-18}$; the mirror's $v=3.9449\times10^{-8}$ **J** → $8.0456\times10^{-18}$ |
+| [the-eta-prime-and-the-anomaly-s-one-over-n-the-ninth-goldstone-that-is-heavy](../articles_physics/the-eta-prime-and-the-anomaly-s-one-over-n-the-ninth-goldstone-that-is-heavy.html) | $958$, $135$, $548$, $677$ MeV ×15 → $3.1304\times10^{-20}$, $4.4113\times10^{-21}$, $1.7907\times10^{-20}$, $2.2122\times10^{-20}$; four ratios carrying a mass → $3.1304/4.4113$; $958/\sqrt2=677$ → $3.1304/\sqrt2=2.2135$ |
+| [the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form](../articles_physics/the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form.html) | $\mathrm{A\,m^{-1}}$, $\mathrm{m^3}$, $\mathrm{A\,m^2}$, $\mathrm{kg\,m^2\,s^{-1}}$, $\mathrm{kg\,m^2}$, $\mathrm{rad\,s^{-1}}$, $\mathrm{Hz}$, $\mathrm{T}$, "microtesla" ×3; **and a thirteen-site $c$-pass** ($r'_t=c\,t$, $c=1$) |
+| [the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient](../articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html) | $87$ MeV → $2.8428\times10^{-21}$; $2$ GeV → $6.5353\times10^{-20}$; $1$ TeV → $3.2676\times10^{-17}$; $1$ GeV ×4 → $3.2676\times10^{-20}$; $10$ GeV → $3.2676\times10^{-19}$; every $\alpha_s$ already a ratio |
+| [fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound](../articles_physics/fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound.html) | $0.05$ eV ×3 → $1.634\times10^{-30}$; $v=246$ GeV → $8.0384\times10^{-18}$; $10^{15}$ GeV ×5 → $3.2676\times10^{-5}$; $10^{4}$ TeV → $3.268\times10^{-13}$; $10^{34}$ **years** → $2.335\times10^{84}$ |
+| [the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html) | $1$ eV ×6 → $3.2676\times10^{-29}$; $0.511$ MeV → $1.6698\times10^{-23}$; $173$ GeV → $5.653\times10^{-18}$; $1.73\times10^{11}$ eV → $5.653\times10^{-18}$; $c=2.998\times10^{8}$ m/s → $c=1$; $v^{2}/4$ untouched |
 
 **Verified clean without an edit** — these twenty-one pairs were in the failing count only through detector false
 positives, and the corrected instrument passes them with no change to the files:
@@ -680,11 +732,11 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 76 pairs, and the two-to-five band is empty
+### A. Physics, a unit shape and no $\hbar$ — 70 pairs, and the two-to-five band is empty
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 0 | 0 | 8 | 42 | 26 |
+| pairs | 0 | 0 | 2 | 42 | 26 |
 
 **No pair in this class has a single unit any more.** Nineteen singletons are closed: eleven migrated, seven that the
 instrument had been falsely failing, and the last — `the-conformal-group-in-biquaternionic-form` — whose "unit" was the
@@ -696,7 +748,9 @@ established is the one to repeat in every band: find the value in the table or t
 delete the unit, place the sentence at the first Planck number *in each file that has one*, and commit the pair. Five
 of them needed a claim rewritten as well, and §*Corrections* names them.
 
-**The remaining 76 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
+**The six-to-fifteen band is now held shut**: its last two pairs are the two pages in §*H* item 5, `the-darwin-lagrangian` (6 units) and `electromagnetism-in-media` (10), and no other pair in the band remains. So the unheld queue's head is the 16–40 band, and the class cannot be advanced another pair without a decision on one of those two pages.
+
+**The remaining 70 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
 not 63 operations. The 26 pairs in the 41+ band are the class's largest single item and its most uniform: they are the
 phenomenology series — running couplings, hadron structure, the Landau pole, the Lamb shift, the proton radius, the
 PMNS matrix, the tree amplitudes — where every page quotes its scales in $\mathrm{GeV}$ and $\mathrm{MeV}$ and the
@@ -857,12 +911,14 @@ because it was force-added. A report that exists on one disk is not an audit tra
 
 ### H. The order, and the check that the queue is moving
 
-1. A, band by band — S is closed, and so are the class-A singletons and the whole two-to-five band, so the **14**
-   six-to-fifteen-unit pairs that remain come first. Five of the band's nineteen closed in the thirteenth session
+1. A, band by band — S is closed, and so are the class-A singletons, the whole two-to-five band and now the
+   six-to-fifteen band **by hold**: its last two pairs are the held darwin and `electromagnetism-in-media` pages.
+   The unheld queue's head is therefore the **16–40 band** (42 pairs), largest and most uniform, and the 41+ band
+   (26) behind it. Five of the 6–15 band's nineteen closed in the thirteenth session
    (`the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds`, `the-yukawa-sector…`, the field strength, the
    Gell-Mann–Okubo pair, and `the-non-relativistic-limit…`, which is units-only and owes its $c$-pass — see item 5);
-   two of the fourteen are held by name (`the-darwin-lagrangian`, `electromagnetism-in-media`). The head of the
-   unheld queue is `ai-physics-review`, then the three QCD/muon pages at 11.
+   the two that remain are held by name (`the-darwin-lagrangian`, `electromagnetism-in-media`), and every unheld
+   pair of the band is done.
 2. D3, then D1, then D2 — the internal queue, cheapest class first.
 3. B, band by band, $\hbar$ first inside each pair.
 4. C, after the one probe. There is one decision and it is named in item 5; nothing else waits.
@@ -982,5 +1038,13 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | 163 lines in 56 files carry an odd `$` | a display-math span that crosses a line break renders as raw LaTeX and moves no count. Found on the gauge identity, measured corpus-wide, and queued as its own pass — see §*F*. |
 | the A band's 16–40 count was 43 | it is 42, and the 41+ band is 26: one pair carries exactly 41 unit occurrences, so the band edge is `>= 41` and the previous table's `16–40` was one pair too wide. |
 | "unit shapes 5752" is reproducible | no: the present script gives 5030 over the physics pairs and 736 over the internal corpus for the commit the figure was quoted from ($5766$ together). From this session the number is quoted with its definition — `token+bare+hybrid+word+header+quotient`, physics pairs alone — and the internal corpus is reported separately. |
+| an ampere is not an entry | it is derived, and the derivation is the entry: $1\ \mathrm A=1\ \mathrm C/1\ \mathrm s=2.874\times10^{-26}$ from $2.127\,073\times10^{17}$ and $7.399\,816\times10^{42}$. Likewise $1\ \mathrm T=1\ \mathrm{kg}/(1\ \mathrm C\cdot1\ \mathrm s)=1.165\times10^{-53}$, and then $\mathrm{A\,m^{-1}}=1.165\times10^{-60}$, $\mathrm{A\,m^{2}}=1.751\times10^{43}$, $\mathrm{kg\,m^{2}}=1.117\times10^{76}$, $\mathrm{kg\,m^{2}\,s^{-1}}=1.509\times10^{33}$. Check them against the page's own product ($2M_sV$) before trusting any of them. |
+| a year is not an entry | either: $1\ \mathrm{yr}=3.1557\times10^{7}\ \mathrm s\times7.399\,816\times10^{42}=2.3355\times10^{50}$. Used once so far ($10^{34}$ yr $=2.335\times10^{84}$, in `fifty-nine-and-one`). Any time the eight entries do not name is a number of seconds. |
+| a bold heading is text | the rule covers headings, captions and table headers, so a heading reading "$1$ eV" is migrated like a sentence. `the-corner-with-no-theory` had two such headings ("The electron at one electronvolt"). |
+| a ratio of two dimensionful numbers is still a ratio, and the ratio must be preserved | $958/135\to3.1304/4.4113$ keeps $7.10$; $v/c$ keeps $1.98\times10^{-3}$; $M_Z/M_W$ keeps $1.1345$. If a converted ratio moves, an exponent is wrong somewhere. Convert the ratio rather than leaving $958$ bare: a reader cannot tell a mass in MeV from a count. |
+| a page's own rounding does not have to close after conversion | and the report says so instead of "fixing" it: $958/\sqrt2=677$ is $0.06\%$ off; the Einstein–de Haas $\delta L/I$ is $5\%$ off its "of order"; $v^{2}/\Lambda$ is $21\%$ off the page's $0.05$ eV. Record the gap; the migration preserves it. |
+| $c$ is deleted when it converts two coordinates, kept when it is what the equation is about | `the-einstein-de-haas` writes $r'_t=c\,t$ and $c\,d/dr'_t$ at thirteen sites: with $c=1$, $r'_t$ is the time and the factor is $1$, so it goes. `the-effective-optical-metric` writes $c$ into the metric's null structure, where $c=1$ erases the statement, so it stays. The test is what the page would lose. |
+| the one-sided pair has now appeared twice | `the-lagrangian-and-the-weak-force` (J against GeV) and `the-w-and-z-bosons` (mirror $v=3.9449\times10^{-8}$ **J** beside its own $v=246.22\ \mathrm{GeV}$). **Before editing a pair, diff the two files' constants.** A mirror that has been migrated to SI while its article has not is the shape to look for. |
+| the class-A 6–15 band is now held shut | its last two pairs are the two held pages (darwin 6 units, `electromagnetism-in-media` 10). The unheld queue's head is the 16–40 band, so a session that opens only 6–15 pages now has nothing to do. |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.
