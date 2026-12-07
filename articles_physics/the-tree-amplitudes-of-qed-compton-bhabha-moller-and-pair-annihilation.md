@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The category has one vertex, two propagators and five tree processes. What do the five share, what
@@ -108,9 +110,9 @@ $$
 | $90^\circ$ | $-0.5$ | $-0.5$ | mixed, $t=u$ |
 | $180^\circ$ | $-1$ | $0$ | $u$, backward, divergent |
 
-At $\sqrt{s}=1\ \mathrm{GeV}$ the electron's momentum is $p=\sqrt{0.25-2.61\times10^{-7}}\approx0.4999997\ \mathrm{GeV}$,
+At $\sqrt{s}=3.27\times10^{-20}$ the electron's momentum is $p\approx1.63\times10^{-20}$,
 so the mass is negligible for the angular map but not for the collinear cut-off. At $90^\circ$ the table's $t=u=-s/2$
-is exact to the digits shown: $t=-0.5000000\ \mathrm{GeV}^{2}$.
+is exact to the digits shown: $t=-5.34\times10^{-40}$.
 
 ## The Worked Example
 
@@ -160,11 +162,11 @@ $$
 $$
 
 The angular integral is $\alpha^{2}/(4s)\times16\pi/3=4\pi\alpha^{2}/(3s)$, which with $\alpha^{-1}=137.036$ is
-$86.9\ \mathrm{nb}$ at $\sqrt{s}=1\ \mathrm{GeV}$ and $10.4\ \mathrm{pb}$ at $\sqrt{s}=91.2\ \mathrm{GeV}$; with the
-$Z$-pole value $\alpha^{-1}=127.95$ the $91.2\ \mathrm{GeV}$ number is $12.0\ \mathrm{pb}$. The differential value at
-$90^\circ$ is $5.18\ \mathrm{nb/sr}$ at $1\ \mathrm{GeV}$ with $\alpha^{-1}=137.036$; the scaling is $1/s$, so doubling
-the energy quarters the cross section. The conversion is $1\ \mathrm{GeV^{-2}}=3.894\times10^{5}\ \mathrm{nb}$, which
-is the one number that turns every display above into a measured rate.
+$5.29\times10^{33}$ at $\sqrt{s}=3.27\times10^{-20}$ and $6.34\times10^{29}$ at $\sqrt{s}=2.98\times10^{-18}$; with the
+$Z$-pole value $\alpha^{-1}=127.95$ the $2.98\times10^{-18}$ number is $7.31\times10^{29}$. The differential value at
+$90^\circ$ is $3.16\times10^{32}$ per unit solid angle at $\sqrt{s}=3.27\times10^{-20}$ with $\alpha^{-1}=137.036$; the scaling is $1/s$, so doubling
+the energy quarters the cross section. The conversion is $2.37\times10^{37}$ Planck areas for one unit of inverse energy squared in the old scale, which
+is the one number that turns every display above into a cross section.
 
 **Why this example.** It has one diagram, no identical-fermion sign and no photon in the final state, so the structure
 is visible without the bookkeeping. The other four add one diagram, one sign or one polarisation sum.
@@ -172,7 +174,7 @@ is visible without the bookkeeping. The other four add one diagram, one sign or 
 ## The Five Processes
 
 **Compton.** Two diagrams, the $s$- and $u$-channel fermion exchange, with the photon polarisations summed. The
-low-energy limit is the Thomson cross section $\sigma_T=8\pi r_e^{2}/3=6.6524587\times10^{-29}\ \mathrm{m^{2}}$;
+low-energy limit is the Thomson cross section $\sigma_T=8\pi r_e^{2}/3=4.05\times10^{40}$;
 the full result is Klein–Nishina,
 
 $$
@@ -197,8 +199,8 @@ $$
 
 and the interference term is negative because $st<0$. At small angles $t\to0^{-}$ and the bracket tends to
 $2s^{2}/t^{2}$, so $\mathrm d\sigma/\mathrm d(\cos\theta)\sim2\pi\alpha^{2}s/t^{2}$: the forward peak that makes the
-process a luminosity monitor. At $\sqrt{s}=1\ \mathrm{GeV}$ and $90^\circ$ the bracket is $4.5$ and
-$\mathrm d\sigma/\mathrm d\Omega=46.7\ \mathrm{nb/sr}$, nine times the muon-pair value at the same angle.
+process a luminosity monitor. At $\sqrt{s}=3.27\times10^{-20}$ and $90^\circ$ the bracket is $4.5$ and
+$\mathrm d\sigma/\mathrm d\Omega=2.85\times10^{33}$ per unit solid angle, nine times the muon-pair value at the same angle.
 
 **Møller.** Two diagrams, the $t$- and $u$-channel exchange, with the relative minus sign of identical fermions. The
 sign is the anticommutator's and it is the difference from Bhabha. The two limits are
@@ -215,7 +217,7 @@ $$
 
 The low-energy form is the Coulomb $1/p^{4}$ with the identical-fermion factor: it diverges as $p\to0$, and the Born
 term is no longer a good approximation there. The high-energy form is $(3+\cos^{2}\theta)^{2}/\sin^{4}\theta$, which is
-$9$ at $90^\circ$ and $16$ forward. At $\sqrt{s}=1\ \mathrm{GeV}$ and $90^\circ$ it gives $187\ \mathrm{nb/sr}$.
+$9$ at $90^\circ$ and $16$ forward. At $\sqrt{s}=3.27\times10^{-20}$ and $90^\circ$ it gives $1.14\times10^{34}$ per unit solid angle.
 
 **Coulomb.** The $t$-channel photon exchange in the static limit; the non-relativistic reduction is Rutherford's
 formula,
@@ -225,8 +227,8 @@ $$
 =\frac{(Z\alpha)^{2}}{4p^{2}\beta^{2}\sin^{4}(\theta/2)},
 $$
 
-with $\beta=v$. At $p=1\ \mathrm{MeV}$, $Z=1$ and $\theta=90^\circ$ it is
-$\alpha^{2}/p^{2}=5.33\times10^{-5}\ \mathrm{MeV}^{-2}=20.7\ \mathrm{mb/sr}$; the $1/\sin^{4}(\theta/2)$ is the
+with $\beta=v$. At $p=3.27\times10^{-23}$, $Z=1$ and $\theta=90^\circ$ it is
+$1.26\times10^{39}$ per unit solid angle; the $1/\sin^{4}(\theta/2)$ is the
 photon propagator's $1/t^{2}$ rewritten, since $t=-4p^{2}\sin^{2}(\theta/2)$.
 
 **Annihilation.** Two diagrams, the $t$- and $u$-channel fermion exchange; it is Compton crossed. In the massless limit
@@ -236,10 +238,10 @@ $$
 =\frac{\alpha^{2}}{2s}\Bigl(\frac{u}{t}+\frac{t}{u}\Bigr),
 $$
 
-which is $\alpha^{2}/s=20.7\ \mathrm{nb/sr}$ at $90^\circ$ and $\sqrt{s}=1\ \mathrm{GeV}$. The digits coincide
-with Rutherford's $20.7\ \mathrm{mb/sr}$ at $1\ \mathrm{MeV}$ and the two values are not equal: the ratio is
-$(1\ \mathrm{GeV}/1\ \mathrm{MeV})^{2}=10^{6}$, which the unit table shows as $\mathrm{mb}$ against $\mathrm{nb}$. The
-coincidence is the unit table's, not the physics', and it is the reason every number in this article carries its
+which at $90^\circ$ and $\sqrt{s}=3.27\times10^{-20}$ is $1.26\times10^{33}$ per unit solid angle. The mantissa coincides
+with Rutherford's $1.26\times10^{39}$ at $p=3.27\times10^{-23}$, and the two values are not equal: the ratio is
+$(10^{3})^{2}=10^{6}$, the square of the energy ratio, which is why the mantissas agree and the exponents do not. The
+coincidence is the unit's, not the physics', and it is the reason every number in this article carries its
 energy scale. The total is collinear divergent in the massless limit; with the electron mass,
 
 $$
@@ -247,7 +249,7 @@ $$
 \left[\ln\frac{s}{m^{2}}-1\right],
 $$
 
-which is $3.7\ \mu\mathrm{b}$ at $1\ \mathrm{GeV}$: the logarithm of $s/m^{2}=3.8\times10^{6}$ is $15.2$, and it is
+which is $2.25\times10^{35}$ at $\sqrt{s}=3.27\times10^{-20}$: the logarithm of $s/m^{2}=3.8\times10^{6}$ is $15.2$, and it is
 the whole difference between a finite total and the $1/t$ and $1/u$ spikes.
 
 ## The Polarized Amplitude Is a Pairing
@@ -264,7 +266,7 @@ the scalar part of one product, and the differential cross-section is its square
 
 **When the spin is resolved the amplitude becomes trilinear.** The electron enters through the trace part of its informational-sector element, so writing $\vec s$ for its spin direction the amplitude acquires a third factor and is linear in $(\vec\varepsilon,\vec\varepsilon_{\mathrm{out}},\vec s)$; the trace computation is what the spin-summed matrix element above does implicitly, and the polarization transfer — the outgoing polarization's dependence on the incoming spin — is that third slot read directly rather than summed.
 
-**The mass is the one external scale, and it is a norm.** The Klein–Nishina function depends on the single ratio $x=\frac{hf}{mc^{2}}$, and in the algebra's own language the reason there is exactly one is that the two momenta have two different norms: $\langle\tilde P_{\Phi,e}\rangle_{\natural}=-m^{2}c^{2}$ for the electron and $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural}=0$ for the photon. The kinematics joins a timelike momentum to a null one, and $x$ is the photon's energy in units of the electron's rest energy — the recoil parameter is the ratio of two biquaternion norms.
+**The mass is the one external scale, and it is a norm.** The Klein–Nishina function depends on the single ratio $x=\frac{f}{mc^{2}}$, and in the algebra's own language the reason there is exactly one is that the two momenta have two different norms: $\langle\tilde P_{\Phi,e}\rangle_{\natural}=-m^{2}c^{2}$ for the electron and $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural}=0$ for the photon. The kinematics joins a timelike momentum to a null one, and $x$ is the photon's energy in units of the electron's rest energy — the recoil parameter is the ratio of two biquaternion norms.
 
 **What this section does not give.** It does not derive the dynamics. The $r_e^{2}$ and the $(\omega_{\mathrm{out}}/\omega)^{2}$ come from the Maxwell–Dirac action and its quantisation, not from the algebra; the algebra organises the bookkeeping — the states, the observables, the geometric factors — as elements of one structure, and the cross-sections stay the field theory's. That is the same boundary the photon article draws, stated here because the polarized form makes it easy to overread: a one-line amplitude is not a one-line derivation.
 
@@ -338,8 +340,7 @@ solid angle. For equal masses the flux factor is $4p\sqrt{s}=2\sqrt{s(s-4m^{2})}
 the general formula carries; the massless $2s$ is its $m\to0$ limit.
 
 **The units.** The amplitude is dimensionless in the unit-action convention, and the cross section has the dimension of
-an area. The conversion to the corpus's units restores the $2\pi/h$ factors at each vertex. One
-$\mathrm{GeV}^{-2}$ is $0.389379\ \mathrm{mb}$, which is the factor behind every nanobarn above.
+an area. The conversion to the corpus's units restores the $2\pi$ factors at each vertex. One inverse energy squared in the old scale is $2.37\times10^{37}$ Planck areas, which is the factor behind every cross section above.
 
 ## Where the Details Live
 
@@ -379,17 +380,17 @@ non-relativistic regime; the tree cross section is the Born term those correctio
 1. The processes. Five, two diagrams each; the Coulomb limit is one diagram against a static source.
 2. The coupling power. $ϙ^{2}$ for all five, from two vertices.
 3. The constraint. $s+t+u=4m^{2}$; massless, $s+t+u=0$.
-4. Right angles. $t=u=-s/2$; at $\sqrt{s}=1\ \mathrm{GeV}$, $t=-0.5\ \mathrm{GeV}^{2}$.
+4. Right angles. $t=u=-s/2$; at $\sqrt{s}=3.27\times10^{-20}$, $t=-5.34\times10^{-40}$.
 5. The worked square. $2ϙ^{4}(t^{2}+u^{2})/s^{2}=ϙ^{4}(1+\cos^{2}\theta)$.
 6. The differential cross section. $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$.
-7. The numbers at $1\ \mathrm{GeV}$. $5.18\ \mathrm{nb/sr}$ at $90^\circ$; $86.9\ \mathrm{nb}$ total.
-8. The scaling. $\sigma\propto1/s$; at $2\ \mathrm{GeV}$ the total is $21.7\ \mathrm{nb}$.
-9. The $Z$ scale. $10.4\ \mathrm{pb}$ at $91.2\ \mathrm{GeV}$ with $\alpha^{-1}=137.036$, $12.0\ \mathrm{pb}$ with $127.95$; photon exchange alone in both.
-10. Thomson. $8\pi r_e^{2}/3=6.6524587\times10^{-29}\ \mathrm{m^{2}}=0.6652\ \mathrm{b}$.
+7. The numbers at $\sqrt{s}=3.27\times10^{-20}$. $3.16\times10^{32}$ per unit solid angle at $90^\circ$; $5.29\times10^{33}$ total.
+8. The scaling. $\sigma\propto1/s$; at $\sqrt{s}=6.54\times10^{-20}$ the total is $1.32\times10^{33}$.
+9. The $Z$ scale. $6.34\times10^{29}$ at $\sqrt{s}=2.98\times10^{-18}$ with $\alpha^{-1}=137.036$, $7.31\times10^{29}$ with $127.95$; photon exchange alone in both.
+10. Thomson. $8\pi r_e^{2}/3=4.05\times10^{40}$.
 11. Klein–Nishina at $x=10^{-4}$. $8.3760\,r_e^{2}$ against $8.3776\,r_e^{2}$.
-12. Bhabha at $90^\circ$, $1\ \mathrm{GeV}$. Bracket $4.5$; $46.7\ \mathrm{nb/sr}$.
-13. Møller at $90^\circ$, $1\ \mathrm{GeV}$. $(3+0)^{2}=9$; $187\ \mathrm{nb/sr}$.
-14. Rutherford at $1\ \mathrm{MeV}$, $90^\circ$. $\alpha^{2}/p^{2}=20.7\ \mathrm{mb/sr}$; the ratio to the $90^\circ$ annihilation value at $1\ \mathrm{GeV}$ is $4\times10^{6}$, which is $(1\ \mathrm{GeV}/1\ \mathrm{MeV})^{2}$ times the angular factor $4$.
+12. Bhabha at $90^\circ$, $\sqrt{s}=3.27\times10^{-20}$. Bracket $4.5$; $2.85\times10^{33}$ per unit solid angle.
+13. Møller at $90^\circ$, $\sqrt{s}=3.27\times10^{-20}$. $(3+0)^{2}=9$; $1.14\times10^{34}$ per unit solid angle.
+14. Rutherford at $p=3.27\times10^{-23}$, $90^\circ$. $1.26\times10^{39}$ per unit solid angle; the ratio to the $90^\circ$ annihilation value at $\sqrt{s}=3.27\times10^{-20}$ is $4\times10^{6}$, which is $(10^{3})^{2}$ times the angular factor $4$.
 
 ## Summary
 
@@ -397,11 +398,11 @@ Five tree processes, two diagrams each, one coupling. The amplitude is the coupl
 a propagator; the signs are the exchange's; and the gauge invariance is the Ward identity on the external legs.
 
 The worked $s$-channel example gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ and
-$\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$, which is $5.18\ \mathrm{nb/sr}$ at $90^\circ$ and
-$1\ \mathrm{GeV}$. The other four add one diagram, one sign or one polarisation sum, and each has its own article.
+$\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$, which is $3.16\times10^{32}$ per unit solid angle at $90^\circ$ and
+$\sqrt{s}=3.27\times10^{-20}$. The other four add one diagram, one sign or one polarisation sum, and each has its own article.
 
 What the tree leaves out is stated rather than hidden: the loop that runs $\alpha$, the mass that cuts the collinear
-singularity, the $Z$ that takes over above $91\ \mathrm{GeV}$, and the binding that the Born term only approximates.
+singularity, the $Z$ that takes over above $2.98\times10^{-18}$, and the binding that the Born term only approximates.
 
 ## Summary of Notation
 
