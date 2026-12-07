@@ -24,11 +24,23 @@ the pole-and-barn paradox), *"a meter of the content"* twice, *"a metre"* in a m
 [order]"*. No unit is printed. They are left in the author's prose deliberately, and they are the reason the sweep
 prints a `word` column that is not zero while the hard column is.
 
+**Where the migration stands, measured today (2026-12-06, `migration_c_scan.py --all`).** Two gates, two answers, and they
+must not be read as one:
+
+- the **units gate** (`migration_sweep.py --all`) is **clean**: 2 230 files, 0 failing, no `GeV`, no `m`, no `s`, no unit
+  token left anywhere in the corpus. This is the gate the migration was chartered to close, and it is closed.
+- the **variable audit** is **not** clean: **786 open files, 1 870 working sites** carry the letter $c$, against 2 894
+  that are names. The medium family adds 142 files, where $c$ is the medium speed and stays by design.
+
+So the sentence a reader may take away: *the corpus prints no unit; it still prints a $c$ in two thirds of its open
+pages, and about two in three of those are names and not speeds.* The unit gate being zero does not say the letter
+pass is done, and no page may claim it is.
+
 **What remains is not the migration; it is the letter $c$ and the reader's pass.** In order:
 
 | # | remaining | size | what it needs |
 |---|---|---|---|
-| 1 | **the letter $c$** | **794 open files, 1 916 working sites** (`migration_c_scan.py --all`), against 2 907 names | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. The census's `named` column also misses $c$ as a *scalar field* (`\partial^{2}c`, `f/A+c`), so the top of the work ranking is false work: the first four pages by raw count are two gauge parameters and a colour index |
+| 1 | **the letter $c$** | **786 open files, 1 870 working sites** (`migration_c_scan.py --all`), against 2 894 names | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. The census's `named` column also misses $c$ as a *scalar field* (`\partial^{2}c`, `f/A+c`), so the top of the work ranking is false work: the first four pages by raw count are two gauge parameters and a colour index |
 | 2 | **bare dimensionful numbers** | 529 `mixed` lines, none hard | a reader pass; the last thing to do, not the first. `mixed` is where a surviving count of an old unit hides |
 | 3 | ~~seven dead `**Source.**` lines~~ **closed** | 7 → **0** | written as history: each line keeps its live sources and says in words what the dead one was and where its argument went; no pointer is written (§*The seven dead Source lines*) |
 | 4 | ~~four absent link targets~~ **closed** | 4 / 7 sites → **0** | one stale slug repaired, one stale link in this runbook repaired, two were inline code in audit notes and were never links (§*The four dead link targets*) |
