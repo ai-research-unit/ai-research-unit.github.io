@@ -17,13 +17,15 @@ $$
 
 The two factors are reciprocal, and that reciprocity is the reason the effects look paradoxical when stated without their protocols.
 
-| $\beta$ | $\gamma$ | a $10$ m rod | a $2.2$ µs lifetime |
-|---|---|---|---|
-| $0.6$ | $1.25$ | $8$ m | $2.75$ µs |
-| $0.8$ | $1.667$ | $6$ m | $3.67$ µs |
-| $0.999$ | $22.366$ | $0.447$ m | $49.21$ µs |
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-The last row is the muon: a lifetime of $2.2$ µs becomes $49.21$ µs, and at $\beta=0.999$ that is a flight distance of $14.7$ km, which is why cosmic-ray muons reach the ground. The common reading — the rod "is compressed", the clock "runs slow" — is a picture, and it is misleading because it attaches the effect to the object rather than to the frame.
+| $\beta$ | $\gamma$ | a $2.4683\times10^{35}$ rod | a $1.6280\times10^{37}$ lifetime |
+|---|---|---|---|
+| $0.6$ | $1.25$ | $1.9746\times10^{35}$ | $2.0349\times10^{37}$ |
+| $0.8$ | $1.667$ | $1.4810\times10^{35}$ | $2.7157\times10^{37}$ |
+| $0.999$ | $22.366$ | $1.1033\times10^{34}$ | $3.6414\times10^{38}$ |
+
+The last row is the muon: a lifetime of $1.6280\times10^{37}$ becomes $3.6414\times10^{38}$, and at $\beta=0.999$ that is a flight distance of $3.6284\times10^{38}$, which is why cosmic-ray muons reach the ground. The common reading — the rod "is compressed", the clock "runs slow" — is a picture, and it is misleading because it attaches the effect to the object rather than to the frame.
 
 ### 2. The contraction comes out of the simultaneity condition
 
@@ -109,7 +111,7 @@ because the congruence preserves the norm $N$ exactly; the invariant statement i
 
 ### 7. The three pseudo-paradoxes
 
-The pole and the barn. A pole of proper length $10$ m moves at $\beta=0.8$ through a barn of proper length $6$ m with doors at both ends: in the barn's frame the pole is $6$ m long and fits exactly, in the pole's frame the barn is $3.6$ m long and the pole does not fit at all. The resolution is the order of the door events — in the barn's frame both doors are shut at one moment, in the pole's frame the far door is shut and opened before the near door is shut — since "both doors are shut at once" is frame-dependent; the numbers are exact, $\gamma=5/3$ at $\beta=0.8$, $10/\gamma=6$ and $6/\gamma=3.6$.
+The pole and the barn. A pole of proper length $2.4683\times10^{35}$ moves at $\beta=0.8$ through a barn of proper length $1.4810\times10^{35}$ with doors at both ends: in the barn's frame the pole is $1.4810\times10^{35}$ long and fits exactly, in the pole's frame the barn is $8.8859\times10^{34}$ long and the pole does not fit at all. The resolution is the order of the door events — in the barn's frame both doors are shut at one moment, in the pole's frame the far door is shut and opened before the near door is shut — since "both doors are shut at once" is frame-dependent; the numbers are exact, $\gamma=5/3$ at $\beta=0.8$, $10/\gamma=6$ and $6/\gamma=3.6$.
 
 The twin paradox. One twin travels and returns younger; the asymmetry is that only one accelerates, so only one world-line is bent, and the proper time is the integral of $\sqrt{1-\beta^{2}}dt$ along each world-line, the bent one being shorter. The "paradox" arises from applying the dilation formula symmetrically: each twin sees the other's clock slow, which is correct while both are inertial, and the traveller's change of frame is what makes the comparison non-symmetric at the end; there is no frame in which the traveller ages more.
 
@@ -139,4 +141,4 @@ Length contraction and time dilation are the two faces of the frame's simultanei
 
 - The cross-references to the Lorentz-transformation, Cartan-decomposition, rest-frame and velocity-space articles, and the Summary of Notation and Further Reading.
 
-Kept: both definitions with $\beta c$, $L_0$, $\Delta_\Phi\tau$ and $\gamma$; both formulae with their square-root forms; the three-row table with $\gamma$ values, the $8$/$6$/$0.447$ m lengths, the $2.75$/$3.67$/$49.21$ µs lifetimes, the muon, the $2.2$ µs and the $14.7$ km; the common-reading critique; the simultaneity protocol; the transformation with both equations; the $\Delta t=0$ condition; the substitution chain to $L_0/\gamma$; the strip and slice picture; the transverse non-contraction and the scale-transformation contrast; the two-clock protocol with synchronised $S$-clocks; $\Delta t=\gamma\Delta t'$; the projection reading; the reciprocity; the deformation definition and the electron remark; the scalar/coordinate distinction; $L_0^{2}=(\Delta x)^{2}$ and $L_0=\gamma L$; the fluid contrast with stress and work; the uniform-acceleration caveat; the compression-picture failure; both length measurements with the Terrell–Penrose effect and the sphere; both time measurements; the simultaneity summary; $s^{2}=t^{2}-x^{2}$; the proper-time integral and its maximality; the congruence with $N(\mathrm{Cg}_{\tilde U}(\tilde X))=N(\tilde X)$; the interpretation; all three pseudo-paradoxes with $\beta=0.8$, $\gamma=5/3$, $10/\gamma=6$, $6/\gamma=3.6$; and all five disclaimers.
+Kept: both definitions with $\beta c$, $L_0$, $\Delta_\Phi\tau$ and $\gamma$; both formulae with their square-root forms; the three-row table with $\gamma$ values, the $1.9746\times10^{35}$/$1.4810\times10^{35}$/$1.1033\times10^{34}$ lengths, the $2.0349\times10^{37}$/$2.7157\times10^{37}$/$3.6414\times10^{38}$ lifetimes, the muon, the $1.6280\times10^{37}$ and the $3.6284\times10^{38}$; the common-reading critique; the simultaneity protocol; the transformation with both equations; the $\Delta t=0$ condition; the substitution chain to $L_0/\gamma$; the strip and slice picture; the transverse non-contraction and the scale-transformation contrast; the two-clock protocol with synchronised $S$-clocks; $\Delta t=\gamma\Delta t'$; the projection reading; the reciprocity; the deformation definition and the electron remark; the scalar/coordinate distinction; $L_0^{2}=(\Delta x)^{2}$ and $L_0=\gamma L$; the fluid contrast with stress and work; the uniform-acceleration caveat; the compression-picture failure; both length measurements with the Terrell–Penrose effect and the sphere; both time measurements; the simultaneity summary; $s^{2}=t^{2}-x^{2}$; the proper-time integral and its maximality; the congruence with $N(\mathrm{Cg}_{\tilde U}(\tilde X))=N(\tilde X)$; the interpretation; all three pseudo-paradoxes with $\beta=0.8$, $\gamma=5/3$, $10/\gamma=6$, $6/\gamma=3.6$; and all five disclaimers.

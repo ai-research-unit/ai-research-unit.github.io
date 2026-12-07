@@ -5,6 +5,8 @@
 
 ## Introduction
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 A moving rod is shorter and a moving clock is slow. Both statements are true, and both are statements about a comparison between two frames and not about a change in the object. Nothing acts on the rod, no force compresses it, and its own length is exactly what it was. The contraction is a statement about which pairs of events an observer calls simultaneous, and the dilation is the same statement read on the time axis.
 
 This article states the two effects, gives their measurement protocols, explains why they are not deformations, writes the invariant reading that replaces them, and resolves the three standard pseudo-paradoxes.
@@ -32,13 +34,13 @@ The two factors are reciprocal, and that reciprocity is the reason the effects l
 
 ### The Numbers
 
-| $\beta$ | $\gamma$ | a $10$ m rod | a $2.2$ µs lifetime |
+| $\beta$ | $\gamma$ | a $2.4683\times10^{35}$ rod | a $1.6280\times10^{37}$ lifetime |
 |---|---|---|---|
-| $0.6$ | $1.25$ | $8$ m | $2.75$ µs |
-| $0.8$ | $1.667$ | $6$ m | $3.67$ µs |
-| $0.999$ | $22.366$ | $0.447$ m | $49.21$ µs |
+| $0.6$ | $1.25$ | $1.9746\times10^{35}$ | $2.0349\times10^{37}$ |
+| $0.8$ | $1.667$ | $1.4810\times10^{35}$ | $2.7157\times10^{37}$ |
+| $0.999$ | $22.366$ | $1.1033\times10^{34}$ | $3.6414\times10^{38}$ |
 
-The last row is the muon: a lifetime of $2.2$ µs becomes $49.21$ µs, and at $\beta=0.999$ that is a flight distance of $14.7$ km, which is why cosmic-ray muons reach the ground.
+The last row is the muon: a lifetime of $1.6280\times10^{37}$ becomes $3.6414\times10^{38}$, and at $\beta=0.999$ that is a flight distance of $3.6284\times10^{38}$, which is why cosmic-ray muons reach the ground.
 
 ### The Common Reading
 
@@ -206,11 +208,11 @@ The physical interpretation is that a frame is a coordinatisation and the effect
 
 ### The Pole and the Barn
 
-A pole of proper length $10$ m moves at $\beta=0.8$ through a barn of proper length $6$ m with doors at both ends. In the barn's frame the pole is $6$ m long and fits exactly. In the pole's frame the barn is $3.6$ m long and the pole does not fit at all.
+A pole of proper length $2.4683\times10^{35}$ moves at $\beta=0.8$ through a barn of proper length $1.4810\times10^{35}$ with doors at both ends. In the barn's frame the pole is $1.4810\times10^{35}$ long and fits exactly. In the pole's frame the barn is $8.8859\times10^{34}$ long and the pole does not fit at all.
 
 There is no contradiction, and the resolution is the order of the door events. In the barn's frame both doors are shut at one moment; in the pole's frame the far door is shut and opened before the near door is shut. The two frames disagree about which events are simultaneous, and "both doors are shut at once" is a frame-dependent statement.
 
-The numbers: $\gamma=5/3$ at $\beta=0.8$, $10/\gamma=6$ and $6/\gamma=3.6$, both exact.
+The numbers: $\gamma=5/3$ at $\beta=0.8$, $2.4683\times10^{35}/\gamma=1.4810\times10^{35}$ and $1.4810\times10^{35}/\gamma=8.8859\times10^{34}$, both exact.
 
 ### The Twin Paradox
 
