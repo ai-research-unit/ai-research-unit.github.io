@@ -102,7 +102,7 @@ differs.**
 ## 4. Two corners that change by collapsing, not by vanishing
 
 **Corner 2, short-wavelength.** $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ with
-$\bar\lambda_{C}=\frac{1}{4\pi}\pi mc$. In the parent the sixteen split into two Compton wavelengths, fifteen at
+$\bar\lambda_{C}=1/m$. In the parent the sixteen split into two Compton wavelengths, fifteen at
 $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$, so the corner prints two numbers and its identity
 $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ holds twice. At $\mu_{s}=0$ all sixteen share one mass, so the corner prints **one
 number sixteen times**. Nothing is absent: every component has a length, and the identity holds everywhere. The

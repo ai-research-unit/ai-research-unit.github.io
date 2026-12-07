@@ -521,6 +521,18 @@ lesson is the one the twenty-seventh recorded, that a queue paragraph must be re
 | `plan-of-the-action-category` | 3 | the section heading loses the symbol: `$c$, the action quantum and $k_B$`; the claim reads `the action quantum, which is $1/(2\pi)$ once the Planck unit is the unit, … and $k_m=2\pi mc$ appears` |
 | `mass-definition-and-interpretations` | 3 | $h/2\pi\to\frac{1}{2\pi}$ twice, and the scaling check rewritten in ratios: $c=3.34\times10^{-8}$, $m=3.67\times10^{7}$, $\vec p_{\Phi}=(0.0611,0.1223,0.1834)$, so $N=-1.50$ where the note had $-400$ |
 
+**A fourth reading, and it is the one the instrument cannot make.** Having converted `six-corners`, the pair's two
+sides were compared line by line, and the mirror printed $\bar\lambda_C=\frac{1}{4\pi}\pi mc$ where the physics page
+printed $\hbar/2\pi mc$. Both are wrong, and the mirror's is wrong in a way a reader can see instantly — $mc/4$ is a
+momentum, not a length — so a `grep` for the shape `\frac{1}{4\pi}\pi` was run over all 2 226 files: **ten occurrences in
+four files** (`the-corner-that-prints-one-number-sixteen-times` and its mirror, the `six-corners` mirror, and
+`approximations-of-the-primordial-degenerate-scalar-case`). The substitution made by an earlier session took
+$\hbar/2\pi$ to $\frac{1}{4\pi}\pi$ and left the $mc$ behind; every one of the ten is now $1/m$, or $1/\mu_{\Xi}$, or
+$1/(\mu_{\Xi}+4\mu_{s})$, which is what the corpus's own printed metres say. **The instrument scores banned tokens and
+missing sentences; it does not score a formula that is dimensionally absurd, and this one is not a banned token because
+it has no unit in it at all.** The only defence is the one this session used: read the pair side by side after
+converting it.
+
 **Three readings this session, each of which changed a number rather than a unit.**
 
 *The Compton wavelength.* The page printed $\bar\lambda_C=\hbar/2\pi mc$ beside $5.0\times10^{-21}\ \mathrm m$ at
@@ -2319,6 +2331,7 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a logarithm's argument is a dimensionful number | and it carries no unit token, so neither instrument sees it. `dimensional-transmutation` prints `\ln(91.2/0.087)=6.95` with the energies bare: the sweep sees no shape and the gate no token, and the pair shipped both on the first pass. **After the units are gone, scan the old numerals by value**; a logarithm takes a ratio, so its value is also the check that the entries are right (`\ln(6.5353e-20/4.6400e-21)=2.6451`, `\ln(2.9801e-18/2.8428e-21)=6.9549`) |
 | a field unit is a conversion the note cannot write | it can: a field is a force per charge. $E_P^{\mathrm{field}}=F_P/q_P=2.574\,302\times10^{61}\ \mathrm{V\,m^{-1}}$, $B_P=A_P/l_P=8.586\,946\times10^{52}\ \mathrm T$, and with $c=1$ the two are the same number. The Euler–Heisenberg pair closed on the derivation, not on the sentence the previous session had planned |
 | a page with no Planck number needs no sentence | it can, when the pass itself put the ratio there. The Berry-phase article prints no power of ten but printed $\frac{2\pi}{h}$ twelve times; after the pass it prints $2\pi$, and the instrument's rule `needs = any hard shape or a Planck quantity` puts the sentence on it. Its mirror never carried the constant and takes none |
+| a symbol slip that carries no unit is out of the instrument's reach | it is, and one had been sitting in four files since an earlier session: `\frac{1}{4\pi}\pi mc`, a momentum printed where a length belongs, produced by taking $\hbar/2\pi$ to $\frac{1}{4\pi}\pi$. Ten occurrences, four files, all now $1/m$. The sweep scores banned tokens and missing sentences; a dimensionally absurd formula with no unit in it scores nothing, so the only check is a side-by-side read of the pair |
 | the Compton wavelength is $\bar\lambda_C=\hbar/2\pi mc$ | that formula is smaller than the number printed beside it by $6.3$, i.e. by $2\pi$. The wavelength the page had computed is $h/(mc)$, which in this corpus's units, where $l_Pm_P=2\pi\hbar/c$, is exactly $1/m$: $1/8.17\times10^{-15}=1.23\times10^{14}$, the printed $5.0\times10^{-21}\ \mathrm m$ in Planck units. The page printed a symbol where it had computed a number |
 | an illustrative example keeps its numbers through the migration | it does not, and it should not. The mass note's check ran on $c=10\ \mathrm{m/s}$, $m=2\ \mathrm{kg}$, $p=(1,2,3)$ and returned $-400$; in ratios it runs on $3.34\times10^{-8}$, $3.67\times10^{7}$, $(0.0611,0.1223,0.1834)$ and returns $-1.50$. The round number was an artefact of the SI choice, and the check's claim ($E/c\ne m$ when $c\ne1$) survives intact |
 | a heading is not a site, only the body is | it is a site. Three of the ten files this session were closed by heading or table work — `plan-of-the-action-category`'s section heading named $\hbar$, two table rows carried $h/2\pi$ — and the sweep scans both. A superseded plan is still a page |

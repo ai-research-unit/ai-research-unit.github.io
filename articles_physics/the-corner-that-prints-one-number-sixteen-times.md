@@ -6,14 +6,14 @@
 ## Introduction
 
 **The question.** The short-wavelength corner is built on the adiabatic ratio $\varepsilon=\bar\lambda_{C}/\lambda$ —
-not the sign $\varepsilon=\pm1$ of spin–velocity locking — with $\bar\lambda_{C}=\frac{1}{4\pi}\pi mc$. In the parent the
+not the sign $\varepsilon=\pm1$ of spin–velocity locking — with $\bar\lambda_{C}=1/m$. In the parent the
 sixteen scalars split into two masses, so the corner prints two numbers. What does it print when all sixteen share
 the mass $\mu_{\Xi}$?
 
 **The answer.**
 
 $$
-\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }\frac{1}{4\pi}\pi\mu_{\Xi}c,\ \text{so }\varepsilon=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
+\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }1/\mu_{\Xi},\ \text{so }\varepsilon=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
 $$
 
 **The claim.** The deletion does not remove the corner's subject. Every one of the sixteen components keeps a
@@ -84,8 +84,8 @@ the two printings is the parent's mass ratio.
 
 | block | multiplicity | mass | Compton wavelength | the corner's output |
 | --- | --- | --- | --- | --- |
-| traceless | $15$ | $\mu_{\Xi}$ | $\frac{1}{4\pi}\pi\mu_{\Xi}c$ | one number |
-| trace | $1$ | $\mu_{\Xi}+4\mu_{s}$ | $\frac{1}{4\pi}\pi(\mu_{\Xi}+4\mu_{s})c$ | a second number |
+| traceless | $15$ | $\mu_{\Xi}$ | $1/\mu_{\Xi}$ | one number |
+| trace | $1$ | $\mu_{\Xi}+4\mu_{s}$ | $1/(\mu_{\Xi}+4\mu_{s})$ | a second number |
 
 **What the parent's corner was for.** The two numbers are not decoration. Their ratio is
 $(\mu_{\Xi}+4\mu_{s})/\mu_{\Xi}$, which is the deformation parameter read through a length, and the corner is one
@@ -153,7 +153,7 @@ identity is not weakened by the degeneracy: it is the same identity, evaluated a
 So the corner still ties the adiabatic expansion to a velocity statement, and it still prints another corner's
 number.
 
-**The length.** The Compton wavelength $\frac{1}{4\pi}\pi\mu_{\Xi}c$ is a real length at $M_{\mathrm{VR}}$, and it is
+**The length.** The Compton wavelength $1/\mu_{\Xi}$ is a real length at $M_{\mathrm{VR}}$, and it is
 the unique tree length the scalar sector has here. In the parent the trace had a second, shorter length; the case
 has one length for the whole sector.
 
@@ -180,7 +180,7 @@ representation split, because the mass does not carry it.
 | symbol | meaning |
 | --- | --- |
 | $\varepsilon$ | $\bar\lambda_{C}/\lambda$, the adiabatic ratio (not the sign of spin–velocity locking) |
-| $\bar\lambda_{C}$ | $\frac{1}{4\pi}\pi mc$, the reduced Compton wavelength |
+| $\bar\lambda_{C}$ | $1/m$, the Compton wavelength |
 | $\lambda$ | the wavelength of the amplitude's variation |
 | $\mu_{\Xi}$ | the surviving scalar mass, sixteen times |
 | $\mu_{s}$ | the deleted trace mass, zero here |
