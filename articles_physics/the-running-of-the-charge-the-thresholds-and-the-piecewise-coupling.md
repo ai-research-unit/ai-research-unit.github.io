@@ -31,7 +31,7 @@ loop. It integrates the coefficient the regulator slot fixed.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
 metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and
-$h$ enters only through the angle $\theta=2\pi S/h$. The coupling is defined at zero momentum and run in a
+$h$ enters only through the angle $\theta=2\pi\,S/h$. The coupling is defined at zero momentum and run in a
 mass-independent scheme, with decoupling at each threshold.
 
 ## The Solution
@@ -84,17 +84,19 @@ the matching absorbs.
 
 **The species and their charges.** The nine charged species, with the masses the running uses, are these:
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | species | mass | $Q_f$ | $Q_f^{2}$ |
 |---|---|---|---|
-| $e$ | $0.511$ MeV | $-1$ | $1$ |
-| $\mu$ | $105.66$ MeV | $-1$ | $1$ |
-| $\tau$ | $1.777$ GeV | $-1$ | $1$ |
-| $u$ | $\sim2.2$ MeV | $+\tfrac23$ | $\tfrac49$ |
-| $d$ | $\sim4.7$ MeV | $-\tfrac13$ | $\tfrac19$ |
-| $s$ | $\sim93$ MeV | $-\tfrac13$ | $\tfrac19$ |
-| $c$ | $1.27$ GeV | $+\tfrac23$ | $\tfrac49$ |
-| $b$ | $4.18$ GeV | $-\tfrac13$ | $\tfrac19$ |
-| $t$ | $172.7$ GeV | $+\tfrac23$ | $\tfrac49$ |
+| $e$ | $1.6698\times10^{-23}$ | $-1$ | $1$ |
+| $\mu$ | $3.4526\times10^{-21}$ | $-1$ | $1$ |
+| $\tau$ | $5.8066\times10^{-20}$ | $-1$ | $1$ |
+| $u$ | $\sim7.1888\times10^{-23}$ | $+\tfrac23$ | $\tfrac49$ |
+| $d$ | $\sim1.5358\times10^{-22}$ | $-\tfrac13$ | $\tfrac19$ |
+| $s$ | $\sim3.0389\times10^{-21}$ | $-\tfrac13$ | $\tfrac19$ |
+| $c$ | $4.1499\times10^{-20}$ | $+\tfrac23$ | $\tfrac49$ |
+| $b$ | $1.3659\times10^{-19}$ | $-\tfrac13$ | $\tfrac19$ |
+| $t$ | $5.6432\times10^{-18}$ | $+\tfrac23$ | $\tfrac49$ |
 
 The squared charges sum to $3+3\cdot\tfrac49+3\cdot\tfrac19=3+\tfrac43+\tfrac13=\tfrac{14}{3}$, the number the census
 article computes from the charge matrix. The running's slope is this sum times $\frac{2}{3\pi}$, and the sum is the
@@ -185,13 +187,13 @@ $$
 $$
 
 For one unit-charge fermion and $\alpha=1/137$ the exponent is $3\pi\times137/2\approx645$, so the pole is at
-$e^{645}$ times the reference scale, some $10^{280}$ GeV. The number is not a prediction; it is the statement that the
+$e^{645}$ times the reference scale, some $3.2676\times10^{260}$. The number is not a prediction; it is the statement that the
 one-loop formula cannot be trusted at that scale, and that the abelian sector is not asymptotically free.
 
 **The arithmetic of the exponent.** With $\alpha^{-1}=137.036$ and $\sum Q^{2}=1$ the exponent is
 $\frac{3\pi}{2}\times137.036=645.8$, and $645.8/\ln10=280.5$, so $e^{645.8}=10^{280.5}$. Taking the reference scale at
-$1$ GeV puts the pole at $10^{280.5}$ GeV; taking it at $m_e$ lowers the exponent's absolute scale by
-$\ln(1\,\mathrm{GeV}/m_e)\approx3.3$ decades. The order of magnitude, not the prefactor, is the statement.
+$3.2676\times10^{-20}$ puts the pole at $1.0333\times10^{261}$; taking it at $m_e$ lowers the exponent's absolute scale by
+$\ln(3.2676\times10^{-20}/1.6698\times10^{-23})\approx3.3$ decades. The order of magnitude, not the prefactor, is the statement.
 
 **Why the pole is not physical.** The coupling becomes strong before the pole, and the perturbative expansion fails.
 The pole is the expansion's artefact, and the article says so. A reader who takes the number as the scale of new

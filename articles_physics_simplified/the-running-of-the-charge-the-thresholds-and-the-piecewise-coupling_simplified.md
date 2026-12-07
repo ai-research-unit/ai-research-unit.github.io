@@ -36,17 +36,19 @@ The coefficient comes from the polarisation: its finite part is $\Pi(k^{2})=\fra
 
 Each species contributes only above its mass, because below it the loop is integrated out into a local coefficient; the criterion is not "the species exists" but "the scale can resolve its loop". The nine charged species are
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | species | mass | $Q_f$ | $Q_f^{2}$ |
 |---|---|---|---|
-| $e$ | $0.511$ MeV | $-1$ | $1$ |
-| $\mu$ | $105.66$ MeV | $-1$ | $1$ |
-| $\tau$ | $1.777$ GeV | $-1$ | $1$ |
-| $u$ | $\sim2.2$ MeV | $+\tfrac23$ | $\tfrac49$ |
-| $d$ | $\sim4.7$ MeV | $-\tfrac13$ | $\tfrac19$ |
-| $s$ | $\sim93$ MeV | $-\tfrac13$ | $\tfrac19$ |
-| $c$ | $1.27$ GeV | $+\tfrac23$ | $\tfrac49$ |
-| $b$ | $4.18$ GeV | $-\tfrac13$ | $\tfrac19$ |
-| $t$ | $172.7$ GeV | $+\tfrac23$ | $\tfrac49$ |
+| $e$ | $1.6698\times10^{-23}$ | $-1$ | $1$ |
+| $\mu$ | $3.4526\times10^{-21}$ | $-1$ | $1$ |
+| $\tau$ | $5.8066\times10^{-20}$ | $-1$ | $1$ |
+| $u$ | $\sim7.1888\times10^{-23}$ | $+\tfrac23$ | $\tfrac49$ |
+| $d$ | $\sim1.5358\times10^{-22}$ | $-\tfrac13$ | $\tfrac19$ |
+| $s$ | $\sim3.0389\times10^{-21}$ | $-\tfrac13$ | $\tfrac19$ |
+| $c$ | $4.1499\times10^{-20}$ | $+\tfrac23$ | $\tfrac49$ |
+| $b$ | $1.3659\times10^{-19}$ | $-\tfrac13$ | $\tfrac19$ |
+| $t$ | $5.6432\times10^{-18}$ | $+\tfrac23$ | $\tfrac49$ |
 
 Their squared charges sum to $3+3\cdot\tfrac49+3\cdot\tfrac19=3+\tfrac43+\tfrac13=\tfrac{14}{3}$, the number the census article computes from the charge matrix. The slope is that sum times $\frac{2}{3\pi}$, and the sum is scale-independent only when every species is active, which happens only above the top.
 
@@ -129,6 +131,6 @@ Integrating the one-loop $\beta$ function gives $1/\alpha$ as a straight line in
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, the angle $2\pi S/h$, the zero-momentum definition and mass-independent scheme), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, the angle $2\pi\,S/h$, the zero-momentum definition and mass-independent scheme), the checks list, the summary, the notation table and the further reading.
 
 Kept: the $\beta$ function, the solution and its derivative; the coefficient's origin in the polarisation's $\frac{\alpha}{3\pi}$ with the factor two; the linearity, two-loop bend and sign argument; the nine-species table and the $\tfrac{14}{3}$ sum; the four-row staircase with its slopes and the $\delta_f$ matching relation; the values, the step table, the $0.05902$ fractions, the $4.84+4.25=9.09$ logarithms, the $127.95$ endpoint and the hadronic uncertainty; the pole formula and the $645.8$, $10^{280.5}$ numbers with the scheme-invariance statement; and the direction of the running with the screening argument and the $C_{\mathrm A}$ contrast.
