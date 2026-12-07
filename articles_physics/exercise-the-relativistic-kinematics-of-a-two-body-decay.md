@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 This is one of the exercises in the relativity series. It is a set of worked problems in the relativistic kinematics of a two-body decay, using the framework and the notation of the companion article *The Relativistic Two-Body Problem in Biquaternionic Form*. That article is the parent of this exercise: it sets up the kinematics, and what follows applies it. Nothing new is introduced, and every result below is obtained from the tools already defined there.
 
-**What is assumed.** The algebra, the sectors, the conjugations and the biquaternion norm are those of *Algebra and Element Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-momentum is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$ with $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$, the four-velocity $\tilde{V}_{\Phi}$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, the rotor conjugation by the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the boost biquaternion are those of *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and the relative rapidity is $\theta_{\mathrm{rpd},\rm rel}$ with $\cosh\theta_{\mathrm{rpd},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$. Throughout, $c$ is the speed of light in the medium, $c = 1/\sqrt{\epsilon\mu}$, and $c_0$ is the vacuum value.
+**What is assumed.** The algebra, the sectors, the conjugations and the biquaternion norm are those of *Algebra and Element Conventions* and *Norm and Pairing Conventions*, and none is restated here. The four-momentum is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$ with $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$, the four-velocity $\tilde{V}_{\Phi}$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, the rotor conjugation by the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the boost biquaternion are those of *Norm and Pairing Conventions* and *Operator and Calculus Conventions*, and the relative rapidity is $\theta_{\mathrm{rpd},\rm rel}$ with $\cosh\theta_{\mathrm{rpd},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle$. The units are the Original Planck Units, so $c=1$ and no speed of light appears in the displays that follow.
 
 **What is to be shown.** The problems are: (1) the daughter energies and momentum in the centre-of-momentum frame of a parent at rest; (2) the general case of a moving parent, through the boost biquaternion the parent constructs; (3) the invariant mass of each pair in a three-body decay; (4) the threshold and the opening-angle conditions; (5) a numerical instance, checked to several digits; (6) the non-relativistic limit. Each problem is stated and then solved in full; the value of an exercise article is in the solutions.
 
@@ -56,7 +56,7 @@ $$
 \boxed{\;
 p^* = \frac{1}{2M}\sqrt{\left[M^2 - (m_1+m_2)^2\right]\left[M^2 - (m_1-m_2)^2\right]}\;}.
 $$
-The speeds follow from $\vec p_a^* = \gamma_a^* m_a \vec v_a^*$ and $E_a^* = \gamma_a^* m_a $, giving
+The speeds follow from $\vec p_a^* = \gamma_a^* m_a \vec v_a^*$ and $E_a^* = \gamma_a^* m_a$, giving
 $$
 v_a^* = \frac{p^*}{E_a^*},
 \qquad
@@ -420,7 +420,6 @@ We have worked the relativistic kinematics of a two-body decay as an application
 | $\mathbb{B}_{\Psi}$ | Hermitian subspace (informational sector) |
 | $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$ |
 | $i$ | Scalar imaginary, $i^2 = -1$ |
-| $c$, $c_0$ | Speed of light in the medium, and in vacuum |
 | $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
 | $\langle\tilde Q_2,\tilde{Q}_1\rangle = \mathrm{Sc}(\tilde Q_2\tilde{Q}_1^{\natural})$ | Invariant pairing on $\mathbb{B}_{\Phi}$ |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$ | Four-momentum, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$ |

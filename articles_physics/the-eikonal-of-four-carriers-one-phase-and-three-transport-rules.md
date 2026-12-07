@@ -223,6 +223,6 @@ controlled by $\varepsilon$. The one thing this article adds is that table and t
 ## Further Reading
 
 - [The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix](../articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html). The phase the four carriers share.
-- [The Adiabatic Action Above $m_e$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase](../articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html). The transport equation in its original setting.
+- [The Adiabatic Action Above $M_{\mathrm{VR}}$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase](../articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html). The transport equation in its original setting.
 - [The Wilson Line as the Eikonal: A Phase That Is an Element of $SU(3)$](../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html). The gluon's phase and its colour label.
 - [The Coulomb Phase, Exact in $Z\alpha$: The Eikonal That Reproduces Rutherford](../articles_physics/the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford.html). The scalar-like case that is exact.
