@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-muon-at-gamma-equals-twenty-nine-point-three-one-coordinate-two-verdicts.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** A muon in a storage ring at $\gamma=29.3$ has $v/c=0.99942$. The same particle that supplies a precision test of the loop corner sits $0.06\%$ from the speed of light and outside the velocity corner. The corner's availability is a property of the process, not of the carrier.
+**Claim.** A muon in a storage ring at $\gamma=29.3$ has $v=0.99942$. The same particle that supplies a precision test of the loop corner sits $0.06\%$ from the speed of light and outside the velocity corner. The corner's availability is a property of the process, not of the carrier.
 
 $$
 \boxed{\;
@@ -19,15 +19,17 @@ $$
 
 ## The Load-Bearing Ideas
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ### 1. The mass gives a rest frame, the ring gives a lab frame
 
-Because $m_\mu\ne0$, the muon has a rest frame where $v/c=0$, so the velocity corner is defined for it. The ring runs at $p=3.09$ GeV$/c$, so in the lab frame the muon is ultra-relativistic. Both statements are true of the same particle.
+Because $m_\mu\ne0$, the muon has a rest frame where $v=0$, so the velocity corner is defined for it. The ring runs at $p=1.0097\times10^{-19}$, so in the lab frame the muon is ultra-relativistic. Both statements are true of the same particle.
 
 ### 2. The arithmetic
 
-With $p=3.09$ GeV $/c$ and $m_\mu=105.66$ MeV, $\gamma=\sqrt{1+p^{2}/m_\mu^{2}c^{2}}=29.27$, and
-$v/c=\sqrt{1-1/\gamma^{2}}=0.99942$. The distance from light speed is $5.8\times10^{-4}$, and the
-relativistic parameter $p/(m_\mu c)$ is $29.3$. The square is $(v/c)^{2}=0.9988$, so the only small
+With $p=1.0097\times10^{-19}$ and $m_\mu=3.4526\times10^{-21}$, $\gamma=\sqrt{1+p^{2}/m_\mu^{2}}=29.27$, and
+$v=\sqrt{1-1/\gamma^{2}}=0.99942$. The distance from light speed is $5.8\times10^{-4}$, and the
+relativistic parameter $p/m_\mu$ is $29.3$. The square is $v^{2}=0.9988$, so the only small
 relativistic number the muon has is $1/\gamma^{2}=1.2\times10^{-3}$ .
 
 ### 3. Two verdicts at once
@@ -36,12 +38,12 @@ For the loop corner the muon is an excellent carrier: $\alpha/\pi=2.32\times10^{
 
 ### 4. The process decides
 
-| process | $\gamma$ | $v/c$ | velocity corner |
+| process | $\gamma$ | $v$ | velocity corner |
 |---|---|---|---|
 | muon at rest | $1$ | $0$ | available |
 | muon in the ring | $29.3$ | $0.99942$ | unavailable |
 | electron in hydrogen | $1+2.7\times10^{-5}$ | $7.3\times10^{-3}$ | available |
-| electron at $1$ GeV | $1957$ | $0.99999987$ | unavailable |
+| electron at $3.2676\times10^{-20}$ | $1957$ | $0.99999987$ | unavailable |
 
 The ring that makes the anomaly measurable is the ring that makes the velocity expansion unavailable. The two facts are one fact about the process.
 
@@ -62,7 +64,7 @@ relativistic apparatus.
 
 ### 7. The refusal
 
-The corner refuses to identify the carrier with the process, refuses a single error bar for a particle, and refuses to infer slowness from mass. The ratio is $p/(mc)$, and both factors matter: a top at the LHC is relativistic, a cold neutron is not.
+The corner refuses to identify the carrier with the process, refuses a single error bar for a particle, and refuses to infer slowness from mass. The ratio is $p/m$, and both factors matter: a top at the LHC is relativistic, a cold neutron is not.
 
 ## What Is Not Claimed
 
@@ -74,7 +76,7 @@ The corner refuses to identify the carrier with the process, refuses a single er
 ## Five-Sentence Summary
 
 1. A massive carrier has a rest frame, so the velocity corner is defined for it.
-2. The storage ring places the same muon at $\gamma=29.3$ and $v/c=0.99942$.
+2. The storage ring places the same muon at $\gamma=29.3$ and $v=0.99942$.
 3. There the velocity expansion is unavailable while the loop expansion is tested.
 4. The availability belongs to the process, not to the particle.
 5. An error bar quoted without its process has only half of its definition.

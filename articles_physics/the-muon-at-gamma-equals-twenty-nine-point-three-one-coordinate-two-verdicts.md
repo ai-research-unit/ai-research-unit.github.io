@@ -9,7 +9,7 @@
 non-relativistic limit, corner 2. The same particle can test one corner and stand outside another. What decides
 whether a corner is available: the carrier, or the process the carrier is in?
 
-**The claim.** A muon in a storage ring at $\gamma=29.3$ has $v/c=0.99942$. The same particle that supplies a
+**The claim.** A muon in a storage ring at $\gamma=29.3$ has $v=0.99942$. The same particle that supplies a
 precision test of the loop corner sits $0.06\%$ from the speed of light and outside the velocity corner entirely. The
 corner's availability is a property of the process and not of the carrier, which is why an error bar quoted without
 its process is not an error bar.
@@ -33,26 +33,28 @@ mass is one of the nineteen and is fixed. It is not a calculation of the muon an
 measured discrepancy. It is not the article on the electron anomaly; it uses the same loop corner for a different
 carrier and a different process.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are $m_\mu=105.66$ MeV and $\alpha=0.007297$. The values assumed are the storage-ring momentum
-$p=3.09$ GeV$/c$ and the resulting $\gamma=29.3$. The loop weight is $\alpha/\pi=2.32\times10^{-3}$, and the
-velocity coordinate is $v/c$, which is not small here.
+used are $m_\mu=3.4526\times10^{-21}$ and $\alpha=0.007297$. The values assumed are the storage-ring momentum
+$p=1.0097\times10^{-19}$ and the resulting $\gamma=29.3$. The loop weight is $\alpha/\pi=2.32\times10^{-3}$, and the
+velocity coordinate is $v$, which is not small here.
 
 ## One Particle, Two Coordinates
 
 The muon is a carrier with a mass, and a mass gives it a rest frame. The process is a beam in a ring, and a beam has
 a lab frame. The two frames decide different corners.
 
-**The rest frame.** Because $m_\mu\ne0$, a muon has a rest frame, and in that frame $v/c=0$. The velocity corner is
+**The rest frame.** Because $m_\mu\ne0$, a muon has a rest frame, and in that frame $v=0$. The velocity corner is
 therefore defined for the muon in the way it is not defined for the photon. This is the sense in which the corner's
 *domain* is the charged fermions: they have rest frames.
 
-**The lab frame.** The storage ring runs at $p=3.09$ GeV$/c$. With $m_\mu=105.66$ MeV, $\gamma=29.3$ and
-$v/c=0.99942$. In the lab frame the muon is ultra-relativistic, and the velocity expansion is not merely slow, it is
-absent: the expansion parameter is $1-v^{2}/c^{2}=1.16\times10^{-3}$, whose square root is $3.4\times10^{-2}$, not a
+**The lab frame.** The storage ring runs at $p=1.0097\times10^{-19}$. With $m_\mu=3.4526\times10^{-21}$, $\gamma=29.3$ and
+$v=0.99942$. In the lab frame the muon is ultra-relativistic, and the velocity expansion is not merely slow, it is
+absent: the expansion parameter is $1-v^{2}=1.16\times10^{-3}$, whose square root is $3.4\times10^{-2}$, not a
 small number for a series.
 
-**The coordinate.** The corner's coordinate is $v/c\to0$. It is a property of the process: the process supplies the
+**The coordinate.** The corner's coordinate is $v\to0$. It is a property of the process: the process supplies the
 velocity, and the velocity supplies the ratio. A carrier with a mass can be placed in a process where the ratio is
 anywhere between zero and one.
 
@@ -61,7 +63,7 @@ the anomalous moment is measured precisely. For the velocity corner the muon in 
 coordinate is $0.999$, not $0$. Same particle, two verdicts, one coordinate each.
 
 **Defined and useful are two questions.** For the muon the velocity corner is *defined*, because the muon has a rest
-frame, and *unavailable*, because the process puts it at $v/c=0.999$. The two words are often conflated. Defined is a
+frame, and *unavailable*, because the process puts it at $v=0.999$. The two words are often conflated. Defined is a
 statement about the spectrum: a massless carrier has no rest frame, so the corner has no value for it at all.
 Useful is a statement about the process: a massive carrier in a fast beam has a value for the corner, and the value is
 one. The article is about the second distinction, and the first is the subject of
@@ -77,30 +79,30 @@ two different headings.
 
 The numbers are elementary and worth printing, because the second one is the surprise.
 
-**The gamma factor.** With $p=3.09$ GeV$/c$ and $m_\mu c=0.10566$ GeV,
+**The gamma factor.** With $p=1.0097\times10^{-19}$ and $m_\mu=3.4526\times10^{-21}$,
 
 $$
-\gamma=\sqrt{1+\frac{p^{2}}{m_\mu^{2}c^{2}}}=\sqrt{1+855.6}=29.27.
+\gamma=\sqrt{1+\frac{p^{2}}{m_\mu^{2}}}=\sqrt{1+855.6}=29.27.
 $$
 
 **The velocity.** Then
 
 $$
-\frac{v}{c}=\sqrt{1-\frac{1}{\gamma^{2}}}=\sqrt{1-1.167\times10^{-3}}=0.999417.
+v=\sqrt{1-\frac{1}{\gamma^{2}}}=\sqrt{1-1.167\times10^{-3}}=0.999417.
 $$
 
 The distance from the speed of light is $5.8\times10^{-4}$, or $0.058\%$.
 
 **The momentum over mass.** $\gamma v=29.27\times0.999417=29.25$. The natural expansion parameter for a
-relativistic process, $p/(mc)$, is $29$, not $10^{-3}$.
+relativistic process, $p/m_\mu$, is $29$, not $10^{-3}$.
 
 **What is small and what is not.** The loop weight is $2.32\times10^{-3}$. The velocity deficit is
 $5.8\times10^{-4}$. They are the same order, which is a coincidence of this ring and not a relation between the two
 coordinates. A different ring energy would move one and not the other.
 
-**Why the ring can hold a muon at all.** The muon's lifetime is $2.197$ $\mu$s, and at $\gamma=29.3$ the dilated
-lifetime is $64.4$ $\mu$s. The ring's circumference is about $88$ m, so a muon at $0.9994c$ laps it every
-$0.29$ $\mu$s and completes about $220$ laps before it decays. The high $\gamma$ that makes the velocity corner
+**Why the ring can hold a muon at all.** The muon's lifetime is $4.0751\times10^{37}$, and at $\gamma=29.3$ the dilated
+lifetime is $1.1945\times10^{39}$. The ring's circumference is about $5.4447\times10^{36}$, so a muon at $0.9994$ laps it every
+$5.3791\times10^{36}$ and completes about $220$ laps before it decays. The high $\gamma$ that makes the velocity corner
 unavailable is the same $\gamma$ that makes the measurement possible: time dilation is what buys the storage time.
 One number, two consequences, and the experiment needs both.
 
@@ -113,7 +115,7 @@ $$
 \qquad \gamma=29.30 .
 $$
 
-The ring runs at $3.09$ GeV$/c$ precisely because that is the solution. The corner's own remainder therefore sets the
+The ring runs at $p=1.0097\times10^{-19}$ precisely because that is the solution. The corner's own remainder therefore sets the
 kinematics of the experiment that measures it: the velocity of the muon is chosen to be the value at which the
 anomaly alone governs the precession.
 
@@ -122,12 +124,12 @@ anomaly alone governs the precession.
 
 The table makes the double role explicit.
 
-| process | $\gamma$ | $v/c$ | loop corner | velocity corner |
+| process | $\gamma$ | $v$ | loop corner | velocity corner |
 |---|---|---|---|---|
 | muon at rest | $1$ | $0$ | available | available |
 | muon in the ring | $29.3$ | $0.99942$ | available, and tested | unavailable |
 | electron in hydrogen | $1+2.7\times10^{-5}$ | $7.3\times10^{-3}$ | available | available, and tested |
-| electron at $1$ GeV | $1957$ | $0.99999987$ | available | unavailable |
+| electron at $3.2676\times10^{-20}$ | $1957$ | $0.99999987$ | available | unavailable |
 
 **The ring's role.** The muon anomaly is measured in the ring because the ring stores the muon long enough to
 observe its spin precession. The same ring that makes the measurement possible makes the velocity corner
@@ -162,7 +164,7 @@ available. That is not an inconsistency; it is the statement that the corner is 
 of the particle.
 
 **What "unavailable" means operationally.** If one insists on the velocity expansion in the ring, the second term is
-of order $(v/c)^{2}=0.9988$ and the third is the same size: the series has no small parameter and no first term that
+of order $v^{2}=0.9988$ and the third is the same size: the series has no small parameter and no first term that
 dominates. It is not that the expansion converges slowly; it is that the expansion is being used where its parameter
 is $1$. The operational test is the ratio of the second term to the first, and in the ring that ratio is $1$, not
 $10^{-3}$.
@@ -180,7 +182,7 @@ $a_\mu=1.1659\times10^{-3}$, about $\alpha/2\pi$ plus the hadronic and weak corr
 larger and is dominated by the hadronic vacuum polarisation, which is a strong-sector input. The comparison is
 therefore a loop-corner test read through a strong-sector number.
 
-**What the ring does not test.** It does not test the velocity corner, because $v/c=0.999$ and no velocity expansion
+**What the ring does not test.** It does not test the velocity corner, because $v=0.999$ and no velocity expansion
 is made. The ring's magnetic field is the process; the muon's velocity is the kinematics. The two are separate
 inputs to the same experiment.
 
@@ -206,7 +208,7 @@ not use it. The muon's mass makes the corner definable; the ring's momentum make
 velocity-expansion error. They are different numbers with different meanings, and neither is "the muon's error".
 
 **It refuses the inference from mass.** A heavy particle is not automatically non-relativistic, and a light particle
-is not automatically relativistic. The ratio is $p/(mc)$, and both factors matter. The top quark at the LHC is
+is not automatically relativistic. The ratio is $p/m$, and both factors matter. The top quark at the LHC is
 relativistic; a cold neutron is not.
 
 **What remains.** The muon's ring is the cleanest demonstration that the six coordinates are properties of
@@ -215,7 +217,7 @@ calculations. It is also the reason the corpus insists that the coordinate count
 
 ## What This Article Adds
 
-The corpus states $\gamma=29.3$ and $v/c=0.99942$ in the note on coordinates, and it uses the muon ring as the
+The corpus states $\gamma=29.3$ and $v=0.99942$ in the note on coordinates, and it uses the muon ring as the
 example of a coordinate that does not move with the others. What is not already there is the pair of verdicts stated
 as a table of processes, with the electron's two processes beside the muon's one, and the statement that an error bar
 without its process is undefined. The one thing this article adds is that table and that sentence.
@@ -225,8 +227,8 @@ without its process is undefined. The one thing this article adds is that table 
 | symbol | meaning |
 |---|---|
 | $\gamma$ | the Lorentz factor, $29.3$ in the ring |
-| $v/c$ | the velocity coordinate, $0.99942$ in the ring |
-| $p/(m_\mu c)$ | the relativistic expansion parameter, $29.3$ |
+| $v$ | the velocity coordinate, $0.99942$ in the ring |
+| $p/m_\mu$ | the relativistic expansion parameter, $29.3$ |
 | $\alpha/\pi$ | the loop weight, $2.32\times10^{-3}$ |
 | $(Z\alpha)^{2}$ | the hydrogenic velocity parameter, $5.3\times10^{-5}$ |
 
