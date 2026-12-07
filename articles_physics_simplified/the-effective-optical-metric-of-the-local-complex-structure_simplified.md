@@ -26,7 +26,7 @@ First, the moving medium. Gordon's metric for a medium in motion has off-diagona
 | transparent dielectric | $>0$ | $>0$ | one minus on $t^{\prime 2}$, spatial part positive | $(3,1)$ |
 | plasma or metal below cutoff | $<0$ | $<0$ | no minus, all four terms positive | $(4,0)$ |
 
-In an ideal plasma with $\epsilon(\omega)=\epsilon_0(1-\omega_p^2/\omega^2)$ the permittivity is negative below the plasma frequency, and at $\omega=\omega_p/\sqrt2$ one has $\epsilon_r=-1$ exactly; there $c^2<0$, the index $n=1/c$ is imaginary, and the wave is evanescent. With $c=i|c|$, the temporal coordinate of the material sector becomes $ir_t^{\prime}=ict^{\prime}=i(i|c|)t^{\prime}=-|c|t^{\prime}$, which is real: the imaginary time direction turns into a real one, exactly what a Wick rotation does — the framework's Euclidean continuation is the transfer from $\mathbb B_\Phi$ to the real-quaternion subspace $\mathbb B_H$.
+In an ideal plasma with $\epsilon(\omega)=\epsilon_0(1-\omega_p^2/\omega^2)$ the permittivity is negative below the plasma frequency, and at $\omega=\omega_p/\sqrt2$ one has $\epsilon=-1$ exactly; there $c^2<0$, the index $n=1/c$ is imaginary, and the wave is evanescent. With $c=i|c|$, the temporal coordinate of the material sector becomes $ir_t^{\prime}=ict^{\prime}=i(i|c|)t^{\prime}=-|c|t^{\prime}$, which is real: the imaginary time direction turns into a real one, exactly what a Wick rotation does — the framework's Euclidean continuation is the transfer from $\mathbb B_\Phi$ to the real-quaternion subspace $\mathbb B_H$.
 
 ### 4. What the reading adds, and what it does not
 
@@ -53,6 +53,6 @@ In a static medium the framework's algebra-induced metric coincides exactly with
 
 ## What This Simplification Omits
 
-- The derivation of Gordon's moving-medium metric, the plasma dispersion detail beyond the $\epsilon_r=-1$ point, the notation table and further reading.
+- The derivation of Gordon's moving-medium metric, the plasma dispersion detail beyond the $\epsilon=-1$ point, the notation table and further reading.
 
 Kept: the claim; the symbol list; the induced interval and the unit cone; both static intervals, the numerical check at four indices with $10^{-14}$, the structural reason and the null-cone reading; all three boundaries with Gordon's off-diagonal value, the two-index argument and the two-row sign table with the plasma example and the Wick reading; and the adds/does-not-add statement including gravity.

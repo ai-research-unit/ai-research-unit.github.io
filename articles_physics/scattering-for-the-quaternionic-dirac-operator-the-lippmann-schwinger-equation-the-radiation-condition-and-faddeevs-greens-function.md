@@ -61,7 +61,7 @@ $$
 The refractive index of the medium is the complex number $N$ with
 
 $$
-N^2 = \mu_r\epsilon_r, \qquad N = n + i\kappa ,
+N^2 = \mu\epsilon, \qquad N = n + i\kappa ,
 $$
 
 where $n$ is the usual refractive index and $\kappa$ the **extinction coefficient** describing the attenuation of the field in the medium. This is the quantity the tomography of the Introduction reconstructs, and it is a scalar field of the medium rather than an ingredient of the algebra.
@@ -416,7 +416,7 @@ This last estimate is printed with the *opposite* dependence on $\digamma_{\math
 6. **The vector products.** $kb=-k\cdot b+k\times b$ and $bk=-k\cdot b-k\times b$ add to $-2k\cdot b$: the cross terms cancel and the sum is a pure scalar.
 7. **The shifted kernel.** $\partial_r\mathrm{Sd}_\alpha=(i\alpha-1/r)\mathrm{Sd}_\alpha$ with $e^{i\alpha r}/(4\pi r^2)=-\mathrm{Sd}_\alpha/r$ gives $-(D_3-\alpha)\mathrm{Sd}_\alpha=(\alpha+\vec u_r/r-i\alpha\vec u_r)\mathrm{Sd}_\alpha$.
 8. **The far field.** $|x-y|=|x|-\vec u_x\cdot y+O(|x|^{-1})$ turns the kernel's phase into $e^{2\pi i\nu_{\Phi}|x|}e^{-2\pi i\nu_{\Phi}\vec u_x\cdot y}$, and the next term is $O(|x|^{-2})$.
-9. **The refractive index.** $N=n+i\kappa$ gives $N^2=n^2-\kappa^2+2in\kappa$, so $\operatorname{Re}\mu_r\epsilon_r=n^2-\kappa^2$ and $\operatorname{Im}\mu_r\epsilon_r=2n\kappa$.
+9. **The refractive index.** $N=n+i\kappa$ gives $N^2=n^2-\kappa^2+2in\kappa$, so $\operatorname{Re}\mu\epsilon=n^2-\kappa^2$ and $\operatorname{Im}\mu\epsilon=2n\kappa$.
 10. **The zero divisor.** $(1+i\vec u_x)(1-i\vec u_x)=1+|\vec u_x|^2=0$, so the radiation condition cannot be divided by it and the extra hypothesis $f=o(r^{-1})$ carries the decay.
 11. **The variable coefficient.** $D_\alpha\vec B=D_3\vec B+\vec B\alpha(x)=-\mathrm{div}\,\vec B+\mathrm{curl}\,\vec B+\alpha\vec B$, so $D_\alpha\vec B=0$ is $\mathrm{div}\,\vec B=0$ together with $\mathrm{curl}\,\vec B+\alpha\vec B=0$.
 12. **The Faddeev symbol.** $-\Delta_\Phi-2it\gamma\cdot\nabla-\digamma_{\mathrm{spc}}^2$ has symbol $\zeta^2+2t\gamma\cdot\zeta-\digamma_{\mathrm{spc}}^2$ with $\digamma_{\mathrm{spc}}^2=4\pi^2\nu_\Phi^2-t^2$, invertible for $\operatorname{Im}z\ne0$.

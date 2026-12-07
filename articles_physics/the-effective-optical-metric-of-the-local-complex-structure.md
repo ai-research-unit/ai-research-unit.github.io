@@ -90,7 +90,7 @@ The conversion of the local complex structure is $c^2=1/(\epsilon\mu)$, and its 
 | Transparent dielectric | $>0$ | $>0$ | one minus on $t'{}^2$; spatial part positive | $(3,1)$ |
 | Plasma or metal below cutoff | $<0$ | $<0$ | no minus, all four terms positive | $(4,0)$ |
 
-In an ideal plasma with $\epsilon(\omega)=\epsilon_0(1-\omega_p^2/\omega^2)$ the permittivity is negative below the plasma frequency, and at $\omega=\omega_p/\sqrt2$ one has $\epsilon_r=-1$ exactly. There $c^2<0$, the index $n=1/c$ is imaginary, the wave is evanescent, and the interval has **inertia** $(4,0)$: there is no real null cone, which is the geometric statement that no propagating wave exists below cutoff.
+In an ideal plasma with $\epsilon(\omega)=\epsilon_0(1-\omega_p^2/\omega^2)$ the permittivity is negative below the plasma frequency, and at $\omega=\omega_p/\sqrt2$ one has $\epsilon=-1$ exactly. There $c^2<0$, the index $n=1/c$ is imaginary, the wave is evanescent, and the interval has **inertia** $(4,0)$: there is no real null cone, which is the geometric statement that no propagating wave exists below cutoff.
 
 The interpretive content is exact. With $c$ purely imaginary, $c=i\lvert c\rvert$, the temporal coordinate of the material sector becomes
 $$
@@ -122,7 +122,7 @@ Read further, the conformal factor is a **dilaton** shape: the scene at each poi
 8. **The aperture.** For $n=1.50$, $c=1/n=0.666667$ on the algebraic cone and on the optical cone alike.
 9. **The drag entry.** For $n=1.5$ and $v=0.3c_0$, $1-1/n^2=0.555556$ and $\gamma^2v=1.0989\times0.3=0.329670$, so $(1-1/n^2)\gamma^2v=0.183150$; the imaginary $v_t=i\gamma$ together with $Q_t=i q_t$ makes the interval coefficient $-0.183150$, the printed entry, while the framework's cross term is $0$ identically.
 10. **The sign pattern.** $\epsilon\mu>0$ gives $c^2>0$, one minus and inertia $(3,1)$; $\epsilon\mu<0$ gives $c^2<0$, no minus and inertia $(4,0)$.
-11. **The plasma point.** $\epsilon_r=1-\omega_p^2/\omega^2=-1$ at $\omega=\omega_p/\sqrt2$, so $c^2=1/(\epsilon\mu)<0$ and $n=1/c$ is imaginary.
+11. **The plasma point.** $\epsilon=1-\omega_p^2/\omega^2=-1$ at $\omega=\omega_p/\sqrt2$, so $c^2=1/(\epsilon\mu)<0$ and $n=1/c$ is imaginary.
 12. **The Wick rotation.** $c=i|c|$ gives $ir'_t=ic\,t'=i(i|c|)t'=-|c|t'$, real: the imaginary time direction has become the real one, and the inertia has changed from $(3,1)$ to $(4,0)$.
 13. **The dimension count.** The interval has four terms; $(3,1)$ has $3+1=4$ and $(4,0)$ has $4+0=4$, the two sign patterns exhausting the same four directions.
 

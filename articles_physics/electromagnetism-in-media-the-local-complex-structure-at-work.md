@@ -353,10 +353,11 @@ with $a_y=a+iy$ and $\mathrm{H}_{\mathrm{hvs}}$ the Heaviside function, and the 
 **Causality is then a statement about where that function is analytic.** The response cannot precede the source, so $\epsilon$ extends into the upper half of the $\omega$-plane, and a function analytic in a half-plane has its real and imaginary parts tied by a Hilbert transform,
 
 $$
-\epsilon_{\mathrm{r}}(\omega)-\epsilon_{\infty}=\frac{1}{\pi}\lim_{\delta\to0^{+}}\int_{\lvert\omega'-\omega\rvert>\delta}\frac{\epsilon_{\mathrm{i}}(\omega')}{\omega'-\omega}\,d\omega',
+\operatorname{Re}\epsilon(\omega)-\epsilon_{\infty}=\frac{1}{\pi}\lim_{\delta\to0^{+}}\int_{\lvert\omega'-\omega\rvert>\delta}\frac{\operatorname{Im}\epsilon(\omega')}{\omega'-\omega}\,d\omega',
 $$
 
-with the reverse relation obtained by exchanging the two parts and the sign. **Absorption therefore forces dispersion, and it forces it by a transform and not by a postulate**: the two parts are one analytic function's two sides, and the integral is the price of the half-plane. The displacement $\omega\mapsto\omega-i0$ used just above is the same fact read as a contour statement, and the condition $\mathrm{Im}\,\alpha\geq0$ quoted from the source is its arithmetic. The pair is standard in the theory of dispersive media, and it is recorded here as the frequency-domain face of the causality principle this section uses.
+with the reverse relation obtained by exchanging the two parts and the sign; the subscripts that once read $\mathrm r$ and $\mathrm i$ would say *relative* and collide with the
+real and imaginary parts, so the words are written out. **Absorption therefore forces dispersion, and it forces it by a transform and not by a postulate**: the two parts are one analytic function's two sides, and the integral is the price of the half-plane. The displacement $\omega\mapsto\omega-i0$ used just above is the same fact read as a contour statement, and the condition $\mathrm{Im}\,\alpha\geq0$ quoted from the source is its arithmetic. The pair is standard in the theory of dispersive media, and it is recorded here as the frequency-domain face of the causality principle this section uses.
 
 **The residue series resums.** The source's interchange of the summation of the expanded exponential with the contour integration is justified, not formal — it checks the uniform convergence that licenses it — and the two residue series it produces are the Bessel series themselves:
 $$
