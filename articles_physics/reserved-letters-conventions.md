@@ -1,5 +1,9 @@
 # __Reserved Letters Conventions__
 
+<!-- migration: dimensions — this is the conventions article: it defines the reserved glyphs, so the
+glyphs appear in it and are meant to. No equation here is a physical statement; the displays are a
+dictionary. -->
+
 ----> <a href="../articles_physics_simplified/reserved-letters-conventions_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

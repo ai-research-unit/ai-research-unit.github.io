@@ -63,8 +63,6 @@ MEDIUM = re.compile(
     r"|speed of light in the medium"
     r"|in the medium"
     r"|c\s*=\s*c_0"
-    r"|local speed"
-    r"|c\(x\)"
 )
 # A notation table that gives c a meaning answers half the question, and only
 # half: the row is read against the shapes. The prose form ("one factor c is the
@@ -72,6 +70,7 @@ MEDIUM = re.compile(
 DEF_ROW = re.compile(r"^\|\s*\$?c\$?\s*\|\s*([^|]{2,140})\|", re.M)
 # A documented marker is the only form of exemption the corpus allows, and a
 # marker that says "pending" is a promise, not an exemption: it stays in the queue.
+TOLMAN = re.compile(r"T\s*\(\s*x\s*\)\s*\\?,?\s*c\s*\(\s*x\s*\)")
 MARKER = re.compile(r"<!--\s*migration:[^>]*-->", re.S)
 
 
@@ -150,15 +149,15 @@ def scan(path):
         return None
     if FIELD_FILE.search(str(path)):
         role = "field"
-    elif MEDIUM.search(text) or MEDIUM.search(twin_text(path)):
-        role = "medium"
     elif GHOST.search(text) and re.search(r"\\bar\s*\{?\s*c", text):
         role = "ghost"
-    elif COSINE.search(text):
-        role = "name"
     elif (mk := MARKER.search(text)) and "pending" not in mk.group(0):
         role = "exempt"
         ev_def = mk.group(0)[19:67].strip()
+    elif TOLMAN.search(text) or MEDIUM.search(text) or MEDIUM.search(twin_text(path)):
+        role = "medium"
+    elif COSINE.search(text):
+        role = "name"
     else:
         role = "open"
     if role == "open":
@@ -168,7 +167,7 @@ def scan(path):
             ev_def = m.group(1).strip()
     ev = ""
     if role == "medium":
-        hit = MEDIUM.search(text) or MEDIUM.search(twin_text(path))
+        hit = TOLMAN.search(text) or MEDIUM.search(text) or MEDIUM.search(twin_text(path))
         ev = hit.group(0)[:48]
     elif role == "ghost":
         ev = GHOST.search(text).group(0)
