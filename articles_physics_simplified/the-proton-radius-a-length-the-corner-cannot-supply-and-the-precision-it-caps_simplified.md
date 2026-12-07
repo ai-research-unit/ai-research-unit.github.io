@@ -5,15 +5,15 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** $r_p=5.20\times10^{34}$ is a hadronic input, not a parameter of the density. It shifts $1S$ by $1.49\times10^{-37}$ and $2S$ by $1.89\times10^{-38}$, and in the $2S$–$2P$ difference, which samples the $2S$ value, a $1$ per cent radius uncertainty is $3.78\times10^{-40}$ while the corner's own $(Z\alpha)^{2}$ bar cancels — so the radius is the limiting input at the frontier.
+**Claim.** $r_p=2.073\times10^{19}$ is a hadronic input, not a parameter of the density. It shifts $1S$ by $1.487\times10^{-37}$ and $2S$ by $1.892\times10^{-38}$, and in the $2S$–$2P$ difference, which samples the $2S$ value, a $1$ per cent radius uncertainty is $3.784\times10^{-40}$ while the corner's own $(Z\alpha)^{2}$ bar cancels — so the radius is the limiting input at the frontier.
 
 $$
 \boxed{\;
-\Delta E_{\mathrm{fs}}(1S)=\frac{2}{3}(Z\alpha)^{4}m_ec^{2}\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}=1.49\times10^{-37},
+\Delta E_{\mathrm{fs}}(1S)=\frac{2}{3}(Z\alpha)^{4}m_ec^{2}\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}=1.487\times10^{-37},
 \qquad
-\Delta E_{\mathrm{fs}}(2S)=\frac{1}{12}\times\text{the same}=1.89\times10^{-38},
+\Delta E_{\mathrm{fs}}(2S)=\frac{1}{12}\times\text{the same}=1.892\times10^{-38},
 \qquad
-\frac{\delta r_p}{r_p}=1\%\ \Longrightarrow\ \delta\Delta E_{\mathrm{fs}}(2S)=3.78\times10^{-40}
+\frac{\delta r_p}{r_p}=1\%\ \Longrightarrow\ \delta\Delta E_{\mathrm{fs}}(2S)=3.784\times10^{-40}
 \;}
 $$
 
@@ -32,12 +32,12 @@ The delta function's expectation value is the wavefunction at the origin squared
 ### 2. The arithmetic
 
 $$
-\frac{r_p}{\lambda_{m_e}/(2\pi)}=\frac{5.20\times10^{34}}{2.39\times10^{22}}=2.18\times10^{-3},
+\frac{r_p}{\lambda_{m_e}/(2\pi)}=\frac{2.073\times10^{19}}{9.533\times10^{21}}=2.18\times10^{-3},
 \qquad
 \Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}=4.73\times10^{-6},
 $$
 
-and $\frac{2}{3}(Z\alpha)^{4}m_ec^{2}\times4.73\times10^{-6}=\frac{2}{3}\times6.44\times10^{-31}\times4.73\times10^{-6}=2.04\times10^{-36}=1.49\times10^{-37}$ for $1S$, and one eighth of that, $1.89\times10^{-38}$, for $2S$. Against the Lamb splitting of $1.43\times10^{-34}$ the $2S$ value is $0.013$ per cent, and its $1$ per cent is $3.78\times10^{-40}$ — the order of the Lamb measurement's precision.
+and $\frac{2}{3}(Z\alpha)^{4}m_ec^{2}\times4.73\times10^{-6}=\frac{2}{3}\times4.738\times10^{-32}\times4.73\times10^{-6}=1.487\times10^{-37}$ for $1S$, and one eighth of that, $1.892\times10^{-38}$, for $2S$. Against the Lamb splitting of $1.429\times10^{-34}$ the $2S$ value is $0.013$ per cent, and its $1$ per cent is $3.784\times10^{-40}$ — the order of the Lamb measurement's precision.
 
 ### 3. The scaling and its measurement
 
@@ -45,7 +45,7 @@ The wavefunction at the origin scales as $(Z\alpha m_e)^{3/2}$, so the shift sca
 
 ### 4. Why the $(Z\alpha)^{2}$ bar is not the limiting error
 
-The corner's systematic bar is $(Z\alpha)^{2}=5.3\times10^{-5}$ relative to the binding, which is $3.20\times10^{-31}$ of the binding, $2.30\times10^{-29}$ in frequency units. That is five orders larger than the Lamb shift itself, and it is useless as an error bar here because the Dirac equation makes $2S_{1/2}$ and $2P_{1/2}$ degenerate exactly: the $(Z\alpha)^{2}$ and $(Z\alpha)^{4}$ terms cancel in the difference. What survives is the loop's $(Z\alpha)^{5}\ln$ and the radius's $r_p^{2}$, at the same level. The corner's usual bar has cancelled, and the hadronic input has taken its place.
+The corner's systematic bar is $(Z\alpha)^{2}=5.3\times10^{-5}$ relative to the binding, which is $2.353\times10^{-32}$ $=2.297\times10^{-29}$. That is five orders larger than the Lamb shift itself, and it is useless as an error bar here because the Dirac equation makes $2S_{1/2}$ and $2P_{1/2}$ degenerate exactly: the $(Z\alpha)^{2}$ and $(Z\alpha)^{4}$ terms cancel in the difference. What survives is the loop's $(Z\alpha)^{5}\ln$ and the radius's $r_p^{2}$, at the same level. The corner's usual bar has cancelled, and the hadronic input has taken its place.
 
 ### 5. An input, not a counterterm
 
@@ -59,11 +59,11 @@ The corner's chain has a slot for a length, and the slot is filled from outside.
 
 | quantity | value | note |
 |---|---|---|
-| proton radius | $5.20\times10^{34}$ | input, not output |
-| Bohr radius | $3.274\times10^{24}$ | point source |
-| muonic Bohr radius | $1.584\times10^{22}$ | $200$ times smaller |
+| proton radius | $2.073\times10^{19}$ | input, not output |
+| Bohr radius | $1.306\times10^{24}$ | point source |
+| muonic Bohr radius | $6.319\times10^{21}$ | $200$ times smaller |
 | corner's truncation | $(Z\alpha)^{2}=5.3\times10^{-5}$ | the ceiling |
-| truncation as an energy | $3.20\times10^{-31}$ | $2.30\times10^{-35}$ |
+| truncation as an energy | $2.353\times10^{-32}$ | $2.297\times10^{-35}$ |
 
 ## What the Article Does Not Claim
 
@@ -75,14 +75,14 @@ The corner's chain has a slot for a length, and the slot is filled from outside.
 ## Five-Sentence Summary
 
 1. The proton's radius enters as a delta-function correction proportional to $r_p^{2}$, felt only by $s$-states.
-2. It shifts $1S$ by $1.49\times10^{-37}$ and $2S$ by $1.89\times10^{-38}$ for $r_p=5.20\times10^{34}$, and $1$ per cent of the $2S$ value is $3.78\times10^{-40}$.
+2. It shifts $1S$ by $1.487\times10^{-37}$ and $2S$ by $1.892\times10^{-38}$ for $r_p=2.073\times10^{19}$, and $1$ per cent of the $2S$ value is $3.784\times10^{-40}$.
 3. The shift scales as $Z^{4}\alpha^{4}m_e^{3}r_p^{2}$, which is why the muonic atom measures it sharply.
 4. The corner's $(Z\alpha)^{2}$ bar cancels in the $2S$–$2P$ difference, so the radius becomes the limiting input.
 5. The radius is a hadronic input the density cannot supply, and no improvement of the corner's order reduces it.
 
 ## One-Sentence Version
 
-The proton radius, $5.20\times10^{34}$, is a hadronic input that shifts $2S$ by $1.89\times10^{-38}$ and $1S$ by $1.49\times10^{-37}$, with a $3.78\times10^{-40}$ uncertainty on the $2S$ value at $1$ per cent, and because the corner's $(Z\alpha)^{2}$ bar cancels in the $2S$–$2P$ difference, that input is what caps the precision.
+The proton radius, $2.073\times10^{19}$, is a hadronic input that shifts $2S$ by $1.892\times10^{-38}$ and $1S$ by $1.487\times10^{-37}$, with a $3.784\times10^{-40}$ uncertainty on the $2S$ value at $1$ per cent, and because the corner's $(Z\alpha)^{2}$ bar cancels in the $2S$–$2P$ difference, that input is what caps the precision.
 
 ## What This Simplification Omits
 

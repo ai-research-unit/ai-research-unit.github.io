@@ -100,7 +100,7 @@ The limit is not the approximation. The limit says which equations survive as $\
 
 The approximation needs a domain and the limit does not, because the truncated equation holds on a region of a solution and never on the whole solution: the ratio $\epsilon^{2}\lvert x^{2}/4\sigma^{2}-\tfrac12\rvert$ reaches one at $x\simeq2\sigma/\epsilon$ for every $\epsilon$.
 
-And the classicality length is $\epsilon$'s, not the mass length's. The corpus is explicit: $\delta=\epsilon\lvert\vec p\rvert/(mc)<\epsilon$, so the limit implies the one-particle window and the window does not imply the limit. The two lengths differ by $1/(\gamma\beta)$, which is $99.995$ at the working point — so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $2.39\times10^{22}$ where the corpus puts it at $2.39\times10^{24}$.
+And the classicality length is $\epsilon$'s, not the mass length's. The corpus is explicit: $\delta=\epsilon\lvert\vec p\rvert/(mc)<\epsilon$, so the limit implies the one-particle window and the window does not imply the limit. The two lengths differ by $1/(\gamma\beta)$, which is $99.995$ at the working point — so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $9.53\times10^{21}$ where the corpus puts it at $9.53\times10^{23}$.
 
 The consequence for the lattice is exact and worth writing plainly: this section's coordinate is named for the constant sent to zero, but the category's operation is $\epsilon\to0$. The name is the coordinate; the operation is the corpus's realization of it. An article that names the constant is using the section's name, and one that writes $\epsilon\to0$ is naming what was computed; the corpus writes the operation.
 

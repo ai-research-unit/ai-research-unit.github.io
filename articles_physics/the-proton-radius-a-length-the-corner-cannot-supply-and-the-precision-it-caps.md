@@ -8,13 +8,13 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 ## Introduction
 
 **The question.** This is the *Chain* slot of the non-relativistic corner, and its question is what the corner does
-with a length that is not in its Lagrangian. The proton's charge radius, $5.197\times10^{34}$, enters the hydrogen levels
+with a length that is not in its Lagrangian. The proton's charge radius, $2.073\times10^{19}$, enters the hydrogen levels
 through the finite size of the source, and the corner can locate the term but cannot compute its coefficient. The
 article asks where the term sits, how large it is, and which error bar it sets.
 
 **The claim.** The proton radius is not a parameter of the fixed density: it is a hadronic length, fixed by the strong
 interaction, and the corner can only book it. Its contribution to the $1S$ level is $1.487\times10^{-37}$ and to the $2S$ level,
-which is the one the $2S$–$2P$ Lamb splitting samples, $1.892\times10^{-38}$ for $r_p=5.197\times10^{34}$; a $1$ per cent radius uncertainty
+which is the one the $2S$–$2P$ Lamb splitting samples, $1.892\times10^{-38}$ for $r_p=2.073\times10^{19}$; a $1$ per cent radius uncertainty
 is $3.784\times10^{-40}$ on the splitting; and in the $2S$–$2P$ difference the corner's own $(Z\alpha)^{2}$ bar cancels, so the
 radius becomes the limiting input at the precision frontier.
 
@@ -36,10 +36,10 @@ $$
 Lamb shift's three terms, which are the loop's; and it is not a claim that the corner fails at the radius. It is the
 statement of what the radius costs the corner's precision, and why the cost is not the corner's usual error bar.
 
-**Standing.** The charge is $e$, the mass $m_e=2.271\times10^{-22}$, and the radius is $r_p=5.197\times10^{34}$. The relevant comparison
-length is one radian of the Compton wavelength, $\lambda_{m_e}/(2\pi)=2.389\times10^{22}$, so the ratio is
+**Standing.** The charge is $e$, the mass $m_e=1.670\times10^{-23}$, and the radius is $r_p=2.073\times10^{19}$. The relevant comparison
+length is one radian of the Compton wavelength, $\lambda_{m_e}/(2\pi)=9.533\times10^{21}$, so the ratio is
 $r_p/(\lambda_{m_e}/(2\pi))=2.18\times10^{-3}$ and its square is $4.73\times10^{-6}$. The fine-structure scale is
-$(Z\alpha)^{4}m_ec^{2}=6.444\times10^{-31}$, and the Lamb splitting is $1.429\times10^{-34}$. The coefficient's $1/n^{3}$
+$(Z\alpha)^{4}m_ec^{2}=4.738\times10^{-32}$, and the Lamb splitting is $1.429\times10^{-34}$. The coefficient's $1/n^{3}$
 scaling is the density at the origin, $|\psi_{nS}(0)|^{2}=(Z\alpha m_e)^{3}/(\pi n^{3})$: the $2S$ level sees one
 eighth of the $1S$ shift.
 
@@ -90,7 +90,7 @@ Darwin coefficient. It does not supply the radius, and the radius's uncertainty 
 corner's order.
 
 **The precision ceiling.** The corner's systematic bar on a level energy is $(Z\alpha)^{2}=5.3\times10^{-5}$ relative
-to the binding, which is $3.200\times10^{-31}$ of it, $2.297\times10^{-29}$ in frequency units. That number is five orders larger than the Lamb
+to the binding, which is $2.353\times10^{-32}$ $=2.297\times10^{-29}$. That number is five orders larger than the Lamb
 shift itself, and it is useless as an error bar here because the $(Z\alpha)^{2}$ and $(Z\alpha)^{4}$ terms cancel
 between the $2S$ and $2P$ levels: the Dirac equation makes them degenerate exactly. The surviving terms are the loop's
 $(Z\alpha)^{5}\ln$ and the finite-size $r_p^{2}$, and the radius's $3.784\times10^{-40}$ sits at that level. That is the precise
@@ -112,7 +112,7 @@ the first term, which is smaller than the measurement's precision.
 matched; the radius is an infrared input and is not cut. The two are different ends of the same chain, and the
 article states the difference because a reader might expect the radius to be subtracted like a divergence.
 
-**The check.** The $2S$ shift's magnitude, $1.892\times10^{-38}$ for $r_p=5.197\times10^{34}$, is $0.013$ per cent of the $1.429\times10^{-34}$ Lamb
+**The check.** The $2S$ shift's magnitude, $1.892\times10^{-38}$ for $r_p=2.073\times10^{19}$, is $0.013$ per cent of the $1.429\times10^{-34}$ Lamb
 splitting, and its $1$ per cent uncertainty is $3.784\times10^{-40}$, of the order of the Lamb measurement's precision at the
 frontier. The $1S$ shift, $1.487\times10^{-37}$ with $2.973\times10^{-39}$ per per cent, is eight times larger and is the number the $1S$–$2S$
 transition measures. The numbers are consistent with the radius being the limiting input at the frontier and not
@@ -144,7 +144,7 @@ converts a short-range potential into a level shift, and it is the reason only $
 leading order.
 
 **The extended-source correction.** The nucleus's charge distribution modifies the potential inside a radius
-$r_p=5.197\times10^{34}$, and the modification's effect on a solution is a perturbation of order $(Z\alpha m_e r_p)^{2}$ times the
+$r_p=2.073\times10^{19}$, and the modification's effect on a solution is a perturbation of order $(Z\alpha m_e r_p)^{2}$ times the
 $s$-state's binding. The correction is a solution of the same equation with a different source, and the difference is
 what the measurement extracts.
 
@@ -181,14 +181,14 @@ squared's square root, and the convention for extracting it — the slope of the
 six — is part of the number's meaning.
 
 **The corner's ceiling, as a fraction.** The $(Z\alpha)^{2}$ truncation is $5.3\times10^{-5}$ of the binding, and
-$5.3\times10^{-5}\times6.044\times10^{-27}=3.200\times10^{-31}$ $=2.297\times10^{-35}$. Any target whose precision is finer than
+$5.3\times10^{-5}\times4.444\times10^{-28}=2.353\times10^{-32}$ $=2.297\times10^{-35}$. Any target whose precision is finer than
 that requires terms the corner does not have, and the proton radius's extraction sits at that boundary.
 
 **The two things measured at once.** The Lamb shift measures the logarithm's coefficient and the radius's square with
 the same apparatus, and separating them requires either a second transition or a second atom. The corner supplies the
 first part and not the second, and the separation is the article's subject.
 
-**The two atoms' ratio.** The muonic Bohr radius is $a_0^{\mu}=a_0(m_e/m_\mu)=1.584\times10^{22}$, so the muon sits
+**The two atoms' ratio.** The muonic Bohr radius is $a_0^{\mu}=a_0(m_e/m_\mu)=6.319\times10^{21}$, so the muon sits
 inside the proton's charge distribution a fraction $r_p/a_0^{\mu}=3.3$ of the time against $1.6\times10^{-5}$ for the
 electron. The cube of that ratio is the enhancement the muonic measurement enjoys.
 
@@ -198,8 +198,8 @@ The limitation is $5.3\times10^{-5}$ of the binding and it is the article's ceil
 
 ## Checks
 
-1. The radius. $r_p=5.197\times10^{34}$.
-2. The comparison length. $\lambda_{m_e}/(2\pi)=2.389\times10^{22}$.
+1. The radius. $r_p=2.073\times10^{19}$.
+2. The comparison length. $\lambda_{m_e}/(2\pi)=9.533\times10^{21}$.
 3. The ratio. $r_p/(\lambda_{m_e}/(2\pi))=2.18\times10^{-3}$.
 4. The squared ratio. $4.73\times10^{-6}$.
 5. The finite-size shift. $\frac{2}{3}(Z\alpha)^{4}m_ec^{2}\times4.73\times10^{-6}=1.487\times10^{-37}$ for $1S$; one eighth of that, $1.892\times10^{-38}$, for $2S$.
@@ -224,7 +224,7 @@ frontier.
 
 | quantity | value |
 |---|---|
-| $r_p$ | $5.197\times10^{34}$ |
+| $r_p$ | $2.073\times10^{19}$ |
 | $r_p/(\lambda_{m_e}/(2\pi))$ | $2.18\times10^{-3}$ |
 | finite-size shift, $1S$ | $1.487\times10^{-37}$ |
 | finite-size shift, $2S$ | $1.892\times10^{-38}$ |
@@ -239,12 +239,12 @@ outside; its quantitative statement is that the slot's uncertainty is the limiti
 
 | symbol | meaning |
 |---|---|
-| $r_p$ | the proton charge radius, $5.197\times10^{34}$ |
+| $r_p$ | the proton charge radius, $2.073\times10^{19}$ |
 | $F(q^{2})$ | the proton's form factor |
 | $\Delta E_{\mathrm{fs}}(nS)$ | the finite-size shift, one $n^{-3}$ of the $1S$ value |
-| $\lambda_{m_e}/(2\pi)$ | $2.389\times10^{22}$ |
+| $\lambda_{m_e}/(2\pi)$ | $9.533\times10^{21}$ |
 | $\delta^{3}(\mathbf r)$ | the delta function at the origin |
-| $(Z\alpha)^{4}m_ec^{2}$ | $6.444\times10^{-31}$, the fine-structure scale |
+| $(Z\alpha)^{4}m_ec^{2}$ | $4.738\times10^{-32}$, the fine-structure scale |
 
 ## Further Reading
 

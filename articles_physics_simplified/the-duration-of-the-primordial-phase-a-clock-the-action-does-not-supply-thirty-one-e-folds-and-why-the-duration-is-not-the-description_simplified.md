@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The phase lasts $4.292\times10^{25}$ Planck times and expands $31.5$ e-folds — and neither number is the model's, because the phase's action carries no temperature and no cosmic time. Both are assembled from three imports: a bath, radiation domination, and the content's state count. The phase is short against the age of the universe and long in everything that governs its own physics.
+**Claim.** The phase lasts $4.292\times10^{25}$ in the Planck ratios and expands $31.5$ e-folds — and neither number is the model's, because the phase's action carries no temperature and no cosmic time. Both are assembled from three imports: a bath, radiation domination, and the content's state count. The phase is short against the age of the universe and long in everything that governs its own physics.
 
 $$
 t=\frac{1}{2H}=\frac{1.791\times10^{43}}{\sqrt{g_{*}}}\left(\frac{T}{3.2676\times10^{-23}}\right)^{-2},
@@ -36,7 +36,7 @@ Thirty of the thirty-one e-folds cost one per cent of the phase's clock; the fin
 
 ### 3. Short against the age, long in its own units
 
-One interaction at $8.169\times10^{-15}$ takes $1.95\times10^{13}$ Planck times, so the phase lasts $2.2\times10^{12}$ of them. Thermal equilibration runs at $\Gamma/H=\alpha_{4}^{2}M_{\mathrm{P}}/T=1.6\times10^{11}$, so the phase lasts $8.2\times10^{10}$ equilibration times. By e-folds it exceeds the whole post-nucleosynthesis history, $31.5$ against $22.2$, while taking $7.5\times10^{34}$ times less time than the age of the universe.
+One interaction at $8.169\times10^{-15}$ takes $1.95\times10^{13}$, so the phase lasts $2.2\times10^{12}$ of them. Thermal equilibration runs at $\Gamma/H=\alpha_{4}^{2}M_{\mathrm{P}}/T=1.6\times10^{11}$, so the phase lasts $8.2\times10^{10}$ equilibration times. By e-folds it exceeds the whole post-nucleosynthesis history, $31.5$ against $22.2$, while taking $7.5\times10^{34}$ times less time than the age of the universe.
 
 ### 4. What the duration decides
 

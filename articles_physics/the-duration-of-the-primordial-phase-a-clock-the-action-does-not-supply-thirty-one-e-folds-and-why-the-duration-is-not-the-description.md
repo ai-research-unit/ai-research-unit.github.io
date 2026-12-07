@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The question.** The primordial phase is often said to last a fraction of a second. Does the theory contain a duration at all, what is its value, and what does that value decide?
+**The question.** The primordial phase is often said to last a small fraction of the Hubble time. Does the theory contain a duration at all, what is its value, and what does that value decide?
 
 **The answer.**
 
@@ -22,7 +22,7 @@ $$
 
 **The single idea.** The duration is a property of the clock and not of the phase. The phase's action carries no temperature and no cosmic time, so the number is assembled from three imports — a bath, radiation domination, and the content's state count — and it is a conditional statement, true of any phase with those three and not a number the model produces. What the phase does supply is everything on the right of the equality: $M_{\mathrm{VR}}$, $M_{\mathrm{P}}$, and $g_{*}$.
 
-**What the article establishes.** That the corpus has no clock above $M_{\mathrm{VR}}$ and says so; the three imports that supply one; the arithmetic that gives $4.29\times10^{25}$ Planck times and $31.5$ e-folds; the two clocks that matter more than the Planck clock — the interaction time at the phase's own energy and the equilibration time — where the phase is long; and the two statements the duration does decide, that the bath is in equilibrium and that nothing tunnels.
+**What the article establishes.** That the corpus has no clock above $M_{\mathrm{VR}}$ and says so; the three imports that supply one; the arithmetic that gives $4.29\times10^{25}$ in the Planck ratios and $31.5$ e-folds; the two clocks that matter more than the Planck ratio — the interaction time at the phase's own energy and the equilibration time — where the phase is long; and the two statements the duration does decide, that the bath is in equilibrium and that nothing tunnels.
 
 **What the article does not establish.** That the phase was ever populated. The corpus states that the phase may never have been a thermal bath and that it does not claim it was; every number here inherits that condition.
 
@@ -98,13 +98,13 @@ One table, one formula, five temperatures. The time is measured from the Planck 
 | above $M_{\mathrm{VR}}$, from $M_{\mathrm{P}}$ to $M_{\mathrm{VR}}$ | $31.5$ |
 | from big-bang nucleosynthesis to today | $22.2$ |
 
-The phase expands more than the whole post-nucleosynthesis history, by $e^{9.3}=1.1\times10^{4}$, while taking $7.5\times10^{34}$ times less time than the age of the universe. The two statements are not in tension: e-folds count expansion and the Planck clock counts the oscillations of a mode at the bath's energy, and a hot interval converts one into the other at $H^{-1}$ per e-fold.
+The phase expands more than the whole post-nucleosynthesis history, by $e^{9.3}=1.1\times10^{4}$, while taking $7.5\times10^{34}$ times less time than the age of the universe. The two statements are not in tension: e-folds count expansion and the Planck ratio counts the oscillations of a mode at the bath's energy, and a hot interval converts one into the other at $H^{-1}$ per e-fold.
 
-**4. The comparisons in Planck times, for completeness.** None of them is physics; they are there because "a fraction of a second" is a phrase and these are the numbers that make it precise or false.
+**4. The comparisons in the Planck ratios, for completeness.** None of them is physics; they are there because the duration is usually quoted as a fraction of something familiar, and these are the numbers that make every such comparison precise or false.
 
 | reference duration | ratio to $4.29\times10^{25}$ |
 |---|---|
-| the Planck time, $0.3996$ | $1.1\times10^{26}$ shorter |
+| the Planck time, $1$ | $1.1\times10^{26}$ shorter |
 | one interaction at $8.169\times10^{-15}$, $1.95\times10^{13}$ | $2.2\times10^{12}$ shorter |
 | the muon's mean life, $1.63\times10^{37}$ | $3.8\times10^{11}$ longer |
 | the age of the universe, $3.22\times10^{60}$ | $7.5\times10^{34}$ longer |
@@ -124,13 +124,13 @@ The phase expands more than the whole post-nucleosynthesis history, by $e^{9.3}=
 
 **The third row is the corpus's own statement, now derived rather than assumed.** The article on confinement above $M_{\mathrm{VR}}$ lists, among what the absent confining phase leaves open, that there is no cosmological relic of the unbroken phase. The duration supplies the reason: a relic needs either a stable massive state, and there is none, or a frozen-out abundance, and $5.2\times10^{-65}$ is not an abundance.
 
-**The fourth row is the honest blank.** Above $M_{\mathrm{VR}}$ every component is massless — fifteen connections, eight Weyl fields — except the sixteen scalars, whose mass $\mu_{\Xi}$ the corpus does not value. So there is no decay rate to compute and no lifetime to compare with $4.29\times10^{25}$ Planck times. The phase has no decay channel because it has no mass.
+**The fourth row is the honest blank.** Above $M_{\mathrm{VR}}$ every component is massless — fifteen connections, eight Weyl fields — except the sixteen scalars, whose mass $\mu_{\Xi}$ the corpus does not value. So there is no decay rate to compute and no lifetime to compare with $4.29\times10^{25}$. The phase has no decay channel because it has no mass.
 
 ## What the Duration Does Not Decide
 
 **It does not make the phase an inflation.** Thirty-one e-folds is short of the sixty that solve the horizon and flatness problems, and more decisively the interval is radiation-dominated and therefore decelerating, $a\propto t^{1/2}$: an interval that decelerates cannot solve the horizon problem however long it lasts. The phase is a hot interval in which the primordial force is the operative force, not an inflationary epoch, and no article in the corpus claims otherwise.
 
-**It does not make any approximation a history.** The nine corners are limits in ratios, and a ratio does not care how long it is maintained. The tree-level corner is exact at $\varepsilon_{\mathrm{cls}}\to0$ whether the phase lasts $7.4\times10^{24}$ Planck times or $7.4\times10^{60}$; the derivative cut's unpaid error does not become paid by waiting. Nothing in the approximation article moves.
+**It does not make any approximation a history.** The nine corners are limits in ratios, and a ratio does not care how long it is maintained. The tree-level corner is exact at $\varepsilon_{\mathrm{cls}}\to0$ whether the phase lasts $7.4\times10^{24}$ or $7.4\times10^{60}$; the derivative cut's unpaid error does not become paid by waiting. Nothing in the approximation article moves.
 
 **It does not fix the phase's content, its coupling or its scale.** The arrow runs the other way: $M_{\mathrm{VR}}$ and $g_{*}$ are inputs to the clock, and the clock returns a time.
 
@@ -156,9 +156,9 @@ The phase expands more than the whole post-nucleosynthesis history, by $e^{9.3}=
 
 **It is not a measurement.** No clock has been read above $8.17\times10^{-15}$.
 
-**It is not a small slice of the age of the universe in any pictorial sense.** The number is $4.29\times10^{25}$ Planck times, the thirty-fifth decimal place of the age of the universe ($3.22\times10^{60}$), and not a fraction a reader can picture. The precise statement is that the phase lasts $4.29\times10^{25}$ Planck times and $31.5$ e-folds, and the second number is the one that describes the phase.
+**It is not a small slice of the age of the universe in any pictorial sense.** The number is $4.29\times10^{25}$ in the Planck ratios, the thirty-fifth decimal place of the age of the universe ($3.22\times10^{60}$), and not a fraction a reader can picture. The precise statement is that the phase lasts $4.29\times10^{25}$ and $31.5$ e-folds, and the second number is the one that describes the phase.
 
-The Planck clock is the right unit for the duration and the wrong one for the description: the duration is $4.29\times10^{25}$ Planck times, and what the phase *is* is $31.5$ e-folds and $2.2\times10^{12}$ interactions.
+The Planck ratio is the right measure for the duration and the wrong one for the description: the duration is $4.29\times10^{25}$, and what the phase *is* is $31.5$ e-folds and $2.2\times10^{12}$ interactions.
 
 **It is not the phase's own statement about itself.** The phase, as the corpus writes it, has no clock; this article adds one, and the addition is the article's, not the model's.
 
