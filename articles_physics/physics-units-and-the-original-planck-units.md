@@ -269,7 +269,9 @@ converted like any other dimensioned object — which is why a frequency is conv
 
 ## Summary
 
-**An angle stays.** `rad` names a ratio of two lengths, so it is a label on a pure number and is kept; a frequency is an inverse time and is converted.
+**An angle stays.** `rad` names a ratio of two lengths, so it is a label on a pure number and is kept; a frequency is an inverse time and is converted. **$\hbar$ is not a setting either.** The set anchors on $h=1$, and the reduced constant is $h/2\pi=1/(2\pi)$: a page
+that prints $\hbar$ prints that number, and a page that prints $h$ prints nothing, because $h$ is $1$ and a factor of
+one is not written.
 
 **Five dimensions.** Length, time, mass, temperature and charge, with $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$ and $\mathrm{Q}$ written only in tables; every other dimension is a product of powers of them. A display carries its whole dimension or none, a conversion goes through a constant on the page, and a pure number is the only argument a transcendental function may take.
 
