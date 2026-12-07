@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/an-introduction-to-flavour.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The tripling of the particle table produces exactly three differences between generations — mass, lifetime and decay pattern — and only the first is independent: given the three masses of a sector, the lifetimes and the decay patterns follow, while no symmetry measurement can distinguish anything inside a cell, because the algebra is simple and the only matrix commuting with it is a multiple of the identity.
 
 ## The Load-Bearing Ideas
@@ -53,21 +55,21 @@ The negative result is the headline: a generic matrix has no preferred spectrum,
 
 ### 5. Lifetime: the one relation phase space computes
 
-A lifetime is the inverse width, $\tau=h/(2\pi\Gamma)$, and for the muon and the tau the final state is the same and the parent mass is far above every threshold, so the width scales as the fifth power of the parent mass:
+A lifetime is the inverse width, $\tau=1/(2\pi\Gamma)$, and for the muon and the tau the final state is the same and the parent mass is far above every threshold, so the width scales as the fifth power of the parent mass:
 
 $$
 \frac{\Gamma(\tau\to e\bar\xi_{\mathrm{neu},e}\xi_{\mathrm{neu},\tau})}{\Gamma(\mu\to e\bar\xi_{\mathrm{neu},e}\xi_{\mathrm{neu},\imath})}=\left(\frac{m_\tau}{m_\mu}\right)^5,\qquad (16.817)^5=1.3451\times10^{6},
 $$
 
-and from $\tau_\tau=2.903\times10^{-13}\ \mathrm{s}$, the electronic branching $0.1782$ and the muon lifetime $2.1969811\times10^{-6}\ \mathrm{s}$:
+and from $\tau_\tau=5.384\times10^{30}$, the electronic branching $0.1782$ and the muon lifetime $4.074\times10^{37}$:
 
 $$
-\frac{\Gamma(\tau\to e\bar\xi_{\mathrm{neu}}\xi_{\mathrm{neu}})}{\Gamma(\mu\to\mathrm{all})}=\frac{0.1782\times h/2.903\times10^{-13}}{h/2.1969811\times10^{-6}}=1.3486\times10^{6}.
+\frac{\Gamma(\tau\to e\bar\xi_{\mathrm{neu}}\xi_{\mathrm{neu}})}{\Gamma(\mu\to\mathrm{all})}=\frac{0.1782/5.384\times10^{30}}{1/4.074\times10^{37}}=1.3486\times10^{6}.
 $$
 
 The numerator is a partial width and the denominator a total one, legitimate only because the muon has one channel. The two agree to $0.26$ parts in a thousand: the fifth power is confirmed, and what it confirms is that the lifetime difference between the muon and the tau is nothing but the mass difference — two of the three handles are one handle.
 
-The same shift applied to quarks fails, and the failure is informative: $(m_c/m_s)^5=4.65\times10^5$ against $\tau_s/\tau_c=8.98\times10^{-11}/1.03\times10^{-12}=87$ — four orders of magnitude apart, because the final states are not the same: a strange quark decays to three bodies with a small release, a charm quark has channels a strange quark does not. The fifth-power law assumes a common final state and a mass far above threshold, so the check tests the assumption as much as the arithmetic; it holds where the assumption holds and fails where it does not. The three lifetimes in one line: the tau lives $2.90\times10^{-13}\ \mathrm{s}$, the muon $2.20\times10^{-6}\ \mathrm{s}$, the electron forever — seven orders of magnitude, all of it the mass ratio to the fifth power, none of it a new parameter. The top is the extreme case: its width is so large that it decays before it can hadronise, at about $5\times10^{-25}\ \mathrm{s}$, an order of magnitude shorter than the hadronisation time — a particle that decays before it dresses is the cleanest demonstration that its lifetime is its mass.
+The same shift applied to quarks fails, and the failure is informative: $(m_c/m_s)^5=4.65\times10^5$ against $\tau_s/\tau_c=1.665\times10^{33}/1.910\times10^{31}=87$ — four orders of magnitude apart, because the final states are not the same: a strange quark decays to three bodies with a small release, a charm quark has channels a strange quark does not. The fifth-power law assumes a common final state and a mass far above threshold, so the check tests the assumption as much as the arithmetic; it holds where the assumption holds and fails where it does not. The three lifetimes in one line: the tau lives $5.378\times10^{30}$, the muon $4.080\times10^{37}$, the electron forever — seven orders of magnitude, all of it the mass ratio to the fifth power, none of it a new parameter. The top is the extreme case: its width is so large that it decays before it can hadronise, at about $9.3\times10^{18}$, an order of magnitude shorter than the hadronisation time — a particle that decays before it dresses is the cleanest demonstration that its lifetime is its mass.
 
 ### 6. Decay pattern: the mass column filtered through the conservation laws
 
@@ -75,7 +77,7 @@ Charge, the triplet index and $B-L$ are conserved, so a channel opens exactly wh
 
 ### 7. Sameness: the one sharp prediction, and the one measured change of flavour
 
-Because the three columns couple identically, the $Z$ must decay into $e^+e^-$, $\mu_+\mu_-$ and $\tau_+\tau_-$ at the same rate. Measured at LEP: widths $83.986\ \mathrm{MeV}$, $83.992\ \mathrm{MeV}$ and $84.086\ \mathrm{MeV}$, ratios $1$, $1.00007$ and $1.00119$ — two parts in a thousand on a quantity the model says is exactly equal, with the residual understood as mass-dependent radiation, so the agreement is complete. A precision note: what LEP measures directly are ratios of partial widths, and the widths in MeV are extracted from those ratios under the standard model's own couplings — the ratio column is the test and the width column the presentation. This is the model's only sharp prediction in this sector, a prediction of sameness rather than of a number, and it deserves emphasis because a model in which the three columns coupled differently would pass every other test here and fail this one.
+Because the three columns couple identically, the $Z$ must decay into $e^+e^-$, $\mu_+\mu_-$ and $\tau_+\tau_-$ at the same rate. Measured at LEP: widths $2.7444\times10^{-21}$, $2.7446\times10^{-21}$ and $2.7476\times10^{-21}$, ratios $1$, $1.00007$ and $1.00119$ — two parts in a thousand on a quantity the model says is exactly equal, with the residual understood as mass-dependent radiation, so the agreement is complete. A precision note: what LEP measures directly are ratios of partial widths, and the widths are extracted from those ratios under the standard model's own couplings — the ratio column is the test and the width column the presentation. This is the model's only sharp prediction in this sector, a prediction of sameness rather than of a number, and it deserves emphasis because a model in which the three columns coupled differently would pass every other test here and fail this one.
 
 Neutrino oscillation is the only measured change of flavour, and it exists because the neutrino mass matrix cannot be rotated away: for the charged leptons the rotation $V$ in $Y=U\operatorname{diag}(y)V^{\dagger}$ is a field redefinition (in this frame one factor of the leptoquark mixing $K$), but for Majorana neutrinos the same rotation leaves a physical residue:
 

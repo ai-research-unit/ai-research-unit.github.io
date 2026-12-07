@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-corner-that-lost-its-length_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The short-wavelength corner is the case's adiabatic corner: one fast phase, one slowly varying
@@ -12,13 +14,13 @@ scalars have no Compton wavelength?
 **The answer.**
 
 $$
-\boxed{\;\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{\hbar}{2\pi mc\lambda}\ \text{and}\ \varepsilon=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
+\boxed{\;\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{1}{2\pi mc\lambda}\ \text{and}\ \varepsilon=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
 $$
 
 **The claim.** The corner's small parameter is a ratio of lengths, and one of the two lengths is the Compton
-wavelength $\bar\lambda_{C}=\hbar/2\pi mc$, which diverges as $m\to0$. At $\Xi=0$ fifteen of the sixteen scalars have
+wavelength $\bar\lambda_{C}=1/(2\pi mc)$, which diverges as $m\to0$. At $\Xi=0$ fifteen of the sixteen scalars have
 $m=0$, so the corner has no numerator for them. The parent grounds the corner on the sixteen scalars having "an
-intrinsic length: their Compton wavelength, $5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$", and that number exists only
+intrinsic length: their Compton wavelength, $1.23\times10^{14}$ at $M_{\mathrm{VR}}$", and that number exists only
 because the parent's scalars carry the mass $\mu_{\Xi}$ that this case deletes. There is a second loss: the identity
 $\varepsilon=1/(\gamma\beta)$, which the parent prizes this corner for, is undefined on the same fifteen, because a
 massless mode has no rest frame. The corner survives on the trace mode and states nothing about the fifteen.
@@ -32,7 +34,7 @@ the other corner whose parameter runs through a mass that vanishes at the symmet
 
 ## What the Corner Is
 
-**The truncation.** The corner keeps the phase $e^{iS/\hbar}$ fast and the amplitude slow, and discards everything
+**The truncation.** The corner keeps the phase $e^{2\pi iS}$ fast and the amplitude slow, and discards everything
 off the extremal path. It applies to a field with an intrinsic length, and in this category only the scalars have
 one: the connections and the Weyl fields are massless at every background and were never given a Compton
 wavelength, so the corner was never applied to them.
@@ -41,7 +43,7 @@ wavelength, so the corner was never applied to them.
 Compton wavelength,
 
 $$
-\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{\hbar}{2\pi mc\lambda}.
+\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{1}{2\pi mc\lambda}.
 $$
 
 Small $\varepsilon$ means many Compton wavelengths fit inside one wavelength of variation, which is what makes the
@@ -62,8 +64,8 @@ sense the identity needs, and the identity is undefined there.
 
 ## The Number That Vanishes
 
-**Where $5.0\times10^{-21}$ m comes from.** The parent writes the scalars' intrinsic length as a single number at
-$M_{\mathrm{VR}}$. The number is $\hbar/2\pi\mu_{\Xi}c$ evaluated at the parent's scalar mass, and it is a number
+**Where $1.23\times10^{14}$ comes from.** The parent writes the scalars' intrinsic length as a single number at
+$M_{\mathrm{VR}}$. The number is $1/(2\pi\mu_{\Xi}c)$ evaluated at the parent's scalar mass, and it is a number
 because $\mu_{\Xi}\neq0$ there. In this case the same expression has $\mu_{\Xi}=0$ in its denominator: the length is
 infinite, and "infinite Compton wavelength" is the statement that the field has no length scale of its own.
 
@@ -75,9 +77,9 @@ to keep as an approximation.
 | quantity | the parent | this case |
 |---|---|---|
 | the fifteen's mass at $\Xi=0$ | $\mu_{\Xi}$ | $0$ |
-| their Compton wavelength | $\hbar/2\pi\mu_{\Xi}c$, $5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$ | undefined |
+| their Compton wavelength | $1/(2\pi\mu_{\Xi}c)$, $1.23\times10^{14}$ at $M_{\mathrm{VR}}$ | undefined |
 | the corner's $\varepsilon$ on them | a number | no numerator |
-| the trace's Compton wavelength | $\hbar/4\pi\sqrt{\mu_{s}}c$ | the same |
+| the trace's Compton wavelength | $1/(4\pi\sqrt{\mu_{s}}c)$ | the same |
 
 **What is not lost.** The trace mode's mass is $4\mu_{s}$, independent of $\mu_{\Xi}$, so its Compton wavelength is
 the parent's and the corner applies to it exactly as before. That is one component of sixteen, and it is the only
@@ -118,7 +120,7 @@ holds. This is the same restoration that saves the homogeneous corner, and it is
 masslessness is a property of the symmetric point.
 
 **What the restoration is worth.** At the condensate the fifteen's masses are loop-generated, of order
-$A\phi_{*}^{2}$, so the Compton wavelength the corner uses there is not the parent's $5.0\times10^{-21}$ m and is not
+$A\phi_{*}^{2}$, so the Compton wavelength the corner uses there is not the parent's $1.23\times10^{14}$ and is not
 a tree number at all. The corner is available and its length is a loop output; a reader who carries the parent's
 number to the condensate has carried a deleted mass with it.
 
@@ -141,7 +143,7 @@ is what makes a single trajectory the whole story.
 the corner is inapplicable: one says so and moves on. An undefined $\varepsilon$ means there is no series at all, so
 "inapplicable" and "exactly zeroth order" are both wrong words. The fifteen at $\Xi=0$ are in the second state.
 
-**What the trace keeps.** With $\varepsilon=\hbar/(2\pi\cdot2\sqrt{\mu_{s}}c\lambda)$ the whole table above is
+**What the trace keeps.** With $\varepsilon=1/(2\pi\cdot2\sqrt{\mu_{s}}c\lambda)$ the whole table above is
 available, including the prefactor. That is why the corner's surviving statement is not merely "the trace is
 massive": it is that the trace has a controlled semiclassical expansion, with an eikonal phase and a determinant.
 
@@ -173,7 +175,7 @@ sentences, and they are what is left of a corner that once printed another corne
 
 The internal note records that the corner loses its length at $\Xi=0$ and regains it off the vacuum. This article
 adds the two-reading analysis — adiabatic and velocity — and shows that both fail on the same fifteen for the same
-reason, so the loss is not a lost prefactor but a lost relation. It separates the parent's $5.0\times10^{-21}$ m from
+reason, so the loss is not a lost prefactor but a lost relation. It separates the parent's $1.23\times10^{14}$ from
 the case explicitly, and it states what the restoration at $\phi\neq0$ does and does not restore: a length yes, the
 parent's length no.
 
@@ -182,7 +184,7 @@ parent's length no.
 | symbol | meaning |
 |---|---|
 | $\varepsilon$ | $\bar\lambda_{C}/\lambda$, the corner's small parameter |
-| $\bar\lambda_{C}$ | $\hbar/2\pi mc$, the reduced Compton wavelength |
+| $\bar\lambda_{C}$ | $1/(2\pi mc)$, the reduced Compton wavelength |
 | $\lambda$ | the wavelength of the amplitude's variation |
 | $\beta$, $\gamma$ | $v$ and $1/\sqrt{1-\beta^{2}}$ |
 | $\mu_{\Xi}$, $\mu_{s}$ | the deleted scalar mass; the trace mass, giving $4\mu_{s}$ |
