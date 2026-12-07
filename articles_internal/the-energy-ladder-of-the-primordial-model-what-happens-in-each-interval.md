@@ -1,5 +1,7 @@
 # Internal Note: The Energy Ladder of the Primordial Model
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## The Answer
 
 **Three intervals and one point.** The scale axis carries four gauge groups but only three intervals: $\mathrm{SU}(4)$ above $M_{\mathrm{VR}}$, the Standard Model's group between $M_{W}$ and $M_{\mathrm{VR}}$, and $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$ below $M_{W}$. The fourth group — $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, of dimension fifteen and rank five — occupies a single *point* at $M_{\mathrm{VR}}$ and no interval at all, because rank is monotone downward under breaking and the interval below it has rank four. Nothing can be an effective field theory over an interval it does not fill.
@@ -10,17 +12,17 @@
 
 Seven energy levels, strictly descending, each with a different status. *How it is fixed* says whether the level is an input, a consequence, or a measurement.
 
-**Every entry is an energy.** None of them is a mass. The symbol $M$ is the corpus's letter for an energy level, and the column on the left of each row says which level it is; the value is in TeV. The conversion that would let a reader call these masses — setting $c=1$ and reading $Mc^{2}$ as $M$ — is not used here, and no row is named for a mass.
+**Every entry is an energy.** None of them is a mass. The symbol $M$ is the corpus's letter for an energy level, and the column on the left of each row says which level it is; the value is in Planck energies. The conversion that would let a reader call these masses — setting $c=1$ and reading $Mc^{2}$ as $M$ — is not used here, and no row is named for a mass.
 
-| symbol | energy name | value (TeV) | what sits at that energy | how it is fixed | status |
+| symbol | energy name | value | what sits at that energy | how it is fixed | status |
 | --- | --- | --- | --- | --- | --- |
-| $M_{\mathrm{P}}$ | Planck energy | $1.2\times10^{16}$ | the reference ceiling | — | reference |
-| $M_{\mathrm{VR}}$ | restructuring energy | $2.50\times10^{2}$ | where $\mathrm{SU}(4)$ breaks | $\alpha_4=\alpha_s$ (the two couplings meet); kaon requires $\gtrsim233$ | matched |
-| $M_{X}$ | sextet energy | $2.33\times10^{2}$ | where the six leptoquark vectors sit | $4g_4v_C$ (coupling times condensate) | chosen |
-| $v_{C}$ | condensate energy | $6.8\times10^{1}$ | the vacuum value of $\Xi$ | $M_X/(4g_4)$ | follows |
-| $v$ | electroweak vacuum energy | $2.46\times10^{-1}$ | the Higgs's vacuum value | $G_F$, the Fermi constant | measured |
-| $M_{W}$ | $W$ threshold energy | $8.0\times10^{-2}$ | where electroweak breaking sits | $v=(\sqrt{2}G_F)^{-1/2}$ | measured |
-| $\Lambda_{\mathrm{QCD}}$ | confinement energy | $3\times10^{-4}$ | where $\alpha_s$ reaches order one | $\alpha_s(\Lambda_{\mathrm{QCD}})=1$ | measured |
+| $M_{\mathrm{P}}$ | Planck energy | $0.3921$ | the reference ceiling | — | reference |
+| $M_{\mathrm{VR}}$ | restructuring energy | $8.169\times10^{-15}$ | where $\mathrm{SU}(4)$ breaks | $\alpha_4=\alpha_s$ (the two couplings meet); kaon requires $\gtrsim7.6135\times10^{-15}$ | matched |
+| $M_{X}$ | sextet energy | $7.6135\times10^{-15}$ | where the six leptoquark vectors sit | $4g_4v_C$ (coupling times condensate) | chosen |
+| $v_{C}$ | condensate energy | $2.222\times10^{-15}$ | the vacuum value of $\Xi$ | $M_X/(4g_4)$ | follows |
+| $v$ | electroweak vacuum energy | $8.0383\times10^{-18}$ | the Higgs's vacuum value | $G_F$, the Fermi constant | measured |
+| $M_{W}$ | $W$ threshold energy | $2.6141\times10^{-18}$ | where electroweak breaking sits | $v=(\sqrt{2}G_F)^{-1/2}$ | measured |
+| $\Lambda_{\mathrm{QCD}}$ | confinement energy | $9.8028\times10^{-21}$ | where $\alpha_s$ reaches order one | $\alpha_s(\Lambda_{\mathrm{QCD}})=1$ | measured |
 
 **Two rows are easy to confuse.** $v$ is the Higgs vacuum value and $v_C$ is the condensate; they are different objects and differ by a factor of about three hundred.
 
@@ -45,7 +47,7 @@ Four groups, three intervals and one point. *What the group is* names each one, 
 
 **The rank ledger is $3\to5\to4\to3$ and the dimension ledger is $15\to15\to12\to9$.** The rank rising at the point is not an error: it is the certificate that the weak factors are not inside $\mathrm{SU}(4)$. A subalgebra never outranks its algebra, so a rank-five group cannot be a subgroup of a rank-three one, and the six weak generators must *arrive* rather than *emerge*. That is the corpus's six-for-six swap, and the rank count is the arithmetic that forces it.
 
-**What this note adds.** The corpus states every one of these facts somewhere, but nowhere in one place, and in three places the shorthand "$M_X=M_{\mathrm{VR}}=250$ TeV" obscures that three different scales are in play. This note assembles the ladder, states what happens physically in each interval, fixes the group bookkeeping, verifies the one-loop coefficient against three benchmark theories, and records four corrections — two to its own earlier draft and two to sentences in the corpus.
+**What this note adds.** The corpus states every one of these facts somewhere, but nowhere in one place, and in three places the shorthand "$M_X=M_{\mathrm{VR}}=8.169\times10^{-15}$" obscures that three different scales are in play. This note assembles the ladder, states what happens physically in each interval, fixes the group bookkeeping, verifies the one-loop coefficient against three benchmark theories, and records four corrections — two to its own earlier draft and two to sentences in the corpus.
 
 ## Interval I: Above $M_{\mathrm{VR}}$
 
@@ -91,7 +93,7 @@ Each of its six parameters has a name and a job:
 
 **Why it has no interval.** Rank is monotone downward under breaking. $\mathrm{SU}(4)$ has rank three; the group below has rank four; the point has rank five. A rank-five group cannot be the group of an interval whose neighbours have rank three and four, so whatever raises the rank to five at $M_{\mathrm{VR}}$ must lower it at $M_{\mathrm{VR}}$. The width is zero and no field is needed to say so. The corpus's own mechanism for the width — *the same vacuum that produces it gives the right-handed bosons an energy gap* — fails on the scalar census, and the width survives its failure.
 
-**The six-for-six swap.** Of the fifteen generators of $\mathrm{SU}(4)$, nine survive into the kernel — eight of $\mathrm{SU}(3)_c$ and one of $B-L$ — and six leave as the sextet, which is lifted to $M_X=233$ TeV. Six *arrive* as the weak pair, three for $\mathrm{SU}(2)_L$ and three for $\mathrm{SU}(2)_R$. The bookkeeping is
+**The six-for-six swap.** Of the fifteen generators of $\mathrm{SU}(4)$, nine survive into the kernel — eight of $\mathrm{SU}(3)_c$ and one of $B-L$ — and six leave as the sextet, which is lifted to $M_X=7.6135\times10^{-15}$. Six *arrive* as the weak pair, three for $\mathrm{SU}(2)_L$ and three for $\mathrm{SU}(2)_R$. The bookkeeping is
 
 $$
 \underbrace{15}_{\mathfrak{su}(4)}
@@ -105,7 +107,7 @@ The total number of vector fields therefore **rises** from fifteen to twenty-one
 
 **The Goldstone count, and its gap.** Nine generators are broken at the point: six from $\mathrm{SU}(4)\to\mathrm{U}(3)$, two from $\mathrm{SU}(2)_R\to\mathrm{U}(1)$, one from the abelian mixing that leaves hypercharge. Nine Goldstones are therefore eaten. The corpus's scalar content supplies six, from the six real directions of $\Xi$ that the sextet eats. The remaining three require a field the corpus postulates — a right-handed doublet, transforming as $(\mathbf4,\mathbf1,\mathbf2)$, supplies them. The census is $16=6+10$ for the matrix alone and $20=9+11$ once that doublet is added. The doublet carries an $\mathrm{SU}(2)_R$ index, which does not exist above $M_{\mathrm{VR}}$, so it is stage content and changes no running: $b_0$ stays $34/3$.
 
-**The energies produced.** $M_X=4g_4v_C$ with $v_C=68.2$ TeV and $g_4=0.854$, hence $233$ TeV. The relation is not $M_X=v_C$: the factor $4g_4=3.41$ is the coupling's, and it is the factor the corpus's shorthand drops.
+**The energies produced.** $M_X=4g_4v_C$ with $v_C=2.2285\times10^{-15}$ and $g_4=0.854$, hence $7.6135\times10^{-15}$. The relation is not $M_X=v_C$: the factor $4g_4=3.41$ is the coupling's, and it is the factor the corpus's shorthand drops.
 
 ## Interval II: $M_{\mathrm{VR}}>Q>M_{W}$
 
@@ -113,23 +115,23 @@ The total number of vector fields therefore **rises** from fifteen to twenty-one
 
 **What is gapless.** Twelve vectors: eight gluons, three weak, one hypercharge. The $B-L$ boson is no longer a separate direction — it has mixed with the third right-handed generator to become hypercharge, $Y=\tfrac12(B-L)+T_{3R}$, which is the abelian mixing that ate the ninth Goldstone.
 
-**What is gapped.** Nine vectors. Six are the sextet at $M_X=233$ TeV, which is *below* $M_{\mathrm{VR}}$ and therefore lies inside this interval, not above it. Three are the right-handed $W_R^\pm$ and $Z_R$ at the restructuring scale. Their being gapped is what makes the interval's group twelve-dimensional rather than fifteen.
+**What is gapped.** Nine vectors. Six are the sextet at $M_X=7.6135\times10^{-15}$, which is *below* $M_{\mathrm{VR}}$ and therefore lies inside this interval, not above it. Three are the right-handed $W_R^\pm$ and $Z_R$ at the restructuring scale. Their being gapped is what makes the interval's group twelve-dimensional rather than fifteen.
 
 **The couplings.** $\alpha_s(M_{\mathrm{VR}})=0.058$, running down to $\alpha_s(M_Z)=0.1179$ at the $Z$ pole. The strong coupling is the one that grows, and by the bottom of the interval it is the largest coupling in the theory. $\alpha_4$ no longer exists as a separate object: below the restructuring the primordial coupling has been distributed into the three factors.
 
 **The fermions.** Chiral, and this is the interval where chirality has content: left-handed doublets under $\mathrm{SU}(2)_L$, right-handed singlets. Above the point the eight Weyl fields per generation were in $(\mathbf4,\mathbf2,\mathbf1)\oplus(\bar{\mathbf4},\mathbf1,\mathbf2)$ and the group acted on all of them symmetrically; below it the two chiralities carry different quantum numbers.
 
-**What the interval does not contain.** No leptoquark exchange below $233$ TeV, so the $K_L\to\mu e$ process that bounds the sextet is a bound on an energy inside this interval and not on the interval's upper end. That distinction is the one the corpus loses when it writes $M_X=M_{\mathrm{VR}}$.
+**What the interval does not contain.** No leptoquark exchange below $7.6135\times10^{-15}$, so the $K_L\to\mu e$ process that bounds the sextet is a bound on an energy inside this interval and not on the interval's upper end. That distinction is the one the corpus loses when it writes $M_X=M_{\mathrm{VR}}$.
 
 ## Interval III: $M_{W}>Q$
 
-**The event.** The electroweak vacuum value $v=246$ GeV breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y\to\mathrm{U}(1)_{\mathrm{em}}$. Three Goldstones are eaten and become the longitudinal modes of $W^\pm$ and $Z$.
+**The event.** The electroweak vacuum value $v=8.0383\times10^{-18}$ breaks $\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y\to\mathrm{U}(1)_{\mathrm{em}}$. Three Goldstones are eaten and become the longitudinal modes of $W^\pm$ and $Z$.
 
 **The group.** $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{\mathrm{em}}$, dimension $8+1=9$, rank $2+1=3$. The rank falls by one because a rank-two factor has become a rank-one factor.
 
 **What is gapless.** Nine: eight gluons and the photon. Everything else is gapped — the twelve gapped vectors are the sextet, the right-handed triplet, and $W^\pm$, $Z$.
 
-**Confinement.** The strong coupling reaches order one at $\Lambda_{\mathrm{QCD}}\approx300$ MeV and colour confines. The corpus's confinement articles make a narrower and more careful claim: the *primordial* phase never confines, because the coupling that would have to reach order one there, $\alpha_4$, would do so only at about $17$ GeV, four decades below the restructuring and in a theory where $\mathrm{SU}(4)$ is not a symmetry at all. Both conditions fail — the scale is outside the phase, and the phase does not exist there.
+**Confinement.** The strong coupling reaches order one at $\Lambda_{\mathrm{QCD}}\approx9.8028\times10^{-21}$ and colour confines. The corpus's confinement articles make a narrower and more careful claim: the *primordial* phase never confines, because the coupling that would have to reach order one there, $\alpha_4$, would do so only at about $5.5549\times10^{-19}$, four decades below the restructuring and in a theory where $\mathrm{SU}(4)$ is not a symmetry at all. Both conditions fail — the scale is outside the phase, and the phase does not exist there.
 
 **What is not there.** No $B-L$, no right-handed charged current, no leptoquark. The interval is the Standard Model and the model adds nothing to it.
 
@@ -173,12 +175,12 @@ The trap is the scalar term. $\Xi$ is sixteen real components, but they are **on
 **2. Three numbers for one bound, now resolved by naming the coefficient.** The kaon null result gives
 
 $$
-M_X>\frac{\Lambda\,g_4}{\sqrt2}\,C=271\,C\ \mathrm{TeV},
+M_X>\frac{\Lambda\,g_4}{\sqrt2}\,C=8.8552\times10^{-15}\,C,
 $$
 
-with $\Lambda=449$ TeV the kaon matrix element and $C$ the generation mixing. Unit mixing is $271$ TeV; the corpus's adopted $233$ TeV is $C=0.86$, and the round $250$ TeV is $C=0.92$. These were being read as three different floors and are one formula. This note originally recorded the $233$ as "fourteen per cent below its own bound", which was the error of comparing a $C=0.86$ number against a $C=1$ bound. The articles now print $C$ explicitly.
+with $\Lambda=1.4672\times10^{-14}$ the kaon matrix element and $C$ the generation mixing. Unit mixing is $8.8552\times10^{-15}$; the corpus's adopted $7.6135\times10^{-15}$ is $C=0.86$, and the round $8.169\times10^{-15}$ is $C=0.92$. These were being read as three different floors and are one formula. This note originally recorded the $233$ as "fourteen per cent below its own bound", which was the error of comparing a $C=0.86$ number against a $C=1$ bound. The articles now print $C$ explicitly.
 
-**3. The Goldstone census, closed by a stage field.** Nine generators are eaten at the point and the matrix supplies six. The missing three are Goldstones of the $\mathrm{SU}(2)_R$ that arrives there, and a $(\mathbf4,\mathbf1,\mathbf2)$ doublet supplies them. The doublet carries a weak index, which does not exist above $M_{\mathrm{VR}}$, so it is stage content and **does not enter $b_0$**: the running stays $34/3$ and the pole stays at $17$ GeV. This note's earlier claim that adding the doublet moved $b_0$ to $11$ (then $10$) was wrong on both counts — it double-counted a stage field into the ultraviolet running. The census is $20=9+11$, and the corpus now states why that number costs no coupling.
+**3. The Goldstone census, closed by a stage field.** Nine generators are eaten at the point and the matrix supplies six. The missing three are Goldstones of the $\mathrm{SU}(2)_R$ that arrives there, and a $(\mathbf4,\mathbf1,\mathbf2)$ doublet supplies them. The doublet carries a weak index, which does not exist above $M_{\mathrm{VR}}$, so it is stage content and **does not enter $b_0$**: the running stays $34/3$ and the pole stays at $5.5549\times10^{-19}$. This note's earlier claim that adding the doublet moved $b_0$ to $11$ (then $10$) was wrong on both counts — it double-counted a stage field into the ultraviolet running. The census is $20=9+11$, and the corpus now states why that number costs no coupling.
 
 **4. The dynamics, partly closed by a theorem.** Nothing derives why the condensate forms, why it carries a weak index, or why that index splits into two chiral factors. But one thing is now ruled out rather than merely unstated: the screening $\mathrm{SU}(4)$ coupling is never strong inside its own phase, so the transition cannot be a strong-coupling chiral condensate. It is potential-driven or ultraviolet-driven, and the trigger is postulated. That is a theorem from $b_0>0$, not a gap.
 
@@ -186,9 +188,9 @@ with $\Lambda=449$ TeV the kaon matrix element and $C$ the generation mixing. Un
 
 Three uses, and each is a question the corpus can now answer in one line.
 
-**Which force is operative at a given temperature.** Above $250$ TeV the primordial force; between $250$ TeV and $80$ GeV the strong force and the electroweak force with $\mathrm{SU}(2)_L$ restored; below $80$ GeV the strong force and electromagnetism. At $1$ TeV the universe is a factor $250$ below the restructuring and the primordial force has long since broken.
+**Which force is operative at a given temperature.** Above $8.169\times10^{-15}$ the primordial force; between $8.169\times10^{-15}$ and $2.6141\times10^{-18}$ the strong force and the electroweak force with $\mathrm{SU}(2)_L$ restored; below $2.6141\times10^{-18}$ the strong force and electromagnetism. At $3.2676\times10^{-17}$ the universe is a factor $250$ below the restructuring and the primordial force has long since broken.
 
-**Whether a given field is gapped.** A field is gapped if its energy lies below the interval's top and above its bottom. The sextet at $233$ TeV is gapped in interval II; the $W_R$ triplet at $250$ TeV is gapped at the boundary; and in interval I nothing is gapped at all.
+**Whether a given field is gapped.** A field is gapped if its energy lies below the interval's top and above its bottom. The sextet at $7.6135\times10^{-15}$ is gapped in interval II; the $W_R$ triplet at $8.169\times10^{-15}$ is gapped at the boundary; and in interval I nothing is gapped at all.
 
 **Whether a computed number can be trusted.** Every number in the ladder descends from $\alpha_4=0.058$. That number is imported, not derived, so the ladder is arithmetic on an import. The imports are honest because the corpus says so, and the coefficient behind them, $b_0=34/3$, is correct per field.
 

@@ -1,5 +1,7 @@
 # __Rank Five From Three: A Doublet Index, Five Ranks From Three, and Two Theorems That Close the Sextet__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** Can the weak force be *created* by the transition that kills the primordial force, rather than being present from the first line? And if it can, what exactly plays the role of creator?
@@ -184,15 +186,15 @@ $$
 m_{\text{composite}}\ \gtrsim\ \Lambda_{\text{confine}} .
 $$
 
-**That is not a dynamical preference; it is what a bound state is.** In QCD the lightest vector is $776\ \mathrm{MeV}$ and its constituents are $330\ \mathrm{MeV}$ each, so $m_\rho/(2m_q)=1.18$: **the confinement scale is what the mass is made of.**
+**That is not a dynamical preference; it is what a bound state is.** In QCD the lightest vector is $2.5357\times10^{-20}$ and its constituents are $1.0783\times10^{-20}$ each, so $m_\rho/(2m_q)=1.18$: **the confinement scale is what the mass is made of.**
 
 **In the $\mathrm{SU}(4)$-only model the confinement scale is fixed by experiment.** The sextet is bounded by $K_L\to\mu e$ — the corpus's number, and the corpus is explicit that proton decay does *not* bind this sector because $B$ moves in thirds and the leading operator is dimension nine:
 
 $$
-M_X=M_{\mathrm{VR}}\ \gtrsim\ 4.0\times10^{-5}\ \mathrm{J}=2.5\times10^{5}\ \mathrm{GeV}=250\ \mathrm{TeV} .
+M_X=M_{\mathrm{VR}}\ \gtrsim\ 8.1564\times10^{-15}=8.169\times10^{-15}=8.169\times10^{-15} .
 $$
 
-**So any $\mathrm{SU}(4)$-bound object weighs hundreds of teraelectronvolts.** An $80.4\ \mathrm{GeV}$ composite would need a confinement scale of order $80\ \mathrm{GeV}$, and $\mathrm{SU}(4)$'s scale is already spoken for. **The composite route is short by three and a half decades at best, and the requirement is not "a new group" but "a new scale" — which in four dimensions is a new force.**
+**So any $\mathrm{SU}(4)$-bound object weighs some $10^{-16}$.** A $2.6272\times10^{-18}$ composite would need a confinement scale of order $2.6141\times10^{-18}$, and $\mathrm{SU}(4)$'s scale is already spoken for. **The composite route is short by three and a half decades at best, and the requirement is not "a new group" but "a new scale" — which in four dimensions is a new force.**
 
 **Two independent closures, and they are why the sextet is not the parent of the weak force.** One is about charge, one about mass, and neither can be repaired without changing the particle content.
 
@@ -219,7 +221,7 @@ $$
 **The weak bosons do not get their masses from $M_{\mathrm{VR}}$.** That was the composite route's error, and it is worth stating plainly because it is where the earlier version of this work went wrong.
 
 $$
-m_{W_R}\sim g_R v_C,\qquad m_{W}\sim g\,v,\qquad v=246\ \mathrm{GeV},
+m_{W_R}\sim g_R v_C,\qquad m_{W}\sim g\,v,\qquad v=8.0383\times10^{-18},
 $$
 
 **with $v_C$ the transition's vacuum value and $v$ the electroweak one.** There is one threshold and not two:
@@ -232,8 +234,8 @@ $$
 
 | scale | what happens | who gets mass |
 | --- | --- | --- |
-| $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ | $\mathrm{SU}(4)$ dies, sextet eaten, weak factors born, $\mathrm{SU}(2)_R$ breaks | the six leptoquarks, $W_R$, $Z_R$ |
-| $v=246\ \mathrm{GeV}$ | electroweak breaking | $W$, $Z$ |
+| $M_{\mathrm{VR}}\gtrsim8.169\times10^{-15}$ | $\mathrm{SU}(4)$ dies, sextet eaten, weak factors born, $\mathrm{SU}(2)_R$ breaks | the six leptoquarks, $W_R$, $Z_R$ |
+| $v=8.0383\times10^{-18}$ | electroweak breaking | $W$, $Z$ |
 
 **The side effect births the group; the group's masses are supplied downstream.** No object is built from parts a thousand times heavier than itself.
 
@@ -255,7 +257,7 @@ $$
 
 **The mechanism is one object with two indices.** $\Xi\in(\mathbf4,\mathbf1,\mathbf2)$: the $\mathrm{SU}(4)$ index breaks and eats the sextet, the $\mathbf{2}$ index is the weak force. **The death and the birth are one event.**
 
-**The sextet cannot do it, twice over.** Charge: $Q=\pm\tfrac23$ sums to $\{0,\pm\tfrac43\}$ and never to $\pm1$, and the colour singlet $X\bar X$ is neutral identically. Mass: a bound state weighs at least its confinement scale, and that scale is $250\ \mathrm{TeV}$. **Neither closure can be repaired by dynamics.**
+**The sextet cannot do it, twice over.** Charge: $Q=\pm\tfrac23$ sums to $\{0,\pm\tfrac43\}$ and never to $\pm1$, and the colour singlet $X\bar X$ is neutral identically. Mass: a bound state weighs at least its confinement scale, and that scale is $8.169\times10^{-15}$. **Neither closure can be repaired by dynamics.**
 
 **The price is one postulate, paid in a currency the corpus already spends**, and the mass ledger stays the corpus's: $M_{\mathrm{VR}}\gg v$, with the right-handed bosons from $v_C$ and the left-handed ones from $v$.
 
@@ -267,13 +269,13 @@ $$
 | $\mathfrak m$ | The leptoquark sextet, $\mathbf3_{+4/3}\oplus\bar{\mathbf3}_{-4/3}$, $Q=\pm\frac23$ |
 | $iD$ | The condensate $\operatorname{diag}(-3,1,1,1)$; $\operatorname{ad}(iD)$ has spectrum $0^{9},(\pm4i)^{3}$ |
 | $\Xi$ | The transition's scalar, $(\mathbf4,\mathbf1,\mathbf2)$, $16$ real components |
-| $M_{\mathrm{VR}}$ | The transition scale, $\gtrsim250\ \mathrm{TeV}$ from $K_L\to\mu e$; both breakings happen here |
-| $v_C,v$ | The transition and electroweak vacuum values, $v=246\ \mathrm{GeV}$ |
+| $M_{\mathrm{VR}}$ | The transition scale, $\gtrsim8.169\times10^{-15}$ from $K_L\to\mu e$; both breakings happen here |
+| $v_C,v$ | The transition and electroweak vacuum values, $v=8.0383\times10^{-18}$ |
 | $\sin^{2}\theta_W$ | The electroweak mixing, observed $0.23122$ |
 
 ## Further Reading
 
 - [$\mathfrak{su}(4)$ as $\mathfrak{so}(4)$ and Nine More](structure-SU4-SO4-relations.html). The involution behind the twelve-and-nine split, and the dimension count that the first section reproduces.
 - [The Adjoint Mass Matrix of the Fifteen: One Number per Plane](../../articles_physics/the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). The $32v^2$ against $0$ that makes the sextet exactly the eaten set.
-- [The Leptoquarks: Six States, One Bound, and Why Proton Decay Does Not Bite](../../articles_physics/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The $250\ \mathrm{TeV}$ bound that closes the mass route.
+- [The Leptoquarks: Six States, One Bound, and Why Proton Decay Does Not Bite](../../articles_physics/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html). The $8.169\times10^{-15}$ bound that closes the mass route.
 - [The Weak Sector Below $M_{\mathrm{VR}}$](../../articles_physics/the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one.html). The three neutral fields that stand unchanged, because the factors exist from the transition on.

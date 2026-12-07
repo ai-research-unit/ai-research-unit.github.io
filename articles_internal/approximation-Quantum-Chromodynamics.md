@@ -1,5 +1,7 @@
 # The Approximations of Quantum Chromodynamics
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
 Model*, *The Approximations of the Primordial Phase* and *The Approximations of Quantum Electrodynamics*.
 
@@ -57,7 +59,7 @@ first neglected term. All six corners below are written at endpoint zero.
 The classical corner is the vanishing of the action in units of the quantum, and it is written as a ratio:
 
 $$
-\varepsilon_{\mathrm{cls}}\equiv\frac{h/(2\pi)}{S}=\frac{1}{\theta}\to0 .
+\varepsilon_{\mathrm{cls}}\equiv\frac{1}{2\pi S}=\frac{1}{\theta}\to0 .
 $$
 
 The short-wavelength corner is a second ratio and takes a second subscript:
@@ -147,7 +149,7 @@ and neither is the $N_c\to\infty$ limit, which keeps every row and appears as co
 | 2 | $v$, or $p^2/m_Q^2$ | the quark is slow | pairs, the small component, the magnetic exchange | $v^2\approx0.25$ (charm), $0.1$ (bottom) |
 | 3 | $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)$ | the wavelength is short | interference, the longitudinal exchange | $\alpha_s\ln(1/x)$, order one at $x=10^{-2}$ |
 | 4 | $1/N$ | the rank is large | non-planar diagrams, meson widths, OZI violations | $1/N=0.333$ |
-| 5 | $p/\Lambda$, equivalently $1/\alpha_s$ | the coupling is large | the expansion itself and not a term of it | $\alpha_s(M_Z)=0.1179$; $\Lambda_3=2.53\times10^{-28}$ kg |
+| 5 | $p/\Lambda$, equivalently $1/\alpha_s$ | the coupling is large | the expansion itself and not a term of it | $\alpha_s(M_Z)=0.1179$; $\Lambda_3=4.6375\times10^{-21}$ |
 
 **Five and not six, and the fifth is two.** Coordinates 5 and the Standard Model's seventh are one, by dimensional
 transmutation: $b_0=11-\tfrac23N_f$ converts the dimensionless coupling into a scale, so a process far below
@@ -186,7 +188,7 @@ Twenty articles stand in the category, and they are not to be rewritten. Three a
 | the density | *The Density and the Action of QCD* | the four pieces, the theta normalisation, the boundary at the fixing and the ghost |
 | the beta function | *The One-Loop Coefficient of QCD: The Gluon Self-Energy, the Ghost and the Sign* | $b_0=\tfrac{11}{3}C_A-\tfrac43T_RN_f=11-\tfrac23N_f$, and why the sign is asymptotic freedom |
 | the running | *What the Coefficient Is For in QCD* | $\alpha_s(M_Z)=0.1179$, the thresholds, the content meter |
-| the transmutation | *Asymptotic Freedom and the Running of the Strong Coupling* | $\Lambda_5=87$ MeV, $\Lambda_3=2.53\times10^{-28}$ kg, the trade of a coupling for a scale |
+| the transmutation | *Asymptotic Freedom and the Running of the Strong Coupling* | $\Lambda_5=2.8428\times10^{-21}$, $\Lambda_3=4.6375\times10^{-21}$, the trade of a coupling for a scale |
 | the corner | *(archived) The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses* | the corner's Lagrangian verbatim, the empty deleted set, the three controlled exceptions |
 | the counting | *(archived) Large $N_c$ in QCD: The Worked Counting* | the $N_c^{V_3+2V_4-E}$ power, mesons at $1/\sqrt{N_c}$, the $\eta'$, the baryon at $N_c$ |
 | the cases | *The Particular Cases of QCD: Pure Yang–Mills, the Chiral Limit and Heavy Quarks* | the nine-entry ledger, mapped onto the six corners in §1, and the statement that large $N_c$ is an approximation and not one of them |
@@ -230,8 +232,8 @@ $Z$ is a knob and the quark's mass is not.
 | Origin of the Model | *The Corner Whose Expansion Parameter Is Another Corner's: $v$ Against $\alpha_s$* | `the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s` | for a Coulombic bound state $v\sim\alpha_s(m_Qv)$, so on the only content where the velocity corner is available its two coordinates are one: QED's $(Z\alpha)^2$ and $\alpha/\pi$ are independent because $Z$ is a knob, and QCD's are not because the knob is the coupling itself |
 | The Density and the Action from the Force | *Colour–Coulomb: $C_F=\tfrac43$ and the Potential That Sets the Tower* | `colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower` | every coefficient of the non-relativistic tower is the abelian one multiplied by $C_F=\tfrac43$, so the corner's whole content is one number: the strong charge of a triplet is four thirds of a unit colour charge, not one |
 | Fields, Representations and Admissible Terms | *Four Coefficients and One Casimir: The NRQCD Table for a Coloured Carrier* | `four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier` | the four matched coefficients keep their QED values and acquire colour factors, so the corner buys its precision at the price of a Casimir per coefficient rather than a charge per coefficient |
-| Neighbouring Objects, Deformations and Branches Not Taken | *Why the Top Quark Has No Velocity Limit: A Lifetime Against a Binding Energy* | `why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy` | $\Gamma_t=1.4$ GeV against a level spacing of order $\Lambda$, so the top decays before it can be bound and the coordinate has no content to act on: the corner is available on two of the six flavours and refused on the third heavy one |
-| The Applications | *The Hyperfine Splitting as a Corner-Only Number: $113$ MeV and the Scaling That Fails* | `the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails` | $M(J/\psi)-M(\eta_c)=113$ MeV against $M(\Upsilon)-M(\eta_b)\approx60$ MeV, a ratio of $1.9$ where a $1/m^2$ law predicts $(m_b/m_c)^2=10.8$: the corner supplies the operator and cannot supply the wavefunction at the origin, which is the sharpest statement of where it stops |
+| Neighbouring Objects, Deformations and Branches Not Taken | *Why the Top Quark Has No Velocity Limit: A Lifetime Against a Binding Energy* | `why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy` | $\Gamma_t=4.5746\times10^{-20}$ against a level spacing of order $\Lambda$, so the top decays before it can be bound and the coordinate has no content to act on: the corner is available on two of the six flavours and refused on the third heavy one |
+| The Applications | *The Hyperfine Splitting as a Corner-Only Number: $3.6924\times10^{-21}$ and the Scaling That Fails* | `the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails` | $M(J/\psi)-M(\eta_c)=3.6924\times10^{-21}$ against $M(\Upsilon)-M(\eta_b)\approx1.9606\times10^{-21}$, a ratio of $1.9$ where a $1/m^2$ law predicts $(m_b/m_c)^2=10.8$: the corner supplies the operator and cannot supply the wavefunction at the origin, which is the sharpest statement of where it stops |
 | The Field Equation | *The Octet Is Repulsive: $+\tfrac16$ Against $-\tfrac43$* | `the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds` | the same corner that binds the singlet at $-\tfrac43\alpha_s/r$ repels the octet at $+\tfrac16\alpha_s/r$, and no abelian theory can produce a sign flip from the same exchange because a $\mathrm{U}(1)$ charge has no second channel |
 
 **What this corner no longer needs.** The Foldy–Wouthuysen reduction and the Pauli equation are written for the
@@ -392,12 +394,12 @@ is never one of the parameters, and $N_c=3$ is a fact about the group and not on
 value to a coefficient and deletes a row; $1/N\to0$ keeps every row. The sentence should be corrected when the
 archive is next opened, and it is not corrected here because the archive is not in this note's remit.
 
-**$\Lambda$: 300 MeV or 142 MeV?** The Standard Model's note writes that $\alpha_s$ reaches order one at
-$\Lambda_{\mathrm{QCD}}\approx300$ MeV. The corpus's running article writes $\Lambda_5=87$ MeV and
-$\Lambda_3=2.53\times10^{-28}$ kg, which is $142$ MeV, and its hadron-structure article insists that
+**$\Lambda$: $9.8028\times10^{-21}$ or $4.64\times10^{-21}$?** The Standard Model's note writes that $\alpha_s$ reaches order one at
+$\Lambda_{\mathrm{QCD}}\approx9.8028\times10^{-21}$. The corpus's running article writes $\Lambda_5=2.8428\times10^{-21}$ and
+$\Lambda_3=4.6375\times10^{-21}$, which is $4.64\times10^{-21}$, and its hadron-structure article insists that
 $\Lambda$ is never quoted without its subscript and that three values of one symbol differ by the order at
-which each is defined. The $300$ MeV is a round figure at the wrong flavour number; the number this note uses
-is $\Lambda_3=2.53\times10^{-28}$ kg, and the subscript is not decoration.
+which each is defined. The $9.8028\times10^{-21}$ is a round figure at the wrong flavour number; the number this note uses
+is $\Lambda_3=4.6375\times10^{-21}$, and the subscript is not decoration.
 
 **The strong-coupling corner: case or corner?** The case article lists it among the nine with the fifth column's
 error "qualitative", and the archived large-coupling article calls it a corner and says so: calling it a corner is,
@@ -426,7 +428,7 @@ It does not claim the thirty-four are written. They are a plan, one claim each.
 A **coordinate** is one of five expansion ratios, each a process quantity over a theory quantity. A **corner** is a
 region of the five-dimensional lattice. A **case** assigns a value to a coefficient and deletes the row it owns when
 the value is zero. $\mathcal L_{\mathrm{QCD}}$ is the fixed density. $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$ are the
-Casimirs of the adjoint, the triplet and the normalisation. $\Lambda_3=2.53\times10^{-28}$ kg is the three-flavour
+Casimirs of the adjoint, the triplet and the normalisation. $\Lambda_3=4.6375\times10^{-21}$ is the three-flavour
 scale, always with its subscript. $1/N=0.333$ is a counting and not an error bar. The **other axis** is the strong
 projection, the decoupling at the order of the display, and the transcription into the algebra.
 

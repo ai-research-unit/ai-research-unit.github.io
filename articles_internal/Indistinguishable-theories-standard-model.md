@@ -1,5 +1,7 @@
 # __Indistinguishable Theories and the Standard Model__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **What this file is.** A working note, not a site article. It fixes what "indistinguishable from the Standard Model" can mean, lists the theories that earn the word, and records for each one what it adds, what it predicts and what currently bounds it. The list is short in the strict sense and long in the loose one, and the whole point of the note is to keep the two apart.
@@ -85,15 +87,15 @@ because the $\mathbb{Z}_6$ acts trivially on every field of one generation. The 
 
 **The class.** Theories whose new states are heavy, and whose effects at accessible energy are powers of $E/\Lambda$. The decoupling theorem of Appelquist and Carazzone makes this quantitative: a heavy field of mass $\Lambda$ leaves corrections of order $(E/\Lambda)^n$ in the light sector, fixed by the dimension of its lowest operator.
 
-**The numbers.** With $E=M_Z=91.19$ GeV,
+**The numbers.** With $E=M_Z=2.9797\times10^{-18}$,
 
 | $\Lambda$ | $d=6$ | $d=8$ | $d=10$ |
 |---|---|---|---|
-| $1$ TeV | $8.3\times10^{-3}$ | $7\times10^{-5}$ | $6\times10^{-7}$ |
-| $10$ TeV | $8.3\times10^{-5}$ | $7\times10^{-9}$ | $6\times10^{-13}$ |
-| $100$ TeV | $8.3\times10^{-7}$ | $7\times10^{-13}$ | $6\times10^{-19}$ |
+| $3.2676\times10^{-17}$ | $8.3\times10^{-3}$ | $7\times10^{-5}$ | $6\times10^{-7}$ |
+| $3.2676\times10^{-16}$ | $8.3\times10^{-5}$ | $7\times10^{-9}$ | $6\times10^{-13}$ |
+| $3.2676\times10^{-15}$ | $8.3\times10^{-7}$ | $7\times10^{-13}$ | $6\times10^{-19}$ |
 
-**Why the table is the whole argument.** "Indistinguishable" at $d=6$ and $\Lambda=100$ TeV means a correction of order $10^{-6}$ to an amplitude. The measurement precision of the electroweak sector is of order $10^{-3}$, so the statement is true today. At $\Lambda=10$ TeV the same correction is $10^{-4}$, which is at the edge of the precision programme, so the statement is true today and is expected to expire.
+**Why the table is the whole argument.** "Indistinguishable" at $d=6$ and $\Lambda=3.2676\times10^{-15}$ means a correction of order $10^{-6}$ to an amplitude. The measurement precision of the electroweak sector is of order $10^{-3}$, so the statement is true today. At $\Lambda=3.2676\times10^{-16}$ the same correction is $10^{-4}$, which is at the edge of the precision programme, so the statement is true today and is expected to expire.
 
 **The $d=5$ exception, and it is the one that matters.** Every dimension-five operator in the Standard Model field content is the Weinberg operator $LHLH/\Lambda$, which gives neutrino mass. It is the **only irrelevant operator known to be non-zero**, and its coefficient is fixed by the measured neutrino masses, not by a unification scale. That single fact is why the Standard Model is called an effective theory and not a theory.
 
@@ -107,13 +109,13 @@ because the $\mathbb{Z}_6$ acts trivially on every field of one generation. The 
 
 **Content.** The Poincaré algebra is extended by fermionic generators, and every Standard Model field gets a partner of spin differing by $\tfrac12$.
 
-**What it adds.** A cancellation of the quadratic divergence of the Higgs mass, a dark-matter candidate in $R$-parity conserving models, and a unification of the three couplings at about $10^{16}$ GeV.
+**What it adds.** A cancellation of the quadratic divergence of the Higgs mass, a dark-matter candidate in $R$-parity conserving models, and a unification of the three couplings at about $3.2676\times10^{-4}$.
 
-**What it predicts.** Fermionic partners and sfermions at a scale tied to naturalness, a light Higgs near $2.23\times10^{-25}\ \mathrm{kg}$ in the minimal version, and, in the constrained models, a specific pattern of mass hierarchies.
+**What it predicts.** Fermionic partners and sfermions at a scale tied to naturalness, a light Higgs near $4.0876\times10^{-18}$ in the minimal version, and, in the constrained models, a specific pattern of mass hierarchies.
 
 **Smallest operator.** $d=6$ and above: four-fermion contact terms, dipole moments, oblique corrections. No $d=5$ operator with $R$-parity, because lepton number is conserved.
 
-**Bound.** Gluinos above about $4.1\times10^{-24}$ kg and stops above about $2.317\times10^{-24}$ kg in simplified models. Naturalness prefers them below $1.783\times10^{-24}$ kg. The two statements do not meet.
+**Bound.** Gluinos above about $7.5153\times10^{-17}$ and stops above about $4.2471\times10^{-17}$ in simplified models. Naturalness prefers them below $3.2682\times10^{-17}$. The two statements do not meet.
 
 **Status.** Class 2 with a tension. The minimal version is under pressure; the split versions are safely class 2 and predict nothing accessible.
 
@@ -169,7 +171,7 @@ because the $\mathbb{Z}_6$ acts trivially on every field of one generation. The 
 
 **Smallest operator.** $d=6$: the $\mathcal{O}_{H}$ and $\mathcal{O}_{W}$ operators that shift the Higgs couplings and the oblique parameters.
 
-**Bound.** $f$ above roughly $1$ TeV from Higgs coupling measurements.
+**Bound.** $f$ above roughly $3.2676\times10^{-17}$ from Higgs coupling measurements.
 
 **Status.** Class 2. Technicolour is **excluded** in its simplest form by the measured Higgs and by $S$.
 
@@ -183,7 +185,7 @@ because the $\mathbb{Z}_6$ acts trivially on every field of one generation. The 
 
 **Smallest operator.** $d=6$ for kinetic mixing, $d=5$ for the axion coupling to $G\tilde G$.
 
-**Bound.** $\varepsilon$ below about $10^{-3}$ across the MeV-to-GeV range, and $f_a$ in a window from about $10^{9}$ to $10^{12}$ GeV. The axion window is open.
+**Bound.** $\varepsilon$ below about $10^{-3}$ across the $10^{-23}$-to-$10^{-20}$ range, and $f_a$ in a window from about $3.2676\times10^{-11}$ to $3.2676\times10^{-8}$. The axion window is open.
 
 **Status.** Class 2, and the only entry on this list whose parameter space is being actively swept rather than bounded.
 
@@ -211,7 +213,7 @@ because the $\mathbb{Z}_6$ acts trivially on every field of one generation. The 
 
 **Smallest operator.** $d=6$, through mixing with the Standard Model fermions.
 
-**Bound.** Vector-like quarks above about $1.783\times10^{-24}$ kg and $Z'$ above about $7.131\times10^{-24}$ kg in the dilepton channel, model-dependent.
+**Bound.** Vector-like quarks above about $3.2682\times10^{-17}$ and $Z'$ above about $1.3071\times10^{-16}$ in the dilepton channel, model-dependent.
 
 **Status.** Class 2.
 
@@ -221,8 +223,8 @@ because the $\mathbb{Z}_6$ acts trivially on every field of one generation. The 
 
 | Candidate | The claim of the time | The prediction | The verdict |
 |---|---|---|---|
-| Minimal $SU(5)$ | one coupling, no accessible signal | $p\to e^+\pi^0$ at about $10^{31}$ yr | excluded by Super-Kamiokande |
-| Minimal spectral-action Standard Model | the whole model from a spectral triple, no new particles | $m_H\simeq3.031\times10^{-25}$ kg | excluded by the $2.228\times10^{-25}$ kg Higgs |
+| Minimal $SU(5)$ | one coupling, no accessible signal | $p\to e^+\pi^0$ at about $2.3344\times10^{81}$ | excluded by Super-Kamiokande |
+| Minimal spectral-action Standard Model | the whole model from a spectral triple, no new particles | $m_H\simeq5.5558\times10^{-18}$ | excluded by the $4.0839\times10^{-18}$ Higgs |
 | Technicolour | no elementary scalar, nothing to find | no light Higgs, large $S$ | excluded by the Higgs and the $S$ bound |
 | Minimal $SO(10)$ with one Higgs | the $\mathbf{16}$ fixes everything | wrong mass relations, no connection coupling unification | excluded |
 
@@ -269,7 +271,7 @@ because the $\mathbb{Z}_6$ acts trivially on every field of one generation. The 
 
 - Class 0: rewritten, indistinguishable at every energy.
 - Class 1: same amplitudes, different global structure; separated by line operators and monopoles, never by a Feynman diagram.
-- Class 2: below a stated reach; corrections of order $(E/\Lambda)^{d-4}$, with $8.3\times10^{-5}$ for $d=6$ at $\Lambda=10$ TeV.
+- Class 2: below a stated reach; corrections of order $(E/\Lambda)^{d-4}$, with $8.3\times10^{-5}$ for $d=6$ at $\Lambda=3.2676\times10^{-16}$.
 - Class 3: no computable prediction; unfalsifiable, and not the same thing as class 2.
 
 **The single non-zero irrelevant operator.** The Weinberg operator, $d=5$, fixed by the measured neutrino masses. It is the reason the Standard Model is an effective theory.
@@ -312,7 +314,7 @@ because the $\mathbb{Z}_6$ acts trivially on every field of one generation. The 
 - D. Tong, "Line operators in the Standard Model", arXiv:1707.00541, for what the quotient changes and what it does not.
 - H. Georgi and S. L. Glashow, "Unity of all elementary-particle forces", *Physical Review Letters* **32** (1974) 438.
 - J. C. Pati and A. Salam, "Lepton number as the fourth colour", *Physical Review D* **10** (1974) 275.
-- A. H. Chamseddine and A. Connes, "Why the Standard Model", arXiv:0706.3688, for the $3.031\times10^{-25}$ kg Higgs prediction and its status.
+- A. H. Chamseddine and A. Connes, "Why the Standard Model", arXiv:0706.3688, for the $5.5558\times10^{-18}$ Higgs prediction and its status.
 - A. H. Chamseddine, A. Connes and W. van Suijlekom, "Grand unification in the spectral Pati–Salam model", *JHEP* **11** (2015) 011, for the repair.
 
 **The traps.** Do not quote "indistinguishable" without a scale, and do not quote a bound without a date. Do not treat the quotient $\mathbb{Z}_6$ as a dynamical statement. And do not read the absence of a signal as evidence for a model: every entry in §6 had the same absence.

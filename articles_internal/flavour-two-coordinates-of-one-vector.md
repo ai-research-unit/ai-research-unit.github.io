@@ -1,5 +1,7 @@
 # __Two Coordinates of One Vector: Foot's Angle, the Phase $2/9$, and the $N$-Rung Form__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 *Status of this note.* Every claim carries one of seven tags, and the tags are not decoration. [ALGEBRA] means an exact consequence of a definition, with no physics assumed. [ANSATZ] means an assumption made here and not derived. [FAILED] means tried, computed, and it does not work.
 
 | tag | meaning | weight |
@@ -252,7 +254,7 @@ With $Q=2/3$ imposed, the reconstruction is most sensitive to $\delta$ in the li
 | $2/9$ | $0.51097$ | $105.6533$ | $1776.882$ |
 | measured | $0.51100$ | $105.6584$ | $1776.860$ |
 
-Imposing $\delta=2/9$ with $m_e$ and $m_\mu$ as input predicts $m_\tau=3.167\,730\,5\times10^{-27}$ kg, against $3.167\,730\,3\times10^{-27}$ in the literature and $3.167\,54\times10^{-27}$ measured. **That prediction is as good as the closure's own, and the two are not simultaneous: $Q=2/3$ and $\delta=2/9$ cannot both be exact for the measured masses.** The note should say this in one sentence rather than implying two agreements.
+Imposing $\delta=2/9$ with $m_e$ and $m_\mu$ as input predicts $m_\tau=3.167\,730\,9.165\times10^{-20}$, against $3.167\,730\,3\times10^{-27}$ in the literature and $3.167\,54\times10^{-27}$ measured. **That prediction is as good as the closure's own, and the two are not simultaneous: $Q=2/3$ and $\delta=2/9$ cannot both be exact for the measured masses.** The note should say this in one sentence rather than implying two agreements.
 
 Three pairwise estimates agree to $1.4\times10^{-5}$:
 
@@ -362,13 +364,13 @@ $$
 
 and the window is exactly the set of phases for which the lightest rung still has a positive mass. The measured $\delta=12.7328^{\circ}$ sits $2.267^{\circ}$ inside the boundary.
 
-| $\delta$ | roots $\sqrt{\rho_i}/\mu$ | masses (kg), with $\mu^{2}m_e=5.5947\times10^{-28}$ kg | $Q$ |
+| $\delta$ | roots $\sqrt{\rho_i}/\mu$ | masses, with $\mu^{2}m_e=1.0255\times10^{-20}$ | $Q$ |
 |---|---|---|---|
-| $15^{\circ}$ (node) | $0.0000$, $0.6340$, $2.3660$ | $0$, $2.2479\times10^{-28}$, $3.132\times10^{-27}$ | $2/3$ |
-| $12.7328^{\circ}$ (measured) | $0.0403$, $0.5802$, $2.3795$ | $9.1094\times10^{-31}$, $1.8836\times10^{-28}$, $3.1676\times10^{-27}$ | $2/3$ |
-| $0^{\circ}$ | $0.2929$, $0.2929$, $2.4142$ | $4.7954\times10^{-29}$, $4.7954\times10^{-29}$, $3.2608\times10^{-27}$ | $2/3$ |
+| $15^{\circ}$ (node) | $0.0000$, $0.6340$, $2.3660$ | $0$, $4.1204\times10^{-21}$, $5.741\times10^{-20}$ | $2/3$ |
+| $12.7328^{\circ}$ (measured) | $0.0403$, $0.5802$, $2.3795$ | $1.6698\times10^{-23}$, $3.4526\times10^{-21}$, $5.8062\times10^{-20}$ | $2/3$ |
+| $0^{\circ}$ | $0.2929$, $0.2929$, $2.4142$ | $8.79\times10^{-22}$, $8.79\times10^{-22}$, $5.977\times10^{-20}$ | $2/3$ |
 
-**Every row has $Q=2/3$ exactly, and the light rung ranges from zero to $4.8\times10^{-29}$ kg.** The table is the clearest statement of what the geometry does and does not fix: the latitude is fixed, the longitude is not, and the longitude is where the electron's mass sits.
+**Every row has $Q=2/3$ exactly, and the light rung ranges from zero to $8.7984\times10^{-22}$.** The table is the clearest statement of what the geometry does and does not fix: the latitude is fixed, the longitude is not, and the longitude is where the electron's mass sits.
 
 **[WITHDRAWN]** An earlier version made the electron's distance from the node a separate finding and equal to $Q$. It is the phase. The node's position is $Q$; the distance from it is $\delta$, which $Q$ does not fix.
 

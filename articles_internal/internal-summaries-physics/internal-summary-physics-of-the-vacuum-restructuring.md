@@ -1,5 +1,7 @@
 # __Internal Summary of the Biquaternion Universe Vacuum Restructuring__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **What this file is.** A compressed map of the menu section *Biquaternion Universe Vacuum Restructuring*, thirty-four articles counted from the anchors of `physics.md` at the time of writing, in the menu's three subsections: from the Primordial Model to the Standard Model (thirty-one), the force content of the model (one), the leptoquark sector at work (two). It gives the objects, the boxed equations and the non-trivial claims. No proofs: an agent re-derives them. Every formula is copied from the article named in the section.
@@ -131,15 +133,15 @@ $$
 
 **The sextet as the off-diagonal block, massless above $M_{\mathrm{VR}}$ and made heavy only by the condensate.** Three registers are kept apart — spectral, dynamical, effective — because "integrated out" means the third and each wrong reading is excluded by a different one.
 
-**The non-trivial claim.** $B-L=\pm\tfrac43$ and $Q=\pm\tfrac23$ are forced by the index structure, and $M_X^2=\tfrac12g_4^2v_C^2$ against $M_{W_R}^2=\tfrac14g_R^2v_C^2$ gives $M_X/M_{W_R}=\sqrt2\,g_4/g_R$: the $\sqrt2$ is the group's and the ratio is free. The suppression is $(M_W/M_X)^2=1.0\times10^{-7}$; the $K_L\to\mu e$ bound is $3.69\times10^{-5}$ J rounded to $4.0\times10^{-5}$ J, that is $2.5\times10^2$ TeV. Proton decay is dimension nine with rate $\propto M_X^{-10}$, and the diquark fork is absent from the fifteen and worth $10^{12}$ TeV if added.
+**The non-trivial claim.** $B-L=\pm\tfrac43$ and $Q=\pm\tfrac23$ are forced by the index structure, and $M_X^2=\tfrac12g_4^2v_C^2$ against $M_{W_R}^2=\tfrac14g_R^2v_C^2$ gives $M_X/M_{W_R}=\sqrt2\,g_4/g_R$: the $\sqrt2$ is the group's and the ratio is free. The suppression is $(M_W/M_X)^2=1.0\times10^{-7}$; the $K_L\to\mu e$ bound is $7.5243\times10^{-15}$ rounded to $8.1564\times10^{-15}$, that is $8.169\times10^{-15}$. Proton decay is dimension nine with rate $\propto M_X^{-10}$, and the diquark fork is absent from the fifteen and worth $3.2676\times10^{-5}$ if added.
 
 **Source.** `articles_physics/six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.md`.
 
 ## 8. Matching at $M_{\mathrm{VR}}$, and Rank Five From Three
 
-**The interface.** Four quantities cross the boundary; the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ at rank five and dimension fifteen; twelve vectors are massless at $M_{\mathrm{VR}}$ — the nine of the kernel and the three weak left — and nine are heavy — the six leptoquarks, $W_R^{\pm}$ and $Z_R$ — all at the one restructuring. The couplings to be matched are $g_4\to(g_3,g_{B-L})$, and the scale is $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ with $v$ the only other scale.
+**The interface.** Four quantities cross the boundary; the group is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ at rank five and dimension fifteen; twelve vectors are massless at $M_{\mathrm{VR}}$ — the nine of the kernel and the three weak left — and nine are heavy — the six leptoquarks, $W_R^{\pm}$ and $Z_R$ — all at the one restructuring. The couplings to be matched are $g_4\to(g_3,g_{B-L})$, and the scale is $M_{\mathrm{VR}}\gtrsim8.169\times10^{-15}$ with $v$ the only other scale.
 
-**The non-trivial claim.** $10^{13}$ GeV is a **preference and not a threshold**, and the two large scales must not be confused: the flavour floor and the unification preference are four decades apart. Every mass sits at its own vacuum's scale, and the two structural zeros are exact. The three absences are the weak group born at the matching, the photon formed after it, and the angle computed after it.
+**The non-trivial claim.** $3.2676\times10^{-7}$ is a **preference and not a threshold**, and the two large scales must not be confused: the flavour floor and the unification preference are four decades apart. Every mass sits at its own vacuum's scale, and the two structural zeros are exact. The three absences are the weak group born at the matching, the photon formed after it, and the angle computed after it.
 
 **The construction, with three statements in three statuses.** A subalgebra never outranks its algebra (theorem); the sextet cannot make the weak pair (theorem, twice); the restructuring's scalar carries a doublet index (the one postulate).
 
@@ -288,7 +290,7 @@ $$
 c:\ 0.239\ \text{representative},\ 1.476\ \text{top},\ 0.774\ \text{quartic},\ \text{sum }2.489,
 $$
 
-**The non-trivial claim.** Dimensional regularisation gives **no quadratic term at all**, because the only locally invariant dimension-two operator is $\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$ itself: the divergence is a convention while the sensitivity, a statement about heavy states, is not. The top is $59\%$ of the sum, as everywhere in the scalar sector. The tuning table runs from $1$ TeV (nothing) through $10$ TeV (one part in $100$) to $M_{\mathrm{Pl}}$ ($2.35\times10^{36}$ GeV$^2$).
+**The non-trivial claim.** Dimensional regularisation gives **no quadratic term at all**, because the only locally invariant dimension-two operator is $\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$ itself: the divergence is a convention while the sensitivity, a statement about heavy states, is not. The top is $59\%$ of the sum, as everywhere in the scalar sector. The tuning table runs from $3.2676\times10^{-17}$ (nothing) through $3.2676\times10^{-16}$ (one part in $100$) to $M_{\mathrm{Pl}}$ ($5.8966\times10^{33}$).
 
 **The three one-loop coefficients and the pole.**
 
@@ -296,7 +298,7 @@ $$
 b_1=+\tfrac{41}{6},\qquad b_2=-\tfrac{19}{6},\qquad b_3=-7,
 $$
 
-**The non-trivial claim.** The hypercharge Landau pole sits at $1.8\times10^{41}$ GeV, that is $1.5\times10^{22}$ Planck masses, with $g_{\mathrm Y}$ climbing only from $0.357$ to $0.476$ on the way: a pole never reached but **structural**, because a central abelian factor has no self-coupling and therefore no antiscreening, so $b_1>0$ is a theorem about central factors — **the framework's most native object is its only one that cannot be UV-complete alone**.
+**The non-trivial claim.** The hypercharge Landau pole sits at $5.8817\times10^{21}$, that is $1.5\times10^{22}$ Planck masses, with $g_{\mathrm Y}$ climbing only from $0.357$ to $0.476$ on the way: a pole never reached but **structural**, because a central abelian factor has no self-coupling and therefore no antiscreening, so $b_1>0$ is a theorem about central factors — **the framework's most native object is its only one that cannot be UV-complete alone**.
 
 **Three gaps, two exact failures and one success that forbids its own use.**
 
@@ -346,7 +348,7 @@ $$
 **Three diagrams, three kinds of answer.**
 
 $$
-K_L\to\mu e:\quad \text{rate }3.5\times10^{-12}\ \text{at }M_X=4.01\times10^{-5}\ \mathrm{J}
+K_L\to\mu e:\quad \text{rate }3.5\times10^{-12}\ \text{at }M_X=8.1768\times10^{-15}
 \quad\text{against the measured }4.7\times10^{-12}.
 $$
 
@@ -382,7 +384,7 @@ $$
 | $D$ | $\operatorname{diag}(-3,1,1,1)$, the vacuum direction |
 | $iD$ | the vacuum element, $15=9+6$ under $\operatorname{ad}$ |
 | $\mathfrak m$ | the complement the vacuum does not commute with |
-| $M_{\mathrm{VR}}$ | the restructuring scale, $\gtrsim250\ \mathrm{TeV}$ |
+| $M_{\mathrm{VR}}$ | the restructuring scale, $\gtrsim8.169\times10^{-15}$ |
 | $v_C$, $v$ | the condensate scales of the restructuring and of the weak pair |
 | $M_X$ | the leptoquark mass, $\tfrac12g_4v_C$ |
 | $B-L$ | the $U(1)$ of the kernel, $\tfrac13D$ |

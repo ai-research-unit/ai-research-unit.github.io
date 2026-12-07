@@ -1,5 +1,7 @@
 # Internal Note: The Electroweak Interaction in the Biquaternion Corpus
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## The Answer
 
 **The corpus transcribes the electroweak sector completely and constructs it partly.** The menu now draws the sector's boundary: *The Electroweak Interaction* is one of the six parts of the category and holds thirty-three articles. This note lists all thirty-three, records the ten changes the audit made inside the part and the two it made outside it, and carries two further articles from outside the part because the argument needs them. Five more entered the part after the audit, from the Lagrangian job, and they are listed at their place in the menu marked *(later)*: this note lists them and audits none of them. The articles on the process level, the neutrino mass and mixing, the electric dipole moment, the left–right extension and the Stueckelberg route are now in the list at their place in the menu. Every article carries the model item by item, and every one is explicit about which half of the work it does. The algebra supplies a four-dimensional compact algebra, the charged and neutral directions, the free massive-vector kinematics and the abelian Higgs mechanism. It does not supply hypercharge, chirality, the doublet, the masses or the mixing angle. Those are imported.
@@ -25,7 +27,7 @@
 | Group | $SU(2)_L\times\mathrm{U}(1)_Y$, couplings $g$ and $g_{\mathrm Y}$ |
 | Charge | $Q=T_3+Y$ |
 | Carriers | $W^1,W^2,W^3,B$, massless before breaking |
-| Breaking | a complex doublet of hypercharge $\tfrac12$, vacuum value $v=246.22$ GeV |
+| Breaking | a complex doublet of hypercharge $\tfrac12$, vacuum value $v=8.0455\times10^{-18}$ |
 | Masses | $M_W=gv/2$, $M_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$, $M_\gamma=0$ |
 | Mixing | $\tan\theta_W=g_{\mathrm Y}/g$, $\sin^2\theta_W=0.23122$ |
 | Matter | three chiral generations, one doublet and two singlets per charge sector |
@@ -74,7 +76,7 @@ $$
 M_A^2=\frac{(2\pi)^{2} \varkappa^2 v^2}{h^{2}}=\kappa^2v^2,
 $$
 
-writing $\varkappa$ for the framework's coupling and $\kappa=\frac{2\pi \varkappa}{h}$ for the combination the corpus uses elsewhere.
+writing $\varkappa$ for the framework's coupling and $\kappa=2\pi \varkappa$ for the combination the corpus uses elsewhere.
 
 The count balances: $2+2=1+3$, two real scalars and two transverse polarizations before, one scalar and three vector polarizations after.
 
@@ -182,7 +184,7 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 
 **The one derivation of masslessness is elsewhere and is real.** It is in *Electroweak Symmetry Breaking*: the zero eigenvalue of the neutral mass matrix is structural, because $Q=T_3+Y$ annihilates the vacuum. It is a statement about the imported doublet, not about the algebra, and it is nonetheless a genuine result.
 
-**The coincidence is the mass formula.** The abelian Higgs gives $M_A=\frac{2\pi \varkappa v}{h}=\kappa v$; the model gives $M_W=gv/2$. The same structure with $\kappa=g/2$. The factor $\tfrac12$ is the isospin of the scalar, and the framework's scalar has isospin zero, so the identification is made from the standard side and after the fact. A match of structure, not a derivation.
+**The coincidence is the mass formula.** The abelian Higgs gives $M_A=2\pi \varkappa v=\kappa v$; the model gives $M_W=gv/2$. The same structure with $\kappa=g/2$. The factor $\tfrac12$ is the isospin of the scalar, and the framework's scalar has isospin zero, so the identification is made from the standard side and after the fact. A match of structure, not a derivation.
 
 ## Numbers and Empirical Status
 
@@ -190,10 +192,10 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 
 | Inputs | Output | Value |
 |---|---|---|
-| $g$, $g_{\mathrm Y}$, $v$ at $M_Z$ | $M_W$, $M_Z$ | $80.24$, $91.51$ GeV |
-| $\alpha(M_Z)$, $G_F$, $M_Z$ | $M_W$ | $79.83$ GeV |
-| $\alpha(0)$, $G_F$, $M_Z$ | $M_W$ | $80.94$ GeV |
-| measurement | $M_W$ | $80.377$ GeV |
+| $g$, $g_{\mathrm Y}$, $v$ at $M_Z$ | $M_W$, $M_Z$ | $80.24$, $2.9902\times10^{-18}$ |
+| $\alpha(M_Z)$, $G_F$, $M_Z$ | $M_W$ | $2.6085\times10^{-18}$ |
+| $\alpha(0)$, $G_F$, $M_Z$ | $M_W$ | $2.6448\times10^{-18}$ |
+| measurement | $M_W$ | $2.6264\times10^{-18}$ |
 
 **The brackets straddle the measurement, and the corpus refuses to call the difference an error.** Its point is that a tree-level mass compared with a measured one is two different statements unless the $\alpha$ used is named: the couplings of the first row already carry radiative corrections, so those two numbers are not pure tree level. The bookkeeping is standard theory throughout, and the corpus quotes $\delta r=0.0355$ rather than a discrepancy.
 
@@ -334,7 +336,7 @@ The residual of the automorphism law over forty random pairs is $2\times 10^{-15
 
 **6. The Connection Carrier of the Material Sector: Why the Action Is One-Sided..** The carrier collected in the physics part, with the alternative filing in the *Spin 1/2* band noted. Why the carrier is a minimal left ideal and why the action is one-sided; the three results in one place: the left family is multiplicative in its parameter; the single operator is not an endomorphism; the left action on the spin group is the spin representation on a minimal left ideal. Plus the trace discriminator against conjugation. (the carrier, collected where a physics reader will look)
 
-**7. The Higgs Mechanism in Biquaternionic Form..** *Modified: the article now records that the framework's scalar is central, hence a singlet of the non-abelian factor, and that this is why that factor acquires no mass from it.* *To be modified: it should record that the scalar is central, hence a singlet, and that this is why the non-abelian factor acquires no mass from it.* The scalar, the phase and the covariant derivative; the potential and the vacuum; the mass from the scalar kinetic term, $M_A=\frac{2\pi \kappa v}{h}$; the would-be Goldstone and the count $2+2=1+3$; and what the framework does not supply. (the mechanism in the only form the algebra gives it)
+**7. The Higgs Mechanism in Biquaternionic Form..** *Modified: the article now records that the framework's scalar is central, hence a singlet of the non-abelian factor, and that this is why that factor acquires no mass from it.* *To be modified: it should record that the scalar is central, hence a singlet, and that this is why the non-abelian factor acquires no mass from it.* The scalar, the phase and the covariant derivative; the potential and the vacuum; the mass from the scalar kinetic term, $M_A=2\pi \kappa v$; the would-be Goldstone and the count $2+2=1+3$; and what the framework does not supply. (the mechanism in the only form the algebra gives it)
 
 **8. Electroweak Symmetry Breaking: the Doublet, the Potential and the Connection Masses..** The three requirements on the scalar and why a doublet meets them; the three-sphere of minima; $Q\langle\Xi_{\mathrm{Hig}}\rangle=0$ as the reason the photon stays massless; the $4\times 4$ mass matrix and its eigenvalues; the trace sum rule; the mixing angle as the diagonalising angle; the count $12=12$; the unitary representative; and the numbers by three routes. (the mechanism in the form the model needs)
 

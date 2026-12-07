@@ -189,7 +189,7 @@ $$
 \lambda=4\pi\times0.118\times3=4.44.
 $$
 
-At $1\ \mathrm{GeV}$ with $\alpha_s=0.45$ it is $17.0$.
+At $3.2676\times10^{-20}$ with $\alpha_s=0.45$ it is $17.0$.
 
 **Why this matters.** The large-$N$ limit is taken at fixed $\lambda$, so $\alpha_s$ must go to zero as $1/N$. At
 $N=3$ the coupling is not small, so the planar series is a series in $\lambda$ at $\lambda=4.4$, which is not a
@@ -202,9 +202,9 @@ small parameter either. **The corner truncates two series and neither is control
 | prediction | the law | the measured number at $N=3$ | verdict |
 |---|---|---|---|
 | meson width | $\Gamma/M\sim1/N$ | $\rho$: $0.192$ | same order, coefficient $0.58$ |
-| baryon mass | $M\sim N$ | $938/3=313\ \mathrm{MeV}$ | natural, and it defines the constituent mass |
-| baryon size | $r\sim N^{1/3}$ | $0.841\ \mathrm{fm}$ | a scaling law, not a number |
-| $\eta'$ mass | Witten–Veneziano | $861\ \mathrm{MeV}$ against $958$ | $10\%$ low |
+| baryon mass | $M\sim N$ | $938/3=1.0228\times10^{-20}$ | natural, and it defines the constituent mass |
+| baryon size | $r\sim N^{1/3}$ | $2.0758\times10^{19}$ | a scaling law, not a number |
+| $\eta'$ mass | Witten–Veneziano | $2.8134\times10^{-20}$ against $958$ | $10\%$ low |
 | glueball width | $\Gamma\sim1/N$ | not measured | untested |
 
 **The table's shape is the section's point.** Every entry is a statement about the order of a quantity, and no entry
@@ -234,14 +234,14 @@ number.
 The rule $M_{\mathrm{baryon}}\sim N$ gives, at $N=3$,
 
 $$
-\frac{M_{p}}{3}=\frac{938.272}{3}=312.8\ \mathrm{MeV}.
+\frac{M_{p}}{3}=\frac{938.272}{3}=1.0221\times10^{-20}.
 $$
 
 That number is the constituent quark mass, the one the quark model uses, and it is the reason the model works: the
 baryon is three quarks whose masses are one third of the baryon's, up to binding.
 
-**The check.** The constituent mass extracted from the magnetic moments is about $336\ \mathrm{MeV}$; the one from
-the baryon spectrum is about $300\ \mathrm{MeV}$. Both are within ten per cent of $313\ \mathrm{MeV}$, which is the
+**The check.** The constituent mass extracted from the magnetic moments is about $1.0979\times10^{-20}$; the one from
+the baryon spectrum is about $9.8028\times10^{-21}$. Both are within ten per cent of $1.0228\times10^{-20}$, which is the
 accuracy the $1/N$ rule can claim.
 
 ### 4.4 The $\eta'$ and the anomaly
@@ -252,14 +252,14 @@ $$
 m_{\eta'}^{2}=\frac{2N_{f}}{f_{\pi}^{2}}\,\chi_{\mathrm{top}}.
 $$
 
-With $N_f=3$, $f_{\pi}=92.2\ \mathrm{MeV}$ and $\chi_{\mathrm{top}}=(180\ \mathrm{MeV})^{4}=1.05\times10^{-3}\ \mathrm{GeV}^{4}$,
+With $N_f=3$, $f_{\pi}=3.0127\times10^{-21}$ and $\chi_{\mathrm{top}}=(5.8817\times10^{-21})^{4}=1.197\times10^{-81}$,
 
 $$
-m_{\eta'}^{2}=\frac{6\times1.05\times10^{-3}}{8.501\times10^{-3}}\ \mathrm{GeV}^{2}=0.741\ \mathrm{GeV}^{2},
-\qquad m_{\eta'}=861\ \mathrm{MeV},
+m_{\eta'}^{2}=\frac{6\times1.05\times10^{-3}}{8.501\times10^{-3}}=7.9118\times10^{-40},
+\qquad m_{\eta'}=2.8134\times10^{-20},
 $$
 
-against the measured $957.8\ \mathrm{MeV}$. **The ten-per-cent deficit is a $1/N$ correction**, and the relation is
+against the measured $3.1297\times10^{-20}$. **The ten-per-cent deficit is a $1/N$ correction**, and the relation is
 the cleanest example of a non-perturbative mass computed from a perturbative anomaly plus a topological
 susceptibility.
 
@@ -275,13 +275,13 @@ silent about their values. That is why the corner is used to organise a calculat
 Write the field as
 
 $$
-\Xi=\sqrt{\rho}\,e^{\,iS\frac{2\pi}{h}}.
+\Xi=\sqrt{\rho}\,e^{\,iS2\pi}.
 $$
 
 The substitution is exact. The real part of the wave equation gives
 
 $$
-u_{\nu}\partial_{\nu}u_{\mu}=\partial_{\mu}\left(-\frac{h^{2}}{8\pi^{2}m^{2}}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}\right),
+u_{\nu}\partial_{\nu}u_{\mu}=\partial_{\mu}\left(-\frac{1}{8\pi^{2}m^{2}}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}\right),
 $$
 
 which is Euler's equation with an extra term: the quantum potential. The imaginary part gives
@@ -326,7 +326,7 @@ $$
 corner drops the quantum potential and keeps the phase's winding, which is why a quantum number emerges from a
 classical-looking system.
 
-**The number for helium.** With $m_{4}=6.646\times10^{-27}\ \mathrm{kg}$,
+**The number for helium.** With $m_{4}=1.2182\times10^{-19}$,
 
 $$
 \frac{h}{m_{4}}=\frac{6.626\times10^{-34}}{6.646\times10^{-27}}=9.97\times10^{-8}\ \mathrm{m^{2}/s},
@@ -410,7 +410,7 @@ leading order. That is the corner's most useful form.
 
 ### 8.1 The $\rho$ meson width
 
-$\Gamma_{\rho}=149.1\ \mathrm{MeV}$, $M_{\rho}=775.26\ \mathrm{MeV}$:
+$\Gamma_{\rho}=4.872\times10^{-21}$, $M_{\rho}=2.5332\times10^{-20}$:
 
 $$
 \frac{\Gamma}{M}=0.192,\qquad \frac{1}{N}=0.333,\qquad \text{coefficient}=0.58.
@@ -421,12 +421,12 @@ order one.
 
 ### 8.2 The $\eta'$ mass
 
-The Witten–Veneziano relation gives $861\ \mathrm{MeV}$ against $957.8$ measured, a $10\%$ deficit. **The example is
+The Witten–Veneziano relation gives $2.8134\times10^{-20}$ against $957.8$ measured, a $10\%$ deficit. **The example is
 the corner's best quantitative success**, and its error is the $1/N$ correction it cannot compute.
 
 ### 8.3 The baryon mass and the constituent quark
 
-$M_p/3=312.8\ \mathrm{MeV}$, against a constituent mass of $300$ to $336\ \mathrm{MeV}$ from two independent
+$M_p/3=1.0221\times10^{-20}$, against a constituent mass of $300$ to $1.0979\times10^{-20}$ from two independent
 extractions. **The example proves the $N$-scaling is visible at $N=3$**, not only as a formal limit.
 
 ### 8.4 The baryon size
@@ -442,7 +442,7 @@ testable away from $N=3$**, which is the only sense in which the dial can be tur
 
 ### 8.5 The 't Hooft coupling at $M_Z$
 
-$\lambda=4\pi\alpha_sN=4.44$. At $1\ \mathrm{GeV}$, $17.0$. **The example proves the large-$N$ limit is taken at a
+$\lambda=4\pi\alpha_sN=4.44$. At $3.2676\times10^{-20}$, $17.0$. **The example proves the large-$N$ limit is taken at a
 coupling that is not small**, so the planar series is not controlled either.
 
 ### 8.6 A Bose–Einstein condensate of $N$ atoms
@@ -456,7 +456,7 @@ the case the QCD version does not have.
 For $^{87}$Rb at $n=10^{20}\ \mathrm{m^{-3}}$ and $a_{s}=100\,a_{0}$,
 
 $$
-\xi=\frac{h/2\pi}{\sqrt{2mgn}}=2.8\times10^{-7}\ \mathrm{m},
+\xi=\frac{h/2\pi}{\sqrt{2mgn}}=6.9112\times10^{27},
 $$
 
 with $g=4\pi(h/2\pi)^{2}a_{s}/m$. **The example gives the length below which the fluid description fails**, and
@@ -567,7 +567,7 @@ anomaly coefficients.
 
 What it loses is everything spectral: interference, the discrete spectrum, tunnelling and fluctuations.
 
-Its one quantitative success is the $\eta'$ mass, $861\ \mathrm{MeV}$ against $958$. Its best calibration is the
+Its one quantitative success is the $\eta'$ mass, $2.8134\times10^{-20}$ against $958$. Its best calibration is the
 $\rho$ width, $0.192$ against $0.333$ with a coefficient of $0.58$. Its exact number is $h/m_{4}$, to four figures.
 None of the three is an error bar, and the corner should never be quoted as one.
 
@@ -581,9 +581,9 @@ None of the three is an error bar, and the corner should never be quoted as one.
 | $V$, $E$, $F$, $L$ | vertices, propagators, colour loops, loops of a diagram |
 | $g_{\mathrm{genus}}$ | the genus of the surface the diagram is drawn on |
 | $\rho$, $\mathbf{u}$, $S$ | density, velocity, phase: the fluid variables |
-| $Q$ | the quantum potential, $-\frac{h^{2}}{8\pi^{2}m}\Box\sqrt{\rho}/\sqrt{\rho}$ |
-| $f_{\pi}$ | the pion decay constant, $92.2\ \mathrm{MeV}$ |
-| $\chi_{\mathrm{top}}$ | the topological susceptibility, about $(180\ \mathrm{MeV})^{4}$ |
+| $Q$ | the quantum potential, $-\frac{1}{8\pi^{2}m}\Box\sqrt{\rho}/\sqrt{\rho}$ |
+| $f_{\pi}$ | the pion decay constant, $3.0127\times10^{-21}$ |
+| $\chi_{\mathrm{top}}$ | the topological susceptibility, about $(5.8817\times10^{-21})^{4}$ |
 | $h/m$ | the circulation quantum |
 
 ## Further Reading

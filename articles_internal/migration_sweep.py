@@ -49,6 +49,12 @@ AUX = {"c"}          # allowed inside a compound unit, never a unit on its own
 UNIT_ALT = "|".join(sorted(UNITS | AUX, key=len, reverse=True))
 UNIT_ALT_ONLY = "|".join(sorted(UNITS, key=len, reverse=True))
 
+# A page whose subject *is* the dimensional bookkeeping -- the anchors, the six
+# conversions, the statement that nothing is set to one -- cannot be written in
+# the units it audits without deleting its own argument.  Such a page carries
+# this comment as its second line and both instruments report it, with its hits
+# as questions, never as a failure.
+EXEMPT_MARK = re.compile(r"<!--\s*migration:\s*dimensional audit\b")
 SENTENCE = (
     "We work in the Original Planck Units, so every equation is written in "
     "dimensionless ratios in those units, with the ratio implicit in the "
@@ -133,7 +139,8 @@ ACTION = re.compile(
 # A single letter in parentheses is a function argument or an enumeration label
 # -- \beta(g), "kind (c)" -- so a parenthesised unit must be two characters or more.
 HEADER_UNIT = re.compile(
-    r"\(\s*(?:" + "|".join(u for u in sorted(UNITS,) if len(u) > 1) + r")\s*\)"
+    r"\(\s*(?:" + "|".join(u for u in sorted(UNITS) if len(u) > 1
+                           and u not in DIMENSIONLESS) + r")\s*\)"
     r"|\b(?:in|per)\s+(?:" + UNIT_ALT + r")\b(?!\.\s*[A-Z])"
 )
 PLANCK_NUM = re.compile(r"\d(?:\.\d+)?\s*\\times\s*10\^\{?\s*(?:-(?:1[89]|[2-4]\d)|[3-9]\d)\s*\}?")  # -18..-49 and +30..+99; residuals excluded by has_quantity
@@ -411,7 +418,7 @@ def sweep(path):
             # A header cell naming a single letter is a symbol column, not a unit column:
             # "| Locus | Condition on $\tilde{U}_{\mathrm{C}}$ | Character |".
             inner = [x for x in inner if len(x.strip()) > 1]
-            if any(unit_content(x) for x in inner):
+            if any(unit_content(x) and x.strip() not in DIMENSIONLESS for x in inner):
                 add(i + 1, "header", line)
             elif HEADER_UNIT.search(bare_line):
                 add(i + 1, "header", line)
@@ -505,12 +512,13 @@ def sweep(path):
     sentence_state = "once" if present == 1 else ("absent" if present == 0 else f"{present}x")
 
     bad_sentence = bool(needs) and present != 1
+    exempt = bool(EXEMPT_MARK.search(text))
     return dict(path=str(p), hits=hits, counts=counts, present=present,
-                needs=bool(needs), sentence=sentence_state,
+                needs=bool(needs), sentence=sentence_state, exempt=exempt,
                 hard=sum(1 for h in hits if h[3]),
                 review=sum(1 for h in hits if not h[3]),
                 sentence_fail=bad_sentence,
-                fail=bool(sum(1 for h in hits if h[3]) or bad_sentence))
+                fail=not exempt and (bool(sum(1 for h in hits if h[3])) or bad_sentence))
 
 
 def report(r, strict=False):
@@ -536,7 +544,10 @@ def report(r, strict=False):
     print(f"   sentence: {state}" + ("  NEEDED HERE" if bad_sentence else ""))
     rows = sum(1 for k, v in agg.items() if v[2])
     hard = rows + (1 if bad_sentence else 0) + (r["review"] if strict else 0)
-    print(f"   RESULT {'PASS' if not hard else 'FAIL'}  ({hard} hard, {r['review']} review)")
+    if r["exempt"]:
+        print(f"   EXEMPT (dimensional audit; {hard} hard shapes read as questions)")
+    print(f"   RESULT {'PASS' if not hard or r['exempt'] else 'FAIL'}"
+          f"  ({hard} hard, {r['review']} review)")
     return hard
 
 

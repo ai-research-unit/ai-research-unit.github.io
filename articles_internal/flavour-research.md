@@ -1,5 +1,7 @@
 # __Flavour Research: The Ladder Arithmetic__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 *Status of this note.* Every claim below carries one of seven tags. The tags are not decoration. A claim tagged [ANSATZ] or [SPECULATION] is work I have done and do not believe yet, and the note says so where the claim is made rather than in a paragraph at the end. Of the six tags, only the first two carry weight outside this note.
 
 | tag | meaning | weight |
@@ -151,16 +153,16 @@ An even count therefore produces masses in degenerate pairs, symmetric about $\m
 
 **[ALGEBRA applied to data]** Each count was fitted by scanning $\theta$ and solving $\mu$ in closed form against the three measured masses, then reading every mass as a ratio to $m_1$ before the root, so that the scale column is dimensionless.
 
-| $N$ | $\mu$ with $\sqrt{\rho_1}=1$ | $\theta$ | worst relative misfit | extra rungs demanded (MeV) |
+| $N$ | $\mu$ with $\sqrt{\rho_1}=1$ | $\theta$ | worst relative misfit | extra rungs demanded |
 |---|---|---|---|---|
 | $3$ | $24.78$ | $132.733^{\circ}$ | $6.1\times10^{-4}$ | none |
-| $4$ | $23.76$ | $171.278^{\circ}$ | $8.8\times10^{1}$ | $45.7$, $425.5$ |
-| $5$ | $21.82$ | $206.484^{\circ}$ | $3.3\times10^{1}$ | $17.2$, $665.4$, $0.02$ |
-| $6$ | $19.98$ | $230.076^{\circ}$ | $3.3$ | $742.7$, $54.0$, $31.5$ |
-| $7$ | $18.56$ | $247.303^{\circ}$ | $7.0\times10^{1}$ | $745.6$, $150.8$, $4.0$, $22.9$ |
-| $8$ | $17.41$ | $260.269^{\circ}$ | $1.7\times10^{2}$ | $719.0$, $237.8$, $5.2$, $24.0$, $3.7$ |
+| $4$ | $23.76$ | $171.278^{\circ}$ | $8.8\times10^{1}$ | $1.4933\times10^{-21}$, $1.3904\times10^{-20}$ |
+| $5$ | $21.82$ | $206.484^{\circ}$ | $3.3\times10^{1}$ | $5.6203\times10^{-22}$, $2.1743\times10^{-20}$, $6.5352\times10^{-25}$ |
+| $6$ | $19.98$ | $230.076^{\circ}$ | $3.3$ | $2.4268\times10^{-20}$, $1.7645\times10^{-21}$, $1.0293\times10^{-21}$ |
+| $7$ | $18.56$ | $247.303^{\circ}$ | $7.0\times10^{1}$ | $2.4363\times10^{-20}$, $4.9275\times10^{-21}$, $1.307\times10^{-22}$, $7.4828\times10^{-22}$ |
+| $8$ | $17.41$ | $260.269^{\circ}$ | $1.7\times10^{2}$ | $2.3494\times10^{-20}$, $7.7704\times10^{-21}$, $1.6992\times10^{-22}$, $7.8422\times10^{-22}$, $1.209\times10^{-22}$ |
 
-Three rungs fit to $6\times10^{-4}$; every other count misses by a factor of three or more. The $N=3$ reconstruction is $\mu=24.782\,49$, $\theta=132.732^{\circ}$, giving $9.1094\times10^{-31}$, $1.88344\times10^{-28}$, $3.16758\times10^{-27}$ kg against the measured $9.1094\times10^{-31}$, $1.88352\times10^{-28}$, $3.16754\times10^{-27}$ kg.
+Three rungs fit to $6\times10^{-4}$; every other count misses by a factor of three or more. The $N=3$ reconstruction is $\mu=24.782\,49$, $\theta=132.732^{\circ}$, giving $9.1094\times10^{-31}$, $1.88344\times10^{-28}$, $5.8062\times10^{-20}$ against the measured $9.1094\times10^{-31}$, $1.88352\times10^{-28}$, $5.8061\times10^{-20}$.
 
 **[WITHDRAWN]** The rung count of the charged-lepton tower is three, and it is three by measurement. Measurement gives three charged leptons. The count of rungs is a reading of the ansatz, and the ansatz is what chose three. The sentence asserted the conclusion as the evidence.
 
@@ -168,15 +170,15 @@ Three rungs fit to $6\times10^{-4}$; every other count misses by a factor of thr
 
 **[ALGEBRA]** The root vanishes where $1+\sqrt2\cos\theta=0$, and with the coefficient $\sqrt2$ fixed by 2.4 that is $\theta_0=135^{\circ}$ exactly. The fit returns $132.732^{\circ}$, so the first rung sits $2.268^{\circ}$ from the node.
 
-| deviation from the node | $\rho_1=m_1/m_e$ | $m_1$ (kg) |
+| deviation from the node | $\rho_1=m_1/m_e$ | $m_1$ |
 |---|---|---|
 | $0^{\circ}$ | $0$ | $0$ |
-| $-1^{\circ}$ | $0.1898$ | $1.729\times10^{-31}$ |
-| $-2.268^{\circ}$ (measured) | $1.0000$ | $9.109\times10^{-31}$ |
-| $+2.268^{\circ}$ | $0.9237$ | $8.414\times10^{-31}$ |
-| $-5^{\circ}$ | $5.0822$ | $4.63\times10^{-30}$ |
-| $-10^{\circ}$ | $21.9022$ | $1.995\times10^{-29}$ |
-| $-20^{\circ}$ | $99.4151$ | $9.056\times10^{-29}$ |
+| $-1^{\circ}$ | $0.1898$ | $3.1693\times10^{-24}$ |
+| $-2.268^{\circ}$ (measured) | $1.0000$ | $1.6697\times10^{-23}$ |
+| $+2.268^{\circ}$ | $0.9237$ | $1.5423\times10^{-23}$ |
+| $-5^{\circ}$ | $5.0822$ | $8.4866\times10^{-23}$ |
+| $-10^{\circ}$ | $21.9022$ | $3.6568\times10^{-22}$ |
+| $-20^{\circ}$ | $99.4151$ | $1.66\times10^{-21}$ |
 
 **[WITHDRAWN]** The electron is light because the ladder starts almost exactly on the zero of the cosine, offered as a separate finding, and this is the cleanest physical reading the arithmetic offers.
 
@@ -240,9 +242,9 @@ It is an assumption of the picture. Assumption 2 is the statement that the densi
 
 | route | construction | outcome | verdict |
 |---|---|---|---|
-| A | keep the leptons' $(\mu,\theta)$, set $N=4$ | $9.1094\times10^{-31}$, $8.41416\times10^{-31}$, $2.14846\times10^{-27}$, $2.32548\times10^{-27}$ kg | muon and tau vanish, replaced by two pairs |
-| B | refit $N=4$ to the leptons | $8.13963\times10^{-29}$, $3.17349\times10^{-28}$, $7.58487\times10^{-28}$, $2.95692\times10^{-27}$ kg, misfit $88$ | excluded |
-| C | open ladder normalised at $m_e$ | $9.1094\times10^{-31}$, $2.58486\times10^{-29}$, $1.83258\times10^{-28}$, $7.3517\times10^{-28}$ kg, misses $\mu$ by $7$ | excluded |
+| A | keep the leptons' $(\mu,\theta)$, set $N=4$ | $9.1094\times10^{-31}$, $8.41416\times10^{-31}$, $2.14846\times10^{-27}$, $4.2626\times10^{-20}$ | muon and tau vanish, replaced by two pairs |
+| B | refit $N=4$ to the leptons | $8.13963\times10^{-29}$, $3.17349\times10^{-28}$, $7.58487\times10^{-28}$, $5.42\times10^{-20}$, misfit $88$ | excluded |
+| C | open ladder normalised at $m_e$ | $9.1094\times10^{-31}$, $2.58486\times10^{-29}$, $1.83258\times10^{-28}$, $1.3476\times10^{-20}$, misses $\mu$ by $7$ | excluded |
 
 **So a fourth mass cannot be predicted from the leptons' own numbers.** Three data, two parameters, one constraint: the circle is already saturated. A fourth number needs a fourth input, and the only candidates are a second tower's data, a dynamical rule (which is §8), or a symmetry (which the corpus does not have for flavour).
 
@@ -286,12 +288,12 @@ The leading non-universal term is the Yukawa one, $\gamma_m\supset y_f^{2}/(16\p
 
 | charm mass | scheme | $Q(e,\mu,\tau,c)-2/5$ |
 |---|---|---|
-| $2.977\times10^{-27}$ kg | pole, PDG | $+5007$ ppm |
-| $2.264\times10^{-27}$ kg | $\overline{\mathrm{MS}}$ at $m_c(m_c)$ | $+3$ ppm |
-| $1.943\times10^{-27}$ kg | $\overline{\mathrm{MS}}$ at $2$ GeV | $+1174$ ppm |
-| $1.765\times10^{-27}$ kg | $\overline{\mathrm{MS}}$ at $3$ GeV | $+3291$ ppm |
+| $5.4568\times10^{-20}$ | pole, PDG | $+5007$ ppm |
+| $4.1499\times10^{-20}$ | $\overline{\mathrm{MS}}$ at $m_c(m_c)$ | $+3$ ppm |
+| $3.5615\times10^{-20}$ | $\overline{\mathrm{MS}}$ at $6.5352\times10^{-20}$ | $+1174$ ppm |
+| $3.2352\times10^{-20}$ | $\overline{\mathrm{MS}}$ at $9.8028\times10^{-20}$ | $+3291$ ppm |
 
-**[MEASURED]** The agreement with $2/5$ is $3$ ppm in one scheme and of order $10^{3}$ ppm in the others. The flatness defence — *it survives a charm mass uncertain by $3.6\times10^{-29}$ kg* — is a statement about a $\pm3.565\times10^{-29}$ kg uncertainty, and the scheme spread is of order $300$ MeV. **Flatness does not cover the scheme.** The three-rung relation $Q=2/3$ is untouched, being invariant to $10^{-6}$; the four-rung benchmark is a $\overline{\mathrm{MS}}$-at-$m_c$ coincidence and the note should record it as one.
+**[MEASURED]** The agreement with $2/5$ is $3$ ppm in one scheme and of order $10^{3}$ ppm in the others. The flatness defence — *it survives a charm mass uncertain by $6.5988\times10^{-22}$* — is a statement about a $\pm6.5346\times10^{-22}$ uncertainty, and the scheme spread is of order $9.8028\times10^{-21}$. **Flatness does not cover the scheme.** The three-rung relation $Q=2/3$ is untouched, being invariant to $10^{-6}$; the four-rung benchmark is a $\overline{\mathrm{MS}}$-at-$m_c$ coincidence and the note should record it as one.
 
 ## 12. Claims Withdrawn From the Previous Version
 
@@ -327,7 +329,7 @@ Every number below was recomputed before it was written.
 | the density exponent | $2(\gamma+1)(\gamma+2)=(\gamma+\tfrac32)^{2}$ at $\gamma=(-3+\sqrt2)/2$ | $0.5=0.5$ |
 | the dispersion exponent | $2d/(\sqrt2-1)$ | $4.828427\,d$ |
 | the $N=4$ pair sums | $\sqrt{\rho_0}+\sqrt{\rho_2}$, $\sqrt{\rho_1}+\sqrt{\rho_3}$ | $2.000$, $2.000$ |
-| the $N=3$ reconstruction | $\mu=24.782\,49$, $\theta=132.732^{\circ}$ | $9.1094\times10^{-31}$, $1.88344\times10^{-28}$, $3.16758\times10^{-27}$ kg |
+| the $N=3$ reconstruction | $\mu=24.782\,49$, $\theta=132.732^{\circ}$ | $9.1094\times10^{-31}$, $1.88344\times10^{-28}$, $5.8062\times10^{-20}$ |
 
 ## 14. Two Coordinates of One Vector: Foot's Angle $45^{\circ}$ and the Phase $2/9$
 
@@ -455,7 +457,7 @@ $$
 
 | step | quantity | expression | value |
 |---|---|---|---|
-| 1 | the masses, PDG | $m_e,m_\mu,m_\tau$ | $9.109\,38\times10^{-31}$, $1.883\,532\times10^{-28}$, $3.167\,54\times10^{-27}$ kg |
+| 1 | the masses, PDG | $m_e,m_\mu,m_\tau$ | $9.109\,38\times10^{-31}$, $1.883\,532\times10^{-28}$, $3.167\,9.8982\times10^{-19}$ |
 | 2 | the coordinates | $\sqrt{\rho_i}$ | $1$, $14.379440$, $58.968028$ |
 | 3 | numerator | $\lVert\vec r\rVert^{2}=1+\rho_2+\rho_3$ | $3684.997$ |
 | 4 | length | $\lVert\vec r\rVert$ | $60.70417$ |
@@ -669,7 +671,7 @@ With $Q=2/3$ imposed, the reconstruction is most sensitive to $\delta$ in the li
 | $2/9$ | $0.51097$ | $105.6533$ | $1776.882$ |
 | measured | $0.51100$ | $105.6584$ | $1776.860$ |
 
-Imposing $\delta=2/9$ with $m_e$ and $m_\mu$ as input predicts $m_\tau=3.167\,730\,5\times10^{-27}$ kg, against $3.167\,730\,3\times10^{-27}$ in the literature (arXiv:1210.4125) and $3.167\,54\times10^{-27}$ measured. That prediction is as good as the closure's own, and the two are not simultaneous: $Q=2/3$ and $\delta=2/9$ cannot both be exact for the measured masses.
+Imposing $\delta=2/9$ with $m_e$ and $m_\mu$ as input predicts $m_\tau=3.167\,730\,9.165\times10^{-20}$, against $3.167\,730\,3\times10^{-27}$ in the literature (arXiv:1210.4125) and $3.167\,54\times10^{-27}$ measured. That prediction is as good as the closure's own, and the two are not simultaneous: $Q=2/3$ and $\delta=2/9$ cannot both be exact for the measured masses.
 
 Three pairwise estimates agree to $1.4\times10^{-5}$:
 
@@ -698,13 +700,13 @@ Both disagreements are exact, and both are stated without editing the earlier se
 
 **§6 makes the electron's distance from the node equal to $Q$. It is the phase.** The node, where a root vanishes, is at $\delta=15^{\circ}$; its position is fixed by the coefficient $\sqrt2$ and so by $Q$. The electron's distance from it is $15^{\circ}-\delta=2.267^{\circ}$, and that number is $\delta$, which $Q$ does not fix. The counterexample is exact and uses the note's own formula, normalised with $R=\sqrt2\mu$ so that every row has $Q=2/3$:
 
-| $\delta$ | roots $\sqrt{\rho_i}/\mu$ | masses (kg), with $\mu^{2}m_e=5.5947\times10^{-28}$ kg | $Q$ |
+| $\delta$ | roots $\sqrt{\rho_i}/\mu$ | masses, with $\mu^{2}m_e=1.0255\times10^{-20}$ | $Q$ |
 |---|---|---|---|
-| $15^{\circ}$ (node) | $0.0000$, $0.6340$, $2.3660$ | $0$, $2.2479\times10^{-28}$, $3.132\times10^{-27}$ | $2/3$ |
-| $12.7328^{\circ}$ (measured) | $0.0403$, $0.5802$, $2.3795$ | $9.1094\times10^{-31}$, $1.8836\times10^{-28}$, $3.1676\times10^{-27}$ | $2/3$ |
-| $0^{\circ}$ | $0.2929$, $0.2929$, $2.4142$ | $4.7954\times10^{-29}$, $4.7954\times10^{-29}$, $3.2608\times10^{-27}$ | $2/3$ |
+| $15^{\circ}$ (node) | $0.0000$, $0.6340$, $2.3660$ | $0$, $4.1204\times10^{-21}$, $5.741\times10^{-20}$ | $2/3$ |
+| $12.7328^{\circ}$ (measured) | $0.0403$, $0.5802$, $2.3795$ | $1.6698\times10^{-23}$, $3.4526\times10^{-21}$, $5.8062\times10^{-20}$ | $2/3$ |
+| $0^{\circ}$ | $0.2929$, $0.2929$, $2.4142$ | $8.79\times10^{-22}$, $8.79\times10^{-22}$, $5.977\times10^{-20}$ | $2/3$ |
 
-Every row has $Q=2/3$ exactly, and the light rung ranges from zero to $4.7954\times10^{-29}$ kg. So the node's location is $Q$ and the distance from it is not. The sentence in §12 that retracts "the node distance as a separate finding" therefore retracts too much: the distance is a second coordinate, and it is the phase the note fits in §5 without naming it.
+Every row has $Q=2/3$ exactly, and the light rung ranges from zero to $8.79\times10^{-22}$. So the node's location is $Q$ and the distance from it is not. The sentence in §12 that retracts "the node distance as a separate finding" therefore retracts too much: the distance is a second coordinate, and it is the phase the note fits in §5 without naming it.
 
 The positivity window is the same statement from the other side. Requiring $\sqrt{\rho_i}\ge0$ for all three rungs confines $\delta$ to $(-15^{\circ},15^{\circ})$ modulo $120^{\circ}$, whose edges are the nodes. The measured $\delta$ sits $2.267^{\circ}$ inside that boundary.
 
@@ -736,7 +738,7 @@ One falsifiable shape is worth recording. If any other triple closes, it must ap
 | the $N=4$ projection | $-1/(N-1)$ | $109.471^{\circ}$ |
 | the closed form for the phase | $\sqrt3(\sqrt{\rho_2}-\sqrt{\rho_1})/(2\sqrt{\rho_3}-\sqrt{\rho_2}-\sqrt{\rho_1})$ | $0.22596$, $\delta=0.2222296$ |
 | the $\tau$ prediction | $\delta=2/9$ with $m_e$, $m_\mu$ | $3.16773\times10^{-27}$ |
-| the counterexample | $\delta=0$, the measured $\mu$ | $4.79536\times10^{-29}$, $4.79536\times10^{-29}$, $3.26085\times10^{-27}$ kg, $Q=2/3$ |
+| the counterexample | $\delta=0$, the measured $\mu$ | $4.79536\times10^{-29}$, $4.79536\times10^{-29}$, $5.9771\times10^{-20}$, $Q=2/3$ |
 | the window | $1+\sqrt2\cos(\delta+120^{\circ})$ at $\delta=\pm15^{\circ}$ | $0$ |
 
 ### 14.16 Is the Value $2/3$ an Accident? A Counted Answer
@@ -910,7 +912,7 @@ $$
 
 | root | $\sqrt{\rho_4}$ | $\rho_4$ | what it is |
 |---|---|---|---|
-| $+$ | $292.390$ | $85\,492$ | the equation's output, $7.78779\times10^{-26}$ kg: not a prediction |
+| $+$ | $292.390$ | $85\,492$ | the equation's output, $1.4275\times10^{-18}$: not a prediction |
 | $-$ | $0.999650$ | $0.999300$ | the electron, to $0.07\%$ |
 
 | comparison | value |
@@ -971,10 +973,10 @@ The left side is the statement "the pair $(\sqrt{\rho_2},\sqrt{\rho_3})$ complet
 **[ALGEBRA]** The large root is the only thing in this section that was not already known, because it predicts a mass that does not appear in the input and does not exist in the data.
 
 $$
-m_4=7.78779\times10^{-26}\ \mathrm{kg}.
+m_4=1.4275\times10^{-18}.
 $$
 
-**[MEASURED]** That mass is excluded. A sequential charged lepton at $7.79\times10^{-26}$ kg would have been pair-produced copiously at LEP II, whose searches for pair-produced charged leptons with standard couplings closed the region below about $2\times10^{-25}$ kg. A sequential lepton in that range with a neutrino lighter than $m_Z/2$ would also have widened the $Z$ lineshape, which counts three light neutrinos. Either argument alone is enough.
+**[MEASURED]** That mass is excluded. A sequential charged lepton at $1.4279\times10^{-18}$ would have been pair-produced copiously at LEP II, whose searches for pair-produced charged leptons with standard couplings closed the region below about $3.666\times10^{-18}$. A sequential lepton in that range with a neutrino lighter than $m_Z/2$ would also have widened the $Z$ lineshape, which counts three light neutrinos. Either argument alone is enough.
 
 **So the shifted relation is falsified, and the falsification is clean.** It is not a matter of taste, a tolerance, or a scheme. The relation offers a number, the number is in a closed region, and the region was closed thirty years ago.
 
@@ -994,11 +996,11 @@ $$
 P(x,y)=2(x+y)+\sqrt{3\left(x^{2}+4xy+y^{2}\right)} .
 $$
 
-**[ALGEBRA]** Iterating from $(\sqrt{\rho_2},\sqrt{\rho_3})$ gives a tower, in GeV:
+**[ALGEBRA]** Iterating from $(\sqrt{\rho_2},\sqrt{\rho_3})$ gives a tower, in Planck energies:
 
 | rung | $e$ | $\mu$ | $\tau$ | $4$ | $5$ | $6$ | $7$ | $8$ |
 |---|---|---|---|---|---|---|---|---|
-| mass | $0.000511$ | $0.1057$ | $1.7769$ | $43.686$ | $988.80$ | $22\,767$ | $522\,317$ | $1.199\times10^{7}$ |
+| mass | $1.6697\times10^{-23}$ | $3.4539\times10^{-21}$ | $5.8062\times10^{-20}$ | $1.4275\times10^{-18}$ | $3.231\times10^{-17}$ | $7.4393\times10^{-16}$ | $1.7067\times10^{-14}$ | $3.9179\times10^{-13}$ |
 
 **[ALGEBRA]** The root ratios converge fast: $4.9585$, $4.7575$, $4.7984$, $4.7898$, $4.7916$. The limit is exact, and it is not the value one gets by taking $x/y\to0$.
 
@@ -1034,7 +1036,7 @@ $$
 
 | question | answer | tag |
 |---|---|---|
-| does the shifted relation predict a fourth mass? | yes, $7.78779\times10^{-26}$ kg | [ALGEBRA] |
+| does the shifted relation predict a fourth mass? | yes, $1.4275\times10^{-18}$ | [ALGEBRA] |
 | does that mass exist? | no, the region is closed | [MEASURED] |
 | are the three leptons related? | **yes, one symmetric constraint, any two give the third** | [ALGEBRA]+[MEASURED] |
 | is the electron recovery independent of $Q=2/3$? | no, but it is not empty either; §15.8 | [ALGEBRA] |
@@ -1109,7 +1111,7 @@ m_j=M_f\left(1+\sqrt2\,k_f\cos\left(\frac{2\pi j}{3}+\delta_f\right)\right)^{2},
 \qquad j=1,2,3,
 $$
 
-with three parameters: the scale $M_f$ (a mass), the coefficient $k_f$, and the phase $\delta_f$. Read in this note's variable the same statement is $\sqrt{\rho_j}=\mu\left(1+\sqrt2\,k_f\cos\left(2\pi j/3+\delta_f\right)\right)$ with $\rho_j=m_j/m_1$, and the scale $M_f$ is what drops out of every ratio; the two forms carry one statement and differ only in where the scale is written and in whether the root is taken. He states the two properties that matter. Any triple needs three parameters, so the form is general. And Koide's relation becomes $\frac13\left(1+k_f^{2}\right)$, so it fixes $k_f$ and is independent of $\delta_f$. The measured values are $k_L=1$ for the leptons, $k_D\approx1.08$ and $k_U\approx1.25$ for the down and up quarks at $2$ GeV, and $k_\nu\le0.81$ for neutrinos.
+with three parameters: the scale $M_f$ (a mass), the coefficient $k_f$, and the phase $\delta_f$. Read in this note's variable the same statement is $\sqrt{\rho_j}=\mu\left(1+\sqrt2\,k_f\cos\left(2\pi j/3+\delta_f\right)\right)$ with $\rho_j=m_j/m_1$, and the scale $M_f$ is what drops out of every ratio; the two forms carry one statement and differ only in where the scale is written and in whether the root is taken. He states the two properties that matter. Any triple needs three parameters, so the form is general. And Koide's relation becomes $\frac13\left(1+k_f^{2}\right)$, so it fixes $k_f$ and is independent of $\delta_f$. The measured values are $k_L=1$ for the leptons, $k_D\approx1.08$ and $k_U\approx1.25$ for the down and up quarks at $6.5352\times10^{-20}$, and $k_\nu\le0.81$ for neutrinos.
 
 | quantity | this section | §14 | relation |
 |---|---|---|---|
@@ -1239,19 +1241,19 @@ Two consequences.
 - $k\le\sqrt2$ is the point at which the window closes at $\delta=0$; beyond it no triple of positive roots exists. That is 14.4's $Q\le1$ again.
 - Roots may be allowed to go negative, as 1111.7232 does for the strange–charm–bottom tuple. In this language that is $\delta$ outside the window, and the triple then sits on the far side of the cone of 14.8. The parametrisation does not care; only positivity does.
 
-One measurement of the distance to the boundary is worth recording, since it is exact and slightly surprising. With the up-quark masses at $2$ GeV the coefficient is $k=1.2430$, the phase is $\delta=0.0743$ rad, and the boundary sits at $0.0816$ rad. **The up sector lies $0.4^{\circ}$ from the value of $\delta$ at which $m_u$ vanishes.** That is not a new coincidence: it is another way of saying $m_u/m_t\approx1.3\times10^{-5}$, seen from the node. It does explain why the up-sector phase is the most sensitive number in the table of 16.7: it is read off a root that is nearly zero.
+One measurement of the distance to the boundary is worth recording, since it is exact and slightly surprising. With the up-quark masses at $6.5352\times10^{-20}$ the coefficient is $k=1.2430$, the phase is $\delta=0.0743$ rad, and the boundary sits at $0.0816$ rad. **The up sector lies $0.4^{\circ}$ from the value of $\delta$ at which $m_u$ vanishes.** That is not a new coincidence: it is another way of saying $m_u/m_t\approx1.3\times10^{-5}$, seen from the node. It does explain why the up-sector phase is the most sensitive number in the table of 16.7: it is read off a root that is nearly zero.
 
 ### 16.7 The measured values, sector by sector
 
 **[MEASURED]** The two shape parameters, extracted from the masses and compared with the short fractions the literature proposes:
 
-| sector | masses (kg) | $k$ | $\delta$ (rad) | $Q$ | target | gap |
+| sector | masses | $k$ | $\delta$ (rad) | $Q$ | target | gap |
 |---|---|---|---|---|---|---|
-| charged leptons | $9.109\times10^{-31}$, $1.884\times10^{-28}$, $3.168\times10^{-27}$ | $0.99999$ | $0.222230$ | $0.6666605$ | $2/9=0.222222$ | $7.4\times10^{-6}$ |
-| up | $3.85\times10^{-30}$, $2.26\times10^{-27}$, $3.079\times10^{-25}$ | $1.2438$ | $0.074395$ | $0.848981$ | $2/27=0.074074$ | $3.2\times10^{-4}$ |
-| down | $8.33\times10^{-30}$, $1.67\times10^{-28}$, $7.47\times10^{-27}$ | $1.0931$ | $0.110033$ | $0.731658$ | $4/27=0.148148$ | $3.8\times10^{-2}$ |
+| charged leptons | $1.6697\times10^{-23}$, $3.4534\times10^{-21}$, $5.8069\times10^{-20}$ | $0.99999$ | $0.222230$ | $0.6666605$ | $2/9=0.222222$ | $7.4\times10^{-6}$ |
+| up | $7.0571\times10^{-23}$, $4.1426\times10^{-20}$, $5.6438\times10^{-18}$ | $1.2438$ | $0.074395$ | $0.848981$ | $2/27=0.074074$ | $3.2\times10^{-4}$ |
+| down | $1.5269\times10^{-22}$, $3.0611\times10^{-21}$, $1.3693\times10^{-19}$ | $1.0931$ | $0.110033$ | $0.731658$ | $4/27=0.148148$ | $3.8\times10^{-2}$ |
 
-The lepton row is the relation of §1 restated. The up row is a genuine near-hit at the $0.4\%$ level: $\delta_U$ is $2/27$ to three parts in a thousand, which is what suggests $\delta_L/3$. The down row fails by $26\%$, and it is also the row whose inputs are the least well determined: with the alternative set $d=8.82\times10^{-30}$, $s=2.1\times10^{-28}$ kg the phase moves to $0.1257$, still far from $4/27$. **So the phase pattern is two for three, and the failure is in the sector with the worst mass measurements.** That is the honest reading, and it is weaker than the relation $Q=2/3$, which is one for one at six parts in a million.
+The lepton row is the relation of §1 restated. The up row is a genuine near-hit at the $0.4\%$ level: $\delta_U$ is $2/27$ to three parts in a thousand, which is what suggests $\delta_L/3$. The down row fails by $26\%$, and it is also the row whose inputs are the least well determined: with the alternative set $d=8.82\times10^{-30}$, $s=3.8493\times10^{-21}$ the phase moves to $0.1257$, still far from $4/27$. **So the phase pattern is two for three, and the failure is in the sector with the worst mass measurements.** That is the honest reading, and it is weaker than the relation $Q=2/3$, which is one for one at six parts in a million.
 
 ### 16.8 The one systematic attempt: $\delta$ from hypercharge
 
@@ -1312,7 +1314,7 @@ $$
 | gap to $1/486$, absolute | $5.68\times10^{-6}$ |
 | gap, relative | $0.28\%$ |
 
-**The gap is $59$ times the uncertainty of $\kappa$.** The dominant input is the tau mass, $(3.167\,54\pm0.000\,21)\times10^{-27}$ kg, which moves $\kappa$ by $4.7\times10^{-5}$ relative per unit $\sigma$; the muon and electron masses move it by less than $10^{-11}$. So this is not a relation awaiting better masses. The data exclude it at about $59\sigma$.
+**The gap is $59$ times the uncertainty of $\kappa$.** The dominant input is the tau mass, $(5.8065\pm0.0004)\times10^{-20}$, which moves $\kappa$ by $4.7\times10^{-5}$ relative per unit $\sigma$; the muon and electron masses move it by less than $10^{-11}$. So this is not a relation awaiting better masses. The data exclude it at about $59\sigma$.
 
 **The strongest form of the claim, and why it fails.** $486$ is the only member of its neighbourhood with small prime factors: $486=2\cdot3^{5}$, against $485=5\cdot97$ and $484=2^{2}\cdot11^{2}$. A reader who argues that a combinatorial value must be a product of small primes has a point, and this is the best the claim can do. It does not survive the arithmetic, because the neighbourhood is dense and a denominator can always be found.
 

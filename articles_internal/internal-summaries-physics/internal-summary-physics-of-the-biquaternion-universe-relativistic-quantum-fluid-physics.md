@@ -91,12 +91,12 @@ The non-trivial claim is that the reverse map is *not* the inverse: the fluid da
 | vorticity | $\omega_{{\imath}{\jmath}}$ |
 | circulation quantum | $h/m$ |
 
-**The one-dimensional reverse map.** In one dimension the reverse map is a Hopf equation with a dispersive correction; the characteristics cross in finite time, and the KdV term regularises the crossing into solitons. The non-trivial claim is that the KdV equation is the one-dimensional reverse Madelung map with the quantum potential kept to first order in $\frac{h^{2}}{4\pi^{2}}$.
+**The one-dimensional reverse map.** In one dimension the reverse map is a Hopf equation with a dispersive correction; the characteristics cross in finite time, and the KdV term regularises the crossing into solitons. The non-trivial claim is that the KdV equation is the one-dimensional reverse Madelung map with the quantum potential kept to first order in $\frac{1}{4\pi^{2}}$.
 
 **Gross–Pitaevskii.** A superfluid or a BEC obeys
 
 $$
-i \frac{h}{2\pi}\,\partial_{t'}\Xi_{\mathrm{wfn}}=-\frac{h^{2}}{8\pi^{2}m}\Delta_\Phi\Xi_{\mathrm{wfn}}+V\Xi_{\mathrm{wfn}}+g|\Xi_{\mathrm{wfn}}|^{2}\Xi_{\mathrm{wfn}},
+i \frac{1}{2\pi}\,\partial_{t'}\Xi_{\mathrm{wfn}}=-\frac{1}{8\pi^{2}m}\Delta_\Phi\Xi_{\mathrm{wfn}}+V\Xi_{\mathrm{wfn}}+g|\Xi_{\mathrm{wfn}}|^{2}\Xi_{\mathrm{wfn}},
 $$
 
 which is the reverse map with a local interaction. The healing length and the vortex core are the two scales that the map produces.
@@ -111,21 +111,21 @@ which is the reverse map with a local interaction. The healing length and the vo
 
 $$
 \boxed{\;\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\varepsilon_{\mathrm{wrd}}\,e_t\;}\qquad
-\rho_{\mathrm{num}}=\varrho^{2},\quad S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}},\quad \varepsilon_{\mathrm{wrd}}=\pm1 .
+\rho_{\mathrm{num}}=\varrho^{2},\quad S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}},\quad \varepsilon_{\mathrm{wrd}}=\pm1 .
 $$
 
 **The two fluid equations.**
 
 $$
-\Bigl(\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\Bigr)^{2}-|\nabla S_{\tilde\Xi}|^{2}=m^{2}-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi\varrho}{\varrho},
+\Bigl(\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\Bigr)^{2}-|\nabla S_{\tilde\Xi}|^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi\varrho}{\varrho},
 $$
 
 $$
 E^{2}-|\vec p|^{2}=m^{2}+2mQ_{\mathrm{qnt}},\qquad
-Q_{\mathrm{qnt}}=-\frac{h^{2}}{8\pi^{2}m}\frac{\Box_\Phi\varrho}{\varrho}.
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\Box_\Phi\varrho}{\varrho}.
 $$
 
-**The non-trivial claim.** The quantum potential is the *only* term that distinguishes the fluid from a classical relativistic fluid. It is a function of the density alone, and it is $O(\frac{h^{2}}{4\pi^{2}})$. Every other fluid quantity is classical.
+**The non-trivial claim.** The quantum potential is the *only* term that distinguishes the fluid from a classical relativistic fluid. It is a function of the density alone, and it is $O(\frac{1}{4\pi^{2}})$. Every other fluid quantity is classical.
 
 **The equation of motion.**
 
@@ -240,7 +240,7 @@ $$
 **The current algebra.** The word has four factors and the algebra has three independent bilinears, and the whole observable content of the fluid is that mismatch. The three are the current, the spin and the norm:
 
 $$
-J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi,\qquad s=\rho_{\mathrm{num}}\frac{h}{4\pi}\,i\vec u_s,\qquad N=\varrho^{2}e^{2i\theta}.
+J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi,\qquad s=\rho_{\mathrm{num}}\frac{1}{4\pi}\,i\vec u_s,\qquad N=\varrho^{2}e^{2i\theta}.
 $$
 
 **The non-trivial claim.** The phase and the spin never meet in one bilinear. A current cannot carry spin information and a spin cannot carry phase information, not by arrangement but because the two factors are of types no single quadratic product reaches at once. The fourth bilinear re-reads the scale and the boost, so it duplicates the first.
@@ -288,7 +288,7 @@ $$
 
 $$
 Q_{\mathrm{qnt}}\propto\frac{1}{m}\to\infty,\qquad
-\frac{d\vec p}{dt}=\frac{h^{2}}{8\pi^{2}E}\vec\nabla_\Phi\Bigl(\frac{\Box_\Phi\varrho}{\varrho}\Bigr).
+\frac{d\vec p}{dt}=\frac{1}{8\pi^{2}E}\vec\nabla_\Phi\Bigl(\frac{\Box_\Phi\varrho}{\varrho}\Bigr).
 $$
 
 **The non-trivial claim.** The massless fluid has no quantum potential in the usual sense, because the Bohm force diverges as $1/m$ while the momentum vanishes. The correct massless reading is a null fluid with a degenerate rank-four density matrix, and the corpus constructs it. An agent that takes the $m\to0$ limit of the massive formulas gets nonsense.
@@ -301,7 +301,7 @@ $$
 
 $$
 \tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r},\qquad
-Q_{\mathrm{qnt}}=-\frac{h^{2}}{8\pi^{2}m}\frac{\Box_\Phi\varrho}{\varrho},
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}m}\frac{\Box_\Phi\varrho}{\varrho},
 $$
 
 $$

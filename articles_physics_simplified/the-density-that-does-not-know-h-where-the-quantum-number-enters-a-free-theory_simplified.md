@@ -1,5 +1,7 @@
 # __The Density That Does Not Know $h$: Where the Quantum Number Enters a Free Theory__
 
+<!-- migration: dimensional audit. The article's subject is the passage between the six units and the ratios, so it keeps the constants as symbols and the dimensions as letters; setting them to one would delete its argument. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
+
 ----> <a href="../articles_physics/the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

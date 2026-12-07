@@ -1,5 +1,7 @@
 # __Eight Masses from Four Numbers: The Chekanov–Kjellerstrand Systems Read Against the Frame and Against the Size of Their Library__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Status, added after the scalar census.** The ledger audited here is twenty-four real components with twelve survivors, and that count needs a separate right doublet that the model does not have: the neutral sector has two vacua and no third scalar. **The current census is $\Xi(\mathbf4,\mathbf1,\mathbf2)$ with sixteen real components plus $H(\mathbf1,\mathbf2,\tfrac12)$ with four, of which twelve are eaten and eight survive** (*The Scalar Content*). The arithmetic below is left as it was, as a record of the count that the census replaced.
 
 
@@ -225,7 +227,7 @@ The second system has two inputs and eight outputs, which is a stronger claim th
 
 ### The accumulation, which is the paper's own failure
 
-[ALGEBRA] The deviations do not cancel. They have the same sign for the first five steps, so they add. The product of the eight constants times the electron mass is $1.5631\times10^{-25}$ kg against a measured $Z$ mass of $1.6256\times10^{-25}$ kg, a shortfall of $3.8\%$. The papers quote $1.56566\times10^{-25}$ for the same product, which is the same shortfall computed with a slightly different phase; the difference between the two numbers is not material to the argument.
+[ALGEBRA] The deviations do not cancel. They have the same sign for the first five steps, so they add. The product of the eight constants times the electron mass is $2.8652\times10^{-18}$ against a measured $Z$ mass of $2.9797\times10^{-18}$, a shortfall of $3.8\%$. The papers quote $1.56566\times10^{-25}$ for the same product, which is the same shortfall computed with a slightly different phase; the difference between the two numbers is not material to the argument.
 
 [PUBLISHED] The papers state the failure themselves and repair it by rerunning the search with the measured mass at each step. That repair raises the total rank from $118$ to $126$ and destroys the claim's shape: a chain that must be fed the measured mass at every rung is not a chain that predicts the top.
 
@@ -309,7 +311,7 @@ The papers' statistical claim is a single comparison. It is recomputed here from
 
 [ALGEBRA] The smearing is not arbitrary. Each constant is displaced uniformly inside a window whose half-width is a multiple of its own experimental error, and the multiple grows with the mass: twenty for the up quark, forty for the down, sixty for the strange, and so on to one hundred and eighty for the Higgs.
 
-[ALGEBRA] The windows are wide. The up-quark window is $\pm2.5\times10^{-30}$ kg on a mass of $3.85\times10^{-30}$ kg, and the down-quark window is $\pm4.99\times10^{-30}$ kg on $8.38\times10^{-30}$ kg. Recomputation gives the two intervals as $[1.36,\,6.35]\times10^{-30}$ kg and $[3.39,\,1.34\times10^{-29}]$ kg, and they overlap. The paper states that the construction prevents overlap and so preserves the hierarchy of masses. For the two lightest quarks it does not, on the paper's own error bars.
+[ALGEBRA] The windows are wide. The up-quark window is $\pm4.5825\times10^{-23}$ on a mass of $7.0571\times10^{-23}$, and the down-quark window is $\pm9.1467\times10^{-23}$ on $1.5361\times10^{-22}$. Recomputation gives the two intervals as $[2.4929\times10^{-23},\,1.164\times10^{-22}]$ and $[6.2139\times10^{-22},\,2.4562\times10^{-22}]$, and they overlap. The paper states that the construction prevents overlap and so preserves the hierarchy of masses. For the two lightest quarks it does not, on the paper's own error bars.
 
 [ALGEBRA] So the null is "the same table, perturbed by up to two-thirds at the light end", and the ordering is preserved only in the mean. That makes the test stronger than a narrow perturbation, not weaker: the real constants keep their simple systems while values displaced by tens of percent keep them less often.
 
@@ -359,16 +361,16 @@ One fact settles the matter without any statistics, and the papers print both ha
 
 [ALGEBRA] The two systems claim to describe the same eight masses. They do not agree with each other, and the disagreement is not small.
 
-| mass (kg) | system (a) | system (b) | measured | (a) against (b) |
+| mass | system (a) | system (b) | measured | (a) against (b) |
 |---|---|---|---|---|
-| $m_u$ | $3.95751\times10^{-30}$ | $3.77924\times10^{-30}$ | $3.85055\times10^{-30}$ | $5.0\%$ |
-| $m_d$ | $8.48547\times10^{-30}$ | $8.09329\times10^{-30}$ | $8.37851\times10^{-30}$ | $4.7\%$ |
-| $m_s$ | $1.66679\times10^{-28}$ | $1.60796\times10^{-28}$ | $1.66679\times10^{-28}$ | $3.6\%$ |
-| $m_c$ | $2.27289\times10^{-27}$ | $2.18198\times10^{-27}$ | $2.26933\times10^{-27}$ | $4.1\%$ |
-| $m_b$ | $7.46935\times10^{-27}$ | $7.16452\times10^{-27}$ | $7.45687\times10^{-27}$ | $4.2\%$ |
-| $m_t$ | $3.07197\times10^{-25}$ | $2.95776\times10^{-25}$ | $3.07616\times10^{-25}$ | $3.8\%$ |
-| $m_W$ | $1.43249\times10^{-25}$ | $1.37762\times10^{-25}$ | $1.43271\times10^{-25}$ | $3.8\%$ |
-| $m_Z$ | $1.62536\times10^{-25}$ | $1.56309\times10^{-25}$ | $1.62557\times10^{-25}$ | $3.8\%$ |
+| $m_u$ | $7.2541\times10^{-23}$ | $6.9273\times10^{-23}$ | $7.0581\times10^{-23}$ | $5.0\%$ |
+| $m_d$ | $1.5554\times10^{-22}$ | $1.4835\times10^{-22}$ | $1.5358\times10^{-22}$ | $4.7\%$ |
+| $m_s$ | $3.0552\times10^{-21}$ | $2.9474\times10^{-21}$ | $3.0552\times10^{-21}$ | $3.6\%$ |
+| $m_c$ | $4.1662\times10^{-20}$ | $3.9996\times10^{-20}$ | $4.1597\times10^{-20}$ | $4.1\%$ |
+| $m_b$ | $1.3691\times10^{-19}$ | $1.3133\times10^{-19}$ | $1.3668\times10^{-19}$ | $4.2\%$ |
+| $m_t$ | $5.6309\times10^{-18}$ | $5.4216\times10^{-18}$ | $5.6386\times10^{-18}$ | $3.8\%$ |
+| $m_W$ | $2.6258\times10^{-18}$ | $2.5252\times10^{-18}$ | $2.6262\times10^{-18}$ | $3.8\%$ |
+| $m_Z$ | $2.9793\times10^{-18}$ | $2.8651\times10^{-18}$ | $2.9797\times10^{-18}$ | $3.8\%$ |
 
 [ALGEBRA] Each column fits the measurement on its own. The two columns differ by four percent. Both statements cannot describe one structure.
 
@@ -442,7 +444,7 @@ Two relations in the corpus look similar to the papers' chain and are not.
 
 [ALGEBRA] In the papers, $m_H$ is one of the nineteen and a measured input. Every quark mass is a multiple of it, so it is the single source of the mass scale.
 
-[ALGEBRA] In the frame, the $2.23\times10^{-25}$ kg state is an output. The scalar sector has twenty-four real components against twelve broken generators, so twelve survive; the two neutral states mix through the potential, and the lighter of the two is the observed scalar. Its mass is a function of the quartics and of the mixing angle, and the frame computes neither.
+[ALGEBRA] In the frame, the $4.0876\times10^{-18}$ state is an output. The scalar sector has twenty-four real components against twelve broken generators, so twelve survive; the two neutral states mix through the potential, and the lighter of the two is the observed scalar. Its mass is a function of the quartics and of the mixing angle, and the frame computes neither.
 
 [ALGEBRA] The consequence for the count is immediate. The papers' first system uses $m_H$ as input, and $m_H$ is entry nineteen. A reduction that consumes the Higgs mass has not eliminated entry nineteen; it has made the six quark masses functions of it. The count falls by six and no more, and the fall is real only if the relations are.
 
@@ -478,7 +480,7 @@ The second system begins at the electron and stops before the muon. That omissio
 
 [PUBLISHED] The muon and the tau do not enter the chain. The papers report two separate formulas for them, and describe both results as slightly outside the modern experimental uncertainties: $1.88354\times10^{-28}$ for the muon against a measured $1.88352\times10^{-28}$, and $3.16626\times10^{-27}$ for the tau against a measured $3.16761\times10^{-27}$.
 
-[ALGEBRA] Recomputation gives $+1.783\times10^{-33}$ kg and $-1.408\times10^{-30}$ kg. The muon lands within one standard deviation of the measurement and the tau misses it by about nine.
+[ALGEBRA] Recomputation gives $+3.2682\times10^{-26}$ and $-2.5809\times10^{-23}$. The muon lands within one standard deviation of the measurement and the tau misses it by about nine.
 
 [PUBLISHED] The electrons fare worse: the paper states that no relation linking $m_e$ to $m_H$ was found unless the electron's error was inflated, and it therefore takes $m_e$ as free input.
 

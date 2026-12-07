@@ -34,13 +34,13 @@ to one density. It states the boxed result
 $$
 S\equiv\int d^{4}r_{\Phi}\;\mathcal L,
 \qquad
-[S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]=ML^{2}T^{-1},
+[S]=\text{action}=\left[\frac{1}{2\pi}\right]=[h]=ML^{2}T^{-1},
 $$
 
 and it draws three consequences: the integral is linear, so every count of the density survives it; the dimension is
 fixed twice over, by the density and by the measure; and the integral is not a convenience but the object that is
 varied, exponentiated and continued. It also states what the integral *adds* — a functional, a variational principle,
-a phase $e^{2\pi iS/h}$ and a boundary term — and what it does not add, which is a row. The article is explicitly an
+a phase $e^{2\pi iS}$ and a boundary term — and what it does not add, which is a row. The article is explicitly an
 instance of the more general *The Complete Action of a Model: The Integral of Any Density*, and it says so.
 
 **The second article, and what it owns.** *The Model: One Lagrangian, Three Carriers, and One Charge* writes
@@ -53,7 +53,7 @@ S=\int\mathrm{d}^{4}r\;\mathrm{Sc}\Bigl[-\tfrac14\tilde F\tilde F^{\natural}
 -\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\tilde\Xi^{\natural}\tilde\Xi)\bigr)^{2}\Bigr],
 $$
 
-with $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi iq}{h}\tilde A_\Phi$. It says of itself that it
+with $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$. It says of itself that it
 is "the object the whole category is about, written once: one functional, five terms, three carriers, one abelian
 charge, four free numbers". It derives the current, the field equation and the stress, and it lists its absences. It
 states no measure convention beyond "$\mathrm{d}^4r$ is the four-volume element", no dimension of the action, and no
@@ -213,18 +213,18 @@ sets $m_1=0$, because its photon is the Maxwell field; the parent ledger keeps t
 zero, because its scalar sector is a doublet. *Four Numbers, Two Units, and the Fifth Number the Other Branch Needs*
 states both counts and the rule that produces them; the Model's article prints only its own.
 
-**The two units.** $h$ multiplies no row and $c$ is one. $h$ appears in $2\pi q/h$ and in the mass frequencies $m/h$; $c$
+**The two units.** $h$ multiplies no row and $c$ is one. $h$ appears in $2\pi q$ and in the mass frequencies $m$; $c$
 is the conversion between $r'_{t}$ and $t'$. The census test is the one the action
 articles use: a parameter multiplies a row's coefficient, a unit does not. So the functional has four parameters and
 two unit conversions, and a count of six would be a count in the wrong kind.
 
-**One charge, and its normalisation.** The Model's vertex coefficient is $2\pi q/h$; the Standard Model's is $e$. The
+**One charge, and its normalisation.** The Model's vertex coefficient is $2\pi q$; the Standard Model's is $e$. The
 two symbols are the same physical coupling in two normalisations,
 
 $$
-\frac{2\pi q}{h}=e
+2\pi q=e
 \qquad\Longrightarrow\qquad
-q=\frac{h}{2\pi}\,e=\hbar e ,
+q=\frac{1}{2\pi}\,e=\hbar e ,
 $$
 
 which is why the Model's $q$ carries $[e][h]$ in the table above and why "one charge" is a statement about *one
@@ -254,7 +254,7 @@ category's own step: a consistent object that neither parent derives.
 three carriers:
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i q}{h}\tilde A_\Phi .
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i q\tilde A_\Phi .
 $$
 
 **Why minimal coupling is the unique local choice.** Replace the phase locally,
@@ -267,7 +267,7 @@ order $q^{2}$. So the placement is forced, and $q$ is the constant in both the s
 
 **The three appearances of $q$, and why they are one.** It appears in the derivative, in the conserved current that
 varying $\tilde A_\Phi$ produces, and in each vertex when the derivative is expanded. The Model's §*The Current,
-Derived* shows the variation producing one current with the same $2\pi q/h$, and §*The Field Equation and the
+Derived* shows the variation producing one current with the same $2\pi q$, and §*The Field Equation and the
 Conservation* shows $(\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi=0$ as an identity, not an equation of motion. The
 equality of the three is the Ward identity at tree level.
 
@@ -344,7 +344,7 @@ article that does is *A Particular Case of the SMEFT Lagrangian*.
 Each check is arithmetic a reader can repeat. All are made with $h$ carried.
 
 1. **One constant of action, four disguises.** $2\pi\nu_{1/2}=m_{1/2}/\hbar$,
-   $4\pi^{2}\nu_0^{2}=(m_0/\hbar)^{2}$, $2\pi q/h=q/\hbar$, and the phase $e^{2\pi iS/h}=e^{iS/\hbar}$, with
+   $4\pi^{2}\nu_0^{2}=(m_0/\hbar)^{2}$, $2\pi q=q/\hbar$, and the phase $e^{2\pi iS}=e^{iS/\hbar}$, with
    $\hbar=h/2\pi$. The Model writes every $2\pi$ explicitly and never names $\hbar$. That is the corpus's convention
    and it is internally consistent — except in the phase, which is **O1**.
 2. **The row arithmetic.** $5+1+43=49$, and the sibling ledger's $5+3+41=49$. The difference is rows $48$–$49$, which
@@ -369,18 +369,18 @@ Each item is a small, checkable discrepancy or silence found while writing this 
 of the two articles. Their actions are one line each, and none is taken here.
 
 **O1. The phase, missing its $2\pi$, in exactly two files.** The Model's §*The dimensions, term by term* writes the
-exponential as $e^{iS/h}$; the action articles write $e^{2\pi iS/h}$. Counted over the physics folder, ten files write
-the literal $e^{2\pi iS/h}$ and two write $e^{iS/h}$ — the Model and *Four Numbers*, which is the Model's companion.
-With $h$ the Planck constant, as the same articles' $2\pi q/h$ implies, the two displays differ by a factor $2\pi$ in
+exponential as $e^{iS}$; the action articles write $e^{2\pi iS}$. Counted over the physics folder, ten files write
+the literal $e^{2\pi iS}$ and two write $e^{iS}$ — the Model and *Four Numbers*, which is the Model's companion.
+With $h$ the Planck constant, as the same articles' $2\pi q$ implies, the two displays differ by a factor $2\pi$ in
 the exponent, and the phase is wrong by a $2\pi$ in exactly the two files of one family. *Action:* one character in two
-files, $e^{2\pi iS/h}$.
+files, $e^{2\pi iS}$.
 
 **O2. The instance is never named.** The Model does not cite *The Complete Action of the Standard Model* or the
 general article, and the general article's §*Two Instances* names the Standard Model and the primordial model only. The
 corpus therefore has three densities of this kind and a general article that lists two. *Action:* add the Model as a
 third instance, and one Further Reading line in the Model article.
 
-**O3. $q$ and $e$ are one coupling in two normalisations.** The Model's vertex is $2\pi q/h$, the display's is $e$, so
+**O3. $q$ and $e$ are one coupling in two normalisations.** The Model's vertex is $2\pi q$, the display's is $e$, so
 $q=\hbar e$. "One charge" is true and the count "four" is right, but a reader comparing the Model's four to the parent
 ledger's four cannot see that the charge entries are the same number in two units. *Action:* one sentence in the
 Model's Conventions giving the relation.
@@ -411,8 +411,8 @@ claim.
 | $S_{\text{Model}}$ | its integral, $\int\mathrm{d}^{4}r_\Phi\,\mathcal L_{\text{Model}}$ |
 | $\mathrm{d}^{4}r$ | the four-volume element of the Model's and QED's writing, $\mathrm{d}^{4}r_\Phi$, dimension $L^{3}T$ |
 | $\mathrm{d}^{4}r_\Phi$ | the corpus's measure, four lengths, dimension $L^{4}$ |
-| $\tilde\nabla_{\mathrm{gco},\Phi}$ | $\tilde\nabla_\Phi+\frac{2\pi iq}{h}\tilde A_\Phi$, the one covariant derivative |
-| $\nu_{1/2},\ \nu_0$ | $m_{1/2}/h$, $m_0/h$; $2\pi\nu=m/\hbar$ |
+| $\tilde\nabla_{\mathrm{gco},\Phi}$ | $\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$, the one covariant derivative |
+| $\nu_{1/2},\ \nu_0$ | $m_{1/2}$, $m_0$; $2\pi\nu=m/\hbar$ |
 | $\varpi_{\mathrm{cpl}}$ | the quartic coupling, $1/\hbar$ in the corpus's grading |
 | $\hbar$ | written $h/2\pi$ everywhere in the corpus and named here only because this note is internal |
 | $5+1+43$ | the census arithmetic of this branch; the sibling's is $5+3+41$ |

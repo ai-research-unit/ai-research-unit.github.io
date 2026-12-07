@@ -21,7 +21,7 @@
 $$
 \tilde\Xi=A\,e^{i\theta_{\mathrm{pha}}}\,\xi ,
 \qquad
-S=\frac{h}{2\pi}\,\theta_{\mathrm{pha}} ,
+S=\frac{1}{2\pi}\,\theta_{\mathrm{pha}} ,
 $$
 
 with $A>0$ real and central, $S$ the action, real and central, and $\xi$ a module element taken locally constant. The limit is the regime
@@ -30,13 +30,13 @@ $$
 \varepsilon_{\mathrm{ad}}=\frac{1}{2\pi\nu_{\Phi}L}=\frac{h}{2\pi p\,L}\longrightarrow 0 ,
 $$
 
-where $L$ is the length over which $A$ varies and $\nu_{\Phi}=\frac{|\vec p|}{h}$. The parameter is the length of one radian of the phase, $1/(2\pi\nu_{\Phi})$, over the amplitude's length; no reduced length and no barred letter enters. The limit is $L\gg1/(2\pi\nu_{\Phi})$, which is $L$ large against one radian of the phase.
+where $L$ is the length over which $A$ varies and $\nu_{\Phi}=|\vec p|$. The parameter is the length of one radian of the phase, $1/(2\pi\nu_{\Phi})$, over the amplitude's length; no reduced length and no barred letter enters. The limit is $L\gg1/(2\pi\nu_{\Phi})$, which is $L$ large against one radian of the phase.
 
 **What survives.** The phase obeys the eikonal equation and the amplitude obeys a transport equation. The momentum is the phase gradient, $\vec p=\nabla S$, the velocity is a function of the momentum, and the ray is a characteristic of the eikonal.
 
 **What fails, and the refusals are part of the definition.** The limit does not commute with superposition: the sum of two rays is not a ray. It does not select a subalgebra of $\mathbb{B}$, so it is not a contraction to the centre. It does not produce a state: a ray and a density are not elements of the module. At a caustic the amplitude diverges, $\varepsilon_{\mathrm{ad}}$ is not small, and the ray picture ends.
 
-**Three things the limit is not.** It is not $\varepsilon_{\mathrm{cls}}\to0$ at fixed mass, which deepens the mass term, $\nu_m=\frac{m}{h}\to\infty$, while it softens the bracket. It is not $\varepsilon_{\mathrm{cls}}\to0$ at fixed wave number, which drives $\beta=|v|\to0$ and returns a member of the non-relativistic family. It is not the statement that the equation is classical, because a classical field equation is still a wave equation and still has rays to be found.
+**Three things the limit is not.** It is not $\varepsilon_{\mathrm{cls}}\to0$ at fixed mass, which deepens the mass term, $\nu_m=m\to\infty$, while it softens the bracket. It is not $\varepsilon_{\mathrm{cls}}\to0$ at fixed wave number, which drives $\beta=|v|\to0$ and returns a member of the non-relativistic family. It is not the statement that the equation is classical, because a classical field equation is still a wave equation and still has rays to be found.
 
 ### The Non-Quantum Approximation
 
@@ -54,7 +54,7 @@ where $L$ is the length over which $A$ varies and $\nu_{\Phi}=\frac{|\vec p|}{h}
 
 ### Why the Limit Needs a Phase
 
-**A limit on an amplitude and a phase needs both.** The step that orders the equation is the comparison of $\nabla S$ with $\frac{h}{2\pi}\nabla\ln A$. Where there is no phase there is nothing to compare.
+**A limit on an amplitude and a phase needs both.** The step that orders the equation is the comparison of $\nabla S$ with $\frac{1}{2\pi}\nabla\ln A$. Where there is no phase there is nothing to compare.
 
 **Three of the four free sectors have a phase.** The Schrödinger field is central on its central branch, with the angle $\theta_{\mathrm{pha}}$. The Klein–Gordon field is central, with the same angle. The Dirac field has the angle inside its four-factor word.
 
@@ -75,7 +75,7 @@ $$
 
 For the Dirac field the word keeps all four factors, $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$. For the Proca field the free word is $\varrho\tilde U_{\Psi,\mathrm b}$ on the spacelike branch and $\varepsilon_{\mathrm{wrd}} ir\tilde U_{\Psi,\mathrm b}$ on the timelike one, with no phase; the coupled word is $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, with one.
 
-**Step two: name the three wave numbers and the two lengths.** $\nu_m=\frac{m}{h}$, $\nu_t'=\frac{E}{h}$, $\vec\nu_{\Phi}=\frac{\vec p}{h}$, then the length of one radian of the phase, $1/(2\pi\nu_{\Phi})$, and $L$. Introduce no wave number that absorbs none of the mass, the momentum or the energy.
+**Step two: name the three wave numbers and the two lengths.** $\nu_m=m$, $\nu_t'=E$, $\vec\nu_{\Phi}=\vec p$, then the length of one radian of the phase, $1/(2\pi\nu_{\Phi})$, and $L$. Introduce no wave number that absorbs none of the mass, the momentum or the energy.
 
 **Step three: rescale, and rescale nothing else.** Write
 
@@ -84,7 +84,7 @@ y_k=\frac{r_k}{L} ,
 \qquad
 \tau=\frac{r'_t}{L}=\frac{t}{L} ,
 \qquad
-\Theta=\varepsilon_{\mathrm{ad}}\,\theta_{\mathrm{pha}}=\frac{2\pi \varepsilon_{\mathrm{ad}}\,S}{h} ,
+\Theta=\varepsilon_{\mathrm{ad}}\,\theta_{\mathrm{pha}}=2\pi \varepsilon_{\mathrm{ad}}\,S ,
 \qquad
 \chi=A ,
 $$
@@ -113,7 +113,7 @@ $$
 
 with $\mathcal{V}=\left(\partial_\tau\Theta_0,-\nabla_y\Theta_0\right)$ the ray's direction. The imaginary slot is the transport, and it is exact at every order, which is why it never appears in this table.
 
-**Step five: check the eikonal against the symbol.** Replace $\partial_{\imath}$ by $i\pi_{\imath}$, with $\pi_{\imath}=h\nu_{\imath}+ϙ A_{\imath}$, and write the symbol $\sigma(\pi)$. The order-$\varepsilon_{\mathrm{ad}}^{0}$ equation must be $\det\sigma(\partial S)=0$.
+**Step five: check the eikonal against the symbol.** Replace $\partial_{\imath}$ by $i\pi_{\imath}$, with $\pi_{\imath}=\nu_{\imath}+ϙ A_{\imath}$, and write the symbol $\sigma(\pi)$. The order-$\varepsilon_{\mathrm{ad}}^{0}$ equation must be $\det\sigma(\partial S)=0$.
 
 **Two rules govern this step, and both are consequences of the order of the equation.**
 
@@ -129,7 +129,7 @@ $$
 
 **Three warnings, and each one is a way to write a wrong display.**
 
-Never expand the algebra in $\frac{h}{2\pi}$. The algebra carries no $\frac{h}{2\pi}$; it carries $\nu_m$, and a limit on $\frac{h}{2\pi}$ at fixed mass is a limit on $1/\nu_m$, which stiffens the propagator.
+Never expand the algebra in $\frac{1}{2\pi}$. The algebra carries no $\frac{1}{2\pi}$; it carries $\nu_m$, and a limit on $\frac{1}{2\pi}$ at fixed mass is a limit on $1/\nu_m$, which stiffens the propagator.
 
 Never let a varying amplitude pass as a symbol. A symbol exists at a mode, and a mode has a constant amplitude. Where the amplitude curves, the discarded term is $\Box_\Phi A/A$, which no function of the wave number can hold.
 
@@ -183,7 +183,7 @@ The Fourier-plus-variational triple is useful only for coupled Dirac and coupled
 | Schrödinger, free | *The Lagrangian and the Schrödinger Equation in Polar Variables* | the same pair from the action; the rotor–boost cross term is not optional |
 | Schrödinger, coupled | *The Coupled Schrödinger Equation in Biquaternionic Polar Variables* | the covariant pair, $Q$ unchanged, the kinetic momentum |
 | Schrödinger, coupled | *The Lagrangian and the Coupled Schrödinger Equation in Polar Variables* | the covariant Lagrangian and the shifted canonical pair |
-| Schrödinger, coupled | *The Fourier Transform and the Coupled Schrödinger Equation in Biquaternionic Form* | the symbol is the free symbol at $\pi_{\imath}=h\nu_{\imath}+ϙ A_{\imath}$, residual zero |
+| Schrödinger, coupled | *The Fourier Transform and the Coupled Schrödinger Equation in Biquaternionic Form* | the symbol is the free symbol at $\pi_{\imath}=\nu_{\imath}+ϙ A_{\imath}$, residual zero |
 | Klein–Gordon, free | *The Klein–Gordon Equation in Biquaternionic Polar Variables* | the exact pair, mass shell plus $2mQ$ |
 | Klein–Gordon, free | *The Lagrangian and the Klein–Gordon Equation in Polar Variables* | the chart action with $g_{ab}$ and the $\cosh$/$\sinh$ structure |
 | Klein–Gordon, free | *The Fourier Transform and the Klein–Gordon Equation in Biquaternionic Polar Variables* | $Q$ priced on four shapes, $0.000$ to $1155.53$ |
@@ -292,11 +292,11 @@ The Fourier-plus-variational triple is useful only for coupled Dirac and coupled
 
 | article | what it carries for the limit | worth |
 |---|---|---|
-| *The Schrödinger Equation in Biquaternionic Polar Variables* | the exact pair: continuity for $\varrho^{2}$ and Hamilton–Jacobi with $Q=-\frac{h^{2}}{4\pi^{2}}(\Delta_\Phi \varrho/\varrho)/(2m)$, the central collapse being Madelung's | the limit's whole content |
+| *The Schrödinger Equation in Biquaternionic Polar Variables* | the exact pair: continuity for $\varrho^{2}$ and Hamilton–Jacobi with $Q=-\frac{1}{4\pi^{2}}(\Delta_\Phi \varrho/\varrho)/(2m)$, the central collapse being Madelung's | the limit's whole content |
 | *The Lagrangian and the Schrödinger Equation in Polar Variables* | the same pair from the action, with the rotor–boost cross term, and the finding that dropping the cross term leaves no general solution | the limit's content, with a warning |
 | *The Fourier Transform and the Schrödinger Equation in Biquaternionic Form* | the symbol is one element, its zero set two real points, even about $h_t$ and not about zero: no second time derivative, hence no mass shell | the approximation's structure |
 | *The Fourier Transform and the Schrödinger Equation in Biquaternionic Polar Variables* | the symbol's word fails exactly on the spectrum; the phase is a character and the rotor is not | the approximation's reading |
-| *The Lagrangian and the Schrödinger Equation in Momentum Space* | the fixed-frequency action is the symbol; the Legendre slope is $\frac{h}{2\pi}$, so the inversion is single-valued | the action at a mode |
+| *The Lagrangian and the Schrödinger Equation in Momentum Space* | the fixed-frequency action is the symbol; the Legendre slope is $\frac{1}{2\pi}$, so the inversion is single-valued | the action at a mode |
 | *The Schrödinger Equation in Biquaternionic Form* | the equation and its flow | precondition |
 | *The Lagrangian and the Schrödinger Equation* | the action and its Noether charge | precondition |
 
@@ -315,15 +315,15 @@ The Fourier-plus-variational triple is useful only for coupled Dirac and coupled
 **Write the central word and substitute.** With $h_t e_t+i\vec h_\Psi$ the Hamiltonian and $H=\vec p^{2}/2m+V$,
 
 $$
-i \frac{h}{2\pi}\,\partial_t\Xi_{\mathrm{wfn}}=-\frac{h^{2}}{8\pi^{2}m}\Delta_\Phi\Xi_{\mathrm{wfn}}+V\Xi_{\mathrm{wfn}} ,
+i \frac{1}{2\pi}\,\partial_t\Xi_{\mathrm{wfn}}=-\frac{1}{8\pi^{2}m}\Delta_\Phi\Xi_{\mathrm{wfn}}+V\Xi_{\mathrm{wfn}} ,
 \qquad
-\Xi_{\mathrm{wfn}}=A\,e^{\frac{2\pi iS}{h}} .
+\Xi_{\mathrm{wfn}}=A\,e^{2\pi iS} .
 $$
 
 **The two real equations are exact, and neither is approximate.**
 
 $$
-\partial_t S+\frac{|\nabla S|^{2}}{2m}+V-\frac{h^{2}}{8\pi^{2}m}\frac{\Delta_\Phi A}{A}=0 ,
+\partial_t S+\frac{|\nabla S|^{2}}{2m}+V-\frac{1}{8\pi^{2}m}\frac{\Delta_\Phi A}{A}=0 ,
 \qquad
 \partial_t A^{2}+\nabla\cdot\left(\frac{A^{2}\nabla S}{m}\right)=0 .
 $$
@@ -356,7 +356,7 @@ and the transport is untouched, because it never contained $Q$. The gradient of 
 
 **This is the cleanest family in the corpus for the limit.** The coupling enters only the phase bracket, because a central scalar cannot reach the scale, the boost axis or the rotor axis. So the covariant pair is the free pair with two substitutions and no third change.
 
-**The Fourier element article carries the sharpest single statement of the family.** The coupled symbol is exactly the free symbol at $\pi_{\imath}=h\nu_{\imath}+ϙ A_{\imath}$. Translation and nothing else. The consequence for the limit is immediate: the eikonal is the free eikonal with the kinetic momentum, and the curvature enters one order later.
+**The Fourier element article carries the sharpest single statement of the family.** The coupled symbol is exactly the free symbol at $\pi_{\imath}=\nu_{\imath}+ϙ A_{\imath}$. Translation and nothing else. The consequence for the limit is immediate: the eikonal is the free eikonal with the kinetic momentum, and the curvature enters one order later.
 
 **The Fourier polar article carries the warning.** A symbol is a model of a constant bracket. Where the connection is chirped, the mode count rises from one to twenty-seven, so the symbol is no longer a description of the field. A limit that needs a symbol needs a connection that is slowly varying on the scale $L$, and no article states that condition.
 
@@ -365,9 +365,9 @@ and the transport is untouched, because it never contained $Q$. The gradient of 
 **Substitute the covariant derivative into the word, not into the answer.**
 
 $$
-\mathcal A^{\mathrm{gco}}_t=\mathcal A_t-\frac{2\pi iϙ}{h}\digamma_{\mathrm{pot}} ,
+\mathcal A^{\mathrm{gco}}_t=\mathcal A_t-2\pi iϙ\digamma_{\mathrm{pot}} ,
 \qquad
-\mathcal A^{\mathrm{gco}}_k=\mathcal A_k+\frac{2\pi iϙ}{h}A_k ,
+\mathcal A^{\mathrm{gco}}_k=\mathcal A_k+2\pi iϙA_k ,
 $$
 
 each addition a central imaginary number, so only the phase bracket moves.
@@ -390,7 +390,7 @@ $$
 
 which is the Lorentz force: the two terms that do not fit its pattern cancel because $\vec v$ is parallel to $\vec\pi$.
 
-**Write the shift as one substitution.** $h\nu_{\imath}\mapsto\pi_{\imath}=h\nu_{\imath}+ϙ A_{\imath}$. Every formula of the limit is then the free formula with $\pi$ in place of $\frac{h}{2\pi} k$, and the only new object is the curvature.
+**Write the shift as one substitution.** $\nu_{\imath}\mapsto\pi_{\imath}=\nu_{\imath}+ϙ A_{\imath}$. Every formula of the limit is then the free formula with $\pi$ in place of $\frac{1}{2\pi} k$, and the only new object is the curvature.
 
 ## Family 3: The Klein–Gordon Equation, Free
 
@@ -421,13 +421,13 @@ which is the Lorentz force: the two terms that do not fit its pattern cancel bec
 $$
 \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\Xi_t=0 ,
 \qquad
-\Xi_t=\varrho\,e^{\frac{2\pi iS}{h}}\,\varepsilon_{\mathrm{wrd}} e_t .
+\Xi_t=\varrho\,e^{2\pi iS}\,\varepsilon_{\mathrm{wrd}} e_t .
 $$
 
 **The pair, exact.**
 
 $$
-\left(\frac{\partial S}{\partial r'_t}\right)^{2}-|\nabla S|^{2}=m^{2}-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi \varrho}{r} ,
+\left(\frac{\partial S}{\partial r'_t}\right)^{2}-|\nabla S|^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{r} ,
 \qquad
 \nabla\cdot\left(\rho_{\mathrm{num}}\nabla S\right)-\frac{\partial}{\partial r'_t}\left(\rho_{\mathrm{num}}\frac{\partial S}{\partial r'_t}\right)=0 .
 $$
@@ -469,13 +469,13 @@ so the truncation is a shift of the mass shell by the quantum potential, and the
 **The covariant derivative factors on a central field.**
 
 $$
-\tilde\nabla_{\mathrm{gco},{\imath}}\left(\varrho\,e^{\frac{2\pi iS}{h}}e_t\right)=e^{\frac{2\pi iS}{h}}\left(\partial_{\imath} \varrho+i \varrho\kappa^{\mathrm{kin}}_{\imath}\right)e_t ,
+\tilde\nabla_{\mathrm{gco},{\imath}}\left(\varrho\,e^{2\pi iS}e_t\right)=e^{2\pi iS}\left(\partial_{\imath} \varrho+i \varrho\kappa^{\mathrm{kin}}_{\imath}\right)e_t ,
 $$
 
 so the pair is the free pair with $\pi$.
 
 $$
-\left(\partial_{r'_t}S-ϙ a'_t\right)^{2}-\left|\nabla S+ϙ\vec A\right|^{2}=m^{2}-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi \varrho}{r} ,
+\left(\partial_{r'_t}S-ϙ a'_t\right)^{2}-\left|\nabla S+ϙ\vec A\right|^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{r} ,
 $$
 
 $$
@@ -554,7 +554,7 @@ The spin's rate is the rotor's angular rate $\vec\Omega_{\mathrm r}$, the same o
 
 | article | what it carries for the limit | worth |
 |---|---|---|
-| *The Coupled Dirac Equation in Biquaternionic Polar Variables* | $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_{\Phi}+\frac{ϙ}{h}\tilde A_{\Phi}$; the mass shell as a translated hyperboloid of unchanged radius; the local transformation moves the angle and nothing else; the spin is locally invariant | the limit's whole content |
+| *The Coupled Dirac Equation in Biquaternionic Polar Variables* | $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_{\Phi}+ϙ\tilde A_{\Phi}$; the mass shell as a translated hyperboloid of unchanged radius; the local transformation moves the angle and nothing else; the spin is locally invariant | the limit's whole content |
 | *The Lagrangian and the Coupled Dirac Equation in Polar Variables* | the chart action with one velocity; seven momenta vanishing or fixed; six constraints | the limit's constraints |
 | *The Lagrangian and the Coupled Dirac Equation in Momentum Space* | the coupling's whole effect is a translation of the argument, residual zero; $N=\nu^{2}-\nu_m^{2}$ (reduced); the curvature prevents centrality, so the mode form is exact only at zero field strength | the approximation's exactness |
 | *The Fourier Transform and the Coupled Dirac Equation in Biquaternionic Form* | the symbol at $\pi$ | the approximation's structure |
@@ -577,9 +577,9 @@ The spin's rate is the rotor's angular rate $\vec\Omega_{\mathrm r}$, the same o
 **Substitute the covariant derivative, then read the shift off the phase bracket.**
 
 $$
-\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},{\imath}}\tilde\Xi=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi+\frac{2\pi iϙ}{h}A_{\imath} ,
+\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},{\imath}}\tilde\Xi=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi+2\pi iϙA_{\imath} ,
 \qquad
-\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_{\Phi}+\frac{ϙ}{h}\tilde A_{\Phi} .
+\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_{\Phi}+ϙ\tilde A_{\Phi} .
 $$
 
 **The mass shell is the translated hyperboloid.**
@@ -587,9 +587,9 @@ $$
 $$
 \kappa_t^{2}-|\vec\kappa|^{2}=-\nu_m^{2} ,
 \qquad
-\kappa_t=\frac{E+ϙ a'_t}{h} ,
+\kappa_t=E+ϙ a'_t ,
 \qquad
-\vec\kappa=\frac{\vec p+ϙ\vec A}{h} .
+\vec\kappa=\vec p+ϙ\vec A .
 $$
 
 **Then write the one sentence that separates this family from the scalar one.** No constant potential opens a gap: the radius is $\nu_m$ at every $\tilde A_{\Phi}$, so a constant potential translates the hyperboloid and does not deform it.
@@ -666,10 +666,10 @@ so on the shell three amplitudes are annihilated and the fourth is multiplied by
 
 | article | what it carries for the limit | worth |
 |---|---|---|
-| *The Fourier Transform and the Coupled Proca Equation in Biquaternionic Form* | the symbol is the free symbol's principal part at $\pi$ plus $\frac{2\pi iϙ}{h}F$; the curvature is multiplication and carries no $\pi$, so it stays out of the principal symbol; the mass sign is the flag below | the limit's structure |
+| *The Fourier Transform and the Coupled Proca Equation in Biquaternionic Form* | the symbol is the free symbol's principal part at $\pi$ plus $2\pi iϙF$; the curvature is multiplication and carries no $\pi$, so it stays out of the principal symbol; the mass sign is the flag below | the limit's structure |
 | *The Fourier Transform and the Coupled Proca Equation in Biquaternionic Polar Variables* | the symbol's locally invariant content is its obstruction; the symbol is even in $\pi$, so the ray dispersion has no preferred sign | the limit's connection structure |
-| *The Lagrangian and the Coupled Proca Equation in Momentum Space* | the Legendre inversion is two-valued, roots reflected about $\omega=-\frac{2\pi ϙ\digamma_{\mathrm{pot}}}{h}$; the constraint $a'_t=\vec\nu_{\Phi}\cdot\vec a/\nu_t'$; the absent $\pi_t^{2}$ | the limit's ray facts |
-| *The Coupled Proca Equation in Biquaternionic Polar Variables* | the four-factor word with a phase; the momentum shift $\frac{h}{2\pi}\kappa_{\imath}=p_{\imath}+ϙ A_{\imath}$; the local transformation as one coordinate's translation; the equation is second order with no primary constraint | the limit's precondition, then its word |
+| *The Lagrangian and the Coupled Proca Equation in Momentum Space* | the Legendre inversion is two-valued, roots reflected about $\omega=-2\pi ϙ\digamma_{\mathrm{pot}}$; the constraint $a'_t=\vec\nu_{\Phi}\cdot\vec a/\nu_t'$; the absent $\pi_t^{2}$ | the limit's ray facts |
+| *The Coupled Proca Equation in Biquaternionic Polar Variables* | the four-factor word with a phase; the momentum shift $\frac{1}{2\pi}\kappa_{\imath}=p_{\imath}+ϙ A_{\imath}$; the local transformation as one coordinate's translation; the equation is second order with no primary constraint | the limit's precondition, then its word |
 | *The Lagrangian and the Coupled Proca Equation in Polar Variables* | the action as a quadratic form in the eight gradients with a frame metric and mass potential $Rr^{2}$ | the limit's principal symbol in the chart |
 | *The Coupled Proca Equation in Biquaternionic Form* | the complex carrier, the covariant Lorenz condition, the two currents | the limit's precondition |
 | *The Lagrangian and the Coupled Proca Equation* | the mass term's exact invariance, the current, the field term's open normalization | precondition |
@@ -680,7 +680,7 @@ so on the shell three amplitudes are annihilated and the fourth is multiplied by
 
 **The Fourier element article carries the theorem.** The curvature term is a multiplication operator. It carries no $\pi$, so it cannot enter the principal symbol, so the eikonal is the free eikonal at $\pi$ and the curvature enters one order later. That is the limit and the approximation separated by the algebra, before any expansion is written.
 
-**The triple carries the ray facts in closed form.** Two roots reflected about $\omega=-\frac{2\pi ϙ\digamma_{\mathrm{pot}}}{h}$; the constraint $a'_t=\vec\nu_{\Phi}\cdot\vec a/\nu_t'$; the absent $\pi_t^{2}$. The first is the two-branch ray Hamiltonian with the classical energy shift. The second says the longitudinal amplitude has no independent ray. The third is the primary constraint.
+**The triple carries the ray facts in closed form.** Two roots reflected about $\omega=-2\pi ϙ\digamma_{\mathrm{pot}}$; the constraint $a'_t=\vec\nu_{\Phi}\cdot\vec a/\nu_t'$; the absent $\pi_t^{2}$. The first is the two-branch ray Hamiltonian with the classical energy shift. The second says the longitudinal amplitude has no independent ray. The third is the primary constraint.
 
 **The polar equation article carries the word, and the word is the limit's ansatz.** Its four factors are the amplitude, the phase, the boost and the rotor; the central brackets are the scale and the phase; the connection merges with them and cannot reach the frame. A limit written in this word has two orders and two frame constraints.
 
@@ -703,7 +703,7 @@ h\,\kappa_t=E+ϙ a'_t ,
 \qquad
  h\,\vec\kappa=\vec p+ϙ\vec A ,
 \qquad
-\pi_{\imath}=h\nu_{\imath}+ϙ A_{\imath} .
+\pi_{\imath}=\nu_{\imath}+ϙ A_{\imath} .
 $$
 
 **The eikonal is the free dispersion at $\pi$, and the curvature is the next order.**
@@ -711,7 +711,7 @@ $$
 $$
 \nu^{2}=\nu_m^{2} ,
 \qquad
-\sigma_{\mathrm{gco}}(\pi)=\sigma_{\mathrm{free}}(\pi)+\frac{2\pi iϙ}{h}F ,
+\sigma_{\mathrm{gco}}(\pi)=\sigma_{\mathrm{free}}(\pi)+2\pi iϙF ,
 \qquad
 \det\sigma_{\mathrm{free}}=\left(\nu^{2}-\nu_m^{2}\right)^{3}\left(-\nu_m^{2}\right) .
 $$
@@ -745,7 +745,7 @@ The first is the Lorenz plane, the second says the wave number is multiplied and
 
 ## Flagged Items
 
-**One display does not reduce to its companions.** The free Proca Fourier article gives $\sigma=(\nu^{2}-\nu_m^{2})\delta^{{\imath}}{}_{{\jmath}}-\nu^{{\imath}}\nu_{{\jmath}}$, with eigenvalues $\{\nu^{2}-\nu_m^{2},\nu^{2}-\nu_m^{2},\nu^{2}-\nu_m^{2},-\nu_m^{2}\}$. The coupled Proca Fourier article gives, with its $\pi$ the label read as $\nu$, $\sigma_{\mathrm{gco}}=(-\nu^{2}-\nu_m^{2})\delta^{{\imath}}{}_{{\jmath}}+\frac{2\pi iϙ}{h}F^{{\imath}}{}_{{\jmath}}-\nu^{{\imath}}\nu_{{\jmath}}$. At $F=0$ the first bracket is $-(\nu^{2}+\nu_m^{2})$, where the free article has $\nu^{2}-\nu_m^{2}$. The mass term is $-\nu_m^{2}$ in both, so the discrepancy is not a sign of the mass. The quadratic term carries opposite signs, and that difference decides where the zeros lie. Recomputed at $\nu_m=0.7$ and $\nu^{2}=0.45$: the free symbol has eigenvalues $\{-0.04,-0.04,-0.04,-0.49\}$, which is $\{\nu^{2}-\nu_m^{2}\}$ three times and $-\nu_m^{2}$ once, and the coupled display has $\{-0.94,-0.94,-0.94,-1.39\}$, which is $\{-(\nu^{2}+\nu_m^{2})\}$ three times and $-(2\nu^{2}+\nu_m^{2})$ once. On the shell, at $\nu^{2}=\nu_m^{2}=0.49$, the free symbol has $\{0,0,0,-0.49\}$ and the coupled display has $\{-0.98,-0.98,-0.98,-1.47\}$. The first has three zeros and the second has none, so the coupled display cannot carry the mass shell it claims. The coupled article's own shell sentence, $\nu^{2}=\nu_m^{2}$, is the convention in which its display is being read, and against that sentence the display fails. Its own summary states that at a constant connection the symbol is $-\pi^{2}$ times the identity, which its display does not give either. **One of the two displays is to be corrected, and the choice is the author's.** The audit records the discrepancy and does not patch it.
+**One display does not reduce to its companions.** The free Proca Fourier article gives $\sigma=(\nu^{2}-\nu_m^{2})\delta^{{\imath}}{}_{{\jmath}}-\nu^{{\imath}}\nu_{{\jmath}}$, with eigenvalues $\{\nu^{2}-\nu_m^{2},\nu^{2}-\nu_m^{2},\nu^{2}-\nu_m^{2},-\nu_m^{2}\}$. The coupled Proca Fourier article gives, with its $\pi$ the label read as $\nu$, $\sigma_{\mathrm{gco}}=(-\nu^{2}-\nu_m^{2})\delta^{{\imath}}{}_{{\jmath}}+2\pi iϙF^{{\imath}}{}_{{\jmath}}-\nu^{{\imath}}\nu_{{\jmath}}$. At $F=0$ the first bracket is $-(\nu^{2}+\nu_m^{2})$, where the free article has $\nu^{2}-\nu_m^{2}$. The mass term is $-\nu_m^{2}$ in both, so the discrepancy is not a sign of the mass. The quadratic term carries opposite signs, and that difference decides where the zeros lie. Recomputed at $\nu_m=0.7$ and $\nu^{2}=0.45$: the free symbol has eigenvalues $\{-0.04,-0.04,-0.04,-0.49\}$, which is $\{\nu^{2}-\nu_m^{2}\}$ three times and $-\nu_m^{2}$ once, and the coupled display has $\{-0.94,-0.94,-0.94,-1.39\}$, which is $\{-(\nu^{2}+\nu_m^{2})\}$ three times and $-(2\nu^{2}+\nu_m^{2})$ once. On the shell, at $\nu^{2}=\nu_m^{2}=0.49$, the free symbol has $\{0,0,0,-0.49\}$ and the coupled display has $\{-0.98,-0.98,-0.98,-1.47\}$. The first has three zeros and the second has none, so the coupled display cannot carry the mass shell it claims. The coupled article's own shell sentence, $\nu^{2}=\nu_m^{2}$, is the convention in which its display is being read, and against that sentence the display fails. Its own summary states that at a constant connection the symbol is $-\pi^{2}$ times the identity, which its display does not give either. **One of the two displays is to be corrected, and the choice is the author's.** The audit records the discrepancy and does not patch it.
 
 **The spin-one limit is not written.** The corpus has the spin-zero limit in *The Schrödinger Equation in the Non-Quantum Limit*, *The Coupled Schrödinger Equation in the Non-Quantum Limit* and *The Charged Schrödinger Fluid*, and the spin-half limit in *Relativistic Mechanics from the Dirac Wave*. The spin-one limit exists as raw material in the coupled Proca Fourier pair, in the polar equation article and in the triple, and no article assembles it.
 
@@ -771,12 +771,12 @@ The first is the Lorenz plane, the second says the wave number is multiplied and
 |---|---|
 | $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$ | the parameter of the non-quantum limit |
 | $L$ | the length over which the amplitude varies; from the state, not from the algebra |
-| $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$, $\nu_m=\frac{m}{h}$, $\nu_t'=\frac{E}{h}$ | the three wave numbers |
+| $\nu_{\Phi}=\lvert\vec p\rvert$, $\nu_m=m$, $\nu_t'=E$ | the three wave numbers |
 | $\mu=\nu_m/\nu_{\Phi}=1/(\gamma\beta)$ | the coefficient of the mass; a parameter, never an order in $\varepsilon_{\mathrm{ad}}$ |
-| $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}$ | the phase in radians |
+| $\theta_{\mathrm{pha}}=2\pi S$ | the phase in radians |
 | $A$, $\varrho$ | the amplitude, real and positive |
 | $\tilde U_{\Psi,\mathrm b}$, $\tilde u_{\mathrm r}$ | the Hermitian boost and the rotor of the word |
-| $\pi_{\imath}=h\nu_{\imath}+ϙ A_{\imath}$ | the shifted wave number; the kinetic momentum over $\frac{h}{2\pi}$ |
+| $\pi_{\imath}=\nu_{\imath}+ϙ A_{\imath}$ | the shifted wave number; the kinetic momentum over $\frac{1}{2\pi}$ |
 | $\sigma(\pi)$ | the symbol; the principal part at leading order |
 | $Q$ | the quantum potential; the term the limit drops, of relative size $\varepsilon_{\mathrm{ad}}^{2}$ |
 | $\rho=\lvert Q\rvert/(E-V)$ | the error of the approximation |

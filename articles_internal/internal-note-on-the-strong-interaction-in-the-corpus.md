@@ -1,5 +1,7 @@
 # Internal Note: The Strong Interaction in the Biquaternion Corpus
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## The Answer
 
 **The corpus transcribes the strong sector and constructs its near half, and here the boundary is a theorem.** The menu draws it: *The Strong Interaction* is one of the six parts of the category, and it holds twenty-four articles. The algebra reaches $\mathrm{SU}(2)$ and it does not reach $\mathrm{SU}(3)$. Colour is outside, and the exclusion is proved twice — by dimension and by module parity — so it is not an unfinished construction but a closed door with a price list beside it.
@@ -161,11 +163,11 @@ and its conservation is an identity, not an equation of motion. Baryon number is
 | Relation | Framework | Measured | Standing |
 |---|---|---|---|
 | Gell-Mann–Oakes–Renner | $m_\pi^2f_\pi^2=-(m_u+m_d)\langle\bar qq\rangle$, form supplied | the numbers | functional form native, scale imported |
-| Gell-Mann–Okubo | $m_N+m_Ξ=2256.9$ MeV | $\tfrac12(3m_\Lambda+m_\Sigma)=2270.1$ MeV | $0.6\%$, the accuracy of first-order breaking |
-| Proton mass | $1.6\times10^{-29}$ kg of current quark mass | $1.673\times10^{-27}$ kg | the difference is the conformal anomaly, not a sum |
-| Axion mass | $m_a=\Lambda^2/f_a$, i.e. $1.03\times10^{-41}$ kg at $f_a=10^{12}\ \mathrm{GeV}$ | cosmological bounds | form native, $\Lambda$ imported |
+| Gell-Mann–Okubo | $m_N+m_Ξ=7.3746\times10^{-20}$ | $\tfrac12(3m_\Lambda+m_\Sigma)=7.4178\times10^{-20}$ | $0.6\%$, the accuracy of first-order breaking |
+| Proton mass | $2.9328\times10^{-22}$ of current quark mass | $3.0666\times10^{-20}$ | the difference is the conformal anomaly, not a sum |
+| Axion mass | $m_a=\Lambda^2/f_a$, i.e. $1.888\times10^{-34}$ at $f_a=3.2676\times10^{-8}$ | cosmological bounds | form native, $\Lambda$ imported |
 
-**The proton mass is the part's best single paragraph, and it is a statement about what a mass is.** The mass is not a sum of masses: $1.6\times10^{-29}$ against $1.673\times10^{-27}$ kg, and the difference is the whole phenomenon. It is the conformal anomaly: a classical theory with no dimensionful parameter has a traceless energy–momentum tensor and the quantum theory does not. It is non-perturbative in a precise sense: $\Lambda_{\mathrm{QCD}}$ depends on the coupling as $e^{-2\pi/b_0\alpha_s}$, an essential singularity at $\alpha_s=0$, so no finite order produces it. And the proton's spin is a decomposition and not a fact: $\tfrac12=\tfrac12\delta\Sigma+L_q+J_g$ with $\delta\Sigma\approx0.32$.
+**The proton mass is the part's best single paragraph, and it is a statement about what a mass is.** The mass is not a sum of masses: $1.6\times10^{-29}$ against $3.0666\times10^{-20}$, and the difference is the whole phenomenon. It is the conformal anomaly: a classical theory with no dimensionful parameter has a traceless energy–momentum tensor and the quantum theory does not. It is non-perturbative in a precise sense: $\Lambda_{\mathrm{QCD}}$ depends on the coupling as $e^{-2\pi/b_0\alpha_s}$, an essential singularity at $\alpha_s=0$, so no finite order produces it. And the proton's spin is a decomposition and not a fact: $\tfrac12=\tfrac12\delta\Sigma+L_q+J_g$ with $\delta\Sigma\approx0.32$.
 
 **No measurement separates the framework from standard physics in this sector.** A test needs an input that is not algebra — a dynamics, a coupling, a scale, or a selection principle — and here the framework supplies the algebra, the representation theory and the invariant calculus, while the dynamics, the couplings and the scale all arrive from outside.
 
@@ -294,7 +296,7 @@ and its conservation is an identity, not an equation of motion. Baryon number is
 
 **18. The Spin–Charge Hilbert Space and the SU(3) Supermultiplets in Biquaternionic Form..** The tensor product $\mathcal{H}_S\otimes\mathcal{H}_Q\otimes\mathcal{H}_\infty$; the dimensions $(2l+1)(2\bar l+1)$; the three standings; and the line that matters for the ceiling — the charge factor carries $\mathrm{SU}(3)$ and the algebra does not. (the programme's bridge, built on top of the wall)
 
-**19. SU(3) Representations and the Gell-Mann–Okubo Mass Formula in Biquaternionic Form..** The degree formula and the mod $3$ rule; the Okubo ansatz and its first-order truncation; the two sum rules; $4.0233\times10^{-27}$ against $4.0468\times10^{-27}$ kg; and the boundary — group theory plus measured masses, not colour in the algebra. (bookkeeping without colour)
+**19. SU(3) Representations and the Gell-Mann–Okubo Mass Formula in Biquaternionic Form..** The degree formula and the mod $3$ rule; the Okubo ansatz and its first-order truncation; the two sum rules; $4.0233\times10^{-27}$ against $7.4178\times10^{-20}$; and the boundary — group theory plus measured masses, not colour in the algebra. (bookkeeping without colour)
 
 **20. The Gluon: An Octet Inside the Carrier's Group..** The three obstructions named; the two prices computed — the octonion route and the enlarged carrier; and what is reached: the free constituent, its two helicities, and the form of the non-abelian vertex. (the octet, and the price list)
 
@@ -359,7 +361,7 @@ grep -cE '\\partial/\\partial R\^|d/dR\^' \
 
 The output is `0`. The exit status is $1$, because `grep -c` returns $1$ when it counts nothing, and counting nothing is the expected result here.
 
-**What the commands do not show.** They show that the file exists, that the part holds twenty-four articles, that the list is the menu's, that every entry on it is a file, and that no index is raised. They do not show that any statement in this note is right. The numerical claims it rests on — the local transformation test $17.1838\to17.3970$, the Gell-Mann–Okubo pair $2256.9$ and $2270.1$ MeV, the proton's $9.0$ against $938.3$ MeV, the spin decomposition and $\delta\Sigma\approx0.32$ — are the articles' own numbers and are not recomputed here. They carry the articles' standing, not this note's.
+**What the commands do not show.** They show that the file exists, that the part holds twenty-four articles, that the list is the menu's, that every entry on it is a file, and that no index is raised. They do not show that any statement in this note is right. The numerical claims it rests on — the local transformation test $17.1838\to17.3970$, the Gell-Mann–Okubo pair $2256.9$ and $7.4178\times10^{-20}$, the proton's $9.0$ against $3.066\times10^{-20}$, the spin decomposition and $\delta\Sigma\approx0.32$ — are the articles' own numbers and are not recomputed here. They carry the articles' standing, not this note's.
 
 ## Summary
 

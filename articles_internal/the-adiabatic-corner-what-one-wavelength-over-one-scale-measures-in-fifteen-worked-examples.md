@@ -67,7 +67,7 @@ $\lambda_{\Phi}$ is one full turn of the phase. $\lambda_{m}$ is the Compton wav
 the length below which a one-particle description fails. The limit needs one *radian* of phase, not one turn, so the
 length that enters is $\lambda_{\Phi}/(2\pi)$. The $2\pi$ is the angle and nothing else.
 
-For the electron, $\lambda_{m}=2.4263\times10^{-12}\ \mathrm{m}$ and $\lambda_{m}/(2\pi)=386.16\ \mathrm{fm}$.
+For the electron, $\lambda_{m}=5.9888\times10^{22}$ and $\lambda_{m}/(2\pi)=9.5316\times10^{21}$.
 
 ### 2.2 The length the state supplies
 
@@ -112,7 +112,7 @@ $$
 so that
 
 $$
-\varepsilon_{\mathrm{ad}}\sim\frac{h}{2\pi}\frac{\left\lvert\partial^{2}S\right\rvert}{\left\lvert\partial S\right\rvert^{2}}
+\varepsilon_{\mathrm{ad}}\sim\frac{1}{2\pi}\frac{\left\lvert\partial^{2}S\right\rvert}{\left\lvert\partial S\right\rvert^{2}}
 =\frac{\lambda_{\Phi}}{2\pi}\frac{\left\lvert\partial^{2}S\right\rvert}{\left\lvert\partial S\right\rvert},
 $$
 
@@ -128,13 +128,13 @@ $\lambda_{\Phi}$.
 
 ### 2.4 The three lengths for the electron, numerically
 
-At $\beta=0.01$, $\nu_{\Phi}=4.1215\times10^{9}\ \mathrm{m^{-1}}$, so $\lambda_{\Phi}/(2\pi)=38.614\ \mathrm{pm}$.
+At $\beta=0.01$, $\nu_{\Phi}=4.1215\times10^{9}\ \mathrm{m^{-1}}$, so $\lambda_{\Phi}/(2\pi)=9.5311\times10^{23}$.
 
 | $L$ | $\varepsilon_{\mathrm{ad}}$ | verdict |
 |---|---|---|
-| $1\ \mathrm{pm}$ | $38.6$ | amplitude faster than phase, no ray picture |
-| $38.6\ \mathrm{pm}$ | $1$ | the boundary |
-| $1\ \mathrm{nm}$ | $3.86\times10^{-2}$ | holds, dropped term at $1.5\times10^{-3}$ of the scale |
+| $2.4683\times10^{22}$ | $38.6$ | amplitude faster than phase, no ray picture |
+| $9.5276\times10^{23}$ | $1$ | the boundary |
+| $2.4683\times10^{25}$ | $3.86\times10^{-2}$ | holds, dropped term at $1.5\times10^{-3}$ of the scale |
 | $1\ \mathrm{\mu m}$ | $3.86\times10^{-5}$ | holds comfortably |
 
 **The boundary is the only place the number matters.** For every $\varepsilon_{\mathrm{ad}}<1$ the corner holds locally, and the
@@ -144,8 +144,8 @@ question is only how far it holds. §4.5 shows that the answer is "not uniformly
 
 ### 3.1 The parent identity
 
-With $A_{\mathrm{mhv}}$ the real positive amplitude, $\theta_{\mathrm{pha}}=2\pi S/h$ the phase in radians, and
-$\nu_{m}=m/h$, the exact identity for every solution of the Dirac square of the chiral pair is
+With $A_{\mathrm{mhv}}$ the real positive amplitude, $\theta_{\mathrm{pha}}=2\pi S$ the phase in radians, and
+$\nu_{m}=m$, the exact identity for every solution of the Dirac square of the chiral pair is
 
 $$
 -\left[\left(\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)^{2}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}-4\pi^{2}\nu_{m}^{2}\right]
@@ -237,7 +237,7 @@ carries a direction, the eikonal ray carries a density.
 The real part at order two is the quantum potential. In the non-relativistic reduction,
 
 $$
-Q:=-\frac{h^{2}}{8\pi^{2}m}\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}},
+Q:=-\frac{1}{8\pi^{2}m}\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}},
 $$
 
 and the exact relation it comes from is one line:
@@ -262,15 +262,15 @@ So the dropped term is $\varepsilon_{\mathrm{ad}}^{2}$ times the kinetic scale, 
 A phase error is the useful currency. Integrate the dropped term along a ray of length $L$:
 
 $$
-\frac{2\pi\,\delta S}{h}=\frac{2\pi}{h}\int\left\lvert Q\right\rvert dt
-=\frac{2\pi}{h}\,\varepsilon_{\mathrm{ad}}^{2}\frac{p^{2}}{2m}\frac{L}{v}
+2\pi\,\delta S=2\pi\int\left\lvert Q\right\rvert dt
+=2\pi\,\varepsilon_{\mathrm{ad}}^{2}\frac{p^{2}}{2m}\frac{L}{v}
 =\varepsilon_{\mathrm{ad}}^{2}\frac{pL}{2\left(h/2\pi\right)}
 =\frac{\varepsilon_{\mathrm{ad}}}{2}.
 $$
 
 **Read the result.** Over a path on which the phase advances $1/\varepsilon_{\mathrm{ad}}$ radians, the error is $\varepsilon_{\mathrm{ad}}/2$ radians.
 The *fractional* error in the phase is $\varepsilon_{\mathrm{ad}}^{2}/2$, and that is the only number the corner owes. At
-$L=1\ \mathrm{nm}$ with $\varepsilon_{\mathrm{ad}}=3.86\times10^{-2}$, the phase error is $1.93\times10^{-2}$ rad and the fraction is
+$L=2.4683\times10^{25}$ with $\varepsilon_{\mathrm{ad}}=3.86\times10^{-2}$, the phase error is $1.93\times10^{-2}$ rad and the fraction is
 $7.46\times10^{-4}$.
 
 **Nothing else is disturbed.** The definitions $E=-\partial S/\partial t$ and $\mathbf p=\nabla S$ hold at every order,
@@ -361,7 +361,7 @@ tree-level diagram: the pattern's *envelope* is present in full at $\ell=0$ and 
 adiabatic counting.
 
 **The sharpest example is an interferometer.** LIGO's arm length is $4\ \mathrm{km}$ and its beam radius is
-$r\simeq6\ \mathrm{cm}$ at $\lambda=1064\ \mathrm{nm}$, so
+$r\simeq1.481\times10^{33}$ at $\lambda=2.6263\times10^{28}$, so
 
 $$
 \varepsilon_{\mathrm{ad}}=\frac{\lambda}{2\pi r}=\frac{1064\times10^{-9}}{2\pi\times0.06}=2.8\times10^{-6}.
@@ -424,7 +424,7 @@ $$
 r_{F}\sim\sqrt{\lambda L},
 $$
 
-which at $\lambda=500\ \mathrm{nm}$ and $L=1\ \mathrm{m}$ is $0.71\ \mathrm{mm}$. Paths outside that tube contribute
+which at $\lambda=1.2342\times10^{28}$ and $L=2.4683\times10^{34}$ is $1.7525\times10^{31}$. Paths outside that tube contribute
 with rapidly varying phase and cancel. That is the geometry behind the algebra of §4.3.
 
 ### 6.2 Quantum mechanics: adiabatic
@@ -433,7 +433,7 @@ Let the Hamiltonian depend on a parameter $R(t)$ and let the two levels be separ
 probability out of the instantaneous eigenstate is governed by
 
 $$
-\epsilon_{\mathrm{ad}}=\frac{h}{2\pi}\frac{\left\lvert\left\langle 1\right\rvert\partial_{t}\left\lvert 2\right\rangle\right\rvert}{\Delta E},
+\epsilon_{\mathrm{ad}}=\frac{1}{2\pi}\frac{\left\lvert\left\langle 1\right\rvert\partial_{t}\left\lvert 2\right\rangle\right\rvert}{\Delta E},
 $$
 
 the same ratio: a rate of change of the state's own description, over the gap that would have to be bridged. Small
@@ -529,16 +529,16 @@ function. The corner's domain is the region where $\varepsilon_{\mathrm{ad}}<1$,
 
 ### 7.6 Two slits: the fringes stay, the envelope goes
 
-Let the slits be $d=1\ \mathrm{mm}$ apart at $L=1\ \mathrm{m}$ with $\lambda=500\ \mathrm{nm}$. The fringe spacing is
+Let the slits be $d=2.4683\times10^{31}$ apart at $L=2.4683\times10^{34}$ with $\lambda=1.2342\times10^{28}$. The fringe spacing is
 
 $$
-\Delta y=\frac{\lambda L}{d}=0.50\ \mathrm{mm}.
+\Delta y=\frac{\lambda L}{d}=1.2342\times10^{31}.
 $$
 
 Two stationary paths, hence two phases, hence fringes. The corner keeps them, with relative error $\varepsilon_{\mathrm{ad}}^{2}$ where
 $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L_{\mathrm{slit}})$, and $L_{\mathrm{slit}}$ is the slit width.
 
-**What the corner drops is the single-slit envelope.** With slit width $a=0.1\ \mathrm{mm}$ the envelope has angular
+**What the corner drops is the single-slit envelope.** With slit width $a=2.4683\times10^{30}$ the envelope has angular
 half-width $\lambda/a=5.0\times10^{-3}$ rad, and its shape is the Fresnel diffraction pattern near the geometric edge.
 The envelope is the second variation about each path — the $\varepsilon_{\mathrm{ad}}^{2}$ term — and the corner sets it to a step:
 lit or not lit. **The fringes are order zero, the envelope is order two, and the table of §4.5 is the reason.**
@@ -548,7 +548,7 @@ needs the fringe *contrast* as a function of displacement may not, because the c
 
 ### 7.7 LIGO: $\varepsilon_{\mathrm{ad}}=2.8\times10^{-6}$, and it is still an interferometer
 
-Arm $4\ \mathrm{km}$, beam radius $6\ \mathrm{cm}$, $\lambda=1064\ \mathrm{nm}$:
+Arm $4\ \mathrm{km}$, beam radius $1.481\times10^{33}$, $\lambda=2.6263\times10^{28}$:
 
 $$
 \varepsilon_{\mathrm{ad}}=\frac{1064\times10^{-9}}{2\pi\times0.06}=2.8\times10^{-6}.
@@ -570,7 +570,7 @@ $$
 \Delta\theta\sim\left(\frac{\lambda}{a}\right)^{2/3},
 $$
 
-with $a$ the drop radius. At $a=1\ \mathrm{mm}$ and $\lambda=500\ \mathrm{nm}$ this is $6.3\times10^{-3}$ rad, or
+with $a$ the drop radius. At $a=2.4683\times10^{31}$ and $\lambda=1.2342\times10^{28}$ this is $6.3\times10^{-3}$ rad, or
 $0.36^{\circ}$, which is the order of the observed spacing of the supernumerary arcs.
 
 **The two corners here are row 4 and its repair.** Geometric optics ($\varepsilon_{\mathrm{ad}}\to0$) gives the angle; the $\varepsilon_{\mathrm{ad}}^{2}$
@@ -585,14 +585,14 @@ $$
 \left\lvert T\right\rvert\sim\exp\left(-\frac{2}{h/2\pi}\int\sqrt{2m\left(V-E\right)}\,dx\right).
 $$
 
-At $V=4\ \mathrm{eV}$ and $E\ll V$,
+At $V=1.307\times10^{-28}$ and $E\ll V$,
 
 $$
 \kappa=\frac{\sqrt{2m_{e}V}}{h/2\pi}=1.025\times10^{10}\ \mathrm{m^{-1}}=10.25\ \mathrm{nm^{-1}},
 $$
 
-so at $d=0.5\ \mathrm{nm}$ the exponent is $10.25$ and $\left\lvert T\right\rvert^{2}=3.5\times10^{-5}$. Per
-$0.1\ \mathrm{nm}$ the current changes by a factor $7.8$.
+so at $d=1.2341\times10^{25}$ the exponent is $10.25$ and $\left\lvert T\right\rvert^{2}=3.5\times10^{-5}$. Per
+$2.4683\times10^{24}$ the current changes by a factor $7.8$.
 
 **The reading, and the warning.** The exponent is the corner's phase continued to imaginary momentum, and it is
 *invisible at every order in $\varepsilon_{\mathrm{ad}}$*: it is $e^{-c/\varepsilon_{\mathrm{ad}}}$, whose Taylor series at $\varepsilon_{\mathrm{ad}}=0$ is zero. So the
@@ -762,8 +762,8 @@ row 1 in the coupling, and *less* quantum in the state.
    why that writing is not used. §2.3.
 2. $\hbar$ is finite. $\varepsilon_{\mathrm{ad}}\to0$ at fixed $h$ by $L\to\infty$; row 1 is the row that sends $\varepsilon_{\mathrm{cls}}\to0$. §2.3.
 3. The curvature identity. $\left\lvert\partial^{2}S\right\rvert/\left\lvert\partial S\right\rvert=1/L$. §2.3.
-4. The numbers at the boundary. $\lambda_{\Phi}/(2\pi)=38.614\ \mathrm{pm}$ at $\beta=0.01$; $\varepsilon_{\mathrm{ad}}=1$ at
-   $L=38.6\ \mathrm{pm}$. §2.4.
+4. The numbers at the boundary. $\lambda_{\Phi}/(2\pi)=9.5311\times10^{23}$ at $\beta=0.01$; $\varepsilon_{\mathrm{ad}}=1$ at
+   $L=9.5276\times10^{23}$. §2.4.
 5. The grading. The power of a bracket is the number of derivatives on the amplitude. §3.2.
 6. The error. $\varepsilon_{\mathrm{ad}}^{2}$ in the amplitude, $\varepsilon_{\mathrm{ad}}/2$ radians of phase over $L$, fraction $\varepsilon_{\mathrm{ad}}^{2}/2$.
    §4.4.
@@ -807,9 +807,9 @@ distinction is LIGO, where the light is a ray to three parts in a million and th
 | $L$ | the length over which the amplitude changes by order itself |
 | $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)$ | the adiabatic ratio, the corner's parameter |
 | $A_{\mathrm{mhv}}$ | the real positive amplitude of the state |
-| $\theta_{\mathrm{pha}}=2\pi S/h$ | the phase in radians |
+| $\theta_{\mathrm{pha}}=2\pi S$ | the phase in radians |
 | $\chi$ | the amplitude in scaled units, $A_{\mathrm{mhv}}$; and, in §5.3 and §7.10, the eikonal phase |
-| $Q$ | the quantum potential, $-\frac{h^{2}}{8\pi^{2}m}\Delta A_{\mathrm{mhv}}/A_{\mathrm{mhv}}$ |
+| $Q$ | the quantum potential, $-\frac{1}{8\pi^{2}m}\Delta A_{\mathrm{mhv}}/A_{\mathrm{mhv}}$ |
 | $\chi\left(\mathbf b\right)$, $\eta=Z\alpha/\beta$ | the eikonal phase at impact parameter $\mathbf b$, and the Coulomb parameter |
 | $r_{F}\sim\sqrt{\lambda L}$ | the Fresnel zone |
 | $\ell$, $k$ | loop order and adiabatic order in the double series |

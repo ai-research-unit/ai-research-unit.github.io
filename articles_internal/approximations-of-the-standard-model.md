@@ -1,9 +1,11 @@
 # The Approximations of the Standard Model
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Primordial
 Phase*, which does the same job above M_VR.
 >
-Everything here is below M_VR=250 TeV: the group is
+Everything here is below $M_{\mathrm{VR}}=8.1691\times10^{-15}$: the group is
 SU(3)_c×SU(2)_L×U(1)_Y, the vacuum is broken by the doublet, and the
 density is the eight-line, forty-nine-row, fifty-three-vertex, nineteen-parameter Lagrangian. The corpus's constant of action is 1/2π once the Planck unit is the unit; the loop expansion itself runs in α/π per loop.
 
@@ -46,7 +48,7 @@ Each coordinate is an independent small quantity, and each suppresses a differen
 |---|---|---|---|
 | ε_cls, the loop order | classical limit | loops, running, anomalies, vacuum polarisation, every loop-generated width | α_s/π = 3.75×10⁻² at the Z mass; α/π = 2.32×10⁻³ |
 | v, or p²/m² | non-relativistic limit | antiparticles, pairs, spin–orbit, Thomas | (Zα)² = 5.3×10⁻⁵ in hydrogen; v = 0.99942 for a muon at γ = 29.3 |
-| p/Λ | low energy | every operator of dimension five and above | 1.2×10⁻³ at p = 100 MeV if Λ = M_W; Λ unnamed |
+| p/Λ | low energy | every operator of dimension five and above | 1.2×10⁻³ at $p=3.2676\times10^{-21}$ if $\Lambda=M_W$; Λ unnamed |
 | α_s, α, y | perturbative | solitons, instantons, monopoles, confinement | α_s = 0.118 at the Z mass, order one at Λ_QCD |
 | 1/N with the gradient | mean-field limit | the quantum potential, fluctuations, the discrete spectrum | N = 3, so 1/N = 0.333 |
 | ε_ad = λ_Φ/(2πL), one radian of the phase's wavelength over the amplitude's scale | short-wavelength limit | interference, the fringe contrast of separated amplitudes | Zα = 7.3×10⁻³ |
@@ -82,7 +84,7 @@ Seven corners from six coordinates, and the arithmetic of that seven against tha
 | 2 | non-relativistic limit | v → 0 | 0 | (Zα)² = 5.3×10⁻⁵: turned, and turned hard |
 | 3 | classical non-relativistic limit | ε_cls → 0 then v → 0 | (0, 0) | α and Zα: both turned, order carries ½ |
 | 4 | short-wavelength limit | ε_ad = λ_Φ/(2πL) → 0 | 0 | Zα = 7.3×10⁻³: turned |
-| 5 | decoupling limit | p/Λ → 0 | 0 | 1.2×10⁻³ at 100 MeV if Λ = M_W; real distance unknown |
+| 5 | decoupling limit | p/Λ → 0 | 0 | 1.2×10⁻³ at $3.2676\times10^{-21}$ if $\Lambda=M_W$; real distance unknown |
 | 6 | mean-field limit | 1/N → 0 at fixed g_s²N | 0 | 1/N = 0.333: the dial is stuck, and no experiment moves it |
 | 7 | strong-coupling limit | 1/α_s → 0 | 0 | α_s(M_Z) = 0.118: reached only at Λ_QCD |
 
@@ -142,7 +144,7 @@ that gives the sharpest ray limit gives no quantum interference at all.
 discards is every operator of dimension five and above: the five-dimensional Weinberg term, the six-dimensional
 four-fermion and dipole terms, the whole SMEFT tower. It also *produces* the eight lines, since the census condition
 d≤4 is the truncation restated, so this corner is the premise of the expression and not merely a neighbour of it. If
-Λ is taken at M_W — the lightest scale at which new charged carriers would have been seen — a 100 MeV process has
+Λ is taken at M_W — the lightest scale at which new charged carriers would have been seen — a $3.2676\times10^{-21}$ process has
 p/Λ=1.2×10⁻³, and that is a lower bound on the distance and not the distance. The corpus's position is exact: Λ
 appears in none of the forty-nine rows and none of the nineteen parameters, and the theory is silent about its
 value. This is the corner the whole Standard Model is written in, because a renormalisable Lagrangian is a
@@ -166,7 +168,7 @@ up, is no better.
 convention exists for. What goes is the expansion itself and not a term of it: the corner is reached by not taking a
 limit, and what remains is computed by other means — the instanton weight e^(-2π/α_s), the θ angle that stops being
 a total derivative, confinement, the chiral condensate. The value is α_s(M_Z)=0.118 with α_s reaching order one at
-Λ_QCD=Λ₃=142 MeV, nearly three decades below the Z; the corner is not hypothetical but is where the theory lives at
+$\Lambda_{\mathrm{QCD}}=\Lambda_3=4.6401\times10^{-21}$, nearly three decades below the Z; the corner is not hypothetical but is where the theory lives at
 strong coupling, and every hadron is a resident. The error bar is absent, and this is the only such corner, because an
 error bar needs a series with a first neglected term and the corner deletes the series. The corpus's substitutes are
 three — a symmetry, a lattice spacing, large N — and none is general. The primordial note records the same
@@ -396,7 +398,7 @@ slots, which is where a corner article is actually needed.
 **Corner 7 gets nothing, and that is the result.** The strong-coupling corner's Standard Model content is the running
 article, the coefficient article, the Landau-pole article, the threshold article and the QCD category's 34 corner
 articles. Nothing remains that is both about this density and not already written, so the plan proposes none rather
-than a fifth restatement of $\Lambda_3=142$ MeV.
+than a fifth restatement of $\Lambda_3=4.64\times10^{-21}$.
 
 ### 14.1 Corner 1, the classical limit — three articles
 
@@ -418,8 +420,8 @@ corner, and the one process where the corner is unavailable for the carrier that
 
 | slot | title | slug | the claim |
 |---|---|---|---|
-| The Applications | *The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density* | `the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s` | the corner's value $5.3\times10^{-5}$ is a fact about a bound state bound by $13.6$ eV inside a carrier of $938$ MeV, a ratio $1.4\times10^{-8}$ that none of the nineteen parameters fixes: the best-tested corner in physics is the one this density cannot state without leaving itself, and the missing object is the proton |
-| The Applications | *The Threshold at 1.022 MeV: The Corner's Edge Is a Particle Threshold* | `the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold` | the corner deletes pairs, so it has an upper edge as well as a small parameter: above $2m_ec^2=1.022$ MeV the deleted antiparticle returns and the expansion is not inaccurate but inapplicable, the one corner in the corpus whose ceiling is a particle threshold rather than a matching scale |
+| The Applications | *The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density* | `the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s` | the corner's value $5.3\times10^{-5}$ is a fact about a bound state bound by $4.4439\times10^{-28}$ inside a carrier of $3.065\times10^{-20}$, a ratio $1.4\times10^{-8}$ that none of the nineteen parameters fixes: the best-tested corner in physics is the one this density cannot state without leaving itself, and the missing object is the proton |
+| The Applications | *The Threshold at One Point Zero Two Two: The Corner's Edge Is a Particle Threshold* | `the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold` | the corner deletes pairs, so it has an upper edge as well as a small parameter: above $2m_ec^2=3.3395\times10^{-23}$ the deleted antiparticle returns and the expansion is not inaccurate but inapplicable, the one corner in the corpus whose ceiling is a particle threshold rather than a matching scale |
 | Neighbouring Objects, Deformations and Branches Not Taken | *The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts* | `the-muon-at-gamma-equals-twenty-nine-point-three-one-coordinate-two-verdicts` | a muon in a storage ring at $\gamma=29.3$ has $v=0.99942$, so the same particle that supplies the most precise test of the loop corner sits $0.06\%$ from the speed of light and outside the velocity corner entirely: the corner's availability is a property of the process and not of the carrier, which is why an error bar quoted without its process is not an error bar |
 
 ### 14.3 Corner 3, the composite — three articles
@@ -429,8 +431,8 @@ two second-order equations whose difference is the half, and the nine carriers f
 
 | slot | title | slug | the claim |
 |---|---|---|---|
-| The Regulator and the Subtraction | *The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift* | `the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift` | the composite's own remainder is the product of the two coordinates' first corrections, $2.32\times10^{-3}\times5.3\times10^{-5}=1.2\times10^{-7}$ relative, which in hydrogen is $1.7\times10^{-6}$ eV against the Lamb shift's $4.4\times10^{-6}$ eV: the two corrections cannot be quoted separately without their product, and the composite's error bar is a measured quantity |
-| The Field Equation | *Two Second-Order Forms From One Dirac Equation: Where the Half Comes From* | `two-second-order-forms-from-one-dirac-equation-where-the-half-comes-from` | the two orders of the double cut leave two second-order equations for the same two-component spinor, and they differ by a term proportional to the commutator of two covariant derivatives — the spin–orbit piece: the $\tfrac12$ is the ratio of that commutator to the classical orbital term, which is why the difference is a measurable $4.5\times10^{-5}$ eV and not a convention |
+| The Regulator and the Subtraction | *The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift* | `the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift` | the composite's own remainder is the product of the two coordinates' first corrections, $2.32\times10^{-3}\times5.3\times10^{-5}=1.2\times10^{-7}$ relative, which in hydrogen is $5.5549\times10^{-35}$ against the Lamb shift's $1.4377\times10^{-34}$: the two corrections cannot be quoted separately without their product, and the composite's error bar is a measured quantity |
+| The Field Equation | *Two Second-Order Forms From One Dirac Equation: Where the Half Comes From* | `two-second-order-forms-from-one-dirac-equation-where-the-half-comes-from` | the two orders of the double cut leave two second-order equations for the same two-component spinor, and they differ by a term proportional to the commutator of two covariant derivatives — the spin–orbit piece: the $\tfrac12$ is the ratio of that commutator to the classical orbital term, which is why the difference is a measurable $1.4704\times10^{-33}$ and not a convention |
 | The Particular Cases | *Nine Carriers Have a Thomas Half and Three Do Not: The Corner That Needs a Rest Frame* | `nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame` | Thomas precession is a rotation of the comoving frame, so the composite corner is defined for the nine charged fermions and undefined for the three neutrinos: a corner whose domain is fixed by the only mass the minimal content does not supply, and the one place in the corpus where a composite limit has no value for a carrier the density nevertheless contains |
 
 ### 14.4 Corner 4, the short-wavelength limit — four articles
@@ -456,7 +458,7 @@ dimension-six coefficient that became a parameter.
 |---|---|---|---|
 | The Applications | *Fifty-Nine and One: What the Cut Removes and What It Cannot Bound* | `fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound` | dimension five holds one operator and dimension six holds fifty-nine, the tower has no last row, and the cut removes all sixty while bounding none: $\Lambda$ is named in no row and no parameter, so the truncation is exact in form and empty in content — which is what an effective theory at leading order is, and why this corner is the premise of the display rather than a move on it |
 | The Chain | *Matching Is One Computation Read Twice: Why the Tower Adds No Parameter* | `matching-is-one-computation-read-twice-why-the-tower-adds-no-parameter` | each coefficient of the tower is a function of the nineteen evaluated at the matching scale, so the count is nineteen at dimension four and nineteen at every order above it: the difference between a corner and a case in one line, since a case deletes a row and moves the count while a corner adds terms whose coefficients are already determined |
-| The Particular Cases | *Fermi's Constant: The Dimension-Six Coefficient That Became a Parameter* | `fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter` | $G_F=1.166\times10^{-5}$ GeV$^{-2}$ is a dimension-six coefficient and $G_F=1/(\sqrt2\,v^2)$ makes it a function of $v$ rather than an independent number: the tower's leading entry became, by the matching, the most accurately measured parameter of the weak sector — the cut's first casualty is a parameter of the display |
+| The Particular Cases | *Fermi's Constant: The Dimension-Six Coefficient That Became a Parameter* | `fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter` | $G_F=6.8889\times10^{48}$ is a dimension-six coefficient and $G_F=1/(\sqrt2\,v^2)$ makes it a function of $v$ rather than an independent number: the tower's leading entry became, by the matching, the most accurately measured parameter of the weak sector — the cut's first casualty is a parameter of the display |
 
 ### 14.6 Corner 6, the mean-field limit — three articles
 
@@ -512,16 +514,16 @@ information a limit destroys — which is where all seven corners converge and w
 
 ## 16. One correction made in this pass
 
-**$\Lambda_{\mathrm{QCD}}$ was quoted at $300$ MeV.** §4.7 read "$\Lambda_{\mathrm{QCD}}\approx300$ MeV, two and a
+**$\Lambda_{\mathrm{QCD}}$ was quoted at $9.8028\times10^{-21}$.** §4.7 read "$\Lambda_{\mathrm{QCD}}\approx9.8028\times10^{-21}$, two and a
 half decades below the $Z$", and §7 read "$\Lambda_{\mathrm{QCD}}/v=1.2\times10^{-3}$" and "§9's $m_u/\Lambda=0.007$",
-all three numbers computed from it. The corpus's running article gives $\Lambda_5=87$ MeV, $\Lambda_4=119$ MeV,
-$\Lambda_3=142$ MeV and $\Lambda_6=42$ MeV, and states that the invariance of $\Lambda$ holds per flavour number
-only, "which is why every $\Lambda$ below carries a subscript". The three sentences now read $\Lambda_3=142$ MeV,
+all three numbers computed from it. The corpus's running article gives $\Lambda_5=2.8428\times10^{-21}$, $\Lambda_4=3.8884\times10^{-21}$,
+$\Lambda_3=4.64\times10^{-21}$ and $\Lambda_6=1.3724\times10^{-21}$, and states that the invariance of $\Lambda$ holds per flavour number
+only, "which is why every $\Lambda$ below carries a subscript". The three sentences now read $\Lambda_3=4.64\times10^{-21}$,
 "nearly three decades below the $Z$", $5.8\times10^{-4}$ and $0.015$. The round $300$ is a two-loop value quoted
 without its scheme or its flavour number, and it survived here because it was never multiplied by anything.
 
 **Why this note owns the correction.** The strong sector's note records the disagreement in its §15, names this note
-as the source of the $300$ MeV, and declines to correct it because the corpus is not in its remit. The number is
+as the source of the $9.8028\times10^{-21}$, and declines to correct it because the corpus is not in its remit. The number is
 internal-note text and nothing else depends on it, so it is corrected here rather than left as a corpus defect with
 two owners and no fix.
 

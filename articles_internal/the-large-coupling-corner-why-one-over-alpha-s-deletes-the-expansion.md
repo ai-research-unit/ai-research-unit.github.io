@@ -31,7 +31,7 @@ implicit that a reader will otherwise get wrong. First, the reciprocal conventio
 by going *down* in energy, the opposite direction from the derivative cut. Second, "no error bar" is not the same as
 "no accuracy": there are exactly three controlled methods and the note should say what each costs. Third, the
 instanton weight is a function of $\alpha_s$, so the corner's own diagnostic moves across the corner: at $m_Z$ the
-weight is $10^{-23}$ and the instanton is invisible; at $1\ \mathrm{GeV}$ it is $10^{-6}$; at $\alpha_s=1$ it is
+weight is $10^{-23}$ and the instanton is invisible; at $3.2676\times10^{-20}$ it is $10^{-6}$; at $\alpha_s=1$ it is
 $10^{-3}$ and the instanton is the physics.
 
 **The plan.** §1 fixes the convention. §2 is the series and why it fails. §3 is dimensional transmutation and the
@@ -155,16 +155,16 @@ two-jet-like observable.
 
 **The numbers.**
 
-| $Q$ | $\left(\Lambda/Q\right)$ with $\Lambda=88\ \mathrm{MeV}$ | $\left(\Lambda/Q\right)^{2}$ |
+| $Q$ | $\left(\Lambda/Q\right)$ with $\Lambda=2.8755\times10^{-21}$ | $\left(\Lambda/Q\right)^{2}$ |
 |---|---|---|
-| $m_Z=91.19\ \mathrm{GeV}$ | $9.7\times10^{-4}$ | $9.3\times10^{-7}$ |
-| $10\ \mathrm{GeV}$ | $8.8\times10^{-3}$ | $7.7\times10^{-5}$ |
-| $2\ \mathrm{GeV}$ | $4.4\times10^{-2}$ | $1.9\times10^{-3}$ |
-| $1\ \mathrm{GeV}$ | $8.8\times10^{-2}$ | $7.7\times10^{-3}$ |
-| $500\ \mathrm{MeV}$ | $0.18$ | $3.1\times10^{-2}$ |
+| $m_Z=2.9797\times10^{-18}$ | $9.7\times10^{-4}$ | $9.3\times10^{-7}$ |
+| $3.2676\times10^{-19}$ | $8.8\times10^{-3}$ | $7.7\times10^{-5}$ |
+| $6.5352\times10^{-20}$ | $4.4\times10^{-2}$ | $1.9\times10^{-3}$ |
+| $3.2676\times10^{-20}$ | $8.8\times10^{-2}$ | $7.7\times10^{-3}$ |
+| $1.6338\times10^{-20}$ | $0.18$ | $3.1\times10^{-2}$ |
 
-**The table is the corner's boundary in one display.** Above $2\ \mathrm{GeV}$ the ambiguity is below a per cent;
-below $1\ \mathrm{GeV}$ it is a few per cent; at $500\ \mathrm{MeV}$ it is thirty per cent. The perturbative
+**The table is the corner's boundary in one display.** Above $6.5352\times10^{-20}$ the ambiguity is below a per cent;
+below $3.2676\times10^{-20}$ it is a few per cent; at $1.6338\times10^{-20}$ it is thirty per cent. The perturbative
 description degrades continuously, and the corner begins where the last column is of order one.
 
 ### 2.4 What "the expansion does not exist" means precisely
@@ -197,14 +197,14 @@ The quantum theory has one, and it comes from a dimensionless coupling. That is 
 
 ### 3.2 The arithmetic, and what it measures
 
-With $n_f=5$, $b_0=23/3=7.667$, $\alpha_s(m_Z)=0.1179$ and $m_Z=91.19\ \mathrm{GeV}$,
+With $n_f=5$, $b_0=23/3=7.667$, $\alpha_s(m_Z)=0.1179$ and $m_Z=2.9797\times10^{-18}$,
 
 $$
 \Lambda=91.19\times\exp\left(-\frac{2\pi}{7.667\times0.1179}\right)
-=91.19\times e^{-6.945}=88\ \mathrm{MeV}.
+=91.19\times e^{-6.945}=2.8755\times10^{-21}.
 $$
 
-The measured value is $\Lambda_{\overline{\mathrm{MS}}}^{(5)}=210\ \mathrm{MeV}$. The ratio is
+The measured value is $\Lambda_{\overline{\mathrm{MS}}}^{(5)}=6.862\times10^{-21}$. The ratio is
 
 $$
 \frac{88}{210}=0.42,
@@ -213,8 +213,8 @@ $$
 a factor of $2.4$. **That factor is the corner's precision when no lattice is available**: it is the higher-order
 ambiguity of a series that is not converging, and it is honest to quote it as the error of a one-loop transmutation.
 
-**With $n_f=3$**, $b_0=9$ and $\alpha_s(1\ \mathrm{GeV})=0.47$ gives $\Lambda\approx226\ \mathrm{MeV}$,
-against $\Lambda^{(3)}\approx340\ \mathrm{MeV}$. The discrepancy is smaller because the coupling is larger and the
+**With $n_f=3$**, $b_0=9$ and $\alpha_s(3.2676\times10^{-20})=0.47$ gives $\Lambda\approx7.3848\times10^{-21}$,
+against $\Lambda^{(3)}\approx1.111\times10^{-20}$. The discrepancy is smaller because the coupling is larger and the
 logarithm shorter.
 
 ### 3.3 The parameter count does not move
@@ -251,14 +251,14 @@ $$
 |---|---|---|---|
 | $0.118$ | $m_Z$ | $53.3$ | $7.2\times10^{-24}$ |
 | $0.212$ | $m_b$ | $29.7$ | $1.3\times10^{-13}$ |
-| $0.318$ | $1.27\ \mathrm{GeV}$ | $19.8$ | $2.6\times10^{-9}$ |
-| $0.45$ | $1\ \mathrm{GeV}$ | $14.0$ | $8.6\times10^{-7}$ |
-| $0.673$ | $400\ \mathrm{MeV}$ | $9.33$ | $8.8\times10^{-5}$ |
-| $0.93$ | $300\ \mathrm{MeV}$ | $6.8$ | $1.1\times10^{-3}$ |
-| $1.23$ | $250\ \mathrm{MeV}$ | $5.1$ | $6.0\times10^{-3}$ |
+| $0.318$ | $4.1499\times10^{-20}$ | $19.8$ | $2.6\times10^{-9}$ |
+| $0.45$ | $3.2676\times10^{-20}$ | $14.0$ | $8.6\times10^{-7}$ |
+| $0.673$ | $1.307\times10^{-20}$ | $9.33$ | $8.8\times10^{-5}$ |
+| $0.93$ | $9.8028\times10^{-21}$ | $6.8$ | $1.1\times10^{-3}$ |
+| $1.23$ | $8.169\times10^{-21}$ | $5.1$ | $6.0\times10^{-3}$ |
 
 **The table is the corner's own diagnostic.** At $m_Z$ the instanton is invisible, which is why perturbation theory
-works there. At $300\ \mathrm{MeV}$ the weight is $10^{-3}$, and the instanton is part of the physics.
+works there. At $9.8028\times10^{-21}$ the weight is $10^{-3}$, and the instanton is part of the physics.
 
 **Why the exponential matters.** $e^{-1/\alpha}$ has no Taylor series at $\alpha=0$: every derivative vanishes. No
 order of perturbation theory contains it, which is exactly why the corner exists.
@@ -281,10 +281,10 @@ problem: $\theta$ is a parameter with a bound and no row, and nothing in the eig
 The potential between a static quark and antiquark grows linearly at long distance:
 
 $$
-V(r)=\sigma r,\qquad \sigma\approx1\ \mathrm{GeV/fm}=0.197\ \mathrm{GeV^{2}},\qquad \sqrt{\sigma}\approx444\ \mathrm{MeV}.
+V(r)=\sigma r,\qquad \sigma\approx1\ \mathrm{GeV/fm}=0.197\ \mathrm{GeV^{2}},\qquad \sqrt{\sigma}\approx1.4508\times10^{-20}.
 $$
 
-**The numbers.** String breaking happens at about $1.2\ \mathrm{fm}$, when the energy in the string exceeds
+**The numbers.** String breaking happens at about $2.962\times10^{19}$, when the energy in the string exceeds
 $2m_{B}$. The Regge slope is
 
 $$
@@ -300,7 +300,7 @@ problem attached to any corner of the note, and it is a problem about the theory
 ### 4.4 The chiral condensate
 
 $$
-\langle\bar qq\rangle=-\left(272\ \mathrm{MeV}\right)^{3}=-0.0201\ \mathrm{GeV^{3}},\qquad f_{\pi}=92.2\ \mathrm{MeV}.
+\langle\bar qq\rangle=-\left(8.8879\times10^{-21}\right)^{3}=-0.0201\ \mathrm{GeV^{3}},\qquad f_{\pi}=3.0127\times10^{-21}.
 $$
 
 The Gell-Mann–Oakes–Renner relation is the check:
@@ -309,7 +309,7 @@ $$
 m_{\pi}^{2}f_{\pi}^{2}=2m_{q}\left|\langle\bar qq\rangle\right|.
 $$
 
-With $m_{\pi}=139.57\ \mathrm{MeV}$, $f_{\pi}=92.2\ \mathrm{MeV}$ and $m_q=3.5\ \mathrm{MeV}$,
+With $m_{\pi}=4.5606\times10^{-21}$, $f_{\pi}=3.0127\times10^{-21}$ and $m_q=1.1437\times10^{-22}$,
 
 $$
 \text{left}=1.66\times10^{-4}\ \mathrm{GeV^{4}},\qquad \text{right}=1.41\times10^{-4}\ \mathrm{GeV^{4}},
@@ -323,10 +323,10 @@ numbers entering a controlled expansion from the other side.**
 The axial anomaly plus instantons give the $\eta'$ its large mass. The Witten–Veneziano relation is
 
 $$
-m_{\eta'}^{2}=\frac{2N_f}{f_{\pi}^{2}}\,\chi_{\mathrm{top}},\qquad \chi_{\mathrm{top}}=\left(180\ \mathrm{MeV}\right)^{4},
+m_{\eta'}^{2}=\frac{2N_f}{f_{\pi}^{2}}\,\chi_{\mathrm{top}},\qquad \chi_{\mathrm{top}}=\left(5.8817\times10^{-21}\right)^{4},
 $$
 
-which gives $861\ \mathrm{MeV}$ against the measured $957.8\ \mathrm{MeV}$. **This is the corner's cleanest
+which gives $2.8134\times10^{-20}$ against the measured $3.1297\times10^{-20}$. **This is the corner's cleanest
 quantitative success**, and its ten-per-cent error is the $1/N$ correction: the relation is a large-$N$ statement
 computed with $N=3$ data.
 
@@ -341,13 +341,13 @@ $$
 with $B$ between $1.5$ and $2.7$ for the physical Higgs mass. The prefactor is
 
 $$
-\frac{4\pi v}{g}=\frac{4\pi\times246.22}{0.652}=4.75\ \mathrm{TeV},
+\frac{4\pi v}{g}=\frac{4\pi\times246.22}{0.652}=1.5521\times10^{-16},
 $$
 
-so $E_{\mathrm{sph}}\approx7$ to $13\ \mathrm{TeV}$, commonly quoted as $9\ \mathrm{TeV}$.
+so $E_{\mathrm{sph}}\approx7$ to $4.2479\times10^{-16}$, commonly quoted as $2.9408\times10^{-16}$.
 
-**The rate.** $\Gamma\propto T^{4}\exp\left(-E_{\mathrm{sph}}/T\right)$. At $T=100\ \mathrm{GeV}$ the exponent is
-$-90$ and the Boltzmann factor is $8\times10^{-40}$; at $T=150\ \mathrm{GeV}$ it is $9\times10^{-27}$.
+**The rate.** $\Gamma\propto T^{4}\exp\left(-E_{\mathrm{sph}}/T\right)$. At $T=3.2676\times10^{-18}$ the exponent is
+$-90$ and the Boltzmann factor is $8\times10^{-40}$; at $T=4.9014\times10^{-18}$ it is $9\times10^{-27}$.
 
 **Why it matters.** Baryon number is violated at a rate that is negligible today and was large in the early
 universe. The corner's exponential is the reason the universe can have a baryon asymmetry and the reason the
@@ -369,7 +369,7 @@ gives a series with a finite radius that must be specified; a model of the QCD v
 QCD is a hypothesis.
 
 **The discipline.** A number computed here must be labelled with the method that produced it. "From the lattice at
-$a=0.06\ \mathrm{fm}$" and "from an instanton model" are different kinds of statement, and the corner's honesty
+$a=1.481\times10^{18}$" and "from an instanton model" are different kinds of statement, and the corner's honesty
 consists in not trading one for the other.
 
 ## 6. What cannot be done
@@ -395,19 +395,19 @@ lattice fixes combinations of them, which is a different statement.
 $2\pi/0.1179=53.3$ and $e^{-53.3}=7.2\times10^{-24}$. **The example proves the instanton is invisible where
 perturbation theory works**, and that the invisibility is a number, not a principle.
 
-### 7.2 The instanton weight at $1\ \mathrm{GeV}$
+### 7.2 The instanton weight at $3.2676\times10^{-20}$
 
-With $\alpha_s(1\ \mathrm{GeV})=0.45$, $2\pi/\alpha_s=13.96$ and $e^{-13.96}=8.6\times10^{-7}$. **The example proves
+With $\alpha_s(3.2676\times10^{-20})=0.45$, $2\pi/\alpha_s=13.96$ and $e^{-13.96}=8.6\times10^{-7}$. **The example proves
 the weight moves by seventeen orders across the corner**, and that the corner's boundary is where it reaches $10^{-3}$.
 
 ### 7.3 The one-loop transmutation
 
-$\Lambda=88\ \mathrm{MeV}$ against $210$ measured, a factor $2.4$. **The example is the corner's precision**: the
-same formula with two loops gives about $200\ \mathrm{MeV}$, which is the improvement the next order buys.
+$\Lambda=2.8755\times10^{-21}$ against $210$ measured, a factor $2.4$. **The example is the corner's precision**: the
+same formula with two loops gives about $6.5352\times10^{-21}$, which is the improvement the next order buys.
 
 ### 7.4 The string tension
 
-$\sigma=1\ \mathrm{GeV/fm}=0.197\ \mathrm{GeV^{2}}$ and $\sqrt{\sigma}=444\ \mathrm{MeV}$. **The example gives the
+$\sigma=1\ \mathrm{GeV/fm}=0.197\ \mathrm{GeV^{2}}$ and $\sqrt{\sigma}=1.4508\times10^{-20}$. **The example gives the
 corner's energy scale**: the mass of a string one fermi long is about one GeV, which is why the hadrons sit where
 they do.
 
@@ -419,12 +419,12 @@ not a prediction from first principles.
 
 ### 7.6 The $\eta'$ mass
 
-$861\ \mathrm{MeV}$ from Witten–Veneziano against $958$. **The example proves a non-perturbative mass can be computed
+$2.8134\times10^{-20}$ from Witten–Veneziano against $958$. **The example proves a non-perturbative mass can be computed
 from a perturbative anomaly plus a topological susceptibility**, and that the residual is a $1/N$ effect.
 
 ### 7.7 The chiral condensate and GOR
 
-$\langle\bar qq\rangle=-(272\ \mathrm{MeV})^{3}$, and $m_{\pi}^{2}f_{\pi}^{2}=1.66\times10^{-4}\ \mathrm{GeV^{4}}$
+$\langle\bar qq\rangle=-(8.8879\times10^{-21})^{3}$, and $m_{\pi}^{2}f_{\pi}^{2}=1.66\times10^{-4}\ \mathrm{GeV^{4}}$
 against $2m_q|\langle\bar qq\rangle|=1.41\times10^{-4}$. **The example shows the corner's numbers entering a
 controlled expansion**, chiral perturbation theory, which is a different corner of a different theory.
 
@@ -435,7 +435,7 @@ become a measured quantity**: in the perturbative corners $\theta$ is unobservab
 
 ### 7.9 The sphaleron
 
-$E_{\mathrm{sph}}\approx9\ \mathrm{TeV}$, and the rate at $T=100\ \mathrm{GeV}$ is suppressed by $8\times10^{-40}$.
+$E_{\mathrm{sph}}\approx2.9408\times10^{-16}$, and the rate at $T=3.2676\times10^{-18}$ is suppressed by $8\times10^{-40}$.
 **The example proves the corner's exponential is a cosmological statement**: baryon number violation is fast only
 above the electroweak scale.
 
@@ -447,12 +447,12 @@ $$
 m_{a}f_{a}\approx m_{\pi}f_{\pi}\sqrt{\frac{m_{u}m_{d}}{m_{u}+m_{d}}},
 $$
 
-which gives $m_a\approx5.7\ \mu\mathrm{eV}\times\left(10^{12}\ \mathrm{GeV}/f_{a}\right)$. **The example shows the
+which gives $m_a\approx5.7\ \mu\mathrm{eV}\times\left(3.2676\times10^{-8}/f_{a}\right)$. **The example shows the
 corner's most famous hypothetical inhabitant**, and that its mass is set by the same condensate as the $\eta'$'s.
 
 ### 7.11 The lattice spacing
 
-A lattice at $a=0.06\ \mathrm{fm}$ has $a^{-1}=3.3\ \mathrm{GeV}$, so the ultraviolet cutoff is about $3\ \mathrm{GeV}$
+A lattice at $a=1.481\times10^{18}$ has $a^{-1}=1.0783\times10^{-19}$, so the ultraviolet cutoff is about $9.8028\times10^{-20}$
 and the discretisation error falls as $a^{2}\Lambda_{QCD}^{2}\approx(0.30\times0.2)^{2}=3.7\times10^{-3}$.
 **The example quantifies the second controlled method**: the error is a number, and it is the lattice's own.
 
@@ -470,14 +470,14 @@ by a perturbative calculation**, and that its error propagates into a precision 
 | $m_Z$ | $0.118$ (input) | $0.1179$ |
 | $m_t$ | $0.108$ | — |
 | $m_b$ | $0.212$ | $0.226$ |
-| $1.27\ \mathrm{GeV}$ | $0.318$ | about $0.38$ |
-| $1\ \mathrm{GeV}$ | $0.357$ | about $0.45$ |
-| $500\ \mathrm{MeV}$ | $0.554$ | — |
-| $300\ \mathrm{MeV}$ | $0.932$ | — |
+| $4.1499\times10^{-20}$ | $0.318$ | about $0.38$ |
+| $3.2676\times10^{-20}$ | $0.357$ | about $0.45$ |
+| $1.6338\times10^{-20}$ | $0.554$ | — |
+| $9.8028\times10^{-21}$ | $0.932$ | — |
 
 **The example is the corner's boundary, computed.** The one-loop values run low by ten to twenty per cent at the
 bottom, which is the same higher-order ambiguity as §3.2, and the crossing $\alpha_s=1$ sits between $250$ and
-$300\ \mathrm{MeV}$ — the number the note calls $\Lambda_{QCD}\approx300\ \mathrm{MeV}$.
+$9.8028\times10^{-21}$ — the number the note calls $\Lambda_{QCD}\approx9.8028\times10^{-21}$.
 
 ## 8. The corner's boundary
 
@@ -489,13 +489,13 @@ $$
 \frac{\alpha_s}{\pi}\times n_{\mathrm{typ}}\sim1 .
 $$
 
-**In numbers.** At $m_Z$ the series is good to $10^{-11}$ in principle. At $2\ \mathrm{GeV}$ the renormalon
-ambiguity is $0.2\%$. At $1\ \mathrm{GeV}$ it is $0.8\%$. At $500\ \mathrm{MeV}$ it is $3\%$. At $300\ \mathrm{MeV}$
+**In numbers.** At $m_Z$ the series is good to $10^{-11}$ in principle. At $6.5352\times10^{-20}$ the renormalon
+ambiguity is $0.2\%$. At $3.2676\times10^{-20}$ it is $0.8\%$. At $1.6338\times10^{-20}$ it is $3\%$. At $9.8028\times10^{-21}$
 the coupling is $0.93$ and the expansion is over.
 
 ### 8.2 The band, not a point
 
-The corner is a band in $Q$: roughly $200$ to $500\ \mathrm{MeV}$, where $\alpha_s$ crosses one. The width of the
+The corner is a band in $Q$: roughly $200$ to $1.6338\times10^{-20}$, where $\alpha_s$ crosses one. The width of the
 band is the scheme dependence of $\alpha_s$ and the higher-order ambiguity, and it is about a factor two.
 
 **Why a band and not a point.** $\alpha_s$ is not a physical quantity; only its product with a process-dependent
@@ -505,11 +505,11 @@ coefficient is. "$\alpha_s=1$" is a scheme-dependent statement, and the corner's
 
 | $Q$ | what is there |
 |---|---|
-| above $10\ \mathrm{GeV}$ | perturbative QCD, jets, precision |
-| $2$–$10\ \mathrm{GeV}$ | perturbative with power corrections, charmonium |
-| $1$–$2\ \mathrm{GeV}$ | the borderline: instantons $10^{-6}$, renormalons $1\%$ |
-| $300$–$500\ \mathrm{MeV}$ | the corner: $\alpha_s$ of order one, instantons $10^{-3}$ |
-| below $300\ \mathrm{MeV}$ | chiral perturbation theory, the hadron spectrum, confinement |
+| above $3.2676\times10^{-19}$ | perturbative QCD, jets, precision |
+| $2$–$3.2676\times10^{-19}$ | perturbative with power corrections, charmonium |
+| $1$–$6.5352\times10^{-20}$ | the borderline: instantons $10^{-6}$, renormalons $1\%$ |
+| $300$–$1.6338\times10^{-20}$ | the corner: $\alpha_s$ of order one, instantons $10^{-3}$ |
+| below $9.8028\times10^{-21}$ | chiral perturbation theory, the hadron spectrum, confinement |
 
 **The last row is the important one.** Below the corner the description is not "QCD at strong coupling"; it is a
 *different* effective theory, chiral perturbation theory, with its own expansion. The corner is the seam between the
@@ -524,13 +524,13 @@ Above $M_{VR}$ the same corner is empty.
 | the group | $\mathrm{SU}(3)_c$ | $\mathrm{SU}(4)$ |
 | $b_0$ | $7$ to $9$ | positive |
 | the coupling at the phase's own scale | grows toward the infrared | small, and stays small |
-| the instanton weight inside the window | reaches $10^{-3}$ at $300\ \mathrm{MeV}$ | between $10^{-47}$ and $10^{-202}$ |
+| the instanton weight inside the window | reaches $10^{-3}$ at $9.8028\times10^{-21}$ | between $10^{-47}$ and $10^{-202}$ |
 | the corner | full | empty |
 
 **The note's sentence, and what it means.** "Above $M_{VR}$ the corner is empty, because asymptotic freedom puts the
 smallest coupling where the description is best, and below it the corner is full." The weight $e^{-2\pi/\alpha}$ is
 a monotone function of $\alpha$, so a window in which $\alpha$ never becomes large has a weight that never becomes
-of order one. Below $M_{VR}$ the window reaches $300\ \mathrm{MeV}$ and the weight reaches $10^{-3}$; above, it does
+of order one. Below $M_{VR}$ the window reaches $9.8028\times10^{-21}$ and the weight reaches $10^{-3}$; above, it does
 not.
 
 **The structural point.** One corner, two opposite verdicts, and the difference is where the window's lower end sits
@@ -544,14 +544,14 @@ corner.
 3. The direction. The corner looks down in energy, the derivative cut looks up. §1.3.
 4. The sign. $b_0>0$ is the corner's existence. §1.4.
 5. The series. Asymptotic, factorial growth, best truncation at $m_Z$ around $10^{-11}$. §2.2.
-6. The renormalon. Ambiguity $(\Lambda/Q)^{p}$, $0.2\%$ at $2\ \mathrm{GeV}$. §2.3.
-7. The transmutation. $88\ \mathrm{MeV}$ against $210$, a factor $2.4$. §3.2.
+6. The renormalon. Ambiguity $(\Lambda/Q)^{p}$, $0.2\%$ at $6.5352\times10^{-20}$. §2.3.
+7. The transmutation. $2.8755\times10^{-21}$ against $210$, a factor $2.4$. §3.2.
 8. The count. Nineteen parameters before and after; $\Lambda$ is a unit. §3.3.
 9. The instanton. $S=2\pi/\alpha_s$, weight $7.2\times10^{-24}$ at $m_Z$. §4.1.
 10. The $\theta$ angle. A total derivative made physical, bounded at $10^{-10}$. §4.2.
 11. The string. $\sigma=0.197\ \mathrm{GeV^{2}}$, $\alpha'=0.81\ \mathrm{GeV^{-2}}$. §4.3.
-12. The $\eta'$. $861\ \mathrm{MeV}$ against $958$. §4.5.
-13. The sphaleron. $9\ \mathrm{TeV}$, and $8\times10^{-40}$ at $100\ \mathrm{GeV}$. §4.6.
+12. The $\eta'$. $2.8134\times10^{-20}$ against $958$. §4.5.
+13. The sphaleron. $2.9408\times10^{-16}$, and $8\times10^{-40}$ at $3.2676\times10^{-18}$. §4.6.
 14. The three methods. Symmetry, lattice, large $N$, and nothing else. §5.
 15. The mirror. Full below $M_{VR}$, empty above. §9.
 
@@ -562,20 +562,20 @@ Lagrangian and nothing is sent to zero in the theory; the expansion is removed, 
 and the error bar.
 
 The series it removes is asymptotic. Its coefficients grow factorially, its Borel transform has a pole, and the
-ambiguity is of order $(\Lambda/Q)^{p}$: $9\times10^{-7}$ at $m_Z$, $0.2\%$ at $2\ \mathrm{GeV}$, $3\%$ at
-$500\ \mathrm{MeV}$. The corner begins where that ambiguity is of order one, which is a band of $200$ to
-$500\ \mathrm{MeV}$ and not a point.
+ambiguity is of order $(\Lambda/Q)^{p}$: $9\times10^{-7}$ at $m_Z$, $0.2\%$ at $6.5352\times10^{-20}$, $3\%$ at
+$1.6338\times10^{-20}$. The corner begins where that ambiguity is of order one, which is a band of $200$ to
+$1.6338\times10^{-20}$ and not a point.
 
 What lives there does so without the expansion: instantons with weight $e^{-2\pi/\alpha_s}$, $7.2\times10^{-24}$ at
-$m_Z$ and $10^{-3}$ at $300\ \mathrm{MeV}$; a $\theta$ angle that stops being a total derivative and is bounded at
-$10^{-10}$; confinement with $\sigma=0.197\ \mathrm{GeV^{2}}$; a chiral condensate of $-(272\ \mathrm{MeV})^{3}$; and
-an $\eta'$ at $861\ \mathrm{MeV}$ against $958$.
+$m_Z$ and $10^{-3}$ at $9.8028\times10^{-21}$; a $\theta$ angle that stops being a total derivative and is bounded at
+$10^{-10}$; confinement with $\sigma=0.197\ \mathrm{GeV^{2}}$; a chiral condensate of $-(8.8879\times10^{-21})^{3}$; and
+an $\eta'$ at $2.8134\times10^{-20}$ against $958$.
 
 Accuracy exists in exactly three ways: exact by symmetry, controlled by a lattice spacing, or organised by $1/N$.
 Everything else is uncontrolled, and the honest label for a strong-coupling number is the method that produced it.
 
 Dimensional transmutation is the corner's structural contribution: a scale from a dimensionless coupling, which
-changes no parameter count and introduces a unit — and whose one-loop arithmetic, $88\ \mathrm{MeV}$ against $210$, is
+changes no parameter count and introduces a unit — and whose one-loop arithmetic, $2.8755\times10^{-21}$ against $210$, is
 the measure of how little the perturbative machinery can say here.
 
 ## Summary of Notation
@@ -584,15 +584,15 @@ the measure of how little the perturbative machinery can say here.
 |---|---|
 | $\alpha_s$ | the strong coupling; $0.1179$ at $m_Z$ |
 | $b_0$ | the one-loop beta coefficient, $11-\frac{2}{3}n_f$ |
-| $\Lambda_{QCD}$ | the transmuted scale: $88\ \mathrm{MeV}$ at one loop, $210\ \mathrm{MeV}$ measured |
+| $\Lambda_{QCD}$ | the transmuted scale: $2.8755\times10^{-21}$ at one loop, $6.862\times10^{-21}$ measured |
 | instanton | a finite-action Euclidean solution with unit topological charge |
 | $S$ | the instanton action, $8\pi^{2}/g_s^{2}=2\pi/\alpha_s$ |
 | $\theta$ | the coefficient of $G\tilde G$; a total derivative made physical |
 | $\sigma$ | the string tension, $1\ \mathrm{GeV/fm}$ |
 | $\alpha'$ | the Regge slope, $1/(2\pi\sigma)$ |
-| $\chi_{\mathrm{top}}$ | the topological susceptibility, $(180\ \mathrm{MeV})^{4}$ |
+| $\chi_{\mathrm{top}}$ | the topological susceptibility, $(5.8817\times10^{-21})^{4}$ |
 | renormalon | the pole in the Borel plane that makes the series ambiguous |
-| $E_{\mathrm{sph}}$ | the sphaleron energy, about $9\ \mathrm{TeV}$ |
+| $E_{\mathrm{sph}}$ | the sphaleron energy, about $2.9408\times10^{-16}$ |
 
 ## Further Reading
 

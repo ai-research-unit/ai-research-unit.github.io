@@ -4,7 +4,7 @@
 
 **What this file is.** A compressed map of the category *Biquaternion Universe Non Relativistic Non Quantum Approximation*, twenty-five articles. It gives the objects, the boxed equations and the non-trivial claims. No proofs: an agent re-derives them. Every formula is copied from the source article named in the section.
 
-**What the category does.** It keeps the algebra and drops $\frac{h}{2\pi}$; the non-relativistic side is the slow-motion limit $v\to0$. What remains is classical mechanics, classical rotation, classical electromagnetism and classical thermodynamics, written in $\mathbb{B}$. It is the ground floor of the physics corpus, and every later category returns to it in a limit.
+**What the category does.** It keeps the algebra and drops $\frac{1}{2\pi}$; the non-relativistic side is the slow-motion limit $v\to0$. What remains is classical mechanics, classical rotation, classical electromagnetism and classical thermodynamics, written in $\mathbb{B}$. It is the ground floor of the physics corpus, and every later category returns to it in a limit.
 
 **The two structural gains of the algebra at this level.** The phase space is one quaternion, with the metric as the real part and the symplectic form as the imaginary part. The rotation is one rotor, with the angular velocity as $\tilde u^{\natural}d\tilde u/dr'_t$ and no Euler angles.
 
@@ -50,7 +50,7 @@ This is the Kähler triple of the phase space, and it is supplied by the algebra
 $$
 \{f,g\}=\sum_{k\in\{x,y,z\}}\Bigl(\frac{\partial f}{\partial q_k}\frac{\partial g}{\partial p_k}-\frac{\partial f}{\partial p_k}\frac{\partial g}{\partial q_k}\Bigr),
 \qquad
-\boxed{\;\{f,g\}\ \frac{\longleftrightarrow}{i \frac{h}{2\pi}}\ [f,g]\;}
+\boxed{\;\{f,g\}\ \frac{\longleftrightarrow}{i \frac{1}{2\pi}}\ [f,g]\;}
 $$
 
 **The non-trivial claim, and the corpus states it as a warning.** The two sides are objects of different kinds: one is a number and the other an operator, and the correspondence is a *similarity*, not an identity. The three checks
@@ -58,7 +58,7 @@ $$
 $$
 \{q_i,q_j\}=0,\quad \{p_i,p_j\}=0,\quad \{q_i,p_j\}=\delta_{ij}
 \longleftrightarrow
-\frac{1}{i \frac{h}{2\pi}}[q_i,q_j]=0,\quad \frac{1}{i \frac{h}{2\pi}}[p_i,p_j]=0,\quad \frac{1}{i \frac{h}{2\pi}}[q_i,p_j]=\delta_{ij}
+\frac{1}{i \frac{1}{2\pi}}[q_i,q_j]=0,\quad \frac{1}{i \frac{1}{2\pi}}[p_i,p_j]=0,\quad \frac{1}{i \frac{1}{2\pi}}[q_i,p_j]=\delta_{ij}
 $$
 
 show the parallel, and the higher brackets $\{q,p^{2}\}=2p$, $\{q^{2},p^{2}\}=4qp$, $\{q^{3},p^{3}\}=9q^{2}p^{2}$ show where the parallel stops: the quantum counterparts carry ordering corrections.
@@ -234,7 +234,7 @@ $$
 $$
 
 $$
-\{f,g\}\leftrightarrow\frac{1}{i \frac{h}{2\pi}}[f,g],\qquad
+\{f,g\}\leftrightarrow\frac{1}{i \frac{1}{2\pi}}[f,g],\qquad
 \vec\omega_b=2\,\tilde u^{\natural}\dot{\tilde u},\qquad
 \mathcal S=h\bigl(\sqrt{1-4\,\mathrm{Sc}\langle\tilde{Ϛ}_\Psi\rangle_{\natural}}\bigr).
 $$

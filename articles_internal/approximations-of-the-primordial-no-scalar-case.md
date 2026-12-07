@@ -1,5 +1,7 @@
 # The Approximations of the Primordial No-Scalar Case
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 Internal working note. No menu links it and no sitemap lists it. Seventh of the set: the parent's *The Approximations
 of the Primordial Phase*, then force-free, traceless-Yukawa, massless-traceless, massless-scalar, degenerate-scalar,
 and this one.
@@ -32,8 +34,8 @@ that tends to zero as some parameter does. This is why the case cannot generate 
 massless-scalar case used.
 
 **But the gauge sector can, and does.** $b_{0}=12$ is positive, so the theory is asymptotically free and the coupling
-grows toward the infrared until it hits the one-loop Landau pole at $28.4$ GeV, $3.9$ decades below
-$M_{\mathrm{VR}}=2.5\times10^{5}$ GeV. That is dimensional transmutation of the ordinary kind: a dimensionless
+grows toward the infrared until it hits the one-loop Landau pole at $9.28\times10^{-19}$, $3.9$ decades below
+$M_{\mathrm{VR}}=8.169\times10^{-15}$. That is dimensional transmutation of the ordinary kind: a dimensionless
 coupling traded for a scale through the running.
 
 **The two facts are the same fact seen twice.** "No scalar" is why the case has no scalar transmutation; "$b_{0}$
@@ -82,7 +84,7 @@ eighty brackets, the three vertex types, the instanton's sixteen moduli and the 
 
 **(b) What it removes, and why the removal is of two kinds.** The corner removes the running, hence $b_{0}$, hence the
 pole — that is the case's only dimensionful number — and it removes the *contribution* of every non-perturbative
-object, because a saddle's weight is $e^{-S/\hbar}$ and the exponent diverges. **The instanton therefore survives as a
+object, because a saddle's weight is $e^{-2\pi S}$ and the exponent diverges. **The instanton therefore survives as a
 solution and vanishes as a contribution**, which is a distinction the Solutions article does not need to make and the
 corner does. The two removals are not the same kind of thing: the pole is a loop effect and disappears because there
 are no loops; the weight disappears because the loop count is the exponent. **A reader who says "the classical corner
@@ -155,10 +157,10 @@ content, and the earlier draft of this note got it backwards.
 
 ## 6. The strong-coupling corner: the scale is generated outside the case
 
-The pole at $28.4$ GeV and the running are already printed, in *What the Coefficient Is for*, and an article here
+The pole at $9.28\times10^{-19}$ and the running are already printed, in *What the Coefficient Is for*, and an article here
 cannot be about them. What the corner adds is a statement about **where the case stops being the case**.
 
-**The arithmetic of the domain.** $M_{\mathrm{VR}}=2.5\times10^{5}$ GeV, $M_{\mathrm{pole}}\approx28.4$ GeV, so
+**The arithmetic of the domain.** $M_{\mathrm{VR}}=8.169\times10^{-15}$, $M_{\mathrm{pole}}\approx9.28\times10^{-19}$, so
 $M_{\mathrm{VR}}/M_{\mathrm{pole}}\approx8.8\times10^{3}$ — 3.9 decades. Across those decades $\alpha_{4}$ grows but
 stays small enough for the one-loop solution to be the description; below the pole the one-loop expression has nothing
 left to say. **So the case's only scale is a number the case reaches on its way out of its own phase.**
@@ -171,7 +173,7 @@ case's boundary condition.
 **Why this is one article and not two.** "The pole is scheme-dependent, the coefficient is not" is printed in the
 one-loop article; "$\Lambda_{4}$ is imported" is printed in the effective theory. What neither prints is the
 composition: **the only dimensionful quantity the theory generates is generated at a coupling the theory never
-attains while it is still the theory.** That composition is the article. The guard: do not present $28.4$ GeV as a
+attains while it is still the theory.** That composition is the article. The guard: do not present $9.28\times10^{-19}$ as a
 prediction — it is a one-loop extrapolation whose position is scheme-dependent and whose $b_{0}=12$ is not.
 
 ## 7. Three corners whose operand is missing
@@ -258,7 +260,7 @@ chiral symmetry the leaf article calls exact. That is a different kind of claim 
 | # | slot | title | slug | the claim |
 |---|---|---|---|---|
 | 1 | The Solutions | *The Case Whose Dynamics Is Classical and Whose Scale Is Not* | `the-case-whose-dynamics-is-classical-and-whose-scale-is-not` | at $\varepsilon_{\mathrm{cls}}\to0$ the plane waves, the Wong force, the fluids and the instanton all survive, because they solve classical equations; only the running, the pole and the condensate leave |
-| 2 | The Solutions | *The Instanton That Survives as a Solution and Not as a Weight* | `the-instanton-that-survives-as-a-solution-and-not-as-a-weight` | a saddle's weight is $e^{-S/\hbar}$, so the corner keeps the configuration and deletes every contribution to it — the two removals are of different kinds |
+| 2 | The Solutions | *The Instanton That Survives as a Solution and Not as a Weight* | `the-instanton-that-survives-as-a-solution-and-not-as-a-weight` | a saddle's weight is $e^{-2\pi S}$, so the corner keeps the configuration and deletes every contribution to it — the two removals are of different kinds |
 | 3 | The Particles and the Lengths | *The Denominator Is Imported* | `the-denominator-is-imported` | the forty-six states have no Compton wavelength and the case has no scale of its own, so both halves of $\varepsilon_{\mathrm{ad}}$ are external |
 | 4 | The Applications | *The Ceiling That Coincides With the Lagrangian* | `the-ceiling-that-coincides-with-the-lagrangian` | two marginal and zero relevant operators, so the truncation has nothing above row $2$; scale invariance at tree is the operator list itself |
 | 5 | The Effective Theory | *The Three Expansions the Case Does Not Have* | `the-three-expansions-the-case-does-not-have` | the corpus denies the derivative, large-$N$ and mass expansions and leaves only $g_{4}$'s, which fails where the physics is; the external $1/4$ is the price of importing one |
@@ -269,7 +271,7 @@ chiral symmetry the leaf article calls exact. That is a different kind of claim 
 
 **Two articles on corner 1, and they are not a pair of halves.** (a) is audited against the corpus's solution
 articles, which are all classical; (b) against the running and the path-integral weight, which are not. A reader can
-verify (a) by reading the Solutions article and (b) only by writing $e^{-S/\hbar}$ down. Different evidence, different
+verify (a) by reading the Solutions article and (b) only by writing $e^{-2\pi S}$ down. Different evidence, different
 articles.
 
 **Why corner 4 goes to The Effective Theory and not to Neighbouring Objects.** Its claim is about the case's own set
@@ -285,7 +287,7 @@ small parameter is a scalar mass.
 It does not claim the case confines inside its phase. Its content is the phase above $M_{\mathrm{VR}}$; the confined
 phase is the lattice's, and the corpus says so.
 
-It does not claim $28.4$ GeV is a prediction. It is a one-loop extrapolation, scheme-dependent in position and
+It does not claim $9.28\times10^{-19}$ is a prediction. It is a one-loop extrapolation, scheme-dependent in position and
 scheme-independent only in $b_{0}=12$.
 
 It does not claim the planar approximation is good at $N_{c}=4$. It claims the opposite: it is the only expansion
@@ -302,8 +304,8 @@ article that owns it.
 | $A_{\imath}$ | the fifteen connections, massless, in the adjoint of $\mathrm{SU}(4)$ |
 | $\xi$ | eight Weyl fields, four Dirac, massless, vector-like |
 | $b_{0}$ | $44/3-8/3=12$, against the parent's $34/3$ |
-| $M_{\mathrm{pole}}$ | $\approx28.4$ GeV, $3.9$ decades below $M_{\mathrm{VR}}$, scheme-dependent |
-| $M_{\mathrm{VR}}$ | $2.5\times10^{5}$ GeV, the top of the phase |
+| $M_{\mathrm{pole}}$ | $\approx9.28\times10^{-19}$, $3.9$ decades below $M_{\mathrm{VR}}$, scheme-dependent |
+| $M_{\mathrm{VR}}$ | $8.169\times10^{-15}$, the top of the phase |
 | $\Lambda_{4}$ | the imported scale; the case generates no hierarchy |
 | $g_{*}$ | $30+\tfrac78\cdot16=44$, constant at every $T$ above $M_{\mathrm{VR}}$ |
 | $N_{c}$ | $4$; $1/N_{c}=1/4$ is the planar parameter |
@@ -317,7 +319,7 @@ article that owns it.
   chiral theory's fifteen Goldstones.
 - *The Solutions of the No-Scalar Case* — thirty transverse plane waves, the unique dispersion, and the instanton
   with sixteen moduli.
-- *What the Coefficient Is for in the No-Scalar Case* — the running, the pole at $28.4$ GeV, and no confinement above
+- *What the Coefficient Is for in the No-Scalar Case* — the running, the pole at $9.28\times10^{-19}$, and no confinement above
   $M_{\mathrm{VR}}$.
 - *The Thermodynamics of the No-Scalar Case* — $g_{*}=44$, $p=\varepsilon_{\mathrm{den}}/3$, and the smooth phase.
 - *The Applications of the No-Scalar Case* — the Casimirs at $N_{c}=4$, the four borrowed purposes, and the planar

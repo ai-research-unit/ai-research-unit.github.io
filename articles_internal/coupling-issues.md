@@ -1,5 +1,7 @@
 # Internal Note: Coupling Issues — The Pati–Salam Failure, and What the Primordial Model Does With It
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## The Answer
 
 **The model removes the coupling failure and keeps the mass failure.** Those are two different problems that share one root, and the corpus fixes only the first.
@@ -55,8 +57,8 @@ $$
 
 | condition | the scale where it holds | what is wrong there |
 |---|---|---|
-| $\sin^{2}\theta_W=\tfrac38$ | $1.02\times10^{10}\ \mathrm{TeV}$ | $\alpha_3^{-1}=36.8$ against $\alpha_L^{-1}=42.4$, colour $13\%$ short |
-| $g_4=g_L$ | $9.8\times10^{13}\ \mathrm{TeV}$ | $\sin^{2}\theta_W=0.4365$ against $\tfrac38$, $16\%$ high |
+| $\sin^{2}\theta_W=\tfrac38$ | $3.333\times10^{-7}$ | $\alpha_3^{-1}=36.8$ against $\alpha_L^{-1}=42.4$, colour $13\%$ short |
+| $g_4=g_L$ | $3.2022\times10^{-3}$ | $\sin^{2}\theta_W=0.4365$ against $\tfrac38$, $16\%$ high |
 
 **The two scales differ by a factor of $9630$.** One boundary value cannot satisfy two conditions four decades apart, and that is the whole of the failure.
 
@@ -127,7 +129,7 @@ $$
 g_4^{2}=4\pi\,\alpha_s(M_X),
 $$
 
-with $\alpha_s$ run up from the measured $\alpha_s(M_Z)=0.1179$ through Standard Model content. **At $M_X=233\ \mathrm{TeV}$ this gives $g_4^{2}=0.730$, hence $\alpha_4(M_X)=0.0581$ and $1/\alpha_4=17.21$.**
+with $\alpha_s$ run up from the measured $\alpha_s(M_Z)=0.1179$ through Standard Model content. **At $M_X=7.6135\times10^{-15}$ this gives $g_4^{2}=0.730$, hence $\alpha_4(M_X)=0.0581$ and $1/\alpha_4=17.21$.**
 
 **The status is graded in the article's own ledger:** the single value on fifteen generators is structural, the matching to $\alpha_s$ is imported, the coefficient and the running are computed, and the pole is arithmetic. **Only one line of that ledger is data, and the claim is that nothing else about the coupling is free.**
 
@@ -161,7 +163,7 @@ with $C_A=4$, eight Dirac fermions from the sixteen Weyl fields, and one real ad
 - $b_0>0$, so the phase is asymptotically free and $\alpha_4$ falls from $0.0581$ at $M_X$ to $0.0165$ at $M_P$.
 - The expansion is good: $\alpha_4/\pi=0.018$ at the transition, so the two-loop term is about two per cent of the change, which is what makes the tree-level rates legitimate.
 - Nothing confines, because the coupling grows only downward and the phase ends at $M_{\mathrm{VR}}$ first.
-- The pole at $885\ \mathrm{MeV}$ is arithmetic: $\ln(\mu/M_X)=-17.21/1.379=-12.48$. It lies five and a half decades below $M_{\mathrm{VR}}$, where the coefficient is the Standard Model's, so the line of that article is not the line the theory follows.
+- The pole at $2.8918\times10^{-20}$ is arithmetic: $\ln(\mu/M_X)=-17.21/1.379=-12.48$. It lies five and a half decades below $M_{\mathrm{VR}}$, where the coefficient is the Standard Model's, so the line of that article is not the line the theory follows.
 
 **The scalar term is the one place the coefficient reads the content**, and it reads it sharply: sixteen real components give $\tfrac{26}{3}$, a complex matrix gives $8$, and a second label gives $\tfrac{20}{3}$. **Each doubling of the scalar count costs more than the two-loop term the article omits, so the count is not decoration.**
 
@@ -225,11 +227,11 @@ so whatever $y$ does, it does to the lepton line and the colour line alike. **Th
 
 **The other half is wrong, and two derivations answer it.** The model still says something the Standard Model does not: $3q+\ell=0$, hence $Q_p+Q_e=0$, because $B-L$ is traceless on the quartet and therefore a generator; and the sixteen with $\nu_R$ in $(\bar{\mathbf4},\mathbf1,\mathbf2)$ with the measured hypercharges. **Both follow from the group and neither depends on a coupling value.** The proton lifetime is dimension nine and unobservable, so the model is not testable below the leptoquark floor — **and that is a statement about reach, not about content.**
 
-**What remains uncomfortable, stated once.** The one contact with a measurement is $K_L\to\mu e$, and it gives a floor on $M_X$ of about $2\times10^{2}$ TeV, not a signal. **A null result is what a hundred models say. The corpus must not read it as support.**
+**What remains uncomfortable, stated once.** The one contact with a measurement is $K_L\to\mu e$, and it gives a floor on $M_X$ of about $6.5352\times10^{-15}$, not a signal. **A null result is what a hundred models say. The corpus must not read it as support.**
 
 ## 8. The Checks
 
-**Every number quoted above, recomputed from the corpus's own inputs**, $M_X=2.328\times10^{5}\ \mathrm{GeV}$ and $g_4^{2}(M_X)=0.730$.
+**Every number quoted above, recomputed from the corpus's own inputs**, $M_X=7.607\times10^{-15}$ and $g_4^{2}(M_X)=0.730$.
 
 | statement | value |
 |---|---|
@@ -237,8 +239,8 @@ so whatever $y$ does, it does to the lepton line and the colour line alike. **Th
 | $b_0/2\pi$ | $1.379$ |
 | $\alpha_4(M_X)=0.730/4\pi$ | $0.0581$ |
 | $1/\alpha_4(M_X)$ | $17.21$ |
-| $1/\alpha_4(M_P)$ at $1.22\times10^{19}$ GeV | $60.79$ |
-| $\mu_{\mathrm{pole}}=M_X e^{-17.21/1.379}$ | $885\ \mathrm{MeV}$ |
+| $1/\alpha_4(M_P)$ at $0.3986$ | $60.79$ |
+| $\mu_{\mathrm{pole}}=M_X e^{-17.21/1.379}$ | $2.8918\times10^{-20}$ |
 | $\tfrac38\times0.730$, the $B-L$ value | $0.274$ |
 | $\tfrac35\times0.730$, the $Y$ value | $0.438$ |
 | $36.8/42.4$, the colour shortfall | $0.868$, so $13\%$ |
@@ -256,7 +258,7 @@ so whatever $y$ does, it does to the lepton line and the colour line alike. **Th
 
 **The exchange rate is stated plainly.** The model gives up its prediction of $\sin^{2}\theta_W$ and keeps its prediction $m_\ell=3m_q$. The first was wrong at the few-per-cent level in two different places; the second is wrong by $27.5$. **Consistency improved; agreement with experiment did not.**
 
-**What is computed rather than imported.** $b_0=\tfrac{26}{3}$, the running to $\alpha_4(M_P)=0.0165$, the pole at $885\ \mathrm{MeV}$, the ratio $g_R/g_L$ in $0.62$–$0.73$, and the ratio $M_X/M_{W_R}$ in $2.2$–$3.1$. **What is imported: the one number $g_4^{2}=4\pi\alpha_s(M_X)$, and with it the whole scale of the model.**
+**What is computed rather than imported.** $b_0=\tfrac{26}{3}$, the running to $\alpha_4(M_P)=0.0165$, the pole at $2.8918\times10^{-20}$, the ratio $g_R/g_L$ in $0.62$–$0.73$, and the ratio $M_X/M_{W_R}$ in $2.2$–$3.1$. **What is imported: the one number $g_4^{2}=4\pi\alpha_s(M_X)$, and with it the whole scale of the model.**
 
 **The open door, named once.** A second condensate, a second Yukawa matrix and a generation index would each touch the mass problem. None is in the model, and no article in the corpus pretends otherwise.
 
@@ -268,7 +270,7 @@ so whatever $y$ does, it does to the lepton line and the colour line alike. **Th
 | $g_{B-L}$ | the abelian coupling of the fifteenth Cartan, $g_{B-L}^{2}=\tfrac38g_4^{2}$ at $M_{\mathrm{VR}}$ |
 | $g_L$, $g_R$ | the weak couplings of $\mathrm{SU}(2)_L$ and $\mathrm{SU}(2)_R$, free below $M_{\mathrm{VR}}$ |
 | $M_{\mathrm{VR}}$ | the scale where $\mathrm{SU}(4)$ breaks |
-| $M_X$ | the leptoquark scale, $233\ \mathrm{TeV}$ used here |
+| $M_X$ | the leptoquark scale, $7.6135\times10^{-15}$ used here |
 | $M_R$ | the scale where $\mathrm{SU}(2)_R\times\mathrm{U}(1)_{B-L}$ breaks |
 | $b_0$ | one-loop coefficient, $\tfrac{26}{3}$ for this content |
 | $\Xi$, $D$ | the scalar and the shape of its minimum, $\operatorname{diag}(-3,1,1,1)$ |

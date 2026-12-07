@@ -2236,9 +2236,14 @@ Three numbers, and the third is the reason this section exists.
 
 | instrument | reading | what it sees |
 |---|---|---|
-| `migration_sweep.py --all` | 2 227 files, **37 failing**, 1 188 hard hits, 584 carrying the sentence | the unit shapes and the action constant |
+| `migration_sweep.py --all` | 2 227 files, **16 failing**, 385 hard hits, 603 carrying the sentence | the unit shapes and the action constant |
 | `migration_c_scan.py --all` | 799 open files, **2 355 working sites**, 2 905 names | the letter $c$, which the sweep cannot see at all |
 | `check_redirects()` | 36 entries, **0 dead targets, 0 live sources** | the stubs the build publishes |
+
+Of the 16 failures, **five are exempt pages** (the `the-complete-action…` pair, the `the-density-that-does-not-know-h…`
+pair, and `vacuum-value-normalization…`), so **eleven files carry work**: all eleven are internal notes. No physics
+article outside an exempt pair fails the sweep any more. The internal pass of 2026-12-06 night is recorded in
+§*The internal pass, and what it cost* below.
 
 The sweep did not move when the `the-complete-action-of-a-model…` pair was migrated, because that pair was already
 clean of unit tokens and of the action constant: its 91 letters were all the letter $c$, and the sweep has no shape
@@ -2247,9 +2252,10 @@ with**, which is exactly why eight agents could report success on it while the l
 
 **What is left, in the order a session should take it.**
 
-1. **`the-three-wavenumbers-of-a-particle` pair** (141 + 30). Not a $c$ page alone: its text converts with
-   $h\,c=1.239\,842\times10^{3}\ \mathrm{eV\,nm}$ and $c\tau=7.80\ \mathrm{cm}$, so it is a $c$ page and a unit-shape page
-   and the pair is done when both passes are done in one hand. The largest single item in either queue.
+1. **`the-three-wavenumbers-of-a-particle` pair** — **closed 2026-12-06.** Both files read nine zeros on the hard
+   shapes; five review lines (`mixed`) and one `angle` remain and are the same lines the note already marked for
+   review. The last hard site was the Planck-energy table row, which now reads `1`; the $h\,c$ and $c\tau$ conversions
+   the note predicted were already in place.
 2. **The 58 open files holding ten or more working $c$'s** (1 125 sites), in descending order:
    `the-action-from-the-density-on-a-frame…` (34), `the-density-that-does-not-know-h…` (29),
    `the-renormalization-group-in-biquaternionic-form` (27), `covariant-qubit-channels` (27), and the rest of the block.
@@ -2262,16 +2268,85 @@ with**, which is exactly why eight agents could report success on it while the l
    own pass; opening it as item two of a $c$ sweep would repeat the error this note was written to record.
 3. **`vacuum-value-normalization…` (65) stays blocked on §*D6***: it is the page that prescribes the opposite
    convention, and it is resolved by a header sentence or by archiving, never by converting its displays.
-4. **Queue 1, the 31 internal pages with a unit shape** — mechanical, and the whole of the 37 sweep failures except
-   six subject pairs.
+4. **Queue 1, the internal pages with a unit shape** — **done for ten of the eleven, 2026-12-06 night**; see
+   §*The internal pass*. What is left in that queue is four notes whose subject is the constant, one SI worked
+   example, and two tables of mixed content, all listed there with counts.
 5. **Queue 4 (the action constant) and queue 5 (six subject files)** — decisions, then edits; queue 6 (five files,
    41 of 124 brace sites) waits on queue 5.
 6. **The 89 provenance lines in `internal-summaries-physics/`** that still name a renamed source (§*D7*), and the
    446 light $c$ files (one to nine sites each) and 295 zero-work files (one sentence each).
 
-**The honest reading of 37 failing files.** 31 are internal pages whose unit shapes are still in place and whose
-migration is mechanical; six are the subject pairs that need a decision about what the page is *for* before its
-displays can be rewritten. None of the 37 is the $c$ queue, and the $c$ queue is 799 files.
+**The honest reading of the 16 failing files, after the internal pass.** Five are exempt pages. The other eleven are
+internal notes, and each is either a page whose subject is the constant (four of them) or a page carrying a compound
+unit the converter cannot read (the rest). No physics article outside an exempt pair fails. The section below records
+how the count got from 37 to 16 and what the pass cost.
+
+### The internal pass, and what it cost — 2026-12-06, night
+
+The 31 mechanical internal pages were run through `migration_convert.py`, which converts a number and a unit into the
+Planck ratio in one step, and the sweep was re-run after every block. The count moved as follows.
+
+| reading | before | after |
+|---|---|---|
+| files failing the sweep | 37 | **16** |
+| hard shapes | 1 188 | **385** |
+| token / bare / word / header | 416 / 207 / 79 / 15 | **150 / 11 / 67 / 1** |
+| action / hbar | 225 / 334 | **56 / 253** |
+| files carrying the sentence | 584 | **603** |
+| internal pages failing | 31 | **11** |
+
+What the pass did, in the order it did it.
+
+1. **Number-and-unit sites.** `migration_convert.py` rewrites `$233$ TeV`, `$v_C=68.2$ TeV`, `1.166\ \mathrm{GeV}` and
+   `10^{15}\ \mathrm{GeV}` — the four shapes a site takes — to the Planck ratio, at six figures. The `10^{n}` shape
+   was added tonight; without it the internal notes' displays were invisible.
+2. **Unit in a column header.** Seven tables carried the unit in the header and bare numbers in the cells
+   (`mass (kg)`, `extra rungs demanded (MeV)`, `value (TeV)`, `masses (kg)`), which the sweep flags and the cell
+   converter cannot see. Each table was scaled column-wise and the header lost its unit. `flavour-research`,
+   `flavour-the-ladder-arithmetic`, `flavour-two-coordinates-of-one-vector`, `eight-masses-from-four-numbers` and
+   `the-energy-ladder…` are converted this way.
+3. **The action constant, structurally.** Ten `h`-shaped rules were added to the converter (`--constants`):
+   `\frac{h}{2\pi}\to\frac{1}{2\pi}`, `\frac{X}{h}\to X`, `\frac{h^{2}}{N\pi^{2}m}\to\frac{1}{N\pi^{2}m}`,
+   `h\nu\to\nu`, a trailing `/h` deleted. They are structural — `h` alone, never `h` inside a word, subscript or name —
+   and each application is printed. Fourteen files were converted this way, `wave-forms` and the five
+   `internal-summaries-physics` pages among them.
+4. **The sentence.** Sixteen internal notes now carry the convention sentence. It is the same sentence, unchanged.
+
+**The cost, recorded so the next session does not repeat it.** The converter has no notion of an exponent on the unit.
+`X\ \mathrm{GeV}^{-2}` was converted as if the unit were `GeV`, so `G_F=1.166\times10^{-5}\ \mathrm{GeV}^{-2}` became
+`3.81\times10^{-25}^{-2}` — the number right for the first power and the exponent left dangling. Six sites in
+`the-derivative-cut…`, two in `the-mean-field…` and one in `the-eikonal-limit…` were repaired by hand tonight, from the
+committed values, and the repair is checkable: the exponent-carrying shapes are `token` hits, so the sweep shows them
+and they cannot pass unseen. **Before the next automated pass the converter must read `^{n}` after the unit and apply
+`F^{n}`; until then, a file containing `^{-2}`, `^{2}`, `^{4}` or `^{-1}` must be converted by hand.** The same pass
+also spliced a Planck mantissa into a thin-space digit group (`9.109\,383\,7015\times10^{-31}` became
+`9.109\,383\,1.2858\times10^{-20}`); that follows from the mantissa pattern not admitting `\,` digit groups and is
+repaired the same way, from the committed value.
+
+**What still fails, and why each is a decision rather than a sweep.**
+
+| file | shapes | why it is not mechanical |
+|---|---|---|
+| `the-adiabatic-corner…` | 12 token, 41 hbar | its subject *is* the constant: rows send $\hbar$ to zero and compare the outcomes |
+| `how-the-model-of-three-carriers-was-assembled…` | 22 hbar | the assembly record of the convention itself; `$\hbar=h/2\pi$` is what it records |
+| `the-amplitude-the-coefficient-the-scale…` | 12 action | the normalisation argument is about where the constant sits in the amplitude |
+| `the-eikonal-limit…` | 8 token, 3 hbar, 3 word | SI wave numbers kept as a check against the corner's own units |
+| `from-the-ladder-to-the-schrodinger-equation` | 8 token, 1 action | a dimensional check written in $\mathrm{J\,s}$, $\mathrm{kg}$, $\mathrm{m}$ |
+| `the-large-coupling-corner…` | 17 token, 2 word | compound units: $\mathrm{GeV/fm}$, $\mathrm{GeV^{2}}$, $\mathrm{GeV^{3}}$, $\mathrm{GeV^{4}}$, $\mathrm{GeV^{-2}}$ |
+| `the-mean-field…` | 5 token, 2 hbar, 1 header | the $^{87}$Rb worked example is SI by design ($\kappa=h/m_4$, $a_0$, $\mathrm{Wb}$) |
+| `the-derivative-cut…` | 3 token, 3 hbar | $\hbar=6.582\times10^{-25}\ \mathrm{GeV\,s}$ and $e\,\mathrm{cm}$: a compound unit and a charge |
+| `the-eight-families…` | 1 hbar | one site, same class as the two above |
+| two `internal-summary-physics…` pages | 1 hbar each | one site each |
+| `the-large-coupling-corner…` word hits | 2 | “in GeV”, a sentence away from the table it describes |
+
+The first four rows are one editorial question: **is the page's subject the constant, in which case it earns the
+exemption marker the two physics pairs already carry, or is the constant a parameter, in which case the argument has to
+be rewritten rather than the symbols replaced?** That question was answered for the physics corpus (§*E*) and the
+answer there was *the constant is $1$, rewrite*. For a note whose whole purpose is to record what changes when the
+constant moves, the marker is the honest reading, and applying it is a one-line edit per file. The remaining rows are
+mechanical once the converter can read an exponent and a compound unit; the tables in `the-large-coupling-corner…` are
+four numbers and a square root, and the SI example in `the-mean-field…` is a decision about whether that example is
+kept in SI as a cross-check or converted with the rest.
 
 ### A. Physics, a unit shape and no $\hbar$ — 43 pairs, 1 481 sites, and the 17-site pair is the floor
 

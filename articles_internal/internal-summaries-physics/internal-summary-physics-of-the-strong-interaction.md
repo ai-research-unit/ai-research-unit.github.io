@@ -1,5 +1,7 @@
 # __Internal Summary of the Strong Interaction__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **What this file is.** A compressed map of the menu section *Biquaternion Universe Strong Force*, twenty-seven articles counted from the anchors of `physics.md` at the time of writing. It gives the objects, the boxed equations and the non-trivial claims. No proofs: an agent re-derives them. Every formula is copied from the source article named in the section.
@@ -195,9 +197,9 @@ $$
 $$
 
 $$
-m_a=5.79\ \mu\mathrm{eV}\times\frac{10^{12}\ \mathrm{GeV}}{f_a},\qquad
+m_a=1.8919\times10^{-34}\times\frac{3.2676\times10^{-8}}{f_a},\qquad
 g_{a\gamma\gamma}=\frac{\alpha}{2\pi f_a}\left(\frac{E}{N}-1.92\right),\qquad
-\Omega_a h^2\sim0.1\left(\frac{f_a}{10^{12}\ \mathrm{GeV}}\right)^{7/6},
+\Omega_a h^2\sim0.1\left(\frac{f_a}{3.2676\times10^{-8}}\right)^{7/6},
 \qquad
 \bar\theta_{\text{eff}}=\bar\theta+\frac{a}{f_a}.
 $$
@@ -287,7 +289,7 @@ $$
 $$
 
 $$
-m_N+m_Ζ=2256.9\ \text{MeV},\qquad \tfrac12(3m_\Lambda+m_\Sigma)=2270.1\ \text{MeV},
+m_N+m_Ζ=7.3746\times10^{-20},\qquad \tfrac12(3m_\Lambda+m_\Sigma)=7.4178\times10^{-20},
 \qquad
 m_0=\tfrac14\bigl(m_N+m_\Lambda+m_\Sigma+m_Ζ\bigr).
 $$
@@ -302,7 +304,7 @@ $$
 
 The Gell-Mann–Okubo formula follows from the **Okubo ansatz** — a mass operator $D=\lambda\mathbf 1+\mu A+\nu A^2+\cdots$ in the algebra of the octet — and its first-order truncation is the boxed linear form. The two sum rules are the content: the equal-spacing rule, and the value $m_0=\tfrac14(m_N+m_\Lambda+m_\Sigma+m_Ξ)$.
 
-**The two numbers, and why they are quoted as they are.** $2256.9$ against $2270.1$ MeV: a $0.6\%$ agreement, which is the accuracy of first-order breaking. It is a **check, not a derivation**: the framework does not produce $\alpha,\beta,\gamma$ and does not produce the multiplet assignment. What it supplies is that the formula's *form* is the most general first-order breaking on an octet, and that the three $\mathrm{SU}(2)$ subgroups of the Okubo basis are the ones the physical isospin, $U$-spin and $V$-spin use.
+**The two numbers, and why they are quoted as they are.** $2256.9$ against $7.4178\times10^{-20}$: a $0.6\%$ agreement, which is the accuracy of first-order breaking. It is a **check, not a derivation**: the framework does not produce $\alpha,\beta,\gamma$ and does not produce the multiplet assignment. What it supplies is that the formula's *form* is the most general first-order breaking on an octet, and that the three $\mathrm{SU}(2)$ subgroups of the Okubo basis are the ones the physical isospin, $U$-spin and $V$-spin use.
 
 **The hard boundary of this article.** Everything here is group theory plus measured masses. Writing $\mathrm{SU}(3)$ multiplets does not put colour in the algebra; it records that the algebra's own $\mathrm{SU}(2)$ sits inside $\mathrm{SU}(3)$ as the isospin subgroup — a statement the ceiling permits and the ceiling's converse does not follow from.
 
@@ -415,7 +417,7 @@ $$
 9.0\ \text{MeV (current quark masses)}\quad\text{against}\quad 938.3\ \text{MeV (the proton)} .
 $$
 
-- The mass is **not** a sum of masses: $9.0$ against $938.3$ MeV, and the difference is the whole phenomenon.
+- The mass is **not** a sum of masses: $9.0$ against $3.066\times10^{-20}$, and the difference is the whole phenomenon.
 - The mass **is** the conformal anomaly: a classical theory with no dimensionful parameter has a traceless energy–momentum tensor, the quantum theory does not, and the trace is proportional to the beta function.
 - The mass is therefore **non-perturbative in a precise sense**: $\Lambda_{\mathrm{QCD}}$ depends on the coupling as $e^{-2\pi/b_0\alpha_s}$, which has an essential singularity at $\alpha_s=0$, so no finite order and no sum of finite orders produces it.
 - What "the spin of the proton" means is a **decomposition, not a fact**: $\tfrac12=\tfrac12\delta\Sigma+L_q+J_g$ with $\delta\Sigma\approx0.32$, so two thirds of the spin is not carried by quark spin.

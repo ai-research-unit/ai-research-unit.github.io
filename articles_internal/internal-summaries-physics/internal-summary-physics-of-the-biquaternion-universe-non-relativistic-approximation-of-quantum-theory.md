@@ -27,15 +27,15 @@
 
 **The double slit** is the interference of two idempotents: the two paths contribute two elements, and the intensity is the Hermitian pairing of their sum. The pattern is the cross term. The article states that the algebraic content is the same as the Hilbert-space content, and that no path information is available when the two contributions remain coherent.
 
-**The quantum–classical divide** is the boundary of the ball. The pure states are $|\vec s_\Psi|=1$; the classical states are the centre $\vec s_\Psi=0$. Nothing in between is classical, and the corpus refuses the reading of $h\to0$ as the definition of classicality: the limit that produces classical mechanics is the one of the next section, and it is a limit on the *phase gradient*, not on $\frac{h}{2\pi}$.
+**The quantum–classical divide** is the boundary of the ball. The pure states are $|\vec s_\Psi|=1$; the classical states are the centre $\vec s_\Psi=0$. Nothing in between is classical, and the corpus refuses the reading of $h\to0$ as the definition of classicality: the limit that produces classical mechanics is the one of the next section, and it is a limit on the *phase gradient*, not on $\frac{1}{2\pi}$.
 
 **The commutation relation is an axiom.** The corpus does not derive
 
 $$
-[r_j,p_k]=i \frac{h}{2\pi}\,\delta_{jk}
+[r_j,p_k]=i \frac{1}{2\pi}\,\delta_{jk}
 $$
 
-from the algebra. It states it as an independent axiom, and it records why: the algebra supplies the generators and the products, but the identification of the position with a multiplication operator and of the momentum with a derivative is a further step. The imaginary unit in $i \frac{h}{2\pi}$ is the central one, and it is what makes the commutator anti-Hermitian and the group unitary.
+from the algebra. It states it as an independent axiom, and it records why: the algebra supplies the generators and the products, but the identification of the position with a multiplication operator and of the momentum with a derivative is a further step. The imaginary unit in $i \frac{1}{2\pi}$ is the central one, and it is what makes the commutator anti-Hermitian and the group unitary.
 
 **Source.** `articles_physics/the-double-slit-experiment-in-biquaternionic-form.md`, `articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.md`, `articles_physics/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom.md`.
 
@@ -44,11 +44,11 @@ from the algebra. It states it as an independent axiom, and it records why: the 
 **The equation, and the direction of the generator.**
 
 $$
-i \frac{h}{2\pi}\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi,\qquad \tilde H_\Psi=h_t\,e_t+i\vec h_\Psi\in\mathbb{B}_{\Psi},\qquad \tilde\Xi\in\mathbb{B}.
+i \frac{1}{2\pi}\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi,\qquad \tilde H_\Psi=h_t\,e_t+i\vec h_\Psi\in\mathbb{B}_{\Psi},\qquad \tilde\Xi\in\mathbb{B}.
 $$
 
 $$
-\frac{\partial}{\partial r'_t}\tilde\Xi=\frac{2\pi}{h}\bigl(-i\tilde H_\Psi\bigr)\tilde\Xi,\qquad -i\tilde H_\Psi\in\mathbb{B}_{\Phi}.
+\frac{\partial}{\partial r'_t}\tilde\Xi=2\pi\bigl(-i\tilde H_\Psi\bigr)\tilde\Xi,\qquad -i\tilde H_\Psi\in\mathbb{B}_{\Phi}.
 $$
 
 **The non-trivial claim.** The Hamiltonian is informational and the generator of time translation is material: $i\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$. The factor $i$ moves the element between the sectors, and this is why the time evolution is a one-parameter family of congruences and not a one-parameter family of multiplications.
@@ -84,7 +84,7 @@ $$
 **The non-quantum limit.** The momentum acts as a phase gradient plus a quantum term:
 
 $$
-\tilde p\,\tilde\Xi=\Bigl[\vec\nabla_\Phi S-i \frac{h}{2\pi}\,\vec\nabla_\Phi\ln\varrho\Bigr]\tilde\Xi,
+\tilde p\,\tilde\Xi=\Bigl[\vec\nabla_\Phi S-i \frac{1}{2\pi}\,\vec\nabla_\Phi\ln\varrho\Bigr]\tilde\Xi,
 $$
 
 and the limit is the pair of conditions
@@ -106,13 +106,13 @@ $$
 \varrho(x)=\frac{C}{\sqrt{|p(x)|}} .
 $$
 
-**The non-trivial claim.** The classical limit is a limit on the *gradient of the phase*, not on $\frac{h}{2\pi}$. The amplitude equation survives as the continuity equation, with the correct $1/\sqrt{p}$ focusing factor. The corpus keeps the quantum potential in the exact equation and drops it only under these two inequalities.
+**The non-trivial claim.** The classical limit is a limit on the *gradient of the phase*, not on $\frac{1}{2\pi}$. The amplitude equation survives as the continuity equation, with the correct $1/\sqrt{p}$ focusing factor. The corpus keeps the quantum potential in the exact equation and drops it only under these two inequalities.
 
 **The kinetic momentum, and the bracket that does not close.**
 
 $$
 \pi_k=p_k-ϙA_k,\qquad
-[\pi_j,\pi_k]=i \frac{h}{2\pi}\,ϙ\,\varepsilon_{jk l}B_l .
+[\pi_j,\pi_k]=i \frac{1}{2\pi}\,ϙ\,\varepsilon_{jk l}B_l .
 $$
 
 $$
@@ -140,12 +140,12 @@ $$
 
 **Stern–Gerlach.** The beam splitter is the pair of idempotents along the field axis; the two beams have intensities $p_\pm$ and the post-measurement states are the two idempotents. Nothing else is needed.
 
-**Precession and resonance.** The evolution is the congruence by $\exp(-\frac{2\pi i\tilde H_\Psi t'}{h})$:
+**Precession and resonance.** The evolution is the congruence by $\exp(-2\pi i\tilde H_\Psi t')$:
 
 $$
-\tilde Q(t')=\exp\Bigl(-i\frac{2\pi \tilde H_\Psi t'}{h}\Bigr)
-=\exp\Bigl(-i\frac{2\pi h_t t'}{h}\Bigr)\bigl(\cos\theta\,e_t+\sin\theta\,\vec u_\Psi\bigr),\qquad
-\theta=\frac{2\pi |\vec h_\Psi|\,t'}{h}.
+\tilde Q(t')=\exp\Bigl(-i2\pi \tilde H_\Psi t'\Bigr)
+=\exp\Bigl(-i2\pi h_t t'\Bigr)\bigl(\cos\theta\,e_t+\sin\theta\,\vec u_\Psi\bigr),\qquad
+\theta=2\pi |\vec h_\Psi|\,t'.
 $$
 
 Rabi oscillations are the same formula with a time-dependent $\vec h_\Psi$; the resonance condition is the equality of the Larmor frequency and the drive frequency.
@@ -203,12 +203,12 @@ $$
 **The generators and their ladder operators.**
 
 $$
-\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_k,\qquad
-\tilde S_{\Psi,\pm}=\frac{h}{4\pi}\bigl(i\vec e_x\mp\vec e_y\bigr),
+\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_k,\qquad
+\tilde S_{\Psi,\pm}=\frac{1}{4\pi}\bigl(i\vec e_x\mp\vec e_y\bigr),
 $$
 
 $$
-\tilde S_{\Psi,\pm}^{2}=0,\qquad \langle\tilde S_{\Psi,\pm}\rangle_{\natural}=0,\qquad \tilde S_\Psi^{2}=\tfrac34\frac{h^{2}}{4\pi^{2}}e_t .
+\tilde S_{\Psi,\pm}^{2}=0,\qquad \langle\tilde S_{\Psi,\pm}\rangle_{\natural}=0,\qquad \tilde S_\Psi^{2}=\tfrac34\frac{1}{4\pi^{2}}e_t .
 $$
 
 **The non-trivial claim.** The ladder operators are nilpotent and null. They are not observables and they have no norm; they are the two null directions of the spin algebra. This is why the raising and lowering cannot be read as physical transitions without a state to act on.
@@ -216,12 +216,12 @@ $$
 **Addition of angular momenta.** The total generators close on the same table:
 
 $$
-[\tilde S_{\Psi,\mathrm{tot},i},\tilde S_{\Psi,\mathrm{tot},j}]=i \frac{h}{2\pi}\,\epsilon_{ijk}\tilde S_{\Psi,\mathrm{tot},k},
+[\tilde S_{\Psi,\mathrm{tot},i},\tilde S_{\Psi,\mathrm{tot},j}]=i \frac{1}{2\pi}\,\epsilon_{ijk}\tilde S_{\Psi,\mathrm{tot},k},
 $$
 
 $$
 \tilde S_{\Psi,\mathrm{tot},\pm}|s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle
-=\frac{h}{2\pi}\sqrt{(s_{\mathrm{tot}}\mp s_{\mathrm{tot},z})(s_{\mathrm{tot}}\pm s_{\mathrm{tot},z}+1)}\;|s_{\mathrm{tot}},s_{\mathrm{tot},z}\pm1\rangle .
+=\frac{1}{2\pi}\sqrt{(s_{\mathrm{tot}}\mp s_{\mathrm{tot},z})(s_{\mathrm{tot}}\pm s_{\mathrm{tot},z}+1)}\;|s_{\mathrm{tot}},s_{\mathrm{tot},z}\pm1\rangle .
 $$
 
 The Clebsch–Gordan coefficients of two spin-$\tfrac12$ are the entries of the two-spin basis change; the singlet is
@@ -234,11 +234,11 @@ $$
 
 $$
 \tilde F_k=\tilde S_{\Psi,k}^{(1)}+\tilde S_{\Psi,k}^{(2)}
-=\frac{h}{4\pi}\bigl(i\vec e_k\otimes e_t+e_t\otimes i\vec e_k\bigr),
+=\frac{1}{4\pi}\bigl(i\vec e_k\otimes e_t+e_t\otimes i\vec e_k\bigr),
 $$
 
 $$
-[F_i,F_j]=i \frac{h}{2\pi}\,\epsilon_{ijk}F_k,\qquad F_1^{2}+F_2^{2}+F_3^{2}=2\frac{h^{2}}{4\pi^{2}}I_3 .
+[F_i,F_j]=i \frac{1}{2\pi}\,\epsilon_{ijk}F_k,\qquad F_1^{2}+F_2^{2}+F_3^{2}=2\frac{1}{4\pi^{2}}I_3 .
 $$
 
 **The qutrit obstruction, and it is the sharpest statement of the category.**
@@ -336,7 +336,7 @@ $$
 
 | Item | Formula |
 |---|---|
-| Schrödinger | $i \frac{h}{2\pi}\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ |
+| Schrödinger | $i \frac{1}{2\pi}\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ |
 | generator, in the material sector | $-i\tilde H_\Psi\in\mathbb{B}_{\Phi}$ |
 | polar form | $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, exists iff $N\neq0$ |
 | classical limit | $\tfrac{1}{2m}\langle\vec\nabla_\Phi S\rangle_{\natural}=E-V$ |

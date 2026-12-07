@@ -1,5 +1,7 @@
 # The Approximations of the Force-Free Layer
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
 Model*, *The Approximations of the Primordial Phase*, *The Approximations of Quantum Electrodynamics* and *The
 Approximations of Quantum Chromodynamics*.
@@ -59,9 +61,9 @@ version of an interacting theory; several of the theory's instruments have nothi
 
 | # | Standard Model corner | coordinate | verdict here | why |
 |---|---|---|---|---|
-| 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | **survives, with a remainder that is a constant** | there is no diagram to draw, so the only $\hbar$-dependent piece is the Gaussian determinant; it shifts no row, and every quantity built from the rows is exact |
+| 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | **survives, with a remainder that is a constant** | there is no diagram to draw, so the only action-dependent piece is the Gaussian determinant; it shifts no row, and every quantity built from the rows is exact |
 | 2 | non-relativistic limit | $v\to0$ | **survives, and cannot print a value** | the free reduction gives $m+p^2/2m-p^4/8m^3$; the Darwin, spin–orbit and magnetic terms all vanish with the field, and the remainder $v^2/4$ has no theory-side coefficient |
-| 3 | classical non-relativistic | $h/2\pi$ then $v$ | **dies** | the $\tfrac12$ is Thomas precession, and precession needs an acceleration; with no force the two limits commute and the composite is their intersection |
+| 3 | classical non-relativistic | $1/(2\pi)$ then $v$ | **dies** | the $\tfrac12$ is Thomas precession, and precession needs an acceleration; with no force the two limits commute and the composite is their intersection |
 | 4 | short-wavelength limit | $\varepsilon_{\mathrm{ad}}\to0$ | **survives on sixteen of twenty-five carriers** | a ratio needs a theory-side length, and the nine massless vectors have none; on the massive ones the corner is the ray limit, exact for a plane wave |
 | 5 | decoupling limit | $p/\Lambda\to0$ | **becomes the origin** | the layer has no tower and no running, so the cut is its definition rather than a limit taken inside it |
 | 6 | mean-field limit | $1/N\to0$ | **survives, degenerately** | the constraint $g^2N$ fixed cannot be imposed at $g=0$; what the corner still deletes is the quantum potential, and that is all it deletes |
@@ -116,7 +118,7 @@ fails for a sharper reason than in the Standard Model.
 |---|---|---|---|---|
 | 1 | $\varepsilon_{\mathrm{cls}}$ | one history replaces a superposition | the Fock structure; nothing in the density | no value: the remainder is a constant |
 | 2 | $v$ | the carrier is slow | pairs, the small component, the kinetic tower above $p^2/2m$ | the formula $v^2/4$; no theory-side value |
-| 3 | $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)$ | the wavelength is short against the envelope | interference between separated paths | $6.1\times10^{-12}$ for the electron at $L=1$ cm |
+| 3 | $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)$ | the wavelength is short against the envelope | interference between separated paths | $6.1\times10^{-12}$ for the electron at $L=2.4683\times10^{32}$ |
 | 4 | $1/N$ | the count is large | the quantum potential, and nothing else | $1/N=0.333$, a counting |
 
 **Four corners and four kinds of budget**, which is the layer's signature:
@@ -130,7 +132,7 @@ fails for a sharper reason than in the Standard Model.
 
 **Not one of the four is a coupling.** The Standard Model's four bars were $\alpha_s/\pi$, $\alpha/\pi$, $(Z\alpha)^2$
 and $Z\alpha$, and the strong sector's were $\alpha_s/\pi$, $v^2$, $\alpha_s\ln(1/x)$ and $1/N$; all of them carried
-a coupling or a charge. This layer has no coupling to carry, so its budgets must be built from $\hbar$, $c$, a mass
+a coupling or a charge. This layer has no coupling to carry, so its budgets must be built from an action, a speed, a mass
 and a count. The substitution is visible in the third row: a bar that depends on $L$ is not a bar on the theory but
 on the apparatus.
 
@@ -170,13 +172,13 @@ a lost independence that the shelf does not have.
 
 ## 6. Corner 1: the classical limit, $\varepsilon_{\mathrm{cls}}\to0$ — four articles
 
-The corner cannot delete a term, because no row of the density carries $\hbar$. What it does is change the space of
+The corner cannot delete a term, because no row of the density carries the action. What it does is change the space of
 solutions, and what it leaves behind is a constant.
 
 | slot | article | slug | the claim, and why it is only here |
 |---|---|---|---|
-| Origin of the Model | *The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves* | `the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves` | with no vertex there is no diagram to draw, so the only $h/2\pi$-dependent piece of the layer is the Gaussian determinant, which is the vacuum energy: it shifts no row, no mass and no propagator, so every quantity built from the rows is exact at order zero and the corner's remainder is a constant, observable only as a difference between two boundary conditions and not as a truncation error |
-| The Density and the Action from the Force | *The Density That Does Not Know $h$: Where the Quantum Number Enters a Free Theory* | `the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory` | no kept row carries $h/2\pi$ and no vertex multiplies it, so the constant survives only inside the combinations $\hbar c$ and $\hbar/m_f$: nothing in the layer measures $\hbar$ alone, the ten masses and $c$ absorb it, and the corner is therefore invisible in every formula of the density — it is a change of what the formulas describe, not of what they say |
+| Origin of the Model | *The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves* | `the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves` | with no vertex there is no diagram to draw, so the only $1/(2\pi)$-dependent piece of the layer is the Gaussian determinant, which is the vacuum energy: it shifts no row, no mass and no propagator, so every quantity built from the rows is exact at order zero and the corner's remainder is a constant, observable only as a difference between two boundary conditions and not as a truncation error |
+| The Density and the Action from the Force | *The Density That Does Not Know the Action Constant: Where the Quantum Number Enters a Free Theory* | `the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory` | no kept row carries $1/(2\pi)$ and no vertex multiplies it, so the action survives only where a mass or a speed carries it: nothing in the layer measures it alone, the ten masses and the limiting speed absorb it, and the corner is therefore invisible in every formula of the density — it is a change of what the formulas describe, not of what they say |
 | Fields, Representations and Admissible Terms | *The Classical Limit Does Not Make Fermions Commute: Grassmann Numbers and Twelve Dirac Fields* | `the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields` | the anticommutator vanishes with the commutator, so the classical limit of the twelve Dirac fields is twelve Grassmann-valued fields and not twelve commuting ones: the spin-statistics distinction survives $\varepsilon_{\mathrm{cls}}\to0$ intact, and the corner therefore does not erase the one structural difference between the twelve bosonic and the twelve fermionic carrier fields |
 | The Promotion | *The Collapse of the Fock Space: One History in Place of a Superposition* | `the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition` | the mode amplitudes become $c$-numbers and the number operator's commutator goes to zero: the antisymmetric part of the two-point function, which is the transition amplitude, vanishes with it, and what survives is the symmetric part, a Green's function of the classical equation — which is why the free propagator can be read on both sides of the corner and the cross section cannot |
 
@@ -196,7 +198,7 @@ about spin, and no coefficient to attach to any of it.
 | The Force on a Trajectory from the Guidance Equation | *The Spin That Does Not Precess: BMT With No Field* | `the-spin-that-does-not-precess-bmt-with-no-field` | the BMT equation reduces to $dS/d\tau=0$ when the field strength vanishes, so the corner's spin content is one constant vector along the trajectory: helicity is conserved exactly and the precession that the guidance equation's slot is named for has nothing to act on |
 | The Density and the Action from the Force | *The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else* | `the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else` | the relative size of the first deleted term is $p^2/4m^2\approx v^2/4$, a formula in the coordinate with no coefficient from the layer: QED's version printed $(Z\alpha)^2$ because a Coulomb problem supplied $Z$, and here the theory supplies only $c$, which sits in the arena and in none of the ten parameters — so the corner cannot print a value: it is the first corner in the corpus whose budget is empty for want of a quantity rather than for want of a symbol |
 | Fields, Representations and Admissible Terms | *The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field* | `the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field` | $v\to0$ of the free Dirac equation gives a four-component equation first order in space and time, and the two-component Schrödinger equation requires the further elimination of the small component: the corner's own content is that the non-relativistic limit of a spin-$\tfrac12$ carrier is not the Schrödinger equation, and the difference is a factor of two in the component count |
-| The Applications | *The Nine Masses and the One Ratio: Which Carrier Obeys the Corner* | `the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner` | at a fixed kinetic energy $v\propto 1/\sqrt m$, so $1$ eV gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$: the corner's availability is a property of the process and not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$ |
+| The Applications | *The Nine Masses and the One Ratio: Which Carrier Obeys the Corner* | `the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner` | at a fixed kinetic energy $v\propto 1/\sqrt m$, so $3.2676\times10^{-29}$ gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$: the corner's availability is a property of the process and not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$ |
 
 **What this corner no longer needs.** The free Dirac solutions and the plane-wave basis are *The Solutions* slot of
 the category; the helicity arithmetic is *Helicity in Biquaternionic Form*; the massless limit is *Conformal
@@ -212,7 +214,7 @@ it is the only corner whose entire remainder is a single named term.
 | slot | article | slug | the claim, and why it is only here |
 |---|---|---|---|
 | Origin of the Model | *Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons* | `nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons` | $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)$ needs a theory-side length, and the nine massless vectors have none: the corner exists on sixteen of the twenty-five carrier fields, the three massive vectors, the twelve fermions and the scalar, so its domain is a subset of the roster — a restriction no other corner of the corpus carries |
-| The Solutions | *The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon_{\mathrm{ad}}$ for a Packet* | `the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet` | with zero curvature the transport equation is trivial, the polarisation is constant along a straight ray, and the corner's entire remainder is the diffraction of a packet, of order $\varepsilon_{\mathrm{ad}}$: at $L=1$ cm the electron gives $\varepsilon_{\mathrm{ad}}=3.86\times10^{-13}/(2\pi\times10^{-2})=6.1\times10^{-12}$, and that single number is the whole budget of the corner |
+| The Solutions | *The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon_{\mathrm{ad}}$ for a Packet* | `the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet` | with zero curvature the transport equation is trivial, the polarisation is constant along a straight ray, and the corner's entire remainder is the diffraction of a packet, of order $\varepsilon_{\mathrm{ad}}$: at $L=2.4683\times10^{32}$ the electron gives $\varepsilon_{\mathrm{ad}}=3.86\times10^{-13}/(2\pi\times10^{-2})=6.1\times10^{-12}$, and that single number is the whole budget of the corner |
 | The Chain | *The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix* | `the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix` | the eikonal phase is $e^{ip\cdot x}$, a number, because there is no connection to order along the path: the corner's object is one-dimensional where the strong sector's is $\mathrm{SU}(3)$-valued, and the only structure the phase keeps is the constant polarisation it transports |
 | Neighbouring Objects | *Interference Without a Force: What the Corner Deletes and What Survives It* | `interference-without-a-force-what-the-corner-deletes-and-what-survives-it` | two paths in the layer are two straight lines and the corner deletes the term between them; what survives is the intensity transport, and the fringe spacing $\lambda L/d$ is $\varepsilon_{\mathrm{ad}}$ measured in the apparatus, so the corner is exact precisely when the fringes are unresolved — which locates its edge in the detector and not in the density |
 
@@ -288,9 +290,9 @@ coefficients would be constants rather than running quantities.
 |---|---|---|---|---|---|---|
 | 1 | classical limit | $\varepsilon_{\mathrm{cls}}$ | 0 | the Fock structure; nothing in the density | $0$, exact | 4 |
 | 2 | non-relativistic | $v$ | 0 | pairs, the small component, $p^4/8m^3$ and above | $v^2/4$, no value | 5 |
-| 3 | short wavelength | $\varepsilon_{\mathrm{ad}}$ | 0 | interference; the diffraction of a packet | $6.1\times10^{-12}$ at $1$ cm | 4 |
+| 3 | short wavelength | $\varepsilon_{\mathrm{ad}}$ | 0 | interference; the diffraction of a packet | $6.1\times10^{-12}$ at $2.4683\times10^{32}$ | 4 |
 | 4 | mean-field | $1/N$ | 0 | the quantum potential | $0.333$, a counting | 4 |
-| — | the composite | $h/2\pi$ then $v$ | does not exist | — | — | 2 |
+| — | the composite | $1/(2\pi)$ then $v$ | does not exist | — | — | 2 |
 | — | the cut | $p/\Lambda$ | is the premise | — | — | 2 |
 | — | the strong coupling | $1/\alpha$ | is undefined | — | — | 1 |
 

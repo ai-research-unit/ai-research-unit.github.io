@@ -1,5 +1,7 @@
 # __Koide's Ratio: The Bound, the Purity, and the Fourth Rung__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 *Status of this note.* Every claim below carries one of seven tags. The tags are not decoration. A claim tagged [ANSATZ] or [SPECULATION] is work I have done and do not believe yet, and the note says so where the claim is made rather than in a paragraph at the end. Of the seven tags, three carry weight outside this note.
 
 | tag | meaning | weight |
@@ -205,10 +207,10 @@ $$
 
 and $k$ equal additions give $2/(2k+3)$, that is $2/5$, $2/7$, $2/9$ for $k=1,2,3$. **The sequence $2/(2k+3)$ is the floor when $k$ rungs are added optimally, and it is not the closure $2/N$ of the enlarged tower, which is $1/2$ at four rungs.** The floor answers "how small can the ratio be made by adding a member"; the closure answers "what must the ratio be if the enlarged tower closes". A search for a fourth rung has to say which of the two it is testing.
 
-**The second consequence is a meaning for the added mass.** The optimum is $m_{*}=Q_0S$, the closure ratio times the total mass of the tuple. For the leptons, with $S=3.356805878\times10^{-27}$ kg and $Q_0=0.666\,664$, that is
+**The second consequence is a meaning for the added mass.** The optimum is $m_{*}=Q_0S$, the closure ratio times the total mass of the tuple. For the leptons, with $S=6.153\times10^{-20}$ and $Q_0=0.666\,664$, that is
 
 $$
-m_{*}=2.23795\times10^{-27}\ \mathrm{kg},
+m_{*}=4.1022\times10^{-20},
 $$
 
 and the minimum value is $Q_4^{\min}=0.399\,999\,21$, which is $2/5$ to two parts in a million and equals it exactly when $Q_0=2/3$ exactly.
@@ -219,14 +221,14 @@ $$
 Q(e,\mu,\tau,c)=0.400\,002\,42
 $$
 
-with $m_c=2.26398064\times10^{-27}$ kg, which is $6.1$ ppm above $2/5$. The value is flat in the added mass near the optimum, which is what a minimum is: at $m_c=2.228327402\times10^{-27}$ kg the ratio is $0.399\,999\,65$ and at $m_c=2.317460498\times10^{-27}$ kg it is $0.400\,028\,56$. **So the agreement is not a fine-tuning of the charm mass; it is the flatness of a minimum, and it would survive a charm mass uncertain by $3.6\times10^{-29}$ kg.**
+with $m_c=4.1499\times10^{-20}$, which is $6.1$ ppm above $2/5$. The value is flat in the added mass near the optimum, which is what a minimum is: at $m_c=4.0845\times10^{-20}$ the ratio is $0.399\,999\,65$ and at $m_c=4.2479\times10^{-20}$ it is $0.400\,028\,56$. **So the agreement is not a fine-tuning of the charm mass; it is the flatness of a minimum, and it would survive a charm mass uncertain by $6.5988\times10^{-22}$.**
 
-| added mass (kg) | $Q(e,\mu,\tau,c)$ | distance from $2/5$ |
+| added mass | $Q(e,\mu,\tau,c)$ | distance from $2/5$ |
 |---|---|---|
-| $2.237953776\times10^{-27}=m_{*}$ | $0.399\,999\,21$ | $-2$ ppm |
-| $2.228327402\times10^{-27}$ | $0.399\,999\,65$ | $-0.9$ ppm |
-| $2.26398064\times10^{-27}$ | $0.400\,002\,42$ | $+6.1$ ppm |
-| $2.317460498\times10^{-27}$ | $0.400\,028\,56$ | $+71$ ppm |
+| $4.1022\times10^{-20}=m_{*}$ | $0.399\,999\,21$ | $-2$ ppm |
+| $4.0845\times10^{-20}$ | $0.399\,999\,65$ | $-0.9$ ppm |
+| $4.1499\times10^{-20}$ | $0.400\,002\,42$ | $+6.1$ ppm |
+| $4.2479\times10^{-20}$ | $0.400\,028\,56$ | $+71$ ppm |
 
 **What this is and what it is not.** The theorem is exact and the numbers follow from it; that part is arithmetic and belongs in the note. The comparison with charm is a benchmark and not a relation: it mixes pole lepton masses with a short-distance charm mass, and this note records it as the first candidate for a fourth rung rather than as a law. **The corpus should adopt the theorem and record the charm number as the best existing candidate for a fourth rung, with its scheme dependence attached.**
 
@@ -234,11 +236,11 @@ with $m_c=2.26398064\times10^{-27}$ kg, which is $6.1$ ppm above $2/5$. The valu
 
 | target for the four-tuple | mass the theorem requires | why it fails |
 |---|---|---|
-| $2/5$, the floor | $2.237240712\times10^{-27}$ kg $=m_{*}$ | it does not fail: this is where the charm mass sits |
-| $1/2$, the four-rung closure $2/N$ at $N=4$ | $1.661440911\times10^{-26}$ kg | no lepton exists there: LEP closed the region below $1.78266\times10^{-25}$ |
-| $2/3$, the three-rung closure | $8.057631886\times10^{-26}$ kg | same wall, from the other side |
+| $2/5$, the floor | $4.1009\times10^{-20}$ $=m_{*}$ | it does not fail: this is where the charm mass sits |
+| $1/2$, the four-rung closure $2/N$ at $N=4$ | $3.0454\times10^{-19}$ | no lepton exists there: LEP closed the region below $1.78266\times10^{-25}$ |
+| $2/3$, the three-rung closure | $1.477\times10^{-18}$ | same wall, from the other side |
 
-**So the honest statement is not that no fourth mass restores $2/3$. One does, at $8.057631886\times10^{-26}$ kg, and another closes the four-rung tower at $1.661440911\times10^{-26}$ kg.** What the theorem adds is that the only point of the curve in the region the data allow is the floor, because both closing masses sit five and twenty-five tau masses above the tau. The fourth-rung question was never a question about leptons; it is a question about where on $Q(x)$ a spectrum can sit.
+**So the honest statement is not that no fourth mass restores $2/3$. One does, at $1.477\times10^{-18}$, and another closes the four-rung tower at $3.0454\times10^{-19}$.** What the theorem adds is that the only point of the curve in the region the data allow is the floor, because both closing masses sit five and twenty-five tau masses above the tau. The fourth-rung question was never a question about leptons; it is a question about where on $Q(x)$ a spectrum can sit.
 
 **Two numbers that are easy to confuse.** $2/5$ is the floor of the extension and $1/2$ is the four-rung closure. They answer different questions, and the charm benchmark is a statement about the first, not the second.
 
@@ -342,16 +344,16 @@ An even count therefore produces masses in degenerate pairs, symmetric about $\m
 
 **[ALGEBRA applied to data]** Each count was fitted by scanning $\theta$ and solving $\mu$ in closed form against the three measured masses, then reading every mass as a ratio to $m_1$ before the root, so that the scale column is dimensionless.
 
-| $N$ | $\mu$ with $\sqrt{\rho_1}=1$ | $\theta$ | worst relative misfit | extra rungs demanded (MeV) |
+| $N$ | $\mu$ with $\sqrt{\rho_1}=1$ | $\theta$ | worst relative misfit | extra rungs demanded |
 |---|---|---|---|---|
 | $3$ | $24.78$ | $132.733^{\circ}$ | $6.1\times10^{-4}$ | none |
-| $4$ | $23.76$ | $171.278^{\circ}$ | $8.8\times10^{1}$ | $45.7$, $425.5$ |
-| $5$ | $21.82$ | $206.484^{\circ}$ | $3.3\times10^{1}$ | $17.2$, $665.4$, $0.02$ |
-| $6$ | $19.98$ | $230.076^{\circ}$ | $3.3$ | $742.7$, $54.0$, $31.5$ |
-| $7$ | $18.56$ | $247.303^{\circ}$ | $7.0\times10^{1}$ | $745.6$, $150.8$, $4.0$, $22.9$ |
-| $8$ | $17.41$ | $260.269^{\circ}$ | $1.7\times10^{2}$ | $719.0$, $237.8$, $5.2$, $24.0$, $3.7$ |
+| $4$ | $23.76$ | $171.278^{\circ}$ | $8.8\times10^{1}$ | $1.4933\times10^{-21}$, $1.3904\times10^{-20}$ |
+| $5$ | $21.82$ | $206.484^{\circ}$ | $3.3\times10^{1}$ | $5.6203\times10^{-22}$, $2.1743\times10^{-20}$, $6.5352\times10^{-25}$ |
+| $6$ | $19.98$ | $230.076^{\circ}$ | $3.3$ | $2.4268\times10^{-20}$, $1.7645\times10^{-21}$, $1.0293\times10^{-21}$ |
+| $7$ | $18.56$ | $247.303^{\circ}$ | $7.0\times10^{1}$ | $2.4363\times10^{-20}$, $4.9275\times10^{-21}$, $1.307\times10^{-22}$, $7.4828\times10^{-22}$ |
+| $8$ | $17.41$ | $260.269^{\circ}$ | $1.7\times10^{2}$ | $2.3494\times10^{-20}$, $7.7704\times10^{-21}$, $1.6992\times10^{-22}$, $7.8422\times10^{-22}$, $1.209\times10^{-22}$ |
 
-Three rungs fit to $6\times10^{-4}$; every other count misses by a factor of three or more. The $N=3$ reconstruction is $\mu=24.782\,49$, $\theta=132.732^{\circ}$, giving $9.1094\times10^{-31}$, $1.88344\times10^{-28}$, $3.16758\times10^{-27}$ kg against the measured $9.1094\times10^{-31}$, $1.88352\times10^{-28}$, $3.16754\times10^{-27}$ kg.
+Three rungs fit to $6\times10^{-4}$; every other count misses by a factor of three or more. The $N=3$ reconstruction is $\mu=24.782\,49$, $\theta=132.732^{\circ}$, giving $9.1094\times10^{-31}$, $1.88344\times10^{-28}$, $5.8062\times10^{-20}$ against the measured $9.1094\times10^{-31}$, $1.88352\times10^{-28}$, $5.8061\times10^{-20}$.
 
 **[WITHDRAWN]** An earlier version said the rung count of the charged-lepton tower is three, and that it is three by measurement. Measurement gives three charged leptons. The count of rungs is a reading of the ansatz, and the ansatz is what chose three. The sentence asserted the conclusion as the evidence.
 
@@ -359,15 +361,15 @@ Three rungs fit to $6\times10^{-4}$; every other count misses by a factor of thr
 
 **[ALGEBRA]** The root vanishes where $1+\sqrt2\cos\theta=0$, and with the coefficient $\sqrt2$ fixed by 2.4 that is $\theta_0=135^{\circ}$ exactly. The fit returns $132.732^{\circ}$, so the first rung sits $2.268^{\circ}$ from the node.
 
-| deviation from the node | $\rho_1=m_1/m_e$ | $m_1$ (kg) |
+| deviation from the node | $\rho_1=m_1/m_e$ | $m_1$ |
 |---|---|---|
 | $0^{\circ}$ | $0$ | $0$ |
-| $-1^{\circ}$ | $0.1898$ | $1.729\times10^{-31}$ |
-| $-2.268^{\circ}$ (measured) | $1.0000$ | $9.109\times10^{-31}$ |
-| $+2.268^{\circ}$ | $0.9237$ | $8.414\times10^{-31}$ |
-| $-5^{\circ}$ | $5.0822$ | $4.63\times10^{-30}$ |
-| $-10^{\circ}$ | $21.9022$ | $1.995\times10^{-29}$ |
-| $-20^{\circ}$ | $99.4151$ | $9.056\times10^{-29}$ |
+| $-1^{\circ}$ | $0.1898$ | $3.1693\times10^{-24}$ |
+| $-2.268^{\circ}$ (measured) | $1.0000$ | $1.6697\times10^{-23}$ |
+| $+2.268^{\circ}$ | $0.9237$ | $1.5423\times10^{-23}$ |
+| $-5^{\circ}$ | $5.0822$ | $8.4868\times10^{-23}$ |
+| $-10^{\circ}$ | $21.9022$ | $3.6568\times10^{-22}$ |
+| $-20^{\circ}$ | $99.4151$ | $1.66\times10^{-21}$ |
 
 **[WITHDRAWN]** An earlier version offered "the electron is light because the ladder starts almost exactly on the zero of the cosine" as a separate finding, and called it the cleanest physical reading the arithmetic offers.
 
@@ -437,12 +439,12 @@ It is an assumption of the picture. Assumption 2 is the statement that the densi
 
 | route | construction | outcome | verdict |
 |---|---|---|---|
-| A | keep the leptons' $(\mu,\theta)$, set $N=4$ | $9.1094\times10^{-31}$, $8.41416\times10^{-31}$, $2.14846\times10^{-27}$, $2.32548\times10^{-27}$ kg | muon and tau vanish, replaced by two pairs |
-| B | refit $N=4$ to the leptons | $8.13963\times10^{-29}$, $3.17349\times10^{-28}$, $7.58487\times10^{-28}$, $2.95692\times10^{-27}$ kg, misfit $88$ | excluded |
-| C | open ladder normalised at $m_e$ | $9.1094\times10^{-31}$, $2.58486\times10^{-29}$, $1.83258\times10^{-28}$, $7.3517\times10^{-28}$ kg, misses $\mu$ by $7$ | excluded |
+| A | keep the leptons' $(\mu,\theta)$, set $N=4$ | $9.1094\times10^{-31}$, $8.41416\times10^{-31}$, $2.14846\times10^{-27}$, $4.2626\times10^{-20}$ | muon and tau vanish, replaced by two pairs |
+| B | refit $N=4$ to the leptons | $8.13963\times10^{-29}$, $3.17349\times10^{-28}$, $7.58487\times10^{-28}$, $5.42\times10^{-20}$, misfit $88$ | excluded |
+| C | open ladder normalised at $m_e$ | $9.1094\times10^{-31}$, $2.58486\times10^{-29}$, $1.83258\times10^{-28}$, $1.3476\times10^{-20}$, misses $\mu$ by $7$ | excluded |
 | D | shift the closure to $(m_\mu,m_\tau,m_4)$ and solve | large root $7.78779\times10^{-26}$; small root $=m_e$ | large root excluded; small root is 11.3 |
 
-**The theorem of §4 explains all four failures at once.** Routes A to C search for a fourth mass that restores $2/3$ at a plausible scale; §4 shows that the mass which does it is $8.057631886\times10^{-26}$ kg, and a sequential charged lepton there is excluded. Route D arrives at the same wall from the other side: its large root is $7.78774\times10^{-26}$, and the exclusion is the same exclusion. What survives the four failures is that the closure's own scale is the lepton scale, and any completion of it is two orders of magnitude higher.
+**The theorem of §4 explains all four failures at once.** Routes A to C search for a fourth mass that restores $2/3$ at a plausible scale; §4 shows that the mass which does it is $1.477\times10^{-18}$, and a sequential charged lepton there is excluded. Route D arrives at the same wall from the other side: its large root is $7.78774\times10^{-26}$, and the exclusion is the same exclusion. What survives the four failures is that the closure's own scale is the lepton scale, and any completion of it is two orders of magnitude higher.
 
 ### 11.1 Route D, written out
 
@@ -467,12 +469,12 @@ Its discriminant is $12\left(\rho_2+4\sqrt{\rho_2}\sqrt{\rho_3}+\rho_3\right)$, 
 
 | root | $\sqrt{\rho_4}$ | $\rho_4$ | what it is |
 |---|---|---|---|
-| $+$ | $292.390$ | $85\,492$ | a new mass, $7.7877904\times10^{-26}$ kg |
+| $+$ | $292.390$ | $85\,492$ | a new mass, $1.4275\times10^{-18}$ |
 | $-$ | $0.999650$ | $0.999300$ | the electron, to $0.07\%$ |
 
-**[MEASURED]** The large root is excluded. A sequential charged lepton at $7.79\times10^{-26}$ kg would have been pair-produced at LEP II, whose searches closed the region below about $2\times10^{-25}$ kg; and a sequential lepton in that range with a neutrino lighter than $m_Z/2$ would have widened the $Z$ lineshape, which counts three light neutrinos. Either argument alone is enough.
+**[MEASURED]** The large root is excluded. A sequential charged lepton at $1.4279\times10^{-18}$ would have been pair-produced at LEP II, whose searches closed the region below about $3.666\times10^{-18}$; and a sequential lepton in that range with a neutrino lighter than $m_Z/2$ would have widened the $Z$ lineshape, which counts three light neutrinos. Either argument alone is enough.
 
-**[ALGEBRA]** Read as a bound rather than a prediction, the same algebra says something that survives the exclusion. $Q_4(x)$ falls to its floor $2/5$ at $m_*$ and rises monotonically after, so for every added mass between the electron and $8.06\times10^{-26}$ kg the four-tuple ratio is *below* $2/3$; it is reached again only at $8.06\times10^{-26}$ kg, and to the right of that point it only grows. **Thus no fourth charged rung anywhere below $8.06\times10^{-26}$ kg restores $2/3$.** That is a constraint on any fourth-generation proposal and not a particle: the equation's root is a wall, and the wall is what the corpus should quote.
+**[ALGEBRA]** Read as a bound rather than a prediction, the same algebra says something that survives the exclusion. $Q_4(x)$ falls to its floor $2/5$ at $m_*$ and rises monotonically after, so for every added mass between the electron and $1.4774\times10^{-18}$ the four-tuple ratio is *below* $2/3$; it is reached again only at $1.4774\times10^{-18}$, and to the right of that point it only grows. **Thus no fourth charged rung anywhere below $1.4774\times10^{-18}$ restores $2/3$.** That is a constraint on any fourth-generation proposal and not a particle: the equation's root is a wall, and the wall is what the corpus should quote.
 
 ### 11.2 Is the substitution circular?
 
@@ -523,7 +525,7 @@ $$
 P(x,y)=2(x+y)+\sqrt{3\left(x^{2}+4xy+y^{2}\right)} .
 $$
 
-Iterating from $(\sqrt{\rho_2},\sqrt{\rho_3})$ gives a tower, in GeV:
+Iterating from $(\sqrt{\rho_2},\sqrt{\rho_3})$ gives a tower, in Planck energies:
 
 | rung | $e$ | $\mu$ | $\tau$ | $4$ | $5$ | $6$ | $7$ | $8$ |
 |---|---|---|---|---|---|---|---|---|
@@ -611,7 +613,7 @@ The purity reading of §3 and the midpoint identity of 2.5 are exact and do not 
 
 ### 13.4 The verdict, and what would overturn it
 
-**[PUBLISHED]** Koide fixed the value $2/3$ before the tau mass was known and predicted $3.1677368\times10^{-27}$ kg against a then-measured $(3\,1806254\pm0.005\,7045)\times10^{-27}$ kg. A blind prediction from an expression with two parameters and three quantities is weak evidence on its own; combined with the count above it is the reason this note takes the relation seriously rather than dismissing it.
+**[PUBLISHED]** Koide fixed the value $2/3$ before the tau mass was known and predicted $5.8065\times10^{-20}$ against a then-measured $(5.8304\pm0.000\,01)\times10^{-20}$. A blind prediction from an expression with two parameters and three quantities is weak evidence on its own; combined with the count above it is the reason this note takes the relation seriously rather than dismissing it.
 
 **What would overturn the verdict.** A second triple closing at $10^{-4}$ would move the relation from coincidence to rule. A measured deviation in the tau mass at the next order of precision would break it, and the mechanism of §5 predicts exactly that: the cancellation is asserted to be accurate only to present precision, so an order of magnitude in $m_\tau$ is the decisive test. Neither exists.
 
@@ -621,8 +623,8 @@ Opinion, separated from the rest and marked as opinion. Each line carries my con
 
 1. **Koide is the only measured fact here.** Confidence high. Everything else is a reparametrisation of it, an algebra exercise, or an assumption.
 2. **The purity reading is the best thing added since.** Confidence high. It is exact, it needs no model, and it turns the numeral into a shape with a name. It still derives nothing.
-3. **The theorem of §4 is the most useful statement in the note.** Confidence certain. It is elementary, it is checkable in three lines, and it locates the one accessible point of $Q(x)$: the floor $2/5$ at $m_{*}=2.237240712\times10^{-27}$ kg, with the two closing masses at $1.65788\times10^{-26}$ and $8.02198\times10^{-26}$ where no lepton exists.
-4. **The running question is closed.** Confidence high. One-loop QED cannot move $Q$ for the leptons, and the $0.19\%$ belongs to the conversion. The corpus should say this once and stop reopening it. Closed, and now bounded rather than asserted: every gauge and top contribution is flavour-blind and cancels in the ratio identically, so the only one-loop term that can move $Q$ is the Higgs wave function's $\frac32y_l^{2}/16\pi^{2}$ — $9.9\times10^{-7}$ per $e$-fold for $\tau$, hence $\delta Q/Q=4.8\times10^{-6}$ over the thirty-two $e$-folds from $M_Z$ to $10^{16}$ GeV. That is half the discrepancy it would have to explain, so running can neither dismiss the relation nor confirm it. The scale at which $Q$ would reach $2/3$ is $10^{29}$ GeV at the standard coefficient, and of order $10^{15}$ GeV only if that coefficient were doubled: **there is no GUT-scale reading of Koide to be had, and that is what closes the question.**
+3. **The theorem of §4 is the most useful statement in the note.** Confidence certain. It is elementary, it is checkable in three lines, and it locates the one accessible point of $Q(x)$: the floor $2/5$ at $m_{*}=4.1009\times10^{-20}$, with the two closing masses at $1.65788\times10^{-26}$ and $8.02198\times10^{-26}$ where no lepton exists.
+4. **The running question is closed.** Confidence high. One-loop QED cannot move $Q$ for the leptons, and the $0.19\%$ belongs to the conversion. The corpus should say this once and stop reopening it. Closed, and now bounded rather than asserted: every gauge and top contribution is flavour-blind and cancels in the ratio identically, so the only one-loop term that can move $Q$ is the Higgs wave function's $\frac32y_l^{2}/16\pi^{2}$ — $9.9\times10^{-7}$ per $e$-fold for $\tau$, hence $\delta Q/Q=4.8\times10^{-6}$ over the thirty-two $e$-folds from $M_Z$ to $3.2676\times10^{-4}$. That is half the discrepancy it would have to explain, so running can neither dismiss the relation nor confirm it. The scale at which $Q$ would reach $2/3$ is $3.2676\times10^{9}$ at the standard coefficient, and of order $3.2676\times10^{-5}$ only if that coefficient were doubled: **there is no GUT-scale reading of Koide to be had, and that is what closes the question.**
 5. **The circle is a coordinate change, not a mechanism.** Confidence certain. 2.4 settles it: the circle is Koide, so it cannot be evidence for anything, including itself.
 6. **The $45^{\circ}$ form is the one idea worth keeping.** Confidence moderate. It converts why $2/3$ into why this vector sits at $45^{\circ}$ to the uniform direction, which is a geometric question with a possible answer, unlike the number itself.
 7. **The continuum pass is numerology until a dispersion exists.** Confidence high. Four stacked assumptions to produce one exponent is not a derivation.
@@ -647,7 +649,7 @@ Koide's relation is one measured number. On the PDG masses $Q=0.666\,660\,51$ ag
 
 The ratio is exactly the purity of the normalised root vector, $Q=\sum_i p_i^2$ with $p_i=\sqrt{m_i}/\sum_j\sqrt{m_j}$. Its reciprocal is the effective number of participants, so $2/3$ says the lepton mass is shared as if among one and a half of three. The reading is exact and derives nothing.
 
-The ratio extended by one further mass has a unique minimum at $m_*=\left(\sum m_i\right)^{2}/\left(\sum\sqrt m_i\right)^{2}=2.237944863\times10^{-27}$ kg, and the minimum is $Q_0/(1+Q_0)$, which for $Q_0=2/3$ is exactly $2/5$. The floor is the one accessible point of the extension: restoring $2/3$ needs $8.05763\times10^{-26}$ and the four-rung closure $1/2$ needs $1.66144\times10^{-26}$, and no lepton exists at either. The charm mass sits $1.2\%$ above $m_*$ and gives $Q(e,\mu,\tau,c)=0.400\,002\,42$, six parts per million from the floor, and the value is flat in the added mass.
+The ratio extended by one further mass has a unique minimum at $m_*=\left(\sum m_i\right)^{2}/\left(\sum\sqrt m_i\right)^{2}=4.1022\times10^{-20}$, and the minimum is $Q_0/(1+Q_0)$, which for $Q_0=2/3$ is exactly $2/5$. The floor is the one accessible point of the extension: restoring $2/3$ needs $8.05763\times10^{-26}$ and the four-rung closure $1/2$ needs $1.66144\times10^{-26}$, and no lepton exists at either. The charm mass sits $1.2\%$ above $m_*$ and gives $Q(e,\mu,\tau,c)=0.400\,002\,42$, six parts per million from the floor, and the value is flat in the added mass.
 
 The ratio is homogeneous of degree zero, and the three leptons share one anomalous dimension, so one-loop QED running cannot move it. The $0.19\%$ drift quoted at $M_Z$ is the pole-to-$\overline{\rm MS}$ conversion, whose finite part carries $\log m_i^2$ and is therefore flavour-dependent. Sumino's family representative cancels that term, not a running.
 
@@ -713,25 +715,25 @@ Every number below was recomputed before it was written.
 | the bound | Cauchy–Schwarz | $Q\le1$ |
 | $N=2$ | $Q=1$ forces one $\sqrt{\rho_i}=0$ | $m=0$ |
 | the midpoint identity | $(N+1)/(2N)=2/N$ | $N=3$ only |
-| the optimal mass | $\left(S/R\right)^{2}$ with kg masses | $2.237944863\times10^{-27}$, $2.237953776\times10^{-27}$ kg |
+| the optimal mass | $\left(S/R\right)^{2}$ with kg masses | $2.237944863\times10^{-27}$, $4.1022\times10^{-20}$ |
 | the minimum value | $Q(m_*)$ against $Q_0/(1+Q_0)$ | $0.399\,999\,21$ both |
 | the exact case | $Q_0=2/3$ | $2/5$ exactly |
 | equal additions | $k=1,2,3$ | $0.39999921$, $0.28571388$, $0.22222198$ |
 | the formula for equal additions | $Q_0/(1+kQ_0)$ | agrees at every $k$ |
-| the charm benchmark | $Q(e,\mu,\tau,c)$, $m_c=2.26398\times10^{-27}$ kg | $0.400\,002\,42$, $6.1$ ppm |
-| the flatness | $m_c=2.22833\times10^{-27}$ and $2.31746\times10^{-27}$ kg | $0.399\,999\,65$ and $0.400\,028\,56$ |
+| the charm benchmark | $Q(e,\mu,\tau,c)$, $m_c=4.1499\times10^{-20}$ | $0.400\,002\,42$, $6.1$ ppm |
+| the flatness | $m_c=2.22833\times10^{-27}$ and $4.2479\times10^{-20}$ | $0.399\,999\,65$ and $0.400\,028\,56$ |
 | homogeneity | $\lambda=1.037$ on all three | $Q$ unchanged to machine precision |
 | the variance form | $\operatorname{var}/\mu^{2}$ for the leptons | $0.999\,981\,5$ |
 | the circle identity | $\sum\cos=0$, $\sum\cos^{2}=3/2$ | exact for every $\theta$ |
 | the node | $1+\sqrt2\cos135^{\circ}$ | $0$ |
 | the open-ladder limit | $N\,Q_N\to(p+1)^{2}/(2p+1)$ at $p=1+\sqrt2$ | $2$, that is $Q_N=2/N$ |
-| the mass that restores $2/3$ | $Q(x)=2/3$ with $(e,\mu,\tau)$ fixed | $8.055849224\times10^{-26}$ kg |
-| the mass that closes four rungs | $Q(x)=1/2$ | $1.661440911\times10^{-26}$ kg |
+| the mass that restores $2/3$ | $Q(x)=2/3$ with $(e,\mu,\tau)$ fixed | $1.4766\times10^{-18}$ |
+| the mass that closes four rungs | $Q(x)=1/2$ | $3.0454\times10^{-19}$ |
 | the open ladder at three rungs | $1$, $28.41$, $201.25$ against $1$, $206.77$, $3477.2$ | fails |
 | the density exponent | $2(\gamma+1)(\gamma+2)=(\gamma+\tfrac32)^{2}$ at $\gamma=(-3+\sqrt2)/2$ | $0.5=0.5$ |
 | the dispersion exponent | $2d/(\sqrt2-1)$ | $4.828427\,d$ |
 | the $N=4$ pair sums | $\sqrt{\rho_0}+\sqrt{\rho_2}$, $\sqrt{\rho_1}+\sqrt{\rho_3}$ | $2.000$, $2.000$ |
-| the $N=3$ reconstruction | $\mu=24.782\,49$, $\theta=132.732^{\circ}$ | $9.1094\times10^{-31}$, $1.88344\times10^{-28}$, $3.16758\times10^{-27}$ kg |
+| the $N=3$ reconstruction | $\mu=24.782\,49$, $\theta=132.732^{\circ}$ | $9.1094\times10^{-31}$, $1.88344\times10^{-28}$, $5.8062\times10^{-20}$ |
 | the shifted root | $\rho_4$ at $\sqrt{\rho_2}=14.379440$, $\sqrt{\rho_3}=58.968028$ | $0.999300$ and $85\,492$ |
 | the partner fixed point | $r^{4}-4r^{3}-3r^{2}-4r+1=0$ | $r_*=(5+\sqrt{21})/2$ |
 | the naive asymptotic | $2+\sqrt3$ | $3.732$, not $4.791$ |

@@ -4,7 +4,7 @@
 
 **The subject.** One identity, written with the letters of the biquaternion algebra, and its expansion in a small parameter. The limit is $\varepsilon_{\mathrm{ad}}\to0$ with $\varepsilon_{\mathrm{ad}}=\frac{h}{2\pi pL}$, and the article reads the limit three times: at order zero, at order one, and at order two.
 
-**The identity.** With $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}=\frac{2\pi\nu_{m}S}{m}$ the phase in radians, $S$ the action, $A_{\mathrm{mhv}}$ the real positive amplitude, $\nu_{m}=\frac{m}{h}$ and the speed of light one,
+**The identity.** With $\theta_{\mathrm{pha}}=2\pi S=\frac{2\pi\nu_{m}S}{m}$ the phase in radians, $S$ the action, $A_{\mathrm{mhv}}$ the real positive amplitude, $\nu_{m}=m$ and the speed of light one,
 
 $$
 -\left[\left(\partial\theta_{\mathrm{pha}}/\partial t\right)^{2}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}-4\pi^{2}\nu_{m}^{2}\right]
@@ -41,11 +41,11 @@ the amplitude varying slowly while the phase advances many radians. The limit is
 
 **Conventions.** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_{t}=1,\vec e_{x},\vec e_{y},\vec e_{z}$ and $\vec e_k^{2}=-e_{t}$, sectors $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, charge $ϙ$, and the labels fixed by *Index and Notation Conventions*: $\mathrm{sp}$ on the spinor, $\mathrm{mhv}$ on the amplitude, $\mathrm{gco}$ on the locally covariant operator. The conjugate gradient is written $\tilde\nabla^{\natural}$ and is an operator, $\sum_{{\imath}}\varepsilon_{{\imath}}e_{{\imath}}\partial/\partial R_{{\imath}}$, not the conjugate of an element.
 
-**Where $\frac{h}{2\pi}$ appears.** In two places, both stated once.
+**Where $\frac{1}{2\pi}$ appears.** In two places, both stated once.
 
-It fixes the unit of the wave numbers, and there it is absorbed: $\nu_{m}=\frac{m}{h}$, $\nu_{t}^{\prime}=\frac{E}{h}$, $\vec\nu_{\Phi}=\frac{\vec p}{h}$, §1.2. Every $k$ in the article comes from one of these three lines and absorbs the mass, the energy or the momentum printed beside it.
+It fixes the unit of the wave numbers, and there it is absorbed: $\nu_{m}=m$, $\nu_{t}^{\prime}=E$, $\vec\nu_{\Phi}=\vec p$, §1.2. Every $k$ in the article comes from one of these three lines and absorbs the mass, the energy or the momentum printed beside it.
 
-It sets the scale of the representative shift, $\frac{2\pi ϙA_{{\imath}}}{h}$, and there the same fact is written twice because it is used twice. A potential is not a mass, a momentum or an energy, so no wave number absorbs it directly; the shift is a charge times a potential over an action, and it is a wave number only after the division. The identity $\frac{2\pi 1}{h}=\frac{2\pi\nu_{m}}{m}$ of §1.6 is what turns the division into a rate: $\frac{2\pi\nu_{m}}{m}$ is how many radians per metre one unit of action per speed buys. The rule of §1.2 governs which of the two spellings is written where, and no third spelling appears.
+It sets the scale of the representative shift, $2\pi ϙA_{{\imath}}$, and there the same fact is written twice because it is used twice. A potential is not a mass, a momentum or an energy, so no wave number absorbs it directly; the shift is a charge times a potential over an action, and it is a wave number only after the division. The identity $2\pi 1=\frac{2\pi\nu_{m}}{m}$ of §1.6 is what turns the division into a rate: $\frac{2\pi\nu_{m}}{m}$ is how many radians per metre one unit of action per speed buys. The rule of §1.2 governs which of the two spellings is written where, and no third spelling appears.
 
 ## 1. The Letters
 
@@ -66,7 +66,7 @@ $$
 | $e^{i\theta_{\mathrm{pha}}}$ | the exponential, with $i$ the central imaginary unit | none | it is central, so the product rule of §2.2 holds |
 | $\xi$ | the spinor, an element taken locally constant | that of $\tilde{Ξ}_{\mathrm{sp}}$ | its variation is an order-$\varepsilon_{\mathrm{ad}}$ effect, §9.1; taking it locally constant is what decouples the spin at order zero |
 
-**The phase letter, and the two letters it is not.** The phase is $\theta_{\mathrm{pha}}$, the corpus's letter for a phase with the corpus's label for it, and it is the same object as the action: $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}=\frac{2\pi\nu_{m}S}{m}$, which is the exponent of the companion's $\tilde{Ξ}_{\mathrm{sp}}=A_{\mathrm{mhv}}\exp\!\left(\frac{2\pi i\nu_{m}S}{m}\right)\xi$. The two spellings are one, and the article uses the dimensionless one for a stated reason: an equation written in $S$ must carry $\frac{h}{2\pi}$, since $\frac{h}{2\pi}$ is the only action in the model, whereas an equation written in $\theta_{\mathrm{pha}}$ need not. Written that way every bracket is an inverse length squared and the identity has no coefficient at all, which is what §2.5 delivers.
+**The phase letter, and the two letters it is not.** The phase is $\theta_{\mathrm{pha}}$, the corpus's letter for a phase with the corpus's label for it, and it is the same object as the action: $\theta_{\mathrm{pha}}=2\pi S=\frac{2\pi\nu_{m}S}{m}$, which is the exponent of the companion's $\tilde{Ξ}_{\mathrm{sp}}=A_{\mathrm{mhv}}\exp\!\left(\frac{2\pi i\nu_{m}S}{m}\right)\xi$. The two spellings are one, and the article uses the dimensionless one for a stated reason: an equation written in $S$ must carry $\frac{1}{2\pi}$, since $\frac{1}{2\pi}$ is the only action in the model, whereas an equation written in $\theta_{\mathrm{pha}}$ need not. Written that way every bracket is an inverse length squared and the identity has no coefficient at all, which is what §2.5 delivers.
 
 $\Phi$ is not available for the phase and is not used for it. In this corpus $\Phi$ is the sector letter of the material sector $\mathbb{B}_{\Phi}$, and it stands on the momentum $\tilde P_{\Phi}$, the wave number $\tilde\Upsilon_{\Phi}$, the potential $\tilde A_{\Phi}$ and the component $\nu_{\Phi}$. A phase written $\Phi$ would collide with all four, so the phase carries the label $\mathrm{pha}$ and the sector letter stays where it belongs.
 
@@ -75,14 +75,14 @@ $\Phi$ is not available for the phase and is not used for it. In this corpus $\P
 Three wave numbers carry the state, all inverse lengths:
 
 $$
-\nu_{m}=\frac{m}{h},\qquad \nu_{t}^{\prime}=\frac{E}{h},\qquad \vec\nu_{\Phi}=\frac{\vec p}{h},\qquad \nu_{\Phi}=\left\lvert\vec\nu_{\Phi}\right\rvert .
+\nu_{m}=m,\qquad \nu_{t}^{\prime}=E,\qquad \vec\nu_{\Phi}=\vec p,\qquad \nu_{\Phi}=\left\lvert\vec\nu_{\Phi}\right\rvert .
 $$
 
-**The rule for when a wave number is allowed.** A $\nu$ is introduced only where it absorbs a mass, a momentum or an energy. Each of the three above does exactly that: $\nu_{m}$ absorbs $m$, $\nu_{t}^{\prime}$ absorbs $E$, and $\vec\nu_{\Phi}$ absorbs $\vec p$. Written the other way round, $m=h\nu_{m}$, $E=h\,\nu_{t}^{\prime}$ and $\vec p=h\vec\nu_{\Phi}$; each mechanical letter is recovered from a wave number and nothing is lost.
+**The rule for when a wave number is allowed.** A $\nu$ is introduced only where it absorbs a mass, a momentum or an energy. Each of the three above does exactly that: $\nu_{m}$ absorbs $m$, $\nu_{t}^{\prime}$ absorbs $E$, and $\vec\nu_{\Phi}$ absorbs $\vec p$. Written the other way round, $m=\nu_{m}$, $E=\nu_{t}^{\prime}$ and $\vec p=h\vec\nu_{\Phi}$; each mechanical letter is recovered from a wave number and nothing is lost.
 
-The rule has a sharp consequence, and it is what keeps the article from filling with $\nu$'s that mean nothing: **a $\nu$ that absorbs none of the three is a respelling of $\frac{1}{h}$ and is not written.** The bare combination $\nu_{m}/m$ equals $\frac{1}{h}$, and on its own it absorbs nothing, so the article never writes it alone. It occurs once, in §1.6, and there only because it stands beside the $m$ that its $\nu_{m}$ absorbs; the pair is allowed, the bare ratio is not.
+The rule has a sharp consequence, and it is what keeps the article from filling with $\nu$'s that mean nothing: **a $\nu$ that absorbs none of the three is a respelling of $1$ and is not written.** The bare combination $\nu_{m}/m$ equals $1$, and on its own it absorbs nothing, so the article never writes it alone. It occurs once, in §1.6, and there only because it stands beside the $m$ that its $\nu_{m}$ absorbs; the pair is allowed, the bare ratio is not.
 
-The test is mechanical and can be applied to any display: strike the $\nu$ and ask whether a mass, a momentum or an energy fell out with it. If one did, the $\nu$ was doing work. If nothing did, the $\nu$ was $\frac{1}{h}$ in disguise and the display is rewritten with $\frac{1}{h}$.
+The test is mechanical and can be applied to any display: strike the $\nu$ and ask whether a mass, a momentum or an energy fell out with it. If one did, the $\nu$ was doing work. If nothing did, the $\nu$ was $1$ in disguise and the display is rewritten with $1$.
 
 They close into a right triangle,
 
@@ -108,7 +108,7 @@ $$
 \lambda_{\Phi}:=\frac{1}{\nu_{\Phi}}=\frac{h}{p},\qquad \lambda_{m}:=\frac{1}{\nu_{m}}=\frac{h}{m},
 $$
 
-the two wavelengths, with $\lambda_{\Phi}=\mu\lambda_{m}$. A wavelength is one full turn of the phase, and the limit needs the length of one radian, which is the wavelength over $2\pi$: $\frac{\lambda_{\Phi}}{2\pi}=1/(2\pi\nu_{\Phi})$ for the phase, $242.619\ \mathrm{pm}$ divided by $2\pi$ at this speed. For the mass that length is $\frac{\lambda_{m}}{2\pi}=1/(2\pi\nu_{m})=386.159\ \mathrm{fm}$ for the electron: the range of the pair, and the length below which a one-particle description fails. **The $2\pi$ is the angle and nothing else.** No shorter length is defined and no barred letter is used: a wavelength is $1/\nu$, one radian of it is $\lambda/(2\pi)$, and the two are kept apart by writing the quotient.
+the two wavelengths, with $\lambda_{\Phi}=\mu\lambda_{m}$. A wavelength is one full turn of the phase, and the limit needs the length of one radian, which is the wavelength over $2\pi$: $\frac{\lambda_{\Phi}}{2\pi}=1/(2\pi\nu_{\Phi})$ for the phase, $5.9886\times10^{24}$ divided by $2\pi$ at this speed. For the mass that length is $\frac{\lambda_{m}}{2\pi}=1/(2\pi\nu_{m})=9.5316\times10^{21}$ for the electron: the range of the pair, and the length below which a one-particle description fails. **The $2\pi$ is the angle and nothing else.** No shorter length is defined and no barred letter is used: a wavelength is $1/\nu$, one radian of it is $\lambda/(2\pi)$, and the two are kept apart by writing the quotient.
 
 The third length is not in the algebra. $L$ is the length over which the amplitude varies by order itself, $\left\lvert\nabla\ln A_{\mathrm{mhv}}\right\rvert\sim1/L$. It is a property of the state. Nothing in the model supplies it, and the limit needs it.
 
@@ -130,16 +130,16 @@ with $L_{r}$ the spatial scale. The published articles write the spatial one, wh
 
 ### 1.4 The Two Sides of the Boundary, Numerically
 
-The boundary $\varepsilon_{\mathrm{ad}}=1$ is at $L=\frac{\lambda_{\Phi}}{2\pi}$. For an electron at $\beta=0.01$, $\nu_{\Phi}=4.1215\times10^{9}\ \mathrm{m^{-1}}$, so $\frac{\lambda_{\Phi}}{2\pi}=38.614\ \mathrm{pm}$:
+The boundary $\varepsilon_{\mathrm{ad}}=1$ is at $L=\frac{\lambda_{\Phi}}{2\pi}$. For an electron at $\beta=0.01$, $\nu_{\Phi}=4.1215\times10^{9}\ \mathrm{m^{-1}}$, so $\frac{\lambda_{\Phi}}{2\pi}=9.5311\times10^{23}$:
 
 | $L$ | $\varepsilon_{\mathrm{ad}}=\frac{\lambda_{\Phi}}{2\pi}/L$ | regime |
 |---|---|---|
-| $1\ \mathrm{pm}$ | $38.6$ | $\varepsilon_{\mathrm{ad}}\gg1$: amplitude varies faster than the phase, no ray picture |
-| $38.6\ \mathrm{pm}$ | $1$ | the boundary |
-| $1\ \mathrm{nm}$ | $3.86\times10^{-2}$ | $\varepsilon_{\mathrm{ad}}\ll1$: the limit holds, with the dropped term at $1.5\times10^{-3}$ of the scale |
+| $2.4683\times10^{22}$ | $38.6$ | $\varepsilon_{\mathrm{ad}}\gg1$: amplitude varies faster than the phase, no ray picture |
+| $9.5276\times10^{23}$ | $1$ | the boundary |
+| $2.4683\times10^{25}$ | $3.86\times10^{-2}$ | $\varepsilon_{\mathrm{ad}}\ll1$: the limit holds, with the dropped term at $1.5\times10^{-3}$ of the scale |
 | $1\ \mathrm{\mu m}$ | $3.86\times10^{-5}$ | $\varepsilon_{\mathrm{ad}}\ll1$: the limit holds comfortably |
 
-The distinction matters in practice. An atomic wave function varies on $L\sim a_{0}=52.9\ \mathrm{pm}$ at this speed, which is $\varepsilon_{\mathrm{ad}}\simeq0.73$: borderline, and that is the correct verdict. The same wave function at $\beta=0.5$ has $\frac{\lambda_{\Phi}}{2\pi}=0.669\ \mathrm{pm}$ and $\varepsilon_{\mathrm{ad}}=1.26\times10^{-2}$: the limit holds. **The limit is not a statement about size, it is a statement about the ratio of two lengths, and both move with the state.**
+The distinction matters in practice. An atomic wave function varies on $L\sim a_{0}=1.3057\times10^{24}$ at this speed, which is $\varepsilon_{\mathrm{ad}}\simeq0.73$: borderline, and that is the correct verdict. The same wave function at $\beta=0.5$ has $\frac{\lambda_{\Phi}}{2\pi}=1.6513\times10^{22}$ and $\varepsilon_{\mathrm{ad}}=1.26\times10^{-2}$: the limit holds. **The limit is not a statement about size, it is a statement about the ratio of two lengths, and both move with the state.**
 
 ### 1.5 The d'Alembertian and Its Sign
 
@@ -164,19 +164,19 @@ which is the second bracket of the identity.
 Minimal coupling replaces the gradient by
 
 $$
-\tilde\nabla_{\mathrm{gco},{\imath}}=\frac{\partial}{\partial R_{{\imath}}}+\frac{2\pi i\,ϙ}{h}A_{{\imath}}
+\tilde\nabla_{\mathrm{gco},{\imath}}=\frac{\partial}{\partial R_{{\imath}}}+2\pi i\,ϙA_{{\imath}}
 =\frac{\partial}{\partial R_{{\imath}}}+\frac{2\pi i\,ϙ\,\nu_{m}}{m}A_{{\imath}},
 $$
 
 with $A_{t}=i\digamma_{\mathrm{pot}}$ the temporal entry and $\vec A$ the three space entries; $ϙ$ is the charge of the field acted on, real, of dimension $\mathrm{Q}$.
 
-**The two spellings are one, and the rule of §1.2 permits both.** They agree because $\frac{2\pi 1}{h}=\frac{2\pi\nu_{m}}{m}$, which is the definition of $\nu_{m}$ read backwards and multiplied by $2\pi$. The second spelling passes the rule of §1.2 as it stands: the $\nu_{m}$ there stands beside the $m$ it absorbs, so the pair $\left(2\pi\nu_{m},m\right)$ carries one mass and no factor is smuggled. What the second spelling buys is the reading. In it the shift is the radian wave number $2\pi\nu_{m}$ times a dimensionless charge, $\frac{2\pi\nu_{m}ϙ}{m}A_{{\imath}}$, and the identity $\frac{2\pi 1}{h}=\frac{2\pi\nu_{m}}{m}$ is exactly the statement that **a potential converts into a phase gradient at the rate $\frac{2\pi\nu_{m}}{m}$**: one volt of potential is worth so many radians per metre. The article writes $\frac{2\pi 1}{h}$ when it is doing units and $\frac{2\pi\nu_{m}}{m}$ when it is doing counting, and it never writes a third form.
+**The two spellings are one, and the rule of §1.2 permits both.** They agree because $2\pi 1=\frac{2\pi\nu_{m}}{m}$, which is the definition of $\nu_{m}$ read backwards and multiplied by $2\pi$. The second spelling passes the rule of §1.2 as it stands: the $\nu_{m}$ there stands beside the $m$ it absorbs, so the pair $\left(2\pi\nu_{m},m\right)$ carries one mass and no factor is smuggled. What the second spelling buys is the reading. In it the shift is the radian wave number $2\pi\nu_{m}$ times a dimensionless charge, $\frac{2\pi\nu_{m}ϙ}{m}A_{{\imath}}$, and the identity $2\pi 1=\frac{2\pi\nu_{m}}{m}$ is exactly the statement that **a potential converts into a phase gradient at the rate $\frac{2\pi\nu_{m}}{m}$**: one volt of potential is worth so many radians per metre. The article writes $2\pi 1$ when it is doing units and $\frac{2\pi\nu_{m}}{m}$ when it is doing counting, and it never writes a third form.
 
 The coupling is central, so it commutes with every unit and the conjugation passes through it. The components do not commute:
 
 $$
-\left[\tilde\nabla_{\mathrm{gco},{\imath}},\tilde\nabla_{\mathrm{gco},{\jmath}}\right]=\frac{2\pi i\,ϙ}{h}F_{{\imath}{\jmath}},\qquad
-\tilde\nabla_{\mathrm{gco}}^{\natural}\tilde\nabla_{\mathrm{gco}}=\sum_{{\imath}}\left(\tilde\nabla_{\mathrm{gco},{\imath}}\right)^{2}+\frac{2\pi i\,ϙ}{h}\tilde F .
+\left[\tilde\nabla_{\mathrm{gco},{\imath}},\tilde\nabla_{\mathrm{gco},{\jmath}}\right]=2\pi i\,ϙF_{{\imath}{\jmath}},\qquad
+\tilde\nabla_{\mathrm{gco}}^{\natural}\tilde\nabla_{\mathrm{gco}}=\sum_{{\imath}}\left(\tilde\nabla_{\mathrm{gco},{\imath}}\right)^{2}+2\pi i\,ϙ\tilde F .
 $$
 
 The curvature term $\tilde F$ is absent from this article. The identity of §2.5 is the square of the free gradient with the potentials inserted on the phase, so it carries the first-order coupling only. §9.4 says what that costs.
@@ -191,7 +191,7 @@ The dynamics of a field of mass $m$ is the chiral pair
 
 $$
 \tilde\nabla\tilde{Ξ}_{\mathrm{sp},R}=2\pi\nu_{m}\tilde{Ξ}_{\mathrm{sp},L},\qquad
-\tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L}=2\pi\nu_{m}\tilde{Ξ}_{\mathrm{sp},R},\qquad \nu_{m}=\frac{m}{h},
+\tilde\nabla^{\natural}\tilde{Ξ}_{\mathrm{sp},L}=2\pi\nu_{m}\tilde{Ξ}_{\mathrm{sp},R},\qquad \nu_{m}=m,
 $$
 
 with $R$ and $L$ the two chiral halves. Apply $\tilde\nabla^{\natural}$ to the first line and use the second:
@@ -299,13 +299,13 @@ $$
 \left(\partial\theta_{\mathrm{pha}}/\partial t\right)^{2}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}-4\pi^{2}\nu_{m}^{2}=-\frac{\Box A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}} .
 $$
 
-The same line in the action, $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$, costs one multiplication by $\frac{h^{2}}{4\pi^{2}}$ — the unit change of §1.6, applied to the phase — and gives
+The same line in the action, $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, costs one multiplication by $\frac{1}{4\pi^{2}}$ — the unit change of §1.6, applied to the phase — and gives
 
 $$
-\left(\partial S/\partial t\right)^{2}-\left\lvert\nabla S\right\rvert^{2}-m^{2}=-\frac{h^{2}}{4\pi^{2}}\frac{\Box A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}} ,
+\left(\partial S/\partial t\right)^{2}-\left\lvert\nabla S\right\rvert^{2}-m^{2}=-\frac{1}{4\pi^{2}}\frac{\Box A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}} ,
 $$
 
-which is the exact relativistic Bohm equation: the classical mass shell with a source proportional to $\frac{h^{2}}{4\pi^{2}}$ and to the curvature of the amplitude. The $\frac{h^{2}}{4\pi^{2}}$ here is not bookkeeping: it is the dimension the source must carry, so that a curvature of a real amplitude becomes an inverse length squared. It is also where the smallness comes from: the ratio of this source to the mass-shell scale is $\varepsilon_{\mathrm{ad}}^{2}$, computed once in §6.2. The imaginary group says
+which is the exact relativistic Bohm equation: the classical mass shell with a source proportional to $\frac{1}{4\pi^{2}}$ and to the curvature of the amplitude. The $\frac{1}{4\pi^{2}}$ here is not bookkeeping: it is the dimension the source must carry, so that a curvature of a real amplitude becomes an inverse length squared. It is also where the smallness comes from: the ratio of this source to the mass-shell scale is $\varepsilon_{\mathrm{ad}}^{2}$, computed once in §6.2. The imaginary group says
 
 $$
 \frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)=0,
@@ -437,7 +437,7 @@ $$
 E^{2}-\left\lvert\vec p\right\rvert^{2}=m^{2},
 $$
 
-with $E:=-\partial S_{0}/\partial t$ and $\vec p:=\nabla S_{0}$, $S_{0}=\frac{h}{2\pi}\theta_{\mathrm{pha},0}$. It is the mass shell, and therefore the Hamilton–Jacobi equation of a free relativistic particle. §4 reads everything out of it.
+with $E:=-\partial S_{0}/\partial t$ and $\vec p:=\nabla S_{0}$, $S_{0}=\frac{1}{2\pi}\theta_{\mathrm{pha},0}$. It is the mass shell, and therefore the Hamilton–Jacobi equation of a free relativistic particle. §4 reads everything out of it.
 
 Nothing about the amplitude appears at this order. The phase at order zero is determined as if the amplitude were constant, and §6.1 shows that the amplitude's effect re-enters only at order $\varepsilon_{\mathrm{ad}}^{2}$.
 
@@ -554,16 +554,16 @@ The mass is not produced by the limit. The coefficient $2\pi\nu_{m}$ was in the 
 Define
 
 $$
-E:=-\partial S_{0}/\partial t=-\frac{h}{2\pi}\,\partial\theta_{\mathrm{pha},0}/\partial t,\qquad
-\vec p:=\nabla S_{0}=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha},0}.
+E:=-\partial S_{0}/\partial t=-\frac{1}{2\pi}\,\partial\theta_{\mathrm{pha},0}/\partial t,\qquad
+\vec p:=\nabla S_{0}=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha},0}.
 $$
 
-The definitions are forced by the plane wave: its phase is $2\pi\vec\nu_{\Phi}\cdot\vec r-\omega t$, so $\nabla\theta_{\mathrm{pha}}=2\pi\vec\nu_{\Phi}$ and $\partial\theta_{\mathrm{pha}}/\partial t=-\omega$, and multiplying by $\frac{h}{2\pi}$ gives momentum and energy. The sign of $E$ is the corpus\'s convention, chosen so that a wave travelling in $+z$ with phase $2\pi\nu_{\Phi}z-\omega t$ carries positive energy.
+The definitions are forced by the plane wave: its phase is $2\pi\vec\nu_{\Phi}\cdot\vec r-\omega t$, so $\nabla\theta_{\mathrm{pha}}=2\pi\vec\nu_{\Phi}$ and $\partial\theta_{\mathrm{pha}}/\partial t=-\omega$, and multiplying by $\frac{1}{2\pi}$ gives momentum and energy. The sign of $E$ is the corpus\'s convention, chosen so that a wave travelling in $+z$ with phase $2\pi\nu_{\Phi}z-\omega t$ carries positive energy.
 
 The two assemble into an element of $\mathbb{B}_{\Phi}$,
 
 $$
-\tilde\Upsilon_{\Phi}=\frac{\tilde P_{\Phi}}{h}=i\,\nu_{t}^{\prime}\,e_{t}+\vec\nu_{\Phi},\qquad
+\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=i\,\nu_{t}^{\prime}\,e_{t}+\vec\nu_{\Phi},\qquad
 \left\langle\tilde\Upsilon_{\Phi}\right\rangle_{\natural}=-\nu_{t}^{\prime\,2}+\nu_{\Phi}^{2}=-\nu_{m}^{2},
 $$
 
@@ -668,7 +668,7 @@ $$
 
 A bundle narrows where the flow speeds up and the amplitude is the inverse square root of $\gamma v$. In the non-relativistic case the $\gamma$ goes and one recovers $A_{\mathrm{mhv}}\propto1/\sqrt{v}$: the cross-section times the speed is constant, which is what flux conservation says.
 
-$\frac{h}{2\pi}$ does not appear in this answer and cannot: the amplitude is fixed by a flux condition, and the flux is fixed by the phase. An amplitude that came out proportional to $\frac{h}{2\pi}$ would signal an error somewhere upstream. That is a useful check on any semiclassical amplitude, and it is one of the reasons for keeping the amplitude free of explicit constants.
+$\frac{1}{2\pi}$ does not appear in this answer and cannot: the amplitude is fixed by a flux condition, and the flux is fixed by the phase. An amplitude that came out proportional to $\frac{1}{2\pi}$ would signal an error somewhere upstream. That is a useful check on any semiclassical amplitude, and it is one of the reasons for keeping the amplitude free of explicit constants.
 
 ### 5.4 The Charge
 
@@ -715,12 +715,12 @@ Reduce to the non-relativistic case as in §7.5, with $S=-mt+\sigma$. The phase 
 
 $$
 \partial\sigma/\partial t+\frac{\left\lvert\nabla\sigma\right\rvert^{2}}{2m}+Q=0,\qquad
-Q:=-\frac{h^{2}}{8\pi^{2}m}\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}},
+Q:=-\frac{1}{8\pi^{2}m}\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}},
 $$
 
 which is the corpus's phase equation with the quantum potential added. The identification is not an analogy: same expression, same coefficient, obtained by the same reduction.
 
-The size of $Q$ against the kinetic term is the parameter squared, and the computation is one line. The mass cancels between $Q$ and the kinetic term, $\frac{h^{2}}{4\pi^{2}}/m$ against $\lvert\vec p\rvert^{2}/m$, and what is left is a ratio of $\frac{h^{2}}{4\pi^{2}}$ to $\lvert\vec p\rvert^{2}$, which is $\frac{\lambda_{\Phi}^{2}}{4\pi^{2}}$ by the definition of $\frac{\lambda_{\Phi}}{2\pi}$ in §1.3:
+The size of $Q$ against the kinetic term is the parameter squared, and the computation is one line. The mass cancels between $Q$ and the kinetic term, $\frac{1}{4\pi^{2}}/m$ against $\lvert\vec p\rvert^{2}/m$, and what is left is a ratio of $\frac{1}{4\pi^{2}}$ to $\lvert\vec p\rvert^{2}$, which is $\frac{\lambda_{\Phi}^{2}}{4\pi^{2}}$ by the definition of $\frac{\lambda_{\Phi}}{2\pi}$ in §1.3:
 
 $$
 \frac{\left\lvert Q\right\rvert}{\left\lvert\nabla\sigma\right\rvert^{2}/2m}
@@ -736,16 +736,16 @@ So the quantum potential is suppressed by $\varepsilon_{\mathrm{ad}}^{2}$, which
 The truncated phase equation drops a term of size $\varepsilon_{\mathrm{ad}}^{2}$ times the kinetic scale. To turn that into a phase error, integrate it along a ray of length $L$:
 
 $$
-\frac{2\pi \delta S}{h}=\frac{2\pi 1}{h}\int\left\lvert Q\right\rvert dt
-=\frac{2\pi 1}{h}\,\varepsilon_{\mathrm{ad}}^{2}\frac{\lvert\vec p\rvert^{2}}{2m}\frac{L}{v}
-=\varepsilon_{\mathrm{ad}}^{2}\frac{\lvert\vec p\rvert\,L}{2\frac{h}{2\pi}}
+2\pi \delta S=2\pi 1\int\left\lvert Q\right\rvert dt
+=2\pi 1\,\varepsilon_{\mathrm{ad}}^{2}\frac{\lvert\vec p\rvert^{2}}{2m}\frac{L}{v}
+=\varepsilon_{\mathrm{ad}}^{2}\frac{\lvert\vec p\rvert\,L}{2\frac{1}{2\pi}}
 =\frac{\varepsilon_{\mathrm{ad}}^{2}\,2\pi\nu_{\Phi}L}{2}
 =\frac{\varepsilon_{\mathrm{ad}}}{2},
 $$
 
-using $p=mv$ in the second equality, $p=h\nu_{\Phi}$ in the fourth, and $2\pi\nu_{\Phi}L=1/\varepsilon_{\mathrm{ad}}$ in the last.
+using $p=mv$ in the second equality, $p=\nu_{\Phi}$ in the fourth, and $2\pi\nu_{\Phi}L=1/\varepsilon_{\mathrm{ad}}$ in the last.
 
-So the error is $\varepsilon_{\mathrm{ad}}/2$ radians of phase over the length $L$. The accumulated phase over the same length is $2\pi\nu_{\Phi}L=1/\varepsilon_{\mathrm{ad}}$ radians, so the error is the fraction $\varepsilon_{\mathrm{ad}}^{2}/2$ of it. At $L=1\ \mathrm{nm}$ that fraction is $7.46\times10^{-4}$; §10.4 tabulates it.
+So the error is $\varepsilon_{\mathrm{ad}}/2$ radians of phase over the length $L$. The accumulated phase over the same length is $2\pi\nu_{\Phi}L=1/\varepsilon_{\mathrm{ad}}$ radians, so the error is the fraction $\varepsilon_{\mathrm{ad}}^{2}/2$ of it. At $L=2.4683\times10^{25}$ that fraction is $7.46\times10^{-4}$; §10.4 tabulates it.
 
 There is no other error. The truncation does not disturb $E=-\partial S/\partial t$ or $\vec p=\nabla S$; those are definitions and they hold at every order. It does not disturb the transport equation, which is the next order of an exact statement in the other slot, §7.3.
 
@@ -860,7 +860,7 @@ The corpus's other limit article is non-relativistic, so the reduction should be
 The phase. Separate the rest energy,
 
 $$
-S=-mt+\sigma,\qquad \theta_{\mathrm{pha}}=-2\pi\nu_{m}t+\frac{2\pi \sigma}{h},
+S=-mt+\sigma,\qquad \theta_{\mathrm{pha}}=-2\pi\nu_{m}t+2\pi \sigma,
 $$
 
 so that $\partial S/\partial t=-m+\partial\sigma/\partial t$ and
@@ -883,7 +883,7 @@ $$
 
 The right side is the correction. It is of relative order $\beta^{2}$: $\partial\sigma/\partial t\sim mv^{2}/2$, so the right side is $\sim mv^{4}/8$ against $\lvert\nabla\sigma\rvert^{2}/2m\sim mv^{2}/2$. Dropping it gives the corpus's phase equation, with $V$ absent because no connection field is coupled yet.
 
-The amplitude. In the mechanical letters $\partial\theta_{\mathrm{pha}}/\partial t=-\frac{2\pi E}{h}$, $\nabla\theta_{\mathrm{pha}}=\frac{2\pi \vec p}{h}$, and at leading order in $\beta$, $E\simeq m$ and $\vec p\simeq m\vec v$:
+The amplitude. In the mechanical letters $\partial\theta_{\mathrm{pha}}/\partial t=-2\pi E$, $\nabla\theta_{\mathrm{pha}}=2\pi \vec p$, and at leading order in $\beta$, $E\simeq m$ and $\vec p\simeq m\vec v$:
 
 $$
 \frac{\partial}{\partial t}\left(\rho\,m\right)+\nabla\cdot\left(\rho\,m\vec v\right)=0
@@ -911,15 +911,15 @@ Act on the ansatz with the covariant operator of §1.6. Because the coupling is 
 
 $$
 \tilde\nabla_{\mathrm{gco},{\imath}}\left(A_{\mathrm{mhv}}e^{i\theta_{\mathrm{pha}}}\xi\right)
-=e^{i\theta_{\mathrm{pha}}}\xi\left(\partial A_{\mathrm{mhv}}/\partial R_{{\imath}}+A_{\mathrm{mhv}}\,i\left(\partial\theta_{\mathrm{pha}}/\partial R_{{\imath}}+\frac{2\pi ϙ}{h}A_{{\imath}}\right)\right).
+=e^{i\theta_{\mathrm{pha}}}\xi\left(\partial A_{\mathrm{mhv}}/\partial R_{{\imath}}+A_{\mathrm{mhv}}\,i\left(\partial\theta_{\mathrm{pha}}/\partial R_{{\imath}}+2\pi ϙA_{{\imath}}\right)\right).
 $$
 
-The bracket is the only new object: the phase gradient, shifted by the charge times the potential, slot by slot. The shift $\frac{2\pi ϙ}{h}A_{{\imath}}$ has the dimension of a wave number and is left in that form, §1.6.
+The bracket is the only new object: the phase gradient, shifted by the charge times the potential, slot by slot. The shift $2\pi ϙA_{{\imath}}$ has the dimension of a wave number and is left in that form, §1.6.
 
 The squared equation is then a statement about the norm of that symbol. Its leading part is the symbol of the operator itself,
 
 $$
-\frac{2\pi i}{h}\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right),
+2\pi i\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right),
 \qquad
 \tilde P_{\Phi}=iEe_{t}+\vec p,\qquad
 \tilde A_{\Phi}=i\digamma_{\mathrm{pot}}e_{t}-\vec A ,
@@ -937,10 +937,10 @@ $$
 =-\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)^{2}+\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}.
 $$
 
-The squared equation says that the norm of the symbol $i\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)\frac{1}{h}$ equals $\nu_{m}^{2}$. That symbol is a wave number: the $\frac{1}{h}$ is the conversion of §1.6 applied to momenta, and it is what lets a momentum be compared with $\nu_{m}$ at all. Multiplication by the central $i$ flips the sign of the norm, since every squared coefficient changes sign, so
+The squared equation says that the norm of the symbol $i\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)1$ equals $\nu_{m}^{2}$. That symbol is a wave number: the $1$ is the conversion of §1.6 applied to momenta, and it is what lets a momentum be compared with $\nu_{m}$ at all. Multiplication by the central $i$ flips the sign of the norm, since every squared coefficient changes sign, so
 
 $$
-\left\langle\frac{i}{h}\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)\right\rangle_{\natural}
+\left\langlei\left(\tilde P_{\Phi}-ϙ\tilde A_{\Phi}\right)\right\rangle_{\natural}
 =\frac{1}{h^{2}}\left[\Pi_{t}^{2}-\left\lvert\vec\pi\right\rvert^{2}\right]=\nu_{m}^{2}.
 $$
 
@@ -950,7 +950,7 @@ $$
 \boxed{\;\Pi_{t}^{2}-\left\lvert\vec\pi\right\rvert^{2}=m^{2}\;}
 $$
 
-The right side is $m^{2}$ and not $h^{2}\nu_{m}^{2}$: the two are equal by the definition $\nu_{m}=\frac{m}{h}$, so writing $h^{2}\nu_{m}^{2}$ would be a statement about units masquerading as a coefficient. The wave-number form is the one that carries information; the boxed form is the same equation in the units an experiment uses, and the change of units alters nothing but the letter on the right.
+The right side is $m^{2}$ and not $h^{2}\nu_{m}^{2}$: the two are equal by the definition $\nu_{m}=m$, so writing $h^{2}\nu_{m}^{2}$ would be a statement about units masquerading as a coefficient. The wave-number form is the one that carries information; the boxed form is the same equation in the units an experiment uses, and the change of units alters nothing but the letter on the right.
 
 Written out on the phase, and then on $\mathcal E$ and $\vec\pi$, the boxed equation is $\left(\partial S/\partial t+ϙ\digamma_{\mathrm{pot}}\right)^{2}-\left\lvert\nabla S-ϙ\vec A\right\rvert^{2}=m^{2}$ and $\mathcal E^{2}-\left\lvert\vec\pi\right\rvert^{2}=m^{2}$, with
 
@@ -1083,7 +1083,7 @@ $$
 
 the leading order relates the halves by an invertible momentum-dependent map, $i\tilde\Upsilon_{\Phi}\xi_{R}=2\pi\nu_{m}\xi_{L}$, which acts on the spinor index and is where the chirality lives. Squaring it away is the trade of §2.1.
 
-In the covariant square of §1.6, the two orderings of the components stop commuting, and the failure is exactly the curvature term: $\tilde\nabla_{\mathrm{gco}}^{\natural}\tilde\nabla_{\mathrm{gco}}=\sum_{{\imath}}\left(\tilde\nabla_{\mathrm{gco},{\imath}}\right)^{2}+\frac{2\pi i\,ϙ}{h}\tilde F$. The identity of §2.5 is the square of the *free* gradient with the potentials promoted into the phase gradient, so it carries the coupling linearly and the commutator does not arise in it at all. That is why $\tilde F$ is declared absent in §1.6 and why the spin cannot be recovered here: the term that carries it is a term of the operator that this article never squares.
+In the covariant square of §1.6, the two orderings of the components stop commuting, and the failure is exactly the curvature term: $\tilde\nabla_{\mathrm{gco}}^{\natural}\tilde\nabla_{\mathrm{gco}}=\sum_{{\imath}}\left(\tilde\nabla_{\mathrm{gco},{\imath}}\right)^{2}+2\pi i\,ϙ\tilde F$. The identity of §2.5 is the square of the *free* gradient with the potentials promoted into the phase gradient, so it carries the coupling linearly and the commutator does not arise in it at all. That is why $\tilde F$ is declared absent in §1.6 and why the spin cannot be recovered here: the term that carries it is a term of the operator that this article never squares.
 
 What is lost, itemised: the magnetic moment and the value of $g$; the Thomas precession; the spin transport equation along a ray; precession in a curved background. The companion locates the first of them at order one, as $-\frac{ϙ}{m}\sum_{k\in\{x,y,z\}}\tilde S_{\Psi,k}B_k$, which is $g=2$; this article does not reproduce it, and a reader who tries to obtain it from the identity of §2.5 will produce a term with no coefficient to fix it.
 
@@ -1125,16 +1125,16 @@ The mathematics alone does not settle the question, and the article does not pre
 
 ### 10.1 The Four Numbers
 
-For an electron at $\beta=0.01$, with $m=9.109\,383\,7015\times10^{-31}\ \mathrm{kg}$, $c=1$ and $h=6.626\,070\,9.11\times10^{-14}\ \mathrm{eV\,s}$:
+For an electron at $\beta=0.01$, with $m=9.109\,383\,1.2858\times10^{-20}$, $c=1$ and $h=6.626\,070\,9.11\times10^{-14}\ \mathrm{eV\,s}$:
 
 | number | definition | value | what it fixes |
 |---|---|---|---|
-| $\nu_{m}$ | $\frac{m}{h}$ | $4.121\,484\times10^{11}\ \mathrm{m^{-1}}$ | the mass term, the range of the pair |
-| $\lambda_{m}$ | $\frac{1}{\nu_{m}}$ | $2.426\,310\ \mathrm{pm}$ | the Compton wavelength, one turn of the rest-frame phase |
-| $\frac{\lambda_{m}}{2\pi}$ | $\frac{1}{2\pi\nu_{m}}$ | $386.159\ \mathrm{fm}$ | the one-particle length, the length of one radian |
+| $\nu_{m}$ | $m$ | $4.121\,484\times10^{11}\ \mathrm{m^{-1}}$ | the mass term, the range of the pair |
+| $\lambda_{m}$ | $\frac{1}{\nu_{m}}$ | $2.426\,7.6517\times10^{24}$ | the Compton wavelength, one turn of the rest-frame phase |
+| $\frac{\lambda_{m}}{2\pi}$ | $\frac{1}{2\pi\nu_{m}}$ | $9.5316\times10^{21}$ | the one-particle length, the length of one radian |
 | $\nu_{\Phi}$ | $\gamma\beta\nu_{m}$ | $4.121\,691\times10^{9}\ \mathrm{m^{-1}}$ | the phase wave number of the ray |
-| $\lambda_{\Phi}$ | $\frac{1}{\nu_{\Phi}}$ | $242.619\ \mathrm{pm}$ | the ray's wavelength, one turn of its phase |
-| $\frac{\lambda_{\Phi}}{2\pi}$ | $\frac{1}{2\pi\nu_{\Phi}}$ | $38.614\ \mathrm{pm}$ | the length of one radian of the phase |
+| $\lambda_{\Phi}$ | $\frac{1}{\nu_{\Phi}}$ | $5.9886\times10^{24}$ | the ray's wavelength, one turn of its phase |
+| $\frac{\lambda_{\Phi}}{2\pi}$ | $\frac{1}{2\pi\nu_{\Phi}}$ | $9.5311\times10^{23}$ | the length of one radian of the phase |
 | $\gamma$ | $1/\sqrt{1-\beta^{2}}$ | $1.000\,050\,003\,75$ | the boost factor |
 | $\mu$ | $\nu_{m}/\nu_{\Phi}=1/(\gamma\beta)$ | $99.995$ | the shape of the state |
 
@@ -1152,19 +1152,19 @@ The computed residual is $1.6\times10^{-27}$, which is round-off at thirty digit
 
 ### 10.3 The Parameter on Both Sides of the Boundary
 
-The boundary is at $L=\frac{\lambda_{\Phi}}{2\pi}=38.614\ \mathrm{pm}$.
+The boundary is at $L=\frac{\lambda_{\Phi}}{2\pi}=9.5311\times10^{23}$.
 
 | $L$ | $\varepsilon_{\mathrm{ad}}=\frac{\lambda_{\Phi}}{2\pi L}$ | $\varepsilon_{\mathrm{ad}}^{2}$ | $\frac{\lambda_{m}}{2\pi L}$ | verdict |
 |---|---|---|---|---|
-| $1\ \mathrm{pm}$ | $38.614$ | $1.491\times10^{3}$ | $0.386$ | $\varepsilon_{\mathrm{ad}}\gg1$: no ray picture, the expansion fails |
-| $38.614\ \mathrm{pm}$ | $1.000$ | $1.000$ | $1.00\times10^{-2}$ | the boundary |
-| $1\ \mathrm{nm}$ | $3.8614\times10^{-2}$ | $1.491\times10^{-3}$ | $3.862\times10^{-4}$ | $\varepsilon_{\mathrm{ad}}\ll1$: holds, dropped term at $1.5\times10^{-3}$ of the scale |
+| $2.4683\times10^{22}$ | $38.614$ | $1.491\times10^{3}$ | $0.386$ | $\varepsilon_{\mathrm{ad}}\gg1$: no ray picture, the expansion fails |
+| $9.5311\times10^{23}$ | $1.000$ | $1.000$ | $1.00\times10^{-2}$ | the boundary |
+| $2.4683\times10^{25}$ | $3.8614\times10^{-2}$ | $1.491\times10^{-3}$ | $3.862\times10^{-4}$ | $\varepsilon_{\mathrm{ad}}\ll1$: holds, dropped term at $1.5\times10^{-3}$ of the scale |
 | $1\ \mathrm{\mu m}$ | $3.8614\times10^{-5}$ | $1.491\times10^{-9}$ | $3.862\times10^{-7}$ | holds comfortably |
-| $52.9\ \mathrm{pm}$ (the Bohr radius) | $0.7299$ | $0.5328$ | $7.30\times10^{-3}$ | borderline: $\varepsilon_{\mathrm{ad}}^{2}$ is not small, the limit is failing |
+| $1.3057\times10^{24}$ (the Bohr radius) | $0.7299$ | $0.5328$ | $7.30\times10^{-3}$ | borderline: $\varepsilon_{\mathrm{ad}}^{2}$ is not small, the limit is failing |
 
-The $\frac{\lambda_{m}}{2\pi L}$ row is $\mu$ times smaller than the $\varepsilon_{\mathrm{ad}}$ row, at every length, because $\lambda_{\Phi}=\mu\lambda_{m}$. That ratio is why the two must not be used interchangeably: taking $\frac{\lambda_{m}}{2\pi L}$ as the classicality parameter puts the boundary at $386\ \mathrm{fm}$ instead of $38.6\ \mathrm{pm}$, two and a half orders of magnitude too small, and declares the limit dead for atoms when it is merely marginal. The two columns are two lengths in the end, which is the point: the classicality parameter is one radian of the phase over $L$, not one radian of the mass over $L$.
+The $\frac{\lambda_{m}}{2\pi L}$ row is $\mu$ times smaller than the $\varepsilon_{\mathrm{ad}}$ row, at every length, because $\lambda_{\Phi}=\mu\lambda_{m}$. That ratio is why the two must not be used interchangeably: taking $\frac{\lambda_{m}}{2\pi L}$ as the classicality parameter puts the boundary at $9.5276\times10^{21}$ instead of $9.5276\times10^{23}$, two and a half orders of magnitude too small, and declares the limit dead for atoms when it is merely marginal. The two columns are two lengths in the end, which is the point: the classicality parameter is one radian of the phase over $L$, not one radian of the mass over $L$.
 
-The atomic row is the honest one. At $\beta=0.01$ an atomic wave function has $\varepsilon_{\mathrm{ad}}=0.73$, so $\varepsilon_{\mathrm{ad}}^{2}=0.53$ and the quantum potential is not a correction. At $\beta=0.5$ the same wave function has $\frac{\lambda_{\Phi}}{2\pi}=0.669\ \mathrm{pm}$ and $\varepsilon_{\mathrm{ad}}=1.26\times10^{-2}$, so $\varepsilon_{\mathrm{ad}}^{2}=1.6\times10^{-4}$ and the limit holds. Both statements are about the state, not about the size of the system.
+The atomic row is the honest one. At $\beta=0.01$ an atomic wave function has $\varepsilon_{\mathrm{ad}}=0.73$, so $\varepsilon_{\mathrm{ad}}^{2}=0.53$ and the quantum potential is not a correction. At $\beta=0.5$ the same wave function has $\frac{\lambda_{\Phi}}{2\pi}=1.6513\times10^{22}$ and $\varepsilon_{\mathrm{ad}}=1.26\times10^{-2}$, so $\varepsilon_{\mathrm{ad}}^{2}=1.6\times10^{-4}$ and the limit holds. Both statements are about the state, not about the size of the system.
 
 ### 10.4 The Error in Radians
 
@@ -1172,13 +1172,13 @@ The relative phase error is $\varepsilon_{\mathrm{ad}}^{2}/2$, §6.3:
 
 | $L$ | $\varepsilon_{\mathrm{ad}}^{2}/2$ | reading |
 |---|---|---|
-| $1\ \mathrm{nm}$ | $7.46\times10^{-4}$ | less than a milliradian per radian |
+| $2.4683\times10^{25}$ | $7.46\times10^{-4}$ | less than a milliradian per radian |
 | $1\ \mathrm{\mu m}$ | $7.46\times10^{-10}$ | unmeasurable |
-| $52.9\ \mathrm{pm}$ | $0.266$ | a quarter radian per radian: the limit has failed |
+| $1.3057\times10^{24}$ | $0.266$ | a quarter radian per radian: the limit has failed |
 
 ### 10.5 The Macroscopic End
 
-The Earth in its orbit has $\left\lvert\vec p\right\rvert=1.78\times10^{29}\ \mathrm{kg\,m\,s^{-1}}$, so $\nu_{\Phi}=2.6865\times10^{62}\ \mathrm{m^{-1}}$, and over $L=1\ \mathrm{AU}=1.496\times10^{11}\ \mathrm{m}$ the parameter is $\varepsilon_{\mathrm{ad}}=4.0\times10^{-75}$.
+The Earth in its orbit has $\left\lvert\vec p\right\rvert=1.78\times10^{29}\ \mathrm{kg\,m\,s^{-1}}$, so $\nu_{\Phi}=2.6865\times10^{62}\ \mathrm{m^{-1}}$, and over $L=1\ \mathrm{AU}=3.6926\times10^{45}$ the parameter is $\varepsilon_{\mathrm{ad}}=4.0\times10^{-75}$.
 
 The limit is true and empty there. The length of one radian of the phase, $\frac{\lambda_{\Phi}}{2\pi}$, reaches the Planck length at $\left\lvert\vec p\right\rvert=6.52\ \mathrm{kg\,m\,s^{-1}}$, beyond which the criterion holds where the model cannot resolve. A limit that holds everywhere the model fails is not evidence for the model.
 
@@ -1214,7 +1214,7 @@ Numbers use thirty-digit arithmetic.
 |---|---|---|---|
 | 1 | the parent identity equals $-\left(\Box\tilde{Ξ}_{\mathrm{sp}}/\tilde{Ξ}_{\mathrm{sp}}-4\pi^{2}\nu_{m}^{2}\right)$ | symbolic, arbitrary real $\theta_{\mathrm{pha}}$ and $A_{\mathrm{mhv}}$ | $0$ |
 | 2 | the third bracket is $\left(1/A_{\mathrm{mhv}}^{2}\right)\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)$ | product rule, no assumption | $0$ |
-| 3 | the real group equals $-\frac{h^{2}}{4\pi^{2}}\Box A_{\mathrm{mhv}}/A_{\mathrm{mhv}}$ after $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}$ | substitution, term by term | $0$ |
+| 3 | the real group equals $-\frac{1}{4\pi^{2}}\Box A_{\mathrm{mhv}}/A_{\mathrm{mhv}}$ after $\theta_{\mathrm{pha}}=2\pi S$ | substitution, term by term | $0$ |
 | 4 | the $\varepsilon_{\mathrm{ad}}$-form of §3.3 | chain rule with $\theta_{\mathrm{pha}}=\theta/\varepsilon_{\mathrm{ad}}$, $A_{\mathrm{mhv}}=\chi$ | $0$ |
 | 5 | order $\varepsilon_{\mathrm{ad}}^{0}$ coefficient is $-\left[\left(\partial\theta_{0}/\partial\tau\right)^{2}-\lvert\nabla_{y}\theta_{0}\rvert^{2}-\mu^{2}\right]$ | series in $\varepsilon_{\mathrm{ad}}$ | $0$ |
 | 6 | order $\varepsilon_{\mathrm{ad}}^{1}$ real coefficient is $-2\,\mathcal{V}\!\cdot\!\partial\theta_{1}$ | series in $\varepsilon_{\mathrm{ad}}$ | $0$ |
@@ -1237,7 +1237,7 @@ The spin statement of §9.1 was not derived here; it is an argument from the cen
 
 ## 12. Summary
 
-**One identity.** The equation of §2.5 is the exact, untruncated, $\frac{h}{2\pi}$-free content of the Dirac square of the chiral pair on the polar decomposition of the field. Every bracket is an inverse length squared, so the three are commensurable and the identity needs no prefactor.
+**One identity.** The equation of §2.5 is the exact, untruncated, $\frac{1}{2\pi}$-free content of the Dirac square of the chiral pair on the polar decomposition of the field. Every bracket is an inverse length squared, so the three are commensurable and the identity needs no prefactor.
 
 **One parameter.** $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)=\frac{h}{2\pi pL}$, the length of one radian of the phase over the amplitude's length. The non-quantum limit is $\varepsilon_{\mathrm{ad}}\to0$, that is $L\gg\frac{\lambda_{\Phi}}{2\pi}$. The regime $\varepsilon_{\mathrm{ad}}\gg1$ is the opposite one, where the amplitude varies faster than the phase and no ray picture exists, §1.4.
 
@@ -1258,11 +1258,11 @@ The spin statement of §9.1 was not derived here; it is an argument from the cen
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | the biquaternion algebra, $e_{t}=1$, $\vec e_k^{2}=-e_{t}$ | — | §1.1 |
 | $\tilde{Ξ}_{\mathrm{sp}}$ | the Dirac field, an element of $\mathbb{B}$ | — | §1.1 |
 | $A_{\mathrm{mhv}}$ | the amplitude, real, positive, central | that of $\tilde{Ξ}_{\mathrm{sp}}$ | §1.1 |
-| $\theta_{\mathrm{pha}}=\frac{2\pi S}{h}$ | the phase in radians | none | §1.1 |
+| $\theta_{\mathrm{pha}}=2\pi S$ | the phase in radians | none | §1.1 |
 | $\xi$ | the spinor, an element taken locally constant | that of $\tilde{Ξ}_{\mathrm{sp}}$ | §1.1 |
-| $\nu_{m}=\frac{m}{h}$ | the mass wave number | $\mathrm{L}^{-1}$ | §1.2 |
-| $\nu_{t}^{\prime}=\frac{E}{h}$ | the temporal wave number | $\mathrm{L}^{-1}$ | §1.2 |
-| $\vec\nu_{\Phi}=\frac{\vec p}{h}$, $\nu_{\Phi}$ | the momentum wave number and its modulus | $\mathrm{L}^{-1}$ | §1.2 |
+| $\nu_{m}=m$ | the mass wave number | $\mathrm{L}^{-1}$ | §1.2 |
+| $\nu_{t}^{\prime}=E$ | the temporal wave number | $\mathrm{L}^{-1}$ | §1.2 |
+| $\vec\nu_{\Phi}=\vec p$, $\nu_{\Phi}$ | the momentum wave number and its modulus | $\mathrm{L}^{-1}$ | §1.2 |
 | $\mu=\nu_{m}/\nu_{\Phi}=1/(\gamma\beta)$ | the shape of the state | none | §1.2 |
 | $\beta$, $\gamma$ | the speed, and its boost factor | none | §1.2 |
 | $\lambda_{\Phi}=\frac{1}{\nu_{\Phi}}$, $\lambda_{m}=\frac{1}{\nu_{m}}$ | the two wavelengths | $\mathrm{L}$ | §1.3 |
@@ -1285,7 +1285,7 @@ The spin statement of §9.1 was not derived here; it is an argument from the cen
 | $\mathcal E=-\Pi_{t}=E-ϙ\digamma_{\mathrm{pot}}$ | the kinetic energy | — | §8.2 |
 | $\rho=A_{\mathrm{mhv}}^{2}=\chi^{2}$ | the density | — | §5.1 |
 | $u_{{\imath}}=\gamma\left(1,-\vec v\right)$ | the four-velocity, all indices low | — | §5.2 |
-| $Q=-\frac{h^{2}}{4\pi^{2}}\Delta A_{\mathrm{mhv}}/(2m\,A_{\mathrm{mhv}})$ | the quantum potential | — | §6.2 |
+| $Q=-\frac{1}{4\pi^{2}}\Delta A_{\mathrm{mhv}}/(2m\,A_{\mathrm{mhv}})$ | the quantum potential | — | §6.2 |
 | $B_{0}=-\Box_{y}\chi_{0}/\chi_{0}$ | the source at order $\varepsilon_{\mathrm{ad}}^{2}$ | none | §3.8 |
 
 ## Further Reading

@@ -1,5 +1,7 @@
 # __Vacuum Value Normalization: Energy, Mass, Wave Number, Length and Time__
 
+<!-- migration: dimensional audit. The article's subject is the passage between the six units and the ratios, so it keeps the constants as symbols and the dimensions as letters; setting them to one would delete its argument. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
+
 ## Introduction
 
 **One anchor, five quantities.** The vacuum value is one number. Written as an energy it is $E_{\mathrm{vev}}=3.9449\times10^{-8}\ \mathrm{J}$; written as a mass it is $m_{\mathrm{vev}}=4.3893\times10^{-25}\ \mathrm{kg}$; written as a wave number it is $\nu_{\mathrm{vev}}=1.9859\times10^{17}\ \mathrm{m^{-1}}$; written as a length it is $\lambda_{\mathrm{vev}}=5.0355\times10^{-18}\ \mathrm{m}$; written as a time it is $\tau_{\mathrm{vev}}=1.6797\times10^{-26}\ \mathrm{s}$. The five are one quantity in five dimensions, and the four equalities between them are $E=mc^{2}$, $\nu=E/(hc)$, $\lambda=1/\nu$ and $\tau=h/E$ — no constant set to one anywhere.

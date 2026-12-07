@@ -17,7 +17,7 @@
 
 **The four contexts.** The coefficient belongs to a single wave form written as a display. The scale belongs to the polar form of a field equation. The polar factor belongs to the decomposition theory of the algebra and to the S-matrix. The transition amplitude belongs to the path integral and to the scattering channel. The four contexts are named in §*Where Each One Is Written*.
 
-**What was recomputed.** The two identities of the polar factor, $H(\tilde Q_H)=H(\tilde Q)$ and $N(\tilde Q_H)=\lvert N(\tilde Q)\rvert$, on one hundred random complex $2\times2$ matrices, worst deviations $2.7\times10^{-15}$ and $1.3\times10^{-14}$, with the quotient unitary to $1.8\times10^{-14}$; the Born weight $\sin^{2}\frac{\theta_{\mathrm{rat}}}{2}=\tfrac12(1-\cos\theta_{\mathrm{rat}})=0.141044665$ at $\theta_{\mathrm{rat}}=0.77$ and the mixed-state weight $0.643582134$; the truncation weights $a^{2}=0.36$ kept and $1-a^{2}=0.64$ lost at $a=0.6$; and the equality of the two mode amplitudes, $\sqrt{\frac{hc}{4\pi E_{\vec p}}}$ and $\sqrt{\frac{c}{2\omega_{\nu_{\Phi}}}}$, to a relative $1.4\times10^{-16}$ at $500\ \mathrm{nm}$, with the square equal to the invariant measure.
+**What was recomputed.** The two identities of the polar factor, $H(\tilde Q_H)=H(\tilde Q)$ and $N(\tilde Q_H)=\lvert N(\tilde Q)\rvert$, on one hundred random complex $2\times2$ matrices, worst deviations $2.7\times10^{-15}$ and $1.3\times10^{-14}$, with the quotient unitary to $1.8\times10^{-14}$; the Born weight $\sin^{2}\frac{\theta_{\mathrm{rat}}}{2}=\tfrac12(1-\cos\theta_{\mathrm{rat}})=0.141044665$ at $\theta_{\mathrm{rat}}=0.77$ and the mixed-state weight $0.643582134$; the truncation weights $a^{2}=0.36$ kept and $1-a^{2}=0.64$ lost at $a=0.6$; and the equality of the two mode amplitudes, $\sqrt{\frac{hc}{4\pi E_{\vec p}}}$ and $\sqrt{\frac{c}{2\omega_{\nu_{\Phi}}}}$, to a relative $1.4\times10^{-16}$ at $1.2342\times10^{28}$, with the square equal to the invariant measure.
 
 ## The Field Wave Form
 
@@ -26,12 +26,12 @@
 $$
 \tilde{\Xi}_{\tilde P_\Phi}(\tilde R_\Phi)=\tilde Q_{\mathrm{amp}}\exp\!\big(i\operatorname{Sc}(\tilde\Upsilon_{\Phi}\tilde R_\Phi^{\natural})\big),
 \qquad
-\tilde\Upsilon_{\Phi}=\frac{\tilde P_\Phi}{h},
+\tilde\Upsilon_{\Phi}=\tilde P_\Phi,
 $$
 
 so that the exponent is a pure number. The first factor is the amplitude in the narrowest sense of the corpus: a constant element, of the dimension of the field, carrying no dependence on the coordinates. The second factor is the wave form proper, and it carries all of the dependence.
 
-**The argument is dimensionful until the momentum is divided.** The corpus writes the plane-wave angle $\theta_{\mathrm{pwp}}=\frac{2\pi p\cdot x}{h}$, and it states the rule that a display writing $\exp(-ip\cdot x)$ over a dimensionful $p\cdot x$ has set $h$ to $2\pi$ at that place. The same rule governs the algebra-valued exponent $\operatorname{Sc}(\tilde\Upsilon_{\Phi}\tilde R_\Phi^{\natural})$: the four-momentum is divided by $h$ before the scalar part is taken. The exponent is an angle, and an angle is a number.
+**The argument is dimensionful until the momentum is divided.** The corpus writes the plane-wave angle $\theta_{\mathrm{pwp}}=2\pi p\cdot x$, and it states the rule that a display writing $\exp(-ip\cdot x)$ over a dimensionful $p\cdot x$ has set $h$ to $2\pi$ at that place. The same rule governs the algebra-valued exponent $\operatorname{Sc}(\tilde\Upsilon_{\Phi}\tilde R_\Phi^{\natural})$: the four-momentum is divided by $h$ before the scalar part is taken. The exponent is an angle, and an angle is a number.
 
 **Two angles, one form.** The corpus keeps two plane-wave angles: $\theta_{\mathrm{pwp}}$ in the momentum notation and $\theta_{\mathrm{pwt}}$ in the frequency notation, the second written so that an inverse time multiplies a length only after division by $c$. An article uses one of the two and says which. A display that mixes them is a factor $c$ that no longer shows.
 
@@ -64,13 +64,13 @@ $$
 A_{\nu}=\sqrt{\frac{c}{2\omega_{\nu_{\Phi}}}} .
 $$
 
-**The two are one object.** The bridges $p=h\,\nu_{\Phi}$ and $E_{\vec p}=h f_{\mathrm{frq},\nu_{\Phi}}$ convert either display into the other, because $\omega_{\nu_{\Phi}}=2\pi f_{\mathrm{frq},\nu_{\Phi}}$. At $500\ \mathrm{nm}$ the two displays give $1.994711\times10^{-4}$ each, a relative difference $1.4\times10^{-16}$, and the square is $\frac{hc}{4\pi E_{\vec p}}$ exactly: $3.978874\times10^{-8}$. The amplitude is one object read against two measures.
+**The two are one object.** The bridges $p=\nu_{\Phi}$ and $E_{\vec p}=f_{\mathrm{frq},\nu_{\Phi}}$ convert either display into the other, because $\omega_{\nu_{\Phi}}=2\pi f_{\mathrm{frq},\nu_{\Phi}}$. At $1.2342\times10^{28}$ the two displays give $1.994711\times10^{-4}$ each, a relative difference $1.4\times10^{-16}$, and the square is $\frac{hc}{4\pi E_{\vec p}}$ exactly: $3.978874\times10^{-8}$. The amplitude is one object read against two measures.
 
 **The test.** Square the coefficient and compare the result with the measure. If the square is not the measure, the amplitude belongs to the other measure, or a constant of the conversion is missing.
 
 **The defect the conventions name.** A mode amplitude written $\frac{1}{\sqrt{2E_{\vec p}}}$ has set $h$ to $2\pi$ at that place. The two displays differ by $\sqrt{\frac{hc}{2\pi}}$, a constant of the conversion and not a normalisation the field can absorb. This is the commonest wrong amplitude in the literature and the reason the conventions keep the rule.
 
-**Why the field forces it.** The scalar field of the corpus carries a dimension of inverse length, and the amplitude must supply the $\frac{h}{2\pi}c$ that turns an energy into a length. The invariant measure $\frac{d^{3}p}{h^{3}}\frac{hc}{4\pi E_{\vec p}}$ is the squared modulus of the amplitude, and that identity is what makes the coefficient an amplitude rather than a convention.
+**Why the field forces it.** The scalar field of the corpus carries a dimension of inverse length, and the amplitude must supply the $\frac{1}{2\pi}c$ that turns an energy into a length. The invariant measure $\frac{d^{3}p}{h^{3}}\frac{hc}{4\pi E_{\vec p}}$ is the squared modulus of the amplitude, and that identity is what makes the coefficient an amplitude rather than a convention.
 
 ## Reading Two: The Scale and the Amplitude Equation
 
@@ -84,7 +84,7 @@ with $\varrho>0$, a phase in $(-\pi/2,\pi/2]$, a boost and a rotor. The first fa
 
 **Its square is the density.** The number density of the polar form is $\rho_{\mathrm{num}}=\varrho^{2}$, and the transport equation of the pair is the continuity equation for that density. The amplitude equation is not a continuity statement: it is the mass shell written in the mechanical momentum. The pair is one mass shell for $\varrho$ and one conservation law for $\varrho^{2}$.
 
-**The action is even in the scale.** Each term of the action in polar variables is quadratic in the scale, either as $\varrho^{2}$ or as $\lvert\vec\nabla_\Phi\varrho\rvert^{2}$; the four terms are $-\frac{h}{2\pi}\varrho^{2}\dot\theta_{\mathrm{pha}}$, $-\frac{hc}{8\pi^{2}\nu_m}\varrho^{2}\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}\rvert^{2}$, $-\frac{hc}{8\pi^{2}\nu_m}\lvert\vec\nabla_\Phi\varrho\rvert^{2}$ and $-\varrho^{2}V_{\mathrm{op}}$. The sign of $\varrho$ therefore enters nothing. That is why $\varrho>0$ is a condition of the word and not a physical statement: the algebra sees $\varrho^{2}$ and the sign is a choice of representative.
+**The action is even in the scale.** Each term of the action in polar variables is quadratic in the scale, either as $\varrho^{2}$ or as $\lvert\vec\nabla_\Phi\varrho\rvert^{2}$; the four terms are $-\frac{1}{2\pi}\varrho^{2}\dot\theta_{\mathrm{pha}}$, $-\frac{hc}{8\pi^{2}\nu_m}\varrho^{2}\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}\rvert^{2}$, $-\frac{hc}{8\pi^{2}\nu_m}\lvert\vec\nabla_\Phi\varrho\rvert^{2}$ and $-\varrho^{2}V_{\mathrm{op}}$. The sign of $\varrho$ therefore enters nothing. That is why $\varrho>0$ is a condition of the word and not a physical statement: the algebra sees $\varrho^{2}$ and the sign is a choice of representative.
 
 **The test.** Ask whether the object appears only squared. If it does, it is the scale, and only its square is physical. If it appears linearly, it is a coefficient or an amplitude of a decomposition, and its square is a different object.
 
@@ -118,7 +118,7 @@ Unitarity is the statement that the amplitude carries only phase.
 
 **The truncated case.** When probability leaves the one-mode sector the element is $\tilde{\mathcal S}_{\Psi}=\tilde\Pi_{\mathrm{id},+}+a\,\tilde\Pi_{\mathrm{id},-}$ with $0<a<1$, the amplitude is $\tilde A_{\Phi}=\tilde\Pi_{\mathrm{id},+}+a\,\tilde\Pi_{\mathrm{id},-}$, and the lost probability is $1-a^{2}$. At $a=0.6$ the amplitude keeps $a^{2}=0.36$ of the weight and loses $0.64$. The amplitude multiplies the state; the probability is its square.
 
-**The clearest case.** The resonance pole carries $\tilde A_{\Phi}=\exp\!\left(-\frac{\Gamma t}{2\frac{h}{2\pi}}\right)$. The amplitude halves the exponent and the probability does not: the square is $\exp\!\left(-\frac{\Gamma t}{\frac{h}{2\pi}}\right)$. A reader who takes the amplitude for the probability doubles the lifetime. This is the smallest example in which the two readings differ by a factor of two in an exponent and not in a coefficient.
+**The clearest case.** The resonance pole carries $\tilde A_{\Phi}=\exp\!\left(-\frac{\Gamma t}{2\frac{1}{2\pi}}\right)$. The amplitude halves the exponent and the probability does not: the square is $\exp\!\left(-\frac{\Gamma t}{\frac{1}{2\pi}}\right)$. A reader who takes the amplitude for the probability doubles the lifetime. This is the smallest example in which the two readings differ by a factor of two in an exponent and not in a coefficient.
 
 **The objection, and the answer.** The objection is that the Hermitian norm is the Euclidean norm on $\mathbb{C}^{4}$ and therefore carries no physics. The objection is right about the formula and wrong about the consequence. The norm is Euclidean, and that is why it is the probability amplitude: an amplitude is an element of a Hilbert space, its norm is the square root of a sum of squared moduli, and the group that preserves that norm is the unitary group and nothing larger. The physics of the amplitude is not the mass; it is the size of the state.
 
@@ -207,8 +207,8 @@ An object that is invariant under the largest compact group is not the same obje
 | symbol | reading |
 | --- | --- |
 | $\tilde\Xi_{\tilde P_\Phi}(\tilde R_\Phi)=\tilde Q_{\mathrm{amp}}\exp\!\big(i\operatorname{Sc}(\tilde\Upsilon_{\Phi}\tilde R_\Phi^{\natural})\big)$ | the plane wave as a coefficient times an exponent |
-| $\tilde\Upsilon_{\Phi}=\tilde P_\Phi/h$ | the four-momentum divided by $h$, so the exponent is a number |
-| $\theta_{\mathrm{pwp}}=\frac{2\pi p\cdot x}{h}$ | the plane-wave angle in the momentum notation |
+| $\tilde\Upsilon_{\Phi}=\tilde P_\Phi$ | the four-momentum divided by $h$, so the exponent is a number |
+| $\theta_{\mathrm{pwp}}=2\pi p\cdot x$ | the plane-wave angle in the momentum notation |
 | $\theta_{\mathrm{pwt}}$ | the plane-wave angle in the frequency notation |
 | $A_{\vec p}=\sqrt{\frac{hc}{4\pi E_{\vec p}}}$ | the mode amplitude against the measure $\frac{d^{3}p}{h^{3}}$ |
 | $A_{\nu}=\sqrt{\frac{c}{2\omega_{\nu_{\Phi}}}}$ | the same amplitude against $d^{3}\nu_{\Phi}$ |

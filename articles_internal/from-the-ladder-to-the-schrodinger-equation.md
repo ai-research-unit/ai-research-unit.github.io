@@ -11,7 +11,7 @@ and reaches the free Schrödinger equation in five steps. Nothing else is derive
 **The result.**
 
 $$
-i \frac{h}{2\pi}\,\frac{\partial\chi}{\partial t}=-\frac{h^{2}}{8\pi^{2}m}\,\Delta\chi .
+i \frac{1}{2\pi}\,\frac{\partial\chi}{\partial t}=-\frac{1}{8\pi^{2}m}\,\Delta\chi .
 $$
 
 ## 1. The Rung Carries Two Numbers
@@ -99,17 +99,17 @@ $$
 i\,\frac{\partial\chi}{\partial r'_{t}}=-\frac{1}{4\pi\nu_m}\,\Delta\chi .
 $$
 
-Multiply by $\frac{h}{2\pi}$ and use $r'_{t}=t$ and $\nu_m=\frac{m}{h}$:
+Multiply by $\frac{1}{2\pi}$ and use $r'_{t}=t$ and $\nu_m=m$:
 
 $$
-i \frac{h}{2\pi}\,\frac{\partial\chi}{\partial t}
+i \frac{1}{2\pi}\,\frac{\partial\chi}{\partial t}
 =-\frac{h}{8\pi^{2}\nu_m}\,\Delta\chi
-=-\frac{h^{2}}{8\pi^{2}m}\,\Delta\chi .
+=-\frac{1}{8\pi^{2}m}\,\Delta\chi .
 $$
 
-**The free Schrödinger equation.** The two constants are the ones the framework already had: $m$ entered once, in $\nu_m=\frac{m}{h}$, and $h$ entered with it.
+**The free Schrödinger equation.** The two constants are the ones the framework already had: $m$ entered once, in $\nu_m=m$, and $h$ entered with it.
 
-**Dimensional check.** $\frac{h}{2\pi}\,\partial_t$ is an energy; $\frac{h^{2}}{8\pi^{2}m}\Delta$ is $\frac{\left(\mathrm{J\,s}\right)^{2}}{\mathrm{kg}\,\mathrm{m}^{2}}=\mathrm{J}$.
+**Dimensional check.** $\frac{1}{2\pi}\,\partial_t$ is an energy; $\frac{1}{8\pi^{2}m}\Delta$ is $\frac{\left(\mathrm{J\,s}\right)^{2}}{\mathrm{kg}\,\mathrm{m}^{2}}=\mathrm{J}$.
 
 ## 6. What Was Approximated
 
@@ -139,7 +139,7 @@ The dropped term is therefore the term that created the second root, at $\Omega\
 2. $2\nu_m\Omega=\nu_\Phi^{2}$ — algebra on the rung.
 3. $\theta_{\mathrm{phs}}=2\pi\left[\vec\nu_\Phi\cdot\vec r-\left(\nu_m+\Omega\right)r'_{t}\right]$, and $\theta_{\mathrm{phs}}$ splits into rest clock times envelope.
 4. $i\,\partial_{r'_{t}}\chi=2\pi\Omega\chi$ and $-\Delta\chi=4\pi^{2}\nu_\Phi^{2}\chi=8\pi^{2}\nu_m\Omega\chi$.
-5. Eliminate $\Omega$ and multiply by $\frac{h}{2\pi}$: $i \frac{h}{2\pi}\,\partial_t\chi=-\frac{h^{2}}{8\pi^{2}m}\Delta\chi$.
+5. Eliminate $\Omega$ and multiply by $\frac{1}{2\pi}$: $i \frac{1}{2\pi}\,\partial_t\chi=-\frac{1}{8\pi^{2}m}\Delta\chi$.
 
 **One approximation, and it is already in the rung.** Everything after step 1 is algebra, one projection, and two exact identifications.
 
@@ -202,10 +202,10 @@ The two are one truncation apart, and the truncation is the removal of a branch.
 
 | $\beta$ | relative error of $\Omega$ | phase rate per metre | path for one radian | drift over $a_{0}$ |
 |---|---|---|---|---|
-| $1/137.036$ | $3.99\times10^{-5}$ | $2.75\times10^{3}\ \mathrm{m^{-1}}$ | $0.363\ \mathrm{mm}$ | $1.46\times10^{-7}\ \mathrm{rad}$ |
-| $0.01$ | $7.50\times10^{-5}$ | $9.71\times10^{3}\ \mathrm{m^{-1}}$ | $0.103\ \mathrm{mm}$ | $5.14\times10^{-7}\ \mathrm{rad}$ |
-| $0.10$ | $7.51\times10^{-3}$ | $9.79\times10^{7}\ \mathrm{m^{-1}}$ | $10.2\ \mathrm{nm}$ | $5.18\times10^{-3}\ \mathrm{rad}$ |
-| $0.50$ | $1.92\times10^{-1}$ | $7.69\times10^{10}\ \mathrm{m^{-1}}$ | $13.0\ \mathrm{pm}$ | $4.07\ \mathrm{rad}$ |
+| $1/137.036$ | $3.99\times10^{-5}$ | $2.75\times10^{3}\ \mathrm{m^{-1}}$ | $8.9599\times10^{30}$ | $1.46\times10^{-7}\ \mathrm{rad}$ |
+| $0.01$ | $7.50\times10^{-5}$ | $9.71\times10^{3}\ \mathrm{m^{-1}}$ | $2.5423\times10^{30}$ | $5.14\times10^{-7}\ \mathrm{rad}$ |
+| $0.10$ | $7.51\times10^{-3}$ | $9.79\times10^{7}\ \mathrm{m^{-1}}$ | $2.5177\times10^{26}$ | $5.18\times10^{-3}\ \mathrm{rad}$ |
+| $0.50$ | $1.92\times10^{-1}$ | $7.69\times10^{10}\ \mathrm{m^{-1}}$ | $3.2088\times10^{23}$ | $4.07\ \mathrm{rad}$ |
 
 The rate is $\Omega_{\mathrm{trunc}}-\Omega=-\frac{3}{8}\nu_m\beta^{4}+O\left(\beta^{6}\right)$. At the ground-state speed of hydrogen the drift over a Bohr radius is $1.5\times10^{-7}$ rad; the non-relativistic description of an atom is good because the electron is slow, not because the equation is accurate.
 
@@ -236,8 +236,8 @@ The rate is $\Omega_{\mathrm{trunc}}-\Omega=-\frac{3}{8}\nu_m\beta^{4}+O\left(\b
 | Symbol | Meaning |
 |---|---|
 | $\tilde V_{\Phi}=\gamma\left(i\,e_{t}+\vec v\right)$ | Four-velocity, in $\mathbb{B}_{\Phi}$; norm $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$ |
-| $\tilde\Upsilon_{\Phi}=\frac{1}{h}\tilde P_{\Phi}=i\nu'_{t}e_{t}+\vec\nu_{\Phi}$ | Four-wavenumber; the momentum over $h$ |
-| $\nu_m=\frac{m}{h}$ | Mass wave number, $1/\lambda_C$; the scale that carries $m$ |
+| $\tilde\Upsilon_{\Phi}=1\tilde P_{\Phi}=i\nu'_{t}e_{t}+\vec\nu_{\Phi}$ | Four-wavenumber; the momentum over $h$ |
+| $\nu_m=m$ | Mass wave number, $1/\lambda_C$; the scale that carries $m$ |
 | $\tilde\Upsilon_{\Phi,1}=i\left(\nu_m+\Omega\right)e_{t}+\vec\nu_\Phi$ | The rung: temporal slot to order $\beta^{2}$, vector slot to order $\beta$ |
 | $\Omega=\nu_m\beta^{2}/2$ | Excess wave number; the kinetic energy over $h$ |
 | $\vec\nu_\Phi=\nu_m\vec\beta$, $\beta=\lvert\vec v\rvert$ | Momentum wave number of the rung |

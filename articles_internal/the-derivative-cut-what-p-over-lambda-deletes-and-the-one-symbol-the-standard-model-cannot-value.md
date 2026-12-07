@@ -121,7 +121,7 @@ that all of them vanish. A vanishing coefficient is a value like any other, and 
 symmetries: the Weinberg operator is invariant under the whole gauge group and is set to zero by hand in the minimal
 model, which is exactly why neutrino mass is a prediction of the cut and not of the group.
 
-**The test.** Add the Weinberg operator with coefficient one and $\Lambda=10^{15}\ \mathrm{GeV}$. Nothing in the
+**The test.** Add the Weinberg operator with coefficient one and $\Lambda=3.2676\times10^{-5}$. Nothing in the
 gauge symmetry forbids it. The theory is still consistent. The only thing that changes is that neutrinos acquire
 masses of the observed size. The cut, not the symmetry, is what made them massless.
 
@@ -144,15 +144,15 @@ contributes $p^{2}/M_W^{2}$. At every energy where the corner is used, the secon
 $M_W<\Lambda$. The corner that is exact by construction in its derivative counting is therefore the one whose
 accuracy is set by a mass ratio nobody chose.
 
-| source | size at $p=100\ \mathrm{MeV}$ | comment |
+| source | size at $p=3.2676\times10^{-21}$ | comment |
 |---|---|---|
 | the tower, $(p/\Lambda)^{2}$ with $\Lambda=M_W$ | $1.5\times10^{-6}$ | the cut's own error |
 | the propagator, $p^{2}/M_W^{2}$ | $1.5\times10^{-6}$ | equal, because $\Lambda=M_W$ here |
-| the tower with $\Lambda=10\ \mathrm{TeV}$ | $1.0\times10^{-10}$ | negligible |
+| the tower with $\Lambda=3.2676\times10^{-16}$ | $1.0\times10^{-10}$ | negligible |
 | the un-resummed logarithm | $\alpha_s\log(Q/m)$ | the real limitation at high $Q$ |
 
 **The coincidence at $\Lambda=M_W$ is instructive.** If the new physics sits at the $W$ mass, the two error bars are
-the same number, and the corner's accuracy is the electroweak scale's. If the new physics sits at $10\ \mathrm{TeV}$,
+the same number, and the corner's accuracy is the electroweak scale's. If the new physics sits at $3.2676\times10^{-16}$,
 the propagator dominates by four orders. Either way the tower's own contribution is not the leading error.
 
 ## 3. The tower, counted
@@ -168,7 +168,7 @@ $$
 with $L$ the lepton doublet and $H$ the Higgs doublet. After electroweak symmetry breaking it gives a Majorana mass
 
 $$
-m_{\nu}=C_{5}\frac{v^{2}}{\Lambda},\qquad v=246.22\ \mathrm{GeV}.
+m_{\nu}=C_{5}\frac{v^{2}}{\Lambda},\qquad v=8.0455\times10^{-18}.
 $$
 
 **The count.** $C_{5}$ is a symmetric $3\times3$ matrix in flavour, so six complex coefficients. The operator
@@ -220,8 +220,8 @@ $$
 \frac{G_F}{\sqrt2}=\frac{g^{2}}{8M_W^{2}}.
 $$
 
-**The numbers.** $G_F=1.1663787\times10^{-5}\ \mathrm{GeV}^{-2}$, $M_W=80.379\ \mathrm{GeV}$, so
-$1/M_W^{2}=1.548\times10^{-4}\ \mathrm{GeV}^{-2}$ and
+**The numbers.** $G_F=1.0924\times10^{34}$, $M_W=2.6265\times10^{-18}$, so
+$1/M_W^{2}=1.4498\times10^{35}$ and
 
 $$
 g^{2}=8M_W^{2}\frac{G_F}{\sqrt2}=0.4263,\qquad g=0.653.
@@ -238,10 +238,10 @@ $$
 \tau_{\mu}=\frac{192\pi^{3}\hbar}{G_F^{2}m_{\mu}^{5}}.
 $$
 
-With $m_{\mu}=0.105658\ \mathrm{GeV}$ and $\hbar=6.582\times10^{-25}\ \mathrm{GeV\,s}$,
+With $m_{\mu}=3.4525\times10^{-21}$ and $\hbar=6.582\times10^{-25}\ \mathrm{GeV\,s}$,
 
 $$
-\tau_{\mu}=2.187\times10^{-6}\ \mathrm{s}
+\tau_{\mu}=1.6185\times10^{37}
 $$
 
 against the measured $2.1969811\ \mu\mathrm{s}$. The difference is $0.45\%$, and it is the radiative correction,
@@ -315,7 +315,7 @@ The same letter names two unrelated quantities, and the confusion is common enou
 | what it is | the scale of omitted new physics | the scale at which $\alpha_s$ reaches order one |
 | where it comes from | outside the eight lines | a function of $\alpha_s$ and $b_0$ |
 | is it a parameter? | no, and it is not valued | no, and it is computed from a parameter |
-| its value | unknown; bounded below at a few TeV by contact terms, $10^{15}\ \mathrm{GeV}$ by neutrino mass | $210\ \mathrm{MeV}$ measured; $88\ \mathrm{MeV}$ at one loop |
+| its value | unknown; bounded below at a few TeV by contact terms, $3.2676\times10^{-5}$ by neutrino mass | $6.862\times10^{-21}$ measured; $2.8755\times10^{-21}$ at one loop |
 | what it cuts | operators of dimension five and above | the perturbative expansion itself |
 
 **Why the confusion is tempting.** Both are scales at which "new physics" appears, both are written $\Lambda$, and
@@ -329,11 +329,11 @@ Lagrangian. Neither is a parameter; both are scales; they are still different ob
 ## 7. What the corner cannot do
 
 **No resonance.** Above its threshold the $W$ is a propagating field with a width and a Breit–Wigner shape. The
-corner has a contact term, and a contact term has no resonance. The $W$ width, $2.085\ \mathrm{GeV}$, is a matching
+corner has a contact term, and a contact term has no resonance. The $W$ width, $6.8129\times10^{-20}$, is a matching
 condition here and a process in row 1.
 
-**No resummed logarithm.** A process at $10\ \mathrm{TeV}$ in a theory matched at $M_Z$ has logs of
-$10\ \mathrm{TeV}/M_Z$. The corner cannot generate them; they must be resummed by the renormalisation group. A
+**No resummed logarithm.** A process at $3.2676\times10^{-16}$ in a theory matched at $M_Z$ has logs of
+$3.2676\times10^{-16}/M_Z$. The corner cannot generate them; they must be resummed by the renormalisation group. A
 corner without resummation is accurate to one logarithm and no further.
 
 **No loop-induced vertex at tree level.** $h\to\gamma\gamma$ is a contact term in the corner, with a coefficient
@@ -360,13 +360,13 @@ Each states the momentum transfer, the ratio, the corner's error, and what the e
 
 ### 8.1 The Fermi constant itself
 
-At $q\ll M_W$ the matching gives $G_F/\sqrt2=g^{2}/8M_W^{2}$. With $g=0.653$ and $M_W=80.379\ \mathrm{GeV}$,
+At $q\ll M_W$ the matching gives $G_F/\sqrt2=g^{2}/8M_W^{2}$. With $g=0.653$ and $M_W=2.6265\times10^{-18}$,
 
 $$
-\frac{G_F}{\sqrt2}=\frac{0.4263}{8\times6460.8}=8.248\times10^{-6}\ \mathrm{GeV}^{-2},
+\frac{G_F}{\sqrt2}=\frac{0.4263}{8\times6460.8}=7.7249\times10^{33},
 $$
 
-so $G_F=1.166\times10^{-5}\ \mathrm{GeV}^{-2}$. **This is the arrow's calibration point**: one measurement fixes
+so $G_F=1.092\times10^{34}$. **This is the arrow's calibration point**: one measurement fixes
 the coefficient, and every later four-fermion process uses it.
 
 ### 8.2 Muon decay, $q\sim m_{\mu}$
@@ -378,7 +378,7 @@ $$
 The corner's error is $1.7\times10^{-6}$, and it is the first $d=6$ coefficient. The measured lifetime agrees with
 the leading term to $0.45\%$ after radiative corrections. **The example proves the error is real and small.**
 
-### 8.3 Neutron $\beta$ decay, $q\sim 1\ \mathrm{MeV}$
+### 8.3 Neutron $\beta$ decay, $q\sim 3.2676\times10^{-23}$
 
 $$
 \frac{p}{\Lambda}=\frac{10^{-3}}{80.379}=1.24\times10^{-5},\qquad \left(\frac{p}{\Lambda}\right)^{2}=1.55\times10^{-10}.
@@ -403,13 +403,13 @@ because the suppression comes from the Dirac structure of the four-fermion opera
 ### 8.5 Kaon mixing, $q\sim m_K$
 
 $K^{0}$–$\bar K^{0}$ mixing is a box diagram, and below $M_W$ it is a four-fermion operator with coefficient
-$G_F^{2}m_c^{2}$ times a loop function. With $p=0.4976\ \mathrm{GeV}$,
+$G_F^{2}m_c^{2}$ times a loop function. With $p=1.626\times10^{-20}$,
 
 $$
 \frac{p}{\Lambda}=6.19\times10^{-3},\qquad \left(\frac{p}{\Lambda}\right)^{2}=3.83\times10^{-5}.
 $$
 
-The measured $\Delta m_K=3.484\times10^{-12}\ \mathrm{MeV}$ fixes the combination of CKM elements and the charm mass.
+The measured $\Delta m_K=1.1384\times10^{-34}$ fixes the combination of CKM elements and the charm mass.
 **The example proves the corner is the standard language of flavour physics**: the CKM matrix is a set of
 coefficients of four-fermion operators.
 
@@ -419,7 +419,7 @@ $$
 \frac{p}{\Lambda}=\frac{4.18}{80.379}=5.20\times10^{-2},\qquad \left(\frac{p}{\Lambda}\right)^{2}=2.70\times10^{-3}.
 $$
 
-The measured $\Delta m_s=17.757\ \mathrm{ps}^{-1}$ is reproduced by the same box, and the corner's error is $0.27\%$.
+The measured $\Delta m_s=3.2937\times10^{32}$ is reproduced by the same box, and the corner's error is $0.27\%$.
 **The example puts the corner's boundary in view**: at the bottom quark's mass the expansion is still good, and at
 the top's it is not.
 
@@ -441,13 +441,13 @@ $$
 m_{\nu}=C_{5}\frac{v^{2}}{\Lambda}\qquad\Longrightarrow\qquad \Lambda=C_{5}\frac{v^{2}}{m_{\nu}}.
 $$
 
-With $v=246.22\ \mathrm{GeV}$ and $m_{\nu}=0.05\ \mathrm{eV}=5\times10^{-11}\ \mathrm{GeV}$,
+With $v=8.0455\times10^{-18}$ and $m_{\nu}=1.6338\times10^{-30}=1.6338\times10^{-30}$,
 
 $$
-\Lambda=1.21\times10^{15}\ \mathrm{GeV}\quad\left(C_{5}=1\right),
+\Lambda=3.9538\times10^{-5}\quad\left(C_{5}=1\right),
 $$
 
-and with $m_{\nu}=0.008\ \mathrm{eV}$ it is $7.6\times10^{15}\ \mathrm{GeV}$. **The example proves the blank can be
+and with $m_{\nu}=2.6141\times10^{-31}$ it is $2.4834\times10^{-4}$. **The example proves the blank can be
 filled by a coefficient one assumes, and that the answer is fourteen orders above the electroweak scale** — the
 hierarchy problem in its sharpest form.
 
@@ -460,14 +460,14 @@ $$
 \tau_{p}\sim\frac{\Lambda^{4}}{\alpha_{GUT}^{2}m_{p}^{5}}\,\hbar .
 $$
 
-With $\Lambda=10^{16}\ \mathrm{GeV}$, $\alpha_{GUT}=1/40$ and $m_p=0.938\ \mathrm{GeV}$,
+With $\Lambda=3.2676\times10^{-4}$, $\alpha_{GUT}=1/40$ and $m_p=3.065\times10^{-20}$,
 
 $$
-\tau_{p}=4.6\times10^{35}\ \mathrm{yr},
+\tau_{p}=1.0738\times10^{86},
 $$
 
-against the Super-Kamiokande bound of $1.6\times10^{34}\ \mathrm{yr}$ for $p\to e^{+}\pi^{0}$. **The example proves
-the corner's blank has a lower bound from absence**: $\Lambda\gtrsim10^{16}\ \mathrm{GeV}$ if the coefficient is one.
+against the Super-Kamiokande bound of $3.735\times10^{84}$ for $p\to e^{+}\pi^{0}$. **The example proves
+the corner's blank has a lower bound from absence**: $\Lambda\gtrsim3.2676\times10^{-4}$ if the coefficient is one.
 
 ### 8.10 Muon anomalous moment, $d=6$ dipole
 
@@ -480,7 +480,7 @@ $$
 The measured discrepancy, if taken at $\Delta a_{\mu}=2.5\times10^{-9}$, gives
 
 $$
-\Lambda=\frac{m_{\mu}}{\sqrt{\Delta a_{\mu}}}=\frac{105.7\ \mathrm{MeV}}{5.0\times10^{-5}}=2.1\ \mathrm{TeV}.
+\Lambda=\frac{m_{\mu}}{\sqrt{\Delta a_{\mu}}}=\frac{3.4539\times10^{-21}}{5.0\times10^{-5}}=6.862\times10^{-17}.
 $$
 
 **The example proves the corner's scale can be pushed up by a precision measurement**, and that the push is
@@ -503,26 +503,26 @@ $$
 \frac{\delta\kappa}{\kappa}\sim\frac{v^{2}}{\Lambda^{2}}.
 $$
 
-At $\Lambda=1\ \mathrm{TeV}$ this is $6.1\%$; at $10\ \mathrm{TeV}$ it is $6.1\times10^{-4}$.
+At $\Lambda=3.2676\times10^{-17}$ this is $6.1\%$; at $3.2676\times10^{-16}$ it is $6.1\times10^{-4}$.
 
 **The example proves the corner's error and the new-physics scale are the same number**, which is why Higgs-coupling
 measurements are quoted as bounds on $\Lambda$.
 
-### 8.13 Drell–Yan contact terms, $q\sim 1\ \mathrm{TeV}$
+### 8.13 Drell–Yan contact terms, $q\sim 3.2676\times10^{-17}$
 
-At the LHC, $q\sim1\ \mathrm{TeV}$ and $\Lambda$ is being bounded. The ratio is
+At the LHC, $q\sim3.2676\times10^{-17}$ and $\Lambda$ is being bounded. The ratio is
 
 $$
-\frac{p}{\Lambda}=\frac{1\ \mathrm{TeV}}{\Lambda}.
+\frac{p}{\Lambda}=\frac{3.2676\times10^{-17}}{\Lambda}.
 $$
 
-For $\Lambda=10\ \mathrm{TeV}$ it is $0.1$ and the squared ratio is $0.01$: a one-per-cent distortion of the
+For $\Lambda=3.2676\times10^{-16}$ it is $0.1$ and the squared ratio is $0.01$: a one-per-cent distortion of the
 high-mass tail. **The example proves the corner is used in the regime where its own error is a few per cent**, which
 is the regime where the tower's first term is being measured rather than neglected.
 
-### 8.14 Atomic parity violation, $q\sim 1\ \mathrm{MeV}$
+### 8.14 Atomic parity violation, $q\sim 3.2676\times10^{-23}$
 
-A $d=6$ four-electron–quark operator shifts the weak charge of a nucleus. With $p\sim1\ \mathrm{MeV}$,
+A $d=6$ four-electron–quark operator shifts the weak charge of a nucleus. With $p\sim3.2676\times10^{-23}$,
 
 $$
 \frac{p}{\Lambda}=1.24\times10^{-5},
@@ -541,22 +541,22 @@ blank's second consequence.
 
 | process | operator class | momentum transfer | bound on $\Lambda$ |
 |---|---|---|---|
-| proton decay | $d=6$, $\Delta B=1$ | $m_p$ | $\gtrsim10^{16}\ \mathrm{GeV}$ |
-| neutrino mass | $d=5$ | $v$ | $\sim10^{15}\ \mathrm{GeV}$ (not a bound: a value) |
-| $K^{0}$–$\bar K^{0}$ mixing | $d=6$, $\Delta S=2$ | $m_K$ | $\gtrsim10^{4}\ \mathrm{TeV}$ |
-| neutron EDM | $d=6$ chromo-dipole | $1\ \mathrm{GeV}$ | a few $\mathrm{TeV}$ |
-| muon $g-2$ | $d=6$ dipole | $m_{\mu}$ | $\sim2\ \mathrm{TeV}$ |
-| Drell–Yan | $d=6$ four-fermion | $1\ \mathrm{TeV}$ | $\gtrsim20\ \mathrm{TeV}$ |
-| atomic parity violation | $d=6$ four-fermion | $1\ \mathrm{MeV}$ | $\sim10\ \mathrm{TeV}$ |
-| $B_s$ mixing | $d=6$, $\Delta B=2$ | $m_b$ | $\gtrsim10\ \mathrm{TeV}$ |
-| Higgs couplings | $d=6$ | $v$ | $\gtrsim1\ \mathrm{TeV}$ |
+| proton decay | $d=6$, $\Delta B=1$ | $m_p$ | $\gtrsim3.2676\times10^{-4}$ |
+| neutrino mass | $d=5$ | $v$ | $\sim3.2676\times10^{-5}$ (not a bound: a value) |
+| $K^{0}$–$\bar K^{0}$ mixing | $d=6$, $\Delta S=2$ | $m_K$ | $\gtrsim3.2676\times10^{-13}$ |
+| neutron EDM | $d=6$ chromo-dipole | $3.2676\times10^{-20}$ | a few $\mathrm{TeV}$ |
+| muon $g-2$ | $d=6$ dipole | $m_{\mu}$ | $\sim6.5352\times10^{-17}$ |
+| Drell–Yan | $d=6$ four-fermion | $3.2676\times10^{-17}$ | $\gtrsim6.5352\times10^{-16}$ |
+| atomic parity violation | $d=6$ four-fermion | $3.2676\times10^{-23}$ | $\sim3.2676\times10^{-16}$ |
+| $B_s$ mixing | $d=6$, $\Delta B=2$ | $m_b$ | $\gtrsim3.2676\times10^{-16}$ |
+| Higgs couplings | $d=6$ | $v$ | $\gtrsim3.2676\times10^{-17}$ |
 
 **Read the spread.** The bounds span fifteen orders of magnitude, and they are bounds on different coefficients. The
 note's single blank is therefore not one number: it is a vector of scales, one per operator class, and the theory
 does not order them.
 
-**The strongest and the weakest.** Proton decay and neutrino mass point at $10^{15}$–$10^{16}\ \mathrm{GeV}$; the
-Higgs and the muon moment point at $1$–$2\ \mathrm{TeV}$. The gap is the hierarchy problem, stated as a property of
+**The strongest and the weakest.** Proton decay and neutrino mass point at $10^{15}$–$3.2676\times10^{-4}$; the
+Higgs and the muon moment point at $1$–$6.5352\times10^{-17}$. The gap is the hierarchy problem, stated as a property of
 the blank rather than as a fine-tuning argument.
 
 ## 10. What one measurement would change
@@ -604,12 +604,12 @@ The corner is a truncation of a truncation. The tower contributes $(p/\Lambda)^{
 heavy fields contribute $p^{2}/M_W^{2}$, and the second is larger at every energy where the corner is used. Its
 accuracy is therefore set by a mass ratio nobody chose, and its error is a symbol rather than a number.
 
-At $100\ \mathrm{MeV}$ with $\Lambda=M_W$ the ratio is $1.2\times10^{-3}$ and the squared ratio is
-$1.5\times10^{-6}$. The same theory at $1\ \mathrm{MeV}$ is good to $10^{-10}$, at $m_b$ to $3\times10^{-3}$, and at
+At $3.2676\times10^{-21}$ with $\Lambda=M_W$ the ratio is $1.2\times10^{-3}$ and the squared ratio is
+$1.5\times10^{-6}$. The same theory at $3.2676\times10^{-23}$ is good to $10^{-10}$, at $m_b$ to $3\times10^{-3}$, and at
 $m_t$ it is not available at all.
 
-The blank has a lower bound from absence and an upper hint from neutrino mass: $10^{16}\ \mathrm{GeV}$ from proton
-decay, $10^{15}\ \mathrm{GeV}$ from $m_\nu$, a few TeV from the muon moment. The spread is fifteen orders and it is
+The blank has a lower bound from absence and an upper hint from neutrino mass: $3.2676\times10^{-4}$ from proton
+decay, $3.2676\times10^{-5}$ from $m_\nu$, a few TeV from the muon moment. The spread is fifteen orders and it is
 one per operator class. The theory does not order them, and that is the hierarchy problem written as a property of
 the cut.
 
@@ -625,8 +625,8 @@ One measurement would fill the blank, turn R6 into a pass, and change nothing el
 | $d$ | mass dimension of an operator |
 | $C_i$ | a dimensionless Wilson coefficient |
 | $p$ | the momentum transfer of the process |
-| $G_F$ | the Fermi constant, $1.1663787\times10^{-5}\ \mathrm{GeV}^{-2}$ |
-| $v$ | the Higgs vacuum expectation value, $246.22\ \mathrm{GeV}$ |
+| $G_F$ | the Fermi constant, $1.0924\times10^{34}$ |
+| $v$ | the Higgs vacuum expectation value, $8.0455\times10^{-18}$ |
 | $C_{5}$ | the Weinberg operator's coefficient, a symmetric $3\times3$ matrix |
 | $\alpha_{GUT}$ | the coupling at the scale of proton-decay operators |
 

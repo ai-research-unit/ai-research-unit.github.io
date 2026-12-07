@@ -1,5 +1,7 @@
 # __The Complete Action of the Primordial Model: The Integral of the Density__
 
+<!-- migration: dimensional audit. The article's subject is the passage between the six units and the ratios, so it keeps the constants as symbols and the dimensions as letters; setting them to one would delete its argument. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
+
 ----> <a href="../articles_physics_simplified/the-complete-action-of-the-primordial-model-the-integral-of-the-density_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
