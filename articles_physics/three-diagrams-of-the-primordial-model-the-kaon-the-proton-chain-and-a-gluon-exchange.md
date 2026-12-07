@@ -64,7 +64,9 @@ $$
 $$
 Four powers of the mass, one helicity suppression, one decay constant, and one entry of a matrix the frame does not write. The $M_X^{-4}$ is the dimension-six shape; the $m_\mu^{2}$ is the chirality flip that a pseudoscalar decay needs; the $f_K$ is the one hadronic number the corpus takes from outside.
 
-The number, and the assumption under it. At $M_X=250\ \mathrm{TeV}$ with $|U_{de}U_{s\imath}|=1$ the rate is $3.5\times10^{-12}$, against the measured limit $4.7\times10^{-12}$. So the corner of parameter space where the generation matrix is maximal sits at the experimental limit, which is where the corpus's quoted scale comes from.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The number, and the assumption under it. At $M_X=8.169\times10^{-15}$ with $|U_{de}U_{s\imath}|=1$ the rate is $3.5\times10^{-12}$, against the measured limit $4.7\times10^{-12}$. So the corner of parameter space where the generation matrix is maximal sits at the experimental limit, which is where the corpus's quoted scale comes from.
 
 The assumption, stated plainly because the article's honesty depends on it. If $U$ is the identity, every entry vanishes, the rate is zero at every mass, and no kaon measurement constrains $M_X$. The number $3.5\times10^{-12}$ is therefore a statement about a maximal matrix and not a prediction, and a null result is what the minimal model predicts. The frame fixes everything in the formula except the one object that decides whether the formula is nonzero.
 
@@ -90,9 +92,9 @@ d=9:\ \ \Gamma\propto\frac{m_p^{11}}{M_X^{10}} .
 $$
 For the dimension-six comparison the same formula gives $d=6$ and $m_p^{5}/M_X^{4}$, which is why the six extra powers appear on the rate and not on the amplitude. The corpus prints $M_X^{-10}$ and that is this rule, not a literal product of three propagators; a reader who counts propagators instead of dimensions will get a different exponent, and the operator rule is the one that holds.
 
-**The margin, in numbers.** $M_X^{-10}$ against $M_X^{-4}$ at the same $M_X$ is a factor of $(M_X/m_p)^{6}$ times the mass factors, and at $M_X$ of order $62\ \mathrm{TeV}$ the three-vertex channel is beyond any conceivable experiment. So the conclusion the corpus draws is not sensitive to the counting: the sector is unobservable in proton decay at any $M_X$ the kaon channel allows.
+**The margin, in numbers.** $M_X^{-10}$ against $M_X^{-4}$ at the same $M_X$ is a factor of $(M_X/m_p)^{6}$ times the mass factors, and at $M_X$ of order $2.026\times10^{-15}$ the three-vertex channel is beyond any conceivable experiment. So the conclusion the corpus draws is not sensitive to the counting: the sector is unobservable in proton decay at any $M_X$ the kaon channel allows.
 
-The consequence, and it is the reason proton decay does not bite. At $M_X$ of order $62\ \mathrm{TeV}$ the three-vertex rate is unobservable at any conceivable experiment, so the sector is not bounded by the proton's stability — and the bound that does exist on $M_X$, the kaon one, comes from the two-vertex diagram above. The corpus's strongest statement about the fourth line is therefore not a proton-decay bound, and a reader who looks for one will find a null result where they expected a constraint.
+The consequence, and it is the reason proton decay does not bite. At $M_X$ of order $2.026\times10^{-15}$ the three-vertex rate is unobservable at any conceivable experiment, so the sector is not bounded by the proton's stability — and the bound that does exist on $M_X$, the kaon one, comes from the two-vertex diagram above. The corpus's strongest statement about the fourth line is therefore not a proton-decay bound, and a reader who looks for one will find a null result where they expected a constraint.
 
 The channel that the frame forbids, stated once more because it is the one a reader will ask about. $p\to e^{+}\pi_{0}$ needs a $\pi_{0}$ in the final state, a $\pi_{0}$ is two quarks, and two quarks in the final state need a diquark coupling at one of the vertices. No field in the frame supplies one, so the channel has no connection contribution at any order, and the final state is three leptons.
 
@@ -155,7 +157,7 @@ And they do not close the loop. Every one is tree level. The muon channels need 
 
 | check | computation | result |
 | --- | --- | --- |
-| the kaon rate at $M_X=250\ \mathrm{TeV}$, $|U|=1$ | $g_4^{4}f_K^{2}m_\mu^{2}m_K/(128\pi M_X^{4})$ | $3.5\times10^{-12}$ |
+| the kaon rate at $M_X=8.169\times10^{-15}$, $|U|=1$ | $g_4^{4}f_K^{2}m_\mu^{2}m_K/(128\pi M_X^{4})$ | $3.5\times10^{-12}$ |
 | the measured limit | experiment | $4.7\times10^{-12}$ |
 | the group factor of the kaon diagram | two vertices on one line, diagonal propagator | $1$ |
 | the kaon channel selected | odd under $K^{0}\leftrightarrow\bar K^{0}$ | $K_L$ |
