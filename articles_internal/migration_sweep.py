@@ -114,7 +114,9 @@ ACTION = re.compile(
     r"|\\frac\{(?![^{}]*h\s*\))[^{}]{1,40}\}\{\s*h\s*\}"
     r"|(?<!\))/\s*h(?:\s*\^\s*\{?\s*\d+\s*\}?)?(?![A-Za-z_])"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*c(?![A-Za-z])"
-    r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*\\nu"
+    # h times a frequency is the constant; h\nu\nu is the Dirac Yukawa coupling,
+    # three field names in a row, and is not.
+    r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*\\nu(?!\s*\\nu)"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*f(?![A-Za-z])"
     r"|2\s*\\pi\s*\\?,?\s*h(?![A-Za-z_])")
 # A single letter in parentheses is a function argument or an enumeration label
