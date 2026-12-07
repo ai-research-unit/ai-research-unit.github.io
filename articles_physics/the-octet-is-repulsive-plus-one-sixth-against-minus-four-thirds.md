@@ -5,15 +5,17 @@
 
 ## Introduction
 
-**The corner.** Corner 2, coordinate $v/c\to0$. The corner's field equation, taken in the static limit, has two colour
+**The corner.** Corner 2, coordinate $v\to0$. The corner's field equation, taken in the static limit, has two colour
 channels, and this article reads the second one. The first is attractive and is the Coulomb potential; the second is
 repulsive, and the article's claim is that the repulsion is a theorem of the algebra and not a dynamical accident.
 
 **The term it exploits.** The same gluon exchange, with the octet projector in place of the singlet one. The
 coefficient changes from $-C_F=-\tfrac43$ to $+\tfrac16$, and the change is entirely in the projector.
 
-**The number it prints.** $-\tfrac43\alpha_s/r$ against $+\tfrac16\alpha_s/r$: at $\alpha_s=0.2672$ that is $-0.356/r$
-against $+0.0445/r$, a ratio of $8$ in magnitude, and the two channels are separated by $\tfrac32\alpha_s=0.401$.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The number it prints.** $-\tfrac43\alpha_s/(2\pi r)$ against $+\tfrac16\alpha_s/(2\pi r)$: at $\alpha_s=0.2672$ that is $-0.0567/r$
+against $+0.00709/r$, a ratio of $8$ in magnitude, and the two channels are separated by $\tfrac32\alpha_s/(2\pi)=0.0638$.
 
 **What it refuses.** It refuses an octet bound state, and with it any coloured asymptotic state from this corner. It
 refuses the reading of the repulsion as a small correction to the attraction: the two are different channels and not two
@@ -53,14 +55,15 @@ order, which is a statement about the corner and not about the theory.
 
 ## The Solutions
 
-**The two potentials, numerically.** At $\alpha_s=0.2672$: $-0.3563/r$ for the singlet and $+0.04454/r$ for the octet,
-with $r$ in $\mathrm{GeV}^{-1}$. At $r=1\ \mathrm{GeV}^{-1}$ the singlet is $-0.356$ GeV and the octet $+0.0445$ GeV.
+**The two potentials, numerically.** At $\alpha_s=0.2672$: $-0.0567/r$ for the singlet and $+0.00709/r$ for the octet,
+with $r$ the separation in Planck lengths. At $r=4.8706\times10^{18}$ the singlet is $-1.164\times10^{-20}$ and the
+octet $+1.455\times10^{-21}$.
 
 **The ratio of magnitudes.** $\tfrac43/\tfrac16=8$. The attraction is eight times the repulsion in magnitude, so a
 naive reading would call the octet's repulsion a small effect; the article's point is that the two are different
 channels, so the ratio compares two unrelated objects.
 
-**The channel gap.** $V_{\text{octet}}-V_{\text{singlet}}=\tfrac32\alpha_s/r=0.401/r$: the mass gap between a singlet
+**The channel gap.** $V_{\text{octet}}-V_{\text{singlet}}=\tfrac32\alpha_s/(2\pi r)=0.0638/r$: the mass gap between a singlet
 and an octet configuration of the same size, at this order.
 
 **The absence of octet levels.** A repulsive potential's spectrum is continuous and starts at zero, so the corner's
@@ -73,8 +76,8 @@ differ. The corner's spectroscopy is therefore singlet-only by algebra, before a
 
 **The two channels' coefficients.** The one-gluon exchange between a colour-singlet pair carries $-C_F=-4/3$, and
 between a pair in the octet it carries $\tfrac12C_A-C_F=\tfrac16$, with the opposite sign. At
-$\alpha_s=0.2672$ the two are $-0.356/r$ and $+0.0445/r$: attraction by $0.356$ and repulsion by $0.0445$, a ratio of
-$8$ in magnitude and a separation of $\tfrac32\alpha_s=0.401$.
+$\alpha_s=0.2672$ the two are $-0.0567/r$ and $+0.00709/r$: attraction by $0.0567$ and repulsion by $0.00709$, a ratio of
+$8$ in magnitude and a separation of $\tfrac32\alpha_s/(2\pi)=0.0638$.
 
 **The eigenvalues and the crossing.** In the singlet–octet basis the potential is a two-by-two matrix whose diagonal
 entries are the two coefficients and whose off-diagonal entry mixes them. Diagonalising it gives two eigenvalues, and
@@ -103,8 +106,8 @@ $\tfrac32\alpha_s$, and no order of perturbation theory turns one into the other
 ## The Chain
 
 **The chain from the algebra to the potential.** $\tfrac12C_A-C_F=\tfrac32-\tfrac43=\tfrac16$ gives the octet's
-coefficient $+\tfrac16\alpha_s$, which at $\alpha_s=0.2672$ is $+0.0445$. The singlet's $-C_F\alpha_s$ is $-0.356$. The
-two differ by $\tfrac32\alpha_s=0.401$, which is the chain's last number.
+coefficient $+\tfrac16\alpha_s/(2\pi)$, which at $\alpha_s=0.2672$ is $+0.00709$. The singlet's $-C_F\alpha_s/(2\pi)$ is
+$-0.0567$. The two differ by $\tfrac32\alpha_s/(2\pi)=0.0638$, which is the chain's last number.
 
 **The chain's interpretation.** The factor $\tfrac32$ is $\tfrac12C_A$: half the adjoint Casimir, which is what the
 exchange between two colour charges in the octet carries. So the chain runs from the group's Casimirs to the potential's
@@ -129,10 +132,10 @@ The positivity survives at every $N_c$, and the coefficient's value is what chan
 
 ## Checks
 
-1. **The singlet coefficient.** $-C_F\alpha_s=-\tfrac43\times0.2672=-0.3563$.
-2. **The octet coefficient.** $(\tfrac32-\tfrac43)\alpha_s=\tfrac16\times0.2672=0.04453$.
-3. **The ratio.** $0.3563/0.04453=8.00$, which is $\tfrac43/\tfrac16=8$.
-4. **The channel gap.** $\tfrac32\times0.2672=0.4008$, the octet-minus-singlet coefficient at $1\ \mathrm{GeV}^{-1}$.
+1. **The singlet coefficient.** $-C_F\alpha_s/(2\pi)=-\tfrac43\times0.2672/(2\pi)=-0.0567$.
+2. **The octet coefficient.** $(\tfrac32-\tfrac43)\alpha_s/(2\pi)=\tfrac16\times0.2672/(2\pi)=0.00709$.
+3. **The ratio.** $0.0567/0.00709=8.00$, which is $\tfrac43/\tfrac16=8$.
+4. **The channel gap.** $\tfrac32\times0.2672/(2\pi)=0.0638$, the octet-minus-singlet coefficient.
 5. **The $N_c=2$ value.** $1-\tfrac34=\tfrac14$, so the octet coefficient is $\tfrac14\alpha_s$: positive, as at
    $N_c=3$.
 6. **The Casimir identity.** $\tfrac12C_A-C_F=\tfrac32-\tfrac43=\tfrac16$, and $\tfrac16+\tfrac43=\tfrac32$.
@@ -157,10 +160,10 @@ version of confinement, arriving as an algebraic statement.
 |---|---|
 | $C_F$ | $\tfrac43$, the triplet Casimir |
 | $C_A$ | $3$, the adjoint Casimir |
-| $V_{\text{singlet}}$ | $-C_F\alpha_s/r$ |
-| $V_{\text{octet}}$ | $(\tfrac12C_A-C_F)\alpha_s/r$ |
-| $\alpha_s$ | $0.2672$ at $2$ GeV |
-| $r$ | the separation, in $\mathrm{GeV}^{-1}$ |
+| $V_{\text{singlet}}$ | $-C_F\alpha_s/(2\pi r)$ |
+| $V_{\text{octet}}$ | $(\tfrac12C_A-C_F)\alpha_s/(2\pi r)$ |
+| $\alpha_s$ | $0.2672$ at $6.535\times10^{-20}$ |
+| $r$ | the separation, in Planck lengths |
 
 ## Further Reading
 

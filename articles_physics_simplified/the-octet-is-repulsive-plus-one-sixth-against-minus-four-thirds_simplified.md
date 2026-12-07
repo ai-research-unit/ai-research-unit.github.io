@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 2, coordinate $v/c\to0$, has a static field equation with two colour channels. The singlet's coefficient is $-C_F=-\tfrac43$; the octet's is $\tfrac12C_A-C_F=+\tfrac16$. The sign is fixed by the projector and the inequality $\tfrac12C_A>C_F$, so the octet's repulsion is a theorem of the algebra, and a repulsive $1/r$ potential has no levels: the corner's spectroscopy is singlet-only.
+**Claim.** Corner 2, coordinate $v\to0$, has a static field equation with two colour channels. The singlet's coefficient is $-C_F=-\tfrac43$; the octet's is $\tfrac12C_A-C_F=+\tfrac16$. The sign is fixed by the projector and the inequality $\tfrac12C_A>C_F$, so the octet's repulsion is a theorem of the algebra, and a repulsive $1/r$ potential has no levels: the corner's spectroscopy is singlet-only.
 
 $$
 \boxed{\;V_{\text{singlet}}=-\frac{4\alpha_s}{3r},\qquad V_{\text{octet}}=+\frac{\alpha_s}{6r}
@@ -16,9 +16,9 @@ $$
 | item | answer |
 |---|---|
 | corner | 2, the non-relativistic limit |
-| coordinate | $v/c\to0$ |
+| coordinate | $v\to0$ |
 | term exploited | the same gluon exchange with the octet projector |
-| number printed | $-0.356/r$ against $+0.0445/r$, ratio $8$, gap $\tfrac32\alpha_s$ |
+| number printed | $-0.0567/r$ against $+0.00709/r$, ratio $8$, gap $\tfrac32\alpha_s/(2\pi)$ |
 | refused | an octet bound state, a coloured asymptotic state |
 
 ## The Load-Bearing Ideas
@@ -30,7 +30,9 @@ The static Gauss law's solution is the Coulomb field, and the energy in each col
 $\tfrac12C_A=\tfrac32$ exceeds $C_F=\tfrac43$, so the difference is $+\tfrac16$. The inequality holds for $\mathfrak{su}(N)$ with $N\ge2$, so the positivity is algebraic.
 
 ### 3. The numbers
-At $\alpha_s=0.2672$: $-0.3563/r$ and $+0.04453/r$. The magnitudes stand in the ratio $8$, and the channel gap is $\tfrac32\alpha_s=0.4008$.
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+At $\alpha_s=0.2672$: $-0.0567/r$ and $+0.00709/r$. The magnitudes stand in the ratio $8$, and the channel gap is $\tfrac32\alpha_s/(2\pi)=0.0638$.
 
 ### 4. No octet levels
 A repulsive $1/r$ potential has a continuous spectrum starting at zero. So the corner predicts no discrete octet states, and every level it predicts is colourless.
@@ -51,13 +53,13 @@ The absence of coloured asymptotic states is confinement, which is not in this c
 
 1. The static field equation has two colour channels with coefficients $-C_F$ and $\tfrac12C_A-C_F$.
 2. The octet's coefficient is $+\tfrac16$ because $\tfrac12C_A$ exceeds $C_F$.
-3. At $2$ GeV the two are $-0.356/r$ and $+0.0445/r$, and the channel gap is $\tfrac32\alpha_s$.
+3. At $6.535\times10^{-20}$ the two are $-0.0567/r$ and $+0.00709/r$, and the channel gap is $\tfrac32\alpha_s/(2\pi)$.
 4. A repulsive potential has no levels, so the corner's spectroscopy is singlet-only.
 5. The corner refuses an octet bound state, and its singlet-only spectrum is the algebraic shadow of confinement.
 
 ## One-Sentence Version
 
-The octet channel's potential is $+\tfrac16\alpha_s/r$ against the singlet's $-\tfrac43\alpha_s/r$ because $\tfrac12C_A$ exceeds $C_F$, so the corner binds nothing coloured and its spectroscopy is singlet-only.
+The octet channel's potential is $+\tfrac16\alpha_s/(2\pi r)$ against the singlet's $-\tfrac43\alpha_s/(2\pi r)$ because $\tfrac12C_A$ exceeds $C_F$, so the corner binds nothing coloured and its spectroscopy is singlet-only.
 
 ## What This Simplification Omits
 
