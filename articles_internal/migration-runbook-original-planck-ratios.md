@@ -1584,6 +1584,17 @@ not to attempt:
 
 **The pair was written in this session**, both sides in one hand: the four-velocity $\gamma(ie_t+\vec v)$, the normalization $-1$, the momentum $iE\,e_t$ with $E=\gamma m$, the mass shell $-m^2$, the rapidity $\tanh\theta_{\mathrm{rpd}}=V$, and the shear $-\vec V r'_t$; the contraction sentence now reads as the corner in which every velocity is small, and the notation line that declared $c$ the medium's speed is the units statement alone. Sweep on the pair: 0 hard hits, 0 shapes, KaTeX clean. The surviving letter is one declaration, $c=1$, which is the unit and not a use.
 
+**The null four-momentum was written on both sides, and its six-row table is the check.** The heading was *the cone
+derives $c$*, which is the sharpest case of a page whose claim *is* the letter: the cone derives that the propagation
+speed is $1$ and that it is the same in every frame, from the multiplicativity of the norm. So $E=c|\vec p|$ became
+$E=|\vec p|$, $i(E/c)e_t$ became $iE\,e_t$, $-m^2c^2$ became $-m^2$, $\omega=c|2\pi\vec\nu|$ became
+$\omega=|2\pi\vec\nu|$, $v=|\vec p|c^2/E$ became $|\vec p|/E$, $2iE/c$ became $2iE$, and $(2iEs/c)$ became
+$(2iEs)$; one $c=1$ declaration was deleted from the notation table. **The six-row progression did not move**: at
+$m/|\vec p|=1,0.5,0.1$ the values $1.414214$, $0.894427$, $0.995037$ are $\sqrt{m^2+p^2}/p$ and $p/E$ in either
+spelling, so a table that survives the rewrite unchanged is the independent evidence that the rewrite was
+dimensionless and not merely glyph-free. Sweep on the pair: 0 hard hits, 0 shapes, KaTeX clean; the inbound link in
+`the-celestial-sphere-of-the-null-cone` repeats the new heading.
+
 **The second group is the three subject pairs**, and the $c$ pass changed nothing about their standing: they are queue 5
 and they are decisions (§*Three pairs*). `the-null-four-momentum` belongs with them in kind even though it is not in
 their list, and that is the honest reading — a page whose question is *what fixes the speed* is the same page as one
@@ -2086,7 +2097,7 @@ repairing unit tokens the pages also carried.
 | queue | files | what is left | the move |
 |---|---|---|---|
 | **1. internal, unit shapes** | 31 | token 398 (17 files), bare 196 (16), mixed 96 (18), word 69 (11), header 15 (9), angle 29 (5), ħ 160 (17), action 198 (12) | the value conversion with the table, page by page; mechanical, no decision |
-| **2. the constant $c$** | 400 written, 140 holding | 800 $c^{2}$ — of which **536 medium, 28 ghost, 21 subject, 215 open** — and 76 $c\,t'$, 666 $/c$ | **two groups only**: the pages of §*The General-$c$ Group* and the subject pairs; the medium and the names are closed |
+| **2. the constant $c$** | 402 written, 141 holding | census (§D5): **62 open files hold 1 219 sites**, 447 hold 1–9, **295 hold none**; medium 135 files / 547 $c^{2}$ stay | the 62 in descending order, the pair at `the-three-wavenumbers` first because it is also a units page; **blocked past §D6** |
 | **3. $k_B$** | 71 | 656 sites | $T$ becomes an energy; per page, with the temperature's own definition |
 | **4. the action constant** | 3 + 17 | ħ 126 + 60 + 160, action 80 + 28 + 198 | the internal 17 are queue 1; the six physics files are queue 5 |
 | **5. the six subject files** | 6 | three pairs, 221 + 55 token hits and 126 + 60 ħ | decisions, not edits (§*Three pairs*) |
@@ -2094,11 +2105,13 @@ repairing unit tokens the pages also carried.
 
 **The honest reading of the sweep's 37.** Thirty-one are internal pages with unit shapes still in place — queue 1, and
 the only queue that is mechanical. Six are the subject pairs, which no amount of editing decides. **The $c$ sites are
-now counted and classified** (§*What the eight found*): 8 360 units of weight were written on 398 pages, and what is
-left of the letter is 536 medium sites that are already ratios, 28 ghost sites, 21 subject sites, and 242 in 69 files
-that divide into the general-$c$ group, the field amplitude of the "above $m c$" family, and the coefficient $c$ of a
-matrix. **A corpus count of "clean pairs" still does not carry the $c$ queue**, but the queue is now two named groups
-and no longer a number.
+now counted and classified twice** — by the eight agents (§*What the eight found*) and by a census that reads the
+role of the letter rather than its shape (§D5) — and the two readings do not agree, which is the finding. The agents'
+split (536 medium, 28 ghost, 21 subject, 242 open) counted $c^{2}$ shapes; the census counts letters and finds
+**2 905 of the 5 356 in open pages are names**: the cosines $c_a,c_b$, the coefficients $c_F,c_d,c_s$, the colour
+number $N_c$, the structure constant $c_{{\imath}{\jmath}}$. **A corpus count of "clean pairs" still does not carry
+the $c$ queue**, but the queue is now 62 files rather than a glyph total, and 295 of the open pages need a sentence
+and no arithmetic.
 
 **Counted, not estimated — the pre-merge census, kept as it was measured.** `articles_internal/migration_sweep.py --all`, 2026-12-06, after
 the one hundred committed pairs — one of them, `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down`, units
@@ -2464,6 +2477,81 @@ never a sufficient test, and the corpus has a queue that no class A–D line cou
 with $c$ and $h$ read in context rather than matched. No new class is needed; the work belongs to the pair or file
 already being migrated, and a pair is not done until the read is done. The count above is the size of the read, not a
 new queue.
+
+### D5. The letter $c$, counted — one glyph, five jobs, and a queue of 62 files
+
+Section D4 gave the five constants as an upper bound and said so. This session turned the bound into a census for
+the one letter that matters most, because eight dispatched agents had failed on it for a reason that was not
+laziness: **the queue was a glyph count, and the glyph is mostly a name.** The instrument is
+`articles_internal/migration_c_scan.py`; it reads the math spans of the 2 225 files and sorts every $c$ by the job
+the page gives it, printing the evidence line that justifies the role.
+
+| role | files | letters | of which names | work | $c^{2}$ | $/c$ | what the role means |
+|---|---|---|---|---|---|---|---|
+| **open** | 804 | 5 356 | 2 905 | **2 451** | 167 | 94 | no declaration on the page: read it |
+| medium | 135 | 3 867 | 171 | 0 | 547 | 537 | the page declares $c=1/\sqrt{\epsilon\mu}$, $c_0=1$: the letter is the ratio, and it stays |
+| ghost | 58 | 834 | 461 | 0 | 19 | 18 | Faddeev–Popov, $\bar c$; not a speed |
+| field | 45 | 241 | 67 | 0 | 48 | 3 | the "$\,$above $mc$" family, $c$ a potential amplitude |
+| name | 8 | 115 | 16 | 99 | 6 | 0 | $c=\cos(\theta/2)$: the page is a rotation |
+
+Two columns deserve reading twice. **The medium row is the whole of the "827 $c^{2}$ in 141 files"** that earlier
+sessions carried as the queue: 547 of them, in pages that define $c$ as $1/\sqrt{\epsilon\mu}$ with $c_0=1$ and
+therefore already print a dimensionless ratio. And **names outnumber the letter itself in the open row**: 2 905 of
+5 356.
+
+The work concentrates. Of the 804 open files, **62 hold ten or more working $c$'s and 1 219 of the 2 451 sites**;
+447 hold between one and nine; **295 hold none once the names are removed**. A session that opens the 62 in
+descending order is opening the queue; the 447 are a read each, and most are one sentence.
+
+**Four traps, each found by opening a page, each of a kind no count can see.**
+
+1. **The 240-site file that was right to be left.** `exercise-plane-wave-propagation-in-a-medium` carries 204
+   letters and the census calls every one legitimate: its first display is $c=1/\sqrt{\epsilon\mu}$, $Z=\sqrt{\mu/\epsilon}$,
+   $c_0=1$, $n(\omega)=1/c(\omega)$. Under the migration $c$ is the ratio $c/c_0$ and the page is *already migrated*;
+   deleting the letter would delete the medium. An earlier brief ranked this file "top priority", and the agent that
+   left it alone was correct. The rule the census encodes: **a page that defines its own speed keeps the letter** —
+   the same holds for the solid in `the-elastic-displacement-field…two-speeds` ($c_t$, $c_l$) and for a plasma.
+2. **$c$ as the cosine.** `spin-velocity-locking-on-the-degenerate-sector` writes $c_b=\cosh\frac{\theta}{2}$,
+   $c_a=\cos\frac{\theta}{2}$, $s_b$, $s_a$, and then multiplies them: $\kappa\,c_bc_a$. Thirty-seven of its
+   forty-one letters are that name; a sweep would have deleted the rotation. `structure-SU2-worked-cases` writes
+   $c=\cos\tfrac{\theta}{2}$ and the same $s$; forty-eight sites, all names. The detector is the definition line
+   $c=\cos$, and it is a role, not a shape.
+3. **$c$ as a subscript of a letter.** $N_c$, the number of colours, is 58 sites in `structure-sym-n1` and 55 in
+   `the-many-colour-limit…`; $c_{{\imath}{\jmath}}$ is the structure constant of $\mathrm{SU}(2)$. Both are invisible
+   to "a standalone $c$" and both were counted as work until the subscript rule went in.
+4. **$c$ as a Wilson coefficient.** `four-coefficients-at-the-electron-mass-c-f-c-d-c-s…` spends 70 letters on
+   $c_F$, $c_d$, $c_s$ and 4 on anything else.
+
+**And one file that is two queues at once.** `the-three-wavenumbers-of-a-particle` is the largest open file at 141
+sites, and it cannot be closed by a $c$ sweep: its own text converts with $h\,c=1.239\,842\times10^{3}\ \mathrm{eV\,nm}$
+and $c\tau=7.80\ \mathrm{cm}$. Converting $\nu_m=m\,c/h$ to $\nu_m=m/h$ while leaving those numbers would leave the
+page asserting an SI value for a constant it has just removed. It is a $c$ page **and** a unit-shape page, and the
+pair is done when both passes are done in one hand.
+
+**The order this leaves.** `the-three-wavenumbers` pair (both passes), `the-complete-action-of-a-model…` pair (61 +
+30, the $h$ subject page), `the-electro-gravimagnetic-field-and-the-magnetic-charge-mass-hypothesis` (43),
+`the-action-from-the-density-on-a-frame…` (34), `the-renormalization-group-in-biquaternionic-form` (27),
+`covariant-qubit-channels` (27). The 295 zero-work files need one sentence each and no arithmetic.
+
+### D6. One internal page prescribes the opposite, and it is a blocker
+
+`articles_internal/vacuum-value-normalization-energy-mass-wave-number-and-length.md` — 65 open sites, the second
+largest — is not a page with a stale $c$. It is **a competing convention**, written out as six rules, and its rule 6
+reads *"No constant is set to one. $c$ and $h$ are carried with their units at every step"*. The same page refuses
+the electronvolt for both an energy and a mass, quotes energies in joules, times in seconds and masses in kilograms,
+and argues that "a hidden $c=1$ has nowhere to hide" is the *virtue* of its scheme.
+
+That is the migration's target inverted. Every one of the 65 sites is load-bearing for the page's own thesis, so
+there is no edit that converts the page without deleting its argument; and any agent that reads the corpus for its
+conventions can find this page and conclude that $c=1$ is the error. **No $c$, $h$, $G$, $k_B$ or $\epsilon_0$ queue
+should run past this file until it is resolved.** The two honest resolutions:
+
+- **mark it superseded** — a header sentence that the Original Planck Units are the corpus convention and that this
+  page is the record of the scheme they replaced, with the SI table kept as history; or
+- **archive it** — `articles_internal/archives/`, unchanged, with the runbook's §*What Is Left Alone* naming it.
+
+What must not happen is the third option, which is what an automated pass would do: convert its displays to $c=1$
+and leave the six rules standing, so that the page contradicts itself in every paragraph.
 
 ### E. The constant is the claim — no exemption, the constant is $1$
 

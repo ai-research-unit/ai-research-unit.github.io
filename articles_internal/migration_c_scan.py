@@ -1,0 +1,197 @@
+#!/usr/bin/env python3
+"""Census of the letter c inside math spans.
+
+    python3 articles_internal/migration_c_scan.py FILE [FILE ...]
+    python3 articles_internal/migration_c_scan.py --all [--json OUT] [--role R]
+
+Exit 0 always: this is a census, not a gate.  `migration_sweep.py` cannot see
+this class at all, and the letter c is the one symbol the corpus spells five
+different ways.  A hit here is a question about which letter is meant, and the
+question is answered by the page's own conventions, not by a substitution.
+
+Roles, decided from the page, not from the character:
+
+  medium  the page declares a speed of its own: c = 1/sqrt(eps mu) with
+          c_0 = 1, "the speed of light in the medium", a solid's c_t and c_l,
+          a plasma's.  The letter is a ratio already: keep, the page is
+          migrated.  A _simplified mirror inherits its twin's declaration.
+  ghost   Faddeev-Popov: c is an anticommuting field.  Keep or rename; never
+          delete.
+  field   the "above m c" family: c is the amplitude of a potential, V(c).
+  name    the page defines c as a cosine, c = cos(theta/2): every bare c is
+          that name.  The cosines c_a, c_b, the coefficients c_F, c_d, c_s,
+          the colour number N_c and the structure constant c_{{ij}} are
+          counted as names inside any role, in the `named` column.
+  open    nothing on the page says what c is, so c is the speed of light and
+          c = 1.  This is the queue, and a hit is still a question: 2 905 of
+          the 5 356 letters in these pages turn out to be names.
+
+Shapes inside the open role, which is the work:
+
+  c2      c^2, with or without braces: a mass shell, an energy squared
+  ct      c t', t' = c t: the time coordinate carrying the speed
+  quo     /c and \frac{.}{c}: a momentum or an energy over the speed
+  mc      m c and m c^2: the threshold energy written as mass times speed
+  bare    c alone, in a product or in prose
+  named   c as a name, by subscript; not work, and subtracted from `work`
+
+The report prints `letter`, `named` and `work` per role: the corpus count of
+"c sites" was never a count of the work, and the difference is the point.
+
+What it cannot do.  A macro remnant can still print a bare c, so the census
+prints a question, never a verdict.  And it cannot know that a page has
+defined a speed without announcing it: role `open` is a page to read, not a
+page to edit.
+"""
+import json
+import re
+import sys
+
+from migration_sweep import scope
+
+MATH = re.compile(r"\$\$(.+?)\$\$|\$([^$]+)\$", re.S)
+
+# A declaration of the medium's speed, in the forms the corpus writes it.  The
+# vacuum anchor is c_0 = 1 and c = c_0 in vacuum; a page that says so has its c
+# as the ratio c/c_0 and needs no edit.
+MEDIUM = re.compile(
+    r"1\s*/\s*\\sqrt\{\s*\\epsilon\s*\\mu\s*\}"
+    r"|speed of light in the medium"
+    r"|in the medium"
+    r"|c\s*=\s*c_0"
+)
+GHOST = re.compile(r"Faddeev|ghost|Grassmann|BRST|antighost")
+# A page that defines c as the cosine of a half angle, c = cos(theta/2), spends
+# every bare c as that name: the page reads as a rotation, not a speed.
+COSINE = re.compile(r"(?<![A-Za-z\\])c\s*=\s*\\cos")
+# The "above m c" family spends c as a scalar amplitude of a potential, and the
+# threshold itself as m c: both are one symbol doing two jobs in one family.
+FIELD_FILE = re.compile(r"above-m-c|above-\$m-?c\$")
+
+SHAPES = (
+    ("c2", re.compile(r"(?<![A-Za-z\\^])c\s*\^\s*2")),
+    ("ct", re.compile(r"(?<![A-Za-z\\^])c\s*\\?,?\s*t'|t'\s*=\s*c(?![A-Za-z_])")),
+    ("quo", re.compile(r"/\s*c(?![A-Za-z_])|\{\s*c\s*\}(?=\s*\})")),
+    ("mc", re.compile(r"(?<![A-Za-z])m\s*c(?![A-Za-z_])")),
+    ("bare", re.compile(r"(?<![A-Za-z\\^_])c(?![A-Za-z_0-9^])")),
+)
+# Macros whose c is not the letter, and the label slots that carry one: \psi^{c}
+# is a charge conjugation, \psi_{\Phi} a sector subscript.  A superscript or
+# subscript is stripped when it holds a letter; a purely numeric one is kept, so
+# that c^{2} is still a square.
+NOISE = re.compile(
+    r"\\mathrm\{[^}]*\}|\\text\{[^}]*\}|\\operatorname\{[^}]*\}|\\[A-Za-z]+"
+    r"|[\^_]\{(?![0-9]+\s*\})(?:[^{}]|\{[^{}]*\})*\}"
+)
+NUMBER = re.compile(r"\{(\d+)\}")
+# A c that is a name, not a speed: a letter or brace-group subscript (c_b, c_F,
+# c_{{\imath}{\jmath}}) or a letter carrying c as its subscript (N_c, \psi_c).
+# c_0 is not a name: it is the vacuum anchor and reads 1.
+NAME = re.compile(r"(?<![A-Za-z\\])c_\s*(?:\{(?:[^{}]|\{[^{}]*\})*\}|[A-Za-z](?![A-Za-z]))")
+SUB_C = re.compile(r"[A-Za-z\\]_\s*\{?\s*c(?![A-Za-z])")
+
+
+def spans(text):
+    for m in MATH.finditer(text):
+        yield m.group(1) or m.group(2)
+
+
+def body_of(text):
+    text = re.sub(r"```.*?```", " ", text, flags=re.S)
+    raw = " ".join(spans(text))
+    return NUMBER.sub(r"\1", NOISE.sub(" ", SUB_C.sub(" ", NAME.sub(" ", raw))))
+
+
+def named_of(text):
+    raw = " ".join(spans(re.sub(r"```.*?```", " ", text, flags=re.S)))
+    return len(NAME.findall(raw)) + len(SUB_C.findall(raw))
+
+
+def twin_text(path):
+    """A simplified mirror inherits the declarations of the page it simplifies."""
+    p = str(path)
+    if not p.endswith("_simplified.md"):
+        return ""
+    twin = p.replace("articles_physics_simplified", "articles_physics").replace("_simplified.md", ".md")
+    try:
+        return open(twin, encoding="utf-8").read()
+    except OSError:
+        return ""
+
+
+def scan(path):
+    text = open(path, encoding="utf-8").read()
+    body = body_of(text)
+    counts = {k: len(p.findall(body)) for k, p in SHAPES}
+    counts["named"] = named_of(text)
+    total = sum(counts.values())
+    if not total:
+        return None
+    if FIELD_FILE.search(str(path)):
+        role = "field"
+    elif MEDIUM.search(text) or MEDIUM.search(twin_text(path)):
+        role = "medium"
+    elif GHOST.search(text) and re.search(r"\\bar\s*\{?\s*c", text):
+        role = "ghost"
+    elif COSINE.search(text):
+        role = "name"
+    else:
+        role = "open"
+    ev = ""
+    if role == "medium":
+        hit = MEDIUM.search(text) or MEDIUM.search(twin_text(path))
+        ev = hit.group(0)[:48]
+    elif role == "ghost":
+        ev = GHOST.search(text).group(0)
+    elif role == "name":
+        ev = COSINE.search(text).group(0)[:48]
+    return {"path": str(path), "role": role, "counts": counts, "total": total, "evidence": ev}
+
+
+def main(argv):
+    as_json = None
+    role = None
+    argv = list(argv)
+    for flag in ("--json", "--role"):
+        if flag in argv:
+            i = argv.index(flag)
+            val = argv[i + 1] if i + 1 < len(argv) else None
+            if flag == "--json":
+                as_json = val
+            else:
+                role = val
+            del argv[i:i + 2]
+    files = [a for a in argv if not a.startswith("--")]
+    if "--all" in argv:
+        files = [str(p) for p in scope()]
+    if not files:
+        print(__doc__)
+        return 2
+    rows = [r for r in (scan(f) for f in files) if r]
+    rows.sort(key=lambda r: -r["total"])
+    if role:
+        rows = [r for r in rows if r["role"] == role]
+    for r in rows:
+        c = r["counts"]
+        print(f"{r['total']:5d}  {r['role']:6s}  c2={c['c2']:4d} ct={c['ct']:3d} "
+              f"quo={c['quo']:4d} mc={c['mc']:3d} named={c['named']:3d} "
+              f"bare={c['bare']:4d}  {r['path']}"
+              + (f"   [{r['evidence']}]" if r["evidence"] else ""))
+    print()
+    for want in ("open", "medium", "ghost", "field", "name"):
+        sel = [r for r in rows if r["role"] == want]
+        if not sel:
+            continue
+        named = sum(r["counts"]["named"] for r in sel)
+        tot = sum(r["total"] for r in sel)
+        print(f"{want:6s} files {len(sel):4d}  letter {tot:5d}  named {named:4d}  "
+              f"work {tot - named:5d}  c2 {sum(r['counts']['c2'] for r in sel):4d}  "
+              f"quo {sum(r['counts']['quo'] for r in sel):4d}")
+    if as_json:
+        json.dump(rows, open(as_json, "w"), indent=1)
+        print(f"written {as_json}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
