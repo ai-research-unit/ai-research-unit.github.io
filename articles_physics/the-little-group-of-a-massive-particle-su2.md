@@ -18,10 +18,10 @@ The article assumes *Wigner's Classification: Two Casimirs, Three Orbits* for th
 In the rest frame the four-momentum is
 
 $$
-\tilde P_{\mathrm{rest}}=mc\,e_t ,
+\tilde P_{\mathrm{rest}}=m\,e_t ,
 $$
 
-a real element of the Hermitian slice with zero vector part. Its interval is $q_t^{2}-\lvert\vec q\rvert^{2}=m^{2}c^{2}$, and the corresponding material element $imc\,e_t$ has quaternionic norm $\langle\tilde P\rangle_{\natural}=-m^{2}c^{2}$; the sign is the slice convention of *$P$, $T$ and the Representation Labels*, and nothing here depends on it.
+a real element of the Hermitian slice with zero vector part. Its interval is $q_t^{2}-\lvert\vec q\rvert^{2}=m^{2}$, and the corresponding material element $im\,e_t$ has quaternionic norm $\langle\tilde P\rangle_{\natural}=-m^{2}$; the sign is the slice convention of *$P$, $T$ and the Representation Labels*, and nothing here depends on it.
 
 ### The Stabiliser
 
@@ -63,7 +63,7 @@ and the label is the eigenvalue of the Casimir $\vec J^{2}=j(j+1)$, the spin gen
 
 ### The Consistency With $C_2$
 
-The Pauli–Lubanski Casimir on the rest frame is $C_2=m^{2}c^{2}\vec S^{2}$, so the spin label derived from the little group and the label derived from the Casimir agree identically. That agreement is the reason the two readings of *$P$, $T$ and the Representation Labels* can be used interchangeably.
+The Pauli–Lubanski Casimir on the rest frame is $C_2=m^{2}\vec S^{2}$, so the spin label derived from the little group and the label derived from the Casimir agree identically. That agreement is the reason the two readings of *$P$, $T$ and the Representation Labels* can be used interchangeably.
 
 ### The Counting
 
@@ -217,7 +217,7 @@ A massive particle's little group is the stabiliser of its momentum, and in the 
 
 | symbol | meaning |
 |---|---|
-| $\tilde P_{\mathrm{rest}}=mc\,e_t$ | the rest momentum |
+| $\tilde P_{\mathrm{rest}}=m\,e_t$ | the rest momentum |
 | $G_{\tilde P}$ | the little group, here $SU(2)$ |
 | $L_{\tilde P}$ | the standard boost section |
 | $W(\Lambda,\tilde P)$ | the Wigner rotation |

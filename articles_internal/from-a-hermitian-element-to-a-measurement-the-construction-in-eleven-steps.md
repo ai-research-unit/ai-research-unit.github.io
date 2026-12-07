@@ -56,7 +56,7 @@ Everything below uses the corpus's own letters. **The table is the whole of the 
 | $5$ | the weight | state and observable | $h_t+\vec s_\Psi\cdot\vec h_\Psi$ | **theorem** |
 | $6$ | the variance | state and observable | $\lvert\vec h_\Psi\rvert^{2}(1-r^{2}\cos^{2}\theta)$ | **theorem** |
 | $7$ | the effect | the order interval $[0,e_t]$ | a POVM | **theorem** |
-| $8$ | the generator | a central unit and $\tilde H_\Psi$ | $G=-\tilde Z\tilde H_\Psi/c$, anti-Hermitian | **theorem** |
+| $8$ | the generator | a central unit and $\tilde H_\Psi$ | $G=-\tilde Z\tilde H_\Psi$, anti-Hermitian | **theorem** |
 | $9$ | the flow | $G$ | $\exp(Gr'_t)$, norm-preserving | **theorem** |
 | $10$ | the reading | $iA$ for $A\in\mathbb{B}_{\Phi}$ | a real number | **theorem** |
 | $11$ | the frequencies | the weight | an observed number | **import** |
@@ -238,12 +238,12 @@ $N=\tfrac14(1-1)=0$ to $10^{-17}$; eigenvalues $1$ and $0$; $\tilde{Ϛ}_\Psi^{2}
 **The corpus's own reading, and its numbers.** For a particle of mass $m$ and velocity $\vec v$,
 
 $$
-\vec s_\Psi=-\vec v,\qquad N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{mc^{2}}{E}\Bigr)^{2}=\tfrac14\gamma^{-2},\qquad S_{\mathrm{lin}}=\tfrac12\gamma^{-2}.
+\vec s_\Psi=-\vec v,\qquad N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{m}{E}\Bigr)^{2}=\tfrac14\gamma^{-2},\qquad S_{\mathrm{lin}}=\tfrac12\gamma^{-2}.
 $$
 
 **At $\beta=0.6$**: $\gamma=1.25$, $r=0.6$, $N=\tfrac14(0.8)^{2}=0.16$, $S_{\mathrm{lin}}=0.32$. The state is mixed, the ball's radius is the speed fraction, and the centre of the ball is the particle at rest with $S_{\mathrm{lin}}=\tfrac12$.
 
-**The positivity of the state and the causality of the momentum are one inequality.** $\lvert\vec s_\Psi\rvert\le1\iff\lvert\vec v\rvert\le c\iff E\ge\lvert\vec p\rvert c\iff$ the four-momentum is future timelike or null. **A spacelike momentum gives $\lvert\vec s\rvert>1$, which is not a state; a null momentum gives a pure state; the boundary of the ball is the speed of light.** The ball is the Klein model of hyperbolic three-space and a boost is a hyperbolic translation.
+**The positivity of the state and the causality of the momentum are one inequality.** $\lvert\vec s_\Psi\rvert\le1\iff\lvert\vec v\rvert\le1\iff E\ge\lvert\vec p\rvert\iff$ the four-momentum is future timelike or null. **A spacelike momentum gives $\lvert\vec s\rvert>1$, which is not a state; a null momentum gives a pure state; the boundary of the ball is the speed of light.** The ball is the Klein model of hyperbolic three-space and a boost is a hyperbolic translation.
 
 **This is the sharpest statement in the whole construction and it is worth pausing on.** The same cone that Step 3 identified with the positivity of an observable is, under the reading $\vec s_\Psi=-\vec v$, the causal cone of relativistic kinematics. The two readings are not analogous; they are the same inequality on the same coordinates.
 
@@ -375,10 +375,10 @@ $$
 **The equation and the generator.**
 
 $$
-\dot{\tilde\Xi}=G\tilde\Xi,\qquad G=-\frac{\tilde Z\tilde H_\Psi}{c},\qquad \tilde Z^{2}=-e_t,\qquad \tilde Z=\pm i ,
+\dot{\tilde\Xi}=G\tilde\Xi,\qquad G=-\tilde Z\tilde H_\Psi,\qquad \tilde Z^{2}=-e_t,\qquad \tilde Z=\pm i ,
 $$
 
-so that $G=\mp i\tilde H_\Psi/c$ and $\tilde\Xi(r'_t)=\exp(Gr'_t)\tilde\Xi(0)$. **Either root gives an anti-Hermitian $G$** — $G^{*}=+\tilde Z\tilde H_\Psi/c=-G$, because $\tilde Z^{*}=-\tilde Z$ — so the pair $\pm i$ is the pair of time arrows and not a degeneracy of the construction; the sign is fixed by which direction of $r'_t$ the evolution runs.
+so that $G=\mp i\tilde H_\Psi$ and $\tilde\Xi(r'_t)=\exp(Gr'_t)\tilde\Xi(0)$. **Either root gives an anti-Hermitian $G$** — $G^{*}=+\tilde Z\tilde H_\Psi=-G$, because $\tilde Z^{*}=-\tilde Z$ — so the pair $\pm i$ is the pair of time arrows and not a degeneracy of the construction; the sign is fixed by which direction of $r'_t$ the evolution runs.
 
 **Norm preservation is one line.**
 
@@ -390,7 +390,7 @@ which vanishes identically when $G^{*}+G=0$. **The generator is anti-Hermitian, 
 
 ### The theorem that forces $i$ into the centre
 
-**Statement.** The norm $2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ is preserved for **every** Hermitian $\tilde H_\Psi$ exactly when $G$ is anti-Hermitian, and with $G=-\tilde Z\tilde H_\Psi/c$ this is exactly
+**Statement.** The norm $2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ is preserved for **every** Hermitian $\tilde H_\Psi$ exactly when $G$ is anti-Hermitian, and with $G=-\tilde Z\tilde H_\Psi$ this is exactly
 
 $$
 \tilde H_\Psi\tilde Z=\tilde Z\tilde H_\Psi\qquad\text{for every }\tilde H_\Psi\in\mathbb{B}_{\Psi},
@@ -420,20 +420,20 @@ that is, $\tilde Z$ commutes with the whole sector, hence with the algebra the s
 **The corpus's display in [States, Observables and the Born Weight](../articles_physics/states-observables-and-the-born-weight.html) is**
 
 $$
-i\,c\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde Z\,\tilde H_\Psi\tilde\Xi,\qquad \tilde Z^{2}=-e_t,\qquad \text{solution }\exp(Gr'_t),\qquad G=-\frac{\tilde Z\tilde H_\Psi}{c}.
+i\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde Z\,\tilde H_\Psi\tilde\Xi,\qquad \tilde Z^{2}=-e_t,\qquad \text{solution }\exp(Gr'_t),\qquad G=-\tilde Z\tilde H_\Psi.
 $$
 
-**Solving the equation gives $G=-\frac{i\tilde Z\tilde H_\Psi}{c}$, which with $\tilde Z=i$ is $G=+\tilde H_\Psi/c$ — Hermitian, and therefore norm-*increasing*.** The displayed *solution* is the correct one: $G=-\tilde Z\tilde H_\Psi/c$ with $\tilde Z=i$ is $-i\tilde H_\Psi/c$, anti-Hermitian, and it conserves the norm to twelve digits in worked case 11. **So the two displays differ by a factor of $i$, and the physics selects the second**: the equation consistent with the printed solution is
+**Solving the equation gives $G=-i\tilde Z\tilde H_\Psi$, which with $\tilde Z=i$ is $G=+\tilde H_\Psi$ — Hermitian, and therefore norm-*increasing*.** The displayed *solution* is the correct one: $G=-\tilde Z\tilde H_\Psi$ with $\tilde Z=i$ is $-i\tilde H_\Psi$, anti-Hermitian, and it conserves the norm to twelve digits in worked case 11. **So the two displays differ by a factor of $i$, and the physics selects the second**: the equation consistent with the printed solution is
 
 $$
-i\,c\,\frac{\partial}{\partial r'_t}\tilde\Xi=-i\,\tilde Z\,\tilde H_\Psi\tilde\Xi,\qquad\text{equivalently}\qquad \frac{\partial}{\partial r'_t}\tilde\Xi=-\frac{\tilde Z\tilde H_\Psi}{c}\tilde\Xi .
+i\,\frac{\partial}{\partial r'_t}\tilde\Xi=-i\,\tilde Z\,\tilde H_\Psi\tilde\Xi,\qquad\text{equivalently}\qquad \frac{\partial}{\partial r'_t}\tilde\Xi=-\tilde Z\tilde H_\Psi\tilde\Xi .
 $$
 
 **This is a typographical defect in the parent article and it does not affect any conclusion there**, because every later statement uses $G$'s anti-Hermiticity rather than the equation's exact form; but a reader who tries to verify the equation as printed will find the sign wrong, and that reader is the reason this remark exists.
 
 ## Step 9 — The Two Sectors Meet Exactly Once: The Reading
 
-**Every observable is $i$ times a material element.** Since $i\,\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$, every $\tilde H_\Psi$ is uniquely $\tilde H_\Psi=iA$ with $A\in\mathbb{B}_{\Phi}$, namely $A=-i\tilde H_\Psi$ — which is the same element as Step 8's generator, $G=A/c$. **The observable's generator and the anti-Hermitian element behind it are one object.**
+**Every observable is $i$ times a material element.** Since $i\,\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$, every $\tilde H_\Psi$ is uniquely $\tilde H_\Psi=iA$ with $A\in\mathbb{B}_{\Phi}$, namely $A=-i\tilde H_\Psi$ — which is the same element as Step 8's generator, $G=A$. **The observable's generator and the anti-Hermitian element behind it are one object.**
 
 **The weight against the material element.**
 
@@ -443,7 +443,7 @@ $$
 
 **and the numerator is purely imaginary, so the factor $i$ makes the weight real.** The reason is the sectors: $\tilde{Ϛ}$ is Hermitian, $A$ is anti-Hermitian, so $\tilde{Ϛ}A$ is anti-Hermitian, so its scalar part is purely imaginary. **The $i$ of the map is exactly the $i$ that converts an imaginary scalar part into a real reading.**
 
-**This is where the two sectors interact, and it is the only place.** An observable is an element of one sector; its material mirror is an element of the other; the weight pairs a state of one sector with an element of the other and the central $i$ is the conversion. **Energy is the scalar part of a material element** — the four-momentum's $E/c$ — and reading it requires an informational element to pair it with.
+**This is where the two sectors interact, and it is the only place.** An observable is an element of one sector; its material mirror is an element of the other; the weight pairs a state of one sector with an element of the other and the central $i$ is the conversion. **Energy is the scalar part of a material element** — the four-momentum's $E$ — and reading it requires an informational element to pair it with.
 
 ### Worked case 13 — the reading, with the imaginary numerator
 
@@ -573,7 +573,7 @@ $$
 
 **6. "The probabilities are the squared overlap, so something is still postulated."** What is derived is reality, positivity, normalisation and the half-angle form. What is postulated is that these numbers are observed frequencies. **The corpus states both halves of that sentence in the same paragraph**, and a reader who takes only the second half will think the framework claims more than it does.
 
-**7. "Positivity of a state and causality of a momentum are two conditions."** One inequality, two readings: $\lvert\vec s_\Psi\rvert\le1$ is $\lvert\vec v\rvert\le c$ under $\vec s_\Psi=-\vec v$.
+**7. "Positivity of a state and causality of a momentum are two conditions."** One inequality, two readings: $\lvert\vec s_\Psi\rvert\le1$ is $\lvert\vec v\rvert\le1$ under $\vec s_\Psi=-\vec v$.
 
 **8. "The generator is anti-Hermitian by assumption."** It is anti-Hermitian because the unit is central, and the unit is central because a non-central root fails to commute with the sector. **Worked case 12 measures the failure: $0.8$.**
 
@@ -598,7 +598,7 @@ $$
 | $r=\lvert\vec s_\Psi\rvert$ | the radius; purity $\tfrac12(1+r^{2})$, impurity $\tfrac14(1-r^{2})$ |
 | $\langle\tilde H_\Psi\rangle=h_t+\vec s_\Psi\cdot\vec h_\Psi$ | the Born weight, the unique pairing compatible with the product |
 | $\tilde{\mathcal E}_\Psi\in[0,e_t]$ | an effect; a resolution of the unit is a POVM |
-| $G=-i\tilde H_\Psi/c$ | the anti-Hermitian generator; norm-preserving |
+| $G=-i\tilde H_\Psi$ | the anti-Hermitian generator; norm-preserving |
 | $\tilde Z=\pm i$ | the forced central root of $-e_t$ |
 | $\tilde H_\Psi=iA$, $A\in\mathbb{B}_{\Phi}$ | the reading: an observable is $i$ times a material element |
 

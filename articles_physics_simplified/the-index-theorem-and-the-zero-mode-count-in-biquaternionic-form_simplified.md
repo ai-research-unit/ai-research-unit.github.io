@@ -30,7 +30,7 @@ The principal symbol at a covector $\zeta$ is left multiplication by $\sum_{\ima
 
 Two gradings must be kept apart. The frame's chirality is right multiplication by $-i\vec e_{z}$; its eigenvalues $\pm1$ label $\tilde\Xi_{L}$ (the minus value) and $\tilde\Xi_{R}$ (the plus), the split being unique, and since right multiplication commutes with every left multiplication the gradient commutes with it and preserves each value — the frame's chirality is even on the operator and does not grade it. The grading the index uses is not the algebra's: it is $G_{M}$, belonging to the spinor factor of the twisted operator, anticommuting with the manifold Dirac operator while the algebra commutes with it. The two sides carry $\tilde D_{R,+}$ and $\tilde D_{R,-}$ with $n_{+}=\dim\ker\tilde D_{R,+}$, $n_{-}=\dim\ker\tilde D_{R,-}$; the two are adjoints in the Hermitian form (the conjugate of the gradient being $(\tilde\nabla_{\Phi})^{\natural}$, the integration-by-parts sign moving no kernel), and nothing forces the dimensions to agree — that asymmetry is what the index measures.
 
-The massive equation is the chiral pair $\tilde\nabla_{\Phi}\tilde\Xi_{R}=2\pi\nu_{m}\tilde\Xi_{L}$, $(\tilde\nabla_{\Phi})^{\natural}\tilde\Xi_{L}=2\pi\nu_{m}\tilde\Xi_{R}$, with $\nu_{m}=mc$ the mass wave number; there is no one-field first-order massive form because $\tilde\nabla_{\Phi}^{2}$ is not scalar. The mass does not move the index: the index of an elliptic first-order operator is fixed by its symbol, which the mass leaves untouched.
+The massive equation is the chiral pair $\tilde\nabla_{\Phi}\tilde\Xi_{R}=2\pi\nu_{m}\tilde\Xi_{L}$, $(\tilde\nabla_{\Phi})^{\natural}\tilde\Xi_{L}=2\pi\nu_{m}\tilde\Xi_{R}$, with $\nu_{m}=m$ the mass wave number; there is no one-field first-order massive form because $\tilde\nabla_{\Phi}^{2}$ is not scalar. The mass does not move the index: the index of an elliptic first-order operator is fixed by its symbol, which the mass leaves untouched.
 
 ### 2. The index is $2T(R)$ times the charge
 
@@ -81,11 +81,11 @@ $$
 
 a surface integral over the three-sphere at infinity. The coefficient $\tfrac23 i\kappa$ is exactly what makes the identity hold: the derivative of the cubic term contributes $3\cdot\tfrac23 i\kappa=2i\kappa$ times $\mathrm{Tr}(d\mathcal{A}\wedge\mathcal{A}\wedge\mathcal{A})$, the cross term of $\mathrm{Tr}(F\wedge F)$, and the quartic term vanishes because the trace is cyclic and the wedge graded antisymmetric — moving one of four factors past the other three multiplies by the sign of a four-cycle, which is $-1$. So the theorem's integral and the instanton's charge are the same integral computed twice: as the bulk index density, and as the Chern–Simons flux through the boundary. They agree in the defining representation and differ by $2T(R)$ otherwise.
 
-In the abelian case the density collapses to the framework's own invariant. With $\epsilon_{0123}=+1$ in the Lorentzian ordering and $\epsilon_{4123}=+1$ in the Euclidean one, and $F_{0k}=iE_{\imath}/c$, $F_{j\imath}=\epsilon_{j\imath l}B_{l}$ (Lorentzian) or $F_{4k}=E_{\imath}$ (Euclidean),
+In the abelian case the density collapses to the framework's own invariant. With $\epsilon_{0123}=+1$ in the Lorentzian ordering and $\epsilon_{4123}=+1$ in the Euclidean one, and $F_{0k}=iE_{\imath}$, $F_{j\imath}=\epsilon_{j\imath l}B_{l}$ (Lorentzian) or $F_{4k}=E_{\imath}$ (Euclidean),
 
 $$
 \frac14\sum_{\imath,\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath}F_{\rho\sigma}=
-\begin{cases}\dfrac{2i}{c}I_{2} & (\text{Lorentzian}),\\[1mm] 2I_{2} & (\text{Euclidean}),\end{cases}
+\begin{cases}2iI_{2} & (\text{Lorentzian}),\\[1mm] 2I_{2} & (\text{Euclidean}),\end{cases}
 \qquad I_{2}=\vec E\cdot\vec B,
 $$
 

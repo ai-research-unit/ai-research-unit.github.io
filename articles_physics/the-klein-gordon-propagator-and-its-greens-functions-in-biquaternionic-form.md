@@ -13,7 +13,7 @@ $$
 \Box_\Phi-4\pi^{2}\nu_m^{2}
 $$
 
-is a **central scalar** element of the algebra: the d'Alembertian $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is central because it is built from the gradient in a symmetric way, and the mass term is a multiple of $e_t$. Consequently every Green's function of the Klein–Gordon operator is a complex scalar times $e_t$, every propagator commutes with every element of $\mathbb{B}$, and the state module — the two-dimensional complex left ideal, of four real dimensions, on which the spinor fields live — is a spectator. The whole Green's-function structure of a spin-$0$ field is the scalar structure tensored with the identity on the module. What the algebra adds is the identification of the places where the kernel is singular: the **light cone** on which the massless kernel is supported is the zero-divisor cone of the material sector $\mathbb{B}_{\Phi}$, the set of four-vectors of vanishing biquaternion norm, and the **mass shell** is the locus of constant biquaternion norm $\langle\tilde P_{\Phi}\rangle_{\natural}=-4\pi^{2}\nu_m^{2}$, a hyperboloid in $\mathbb{B}_{\Phi}$. The analytic structure of the propagator is the geometry of the biquaternion norm, and that is the framework's own contribution rather than a transcription of standard results. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+is a **central scalar** element of the algebra: the d'Alembertian $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is central because it is built from the gradient in a symmetric way, and the mass term is a multiple of $e_t$. Consequently every Green's function of the Klein–Gordon operator is a complex scalar times $e_t$, every propagator commutes with every element of $\mathbb{B}$, and the state module — the two-dimensional complex left ideal, of four real dimensions, on which the spinor fields live — is a spectator. The whole Green's-function structure of a spin-$0$ field is the scalar structure tensored with the identity on the module. What the algebra adds is the identification of the places where the kernel is singular: the **light cone** on which the massless kernel is supported is the zero-divisor cone of the material sector $\mathbb{B}_{\Phi}$, the set of four-vectors of vanishing biquaternion norm, and the **mass shell** is the locus of constant biquaternion norm $\langle\tilde P_{\Phi}\rangle_{\natural}=-4\pi^{2}\nu_m^{2}$, a hyperboloid in $\mathbb{B}_{\Phi}$. The analytic structure of the propagator is the geometry of the biquaternion norm, and that is the framework's own contribution rather than a transcription of standard results. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 The article is organized as follows. The operator, its convention and its defining equation are stated first, together with the momentum-space amplitude and the sign conventions. The poles and the four standard prescriptions are then identified. The retarded Green's function is derived in position space from its Fourier representation: the frequency contour is done exactly, the angular integral is reduced by a hyperbolic rotation to a Bessel function, and the closed form is exhibited and checked against the homogeneous equation. The light-cone Jacobian that converts the invariant kernel into the retarded-time kernel is exhibited, and the massless limit is compared with the retarded kernel of the electromagnetism exercise. The advanced kernel, the boundary condition that selects the retarded one, and the Pauli–Jordan function are then treated, with microcausality verified. The Feynman propagator, its contour, its time-ordered interpretation and its Euclidean form are given. A closing section states the biquaternion interpretation of the whole construction, and open questions are recorded.
 
@@ -23,7 +23,7 @@ $$
 \Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Delta_\Phi-\partial^2/\partial {r'_t}^2 .
 $$
 
-The mass parameter is $\nu_m=mc$, so that $\nu_m^{2}$ is the quantity that multiplies the field in the c-explicit equation; as the companion article *The Feynman Propagator in Biquaternionic Form* does, the kernels are quoted with $c$ restored. The inertia convention are level 1 and level 2 only: the biquaternion norm on $\mathbb{C}$ and its material reading, $Q_t=i q'_t$. No second metric is used anywhere in this article.
+The mass parameter is $\nu_m=m$, so that $\nu_m^{2}$ is the quantity that multiplies the field in the equation; the kernels are quoted in the units with $c=1$. The inertia convention are level 1 and level 2 only: the biquaternion norm on $\mathbb{C}$ and its material reading, $Q_t=i q'_t$. No second metric is used anywhere in this article.
 
 - Companion article *The Klein–Gordon Equation in Biquaternionic Form*, for the equation, its mass term, and the central scalar d'Alembertian.
 - Companion article *Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module*, for the field's central value space and the exclusion of the state module.
@@ -41,36 +41,36 @@ For a field $\tilde{Ξ}=\xi_{\mathrm{scl}}\,e_t$ taking values in the centre, th
 $$
 \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}=0,
 \qquad
-\nu_m=mc,
+\nu_m=m,
 $$
 
 and because both $\Box_\Phi$ and the mass term are central and scalar, the equation is the ordinary complex scalar equation for $\xi_{\mathrm{scl}}$. On a plane wave with the material four-wavevector
 
 $$
-\tilde P_{\Phi}=i\frac{\omega}{c}e_t+2\pi\vec\nu_\Phi\in\mathbb{B}_{\Phi},
+\tilde P_{\Phi}=i\omega e_t+2\pi\vec\nu_\Phi\in\mathbb{B}_{\Phi},
 \qquad
 \tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,
 \qquad
-\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural})=2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)-\omega r'_t/c,
+\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural})=2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)-\omega r'_t,
 $$
 
-the operator has the symbol obtained from $\partial/\partial r'_t\,\to-i\omega$, so that $\partial/\partial R_t\,\to-\omega/c$, together with $\partial/\partial R_{\imath}\,\to ik_{\imath}$:
+the operator has the symbol obtained from $\partial/\partial r'_t\,\to-i\omega$, so that $\partial/\partial R_t\,\to-\omega$, together with $\partial/\partial R_{\imath}\,\to ik_{\imath}$:
 
 $$
 \Box_\Phi\;\longmapsto\;4\pi^{2}\nu_t^{\prime\,2}-4\pi^{2}\nu_{\Phi}^{2},
 \qquad
 \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\;\longmapsto\;4\pi^{2}\nu_t^{\prime\,2}-4\pi^{2}\nu_{\Phi}^{2}-4\pi^{2}\nu_m^{2},
 \qquad
-2\pi\nu_t^{\prime}=\frac{\omega}{c} .
+2\pi\nu_t^{\prime}=\omega .
 $$
 
-The symbol vanishes precisely on the **mass shell** $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, equivalently $\langle\tilde P_{\Phi}\rangle_{\natural}=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2}$, that is, on
+The symbol vanishes precisely on the **mass shell** $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, equivalently $\langle\tilde P_{\Phi}\rangle_{\natural}=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$, that is, on
 
 $$
 \nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2},
 $$
 
-which is the biquaternion-norm statement of the relativistic dispersion relation: the mass shell is the level set of the biquaternion norm at the fixed negative value $-\nu_m^{2}$, a two-sheeted hyperboloid in the material sector. Restoring the angular frequency through $2\pi\nu_t^{\prime}=\omega/c$ gives $\omega^{2}=c^{2}(4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_m^{2})$. The zero level set $\langle\tilde P_{\Phi}\rangle_{\natural}=0$ is the **zero-divisor cone**, the light cone; it is the set of four-wavevectors that are nilpotent in the algebra, and the massless kernel will be supported on its position-space image.
+which is the biquaternion-norm statement of the relativistic dispersion relation: the mass shell is the level set of the biquaternion norm at the fixed negative value $-\nu_m^{2}$, a two-sheeted hyperboloid in the material sector. Restoring the angular frequency through $2\pi\nu_t^{\prime}=\omega$ gives $\omega^{2}=4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_m^{2}$. The zero level set $\langle\tilde P_{\Phi}\rangle_{\natural}=0$ is the **zero-divisor cone**, the light cone; it is the set of four-wavevectors that are nilpotent in the algebra, and the massless kernel will be supported on its position-space image.
 
 ### Green's functions and the sign convention
 
@@ -84,25 +84,25 @@ $$
 
 with the physical measure $d^3y\,dr'_{t,2}$ over the source point $\tilde{R}_{\Phi,2}$ for the convolution, exactly as the companion exercise *The Retarded Potentials and the Green's Function* fixes it for the massless operator. The sign is not physical: reversing it, $(\Box_\Phi-4\pi^{2}\nu_m^{2})G=+\delta^{(4)}$, is compensated by a minus in the convolution, and an overall constant factor in $G$ never changes the pole structure or the support. It is fixed here so that at $\nu_m=0$ the retarded kernel is the exercise's $G_{\mathrm{ret}}=\frac{1}{4\pi R}\delta(r'_t-R)$ with no extra sign, and so that the mass term enters with the same sign as in the equation.
 
-A second convention is fixed at the same time: the whole article works with the operator $\Box_\Phi-4\pi^{2}\nu_m^{2}$ and never with $-\Box_\Phi+4\pi^{2}\nu_m^{2}$, so that the momentum-space amplitude carries no compensating minus. With the measure $d^4p=d^3p\,d(\omega/c)$, whose fourth component is $p_0=\omega/c$, and the phase $\exp(-i\theta_{\mathrm{pwp}})$, the defining equation becomes
+A second convention is fixed at the same time: the whole article works with the operator $\Box_\Phi-4\pi^{2}\nu_m^{2}$ and never with $-\Box_\Phi+4\pi^{2}\nu_m^{2}$, so that the momentum-space amplitude carries no compensating minus. With the measure $d^4p=d^3p\,d\omega$, whose fourth component is $p_0=\omega$, and the phase $\exp(-i\theta_{\mathrm{pwp}})$, the defining equation becomes
 
 $$
-\int\frac{d^4p}{h^{4}}\left(\frac{\omega^2}{c^{2}}-\frac{(2\pi)^{2} \vec p^2}{h^{2}}-4\pi^{2}\nu_m^{2}\right)G(\omega,\vec p)\,\exp(-i\theta_{\mathrm{pwp}})
+\int\frac{d^4p}{h^{4}}\left(\omega^2-\frac{(2\pi)^{2} \vec p^2}{h^{2}}-4\pi^{2}\nu_m^{2}\right)G(\omega,\vec p)\,\exp(-i\theta_{\mathrm{pwp}})
 =-\int\frac{d^4p}{h^{4}}\exp(-i\theta_{\mathrm{pwp}}),
 $$
 
 so the amplitude is
 
 $$
-G(\omega,\vec p)=\frac{1}{\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}-\omega^2/c^{2}}
+G(\omega,\vec p)=\frac{1}{\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}-\omega^2}
 =\frac{1}{N+4\pi^{2}\nu_m^{2}} ,
 $$
 
-Here $N$ is the norm of the wave number, $N=-\omega^{2}/c^{2}+\lvert\vec p\rvert^{2}/\frac{1}{4\pi^{2}}$, an inverse length squared, and the propagator's pole sits at $N=-4\pi^{2}\nu_m^{2}$, which is the mass shell. The measure is still written $d^3p$, so the letter $p$ names the momentum it integrates.
+Here $N$ is the norm of the wave number, $N=-\omega^{2}+\lvert\vec p\rvert^{2}/\frac{1}{4\pi^{2}}$, an inverse length squared, and the propagator's pole sits at $N=-4\pi^{2}\nu_m^{2}$, which is the mass shell. The measure is still written $d^3p$, so the letter $p$ names the momentum it integrates.
 
 The angle is $\theta_{\mathrm{pwp}}=2\pi p\cdot x=\omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r$: a real four-momentum paired with a real position over $\frac{1}{2\pi}$, so the angle is real.
 
-The prescription that deforms the real axis is the whole of the difference between the four kernels. With the constants carried the amplitude above reduces at $\nu_m=0$ to $\frac{1}{\vec p^2/\frac{1}{4\pi^{2}}-\omega^2/c^{2}}$, whose contour integral is the exercise's retarded kernel.
+The prescription that deforms the real axis is the whole of the difference between the four kernels. With the constants carried the amplitude above reduces at $\nu_m=0$ to $\frac{1}{\vec p^2/\frac{1}{4\pi^{2}}-\omega^2}$, whose contour integral is the exercise's retarded kernel.
 
 ## The Poles and the Four Prescriptions
 
@@ -114,37 +114,37 @@ $$
 \Omega_{\vec p}=\sqrt{\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}}.
 $$
 
-The on-shell energy is $\frac{1}{2\pi}c\,\Omega_{\vec p}=\sqrt{\vec p^{2}c^{2}+m^{2}c^{4}}$, the usual relativistic energy. The two poles sit on the real axis in the distributional sense, and the four standard prescriptions displace them into the complex plane in four ways. Each prescription defines a Green's function with a definite support and a definite interpretation.
+The on-shell energy is $\frac{1}{2\pi}\Omega_{\vec p}=\sqrt{\vec p^{2}+m^{2}}$, the usual relativistic energy. The two poles sit on the real axis in the distributional sense, and the four standard prescriptions displace them into the complex plane in four ways. Each prescription defines a Green's function with a definite support and a definite interpretation.
 
 | Prescription | Denominator | Poles | Support |
 |---|---|---|---|
-| Retarded | $\vec p^2/\frac{1}{4\pi^{2}}+\nu_m^{2}-(\omega+i\epsilon)^2/c^{2}$ | $\omega=\pm c\,\Omega_{\vec p}-i\epsilon$ | future cone |
-| Advanced | $\vec p^2/\frac{1}{4\pi^{2}}+\nu_m^{2}-(\omega-i\epsilon)^2/c^{2}$ | $\omega=\pm c\,\Omega_{\vec p}+i\epsilon$ | past cone |
-| Feynman | $\vec p^2/\frac{1}{4\pi^{2}}+\nu_m^{2}-\omega^2/c^{2}-i\epsilon$ | $\omega=+c\,\Omega_{\vec p}-i\delta$, $\omega=-c\,\Omega_{\vec p}+i\delta$ | whole space, causal |
-| Principal value | $\mathrm{P}\frac{1}{\Omega_{\vec p}^2-\omega^2/c^{2}}$ | on the axis | on the cone |
+| Retarded | $\vec p^2/\frac{1}{4\pi^{2}}+\nu_m^{2}-(\omega+i\epsilon)^2$ | $\omega=\pm\Omega_{\vec p}-i\epsilon$ | future cone |
+| Advanced | $\vec p^2/\frac{1}{4\pi^{2}}+\nu_m^{2}-(\omega-i\epsilon)^2$ | $\omega=\pm\Omega_{\vec p}+i\epsilon$ | past cone |
+| Feynman | $\vec p^2/\frac{1}{4\pi^{2}}+\nu_m^{2}-\omega^2-i\epsilon$ | $\omega=+\Omega_{\vec p}-i\delta$, $\omega=-\Omega_{\vec p}+i\delta$ | whole space, causal |
+| Principal value | $\mathrm{P}\frac{1}{\Omega_{\vec p}^2-\omega^2}$ | on the axis | on the cone |
 
-The displacement was checked explicitly. Writing $\delta=\epsilon\,c/(2\Omega_{\vec p})$ for the imaginary part of the Feynman pole in $\omega$, the four displacements are: both poles at $\mathrm{Im}\,\omega=-\epsilon$ (retarded), both at $+\epsilon$ (advanced), and one on each side with imaginary parts $\pm\delta$ (Feynman). The Feynman prescription is the only one that treats the two poles asymmetrically, and it is exactly this asymmetry that makes the resulting kernel a boundary value rather than a solution selected by a cone support.
+The displacement was checked explicitly. Writing $\delta=\epsilon/(2\Omega_{\vec p})$ for the imaginary part of the Feynman pole in $\omega$, the four displacements are: both poles at $\mathrm{Im}\,\omega=-\epsilon$ (retarded), both at $+\epsilon$ (advanced), and one on each side with imaginary parts $\pm\delta$ (Feynman). The Feynman prescription is the only one that treats the two poles asymmetrically, and it is exactly this asymmetry that makes the resulting kernel a boundary value rather than a solution selected by a cone support.
 
 ### The contour integral
 
 The frequency integral is elementary and is used repeatedly. For the retarded displacement $\omega\to\omega+i\epsilon$, the poles lie in the lower half-plane. For $r'_t>0$ the exponential $\exp(-i\theta_{\mathrm{pwt}})$ forces the contour to close below, and the two residues combine into
 
-Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t/c$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
+Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
 
 $$
 \frac{1}{2\pi}\int_{-\infty}^{\infty}d\omega\,
-\frac{\exp(-i\theta_{\mathrm{pwt}})}{\vec p^2/\frac{1}{4\pi^{2}}+\nu_m^{2}-(\omega+i\epsilon)^2/c^{2}}
-=\mathrm{H}_{\mathrm{hvs}}(r'_t)\,c\,\frac{\sin(\Omega_{\vec p}r'_t)}{\Omega_{\vec p}},
+\frac{\exp(-i\theta_{\mathrm{pwt}})}{\vec p^2/\frac{1}{4\pi^{2}}+\nu_m^{2}-(\omega+i\epsilon)^2}
+=\mathrm{H}_{\mathrm{hvs}}(r'_t)\,\frac{\sin(\Omega_{\vec p}r'_t)}{\Omega_{\vec p}},
 \qquad
 \Omega_{\vec p}=\sqrt{\vec p^2/\frac{1}{4\pi^{2}}+\nu_m^{2}},
 $$
 
-while for $r'_t<0$ the contour closes above and the integral vanishes. The result is the statement that the retarded kernel has support only in the future. For the advanced displacement the same computation with $r'_t\to-r'_t$ gives $-c\,\mathrm{H}_{\mathrm{hvs}}(-r'_t)\sin(\Omega_{\vec p}r'_t)/\Omega_{\vec p}$, supported only in the past. For the Feynman displacement the two poles sit on opposite sides, both contribute at $r'_t>0$ and at $r'_t<0$, and the result is the symmetric combination
+while for $r'_t<0$ the contour closes above and the integral vanishes. The result is the statement that the retarded kernel has support only in the future. For the advanced displacement the same computation with $r'_t\to-r'_t$ gives $-\mathrm{H}_{\mathrm{hvs}}(-r'_t)\sin(\Omega_{\vec p}r'_t)/\Omega_{\vec p}$, supported only in the past. For the Feynman displacement the two poles sit on opposite sides, both contribute at $r'_t>0$ and at $r'_t<0$, and the result is the symmetric combination
 
 $$
 \frac{1}{2\pi}\int_{-\infty}^{\infty}d\omega\,
-\frac{\exp(-i\theta_{\mathrm{pwt}})}{\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}-\omega^2/c^{2}-i\epsilon}
-=\frac{i\,c}{2\Omega_{\vec p}}\,\exp(-i\theta_{\mathrm{prp}}),
+\frac{\exp(-i\theta_{\mathrm{pwt}})}{\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}-\omega^2-i\epsilon}
+=\frac{i}{2\Omega_{\vec p}}\,\exp(-i\theta_{\mathrm{prp}}),
 $$
 
 which is the frequency-space form of the time-ordered two-point function: the two poles are displaced to opposite sides, both contribute, and the result is even in $r'_t$ and built from the positive-frequency phase $\exp(-i\theta_{\mathrm{prp}})$, with $\theta_{\mathrm{prp}}=\Omega_{\vec p}\lvert r'_t\rvert$ real because the frequency and the interval are real. The three results were confirmed by evaluating the contour sums directly.
@@ -190,7 +190,7 @@ p\,\frac{\sin(\Omega_p r'_t)}{\Omega_p}\,\sin(pr),
 \Omega_p=\sqrt{p^2+4\pi^{2}\nu_m^{2}}.
 $$
 
-The substitution $p=(m\,c)\sinh u$, which is the hyperboloid parametrization of the mass shell, gives $\Omega_p=(m\,c)\cosh u$, $dp=2\pi\nu_m\cosh u\,du$, and
+The substitution $p=m\sinh u$, which is the hyperboloid parametrization of the mass shell, gives $\Omega_p=m\cosh u$, $dp=2\pi\nu_m\cosh u\,du$, and
 
 $$
 \frac{p\,dp}{\Omega_p}=2\pi\nu_m\sinh u\,du,
@@ -378,7 +378,7 @@ K_1\!\left(2\pi\nu_m\sqrt{\rho_E^2}\right),
 \rho_E^2=x_E^2,
 $$
 
-with $K_1$ the modified Bessel function of the second kind. It decays exponentially at large spacelike separation, with range $\nu_m=mc$, the Compton wavelength; this is the analytic form of the statement that the causal kernel vanishes outside the cone but that the Feynman kernel retains an exponentially small tail inside it. Both behaviors follow from the same biquaternion-norm geometry: the Lorentzian cone for the commutator, the Euclidean sphere for the Wick-rotated kernel. The scope of the form statement is the positivity of the denominator and no more: the form does not supply the analytic continuation, and the $i\epsilon$ remains the analytic input that names the vacuum, as the companion propagator article states.
+with $K_1$ the modified Bessel function of the second kind. It decays exponentially at large spacelike separation, with range $\nu_m=m$, the Compton wavelength; this is the analytic form of the statement that the causal kernel vanishes outside the cone but that the Feynman kernel retains an exponentially small tail inside it. Both behaviors follow from the same biquaternion-norm geometry: the Lorentzian cone for the commutator, the Euclidean sphere for the Wick-rotated kernel. The scope of the form statement is the positivity of the denominator and no more: the form does not supply the analytic continuation, and the $i\epsilon$ remains the analytic input that names the vacuum, as the companion propagator article states.
 
 ### Composition and the free generating functional
 
@@ -389,7 +389,7 @@ $$
 =\delta^{(4)}(\tilde R_\Phi-\tilde Q_3),
 $$
 
-the operator acting on the delta and not on a second propagator, so that the bracket is the bare inverse kernel. Equivalently, convoluting two propagators with one operator insertion returns a single propagator, $\int d^4y\,G_F(\tilde R_\Phi-\tilde{R}_{\Phi,2})[-\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)]G_F(\tilde{R}_{\Phi,2}-\tilde Q_3)=G_F(\tilde R_\Phi-\tilde Q_3)$, which is the same statement. In momentum space this is the statement $G_F^{-1}=\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}-\omega^2/c^{2}$, and it is the free propagator that the path-integral article *The Path Integral and the Klein–Gordon Equation in Biquaternionic Form* obtains as the Gaussian two-point function of the scalar field. The consistency of the two constructions — the Green's-function inverse here and the Gaussian fluctuation kernel there — is the statement that the free theory's two-point function is the inverse of the quadratic form in the action, and it is checked in that article on a finite lattice.
+the operator acting on the delta and not on a second propagator, so that the bracket is the bare inverse kernel. Equivalently, convoluting two propagators with one operator insertion returns a single propagator, $\int d^4y\,G_F(\tilde R_\Phi-\tilde{R}_{\Phi,2})[-\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)]G_F(\tilde{R}_{\Phi,2}-\tilde Q_3)=G_F(\tilde R_\Phi-\tilde Q_3)$, which is the same statement. In momentum space this is the statement $G_F^{-1}=\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}-\omega^2$, and it is the free propagator that the path-integral article *The Path Integral and the Klein–Gordon Equation in Biquaternionic Form* obtains as the Gaussian two-point function of the scalar field. The consistency of the two constructions — the Green's-function inverse here and the Gaussian fluctuation kernel there — is the statement that the free theory's two-point function is the inverse of the quadratic form in the action, and it is checked in that article on a finite lattice.
 
 ## The Biquaternion Reading
 
@@ -421,7 +421,7 @@ The derivation of the retarded kernel given above is a transcription of the stan
 
 The Klein–Gordon operator $(\Box_\Phi-4\pi^{2}\nu_m^{2})$ is a central scalar element of $\mathbb{B}$, and every Green's function of it is a central scalar times $e_t$. With the defining convention $(\Box_\Phi-4\pi^{2}\nu_m^{2})G=-\delta^{(4)}$, matching the electromagnetism exercise at $\nu_m=0$, the momentum-space amplitude is $G=(N+4\pi^{2}\nu_m^{2})^{-1}$ and the four standard prescriptions displace its two poles at $\omega=\pm\Omega_{\vec p}=\pm\sqrt{\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}}$.
 
-The retarded Green's function is derived from its Fourier representation. The frequency contour gives $\mathrm{H}_{\mathrm{hvs}}(r'_t)\sin(\Omega_{\vec p}r'_t)/\Omega_{\vec p}$; the angular integral reduces the kernel to a radial Bessel integral; the substitution $p=(m\,c)\sinh u$ and a hyperbolic rotation evaluate it as $\frac{\pi}{2}J_0(\nu_m\sqrt{{r'_{t}}^2-r^2})$; and differentiation gives the closed form
+The retarded Green's function is derived from its Fourier representation. The frequency contour gives $\mathrm{H}_{\mathrm{hvs}}(r'_t)\sin(\Omega_{\vec p}r'_t)/\Omega_{\vec p}$; the angular integral reduces the kernel to a radial Bessel integral; the substitution $p=m\sinh u$ and a hyperbolic rotation evaluate it as $\frac{\pi}{2}J_0(\nu_m\sqrt{{r'_{t}}^2-r^2})$; and differentiation gives the closed form
 
 $$
 G_R(\tilde R_\Phi)
@@ -446,15 +446,15 @@ The algebra's contribution is the identification of the singular loci with the b
 | $\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ | Centre of $\mathbb{B}$; the scalar field's value space |
 | $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Material coordinate, $\in\mathbb{B}_{\Phi}$ |
-| $\tilde P_{\Phi}=\frac{1}{2\pi}\,(i\omega/c\,e_t+2\pi\vec\nu_\Phi)$ | Material four-wavevector, $\in\mathbb{B}_{\Phi}$ |
+| $\tilde P_{\Phi}=\frac{1}{2\pi}\,(i\omega e_t+2\pi\vec\nu_\Phi)$ | Material four-wavevector, $\in\mathbb{B}_{\Phi}$ |
 | $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}$ | Biquaternion norm |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}=\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$ | Hermitian form; real, positive definite |
 | $\tilde{P}_{\Phi,E}=ik_{\mathrm{eu},0}e_t+\vec p\in\mathbb{B}_{\Phi}$ | Euclidean material element; $\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*}=\vec p_E^2$ |
 | $\tilde\nabla_\Phi=e_t\partial/\partial R_t+\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\partial/\partial R_{\imath}$ | Biquaternionic gradient |
 | $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ | d'Alembertian, series convention |
-| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal $2\pi\nu_m=2\pi mc$ is the angular mass wave number |
+| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal $2\pi\nu_m=2\pi m$ is the angular mass wave number |
 | $\Omega_{\vec p}=\sqrt{\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}}$ | On-shell frequency, an inverse length |
-| $G(\omega,\vec p)=(\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}-\omega^2/c^{2})^{-1}$ | Momentum-space kernel, $(\Box_\Phi-4\pi^{2}\nu_m^{2})G=-\delta^{(4)}$ |
+| $G(\omega,\vec p)=(\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}-\omega^2)^{-1}$ | Momentum-space kernel, $(\Box_\Phi-4\pi^{2}\nu_m^{2})G=-\delta^{(4)}$ |
 | $G_R,G_A$ | Retarded and advanced Green's functions |
 | $G_C=G_R-G_A$ | Pauli–Jordan (commutator) function |
 | $G_F$ | Feynman propagator, time-ordered two-point function |

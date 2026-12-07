@@ -375,13 +375,13 @@ No derivatives in this section. Five physical objects, each an element, each in 
 | stratum | physical object | spin of the carrier that sits here | note |
 |---|---|---|---|
 | $\Sigma_{11}$ | massive momentum with $\vec p\neq0$; every rotation; every spin generator | $1$ (the space $V$) | the generators of spin $\tfrac12$ and of spin $1$ both lie here |
-| $\Sigma_{10}$ | massive momentum at rest, $imc\,e_t$ | $0$ (the line $Z$) | the scalar line is the spin-$0$ carrier |
+| $\Sigma_{10}$ | massive momentum at rest, $im\,e_t$ | $0$ (the line $Z$) | the scalar line is the spin-$0$ carrier |
 | $\Sigma_{01}$ | null momentum: photon, graviton, chiral fermion | $\tfrac12$ (the space $S_\pm$) | in physics many spins share this stratum; §3.5 |
 | $\Sigma_{00}$ | $p=0$ only | none | no one-particle state; the corner where all three spaces go null |
 
 ### 3.1 N-Regular, Spectrally Regular
 
-**Massive and moving; and every rotation; and every spin generator.** The material momentum element $\tilde P_{\Phi}=i\frac{E}{c}e_{t}+\vec p$ has $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}c^{2}\neq0$ and $B^{2}=\lvert\vec p\rvert^{2}\neq0$ whenever the particle moves. Its word is the four-factor word with the mass in the scale slot.
+**Massive and moving; and every rotation; and every spin generator.** The material momentum element $\tilde P_{\Phi}=iE e_{t}+\vec p$ has $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}\neq0$ and $B^{2}=\lvert\vec p\rvert^{2}\neq0$ whenever the particle moves. Its word is the four-factor word with the mass in the scale slot.
 
 **The rotor is here by construction.** $\tilde u_{\mathrm r}$ has $\langle\tilde u_{\mathrm r}\rangle_{\natural}=1$ and $B^{2}=\sin^{2}\frac\theta2$, so a rotation is N-regular always and spectrally regular unless $\theta\in2\pi\mathbb{Z}$; at $\theta=0$ it is exactly $e_{t}$ and nothing turns.
 
@@ -389,13 +389,13 @@ No derivatives in this section. Five physical objects, each an element, each in 
 
 ### 3.2 N-Regular, Spectrally Degenerate
 
-**The rest frame, and nothing else.** $\vec p=0$ makes $B^{2}=0$, so a massive particle at rest is the physical inhabitant, and it sits on the scalar line: $\tilde P_{\Phi}=imc\,e_{t}$, a multiple of the identity. The corpus's boost at zero rapidity carries $\tilde P_{\Phi}$ into exactly this element, in *The Massless Limit as a Boundary Value of the Polar Word*, §*The Massless Momentum*.
+**The rest frame, and nothing else.** $\vec p=0$ makes $B^{2}=0$, so a massive particle at rest is the physical inhabitant, and it sits on the scalar line: $\tilde P_{\Phi}=im\,e_{t}$, a multiple of the identity. The corpus's boost at zero rapidity carries $\tilde P_{\Phi}$ into exactly this element, in *The Massless Limit as a Boundary Value of the Polar Word*, §*The Massless Momentum*.
 
 **The Jordan line has no physical momentum.** Its element carries a complex null vector, which is a field configuration, not a momentum. On the scalar line the lock reads $a=0$ and both angles are zero, which is the physical statement: **at rest there is no boost and no rotor.**
 
 ### 3.3 N-Degenerate, Spectrally Regular
 
-**Massless, and the radiation field.** $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}c^{2}=0$ at $m=0$, so **N-degenerate is massless**. The photon momentum and the field strength of a null wave are here: norm zero, vector part nonzero, rank one, word replaced by scale times idempotent.
+**Massless, and the radiation field.** $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}=0$ at $m=0$, so **N-degenerate is massless**. The photon momentum and the field strength of a null wave are here: norm zero, vector part nonzero, rank one, word replaced by scale times idempotent.
 
 **And here the section earns its point.** *The Zero-Divisor Cone and the Massless Spectrum*, §*The Massless Spectrum*:
 

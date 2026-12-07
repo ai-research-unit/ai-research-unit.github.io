@@ -501,7 +501,7 @@ $$
 N(\tilde R_\Phi)=-{q'_t}^{2}+q_x^{2}+q_y^{2}+q_z^{2},
 $$
 
-of inertia $(3,1)$, with the null cone as its zero set and the hyperboloids $N=-m^{2}c^{2}$ as its level sets. One function, two readings: a scale on the algebra, an interval on the sector.
+of inertia $(3,1)$, with the null cone as its zero set and the hyperboloids $N=-m^{2}$ as its level sets. One function, two readings: a scale on the algebra, an interval on the sector.
 
 The boundary. The interval is real on the four-dimensional real-type subspaces and complex on the centre and the vector subspace. The mass shell is a level set on a sector, and it is not a value of the form on the algebra.
 
@@ -531,7 +531,7 @@ The boundary. The observation is about inertias on real subspaces. On the whole 
 
 ### I.7.f — The Mass Shell Is a Level Set
 
-Read: on the material sector the quaternionic norm is $-{q'_t}^{2}+q_x^{2}+q_y^{2}+q_z^{2}$, so the level set $N=-m^{2}c^{2}$ is the hyperboloid of the four-vectors of mass $m$.
+Read: on the material sector the quaternionic norm is $-{q'_t}^{2}+q_x^{2}+q_y^{2}+q_z^{2}$, so the level set $N=-m^{2}$ is the hyperboloid of the four-vectors of mass $m$.
 
 The level set is the whole of what the norm says about the mass. It fixes no value, since the value is the label of the level set, and it fixes no spin, no charge and no multiplicity.
 
@@ -541,7 +541,7 @@ $$
 (Q_t+iB)(Q_t-iB)=Q_t^{2}+B^{2}=N(\tilde Q).
 $$
 
-So the mass shell is a level set of a symmetric function of the two spectral values, and it is not a third object beside them. The product is the norm, so the shell is $N=-m^{2}c^{2}$ and the mass is $m=\sqrt{-N}/c$ on the material sector.
+So the mass shell is a level set of a symmetric function of the two spectral values, and it is not a third object beside them. The product is the norm, so the shell is $N=-m^{2}$ and the mass is $m=\sqrt{-N}$ on the material sector.
 
 The reading also fixes what the other three cannot do. The weight says nothing about the cone. The plain and the Krein norms vanish on invertible elements, so they say nothing about the boundary of the reversible region. Only the quaternionic norm carries both the cone and the value.
 

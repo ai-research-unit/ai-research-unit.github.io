@@ -117,22 +117,22 @@ The identification is the content of [The Spin-Half Fluid of the Biquaternion Di
 
 ### The corpus's letters for the drift
 
-The drift term's letters are the polar form's, with the factor $c$ where the length coordinate requires it. Since $r'_t$ is a length and the temporal derivative acts through the material sector's imaginary direction, the time derivative is $c\,\partial/\partial r'_t$ in the units of the corpus, and the drift equation becomes
+The drift term's letters are the polar form's, with the factor that the length coordinate requires. Since $r'_t$ is the time and the temporal derivative acts through the material sector's imaginary direction, the time derivative is $\partial/\partial r'_t$, and the drift equation becomes
 
 $$
-c\,\frac{\partial W}{\partial r'_t}
+\frac{\partial W}{\partial r'_t}
 +\frac{p_{\imath}}{m}\frac{\partial W}{\partial r_{\imath}}
 -\frac{\partial V}{\partial r_{\imath}}\frac{\partial W}{\partial p_{\imath}}=0 .
 $$
 
-The factor of $c$ is the corpus's rule for a rate against a length, the same rule that gives $E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$ in the polar-form article. A reader who writes $\partial/\partial r'_t$ without the $c$ has produced a dimensionally inconsistent equation and will find the drift speed off by that factor against the polar form's velocity. This is the single place where the corpus's units bite in this article, and it is worth stating plainly.
+The rule is the polar form's, the same one that gives $E=-\partial S_{\tilde\Xi}/\partial r'_t$ there. With $c=1$ the length coordinate is the time and the factor is one, so a reinstated factor is a division by one and the drift speed is the polar form's velocity.
 
 ### On the mass shell, and off it
 
 The Wigner element is defined off the mass shell, and the physical states populate a shell whose width is the quantum potential. The transform of [The Wigner Function in Biquaternionic Form](the-wigner-function-in-biquaternionic-form.html) integrates over all $\vec p$, so $\tilde W_\Xi$ has support wherever the overlap of the two field values has support — in general a neighbourhood of the shell and not the shell itself. The shell is not the classical one: the polar-form article's modification is
 
 $$
-\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2m\,Q_{\mathrm{qnt}},
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\,Q_{\mathrm{qnt}},
 \qquad
 Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert},
 $$
@@ -179,14 +179,14 @@ $$
 so the zeroth, first and second moments of the equation are exactly the classical ones, at this order and at every higher order too. **The continuity equation is therefore exact**, not approximate:
 
 $$
-c\,\frac{\partial\rho_{\mathrm{num}}}{\partial r'_t}+\frac{\partial j_{\imath}}{\partial r_{\imath}}=0,
+\frac{\partial\rho_{\mathrm{num}}}{\partial r'_t}+\frac{\partial j_{\imath}}{\partial r_{\imath}}=0,
 \qquad
 \rho_{\mathrm{num}}=\int d^{3}p\;W,
 \qquad
 j_{\imath}=\int d^{3}p\;\frac{p_{\imath}}{m}W,
 $$
 
-with the $c$ of the length coordinate. The same is true of the momentum balance and of the pressure: the quantum correction does not touch them at this order, because a total momentum derivative cannot.
+with no factor on the temporal derivative, since $r'_t$ is the time. The same is true of the momentum balance and of the pressure: the quantum correction does not touch them at this order, because a total momentum derivative cannot.
 
 The first moment that does not vanish is the third, and its value is one line. With two more integrations by parts,
 
@@ -212,7 +212,7 @@ whose position and momentum variances are $\sigma^{2}=\frac{1}{4\pi m\omega}$ an
 $$
 \frac{p_{\imath}}{m}\frac{\partial W_0}{\partial r_{\imath}}
 -\frac{\partial V}{\partial r_{\imath}}\frac{\partial W_0}{\partial p_{\imath}}
-=W_0\left(-\frac{p_{\imath}}{m}\frac{2\pi\omega\nu_m}{c}r_{\imath}\cdot 2
+=W_0\left(-\frac{p_{\imath}}{m}2\pi\omega\nu_mr_{\imath}\cdot 2
 +m\omega^{2}r_{\imath}\frac{4\pi}{m\omega}p_{\imath}\right)=0,
 $$
 
@@ -230,25 +230,25 @@ It is not a thermal pressure either. The correction redistributes momentum at fi
 
 ### The flow, in the corpus's letters
 
-Relativistically the drift is the contraction of the flow element with the gradient, and the mass shell is a constraint rather than an equation. With the velocity element of the polar form, $\tilde V_{\Phi,\jmath}=p_{\Phi,\jmath}/m$ and $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$, the drift term becomes
+Relativistically the drift is the contraction of the flow element with the gradient, and the mass shell is a constraint rather than an equation. With the velocity element of the polar form, $\tilde V_{\Phi,\jmath}=p_{\Phi,\jmath}/m$ and $\langle\tilde V_\Phi\rangle_{\natural}=-1$, the drift term becomes
 
 $$
 p_{\Phi,\jmath}\,\frac{\partial W}{\partial R_{\jmath}}
-=\frac{E}{c}\,\frac{\partial W}{\partial r'_t}+p_{\Phi,k}\,\frac{\partial W}{\partial r_{\imath}},
+=E\,\frac{\partial W}{\partial r'_t}+p_{\Phi,k}\,\frac{\partial W}{\partial r_{\imath}},
 $$
 
-with the index low throughout. No component is raised. The two factors of the temporal term are separately imaginary and their product is real: $p_{\Phi,t}=iE/c$ on the polar form's display, and the temporal slot of the algebra's derivative is $\partial/\partial R_t=-i\,\partial/\partial r'_t$, so
+with the index low throughout. No component is raised. The two factors of the temporal term are separately imaginary and their product is real: $p_{\Phi,t}=iE$ on the polar form's display, and the temporal slot of the algebra's derivative is $\partial/\partial R_t=-i\,\partial/\partial r'_t$, so
 
 $$
-p_{\Phi,t}\,\frac{\partial}{\partial R_t}=\frac{iE}{c}\left(-i\frac{\partial}{\partial r'_t}\right)=\frac{E}{c}\,\frac{\partial}{\partial r'_t},
+p_{\Phi,t}\,\frac{\partial}{\partial R_t}=iE\left(-i\frac{\partial}{\partial r'_t}\right)=E\,\frac{\partial}{\partial r'_t},
 $$
 
-whose rest-frame value is $mc\,\partial/\partial r'_t=m\,\partial/\partial t$, since $r'_t$ is a length and $r'_t=c\,t$. The two $i$'s cancel, and that is why a drift built from two imaginary objects is a real equation. A reader who writes $p_{\Phi,t}\,c\,\partial/\partial r'_t$ keeps one $i$ and makes the drift imaginary while also putting the $c$ in the wrong place; the cancellation is in the temporal slot of the derivative, not in the coefficient.
+whose rest-frame value is $m\,\partial/\partial r'_t=m\,\partial/\partial t$, since $r'_t$ is the time. The two $i$'s cancel, and that is why a drift built from two imaginary objects is a real equation. A reader who multiplies the drift by a further factor keeps one $i$ and makes the drift imaginary; the cancellation is in the temporal slot of the derivative, not in the coefficient.
 
 The mass shell is the corpus's modified relation, and it enters as a constraint on the support. The states populate the shell
 
 $$
-p_{\Phi,\jmath}p_{\Phi,\jmath}+m^{2}c^{2}+2m\,Q_{\mathrm{qnt}}=0,
+p_{\Phi,\jmath}p_{\Phi,\jmath}+m^{2}+2m\,Q_{\mathrm{qnt}}=0,
 $$
 
 in the corpus's $\delta_{\imath\jmath}$ form with the index low, and $Q_{\mathrm{qnt}}$ is the quantum potential with its minus sign. The constraint is not an equation of motion: it restricts where $\tilde W_\Xi$ has support, and the kinetic equation moves that support. The two equations together are the relativistic pair: a constraint that fixes the shell and a transport equation that moves the distribution along it.
@@ -260,10 +260,10 @@ A relativistic Wigner element cannot be supported on the shell alone if it is to
 The consequence for the kinetic equation is that the drift term's temporal component is not independent of its spatial components. Writing $p_{\Phi,t}$ from the shell,
 
 $$
-p_{\Phi,t}^{2}=-\left(\lvert\vec p\rvert^{2}+m^{2}c^{2}+2m\,Q_{\mathrm{qnt}}\right),
+p_{\Phi,t}^{2}=-\left(\lvert\vec p\rvert^{2}+m^{2}+2m\,Q_{\mathrm{qnt}}\right),
 $$
 
-and taking the branch with the positive energy, $p_{\Phi,t}=imc\sqrt{1+\lvert\vec p\rvert^{2}/(m^{2}c^{2})+2Q_{\mathrm{qnt}}/(mc^{2})}$. For small momentum and small quantum potential this is $imc\left(1+\lvert\vec p\rvert^{2}/(2m^{2}c^{2})+Q_{\mathrm{qnt}}/(mc^{2})\right)$, whose first correction reproduces the non-relativistic drift and whose second is the quantum potential's contribution to the temporal slot. The expansion is the same $\frac{1}{4\pi^{2}}$ expansion, read on the shell instead of off it, and this is the precise sense in which the two sections of this article are one computation.
+and taking the branch with the positive energy, $p_{\Phi,t}=im\sqrt{1+\lvert\vec p\rvert^{2}/m^{2}+2Q_{\mathrm{qnt}}/m}$. For small momentum and small quantum potential this is $im\left(1+\lvert\vec p\rvert^{2}/(2m^{2})+Q_{\mathrm{qnt}}/m\right)$, whose first correction reproduces the non-relativistic drift and whose second is the quantum potential's contribution to the temporal slot. The expansion is the same $\frac{1}{4\pi^{2}}$ expansion, read on the shell instead of off it, and this is the precise sense in which the two sections of this article are one computation.
 
 ### Temperature, and where it enters
 
@@ -290,7 +290,7 @@ One thing this article should not be read as claiming. It does not claim that th
 
 ## What Is Established and What Is Interpretation
 
-Established. The Moyal-bracket equation for the Wigner element, and the exact identity $\Lambda^{3}(H,W)=V'''\partial_{p}^{3}W$ for a Hamiltonian at most quadratic in momentum, verified in a computer algebra system. The expansion $4\pi\sin(\frac{\Lambda}{4\pi})=\Lambda-\tfrac{1}{96\pi^{2}}\Lambda^{3}+\cdots$ and the resulting kinetic equation with its order-$\frac{1}{4\pi^{2}}$ term. The vanishing of the zeroth, first and second moments of that term, hence the exactness of the continuity equation, and the value $-6\rho_{\mathrm{num}}$ of its third moment. The exactness of the classical drift equation for a quadratic potential, checked analytically on the oscillator ground state with the numbers $\sigma^{2}=\sigma_{p}^{2}=\frac{1}{4\pi}$, $1/(m\sigma^{2})=4\pi$, $m\omega^{2}/\sigma_{p}^{2}=4\pi$. The relativistic drift as a contraction with the flow element, and the shell relation $p_{\Phi,\jmath}p_{\Phi,\jmath}+m^{2}c^{2}+2mQ_{\mathrm{qnt}}=0$ with every index low.
+Established. The Moyal-bracket equation for the Wigner element, and the exact identity $\Lambda^{3}(H,W)=V'''\partial_{p}^{3}W$ for a Hamiltonian at most quadratic in momentum, verified in a computer algebra system. The expansion $4\pi\sin(\frac{\Lambda}{4\pi})=\Lambda-\tfrac{1}{96\pi^{2}}\Lambda^{3}+\cdots$ and the resulting kinetic equation with its order-$\frac{1}{4\pi^{2}}$ term. The vanishing of the zeroth, first and second moments of that term, hence the exactness of the continuity equation, and the value $-6\rho_{\mathrm{num}}$ of its third moment. The exactness of the classical drift equation for a quadratic potential, checked analytically on the oscillator ground state with the numbers $\sigma^{2}=\sigma_{p}^{2}=\frac{1}{4\pi}$, $1/(m\sigma^{2})=4\pi$, $m\omega^{2}/\sigma_{p}^{2}=4\pi$. The relativistic drift as a contraction with the flow element, and the shell relation $p_{\Phi,\jmath}p_{\Phi,\jmath}+m^{2}+2mQ_{\mathrm{qnt}}=0$ with every index low.
 
 Interpretation. That the $\frac{1}{4\pi^{2}}$ term is the phase-space form of the quantum force. The term is a fact of the expansion; its identification with $-\vec\nabla_\Phi Q_{\mathrm{qnt}}$ is a reading of it in the fluid variables, and the two are related by the moments — precisely, by the third moment and beyond, since the lower ones vanish. The article states the reading and marks it as one.
 
@@ -300,11 +300,11 @@ Not claimed. That the correction term is enough for a quantum kinetic theory of 
 
 The Wigner element of the scalar field satisfies an exact equation whose generator is the Moyal bracket, $\partial_t W=4\pi\sin(\frac{\Lambda}{4\pi})(H,W)$ with $\Lambda=\overleftarrow{\partial_{r_k}}\overrightarrow{\partial_{p_k}}-\overleftarrow{\partial_{p_k}}\overrightarrow{\partial_{r_k}}$, every index low. Expanding the sine gives the classical drift at order one and one term at order $\frac{1}{4\pi^{2}}$; for a Hamiltonian at most quadratic in momentum the third-order term is exactly $\Lambda^{3}(H,W)=V'''\partial_{p}^{3}W$, so the expansion is not approximate at that order.
 
-The drift equation, $\partial_t W+(p_{\imath}/m)\partial_{r_k}W-V'\partial_{p_k}W=0$, has the worldlines as its characteristics and is the statement that the phase-space flow is incompressible; its velocity field is divergenceless identically, which is Liouville's theorem rather than an assumption. With $r'_t$ a length, the temporal derivative carries a factor $c$, the same factor that gives $E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$.
+The drift equation, $\partial_t W+(p_{\imath}/m)\partial_{r_k}W-V'\partial_{p_k}W=0$, has the worldlines as its characteristics and is the statement that the phase-space flow is incompressible; its velocity field is divergenceless identically, which is Liouville's theorem rather than an assumption. With $r'_t$ the time, the temporal derivative carries no factor, and $E=-\partial S_{\tilde\Xi}/\partial r'_t$.
 
 The correction is $-\tfrac{1}{96\pi^{2}}V'''\partial_{p}^{3}W$. It is a total momentum derivative, so its zeroth, first and second moments vanish identically and the continuity equation is exact; its third moment is $-6\rho_{\mathrm{num}}$, which is why the correction's fluid mark is in the heat flow and not in the pressure. It vanishes for a quadratic potential, where the classical drift equation is therefore exact — checked on the oscillator ground state, where the drift terms cancel because $1/(m\sigma^{2})$ and $m\omega^{2}/\sigma_{p}^{2}$ are both $4\pi \omega$.
 
-Relativistically the drift is a contraction with the flow element and the shell is a constraint in the corpus's divided form, $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$. The two $\frac{1}{4\pi^{2}}$'s of the article — the shell's broadening and the kinetic correction — are one $\frac{1}{4\pi^{2}}$, read on the shell and off it. Temperature enters only through the state, and the equilibrium solution annihilates the correction's odd moments, so there is no spurious equilibrium heat flow. The collision integral, its self-energy and the entropy production it carries are [The Schwinger–Keldysh Formalism in Biquaternionic Form](the-schwinger-keldysh-formalism-in-biquaternionic-form.html)'s, and are cited rather than repeated.
+Relativistically the drift is a contraction with the flow element and the shell is a constraint in the corpus's divided form, $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$. The two $\frac{1}{4\pi^{2}}$'s of the article — the shell's broadening and the kinetic correction — are one $\frac{1}{4\pi^{2}}$, read on the shell and off it. Temperature enters only through the state, and the equilibrium solution annihilates the correction's odd moments, so there is no spurious equilibrium heat flow. The collision integral, its self-energy and the entropy production it carries are [The Schwinger–Keldysh Formalism in Biquaternionic Form](the-schwinger-keldysh-formalism-in-biquaternionic-form.html)'s, and are cited rather than repeated.
 
 ## Summary of Notation
 
@@ -316,13 +316,13 @@ Relativistically the drift is a contraction with the flow element and the shell 
 | $\tilde\Xi$ | Scalar field, an element of $\mathbb{B}$ |
 | $\lVert\tilde\Xi\rVert^{2}=\rho_{\mathrm{num}}$ | Amplitude squared, and the proper density |
 | $S_{\tilde\Xi}$ | Action of the polar form |
-| $m$, $c$ | Mass and speed of light in the medium |
+| $m$ | Mass |
 | $\frac{1}{2\pi}$ | Action quantum |
 | $\nu_m$ | Mass wave number |
 | $r_{\imath}$, $p_{\imath}$ | Spatial components of position and momentum; indices low |
-| $r'_t$ | Temporal coordinate of the material sector, a length |
+| $r'_t$ | Temporal coordinate of the material sector, the time |
 | $R_{\imath}$, $\partial/\partial R_{\imath}$ | Derivative coordinate, with $\partial/\partial R_t=-i\,\partial/\partial r'_t$ and $\partial/\partial R_{\imath}=\partial/\partial r_{\imath}$ |
-| $E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$ | Energy |
+| $E=-\partial S_{\tilde\Xi}/\partial r'_t$ | Energy |
 | $p_{\Phi,\jmath}$ | Components of the flow momentum element |
 | $\tilde V_{\Phi,\jmath}=p_{\Phi,\jmath}/m$ | Components of the velocity element |
 | $\Lambda$ | The bidifferential operator of the Moyal bracket |

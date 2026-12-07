@@ -48,7 +48,7 @@ Both the spin and the momentum are constant, so helicity is conserved exactly, w
 |---|---|---|---|
 | precession | $\omega=(g/2)(eB/m)$ | $2.38\times10^{-32}$ at $1.16\times10^{-53}$ | $0$ |
 | muon anomaly | $\omega_a=a(eB/m)$ | $4.05\times10^{-35}$ at $1.69\times10^{-53}$ | $0$ |
-| Thomas | $\omega_T=av/(2c^{2})$ | nonzero when accelerated | $0$ |
+| Thomas | $\omega_T=av/2$ | nonzero when accelerated | $0$ |
 | spin–orbit splitting | BMT with the nuclear field | nonzero | $0$ |
 
 Every entry is a whole effect, not a correction. The corner removes the field and therefore removes the measurement.

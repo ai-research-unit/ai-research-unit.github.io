@@ -13,13 +13,13 @@ The article makes the step explicit. It gives the linear isometry that carries t
 
 The findings are stated in advance.
 
-1. The norm on the two sectors is one polynomial. On $\mathbb{B}_{\Psi}$ it reads $h_t^2-\lvert\vec h\rvert^2$ with signature $(1,3)$; on $\mathbb{B}_{\Phi}$ it reads $-E^2/c^2+\lvert\vec p\rvert^2$ with signature $(3,1)$. Multiplication by $i$ carries one plane onto the other and negates the form, so the two automorphism groups are the same group.
+1. The norm on the two sectors is one polynomial. On $\mathbb{B}_{\Psi}$ it reads $h_t^2-\lvert\vec h\rvert^2$ with signature $(1,3)$; on $\mathbb{B}_{\Phi}$ it reads $-E^2+\lvert\vec p\rvert^2$ with signature $(3,1)$. Multiplication by $i$ carries one plane onto the other and negates the form, so the two automorphism groups are the same group.
 2. The state is a four-vector, exactly. The map $\tilde Q\mapsto(h_t,\vec h)$ is a linear isometry of $(\mathbb{B}_{\Psi},N)$ onto $\mathbb{R}^{1,3}$. A state is $\tfrac12(1,\vec s_{\Psi})$, the interior of the future cone intersected with the hyperplane $2\,\mathrm{Sc}=1$.
 3. The congruence is a Lorentz transformation and it does not preserve the hyperplane. A boost sends $2\,\mathrm{Sc}$ to $\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,s_{\parallel}$, so the doubled scalar part leaves one; only after dividing by it does the image land on the ball again, and then its radius has moved.
 4. Two metrics live on the ball and only one belongs to the group. The Klein metric is preserved to $1.7\times10^{-15}$ over a hundred draws; the Bures metric changes under a boost, by $0.224$ on the sample pair given below. The polar split $U=LR$ says why: $R$ is a Bures isometry and $L$ is not.
 5. The Wigner angle is one number read twice. It is the rotational part of a product of two boosts, it is the residual rotation of the ball, and it is relational: no single state registers it.
 
-The notation is that of the foundational articles. A Hermitian element is $\tilde H_{\Psi}=h_te_t+i\vec h_{\Psi}$, an anti-Hermitian one is $\tilde P_{\Phi}=(iE/c)e_t+\vec p$, the norm is $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, the star is the anti-involution that fixes $\mathbb{B}_{\Psi}$, and the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, with $\vec s_{\Psi}$ real and $\lvert\vec s_{\Psi}\rvert<1$. The rapidity is written $\theta_{\mathrm{rpd}}$ and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh(\theta_{\mathrm{rpd}}/2)e_t+i\sinh(\theta_{\mathrm{rpd}}/2)\vec u$, Hermitian of unit norm.
+The notation is that of the foundational articles. A Hermitian element is $\tilde H_{\Psi}=h_te_t+i\vec h_{\Psi}$, an anti-Hermitian one is $\tilde P_{\Phi}=iE e_t+\vec p$, the norm is $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$, the star is the anti-involution that fixes $\mathbb{B}_{\Psi}$, and the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$, with $\vec s_{\Psi}$ real and $\lvert\vec s_{\Psi}\rvert<1$. The rapidity is written $\theta_{\mathrm{rpd}}$ and the boost rotor is $\tilde U_{\Psi,\mathrm b}=\cosh(\theta_{\mathrm{rpd}}/2)e_t+i\sinh(\theta_{\mathrm{rpd}}/2)\vec u$, Hermitian of unit norm.
 
 The companion articles supply the pieces:
 
@@ -45,9 +45,9 @@ The state is one particular element of it. Every state of the sector is $\tilde{
 
 ### The anti-Hermitian plane
 
-The material sector is a real four-plane with the opposite signature. An element is $\tilde P_{\Phi}=(iE/c)e_t+\vec p$ with $E$ and $\vec p$ real, and the norm is
+The material sector is a real four-plane with the opposite signature. An element is $\tilde P_{\Phi}=iE e_t+\vec p$ with $E$ and $\vec p$ real, and the norm is
 $$
-N(\tilde P_{\Phi})=\Bigl(\frac{iE}{c}\Bigr)^2+\lvert\vec p\rvert^2=-\frac{E^2}{c^2}+\lvert\vec p\rvert^2 .
+N(\tilde P_{\Phi})=(iE)^2+\lvert\vec p\rvert^2=-E^2+\lvert\vec p\rvert^2 .
 $$
 The form is negative on the temporal axis $ie_t$ and positive on the three spatial directions $\vec e_{\imath}$. This is the sector of four-momenta, of currents and of the field strengths.
 
@@ -63,8 +63,8 @@ A quadratic form and its negative have the same automorphisms. If $g$ preserves 
 
 | | $\mathbb{B}_{\Psi}$ | $\mathbb{B}_{\Phi}$ |
 | --- | --- | --- |
-| the element | $h_te_t+i\vec h$ | $(iE/c)e_t+\vec p$ |
-| the norm | $h_t^2-\lvert\vec h\rvert^2$ | $-E^2/c^2+\lvert\vec p\rvert^2$ |
+| the element | $h_te_t+i\vec h$ | $iE e_t+\vec p$ |
+| the norm | $h_t^2-\lvert\vec h\rvert^2$ | $-E^2+\lvert\vec p\rvert^2$ |
 | the signature | $(1,3)$ | $(3,1)$ |
 | the automorphism group | $O(1,3)$ | $O(3,1)$, the same group |
 | the distinguished direction | the temporal axis, positive | the temporal axis, negative |
@@ -100,7 +100,7 @@ The four-vector of a state is therefore half of a future-pointing timelike vecto
 | the maximally mixed state | $\tfrac12e_t$ | $\tfrac12(1,\vec 0)$ | $\lvert\vec s_{\Psi}\rvert=0$ |
 | a mixed state | $\tfrac12(e_t+i\vec s_{\Psi})$ | $\tfrac12(1,\vec s_{\Psi})$ | $0<\lvert\vec s_{\Psi}\rvert<1$ |
 | a pure state | $\tfrac12(e_t+i\vec u)$ | $\tfrac12(1,\vec u)$ | $\lvert\vec s_{\Psi}\rvert=1$, null |
-| a four-momentum | $(iE/c)e_t+\vec p$ | $(iE/c,\vec p)$ | $N=-m^2c^2$ |
+| a four-momentum | $iE e_t+\vec p$ | $(iE,\vec p)$ | $N=-m^2$ |
 
 The fourth row is the material analogue and it is not the same object. The material element's four-vector has an imaginary temporal component and a fixed negative length; the state's has a real temporal component and a positive length. The two are related by the factor $i$ of the previous section and by nothing else.
 
@@ -178,7 +178,7 @@ Nothing here says that entropy is subjective. The entropy of a state on its own 
 
 The velocity state is the case where the projected image is a familiar object, and the identification is exact. *States, Observables and the Born Weight* proves that a particle of velocity $\vec v$ has the state $\vec s_{\Psi}=-\vec v$, with $N=\tfrac14/\gamma^{2}$ and $\gamma=(1-\vec v^{2})^{-1/2}$. Apply a congruence and project: the result is exactly the Lorentz-transformed velocity, computed by velocity addition, to $3.3\times10^{-16}$ over a hundred draws.
 
-The worked case, with $\vec v=0.5c$ along $\vec e_x$ and a frame boost of $v_{b}=0.6c$ along the same axis. The image has norm $0.1875$, which is $\tfrac14(1-0.25)$ and is the norm of the original element. Divided by its own $2\,\mathrm{Sc}$, it is the state with radius $0.142857$ and norm $0.244898$, and velocity addition gives $v'=(0.5-0.6)/(1-0.3)=-0.142857$. So the projected state is purer than the original, and the element's norm is unchanged.
+The worked case, with $\vec v=0.5$ along $\vec e_x$ and a frame boost of $v_{b}=0.6$ along the same axis. The image has norm $0.1875$, which is $\tfrac14(1-0.25)$ and is the norm of the original element. Divided by its own $2\,\mathrm{Sc}$, it is the state with radius $0.142857$ and norm $0.244898$, and velocity addition gives $v'=(0.5-0.6)/(1-0.3)=-0.142857$. So the projected state is purer than the original, and the element's norm is unchanged.
 
 This removes a possible misreading and it is worth stating in full. The corpus says that a fast particle is in a nearly pure state, and the corpus also says that the congruence preserves the norm. Both are true, and they are statements about two different elements: the projected image, whose norm is $\tfrac14/\gamma'{}^{2}$ and runs, and the image before projection, whose norm is $\tfrac14/\gamma^{2}$ and does not. The two differ by the square of the projection factor, which is exactly the factor that makes velocity addition what it is.
 
@@ -260,9 +260,9 @@ Thomas precession is the differential of this angle along a path. The finite ang
 
 The objection is that a shared group makes the two sectors one theory, and that the ball is then only the velocity space in disguise. The velocity space of the material sector is also a ball, its metric is also the Klein metric, and its isometry group is also the group. If the two balls are the same ball, then purity is speed and the article has established an identification rather than a contrast.
 
-**The answer is that the two balls differ in what fills them, and the difference is measurable.** The material ball is filled by $\vec v$, a vector whose length is fixed by the four-velocity normalisation at every point of the trajectory, and the element is the four-velocity itself, an anti-Hermitian object of norm $-c^2$. The informational ball is filled by $\vec s_{\Psi}$, a vector whose length is the state's own purity, and the element is the state, a Hermitian object of norm $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$. The two agree on the group, on the metric and on the shape; they disagree on the invariant, on the sign of the form and on what a point means.
+**The answer is that the two balls differ in what fills them, and the difference is measurable.** The material ball is filled by $\vec v$, a vector whose length is fixed by the four-velocity normalisation at every point of the trajectory, and the element is the four-velocity itself, an anti-Hermitian object of norm $-1$. The informational ball is filled by $\vec s_{\Psi}$, a vector whose length is the state's own purity, and the element is the state, a Hermitian object of norm $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$. The two agree on the group, on the metric and on the shape; they disagree on the invariant, on the sign of the form and on what a point means.
 
-The disagreement has a number. For a boost of rapidity $\theta_{\mathrm{rpd}}$ the material four-velocity has $\gamma=\cosh\theta_{\mathrm{rpd}}$ and its norm stays at $-c^2$; the informational element has $2\,\mathrm{Sc}=\cosh\theta_{\mathrm{rpd}}$ after the boost, its norm stays at its original value, and the projected state's norm is $\tfrac14\cosh^{-2}\theta_{\mathrm{rpd}}$. The material object needs no projection, because the normalisation is built into the four-velocity and the boost preserves it. The informational object needs one, because its normalisation is a coordinate the boost moves. That is the whole asymmetry, and it is the reason the corpus says mass is pinned twice and normalisation once.
+The disagreement has a number. For a boost of rapidity $\theta_{\mathrm{rpd}}$ the material four-velocity has $\gamma=\cosh\theta_{\mathrm{rpd}}$ and its norm stays at $-1$; the informational element has $2\,\mathrm{Sc}=\cosh\theta_{\mathrm{rpd}}$ after the boost, its norm stays at its original value, and the projected state's norm is $\tfrac14\cosh^{-2}\theta_{\mathrm{rpd}}$. The material object needs no projection, because the normalisation is built into the four-velocity and the boost preserves it. The informational object needs one, because its normalisation is a coordinate the boost moves. That is the whole asymmetry, and it is the reason the corpus says mass is pinned twice and normalisation once.
 
 A second objection is that the Bures metric is the natural metric on states, so the article's group is the wrong group. The answer is that both metrics are natural and they answer different questions. The Bures metric is the metric of distinguishability and its isometry group is the rotation subgroup; the Klein metric is the metric of the group action and its isometry group is the congruence group. A statement about frames must use the second; a statement about measurement must use the first. Confusing them produces exactly the table that puts the running quantity on the norm.
 
@@ -272,7 +272,7 @@ It does not extend the velocity identification beyond the velocity states. The i
 
 **It does not give a dynamics.** A congruence is reversible and preserves the norm; an evolution that changes the norm, which is every thermalisation, is not a congruence. The group therefore describes the frames in which a state may be read, not the process by which it changes. The companion article on the thermal path states the consequence: no orbit of the group is a thermalisation.
 
-It does not give a scale. The algebra carries $c$ through the material sector and carries no mass scale. The mass of a particle enters as the value of the norm, $-m^2c^2$, and not as a parameter of the algebra; the temperature enters as the modulus of the Hamiltonian's vector part. Both are imported, and the corpus records the absence as an open question.
+It does not give a scale. The algebra carries no scale through the material sector and carries no mass scale. The mass of a particle enters as the value of the norm, $-m^2$, and not as a parameter of the algebra; the temperature enters as the modulus of the Hamiltonian's vector part. Both are imported, and the corpus records the absence as an open question.
 
 ## Summary
 

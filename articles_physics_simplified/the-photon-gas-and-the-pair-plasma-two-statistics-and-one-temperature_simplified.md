@@ -5,13 +5,13 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The photon gas contributes two polarisations and $aT^4$; the pair plasma contributes two species with opposite chemical potentials, and neutrality gives $\mu=0$: $\varepsilon_\gamma=aT^{4}$, $n_\gamma=16\pi\zeta(3)(k_BT)^{3}/(c^{3})$, $\varepsilon_{e^{+}e^{-}}=\frac78\varepsilon_\gamma$ and $n_{e^{-}}=\frac34 n_\gamma$ per species, so the mixture has $g_{*}=2+\frac78\times4=5.5$. The pair's total energy is $\frac74\varepsilon_\gamma$ and the mixture's is $(1+\frac74)aT^4=\frac{11}{4}aT^4=g_*\,aT^4/2$.
+**Claim.** The photon gas contributes two polarisations and $aT^4$; the pair plasma contributes two species with opposite chemical potentials, and neutrality gives $\mu=0$: $\varepsilon_\gamma=aT^{4}$, $n_\gamma=16\pi\zeta(3)(k_BT)^{3}$, $\varepsilon_{e^{+}e^{-}}=\frac78\varepsilon_\gamma$ and $n_{e^{-}}=\frac34 n_\gamma$ per species, so the mixture has $g_{*}=2+\frac78\times4=5.5$. The pair's total energy is $\frac74\varepsilon_\gamma$ and the mixture's is $(1+\frac74)aT^4=\frac{11}{4}aT^4=g_*\,aT^4/2$.
 
 ## The Load-Bearing Ideas
 
 ### 1. The photon integral evaluated
 
-The energy density is twice the one-polarisation integral, because the photon has two transverse states. With $\mathrm d^3p=4\pi p^2\mathrm dp$ and $x=cp/k_BT$, so $p=(k_BT/c)x$ and $\mathrm dp=(k_BT/c)\mathrm dx$,
+The energy density is twice the one-polarisation integral, because the photon has two transverse states. With $\mathrm d^3p=4\pi p^2\mathrm dp$ and $x=cp/k_BT$, so $p=(k_BT)x$ and $\mathrm dp=(k_BT)\mathrm dx$,
 
 $$
 \varepsilon_\gamma=2\int\mathrm d^{3}p\frac{cp}{e^{cp/k_BT}-1}
@@ -41,12 +41,12 @@ since $16\pi\zeta(3)=60.42$. The pressure is $p_\gamma=\varepsilon_\gamma/3$, be
 |---|---|---|
 | $n_\gamma$ | $2.733\times10^{-95}$ | $6.042\times10^{1}\times(7.673\times10^{-33})^{3}$ |
 | $\varepsilon_\gamma$ | $5.655\times10^{-127}$ | $aT^{4}$ |
-| $\rho_\gamma=\varepsilon/c^{2}$ | $5.655\times10^{-126}$ | $\varepsilon$ |
+| $\rho_\gamma=\varepsilon$ | $5.655\times10^{-126}$ | $\varepsilon$ |
 | $s_\gamma$ | $9.83\times10^{-95}$ | $\frac43aT^{3}$ |
 
 ### 3. The pair plasma: neutrality and the two integrals
 
-Each species has two spin states, and the electron's number is $n_{e^-}=2\int\mathrm d^3p\,(e^{(E_p-\mu)/k_BT}+1)^{-1}$ with $E_p=\sqrt{p^2c^2+m^2c^4}$; the positron's is the same with $\mu\to-\mu$. Neutrality reads $n(\mu)=n(-\mu)$, and $n(\mu)$ is strictly increasing because differentiating the integrand in $\mu$ multiplies it by $e^{(E-\mu)/k_BT}/(e^{(E-\mu)/k_BT}+1)^2>0$, so $\mu=0$. In the massless limit at $\mu=0$, $E_p=cp$ and
+Each species has two spin states, and the electron's number is $n_{e^-}=2\int\mathrm d^3p\,(e^{(E_p-\mu)/k_BT}+1)^{-1}$ with $E_p=\sqrt{p^2+m^2}$; the positron's is the same with $\mu\to-\mu$. Neutrality reads $n(\mu)=n(-\mu)$, and $n(\mu)$ is strictly increasing because differentiating the integrand in $\mu$ multiplies it by $e^{(E-\mu)/k_BT}/(e^{(E-\mu)/k_BT}+1)^2>0$, so $\mu=0$. In the massless limit at $\mu=0$, $E_p=cp$ and
 
 $$
 n=8\pi(k_BT)^{3}\int_0^\infty\frac{x^{2}\mathrm dx}{e^{x}+1}
@@ -64,7 +64,7 @@ because the Fermi integrals are $(1-2^{-2})\Gamma(3)\zeta(3)=\frac34\cdot2\zeta(
 
 ### 4. The threshold, the mass correction and freeze-out
 
-The mass correction, expanding in $m^2c^4/E^2$, is $n=n_0[1-(\ln2/(3\zeta(3)))(m_ec^2/k_BT)^2]$ with $\ln2/(3\zeta(3))=0.192$, so at $k_BT=2m_ec^2$ the density is low by $0.192/4=4.8$ per cent; the energy's correction has a different coefficient, which is why a massive pair plasma has $p<\varepsilon/3$. The pair threshold is $2m_ec^2=3.340\times10^{-23}$, or $3.351\times10^{-23}$ if all the energy is thermal, but suppression begins at $k_BT=m_ec^2=1.670\times10^{-23}$, that is $T=1.670\times10^{-23}$, because the tail supplies the second half. At $k_BT\ll m_ec^2$ the density is the Boltzmann form $n_{e^-}\approx2(2\pi m_ek_BT)^{3/2}e^{-(m_ec^2-\mu)/k_BT}$, and freeze-out occurs at $k_BT\sim m_ec^2$ divided by a factor of twenty, about $8.17\times10^{-25}$, where $e^{-20}=2.06\times10^{-9}$ leaves about one pair per $10^9$ photons. The observed electron excess is the same order — the baryon-to-photon ratio is $6\times10^{-10}$ — but it is a baryon asymmetry, not a thermal relic; the article states an order, not an identity. The Boltzmann form is the low-temperature tail of the same integral, and the freeze-out temperature is where the tail's exponential begins to cost more than the expansion can supply.
+The mass correction, expanding in $m^2/E^2$, is $n=n_0[1-(\ln2/(3\zeta(3)))(m_ec^2/k_BT)^2]$ with $\ln2/(3\zeta(3))=0.192$, so at $k_BT=2m_ec^2$ the density is low by $0.192/4=4.8$ per cent; the energy's correction has a different coefficient, which is why a massive pair plasma has $p<\varepsilon/3$. The pair threshold is $2m_ec^2=3.340\times10^{-23}$, or $3.351\times10^{-23}$ if all the energy is thermal, but suppression begins at $k_BT=m_ec^2=1.670\times10^{-23}$, that is $T=1.670\times10^{-23}$, because the tail supplies the second half. At $k_BT\ll m_ec^2$ the density is the Boltzmann form $n_{e^-}\approx2(2\pi m_ek_BT)^{3/2}e^{-(m_ec^2-\mu)/k_BT}$, and freeze-out occurs at $k_BT\sim m_ec^2$ divided by a factor of twenty, about $8.17\times10^{-25}$, where $e^{-20}=2.06\times10^{-9}$ leaves about one pair per $10^9$ photons. The observed electron excess is the same order — the baryon-to-photon ratio is $6\times10^{-10}$ — but it is a baryon asymmetry, not a thermal relic; the article states an order, not an identity. The Boltzmann form is the low-temperature tail of the same integral, and the freeze-out temperature is where the tail's exponential begins to cost more than the expansion can supply.
 
 ### 5. The mixture
 

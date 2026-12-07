@@ -34,7 +34,7 @@ is the corner's one mode, its frequency and its silence, with the conditions on 
 
 **Standing.** The charge is $e$, the mass $m_e$, the number density $n$. For $n=3.990\times10^{-75}$ — a metal's
 conduction density — the frequency is $1.892\times10^{-27}$ and the quantum $\frac{1}{2\pi}\omega_p$ is $2.974\times10^{-28}$.
-The corresponding free-space wavelength is $2\pi c/\omega_p=3.332\times10^{27}$.
+The corresponding free-space wavelength is $2\pi/\omega_p=3.332\times10^{27}$.
 
 ## The Solutions
 
@@ -90,8 +90,7 @@ is self-consistent but not electromagnetic. In the full theory the same mode exi
 non-radiating: the plasma oscillation is not a light wave in either theory. The difference is that the full theory
 can in principle radiate through the mode's coupling to the transverse fields at finite $k$, and the corner cannot.
 
-**The decoupled transverse sector.** The transverse modes in the corner have $\omega^{2}=c^{2}k^{2}$ with
-$c\to\infty$, so they are at infinite frequency and decouple from everything. The corner's field sector therefore
+**The decoupled transverse sector.** The transverse modes in the corner have $\omega^{2}=k^{2}$; their speed is the speed of light against the corner's $v\to0$, so they are at infinite frequency and decouple from everything. The corner's field sector therefore
 has one finite-frequency collective mode and no propagating transverse mode. That is the sharpest statement of the
 corner's field spectrum.
 
@@ -204,13 +203,13 @@ the difference between a plasma and a dielectric.
 1. The frequency. $\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$.
 2. The value. $1.892\times10^{-27}$ at $n=3.990\times10^{-75}$.
 3. The energy. $\frac{1}{2\pi}\omega_p=2.974\times10^{-28}$.
-4. The wavelength. $2\pi c/\omega_p=3.332\times10^{27}$.
+4. The wavelength. $2\pi/\omega_p=3.332\times10^{27}$.
 5. The mode's character. Longitudinal; $\nabla\times\mathbf E=0$.
 6. The dispersion. $\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$.
 7. The gap. $\omega\to\omega_p$ as $k\to0$.
 8. The restoring force. $m_e\delta\ddot x=-ne^{2}\delta x/\epsilon_0$.
 9. The ion's role. Fixed at the corner's order.
-10. The transverse sector. $\omega^{2}=c^{2}k^{2}$ with $c\to\infty$, decoupled.
+10. The transverse sector. $\omega^{2}=k^{2}$ with $v\to0$, decoupled.
 11. The silence. No $\mathbf B$ in the corner's equations; the mode is not a light wave.
 12. The full theory's comparison. The same mode, still longitudinal, still non-radiating.
 13. The cutoff. Reflection below $\omega_p$, transmission above.
@@ -228,7 +227,7 @@ mode cannot radiate: the corner has an oscillator and no antenna.
 | $\omega_p$ | $1.892\times10^{-27}$ at $n=3.990\times10^{-75}$ |
 | mode | longitudinal, gapped |
 | dispersion | $\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$ |
-| transverse sector | decoupled at $c\to\infty$ |
+| transverse sector | decoupled at $v\to0$ |
 | radiation | none |
 | cutoff | reflection below $\omega_p$ |
 
@@ -243,7 +242,7 @@ exactly zero radiation channels, and the two facts are the same fact seen from t
 | $n$ | the electron number density |
 | $v_F$ | the Fermi velocity |
 | $\delta n,\delta\mathbf v$ | the fluid's linear perturbations |
-| $\omega^{2}=c^{2}k^{2}$ | the transverse branch, decoupled |
+| $\omega^{2}=k^{2}$ | the transverse branch, decoupled |
 | $c_s$ | the ion sound speed |
 
 ## Further Reading

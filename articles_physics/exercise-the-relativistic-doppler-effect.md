@@ -17,7 +17,7 @@ $$
 \qquad
 \sinh\theta_{\mathrm{rpd}} = \gamma\beta .
 $$
-Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium and $c_0$ its vacuum value; the numerical instance is in vacuum, $c = c_0$.
+Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium; the numerical instance is in vacuum, where $c = 1$.
 
 **What is to be shown.** The problems are: (1) the four-wavevector, its null biquaternion norm, its invariant phase, and an invariant expression for the frequency an observer measures; (2) the boost of the four-wavevector and the general Doppler formula; (3) the longitudinal case; (4) the transverse case — which is in fact *two* inequivalent cases; (5) aberration and the forward cone; (6) a numerical instance and the non-relativistic limit. Each problem is stated and then solved in full; the value of an exercise article is in the solutions.
 
@@ -269,7 +269,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Statement.** (a) For a spectral line of rest wavelength $\lambda_0 = 1.61991\times10^{28}$ (H$\alpha$) and $\beta = 0.10$, tabulate the observed wavelength in the four configurations of Problems 3 and 4. (b) For $\beta = 0.05$, give the Ives–Stilwell fractional shift and compare $1-1/\gamma$ with $\beta^2/2$. (c) Expand the general formula for $\beta\ll1$ and identify the classical and the second-order terms.
 
-**Solution (a).** With ${\jmath}_t = c_0/\lambda_0 = 6.17319\times10^{-29}$ and $\beta = 0.10$ (so $\gamma = 1.0050378$), $\lambda_2 = \lambda_0\,\jmath_t/\jmath_2$:
+**Solution (a).** With ${\jmath}_t = 1/\lambda_0 = 6.17319\times10^{-29}$ and $\beta = 0.10$ (so $\gamma = 1.0050378$), $\lambda_2 = \lambda_0\,\jmath_t/\jmath_2$:
 
 | Configuration | ${\jmath}_2/\jmath_t$ | $\lambda_2$ | Shift |
 |---|---|---|---|
@@ -309,9 +309,9 @@ The following are left to the reader; none is fully worked out above, and the la
 
 4. **Apparent superluminal motion.** Show that a source moving at small angle $\Theta$ to the line of sight — $\Theta$ the angle between the source velocity and the direction from the source to the observer, the same line-of-sight angle as in further problem 5 — has apparent transverse speed
 $$
-v_{\mathrm{app}} = \frac{\beta c\sin\Theta}{1-\beta\cos\Theta} ,
+v_{\mathrm{app}} = \frac{\beta\sin\Theta}{1-\beta\cos\Theta} ,
 $$
-and find the angle that maximises it. (For $\beta = 0.99$ and $\Theta = 0.1$ this gives $v_{\mathrm{app}} = 6.61\,c$.)
+and find the angle that maximises it. (For $\beta = 0.99$ and $\Theta = 0.1$ this gives $v_{\mathrm{app}} = 6.61$.)
 
 5. **The CMB dipole.** An observer moving with velocity $\vec v_b$ through an isotropic blackbody of temperature $T$ sees, in the direction making angle $\Theta$ with $\vec v_b$ (the angle to the line of sight, not to the propagation direction), a blackbody of temperature $T_2 = T\,/\left[\gamma(1-\beta\cos\Theta)\right]$. Expand for small $\beta$ and identify the dipole and quadrupole terms. Why is the observed CMB dipole usually attributed to the observer's motion rather than to a property of the source? (Note that at $\Theta = \pi/2$ this is the case-B redshift $T_2 = T/\gamma$; the apparently conflicting statement that a ray perpendicular to the motion in the *source* frame is blueshifted refers to the source-frame propagation angle, which aberration relates to $\Theta$.)
 
@@ -344,7 +344,7 @@ and find the angle that maximises it. (For $\beta = 0.99$ and $\Theta = 0.1$ thi
 | $i$ | Scalar imaginary, $i^2 = -1$ |
 | $\mathrm{Sc}$ | Scalar projection of a biquaternion |
 | $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
-| $c$, $c_0$ | Speed of light in the medium, and in vacuum |
+| $c$ | Speed of light in the medium; the vacuum value is $1$ |
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position |
 | $\tilde P_{\Phi} = i\omega/c\,e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector, $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$ for light |
 | $\tilde{V}_{\Phi} = \gamma_b(ic\,e_t + \vec v_b)$ | Observer four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ |

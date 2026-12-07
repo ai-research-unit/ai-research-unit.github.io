@@ -87,21 +87,21 @@ The unit of the flow is forced into the centre. For $ic\,\partial_{r'_t}\tilde\X
 For a particle of mass $m$, velocity $\vec v$ and energy $E$, the state is $\frac12(e_t+i\vec s_\Psi)$ with
 
 $$
-\vec s_\Psi=-\vec v,\qquad N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{mc^{2}}{E}\Bigr)^{2},\qquad S_{\mathrm{lin}}(\tilde{Ϛ}_\Psi)=\tfrac12\Bigl(\frac{mc^{2}}{E}\Bigr)^{2}=\tfrac12\gamma^{-2}.
+\vec s_\Psi=-\vec v,\qquad N(\tilde{Ϛ}_\Psi)=\tfrac14\Bigl(\frac{m}{E}\Bigr)^{2},\qquad S_{\mathrm{lin}}(\tilde{Ϛ}_\Psi)=\tfrac12\Bigl(\frac{m}{E}\Bigr)^{2}=\tfrac12\gamma^{-2}.
 $$
 
-Positivity of the state and causality of the momentum are one condition: $\lvert\vec s_\Psi\rvert\le1$ iff $\lvert\vec v\rvert\le c$ iff $E\ge\lvert\vec p\rvert c$ —
+Positivity of the state and causality of the momentum are one condition: $\lvert\vec s_\Psi\rvert\le1$ iff $\lvert\vec v\rvert\le1$ iff $E\ge\lvert\vec p\rvert$ —
 
 $$
 \lvert\vec s_\Psi\rvert<1\ \leftrightarrow\ \text{timelike},\qquad \lvert\vec s_\Psi\rvert=1\ \leftrightarrow\ \text{null, a pure state},\qquad \lvert\vec s_\Psi\rvert>1\ \leftrightarrow\ \text{spacelike, no state} .
 $$
 
-The interval of a state is a quarter of the inverse Lorentz factor squared; the mixedness falls as the particle is made relativistic, and the rest frame is the maximally mixed state. With $r=\tanh\rho$ the boost law is $\rho'=\rho+\theta$: the ball is the Klein model of velocity space, its centre the rest frame, its boundary the speed of light, and a boost a hyperbolic translation. The velocity is read off the state as $\tilde V_\Phi/c=i\,e_t-\vec s_\Psi$. The two sectors are one cone read twice:
+The interval of a state is a quarter of the inverse Lorentz factor squared; the mixedness falls as the particle is made relativistic, and the rest frame is the maximally mixed state. With $r=\tanh\rho$ the boost law is $\rho'=\rho+\theta$: the ball is the Klein model of velocity space, its centre the rest frame, its boundary the speed of light, and a boost a hyperbolic translation. The velocity is read off the state as $\tilde V_\Phi=i\,e_t-\vec s_\Psi$. The two sectors are one cone read twice:
 
 | the fact | material sector | informational sector |
 |---|---|---|
 | the cone | future cone of $N$, four-dimensional | positive cone, half of the same cone |
-| the slice | mass shell $N(\tilde P_\Phi)=-m^{2}c^{2}$ | unit-scalar slice $2\,\mathrm{Sc}=1$ |
+| the slice | mass shell $N(\tilde P_\Phi)=-m^{2}$ | unit-scalar slice $2\,\mathrm{Sc}=1$ |
 | the boundary | light cone | pure states |
 | classifier | timelike, null, spacelike | mixed, pure, not a state |
 | preserved group | $U(1)\cdot SL(2,\mathbb{C})$ for the form | $U(2)$ for the slice |

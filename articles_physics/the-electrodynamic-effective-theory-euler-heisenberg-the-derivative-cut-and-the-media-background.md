@@ -187,7 +187,7 @@ laboratory.
 **The critical field.** $B_{\mathrm c}=m^{2}/ϙ=5.12\times10^{-44}$ is where the expansion parameter is one and the
 effective theory stops being an expansion. Above it the pair production's imaginary part dominates, and the effective
 theory's real part is no longer the whole story. The number follows from the electron's mass and charge:
-$B_{\mathrm c}=m_e^{2}c^{2}/(e/(2\pi))=5.12\times10^{-44}$.
+$B_{\mathrm c}=m_e^{2}/(e/(2\pi))=5.12\times10^{-44}$.
 It is the field at which the cyclotron energy equals the rest energy, and it is the natural unit of the expansion.
 
 **A material medium.** A dielectric background can be written as a modification of the constitutive relations, and the
@@ -212,7 +212,7 @@ The $n$-th term is the $n$-pair amplitude: the proper-time integral is periodic 
 
 **Why the sign is measurable in principle.** The sums differ. In the small-field limit the scalar's series is $\pi^{2}/6=1.644934$ times the prefactor and the fermion's is $\pi^{2}/12=0.822467$; the ratio is two, which is exactly the spin degeneracy, so the *alternation* carries no net suppression at leading order — it changes the series' structure and its next terms, not the leading coefficient.
 
-**The scale.** $E_c=m^{2}c^{3}/(q/(2\pi))=5.12\times10^{-44}$ for the electron, and the exponential's argument is $\pi E_c/E$. At $E=E_c$ the one-pair term is $e^{-\pi}\approx0.043$ and the series converges slowly; below it the exponential suppresses every term. The rate is non-perturbative — $e^{-1/q}$, which no power series in $q$ can produce — and the *form*, not the number, is what the quantised field predicts.
+**The scale.** $E_c=m^{2}/(q/(2\pi))=5.12\times10^{-44}$ for the electron, and the exponential's argument is $\pi E_c/E$. At $E=E_c$ the one-pair term is $e^{-\pi}\approx0.043$ and the series converges slowly; below it the exponential suppresses every term. The rate is non-perturbative — $e^{-1/q}$, which no power series in $q$ can produce — and the *form*, not the number, is what the quantised field predicts.
 
 **What this adds to the effective theory.** The derivative cut of this article truncates the effective action at a fixed order in derivatives. The imaginary part is not a derivative term at all: it is the statement that the truncated effective theory has a *decay channel*, and the channel's statistics dependence is fixed before any cut is chosen.
 

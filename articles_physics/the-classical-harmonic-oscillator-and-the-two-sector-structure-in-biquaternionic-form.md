@@ -46,7 +46,7 @@ and the equation of motion is a statement about its vector part alone. The scala
 For the present article it is enough to take the motion one-dimensional along a fixed direction $\vec u$, so that
 
 $$
-r_x(r'_t)\,\vec e_x+r_y(r'_t)\,\vec e_y+r_z(r'_t)\,\vec e_z = \zeta(r'_t)\,\vec u, \qquad \zeta(r'_t) = A\cos(\omega r'_t/c + \theta_{\mathrm{pha}}),
+r_x(r'_t)\,\vec e_x+r_y(r'_t)\,\vec e_y+r_z(r'_t)\,\vec e_z = \zeta(r'_t)\,\vec u, \qquad \zeta(r'_t) = A\cos(\omega r'_t + \theta_{\mathrm{pha}}),
 $$
 
 with amplitude $A$ and phase $\theta_{\mathrm{pha}}$. The general motion is a superposition of three such one-dimensional motions, or a single one after the orientation of the axes is chosen; nothing in the sector structure depends on the number of dimensions, and the one-dimensional case carries all of it.
@@ -71,7 +71,7 @@ $$
 E = \frac{1}{2}m\left(d\zeta/dt'\right)^{2} + \frac{1}{2}m\omega^2\zeta^2 ,
 $$
 
-and it is conserved, $dE/dt' = 0$, by the equation of motion. With $t'=r'_t/c$ the derivative is against the time; in the normalized variables $x = \zeta$ and $p = md\zeta/dt'$ it reads $E = p^2/(2m) + \tfrac12 m\omega^2x^2$, and in the amplitude normalization below it will take the compact form $\tfrac12 m\omega^2|a|^2$. The energy is a real scalar; its placement in the algebra is the subject of the section "Energy and the Hermitian Form".
+and it is conserved, $dE/dt' = 0$, by the equation of motion. With $t'=r'_t$ the derivative is against the time; in the normalized variables $x = \zeta$ and $p = md\zeta/dt'$ it reads $E = p^2/(2m) + \tfrac12 m\omega^2x^2$, and in the amplitude normalization below it will take the compact form $\tfrac12 m\omega^2|a|^2$. The energy is a real scalar; its placement in the algebra is the subject of the section "Energy and the Hermitian Form".
 
 ## The Complex Amplitude and the Centre
 
@@ -144,15 +144,15 @@ $$
 \tilde{A}_{\Phi}(r'_t) = \exp(-i\theta_{\mathrm{pwt}})\tilde{A}_{\Phi}(0), \qquad a(r'_t) = \exp(-i\theta_{\mathrm{pwt}})a(0),
 $$
 
-Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t/c$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
+Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
 
 so that the trajectory in the centre is a circle of radius $|a|$ traversed at angular rate $\omega$. Multiplying the decomposition $\tilde{A}_{\Phi} = r_x\,e_t + i\varpi\,e_t$ by $\exp(-i\theta_{\mathrm{pwt}})$ and using the centrality of $i$ gives
 
 $$
-r_x(r'_t) = r_{0x}\cos(\omega r'_t/c) + \varpi_0\sin(\omega r'_t/c), \qquad \varpi(r'_t) = \varpi_0\cos(\omega r'_t/c) - r_{0x}\sin(\omega r'_t/c) ,
+r_x(r'_t) = r_{0x}\cos(\omega r'_t) + \varpi_0\sin(\omega r'_t), \qquad \varpi(r'_t) = \varpi_0\cos(\omega r'_t) - r_{0x}\sin(\omega r'_t) ,
 $$
 
-which is the standard solution written with the standard initial conditions. In terms of the momentum, $\varpi(r'_t) = p(r'_t)/(m\omega)$, so this is $r_x(r'_t) = r_{0x}\cos(\omega r'_t/c) + \frac{p_0}{m\omega}\sin(\omega r'_t/c)$ and $p(r'_t) = p_0\cos(\omega r'_t/c) - m\omega r_{0x}\sin(\omega r'_t/c)$.
+which is the standard solution written with the standard initial conditions. In terms of the momentum, $\varpi(r'_t) = p(r'_t)/(m\omega)$, so this is $r_x(r'_t) = r_{0x}\cos(\omega r'_t) + \frac{p_0}{m\omega}\sin(\omega r'_t)$ and $p(r'_t) = p_0\cos(\omega r'_t) - m\omega r_{0x}\sin(\omega r'_t)$.
 
 ### The Generator Lies in the Material Sector
 

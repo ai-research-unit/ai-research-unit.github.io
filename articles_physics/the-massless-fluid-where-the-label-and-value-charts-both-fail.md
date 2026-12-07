@@ -109,7 +109,7 @@ Family one at fixed energy, with the momentum in units of $m$ and the energy in 
 | $0.1$ | $0.01$ | $100$ | $10$ | $0.994987$ |
 | $0.01$ | $10^{-4}$ | $10^{4}$ | $100$ | $0.999950$ |
 
-The columns are one fact read four times: the invariant mass squared, its reciprocal, the frame factor that pays for it, and the speed that follows. The density of this family is not a number of anything: $\lvert N(\tilde P_\Phi)\rvert=m^{2}c^{2}$ is the invariant mass, and its vanishing is the statement that there is no rest frame, not that a medium has emptied.
+The columns are one fact read four times: the invariant mass squared, its reciprocal, the frame factor that pays for it, and the speed that follows. The density of this family is not a number of anything: $\lvert N(\tilde P_\Phi)\rvert=m^{2}$ is the invariant mass, and its vanishing is the statement that there is no rest frame, not that a medium has emptied.
 
 The speed rises from below and the rise is a square root. At fixed energy, $\lvert\vec v\rvert=\sqrt{1-m^{2}/E^{2}}$, which is $0$ at $m=E$, $0.995$ at a tenth of it and $0.99995$ at a hundredth. The last decade of mass is the only one in which the speed is measurably below the unit speed, so the corner is not a place a massive momentum visits; it is a limit it recedes towards.
 
@@ -262,10 +262,10 @@ $$
 \qquad
 \rho_{\mathrm{num}}=\lvert N(\tilde\Xi)\rvert=0 ,
 \qquad
-j_0=c\,\langle\tilde\Xi\rangle_{*}=\tfrac{c}{2}\lvert\varkappa\rvert^{2}\neq0 .
+j_0=\langle\tilde\Xi\rangle_{*}=\tfrac12\lvert\varkappa\rvert^{2}\neq0 .
 $$
 
-A current with no density. The time component is finite while the proper density vanishes, so the product $\gamma\rho_{\mathrm{num}}c$ is finite with $\gamma$ without a value and $\rho_{\mathrm{num}}$ zero: the wave carries a current and has no rest frame, which is the same statement twice. The pair $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$ is continuous at the corner, exactly as the first article proved, and the corner is the case $\rho_{\mathrm{num}}\to0$ at fixed size.
+A current with no density. The time component is finite while the proper density vanishes, so the product $\gamma\rho_{\mathrm{num}}$ is finite with $\gamma$ without a value and $\rho_{\mathrm{num}}$ zero: the wave carries a current and has no rest frame, which is the same statement twice. The pair $(\rho_{\mathrm{num}},\langle\tilde\Xi\rangle_{*})$ is continuous at the corner, exactly as the first article proved, and the corner is the case $\rho_{\mathrm{num}}\to0$ at fixed size.
 
 A density is quadratic in the field, so the only labels it can carry are differences of the labels the amplitude carries: two modes at $k_1$ and $k_2$ beat at $k_2-k_1$ and at nothing else. The corner has one label, so it has no pair and no difference, and $\rho_{\mathrm{num}}=0$ there is the absence of the second label rather than a sum of two terms that happen to cancel. Hence the wave has no interference structure at all, which is why every quantity in this section is constant along it, and why no refinement of the arithmetic can recover a density from it.
 
@@ -274,7 +274,7 @@ A density is quadratic in the field, so the only labels it can carry are differe
 | $N(\tilde\Xi(X))$ | $0$ at every event, forced by the kernel |
 | $\langle\tilde\Xi\rangle_{*}$ | $\tfrac12\lvert\varkappa\rvert^{2}$, constant |
 | $\rho_{\mathrm{num}}$ | $0$ |
-| $j_0$ | $\tfrac{c}{2}\lvert\varkappa\rvert^{2}$ |
+| $j_0$ | $\tfrac12\lvert\varkappa\rvert^{2}$ |
 | $\gamma$ | no value |
 | $\lvert\vec v\rvert$ | no value |
 
@@ -382,7 +382,7 @@ The label chart's failure is a projection and not a divergence. Its least-square
 | $\gamma=E/m$ | the time-dilation factor; finite at $m>0$, absent at the cone |
 | $j_{\imath}$ | the current; $\tfrac12\lvert\varkappa\rvert^{2}(1,\vec u)$ at the corner |
 | $\rho_{\mathrm{num}}=\lvert N\rvert$ | the proper density, the invariant length |
-| $j_0=c\langle\tilde\Xi\rangle_{*}$ | the current's time component |
+| $j_0=\langle\tilde\Xi\rangle_{*}$ | the current's time component |
 
 ## Appendix: The Algebra
 

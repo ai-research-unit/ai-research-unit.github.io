@@ -39,9 +39,8 @@ does — and it does not take the non-relativistic limit, which is another categ
 its rule.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$
-with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the $1/c$ in the time
-slot, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and $h$ enters only through the phase
-$\varsigma$ counted in units of $h$. The velocity is measured in units of $c$, so $v_\mu v_\mu=1$ on shell for the
+with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the time slot carrying no factor, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and $h$ enters only through the phase
+$\varsigma$ counted in units of $h$. The velocity is dimensionless, so $v_\mu v_\mu=1$ on shell for the
 scalar's central class.
 
 ## The Three Charts
@@ -122,7 +121,7 @@ momentum is $\partial\varsigma-ϙ A$, and only the second is the velocity.
 is $\vec v=(\nabla\varsigma-ϙ\vec A)/m$. The London equation is this line with the phase frozen,
 $\vec j=-(ϙ^{2}n/m)\vec A$, and the Meissner effect is the resulting screening. Taking the curl gives
 $\nabla\times\vec j=-(ϙ^{2}n/m)\vec B$, and Ampere's law turns that into
-$\nabla^{2}\vec B=(ϙ^{2}n/m)\vec B$, whose decay length is $\lambda=c/\omega_p$. At the copper density
+$\nabla^{2}\vec B=(ϙ^{2}n/m)\vec B$, whose decay length is $\lambda=1/\omega_p$. At the copper density
 $n=5.652\times10^{-75}$ the plasma frequency is $\omega_p=2.216\times10^{-27}$, so
 $\lambda=4.443\times10^{26}$.
 
@@ -235,7 +234,7 @@ theorem with the canonical momentum in place of the mechanical one.
 **The sound speed.** For a degenerate electron gas $p=\frac15nmv_F^{2}$ and $\epsilon=nmc^{2}$, so
 $c_s^{2}=\mathrm dp/\mathrm d\epsilon=v_F^{2}/3$. At the copper density $v_F=5.237\times10^{-3}$
 gives $c_s=3.035\times10^{-3}$. The factor $\frac13$ is the same tracelessness that gives the photon
-gas $p=\epsilon/3$; a non-relativistic gas trades it for $\frac53$ in $p(n)$ and recovers $\frac13$ only at $v_F\to c$.
+gas $p=\epsilon/3$; a non-relativistic gas trades it for $\frac53$ in $p(n)$ and recovers $\frac13$ only at $v_F\to1$.
 
 **The two-fluid limit.** Below a critical temperature a charged condensate and a normal component coexist, and the
 condensate's phase is rigid while the normal component's is not. The model is the superconductivity's, and it is a
@@ -298,7 +297,7 @@ the background's charge cancels the carrier's.
 
 It is not the non-relativistic limit. The non-relativistic fluid is another category's, and its equations are this
 article's expanded in $v$ with the spin added. The expansion changes the mass shell from $v_\mu v_\mu=1$ to
-$E=mc^{2}+p^{2}/2m$ and turns the Lorentz force into its electric and magnetic pieces; it does not change the chart
+$E=m+p^{2}/2m$ and turns the Lorentz force into its electric and magnetic pieces; it does not change the chart
 structure.
 
 It is not a derivation. The derivation is [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html),
@@ -321,7 +320,7 @@ two phases of one field, and the corpus's two-fluid model is two fields.
 9. The sound speed. $c_s=v_F/\sqrt{3}=3.035\times10^{-3}$ at copper density.
 10. The plasma frequency. $\omega_p^{2}=\sumϙ^{2}Q_f^{2}n_f/m_f$; copper gives $2.216\times10^{-27}$.
 11. The photon energy. $\omega_p=2.216\times10^{-27}$ is $3.529\times10^{-28}$ as a frequency.
-12. The London depth. $\lambda=c/\omega_p=4.443\times10^{26}$.
+12. The London depth. $\lambda=1/\omega_p=4.443\times10^{26}$.
 13. The Debye length. $1.703\times10^{28}$ at $T=2.816\times10^{-29}$, $n=6.650\times10^{-84}$.
 14. The neutrality. $\sum_fQ_fn_f=0$; the multi-fluid rule is one flow each, one field, one constraint.
 
@@ -342,7 +341,7 @@ two-field model.
 | symbol | meaning |
 |---|---|
 | $n$ | the number density, $\psi^{\natural}\psi$ |
-| $v_\mu$ | the fluid velocity, in units of $c$ |
+| $v_\mu$ | the fluid velocity, dimensionless in these units |
 | $\varsigma$ | the phase, the velocity's potential |
 | $j_\mu$ | the current, $ϙ nv_\mu$ |
 | $\Pi$ | the pressure per unit number density, $\partial_\mu\Pi=(1/n)\partial_\mu p$ |
