@@ -166,7 +166,7 @@ The reality of the phase function is inherited as well. A real $\Gamma$ keeps $\
 **In polar variables a rate is a pairing of two parameters of the word, and a central connection cannot make one.** The word carries eight real parameters; a rate is one of the pairings among them, and the free count is the number of independent pairings the equation actually uses. The covariant bracket adds the connection as
 
 $$
-\mathcal{A}^{\mathrm{gco}}_{\mu}=\mathcal{A}_{\mu}+\frac{2\pi\,\mathrm i\varkappa}{h}A_{\mu},
+\mathcal{A}^{\mathrm{gco}}_{\mu}=\mathcal{A}_{\mu}+2\pi\,\mathrm i\varkappa\,A_{\mu},
 $$
 
 and in the time slot this is a central imaginary — a scalar multiple of the identity. **A scalar multiple of the identity commutes with every parameter, so it cannot pair two distinct ones**, and the rate list is the free one, term for term. The coupling therefore changes exactly one object — the velocity, which becomes mechanical — and the count of eight parameters against fewer than eight rates is untouched. **That neutrality is the algebraic content of "minimal coupling adds no term": a central element is invisible to the rate structure**, which is why the same one-line count appears for the scalar, the spinor and the fluid.

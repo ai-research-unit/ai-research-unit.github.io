@@ -85,7 +85,7 @@ S_W[\tilde U]=\beta\sum_{n}\sum_{\imath<\jmath}\left(1-\frac{2}{N}\mathrm{Re}\,\
 \beta=\frac{2N}{\kappa^{2}} ,
 $$
 
-with the weight $\exp\big(-\frac{2\pi}{h}S_W\big)$ and the coupling $\kappa=\frac{2\pi ϙ}{h}$ of the companion articles. The action is real, bounded below, and invariant, because twice the scalar part of a unit quaternion lies in $[-2,2]$ and the scalar part of a plaquette is invariant under the congruence action.
+with the weight $\exp\big(-2\pi\,S_W\big)$ and the coupling $\kappa=2\pi ϙ$ of the companion articles. The action is real, bounded below, and invariant, because twice the scalar part of a unit quaternion lies in $[-2,2]$ and the scalar part of a plaquette is invariant under the congruence action.
 
 **The continuum limit of the plaquette.** On a smooth link $U_{\imath}=\exp(ia\kappa\mathcal{A}_{\imath})$, the plaquette is $\exp(ia^{2}\kappa F_{\imath\jmath})$ to leading order, and the deficit is the curvature squared:
 
@@ -205,7 +205,7 @@ Reconstruction turns the correlations into a relativistic theory per component, 
 |---|---|
 | $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a}T_a$ | Connection, Hermitian generators $T_a=\tfrac12ie_a\in\mathbb{B}_{\Psi}$ |
 | $F_{\imath\jmath}=\partial_{\imath}\mathcal{A}_{\jmath}-\partial_{\jmath}\mathcal{A}_{\imath}+i\kappa[\mathcal{A}_{\imath},\mathcal{A}_{\jmath}]$ | Curvature |
-| $\kappa=\frac{2\pi ϙ}{h}$ | Coupling of the companion articles |
+| $\kappa=2\pi ϙ$ | Coupling of the companion articles |
 | $\tilde U_{\imath}=\exp(ia\kappa\mathcal{A}_{\imath})$ | Link variable; unit quaternion for $SU(2)$ |
 | $\tilde U_{\imath\jmath}$ | Plaquette, product of four links around an elementary square |
 | $S_W=\beta\sum(1-\frac{2}{N}\mathrm{Re}\,\mathrm{Sc}\,\tilde U_{\imath\jmath})$, $\beta=2N/\kappa^{2}$ | Wilson action and its normalization |

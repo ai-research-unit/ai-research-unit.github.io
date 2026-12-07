@@ -10,7 +10,7 @@
 ### 1. Stationary phase, and the powers of the action quantum
 
 $$
-Z[J]=\int\mathcal{D}\Xi\exp\Bigl(\frac{2\pi i}{h}S[\Xi]+\frac{2\pi i}{h}\int J\Xi\Bigr)=\int\mathcal{D}\Xi\exp\Bigl(\frac{2\pi i}{h}\bigl(S[\Xi]+\int J\Xi\bigr)\Bigr).
+Z[J]=\int\mathcal{D}\Xi\exp\Bigl(2\pi iS[\Xi]+2\pi i\int J\Xi\Bigr)=\int\mathcal{D}\Xi\exp\Bigl(2\pi i\bigl(S[\Xi]+\int J\Xi\bigr)\Bigr).
 $$
 
 The stationary points solve $\frac{\delta S}{\delta\Xi}+J=0$ — the Euler–Lagrange equation with the source; at $J=0$ the condition is $\delta S=0$, the classical equation. Writing $\Xi=\Xi_{\mathrm{c}}+\eta$ and expanding,
@@ -19,7 +19,7 @@ $$
 S[\Xi]=S[\Xi_{\mathrm{c}}]+\tfrac12\bigl\langle\eta,S^{(2)}[\Xi_{\mathrm{c}}]\eta\bigr\rangle+O(\eta^{3}),
 $$
 
-so the leading term is the classical action and the first correction is the determinant of the second variation $S^{(2)}$ — stage $2$'s leftover, the one-loop term. The expansion parameter is $\frac{1}{2\pi}$, and this is where a factor is easily lost: the corpus's exponent is $\frac{2\pi}{h}S$, so a term of order $(\frac{1}{2\pi})^{L}$ carries $L$ closed loops. Writing the parameter as $h$ alone is wrong by $2\pi$ in a comparison of numerical coefficients, so the article counts in $\frac{1}{2\pi}$ and calls it the action quantum. The loop count is the graph's cycle rank, $L=I-V+1$ ($I$ internal lines, $V$ vertices):
+so the leading term is the classical action and the first correction is the determinant of the second variation $S^{(2)}$ — stage $2$'s leftover, the one-loop term. The expansion parameter is $\frac{1}{2\pi}$, and this is where a factor is easily lost: the corpus's exponent is $2\pi\,S$, so a term of order $(\frac{1}{2\pi})^{L}$ carries $L$ closed loops. Writing the parameter as $h$ alone is wrong by $2\pi$ in a comparison of numerical coefficients, so the article counts in $\frac{1}{2\pi}$ and calls it the action quantum. The loop count is the graph's cycle rank, $L=I-V+1$ ($I$ internal lines, $V$ vertices):
 
 | order in $\frac{1}{2\pi}$ | the object | what it is |
 |---|---|---|

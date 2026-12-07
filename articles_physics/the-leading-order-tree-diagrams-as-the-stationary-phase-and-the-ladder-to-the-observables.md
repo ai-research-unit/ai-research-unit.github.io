@@ -22,8 +22,8 @@ The strongest objection, and the answer to each half. *Tree diagrams and the cla
 The path integral is an oscillating integral with a large parameter, so its leading behaviour is its saddle. With the corpus's weight,
 
 $$
-Z[J]=\int\mathcal D\Xi\;\exp\Bigl(\frac{2\pi i}{h}S[\Xi]+\frac{2\pi i}{h}\int J\Xi\Bigr)
-=\int\mathcal D\Xi\;\exp\Bigl(\frac{2\pi i}{h}\bigl(S[\Xi]+\!\int J\Xi\bigr)\Bigr),
+Z[J]=\int\mathcal D\Xi\;\exp\Bigl(2\pi iS[\Xi]+2\pi i\int J\Xi\Bigr)
+=\int\mathcal D\Xi\;\exp\Bigl(2\pi i\bigl(S[\Xi]+\!\int J\Xi\bigr)\Bigr),
 $$
 
 the stationary points solve
@@ -42,7 +42,7 @@ $$
 
 so the leading term is the classical action and the first correction is the determinant of $S^{(2)}$. That determinant is [stage $2$'s leftover](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html), and it is the one-loop term.
 
-The expansion parameter is $\frac{1}{2\pi}$, and this is where a factor is easily lost. The corpus's exponent is $\frac{2\pi}{h}S$, so a term of order $\bigl(\frac{1}{2\pi}\bigr)^{L}$ carries $L$ closed loops. Writing the parameter as $h$ alone is right up to the $2\pi$ and wrong by it in a comparison of numerical coefficients; the article therefore counts in $\frac{1}{2\pi}$ and calls it the action quantum.
+The expansion parameter is $\frac{1}{2\pi}$, and this is where a factor is easily lost. The corpus's exponent is $2\pi\,S$, so a term of order $\bigl(\frac{1}{2\pi}\bigr)^{L}$ carries $L$ closed loops. Writing the parameter as $h$ alone is right up to the $2\pi$ and wrong by it in a comparison of numerical coefficients; the article therefore counts in $\frac{1}{2\pi}$ and calls it the action quantum.
 
 ## The Tree Series and the Classical Solution
 

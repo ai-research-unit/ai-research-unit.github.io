@@ -112,7 +112,7 @@ ACTION = re.compile(
     # -- (x+h), (x+ih) -- is a difference quotient, and /h after a closing
     # parenthesis is that step divided out, so both are left to the reader.
     r"|\\frac\{(?![^{}]*h\s*\))[^{}]{1,40}\}\{\s*h\s*\}"
-    r"|(?<!\))/\s*h(?![A-Za-z_])"
+    r"|(?<!\))/\s*h(?:\s*\^\s*\{?\s*\d+\s*\}?)?(?![A-Za-z_])"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*c(?![A-Za-z])"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*\\nu"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*f(?![A-Za-z])"

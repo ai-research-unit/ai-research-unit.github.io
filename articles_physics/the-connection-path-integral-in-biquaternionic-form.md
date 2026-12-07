@@ -252,7 +252,7 @@ The fixing condition itself has a natural biquaternionic form. The scalar part $
 
 ## The Coupled Scalar's Exponent: One Substitution, Two Interaction Shapes
 
-**The coupled Klein–Gordon path integral carries the connection inside the exponent, in the phase's gradient.** The exponent is the free one with $\partial_{\imath}\theta_{\mathrm{pha}}$ replaced by $\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi\varkappa}{h}A_{\imath}$, so the coupling is not an added term but a substitution in the exponent's kinetic piece — the path-integral image of the one-object count.
+**The coupled Klein–Gordon path integral carries the connection inside the exponent, in the phase's gradient.** The exponent is the free one with $\partial_{\imath}\theta_{\mathrm{pha}}$ replaced by $\partial_{\imath}\theta_{\mathrm{pha}}+2\pi\varkappa\,A_{\imath}$, so the coupling is not an added term but a substitution in the exponent's kinetic piece — the path-integral image of the one-object count.
 
 **Two interaction shapes follow, and they enter at different places.** A quartic self-coupling is a potential in the exponent and becomes a vertex in the expansion; the derivative coupling to the connection sits in the same exponent and changes the Gaussian's covariance, so it cannot be treated as a vertex without a counterterm. **That difference is the reason the two shapes must be counted separately**: one is a term added to the weight, the other is a change in what the weight is Gaussian in, and only the second moves the propagator.
 

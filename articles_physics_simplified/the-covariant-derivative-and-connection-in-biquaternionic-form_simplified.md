@@ -56,7 +56,7 @@ A first-order equation on a single field does not close on a second-order equati
 
 ### 7. A central connection multiplies no rate
 
-A rate is a pairing of two parameters of the word. The connection enters as $\mathcal A^{\mathrm{gco}}=\mathcal A+\frac{2\pi i\varkappa}{h}A$, which in the time slot is a **central** imaginary — commuting with everything, it **cannot pair two parameters**. So the rate list is the free one and exactly **one object** changes: the velocity.
+A rate is a pairing of two parameters of the word. The connection enters as $\mathcal A^{\mathrm{gco}}=\mathcal A+2\pi i\varkappa\,A$, which in the time slot is a **central** imaginary — commuting with everything, it **cannot pair two parameters**. So the rate list is the free one and exactly **one object** changes: the velocity.
 
 ## What the Article Does Not Claim
 

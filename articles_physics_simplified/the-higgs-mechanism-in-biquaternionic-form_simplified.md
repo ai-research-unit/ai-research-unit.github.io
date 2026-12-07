@@ -62,14 +62,14 @@ One external treatment claims to close the sector without a symmetry-breaking sc
 ## Five-Sentence Summary
 
 1. The scalar is the complex central field $\xi e_t$, its potential has a circle of minima at $|\xi|=v/\sqrt2$, and the radial mode has $m_h^2=2\beta v^2$ while the phase has no potential.
-2. At the vacuum the covariant derivative is proportional to the connection, so the invariant kinetic term becomes a Proca mass term with $M_A^2=(2\pi)^2Q^2v^2/h^2$, that is $M_A=2\pi Qv/h$, independent of $\beta$.
+2. At the vacuum the covariant derivative is proportional to the connection, so the invariant kinetic term becomes a Proca mass term with $M_A^2=(2\pi)^2Q^2v^2$, that is $M_A=2\pi Qv$, independent of $\beta$.
 3. The would-be Goldstone phase is a redundant direction removed by the unitary fixing condition, and its removal shifts the connection by exactly the gradient that becomes its longitudinal polarisation.
 4. The degree-of-freedom count balances as $2+2=1+3=4$, because one scalar mode ceases to be independent and one longitudinal polarisation is gained, and the two are the same event.
 5. The framework's scalar is central and cannot break $\mathrm{SU}(2)$, so the electroweak case is a gap; the Gsponer–Hurni claim removes the scalar from mass generation instead, at the cost of assuming the electroweak sector identical to the Standard Model.
 
 ## One-Sentence Version
 
-In the biquaternion algebra the abelian Higgs mechanism is exact — a central scalar's vacuum makes the covariant derivative proportional to the connection, giving $M_A=2\pi Qv/h$ and a balanced $2+2=1+3$ count — but the framework's scalar is central and so cannot break $\mathrm{SU}(2)$, leaving the electroweak case as its visible gap.
+In the biquaternion algebra the abelian Higgs mechanism is exact — a central scalar's vacuum makes the covariant derivative proportional to the connection, giving $M_A=2\pi Qv$ and a balanced $2+2=1+3$ count — but the framework's scalar is central and so cannot break $\mathrm{SU}(2)$, leaving the electroweak case as its visible gap.
 
 ## What This Simplification Omits
 
