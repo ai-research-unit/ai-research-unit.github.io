@@ -256,9 +256,9 @@ The integral distributes over the five blocks and changes nothing inside them.
 | $\mathcal L_{0}$ | Higgs kinetic, vector masses and potential | $S_{0}$ | the $(v+h)^2$ squares are untouched |
 | $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ | the Yukawa matrix and its h.c. are untouched |
 | $\mathcal L_{1,\mathrm{top}}$ | $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ | the total derivative integrates to a surface term |
-| dimension of each block | $ML^{-1}T^{-2}$ | $ML^{2}T^{-1}$ | the measure and the conversion contribute $L^{3}T$, the dimension of $h$ |
+| dimension of each block | $ML^{-1}T^{-2}$ | $ML^{3}T^{-2}=1$ | the measure contributes four lengths, and one factor of the speed is one |
 
-The one entry that changes is a dimension, and it changes by the measure. Everything that counts blocks is untouched; the only thing the integral does is multiply by $d^{4}r_{\Phi}$ and sum, and the only consequence is that a density becomes an action, which is the density times $L^{3}T$.
+The one entry that changes is a dimension, and it changes by the measure. Everything that counts blocks is untouched; the only thing the integral does is multiply by $d^{4}r_{\Phi}$ and sum, and the only consequence is that a density becomes an action, which is the density times $L^{4}$.
 
 The action is closed under the block decomposition. A density of five blocks whose pieces all carry the density's dimension integrates to five block actions; there is no term of the action that is not the integral of a block or of a total derivative. A reader who wants to enumerate the action enumerates the density and writes one integral sign in front of each block.
 
@@ -268,7 +268,7 @@ The invariance remark. The density before a gauge is fixed is a gauge scalar: a 
 
 **1. The block check.** Five blocks in the density, five block actions in the integral. The sum is finite and each block is separately integrable, so the decomposition is preserved term by term. No coefficient is changed, and no block is added or removed.
 
-**2. The dimensional check.** $[\mathcal L]=1$, $[d^{4}r_{\Phi}]=1$, so $[S]=1$ and the exponent $2\pi S$ is a pure number. In the parent's SI grading the same statement is $[\mathcal L]=ML^{-1}T^{-2}$ and $[d^{4}r_{\Phi}]=L^{4}$, which meet as $ML^{2}T^{-1}$, the dimension of the action. If the density had dimension three or five the check would fail and the theory would not be renormalisable at dimension four.
+**2. The dimensional check.** $[\mathcal L]=1$, $[d^{4}r_{\Phi}]=1$, so $[S]=1$ and the exponent $2\pi S$ is a pure number. In the SI grading the same statement is $[\mathcal L]=ML^{-1}T^{-2}$ and $[d^{4}x]=L^{3}T$, which meet as $ML^{2}T^{-1}$, the dimension of the action. If the density had dimension three or five the check would fail and the theory would not be renormalisable at dimension four.
 
 **3. The invariance check.** The density before a gauge is fixed is a gauge scalar: a gauge transformation is a field redefinition at each point and leaves it unchanged, and the integral over a region with a fixed metric is a scalar because the measure is invariant. The display is written after the gauge is fixed, in unitary gauge, so its gauge invariance is not manifest — it is one representative of the scalar and not the scalar itself. **Global symmetries integrate the same way**: a total derivative of a current integrates to a surface term, and that is Noether's theorem read as a statement about the action.
 

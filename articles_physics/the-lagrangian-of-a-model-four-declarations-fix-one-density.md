@@ -566,9 +566,9 @@ The symmetries of the action are the central phase, giving the material-sector c
 
 | Symbol | Meaning |
 |---|---|
-| $S = \int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi}$ | Action; a real Lorentz scalar, of dimension $ML^{2}T^{-1}$ |
+| $S = \int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi}$ | Action; a real Lorentz scalar, of dimension $ML^{3}T^{-2}=1$ |
 | $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ | The measure: four lengths, of dimension $L^{4}$; the fourth coordinate is $r'_{t}=t'$ and not a time |
-| $1$ | The conversion $TL^{-1}$ that stands once in front of the action and turns an energy times a length into an action |
+| $1$ | The conversion $TL^{-1}$ of the older writing, which turned an energy times a length into an action; it is one, so no factor stands in front of the integral |
 | $[\mathcal L]=ML^{-1}T^{-2}$ | The density's dimension: an energy per volume |
 | $\delta S = 0$ | Stationary-action principle; variations vanish on the boundary |
 | $\langle d\tilde R_\Phi\rangle_{\natural} = d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}$ | Quaternionic norm of the displacement; $=-dr'^2_t+d\vec r^{2}$ |

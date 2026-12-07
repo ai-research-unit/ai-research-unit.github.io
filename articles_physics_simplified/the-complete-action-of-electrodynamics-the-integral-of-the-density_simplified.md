@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-complete-action-of-electrodynamics-the-integral-of-the-density.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The action is the four-volume integral of the density, $S=\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, with $\theta=2\pi S$ dimensionless and $[S]=ML^{2}T^{-1}$; the integral is linear and changes no count, the dimension is fixed twice over, and only the integral supports the corpus's operations.
+**Claim.** The action is the four-volume integral of the density, $S=\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, with $\theta=2\pi S$ dimensionless and $[S]=ML^{3}T^{-2}=1$; the integral is linear and changes no count, the dimension is fixed twice over, and only the integral supports the corpus's operations.
 
 ## The Load-Bearing Ideas
 
@@ -17,14 +17,14 @@ changes no coefficient, adds no row, removes none. The density is local, the int
 
 ### 2. The dimension
 
-The measure is one length per coordinate, the conversion turns a temporal length into a time, and the density is an energy per volume:
+The measure is one length per coordinate, the temporal coordinate is a length already, and the density is an energy per volume:
 $$
-[\mathrm d^{4}r_{\Phi}]=L^{4},\quad[1/c]=TL^{-1},\quad[\mathcal L_{\mathrm{em}}]=ML^{-1}T^{-2},
+[\mathrm d^{4}r_{\Phi}]=L^{4},\quad[\mathcal L_{\mathrm{em}}]=ML^{-1}T^{-2},
 $$
 $$
-[S]=TL^{-1}\cdot ML^{-1}T^{-2}\cdot L^{4}=ML^{2}T^{-1}.
+[S]=ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2}.
 $$
-The conversion and measure together are $L^{4}\cdot TL^{-1}=L^{3}T$, the four-volume of the older writing: $L^{-1}$ against $L^{3}$ leaves $L^{2}$, $T^{-2}$ against $T$ leaves $T^{-1}$, and the mass is untouched. The four appears twice — four coordinates, three inverse lengths divided out — and no row is multiplied by four. The object is $S$, dimension $ML^{3}T^{-2}=[h][c]$, a joule-metre; the division removes that velocity. $h$ and $\frac{1}{2\pi}$ differ by $2\pi$, so $\theta=2\pi S$ is a pure number. The exponents can be read as a table — density $ML^{-1}T^{-2}$, measure $L^{4}$, conversion $TL^{-1}$, action $ML^{2}T^{-1}$ — and the last row is the product of the first three, which is the only arithmetic the slot performs.
+$L^{-1}$ against $L^{3}$ leaves $L^{2}$, $T^{-2}$ stays, and the mass is untouched; the grading is one factor of $L/T$, the speed, away from an action, and that factor is one. The older writing printed it as a conversion $[1/c]=TL^{-1}$ and reached $ML^{2}T^{-1}$ directly; the two gradings are the same number, and each is 1. The four appears twice — four coordinates, three inverse lengths divided out — and no row is multiplied by four. The object is $S$, dimension $ML^{3}T^{-2}$; divided by $2\pi$ it gives the pure number $\theta=2\pi S$. The exponents can be read as a table — density $ML^{-1}T^{-2}$, measure $L^{4}$, action $ML^{3}T^{-2}$ — and the last row is the product of the first two, which is the only arithmetic the slot performs.
 
 ### 3. The value on two configurations
 
@@ -60,17 +60,17 @@ In the $\mathbb{B}$ frame the measure is $\mathrm d^{4}r$; in the $\mathbb{B}_{\
 ## Five-Sentence Summary
 
 1. The action is $\int_\Omega\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, with the density an energy per volume, the measure four lengths, the conversion and $\Omega$ the region.
-2. The dimension is $L^{4}\cdot TL^{-1}\cdot ML^{-1}T^{-2}=ML^{2}T^{-1}$, so $\theta=2\pi S$ is a pure number.
-3. The integral is $S$, a joule-metre; no division remains.
+2. The dimension is $ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2}=1$, so $\theta=2\pi S$ is a pure number.
+3. The integral is $S$, an action times a speed of one; no division remains.
 4. On a plane wave $F^{2}=0$ and $S=0$ everywhere; on a Coulomb field $S=-ϙ^{2}T/(8\pi r_0)$ and the energy is $+ϙ^{2}/(8\pi r_0)$.
 5. The boundary carries the total derivatives, and variation, exponentiation, the Legendre transform and continuation act on the integral, never the density.
 
 ## One-Sentence Version
 
-Integrating the electrodynamic density over four material lengths with the conversion in front gives an action of dimension $ML^{2}T^{-1}$ whose boundary carries the total derivatives and whose functional alone supports variation, exponentiation, the Legendre transform and continuation.
+Integrating the electrodynamic density over four material lengths gives an action of dimension $ML^{3}T^{-2}=1$ whose boundary carries the total derivatives and whose functional alone supports variation, exponentiation, the Legendre transform and continuation.
 
 ## What This Simplification Omits
 
-- The fuller conventions, the piece-by-piece table, the SI restatement, the two-frames prose, the boundary's physical reading, the sign-vacuum discussion, the fourteen checks, the notation summary, the summary, and the further reading.
+- The fuller conventions, the piece-by-piece table, the older writing's conversion factor, the two-frames prose, the boundary's physical reading, the sign-vacuum discussion, the fourteen checks, the notation summary, the summary, and the further reading.
 
-Kept: the expression with its four pieces and linearity; the dimension count with the four-volume reading, the twice-appearing four and the joule-metre; the plane-wave and Coulomb evaluations with their signs; the boundary term and the $\theta$ total derivative; the variation, path-integral weight, Legendre transform and Euclidean continuation; frame invariance; and the sign convention.
+Kept: the expression with its four pieces and linearity; the dimension count with the four-volume reading and the twice-appearing four; the plane-wave and Coulomb evaluations with their signs; the boundary term and the $\theta$ total derivative; the variation, path-integral weight, Legendre transform and Euclidean continuation; frame invariance; and the sign convention.

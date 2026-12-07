@@ -47,7 +47,7 @@ The five blocks are the density's own — the strong and electroweak contributio
 | $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ |
 | $\mathcal L_{1,\mathrm{top}}$ | the $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ |
 
-### 2. The measure, the conversion, and the dimension
+### 2. The measure and the dimension
 
 The measure is four lengths: $d^{4}r_\Phi=dr'_t\,dr_x\,dr_y\,dr_z$, the product of the four coordinates of the material four-position, each a length. The older writing $d^{4}x=dt\,d^{3}x=dr'_t\,d^{3}r=d^{4}r_\Phi$ shows that the two displays are the same number.
 
@@ -60,10 +60,10 @@ $$
 and the density is an energy per volume, $[\mathcal{L}]=ML^{-1}T^{-2}$, so
 
 $$
-[S]=[\mathcal{L}][d^{4}r_\Phi]=ML^{-1}T^{-2}\cdot L^{4}=ML^{2}T^{-1},
+[S]=[\mathcal{L}][d^{4}r_\Phi]=ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2},
 $$
 
-the dimension of an action, which in these units is the pure number $1$. The measure is $L^{4}$, a four-volume, and it meets the density as the four-volume did.
+an action times a speed, and the speed is one, so this is the dimension of an action and the pure number $1$. The measure is $L^{4}$, a four-volume, and it meets the density as the four-volume did; no conversion stands between them, because the temporal coordinate is a length already.
 
 Units are honest: the action is a pure number, the constant of action is $1$, and it is written $\frac{1}{2\pi}$ when a factor of $2\pi$ is explicit, never given a private name.
 
@@ -124,9 +124,9 @@ The loop expansion is an expansion in the constant of action, $\Gamma=S+\frac{1}
 | $\mathcal L_{0}$ | Higgs kinetic, vector masses and potential | $S_{0}$ | the $(v+h)^2$ squares are untouched |
 | $\mathcal L_{1/2\otimes0}$ | the chiral Yukawa couplings | $S_{1/2\otimes0}$ | the Yukawa matrix and its h.c. are untouched |
 | $\mathcal L_{1,\mathrm{top}}$ | $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ | the total derivative integrates to a surface term |
-| dimension of each block | $ML^{-1}T^{-2}$ | $ML^{2}T^{-1}$ | the measure and conversion contribute $L^{3}T$ |
+| dimension of each block | $ML^{-1}T^{-2}$ | $ML^{3}T^{-2}$ | the measure contributes the three extra lengths |
 
-The one entry that changes is a dimension, and it changes by the measure. Everything that counts blocks is untouched; the only consequence is that a density becomes an action, which is the density times $L^{3}T$.
+The one entry that changes is a dimension, and it changes by the measure. Everything that counts blocks is untouched; the only consequence is that a density becomes an action, which is the density times $L^{4}$.
 
 The invariance remark: the density before a gauge is fixed is a gauge scalar, and the display is one representative of that scalar in unitary gauge, so its gauge invariance is not manifest.
 
@@ -134,13 +134,13 @@ The invariance remark: the density before a gauge is fixed is a gauge scalar, an
 
 1. The action is the five-block density integrated over four lengths, with the integrand unchanged from the density article.
 2. By linearity it is the sum of five block actions, one per spin block plus the topological term.
-3. Its dimension is fixed by the measure $L^{4}$, the conversion $TL^{-1}$ and the density $ML^{-1}T^{-2}$, giving $ML^{2}T^{-1}$, the dimension of $h$.
+3. Its dimension is fixed by the measure $L^{4}$ and the density $ML^{-1}T^{-2}$, giving $ML^{3}T^{-2}$, an action times a speed of one; the temporal coordinate is a length, so no conversion stands in front of the integral.
 4. The integral adds a functional, a variational principle, a phase coupling with $2\pi S$ an angle, and boundary data, and adds no parameter, vertex, field or block.
 5. Total derivatives integrate to surface terms, which is why they are not separate blocks and why the vacuum angle is a parameter of the action, while the tower above dimension four changes the value of $S$ and not its dimension.
 
 ## One-Sentence Version
 
-The action is the integral of the five-block density; linearity keeps the five blocks and changes only the dimension, from an energy per volume to a joule-second.
+The action is the integral of the five-block density; linearity keeps the five blocks and changes only the dimension, from an energy per volume to the action.
 
 ## What This Simplification Omits
 

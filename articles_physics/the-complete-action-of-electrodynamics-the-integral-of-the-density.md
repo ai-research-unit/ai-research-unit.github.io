@@ -80,8 +80,8 @@ one; the order of the density is a property of the integrand and never of the in
 
 ## The Dimension
 
-The measure is one factor per coordinate, each a length, $[\mathrm d^{4}r_{\Phi}]=L^{4}$. The conversion turns a
-temporal length into a time, $[1/c]=TL^{-1}$. The density is an energy per volume,
+The measure is one factor per coordinate, each a length, $[\mathrm d^{4}r_{\Phi}]=L^{4}$; the temporal coordinate is
+a length already, so no conversion stands between the measure and the density. The density is an energy per volume,
 
 $$
 [\mathcal L_{\mathrm{em}}]=\frac{ML^{2}T^{-2}}{L^{3}}=ML^{-1}T^{-2},
@@ -90,20 +90,19 @@ $$
 and therefore
 
 $$
-[S]=TL^{-1}\cdot ML^{-1}T^{-2}\cdot L^{4}=ML^{2}T^{-1},
+[S]=ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2}.
 $$
 
-a joule-second: an energy times a time, a momentum times a length. The conversion and the measure together are
-$L^{4}\cdot TL^{-1}=L^{3}T$, a volume times a time — the four-volume of the older writing — and they meet the density
-exactly as the four-volume did: the $L^{-1}$ of the density against the $L^{3}$ leaves $L^{2}$, the $T^{-2}$ against
-the $T$ leaves $T^{-1}$, and the mass is untouched because neither factor carries one.
+The $L^{-1}$ of the density against the $L^{3}$ leaves $L^{2}$, the $T^{-2}$ stays, and the mass is untouched because
+neither factor carries one. The grading is one factor of $L/T$, the speed, away from an action; that factor is one and
+is not printed. The older writing printed it: it divided the temporal length by $c$, $[1/c]=TL^{-1}$, which carried
+$L^{4}$ to $L^{3}T$ and reached $ML^{2}T^{-1}$ directly. The two gradings are the same number, and each is one.
 
 | quantity | the exponents |
 |---|---|
 | $\mathcal L_{\mathrm{em}}$ | $ML^{-1}T^{-2}$ |
 | $\mathrm d^{4}r_{\Phi}$ | $L^{4}$ |
-| $1/c$ | $TL^{-1}$ |
-| $S$ | $ML^{2}T^{-1}$ |
+| $S$ | $ML^{3}T^{-2}$ |
 
 **The number four appears twice and is a parameter neither time.** Once as the four coordinates of $\tilde R_{\Phi}$,
 once in the length count of the density, where three inverse lengths are divided out. No row is multiplied by four,
@@ -115,11 +114,11 @@ own:
 $$
 \int_\Omega\mathrm d^{4}r_{\Phi}\,\mathcal L=S,
 \qquad
-\left[\int\mathrm d^{4}r_{\Phi}\,\mathcal L\right]=LT^{-1}\cdot ML^{2}T^{-1}=ML^{3}T^{-2},
+\left[\int\mathrm d^{4}r_{\Phi}\,\mathcal L\right]=ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2},
 $$
 
-an action times a velocity, $[h][c]$: an energy times a length, a joule-metre. The velocity in it is the speed of
-light and nothing else, and it is one, so the four-volume integral and the action are the same number.
+an action times a velocity, and the velocity is the speed of light and nothing else. It is one, so this grading and
+the action's $ML^{2}T^{-1}$ are the same number, and the four-volume integral and the action are the same number.
 
 **The action is one constant** in these units: the action $S$ has the same dimensions as the quantum, so $[2\pi S]=1$.
 The angle $\theta=2\pi S$ is dimensionless, and that is the only place the
@@ -313,9 +312,10 @@ argued.
 ## Checks
 
 1. The integral. Four-volume; $\mathrm d^{4}r$ or $\mathrm d^{4}r_{\Phi}$.
-2. The frame factor. The conversion in the material frame; $L^{4}\cdot TL^{-1}=L^{3}T$.
-3. The dimension. $[S]=ML^{2}T^{-1}$; $\theta$ dimensionless.
-4. The measure alone. $S$, dimension $ML^{3}T^{-2}$, a joule-metre.
+2. The frame factor. The temporal coordinate is a length in the material frame, so the measure is $L^{4}$ and no
+   conversion stands beside it.
+3. The dimension. $[S]=ML^{3}T^{-2}=1$; $\theta$ dimensionless.
+4. The measure alone. The integral of four lengths and a density is $ML^{3}T^{-2}$, an action times a speed of one.
 5. Linearity. $S=\sum_kS^{(k)}$; no count changed.
 6. The plane wave. $F^{2}=0$ pointwise, $S=0$ over every region.
 7. The Coulomb field. $S=-ϙ^{2}T/(8\pi r_0)$; energy $+ϙ^{2}/(8\pi r_0)$.
@@ -341,7 +341,7 @@ the overall sign is fixed by the positivity of the energy.
 
 | symbol | meaning |
 |---|---|
-| $S$ | the action, $ML^{2}T^{-1}$ |
+| $S$ | the action, $ML^{3}T^{-2}$ |
 | $\mathcal L_{\mathrm{em}}$ | the density, $ML^{-1}T^{-2}$ |
 | $\mathrm d^{4}r_{\Phi}$ | the material-frame measure, $\mathrm dr'_{t}\,\mathrm d^{3}r$ |
 | $\theta$ | $2\pi S$ |
