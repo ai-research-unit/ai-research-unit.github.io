@@ -12,26 +12,6 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ---
 
--
-
-## Summary of Notation
-
-| symbol | meaning |
-|---|---|
-| $\tilde\Xi$ | the material field, an element-valued map on spacetime |
-| $\tilde\Sigma$ | the log of the field, $\tilde\Xi=e^{\tilde\Sigma}$ |
-| $\tilde\varsigma_\Psi$ | the state, $\tfrac12(e_t+i\vec s_\Psi)$ |
-| $D$ | the fluctuation operator: second variation of $S$ at the saddle, species coefficient absorbed |
-| $\mathrm{Ld}(A)$ | $\ln\det A$, the log-determinant |
-| I1 to I6 | the identity ledger, Section 4 |
-| $\mathcal{D}(M)$ | the determinant line of $M$, with $\mathcal{D}(AB)=\mathcal{D}(A)\otimes\mathcal{D}(B)$ |
-| $\boldsymbol{\theta}$ | the variational one-form $\delta\mathrm{Ld}$ |
-| $\mathcal{A}_\mu$ | the connection $\tilde\Xi^{-1}\partial_\mu\tilde\Xi$ |
-| $N$ | the norm, equals $\det$ on the matrix model |
-| $P$ | the plaquette $ABA^{-1}B^{-1}$, whose reverse is $P^{-1}$ |
-| $\Gamma$ | the effective action |
-
-**On the file.** This note is pure ASCII by construction: no em dashes, no section sign, no en dashes, nothing outside the ASCII range. Earlier drafts carried typographic dashes and a section sign, which a downstream reader decoding as CP1252 saw as mojibake. That is fixed at the source rather than documented as a transfer artefact.
 
 ## Notation
 
@@ -61,35 +41,43 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 5. at internal dimension two the ordering is invisible to **every gauge invariant**, because the only order-sensitive trace is the plaquette and the plaquette is identically orientation-blind at $2\times2$ (Section 9 of the second note).
 
 
+**On the file.** This note is pure ASCII by construction: no em dashes, no section sign, no en dashes, nothing outside the ASCII range. Earlier drafts carried typographic dashes and a section sign, which a downstream reader decoding as CP1252 saw as mojibake. That is fixed at the source rather than documented as a transfer artefact.
+
 ## 1. The Question, and Why the Two Descriptions Look Like an Expansion
 
 **One system described twice.** Every computation in the corpus returns a number and then explains it in two parts. The first part says where the field sits: which configuration, which value at which event, which stationary point. The second says what the fluctuations about that configuration do: which modes, which masses, which determinant. The corpus calls the first the classical description and the second the quantum one. The names are the corpus's; this note does not invent them and does not amend them.
 
-**The reason the two parts look like an expansion.** A saddle-point evaluation of a path integral returns a leading weight and a determinant,
+### The identity cannot name its own terms, and the names come from outside
+
+**Before asking which reading is right, one fact about the equation itself, because it decides what the question can even be.** The equation is
+
+$$
+\mathrm{Ld}\bigl(e^{\tilde\Sigma}D\bigr)=\operatorname{tr}\tilde\Sigma+\ln\det D ,
+$$
+
+and its right side is invariant under exchanging the two terms:
+
+$$
+\mathrm{Ld}(AB)=\mathrm{Ld}(A)+\mathrm{Ld}(B)=\mathrm{Ld}(B)+\mathrm{Ld}(A) .
+$$
+
+**Nothing in the algebra distinguishes the field from the fluctuation.** Call the fluctuation term the classical description and the field term the quantum one, and the identity is satisfied exactly as before: it is a statement that two numbers add, and it has no slot for the word "classical". **So the labels are not read off the identity; they are supplied to it.** Everything the note later says about *which* term is which is therefore an input, and the only question worth asking is what kind of input it is.
+
+**Why the corpus uses these two names, stated plainly rather than deferred.** They are inherited from the saddle-point derivation, where one term genuinely is the weight of a saddle and the other genuinely is its first correction; the corpus keeps the names and applies them to the two factors that play those roles. **The inheritance is the whole content of the labels.** Where the corpus's classical term is a norm-built density, the first factor plays the saddle-weight role and the name is earned. Where the density is not norm-built, or where the saddle does not exist, the first factor still multiplies and the name is only a habit. Section 5 makes this into a test rather than a remark.
+
+**The identity is general; the reading of its two terms is not**, and Section 5 separates the reading into three claims with a test apiece.
+
+**The reason the two parts look like an expansion.** A saddle-point evaluation returns a leading weight and a determinant,
 
 $$
 \ln Z \;=\; \ln\bigl(\text{weight of the saddle}\bigr)\;+\;\bigl(\text{determinant of the fluctuations}\bigr)\;+\;\cdots ,
 $$
 
-and in units where the coupling counts the loops the two pieces sit at consecutive orders. The natural reading, and the one almost every textbook teaches, is that the first piece is the leading term of a series, the second is its first correction, and the dots are the rest of the series. On that reading the two descriptions are **two terms of one expansion**, they are ordered, they are approximate, and the cross terms between them are small because the expansion parameter is small. That reading is the default, and the purpose of this note is to show that at the level of the free layer it is the wrong reading.
-
-**What the corpus already has, which makes the default reading doubtful.** The corpus does not carry the field as an element of the algebra. It carries the **logarithm** of the field: $\tilde\Xi=e^{\tilde\Sigma}$, with $\tilde\Sigma$ the variable in which the equations are written. So the first piece of the answer is a logarithm of the field's own value. And the second piece, the determinant, is a logarithm of an operator. Two logarithms, one of a field and one of an operator. That coincidence is the whole question: **if both descriptions are logarithms, are they logarithms of two factors of one product?**
-
-**The two readings, and how they can be told apart.** They are not the same claim, and the difference is testable rather than rhetorical.
-
-| | expansion reading | factorisation reading |
-|---|---|---|
-| what the two descriptions are | consecutive terms of a series | logarithms of two factors of one product |
-| how many terms there are | infinitely many | exactly two |
-| the cross term between them | small, and suppressed by the expansion parameter | **absent**, exactly, at every order |
-| what the labels mean | truncation points | directions in which one function is differentiated |
-| what would refute it | a large higher-order term | a nonzero cross term at any order |
-
-**The one observation that decides it.** An expansion and a factorisation are distinguished by their cross term, and the cross term is a second derivative. If the answer is a sum of a function of one object and a function of the other, the mixed second derivative vanishes identically, not approximately. That is a statement that can be checked in one line of algebra once the two objects have been named, and the rest of this note is the naming and the check.
+and in units where the coupling counts the loops the two pieces sit at consecutive orders. The natural reading, and the one almost every textbook teaches, is that the two descriptions are two terms of one series: ordered, approximate, with a cross term suppressed by the expansion parameter. **The factorisation reading is the other one**: the two descriptions are the logarithms of two factors of one product, exactly two, with the labels naming directions in which one function is differentiated. The two readings are told apart by their cross term, and the cross term is a second derivative -- so a nonzero mixed derivative at any order refutes the second reading, and a large higher-order term refutes the first. That test is available here because the corpus already carries the field as a logarithm, in the expression $e^{\tilde\Sigma}$ that the whole product structure is built on.
 
 ### Where this departs from the mainstream, and what the departure costs
 
-**The comparison is between two answers to one question, not between two formulas for one object.** The question is: what is the classical description of a configuration? Mainstream scalar theory answers it one way and this note answers it another, and the second answer is not a correction to the first. The table states both answers side by side; the paragraphs after it take the rows in groups and say what each difference buys and costs.
+**The comparison is between two answers to one question, not between two formulas for one object.** The question is: what is the classical description of a configuration? Mainstream scalar theory answers it one way and this note another, and the second answer is not a correction to the first. The paragraphs after the table take the rows in groups and say what each difference buys and costs.
 
 | question | mainstream scalar theory | this note |
 |---|---|---|
@@ -99,16 +87,16 @@ and in units where the coupling counts the loops the two pieces sit at consecuti
 | does it require boundary data | yes, to single out the solution | no |
 | what fixes the split from the quantum part | a parameter in the measure, order by order | nothing: the split is an identity |
 | does the split hold exactly | asymptotically, with a remainder | identically, with no remainder |
-| what is the quantum object | $\tfrac12\ln\det D$ | $\ln\det D$ |
-| is the quantum object local | no | no |
+| what is the quantum object | $\tfrac12\ln\det D$, one half per real bosonic mode | $\ln\det D$, with the species coefficient supplied separately (Section 4) |
+| is the quantum object local | no | **no: both columns agree here** |
 
 **"What is the classical object", the row that decides the rest.** Mainstream's answer is a functional of a whole history: the configuration must be known everywhere, and the equation solved, before the number exists. This note's answer is a field: read the determinant at a point, take its logarithm, and the value is there. **These are not two candidates for one job. They are objects of different kinds**, and the table puts them side by side only because ordinary usage gives both of them the name "the classical description". The consequence is the first thing a reader should check: this note is **not** proposing an alternative formula for the saddle action. It is proposing a different object under the same name.
 
 **"Is that object local", "does it require the field equation", "does it require boundary data": three rows, one gain.** A pointwise object is available before anything is solved, at a single event, with no boundary conditions supplied. **That is what makes the split of Section 5 an identity instead of an expansion**: a pointwise object multiplies pointwise, multiplication composes multiplicatively, and a log-determinant adds. Nothing is exchanged, nothing is limited, and no remainder is discarded, because there is no series to truncate.
 
-**The price sits on the same three rows, and it is exact.** A local object cannot be an on-shell functional. Whatever a calculation needs from the saddle action -- its value, its stationarity, its role as a weight in an integral -- must be recovered by integrating and going on shell, which is a separate step and is not part of the identity. **The note buys definiteness and gives up the on-shell condition.** A reader who needs the saddle action will not find it here; a reader who needs a classical term that exists at a point, before any equation is solved, will.
+**The price sits on the same three rows, and it is exact: a local object cannot be an on-shell functional.** Whatever a calculation needs from the saddle action -- its value, its stationarity, its role as a weight -- must be recovered by integrating and going on shell, a separate step that is not part of the identity. **The note buys definiteness and gives up the on-shell condition.** A reader who needs the saddle action will not find it here; a reader who needs a classical term that exists at a point, before any equation is solved, will.
 
-**"What fixes the split" and "does the split hold exactly": the trade the whole note is about.** In the mainstream the two pieces are separated by a parameter that counts loops, so the separation is a truncation: exact term by term, with a remainder that is dropped. Here nothing orders the two pieces, so nothing is dropped. **The word "quantum" therefore names a factor, not a smallness**, and the two readings of the word part company exactly when the fluctuation term is not small -- which is the regime this note's own checks live in.
+**"What fixes the split" and "does the split hold exactly": the trade the whole note is about.** In the mainstream the two pieces are separated by a parameter that counts loops, so the separation is a truncation: exact term by term, with a remainder dropped. Here nothing orders the two pieces, so nothing is dropped, and **the word "quantum" names a factor rather than a smallness** -- the two readings part company exactly when the fluctuation term is not small, which is the regime this note's own checks live in.
 
 **"What is the quantum object" and "is the quantum object local": the two rows where nothing changes.** The log-determinant of the fluctuation operator is the mainstream's object and this note's, and it is nonlocal in both columns; the only difference is the coefficient, one half for bosons. **The departure is entirely on the classical side.** A reader who expects a new determinant, a new regulator or a new measure will not find one in this note.
 
@@ -155,9 +143,11 @@ With the value complex, $\Xi_t$, the density is the sum of the two real densitie
 
 **The first two are the case this note is written for.** In them the field is a single algebra element, the saddle is one configuration, and the second variation is an operator of the kind Section 3 defines.
 
-**The third changes the shape of the object and not its kind.** The fluctuation operator is a block matrix, the gauge directions make it singular before gauge-fixing, and gauge-fixing adds a second determinant with its own operator. Section 5's identity is unaffected, because it holds for singular matrices as well; but the sentence "the second factor is $D$" becomes "the second factor is $D$ times the ghost operator", which is one factor more than the note's boxed equation displays.
+**The third changes the shape of the object and not its kind.** The fluctuation operator is a block matrix, one block per matter multiplet and one for the connection, and **the gauge directions make it singular before anything is fixed**: the Hessian has zero modes, so its determinant vanishes and the log-determinant diverges. Verified on the smallest case, a six-site open chain whose gauge Hessian is a graph Laplacian: one zero mode, determinant zero. Gauge-fixing repairs this by adding a second determinant, that of the ghost operator, and a compensating sign per real bosonic mode. **Section 5's identity is unaffected, because it holds for singular matrices as well** --- a zero eigenvalue sends both sides to minus infinity together. What changes is the sentence "the second factor is $D$", which becomes "the second factor is $D$ times the ghost operator": one factor more than the boxed equation displays, and one that has no counterpart on the classical side.
 
-**The fourth changes the kind.** Varying the action jointly in the metric and the field gives a second variation that is a two-by-two block matrix, and the coupling $\xi_R R\,h^{2}$ makes the off-diagonal block nonzero: the metric and the field fluctuate into each other. There is no split of the action into "where the field sits" and "what fluctuates about it", because the background and the fluctuation are the same variables. Section 5 says what survives and what does not.
+**The fourth changes the kind.** Varying the action jointly in the metric and the field gives a second variation that is a two-by-two block matrix, and the coupling $\xi_R R\,h^{2}$ makes the off-diagonal block nonzero: the metric and the field fluctuate into each other. There is no split of the action into "where the field sits" and "what fluctuates about it", because the background and the fluctuation are the same variables.
+
+**Two reasons the fourth case is not a technicality.** The first is that the saddle may not exist: the Euclidean Einstein-Hilbert action is unbounded below along conformal rescalings of the metric -- the conformal factor problem -- so the configuration is chosen rather than found, and "the saddle" in the definition of $D$ has no referent. The second is that even where a saddle is chosen, the metric is both background and fluctuation, so the second factor of the product is not a fluctuation operator acting on a fixed background. **Section 5 says what survives and what does not**: the algebra survives, and the reading of the two factors does not.
 
 **The field is carried in the log chart, and the substitution is free in one line.** The corpus writes the field as an exponential and does its work in the exponent. The substitution is legitimate because of a single theorem: a diffeomorphism of the field space carries stationary points to stationary points, so varying before and after the change of variable gives the same equations. No computation with the density is needed and none can fail. The hypothesis is met off the null cone, where the exponential is locally invertible; it degenerates exactly where two eigenvalues of the exponent differ by a nonzero multiple of $2\pi i$, which is the wall already met in Section 4.
 
@@ -251,7 +241,9 @@ $$
 
 with $W$ the total winding number. Measured: $0.00$ with the spectrum inside the strip, and $6.283185=2\pi$ with one eigenvalue at $\operatorname{Im}\lambda=4.0$.
 
-**The corpus is protected here structurally, not by luck.** $\tilde\Sigma_\Phi$ is anti-Hermitian, so its spectrum is the pair $\pm i\theta$: the two eigenvalues wind in opposite directions and the total winding vanishes identically, measured as $0.000000$ for $\theta$ up to $7.0$, well beyond $\pi$. What can wind is the imaginary part of the trace component $\tilde\Sigma_t$, and the condition that it does not is exactly the admissibility condition for the log variable stated in [The Action, the Field Equations, and the Admissibility of the Log Variable](the-action-the-field-equations-and-the-admissibility-of-the-log-variable.html). The branch caveat is therefore not a defect introduced by this note: it is the corpus's own condition, encountered a second time.
+**The corpus is protected here structurally, not by luck, and the protection is a property of two dimensions.** $\tilde\Sigma_\Phi$ is anti-Hermitian, so its spectrum is the pair $\pm i\theta$: the two eigenvalues wind in opposite directions and the total winding vanishes identically, measured as $0.000000$ for $\theta$ up to $7.0$, well beyond $\pi$.
+
+**Why the vanishing is automatic here and not in general.** The spectrum is purely imaginary for any anti-Hermitian matrix, but the winding cancels only if the spectrum is symmetric about the origin. On $2\times2$ there is nowhere for a third eigenvalue to sit, so symmetry is automatic and the cancellation is forced. On a larger anti-Hermitian matrix the winding is the sum over all eigenvalues, symmetry is a condition rather than a theorem, and a net winding becomes possible. **The corpus is $2\times2$, so the case that could fail does not arise; a reader carrying this argument to a larger algebra should not assume the cancellation.** What can wind is the imaginary part of the trace component $\tilde\Sigma_t$, and the condition that it does not is exactly the admissibility condition for the log variable stated in [The Action, the Field Equations, and the Admissibility of the Log Variable](the-action-the-field-equations-and-the-admissibility-of-the-log-variable.html). The branch caveat is therefore not a defect introduced by this note: it is the corpus's own condition, encountered a second time.
 
 
 
@@ -299,25 +291,13 @@ $$
 
 identically, in every dimension, for every pair. **The two descriptions do not mix because a separated sum has no mixed partial**, not because a cross term is small.
 
-**The same result in exponential form, which is the shortest way to write it.** Every operator whose spectrum avoids the negative axis is an exponential, $D=e^{\ln D}$, and the boxed line becomes
+**The shortest way to write it: the log-determinant of a product of two exponentials is the sum of the two exponents' traces**, $\mathrm{Ld}(e^{\tilde\Sigma}e^{\ln D})=\operatorname{tr}\tilde\Sigma+\operatorname{tr}\ln D$, which is the boxed line with both factors put in the same form. It is the same statement and it is worth having because it shows that the split needs no determinant identity beyond I3: two exponentials multiply, and one logarithm turns the product into a sum.
 
-$$
-\mathrm{Ld}\bigl(e^{\tilde\Sigma}\,e^{\ln D}\bigr)=\operatorname{tr}\tilde\Sigma+\operatorname{tr}\ln D .
-$$
-
-**The log-determinant of a product of two exponentials is the sum of the two exponents' traces.** This is exact although the two exponentials do not compose as operators: their product is not the exponential of the sum of the exponents, and the discrepancy is large at operator level. The trace cannot see it, by I5.
-
-**Three readings of $\ln D$ are in use** --- the generator, the object Jacobi's formula differentiates, and a proper-time integral of exponentials --- and the second note separates them. The third is what makes that note's regulator problem a property of $\ln D$ and not of the regulator.
+**Three readings of $\ln D$ are in use, and they are the generator, the object Jacobi's formula differentiates, and a proper-time integral** --- $X$ with $e^{X}=D$; the object whose variation is $\operatorname{tr}(D^{-1}\delta D)$; and $\int ds\,s^{-1}e^{-sD}$ --- and the second note separates them. The third is what makes that note's regulator problem a property of $\ln D$ and not of the regulator.
 
 ### What the equation does not say, and the three claims bundled in one sentence
 
-**The identity is symmetric under exchanging its own two terms.** Nothing in $\det(AB)=\det A\,\det B$ distinguishes the field from the fluctuation:
-
-$$
-\mathrm{Ld}(AB)=\mathrm{Ld}(A)+\mathrm{Ld}(B)=\mathrm{Ld}(B)+\mathrm{Ld}(A).
-$$
-
-**So the equation cannot tell you which term is the classical description.** Call the fluctuation term classical and the field term quantum and the identity is satisfied exactly as before: it is a statement that two numbers add, and it has no slot for the word "classical". The algebra supplies a split. The names are imported from outside, and the import is what has to be checked.
+**The identity is symmetric under exchanging its own two terms**, as Section 1 states and proves: $\mathrm{Ld}(AB)=\mathrm{Ld}(B)+\mathrm{Ld}(A)$, and nothing in the algebra distinguishes the field from the fluctuation. **So the equation cannot tell you which term is the classical description.** Call the fluctuation term classical and the field term quantum, and the identity is satisfied exactly as before: it is a statement that two numbers add, and it has no slot for the word "classical". The labels are supplied to the identity, not read off it, and what this section does is say what kind of supply they are.
 
 **The sentence "this is the classical/quantum split" is really three claims, and they fail independently.**
 
@@ -351,12 +331,6 @@ so the field enters it only through its determinant. The determinant is multipli
 
 ## What comes next
 
-**The answer is complete at Section 5 and the note stops there on purpose.** Three things are left, and none of them qualifies the identity.
-
-1. **The variational form.** The split is a statement about a number; its derivative is a statement about a one-form, and the one-form decomposes into two pieces, one per factor.
-2. **Why the object is a line.** The primary object is a determinant line, and the datum the operator carries and the line does not is exactly a change of basis.
-3. **The price.** The second factor is a functional determinant, and a functional determinant is divergent. A single proper-time cutoff is not multiplicative, and the working rule is to regulate the fluctuation only.
-
-Each is the subject of a section of [the second note](the-line-the-loop-and-the-falsifier-what-the-split-buys-and-costs.html), together with the falsifier and the indexed measurements.
+**The answer is complete at Section 5 and the note stops there on purpose.** Three things are left, and none of them qualifies the identity: the **variational** form of the split, which is a statement about how the number moves when the two factors move independently; the reason the primary object is a **line** rather than an operator, the extra datum being exactly a change of basis; and the **price**, that the second factor is a divergent functional determinant which a single proper-time cutoff does not regulate multiplicatively, so the working rule is to regulate the fluctuation only. Each is a section of [the second note](the-line-the-loop-and-the-falsifier-what-the-split-buys-and-costs.html), together with the falsifier and the indexed measurements.
 
 **One sentence to carry away.** The classical and the quantum are the two derivatives of one function, taken in two directions; they do not mix because a separated sum has no mixed partial; and the reason the sum is separated is that the density is a function of the field's norm, which is a decision this corpus makes and a generic scalar theory does not.

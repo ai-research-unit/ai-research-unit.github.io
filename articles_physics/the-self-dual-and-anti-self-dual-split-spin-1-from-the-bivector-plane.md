@@ -21,10 +21,10 @@ The conventions are those of the companion articles. The algebra is $\mathbb{B} 
 
 $$
 \tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A, \qquad
-\tilde{F} = (\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi} - \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}\right) = i\vec E - c\vec B,
+\tilde{F} = (\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi} - \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}\right) = i\vec E - \vec B,
 $$
 
-with $\vec H$ the magnetic field and $\vec B = \mu\vec H$ the magnetic induction, and $c = 1/\sqrt{\epsilon\mu}$ the speed of light in the medium. The normalization of the potential is the one for which the two expressions for $\tilde{F}$ in the display agree, a constant multiple of $\tilde{A}_{\Phi}$ being absorbed in it; the field strength itself is fixed unambiguously by the tensor formula $F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\partial R_{\jmath} A_{\imath}$, as the companion field-strength article records. The Lorentz rotor acts by conjugation, $\tilde{Q}\mapsto\tilde{U}_{\mathrm{lor}}\tilde{Q}\tilde{U}_{\mathrm{lor}}^{*}$, and the material interval is $\langle\tilde Q\rangle_\natural$ with $Q_t=i q'_t$.
+with $\vec H$ the magnetic field and $\vec B = \mu\vec H$ the magnetic induction. The fields here are vacuum fields, $\epsilon=\mu=1$, so $c=1$; the medium form of the same display, $i\vec E-c\vec B$, is on the companion field-strength article, and every $c$ below is $1$. The normalization of the potential is the one for which the two expressions for $\tilde{F}$ in the display agree, a constant multiple of $\tilde{A}_{\Phi}$ being absorbed in it; the field strength itself is fixed unambiguously by the tensor formula $F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\partial R_{\jmath} A_{\imath}$, as the companion field-strength article records. The Lorentz rotor acts by conjugation, $\tilde{Q}\mapsto\tilde{U}_{\mathrm{lor}}\tilde{Q}\tilde{U}_{\mathrm{lor}}^{*}$, and the material interval is $\langle\tilde Q\rangle_\natural$ with $Q_t=i q'_t$.
 
 The companion articles, and what each supplies, are the following.
 
@@ -78,13 +78,13 @@ That the two are the same six-dimensional real space is not a coincidence of dim
 The field-strength biquaternion of the companion article is a pure vector,
 
 $$
-\tilde{F} = i\vec E - c\vec B \;\in\; \mathbb{B}_{V},
+\tilde{F} = i\vec E - \vec B \;\in\; \mathbb{B}_{V},
 $$
 
 with imaginary electric part and real magnetic part, and it is obtained from the four-potential by differentiation. This object carries all six real components of $(\vec E,\vec B)$, and the standard complex combination
 
 $$
-\vec N = \vec E + ic\,\vec B, \qquad \tilde{F} = i\vec N,
+\vec N = \vec E + i\vec B, \qquad \tilde{F} = i\vec N,
 $$
 
 is the Riemann–Silberstein vector. The identification of $\vec N$ with a complex three-vector is precisely the identification of a real two-form with an element of the complex vector part, and it is the identification that makes the self-dual split transparent: the complex structure that appears in $\vec N$ is the algebra's scalar imaginary, and it is the same complex structure that defines the Hodge dual, as the next section shows.
@@ -96,7 +96,7 @@ is the Riemann–Silberstein vector. The identification of $\vec N$ with a compl
 The Hodge dual of a field is defined on the fields themselves, by its action on the pair $(\vec E,\vec B)$,
 
 $$
-\star(\vec E,\vec B) = \left(c\vec B, -\frac{\vec E}{c}\right), \qquad \star^2 = -1 ,
+\star(\vec E,\vec B) = \left(\vec B, -\vec E\right), \qquad \star^2 = -1 ,
 $$
 
 which is the $\theta_{\mathrm{dua}} = \pi/2$ case of the duality rotation used in the companion article on the field-strength biquaternion and its invariants, at the real duality angle $\theta_{\mathrm{dua}}$. On the Riemann–Silberstein vector the dual is multiplication by $-i$,
@@ -105,7 +105,7 @@ $$
 \star\vec N = -i\vec N,
 $$
 
-because $\star(\vec E+ic\vec B) = c\vec B - i\vec E = -i(\vec E+ic\vec B)$. Since $\tilde{F} = i\vec N$, the same statement holds on the field-strength biquaternion up to the overall constant:
+because $\star(\vec E+i\vec B) = \vec B - i\vec E = -i(\vec E+i\vec B)$. Since $\tilde{F} = i\vec N$, the same statement holds on the field-strength biquaternion up to the overall constant:
 
 $$
 \boxed{\;\star\tilde{F} = -i\,\tilde{F}\;}.
@@ -116,22 +116,22 @@ $$
 The identity is worth checking without the Riemann–Silberstein shortcut, because the sign is the place where a convention can hide. The dual acts on the two halves as
 
 $$
-\star\vec E = c\vec B, \qquad \star\vec B = -\frac{\vec E}{c},
+\star\vec E = \vec B, \qquad \star\vec B = -\vec E,
 $$
 
 so that
 
 $$
 \star\tilde{F}
-= i\,\star\vec E - c\,\star\vec B
-= ic\vec B + \vec E .
+= i\,\star\vec E - \star\vec B
+= i\vec B + \vec E .
 $$
 
 On the other hand
 
 $$
--i\tilde{F} = -i\left(i\vec E - c\vec B\right)
-= \vec E + ic\vec B,
+-i\tilde{F} = -i\left(i\vec E - \vec B\right)
+= \vec E + i\vec B,
 $$
 
 which is the same. The identity $\star = -i$ therefore holds for every field, with no assumption on the field's time dependence or on the wavevector.
@@ -170,7 +170,7 @@ and they decompose the complexified vector part into two three-dimensional compl
 The subtlety is that the real vector part is already complex, with the scalar imaginary supplying its complex structure. On $\mathbb{B}_{V}$ itself the dual is therefore the scalar $-i$, every element carries that one eigenvalue, and the split is invisible. The complexification that the projectors require is a second, external complexification: one allows coefficients in a new unit, the $i$ of the projectors, which is distinct from the algebra's $i$ in $\star\tilde{F}=-i\tilde{F}$, so that the complexified vector part is $\mathbb{C}\otimes_\mathbb{R}\mathbb{B}_{V}$, of complex dimension six. On it the two eigenvalues are $\pm i$, each with eigenspace of complex dimension three, and these are the two halves above. The real field strength is a real form of this six-dimensional space: it is an element of the vector part, and the biquaternion that the framework assigns to it carries the self-dual coordinate. Concretely, with the two combinations
 
 $$
-\vec N = \vec E+ic\,\vec B, \qquad \vec N^* = \vec E-ic\,\vec B,
+\vec N = \vec E+i\vec B, \qquad \vec N^* = \vec E-i\vec B,
 $$
 
 the field-strength biquaternion and its coefficient conjugate are
@@ -288,14 +288,14 @@ and at $\theta_{\mathrm{dua}} = \pi/2$ it is the classical electric–magnetic d
 
 ### Helicity
 
-For a plane wave of definite wavevector $\vec u_\Phi$, Faraday's law gives $\vec B = \vec u_\Phi\times\vec E/c$ and the transverse amplitude splits into circular components satisfying $\vec u_\Phi\times\varepsilon_{\mathrm{fop},\pm} = \mp i\varepsilon_{\mathrm{fop},\pm}$. Then
+For a plane wave of definite wavevector $\vec u_\Phi$, Faraday's law gives $\vec B = \vec u_\Phi\times\vec E$ and the transverse amplitude splits into circular components satisfying $\vec u_\Phi\times\varepsilon_{\mathrm{fop},\pm} = \mp i\varepsilon_{\mathrm{fop},\pm}$. Then
 
 $$
-\boxed{\;\vec E + ic\vec B = 2E_+\varepsilon_{\mathrm{fop},+}, \qquad
-\vec E - ic\vec B = 2E_-\varepsilon_{\mathrm{fop},-}\;},
+\boxed{\;\vec E + i\vec B = 2E_+\varepsilon_{\mathrm{fop},+}, \qquad
+\vec E - i\vec B = 2E_-\varepsilon_{\mathrm{fop},-}\;},
 $$
 
-so that the self-dual combination $\vec E+ic\vec B$ contains only the helicity $+1$ amplitude and the anti-self-dual combination $\vec E-ic\vec B$ only the helicity $-1$ amplitude. The two halves of the two-form are therefore the two helicities of the radiation field: on each of two independent transverse directions, an amplitude proportional to $\varepsilon_{\mathrm{fop},+}$ gives a vanishing anti-self-dual combination and an amplitude proportional to $\varepsilon_{\mathrm{fop},-}$ the reverse, and no transverse amplitude gives both. The third helicity eigenvalue, zero, belongs to the propagation direction and is not a transverse polarization; for the massless field the longitudinal mode is removed by the redundancy, whose structure is the subject of the companion articles on the Maxwell field. The next article in this subcategory, The Third Polarization and the Self-Dual Split of the Massive Field Strength, takes up the massive case, where the redundancy is absent, the longitudinal polarization becomes physical, and the third state has to be counted as a genuine degree of freedom.
+so that the self-dual combination $\vec E+i\vec B$ contains only the helicity $+1$ amplitude and the anti-self-dual combination $\vec E-i\vec B$ only the helicity $-1$ amplitude. The two halves of the two-form are therefore the two helicities of the radiation field: on each of two independent transverse directions, an amplitude proportional to $\varepsilon_{\mathrm{fop},+}$ gives a vanishing anti-self-dual combination and an amplitude proportional to $\varepsilon_{\mathrm{fop},-}$ the reverse, and no transverse amplitude gives both. The third helicity eigenvalue, zero, belongs to the propagation direction and is not a transverse polarization; for the massless field the longitudinal mode is removed by the redundancy, whose structure is the subject of the companion articles on the Maxwell field. The next article in this subcategory, The Third Polarization and the Self-Dual Split of the Massive Field Strength, takes up the massive case, where the redundancy is absent, the longitudinal polarization becomes physical, and the third state has to be counted as a genuine degree of freedom.
 
 ## Where the Split Lives, and Where It Does Not
 
@@ -311,7 +311,7 @@ The general statement that these observations point to — that the algebra's ow
 
 ### The reality obstruction
 
-A real field strength is never an eigenform of the dual, and the reason is a count. With $\vec E$ and $\vec B$ real, the condition $\vec E\pm ic\vec B=0$ separates into $\vec E=0$ and $\vec B=0$: six real equations on six real components, whose only solution is the zero field. Nullness is a different condition and does not help: $\vec N\cdot\vec N=0$ is one complex equation, met by a real field when $\vec E\cdot\vec B=0$ and $\lvert\vec E\rvert=c\lvert\vec B\rvert$, and it neither implies duality purity nor follows from it. Nothing is lost by this, because a real field is always the real part of a duality-pure complex field — $\vec N=\vec E+ic\vec B$ is that field — and that is the step by which the programme's complex solutions return to real physics.
+A real field strength is never an eigenform of the dual, and the reason is a count. With $\vec E$ and $\vec B$ real, the condition $\vec E\pm i\vec B=0$ separates into $\vec E=0$ and $\vec B=0$: six real equations on six real components, whose only solution is the zero field. Nullness is a different condition and does not help: $\vec N\cdot\vec N=0$ is one complex equation, met by a real field when $\vec E\cdot\vec B=0$ and $\lvert\vec E\rvert=\lvert\vec B\rvert$, and it neither implies duality purity nor follows from it. Nothing is lost by this, because a real field is always the real part of a duality-pure complex field — $\vec N=\vec E+i\vec B$ is that field — and that is the step by which the programme's complex solutions return to real physics.
 
 The consequence for the split is a statement about what has been decomposed. The projectors $\tilde\Pi_{\mathrm{id},sd,asd}$ act on the complexified vector part, so the two halves are the halves of a **complex** field. A real field strength lies in neither half, and the two halves appear separately only after complexification, as the two circular polarizations of a plane wave. The split is therefore a decomposition and never a condition that a real field could be asked to satisfy.
 
@@ -327,9 +327,9 @@ $$
 \star\tilde{F} = -i\,\tilde{F},
 $$
 
-that is, as minus left multiplication by the scalar imaginary; equivalently $\star = -i$ on the Riemann–Silberstein vector $\vec N = \vec E+ic\vec B$. Since $\star^2 = -1$, its projectors $\tilde\Pi_{\mathrm{id},sd,asd} = \tfrac12(1\pm i\star)$ decompose the complexified vector part into two three-dimensional complex spaces, the self-dual and anti-self-dual halves, which are the representations $(1,0)$ and $(0,1)$ and are preserved by every Lorentz transformation because the boost acts complex-linearly on $\vec N$. A real field strength is a real form of this space: its field-strength biquaternion $\tilde{F} = i\vec N$ carries the self-dual coordinate $\vec N = \vec E+ic\vec B$, on which $\star = -i$, and the anti-self-dual coordinate is the combination $\vec N^* = \vec E-ic\vec B$ carried by $\bar{\tilde{F}}$, on which $\star = +i$.
+that is, as minus left multiplication by the scalar imaginary; equivalently $\star = -i$ on the Riemann–Silberstein vector $\vec N = \vec E+i\vec B$. Since $\star^2 = -1$, its projectors $\tilde\Pi_{\mathrm{id},sd,asd} = \tfrac12(1\pm i\star)$ decompose the complexified vector part into two three-dimensional complex spaces, the self-dual and anti-self-dual halves, which are the representations $(1,0)$ and $(0,1)$ and are preserved by every Lorentz transformation because the boost acts complex-linearly on $\vec N$. A real field strength is a real form of this space: its field-strength biquaternion $\tilde{F} = i\vec N$ carries the self-dual coordinate $\vec N = \vec E+i\vec B$, on which $\star = -i$, and the anti-self-dual coordinate is the combination $\vec N^* = \vec E-i\vec B$ carried by $\bar{\tilde{F}}$, on which $\star = +i$.
 
-The split is pure integer spin. The self-dual half is the symmetric square of the defining module, $\mathrm{sym}^2(S)\cong(1,0)$, of complex dimension three; the anti-self-dual half is $\mathrm{sym}^2(\bar{S})\cong(0,1)$. In the algebra's letters the triplet is the adjoint module: the vector part $\mathbb{B}_{V}$ with the weights $+1,0,-1$ of $\mathrm{ad}_{\tilde S_3}$, Casimir $2$, and nilpotent highest-weight vector $\vec e_x+i\vec e_y$. The scalar of the adjoint is the centre, with Casimir $0$, and the two together are $\mathcal{V}_0\oplus\mathcal{V}_2$. Under duality rotation the two halves acquire opposite phases, and for a plane wave they are exactly the two helicities: $\vec E+ic\vec B$ carries helicity $+1$ and $\vec E-ic\vec B$ helicity $-1$. It is a split of the complexified field and not of a physical one: a real field strength is an eigenform of neither half, and is recovered from one of them by taking a real part. The carrier of all of this is the vector part of the algebra, which is not a module over $\mathbb{B}$ but a representation carried by conjugation and by tensor products of the defining module; that distinction is the boundary of the algebra's native spin content, and it is drawn in the final article of the subcategory.
+The split is pure integer spin. The self-dual half is the symmetric square of the defining module, $\mathrm{sym}^2(S)\cong(1,0)$, of complex dimension three; the anti-self-dual half is $\mathrm{sym}^2(\bar{S})\cong(0,1)$. In the algebra's letters the triplet is the adjoint module: the vector part $\mathbb{B}_{V}$ with the weights $+1,0,-1$ of $\mathrm{ad}_{\tilde S_3}$, Casimir $2$, and nilpotent highest-weight vector $\vec e_x+i\vec e_y$. The scalar of the adjoint is the centre, with Casimir $0$, and the two together are $\mathcal{V}_0\oplus\mathcal{V}_2$. Under duality rotation the two halves acquire opposite phases, and for a plane wave they are exactly the two helicities: $\vec E+i\vec B$ carries helicity $+1$ and $\vec E-i\vec B$ helicity $-1$. It is a split of the complexified field and not of a physical one: a real field strength is an eigenform of neither half, and is recovered from one of them by taking a real part. The carrier of all of this is the vector part of the algebra, which is not a module over $\mathbb{B}$ but a representation carried by conjugation and by tensor products of the defining module; that distinction is the boundary of the algebra's native spin content, and it is drawn in the final article of the subcategory.
 
 ## Summary of Notation
 
@@ -349,12 +349,12 @@ The split is pure integer spin. The self-dual half is the symmetric square of th
 | $\tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A$ | Four-potential biquaternion |
 | $\tilde{F} = (\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi} - \mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ | Field-strength biquaternion, pure vector |
 | $\vec E, \vec H, \vec B=\mu\vec H$ | Electric field, magnetic field, magnetic induction |
-| $\epsilon,\mu$, $c=1/\sqrt{\epsilon\mu}$ | Medium constants and speed of light in the medium |
-| $\vec N = \vec E+ic\vec B$ | Riemann–Silberstein vector, $\tilde{F}=i\vec N$ |
+| $\epsilon,\mu$ | Permittivity and permeability; both $1$ here |
+| $\vec N = \vec E+i\vec B$ | Riemann–Silberstein vector, $\tilde{F}=i\vec N$ |
 | $I_1 = \vec E^2-c^2\vec B^2$, $I_2 = \vec E\cdot\vec B$ | The two field invariants, real and imaginary parts of $\vec N\cdot\vec N = I_1+2icI_2$ |
-| $\star$ | Hodge dual, $\star(\vec E,\vec B)=(c\vec B,-\vec E/c)$, $\star^2=-1$, $\star\tilde{F}=-i\tilde{F}$ |
+| $\star$ | Hodge dual, $\star(\vec E,\vec B)=(\vec B,-\vec E)$, $\star^2=-1$, $\star\tilde{F}=-i\tilde{F}$ |
 | $\tilde\Pi_{\mathrm{id},sd,asd} = \tfrac12(1\pm i\star)$ | Projectors onto the self-dual ($\star=-i$) and anti-self-dual ($\star=+i$) halves |
-| $\vec E\pm ic\vec B=0$ | Duality-purity; unavailable to a real field, where it forces $\vec E=\vec B=0$ |
+| $\vec E\pm i\vec B=0$ | Duality-purity; unavailable to a real field, where it forces $\vec E=\vec B=0$ |
 | $(1,0)$, $(0,1)$ | The two three-dimensional complex Lorentz representations |
 | $S$ | Defining (spinor) module, $\mathrm{sym}^2(S)\cong(1,0)$ |
 | $\tilde{U}_{\mathrm{lor}}\in SL(2,\mathbb{C})$ | Lorentz rotor, $\tilde{U}_{\mathrm{lor}}\tilde{U}_{\mathrm{lor}}^{\natural}=e_t$ |
