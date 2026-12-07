@@ -14,7 +14,7 @@ Class A, **12 hard rows and **25 hard unit sites** (22 replacement strings)** (a
 | $\lambda_p=2.1\times10^{-16}$ m | $5.1835\times10^{18}$ | 1 article, 1 mirror |
 | $\lambda_t=1.14\times10^{-18}$ m | $2.8139\times10^{16}$ | 1 mirror |
 | $\lambda=2.4\times10^{-12}$ m | $5.9239\times10^{22}$ | 1 |
-| $3.8\times10^{-11}$ rad | $3.8\times10^{-11}$ | 3 |
+| $3.8\times10^{-11}$ rad | kept: a ratio of two lengths, not a unit | 3 (`angle`, review) |
 | "at one centimetre" | "at $L=2.468\,312\times10^{32}$" | 2 |
 | header "$\varepsilon$ at $1$ cm" | "$\varepsilon$ at $L$" | 1 |
 
@@ -39,12 +39,14 @@ apparatus and the three $\varepsilon$ in the next column come out $6.15\times10^
 $1.81\times10^{-17}$ — the printed $6.1$, $3.3$, $1.8$. **A table that divides each row by a common length tests every
 row at once**, and it is the only check this page offers that its three wavelengths are on one scale.
 
-## `rad` is not converted, it is dropped
+## `rad` is kept, and the reason is a dimension count
 
-A radian is a ratio of two lengths and therefore already a pure number in any unit system. The page prints
-$3.8\times10^{-11}$ rad three times and "$1.6\times10^{11}$ rad over $1$ cm". The word goes, the number stays, and the
-sentence "the corner's budget in radians" becomes "the corner's budget, a pure number" — **the migration deletes a unit
-word rather than replacing it when the quantity never had a dimension**.
+A radian is an arc over a radius — a length over a length — so it is already a pure number in every unit system: there
+is no second unit to convert it to, and deleting the word removes a number's name rather than a dimension. **The three
+`rad` occurrences stay**, including "the corner's budget in rad", and the instrument reports them as `angle`, a review
+shape, never a hard hit (see the correction in the runbook and the paragraph added to
+`physics-units-and-the-original-planck-units`). A frequency is the contrast that fixes the rule: it is an inverse time,
+carries the time row, and is converted.
 
 ## "one centimetre" in a sentence of prose
 

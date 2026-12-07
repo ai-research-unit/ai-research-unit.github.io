@@ -50,7 +50,7 @@ $$
 \frac{1}{k^{2}w^{2}}=\left(\frac{\lambda}{2\pi\,w}\right)^{2}=(2\pi\varepsilon)^{2},
 $$
 
-and a phase error of order $\varepsilon$. The corner's budget is the phase: $2\pi\varepsilon=3.8\times10^{-11}$
+and a phase error of order $\varepsilon$. The corner's budget is the phase: $2\pi\varepsilon=3.8\times10^{-11}$ rad
 for the electron at $L=2.468\,312\times10^{32}$.
 
 The Fresnel number is the same statement in the apparatus:

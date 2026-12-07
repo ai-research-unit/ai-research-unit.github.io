@@ -45,6 +45,11 @@ At rest one number carries four letters, $E_{\mathrm{rest}}=m=T=\nu_m$, since $m
 
 The set is named once at the head of an article by its five settings, $c=G=h=k_B=\epsilon_0=1$, with $\mu_0=1$ following from $\mu_0\epsilon_0=1/c^{2}$. **That is Planck's set, and no article declares another;** naming it says which set is used and is not a step of conversion. **Where an article uses the dimension convention it may say so in one sentence instead** - that it works in the Original Planck Units, so every equation is written in dimensionless ratios in those units, the ratio implicit in the letter, and no dimensionful number survives. That sentence is permitted only there and written once; the set is the convention the corpus is written in, not a setting each page adopts. The identity that names the set is exact: $\lambda_C(m_P)=Gm_P/c^{2}=l_P$ with no factor in front. The physics then lives in the ratios that remain, the couplings and the hierarchies - $\alpha_u=1/861.023$, $m_e/m_P=1.669\,758\times10^{-23}$ - which is where the content was all along.
 
+**An angle is a ratio of two lengths, so `rad` stays.** An arc over a radius is a length over a length, which is
+already a pure number in any units; a phase of $3.8\times10^{-11}$ rad is a number named by its geometry. The ban is on
+dimensioned objects quoted in another system, and a radian has no dimension to quote. The opposite case is a frequency:
+an inverse time carries the time row and is converted, which is why a frequency is converted and an angle is not.
+
 ## Five-Sentence Summary
 
 1. The corpus writes five dimensions, $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$, $\mathrm{Q}$, every other dimension being a product of powers of them, and a display carries its whole dimension or none.

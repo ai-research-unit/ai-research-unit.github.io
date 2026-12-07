@@ -14,6 +14,11 @@ UNITS = ("kg g mg ug t km cm mm nm pm fm m s ms ns us ps fs min h yr kyr Myr Gyr
          "pc kpc Mpc Gpc ly AU K J eV keV MeV GeV TeV Hz kHz MHz GHz mol C V W N "
          "Pa Wb dyn rad sr atm barn nb pb fb mb").split()
 
+# A radian is an arc over a radius: a ratio of two lengths, so it labels a pure
+# number rather than a physics unit, and the corpus keeps it.  Not a unit here.
+DIMENSIONLESS = {"rad", "mrad", "urad", "sr"}
+UNITS = [u for u in UNITS if u not in DIMENSIONLESS]
+
 TOKEN = re.compile(r"(?<![_^{])\\mathrm\{(" + "|".join(UNITS) + r")\}")
 # An operator named in a roman letter is not a unit: `\\mathrm{J}_{0}` and `\\mathrm{J}(T)`
 # are the involution, while `\mathrm{J}` after a number is the joule.  Measured: eight files in

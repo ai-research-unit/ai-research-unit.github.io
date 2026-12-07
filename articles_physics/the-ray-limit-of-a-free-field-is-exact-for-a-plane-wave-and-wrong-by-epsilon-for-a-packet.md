@@ -195,8 +195,8 @@ nothing bends.
 ## Checks
 
 1. The electron's coordinate. $\varepsilon=9.5326\times10^{21}/(2\pi\times2.468\,312\times10^{32})=6.1\times10^{-12}$.
-2. The accumulated phase. $2\pi\,L/\lambda_e=1/\varepsilon=1.6\times10^{11}$ over $L=2.468\,312\times10^{32}$.
-3. The phase error. $2\pi\varepsilon=3.8\times10^{-11}$, the corner's budget, a pure number.
+2. The accumulated phase. $2\pi\,L/\lambda_e=1/\varepsilon=1.6\times10^{11}$ rad over $L=2.468\,312\times10^{32}$.
+3. The phase error. $2\pi\varepsilon=3.8\times10^{-11}$ rad, the corner's budget in rad.
 4. The Fresnel number. $N_F=a^{2}/(\lambda L)=6.0926\times10^{62}/(5.9239\times10^{22}\times2.468\,312\times10^{32})=4.2\times10^{7}$.
 5. The amplitude error. $(\lambda/2\pi\,w)^{2}=(2\pi\varepsilon)^{2}=1.5\times10^{-21}$ for $w=L$.
 6. The plane-wave remainder. Zero at every order, because the exact solution is the ansatz.

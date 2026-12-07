@@ -36,6 +36,11 @@ m cm mm nm pm fm km s ms ns ps fs min h hr yr K J eV keV MeV GeV TeV Hz kHz
 MHz GHz kg g mg ug t C V W N Pa Wb dyn rad sr atm barn nb pb fb mb mol AU pc
 kpc Mpc ly kyr Myr Gyr
 """.split())
+
+# An angle is a ratio of two lengths, so "rad" (and the steradian) labels a pure
+# number, not a physics unit: the corpus keeps it.  Reported as "angle", never
+# hard -- see physics-units-and-the-original-planck-units.md.
+DIMENSIONLESS = {"rad", "mrad", "urad", "sr"}
 AUX = {"c"}          # allowed inside a compound unit, never a unit on its own
 UNIT_ALT = "|".join(sorted(UNITS | AUX, key=len, reverse=True))
 UNIT_ALT_ONLY = "|".join(sorted(UNITS, key=len, reverse=True))
@@ -240,7 +245,7 @@ def sweep(path):
     hits = []          # (line, shape, excerpt, hard)
     counts = {k: 0 for k in
               ("token", "bare", "hybrid", "word", "header", "symbol",
-               "quotient", "hbar", "mixed")}
+               "quotient", "hbar", "mixed", "angle")}
 
     def add(line, shape, excerpt, hard=True):
         hits.append((line, shape, excerpt.strip()[:160], hard))
@@ -278,7 +283,11 @@ def sweep(path):
                 continue
         if unit_content(inner):
             ln = line_of(text, off)
-            add(ln, "token", lines[ln - 1] if ln <= len(lines) else inner)
+            ctx = lines[ln - 1] if ln <= len(lines) else ""
+            if inner.strip() in DIMENSIONLESS:
+                add(ln, "angle", inner.strip() + "  |  " + ctx, hard=False)
+            else:
+                add(ln, "token", ctx or inner)
 
     # 2. bare unit right after a math span
     for s, e, _kind in spans:
@@ -299,7 +308,12 @@ def sweep(path):
                 m = None
         if m:
             ln = line_of(text, e)
-            add(ln, "bare", m.group(0).strip() + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""))
+            tok = m.group(0).strip()
+            ctx = lines[ln - 1] if ln <= len(lines) else ""
+            if tok in DIMENSIONLESS:
+                add(ln, "angle", tok + "  |  " + ctx, hard=False)
+            else:
+                add(ln, "bare", tok + "  |  " + ctx)
 
     # 3. hybrid unit
     for m in HYBRID.finditer(text):
@@ -430,7 +444,7 @@ def report(r, strict=False):
     c = r["counts"]
     print(f"   [token {c['token']}  bare {c['bare']}  hybrid {c['hybrid']}  "
           f"word {c['word']}  header {c['header']}  symbol {c['symbol']}  "
-          f"quotient {c['quotient']}  hbar {c['hbar']}  mixed {c['mixed']}]")
+          f"quotient {c['quotient']}  hbar {c['hbar']}  mixed {c['mixed']}  angle {c['angle']}]")
     state = r["sentence"]
     bad_sentence = (r["needs"] and state != "once")
     print(f"   sentence: {state}" + ("  NEEDED HERE" if bad_sentence else ""))

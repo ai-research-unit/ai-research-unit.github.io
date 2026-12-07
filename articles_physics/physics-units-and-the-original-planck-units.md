@@ -253,6 +253,14 @@ with $\nu_m=mc/h$ the cyclic wave number in Planck units, in turns per Planck le
 
 **A dimensionless object takes no row and no unit.** $\alpha$, $\beta=v/c$, an angle, a mass ratio, the $g$ factor, a strain and the argument of an exponential are numbers already; a row for one of them would divide a pure number by a Planck unit of a dimension it does not have.
 
+**An angle is a ratio of two lengths, so `rad` is a label on a number and not a unit.** An arc over a radius is a
+length over a length, so the radian is already a pure number in every unit system and takes no row for the same reason
+$\alpha$ takes none. The corpus keeps the word: $2\pi$ is one turn, a phase of $3.8\times10^{-11}$ rad is a number
+named by its geometry, and the migration neither converts `rad` nor deletes it. **The ban is on a dimensioned object
+quoted in another system; an angle has no dimension to quote, so a rule that removed the radian would delete a number's
+name and not a unit.** A frequency is the opposite case: it is the inverse of a time, carries the time row, and is
+converted like any other dimensioned object — which is why a frequency is converted and an angle is not.
+
 **A velocity is the one row the physics had already written as a ratio.** $\beta=v/c$ is a ratio before the convention names it, and it is the model for the rest: the convention creates no ratios, it removes the units in which they were quoted.
 
 **A mass and an angular wave number are different rows, and the dispersion box takes the second.** The letter in $(\Box_\Phi-\kappa_m^{2})\tilde\Xi$ is an angular wave number in Planck units, not the mass ratio $m$. One full turn relates the two, and the turn is a conversion that appears where a reader passes between them and nowhere in a display that already carries $\kappa_m$.
@@ -260,6 +268,8 @@ with $\nu_m=mc/h$ the cyclic wave number in Planck units, in turns per Planck le
 **The electromagnetic rows are unrationalized and carry no circle constant.** With Coulomb's law $F=q_1q_2/(\epsilon_0r^{2})$ and $\epsilon_0=1$, the charge is $q_P=\sqrt{\epsilon_0hc}$, and it reads $1$ because $\epsilon_0$, $h$ and $c$ do. The permittivity row is $\epsilon_{0P}=q_P^{2}/(hc)$, the permeability row follows from $\mu_{0P}\epsilon_{0P}=1/c^{2}$, and the impedance row is $Z_P=h/q_P^{2}=1/(\epsilon_0c)$. **The four components of the potential take one unit, because the temporal slot is a length:** $A_\mu$ carries $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ in all four slots, so it is written in $A_P=p_P/q_P=h/(l_Pq_P)$, and a writing that puts the scalar potential in volts and the vector in $\mathrm{Wb\,m^{-1}}$ carries a factor $c$ between them, which is not a second unit. The fields follow from the same unit, $E_{\imath P}=F_P/q_P$, $B_{\imath P}=E_{\imath P}/c$ and $H_{\imath P}=B_{\imath P}/\mu_{0P}$, so $q_PE_{\imath P}=F_P$ and $q_PcB_{\imath P}=F_P$ read that the Planck charge in the Planck field feels the Planck force. **A field unit invented independently of this one is the failure mode of the block:** it shows up as a coupling that is not a number.
 
 ## Summary
+
+**An angle stays.** `rad` names a ratio of two lengths, so it is a label on a pure number and is kept; a frequency is an inverse time and is converted.
 
 **Five dimensions.** Length, time, mass, temperature and charge, with $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$ and $\mathrm{Q}$ written only in tables; every other dimension is a product of powers of them. A display carries its whole dimension or none, a conversion goes through a constant on the page, and a pure number is the only argument a transcendental function may take.
 

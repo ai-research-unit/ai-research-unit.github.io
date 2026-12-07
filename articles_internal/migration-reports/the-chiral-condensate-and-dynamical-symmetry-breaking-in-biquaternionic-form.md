@@ -8,7 +8,7 @@ mass.
 
 | printed | replaced by | sites |
 |---|---|---|
-| $\Lambda=1.16\times10^{-27}$ kg | $2.1263\times10^{-20}$ | 6 (4 article, ...) |
+| $\Lambda=1.16\times10^{-27}$ kg | $2.1263\times10^{-20}$ | 6 (3 + 3) |
 | $m=5.35\times10^{-28}$ kg | $9.8066\times10^{-21}$ | 4 (2 + 2) |
 | $-(4.46\times10^{-28}\ \mathrm{kg})^3$ | $-(8.1752\times10^{-21})^3$ | 3 |
 | $-(4.40\times10^{-28}\ \mathrm{kg})^3$ | $-(8.0652\times10^{-21})^3$ | 1 |
