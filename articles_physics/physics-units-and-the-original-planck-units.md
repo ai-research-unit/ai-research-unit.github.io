@@ -102,13 +102,15 @@ Each identity is one quantum of action, whole: $h$ is the action of one cycle, a
 
 **The speed, the force and the power do not know the action.** $c_0$, $c_0^{4}/G$ and $c_0^{5}/G$ are built from $c_0$ and $G$ alone, and no radiation constant enters them.
 
-**The charge scale is read from Coulomb's law, and the set uses one convention for that law.** The convention is unrationalized: the permittivity is $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$, and the law reads
+**The charge scale is read from Coulomb's law, and the set uses one convention for that law.** The convention is unrationalized: the permittivity is $\epsilon_0=1$, and the law reads
 
 $$
 F=\frac{q_1q_2}{\epsilon_0r^{2}}
 $$
 
-with no factor in front. **This $\epsilon_0$ is the unrationalized permittivity and not the SI one;** every electromagnetic formula of the corpus uses it, and its value is fixed by the convention rather than chosen. The charge that makes the Planck force at the Planck length, with $\epsilon_0=1$, is
+with no factor in front. **This $\epsilon_0$ is the unrationalized permittivity and not the SI one;** every electromagnetic formula of the corpus uses it, and its value is fixed by the convention rather than chosen. The same convention in SI
+carries $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$ and $\mu_0=10^{-7}\ \mathrm{H\,m^{-1}}$; those are the conversions a reader
+applies to a laboratory number, and neither is the value the corpus uses. The charge that makes the Planck force at the Planck length, with $\epsilon_0=1$, is
 
 $$
 q_P=\sqrt{\epsilon_0hc_0}=4.701\,297\times10^{-18}\ \mathrm{C} ,
@@ -172,7 +174,8 @@ $$
 E_{\mathrm{rest}}=m=T=\nu_m ,
 $$
 
-with $\nu_m=mc_0/h$ the cyclic wave number in Planck units, in turns per Planck length; read as a cyclic frequency instead, the same statement is $f_m=m$, with $f_m=mc_0^{2}/h$. Away from rest the energy takes the temporal chain, $E=\nu_t^{\prime}$ and $p=\nu_\Phi$, from $\nu_t^{\prime}=E/(hc_0)$ and $\nu_\Phi=p/h$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ is unchanged: the units relabel each letter and alter no relation.
+with $\nu_m=m$ the cyclic wave number in Planck units, in turns per Planck length ($\nu_m=mc_0/h$ in SI); read as a cyclic frequency instead, the same
+number is $f_m=m$ ($f_m=mc_0^{2}/h$ in SI). Away from rest the energy takes the temporal chain, $E=\nu_t^{\prime}$ and $p=\nu_\Phi$, from $\nu_t^{\prime}=E$, $\nu_\Phi=p$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ is unchanged: the units relabel each letter and alter no relation.
 
 **The physics lives in the ratios that remain.** Setting the constants to one removes no content, it relocates it: every prediction is a dimensionless function of dimensionless inputs, $f(m,\,T,\,r)$, and the parameters of that function are the physics. The couplings are of this kind, $\alpha_u=1/861.023$ in this set's convention, and so are the hierarchies: $m_e/m_P=1.669\,758\times10^{-23}$, and the smallness of a Higgs mass in Planck masses is the hierarchy problem stated in these units. A number in these units converts back by multiplying by the Planck unit of its dimension, so the change is bookkeeping and no information is lost.
 

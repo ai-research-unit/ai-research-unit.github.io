@@ -13,13 +13,13 @@ The article states conventions only; the proofs and physical interpretations bel
 
 ### 1. Three wave numbers, three lengths
 
-The one element is $\tilde\Upsilon_\Phi=\tilde P_\Phi=i\nu'_te_t+\vec\nu_\Phi$ with $\nu'_t=E/c$ and $\vec\nu_\Phi=\vec p$, and $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_t^{\prime\,2}+\lvert\vec\nu_\Phi\rvert^{2}=-\nu_m^{2}$. Its scalar coefficient, the modulus of its vector part and its own norm give the three wave numbers:
+The one element is $\tilde\Upsilon_\Phi=\tilde P_\Phi=i\nu'_te_t+\vec\nu_\Phi$ with $\nu'_t=E$ and $\vec\nu_\Phi=\vec p$, and $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_t^{\prime\,2}+\lvert\vec\nu_\Phi\rvert^{2}=-\nu_m^{2}$. Its scalar coefficient, the modulus of its vector part and its own norm give the three wave numbers:
 
 | Wave number | Formula | Inverse length | What it belongs to |
 |---|---|---|---|
-| $\nu_m=mc$ | the norm, $-\langle\tilde\Upsilon_\Phi\rangle_{\natural}=\nu_m^{2}$ | $\lambda_m=1/(mc)$, the Compton wavelength: $5.989\times10^{22}$ for the electron | the particle alone; species enter on the mass, $\nu_{m_e}$, $\nu_{m_p}$ |
+| $\nu_m=m$ | the norm, $-\langle\tilde\Upsilon_\Phi\rangle_{\natural}=\nu_m^{2}$ | $\lambda_m=1/m$, the Compton wavelength: $5.989\times10^{22}$ for the electron | the particle alone; species enter on the mass, $\nu_{m_e}$, $\nu_{m_p}$ |
 | $\nu_\Phi=\lvert\vec\nu_\Phi\rvert=p_\Phi$ | the vector part | $\lambda_\Phi=1/\nu_\Phi$, the de Broglie wavelength | the state, not the mass; infinite at rest |
-| $\nu'_t=E/c$ | the temporal coefficient | $\lambda_t=c/E$ | the shortest of the three, equal to $\lambda_m$ at rest and to $\lambda_\Phi$ at $m=0$ |
+| $\nu'_t=E$ | the temporal coefficient | $\lambda_t=1/E$ | the shortest of the three, equal to $\lambda_m$ at rest and to $\lambda_\Phi$ at $m=0$ |
 
 They satisfy $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$, which is $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$. One radian of each is written as a quotient and never as a symbol of its own: $1/(2\pi\nu_m)=9.532\times10^{21}$ for the electron, the shortest distance at which the particle is still one particle and the range of the force it carries; $1/(2\pi\nu_\Phi)$, the unit of every fringe spacing and the Bohr radius in the hydrogen ground state; and $1/(2\pi\nu'_t)$, the distance light covers while that phase turns one radian, the length a duration becomes and the decay length of an unstable particle. The reciprocal of the wavelength is not the coefficient a mass term carries — that coefficient is $\nu_m$.
 
@@ -39,9 +39,9 @@ A glyph whose element lies in a sector carries the sector as the first element o
 | $\mathcal B_\Psi$ | four-vector boost factor | $1$ | $\mathbb{B}_\Psi$: $\tilde U_{\Psi,\mathrm b}^{-2}$, the factor a four-vector element carries |
 | $\tilde R_\Phi$ | material four-position | $\mathrm{L}$ | $\mathbb{B}_\Phi$: $ir'_te_t+\vec r_\Phi=r'_t(ie_t+\vec\beta)$, $\vec\beta=\vec v$ |
 | $\tilde H_\Psi$ | informational four-position | $\mathrm{L}$ | $\mathbb{B}_\Psi$: $h_te_t+i\vec h_\Psi$, $\langle\tilde H_\Psi\rangle_{\natural}=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$ |
-| $\tilde P_\Phi$ | four-momentum | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $i(E/c)e_t+\gamma m\vec v$, $\langle\tilde P_\Phi\rangle_{\natural}=-m^{2}c^{2}$ |
+| $\tilde P_\Phi$ | four-momentum | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $iEe_t+\gamma m\vec v$, $\langle\tilde P_\Phi\rangle_{\natural}=-m^{2}$ |
 | $\tilde\Upsilon_\Phi$ | wave-number biquaternion | a ratio | $\mathbb{B}_\Phi$: $\tilde P_\Phi$; the gradient multiplies by $2\pi i\tilde\Upsilon_\Phi$ |
-| $\tilde V_\Phi$ | four-velocity | $\mathrm{L}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $v'_t(e_t+\vec\beta)$, $v'_t=\gamma c$, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
+| $\tilde V_\Phi$ | four-velocity | $\mathrm{L}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $v'_t(e_t+\vec\beta)$, $v'_t=\gamma$, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
 | $\tilde J_\Phi$ | four-current | $\mathrm{Q}\,\mathrm{L}^{-2}\,\mathrm{T}^{-1}$ | $\mathbb{B}_\Phi$: $ic\rho e_t+\vec J=\rho_0\tilde V_\Phi$; Maxwell as $\tilde\nabla_\Phi\tilde F=-Z\tilde J_\Phi$, $Z=\sqrt{\mu/\epsilon}$ |
 | $\tilde A_\Phi$ | four-potential | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $\mathbb{B}_\Phi$: $ia'_te_t+\vec A$, modulo $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\chi$ |
 | $\tilde\Sigma_\Psi$ | energy–momentum biquaternion | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-2}$ | $\mathbb{B}_\Psi$: $we_t+\frac{i}{c}\vec S_{\mathrm P}$, $w=\tfrac12(\epsilon\vec E^{2}+\mu\vec H^{2})$, $\vec S_{\mathrm P}=\vec E\times\vec H$ |
@@ -66,7 +66,7 @@ The angular-momentum labels are lower-case Latin: a spin label $s$ with weight $
 
 ## Five-Sentence Summary
 
-1. The three wave numbers $\nu_m=mc$, $\nu_\Phi=p$ and $\nu'_t=E/c$ obey $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$, with the Compton wavelength $5.989\times10^{22}$ and its radian $9.532\times10^{21}$ for the electron.
+1. The three wave numbers $\nu_m=m$, $\nu_\Phi=p$ and $\nu'_t=E$ obey $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$, with the Compton wavelength $5.989\times10^{22}$ and its radian $9.532\times10^{21}$ for the electron.
 2. Only the $Q$ and $\xi$ families are generic, and only an element carries the tilde; every catalogued glyph carries its quantity's dimension, and a glyph with no fixed dimension is one whose dimension the identification supplies.
 3. One letter keeps one object: the scattering element is $\tilde{\mathcal S}_\Psi$ against the spin generators $\tilde S_\Psi$, the frame field $\tilde E$ against the effect $\tilde{\mathcal E}$, and the state takes the stigma $Ϛ$ because the majuscule of rho names the four-momentum.
 4. The angular-momentum labels are lower-case Latin - $s$, $s_z$, $l$, $l_z$, $s_{\mathrm{tot}}$ - with the operators $\tilde S_{\Psi,k}$, $\tilde L_{\imath}$ and $\tilde S_{\Psi,\mathrm{tot},k}$.

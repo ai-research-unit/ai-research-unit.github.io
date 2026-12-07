@@ -111,6 +111,23 @@ $$
 
 With the value complex, $\Xi_t$, the density is the sum of the two real densities of the two coefficients and the equation is one complex equation carrying two real ones. The material sector repeats the structure with its own density and its own equation; nothing in this note depends on which of the three closures is used, only on the density being quadratic.
 
+### The families of action in the corpus, and what each costs
+
+**There is not one action in this corpus but four kinds, and the density below is one of them.** The boxed equation of Section 5 will be applied to each, so it is worth saying at the outset what changes from one to the next.
+
+| family | the density | what the field variable is | what the second variation becomes |
+|---|---|---|---|
+| generic | a polynomial in the field and one gradient | one field | one operator |
+| primordial | the same, with the corpus's coefficient ledger | one field on the algebra | one operator, block by block |
+| standard model | a sum over the matter blocks, with a gauge connection | a multiplet | a block matrix, degenerate before gauge-fixing |
+| coupled with gravitation | $\sqrt{-g}\bigl[M_P^{2}R/2+\xi_R R\,h^{2}/2\bigr]$ plus the matter density | the metric **and** the field | a coupled block matrix, off-diagonal block nonzero |
+
+**The first two are the case this note is written for.** In them the field is a single algebra element, the saddle is one configuration, and the second variation is an operator of the kind Section 3 defines.
+
+**The third changes the shape of the object and not its kind.** The fluctuation operator is a block matrix, the gauge directions make it singular before gauge-fixing, and gauge-fixing adds a second determinant with its own operator. Section 5's identity is unaffected, because it holds for singular matrices as well; but the sentence "the second factor is $D$" becomes "the second factor is $D$ times the ghost operator", which is one factor more than the note's boxed equation displays.
+
+**The fourth changes the kind.** Varying the action jointly in the metric and the field gives a second variation that is a two-by-two block matrix, and the coupling $\xi_R R\,h^{2}$ makes the off-diagonal block nonzero: the metric and the field fluctuate into each other. There is no split of the action into "where the field sits" and "what fluctuates about it", because the background and the fluctuation are the same variables. Section 5 says what survives and what does not.
+
 **The field is carried in the log chart, and the substitution is free in one line.** The corpus writes the field as an exponential and does its work in the exponent. The substitution is legitimate because of a single theorem: a diffeomorphism of the field space carries stationary points to stationary points, so varying before and after the change of variable gives the same equations. No computation with the density is needed and none can fail. The hypothesis is met off the null cone, where the exponential is locally invertible; it degenerates exactly where two eigenvalues of the exponent differ by a nonzero multiple of $2\pi i$, which is the wall already met in Section 4.
 
 **What the action then looks like, and this is where the exponent structure enters.** Substituting the chart into the density and varying produces, on the centre with a real value,
@@ -266,7 +283,49 @@ $$
 
 The third reading matters for Section 12: a proper-time logarithm cannot be written without a scale, and the trace of a scale is a divergence. The regulator problem there is not an accident of the regulator; it is the ambiguity of $\ln D$ appearing in the arithmetic.
 
-**What this section does not claim.** That the two pieces are the whole of the answer to a physical question. They are the whole of the answer at quadratic order in the fluctuations, which is where the free layer lives. Interactions add further factors, and further factors add further log-determinants, one per factor. The split is exact because the number of factors is exact; it does not say how many factors there are.
+### What the equation does not say, and the three claims bundled in one sentence
+
+**The identity is symmetric under exchanging its own two terms.** Nothing in $\det(AB)=\det A\,\det B$ distinguishes the field from the fluctuation:
+
+$$
+\mathrm{Ld}(AB)=\mathrm{Ld}(A)+\mathrm{Ld}(B)=\mathrm{Ld}(B)+\mathrm{Ld}(A).
+$$
+
+**So the equation cannot tell you which term is the classical description.** Call the fluctuation term classical and the field term quantum and the identity is satisfied exactly as before: it is a statement that two numbers add, and it has no slot for the word "classical". The algebra supplies a split. The names are imported from outside, and the import is what has to be checked.
+
+**The sentence "this is the classical/quantum split" is really three claims, and they fail independently.**
+
+| | the claim | its type | what decides it |
+|---|---|---|---|
+| **(a)** | the path integral factorises as a product of a weight and a determinant | structural | whether the field is an algebra element and the measure is the determinant |
+| **(b)** | $\operatorname{tr}\tilde\Sigma$ **equals** the saddle action $S[X_{s}]$ | identificational | the density, and whether a saddle exists at all |
+| **(c)** | $\ln\det D$ is the **next order** in some expansion parameter | grading | whether a grading exists, and where its parameter sits |
+
+**Claim (a) is what Sections 4 and 5 prove, and it is not the interesting one.** It is close to a tautology: if the quantity is a product, its log-determinant is a sum. It holds for every $D$, invertible or not, degenerate or not, and it needs nothing from the corpus.
+
+**Claim (b) is the corpus-specific one, and it is not a theorem.** In a generic theory the saddle action is an integral of a density over spacetime,
+
+$$
+S[h_{c}]=\int \mathrm{d}^{4}x\;\Bigl[\tfrac12(\partial h_{c})^{2}-\tfrac12 m^{2}h_{c}^{2}\Bigr],
+$$
+
+a number obtained by evaluating a functional. There is no reason for that integral to equal a trace of a logarithm of anything. It is not merely false in general: **it is not well-posed**, because $h_{c}$ is a function and a trace wants a matrix. The corpus makes (b) true by two design choices, not by a theorem. The field is an algebra element, so trace and logarithm apply to it at all; and the weight of a configuration is its determinant, so the on-shell weight is $e^{\operatorname{tr}\tilde\Sigma}$. Change either and (b) dies while (a) survives: replace the free density by a quartic one and the classical part is a different functional, the boxed equation still holds, and its first term is now labelled wrongly if it is called the saddle action.
+
+**Claim (c) needs a parameter the equation does not contain.** The identity is free of any expansion parameter; it is a statement about determinants of complex matrices and no loop count appears in it. To call one half the quantum description you must supply a grading and show the halves land at different orders. In the standard derivation this is done by putting the parameter in the measure, so that the weight is of one order and the determinant of the next. **The grading is inserted by hand; the split does not produce it.** The test is therefore concrete: does $\ln\det D$ vanish as the parameter goes to zero? If it does, the label is earned. If it does not, then "quantum" means "the fluctuation term" and not "the small term", and the two readings differ.
+
+**The test, applied to the four families of Section 2.**
+
+| family | (a) factorises | (b) $\operatorname{tr}\tilde\Sigma=S[X_{s}]$ | (c) graded | verdict |
+|---|---|---|---|---|
+| generic, free | yes | yes, by construction | yes, one loop | all three hold |
+| primordial, massive | yes | yes | yes, with the gap as the scale | holds |
+| primordial, massless-scalar | yes | **undefined: no saddle** | grading exists, nothing to grade | (b) has no referent |
+| standard model | per block | per block | yes | holds, with one more factor than the boxed equation shows |
+| coupled with gravitation | no single product | open | no | (a), (b) and (c) all in question |
+
+**The gravitational row is the one that breaks the sentence rather than qualifying it.** There the variation is joint in the metric and the field, so the second variation is a block matrix whose off-diagonal block is nonzero because the coupling mixes them; and the Euclidean gravitational action has no saddle, so the configuration to evaluate at is chosen rather than found. "Where the field sits" and "what fluctuates about it" are not a distinction the variables support, because the background is the fluctuation variable.
+
+**So the honest form of this note's result is conditional, and the condition is checkable.** Given (a), (b) and (c), the two descriptions are the two derivatives of one function and they do not mix. The universality lives in (a), which is algebra; the physics lives in (b) and (c), which are claims about what this corpus's action is. **$D$ is general, the identity is general, and the reading of the two terms is not.**
 
 ## 6. Multiplicativity in Variational Language
 
@@ -393,7 +452,7 @@ $$
 
 the last equality using $N=\det$ on the matrix model, then I2, then the definition $\tilde\Sigma=\ln\tilde\Xi$.
 
-is **specific to this corpus**. In a general quantum field theory the classical action is not the log-determinant of the field, and nothing below applies to it. What follows shows how *the corpus's* classical action fits the product structure; it is not a derivation of a general classical action from a product. A reader outside the corpus should stop at this paragraph.
+is **specific to this corpus**. In a general quantum field theory the classical action is not the log-determinant of the field, and nothing below applies to it. Section 5 separates the three claims this sentence bundles and gives the test that decides each; this section uses the result of that test rather than re-deriving it. What follows shows how *the corpus's* classical action fits the product structure; it is not a derivation of a general classical action from a product. A reader outside the corpus should stop at this paragraph.
 
 **Given the identification, the derivation is one line.** The classical description is the derivative in the field direction:
 

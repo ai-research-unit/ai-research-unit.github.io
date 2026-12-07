@@ -2915,6 +2915,21 @@ it quotes $Z_0=\sqrt{\mu_0/\epsilon_0}\approx376.73\ \Omega$ and writes $n=\sqrt
 of which are SI. In these units $Z_0=1$ and $n=\sqrt{\epsilon\mu}$, so that page needs a numbers pass and not a
 clause; it is the first item of the medium family's own queue, and it is **not** part of the 392.
 
+**A symbol with no row is a symbol the page does not own.** `common-elements-conventions` catalogued $\mu$ and never
+$\epsilon$, on the page every medium article reads first. Both now sit in one row, with the statement that each is a
+ratio to its Planck unit and each is $1$ in vacuum. The same pass converted the rows whose $c$ is a unit conversion of
+a **material-sector** quantity: $\tilde P_\Phi$, $\tilde Q_\Phi$, $\tilde\Upsilon_\Phi$, $\tilde V_\Phi$, the
+mass-shell operator and the spin operators now read $p'_t=E$, $\langle\tilde P_\Phi\rangle_{\natural}=-m^2$,
+$v'_t=\gamma$, $\langle\tilde V_\Phi\rangle_{\natural}=-1$, $\nu_m=m$, $s=m/(4\pi\nu_m)$. The numerals did not
+move: with $m_{P}=\sqrt{2\pi}$-scaled, $1/m_e=5.989\times10^{22}$ and its radian $9.532\times10^{21}$ either way.
+
+**What was left on that page, and why it is left.** The rows that keep a $c$ are the ones coupled to
+$\tilde F=i\vec E-c\vec B$: the field strength, the four-potential $\xi_{\mathrm{scp}}/c$, the stress–energy
+$\frac{i}{c}\vec S_{\mathrm P}$ and $T_{0k}=S_{\mathrm P\nu_\Phi}/c$, the power–force source $c\mu\vec j_E$ and
+the four-force prefactor $ϙ/c$. They move together or not at all, and 44 articles print $i\vec E-c\vec B$; converting
+the row alone would have put the conventions page ahead of the corpus it defines. That block is the
+**field-strength job**, and it is the next one.
+
 **The declaration sentence tells you which queue a page is in — that is the useful part.** Sixteen published pages
 still open by declaring what bare $c$ means, and the declaration is the test:
 
