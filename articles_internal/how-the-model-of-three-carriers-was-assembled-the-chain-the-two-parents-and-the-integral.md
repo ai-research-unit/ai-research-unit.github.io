@@ -1,5 +1,7 @@
 # __How the Model of Three Carriers Was Assembled: The Chain, the Two Parents, and the Integral__
 
+<!-- migration: dimensional audit. The note records how the convention was assembled: its table grades each parameter by dimension and prints $1/\hbar$ and $[e][h]$ in the grading column, and its subject is which letter multiplies a row. Setting the constants to one would delete the grading. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
+
 > **Internal note, 2026-12-02.** Not an article: no menu links it and no sitemap lists it, though it builds like a
 > reference page in the internal collection. It exists because the two public articles that produce this object do not
 > cite each other, and a reader who holds both in hand still has to reconstruct the step between them. The work is the

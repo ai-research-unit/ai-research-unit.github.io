@@ -1,5 +1,7 @@
 # __Internal Summary of the Biquaternion Universe Relativistic Quantum Fluid Physics__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **RETIRED, 2026-11-27.** The category is dissolved. The nine articles of its fluid layer — Euler and continuity, vorticity, viscosity, the equation of state, the reverse Madelung map, the fluid–wave correspondence, Clebsch, the one-dimensional reverse map and the Gross–Pitaevskii case — are now `#### The fluid's equations and their solutions` in *Biquaternion Universe Non Relativistic Non Quantum Approximation*, with their general statements extracted into the four articles of *From the Field Equation to the Fluid*, in *Biquaternion Universe Action*. The eight on the algebra of the reading — the framework, the current algebra, the non-uniqueness, the sign $\varepsilon_{\mathrm{nrm}}$, the locking, the domain, the two scales and the massless corner — are now `#### The fluid reading of the element` in *The Biquaternion Universe and Its Objects*, in *Biquaternion Universe Relativity*. The spin-specific fluids were never in this category and remain in the spin bands of *Biquaternion Universe Relativistic Quantum Theory*. This file is kept as the record of the dissolved category and is no longer a summary of any menu section.
 
 ## Introduction
@@ -142,7 +144,7 @@ $$
 **The nodal set and quantized circulation.**
 
 $$
-\kappa=\oint\tilde V_\Phi\!\cdot\!d\vec l=\frac{1}{m}\oint\nabla S_{\tilde\Xi}\!\cdot\!d\vec l=\frac{h}{2\pi m}\oint\nabla\theta_{\mathrm{phs}}\!\cdot\!d\vec l=\frac{h\,n}{m},
+\kappa=\oint\tilde V_\Phi\!\cdot\!d\vec l=\frac{1}{m}\oint\nabla S_{\tilde\Xi}\!\cdot\!d\vec l=\frac{1}{2\pi m}\oint\nabla\theta_{\mathrm{phs}}\!\cdot\!d\vec l=\frac{n}{m},
 $$
 
 $$

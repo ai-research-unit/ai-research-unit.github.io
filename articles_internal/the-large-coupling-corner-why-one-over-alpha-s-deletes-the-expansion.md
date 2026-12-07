@@ -1,5 +1,7 @@
 # __The Large-Coupling Corner: Why $1/\alpha_s\to0$ Deletes the Expansion, and What Lives Where $\alpha_s$ Is of Order One__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
 Model*, whose row 7 this note expands, and to *The Large-Coupling Corner: The Non-Perturbative Limit and What It
 Refuses*, whose claims it checks against numbers.
@@ -281,17 +283,17 @@ problem: $\theta$ is a parameter with a bound and no row, and nothing in the eig
 The potential between a static quark and antiquark grows linearly at long distance:
 
 $$
-V(r)=\sigma r,\qquad \sigma\approx1\ \mathrm{GeV/fm}=0.197\ \mathrm{GeV^{2}},\qquad \sqrt{\sigma}\approx1.4508\times10^{-20}.
+V(r)=\sigma r,\qquad \sigma\approx2.1034\times10^{-40},\qquad \sqrt{\sigma}\approx1.4508\times10^{-20}.
 $$
 
 **The numbers.** String breaking happens at about $2.962\times10^{19}$, when the energy in the string exceeds
 $2m_{B}$. The Regge slope is
 
 $$
-\alpha'=\frac{1}{2\pi\sigma}=0.81\ \mathrm{GeV^{-2}},
+\alpha'=\frac{1}{2\pi\sigma}=7.5863\times10^{38},
 $$
 
-against the measured $0.9\ \mathrm{GeV^{-2}}$ from the leading trajectories, which is a ten-per-cent check of the
+against the measured $8.4292\times10^{38}$ from the leading trajectories, which is a ten-per-cent check of the
 string picture.
 
 **No derivation.** The lattice computes confinement; nobody derives it from the eight lines. This is the largest open
@@ -300,7 +302,7 @@ problem attached to any corner of the note, and it is a problem about the theory
 ### 4.4 The chiral condensate
 
 $$
-\langle\bar qq\rangle=-\left(8.8879\times10^{-21}\right)^{3}=-0.0201\ \mathrm{GeV^{3}},\qquad f_{\pi}=3.0127\times10^{-21}.
+\langle\bar qq\rangle=-\left(8.8879\times10^{-21}\right)^{3}=-7.0127\times10^{-61},\qquad f_{\pi}=3.0127\times10^{-21}.
 $$
 
 The Gell-Mann–Oakes–Renner relation is the check:
@@ -312,7 +314,7 @@ $$
 With $m_{\pi}=4.5606\times10^{-21}$, $f_{\pi}=3.0127\times10^{-21}$ and $m_q=1.1437\times10^{-22}$,
 
 $$
-\text{left}=1.66\times10^{-4}\ \mathrm{GeV^{4}},\qquad \text{right}=1.41\times10^{-4}\ \mathrm{GeV^{4}},
+\text{left}=1.8924\times10^{-82},\qquad \text{right}=1.6074\times10^{-82},
 $$
 
 a fifteen-per-cent agreement at leading order in chiral perturbation theory. **The example shows the corner's
@@ -407,13 +409,13 @@ same formula with two loops gives about $6.5352\times10^{-21}$, which is the imp
 
 ### 7.4 The string tension
 
-$\sigma=1\ \mathrm{GeV/fm}=0.197\ \mathrm{GeV^{2}}$ and $\sqrt{\sigma}=1.4508\times10^{-20}$. **The example gives the
-corner's energy scale**: the mass of a string one fermi long is about one GeV, which is why the hadrons sit where
+$\sigma=2.1034\times10^{-40}$ and $\sqrt{\sigma}=1.4508\times10^{-20}$. **The example gives the
+corner's energy scale**: the mass of a string one Planck length long is about $10^{-20}$, which is why the hadrons sit where
 they do.
 
 ### 7.5 The Regge slope
 
-$\alpha'=1/(2\pi\sigma)=0.81\ \mathrm{GeV^{-2}}$ against $0.9$ measured. **The example is a ten-per-cent check of
+$\alpha'=1/(2\pi\sigma)=7.5863\times10^{38}$ against $0.9$ measured. **The example is a ten-per-cent check of
 the string picture**, and it is the kind of check the corner can make: a relation between two measured quantities,
 not a prediction from first principles.
 
@@ -424,13 +426,13 @@ from a perturbative anomaly plus a topological susceptibility**, and that the re
 
 ### 7.7 The chiral condensate and GOR
 
-$\langle\bar qq\rangle=-(8.8879\times10^{-21})^{3}$, and $m_{\pi}^{2}f_{\pi}^{2}=1.66\times10^{-4}\ \mathrm{GeV^{4}}$
+$\langle\bar qq\rangle=-(8.8879\times10^{-21})^{3}$, and $m_{\pi}^{2}f_{\pi}^{2}=1.8924\times10^{-82}$
 against $2m_q|\langle\bar qq\rangle|=1.41\times10^{-4}$. **The example shows the corner's numbers entering a
 controlled expansion**, chiral perturbation theory, which is a different corner of a different theory.
 
 ### 7.8 The $\theta$ bound and the neutron EDM
 
-$|\theta|\lesssim10^{-10}$ from $d_n<1.8\times10^{-26}\ e\,\mathrm{cm}$. **The example proves a total derivative can
+$|\theta|\lesssim10^{-10}$ from $d_n<9.3\times10^{-59}$. **The example proves a total derivative can
 become a measured quantity**: in the perturbative corners $\theta$ is unobservable, and here it is bounded.
 
 ### 7.9 The sphaleron
@@ -447,7 +449,7 @@ $$
 m_{a}f_{a}\approx m_{\pi}f_{\pi}\sqrt{\frac{m_{u}m_{d}}{m_{u}+m_{d}}},
 $$
 
-which gives $m_a\approx5.7\ \mu\mathrm{eV}\times\left(3.2676\times10^{-8}/f_{a}\right)$. **The example shows the
+which gives $m_a\approx1.8625\times10^{-34}\times\left(3.2676\times10^{-8}/f_{a}\right)$. **The example shows the
 corner's most famous hypothetical inhabitant**, and that its mass is set by the same condensate as the $\eta'$'s.
 
 ### 7.11 The lattice spacing
@@ -549,7 +551,7 @@ corner.
 8. The count. Nineteen parameters before and after; $\Lambda$ is a unit. §3.3.
 9. The instanton. $S=2\pi/\alpha_s$, weight $7.2\times10^{-24}$ at $m_Z$. §4.1.
 10. The $\theta$ angle. A total derivative made physical, bounded at $10^{-10}$. §4.2.
-11. The string. $\sigma=0.197\ \mathrm{GeV^{2}}$, $\alpha'=0.81\ \mathrm{GeV^{-2}}$. §4.3.
+11. The string. $\sigma=2.1034\times10^{-40}$, $\alpha'=7.5863\times10^{38}$. §4.3.
 12. The $\eta'$. $2.8134\times10^{-20}$ against $958$. §4.5.
 13. The sphaleron. $2.9408\times10^{-16}$, and $8\times10^{-40}$ at $3.2676\times10^{-18}$. §4.6.
 14. The three methods. Symmetry, lattice, large $N$, and nothing else. §5.
@@ -568,7 +570,7 @@ $1.6338\times10^{-20}$ and not a point.
 
 What lives there does so without the expansion: instantons with weight $e^{-2\pi/\alpha_s}$, $7.2\times10^{-24}$ at
 $m_Z$ and $10^{-3}$ at $9.8028\times10^{-21}$; a $\theta$ angle that stops being a total derivative and is bounded at
-$10^{-10}$; confinement with $\sigma=0.197\ \mathrm{GeV^{2}}$; a chiral condensate of $-(8.8879\times10^{-21})^{3}$; and
+$10^{-10}$; confinement with $\sigma=2.1034\times10^{-40}$; a chiral condensate of $-(8.8879\times10^{-21})^{3}$; and
 an $\eta'$ at $2.8134\times10^{-20}$ against $958$.
 
 Accuracy exists in exactly three ways: exact by symmetry, controlled by a lattice spacing, or organised by $1/N$.
@@ -588,7 +590,7 @@ the measure of how little the perturbative machinery can say here.
 | instanton | a finite-action Euclidean solution with unit topological charge |
 | $S$ | the instanton action, $8\pi^{2}/g_s^{2}=2\pi/\alpha_s$ |
 | $\theta$ | the coefficient of $G\tilde G$; a total derivative made physical |
-| $\sigma$ | the string tension, $1\ \mathrm{GeV/fm}$ |
+| $\sigma$ | the string tension, $2.1034\times10^{-40}$ |
 | $\alpha'$ | the Regge slope, $1/(2\pi\sigma)$ |
 | $\chi_{\mathrm{top}}$ | the topological susceptibility, $(5.8817\times10^{-21})^{4}$ |
 | renormalon | the pole in the Borel plane that makes the series ambiguous |

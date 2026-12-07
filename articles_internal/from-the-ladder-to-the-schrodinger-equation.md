@@ -1,5 +1,7 @@
 # __From the Ladder to the Schrödinger Equation__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **What this article does.** It starts from one row of the ladder,
 
 $$
@@ -103,13 +105,13 @@ Multiply by $\frac{1}{2\pi}$ and use $r'_{t}=t$ and $\nu_m=m$:
 
 $$
 i \frac{1}{2\pi}\,\frac{\partial\chi}{\partial t}
-=-\frac{h}{8\pi^{2}\nu_m}\,\Delta\chi
+=-\frac{1}{8\pi^{2}\nu_m}\,\Delta\chi
 =-\frac{1}{8\pi^{2}m}\,\Delta\chi .
 $$
 
-**The free Schrödinger equation.** The two constants are the ones the framework already had: $m$ entered once, in $\nu_m=m$, and $h$ entered with it.
+**The free Schrödinger equation.** The two constants are the ones the framework already had: $m$ entered once, in $\nu_m=m$, and the action entered with it.
 
-**Dimensional check.** $\frac{1}{2\pi}\,\partial_t$ is an energy; $\frac{1}{8\pi^{2}m}\Delta$ is $\frac{\left(\mathrm{J\,s}\right)^{2}}{\mathrm{kg}\,\mathrm{m}^{2}}=\mathrm{J}$.
+**Dimensional check.** $\frac{1}{2\pi}\,\partial_t$ is an energy; $\frac{1}{8\pi^{2}m}\Delta$ is $\frac{1}{m}$, and $1/m$ is an energy.
 
 ## 6. What Was Approximated
 
@@ -198,14 +200,14 @@ The two are one truncation apart, and the truncation is the removal of a branch.
 
 ## Appendix C — Numbers
 
-**The electron**, $\nu_{m_e}=4.1215\times10^{11}\ \mathrm{m^{-1}}$. The phase error is the temporal-slot error, integrated:
+**The electron**, $\nu_{m_e}=1.6698\times10^{-23}$. The phase error is the temporal-slot error, integrated:
 
-| $\beta$ | relative error of $\Omega$ | phase rate per metre | path for one radian | drift over $a_{0}$ |
+| $\beta$ | relative error of $\Omega$ | phase rate | path for one radian | drift over $a_{0}$ |
 |---|---|---|---|---|
-| $1/137.036$ | $3.99\times10^{-5}$ | $2.75\times10^{3}\ \mathrm{m^{-1}}$ | $8.9599\times10^{30}$ | $1.46\times10^{-7}\ \mathrm{rad}$ |
-| $0.01$ | $7.50\times10^{-5}$ | $9.71\times10^{3}\ \mathrm{m^{-1}}$ | $2.5423\times10^{30}$ | $5.14\times10^{-7}\ \mathrm{rad}$ |
-| $0.10$ | $7.51\times10^{-3}$ | $9.79\times10^{7}\ \mathrm{m^{-1}}$ | $2.5177\times10^{26}$ | $5.18\times10^{-3}\ \mathrm{rad}$ |
-| $0.50$ | $1.92\times10^{-1}$ | $7.69\times10^{10}\ \mathrm{m^{-1}}$ | $3.2088\times10^{23}$ | $4.07\ \mathrm{rad}$ |
+| $1/137.036$ | $3.99\times10^{-5}$ | $1.114\times10^{-31}$ | $8.9599\times10^{30}$ | $1.46\times10^{-7}\ \mathrm{rad}$ |
+| $0.01$ | $7.50\times10^{-5}$ | $3.934\times10^{-31}$ | $2.5423\times10^{30}$ | $5.14\times10^{-7}\ \mathrm{rad}$ |
+| $0.10$ | $7.51\times10^{-3}$ | $3.966\times10^{-27}$ | $2.5177\times10^{26}$ | $5.18\times10^{-3}\ \mathrm{rad}$ |
+| $0.50$ | $1.92\times10^{-1}$ | $3.115\times10^{-24}$ | $3.2088\times10^{23}$ | $4.07\ \mathrm{rad}$ |
 
 The rate is $\Omega_{\mathrm{trunc}}-\Omega=-\frac{3}{8}\nu_m\beta^{4}+O\left(\beta^{6}\right)$. At the ground-state speed of hydrogen the drift over a Bohr radius is $1.5\times10^{-7}$ rad; the non-relativistic description of an atom is good because the electron is slow, not because the equation is accurate.
 

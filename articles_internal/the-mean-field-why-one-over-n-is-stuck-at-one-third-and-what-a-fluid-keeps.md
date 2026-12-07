@@ -1,5 +1,7 @@
 # __The Mean Field: $1/N$ at Fixed $g^{2}N$, Why the Dial Is Stuck at One Third, and What a Fluid Keeps__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
 Model*, whose row 6 this note expands, and to *Mean Field: The Large-$N$ Corner and the Fluid That Comes Out*, whose
 argument it tests against numbers.
@@ -214,12 +216,12 @@ is a prediction of a number to a stated accuracy.
 
 The rule is $\Gamma\sim\lambda_{\mathrm{eff}}/N$ times the mass, with an unknown coefficient. For the vector mesons:
 
-| meson | mass (MeV) | width (MeV) | $\Gamma/M$ | comment |
+| meson | mass | width | $\Gamma/M$ | comment |
 |---|---|---|---|---|
-| $\rho$ | $775.26$ | $149.1$ | $0.192$ | the clean case: strong, OZI-allowed |
-| $K^{*}$ | $895.5$ | $50.5$ | $0.0564$ | suppressed by phase space |
-| $\omega$ | $782.66$ | $8.49$ | $0.0108$ | OZI-suppressed |
-| $\phi$ | $1019.46$ | $4.249$ | $0.00417$ | OZI-suppressed twice |
+| $\rho$ | $2.5332\times10^{-20}$ | $4.872\times10^{-21}$ | $0.192$ | the clean case: strong, OZI-allowed |
+| $K^{*}$ | $2.9261\times10^{-20}$ | $1.6501\times10^{-21}$ | $0.0564$ | suppressed by phase space |
+| $\omega$ | $2.5574\times10^{-20}$ | $2.7742\times10^{-22}$ | $0.0108$ | OZI-suppressed |
+| $\phi$ | $3.3312\times10^{-20}$ | $1.3884\times10^{-22}$ | $0.00417$ | OZI-suppressed twice |
 
 **Read the spread.** Four mesons, four ratios, spanning a factor forty-six. The $1/N$ rule says all four are of
 order one third with coefficients of order one. It is right about the order and silent about the coefficient, and the
@@ -329,7 +331,7 @@ classical-looking system.
 **The number for helium.** With $m_{4}=1.2182\times10^{-19}$,
 
 $$
-\frac{h}{m_{4}}=\frac{6.626\times10^{-34}}{6.646\times10^{-27}}=9.97\times10^{-8}\ \mathrm{m^{2}/s},
+\frac{1}{m_{4}}=8.2088\times10^{18},
 $$
 
 which is the measured circulation quantum of superfluid $^{4}$He to four figures. **The corner's one exact number is
@@ -453,18 +455,18 @@ the case the QCD version does not have.
 
 ### 8.7 The Gross–Pitaevskii healing length
 
-For $^{87}$Rb at $n=10^{20}\ \mathrm{m^{-3}}$ and $a_{s}=100\,a_{0}$,
+For $^{87}$Rb at $n=6.6498\times10^{-84}$ and $a_{s}=100\,a_{0}$,
 
 $$
-\xi=\frac{h/2\pi}{\sqrt{2mgn}}=6.9112\times10^{27},
+\xi=\frac{1/2\pi}{\sqrt{2mgn}}=6.9112\times10^{27},
 $$
 
-with $g=4\pi(h/2\pi)^{2}a_{s}/m$. **The example gives the length below which the fluid description fails**, and
+with $g=4\pi(1/2\pi)^{2}a_{s}/m$. **The example gives the length below which the fluid description fails**, and
 therefore the corner's radius in a real system.
 
-### 8.8 Superfluid helium and $h/m$
+### 8.8 Superfluid helium and $1/m$
 
-$\kappa=h/m_{4}=9.97\times10^{-8}\ \mathrm{m^{2}/s}$, measured to four figures. **The example is the corner's exact
+$\kappa=1/m_{4}=8.2088\times10^{18}$, measured to four figures. **The example is the corner's exact
 number**: a topological quantum that survives the deletion of the quantum potential.
 
 ### 8.9 A superconductor and $h/2e$
@@ -472,7 +474,7 @@ number**: a topological quantum that survives the deletion of the quantum potent
 The flux quantum is
 
 $$
-\Phi_{0}=\frac{h}{2e}=2.068\times10^{-15}\ \mathrm{Wb}.
+\Phi_{0}=\frac{1}{2e}.
 $$
 
 The factor $2$ is the Cooper pair, and the mean-field theory of the condensate is the $N\to\infty$ limit of the pair
@@ -546,7 +548,7 @@ condensate. **A reader who imports the axis has imported the condensate with it.
 9. The consequences. Meson width $1/N$, baryon mass $N$, size $N^{1/3}$. §3.2.
 10. The coupling. $\lambda=4.44$ at $M_Z$. §3.3.
 11. The fluid. Five variables per point, eight with spin; continuity exact; Euler after the quantum potential. §5.
-12. The exact number. $h/m_{4}=9.97\times10^{-8}\ \mathrm{m^{2}/s}$. §5.4.
+12. The exact number. $1/m_{4}=8.2088\times10^{18}$. §5.4.
 13. The cost. Geometric sum $1.5$, a $50\%$ leading-order error. §7.1.
 14. The mirror. $N=4$, $1/4$, and no axis. §9.
 

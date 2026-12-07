@@ -1,5 +1,7 @@
 # __The Adiabatic Corner: What One Wavelength Over One Scale Measures, in Fifteen Worked Examples__
 
+<!-- migration: dimensional audit. The note's subject is which constant moves: its rows compare the classical limit, where the action goes to zero, with the short-wavelength limit, where it does not, and the grading table prints the constants as letters. Setting them to one would delete the comparison. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
+
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
 Model*, whose row 4 this note expands, and to *The Eikonal Limit and the Non-Quantum Limit: A Step-by-Step
 Inventory*, whose machinery it borrows and does not re-derive.

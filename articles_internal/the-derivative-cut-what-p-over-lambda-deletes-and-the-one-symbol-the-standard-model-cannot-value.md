@@ -1,5 +1,7 @@
 # __The Derivative Cut: What $p/\Lambda\to0$ Deletes, Why $\Lambda$ Is the One Symbol the Standard Model Cannot Value, and the Number It Would Print__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 Internal working note. No menu links it and no sitemap lists it. Companion to *The Approximations of the Standard
 Model*, whose row 5 this note expands, and to *Local and Low Energy: The Derivative Cut and the Fermi Theory*, whose
 argument it extends without repeating.
@@ -235,10 +237,10 @@ The corner gives
 
 $$
 \Gamma_{\mu}=\frac{G_F^{2}m_{\mu}^{5}}{192\pi^{3}},\qquad
-\tau_{\mu}=\frac{192\pi^{3}\hbar}{G_F^{2}m_{\mu}^{5}}.
+\tau_{\mu}=\frac{96\pi^{2}}{G_F^{2}m_{\mu}^{5}}.
 $$
 
-With $m_{\mu}=3.4525\times10^{-21}$ and $\hbar=6.582\times10^{-25}\ \mathrm{GeV\,s}$,
+With $m_{\mu}=3.4525\times10^{-21}$ and the action one,
 
 $$
 \tau_{\mu}=1.6185\times10^{37}
@@ -457,7 +459,7 @@ A $d=6$ four-fermion operator with three quarks and a lepton gives
 
 $$
 \Gamma_{p}\sim\frac{\alpha_{GUT}^{2}m_{p}^{5}}{\Lambda^{4}},\qquad
-\tau_{p}\sim\frac{\Lambda^{4}}{\alpha_{GUT}^{2}m_{p}^{5}}\,\hbar .
+\tau_{p}\sim\frac{\Lambda^{4}}{\alpha_{GUT}^{2}m_{p}^{5}}\,\frac{1}{2\pi}.
 $$
 
 With $\Lambda=3.2676\times10^{-4}$, $\alpha_{GUT}=1/40$ and $m_p=3.065\times10^{-20}$,
@@ -489,7 +491,7 @@ quadratic: a factor ten in precision is a factor three in $\Lambda$.
 ### 8.11 The neutron electric dipole moment, $d=6$
 
 The chromo-electric dipole operator $\bar q\sigma_{\mu\nu}q\,G^{\mu\nu}$ contributes to $d_n$ at the scale
-$e m_q/\Lambda^{2}$ times a QCD matrix element. The bound $d_n<1.8\times10^{-26}\ e\,\mathrm{cm}$ puts $\Lambda$ in
+$e m_q/\Lambda^{2}$ times a QCD matrix element. The bound $d_n<4.44\times10^{6}\,e$ puts $\Lambda$ in
 the few-TeV range for a coefficient of order one.
 
 **The example proves the corner is tested by a quantity that is not a cross section**: an electric dipole moment is
@@ -544,7 +546,7 @@ blank's second consequence.
 | proton decay | $d=6$, $\Delta B=1$ | $m_p$ | $\gtrsim3.2676\times10^{-4}$ |
 | neutrino mass | $d=5$ | $v$ | $\sim3.2676\times10^{-5}$ (not a bound: a value) |
 | $K^{0}$–$\bar K^{0}$ mixing | $d=6$, $\Delta S=2$ | $m_K$ | $\gtrsim3.2676\times10^{-13}$ |
-| neutron EDM | $d=6$ chromo-dipole | $3.2676\times10^{-20}$ | a few $\mathrm{TeV}$ |
+| neutron EDM | $d=6$ chromo-dipole | $3.2676\times10^{-20}$ | a few $10^{-19}$ |
 | muon $g-2$ | $d=6$ dipole | $m_{\mu}$ | $\sim6.5352\times10^{-17}$ |
 | Drell–Yan | $d=6$ four-fermion | $3.2676\times10^{-17}$ | $\gtrsim6.5352\times10^{-16}$ |
 | atomic parity violation | $d=6$ four-fermion | $3.2676\times10^{-23}$ | $\sim3.2676\times10^{-16}$ |

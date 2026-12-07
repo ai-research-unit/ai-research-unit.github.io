@@ -1,5 +1,7 @@
 # __Internal Summary of the Biquaternion Universe Non Relativistic Approximation of Quantum Theory__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **What this file is.** A compressed map of the category *Biquaternion Universe Non Relativistic Approximation of Quantum Theory*, eighty articles. It gives the objects, the boxed equations, the non-trivial claims. No proofs: an agent re-derives them. Every formula is copied from the source article named in the section.
@@ -15,7 +17,7 @@
 
 | Subsection | Settles |
 |---|---|
-| Generalities | the category's placement as Case $4$ of the lattice, the velocity cut with the loop kept, the ledger that grows with the tower of matched operators, deletion as compression rather than loss, the error smaller than its expansion parameter, the imported coefficient as a fourth failure mode, and $\hbar$ as an axiom; then the double slit, the quantum–classical divide, the commutation relation as an independent axiom |
+| Generalities | the category's placement as Case $4$ of the lattice, the velocity cut with the loop kept, the ledger that grows with the tower of matched operators, deletion as compression rather than loss, the error smaller than its expansion parameter, the imported coefficient as a fourth failure mode, and the action as an axiom; then the double slit, the quantum–classical divide, the commutation relation as an independent axiom |
 | Spin 1 | the generalised Bloch ball, the qutrit obstruction |
 | Spin 1/2 | spin, Stern–Gerlach, resonance, Zeeman and Stark, geometric phases, the Majorana representation, spin squeezing, addition of angular momenta, two spin-$\tfrac12$, Wigner–Eckart, anyons |
 | Spin 0 | the Schrödinger equation, its polar form, the non-quantum limit, the standard solved problems |

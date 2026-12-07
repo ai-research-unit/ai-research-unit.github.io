@@ -1,8 +1,10 @@
 # __The Non-Quantum Limit in Biquaternionic Form, Order by Order in the Small Parameter__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
-**The subject.** One identity, written with the letters of the biquaternion algebra, and its expansion in a small parameter. The limit is $\varepsilon_{\mathrm{ad}}\to0$ with $\varepsilon_{\mathrm{ad}}=\frac{h}{2\pi pL}$, and the article reads the limit three times: at order zero, at order one, and at order two.
+**The subject.** One identity, written with the letters of the biquaternion algebra, and its expansion in a small parameter. The limit is $\varepsilon_{\mathrm{ad}}\to0$ with $\varepsilon_{\mathrm{ad}}=\frac{1}{2\pi pL}$, and the article reads the limit three times: at order zero, at order one, and at order two.
 
 **The identity.** With $\theta_{\mathrm{pha}}=2\pi S=\frac{2\pi\nu_{m}S}{m}$ the phase in radians, $S$ the action, $A_{\mathrm{mhv}}$ the real positive amplitude, $\nu_{m}=m$ and the speed of light one,
 
@@ -45,7 +47,7 @@ the amplitude varying slowly while the phase advances many radians. The limit is
 
 It fixes the unit of the wave numbers, and there it is absorbed: $\nu_{m}=m$, $\nu_{t}^{\prime}=E$, $\vec\nu_{\Phi}=\vec p$, §1.2. Every $k$ in the article comes from one of these three lines and absorbs the mass, the energy or the momentum printed beside it.
 
-It sets the scale of the representative shift, $2\pi ϙA_{{\imath}}$, and there the same fact is written twice because it is used twice. A potential is not a mass, a momentum or an energy, so no wave number absorbs it directly; the shift is a charge times a potential over an action, and it is a wave number only after the division. The identity $2\pi 1=\frac{2\pi\nu_{m}}{m}$ of §1.6 is what turns the division into a rate: $\frac{2\pi\nu_{m}}{m}$ is how many radians per metre one unit of action per speed buys. The rule of §1.2 governs which of the two spellings is written where, and no third spelling appears.
+It sets the scale of the representative shift, $2\pi ϙA_{{\imath}}$, and there the same fact is written twice because it is used twice. A potential is not a mass, a momentum or an energy, so no wave number absorbs it directly; the shift is a charge times a potential over an action, and it is a wave number only after the division. The identity $2\pi 1=\frac{2\pi\nu_{m}}{m}$ of §1.6 is what turns the division into a rate: $\frac{2\pi\nu_{m}}{m}$ is how many radians per unit length one unit of action per speed buys. The rule of §1.2 governs which of the two spellings is written where, and no third spelling appears.
 
 ## 1. The Letters
 
@@ -115,7 +117,7 @@ The third length is not in the algebra. $L$ is the length over which the amplitu
 The parameter of the limit is the ratio of the first to the third:
 
 $$
-\boxed{\;\varepsilon_{\mathrm{ad}}:=\frac{\lambda_{\Phi}}{2\pi L}=\frac{1}{2\pi\nu_{\Phi}L}=\frac{h}{2\pi \lvert\vec p\rvert\,L}\;}
+\boxed{\;\varepsilon_{\mathrm{ad}}:=\frac{\lambda_{\Phi}}{2\pi L}=\frac{1}{2\pi\nu_{\Phi}L}=\frac{1}{2\pi \lvert\vec p\rvert\,L}\;}
 $$
 
 The non-quantum limit is $\varepsilon_{\mathrm{ad}}\to0$, that is $L\gg\frac{\lambda_{\Phi}}{2\pi}$: the amplitude varies slowly while the phase advances many radians, the phase dominates, and the quantum potential is suppressed. **If instead $\varepsilon_{\mathrm{ad}}\gg1$, the amplitude varies faster than the phase and the ray picture fails.** That regime is not a limit of the article; it is its domain of invalidity.
@@ -130,7 +132,7 @@ with $L_{r}$ the spatial scale. The published articles write the spatial one, wh
 
 ### 1.4 The Two Sides of the Boundary, Numerically
 
-The boundary $\varepsilon_{\mathrm{ad}}=1$ is at $L=\frac{\lambda_{\Phi}}{2\pi}$. For an electron at $\beta=0.01$, $\nu_{\Phi}=4.1215\times10^{9}\ \mathrm{m^{-1}}$, so $\frac{\lambda_{\Phi}}{2\pi}=9.5311\times10^{23}$:
+The boundary $\varepsilon_{\mathrm{ad}}=1$ is at $L=\frac{\lambda_{\Phi}}{2\pi}$. For an electron at $\beta=0.01$, $\nu_{\Phi}=1.6699\times10^{-25}$, so $\frac{\lambda_{\Phi}}{2\pi}=9.5311\times10^{23}$:
 
 | $L$ | $\varepsilon_{\mathrm{ad}}=\frac{\lambda_{\Phi}}{2\pi}/L$ | regime |
 |---|---|---|
@@ -170,7 +172,7 @@ $$
 
 with $A_{t}=i\digamma_{\mathrm{pot}}$ the temporal entry and $\vec A$ the three space entries; $ϙ$ is the charge of the field acted on, real, of dimension $\mathrm{Q}$.
 
-**The two spellings are one, and the rule of §1.2 permits both.** They agree because $2\pi 1=\frac{2\pi\nu_{m}}{m}$, which is the definition of $\nu_{m}$ read backwards and multiplied by $2\pi$. The second spelling passes the rule of §1.2 as it stands: the $\nu_{m}$ there stands beside the $m$ it absorbs, so the pair $\left(2\pi\nu_{m},m\right)$ carries one mass and no factor is smuggled. What the second spelling buys is the reading. In it the shift is the radian wave number $2\pi\nu_{m}$ times a dimensionless charge, $\frac{2\pi\nu_{m}ϙ}{m}A_{{\imath}}$, and the identity $2\pi 1=\frac{2\pi\nu_{m}}{m}$ is exactly the statement that **a potential converts into a phase gradient at the rate $\frac{2\pi\nu_{m}}{m}$**: one volt of potential is worth so many radians per metre. The article writes $2\pi 1$ when it is doing units and $\frac{2\pi\nu_{m}}{m}$ when it is doing counting, and it never writes a third form.
+**The two spellings are one, and the rule of §1.2 permits both.** They agree because $2\pi 1=\frac{2\pi\nu_{m}}{m}$, which is the definition of $\nu_{m}$ read backwards and multiplied by $2\pi$. The second spelling passes the rule of §1.2 as it stands: the $\nu_{m}$ there stands beside the $m$ it absorbs, so the pair $\left(2\pi\nu_{m},m\right)$ carries one mass and no factor is smuggled. What the second spelling buys is the reading. In it the shift is the radian wave number $2\pi\nu_{m}$ times a dimensionless charge, $\frac{2\pi\nu_{m}ϙ}{m}A_{{\imath}}$, and the identity $2\pi 1=\frac{2\pi\nu_{m}}{m}$ is exactly the statement that **a potential converts into a phase gradient at the rate $\frac{2\pi\nu_{m}}{m}$**: one unit of potential is worth so many radians per unit length. The article writes $2\pi 1$ when it is doing units and $\frac{2\pi\nu_{m}}{m}$ when it is doing counting, and it never writes a third form.
 
 The coupling is central, so it commutes with every unit and the conjugation passes through it. The components do not commute:
 
@@ -1125,14 +1127,14 @@ The mathematics alone does not settle the question, and the article does not pre
 
 ### 10.1 The Four Numbers
 
-For an electron at $\beta=0.01$, with $m=9.109\,383\,1.2858\times10^{-20}$, $c=1$ and $h=6.626\,070\,9.11\times10^{-14}\ \mathrm{eV\,s}$:
+For an electron at $\beta=0.01$, with $m=1.6698\times10^{-23}$, $c=1$ and $h=1$:
 
 | number | definition | value | what it fixes |
 |---|---|---|---|
-| $\nu_{m}$ | $m$ | $4.121\,484\times10^{11}\ \mathrm{m^{-1}}$ | the mass term, the range of the pair |
-| $\lambda_{m}$ | $\frac{1}{\nu_{m}}$ | $2.426\,7.6517\times10^{24}$ | the Compton wavelength, one turn of the rest-frame phase |
+| $\nu_{m}$ | $m$ | $1.6698\times10^{-23}$ | the mass term, the range of the pair |
+| $\lambda_{m}$ | $\frac{1}{\nu_{m}}$ | $5.9888\times10^{22}$ | the Compton wavelength, one turn of the rest-frame phase |
 | $\frac{\lambda_{m}}{2\pi}$ | $\frac{1}{2\pi\nu_{m}}$ | $9.5316\times10^{21}$ | the one-particle length, the length of one radian |
-| $\nu_{\Phi}$ | $\gamma\beta\nu_{m}$ | $4.121\,691\times10^{9}\ \mathrm{m^{-1}}$ | the phase wave number of the ray |
+| $\nu_{\Phi}$ | $\gamma\beta\nu_{m}$ | $1.6699\times10^{-25}$ | the phase wave number of the ray |
 | $\lambda_{\Phi}$ | $\frac{1}{\nu_{\Phi}}$ | $5.9886\times10^{24}$ | the ray's wavelength, one turn of its phase |
 | $\frac{\lambda_{\Phi}}{2\pi}$ | $\frac{1}{2\pi\nu_{\Phi}}$ | $9.5311\times10^{23}$ | the length of one radian of the phase |
 | $\gamma$ | $1/\sqrt{1-\beta^{2}}$ | $1.000\,050\,003\,75$ | the boost factor |
@@ -1178,9 +1180,9 @@ The relative phase error is $\varepsilon_{\mathrm{ad}}^{2}/2$, §6.3:
 
 ### 10.5 The Macroscopic End
 
-The Earth in its orbit has $\left\lvert\vec p\right\rvert=1.78\times10^{29}\ \mathrm{kg\,m\,s^{-1}}$, so $\nu_{\Phi}=2.6865\times10^{62}\ \mathrm{m^{-1}}$, and over $L=1\ \mathrm{AU}=3.6926\times10^{45}$ the parameter is $\varepsilon_{\mathrm{ad}}=4.0\times10^{-75}$.
+The Earth in its orbit has $\left\lvert\vec p\right\rvert=1.088\times10^{28}$, so $\nu_{\Phi}=1.0884\times10^{28}$, and over $L=3.6926\times10^{45}$ (one astronomical unit) the parameter is $\varepsilon_{\mathrm{ad}}=4.0\times10^{-75}$.
 
-The limit is true and empty there. The length of one radian of the phase, $\frac{\lambda_{\Phi}}{2\pi}$, reaches the Planck length at $\left\lvert\vec p\right\rvert=6.52\ \mathrm{kg\,m\,s^{-1}}$, beyond which the criterion holds where the model cannot resolve. A limit that holds everywhere the model fails is not evidence for the model.
+The limit is true and empty there. The length of one radian of the phase, $\frac{\lambda_{\Phi}}{2\pi}$, reaches the Planck length at $\left\lvert\vec p\right\rvert=0.3986$, beyond which the criterion holds where the model cannot resolve. A limit that holds everywhere the model fails is not evidence for the model.
 
 ## 11. What Was Checked
 
@@ -1239,7 +1241,7 @@ The spin statement of §9.1 was not derived here; it is an argument from the cen
 
 **One identity.** The equation of §2.5 is the exact, untruncated, $\frac{1}{2\pi}$-free content of the Dirac square of the chiral pair on the polar decomposition of the field. Every bracket is an inverse length squared, so the three are commensurable and the identity needs no prefactor.
 
-**One parameter.** $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)=\frac{h}{2\pi pL}$, the length of one radian of the phase over the amplitude's length. The non-quantum limit is $\varepsilon_{\mathrm{ad}}\to0$, that is $L\gg\frac{\lambda_{\Phi}}{2\pi}$. The regime $\varepsilon_{\mathrm{ad}}\gg1$ is the opposite one, where the amplitude varies faster than the phase and no ray picture exists, §1.4.
+**One parameter.** $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)=\frac{1}{2\pi pL}$, the length of one radian of the phase over the amplitude's length. The non-quantum limit is $\varepsilon_{\mathrm{ad}}\to0$, that is $L\gg\frac{\lambda_{\Phi}}{2\pi}$. The regime $\varepsilon_{\mathrm{ad}}\gg1$ is the opposite one, where the amplitude varies faster than the phase and no ray picture exists, §1.4.
 
 **Three orders.** Order $\varepsilon_{\mathrm{ad}}^{0}$ is the mass shell, which is the right triangle $\nu_{t}^{\prime\,2}=\nu_{\Phi}^{2}+\nu_{m}^{2}$ and the Hamilton–Jacobi equation of $H=\sqrt{\lvert\vec p\rvert^{2}+m^{2}}$. Order $\varepsilon_{\mathrm{ad}}^{1}$ carries two statements: the sub-leading phase is frozen along the rays, and the density obeys the transport equation. Order $\varepsilon_{\mathrm{ad}}^{2}$ is the quantum potential, which drives the first phase correction.
 

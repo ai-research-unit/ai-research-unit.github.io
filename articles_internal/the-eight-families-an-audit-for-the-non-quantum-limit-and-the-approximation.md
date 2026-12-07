@@ -27,7 +27,7 @@ $$
 with $A>0$ real and central, $S$ the action, real and central, and $\xi$ a module element taken locally constant. The limit is the regime
 
 $$
-\varepsilon_{\mathrm{ad}}=\frac{1}{2\pi\nu_{\Phi}L}=\frac{h}{2\pi p\,L}\longrightarrow 0 ,
+\varepsilon_{\mathrm{ad}}=\frac{1}{2\pi\nu_{\Phi}L}=\frac{1}{2\pi p\,L}\longrightarrow 0 ,
 $$
 
 where $L$ is the length over which $A$ varies and $\nu_{\Phi}=|\vec p|$. The parameter is the length of one radian of the phase, $1/(2\pi\nu_{\Phi})$, over the amplitude's length; no reduced length and no barred letter enters. The limit is $L\gg1/(2\pi\nu_{\Phi})$, which is $L$ large against one radian of the phase.
