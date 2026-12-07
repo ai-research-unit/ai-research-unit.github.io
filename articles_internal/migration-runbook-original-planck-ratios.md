@@ -13,17 +13,18 @@ Internal working note, 2026-12-06. Instructions for the agent doing the migratio
 ## Status, 2026-12-06
 
 Measured with `articles_internal/migration_sweep.py --all`, after the instrument
-corrections listed at the end of this note.
+corrections listed at the end of this note, and counted on the **hard flag** — a review-level hit is a question, not a
+number; see the seventeenth-session block for the switch and its cost.
 
 | | count |
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 714 |
-| pairs failing | 330 — 66 on a unit shape alone, 116 on a unit shape and $\hbar$, 148 on $\hbar$ alone, 0 on the sentence alone |
-| internal files clean | 83 |
-| internal files failing | 54 — 21 on a unit shape alone, 15 on a unit shape and $\hbar$, 18 on $\hbar$ alone, 0 on the sentence alone |
-| files failing | 655 — 601 physics, 54 internal |
+| pairs clean | 721 |
+| pairs failing | 323 — 59 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
+| internal files clean | 85 |
+| internal files failing | 52 — 19 on a unit shape alone, 15 on a unit shape and $\hbar$, 18 on $\hbar$ alone, 0 on the sentence alone |
+| files failing | 643 — 591 physics (two of them the sentence alone), 52 internal |
 | $\hbar$-bearing files / occurrences | 482 / 2706 |
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
@@ -211,7 +212,7 @@ the hand that wrote them; from this session the table is quoted from the sweep's
 Hz, and $
 u=1/\lambda$ as the check, since $c=1$); `the-lorentz-transformation-as-a-biquaternionic-rotation` (16 — the
 Earth's orbital speed, an arm, a wavelength and an **angle in arcseconds**, where $20.50''$ converts to
-$9.9387	imes10^{-5}$ and that is exactly the page's own $v/c$); `three-orders-of-one-expansion…` (16 — five energies
+$9.9387\times10^{-5}$ and that is exactly the page's own $v/c$); `three-orders-of-one-expansion…` (16 — five energies
 and two frequencies that **collapse**, because $h=1$ makes an energy and a frequency one number);
 `the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s` (18 — three scales, fifteen sites, every
 other number a ratio); `the-scale-generated-outside-the-case` (22 — four scales, and the page's logarithm
@@ -237,6 +238,71 @@ Weinberg page carried $M_Z=1.6256\times10^{-25}$ **kg** — an SI mass that is t
 **The gate threw one false failure.** `§V.B` in a reference lists was read as "section mark followed by $V$", i.e.
 volts. The placeholder is now a private-use character; the old rule's measured cost over the whole corpus was
 **one file**, the Lorentz-rotation page, so the correction moves no other page's status.
+
+**Measured after the seventeenth session** (five physics pairs and two internal files; one gate correction and one
+**counting-definition switch**). Failing files 655 → **643**, failing pairs 330 → **323**, class A 66 → **59** with its
+unit numbers 2822 → **2716**. The five pairs' unit count, measured on their pre-edit blobs at `2a7f36de3`, is **93**,
+and 2809 − 93 = 2716: the class falls by exactly the pairs that were edited, and by nothing else. B and C are
+untouched to the pair and to the occurrence (114 / 1947 / 1120 and 150 / 0 / 1350), the $\hbar$ total 2706 → **2706**,
+and the file arithmetic closes: 655 − 12 = 643.
+
+**The switch: the table now counts hard hits, and two pairs that were never work leave it.** The sixteenth session's
+rows were shape-sums, which include review-level hits. On the hard flag the same corpus at that session's head reads
+A **64 / 127 / 2809**, B **114 / 218 / 1947 / 1120**, C **150 / 254 / 0 / 1350** — the numbers sessions 9 to 13
+published. The differences are review-level hits and nothing else: 13 units in A, 32 in B, 40 $\hbar$ in B. Two A
+pairs are review-only (`su4-fluid-equations-from-the-primordial-action`, one hit, "in second" in a racing metaphor;
+`the-content-meter-and-the-size-of-the-truncation`, two, "a meter of the content"), two B pairs likewise, and two
+further B pairs have review-only units and hard $\hbar$ and move to C.
+**61 + 116 + 148 = 325 → 59 + 114 + 150 = 323.** The two review-only singletons are the false positives the note
+flagged last session and did not remove; the flag now removes them.
+
+**What the seven files were.** Class A: `matching-the-electron-out-the-wilson-coefficients-at-inverse-m` (13 + 4
+units, and the first **reciprocal power**, $\mathrm{MeV^{-4}}$ coefficients that take
+$1/(3.2676\times10^{-14})^{4}=8.77\times10^{53}$), `the-broken-vacuum…` (7 + 10),
+`colour-coulomb-c-f-equals-four-thirds…` (16 + 3 — the page where the $2\pi$ of $\hbar=1/2\pi$ rides on every $1/r$),
+`dimensional-transmutation-makes-two-coordinates-one` (17 + 3 — six **logarithms** whose arguments are ratios) and
+`lambda-equals-the-electron-mass…` (13 + 7 — two inputs, and every conclusion a ratio of them). Internal:
+`internal-summary-physics-of-the-electroweak-interaction` (three units, one of them a **microsecond**) and
+`the-rotations-the-boosts-and-the-groups` (one `rad`).
+
+**Five findings, in the order they cost time.**
+
+1. **The $2\pi$ is on every $1/r$ of a page, not on the boxed one.** `colour-coulomb` has seven $1/r$ sites plus
+   $A^a_0=g_sT^a/(4\pi r)$, which becomes $g_sT^a/(8\pi^2r)$: the $4\pi$ of the coupling's convention times the $2\pi$
+   of $\hbar$. Leave one behind and the page's two halves disagree by $6.28$. The check is the page's own energy:
+   $0.0567/4.8706\times10^{18}=0.356\times3.2676\times10^{-20}=1.16\times10^{-20}$.
+2. **A logarithm's argument is a dimensionful number with no unit in sight.** $\ln(91.2/0.087)$ prints two energies and
+   no unit anywhere near them: the gate cannot see a unit token, the sweep cannot see a unit shape, and the first pass
+   shipped both. **After the obvious units are gone, the rest have to be hunted by value**, old numeral by old numeral.
+   That is a standing check now, not a one-off.
+3. **A number's unit can sit on its neighbour.** "the two numbers $87$ and $142$ MeV": the first pass converted $142$
+   and left $87$. Two instruments on one line — the sweep's `mixed` row caught the half-converted line and the value
+   scan caught the rest.
+4. **A reciprocal unit takes the reciprocal entry.** $\mathrm{MeV^{-4}}$ coefficients multiply by
+   $1/(3.267\,634\times10^{-14})^{4}=8.77\times10^{53}$, not by $10^{-56}$; the page's own ratio
+   ($1.2\times10^{8}/2.54\times10^{-47}=4.7\times10^{54}$) is the check that the exponents are right.
+5. **A radian is $1$.** `the-rotations…` prints "a rotation through $0.4162$ rad": an angle is already a ratio of two
+   lengths, so the only thing to delete is the word. The same holds for `sr`.
+
+**The gate moved once, and the two instruments were wrong in opposite directions.** A `\mathrm{J}` in
+`\mathrm{J}_{0}` and `\mathrm{J}(T)` was read as joules; the gate now masks a `\mathrm{J}` followed by `(` or `_`,
+and measured over the corpus eight files carry that form while every unsubscripted `\mathrm{J}` is a joule (one page
+prints $3.9449\times10^{-8}\ \mathrm{J}$), so the exemption hides no unit. Products such as `2\pi i\nu` get the thin
+space, as in the sixteenth session. **The sweep, meanwhile, cannot see `\mu\mathrm{s}`** — a unit written as two
+`\mathrm` groups — and the gate can: the lifetime $2.1873\ \mu\mathrm{s}$ is $4.0572\times10^{37}$ and would have
+shipped. Sweep `PASS`, gate `FAIL (5)`, one of the five real. **A page is not done until both print zero**, and the
+gate's *output* has to be read, not only its verdict.
+
+**A page's own slip is preserved, and named.** `colour-coulomb` prints $C_F\alpha_s/(2r)=0.356/(0.88)=0.40$ with
+$r=2.21\ \mathrm{GeV^{-1}}$; but $2r=4.42$ and $0.356/4.42=0.0805$, which is the $0.081$ it prints two paragraphs
+earlier. The converted page keeps $0.40\to1.3071\times10^{-20}$, and its report records that the chain read correctly
+gives $2.6468\times10^{-21}$.
+
+**The sentence-only queue is no longer empty, and it is two mirrors.** `the-bound-that-becomes-zero_simplified` and
+`thirteen-refusals-thirteen-counts_simplified` require the sentence and carry no Planck number of their own, so the
+standing instruction — put it at the first Planck number — has nothing to point at. They are queued for a decision,
+not edited: the trigger that reads `needs` fires on their articles' numbers, which the mirrors compress away.
+
 
 **A table of comparable numbers loses its sight, not its truth.** The Weinberg table's fourteen MeV cells all move by
 one entry, so every ratio survives to four figures ($0.7\%$, $0.97\%$, $0.4\%$, and the neutrino count $3.0079$), but
@@ -753,30 +819,29 @@ only, its $c$-pass still open, so the instrument calls it clean and the count do
 
 | class | pairs | files | numbers left | $\hbar$ left |
 |---|---|---|---|---|
-| **A.** physics, a unit shape, no $\hbar$ | 66 | 129 | 2822 | 0 |
+| **A.** physics, a unit shape, no $\hbar$ | 59 | 117 | 2716 | 0 |
 | **B.** physics, a unit shape and $\hbar$ | 116 | 221 | 1979 | 1160 |
 | **C.** physics, $\hbar$ only | 148 | 251 | 0 | 1310 |
 | **S.** physics, the sentence alone | 0 | 0 | 0 | 0 |
 | **review only**, false positives read and dismissed | 21 | 42 | 0 | 0 |
-| **D1.** internal, a unit shape, no $\hbar$ | — | 21 | 360 | 0 |
-| **D2.** internal, a unit shape and $\hbar$ | — | 15 | 378 | 129 |
+| **D1.** internal, a unit shape, no $\hbar$ | — | 19 | 357 | 0 |
+| **D2.** internal, a unit shape and $\hbar$ | — | 15 | 375 | 129 |
 | **D3.** internal, $\hbar$ only | — | 18 | 0 | 107 |
 | **S.** internal, the sentence alone | — | 0 | 0 | 0 |
-| clean | 714 | 1487 | — | — |
-| clean internal | — | 83 | — | — |
-| **total** | **1044** | **2225** | **5539** | **2706** |
+| clean | 721 | 1497 | — | — |
+| clean internal | — | 85 | — | — |
+| **total** | **1044** | **2225** | **5395** | **2706** |
 
-**Where the queue stands after the sixteenth session.** Class A's unheld head is the 16–40 band, thirty-six pairs,
-and its first four are `matching-the-electron-out-the-wilson-coefficients-at-inverse-m` (17),
-`the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source` (17),
-`colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower` (19) and
-`dimensional-transmutation-makes-two-coordinates-one` (20). Nothing below that band can be opened without a decision:
-the 6–15 band is the two held pages in §*H* item 5, and the two singletons above them (`su4-fluid-equations…`, 1;
-`the-content-meter…`, 2) are `word`-only review shapes that need a reading, not a factor. Class B and class C have not
-been touched at all, and the internal corpus has not been touched since the tenth session.
+**Where the queue stands after the seventeenth session.** Class A's head is the 16–40 band, thirty-two pairs, and
+its cheapest end is `length-contraction-and-time-dilation-projections-not-deformations` (20),
+`rank-five-from-three-the-weak-factors-as-a-condensate-index` (20),
+`the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form` (20) and
+`gauge-groups-at-each-energy-interval-of-the-biquaternion-model` (21). Nothing below that band can be opened without a
+decision: the 6–15 band is the two held pages in §*H* item 5, and the 41+ band is twenty-five pairs of the same
+length. Class B and class C have not been touched at all, and the internal corpus has moved by two files.
 
-**Read the table as two independent queues that share one rule.** Physics: 330 failing pairs, 601 failing files.
-Internal: 54 failing files out of 137. Together 655 failing files, 5539 unit shapes and 2706 $\hbar$ to remove.
+**Read the table as two independent queues that share one rule.** Physics: 323 failing pairs, 591 failing files.
+Internal: 52 failing files out of 137. Together 643 failing files, 5395 unit shapes and 2706 $\hbar$ to remove.
 (The review row counts the pairs and files that pass: 19 files, all physics, and it is not work. Its pairs are
 inside the 714 clean pairs, not additional to them. The clean row counts *files good*, 1487, which is not twice the
 clean pairs: 59 files are clean inside a pair whose other file still fails, and that is why 2×714 does not reach it.
@@ -790,14 +855,16 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 66 pairs, and the two-to-five band is nearly empty
+### A. Physics, a unit shape and no $\hbar$ — 59 pairs, and the 16–40 band is the head
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 1 | 1 | 2 | 36 | 26 |
+| pairs | 0 | 0 | 2 | 32 | 25 |
 
-Measured at the sixteenth session's head. The two small pairs are `su4-fluid-equations-from-the-primordial-action` (1)
-and `the-content-meter-and-the-size-of-the-truncation` (2); the 6–15 band still holds only the two held pages, and the
+Measured at the seventeenth session's head, on the hard flag. The one- and two-to-five bands are **empty**:
+`su4-fluid-equations-from-the-primordial-action` (1 hit) and `the-content-meter-and-the-size-of-the-truncation`
+(2 hits) were review-only and left the class with the definition switch, which is why the old row read 1 / 1. The
+6–15 band holds only the two held pages, and the
 16–40 band is where the unheld queue now begins.
 
 **No pair in this class has a single unit any more.** Nineteen singletons are closed: eleven migrated, seven that the
@@ -962,6 +1029,11 @@ than measured ("in seconds"), the bare magnitude that takes its unit from the an
 chain whose rounding the page owns. A file is done when the sweep prints nine zeros **and** the read against
 §*What Is Left Alone*, §*Check* and §*Done Means* passes. The zeros are necessary and never sufficient.
 
+**And the sweep cannot see a dimensionful number whose unit is not written.** A logarithm's argument is the standing
+example: `\ln(91.2/0.087)` is two energies with no token and no shape. The check that finds it is a **value scan** — the
+old numeral, searched for after the units are gone, in every form it was printed in — and it is the reason a pair is
+read once by hand after the instruments print zero.
+
 ### G. Out of scope, fixed
 
 [Physics Units and the Original Planck Units](../articles_physics/physics-units-and-the-original-planck-units.html) —
@@ -1097,6 +1169,13 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a remembered Planck length is the table's | it is not, and this is the session's one real failure. The remembered $l_P$, $t_P$, $m_P$ are the $\hbar$-based ones, smaller by $\sqrt{2\pi}=2.5066$ than the table's ($1\ \mathrm m=2.468\,312\times10^{34}$ not $6.187\,141\times10^{34}$; $1\ \mathrm s=7.399\,816\times10^{42}$ not $1.854\,9\times10^{43}$), and a length *cubed* carries its cube. Five pages were committed with the remembered numbers before the discrepancy was noticed — the correction is one commit and the values in §*The Conversion Entries* never moved. **The energy entries are safe to remember; nothing else is.** |
 | a mirror's migrated value is its article's | not when the pair was migrated on one side only. `the-lagrangian-and-the-weak-force_simplified` carried $M_W=1.2878\times10^{-8}$ **J** from a pre-queue commit while its article still read $80.378\ \mathrm{GeV}$ — the same constant in two systems, in one pair. The sweep had been printing it as `bare 8: J` for two sessions and no session opened the pair. **A `bare` hit in a mirror is a disagreement with the article, not a formatting slip.** |
 | `\pi` followed by a letter is the gate's business only when it closes a bracket | the rule fires on any letter, so products with a *variable* need the thin space too: `2\pi i\nu`, `2\pi\nu`, `2\pi\,n/\beta`, `4\pi\,M_W/g`. Six occurrences across two table rows of `ai-physics-review` and one display of the weak-force page; the gate is right and the space is the fix. |
+| a logarithm's argument is a dimensionful number | and it carries no unit token, so neither instrument sees it. `dimensional-transmutation` prints `\ln(91.2/0.087)=6.95` with the energies bare: the sweep sees no shape and the gate no token, and the pair shipped both on the first pass. **After the units are gone, scan the old numerals by value**; a logarithm takes a ratio, so its value is also the check that the entries are right (`\ln(6.5353e-20/4.6400e-21)=2.6451`, `\ln(2.9801e-18/2.8428e-21)=6.9549`) |
+| a number's unit can sit on its neighbour | "the two numbers `$87$` and `$142$` MeV": the unit closes the second number only, and a string replace of `142 MeV` leaves `87` standing. The sweep's `mixed` row caught the half-converted line and a scan for the old numeral caught the rest. **When a sentence lists numbers and one unit, convert them as a group** |
+| a reciprocal unit takes the reciprocal entry | `\mathrm{MeV^{-4}}` coefficients of the Wilson page multiply by `1/(3.267634e-14)^{4}=8.77e53`, not by `1e-56`; the page's own ratio `1.2e8/2.54e-47=4.7e54` is the check. The same rule in reverse for a potential in `\mathrm{GeV^{-1}}`: `4.8706e18` per inverse GeV, because that entry is `1/(2\pi l_P)` |
+| a `\mathrm{J}` followed by `(` or `_` is an involution, not a joule | `\mathrm{J}_{0}`, `\mathrm{J}_{J}`, `\mathrm{J}(T)` are the involution of the rotations page, and a joule is never subscripted. The gate masks that form only; measured, eight files carry it and every unsubscripted `\mathrm{J}` in the corpus is a joule. `the-rotations-the-boosts-and-the-groups` |
+| `\mu\mathrm{s}` is a unit to the gate and not to the sweep | a unit written as two `\mathrm` groups matches the gate's token rule and not the sweep's, so the two instruments disagree in *opposite* directions on the same file: sweep `PASS`, gate `4` hard. The lifetime `2.1873\ \mu\mathrm{s}` is `4.0572e37`, and it would have shipped. **Read the gate's output, not only its verdict** |
+| a radian is one | an angle is a ratio of two lengths, so `0.4162` rad is already the dimensionless number: delete the word and multiply by nothing. Same for `sr`. `the-rotations-the-boosts-and-the-groups` |
+| the class table counts hard hits | a shape-sum includes review-level hits, and review is a question, not a number. Switching the table to the hard flag moved class A `66 → 64` at the same corpus (two `word`-only singletons), and B `116 → 114` with two pairs to C (`148 → 150`) — 325 pairs to 323, with 0 files edited. The definition is stated with the number from now on |
 | 163 lines in 56 files carry an odd `$` | a display-math span that crosses a line break renders as raw LaTeX and moves no count. Found on the gauge identity, measured corpus-wide, and queued as its own pass — see §*F*. |
 | the A band's 16–40 count was 43 | it is 42, and the 41+ band is 26: one pair carries exactly 41 unit occurrences, so the band edge is `>= 41` and the previous table's `16–40` was one pair too wide. |
 | "unit shapes 5752" is reproducible | no: the present script gives 5030 over the physics pairs and 736 over the internal corpus for the commit the figure was quoted from ($5766$ together). From this session the number is quoted with its definition — `token+bare+hybrid+word+header+quotient`, physics pairs alone — and the internal corpus is reported separately. |
