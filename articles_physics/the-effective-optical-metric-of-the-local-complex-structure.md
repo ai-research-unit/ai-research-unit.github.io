@@ -9,13 +9,13 @@ The local complex structure of the framework identifies the temporal direction w
 $$
 \langle d\tilde{Q}\rangle_{\natural}=(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2,
 $$
-of inertia $(3,1)$, so the framework reads a Lorentzian metric off the algebra rather than postulating it. The form is the unit form: in the length coordinate the temporal coefficient is $1$ and the cone is the $45^\circ$ cone. The medium enters through the conversion $t'=r'_t/c$ with $c=1/\sqrt{\epsilon\mu}$, and in seconds the same form is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ (*The Local Complex Structure and the Speed of Light*).
+of inertia $(3,1)$, so the framework reads a Lorentzian metric off the algebra rather than postulating it. The form is the unit form: in the length coordinate the temporal coefficient is $1$ and the cone is the $45^\circ$ cone. The medium enters through the conversion $t'=r'_t/c$ with $c=1/\sqrt{\epsilon\mu}$, and in the time coordinate $t'$ the same form is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ (*The Local Complex Structure and the Speed of Light*).
 
 That construction is announced as a **metric**, and the word invites a specific identification that the parent articles leave open. A medium with refractive index $n$ already has a well-known effective geometry: the **optical metric** of Gordon (1923), in which light rays are null geodesics and the medium's index and motion are absorbed into the geometry. The parent article states the caution explicitly: the local structure of the framework "is isotropic and is written in the local rest frame of the material; the constitutive relations of a moving or anisotropic medium carry more data than the local complex structure, and their geometric interpretation is a separate question" (*Electromagnetism in Media: The Local Complex Structure at Work*).
 
 This article takes up that separate question. The result is short and sharp: **in a static medium the framework's local metric is exactly the optical metric**, to machine precision and with no extra assumption, and the two independent boundaries — motion and anisotropy — show exactly where the framework's single scalar $c$ runs out. A third boundary is more interesting than either: when $\epsilon\mu$ changes sign the interval changes its sign pattern, from one minus on the time to none, and that change is the Wick rotation of the local structure.
 
-Throughout, the algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, and central $i$. The material sector is $\mathbb{B}_{\Phi}$ with $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ and norm $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}=\sum_{\imath} Q_{\imath}^2$. The framework's local metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ on the four $Q_{\imath}$, and its interval is $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, whose one minus is the square of the $i$ in $Q_t=i q'_t$. Read in seconds, with $r'_t=c\,t'$, it is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$. The medium speed is $c=1/\sqrt{\epsilon\mu}$, the vacuum speed $c_0=1/\sqrt{\epsilon_0\mu_0}$, and the refractive index $n=c_0/c$.
+Throughout, the algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, and central $i$. The material sector is $\mathbb{B}_{\Phi}$ with $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ and norm $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}=\sum_{\imath} Q_{\imath}^2$. The framework's local metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ on the four $Q_{\imath}$, and its interval is $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, whose one minus is the square of the $i$ in $Q_t=i q'_t$. Read in the time coordinate $t'$, with $r'_t=c\,t'$, it is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$. The medium speed is $c=1/\sqrt{\epsilon\mu}$, the vacuum speed $c_0=1/\sqrt{\epsilon_0\mu_0}$, and the refractive index $n=c_0/c$.
 
 ## The Optical Metric of a Medium
 
@@ -52,16 +52,16 @@ $$
 \boxed{\;-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2=-\frac{c_0^2}{n^2}\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2\;}.
 $$
 
-The two metrics are not merely similar or conformally related; in the seconds coordinate they are **the same quadratic form**, and the agreement was checked numerically for $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better. The identification of the framework's scale with the index is exact:
+The two metrics are not merely similar or conformally related; in the time coordinate they are **the same quadratic form**, and the agreement was checked numerically for $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better. The identification of the framework's scale with the index is exact:
 $$
 \boxed{\;n=\frac{c_0}{c}=\frac{1}{c}\;}\qquad(c_0=1),\qquad c=\frac{1}{n}.
 $$
 
-The reason is structural and not a coincidence. Gordon's conformal factor in the static case is $1/n^2=1/(\epsilon\mu)$ in vacuum units, and the framework's coefficient in the $d{t'}^2$ slot is $c^2=1/(\epsilon\mu)$; the two expressions are the same, so they coincide once $n$ is identified with $c_0/c$. The framework's algebra supplies the sign — the minus is $(i)^2$ — and the medium supplies the magnitude through the conversion, which is exactly the division of labour that *The Local Complex Structure and the Speed of Light* states. In the length coordinate the framework's form carries no coefficient at all, $-d{r'_{t}}^2+d\vec r^2$, and the medium is invisible in it; the correspondence is one of geometry, read in seconds, and not of one shared coordinate.
+The reason is structural and not a coincidence. Gordon's conformal factor in the static case is $1/n^2=1/(\epsilon\mu)$ in vacuum units, and the framework's coefficient in the $d{t'}^2$ slot is $c^2=1/(\epsilon\mu)$; the two expressions are the same, so they coincide once $n$ is identified with $c_0/c$. The framework's algebra supplies the sign — the minus is $(i)^2$ — and the medium supplies the magnitude through the conversion, which is exactly the division of labour that *The Local Complex Structure and the Speed of Light* states. In the length coordinate the framework's form carries no coefficient at all, $-d{r'_{t}}^2+d\vec r^2$, and the medium is invisible in it; the correspondence is one of geometry, read in the time coordinate, and not of one shared coordinate.
 
 ### The null cone
 
-The null cone of the framework's form is the zero-divisor cone of the algebra at the point (*Four-Vectors and the Interval*). In the length coordinate that cone is the fixed $45^\circ$ cone, $\lvert d\vec r/dr'_t\rvert=1$, and it carries no $c$: it is the cone of the algebra at every point of every medium. Read in seconds it has aperture $c$. The null cone of the optical metric has aperture $1/n$ in vacuum units. The two apertures are one number, $c=c_0/n$, which is the statement that the seconds reading of the algebraic cone and the optical cone are one cone. For $n=1.50$ and $c_0=1$ the aperture is $0.666667$ on both sides.
+The null cone of the framework's form is the zero-divisor cone of the algebra at the point (*Four-Vectors and the Interval*). In the length coordinate that cone is the fixed $45^\circ$ cone, $\lvert d\vec r/dr'_t\rvert=1$, and it carries no $c$: it is the cone of the algebra at every point of every medium. Read in the time coordinate it has aperture $c$. The null cone of the optical metric has aperture $1/n$ in vacuum units. The two apertures are one number, $c=c_0/n$, which is the statement that the time-coordinate reading of the algebraic cone and the optical cone are one cone. For $n=1.50$ and $c_0=1$ the aperture is $0.666667$ on both sides.
 
 ## Three Boundaries
 
@@ -83,7 +83,7 @@ The same loss appears for an anisotropic crystal, whose dielectric tensor $\epsi
 
 ### The sign pattern: $\epsilon\mu<0$ is a Wick rotation of the local structure
 
-The conversion of the local complex structure is $c^2=1/(\epsilon\mu)$, and its sign is the sign of $\epsilon\mu$. Two regimes follow, and the difference is a change of the sign pattern of the interval read in seconds:
+The conversion of the local complex structure is $c^2=1/(\epsilon\mu)$, and its sign is the sign of $\epsilon\mu$. Two regimes follow, and the difference is a change of the sign pattern of the interval read in the time coordinate:
 
 | Regime | $\epsilon\mu$ | $c^2$ | the interval $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$ | Inertia |
 |---|---|---|---|---|
