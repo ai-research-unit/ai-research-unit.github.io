@@ -200,9 +200,11 @@ against $-3$ for the traceless reading. The leading-order formula returns $-4.41
 
 ## The Ratio Against the Data
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The predicted ratio is $\kappa$ itself, one number for all four lines and therefore one number for every generation:
 
-| pair | measured at $2$ GeV | model |
+| pair | measured at $6.54\times10^{-20}$ | model |
 | --- | --- | --- |
 | $m_{e}/m_{d}$ | $0.109$ | $\kappa$ |
 | $m_{e}/m_{u}$ | $0.237$ | $\kappa$ |

@@ -97,7 +97,7 @@ $$
 M_{X}^{2}=2(\kappa-1)^{2}q^{2},
 $$
 
-which is $32q^{2}$ at $\kappa=-3$ and reproduces the corpus. At the measured ratio it falls to $1.6q^{2}$ — a factor of twenty. Combined with the kaon bound $M_{X}\gtrsim250$ TeV that is not a contradiction but a rescaling of the scale the bound applies to: $v_{C}\gtrsim250/(\sqrt2\lvert\kappa-1\rvert)$ TeV, which is $44$ TeV at $\kappa=-3$ and $221$ TeV at the measured ratio. The sector pays a factor of five in $v_{C}$, not a refutation.
+which is $32q^{2}$ at $\kappa=-3$ and reproduces the corpus. At the measured ratio it falls to $1.6q^{2}$ — a factor of twenty. Combined with the kaon bound $M_{X}\gtrsim8.17\times10^{-15}$ that is not a contradiction but a rescaling of the scale the bound applies to: $v_{C}\gtrsim8.17\times10^{-15}/(\sqrt2\lvert\kappa-1\rvert)$, which is $1.44\times10^{-15}$ at $\kappa=-3$ and $7.22\times10^{-15}$ at the measured ratio. The sector pays a factor of five in $v_{C}$, not a refutation.
 
 ### 8. The three routes
 
