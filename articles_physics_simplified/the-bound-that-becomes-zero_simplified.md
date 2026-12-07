@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-bound-that-becomes-zero.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Corner five's whole content is the instanton weight $e^{-8\pi^{2}/g_{4}^{2}}=9.0\times10^{-48}$ at
 $M_{X}$, which the parent calls a bound. At $g_{4}=0$ it is exactly zero, not small: the corner is empty at both ends
 of its ratio for opposite reasons, the sectors survive and there is nothing to tunnel between.

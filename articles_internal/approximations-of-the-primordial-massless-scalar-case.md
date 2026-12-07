@@ -136,6 +136,8 @@ not a small parameter failing at a special point, it is a parameter that fails o
 **Corner 4, mean-field.** Nothing. $N=4$ is the number of colours of $\mathrm{SU}(4)$; the case edits two scalar
 masses and not the algebra. The $25\%$ and $6.25\%$ remainders are the parent's, at both values. No article.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Corner 5, strong-coupling, and why it is not the case's number.** The instanton weight $e^{-8\pi^{2}/g_{4}^{2}}$ is
 $9.0\times10^{-48}$ at $M_{X}$, and it is a function of $g_{4}$ alone, so the double deletion cannot reach it: it is
 the only number of the nine that survives untouched. That very fact is the content, because it separates two

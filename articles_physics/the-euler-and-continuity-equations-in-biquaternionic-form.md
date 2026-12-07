@@ -11,9 +11,11 @@ Euler's equation is a vector equation, the algebra has a vector part, and any no
 
 The field of the reading is one element of $\mathbb{B}$ at each event, and that element carries eight real data. The fluid carries five. The difference is not a defect of the writing; it is the distance between a fluid and a wave equation, and it is the subject of the eight articles that follow this one. The count is exact, it is stated here once, and every later article names which of the five data it discards and why.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The algebra's complex structure is not used anywhere in this article. That absence is the first measurement. The fluid's equations are one real scalar equation and one real vector equation; a wave equation is one complex equation whose unknown occupies all four slots of the element. A reader who expects the second will not find it here, and the reason is structural: the temporal slot of the flow element is the constant $ic$, so the scalar slot carries no unknown for an equation to act on.
 
-There is no $\frac{h}{2\pi}$, no mass shell and no Lorentz transformation. The flow element introduced in §*The Flow Element* is the Galilean one, and the relativistic normalisation is one factor away, a factor that no equation written here reads.
+There is no $\frac{1}{2\pi}$, no mass shell and no Lorentz transformation. The flow element introduced in §*The Flow Element* is the Galilean one, and the relativistic normalisation is one factor away, a factor that no equation written here reads.
 
 ## The Data
 
@@ -27,7 +29,7 @@ $$
 
 and it is data of the fluid, not a consequence of the other equations. A fluid without a law of state is not a fluid but a family of fluids. The distinction is the whole of §*The Count*, and it returns in [The Equation of State and the Barotropic Condition](the-equation-of-state-and-the-barotropic-condition.html).
 
-In the flat coordinates and with $t'=r'_t/c$ the time in seconds,
+In the flat coordinates, with $t'=r'_t$ the time,
 
 $$
 \partial_{t'}\rho_{\mathrm{mass}}+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{mass}}\vec v\bigr)=0,

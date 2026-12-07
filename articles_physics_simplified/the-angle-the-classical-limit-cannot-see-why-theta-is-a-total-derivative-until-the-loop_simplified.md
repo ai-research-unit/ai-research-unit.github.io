@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Corner 1, coordinate $\varepsilon_{\mathrm{cls}}\to0$, keeps the coefficient $\theta g_s^2/32\pi^2$ of the fourth piece and deletes everything it multiplies, because $G\tilde G=\partial_\mu K^\mu$ is a total derivative whose integral is an integer. The number the corner prints is exactly zero: no classical observable depends on the angle. The first nonzero effect is a phase $e^{i\theta\nu}$ on a winding sector, and the sector's weight is $e^{-2\pi/\alpha_s}=7\times10^{-24}$.
 
 $$

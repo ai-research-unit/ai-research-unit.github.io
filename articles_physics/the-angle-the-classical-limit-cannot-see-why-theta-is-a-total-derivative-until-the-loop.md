@@ -15,6 +15,8 @@ $G\tilde G=\partial_\mu K^\mu$ with $K$ the Chern–Simons current. A total deri
 and for fields that vanish at infinity in a topologically trivial sector the boundary term is zero. So the corner
 keeps a coefficient whose content is exactly nothing.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The number it prints.** Zero. Not a small number: the classical contribution of $\theta$ to every observable is
 $0$, exactly, by the boundary argument. And then the corner prints what it cannot reach: the first nonzero effect is a
 phase $e^{i\theta\nu}$ in the sector of winding number $\nu$, and the sector exists only with weight

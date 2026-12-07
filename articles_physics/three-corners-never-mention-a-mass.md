@@ -60,6 +60,8 @@ endpoint, and §5 states why the test is complete.
 **The three, and what each is made of.** The parameters are $p/\Lambda$, $1/N$ and $1/g_{4}$. None contains a scalar
 mass, and none of the objects they evaluate does either: a list of rows, a group, a connection.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | # | corner | parameter | what it evaluates | the number it keeps |
 | --- | --- | --- | --- | --- |
 | $3$ | low-energy | $p/\Lambda\to0$ | the dimension of the rows | "every row has dimension at most four", ten rows |

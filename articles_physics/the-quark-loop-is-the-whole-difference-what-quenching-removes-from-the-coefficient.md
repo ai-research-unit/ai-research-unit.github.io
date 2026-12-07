@@ -31,8 +31,10 @@ N_f=6\Rightarrow b_0=7,\ \tfrac{4}{11}=0.364;\quad
 \frac{\Lambda_{\text{quenched}}}{\Lambda_{\text{full}}}=e^{2\pi(1/7-1/9)/\alpha_s}=5.4\;}
 $$
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Standing.** $\alpha_s(M_Z)=0.1179$; $b_0=\tfrac{11}{3}C_A-\tfrac43T_RN_f$ with $C_A=3$ and $T_R=\tfrac12$;
-$\Lambda_3=2.53\times10^{-28}$ kg $=142$ MeV and $\Lambda_5=87$ MeV, each with its subscript. The valence content of
+$\Lambda_3=4.64\times10^{-21}$ and $\Lambda_5=2.84\times10^{-21}$, each with its subscript. The valence content of
 the quenched approximation is the same six flavours.
 
 ## The Solutions
@@ -193,7 +195,7 @@ flavours it removes more than a third of the running.
 | $N_f$ | the number of active flavours |
 | $-\tfrac23N_f$ | the quark bubble's contribution |
 | $\Lambda_{\text{quenched}}$ | the scale the quenched running defines |
-| $\Lambda_3$, $\Lambda_5$ | $142$ MeV and $87$ MeV |
+| $\Lambda_3$, $\Lambda_5$ | $4.64\times10^{-21}$ and $2.84\times10^{-21}$ |
 | $\alpha_s$ | the strong coupling, $0.1179$ at $M_Z$ |
 | $T_R$ | the trace normalisation, $\tfrac12$ |
 

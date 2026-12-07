@@ -106,10 +106,12 @@ The density is where each corner's deleted term lives, and the four terms have f
 corner's is $p^{4}/8m^{3}$; the length corner's is the packet's diffraction, of order $\varepsilon$; the
 multiplicity corner's is the quantum potential $\mathcal Q$. Four terms, four coefficients.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The coefficients' origin.** The constant comes from the Gaussian integration and carries no parameter.
 The $p^{4}/8m^{3}$ comes from expanding $\sqrt{p^{2}+m^{2}}$ and carries $1/m^{3}$. The diffraction comes from the
 packet's width and carries $\lambda_m/L$. The quantum potential comes from the polar form and carries
-$\hbar^{2}/2m$.
+$\frac{1}{8\pi^{2}m}$.
 
 **What each is a function of.** The constant is a function of nothing; $p^{4}$ of the momentum; the diffraction of
 the aperture; $\mathcal Q$ of the density's curvature. Only the last is a function of the field, which is why only
@@ -134,7 +136,7 @@ observable, which is why its number is $0$ and not a small quantity.
 coefficient from the layer.
 
 **The length.** $\varepsilon\to0$ deletes the packet's diffraction. Its number is $6.1\times10^{-12}$ for the
-electron at one centimetre, and it is undefined for the nine massless vectors.
+electron at $2.47\times10^{32}$, and it is undefined for the nine massless vectors.
 
 **The multiplicity.** $1/N\to0$ deletes the quantum potential and nothing else. Its number is $0.333$, a ratio of
 integers.

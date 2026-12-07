@@ -88,13 +88,15 @@ lose the coefficient; a corner that kept the loop would keep both, and the artic
 
 ## The Regulator and the Subtraction
 
-**Ultraviolet finiteness.** The anomaly's coefficient is one-loop exact because the operator it multiplies is the
+**Ultraviolet finiteness.**We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+ The anomaly's coefficient is one-loop exact because the operator it multiplies is the
 divergence of a current: the ultraviolet divergence of the triangle cancels against the axial rotation's, and no
 higher-order correction survives. So the ultraviolet subtraction is trivial, and the coefficient is a number rather
 than a running quantity.
 
 **The infrared piece.** The non-abelian theory adds a soft-gluon contribution, $\ln(m/\mu)$ per external line, which
-the abelian theory does not have at this order. At $2$ GeV with $m=1.27$ GeV the logarithm is $\ln(1.27/2)=-0.45$, so
+the abelian theory does not have at this order. At $6.54\times10^{-20}$ with $m=4.15\times10^{-20}$ the logarithm is $\ln(1.27/2)=-0.45$, so
 the infrared piece is $-0.45C_F\alpha_s/\pi=-0.023$, half the size of the ultraviolet-finite piece and of the opposite
 sign.
 

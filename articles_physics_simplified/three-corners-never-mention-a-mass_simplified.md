@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/three-corners-never-mention-a-mass.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** A deleted constant reaches a corner only if it occurs in that corner's parameter or in the object the corner
 evaluates. A deletion multiplies a coefficient by zero, so the audit of $\mu_{\Xi}=0$ is a substitution and not a
 computation. Corners $3$, $4$ and $5$ never mention a mass and are immune by occurrence, keeping the dimension count,

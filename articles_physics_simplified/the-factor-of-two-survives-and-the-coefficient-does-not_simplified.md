@@ -47,8 +47,10 @@ $C_F=\tfrac43$ enters the coefficient's colour weight and does not enter the fac
 A tree-level $g$ used at loop precision, the colour factor attached to the two, and the anomaly quoted without its scale.
 
 ### 9. Ultraviolet finiteness and the infrared piece
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The anomaly's coefficient is one-loop exact because the operator is a divergence, so the ultraviolet subtraction is
-trivial. The non-abelian theory adds a soft piece, $\ln(m/\mu)$, which at $2$ GeV with $m=1.27$ GeV is $-0.45$ and
+trivial. The non-abelian theory adds a soft piece, $\ln(m/\mu)$, which at $6.54\times10^{-20}$ with $m=4.15\times10^{-20}$ is $-0.45$ and
 contributes $-0.023$: half the size of the finite piece and of the opposite sign.
 
 ## Five-Sentence Summary
