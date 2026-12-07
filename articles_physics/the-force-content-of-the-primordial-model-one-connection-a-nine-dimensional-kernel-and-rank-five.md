@@ -166,7 +166,9 @@ S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^{4}r\sum_{\imath}J_{+,\imath}J_{-,\im
 \frac{G_F}{\sqrt2}=\frac{g^{2}}{8M_W^{2}} .
 $$
 
-The elimination is exact as a Gaussian integration; the momentum expansion is the approximation applied to the resulting non-local term. At a momentum transfer of $99.99\ \mathrm{MeV}$ the ratio $(q/M_W)^{2}$ is $1.55\times10^{-6}$, so the contact is accurate to a part per million in nuclear beta decay and the $W$ never appears as a propagating degree of freedom. What the process sees is the vertex, and the vertex is the residual.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The elimination is exact as a Gaussian integration; the momentum expansion is the approximation applied to the resulting non-local term. At a momentum transfer of $3.267\times10^{-21}$ the ratio $(q/M_W)^{2}$ is $1.55\times10^{-6}$, so the contact is accurate to a part per million in nuclear beta decay and the $W$ never appears as a propagating degree of freedom. What the process sees is the vertex, and the vertex is the residual.
 
 And the range is a residual of the breaking. The $W$ is heavy because the doublet condenses. So the short range of the weak force is a consequence of electroweak symmetry breaking, and *the weak force is a low-energy residue of the broken electroweak interaction* is a true sentence, in the effective sense.
 
@@ -273,8 +275,8 @@ Why the statuses survive these gaps. The kernel, the rank, the charge theorem an
 | the sextet's charges | $B-L=\pm\tfrac43$, $Q=\tfrac12(B-L)$ | $\pm\tfrac23$ |
 | the pair channel | $\mathbf3\otimes\bar{\mathbf3}$ | $\mathbf1_0\oplus\mathbf8_0$, $9=1+8$ |
 | the frame count | $16$ components, $6$ local Lorentz | $10$ symmetric |
-| the contact's accuracy | $(q/M_W)^{2}$ at $99.99\ \mathrm{MeV}$ | $1.55\times10^{-6}$ |
-| the contact's coefficient | $g^{2}/(8M_W^{2})$ at $g=0.65283$ | $8.246\ \mathrm{TeV}^{-2}$ |
+| the contact's accuracy | $(q/M_W)^{2}$ at $3.267\times10^{-21}$ | $1.55\times10^{-6}$ |
+| the contact's coefficient | $g^{2}/(8M_W^{2})$ at $g=0.65283$ | $7.723\times10^{33}$ |
 | the neutral weight | $1-4\sin^{2}\theta_W$ at $0.23122$ | $0.0751$ |
 
 ## Summary
@@ -287,7 +289,7 @@ The weak pair cannot be debris. The rank lemma forbids rank five inside rank thr
 
 **The weak pair arrives.** The condensate carries a doublet index, $\Xi_{\mathrm{dbl}}\in(\mathbf4,\mathbf1,\mathbf2)$, and rank is additive across factors. The index is a postulate, and it is the one new assumption. What the framework supplies is the shape of the chiral vertex, exact and nilpotent at $|g_A|=|g_V|$; what it imports is the strength, the scale and the choice of the left half.
 
-Two senses of residual, and only one applies. The strong group is a residual in the group-theoretic sense. The weak contact is a residual in the effective sense: eliminating the $W$ gives $G_{\mathrm F}/\sqrt2=g^{2}/(8M_W^{2})$, accurate to a part per million at $100$ MeV, and the short range is a consequence of the breaking. The weak pair is not a fragment of the primordial force, and the analogy with the nuclear force holds for the contact and fails for the group.
+Two senses of residual, and only one applies. The strong group is a residual in the group-theoretic sense. The weak contact is a residual in the effective sense: eliminating the $W$ gives $G_{\mathrm F}/\sqrt2=g^{2}/(8M_W^{2})$, accurate to a part per million at $3.268\times10^{-21}$, and the short range is a consequence of the breaking. The weak pair is not a fragment of the primordial force, and the analogy with the nuclear force holds for the contact and fails for the group.
 
 **Gravity has no slot.** The fifteen are the adjoint; the graviton is not among them. Curvature is carried by a frame, and the perturbation is an $\mathbb{B}_{\Phi}$-valued one-form: ten symmetric components, sixteen frame components, six local Lorentz, and no single biquaternion can hold them. The quadratic action exists, the dynamics does not, and the coupling is not fixed. Gravity is not a force in the model because it was never in the connection, and the geometric reading of GR is a stronger and independent statement to the same effect.
 
