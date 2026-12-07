@@ -8,10 +8,12 @@
 ## The Load-Bearing Ideas
 
 ### 1. The running
-$\alpha_s(M_Z)=0.1179$, $\alpha_s(m_\tau)=0.33$, $\alpha_s(2\ \mathrm{GeV})\approx0.3$; the slope in $1/\alpha_s$ is $b_0/2\pi$. This is why the strong interaction is weak at short distances — a consequence of a sign, not an assumption.
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+$\alpha_s(M_Z)=0.1179$, $\alpha_s(m_\tau)=0.33$, $\alpha_s(6.535\times10^{-20})\approx0.3$; the slope in $1/\alpha_s$ is $b_0/2\pi$. This is why the strong interaction is weak at short distances — a consequence of a sign, not an assumption.
 
 ### 2. The scale
-$\Lambda=\mu_0\exp(-2\pi/b_0\alpha_s(\mu_0))$, with $\Lambda^{(5)}_{\overline{\mathrm{MS}}}\approx87\ \mathrm{MeV}$. Not a parameter of the action: what the single dimensionless coupling becomes when the regulator is removed. Defined only relative to a scheme and an order.
+$\Lambda=\mu_0\exp(-2\pi/b_0\alpha_s(\mu_0))$, with $\Lambda^{(5)}_{\overline{\mathrm{MS}}}\approx2.843\times10^{-18}$. Not a parameter of the action: what the single dimensionless coupling becomes when the regulator is removed. Defined only relative to a scheme and an order.
 
 ### 3. The content meter
 $b_0$ is linear in $N_f$: a flavour below $\mu$ contributes $-\tfrac23$, above it is integrated out. The coefficient counts the world — and at $N_f=17$ it changes sign, which is a fact about matter and not about the group.

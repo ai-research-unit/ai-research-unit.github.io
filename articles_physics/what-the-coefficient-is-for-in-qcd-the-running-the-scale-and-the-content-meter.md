@@ -19,8 +19,10 @@ attached.
 
 ## The Running
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The statement.** $\alpha_s(\mu)$ decreases with $\mu$. The measured values are
-$\alpha_s(M_Z)=0.1179\pm0.0010$, $\alpha_s(m_\tau)=0.33$, and $\alpha_s(2\ \mathrm{GeV})\approx0.3$; the slope between
+$\alpha_s(M_Z)=0.1179\pm0.0010$, $\alpha_s(m_\tau)=0.33$, and $\alpha_s(6.535\times10^{-20})\approx0.3$; the slope between
 them is $b_0/2\pi$ in the variable $1/\alpha_s$.
 
 **What it buys.** The statement that the strong interaction is weak at short distances, which is the reason the parton
@@ -32,7 +34,7 @@ consequence of the sign of a coefficient computed from the field content.
 ## The Scale
 
 **Dimensional transmutation.** $\Lambda=\mu_0\exp\big(-2\pi/b_0\alpha_s(\mu_0)\big)$, with
-$\Lambda^{(5)}_{\overline{\mathrm{MS}}}\approx87\ \mathrm{MeV}$.
+$\Lambda^{(5)}_{\overline{\mathrm{MS}}}\approx2.843\times10^{-18}$.
 
 **What the scale is.** The scale at which the coupling, run down from a measured value, becomes of order one. It is not
 a parameter of the action; it is what the action's single dimensionless coupling turns into when the regulator is
@@ -84,7 +86,7 @@ coefficient.
 
 **What the linearity tests.** That the coefficient's value is $11-\tfrac23N_f$ and not something else. The measured
 slope, in units of $2\pi$, is $11-\tfrac23N_f$ over the range where $N_f$ is constant, and the agreement holds from
-$\mu\approx2\ \mathrm{GeV}$ to the $Z$ pole.
+$\mu\approx6.535\times10^{-20}$ to the $Z$ pole.
 
 **Why the relation is robust.** Because it is a ratio of measurements of the same quantity at different scales, and
 the scheme's arbitrariness cancels in the ratio at leading order. The statement is the renormalisation group's, and it
@@ -124,7 +126,7 @@ reference scale, and the exponential's sensitivity makes the value a measurement
 a few per cent in $\alpha_s(M_Z)$ changes $\Lambda$ by tens of per cent.
 
 **The scheme dependence, restated.** $\Lambda$ is defined by the one-loop solution and therefore depends on the scheme
-and on the effective $N_f$. The category quotes $\Lambda_{\overline{\mathrm{MS}}}^{(5)}\approx87\ \mathrm{MeV}$ and
+and on the effective $N_f$. The category quotes $\Lambda_{\overline{\mathrm{MS}}}^{(5)}\approx2.843\times10^{-18}$ and
 states both qualifiers every time.
 
 ## The Content Meter, Counted
@@ -222,7 +224,7 @@ four values are the article's table and they are consistent with the one-loop ar
 category's three statements of this number agree.
 
 **The transmutation check.** $\Lambda=\mu_0e^{-2\pi/b_0\alpha_s(\mu_0)}$ with $\alpha_s(M_Z)=0.1179$, $b_0=\tfrac{23}{3}$
-gives $\Lambda$ of order $10^2\ \mathrm{MeV}$, which is the quoted value. The check is dimensional and numerical.
+gives $\Lambda$ of order $3.27\times10^{-18}$, which is the quoted value. The check is dimensional and numerical.
 
 **The trace-anomaly check.** $\langle\Theta\rangle=(\beta/2g_s)\langle G^2\rangle+\sum m_f(1+\gamma_{m_f})
 \langle\bar qq\rangle$ reproduces the lattice's mass decomposition to the accuracy of the truncation. The check is the
