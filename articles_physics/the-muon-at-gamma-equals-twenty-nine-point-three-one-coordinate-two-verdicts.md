@@ -100,9 +100,9 @@ relativistic process, $p/m_\mu$, is $29$, not $10^{-3}$.
 $5.8\times10^{-4}$. They are the same order, which is a coincidence of this ring and not a relation between the two
 coordinates. A different ring energy would move one and not the other.
 
-**Why the ring can hold a muon at all.** The muon's lifetime is $4.0751\times10^{37}$, and at $\gamma=29.3$ the dilated
-lifetime is $1.1945\times10^{39}$. The ring's circumference is about $5.4447\times10^{36}$, so a muon at $0.9994$ laps it every
-$5.3791\times10^{36}$ and completes about $220$ laps before it decays. The high $\gamma$ that makes the velocity corner
+**Why the ring can hold a muon at all.** The muon's lifetime is $1.6256\times10^{37}$, and at $\gamma=29.3$ the dilated
+lifetime is $4.7654\times10^{38}$. The ring's circumference is about $2.1721\times10^{36}$, so a muon at $0.9994$ laps it every
+$2.1459\times10^{36}$ and completes about $220$ laps before it decays. The high $\gamma$ that makes the velocity corner
 unavailable is the same $\gamma$ that makes the measurement possible: time dilation is what buys the storage time.
 One number, two consequences, and the experiment needs both.
 

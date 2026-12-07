@@ -9,8 +9,8 @@ Class A, 8 units, and the first page in the queue whose numbers are an **energy 
 | §*The order parameter* | $156$ MeV | $5.098\times10^{-21}$ | $\times3.267\,634\times10^{-23}$ |
 | same | $132$ MeV | $4.313\times10^{-21}$ | |
 | §*The pseudocritical temperature* | $T_c=156.5\pm1.5$ MeV | $\left(5.114\pm0.049\right)\times10^{-21}$ | |
-| §*The energy density* | $0.42\ \mathrm{GeV/fm}^3$ | $5.794\times10^{-80}$ | $\div2.368\,68\times10^{59}$ |
-| same | $12\ \mathrm{GeV/fm}^3$ | $1.656\times10^{-78}$ | |
+| §*The energy density* | $0.42\ \mathrm{GeV/fm}^3$ | $9.126\times10^{-79}$ | $\div1.503\,82\times10^{58}$ |
+| same | $12\ \mathrm{GeV/fm}^3$ | $2.607\times10^{-77}$ | |
 | same | $T=300$ MeV | $9.803\times10^{-21}$ | |
 | same | range of $100$ MeV | $3.268\times10^{-21}$ | |
 | §*The width* | $20$ MeV | $6.535\times10^{-22}$ | |
@@ -21,14 +21,15 @@ Class A, 8 units, and the first page in the queue whose numbers are an **energy 
 
 $0.42\ \mathrm{GeV/fm}^3$ is an energy over a volume, and in Planck units both parts move:
 
-$$\frac{1\ \mathrm{GeV}}{1\ \mathrm{fm}^3}=\frac{3.267\,634\times10^{-20}}{(6.187\,141\times10^{19})^3}
-=\frac{3.267\,634\times10^{-20}}{2.368\,68\times10^{59}}=1.379\,63\times10^{-79}.$$
+$$\frac{1\ \mathrm{GeV}}{1\ \mathrm{fm}^3}=\frac{3.267\,634\times10^{-20}}{(2.468\,312\times10^{19})^3}
+=\frac{3.267\,634\times10^{-20}}{1.503\,82\times10^{58}}=2.173\times10^{-78}.$$
 
-The factor $6.187\,141\times10^{19}$ is $1\ \mathrm{fm}$ in Planck lengths — the same number, and the same direction of
-conversion, as the $4.8706\times10^{18}$ that the octet page needed for $1\ \mathrm{GeV}^{-1}$ once the $2\pi$ is
-accounted for. Both are the page's *length* unit entering a formula that a naive substitution would have left alone.
+The factor $2.468\,312\times10^{19}$ is $1\ \mathrm{fm}$ in Planck lengths, and it is $5.068$ times the
+$4.8706\times10^{18}$ that the octet page used for $1\ \mathrm{GeV}^{-1}$ — the ratio is $1/0.1973\ \mathrm{fm}$, the
+runbook's own check on the inverse-length entry. Both are the page's *length* unit entering a formula that a naive
+substitution would have left alone.
 
-The page's own checks survive the conversion because they are ratios: $1.656\times10^{-78}/5.794\times10^{-80}=28.6$ is
+The page's own checks survive the conversion because they are ratios: $2.607\times10^{-77}/9.126\times10^{-79}=28.6$ is
 the "factor of thirty" over the $100$ MeV range, and the Stefan–Boltzmann comparison is the same comparison.
 
 ## What is left alone, and why it is now legitimate

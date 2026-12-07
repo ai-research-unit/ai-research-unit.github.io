@@ -175,8 +175,8 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 consistent value from the Polyakov loop's susceptibility. The two peaks coincide within errors, which is the statement
 that the chiral and deconfinement crossovers are one crossover.
 
-**The energy density.** $\epsilon_c\approx5.794\times10^{-80}$ at the crossover, against the Stefan–Boltzmann value
-of about $1.656\times10^{-78}$ at $T=9.803\times10^{-21}$. The rise spans a factor of thirty over a range of
+**The energy density.** $\epsilon_c\approx9.126\times10^{-79}$ at the crossover, against the Stefan–Boltzmann value
+of about $2.607\times10^{-77}$ at $T=9.803\times10^{-21}$. The rise spans a factor of thirty over a range of
 $3.268\times10^{-21}$.
 
 **The width.** The crossover's width is about $6.535\times10^{-22}$ in temperature, and the pressure's rise is smooth. The

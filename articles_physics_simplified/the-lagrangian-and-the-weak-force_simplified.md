@@ -5,7 +5,9 @@
 
 **Claim.** The four-fermion contact is not a model but what the charged-current action becomes when the $W$ is solved for: the Gaussian elimination is exact, and only the momentum expansion is an approximation, giving $S_{\mathrm{eff}}=-\frac{G_F}{\sqrt2}\int d^4r\sum_\imath J_{+,\imath}J_{-,\imath}$ with $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}$.
 
-**Symbols:** $W_{\pm,\imath}$ the complex massive vector fields with mass $M_W=1.2878\times10^{-8}$ J, $W_{+,\imath\jmath}=\partial_\imath W_{+,\jmath}-\partial_\jmath W_{+,\imath}$ its curvature, $J_{+,\imath}=\bar{\tilde{\Xi}}_{\mathrm{u}}\,\gamma_\imath(1-\gamma_5)\tilde{\Xi}_{\mathrm{d}}$ the charged current with $\mathrm{u}$ and $\mathrm{d}$ the upper and lower members of a doublet and $J_{-,\imath}=J_{+,\imath}^{\dagger}$, $g$ the coupling, and $G_F=1.166\times10^{-5}\ \mathrm{GeV^{-2}}$ the Fermi constant.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Symbols:** $W_{\pm,\imath}$ the complex massive vector fields with mass $M_W=2.6265\times10^{-18}$, $W_{+,\imath\jmath}=\partial_\imath W_{+,\jmath}-\partial_\jmath W_{+,\imath}$ its curvature, $J_{+,\imath}=\bar{\tilde{\Xi}}_{\mathrm{u}}\,\gamma_\imath(1-\gamma_5)\tilde{\Xi}_{\mathrm{d}}$ the charged current with $\mathrm{u}$ and $\mathrm{d}$ the upper and lower members of a doublet and $J_{-,\imath}=J_{+,\imath}^{\dagger}$, $g$ the coupling, and $G_F=1.0920\times10^{34}$ the Fermi constant.
 
 The action is
 
@@ -25,7 +27,7 @@ In the unitary fixing condition the $W$'s equation is algebraic in momentum spac
 
 Substituting back gives the non-local effective action $S_{\mathrm{eff}}=-\frac{g^2}{8}\int d^4r\,d^4r'\sum_\imath J_{+,\imath}(r)G(r-r')J_{-,\imath}(r')$ with $G(k)=1/(M_W^2-k^2)$: the Gaussian integration is exact, and no approximation has entered.
 
-The approximation is the momentum expansion. For $|k^2|\ll M_W^2$, $G(k)=M_W^{-2}(1+k^2/M_W^2+\cdots)$, and the leading term gives the contact with a correction $O(\partial^2/M_W^2)$ suppressed by $k^2/M_W^2$. At a momentum transfer of $99.9\ \mathrm{MeV}$ that ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay — which is why the $W$ is never seen as a propagating degree of freedom there.
+The approximation is the momentum expansion. For $|k^2|\ll M_W^2$, $G(k)=M_W^{-2}(1+k^2/M_W^2+\cdots)$, and the leading term gives the contact with a correction $O(\partial^2/M_W^2)$ suppressed by $k^2/M_W^2$. At a momentum transfer of $3.2644\times10^{-21}$ that ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay — which is why the $W$ is never seen as a propagating degree of freedom there.
 
 The coefficient is counted, not remembered: the interaction carries $\frac{g}{2\sqrt2}$, squaring gives $\frac{g^2}{8}$, the eliminated mass supplies $M_W^{-2}$, so the contact is $-\frac{g^2}{8M_W^2}J_+J_-$ and that coefficient is $\frac{G_F}{\sqrt2}$ with no further factor.
 
@@ -33,7 +35,7 @@ The coefficient is counted, not remembered: the interaction carries $\frac{g}{2\
 
 The expansion parameter $k^2/M_W^2$ sets a scale below which the contact may be used, and the scale is not a convention: it is the mass of the field that was eliminated, and every process has a momentum transfer comparable with it.
 
-The contact amplitude grows with energy and eventually violates unitarity, at $\sqrt{s}\lesssim4\pi M_W/g$ — the scale at which the $W$ must be restored, a consequence of the contact's dimension and the technical statement of the theory's upper limit. The bound sits below the Planck scale and above the weak scale, and that wide window, from nuclear momenta to the $W$ mass, is why the four-fermion theory was a complete description for forty years.
+The contact amplitude grows with energy and eventually violates unitarity, at $\sqrt{s}\lesssim4\pi\,M_W/g$ — the scale at which the $W$ must be restored, a consequence of the contact's dimension and the technical statement of the theory's upper limit. The bound sits below the Planck scale and above the weak scale, and that wide window, from nuclear momenta to the $W$ mass, is why the four-fermion theory was a complete description for forty years.
 
 In the unitary fixing condition the $W$'s three polarizations are all physical and its constraint removed the fourth, so the eliminated field carried no constraint into the contact; in a covariant fixing condition the Goldstone would appear in the contact's corrections.
 
@@ -58,8 +60,8 @@ Adds: the elimination as a variation — the contact is what the action becomes 
 ## Five-Sentence Summary
 
 1. The $W$'s Proca action plus the charged-current vertex yields, on solving for $W$, a non-local effective action whose Gaussian integration is exact.
-2. Expanding the propagator $1/(M_W^2-k^2)$ for $|k^2|\ll M_W^2$ gives the four-fermion contact with $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}$, the correction being suppressed by $k^2/M_W^2$ — $1.55\times10^{-6}$ at $99.9\ \mathrm{MeV}$.
-3. The contact is valid only below the $W$ mass and violates unitarity at $\sqrt{s}\lesssim4\pi M_W/g$, a window from nuclear momenta to the weak scale that explains forty years of the four-fermion description.
+2. Expanding the propagator $1/(M_W^2-k^2)$ for $|k^2|\ll M_W^2$ gives the four-fermion contact with $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}$, the correction being suppressed by $k^2/M_W^2$ — $1.55\times10^{-6}$ at $3.2644\times10^{-21}$.
+3. The contact is valid only below the $W$ mass and violates unitarity at $\sqrt{s}\lesssim4\pi\,M_W/g$, a window from nuclear momenta to the weak scale that explains forty years of the four-fermion description.
 4. The $V-A$ structure is the algebra's chirality projection and is exact, while $M_W$, $g$ and therefore $G_F$ are transcribed from the electroweak sector.
 5. The predicted ratios $m_e^2/m_\mu^2$, the $(1-m_l^2/m_\pi^2)^2$ phase space and the $m_\mu^5$ scaling follow, whereas $G_F$, $M_W$ and the neutral current do not.
 
@@ -71,4 +73,4 @@ Eliminating the $W$ from its own charged-current action is an exact Gaussian int
 
 - The introduction's placing of the article in the electroweak sector, the conventions section, the open question on whether the $(1-\gamma_5)$ projection is derivable, the summary, the notation table and the further reading.
 
-Kept: the claim and the full action with every symbol and both constants; the standing; the momentum-space equation and its solution; the exact non-local action with the propagator; the expansion, the $O(\partial^2/M_W^2)$ correction and the $1.55\times10^{-6}$ at $99.9\ \mathrm{MeV}$; the coefficient counting; the scale and unitarity bound $4\pi M_W/g$ with the forty years; the unitary-versus-covariant fixing remark; the chiral vertex as the algebra's projection with the mixed-status statement; all three predicted ratios; the three non-predictions; the $\mathrm{SU}(2)_L$ currents, the ladder combinations and the mass-proportional divergence; the anomaly cancellation and the trace remark; the non-conservation of weak isospin by the vacuum; and the adds-and-relabels ledger.
+Kept: the claim and the full action with every symbol and both constants; the standing; the momentum-space equation and its solution; the exact non-local action with the propagator; the expansion, the $O(\partial^2/M_W^2)$ correction and the $1.55\times10^{-6}$ at $3.2644\times10^{-21}$; the coefficient counting; the scale and unitarity bound $4\pi\,M_W/g$ with the forty years; the unitary-versus-covariant fixing remark; the chiral vertex as the algebra's projection with the mixed-status statement; all three predicted ratios; the three non-predictions; the $\mathrm{SU}(2)_L$ currents, the ladder combinations and the mass-proportional divergence; the anomaly cancellation and the trace remark; the non-conservation of weak isospin by the vacuum; and the adds-and-relabels ledger.

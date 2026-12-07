@@ -202,8 +202,8 @@ lattice tests it.
 physical, because an axial rotation can move the angle between the two terms.
 
 **The bound.** A nonzero $\bar\theta$ induces a neutron electric dipole moment
-$d_n\approx\bar\theta\times1.5857\times10^{16}$. The measured bound
-$|d_n|<9.5139\times10^{5}$ gives $|\bar\theta|<10^{-10}$.
+$d_n\approx\bar\theta\times2.5234\times10^{15}$. The measured bound
+$|d_n|<1.5140\times10^{5}$ gives $|\bar\theta|<10^{-10}$.
 
 **Why the bound is a problem.** Nothing in the category fixes $\bar\theta$; it is a parameter like a mass. The
 parameter's value is smaller than any other dimensionless number in the Standard Model by eight orders of magnitude,
@@ -259,8 +259,8 @@ check is Adler–Bardeen's theorem and the agreement with the $\pi^0\to2\gamma$ 
 **The $\eta'$ check.** $m_{\eta'}^2=(2N_f/f_\pi^2)\chi_t$ gives $m_{\eta'}\approx3.1043\times10^{-20}$ against the
 measured $3.1304\times10^{-20}$, a ten per cent agreement consistent with the large-$N_c$ truncation.
 
-**The theta check.** $|d_n|\lesssim\bar\theta\times1.5857\times10^{16}$ and
-$|d_n|<9.5139\times10^{5}$ give $|\bar\theta|<10^{-10}$. The arithmetic is one multiplication.
+**The theta check.** $|d_n|\lesssim\bar\theta\times2.5234\times10^{15}$ and
+$|d_n|<1.5140\times10^{5}$ give $|\bar\theta|<10^{-10}$. The arithmetic is one multiplication.
 
 **The vector-current check.** The triangle with three vector currents vanishes, so the colour current has no anomaly.
 The check is the trace's antisymmetry and it holds for any vector-like content.

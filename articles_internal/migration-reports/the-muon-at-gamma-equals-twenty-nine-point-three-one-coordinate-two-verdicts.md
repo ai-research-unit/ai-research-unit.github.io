@@ -10,10 +10,10 @@ $c$-pass done together, because here the two are the same edit: $v/c$ *is* the p
 | §*Standing*, §*lab frame* | $m_\mu=105.66$ MeV | $3.4526\times10^{-21}$ | $\times3.267\,634\times10^{-23}$ |
 | same | $p=3.09$ GeV$/c$ | $1.0097\times10^{-19}$ | $c=1$, so momentum is an energy |
 | §*The gamma factor* | $m_\mu c=0.10566$ GeV | $m_\mu=3.4526\times10^{-21}$ | same number, no $c$ |
-| §*Why the ring can hold a muon* | $2.197\ \mu$s | $4.0751\times10^{37}$ | $\times1.854\,86\times10^{43}$ |
-| same | $64.4\ \mu$s | $1.1945\times10^{39}$ | |
-| same | $88$ m | $5.4447\times10^{36}$ | $1\ \mathrm m=6.187\,141\times10^{34}$ |
-| same | $0.29\ \mu$s | $5.3791\times10^{36}$ | |
+| §*Why the ring can hold a muon* | $2.197\ \mu$s | $1.6256\times10^{37}$ | $\times7.399\,816\times10^{42}$ |
+| same | $64.4\ \mu$s | $4.7654\times10^{38}$ | |
+| same | $88$ m | $2.1721\times10^{36}$ | $1\ \mathrm m=2.468\,312\times10^{34}$ |
+| same | $0.29\ \mu$s | $2.1459\times10^{36}$ | |
 | table, mirror table | electron at $1$ GeV | $3.2676\times10^{-20}$ | |
 
 ## The $c$-pass, which is the whole page
@@ -40,8 +40,8 @@ speed of light is $5.8\times10^{-4}$" name the anchor in words and carry no numb
 
 1. **The two masses agree.** $105.66$ MeV and $0.10566$ GeV are the same quantity in the page's own two units;
    both become $3.4526\times10^{-21}$, which is how the MeV and GeV entries are confirmed against each other.
-2. **The laps close.** $5.4447\times10^{36}$ circumference over $0.9994$ is $5.4479\times10^{36}$ per lap, against the
-   printed $5.3791\times10^{36}$ — a $1.3\%$ disagreement that is in the original too ($88$ m $/\,0.9994c=0.2937\ \mu$s
+2. **The laps close.** $2.1721\times10^{36}$ circumference over $0.9994$ is $2.1734\times10^{36}$ per lap, against the
+   printed $2.1459\times10^{36}$ — a $1.3\%$ disagreement that is in the original too ($88$ m $/\,0.9994c=0.2937\ \mu$s
    against the printed $0.29$), and is rounding of the two-figure $0.29$. Left as printed.
 
 ## Left alone

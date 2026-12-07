@@ -10,18 +10,17 @@ keep the review's claims *checkable against the articles they summarise*.
 |---|---|---|---|
 | §*What the identity does not supply* | electron and proton at $1$ GeV | $3.2676\times10^{-20}$ | $\times3.267\,634\times10^{-20}$ |
 | §*The models* table, Primordial row | sextet past $250$ TeV (twice) | $8.169\times10^{-15}$ (twice) | $\times3.267\,634\times10^{-17}$ |
-| §*The models* table, Left–Right row | $2.23\times10^{-25}$ kg | $1.0246\times10^{-17}$ | $\div2.176\,434\times10^{-8}$ |
+| §*The models* table, Left–Right row | $2.23\times10^{-25}$ kg | $4.0876\times10^{-18}$ | $\times1.833\,009\times10^{7}$ |
 | same | $M_{\mathrm{VR}}\gtrsim230$ TeV ($\approx230$, rounded to $250$) | $\gtrsim7.516\times10^{-15}$ ($\approx7.516$, rounded to $8.169$) | |
 | mirror §2, §4 | $250$ TeV (three times) | $8.169\times10^{-15}$ | |
 
 ## The one conversion that is a mass and not an energy
 
 $2.23\times10^{-25}$ kg is the only kg on the page, and it is the scalar sector's state: $2.23\times10^{-25}\times
-5.609\,589\times10^{35}=1.251\times10^{11}$ eV $=125.1$ GeV — the Higgs. Divided by the Planck mass,
-$2.176\,434\times10^{-8}$ kg, it is $1.0246\times10^{-17}$. Checked from the other side: $125.1$ GeV $\times
-3.267\,634\times10^{-29}=4.088\times10^{-27}$, which is not $1.0246\times10^{-17}$ — the first is in Planck *energies*
-and the second in Planck *masses*, and the two differ by the Planck energy $1.956\times10^{9}$ J. The page's kg is a
-mass, so it takes the mass route; a reader who converts it as an energy is off by $1.9\times10^{9}$.
+5.609\,589\times10^{35}=1.251\times10^{11}$ eV $=125.1$ GeV — the Higgs. Multiplied by the kg entry,
+$1.833\,009\times10^{7}$, it is $4.0876\times10^{-18}$. Checked the other way, $125.1$ GeV $\times
+3.267\,634\times10^{-29}=4.088\times10^{-27}$ — the *same digits one power of ten off*, because the energy entry and
+the mass entry differ by $1/c^{2}$ and $c$ is not one in SI. The page's kg is a mass and takes the kg entry.
 
 ## The figures the review repeats are consistent
 

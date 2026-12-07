@@ -11,8 +11,8 @@ electric dipole moment, printed as $e\cdot\mathrm{cm}$.
 | same | $\chi_t\approx(180\ \mathrm{MeV})^4$ | $1.1968\times10^{-81}$ | $(5.8817\times10^{-21})^4$ |
 | same | $m_{\eta'}\approx950$ MeV | $3.1043\times10^{-20}$ | |
 | same | $958$ MeV | $3.1304\times10^{-20}$ | |
-| §*The bound* | $3\times10^{-16}\ e\cdot\mathrm{cm}$ | $1.5857\times10^{16}$ | $5.285\,53\times10^{31}$ per $e\cdot\mathrm{cm}$ |
-| same | $1.8\times10^{-26}\ e\cdot\mathrm{cm}$ | $9.5139\times10^{5}$ | |
+| §*The bound* | $3\times10^{-16}\ e\cdot\mathrm{cm}$ | $2.5234\times10^{15}$ | $8.412\times10^{30}$ per $e\cdot\mathrm{cm}$ |
+| same | $1.8\times10^{-26}\ e\cdot\mathrm{cm}$ | $1.5140\times10^{5}$ | |
 | §*The $\eta'$ check* | $950$ and $958$ MeV | the same two | |
 | §*The theta check* | both $e\cdot\mathrm{cm}$ values | the same two | |
 | mirror §3 | $(180\ \mathrm{MeV})^4$, $950$, $958$ | the same three | |
@@ -20,11 +20,12 @@ electric dipole moment, printed as $e\cdot\mathrm{cm}$.
 ## $e\cdot\mathrm{cm}$: charge times length, both converted
 
 $1\ e\cdot\mathrm{cm}$ is the elementary charge times a centimetre, and in Planck units it is
-$0.085\,4259\times6.187\,141\times10^{32}=5.285\,53\times10^{31}$ — charge in Planck charges ($e=q_P/11.7058$), length
-in Planck lengths ($1\ \mathrm{cm}=6.187\,141\times10^{32}$). Both factors move, which is why the number is $10^{31}$
-and not $10^{-16}$: the *unit* is enormous in Planck units even though the *dipole moment* is tiny.
+$0.034\,079\times2.468\,312\times10^{32}=8.412\times10^{30}$ — charge in Planck charges ($1\ \mathrm C=2.127\,073
+\times10^{17}q_P$, so $e=0.034\,079\,5\,q_P$), length in Planck lengths ($1\ \mathrm{cm}=2.468\,312\times10^{32}$).
+Both factors move, which is why the number is $10^{30}$ and not $10^{-16}$: the *unit* is enormous in Planck units even
+though the *dipole moment* is tiny.
 
-The page's arithmetic is a ratio and survives: $9.5139\times10^{5}/1.5857\times10^{16}=6.0\times10^{-11}$, the same
+The page's arithmetic is a ratio and survives: $1.5140\times10^{5}/2.5234\times10^{15}=6.0\times10^{-11}$, the same
 $6\times10^{-11}$ that $1.8\times10^{-26}/3\times10^{-16}$ gives.
 
 ## A defect the migration exposes, and does not repair

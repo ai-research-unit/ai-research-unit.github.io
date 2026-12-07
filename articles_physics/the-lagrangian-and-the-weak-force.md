@@ -47,7 +47,9 @@ The conventions are restated here so that every sign below is checkable from thi
 
 The current. $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}iR_{\vec e_z}\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$, with $\mathrm u$ the upper and $\mathrm d$ the lower member of a doublet; $J_{-,\imath}=(J_{+,\imath})^{\dagger}$. The right multiplication by $\vec e_z$ is the corpus's chirality insertion, and the factor $(1-\gamma_5)$ is its component form.
 
-The $W$. $W_{\pm,\imath}$ are complex vector fields with mass $M_W=80.378\ \mathrm{GeV}$; the curvature is $W_{+,\imath\jmath}=\partial_{\imath} W_{+,\jmath}-\partial_{\jmath} W_{+,\imath}$. The coupling is $g$, and the Fermi constant is $G_F=11.6638\ \mathrm{TeV}^{-2}$.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The $W$. $W_{\pm,\imath}$ are complex vector fields with mass $M_W=2.6265\times10^{-18}$; the curvature is $W_{+,\imath\jmath}=\partial_{\imath} W_{+,\jmath}-\partial_{\jmath} W_{+,\imath}$. The coupling is $g$, and the Fermi constant is $G_F=1.0924\times10^{34}$.
 
 The sign convention. The mass term enters with a plus sign after the corpus's sign rule and the curvature term with $-\tfrac12$; the interaction term carries the minus of the coupling. Every sign below follows from that choice.
 
@@ -117,15 +119,15 @@ $$
 \frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}\;}
 $$
 
-with the second term of the expansion suppressed by $k^2/M_W^2$. At a momentum transfer of $99.9\ \mathrm{MeV}$ the ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay, and this is why the $W$ is never seen as a propagating degree of freedom in that setting.
+with the second term of the expansion suppressed by $k^2/M_W^2$. At a momentum transfer of $3.2644\times10^{-21}$ the ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay, and this is why the $W$ is never seen as a propagating degree of freedom in that setting.
 
-The coefficient, counted from the action and not remembered. The interaction carries $\frac{g}{2\sqrt2}$; squaring it gives $\frac{g^2}{8}$, and the eliminated mass supplies $M_W^{-2}$, so the contact is $-\frac{g^2}{8M_W^2}J_{+}J_{-}$ and the coefficient is $\frac{G_F}{\sqrt2}$ with no further factor. A reader who meets $\frac{4G_F}{\sqrt2}$ in a textbook is reading a current written $\barΞ_{\mathrm{wfn}}\gamma_{\imath} P_LΞ_{\mathrm{wfn}}$: the projector $P_L$ halves the current, so the product of two such currents is four times smaller and the coefficient four times larger. With the full $(1-\gamma_5)$ current used here, the $\frac{4G_F}{\sqrt2}$ form would be wrong by that factor and the muon rate too large by sixteen. The rate computed from the coefficient above, $\Gamma=G_F^2m_\mu^5/(192\pi^3)=3.01\times10^{-10}\ \mathrm{eV}$, is $\tau_{\imath}=2.187\times10^{-6}$ s against the measured $2.197\times10^{-6}$ s — $0.44\%$ short, which is the size of the radiative correction the tree-level formula omits — and that agreement is the check on the coefficient.
+The coefficient, counted from the action and not remembered. The interaction carries $\frac{g}{2\sqrt2}$; squaring it gives $\frac{g^2}{8}$, and the eliminated mass supplies $M_W^{-2}$, so the contact is $-\frac{g^2}{8M_W^2}J_{+}J_{-}$ and the coefficient is $\frac{G_F}{\sqrt2}$ with no further factor. A reader who meets $\frac{4G_F}{\sqrt2}$ in a textbook is reading a current written $\barΞ_{\mathrm{wfn}}\gamma_{\imath} P_LΞ_{\mathrm{wfn}}$: the projector $P_L$ halves the current, so the product of two such currents is four times smaller and the coefficient four times larger. With the full $(1-\gamma_5)$ current used here, the $\frac{4G_F}{\sqrt2}$ form would be wrong by that factor and the muon rate too large by sixteen. The rate computed from the coefficient above, $\Gamma=G_F^2m_\mu^5/(192\pi^3)=9.8356\times10^{-39}$, is $\tau_{\imath}=1.6180\times10^{37}$ against the measured $1.6256\times10^{37}$ — $0.44\%$ short, which is the size of the radiative correction the tree-level formula omits — and that agreement is the check on the coefficient.
 
 ## The Constraints the Action Imposes: The Contact Is a Limit with a Scale
 
 The expansion parameter. The contact is the leading term of an expansion in $k^2/M_W^2$, so the action imposes a scale below which it may be used. That scale is not a convention: it is the mass of the field that was eliminated, and every process has a momentum transfer that can be compared with it.
 
-The unitarity bound. The contact amplitude grows with energy, and at some energy it violates unitarity. The bound is $\sqrt{s}\lesssim 4\pi M_W/g$, which is the scale at which the $W$ must be restored. The bound is a consequence of the contact's dimension and is the technical statement of the theory's upper limit.
+The unitarity bound. The contact amplitude grows with energy, and at some energy it violates unitarity. The bound is $\sqrt{s}\lesssim 4\pi\,M_W/g$, which is the scale at which the $W$ must be restored. The bound is a consequence of the contact's dimension and is the technical statement of the theory's upper limit.
 
 Why the $W$'s own constraint does not appear. In the unitary fixing condition the $W$'s three polarizations are all physical and its constraint has been used to remove the fourth; the eliminated field carried no constraint into the contact. In a covariant fixing condition the Goldstone would appear in the contact's corrections, and the corrections would be representative-dependent while the rates are not.
 
@@ -189,7 +191,7 @@ The three findings. The contact is an exact Gaussian elimination followed by a m
 | $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$ | charged current |
 | $W_{\pm,\imath}$ | charged vector fields, mass $M_W$ |
 | $g$ | weak coupling |
-| $G_F$ | Fermi constant, $1.166\times10^{-5}\ \mathrm{GeV^{-2}}$ |
+| $G_F$ | Fermi constant, $1.0920\times10^{34}$ |
 | $G(k)$ | massive-vector propagator $1/(M_W^2-k^2)$ |
 
 ## Further Reading
