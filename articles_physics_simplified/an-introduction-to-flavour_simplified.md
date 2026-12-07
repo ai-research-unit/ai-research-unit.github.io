@@ -61,15 +61,15 @@ $$
 \frac{\Gamma(\tau\to e\bar\xi_{\mathrm{neu},e}\xi_{\mathrm{neu},\tau})}{\Gamma(\mu\to e\bar\xi_{\mathrm{neu},e}\xi_{\mathrm{neu},\imath})}=\left(\frac{m_\tau}{m_\mu}\right)^5,\qquad (16.817)^5=1.3451\times10^{6},
 $$
 
-and from $\tau_\tau=5.384\times10^{30}$, the electronic branching $0.1782$ and the muon lifetime $4.074\times10^{37}$:
+and from $\tau_\tau=2.148\times10^{30}$, the electronic branching $0.1782$ and the muon lifetime $1.626\times10^{37}$:
 
 $$
-\frac{\Gamma(\tau\to e\bar\xi_{\mathrm{neu}}\xi_{\mathrm{neu}})}{\Gamma(\mu\to\mathrm{all})}=\frac{0.1782/5.384\times10^{30}}{1/4.074\times10^{37}}=1.3486\times10^{6}.
+\frac{\Gamma(\tau\to e\bar\xi_{\mathrm{neu}}\xi_{\mathrm{neu}})}{\Gamma(\mu\to\mathrm{all})}=\frac{0.1782/2.148\times10^{30}}{1/1.626\times10^{37}}=1.3486\times10^{6}.
 $$
 
 The numerator is a partial width and the denominator a total one, legitimate only because the muon has one channel. The two agree to $0.26$ parts in a thousand: the fifth power is confirmed, and what it confirms is that the lifetime difference between the muon and the tau is nothing but the mass difference — two of the three handles are one handle.
 
-The same shift applied to quarks fails, and the failure is informative: $(m_c/m_s)^5=4.65\times10^5$ against $\tau_s/\tau_c=1.665\times10^{33}/1.910\times10^{31}=87$ — four orders of magnitude apart, because the final states are not the same: a strange quark decays to three bodies with a small release, a charm quark has channels a strange quark does not. The fifth-power law assumes a common final state and a mass far above threshold, so the check tests the assumption as much as the arithmetic; it holds where the assumption holds and fails where it does not. The three lifetimes in one line: the tau lives $5.378\times10^{30}$, the muon $4.080\times10^{37}$, the electron forever — seven orders of magnitude, all of it the mass ratio to the fifth power, none of it a new parameter. The top is the extreme case: its width is so large that it decays before it can hadronise, at about $9.3\times10^{18}$, an order of magnitude shorter than the hadronisation time — a particle that decays before it dresses is the cleanest demonstration that its lifetime is its mass.
+The same shift applied to quarks fails, and the failure is informative: $(m_c/m_s)^5=4.65\times10^5$ against $\tau_s/\tau_c=6.644\times10^{32}/7.622\times10^{30}=87$ — four orders of magnitude apart, because the final states are not the same: a strange quark decays to three bodies with a small release, a charm quark has channels a strange quark does not. The fifth-power law assumes a common final state and a mass far above threshold, so the check tests the assumption as much as the arithmetic; it holds where the assumption holds and fails where it does not. The three lifetimes in one line: the tau lives $2.146\times10^{30}$, the muon $1.628\times10^{37}$, the electron forever — seven orders of magnitude, all of it the mass ratio to the fifth power, none of it a new parameter. The top is the extreme case: its width is so large that it decays before it can hadronise, at about $3.7\times10^{18}$, an order of magnitude shorter than the hadronisation time — a particle that decays before it dresses is the cleanest demonstration that its lifetime is its mass.
 
 ### 6. Decay pattern: the mass column filtered through the conservation laws
 

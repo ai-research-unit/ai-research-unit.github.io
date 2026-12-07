@@ -72,21 +72,21 @@ The classification article's two octets stack into sixteen rows, and each genera
 | # | field | $Q$ | name $i=1$ | $m_1$ | $\tau_1$ | name $i=2$ | $m_2$ | $\tau_2$ | name $i=3$ | $m_3$ | $\tau_3$ |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | $1$ | $\xi_{\mathrm{neu},eL}$ | $0$ | electron neutrino | $<2.621\times10^{-29}$ | stable | muon neutrino | $<2.621\times10^{-29}$ | stable | tau neutrino | $<2.621\times10^{-29}$ | stable |
-| $2$ | $e_{L}$ | $-1$ | electron | $1.670\times10^{-23}$ | stable | muon | $3.452\times10^{-21}$ | $4.080\times10^{37}$ | tau | $5.805\times10^{-20}$ | $5.378\times10^{30}$ |
-| $3$ | $u_{r,L}$ | $+\tfrac23$ | up, red | $7.057\times10^{-23}$ | stable | charm, red | $4.150\times10^{-20}$ | $1.910\times10^{31}$ | top, red | $5.644\times10^{-18}$ | $9.273\times10^{18}$ |
-| $4$ | $d_{r,L}$ | $-\tfrac13$ | down, red | $1.526\times10^{-22}$ | stable | strange, red | $3.052\times10^{-21}$ | $1.665\times10^{33}$ | bottom, red | $1.366\times10^{-19}$ | $2.819\times10^{31}$ |
-| $5$ | $u_{g,L}$ | $+\tfrac23$ | up, green | $7.057\times10^{-23}$ | stable | charm, green | $4.150\times10^{-20}$ | $1.910\times10^{31}$ | top, green | $5.644\times10^{-18}$ | $9.273\times10^{18}$ |
-| $6$ | $d_{g,L}$ | $-\tfrac13$ | down, green | $1.526\times10^{-22}$ | stable | strange, green | $3.052\times10^{-21}$ | $1.665\times10^{33}$ | bottom, green | $1.366\times10^{-19}$ | $2.819\times10^{31}$ |
-| $7$ | $u_{b,L}$ | $+\tfrac23$ | up, blue | $7.057\times10^{-23}$ | stable | charm, blue | $4.150\times10^{-20}$ | $1.910\times10^{31}$ | top, blue | $5.644\times10^{-18}$ | $9.273\times10^{18}$ |
-| $8$ | $d_{b,L}$ | $-\tfrac13$ | down, blue | $1.526\times10^{-22}$ | stable | strange, blue | $3.052\times10^{-21}$ | $1.665\times10^{33}$ | bottom, blue | $1.366\times10^{-19}$ | $2.819\times10^{31}$ |
+| $2$ | $e_{L}$ | $-1$ | electron | $1.670\times10^{-23}$ | stable | muon | $3.452\times10^{-21}$ | $1.628\times10^{37}$ | tau | $5.805\times10^{-20}$ | $2.146\times10^{30}$ |
+| $3$ | $u_{r,L}$ | $+\tfrac23$ | up, red | $7.057\times10^{-23}$ | stable | charm, red | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, red | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $4$ | $d_{r,L}$ | $-\tfrac13$ | down, red | $1.526\times10^{-22}$ | stable | strange, red | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, red | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
+| $5$ | $u_{g,L}$ | $+\tfrac23$ | up, green | $7.057\times10^{-23}$ | stable | charm, green | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, green | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $6$ | $d_{g,L}$ | $-\tfrac13$ | down, green | $1.526\times10^{-22}$ | stable | strange, green | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, green | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
+| $7$ | $u_{b,L}$ | $+\tfrac23$ | up, blue | $7.057\times10^{-23}$ | stable | charm, blue | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, blue | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $8$ | $d_{b,L}$ | $-\tfrac13$ | down, blue | $1.526\times10^{-22}$ | stable | strange, blue | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, blue | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
 | $9$ | $\xi_{\mathrm{neu},eR}$ | $0$ | electron neutrino | $<2.621\times10^{-29}$ | stable | muon neutrino | $<2.621\times10^{-29}$ | stable | tau neutrino | $<2.621\times10^{-29}$ | stable |
-| $10$ | $e_{R}$ | $-1$ | electron | $1.670\times10^{-23}$ | stable | muon | $3.452\times10^{-21}$ | $4.080\times10^{37}$ | tau | $5.805\times10^{-20}$ | $5.378\times10^{30}$ |
-| $11$ | $u_{r,R}$ | $+\tfrac23$ | up, red | $7.057\times10^{-23}$ | stable | charm, red | $4.150\times10^{-20}$ | $1.910\times10^{31}$ | top, red | $5.644\times10^{-18}$ | $9.273\times10^{18}$ |
-| $12$ | $d_{r,R}$ | $-\tfrac13$ | down, red | $1.526\times10^{-22}$ | stable | strange, red | $3.052\times10^{-21}$ | $1.665\times10^{33}$ | bottom, red | $1.366\times10^{-19}$ | $2.819\times10^{31}$ |
-| $13$ | $u_{g,R}$ | $+\tfrac23$ | up, green | $7.057\times10^{-23}$ | stable | charm, green | $4.150\times10^{-20}$ | $1.910\times10^{31}$ | top, green | $5.644\times10^{-18}$ | $9.273\times10^{18}$ |
-| $14$ | $d_{g,R}$ | $-\tfrac13$ | down, green | $1.526\times10^{-22}$ | stable | strange, green | $3.052\times10^{-21}$ | $1.665\times10^{33}$ | bottom, green | $1.366\times10^{-19}$ | $2.819\times10^{31}$ |
-| $15$ | $u_{b,R}$ | $+\tfrac23$ | up, blue | $7.057\times10^{-23}$ | stable | charm, blue | $4.150\times10^{-20}$ | $1.910\times10^{31}$ | top, blue | $5.644\times10^{-18}$ | $9.273\times10^{18}$ |
-| $16$ | $d_{b,R}$ | $-\tfrac13$ | down, blue | $1.526\times10^{-22}$ | stable | strange, blue | $3.052\times10^{-21}$ | $1.665\times10^{33}$ | bottom, blue | $1.366\times10^{-19}$ | $2.819\times10^{31}$ |
+| $10$ | $e_{R}$ | $-1$ | electron | $1.670\times10^{-23}$ | stable | muon | $3.452\times10^{-21}$ | $1.628\times10^{37}$ | tau | $5.805\times10^{-20}$ | $2.146\times10^{30}$ |
+| $11$ | $u_{r,R}$ | $+\tfrac23$ | up, red | $7.057\times10^{-23}$ | stable | charm, red | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, red | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $12$ | $d_{r,R}$ | $-\tfrac13$ | down, red | $1.526\times10^{-22}$ | stable | strange, red | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, red | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
+| $13$ | $u_{g,R}$ | $+\tfrac23$ | up, green | $7.057\times10^{-23}$ | stable | charm, green | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, green | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $14$ | $d_{g,R}$ | $-\tfrac13$ | down, green | $1.526\times10^{-22}$ | stable | strange, green | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, green | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
+| $15$ | $u_{b,R}$ | $+\tfrac23$ | up, blue | $7.057\times10^{-23}$ | stable | charm, blue | $4.150\times10^{-20}$ | $7.622\times10^{30}$ | top, blue | $5.644\times10^{-18}$ | $3.700\times10^{18}$ |
+| $16$ | $d_{b,R}$ | $-\tfrac13$ | down, blue | $1.526\times10^{-22}$ | stable | strange, blue | $3.052\times10^{-21}$ | $6.644\times10^{32}$ | bottom, blue | $1.366\times10^{-19}$ | $1.125\times10^{31}$ |
 
 Four readings of this table are facts about the field content rather than facts about the measurements.
 
@@ -162,11 +162,11 @@ $$
 \left(\frac{m_\tau}{m_\mu}\right)^{5}=\left(16.817\right)^{5}=1.3451\times10^{6},
 $$
 
-and from the measured lifetime of the tau, $\tau_\tau=5.384\times10^{30}$, its electronic branching ratio $0.1782$, and the measured muon lifetime $4.074\times10^{37}$,
+and from the measured lifetime of the tau, $\tau_\tau=2.148\times10^{30}$, its electronic branching ratio $0.1782$, and the measured muon lifetime $1.626\times10^{37}$,
 
 $$
 \frac{\Gamma(\tau\to e\bar\xi_{\mathrm{neu}}\xi_{\mathrm{neu}})}{\Gamma(\mu\to\mathrm{all})}
-=\frac{0.1782/5.384\times10^{30}}{1/4.074\times10^{37}}
+=\frac{0.1782/2.148\times10^{30}}{1/1.626\times10^{37}}
 =1.3486\times10^{6}.
 $$
 
@@ -179,14 +179,14 @@ The same shift applied to quarks fails, and the failure is the informative part.
 $$
 \left(\frac{m_c}{m_s}\right)^{5}=4.65\times10^{5},
 \qquad
-\frac{\tau_s}{\tau_c}=\frac{1.665\times10^{33}}{1.910\times10^{31}}=87 .
+\frac{\tau_s}{\tau_c}=\frac{6.644\times10^{32}}{7.622\times10^{30}}=87 .
 $$
 
 Four orders of magnitude apart, because the final states are not the same. A strange quark decays to three bodies with a small release; a charm quark has open channels a strange quark does not. The fifth-power law assumes a common final state and a mass far above threshold, so the check tests the assumption as much as the arithmetic. It holds where the assumption holds and fails where it does not, and reporting the failure is more useful than choosing the pair that works.
 
-The three lifetimes, in one line: the tau lives $5.378\times10^{30}$, the muon $4.080\times10^{37}$, the electron forever. Seven orders of magnitude, all of it the mass ratio to the fifth power, and none of it a new parameter.
+The three lifetimes, in one line: the tau lives $2.146\times10^{30}$, the muon $1.628\times10^{37}$, the electron forever. Seven orders of magnitude, all of it the mass ratio to the fifth power, and none of it a new parameter.
 
-The top quark is the extreme case of the same statement. Its width is so large that it decays before it can hadronise, at about $9.3\times10^{18}$, an order of magnitude shorter than the hadronisation time. A particle that decays before it dresses is the cleanest possible demonstration that its lifetime is its mass.
+The top quark is the extreme case of the same statement. Its width is so large that it decays before it can hadronise, at about $3.7\times10^{18}$, an order of magnitude shorter than the hadronisation time. A particle that decays before it dresses is the cleanest possible demonstration that its lifetime is its mass.
 
 ## Decay Pattern: Which Channels Are Open
 
@@ -276,7 +276,7 @@ Every number below was recomputed from the values in *The Sixteen Rows* before i
 | the tau-to-electron mass ratio | $1776.9/0.511$ | $3477.2$ |
 | the tau-to-muon mass ratio | $1776.9/105.66$ | $16.82$ |
 | the fifth power | $16.817^{5}$ | $1.3451\times10^{6}$ |
-| the measured width ratio | $0.1782\times4.074\times10^{37}/5.384\times10^{30}$ | $1.3486\times10^{6}$ |
+| the measured width ratio | $0.1782\times1.626\times10^{37}/2.148\times10^{30}$ | $1.3486\times10^{6}$ |
 | muon and tau against the fifth power | $1.3451$ against $1.3486$ | agrees to $0.26$ per cent |
 | the fifth power applied to quarks | $4.65\times10^{5}$ against $87$ | fails, final states differ |
 | $Z$ universality | $2.7446\times10^{-21}$ and $2.7476\times10^{-21}$ against $2.7443\times10^{-21}$ | $1.00011$ and $1.00121$ |
