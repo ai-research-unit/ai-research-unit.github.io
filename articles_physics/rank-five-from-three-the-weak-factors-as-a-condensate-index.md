@@ -214,8 +214,10 @@ This section exists because the natural objection to a "born" group is that it h
 
 The weak bosons get their masses from the two stage fields, and the two are given at different scales.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
-M_X\sim g_4\,v_C,\qquad m_{W}\sim g\,v,\qquad v=246\ \mathrm{GeV},
+M_X\sim g_4\,v_C,\qquad m_{W}\sim g\,v,\qquad v=8.0384\times10^{-18},
 $$
 
 with $v_C$ the condensate that drives the restructuring and $v$ the electroweak value. The chain therefore reads
@@ -226,8 +228,8 @@ $$
 
 | scale | what happens | who gets an energy |
 | --- | --- | --- |
-| $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ | $\mathrm{SU}(4)$ breaks, sextet eaten, the strong group and $B-L$ survive | the six leptoquarks |
-| $v=246\ \mathrm{GeV}$ | electroweak breaking | $W$, $Z$ |
+| $M_{\mathrm{VR}}\gtrsim8.1691\times10^{-15}$ | $\mathrm{SU}(4)$ breaks, sextet eaten, the strong group and $B-L$ survive | the six leptoquarks |
+| $v=8.0384\times10^{-18}$ | electroweak breaking | $W$, $Z$ |
 
 The arrival brings in the group and the first vacuum kills the right half of it. No object is built from parts a thousand times heavier than itself, and the left half waits for its own vacuum.
 
@@ -240,7 +242,7 @@ The temptation, stated in its strongest form. The sextet is six generators and t
 Both theorems that close it are proved in [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html), with the mass table and the six bracket identities beside them, and repeating the proofs here would be repeating them for the third time in the corpus. In one line each:
 
 - Charge. Every sextet member has $Q=\pm\tfrac23$, so two of them bind to $Q\in\{0,\pm\tfrac43\}$ and never to $\pm1$; the $\mathrm{SU}(4)$ singlet is neutral identically. Six neutral vectors and no charged one, against the observed four charged and two neutral.
-- Size. A bound state weighs at least its confinement scale, and here that scale is $M_{\mathrm{VR}}\gtrsim250$ TeV, so a $1.426\,13\times10^{-25}$ kg composite is out by more than three orders of magnitude.
+- Size. A bound state weighs at least its confinement scale, and here that scale is $M_{\mathrm{VR}}\gtrsim8.1691\times10^{-15}$, so a $2.6141\times10^{-18}$ composite is out by more than three orders of magnitude.
 
 Two theorems and not one, because they are independent. A repair of the charge problem leaves the mass problem, and the other way round. A route closed twice is closed in a way that a better calculation cannot reopen, which is what makes this a closure rather than an objection — and the point that matters *here* is only that the route is closed before the arrival is spent on it.
 
@@ -269,8 +271,8 @@ It does not fix the order of the two events. Whether the index appears *with* th
 | their joint closure | brackets generate all fifteen | simple, so both cannot be exact |
 | the sextet's charges | $Q=\pm\frac23$ | sums give $\{0,\pm\frac43\}$, never $\pm1$ |
 | the singlet channel | $\mathbf3\otimes\bar{\mathbf3}=\mathbf1_0\oplus\mathbf8_0$ | neutral identically |
-| the confinement scale | $M_{\mathrm{VR}}\gtrsim250$ TeV | $\gg1.426\,13\times10^{-25}$ kg |
-| the energy ledger | $m_W\sim gv$, $v=246$ GeV | from $v$, not from $M_{\mathrm{VR}}$ |
+| the confinement scale | $M_{\mathrm{VR}}\gtrsim8.1691\times10^{-15}$ | $\gg2.6141\times10^{-18}$ |
+| the energy ledger | $m_W\sim gv$, $v=8.0384\times10^{-18}$ | from $v$, not from $M_{\mathrm{VR}}$ |
 
 ## Distinctions That Are Easy to Lose
 
@@ -294,7 +296,7 @@ The rank lemma is why it must be so. $\operatorname{rank}\mathfrak{su}(4)=3$, th
 
 The mechanism is two fields at one scale. $Ξ\in(\mathbf{15}\oplus\mathbf1)$ breaks $\mathrm{SU}(4)$ and eats the sextet; $\Delta_R\in(\mathbf4,\mathbf1,\mathbf2)$ carries the right index, breaks $\mathrm{SU}(2)_R$, and supplies the three missing Goldstones. The breaking and the birth are one event with two aspects. The census is $20=9+11$ with the doublet, or $16=6+10$ without it.
 
-The sextet cannot do it, twice over. Charge: $Q=\pm\tfrac23$ sums to $\{0,\pm\tfrac43\}$ and never to $\pm1$, and the singlet is neutral identically. Mass: a bound state weighs at least its confinement scale, and that scale is $250$ TeV. Both proofs are [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html)'s. Neither closure can be repaired by dynamics.
+The sextet cannot do it, twice over. Charge: $Q=\pm\tfrac23$ sums to $\{0,\pm\tfrac43\}$ and never to $\pm1$, and the singlet is neutral identically. Mass: a bound state weighs at least its confinement scale, and that scale is $8.1691\times10^{-15}$. Both proofs are [The Charge Theorem](the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair.html)'s. Neither closure can be repaired by dynamics.
 
 The price is one postulate, paid in a currency the corpus already spends, and the energy ledger stays the corpus's: $M_{\mathrm{VR}}>v$, with the sextet at $M_{\mathrm{VR}}$ and $W$ at $v$.
 
@@ -307,8 +309,8 @@ The price is one postulate, paid in a currency the corpus already spends, and th
 | $iD$ | the condensate $\operatorname{diag}(-3,1,1,1)$; $\operatorname{ad}(iD)$ has spectrum $0^{9},(\pm4i)^{3}$ |
 | $Ξ$ | the restructuring's scalar, a Hermitian $4\times4$ in $(\mathbf{15}\oplus\mathbf1)$, $16$ real components |
 | $\Delta_R$ | the stage doublet, $(\mathbf4,\mathbf1,\mathbf2)$, $4$ real components; it carries the right index and breaks $\mathrm{SU}(2)_R$ |
-| $M_{\mathrm{VR}}$ | the first breaking scale, $\gtrsim250$ TeV from $K_L\to\mu e$ |
-| $v_C,v$ | the restructuring and electroweak vacuum values, $v=246$ GeV |
+| $M_{\mathrm{VR}}$ | the first breaking scale, $\gtrsim8.1691\times10^{-15}$ from $K_L\to\mu e$ |
+| $v_C,v$ | the restructuring and electroweak vacuum values, $v=8.0384\times10^{-18}$ |
 | $\Lambda_{\text{confine}}$ | the scale a bound state weighs at least, $=M_{\mathrm{VR}}$ here |
 
 ## Further Reading

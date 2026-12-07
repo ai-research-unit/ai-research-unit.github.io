@@ -108,20 +108,22 @@ What is not postulated: no new symmetry group, since the endpoint is $\mathrm{SU
 
 The natural objection to a "born" group is that it has no scale; it has one — the weak bosons get their masses from the two indices of one field, given at different scales:
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
-M_X\sim g_4\,v_C,\qquad m_W\sim g\,v,\qquad v=246\ \mathrm{GeV},
+M_X\sim g_4\,v_C,\qquad m_W\sim g\,v,\qquad v=8.0384\times10^{-18},
 $$
 
 | scale | what happens | who gets an energy |
 | --- | --- | --- |
-| $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ | $\mathrm{SU}(4)$ breaks, sextet eaten, the strong group and $B-L$ survive | the six leptoquarks |
-| $v=246\ \mathrm{GeV}$ | electroweak breaking | $W$, $Z$ |
+| $M_{\mathrm{VR}}\gtrsim8.1691\times10^{-15}$ | $\mathrm{SU}(4)$ breaks, sextet eaten, the strong group and $B-L$ survive | the six leptoquarks |
+| $v=8.0384\times10^{-18}$ | electroweak breaking | $W$, $Z$ |
 
 The arrival brings in the group and the first vacuum kills the right half of it; no object is built from parts a thousand times heavier than itself, and the left half waits for its own vacuum.
 
 ### 7. The other route, closed elsewhere, and what this does not say
 
-The temptation, in its strongest form: the sextet is six generators, the weak pair is six generators, so perhaps the six recompose into the pair — six for six, the dimension matching and nothing else. Two theorems close it, and they are independent: charge — every sextet member has $Q=\pm\tfrac23$, so two bind to $Q\in\{0,\pm\tfrac43\}$ and never $\pm1$, the $\mathrm{SU}(4)$ singlet being neutral identically, six neutral vectors and no charged one against the observed four charged and two neutral; and size — a bound state weighs at least its confinement scale, here $M_{\mathrm{VR}}\gtrsim250$ TeV, so a $1.426\,13\times10^{-25}$ kg composite is out by more than three orders of magnitude. A repair of the charge problem leaves the mass problem and the other way round, so a route closed twice is closed in a way a better calculation cannot reopen.
+The temptation, in its strongest form: the sextet is six generators, the weak pair is six generators, so perhaps the six recompose into the pair — six for six, the dimension matching and nothing else. Two theorems close it, and they are independent: charge — every sextet member has $Q=\pm\tfrac23$, so two bind to $Q\in\{0,\pm\tfrac43\}$ and never $\pm1$, the $\mathrm{SU}(4)$ singlet being neutral identically, six neutral vectors and no charged one against the observed four charged and two neutral; and size — a bound state weighs at least its confinement scale, here $M_{\mathrm{VR}}\gtrsim8.1691\times10^{-15}$, so a $2.6141\times10^{-18}$ composite is out by more than three orders of magnitude. A repair of the charge problem leaves the mass problem and the other way round, so a route closed twice is closed in a way a better calculation cannot reopen.
 
 Four boundaries, one line each: it does not derive the weak force — it derives its rank, five, which is a theorem, and postulates its birth, the doublet index; it does not touch the electroweak couplings, $g$ being the Standard Model's; it does not explain chirality, the split of the copy index into two factors being inherited from the corpus as a fact and not as a derivation; and it does not fix the order of the two events — whether the index appears *with* the condensation or is *required by* it is a phrasing to choose once and keep, since the two are different claims and mixing them is how a characterisation becomes a pretended derivation.
 
@@ -131,7 +133,7 @@ Four boundaries, one line each: it does not derive the weak force — it derives
 2. So the weak factors cannot be inside the primordial force, and must arrive beside it at the restructuring.
 3. The object doing the breaking, a $(\mathbf{4},\mathbf{1},\mathbf{2})$ scalar, carries the two indices: the $\mathrm{SU}(4)$ one breaks $15\to9$ and eats the sextet, the $\mathbf{2}$ one announces the weak factor.
 4. The ranks add across independent factors as $3+1+1=5$, a certificate that the factors are separate, at equal dimension $15$ and greater rank.
-5. The one postulate is the doublet representation, the weak energies come from $v=246$ GeV rather than $M_{\mathrm{VR}}$, and the composite route is closed twice over by charge and by size.
+5. The one postulate is the doublet representation, the weak energies come from $v=8.0384\times10^{-18}$ rather than $M_{\mathrm{VR}}$, and the composite route is closed twice over by charge and by size.
 
 ## One-Sentence Version
 
@@ -141,4 +143,4 @@ Rank is conserved downwards, so the weak force cannot be a subalgebra of $\mathr
 
 - The checks table, the "distinctions easy to lose" list, the summary, the notation table and further reading; the deliverables table and the internal working note; the full proofs of the two closing theorems, cited from the charge theorem article.
 
-Kept: both boxes; the three-status table; the not-established list; the not-a-derivation statement; $\dim15$ and $\operatorname{rank}3$; the four-item rank ledger with the endpoint $5$; both maximal-rank rows with branchings; the "not two halves of five" and simplicity arguments; the below-$M_{\mathrm{VR}}$ statement; the lemma with its torus proof and the $15\ge9+3+3$ dimension remark; the wall/door table; the arrival-forces-the-construction argument; the object inventory; the $(\mathbf{4},\mathbf{1},\mathbf{2})$ display with $8$ complex and $16$ real; the $15\to9$ breaking with $32v^2$ and $\pm4i$; the copy index; the five-row mechanism table; the eaten-mass-goes-up remark; the ordering of aspects; the additivity display and certificate argument; the equal-dimension-greater-rank check; the postulate and its currency; the not-postulated table's five items; the honest-size paragraph with $(\mathbf{4},\mathbf{1},\mathbf{1})$; the $M_X$, $m_W$ and $246$ GeV displays; the two-row scale table; the two independent closures with $250$ TeV and $1.426\,13\times10^{-25}$ kg; and the four boundaries.
+Kept: both boxes; the three-status table; the not-established list; the not-a-derivation statement; $\dim15$ and $\operatorname{rank}3$; the four-item rank ledger with the endpoint $5$; both maximal-rank rows with branchings; the "not two halves of five" and simplicity arguments; the below-$M_{\mathrm{VR}}$ statement; the lemma with its torus proof and the $15\ge9+3+3$ dimension remark; the wall/door table; the arrival-forces-the-construction argument; the object inventory; the $(\mathbf{4},\mathbf{1},\mathbf{2})$ display with $8$ complex and $16$ real; the $15\to9$ breaking with $32v^2$ and $\pm4i$; the copy index; the five-row mechanism table; the eaten-mass-goes-up remark; the ordering of aspects; the additivity display and certificate argument; the equal-dimension-greater-rank check; the postulate and its currency; the not-postulated table's five items; the honest-size paragraph with $(\mathbf{4},\mathbf{1},\mathbf{1})$; the $M_X$, $m_W$ and $8.0384\times10^{-18}$ displays; the two-row scale table; the two independent closures with $8.1691\times10^{-15}$ and $2.6141\times10^{-18}$; and the four boundaries.
