@@ -42,7 +42,7 @@ $g_4$ is a parameter *of the density*: the action multiplies it, and the count o
 
 ### 4. The chain has one data point and one hypothesis
 
-$\alpha_s(M_Z)$ is measured; it is run to $M_X$; $g_4^2=4\pi\alpha_s(M_X)$ identifies the two couplings; the phase's coupling is then run upward with $b_0=34/3$. The only measurement is at $91\ \mathrm{GeV}$. Nothing has ever been measured at $M_X$.
+$\alpha_s(M_Z)$ is measured; it is run to $M_X$; $g_4^2=4\pi\alpha_s(M_X)$ identifies the two couplings; the phase's coupling is then run upward with $b_0=34/3$. The only measurement is at $2.9735\times10^{-18}$. Nothing has ever been measured at $M_X$.
 
 ### 5. The quoted $1.85\%$ is a truncation remainder, not the import's uncertainty
 
@@ -58,7 +58,9 @@ The matching scale $M_X$ is where a QCD measurement becomes a primordial paramet
 
 ### 8. The anchor is a third of a decade away
 
-$M_X=2.3\times10^{5}\ \mathrm{GeV}$ and $M_{\mathrm{VR}}=2.5\times10^{5}\ \mathrm{GeV}$ differ by nine per cent, and $\alpha_4$ moves from $0.0581$ to $0.0578$ across the gap. So the import is used where it was made, and the long extrapolation is QCD's: three and a half decades from $M_Z$ up to $M_X$.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+$M_X=7.5156\times10^{-15}$ and $M_{\mathrm{VR}}=8.1691\times10^{-15}$ differ by nine per cent, and $\alpha_4$ moves from $0.0581$ to $0.0578$ across the gap. So the import is used where it was made, and the long extrapolation is QCD's: three and a half decades from $M_Z$ up to $M_X$.
 
 ### 9. The remainder is the smallest of the four errors
 
@@ -77,7 +79,7 @@ $\alpha_4/\pi$ is paid with a foreign cheque; $(E/\Lambda)^2$ is an IOU with no 
 
 ### 11. The corpus has one primordial bound and no primordial error bar
 
-The $K_L\to\mu e$ bound on $M_X$ is the corpus's only confrontation with data above the restructuring. It constrains the handover scale, not $\alpha_4$, and it does not turn the borrowed remainder into an owned one. Owning an error bar would require a coefficient measured in the phase, and nothing is measured at $250\ \mathrm{TeV}$.
+The $K_L\to\mu e$ bound on $M_X$ is the corpus's only confrontation with data above the restructuring. It constrains the handover scale, not $\alpha_4$, and it does not turn the borrowed remainder into an owned one. Owning an error bar would require a coefficient measured in the phase, and nothing is measured at $8.1691\times10^{-15}$.
 
 ## What Is Not Claimed
 

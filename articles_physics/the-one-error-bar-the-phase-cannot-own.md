@@ -5,6 +5,8 @@
 
 ## Introduction
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The question.** Two sentences stand in the corpus and, read at face value, they contradict each other. The
 particular-cases article says that no approximation above $M_{\mathrm{VR}}$ can quote an error, because no parameter
 of the phase has a measured value; a remainder is a number only if the coefficients of the series are numbers, and
@@ -25,8 +27,8 @@ $$
 \alpha_s(M_Z)=0.1179\;}
 $$
 
-The chain begins at a number measured at $91\ \mathrm{GeV}$ and ends at a remainder quoted at
-$2.3\times10^{5}\ \mathrm{GeV}$. Every link is arithmetic except the first, and the first is the one the phase does
+The chain begins at a number measured at $2.9735\times10^{-18}$ and ends at a remainder quoted at
+$7.5156\times10^{-15}$. Every link is arithmetic except the first, and the first is the one the phase does
 not supply.
 
 **What this article is not.** It is not a re-derivation of the running; that is the coupling article's, and its
@@ -130,19 +132,19 @@ exactly where the number it descends from is least nearby. Nothing is wrong with
 status of the bar: it is the phase's *inheritance*, and inheritance thins with distance.
 
 **The one place it thins to nothing.** Below $M_{\mathrm{VR}}$ the same one-loop line gives $\alpha_4=0.135$ at
-$1\ \mathrm{TeV}$, and that value is not the coupling the theory follows, because the group there is not
+$3.2676\times10^{-17}$, and that value is not the coupling the theory follows, because the group there is not
 $\mathrm{SU}(4)$ and the coefficient is the Standard Model's. So the bar exists on the interval where the phase
 exists, and vanishes with the phase. It is not a property of the model that survives the restructuring.
 
 | scale | $1/\alpha_4$ | $\alpha_4/\pi$ | distance from the anchor | status of the bar |
 |---|---|---|---|---|
-| $M_X=2.3\times10^{5}\ \mathrm{GeV}$ | $17.2$ | $1.85\%$ | $0$ | the anchor itself |
-| $M_{\mathrm{VR}}=2.5\times10^{5}\ \mathrm{GeV}$ | $17.4$ | $1.83\%$ | a fraction of a decade | still the anchor's neighbourhood |
-| $M_P=1.22\times10^{19}\ \mathrm{GeV}$ | $74.2$ | $0.43\%$ | fourteen decades | inherited arithmetic |
-| $1\ \mathrm{TeV}$ | $7.4$ | $4.3\%$ | below the phase | not a claim of the model |
+| $M_X=7.5156\times10^{-15}$ | $17.2$ | $1.85\%$ | $0$ | the anchor itself |
+| $M_{\mathrm{VR}}=8.1691\times10^{-15}$ | $17.4$ | $1.83\%$ | a fraction of a decade | still the anchor's neighbourhood |
+| $M_P=0.3987$ | $74.2$ | $0.43\%$ | fourteen decades | inherited arithmetic |
+| $3.2676\times10^{-17}$ | $7.4$ | $4.3\%$ | below the phase | not a claim of the model |
 
 The last row is printed to show the direction and is not a claim; the coupling article says the same about its own
-downward extrapolation and puts the pole at $17\ \mathrm{GeV}$.
+downward extrapolation and puts the pole at $5.5550\times10^{-19}$.
 
 ## What the Phase Can and Cannot Do With It
 
@@ -169,7 +171,7 @@ The error bar is the footprint of that handover.
 
 ## The Two Scales That Almost Coincide
 
-The anchor is not far away. $M_X=2.3\times10^{5}\ \mathrm{GeV}$ and $M_{\mathrm{VR}}=2.5\times10^{5}\ \mathrm{GeV}$
+The anchor is not far away. $M_X=7.5156\times10^{-15}$ and $M_{\mathrm{VR}}=8.1691\times10^{-15}$
 differ by nine per cent, which is a third of a decade. The phase begins essentially where the matching is performed.
 
 **Why that matters for the import.** A matching that is used far from where it is defined is an extrapolation and
@@ -180,10 +182,10 @@ three and a half decades from $M_Z$ up to $M_X$.
 
 | scale | $\alpha$ | $1/\alpha$ | decades from $M_Z$ | whose extrapolation |
 |---|---|---|---|---|
-| $M_Z=91.2\ \mathrm{GeV}$ | $0.1179$ | $8.48$ | $0$ | measured here |
-| $M_X=2.3\times10^{5}\ \mathrm{GeV}$ | $0.0581$ | $17.2$ | $3.40$ | QCD's, and the largest step |
-| $M_{\mathrm{VR}}=2.5\times10^{5}\ \mathrm{GeV}$ | $0.0578$ | $17.3$ | $3.44$ | four per cent past the anchor |
-| $M_P=1.22\times10^{19}\ \mathrm{GeV}$ | $0.0135$ | $74.2$ | $17.1$ | the phase's, and mostly empty |
+| $M_Z=2.9801\times10^{-18}$ | $0.1179$ | $8.48$ | $0$ | measured here |
+| $M_X=7.5156\times10^{-15}$ | $0.0581$ | $17.2$ | $3.40$ | QCD's, and the largest step |
+| $M_{\mathrm{VR}}=8.1691\times10^{-15}$ | $0.0578$ | $17.3$ | $3.44$ | four per cent past the anchor |
+| $M_P=0.3987$ | $0.0135$ | $74.2$ | $17.1$ | the phase's, and mostly empty |
 
 The second and third rows are almost the same number, and the difference between them is the point: the phase's
 coupling is not a prediction about the phase's own scale. It is a measurement about the Standard Model's, carried a
@@ -268,7 +270,7 @@ predictive; it would be printing more of the same four kinds.
 The counterfactual is short and it closes the argument.
 
 **A measurement at the phase's own scale.** To own an error bar the phase would need a coefficient whose value is
-measured *in the phase*. Nothing is measured at $250\ \mathrm{TeV}$, and the corpus's own position is that nothing
+measured *in the phase*. Nothing is measured at $8.1691\times10^{-15}$, and the corpus's own position is that nothing
 can be: the phase is a description of a regime that no experiment reaches.
 
 **The nearest thing the corpus has.** The one-coupling article carries a bound on $M_X$ from $K_L\to\mu e$, the
@@ -304,9 +306,9 @@ the anchor is the number the phase was matched to.
 |---|---|
 | $\alpha_4$ | $g_4^2/4\pi$, the primordial fine-structure constant |
 | $\alpha_s$ | the strong coupling of QCD, measured below $M_{\mathrm{VR}}$ |
-| $M_X$ | $2.3\times10^{5}\ \mathrm{GeV}$, the matching scale |
-| $M_{\mathrm{VR}}$ | $2.5\times10^{5}\ \mathrm{GeV}$, the restructuring scale |
-| $M_P$ | $1.22\times10^{19}\ \mathrm{GeV}$, used only as a far end |
+| $M_X$ | $7.5156\times10^{-15}$, the matching scale |
+| $M_{\mathrm{VR}}$ | $8.1691\times10^{-15}$, the restructuring scale |
+| $M_P$ | $0.3987$, used only as a far end |
 | $b_0$ | $34/3$, the one-loop coefficient, positive |
 | remainder | the size of the first term a truncation leaves out |
 
