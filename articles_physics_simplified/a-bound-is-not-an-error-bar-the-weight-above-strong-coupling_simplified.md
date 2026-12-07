@@ -13,10 +13,12 @@ $$
 
 ## The Window, in One Table
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | where | $1/\alpha_4$ | floor $e^{-1/\alpha_4}$ | weight $e^{-2\pi/\alpha_4}$ |
 |---|---|---|---|
-| $M_X=2.3\times10^{5}\ \mathrm{GeV}$ | $17.2$ | $2\times10^{-8}$ | $9.0\times10^{-48}$ |
-| $M_P=1.22\times10^{19}\ \mathrm{GeV}$ | $74.2$ | $\approx10^{-32}$ | $7.4\times10^{-203}$ |
+| $M_X=7.516\times10^{-15}$ | $17.2$ | $2\times10^{-8}$ | $9.0\times10^{-48}$ |
+| $M_P=0.3987$ | $74.2$ | $\approx10^{-32}$ | $7.4\times10^{-203}$ |
 | the endpoint $1/\alpha_4\to0$ | $0$ | undefined | $1$ |
 
 The floor and the weight move together as the coupling falls, and both disappear as instruments at the endpoint, one by becoming undefined and one by becoming trivial.
@@ -67,7 +69,7 @@ The weight is the floor with the exponent multiplied by $\pi$: $e^{-2\pi/\alpha_
 |---|---|---|
 | $M_{\mathrm{VR}}$ | $17.3$ | $6\times10^{-48}$ |
 | $M_X$ | $17.2$ | $9.0\times10^{-48}$ |
-| $10^{10}\ \mathrm{GeV}$ | $36.4$ | $\approx10^{-99}$ |
+| $3.268\times10^{-10}$ | $36.4$ | $\approx10^{-99}$ |
 | $M_P$ | $74.2$ | $8\times10^{-203}$ |
 
 A hundred and fifty-five orders across a window in which the coupling moves by a factor of four. "The phase's instantons are negligible" is scale-free only because the weight is negligible everywhere in the window.

@@ -204,14 +204,16 @@ the two numbers are thirty-nine orders apart rather than seventeen.
 
 ## The Weight Across the Window
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The window is $M_{\mathrm{VR}}$ to $M_P$, and the weight is a different number at every scale in it.
 
 | scale | $1/\alpha_4$ | $2\pi/\alpha_4$ | weight | decades |
 |---|---|---|---|---|
-| $M_{\mathrm{VR}}=2.5\times10^{5}\ \mathrm{GeV}$ | $17.3$ | $109$ | $6\times10^{-48}$ | $-47$ |
-| $M_X=2.3\times10^{5}\ \mathrm{GeV}$ | $17.2$ | $108$ | $9.0\times10^{-48}$ | $-47$ |
-| $10^{10}\ \mathrm{GeV}$ | $36.4$ | $229$ | $\approx10^{-99}$ | $-99$ |
-| $M_P=1.22\times10^{19}\ \mathrm{GeV}$ | $74.2$ | $466$ | $8\times10^{-203}$ | $-202$ |
+| $M_{\mathrm{VR}}=8.169\times10^{-15}$ | $17.3$ | $109$ | $6\times10^{-48}$ | $-47$ |
+| $M_X=7.516\times10^{-15}$ | $17.2$ | $108$ | $9.0\times10^{-48}$ | $-47$ |
+| $3.268\times10^{-10}$ | $36.4$ | $229$ | $\approx10^{-99}$ | $-99$ |
+| $M_P=0.3987$ | $74.2$ | $466$ | $8\times10^{-203}$ | $-202$ |
 
 The third row is computed from the one-loop running with $b_0=34/3$ and is included only to show the middle of the
 window; the two ends are the corpus's own evaluations, and the note rounds them to the range $10^{-47}$ to
