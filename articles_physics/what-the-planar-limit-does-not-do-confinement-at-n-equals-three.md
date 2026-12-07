@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/what-the-planar-limit-does-not-do-confinement-at-n-equals-three_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -11,8 +12,8 @@ confined mesons, and this article says what it actually produces: free, stable m
 **The term it exploits.** The meson's width, which at $N=\infty$ is $1/N\to0$. The width's vanishing is the corner's
 sharpest consequence, and it is the opposite of what a confining theory's spectrum looks like.
 
-**The number it prints.** The $\rho$'s width is $149$ MeV at $N=3$ and zero at $N=\infty$; the ratio is $149/0=$\infty.
-The string tension's square root is $\sqrt\sigma=420$ MeV, and it is $N^0$: the planar expansion gives it no mechanism.
+**The number it prints.** The $\rho$'s width is $4.87\times10^{-21}$ at $N=3$ and zero at $N=\infty$; the ratio is $149/0=$\infty.
+The string tension's square root is $\sqrt\sigma=1.37\times10^{-20}$, and it is $N^0$: the planar expansion gives it no mechanism.
 
 **What it refuses.** It refuses the planar limit as a theory of confinement. It refuses a string tension computed from
 the genus expansion. And it refuses the reading of stable mesons as a success: stability at $N=\infty$ is the absence
@@ -21,11 +22,11 @@ of interactions, not the presence of confinement.
 **The answer.**
 
 $$
-\boxed{\;\Gamma_\rho=149\ \mathrm{MeV}\ \text{at }N=3,\qquad \Gamma_\rho=\frac{\Gamma_0}{N}\to0\ \text{at }N\to\infty;
-\qquad \sqrt\sigma=420\ \mathrm{MeV},\quad \sigma\propto N^0\;}
+\boxed{\;\Gamma_\rho=4.87\times10^{-21}\ \text{at }N=3,\qquad \Gamma_\rho=\frac{\Gamma_0}{N}\to0\ \text{at }N\to\infty;
+\qquad \sqrt\sigma=1.37\times10^{-20},\quad \sigma\propto N^0\;}
 $$
 
-**Standing.** $\Gamma_\rho=149$ MeV; $\sqrt\sigma=420$ MeV; $N_c=3$ imported. The string tension's $N^0$ scaling is
+**Standing.** $\Gamma_\rho=4.87\times10^{-21}$; $\sqrt\sigma=1.37\times10^{-20}$; $N_c=3$ imported. The string tension's $N^0$ scaling is
 the corner's statement, not a computation of $\sigma$ within it.
 
 ## Neighbouring Objects, Deformations and Branches Not Taken
@@ -53,30 +54,30 @@ the mesons interacting at subleading order and free at leading.
 
 ## The Solutions
 
-**The width's numbers.** $\Gamma_\rho=149$ MeV at $N=3$; $\Gamma_\rho\propto1/N$ gives $49.7$ MeV at $N=9$ and $0$ at
+**The width's numbers.** $\Gamma_\rho=4.87\times10^{-21}$ at $N=3$; $\Gamma_\rho\propto1/N$ gives $1.62\times10^{-21}$ at $N=9$ and $0$ at
 $N=\infty$.
 
-**The string tension's number.** $\sqrt\sigma=420$ MeV, so $\sigma=0.176\ \mathrm{GeV}^2$: the linear potential's slope,
+**The string tension's number.** $\sqrt\sigma=1.37\times10^{-20}$, so $\sigma=1.88\times10^{-40}$: the linear potential's slope,
 an $N^0$ quantity.
 
 **The comparison's numbers.** A free meson theory has no width and no string; a confining theory has both. The corner has
 neither at leading order and both as inputs.
 
 **What the solutions establish.** The limit's spectrum is free and its confinement is assumed. The article's
-contribution is to say so with numbers: $149$ MeV of width that the limit sends to zero, and $420$ MeV of string tension
+contribution is to say so with numbers: $4.87\times10^{-21}$ of width that the limit sends to zero, and $1.37\times10^{-20}$ of string tension
 that the limit does not produce.
 
 
-**The width that vanishes.** $\Gamma_\rho=149$ MeV at $N=3$, and $\Gamma_\rho=\Gamma_0/N$ at large $N$, so the width
+**The width that vanishes.** $\Gamma_\rho=4.87\times10^{-21}$ at $N=3$, and $\Gamma_\rho=\Gamma_0/N$ at large $N$, so the width
 goes to zero as the colour group grows. The ratio $\Gamma_\rho/M_\rho=149/776=0.192$ is the $N=3$ value, and the planar
 limit sends it to zero: the $\rho$ becomes stable, which is the planar theory's most conspicuous unphysical feature.
 
-**The tension that does not vanish.** $\sqrt\sigma=420$ MeV and $\sigma\propto N^0$: the string tension is of order one
+**The tension that does not vanish.** $\sqrt\sigma=1.37\times10^{-20}$ and $\sigma\propto N^0$: the string tension is of order one
 in $N$, so confinement survives the planar limit. That is the sense in which the planar limit does not do confinement:
 it keeps the linear potential and loses the decays, so it is a confining theory with a stable spectrum and no hadronic
 width.
 
-**What the solutions establish.** A width of $149$ MeV that scales away, a tension of $420$ MeV that does not, and a
+**What the solutions establish.** A width of $4.87\times10^{-21}$ that scales away, a tension of $1.37\times10^{-20}$ that does not, and a
 ratio $0.192$ that measures how far $N=3$ is from the limit. The planar limit is a good limit of the spectrum and a bad
 limit of the widths, and the two numbers separate the cases.
 
@@ -91,18 +92,18 @@ predictions, and its width ratios cannot: the first are $N^0$ and the second are
 split, and it is what makes the planar limit usable at $N=3$ for some quantities and useless for others.
 
 **What the applications refuse.** A planar prediction for a width. The width is $1/N$ and the limit sends it to zero,
-so a planar calculation of a width is a calculation of zero. The corpus prints $\Gamma_\rho=149$ MeV as the $N=3$ value
+so a planar calculation of a width is a calculation of zero. The corpus prints $\Gamma_\rho=4.87\times10^{-21}$ as the $N=3$ value
 and refuses to derive it from the planar limit.
 
 ## The Chain
 
-**The chain that survives the limit.** $\sqrt\sigma=420$ MeV is of order $N^0$, so the linear potential survives
+**The chain that survives the limit.** $\sqrt\sigma=1.37\times10^{-20}$ is of order $N^0$, so the linear potential survives
 $N\to\infty$ with its coefficient unchanged. The chain from the string tension to the spectrum, $\sigma\to$ Regge
 trajectories $\to$ meson masses, is therefore a chain the planar limit preserves, and the meson spectrum's planarity is
 what the corpus uses.
 
-**The chain that does not.** $\Gamma_\rho=149$ MeV is of order $1/N$, so the width chain, $\Gamma\to$ the $\rho$–$\pi\pi$
-coupling $\to$ the decay amplitude, is a chain the limit destroys. At $N=3$ the width is $149$ MeV and at $N=\infty$ it is
+**The chain that does not.** $\Gamma_\rho=4.87\times10^{-21}$ is of order $1/N$, so the width chain, $\Gamma\to$ the $\rho$–$\pi\pi$
+coupling $\to$ the decay amplitude, is a chain the limit destroys. At $N=3$ the width is $4.87\times10^{-21}$ and at $N=\infty$ it is
 zero, and the ratio $0.192$ is how much of the physical width the limit keeps.
 
 **What the chain establishes.** Two chains with two scalings, one preserved and one destroyed. The article's claim is that
@@ -111,7 +112,7 @@ $149$ are the quantitative form of the split.
 
 ## The Particular Cases
 
-**The $N=3$ case.** Widths of order $100$ MeV, a string tension of order $0.18\ \mathrm{GeV}^2$: the physical case,
+**The $N=3$ case.** Widths of order $3.27\times10^{-22}$, a string tension of order $1.92\times10^{-40}$: the physical case,
 outside the limit's leading order.
 
 **The large-$N$ case.** Widths vanish, mesons are stable, and the spectrum is a set of free particles.
@@ -123,18 +124,18 @@ medium's quasiparticles: the case where the limit and the physics coincide.
 
 ## Checks
 
-1. **The width's scaling.** $149/3=49.7$ MeV at $N=9$.
+1. **The width's scaling.** $4.87\times10^{-21}/3=1.62\times10^{-21}$ at $N=9$.
 2. **The limit's width.** $149/N\to0$ as $N\to\infty$.
-3. **The string tension.** $\sqrt\sigma=420$ MeV, so $\sigma=0.176\ \mathrm{GeV}^2$.
-4. **The string's length scale.** $1/\sqrt\sigma=0.47$ fm.
+3. **The string tension.** $\sqrt\sigma=1.37\times10^{-20}$, so $\sigma=1.88\times10^{-40}$.
+4. **The string's length scale.** $1/\sqrt\sigma=1.16\times10^{19}$.
 5. **The comparison.** $\Gamma_\rho/M_\rho=149/776=0.19$ at $N=3$ and $0$ at $N=\infty$.
 6. **The inverse colour number.** $1/N=0.333$: the width's suppression at the physical point.
 
 ## Summary
 
-The planar limit produces free, stable mesons: the $\rho$'s width of $149$ MeV is $1/N$-suppressed and vanishes at
+The planar limit produces free, stable mesons: the $\rho$'s width of $4.87\times10^{-21}$ is $1/N$-suppressed and vanishes at
 $N=\infty$. Confinement produces strongly interacting mesons and a linear potential with
-$\sqrt\sigma=420$ MeV, an $N^0$ quantity the genus expansion does not compute.
+$\sqrt\sigma=1.37\times10^{-20}$, an $N^0$ quantity the genus expansion does not compute.
 
 So the limit organises diagrams given confinement and says nothing about whether confinement happens. Its free mesons
 are a caricature of a confined spectrum, exact in a limit that is not the physical one.
@@ -146,11 +147,11 @@ refuses stability read as success. Free is not confined, and the article's numbe
 
 | Symbol | Meaning |
 |---|---|
-| $\Gamma_\rho$ | $149$ MeV at $N=3$ |
-| $\sigma$ | the string tension, $0.176\ \mathrm{GeV}^2$ |
-| $\sqrt\sigma$ | $420$ MeV |
+| $\Gamma_\rho$ | $4.87\times10^{-21}$ at $N=3$ |
+| $\sigma$ | the string tension, $1.88\times10^{-40}$ |
+| $\sqrt\sigma$ | $1.37\times10^{-20}$ |
 | $N$ | the number of colours |
-| $M_\rho$ | $776$ MeV |
+| $M_\rho$ | $2.54\times10^{-20}$ |
 
 ## Further Reading
 
