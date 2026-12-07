@@ -13,7 +13,7 @@ $$
 
 **Two statements.** The case's place is fixed and first: it is the leaf of the coupling branch that fixes the coupling before any other constant, so every other leaf is read after it. And the case owes no error bar: a value leaves no remainder, and the only error bars in the article belong to the approximation corners, which are the parent's and are read here rather than re-derived.
 
-**The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$. The parent's ledger is [the particular-cases article](particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html)'s, and the case tree is the parent's, whose leaves this article reads at the value.
+**The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$. The parent's ledger is [the particular-cases article](../../../articles_physics/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html)'s, and the case tree is the parent's, whose leaves this article reads at the value.
 
 **Position.** The particular-cases shelf of *Biquaternion Universe Particle Primordial Model Force-Free*, after the informational shelf and before the neighbouring objects. It is where the category accounts for its own position rather than for its physics.
 
@@ -181,6 +181,6 @@ The case sits first on the coupling branch, because it is the only leaf that rea
 
 ## Further Reading
 
-- [Particular Cases and Approximations Above $M_{\mathrm{VR}}$](particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). The ledger this article reads.
+- [Particular Cases and Approximations Above $M_{\mathrm{VR}}$](../../../articles_physics/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). The ledger this article reads.
 - [The Derivative Cut Above $M_{\mathrm{VR}}$](the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html). The premise, stated once.
 - [Biquaternion Universe Particle Primordial Model Force-Free](../../../physics.html). The category.

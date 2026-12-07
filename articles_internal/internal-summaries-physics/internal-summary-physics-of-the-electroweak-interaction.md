@@ -80,7 +80,7 @@ $$
 
 **One member without a block.** `su2l-times-su2r-two-sides-six-generators-one-group` writes the left–right pair as one group with six generators; the section's quotient and parity lock carry its content and the article is the construction at length.
 
-**Source.** `articles_physics/the-minimal-coupling-in-biquaternionic-form.md`, `articles_physics/non-abelian-connections-in-biquaternionic-form.md`, `articles_physics/the-standard-model-as-the-low-energy-phase.md`.
+**Source.** `articles_physics/the-minimal-coupling-in-biquaternionic-form.md`, `articles_physics/non-abelian-connections-in-biquaternionic-form.md`, and *The Standard Model as the Low-Energy Phase*, an older article the restructuring cut — no live page carries it, and its argument survives only as the audit of the sector articles in §16 of the vacuum-restructuring summary. The line names it as history and writes no pointer, because no article holds the claim.
 
 ## 2. Representation Is a Function of Spin
 
@@ -371,7 +371,7 @@ $$
 
 **The EDM.** The electric dipole term is built from the **anti-Hermitian** part of the algebra, which is the structural statement the article makes: the CP-odd operator needs the anti-Hermitian slot, and the CP-even one does not. **The left–right fermions.** $\mathrm{Cl}(3)\cong\mathrm{Cl}(2)\oplus\mathrm{Cl}(2)\cong\mathbb{B}\oplus\mathbb{B}$ and $\mathrm{Cl}(7)\cong\mathrm{Cl}(6)\oplus\mathrm{Cl}(6)$ give the split-biquaternion and bioctonionic carriers; the doubling is bought explicitly and the article records what it does and does not buy.
 
-**Source.** `articles_physics/the-weak-force-in-biquaternionic-form.md`, `articles_physics/the-stueckelberg-mechanism-in-biquaternionic-form.md`, `articles_physics/the-electric-dipole-moment-and-the-biquaternion-anti-hermitian-structure.md`, `left-right-symmetric-fermions-from-complex-split-biquaternions-and-bioctonions.md`.
+**Source.** `articles_physics/the-weak-force-in-biquaternionic-form.md`, `articles_physics/the-stueckelberg-mechanism-in-biquaternionic-form.md`, `articles_physics/the-electric-dipole-moment-and-the-biquaternion-anti-hermitian-structure.md`, `articles_internal/left-right-symmetric-fermions-from-complex-split-biquaternions-and-bioctonions.md`.
 
 ## 15. The Ledger
 

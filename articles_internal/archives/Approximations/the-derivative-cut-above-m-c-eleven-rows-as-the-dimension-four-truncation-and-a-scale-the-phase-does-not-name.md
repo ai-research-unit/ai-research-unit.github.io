@@ -77,7 +77,7 @@ The table quotes the first excluded dimension, which is five, and a truncation's
 
 The two rows are not a range; they are the two ends of an ignorance. $\Lambda=M_X$ is excluded, because a truncation that fails at the matching scale is not a truncation. So $\Lambda>M_X$ is a requirement and the phase cannot say how much greater, which means the error bar of this corner exists and has no value.
 
-The scale $M_{\mathrm{VR}}$ is not $\Lambda$ and the difference is worth stating. $M_{\mathrm{VR}}$ is where the description ends *from below* — the group changes there. $\Lambda$ is where the description ends *from above* — new operators appear there. They are two ends of one window, and the phase names neither value. [The four absences](particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html) name the second: *no scale* is the phase's own declaration that it does not carry one.
+The scale $M_{\mathrm{VR}}$ is not $\Lambda$ and the difference is worth stating. $M_{\mathrm{VR}}$ is where the description ends *from below* — the group changes there. $\Lambda$ is where the description ends *from above* — new operators appear there. They are two ends of one window, and the phase names neither value. [The four absences](../../../articles_physics/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html) name the second: *no scale* is the phase's own declaration that it does not carry one.
 
 ## What the Corner Reproduces
 
@@ -138,5 +138,5 @@ What the corner buys is finiteness, and what it costs is the ability to state it
 - [The Census Rule Above $M_{\mathrm{VR}}$](../../../articles_physics/the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html). The four conditions, of which the third is this corner.
 - [The Closure of the Term List](../../../articles_physics/the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search.html). Why the count at dimension four is finite.
 - [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](../../../articles_physics/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows the cut produces.
-- [Particular Cases and Approximations Above $M_{\mathrm{VR}}$](particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). The *no scale* absence that leaves $\Lambda$ unnamed.
+- [Particular Cases and Approximations Above $M_{\mathrm{VR}}$](../../../articles_physics/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). The *no scale* absence that leaves $\Lambda$ unnamed.
 - [Local and Low Energy: The Derivative Cut](local-and-low-energy-the-derivative-cut.html). The same corner below $M_{\mathrm{VR}}$, where $\Lambda$ has a floor.

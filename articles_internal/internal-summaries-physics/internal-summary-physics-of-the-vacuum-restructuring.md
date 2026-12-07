@@ -253,7 +253,7 @@ $$
 
 **The non-trivial claim.** The ceiling is a compact subalgebra of $\mathbb{B}$ of dimension at most four, and every module has even complex dimension. The three representative factors are each given with its source and what it reaches: $\mathrm{U}(1)$ present but not hypercharge, the $\mathrm{SU}(2)$ present but not weak isospin, $\mathrm{SU}(3)$ absent. The matter sector's chirality kinematics is exact and the chiral symmetry group is missing; hypercharge is underived and the content unselected; the scalar and symmetry-breaking sector is unbuilt. The table of items names the object each row needs, with the three upstream items and the two prerequisites.
 
-**Source.** `articles_physics/the-standard-model-as-the-low-energy-phase.md`.
+**Source.** *The Standard Model as the Low-Energy Phase*, an older article the restructuring cut. No live page carries it: the section above is the audit of the sector articles that replaced it, and it is now the only statement of the claim. Named as history; no pointer.
 
 ## 17. The Standard Model Assembled: Content, Lagrangian, Parameters
 
@@ -275,7 +275,7 @@ $$
 
 **The parameter count as the measure of the boundary.** The nineteen are regrouped $13+3+1+2$ with the flavour block at $68.4\%$ of the total — **the boundary is concentrated where the algebra is emptiest**. Three grades of fixing are kept apart (a value, a relation, a constraint) because a framework that derives nothing may still relate or forbid something, and the typology by kind of object is four group coordinates, three connection normalisations, one central phase, ten eigenvalues and one scale, because five kinds need five different machines.
 
-**Source.** `articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.md`, `articles_physics/the-standard-model-and-the-lagrangian-four-sectors-in-one-expression.md`, `articles_physics/the-parameter-count-as-the-measure-of-the-frameworks-boundary.md`.
+**Source.** `articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.md`, and two sections of an older article that no live page carries — *The Standard Model and the Lagrangian: Four Sectors in One Expression* and *The Parameter Count as the Measure of the Framework's Boundary*. Both were merged, not renamed: the four-sector identity is a paragraph inside `the-complete-lagrangian-density-of-the-standard-model`, whose subject is the density and not the sectors, and the parameter count is the paragraph above in this summary. Neither is linked, because a pointer would attribute the words to a page that does not contain them.
 
 ## 18. Generations, and the Things the Model Cannot Answer
 
@@ -317,7 +317,7 @@ $$
 
 **The non-trivial claim.** The obstruction is the same module-parity statement as the $\mathrm{SU}(3)$ ceiling, read at a larger group: the algebra's modules have even complex dimension, so no embedding that needs an odd-dimensional module can be built inside it. Grand unification fails here for the reason colour fails, not for a new one.
 
-**Source.** `articles_physics/grand-unification-in-the-biquaternion-framework-where-the-embedding-fails.md`.
+**Source.** *Grand Unification in the Biquaternion Framework: Where the Embedding Fails*, an older article that no live page carries. The verdict survives as the section above — the embedding fails, for the module-parity reason the $\mathrm{SU}(2)$ ceiling gives — and the claim has no article of its own. Three pages share only the phrase « biquaternion framework », which is a subject and not a source.
 
 ## 20. What the Sectors Inherit
 
@@ -329,7 +329,7 @@ $$
 
 **The sector hub.** Four sectors and four answers: the electromagnetic **carried exactly**, the electroweak **partly**, the strong **not at all** because the compact group is $\mathrm{U}(2)$, the gravitational **by a frame and not an element**.
 
-**Source.** `articles_physics/the-quantum-numbers-below-the-restructuring-the-strong-group-b-l-weak-isospin-and-the-electric-charge.md`, `articles_physics/the-connection-below-the-restructuring.md`, `articles_physics/the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one.md`, `articles_physics/the-sector-hub-what-the-lagrangian-family-reaches-in-each-sector.md`.
+**Source.** `articles_physics/the-quantum-numbers-below-the-restructuring-the-strong-group-b-l-weak-isospin-and-the-electric-charge.md`, `articles_physics/the-connection-below-the-restructuring.md`, `articles_physics/the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one.md`, and *The Sector Hub: What the Lagrangian Family Reaches in Each Sector*, an older article the restructuring cut. No live page is a sector hub: `the-quantisation-hub-the-sixteen-articles-that-import-the-promotion` is the other hub and a different list, so the section above stands alone. Named as history; no pointer.
 
 ## 21. The Force Content of the Model
 

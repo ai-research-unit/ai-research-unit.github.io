@@ -30,8 +30,8 @@ prints a `word` column that is not zero while the hard column is.
 |---|---|---|---|
 | 1 | **the letter $c$** | **794 open files, 1 916 working sites** (`migration_c_scan.py --all`), against 2 907 names | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. The census's `named` column also misses $c$ as a *scalar field* (`\partial^{2}c`, `f/A+c`), so the top of the work ranking is false work: the first four pages by raw count are two gauge parameters and a colour index |
 | 2 | **bare dimensionful numbers** | 529 `mixed` lines, none hard | a reader pass; the last thing to do, not the first. `mixed` is where a surviving count of an old unit hides |
-| 3 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
-| 4 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
+| 3 | ~~seven dead `**Source.**` lines~~ **closed** | 7 → **0** | written as history: each line keeps its live sources and says in words what the dead one was and where its argument went; no pointer is written (§*The seven dead Source lines*) |
+| 4 | ~~four absent link targets~~ **closed** | 4 / 7 sites → **0** | one stale slug repaired, one stale link in this runbook repaired, two were inline code in audit notes and were never links (§*The four dead link targets*) |
 | 5 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
 
 **The instrument's remaining blind spot** is the unbraced `\mathrm m` (§*Three more pairs*). The second, `h` used as a
@@ -1800,7 +1800,7 @@ this note included:
 **Four things stay, and each is a rule.** (1) **A value is not a limit.** $\hbar=1/(2\pi)$ printed where it is spent —
 a commutator's prefactor, an energy's $\frac{h}{4\pi}\omega$, the spin quantum — is class C's work and keeps its number.
 (2) **A field is not the constant.** The informational sector's $h\to0_{\pm}$ in
-[the-informational-sector](../articles_physics/the-informational-sector-a-scalar-field-on-the-boundary-and-what-it-can-carry.html)
+[the-informational-sector](../articles_physics/the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html)
 is a component of a field, and it is the one `h→0` left in the physics corpus. (3) **A quotation is not a use.** Where the
 page reports what another text writes — "Case $2$ is written as the constant sent to zero throughout the section, and this
 corpus cannot perform that operation" — the notation is given in words, so that the sentence's own argument survives.
@@ -2545,6 +2545,46 @@ work in the sentence, only in the notation**, so the sentence goes and the meani
 live file is *identified* — an exact stem match, or an H1 that is the dead slug read as prose — and never when it is
 merely *similar*. A similarity score finds the page to read; it is not evidence for writing the pointer. The seven that
 stay dead are the price of holding that line, and they are cheaper than seven plausible wrong citations.
+
+### The seven dead `**Source.**` lines, written as history — 2026-12-06
+
+The provenance pass left seven `**Source.**` slugs dead on purpose, each with its reason in
+`migration-reports/provenance-candidates.md`, and called the honest repair a *write*: cite the merged page for the part
+that survives and say which part does not. That write is done. **No pointer was invented**, and each line now tells a
+reader what the dead slug was, so that the absence is a fact of the record rather than a broken link.
+
+| summary | dead slug | what its line now says |
+|---|---|---|
+| electroweak, §1 | `the-standard-model-as-the-low-energy-phase` | an older article the restructuring cut; the claim survives only as the sector-audit in §16 of the vacuum-restructuring summary |
+| vacuum-restructuring, §16 | same slug | the section itself is the audit that replaced it, and is now the only statement of the claim |
+| vacuum-restructuring, §17 | `the-standard-model-and-the-lagrangian-four-sectors-in-one-expression` | merged, not renamed: the four-sector identity is a paragraph inside `the-complete-lagrangian-density-of-the-standard-model`, whose subject is the density and not the sectors |
+| vacuum-restructuring, §17 | `the-parameter-count-as-the-measure-of-the-frameworks-boundary` | merged: the count is the paragraph above in the same section, not an article |
+| vacuum-restructuring, §19 | `grand-unification-in-the-biquaternion-framework-where-the-embedding-fails` | the verdict survives as the section (the embedding fails on module parity); three pages share only the phrase « biquaternion framework », which is a subject, not a source |
+| vacuum-restructuring, §20 | `the-sector-hub-what-the-lagrangian-family-reaches-in-each-sector` | cut: no live page is a sector hub, and `the-quantisation-hub-…` is the other hub and a different list |
+| strong interaction, §1 and §2 | `why-the-biquaternion-algebra-reaches-su-2-but-not-su-3` | cut: the ceiling is stated in the section and in §1 of the electroweak summary; the two nearest candidates make different claims and are named, not cited |
+| non-relativistic non-quantum, §1 | `the-lagrangian-and-hamiltonian-mechanics` | `articles_maths/lagrangian-and-hamiltonian-systems` is the only page on the subject and its title is not this one's — named as a candidate, not cited as a source |
+
+**A ninth defect came out of the same read, of a different kind.** The electroweak summary's §4 line listed five sources
+in repo-relative form and one — `left-right-symmetric-fermions-from-complex-split-biquaternions-and-bioctonions.md` —
+without its `articles_internal/`, so a reader following the list's own convention could not resolve it. The file exists;
+the path was written as if from the summary's own folder while every neighbour was written from the root. Fixed to the
+list's convention. **This is the class the slug-level check cannot see**: the file exists, so a name-existence test calls
+the line sound.
+
+### The four dead link targets — 2026-12-06
+
+Four targets in seven sites were left by the link pass, and none was a page that needed writing. They were three kinds,
+and only one was a defect of the corpus:
+
+| target | sites | what it was | what was done |
+|---|---|---|---|
+| `particular-cases-and-approximations-above-m-c-…html` | 4, in two archived Approximations notes | **a rename's stale slug**: the page is live as `the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime`, and the H1 confirms it | repointed to `../../../articles_physics/…`; the target was identified, not guessed |
+| `../articles_physics/the-informational-sector-a-scalar-field-on-the-boundary-and-what-it-can-carry.html` | 1, in this runbook | a stale link to a renamed page | repointed to `the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities`; the `$h\to0_{\pm}$` it is cited for is on line 64 of that page |
+| `target.html` and `slug.html` | 1 each, in two audit notes | **inline code** — the literal `[…]` link syntax between backticks, describing the form of a link, with a placeholder slug | nothing: they were never links. A checker that strips no code counts them, and this is the third false positive the instrument has produced by reading code as prose |
+
+**The rule the two cases share.** A target is dead only if the *rendered* link has no file; and a path is only wrong if
+the list it sits in has a convention. Both checks need the container, not the token — the same lesson the `$`-parity and
+the `\mathrm m` blind spot gave, in the pointer's own register.
 
 ### The $c$ queue opened — 2026-12-07, night: one blocker, one half-converted exemplar, and two in three are names
 
