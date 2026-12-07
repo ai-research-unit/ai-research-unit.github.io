@@ -19,7 +19,7 @@ Treating $\tilde\Xi$ and $\tilde\Xi^{*}$ as independent over $\mathbb C$, varyin
 
 ### 3. Two settings, and no transfer between them
 
-In the constant setting $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ with fixed numbers, the equation is an ordinary differential equation in $r'_t$ and the action an integral over that one variable. In the operator setting $\tilde H_\Psi=H e_t$ with $H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/2m+V$, the equation is the ordinary Schrödinger equation, a partial differential equation, and the action is the same expression with the operator in the potential slot. No transfer: a statement about one setting is not a statement about the other — the conserved energy is a number in the first and a density in the second, and the closed-form propagator of the first has no counterpart in the second.
+In the constant setting $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ with fixed numbers, the equation is an ordinary differential equation in $r'_t$ and the action an integral over that one variable. In the operator setting $\tilde H_\Psi=H e_t$ with $H=-\frac{1}{4\pi^{2}}\Delta_\Phi/2m+V$, the equation is the ordinary Schrödinger equation, a partial differential equation, and the action is the same expression with the operator in the potential slot. No transfer: a statement about one setting is not a statement about the other — the conserved energy is a number in the first and a density in the second, and the closed-form propagator of the first has no counterpart in the second.
 
 ### 4. Reality is the weakest of four requirements
 

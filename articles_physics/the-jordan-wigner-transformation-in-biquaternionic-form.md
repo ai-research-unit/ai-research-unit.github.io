@@ -43,9 +43,9 @@ $$
 $$
 
 $$
-\tilde S_{\Psi,+}\tilde S_{\Psi,-}=\frac{h^{2}}{16\pi^{2}}\bigl(i^2\vec e_x^2+i\vec e_x\vec e_y-i\vec e_y\vec e_x-\vec e_y^2\bigr)=\frac{h^{2}}{8\pi^{2}}\bigl(e_t+i\vec e_z\bigr) ,
+\tilde S_{\Psi,+}\tilde S_{\Psi,-}=\frac{1}{16\pi^{2}}\bigl(i^2\vec e_x^2+i\vec e_x\vec e_y-i\vec e_y\vec e_x-\vec e_y^2\bigr)=\frac{1}{8\pi^{2}}\bigl(e_t+i\vec e_z\bigr) ,
 \qquad
-\tilde S_{\Psi,-}\tilde S_{\Psi,+}=\frac{h^{2}}{8\pi^{2}}\bigl(e_t-i\vec e_z\bigr) .
+\tilde S_{\Psi,-}\tilde S_{\Psi,+}=\frac{1}{8\pi^{2}}\bigl(e_t-i\vec e_z\bigr) .
 $$
 
 Summing the two products gives the anticommutator, subtracting them gives the commutator, and each square vanishes:
@@ -343,7 +343,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R} .
 $$
 
-Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 The two act from the left; what separates them is the conjugation $\natural$, not a change of side. The mass is the one term of the pair that mixes the two chiralities.
 

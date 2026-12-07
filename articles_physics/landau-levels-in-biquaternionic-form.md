@@ -85,7 +85,7 @@ with the Landau angle $\theta_{\mathrm{lnd}}=k(r_y+r_z)$ real because the wave n
 $$\frac{1}{2\,m}\Big[-\frac{h^{2}\,d^{2}\,f}{(2\pi)^{2} dr_{x}^{2}}(r_x)+m^2\omega_c^2(r_x-x_0)^2f(r_x)\Big]=\left(E-\frac{h^{2}\,4\pi^{2}\nu_{z}^{2}}{8\pi^{2}\,m}\right)f(r_x),
 $$
 
-Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 where
 

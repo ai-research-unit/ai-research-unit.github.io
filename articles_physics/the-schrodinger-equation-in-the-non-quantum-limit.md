@@ -82,7 +82,7 @@ The second ratio is the quantum potential over the kinetic energy. It is a squar
 |---|---|---|---|
 | $\vec\nabla_\Phi S$ | $0$ | yes | yes |
 | $\frac{h}{2\pi}\,\vec\nabla_\Phi\ln \varrho$ | $1$ | no | yes |
-| $\frac{h^{2}}{4\pi^{2}}\,\Delta_\Phi \varrho/\varrho$ | $2$ | no | no |
+| $\frac{1}{4\pi^{2}}\,\Delta_\Phi \varrho/\varrho$ | $2$ | no | no |
 
 **The limit truncates one of the parent's two lines and leaves the other exact.** That asymmetry is the whole content of the pair, and it is not a stylistic choice. The real line carries the quantum potential at order two, so truncating it is a deletion. The imaginary line is a divergence, and a divergence is not a series: the transport equation is what survives when the density is written as the Hermitian norm, and no term of it is dropped at any order.
 
@@ -228,7 +228,7 @@ No numerical solution of the time-dependent problem was run: the limit is a stat
 
 The field is the parent's polar word $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, and the parent prints the exact pair its central class obeys. The limit assigns one power of $\epsilon=1/(2\pi\nu_{\Phi}L)$ to each spatial derivative of the scale and none to a derivative of the phase, and orders the pair's two lines by that rule.
 
-The real line has three orders. Order zero is the Hamilton–Jacobi equation, read in the algebra as $\frac{1}{2m}\langle\vec\nabla_\Phi S\rangle_{\natural}=E-V$, whose characters are the classical trajectories. Order two is the quantum potential $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$, the only term the limit deletes. Order one is present as the scale's gradient, and it is what the first correction keeps.
+The real line has three orders. Order zero is the Hamilton–Jacobi equation, read in the algebra as $\frac{1}{2m}\langle\vec\nabla_\Phi S\rangle_{\natural}=E-V$, whose characters are the classical trajectories. Order two is the quantum potential $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$, the only term the limit deletes. Order one is present as the scale's gradient, and it is what the first correction keeps.
 
 The imaginary line is the transport equation and it is not an expansion: $\partial_{t'}\varrho^{2}+\vec\nabla_\Phi\cdot(\varrho^{2}\vec\nabla_\Phi S/m)=0$ holds at every order and the limit cannot spoil it. It gives $\varrho^{2}=C^{2}/\lvert p\rvert$ in one dimension and the van Vleck determinant in three.
 
@@ -254,7 +254,7 @@ The cost is one restriction. The pair is closed on the central class, that class
 | $\vec\nabla_\Phi S$ | Phase gradient; real quaternion in $\mathbb{B}_{H}$ |
 | $\epsilon=1/(2\pi\nu_{\Phi}L)$ | The parameter of the limit |
 | $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$ | The phase's wave number |
-| $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | Quantum potential; central real scalar |
+| $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | Quantum potential; central real scalar |
 | $\Delta_\Phi$ | The Laplacian of the material sector |
 
 ## Further Reading

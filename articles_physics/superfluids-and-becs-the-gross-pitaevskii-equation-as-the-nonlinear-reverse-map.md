@@ -44,7 +44,7 @@ $$
 
 which is the polytrope of exponent $2$ in [The Equation of State and the Barotropic Condition](the-equation-of-state-and-the-barotropic-condition.html). So the contact interaction and the quadratic pressure are one datum, and the article's fluid is the map's fourth row.
 
-For a dilute gas of hard spheres, $g=4\pi \frac{h^{2}}{4\pi^{2}}a_{\mathrm{sc}}/m$ with $a_{\mathrm{sc}}$ the s-wave scattering length. So the nonlinear term of the wave equation is fixed by a two-body scattering measurement, and the fluid's pressure is fixed by the same number.
+For a dilute gas of hard spheres, $g=4\pi \frac{1}{4\pi^{2}}a_{\mathrm{sc}}/m$ with $a_{\mathrm{sc}}$ the s-wave scattering length. So the nonlinear term of the wave equation is fixed by a two-body scattering measurement, and the fluid's pressure is fixed by the same number.
 
 ## Two Exact Solutions
 
@@ -110,7 +110,7 @@ A condensate's healing length is a physical length set by $g$ and $\rho_0$; the 
 
 ## What Is Established and What Is Interpretation
 
-Established. That the Gross–Pitaevskii equation's Madelung pair is the reverse map's pair with $p_{\mathrm{th}}=\frac12g\rho_{\mathrm{num}}^{2}$, by comparison of the two. That the uniform state, the sound speed, the healing length, the Thomas–Fermi profile and the bright soliton are exact solutions of the stated equations, each checked by substitution. That $g=4\pi \frac{h^{2}}{4\pi^{2}}a_{\mathrm{sc}}/m$ for a dilute gas. That the linear Schrödinger equation is the $g=0$ limit.
+Established. That the Gross–Pitaevskii equation's Madelung pair is the reverse map's pair with $p_{\mathrm{th}}=\frac12g\rho_{\mathrm{num}}^{2}$, by comparison of the two. That the uniform state, the sound speed, the healing length, the Thomas–Fermi profile and the bright soliton are exact solutions of the stated equations, each checked by substitution. That $g=4\pi \frac{1}{4\pi^{2}}a_{\mathrm{sc}}/m$ for a dilute gas. That the linear Schrödinger equation is the $g=0$ limit.
 
 Interpretation. That the direction of explanation is the order parameter to the fluid, and that this is the section's thesis in a physical case. That the agreement of the quantum of circulation with the field's is an agreement of formulas and not of objects is the reading's claim, and the healing-length test is what makes it more than a preference.
 
@@ -120,7 +120,7 @@ Not claimed. It is not claimed that every superfluid is a dilute Bose gas; heliu
 
 A dilute Bose gas at zero temperature has one order parameter, and its modulus squared is the density and its phase's gradient over the mass is the velocity.
 
-The order parameter obeys the Gross–Pitaevskii equation, and its Madelung pair is the reverse map's pair with the quadratic pressure $p_{\mathrm{th}}=\frac12g\rho_{\mathrm{num}}^{2}$. The contact coupling $g=4\pi \frac{h^{2}}{4\pi^{2}}a_{\mathrm{sc}}/m$ is measured by two-body scattering.
+The order parameter obeys the Gross–Pitaevskii equation, and its Madelung pair is the reverse map's pair with the quadratic pressure $p_{\mathrm{th}}=\frac12g\rho_{\mathrm{num}}^{2}$. The contact coupling $g=4\pi \frac{1}{4\pi^{2}}a_{\mathrm{sc}}/m$ is measured by two-body scattering.
 
 The uniform state fixes the chemical potential $\mu_{\mathrm{chm}}=g\rho_0$, the sound speed $c_{\mathrm{s}}=\sqrt{g\rho_0/m}$ and the healing length $\xi=\frac{h}{2\pi \sqrt2mc_{\mathrm{s}}}$. A trapped condensate has the Thomas–Fermi profile and radius. An attractive condensate has a bright soliton whose amplitude and width are both fixed by $\mu_{\mathrm{chm}}$.
 
@@ -138,7 +138,7 @@ The reading's denial stands: the sharing is of formulas, not of objects, and the
 | $\rho_{\mathrm{num}},\ \rho_0$ | Number density and its uniform value |
 | $S$ | Action; the phase is $\frac{2\pi S}{h}$ |
 | $\vec v=\vec\nabla_\Phi S/m$ | Condensate velocity |
-| $g$ | Contact coupling; $g=4\pi \frac{h^{2}}{4\pi^{2}}a_{\mathrm{sc}}/m$ |
+| $g$ | Contact coupling; $g=4\pi \frac{1}{4\pi^{2}}a_{\mathrm{sc}}/m$ |
 | $a_{\mathrm{sc}}$ | s-wave scattering length |
 | $\mu_{\mathrm{chm}}$ | Chemical potential |
 | $p_{\mathrm{th}}=\frac12g\rho_{\mathrm{num}}^{2}$ | Pressure of the condensate |

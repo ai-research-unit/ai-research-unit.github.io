@@ -33,7 +33,7 @@ a^\dagger=\sqrt{\frac{m\,\omega}{2\,\frac{h}{2\pi}}}\,r_x-i\sqrt{\frac{1}{2\,\fr
 [a,a^\dagger]=e_t .
 $$
 
-Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 Both $x$ and $p=-i\,\frac{h}{2\pi}\partial/\partial r_x$ are central operators: $x$ multiplies by a real scalar and $p$ is the central imaginary times a real derivative. Hence $a$ and $a^\dagger$ are central, and the **squeeze operator**
 

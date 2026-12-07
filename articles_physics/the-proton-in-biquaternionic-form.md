@@ -220,7 +220,7 @@ The consequence is that the proton's compositeness — the reason its mass is $1
 
 **The magnetic moment.** Carrying the biquaternion Dirac equation to the non-relativistic regime produces the tree-level gyromagnetic factor $g=2$ for any structureless spin-$\tfrac12$ field with the inserted charge, exactly as for the electron (*The Electron in Biquaternionic Form*). Applied to the proton's effective field this gives a magnetic moment $\vec\mu_p=(e\,ϙ_p/m_p)\vec S$ with $ϙ_p=+1$, of one nuclear magneton $\mu_N=\dfrac{e}{2}\dfrac{c}{2\pi\nu_{m_p}}$ when $\vec S$ is aligned with the field. The measured proton moment is $2.7928\,\mu_N$, i.e. $g_p\approx5.586$. The deviation is *not* a small radiative correction of the kind the electron's $g-2$ is: it is a large strong-interaction and compositeness effect, produced by the quark and gluon dynamics of the bound state, and the framework supplies none of it. For the proton, therefore, even the tree-level value is not a prediction about the real object — it is the value the framework would assign to a fictitious elementary field of the same mass and charge.
 
-Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 ## What Is Imported from Standard Physics
 

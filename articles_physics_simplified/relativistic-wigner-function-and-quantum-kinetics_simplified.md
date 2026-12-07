@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/relativistic-wigner-function-and-quantum-kinetics.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The Wigner element of the scalar field satisfies the exact Moyal-bracket equation $\partial_tW=\frac{4\pi}{h}\sin\!\bigl(\frac{h}{4\pi}\Lambda\bigr)(HW)$ ($h$ Planck's constant, $\Lambda$ the antisymmetric bidifferential operator below, $H$ the Hamiltonian symbol, $W$ the Wigner element), whose expansion has exactly two load-bearing terms: the classical drift, and a correction at order $\frac{h^{2}}{4\pi^{2}}$ that is a third momentum derivative weighted by the third derivative of the potential — the first place the transport equation departs from the classical one, and the first moment it touches is the third, not the density, velocity or pressure.
+**Claim.** The Wigner element of the scalar field satisfies the exact Moyal-bracket equation $\partial_tW=\frac{4\pi}{h}\sin\!\bigl(\frac{h}{4\pi}\Lambda\bigr)(HW)$ ($h$ Planck's constant, $\Lambda$ the antisymmetric bidifferential operator below, $H$ the Hamiltonian symbol, $W$ the Wigner element), whose expansion has exactly two load-bearing terms: the classical drift, and a correction at order $\frac{1}{4\pi^{2}}$ that is a third momentum derivative weighted by the third derivative of the potential — the first place the transport equation departs from the classical one, and the first moment it touches is the third, not the density, velocity or pressure.
 
 ## The Load-Bearing Ideas
 
@@ -57,13 +57,13 @@ $$
 
 the same rule that gives $E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$; a reader who writes $\partial/\partial r'_t$ without the $c$ has a dimensionally inconsistent equation and a drift speed off by that factor. This is the single place where the corpus's units bite in this article.
 
-### 4. The order-$\frac{h^{2}}{4\pi^{2}}$ term: what it does and what it cannot touch
+### 4. The order-$\frac{1}{4\pi^{2}}$ term: what it does and what it cannot touch
 
 $$
 \frac{\partial W}{\partial t}+\frac{p_{\imath}}{m}\frac{\partial W}{\partial r_{\imath}}-\frac{\partial V}{\partial r_{\imath}}\frac{\partial W}{\partial p_{\imath}}=-\frac{h^{2}}{96\pi^{2}}\frac{\partial^{3}V}{\partial r_{\imath}^{3}}\frac{\partial^{3}W}{\partial p_{\imath}^{3}}+\mathcal{O}\Bigl(\frac{h^{4}}{(2\pi)^{4}}\Bigr).
 $$
 
-Three readings, in increasing order of interpretation: it is a third momentum derivative, so it is a *spreading* term — it redistributes density among momenta without creating or destroying any; it is weighted by $V'''$, so it vanishes wherever the potential is locally quadratic; it is the phase-space form of the quantum force — the Bohm force $-\vec\nabla_\Phi Q_{\mathrm{qnt}}$ ($Q_{\mathrm{qnt}}$ the quantum potential) and this term are the same $\frac{h^{2}}{4\pi^{2}}$ seen on the shell and off it, stated as an interpretation, the mapping being a computation this article does not carry out.
+Three readings, in increasing order of interpretation: it is a third momentum derivative, so it is a *spreading* term — it redistributes density among momenta without creating or destroying any; it is weighted by $V'''$, so it vanishes wherever the potential is locally quadratic; it is the phase-space form of the quantum force — the Bohm force $-\vec\nabla_\Phi Q_{\mathrm{qnt}}$ ($Q_{\mathrm{qnt}}$ the quantum potential) and this term are the same $\frac{1}{4\pi^{2}}$ seen on the shell and off it, stated as an interpretation, the mapping being a computation this article does not carry out.
 
 Because it is a total momentum derivative, its moments vanish identically on a distribution falling off at large momentum:
 
@@ -84,9 +84,9 @@ $$
 
 whose variances are $\sigma^{2}=\frac{h}{4\pi m\omega}$, $\sigma_{p}^{2}=m\omega\frac{h}{4\pi}$, and whose drift terms cancel identically because the two coefficients are $-\frac{4\pi p_{\imath}\omega r_{\imath}}{h}$ and $+\frac{4\pi p_{\imath}\omega r_{\imath}}{h}$ — in the units of the check, $\sigma^{2}=\sigma_{p}^{2}=1/2$, $1/(m\sigma^{2})=2$ and $m\omega^{2}/\sigma_{p}^{2}=2$. A factor of two anywhere in the drift display would leave $2$ against $1$ or $2$ against $4$, and the residual would be a non-zero multiple of $W_0$.
 
-### 5. The two $\frac{h^{2}}{4\pi^{2}}$'s are one fact
+### 5. The two $\frac{1}{4\pi^{2}}$'s are one fact
 
-This is the article's central observation. The Wigner element is defined off the mass shell, and the states populate a shell whose width is the quantum potential; the polar form modifies it to $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$ with $Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}$ ($\nu_m$ the mass frequency, $\Box_\Phi$ the spatial Laplacian), so the shell's width is itself of order $\frac{h^{2}}{4\pi^{2}}$. The kinetic correction and the shell broadening are therefore two readings of one fact: the state is not a point in phase space — the on-shell reading says the energy at momentum $\vec p$ differs from the classical value by $Q_{\mathrm{qnt}}$, the off-shell reading says the density is not supported on the classical shell. The equation-of-state article uses the first for the pressure and this one the second for transport; the two must agree, and they do: in equilibrium the distribution depends on momentum only through $E$, and the correction's odd moments integrate to zero over a symmetric distribution — so the equilibrium heat flow is zero, as it must be, and no spurious equilibrium current appears.
+This is the article's central observation. The Wigner element is defined off the mass shell, and the states populate a shell whose width is the quantum potential; the polar form modifies it to $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$ with $Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}$ ($\nu_m$ the mass frequency, $\Box_\Phi$ the spatial Laplacian), so the shell's width is itself of order $\frac{1}{4\pi^{2}}$. The kinetic correction and the shell broadening are therefore two readings of one fact: the state is not a point in phase space — the on-shell reading says the energy at momentum $\vec p$ differs from the classical value by $Q_{\mathrm{qnt}}$, the off-shell reading says the density is not supported on the classical shell. The equation-of-state article uses the first for the pressure and this one the second for transport; the two must agree, and they do: in equilibrium the distribution depends on momentum only through $E$, and the correction's odd moments integrate to zero over a symmetric distribution — so the equilibrium heat flow is zero, as it must be, and no spurious equilibrium current appears.
 
 ### 6. Relativistic bookkeeping, and what the correction is not
 
@@ -112,18 +112,18 @@ Three things the term is not. Not a collision term: a collision term is an integ
 
 ## Five-Sentence Summary
 
-1. The Wigner element obeys the exact Moyal-bracket equation, and for a Hamiltonian at most quadratic in momentum its third-order term is exactly $V'''\partial_p^{3}W$, so at order $\frac{h^{2}}{4\pi^{2}}$ the expansion is exact.
+1. The Wigner element obeys the exact Moyal-bracket equation, and for a Hamiltonian at most quadratic in momentum its third-order term is exactly $V'''\partial_p^{3}W$, so at order $\frac{1}{4\pi^{2}}$ the expansion is exact.
 2. At order zero the equation is the classical drift along the flow, incompressible because the drift field is divergenceless, with the temporal derivative carrying the factor $c$ that the length coordinate $r'_t$ requires.
 3. The correction $-\frac{h^{2}}{96\pi^{2}}V'''\partial_p^{3}W$ is a total momentum derivative, so the zeroth, first and second moments are untouched, the continuity equation is exact, and its third moment $-6\rho_{\mathrm{num}}$ places the quantum correction in the heat flow.
 4. It vanishes for a quadratic potential, so the classical equation is exactly the quantum one there, checked on the oscillator ground state where the drift coefficients cancel to give $2$ against $2$.
-5. The $\frac{h^{2}}{4\pi^{2}}$ of the kinetic correction and that of the shell broadening by $Q_{\mathrm{qnt}}$ are one fact — the state is not a point in phase space — and because the term is not a collision term the collisionless entropy is conserved rather than produced.
+5. The $\frac{1}{4\pi^{2}}$ of the kinetic correction and that of the shell broadening by $Q_{\mathrm{qnt}}$ are one fact — the state is not a point in phase space — and because the term is not a collision term the collisionless entropy is conserved rather than produced.
 
 ## One-Sentence Version
 
-The Wigner element's exact Moyal equation expands into a classical incompressible drift plus one order-$\frac{h^{2}}{4\pi^{2}}$ term that is a total momentum derivative, so it leaves the density, velocity and pressure untouched while entering the third moment, vanishes for a quadratic potential, and is the same $\frac{h^{2}}{4\pi^{2}}$ that broadens the mass shell.
+The Wigner element's exact Moyal equation expands into a classical incompressible drift plus one order-$\frac{1}{4\pi^{2}}$ term that is a total momentum derivative, so it leaves the density, velocity and pressure untouched while entering the third moment, vanishes for a quadratic potential, and is the same $\frac{1}{4\pi^{2}}$ that broadens the mass shell.
 
 ## What This Simplification Omits
 
 - The introduction's division of labour with the Schwinger–Keldysh article, the full parametric derivation of the surviving monomials, the shell-expansion algebra beyond its leading terms, the Kadanoff–Baym comparison table, and the summary, notation table and further reading.
 
-Kept: the exact equation with its counting; the third- and fifth-order identities with the termination statement; the drift with incompressibility, characteristics, vorticity remark and the $c$ rule; the correction with its three readings, the moment table, the continuity exactness, the third-moment value and the oscillator check with its numbers; the identity of the two $\frac{h^{2}}{4\pi^{2}}$'s with the equilibrium consistency; the relativistic contraction with the $i$-cancellation and the shell constraint; the temperature statement; all three "not" qualifications; and every "not claimed" item.
+Kept: the exact equation with its counting; the third- and fifth-order identities with the termination statement; the drift with incompressibility, characteristics, vorticity remark and the $c$ rule; the correction with its three readings, the moment table, the continuity exactness, the third-moment value and the oscillator check with its numbers; the identity of the two $\frac{1}{4\pi^{2}}$'s with the equilibrium consistency; the relativistic contraction with the $i$-cancellation and the shell constraint; the temperature statement; all three "not" qualifications; and every "not claimed" item.

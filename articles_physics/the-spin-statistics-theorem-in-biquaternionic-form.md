@@ -132,9 +132,9 @@ $$
 +b_{\mathrm{fop},r}^{\dagger}(\vec p)\,\tilde{Ξ}_{-}^{(r)}(\vec p)\,\exp(+i\theta_{\mathrm{pwp}})\Big],
 $$
 
-where $A_{\vec p}^{2}=\frac{h c}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{\vec p}^{2}=\frac{1}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
-Here $\theta_{\mathrm{pwp}}:=\frac{2\pi p\cdot x}{h}=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
+Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
 where $\tilde{Ξ}_{\pm}^{(r)}(\vec p)$ are the parent's positive- and negative-frequency amplitudes, elements of $\mathbb{B}$, and $\tilde{Ξ}_{\mathrm{fop}}^{\dagger}$ is the Hermitian conjugate.
 
@@ -151,7 +151,7 @@ $$
 \mathcal{D}:\ \tilde X\longmapsto-\frac{\partial\tilde X}{\partial r'_t}\vec e_x-\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial\tilde X}{\partial R_{\imath}}\vec e_y .
 $$
 
-Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 The time term carries $e_t$ on the left, and $e_t$ is the unit, so that term is a single right multiplication by $\vec e_x$; each spatial term carries $\vec e_{\imath}$ on the left and $\vec e_y$ on the right, so the spatial part is genuinely two-sided and is the multiplication by no single element. Both elements stand in position in the display, and the operator is never written as a product of two one-sided symbols: a single glyph for the pair of one-sided factors would hide exactly the information the computation below uses. On a plane wave the same operator has the symbol
 
@@ -161,7 +161,7 @@ $$
 \mathcal{D}_p^2=p_0^2-|\vec p|^2=m^{2}\,c^{2},
 $$
 
-because $\exp(-i(p\cdot x)\frac{2\pi}{h})$ gives $-4\pi^{2} iE_{\vec p}$ to the time derivative and $+\frac{2\pi ip_{\imath}}{h}$ to the spatial ones. The letter belongs to the two-sided contraction and is not a pair glyph. The pair of *Operator and Calculus Conventions*, §*The Two First-Order Equations and Their Symbol*, is the two lines of the opening display, one gradient per part; the coordinate form above is those two lines carried on one element, where each line occupies one of the two slots, and its square is $\Box_\Phi$. The square is scalar: the cross terms cancel because left and right multiplications commute, the time term contributes $-\partial^2/\partial {r'_t}^2$, and the spatial terms contribute $+\Delta_\Phi$ because $\vec e_y^2=-e_t$ and $\vec e_{\imath}\vec e_l+\vec e_l\vec e_{\imath}=-2\delta_{\imath l}e_t$. Verified on the symbol at random momenta, with $N=-p_0^{2}+|\vec p|^{2}$: $\mathcal{D}_p^2+NI$ to $2.7\times10^{-15}$.
+because $\exp(-2\pi i(p\cdot x))$ gives $-4\pi^{2} iE_{\vec p}$ to the time derivative and $+2\pi ip_{\imath}$ to the spatial ones. The letter belongs to the two-sided contraction and is not a pair glyph. The pair of *Operator and Calculus Conventions*, §*The Two First-Order Equations and Their Symbol*, is the two lines of the opening display, one gradient per part; the coordinate form above is those two lines carried on one element, where each line occupies one of the two slots, and its square is $\Box_\Phi$. The square is scalar: the cross terms cancel because left and right multiplications commute, the time term contributes $-\partial^2/\partial {r'_t}^2$, and the spatial terms contribute $+\Delta_\Phi$ because $\vec e_y^2=-e_t$ and $\vec e_{\imath}\vec e_l+\vec e_l\vec e_{\imath}=-2\delta_{\imath l}e_t$. Verified on the symbol at random momenta, with $N=-p_0^{2}+|\vec p|^{2}$: $\mathcal{D}_p^2+NI$ to $2.7\times10^{-15}$.
 
 The parents' spin sums are the two completeness identities
 
@@ -211,7 +211,7 @@ $$
 \frac{1}{2E_{\vec p}}\Big[2m\cos\theta_{\mathrm{pwp}}\,\big(\tilde{Ξ}\,i\vec e_x\big)+2\sin\theta_{\mathrm{pwp}}\sum_{\imath\in\{x,y,z\}} p_{\imath}\,\vec e_{\imath}\big(\tilde{Ξ}\,i\vec e_x\big)\vec e_y\Big].
 $$
 
-Integrating with $\int\frac{d^3p}{h^{3}}\,\frac{\cos\theta_{\mathrm{pwp}}}{E_{\vec p}}=F(\vec r_{12})$ and $\int\frac{d^3p}{h^{3}}\,\frac{p_{\imath}\sin\theta_{\mathrm{pwp}}}{E_{\vec p}}=-\nabla_{\imath} F$, and using $(\tilde{Ξ}\,i\vec e_x)\vec e_y=i\tilde{Ξ}\vec e_z$, leaves
+Integrating with $\int d^3p\,\frac{\cos\theta_{\mathrm{pwp}}}{E_{\vec p}}=F(\vec r_{12})$ and $\int d^3p\,\frac{p_{\imath}\sin\theta_{\mathrm{pwp}}}{E_{\vec p}}=-\nabla_{\imath} F$, and using $(\tilde{Ξ}\,i\vec e_x)\vec e_y=i\tilde{Ξ}\vec e_z$, leaves
 
 $$
 [\tilde{Ξ}_{\mathrm{fop}}(X,r'_t),\tilde{Ξ}_{\mathrm{fop}}^{\dagger}(Y,r'_t)]\,\tilde{Ξ}
@@ -250,7 +250,7 @@ $$
 
 which is non-negative on the Fock space up to the c-number $E_0$ that normal ordering removes. With the **Bose choice**, $b_{\mathrm{fop}}b_{\mathrm{fop}}^{\dagger}=1+b_{\mathrm{fop}}^{\dagger}b_{\mathrm{fop}}$, and the antiparticle contribution enters with the opposite sign, $a_{\mathrm{fop}}^{\dagger}a_{\mathrm{fop}}-b_{\mathrm{fop}}^{\dagger}b_{\mathrm{fop}}$: the energy is unbounded below as antiparticle number grows, and the vacuum is unstable. The same sign appears in the norm: the anticommutator gives the positive-definite fermionic Fock space, the commutator gives an indefinite metric. This is the parent quantization article's argument, and it is stated here because it is half of the theorem's force.
 
-The finite algebra shows the same identity in miniature. The single fermionic mode satisfies $\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=e_t-\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}$, so the normal-ordered Hamiltonian of one mode is $hf_{\mathrm{frq}}\,\vec\Pi_{\mathrm{nil},y}\,\vec\Pi_{\mathrm{nil},x}\ge  0$ on the algebra, with spectrum $\{0,hf_{\mathrm{frq}}\}$ because $\tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-}$. Its would-be bosonic partner would need $\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=e_t+\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}$, i.e. $[\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}]=e_t$, which the trace identity excludes. The positivity of the energy and the fermionic bracket are the same statement about the sign in $\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=e_t\mp\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}$.
+The finite algebra shows the same identity in miniature. The single fermionic mode satisfies $\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=e_t-\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}$, so the normal-ordered Hamiltonian of one mode is $f_{\mathrm{frq}}\,\vec\Pi_{\mathrm{nil},y}\,\vec\Pi_{\mathrm{nil},x}\ge  0$ on the algebra, with spectrum $\{0,f_{\mathrm{frq}}\}$ because $\tilde\Pi_{\mathrm{id},-}^2=\tilde\Pi_{\mathrm{id},-}$. Its would-be bosonic partner would need $\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=e_t+\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}$, i.e. $[\vec\Pi_{\mathrm{nil},x},\vec\Pi_{\mathrm{nil},y}]=e_t$, which the trace identity excludes. The positivity of the energy and the fermionic bracket are the same statement about the sign in $\vec\Pi_{\mathrm{nil},x}\vec\Pi_{\mathrm{nil},y}=e_t\mp\vec\Pi_{\mathrm{nil},y}\vec\Pi_{\mathrm{nil},x}$.
 
 ## The Four Quantizations
 

@@ -227,7 +227,7 @@ $$
 
 and that is the whole of the dispersion theory of the free field. Nothing is expanded, nothing is truncated, and no limit is taken: the hyperbola is the level set, exactly, at every value of the wave number.
 
-Putting $E$, $\vec p$ and $m$ back gives the mass shell, and the only work is clearing $\frac{h^{2}}{4\pi^{2}}$ and $c^{2}$. With $\nu_t^{\prime}=\frac{E}{h\,c}$ and $\vec\nu_{\Phi}=\frac{\vec p}{h}$ the display becomes
+Putting $E$, $\vec p$ and $m$ back gives the mass shell, and the only work is clearing $\frac{1}{4\pi^{2}}$ and $c^{2}$. With $\nu_t^{\prime}=\frac{E}{h\,c}$ and $\vec\nu_{\Phi}=\frac{\vec p}{h}$ the display becomes
 
 $$
 \frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}

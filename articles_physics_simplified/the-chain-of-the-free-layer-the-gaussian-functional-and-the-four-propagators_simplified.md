@@ -11,7 +11,7 @@ the Gaussian moments. There is no vertex, so the chain stops at the propagator.
 ### 1. The Gaussian
 
 $$
-Z[J]=Z[0]\exp\left(-\frac{i}{2\hbar}\int J\Delta J\right),
+Z[J]=Z[0]\exp\left(-i\pi\int J\Delta J\right),
 \qquad
 \Delta=K^{-1}.
 $$

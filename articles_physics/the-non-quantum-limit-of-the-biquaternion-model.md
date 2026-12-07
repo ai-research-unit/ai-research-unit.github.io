@@ -94,7 +94,7 @@ Three terms, and the criterion sizes them. In the momentum, the real part is the
 |---|---|---|
 | $\vec\nabla_\Phi S_{\tilde\Xi}$ | $1$ | the limit, and every order above it |
 | $\frac{h}{2\pi}\,\vec\nabla_\Phi\ln A$ | $\epsilon$ | the first correction to the momentum |
-| $\frac{h^{2}}{4\pi^{2}}\,\Delta_\Phi A/A$ | $\epsilon^{2}$ | the exact rewriting; the limit drops it |
+| $\frac{1}{4\pi^{2}}\,\Delta_\Phi A/A$ | $\epsilon^{2}$ | the exact rewriting; the limit drops it |
 
 Order zero is the eikonal and order two is the return of the quantum. The limit keeps the first row and drops the third. The exact rewriting keeps all three, and that pair is Madelung's. The first order between them corrects the momentum and not the equation.
 

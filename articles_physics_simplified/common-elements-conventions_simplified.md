@@ -15,7 +15,7 @@ The one element is $\tilde\Upsilon_\Phi=\tilde P_\Phi/h=i\nu'_te_t+\vec\nu_\Phi$
 
 | Wave number | Formula | Inverse length | What it belongs to |
 |---|---|---|---|
-| $\nu_m=\frac{mc}{h}$ | the norm, $-\langle\tilde\Upsilon_\Phi\rangle_{\natural}=\nu_m^{2}$ | $\lambda_m=h/(mc)$, the Compton wavelength: $2.426\,310\times10^{-12}\ \mathrm{m}$ for the electron | the particle alone; species enter on the mass, $\nu_{m_e}$, $\nu_{m_p}$ |
+| $\nu_m=mc$ | the norm, $-\langle\tilde\Upsilon_\Phi\rangle_{\natural}=\nu_m^{2}$ | $\lambda_m=h/(mc)$, the Compton wavelength: $2.426\,310\times10^{-12}\ \mathrm{m}$ for the electron | the particle alone; species enter on the mass, $\nu_{m_e}$, $\nu_{m_p}$ |
 | $\nu_\Phi=\lvert\vec\nu_\Phi\rvert=\frac{p_\Phi}{h}$ | the vector part | $\lambda_\Phi=1/\nu_\Phi$, the de Broglie wavelength | the state, not the mass; infinite at rest |
 | $\nu'_t=\frac{E}{hc}$ | the temporal coefficient | $\lambda_t=hc/E$ | the shortest of the three, equal to $\lambda_m$ at rest and to $\lambda_\Phi$ at $m=0$ |
 

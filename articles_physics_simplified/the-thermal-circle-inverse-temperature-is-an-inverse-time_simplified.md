@@ -48,7 +48,7 @@ $$
 a number fixed by the gap and by nothing else, the same at every $\beta$. The circle whose circumference is the inverse temperature is a different one: the circle on which the imaginary time of the thermal *state* is closed, of circumference $\beta\frac{1}{2\pi}$, the width of the KMS strip. The two coincide at exactly one temperature,
 
 $$
-\beta\frac{1}{2\pi}=\frac{2\pi}{\omega}\quad\Longleftrightarrow\quad k_BT=\frac{hf_{\mathrm{frq}}}{2\pi},
+\beta\frac{1}{2\pi}=\frac{2\pi}{\omega}\quad\Longleftrightarrow\quad k_BT=\frac{f_{\mathrm{frq}}}{2\pi},
 $$
 
 a property of a particular two-level system, not the definition of $\beta$: a sentence that reads the inverse temperature off $2\pi/\omega$ has read the gap and called it a temperature.
@@ -67,7 +67,7 @@ Where the circle is absent: for a boost the generator is a pure vector and the e
 
 ### 4. Inverse temperature is an inverse time, structurally
 
-$\beta$ has units of inverse energy, so $\beta\frac{1}{2\pi}$ is a time; the claim is that this is not a unit coincidence but the length of the orbit computed above — temperature is a frequency, $k_BT=hf_{\mathrm{frq}}$, and the thermal circle is the orbit whose period is that frequency's inverse.
+$\beta$ has units of inverse energy, so $\beta\frac{1}{2\pi}$ is a time; the claim is that this is not a unit coincidence but the length of the orbit computed above — temperature is a frequency, $k_BT=f_{\mathrm{frq}}$, and the thermal circle is the orbit whose period is that frequency's inverse.
 
 The two limits are the two ends of the ball:
 
@@ -83,13 +83,13 @@ The bound, and why there is one: $\lvert\vec s_{\Psi}\rvert=\tanh\frac{\beta\ome
 - It does not derive a temperature: the Gibbs form is taken as given, and why a subsystem is thermal, and with what $\beta$, is a question about an environment not answered here.
 - It does not add a dynamics: it gives one parameter and one geometry — temperature as the length of a closed orbit, the state as the point of the diameter at that radius, the limits as the two exceptional loci — with no reservoir, coarse-graining or ensemble.
 - It does not put the circle in the material sector: the material flow is non-compact. The two sectors share the algebra and the continuation, not the periodicity.
-- It does not identify the free period with the inverse temperature: the two circles agree only at $k_BT=hf_{\mathrm{frq}}/2\pi$.
+- It does not identify the free period with the inverse temperature: the two circles agree only at $k_BT=f_{\mathrm{frq}}/2\pi$.
 
 ## Five-Sentence Summary
 
 1. The thermal state is the congruence of the centre by $e^{-\beta\tilde H/2}$, so the Gibbs path is the radial segment from the maximally mixed state to the boundary, an orbit of a semigroup rather than of the group.
 2. Continuing $\beta\mapsto i\tau$ makes the Boltzmann factor the value $U(-i\beta)$ of the compact flow, so $\beta$ is a translation length along imaginary time.
-3. The thermal circle's circumference is $\beta\frac{1}{2\pi}$, closed by the KMS periodicity of the correlation function, while the flow's own period $2\pi/\omega$ is fixed by the gap, and the two agree only at $k_BT=hf_{\mathrm{frq}}/2\pi$.
+3. The thermal circle's circumference is $\beta\frac{1}{2\pi}$, closed by the KMS periodicity of the correlation function, while the flow's own period $2\pi/\omega$ is fixed by the gap, and the two agree only at $k_BT=f_{\mathrm{frq}}/2\pi$.
 4. Temperature is an inverse time structurally, not only dimensionally, with $\beta\to0$ the centre and $\beta\to\infty$ the pure boundary point.
 5. The circle exists on the informational slice because its generator is Hermitian; the material flow is a boost, and a boost does not come back.
 

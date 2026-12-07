@@ -245,7 +245,7 @@ $$
 P_2(x)=\tfrac12\left(3x^2-1\right),
 $$
 
-which was verified numerically at $\theta=0,\pi/4,\pi/3,\pi/2$ (in units of $\frac{h}{2\pi}$, where the factor $\frac{h^{2}}{4\pi^{2}}$ multiplies the expectation). This is the algebraic origin of the quadrupole deformation of a spin-$1$ system: the operator that measures it is the $\mu=0$ member of the rank-$2$ multiplet built from the spin itself, and its angular dependence is the Legendre polynomial of degree two. The same object reappears as the order parameter of a spin-$1$ condensate.
+which was verified numerically at $\theta=0,\pi/4,\pi/3,\pi/2$ (in units of $\frac{h}{2\pi}$, where the factor $\frac{1}{4\pi^{2}}$ multiplies the expectation). This is the algebraic origin of the quadrupole deformation of a spin-$1$ system: the operator that measures it is the $\mu=0$ member of the rank-$2$ multiplet built from the spin itself, and its angular dependence is the Legendre polynomial of degree two. The same object reappears as the order parameter of a spin-$1$ condensate.
 
 The general lesson is the one the counting predicts: the product of two rank-$1$ operators decomposes into ranks $2$, $1$ and $0$ according to $1\otimes1=2\oplus1\oplus0$, so the antisymmetric combination gives a rank-$1$ operator and the trace gives a rank-$0$ operator. Higher ranks require longer products; each factor of the product costs one more factor of the algebra, since a single factor carries only ranks $0$ and $1$.
 

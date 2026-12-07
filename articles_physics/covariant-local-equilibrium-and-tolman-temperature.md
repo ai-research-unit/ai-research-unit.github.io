@@ -303,7 +303,7 @@ The verdict on the gate is that a local temperature is available, and that the p
 | $c=1/\sqrt{\epsilon\mu}$ | Local speed of light, the medium's scale |
 | $n$ | Refractive index of the medium |
 | $k_B$ | Boltzmann's constant |
-| $\nu_m=\frac{mc}{h}$ | Mass wave number |
+| $\nu_m=mc$ | Mass wave number |
 | $\frac{h}{2\pi},\ m$ | Action quantum and mass |
 | $\langle\tilde Q\rangle_{\natural}$ | Quaternionic norm |
 | $\mathrm{Sc}$ | Scalar part |

@@ -77,7 +77,7 @@ The spin is a rotor, not an independent field. $\tilde S_{\Psi}=\rho\tfrac{h}{4\
 
 The spin's conservation is the rotor's equation. $\partial_{\imath}\tilde u_{\mathrm r}=\tfrac12\vec\Omega_{\imath}\tilde u_{\mathrm r}$ with $\vec\Omega_{\imath}$ real, and the spin current's divergence is the antisymmetric part of $\vec\Omega_{\imath}$ contracted with the spin. No separate spin equation is added to the framework.
 
-The quantum potential is the mass shell's correction and not a pressure. $Q_{\mathrm{qnt}}=-(\frac{h^{2}}{4\pi^{2}}/2m)\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$, entering as $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$. The article that writes it with the other sign is wrong, and the sign is fixed by the non-relativistic reduction.
+The quantum potential is the mass shell's correction and not a pressure. $Q_{\mathrm{qnt}}=-(\frac{1}{4\pi^{2}}/2m)\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$, entering as $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$. The article that writes it with the other sign is wrong, and the sign is fixed by the non-relativistic reduction.
 
 The entropy inequality is one divergence and one declaration. $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}})\ge0$ with $\tilde J_{\Phi,\mathrm{ent}}$ Hermitian. The inequality is a statement about a real number because the current's four coefficients are real, and the corpus declares that once.
 
@@ -85,7 +85,7 @@ The entropy inequality is one divergence and one declaration. $\mathrm{Sc}((\til
 
 The pure state has no entropy. The condensate's current vanishes, the second law is saturated, and the $T\to0$ limit of the two-fluid model is the polar-form article's single fluid. Entropy is friction between components: mutual friction in the two-fluid model, shear and bulk dissipation in the causal model, spin diffusion in the spin model. In every case the dissipative term is a square.
 
-The temperature is a length and not a frequency. $\beta=mc/(2\pi\nu_mk_BT)$ with $c\beta=mc^{2}/(2\pi\nu_mk_BT)$; the corpus never writes the inverse temperature as the reciprocal of a frequency, and the identity with that reciprocal is the special case $\nu_m=\frac{mc}{h}$ — which is the statement that the field is on its shell, not a definition of $\beta$.
+The temperature is a length and not a frequency. $\beta=mc/(2\pi\nu_mk_BT)$ with $c\beta=mc^{2}/(2\pi\nu_mk_BT)$; the corpus never writes the inverse temperature as the reciprocal of a frequency, and the identity with that reciprocal is the special case $\nu_m=mc$ — which is the statement that the field is on its shell, not a definition of $\beta$.
 
 The flow is an element with a low index. $\tilde V_\Phi=\tilde P_\Phi/m$, components $v_{\Phi,\imath}$ only where a component is unavoidable. The metric is $\delta_{\imath\jmath}$ and the index labels a direction and not a tensor slot, which is why no display in the category raises one.
 
@@ -238,7 +238,7 @@ Ten questions are open, and the ledger names them so that the next article need 
 | $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$ | Entropy current, Hermitian |
 | $s_{\mathrm{ent}}$ | Entropy density |
 | $\beta=mc/(2\pi\nu_mk_BT)$ | Inverse temperature as a length |
-| $\nu_m=\frac{mc}{h}$ | The field's wave number |
+| $\nu_m=mc$ | The field's wave number |
 | $T$ | Temperature |
 | $\tilde W_\Xi$ | Wigner element |
 | $Z$ | Partition function |

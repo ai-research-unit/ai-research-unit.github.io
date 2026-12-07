@@ -43,11 +43,11 @@ What a $k$ may stand for, and nothing else. Three wave numbers occur in this art
 
 ## Order Zero: the Mass Shell
 
-Substitute and separate. Multiplying $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde\Xi=0$ by $-\frac{h^{2}}{4\pi^{2}}$ and dividing by $\tilde\Xi$ gives, exactly,
+Substitute and separate. Multiplying $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde\Xi=0$ by $-\frac{1}{4\pi^{2}}$ and dividing by $\tilde\Xi$ gives, exactly,
 
 $$
 -\left[\frac{(\partial_{t}S_{\tilde\Xi})^{2}}{c^{2}}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}-m^{2}c^{2}\right]
-+\frac{h^{2}}{4\pi^{2}}\left[\frac{1}{c^{2}}\frac{\partial_{t}^{2}A}{A}-\frac{\vec\nabla_\Phi^{2}A}{A}\right]
++\frac{1}{4\pi^{2}}\left[\frac{1}{c^{2}}\frac{\partial_{t}^{2}A}{A}-\frac{\vec\nabla_\Phi^{2}A}{A}\right]
 +\frac{i h}{2\pi A^{2}}\left[\frac{1}{c^{2}}\partial_{t}\!\left(A^{2}\partial_{t}S_{\tilde\Xi}\right)-\vec\nabla_\Phi\cdot\left(A^{2}\vec\nabla_\Phi S_{\tilde\Xi}\right)\right]=0 .
 $$
 

@@ -151,7 +151,7 @@ This is the strongest statement the position makes, and it is not a statement ab
 Hydrogen realises the ceiling exactly. For the Dirac ground state the decay constant of the upper component is $\kappa=\nu_m\mathfrak Z\alpha$, and the corpus's exact spectrum gives $E=mc^{2}\sqrt{1-(\mathfrak Z\alpha)^{2}}$; the two satisfy
 
 $$
-E^{2}+\frac{h^{2}}{4\pi^{2}}c^{2}\kappa^{2}=m^{2}c^{4}
+E^{2}+\frac{1}{4\pi^{2}}c^{2}\kappa^{2}=m^{2}c^{4}
 $$
 
 identically, which is the circle with the factors restored. The ceiling $\kappa=\nu_m$ is then $\mathfrak Z\alpha=1$, and that is exactly the endpoint at which the corpus's hydrogen formula returns $E=0$ and loses its branch. The dive that article describes and the ceiling this one describes are one statement, and the circle is what makes them one.
@@ -198,7 +198,7 @@ The choice between the two members of a pair is the boundary condition, and it i
 
 ### One determinant, both positions
 
-A single well realises both positions, and the same analytic function holds them. For a square well of depth $V_0$ and width $a$, with $\digamma_{\mathrm{wll}}=\frac{2\pi a\sqrt{2mV_0}}{h}$ and $q^{2}=(2\pi\nu_{\Phi})^{2}+2mV_0/\frac{h^{2}}{4\pi^{2}}$, the outgoing condition is
+A single well realises both positions, and the same analytic function holds them. For a square well of depth $V_0$ and width $a$, with $\digamma_{\mathrm{wll}}=\frac{2\pi a\sqrt{2mV_0}}{h}$ and $q^{2}=(2\pi\nu_{\Phi})^{2}+2mV_0/\frac{1}{4\pi^{2}}$, the outgoing condition is
 
 $$
 D(2\pi\nu_{\Phi})=\cos(qa)-\frac{i}{2}\bigl(\frac{q}{2\pi\nu_{\Phi}}+\frac{2\pi\nu_{\Phi}}{q}\bigr)\sin(qa)=0 ,
@@ -240,7 +240,7 @@ $$
 \Im \nu_{\mathrm{s}}=\frac{\Re \nu_{\Phi}\,\Im \nu_{\Phi}}{\nu_m}=-\frac{\Re\nu_{\Phi}\,\alpha}{2\pi\nu_m},
 $$
 
-so $\Gamma=2\frac{h}{2\pi} c\,\Re\nu_{\Phi}\,\alpha/\nu_m=2\frac{h}{2\pi} v\alpha$ with $v=h\,\Re\nu_{\Phi}/m$. The width is twice the momentum times the attenuation, which is the statement that a wave attenuated by $e^{-\alpha x}$ loses its probability over a length $1/(2\alpha)$, and the two forms are the same because $\nu_{\mathrm{s}}=\nu_{\Phi}^{2}/(2\nu_m)$ is a polynomial in $\nu_{\Phi}$. Verified on the table's first resonance: $\Gamma=2(7.21923)(2.29987)$ in units of $\frac{h^{2}}{4\pi^{2}}/(ma^{2})$ and $\lvert\Im(2\pi\nu_{\Phi}a)^{2}\rvert$ agree to a relative difference of exactly zero, as they must, since $\Im\bigl((2\pi\nu_{\Phi})^{2}\bigr)=8\pi^{2}\Re\nu_{\Phi}\,\Im\nu_{\Phi}$ identically, and dividing by $\digamma_{\mathrm{wll}}^{2}=100$ gives the table's $\Gamma/V_0=0.6641$, which is twice its $\lvert\Im E\rvert/V_0=0.3321$.
+so $\Gamma=2\frac{h}{2\pi} c\,\Re\nu_{\Phi}\,\alpha/\nu_m=2\frac{h}{2\pi} v\alpha$ with $v=h\,\Re\nu_{\Phi}/m$. The width is twice the momentum times the attenuation, which is the statement that a wave attenuated by $e^{-\alpha x}$ loses its probability over a length $1/(2\alpha)$, and the two forms are the same because $\nu_{\mathrm{s}}=\nu_{\Phi}^{2}/(2\nu_m)$ is a polynomial in $\nu_{\Phi}$. Verified on the table's first resonance: $\Gamma=2(7.21923)(2.29987)$ in units of $\frac{1}{4\pi^{2}}/(ma^{2})$ and $\lvert\Im(2\pi\nu_{\Phi}a)^{2}\rvert$ agree to a relative difference of exactly zero, as they must, since $\Im\bigl((2\pi\nu_{\Phi})^{2}\bigr)=8\pi^{2}\Re\nu_{\Phi}\,\Im\nu_{\Phi}$ identically, and dividing by $\digamma_{\mathrm{wll}}^{2}=100$ gives the table's $\Gamma/V_0=0.6641$, which is twice its $\lvert\Im E\rvert/V_0=0.3321$.
 
 In the relativistic variable the second form holds to first order, and the order is measured. With $\nu_t^{\prime}=\sqrt{\nu_{\Phi}^{2}+\nu_m^{2}}$ the chain rule gives $\Im \nu_t^{\prime}\approx(\Re \nu_{\Phi}/\nu_t^{\prime\,0})\Im \nu_{\Phi}$, hence $\Gamma\approx2\frac{h}{2\pi} v_g\alpha$ with $v_g=c\Re \nu_{\Phi}/\nu_t^{\prime\,0}$. At $\nu_{\Phi}=\nu_m$ and $\alpha=10^{-2}$ the exact imaginary part is $-7.071156\times10^{-3}$ against the first-order $-7.071068\times10^{-3}$, a relative difference of $1.25\times10^{-5}$; at $\alpha=10^{-3}$ the same quotient is $1.25\times10^{-7}$ and at $10^{-4}$ it is $1.25\times10^{-9}$. The error falls as $\alpha^{2}$, which is what a second-order term should do, and the exact form is the one without a small parameter.
 

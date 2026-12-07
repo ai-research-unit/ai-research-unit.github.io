@@ -41,7 +41,7 @@ $$
 V=h_t\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,(\vec h_\Psi\cdot\vec u_{\mathrm b}),
 $$
 
-with $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ the Hamiltonian. The quantum potential is $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$.
+with $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ the Hamiltonian. The quantum potential is $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$.
 
 The two settings, and the one this article uses. In the **constant setting** $\tilde H_\Psi$ is a fixed element, the equation is an ordinary differential equation in $t'$, and the polar companion's closed forms hold letter for letter. In the **operator setting** $\tilde H_\Psi$ is a differential operator and the action carries the spatial gradients. Fluid equations are partial differential equations in space and time, so they require the operator setting, and §*The Action in the Word* states the functional in it. The constant setting is used where a closed form is quoted, and it is named every time.
 
@@ -59,7 +59,7 @@ $$
 S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i h}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)-\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}(\partial_{\imath}\tilde\Xi)^{*}(\partial_{\imath}\tilde\Xi)\Bigr],
 $$
 
-with $\nu_m=\frac{mc}{h}$.
+with $\nu_m=mc$.
 
 The bracket. Because the word is invertible, every derivative of the field is the field times a logarithmic derivative,
 
@@ -99,7 +99,7 @@ $$
 \mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{hc}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2},
 $$
 
-the terms are the phase's rate, the flow's kinetic energy, the external potential, and the density's gradient energy. **The coefficient of the last is fixed by the mass and by nothing else** — $\frac{h^{2}}{4\pi^{2}}/8m$ per unit of $(\vec\nabla_\Phi\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$ — so the gradient term has no free coupling to adjust, which is why it is a property of the chart and not a term one might switch off. **Two absences matter as much as the four presences**: there is no term in $\dot\varrho$, so the density carries no kinetic energy of its own, and none in $\vec\nabla_\Phi\theta$ outside the square, so the flow's energy is fixed by the phase's gradient and not by a separate current.
+the terms are the phase's rate, the flow's kinetic energy, the external potential, and the density's gradient energy. **The coefficient of the last is fixed by the mass and by nothing else** — $\frac{1}{4\pi^{2}}/8m$ per unit of $(\vec\nabla_\Phi\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$ — so the gradient term has no free coupling to adjust, which is why it is a property of the chart and not a term one might switch off. **Two absences matter as much as the four presences**: there is no term in $\dot\varrho$, so the density carries no kinetic energy of its own, and none in $\vec\nabla_\Phi\theta$ outside the square, so the flow's energy is fixed by the phase's gradient and not by a separate current.
 
 **The quantum potential is the functional derivative of the gradient energy.** Write that term as the functional it is, using $\sum_\imath(\partial_\imath\varrho)^{2}=\tfrac14\sum_\imath(\partial_\imath\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$,
 
@@ -109,7 +109,7 @@ $$
 \frac{\delta\mathcal E_{\mathrm{gr}}}{\delta\rho_{\mathrm{num}}}=Q,
 $$
 
-with $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. *Proof.* Varying the displayed form and integrating by parts once turns the two brackets into one, and what survives is $-\frac{hc}{8\pi^{2}\nu_m}\int\delta\rho_{\mathrm{num}}\,\Delta_\Phi\varrho/\varrho=\int\delta\rho_{\mathrm{num}}\,Q$. $\blacksquare$
+with $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. *Proof.* Varying the displayed form and integrating by parts once turns the two brackets into one, and what survives is $-\frac{hc}{8\pi^{2}\nu_m}\int\delta\rho_{\mathrm{num}}\,\Delta_\Phi\varrho/\varrho=\int\delta\rho_{\mathrm{num}}\,Q$. $\blacksquare$
 
 **Three readings follow, and none of them is a restatement.**
 
@@ -163,7 +163,7 @@ Varying $\varrho$ gives the second member of the pair. On the central class the 
 $$
 \partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V+Q=0,
 \qquad
-Q=-\frac{h^{2}}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho},
+Q=-\frac{1}{4\pi^{2}}\frac{\Delta_\Phi\varrho}{2m\varrho},
 $$
 
 which is the quantum Hamilton–Jacobi equation. The derivation is one line and it is worth displaying because it is where the quantum potential comes from: the gradient energy is quadratic in $\vec\nabla_\Phi\varrho$, so its variation produces a divergence, and the divergence divided by $\varrho$ is the quantum potential.
@@ -270,7 +270,7 @@ The polar action of the Schrödinger field, varied in its eight coordinates, giv
 | $\mathcal A_{\imath}$ | $\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$, the four-type bracket |
 | $\vec\Omega$ | rotor's angular velocity, $\partial_{t'}\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{-1}=\frac12\vec\Omega$ |
 | $V$ | polar potential, $h_t\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}(\vec h_\Psi\cdot\vec u_{\mathrm b})$ |
-| $Q$ | quantum potential, $-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ |
+| $Q$ | quantum potential, $-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ |
 | $\nu_m$ | $mc/h$ |
 
 ## Further Reading

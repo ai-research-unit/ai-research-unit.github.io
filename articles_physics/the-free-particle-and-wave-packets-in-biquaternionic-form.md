@@ -69,7 +69,7 @@ $$
 H =\frac{p^{2}}{2\,m}\,e_t = -\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi  e_t\;},
 $$
 
-Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 with $\tilde{Ξ}$ a field on space taking values in the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}$. The Hamiltonian is central. Writing $H = h_t e_t$ with $h_t = -\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi$, the equation reads
 
@@ -124,9 +124,9 @@ $$
 and therefore
 
 $$
-\tilde p^{\,2}\tilde{Ξ}_{\vec\nu_\Phi} =\frac{h^{2}}{4\pi^{2}}\,\vec\nu_\Phi^{2}\,\tilde{Ξ}_{\vec\nu_\Phi}= -\frac{h^{2}}{4\pi^{2}}\,\nu_{\Phi}^{2}\,\tilde{Ξ}_{\vec\nu_\Phi},
+\tilde p^{\,2}\tilde{Ξ}_{\vec\nu_\Phi} =\frac{1}{4\pi^{2}}\,\vec\nu_\Phi^{2}\,\tilde{Ξ}_{\vec\nu_\Phi}= -\frac{1}{4\pi^{2}}\,\nu_{\Phi}^{2}\,\tilde{Ξ}_{\vec\nu_\Phi},
 \qquad
-\tilde p\,\tilde p^{\natural}\,\tilde{Ξ}_{\vec\nu_\Phi} =\frac{h^{2}}{4\pi^{2}}\,\nu_{\Phi}^{2}\,\tilde{Ξ}_{\vec\nu_\Phi}.
+\tilde p\,\tilde p^{\natural}\,\tilde{Ξ}_{\vec\nu_\Phi} =\frac{1}{4\pi^{2}}\,\nu_{\Phi}^{2}\,\tilde{Ξ}_{\vec\nu_\Phi}.
 
 $$
 
@@ -159,7 +159,7 @@ $$
 whose biquaternion norm is
 
 $$
-\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}  = \langle\tilde P_{\Phi},\tilde P_{\Phi}\rangle_{\natural}/\frac{h^{2}}{4\pi^{2}}=\frac{(2\pi)^{2} \tilde{P}_{\Phi}\,\tilde{P}_{\Phi}^{\natural}}{h^{2}}= -\frac{\omega^2}{c^2} + 4\pi^{2}\nu_{\Phi}^2
+\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}  = \langle\tilde P_{\Phi},\tilde P_{\Phi}\rangle_{\natural}/\frac{1}{4\pi^{2}}=\frac{(2\pi)^{2} \tilde{P}_{\Phi}\,\tilde{P}_{\Phi}^{\natural}}{h^{2}}= -\frac{\omega^2}{c^2} + 4\pi^{2}\nu_{\Phi}^2
 = 4\pi^{2}\nu_{\Phi}^2\left(1 - \frac{4\pi^{2}\nu_{\Phi}^2}{4\,4\pi^{2}\nu_m^{2}}\right).
 $$
 

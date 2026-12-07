@@ -19,7 +19,7 @@ The covariant derivative is *linear in the connection* when evaluated at the vac
 
 The division between what is established and what is interpretation is kept explicit, as in the companion articles.
 
-- Established, and recomputed below. The framework's scalar is the complex central field $\tilde{Ξ} = \xi\,e_t$; the potential $V(\xi^*\xi)$ has a circle of minima at $|\xi| = v/\sqrt{2}$, which the central $\mathrm{U}(1)$ moves and therefore does not leave invariant; the covariant derivative at the vacuum is $\frac{2\pi i\,ϙ}{h}A_{\imath}\langle\tilde{Ξ}\rangle$; the scalar kinetic term therefore produces the connection quadratic form $-\frac{ϙ^{2}\,v^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}\,\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi})_{\natural}$, which is a Proca mass term with mass-squared $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$; the kinetic term is invariant while a put-in mass term is not; and the degree-of-freedom count balances, $2+2 = 1+3$.
+- Established, and recomputed below. The framework's scalar is the complex central field $\tilde{Ξ} = \xi\,e_t$; the potential $V(\xi^*\xi)$ has a circle of minima at $|\xi| = v/\sqrt{2}$, which the central $\mathrm{U}(1)$ moves and therefore does not leave invariant; the covariant derivative at the vacuum is $\frac{2\pi i\,ϙ}{h}A_{\imath}\langle\tilde{Ξ}\rangle$; the scalar kinetic term therefore produces the connection quadratic form $-\frac{ϙ^{2}\,v^{2}}{2\,\frac{1}{4\pi^{2}}}\,\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi})_{\natural}$, which is a Proca mass term with mass-squared $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$; the kinetic term is invariant while a put-in mass term is not; and the degree-of-freedom count balances, $2+2 = 1+3$.
 - Interpretation. Interpreting the phase of $\xi$ as a would-be Goldstone mode, the set of minima as a circle of degenerate vacua, and the removal of the phase as the unitary fixing condition is the standard interpretation of the algebra. It is labelled as interpretation where it occurs.
 - Gap, left visible. The framework supplies its scalar in the centre $\mathbb{B}_{C}$, where it is a singlet of the non-abelian factor $\mathrm{SU}(2)$ of the material sector; a central scalar cannot break $SU(2)$. The framework does not supply a scalar in a non-trivial representation, an electroweak doublet, or the hypercharge assignments of the Standard Model, and the reality condition on a non-abelian connection is itself open. The non-abelian and electroweak Higgs mechanism is therefore not constructed here, and no quantum numbers are invented to bridge the gap.
 
@@ -122,14 +122,14 @@ This is the key equation. The covariant derivative of the scalar is **proportion
 $$
 -\,\sum_{\imath,\jmath} g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)\Big|_{\text{vac}}
 = -\,\sum_{\imath,\jmath} g_{\imath\jmath}\left(\frac{2\pi i\,ϙ}{h}A_{\imath}\frac{v}{\sqrt{2}}\right)^{\!*}\left(\frac{2\pi i\,ϙ}{h}A_{\jmath}\frac{v}{\sqrt{2}}\right)
-= -\,\frac{ϙ^{2}\,v^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}\,\sum_{\imath,\jmath} g_{\imath\jmath}A_{\imath}^*A_{\jmath} .
+= -\,\frac{ϙ^{2}\,v^{2}}{2\,\frac{1}{4\pi^{2}}}\,\sum_{\imath,\jmath} g_{\imath\jmath}A_{\imath}^*A_{\jmath} .
 $$
 
 Written with the corpus's biquaternion norm, using $\sum_{\imath,\jmath}g_{\imath\jmath}A_{\imath}^*A_{\jmath} = \mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}) = \sum_{\imath}A_{\imath}^2$ for the connection $\tilde{A}_{\Phi}\in\mathbb{B}_{\Phi}$ (whose $A_0$ is imaginary, so $A_0^2 = -|A_0|^2$),
 
 $$
 -\,\sum_{\imath,\jmath} g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)\Big|_{\text{vac}}
-= -\,\frac{ϙ^{2}\,v^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}\,\mathrm{Sc}\!\left(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}\right).
+= -\,\frac{ϙ^{2}\,v^{2}}{2\,\frac{1}{4\pi^{2}}}\,\mathrm{Sc}\!\left(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}\right).
 $$
 
 This is a quadratic form in the connection — a **Proca mass term**. Comparing with the standard normalization $-\tfrac12 M_A^2\,\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi})_{\natural}$ for a massive vector field, the mass-squared is
@@ -150,11 +150,11 @@ What produced the mass, and what did not. Three things about the derivation are 
 
 $$
 -\,\sum_{\imath,\jmath} g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)\Big|_{\text{vac}}
-=\frac{ϙ^{2}\,v^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}\left(a_0^2 - a_1^2 - a_2^2 - a_3^2\right)
-= -\,\frac{ϙ^{2}\,v^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}\,\mathrm{Sc}\!\left(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}\right),
+=\frac{ϙ^{2}\,v^{2}}{2\,\frac{1}{4\pi^{2}}}\left(a_0^2 - a_1^2 - a_2^2 - a_3^2\right)
+= -\,\frac{ϙ^{2}\,v^{2}}{2\,\frac{1}{4\pi^{2}}}\,\mathrm{Sc}\!\left(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}\right),
 $$
 
-the middle expression being the $i r'_t$ form of the biquaternion norm and the last the corpus's packaging. The standard cross-check $\langle|\xi|\rangle = v/\sqrt{2}$ is what fixes the factor $1/2$ and gives the textbook $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$. Because a coefficient can be checked on the case that suggested it — here, the single component $A_0$ — the coefficient was *also* checked on a generic, non-axis-aligned connection direction and on a second, independent parameter set $(q_2, v_2)$: in both cases the induced quadratic form divided by $\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}) = \langle\tilde{A}_{\Phi},\tilde{A}_{\Phi}\rangle_{\natural}$ equals $-\frac{ϙ^{2}\,v^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}$ to a relative error below $10^{-15}$. The local invariance of the kinetic density was checked with a non-constant phase function on a generic connection, with residuals at the level of the floating-point round-off ($\sim 10^{-17}$), while the put-in mass term $A_1^2$ was found to change by a nonzero amount well above round-off under the same transformation, confirming that it is the symmetry that forbids it.
+the middle expression being the $i r'_t$ form of the biquaternion norm and the last the corpus's packaging. The standard cross-check $\langle|\xi|\rangle = v/\sqrt{2}$ is what fixes the factor $1/2$ and gives the textbook $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$. Because a coefficient can be checked on the case that suggested it — here, the single component $A_0$ — the coefficient was *also* checked on a generic, non-axis-aligned connection direction and on a second, independent parameter set $(q_2, v_2)$: in both cases the induced quadratic form divided by $\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}) = \langle\tilde{A}_{\Phi},\tilde{A}_{\Phi}\rangle_{\natural}$ equals $-\frac{ϙ^{2}\,v^{2}}{2\,\frac{1}{4\pi^{2}}}$ to a relative error below $10^{-15}$. The local invariance of the kinetic density was checked with a non-constant phase function on a generic connection, with residuals at the level of the floating-point round-off ($\sim 10^{-17}$), while the put-in mass term $A_1^2$ was found to change by a nonzero amount well above round-off under the same transformation, confirming that it is the symmetry that forbids it.
 
 ## The Would-Be Goldstone Mode and the Count
 
@@ -274,7 +274,7 @@ and the invariant scalar kinetic term therefore reduces to a quadratic form in t
 
 $$
 -\,\sum_{\imath,\jmath} g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)\Big|_{\text{vac}}
-= -\,\frac{ϙ^{2}\,v^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}\,\mathrm{Sc}\!\left(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}\right),
+= -\,\frac{ϙ^{2}\,v^{2}}{2\,\frac{1}{4\pi^{2}}}\,\mathrm{Sc}\!\left(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}\right),
 $$
 
 which is a Proca mass term with
@@ -285,7 +285,7 @@ $$
 
 No mass term was written by hand: a term $m^2\sum_{\imath} A_{\imath} A_{\imath}$ is not invariant, while the kinetic term is, and the mass appears only after the non-invariant vacuum is substituted. The mass does not involve the quartic coupling $\beta$; the radial mode's mass $m_h^2 = 2\beta v^2$ does. The angular mode of the scalar is a would-be Goldstone boson with no potential; a local transformation removes it (the unitary fixing condition), and the connection acquires it as its longitudinal polarization. The degree-of-freedom count balances, $2 + 2 = 1 + 3$.
 
-The coefficient and the count were recomputed: the induced quadratic form equals $-\frac{ϙ^{2}\,v^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}$ times $\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}) = \langle\tilde{A}_{\Phi},\tilde{A}_{\Phi}\rangle_{\natural}$ on a generic connection direction and on two independent parameter sets (relative error below $10^{-15}$); the kinetic density is invariant to round-off while a put-in mass term changes by a nonzero amount well above round-off; and the count balances only when the Goldstone mode is absorbed.
+The coefficient and the count were recomputed: the induced quadratic form equals $-\frac{ϙ^{2}\,v^{2}}{2\,\frac{1}{4\pi^{2}}}$ times $\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}) = \langle\tilde{A}_{\Phi},\tilde{A}_{\Phi}\rangle_{\natural}$ on a generic connection direction and on two independent parameter sets (relative error below $10^{-15}$); the kinetic density is invariant to round-off while a put-in mass term changes by a nonzero amount well above round-off; and the count balances only when the Goldstone mode is absorbed.
 
 One gap is left visible and is not closed. The framework's scalar lies in the centre and is therefore a **singlet of the non-abelian factor** $\mathrm{SU}(2)$ of the material sector; a singlet cannot break $SU(2)$. The framework supplies neither a scalar in a non-trivial representation, nor an electroweak doublet, nor the hypercharge assignments, and the reality condition on a non-abelian connection is itself open. The non-abelian and electroweak Higgs mechanism is therefore not constructed here, and the quantum numbers it would require are not invented. What is established is the mechanism and its counting; what is open is the representation of the scalar that the Standard Model needs.
 
@@ -318,7 +318,7 @@ One gap is left visible and is not closed. The framework's scalar lies in the ce
 | $\vartheta_{\mathrm{fld}}$ | Angular (would-be Goldstone) mode, the phase $\vartheta_{\mathrm{fld}}/v$ |
 | $\varepsilon=(1,-1,-1,-1)$ | coordinate signs for contractions |
 | $\mathcal{L}_\text{scalar} = -\sum_{\imath,\jmath}g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi) - V$ | Invariant scalar Lagrangian |
-| $-\sum_{\imath,\jmath} g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)\big|_\text{vac} = -\frac{ϙ^{2}\,v^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi})_{\natural}$ | Kinetic term at the vacuum = mass term |
+| $-\sum_{\imath,\jmath} g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)\big|_\text{vac} = -\frac{ϙ^{2}\,v^{2}}{2\,\frac{1}{4\pi^{2}}}\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi})_{\natural}$ | Kinetic term at the vacuum = mass term |
 | $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$ | Connection mass-squared from the kinetic term |
 | $\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}) = \sum_{\imath} A_{\imath}^2$ | Biquaternion norm of the connection in $\mathbb{B}_{\Phi}$ |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*}) = 2\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*}$ | Inherited state-pairing reading |

@@ -13,7 +13,7 @@
 
 $h$ is a real central scalar, so it divides every coefficient of the element and touches no basis unit: $\tilde\Upsilon_\Phi=\frac1h(ip_t^{\prime}e_t+\vec p_\Phi)=i\frac{p_t^{\prime}}{h}e_t+\frac{\vec p_\Phi}{h}$, and writing it as $i\nu_t^{\prime}e_t+\vec\nu_\Phi$ matches term by term, giving $h\nu_t^{\prime}=p_t^{\prime}$ and $h\vec\nu_\Phi=\vec p_\Phi$.
 
-Then $\nu_t^{\prime}=\frac{p_t^{\prime}}{h}=\frac{E}{hc}$ and $\vec\nu_\Phi=\frac{\vec p_\Phi}{h}=\frac{\gamma m}{h}\vec v$; the vector part has modulus $\nu_\Phi=|\vec\nu_\Phi|$; and the element's biquaternion norm fixes the third, $-\langle\tilde\Upsilon_\Phi\rangle_{\natural}=\nu_m^2$ with $\nu_m=\frac{mc}{h}$ — the inverse Compton wavelength.
+Then $\nu_t^{\prime}=\frac{p_t^{\prime}}{h}=\frac{E}{hc}$ and $\vec\nu_\Phi=\frac{\vec p_\Phi}{h}=\frac{\gamma m}{h}\vec v$; the vector part has modulus $\nu_\Phi=|\vec\nu_\Phi|$; and the element's biquaternion norm fixes the third, $-\langle\tilde\Upsilon_\Phi\rangle_{\natural}=\nu_m^2$ with $\nu_m=mc$ — the inverse Compton wavelength.
 
 The division changes the unit and nothing else: $h$ commutes with every coefficient, is fixed by all four involutions, and moves no element between sectors, so the momentum's anti-Hermiticity passes to the quotient and $\tilde\Upsilon_\Phi$ stays in $\mathbb{B}_\Phi$. The two coordinates belong to the state and move when the particle moves; the norm does not — it is built from $m$, $h$ and $c$ alone and holds at rest, in every state and in every frame.
 

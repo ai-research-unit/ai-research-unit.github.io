@@ -225,7 +225,7 @@ so the survival probability starts from one with zero slope, and no exponential 
 
 | regime | law | where it holds |
 | --- | --- | --- |
-| early | $P=1-(\delta\tilde H_\Psi)^{2}{r'_{t}}^{2}/\frac{h^{2}}{4\pi^{2}}+O({r'_{t}}^{4})$ | ${r'_t}\ll\frac{h}{2\pi \mathcal{E}_{\mathrm{shift}}\,\tilde{H}_{\Psi}}$ |
+| early | $P=1-(\delta\tilde H_\Psi)^{2}{r'_{t}}^{2}/\frac{1}{4\pi^{2}}+O({r'_{t}}^{4})$ | ${r'_t}\ll\frac{h}{2\pi \mathcal{E}_{\mathrm{shift}}\,\tilde{H}_{\Psi}}$ |
 | intermediate | $\exp(-\frac{2\pi \Gamma\,r'_{t}}{h\,c})$, as a fit | long against the inverse spectral width of the continuum, short against the onset of the long-time deviation |
 | late | a power law set by the density of states at the band edge, slower than exponential | beyond the window |
 

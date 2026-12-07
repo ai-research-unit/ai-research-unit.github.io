@@ -8,14 +8,14 @@
 The hydrogen atom is the Coulomb problem: a particle of mass $m$ bound by the central potential $V(r)=-\kappa/r$, where $\kappa = Ze^2/(4\pi\epsilon_0)$ for a nucleus of charge $Ze$. In the standard non-relativistic treatment the problem is solved by separating the Laplacian in spherical coordinates, reducing it to a radial equation. The bound-state energies are
 
 $$
-E_n = -\frac{m\,\kappa^{2}}{2\,\frac{h^{2}}{4\pi^{2}}\,n^{2}},
+E_n = -\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}},
 $$
 
-Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 the eigenstates are labelled by the quantum numbers $n,l,l_z$, and each orbital level carries a two-valued spin factor.
 
-This article writes that problem in the notation of the biquaternion framework and asks what the framework contributes to it. The material it uses is already on the shelf. The companion article *Angular Momentum and Spin in Biquaternionic Form* supplies the orbital operators $L_{\mathrm{orb},k} e_t$, sitting in the scalar slot, the spin operators $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$, sitting in the vector slots, and the eigenvalue $\frac{h^{2}}{4\pi^{2}}\,l\,(l+1)$ through which the angular problem couples to the radial one. The companion article *The Schrödinger Equation in Biquaternionic Form* supplies the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ and fixes the scalar imaginary $i$ as the unit of the equation.
+This article writes that problem in the notation of the biquaternion framework and asks what the framework contributes to it. The material it uses is already on the shelf. The companion article *Angular Momentum and Spin in Biquaternionic Form* supplies the orbital operators $L_{\mathrm{orb},k} e_t$, sitting in the scalar slot, the spin operators $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$, sitting in the vector slots, and the eigenvalue $\frac{1}{4\pi^{2}}\,l\,(l+1)$ through which the angular problem couples to the radial one. The companion article *The Schrödinger Equation in Biquaternionic Form* supplies the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ and fixes the scalar imaginary $i$ as the unit of the equation.
 
 The honest summary can be stated before the derivation, and it is simple. The non-relativistic Coulomb Hamiltonian is a **central scalar** element of $\mathbb{B}_{\Psi}$: its vector part vanishes. It therefore treats the spin as a spectator, and the biquaternion equation reduces componentwise to the ordinary scalar Schrödinger equation. The genuinely algebraic ingredients are the two-dimensional module $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ that carries the spin factor and the placement of the orbital and spin operators in complementary slots. What the framework does **not** supply is the space in which the bound states live and an algebraic account of the $n^2$ degeneracy; both gaps are stated where they arise and collected in a section of their own, rather than smoothed over.
 
@@ -42,10 +42,10 @@ $$
 = -p^{\,2}e_t ,
 $$
 
-because $\vec e_{\imath} \vec e_{\jmath}+\vec e_{\jmath} \vec e_{\imath}=0$ for ${\imath}\neq\jmath$. Here $p^{\,2}=p\cdot p=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi$. Since quaternion conjugation negates the vector part, $\tilde p^{\natural}=-\tilde p$, and
+because $\vec e_{\imath} \vec e_{\jmath}+\vec e_{\jmath} \vec e_{\imath}=0$ for ${\imath}\neq\jmath$. Here $p^{\,2}=p\cdot p=-\frac{1}{4\pi^{2}}\Delta_\Phi$. Since quaternion conjugation negates the vector part, $\tilde p^{\natural}=-\tilde p$, and
 
 $$
-\tilde p\,\tilde p^{\natural} = \langle\tilde p\rangle_{\natural}  = -\tilde p^{\,2} = p^{\,2}e_t = -\frac{h^{2}}{4\pi^{2}}\Delta_\Phi\,e_t .
+\tilde p\,\tilde p^{\natural} = \langle\tilde p\rangle_{\natural}  = -\tilde p^{\,2} = p^{\,2}e_t = -\frac{1}{4\pi^{2}}\Delta_\Phi\,e_t .
 $$
 
 The two natural transcriptions therefore agree, and the kinetic energy is
@@ -126,10 +126,10 @@ A clarification is owed at this point, because the angular-momentum article intr
 The orbital angular momentum operators have the standard spherical-coordinate forms and spectra,
 
 $$
-L^2\,Y_{l,l_z} =\frac{h^{2}}{4\pi^{2}}\,l\,(l+1)\,Y_{l,l_z}, \qquad L_{\mathrm{orb},z}\,Y_{l,l_z} =\frac{h}{2\pi}\,l_{z}\,Y_{l,l_z},
+L^2\,Y_{l,l_z} =\frac{1}{4\pi^{2}}\,l\,(l+1)\,Y_{l,l_z}, \qquad L_{\mathrm{orb},z}\,Y_{l,l_z} =\frac{h}{2\pi}\,l_{z}\,Y_{l,l_z},
 $$
 
-with $Y_{l,l_z}$ the spherical harmonics. The spin operators satisfy $\tilde S_{\Psi}^2=\frac{3\,h^{2}}{16\pi^{2}}e_t$, which is $\frac{h^{2}}{4\pi^{2}}\,s\,(s+1)$ with $s=\tfrac12$, and their eigenstates are the idempotents: the projection of the spin along a unit direction $\vec u$ has the two eigenspaces
+with $Y_{l,l_z}$ the spherical harmonics. The spin operators satisfy $\tilde S_{\Psi}^2=\frac{3\,h^{2}}{16\pi^{2}}e_t$, which is $\frac{1}{4\pi^{2}}\,s\,(s+1)$ with $s=\tfrac12$, and their eigenstates are the idempotents: the projection of the spin along a unit direction $\vec u$ has the two eigenspaces
 
 $$
 \sum_{\imath\in\{x,y,z\}}  \vec u_{\imath}\tilde S_{\Psi,k}\,\tilde\Pi_{\mathrm{id}}(\pm\vec u) = \pm\frac{h}{4\pi}\,\tilde\Pi_{\mathrm{id}}(\pm\vec u),
@@ -159,16 +159,16 @@ $$
 with $\xi_{s_z}$ a constant spinor. Substituting into the biquaternion Schrödinger equation $i\,\frac{h}{2\pi}\,c\partial/\partial r'_t\tilde{Ξ}=H\tilde{Ξ}$ and using the spherical decomposition of the Laplacian,
 
 $$
--\frac{h^{2}}{4\pi^{2}}\Delta_\Phi  = \frac{L^2}{r^2} -\frac{h^{2}}{(2\pi)^{2} r^{2}}\partial/\partial r\,\bigl(r^2\partial/\partial r\,\bigr),
+-\frac{1}{4\pi^{2}}\Delta_\Phi  = \frac{L^2}{r^2} -\frac{h^{2}}{(2\pi)^{2} r^{2}}\partial/\partial r\,\bigl(r^2\partial/\partial r\,\bigr),
 $$
 
-the angular factor is an eigenfunction of $L^2$ with eigenvalue $\frac{h^{2}}{4\pi^{2}}\,l\,(l+1)$, and the equation reduces to the radial equation for $u_{nl}=rR_{nl}$:
+the angular factor is an eigenfunction of $L^2$ with eigenvalue $\frac{1}{4\pi^{2}}\,l\,(l+1)$, and the equation reduces to the radial equation for $u_{nl}=rR_{nl}$:
 
 $$
 -\frac{hc}{8\pi^{2}\nu_m}\frac{d^2u}{dr^2} + \left[\frac{h^{2}\,l\,(l+1)}{8\pi^{2}\,m\,r^{2}}-\frac{\kappa}{r}\right]u = E\,u .
 $$
 
-This is the standard radial Coulomb equation. The framework's contribution at this step is the identification of the coupling: the whole of the angular problem enters the radial equation through the single eigenvalue $\frac{h^{2}}{4\pi^{2}}\,l\,(l+1)$ of $L^2$, which is exactly the statement the angular-momentum article makes about the operators "that a position-space treatment of the hydrogen atom requires". The spin factor does not enter the radial equation at all, because $H$ is central; it multiplies the solution.
+This is the standard radial Coulomb equation. The framework's contribution at this step is the identification of the coupling: the whole of the angular problem enters the radial equation through the single eigenvalue $\frac{1}{4\pi^{2}}\,l\,(l+1)$ of $L^2$, which is exactly the statement the angular-momentum article makes about the operators "that a position-space treatment of the hydrogen atom requires". The spin factor does not enter the radial equation at all, because $H$ is central; it multiplies the solution.
 
 ## The Spectrum and the Eigenstates
 
@@ -177,7 +177,7 @@ This is the standard radial Coulomb equation. The framework's contribution at th
 The bound-state solutions of the radial equation are the standard ones. The spectrum is
 
 $$
-\boxed{\;E_n = -\frac{m\,\kappa^{2}}{2\,\frac{h^{2}}{4\pi^{2}}\,n^{2}} = -\frac{\kappa}{2a_0 n^2}\;},
+\boxed{\;E_n = -\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}} = -\frac{\kappa}{2a_0 n^2}\;},
 \qquad n=1,2,3,\dots,
 $$
 
@@ -234,7 +234,7 @@ Under the isomorphism $\mathsf{M}_2$ the transcription is transparent. The field
 | $L_{\mathrm{orb},k}$ | $L_{\mathrm{orb},k} e_t$ | scalar |
 | Spin $S_{\imath}=\frac{h}{4\pi}\sigma_{\imath}$ | $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$ | vector |
 | Wavefunction $\tilde{Ξ}\in L^2(\mathbb{R}^3)\otimes\mathbb{C}^2$ | spinor field $\tilde{Ξ}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\mathbb{B}\tilde\Pi_{\mathrm{id}}$ | module |
-| Spectrum $E_n=-\frac{m\,\kappa^{2}}{2\,\frac{h^{2}}{4\pi^{2}}\,n^{2}}$ | identical | — |
+| Spectrum $E_n=-\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}}$ | identical | — |
 | Degeneracy $2n^2$ | identical, spin factor from $\dim\mathbb{B}\tilde\Pi_{\mathrm{id}}=2$ | — |
 
 The spectrum, the eigenfunctions, the quantum numbers and the degeneracies are the standard ones. The biquaternion form is a transcription, and it predicts nothing beyond the standard solution. What it does isolate is three structural facts that the standard notation leaves implicit:
@@ -304,7 +304,7 @@ at the next order. The Darwin term, the relativistic kinetic correction and the 
 
 ## Summary
 
-The non-relativistic hydrogen atom in biquaternionic form is the Coulomb problem for a spinor field. The momentum $\tilde p=-i\,\frac{h}{2\pi}\vec\nabla_\Phi$ is Hermitian in $\mathbb{B}_{\Psi}$; its quaternion square is minus the Euclidean square, $\tilde p^{\,2}=-p^{\,2}e_t=\frac{h^{2}}{4\pi^{2}}\Delta_\Phi e_t$, so the kinetic energy is $-\tilde p^{\,2}/(2m)=\tilde p\tilde p^{\natural}/(2m)=p^{\,2}/(2m)e_t$. Adding the central scalar potential $-\kappa/r$ gives
+The non-relativistic hydrogen atom in biquaternionic form is the Coulomb problem for a spinor field. The momentum $\tilde p=-i\,\frac{h}{2\pi}\vec\nabla_\Phi$ is Hermitian in $\mathbb{B}_{\Psi}$; its quaternion square is minus the Euclidean square, $\tilde p^{\,2}=-p^{\,2}e_t=\frac{1}{4\pi^{2}}\Delta_\Phi e_t$, so the kinetic energy is $-\tilde p^{\,2}/(2m)=\tilde p\tilde p^{\natural}/(2m)=p^{\,2}/(2m)e_t$. Adding the central scalar potential $-\kappa/r$ gives
 
 $$
 H = \left[-\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi-\frac{\kappa}{r}\right]e_t = h_t\,e_t \in  \mathbb{B}_{\Psi},
@@ -312,10 +312,10 @@ H = \left[-\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi-\frac{\kappa}{r}\right]e_t = h_t\
 -\frac{2\pi i}{h}H = i\left(\frac{c}{4\pi\nu_m}\Delta_\Phi+\frac{2\pi \kappa}{h\,r}\right)e_t \in  \mathbb{B}_{\Phi} .
 $$
 
-The Hamiltonian is central, so the spin is a spectator, the total-angular-momentum coupling is not needed, and the spinor equation reduces componentwise to the standard scalar Schrödinger equation. Separation in the framework's operators, with orbital operators in the scalar slot and spin operators in the vector slots, gives the standard radial equation with the angular coupling $\frac{h^{2}}{4\pi^{2}}\,l\,(l+1)$, the standard spectrum
+The Hamiltonian is central, so the spin is a spectator, the total-angular-momentum coupling is not needed, and the spinor equation reduces componentwise to the standard scalar Schrödinger equation. Separation in the framework's operators, with orbital operators in the scalar slot and spin operators in the vector slots, gives the standard radial equation with the angular coupling $\frac{1}{4\pi^{2}}\,l\,(l+1)$, the standard spectrum
 
 $$
-E_n = -\frac{m\,\kappa^{2}}{2\,\frac{h^{2}}{4\pi^{2}}\,n^{2}} = -\frac{\kappa}{2a_0n^2},
+E_n = -\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}} = -\frac{\kappa}{2a_0n^2},
 $$
 
 the standard eigenstates $R_{nl}(r)Y_{l,l_z}(\theta,\theta_{\mathrm{azm}})\xi_{s_z}$, and the degeneracy $2n^2$, of which only the factor of two is algebraic, being the dimension of the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ together with $\tilde S_{\Psi}^2=\frac{3\,h^{2}}{16\pi^{2}}e_t$.
@@ -347,7 +347,7 @@ The framework's contribution is therefore structural, not spectral. It identifie
 | $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ | State module of spinors $\tilde{Ξ}$ |
 | $\tilde\Pi_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u)$ | Spin eigenstates (idempotents) |
 | $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$ | Scalar-part reading at normalisation (Born rule) |
-| $E_n=-\frac{m\,\kappa^{2}}{2\,\frac{h^{2}}{4\pi^{2}}\,n^{2}}$ | Bound-state spectrum, $n=n_r+l+1$ |
+| $E_n=-\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}}$ | Bound-state spectrum, $n=n_r+l+1$ |
 
 ## Further Reading
 

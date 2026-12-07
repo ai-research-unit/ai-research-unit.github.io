@@ -96,13 +96,13 @@ $$
 \qquad
 \Box_\Phi \to \frac{\omega^2}{c^2} - 4\pi^{2}\nu_{\Phi}^{2} .
 $$
-The symbol was checked by finite differences on such a wave, with the numerical value of $\Box_\Phi\tilde{Ξ}$ agreeing with $(\omega^2/c^2 - \vec\nu_\Phi^2)\tilde{Ξ}$ to the accuracy of the difference scheme. The zero set of the symbol, $\omega^2 = c^{2}\,4\pi^{2}\nu_{\Phi}^{2}$, is the light cone, which in this algebra is the zero-divisor cone of the biquaternion norm; the mass-shell condition $\Box_\Phi \to 4\pi^{2}\nu_m^{2}$ is the shifted cone. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+The symbol was checked by finite differences on such a wave, with the numerical value of $\Box_\Phi\tilde{Ξ}$ agreeing with $(\omega^2/c^2 - \vec\nu_\Phi^2)\tilde{Ξ}$ to the accuracy of the difference scheme. The zero set of the symbol, $\omega^2 = c^{2}\,4\pi^{2}\nu_{\Phi}^{2}$, is the light cone, which in this algebra is the zero-divisor cone of the biquaternion norm; the mass-shell condition $\Box_\Phi \to 4\pi^{2}\nu_m^{2}$ is the shifted cone. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 The sign convention deserves a paragraph of its own, because it is the series' most common false alarm. With $\partial/\partial R_t = -i\partial/\partial r'_t$, the operator above is $\Box_\Phi = \Delta_\Phi - \partial^2/\partial {r'_{t}}^2$, and the physical mass equation is
 $$
 \left(\Box_\Phi - 4\pi^{2}\nu_m^{2}\right)\tilde{Ξ} = 0 ,
 $$
-whose symbol reproduces $\omega^2 = c^{2}\,4\pi^{2}\nu_{\Phi}^{2} + c^2\,4\pi^{2}\nu_m^{2}$. The companion article *Exercise: Chirality and the Weyl Spinors* carries $\frac{h}{2\pi}$ and works with the quantum-field-theory metric $(+,-,-,-)$ and writes the same operator in real time, $\Box_\Phi = -\partial^2/\partial {r'_{t}}^2 + \vec\nabla_\Phi^2$; its mass equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ} = 0$, the same equation as here and as in every other companion. Throughout this article $\Box_\Phi$ means the series convention above and the mass term is $-\nu_m^{2}$ with $\nu_m=\frac{mc}{h}$.
+whose symbol reproduces $\omega^2 = c^{2}\,4\pi^{2}\nu_{\Phi}^{2} + c^2\,4\pi^{2}\nu_m^{2}$. The companion article *Exercise: Chirality and the Weyl Spinors* keeps the constant of action explicit, as $\frac{1}{2\pi}$, and works with the quantum-field-theory metric $(+,-,-,-)$ and writes the same operator in real time, $\Box_\Phi = -\partial^2/\partial {r'_{t}}^2 + \vec\nabla_\Phi^2$; its mass equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ} = 0$, the same equation as here and as in every other companion. Throughout this article $\Box_\Phi$ means the series convention above and the mass term is $-\nu_m^{2}$ with $\nu_m=mc$.
 
 ### Self-adjointness
 
@@ -242,7 +242,7 @@ whose Fourier transform is $1/(k_4^2 + \vec\nu_\Phi^2 - i\epsilon)$. Two facts m
 
 Adding the mass term shifts the operator by a central scalar,
 $$
-\Box_\Phi - 4\pi^{2}\nu_m^{2} , \qquad \nu_m=\frac{mc}{h} ,
+\Box_\Phi - 4\pi^{2}\nu_m^{2} , \qquad \nu_m=mc ,
 $$
 and the defining equation becomes $(\Box_\Phi - 4\pi^{2}\nu_m^{2})G = -\delta$. In the $i r'_t$ variables the shifted operator is Helmholtz's, $-\Delta_\Phi + 4\pi^{2}\nu_m^{2}$, and its invariant fundamental solution is the four-dimensional Yukawa kernel
 $$
@@ -453,7 +453,7 @@ so the scalar part of the coefficient acts as a mass and the vector part as a di
 | $G_{\mathrm{adv}} = \frac{1}{4\pi R}\delta(r'_t + R)$ | Advanced kernel; $\Box_\Phi G_{\mathrm{adv}} = -\delta$ |
 | $\mathcal{G}_{\mathrm{PJ}} = G_{\mathrm{ret}} - G_{\mathrm{adv}}$ | Pauli–Jordan commutator function; $\Box_\Phi\mathcal{G}_{\mathrm{PJ}} = 0$ |
 | $G_F = \frac{1}{4\pi^2}\frac{1}{\rho^2 - i\epsilon}$ | Causal (Feynman) kernel; Wick-rotates to $G_{\mathrm{inv}}$ |
-| $G^{(1/(2\pi\nu_m))}_{\mathrm{inv}} = \frac{\nu_m}{2\pi\rho}\mathrm{Ki}_{1}(2\pi\rho\,\nu_m)$ | Massive invariant kernel; the label $1/\nu_m$ names the massive case, whose coefficient is $1/(2\pi\nu_m)=\frac{h}{2\pi mc}$ |
+| $G^{(1/(2\pi\nu_m))}_{\mathrm{inv}} = \frac{\nu_m}{2\pi\rho}\mathrm{Ki}_{1}(2\pi\rho\,\nu_m)$ | Massive invariant kernel; the label $1/\nu_m$ names the massive case, whose coefficient is $1/(2\pi\nu_m)=\frac{1}{2\pi mc}$ |
 | $\tilde{G}_{\Phi,\tilde\nabla_\Phi} = (\tilde\nabla_\Phi)^{\natural}G_{\Box,\Phi} \in \mathbb{B}_{\Phi}$ | First-order kernel; $\tilde\nabla_\Phi\tilde{G}_{\Phi,\tilde\nabla_\Phi} = -\delta$ |
 | $\tilde\nabla_\Phi + \kappa$, $\kappa \in \mathbb{C}$ | The shifted gradient, written out; the glyph is never extended |
 | $(\tilde\nabla_\Phi+\kappa)((\tilde\nabla_\Phi)^{\natural}+\kappa) = \Box_\Phi - 2i\kappa\,e_t\partial/\partial r'_t + \kappa^2$ | Square of the shifted gradient; symbol $(\omega/c - \kappa)^2 - \|\vec\nu_\Phi\|^2$ |

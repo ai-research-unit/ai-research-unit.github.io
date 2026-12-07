@@ -154,11 +154,11 @@ $$
 with two spin states for the particle and two for the antiparticle. The dispersion is again
 \(E^2=p^2c^2+m^2c^4\).
 
-The non-relativistic limit is the Pauli equation. Write $\psi=e^{-imc^2t/\hbar}(\varphi,\chi)$ and keep the large
+The non-relativistic limit is the Pauli equation. Write $\psi=e^{-2\pi imc^{2}t}(\varphi,\chi)$ and keep the large
 component $\varphi$; the Dirac equation becomes
 
 $$
-i\hbar\partial_t\varphi=\frac{(\sigma\cdot p)^2}{2m}\varphi,
+i\partial_t\varphi=\pi\frac{(\sigma\cdot p)^2}{m}\varphi,
 $$
 
 which is the free Pauli equation. The coupling terms of the full Pauli equation, $eA_0$ and $-e\sigma\cdot B/2m$, are
@@ -192,10 +192,10 @@ vertex that could pair them. The free layer's scalar is real, so the two branche
 field: the *same* operator multiplies $e^{ikx}$ and $e^{-ikx}$, and the count of degrees of freedom stays one.
 
 The static limit is the Yukawa potential, with range \(1/m\). The non-relativistic limit is the Schrödinger
-equation: writing $h=e^{-imc^2t/\hbar}\eta$ and keeping the slowly varying $\eta$ gives
+equation: writing $h=e^{-2\pi imc^{2}t}\eta$ and keeping the slowly varying $\eta$ gives
 
 $$
-i\hbar\partial_t\eta=-\frac{\hbar^2}{2m}\nabla^2\eta .
+i\partial_t\eta=-\frac{1}{4\pi m}\nabla^2\eta .
 $$
 
 The scalar is the radial mode of the display's doublet. The three Goldstones are not separate fields in the free
@@ -223,7 +223,7 @@ The first is Proca, the second is the first-order Dirac form and the third is Kl
 wave number
 
 $$
-\nu_m=\frac{mc}{h},
+\nu_m=mc,
 $$
 
 and the factor \(4\pi^2\nu_m^2\) is the mass squared in the units of the algebra. The factor is not a new parameter;
@@ -295,7 +295,7 @@ limits are the ones the case tree uses.
 term breaks the invariance. The check is the divergence condition.
 
 **The biquaternion check.** The three biquaternion forms reproduce the three equations, with the mass as the wave
-number \(\nu_m=mc/h\). The check is the factor \(4\pi^2\nu_m^2\).
+number \(\nu_m=mc\). The check is the factor \(4\pi^2\nu_m^2\).
 
 ## Summary
 
@@ -313,7 +313,7 @@ are the same equations in the algebra's notation.
 | $\psi$ | the Dirac field |
 | $h$ | the scalar |
 | $m$ | the mass |
-| $\nu_m$ | the mass wave number, $mc/h$ |
+| $\nu_m$ | the mass wave number, $mc$ |
 | $\tilde\nabla_\Phi,\Box_\Phi$ | the biquaternion gradient and d'Alembertian |
 
 ## Further Reading

@@ -60,7 +60,7 @@ hence $c=0$ — the trace argument is stronger than the oscillator article's, be
 
 ### 7. Why there is no sea: the anticommutator, the constant, the relabelling
 
-With commuting modes $H=\sum E_{\vec p}(a^\dagger a-b^\dagger b)$ is **unbounded below**; anticommuting them fixes the sign, and that is the hole's relabelling done by the algebra, not by postulating a filling. The "infinite charge of the sea" is not a reservoir but the zero-point constant $E_0=-2V\int d^3p/h^3\,E_{\vec p}$ — **an ultraviolet feature**, which the biquaternion structure neither regularises nor explains. The relabelling has a field-level form, $F_{\mathrm{pos}}=\overline{F_{\mathrm{el}}}$, the coefficient conjugation, distinct from $\flat$. **The filled sea has no place in the one-particle algebra, and nothing in the framework prefers it to the reinterpretation.**
+With commuting modes $H=\sum E_{\vec p}(a^\dagger a-b^\dagger b)$ is **unbounded below**; anticommuting them fixes the sign, and that is the hole's relabelling done by the algebra, not by postulating a filling. The "infinite charge of the sea" is not a reservoir but the zero-point constant $E_0=-2V\int d^3p\,E_{\vec p}$ — **an ultraviolet feature**, which the biquaternion structure neither regularises nor explains. The relabelling has a field-level form, $F_{\mathrm{pos}}=\overline{F_{\mathrm{el}}}$, the coefficient conjugation, distinct from $\flat$. **The filled sea has no place in the one-particle algebra, and nothing in the framework prefers it to the reinterpretation.**
 
 ### 8. Three gradings, not one
 

@@ -13,7 +13,7 @@ $$
 H = \left[-\frac{1}{8\pi^{2}\nu_m}\partial^2/\partial R_x^2 + V(r_x)\right]e_t \in  \mathbb{B}_{C},
 $$
 
-Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 a multiple of the identity, because a scalar potential couples to the scalar slot. The external field therefore does not act on the state module at all: it cannot rotate, mix, or relatively phase the two components of a state-module element. The scattering matrix factorises as $S \otimes I_2$ on the space of channels tensored with the module; every reflection and transmission amplitude is a scalar function of the energy; and there is **no spin-flip channel**, not because a spin-flip amplitude happens to be small, but because the operator that would produce it is not present. This is the scattering counterpart of the frozen module factor of the free-particle article, and it is what makes the subcategory's fields spin-0 scalars.
 
@@ -234,7 +234,7 @@ $$
 T = \left[1 + \frac{V_0^2\,\sin^2(2\pi\nu_{\Phi,2} a)}{4E\,(E-V_0)}\right]^{-1},
 $$
 
-which oscillates between one and the minimum value $[1+V_0^2/4E(E-V_0)]^{-1}$ reached at $2\pi\nu_{\Phi,2}a = (n+\tfrac12)\pi$. These are the Ramsauer–Townsend resonances: the barrier becomes transparent at the energies for which it spans an integer number of half wavelengths, and it is most reflective for the half-integer values. The transmission never vanishes for $E>V_0$; at $E\to V_0^+$ the expression tends to the removable value $[1+\frac{mV_{0}\,a^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}]^{-1}$, the same limit that the below-barrier formula approaches from the other side and that the matching computation reproduces numerically.
+which oscillates between one and the minimum value $[1+V_0^2/4E(E-V_0)]^{-1}$ reached at $2\pi\nu_{\Phi,2}a = (n+\tfrac12)\pi$. These are the Ramsauer–Townsend resonances: the barrier becomes transparent at the energies for which it spans an integer number of half wavelengths, and it is most reflective for the half-integer values. The transmission never vanishes for $E>V_0$; at $E\to V_0^+$ the expression tends to the removable value $[1+\frac{mV_{0}\,a^{2}}{2\,\frac{1}{4\pi^{2}}}]^{-1}$, the same limit that the below-barrier formula approaches from the other side and that the matching computation reproduces numerically.
 
 For a thick barrier, $\exp(2\pi\nu_{\Phi,\mathrm{ev}} a)\gg1$, the exact formula reduces to the exponential law
 
@@ -242,7 +242,7 @@ $$
 T \approx \frac{16\,E\,(V_0-E)}{V_0^2}\;\exp(-4\pi\nu_{\Phi,\mathrm{ev}} a),
 $$
 
-whose exponent $4\pi\nu_{\Phi,\mathrm{ev}} a =\frac{2}{h}\int_0^a\sqrt{2m(V_0-E)}\,dx$ is the leading WKB tunnelling factor and whose prefactor is the standard connection amplitude. The formula and its asymptote were verified numerically: the transfer-matrix matching and the closed expression for $T$ agree to a relative error below $2\times10^{-14}$ at the sampled energies, $R+T=1$ holds to $10^{-12}$, the $E\to V_0$ limit of the matching reproduces the removable value $T = [1+\frac{mV_{0}\,a^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}]^{-1}$, and the thick-barrier ratio (exact over asymptotic) at $E=0.4V_0$, $2\pi\nu_{\Phi,\mathrm{ev}} a = 6$ is $0.999989$. The checks used a stationary state that is itself a superposition of an incoming and a reflected wave, not a single plane wave, and were performed in explicit complex arithmetic with $\nu_m=\nu_t^{\prime}=1$.
+whose exponent $4\pi\nu_{\Phi,\mathrm{ev}} a =2\int_0^a\sqrt{2m(V_0-E)}\,dx$ is the leading WKB tunnelling factor and whose prefactor is the standard connection amplitude. The formula and its asymptote were verified numerically: the transfer-matrix matching and the closed expression for $T$ agree to a relative error below $2\times10^{-14}$ at the sampled energies, $R+T=1$ holds to $10^{-12}$, the $E\to V_0$ limit of the matching reproduces the removable value $T = [1+\frac{mV_{0}\,a^{2}}{2\,\frac{1}{4\pi^{2}}}]^{-1}$, and the thick-barrier ratio (exact over asymptotic) at $E=0.4V_0$, $2\pi\nu_{\Phi,\mathrm{ev}} a = 6$ is $0.999989$. The checks used a stationary state that is itself a superposition of an incoming and a reflected wave, not a single plane wave, and were performed in explicit complex arithmetic with $\nu_m=\nu_t^{\prime}=1$.
 
 ### The delta potential
 
@@ -275,7 +275,7 @@ $$
 with $R+T=1$ for every $\beta$. For an attractive delta well, $\digamma_{\mathrm{pot}}<0$, there is exactly one bound state, at
 
 $$
-E_b = -\frac{m\,\digamma_{\mathrm{pot}}^{2}}{2\,\frac{h^{2}}{4\pi^{2}}} = -\frac{h^{2}\,4\pi^{2}\nu_{\Phi,\mathrm{ev},b}^{2}}{8\pi^{2}\,m},
+E_b = -\frac{m\,\digamma_{\mathrm{pot}}^{2}}{2\,\frac{1}{4\pi^{2}}} = -\frac{h^{2}\,4\pi^{2}\nu_{\Phi,\mathrm{ev},b}^{2}}{8\pi^{2}\,m},
 \qquad
 2\pi\nu_{\Phi,\mathrm{ev},b} =\frac{(2\pi)^{2} m\,|\digamma_{\mathrm{pot}}|}{h^{2}},
 $$
@@ -432,7 +432,7 @@ The one-dimensional biquaternion Schrödinger equation with a real potential is 
 
 The current is $J =\frac{c}{4\pi i\nu_m}2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\frac{d\tilde{Ξ}}{dx} - \left(\frac{d\tilde{Ξ}}{dx}\right)^\dagger\tilde{Ξ})$, which for a superposition $A\exp(ikx)+B\exp(-ikx)$ reduces to $J = c\,\nu_{\Phi}/\nu_m(|A|^2-|B|^2)$: the oscillatory interference terms contribute nothing to the imaginary part. Flux conservation across the scattering region is $|A|^2+|D|^2 = |B|^2+|C|^2$, which is exactly the unitarity $S^{*} S = I_2$, and which for incidence from the left is $R+T=1$.
 
-The step gives $T = 4\nu_{\Phi,1}\nu_{\Phi,2}/(\nu_{\Phi,1}+\nu_{\Phi,2})^2$ with the flux factor $\nu_{\Phi,2}/\nu_{\Phi,1}$; the rectangular barrier gives $T = [1+V_0^2\sinh^2(2\pi\nu_{\Phi,\mathrm{ev}} a)/4E(V_0-E)]^{-1}$ below the barrier, with the thick-barrier limit $\frac{16E(V_0-E)}{V_0^2}\exp(-4\pi\nu_{\Phi,\mathrm{ev}} a)$, and the oscillatory Ramsauer–Townsend form above it; the delta potential gives $t = (1+i\beta)^{-1}$, $T = (1+\beta^2)^{-1}$ with $\beta =\frac{2\pi m\,\digamma_{\mathrm{pot}}}{h^{2}\,\nu_{\Phi}}$, and a single bound state at $E_b = -\frac{m\,\digamma_{\mathrm{pot}}^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}$ for the attractive case; the square well gives resonant transparency at $2\pi\nu_{\Phi,2}a = n\pi$. The exact barrier and step formulas were checked against independent transfer-matrix matching to a relative error below $2\times10^{-14}$, with $R+T=1$ to $10^{-12}$, the thick-barrier ratio $0.999989$, and the $E\to V_0$ limit reproduced, all on a stationary superposition of an incoming and a reflected wave and in explicit complex arithmetic.
+The step gives $T = 4\nu_{\Phi,1}\nu_{\Phi,2}/(\nu_{\Phi,1}+\nu_{\Phi,2})^2$ with the flux factor $\nu_{\Phi,2}/\nu_{\Phi,1}$; the rectangular barrier gives $T = [1+V_0^2\sinh^2(2\pi\nu_{\Phi,\mathrm{ev}} a)/4E(V_0-E)]^{-1}$ below the barrier, with the thick-barrier limit $\frac{16E(V_0-E)}{V_0^2}\exp(-4\pi\nu_{\Phi,\mathrm{ev}} a)$, and the oscillatory Ramsauer–Townsend form above it; the delta potential gives $t = (1+i\beta)^{-1}$, $T = (1+\beta^2)^{-1}$ with $\beta =\frac{2\pi m\,\digamma_{\mathrm{pot}}}{h^{2}\,\nu_{\Phi}}$, and a single bound state at $E_b = -\frac{m\,\digamma_{\mathrm{pot}}^{2}}{2\,\frac{1}{4\pi^{2}}}$ for the attractive case; the square well gives resonant transparency at $2\pi\nu_{\Phi,2}a = n\pi$. The exact barrier and step formulas were checked against independent transfer-matrix matching to a relative error below $2\times10^{-14}$, with $R+T=1$ to $10^{-12}$, the thick-barrier ratio $0.999989$, and the $E\to V_0$ limit reproduced, all on a stationary superposition of an incoming and a reflected wave and in explicit complex arithmetic.
 
 The biquaternion content is that the potential couples only to the scalar slot, so the $S$-matrix is central in the module, $S\otimes I_2$. It is a $*$-unitary element $\tilde{\mathcal S}_{\Psi}\tilde{\mathcal S}_{\Psi}^{*} = e_t$ and not a unit-norm rotor. There is no spin-flip or spin-dependent amplitude, because the operator that would produce one is not in the central Hamiltonian. The framework thus supplies the flux, the sector pairing, the unitarity, and the absence of module dynamics; it does not supply the matching conditions or the tunnelling law, which are scalar analysis, and it adds no prediction distinguishing the reformulation from scalar Schrödinger scattering.
 
@@ -456,7 +456,7 @@ The biquaternion content is that the potential couples only to the scalar slot, 
 | $S = \begin{pmatrix} t & r_2 \\ r & t_2\end{pmatrix}$ | Scattering matrix; $*$-unitary, $S^{*} S = I_2$ |
 | $R = |r|^2$, $T = |t|^2$ | Flux reflection and transmission |
 | $\beta =\frac{2\pi m\,\digamma_{\mathrm{pot}}}{h^{2}\,\nu_{\Phi}}$ | Dimensionless delta-potential coupling |
-| $E_b = -\frac{m\,\digamma_{\mathrm{pot}}^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}$ | Bound state of the attractive delta |
+| $E_b = -\frac{m\,\digamma_{\mathrm{pot}}^{2}}{2\,\frac{1}{4\pi^{2}}}$ | Bound state of the attractive delta |
 | $M$ | Transfer matrix; preserves the flux form |
 | $\tau_W =\frac{h\,\arg\,t}{2\pi E}$ | Wigner time delay; a scalar |
 | $\tilde{\mathcal S}_{\Psi} = S\otimes I_2$ | Scattering matrix central in the module |

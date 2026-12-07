@@ -27,7 +27,7 @@ At a cross section for an infrared-safe observable. Every step before is exact; 
 $Z[J,\bar\eta,\eta]$ with a vector source in the adjoint and spinor sources in the triplet. Derivatives attach fields, so every Green function is a derivative and every diagram is a term in the expansion.
 
 ### 7. Connected and irreducible
-$W=-i\ln Z$ removes the disconnected pieces; $\Gamma$, the Legendre transform, generates the one-particle-irreducible vertices; at tree level $\Gamma$ is the gauge-fixed action. The split is exact at every order in $\hbar$.
+$W=-i\ln Z$ removes the disconnected pieces; $\Gamma$, the Legendre transform, generates the one-particle-irreducible vertices; at tree level $\Gamma$ is the gauge-fixed action. The split is exact at every loop order.
 
 ### 8. The colour trace, in four places
 In the amplitude (a trace per closed colour line), in the squared amplitude (the Fierz identity $\sum_aT_aXT_aY$), in the loop ($\mathrm{Tr}(T_aT_b)$ for the gluon, $T_R\delta_{ab}$ for a quark), and in the vacuum ($\mathrm{Tr}\,1=N_c$). Every colour factor is a product of these.

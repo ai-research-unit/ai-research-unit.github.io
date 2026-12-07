@@ -92,7 +92,7 @@ the fluid's phase-space density supported on the momentum the flow carries, henc
 The width is the quantum. For a normalised Gaussian of position width $\sigma$,
 
 $$
-\mathrm{Var}(p)=\frac{h^{2}}{16\pi^{2}\sigma^{2}}=\frac{h^{2}}{4\pi^{2}}\frac{1}{4\sigma^{2}},\qquad Q_{\mathrm{qnt}}(r_0)=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}\bigg|_{r_0}=\frac{h^{2}}{16\pi^{2}m\sigma^{2}}=\frac{\mathrm{Var}(p)}{m},
+\mathrm{Var}(p)=\frac{h^{2}}{16\pi^{2}\sigma^{2}}=\frac{1}{4\pi^{2}}\frac{1}{4\sigma^{2}},\qquad Q_{\mathrm{qnt}}(r_0)=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}\bigg|_{r_0}=\frac{h^{2}}{16\pi^{2}m\sigma^{2}}=\frac{\mathrm{Var}(p)}{m},
 $$
 
 at the packet's centre, the same quantum potential that modifies the shell, $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$: the fluid's momentum is the mean of a distribution of non-zero width, and how far the mean sits off the classical shell is set by that width. The dimension clause: the display is one-dimensional; in three dimensions the Laplacian contributes one term per direction, the ratio at the centre is $-3/(2\sigma^{2})$, and the identity reads $Q_{\mathrm{qnt}}(r_0)=\mathrm{Var}_{\mathrm{tr}}(p)/m$ with $\mathrm{Var}_{\mathrm{tr}}$ the trace of the momentum covariance — per component there is exactly a factor of three and no other. The identity is exact for the Gaussian only: for a general state the relation involves the density's third derivatives, and the Gaussian is the family in which they vanish; the article states the Gaussian identity and does not generalise it.
@@ -109,7 +109,7 @@ The numerical checks, with positions in units of $1/\nu_m$, momenta in units of 
 | $\int dx\,dp\,W$ | $0.999\,999\,1$ |
 | $\max\lvert\int dp\,p\,W-\Xi^{*}\Xi\,p_0\rvert$ | $4.0\times10^{-6}$ |
 | $W(x_0,p_0)$ and $1/(\pi\frac{h}{2\pi})$ | $0.318\,309\,886\,183\,790\,7$ (both) |
-| $\mathrm{Var}(p)$ from the Wigner distribution / $\frac{h^{2}}{4\pi^{2}}/(4\sigma^{2})$ | $0.999\,978\,2$ / $1$ |
+| $\mathrm{Var}(p)$ from the Wigner distribution / $\frac{1}{4\pi^{2}}/(4\sigma^{2})$ | $0.999\,978\,2$ / $1$ |
 | $Q_{\mathrm{qnt}}$ at the centre, finite differences | $0.997\,781\,1$ |
 | minimum of $W$ for $(\lvert0\rangle+\lvert1\rangle)/\sqrt2$ | $-0.113\,359\,879\,579\,893\,8$ |
 | fraction of grid with $W<0$ | $1.89\%$ |
