@@ -168,16 +168,18 @@ $$
 
 the **linear** Gell-Mann–Okubo formula, valid when $\delta m^2/m_0^2\ll1$.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ### The Baryon Octet
 
 For the baryon octet $F_{1/2}$ the hypercharge splitting gives the four masses
 
-| multiplet | $I$ | $Y$ | $m_{\mathrm{exp}}$ (kg) | $m_{\text{th}}$ |
+| multiplet | $I$ | $Y$ | $m_{\mathrm{exp}}$ | $m_{\text{th}}$ |
 |---|---|---|---|---|
-| $Ζ$ | $\tfrac12$ | $-1$ | $1318$ | $m_0+\alpha-\beta+\tfrac12\gamma$ |
-| $\Sigma$ | $1$ | $0$ | $1192$ | $m_0+\alpha+2\gamma$ |
-| $\Lambda$ | $0$ | $0$ | $1115$ | $m_0+\alpha$ |
-| $N$ | $\tfrac12$ | $1$ | $939$ | $m_0+\alpha+\beta+\tfrac12\gamma$ |
+| $Ζ$ | $\tfrac12$ | $-1$ | $4.307\times10^{-20}$ | $m_0+\alpha-\beta+\tfrac12\gamma$ |
+| $\Sigma$ | $1$ | $0$ | $3.895\times10^{-20}$ | $m_0+\alpha+2\gamma$ |
+| $\Lambda$ | $0$ | $0$ | $3.643\times10^{-20}$ | $m_0+\alpha$ |
+| $N$ | $\tfrac12$ | $1$ | $3.068\times10^{-20}$ | $m_0+\alpha+\beta+\tfrac12\gamma$ |
 
 Eliminating the four parameters $m_0,\alpha,\beta,\gamma$ gives the relations
 
@@ -189,12 +191,12 @@ $$
 
 The first is the Gell-Mann–Okubo relation for the baryon octet. The second identifies the combination $2m_0+2\alpha+\gamma$ with the sum, so that with $m_0=\frac14(m_N+m_\Lambda+m_\Sigma+m_Ζ)$ the relation becomes a statement about the octet average.
 
-**Check.** With the Particle Data Group values $m_N=938.918$, $m_\Lambda=1115.683$, $m_\Sigma=1193.154$, $m_Ζ=2.3495\times10^{-27}\ \mathrm{kg}$:
+**Check.** With the Particle Data Group values $m_N=3.0680\times10^{-20}$, $m_\Lambda=3.6456\times10^{-20}$, $m_\Sigma=3.8988\times10^{-20}$, $m_Ζ=4.3067\times10^{-20}$:
 
 $$
-m_N+m_Ζ = 4.0233\times10^{-27}\ \text{kg},
+m_N+m_Ζ = 7.375\times10^{-20},
 \qquad
-\tfrac12(3m_\Lambda+m_\Sigma) = 4.0468\times10^{-27}\ \text{kg},
+\tfrac12(3m_\Lambda+m_\Sigma) = 7.418\times10^{-20},
 $$
 
 a discrepancy of $0.58\%$. The relation is satisfied to better than one percent by the physical masses, which is the standard statement of $\mathrm{SU}(3)$ flavour symmetry's accuracy, and it is a genuine test because the four masses are independent inputs.
@@ -224,7 +226,7 @@ One further point is worth recording because the programme itself flags it. The 
 - The degree formula $N(n,n_{\mathrm{dyn}})=\frac12(n+1)(n_{\mathrm{dyn}}+1)(n+n_{\mathrm{dyn}}+2)$ and the table: $N(0,0)=1$, $N(1,1)=8$, $N(3,0)=10$, $N(2,2)=27$, $N(0,6)=28$, $N(4,1)=35$, $N(1,7)=80$, $N(5,2)=81$, $N(3,3)=64$, $N(4,4)=125$, $N(3,6)=154$.
 - The admissibility condition $n-m\equiv0\pmod3$ and the resulting degree list $1,8,10,27,28,35,\dots$; consistent with the table.
 - The octet reduction $\mathrm{sym}_0^{(1,1)}=Ξ_3\oplusΞ_2\oplusΞ^{*}_2\oplusΞ_0$, dimensions $3+2+2+1=8$.
-- The Gell-Mann–Okubo relation $m_Ζ+m_N=\frac12(3m_\Lambda+m_\Sigma)$ against the PDG baryon masses: $2256.9$ versus $4.0468\times10^{-27}\ \mathrm{kg}$, a $0.58\%$ discrepancy.
+- The Gell-Mann–Okubo relation $m_Ζ+m_N=\frac12(3m_\Lambda+m_\Sigma)$ against the PDG baryon masses: $7.375\times10^{-20}$ versus $7.418\times10^{-20}$, a $0.58\%$ discrepancy.
 
 **Transcribed, not derived.**
 

@@ -123,10 +123,12 @@ $$
 
 the first being the Gell-Mann–Okubo relation for the baryon octet and the second identifying that combination with the sum, so that with $m_0=\tfrac14(m_N+m_\Lambda+m_\Sigma+m_\Z)$ the relation becomes a statement about the octet average.
 
-The check, with the Particle Data Group values $m_N=938.918$, $m_\Lambda=1115.683$, $m_\Sigma=1193.154$, $m_\Z=2.3495\times10^{-27}\ \mathrm{kg}$:
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The check, with the Particle Data Group values $m_N=3.0680\times10^{-20}$, $m_\Lambda=3.6456\times10^{-20}$, $m_\Sigma=3.8988\times10^{-20}$, $m_\Z=4.3067\times10^{-20}$:
 
 $$
-m_N+m_\Z=4.0233\times10^{-27}\ \text{kg},\qquad \tfrac12(3m_\Lambda+m_\Sigma)=4.0468\times10^{-27}\ \text{kg},
+m_N+m_\Z=7.375\times10^{-20},\qquad \tfrac12(3m_\Lambda+m_\Sigma)=7.418\times10^{-20},
 $$
 
 a discrepancy of $0.58\%$ — the relation satisfied to better than one percent by the physical masses, the standard statement of $\mathrm{SU}(3)$ flavour symmetry's accuracy, and a genuine test because the four masses are independent inputs.
