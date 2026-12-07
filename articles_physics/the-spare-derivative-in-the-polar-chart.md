@@ -183,7 +183,7 @@ The general statement, and it is the article's conclusion in one line. *The orde
 The ordinary fluid is the case in which S4 has a first-order equation and still manufactures nothing, and the reason is worth stating because it fixes what "manufactured" means. The classical equations are the base — *The Skeleton*'s classical layer, in *From the Element to the Fluid Equations* — and they are written on a flow element whose temporal slot carries the constant $ic$:
 
 $$
-\tilde V_\Phi=i c\,e_t+\vec v .
+\tilde V_\Phi=i e_t+\vec v .
 $$
 
 There is no phase coordinate in that element and therefore no coordinate whose equation sits one order below anything. What the classical fluid has instead is a *trajectory*, and the derivative along it is the pairing
@@ -196,7 +196,7 @@ which is the material derivative for every differentiable $f$ and every flow. Eu
 
 The difference from the field is the constant on the temporal slot, and it is the whole difference. When the slot carries a phase, its time derivative is a frequency, the guidance relation is first order in that phase, and differentiating it produces a second-order equation with a force slot to fill. When the slot carries $ic$, the first-order statement is continuity — a divergence of a current — and differentiating a divergence does not produce an acceleration law. The spare derivative is not scarce in the first case and not present at all in the second, and this is the same fact as the empty temporal slot of the count.
 
-The algebra's product says the same thing from the other side. The quaternion product of the flow with the gradient is $c\partial_{r'_t}f-\vec v\cdot\nabla f$, the material derivative with the convective term reversed, and that is why the fluid's natural bilinear is the pairing $\langle\cdot,\cdot\rangle_{\natural}$ and not the product. The product is the operation that, acting on an element, manufactures a law from a first-order statement; a classical fluid cannot use it, and the object that can is the one the fluid will be replaced by.
+The algebra's product says the same thing from the other side. The quaternion product of the flow with the gradient is $\partial_{r'_t}f-\vec v\cdot\nabla f$, the material derivative with the convective term reversed, and that is why the fluid's natural bilinear is the pairing $\langle\cdot,\cdot\rangle_{\natural}$ and not the product. The product is the operation that, acting on an element, manufactures a law from a first-order statement; a classical fluid cannot use it, and the object that can is the one the fluid will be replaced by.
 
 Viscosity is the second classical statement, and it is the opposite failure. The dissipative term has a fixed sign under $t'\mapsto-t'$ while any term manufactured from an action is even under it, so no differentiation of a first-order transport law can produce it; the force is inserted on the right-hand side, with Rayleigh's dissipation function as the symbol of the insertion. So the classical layer exhibits both boundaries of S4 — a first-order equation with nothing below it, and a term with nothing above it — and the two are one absence seen twice: there is no action whose phase could be the spare coordinate.
 

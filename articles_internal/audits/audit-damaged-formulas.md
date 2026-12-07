@@ -379,7 +379,7 @@ and two stray dollars in a page of two-column OCR text, removed because no formu
 ## Further Reading
 
 - [The Trace Migration: The Purge of the Informational Trace](trace-migration.md), internal, for the other mechanical pass of this corpus and the shape of its census.
-- [The Trace Is a Matrix Notion](the-trace-is-a-matrix-notion.md), internal, for the short reading of a symbol that the corpus also had to repair.
+- [The Trace Is a Matrix Notion](../the-trace-is-a-matrix-notion.html), internal, for the short reading of a symbol that the corpus also had to repair.
 - [Exercise: Plane Wave Propagation in a Medium](../../articles_physics/exercise-plane-wave-propagation-in-a-medium.html), for the article where three prose sentences sat inside display blocks and shifted the whole file's pairing.
 - [Matrix Representations and Conventions](../../articles_physics/matrix-representations-conventions.html), for the thirteen fused rows of the matrix conventions, the largest single carrier of the class.
 - [The Eigenspinor: The Lorentz Rotor as a Function of Proper Time](../../articles_physics/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.html), for the eight records where a command was stored as a control character.

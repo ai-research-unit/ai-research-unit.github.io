@@ -168,8 +168,8 @@ $$
 It is loop-suppressed and dimensionless, and it is the model's one anomaly: one species, nothing sums against it.
 
 **The mass term, in numbers.** The coefficient $2m$ is a frequency. For the electron,
-$2m_ec^{2}=2\times1.670\times10^{-23}=3.34\times10^{-23}$,
-which is $2mc^{2}$ with the constant of action at one. The mass term is what breaks the axial symmetry explicitly; the anomaly is
+$2m_e=2\times1.670\times10^{-23}=3.34\times10^{-23}$,
+which is $2m$ with the constant of action at one. The mass term is what breaks the axial symmetry explicitly; the anomaly is
 what breaks it after the mass is taken to zero.
 
 **The algebra's role.** The axial charge's commutator with the pseudoscalar density is the chiral rotation's. Writing
@@ -195,16 +195,16 @@ Write $p$ and $p_2$ for the incoming and outgoing momenta, so that the average $
 
 $$
 \bar w_2\,e_{\imath}\,w\,\vec e_{\mathrm{spt}(\imath)}
-=\frac{(p+p_2)_{\imath}}{2mc}\,\bar w_2\,w
-+\frac{i}{mc}\sum_{\jmath}\varepsilon_{\jmath}\,(p_2-p)_{\jmath}\,\bar w_2\,\Sigma_{\imath\jmath}w,
+=\frac{(p+p_2)_{\imath}}{2m}\,\bar w_2\,w
++\frac{i}{m}\sum_{\jmath}\varepsilon_{\jmath}\,(p_2-p)_{\jmath}\,\bar w_2\,\Sigma_{\imath\jmath}w,
 $$
 
 with the **average momentum in the convection slot** and the **transfer in the spin slot** — the textbook Gordon form, and the statement that the convection term is what the two momenta agree about while the spin term is what they disagree about. The axial companion is the same product with the chirality basis operator attached, $\tilde Q\mapsto-i\tilde Q\vec e_z$, and it reads
 
 $$
 \bar w_2\,e_{\imath}\,w\,\vec e_z\vec e_{\mathrm{spt}(\imath)}
-=\frac{(p_2-p)_{\imath}}{2mc}\,\bar w_2\bigl(-i\,w\,\vec e_z\bigr)
-+\frac{i}{mc}\sum_{\jmath}\varepsilon_{\jmath}\,(p_2+p)_{\jmath}\,\bar w_2\bigl(-i\,\Sigma_{\imath\jmath}w\,\vec e_z\bigr),
+=\frac{(p_2-p)_{\imath}}{2m}\,\bar w_2\bigl(-i\,w\,\vec e_z\bigr)
++\frac{i}{m}\sum_{\jmath}\varepsilon_{\jmath}\,(p_2+p)_{\jmath}\,\bar w_2\bigl(-i\,\Sigma_{\imath\jmath}w\,\vec e_z\bigr),
 $$
 
 where the roles have **swapped**: the transfer now sits in the convection slot and the average in the spin slot.
@@ -264,14 +264,14 @@ vanishes, which is the abelian algebra's content reproduced by the chart.
 **A worked flow.** With $n=5.65\times10^{-75}$ and a drift speed $v=3.34\times10^{-12}$, the current
 is $j=ϙ nv=en v=3.41\times10^{-2}\times5.65\times10^{-75}\times3.34\times10^{-12}=2.60\times10^{-122}$. The
 same numbers give the London scale: with the phase frozen, $\vec j=-(ϙ^{2}n/m)\vec A$, so
-$\nabla^{2}\vec B=(ϙ^{2}n/m)\vec B$ and the penetration depth is $\lambda=c/\omega_p=4.44\times10^{26}$
+$\nabla^{2}\vec B=(ϙ^{2}n/m)\vec B$ and the penetration depth is $\lambda=1/\omega_p=4.44\times10^{26}$
 at this density.
 
 ## Zitterbewegung, and the Two Frequencies
 
 **The claim.** The trembling motion is the interference of the positive- and negative-frequency branches, its frequency is twice the rest-energy phase's rate, and the algebra's sector split does **not** explain it.
 
-**The standard picture.** The velocity operator has eigenvalues $\pm c$, so a Dirac particle has no sharp velocity; a wave packet built from both branches has a mean position carrying a rapid oscillation. For a particle at rest the angular frequency is $2c\,2\pi\nu_m=2mc^{2}=3.34\times10^{-23}$ for the electron, and the amplitude is $1/(2\pi\,2mc)=2.99\times10^{22}$.
+**The standard picture.** The velocity operator has eigenvalues $\pm1$, so a Dirac particle has no sharp velocity; a wave packet built from both branches has a mean position carrying a rapid oscillation. For a particle at rest the trembling frequency is $2\nu_m=2m=3.34\times10^{-23}$ for the electron, and the amplitude is $\lambda_m/4\pi=1/(4\pi m)=4.77\times10^{21}$.
 
 **Why the frequency doubles.** With $\theta_{\mathrm{rst}}=r'_t\,2\pi\nu_m$ the free-evolution phase is $\exp(-i\theta_{\mathrm{rst}})=\cos\theta_{\mathrm{rst}}\,e_t-\sin\theta_{\mathrm{rst}}\,(ie_t)$. The trembling phase is the **square** of that phase, since it is an interference of a branch with its conjugate, so its frequency is twice the sector-rotation frequency. The relation is one of scale and phase, not of identity: the mass sets both rates.
 
@@ -312,7 +312,7 @@ non-abelian coefficient to the loop articles.
 11. The vector-axial bracket. $[Q,j^{5}_\mu]=0$ at equal time.
 12. The polar density. $\rho_Q=ϙ n$ with $n=\psi^{\natural}\psi$.
 13. The phase bracket. $[\varsigma,n]=\frac{i}{2\pi}\delta^{3}$; $[Q,\varsigma]=-iϙ$.
-14. The London depth. $\lambda=c/\omega_p=4.44\times10^{26}$ at $n=5.65\times10^{-75}$.
+14. The London depth. $\lambda=1/\omega_p=4.44\times10^{26}$ at $n=5.65\times10^{-75}$.
 
 ## Summary
 

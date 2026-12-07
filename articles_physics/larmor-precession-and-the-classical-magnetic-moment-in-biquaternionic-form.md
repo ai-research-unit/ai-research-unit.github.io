@@ -13,7 +13,7 @@ This article treats the magnetic moment and its precession as **classical** and 
 
 The biquaternion algebra contributes three things to the classical subject, and they are the reason the article is in this framework rather than in three-vector notation. First, the moment and the field are both pure real quaternions, and a **single quaternion product** yields the two bilinears of the magnetic coupling at once: its scalar part is the energy $-\vec\mu\cdot\vec B$, and its vector part is the torque $\vec\mu\times\vec B$. Second, the precession equation acquires the form of a **commutator**, $d\vec\mu/dr'_t = \tfrac{1}{2}[\vec\mu,\vec\omega_G]$, which is the classical Poisson-bracket evolution realized inside the algebra. Third, the solution is a **rotor conjugation**, $\vec\mu(r'_t) = \tilde u(r'_t)\,\vec\mu(0)\,\tilde u(r'_t)^{*}$, with a unit real quaternion whose half-angle is the same half-angle that appears throughout the series. The third point is what ties this article to the two that follow it: the rotor is the same object in the classical and in the spin-$\tfrac{1}{2}$ description, which is why the classical moment and the intrinsic moment obey the same precession law.
 
-The conventions are those of the foundational articles. The clock is the material length $r'_t=c\,t$, so a precession equation reads $d\vec\mu/dr'_t=c^{-1}\gamma\,\vec\mu\times\vec B$ and the rotor's phase is $\gamma B r'_t/(2c)$; $\vec\omega_L=-\gamma\vec B$ and $\vec\omega_G$ are angular frequencies in $\mathrm{rad}$. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, the quaternion basis is $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$, and the scalar imaginary is $i$ (central, $i^2 = -1$). The material sector is the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ and the informational sector is the Hermitian subspace $\mathbb{B}_{\Psi}$, with $\mathbb{B} = \mathbb{B}_{\Phi} \oplus \mathbb{B}_{\Psi}$. The real-quaternion subspace $\mathbb{B}_{H}$ is the fixed space of complex conjugation, the home of the rotation rotors. The magnetic induction is $\vec B = \mu\vec H$, and the field strength is written in the canonical form $\tilde{F} = i\vec E - c\vec B$ of the article *The Field-Strength Biquaternion and Its Invariants*.
+The conventions are those of the foundational articles. The clock is the material length $r'_t=t$, so a precession equation reads $d\vec\mu/dr'_t=\gamma\,\vec\mu\times\vec B$ and the rotor's phase is $\gamma B r'_t/2$; $\vec\omega_L=-\gamma\vec B$ and $\vec\omega_G$ are angular frequencies in $\mathrm{rad}$. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, the quaternion basis is $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$, and the scalar imaginary is $i$ (central, $i^2 = -1$). The material sector is the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ and the informational sector is the Hermitian subspace $\mathbb{B}_{\Psi}$, with $\mathbb{B} = \mathbb{B}_{\Phi} \oplus \mathbb{B}_{\Psi}$. The real-quaternion subspace $\mathbb{B}_{H}$ is the fixed space of complex conjugation, the home of the rotation rotors. The magnetic induction is $\vec B = \mu\vec H$, and the field strength is written in the canonical form $\tilde{F} = i\vec E - \vec B$ of the article *The Field-Strength Biquaternion and Its Invariants*.
 
 ## The Magnetic Moment of a Current Distribution
 
@@ -49,7 +49,7 @@ $$
 \vec B = B_x \vec e_x + B_y \vec e_y + B_z \vec e_z \in \mathbb{B}_{H} .
 $$
 
-This is the same slot that carries the three real spatial directions $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ of the material coordinate $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$, and it is the slot in which the magnetic field appears in the field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$. The moment and the induction are therefore elements of the *same* real subspace, and their bilinears can be formed with the ordinary quaternion product.
+This is the same slot that carries the three real spatial directions $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ of the material coordinate $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$, and it is the slot in which the magnetic field appears in the field-strength biquaternion $\tilde{F} = i\vec E - \vec B$. The moment and the induction are therefore elements of the *same* real subspace, and their bilinears can be formed with the ordinary quaternion product.
 
 For a pure real quaternion $\vec a$ and a pure real quaternion $\vec b$, the quaternion product splits into a scalar and a vector part,
 
@@ -144,16 +144,16 @@ The magnitude of the moment is likewise conserved, since the equation of motion 
 
 ### Derivation from the Torque
 
-The angular momentum of the system is $\vec S$, and the moment is tied to it by $\vec\mu = \gamma\vec S$. The torque equation $d\vec S/dr'_t = \frac{1}{c}\vec\tau$ becomes
+The angular momentum of the system is $\vec S$, and the moment is tied to it by $\vec\mu = \gamma\vec S$. The torque equation $d\vec S/dr'_t = \vec\tau$ becomes
 
 $$
-d\vec S/dr'_t = \frac{1}{c}\,\vec\mu\times\vec B = \frac{\gamma}{c}\,\vec S\times\vec B,
+d\vec S/dr'_t = \vec\mu\times\vec B = \gamma\,\vec S\times\vec B,
 $$
 
 and multiplying by $\gamma$ gives the equation for the moment itself:
 
 $$
-\boxed{\;d\vec\mu/dr'_t = \frac{\gamma}{c}\,\vec\mu\times\vec B = \frac{1}{c}\,\vec\mu\times\left(\gamma\vec B\right)\;}.
+\boxed{\;d\vec\mu/dr'_t = \gamma\,\vec\mu\times\vec B = \vec\mu\times\left(\gamma\vec B\right)\;}.
 $$
 
 This is the **Larmor equation**. Its content is that the moment precesses about the field direction with angular velocity
@@ -181,15 +181,15 @@ $$
 the Larmor equation reads
 
 $$
-\boxed{\;d\vec\mu/dr'_t = \tfrac{1}{2c}\left[\,\vec\mu,\;\vec\omega_G\,\right]\;}.
+\boxed{\;d\vec\mu/dr'_t = \tfrac{1}{2}\left[\,\vec\mu,\;\vec\omega_G\,\right]\;}.
 $$
 
-The equation of motion is thus an **inner derivation** of the algebra, $d\vec\mu/dr'_t = -\mathrm{ad}_{\vec\omega_G/(2c)}(\vec\mu) = \mathrm{ad}_{\vec\omega_L/(2c)}(\vec\mu)$. The Larmor generator $\vec\omega_G$ is the negative of the angular velocity $\vec\omega_L = -\gamma\vec B$ of the precession: the first is the element written in the bracket, the second generates the derivation, and the two are listed separately in the notation table. Its antisymmetry is manifest — a commutator changes sign when its arguments are exchanged — and its doubled scalar part vanishes, $2\,\mathrm{Sc}[\vec\mu,\vec\omega_G] = 0$, which is the algebraic statement that the rotation preserves the biquaternion norm.
+The equation of motion is thus an **inner derivation** of the algebra, $d\vec\mu/dr'_t = -\mathrm{ad}_{\vec\omega_G/2}(\vec\mu) = \mathrm{ad}_{\vec\omega_L/2}(\vec\mu)$. The Larmor generator $\vec\omega_G$ is the negative of the angular velocity $\vec\omega_L = -\gamma\vec B$ of the precession: the first is the element written in the bracket, the second generates the derivation, and the two are listed separately in the notation table. Its antisymmetry is manifest — a commutator changes sign when its arguments are exchanged — and its doubled scalar part vanishes, $2\,\mathrm{Sc}[\vec\mu,\vec\omega_G] = 0$, which is the algebraic statement that the rotation preserves the biquaternion norm.
 
-This is the classical bracket form of the dynamics. The Hamiltonian of the moment in the field is $H = -\gamma\,\vec S\cdot\vec B$, and the classical evolution of any observable is $c\,df/dr'_t = \{f,H\}$; the companion article *Similitudes Between the Poisson Bracket and the Quantum Commutator* shows that the components of angular momentum satisfy $\{S_i,S_j\} = \epsilon_{\imath\jmath\ell}S_{\imath}$, from which
+This is the classical bracket form of the dynamics. The Hamiltonian of the moment in the field is $H = -\gamma\,\vec S\cdot\vec B$, and the classical evolution of any observable is $df/dr'_t = \{f,H\}$; the companion article *Similitudes Between the Poisson Bracket and the Quantum Commutator* shows that the components of angular momentum satisfy $\{S_i,S_j\} = \epsilon_{\imath\jmath\ell}S_{\imath}$, from which
 
 $$
-c\,dS_{i}/dr'_t = \{S_i,H\} = -\gamma B_j\,\{S_i,S_j\} = -\gamma B_j\,\epsilon_{\imath\jmath\ell}S_{\imath} = \gamma\,(\vec S\times\vec B)_i,
+dS_{i}/dr'_t = \{S_i,H\} = -\gamma B_j\,\{S_i,S_j\} = -\gamma B_j\,\epsilon_{\imath\jmath\ell}S_{\imath} = \gamma\,(\vec S\times\vec B)_i,
 $$
 
 which is the Larmor equation again. The biquaternion commutator $\tfrac{1}{2}[\vec\mu,\vec\omega_G]$ is that Poisson bracket written in the algebra, and it is the same bracket that the quantum article realizes as $[\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}] =i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,k}$.
@@ -238,13 +238,13 @@ The Larmor precession is the rotor conjugation
 $$
 \boxed{\;\vec\mu(r'_t) = \tilde u_L(r'_t)\,\vec\mu(0)\,\tilde u_L(r'_t)^{*},
 \qquad
-\tilde u_L(r'_t) = \exp\!\left(-\,\frac{\gamma B r'_t}{2\,c}\,\vec u_{B,k} \vec e_{\imath}\right)\;},
+\tilde u_L(r'_t) = \exp\!\left(-\,\frac{\gamma B r'_t}{2}\,\vec u_{B,k} \vec e_{\imath}\right)\;},
 $$
 
 with $\vec u_B = \vec B/B$ the field direction. Differentiating the rotor gives
 
 $$
-c\,d\tilde u_L/dr'_t = -\,\frac{\gamma B}{2}\,\vec u_{B,k} \vec e_{\imath}\,\tilde u_L
+d\tilde u_L/dr'_t = -\,\frac{\gamma B}{2}\,\vec u_{B,k} \vec e_{\imath}\,\tilde u_L
 = -\,\frac{1}{2}\,\vec\omega_G\,\tilde u_L,
 \qquad \vec\omega_G = \gamma\,\vec B,
 $$
@@ -269,15 +269,15 @@ The rotor $\tilde u_L(r'_t)$ rotates by the angle $-\gamma B r'_t$ about $\vec u
 
 ### The Rotating Frame
 
-The precession law has a second interpretation, which is the content of the **Larmor theorem**. Consider a frame rotating with angular velocity $\vec\Omega$ with respect to the laboratory, and let $\vec\mu_{\rm rot}$ be the moment as seen in that frame. The moment in the laboratory is obtained by the rotor of the frame, $\vec\mu = \tilde u_\Omega\,\vec\mu_{\rm rot}\,\tilde u_\Omega^{*}$ with $\tilde u_\Omega = \exp(\tfrac{\Omega r'_t}{2\,c}\,\vec u_{\Omega,k} \vec e_{\imath})$, and the derivative separates into the frame's own rotation and the additional motion seen in the frame,
+The precession law has a second interpretation, which is the content of the **Larmor theorem**. Consider a frame rotating with angular velocity $\vec\Omega$ with respect to the laboratory, and let $\vec\mu_{\rm rot}$ be the moment as seen in that frame. The moment in the laboratory is obtained by the rotor of the frame, $\vec\mu = \tilde u_\Omega\,\vec\mu_{\rm rot}\,\tilde u_\Omega^{*}$ with $\tilde u_\Omega = \exp(\tfrac{\Omega r'_t}{2}\,\vec u_{\Omega,k} \vec e_{\imath})$, and the derivative separates into the frame's own rotation and the additional motion seen in the frame,
 
 $$
-d\vec\mu/dr'_t = \tfrac{1}{2c}\left[\vec\Omega,\vec\mu\right]
+d\vec\mu/dr'_t = \tfrac{1}{2}\left[\vec\Omega,\vec\mu\right]
 + \tilde u_\Omega\left(d\vec\mu_{\rm rot}/dr'_t\right)\tilde u_\Omega^{*} ,
 \qquad \vec\Omega = \sum_{\imath\in\{x,y,z\}} \Omega_{\imath} \vec e_{\imath} .
 $$
 
-Substituting the Larmor equation $d\vec\mu/dr'_t = \tfrac{1}{2c}[\vec\mu,\vec\omega_G]$ and collecting the generator of the frame's own motion gives
+Substituting the Larmor equation $d\vec\mu/dr'_t = \tfrac{1}{2}[\vec\mu,\vec\omega_G]$ and collecting the generator of the frame's own motion gives
 
 $$
 \tilde u_\Omega\,d\vec\mu_{\rm rot}/dr'_t\,\tilde u_\Omega^{*}
@@ -319,7 +319,7 @@ $$
 where $ϙ$ and $m$ are the charge and mass of the carrier. For a purely orbital or convective current, the classical theorem of the next article gives $\gamma = ϙ/2m$, that is $g = 1$; for an intrinsic moment, the same articles give $\gamma = ϙ/m$, that is $g = 2$. The Larmor frequency is then $\omega_L = |g|\,|ϙ|B/2m$ for the spin, and one Bohr magneton,
 
 $$
-\mu_B = \frac{e c1/\nu_{m_e}}{2} = 1.624\times10^{20},
+\mu_B = \frac{e\,1/\nu_{m_e}}{4\pi} = 1.624\times10^{20},
 $$
 
 Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_ec}$ is the electron mass length.
@@ -375,7 +375,7 @@ that is, $\tfrac58$ uniformly through the sphere and $\tfrac38$ on a thin shell.
 ## Relation to the Quantum Treatment
 
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
 The two treatments agree because they are the same rotor. The classical moment of this article lives in $\mathbb{B}_{H}$ as a real pure quaternion and is rotated by $\tilde u_L(r'_t) = \exp(-\tfrac{1}{2}\gamma B r'_t\,\vec u_{B,k} \vec e_{\imath})$; the quantum state lives in $\mathbb{B}_{\Psi}$ and is rotated by $\tilde{U}(r'_t)$, whose vector part is the same unit real quaternion. The factor $i$ that separates the two representatives is the sector exchange, not a physical difference. What the quantum treatment adds is the Born rule and the state; what this article adds is that the precession needs neither, because the moment of a classical current distribution obeys the same Larmor equation as the mean spin. The two are different derivations of one motion, and the classical one is the subject of this subcategory.
 
@@ -392,14 +392,14 @@ so that the energy is $E = \mathrm{Sc}(\vec\mu\vec B) = -\vec\mu\cdot\vec B$ and
 The torque equation for a moment tied to an angular momentum by $\vec\mu = \gamma\vec S$ is the **Larmor equation**
 
 $$
-\boxed{\;d\vec\mu/dr'_t = \frac{\gamma}{c}\,\vec\mu\times\vec B,
+\boxed{\;d\vec\mu/dr'_t = \gamma\,\vec\mu\times\vec B,
 \qquad \vec\omega_L = -\,\gamma\,\vec B\;},
 $$
 
 which in the algebra is the commutator
 
 $$
-d\vec\mu/dr'_t = \tfrac{1}{2c}\left[\vec\mu,\vec\omega_G\right],
+d\vec\mu/dr'_t = \tfrac{1}{2}\left[\vec\mu,\vec\omega_G\right],
 \qquad \vec\omega_G = \gamma\,\vec B.
 $$
 
@@ -408,7 +408,7 @@ The equation is solved by the **rotor conjugation**
 $$
 \vec\mu(r'_t) = \tilde u_L(r'_t)\,\vec\mu(0)\,\tilde u_L(r'_t)^{*},
 \qquad
-\tilde u_L(r'_t) = \exp\!\left(-\,\frac{\gamma B r'_t}{2\,c}\,\vec u_{B,k} \vec e_{\imath}\right),
+\tilde u_L(r'_t) = \exp\!\left(-\,\frac{\gamma B r'_t}{2}\,\vec u_{B,k} \vec e_{\imath}\right),
 $$
 
 with $\tilde u_L$ a unit real quaternion; the moment turns through $\gamma B r'_t$ while the rotor turns through half that angle, the double-cover half-angle of the algebra. The biquaternion norm $\langle\vec\mu\rangle_{\natural}$ and the energy $E$ are conserved, so the moment precesses on a cone about the field at the Larmor frequency $\omega_L = |\gamma|B$. The **Larmor theorem** states that in a frame rotating at $\vec\Omega = -\gamma\vec B$ the moment is at rest; the generator of the motion in that frame is the sum $\vec\omega_G + \vec\Omega$ of the Larmor and frame generators, whose corresponding angular velocity is the difference $\vec\omega_L - \vec\Omega$, and the theorem is exact for a single moment in a uniform field.
@@ -427,7 +427,7 @@ The gyromagnetic ratio is $\gamma = g\,ϙ/2m$, with $g = 1$ for a convective mom
 | $\vec\mu = \sum_{\imath\in\{x,y,z\}} \mu_{\imath} \vec e_{\imath}$ | Classical magnetic moment (pure real quaternion) |
 | $i\,\vec\mu = \mu_{\imath}\,i \vec e_{\imath}$ | Intrinsic moment's informational-sector representative |
 | $\vec B = \sum_{\imath\in\{x,y,z\}} B_{\imath} \vec e_{\imath} = \mu\vec H$ | Magnetic induction (pure real quaternion) |
-| $\tilde{F} = i\vec E - c\vec B$ | Field-strength biquaternion |
+| $\tilde{F} = i\vec E - \vec B$ | Field-strength biquaternion |
 | $\vec j, \rho_c, \rho_m$ | Current density; charge and mass densities |
 | $\mathcal{M}_{ij} = \int\rho_c(r^2\delta_{ij}-r_ir_j)$ | Charge inertia tensor |
 | $I_{ij} = \int\rho_m(r^2\delta_{ij}-r_ir_j)$ | Mass inertia tensor |
@@ -441,7 +441,7 @@ The gyromagnetic ratio is $\gamma = g\,ϙ/2m$, with $g = 1$ for a convective mom
 | $\vec\mu(r'_t) = \tilde u_L\vec\mu(0)\tilde u_L^{*}$ | Precession as rotor conjugation |
 | $E = -\vec\mu\cdot\vec B = \mathrm{Sc}(\vec\mu\vec B)$ | Magnetic energy |
 | $\vec\tau = \vec\mu\times\vec B = \mathrm{Vect}(\vec\mu\vec B)$ | Magnetic torque |
-| $\mu_B = ec\dfrac{1}{4\pi\nu_{m_e}}$ | Bohr magneton |
+| $\mu_B = e\dfrac{1}{4\pi\nu_{m_e}}$ | Bohr magneton |
 
 ## Further Reading
 

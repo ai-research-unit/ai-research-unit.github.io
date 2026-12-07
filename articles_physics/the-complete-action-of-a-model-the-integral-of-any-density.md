@@ -52,10 +52,10 @@ and each of the four is a length, a count of Planck lengths. The temporal coordi
 The action is one integral of the density, and it is written here once.
 
 $$
-S=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L .
+S=\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L .
 $$
 
-Four things stand in that display, and each is a choice that the rest of the article uses.
+Three things stand in that display, and each is a choice that the rest of the article uses.
 
 | the piece | what it is | where it is fixed |
 |---|---|---|
@@ -68,7 +68,7 @@ The older writing is the same number. With $d^{4}x=dt'\,d^{3}r=(dr'_{t})\,d^{3}r
 The integral is linear, and that is the whole of the first statement. For any finite set of rows $\mathcal L=\sum_{k}\mathcal L^{(k)}$,
 
 $$
-S=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\sum_{k}\mathcal L^{(k)}=\sum_{k}\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L^{(k)}=\sum_{k}S^{(k)} .
+S=\int_{\Omega}d^{4}r_{\Phi}\sum_{k}\mathcal L^{(k)}=\sum_{k}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L^{(k)}=\sum_{k}S^{(k)} .
 $$
 
 No coefficient is changed by the integration, no row is added by it, and no row is removed by it. A reader who counts on the action counts on the same rows as a reader who counts on the density; the only thing the integral does to a count is leave it alone. That is why the counts of the model articles are stated once, in the density, and quoted without re-derivation in the action.
@@ -81,7 +81,7 @@ A density of any order goes in. The corpus's densities carry first derivatives a
 
 What the square brackets mean. $[X]$ is the dimension of $X$ and not its value, and the dimension is named after the quantity: $[r_{x}]=\text{length}$. Action is a dimension in its own right, the one in which $h$ is quoted, and it is not a derived name for something else in the table.
 
-The three factors, taken one at a time. The measure is one factor per coordinate, each a length:
+The two factors, taken one at a time. The measure is one factor per coordinate, each a length:
 
 $$
 [d^{4}r_{\Phi}]=[dr'_{t}]\,[dr_{x}]\,[dr_{y}]\,[dr_{z}]=L^{4}.
@@ -173,8 +173,8 @@ A functional rather than a function. The density at $r$ knows the fields at $r$;
 **A variational principle.** Varying the field, $\tilde\Xi\mapsto\tilde\Xi+\delta\tilde\Xi$, and integrating by parts once,
 
 $$
-\delta S=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\left[\frac{\partial\mathcal L}{\partial\tilde\Xi}-\sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial r_{\imath}}\frac{\partial\mathcal L}{\partial\bigl(\frac{\partial\tilde\Xi}{\partial r_{\imath}}\bigr)}\right]\delta\tilde\Xi
-\;+\;\frac{1}{c}\int_{\partial\Omega}d^{3}\sigma_{\imath}\;n_{\imath}\,\varepsilon_{\imath}\,\frac{\partial\mathcal L}{\partial\bigl(\frac{\partial\tilde\Xi}{\partial r_{\imath}}\bigr)}\,\delta\tilde\Xi ,
+\delta S=\int_{\Omega}d^{4}r_{\Phi}\left[\frac{\partial\mathcal L}{\partial\tilde\Xi}-\sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial r_{\imath}}\frac{\partial\mathcal L}{\partial\bigl(\frac{\partial\tilde\Xi}{\partial r_{\imath}}\bigr)}\right]\delta\tilde\Xi
+\;+\;\int_{\partial\Omega}d^{3}\sigma_{\imath}\;n_{\imath}\,\varepsilon_{\imath}\,\frac{\partial\mathcal L}{\partial\bigl(\frac{\partial\tilde\Xi}{\partial r_{\imath}}\bigr)}\,\delta\tilde\Xi ,
 $$
 
 with $n_{\imath}$ the outward normal of the boundary and $d^{3}\sigma_{\imath}$ its surface element. For variations that vanish on $\partial\Omega$ the surface term is zero, and $\delta S=0$ for every such variation gives
@@ -210,7 +210,7 @@ $$
 then
 
 $$
-\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L_{\mathrm{div}}=\frac{1}{c}\int_{\partial\Omega}d^{3}\sigma_{\imath}\;n_{\imath}\,\varepsilon_{\imath}V_{\imath},
+\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L_{\mathrm{div}}=\int_{\partial\Omega}d^{3}\sigma_{\imath}\;n_{\imath}\,\varepsilon_{\imath}V_{\imath},
 $$
 
 by Gauss, and the right-hand side is a functional of the boundary values only. So a divergence can be added to a density without changing the equations of motion, and two densities that differ by a divergence are called equivalent.
@@ -222,7 +222,7 @@ The three consequences, and the third is a warning. First, the equation of motio
 The zero is not always free to be chosen arbitrarily, and that is the case worth stating. Suppose a density's integral takes values in a discrete set rather than a continuum. Then the additive constant is fixed by the requirement that the set be the integers, and the one density that does this is the topological density,
 
 $$
-\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\sum_{\imath}\varepsilon_{\imath}\frac{\partial K_{\imath}}{\partial r_{\imath}}\;\propto\;n,
+\int_{\Omega}d^{4}r_{\Phi}\;\sum_{\imath}\varepsilon_{\imath}\frac{\partial K_{\imath}}{\partial r_{\imath}}\;\propto\;n,
 \qquad n\in\mathbb{Z},
 $$
 
@@ -255,7 +255,7 @@ Every model in this corpus is an effective one, and its density is a truncation.
 **The truncation.** A density is organised by the mass grading, and a truncation is the part of it up to some dimension:
 
 $$
-S^{(4)}=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L^{(4)},
+S^{(4)}=\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L^{(4)},
 $$
 
 with $\mathcal L^{(4)}$ the rows of dimension four and below. This is the object the model articles call the complete action, and the word complete has their scope: complete at dimension four, in the stated gauge, for the stated content.
@@ -263,7 +263,7 @@ with $\mathcal L^{(4)}$ the rows of dimension four and below. This is the object
 **The tower.** The full density is the truncation plus everything above it,
 
 $$
-S=S^{(4)}+\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\sum_{d\geq5}\mathcal L^{(d)},
+S=S^{(4)}+\int_{\Omega}d^{4}r_{\Phi}\sum_{d\geq5}\mathcal L^{(d)},
 $$
 
 and the sum is formal: each term is a higher-dimension operator with a coefficient carrying the inverse power of a scale that makes its dimension come out right. Two statements hold of the tower and are worth separating. Its terms **change the value of $S$**, because they are rows like any other and the integral is linear. Its terms **leave the dimension of $S$ alone**, because every row of the sum is a density of the same dimension by construction. So the value is not stable and the dimension is, and a reader who checks the dimension of one truncation has checked the dimension of every member of the tower.
@@ -277,7 +277,7 @@ The same integral, two densities, and the counts that differ because the models 
 **The Standard Model.** With $\mathcal L^{(4)}_{\mathrm{SM}}$ the broken-phase density of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html),
 
 $$
-S_{\mathrm{SM}}=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L^{(4)}_{\mathrm{SM}},
+S_{\mathrm{SM}}=\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L^{(4)}_{\mathrm{SM}},
 $$
 
 an integral of eight lines, forty-nine rows, fifty-three vertices, five spin blocks, twenty folded row groups and nineteen parameters. Every one of those numbers is the density's, and the integral changes none of them; what it supplies is the functional, the variational principle that returns the field equations, the phase whose ratio to $h$ is a pure number, and the boundary term of §*Boundary Terms and the Zero*. The article that works the instance through, check by check, is [The Complete Action of the Standard Model](the-complete-action-of-the-standard-model-the-integral-of-the-density.html).
@@ -285,7 +285,7 @@ an integral of eight lines, forty-nine rows, fifty-three vertices, five spin blo
 **The primordial model.** With $\mathcal L^{(4)}_{\mathrm{PMEFT}}$ the density above $M_{\mathrm{VR}}$ of [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html),
 
 $$
-S_{\mathrm{PM}}=\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L^{(4)}_{\mathrm{PMEFT}},
+S_{\mathrm{PM}}=\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L^{(4)}_{\mathrm{PMEFT}},
 $$
 
 an integral of eleven structures, seven vertex types and ten constants, with its own vacuum angle in place of the theta angle. Not one step of this article differs between the two instances, and that is the test of whether the article is general: every sentence above holds of both, and each model supplies only its rows. Each instance also carries what only an instance can — the integrand written once, the dimension checked row by row against its own fields, its own angle and its own tower — and neither repeats the definition, the measure, the boundary argument or the zero, which are this article's.

@@ -363,7 +363,7 @@ $$
 \frac{1}{2\pi\nu_m},
 $$
 
-which is $9.5316\times10^{21}$ for the electron. The full turn is $2\pi$ times as long, $\lambda_m=1/\nu_m=h/(mc)=5.9881\times10^{22}$, and only the full turn is called the Compton wavelength. Every statement of this section is the first of those numbers read another way.
+which is $9.5316\times10^{21}$ for the electron. The full turn is $2\pi$ times as long, $\lambda_m=1/\nu_m=h/m=5.9881\times10^{22}$, and only the full turn is called the Compton wavelength. Every statement of this section is the first of those numbers read another way.
 
 **One radian is the form the exponents use.** The phase of a plane wave is written as an angle, and an angle counts radians, so the length that enters every exponent is the turn divided by $2\pi$. No shorter length is given a letter of its own: the rule is in [*Physics Units and the Original Planck Units*](physics-units-and-the-original-planck-units.html).
 
@@ -546,7 +546,7 @@ That is the definition, and it is the form in which the number enters every equa
 
 One radian per inverse wave number. Walk along the direction of motion. The phase turns by one radian for every distance $1/(2\pi\nu_{\Phi})$ travelled, and by a full turn for every $1/\nu_{\Phi}$. The angular wave number counts radians per unit length and the spectroscopic one counts wavelengths per unit length.
 
-The state is a clock and a ruler at once. The temporal part of the same phase is fixed by the energy wave number, and the ratio of the two is the inverse of the speed: the phase advances one radian in space per $1/(2\pi\nu_{\Phi})$ and one radian in time per $1/(2\pi \nu_t^{\prime})$, so the crests move at $\nu_t^{\prime}/\nu_{\Phi}=c/v$. That superluminal number is the phase velocity, and §*The Energy Wave Number* reads it.
+The state is a clock and a ruler at once. The temporal part of the same phase is fixed by the energy wave number, and the ratio of the two is the inverse of the speed: the phase advances one radian in space per $1/(2\pi\nu_{\Phi})$ and one radian in time per $1/(2\pi \nu_t^{\prime})$, so the crests move at $\nu_t^{\prime}/\nu_{\Phi}=1/v$. That superluminal number is the phase velocity, and §*The Energy Wave Number* reads it.
 
 A change of momentum is a change of the winding. Multiply the momentum by two and the wave number doubles. There is no other content in the definition, which is why the momentum wave number is the easiest of the three to change and the hardest to mistake for a property of the particle.
 

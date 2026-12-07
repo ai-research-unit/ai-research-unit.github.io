@@ -2,6 +2,27 @@
 
 Internal working note, 2026-12-06. Instructions for the agent doing the migration. One article pair at a time.
 
+## Status, 2026-12-07 — read this, then the rest
+
+**The physics tree is migrated.** `migration_sweep.py --all` reads **2 230 files, 7 failing, 317 hard shapes — every
+one of the seven inside an exempt page**, and zero in either physics directory outside the two exempt pairs. The title
+and slug pass is closed (four pairs renamed, eight redirects). **What remains is not the physics corpus.** In order:
+
+| # | remaining | size | what it needs |
+|---|---|---|---|
+| 1 | **the letter $c$** | **797 open files, 2 069 working sites, 2 907 names** (`migration_c_scan.py --all`); four pages and two repairs done on 2026-12-07 (§*The $c$ queue opened*) | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read |
+| 2 | **bare dimensionful numbers** | 543 `mixed` lines, none hard | a reader pass; the last thing to do, not the first |
+| 3 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
+| 4 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
+| 5 | **the seven exemptions** | 7 files | review debt: each reason is falsifiable in one sentence |
+| 6 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
+
+**The corpus is still being written.** One note (`the-classical-and-the-quantum-are-two-derivatives-of-one-function`)
+was rewritten at 19:21 after being converted at 19:12, and had to be converted a second time in the same hour; three
+physics articles arrived in the same window and passed the sweep unchanged. **A zero is a snapshot**: re-run the sweep
+at the head of every session before believing any count in this note, and re-check that note first — it is the one file
+whose author is editing while it is migrated.
+
 ## Read These First
 
 - [Physics Units and the Original Planck Units](../articles_physics/physics-units-and-the-original-planck-units.html) — **the authority.** §*The Physics Dimensions*, §*The Original Planck Units: The 1899 Set* (the rule, the scales, the conversion entries), and the object table that gives the Planck unit of every object the corpus writes.
@@ -2453,6 +2474,182 @@ The eighth failing file was `the-log-is-the-classical-limit-operator.md`, a new 
 sentence and one `$\hbar$` in a phrase about loop order. It took the sentence and reads "one loop order" now — the
 constant was doing no work there, so the page no longer needs the exemption question asked of it.
 
+### The provenance and the links — 2026-12-07, evening
+
+Two debts were paid in this pass, and they turned out to be one debt seen from two sides. **The corpus was reorganised
+into `archives/<Section>/` and two classes of pointer kept the layout it had before**: the `**Source.**` lines of the
+internal summaries, which named `articles_physics/<slug>.md` for pages that had been archived, and the cross-links
+inside archived pages, which named a sibling `../articles_physics/<slug>.html` one directory too shallow. Neither is a
+migration defect; both are what a move leaves behind when the mover is a script and the pointers are prose.
+
+**The provenance lines — 72 dead slugs, 66 closed.** 59 were path drift, decided by an exact stem match: the file is
+the same file, at `articles_internal/archives/<Section>/`, and the citation now says so. Seven were decided by an H1:
+four are the article's own title with its subtitle restored (`the-field-strength-as-1-0-oplus-0-1` is
+*The Field Strength as the Sum of Two Self-Dual Halves: $(1,0)\oplus(0,1)$*), two are a spelling the archive folder
+makes in words (`b-otimes-b` → `b-tensor-b`), and one is a **correction** — the hydrogen atom's *relativistic* case had
+been pointed at the *non-relativistic* twin, the opposite limit, while the relativistic article exists in the archive
+under the exact dead stem. **Seven stay dead on purpose**: the vacuum-restructuring, electroweak and strong-interaction
+summaries were assembled from sections of articles later merged or dropped, and their `**Source.**` lines name a
+composition that exists nowhere. Each of the seven carries its reason in
+`migration-reports/provenance-candidates.md`, which is now a record of decisions rather than a work list.
+
+**The links — 88 dead targets in 161 sites, now 4 in 7.** Three classes, three fixes, all mechanical once the cause was
+named: 51 `.md` cross-links became `.html` (a markdown link is a link to the *source*, and the site publishes pages);
+35 archived pages had their sibling links lifted one directory (`../articles_physics/x.html` → `x.html`, where `x` is
+the archived file beside them); and 18 more `archives/articles_physics[_simplified]/x.html` references were resolved by
+stem to the section folder the file actually sits in. **What is left is four genuinely absent articles** — one cited
+by four pages, three by one each — plus a stale `.md` reference in an audit note. None is a rename; none has a live
+target; all four are recorded here rather than papered over.
+
+**One note arrived while the pass ran, and one was withdrawn.** The corpus is being written as it is migrated, so a
+zero is a snapshot, and it moves in both directions:
+
+| note | what happened | what was done |
+|---|---|---|
+| `the-log-is-the-classical-limit-operator` | rewritten to 48 KB mid-pass; seven `$\hbar$` in a table cell and a paragraph that called loop order "the powers of $\hbar$" | "orders of the action separate" and "the order is the loop count"; **0 hard** |
+| `the-classical-and-the-quantum-are-two-derivatives-of-one-function` | appeared at 19:00 as `the-product-is-primary-…`, converted, then **renamed by its author mid-pass**; the renamed file carries the same two $\hbar$ lines and no sentence | converted in both addresses: sentence inserted, the perturbative axis restated as loop order, **0 hard**. The page is being written while it is migrated — **re-check it at the head of the next session** |
+
+For the log note the shape is the same as the physics pass, in a note rather than an article: **the constant is doing no
+work in the sentence, only in the notation**, so the sentence goes and the meaning stays.
+
+| reading | before this pass | after |
+|---|---|---|
+| files in scope / failing (`migration_sweep.py --all`) | 2 229 / 7 | **2 230 / 7, all exempt** |
+| hard shapes | 317 | **317, all inside the seven exempt files** |
+| `hbar` shapes | 243 | **243** |
+| files carrying the convention sentence | 612 | **613** |
+| dead `**Source.**` slugs | 72 | **7** |
+| dead deployed link targets / sites | 88 / 161 | **4 / 7** |
+| `check_redirects()` | 44 entries | **44, 0 dead, 0 shadowing** |
+
+**The rule the pass leaves behind, because it is the one that was missing.** A dead pointer is repaired only when the
+live file is *identified* — an exact stem match, or an H1 that is the dead slug read as prose — and never when it is
+merely *similar*. A similarity score finds the page to read; it is not evidence for writing the pointer. The seven that
+stay dead are the price of holding that line, and they are cheaper than seven plausible wrong citations.
+
+### The $c$ queue opened — 2026-12-07, night: one blocker, one half-converted exemplar, and two in three are names
+
+The $c$ queue was opened this pass. It produced four converted pages, one repaired exemplar, one resolved blocker, two
+arithmetic corrections, and a measurement that changes how the queue should be worked: **the open row is mostly a
+name, and a page — not a site — is the unit of the work.**
+
+**What was converted.** Every site below was read in its display and its sentence; the number beside it was recomputed
+before the letter was deleted.
+
+| page | census sites | what the letter was doing | what the conversion did |
+|---|---|---|---|
+| `the-complete-action-of-a-model-the-integral-of-any-density` + mirror | 10 in nine displays | the conversion `1/c` in front of every integral | deleted; the display is `S=\int d^{4}r_{\Phi}\mathcal L`, and "four pieces"/"three factors" became three/two |
+| `larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form` | 23 | the material clock `r'_t=c\,t`, the `1/c` in every precession equation, `-c\vec B` in the field-strength biquaternion, one Bohr-magneton display and its notation row | `r'_t=t`; every `1/c` deleted; `\tilde F=i\vec E-\vec B`; `\mu_B` written once and made consistent |
+| `the-current-algebra-of-electrodynamics-…-polar-chart` | 15 | the speed in `2m_ec^{2}`, `(p+p_2)/2mc`, `\lambda=c/\omega_p`, `\pm c`, and the zitterbewegung display | converted to `2m_e`, `/2m`, `1/\omega_p`, `\pm1`; **the page's `c=1` is the Schwinger central charge and was left standing** |
+| `the-three-wavenumbers-of-a-particle` | 2 | `h/(mc)` for the Compton length, `c/v` for the phase velocity | `h/m`, `1/v` — the pair's last two sites, and the runbook's first queue entry |
+| `the-spare-derivative-in-the-polar-chart` | 2 | `i c\,e_t` in the flow, `c\,\partial_{r'_t}` in the product | `i\,e_t`, `\partial_{r'_t}` |
+| `the-reverse-madelung-map-fluid-to-nonlinear-wave` | 1 | `c/(2\pi\nu_m)`, the action per unit mass | `1/(2\pi\nu_m)` |
+
+**The census's open work fell 2 120 → 2 069, the open files 800 → 797** — six pages, and the number barely moves. That
+ratio is the finding, not a disappointment; see the sample below.
+
+**The blocker is resolved, and by the cheaper of the two options.** §*D6* said no $c$ queue should run past
+`articles_internal/vacuum-value-normalization-energy-mass-wave-number-and-length.md` until a decision was made between
+marking it superseded and archiving it. It is **marked superseded**: one paragraph under the H1, before the argument,
+saying that the corpus convention is the Original Planck Units, that this page's six rules are the scheme those units
+replaced, that rule 6 ("no constant is set to one") is the *old* rule, and that the arithmetic is kept as the reason
+the page survives. **No display, table or rule was touched** — its 75 counted shapes stand, and they are now labelled
+as history rather than contradicting the corpus silently. The third option the note warned against — converting the
+displays and leaving the rules — was not taken and must not be.
+
+**The exemplar was half-converted, and the note had already called it closed.** §*D5* records
+`the-complete-action-of-a-model…` as "the first of the two constant-carrying pages closed". It was not. Its boxed H1
+display and §*The integral is the action* read `S=\int d^{4}r_{\Phi}\mathcal L` with `[S]=ML^{3}T^{-2}=1`, while
+§*The Expression*, the linearity display, the variation, the divergence, the winding-number display, the truncation,
+the tower and both instances still carried `\frac{1}{c}`. **Two definitions of the action, one page apart, in the page
+the note offers as the pattern.** Ten factors were deleted and the two counting sentences that had counted the deleted
+piece were corrected ("Four things" → "Three things"; "The three factors" → "The two factors"), and its simplified
+mirror's heading "*The expression, and the four pieces in it*" and its kept-list line now say three.
+
+The lesson is not that a page was missed; it is that **a page is closed when its last display agrees with its first**,
+and neither the sweep nor the census can see that. The reader's check is one line:
+
+```bash
+grep -c '\\frac{1}{c}' FILE && grep -n 'S=\\int' FILE | head -2
+```
+
+**Two arithmetic debts the $c$ pass exposed, both of the $2\pi$ class, both older than the migration.**
+
+- **`larmor-precession`, the Bohr magneton.** The body display read `\mu_B=\frac{e\,c\,1/\nu_{m_e}}{2}` and the
+  notation table read `\mu_B=ec\frac{1}{4\pi\nu_{m_e}}`. With the page's own definition
+  `1/(2\pi\nu_{m_e})=1/(2\pi m_ec)` — so `\nu=m` and `1/\nu=1/m` — the first gives `e/(4\pi m)=1.624\times10^{20}`
+  with `e=\sqrt\alpha`, which is the number the page quotes and the number
+  `the-aharonov-casher-effect…` quotes independently; the second is `2\pi` smaller. **The notation row carried the
+  error**, and it is now `e\frac{1}{4\pi\nu_{m_e}}` with no `c`.
+- **`the-current-algebra`, the zitterbewegung.** The sentence read `2c\,2\pi\nu_m=2mc^{2}=3.34\times10^{-23}` and
+  `1/(2\pi\,2mc)=2.99\times10^{22}`. The first closes only if `c=1/2\pi` — the constant of action, not the speed —
+  and the second is `1/(2m)`, not `1/(4\pi m)`; the page's own summary says the amplitude is the Compton wavelength
+  over `4\pi`, which is `4.77\times10^{21}`. It now reads `2\nu_m=2m=3.34\times10^{-23}` and
+  `\lambda_m/4\pi=1/(4\pi m)=4.77\times10^{21}`.
+
+**The rule both debts teach: a $c$ conversion must re-derive the number it sits beside.** A factor of $2\pi$ hides
+inside the letter whenever the letter is $\hbar$ spelled $c$, and the two are indistinguishable by shape — the
+conversion is the moment to check which one is meant, because it is the only moment a reader is looking at both.
+
+**The finding: two open pages in three hold no speed at all.** Eighteen open files were drawn at random and read
+(`random.seed(7)`; the sample is reproducible from `migration_c_scan.py --json`). Five needed an edit. Twelve were a
+letter doing another job entirely:
+
+| page (abbreviated) | sites | what $c$ is | edit |
+|---|---|---|---|
+| `fock-space-and-creation-annihilation-operators…` | 6 | the commutator's constant, `[a_{\mathrm{fop}},a^{\dagger}]=c\,e_t` with `c=0` | none |
+| `the-symmetric-diagonal-frame-of-the-fifteen` | 7 | a variable in a linear system, `a+b+2c=8`, `(a,b,c)=(1,1,3)` | none |
+| `minimal-coupling-at-one-loop-…-standard-model…` | 13 | a coefficient, `c=49/30` | none |
+| `structure-SU3-worked-cases` | 11 | a matrix and a rank, `c=\tfrac12(\cdot)`, `\ell=\operatorname{rank}c` | none |
+| `the-solutions-of-the-case-with-no-force` | 3 | a time-dependent scalar, `\Xi=c(t)\,\mathbb{1}` | none |
+| `the-two-sectors-…-four-bridges` | 6 | charge conjugation, `c(\tilde Q)^{*}=-c(\tilde Q)` | none |
+| `expressing-lie-algebras-via-biquaternions` | 7 | a generic algebra element, `c^{*}=-\mu^{-1}c` | none |
+| `the-diagram-and-the-cross-section-of-the-massless-traceless-case` | 1 | a coefficient beside another, `c\,\Lambda^{2}+d\ln(\Lambda/\mu)` | none |
+| `the-15-axf-matrices-of-the-bosons-in-detail` | 1 | a coordinate triple, `(a,b,c)` | none |
+| `the-fluid-equations-of-the-case-with-no-force` | 3 | a colour label in a sum, `Q[c]=\int\sum_a c_a j^{t}_a` | none |
+| `what-the-coefficient-is-for-in-the-massless-scalar-case` | 15 | an integration constant, `-\tfrac12-f/A-c` | none |
+| `plan-of-the-action-category` | 3 | the constant **as the page's subject**, "`$c$` to the relativistic structure" | none (§*What Is Left Alone*) |
+| `the-three-wavenumbers-of-a-particle` | 2 | the speed | **done** |
+| `the-spare-derivative-in-the-polar-chart` | 2 | the speed | **done** |
+| `the-reverse-madelung-map-fluid-to-nonlinear-wave` | 1 | the speed | **done** |
+| `the-current-algebra-of-electrodynamics…` | 15 | the speed **and** the Schwinger central charge in one page | **done, `c=1` kept** |
+| `the-running-of-the-charge-…-piecewise-coupling_simplified` | 1 | one letter in a formula the census clips | read, no arithmetic |
+| `the-term-nobody-adds-…` | 1 | a coefficient, `0.5c` | none |
+
+**So the queue is not 2 069 sites; it is about 250 pages.** Twelve of eighteen are names of eleven kinds —
+commutator constant, linear-system variable, coefficient, matrix and rank, time-dependent scalar, charge conjugation,
+generic algebra element, integration constant, colour index, coordinate triple, central charge — and one is a page
+whose subject *is* the constant. **Every one of the twelve would have been damaged by a substitution**, and the two
+kinds that look most like the speed are the ones that hurt most: `c=1` in a two-dimensional theory is a central charge,
+and `c(t)` in a scalar ansatz is a scale.
+
+**Three detectors were drafted for these classes and two were rejected after testing**, and the rejections are the
+useful part:
+
+| proposed rule | what it catches | why it is not in the instrument |
+|---|---|---|
+| `c` assigned a number or an expression | `c=49/30`, `c=0`, `c=1-\digamma_{\mathrm{mix}}` | it also catches `c=1.` — a page **declaring** the speed is one — and `c(t)`; 147 pages would have been reclassified, some of them work. A `c=1` declaration is the opposite of a name |
+| `c(` as a function | charge conjugation and maps | it also catches a real speed in a parenthesised numerator; `larmor-precession` was in the flipped set |
+| `[c]` as a free index | `Q[c]` | sound, but it is one page; a detector for one page is not worth the instrument |
+
+What survives is a rule of work, not a rule of matching: **open the page, name the job the letter is doing, write the
+job down, and only then decide.** The census stays a census.
+
+**The reading at the end of the pass.**
+
+| reading | before | after |
+|---|---|---|
+| files in scope / failing (`migration_sweep.py --all`) | 2 230 / 7 | **2 230 / 7, all exempt** |
+| hard shapes | 317 | **317, all inside the seven exempt files** |
+| `hbar` / files carrying the sentence | 243 / 612 | **243 / 613** |
+| $c$: open files / working sites / names | 800 / 2 120 / 2 905 | **797 / 2 069 / 2 907** |
+| dead deployed link targets / sites | 4 / 7 | **4 / 7** |
+| `check_redirects()` | 44 | **44, 0 dead, 0 shadowing** |
+
+**One correction to the note's own habit.** The note has twice recorded a page as closed because its *display* was
+converted; both times the page's prose and its second display disagreed. **A page is closed when `grep` finds no
+constant in it and its two ends agree** — not when the queue count falls.
+
 ### What remains after the sweep reads zero — the seven items, in order
 
 The shape audit is closed. These are the things it cannot see, and they are the whole of the remaining work.
@@ -2477,27 +2674,36 @@ GeV") and the threshold pair ("The Threshold at 1.022 MeV") although both articl
 entry is a copy of a title, and nothing checks the copy against the original** — the build's `check_redirects()`
 checks only that a link resolves, and both of these do. That is a fourth blind spot, and it is the subject of item 7.
 
-**2. The letter $c$ — 799 open files, 2 113 working sites, 2 905 names.** Not one of them is visible to
-`migration_sweep.py`; `migration_c_scan.py` is the only instrument that sees them, and its counts moved from 2 355 to
-2 113 in this pass only because files converted for other reasons also lost their $c$. The five heaviest are named in
-§*The state now*, and `the-action-from-the-density-on-a-frame…` (34 sites) still needs $G$ migrated in the same hand,
-which the note already argues. **This is the largest remaining queue and the next session's subject.**
+**2. The letter $c$ — 797 open files, 2 069 working sites, 2 907 names — about 250 pages of real work.** Not one site
+is visible to `migration_sweep.py`; `migration_c_scan.py` is the only instrument that sees them. **The measurement of
+this pass is that two open pages in three hold no speed** (§*The $c$ queue opened*): the letter is a commutator
+constant, a coefficient, a matrix, an integration constant, a charge conjugation, a colour index or a central charge,
+and a substitution would damage the page. **Work it a page at a time, name the job the letter is doing, and write the
+job down before editing**; a page is closed when its last display agrees with its first, not when the count falls.
+`the-action-from-the-density-on-a-frame…` (34 sites) is the heaviest and is also the runbook's own worked example of
+keeping the unit speed as a *ratio* (§*D5*), so it is the next page and it is not a mechanical pass.
 
-**3. A dimensionful number with no unit after it.** The sweep matches a unit; it cannot match a bare
+**3. A dimensionful number with no unit after it, and the $2\pi$ it hides in a letter.** The sweep matches a unit; it cannot match a bare
 `3\times10^{19}` that means a voltage, nor a `7` that means a coupling. Two things mitigate: the corpus converts
 numbers with their units at the point of measurement, and the `mixed` shape flags any line holding both a Planck
-magnitude and an SI-sized one for review (544 such lines, none of them hard). A reader pass over those 544 lines is
-the only way to close this, and it is the last thing to do, not the first.
+magnitude and an SI-sized one for review (543 such lines, none of them hard). A reader pass over those 543 lines is
+the only way to close this, and it is the last thing to do, not the first. **The $2\pi$ is the same disease one step
+earlier**: a letter that is $\hbar$ in one place and the speed in another, with the number beside it already wrong —
+two instances were found and corrected on 2026-12-07 (§*The $c$ queue opened*), and every later conversion should
+re-derive its number rather than trust it.
 
-**4. The provenance lines** in `internal-summaries-physics/` that name a source renamed in an earlier sweep
-(§*D7*) — **88 sites in 84 slugs when this pass started; 74 sites in 72 slugs now.** Twelve were title-shortened
-renames that a prefix match decides without a subject read, and they are done: `…-the-non-quantum-limit-in-biquaternionic-form`
-→ `relativistic-mechanics-from-the-dirac-wave`, the two Klein–Gordon slugs → `the-klein-gordon-equation-in-the-non-quantum-limit`,
-the hydrogen atom's "relativistic case" → "non-relativistic case", and eight more of the same shape. The remaining 72
-each need the citing section's subject, and they are written out with their three best candidates (Jaccard over slug
-words) in `migration-reports/provenance-candidates.md`: read the row, accept the candidate the section is about, and
-leave the row alone if none is. **A wrong pointer is worse than a dead one**, which is why this is a read and not a
-script.
+**4. The provenance lines — closed, 66 of 72, and the seven that stay dead.** This was 88 sites in 84 slugs when the
+internal pass began and 72 after the title renames. This pass did the read the note asked for: **59 were path drift**
+(the article sits in `articles_internal/archives/<Section>/` and the citation kept `articles_physics/`), **six were
+decided by an H1** (four titles with their subtitle restored, two spellings of the tensor product), and **one was a
+correction** — the hydrogen atom's *relativistic* case had been repointed to the *non-relativistic* twin by the earlier
+prefix pass, the opposite limit, and now cites the relativistic article in the archive. **Seven stay dead**: the
+vacuum-restructuring, electroweak and strong-interaction summaries were assembled from sections of articles later
+merged or dropped, and no live page carries them. `migration-reports/provenance-candidates.md` is now the record —
+the 59 drift rows, the 7 decided by H1 with the H1 shown, the 7 left dead with the reason, and the original 72-row
+candidate table kept underneath as what the read started from. **A wrong pointer is worse than a dead one**, and the
+seven dead lines are the price of holding that line. The only remaining action, if it is ever wanted, is to *rewrite*
+those seven as history ("this section came from X, since merged into Y") — a write, not a repoint.
 
 **5. The seven exemptions are review debt, not work.** Each carries a written reason in its marker, and each reason
 is falsifiable in one sentence: the page's argument would die with the constant set to one. If a reader disagrees
@@ -2834,7 +3040,7 @@ The work concentrates. Of the 799 open files, **58 hold ten or more working $c$'
 446 hold between one and nine; **295 hold none once the names are removed**. A session that opens the 62 in
 descending order is opening the queue; the 447 are a read each, and most are one sentence.
 
-**Four traps, each found by opening a page, each of a kind no count can see.**
+**Five traps, each found by opening a page, each of a kind no count can see.**
 
 1. **The 240-site file that was right to be left.** `exercise-plane-wave-propagation-in-a-medium` carries 204
    letters and the census calls every one legitimate: its first display is $c=1/\sqrt{\epsilon\mu}$, $Z=\sqrt{\mu/\epsilon}$,
@@ -2852,12 +3058,21 @@ descending order is opening the queue; the 447 are a read each, and most are one
    to "a standalone $c$" and both were counted as work until the subscript rule went in.
 4. **$c$ as a Wilson coefficient.** `four-coefficients-at-the-electron-mass-c-f-c-d-c-s…` spends 70 letters on
    $c_F$, $c_d$, $c_s$ and 4 on anything else.
+5. **$c=1$ as a central charge.** `the-current-algebra-of-electrodynamics…` writes $c=1$ for the Schwinger model's
+   central charge in its $1+1$ row and again in its checks, and the same page writes $c$ for the speed in
+   $\lambda=c/\omega_p$ and $\pm c$. Writing `c=1` is normally the *signature of a converted page* — the declaration
+   that the unit speed is one — so this is the one glyph that is a name and a declaration in the same spelling, four
+   lines apart. **The number settles it**: a converted page's $c=1$ stands alone; a central charge's is followed by a
+   photon mass or a coefficient. Eleven further name-classes were found in the 2026-12-07 sample and are tabulated in
+   §*The $c$ queue opened*.
 
-**And one file that is two queues at once.** `the-three-wavenumbers-of-a-particle` is the largest open file at 141
-sites, and it cannot be closed by a $c$ sweep: its own text converts with $h\,c=1.239\,842\times10^{3}\ \mathrm{eV\,nm}$
-and $c\tau=7.80\ \mathrm{cm}$. Converting $\nu_m=m\,c/h$ to $\nu_m=m/h$ while leaving those numbers would leave the
-page asserting an SI value for a constant it has just removed. It is a $c$ page **and** a unit-shape page, and the
-pair is done when both passes are done in one hand.
+**And one file that was two queues at once — now closed.** `the-three-wavenumbers-of-a-particle` was the largest
+open file at 141 sites and could not be closed by a $c$ sweep alone: its text converted with
+$h\,c=1.239\,842\times10^{3}\ \mathrm{eV\,nm}$ and $c\tau=7.80\ \mathrm{cm}$, so converting $\nu_m=m\,c/h$ to
+$\nu_m=m/h$ while leaving those numbers would have left the page asserting an SI value for a constant it had just
+removed. The unit-shape pass went first and those numbers are gone; the last two letters — $h/(mc)$ and $c/v$ — were
+closed on 2026-12-07. **The pair is the model for a page that is two queues at once: one hand, the unit pass first,
+the letter second.**
 
 **One correction to the census itself, and it is the same lesson.** The $\frac{1}{\sqrt{\epsilon\mu}}$ spelling of
 the medium's speed was not in the detector, so
@@ -2877,9 +3092,19 @@ section became *both of them one*, and the coefficient that read $mc$ is the mas
 $g/\sqrt{2\pi}$ — the $2\pi$ survives because the constant here is $h$ and not its reduced form. Five table rows and
 notation entries were deleted, not replaced: a conversion at one has no row.
 
-**The order this leaves.** `the-three-wavenumbers` pair (both passes, 141 + 30), `the-action-from-the-density-on-a-frame…`
-(34), `the-renormalization-group-in-biquaternionic-form` (27), `covariant-qubit-channels` (27), `the-density-that-does-not-know-h…`
-(29), and then the 58-file block. The 295 zero-work files need one sentence each and no arithmetic.
+**Correction, 2026-12-07: it was half-converted when that was written.** The paragraph above describes the page's
+§*The Expression*, its dimension chain and its table — but the page it describes still carried ten `\frac{1}{c}`
+factors in nine displays, and its §*The Expression* opened "Four things stand in that display" with three rows under
+it. What had been converted was the boxed H1 display and §*The integral is the action*; what had not was everything
+between them. The remaining ten were deleted on 2026-12-07 and the two counting sentences were corrected. **Read the
+paragraph above as the page's target state, not as its state at the time.**
+
+**The order this leaves.** `the-action-from-the-density-on-a-frame…` (34) — the worked example of the ratio and the
+heaviest page left; then `the-density-that-does-not-know-h…` (29), `the-renormalization-group-in-biquaternionic-form`
+(27), `covariant-qubit-channels` (27, whose letters are the mixing parameter `c=1-\digamma` and not a speed);
+`the-three-wavenumbers` pair is **closed**. Then the rest of the open row — but not as a block: the 2026-12-07 sample
+puts two pages in three in the name classes, so the row is ~250 reads, not 2 069 edits. The 295 zero-work files need
+one sentence each and no arithmetic.
 
 ### D6. One internal page prescribes the opposite, and it is a blocker
 
@@ -2900,6 +3125,12 @@ should run past this file until it is resolved.** The two honest resolutions:
 
 What must not happen is the third option, which is what an automated pass would do: convert its displays to $c=1$
 and leave the six rules standing, so that the page contradicts itself in every paragraph.
+
+**Resolved, 2026-12-07 — the first option.** The header sentence is in place: `Status: superseded, and kept as the
+record of the scheme it states`, naming the unit speed, the constant of action and Newton's constant as set to one,
+the six rules as the *old* rules, and `No queue should migrate this page's displays`. Nothing else on the page was
+touched; its 75 counted shapes stand as history. See §*The $c$ queue opened*, which records the wording and why the
+third option was refused again.
 
 ### D7. The redirect table: what was fabricated, and the check that closes it
 

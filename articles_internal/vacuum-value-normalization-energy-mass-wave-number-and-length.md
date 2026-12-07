@@ -2,6 +2,16 @@
 
 <!-- migration: dimensional audit. The article's subject is the passage between the six units and the ratios, so it keeps the constants as symbols and the dimensions as letters; setting them to one would delete its argument. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
 
+**Status: superseded, and kept as the record of the scheme it states.** The corpus's convention is the Original Planck
+Units, with the speed of light, the constant of action and Newton's constant all set to one, and every published
+equation a dimensionless ratio in them; the article below argues the
+opposite on purpose. Its six rules (§*The Rules*), its joules, its kilograms and its carried constants are **the
+scheme the migration replaced**, written out in full at the moment it was replaced, and they are kept because that is
+the only place the corpus states what was given up. Read rule 6 ("no constant is set to one") as the *old* rule. The
+arithmetic and the eighteen checks recompute in either convention and are the reason the page is worth keeping; its
+own closing section, *Why This Article Was Demoted*, says the same thing in the author's words. **No queue should
+migrate this page's displays**, and no page should cite its rules as the corpus's convention.
+
 ## Introduction
 
 **One anchor, five quantities.** The vacuum value is one number. Written as an energy it is $E_{\mathrm{vev}}=3.9449\times10^{-8}\ \mathrm{J}$; written as a mass it is $m_{\mathrm{vev}}=4.3893\times10^{-25}\ \mathrm{kg}$; written as a wave number it is $\nu_{\mathrm{vev}}=1.9859\times10^{17}\ \mathrm{m^{-1}}$; written as a length it is $\lambda_{\mathrm{vev}}=5.0355\times10^{-18}\ \mathrm{m}$; written as a time it is $\tau_{\mathrm{vev}}=1.6797\times10^{-26}\ \mathrm{s}$. The five are one quantity in five dimensions, and the four equalities between them are $E=mc^{2}$, $\nu=E/(hc)$, $\lambda=1/\nu$ and $\tau=h/E$ — no constant set to one anywhere.
