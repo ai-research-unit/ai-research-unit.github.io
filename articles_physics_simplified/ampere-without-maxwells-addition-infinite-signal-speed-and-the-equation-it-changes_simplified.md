@@ -19,11 +19,13 @@ $$
 \;}
 $$
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## The Load-Bearing Ideas
 
 ### 1. Only one of the two collapses touches the field
 
-$\varepsilon_{\mathrm{cls}}\to0$ changes the matter's currents and not the field's equations: the photon is classical at every $h/2\pi$. The $v\to0$ collapse does everything. The magnetic field is order $v$ relative to the electric one and its time derivative order $(v)^{2}$, so Faraday's law becomes $\nabla\times\mathbf E=0$ and Ampère's law loses its displacement current, which is of the same order.
+$\varepsilon_{\mathrm{cls}}\to0$ changes the matter's currents and not the field's equations: the photon is classical at every value of the action constant. The $v\to0$ collapse does everything. The magnetic field is order $v$ relative to the electric one and its time derivative order $(v)^{2}$, so Faraday's law becomes $\nabla\times\mathbf E=0$ and Ampère's law loses its displacement current, which is of the same order.
 
 ### 2. The equation that changes
 
@@ -43,7 +45,7 @@ The equations are elliptic: $\nabla^{2}\phi=-\rho/\epsilon_0$ has no $\partial_t
 
 | statement | corner | validity |
 |---|---|---|
-| DC circuit | Kirchhoff's node law | error $\sim(v)^{2}\sim10^{-23}$ for a drift velocity of $10^{-3}$ m/s |
+| DC circuit | Kirchhoff's node law | error $\sim(v)^{2}\sim10^{-23}$ for a drift velocity of $3.3\times10^{-12}\,c$ |
 | magnetostatics | Biot–Savart | same |
 | charging capacitor | $\nabla\!\cdot\!\mathbf j\neq0$ | no solution; the displaced term is the repair |
 | antenna | no radiation | the $1/c^{3}$ field is omitted |

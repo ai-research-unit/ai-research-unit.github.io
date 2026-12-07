@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 1, coordinate $\varepsilon_{\mathrm{cls}}$, deletes the whole tower of $\hbar$-order corrections behind $-b_0g_s^3/16\pi^2$ in front of $\tfrac14G^aG^a$, and that tower does not converge. The coefficients grow factorially at a rate $b_0$ fixes, so the truncation stops improving at order $1/\alpha_s=8.5$ with a smallest term $e^{-1/\alpha_s}=2\times10^{-4}$. That number is a weight, not a remainder: it says what a loop costs, not what was left out.
+**Claim.** Corner 1, coordinate $\varepsilon_{\mathrm{cls}}$, deletes the whole tower of quantum corrections behind $-b_0g_s^3/16\pi^2$ in front of $\tfrac14G^aG^a$, and that tower does not converge. The coefficients grow factorially at a rate $b_0$ fixes, so the truncation stops improving at order $1/\alpha_s=8.5$ with a smallest term $e^{-1/\alpha_s}=2\times10^{-4}$. That number is a weight, not a remainder: it says what a loop costs, not what was left out.
 
 $$
 \boxed{\;n_*\approx\frac{1}{\alpha_s}=\frac{1}{0.1179}=8.5,
@@ -21,6 +21,8 @@ $$
 | number printed | $n_*=8.5$ and $e^{-1/\alpha_s}=2\times10^{-4}$ |
 | refused | an error bar, the instruction to add orders, the instanton identification |
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## The Load-Bearing Ideas
 
 ### 1. Two kinds of series
@@ -36,7 +38,7 @@ The rate is not arbitrary: $c_n\sim n!(b_0/2\pi)^n$, with the same $b_0=11-\tfra
 $n_*=1/0.1179=8.48$, and $e^{-8.48}=2.07\times10^{-4}$. The refined estimate replaces the numerator by $2\pi/b_0=6.283/7=0.90$ and gives $7.6$; the two agree to the precision of an order-of-magnitude statement. Past the minimum, the ratio of consecutive terms at $n=8$ is $9\times0.8253/6.283=1.18$, so the ninth term is eighteen per cent larger than the eighth.
 
 ### 5. The best accuracy is the smallest term
-Per mille at the $Z$ pole, two per cent at $2$ GeV where $1/0.2672=3.74$ and $e^{-3.74}=2.4\times10^{-2}$, order one below $1$ GeV. The ceiling is a function of the coupling and therefore of the scale.
+Per mille at the $Z$ pole, two per cent at $6.54\times10^{-20}$ where $1/0.2672=3.74$ and $e^{-3.74}=2.4\times10^{-2}$, order one below $3.27\times10^{-20}$. The ceiling is a function of the coupling and therefore of the scale.
 
 ### 6. Where the factorial comes from
 A chain of nested loops produces $n!$ orderings of the loop momenta; the renormalon is the soft configuration of that chain. Its Borel transform has a pole at $2\pi/b_0$, and the pole's residue times $e^{-2\pi/b_0\alpha_s}=e^{-7.6}=5\times10^{-4}$ is the Borel ambiguity, of the same order as the smallest term.
@@ -48,7 +50,7 @@ The mechanism is identical and the numbers are not. QED's optimal order is $1/\a
 An error bar. The instruction to take one more order, since one more order is worse. And the identification of the smallest term with the instanton: $e^{-1/\alpha_s}=2\times10^{-4}$ against $e^{-2\pi/\alpha_s}=7\times10^{-24}$ is a factor $2.9\times10^{19}$.
 
 ### 9. Where the corner ends
-Below about $1$ GeV the optimal order falls below one, so no term is smaller than its successor. That is the precise boundary of corner 1, and it is why corner 6 is not a rival approximation but the region where this one has no usable order.
+Below about $3.27\times10^{-20}$ the optimal order falls below one, so no term is smaller than its successor. That is the precise boundary of corner 1, and it is why corner 6 is not a rival approximation but the region where this one has no usable order.
 
 ### 10. Where the series turns
 Below the optimal order the terms fall, and the ratio of successive terms is of order $nb_0\alpha_s$: $0.83$ at $n=1$

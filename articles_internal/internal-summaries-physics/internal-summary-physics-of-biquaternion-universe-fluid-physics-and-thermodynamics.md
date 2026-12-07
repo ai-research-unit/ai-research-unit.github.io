@@ -2,6 +2,8 @@
 
 **MERGED, 2026-12-02.** The menu section *Biquaternion Universe Fluid Physics and Thermodynamics* is now the **reading block**, sections 13 and 14, of the category *Biquaternion Universe Generic Model*; the action block, sections 1 to 12, is `internal-summary-physics-of-biquaternion-universe-action.md`. No article moved and no slug changed.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **What this file is.** A compressed map of the menu section *Biquaternion Universe Fluid Physics and Thermodynamics*, thirty-four articles counted from the anchors of `physics.md` at the time of writing (2026-11-27). The menu cuts it into **three `###` sections** — *From the Element to the Fluid Equations* (12), *From the Fluid Equations to the Thermodynamic Equations* (20) and *From the Fluid to the Force* (2) — and the parse knows no finer boundary. Inside them the `####` blocks are the working decomposition, eight of them: *The Polar Chart* (8) and *The Skeleton* (4); *The State and Its Functionals* (7), *The Kinetic Bridge* (2), *The Local Thermal State and the Three Tests* (5), *The Departures from Equilibrium* (5) and *The Ledger* (1); and the force section's two articles, which carry no `####` of their own.
@@ -208,18 +210,18 @@ The Gibbs state is $\tilde\varpi_{\Psi,\beta}=e^{-\beta H}/Z$ with $\mathrm{Sc}(
 
 **The Wigner element is the ordinary $x$–$p$ transform taken in the algebra.** $\tilde W_\Xi=h^{-3}\int d^{3}s\,e^{-i\theta_{\mathrm{spa}}}\tilde\Xi^{*}(r-\vec s/2)\tilde\Xi(r+\vec s/2)$, with the conjugate at the lower offset and the corpus's Fourier kernel; **both choices are fixed by requiring a plane wave of momentum $\vec p_0$ to sit at $\vec p=\vec p_0$**, which is the check that catches the sign error a real wave function cannot catch. Its zeroth moment in momentum is the element $\tilde\Xi^{*}\tilde\Xi$ at the event, whose scalar part is the density.
 
-**The kinetic equation is exact and its generator is the Moyal bracket.** Expanding the sine gives the classical drift at order zero and a single correction at second order in $\hbar$; for a Hamiltonian at most quadratic in momentum the next term is $V'''\partial_p^{3}W$, so **the expansion terminates rather than being truncated** — the bridge is a derivation and not an approximation scheme.
+**The kinetic equation is exact and its generator is the Moyal bracket.** Expanding the sine gives the classical drift at order zero and a single correction at second order in the action constant; for a Hamiltonian at most quadratic in momentum the next term is $V'''\partial_p^{3}W$, so **the expansion terminates rather than being truncated** — the bridge is a derivation and not an approximation scheme.
 
 **Source.** `the-wigner-function-in-biquaternionic-form`, `relativistic-wigner-function-and-quantum-kinetics`.
 
 ## 14. The Local Thermal State and the Three Tests
 
-**The local thermal state is a triple at each event**, $\bigl(\rho_{\mathrm{num}}(x),p_{\mathrm{th}}(x),\tilde V_\Phi(x)\bigr)$ at the pointwise period $\beta(x)=h/(2\pi k_BT(x))$, with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$, $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ and $\tilde V_\Phi=\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$, every index low. **The temperature is a field at each event — a pointwise period, not a pointwise metric.**
+**The local thermal state is a triple at each event**, $\bigl(\rho_{\mathrm{num}}(x),p_{\mathrm{th}}(x),\tilde V_\Phi(x)\bigr)$ at the pointwise period $\beta(x)=1/(2\pi k_BT(x))$, with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$, $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ and $\tilde V_\Phi=\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$, every index low. **The temperature is a field at each event — a pointwise period, not a pointwise metric.**
 
 **The count is three and not four because the chemical potential is the phase's rate:**
 
 $$
-\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_\mu ,
+\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_\mu ,
 \qquad \omega_\mu=-\partial_{t'}\theta_{\mathrm{pha}} .
 $$
 
@@ -291,7 +293,7 @@ with three consequences: the Lorentz factor does not vary in time, the spatial c
 | $\rho_{\mathrm{num}}$ | the proper density, $\varrho^{2}=\lvert N\rvert$ |
 | $\langle\tilde Q\rangle_{*}$ | the Euclidean size, $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ |
 | $\tilde V_\Phi$ | the velocity element, $\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
-| $\beta$, $\Theta$ | the period $h/(2\pi k_BT)$; the thermal parameter $\beta\lvert\vec h_\Psi\rvert$ |
+| $\beta$, $\Theta$ | the period $1/(2\pi k_BT)$; the thermal parameter $\beta\lvert\vec h_\Psi\rvert$ |
 | $p_{\mathrm{th}}$, $p_{\mathrm{qnt}}$ | the thermal pressure and the quantum pressure; $p_{\mathrm{eff}}$ their sum |
 | $\mu_{\mathrm{chm}}$ | the chemical potential, $-\partial_{t'}S$, the phase's rate |
 | $s_{\mathrm{ent}}$, $\tilde J_{\Phi,\mathrm{ent}}$ | the entropy density and the Hermitian entropy current |

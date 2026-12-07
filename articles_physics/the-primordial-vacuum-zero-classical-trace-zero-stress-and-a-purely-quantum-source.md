@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The claim.** The primordial vacuum carries **zero classical stress**, and its only source is quantum.
@@ -191,9 +193,9 @@ b_{0}=\frac{34}{3},\qquad
 \frac{b_{0}\alpha_{4}}{2\pi}=0.105,
 $$
 
-against QCD's $0.56$ at a GeV. The coefficient is quoted against $\tfrac14F^{2}$, so that the $\beta/(2g_{4})$ form above and the $b_{0}\alpha_{4}/2\pi$ form differ by exactly that factor of four and by nothing else, and no second factor of two is hiding in the conversion: the anomalous dimension enters once, through $\beta$, and the trace is the $F^{2}$ term of one loop. The number is a measure of the quantum trace in a configuration with a field strength; it is not the trace of the vacuum.
+against QCD's $0.56$ at $3.27\times10^{-20}$. The coefficient is quoted against $\tfrac14F^{2}$, so that the $\beta/(2g_{4})$ form above and the $b_{0}\alpha_{4}/2\pi$ form differ by exactly that factor of four and by nothing else, and no second factor of two is hiding in the conversion: the anomalous dimension enters once, through $\beta$, and the trace is the $F^{2}$ term of one loop. The number is a measure of the quantum trace in a configuration with a field strength; it is not the trace of the vacuum.
 
-The vacuum's quantum source is the zero-point sum. Above VR the content is fifteen gauge fields, eight Weyl fields and the sixteen real scalars of $\Xi$; the sum is over degrees of freedom and not over fields, so each bosonic state contributes $+\tfrac12\frac{h}{2\pi}\omega$ and each fermionic state $-\tfrac12\frac{h}{2\pi}\omega$, a massless vector counting two polarizations and a massive one three. The counting sentence is therefore a statement about the content, not about the sum: the corpus does not compute the sum, and it does not fix the subtraction either. [Minimal Coupling and the Total Action with the Primordial Model](minimal-coupling-and-the-total-action-with-the-primordial-model.html) states the open item exactly: above VR the zero-point sum is the whole of the cosmological-constant problem, and no article of the block computes it. That is the sense in which the primordial vacuum's source is purely quantum: the classical term is zero, and the quantum term is the zero-point sum, sign conventions and subtraction included.
+The vacuum's quantum source is the zero-point sum. Above VR the content is fifteen gauge fields, eight Weyl fields and the sixteen real scalars of $\Xi$; the sum is over degrees of freedom and not over fields, so each bosonic state contributes $+\tfrac{1}{4\pi}\omega$ and each fermionic state $-\tfrac{1}{4\pi}\omega$, a massless vector counting two polarizations and a massive one three. The counting sentence is therefore a statement about the content, not about the sum: the corpus does not compute the sum, and it does not fix the subtraction either. [Minimal Coupling and the Total Action with the Primordial Model](minimal-coupling-and-the-total-action-with-the-primordial-model.html) states the open item exactly: above VR the zero-point sum is the whole of the cosmological-constant problem, and no article of the block computes it. That is the sense in which the primordial vacuum's source is purely quantum: the classical term is zero, and the quantum term is the zero-point sum, sign conventions and subtraction included.
 
 The trace anomaly is not the zero-point sum. The anomaly is a quantum trace at nonzero $F$; the zero-point sum is a quantum energy at zero $F$. Both are quantum; only the second is a vacuum source. The companion article's prose sometimes runs them together, and the ledger's row is the place to keep them apart.
 
@@ -210,7 +212,7 @@ The comparison that carries the article is a table, and one row in it is the sha
 | quantum vacuum energy | the zero-point sum | the zero-point sum, not computed |
 | classical vacuum stress | $-V_{\min}\eta_{\imath\jmath}\neq0$ | $\mathbf{0}$ identically |
 | classical trace at the vacuum | $-4V_{\min}>0$ | $0$ |
-| quantum trace at nonzero $F$ | QCD anomaly, $b_{0}\alpha_{s}/2\pi=0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $b_{0}\alpha_{4}/2\pi=0.105$ |
+| quantum trace at nonzero $F$ | QCD anomaly, $b_{0}\alpha_{s}/2\pi=0.56$ at $3.27\times10^{-20}$ | $\mathrm{SU}(4)$ anomaly, $b_{0}\alpha_{4}/2\pi=0.105$ |
 | source at the vacuum | classical $+$ quantum | purely quantum |
 
 The last row is the article, and the vacuum-stress row is why. Above VR the classical stress is zero identically, so the vacuum's source is the zero-point sum and nothing else. Below VR the classical stress is nonzero, so the vacuum's source has a classical term and a quantum term. The phase difference is categorical, and it is a difference in the presence of a classical source.
@@ -271,7 +273,7 @@ So the direction is not a choice above VR and not a gauge artefact below it. Abo
 | the direction | $D$ Hermitian, $iD$ anti-Hermitian, $\operatorname{tr}D^{2}=12$ | $12$, an array; nothing selects it |
 | the fifth quartic | $\partial V/\partial t$ at $t=0$ on $t\mathbb 1+vD$ | $-96(\lambda_{1}+\lambda_{5})v^{3}$; zero iff $\lambda_{5}=-\lambda_{1}$ |
 | the anomaly coefficient | $b_{0}\alpha_{4}/2\pi$ with $b_{0}=34/3$, $\alpha_{4}=0.058$ | $0.105$ |
-| the QCD comparison | $b_{0}\alpha_{s}/2\pi$ at a GeV | $0.56$ |
+| the QCD comparison | $b_{0}\alpha_{s}/2\pi$ at $3.27\times10^{-20}$ | $0.56$ |
 | the vacuum energy | the zero-point sum | not computed in the corpus |
 | the algebraic vacuum | the minimal idempotent | a different object |
 

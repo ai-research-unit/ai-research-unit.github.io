@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The corner.** Corner 1 again, the classical limit, coordinate $\varepsilon_{\mathrm{cls}}\to0$. The previous article priced the move:
@@ -81,9 +83,9 @@ than the eighth and the tenth is larger again. Past the minimum the series diver
 is $2\times10^{-4}$ at the $Z$ pole. That is a per-mille-level ceiling on perturbative QCD at that scale, and it is
 the reason precision determinations quote a theory error and not only a scale-variation error.
 
-**Where the ceiling moves.** At $\alpha_s=0.2672$, the one-loop value at $2$ GeV, the order is $1/0.2672=3.7$ and the
+**Where the ceiling moves.** At $\alpha_s=0.2672$, the one-loop value at $6.54\times10^{-20}$, the order is $1/0.2672=3.7$ and the
 smallest term is $e^{-3.74}=2.4\times10^{-2}$. The ceiling has moved from per mille to two per cent in one decade of
-running, and below $1$ GeV it is of order one. The corner's accuracy is a function of the coupling, and the coupling is
+running, and below $3.27\times10^{-20}$ it is of order one. The corner's accuracy is a function of the coupling, and the coupling is
 a function of the scale.
 
 ## The Regulator and the Subtraction
@@ -161,7 +163,7 @@ precision QCD does. It costs the right to improve indefinitely: an eight-loop ca
 allows at the $Z$ pole, and a nine-loop one is worse. The four-loop and five-loop coefficients that exist are near the
 optimum and are used as a check on the estimate, not as an improvement on it.
 
-**The boundary the corner marks.** Below about $1$ GeV the optimal order is below one, so the perturbative expansion
+**The boundary the corner marks.** Below about $3.27\times10^{-20}$ the optimal order is below one, so the perturbative expansion
 has no term that is smaller than the next. That is the precise statement of where corner 1 ends, and it is the reason
 corner 6 exists: the strong-coupling corner is not a different approximation but the region where this one has no
 usable order.
@@ -179,14 +181,14 @@ corner 6 article is where that distinction is priced.
    $8.48/7.61=1.11$, eleven per cent.
 4. **The growth past the minimum.** At $n=8$, $(n+1)b_0\alpha_s/2\pi=9\times0.8253/6.283=1.18$, so the ninth term is
    eighteen per cent larger than the eighth.
-5. **The ceiling at $2$ GeV.** $1/0.2672=3.74$ and $e^{-3.74}=2.4\times10^{-2}$, so the best accuracy is two per
+5. **The ceiling at $6.54\times10^{-20}$.** $1/0.2672=3.74$ and $e^{-3.74}=2.4\times10^{-2}$, so the best accuracy is two per
    cent against the $Z$ pole's per mille.
 6. **QED's invisibility.** $e^{-137}=10^{-59.5}$, which is $10^{55}$ times smaller than QCD's smallest term at the
    $Z$ pole.
 
 ## Summary
 
-Corner 1 deletes the $\hbar$-order residue of $\tfrac14G^aG^a$ and with it the whole tower behind it, and the tower
+Corner 1 deletes the quantum residue of $\tfrac14G^aG^a$ and with it the whole tower behind it, and the tower
 does not converge. The coefficients grow factorially at a rate $b_0$ fixes, so the truncation stops improving at order
 $1/\alpha_s=8.5$ with a smallest term $e^{-1/\alpha_s}=2\times10^{-4}$.
 

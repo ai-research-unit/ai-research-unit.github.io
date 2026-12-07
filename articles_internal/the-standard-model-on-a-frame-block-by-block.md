@@ -1,5 +1,7 @@
 # Internal Note: The Standard Model on a Frame, Block by Block
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## What this note does
 
 It takes the complete Lagrangian density of the Standard Model — the five blocks below $M_{\mathrm{VR}}$ — and puts each block on a curved frame, one at a time. For every component it states three things in this order: **what the block is in flat space**, **what it is on a frame**, and **what changed and why**. Then it collects the assembled action, the source, the trace, the vacuum shift, and the one-loop running.
@@ -305,7 +307,7 @@ $$
 \sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\supset\frac{\beta(g_{s})}{2g_{s}}\sum_{a}\sum_{\imath\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath},
 $$
 
-is nonzero for massless quarks. At $1\ \mathrm{GeV}$, $b_{0}=9$ gives a coefficient that is $0.673$ of the gauge density — and this is where about ninety-nine per cent of the proton's mass comes from. So the corpus's "matter curves the frame" has, in the Standard Model, its most quantitative instance: what gravitates in ordinary matter is a quantum anomaly of the strong interaction.
+is nonzero for massless quarks. At $3.27\times10^{-20}$, $b_{0}=9$ gives a coefficient that is $0.673$ of the gauge density — and this is where about ninety-nine per cent of the proton's mass comes from. So the corpus's "matter curves the frame" has, in the Standard Model, its most quantitative instance: what gravitates in ordinary matter is a quantum anomaly of the strong interaction.
 
 **The two anomalies are different objects in one sum.** The $b_{0}$ term is the anomaly of the internal symmetry's running; the $\beta_{\xi}$ and curvature-square terms are the anomaly of the arena's conformal symmetry. They appear in the same display because the trace is one number, but a reader who asks for "the trace anomaly of the Standard Model" is asking for a sum with no single term.
 
@@ -323,13 +325,13 @@ The gauge currents behave the same way with one distinction worth keeping. A non
 
 The two writings are the same theory, and the difference between them is the cosmological-constant problem in miniature: the depth of the Higgs potential is either a stress of the vacuum or a constant in the gravitational action. Above $M_{\mathrm{VR}}$ this ambiguity does not arise, because $V(0)=0$ in both forms and the vacuum's classical stress is zero either way. That is the structural difference between the phases — below, the zero is a choice of where to put a constant; above, it is a property of the potential.
 
-**The quantum vacuum, and the failure that is quantitative rather than interpretive.** The zero-point sums contribute $\pi\Lambda_{\mathrm{cut}}^{4}/(2h^{3}c^{3})$ per bosonic degree of freedom, and against the measured $\rho_{\Lambda}c^{2}=2.54\times10^{-47}\ \mathrm{GeV^{4}}$:
+**The quantum vacuum, and the failure that is quantitative rather than interpretive.** The zero-point sums contribute $\pi\Lambda_{\mathrm{cut}}^{4}/(2c^{3})$ per bosonic degree of freedom, and against the measured $\rho_{\Lambda}c^{2}=2.90\times10^{-125}$:
 
 | cutoff | excess |
 |---|---|
-| Planck, $1.2\times10^{19}\ \mathrm{GeV}$ | $5.5\times10^{120}$ |
-| electroweak, $246\ \mathrm{GeV}$ | $9.1\times10^{53}$ |
-| QCD, $0.2\ \mathrm{GeV}$ | $4.0\times10^{41}$ |
+| Planck, $1$ | $5.5\times10^{120}$ |
+| electroweak, $8.05\times10^{-18}$ | $9.1\times10^{53}$ |
+| QCD, $6.54\times10^{-21}$ | $4.0\times10^{41}$ |
 
 Three cutoffs, three answers, none acceptable. The dependence on the cutoff is the point: the instruction "put the Standard Model Lagrangian into the Einstein–Hilbert action" has no cutoff-free meaning for the vacuum, and this is the one place where a measurement contradicts the prescription rather than merely failing to test it.
 

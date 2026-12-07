@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/charged-schrodinger-fluid-equations-from-the-polar-action_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The equation-first route** makes three claims from the couple equation: the vorticity becomes the magnetic field, the acceleration law gains the Lorentz force, and the momentum splits into a canonical and a kinetic half. [The Lagrangian and the Coupled Schrödinger Equation in Polar Variables](../articles_internal/archives/Standard Model Approximations/the-lagrangian-and-the-coupled-schrodinger-equation-in-polar-variables.html) writes the same action in the same word and reports that the connection enters the potential and nothing else.
@@ -24,14 +26,14 @@ The conventions are the free polar companion's, restated for the coupled article
 The connection. $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ with $\omicron_{\mathrm{pot}}$ and $\vec A$ real, the coupling is $ϙ$ with $q=-ϙ$, and the covariant derivative is
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_\Phi,
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi,
 \qquad
-D_{t'}=\partial_{t'}-\frac{2\pi i\,ϙ}{h}\omicron_{\mathrm{pot}},
+D_{t'}=\partial_{t'}-2\pi i\,ϙ\omicron_{\mathrm{pot}},
 \qquad
-D_{\imath}=\partial_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath}.
+D_{\imath}=\partial_{\imath}+2\pi i\,ϙA_{\imath}.
 $$
 
-The mechanical momentum is $\vec\pi=\vec p-q\vec A$ and the mechanical energy is $\mathcal E=E-ϙ\omicron_{\mathrm{pot}}$. The local transformation is $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi iϙ\Gamma}{h})$ with $\Gamma$ real, and $\tilde A_\Phi\mapsto\tilde A_\Phi-\partial\Gamma$.
+The mechanical momentum is $\vec\pi=\vec p-q\vec A$ and the mechanical energy is $\mathcal E=E-ϙ\omicron_{\mathrm{pot}}$. The local transformation is $\digamma_{\mathrm{cph}}=\exp(2\pi iϙ\Gamma)$ with $\Gamma$ real, and $\tilde A_\Phi\mapsto\tilde A_\Phi-\partial\Gamma$.
 
 The two settings. In the **constant setting** the connection's coefficients are constants and its only slot is the energy; in the **operator setting** it sits in the spatial derivatives as well. The fluid equations need the second, and §*The Action in the Word* states it. Where a closed form is quoted from the polar companion, the setting is named.
 
@@ -41,7 +43,7 @@ The action. The polar companion's functional is
 
 $$
 S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)
--\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\bigl(D_{\imath}\tilde\Xi\bigr)^{*}\bigl(D_{\imath}\tilde\Xi\bigr)
+-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\bigl(D_{\imath}\tilde\Xi\bigr)^{*}\bigl(D_{\imath}\tilde\Xi\bigr)
 +ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi^{*}\tilde\Xi\Bigr],
 $$
 
@@ -50,7 +52,7 @@ and the connection enters in two places, both of them covariant derivatives or a
 The bracket, and the one place the connection can go. Because the word is invertible,
 
 $$
-\mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath},
+\mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+2\pi i\,ϙA_{\imath},
 $$
 
 and the addition is a **central imaginary number**. The bracket decomposes into a real scalar, a central imaginary, a Hermitian part and a real vector, and a central imaginary addition has one place to go. It joins the phase rate and it reaches neither the scale, nor the boost, nor the rotor. The polar companion's sentence is that the connection is a shift and not a factor, and here it is the statement that fixes everything below.
@@ -88,7 +90,7 @@ Three statements, and each is a warrant.
 
 *The continuity equation survives the coupling.* The connection enters the phase's coefficients and the equation is a divergence of those coefficients, so the coupling cannot destroy it. This is exact and it is the reason the charged Schrödinger fluid keeps its density.
 
-*The velocity is the mechanical momentum and not the canonical one.* The action decides this: the phase's gradient appears only in the combination $\vec\nabla_\Phi\theta_{\mathrm{pha}}+\frac{2\piϙ}{h}\vec A$, so the conjugate momentum is the mechanical momentum. The split of the momentum into a canonical and a kinetic half, which the fluid article states, is therefore a statement about the chart's gradient basis and not a dynamical fact.
+*The velocity is the mechanical momentum and not the canonical one.* The action decides this: the phase's gradient appears only in the combination $\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\piϙ\vec A$, so the conjugate momentum is the mechanical momentum. The split of the momentum into a canonical and a kinetic half, which the fluid article states, is therefore a statement about the chart's gradient basis and not a dynamical fact.
 
 *The continuity equation is chargeless.* Nothing in it refers to $ϙ$ except through $\vec v$, and $\vec v$ is what the flow is. A reader who expects the coupling to appear as a source term in continuity will not find one, and the reason is the type of the addition: a central scalar cannot source a real divergence.
 
@@ -104,7 +106,7 @@ $$
 
 with $\mathcal E$ and $\vec\pi$ the mechanical energy and momentum and $V$ the potential. $Q$ is Madelung's, letter for letter.
 
-Why the quantum potential is charge-blind. The gradient energy is $\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath}(D_{\imath}\tilde\Xi)^{*}(D_{\imath}\tilde\Xi)$, and on the central class its $\varrho$-dependent part is $\frac{hc}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2}$ with no $A$ in it. The covariant derivative acts on the phase and on the scale separately, and the connection is central, so it cannot enter the scale's term. The quantum potential is the variation of a term the connection never sees.
+Why the quantum potential is charge-blind. The gradient energy is $\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(D_{\imath}\tilde\Xi)^{*}(D_{\imath}\tilde\Xi)$, and on the central class its $\varrho$-dependent part is $\frac{c}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2}$ with no $A$ in it. The covariant derivative acts on the phase and on the scale separately, and the connection is central, so it cannot enter the scale's term. The quantum potential is the variation of a term the connection never sees.
 
 **The objection.** A reader will object that a covariant derivative acting on $\varrho e^{i\theta}$ produces a term in $\varrho\vec A$ and therefore a coupling of the connection to the density. That is correct and it is the quadratic term of the action, not the gradient energy's $\varrho$-curvature. The two are different objects: the first is a term in $\varrho^{2}\lvert A\rvert^{2}$ and $\varrho^{2}\vec A\cdot\vec\nabla\theta$, which are the interaction; the second is $\lvert\vec\nabla\varrho\rvert^{2}$, which is the quantum potential's source. The connection reaches the first and not the second, and the quantum potential is the second.
 
@@ -222,11 +224,11 @@ The coupled polar action of the Schrödinger field varies into the charged fluid
 | $ϙ$, $q=-ϙ$ | coupling; $q$ the electric charge of the older convention |
 | $D_{\imath}$, $D_{t'}$ | covariant derivatives |
 | $\vec\pi=\vec p-q\vec A$ | mechanical momentum; the velocity is $\vec\pi/m$ |
-| $\mathcal A_{\mathrm{gco},\imath}$ | $\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ |
+| $\mathcal A_{\mathrm{gco},\imath}$ | $\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+2\pi iϙA_{\imath}$ |
 | $V_{\mathrm{gco}}$ | shifted potential |
 | $\varkappa=-q$ | coupling in the fluid's letters |
 | $\vec\omega=\vec\nabla_\Phi\times\vec v$ | vorticity; equals $\varkappa\vec B/m$ identically |
-| $\digamma_{\mathrm{cph}}$ | $\exp(\frac{2\pi iϙ\Gamma}{h})$, the local phase transformation |
+| $\digamma_{\mathrm{cph}}$ | $\exp(2\pi iϙ\Gamma)$, the local phase transformation |
 | $Q$ | Madelung's quantum potential, charge-blind |
 
 ## Further Reading

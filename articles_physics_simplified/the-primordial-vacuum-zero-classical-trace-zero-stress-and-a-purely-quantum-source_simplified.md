@@ -5,6 +5,8 @@
 
 **Claim.** Above $M_{\mathrm{VR}}$ the primordial vacuum is the zero matrix, $\langle\Xi\rangle=0$ with $V(0)=0$, so its stress vanishes identically — $\Theta_{\imath\jmath}=\eta_{\imath\jmath}\mathcal{L}=0$ and $\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}=0$ — not by cancellation, subtraction or tuning but because every field vanishes at the minimum, and the vacuum's only source is therefore quantum.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## The Load-Bearing Ideas
 
 ### 1. Three senses of "vacuum", and this article's is the second
@@ -49,9 +51,9 @@ $$
 b_0=\frac{34}{3},\qquad \alpha_4(M_{\mathrm{VR}})=0.058,\qquad \frac{b_0\alpha_4}{2\pi}=0.105,
 $$
 
-against QCD's $0.56$ at a GeV, the coefficient quoted against $\tfrac14F^2$ so that the two forms differ by exactly that factor of four and nothing else, with no second factor of two hiding in the conversion. The number measures the quantum trace in a configuration with a field strength; it is not the trace of the vacuum.
+against QCD's $0.56$ at $3.27\times10^{-20}$, the coefficient quoted against $\tfrac14F^2$ so that the two forms differ by exactly that factor of four and nothing else, with no second factor of two hiding in the conversion. The number measures the quantum trace in a configuration with a field strength; it is not the trace of the vacuum.
 
-The vacuum's quantum source is the zero-point sum, over degrees of freedom and not over fields — each bosonic state contributing $+\tfrac12\frac{h}{2\pi}\omega$ and each fermionic state $-\tfrac12\frac{h}{2\pi}\omega$, a massless vector counting two polarizations and a massive one three — and the corpus does not compute the sum and does not fix the subtraction either; above VR the zero-point sum is the whole of the cosmological-constant problem. The trace anomaly is not the zero-point sum: the anomaly is a quantum trace at nonzero $F$, the zero-point sum a quantum energy at zero $F$ — both quantum, only the second a vacuum source.
+The vacuum's quantum source is the zero-point sum, over degrees of freedom and not over fields — each bosonic state contributing $+\tfrac{1}{4\pi}\omega$ and each fermionic state $-\tfrac{1}{4\pi}\omega$, a massless vector counting two polarizations and a massive one three — and the corpus does not compute the sum and does not fix the subtraction either; above VR the zero-point sum is the whole of the cosmological-constant problem. The trace anomaly is not the zero-point sum: the anomaly is a quantum trace at nonzero $F$, the zero-point sum a quantum energy at zero $F$ — both quantum, only the second a vacuum source.
 
 ### 4. The ledger, and the one row that carries it
 
@@ -64,7 +66,7 @@ The vacuum's quantum source is the zero-point sum, over degrees of freedom and n
 | quantum vacuum energy | the zero-point sum | the zero-point sum, not computed |
 | classical vacuum stress | $-V_{\min}\eta_{\imath\jmath}\ne0$ | $\mathbf{0}$ identically |
 | classical trace at the vacuum | $-4V_{\min}>0$ | $0$ |
-| quantum trace at nonzero $F$ | QCD anomaly, $b_0\alpha_s/2\pi=0.56$ at a GeV | $\mathrm{SU}(4)$ anomaly, $0.105$ |
+| quantum trace at nonzero $F$ | QCD anomaly, $b_0\alpha_s/2\pi=0.56$ at $3.27\times10^{-20}$ | $\mathrm{SU}(4)$ anomaly, $0.105$ |
 | source at the vacuum | classical $+$ quantum | purely quantum |
 
 The last row is the article, and the vacuum-stress row is why: above VR the classical stress is zero identically, so the vacuum's source is the zero-point sum and nothing else, while below VR the classical stress is nonzero — the phase difference is categorical, a difference in the presence of a classical source. And the sharp difference between the phases is not the trace anomaly against the potential: read that way the comparison sets a quantum trace beside a classical potential, and both phases have an anomaly and both have a potential, the anomaly not being a vacuum source in either. The row says something else: the broken vacuum carries a classical stress and the primordial one carries none.
@@ -87,7 +89,7 @@ The potential is a function of the trace, so every direction in the fifteen is d
 1. The vacuum here is the field-theoretic one, $\langle\Xi\rangle$, a matrix-valued order parameter equal to the zero matrix above $M_{\mathrm{VR}}$ — not the algebraic idempotent and not the Fock vector.
 2. The stress is the frame derivative of the matter action, and at the vacuum it vanishes one term at a time — $D_{\imath}\Xi=0$, $V(0)=0$, $F_{\imath\jmath}=0$, the fermions zero — so it is zero identically and not by cancellation.
 3. The classical trace is the scalar's alone above VR, the gauge part being traceless in four dimensions, and it is zero at the vacuum; the quantum anomaly is proportional to $F_{\imath\jmath}F^{\imath\jmath}$, zero at $F=0$, and so is a quantum trace at nonzero field strength and not a vacuum source.
-4. The vacuum's quantum source is the zero-point sum, with coefficient $b_0\alpha_4/2\pi=0.105$ against QCD's $0.56$ at a GeV for the anomaly, and the corpus computes neither the sum nor its subtraction.
+4. The vacuum's quantum source is the zero-point sum, with coefficient $b_0\alpha_4/2\pi=0.105$ against QCD's $0.56$ at $3.27\times10^{-20}$ for the anomaly, and the corpus computes neither the sum nor its subtraction.
 5. The categorical difference between the phases is the presence of a classical source — $-\eta_{\imath\jmath}V_{\min}$ below against zero identically above — while the direction $\operatorname{diag}(-3,1,1,1)$ stays latent above VR and becomes physical when $\mu_{\Xi}$ flips sign.
 
 ## One-Sentence Version

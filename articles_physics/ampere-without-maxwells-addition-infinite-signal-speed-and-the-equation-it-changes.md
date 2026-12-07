@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *Field Equation* slot of the composite corner, and its question is what the field
@@ -46,7 +48,7 @@ domain is the laboratory's DC circuits, where $v$ is the drift velocity over $c$
 
 The Maxwell sector is untouched by the loop collapse and transformed by the velocity collapse.
 
-**What the loop collapse does.** Nothing, to the field equations: the photon is classical at every $h/2\pi$, and the
+**What the loop collapse does.** Nothing, to the field equations: the photon is classical at every value of the action constant, and the
 $\varepsilon_{\mathrm{cls}}\to0$ limit changes the matter's currents and not the field's equations. The article states this because the
 composite corner is often described as if both limits acted on the field; only the second does.
 
@@ -94,7 +96,7 @@ wave equation's character changes.
 
 **The magnetostatic limit's validity.** The Biot–Savart field is accurate for steady currents with relative error
 $(v)^{2}$, the ratio of the displacement current to the conduction current. For a laboratory circuit with a drift
-velocity of order $10^{-3}$ m/s the ratio is $10^{-23}$, which is why the DC circuit theory is exact for every
+velocity of order $3.3\times10^{-12}\,c$ the ratio is $10^{-23}$, which is why the DC circuit theory is exact for every
 practical purpose.
 
 ## The Applications
@@ -190,8 +192,8 @@ inconsistency is not a small error: it removes the charging of a capacitor from 
 section states as a circuit failure.
 
 **The quasi-static regime's width.** The corner is accurate for a system whose light-crossing time is short compared
-with its dynamical time, and the ratio is the radiation's small parameter. Circuits at $10^{8}$ Hz have a ratio of
-order $10^{-3}$ at a metre's scale, which is why the corner's circuit laws are accurate and its antenna is absent.
+with its dynamical time, and the ratio is the radiation's small parameter. Circuits at $1.35\times10^{-35}$ have a ratio of
+order $10^{-3}$ at the scale of a bench circuit, which is why the corner's circuit laws are accurate and its antenna is absent.
 
 ## Checks
 
@@ -203,7 +205,7 @@ order $10^{-3}$ at a metre's scale, which is why the corner's circuit laws are a
 6. The wave equation. Poisson's, $\nabla^{2}\phi=-\rho/\epsilon_0$.
 7. The induced electric field. Order $(v)^{2}$; $\nabla\times\mathbf E=0$ at leading order.
 8. The displacement current's order. $(v)^{2}$ times the conduction current.
-9. The circuit's drift velocity. Of order $10^{-3}$ m/s, so $(v)^{2}\sim10^{-23}$.
+9. The circuit's drift velocity. Of order $3.3\times10^{-12}\,c$, so $(v)^{2}\sim10^{-23}$.
 10. The Coulomb solution. $\frac{q}{4\pi\epsilon_0}\vec u_r/r^{2}$, instantaneous.
 11. The Biot–Savart solution. Instantaneous, with relative error $(v)^{2}$.
 12. The capacitor. $\nabla\!\cdot\!\mathbf j\neq0$; the corner has no solution.

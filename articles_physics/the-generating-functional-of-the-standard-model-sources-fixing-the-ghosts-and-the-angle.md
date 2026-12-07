@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-generating-functional-of-the-standard-model-sources-fixing-the-ghosts-and-the-angle_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The broken phase has forty-nine rows and nineteen parameters. What is its generating functional, and which of the four things the density carries — sources, a fixing, ghosts, an angle — is a choice and which is forced?
@@ -20,7 +22,7 @@ one integral, four carriers, and a source on each; a fixing with one parameter o
 
 **Three statements, and the third is the one a reader forgets.** The roster is the broken phase's content and not a list of convenience: twelve gauge fields, one real scalar, twelve species in twenty-four chiral slots, and the ghosts that the fixing forces. The fixing is where the model makes a choice — unitary gauge against $R_{\xi}$, one parameter against four — and the choice changes the determinants and not the physics. And the angle enters as a phase per winding and not as a term in the measure, so it is a parameter of $Z$ that no source can probe.
 
-**The scope.** Below $M_{\mathrm{VR}}$, at $\langle H\rangle=v/\sqrt2$ with $v=246\ \mathrm{GeV}$, over the forty-nine rows of the density, at the order of the density and one loop only where a determinant is quoted.
+**The scope.** Below $M_{\mathrm{VR}}$, at $\langle H\rangle=v/\sqrt2$ with $v=8.05\times10^{-18}$, over the forty-nine rows of the density, at the order of the density and one loop only where a determinant is quoted.
 
 **Position.** The first article of the chain that follows *The Complete Action of the Standard Model*, and the model's instantiation of step 6. The general statements are [The Generating Functional](the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html)'s; the fixing is [Fixing the Representative](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html)'s; the chiral measure is [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html)'s. What is kept here is the roster over this model's rows, the two gauges read against each other, and the one sentence that separates the expansion point from a gauge choice.
 
@@ -154,7 +156,7 @@ is invariant. That is the physical angle: the strong $CP$ parameter is not $\the
 
 ## $\langle H\rangle=v/\sqrt2$ as the Expansion Point, and Why It Is Not a Gauge Choice
 
-**The distinction, in one paragraph.** A gauge choice says which representative of an orbit is written; an expansion point says which field configuration the perturbation series is organised about. The vacuum expectation value is the second and not the first: $\langle H\rangle=v/\sqrt2$ with $v=246\ \mathrm{GeV}$ is a statement about the minimum of the potential, invariant under the gauge group in the sense that every gauge copy of it is also a minimum. The fixing then chooses one copy, and the two operations are independent — which is why the theory has both a Higgs mechanism and a gauge parameter, and why neither implies the other.
+**The distinction, in one paragraph.** A gauge choice says which representative of an orbit is written; an expansion point says which field configuration the perturbation series is organised about. The vacuum expectation value is the second and not the first: $\langle H\rangle=v/\sqrt2$ with $v=8.05\times10^{-18}$ is a statement about the minimum of the potential, invariant under the gauge group in the sense that every gauge copy of it is also a minimum. The fixing then chooses one copy, and the two operations are independent — which is why the theory has both a Higgs mechanism and a gauge parameter, and why neither implies the other.
 
 **Three consequences for the roster.**
 
@@ -172,9 +174,9 @@ is invariant. That is the physical angle: the strong $CP$ parameter is not $\the
 
 $$
 \mathcal{D}\psi\,\mathcal{D}\bar\psi\;\longrightarrow\;
-\mathcal{D}\psi\,\mathcal{D}\bar\psi\;\exp\Bigl(i\frac{2\pi}{h}\,\mathcal{A}[\alpha,A]\Bigr),
+\mathcal{D}\psi\,\mathcal{D}\bar\psi\;\exp\Bigl(i\,2\pi\,\mathcal{A}[\alpha,A]\Bigr),
 \qquad
-\mathcal{A}[\alpha,A]=\frac{h}{2\pi}\cdot\frac{1}{16\pi^{2}}\int\alpha\,\mathrm{Tr}\bigl[F\tilde F\bigr]+\cdots,
+\mathcal{A}[\alpha,A]=\frac{1}{2\pi}\cdot\frac{1}{16\pi^{2}}\int\alpha\,\mathrm{Tr}\bigl[F\tilde F\bigr]+\cdots,
 $$
 
 where the coefficient is the triangle's. The statement is worth separating from the action's: the density is invariant under the chiral rotation, and the measure is not. That difference *is* the anomaly, and everything the corpus says about anomaly cancellation is a statement about this line.

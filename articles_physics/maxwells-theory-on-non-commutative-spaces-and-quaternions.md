@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/maxwells-theory-on-non-commutative-spaces-and-quaternions_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 This article records a short external programme, that of S. I. Kruglov as presented in *Maxwell's Theory on Non-Commutative Spaces and Quaternions* (arXiv:hep-th/0110059, 2001). The arena is different from the corpus's. The coordinates do not commute,
@@ -33,16 +35,16 @@ Third, the source's arithmetic convention is the corpus's, with the imaginary un
 
 ### The commutator, the bound, and the deformation
 
-The coordinates obey $[x_{\imath},x_{\jmath}]=i\kappa_{\imath\jmath}$ with $\kappa_{\imath\jmath}$ constant and antisymmetric, of dimension $(\text{length})^2$. Momentum commutes with itself and with position in the ordinary way, $[x_{\imath},p_{\jmath}]=i\,\frac{h}{2\pi}\,\delta_{\imath\jmath}$, and the source parametrises the deformation by a scale,
+The coordinates obey $[x_{\imath},x_{\jmath}]=i\kappa_{\imath\jmath}$ with $\kappa_{\imath\jmath}$ constant and antisymmetric, of dimension $\Lambda_{NC}^{-2}$. Momentum commutes with itself and with position in the ordinary way, $[x_{\imath},p_{\jmath}]=i\,\frac{1}{2\pi}\,\delta_{\imath\jmath}$, and the source parametrises the deformation by a scale,
 
 $$
 \kappa_{\imath\jmath} = \frac{1}{\Lambda_{NC}^2}\,\epsilon_{\imath\jmath},
 $$
 
-with $\epsilon_{\imath\jmath}$ dimensionless and antisymmetric and $\Lambda_{NC}\ge 1\ \mathrm{TeV}$ the bound the source quotes. Two consequences are stated at once, because they shape everything that follows. The tensor $\kappa_{\imath\jmath}$ is constant, so it picks out a direction in the Lorentz group: **Lorentz invariance is broken** on the deformed arena. And because a constant $\kappa$ can be traded for a shift of the coordinates,
+with $\epsilon_{\imath\jmath}$ dimensionless and antisymmetric and $\Lambda_{NC}\ge 8.17\times10^{-15}$ the bound the source quotes. Two consequences are stated at once, because they shape everything that follows. The tensor $\kappa_{\imath\jmath}$ is constant, so it picks out a direction in the Lorentz group: **Lorentz invariance is broken** on the deformed arena. And because a constant $\kappa$ can be traded for a shift of the coordinates,
 
 $$
-\tilde q_i = x_i +\frac{1}{2\,\frac{h}{2\pi}}\kappa_{ij}p_j,
+\tilde q_i = x_i +\pi\kappa_{ij}p_j,
 $$
 
 the field theories on the arena are non-local — the same shift that removes the coordinate commutator introduces a derivative-dependent displacement.
@@ -335,14 +337,14 @@ Second, **non-commutative spacetime is not the non-commutative quaternion algebr
 
 Third, the deformation breaks Lorentz invariance by construction, because $\vec\kappa$ is a fixed tensor. The corpus's framework is Lorentz-covariant, so this is a genuinely different arena and not a variant of the corpus's own. The corpus records it as a neighbouring theory.
 
-Fourth, the effects are $\kappa$-suppressed, and the bound the source quotes, $\Lambda_{NC}\ge 1\ \mathrm{TeV}$, is far below the Planck scale the corpus's empirical discussion already invokes. So nothing here is an observable sign; the value of the paper to the corpus is structural.
+Fourth, the effects are $\kappa$-suppressed, and the bound the source quotes, $\Lambda_{NC}\ge 8.17\times10^{-15}$, is far below the Planck scale the corpus's empirical discussion already invokes. So nothing here is an observable sign; the value of the paper to the corpus is structural.
 
 The corpus's *The Empirical Status of the Biquaternion Framework* lists three routes by which the framework could acquire content that distinguishes it, and names "a non-commutative spacetime" as the first. The paper recorded here does not derive that deformation from the biquaternion algebra — it inserts it, exactly as the article predicts such a deformation would have to be inserted. What it supplies is the answer to the question that article leaves open: a deformation of the arena of the Moyal type makes the vacuum non-linear, preserves plane waves, breaks duality, and produces a classical trace anomaly. That is a sharper statement than "a scale would help", and it is what the corpus takes from the paper.
 
 
 ## Checks
 
-1. **The dimension.** $[x_{\imath},x_{\jmath}]=i\kappa_{\imath\jmath}$ with $\kappa_{\imath\jmath}=\epsilon_{\imath\jmath}/\Lambda_{NC}^2$ gives $[\kappa]=L^2=\Lambda_{NC}^{-2}$, and $\Lambda_{NC}\ge1$ TeV bounds it.
+1. **The dimension.** $[x_{\imath},x_{\jmath}]=i\kappa_{\imath\jmath}$ with $\kappa_{\imath\jmath}=\epsilon_{\imath\jmath}/\Lambda_{NC}^2$ gives $[\kappa]=L^2=\Lambda_{NC}^{-2}$, and $\Lambda_{NC}\ge8.17\times10^{-15}$ bounds it.
 2. **The components.** Antisymmetric $\kappa_{\imath\jmath}$ in four dimensions has $4\cdot3/2=6$ independent entries; with $\kappa_{\imath4}=0$ the three $\kappa_i=\tfrac12\epsilon_{\imath\jmath\ell}\kappa_{\jmath\ell}$ survive.
 3. **The displacement.** $\partial\mathcal L/\partial\vec E=\vec E(1+\vec\kappa\cdot\vec B)-\vec\kappa(\vec E\cdot\vec B)-(\vec\kappa\cdot\vec E)\vec B=\vec E+\vec d$, all three terms of $\vec d$ reproduced term by term.
 4. **The field.** $-\partial\mathcal L/\partial\vec B=\vec B(1+\vec\kappa\cdot\vec B)+\vec E(\vec\kappa\cdot\vec E)-\tfrac12(\vec E^2-\vec B^2)\vec\kappa=\vec B+\vec h$, the signs fixed by the two differentiations.

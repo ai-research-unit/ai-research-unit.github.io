@@ -5,6 +5,8 @@
 
 **Claim.** The Standard Model's generating functional is one integral over four carriers — the twelve gauge fields, the one real scalar, the twenty-four chiral slots and the twelve ghosts — with a source on each; the fixing is where the model makes a choice, the ghosts are what that choice forces, and the angle is a phase per winding sector that no source can probe.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## The Load-Bearing Ideas
 
 ### 1. The roster follows the content, not convenience
@@ -68,7 +70,7 @@ The reason they are four and not six is worth keeping: the coefficients are $\ma
 
 ### 7. The expansion point is not a gauge choice
 
-$v/\sqrt2=173\ \mathrm{GeV}$ per component is the minimum of the potential, and every gauge copy of it is also a minimum; the fixing then picks one copy. One parameter gives three masses: $M_{W}=gv/2$, $M_{Z}=\sqrt{g^{2}+g'^{2}}\,v/2$, $m_{f}=y_{f}v/\sqrt2$ — which is why the phase has nineteen parameters and not twenty-two.
+$v/\sqrt2=5.69\times10^{-18}$ per component is the minimum of the potential, and every gauge copy of it is also a minimum; the fixing then picks one copy. One parameter gives three masses: $M_{W}=gv/2$, $M_{Z}=\sqrt{g^{2}+g'^{2}}\,v/2$, $m_{f}=y_{f}v/\sqrt2$ — which is why the phase has nineteen parameters and not twenty-two.
 
 ## What to Remember
 

@@ -14,6 +14,8 @@
 
 This is the third of four notes that replace *Flavour Research: The Ladder Arithmetic*, and it is the only one that is not a split. The previous note contained no neutrino sector at all: the closure was written for a triple with a known absolute scale, and the neutrinos have none. This note asks what the closure says when the scale is unknown, and the answer has a shape worth stating carefully, because the variable in which it holds is not the variable of the charged-lepton relation.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 Two numbers are measured in the neutrino sector: $\Delta m^{2}_{21}$ and $\Delta m^{2}_{31}$. No mass is measured. The closure is scale-free but not offset-free, so a statement about the masses cannot be tested here.
@@ -37,9 +39,9 @@ The note also carries the counting. For $N$ rungs there are two natural generali
 **[MEASURED]** Oscillation measures differences of squared masses:
 
 $$
-\Delta m^{2}_{21}=7.42\times10^{-5}\ \mathrm{eV}^{2},
+\Delta m^{2}_{21}=7.95\times10^{-62},
 \qquad
-\Delta m^{2}_{31}=2.510\times10^{-3}\ \mathrm{eV}^{2},
+\Delta m^{2}_{31}=2.69\times10^{-60},
 $$
 
 with the sign of the second still unknown. The absolute scale is bounded from above by cosmology and from below by the oscillation pattern, and no experiment fixes it.
@@ -206,7 +208,7 @@ So the texture and the closure are the same statement written twice, and the che
 
 **[ALGEBRA]** One warning, because the numbers are close and the confusion is easy. The texture's masses give $Q=0.5858$ under the mass functional, and the measured pair gives $0.5856$; the two agree because the texture is built from the same ratio. **Neither $0.5858$ nor $0.5856$ is a closure value.** A note that reported either as evidence for $2/3$ would be reporting the wrong functional's output, and this is the trap §4 exists to name.
 
-**[PUBLISHED]** The papers that construct these textures classify them by the number of directions fixed for all values of the phase, and the catalog runs to several hundred families. Their predictions for the normal ordering include a lightest mass near $3.03\times10^{-35}$ kg once the texture is perturbed off the exact silver point, an effective Majorana mass $m_{\beta\beta}$ of order $5\times10^{-36}$ kg, and a sum of neutrino masses near $89$ meV. **These numbers are quoted and not recomputed here**; the arithmetic in this note stops at the eigenvalue ratio, which is the part that is exact.
+**[PUBLISHED]** The papers that construct these textures classify them by the number of directions fixed for all values of the phase, and the catalog runs to several hundred families. Their predictions for the normal ordering include a lightest mass near $1.39\times10^{-27}$ once the texture is perturbed off the exact silver point, an effective Majorana mass $m_{\beta\beta}$ of order $2.3\times10^{-28}$, and a sum of neutrino masses near $2.91\times10^{-30}$. **These numbers are quoted and not recomputed here**; the arithmetic in this note stops at the eigenvalue ratio, which is the part that is exact.
 
 **[ALGEBRA]** One statement from that literature is worth importing because it is exact and does not depend on the texture count: if the two nonzero eigenvalues are in the silver ratio, the two-term closure holds identically, for every overall scale and every mixing angle. **The closure fixes the spectrum and not the mixing.** A texture that also predicts a mixing angle is predicting something else, and the prediction should be counted separately.
 
@@ -232,7 +234,7 @@ The counting is the sharpest part. For $N$ rungs, $Q_N=2/N$ and $Q_N=(N+1)/(2N)$
 
 The weakness is the variable. Applied to the masses with the lightest at zero, the same pair gives $Q=0.5856$, which is no closure value at all. So the neutrino relation holds in the squared-mass variable and only there, and nothing in the corpus says which variable a flavon potential should produce.
 
-A texture with eigenvalues $\left(0,\sqrt2-1,\sqrt2+1\right)m_0$ realises the relation exactly, and the check is one line. The texture literature builds on it and predicts a lightest mass near $3.0\times10^{-38}$ kg, $m_{\beta\beta}$ of a few meV and a sum near $89$ meV; those numbers are quoted and not recomputed.
+A texture with eigenvalues $\left(0,\sqrt2-1,\sqrt2+1\right)m_0$ realises the relation exactly, and the check is one line. The texture literature builds on it and predicts a lightest mass near $1.38\times10^{-30}$, $m_{\beta\beta}$ of a few $10^{-30}$ and a sum near $2.91\times10^{-30}$; those numbers are quoted and not recomputed.
 
 The relation is a candidate and not a result. It belongs in the corpus because the corpus had nothing here, and it belongs with its variable dependence attached.
 
