@@ -54,7 +54,7 @@ The choice of the $-\vec u_y$ sense for the second transverse component is the o
 
 ### The Larmor Precession as a Rotor
 
-With $B_1 = 0$ the propagator is $\tilde u_0(r'_t) = \exp(-i\theta_{\mathrm{evo}})$ with $\tilde{H}_{\Psi,0} = -\frac{f_{\mathrm{frq},0}}{2}i\vec e_z$. Since $-\frac{2\pi i H_{0}}{h}= \tfrac{\omega_0}{2}(i\cdot i\vec e_z) = -\tfrac{\omega_0}{2}\vec e_z$ and $\vec e_z^2 = -e_t$,
+With $B_1 = 0$ the propagator is $\tilde u_0(r'_t) = \exp(-i\theta_{\mathrm{evo}})$ with $\tilde{H}_{\Psi,0} = -\frac{f_{\mathrm{frq},0}}{2}i\vec e_z$. Since $-2\pi i H_{0}= \tfrac{\omega_0}{2}(i\cdot i\vec e_z) = -\tfrac{\omega_0}{2}\vec e_z$ and $\vec e_z^2 = -e_t$,
 
 $$
 \tilde u_0(r'_t) = \exp\!\left(-\frac{\omega_0 r'_t}{2\,c}\vec e_z\right)
@@ -90,7 +90,7 @@ $$
 = \cos\frac{\omega r'_t}{2\,c}\,e_t - \sin\frac{\omega r'_t}{2\,c}\,\vec e_z .
 $$
 
-The rotor $\tilde u_{\mathrm r}$ is the Larmor rotor taken at the drive frequency $\omega$ rather than at $\omega_0$; it rotates the reference frame at the drive frequency. The Schrödinger equation $\frac{i\,h\,d\,\tilde{Ξ}}{2\pi dr'_{t}}= \tilde H_\Psi\tilde{Ξ}$ becomes $\frac{i\,h\,d\,\tilde{Ξ}_{R}}{2\pi dr'_{t}}= \tilde{H}_{\Psi,R}\tilde{Ξ}_{R}$ with
+The rotor $\tilde u_{\mathrm r}$ is the Larmor rotor taken at the drive frequency $\omega$ rather than at $\omega_0$; it rotates the reference frame at the drive frequency. The Schrödinger equation $\frac{i\,d\,\tilde{Ξ}}{2\pi dr'_{t}}= \tilde H_\Psi\tilde{Ξ}$ becomes $\frac{i\,d\,\tilde{Ξ}_{R}}{2\pi dr'_{t}}= \tilde{H}_{\Psi,R}\tilde{Ξ}_{R}$ with
 
 $$
 \tilde{H}_{\Psi,R} = \tilde u_{\mathrm r}^{*}\,\tilde H_\Psi\,\tilde u_{\mathrm r} -i\,\frac{c}{2\pi}\,\tilde{u}_{\mathrm r}^{*}\partial/\partial r'_t\tilde u_{\mathrm r} .
@@ -151,7 +151,7 @@ $$
 \tilde u_H(r'_t) = \exp\!\left(-\frac{2\pi i\,\tilde{H}_{\Psi,R}\,r'_{t}}{c}\right).
 $$
 
-Since $-\frac{2\pi i\,H_{R}}{h}= -\tfrac12(\omega_1 \vec e_x + \mathcal{G}_{\mathrm{gap}} \vec e_z)$ and the square of the generator is $-\tfrac14(\omega_1^2+\mathcal{G}_{\mathrm{gap}}^2)e_t = -\tfrac14\Omega^2 e_t$, the exponential is a rotation about $\vec u_R$:
+Since $-2\pi i\,H_{R}= -\tfrac12(\omega_1 \vec e_x + \mathcal{G}_{\mathrm{gap}} \vec e_z)$ and the square of the generator is $-\tfrac14(\omega_1^2+\mathcal{G}_{\mathrm{gap}}^2)e_t = -\tfrac14\Omega^2 e_t$, the exponential is a rotation about $\vec u_R$:
 
 $$
 \tilde u_H(r'_t) = \exp\!\left(-\frac{\Omega r'_t}{2\,c}\,\vec u_R\right)

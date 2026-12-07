@@ -17,7 +17,7 @@ $$
 \qquad
 |A|=\begin{cases}0,&\text{Bose},\\1,&\text{Fermi},\end{cases}
 $$
-so two even fields give $AB-BA$ and two odd fields give $AB+BA$. A fermion bilinear is even, so the two sectors commute and the Fock space is their tensor product. The coupling is not promoted: the interaction term is $-(2\piϙ)\bar\psi\tilde A_\Phi\psi$, the promotion changes the fields in it and not its coefficient, and the $2\pi$ in the coupling and in the bracket are the same constant and are not multiplied, because a vertex is an insertion and a bracket a commutator. The promoted vertex is therefore the classical one, $-iϙ\gamma_\mu$; the promotion adds no vertex, and normal ordering is its only change to a product. The map is not an algebra homomorphism — the ordering is the ambiguity — and it preserves the relations up to terms of order $h^{2}$.
+so two even fields give $AB-BA$ and two odd fields give $AB+BA$. A fermion bilinear is even, so the two sectors commute and the Fock space is their tensor product. The coupling is not promoted: the interaction term is $-(2\piϙ)\bar\psi\tilde A_\Phi\psi$, the promotion changes the fields in it and not its coefficient, and the $2\pi$ in the coupling and in the bracket are the same constant and are not multiplied, because a vertex is an insertion and a bracket a commutator. The promoted vertex is therefore the classical one, $-iϙ\gamma_\mu$; the promotion adds no vertex, and normal ordering is its only change to a product. The map is not an algebra homomorphism — the ordering is the ambiguity — and it preserves the relations up to terms of second order in the deformation.
 
 ### 2. What the promotion changes
 
@@ -57,7 +57,7 @@ The vacuum is annihilated by every annihilation operator, $a_r(\vec k)|0\rangle=
 
 ### 6. The numbers the promotion leaves alone, counted
 
-The "no" in the parameters row hides a question: how many numbers are there, and how would you know? **Two**, and only one of them is a coupling. The coupling $ϙ$ appears **three times** — in the covariant derivative $\tilde\nabla_\Phi+\tfrac{2\pi iϙ}{h}\tilde A_\Phi$, in the current $J^{t}=ϙ\rho_{\mathrm{chg}}$, and in the local transformation $\tilde A_\Phi\mapsto\tilde A_\Phi-\tfrac{h}{2\pi ϙ}\tilde\nabla_\Phi\Gamma$.
+The "no" in the parameters row hides a question: how many numbers are there, and how would you know? **Two**, and only one of them is a coupling. The coupling $ϙ$ appears **three times** — in the covariant derivative $\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$, in the current $J^{t}=ϙ\rho_{\mathrm{chg}}$, and in the local transformation $\tilde A_\Phi\mapsto\tilde A_\Phi-\tfrac{1}{2\pi ϙ}\tilde\nabla_\Phi\Gamma$.
 
 **Of those three, two are algebra and one is physics.** The derivative carries $ϙ$ upward and the transformation carries it downward with the reciprocal power, because the transformation must undo the derivative's shift — the product of the two is $-i\tilde\nabla_\Phi\Gamma$ with no $ϙ$ left. So the transformation's appearance is the derivative's read backwards, and only the **current's** appearance is independent: nothing in the phase symmetry forces the connection to multiply $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$. **That is why "one constant" is falsifiable and not tautological** — the two algebraic appearances and the one physical appearance must turn out to be the same symbol.
 

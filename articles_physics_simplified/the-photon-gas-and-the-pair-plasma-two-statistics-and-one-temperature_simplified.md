@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The photon gas contributes two polarisations and $aT^4$; the pair plasma contributes two species with opposite chemical potentials, and neutrality gives $\mu=0$: $\varepsilon_\gamma=aT^{4}$, $n_\gamma=16\pi\zeta(3)(k_BT)^{3}/(h^{3}c^{3})$, $\varepsilon_{e^{+}e^{-}}=\frac78\varepsilon_\gamma$ and $n_{e^{-}}=\frac34 n_\gamma$ per species, so the mixture has $g_{*}=2+\frac78\times4=5.5$. The pair's total energy is $\frac74\varepsilon_\gamma$ and the mixture's is $(1+\frac74)aT^4=\frac{11}{4}aT^4=g_*\,aT^4/2$.
+**Claim.** The photon gas contributes two polarisations and $aT^4$; the pair plasma contributes two species with opposite chemical potentials, and neutrality gives $\mu=0$: $\varepsilon_\gamma=aT^{4}$, $n_\gamma=16\pi\zeta(3)(k_BT)^{3}/(c^{3})$, $\varepsilon_{e^{+}e^{-}}=\frac78\varepsilon_\gamma$ and $n_{e^{-}}=\frac34 n_\gamma$ per species, so the mixture has $g_{*}=2+\frac78\times4=5.5$. The pair's total energy is $\frac74\varepsilon_\gamma$ and the mixture's is $(1+\frac74)aT^4=\frac{11}{4}aT^4=g_*\,aT^4/2$.
 
 ## The Load-Bearing Ideas
 

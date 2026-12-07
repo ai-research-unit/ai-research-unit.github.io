@@ -17,7 +17,7 @@ $H=[\frac{1}{2m}(\vec p-ϙ\vec A)^{2}+ϙ\xi_{\mathrm{scp}}]e_t=\frac{1}{2m}\sum_
 
 ### 2. The Landau fixing condition gives a shifted oscillator
 
-With $\vec A=(0,Bx,0)$, $H=\frac{1}{2m}[p_x^{2}+(p_y-\frac{ϙB}{c}r_x)^{2}+p_z^{2}]e_t$; since it does not depend on $y$ or $z$, $p_y=\frac{1}{2\pi}k$ and $p_z=2\pi\nu_z$ are conserved and the envelope is $\tilde\Xi=\exp(i\theta_{\mathrm{lnd}})f(r_x)\xi$ with $\theta_{\mathrm{lnd}}=k(r_y+r_z)$ and $\xi$ constant. The transverse energy is then a harmonic oscillator of frequency $\omega_c=\frac{\lvert ϙ\rvert B}{m}$ centred at $x_0=\ell_B^{2}k\,\mathrm{sgn}(ϙ)$: $\frac{1}{2m}[-\frac{h^{2}}{(2\pi)^{2}}\frac{\mathrm{d}^{2}f}{\mathrm{d}r_x^{2}}+m^{2}\omega_c^{2}(r_x-x_0)^{2}f]=(E-\frac{4\pi^{2}\nu_z^{2}}{8\pi^{2}m})f$. The reduction used only the scalar envelope, the module factor staying constant: the magnetic field reshapes the centre and nothing else.
+With $\vec A=(0,Bx,0)$, $H=\frac{1}{2m}[p_x^{2}+(p_y-\frac{ϙB}{c}r_x)^{2}+p_z^{2}]e_t$; since it does not depend on $y$ or $z$, $p_y=\frac{1}{2\pi}k$ and $p_z=2\pi\nu_z$ are conserved and the envelope is $\tilde\Xi=\exp(i\theta_{\mathrm{lnd}})f(r_x)\xi$ with $\theta_{\mathrm{lnd}}=k(r_y+r_z)$ and $\xi$ constant. The transverse energy is then a harmonic oscillator of frequency $\omega_c=\frac{\lvert ϙ\rvert B}{m}$ centred at $x_0=\ell_B^{2}k\,\mathrm{sgn}(ϙ)$: $\frac{1}{2m}[-\frac{1}{(2\pi)^{2}}\frac{\mathrm{d}^{2}f}{\mathrm{d}r_x^{2}}+m^{2}\omega_c^{2}(r_x-x_0)^{2}f]=(E-\frac{4\pi^{2}\nu_z^{2}}{8\pi^{2}m})f$. The reduction used only the scalar envelope, the module factor staying constant: the magnetic field reshapes the centre and nothing else.
 
 ### 3. The spectrum, its ladder, and its degeneracy
 

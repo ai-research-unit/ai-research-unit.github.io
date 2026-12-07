@@ -177,7 +177,7 @@ $$
 \qquad\text{when }\omega_{k\jmath}\neq\omega_{\mathrm{eq},k\jmath},
 $$
 
-and the inequality is the statement that the two sides are different objects rather than two values of one. The left side is the derivative of the equation of state along the equilibrium surface; the right side is the actual spin density, which relaxes towards that surface at its own rate. They agree only on the surface. That surface is where the measurements are: the $\Lambda$ hyperon's polarization and the spin alignment of vector mesons in a heavy-ion collision are read as the polarization the local vorticity and temperature fix, with the spin potential $\mu_{\mathrm{spn}}=(h/4\pi)\omega$ and the polarization $\tanh(\mu_{\mathrm{spn}}/k_BT)$ — and away from it the same relation is a target for the relaxation and not a closure.
+and the inequality is the statement that the two sides are different objects rather than two values of one. The left side is the derivative of the equation of state along the equilibrium surface; the right side is the actual spin density, which relaxes towards that surface at its own rate. They agree only on the surface. That surface is where the measurements are: the $\Lambda$ hyperon's polarization and the spin alignment of vector mesons in a heavy-ion collision are read as the polarization the local vorticity and temperature fix, with the spin potential $\mu_{\mathrm{spn}}=\omega/(4\pi)$ and the polarization $\tanh(\mu_{\mathrm{spn}}/k_BT)$ — and away from it the same relation is a target for the relaxation and not a closure.
 
 ### Why the closure fails
 

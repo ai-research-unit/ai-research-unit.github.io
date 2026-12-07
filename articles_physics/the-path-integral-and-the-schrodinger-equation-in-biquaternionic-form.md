@@ -144,7 +144,7 @@ which is the parent's equation rearranged, with the module factor untouched on b
 The single-particle saddle is the classical path. Reading the same integral in the position representation turns the source-fixed problem into a boundary-value one, and the stationary point of the action between two endpoints is the classical trajectory. Expanding about it leaves a quadratic fluctuation integral, and for a central Hamiltonian that integral is a Gaussian with the van Vleck determinant:
 
 $$
-K(\vec r_f,r'_{t,f};\vec r_i,r'_{t,i})\approx\Bigl(\frac{1}{i}\Bigr)^{3/2}\Bigl|\det\frac{\partial^{2}S_{\mathrm{cl}}}{\partial x_{i,\imath}\,\partial x_{f,l}}\Bigr|^{1/2}\exp\Bigl(\frac{2\pi iS_{\mathrm{cl}}}{h}\Bigr)=A_{\mathrm{wkb}}\exp\Bigl(\frac{2\pi iS_{\mathrm{cl}}}{h}\Bigr).
+K(\vec r_f,r'_{t,f};\vec r_i,r'_{t,i})\approx\Bigl(\frac{1}{i}\Bigr)^{3/2}\Bigl|\det\frac{\partial^{2}S_{\mathrm{cl}}}{\partial x_{i,\imath}\,\partial x_{f,l}}\Bigr|^{1/2}\exp\Bigl(2\pi iS_{\mathrm{cl}}\Bigr)=A_{\mathrm{wkb}}\exp\Bigl(2\pi iS_{\mathrm{cl}}\Bigr).
 $$
 
 The determinant is real and the prefactor is central, so the semiclassical kernel is central too. The action is a real scalar, the determinant is real, and $(i)^{-3/2}$ is central; the choice of branch is the Maslov phase, and it changes by $\pi/2$ per caustic crossed in three dimensions. The free kernel is exact at all times, and the oscillator kernel is exact away from its poles, which is why the two exact cases are the test of the semiclassical form rather than an illustration of it.

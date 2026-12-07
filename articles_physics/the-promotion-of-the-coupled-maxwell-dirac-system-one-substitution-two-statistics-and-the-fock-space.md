@@ -72,7 +72,7 @@ its own, and the ordering is its only change to the product.
 
 **What the map is not.** It is not an algebra homomorphism: the ordering of a product is the ambiguity, and normal
 ordering is how the corpus records it. It is linear on the bracket as a bilinear operation, and it preserves the
-algebraic relations up to terms of order $h^{2}$. The factor is there so that the classical bracket is recovered as
+algebraic relations up to terms of second order in the deformation. The factor is there so that the classical bracket is recovered as
 $\varepsilon_{\mathrm{cls}}\to0$.
 
 **What it does not change.** The equation of motion. The promoted field obeys the same Maxwell and Dirac equations,
@@ -164,9 +164,9 @@ $$
 and the mode operators obey
 
 $$
-\{a_r(\vec p),a_s^{\dagger}(\vec p')\}=h^{3}\delta_{rs}\delta^{(3)}(\vec p-\vec p'),
+\{a_r(\vec p),a_s^{\dagger}(\vec p')\}=\delta_{rs}\delta^{(3)}(\vec p-\vec p'),
 \qquad
-\{b_r(\vec p),b_s^{\dagger}(\vec p')\}=h^{3}\delta_{rs}\delta^{(3)}(\vec p-\vec p'),
+\{b_r(\vec p),b_s^{\dagger}(\vec p')\}=\delta_{rs}\delta^{(3)}(\vec p-\vec p'),
 $$
 
 with all other anticommutators vanishing.
@@ -259,11 +259,11 @@ The promotion changes what the fields **are** and leaves every number where it w
 **The count, stated once.** The constant $ϙ$ appears in exactly three displays.
 
 $$
-\underbrace{\tilde\nabla_\Phi+\tfrac{2\pi i\,ϙ}{h}\tilde A_\Phi}_{\text{the covariant derivative}},
+\underbrace{\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi}_{\text{the covariant derivative}},
 \qquad
 \underbrace{J^{t}=ϙ\,\rho_{\mathrm{chg}},\quad \rho_{\mathrm{chg}}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}}_{\text{the current}},
 \qquad
-\underbrace{\tilde A_\Phi\mapsto\tilde A_\Phi-\tfrac{h}{2\pi ϙ}\tilde\nabla_\Phi\Gamma}_{\text{the local transformation}} .
+\underbrace{\tilde A_\Phi\mapsto\tilde A_\Phi-\tfrac{1}{2\pi ϙ}\tilde\nabla_\Phi\Gamma}_{\text{the local transformation}} .
 $$
 
 **The three appearances are two, plus one that is forced.** The derivative carries $ϙ$ **once upward** and the transformation carries it **once downward**, and the two powers are reciprocal because the transformation must undo the derivative's shift: the derivative's $+ 2\pi i\,ϙ\tilde A_\Phi$ meets the shift $-\frac{1}{2\pi ϙ}\tilde\nabla_\Phi\Gamma$ and their product is $-i\tilde\nabla_\Phi\Gamma$, cancelling the field's phase rotation **with no $ϙ$ left over**. A theory in which the two powers were not reciprocal would not have a group action, and the invariance would fail at second order in $\Gamma$. So the transformation's appearance is not independent evidence: **it is the derivative's appearance read backwards**, and the over-determination is what makes the count checkable by reading three lines.
@@ -308,7 +308,7 @@ end.
 4. The photon's modes. Four, with $\sigma_{\mathrm{met}}=(-1,+1,+1,+1)$.
 5. The photon's bracket. $[A_i,\Pi_j]=i\frac{1}{2\pi}\delta_{ij}\delta^{(3)}$ at equal times.
 6. The physical subspace. Two transverse polarisations after Gupta–Bleuler.
-7. The fermion's modes. Anticommutators with $h^{3}\delta^{(3)}$.
+7. The fermion's modes. Anticommutators with $\delta^{(3)}$.
 8. The cell. one mode per unit cell; $V\,\mathrm d^3p$ modes in the box.
 9. The energy sign. $a^\dagger a-b^\dagger b$ for the commutator; $a^\dagger a+b^\dagger b$ for the anticommutator.
 10. The three requirements. Energy bounded, microcausality, positivity.

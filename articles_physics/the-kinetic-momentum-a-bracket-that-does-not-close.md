@@ -209,7 +209,7 @@ $$
 and the inner commutator does not vanish. With $\vec r_\perp\cdot\vec\pi_\perp=r_x\pi_x+r_y\pi_y$,
 
 $$
-\left[\left(r_x^2+r_y^2\right),H\right]=\frac{2\,i\,h}{2\pi m}\,\vec r_\perp\cdot\vec\pi_\perp+\frac{2\,h^{2}}{(2\pi)^{2} m}.
+\left[\left(r_x^2+r_y^2\right),H\right]=\frac{2\,i}{2\pi m}\,\vec r_\perp\cdot\vec\pi_\perp+\frac{2}{(2\pi)^{2} m}.
 $$
 
 Both statements were checked on the same spectral grid. The canonical commutator returns a residual of $3.1\times10^{-42}$ relative to the energy scale, which is zero to machine precision. The kinetic one does not vanish: it matches the closed form above to a relative residual of $4.9\times10^{-8}$, at the grid's floor of $1.2\times10^{-8}$ as calibrated by $[r_x,p_x]=i \frac{1}{2\pi}$.

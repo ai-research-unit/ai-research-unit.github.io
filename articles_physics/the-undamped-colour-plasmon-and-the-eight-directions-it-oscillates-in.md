@@ -80,7 +80,7 @@ small $k$. The longitudinal branch is the undamped one at $k=0$: its frequency i
 decay because the process that would decay it is kinematically forbidden at that momentum.
 
 **The number the branch prints.** With $\omega_p^2=3.737\times10^{-41}$ the longitudinal frequency is
-$\sqrt{0.0350/3}=\sqrt{1.246\times10^{-41}}=3.529\times10^{-21}$, and the transverse one at $k=0$ is $\sqrt{1.868\times10^{-41}}=4.32\times10^{-21}$. The two
+$\sqrt{3.737\times10^{-41}/3}=\sqrt{1.246\times10^{-41}}=3.529\times10^{-21}$, and the transverse one at $k=0$ is $\sqrt{1.868\times10^{-41}}=4.32\times10^{-21}$. The two
 differ by a factor $\sqrt{3/2}=1.22$, which is the factor the Debye mass and the plasmon mass carry in any
 hard-thermal-loop calculation.
 

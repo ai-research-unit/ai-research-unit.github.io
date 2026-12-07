@@ -21,7 +21,7 @@ $$
 \boxed{\;
 Z=\mathrm{Tr}\,e^{-H/k_BT},
 \qquad
-\varepsilon_\gamma=\frac{8\pi^{5}}{15}\frac{(k_BT)^{4}}{h^{3}c^{3}},
+\varepsilon_\gamma=\frac{8\pi^{5}}{15}\frac{(k_BT)^{4}}{c^{3}},
 \qquad
 p_\gamma=\frac{\varepsilon_\gamma}{3},
 \qquad
@@ -37,7 +37,7 @@ plasma's transport. It states the two ideal gases, their mixture, and the trace 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$
 with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the $1/c$ in the time
 slot, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$. The thermal weight uses $k_B$ explicitly, and the
-mode count uses $h$, the action per cycle: one state occupies the phase-space volume $h^{3}$, and a quantum carries the
+mode count uses the unit cell of phase space: one state occupies the unit phase-space volume, and a quantum carries the
 action $h$.
 
 ## The Trace
@@ -106,11 +106,11 @@ $T=7.673\times10^{-33}$ the period is $h/(k_BT)=1.30\times10^{32}$.
 
 ## The Photon Gas
 
-**The density.** Two polarisations, $\omega=ck$, and the measure one state per $h^{3}$:
+**The density.** Two polarisations, $\omega=ck$, and the measure one state per unit cell:
 
 $$
-\varepsilon_\gamma=2\int\frac{\mathrm d^{3}p}{h^{3}}\frac{cp}{e^{cp/k_BT}-1}
-=\frac{8\pi^{5}}{15}\frac{(k_BT)^{4}}{h^{3}c^{3}}
+\varepsilon_\gamma=2\int\mathrm d^{3}p\frac{cp}{e^{cp/k_BT}-1}
+=\frac{8\pi^{5}}{15}\frac{(k_BT)^{4}}{c^{3}}
 =aT^{4},
 \qquad
 a=1.632\times10^{2} .
@@ -126,7 +126,7 @@ trace of the stress tensor's spatial part, and it is the same tracelessness the 
 **The number.** With $\int_0^\infty x^{2}\mathrm dx/(e^{x}-1)=2\zeta(3)$,
 
 $$
-n_\gamma=\frac{16\pi\zeta(3)}{h^{3}c^{3}}(k_BT)^{3}
+n_\gamma=\frac{16\pi\zeta(3)}{c^{3}}(k_BT)^{3}
 =1.349\times10^{-96}\left(\frac{T}{2.816\times10^{-33}}\right)^{3} .
 $$
 
@@ -171,16 +171,16 @@ and fixes a non-zero $\mu$; the article treats the neutral pair case and states 
 **The integrals.** With $m$ the electron's mass,
 
 $$
-n_{e^{-}}=2\int\frac{\mathrm d^{3}p}{h^{3}}\frac{1}{e^{(E_p-\mu)/k_BT}+1},
+n_{e^{-}}=2\int\mathrm d^{3}p\frac{1}{e^{(E_p-\mu)/k_BT}+1},
 \qquad
 E_p=\sqrt{p^{2}c^{2}+m^{2}c^{4}},
 $$
 
 and the positron's is the same with $\mu\to-\mu$. In the massless limit and at $\mu=0$,
-$n=12\pi\zeta(3)(k_BT)^{3}/(h^{3}c^{3})$ per species, which is $\frac34$ of the photon's number at the same
+$n=12\pi\zeta(3)(k_BT)^{3}/(c^{3})$ per species, which is $\frac34$ of the photon's number at the same
 temperature; the $\frac34$ is the Fermi–Dirac trace's, and it comes from the factor $1-2^{-2}=\frac34$ in the series.
 
-**The energy and the pressure.** $\varepsilon_{e^{-}+e^{+}}=\frac78\frac{\pi^{2}}{15}\frac{(k_BT)^{4}}{h^{3}c^{3}}$
+**The energy and the pressure.** $\varepsilon_{e^{-}+e^{+}}=\frac78\frac{\pi^{2}}{15}\frac{(k_BT)^{4}}{c^{3}}$
 per species in the massless limit, so the pair contributes $\frac74\varepsilon_\gamma=1.75\,aT^{4}$ in total, and
 $p=\varepsilon/3$. The $\frac78$ is the fermionic analogue of the photon's $1$, and it comes from
 $1-2^{-3}=\frac78$ in the energy series.
@@ -342,7 +342,7 @@ chemical potentials, and nothing else.
 |---|---|
 | $Z$ | the partition function, the Fock-space trace |
 | $\rho$ | the Gibbs state, $e^{-H/k_BT}/Z$ |
-| $a$ | $8\pi^{5}k_B^{4}/(15h^{3}c^{3})$, the radiation constant |
+| $a$ | $8\pi^{5}k_B^{4}/(15c^{3})$, the radiation constant |
 | $n_\gamma$ | the photon number density |
 | $\mu$ | the pair's chemical potential, zero by neutrality |
 | $\varepsilon$ | the energy density |

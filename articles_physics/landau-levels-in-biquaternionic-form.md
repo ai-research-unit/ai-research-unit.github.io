@@ -54,7 +54,7 @@ $$
 [\tilde\pi_y,\tilde\pi_z]=[\tilde\pi_z,\tilde\pi_x]=0 .
 $$
 
-The right-hand side is a pure imaginary multiple of the identity: the field strength is **central**. This is the algebraic form of the statement that the magnetic field is a scalar coupling in the spin-0 problem. The flux density is recovered from the commutator as $-\frac{2\pi i}{h\,ϙ}[\tilde\pi_x,\tilde\pi_y]=B\,e_t$, a central element; the commutator was verified numerically on a smooth test function in the Landau fixing condition, by applying the two operator products and comparing with $i\,\frac{1}{2\pi}\,ϙ\,B$ times the function, with relative error below $5\times10^{-11}$.
+The right-hand side is a pure imaginary multiple of the identity: the field strength is **central**. This is the algebraic form of the statement that the magnetic field is a scalar coupling in the spin-0 problem. The flux density is recovered from the commutator as $-\frac{2\pi i}{ϙ}[\tilde\pi_x,\tilde\pi_y]=B\,e_t$, a central element; the commutator was verified numerically on a smooth test function in the Landau fixing condition, by applying the two operator products and comparing with $i\,\frac{1}{2\pi}\,ϙ\,B$ times the function, with relative error below $5\times10^{-11}$.
 
 Because the commutator is central and proportional to $i$, the transverse mechanical momenta form a canonical pair up to scale. This is the origin of the oscillator structure of the Landau problem, and it is the reason the spectrum can be obtained without solving a differential equation: the algebra of the $\tilde\pi$'s is the algebra of a harmonic oscillator in disguise.
 
@@ -84,7 +84,7 @@ $$
 
 with the Landau angle $\theta_{\mathrm{lnd}}=k(r_y+r_z)$ real because the wave number and the two coordinates are real, and $\xi$ a constant module element. The energy in the transverse directions is then determined by the one-dimensional equation
 
-$$\frac{1}{2\,m}\Big[-\frac{h^{2}\,d^{2}\,f}{(2\pi)^{2} dr_{x}^{2}}(r_x)+m^2\omega_c^2(r_x-x_0)^2f(r_x)\Big]=\left(E-\frac{4\pi^{2}\nu_{z}^{2}}{8\pi^{2}\,m}\right)f(r_x),
+$$\frac{1}{2\,m}\Big[-\frac{d^{2}\,f}{(2\pi)^{2} dr_{x}^{2}}(r_x)+m^2\omega_c^2(r_x-x_0)^2f(r_x)\Big]=\left(E-\frac{4\pi^{2}\nu_{z}^{2}}{8\pi^{2}\,m}\right)f(r_x),
 $$
 
 Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
@@ -217,7 +217,7 @@ The degeneracy of each Landau level is the number of allowed values of the conse
 $$
 \boxed{\;N_{\mathrm{scl},\xi}=\frac{L_xL_y}{2\pi\ell_B^2}=\frac{A\,|ϙ|B}{2\,\pi\,\frac{1}{2\pi}}=\frac{A\,B}{Ξ_0}\;},
 \qquad
-Ξ_0=\frac{h}{|ϙ|},
+Ξ_0=\frac{1}{|ϙ|},
 $$
 
 the number of **magnetic flux quanta** $Ξ_0=1/|ϙ|$ through the sample area $A$. The degeneracy per unit area is $B/Ξ_0=|ϙ|B$. The counting was verified numerically: at $L_x=L_y=10\,\ell_B$, a direct count of the allowed $k$ gave 16 states against $AB/Ξ_0=15.92$, and the count tracked $AB/Ξ_0$ at the other sampled areas, the boundary convention accounting for the unit difference.
@@ -226,10 +226,10 @@ The identification of the degeneracy with a flux count is exact and is the non-r
 
 ### The flux quantum from the algebra
 
-It is worth recording that $Ξ_0$ is not put in by hand. The commutator $[\tilde\pi_x,\tilde\pi_y]=i\,\frac{1}{2\pi}\,ϙ\,B$ is a central commutation relation with commutator scale $\frac{1}{2\pi}_{\mathrm{eff}}=\frac{1}{2\pi}\,ϙ\,B=\frac{h^{2}}{(2\pi)^{2} \ell_B^{2}}$, and the central oscillator $H_\perp=\frac{1}{2\,m}(\tilde\pi_x^2+\tilde\pi_y^2)$ has spacing $\frac{h_{\mathrm{eff}}}{2\pi m}=f_{\mathrm{frq},c}$: the cyclotron quantum is the field-strength commutator divided by the mass. The count is read from the other central commutator, $[R_x,R_y]=-i\,\mathrm{sgn}(ϙ)\,\ell_B^2\,e_t$: a canonical pair whose commutator is $\pm i$ times an area has one state per $2\pi$ times that area, so a sample of area $A$ holds $A/(2\pi\ell_B^2)=AB/Ξ_0$ states with
+It is worth recording that $Ξ_0$ is not put in by hand. The commutator $[\tilde\pi_x,\tilde\pi_y]=i\,\frac{1}{2\pi}\,ϙ\,B$ is a central commutation relation with commutator scale $\frac{1}{2\pi}_{\mathrm{eff}}=\frac{1}{2\pi}\,ϙ\,B=\frac{1}{(2\pi)^{2} \ell_B^{2}}$, and the central oscillator $H_\perp=\frac{1}{2\,m}(\tilde\pi_x^2+\tilde\pi_y^2)$ has spacing $\frac{h_{\mathrm{eff}}}{2\pi m}=f_{\mathrm{frq},c}$: the cyclotron quantum is the field-strength commutator divided by the mass. The count is read from the other central commutator, $[R_x,R_y]=-i\,\mathrm{sgn}(ϙ)\,\ell_B^2\,e_t$: a canonical pair whose commutator is $\pm i$ times an area has one state per $2\pi$ times that area, so a sample of area $A$ holds $A/(2\pi\ell_B^2)=AB/Ξ_0$ states with
 
 $$
-Ξ_0=2\pi\ell_B^2 B=\frac{h}{|ϙ|}.
+Ξ_0=2\pi\ell_B^2 B=\frac{1}{|ϙ|}.
 $$
 
 The flux quantum is thus the central area of one guiding-centre basis operator, and the degeneracy is the number of such basis operators in the sample. In the framework the statement is that the two central commutators fix the energy spacing and the state count, and the algebra of the centre contains all of it.
@@ -265,7 +265,7 @@ introduced by Moshinsky and Szczepaniak. It is non-minimal in the precise sense 
 - **The field strength as a central commutator.** $[\tilde\pi_x,\tilde\pi_y]=i\,\frac{1}{2\pi}\,ϙ\,B$ places the magnetic field in the centre of the algebra, which is the precise algebraic reason the spin-0 problem is a scalar oscillator problem and why no Zeeman term appears.
 - **A central Hamiltonian and a spectator module.** The minimal coupling multiplies $e_t$ term by term; the Hamiltonian is central; the creation and annihilation operators are central; the module factor is constant in every Landau state. The local transformation shifts the central part of the operator algebra only.
 - **The two central ladders.** The energy ladder and the degeneracy ladder are both central oscillator algebras; the first is the spectrum, the second is the flux degeneracy. The framework exhibits them as the same algebraic structure, one raising energy and one raising angular momentum.
-- **The flux quantum from a commutator.** The count $AB/Ξ_0$ follows from the central canonical commutator with commutator scale $\frac{1}{2\pi}\,ϙ\,B=\frac{h^{2}}{(2\pi)^{2} \ell_B^{2}}$, and the framework records the count as a property of the centre.
+- **The flux quantum from a commutator.** The count $AB/Ξ_0$ follows from the central canonical commutator with commutator scale $\frac{1}{2\pi}\,ϙ\,B=\frac{1}{(2\pi)^{2} \ell_B^{2}}$, and the framework records the count as a property of the centre.
 
 **What remains open.**
 
@@ -302,7 +302,7 @@ $$
 
 and the wave functions $\tilde{Ξ}_{n,\imath}=\exp(i(k r_y+2\pi\nu_{z} r_z))H_n((r_x-x_0)/\ell_B)\exp(-(r_x-x_0)^2/2\ell_B^2)\xi$; the oscillator equation was verified numerically for $n=0,\dots,3$ with residuals of order $10^{-8}$. The symmetric fixing condition exhibits the conserved central angular momentum $L_{\mathrm{orb},z}$ and the guiding-centre ladder, and the classical picture is the cyclotron orbit of radius $v_\perp/\omega_c$.
 
-Each level is degenerate with multiplicity $N_{\mathrm{scl},\xi}=AB/Ξ_0$, the number of flux quanta $Ξ_0=1/|ϙ|$ through the area, verified by direct counting against $AB/Ξ_0=15.92$ at $L_x=L_y=10\,\ell_B$. The degeneracy and the spacing both come from the central canonical commutator with commutator scale $\frac{1}{2\pi}\,ϙ\,B=\frac{h^{2}}{(2\pi)^{2} \ell_B^{2}}$. Because the particle has spin 0, there is no Zeeman term and no splitting of the levels; the module contributes no internal states. The framework supplies the centrality of the field-strength commutator, the spectator module, and the two central ladders; it does not supply the Landau wave functions or the flux count, and it adds no prediction distinguishing the reformulation from scalar Landau-level quantum physics.
+Each level is degenerate with multiplicity $N_{\mathrm{scl},\xi}=AB/Ξ_0$, the number of flux quanta $Ξ_0=1/|ϙ|$ through the area, verified by direct counting against $AB/Ξ_0=15.92$ at $L_x=L_y=10\,\ell_B$. The degeneracy and the spacing both come from the central canonical commutator with commutator scale $\frac{1}{2\pi}\,ϙ\,B=\frac{1}{(2\pi)^{2} \ell_B^{2}}$. Because the particle has spin 0, there is no Zeeman term and no splitting of the levels; the module contributes no internal states. The framework supplies the centrality of the field-strength commutator, the spectator module, and the two central ladders; it does not supply the Landau wave functions or the flux count, and it adds no prediction distinguishing the reformulation from scalar Landau-level quantum physics.
 
 ## Summary of Notation
 

@@ -139,7 +139,7 @@ non-zero $\mu$.
 
 $$
 n=2\int\mathrm d^{3}p\frac{1}{e^{cp/k_BT}+1}
-=\frac{8\pi(k_BT)^{3}}{h^{3}c^{3}}\int_0^\infty\frac{x^{2}\mathrm dx}{e^{x}+1}.
+=\frac{8\pi(k_BT)^{3}}{c^{3}}\int_0^\infty\frac{x^{2}\mathrm dx}{e^{x}+1}.
 $$
 
 The Fermi integral is $\int x^{2}\mathrm dx/(e^{x}+1)=(1-2^{-2})\Gamma(3)\zeta(3)=\frac34\cdot2\zeta(3)$, so
@@ -154,7 +154,7 @@ The $\frac34$ is the factor $1-2^{-2}$: the exclusion principle removes one quar
 
 $$
 \varepsilon=2\int\mathrm d^{3}p\frac{cp}{e^{cp/k_BT}+1}
-=\frac{8\pi(k_BT)^{4}}{h^{3}c^{3}}\int_0^\infty\frac{x^{3}\mathrm dx}{e^{x}+1}.
+=\frac{8\pi(k_BT)^{4}}{c^{3}}\int_0^\infty\frac{x^{3}\mathrm dx}{e^{x}+1}.
 $$
 
 Now $\int x^{3}\mathrm dx/(e^{x}+1)=(1-2^{-3})\Gamma(4)\zeta(4)=\frac78\cdot\frac{\pi^{4}}{15}$, so

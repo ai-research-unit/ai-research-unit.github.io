@@ -68,7 +68,7 @@ $$
 one has
 
 $$
-P(r'_t) = 1 -\frac{(2\pi)^{2} \delta^{2}\,\tilde{H}_{\Psi}^{2}}{h^{2}}\,{r'_{t}}^{2} + O({r'_{t}}^{4}).
+P(r'_t) = 1 -(2\pi)^{2} \delta^{2}\,\tilde{H}_{\Psi}^{2}\,{r'_{t}}^{2} + O({r'_{t}}^{4}).
 $$
 
 The odd powers are absent: at order $r'_t$ the two linear terms of $A(r'_t)$ and its conjugate combine into the quadratic term of the modulus, and the cubic term of $A(r'_t)$ is purely imaginary and does not reach the modulus at order ${r'_{t}}^{3}$. The variance is non-negative, so the survival probability leaves one from below, quadratically. This is the analytic content of the quantum Zeno effect, and it is a constraint that no pure exponential can meet: a function $\exp(-\gamma r'_t)$ has a linear slope $-\gamma$ at the origin, whereas the exact survival probability has vanishing slope there.

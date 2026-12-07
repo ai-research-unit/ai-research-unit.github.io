@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The thermal state is the Gibbs trace over the promoted Fock space, $Z=\mathrm{Tr}\,e^{-H/k_BT}$, and with the photon's two polarisations and the pair's two spin states counted it gives $\varepsilon_\gamma=(8\pi^{5}/15)(k_BT)^{4}/(h^{3}c^{3})$, $p_\gamma=\varepsilon_\gamma/3$, and $n_{e^{-}}=n_{e^{+}}\Longrightarrow\mu=0$. One temperature governs two statistics, and the trace is what defines both.
+**Claim.** The thermal state is the Gibbs trace over the promoted Fock space, $Z=\mathrm{Tr}\,e^{-H/k_BT}$, and with the photon's two polarisations and the pair's two spin states counted it gives $\varepsilon_\gamma=(8\pi^{5}/15)(k_BT)^{4}/(c^{3})$, $p_\gamma=\varepsilon_\gamma/3$, and $n_{e^{-}}=n_{e^{+}}\Longrightarrow\mu=0$. One temperature governs two statistics, and the trace is what defines both.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Load-Bearing Ideas
@@ -43,11 +43,11 @@ The factor $\frac13$ is therefore not an assumed equation of state for radiation
 
 ### 3. The photon gas
 
-Two polarisations, $\omega=ck$, and one state per $h^3$ give
+Two polarisations, $\omega=ck$, and one state per unit cell give
 
 $$
-\varepsilon_\gamma=2\int\frac{\mathrm d^{3}p}{h^{3}}\frac{cp}{e^{cp/k_BT}-1}
-=\frac{8\pi^{5}}{15}\frac{(k_BT)^{4}}{h^{3}c^{3}}
+\varepsilon_\gamma=2\int\mathrm d^{3}p\frac{cp}{e^{cp/k_BT}-1}
+=\frac{8\pi^{5}}{15}\frac{(k_BT)^{4}}{c^{3}}
 =aT^{4},
 \qquad
 a=1.632\times10^{2} .
@@ -56,7 +56,7 @@ $$
 The coefficient is $\pi^2/15$ written with $h$: the $8\pi^5/15$ is $\pi^2/15$ times $(2\pi)^3$, the conversion from angular measure to cycles, using $\int_0^\infty x^3\mathrm dx/(e^x-1)=\pi^4/15$. The pressure is $\varepsilon_\gamma/3$, the massless gas's equation of state and the same tracelessness as the Maxwell stress. With $\int x^2\mathrm dx/(e^x-1)=2\zeta(3)$, the number is
 
 $$
-n_\gamma=\frac{16\pi\zeta(3)}{h^{3}c^{3}}(k_BT)^{3}=1.349\times10^{-96}\left(\frac{T}{2.816\times10^{-33}}\right)^{3} ,
+n_\gamma=\frac{16\pi\zeta(3)}{c^{3}}(k_BT)^{3}=1.349\times10^{-96}\left(\frac{T}{2.816\times10^{-33}}\right)^{3} ,
 $$
 
 not conserved — the photon is its own antiparticle and $\mu_\gamma=0$ — so it is a function of $T$. The entropy is $s_\gamma=4\varepsilon_\gamma/(3T)=4aT^3/3$, and $\varepsilon_\gamma/s_\gamma=3T/4$, which at $7.673\times10^{-33}$ is $5.744\times10^{-33}$ or $5.751\times10^{-33}$ per unit entropy.
@@ -71,7 +71,7 @@ not conserved — the photon is its own antiparticle and $\mu_\gamma=0$ — so i
 
 ### 4. The pair plasma
 
-Electrons and positrons each have two spin states, with $\mu_{e^-}=-\mu_{e^+}=\mu$. Neutrality, $n_{e^-}-n_{e^+}=0$, reads $n(\mu)=n(-\mu)$; since $n(\mu)$ is strictly increasing — its integrand's derivative in $\mu$ is positive — this forces $\mu=0$. With a background of ions the condition is $n_{e^-}-n_{e^+}=n_{\mathrm{ion}}$ and fixes a non-zero $\mu$. In the massless limit at $\mu=0$ each species has $n=12\pi\zeta(3)(k_BT)^3/(h^3c^3)$, which is $\frac34$ of the photon's number, and $\varepsilon=\frac78\frac{\pi^2}{15}(k_BT)^4/(h^3c^3)$ per species, because the Fermi integrals carry $1-2^{-2}=\frac34$ and $1-2^{-3}=\frac78$. The pair total is $\frac74\varepsilon_\gamma=1.75\,aT^4$, with $p=\varepsilon/3$. Below the threshold the pairs annihilate: $2m_ec^2=3.340\times10^{-23}$ is $3.351\times10^{-23}$ if all the energy is thermal, but suppression begins at $k_BT=m_ec^2=1.670\times10^{-23}$ because the tail supplies the second half. The mass correction is
+Electrons and positrons each have two spin states, with $\mu_{e^-}=-\mu_{e^+}=\mu$. Neutrality, $n_{e^-}-n_{e^+}=0$, reads $n(\mu)=n(-\mu)$; since $n(\mu)$ is strictly increasing — its integrand's derivative in $\mu$ is positive — this forces $\mu=0$. With a background of ions the condition is $n_{e^-}-n_{e^+}=n_{\mathrm{ion}}$ and fixes a non-zero $\mu$. In the massless limit at $\mu=0$ each species has $n=12\pi\zeta(3)(k_BT)^{3}/c^{3}$, which is $\frac34$ of the photon's number, and $\varepsilon=\frac78\frac{\pi^2}{15}(k_BT)^4/(c^3)$ per species, because the Fermi integrals carry $1-2^{-2}=\frac34$ and $1-2^{-3}=\frac78$. The pair total is $\frac74\varepsilon_\gamma=1.75\,aT^4$, with $p=\varepsilon/3$. Below the threshold the pairs annihilate: $2m_ec^2=3.340\times10^{-23}$ is $3.351\times10^{-23}$ if all the energy is thermal, but suppression begins at $k_BT=m_ec^2=1.670\times10^{-23}$ because the tail supplies the second half. The mass correction is
 
 $$
 n=n_0\left[1-\frac{\ln 2}{3\zeta(3)}\left(\frac{m_ec^{2}}{k_BT}\right)^{2}\right],
