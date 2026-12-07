@@ -3,13 +3,15 @@
 ----> <a href="../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The local complex structure attaches one number to the algebra's imaginary-time direction — the local speed of light $c=1/\sqrt{\epsilon\mu}$ ($\epsilon,\mu$ the medium's permittivity and permeability) — and thermodynamics attaches a second to the *same* direction, the inverse temperature $\beta=\frac{h}{2\pi k_BT}$; so $k_B$ is a scale of the same kind as $c$ at the level of a scale attached to the algebraic imaginary-time direction — real, positive, local — and not of the same kind at the level of the algebra, because $c$ is required by the algebra and $k_B$ is required by no algebraic structure: it is a scale of a state.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** The local complex structure attaches one number to the algebra's imaginary-time direction — the local speed of light $c=1/\sqrt{\epsilon\mu}$ ($\epsilon,\mu$ the medium's permittivity and permeability) — and thermodynamics attaches a second to the *same* direction, the inverse temperature $\beta=\frac{1}{2\pi k_BT}$; so $k_B$ is a scale of the same kind as $c$ at the level of a scale attached to the algebraic imaginary-time direction — real, positive, local — and not of the same kind at the level of the algebra, because $c$ is required by the algebra and $k_B$ is required by no algebraic structure: it is a scale of a state.
 
 ## The Load-Bearing Ideas
 
 ### 1. The local complex structure, recalled: a fixed direction plus one scale
 
-The framework is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with central $i$; the material sector is $\mathbb{B}_{\Phi}$ with $\tilde R_{\Phi}=i c t' e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ and norm $\langle\tilde R_{\Phi}\rangle_{\natural}=\sum_{\imath}Q_{\imath}^{2}$; the local metric is $g=\mathrm{diag}(-c^{2},1,1,1)$; $\frac{h}{2\pi}$ is the action of one radian of phase.
+The framework is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with central $i$; the material sector is $\mathbb{B}_{\Phi}$ with $\tilde R_{\Phi}=i c t' e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ and norm $\langle\tilde R_{\Phi}\rangle_{\natural}=\sum_{\imath}Q_{\imath}^{2}$; the local metric is $g=\mathrm{diag}(-c^{2},1,1,1)$; $\frac{1}{2\pi}$ is the action of one radian of phase.
 
 The phase: the imaginary unit is the algebra's own $i$, central, $i^{2}=-1$, the same at every point, supplying the minus sign of the Minkowski interval through the $i^{2}$ of $(i c\,dt')^{2}$; nothing physical follows from the phase alone. The scale: the one free number is $c$, which makes "the temporal direction is imaginary" dimensionally meaningful, because $i c t'$ is a length and $t'$ a time; it is local, $c=c(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z)$ in an inhomogeneous medium, and the structure is global only where $c$ is constant.
 
@@ -22,19 +24,19 @@ The direction is the algebraic one: the KMS strip lies in the complex time plane
 The period is $\beta$ in the coordinate $t'$, and the length is $c\beta$ in the material sector's units:
 
 $$
-c\beta=\frac{h\,c}{2\pi k_BT},
+c\beta=\frac{c}{2\pi k_BT},
 $$
 
-exact, checked numerically for $T=2.725$, $300$ and $1000\,\mathrm{K}$ — the ratio $(\frac{h\,c}{2\pi k_BT})/(\beta c)$ is $1$ to twelve decimal places. So the two scales multiply and are independent: $c$ from $\epsilon\mu$, $\beta$ from $T$.
+exact, checked numerically for $T=7.673\times10^{-33}$, $8.447\times10^{-31}$ and $2.816\times10^{-30}$ — the ratio $(\frac{c}{2\pi k_BT})/(\beta c)$ is $1$ to twelve decimal places. So the two scales multiply and are independent: $c$ from $\epsilon\mu$, $\beta$ from $T$.
 
-The same shape: the thermal structure is *also* a fixed algebraic direction — the imaginary-time axis — with one real positive scale attached locally, $\beta\bigl(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z\bigr)=\frac{h}{2\pi k_BT(\cdot)}$, a temperature field being a field of local scales; pointwise, global only in equilibrium, and requiring a scale, since without $k_B$ "the imaginary time is periodic" has no period.
+The same shape: the thermal structure is *also* a fixed algebraic direction — the imaginary-time axis — with one real positive scale attached locally, $\beta\bigl(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z\bigr)=\frac{1}{2\pi k_BT(\cdot)}$, a temperature field being a field of local scales; pointwise, global only in equilibrium, and requiring a scale, since without $k_B$ "the imaginary time is periodic" has no period.
 
 ### 3. The parallel and the disanalogy
 
 | | Local complex structure | Local thermal structure |
 |---|---|---|
 | Fixed algebraic direction | the imaginary-time axis, phase $i$ | the imaginary-time axis, phase $i$ |
-| Scale attached to it | $c=1/\sqrt{\epsilon\mu}$ | $\beta=\frac{h}{2\pi k_BT}$ |
+| Scale attached to it | $c=1/\sqrt{\epsilon\mu}$ | $\beta=\frac{1}{2\pi k_BT}$ |
 | Character of the scale | real, positive, local | real, positive, local |
 | Global in the limit | $c$ constant | $T$ constant (equilibrium) |
 | What the algebra requires | $c$ is required: without it the quadratic form has no length | none: the imaginary direction exists without $k_B$ |
@@ -51,19 +53,19 @@ $$
 Tc=\text{const},\qquad\text{so}\qquad T\propto\frac{1}{c}\propto n ,
 $$
 
-with $n$ the refractive index. The local temperature is inversely proportional to the local speed of light: where the medium is optically denser, the local temperature is higher. Checked directly: with $T_0=300\,\mathrm{K}$ at $c_1=1$, a point at $c_2=1.5$ carries $T=200\,\mathrm{K}$, and $Tc=300$ at both points. The pointwise character is the same as $c$'s, the two variations tied by the metric.
+with $n$ the refractive index. The local temperature is inversely proportional to the local speed of light: where the medium is optically denser, the local temperature is higher. Checked directly: with $T_0=8.447\times10^{-31}$ at $c_1=1$, a point at $c_2=1.5$ carries $T=5.632\times10^{-31}$, and $Tc=8.447\times10^{-31}$ at both points. The pointwise character is the same as $c$'s, the two variations tied by the metric.
 
-Two local temperatures of established physics are local in exactly this sense: the Unruh temperature $T=\frac{ha}{4\pi^{2}ck_B}$ ($a$ the local acceleration), fixed by the local acceleration and local light speed; and the Hawking temperature $T_H=\frac{hc^{3}}{16\pi^{2}GMk_B}$ ($G$ Newton's constant, $M$ the mass), fixed by the horizon's local surface gravity. Both read the same scale $\frac{h}{2\pi k_BT}$ against the same algebraic imaginary-time direction.
+Two local temperatures of established physics are local in exactly this sense: the Unruh temperature $T=\frac{a}{4\pi^{2}ck_B}$ ($a$ the local acceleration), fixed by the local acceleration and local light speed; and the Hawking temperature $T_H=\frac{c^{3}}{16\pi^{2}GMk_B}$ ($G$ Newton's constant, $M$ the mass), fixed by the horizon's local surface gravity. Both read the same scale $\frac{1}{2\pi k_BT}$ against the same algebraic imaginary-time direction.
 
 The thermal circle and the Matsubara direction: the compactness of imaginary time with period $\beta$ makes the Fourier modes discrete — bosonic $2\pi n/\beta$, fermionic $(2n+1)\pi/\beta$ — so the thermal scale is what the imaginary-time direction's spectral structure is measured in, the thermal analogue of $c$ measuring the spatial spectral structure.
 
 ### 5. The thermal structure and the rotation are two readings of one direction
 
-The standard route continues the real time, $\tau=i c t'$ with $t'=-i\tau/c$: $i c t'$ becomes real $c\tau$, and thermal field theory is the theory on the compactified rotated direction with period $\beta$; the central rotation $t'\mapsto\exp(i\theta_{\mathrm{cen}})t'$ is the same generator read on the time coordinate ($\theta_{\mathrm{cen}}$ the central phase, the argument of a unit complex number, hence real). The alternative route needs no rotation: the construction stays in the material sector, where the direction is already imaginary and positivity is the Hermitian form's — the wave biquaternion stays as $\tilde P_{\Phi,E}=i\omega_n e_t+\vec p\in\mathbb{B}_{\Phi}$ with $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})=\sum_{\imath}Q_{1\imath}\overline{Q_{2\imath}}$, so $\langle\tilde P_{\Phi,E},\tilde P_{\Phi,E}\rangle_{*}=\omega_n^{2}+\vec p^{2}=k_{\mathrm{eu}}^{2}\ge0$ where the biquaternion norm is indefinite, the routes agreeing by $\langle i\omega_n e_t+\vec p,\,i\omega_n e_t+\vec p\rangle_{*}=\langle -\omega_n e_t+\vec p\rangle_{\natural}$. What the temperature fixes is then not a rotation but a period. The reading: the thermal structure is the *compactification* of the same algebraic direction the local complex structure leaves open, and its scale is $\frac{h}{2\pi k_BT}$ — in the medium $\epsilon\mu$'s sign decides Lorentzian versus Euclidean, in the state the temperature decides the period, the two independent and meeting in one algebra.
+The standard route continues the real time, $\tau=i c t'$ with $t'=-i\tau/c$: $i c t'$ becomes real $c\tau$, and thermal field theory is the theory on the compactified rotated direction with period $\beta$; the central rotation $t'\mapsto\exp(i\theta_{\mathrm{cen}})t'$ is the same generator read on the time coordinate ($\theta_{\mathrm{cen}}$ the central phase, the argument of a unit complex number, hence real). The alternative route needs no rotation: the construction stays in the material sector, where the direction is already imaginary and positivity is the Hermitian form's — the wave biquaternion stays as $\tilde P_{\Phi,E}=i\omega_n e_t+\vec p\in\mathbb{B}_{\Phi}$ with $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})=\sum_{\imath}Q_{1\imath}\overline{Q_{2\imath}}$, so $\langle\tilde P_{\Phi,E},\tilde P_{\Phi,E}\rangle_{*}=\omega_n^{2}+\vec p^{2}=k_{\mathrm{eu}}^{2}\ge0$ where the biquaternion norm is indefinite, the routes agreeing by $\langle i\omega_n e_t+\vec p,\,i\omega_n e_t+\vec p\rangle_{*}=\langle -\omega_n e_t+\vec p\rangle_{\natural}$. What the temperature fixes is then not a rotation but a period. The reading: the thermal structure is the *compactification* of the same algebraic direction the local complex structure leaves open, and its scale is $\frac{1}{2\pi k_BT}$ — in the medium $\epsilon\mu$'s sign decides Lorentzian versus Euclidean, in the state the temperature decides the period, the two independent and meeting in one algebra.
 
 ## What Is Established and What Is Interpretation
 
-Established (physics): the KMS condition and its strip of width $\beta$; compactness of imaginary time and the Matsubara frequencies; Tolman's law $T\sqrt{-g_{tt}}=\text{const}$; the Unruh and Hawking temperatures; the numerical identities $c\beta=\frac{hc}{2\pi k_BT}$ and $Tc=\text{const}$ on the framework's metric.
+Established (physics): the KMS condition and its strip of width $\beta$; compactness of imaginary time and the Matsubara frequencies; Tolman's law $T\sqrt{-g_{tt}}=\text{const}$; the Unruh and Hawking temperatures; the numerical identities $c\beta=\frac{c}{2\pi k_BT}$ and $Tc=\text{const}$ on the framework's metric.
 
 Established (algebra): the local complex structure with its $i$ and $c$; the material sector with $i c t'$; that the thermal direction is the same algebraic direction; the identity making the material-sector and rotated thermal routes agree; the corpus's result that $c$ is required by the algebra and $k_B$ is not.
 
@@ -81,10 +83,10 @@ Open: whether the scale's state-dependence can be given an algebraic home (wheth
 
 ## Five-Sentence Summary
 
-1. The local complex structure is a fixed algebraic direction with one real positive local scale $c$, and the thermal structure has the same shape with the scale $\beta=\frac{h}{2\pi k_BT}$.
-2. The identity $c\beta=\frac{hc}{2\pi k_BT}$ is exact, checked at $T=2.725$, $300$ and $1000\,\mathrm{K}$ to twelve decimal places, and the two scales are independent.
+1. The local complex structure is a fixed algebraic direction with one real positive local scale $c$, and the thermal structure has the same shape with the scale $\beta=\frac{1}{2\pi k_BT}$.
+2. The identity $c\beta=\frac{c}{2\pi k_BT}$ is exact, checked at $T=7.673\times10^{-33}$, $8.447\times10^{-31}$ and $2.816\times10^{-30}$ to twelve decimal places, and the two scales are independent.
 3. The disanalogy is that $c$ is required for the algebra to state its quadratic form while the imaginary direction exists without $k_B$, which enters only on a state.
-4. The distinction has a checkable consequence in Tolman's law, $Tc=\text{const}$ so $T\propto1/c$, with $300\,\mathrm{K}$ at $c=1$ giving $200\,\mathrm{K}$ at $c=1.5$.
+4. The distinction has a checkable consequence in Tolman's law, $Tc=\text{const}$ so $T\propto1/c$, with $8.447\times10^{-31}$ at $c=1$ giving $5.632\times10^{-31}$ at $c=1.5$.
 5. So $k_B$ is a scale of the same kind as $c$ as attached to the imaginary-time direction and not as required by the algebra — a local thermal structure on the field of states.
 
 ## One-Sentence Version
