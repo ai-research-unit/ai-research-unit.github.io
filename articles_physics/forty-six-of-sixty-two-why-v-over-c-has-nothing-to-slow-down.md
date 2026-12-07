@@ -1,11 +1,11 @@
-# __Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down__
+# __Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down__
 
 ----> <a href="../articles_physics_simplified/forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**The question.** The non-relativistic limit $v/c\to0$ is one of the Standard Model's seven limits and one of the
+**The question.** The non-relativistic limit $v\to0$ is one of the Standard Model's seven limits and one of the
 phase's most conspicuous absences. The usual reason given for an absence of this kind is that there is no bath: no
 temperature, no distribution, no mean speed to send to zero. That reason is wrong here. The phase has a bath and a
 temperature. What it does not have is a carrier that could be slowed.
@@ -72,7 +72,7 @@ mean-field trace identity. It is exact and costs nothing.
 
 **On a population.** $v$ is the mean speed of an occupation. A population's mean speed is $\sqrt{T/m}$ for a
 non-relativistic gas, $1$ for a massless one, and something in between for a relativistic massive one.
-$v/c\to0$ is this reading, and it needs two things: a bath with a temperature, and a carrier with a mass.
+$v\to0$ is this reading, and it needs two things: a bath with a temperature, and a carrier with a mass.
 
 The phase has the first and not the second. That is the whole article in one line, and the rest is the arithmetic
 that makes it unavoidable.
@@ -93,10 +93,10 @@ The mean speed of a population is fixed by its spectrum, not by its temperature.
 
 **The massless case.** For a massless particle the dispersion is $\omega=p$ at every $T$. The mean speed is $1$,
 independent of temperature, and there is no rest frame: no Lorentz transformation takes a lightlike momentum to zero.
-So a massless population has $v/c=1$ exactly, and an expansion in $v/c$ has no small parameter.
+So a massless population has $v=1$ exactly, and an expansion in $v$ has no small parameter.
 
 **The massive case.** For a massive particle the dispersion is $\omega=\sqrt{p^{2}+m^{2}}$. At $T\ll m$
-the mean speed is $\sqrt{T/m}$ and $v/c\to0$ is available. At $T\gg m$ the particle is ultra-relativistic and the
+the mean speed is $\sqrt{T/m}$ and $v\to0$ is available. At $T\gg m$ the particle is ultra-relativistic and the
 mass is negligible, so the limit is not available either.
 
 **Which case the phase is in.** The 46 are in the first case at every $T$. The 16 are in the second case only if
@@ -185,7 +185,7 @@ on them, because it is fixed by the count of massless components.
 
 **What the equation of state adds.** It shows that the refusal is not an artefact of the mean-speed definition. The
 pressure, the energy density and the duration all agree: the phase's content is relativistic, and $w\to0$ is not
-available for the same reason $v/c\to0$ is not.
+available for the same reason $v\to0$ is not.
 
 ## The Bath Is Not Missing
 
@@ -219,7 +219,7 @@ The mean speed is a function of $T/m$ alone, and the phase's content fixes which
 **The massive case.** For a non-relativistic gas the Maxwell mean speed is
 
 $$
-\frac{\langle v\rangle}{c}=\sqrt{\frac{8T}{\pi\,m}},
+\langle v\rangle=\sqrt{\frac{8T}{\pi\,m}},
 $$
 
 which tends to zero as $T/m\to0$ and reaches one at $T/m\sim1$, where the formula itself has failed.
@@ -229,7 +229,7 @@ expand in. The formula above is not defined at $m=0$ — it diverges — and tha
 that the non-relativistic expansion has no domain there. The correct statement is the other one: a massless particle's
 speed is $1$ in every frame, so no choice of $T$ moves it.
 
-| population | $T/m$ | $\langle v\rangle/c$ | can it be slow? |
+| population | $T/m$ | $\langle v\rangle$ | can it be slow? |
 |---|---|---|---|
 | massive, deep non-relativistic | $10^{-4}$ | $0.016$ | yes |
 | massive, non-relativistic | $10^{-2}$ | $0.16$ | marginally |
@@ -251,7 +251,7 @@ round: it is $T/m$ that must be small, and for the phase's carriers it is not.
 The refusal has a conditional form, and the conditional is worth stating because it locates the inequality exactly.
 
 **The carrier exists.** The sixteen scalars are massive, have a rest frame, and would be slow at $T\ll\mu_\Xi$. If the
-phase existed at such a temperature, $v/c\to0$ would be available: the scalars would be a pressureless population and
+phase existed at such a temperature, $v\to0$ would be available: the scalars would be a pressureless population and
 the limit would be a limit of the phase's own content.
 
 **The temperature does not.** The phase is defined above $M_{\mathrm{VR}}$, and the scalars are light there only if
@@ -324,7 +324,7 @@ $T\gtrsim M_{\mathrm{VR}}\gtrsim\mu_\Xi$. Both are printed, and either would hav
 
 ## What This Article Adds
 
-The corpus refuses $v/c\to0$ and gives the temperature as the reason. This article gives the count as the reason and
+The corpus refuses $v\to0$ and gives the temperature as the reason. This article gives the count as the reason and
 the temperature as the confirmation: 46 of 62 components are massless at every temperature, so the composition
 decides before the bath does, and the sixteen that have a mass are relativistic at the phase's own scale. The limit is
 missing because no carrier has a rest frame, not because no bath has a temperature. That is a sharper statement than

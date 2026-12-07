@@ -45,19 +45,20 @@ $1/c^{2}$ itself. Counted: **32** `$1/c^{2}$`, **6** `$1/c^{4}$`, **3** `$1/c$`,
 11 + 3 + 1 + 1 in the mirror.
 
 Under $c=1$ every one of those labels reads $1$ and the classification collapses, so the migration is reading (a) of
-the hold — count orders in the ratio the page already prints, $(v/c)^{2}=(Z\alpha)^{2}$:
+the hold — count orders in the ratio the page already prints, $v^{2}=(Z\alpha)^{2}$:
 
 | printed | replaced by | sites (article / mirror) |
 |---|---|---|
-| `$c^{-2}$` in the title | `$(v/c)^{2}$` | 1 / 1 |
-| `$1/c^{2}$` | `$(v/c)^{2}$` | 32 / 11 |
-| `$1/c^{4}$` | `$(v/c)^{4}$` | 6 / 3 |
-| `$1/c$` ("the $1/c$ series", "expanded in $1/c$") | `$v/c$` | 3 / 1 |
+| `$c^{-2}$` in the title | `$v^{2}$` | 1 / 1 |
+| `$1/c^{2}$` | `$v^{2}$` | 32 / 11 |
+| `$1/c^{4}$` | `$v^{4}$` | 6 / 3 |
+| `$1/c$` ("the $1/c$ series", "expanded in $1/c$") | `$v$` | 3 / 1 |
 | `$m_ec^{2}$` (4 / 2) | `$m_e$` | 4 / 2 |
 
-No new symbol: $(v/c)^{2}$ and $(Z\alpha)^{2}$ are both already printed, and the page distinguishes them correctly — the
-general two-charge expansion is in $v/c$, the bound-state value is $(Z\alpha)^{2}$. The term ordering survives as an
-ordering by a ratio of two speeds, which is what §*E* asks for. The title now reads "The Exact $(v/c)^{2}$
+No new symbol: $v^{2}$ is the order parameter the page's own expansion uses, and $(Z\alpha)^{2}$ is the bound-state
+value of it. The page distinguishes them correctly — the general two-charge expansion is in $v$, the bound-state value
+is $v^{2}=(Z\alpha)^{2}$ — and the check list's line 5 now reads $v^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$, which is the
+bound-state relation $v=Z\alpha$ in the form the page needs. The title reads "The Darwin Lagrangian: The Exact $v^{2}$
 Current–Current Term and Its $(Z\alpha)^2$ Error".
 
 **The four eV conversions committed earlier this session are unchanged** ($7.2\times10^{-4}\to2.3527\times10^{-32}$,

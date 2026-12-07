@@ -1,4 +1,4 @@
-# __Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down__
+# __Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down__
 
 ----> <a href="../articles_physics/forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -35,7 +35,7 @@ Two polarisations per massless connection, two helicities per Weyl field, one pe
 
 ### 2. $v$ has two readings
 
-On a configuration, $v$ is the speed of a solution; the phase's backgrounds are static, so $v=0$ is available and already used. On a population, $v$ is a mean speed, and $v/c\to0$ needs a bath *and* a carrier with a mass. The phase has the bath and not the carrier.
+On a configuration, $v$ is the speed of a solution; the phase's backgrounds are static, so $v=0$ is available and already used. On a population, $v$ is a mean speed, and $v\to0$ needs a bath *and* a carrier with a mass. The phase has the bath and not the carrier.
 
 ### 3. A massless population is at $1$ at every $T$
 
@@ -69,9 +69,9 @@ The phase has a temperature, $g_{*}=60$, $\rho=\pi^{2}g_{*}T^{4}/30$ and $n\appr
 
 ### 9. The mean speed is a function of $T/m$
 
-For a non-relativistic gas $\langle v\rangle/c=\sqrt{8T/\pi\,m}$: $0.016$ at $T/m=10^{-4}$, $0.16$ at $10^{-2}$, and the formula fails at $T/m\sim1$. A massless population has $\langle v\rangle=1$ at every $T$, with no ratio to expand in. The phase's carriers sit at the bottom of the function because their masses are zero.
+For a non-relativistic gas $\langle v\rangle=\sqrt{8T/\pi\,m}$: $0.016$ at $T/m=10^{-4}$, $0.16$ at $10^{-2}$, and the formula fails at $T/m\sim1$. A massless population has $\langle v\rangle=1$ at every $T$, with no ratio to expand in. The phase's carriers sit at the bottom of the function because their masses are zero.
 
-| population | $T/m$ | $\langle v\rangle/c$ |
+| population | $T/m$ | $\langle v\rangle$ |
 |---|---|---|
 | massive | $10^{-4}$ | $0.016$ |
 | massive | $10^{-2}$ | $0.16$ |
@@ -96,7 +96,7 @@ $g_4$ cannot mass the connections (gauge invariance); the three Yukawas cannot m
 ## Five-Sentence Summary
 
 1. Forty-six of 62 real components of the phase are massless, and a massless population moves at $1$ at every temperature.
-2. So $v/c\to0$ has nothing to slow down: the composition decides before the temperature does.
+2. So $v\to0$ has nothing to slow down: the composition decides before the temperature does.
 3. The sixteen scalars do have a mass, but they are relativistic at the phase's own scale, so they do not help.
 4. The equation of state and the duration agree: $w$ reaches $1/3$, $g_{*}=60$, and the phase lasts $3.70\times10^{25}$.
 5. Buying the limit would require adding a massive carrier, which means adding a row and a constant.

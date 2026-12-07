@@ -21,7 +21,7 @@ The limit is taken on $\tilde V_\Phi$ and not on $\tilde P_\Phi=m\tilde V_\Phi$ 
 
 ### 2. The excess, and the one rule
 
-The two parts of the element are $\gamma$ and $\gamma v$, and their ratio is $\beta=\lvert\vec v\rvert/c$ exactly; the limit is the statement that this ratio is small. Define the excess once, without approximating,
+The two parts of the element are $\gamma$ and $\gamma v$, and their ratio is $\beta=\lvert\vec v\rvert$ exactly; the limit is the statement that this ratio is small. Define the excess once, without approximating,
 
 $$
 \bigl\lvert i\gamma\,e_t\bigr\rvert=\gamma=1+\varepsilon,\qquad \varepsilon:=\gamma-1,
@@ -78,7 +78,7 @@ the norm scales as a square and the error as the first power, so the limit trans
 | $\tilde J_\Phi$ | $\rho_0$ | $ic\rho\,e_t+\vec j$ | $i\rho_0\bigl(1+\frac{\beta^{2}}{2}\bigr)e_t+\rho_0\vec v$ | $\frac{3}{8}i\rho_0\beta^{4}e_t+\frac{\beta^{2}}{2}\rho_0\vec v$ |
 | $\tilde A_\Phi$ | $a'_{t,0}$ | $ia'_te_t+\vec A$ | $ia'_{t,0}\bigl(1+\frac{\beta^{2}}{2}\bigr)e_t+a'_{t,0}\vec v$ | $\frac{3}{8}ia'_{t,0}\beta^{4}e_t+\frac{\beta^{2}}{2}a'_{t,0}\vec v$ |
 
-Here $\vec\beta=\vec v/c$, $E=\gamma m$, $\vec p=\gamma m\vec v$, $\rho$ is the charge density of $\tilde J_\Phi$, and $\tilde A_\Phi=ia'_te_t+\vec A$ with $a'_{t,0}$ its value at rest, $a'_{t,0}$ real. The first row is the base case, the second its scale, and the last three the same statement in wave numbers, in a charge density and in a potential; in every row the truncation drops the same two pieces — $\frac38$ of the temporal slot at order $\beta^{4}$ and $\frac12\beta^{2}$ of the vector slot.
+Here $\vec\beta=\vec v$, $E=\gamma m$, $\vec p=\gamma m\vec v$, $\rho$ is the charge density of $\tilde J_\Phi$, and $\tilde A_\Phi=ia'_te_t+\vec A$ with $a'_{t,0}$ its value at rest, $a'_{t,0}$ real. The first row is the base case, the second its scale, and the last three the same statement in wave numbers, in a charge density and in a potential; in every row the truncation drops the same two pieces — $\frac38$ of the temporal slot at order $\beta^{4}$ and $\frac12\beta^{2}$ of the vector slot.
 
 ### 4. What the momentum row reads off
 
@@ -125,7 +125,7 @@ The identities — the difference of squares, the two ratios $\frac{\gamma+1}{2\
 ## Five-Sentence Summary
 
 1. The kinematic content is one element and one constraint, $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)\in\mathbb{B}_\Phi$ with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, frame-independent and conserved because the norm is multiplicative and a boost is a rotor conjugation.
-2. The parameter is the exact ratio $\beta=v/c$, and the excess $\varepsilon=\gamma-1$ obeys $(1+\varepsilon)^{2}\beta^{2}=\varepsilon(2+\varepsilon)$, with series $\frac{\beta^{2}}{2}+\frac{3\beta^{4}}{8}+\frac{5\beta^{6}}{16}+\cdots$.
+2. The parameter is the exact ratio $\beta=v$, and the excess $\varepsilon=\gamma-1$ obeys $(1+\varepsilon)^{2}\beta^{2}=\varepsilon(2+\varepsilon)$, with series $\frac{\beta^{2}}{2}+\frac{3\beta^{4}}{8}+\frac{5\beta^{6}}{16}+\cdots$.
 3. The limit is one rule — keep the excess to order $\beta^{2}$ in the temporal slot and drop it in the vector slot — giving $\tilde V_{\Phi,1}=ic(1+\frac{\beta^{2}}{2})e_t+\vec v$, exact to order $\beta^{2}$ with leading error of order $\beta^{4}$, and $\frac{\gamma+1}{2\gamma^{2}}=1-\frac34\beta^{2}+\cdots$ against $\frac1\gamma=1-\frac12\beta^{2}+\cdots$.
 4. The scale attaches once, so every element of the family truncates by one multiplication, giving $E=mc^{2}+\frac12mv^{2}$, $\vec p=m\vec v$, $\mathcal{E}=p^{2}/2m$, and the same statements in charge density and in the potential of one charge.
 5. A wave equation takes one more step, applying a derivative to the field, and that step is not part of the limit.

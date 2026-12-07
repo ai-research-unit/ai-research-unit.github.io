@@ -54,17 +54,19 @@ exception. The pass is queued, not blocked.
 
 ## The $c$-pass, applied 2026-12-06
 
-**The anchor goes, the ratio stays — and that corrects the list this report wrote earlier.** The earlier section said
-"$c$ is the vacuum anchor throughout this page" and listed $\beta=v/c\to\beta=v$. The second half is wrong: $v/c$ is
-a ratio before the convention names it, so it survives (the authority article, *A velocity is the one row the physics had
-already written as a ratio*; 343 sites in the corpus, 184 of them on sweep-clean pages). $\beta=\lvert\vec v\rvert/c$
-stays everywhere, including the notation table and both summaries.
+**The anchor goes and so does the ratio — the earlier list was right and this section first withdrew it wrongly.** The
+withdrawal argued from "$v/c$ is a ratio before the convention names it", but the Planck velocity is $l_P/t_P=c$: $v$
+already stands for $v/c$, so printing the quotient prints $(v/c)/1$, the $m/m_P$ case. It also argued from 184 $v/c$
+sites on sweep-clean pages — worthless, because `AUX = {"c"}` makes the sweep blind to $c$; those pages are §*F*, clean
+and not migrated. $\beta=\lvert\vec v\rvert/c\to\beta=\lvert\vec v\rvert$ at all four sites, the notation table
+included, and $\vec\beta=\vec v/c\to\vec\beta=\vec v$.
 
 What collapses is `c` multiplying a slot, or standing for a speed:
 
 | site | before | after | article / mirror |
 |---|---|---|---|
 | element | $\gamma(ic\,e_t+\vec v)$ | $\gamma(i\,e_t+\vec v)$ | 6 / 5 |
+| ratio of the two parts | $\beta=\lvert\vec v\rvert/c$, $\vec\beta=\vec v/c$ | $\beta=\lvert\vec v\rvert$, $\vec\beta=\vec v$ | 4 / 2 |
 | the two parts | "$\gamma c$ and $\gamma v$" | "$\gamma$ and $\gamma v$" | 1 / 1 |
 | norm | $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ | $=-1$ | 4 / 3 |
 | difference of squares | $\gamma^{2}(-c^{2}+\vec v^{2})=-c^{2}$ | $\gamma^{2}(-1+\vec v^{2})=-1$ | 1 / 1 |

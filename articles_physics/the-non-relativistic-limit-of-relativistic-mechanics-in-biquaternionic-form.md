@@ -9,7 +9,7 @@ Relativistic mechanics in biquaternion form rests on one element and one constra
 
 The goal. The article gives one approximation per element, for $\tilde V_{\Phi}$, $\tilde P_{\Phi}$, $\tilde J_{\Phi}$ and $\tilde A_{\Phi}$, correct to order $\beta^{2}$ in the speed, with the coefficient of the next term stated. It attempts nothing else. There is no wave equation here, no spin, and no transformation law between frames.
 
-One parameter and one rule. The two parts of the element are $\gamma$ and $\gamma v$, and their ratio is $\beta=\lvert\vec v\rvert/c$ exactly. The limit is the statement that this ratio is small. One rule covers the five elements: keep the excess of $\gamma$ to order $\beta^{2}$ in the temporal slot, drop it in the vector slot. The error of the rule is a closed form, and it differs between the two slots.
+One parameter and one rule. The two parts of the element are $\gamma$ and $\gamma v$, and their ratio is $\beta=\lvert\vec v\rvert$ exactly. The limit is the statement that this ratio is small. One rule covers the five elements: keep the excess of $\gamma$ to order $\beta^{2}$ in the temporal slot, drop it in the vector slot. The error of the rule is a closed form, and it differs between the two slots.
 
 Why the velocity and not the momentum. The four-momentum is $\tilde P_{\Phi}=m\tilde V_{\Phi}$, and the mass is a free real scale: the norm is homogeneous and the light cone is scale-invariant. A limit taken on $\tilde P_{\Phi}$ carries the mass in every coefficient, and the mass then enters by a route the constraint never authorised. Taken on $\tilde V_{\Phi}$ the limit is a statement about a dimensionless element, and the mass enters once, at the end, where the scale is attached.
 
@@ -17,7 +17,7 @@ What is not new. The algebra is that of *Relativistic Mechanics in Biquaternioni
 
 Two limits, not one. The kinematic limit is the subject here: the vector part of the element is small compared with the temporal part. The central-scalar restriction, separated in *The Central-Scalar Limit of Classical Mechanics in Biquaternionic Form*, says which directions of the algebra are occupied and holds at any speed. A slowly moving spinning top satisfies the kinematic limit and violates the central-scalar restriction.
 
-The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, the quaternion basis is $e_{t}=1, \vec e_{x}, \vec e_{y}, \vec e_{z}$ with $\vec e_{\imath}^{2}=-e_{t}$ and $\vec e_{\imath}\vec e_{\jmath}=\varepsilon_{\imath\jmath k}\vec e_{\imath}$, and $i$ is the scalar imaginary, central in $\mathbb{B}$. The material sector is $\mathbb{B}_{\Phi}=\mathrm{span}_{\mathbb{R}}\{ie_{t},\vec e_{x},\vec e_{y},\vec e_{z}\}$, the anti-Hermitian one, and the informational sector is $\mathbb{B}_{\Psi}=\mathrm{span}_{\mathbb{R}}\{e_{t},i\vec e_{x},i\vec e_{y},i\vec e_{z}\}$, the Hermitian one. The four-position is $\tilde R_{\Phi}=i\,r'_{t}\,e_{t}+\vec r$, both it and $\tilde V_{\Phi}$ in $\mathbb{B}_{\Phi}$. The rapidity is $\theta_{\mathrm{rpd}}$. Throughout, $c$ is the light speed, $\beta=\lvert\vec v\rvert/c$ and $\gamma=1/\sqrt{1-\beta^{2}}$.
+The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, the quaternion basis is $e_{t}=1, \vec e_{x}, \vec e_{y}, \vec e_{z}$ with $\vec e_{\imath}^{2}=-e_{t}$ and $\vec e_{\imath}\vec e_{\jmath}=\varepsilon_{\imath\jmath k}\vec e_{\imath}$, and $i$ is the scalar imaginary, central in $\mathbb{B}$. The material sector is $\mathbb{B}_{\Phi}=\mathrm{span}_{\mathbb{R}}\{ie_{t},\vec e_{x},\vec e_{y},\vec e_{z}\}$, the anti-Hermitian one, and the informational sector is $\mathbb{B}_{\Psi}=\mathrm{span}_{\mathbb{R}}\{e_{t},i\vec e_{x},i\vec e_{y},i\vec e_{z}\}$, the Hermitian one. The four-position is $\tilde R_{\Phi}=i\,r'_{t}\,e_{t}+\vec r$, both it and $\tilde V_{\Phi}$ in $\mathbb{B}_{\Phi}$. The rapidity is $\theta_{\mathrm{rpd}}$. Throughout, $c$ is the light speed, $\beta=\lvert\vec v\rvert$ and $\gamma=1/\sqrt{1-\beta^{2}}$.
 
 ## The Element and Its Norm
 
@@ -101,7 +101,7 @@ The table. Every row is $\digamma_{\mathrm{scl}}\gamma\left(i\,e_{t}+\vec v\righ
 | $\tilde J_{\Phi}$ | $\rho_{0}$ | $i\rho\,e_{t}+\vec j$ | $i\rho_{0}\left(1+\frac{\beta^{2}}{2}\right)e_{t}+\rho_{0}\vec v$ | $\frac{3}{8}i\rho_{0}\beta^{4}e_{t}+\frac{\beta^{2}}{2}\rho_{0}\vec v$ |
 | $\tilde A_{\Phi}$ | $a'_{t,0}$ | $ia'_{t}e_{t}+\vec A$ | $ia'_{t,0}\left(1+\frac{\beta^{2}}{2}\right)e_{t}+a'_{t,0}\vec v$ | $\frac{3}{8}ia'_{t,0}\beta^{4}e_{t}+\frac{\beta^{2}}{2}a'_{t,0}\vec v$ |
 
-with $\vec\beta=\vec v/c$, $E=\gamma m$, $\vec p=\gamma m\vec v$, $\rho$ the charge density of $\tilde J_{\Phi}$ and $\tilde A_{\Phi}=ia'_{t}e_{t}+\vec A$, the coefficient $a'_{t,0}$ being its value at rest. The first row is the base case; the second is its scale; the last three are the same statement in wave numbers, in a charge density and in a potential.
+with $\vec\beta=\vec v$, $E=\gamma m$, $\vec p=\gamma m\vec v$, $\rho$ the charge density of $\tilde J_{\Phi}$ and $\tilde A_{\Phi}=ia'_{t}e_{t}+\vec A$, the coefficient $a'_{t,0}$ being its value at rest. The first row is the base case; the second is its scale; the last three are the same statement in wave numbers, in a charge density and in a potential.
 
 The energy and the momentum. The row for $\tilde P_{\Phi}$ reads off as
 
@@ -175,7 +175,7 @@ The identities. The difference of squares, the two ratios $\frac{\gamma+1}{2\gam
 
 ## Summary
 
-The kinematic content of relativistic mechanics is one element and one constraint: $\tilde V_{\Phi}=\gamma\left(i\,e_{t}+\vec v\right)\in\mathbb{B}_{\Phi}$ with $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$, frame-independent and conserved because the norm is multiplicative and a boost is a rotor conjugation. The parameter is the ratio of the two parts, $\beta=v/c$, exactly.
+The kinematic content of relativistic mechanics is one element and one constraint: $\tilde V_{\Phi}=\gamma\left(i\,e_{t}+\vec v\right)\in\mathbb{B}_{\Phi}$ with $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$, frame-independent and conserved because the norm is multiplicative and a boost is a rotor conjugation. The parameter is the ratio of the two parts, $\beta=v$, exactly.
 
 The limit is one rule: keep the excess of $\gamma$ to order $\beta^{2}$ in the temporal slot and drop it in the vector slot. It gives $\tilde V_{\Phi,1}=i\left(1+\frac{\beta^{2}}{2}\right)e_{t}+\vec v$, with the exact ratios $\frac{\gamma+1}{2\gamma^{2}}=1-\frac{3}{4}\beta^{2}+\cdots$ in the temporal slot and $\frac{1}{\gamma}=1-\frac{1}{2}\beta^{2}+\cdots$ in the vector slot.
 
@@ -187,7 +187,7 @@ The scale attaches once. Every element of the family $\tilde X_{\Phi}=\digamma_{
 |---|---|
 | $\tilde V_{\Phi} = \gamma\left(i\,e_{t}+\vec v\right)$ | Four-velocity; the base element of the article |
 | $\langle\tilde V_{\Phi}\rangle_{\natural} = -1$ | The norm; the one constraint, frame-independent and conserved |
-| $\beta = \lvert\vec v\rvert/c$ | Ratio of the two parts; exact, the parameter of the limit |
+| $\beta = \lvert\vec v\rvert$ | Ratio of the two parts; exact, the parameter of the limit |
 | $\gamma = 1+\frac{\beta^{2}}{2}+\frac{3\beta^{4}}{8}+\cdots$ | The one expansion; every truncation is a partial sum of it |
 | $\gamma-1$ | Excess of the temporal part over its rest value |
 | $\frac{\gamma+1}{2\gamma^{2}}$ | Exact ratio of the truncated to the exact excess, temporal slot |

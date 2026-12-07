@@ -50,26 +50,24 @@ Both files: once, at the head of §*the clock* (article) and §*6. The equation 
 
 ## The $c$-pass, applied 2026-12-06
 
-**The anchor goes, the ratio stays.** $v/c$ is not a division the units performed — it is a ratio before the
-convention names it, which is what the authority article says in as many words — so the title keeps *Why $v/c\to0$ Has
-Nothing to Slow Down*, every $v/c\to0$ stays, and `$\langle v\rangle/c$` stays as the table header. What goes is the
-anchor standing alone or multiplying:
+**The ratio goes too.** $\beta=v/c\to\beta=v$ and $v/c\to v$: the Planck velocity is $l_P/t_P=c$, so `v` in these
+units already stands for $v/c$, and printing the quotient prints a division by $1$ — the $m/m_P$ case. The title is
+*Why $v\to0$ Has Nothing to Slow Down*.
 
 | site | before | after | article / mirror |
 |---|---|---|---|
-| speed quoted by its letter | "moves at $c$", "the mean speed is $c$", "speed is $c$ in every frame" | "at $1$", "is $1$" | 14 / 4 |
+| title, §the claim, five body sites, summary | $v/c\to0$ | $v\to0$ | 8 / 3 |
+| massless case | "$v/c=1$ exactly, and an expansion in $v/c$ has no small parameter" | "$v=1$ exactly, and an expansion in $v$" | 1 / 1 |
+| table header | $\langle v\rangle/c$ | $\langle v\rangle$ | 1 / 1 |
+| gas mean speed | $\frac{\langle v\rangle}{c}=\sqrt{\frac{8T}{\pi mc^{2}}}$ | $\langle v\rangle=\sqrt{\frac{8T}{\pi\,m}}$ | 1 / 1 |
+| speed quoted by its letter | "moves at $c$", "the mean speed is $c$" | "at $1$", "is $1$" | 14 / 4 |
 | boxed display | $v_{\mathrm{pop}}=c$ | $v_{\mathrm{pop}}=1$ | 1 / 1 |
-| regime table | $\approx c$ cells, "$T\gg0$: $c$" | $\approx1$, "$T\gg0$: $1$" | 2 / 2 |
-| dispersion | $\omega=cp$ | $\omega=p$ | 1 / 1 |
-| dispersion | $\omega=\sqrt{c^{2}p^{2}+m^{2}c^{4}}$ | $\omega=\sqrt{p^{2}+m^{2}}$ | 1 / 1 |
-| rest energy in a threshold | $T\ll mc^{2}$, $T\gg mc^{2}$ | $T\ll m$, $T\gg m$ | 2 / 1 |
-| scalar threshold | $T\ll\mu_\Xi c^{2}$ | $T\ll\mu_\Xi$ | 1 / 1 |
-| mean speed of a gas | $\frac{\langle v\rangle}{c}=\sqrt{\frac{8T}{\pi mc^{2}}}$ | $\frac{\langle v\rangle}{c}=\sqrt{\frac{8T}{\pi\,m}}$ | 1 / 1 |
-| mean speed, massless | $\langle v\rangle=c$ | $\langle v\rangle=1$ | 1 |
+| regime table | $\approx c$, "$T\gg0$: $c$" | $\approx1$, "$T\gg0$: $1$" | 2 / 2 |
+| dispersion | $\omega=cp$; $\sqrt{c^{2}p^{2}+m^{2}c^{4}}$ | $\omega=p$; $\sqrt{p^{2}+m^{2}}$ | 2 / 2 |
+| thresholds | $T\ll mc^{2}$, $T\gg mc^{2}$, $T\ll\mu_\Xi c^{2}$ | $T\ll m$, $T\gg m$, $T\ll\mu_\Xi$ | 3 / 1 |
 
-The page's thesis survives verbatim: "a massless population has $v/c=1$ exactly, and an expansion in $v/c$ has no small
-parameter" is now true of a ratio that names a ratio. The only thing lost is the letter standing for a speed; the speed
-itself is $1$, which the page prints.
+The thesis is unchanged and now prints as one letter: a massless population has $v=1$ exactly, and an expansion in $v$
+has no small parameter. The two readings of $v$ in §*Two Readings of $v$* still differ by object and not by symbol,
+which is what the section already argued.
 
-Sweep `PASS (0 hard, 0 review)` and gate `PASS (0 hard hits)` on both files. The sentence is unchanged and still lands
-at §*the clock*.
+Sweep `PASS (0 hard, 0 review)` and gate `PASS (0 hard hits)` on both files.
