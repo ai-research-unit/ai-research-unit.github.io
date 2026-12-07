@@ -100,9 +100,9 @@ HBAR = re.compile(r"\\hbar|\\frac\{\s*h\s*\}\{\s*2\s*\\pi(?:\s*\})?|h\s*/\s*\(?\
 # too.  Spans already claimed by HBAR are skipped, so nothing is counted twice.
 ACTION = re.compile(
     r"\\frac\{\s*h\s*\}\{\s*\d*\s*\\pi"
-    r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*\\,?\s*c(?![A-Za-z])"
-    r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*\\,?\s*\\nu"
-    r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*\\,?\s*f(?![A-Za-z])"
+    r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*c(?![A-Za-z])"
+    r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*\\nu"
+    r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*f(?![A-Za-z])"
     r"|2\s*\\pi\s*\\?,?\s*h(?![A-Za-z_])")
 # A single letter in parentheses is a function argument or an enumeration label
 # -- \beta(g), "kind (c)" -- so a parenthesised unit must be two characters or more.
@@ -151,6 +151,9 @@ def has_quantity(text):
             continue
         if line.lstrip().startswith("|") and residual_column(text, m.start()):
             continue
+        after = text[m.end():m.end() + 20]
+        if re.match(r"\$?\s*(?:check|agreement|residual|tolerance|precision)\b", after):
+            continue                  # "the 3.1e-42 check", a restated residual
         return True
     return False
 BARE_MAG = re.compile(r"(?<![\\\w.^{])(?:[1-9]\d{1,6})(?:\.\d+)?(?![0-9}])(?!\s*\\(?:pi|times|alpha|gamma|beta|mu|Lambda))")
@@ -499,10 +502,13 @@ def main(argv):
         for p in scope():
             print(p)
         return 0
-    files = [a for a in argv if not a.startswith("--")]
     as_json = None
+    argv = list(argv)
     if "--json" in argv:
-        as_json = argv[argv.index("--json") + 1]
+        i = argv.index("--json")
+        as_json = argv[i + 1] if i + 1 < len(argv) else None
+        del argv[i:i + 2]
+    files = [a for a in argv if not a.startswith("--")]
     strict = "--strict" in argv
     if "--all" in argv:
         files = [str(p) for p in scope()]
