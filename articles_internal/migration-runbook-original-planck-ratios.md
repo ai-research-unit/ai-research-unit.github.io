@@ -13,7 +13,7 @@ note (§*The exemptions audited*). The title and slug pass is closed (four pairs
 |---|---|---|---|
 | 1 | **`the-complete-action-of-the-primordial-model`** | 40 + 16 hard shapes in the pair | three normalisations re-derived in the Planck units (`c/h`, `\sqrt{2\pi/hc}`, `2\pi S/h`) and one paragraph rewritten; it argues the opposite convention in §*Units*. The only physics page left that does |
 | 2 | **`the-classical-electron-radius…` mirror** | 7 `m_ec` sites, 5 numbers | the mirror was never converted and its numbers are in a $2\pi$-shifted length convention; **recompute, do not substitute** (§*Three more pairs*) |
-| 3 | **the letter $c$** | **796 open files, 2 005 working sites, 2 907 names** (`migration_c_scan.py --all`); seven pages closed 2026-12-07 (§*The $c$ queue opened*, §*Three more pairs*) | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read |
+| 3 | **the letter $c$** | **796 open files, 2 000 working sites, 2 907 names** (`migration_c_scan.py --all`); seven pages closed 2026-12-07 (§*The $c$ queue opened*, §*Three more pairs*) | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read |
 | 4 | **bare dimensionful numbers** | 541 `mixed` lines, none hard | a reader pass; the last thing to do, not the first |
 | 5 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
 | 6 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
@@ -2731,7 +2731,7 @@ leaving them would repeat exactly the failure §*D5* records. One page, five num
 | `token` / `bare` / `word` / `hybrid` | 109 / 11 / 61 / 3 | **105 / 0 / 58 / 0** |
 | `hbar` / `action` / `mixed` | 243 / 43 / 543 | **243 / 47 / 541** |
 | files carrying the sentence | 613 | **619** |
-| $c$: open files / working sites / names | 797 / 2 069 / 2 907 | **796 / 2 005 / 2 907** |
+| $c$: open files / working sites / names | 797 / 2 069 / 2 907 | **796 / 2 000 / 2 907** |
 | dead deployed link targets / sites | 4 / 7 | **4 / 7** |
 
 **The `token` row is the one that matters.** It fell 109 → 105 and `bare` 11 → 0, and both movements are the
@@ -2762,7 +2762,7 @@ GeV") and the threshold pair ("The Threshold at 1.022 MeV") although both articl
 entry is a copy of a title, and nothing checks the copy against the original** — the build's `check_redirects()`
 checks only that a link resolves, and both of these do. That is a fourth blind spot, and it is the subject of item 7.
 
-**2. The letter $c$ — 796 open files, 2 005 working sites, 2 907 names — about 250 pages of real work.** Not one site
+**2. The letter $c$ — 796 open files, 2 000 working sites, 2 907 names — about 250 pages of real work.** Not one site
 is visible to `migration_sweep.py`; `migration_c_scan.py` is the only instrument that sees them. **The measurement of
 this pass is that two open pages in three hold no speed** (§*The $c$ queue opened*): the letter is a commutator
 constant, a coefficient, a matrix, an integration constant, a charge conjugation, a colour index or a central charge,
