@@ -1,7 +1,8 @@
 # length-contraction-and-time-dilation-projections-not-deformations
 
-Class A, 20 units in the article and 22 in the mirror: one rod, one clock, three table rows, the barn, and a flight
-distance. **The first page in the migration whose whole content is three lengths and three times**, so every ratio on
+Class A, **15 hard rows and 20 unit sites** (article 7 rows / 9 sites, mirror 8 / 11; the row count is lower because
+one row can carry both a length and a time): one rod, one clock, three table rows, the barn, and a flight distance.
+Counted on the hard flag, as the runbook table is. **The first page in the migration whose whole content is three lengths and three times**, so every ratio on
 it has to survive.
 
 ## Values

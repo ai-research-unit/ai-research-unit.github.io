@@ -20,11 +20,11 @@ number; see the seventeenth-session block for the switch and its cost.
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 721 |
-| pairs failing | 323 — 59 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
+| pairs clean | 725 |
+| pairs failing | 319 — 55 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
 | internal files clean | 85 |
 | internal files failing | 52 — 19 on a unit shape alone, 15 on a unit shape and $\hbar$, 18 on $\hbar$ alone, 0 on the sentence alone |
-| files failing | 643 — 591 physics (two of them the sentence alone), 52 internal |
+| files failing | 635 — 583 physics (two of them the sentence alone), 52 internal |
 | $\hbar$-bearing files / occurrences | 482 / 2706 |
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
@@ -238,6 +238,62 @@ Weinberg page carried $M_Z=1.6256\times10^{-25}$ **kg** — an SI mass that is t
 **The gate threw one false failure.** `§V.B` in a reference lists was read as "section mark followed by $V$", i.e.
 volts. The placeholder is now a private-use character; the old rule's measured cost over the whole corpus was
 **one file**, the Lorentz-rotation page, so the correction moves no other page's status.
+
+**Measured after the eighteenth session** (four physics pairs, both sides each: 8 files; no gate change). Failing
+files 643 → **635**, failing pairs 323 → **319**, class A 59 → **55** with its unit numbers 2716 → **2635**. The four
+pairs' pre-edit hard hits, measured on their blobs at `b47beb5b8`, are 9 + 11 + 11 + 9 + 8 + 12 + 15 + 6 = **81**, and
+2716 − 81 = 2635: the class falls by exactly the pairs edited and by nothing else. B and C are untouched to the pair and
+to the occurrence (114 / 1947 / 1120 and 150 / 0 / 1350), $\hbar$ 2706 → **2706**, internal 52 → **52**, sentence-bearing
+files 187 → **195** (+8, the four pairs). Two counts, two closures: the **eight files** removed take 643 → 635, and the
+**fifty-nine rows** removed (15 + 17 + 9 + 18) take the sweep's hard total 6437 → **6378**. Every pair here had both
+sides failing, which is why the file count falls by exactly eight.
+
+**The four pairs.** `length-contraction-and-time-dilation-projections-not-deformations` (a rod, a clock, three table
+rows, the barn) — the cleanest ratio test in the corpus so far, with $\beta$ itself as one of the ratios;
+`rank-five-from-three-the-weak-factors-as-a-condensate-index` (two scales and **a kilogram**);
+`the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form` (an example written in SI
+on purpose, with $c$ kept); `gauge-groups-at-each-energy-interval-of-the-biquaternion-model` (**nine distinct scales**,
+the most of any pair).
+
+**Seven findings, in the order they cost time.**
+
+1. **An SI unit among high-energy units is a stopped conversion.** `$1.426\,13\times10^{-25}$ kg` on a page whose every
+   other scale is TeV converts to $2.6141\times10^{-18}$ — the $W$'s mass — and the page's own claim ("out by more than
+   three orders") checks it against $M_{\mathrm{VR}}=8.1691\times10^{-15}$, ratio $3125$. The fingerprint is the same as
+   the $M_Z$ in kg of the seventeenth session: **a unit that is not the page's native one is where a conversion
+   stopped.**
+2. **A page can be a ratio test, and then the ratios are the check.** `length-contraction` prints $8/10=0.8$,
+   $49.21/2.2=22.368\approx\gamma$, and $14.7\ \mathrm{km}$ as $\beta\times$ the dilated lifetime. After conversion the
+   three read $1.9746/2.4683=0.8000$, $22.367$ and $0.9965=\beta$: **the third uses no length entry at all**, so a
+   length conversion inconsistent with the time conversion would fail there and nowhere else.
+3. **A statement about printed numbers has to be rewritten, not converted.** `$\gamma=5/3$, $10/\gamma=6$ and
+   $6/\gamma=3.6$` is about the numbers the page prints, so it becomes
+   `$2.4683\times10^{35}/\gamma=1.4810\times10^{35}$` and its successor. Leaving `10` and `6` would state a relation the
+   page no longer contains — the same species as the logarithm's argument, one level up.
+4. **$c$ is kept when $c$ is what the page is about.** The exchange page's Sagnac difference is $4\pi R^{2}\Omega/c^{2}$
+   and its phase is $2\pi c\,\delta r'_t/\lambda$; those are statements about light, not conversions between slots, and
+   with $c=1$ they stay numerically right ($1.0347\times10^{27}$ and $0.416$ against the printed $1.0345\times10^{27}$
+   and $0.416$). **Deleting $c$ there would have rewritten the physics.** §*E* already allows it; this is the pair that
+   makes the allowance concrete.
+5. **$\pi$ before a variable is a product, and the gate's rule is right.** `2\pi R` in the Sagnac display fired the
+   π rule five times across the two exchange files; the repair is the thin space `2\pi\,R`, the sweep did not move
+   (6 → 0 and 7 → 0 on the gate, no sweep change), which is the signature of a typographic fix and not a migration.
+6. **A mixing factor is not a unit.** `$M_X\gtrsim271\,C\ \mathrm{TeV}$` converts to
+   `$M_X\gtrsim8.8553\times10^{-15}\,C$`: the factor $C$ stays outside the number, and a blind replace of `271 TeV`
+   would have left the $C$ attached to the wrong side. **Pattern the whole product, not the number and its unit.**
+7. **The sentence must not land inside a list.** On the gauge-groups mirror the first Planck number is in a list of
+   band descriptions, and the first insertion sat between items 1 and 2. It was moved above the list. **A note that
+   sets the units belongs before the structure it governs, not inside it.**
+
+**Two reports were miscounted, and the count convention is the cause.** The reports quote the sweep's `TOTAL` row,
+which is a **shape-sum including review-level hits**, while the runbook table quotes **hard hits**: the
+length-contraction pair is 20 shapes and 15 hard rows (9 + 11 units, 7 + 8 rows), and the exchange pair is 18 tokens and
+20 hard units. Both report headers were corrected to name the pair's hard count and the split. **The rule is now stated
+in the reports: the table's number is hard; a report quotes hard, and says so.**
+
+**A `word` false positive, named and left.** The sweep reads "a barn" as the area unit on the length-contraction page,
+twice per file; there it is the pole-and-barn paradox. Review-level, gates nothing, and no exemption was written,
+because the corpus writes the area unit as `\mathrm{barn}` and a one-word look at the context decides it.
 
 **Measured after the seventeenth session** (five physics pairs and two internal files; one gate correction and one
 **counting-definition switch**). Failing files 655 → **643**, failing pairs 330 → **323**, class A 66 → **59** with its
@@ -819,7 +875,7 @@ only, its $c$-pass still open, so the instrument calls it clean and the count do
 
 | class | pairs | files | numbers left | $\hbar$ left |
 |---|---|---|---|---|
-| **A.** physics, a unit shape, no $\hbar$ | 59 | 117 | 2716 | 0 |
+| **A.** physics, a unit shape, no $\hbar$ | 55 | 109 | 2635 | 0 |
 | **B.** physics, a unit shape and $\hbar$ | 116 | 221 | 1979 | 1160 |
 | **C.** physics, $\hbar$ only | 148 | 251 | 0 | 1310 |
 | **S.** physics, the sentence alone | 0 | 0 | 0 | 0 |
@@ -828,20 +884,19 @@ only, its $c$-pass still open, so the instrument calls it clean and the count do
 | **D2.** internal, a unit shape and $\hbar$ | — | 15 | 375 | 129 |
 | **D3.** internal, $\hbar$ only | — | 18 | 0 | 107 |
 | **S.** internal, the sentence alone | — | 0 | 0 | 0 |
-| clean | 721 | 1497 | — | — |
+| clean | 725 | 1505 | — | — |
 | clean internal | — | 85 | — | — |
-| **total** | **1044** | **2225** | **5395** | **2706** |
+| **total** | **1044** | **2225** | **5314** | **2706** |
 
-**Where the queue stands after the seventeenth session.** Class A's head is the 16–40 band, thirty-two pairs, and
-its cheapest end is `length-contraction-and-time-dilation-projections-not-deformations` (20),
-`rank-five-from-three-the-weak-factors-as-a-condensate-index` (20),
-`the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form` (20) and
-`gauge-groups-at-each-energy-interval-of-the-biquaternion-model` (21). Nothing below that band can be opened without a
-decision: the 6–15 band is the two held pages in §*H* item 5, and the 41+ band is twenty-five pairs of the same
-length. Class B and class C have not been touched at all, and the internal corpus has moved by two files.
+**Where the queue stands after the eighteenth session.** Class A's head is the 16–40 band, twenty-eight pairs. Its
+four cheapest were the session's work; the head is now `the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling`
+(21), then `the-one-error-bar-the-phase-cannot-own` and `the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling`
+(22 each), then two at 24. Nothing below the band can
+be opened without a decision: the 6–15 band is the two held pages in §*H* item 5, and the 41+ band is twenty-five pairs
+of the same length. Class B and class C have not been touched at all, and the internal corpus is unchanged at 52.
 
-**Read the table as two independent queues that share one rule.** Physics: 323 failing pairs, 591 failing files.
-Internal: 52 failing files out of 137. Together 643 failing files, 5395 unit shapes and 2706 $\hbar$ to remove.
+**Read the table as two independent queues that share one rule.** Physics: 319 failing pairs, 583 failing files.
+Internal: 52 failing files out of 137. Together 635 failing files, 5314 unit shapes and 2706 $\hbar$ to remove.
 (The review row counts the pairs and files that pass: 19 files, all physics, and it is not work. Its pairs are
 inside the 714 clean pairs, not additional to them. The clean row counts *files good*, 1487, which is not twice the
 clean pairs: 59 files are clean inside a pair whose other file still fails, and that is why 2×714 does not reach it.
@@ -855,13 +910,13 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 59 pairs, and the 16–40 band is the head
+### A. Physics, a unit shape and no $\hbar$ — 55 pairs, and the 16–40 band is the head
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 0 | 0 | 2 | 32 | 25 |
+| pairs | 0 | 0 | 2 | 28 | 25 |
 
-Measured at the seventeenth session's head, on the hard flag. The one- and two-to-five bands are **empty**:
+Measured at the eighteenth session's head, on the hard flag. The one- and two-to-five bands are **empty**:
 `su4-fluid-equations-from-the-primordial-action` (1 hit) and `the-content-meter-and-the-size-of-the-truncation`
 (2 hits) were review-only and left the class with the definition switch, which is why the old row read 1 / 1. The
 6–15 band holds only the two held pages, and the
@@ -1187,5 +1242,10 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | $c$ is deleted when it converts two coordinates, kept when it is what the equation is about | `the-einstein-de-haas` writes $r'_t=c\,t$ and $c\,d/dr'_t$ at thirteen sites: with $c=1$, $r'_t$ is the time and the factor is $1$, so it goes. `the-effective-optical-metric` writes $c$ into the metric's null structure, where $c=1$ erases the statement, so it stays. The test is what the page would lose. |
 | the one-sided pair has now appeared twice | `the-lagrangian-and-the-weak-force` (J against GeV) and `the-w-and-z-bosons` (mirror $v=3.9449\times10^{-8}$ **J** beside its own $v=246.22\ \mathrm{GeV}$). **Before editing a pair, diff the two files' constants.** A mirror that has been migrated to SI while its article has not is the shape to look for. |
 | the class-A 6–15 band is now held shut | its last two pairs are the two held pages (darwin 6 units, `electromagnetism-in-media` 10). The unheld queue's head is the 16–40 band, so a session that opens only 6–15 pages now has nothing to do. |
+| an SI unit among high-energy units is a stopped conversion | `$1.426\,13\times10^{-25}$ kg` on a page whose every other scale is TeV is the $M_Z$-in-kg fingerprint again: a unit that is not the page's native one is where a pass stopped. Check it against the page's own entry, $1.426\,13\times10^{-25}\times1.833\,009\times10^{7}=2.6141\times10^{-18}$, which is the $W$'s mass, and against $M_{\mathrm{VR}}/m_{\text{composite}}=3125$, the "more than three orders" the page claims |
+| a mixing factor is not a unit | `$M_X\gtrsim271\,C\ \mathrm{TeV}$` is $271$ TeV times a generation-mixing factor, so it becomes `$M_X\gtrsim8.8553\times10^{-15}\,C$` and $C$ stays outside the number. **Pattern the whole product, not the number and its unit**; a replace of `271 TeV` alone leaves the factor on the wrong side of the number |
+| a statement about printed numbers is rewritten, not converted | `$\gamma=5/3$, $10/\gamma=6$, $6/\gamma=3.6$` is a relation among numbers the page prints, so it takes the converted numbers on both sides: `$2.4683\times10^{35}/\gamma=1.4810\times10^{35}$`, `$1.4810\times10^{35}/\gamma=8.8859\times10^{34}$`. Leaving `10` and `6` states a relation the page no longer contains |
+| the convention sentence must not land inside a list | on the gauge-groups mirror the first Planck number is inside a list of band descriptions; the first insertion sat between items 1 and 2. **Put it above the structure**, never between two items of it |
+| a report quotes hard, and says so | the reports' first drafts quoted the sweep's `TOTAL` row, a shape-sum including review; the table's numbers are hard. `length-contraction` is 15 hard rows and 20 unit sites, `the-relativistic-exchange…` 9 and 20. The pair header now names both |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.

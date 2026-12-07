@@ -1,6 +1,7 @@
 # the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form
 
-Class A, 18 units across the pair. Small in count and the **first page whose example is written in SI on purpose** —
+Class A, **9 hard rows and 20 unit sites** (article 4 / 8, mirror 5 / 12; the sweep's `TOTAL` row prints 18 `token`
+shapes because `rad\,s^{-1}` counts once to it): Small in count and the **first page whose example is written in SI on purpose** —
 "In SI units, two clocks one metre apart" — so the edit is as much a sentence as a number.
 
 ## Values
