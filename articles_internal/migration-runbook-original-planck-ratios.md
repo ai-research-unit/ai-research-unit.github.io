@@ -20,16 +20,16 @@ number; see the seventeenth-session block for the switch and its cost.
 |---|---|
 | files in scope | 2226 — 2088 in the physics pairs, 138 internal (the brief's 137 plus one page added since) |
 | physics pairs | 1044 |
-| pairs clean | 828 |
-| pairs failing | 216 — 56 on a unit shape alone, 97 on a unit shape and the constant of action, 61 on the constant of action alone, 2 on the sentence alone. Counted **any-side**: 183 fail on both files, 38 on one |
-| internal files clean | 92 |
-| internal files failing | 46 — 19 on a unit shape alone, 14 on a unit shape and the constant of action, 12 on the constant of action alone, 1 on the sentence alone |
-| files failing | 442 — 396 physics, 46 internal |
-| the constant of action, files / occurrences | 275 $\hbar$ + 132 $h$ / 1 746 + 784 |
+| pairs clean | 820 |
+| pairs failing | 224 — 52 on a unit shape alone, 101 on a unit shape and the constant of action, 69 on the constant of action alone, 2 on the sentence alone. Counted **any-side**: 185 fail on both files, 39 on one |
+| internal files clean | 89 |
+| internal files failing | 49 — 18 on a unit shape alone, 15 on a unit shape and the constant of action, 15 on the constant of action alone, 1 on the sentence alone |
+| files failing | 458 — 409 physics, 49 internal |
+| the constant of action, files / occurrences | 251 $\hbar$ + 217 $h$ / 1 746 + 1 896 |
 | files carrying the sentence | 223 |
 
 **Reading the table.** A *pair* fails if either file does; a *file* fails if it has a hard shape or a missing sentence;
-a *class* is a pair, and the four classes sum to the 221: 56 + 97 + 66 + 2. The class split is computed on the **union**
+a *class* is a pair, and the four classes sum to the 224: 52 + 101 + 69 + 2. The class split is computed on the **union**
 of both files' hard shapes, which is why clearing one side of a pair does not move the class — the pair is the unit,
 the file is the work. The older "C 84 pairs / 135 files / 971 sites" is the **same** measurement on a different
 unit: count a pair as *C* when **any one** of its files carries only the constant, and the corpus state at the start
@@ -384,6 +384,55 @@ $\mathrm{MeV}^2$, $\mathrm{GeV}^{-2}$ and $\mathrm{MeV}^3$ that carries **two te
     pre-existing; both are converted faithfully and flagged, not repaired**, because the page states the ratio between the
     two couplings ($1.28$) and a silent repair would break that check. A table of five numbers is the one place a
     conversion can expose an arithmetic slip the page itself never suspected.
+
+**Measured after the twenty-third session** (one hundred and sixty-six files, four hundred and seventeen sites; no
+pair accepted, nine pairs gained). Failing files 442 → **458**, failing pairs 216 → **224**, class C 61 → **69** with its
+sites 996 → **1 526**, A 56 → **52**, B 97 → **101**, S 2 unchanged, clean pairs 828 → **820**; internal 46 → **49**
+failing. $\hbar$ stays at **1 746** in 275 files — this session never touched it — and plain $h$ 784 → **1 896** in 217,
+the growth being the instrument's, not the corpus's. Hard distinct 7 494 → **6 644**, with multiplicity 8 606. Sentences
+223, unchanged.
+
+**The instrument this session was the work.** The twenty-second block ended on a grep bound: 1 214 `h^{n}`, 2 614 `h}`,
+384 `/h`, 282 sweep-clean files carrying at least one, and the three exclusions (the quaternion unit $h$, the Higgs field
+in $(v+h)^{6}$, $\vec h_\Psi$) still to be built. Three shapes were added and each needed its exclusions before it was
+a number:
+
+- **$h^{n}$ over $\pi^{n}$**, exponents required to match, leading coefficient free. Reads
+  $\frac{h^{2}}{4\pi^{2}}$, $\frac{h^{3}}{8\pi^{3}}$ and $\frac{h^{2}}{(2\pi)^{2}}$, and refuses $(v+h)^{6}$,
+  $\tfrac12 m_h^{2}h^{2}$, $(j+hk)^{2}$ and the mismatched $\frac{h^{2}}{4\pi^{3}}$. 185 occurrences in 41 files.
+- **$d^{n}p$ over $h^{n}$**, the phase-space cell, exponent again matched.
+- **$h$ alone in a denominator**, $\frac{X}{h}$ and $X/h$: 566 + 23 sites, 143 + 13 files, 39 distinct forms. Both
+  divisions are the same division — $h=1$ — so $\frac{mc}{h}\to mc$, $e^{2\pi iS/h}\to e^{2\pi iS}$,
+  $\frac{2\pi\varkappa}{h}\to 2\pi\varkappa$.
+
+The three shapes first read **1 210 sites the corpus had been printing invisibly** (1 994 occurrences against the 784
+the nine shapes had seen), and failing files accordingly rose 442 → 463 → **567** before a line was edited. That rise is
+the measurement, not the damage; the same kind of rise the sixteenth session recorded when `h c` without a thin space
+came into view.
+
+**Four defects in the new shapes, and only the renderer caught two of them.** (1) The denominator rule barred a letter
+before the slash, to keep `\partial h` out, and so was blind to the commonest form of all: `p/h`, `S/h`, `k/h` — 93
+sites in 57 files. The bar is now only on the closing parenthesis. (2) `\operatorname{Im}f(x+ih)/h` is a numerical step
+size, not the constant, and the rule ate the divisor; the site is restored, and a numerator holding a parenthesised
+`h` — `(x+h)`, `(x+ih)` — is no longer read. (3) `/h^{2}` lost its exponent and left a double superscript:
+`(2\pi)^{2}Q^{2}v^{2}/h^{2}` became `\dots v^{2}^{2}`, which the sweep scored **zero** and KaTeX refused. (4) A
+fraction followed by a letter swallowed it: $-\frac{2\pi}{h}S_W$ became `-\piS_W`, an undefined control sequence —
+again zero on the sweep, one on the renderer.
+
+That is the case for keeping two instruments, stated as four failures in one session: `\piS` and `v^{2}^{2}` are not
+shapes, they are damage, and a shape counts what it was told to count. Every file was written only after both the
+sweep and the renderer returned zero on the candidate text, and the nine files the renderer refused were retried
+once the transform was repaired — eight passed, and the ninth,
+`the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant`, fails twelve spans **before** the edit as well,
+so it is held as a broken page rather than patched inside a migration pass.
+
+**What the pass did not settle.** The three both-side pairs whose only defect was $h^{2}/4\pi^{2}$ were the previous
+session's proof that a page can pass at nine zeros while dividing by the constant; this session closed the class the
+instrument could not see and found, in closing it, that the instrument had been blind in two further directions. The
+class-C queue is now **69 pairs, 116 files, 1 526 sites** — 638 $\hbar$, 888 $h$, 47 pairs failing on both files and 22
+on one, and **four** pages carrying the power counting $\hbar^{L}$ as an order label. The $h$ sites are no longer
+concentrated in products: the denominator forms are the larger half, and they are the cheapest, because the fold is a
+deletion rather than a factor.
 
 **Measured after the twenty-second session** (five physics pairs, eight files: four pairs of class C plus one whose
 mirror was already clean). Failing files 450 → **442**, failing pairs 221 → **216**, class C 66 → **61** with its sites
@@ -804,8 +853,8 @@ the seventh session added six more, all instrument shapes: the free-fluids chart
 
 **What remains is itemised in §What Remains, class by class, with the queue named.**
 
-**What is not started:** the remaining action constant — **1 754 $\hbar$ and 788 $h$**, classes B and C, §*The Five
-Replacements*: 1 578 + 727 of them in the physics pairs and 176 + 61 internal — and **46** of the **internal corpus**,
+**What is not started:** the remaining action constant — **1 746 $\hbar$ and 1 896 $h$**, classes B and C, §*The Five
+Replacements*: 1 570 + 1 672 of them in the physics pairs and 176 + 224 internal — and **49** of the **internal corpus**,
 137 files under `articles_internal/` that no pair covers, nine of them migrated in this campaign. **Nothing is blocked
 and nothing is exempt** beyond the authority and its mirror (§*F*). The five constants are $1$ — $c=G=h=k_B=\epsilon_0=1$ — and a page whose *subject* is one of them is
 migrated like any other: [the local thermal structure](../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html)
@@ -1279,23 +1328,25 @@ only, its $c$-pass still open, so the instrument calls it clean and the count do
 | clean internal | — | 87 | — | — |
 | **total** | **1044** | **2225** | **5050** | **3010** |
 
-**The table is the baseline taken after the one hundred committed pairs; the running count is §*Status*.** Three passes
-have moved it since: the $\varepsilon_{\mathrm{cls}}$ rewriting, the velocity quotient, and the two value passes on the
-action constant. 308 failing pairs read **216** today, 606 failing files read **442**, and the constant-only class reads
-**61 pairs, 104 failing files, 996 occurrences** (§*C*). The rows are left as they were measured so that each session's delta
-stays checkable against the paragraph that records it. The internal rows move with the same passes: 50 failing internal
-files read **46**, twelve of them still spending the constant and nothing else.
+**The table is the baseline taken after the one hundred committed pairs; the running count is §*Status*.** Five passes
+have moved it since: the $\varepsilon_{\mathrm{cls}}$ rewriting, the velocity quotient, the two value passes on the
+action constant, and the twenty-third session's pass on the constant in a denominator. 308 failing pairs read **224**
+today, 606 failing files read **458**, and the constant-only class reads **69 pairs, 116 failing files, 1 526
+occurrences** (§*C*). The rows are left as they were measured so that each session's delta stays checkable against the
+paragraph that records it. The internal rows move with the same passes: 50 failing internal files read **49**, fifteen
+of them still spending the constant and nothing else.
 
-**The queue, in the order the next session should take it.** (0) **The instrument, before class C**: a shape for
-$\nu_m=mc/h$, $h^{2}$ and $d^{4}p/h^{4}$ (§*F*), because without it a class-C page passes with twenty $h$'s on it.
+**The queue, in the order the next session should take it.** (0) ~~**The instrument, before class C**~~ — **done** in
+the twenty-third session: $h^{n}/\pi^{n}$, $d^{n}p/h^{n}$ and $h$ alone in a denominator are shapes, and the 1 210
+sites they exposed are now countable, 417 of them written.
 (1) **Class C's eleven remaining one- and two-site files**, the cheapest anywhere: `fock-space-and-creation-annihilation-operators` is one site, and five pairs are one site per side.
 (2) **Class C's $h$-product pages**, sixty-four files, all plain arithmetic: `h\,c\to1`, `h\,f\to f`, `h\,\nu\to\nu`,
 `2\pi h\to2\pi`, with the Zeeman and oscillator idiom $-\frac{hf_{\mathrm{frq}}}{2}\to-\frac{f_{\mathrm{frq}}}{2}$
-as the model. (3) **Class C's constant in a denominator**, where the fold multiplies: $e^{iS/\hbar}\to e^{2\pi iS}$.
-(4) **Class C's seven power-counting pages last**, because $\hbar^{L}$ is an order label and the prose, not the
-arithmetic, decides what they print. (5) **Internal class D3's twelve constant-only files**, then D2's fourteen, then
-D1's nineteen. (6) **Class A's fifty-six pairs and B's ninety-seven**, untouched since the fifteenth session and still
-the bulk of the work: 4 319 unit numbers at the baseline count. (7) **The seven sentence-only files**, each needing the
+as the model. (3) ~~**Class C's constant in a denominator**~~ — **done** in the twenty-third session, 391 sites of it; what remains
+in the family is the reading, not the substitution. (4) **Class C's four power-counting pages last**, because
+$\hbar^{L}$ is an order label and the prose, not the arithmetic, decides what they print. (5) **Internal class D3's twelve constant-only files**, then D2's fourteen, then
+D1's nineteen. (6) **Class A's fifty-two pairs and B's one hundred and one**, untouched since the fifteenth session and still
+the bulk of the work: 2 369 unit numbers in A alone at the twenty-third session's count. (7) **The seven sentence-only files**, each needing the
 sentence at the first Planck number and nothing else.
 
 **What this session changed about the shape of the queue.** The instrument now sees `h c` without a thin space, so class
@@ -1306,9 +1357,9 @@ countings are the hard ones), and a small tail of $h^{2}$ under $d^{3}p$. **No p
 its claim except the seven power-counting pages and `the-chain-after-the-action-from-the-integral`.** That is the
 measure of how much of the corpus is arithmetic and how little is argument.
 
-**Where the queue stands after the twenty-second session.** *The counts in this block predate the two value passes;
-§*Status* supersedes them. A reads 56 pairs, B 97 and C 61 today.* Class A is 46 pairs and 2 408 units, unchanged: the two pairs
-edited in the session were a B and a clean one. Its head is the 41+ band, which begins at
+**Where the queue stands after the twenty-third session.** *The counts in this block predate the pass; §*Status*
+supersedes them. A reads 52 pairs, B 101 and C 69 today, and C carries 1 526 sites.* Class A is 52 pairs and 2 369
+units; eleven of its pairs moved in and out on the new shapes' account. Its head is the 41+ band, which begins at
 `the-landau-pole-triviality-and-vacuum-stability` (173) and `hadron-structure-from-qcd-the-bound-state-problem` (115);
 the 16–40 band is nineteen pairs from 28. **The 21–25 range is empty**, and the 6–15 band is still the two held pages of
 §*H* item 5. Class B (97 pairs today, untouched since the fifteenth session) and class C (61 pairs, 104 failing files) remain, and
@@ -1342,19 +1393,23 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 57 pairs, and the 16–40 band is the head
+### A. Physics, a unit shape and no $\hbar$ — 52 pairs, and the 16–40 band is the head
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 0 | 0 | 2 | 19 | 25 |
+| pairs | 1 | 5 | 2 | 18 | 26 |
 
-Measured at the twentieth session's head, on the hard flag. The one- and two-to-five bands are **empty**:
-`su4-fluid-equations-from-the-primordial-action` (1 hit) and `the-content-meter-and-the-size-of-the-truncation`
-(2 hits) were review-only and left the class with the definition switch, which is why the old row read 1 / 1. The
-6–15 band holds only the two held pages, and the
-16–40 band is where the unheld queue now begins.
+Measured at the twenty-third session's head, on the hard flag, on the union of both files: 2 369 unit numbers in 52
+pairs. The class gained a singleton and four two-to-five pairs that the new shapes reclassified out of C — a pair whose
+$\hbar$ is gone but whose `mc/h` was invisible sat in A already; a pair whose remaining $h$ is a denominator sat in C
+until the shape existed. **The bands are not a work estimate for the new arrivals**: those five pairs are one and two
+denominator sites each. The one- and two-to-five bands had been emptied by the definition switch —
+`su4-fluid-equations-from-the-primordial-action` and `the-content-meter-and-the-size-of-the-truncation` were
+review-only — and the new shapes put six pairs back in them. The 6–15 band holds only the two held pages, and the
+16–40 band is where the unheld queue begins.
 
-**No pair in this class has a single unit any more.** Nineteen singletons are closed: eleven migrated, seven that the
+**One pair in this class now has a single unit**, a denominator site the shapes exposed, and nineteen singletons
+before it were closed: eleven migrated, seven that the
 instrument had been falsely failing, and the last — `the-conformal-group-in-biquaternionic-form` — whose "unit" was the
 $C$ in $\tilde U_{\mathrm C}$, a table header's symbol column. The Lorentz force closed in the sixth session.
 
@@ -1366,20 +1421,20 @@ of them needed a claim rewritten as well, and §*Corrections* names them.
 
 **The six-to-fifteen band is now held shut**: its last two pairs are the two pages in §*H* item 5, `the-darwin-lagrangian` (6 units) and `electromagnetism-in-media` (10), and no other pair in the band remains. So the unheld queue's head is the 16–40 band, and the class cannot be advanced another pair without a decision on one of those two pages.
 
-**The remaining 66 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
+**The remaining 52 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
 not 63 operations. The 26 pairs in the 41+ band are the class's largest single item and its most uniform: they are the
 phenomenology series — running couplings, hadron structure, the Landau pole, the Lamb shift, the proton radius, the
 PMNS matrix, the tree amplitudes — where every page quotes its scales in $\mathrm{GeV}$ and $\mathrm{MeV}$ and the
 band counts the occurrences, not the difficulty.
 
-### B. Physics, a unit shape and $\hbar$ — 99 pairs, order inside the pair
+### B. Physics, a unit shape and $\hbar$ — 101 pairs, order inside the pair
 
 **$\hbar$ first, then the units, then the sentence.** The $\hbar$ pass rewrites displays, and the sentence must land at
 the first number of Planck units, which the rewrite can move; placing it first means moving it twice. Bands: 15 / 26 /
 36 / 26 / 12 over 1, 2–5, 6–15, 16–40, 41+ units. Fifteen single-unit pairs are the cheapest entry into this class,
 and they are the queue's next visible step after class A.
 
-### C. Physics, the action constant only — 61 pairs after three passes
+### C. Physics, the action constant only — 69 pairs after four passes
 
 **The convention is in §*The Five Replacements*, and it is now applied wherever the substitution is the whole job.**
 The constant is a *number* here, so every site is one of nine turns:
@@ -1395,6 +1450,7 @@ The constant is a *number* here, so every site is one of nine turns:
 | `\frac{h}{2\pi m}`, `\frac{h}{4\pi cM}`, `\frac{h}{2\pi 2}` | `\frac{1}{2\pi m}`, `\frac{1}{4\pi M}`, `\frac{1}{4\pi}` | **the constant over another symbol** — a factor $c$ in the denominator folds to $1$ |
 | `\frac{X}{2\,\frac{h}{2\pi}}`, `\frac{X}{4\pi\frac{h}{2\pi}}` | `\pi X`, `\frac{X}{2}` | **a fraction over a fraction** — the unreadable turn, folded |
 | `h\,c`, `h\,f`, `h\,\nu`, `2\pi h` | `1`, `f`, `\nu`, `2\pi` | **the constant written plainly** in a product |
+| `\frac{mc}{h}`, `e^{2\pi iS/h}`, `\frac{2\pi}{h}`, `\frac{h^{2}}{4\pi^{2}}` | `mc`, `e^{2\pi iS}`, `2\pi`, `\frac{1}{4\pi^{2}}` | **the constant alone in a denominator** — a deletion, not a factor, so it reads as one |
 
 **One turn stays unfolded.** $n\,\frac{1}{2\pi}$ is a coefficient times the printed value, not the product
 $2\pi\cdot1/(2\pi)$, and it is left as it stands. What must not survive is $1/(2\pi)$ *inside a denominator*: a
@@ -1405,9 +1461,10 @@ candidate text: the rules are checked by the same detector that will judge the p
 anticipate stops the file instead of half-converting it, and the brace count and the odd-`$` count must not move.
 Seventy-four slugs were held at that gate in the first pass, one hundred and fourteen files in the second, and none was
 patched. The second pass closed three held families — 95 sites of the constant over a symbol, 43 of the fraction over a
-fraction, 26 of the four-$\pi$ over a symbol — and left four: **the constant in a denominator** ($e^{iS/\hbar}$,
-$\frac{2\pi S}{h}$ — the inverse is $2\pi$, so the fold is a multiplication), **the power counting** ($\hbar^{L}$,
-$\hbar^{0}$, an order label), **$h^{2}$ or $h^{3}$ under a $d^{3}p$**, and **one page**
+fraction, 26 of the four-$\pi$ over a symbol — and the twenty-third session closed two more with shapes rather than
+rules: **the constant in a denominator** ($e^{iS/\hbar}$, $\frac{2\pi S}{h}$ — the inverse is $2\pi$, so the fold is
+a multiplication) and **$h^{2}$ or $h^{3}$ under a $d^{3}p$**, both now read with the exponent matched. Two families
+stay held: **the power counting** ($\hbar^{L}$, $\hbar^{0}$, an order label, four pages), and **one page**
 (`the-chain-after-the-action-from-the-integral`) whose claim is that $e^{iS/\hbar}$ and $e^{2\pi iS/h}$ are *one* symbol
 written twice — a substitution would quietly make the page's own comparison a tautology. That page is the class's
 authority case: the constant is not always a number to be spent, sometimes it is the thing being named.
@@ -1562,16 +1619,21 @@ brace is unbalanced, no `$` is odd: it was found by the KaTeX span check and by 
 the corpus (`grep -rlP '\x0c'` returns that file and three committed archives). A display is checked by being rendered,
 not by being counted.
 
-**And the sweep cannot see the constant when it is an exponent, a bare divisor, or a coefficient.** This is the largest
-opening left, measured in the twenty-second session. The action rule needs an $h$ that is *followed* by a product
-($hc$, $hf$, $h\nu$) or wrapped as $\frac{h}{2\pi}$; it does not see $h^{2}$, $d^{4}p/h^{4}$, $\nu_m=mc/h$, or
-$\vec p^{2}/(h^{2}/4\pi^{2})$. `the-klein-gordon-propagator…` was edited from a two-site reading and **passed with
-about twenty $h$'s still in it**, which is the worst kind of pass: it moves the file into "clean" while the page still
-divides by the constant. A grep bound over the physics pairs is 1 214 `h^{n}`, 384 `/h` and 2 614 `h}` (overlapping),
-with **282 sweep-clean files** carrying at least one — but the same patterns fire on the quaternion unit $h$
-($(j+hk)^{2}$), the Higgs field ($(v+h)^{6}$) and $\vec h_\Psi$, so the three exclusions must be built before the
-count is a number rather than a lead. Until then, **a class-C page whose text contains `h^` or `mc/h` is not done at
-nine zeros**, and the runbook's §*C* third held family is the queue.
+**And the sweep could not see the constant when it was an exponent, a bare divisor, or a coefficient — until the
+twenty-third session, which built the three shapes.** `the-klein-gordon-propagator…` had been edited from a two-site
+reading and **passed with about twenty $h$'s still in it**, which is the worst kind of pass: it moves the file into
+"clean" while the page still divides by the constant. The shapes now read $h^{n}/\pi^{n}$ with exponents matched,
+$d^{n}p/h^{n}$, and $h$ alone in a denominator ($\frac{X}{h}$ and $X/h$, exponent included), with the exclusions the
+grep could not supply: the quaternion unit ($(j+hk)^{2}$), the Higgs field ($(v+h)^{6}$), $\vec h_\Psi$, and — found
+by the renderer, not by design — the numerical step in $\operatorname{Im}f(x+ih)/h$. The corpus gained **1 210
+invisible sites** the day the shapes went in. **A class-C page is still not done at nine zeros** without the read of
+§*C*, but the instrument no longer reports a page clean while it prints `mc/h`.
+
+**The residual blind spots, named.** Four constants can be hidden in shapes the sweep does not count: a letter
+swallowing the constant when the writing is repaired (`\piS`, a double superscript — found by the renderer only, four
+cases in one session); the step size $h$ of a numerical derivative, deliberately unread; $\hbar^{L}$ as an order
+label, read page by page; and a logarithm's argument, which is the next paragraph. Each is a reason the renderer and
+the value scan stay in the gate.
 
 **And the sweep cannot see a dimensionful number whose unit is not written.** A logarithm's argument is the standing
 example: `\ln(91.2/0.087)` is two energies with no token and no shape. The check that finds it is a **value scan** — the
@@ -1591,7 +1653,8 @@ because it was force-added. A report that exists on one disk is not an audit tra
 
 1. A, band by band — S is closed, and so are the class-A singletons, the whole two-to-five band and now the
    six-to-fifteen band **by hold**: its last two pairs are the held darwin and `electromagnetism-in-media` pages.
-   The unheld queue's head is therefore the **16–40 band** (42 pairs), largest and most uniform, and the 41+ band
+   The unheld queue's head is therefore the **16–40 band** (18 pairs after the twenty-third session's recount, and
+   it was 42 before the new shapes reclassified four of its pairs into the two-to-five band), and the 41+ band
    (26) behind it. Five of the 6–15 band's nineteen closed in the thirteenth session
    (`the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds`, `the-yukawa-sector…`, the field strength, the
    Gell-Mann–Okubo pair, and `the-non-relativistic-limit…`, which is units-only and owes its $c$-pass — see item 5);
@@ -1680,6 +1743,11 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | the sentence is demanded by a file with no unit | the trigger is a hard unit shape, or a Planck number of the form $10^{-18}$ and beyond (or $10^{+30}$ and beyond); $10^{-15}$–$10^{-17}$ are float tolerances (`the-variation-in-frame-letters` was failing on $8.9\times10^{-16}$) |
 | "2226 files, 857 failing" beside a table of 1045 pairs | the **internal corpus** (137 files, 68 failing) is inside the file count and outside every pair; the queue table omitted it until this revision |
 | a subscript label is a unit | `S_{\text{min}}` is the minimum, not a minute: a `\text{...}` label in a subscript is skipped, and 3 files left the count |
+| the denominator rule reads `X/h` | it barred a letter before the slash, so `p/h`, `S/h`, `k/h` — 93 sites in 57 files — were never counted; the bar is now only on `)` |
+| `\operatorname{Im}f(x+ih)/h` is the constant in a denominator | it is a numerical step, and the rule deleted it; restored, and a numerator holding `(h` or `+ih)` is no longer read |
+| `/h^{2}` and `/h` fold the same way | folding `/h` alone left `v^{2}^{2}`, a double superscript the sweep scored zero; the rule now takes the exponent with the constant |
+| `\frac{2\pi}{h}S_W` folds to `2\piS_W` | a control word swallowed the following letter, an undefined sequence the sweep scored zero; a thin space is inserted when the numerator ends in a command and a letter follows |
+| `p\frac{2\pi}{h}` folds to `p2\pi` | it does, and it reads as one token; a thin space separates the factors, `p\,2\pi`, and a trailing constant is reordered, `2\pi S` not `S2\pi` |
 | "in second order" is a duration | an ordinal; the word rule asks whether the match is clause-final, and 2 pairs left the count |
 | a bare unit follows every math span | the unit must not be followed by `_`, `^`, `{` or `$`, which put it inside math; the `m` of `m_{\text{IR}}` and of `$m$` is a mass. An author's initial (`J. Fredsted`) is not a joule, and 3 files left the count |
 | "files failing 879" beside a JSON of 855 | the summary counted hard *hits*, one per line, and printed them as files. Four quantities are now printed separately and each file carries `fail` |
