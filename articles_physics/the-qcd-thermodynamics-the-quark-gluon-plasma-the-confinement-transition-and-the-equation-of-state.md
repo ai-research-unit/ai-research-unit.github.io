@@ -63,9 +63,9 @@ become the relevant variables.
 first order, and the Polyakov loop — the trace of the timelike Wilson line — is an exact order parameter, because the
 centre $\mathbb Z_3$ of $\mathrm{SU}(3)$ is an exact symmetry of the pure-gauge action at finite temperature. With
 quarks the centre symmetry is broken explicitly by the quark boundary conditions, the Polyakov loop ceases to be an
-order parameter, and the transition becomes a crossover. The crossover temperature is about $156\ \mathrm{MeV}$ at
+order parameter, and the transition becomes a crossover. The crossover temperature is about $5.098\times10^{-21}$ at
 the physical quark masses in the lattice calculation, and the chiral limit's own crossover is nearer
-$132\ \mathrm{MeV}$.
+$4.313\times10^{-21}$.
 
 **The two coincident crossovers.** The chiral crossover — where the condensate melts — and the deconfinement crossover
 sit at almost the same temperature. Whether they are one transition or two is a question the lattice answers by
@@ -169,15 +169,17 @@ section supplies both.
 
 ## The Transition, in Numbers
 
-**The pseudocritical temperature.** $T_c=156.5\pm1.5\ \mathrm{MeV}$ from the chiral susceptibility's peak, and a
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The pseudocritical temperature.** $T_c=\left(5.114\pm0.049\right)\times10^{-21}$ from the chiral susceptibility's peak, and a
 consistent value from the Polyakov loop's susceptibility. The two peaks coincide within errors, which is the statement
 that the chiral and deconfinement crossovers are one crossover.
 
-**The energy density.** $\epsilon_c\approx0.42\ \mathrm{GeV/fm}^3$ at the crossover, against the Stefan–Boltzmann value
-of about $12\ \mathrm{GeV/fm}^3$ at $T=300\ \mathrm{MeV}$. The rise spans a factor of thirty over a range of $100\
-\mathrm{MeV}$.
+**The energy density.** $\epsilon_c\approx5.794\times10^{-80}$ at the crossover, against the Stefan–Boltzmann value
+of about $1.656\times10^{-78}$ at $T=9.803\times10^{-21}$. The rise spans a factor of thirty over a range of
+$3.268\times10^{-21}$.
 
-**The width.** The crossover's width is about $20\ \mathrm{MeV}$ in temperature, and the pressure's rise is smooth. The
+**The width.** The crossover's width is about $6.535\times10^{-22}$ in temperature, and the pressure's rise is smooth. The
 width is the reason a precise $T_c$ requires a definition — the peak of a susceptibility — and the article says which.
 
 **The chiral condensate's behaviour.** $\langle\bar qq\rangle(T)$ falls from its vacuum value to about half at
@@ -249,7 +251,7 @@ are fitted, and it says so.
 $16+31.5=47.5$. The count matches the thermodynamic article's introduction and the plasma's measured pressure's
 high-temperature limit.
 
-**The $T_c$ check.** $156.5\pm1.5\ \mathrm{MeV}$ from two susceptibilities, consistent within errors. The check is the
+**The $T_c$ check.** $\left(5.114\pm0.049\right)\times10^{-21}$ from two susceptibilities, consistent within errors. The check is the
 coincidence of the chiral and deconfinement crossovers.
 
 **The trace-anomaly check.** $\Delta$'s peak value is about $4$ near $1.1T_c$, and its integral reproduces the vacuum
