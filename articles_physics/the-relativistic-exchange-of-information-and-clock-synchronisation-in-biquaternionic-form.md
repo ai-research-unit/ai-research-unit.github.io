@@ -296,7 +296,7 @@ r'_{t,B} - r'_{t,A} - \delta\tau
 \;\approx\; \int\frac{\vec v^2}{2c^2}\,dr'_t
 $$
 
-for a slow journey. For a clock whose velocity is $v(r'_t) = 0.8c\,\sin(2\pi r'_t/T)$ over a coordinate interval $T = 10$, which carries the clock away from $A$ and back to $A$ at $r'_t = T$, a direct quadrature gives $\delta\tau \approx 8.125496$, against the staying clock's $T = 10$: the travelled clock reads about $1.87$ units less. The two clocks meet again at the same event, so the deficit is a proper-time difference between two worldlines with the same endpoints and needs no synchronisation convention to be interpreted. The biquaternion content of the computation is that $\delta\tau$ is the integral of the biquaternion norm and is therefore automatically frame-independent; the twin effect is the statement that this invariant depends on the path, and not only on its endpoints.
+for a slow journey. For a clock whose velocity is $v(r'_t) = 0.8c\,\sin(2\pi\,r'_t/T)$ over a coordinate interval $T = 10$, which carries the clock away from $A$ and back to $A$ at $r'_t = T$, a direct quadrature gives $\delta\tau \approx 8.125496$, against the staying clock's $T = 10$: the travelled clock reads about $1.87$ units less. The two clocks meet again at the same event, so the deficit is a proper-time difference between two worldlines with the same endpoints and needs no synchronisation convention to be interpreted. The biquaternion content of the computation is that $\delta\tau$ is the integral of the biquaternion norm and is therefore automatically frame-independent; the twin effect is the statement that this invariant depends on the path, and not only on its endpoints.
 
 This is the **twin effect**, and it is a statement about worldlines, not about frames: the two clocks are not symmetric, because only one of them is accelerated in the sense of having a worldline that is not a single inertial straight line. The inertial worldline between two timelike-separated events maximizes the proper time, which is the reverse triangle inequality for the Minkowski biquaternion norm; the elementary return-to-origin case is the inequality displayed above. The general statement is standard, and the companion article *Relativistic Mechanics in Biquaternionic Form* records the proper-time integral from which it follows.
 
@@ -311,19 +311,19 @@ In an inertial frame the radar method is transitive: if the clock at $B$ is sync
 Consider light travelling around a circular loop of radius $R$ on a platform that rotates with angular velocity $\Omega$ about the normal to the loop. In the inertial frame the light travels at $c$ in both senses, but the two beams must traverse different path lengths, because the platform moves while they propagate. To first order in $\Omega R/c$ the co-rotating beam takes
 
 $$
-r'_{t,+} = \frac{2\pi R}{c - \Omega R},
+r'_{t,+} = \frac{2\pi\,R}{c - \Omega R},
 \qquad
-r'_{t,-} = \frac{2\pi R}{c + \Omega R}
+r'_{t,-} = \frac{2\pi\,R}{c + \Omega R}
 $$
 
 for the counter-rotating beam, and the difference is
 
 $$
-\delta r'_t = r'_{t,+} - r'_{t,-} = \frac{4\pi R^2\,\Omega}{c^2}\left(1 + O\!\left(\frac{\Omega^2R^2}{c^2}\right)\right)
+\delta r'_t = r'_{t,+} - r'_{t,-} = \frac{4\pi\,R^2\,\Omega}{c^2}\left(1 + O\!\left(\frac{\Omega^2R^2}{c^2}\right)\right)
 = \frac{4\,\vec\Omega\cdot\vec A}{c^2},
 $$
 
-where $\vec A = \pi R^2\,\vec u_{\mathrm s}$ is the vector area of the loop. For $R = 2.4683\times10^{34}$ and $\Omega = 1.3514\times10^{-43}$ direct evaluation gives $\delta r'_t \approx 1.0345\times10^{27}$, corresponding to an optical phase $2\pi c\,\delta r'_t/\lambda \approx 0.416$ at $\lambda = 1.5619\times10^{28}$; the first-order formula reproduces the exact round-trip difference to better than one part in $10^{7}$, the residual being floating-point cancellation in the difference of the two nearly equal times.
+where $\vec A = \pi\,R^2\,\vec u_{\mathrm s}$ is the vector area of the loop. For $R = 2.4683\times10^{34}$ and $\Omega = 1.3514\times10^{-43}$ direct evaluation gives $\delta r'_t \approx 1.0345\times10^{27}$, corresponding to an optical phase $2\pi\,c\,\delta r'_t/\lambda \approx 0.416$ at $\lambda = 1.5619\times10^{28}$; the first-order formula reproduces the exact round-trip difference to better than one part in $10^{7}$, the residual being floating-point cancellation in the difference of the two nearly equal times.
 
 The consequence for clock synchronisation is immediate. Take a ring of clocks around the loop and synchronise each neighbouring pair by the Einstein rule, going once around in one direction; then the closure of the chain disagrees with the initial clock by $\delta r'_t$, and synchronising in the opposite direction gives the opposite disagreement. There is no assignment of clock readings that is Einstein-synchronised around both directions at once, so **Einstein synchronisation on a rotating platform is not transitive**. The exchange of information is perfectly well defined for every pair, and the round-trip times are measurable; what fails is the global conversion of the round-trip data into a single-valued time coordinate. On a rotating platform the failure is physical and not merely a convention, because the two directions are physically distinguishable by the interference of the two beams. The effect is the standard Sagnac effect, and its relativistic treatment is cited below.
 
