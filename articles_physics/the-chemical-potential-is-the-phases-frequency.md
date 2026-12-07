@@ -107,7 +107,7 @@ $$
 
 This is Euler's theorem on a function homogeneous of degree one in the extensive data, and the field-theoretic content is that the action's density carries no length scale except the mass. A scale-invariant fluid saturates it with $w_{\mathrm{fl}}=3p_{\mathrm{th}}$ and $\mu_{\mathrm{chm}}n_{\mathrm{num}}=0$, the radiation check the local-state article performs; a massive fluid carries the mass in $\mu_{\mathrm{chm}}$, which is why $\mu_{\mathrm{chm}}$ has a rest-energy offset at zero temperature.
 
-The offset, stated so that it is not mistaken for an error. For a non-relativistic condensate the frequency $\omega_\mu$ is measured from the rest energy, and $\mu_{\mathrm{chm}}=mc^{2}+\frac{1}{2\pi}\omega_\mu$ with $\omega_\mu$ the non-relativistic frequency. The corpus's mass wave number $2\pi\nu_m=2\pi\,mc$ is exactly this offset written as a rate, which is why the mass term in the density is the same object as the zero of the chemical potential. A reader who forgets the offset finds $\mu_{\mathrm{chm}}=mc^{2}$ for a fluid at rest and concludes that the pressure is nonzero at zero temperature.
+The offset, stated so that it is not mistaken for an error. For a non-relativistic condensate the frequency $\omega_\mu$ is measured from the rest energy, and $\mu_{\mathrm{chm}}=m+\frac{1}{2\pi}\omega_\mu$ with $\omega_\mu$ the non-relativistic frequency. The corpus's mass wave number $2\pi\nu_m=2\pi\,m$ is exactly this offset written as a rate, which is why the mass term in the density is the same object as the zero of the chemical potential. A reader who forgets the offset finds $\mu_{\mathrm{chm}}=m$ for a fluid at rest and concludes that the pressure is nonzero at zero temperature.
 
 Consistency with the state's count. Euler's relation and Gibbs–Duhem are two statements about one potential, so they are not independent — the third test of the local-state article, integrability, is the statement that they are the same. Because $\mu$ is a derivative of the configuration and not a datum, the two relations constrain nothing that the field did not already fix; they are identities of the state, and that is why a fluid whose pressure is fitted rather than derived violates a Maxwell relation somewhere.
 
@@ -142,11 +142,11 @@ The identification gives no equation of state, no value, no new conservation law
 | $\theta_{\mathrm{pha}}=2\pi S$ | The phase angle, dimensionless |
 | $\omega_\mu=-\partial_{t'}\theta_{\mathrm{pha}}$ | The phase's frequency, in inverse seconds |
 | $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_\mu$ | The chemical potential, an energy per particle |
-| $\partial_{t'}=c\,\partial_{r'_t}$ | The derivative with respect to the time $t'=r'_t/c$ |
+| $\partial_{t'}=\partial_{r'_t}$ | The derivative with respect to the time $t'=r'_t$ |
 | $\beta=\frac{1}{2\pi k_BT}$ | The thermal period, a time; the circumference of the imaginary-time circle |
 | $\beta\omega_\mu=\frac{\mu_{\mathrm{chm}}}{k_BT}$ | The twist of the thermal circle's boundary condition; the fugacity's exponent |
 | $e^{-\mu_{\mathrm{chm}}/(k_BT)}$ | The fugacity; the phase's multiplier on one turn of the thermal circle |
-| $2\pi\nu_m=2\pi\,mc$ | The mass wave number as a rate; the rest-energy offset of $\mu_{\mathrm{chm}}$ |
+| $2\pi\nu_m=2\pi\,m$ | The mass wave number as a rate; the rest-energy offset of $\mu_{\mathrm{chm}}$ |
 | $w_{\mathrm{fl}},p_{\mathrm{th}},s_{\mathrm{ent}},n_{\mathrm{num}}$ | Energy density, thermal pressure, entropy density, number density |
 | $n_{\mathrm{num}}=\rho_{\mathrm{num}}$ | The identification at rest, where the proper density is the number density |
 

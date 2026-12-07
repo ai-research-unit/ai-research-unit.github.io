@@ -39,16 +39,16 @@ The corner's Ampère law does not approximate Maxwell's; it *asserts* that the c
 
 ### 3. Infinite signal speed, no waves
 
-The equations are elliptic: $\nabla^{2}\phi=-\rho/\epsilon_0$ has no $\partial_t^{2}$ term and no propagating solutions. The Coulomb and Biot–Savart fields respond instantaneously, and the Liénard–Wiechert retardation, the $t-r/c$ argument, becomes $t$. The limit $c\to\infty$ is singular: hyperbolic becomes elliptic.
+The equations are elliptic: $\nabla^{2}\phi=-\rho/\epsilon_0$ has no $\partial_t^{2}$ term and no propagating solutions. The Coulomb and Biot–Savart fields respond instantaneously, and the Liénard–Wiechert retardation, the $t-r$ argument, becomes $t$. The limit of infinite signal speed is singular: hyperbolic becomes elliptic.
 
 ### 4. Where it is exact, and where it fails
 
 | statement | corner | validity |
 |---|---|---|
-| DC circuit | Kirchhoff's node law | error $\sim(v)^{2}\sim10^{-23}$ for a drift velocity of $3.3\times10^{-12}\,c$ |
+| DC circuit | Kirchhoff's node law | error $\sim(v)^{2}\sim10^{-23}$ for a drift velocity of $3.3\times10^{-12}$ |
 | magnetostatics | Biot–Savart | same |
 | charging capacitor | $\nabla\!\cdot\!\mathbf j\neq0$ | no solution; the displaced term is the repair |
-| antenna | no radiation | the $1/c^{3}$ field is omitted |
+| antenna | no radiation | the $v^{3}$ field is omitted |
 
 The capacitor is the cleanest counterexample, and it is a counterexample to the field equation, not to the circuit approximation.
 

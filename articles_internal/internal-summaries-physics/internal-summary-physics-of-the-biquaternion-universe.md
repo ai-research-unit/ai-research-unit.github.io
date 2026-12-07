@@ -82,23 +82,23 @@ $$
 $$
 
 $$
-\langle d\tilde R_\Phi\rangle_{\natural}=-(dr'_t)^2+dr_x^2+dr_y^2+dr_z^2\quad\text{with } Q_t=icr'_t,
+\langle d\tilde R_\Phi\rangle_{\natural}=-(dr'_t)^2+dr_x^2+dr_y^2+dr_z^2\quad\text{with } Q_t=ir'_t,
 $$
 
 $$
 \langle d\tilde Q_\Psi\rangle_{\natural}=dq_t^2-(dq'_x)^2-(dq'_y)^2-(dq'_z)^2 .
 $$
 
-**The one substitution.** Writing $Q_t=ict'$ and $Q_k=ix'_k$ on $\mathbb{B}_{\Phi}$ turns the positive-definite tuple $(ct',x',y',z')$ into the Minkowski interval; the four coordinates of the tuple never change sign, and no index is raised or lowered. The material reading writes
+**The one substitution.** Writing $Q_t=it'$ and $Q_k=ix'_k$ on $\mathbb{B}_{\Phi}$ turns the positive-definite tuple $(t',x',y',z')$ into the Minkowski interval; the four coordinates of the tuple never change sign, and no index is raised or lowered. The material reading writes
 
 $$
-\tilde R_\Phi=i c t'\,e_t+x'\,\vec e_x+y'\,\vec e_y+z'\,\vec e_z ,
+\tilde R_\Phi=i t'\,e_t+x'\,\vec e_x+y'\,\vec e_y+z'\,\vec e_z ,
 $$
 
-while the informational reading keeps reality on $ct'$ and puts $i$ on the space:
+while the informational reading keeps reality on $t'$ and puts $i$ on the space:
 
 $$
-\tilde H_\Psi=ct'\,e_t+i(x'\vec e_x+y'\vec e_y+z'\vec e_z).
+\tilde H_\Psi=t'\,e_t+i(x'\vec e_x+y'\vec e_y+z'\vec e_z).
 $$
 
 **The temptation to refuse.** Absorbing the $i$ into $g=\mathrm{diag}(-1,1,1,1)$ recovers the textbook Clifford metric $\{\gamma'_{\imath},\gamma'_{\jmath}\}=2g_{{\imath}{\jmath}}I_4$ with $\gamma'=i\gamma$, and it is equivalent. The article lists seven costs of that choice; the decisive one is that the sign stops being auditable by squaring.
@@ -182,7 +182,7 @@ $$
 \langle\tilde U\tilde R\tilde U^{*}\rangle_{\natural}=\langle\tilde U\rangle_{\natural}\langle\tilde R\rangle_{\natural}\langle\tilde U^{*}\rangle_{\natural}=\langle\tilde R\rangle_{\natural}.
 $$
 
-**The consequence.** The Lorentz group is not assumed and then represented; it is the group of the algebra's own norm. The interval, the light cone, the four-velocity with $\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=-c^{2}$, and the field strength are chapters of the same multiplication table. The electric and magnetic parts of a field are the two halves of a bivector, not two vectors glued by a tensor.
+**The consequence.** The Lorentz group is not assumed and then represented; it is the group of the algebra's own norm. The interval, the light cone, the four-velocity with $\langle\tilde U_{\mathrm{lor}}\rangle_{\natural}=-1$, and the field strength are chapters of the same multiplication table. The electric and magnetic parts of a field are the two halves of a bivector, not two vectors glued by a tensor.
 
 **Source.** `articles_physics/why-biquaternions.md`, `articles_physics/the-lorentz-group-as-biquaternion-norm-automorphisms.md`.
 
@@ -276,7 +276,7 @@ $$
 Read on $\mathbb{B}_{\Phi}$, the trace is energy and the norm is mass; read on $\mathbb{B}_{\Psi}$, the trace is normalisation and the norm is information:
 
 $$
-\operatorname{Tr}\tilde P_\Phi=2iE/c,\qquad \langle\tilde P_\Phi\rangle_{\natural}=-m^{2}c^{2},
+\operatorname{Tr}\tilde P_\Phi=2iE,\qquad \langle\tilde P_\Phi\rangle_{\natural}=-m^{2},
 $$
 
 $$
@@ -286,7 +286,7 @@ $$
 **The non-trivial part.** Energy is conserved and frame-dependent; mass is conserved and frame-independent. Mass is non-additive because of the cross term:
 
 $$
-E=mc^{2}\cosh\theta_{\mathrm{rpd}} .
+E=m\cosh\theta_{\mathrm{rpd}} .
 $$
 
 **The verdict on $h_0$.** The corpus has no quantum of information. The four candidate readings of a constant $h_0$ are examined and none is kept.
@@ -298,7 +298,7 @@ $$
 One polynomial on two planes:
 
 $$
-\mathcal{N}=\langle\tilde Q\rangle_{\natural}=-m^{2}c^{2}\ \text{on }\mathbb{B}_{\Phi},\qquad
+\mathcal{N}=\langle\tilde Q\rangle_{\natural}=-m^{2}\ \text{on }\mathbb{B}_{\Phi},\qquad
 \mathcal{N}=\tfrac14\bigl(1-|\vec s_\Psi|^{2}\bigr)\ \text{on }\mathbb{B}_{\Psi}.
 $$
 

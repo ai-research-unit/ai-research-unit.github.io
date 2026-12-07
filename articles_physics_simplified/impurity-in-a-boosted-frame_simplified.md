@@ -31,7 +31,7 @@ $$
 \bigl\lvert N\bigl(\tilde U\tilde Q\tilde U^{*}\bigr)-N(\tilde Q)\bigr\rvert\le4.1\times10^{-15}
 $$
 
-on five hundred random pairs, and $1.4\times10^{-14}$ along a one-parameter path of forty-nine rapidities. Structural: the congruence preserves $N$ because $\lvert\tilde U\rvert=1$, and $N$ is the Minkowski length of $(\tfrac12t,\tfrac12\vec s)$ up to a quarter. The mirror of mass is exact: in the material sector the Lorentz invariant is $m^{2}c^{2}$, the momentum biquaternion's norm; in the informational sector it is $N$, the state biquaternion's norm — neither frame-dependent, both quadratic, both fixing a hyperboloid, $N=\mathrm{const}$ saying the state lies on a sphere of the ball as $m=\mathrm{const}$ says the momentum lies on a mass shell.
+on five hundred random pairs, and $1.4\times10^{-14}$ along a one-parameter path of forty-nine rapidities. Structural: the congruence preserves $N$ because $\lvert\tilde U\rvert=1$, and $N$ is the Minkowski length of $(\tfrac12t,\tfrac12\vec s)$ up to a quarter. The mirror of mass is exact: in the material sector the Lorentz invariant is $m^{2}$, the momentum biquaternion's norm; in the informational sector it is $N$, the state biquaternion's norm — neither frame-dependent, both quadratic, both fixing a hyperboloid, $N=\mathrm{const}$ saying the state lies on a sphere of the ball as $m=\mathrm{const}$ says the momentum lies on a mass shell.
 
 The prohibition has content: $N\ge0$ for every state and $N=0$ exactly on the pure ones, so no boost turns a mixed state into a pure one, or a pure one into a mixed one; at three rapidities a pure state gives $\lvert\vec s'\rvert=1.000000000000000$ with $N'$ at the $10^{-17}$ level and of either sign, the arithmetic zero.
 

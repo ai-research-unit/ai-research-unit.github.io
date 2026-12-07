@@ -9,9 +9,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-m a_{\mu}=F_{\mu}^{\ \mathrm{ext}}+\frac{e^{2}}{6\pi}\Bigl(\ddot a_{\mu}+\frac{a^{2}}{c^{2}}a_{\mu}\Bigr),
+m a_{\mu}=F_{\mu}^{\ \mathrm{ext}}+\frac{e^{2}}{6\pi}\Bigl(\ddot a_{\mu}+a^{2}a_{\mu}\Bigr),
 \qquad
-\tau_{0}=\frac{e^{2}}{6\pi mc^{3}}=6.27\times10^{-24}\ \mathrm s,
+\tau_{0}=\frac{e^{2}}{6\pi m}=6.27\times10^{-24}\ \mathrm s,
 \qquad
 a(t)\propto e^{t/\tau_{0}}
 \;}
@@ -30,14 +30,14 @@ A second-order equation needs position and velocity; the ALD equation needs the 
 $$
 a(t)=a(0)e^{t/\tau_{0}},
 \qquad
-\tau_{0}=\frac{e^{2}}{6\pi mc^{3}}=\frac{2r_e}{3c}=6.27\times10^{-24}\ \mathrm s .
+\tau_{0}=\frac{e^{2}}{6\pi m}=\frac{2r_e}{3}=6.27\times10^{-24}\ \mathrm s .
 $$
 
 A switched-on force also produces pre-acceleration over a time $\tau_{0}$. Both are properties of the equation's order, not of the size of $e^{2}$.
 
 ### 3. The size is the clue
 
-$c\tau_{0}=4.640\times10^{19}$, two thirds of $r_e=6.955\times10^{19}$. The acausality lives below any structure the classical theory resolves, which says the equation is being used outside its domain. The runaway frequencies, $1/\tau_{0}=2.162\times10^{-20}$, correspond to $1/(2\pi\tau_{0})=3.431\times10^{-21}$, above the pair threshold: the pathological modes are at energies where the point description has already failed.
+$\tau_{0}=4.640\times10^{19}$, two thirds of $r_e=6.955\times10^{19}$. The acausality lives below any structure the classical theory resolves, which says the equation is being used outside its domain. The runaway frequencies, $1/\tau_{0}=2.162\times10^{-20}$, correspond to $1/(2\pi\tau_{0})=3.431\times10^{-21}$, above the pair threshold: the pathological modes are at energies where the point description has already failed.
 
 ### 4. Quantisation does not cure it
 
@@ -62,12 +62,12 @@ Density, Liénard–Wiechert field, self-force, equation of motion, trajectory: 
 
 ### 8. The subtraction is of the mass
 
-The electromagnetic mass diverges as $e^{2}/(rc^{2})$, and the observed mass is bare plus that piece: a classical subtraction, predating the quantum theory, with the same finite residue. The regulator is either an extended charge (with a light-crossing acausality) or order reduction (with a small violation of the exact solutions); neither is a quantum. Both pathologies scale with $\tau_{0}=4.640\times10^{19}$, which the action quantum does not enter.
+The electromagnetic mass diverges as $e^{2}/r$, and the observed mass is bare plus that piece: a classical subtraction, predating the quantum theory, with the same finite residue. The regulator is either an extended charge (with a light-crossing acausality) or order reduction (with a small violation of the exact solutions); neither is a quantum. Both pathologies scale with $\tau_{0}=4.640\times10^{19}$, which the action quantum does not enter.
 
 | quantity | value |
 |---|---|
 | $\tau_{0}$ | $4.640\times10^{19}$ |
-| light-crossing of $r_e$ | $r_e/c=6.955\times10^{19}$ |
+| light-crossing of $r_e$ | $r_e=6.955\times10^{19}$ |
 | order of the self-force | $e^{2}$, no action quantum |
 | cure | extended charge or order reduction |
 | cure's status | regularisation, not quantisation |
@@ -83,7 +83,7 @@ The electromagnetic mass diverges as $e^{2}/(rc^{2})$, and the observed mass is 
 
 1. The radiation-reaction force is of order $e^{2}$ and contains no action quantum, so the corner keeps it.
 2. Its third derivative gives a runaway $e^{t/\tau_{0}}$ and pre-acceleration over $\tau_{0}=4.640\times10^{19}$.
-3. The acausal region, $c\tau_{0}=4.640\times10^{19}$, is smaller than the classical electron radius, so the point description is out of its domain there.
+3. The acausal region, $\tau_{0}=4.640\times10^{19}$, is smaller than the classical electron radius, so the point description is out of its domain there.
 4. Quantisation changes the algebra and the interpretation of the trajectory but not the equation's order; the classical limit restores the same term.
 5. Regularisation by an extended charge removes the runaway, and the quantum supplies the radius at the Compton wavelength.
 

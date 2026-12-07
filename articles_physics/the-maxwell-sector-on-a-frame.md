@@ -11,7 +11,7 @@ The answer is the sharpest negative result in the section, and it is worth stati
 
 Three findings, and the numbers are given below.
 
-**The flat construction is exact.** On the flat frame $\Pi$ reproduces $-\frac{1}{2}\tilde F\tilde F^{*}$'s components: $\Pi_{00}=-W$, $\Pi_{0\jmath}=+\tfrac{1}{c}S_{\jmath}$, $\Pi_{\jmath0}=-\tfrac{1}{c}S_{\jmath}$, $\Pi_{\jmath\imath}=-\sigma_{\jmath\imath}$, with $\sigma$ the Maxwell stress. Entrywise, $\Pi$ and the metric stress differ by a sign that depends only on which slots carry the time index; the ratio is exactly $+1$ or $-1$ in every entry, verified on a field with $\vec E=(0.7,-0.3,0.5)$ and $\vec B=(0.2,0.9,-0.4)$.
+**The flat construction is exact.** On the flat frame $\Pi$ reproduces $-\frac{1}{2}\tilde F\tilde F^{*}$'s components: $\Pi_{00}=-W$, $\Pi_{0\jmath}=+S_{\jmath}$, $\Pi_{\jmath0}=-S_{\jmath}$, $\Pi_{\jmath\imath}=-\sigma_{\jmath\imath}$, with $\sigma$ the Maxwell stress. Entrywise, $\Pi$ and the metric stress differ by a sign that depends only on which slots carry the time index; the ratio is exactly $+1$ or $-1$ in every entry, verified on a field with $\vec E=(0.7,-0.3,0.5)$ and $\vec B=(0.2,0.9,-0.4)$.
 
 **The transport fails, and by leg lengths.** On a diagonal frame with leg scales $(1.07,1.03,0.97,1.05)$ the ratio $\Pi/T$ takes values of modulus between $1.10$ and $1.65$; on a general non-diagonal frame the modulus ranges from $0.43$ to $1.94$, with two entries falling below unity. The ratio is not constant because $\Pi$ and $T$ depend on the legs differently, and the spread grows with the leg scales.
 
@@ -23,7 +23,7 @@ Three findings, and the numbers are given below.
 
 The conventions are the preceding articles' and the electromagnetic ones are the corpus's, quoted here so that the comparison is checkable.
 
-The field strength is the pure vector $\tilde F=i\vec E-c\vec B\in\mathbb{B}$ with real $\vec E$ and $\vec B$, so that in the biquaternion's four slots $F_0=0$ and $F_k=iE_k-cB_k$. Its Hermitian conjugate is $\tilde F^{*}=i\vec E+c\vec B$, obtained from $\tilde F^{\natural}=-\tilde F$ by the complex conjugation that leaves $\vec E,\vec B$ real. The units are $e_{\imath}\in\{e_t,\vec e_x,\vec e_y,\vec e_z\}$, the material basis's first four elements with $e_t$ written for the identity.
+The field strength is the pure vector $\tilde F=i\vec E-\vec B\in\mathbb{B}$ with real $\vec E$ and $\vec B$, so that in the biquaternion's four slots $F_0=0$ and $F_k=iE_k-B_k$. Its Hermitian conjugate is $\tilde F^{*}=i\vec E+\vec B$, obtained from $\tilde F^{\natural}=-\tilde F$ by the complex conjugation that leaves $\vec E,\vec B$ real. The units are $e_{\imath}\in\{e_t,\vec e_x,\vec e_y,\vec e_z\}$, the material basis's first four elements with $e_t$ written for the identity.
 
 The frame is $\tilde E_{\Phi,\imath}$ with Gram matrix $g_{\imath\jmath}$ and inverse $G_{\imath\jmath}$, as in the preceding articles. The frame's legs in the algebra are
 
@@ -40,10 +40,10 @@ W=\tfrac12\left(\epsilon\vec E^{2}+\mu^{-1}\vec B^{2}\right),
 \qquad
 \vec S=\vec E\times\vec H,
 \qquad
-\sigma_{\imath\jmath}=E_{\imath}E_{\jmath}+c^{2}B_{\imath}B_{\jmath}-W\delta_{\imath\jmath},
+\sigma_{\imath\jmath}=E_{\imath}E_{\jmath}+B_{\imath}B_{\jmath}-W\delta_{\imath\jmath},
 $$
 
-with $c=1$ and $\epsilon=\mu=1$ below, so that $W=\tfrac12(\vec E^{2}+\vec B^{2})$ and $\vec S=\vec E\times\vec B$. **The indices.** The corpus's flat construction is a mixed array: the time slot carries the $i$ of $Q_t=iq'_{t}$ once when a single index is temporal and $i^{2}=-1$ when both are, which is why $\Pi$ is not symmetric as written and why the corpus says a dressing by that $i^{2}$ is needed. The metric stress $T_{\imath\jmath}$ is the all-low symmetric tensor.
+with $\epsilon=\mu=1$ below, so that $W=\tfrac12(\vec E^{2}+\vec B^{2})$ and $\vec S=\vec E\times\vec B$. **The indices.** The corpus's flat construction is a mixed array: the time slot carries the $i$ of $Q_t=iq'_{t}$ once when a single index is temporal and $i^{2}=-1$ when both are, which is why $\Pi$ is not symmetric as written and why the corpus says a dressing by that $i^{2}$ is needed. The metric stress $T_{\imath\jmath}$ is the all-low symmetric tensor.
 
 ## The Construction and Its Flat-Frame Content
 
@@ -139,8 +139,8 @@ The physics that survives the passage is worth more than the algebra that does n
 
 | symbol | meaning |
 | --- | --- |
-| $\tilde F=i\vec E-c\vec B$ | field-strength biquaternion |
-| $\tilde F^{*}=i\vec E+c\vec B$ | Hermitian conjugate |
+| $\tilde F=i\vec E-\vec B$ | field-strength biquaternion |
+| $\tilde F^{*}=i\vec E+\vec B$ | Hermitian conjugate |
 | $e_{\imath}$ | the units $e_t,\vec e_x,\vec e_y,\vec e_z$ |
 | $\Pi_{\imath\jmath}$ | $\tfrac12\mathrm{Sc}(\tilde F e_{\imath}\tilde F^{*}e_{\jmath})$, the flat-frame bilinear |
 | $W$ | $\tfrac12(\epsilon E^{2}+\mu^{-1}B^{2})$, the energy density |

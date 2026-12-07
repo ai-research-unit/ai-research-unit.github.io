@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-mass-shell-and-the-scalar-part.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** One quadratic form, $\mathcal{N}(\tilde Q)=\mathrm{Re}\sum_{\imath}q_{\imath}^{2}$ (the real part of the sum of the four squared coefficients $q_{\imath}$), is $-m^{2}c^{2}$ on the material plane and $\tfrac14(1-\lvert\vec s\rvert^{2})$ on the informational plane, and a congruence — the map $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ (the frame action, with ${}^{*}$ the Hermitian conjugation) — preserves $\mathcal{N}$ and moves twice the scalar part $2\,\mathrm{Sc}$ in both sectors without exception; so in the material sector the definition and the group pin the same coordinate, while in the informational sector they pin different ones, and that asymmetry is the article's whole subject.
+**Claim.** One quadratic form, $\mathcal{N}(\tilde Q)=\mathrm{Re}\sum_{\imath}q_{\imath}^{2}$ (the real part of the sum of the four squared coefficients $q_{\imath}$), is $-m^{2}$ on the material plane and $\tfrac14(1-\lvert\vec s\rvert^{2})$ on the informational plane, and a congruence — the map $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ (the frame action, with ${}^{*}$ the Hermitian conjugation) — preserves $\mathcal{N}$ and moves twice the scalar part $2\,\mathrm{Sc}$ in both sectors without exception; so in the material sector the definition and the group pin the same coordinate, while in the informational sector they pin different ones, and that asymmetry is the article's whole subject.
 
 ## The Load-Bearing Ideas
 
@@ -15,29 +15,29 @@ $$
 \mathcal{N}=\tfrac14-\tfrac14\lvert\vec s_{\Psi}\rvert^{2},
 $$
 
-which is the impurity: at most $\tfrac14$, and zero on the pure states. On the material plane $q_0=iE/c$ and $q_j=p_j$, so
+which is the impurity: at most $\tfrac14$, and zero on the pure states. On the material plane $q_0=iE$ and $q_j=p_j$, so
 
 $$
-\mathcal{N}=-\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2}=-m^{2}c^{2},
+\mathcal{N}=-E^{2}+\lvert\vec p\rvert^{2}=-m^{2},
 $$
 
-minus the mass shell (with $E$ the energy, $\vec p$ the momentum, $m$ the mass and $c$ the speed of light). There are not two definitions of one symbol but one polynomial evaluated on two linear subspaces of the complexification. The two ranges look unrelated — one bounded above by $\tfrac14$, the other unbounded below — and they are the same function of different arguments. The signs are inherited from the algebra, not conventional: the impurity is positive and bounded because a state has unit scalar part and a vector no longer than one, and the mass shell is negative because the Minkowski signature puts the time component in with the opposite sign.
+minus the mass shell (with $E$ the energy, $\vec p$ the momentum, and $m$ the mass). There are not two definitions of one symbol but one polynomial evaluated on two linear subspaces of the complexification. The two ranges look unrelated — one bounded above by $\tfrac14$, the other unbounded below — and they are the same function of different arguments. The signs are inherited from the algebra, not conventional: the impurity is positive and bounded because a state has unit scalar part and a vector no longer than one, and the mass shell is negative because the Minkowski signature puts the time component in with the opposite sign.
 
 ### 2. In both sectors the congruence does exactly two things
 
 | | Material, $\mathbb{B}_{\Phi}$ | Informational, $\mathbb{B}_{\Psi}$ |
 |---|---|---|
 | Plane | anti-Hermitian | Hermitian |
-| $\mathcal{N}$ | $-m^{2}c^{2}$ | $\tfrac14(1-\lvert\vec s\rvert^{2})$ |
-| What the *definition* fixes | $\mathcal{N}=-m^{2}c^{2}$ | $2\,\mathrm{Sc}=1$ |
+| $\mathcal{N}$ | $-m^{2}$ | $\tfrac14(1-\lvert\vec s\rvert^{2})$ |
+| What the *definition* fixes | $\mathcal{N}=-m^{2}$ | $2\,\mathrm{Sc}=1$ |
 | $\mathcal{N}$ under the congruence | fixed | fixed |
-| $2\,\mathrm{Sc}$ under the congruence | runs, $2iE/c$ | runs |
+| $2\,\mathrm{Sc}$ under the congruence | runs, $2iE$ | runs |
 | Does the group preserve the fixed coordinate? | yes | no |
 | What the sector's own reading does | stays put | must project, then runs |
 
 The numbers behind the table: over one hundred random (state, boost) pairs the worst deviation in $\mathcal{N}$ is $3.3\times10^{-16}$, while the change in $2\,\mathrm{Sc}$ from its value of one has median $0.165$, minimum $6.7\times10^{-5}$ and maximum $2.314$. The group is an isometry of the form and a shear of the slice.
 
-Material. On shell at nine rapidities from $-2$ to $2$, the invariant $E^{2}/c^{2}-\lvert\vec p\rvert^{2}$ stays at $m^{2}c^{2}$ to $1.8\times10^{-15}$ while $E/c$ runs from $1.000$ to $3.762$ and $\lvert\vec p\rvert$ to $3.627$: a boost carries an on-shell element to another on-shell element of the same mass, and the mass does not move.
+Material. On shell at nine rapidities from $-2$ to $2$, the invariant $E^{2}-\lvert\vec p\rvert^{2}$ stays at $m^{2}$ to $1.8\times10^{-15}$ while $E$ runs from $1.000$ to $3.762$ and $\lvert\vec p\rvert$ to $3.627$: a boost carries an on-shell element to another on-shell element of the same mass, and the mass does not move.
 
 Informational. At $\beta=0.5$ and $\lvert\vec h_{\Psi}\rvert=1.6$, so $\Theta=0.8$ (with $\beta$ the boost parameter and $\Theta$ the angle read from the state's vector), a boost of $+0.4$ along the axis sends $2\,\mathrm{Sc}$ from $1$ to $0.808317724032$, and a boost of $-0.3$ sends it to $1.247551186271$; both match $\cosh\theta-\tanh\Theta\sinh\theta$ to twelve digits. The image is a positive element off the slice.
 
@@ -63,7 +63,7 @@ Off the slice $\mathcal{N}$ has a scale, and the scale-free combination is the s
 
 The correct statement: the frame cannot move $\mathcal{N}$; it moves the slice, and the impurity read on the re-fixed slice therefore runs. The wrong statement: *a boost purifies a state*, or *a boost lowers its entropy*, without qualification. No boost purifies anything — $\mathcal{N}$ of the element is fixed, and the only route to a lower read impurity is a different frame, not a different state. The wrong statement is a category error: purity is a property of the cone and a boost is a symmetry of the cone, and symmetries do not change invariants. What a boost changes is which state an observer holds.
 
-$\mathcal{N}=0$ is not masslessness on the informational plane. There $\mathcal{N}=0$ means pure: at $\lvert\vec s\rvert=1$ the form is $0$, at $0.999$ it is $4.9975\times10^{-4}$, at $0.5$ it is $0.1875$. On the material plane $\mathcal{N}=0$ means null, the light cone reached by $E^{2}/c^{2}=\lvert\vec p\rvert^{2}$. The two zero sets are different subsets of different planes written with the same equation; confusing them yields the false claims that a pure state is trivial or that a photon is a pure state. Nullness is nullness for this form and says nothing about zero energy, zero probability, or the Hermitian form, whose value on an idempotent is $\tfrac12$ (verified on a rank-one projector: $\tfrac12\operatorname{tr}\rho=0.5$ and $\rho^{2}=\rho$). The maximally mixed state has $\tfrac12\operatorname{tr}=0.5$ and $\mathcal{N}=\tfrac14$; the idempotents have $\tfrac12\operatorname{tr}=0.5$ and $\mathcal{N}=0$: the Hermitian form does not distinguish them, the quaternionic form does, and the second is the one the geometry is drawn with.
+$\mathcal{N}=0$ is not masslessness on the informational plane. There $\mathcal{N}=0$ means pure: at $\lvert\vec s\rvert=1$ the form is $0$, at $0.999$ it is $4.9975\times10^{-4}$, at $0.5$ it is $0.1875$. On the material plane $\mathcal{N}=0$ means null, the light cone reached by $E^{2}=\lvert\vec p\rvert^{2}$. The two zero sets are different subsets of different planes written with the same equation; confusing them yields the false claims that a pure state is trivial or that a photon is a pure state. Nullness is nullness for this form and says nothing about zero energy, zero probability, or the Hermitian form, whose value on an idempotent is $\tfrac12$ (verified on a rank-one projector: $\tfrac12\operatorname{tr}\rho=0.5$ and $\rho^{2}=\rho$). The maximally mixed state has $\tfrac12\operatorname{tr}=0.5$ and $\mathcal{N}=\tfrac14$; the idempotents have $\tfrac12\operatorname{tr}=0.5$ and $\mathcal{N}=0$: the Hermitian form does not distinguish them, the quaternionic form does, and the second is the one the geometry is drawn with.
 
 $\mathcal{N}$ needs the slice or the ratio. Off the slice, $\mathcal{N}$ alone is a form with a scale, not a property of a state. The remedy is one of two, both in use: place the element on the slice $2\,\mathrm{Sc}=1$ and read $\mathcal{N}$ there, or take the scale-free ratio $\mathcal{N}/(\mathrm{Sc})^{2}$; they agree on the slice, and only the second survives a rescaling.
 
@@ -80,9 +80,9 @@ The object is the element and its form $\mathcal{N}$; the reading is which coord
 
 ## Five-Sentence Summary
 
-1. One polynomial $\mathcal{N}=\mathrm{Re}\sum q_{\imath}^{2}$ reads as the impurity $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$ on the Hermitian plane and as $-m^{2}c^{2}$ on the anti-Hermitian one.
+1. One polynomial $\mathcal{N}=\mathrm{Re}\sum q_{\imath}^{2}$ reads as the impurity $\tfrac14(1-\lvert\vec s_{\Psi}\rvert^{2})$ on the Hermitian plane and as $-m^{2}$ on the anti-Hermitian one.
 2. The congruence preserves $\mathcal{N}$ to $3.3\times10^{-16}$ over one hundred boosts and moves $2\,\mathrm{Sc}$ by a median of $0.165$ and at most $2.314$.
-3. In the material sector definition and group agree, so $E/c$ runs from $1.000$ to $3.762$ at a mass fixed to $1.8\times10^{-15}$.
+3. In the material sector definition and group agree, so $E$ runs from $1.000$ to $3.762$ at a mass fixed to $1.8\times10^{-15}$.
 4. In the informational sector the group moves $2\,\mathrm{Sc}$ from $1$ to $0.808317724032$ at $\theta=+0.4$, $\Theta=0.8$, so the projection is forced and the radius then follows velocity addition to $2.2\times10^{-16}$.
 5. What survives a rescaling is the ratio $\mathcal{N}/(\mathrm{Sc})^{2}$, unchanged at $0.300000000000000$ under scales $0.5$, $2$ and $7.3$, and $\mathcal{N}=0$ means pure in one sector and null in the other.
 

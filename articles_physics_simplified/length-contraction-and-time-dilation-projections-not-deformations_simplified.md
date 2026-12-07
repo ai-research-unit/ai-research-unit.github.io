@@ -9,7 +9,7 @@
 
 ### 1. The two formulae, reciprocal by construction
 
-Length contraction: a rod of proper length $L_0$ (its length in its own rest frame) has length $L_0/\gamma$ in a frame where it moves with speed $\beta c$ along its axis. Time dilation: a clock's proper interval $\Delta_\Phi\tau$ is observed as $\Delta t=\gamma\Delta_\Phi\tau$ in such a frame, with $\gamma=(1-\beta^{2})^{-1/2}$.
+Length contraction: a rod of proper length $L_0$ (its length in its own rest frame) has length $L_0/\gamma$ in a frame where it moves with speed $\beta$ along its axis. Time dilation: a clock's proper interval $\Delta_\Phi\tau$ is observed as $\Delta t=\gamma\Delta_\Phi\tau$ in such a frame, with $\gamma=(1-\beta^{2})^{-1/2}$.
 
 $$
 L=\frac{L_0}{\gamma}=L_0\sqrt{1-\beta^{2}},\qquad \Delta t=\gamma\,\Delta_\Phi\tau=\frac{\Delta_\Phi\tau}{\sqrt{1-\beta^{2}}} .
@@ -32,19 +32,19 @@ The last row is the muon: a lifetime of $1.6280\times10^{37}$ becomes $3.6414\ti
 To measure a moving rod an observer marks the positions of the two ends *at the same time in the observer's frame* and measures the distance between the marks; the phrase "at the same time" is the whole protocol. With the rod at rest in $S'$ between $x'=0$ and $x'=L_0$, and $S'$ moving at $\beta$ along $+x$ relative to $S$, the transformation is
 
 $$
-x=\gamma(x'+\beta c\,t'),\qquad t=\gamma\bigl(t'+\beta x'/c\bigr).
+x=\gamma(x'+\beta\,t'),\qquad t=\gamma\bigl(t'+\beta x'\bigr).
 $$
 
 The observer in $S$ takes both ends at the same $t$, which is *not* the same $t'$, so
 
 $$
-\Delta t=0\ \Longrightarrow\ \Delta t'=-\beta\,\Delta x'/c,
+\Delta t=0\ \Longrightarrow\ \Delta t'=-\beta\,\Delta x',
 $$
 
 and substituting,
 
 $$
-L=\Delta x=\gamma\bigl(\Delta x'+\beta c\,\Delta t'\bigr)=\gamma\bigl(L_0-\beta^{2}L_0\bigr)=\frac{L_0}{\gamma} :
+L=\Delta x=\gamma\bigl(\Delta x'+\beta\,\Delta t'\bigr)=\gamma\bigl(L_0-\beta^{2}L_0\bigr)=\frac{L_0}{\gamma} :
 $$
 
 the factor $1/\gamma$ comes out of the simultaneity condition, as $1-\beta^{2}$ times $\gamma$, which is exactly $1/\gamma$.
@@ -93,7 +93,7 @@ $$
 s^{2}=t^{2}-x^{2}
 $$
 
-(lengths in units of $c$ times a time, velocities in units of $c$), which every frame computes the same way; the proper length and proper time are the interval on the appropriate slice, and the coordinate length and coordinate time are its projections. Along a timelike world-line the invariant is
+(lengths and times the same number, velocities dimensionless), which every frame computes the same way; the proper length and proper time are the interval on the appropriate slice, and the coordinate length and coordinate time are its projections. Along a timelike world-line the invariant is
 
 $$
 \tau=\int\sqrt{1-\beta^{2}(t)}\,dt,
@@ -128,7 +128,7 @@ The Bell ships. Two ships accelerate identically, separated by a fixed proper di
 ## Five-Sentence Summary
 
 1. A moving rod has coordinate length $L_0/\gamma$ and a moving clock a coordinate rate $1/\gamma$, with $\gamma=(1-\beta^{2})^{-1/2}$, and the two factors are reciprocal.
-2. The contraction follows from the simultaneity condition $\Delta t=0\Rightarrow\Delta t'=-\beta\Delta x'/c$, and the dilation from projecting a tilted world-line onto the frame's time axis.
+2. The contraction follows from the simultaneity condition $\Delta t=0\Rightarrow\Delta t'=-\beta\Delta x'$, and the dilation from projecting a tilted world-line onto the frame's time axis.
 3. Both effects are coordinate effects: the proper length and proper time are invariants, the congruence preserves the norm exactly, and no stress or work is involved.
 4. The protocols must be kept apart — simultaneous marking versus photography, one clock against many versus two clocks crossing — and the reciprocity of the dilation is exactly that distinction.
 5. The pole and barn, the twins and the Bell ships resolve through the relativity of simultaneity, except that the Bell ships' string is genuinely stretched by the acceleration protocol rather than by the contraction.
@@ -141,4 +141,4 @@ Length contraction and time dilation are the two faces of the frame's simultanei
 
 - The cross-references to the Lorentz-transformation, Cartan-decomposition, rest-frame and velocity-space articles, and the Summary of Notation and Further Reading.
 
-Kept: both definitions with $\beta c$, $L_0$, $\Delta_\Phi\tau$ and $\gamma$; both formulae with their square-root forms; the three-row table with $\gamma$ values, the $1.9746\times10^{35}$/$1.4810\times10^{35}$/$1.1033\times10^{34}$ lengths, the $2.0349\times10^{37}$/$2.7157\times10^{37}$/$3.6414\times10^{38}$ lifetimes, the muon, the $1.6280\times10^{37}$ and the $3.6284\times10^{38}$; the common-reading critique; the simultaneity protocol; the transformation with both equations; the $\Delta t=0$ condition; the substitution chain to $L_0/\gamma$; the strip and slice picture; the transverse non-contraction and the scale-transformation contrast; the two-clock protocol with synchronised $S$-clocks; $\Delta t=\gamma\Delta t'$; the projection reading; the reciprocity; the deformation definition and the electron remark; the scalar/coordinate distinction; $L_0^{2}=(\Delta x)^{2}$ and $L_0=\gamma L$; the fluid contrast with stress and work; the uniform-acceleration caveat; the compression-picture failure; both length measurements with the Terrell–Penrose effect and the sphere; both time measurements; the simultaneity summary; $s^{2}=t^{2}-x^{2}$; the proper-time integral and its maximality; the congruence with $N(\mathrm{Cg}_{\tilde U}(\tilde X))=N(\tilde X)$; the interpretation; all three pseudo-paradoxes with $\beta=0.8$, $\gamma=5/3$, $10/\gamma=6$, $6/\gamma=3.6$; and all five disclaimers.
+Kept: both definitions with $\beta$, $L_0$, $\Delta_\Phi\tau$ and $\gamma$; both formulae with their square-root forms; the three-row table with $\gamma$ values, the $1.9746\times10^{35}$/$1.4810\times10^{35}$/$1.1033\times10^{34}$ lengths, the $2.0349\times10^{37}$/$2.7157\times10^{37}$/$3.6414\times10^{38}$ lifetimes, the muon, the $1.6280\times10^{37}$ and the $3.6284\times10^{38}$; the common-reading critique; the simultaneity protocol; the transformation with both equations; the $\Delta t=0$ condition; the substitution chain to $L_0/\gamma$; the strip and slice picture; the transverse non-contraction and the scale-transformation contrast; the two-clock protocol with synchronised $S$-clocks; $\Delta t=\gamma\Delta t'$; the projection reading; the reciprocity; the deformation definition and the electron remark; the scalar/coordinate distinction; $L_0^{2}=(\Delta x)^{2}$ and $L_0=\gamma L$; the fluid contrast with stress and work; the uniform-acceleration caveat; the compression-picture failure; both length measurements with the Terrell–Penrose effect and the sphere; both time measurements; the simultaneity summary; $s^{2}=t^{2}-x^{2}$; the proper-time integral and its maximality; the congruence with $N(\mathrm{Cg}_{\tilde U}(\tilde X))=N(\tilde X)$; the interpretation; all three pseudo-paradoxes with $\beta=0.8$, $\gamma=5/3$, $10/\gamma=6$, $6/\gamma=3.6$; and all five disclaimers.

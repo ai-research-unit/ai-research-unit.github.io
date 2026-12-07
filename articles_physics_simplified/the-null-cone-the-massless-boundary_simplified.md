@@ -18,7 +18,7 @@
 The form $N$ ($\langle\tilde X\rangle_{\natural}$, the norm) is complex-bilinear, symmetric, non-degenerate and of rank four, and the cone is its zero set. The real slice where the norm is an interval is the Hermitian one, with inertia $(1,3)$ — that is the informational form of a four-vector, real time coefficient; multiplying by $i$ gives the material form $\tilde P_\Phi=i\tilde P$, anti-Hermitian, and the multiplication flips the sign of the norm,
 
 $$
-N(i\tilde P)=-N(\tilde P)=-\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2}.
+N(i\tilde P)=-N(\tilde P)=-E^{2}+\lvert\vec p\rvert^{2}.
 $$
 
 The two forms have the same zero set, so the real light cone is common to both: three-dimensional, and with the vertex removed it has two components, the future and the past cones. Why the descriptions differ: the complex cone is one connected quadric, while the real cone splits into two halves because the real form is indefinite — the one minus is $i^{2}=-1$ on the time slot — and it is the *sign of the time component* that separates them. That sign is what "future" and "past" mean, and it is lost in the complexification.
@@ -53,7 +53,7 @@ and the two factors are the two spinor chiralities — a complex null direction 
 
 ### 4. The cone is the boundary of the mass shell
 
-The mass shell of mass $m$ is the hyperboloid $N=m^{2}c^{2}$ in the Hermitian representative and $N=-m^{2}c^{2}$ in the material one — the sign is the representative's and the cone is common to both. Its boundary in the projectivised momentum space is the null cone: as $m\to0$ the hyperboloid approaches the cone and the projectivised hyperboloid approaches the sky, so the sky is the boundary of every mass shell.
+The mass shell of mass $m$ is the hyperboloid $N=m^{2}$ in the Hermitian representative and $N=-m^{2}$ in the material one — the sign is the representative's and the cone is common to both. Its boundary in the projectivised momentum space is the null cone: as $m\to0$ the hyperboloid approaches the cone and the projectivised hyperboloid approaches the sky, so the sky is the boundary of every mass shell.
 
 A boost of rapidity $\theta_{\mathrm{rpd}}$ acting on a mass $m$ takes it to $(m\cosh\theta_{\mathrm{rpd}},m\sinh\theta_{\mathrm{rpd}})$ in the time and boost directions; as $\theta_{\mathrm{rpd}}\to\infty$ with $m$ fixed both components grow without bound and their ratio tends to one, so the momentum becomes null — the cone is reached at *infinite rapidity*, and it is a limit and not a value.
 
@@ -61,7 +61,7 @@ The stabiliser changes in that limit. For $m>0$ it is $SU(2)$, the rotations abo
 
 ### 5. Why the massless labels are not a term-by-term limit
 
-The massive labels are two numbers — the mass, continuous, and the spin, a half-integer; the massless labels are the helicity, a half-integer, and a continuous parameter the little group's non-compact part carries. The massive module of spin $j$ does not converge to a single massless module as $m\to0$: it splits, the $2j+1$ states falling into helicity multiplets, and the multiplicities diverge as the mass goes to zero because the little group has grown — the limit exists only after a reorganisation. The label space also *folds*: the two Casimirs $N=-m^{2}c^{2}$ and the Pauli–Lubanski scalar are independent for $m>0$ and become dependent on the cone, where $N=0$ makes the Pauli–Lubanski vector proportional to the momentum, with the helicity as the constant — so the massless label set is not the $m\to0$ limit of the massive one.
+The massive labels are two numbers — the mass, continuous, and the spin, a half-integer; the massless labels are the helicity, a half-integer, and a continuous parameter the little group's non-compact part carries. The massive module of spin $j$ does not converge to a single massless module as $m\to0$: it splits, the $2j+1$ states falling into helicity multiplets, and the multiplicities diverge as the mass goes to zero because the little group has grown — the limit exists only after a reorganisation. The label space also *folds*: the two Casimirs $N=-m^{2}$ and the Pauli–Lubanski scalar are independent for $m>0$ and become dependent on the cone, where $N=0$ makes the Pauli–Lubanski vector proportional to the momentum, with the helicity as the constant — so the massless label set is not the $m\to0$ limit of the massive one.
 
 On the cone the two chiral halves of the fermion carrier stop talking to each other: $W_{\imath}=hP_{\imath}$ (the Pauli–Lubanski vector proportional to the momentum, $h$ the helicity), so the helicity is Lorentz invariant; and because both chiral projectors reduce to the helicity projectors, chirality and helicity coincide. A mass term is the only term in the Dirac equation that couples the two halves, so at $m=0$ the pair $(\tfrac12,0)\oplus(0,\tfrac12)$ degenerates into two independent carriers, one per helicity — which is why the massless fermion's two helicities may be described by separate Weyl fields and the massive one's may not. The coupling that would have to be removed is exactly the mass.
 

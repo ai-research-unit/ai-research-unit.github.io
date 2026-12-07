@@ -33,29 +33,29 @@ A density carrying a second derivative of the field returns, by the Legendre tra
 ### 4. The particle: the action is the biquaternion norm of the displacement
 
 $$
-S=-mc\int\sqrt{-d\tilde R_{\Phi}\,d\tilde R_{\Phi}^{\natural}}=-mc\int\sqrt{-\langle d\tilde R_{\Phi}\rangle_{\natural}},
+S=-m\int\sqrt{-d\tilde R_{\Phi}\,d\tilde R_{\Phi}^{\natural}}=-m\int\sqrt{-\langle d\tilde R_{\Phi}\rangle_{\natural}},
 $$
 
 with $\tilde R_{\Phi}=ir'_{t}e_{t}+r_{x}\vec e_{x}+r_{y}\vec e_{y}+r_{z}\vec e_{z}$ the four-position biquaternion, so that the integrand is the invariant interval; parametrising by coordinate time gives
 
 $$
-S=-mc^{2}\int\frac{dr'_{t}}{\gamma}=\int\mathrm{Lag}\,dr'_{t},\qquad \mathrm{Lag}=-mc^{2}\sqrt{1-\vec v^{2}},\qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}} .
+S=-m\int\frac{dr'_{t}}{\gamma}=\int\mathrm{Lag}\,dr'_{t},\qquad \mathrm{Lag}=-m\sqrt{1-\vec v^{2}},\qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}} .
 $$
 
-The reduction from the invariant to the standard Lagrangian was checked at three velocities, the two expressions agreeing to six decimal places in each case; the action is a Lorentz scalar because a rotor acts on $d\tilde R_{\Phi}$ and its conjugate in the same way and $\langle d\tilde R_{\Phi}\rangle_{\natural}$ is invariant. Parametrised by proper time with $\tilde V_{\Phi}=d\tilde R_{\Phi}/d\tau$, the four-velocity obeys $\tilde V_{\Phi}=\gamma(ic\,e_{t}+\vec v)\in\mathbb{B}_{\Phi}$ and
+The reduction from the invariant to the standard Lagrangian was checked at three velocities, the two expressions agreeing to six decimal places in each case; the action is a Lorentz scalar because a rotor acts on $d\tilde R_{\Phi}$ and its conjugate in the same way and $\langle d\tilde R_{\Phi}\rangle_{\natural}$ is invariant. Parametrised by proper time with $\tilde V_{\Phi}=d\tilde R_{\Phi}/d\tau$, the four-velocity obeys $\tilde V_{\Phi}=\gamma(i\,e_{t}+\vec v)\in\mathbb{B}_{\Phi}$ and
 
 $$
-\langle\tilde V_{\Phi}\rangle_{\natural}=\gamma^{2}(-c^{2}+\vec v^{2})=-c^{2} :
+\langle\tilde V_{\Phi}\rangle_{\natural}=\gamma^{2}(-1+\vec v^{2})=-1 :
 $$
 
-the normalisation is the algebraic content of the free action — the worldline is the level set $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}$, and the variation is a variation of the biquaternion norm along that level set.
+the normalisation is the algebraic content of the free action — the worldline is the level set $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$, and the variation is a variation of the biquaternion norm along that level set.
 
 ### 5. The field: the same norm with the gradient inserted
 
 For the complex field $\tilde\Xi=\xi\,e_{t}\in\mathbb{B}_{C}$ the framework uses the Hermitian pairing, and
 
 $$
-S[\tilde\Xi]=\frac1c\int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi},\qquad
+S[\tilde\Xi]=\int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi},\qquad
 \mathcal{L}=+\,\mathrm{Sc}\bigl[((\tilde\nabla_{\Phi})^{\natural}\tilde\Xi^{*})(\tilde\nabla_{\Phi}\tilde\Xi)\bigr]+(2\pi\nu_{m})^{2}\,\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr],
 $$
 
@@ -65,7 +65,7 @@ $$
 \bigl(\Box_{\Phi}-(2\pi\nu_{m})^{2}\bigr)\tilde\Xi=0,\qquad \Box_{\Phi}=\tilde\nabla_{\Phi}(\tilde\nabla_{\Phi})^{\natural}=\Delta_{\Phi}-\partial^{2}/\partial {r'_{t}}^{2},
 $$
 
-with $m_{0}=mc$ the mass parameter (inverse length) and $\nu_{m}=m_{0}/(2\pi)$ the mass wave number. The check was performed on the discrete Lagrangian in $1+1$ dimensions against $\mathcal{E}=-\partial^{2}_{r'_{t}}\xi+\partial^{2}_{x}\xi-m_{0}^{2}\xi$ for a smooth test field on $[0,1]^{2}$ with $m_{0}=1$, central differences of spacing $h$ and the outermost three ring points discarded: the relative residuals were $2.2\times10^{-2}$, $5.6\times10^{-3}$, $1.4\times10^{-3}$ and $3.5\times10^{-4}$ on grids of $21$, $41$, $81$ and $161$ points (spacings $1/20$, $1/40$, $1/80$, $1/160$), the successive ratios $3.99$, $3.98$ and $4.00$ — the error falling by four on each doubling of the grid, as a second-order scheme applied to the exact Euler–Lagrange operator must, so the agreement is the disappearance of the difference at the predicted rate and not the few per cent of a coarse grid.
+with $m_{0}=m$ the mass parameter (inverse length) and $\nu_{m}=m_{0}/(2\pi)$ the mass wave number. The check was performed on the discrete Lagrangian in $1+1$ dimensions against $\mathcal{E}=-\partial^{2}_{r'_{t}}\xi+\partial^{2}_{x}\xi-m_{0}^{2}\xi$ for a smooth test field on $[0,1]^{2}$ with $m_{0}=1$, central differences of spacing $h$ and the outermost three ring points discarded: the relative residuals were $2.2\times10^{-2}$, $5.6\times10^{-3}$, $1.4\times10^{-3}$ and $3.5\times10^{-4}$ on grids of $21$, $41$, $81$ and $161$ points (spacings $1/20$, $1/40$, $1/80$, $1/160$), the successive ratios $3.99$, $3.98$ and $4.00$ — the error falling by four on each doubling of the grid, as a second-order scheme applied to the exact Euler–Lagrange operator must, so the agreement is the disappearance of the difference at the predicted rate and not the few per cent of a coarse grid.
 
 ### 6. The five rungs, as a dictionary of kinds
 
@@ -84,7 +84,7 @@ The article is general and the worked case is the scalar, so one table says what
 1. A model is four declarations — carrier roster, accepted group, field content with reality type, and coefficients — after which three filters leave one real scalar density.
 2. That density always has one shape, kinetic pairing of derivatives against itself minus one algebraic term, and only the equation's order and the algebraic term's content vary across the five rungs.
 3. The kinetic term carries at most one derivative because Ostrogradsky's theorem gives any second-derivative density a Hamiltonian linear in a momentum and hence no ground state.
-4. The particle action is $-mc\int\sqrt{-\langle d\tilde R_{\Phi}\rangle_{\natural}}$, reducing to $-mc^{2}\sqrt{1-\vec v^{2}}$ and checked at three velocities to six decimal places, with the four-velocity normalised to $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}$.
+4. The particle action is $-m\int\sqrt{-\langle d\tilde R_{\Phi}\rangle_{\natural}}$, reducing to $-m\sqrt{1-\vec v^{2}}$ and checked at three velocities to six decimal places, with the four-velocity normalised to $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$.
 5. The scalar field density $\mathrm{Sc}[((\tilde\nabla_{\Phi})^{\natural}\tilde\Xi^{*})(\tilde\nabla_{\Phi}\tilde\Xi)]+(2\pi\nu_{m})^{2}\mathrm{Sc}[\tilde\Xi^{*}\tilde\Xi]$ varies to the Klein–Gordon equation, as a grid check converging at ratio four confirms.
 
 ## One-Sentence Version
@@ -95,4 +95,4 @@ Four declarations and three filters yield one real scalar density of fixed shape
 
 - The conventions section (algebra, the four conjugations, the sectors, the coordinate conventions, both pairings' inertia, units and the wave number definitions), the stationary-action principle's derivation including the biquaternionic Euler–Lagrange equation, the boundary term and Green's function discussion, the worldline Euler–Lagrange equation, the coupling to an external potential and the canonical momentum, the general biquaternion field and dispersion relation, the Maxwell action and the first-order actions, the full five-by-five rung dictionary, the symmetry and rotor-invariance sections, the biquaternion-structure section, the companion-article list, the summary of notation, the summary, and the further reading.
 
-Kept: the four declarations with the three coefficient labels, the three filters and the failing-row test; the shape with its two varying items, the sign convention and the covariant-gradient case; the order bound with its Ostrogradsky consequence and the suppression remark; the particle action with the interval, the standard Lagrangian, the three-velocity check, the four-velocity and its $-c^{2}$ normalisation; the field action with its expansion, the sign argument, the Klein–Gordon equation and the full convergence table; the rung dictionary's purpose with its two failing rows and three limits; and the disclaimers.
+Kept: the four declarations with the three coefficient labels, the three filters and the failing-row test; the shape with its two varying items, the sign convention and the covariant-gradient case; the order bound with its Ostrogradsky consequence and the suppression remark; the particle action with the interval, the standard Lagrangian, the three-velocity check, the four-velocity and its $-1$ normalisation; the field action with its expansion, the sign argument, the Klein–Gordon equation and the full convergence table; the rung dictionary's purpose with its two failing rows and three limits; and the disclaimers.

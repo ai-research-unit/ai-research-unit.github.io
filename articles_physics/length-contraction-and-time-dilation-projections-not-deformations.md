@@ -17,8 +17,8 @@ The article assumes *The Lorentz Transformation as a Biquaternionic Rotation* fo
 
 ### The Definitions
 
-- **Length contraction**: a rod of proper length $L_0$ has length $L_0/\gamma$ in a frame in which it moves with speed $\beta c$ along its axis.
-- **Time dilation**: a clock's proper interval $\Delta_\Phi\tau$ is observed as $\Delta t=\gamma\Delta_\Phi\tau$ in a frame in which it moves with speed $\beta c$.
+- **Length contraction**: a rod of proper length $L_0$ has length $L_0/\gamma$ in a frame in which it moves with speed $\beta$ along its axis.
+- **Time dilation**: a clock's proper interval $\Delta_\Phi\tau$ is observed as $\Delta t=\gamma\Delta_\Phi\tau$ in a frame in which it moves with speed $\beta$.
 
 Both use $\gamma=(1-\beta^{2})^{-1/2}$.
 
@@ -57,19 +57,19 @@ To measure the length of a moving rod, an observer marks the positions of the tw
 Let the rod be at rest in $S'$ with ends at $x'=0$ and $x'=L_0$, and let $S'$ move at $\beta$ along $+x$ relative to $S$. The transformation is
 
 $$
-x=\gamma(x'+\beta c\,t'),\qquad t=\gamma\bigl(t'+\beta x'/c\bigr).
+x=\gamma(x'+\beta t'),\qquad t=\gamma\bigl(t'+\beta x'\bigr).
 $$
 
 The observer in $S$ takes the two ends at the same $t$, which is **not** the same $t'$:
 
 $$
-\Delta t=0\ \Longrightarrow\ \Delta t'=-\beta\,\Delta x'/c,
+\Delta t=0\ \Longrightarrow\ \Delta t'=-\beta\,\Delta x',
 $$
 
 and substituting,
 
 $$
-L=\Delta x=\gamma\bigl(\Delta x'+\beta c\,\Delta t'\bigr)=\gamma\bigl(L_0-\beta^{2}L_0\bigr)=\frac{L_0}{\gamma}.
+L=\Delta x=\gamma\bigl(\Delta x'+\beta\,\Delta t'\bigr)=\gamma\bigl(L_0-\beta^{2}L_0\bigr)=\frac{L_0}{\gamma}.
 $$
 
 So the factor $1/\gamma$ comes out of the simultaneity condition, and it comes out as $1-\beta^{2}$ times $\gamma$, which is exactly $1/\gamma$.
@@ -176,7 +176,7 @@ $$
 s^{2}=t^{2}-x^{2}
 $$
 
-(with lengths in units of $c$ times a time and velocities in units of $c$), and every frame computes the same value. The proper length and the proper time are the interval evaluated on the appropriate slice, and the coordinate length and coordinate time are its projections.
+(with lengths and times the same number and velocities dimensionless), and every frame computes the same value. The proper length and the proper time are the interval evaluated on the appropriate slice, and the coordinate length and coordinate time are its projections.
 
 ### The Proper Time
 
@@ -236,7 +236,7 @@ A moving rod has coordinate length $L_0/\gamma$ and a moving clock has coordinat
 
 | symbol | meaning |
 |---|---|
-| $\beta$ | speed in units of $c$ |
+| $\beta$ | the speed |
 | $\gamma=(1-\beta^{2})^{-1/2}$ | the Lorentz factor |
 | $L_0$, $L$ | proper and coordinate length |
 | $\Delta_\Phi\tau$, $\Delta t$ | proper and coordinate time |

@@ -11,15 +11,15 @@ The article is about that asymmetry and about nothing else. It is short because 
 
 The findings are stated in advance.
 
-1. One quadratic form, two planes. The form $\mathcal{N}=\mathrm{Re}\,(q_0^{2}+q_1^{2}+q_2^{2}+q_3^{2})$ is $-m^{2}c^{2}$ on the anti-Hermitian plane and $\tfrac14(1-\lvert\vec s\rvert^{2})$ on the Hermitian one. There is no second definition to reconcile.
+1. One quadratic form, two planes. The form $\mathcal{N}=\mathrm{Re}\,(q_0^{2}+q_1^{2}+q_2^{2}+q_3^{2})$ is $-m^{2}$ on the anti-Hermitian plane and $\tfrac14(1-\lvert\vec s\rvert^{2})$ on the Hermitian one. There is no second definition to reconcile.
 2. A congruence preserves $\mathcal{N}$ and moves $2\,\mathrm{Sc}$, in both sectors, without exception. Worst deviation in $\mathcal{N}$ over a hundred boosts: $3.3\times10^{-16}$; the change in $2\,\mathrm{Sc}$ has median $0.165$ and maximum $2.314$ over the same hundred.
-3. In the material sector the two mechanisms agree. The definition fixes $\mathcal{N}=-m^{2}c^{2}$ and the group preserves $\mathcal{N}$, so an on-shell element stays on shell at the same mass while $E/c$ runs from $1.000$ to $3.762$ over nine rapidities.
+3. In the material sector the two mechanisms agree. The definition fixes $\mathcal{N}=-m^{2}$ and the group preserves $\mathcal{N}$, so an on-shell element stays on shell at the same mass while $E$ runs from $1.000$ to $3.762$ over nine rapidities.
 4. In the informational sector they do not coincide. The definition fixes $2\,\mathrm{Sc}=1$ and the group does not preserve it, so the image of a state is off the slice. At $\beta=0.5$ with $\lvert\vec h_\Psi\rvert=1.6$, a boost of $+0.4$ gives $2\,\mathrm{Sc}=0.808317724032$.
 5. The projection is therefore forced, and the running impurity is its consequence. The read radius follows $z'=(z+t)/(1+zt)$ to $2.2\times10^{-16}$, and the impurity moves with it.
 6. The quantity that survives is the scale-free ratio $N/(\mathrm{Sc})^{2}$, unchanged at $0.300000000000000$ under a scale of $0.5$, $2$ and $7.3$.
 7. Reading $N=0$ as massless is an error in the informational sector. There $N=0$ means pure, and the Hermitian form on an idempotent is $\tfrac12$, not zero.
 
-The notation is that of the companions. An element is $\tilde Q=q_0e_t+q_1e_1+q_2e_2+q_3e_3$; the material plane is the anti-Hermitian one, with $q_0$ imaginary and $\vec q$ real; the informational plane is the Hermitian one, with $q_0$ real and $\vec q$ imaginary. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_\Psi)$; the momentum is $\tilde p_\Phi=i(E/c)e_t+\vec p$. The congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$; $2\,\mathrm{Sc}$ is twice the $e_t$ coefficient; $\langle\cdot\rangle_{\natural}$ is the quaternionic norm.
+The notation is that of the companions. An element is $\tilde Q=q_0e_t+q_1e_1+q_2e_2+q_3e_3$; the material plane is the anti-Hermitian one, with $q_0$ imaginary and $\vec q$ real; the informational plane is the Hermitian one, with $q_0$ real and $\vec q$ imaginary. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_\Psi)$; the momentum is $\tilde p_\Phi=i(E)e_t+\vec p$. The congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$; $2\,\mathrm{Sc}$ is twice the $e_t$ coefficient; $\langle\cdot\rangle_{\natural}$ is the quaternionic norm.
 
 ## One Form on Two Planes
 
@@ -27,9 +27,9 @@ The notation is that of the companions. An element is $\tilde Q=q_0e_t+q_1e_1+q_
 $$
 \mathcal{N}=\tfrac14-\tfrac14\lvert\vec s_\Psi\rvert^{2},
 $$
-which is the impurity, at most $\tfrac14$ and zero on the pure states. On the material plane $q_0=iE/c$ and $q_j=p_j$, so
+which is the impurity, at most $\tfrac14$ and zero on the pure states. On the material plane $q_0=iE$ and $q_j=p_j$, so
 $$
-\mathcal{N}=-\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2}=-m^{2}c^{2},
+\mathcal{N}=-E^{2}+\lvert\vec p\rvert^{2}=-m^{2},
 $$
 which is minus the mass shell.
 
@@ -44,16 +44,16 @@ In both sectors the congruence does exactly two things. It preserves $\mathcal{N
 | | material, $\mathbb{B}_{\Phi}$ | informational, $\mathbb{B}_{\Psi}$ |
 | --- | --- | --- |
 | plane | anti-Hermitian | Hermitian |
-| $\mathcal{N}$ | $-m^{2}c^{2}$ | $\tfrac14(1-\lvert\vec s\rvert^{2})$ |
-| what the *definition* fixes | $\mathcal{N}=-m^{2}c^{2}$ | $2\,\mathrm{Sc}=1$ |
+| $\mathcal{N}$ | $-m^{2}$ | $\tfrac14(1-\lvert\vec s\rvert^{2})$ |
+| what the *definition* fixes | $\mathcal{N}=-m^{2}$ | $2\,\mathrm{Sc}=1$ |
 | $\mathcal{N}$ under the congruence | fixed | fixed |
-| $2\,\mathrm{Sc}$ under the congruence | runs, $2iE/c$ | runs |
+| $2\,\mathrm{Sc}$ under the congruence | runs, $2iE$ | runs |
 | does the group preserve the fixed coordinate | yes | no |
 | what the sector's own reading does | stays put | must project, then runs |
 
 The numbers behind the table. Over a hundred random (state, boost) pairs the worst deviation in $\mathcal{N}$ is $3.3\times10^{-16}$, and the change in $2\,\mathrm{Sc}$ from its value of one has median $0.165$, minimum $6.7\times10^{-5}$ and maximum $2.314$. The group is an isometry of the form and a shear of the slice.
 
-Material. On shell at nine rapidities from $-2$ to $2$, with $\lvert\vec p\rvert$ and $E/c$ computed from $m$ and $\digamma_{\mathrm{msh}}$, the invariant $E^{2}/c^{2}-\lvert\vec p\rvert^{2}$ stays at $m^{2}c^{2}$ to $1.8\times10^{-15}$ while $E/c$ runs from $1.000$ to $3.762$ and $\lvert\vec p\rvert$ to $3.627$. A boost carries an on-shell element to another on-shell element of the same mass, and the mass does not move.
+Material. On shell at nine rapidities from $-2$ to $2$, with $\lvert\vec p\rvert$ and $E$ computed from $m$ and $\digamma_{\mathrm{msh}}$, the invariant $E^{2}-\lvert\vec p\rvert^{2}$ stays at $m^{2}$ to $1.8\times10^{-15}$ while $E$ runs from $1.000$ to $3.762$ and $\lvert\vec p\rvert$ to $3.627$. A boost carries an on-shell element to another on-shell element of the same mass, and the mass does not move.
 
 Informational. At $\beta=0.5$ and $\lvert\vec h_\Psi\rvert=1.6$, so $\Theta=0.8$, a boost of $+0.4$ along the axis sends $2\,\mathrm{Sc}$ from $1$ to $0.808317724032$; a boost of $-0.3$ sends it to $1.247551186271$. Both match $\cosh\theta-\tanh\Theta\sinh\theta$ to twelve digits. The image is a positive element off the slice.
 
@@ -111,7 +111,7 @@ The wrong one. *A boost purifies a state*, or *a boost lowers its entropy*, with
 
 **On the informational plane $\mathcal{N}=0$ means pure.** At $\lvert\vec s\rvert=1$ the form is $0$; at $0.999$ it is $4.9975\times10^{-4}$; at $0.5$ it is $0.1875$. Purity is the cone, and the cone is reached exactly by the rank-one states.
 
-On the material plane $\mathcal{N}=0$ means null. It is the light cone, and it is reached by $E^{2}/c^{2}=\lvert\vec p\rvert^{2}$.
+On the material plane $\mathcal{N}=0$ means null. It is the light cone, and it is reached by $E^{2}=\lvert\vec p\rvert^{2}$.
 
 The two zero sets are different subsets of different planes, written with the same equation. Confusing them produces the false statement that a pure state is trivial, or that a photon is a pure state. The corpus's own warning is that nullness is nullness for this form and is not a statement that a pure state has zero energy, zero probability or zero value of the Hermitian form — whose value on an idempotent is $\tfrac12$, verified on a rank-one projector: $\tfrac12\mathrm{tr}\,\rho=0.5$, and $\rho^{2}=\rho$.
 
@@ -143,11 +143,11 @@ It does not extend the argument beyond one element. One particle, one state, no 
 
 ## Summary
 
-One form, two planes. $\mathcal{N}=\mathrm{Re}\sum q_{\imath}^{2}$ is $-m^{2}c^{2}$ on the anti-Hermitian plane and $\tfrac14(1-\lvert\vec s\rvert^{2})$ on the Hermitian one; the two readings are one polynomial on two subspaces.
+One form, two planes. $\mathcal{N}=\mathrm{Re}\sum q_{\imath}^{2}$ is $-m^{2}$ on the anti-Hermitian plane and $\tfrac14(1-\lvert\vec s\rvert^{2})$ on the Hermitian one; the two readings are one polynomial on two subspaces.
 
 The congruence preserves $\mathcal{N}$ and moves $2\,\mathrm{Sc}$, always. $\mathcal{N}$ deviates by at most $3.3\times10^{-16}$ over a hundred boosts, while $2\,\mathrm{Sc}-1$ has median $0.165$ and maximum $2.314$.
 
-Mass is fixed twice. The definition puts a particle on its mass shell and the group preserves the shell, so $E/c$ runs from $1.000$ to $3.762$ at fixed mass, to $1.8\times10^{-15}$.
+Mass is fixed twice. The definition puts a particle on its mass shell and the group preserves the shell, so $E$ runs from $1.000$ to $3.762$ at fixed mass, to $1.8\times10^{-15}$.
 
 Normalisation is fixed once. The definition demands $2\,\mathrm{Sc}=1$ and the group moves it to $0.808317724032$ at $\theta=+0.4$, $\Theta=0.8$; the projection is forced and the radius then follows velocity addition to $2.2\times10^{-16}$.
 
@@ -162,7 +162,7 @@ Two traps. $\mathcal{N}=0$ is pure on one plane and null on the other, and the H
 | $\tilde Q=q_0e_t+\vec q$ | an element of the algebra |
 | $\mathcal{N}=\mathrm{Re}\sum_{\imath} q_{\imath}^{2}$ | the one form; mass shell or impurity |
 | $2\,\mathrm{Sc}$ | twice the $e_t$ coefficient; the normalisation convention |
-| $\tilde p_\Phi=i(E/c)e_t+\vec p$ | the material momentum; anti-Hermitian plane |
+| $\tilde p_\Phi=i(E)e_t+\vec p$ | the material momentum; anti-Hermitian plane |
 | $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$ | the state; Hermitian plane |
 | $\langle\cdot\rangle_{\natural}$ | the quaternionic norm |
 | $\langle\cdot\rangle_*$ | the Hermitian form; $\tfrac12$ on an idempotent |

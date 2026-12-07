@@ -60,7 +60,7 @@ The corpus writes $h/2\pi$ for $\hbar$. Two lengths come from the two wave numbe
 functions of the parameters and the momentum:
 
 $$
-\lambda_{\Phi}:=\frac{1}{\nu_{\Phi}}=\frac{h}{p},\qquad \lambda_{m}:=\frac{1}{\nu_{m}}=\frac{h}{m\,c}.
+\lambda_{\Phi}:=\frac{1}{\nu_{\Phi}}=\frac{h}{p},\qquad \lambda_{m}:=\frac{1}{\nu_{m}}=\frac{h}{m}.
 $$
 
 $\lambda_{\Phi}$ is one full turn of the phase. $\lambda_{m}$ is the Compton wavelength, the range of the pair, and
@@ -145,12 +145,12 @@ question is only how far it holds. §4.5 shows that the answer is "not uniformly
 ### 3.1 The parent identity
 
 With $A_{\mathrm{mhv}}$ the real positive amplitude, $\theta_{\mathrm{pha}}=2\pi S/h$ the phase in radians, and
-$\nu_{m}=mc/h$, the exact identity for every solution of the Dirac square of the chiral pair is
+$\nu_{m}=m/h$, the exact identity for every solution of the Dirac square of the chiral pair is
 
 $$
--\left[\frac{1}{c^{2}}\left(\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)^{2}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}-4\pi^{2}\nu_{m}^{2}\right]
-+\left[\frac{1}{c^{2}A_{\mathrm{mhv}}}\frac{\partial^{2}A_{\mathrm{mhv}}}{\partial t^{2}}-\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}}\right]
-+\frac{i}{A_{\mathrm{mhv}}^{2}}\left[\frac{1}{c^{2}}\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)\right]=0 .
+-\left[\left(\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)^{2}-\left\lvert\nabla\theta_{\mathrm{pha}}\right\rvert^{2}-4\pi^{2}\nu_{m}^{2}\right]
++\left[\frac{1}{A_{\mathrm{mhv}}}\frac{\partial^{2}A_{\mathrm{mhv}}}{\partial t^{2}}-\frac{\Delta A_{\mathrm{mhv}}}{A_{\mathrm{mhv}}}\right]
++\frac{i}{A_{\mathrm{mhv}}^{2}}\left[\frac{\partial}{\partial t}\left(A_{\mathrm{mhv}}^{2}\frac{\partial\theta_{\mathrm{pha}}}{\partial t}\right)-\nabla\cdot\left(A_{\mathrm{mhv}}^{2}\nabla\theta_{\mathrm{pha}}\right)\right]=0 .
 $$
 
 Three brackets. The first carries the phase and the mass, the second the amplitude alone, the third the two together.
@@ -205,7 +205,7 @@ $$
 $$
 
 which is the classical relativistic dispersion relation, written as a statement about the action. In the
-non-relativistic reduction, with $S=-mc^{2}t+\sigma$,
+non-relativistic reduction, with $S=-m\,t+\sigma$,
 
 $$
 \frac{\partial\sigma}{\partial t}+\frac{\left\lvert\nabla\sigma\right\rvert^{2}}{2m}=0,
@@ -613,7 +613,7 @@ $$
 \theta=\frac{h/2\pi}{p}\left\lvert\frac{d\chi}{db}\right\rvert=\frac{2\eta\left(h/2\pi\right)}{p\,b}.
 $$
 
-With $\eta=Z_{1}Z_{2}\alpha/\beta$ and $\alpha=e^{2}/\left(4\pi\epsilon_{0}\hbar c\right)$ this is the Rutherford angle
+With $\eta=Z_{1}Z_{2}\alpha/\beta$ and $\alpha=e^{2}/\left(4\pi\epsilon_{0}\hbar\right)$ this is the Rutherford angle
 $2Z_{1}Z_{2}e^{2}/\left(4\pi\epsilon_{0}m v^{2}b\right)$, which is the check that the stationary phase of the eikonal
 reproduces the classical orbit.
 
@@ -626,7 +626,7 @@ $$
 f\left(\theta\right)=-\frac{\eta}{2p\sin^{2}\left(\theta/2\right)}\exp\left(i\eta\ln\sin^{2}\frac{\theta}{2}\right),
 $$
 
-read in units $c=1$, whose magnitude is the Rutherford cross section exactly, and whose phase is the logarithmic
+read in Planck units, whose magnitude is the Rutherford cross section exactly, and whose phase is the logarithmic
 Coulomb phase up to the constant $\sigma_{0}$. The corner
 reproduces the exact answer because the Coulomb potential has no scale: $\eta$ is the only dimensionless number, and
 the expansion in $\varepsilon_{\mathrm{ad}}$ and the expansion in $\eta$ are the same expansion. **Scale-free potentials are the
@@ -686,7 +686,7 @@ to the corner; it is the corner's order-zero statement applied to a slowly varyi
 A ray passing a mass $M$ at impact parameter $b$ is deflected by
 
 $$
-\theta=\frac{4GM}{bc^{2}}=\frac{2r_{s}}{b},
+\theta=\frac{4GM}{b}=\frac{2r_{s}}{b},
 $$
 
 and the eikonal parameter is the half of it. For the Sun, $r_{s}=2.954\ \mathrm{km}$ and $b=R_{\odot}=6.957\times10^{5}\ \mathrm{km}$:
@@ -803,7 +803,7 @@ distinction is LIGO, where the light is a ray to three parts in a million and th
 |---|---|
 | $h/2\pi$ | the corpus's writing of $\hbar$ |
 | $\lambda_{\Phi}=h/p$ | one full turn of the phase |
-| $\lambda_{m}=h/(mc)$ | the Compton wavelength, the range of the pair |
+| $\lambda_{m}=h/m$ | the Compton wavelength, the range of the pair |
 | $L$ | the length over which the amplitude changes by order itself |
 | $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)$ | the adiabatic ratio, the corner's parameter |
 | $A_{\mathrm{mhv}}$ | the real positive amplitude of the state |

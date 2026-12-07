@@ -90,7 +90,7 @@ A field is a section of a bundle: a base (the manifold of events), a fibre at ea
 | Schrödinger | $\mathbb{B}_{\Phi}$: one complex scalar | $\vec\nabla_{\Phi}S/m$ | in |
 | Klein–Gordon | $\mathbb{B}_{\Phi}$ | $\partial_{\imath}S/m$ | in |
 | Proca | $\mathbb{B}_{\Phi}$: four real | $A_{\imath}/\varrho$ | in |
-| Dirac | the bispinor ideal, eight real | $ic\tilde U_{\Psi,\mathrm{b}}^{-2}$ | in — the variables are |
+| Dirac | the bispinor ideal, eight real | $i\tilde U_{\Psi,\mathrm{b}}^{-2}$ | in — the variables are |
 | $\mathrm{SU}(4)$ | $\mathrm{Herm}(4)$: sixteen real | $\Omega_{\imath}\in\mathfrak{u}(4)$ | on |
 
 The test is one line: is the velocity a section of the base's own tangent bundle? At the four lower rungs yes; at the primordial rung no — $\Omega_{\imath}$ is $\mathfrak{u}(4)$-valued, and the fibre is twice the algebra's eight and not a sector of it. So the top rung is a fluid *on* the material sector, not *in* it, and that is not a demotion: its densities are scalars on the base with a base equation, its vorticity a curvature of the internal frame, and what is not a base vector is the flow — which is exactly what distinguishes a fluid from four scalar fields. The category error this repairs is "$\mathrm{SU}(4)$ acts on the field, that is to say on the material space": a gauge transformation is a fibre automorphism chosen independently at each point, its parameter depends on the point (hence the covariant derivative) and it does not move the point; the base never moves.
@@ -101,7 +101,7 @@ One letter, three objects — the worst collision in the corpus: the polar frame
 
 ### 6. The count: one substitution, three untouched objects
 
-Minimal coupling is $\vec v\mapsto\vec v_{\mathrm{mech}}$ and nothing else. Three objects stay free: the **gradient energy** (it carries the amplitude), the **quantum potential and stress** with $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_{\imath}Q_{\mathrm{qnt}}$, and the **mass shell's right side** $-c^2-2Q_{\mathrm{qnt}}/m$. **The count is the content**: a term added to the action changes the number of objects, a substitution cannot — which is the difference between "the charge couples" and "the equation changed", and is invisible equation by equation.
+Minimal coupling is $\vec v\mapsto\vec v_{\mathrm{mech}}$ and nothing else. Three objects stay free: the **gradient energy** (it carries the amplitude), the **quantum potential and stress** with $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_{\imath}Q_{\mathrm{qnt}}$, and the **mass shell's right side** $-1-2Q_{\mathrm{qnt}}/m$. **The count is the content**: a term added to the action changes the number of objects, a substitution cannot — which is the difference between "the charge couples" and "the equation changed", and is invisible equation by equation.
 
 ### 7. The classical layer, and which columns move
 

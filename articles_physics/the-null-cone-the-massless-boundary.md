@@ -42,7 +42,7 @@ $$
 the interval of inertia $(1,3)$. This is the **informational** form of a four-vector: Hermitian, with a real time coefficient. Multiplying by $i$ gives the **material** form $\tilde P_\Phi=i\tilde P$, anti-Hermitian, and the multiplication flips the sign of the norm:
 
 $$
-N(i\tilde P)=-N(\tilde P)=-\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2},
+N(i\tilde P)=-N(\tilde P)=-E^{2}+\lvert\vec p\rvert^{2},
 $$
 
 the same sum of four squares with the time coefficient imaginary, which is the corpus's four-momentum. The two forms have the same zero set, so the real light cone below is common to both: three-dimensional, and with the vertex removed it has two components, the future and the past cones.
@@ -114,7 +114,7 @@ So the real sky sits inside the Klein quadric as the set of **conjugate pairs**:
 
 ### The Boundary of the Mass Shell
 
-The mass shell of a particle of mass $m$ is the hyperboloid $N=m^{2}c^{2}$ in the Hermitian representative used in this section, and $N=-m^{2}c^{2}$ in the material representative; the sign is the representative's and the cone is common to both. Its boundary in the projectivised momentum space is the null cone: as $m\to0$ the hyperboloid approaches the cone, and the projectivised hyperboloid approaches the sky.
+The mass shell of a particle of mass $m$ is the hyperboloid $N=m^{2}$ in the Hermitian representative used in this section, and $N=-m^{2}$ in the material representative; the sign is the representative's and the cone is common to both. Its boundary in the projectivised momentum space is the null cone: as $m\to0$ the hyperboloid approaches the cone, and the projectivised hyperboloid approaches the sky.
 
 So the sky is the boundary of every mass shell, and the statement "the massless representations are limits of the massive ones" is the statement that the boundary is where the limits live.
 
@@ -152,7 +152,7 @@ The massive module of spin $j$ does not converge to a single massless module as 
 
 ### The Cusp
 
-The mass shell's two Casimirs, $N=-m^{2}c^{2}$ and the Pauli–Lubanski scalar, are independent for $m>0$ and become dependent on the cone: $N=0$ makes the Pauli–Lubanski vector proportional to the momentum, with the helicity as the constant. So the label space folds along the cone, and the fold is why the massless label set is not the $m\to0$ limit of the massive one.
+The mass shell's two Casimirs, $N=-m^{2}$ and the Pauli–Lubanski scalar, are independent for $m>0$ and become dependent on the cone: $N=0$ makes the Pauli–Lubanski vector proportional to the momentum, with the helicity as the constant. So the label space folds along the cone, and the fold is why the massless label set is not the $m\to0$ limit of the massive one.
 
 ### The Two Halves Separate
 
