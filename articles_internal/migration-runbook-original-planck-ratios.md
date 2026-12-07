@@ -19,11 +19,11 @@ corrections listed at the end of this note.
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 684 |
-| pairs failing | 360 — 96 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
+| pairs clean | 693 |
+| pairs failing | 351 — 87 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
 | internal files clean | 83 |
 | internal files failing | 54 — 21 on a unit shape alone, 15 on a unit shape and $\hbar$, 18 on $\hbar$ alone, 0 on the sentence alone |
-| files failing | 719 — 665 physics, 54 internal |
+| files failing | 701 — 647 physics, 54 internal |
 | $\hbar$-bearing files / occurrences | 482 / 2706 |
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
@@ -57,9 +57,28 @@ sentence 107 → **111**. Internal 62 → **54** failing and 75 → **83** clean
 nine done are the five $\hbar$ sites of D3 plus the four files of the earlier sessions. Unit-shape hits fell 75, of
 which 59 are the instrument and 16 the edits; $\hbar$ occurrences 2711 → 2706, all five from D3.
 
+**Measured after the twelfth session** (nine pairs of class A, one of them units-only; no internal file, no
+instrument change). Failing files 719 → **701**, failing pairs 360 → **351**, class A 96 → **87** with its unit
+numbers 3177 → **3116**; B unchanged at 114 pairs and 1947 unit numbers, C unchanged at 150 pairs and 0. Their
+$\hbar$ columns read 1125 → **1120** and 1345 → **1350**, which is not an edit: no pair of either class was touched,
+and the five that moved are one pair whose two files disagree, counted per file in the eleventh session's script and
+per pair here. The total is 2706, unchanged, and that is the number that matters. Files carrying the sentence
+111 → **129**, which is eighteen, the number of files the nine pairs edit.
+**The arithmetic closes to the pair and to the file**: 719 − 18 = 701, 360 − 9 = 351, 96 − 9 = 87, 684 + 9 = 693,
+and $\hbar$ total 2706 → 2706, unchanged, so no machine word moved. This is the first session since the seventh in
+which the instrument was not touched at all, and the first whose delta is entirely edits.
+
+**What the session found, in the order it found it.** The eight-to-fifteen band has more than $\mathrm{GeV}$ in it:
+five of the nine pairs carried one of the five constants, and two of those needed the constant's *convention* decided
+rather than its value looked up ($4\pi$ with $\epsilon_0$; $M_{\mathrm{Pl}}$ against the $h$-based mass). Three
+arithmetic traps are new to this note and are now in §*Corrections*: a squared unit takes the entry squared, a
+coefficient can carry the unit, and $M_{\mathrm{Pl}}$ is not the mass the page's number was computed with. One pair
+(`forty-six-of-sixty-two`) is units-only: its subject is the ratio $v/c$, so it needs a §*E* rewrite of its thesis and
+is held, with the twenty-three sites written out in its report.
+
 **Four numbers, four different questions, and the first session mixed them.** A *pair* fails if either file does; a
 *file* fails if it has a hard shape or a missing sentence; a *hit* is a line, so one file can carry dozens; and a
-*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 719  hard hits 6867  with sentence 111`), and the JSON
+*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 701  hard hits 6799  with sentence 129`), and the JSON
 carries `fail` per file. Any count quoted without saying which of the four it is has been the source of every
 disagreement in this note.
 
@@ -67,7 +86,8 @@ disagreement in this note.
 are the second and third sessions, `13c4118` … `4c101e8`; the five after them are the fourth, the eleven after
 those the fifth (`f9812855` … `5b0ba4f2`), the eight after those the sixth (`e62b3891` … `43d6bdc5`), the thirteen of the seventh
 (`bdf66287e` … `583626995`, plus `b92211bd9` and `633708212`), and the thirteen of the eighth
-(`295f70b8b` … `3e6ef1ec4`, with the two instrument commits `866ba31c1` and `e8dd7d9c6` before them).
+(`295f70b8b` … `3e6ef1ec4`, with the two instrument commits `866ba31c1` and `e8dd7d9c6` before them), the nine
+of the twelfth (`9e33d1926` … `1d5a142f6`, no instrument commit among them).
 The ninth session's fourteen pairs came in six commits, `c8402274a` … `bd1bb3ad9`, with the instrument commit
 `390897973` between the fourth and the fifth of them. The tenth session's twelve pairs came in twelve commits,
 `07bbbdfe0` … `e23a2f3b6`, with the instrument correction that closed class S (`7a074f03b`) between the tenth and
@@ -549,30 +569,33 @@ the collisions, the blocks. The commit carries the two article files — or the 
 ## What Remains
 
 **Counted, not estimated.** `articles_internal/migration_sweep.py --all`, 2026-12-06, after
-the eighty-five committed pairs. Two corpora, and the second one is the omission the first session never counted: the
+the one hundred committed pairs — one of them, `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down`, units
+only, its $c$-pass still open, so the instrument calls it clean and the count does not. Two corpora, and the second one is the omission the first session never counted: the
 **physics pairs** (`articles_physics/` with its `_simplified` mirror) and the **internal articles**
 (`articles_internal/`, 137 files, no mirrors, therefore one file per commit).
 
 | class | pairs | files | numbers left | $\hbar$ left |
 |---|---|---|---|---|
-| **A.** physics, a unit shape, no $\hbar$ | 96 | 191 | 3177 | 0 |
-| **B.** physics, a unit shape and $\hbar$ | 114 | 219 | 1947 | 1125 |
-| **C.** physics, $\hbar$ only | 150 | 255 | 0 | 1345 |
+| **A.** physics, a unit shape, no $\hbar$ | 87 | 173 | 3116 | 0 |
+| **B.** physics, a unit shape and $\hbar$ | 114 | 219 | 1947 | 1120 |
+| **C.** physics, $\hbar$ only | 150 | 255 | 0 | 1350 |
 | **S.** physics, the sentence alone | 0 | 0 | 0 | 0 |
 | **review only**, false positives read and dismissed | 21 | 42 | 0 | 0 |
 | **D1.** internal, a unit shape, no $\hbar$ | — | 21 | 360 | 0 |
 | **D2.** internal, a unit shape and $\hbar$ | — | 15 | 375 | 129 |
 | **D3.** internal, $\hbar$ only | — | 18 | 0 | 107 |
 | **S.** internal, the sentence alone | — | 0 | 0 | 0 |
-| clean | 684 | 1424 | — | — |
-| clean internal | — | 75 | — | — |
-| **total** | **1044** | **2225** | **5859** | **2706** |
+| clean | 693 | 1524 | — | — |
+| clean internal | — | 83 | — | — |
+| **total** | **1044** | **2225** | **5798** | **2706** |
 
-**Read the table as two independent queues that share one rule.** Physics: 360 failing pairs, 665 failing files.
-Internal: 54 failing files out of 137. Together 719 failing files, 5859 unit shapes and 2706 $\hbar$ to remove.
-(The review row counts the pairs and files that pass; it is not work. Its 21 pairs are inside the 684 clean pairs,
-not additional to them. The clean row counts *files good*, 1397, which is not twice the clean pairs: 59 files are
-clean inside a pair whose other file still fails, and that is why 2×684 does not reach it.)
+**Read the table as two independent queues that share one rule.** Physics: 351 failing pairs, 647 failing files.
+Internal: 54 failing files out of 137. Together 701 failing files, 5798 unit shapes and 2706 $\hbar$ to remove.
+(The review row counts the pairs and files that pass: 19 files, all physics, and it is not work. Its pairs are
+inside the 693 clean pairs, not additional to them. The clean row counts *files good*, 1524, which is not twice the
+clean pairs: 138 files are clean inside a pair whose other file still fails, and that is why 2×693 does not reach it.
+**One of the 693 is not migrated**: `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down` passes the sweep
+with twenty-three $c$s in it, which is §*F*'s lesson stated as a number — a page can be clean and not be done.)
 **No further class exists; there is no exemption list and no blocked set** — a page whose subject is a constant is an
 A, B or C pair (§*E*) and is converted, because the constants are $1$.
 
@@ -581,11 +604,11 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 96 pairs, and the two-to-five band is empty
+### A. Physics, a unit shape and no $\hbar$ — 87 pairs, and the two-to-five band is empty
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 0 | 0 | 28 | 43 | 25 |
+| pairs | 0 | 0 | 19 | 43 | 25 |
 
 **No pair in this class has a single unit any more.** Nineteen singletons are closed: eleven migrated, seven that the
 instrument had been falsely failing, and the last — `the-conformal-group-in-biquaternionic-form` — whose "unit" was the
@@ -597,13 +620,13 @@ established is the one to repeat in every band: find the value in the table or t
 delete the unit, place the sentence at the first Planck number *in each file that has one*, and commit the pair. Five
 of them needed a claim rewritten as well, and §*Corrections* names them.
 
-**The remaining 96 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
+**The remaining 87 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
 not 63 operations. The 26 pairs in the 41+ band are the class's largest single item and its most uniform: they are the
 phenomenology series — running couplings, hadron structure, the Landau pole, the Lamb shift, the proton radius, the
 PMNS matrix, the tree amplitudes — where every page quotes its scales in $\mathrm{GeV}$ and $\mathrm{MeV}$ and the
 band counts the occurrences, not the difficulty.
 
-### B. Physics, a unit shape and $\hbar$ — 115 pairs, order inside the pair
+### B. Physics, a unit shape and $\hbar$ — 114 pairs, order inside the pair
 
 **$\hbar$ first, then the units, then the sentence.** The $\hbar$ pass rewrites displays, and the sentence must land at
 the first number of Planck units, which the rewrite can move; placing it first means moving it twice. Bands: 15 / 26 /
@@ -758,9 +781,12 @@ because it was force-added. A report that exists on one disk is not an audit tra
 
 ### H. The order, and the check that the queue is moving
 
-1. A, band by band — S is closed, and so are the class-A singletons and the whole two-to-five band, so the **28**
-   six-to-fifteen-unit pairs come first. (`the-force-content-of-the-primordial-model` is the head of the queue;
-   `the-darwin-lagrangian` is the second and is held — see §*H*, item 5.)
+1. A, band by band — S is closed, and so are the class-A singletons and the whole two-to-five band, so the **19**
+   six-to-fifteen-unit pairs that remain come first. Nine of the band's twenty-eight closed in the twelfth session
+   (`the-force-content-of-the-primordial-model`, the QCD triplet, the three diagrams, the bound above strong coupling,
+   the crossing amplitude, the minimal coupling, the nine carriers, the QCD coefficient, and forty-six-of-sixty-two,
+   which is units-only and still owes its $c$-pass — see item 5). The band's head is now
+   `the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds`.
 2. D3, then D1, then D2 — the internal queue, cheapest class first.
 3. B, band by band, $\hbar$ first inside each pair.
 4. C, after the one probe. There is one decision and it is named in item 5; nothing else waits.
@@ -775,6 +801,14 @@ because it was force-added. A report that exists on one disk is not an audit tra
    ratio and a ratio survives — but it is a rewrite of the page's spine, so it waits for a decision rather than being
    guessed at. The page stays in the queue and is not migrated until then; the band's head passes to
    `the-force-content-of-the-primordial-model`.
+
+**Held, second: `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down`.** Not a decision — the rule is
+§*E* and it is clear — but a rewrite of the page's thesis, so it is queued by name rather than guessed at inside a
+batch. Its units are converted (250 TeV, 1 MeV, 5.0e-18 s, and the 2.42 coefficient that carried the second) and the
+sweep now reports nine zeros on both files **while twenty-three $c$s remain in the article and eight in the mirror**:
+the title ("Why $v/c\to0$"), the claim ("moves at $c$"), the table header and five cells, $\omega=cp$, and
+$\langle v\rangle/c=\sqrt{8T/(\pi mc^{2})}$. The full site list is in its report. **This is the page that proves the
+gate cannot be the sole measure**: it is inside the 693 clean pairs and outside the migrated ones.
 
 **Inside every pair, and before its commit: the constant read.** The sweep cannot see $c$, $G$, $h$, $k_B$ or
 $\epsilon_0$ (§*D4*); one pass of §*The Five Replacements* against every display is part of the pair, not an extra
@@ -831,5 +865,10 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | "in seconds" is a unit word and only that | on `the-effective-optical-metric` it names a *coordinate*, and the page exists to distinguish two readings of one form: in the length coordinate ($r'_t$, coefficient $1$) and in the time coordinate ($t'$, coefficient $c^2$). Renaming it "in Planck times" would collapse the distinction. The repair is "in the time coordinate $t'$" at seven sites, and no sentence follows — the file has no dimensional number. The rule is: rename the object the phrase names, and only fall back to a Planck unit when the phrase names a unit and nothing else. |
 | a multi-letter `\mathrm{}` in a subscript is a unit | `c_{\mathrm{s}}` is a sound speed and `t_{\mathrm{dyn}}` a dynamical time: a *subscript* names the quantity, so a multi-letter unit word there is review (101 sites, 20 files) and a standalone one is still hard. A single letter in a subscript is still hard when it follows a number or a `}` |
 | a Planck-scale number in a table cell calls for the sentence | not when the table's header names the column *residual*. `structure-SU2-worked-cases` prints eight residual cells ($2\times10^{-16}$, $7\times10^{-16}$, and so on) under `| check | residual |`, and one of them, $3\times10^{-18}$, is inside the sweep's exponent window. The sentence trigger now skips any number in a table whose header row carries residual, residue or error; the file has no unit and no $\hbar$, so it leaves the failing set with no edit and becomes the class-S file that closes the class. The rule was tested both ways: a `| particle | mass |` table still demands the sentence. |
+
+| a squared unit is converted with its entry | squared: $7.5\times10^{-5}\ \mathrm{eV^{2}}$ is $7.5\times10^{-5}\times(3.267\,634\times10^{-29})^{2}=8.01\times10^{-62}$, and $2.54\times10^{-47}\ \mathrm{GeV^{4}}$ is $2.54\times10^{-47}\times(3.267\,634\times10^{-20})^{4}=2.896\times10^{-125}$. A reciprocal entry squares the reciprocal, so $\mathrm{TeV^{-2}}$ multiplies by $(3.267\,634\times10^{-17})^{-2}=9.36\times10^{32}$, not by $10^{-34}$ |
+| a coefficient in a display is dimensionless | not always. $t=2.42\,g_{*}^{-1/2}(T/1\,\mathrm{MeV})^{-2}\ \mathbf{s}$ carries its second in the trailing unit *and* in the coefficient; deleting the unit and keeping $2.42$ gives a duration $7.4\times10^{42}$ too small. The test is the page's own output: $2.42\times7.399\,816\times10^{42}=1.791\times10^{43}$, and only that value reproduces the printed $5.0\times10^{-18}\ \mathrm{s}$. `forty-six-of-sixty-two` |
+| the $4\pi$ of $e^{2}/(4\pi\epsilon_0)$ goes with the charge | it goes with $\epsilon_0$'s *rationalized* form, which the corpus does not use. The authority's law is $F=q_1q_2/(\epsilon_0r^{2})$, no circle constant, and it says a rationalized convention "would rescale $\epsilon_0$ and $q_P$ by a fixed convention factor; that factor is not part of this set". So $e^{2}/(4\pi\epsilon_0)$ becomes $e^{2}$, not $e^{2}/4\pi$ — and the page's own number decides it: keeping the $4\pi$ gives $1.02\times10^{-35}$ where the page prints $8.1\times10^{-37}$, deleting it gives $8.09\times10^{-37}$. `minimal-coupling-and-the-total-action-with-the-standard-model` |
+| $M_{\mathrm{Pl}}$ is the mass the page's numbers were computed with | it is the *reduced* one, and under $h=1$ it is not $1$ but $1/\sqrt{2\pi}$. So $(m_p/M_{\mathrm{Pl}})^{2}=5.9\times10^{-39}$ is $m_{p}^{2}=9.39\times10^{-40}$ — the printed value over $2\pi$ — and the two halves of that display then differ by exactly $1/\alpha_u$, which is what makes the pair consistent. A ratio to a scale name is *not* the letter alone: convert the scale. |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.
