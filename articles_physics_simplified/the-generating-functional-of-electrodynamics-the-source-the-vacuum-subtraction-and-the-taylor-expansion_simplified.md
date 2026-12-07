@@ -107,6 +107,6 @@ One integral of the exponentiated action with one source per field, divided by i
 
 ## What This Simplification Omits
 
-- The conventions preamble (the metric $\delta_{\imath\jmath}$ with four $+1$, the weight $\varepsilon=(1,-1,-1,-1)$, the measure $\mathrm d^4r_\Phi$ with $1/c$, $ϙ^{2}/(4\pi)=\alpha$, $\kappa=2\piϙ$ and the angle $2\pi S$), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (the metric $\delta_{\imath\jmath}$ with four $+1$, the weight $\varepsilon=(1,-1,-1,-1)$, the measure $\mathrm d^4r_\Phi$ with $1$, $ϙ^{2}/(4\pi)=\alpha$, $\kappa=2\piϙ$ and the angle $2\pi S$), the checks list, the summary, the notation table and the further reading.
 
 Kept: the boxed integral and the free Gaussian; the two-source counting, current equation, conservation condition and $Z_0[0]=1$ normalisation; the determinant exponents and the division-versus-logarithm distinction with $W$'s derivatives; the Taylor formula, the order table, the $(2n-1)!!$ pairings, the fourth-order decomposition and the Grassmann truncation; the Legendre relations, $\Gamma^{(2)}W^{(2)}=1$, the tree and one-loop terms and the loop-power argument; the free-case Gaussian, the gauge-fixed photon determinant and the determinant signs.

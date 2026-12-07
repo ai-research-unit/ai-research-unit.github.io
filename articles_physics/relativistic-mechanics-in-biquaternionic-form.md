@@ -63,7 +63,7 @@ The interval is invariant under the Lorentz group, which in the biquaternion fra
 The **four-velocity biquaternion** of a particle with velocity $\vec v$ is
 
 $$
-\tilde{V}_{\Phi} = \gamma\left(ic\,e_t + \vec v\right),
+\tilde{V}_{\Phi} = \gamma\left(i\,e_t + \vec v\right),
 $$
 
 where
@@ -72,48 +72,48 @@ $$
 \gamma = \frac{1}{\sqrt{1 - \vec v^{2}}}
 $$
 
-is the Lorentz factor. The scalar part of $\tilde{V}_{\Phi}$ is imaginary ($i\gamma c$) and the vector part is real ($\gamma\vec v$), so $\tilde{V}_{\Phi}$ lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, like the four-position. In compact form,
+is the Lorentz factor. The scalar part of $\tilde{V}_{\Phi}$ is imaginary ($i\gamma$) and the vector part is real ($\gamma\vec v$), so $\tilde{V}_{\Phi}$ lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, like the four-position. In compact form,
 
 $$
-\tilde{V}_{\Phi} = ic\,\gamma\,e_t + \gamma\vec v.
+\tilde{V}_{\Phi} = i\gamma\,e_t + \gamma\vec v.
 $$
 
 The four-velocity satisfies the normalization condition
 
 $$
-\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = \gamma^2\left(-c^2 + \vec v^2\right) = -c^2,
+\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = \gamma^2\left(-1 + \vec v^2\right) = -1,
 $$
 
-which is the biquaternion form of the standard relativistic normalization $v_{\imath} v_{\imath} = -c^2$. The normalization is the statement that the four-velocity has a fixed negative norm determined by the speed of light. It is a constraint, not an identity: not every biquaternion satisfies it, only the four-velocities of physical particles.
+which is the biquaternion form of the standard relativistic normalization $v_{\imath} v_{\imath} = -1$. The normalization is the statement that the four-velocity has a fixed negative norm determined by the speed of light. It is a constraint, not an identity: not every biquaternion satisfies it, only the four-velocities of physical particles.
 
 ## The Four-Momentum
 
 The **four-momentum biquaternion** is
 
 $$
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = \gamma m\left(ic\,e_t + \vec v\right) = i\frac{E}{c}\,e_t + \vec p,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = \gamma m\left(i\,e_t + \vec v\right) = iE\,e_t + \vec p,
 $$
 
-where $m$ is the rest mass, $E = \gamma m c^2$ is the relativistic energy, and $\vec p = \gamma m\vec v$ is the relativistic three-momentum. The scalar part of $\tilde{P}_{\Phi}$ is $iE/c$ and the vector part is $\vec p$, so $\tilde{P}_{\Phi}$ also lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$.
+where $m$ is the rest mass, $E = \gamma m$ is the relativistic energy, and $\vec p = \gamma m\vec v$ is the relativistic three-momentum. The scalar part of $\tilde{P}_{\Phi}$ is $iE$ and the vector part is $\vec p$, so $\tilde{P}_{\Phi}$ also lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$.
 
 ## The Mass-Shell Relation
 
 The four-momentum satisfies the mass-shell relation
 
 $$
-\boxed{\;\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = m^2 \tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -m^2 c^2\;}
+\boxed{\;\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = m^2 \tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -m^2\;}
 $$
 
 Expanding in components,
 
 $$
-\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = \left(i\frac{E}{c}\right)^2 + \vec p^2 = -\frac{E^2}{c^2} + \vec p^2 = -m^2 c^2,
+\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = \left(iE\right)^2 + \vec p^2 = -E^{2} + \vec p^2 = -m^{2},
 $$
 
 which is the standard relativistic energy–momentum relation
 
 $$
-E^2 = \vec p^2 c^2 + m^2 c^4.
+E^2 = \vec p^2 + m^2.
 $$
 
 The mass-shell relation is the **constraint that defines the physical four-momenta**. In the biquaternion language, it is the statement that the **biquaternion norm of the four-momentum is a fixed negative constant**, determined by the rest mass and the speed of light. Particles of different masses lie on different shells (different values of $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}$); massless particles lie on the **null shell** $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = 0$, corresponding to the light cone.
@@ -126,9 +126,9 @@ $$
 \tilde{\mathcal F}_{\Phi,\mathrm{frc}} = \frac{d\tilde{P}_{\Phi}}{d\tau},
 $$
 
-where $\tau$ is the proper time of the particle, defined by $d\tau = dr'_t/(c\gamma)$. The four-force biquaternion lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, like $\tilde{P}_{\Phi}$.
+where $\tau$ is the proper time of the particle, defined by $d\tau = dr'_t/\gamma$. The four-force biquaternion lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, like $\tilde{P}_{\Phi}$.
 
-Since $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2c^2$ is constant along the worldline, differentiating gives
+Since $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2$ is constant along the worldline, differentiating gives
 
 $$
 \tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural} + \tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural} = 0,
@@ -139,7 +139,7 @@ which is the biquaternion form of the standard orthogonality condition $f_{\imat
 For a charged particle in an electromagnetic field, the four-force in component form is
 
 $$
-\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = i\gamma\frac{ϙ}{c}\left(\vec E\cdot\vec v\right)e_t + \gamma ϙ\left(\vec E + \vec v\times\vec B\right),
+\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = i\gamma ϙ\left(\vec E\cdot\vec v\right)e_t + \gamma ϙ\left(\vec E + \vec v\times\vec B\right),
 $$
 
 where $ϙ$ is the charge, $\vec E$ and $\vec B$ are the electric and magnetic fields, and $\vec v$ is the particle velocity. The scalar part is the power delivered to the particle (imaginary, as required by the $i r'_t$ convention for a four-vector), and the vector part is the relativistic three-force $\gamma ϙ(\vec E + \vec v\times\vec B)$.
@@ -155,7 +155,7 @@ The action is one of the eight formulas listed at the end of this article and it
 The **four-current biquaternion** is
 
 $$
-\tilde{J}_{\Phi} = ic\,\rho\,e_t + \vec j,
+\tilde{J}_{\Phi} = i\rho\,e_t + \vec j,
 $$
 
 where $\rho$ is the charge density and $\vec j$ is the current density. The current biquaternion lies in $\mathbb{B}_{\Phi}$ (imaginary scalar part, real vector part). The conservation of charge is expressed by the biquaternion equation
@@ -167,20 +167,20 @@ $$
 where $(\tilde\nabla_\Phi)^{\natural} = e_t\partial/\partial R_t - \vec e_x\partial/\partial R_x - \vec e_y\partial/\partial R_y - \vec e_z\partial/\partial R_z$ is the quaternion conjugate of the biquaternionic gradient. Expanding the scalar part,
 
 $$
-\mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}\right) = \partial/\partial R_t(ic\rho) + \mathrm{div}\,\vec j = c\,\frac{\partial \rho}{\partial r'_t} + \mathrm{div}\,\vec j,
+\mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}\right) = \partial/\partial R_t(i\rho) + \mathrm{div}\,\vec j = \frac{\partial \rho}{\partial r'_t} + \mathrm{div}\,\vec j,
 $$
 
 so the condition is the standard continuity equation
 
 $$
-c\,\frac{\partial \rho}{\partial r'_t} + \mathrm{div}\,\vec j = 0.
+\frac{\partial \rho}{\partial r'_t} + \mathrm{div}\,\vec j = 0.
 $$
 
 The condition is the scalar part of $(\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi} = 0$. The full equation $(\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi} = 0$ is stronger, because the vector part of $(\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}$ does not vanish in general: it involves the spatial derivatives of $\rho$ and $\vec j$, and it does not correspond to a standard physical conservation law. So the continuity equation is the scalar projection of the biquaternion conservation law.
 
 ## The Wave Equations, and Where They Are Treated
 
-The mechanics above closes without a field equation. The mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}c^{2}$ is the kinematic statement, and it is what the four-momentum of a particle obeys whether or not a field is written for it.
+The mechanics above closes without a field equation. The mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}$ is the kinematic statement, and it is what the four-momentum of a particle obeys whether or not a field is written for it.
 
 The two free wave equations that a field of mass $m$ obeys, the Klein–Gordon equation for a scalar and the Dirac pair for a spinor, are not kinematics and are not stated here. They belong to *Biquaternion Universe Standard Model Force-Free*, which writes them in *The Klein–Gordon Equation in Biquaternionic Form* and *The Dirac Equation in Biquaternionic Form*, together with their polar and momentum-space forms, their fluids and their propagators. This article uses none of them and fixes no mass coefficient.
 
@@ -190,19 +190,19 @@ The two free wave equations that a field of mass $m$ obeys, the Klein–Gordon e
 |---|---|---|
 | Four-position | $\tilde R_\Phi = i r'_{t}\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | — |
 | Invariant interval | $ds^2 = d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}$ | $= -d{r'_{t}}^2 +dr_x^2+dr_y^2+dr_z^2$ |
-| Four-velocity | $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -c^2$ |
-| Four-momentum | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ | $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2c^2$ |
-| Mass-shell relation | $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2c^2$ | — |
+| Four-velocity | $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -1$ |
+| Four-momentum | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ | $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2$ |
+| Mass-shell relation | $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2$ | — |
 | Four-force | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau$ | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural} + \tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural} = 0$ |
-| Action | $S = -mc\int\sqrt{-\,d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}}$ | — |
-| Current | $\tilde{J}_{\Phi} = ic\rho\,e_t + \vec j$ | $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = 0$ |
+| Action | $S = -m\int\sqrt{-\,d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}}$ | — |
+| Current | $\tilde{J}_{\Phi} = i\rho\,e_t + \vec j$ | $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = 0$ |
 
 
 ## Structural Observations
 
 The four-vectors live in $\mathbb{B}_{\Phi}$. The four-position, four-velocity, four-momentum, four-force, four-potential, and four-current all lie in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ (imaginary scalar part, real vector part). This subspace is the biquaternion image of the Minkowski four-vector space, and it is closed under the natural Lorentz-covariant operations (addition, scalar multiplication by real numbers, and rotor conjugation).
 
-**The mass-shell relation is a norm condition.** The statement $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2c^2$ is the statement that the **biquaternion norm** of the four-momentum is a fixed negative constant. Massless particles satisfy $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = 0$, which is the condition that the four-momentum lies on the **zero divisor cone** of the algebra (see the companion article on biquaternion zero divisors). So the light cone of Minkowski space is, in the biquaternion language, the **material-sector part of the zero divisor set** of the algebra.
+**The mass-shell relation is a norm condition.** The statement $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2$ is the statement that the **biquaternion norm** of the four-momentum is a fixed negative constant. Massless particles satisfy $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = 0$, which is the condition that the four-momentum lies on the **zero divisor cone** of the algebra (see the companion article on biquaternion zero divisors). So the light cone of Minkowski space is, in the biquaternion language, the **material-sector part of the zero divisor set** of the algebra.
 
 The conserved current is a scalar projection of the biquaternion conservation law. The continuity equation is the scalar part of $(\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi} = 0$. The full biquaternion equation is stronger, and the vector part of $(\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}$ does not have an independent physical interpretation as a conservation law.
 
@@ -228,9 +228,9 @@ Two cautions. The claim is relative to this particular calculus and must not be 
 
 1. The Lorentz transformation of four-vectors. The four-vectors in $\mathbb{B}_{\Phi}$ transform under the Lorentz group by a rotor conjugation involving the boost biquaternion. The precise form of this transformation, and its relation to the standard four-vector transformation, is the subject of the companion article on the Lorentz transformation.
 
-2. The Lorentz force in biquaternion form. The four-force in component form is standard: $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = i\gamma ϙ(\vec E\cdot\vec v)/c\,e_t + \gamma ϙ(\vec E + \vec v\times\vec B)$. Its expression as a biquaternion product of the field-strength biquaternion $\tilde F$ and the four-velocity $\tilde{V}_{\Phi}$ is not simply the real part of $\tilde F\tilde{V}_{\Phi}$; the correct expression involves the representation theory of $\mathbb{B}$ in the even subalgebra of $\mathrm{Cl}_{1,3}$, and it remains to be worked out cleanly. This is left for a future revision, and it may be addressed by the scientific literature on the biquaternion formulation of the Lorentz force.
+2. The Lorentz force in biquaternion form. The four-force in component form is standard: $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = i\gamma ϙ(\vec E\cdot\vec v)e_t + \gamma ϙ(\vec E + \vec v\times\vec B)$. Its expression as a biquaternion product of the field-strength biquaternion $\tilde F$ and the four-velocity $\tilde{V}_{\Phi}$ is not simply the real part of $\tilde F\tilde{V}_{\Phi}$; the correct expression involves the representation theory of $\mathbb{B}$ in the even subalgebra of $\mathrm{Cl}_{1,3}$, and it remains to be worked out cleanly. This is left for a future revision, and it may be addressed by the scientific literature on the biquaternion formulation of the Lorentz force.
 
-3. The Lagrangian formulation. The biquaternion action $S = -mc\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}}$ is a real Lorentz scalar. Can the full Lagrangian formulation of relativistic mechanics (including interactions) be expressed in biquaternion form? A later tensor-dynamics formulation (de Haas, arXiv:1401.4470v1) gives one: the Lagrangian density as the trace of the stress–energy tensor, and the conservation law as the general force equation $\partial/\partial R_{\jmath} T_{\jmath\imath} + \partial/\partial R_{\imath} \mathrm{Lag} = 0$. It is recorded, with its signs and its cautions, in *The Tensor-Dynamics Reading, and the Question of Extra Terms* above.
+3. The Lagrangian formulation. The biquaternion action $S = -m\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}}$ is a real Lorentz scalar. Can the full Lagrangian formulation of relativistic mechanics (including interactions) be expressed in biquaternion form? A later tensor-dynamics formulation (de Haas, arXiv:1401.4470v1) gives one: the Lagrangian density as the trace of the stress–energy tensor, and the conservation law as the general force equation $\partial/\partial R_{\jmath} T_{\jmath\imath} + \partial/\partial R_{\imath} \mathrm{Lag} = 0$. It is recorded, with its signs and its cautions, in *The Tensor-Dynamics Reading, and the Question of Extra Terms* above.
 
 4. The Hamiltonian formulation. The biquaternion form of the relativistic Hamiltonian and the associated Hamilton equations have not been developed.
 
@@ -246,7 +246,7 @@ The eight basic formulas of relativistic mechanics, four-position, invariant int
 
 - The invariant interval is the biquaternion norm of the four-position displacement biquaternion.
 - The four-velocity, four-momentum, four-force, four-potential, and four-current lie in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$.
-- The mass-shell relation is the biquaternion-norm condition $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2c^2$.
+- The mass-shell relation is the biquaternion-norm condition $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^2$.
 - The light cone is the material-sector part of the zero-divisor set of the algebra.
 - The conserved current is characterized by the scalar part of the quaternion-conjugate gradient vanishing.
 
@@ -263,10 +263,10 @@ These identities are algebraic, not physical. They are the reason the biquaterni
 | $\vec v$ | Particle three-velocity |
 | $\gamma = 1/\sqrt{1 - \vec v^{2}}$ | Lorentz factor |
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position biquaternion |
-| $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | Four-velocity biquaternion |
+| $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity biquaternion |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ | Four-momentum biquaternion |
 | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau$ | Four-force biquaternion |
-| $\tilde{J}_{\Phi} = ic\rho\,e_t + \vec j$ | Four-current biquaternion |
+| $\tilde{J}_{\Phi} = i\rho\,e_t + \vec j$ | Four-current biquaternion |
 | $\tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm (scalar quadratic form) |
 | $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \vec e_x\partial/\partial R_x + \vec e_y\partial/\partial R_y + \vec e_z\partial/\partial R_z$ | Biquaternionic gradient |
 | $(\tilde\nabla_\Phi)^{\natural} = e_t\partial/\partial R_t - \vec e_x\partial/\partial R_x - \vec e_y\partial/\partial R_y - \vec e_z\partial/\partial R_z$ | Quaternion-conjugate gradient |

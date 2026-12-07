@@ -4,7 +4,7 @@
 
 **What this file is.** A compressed map of the category *Biquaternion Universe Non Relativistic Approximation of Quantum Theory*, eighty articles. It gives the objects, the boxed equations, the non-trivial claims. No proofs: an agent re-derives them. Every formula is copied from the source article named in the section.
 
-**What the category does.** It takes the relativistic theory of the previous category and drops the $1/c$ terms. Two things survive the limit and one thing does not.
+**What the category does.** It takes the relativistic theory of the previous category and drops the corrections that vanish at low speed. Two things survive the limit and one thing does not.
 
 | Survives | Does not survive |
 |---|---|
@@ -44,11 +44,11 @@ from the algebra. It states it as an independent axiom, and it records why: the 
 **The equation, and the direction of the generator.**
 
 $$
-i \frac{h}{2\pi} c\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi,\qquad \tilde H_\Psi=h_t\,e_t+i\vec h_\Psi\in\mathbb{B}_{\Psi},\qquad \tilde\Xi\in\mathbb{B}.
+i \frac{h}{2\pi}\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi,\qquad \tilde H_\Psi=h_t\,e_t+i\vec h_\Psi\in\mathbb{B}_{\Psi},\qquad \tilde\Xi\in\mathbb{B}.
 $$
 
 $$
-\frac{\partial}{\partial r'_t}\tilde\Xi=\frac{2\pi 1}{h c}\bigl(-i\tilde H_\Psi\bigr)\tilde\Xi,\qquad -i\tilde H_\Psi\in\mathbb{B}_{\Phi}.
+\frac{\partial}{\partial r'_t}\tilde\Xi=\frac{2\pi}{h}\bigl(-i\tilde H_\Psi\bigr)\tilde\Xi,\qquad -i\tilde H_\Psi\in\mathbb{B}_{\Phi}.
 $$
 
 **The non-trivial claim.** The Hamiltonian is informational and the generator of time translation is material: $i\mathbb{B}_{\Psi}=\mathbb{B}_{\Phi}$. The factor $i$ moves the element between the sectors, and this is why the time evolution is a one-parameter family of congruences and not a one-parameter family of multiplications.
@@ -336,7 +336,7 @@ $$
 
 | Item | Formula |
 |---|---|
-| Schrödinger | $i \frac{h}{2\pi} c\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ |
+| Schrödinger | $i \frac{h}{2\pi}\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ |
 | generator, in the material sector | $-i\tilde H_\Psi\in\mathbb{B}_{\Phi}$ |
 | polar form | $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, exists iff $N\neq0$ |
 | classical limit | $\tfrac{1}{2m}\langle\vec\nabla_\Phi S\rangle_{\natural}=E-V$ |

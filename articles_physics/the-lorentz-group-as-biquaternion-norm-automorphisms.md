@@ -372,7 +372,7 @@ $$
 \cos^2\theta = \frac{1-v^2}{1+v^2\cot^2\alpha} ,
 $$
 
-where $\theta$ is the angle between $\vec p$ and $\vec q$ and $v=|\delta\vec X|/\delta T$ is the speed in units of $c$; at $v=0$ it forces $\cos^2\theta=1$, the pair parallel or antiparallel, which the source reads as a possible origin of spin.
+where $\theta$ is the angle between $\vec p$ and $\vec q$ and $v=|\delta\vec X|/\delta T$ is the speed; at $v=0$ it forces $\cos^2\theta=1$, the pair parallel or antiparallel, which the source reads as a possible origin of spin.
 
 The relation is an identity, not a numerical coincidence. Put $u=\lvert\vec p\rvert$, $w=\lvert\vec q\rvert$ and $c=\cos\theta$. The phase invariant gives $\tan\alpha=2uwc/(u^2-w^2)$, and the interval element gives $v^2=4u^2w^2(1-c^2)/(u^2+w^2)^2$ since $\lvert\vec X\rvert=2uw\sin\theta$ and $T=u^2+w^2$. Then
 

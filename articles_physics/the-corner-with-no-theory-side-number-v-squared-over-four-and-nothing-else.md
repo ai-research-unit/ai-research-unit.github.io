@@ -73,8 +73,8 @@ neglecting. The formula $v^{2}/4$ is exact at leading order and is the whole of 
 
 The solutions supply the missing $p$, and the comparison with QED shows why their supply is not a theory-side number.
 
-**The free solution.** A plane wave has $p$ arbitrary. The corner is available for every $p\ll mc$, and the ratio
-$v^{2}/4$ varies continuously from $0$ to $\tfrac14$ as $p$ goes from $0$ to $mc$. The layer has no preferred $p$ and
+**The free solution.** A plane wave has $p$ arbitrary. The corner is available for every $p\ll m$, and the ratio
+$v^{2}/4$ varies continuously from $0$ to $\tfrac14$ as $p$ goes from $0$ to $m$. The layer has no preferred $p$ and
 therefore no preferred value of its own expansion parameter.
 
 **QED's supply.** In hydrogen the Coulomb problem fixes $p\sim Z\alpha m_ec$ for the ground state. Substituting,
@@ -91,7 +91,7 @@ number exists because the potential supplied $Z$ and $\alpha$; the theory did no
 property of the process, which is [the nine-masses
 article](../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html)'s subject.
 
-**What the solutions do supply.** The mass. At a fixed kinetic energy $T$, $v=\sqrt{2T/mc^{2}}$, so the mass
+**What the solutions do supply.** The mass. At a fixed kinetic energy $T$, $v=\sqrt{2T/m}$, so the mass
 sets the scale of the coordinate at fixed $T$. That is the one theory-side input the corner has, and it enters
 through the carrier rather than through the corner.
 
@@ -99,16 +99,16 @@ through the carrier rather than through the corner.
 
 The applications are the places where the formula is evaluated, and each evaluation borrows its number from outside.
 
-**The electron at $3.2676\times10^{-29}$.** $T=3.2676\times10^{-29}$, $mc^{2}=1.6698\times10^{-23}$, so $v=1.98\times10^{-3}$ and
+**The electron at $3.2676\times10^{-29}$.** $T=3.2676\times10^{-29}$, $m=1.6698\times10^{-23}$, so $v=1.98\times10^{-3}$ and
 $v^{2}/4=9.8\times10^{-7}$. The number is small and it is not the layer's.
 
-**The top at $3.2676\times10^{-29}$.** $mc^{2}=5.653\times10^{-18}$, so $v=3.40\times10^{-6}$ and $v^{2}/4=2.9\times10^{-12}$.
+**The top at $3.2676\times10^{-29}$.** $m=5.653\times10^{-18}$, so $v=3.40\times10^{-6}$ and $v^{2}/4=2.9\times10^{-12}$.
 The same formula, a different process, a different number.
 
 **The atomic case.** A hydrogen electron has $v=\alpha=7.3\times10^{-3}$ and $v^{2}/4=1.3\times10^{-5}$. The
 coincidence with $(Z\alpha)^{2}/4$ is the statement that the atom's momentum is the charge's, not the layer's.
 
-**The thermal case.** At temperature $T$, a non-relativistic carrier has $v\sim\sqrt{3k_BT/mc^{2}}$. At room
+**The thermal case.** At temperature $T$, a non-relativistic carrier has $v\sim\sqrt{3k_BT/m}$. At room
 temperature and for the electron this is $1.3\times10^{-5}$, and the correction is $4\times10^{-11}$. The bath sets
 the number.
 
@@ -125,7 +125,7 @@ corner has the coordinate but not the scale.
 theory. The expansion parameter is a ratio of a process momentum to a theory scale, and the theory supplies the
 denominator.
 
-**This corner's form.** The denominator would have to be $mc$, and the ratio $p/(mc)$ is $v$: the coordinate
+**This corner's form.** The denominator would have to be $m$, and the ratio $p/(m)$ is $v$: the coordinate
 itself. So the expansion parameter is the coordinate, and there is no second scale to compare it with. That is why
 the corner is a corner — a limit of the coordinate — rather than an effective-theory truncation with a priced error.
 
@@ -169,7 +169,7 @@ the sense in which the corner's budget is empty for want of a quantity rather th
 and the quantity is supplied by the solution and not by the theory. QED's $(Z\alpha)^{2}$ is the opposite case, where
 a Coulomb problem supplies $Z$ from outside and the theory supplies $\alpha$ from inside.
 
-**The scale the corner prints.** At $v=0.1c$ the relative size is $2.5\times10^{-3}$; at $v=0.01c$ it is
+**The scale the corner prints.** At $v=0.1$ the relative size is $2.5\times10^{-3}$; at $v=0.01$ it is
 $2.5\times10^{-5}$. The number moves with the process and not with the carrier, so a single carrier can present
 every value of the corner's coordinate from $0$ to $1$ depending on how it is prepared. That is what it means for the
 corner's availability to be a property of the process.
@@ -212,7 +212,7 @@ a formula, and the formula is the whole of what it can print.
 | $\alpha$ | $7.297\times10^{-3}$, zero in the layer |
 | $\mathbf v$ | the guidance velocity, $\nabla S/m$ |
 | $S$ | the phase of the solution |
-| $v^{2}/4c^{2}$ | the deleted term's relative size |
+| $v^{2}/4$ | the deleted term's relative size |
 
 ## Further Reading
 

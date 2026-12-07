@@ -10,7 +10,7 @@ The companion articles use the Lorentz rotor as a **fixed** transformation. *The
 This article gives the rotor a **proper-time dependence**. For each event $\tau$ on the worldline of a particle there is a rotor $\tilde U(\tau)$ that carries the particle's rest frame to the laboratory, in the sense
 
 $$
-\tilde{P}_{\Phi}(\tau) = \tilde U(\tau)\,\bigl(imc\,e_t\bigr)\,\tilde U(\tau)^{*},
+\tilde{P}_{\Phi}(\tau) = \tilde U(\tau)\,\bigl(im\,e_t\bigr)\,\tilde U(\tau)^{*},
 $$
 
 where $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ is the four-momentum. The rotor is called the particle's **eigenspinor**, after W. E. Baylis, and it is the natural dynamical variable of the worldline: the four-momentum is a quadratic function of it, so the three independent components of the velocity are carried by the eight parameters of the rotor, of which four are fixed by unit norm and one by the choice of rest frame. The eigenspinor obeys a single linear equation,
@@ -31,19 +31,19 @@ The article is organised as follows. The next section defines the eigenspinor an
 
 ## The Eigenspinor of a Worldline
 
-The four-momentum of a particle of rest mass $m$ is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$, with $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ the four-velocity. It lies in the material sector $\mathbb{B}_{\Phi}$ and its biquaternion norm is fixed,
+The four-momentum of a particle of rest mass $m$ is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$, with $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ the four-velocity. It lies in the material sector $\mathbb{B}_{\Phi}$ and its biquaternion norm is fixed,
 
 $$
-\tilde{P}_{\Phi} \in  \mathbb{B}_{\Phi}, \qquad \langle\tilde{P}_{\Phi}\rangle_{\natural}  = \langle\tilde{P}_{\Phi},\tilde{P}_{\Phi}\rangle_{\natural}  = \tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}\,c^{2}.
+\tilde{P}_{\Phi} \in \mathbb{B}_{\Phi}, \qquad \langle\tilde{P}_{\Phi}\rangle_{\natural} = \langle\tilde{P}_{\Phi},\tilde{P}_{\Phi}\rangle_{\natural}  = \tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}.
 $$
 
-**Definition.** The **eigenspinor** of the worldline is the rotor $\tilde U(\tau)$ that carries the rest four-momentum $imc\,e_t$ to the lab four-momentum,
+**Definition.** The **eigenspinor** of the worldline is the rotor $\tilde U(\tau)$ that carries the rest four-momentum $im\,e_t$ to the lab four-momentum,
 
 $$
-\boxed{\;\tilde{P}_{\Phi}(\tau) = \tilde U(\tau)\,\bigl(imc\,e_t\bigr)\,\tilde U(\tau)^{*}\;}
+\boxed{\;\tilde{P}_{\Phi}(\tau) = \tilde U(\tau)\,\bigl(im\,e_t\bigr)\,\tilde U(\tau)^{*}\;}
 $$
 
-The rest four-momentum $imc\,e_t$ is central, so the definition reads $\tilde{P}_{\Phi} = imc\,\tilde U\tilde U^{*}$; the whole of the velocity is carried by the product $\tilde U\tilde U^{*}$.
+The rest four-momentum $im\,e_t$ is central, so the definition reads $\tilde{P}_{\Phi} = im\,\tilde U\tilde U^{*}$; the whole of the velocity is carried by the product $\tilde U\tilde U^{*}$.
 
 A word on signs, because this is where the translation from the source is easiest to get wrong. For a pure boost of rapidity $\theta_{\mathrm{rpd}}$ along $\vec u$ the eigenspinor is
 
@@ -62,18 +62,18 @@ of *The Lorentz Transformation as a Biquaternionic Rotation*, which carries the 
 **The four-momentum and the four-velocity.** For this boost the rotor is Hermitian, $\tilde U^{*} = \tilde U$, and of unit biquaternion norm, $\langle\tilde U\rangle_{\natural} = 1$, so $\tilde U\tilde U^{*} = \tilde U^2 = \gamma(e_t - i\beta\vec u)$ with $\beta = v$. Hence
 
 $$
-\tilde{P}_{\Phi} = imc\,\tilde U^2 = i\gamma mc\,(e_t - i\beta\vec u) = m\gamma(ic\,e_t + \vec v),
+\tilde{P}_{\Phi} = im\,\tilde U^2 = i\gamma m\,(e_t - i\beta\vec u) = m\gamma(i\,e_t + \vec v),
 $$
 
-which is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ with $\vec v = c\beta\vec u$. The four-velocity, the Lorentz factor and the velocity are therefore read off the eigenspinor by
+which is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ with $\vec v = \beta\vec u$. The four-velocity, the Lorentz factor and the velocity are therefore read off the eigenspinor by
 
 $$
-\tilde{V}_{\Phi} = ic\,\tilde U\tilde U^{*},
+\tilde{V}_{\Phi} = i\,\tilde U\tilde U^{*},
 \qquad
 \gamma = \mathrm{Sc}\bigl(\tilde U\tilde U^{*}\bigr),
 $$
 
-or, more usefully, component by component from $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ and the dictionary $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$.
+or, more usefully, component by component from $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ and the dictionary $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$.
 
 **Two fixing conditions.** The eigenspinor is not unique. It is defined up to the two-element kernel $\tilde U\to-\tilde U$ of the covering map $SL(2,\mathbb{C})\to SO^+(1,3)$, already recorded in the group-structure section of the companion article, and up to a residual rotation of the rest frame, $\tilde U\to\tilde U\tilde u$ with $\tilde u$ a unit rotor built from the spatial units alone, which leaves $\tilde U\tilde U^{*}$ unchanged. The first is removed by the branch convention $\mathrm{Sc}(\tilde U) > 0$; the second is physical and is the freedom to orient the spin axes of the rest frame. Neither affects the four-momentum.
 
@@ -85,7 +85,7 @@ $$
 \tilde U_2 = \tilde U_{\mathrm{lor}}\,\tilde U,
 $$
 
-a **one-sided** multiplication. This is the spinor law, not the two-sided four-vector law, and it is the statement that the eigenspinor belongs to the left module on which the rotors act, exactly as *The Spinor Module in Biquaternionic Form and Its Lorentz Action* describes. The two laws are consistent: $\tilde P_{\Phi,2} = (\tilde U_{\mathrm{lor}}\tilde U)(imc\,e_t)(\tilde U_{\mathrm{lor}}\tilde U)^{*}$. The distinction between this active reading of the rotor, the passive reading, and the reading in which a rotor relates two physical frames is set out in *The Lorentz Transformation as a Biquaternionic Rotation*, where the relative rotor between two worldlines is written as the ratio of their eigenspinors.
+a **one-sided** multiplication. This is the spinor law, not the two-sided four-vector law, and it is the statement that the eigenspinor belongs to the left module on which the rotors act, exactly as *The Spinor Module in Biquaternionic Form and Its Lorentz Action* describes. The two laws are consistent: $\tilde P_{\Phi,2} = (\tilde U_{\mathrm{lor}}\tilde U)(im\,e_t)(\tilde U_{\mathrm{lor}}\tilde U)^{*}$. The distinction between this active reading of the rotor, the passive reading, and the reading in which a rotor relates two physical frames is set out in *The Lorentz Transformation as a Biquaternionic Rotation*, where the relative rotor between two worldlines is written as the ratio of their eigenspinors.
 
 ## The Evolution Equation and the Norm
 
@@ -95,11 +95,11 @@ $$
 \frac{d\tilde U}{d\tau} = \tfrac12\,\vec\Omega_{\mathrm{LT}}\,\tilde U,
 $$
 
-with $\vec\Omega_{\mathrm{LT}}$ a fixed pure element of the algebra, the **rotation rate** of the worldline. Differentiating the four-momentum then gives, since $imc\,e_t$ is central,
+with $\vec\Omega_{\mathrm{LT}}$ a fixed pure element of the algebra, the **rotation rate** of the worldline. Differentiating the four-momentum then gives, since $im\,e_t$ is central,
 
 $$
 \frac{d\tilde{P}_{\Phi}}{d\tau}
-= imc\left(d\tilde U/d\tau\tilde U^{*} + \tilde U\left(d\tilde U/d\tau\right)^{*}\right)
+= im\left(d\tilde U/d\tau\tilde U^{*} + \tilde U\left(d\tilde U/d\tau\right)^{*}\right)
 = \tfrac12\left(\vec\Omega_{\mathrm{LT}}\tilde{P}_{\Phi} + \tilde{P}_{\Phi}\vec\Omega_{\mathrm{LT}}^{*}\right).
 $$
 
@@ -131,33 +131,33 @@ $$
 \vec\Omega_{\mathrm{LT}} \in \mathbb{B}_{V}, \qquad \vec\Omega_{\mathrm{LT}}^{\natural} = -\vec\Omega_{\mathrm{LT}} ,
 $$
 
-which is the condition under which $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$ is preserved along the flow. It is the biquaternion form of the Minkowski orthogonality $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural} + \tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural} = 0$ recorded in the Lorentz-force article.
+which is the condition under which $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$ is preserved along the flow. It is the biquaternion form of the Minkowski orthogonality $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural} + \tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural} = 0$ recorded in the Lorentz-force article.
 
 ## The Field as the Rotation Rate
 
 The transcription to the Lorentz force is now a single identification. Recall that the field-strength biquaternion of the series is the pure vector
 
 $$
-\tilde{F} = i\vec E - c\vec B,
+\tilde{F} = i\vec E - \vec B,
 $$
 
 so that $\vec E$ is the imaginary vector part and $\vec B = \mu\vec H$ the real vector part up to the factor $c$. The rotation rate of a charge $ϙ$ in this field is
 
 $$
-\boxed{\;\vec\Omega_{\mathrm{LT}} = -\frac{ϙ}{m}\left(\frac{i}{c}\vec E + \vec B\right) = -\frac{ϙ}{mc}\,\tilde{F}^{*}\;}
+\boxed{\;\vec\Omega_{\mathrm{LT}} = -\frac{ϙ}{m}\left(i\vec E + \vec B\right) = -\frac{ϙ}{m}\,\tilde{F}^{*}\;}
 $$
 
-with $\tilde{F}^{*} = i\vec E + c\vec B$, so that $\tilde{F}^{*}/c = i\vec E/c + \vec B$ is the combination the rotation rate carries. The rate is a pure vector, so it preserves the norm, and the minus sign is the one fixed by using the rest-to-lab eigenspinor; with the lab-to-moving rotor the sign is reversed. Substituting into the equation of motion gives
+with $\tilde{F}^{*} = i\vec E + \vec B$, so that $\tilde{F}^{*} = i\vec E + \vec B$ is the combination the rotation rate carries. The rate is a pure vector, so it preserves the norm, and the minus sign is the one fixed by using the rest-to-lab eigenspinor; with the lab-to-moving rotor the sign is reversed. Substituting into the equation of motion gives
 
 $$
 \frac{d\tilde{P}_{\Phi}}{d\tau} = -\frac{ϙ}{m}\,P_{\mathbb{B}_{\Phi}}\!\left(\tilde{F}^{*}\tilde{P}_{\Phi}\right)
-= -ϙ\,P_{\mathbb{B}_{\Phi}}\!\left(\left(\frac{i}{c}\vec E + \vec B\right)\tilde{V}_{\Phi}\right),
+= -ϙ\,P_{\mathbb{B}_{\Phi}}\!\left(\left(i\vec E + \vec B\right)\tilde{V}_{\Phi}\right),
 $$
 
 and this is the Lorentz four-force
 
 $$
-\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = i\,\frac{\gamma ϙ}{c}\left(\vec E\cdot\vec v\right)e_t + \gamma ϙ\left(\vec E + \vec v\times\vec B\right)
+\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = i\,\gamma ϙ\left(\vec E\cdot\vec v\right)e_t + \gamma ϙ\left(\vec E + \vec v\times\vec B\right)
 $$
 
 of the component-form section of *The Lorentz Force in Biquaternion Form*.
@@ -178,7 +178,7 @@ $$
 \tilde{E}_{\Phi,(\imath)}(\tau) = \tilde U(\tau)\,\mathcal{E}_{\imath}\,\tilde U(\tau)^{*} \in \mathbb{B}_{\Phi} ,
 $$
 
-and the four-vector $\tilde{E}_{\Phi,(0)} = i\tilde U\tilde U^{*}$ is the four-velocity direction, $c\,\tilde{E}_{\Phi,(0)} = \tilde{V}_{\Phi}$. The three spatial images $\tilde{E}_{\Phi,(k)}$ are the boosted axes, orthonormal in the sense of the Minkowski form, and they rotate along the worldline with the same rate $\vec\Omega_{\mathrm{LT}}$. The eigenspinor is therefore a **tetrad** in which the time axis is the four-velocity: it is a frame field along the worldline, and the four-momentum is its time leg rescaled by $mc$.
+and the four-vector $\tilde{E}_{\Phi,(0)} = i\tilde U\tilde U^{*}$ is the four-velocity direction, $\tilde{E}_{\Phi,(0)} = \tilde{V}_{\Phi}$. The three spatial images $\tilde{E}_{\Phi,(k)}$ are the boosted axes, orthonormal in the sense of the Minkowski form, and they rotate along the worldline with the same rate $\vec\Omega_{\mathrm{LT}}$. The eigenspinor is therefore a **tetrad** in which the time axis is the four-velocity: it is a frame field along the worldline, and the four-momentum is its time leg rescaled by $m$.
 
 This is the interpretation that separates the eigenspinor from the ordinary Lorentz rotor. A fixed rotor gives one tetrad; the eigenspinor gives a tetrad at every event, tied to the orientation of the particle's rest frame, and the equation of motion is the statement that the tetrad turns at the rate $\vec\Omega_{\mathrm{LT}}$.
 
@@ -189,7 +189,7 @@ When the field is constant the rate $\vec\Omega_{\mathrm{LT}}$ is constant, and 
 $$
 \tilde U(\tau) = \exp\!\left(\tfrac12\vec\Omega_{\mathrm{LT}}\,\tau\right)\tilde U(0),
 \qquad
-\tilde{P}_{\Phi}(\tau) = \tilde U(\tau)\bigl(imc\,e_t\bigr)\tilde U(\tau)^{*} .
+\tilde{P}_{\Phi}(\tau) = \tilde U(\tau)\bigl(im\,e_t\bigr)\tilde U(\tau)^{*} .
 $$
 
 Both factors are rotors: $\vec\Omega_{\mathrm{LT}}$ is a pure vector, so $\exp(\tfrac12\vec\Omega_{\mathrm{LT}}\tau)$ is a unit rotor, and the flow stays on the norm shell. In a purely electric or purely magnetic field the exponential is a boost or a rotation; in a general uniform field it is a boost composed with a rotation, and the worldline is the corresponding screw. The companion articles on the purely electric and purely magnetic cases of *The Relativistic Particle in an External Field* are the two degenerate limits of this one closed form.
@@ -237,7 +237,7 @@ These questions are open.
 The **eigenspinor** $\tilde U(\tau)$ is the Lorentz rotor that carries the rest four-momentum to the lab four-momentum,
 
 $$
-\boxed{\;\tilde{P}_{\Phi} = \tilde U\,\bigl(imc\,e_t\bigr)\,\tilde U^{*}\;}
+\boxed{\;\tilde{P}_{\Phi} = \tilde U\,\bigl(im\,e_t\bigr)\,\tilde U^{*}\;}
 $$
 
 and it is the natural dynamical variable of a relativistic worldline. For a pure boost of rapidity $\theta_{\mathrm{rpd}}$ along $\vec u$ it is $\tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t - i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$, the quaternion conjugate of the lab-to-moving boost biquaternion of the companion article.
@@ -255,7 +255,7 @@ $$
 = \tfrac12\left(\vec\Omega_{\mathrm{LT}}\tilde{P}_{\Phi} + \tilde{P}_{\Phi}\vec\Omega_{\mathrm{LT}}^{*}\right).
 $$
 
-With the field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$ and the identification $\vec\Omega_{\mathrm{LT}} = -(ϙ/(mc))\tilde{F}^{*}$ (Heaviside–Lorentz units), this is the Lorentz four-force of the companion article, and it agrees with the companion's product form $-ϙZ\,P_{\mathbb{B}_{\Phi}}(\tilde{V}_{\Phi}\tilde{F})$. Under a change of frame the eigenspinor transforms one-sidedly, $\tilde U\to\tilde U_{\mathrm{lor}}\tilde U$, the spinor law of *The Spinor Module*. In a uniform field the evolution integrates to $\tilde U = \exp(\tfrac12\vec\Omega_{\mathrm{LT}}\tau)\tilde U(0)$.
+With the field-strength biquaternion $\tilde{F} = i\vec E - \vec B$ and the identification $\vec\Omega_{\mathrm{LT}} = -(ϙ/(m))\tilde{F}^{*}$ (Heaviside–Lorentz units), this is the Lorentz four-force of the companion article, and it agrees with the companion's product form $-ϙZ\,P_{\mathbb{B}_{\Phi}}(\tilde{V}_{\Phi}\tilde{F})$. Under a change of frame the eigenspinor transforms one-sidedly, $\tilde U\to\tilde U_{\mathrm{lor}}\tilde U$, the spinor law of *The Spinor Module*. In a uniform field the evolution integrates to $\tilde U = \exp(\tfrac12\vec\Omega_{\mathrm{LT}}\tau)\tilde U(0)$.
 
 The eigenspinor does not remove the obstruction recorded in *The Lorentz Force in Biquaternion Form* to writing $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ as a single product of $\tilde{F}$ with $\tilde{V}_{\Phi}$. It offers a different route, in which the force has a **linear** source — the rotor and its rate — and the product formula is a derived corollary.
 
@@ -266,13 +266,13 @@ The eigenspinor does not remove the obstruction recorded in *The Lorentz Force i
 | $\tilde U(\tau)$ | Eigenspinor: the rotor carrying the rest frame to the laboratory |
 | $\tilde U_{\mathrm{lor}}$ | Fixed Lorentz rotor acting on the eigenspinor; $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural}=e_t$ |
 | $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$ | Four-momentum, in the material sector $\mathbb{B}_{\Phi}$ |
-| $imc\,e_t$ | Rest four-momentum (central) |
+| $im\,e_t$ | Rest four-momentum (central) |
 | $\vec\Omega_{\mathrm{LT}}$ | Spacetime rotation rate, the generator of the Lorentz transformation; a pure vector, $\vec\Omega_{\mathrm{LT}}^{\natural} = -\vec\Omega_{\mathrm{LT}}$ |
-| $\tilde{F} = i\vec E - c\vec B$ | Field-strength biquaternion |
-| $\tilde{F}^{*}$ | Its conjugate, $i\vec E + c\vec B$ |
+| $\tilde{F} = i\vec E - \vec B$ | Field-strength biquaternion |
+| $\tilde{F}^{*}$ | Its conjugate, $i\vec E + \vec B$ |
 | $P_{\mathbb{B}_{\Phi}}(\tilde{Q}) = \tfrac12(\tilde{Q}-\tilde{Q}^{*})$ | Projection onto the material sector |
 | $\tilde{E}_{\Phi,(\imath)} = \tilde U\mathcal{E}_{\imath}\tilde U^{*}$ | Eigenframe (tetrad) along the worldline |
-| $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | Four-velocity |
+| $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity |
 | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ | Lorentz four-force, $d\tilde{P}_{\Phi}/d\tau$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |

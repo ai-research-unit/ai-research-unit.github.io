@@ -5,13 +5,13 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** Equipartition gives every Maxwell mode $kT$, the mode density $8\pi\nu^{2}/c^{3}$ is unbounded, and the energy density is infinite at every positive temperature. The corner's radiation thermodynamics fails by a mechanism, not by a correction, and the mechanism locates the action quantum in the count of accessible states of a mode.
+**Claim.** Equipartition gives every Maxwell mode $kT$, the mode density $8\pi\nu^{2}$ is unbounded, and the energy density is infinite at every positive temperature. The corner's radiation thermodynamics fails by a mechanism, not by a correction, and the mechanism locates the action quantum in the count of accessible states of a mode.
 
 $$
 \boxed{\;
-u(\nu)\,\mathrm d\nu=\frac{8\pi\nu^{2}}{c^{3}}\,kT\,\mathrm d\nu,
+u(\nu)\,\mathrm d\nu=8\pi\nu^{2}\,kT\,\mathrm d\nu,
 \qquad
-u=\int_{0}^{\infty}\frac{8\pi\nu^{2}kT}{c^{3}}\,\mathrm d\nu=\infty
+u=\int_{0}^{\infty}8\pi\nu^{2}kT\,\mathrm d\nu=\infty
 \;}
 $$
 
@@ -19,7 +19,7 @@ $$
 
 ### 1. Both factors are theorems of the corner
 
-The mode density $8\pi\nu^{2}/c^{3}$ is a theorem of the Maxwell equation — two polarisations per wave vector, a sphere in wave-number space. Equipartition is a theorem of classical statistical mechanics: a harmonic oscillator at temperature $T$ has mean energy $kT$, independent of frequency. The corner has no third ingredient to alter either, so the product is its own answer and not an approximation a better calculation would improve.
+The mode density $8\pi\nu^{2}$ is a theorem of the Maxwell equation — two polarisations per wave vector, a sphere in wave-number space. Equipartition is a theorem of classical statistical mechanics: a harmonic oscillator at temperature $T$ has mean energy $kT$, independent of frequency. The corner has no third ingredient to alter either, so the product is its own answer and not an approximation a better calculation would improve.
 
 ### 2. The divergence is cubic
 
@@ -27,7 +27,7 @@ $\int_{0}^{\infty}\nu^{2}\,\mathrm d\nu$ diverges as $\nu^{3}$, the worst ultrav
 
 ### 3. A cutoff, for scale
 
-Cutting at $\nu_{\max}=c/a$ with $a=2.468\times10^{24}$ gives $\nu_{\max}=4.053\times10^{-25}$ and
+Cutting at $\nu_{\max}=1/a$ with $a=2.468\times10^{24}$ gives $\nu_{\max}=4.053\times10^{-25}$ and
 
 $$
 u=\frac{8\pi kT}{3}\nu_{\max}^{3}

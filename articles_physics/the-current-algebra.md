@@ -24,7 +24,7 @@ A bilinear is a product of the element with a conjugate of itself. There are two
 $$
 \tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi},
 \qquad
-\tilde V_{\Phi}=ic\,\tilde U_{\Psi,\mathrm b}^{-2},
+\tilde V_{\Phi}=i\,\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
 \tilde S_{\Psi}=\rho_{\mathrm{num}}\,\frac{1}{4\pi}\,i\,\vec u_s,
 \qquad
@@ -41,15 +41,15 @@ The three displays are three different extractions of one product, and the diffe
 
 **The current is invariant under the phase and under the rotor, and the invariance is exact.** Shifting $\theta_{\mathrm{pha}}$ by any angle multiplies the element by a central phase and leaves $\tilde J_{\Phi}$ unchanged, because the current is built from the density and the frame and neither contains a central factor. Replacing the rotor by any other rotor leaves it unchanged for the same reason.
 
-At $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$, $\theta_{\mathrm{rpd}}=0.9$, $\vec u_{\mathrm b}=\vec e_x$, $\theta_{\mathrm{axr}}=1.2$, $\vec u_{\mathrm r}=\vec e_y$ and the velocity in units of $c$, the current is $\tilde J_{\Phi}=2.42192\,i\,e_t+1.73481\,\vec e_x$. A shift of the phase by $0.77$ changes every component by $0$, and a change of the rotor angle by $0.5$ changes every component by $0$. The two zeros are exact and not small.
+At $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$, $\theta_{\mathrm{rpd}}=0.9$, $\vec u_{\mathrm b}=\vec e_x$, $\theta_{\mathrm{axr}}=1.2$, $\vec u_{\mathrm r}=\vec e_y$ and the velocity in light-speed units, the current is $\tilde J_{\Phi}=2.42192\,i\,e_t+1.73481\,\vec e_x$. A shift of the phase by $0.77$ changes every component by $0$, and a change of the rotor angle by $0.5$ changes every component by $0$. The two zeros are exact and not small.
 
-The current's own norm is fixed by the density alone. From $\tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=i^{2}c^{2}\tilde U_{\Psi,\mathrm b}^{-2}\tilde U_{\Psi,\mathrm b}^{2}=-c^{2}$,
+The current's own norm is fixed by the density alone. From $\tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=i^{2}\tilde U_{\Psi,\mathrm b}^{-2}\tilde U_{\Psi,\mathrm b}^{2}=-1$,
 
 $$
-\langle\tilde J_{\Phi}\rangle_{\natural}=-c^{2}\rho_{\mathrm{num}}^{2},
+\langle\tilde J_{\Phi}\rangle_{\natural}=-\rho_{\mathrm{num}}^{2},
 $$
 
-so the current is a timelike element of fixed square and the density is its modulus. The scalar case is the exception, and it is the framework article's exception: with the boost collapsed the formula returns the rest velocity, the fluid's velocity is the phase gradient instead, and the current's norm then carries the quantum term, $\langle\tilde J_\Phi\rangle_\natural=-\rho_{\mathrm{num}}^{2}(c^{2}+2Q_{\mathrm{qnt}}/m)$, as [The Spin-Zero Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid.html) records. On the same element the display gives $-2.8561$ against $\rho_{\mathrm{num}}^{2}=2.8561$. The current carries four of the eight parameters and its length carries one of those four, which is why a fluid can be described by a density and a direction and why the other four parameters need another bilinear.
+so the current is a timelike element of fixed square and the density is its modulus. The scalar case is the exception, and it is the framework article's exception: with the boost collapsed the formula returns the rest velocity, the fluid's velocity is the phase gradient instead, and the current's norm then carries the quantum term, $\langle\tilde J_\Phi\rangle_\natural=-\rho_{\mathrm{num}}^{2}(1+2Q_{\mathrm{qnt}}/m)$, as [The Spin-Zero Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid.html) records. On the same element the display gives $-2.8561$ against $\rho_{\mathrm{num}}^{2}=2.8561$. The current carries four of the eight parameters and its length carries one of those four, which is why a fluid can be described by a density and a direction and why the other four parameters need another bilinear.
 
 ### The Spin Reads the Scale and the Rotor
 
@@ -80,9 +80,9 @@ $$
 
 *Proof.* By the norm proposition of [The Dirac Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-polar-variables.html), $\tilde\Xi\tilde\Xi^{*}=\rho_{\mathrm{num}}\tilde U_{\Psi,\mathrm b}^{2}$, and squaring the boost gives $\cosh\theta_{\mathrm{rpd}}e_t+i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$. Multiplication by the central $i$ distributes over the two slots.
 
-**The temporal slots agree and the spatial parts are opposite.** Comparing the two displays term by term, the temporal slot of $i\tilde\Xi\tilde\Xi^{*}$ is $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}$ and the temporal slot of $\tilde J_{\Phi}$ is $ic\gamma\rho_{\mathrm{num}}$; they agree up to the speed $c$. The spatial slot of the first is $-\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ and of the second $+c\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$; they are opposite.
+**The temporal slots agree and the spatial parts are opposite.** Comparing the two displays term by term, the temporal slot of $i\tilde\Xi\tilde\Xi^{*}$ is $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}$ and the temporal slot of $\tilde J_{\Phi}$ is $ic\gamma\rho_{\mathrm{num}}$; they agree up to the unit. The spatial slot of the first is $-\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ and of the second $+\rho_{\mathrm{num}}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$; they are opposite.
 
-With $\varrho=1.3$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{rpd}}=0.89997$ and a trivial rotor, the display gives $i\tilde\Xi\tilde\Xi^{*}=2.42192\,i\,e_t-1.73481\,\vec e_x$ with vanishing $y$ and $z$ slots, and the current gives $2.42192\,i\,c\,e_t+1.73481\,c\,\vec e_x$ with the same two slots empty. The temporal entries are in the ratio $+1/c$ and the $x$ entries in the ratio $-1/c$; with the velocity in units of $c$ the ratios are $+1$ and $-1$. The reversal is exact, and the agreement is in the slots where both objects are non-zero — a ratio taken in a slot where both vanish says nothing.
+With $\varrho=1.3$, $\theta_{\mathrm{pha}}=0$, $\theta_{\mathrm{rpd}}=0.89997$ and a trivial rotor, the display gives $i\tilde\Xi\tilde\Xi^{*}=2.42192\,i\,e_t-1.73481\,\vec e_x$ with vanishing $y$ and $z$ slots, and the current gives $2.42192\,i\,e_t+1.73481\,\vec e_x$ with the same two slots empty. The temporal entries are in the ratio $+1$ and the $x$ entries in the ratio $-1$; with the velocity in light-speed units the ratios are $+1$ and $-1$. The reversal is exact, and the agreement is in the slots where both objects are non-zero — a ratio taken in a slot where both vanish says nothing.
 
 The star conjugation inverts the rotor and fixes the boost, so the bilinear carries the velocity twice and the spin not at all; the outer $i$ then reverses the spatial part, because a real spatial vector times $i$ is imaginary while the temporal slot is already imaginary.
 
@@ -98,7 +98,7 @@ Every bilinear runs at twice the field's phase, and the factor of two is where t
 
 *Proof.* With $\tilde\Xi_{1}=a e^{i\theta_{\mathrm{pwt}}}$ and $\tilde\Xi_{2}=a e^{i\theta_{\mathrm{pwt}}}$ central, $\tilde\Xi_{1}+\tilde\Xi_{2}=a e^{i(\omega_{1}+\omega_{2})t/2}\cdot 2\cos((\omega_{1}-\omega_{2})t/2)$, so the norm is $a^{2}e^{i\theta_{\mathrm{pwt}}}\cdot4\cos^{2}((\omega_{1}-\omega_{2})t/2)$, whose argument is the sum and whose modulus is $2+2\cos((\omega_{1}-\omega_{2})t)$.
 
-The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t/c$ for a length and $\omega r'_t$ for a time, so the angle is real.
+The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t$, with length and time on the same footing, so the angle is real.
 
 With $\omega_{1}=0.9$, $\omega_{2}=1.3$, unit amplitudes and five sample times, the modulus is $4.000000$, $3.960133$, $3.842122$, $3.650671$, $3.393413$ against the prediction $2+2\cos(0.4t)$, and the argument is $0$, $1.100000$, $2.200000$, $-2.983185$, $-1.883185$ against the prediction $2.2t$. Both agree to every printed digit.
 
@@ -151,7 +151,7 @@ The second objection is that the phase is unobservable and therefore not a fluid
 
 ## What Is Established and What Is Interpretation
 
-Established. That the current is invariant under the phase and under the rotor, and that it equals the density times the boost's inverse square. That the spin is invariant under the phase and under the boost, and that it equals the density times the rotor's image of the declared axis. That the norm is invariant under both frames and reads the phase doubled. That $i\tilde\Xi\tilde\Xi^{*}$ has the temporal slot of the current and the reversed spatial part. That the current's natural norm is $-c^{2}\rho_{\mathrm{num}}^{2}$. That a two-branch superposition has density beating at the difference of the rates and norm argument running at their sum. That the derivative of the word separates into four brackets of four types.
+Established. That the current is invariant under the phase and under the rotor, and that it equals the density times the boost's inverse square. That the spin is invariant under the phase and under the boost, and that it equals the density times the rotor's image of the declared axis. That the norm is invariant under both frames and reads the phase doubled. That $i\tilde\Xi\tilde\Xi^{*}$ has the temporal slot of the current and the reversed spatial part. That the current's natural norm is $-\rho_{\mathrm{num}}^{2}$. That a two-branch superposition has density beating at the difference of the rates and norm argument running at their sum. That the derivative of the word separates into four brackets of four types.
 
 Interpretation. That the current is the fluid's current and the spin is the fluid's spin. That the phase's gradient is the momentum. That the doubling of the rate is the origin of zitterbewegung. That the underdetermination of the four brackets is the spin-half fluid's non-closure rather than a defect of the algebra. Each of these is argued in the case articles and none is proved here.
 
@@ -163,7 +163,7 @@ The word's four factors and the algebra's three bilinears are the subject. Each 
 
 The count of independent readings is therefore three against four factors, and the phase and the spin never appear in one bilinear. The algebra's own product $i\tilde\Xi\tilde\Xi^{*}$ does not add a reading: it re-reads the scale and the boost with the spatial part reversed, and the reversal is the star conjugation cancelling the rotor.
 
-The current's square is $-c^{2}\rho_{\mathrm{num}}^{2}$ and its length is the density. The norm's argument runs at twice the field's phase, which fixes the phase's range to a half turn and makes a two-branch superposition beat at the difference of its rates while its norm's argument runs at their sum.
+The current's square is $-\rho_{\mathrm{num}}^{2}$ and its length is the density. The norm's argument runs at twice the field's phase, which fixes the phase's range to a half turn and makes a two-branch superposition beat at the difference of its rates while its norm's argument runs at their sum.
 
 The derivative of the word separates into four brackets of four types, and the bilinears supply the values of two and the derivatives of none in isolation. That is the non-closure of the spin-half fluid in the algebra's own terms, and it is why the scalar case closes on two brackets and the spinor case does not.
 

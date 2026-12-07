@@ -32,21 +32,21 @@ with $d\tilde R_\Phi^{\natural}=i\,dr'_t\,e_t-d(r_x\vec e_x+r_y\vec e_y+r_z\vec 
 The four-velocity of a particle with velocity $\vec v$ is
 
 $$
-\tilde{V}_{\Phi}=\gamma\bigl(ic\,e_t+\vec v\bigr),\qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}},
+\tilde{V}_{\Phi}=\gamma\bigl(i\,e_t+\vec v\bigr),\qquad \gamma=\frac{1}{\sqrt{1-\vec v^{2}}},
 $$
 
-with imaginary scalar part $i\gamma c$ and real vector part $\gamma\vec v$, so it too lies in $\mathbb{B}_{\Phi}$; it satisfies the normalisation
+with imaginary scalar part $i\gamma$ and real vector part $\gamma\vec v$, so it too lies in $\mathbb{B}_{\Phi}$; it satisfies the normalisation
 
 $$
-\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural}=\gamma^{2}\bigl(-c^{2}+\vec v^{2}\bigr)=-c^{2},
+\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural}=\gamma^{2}\bigl(-1+\vec v^{2}\bigr)=-1,
 $$
 
-the biquaternion form of $v_{\imath}v_{\imath}=-c^{2}$. This is a constraint and not an identity: not every biquaternion satisfies it, only the four-velocities of physical particles.
+the biquaternion form of $v_{\imath}v_{\imath}=-1$. This is a constraint and not an identity: not every biquaternion satisfies it, only the four-velocities of physical particles.
 
-The four-momentum is $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=\gamma m(ic\,e_t+\vec v)=i\frac{E}{c}e_t+\vec p$, with $m$ the rest mass, $E=\gamma mc^{2}$ the relativistic energy and $\vec p=\gamma m\vec v$ the three-momentum; its scalar part is $iE/c$ and its vector part $\vec p$, so it also lies in $\mathbb{B}_{\Phi}$. Hence the mass-shell relation
+The four-momentum is $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=\gamma m(i\,e_t+\vec v)=iE e_t+\vec p$, with $m$ the rest mass, $E=\gamma m$ the relativistic energy and $\vec p=\gamma m\vec v$ the three-momentum; its scalar part is $iE$ and its vector part $\vec p$, so it also lies in $\mathbb{B}_{\Phi}$. Hence the mass-shell relation
 
 $$
-\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=m^{2}\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural}=-m^{2}c^{2},\qquad\text{i.e.}\qquad -\frac{E^{2}}{c^{2}}+\vec p^{2}=-m^{2}c^{2},\qquad E^{2}=\vec p^{2}c^{2}+m^{2}c^{4} :
+\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=m^{2}\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural}=-m^{2},\qquad\text{i.e.}\qquad -E^{2}+\vec p^{2}=-m^{2},\qquad E^{2}=\vec p^{2}+m^{2} :
 $$
 
 the mass-shell relation is the *constraint that defines the physical four-momenta*, and in this language it says the biquaternion norm of the four-momentum is a fixed negative constant determined by the rest mass and the speed of light. Particles of different masses lie on different shells; massless particles lie on the *null shell* $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=0$, which is the light cone, the material-sector part of the zero-divisor set of the algebra.
@@ -59,7 +59,7 @@ $$
 \tilde{\mathcal F}_{\Phi,\mathrm{frc}}=\frac{d\tilde{P}_{\Phi}}{d\tau},
 $$
 
-with $\tau$ the proper time, defined by $d\tau=dr'_t/(c\gamma)$; it lies in $\mathbb{B}_{\Phi}$ like $\tilde{P}_{\Phi}$. Since $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}c^{2}$ is constant along the worldline, differentiating gives
+with $\tau$ the proper time, defined by $d\tau=dr'_t/\gamma$; it lies in $\mathbb{B}_{\Phi}$ like $\tilde{P}_{\Phi}$. Since $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}$ is constant along the worldline, differentiating gives
 
 $$
 \tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural}+\tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural}=0,
@@ -70,21 +70,21 @@ the biquaternion form of $f_{\imath}p_{\imath}=0$: the four-force is orthogonal 
 For a charged particle in an electromagnetic field,
 
 $$
-\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=i\gamma\frac{q}{c}\bigl(\vec E\cdot\vec v\bigr)e_t+\gamma q\bigl(\vec E+\vec v\times\vec B\bigr),
+\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=i\gamma q\bigl(\vec E\cdot\vec v\bigr)e_t+\gamma q\bigl(\vec E+\vec v\times\vec B\bigr),
 $$
 
 with $q$ the charge and $\vec E$, $\vec B$ the electric and magnetic fields; the scalar part is the power delivered to the particle (imaginary, as the $i r'_t$ convention requires of a four-vector) and the vector part is the relativistic three-force. The component formula is standard and unambiguous, but the expression of the same four-force as a biquaternion product of the field strength $\tilde F$ and the four-velocity $\tilde{V}_{\Phi}$ is *not* simply the real part of $\tilde F\tilde{V}_{\Phi}$: the correct expression involves the representation theory of $\mathbb{B}$ in the even subalgebra of $\mathrm{Cl}_{1,3}$ and is left open; the structural fact — that the four-force is an element of $\mathbb{B}_{\Phi}$ built from the field strength and the four-velocity — is correct, the explicit formula is deferred.
 
 ### 4. The action is stated, not derived
 
-The action is one of the eight formulas and is derived nowhere in the article: $S=-mc\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}}$, a real Lorentz scalar. The variation, the worldline equation and the Euler–Lagrange machinery belong to a companion article. Relativity states the objects and their motion; the action principle is apparatus — and the article takes $\tilde P_{\Phi}=m\tilde V_{\Phi}$ as the *definition* of the four-momentum rather than as a consequence.
+The action is one of the eight formulas and is derived nowhere in the article: $S=-m\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}}$, a real Lorentz scalar. The variation, the worldline equation and the Euler–Lagrange machinery belong to a companion article. Relativity states the objects and their motion; the action principle is apparatus — and the article takes $\tilde P_{\Phi}=m\tilde V_{\Phi}$ as the *definition* of the four-momentum rather than as a consequence.
 
 ### 5. The conserved current is a scalar projection
 
 The four-current is
 
 $$
-\tilde{J}_{\Phi}=ic\,\rho\,e_t+\vec j,
+\tilde{J}_{\Phi}=i\,\rho\,e_t+\vec j,
 $$
 
 with $\rho$ the charge density and $\vec j$ the current density, again in $\mathbb{B}_{\Phi}$. Charge conservation is the biquaternion equation
@@ -93,7 +93,7 @@ $$
 \mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}\bigr)=0,
 $$
 
-with $(\tilde\nabla_\Phi)^{\natural}=e_t\partial/\partial R_t-\vec e_x\partial/\partial R_x-\vec e_y\partial/\partial R_y-\vec e_z\partial/\partial R_z$ the quaternion conjugate of the biquaternionic gradient. Expanding the scalar part gives $\partial/\partial R_t(ic\rho)+\mathrm{div}\,\vec j=c\,\partial\rho/\partial r'_t+\mathrm{div}\,\vec j$, so the condition is the standard continuity equation $c\,\partial\rho/\partial r'_t+\mathrm{div}\,\vec j=0$.
+with $(\tilde\nabla_\Phi)^{\natural}=e_t\partial/\partial R_t-\vec e_x\partial/\partial R_x-\vec e_y\partial/\partial R_y-\vec e_z\partial/\partial R_z$ the quaternion conjugate of the biquaternionic gradient. Expanding the scalar part gives $\partial/\partial R_t(i\rho)+\mathrm{div}\,\vec j=\partial\rho/\partial r'_t+\mathrm{div}\,\vec j$, so the condition is the standard continuity equation $\partial\rho/\partial r'_t+\mathrm{div}\,\vec j=0$.
 
 The condition is the *scalar part* of $(\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}=0$, and the full equation is stronger, since the vector part does not vanish in general: it involves the spatial derivatives of $\rho$ and $\vec j$ and does not correspond to a standard physical conservation law. So the continuity equation is the scalar projection of the biquaternion conservation law.
 
@@ -103,11 +103,11 @@ The condition is the *scalar part* of $(\tilde\nabla_\Phi)^{\natural}\tilde{J}_{
 |---|---|---|
 | Four-position | $\tilde R_\Phi=i r'_{t}e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ | — |
 | Invariant interval | $ds^2=d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}$ | $=-d{r'_{t}}^{2}+dr_x^{2}+dr_y^{2}+dr_z^{2}$ |
-| Four-velocity | $\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$ | $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural}=-c^{2}$ |
-| Four-momentum | $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}$ | $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}c^{2}$ |
-| Mass-shell relation | $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}c^{2}$ | — |
+| Four-velocity | $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$ | $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural}=-1$ |
+| Four-momentum | $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}$ | $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}$ |
+| Mass-shell relation | $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}$ | — |
 | Four-force | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau$ | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural}+\tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural}=0$ |
-| Action | $S=-mc\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}}$ | — |
+| Action | $S=-m\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}}$ | — |
 | Current | $\tilde{J}_{\Phi}=ic\rho\,e_t+\vec j$ | $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi})=0$ |
 
 The structural reading of the table: all the four-vectors live in $\mathbb{B}_{\Phi}$, which is the biquaternion image of Minkowski four-vector space and is closed under addition, real scalar multiplication and rotor conjugation; the mass-shell relation is a norm condition; and the conserved current is a scalar projection.
@@ -124,7 +124,7 @@ The structural reading of the table: all the four-vectors live in $\mathbb{B}_{\
 
 1. The eight formulas of relativistic mechanics are rewritten in the biquaternion algebra with the $i r'_t$ convention, so that their structure is manifest.
 2. The four-position lies in the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, and the interval is its displacement's biquaternion norm, whose time–time minus sign comes from $i^{2}=-1$.
-3. The four-velocity and four-momentum are elements of $\mathbb{B}_{\Phi}$ with fixed norms $-c^{2}$ and $-m^{2}c^{2}$, the latter being the mass-shell constraint, with the null shell as the zero-divisor cone.
+3. The four-velocity and four-momentum are elements of $\mathbb{B}_{\Phi}$ with fixed norms $-1$ and $-m^{2}$, the latter being the mass-shell constraint, with the null shell as the zero-divisor cone.
 4. The four-force, being a proper-time derivative of a fixed-norm four-momentum, is orthogonal to it, so it changes direction and not mass; the action is stated but not derived.
 5. The conserved current is the four-current in $\mathbb{B}_{\Phi}$ whose quaternion-conjugate gradient has vanishing scalar part, which is exactly the continuity equation.
 
@@ -136,4 +136,4 @@ Relativistic mechanics in biquaternionic form is the observation that its eight 
 
 - The conventions paragraph on the gradient, $\vec e_{\imath}^{2}=-e_t$, $c=1/\sqrt{\epsilon\mu}$ and $c_0$, the section on where the wave equations are treated, the long reading of de Haas's tensor-dynamics formulation with its Lorenz-fixing condition and its sign cautions, the six open questions, and the Summary of Notation and Further Reading.
 
-Kept: the four-position with both compact and expanded forms, the subspace and observable statements; the interval with the conjugate, the $i^{2}=-1$ remark and the general norm with $(3,1)$ inertia; the four-velocity with $\gamma$, the normalisation $-c^{2}$ and the constraint-not-identity remark; the four-momentum with $E=\gamma mc^{2}$, $\vec p=\gamma m\vec v$, the component expansion and $E^{2}=\vec p^{2}c^{2}+m^{2}c^{4}$; the shell structure and the null shell as the zero-divisor cone; the four-force with $d\tau=dr'_t/(c\gamma)$, the orthogonality identity and its mass consequence; the electromagnetic component formula with the scalar power term; the open-product caveat with the $\mathrm{Cl}_{1,3}$ even subalgebra; the action with its integral, its Lorentz-scalar status and the definition-not-derivation remark; the four-current, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=0$, the conjugate gradient, the expansion to $c\,\partial\rho/\partial r'_t+\mathrm{div}\,\vec j=0$ and the scalar-projection caveat; the full eight-row table; the closure and subspace reading; and all five disclaimers.
+Kept: the four-position with both compact and expanded forms, the subspace and observable statements; the interval with the conjugate, the $i^{2}=-1$ remark and the general norm with $(3,1)$ inertia; the four-velocity with $\gamma$, the normalisation $-1$ and the constraint-not-identity remark; the four-momentum with $E=\gamma m$, $\vec p=\gamma m\vec v$, the component expansion and $E^{2}=\vec p^{2}+m^{2}$; the shell structure and the null shell as the zero-divisor cone; the four-force with $d\tau=dr'_t/\gamma$, the orthogonality identity and its mass consequence; the electromagnetic component formula with the scalar power term; the open-product caveat with the $\mathrm{Cl}_{1,3}$ even subalgebra; the action with its integral, its Lorentz-scalar status and the definition-not-derivation remark; the four-current, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=0$, the conjugate gradient, the expansion to $\partial\rho/\partial r'_t+\mathrm{div}\,\vec j=0$ and the scalar-projection caveat; the full eight-row table; the closure and subspace reading; and all five disclaimers.
