@@ -11,7 +11,7 @@
 
 ### 1. The two-thirds is an equipartition count without rest mass
 
-$\varepsilon=\frac{h^{2}}{8\pi^{2}m}n\langle k^{2}\rangle$ and $p=\frac23\varepsilon$; the $\frac23$ comes from three translational degrees of freedom, each carrying $\frac12T$, against an energy that counts no rest mass. The relativistic band's $\frac13$ is the same argument with $\varepsilon=3p$, so the two numbers differ by exactly the trace.
+$\varepsilon=\frac{1}{8\pi^{2}m}n\langle k^{2}\rangle$ and $p=\frac23\varepsilon$; the $\frac23$ comes from three translational degrees of freedom, each carrying $\frac12T$, against an energy that counts no rest mass. The relativistic band's $\frac13$ is the same argument with $\varepsilon=3p$, so the two numbers differ by exactly the trace.
 
 ### 2. The trace is negative, and that is unique in the block
 
@@ -35,7 +35,7 @@ The band is the non-relativistic scalar in the polar word only: Schrödinger, ma
 
 ## Five-Sentence Summary
 
-1. The energy density is $\frac{h^{2}}{8\pi^{2}m}n\langle k^{2}\rangle$ and the pressure is $\frac23$ of it, by equipartition without rest mass.
+1. The energy density is $\frac{1}{8\pi^{2}m}n\langle k^{2}\rangle$ and the pressure is $\frac23$ of it, by equipartition without rest mass.
 2. The trace $\varepsilon-3p=-\varepsilon$ is negative, uniquely in the block.
 3. The limits commute for the free band and not for the interacting one.
 4. The equation of state is $p=nT$ for $n\lambda_T^{3}\ll1$ and $p\propto n^{5/3}$ for $n\lambda_T^{3}\gg1$.

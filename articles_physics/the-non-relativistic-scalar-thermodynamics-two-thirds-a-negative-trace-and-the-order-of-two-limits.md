@@ -26,7 +26,7 @@ Two statements and one caveat. **A non-relativistic gas has $w=\tfrac23$**, not 
 One display, and the standard result is the band's answer.
 
 $$
-\varepsilon=\frac{h^{2}}{8\pi^{2}m}n\bigl\langle k^{2}\bigr\rangle,\qquad p=\frac{2}{3}\varepsilon,\qquad p=nT\ \text{(classical)},\qquad p\propto n^{5/3}\ \text{(degenerate)} .
+\varepsilon=\frac{1}{8\pi^{2}m}n\bigl\langle k^{2}\bigr\rangle,\qquad p=\frac{2}{3}\varepsilon,\qquad p=nT\ \text{(classical)},\qquad p\propto n^{5/3}\ \text{(degenerate)} .
 $$
 
 The $\tfrac23$ is the equipartition count: three translational degrees of freedom, each carrying $\tfrac12T$, against an energy that counts no rest mass. The relativistic band's $\tfrac13$ is the same argument with $\varepsilon=3p$, so the two numbers differ by the trace and not by a convention.

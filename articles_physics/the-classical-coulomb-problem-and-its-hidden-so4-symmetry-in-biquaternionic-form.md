@@ -209,7 +209,7 @@ $$
 2s + 1 = n, \qquad \dim = n^2 .
 $$
 
-The Balmer formula $E_n = -m\kappa^2/(2\,\frac{h^{2}}{4\pi^{2}}\,n^{2})$ is recovered by inverting the Casimir relation, which is how Pauli obtained the spectrum in 1926 from the commutation relations of $\vec L$ and $\vec A$ alone, before the Schrödinger equation was written down. Fock's later reformulation identified the symmetry group geometrically as $SO(4)$ acting on the momentum sphere. These are standard results of the quantum theory, imported here as the quantum counterparts of the classical brackets; the present article is the classical symmetry and the brackets are the classical ones.
+The Balmer formula $E_n = -2\pi^{2}m\kappa^{2}/n^{2}$ is recovered by inverting the Casimir relation, which is how Pauli obtained the spectrum in 1926 from the commutation relations of $\vec L$ and $\vec A$ alone, before the Schrödinger equation was written down. Fock's later reformulation identified the symmetry group geometrically as $SO(4)$ acting on the momentum sphere. These are standard results of the quantum theory, imported here as the quantum counterparts of the classical brackets; the present article is the classical symmetry and the brackets are the classical ones.
 
 ### What This Says About the Biquaternion Framework
 
