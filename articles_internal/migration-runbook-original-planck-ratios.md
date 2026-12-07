@@ -3130,8 +3130,9 @@ GeV") and the threshold pair ("The Threshold at 1.022 MeV") although both articl
 entry is a copy of a title, and nothing checks the copy against the original** — the build's `check_redirects()`
 checks only that a link resolves, and both of these do. That is a fourth blind spot, and it is the subject of item 7.
 
-**2. The letter $c$ — 775 open files, 1 725 working sites, 2 870 names** (re-read at `a6667ff01`; 11 further pages
-`stated` and 119 sites with them — §*The conversion factor that no sweep can see*, item 5). Not one site
+**2. The letter $c$ — 738 open files, 1 539 working sites, 2 870 names** (re-read at `7780c58b7`; 11 further pages
+`stated` and 119 sites with them, and 4 pages / 81 sites `exempt` by documented marker — §*The mass-shell family*,
+items 5 and 7). Not one site
 is visible to `migration_sweep.py`; `migration_c_scan.py` is the only instrument that sees them. **The measurement of
 this pass is that two open pages in three hold no speed** (§*The $c$ queue opened*): the letter is a commutator
 constant, a coefficient, a matrix, an integration constant, a charge conjugation, a colour index or a central charge,
@@ -4397,3 +4398,168 @@ right for `ω` and not for `ν`.
 
 **The sweep is still zero, and it is still not the measure of the work.** The measure of this pass was `grep` for a
 conversion factor in a display and a diff between a page and its twin; both found work the zero had already certified.
+
+## The mass-shell family, the declaration trap, and a census that hid its own work — 2026-12-07, third pass at `7780c58b7`
+
+This pass asked a narrower question than the last one: **which `c` sites can be decided without reading a
+sentence?** The answer is the mass-shell shapes — `ν_m = m c`, `p = m c`, `1/(2π m c)` — because a mass times the
+speed is never a name. Thirty pages carried them and all thirty are now at zero work. The pass also found three
+pages that *state* something about the constant and are wrong about it, which is a different and worse defect than
+a stray letter.
+
+### 1. The three shapes that decide themselves
+
+| shape | reads as | with `c = 1` | pages |
+|---|---|---|---|
+| `\nu_m = m c` | the mass wave number | `\nu_m = m` | 14 |
+| `p = m c` | the rest momentum, and `\varepsilon = m c/p` | `p = m`, `\varepsilon = m/p` | 4 |
+| `1/(2\pi m c)`, `1/(4\pi^2 m c)` | the Compton length, `\bar\lambda_C` | `1/(2\pi m)`, `1/(4\pi^2 m)` | 8 |
+| `-mc` | the Dirac mass term | `-m` | 3 |
+| `c\,t'`, `r'_t = c t'` | the time coordinate | `t'` | 3 |
+
+**The mass-shell family is the one place the census needed no judgement, and it was 48 sites** — the largest
+single block this pass could move by rule. The rest of the thirty came from the Compton-wavelength articles, which
+write `\varepsilon = 1/(2\pi m c \lambda)` in eleven variants and in both mirrors; the conversion is one deletion
+per site and the ends still agree, because the boxed claim and the final summary both read the same expression.
+
+**`How Takabayasi Built the Dirac Fluid` is the internal piece.** Its `m c^2 \rho` is the rest-energy density,
+`p_\imath = m c k_\imath` the momentum, `(1/c) v_\imath q_\jmath` the stress, and `(c/12\pi)\rho` the pressure —
+sixteen sites, one deletion each, and the page's own check (random spinors, exact) does not move.
+
+### 2. A declaration is not a conversion
+
+`the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane` said, in one sentence, that every `c` below
+it is one — and then printed the field invariants as
+
+$$
+I_1 = \vec E^2 - c^2\vec B^2,\qquad
+\vec N\cdot\vec N = I_1 + 2ic\,I_2,\qquad
+I_1\mapsto I_1\cos2\theta + 2cI_2\sin2\theta .
+$$
+
+**The sentence is true of the algebra and false of the page.** With `c = 1` the invariants are `I_1 = E^2 - B^2`,
+`N·N = I_1 + 2i I_2`, and the modulus is `I_1^2 + 4I_2^2`; both mirrors printed the `c` and the parent's notation
+table printed `c^2` as well. Six sites in the parent and five in the twin, all deleted, and the convention sentence
+now says the speed *is* one and **does not appear** — which is the only form of that sentence that survives a
+`grep`.
+
+**The rule this pass adds: a page may state that a constant is one, or it may print the constant, but a sentence
+that says "and every `c` below is 1" is an admission, not a conversion.**
+
+### 3. The page that declared its own conversion, and had not done it
+
+`articles_internal/vacuum-value-normalization-energy-mass-wave-number-and-length` opens with
+
+> **Status: superseded, converted, and kept as the record of its own argument.** … **It has been migrated: every
+> display is a ratio** …
+
+and its one display was the four old conversions:
+
+$$
+E_{\mathrm{vev}}=m_{\mathrm{vev}}\,c^{2},\qquad
+\nu_{\mathrm{vev}}=\frac{E_{\mathrm{vev}}}{c\,h},\qquad
+\tau_{\mathrm{vev}}=\frac{h}{E_{\mathrm{vev}}}=\frac{\lambda_{\mathrm{vev}}}{c}.
+$$
+
+**A page whose thesis is that the constants were the conversions had kept all three.** The display now reads
+`E = m`, `ν = E/h`, `τ = h/E = λ`, and the paragraph underneath names what the older writing carried — a squared
+speed, a speed times `h`, a speed under the fourth — instead of printing them. Three live uses were converted with
+it (`λ_vev/c` as the crossing time, `f = c ν`, `τ = λ/c`), because with the speed one the duration *is* the length
+and saying so is the physics, not a shorthand.
+
+**What stays, and why.** The page is the record of the scheme it argues against: it quotes `E = mc^2`,
+`ν = E/(c h)`, `τ = h/E` three more times, says the older scheme needed "a factor `c^2`, a factor `c h`, a factor
+`h` and an inversion", and its comparison table is built on those quotations. Those sentences are the subject. The
+page now carries
+
+```html
+<!-- migration: dimensions — this note is the record of the scheme it argues against. Every display is a
+ratio; the prose names the constants the older writing carried ($c$, $h$, $G$, $\epsilon_0$) and quotes its
+equalities ($E=mc^{2}$, $\nu=E/(c\,h)$, $\tau=h/E$) because that quotation is the note's subject. -->
+```
+
+and the census reads it as role `exempt`, 42 sites, evidence shown.
+
+### 4. The page that declared the opposite of the migration
+
+`the-local-thermal-state-of-a-fluid` said, in as many words:
+
+> The velocity element is dimensionless in the sense that its norm is a squared speed; **the corpus does not set
+> `c=1`**, so the norm is `-c^2` and the components carry the speed explicitly.
+
+That is the only sentence in the corpus that contradicts the migration outright, and it had been read as a
+`medium` page and left. **The physics is subtler than the sentence: the page does carry a speed, but a local one**,
+`c(x)`, with the Tolman relation `T(x) c(x) = const` beside an equation of state, so the norm `-c^2` is right and
+the sentence around it is wrong. It now reads:
+
+> The normalisation is written `-c^{2}` and not `-1`, and this is the article's one departure from the corpus rule.
+> … the speed here is a **function of the point**, `c(x)` … In vacuum it is one and the norm is `-1`.
+
+Both mirrors carry the marker. **The distinction that had been lost is the one that matters: the constant is one;
+a field that happens to be the speed at a point is not the constant.** A page may write `c(x)` and `-c^2` for the
+same reason it may write `T(x)` — because it is a function, not a unit.
+
+### 5. Three read verdicts, no edit, and the shape that gives them away
+
+| page | what its `c` is | why the census could not see it |
+|---|---|---|
+| `the-weinberg-angle-and-the-three-neutral-states` | `\cos\theta_W` (as `c^2`, `c^2-s^2`) and the charm quark (`c\bar c`) | `c` is a name by context; there is no `c = \cos` equation to match |
+| `the-algebrodynamical-programme-…` | a coordinate component `(a,b,c,0)` and a numeric constant `c = 1/4` | a coordinate is bare by construction |
+| `the-derivative-the-field-and-the-transform` | a coefficient in `\mathsf D + c\gamma_5` with `c^2 = -\eta` | an operator coefficient, not a speed |
+
+**All three have speed-shaped sites (`c^2`, `c\bar c`) and none of them is the speed.** That is the ceiling of the
+instrument, and it is why the queue is a reading list and not a work estimate.
+
+### 6. Two instrument errors, both found by testing a new role against a page whose answer was known
+
+**`local speed` as a trigger was too blunt, and it hid 69 sites.** The phrase appears on any page that mentions a
+local speed in passing, and `covariant-local-equilibrium-and-tolman-temperature` — whose `\vec v = c\tanh\theta`
+is the speed with the speed one — went from `open` to `medium` on one sentence. The varying-speed case is now
+triggered by its **Tolman product**, `T(x)\,c(x) = const`, which is the announcement and not a mention.
+
+**`c(x)` is the Faddeev–Popov ghost.** The same trigger caught the BRST articles, where `c(x)` is the ghost field
+and every bare `c` is that field. The trigger is gone and **the ghost role is now tested before the medium role**,
+which it should always have been: a ghost page's `c` is a field and never the speed.
+
+**A documented marker now outranks every role.** A page that says what it is, and why, is out of the queue by its
+own statement rather than by a regex — and a marker that says `pending` is **not** an exemption, because a promise
+is not a conversion. That is the one place the instrument reads a sentence, and it reads a sentence the corpus put
+there for it.
+
+### 7. The census, before and after
+
+```
+before                        after
+open   775 files  1725 work    open   738 files  1539 work   c2  78  quo 18
+stated  11        119          stated  11        119
+—                             exempt   4         81
+medium 139        3648         medium 138        3639
+ghost   58         304         ghost   58         304
+field   45         174         field   45         174
+name     8          99         name     8          99
+```
+
+**Net: eleven pages closed outright, thirty more reduced to names only, 186 sites gone from the open queue.** The
+`c2` column fell from 101 to 78, which is the sharpest single number: a squared speed is nearly always the speed.
+
+### 8. What remains, in order, and it is now a reading list with three names in it
+
+**1. 738 open files, 1 539 work sites.** Of these, **the shaped sites are 78 `c2` + 18 `quo` + the `mc` remainder**;
+the rest are **bare `c` in prose and displays**, which is the class only a reader can settle. Work them by page,
+name the job the letter is doing, write the job down before editing, and close the page only when its last display
+agrees with its first.
+
+**2. The two ends, on every page this pass touched.** The mass-shell conversions are one deletion each and the ends
+were checked to agree, but `the-length-that-exists-only-because-of-the-loop` had `1/(4\pi^2 m c)` in the box and in
+the summary and `1/(4\pi^2 m_i c\lambda)` in the body — three different spellings of one quantity, all now without
+`c`, none of them reconciled with each other. **A page can be at zero `c` and still fail its own arithmetic.**
+
+**3. `\mathrm m` unbraced: 5 388 tokens, read, not matched.** Unchanged, and it should stay that way.
+
+**4. Three blind spots, named, none counted.** A dimensionful bare number; the `2\pi` that is `\hbar` in one place
+and the speed in another; and a **twin that disagrees with its parent**. The first two need a reader. The third is
+fittable — the twins are named by convention (`_simplified`), and nothing diffs them — and it is the only check that
+found a real defect in each of the last two passes.
+
+**5. `word = 6`, `angle = 61`, `mixed = 529`.** All verified false; §*item 6* of the previous pass carries the
+arithmetic for `mixed` (`× 3.06×10^{19} GeV` restores every flagged number to a familiar scale).
