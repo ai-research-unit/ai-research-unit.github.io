@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The corner.** This is the first article of corner 1, the classical limit, and the coordinate it moves is
@@ -10,7 +12,7 @@ $\varepsilon_{\mathrm{cls}}$, sent to zero. No row of the density is deleted by 
 the move deletes is the correction the loop makes to every coefficient, and the size of that deletion is what the
 corner prints.
 
-**The term it deletes.** The loop's contribution is the $\hbar$-order piece of the coefficient in front of
+**The term it deletes.** The loop's contribution is the quantum piece of the coefficient in front of
 $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$: the residue $-b_0g_s^3/(16\pi^2)$ that the counterterm absorbs, together with
 the running that residue generates. The quark kinetic term $\bar q\,i\gamma_\mu D_\mu q$ carries a matching
 correction of the same order and the mass term $-\bar q\,m q$ carries an anomalous dimension of the same order. At
@@ -34,8 +36,8 @@ $$
 $$
 
 **Standing.** The measured coupling is $\alpha_s(M_Z)=0.1179\pm0.0009$, the world average. The one-loop coefficient
-is $b_0=11-\tfrac23N_f$, which is $7$ at five flavours. The scales are $\Lambda_5=87$ MeV and $\Lambda_3$, which is
-$2.53\times10^{-28}$ kg and $142$ MeV; neither is ever quoted without its subscript. The electromagnetic comparison
+is $b_0=11-\tfrac23N_f$, which is $7$ at five flavours. The scales are $\Lambda_5=2.84\times10^{-21}$ and $\Lambda_3$, which is
+$4.64\times10^{-21}$; neither is ever quoted without its subscript. The electromagnetic comparison
 uses $\alpha^{-1}=137$, the value at zero momentum.
 
 ## Origin of the Model
@@ -46,7 +48,7 @@ single gluon exchange the weight is $\alpha_s/\pi$ in the $4\pi$ convention that
 convention is fixed once, in
 [The Symbols in the Running](../articles_physics/the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html).
 
-**Why this weight and not another.** The corner's coordinate is $\varepsilon_{\mathrm{cls}}$, and one power of $\hbar$ is one closed
+**Why this weight and not another.** The corner's coordinate is $\varepsilon_{\mathrm{cls}}$, and one power of the action constant is one closed
 loop. The classical limit therefore deletes the loop and keeps the weight by which the loop was to be counted: the
 weight is what the corner spends, and it spends it once per loop. That is the precise sense in which
 $3.75\times10^{-2}$ is the classical limit's price rather than its error.
@@ -91,7 +93,7 @@ single scale and a bad one across two.
 
 **The scale at which the deletion is cheap and the scale at which it is not.** At $\mu=M_Z$ the neglected logarithm
 over one decade is $\tfrac{7\times0.1179}{2\pi}\ln 10=0.30$, so a tree calculation that ignores it is wrong by thirty
-per cent per decade. At $\mu=10$ GeV the same logarithm is smaller and the tree value is better. The corner's quality
+per cent per decade. At $\mu=3.27\times10^{-19}$ the same logarithm is smaller and the tree value is better. The corner's quality
 is therefore a function of the ratio of the two scales and of nothing else, and a statement that "the classical limit
 is good" without that ratio is not a statement.
 
@@ -105,7 +107,7 @@ mass is not a classical object.
 
 **Which piece carries the weight.** The curvature square carries it, and the curvature square is the piece the
 corner cannot shorten. The three-gluon and four-gluon vertices sit inside $G^a_{\mu\nu}G^a_{\mu\nu}$ with coefficients
-$g_s$ and $g_s^2$ and no $\hbar$, so the classical limit keeps them. The article
+$g_s$ and $g_s^2$ and no power of the action constant, so the classical limit keeps them. The article
 [The Classical Limit That Is Not Free](../articles_physics/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order.html)
 is that statement's development; here it is the bookkeeping that matters: the weight multiplies a coefficient the
 corner has already spent on a vertex it did not delete.
@@ -206,12 +208,12 @@ article belongs to spends a section on.
    $3.753\times10^{-2}/1.41\times10^{-3}=26.6$ times smaller than the first.
 5. **The share of a mixed budget.** $2.32\times10^{-3}/(3.753\times10^{-2}+2.32\times10^{-3})=0.0583$, so the
    electromagnetic loop is five and eight-tenths per cent of the total one-loop correction.
-6. **The running at $2$ GeV.** $\alpha_s=0.2672$ gives $\alpha_s/\pi=0.08506$, which is $2.27$ times the $Z$-pole
+6. **The running at $6.54\times10^{-20}$.** $\alpha_s=0.2672$ gives $\alpha_s/\pi=0.08506$, which is $2.27$ times the $Z$-pole
    value; the corner's weight is scale-dependent even though the corner is not.
 
 ## Summary
 
-Corner 1 is the classical limit, the coordinate is $\varepsilon_{\mathrm{cls}}$, and the term it deletes is the $\hbar$-order correction
+Corner 1 is the classical limit, the coordinate is $\varepsilon_{\mathrm{cls}}$, and the term it deletes is the quantum correction
 to the coefficient in front of $\tfrac14G^aG^a$ together with the running that correction generates. The number the
 corner prints is $\alpha_s/\pi=3.75\times10^{-2}$ against QED's $2.32\times10^{-3}$, a factor $16.2$, and that factor
 is the reason every mixed strong–electromagnetic budget is set by the strong sector.
@@ -235,7 +237,7 @@ of this plan that involves a loop carries this weight, which is why the note cal
 | $b_0$ | the one-loop coefficient, $11-\tfrac23N_f$ |
 | $g_s$ | the strong coupling, $\alpha_s=g_s^2/4\pi$ |
 | $N_f$ | the effective flavour number, five at the $Z$ pole |
-| $\Lambda_5$, $\Lambda_3$ | the scales, $87$ MeV and $142$ MeV |
+| $\Lambda_5$, $\Lambda_3$ | the scales, $2.84\times10^{-21}$ and $4.64\times10^{-21}$ |
 | $\Theta^{\mu}_{\ \mu}$ | the trace of the energy–momentum tensor |
 
 ## Further Reading

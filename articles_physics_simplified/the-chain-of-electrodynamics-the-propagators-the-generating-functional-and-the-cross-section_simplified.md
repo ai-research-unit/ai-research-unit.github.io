@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-chain-of-electrodynamics-the-propagators-the-generating-functional-and-the-cross-section.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The ladder from the action to the cross section has eight rungs, each a functional of the rung above it, $S\longrightarrow G_n\longrightarrow Z[J,\bar\eta,\eta]\longrightarrow W,\Gamma\longrightarrow D,S\longrightarrow S\text{-matrix}\longrightarrow\mathcal M\longrightarrow\sigma$; in the abelian sector it is short because there is one vertex — two sources, two propagators, one interaction — and no rung adds a parameter.
 
 ## The Load-Bearing Ideas
@@ -33,12 +35,12 @@ The $n$-point correlator is $G_n(x_1,\dots,x_n)=\langle 0|T(\phi(x_1)\cdots\phi(
 $$
 Z[J,\bar\eta,\eta]=\int\mathcal D A\,\mathcal D\psi\,\mathcal D\bar\psi\;\exp\bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\bigr),
 \qquad
-\theta_{\mathrm{act}}=\frac{2\pi S}{h},
+\theta_{\mathrm{act}}=2\pi S,
 \qquad
-\theta_{\mathrm{src}}=\frac{2\pi}{h}\bigl(\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\bigr),
+\theta_{\mathrm{src}}=2\pi\bigl(\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\bigr),
 $$
 
-with $J$ coupling to the photon and the Grassmann pair $\bar\eta,\eta$ to the fermion. The sources are external probes, not fields. Both angles are dimensionless because each is an action divided by $h/2\pi$, so no separate normalisation for the source is needed. The three operations are: $Z[0]$ is the vacuum amplitude; the division $Z/Z[0]$ removes diagrams with no external point; the logarithm $W=-i\ln(Z/Z[0])$ removes disconnected diagrams of several components; and the Legendre transform of $W$ is the effective action $\Gamma$.
+with $J$ coupling to the photon and the Grassmann pair $\bar\eta,\eta$ to the fermion. The sources are external probes, not fields. Both angles are dimensionless because each is an action divided by $1/(2\pi)$, so no separate normalisation for the source is needed. The three operations are: $Z[0]$ is the vacuum amplitude; the division $Z/Z[0]$ removes diagrams with no external point; the logarithm $W=-i\ln(Z/Z[0])$ removes disconnected diagrams of several components; and the Legendre transform of $W$ is the effective action $\Gamma$.
 
 ### 4. Wick's theorem and the two propagators
 
@@ -69,12 +71,12 @@ $$
 For two massless particles the flux is $F=s/2$, so the prefactor is $1/(2s)$; with $\mathrm d\Phi_2=\mathrm d\Omega/(32\pi^{2})$ this gives $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$, the whole kinematic dependence being in the amplitude and $1/s$. For $e^+e^-\to\mu^+\mu^-$ with $\overline{|\mathcal M|^2}=ϙ^4(1+\cos^2\theta)$,
 
 $$
-\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4(2\pi)^{2}s}\bigl(1+\cos^{2}\theta\bigr),
 \qquad
-\sigma=\frac{4\pi\alpha^{2}}{3s}=\frac{86.8\ \mathrm{nb}}{s/[\mathrm{GeV}^{2}]},
+\sigma=\frac{4\pi\alpha^{2}}{3(2\pi)^{2}s}=\frac{5.65\times10^{-6}}{s},
 $$
 
-$0.87$ nb at $\sqrt s=10$ GeV. The dimensions close: $\mathcal M$ is dimensionless, $s$ has mass dimension two, and the cross section is an area restored by the phase space; each initial-state spin is averaged by $2$ per fermion and per photon.
+$5.30\times10^{31}$ at $\sqrt s=3.27\times10^{-19}$. The dimensions close: $\mathcal M$ is dimensionless, $s$ has mass dimension two, and the cross section is an area restored by the phase space; each initial-state spin is averaged by $2$ per fermion and per photon.
 
 ### 6. What the ladder implies
 
@@ -92,9 +94,9 @@ Unitarity is the last rung's consistency condition: with $S=1+iT$, $S^\dagger S=
 
 1. The chain has eight rungs — vacuum, correlators, generating functional, connected and 1PI functionals, propagators, $S$-matrix, amplitude, cross section — each a functional of the rung above.
 2. The abelian sector has two sources $J$ and $\bar\eta,\eta$, one vertex, and two propagators, and no rung adds a parameter.
-3. The generating functional's two angles are $2\pi S/h$ and the source pairing's, and division, logarithm and Legendre transform give $Z/Z[0]$, $W$ and $\Gamma$.
+3. The generating functional's two angles are $2\pi S$ and the source pairing's, and division, logarithm and Legendre transform give $Z/Z[0]$, $W$ and $\Gamma$.
 4. The $S$-matrix is the on-shell amputated correlator, and the cross section is its square times the flux and phase space.
-5. For a massless $2\to2$ process $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^2}/(64\pi^2s)$, and annihilation gives $4\pi\alpha^2/(3s)$.
+5. For a massless $2\to2$ process $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^2}/(64\pi^2s)$, and annihilation gives $4\pi\alpha^2/(3(2\pi)^2s)$.
 
 ## One-Sentence Version
 
@@ -104,4 +106,4 @@ Eight rungs carry the action to the cross section, each a functional of the one 
 
 - The treatment of each rung in full, the free-order derivations, the LSZ four steps in detail, the dimension and normalisation discussion, the spin sums, the loop discussion, the checks list, the notation table, the summary, and the further reading.
 
-Kept: the eight-rung display and table; the discards table; $G_1=G_3=0$ and the three pairings of $G_4$; the generating functional's angles and operations; Wick's theorem with $(2n-1)!!$; the two propagators and the $\xi$ cancellation; the LSZ amputation; the cross-section formula and its massless reduction to $1/(64\pi^2s)$; the $86.8$ nb and $0.87$ nb numbers; unitarity; and the disclaimers.
+Kept: the eight-rung display and table; the discards table; $G_1=G_3=0$ and the three pairings of $G_4$; the generating functional's angles and operations; Wick's theorem with $(2n-1)!!$; the two propagators and the $\xi$ cancellation; the LSZ amputation; the cross-section formula and its massless reduction to $1/(64\pi^2s)$; the $5.65\times10^{-6}$ and $5.30\times10^{31}$ numbers; unitarity; and the disclaimers.
