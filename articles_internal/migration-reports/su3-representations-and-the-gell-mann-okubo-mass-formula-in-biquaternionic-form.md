@@ -52,4 +52,5 @@ the admissibility condition $n-m\equiv0\pmod3$, and the $0.58\%$ — all dimensi
 Article: once, above §*The Baryon Octet*, whose table carries the first converted mass. Mirror: once, above §*the check*.
 
 Sweep: nine zeros in both, sentence `once` in both, 28 and 17 review hits read and dismissed (they are the degree
-counts). Gate: 0 hard.
+counts). Gate: 0 hard — after the same subscript exemption was added to `migration_gate.py`, which had been failing the
+file on `\mathrm{dyn}` in its own `TOKEN` rule while the sweep passed it.

@@ -50,3 +50,7 @@ Article: once, opening §*The number it prints*, whose display carries the first
 under §*3. The numbers*.
 
 Sweep: nine zeros in both, sentence `once` in both. Gate: 0 hard, 0 review.
+
+**One typesetting form the gate demands.** `2\pi\,r` and not `2\pi r`: the gate reads a letter immediately after
+`\pi` as a possible missing multiplication, and it is right that `2\pi r` is a form a reader has to parse. Each of the
+five coefficient displays carries the thin space.
