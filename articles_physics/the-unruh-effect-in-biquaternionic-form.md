@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 The **Unruh effect** is the statement that a uniformly accelerated observer in the Minkowski vacuum does not see a vacuum. On a trajectory of constant proper acceleration $a$, the observer registers a thermal bath at the **Unruh temperature**
 
 $$
-T =\frac{a}{4\pi^{2}c\,k_{B}},
+T =\frac{a}{4\pi^{2}k_{B}},
 $$
 
 with a Planckian spectrum in the frequency conjugate to the observer's proper time. The effect is not a property of the detector or of the acceleration mechanism; it is a property of the state of the field as seen from the accelerated frame. This article develops that statement inside the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, in the notation of the companion articles.
@@ -65,10 +65,10 @@ $$
 so that $\tilde R_\Phi = i\rho\sinh\upsilon_{\mathrm{rnd}}\,e_t+\rho\cosh\upsilon_{\mathrm{rnd}}\,\vec e_x$ and $\langle\tilde R_\Phi\rangle_{\natural}=\rho^2$. The curves of constant $\rho$ are the orbits of a uniformly accelerated observer. Their proper time $\tau$ and proper acceleration $a$ are
 
 $$
-c\,d\tau = \rho\,d\upsilon_{\mathrm{rnd}}, \qquad a = \frac{c^2}{\rho},
+d\tau = \rho\,d\upsilon_{\mathrm{rnd}}, \qquad a = \frac{1}{\rho},
 $$
 
-so the orbit of proper acceleration $a$ sits at $\rho=c^2/a$. With $c$ carried these read $\tau=\rho\upsilon_{\mathrm{rnd}}/c$ and $a=c^{2}/\rho$; we use these below. The horizon $N=0$ is the limit $\rho\to0$, reached only asymptotically, which is why the accelerated observer has a causal horizon.
+so the orbit of proper acceleration $a$ sits at $\rho=1/a$. These read $\tau=\rho\upsilon_{\mathrm{rnd}}$ and $a=1/\rho$; we use these below. The horizon $N=0$ is the limit $\rho\to0$, reached only asymptotically, which is why the accelerated observer has a causal horizon.
 
 ### The Boost and Its Direction
 
@@ -192,7 +192,7 @@ with the standard $i\epsilon$ prescription. Evaluate it at two points of the sam
 
 $$
 \delta x^2 - \mathcal{M}_{\mathrm{mod}} {r'_{t}}^2 = \rho^2(\cosh\upsilon_{\mathrm{rnd}}-\cosh\upsilon_{\mathrm{rnd,2}})^2-\rho^2(\sinh\upsilon_{\mathrm{rnd}}-\sinh\upsilon_{\mathrm{rnd,2}})^2
-= -\,4\rho^2\sinh^2\frac{\delta\upsilon_{\mathrm{rnd}}}{2},
+= -4\rho^2\sinh^2\frac{\delta\upsilon_{\mathrm{rnd}}}{2},
 $$
 
 which we have checked symbolically, the Wightman function becomes
@@ -258,28 +258,28 @@ $$
 
 whose ratio at $\pm\omega$ is $\exp(-2\pi\omega)$. The transform has been checked numerically at two frequencies ($\omega=0.5$ and $\omega=1$), where the measured ratios $4.3\times10^{-2}$ and $1.87\times10^{-3}$ agree with $\exp(-\pi)$ and $\exp(-2\pi)$ to the accuracy of the regulator; this is recorded in the companion, together with the first attempt that omitted the $n=0$ pole and returned a ratio of $1$.
 
-The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t/c$ for a length and $\omega r'_t$ for a time, so the angle is real.
+The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t$, so the angle is real.
 
 ## The Temperature from the Imaginary-Time Period
 
 From the previous section, the width of the KMS strip in **proper time** is
 
 $$
-\beta = \frac{2\pi\,c}{a}.
+\beta = \frac{2\pi}{a}.
 $$
 
 Since $\beta=\frac{1}{2\pi k_{B}\,T}$, the temperature is
 
 $$
-\boxed{\;T = \frac{1}{2\pi \beta\,k_{B}} = \frac{a}{4\pi^{2}c\,k_{B}}\;}
+\boxed{\;T = \frac{1}{2\pi \beta\,k_{B}} = \frac{a}{4\pi^{2}k_{B}}\;}
 $$
 
-This is the Unruh temperature. In the orbit parametrization used here, $a=1/\rho$, so the temperature of the orbit of radius $\rho$ is $T=\frac{1}{4\pi^{2}\rho\,c\,k_B}$; the near-horizon orbits, $\rho\to0$, are the hot ones, which is the field-theoretic reason a horizon is hot. Equivalently, the same period expressed in imaginary **Rindler time** is $2\pi i$, and $\beta=2\pi c/a$ follows from $\tau=\rho\upsilon_{\mathrm{rnd}}$; the two statements are the same period in different time variables, and we have checked the conversion.
+This is the Unruh temperature. In the orbit parametrization used here, $a=1/\rho$, so the temperature of the orbit of radius $\rho$ is $T=\frac{1}{4\pi^{2}\rho\,k_B}$; the near-horizon orbits, $\rho\to0$, are the hot ones, which is the field-theoretic reason a horizon is hot. Equivalently, the same period expressed in imaginary **Rindler time** is $2\pi i$, and $\beta=2\pi/a$ follows from $\tau=\rho\upsilon_{\mathrm{rnd}}$; the two statements are the same period in different time variables, and we have checked the conversion.
 
 **A case not used to derive it.** The formulas were extracted from the massless scalar; the numerical value of the temperature is independent of that choice. For an acceleration equal to terrestrial gravity, $a=g=4.42\times10^{-51}$,
 
 $$
-T=\frac{g}{4\pi^{2}c\,k_{B}}=1.12\times10^{-52},
+T=\frac{g}{4\pi^{2}k_{B}}=1.12\times10^{-52},
 $$
 
 which is unobservably small — the reason the effect is a theoretical structure rather than a laboratory signal. The companion records the numerical evaluation.
@@ -301,10 +301,10 @@ $$
 We have checked this directly: with $\xi=a(r_x\partial/\partial r'_t+r'_t\partial/\partial r_x)$, the identity $\sum_{\jmath}\varepsilon_{\jmath}\,\xi_{\jmath}\partial\xi_{\imath}/\partial r_{\jmath}=\kappa\xi_{\imath}$ holds with $\kappa=a$ on the horizon $r_x=r'_t$. The Unruh temperature is then
 
 $$
-T=\frac{\kappa}{4\pi^{2}c\,k_B}=\frac{a}{4\pi^{2}c\,k_B},
+T=\frac{\kappa}{4\pi^{2}k_B}=\frac{a}{4\pi^{2}k_B},
 $$
 
-in agreement with the imaginary-time route. The two computations are independent in the sense that one uses the pole structure of the two-point function and the other the normalization of the boost on its horizon; that they agree is a check on the whole construction, not a restatement. The relation between them is transparent once stated: the imaginary-time period is $2\pi$ in the boost parameter, and the boost parameter is the Rindler time whose gradient is the surface gravity. The **surface gravity is the rate of change of the boost rapidity per unit proper time**, and the imaginary-time period $\beta=2\pi c/\kappa$ fixes the temperature $T=\frac{1}{2\pi}\kappa/(2\pi c\,k_B)$ — equivalently, the period is $2\pi$ times the reciprocal of the surface gravity.
+in agreement with the imaginary-time route. The two computations are independent in the sense that one uses the pole structure of the two-point function and the other the normalization of the boost on its horizon; that they agree is a check on the whole construction, not a restatement. The relation between them is transparent once stated: the imaginary-time period is $2\pi$ in the boost parameter, and the boost parameter is the Rindler time whose gradient is the surface gravity. The **surface gravity is the rate of change of the boost rapidity per unit proper time**, and the imaginary-time period $\beta=2\pi/\kappa$ fixes the temperature $T=\frac{1}{2\pi}\kappa/(2\pi k_B)$ — equivalently, the period is $2\pi$ times the reciprocal of the surface gravity.
 
 ## The Polar Word at the Horizon
 
@@ -333,7 +333,7 @@ $$
 
 with the error $e^{-\theta_{\mathrm{rpd}}}/2$ on each coefficient. The limit is a Hermitian idempotent and therefore a null element, $\langle\tilde\Pi_{\mathrm{id},+}\rangle_{\natural}=0$. This is the boundary value computed in *The Massless Limit as a Boundary Value of the Polar Word*, §*The Limit at Infinite Rapidity*: the scale $\varrho=e^{-\theta_{\mathrm{rpd}}/2}$ collapses, the rapidity diverges, and the direction $e_t+i\vec e_x$ survives.
 
-**The rate.** The rapidity is not a free parameter along the orbit; it is the Rindler time. On the orbit $\rho=\text{const}$ the proper time is $\tau=\rho\upsilon_{\mathrm{rnd}}/c$, and a boost by $\theta_{\mathrm{rpd}}$ advances $\upsilon_{\mathrm{rnd}}$ by $\theta_{\mathrm{rpd}}$, so
+**The rate.** The rapidity is not a free parameter along the orbit; it is the Rindler time. On the orbit $\rho=\text{const}$ the proper time is $\tau=\rho\upsilon_{\mathrm{rnd}}$, and a boost by $\theta_{\mathrm{rpd}}$ advances $\upsilon_{\mathrm{rnd}}$ by $\theta_{\mathrm{rpd}}$, so
 
 $$
 \frac{d\theta_{\mathrm{rpd}}}{d\tau}=\frac{1}{\rho}=a,
@@ -368,7 +368,7 @@ The Unruh temperature does not depend on the statistics of the field. The KMS bo
 
 ## What Is Established, What Is Interpretation, and the Gaps
 
-**Established (physics).** The Unruh effect and the temperature $T=\frac{a}{4\pi^{2}c\,k_{B}}$; the Bisognano–Wichmann theorem; the KMS characterization of thermal equilibrium and its boundary relation; the massless Wightman function and its pole structure; the definition of surface gravity and its value $\kappa=a$ for the redshift-normalized boost.
+**Established (physics).** The Unruh effect and the temperature $T=\frac{a}{4\pi^{2}k_{B}}$; the Bisognano–Wichmann theorem; the KMS characterization of thermal equilibrium and its boundary relation; the massless Wightman function and its pole structure; the definition of surface gravity and its value $\kappa=a$ for the redshift-normalized boost.
 
 **Established (algebra), recomputed here.** The boost rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec e_x$ lies in $\mathbb{B}_{\Psi}$, is Hermitian and of unit norm, and preserves $\mathbb{B}_{\Phi}$ and the biquaternion norm; it shifts the Rindler time by $\upsilon_{\mathrm{rnd}}\mapsto\upsilon_{\mathrm{rnd}}-\theta_{\mathrm{rpd}}$; its generator is $G_1=i\vec e_x\in\mathbb{B}_{\Psi}$ with the two-sided action; the horizon is the zero-divisor cone of $\mathbb{B}_{\Phi}$.
 
@@ -410,7 +410,7 @@ $$
 whose poles at $\delta\tau=2\pi i n/a$ and the identity $\sinh^2(z+i\pi)=\sinh^2 z$ give the strip $0<\mathrm{Im}\,\delta\tau<\beta$ and the KMS boundary relation $W(\delta\tau+i\beta)=W(-\delta\tau)$ with
 
 $$
-\boxed{\;\beta = \frac{2\pi\,c}{a}, \qquad T=\frac{1}{2\pi \beta\,k_{B}}=\frac{a}{4\pi^{2}c\,k_{B}}\;},
+\boxed{\;\beta = \frac{2\pi}{a}, \qquad T=\frac{1}{2\pi \beta\,k_{B}}=\frac{a}{4\pi^{2}k_{B}}\;},
 $$
 
 The temperature is recomputed independently from the surface gravity of the redshift-normalized boost $\xi=a\zeta$, for which $\sum_{\jmath}\varepsilon_{\jmath}\,\xi_{\jmath}\partial\xi_{\imath}/\partial r_{\jmath}=a\xi_{\imath}$ on the horizon, giving $T=\kappa/(2\pi)=a/(2\pi)$.
@@ -430,13 +430,13 @@ The framework supplies the algebraic home: the horizon as the zero-divisor cone,
 | $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}$ | Biquaternion norm, inertia $(3,1)$ on $\mathbb{B}_{\Phi}$ |
 | $R=\{x>|r'_{t}|\}$ | Right Rindler wedge; $L$ its mirror |
 | $\rho,\upsilon_{\mathrm{rnd}}$ | Rindler radius and Rindler time, $x=\rho\cosh\upsilon_{\mathrm{rnd}}$, $r'_{t}=\rho\sinh\upsilon_{\mathrm{rnd}}$ |
-| $\tau$ | Proper time along the accelerated orbit, $cd\tau=\rho\,d\upsilon_{\mathrm{rnd}}$ |
-| $a=c^2/\rho$ | Proper acceleration of the orbit |
+| $\tau$ | Proper time along the accelerated orbit, $d\tau=\rho\,d\upsilon_{\mathrm{rnd}}$ |
+| $a=1/\rho$ | Proper acceleration of the orbit |
 | $\zeta=r_x\partial/\partial r'_t+r'_t\partial/\partial r_x$ | Boost Killing vector, $\zeta=\partial/\partial\upsilon_{\mathrm{rnd}}$ |
 | $\xi=a\zeta$ | Redshift-normalized boost; $\kappa=a$ its surface gravity |
 | $\kappa$ | Surface gravity of the boost horizon |
 | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_x)$ | Idempotents of the boost axis; the horizon limit of the renormalised rotor is $\tilde\Pi_{\mathrm{id},+}$ |
-| $d\theta_{\mathrm{rpd}}/d\tau=a$ | Rapidity rate along the orbit, with $c$ carried; the redshifted rate is $\kappa$ |
+| $d\theta_{\mathrm{rpd}}/d\tau=a$ | Rapidity rate along the orbit; the redshifted rate is $\kappa$ |
 | $G_1=i\vec e_x\in\mathbb{B}_{\Psi}$ | Boost generator (Hermitian) |
 | $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec e_x$ | Boost rotor (Hermitian, unit norm) |
 | $\tilde R_\Phi\mapsto\tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}$ | Boost = rotor conjugation on $\mathbb{B}_{\Phi}$ |
@@ -445,7 +445,7 @@ The framework supplies the algebraic home: the horizon as the zero-divisor cone,
 | $H_{\mathrm{modular}}=-\log\mathcal{M}_{\mathrm{mod}}$ | Modular Hamiltonian (parent's notation) |
 | $W(\delta\tau)$ | Massless two-point function on the orbit |
 | $\beta=2\pi/a$ | KMS strip width in imaginary proper time |
-| $T=\frac{a}{4\pi^{2}c\,k_{B}}$ | Unruh temperature |
+| $T=\frac{a}{4\pi^{2}k_{B}}$ | Unruh temperature |
 | $W^{\wedge}(\omega)$ | Rindler-frequency transform of $W$; $W^{\wedge}(-\omega)=\exp(-2\pi\omega)W^{\wedge}(\omega)$ |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Scalar-part reading of the plain form (inherited) |
 

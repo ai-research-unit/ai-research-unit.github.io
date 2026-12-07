@@ -21,7 +21,7 @@ $$
 $$
 
 The four equations are Proca, Maxwell, Dirac and Klein–Gordon. Each has one mass; each has the shell
-\(E^2=p^2c^2+m^2c^4\) (with \(m=0\) for Maxwell); each has a massless, a non-relativistic and a static limit.
+\(E^2=p^{2}+m^{2}\) (with \(m=0\) for Maxwell); each has a massless, a non-relativistic and a static limit.
 
 **Where the result sits.**
 This is the fourth rung. [The Density article](the-density-and-the-action-of-the-free-layer.html) assembles the
@@ -80,7 +80,7 @@ The polarisation vector is transverse to the momentum, and the three solutions a
 and the longitudinal one. The dispersion is
 
 $$
-E^2=p^2c^2+m^2c^4 .
+E^2=p^{2}+m^{2} .
 $$
 
 The static limit is the Yukawa potential. For a static source, the equation becomes
@@ -118,7 +118,7 @@ k^2=0,
 k_\mu\epsilon_\mu=0,
 $$
 
-with the two transverse polarisations. The dispersion is \(E=|p|c\). The static limit is the Coulomb potential,
+with the two transverse polarisations. The dispersion is \(E=|p|\). The static limit is the Coulomb potential,
 $A_0(r)\propto1/r$.
 
 Maxwell is the spin-1 leaf of the free layer and the photon-kinetic part of Electrodynamics. The same row is
@@ -152,9 +152,9 @@ $$
 $$
 
 with two spin states for the particle and two for the antiparticle. The dispersion is again
-\(E^2=p^2c^2+m^2c^4\).
+\(E^2=p^{2}+m^{2}\).
 
-The non-relativistic limit is the Pauli equation. Write $\psi=e^{-2\pi imc^{2}t}(\varphi,\chi)$ and keep the large
+The non-relativistic limit is the Pauli equation. Write $\psi=e^{-2\pi imt}(\varphi,\chi)$ and keep the large
 component $\varphi$; the Dirac equation becomes
 
 $$
@@ -184,7 +184,7 @@ $$
 and the dispersion has two frequency branches:
 
 $$
-E=\pm\sqrt{p^2c^2+m^2c^4}.
+E=\pm\sqrt{p^{2}+m^{2}}.
 $$
 
 The negative branch is the antiparticle's. For a complex scalar the two branches are independent, because there is no
@@ -192,7 +192,7 @@ vertex that could pair them. The free layer's scalar is real, so the two branche
 field: the *same* operator multiplies $e^{ikx}$ and $e^{-ikx}$, and the count of degrees of freedom stays one.
 
 The static limit is the Yukawa potential, with range \(1/m\). The non-relativistic limit is the Schrödinger
-equation: writing $h=e^{-2\pi imc^{2}t}\eta$ and keeping the slowly varying $\eta$ gives
+equation: writing $h=e^{-2\pi imt}\eta$ and keeping the slowly varying $\eta$ gives
 
 $$
 i\partial_t\eta=-\frac{1}{4\pi m}\nabla^2\eta .
@@ -223,7 +223,7 @@ The first is Proca, the second is the first-order Dirac form and the third is Kl
 wave number
 
 $$
-\nu_m=mc,
+\nu_m=m,
 $$
 
 and the factor \(4\pi^2\nu_m^2\) is the mass squared in the units of the algebra. The factor is not a new parameter;
@@ -282,7 +282,7 @@ display's massless limit.
 
 ## Five Checks
 
-**The dispersion check.** Every equation has the shell \(E^2=p^2c^2+m^2c^4\), with \(m=0\) for Maxwell. The check
+**The dispersion check.** Every equation has the shell \(E^2=p^{2}+m^{2}\), with \(m=0\) for Maxwell. The check
 is the plane-wave solution.
 
 **The polarisation check.** Proca has three, Maxwell two, Dirac four states and Klein–Gordon two branches. The counts
@@ -301,7 +301,7 @@ number \(\nu_m=mc\). The check is the factor \(4\pi^2\nu_m^2\).
 
 The free layer has four equations. Proca carries a mass and three polarisations; Maxwell is its massless limit and
 carries two; Dirac carries a mass and two chiralities; Klein–Gordon carries a mass and two branches. Each has the
-shell \(E^2=p^2c^2+m^2c^4\), and each has a massless, a non-relativistic and a static limit. The biquaternion forms
+shell \(E^2=p^{2}+m^{2}\), and each has a massless, a non-relativistic and a static limit. The biquaternion forms
 are the same equations in the algebra's notation.
 
 ## Summary of Notation
@@ -313,7 +313,7 @@ are the same equations in the algebra's notation.
 | $\psi$ | the Dirac field |
 | $h$ | the scalar |
 | $m$ | the mass |
-| $\nu_m$ | the mass wave number, $mc$ |
+| $\nu_m$ | the mass wave number, $m$ |
 | $\tilde\nabla_\Phi,\Box_\Phi$ | the biquaternion gradient and d'Alembertian |
 
 ## Further Reading

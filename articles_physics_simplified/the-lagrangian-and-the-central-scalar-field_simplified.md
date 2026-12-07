@@ -35,7 +35,7 @@ Translation invariance gives $T_{\imath\jmath}=\frac{\partial\xi}{\partial R_\im
 
 **In the dispersion relation it turns a constant into a function.** For a constant-amplitude wave,
 
-$$\Bigl(\frac{\omega^{2}}{c^{2}}-4\pi^{2}\nu_{\Phi}^{2}\Bigr)\tilde\Xi_{0}=\bigl(4\pi^{2}\nu_m^{2}+\varpi_{\mathrm{cpl}}N\bigr)\tilde\Xi_{0},$$
+$$\Bigl(\omega^{2}-4\pi^{2}\nu_{\Phi}^{2}\Bigr)\tilde\Xi_{0}=\bigl(4\pi^{2}\nu_m^{2}+\varpi_{\mathrm{cpl}}N\bigr)\tilde\Xi_{0},$$
 
 so the coefficient in the mass's place has become $4\pi^{2}\nu_m^{2}+\varpi_{\mathrm{cpl}}N$: **a denser field is a heavier field**, and not a potential energy between particles, of which there are none.
 

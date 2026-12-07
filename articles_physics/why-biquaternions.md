@@ -41,7 +41,7 @@ and cyclically with the opposite sign in the reverse order. Every product in the
 
 ### One unit
 
-The four coefficients are lengths, and they share one unit. That is the content of the temporal identification $e_t=1$: the temporal unit is the identity, so the temporal coefficient is written on the same footing as the three spatial ones and no constant stands between them. The corpus therefore writes $r'_t$ where the standard formalism writes $ct$, and the four-position is one element in one unit ([The Temporal Dimension: Why the Temporal Unit Is the Identity](the-temporal-dimension-why-the-temporal-unit-is-the-identity.html)).
+The four coefficients are lengths, and they share one unit. That is the content of the temporal identification $e_t=1$: the temporal unit is the identity, so the temporal coefficient is written on the same footing as the three spatial ones and no constant stands between them. The corpus therefore writes $r'_t$ where the standard formalism writes $t$, and the four-position is one element in one unit ([The Temporal Dimension: Why the Temporal Unit Is the Identity](the-temporal-dimension-why-the-temporal-unit-is-the-identity.html)).
 
 This is a bookkeeping decision with a consequence. Because the temporal direction is $ie_t$ on the material sector, the temporal coefficient enters every square as $-{r'_t}^{2}$, and it does so without a sign placed by hand.
 
@@ -89,9 +89,9 @@ The converse is the more interesting direction. Ask which group the algebra forc
 The same mechanism gives the kinematics. The four-velocity is
 
 $$
-\tilde V_{\Phi}=\gamma(ic\,e_t+\vec v),
+\tilde V_{\Phi}=\gamma(i\,e_t+\vec v),
 \qquad
-\tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=-c^{2},
+\tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=-1,
 $$
 
 so the mass-shell condition, the four-acceleration constraints and the four-force are statements about one element and its norm, and the classical mechanics of a particle is a chapter of the same book ([Relativistic Mechanics in Biquaternionic Form](relativistic-mechanics-in-biquaternionic-form.html)).
@@ -101,7 +101,7 @@ so the mass-shell condition, the four-acceleration constraints and the four-forc
 The potential is one element $\tilde A_{\Phi}$, the field strength is one element
 
 $$
-\tilde F=i\,(\vec E+ic\vec B),
+\tilde F=i\,(\vec E+i\vec B),
 $$
 
 and the four Maxwell equations are one equation,
@@ -129,7 +129,7 @@ The pattern is worth naming, because it repeats at every level. One element on t
 The Schrödinger equation is
 
 $$
-i\frac{1}{2\pi}c\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi,
+i\frac{1}{2\pi}\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi,
 \qquad
 \tilde H_{\Psi}=h_t e_t+i\vec h_{\Psi}\in\mathbb{B}_{\Psi},
 \qquad
@@ -138,9 +138,9 @@ $$
 
 with the Hamiltonian an element of the informational sector and the state an element of the full algebra ([The Schrödinger Equation in Biquaternionic Form](the-schrodinger-equation-in-biquaternionic-form.html)). The Hamiltonian is Hermitian, so the evolution operator $\exp(-i\theta_{\mathrm{evo}})$ is unitary in the algebra's own sense, and no Hilbert space is posited for it.
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
-Dividing by the central unit $i\frac{1}{2\pi}c$ gives a second writing of the same equation,
+Dividing by the central unit $i\frac{1}{2\pi}$ gives a second writing of the same equation,
 
 $$
 \frac{\partial}{\partial r'_t}\tilde\Xi=2\pi(-i\tilde H_{\Psi})\tilde\Xi,
@@ -226,7 +226,7 @@ The types are the four transport laws of the fluid. The first is the continuity 
 The current and the spin read different factors, and this is the most compact statement the algebra makes about the field.
 
 $$
-\tilde V_{\Phi}=ic\,\tilde U_{\Psi,\mathrm b}^{-2},
+\tilde V_{\Phi}=i\,\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
 \tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi},
 \qquad
@@ -266,7 +266,7 @@ The frozen-frame sector is therefore the scalar sector: freeze the frame and the
 Where the field vanishes the story changes, and the algebra states the change exactly. On the nodal set the polar word fails, and around a nodal line the circulation is quantised:
 
 $$
-\oint\vec v\cdot d\vec l=\frac{c}{\nu_m}n,
+\oint\vec v\cdot d\vec l=\frac{1}{\nu_m}n,
 $$
 
 with $n$ the degree of the phase map, independent of the loop's shape ([The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html)). The charge is an object of the algebra because it is the winding of the field into the central unit circle, and the phase is only a coordinate on that circle.
@@ -361,7 +361,7 @@ What fails there is the reading and not the equation. The pair, the current and 
 
 One contrast must be stated, because it is easy to carry across from the scalar case. For the Schrödinger equation the flow is left multiplication by an element, the norm is multiplicative, so the cone is preserved and a field is invertible at every event or at none ([The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html)). The Dirac equation is not of that kind, and the reason is the one already given: the mass couples the two chiral pieces. A field with one piece alone does not keep one piece alone, and the two pieces are rank-one elements of independent profiles whose sum is generally of rank two.
 
-A check fixes the statement. In the $2\times2$ image the modulus of the quaternionic norm is the modulus of the determinant, and with the two chiral pieces in the two columns the determinant is the product $\chi\omicron_{\mathrm{chr}}$. Take $\chi$ a Gaussian packet of width $2$ and $\omicron_{\mathrm{chr}}=0$ at $t=0$, on a periodic grid of $512$ points spanning $40$, with $2\pi\nu_m=1$ and step $5\times10^{-4}$, evolved by the $1+1$ chiral pair, $\partial_t\chi=ic\,\partial_x\chi-im\omicron_{\mathrm{chr}}$ and $\partial_t\omicron_{\mathrm{chr}}=-ic\,\partial_x\omicron_{\mathrm{chr}}-im\chi$. The modulus of the determinant is $0$ at $t=0$, $0.196$ at $t=0.2$ and $0.369$ at $t=0.4$. Halving the step moves the last two by less than $10^{-8}$, doubling the grid moves them by less than $2\times10^{-5}$, and $\nu_m=0$ leaves the value at $0$ for all time.
+A check fixes the statement. In the $2\times2$ image the modulus of the quaternionic norm is the modulus of the determinant, and with the two chiral pieces in the two columns the determinant is the product $\chi\omicron_{\mathrm{chr}}$. Take $\chi$ a Gaussian packet of width $2$ and $\omicron_{\mathrm{chr}}=0$ at $t=0$, on a periodic grid of $512$ points spanning $40$, with $2\pi\nu_m=1$ and step $5\times10^{-4}$, evolved by the $1+1$ chiral pair, $\partial_t\chi=i\,\partial_x\chi-im\omicron_{\mathrm{chr}}$ and $\partial_t\omicron_{\mathrm{chr}}=-i\,\partial_x\omicron_{\mathrm{chr}}-im\chi$. The modulus of the determinant is $0$ at $t=0$, $0.196$ at $t=0.2$ and $0.369$ at $t=0.4$. Halving the step moves the last two by less than $10^{-8}$, doubling the grid moves them by less than $2\times10^{-5}$, and $\nu_m=0$ leaves the value at $0$ for all time.
 
 The rise is the mass, and that is obstruction O22 read dynamically. A term carried on the right is what moves a field between the pieces; the derivative is carried on the left and moves the field within one piece only. So the cone is not carried by the flow.
 
@@ -433,15 +433,14 @@ The strongest objection is that this is a reformulation. It is, and the corpus a
 | $\rho_{\mathrm{num}}$ | The number density, $\rho_{\mathrm{num}}=\varrho^{2}=\lvert\langle\tilde\Xi\rangle_{\natural}\rvert$; the scale is $\varrho$, and $\langle\tilde\Xi\rangle_{\natural}=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$. Not the Hermitian density $\mathrm{Sc}(\tilde\Xi\tilde\Xi^{*})$, which stays positive on the cone |
 | $\tilde U_{\Psi,\mathrm b}$ | Boost factor, Hermitian positive |
 | $\tilde u_{\mathrm r}$ | Spatial rotor, real |
-| $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-velocity, $\tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=-c^{2}$ |
+| $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-velocity, $\tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=-1$ |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | Current |
 | $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\tilde S_{\Psi}=\rho_{\mathrm{num}}\tfrac{1}{4\pi}i\vec u_s$ | Spin element |
 | $\tilde\Upsilon_{\Phi}=\tilde\nabla_{\Phi}\theta_{\mathrm{pha}}$ | Momentum element: four-momentum divided by $\frac{1}{2\pi}$ |
-| $\tilde F=i(\vec E+ic\vec B)=i\vec E-c\vec B$ | Field strength element |
+| $\tilde F=i(\vec E+i\vec B)=i\vec E-\vec B$ | Field strength element |
 | $\tilde\varsigma_{\Psi}$ | State of the informational sector, positive and of trace one |
 | $\ast$ | Star conjugation |
-| $c$ | Speed of light in the medium |
 
 ## Further Reading
 

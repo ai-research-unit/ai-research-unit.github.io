@@ -9,17 +9,17 @@ The **KMS condition** — named after Kubo, Martin, and Schwinger — is the cor
 
 The KMS condition has imaginary time built into its structure. The analytic continuation $t' \to t' + i\beta$ is not a convenience; it is the content of the condition. This suggests that a framework in which imaginary time is **intrinsic** — not an analytic continuation, but the natural coordinate — might be a natural setting for the condition.
 
-The material sector $\mathbb{B}_{\Phi}$ of the biquaternion algebra is such a framework. Its time coordinate is $i c t'$, which is imaginary by construction. The purpose of this article is to make this structural fit explicit, to state the KMS condition in the biquaternion language, and to flag what is established and what remains to be developed.
+The material sector $\mathbb{B}_{\Phi}$ of the biquaternion algebra is such a framework. Its time coordinate is $i t'$, which is imaginary by construction. The purpose of this article is to make this structural fit explicit, to state the KMS condition in the biquaternion language, and to flag what is established and what remains to be developed.
 
 The article is organized as follows. First the KMS condition is recalled as established physics, for both bosons and fermions. Then the role of imaginary time in the condition is made explicit. Then the material sector $\mathbb{B}_{\Phi}$ is recalled, and the naturalness of imaginary time in this sector is discussed. Then the KMS condition is stated in the biquaternion language, and the structural fit is analyzed. The article closes with the status of the interpretation and with directions for future work.
 
-The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with its remarkable subspaces as in the basic algebra article; the three used here are the quaternion subspace $\mathbb{B}_{H}$, the material sector $\mathbb{B}_{\Phi}$, and the informational sector $\mathbb{B}_{\Psi}$. Throughout, $c$ denotes the speed of light in the medium, and $k_B$ is Boltzmann's constant.
+The conventions are those of the companion articles. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with its remarkable subspaces as in the basic algebra article; the three used here are the quaternion subspace $\mathbb{B}_{H}$, the material sector $\mathbb{B}_{\Phi}$, and the informational sector $\mathbb{B}_{\Psi}$. Throughout, $k_B$ is Boltzmann's constant.
 
 ## The KMS Condition
 
 ### Statement
 
-Consider a quantum system at inverse temperature $\beta =\frac{1}{2\pi k_{B}\,T}$, in the time coordinate $t'=r'_t/c$, described by a state $\omega_\beta$ and a one-parameter group of time translations $\alpha_{t'}$ (the Heisenberg evolution). For any two operators $A, B$ in the algebra of observables, define the thermal correlation function
+Consider a quantum system at inverse temperature $\beta =\frac{1}{2\pi k_{B}\,T}$, in the time coordinate $t'=r'_t$, described by a state $\omega_\beta$ and a one-parameter group of time translations $\alpha_{t'}$ (the Heisenberg evolution). For any two operators $A, B$ in the algebra of observables, define the thermal correlation function
 
 $$
 F_{AB}(t') = \omega_\beta\big(A\, \alpha_{t'}(B)\big).
@@ -91,10 +91,10 @@ So the KMS condition is intrinsically an imaginary-time statement. Without imagi
 The material sector $\mathbb{B}_{\Phi}$ is the four-dimensional real subspace of $\mathbb{B}$ of elements of the form
 
 $$
-\tilde R_\Phi = i c t'\, e_t + r_x\, \vec e_x + r_y\, \vec e_y + r_z\, \vec e_z, \qquad t', r_x, r_y, r_z \in \mathbb{R}.
+\tilde R_\Phi = i t'\, e_t + r_x\, \vec e_x + r_y\, \vec e_y + r_z\, \vec e_z, \qquad t', r_x, r_y, r_z \in \mathbb{R}.
 $$
 
-The first coefficient is **imaginary** ($i c t'$), and the three remaining coefficients are **real**. In the physical identification, $t'$ is the material time and $r'_t=ct'$ its length, so the first coefficient is $i c t'$.
+The first coefficient is **imaginary** ($i t'$), and the three remaining coefficients are **real**. In the physical identification, $t'$ is the material time and $r'_t=t'$ its length, so the first coefficient is $i t'$.
 
 The imaginary character of the time coordinate is **intrinsic** to the material sector. It is not introduced by analytic continuation, and it is not the result of a Wick rotation. It is the algebraic structure of the subspace: the time coordinate multiplies the imaginary unit $i$, which is the fundamental scalar of the biquaternion algebra.
 
@@ -139,7 +139,7 @@ This is the same condition as in the standard formulation, with the operators ta
 
 The KMS condition acquires a natural algebraic interpretation in the material sector for three reasons.
 
-**First, the imaginary time is intrinsic.** The time coordinate of $\mathbb{B}_{\Phi}$ is $i c t'$, which is imaginary by construction. The shift $t' \to t' + i\beta$ moves the real parameter $t'$ off the real axis in the complex time plane. The imaginary direction along which the shift occurs is spanned by the coefficient $i c t'$ of the material sector; the real part of the complexified time is spanned by the coefficient $h_t$ of the informational sector. So the complexified time direction in which the KMS analyticity takes place is the **sum** of the imaginary time direction of $\mathbb{B}_{\Phi}$ and the real time direction of $\mathbb{B}_{\Psi}$.
+**First, the imaginary time is intrinsic.** The time coordinate of $\mathbb{B}_{\Phi}$ is $i t'$, which is imaginary by construction. The shift $t' \to t' + i\beta$ moves the real parameter $t'$ off the real axis in the complex time plane. The imaginary direction along which the shift occurs is spanned by the coefficient $i t'$ of the material sector; the real part of the complexified time is spanned by the coefficient $h_t$ of the informational sector. So the complexified time direction in which the KMS analyticity takes place is the **sum** of the imaginary time direction of $\mathbb{B}_{\Phi}$ and the real time direction of $\mathbb{B}_{\Psi}$.
 
 **Second, the complexified time direction has a natural algebraic realization.** The complexification of $\mathbb{B}_{\Phi}$ as a real subspace of $\mathbb{B}$ is $\mathbb{B}$ itself:
 
@@ -147,7 +147,7 @@ $$
 \boxed{\;\mathbb{B}_{\Phi} \oplus i\,\mathbb{B}_{\Phi} = \mathbb{B}_{\Phi} \oplus \mathbb{B}_{\Psi} = \mathbb{B}\;}.
 $$
 
-The complexified time direction of $\mathbb{B}_{\Phi}$ — the direction in which the KMS continuation takes place — is therefore a specific 2-dimensional complex subspace of $\mathbb{B}$, spanned by the imaginary time coefficient $i c t'$ of $\mathbb{B}_{\Phi}$ and the real time coefficient $h_t$ of $\mathbb{B}_{\Psi}$. The KMS condition, which requires analyticity in this complexified direction, has a natural home in the algebra.
+The complexified time direction of $\mathbb{B}_{\Phi}$ — the direction in which the KMS continuation takes place — is therefore a specific 2-dimensional complex subspace of $\mathbb{B}$, spanned by the imaginary time coefficient $i t'$ of $\mathbb{B}_{\Phi}$ and the real time coefficient $h_t$ of $\mathbb{B}_{\Psi}$. The KMS condition, which requires analyticity in this complexified direction, has a natural home in the algebra.
 
 **Third, the modular Hamiltonian lives in $\mathbb{B}_{\Psi}$.** In the algebraic formulation of the KMS condition, the modular Hamiltonian $H_{\mathrm{modular}}=-\log\mathcal{M}_{\mathrm{mod}}$ (where $\mathcal{M}_{\mathrm{mod}}$ is the modular operator) generates the modular evolution. In a finite-dimensional setting, $\mathcal{M}_{\mathrm{mod}}$ is the density matrix $\rho$, and $H_{\mathrm{modular}}=-\log\rho$. The density matrix is a positive Hermitian element of the algebra, so $H_{\mathrm{modular}}=-\log\rho$ is a **Hermitian element** of the algebra, and therefore lies in the Hermitian subspace $\mathbb{B}_{\Psi}$. This is an algebraic fact, not an interpretation. The interpretive content is that the modular Hamiltonian, being a Hermitian element, is naturally an object of the informational sector: temperature, modular evolution, and the imaginary-time shift are all encoded in $\mathbb{B}_{\Psi}$-valued operators acting on $\mathbb{B}_{\Phi}$-valued fields.
 
@@ -155,7 +155,7 @@ The complexified time direction of $\mathbb{B}_{\Phi}$ — the direction in whic
 
 The thermal formalism downstream of the KMS condition is usually reached by a Wick rotation, and it is reached without one. This is where the condition's intrinsic imaginary time has a precise consequence.
 
-**The standard route, quoted.** The usual treatment continues the real time, $\tau = it'$ with $t' = -i\tau$: the material-time coefficient $i c t'$ becomes the real $c\tau$, the $i c t'$ metric becomes the Euclidean metric, and the wave biquaternion is read on the real scalar axis, where its biquaternion norm is definite. This is correct, and it is what the literature does (*Interpretation of the Wick Rotation in the Biquaternion Universe*).
+**The standard route, quoted.** The usual treatment continues the real time, $\tau = it'$ with $t' = -i\tau$: the material-time coefficient $i t'$ becomes the real $\tau$, the $i t'$ metric becomes the Euclidean metric, and the wave biquaternion is read on the real scalar axis, where its biquaternion norm is definite. This is correct, and it is what the literature does (*Interpretation of the Wick Rotation in the Biquaternion Universe*).
 
 **The alternative route, which needs no rotation.** The imaginary direction is already in the material sector, so the thermal construction can stay there. The wave biquaternion is kept as the material element
 $$
@@ -187,7 +187,7 @@ The fermionic KMS condition might then be readable as a statement about the spin
 
 **Established (algebra).**
 
-- The material sector $\mathbb{B}_{\Phi}$ of the biquaternion algebra and its intrinsic imaginary time coordinate $i c t'$.
+- The material sector $\mathbb{B}_{\Phi}$ of the biquaternion algebra and its intrinsic imaginary time coordinate $i t'$.
 - The complexification of $\mathbb{B}_{\Phi}$ as the full algebra $\mathbb{B}$.
 - The modular Hamiltonian $H_{\mathrm{modular}}=-\log\rho$ is a Hermitian element of the algebra, hence lies in $\mathbb{B}_{\Psi}$.
 - The identity $\langle i\omega_n e_t+\vec p,\,i\omega_n e_t+\vec p\rangle_{*} = \langle -\omega_n e_t+\vec p\rangle_{\natural}$ between the Hermitian form at a material element and the biquaternion norm at the rotated one; the material-sector thermal route and the rotated route therefore agree.
@@ -226,7 +226,7 @@ The KMS condition is the correct abstract characterization of thermal equilibriu
 
 The KMS condition has imaginary time built into it. The analytic continuation $t' \to t' + i\beta$ is not a convenience; it is the content of the condition.
 
-The material sector $\mathbb{B}_{\Phi}$ of the biquaternion algebra has imaginary time intrinsically: its time coordinate is $i c t'$, which is imaginary by construction. The KMS condition, which is stated in terms of the imaginary time, acquires a natural algebraic interpretation in this sector. The shift $t' \to t' + i\beta$ is a shift in the time coefficient $q'_t = t'$ by an imaginary amount, and the complexified time direction in which the KMS continuation takes place is the sum of the imaginary time direction of $\mathbb{B}_{\Phi}$ and the real time direction of $\mathbb{B}_{\Psi}$.
+The material sector $\mathbb{B}_{\Phi}$ of the biquaternion algebra has imaginary time intrinsically: its time coordinate is $i t'$, which is imaginary by construction. The KMS condition, which is stated in terms of the imaginary time, acquires a natural algebraic interpretation in this sector. The shift $t' \to t' + i\beta$ is a shift in the time coefficient $q'_t = t'$ by an imaginary amount, and the complexified time direction in which the KMS continuation takes place is the sum of the imaginary time direction of $\mathbb{B}_{\Phi}$ and the real time direction of $\mathbb{B}_{\Psi}$.
 
 The modular Hamiltonian $H_{\mathrm{modular}}=-\log\rho$ of the KMS condition is a Hermitian element of the algebra, and therefore lies in the informational sector $\mathbb{B}_{\Psi}$. This is an algebraic fact, not an interpretation. Its interpretive content is that the modular evolution, the temperature, and the imaginary-time shift are all encoded in $\mathbb{B}_{\Psi}$-valued operators acting on $\mathbb{B}_{\Phi}$-valued fields. This provides a natural structural interpretation of the KMS condition, in which the material and informational sectors are connected through the thermal structure.
 
@@ -242,9 +242,8 @@ The reformulation is an interpretation, not a derivation. The KMS condition is e
 | $\mathbb{B}_{\Phi}$ | Material sector: imaginary time, real space |
 | $\mathbb{B}_{\Psi}$ | Informational sector: real time, imaginary space |
 | $\mathbb{B}_{H}$ | Quaternion subspace |
-| $c$ | Speed of light in the medium |
 | $t'$ | Material time |
-| $r'_t=ct'$ | Material length coordinate |
+| $r'_t=t'$ | Material length coordinate |
 | $\beta =\frac{1}{2\pi k_{B}\,T}$ | Inverse temperature, a time |
 
 | $\omega_\beta$ | Thermal state at inverse temperature $\beta$ |

@@ -47,7 +47,7 @@ The gradient of the phase is the momentum: $\partial_\mu S=p_\mu$.
 Hamilton–Jacobi equation,
 
 $$
-g^{\mu\nu}\partial_\mu S\,\partial_\nu S=m^{2}c^{2},
+g^{\mu\nu}\partial_\mu S\,\partial_\nu S=m^{2},
 $$
 
 with $m=0$ for the photon and the gluon. The phase does not know which carrier it belongs to.
@@ -60,7 +60,7 @@ mass and the spin enter at the next order.
 family of rays, and the four carriers follow the same rays in the same background.
 
 **What "one phase" means precisely.** The phase is one scalar function of position because the leading-order
-equation is one scalar equation, $(\partial S-eA)^{2}=m^{2}c^{2}$. The phase does know the charge and the mass, through
+equation is one scalar equation, $(\partial S-eA)^{2}=m^{2}$. The phase does know the charge and the mass, through
 that equation; it does not know the spin. Universality here is universality of the *form* of the equation and of the
 rays it defines, not of the solution: a scalar and a photon in the same background obey the same equation only when
 their masses and charges are the same, and the mass term is what separates them.
@@ -223,6 +223,6 @@ controlled by $\varepsilon$. The one thing this article adds is that table and t
 ## Further Reading
 
 - [The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix](../articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html). The phase the four carriers share.
-- [The Adiabatic Action Above $m_e c$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase](../articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html). The transport equation in its original setting.
+- [The Adiabatic Action Above $m_e$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase](../articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html). The transport equation in its original setting.
 - [The Wilson Line as the Eikonal: A Phase That Is an Element of $SU(3)$](../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html). The gluon's phase and its colour label.
 - [The Coulomb Phase, Exact in $Z\alpha$: The Eikonal That Reproduces Rutherford](../articles_physics/the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford.html). The scalar-like case that is exact.

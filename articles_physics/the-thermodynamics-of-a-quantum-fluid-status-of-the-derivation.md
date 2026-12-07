@@ -37,7 +37,7 @@ The entropy inequalities are real. [The Local Entropy Current](the-local-entropy
 
 The category is ordered, and the order is a dependency chain rather than a sequence of topics. Each layer uses the layer above it and adds one object. The field's own stress and flow, which used to be the first of those layers, now sit where their objects are: the ordinary equations in *The Skeleton*'s classical layer, in *From the Element to the Fluid Equations*, the general statements about them extracted into *The Skeleton* in *Biquaternion Universe Generic Model*, and the chart of the element in *The Polar Chart*, the subsection immediately above it in the same category. The chain here begins where a state is put on the field.
 
-The three articles that no longer open it are the whole of that layer: [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), which writes $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+(i/c)\vec S_{\mathrm P}$ and shows that the quantum potential is its divergence; [The Spin-Half Fluid of the Biquaternion Dirac Field](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-of-the-biquaternion-dirac-field.html), which assembles the Dirac field's triple — density, frame element, spin direction — and shows that its flow is not a gradient; and [The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html), which proves that the flow is irrotational except on the zero-divisor cone and that the circulation there is $h n/m$.
+The three articles that no longer open it are the whole of that layer: [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), which writes $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ and shows that the quantum potential is its divergence; [The Spin-Half Fluid of the Biquaternion Dirac Field](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-of-the-biquaternion-dirac-field.html), which assembles the Dirac field's triple — density, frame element, spin direction — and shows that its flow is not a gradient; and [The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html), which proves that the flow is irrotational except on the zero-divisor cone and that the circulation there is $h n/m$.
 
 The fluid's variables are read from the field's polar word and not postulated; the density is the scale, the velocity the boost, the spin the rotor, and the quantum potential is a second-derivative functional of the density that enters the mass shell and not a pressure. A triple of functions is not a state: for that, a temperature is needed, and the temperature is this category's first object. The ledger counts them where they live, so the twenty-two rows below do not include them, and their article-by-article audit is not this ledger's.
 
@@ -49,7 +49,7 @@ Seven articles put a state on the field: a Wigner function, a partition function
 
 The thermal core of the layer is three articles. [The Partition Function in Biquaternionic Form](the-partition-function-in-biquaternionic-form.html) writes $Z$ in the rest frame; [Quantum Thermodynamics in Biquaternionic Form](quantum-thermodynamics-in-biquaternionic-form.html) writes the Gibbs state as a point of the Bloch ball and the free energy as the modular Hamiltonian's scalar part; [The Matsubara Thermal Formalism in Biquaternionic Form](the-matsubara-thermal-formalism-in-biquaternionic-form.html) gives the imaginary-time sum. The layer's fourth thermal article is the transcription: [Equilibrium Partition Function in a Moving Frame](equilibrium-partition-function-in-a-moving-frame.html) adds the boost and finds that $Z$ does not change.
 
-What the layer establishes. That the corpus's temperature is a length, $\beta=mc/(2\pi\nu_mk_BT)$, computed once at $T=7.67\times10^{-33}$, $8.45\times10^{-31}$ and $2.82\times10^{-30}$: $6.92\times10^{22}$, $6.28\times10^{20}$ and $1.89\times10^{20}$. That $Z$ is a scalar while the thermal element $\tilde\beta_\Phi$ is a vector — so a moving frame tilts the thermal circle and does not change the trace.
+What the layer establishes. That the corpus's temperature is a length, $\beta=m/(2\pi\nu_mk_BT)$, computed once at $T=7.67\times10^{-33}$, $8.45\times10^{-31}$ and $2.82\times10^{-30}$: $6.92\times10^{22}$, $6.28\times10^{20}$ and $1.89\times10^{20}$. That $Z$ is a scalar while the thermal element $\tilde\beta_\Phi$ is a vector — so a moving frame tilts the thermal circle and does not change the trace.
 
 ### The locality layer: articles 8 to 14
 
@@ -73,13 +73,13 @@ What the layer establishes. That the field's thermodynamics is a fluid thermodyn
 
 **The framework's contribution is not one theorem but a set of identifications, and the ledger can name them.** Each is the sentence that a standard treatment would have to postulate.
 
-The velocity is a boost, not an independent field. $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(ic\,e_t+\vec v)$ with $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$. The unit norm is not imposed; it is what a boost supplies. The mass shell is the statement that the factor is a boost, so the constraint and the kinematics are one display.
+The velocity is a boost, not an independent field. $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(i\,e_t+\vec v)$ with $\langle\tilde V_\Phi\rangle_{\natural}=-1$. The unit norm is not imposed; it is what a boost supplies. The mass shell is the statement that the factor is a boost, so the constraint and the kinematics are one display.
 
 The spin is a rotor, not an independent field. $\tilde S_{\Psi}=\rho\tfrac{1}{4\pi}i\vec s$ with $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$. The Frenkel condition is then automatic, because a rotation cannot produce a temporal component, and [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html) states the equivalence as $\mathrm{Sc}(\tilde S_{\Psi})=0\Leftrightarrow\mathcal{F}$.
 
 The spin's conservation is the rotor's equation. $\partial_{\imath}\tilde u_{\mathrm r}=\tfrac12\vec\Omega_{\imath}\tilde u_{\mathrm r}$ with $\vec\Omega_{\imath}$ real, and the spin current's divergence is the antisymmetric part of $\vec\Omega_{\imath}$ contracted with the spin. No separate spin equation is added to the framework.
 
-The quantum potential is the mass shell's correction and not a pressure. $Q_{\mathrm{qnt}}=-(\frac{1}{4\pi^{2}}/2m)\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$, entering as $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$. The article that writes it with the other sign is wrong, and the sign is fixed by the non-relativistic reduction.
+The quantum potential is the mass shell's correction and not a pressure. $Q_{\mathrm{qnt}}=-(\frac{1}{4\pi^{2}}/2m)\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$, entering as $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$. The article that writes it with the other sign is wrong, and the sign is fixed by the non-relativistic reduction.
 
 The entropy inequality is one divergence and one declaration. $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}})\ge0$ with $\tilde J_{\Phi,\mathrm{ent}}$ Hermitian. The inequality is a statement about a real number because the current's four coefficients are real, and the corpus declares that once.
 
@@ -87,7 +87,7 @@ The entropy inequality is one divergence and one declaration. $\mathrm{Sc}((\til
 
 The pure state has no entropy. The condensate's current vanishes, the second law is saturated, and the $T\to0$ limit of the two-fluid model is the polar-form article's single fluid. Entropy is friction between components: mutual friction in the two-fluid model, shear and bulk dissipation in the causal model, spin diffusion in the spin model. In every case the dissipative term is a square.
 
-The temperature is a length and not a frequency. $\beta=mc/(2\pi\nu_mk_BT)$ with $c\beta=mc^{2}/(2\pi\nu_mk_BT)$; the corpus never writes the inverse temperature as the reciprocal of a frequency, and the identity with that reciprocal is the special case $\nu_m=mc$ — which is the statement that the field is on its shell, not a definition of $\beta$.
+The temperature is a length and not a frequency. $\beta=m/(2\pi\nu_mk_BT)$ with $\beta=m/(2\pi\nu_mk_BT)$; the corpus never writes the inverse temperature as the reciprocal of a frequency, and the identity with that reciprocal is the special case $\nu_m=m$ — which is the statement that the field is on its shell, not a definition of $\beta$.
 
 The flow is an element with a low index. $\tilde V_\Phi=\tilde P_\Phi/m$, components $v_{\Phi,\imath}$ only where a component is unavoidable. The metric is $\delta_{\imath\jmath}$ and the index labels a direction and not a tensor slot, which is why no display in the category raises one.
 
@@ -99,7 +99,7 @@ Five identifications, one declaration, one sign, one length. That is what the fr
 
 ### Article 6: the partition function in a moving frame
 
-Transcribed: that $Z$ is a trace and that the thermal state is specified by a four-vector. The article's thermal element is $\tilde\beta_\Phi=(\beta/c)\tilde V_\Phi=\beta\gamma(ie_t+\vec\beta_{\mathrm{vel}})$ with norm $-\beta^{2}$, and the exponent is the contraction $-2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}$, which is $\beta \nu_m$ and is independent of $\gamma$ and of $\vec v$.
+Transcribed: that $Z$ is a trace and that the thermal state is specified by a four-vector. The article's thermal element is $\tilde\beta_\Phi=\beta\tilde V_\Phi=\beta\gamma(ie_t+\vec\beta_{\mathrm{vel}})$ with norm $-\beta^{2}$, and the exponent is the contraction $-2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}$, which is $\beta \nu_m$ and is independent of $\gamma$ and of $\vec v$.
 
 Added: the statement that the frame dependence is in the element and not in the trace. $Z(\beta,\vec\beta_{\mathrm{vel}})=Z(\beta,\vec 0)$, so the moving frame has no partition function of its own; the observed period is $\beta_{\mathrm{obs}}=\gamma\beta$ and the observed temperature $T_{\mathrm{obs}}=T/\gamma$, with $\beta_{\mathrm{obs}}T_{\mathrm{obs}}$ constant to twelve decimal places at three velocities. Added: the Matsubara condition tilts — periodicity along $\tilde\beta_\Phi$, with the invariant statement $2\pi\nu_{\Phi,\jmath}\beta_{\Phi,\jmath}=2\pi n$ and not the spacing.
 
@@ -107,7 +107,7 @@ The article's closing sentence says so.
 
 ### Article 13: curved-spacetime KMS and modular flow
 
-Transcribed: that the KMS condition on a Killing horizon has a flow width and an observer width, $\beta_H=2\pi c/\kappa$ and $\beta(x)=\beta_H\ell(x)$, so the observer's temperature is $T(x)=T_H/\ell(x)$. Transcribed: that the modular flow's parameter is $s=r'_t/\beta_H$, so one turn of the modular flow is one turn of the thermal circle.
+Transcribed: that the KMS condition on a Killing horizon has a flow width and an observer width, $\beta_H=2\pi/\kappa$ and $\beta(x)=\beta_H\ell(x)$, so the observer's temperature is $T(x)=T_H/\ell(x)$. Transcribed: that the modular flow's parameter is $s=r'_t/\beta_H$, so one turn of the modular flow is one turn of the thermal circle.
 
 Added: the bookkeeping. $\beta=\beta(x)$ on the horizon, with the lapse in place of the metric and the period in place of the frequency. Bisognano–Wichmann, Unruh and Hawking are cited as the flat and near-horizon cases and nothing is re-derived. A reader who wants the derivations is sent to them.
 
@@ -123,7 +123,7 @@ Not added: a framework interpretation. The article carries the sentence; this is
 
 ### Article 21: causal dissipative fluid physics
 
-Transcribed: Israel–Stewart theory. Three relaxation equations, six transport coefficients, the dispersion relation $\omega^{2}+(i/\tau_q)\omega-(D_{\mathrm{th}}/\tau_q)k^{2}=0$, the front speed $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$, the causality condition $D_{\mathrm{th}}\le\tau_qc^{2}$, and the quadratic form for stability.
+Transcribed: Israel–Stewart theory. Three relaxation equations, six transport coefficients, the dispersion relation $\omega^{2}+(i/\tau_q)\omega-(D_{\mathrm{th}}/\tau_q)k^{2}=0$, the front speed $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$, the causality condition $D_{\mathrm{th}}\le\tau_q$, and the quadratic form for stability.
 
 Added: nothing but the notation and the inheritance. The relaxation equations are written on elements with low indices; the comoving derivative is a contraction with the flow's components; and the positivity section inherits the Hermiticity declaration of [The Local Entropy Current](the-local-entropy-current.html) rather than writing a fresh $\mathrm{Re}$, which is the one respect in which the article is more than a transcription.
 
@@ -211,7 +211,7 @@ Its last substantive article is the fluid's transport, and beyond transport lies
 
 The category is twenty-two articles in three layers and a ledger: the state (1 to 7), locality (8 to 14) and the fluid (15 to 21), with this article as the ledger. Four of the twenty-two are transcriptions — 6, 13, 14 and 21 — and each carries the sentence that it is standard physics in the corpus's letters with no framework interpretation. The other eighteen add identifications the algebra makes available, several of them inherited from the fluid-physics block: the velocity is a boost, the spin a rotor, the spin's conservation the rotor's equation, the Frenkel condition automatic, the quantum potential the mass shell's correction, the second law one divergence, the temperature a length.
 
-$\beta$ is $6.92\times10^{22}$ at $7.67\times10^{-33}$, $6.28\times10^{20}$ at $8.45\times10^{-31}$ and $1.89\times10^{20}$ at $2.82\times10^{-30}$, where $c\beta=mc^{2}/(2\pi\nu_mk_BT)$ is the same circumference in the material sector's units and not an independent number: the two displays differ by the factor $c$, so agreement between them tests the constants and not the physics. Circulation is $n/m$, checked at three radii for three windings. The Josephson frequency is $1.12\times10^{-30}$ per $3.27\times10^{-32}$ of chemical-potential difference. The second variation of the energy density in a three-channel example is $0.033$, split $0.0125+0.0125+0.008$ across the bulk, shear and heat channels. The front speed is $\sqrt{D_{\mathrm{th}}/\tau_q}$, which is $0.4472\,c$ for $(0.1,0.5)$ and $1.4142\,c$ — acausal — for $(1.0,0.5)$. The Thomas factor is $0.503\,782$ at $\beta_{\mathrm{vel}}=0.1$.
+$\beta$ is $6.92\times10^{22}$ at $7.67\times10^{-33}$, $6.28\times10^{20}$ at $8.45\times10^{-31}$ and $1.89\times10^{20}$ at $2.82\times10^{-30}$, where $\beta=m/(2\pi\nu_mk_BT)$ is the same circumference in the material sector's units and not an independent number: the two displays coincide, so agreement between them tests the constants and not the physics. Circulation is $n/m$, checked at three radii for three windings. The Josephson frequency is $1.12\times10^{-30}$ per $3.27\times10^{-32}$ of chemical-potential difference. The second variation of the energy density in a three-channel example is $0.033$, split $0.0125+0.0125+0.008$ across the bulk, shear and heat channels. The front speed is $\sqrt{D_{\mathrm{th}}/\tau_q}$, which is $0.4472$ for $(0.1,0.5)$ and $1.4142$ — acausal — for $(1.0,0.5)$. The Thomas factor is $0.503\,782$ at $\beta_{\mathrm{vel}}=0.1$.
 
 One Hermiticity declaration, made in [The Local Entropy Current](the-local-entropy-current.html) and inherited by every later inequality. No inequality in the category writes $\mathrm{Re}$ after it, and a reader who checks that single fact has checked the category's thermodynamic consistency.
 
@@ -230,9 +230,9 @@ Ten questions are open, and the ledger names them so that the next article need 
 | $\lVert\tilde\Xi\rVert^{2}=\rho_{\mathrm{num}}$ | Proper density |
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | Polar word |
 | $\tilde U_{\Psi,\mathrm b}$, $\tilde u_{\mathrm r}$ | Boost, rotor |
-| $\tilde V_\Phi=\tilde P_\Phi/m$ | Flow element, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
+| $\tilde V_\Phi=\tilde P_\Phi/m$ | Flow element, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
 | $\tilde V_{\Phi,\mathrm{sup}}$, $\tilde V_{\Phi,\mathrm{nrm}}$ | Condensate and normal flows |
-| $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+(i/c)\vec S_{\mathrm P}$ | Energy–momentum element |
+| $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ | Energy–momentum element |
 | $w_{\mathrm{fl}}$, $p_{\mathrm{th}}$, $p_{\mathrm{qnt}}$, $p_{\mathrm{eff}}$ | Energy density, thermal and quantum pressures, their sum |
 | $Q_{\mathrm{qnt}}$ | Quantum potential, minus sign, always with the mass shell |
 | $\tilde S_{\Psi}=\rho\tfrac{1}{4\pi}i\vec s$ | Spin element |
@@ -240,8 +240,8 @@ Ten questions are open, and the ledger names them so that the next article need 
 | $\mu_{\mathrm{spn}}$ | Spin potential |
 | $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$ | Entropy current, Hermitian |
 | $s_{\mathrm{ent}}$ | Entropy density |
-| $\beta=mc/(2\pi\nu_mk_BT)$ | Inverse temperature as a length |
-| $\nu_m=mc$ | The field's wave number |
+| $\beta=m/(2\pi\nu_mk_BT)$ | Inverse temperature as a length |
+| $\nu_m=m$ | The field's wave number |
 | $T$ | Temperature |
 | $\tilde W_\Xi$ | Wigner element |
 | $Z$ | Partition function |

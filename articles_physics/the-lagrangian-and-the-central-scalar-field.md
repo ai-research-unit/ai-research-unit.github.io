@@ -147,10 +147,10 @@ What there is not. **No second current, no central phase, no spin current.** The
 
 The count does not move. One function, one second-order equation, an invertible momentum: adding $-\frac{\varpi_{\mathrm{cpl}}}{4}N^{2}$ with $N=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ changes none of the three. The term carries no derivative, so it enters the equation as a coefficient multiplying the field, and **a coefficient that depends on the field is not a condition on the field** — it changes the equation and leaves the data free. That is the whole difference between a nonlinearity and a restriction, and it is the same distinction the Pauli limit's article draws when it says that what the action fixes there is a coefficient and not a restriction. A self-interaction therefore raises no Gauss law, and a reader who expects one should be told here that it raises none.
 
-What it does instead is visible in the dispersion relation. Take a constant-amplitude wave $\tilde\Xi=\tilde\Xi_{0}\exp\bigl(-i(\omega r'_{t}/c-2\pi\vec\nu_{\Phi}\cdot\vec r)\bigr)$ and put $N=\mathrm{Sc}(\tilde\Xi_{0}^{*}\tilde\Xi_{0})$, a number. Then $\Box_{\Phi}\tilde\Xi=-(\omega^{2}/c^{2}-4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi$, and the equation reads
+What it does instead is visible in the dispersion relation. Take a constant-amplitude wave $\tilde\Xi=\tilde\Xi_{0}\exp\bigl(-i(\omega r'_{t}-2\pi\vec\nu_{\Phi}\cdot\vec r)\bigr)$ and put $N=\mathrm{Sc}(\tilde\Xi_{0}^{*}\tilde\Xi_{0})$, a number. Then $\Box_{\Phi}\tilde\Xi=-(\omega^{2}-4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi$, and the equation reads
 
 $$
-\Bigl(\frac{\omega^{2}}{c^{2}}-4\pi^{2}\nu_{\Phi}^{2}\Bigr)\tilde\Xi_{0}
+\Bigl(\omega^{2}-4\pi^{2}\nu_{\Phi}^{2}\Bigr)\tilde\Xi_{0}
 =\bigl(4\pi^{2}\nu_m^{2}+\varpi_{\mathrm{cpl}}N\bigr)\tilde\Xi_{0},
 $$
 
