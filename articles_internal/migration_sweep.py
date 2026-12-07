@@ -124,6 +124,11 @@ ACTION = re.compile(
     # three field names in a row, and is not.
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*\\nu(?!\s*\\nu)"
     r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*(?:\\,)?\s*f(?![A-Za-z])"
+    # h times any other symbol over a multiple of pi: \frac{h\,N}{4\pi},
+    # \frac{h^{2}\,J}{16\pi^{2}}, \frac{h\,\kappa}{4\pi}.  The structure is
+    # what makes this safe -- neither the quaternion component h nor the Higgs
+    # field is ever divided by pi -- so the partner letter need not be listed.
+    r"|\\frac\{\s*(?<![A-Za-z\\])h(?:\s*\^\s*\{?\s*\d\s*\}?)?\s*(?:\\,\s*)?[A-Za-z\\][^{}]*\}\{\s*(?:[\d.]+\s*\\?,?\s*)?\\pi"
     r"|2\s*\\pi\s*\\?,?\s*h(?![A-Za-z_])")
 # A single letter in parentheses is a function argument or an enumeration label
 # -- \beta(g), "kind (c)" -- so a parenthesised unit must be two characters or more.
