@@ -17,7 +17,7 @@ the carrier, and the free layer is the only place this can be said without a bin
 **The answer.**
 
 $$
-\boxed{\;v=\sqrt{\frac{2T}{mc^{2}}}\ \text{at fixed}\ T
+\boxed{\;v=\sqrt{\frac{2T}{m}}\ \text{at fixed}\ T
 \quad\Longrightarrow\quad
 \frac{(v)_e}{(v)_t}=\sqrt{\frac{m_t}{m_e}}=582
 \quad\text{at}\ T=3.27\times10^{-29}.\;}
@@ -36,15 +36,15 @@ and its square is $3.38\times10^{5}$.
 
 The applications are the table, and the table is the article.
 
-**At fixed kinetic energy.** For $T\ll mc^{2}$,
+**At fixed kinetic energy.** For $T\ll m$,
 
 $$
-v=\sqrt{\frac{2T}{mc^{2}}},
+v=\sqrt{\frac{2T}{m}},
 $$
 
 so the speed falls as the inverse square root of the mass. At $T=3.27\times10^{-29}$:
 
-| carrier | $mc^{2}$ | $v$ | $v^{2}/4$ |
+| carrier | $m$ | $v$ | $v^{2}/4$ |
 |---|---|---|---|
 | $u$ | $7.06\times10^{-23}$ | $9.62\times10^{-4}$ | $2.3\times10^{-7}$ |
 | $d$ | $1.53\times10^{-22}$ | $6.54\times10^{-4}$ | $1.1\times10^{-7}$ |
@@ -83,16 +83,16 @@ process's.
 
 **At fixed energy.** The formula above. The speed falls with mass, and the corner is easier for the heavy carriers.
 
-**At fixed momentum.** For $p\ll mc$,
+**At fixed momentum.** For $p\ll m$,
 
 $$
-v=\frac{p}{mc},
+v=\frac{p}{m},
 $$
 
 so the speed falls with the first power of the mass, and the electron-to-top ratio becomes $m_t/m_e=3.38\times10^{5}$
 instead of $582$. The same pair of carriers, a different process, a different ratio.
 
-**At fixed temperature.** A thermal carrier has $v\sim\sqrt{3k_BT/(mc^{2})}$, the same square-root law as fixed
+**At fixed temperature.** A thermal carrier has $v\sim\sqrt{3k_BT/m}$, the same square-root law as fixed
 energy with $T$ replaced by $\tfrac32k_BT$. The bath is the process.
 
 **Why the choice matters.** The corner's coordinate is the solution's, and a solution is specified by the process:
@@ -140,7 +140,7 @@ whose lifetime is shortest — a fact the free layer cannot see, because there i
 $3.38\times10^{5}$. The case is a different process, not a different carrier.
 
 **The comparison with the display.** In the display the same nine masses exist, but a binding energy usually fixes
-$v$: the hydrogen electron's speed is $\alpha c$, not $\sqrt{2T/m}$. The free layer has no binding, so the process is
+$v$: the hydrogen electron's speed is $\alpha$, not $\sqrt{2T/m}$. The free layer has no binding, so the process is
 the only thing that can set $v$. That is the sense in which the free layer is the only place this can be said
 cleanly: there is nothing else to set it.
 
@@ -153,7 +153,7 @@ statement about trajectories and not about fields.
 $T$,
 
 $$
-v=\sqrt{\frac{2T}{mc^{2}}}\ \propto\ m^{-1/2},
+v=\sqrt{\frac{2T}{m}}\ \propto\ m^{-1/2},
 $$
 
 and the inverse square root is the whole of the ratio's origin. Two carriers at the same $T$ differ in $v$ by the
@@ -163,20 +163,20 @@ $m_t/m_e=3.4\times10^{5}$.
 **The trajectory's own relativistic excess.** The same velocity fixes the Lorentz factor, and at small $v$,
 
 $$
-\gamma-1\approx\frac{v^{2}}{2c^{2}} .
+\gamma-1\approx\frac{v^{2}}{2} .
 $$
 
-The corner's discarded term, whose relative size is $v^{2}/4c^{2}$, is therefore *half* the trajectory's own time
+The corner's discarded term, whose relative size is $v^{2}/4$, is therefore *half* the trajectory's own time
 dilation. A clock carried along the trajectory runs slow by exactly twice the amount the corner throws away. That is
 the cleanest statement of the corner's size that the layer admits: it is a fraction of an effect the trajectory
 already has.
 
-**The fixed-momentum case.** At fixed momentum the relation is $v=p/(mc)$, linear in $1/m$, and the ratio between
+**The fixed-momentum case.** At fixed momentum the relation is $v=p/m$, linear in $1/m$, and the ratio between
 the electron and the top becomes the mass ratio itself. So the same pair of carriers gives $582$ or
 $3.4\times10^{5}$ depending on which quantity is held fixed. The corner's availability is a property of the
 *process*: "at $3.27\times10^{-29}$ as an energy" and "at $3.27\times10^{-29}$ as a momentum" are different preparations, and they give different answers.
 
-**The massless case.** For a neutrino $m=0$ and $v=c$ for every $T$, so $\gamma-1$ diverges and the corner is not
+**The massless case.** For a neutrino $m=0$ and $v=1$ for every $T$, so $\gamma-1$ diverges and the corner is not
 merely inaccurate but unavailable. The trajectory has no rest frame to expand about, which is the trajectory-level
 statement of the absence the article's fourth check records.
 
@@ -186,12 +186,12 @@ roster is only the menu from which a preparation is chosen.
 
 ## Checks
 
-1. The formula. $v=\sqrt{2T/(mc^{2})}$ at fixed $T$, so $v\propto m^{-1/2}$.
+1. The formula. $v=\sqrt{2T/m}$ at fixed $T$, so $v\propto m^{-1/2}$.
 2. The electron. $\sqrt{2(3.27\times10^{-29})/(1.67\times10^{-23})}=1.98\times10^{-3}$.
 3. The top. $\sqrt{2(3.27\times10^{-29})/(5.65\times10^{-18})}=3.40\times10^{-6}$.
 4. The ratio. $1.98\times10^{-3}/3.40\times10^{-6}=582$, and $582^{2}=3.39\times10^{5}\approx m_t/m_e$.
 5. The neutrino. $m=0$ gives $v=1$ for every $T$; the corner is unavailable, not merely inaccurate.
-6. The fixed-momentum case. $v=pc/(mc^{2})$ at $pc=3.27\times10^{-29}$ gives $1.96\times10^{-6}$ for the electron and
+6. The fixed-momentum case. $v=p/m$ at $p=3.27\times10^{-29}$ gives $1.96\times10^{-6}$ for the electron and
    $5.8\times10^{-12}$ for the top, a ratio $3.38\times10^{5}$ — the mass ratio, as it must be.
 
 ## Summary

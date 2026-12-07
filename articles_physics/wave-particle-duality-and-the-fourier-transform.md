@@ -76,16 +76,16 @@ $$
 and the current is the antisymmetric bilinear carrying one gradient,
 
 $$
-\vec J=\frac{c}{4\pi i\nu_m}\,2\,\mathrm{Sc}\!\left(\tilde\Xi^{\dagger}\vec\nabla_\Phi\tilde\Xi-\left(\vec\nabla_\Phi\tilde\Xi\right)^{\dagger}\tilde\Xi\right).
+\vec J=\frac{1}{4\pi i\nu_m}\,2\,\mathrm{Sc}\!\left(\tilde\Xi^{\dagger}\vec\nabla_\Phi\tilde\Xi-\left(\vec\nabla_\Phi\tilde\Xi\right)^{\dagger}\tilde\Xi\right).
 $$
 
 The pair satisfies
 
 $$
-c\,\partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec J=0 ,
+\partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec J=0 ,
 $$
 
-with $r'_t=c\,t$ a length, as the corpus's phase $\exp\!\bigl(i(2\pi\vec\nu_{\Phi}\cdot\vec r-\omega r'_t/c)\bigr)$ requires. The factor $c$ in front of the time derivative is not decoration: $r'_t$ is a length, so $c\,\partial_{r'_t}$ is a time derivative, and with $\vec J$ carrying a velocity beside $\rho$ both terms come out as $\lvert\tilde\Xi\rvert^{2}$ per unit time. Articles that absorb the $c$ into $\vec J$ write the law without it in front of the derivative; the identity in the next section is the same either way, because it is the statement that the current is orthogonal to the four-wave-number and does not depend on how the current is normalised.
+with $r'_t=t$ a length, as the corpus's phase $\exp\!\bigl(i(2\pi\vec\nu_{\Phi}\cdot\vec r-\omega r'_t)\bigr)$ requires. With $\vec J$ carrying a velocity beside $\rho$, both terms come out as $\lvert\tilde\Xi\rvert^{2}$ per unit time. Articles that normalise $\vec J$ differently write the law without the factor in front of the derivative; the identity in the next section is the same either way, because it is the statement that the current is orthogonal to the four-wave-number and does not depend on how the current is normalised.
 
 It cannot be the quaternion norm, because the quaternion norm vanishes on the state module. The state module lies on the zero-divisor cone, so $\langle\tilde\Xi\rangle_{\natural}=0$ for every state while $2\,\mathrm{Sc}(\tilde\Xi^{\dagger}\tilde\Xi)>0$. Checked on the idempotent $\tilde\Pi_{\mathrm{id},1}$ and on $\tilde\Pi_{\mathrm{id},1}(1+a\tilde e_x)$: the determinant, which is the quaternion norm, is $0$ in both cases, while the doubled scalar part is $1.000000$, $1.090000$ and $3.890000$ at $a=0,\ 0.3,\ 1.7$. **A count built on the quaternion norm would count nothing**, and that is the precise sense in which the two arms of the duality rest on two different forms.
 
@@ -95,7 +95,7 @@ $$
 \rho=\frac{i}{4\pi\nu_m}\left(\tilde\Xi^{*}\partial_{r'_t}\tilde\Xi-\tilde\Xi\,\partial_{r'_t}\tilde\Xi^{*}\right),
 $$
 
-and it is not positive definite: the positive- and negative-frequency branches carry $\pm\frac{f_{\mathrm{frq}}}{m\,c^{2}}\lvert N\rvert^{2}$.
+and it is not positive definite: the positive- and negative-frequency branches carry $\pm\frac{f_{\mathrm{frq}}}{m}\lvert N\rvert^{2}$.
 
 
 That equation is the particle statement. It says that a number is conserved: whatever leaves one region enters the next, and none is created. The number is the count of the thing the field describes, and the count is what a detector registers. Nothing in the equation refers to a wavelength, a phase or an interference pattern. The density is Hermitian and lies in $\mathbb{B}_{\Psi}$; the current is a real spatial vector and lies in $\mathbb{B}_{\Phi}$.
@@ -131,7 +131,7 @@ The level set is a norm's level set only where the symbol is homogeneous of degr
 | object | $ \tilde\Xi^{\dagger}\tilde\Xi $ | $ \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural} $ |
 | what it is | the Hermitian form | the quaternion norm |
 | on the state module | positive definite | identically zero |
-| differential statement | $ c\,\partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec J=0 $ | $ \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde F=0 $ |
+| differential statement | $ \partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec J=0 $ | $ \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde F=0 $ |
 | transformed statement | $ \omega\,\tilde\rho-2\pi\vec\nu_{\Phi}\cdot\tilde{\vec J}=0 $ | $ \tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2} $ |
 | what it names | a conserved count | a fixed surface |
 | what it counts | particles | wave crests |
@@ -146,18 +146,18 @@ Read together, the table is the duality. One form gives a number that is conserv
 The transform carries one row of the table to the other in one step. Take the continuity equation and transform in space and time together. In the kernel of *Derivatives, Fields and Transforms*, the derivatives become $-i\omega$ and $+2\pi i\vec\nu_{\Phi}$, so
 
 $$
-c\,\partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec J=0
+\partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec J=0
 \quad\longmapsto\quad
 -i\omega\,\tilde\rho+2\pi i\vec\nu_{\Phi}\cdot\tilde{\vec J}=0
 \quad\Longleftrightarrow\quad
 \omega\,\tilde\rho-2\pi\vec\nu_{\Phi}\cdot\tilde{\vec J}=0 .
 $$
 
-The sign is the corpus's phase, and it is worth naming because the other choice is common. A plane wave is written $\exp\!\bigl(i(2\pi\vec\nu_{\Phi}\cdot\vec r-\omega r'_t/c)\bigr)$ throughout the corpus, so the time derivative brings $-i\omega$ and each spatial derivative $+2\pi i\nu_{\Phi}$. A reader who uses $\exp(i\theta_{\mathrm{pwt}})$ time dependence gets $+i\omega$ and the opposite sign in every display below, with no change in content; *Derivatives, Fields and Transforms* states the same thing of the symbol, that its constant and its sign are fixed by the convention and that neither is claimed.
+The sign is the corpus's phase, and it is worth naming because the other choice is common. A plane wave is written $\exp\!\bigl(i(2\pi\vec\nu_{\Phi}\cdot\vec r-\omega r'_t)\bigr)$ throughout the corpus, so the time derivative brings $-i\omega$ and each spatial derivative $+2\pi i\nu_{\Phi}$. A reader who uses $\exp(i\theta_{\mathrm{pwt}})$ time dependence gets $+i\omega$ and the opposite sign in every display below, with no change in content; *Derivatives, Fields and Transforms* states the same thing of the symbol, that its constant and its sign are fixed by the convention and that neither is claimed.
 
-The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t/c$ for a length and $\omega r'_t$ for a time, so the angle is real.
+The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t$, so the angle is real.
 
-The image carries the frequency $\omega$, not $\nu_t^{\prime}$. The conjugate of $r'_t$ is $\nu_t^{\prime}=\omega/(2\pi c)$, and the $c$ in front of the derivative is what turns it into $\omega$; the intermediate display above keeps both factors so that the bookkeeping is visible. In four-vector form the statement is that the current is orthogonal to $(\omega,2\pi\vec\nu_{\Phi})$, the four-wave-number written with each component in its own units.
+The image carries the frequency $\omega$, not $\nu_t^{\prime}$. The conjugate of $r'_t$ is $\nu_t^{\prime}=\omega/(2\pi)$, and the derivative with respect to $r'_t$ is what brings $\omega$; the intermediate display above keeps the factor of $2\pi$ visible. In four-vector form the statement is that the current is orthogonal to $(\omega,2\pi\vec\nu_{\Phi})$, the four-wave-number written with each component in its own units.
 
 The derivative has become a dot product. The transformed continuity equation says that the four-current $(\tilde\rho,\tilde{\vec J})$ is orthogonal to the four-wave-number $(\omega,2\pi\vec\nu_{\Phi})$ in the metric of inertia $(+1,-1,-1,-1)$, at each point of the wave-number plane separately. Written as a ratio it is $\omega\tilde\rho=2\pi\vec\nu_{\Phi}\cdot\tilde{\vec J}$, or $\tilde{\vec J}=\tilde\rho\,(\omega/(2\pi\lvert\vec\nu_{\Phi}\rvert^{2}))\vec\nu_{\Phi}$ on a single mode, which is the statement that the current follows the wave at the phase velocity. There is no derivative left and no integral left. Take the wave equation and transform it, and
 
@@ -171,7 +171,7 @@ The operator has become a number. The bracket multiplies; it does not differenti
 
 Neither image is an equation for the state on its own. This is the objection to name, because a reader who knows that a density is bilinear will raise it. The transform of $\rho$ is not the product of the transforms of $\tilde\Xi$ and $\tilde\Xi^{\dagger}$; it is their convolution. So the algebraic continuity equation is linear in $\tilde\rho$ and $\tilde{\vec J}$ as fields in their own right, and quadratic in the modes of $\tilde\Xi$. The two statements are consistent and they are not the same statement. The algebra is exact where it is claimed, and the claim is narrow: it is an algebra for the current, not for the state.
 
-Numerical check, on periodic data so that the spectral derivatives are exact. On a torus of side $2\pi$ with $N=64$ samples, lengths in units of $1/(2\pi\nu_m)$ and times in units of $1/(2\pi\nu_mc)$, take the superposition of two modes of the free Schrödinger equation with $\nu_{\Phi}=1/\pi$ and $\nu_{\Phi}=3/\pi$, the modes of two and of six waves across the torus, and form $\rho$ and $\vec J$ from it. The continuity equation holds pointwise to $1.7\times10^{-13}$ relative, and its two-dimensional transform satisfies $|\omega\tilde\rho-2\pi\vec\nu_{\Phi}\cdot\tilde{\vec J}|=0$ to $4.4\times10^{-17}$ of $|\omega\tilde\rho|$ on every mode that carries weight, and on the two modes that carry it the ratio $\omega\tilde\rho/(2\pi\vec\nu_{\Phi}\cdot\tilde{\vec J})$ is $1.000000$. The transform variable is the frequency, and with the constants carried $\nu_t^{\prime}=\omega/(2\pi c)$, so the comparison is the identification $\omega\leftrightarrow c\,\nu_t^{\prime}$. The derivative and the dot product agree to machine precision, which is what the switch claims.
+Numerical check, on periodic data so that the spectral derivatives are exact. On a torus of side $2\pi$ with $N=64$ samples, lengths in units of $1/(2\pi\nu_m)$ and times in units of $1/(2\pi\nu_m)$, take the superposition of two modes of the free Schrödinger equation with $\nu_{\Phi}=1/\pi$ and $\nu_{\Phi}=3/\pi$, the modes of two and of six waves across the torus, and form $\rho$ and $\vec J$ from it. The continuity equation holds pointwise to $1.7\times10^{-13}$ relative, and its two-dimensional transform satisfies $|\omega\tilde\rho-2\pi\vec\nu_{\Phi}\cdot\tilde{\vec J}|=0$ to $4.4\times10^{-17}$ of $|\omega\tilde\rho|$ on every mode that carries weight, and on the two modes that carry it the ratio $\omega\tilde\rho/(2\pi\vec\nu_{\Phi}\cdot\tilde{\vec J})$ is $1.000000$. The transform variable is the frequency, and with the constants carried $\nu_t^{\prime}=\omega/(2\pi)$, so the comparison is the identification $\omega\leftrightarrow \nu_t^{\prime}$. The derivative and the dot product agree to machine precision, which is what the switch claims.
 
 **The switch is not a physical process.** No measurement performs it, and no time evolution is involved. It is the statement that two descriptions of one state are related by a unitary map, and the physical content of the map is that neither description is privileged. That is the content of the word duality here, and it is why the word is defensible.
 
@@ -180,13 +180,13 @@ Numerical check, on periodic data so that the spectral derivatives are exact. On
 One substitution turns the quantum equation into the classical relation. In the corpus's form the equation is
 
 $$
-\frac{i}{2\pi}\,c\partial_{r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi ,
+\frac{i}{2\pi}\,\partial_{r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi ,
 $$
 
-which with $r'_t=c\,t$ and $\frac{1}{2\pi}=m\,c/(2\pi\nu_m)$ reads $\frac{i}{2\pi}\,\partial_{t}Ξ_{\mathrm{wfn}}=HΞ_{\mathrm{wfn}}$. For the scalar case with a constant potential,
+which with $r'_t=t$ and $\frac{1}{2\pi}=m/(2\pi\nu_m)$ reads $\frac{i}{2\pi}\,\partial_{t}Ξ_{\mathrm{wfn}}=HΞ_{\mathrm{wfn}}$. For the scalar case with a constant potential,
 
 $$
-\frac{i}{2\pi}\,\partial_{t}Ξ_{\mathrm{wfn}}=-\frac{c}{8\pi^{2}\nu_m}\vec\nabla_\Phi^{2}Ξ_{\mathrm{wfn}}+VΞ_{\mathrm{wfn}}
+\frac{i}{2\pi}\,\partial_{t}Ξ_{\mathrm{wfn}}=-\frac{1}{8\pi^{2}\nu_m}\vec\nabla_\Phi^{2}Ξ_{\mathrm{wfn}}+VΞ_{\mathrm{wfn}}
 \quad\longmapsto\quad
  f_{\mathrm{frq}}=\frac{\nu_{\Phi}^{2}}{2m}+V .
 $$
@@ -197,12 +197,12 @@ $$
 E=\frac{p^{2}}{2m}+V ,
 $$
 
-the classical energy–momentum relation, with $E=f_{\mathrm{frq}}$ and $p=\nu_{\Phi}$. One point of bookkeeping, because the corpus counts energy from a different zero: $\omega$ here is the non-relativistic frequency, measured from the rest energy. Written against $\nu_t^{\prime}=\frac{E}{c}$, which includes the rest energy, the same symbol reads
+the classical energy–momentum relation, with $E=f_{\mathrm{frq}}$ and $p=\nu_{\Phi}$. One point of bookkeeping, because the corpus counts energy from a different zero: $\omega$ here is the non-relativistic frequency, measured from the rest energy. Written against $\nu_t^{\prime}=E$, which includes the rest energy, the same symbol reads
 
 $$
 \nu_t^{\prime}-\nu_m-\frac{\nu_{\Phi}^{2}}{2\nu_m}=0
 \quad\longleftrightarrow\quad
-E-m\,c^{2}=\frac{p^{2}}{2m}+V ,
+E-m=\frac{p^{2}}{2m}+V ,
 $$
 
 the corpus's ladder obtaining it by dividing the rest clock out, $e^{i\theta_{\mathrm{pha}}}=e^{-i\theta_{\mathrm{rst}}}\chi$, with $\theta_{\mathrm{pha}}=\xi_{\mathrm{pot}}$ the phase of the polar form, real because it is an argument. The two displays say the same thing, and a reader who drops $\nu_m$ is off by the rest energy.
@@ -229,17 +229,15 @@ $$
 
 and that is the whole of the dispersion theory of the free field. Nothing is expanded, nothing is truncated, and no limit is taken: the hyperbola is the level set, exactly, at every value of the wave number.
 
-Putting $E$, $\vec p$ and $m$ back gives the mass shell, and the only work is clearing $\frac{1}{4\pi^{2}}$ and $c^{2}$. With $\nu_t^{\prime}=\frac{E}{c}$ and $\vec\nu_{\Phi}=\vec p$ the display becomes
+Putting $E$, $\vec p$ and $m$ back gives the mass shell, and the only work is clearing $\frac{1}{4\pi^{2}}$. With $\nu_t^{\prime}=E$ and $\vec\nu_{\Phi}=\vec p$ the display becomes
 
 $$
-\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}
-\quad\Longleftrightarrow\quad
-E^{2}-\lvert\vec p\rvert^{2}c^{2}=m^{2}c^{4}.
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}.
 $$
 
-The same triangle is obtained from the other side, and the two derivations share no step. *The Three Wavenumbers of a Particle* divides the four-momentum by $h$, $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$, and reads the three numbers off the quotient: the coordinates are $\frac{E}{c}$ and $\vec p$, and the third is the value the element's norm must take, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$. That is the particle arm computing the norm, and it lands on the same hyperbola the wave arm fixes. The two derivations meet because they are the two arms of one identity, and the meeting is what this article is about.
+The same triangle is obtained from the other side, and the two derivations share no step. *The Three Wavenumbers of a Particle* divides the four-momentum by $h$, $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$, and reads the three numbers off the quotient: the coordinates are $E$ and $\vec p$, and the third is the value the element's norm must take, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$. That is the particle arm computing the norm, and it lands on the same hyperbola the wave arm fixes. The two derivations meet because they are the two arms of one identity, and the meeting is what this article is about.
 
-The three numbers are the same kind of number, which is the point of writing them as one element. $\nu_t^{\prime}$, $\lvert\vec\nu_{\Phi}\rvert$ and $\nu_m$ are all inverse lengths, all coordinates or coefficients of one element of $\mathbb{B}$, and the mass shell is the statement that the first two form a right triangle with the third. Putting $c$ back rescales the time coordinate — $\nu_t^{\prime}$ becomes $\frac{E}{c}$ and $\lvert\vec\nu_{\Phi}\rvert$ is $\lvert\vec p\rvert$ — and leaves the form $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_t^{\prime\,2}+\nu_{\Phi}^{2}$ exactly as it was. A reader who expects the structure to change with the units will look for it in the wrong place.
+The three numbers are the same kind of number, which is the point of writing them as one element. $\nu_t^{\prime}$, $\lvert\vec\nu_{\Phi}\rvert$ and $\nu_m$ are all inverse lengths, all coordinates or coefficients of one element of $\mathbb{B}$, and the mass shell is the statement that the first two form a right triangle with the third. Restoring the energy and momentum rescales the time coordinate — $\nu_t^{\prime}$ is $E$ and $\lvert\vec\nu_{\Phi}\rvert$ is $\lvert\vec p\rvert$ — and leaves the form $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_t^{\prime\,2}+\nu_{\Phi}^{2}$ exactly as it was. A reader who expects the structure to change with the units will look for it in the wrong place.
 
 ## Where the Transcription Stops
 
@@ -269,7 +267,7 @@ The fifth row is the useful one. A coefficient periodic with period $q$ cells do
 
 ## When the Wave Dies
 
-If the gradient description is switched off, the element description is left intact, and that is a derivation of particle conservation from the other side. *The Non-Quantum Limit of the Biquaternion Model* writes the state as an amplitude and a phase, $\tilde\Xi=A\exp\left(2\pi\nu_miS/(m\,c)\right)\xi$, and substitutes. Two real equations follow and the article states their status plainly: neither is an approximation. The first is the Hamilton–Jacobi equation once its quantum term is dropped. The second is the continuity equation, and the article says of it that it was never approximated.
+If the gradient description is switched off, the element description is left intact, and that is a derivation of particle conservation from the other side. *The Non-Quantum Limit of the Biquaternion Model* writes the state as an amplitude and a phase, $\tilde\Xi=A\exp\left(2\pi\nu_miS/m\right)\xi$, and substitutes. Two real equations follow and the article states their status plainly: neither is an approximation. The first is the Hamilton–Jacobi equation once its quantum term is dropped. The second is the continuity equation, and the article says of it that it was never approximated.
 
 That asymmetry is the point of this article. The wave equation degrades: dropping the quantum potential $Q$ turns a second-order equation into a first-order one, and the parameter that measures the degradation is $\epsilon=1/(2\pi\nu_{\Phi}L)$. The conservation law does not degrade at all. It was not an approximation of the wave description; it was the element description, and the element description does not depend on the phase.
 
@@ -299,7 +297,7 @@ Each article of the corpus occupies one side of the table, or the switch between
 
 The Maxwell row deserves the extra clause, because "a determinant rather than a level" is compressed. Transforming $\tilde\nabla_\Phi\tilde F=-Z\,\tilde J_{\Phi}$ gives $i\tilde\Upsilon_{\Phi}\,\mathcal{F}[\tilde F]=-Z\,\mathcal{F}[\tilde J_{\Phi}]$, an equation in the algebra with the symbol as the coefficient. The transform of a field is written $\mathcal{F}[\tilde F]$, as *Biquaternion Continuous Harmonic Analysis* writes it, and never as a mark on the field: a caret carries a power, a conjugation, a transposition and a construction. There is no number to set a level on: the symbol is an element, and the equation is solved by inverting it, $\mathcal{F}[\tilde F]=-Z\,(i\tilde\Upsilon_{\Phi})^{-1}\mathcal{F}[\tilde J_{\Phi}]$. Whether that inverse exists is a determinant question. Off the cone $\tilde\Upsilon_{\Phi}$ is invertible and the solution is unique. On the cone it is a zero divisor and the map loses rank, from three complex dimensions to two, checked on the $3/3$ and $4/4$ pairs.
 
-The constraint the corpus prints is the cokernel of that map, and it is also the transformed continuity equation. Because the field is a pure vector, the symbol carries three complex dimensions into four, so off the cone it has a cokernel of exactly one complex dimension. The functional that spans it is $\mathcal{F}[\tilde J_{\Phi}]\mapsto i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}^{\natural}\mathcal{F}[\tilde J_{\Phi}])$, which is the symbol of $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi})$ — the corpus's integrability condition, term for term, and it annihilates the image to $10^{-15}$ while the unconjugated functional does not. Evaluated on $\tilde J_{\Phi}=ic\rho\,e_{t}+\vec J$ it reads $\vec\nu_{\Phi}\cdot\mathcal{F}[\vec J]=\nu_t^{\prime}\,\mathcal{F}[c\rho]$, which with $\nu_t^{\prime}=\omega/(2\pi c)$ is $\omega\,\mathcal{F}[\rho]=2\pi\vec\nu_{\Phi}\cdot\mathcal{F}[\vec J]$: the transformed continuity equation of this article, to the identity. Charge conservation is not a second law standing beside the field equation. It is the compatibility of the field equation, and the transform shows the two statements are the same one. On the cone the rank drops and the cokernel becomes two-dimensional; that is the wave-number form of the statement that a front carries an extra condition. This is the precise sense in which a first-order equation constrains its source where a second-order one fixes a level set.
+The constraint the corpus prints is the cokernel of that map, and it is also the transformed continuity equation. Because the field is a pure vector, the symbol carries three complex dimensions into four, so off the cone it has a cokernel of exactly one complex dimension. The functional that spans it is $\mathcal{F}[\tilde J_{\Phi}]\mapsto i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}^{\natural}\mathcal{F}[\tilde J_{\Phi}])$, which is the symbol of $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi})$ — the corpus's integrability condition, term for term, and it annihilates the image to $10^{-15}$ while the unconjugated functional does not. Evaluated on $\tilde J_{\Phi}=i\rho\,e_{t}+\vec J$ it reads $\vec\nu_{\Phi}\cdot\mathcal{F}[\vec J]=\nu_t^{\prime}\,\mathcal{F}[\rho]$, which with $\nu_t^{\prime}=\omega/(2\pi)$ is $\omega\,\mathcal{F}[\rho]=2\pi\vec\nu_{\Phi}\cdot\mathcal{F}[\vec J]$: the transformed continuity equation of this article, to the identity. Charge conservation is not a second law standing beside the field equation. It is the compatibility of the field equation, and the transform shows the two statements are the same one. On the cone the rank drops and the cokernel becomes two-dimensional; that is the wave-number form of the statement that a front carries an extra condition. This is the precise sense in which a first-order equation constrains its source where a second-order one fixes a level set.
 
 The pattern is not a coincidence of organisation. In each row the object on the left of the transform is a differential statement and the object on the right is a number or a matrix. The table is the corpus's list of contents read as a table of forms.
 
@@ -364,7 +362,7 @@ The checks, in one place. Each residual below verifies one claim, and the claim 
 | $ (\tilde\nabla_\Phi)^{\natural} $ | its conjugate, whose product with it is $\Box_\Phi$ |
 | $ \Box_\Phi $ | the d'Alembertian in the material coordinates |
 | $ \tilde\Upsilon_{\Phi} $ | the wave-number element $i \nu_t^{\prime}e_{t}+\vec\nu_{\Phi}$ |
-| $ \nu_t^{\prime} $ | energy wave number, $\frac{E}{c}=\omega/(2\pi c)$ |
+| $ \nu_t^{\prime} $ | energy wave number, $E=\omega/(2\pi)$ |
 | $ \omega $ | angular frequency, the transform variable conjugate to $t$ |
 | $ \vec\nu_{\Phi} $ | momentum wave number, $\vec p$ |
 | $ \nu_{\Phi} $ | its modulus |

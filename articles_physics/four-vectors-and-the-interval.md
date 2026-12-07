@@ -21,9 +21,9 @@ The second claim is that the sector is a Lie algebra and not an algebra. The bra
 
 The third claim is that the Lorentz action comes from outside the sector. The map $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ preserves the sector for every invertible $\tilde U$ and preserves the interval exactly when $N(\tilde U)=1$. The rotations of that action are carried by the real unit quaternions inside the sector, the boosts are carried by the Hermitian units outside it, and the sector is a representation space rather than a group. This is the precise sense in which a change of frame is not an element of the thing it acts on.
 
-The fourth claim is that the spectrum of a four-vector is a Doppler pair, and that its eigenprojectors are not material. The two eigenvalues of a momentum are $i(E/c\pm\lvert\vec p\rvert)$, the two light-cone frequencies, and their product is the mass squared. The projectors that produce them are Hermitian idempotents, so they lie in $\mathbb{B}_{\Psi}$ and not in $\mathbb{B}_{\Phi}$: the modes of a four-vector are states, and the sector that carries the vector does not carry its own decomposition.
+The fourth claim is that the spectrum of a four-vector is a Doppler pair, and that its eigenprojectors are not material. The two eigenvalues of a momentum are $i(E\pm\lvert\vec p\rvert)$, the two light-cone frequencies, and their product is the mass squared. The projectors that produce them are Hermitian idempotents, so they lie in $\mathbb{B}_{\Psi}$ and not in $\mathbb{B}_{\Phi}$: the modes of a four-vector are states, and the sector that carries the vector does not carry its own decomposition.
 
-The fifth claim is that the branch is data. The pair of frequencies is fixed once the momentum is given, but the statement that both are non-negative needs $E/c\ge\lvert\vec p\rvert$, which is the choice of the future sheet. The two sheets are not exchanged by the proper orthochronous group, so the branch is a Lorentz-invariant declaration and not a representative. Every statement below that mentions a sign of energy names the branch it uses.
+The fifth claim is that the branch is data. The pair of frequencies is fixed once the momentum is given, but the statement that both are non-negative needs $E\ge\lvert\vec p\rvert$, which is the choice of the future sheet. The two sheets are not exchanged by the proper orthochronous group, so the branch is a Lorentz-invariant declaration and not a representative. Every statement below that mentions a sign of energy names the branch it uses.
 
 The sixth claim is a correction to a plausible reading. It is tempting to say that the four-vector is an element of the algebra and therefore that the algebra contains spacetime. It does not: the sector contains the points of a flat kinematic space and the invariants of its linear motions, and it contains neither a metric field, nor a connection, nor an equation of motion. What it contains is exactly the data that a four-vector formalism contains, and the entry says so in the same place where it says what the formalism is used for.
 
@@ -89,7 +89,7 @@ with no temporal part and no dependence on $r'_{1t}$ or $r'_{2t}$. The temporal 
 
 **The Lorentz action is a congruence by an invertible element, and the invertible need not be in the sector.** For any invertible $\tilde U$ the map $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ carries $\mathbb{B}_{\Phi}$ into itself, since $(\tilde U\tilde Q\tilde U^{*})^{*}=\tilde U\tilde Q^{*}\tilde U^{*}=-\tilde U\tilde Q\tilde U^{*}$. The norm scales by $\lvert N(\tilde U)\rvert^{2}$, so the action is by isometries exactly on the elements with $\lvert N(\tilde U)\rvert=1$, a set of real dimension $7$ strictly larger than the norm-one group.
 
-For a momentum $\tilde P_{\Phi}=i\frac{E}{c}e_t+\vec p$ the eigenvalues are $\eta_{\pm}=i(E/c\pm\lvert\vec p\rvert)$, the two frequencies are $f_{\mathrm{dop},\pm}=mc\,e^{\pm\theta_{\mathrm{rpd}}}$ for a massive momentum, and the product is the mass squared.
+For a momentum $\tilde P_{\Phi}=iEe_t+\vec p$ the eigenvalues are $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$, the two frequencies are $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rpd}}}$ for a massive momentum, and the product is the mass squared.
 
 The eigenprojectors lie in the other sector. They are $\tilde\Pi_{\mathrm{id},\pm}=\frac12(e_t\mp i\vec u_p)$, Hermitian idempotents, so $\tilde\Pi_{\mathrm{id},\pm}\in\mathbb{B}_{\Psi}$ although $\tilde P_{\Phi}\in\mathbb{B}_{\Phi}$. The decomposition of a material element is written with informational idempotents.
 
@@ -208,13 +208,13 @@ The temporal sign convention is a convention and the entry names it once. In thi
 **The proper time is the square root of minus the interval, and it exists exactly off the null set.** For a timelike displacement one writes
 
 $$
-d\tau=\frac{1}{c}\sqrt{-N(d\tilde R_{\Phi})}
-=\sqrt{dr_t'{}^{2}-\frac{dr_x^{2}+dr_y^{2}+dr_z^{2}}{c^{2}}},
+d\tau=\sqrt{-N(d\tilde R_{\Phi})}
+=\sqrt{dr_t'{}^{2}-dr_x^{2}-dr_y^{2}-dr_z^{2}},
 $$
 
-and the parameter is defined where the interval is negative. On the null set the proper time vanishes and the worldline is a light ray. The formula is a consequence of the norm and not an independent axiom, and it is the only place where the speed of light enters the sector: as the constant that converts the spatial coordinates into the invertibles of the temporal one.
+and the parameter is defined where the interval is negative. On the null set the proper time vanishes and the worldline is a light ray. The formula is a consequence of the norm and not an independent axiom, and it is the only place where the speed of light would enter the sector: as the constant that converts the spatial coordinates into the invertibles of the temporal one, equal to one in these units.
 
-The speed of light is local because the conversion is a choice of coordinates. The number $c$ does not appear in the algebra; it appears in the identification of the temporal coordinate with a length. In a medium, $c=1/\sqrt{\epsilon\mu}$ varies, so the cone varies from point to point and the identification varies with it. The vacuum value is the case in which the conversion is the same everywhere. The sector carries the kinematic structure; the variation of the conversion is a statement about a medium and not about the algebra.
+The conversion is local because it is a choice of coordinates. The speed of light does not appear in the algebra; it appears in the identification of the temporal coordinate with a length, and there it equals one in vacuum. In a medium, $c=1/\sqrt{\epsilon\mu}$ varies, so the cone varies from point to point and the identification varies with it. The vacuum value is the case in which the conversion is the same everywhere. The sector carries the kinematic structure; the variation of the conversion is a statement about a medium and not about the algebra.
 
 ## The Bracket
 
@@ -352,41 +352,41 @@ A Lorentz transformation is the congruence by an invertible element; the unit is
 
 ## The Spectrum
 
-For $\tilde P_{\Phi}=i\frac{E}{c}e_t+\vec p$ with $B=\lvert\vec p\rvert$ the characteristic equation is $\eta^{2}-2Q_t\eta+N=0$ with $Q_t=iE/c$ and $N=-E^{2}/c^{2}+B^{2}$, so
+For $\tilde P_{\Phi}=iEe_t+\vec p$ with $B=\lvert\vec p\rvert$ the characteristic equation is $\eta^{2}-2Q_t\eta+N=0$ with $Q_t=iE$ and $N=-E^{2}+B^{2}$, so
 
 $$
-\eta_{\pm}=i\left(\frac{E}{c}\pm B\right),
+\eta_{\pm}=i\left(E\pm B\right),
 \qquad
-\eta_{+}+\eta_{-}=2i\frac{E}{c},
+\eta_{+}+\eta_{-}=2iE,
 \qquad
-\eta_{+}\eta_{-}=-m^{2}c^{2}.
+\eta_{+}\eta_{-}=-m^{2}.
 $$
 
 The eigenvalues are imaginary and the frequencies are real. Writing $f_{\mathrm{dop},\pm}=\eta_{\pm}/i$ gives the two non-negative numbers
 
 $$
-f_{\mathrm{dop},\pm}=\frac{E}{c}\pm\lvert\vec p\rvert,
+f_{\mathrm{dop},\pm}=E\pm\lvert\vec p\rvert,
 \qquad
-f_{\mathrm{dop},+}+f_{\mathrm{dop},-}=\frac{2E}{c},
+f_{\mathrm{dop},+}+f_{\mathrm{dop},-}=2E,
 \qquad
 f_{\mathrm{dop},+}-f_{\mathrm{dop},-}=2\lvert\vec p\rvert,
 \qquad
-f_{\mathrm{dop},+}f_{\mathrm{dop},-}=m^{2}c^{2}.
+f_{\mathrm{dop},+}f_{\mathrm{dop},-}=m^{2}.
 $$
 
-The pair is the Doppler pair of the momentum's own rapidity. For $m>0$ the rapidity is fixed by $\cosh\theta_{\mathrm{rpd}}=E/(mc^{2})$ and $\sinh\theta_{\mathrm{rpd}}=\lvert\vec p\rvert/(mc)$, so
+The pair is the Doppler pair of the momentum's own rapidity. For $m>0$ the rapidity is fixed by $\cosh\theta_{\mathrm{rpd}}=E/m$ and $\sinh\theta_{\mathrm{rpd}}=\lvert\vec p\rvert/m$, so
 
 $$
-f_{\mathrm{dop},\pm}=mc\,e^{\pm\theta_{\mathrm{rpd}}},
+f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rpd}}},
 \qquad
 \frac{f_{\mathrm{dop},+}}{f_{\mathrm{dop},-}}=e^{2\theta_{\mathrm{rpd}}},
 $$
 
-and the two frequencies are the rest frequency $mc$ scaled by the two reciprocal Doppler factors. The product is the mass squared and does not depend on the frame; the ratio is the squared Doppler factor and depends on nothing else.
+and the two frequencies are the rest frequency $m$ scaled by the two reciprocal Doppler factors. The product is the mass squared and does not depend on the frame; the ratio is the squared Doppler factor and depends on nothing else.
 
 Only the product is invariant, and the entry insists on the difference. The sum is twice the energy, the difference is twice the momentum, the ratio is the squared Doppler factor, and each of the three changes under a boost. The product is the mass shell. A reading that takes one of the two factors as *the* frequency of the particle has confused the pair with one of its members.
 
-The degenerate cases are two and they are different. At $\vec p=0$ the two eigenvalues coincide at $iE/c$ and the element is a scalar multiple of the identity on the sector; the two-projector writing is not unique, and any pair of orthogonal Hermitian idempotents summing to $e_t$ will do. At $E/c=\lvert\vec p\rvert$ the element is null, one frequency vanishes, and the element stays semisimple: it is a zero divisor, but its spectrum is a pair with a zero member and not a repeated root. The first case is a spectral degeneracy without a null element; the second is a null element without a spectral degeneracy.
+The degenerate cases are two and they are different. At $\vec p=0$ the two eigenvalues coincide at $iE$ and the element is a scalar multiple of the identity on the sector; the two-projector writing is not unique, and any pair of orthogonal Hermitian idempotents summing to $e_t$ will do. At $E=\lvert\vec p\rvert$ the element is null, one frequency vanishes, and the element stays semisimple: it is a zero divisor, but its spectrum is a pair with a zero member and not a repeated root. The first case is a spectral degeneracy without a null element; the second is a null element without a spectral degeneracy.
 
 The two cases are the exceptional point and the massless point, and they are not the same point. The first is the rest frame, where the two modes coincide; the second is the light ray, where one mode is absent. The corpus treats them in *The Rest Frame and the Exceptional Point* and *The Massless Regime* respectively, and the distinction is exactly the one between a repeated eigenvalue and a vanishing one.
 
@@ -427,18 +427,18 @@ The sector carries the standard four-vectors, and each one is a different invari
 | four-vector | element | components | norm $N$ | reading of the norm |
 | --- | --- | --- | --- | --- |
 | four-position | $\tilde R=i r'_t e_t+\vec r$ | $(r'_t,r_x,r_y,r_z)$ | $-r_t'{}^{2}+\lvert\vec r\rvert^{2}$ | the squared interval |
-| four-velocity | $\tilde V_{\Phi}=i\gamma c\,e_t+\gamma\vec v$ | $(\gamma c,\gamma\vec v)$ | $-c^{2}$ | the normalisation |
-| four-momentum | $\tilde P_{\Phi}=i\frac{E}{c}e_t+\vec p$ | $(E/c,\vec p)$ | $-m^{2}c^{2}$ | the mass shell |
-| four-wavevector | $\tilde\Upsilon_{\Phi}=i\frac{\omega}{c}e_t+2\pi\vec\nu_\Phi$ | $(\omega/c,\vec\nu_\Phi)$ | $0$ for light | the dispersion relation |
+| four-velocity | $\tilde V_{\Phi}=i\gamma e_t+\gamma\vec v$ | $(\gamma,\gamma\vec v)$ | $-1$ | the normalisation |
+| four-momentum | $\tilde P_{\Phi}=iEe_t+\vec p$ | $(E,\vec p)$ | $-m^{2}$ | the mass shell |
+| four-wavevector | $\tilde\Upsilon_{\Phi}=i\omega e_t+2\pi\vec\nu_\Phi$ | $(\omega,\vec\nu_\Phi)$ | $0$ for light | the dispersion relation |
 | four-potential | $\tilde A_{\Phi}=i a'_t e_t+\vec A$ | $(a'_t,\vec A)$ | representative-dependent | not an invariant |
-| four-current | $\tilde J_{\Phi}=i c\rho\,e_t+\vec j$ | $(c\rho,\vec j)$ | not fixed | not an invariant |
-| four-force | $\tilde{\mathcal F}_{\Phi}=i\frac{\gamma\vec f\cdot\vec v}{c}e_t+\gamma\vec f$ | $(\gamma\vec f\cdot\vec v,\gamma\vec f)$ | not fixed | orthogonality to $\tilde V_{\Phi}$ |
+| four-current | $\tilde J_{\Phi}=i\rho e_t+\vec j$ | $(\rho,\vec j)$ | not fixed | not an invariant |
+| four-force | $\tilde{\mathcal F}_{\Phi}=i\gamma\vec f\cdot\vec v\,e_t+\gamma\vec f$ | $(\gamma\vec f\cdot\vec v,\gamma\vec f)$ | not fixed | orthogonality to $\tilde V_{\Phi}$ |
 
 **Three of the seven have a fixed norm and four do not, and the difference is the physical content.** The position has its interval, the velocity has its normalisation, and the momentum has its mass shell; those three are level sets that the motion cannot leave. The wavevector's norm vanishes exactly for light, which is a constraint and not a level set. The potential, the current and the force have norms that depend on the configuration, and for those three the sector supplies the carrier and not the invariant.
 
-The four-velocity's norm is a constant, and that is what makes it a normalised direction. $N(\tilde V_{\Phi})=-c^{2}$ for every velocity with $\lvert\vec v\rvert<c$, so the four-velocity is a point of the timelike hyperboloid of radius $c$ and the three-velocity is a coordinate on it.
+The four-velocity's norm is a constant, and that is what makes it a normalised direction. $N(\tilde V_{\Phi})=-1$ for every velocity with $\lvert\vec v\rvert<1$, so the four-velocity is a point of the timelike hyperboloid of unit radius and the three-velocity is a coordinate on it.
 
-The four-force is orthogonal to the four-velocity in the Minkowski pairing of §*The Bracket*. The identity of that section applies with $\tilde R_{\Phi,1}=\tilde{\mathcal F}_{\Phi}$ and $\tilde R_{\Phi,2}=\tilde V_{\Phi}$, and $\operatorname{Sc}(\tilde{\mathcal F}_{\Phi}\tilde V_{\Phi}^{\natural})$ is their Minkowski pairing. That scalar vanishes when the temporal component of the force is the power divided by $c$, which is the statement that such a force preserves the rest mass. A force whose temporal component is anything else has a non-zero pairing and changes $N(\tilde V_{\Phi})$: it changes the rest mass, and the algebra says so through the scalar part of an element of the algebra.
+The four-force is orthogonal to the four-velocity in the Minkowski pairing of §*The Bracket*. The identity of that section applies with $\tilde R_{\Phi,1}=\tilde{\mathcal F}_{\Phi}$ and $\tilde R_{\Phi,2}=\tilde V_{\Phi}$, and $\operatorname{Sc}(\tilde{\mathcal F}_{\Phi}\tilde V_{\Phi}^{\natural})$ is their Minkowski pairing. That scalar vanishes when the temporal component of the force is the power, which is the statement that such a force preserves the rest mass. A force whose temporal component is anything else has a non-zero pairing and changes $N(\tilde V_{\Phi})$: it changes the rest mass, and the algebra says so through the scalar part of an element of the algebra.
 
 The four-potential is a direction without a length. Its components are real numbers that a choice of representative fixes, and the choice is not unique: $N(\tilde A_{\Phi})$ changes when the representative changes, so the potential has no invariant attached to it. What the sector supplies for it is the slot, the four components and the way they transform, and nothing that would single out one representative. A quantity read from the potential alone is therefore read from a representative and not from the sector. The entry records this and does not supply the object that would be representative-free; that is a later entry's business.
 
@@ -512,11 +512,11 @@ Boundary. The projectors are a basis of a two-dimensional complex space and not 
 
 Read: the eigenvalues, the rapidity and the ratio of §*The Spectrum of a Biquaternion*, and *The Spectral Reading of a Four-Vector*.
 
-The two eigenvalues are imaginary and their quotients by $i$ are the two light-cone frequencies. For a massive momentum they are $mc\,e^{\pm\theta_{\mathrm{rpd}}}$, the rest frequency scaled by the two reciprocal Doppler factors of the momentum's own rapidity. The sum is twice the energy, the difference twice the momentum, the ratio the squared Doppler factor, and the product the mass squared.
+The two eigenvalues are imaginary and their quotients by $i$ are the two light-cone frequencies. For a massive momentum they are $m\,e^{\pm\theta_{\mathrm{rpd}}}$, the rest frequency scaled by the two reciprocal Doppler factors of the momentum's own rapidity. The sum is twice the energy, the difference twice the momentum, the ratio the squared Doppler factor, and the product the mass squared.
 
 Only the product is invariant. A boost rescales the two factors reciprocally and leaves the product alone. The two factors are therefore not two properties of the particle: they are one property read in two frames at once, and the invariant is the mass.
 
-The frame dependence has a closed form, and that is why it is a reading and not a slogan. The rapidity is the parameter of the boost that would carry the momentum to its rest frame, and the pair is the orbit of $(mc,mc)$ under the rescaling that the boost induces.
+The frame dependence has a closed form, and that is why it is a reading and not a slogan. The rapidity is the parameter of the boost that would carry the momentum to its rest frame, and the pair is the orbit of $(m,m)$ under the rescaling that the boost induces.
 
 Boundary. The pair needs a non-zero space part for its members to differ, and it needs a chosen branch for both to be non-negative. Neither condition is a property of the algebra.
 
@@ -524,9 +524,9 @@ Boundary. The pair needs a non-zero space part for its members to differ, and it
 
 Read: the fifth claim of the introduction and the two degenerate cases of §*The Spectrum of a Biquaternion*.
 
-**The statement that both frequencies are non-negative is the statement $E/c\ge\lvert\vec p\rvert$, and that is the choice of the future sheet.** The proper orthochronous group preserves the sign of the temporal component, so the choice is stable under every transformation the entry uses. It is nonetheless a choice: the past sheet gives the same pair with both signs reversed, and the two sheets are exchanged by a reflection and not by a boost.
+**The statement that both frequencies are non-negative is the statement $E\ge\lvert\vec p\rvert$, and that is the choice of the future sheet.** The proper orthochronous group preserves the sign of the temporal component, so the choice is stable under every transformation the entry uses. It is nonetheless a choice: the past sheet gives the same pair with both signs reversed, and the two sheets are exchanged by a reflection and not by a boost.
 
-Off the shell one of the two frequencies changes sign. A momentum with $E/c<\lvert\vec p\rvert$ is spacelike, its norm is positive, and the pair $E/c\pm\lvert\vec p\rvert$ has one negative member. The sign of a frequency is therefore a statement about the position of the momentum relative to the cone, and the declaration of a branch is the declaration that the momentum is inside the future cone.
+Off the shell one of the two frequencies changes sign. A momentum with $E<\lvert\vec p\rvert$ is spacelike, its norm is positive, and the pair $E\pm\lvert\vec p\rvert$ has one negative member. The sign of a frequency is therefore a statement about the position of the momentum relative to the cone, and the declaration of a branch is the declaration that the momentum is inside the future cone.
 
 The declaration is where a physical reading enters and where it can be checked. Every sentence of the entry that says *energy* rather than *temporal component* uses the branch. A reader who wants the branch-free statement has it: it is the pair of eigenvalues with their signs, and it holds on the whole sector.
 
@@ -627,9 +627,9 @@ The sector is a chart and the informational sector is the other chart. The ident
 | the action | $\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$, sector preserved for every invertible $\tilde U$, norm scaled by $\lvert N(\tilde U)\rvert^{2}$ |
 | the group | $\mathbb{B}^{\times}_{1}/\{\pm e_t\}\cong SO^{+}(1,3)$, $\mathbb{B}^{\times}_{1}\cong\mathrm{Spin}(1,3)$ |
 | the factorisation | $\tilde U=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, boost informational, rotation material |
-| the spectrum | $\eta_{\pm}=i(E/c\pm\lvert\vec p\rvert)$; $f_{\mathrm{dop},\pm}=mc\,e^{\pm\theta_{\mathrm{rpd}}}$; $f_{\mathrm{dop},+}f_{\mathrm{dop},-}=m^{2}c^{2}$ |
+| the spectrum | $\eta_{\pm}=i(E\pm\lvert\vec p\rvert)$; $f_{\mathrm{dop},\pm}=m\,e^{\pm\theta_{\mathrm{rpd}}}$; $f_{\mathrm{dop},+}f_{\mathrm{dop},-}=m^{2}$ |
 | the projectors | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\mp i\vec u_p)$, Hermitian idempotents, null elements, in $\mathbb{B}_{\Psi}$ |
-| the degeneracies | $\vec p=0$: repeated eigenvalue; $E/c=\lvert\vec p\rvert$: null element, one zero eigenvalue |
+| the degeneracies | $\vec p=0$: repeated eigenvalue; $E=\lvert\vec p\rvert$: null element, one zero eigenvalue |
 | the null set | the zero-divisor cone, real dimension three, apex excluded from the divisors |
 | the multiplicativity | $N(\tilde Q_1\tilde Q_2)=N(\tilde Q_1)N(\tilde Q_2)$, so causal character composes |
 
@@ -648,16 +648,16 @@ The sector is a chart and the informational sector is the other chart. The ident
 | the Lorentz rotor | $\tilde U$ | an invertible element, $N(\tilde U)=1$ |
 | the boost factor | $\tilde U_{\Psi,\mathrm b}$ | $\cosh\tfrac{\theta}{2}+i\sinh\tfrac{\theta}{2}\vec u_{\mathrm b}$, Hermitian |
 | the rotation factor | $\tilde u_{\mathrm r}$ | $\cos\tfrac{\theta}{2}+\sin\tfrac{\theta}{2}\vec u_{\mathrm r}$, real |
-| the rapidity | $\theta_{\mathrm{rpd}}$ | $\tanh\theta_{\mathrm{rpd}}=\lvert\vec p\rvert c/E$ |
-| the eigenvalues | $\eta_{\pm}$ | $i(E/c\pm\lvert\vec p\rvert)$ |
-| the frequencies | $f_{\mathrm{dop},\pm}$ | $\eta_{\pm}/i=mc\,e^{\pm\theta_{\mathrm{rpd}}}$ |
+| the rapidity | $\theta_{\mathrm{rpd}}$ | $\tanh\theta_{\mathrm{rpd}}=\lvert\vec p\rvert/E$ |
+| the eigenvalues | $\eta_{\pm}$ | $i(E\pm\lvert\vec p\rvert)$ |
+| the frequencies | $f_{\mathrm{dop},\pm}$ | $\eta_{\pm}/i=m\,e^{\pm\theta_{\mathrm{rpd}}}$ |
 | the projectors | $\tilde\Pi_{\mathrm{id},\pm}$ | $\tfrac12(e_t\mp i\vec u_p)$, Hermitian idempotents |
-| the four-velocity | $\tilde V_{\Phi}$ | $i\gamma c\,e_t+\gamma\vec v$, norm $-c^{2}$ |
-| the four-momentum | $\tilde P_{\Phi}$ | $i\frac{E}{c}e_t+\vec p$, norm $-m^{2}c^{2}$ |
-| the four-wavevector | $\tilde\Upsilon_{\Phi}$ | $i\frac{\omega}{c}e_t+\vec\nu_\Phi$, norm zero for light |
+| the four-velocity | $\tilde V_{\Phi}$ | $i\gamma e_t+\gamma\vec v$, norm $-1$ |
+| the four-momentum | $\tilde P_{\Phi}$ | $iEe_t+\vec p$, norm $-m^{2}$ |
+| the four-wavevector | $\tilde\Upsilon_{\Phi}$ | $i\omega e_t+\vec\nu_\Phi$, norm zero for light |
 | the four-potential | $\tilde A_{\Phi}$ | $i a'_t e_t+\vec A$, representative-dependent norm |
-| the four-current | $\tilde J_{\Phi}$ | $i c\rho\,e_t+\vec j$ |
-| the four-force | $\tilde{\mathcal F}_{\Phi}$ | $i\frac{\gamma\vec f\cdot\vec v}{c}e_t+\gamma\vec f$ |
+| the four-current | $\tilde J_{\Phi}$ | $i\rho e_t+\vec j$ |
+| the four-force | $\tilde{\mathcal F}_{\Phi}$ | $i\gamma\vec f\cdot\vec v\,e_t+\gamma\vec f$ |
 
 ## Further Reading
 

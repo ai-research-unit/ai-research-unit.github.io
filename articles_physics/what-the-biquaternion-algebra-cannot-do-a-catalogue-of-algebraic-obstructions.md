@@ -205,7 +205,7 @@ and the dimension of the tensor square is the product of the two dimensions.
 
 ### O14. The norm-preserving unit is forced into the centre
 
-**Statement.** There is no quantum dynamics over $\mathbb{B}$ that preserves the Hermitian norm for every Hermitian generator and whose unit is a non-central root of $-e_t$. A dynamics $i\,\frac{1}{2\pi}\,c\partial/\partial r'_t\tilde{Ξ}=\tilde{Ζ}\tilde H_\Psi\tilde{Ξ}$ preserves the Hermitian norm for every Hermitian $\tilde H_\Psi$ only if $\tilde{Ζ}=\pm i e_t$.
+**Statement.** There is no quantum dynamics over $\mathbb{B}$ that preserves the Hermitian norm for every Hermitian generator and whose unit is a non-central root of $-e_t$. A dynamics $i\,\frac{1}{2\pi}\,\partial/\partial r'_t\tilde{Ξ}=\tilde{Ζ}\tilde H_\Psi\tilde{Ξ}$ preserves the Hermitian norm for every Hermitian $\tilde H_\Psi$ only if $\tilde{Ζ}=\pm i e_t$.
 
 **Proof.** The generator is $-4\pi^{2} \tilde{Ζ}\,\tilde{H}_{\Psi}$, so its Hermitian conjugate is $-4\pi^{2} \tilde{H}_{\Psi}\,\tilde{Ζ}^{\dagger}$; anti-Hermiticity of the generator for all Hermitian $\tilde H_\Psi$ therefore reads $-\tilde H_\Psi\tilde{Ζ}^\dagger=\tilde{Ζ}\tilde H_\Psi$ for all Hermitian $\tilde H_\Psi$, which at $\tilde H_\Psi=e_t$ forces $\tilde{Ζ}^\dagger=-\tilde{Ζ}$ (so a general root of $-e_t$, which need not be anti-Hermitian, is excluded) and then requires $\tilde H_\Psi\tilde{Ζ}=\tilde{Ζ}\tilde H_\Psi$ for all Hermitian $\tilde H_\Psi$, hence $\tilde{Ζ}$ central. The central roots of $-e_t$ are $\pm i e_t$. The non-central root $\vec{Ζ}=\vec e_z$ with $\tilde H_\Psi=i\vec e_x$ gives the generator $-4\pi^{2} i\,\vec e_{y}$, which is Hermitian and generates a non-$*$-unitary flow.
 
@@ -268,7 +268,7 @@ Since the two subspaces intersect only at zero, no non-zero Hermitian element is
 
 **Statement.** There is no element or operation of $\mathbb{B}$ that represents the time derivative or selects a Hamiltonian. The dynamics must be supplied from outside.
 
-**Proof.** The derivations of a finite-dimensional central simple algebra are inner: every derivation of $\mathbb{B}$ is of the form $\mathrm{ad}_{\tilde{Q}}$ for some $\tilde{Q}$. Every such derivation is frozen on the centre and generates a conjugation flow; none of them is a distinguished time translation, and there is no element of the algebra that can be picked out as the generator of physical time. The Schrödinger equation $i\,\frac{1}{2\pi}\,c\partial/\partial r'_t\tilde{Ξ}=\tilde{Ζ}\tilde H_\Psi\tilde{Ξ}$ therefore introduces both $\partial/\partial r'_t$ and $\tilde H_\Psi$ as external data.
+**Proof.** The derivations of a finite-dimensional central simple algebra are inner: every derivation of $\mathbb{B}$ is of the form $\mathrm{ad}_{\tilde{Q}}$ for some $\tilde{Q}$. Every such derivation is frozen on the centre and generates a conjugation flow; none of them is a distinguished time translation, and there is no element of the algebra that can be picked out as the generator of physical time. The Schrödinger equation $i\,\frac{1}{2\pi}\,\partial/\partial r'_t\tilde{Ξ}=\tilde{Ζ}\tilde H_\Psi\tilde{Ξ}$ therefore introduces both $\partial/\partial r'_t$ and $\tilde H_\Psi$ as external data.
 
 **Consequence.** The framework derives no arrow of time and no equation of motion from its algebra; the dynamical law is a posit, and so is the identification of the central parameters that accompany it.
 

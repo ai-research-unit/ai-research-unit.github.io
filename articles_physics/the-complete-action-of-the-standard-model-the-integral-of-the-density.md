@@ -33,7 +33,7 @@ $$
 \vec r_\Phi=r_x\vec e_x+r_y\vec e_y+r_z\vec e_z ,
 $$
 
-and each of the four is a length, the same unit for all four. The vector part is pure and carries the arrow without the tilde, and it is the displacement accumulated along the world line, $\vec r_\Phi=\int\vec\beta\,dr'_{t}$ with $\vec\beta=\vec v$. **The subscript is the sector's.** $\Phi$ stands on the measure as it stands on $\tilde\nabla_\Phi$ and $\lambda_\Phi$, because the measure is a carrier read on the material sector: it multiplies the coordinates of $\tilde R_\Phi$ and nothing else, and the informational part $\tilde H_\Psi$ is not integrated here. The temporal coordinate is the length $r'_{t}=c\,t'$ and not the time, so the measure carries four lengths and the integral of the density over it is the action, $S=\int d^{4}r_{\Phi}\,\mathcal L$. The imaginary temporal slot $i r'_{t}$ is a convention on the components *inside* $\mathcal L$ and is not a factor in the measure: the measure multiplies four real lengths.
+and each of the four is a length, the same unit for all four. The vector part is pure and carries the arrow without the tilde, and it is the displacement accumulated along the world line, $\vec r_\Phi=\int\vec\beta\,dr'_{t}$ with $\vec\beta=\vec v$. **The subscript is the sector's.** $\Phi$ stands on the measure as it stands on $\tilde\nabla_\Phi$ and $\lambda_\Phi$, because the measure is a carrier read on the material sector: it multiplies the coordinates of $\tilde R_\Phi$ and nothing else, and the informational part $\tilde H_\Psi$ is not integrated here. The temporal coordinate is the length $r'_{t}=t'$ and not the time, so the measure carries four lengths and the integral of the density over it is the action, $S=\int d^{4}r_{\Phi}\,\mathcal L$. The imaginary temporal slot $i r'_{t}$ is a convention on the components *inside* $\mathcal L$ and is not a factor in the measure: the measure multiplies four real lengths.
 
 **The point.** The fields are read at the point $r$ — the four material coordinates $r'_{t},r_{x},r_{y},r_{z}$ that the measure integrates — so a density is $\mathcal L(r)$ and a functional derivative is taken at $r$. The corpus writes no $x$ for this point: $x$ names one space coordinate, and a four-slot label written $x$ would read as the space coordinate of that name, while the fourth slot is $r'_{t}$ and is never written $x^{0}$.
 
@@ -54,7 +54,7 @@ S_{\mathrm{SM}}=\int d^{4}r_{\Phi}\;\mathcal L_{\mathrm{SM}}^{(4)}
 =\int d^{4}r_{\Phi}\left(\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}\right).
 $$
 
-The measure is four lengths. In the older writing $d^{4}x=dt\,d^{3}x=(dr'_{t}/c)\,d^{3}r=d^{4}r_{\Phi}/c$, so the two displays are the same number: one counts a time and three lengths, the other counts four lengths and divides by $c$. **The corpus integrates in $d^{4}r_{\Phi}$**, because $r'_{t}$ is the temporal coefficient of the element and the element keeps four lengths.
+The measure is four lengths. In the older writing $d^{4}x=dt\,d^{3}x=dr'_{t}\,d^{3}r=d^{4}r_{\Phi}$, so the two displays are the same number: one counts a time and three lengths, the other counts four. **The corpus integrates in $d^{4}r_{\Phi}$**, because $r'_{t}$ is the temporal coefficient of the element and the element keeps four lengths.
 
 The integrand is the compact five-block writing of the density article, reproduced without a change of coefficient:
 
@@ -111,7 +111,7 @@ $$
 [d^{4}r_{\Phi}]=[dr'_{t}]\,[dr_{x}]\,[dr_{y}]\,[dr_{z}]=1 .
 $$
 
-The temporal coordinate is already a length, $r'_{t}=c\,t'$ with $c=1$, so no conversion stands in front of the integral. In the older writing $d^{4}x=dt\,d^{3}x=(dr'_{t}/c)\,d^{3}r=d^{4}r_{\Phi}/c$; the two displays are the same four-volume.
+The temporal coordinate is already a length, $r'_{t}=t'$ in these units, so no conversion stands in front of the integral. In the older writing $d^{4}x=dt\,d^{3}x=dr'_{t}\,d^{3}r=d^{4}r_{\Phi}$; the two displays are the same four-volume.
 
 **The density.** An energy per unit volume: an energy is a frequency, a frequency an inverse length, so
 
@@ -143,7 +143,7 @@ the scalar, the vacuum expectation value and the connection sharing one dimensio
 
 **The scalar kinetic block.** $\tfrac12\sum_{\mu}\varepsilon_{\mu}\frac{\partial h}{\partial r_{\mu}}\frac{\partial h}{\partial r_{\mu}}$ is $1$. The derivative is taken against a length; written against the time, the same term is $\frac{1}{2}\bigl(\frac{\partial h}{\partial t'}\bigr)^{2}-\frac12\lvert\nabla h\rvert^{2}$, with $c=1$ so that no $1/c^{2}$ appears and one length per coordinate is all the measure carries.
 
-**The mass terms.** $\tfrac12m_h^{2}h^{2}$ is an energy density when $m_h$ stands for the wave number of the mass, $\nu_{m_h}=m_h c$: then $\nu_{m_h}$ is an inverse length and $\nu_{m_h}^{2}h^{2}=1$. A quadratic term carries an inverse length and not a mass — the inverse Compton length $\nu_m$ of [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html) — and with $c=1$ the inverse Compton length and the mass are the same number. The symbol in the display is the mass and the coefficient the term carries is $m_h c$; the Higgs mass and the fermion masses carry masses in this sense, and the $W$ and $Z$ masses in the same one.
+**The mass terms.** $\tfrac12m_h^{2}h^{2}$ is an energy density when $m_h$ stands for the wave number of the mass, $\nu_{m_h}=m_h$: then $\nu_{m_h}$ is an inverse length and $\nu_{m_h}^{2}h^{2}=1$. A quadratic term carries an inverse length and not a mass — the inverse Compton length $\nu_m$ of [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html) — and with $c=1$ the inverse Compton length and the mass are the same number. The symbol in the display is the mass and the coefficient the term carries is $m_h$; the Higgs mass and the fermion masses carry masses in this sense, and the $W$ and $Z$ masses in the same one.
 
 **The fermion blocks.** With $[\xi_f]=1$ the kinetic term $\bar\xi\,i\gamma_{\mu}\frac{\partial\xi}{\partial r_{\mu}}$ is $1$, the mass term $\nu_f\bar\xi\xi$ is the same, and the gauge term $g\,\bar\xi\gamma A\xi$ is $1$. So the coupling of the display is a pure number, $g$, and the check closes on that value.
 
@@ -165,7 +165,7 @@ so the classical equations of motion are the stationarity conditions of the inte
 
 The same dimension in another place. The canonical commutator $[q,p]=i\frac{1}{2\pi}$ multiplies a length by a momentum, and a momentum times a length is an action, which is $1$. [Similitudes Between the Poisson Bracket and the Quantum Commutator](similitudes-between-the-poisson-bracket-and-the-quantum-commutator.html) reads the product $q_ip_j$ the same way. The identity $[S]=1$ is therefore not special to field theory: it is the dimension of the phase-space cell, written as an integral over spacetime.
 
-Where the constant enters, and where it does not. No block carries the constant of action, and none carries the speed of light: no term of the density is a term in the constants, and the constants are $1$ and multiply nothing. A mass enters a quadratic term as its wave number $mc$, and a coupling enters a cubic term as a pure number. The parameters themselves — the masses, the couplings, the vacuum expectation value and the mixing angles — are free of both, and the density is a classical object. This is the corpus's statement that $h$ and $c$ are constants and not parameters: a parameter is a number that multiplies a term, and neither multiplies one. The constant of action enters when the density is integrated and the result is compared with a phase, and it enters again when loops are counted; neither entry changes a block.
+Where the constant enters, and where it does not. No block carries the constant of action, and none carries the speed of light: no term of the density is a term in the constants, and the constants are $1$ and multiply nothing. A mass enters a quadratic term as its wave number $m$, and a coupling enters a cubic term as a pure number. The parameters themselves — the masses, the couplings, the vacuum expectation value and the mixing angles — are free of both, and the density is a classical object. This is the corpus's statement that $h$ and $c$ are constants and not parameters: a parameter is a number that multiplies a term, and neither multiplies one. The constant of action enters when the density is integrated and the result is compared with a phase, and it enters again when loops are counted; neither entry changes a block.
 
 ## What the Integral Adds
 
@@ -218,7 +218,7 @@ $$
 
 The constant of action is $1$, the phase is $e^{2\pi iS_\theta}=e^{i\theta_{\mathrm{QCD}}n}$, and the $2\pi$ of the reduced constant is what cancels the $1/2\pi$. The parameter is therefore an angle: $\theta_{\mathrm{QCD}}\to\theta_{\mathrm{QCD}}+2\pi$ multiplies the phase by $e^{2\pi i n}=1$ and changes nothing. This is the sharpest illustration of the difference between the density and the action. The density carries the parameter; the integral of the topological density is $\frac{n}{2\pi}$, an integer divided by $2\pi$; $\theta_{\mathrm{QCD}}$ multiplies that integer; and only the action knows that the parameter is periodic. [The Large-Coupling Corner](../articles_internal/archives/Approximations/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html) is where the instanton weight and the angle are used, and [What the List Omits](what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html) is where the omission of the angle from the local terms is stated.
 
-The zero of the action is not fixed by the density. Adding a constant $\Lambda$ to $\mathcal L$ changes the action by $\Lambda\int_{\Omega}d^{4}r_{\Phi}/c$ and changes no equation of motion. The density's enumeration does not contain such a term, because the term is built from no field. In flat space the constant is a convention for the zero of energy; coupled to gravity it is the cosmological constant and it gravitates. [Minimal Coupling and the Total Action](minimal-coupling-and-the-total-action-with-the-standard-model.html) gives the ledger of what the frame does and does not fix. So "the complete action" means complete at dimension four in the fields, and not complete in the zero.
+The zero of the action is not fixed by the density. Adding a constant $\Lambda$ to $\mathcal L$ changes the action by $\Lambda\int_{\Omega}d^{4}r_{\Phi}$ and changes no equation of motion. The density's enumeration does not contain such a term, because the term is built from no field. In flat space the constant is a convention for the zero of energy; coupled to gravity it is the cosmological constant and it gravitates. [Minimal Coupling and the Total Action](minimal-coupling-and-the-total-action-with-the-standard-model.html) gives the ledger of what the frame does and does not fix. So "the complete action" means complete at dimension four in the fields, and not complete in the zero.
 
 **Gauge fixing and ghosts.** The density is written in unitary gauge and contains neither a fixing term nor a ghost. An action used in a path integral is usually written in a covariant gauge, with a fixing term $-\frac{1}{2\zeta}\bigl(\sum_{\mu}\varepsilon_{\mu}\frac{\partial A_{a,\mu}}{\partial r_{\mu}}\bigr)^{2}$ and a ghost term $-\sum_{\mu}\varepsilon_{\mu}\frac{\partial}{\partial r_{\mu}}\bigl(\bar c_aD_\mu c_a\bigr)$. These are not blocks of the physical density: they are the price of a gauge in which the propagator exists. The fixing makes the quadratic form invertible, and the ghost loop cancels the contribution of the two unphysical polarisations of the connection, so that no unphysical state and no physical block is added. Nothing cancels a term of the density: what cancels is a degree of freedom. The choice of unitary gauge is available here and not above $M_{\mathrm{VR}}$, because a broken phase has a physical field basis and an unbroken one has none, which is why the PMEFT action carries a fixing and its ghosts and this one does not.
 
@@ -258,7 +258,7 @@ The integral distributes over the five blocks and changes nothing inside them.
 | $\mathcal L_{1,\mathrm{top}}$ | $\theta_{\mathrm{QCD}}$ density | $S_{1,\mathrm{top}}$ | the total derivative integrates to a surface term |
 | dimension of each block | $ML^{-1}T^{-2}$ | $ML^{2}T^{-1}$ | the measure and the conversion contribute $L^{3}T$, the dimension of $h$ |
 
-The one entry that changes is a dimension, and it changes by the measure. Everything that counts blocks is untouched; the only thing the integral does is multiply by $d^{4}r_{\Phi}/c$ and sum, and the only consequence is that a density becomes an action, which is the density times $L^{3}T$.
+The one entry that changes is a dimension, and it changes by the measure. Everything that counts blocks is untouched; the only thing the integral does is multiply by $d^{4}r_{\Phi}$ and sum, and the only consequence is that a density becomes an action, which is the density times $L^{3}T$.
 
 The action is closed under the block decomposition. A density of five blocks whose pieces all carry the density's dimension integrates to five block actions; there is no term of the action that is not the integral of a block or of a total derivative. A reader who wants to enumerate the action enumerates the density and writes one integral sign in front of each block.
 
@@ -290,7 +290,7 @@ $$
 
 The density is the integrand and the action is the integral, and the difference is exactly the density times a four-volume over one region. The blocks belong to the density: $\mathcal L_1$, $\mathcal L_{1/2}$, $\mathcal L_0$, $\mathcal L_{1/2\otimes0}$ and $\mathcal L_{1,\mathrm{top}}$. **The dimension belongs to the action**: it is $1$, the exponent of the path integral is $2\pi S$, and the classical limit is $\delta S=0$. What the integral adds is a functional, a variational principle, a phase and a boundary; what it does not add is a block. The tower above dimension four adds integrals of operators of dimension $d$ with coefficients of dimension $4-d$, so it changes the value of the action and leaves its dimension alone; the vacuum angle adds no local block and changes the action by $\frac{1}{2\pi}\theta_{\mathrm{QCD}}n$; and the zero of the action is fixed by no density term at all.
 
-**The SI reading of the same integral.** In the parent's units $\int d^{4}r_{\Phi}\,\mathcal L=c\,S$ carries $ML^{3}T^{-2}$, an action times a velocity; with $c=1$ the integral and the action are the same number.
+**The SI reading of the same integral.** In the parent's units $\int d^{4}r_{\Phi}\,\mathcal L$ carries $ML^{3}T^{-2}$, an action times a velocity; with $c=1$ the integral and the action are the same number.
 
 **One sentence.** The Standard Model's content is the five-block density, and the Standard Model's physics is the action — the same five blocks, raised to a phase by one integration.
 
@@ -298,7 +298,7 @@ The density is the integrand and the action is the integral, and the difference 
 
 | Symbol | Meaning |
 |---|---|
-| $S$ | the action, $\frac{1}{c}$ times the integral of the density over a region $\Omega$ |
+| $S$ | the action, the integral of the density over a region $\Omega$ |
 | $S_{\mathrm{SM}}$ | the action of the dimension-four truncation, in unitary gauge |
 | $S_{\mathrm{SMEFT}}$ | the effective action, the integral of the density plus the tower |
 | $S_i$ | the action of block $i$, $\int d^{4}r_{\Phi}\,\mathcal L_i$ |
@@ -306,18 +306,17 @@ The density is the integrand and the action is the integral, and the difference 
 | $\mathcal L_{\mathrm{SM}}^{(4)}$ | the broken-phase density, dimension $ML^{-1}T^{-2}$ |
 | $d^{4}r_{\Phi}$ | the measure read on the material sector, $dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$, the four coordinates of $\tilde R_\Phi$; the four-volume, which is $1$ |
 | $\int d^{4}r_{\Phi}\,\mathcal L$ | the integral of the density over a region, equal to $S$ |
-| $\tilde R_\Phi$ | the material four-position, $i r'_{t}\,e_t+\vec r_\Phi$, four lengths; $r'_{t}=c\,t'$ is the temporal coordinate |
+| $\tilde R_\Phi$ | the material four-position, $i r'_{t}\,e_t+\vec r_\Phi$, four lengths; $r'_{t}=t'$ is the temporal coordinate |
 | $r$ | the point the fields are read at, the four material coordinates the measure integrates; the label of a density $\mathcal L(r)$ and of a functional derivative |
 | $\frac{\partial f}{\partial r_{\mu}}$ | the derivative of $f$ against the material coordinate $\mu$ names, $r'_{t}$ or $r_{x},r_{y},r_{z}$; the index stands on $r$ and never on the $\partial$, $r_{t}$ is the length $r'_{t}$, and no compact $\partial_{\mu}$ is written |
 | $\delta_{\mu\nu}$, $\varepsilon$ | the unit metric, $(1,1,1,1)$, which raises nothing; and the plain weight, $(1,-1,-1,-1)$, a sign vector of the product that rides on a contraction |
-| $c$ | the local speed of light, $1$; the conversion between $r'_{t}$ and $t'$ |
 | $\Omega$, $\partial\Omega$ | the integration region and its boundary |
 | $\theta_{\mathrm{QCD}}$ | the vacuum angle, a parameter outside the five blocks |
 | $n$ | the instanton number, the integer that counts quanta of action in the integral of the topological density, $\int d^{4}r_{\Phi}\,\frac{g_s^{2}}{32\pi^{2}}\sum\varepsilon\varepsilon G\tilde G=\frac{n}{2\pi}$ |
 | $\Gamma$ | the effective action, $S+\frac{1}{2\pi}\Gamma_1+\cdots$ |
 | $h$, $\frac{1}{2\pi}$ | the constant of action is $1$; the factor $\frac{1}{2\pi}$ is what the reduced constant leaves behind when a radian is meant |
-| $\mu_0=1/(\epsilon_0c^{2})$, $\epsilon_0$ | the SI constants of the field; the connection of the display is $A^{\mathrm{SI}}/\sqrt{\mu_0}$, so the $c$ of the curvature term stands in $\mu_0$ |
-| $\nu_m=mc$ | the wave number a quadratic term carries, an inverse length; the inverse Compton length, and never the mass itself |
+| $\mu_0=1/\epsilon_0$, $\epsilon_0$ | the SI constants of the field; the connection of the display is $A^{\mathrm{SI}}/\sqrt{\mu_0}$, so the speed of light of the curvature term stands in $\mu_0$ |
+| $\nu_m=m$ | the wave number a quadratic term carries, an inverse length; the inverse Compton length, and never the mass itself |
 | $g$ | a coupling of the display, a pure number |
 
 ## Further Reading

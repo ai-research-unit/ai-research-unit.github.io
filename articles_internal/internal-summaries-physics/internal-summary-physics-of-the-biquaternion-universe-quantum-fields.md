@@ -94,13 +94,13 @@ $$
 The derivation in the algebra uses the Rindler wedge $R=\{(r'_t,r_x):r_x>|r'_t|\}$, the hyperbolic coordinates
 
 $$
-x=\rho\cosh\eta,\qquad r'_t=\rho\sinh\eta,\qquad c\,d\tau=\rho\,d\eta,\qquad a=\frac{c^{2}}{\rho},
+x=\rho\cosh\eta,\qquad r'_t=\rho\sinh\eta,\qquad d\tau=\rho\,d\eta,\qquad a=\frac{1}{\rho},
 $$
 
 and the boost rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})=\exp(\frac{\theta_{\mathrm{rpd}}}{2}G_1)$ with $G_1=i\vec e_x\in\mathbb{B}_\Psi$. For the black hole the surface gravity is
 
 $$
-\kappa^{2}=-\tfrac12\Bigl[\varepsilon_{r'_t}\varepsilon_r\Bigl(\frac{c^{2}}{2}\frac{df}{dr}\Bigr)^{2}+\varepsilon_r\varepsilon_{r'_t}\Bigl(\frac{c^{2}}{2}\frac{df}{dr}\Bigr)^{2}\Bigr]
+\kappa^{2}=-\tfrac12\Bigl[\varepsilon_{r'_t}\varepsilon_r\Bigl(\frac{1}{2}\frac{df}{dr}\Bigr)^{2}+\varepsilon_r\varepsilon_{r'_t}\Bigl(\frac{1}{2}\frac{df}{dr}\Bigr)^{2}\Bigr]
 $$
 
 evaluated at the horizon, and the temperature follows. **The non-trivial claim.** The temperature is the period of the imaginary time circle, and the period is fixed by the algebra's boost parameter: the horizon is the place where the temporal unit degenerates, so the thermal circle is the *only* consistent continuation.

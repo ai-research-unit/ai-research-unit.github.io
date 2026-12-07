@@ -5,7 +5,7 @@
 
 **Claim.** For the inverse-square force $F(r)=-\kappa/r^{2}$ the orbit is a conic section with the force centre at a focus, $r(\theta)=p/(1+e\cos(\theta-\theta_0))$ with $p=L^{2}/(m\kappa)$ and eccentricity set by the energy, Kepler's three laws follow, and the Runge–Lenz vector $\vec A=\vec p\times\vec L-m\kappa\vec u_r$ is an extra conserved quantity special to the inverse square — one the algebra itself does not contain, living instead on phase space.
 
-**Symbols:** $\kappa$ the force constant ($GMm$ for gravity), $r$ radius, $V$ potential; $\vec F$ force, $\vec p=m\vec v$ momentum, $\vec L$ angular momentum, $\vec u_r=\vec r/r$ the unit radial vector; $m$ the reduced mass; $E$ energy, $L=\lvert\vec L\rvert$; $V_{\mathrm{eff}}$ the effective potential, $r_c$ the circular radius, $E_c$ its energy; $u=1/r$, $h=L/m$; $p$ the semi-latus rectum, $e$ the eccentricity, $\theta_0$ the orientation; $a,b$ semi-axes, $T$ the period; $\vec A$ the Runge–Lenz vector; $G$ the gravitational constant, $M$ the central mass; $r_t'=ct'$ the material time.
+**Symbols:** $\kappa$ the force constant ($GMm$ for gravity), $r$ radius, $V$ potential; $\vec F$ force, $\vec p=m\vec v$ momentum, $\vec L$ angular momentum, $\vec u_r=\vec r/r$ the unit radial vector; $m$ the reduced mass; $E$ energy, $L=\lvert\vec L\rvert$; $V_{\mathrm{eff}}$ the effective potential, $r_c$ the circular radius, $E_c$ its energy; $u=1/r$, $h=L/m$; $p$ the semi-latus rectum, $e$ the eccentricity, $\theta_0$ the orientation; $a,b$ semi-axes, $T$ the period; $\vec A$ the Runge–Lenz vector; $G$ the gravitational constant, $M$ the central mass; $r_t'=t'$ the material time.
 
 ## The Load-Bearing Ideas
 

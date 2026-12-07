@@ -3,11 +3,11 @@
 ----> <a href="../articles_physics/the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** The non-relativistic corner deletes pairs, so it has an upper edge: above $2m_ec^2=3.34\times10^{-23}$ the deleted antiparticle becomes real and the expansion is inapplicable, not merely inaccurate. It is the one corner in the corpus whose ceiling is a particle threshold rather than a matching scale.
+**Claim.** The non-relativistic corner deletes pairs, so it has an upper edge: above $2m_e=3.34\times10^{-23}$ the deleted antiparticle becomes real and the expansion is inapplicable, not merely inaccurate. It is the one corner in the corpus whose ceiling is a particle threshold rather than a matching scale.
 
 $$
 \boxed{\;
-2m_ec^{2}=3.34\times10^{-23},
+2m_e=3.34\times10^{-23},
 \qquad
 (Z\alpha)^{2}=5.3\times10^{-5}\ \text{below},
 \qquad
@@ -20,22 +20,22 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ### 1. The corner deletes a state
 
-The two-component reduction keeps the large components of the Dirac spinor and integrates out the small ones. The small components are the antiparticle. Below threshold they are virtual and expandable in $p/(m_ec)$; above threshold they are real and have nowhere to go.
+The two-component reduction keeps the large components of the Dirac spinor and integrates out the small ones. The small components are the antiparticle. Below threshold they are virtual and expandable in $p/(m_e)$; above threshold they are real and have nowhere to go.
 
 ### 2. The edge is a number
 
-A photon of energy $\omega$ can make an electron–positron pair when $\omega\ge2m_ec^2=3.34\times10^{-23}$. The corner
+A photon of energy $\omega$ can make an electron–positron pair when $\omega\ge2m_e=3.34\times10^{-23}$. The corner
 is used at $1.21\times10^{-25}$ and fails at $3.34\times10^{-23}$, a factor $2.8\times10^2$ in momentum. That wide window is why
-it is useful. The edge is not a matching scale: it is $2m_ec^{2}=3.34\times10^{-23}$, a particle threshold that no
+it is useful. The edge is not a matching scale: it is $2m_e=3.34\times10^{-23}$, a particle threshold that no
 choice of scheme can move.
 
 ### 3. Inapplicable is not inaccurate
 
-An asymptotic series at large coupling is inaccurate: it still has a value. A description without the relevant state is inapplicable: no order restores it. At $6.54\times10^{-20}$ the expansion parameter is $p/(m_ec)=3.9$, and the corner is being used where its parameter exceeds one.
+An asymptotic series at large coupling is inaccurate: it still has a value. A description without the relevant state is inapplicable: no order restores it. At $6.54\times10^{-20}$ the expansion parameter is $p/(m_e)=3.9$, and the corner is being used where its parameter exceeds one.
 
 ### 4. The three regimes
 
-| regime | energy | $p/(m_ec)$ | verdict |
+| regime | energy | $p/(m_e)$ | verdict |
 |---|---|---|---|
 | atomic | $4.44\times10^{-28}$ | $7.3\times10^{-3}$ | excellent |
 | hard below threshold | $3.27\times10^{-24}$ | $0.2$ | poor but applicable |
@@ -63,7 +63,7 @@ The Uehling contribution to the Lamb shift, about $-3.65\times10^{-36}$ of $1.43
 
 ### 7. The refusal
 
-The corner refuses resummation, because a series cannot restore a state; it refuses a matching at the threshold, because the relativistic theory already is that matching; and it refuses a universal ceiling, because the ceiling is $2m_\mu c^2=6.90\times10^{-21}$ for a muon and $1.16\times10^{-19}$ for a tau.
+The corner refuses resummation, because a series cannot restore a state; it refuses a matching at the threshold, because the relativistic theory already is that matching; and it refuses a universal ceiling, because the ceiling is $2m_\mu=6.90\times10^{-21}$ for a muon and $1.16\times10^{-19}$ for a tau.
 
 ## What Is Not Claimed
 
@@ -75,7 +75,7 @@ The corner refuses resummation, because a series cannot restore a state; it refu
 ## Five-Sentence Summary
 
 1. The non-relativistic corner deletes the antiparticle.
-2. The antiparticle becomes real at $2m_ec^2=3.34\times10^{-23}$.
+2. The antiparticle becomes real at $2m_e=3.34\times10^{-23}$.
 3. Below that energy the corner is excellent; above it the expansion parameter exceeds one and the description lacks a state.
 4. That makes the corner's ceiling a particle threshold, not a matching scale.
 5. The virtual pair still contributes below the edge, which is why the same $m_e$ is both a correction and a ceiling.

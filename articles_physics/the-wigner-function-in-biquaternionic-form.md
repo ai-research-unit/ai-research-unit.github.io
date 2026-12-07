@@ -139,24 +139,24 @@ The two marginals together are the statement that the Wigner element reproduces 
 
 ### The temporal slot
 
-The temporal moment carries the factor $i$ that the element's temporal slot carries, and the statement is clean once the $i$ is put in the right place. With $E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$ and $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$,
+The temporal moment carries the factor $i$ that the element's temporal slot carries, and the statement is clean once the $i$ is put in the right place. With $E=-\partial S_{\tilde\Xi}/\partial r'_t$ and $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$,
 
 $$
-\int d^{3}p\;\frac{E}{c}\,\tilde W_\Xi=\frac{E}{c}\,\rho_{\mathrm{num}},
+\int d^{3}p\;E\,\tilde W_\Xi=E\,\rho_{\mathrm{num}},
 \qquad
-J_{\Phi,t}=ic\gamma\rho_{\mathrm{num}}=\frac{iE}{mc^{2}}\,c\,\rho_{\mathrm{num}}=\frac{iE}{mc}\,\rho_{\mathrm{num}},
+J_{\Phi,t}=i\gamma\rho_{\mathrm{num}}=\frac{iE}{m}\,\rho_{\mathrm{num}},
 $$
 
-where $\gamma=E/(mc^{2})$ is the polar-form article's boost factor, so that $mJ_{\Phi,t}=iE\rho_{\mathrm{num}}/c$ and the moment and the current's temporal slot differ by the factor $-i$. So
+where $\gamma=E/m$ is the polar-form article's boost factor, so that $mJ_{\Phi,t}=iE\rho_{\mathrm{num}}$ and the moment and the current's temporal slot differ by the factor $-i$. So
 
 $$
-\int d^{3}p\;\frac{E}{c}\,\tilde W_\Xi=-i\,m\,J_{\Phi,t},
+\int d^{3}p\;E\,\tilde W_\Xi=-i\,m\,J_{\Phi,t},
 $$
 
-and the $-i$ is the element's own: the temporal slot of the current is imaginary because $v_{\Phi,t}=ic\gamma$, and the moment of the Wigner element is real because $E/c$ is real. Writing the two moments together,
+and the $-i$ is the element's own: the temporal slot of the current is imaginary because $v_{\Phi,t}=i\gamma$, and the moment of the Wigner element is real because $E$ is real. Writing the two moments together,
 
 $$
-\int d^{3}p\;\left(\frac{E}{c},\,\vec p\right)\tilde W_\Xi
+\int d^{3}p\;\left(E,\,\vec p\right)\tilde W_\Xi
 =m\left(-i\,J_{\Phi,t},\,\vec j\right),
 $$
 
@@ -164,7 +164,7 @@ which is the four-current with the $i$ where the corpus's letters put it. A read
 
 ### The check
 
-The marginals were checked numerically on a Gaussian packet, and the residuals are of the order of the grid error. With the position in units of $1/\nu_m$ and the momentum in units of $mc$, position width $\sigma=0.5$, mean position $x_0=0.3$ and mean momentum $p_0=1.7$, on a grid of $241$ positions, $301$ momenta and $2001$ relative coordinates spanning $\lvert s\rvert\le10$:
+The marginals were checked numerically on a Gaussian packet, and the residuals are of the order of the grid error. With the position in units of $1/\nu_m$ and the momentum in units of $m$, position width $\sigma=0.5$, mean position $x_0=0.3$ and mean momentum $p_0=1.7$, on a grid of $241$ positions, $301$ momenta and $2001$ relative coordinates spanning $\lvert s\rvert\le10$:
 
 | quantity | value |
 |---|---|
@@ -270,7 +270,7 @@ One clause about the dimension, because the box and the variance must be counted
 The identity is the bridge to the stress. The quantum potential is the term that modifies the mass shell in the corpus's polar form,
 
 $$
-\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2m\,Q_{\mathrm{qnt}},
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\,Q_{\mathrm{qnt}},
 $$
 
 and the variance is the spread of the Wigner distribution about the flow momentum. So the modification of the shell by the quantum potential is the statement that the fluid's momentum is the *mean* of a distribution whose width is not zero, and the amount by which the mean sits off the classical shell is set by that width. [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) reaches the same term from the stress and states that it is not a thermal pressure; the identification here is the phase-space statement of that sentence.
@@ -292,7 +292,7 @@ The two numerical values agree to about $2\times10^{-3}$, which is the accuracy 
 
 ### Negativity, and what it forbids
 
-**The Wigner element of a non-Gaussian pure state is negative somewhere, and the negativity is the precise sense in which the fluid picture is incomplete.** For the superposition $(\lvert0\rangle+\lvert1\rangle)/\sqrt2$ of the first two oscillator levels, with lengths in units of $1/\nu_m$, momenta in units of $mc$ and energies in units of $f_{\mathrm{frq}}$:
+**The Wigner element of a non-Gaussian pure state is negative somewhere, and the negativity is the precise sense in which the fluid picture is incomplete.** For the superposition $(\lvert0\rangle+\lvert1\rangle)/\sqrt2$ of the first two oscillator levels, with lengths in units of $1/\nu_m$, momenta in units of $m$ and energies in units of $f_{\mathrm{frq}}$:
 
 | quantity | value |
 |---|---|
@@ -339,7 +339,7 @@ $$
 =\lVert\tilde\Xi\rVert^{2}p_{\imath}=m\,j_{\imath},
 $$
 
-by the polar form's identity for the bracket; the scalar part is taken because the two orderings differ by a commutator whose scalar part vanishes. Its temporal moment is $\int d^{3}p\,(E/c)\tilde W_\Xi=-i\,m\,J_{\Phi,t}$, with the $i$ where the element's temporal slot puts it. The three moments together reproduce the polar form's four-current.
+by the polar form's identity for the bracket; the scalar part is taken because the two orderings differ by a commutator whose scalar part vanishes. Its temporal moment is $\int d^{3}p\,(E)\tilde W_\Xi=-i\,m\,J_{\Phi,t}$, with the $i$ where the element's temporal slot puts it. The three moments together reproduce the polar form's four-current.
 
 In a fixed unit element the element splits exactly, $\tilde W_\Xi=\bigl(W[a]+W[b]\bigr)+i\bigl(W[a,b]-W[b,a]\bigr)$ with $a=\lVert\tilde\Xi\rVert\cos(2\pi S_{\tilde\Xi})$ and $b=\lVert\tilde\Xi\rVert\sin(2\pi S_{\tilde\Xi})$ the two quadratures, so the real part is the phase-space image of the density and the imaginary part the phase-space image of the quadrature correlation. A rotating unit adds rotor gradients at first order in the offset, which is the Wigner picture of the spin-half-fluid article's statement that the vorticity is sourced by rotor gradients.
 
@@ -360,9 +360,9 @@ The classical limit is the fluid: $\tilde W_\Xi\to\rho_{\mathrm{num}}\delta^{3}(
 | $r$, $\vec s$ | Position and relative coordinate; the offsets are $\pm\vec s/2$ |
 | $\vec p$, $p_{\imath}$ | Momentum, the transform variable, and its components |
 | $\frac{1}{2\pi}$ | the unit of action; $h=1$ |
-| $m$, $c$ | Mass and speed of light in the medium |
-| $E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$ | Energy; $r'_t$ is the temporal coordinate, a length |
-| $\tilde J_\Phi=ic\rho_{\mathrm{num}}E/(mc^{2})\,e_t+\vec j$ | Four-current of the polar form |
+| $m$ | Mass |
+| $E=-\partial S_{\tilde\Xi}/\partial r'_t$ | Energy; $r'_t$ is the temporal coordinate, a length |
+| $\tilde J_\Phi=i\rho_{\mathrm{num}}E/m\,e_t+\vec j$ | Four-current of the polar form |
 | $j_{\imath}=\rho_{\mathrm{num}}p_{\imath}/m$ | Current density |
 | $\mathrm{Sc}$ | Scalar part |
 | $\langle\ \rangle_{\natural}$ | Quaternionic norm |

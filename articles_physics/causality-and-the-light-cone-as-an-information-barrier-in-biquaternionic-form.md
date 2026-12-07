@@ -14,7 +14,7 @@ The interval $\langle\tilde{Q}_{qp}\rangle_{\natural}$ classifies each pair of e
 - the interval is invariant under the rotor conjugation, so no element of the Lorentz group can move a displacement from one causal class to another, and the invariant strata are the orbits of the restricted group;
 - the complement of the cone has exactly three connected components, so a continuous worldline crosses from the future to the past or to the spacelike region only through the cone;
 - the causal relation is a partial order, with transitivity proved by the triangle inequality in the algebra;
-- the contraction of two future timelike four-velocities bounds the relative Lorentz factor below by unity, so no two observers can have a relative speed at or above $c$;
+- the contraction of two future timelike four-velocities bounds the relative Lorentz factor below by unity, so no two observers can have a relative speed at or above $1$;
 - the boosts form a one-parameter family with additive rapidity $\theta_{\mathrm{rpd}}$ and velocity $\beta=\tanh\theta_{\mathrm{rpd}}$, so the barrier at $\beta=1$ lies at infinite rapidity and is not attained by any finite composition;
 - a causal bijection of Minkowski space is a Lorentz transformation composed with a translation and a positive dilation, so the cone and its time orientation characterize the relativity group rather than merely being preserved by it.
 
@@ -32,10 +32,10 @@ $$
 \tilde R_\Phi = i r'_{t}\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,
 $$
 
-with $r'_t, r_x, r_y, r_z \in \mathbb{R}$ and $c$ the local speed of light. The scalar part is purely imaginary and the vector part is real, so $\tilde R_\Phi \in \mathbb{B}_{\Phi}$. The displacement from an event $p$ to an event $q$ is
+with $r'_t, r_x, r_y, r_z \in \mathbb{R}$ and the speed of light one. The scalar part is purely imaginary and the vector part is real, so $\tilde R_\Phi \in \mathbb{B}_{\Phi}$. The displacement from an event $p$ to an event $q$ is
 
 $$
-\tilde{Q}_{qp} = \tilde{Q}_q - \tilde{Q}_p = ic\,\delta r'_t\,e_t + \delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),
+\tilde{Q}_{qp} = \tilde{Q}_q - \tilde{Q}_p = i\,\delta r'_t\,e_t + \delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),
 \qquad
 \delta r'_t = r'_{t,q} - r'_{t,p}, \quad \delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = x_q\,\vec e_x+y_q\,\vec e_y+z_q\,\vec e_z - (x_p\,\vec e_x+y_p\,\vec e_y+z_p\,\vec e_z),
 $$
@@ -43,16 +43,16 @@ $$
 and its biquaternion norm is the invariant interval
 
 $$
-\boxed{\;\langle\tilde{Q}_{qp}\rangle_{\natural} = \tilde{Q}_{qp}\tilde{Q}^{\natural}_{qp} = (ic\,\delta r'_t)^2 + |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)|^2 = -c^2(\delta r'_t)^2 + |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)|^2\;}
+\boxed{\;\langle\tilde{Q}_{qp}\rangle_{\natural} = \tilde{Q}_{qp}\tilde{Q}^{\natural}_{qp} = (i\,\delta r'_t)^2 + |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)|^2 = -(\delta r'_t)^2 + |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)|^2\;}
 $$
 
 The minus sign in the time–time term is the algebraic consequence of $i^2 = -1$; it is not an independent postulate of the metric. The time orientation of the displacement is carried by the scalar projection,
 
 $$
-\mathrm{Sc}(\tilde{Q}_{qp}) = ic\,\delta r'_t ,
+\mathrm{Sc}(\tilde{Q}_{qp}) = i\,\delta r'_t ,
 $$
 
-so $\delta r'_t$ is recovered as $\mathrm{Im}\,\mathrm{Sc}(\tilde{Q}_{qp})/c$, and the sign of $\delta r'_t$ is the sign of $\mathrm{Im}\,\mathrm{Sc}(\tilde{Q}_{qp})$.
+so $\delta r'_t$ is recovered as $\mathrm{Im}\,\mathrm{Sc}(\tilde{Q}_{qp})$, and the sign of $\delta r'_t$ is the sign of $\mathrm{Im}\,\mathrm{Sc}(\tilde{Q}_{qp})$.
 
 ### The Three Classes of Separation
 
@@ -82,7 +82,7 @@ The vanishing set of the biquaternion norm on the material sector is the double 
 
 $$
 \mathcal{Z} = \{\, \tilde{Q}_1 \in \mathbb{B}_{\Phi} : \tilde{Q}_1 \ne 0,\ \langle\tilde{Q}_1\rangle_{\natural} = 0 \,\}
-= \{\, i r'_{t}\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z : |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z| = c\,|r'_t| \,\},
+= \{\, i r'_{t}\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z : |r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z| = |r'_t| \,\},
 $$
 
 the light cone of Minkowski space. The companion article *The Light Cone as the Biquaternion Zero-Divisor Cone* proves the following, and it is quoted here rather than repeated.
@@ -148,7 +148,7 @@ The causal order of a physical theory must be transitive: if a signal can pass f
 Write a future-directed nonspacelike displacement in the form
 
 $$
-\tilde{Q}_1 = i\alpha_1\,e_t + \vec Q_1, \qquad \alpha_1 = c\,\delta r'_{t,1} > 0, \qquad |\vec Q_1| \le \alpha_1,
+\tilde{Q}_1 = i\alpha_1\,e_t + \vec Q_1, \qquad \alpha_1 = \delta r'_{t,1} > 0, \qquad |\vec Q_1| \le \alpha_1,
 $$
 
 the last inequality being $\langle\tilde{Q}_1\rangle_{\natural} = -\alpha_1^2 + |\vec Q_1|^2 \le 0$. Let $\tilde{Q}_2 = i\alpha_2\,e_t + \vec Q_2$ be a second such displacement. Then
@@ -180,23 +180,23 @@ The order is also antisymmetric. If $p \preceq q$ and $q \preceq p$ then $\delta
 The causal order is between events. A second barrier stands between observers, and it is expressed by the four-velocity biquaternion. For an observer with velocity $\vec v$, the four-velocity is
 
 $$
-\tilde{V}_{\Phi} = \gamma\left(ic\,e_t + \vec v\right),
+\tilde{V}_{\Phi} = \gamma\left(i\,e_t + \vec v\right),
 \qquad
 \gamma = \left(1 - \vec v^{2}\right)^{-1/2},
 \qquad
-\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2,
+\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1,
 $$
 
 as in the companion article *Relativistic Mechanics in Biquaternionic Form*. For two observers with four-velocities $\tilde{V}_{\Phi,1}, \tilde{V}_{\Phi,2}$, the contraction
 
 $$
-\boxed{\;-\,\frac{1}{c^2}\,\mathrm{Sc}\!\left(\tilde{V}_{\Phi,1}\tilde{V}_{\Phi,2}^{\natural}\right)
+\boxed{\;-\,\mathrm{Sc}\!\left(\tilde{V}_{\Phi,1}\tilde{V}_{\Phi,2}^{\natural}\right)
 = \gamma_1\gamma_2\left(1 - \vec v_1\cdot\vec v_2\right)
 = \gamma_1\gamma_2\left(1 - \beta_1\beta_2\cos\theta\right)
 \equiv \gamma_{\mathrm{rel}}\;}
 $$
 
-is the Lorentz factor of their relative motion, where $\beta_i = |\vec v_i|/c$ and $\theta$ is the angle between the two velocities. The computation is the direct product of the two four-velocities in the coefficient representation; it uses $\tilde{V}_{\Phi,2}^{\natural} = \gamma_2(ic\,e_t - \vec v_2)$ and $\mathrm{Sc}((ic\,e_t+\vec v_1)\cdot(ic\,e_t-\vec v_2)) = -c^2 + \vec v_1\cdot\vec v_2$. The result is frame-independent because it is built from the invariant biquaternion norm, as it must be.
+is the Lorentz factor of their relative motion, where $\beta_i = |\vec v_i|$ and $\theta$ is the angle between the two velocities. The computation is the direct product of the two four-velocities in the coefficient representation; it uses $\tilde{V}_{\Phi,2}^{\natural} = \gamma_2(i\,e_t - \vec v_2)$ and $\mathrm{Sc}((i\,e_t+\vec v_1)\cdot(i\,e_t-\vec v_2)) = -1 + \vec v_1\cdot\vec v_2$. The result is frame-independent because it is built from the invariant biquaternion norm, as it must be.
 
 ### The Inequality That Makes the Barrier
 
@@ -229,32 +229,32 @@ $$
 Hence $\gamma_{\mathrm{rel}} \ge 1$, and equality holds only if $\beta_1 = \beta_2$ and $\theta = 0$, that is only if $\vec v_1 = \vec v_2$. Since the relative speed is
 
 $$
-v_{\mathrm{rel}} = c\sqrt{1 - \gamma_{\mathrm{rel}}^{-2}},
+v_{\mathrm{rel}} = \sqrt{1 - \gamma_{\mathrm{rel}}^{-2}},
 $$
 
-the inequality says $v_{\mathrm{rel}} < c$ for every pair of distinct observers, with $v_{\mathrm{rel}} = 0$ for coincident velocities. The contraction of two future timelike four-velocities is bounded above by $-c^2$, and the bound is attained only in the rest frame common to both. No pair of observers can be in relative motion at the speed of light or beyond, and the bound is an algebraic consequence of the biquaternion norm rather than an extra dynamical assumption.
+the inequality says $v_{\mathrm{rel}} < 1$ for every pair of distinct observers, with $v_{\mathrm{rel}} = 0$ for coincident velocities. The contraction of two future timelike four-velocities is bounded above by $-1$, and the bound is attained only in the rest frame common to both. No pair of observers can be in relative motion at the speed of light or beyond, and the bound is an algebraic consequence of the biquaternion norm rather than an extra dynamical assumption.
 
 ### Two Evaluations
 
-The formula and its bound are worth checking on the two configurations in which the answer is fixed by symmetry. For $\vec v_1 = 0.6c\,\vec u_x$ and $\vec v_2 = 0.8c\,\vec u_x$, collinear,
+The formula and its bound are worth checking on the two configurations in which the answer is fixed by symmetry. For $\vec v_1 = 0.6\,\vec u_x$ and $\vec v_2 = 0.8\,\vec u_x$, collinear,
 
 $$
 \gamma_{\mathrm{rel}} = \gamma_1\gamma_2(1-\beta_1\beta_2) = \frac{5}{4}\cdot\frac{5}{3}\left(1-\frac{12}{25}\right) = \frac{25}{12}\cdot\frac{13}{25} = \frac{13}{12} \approx 1.0833333,
 $$
 
-giving $v_{\mathrm{rel}} = c\sqrt{1-(12/13)^2} = \frac{5}{13}c \approx 0.3846154\,c$, which is the velocity-subtraction value $(0.8-0.6)/(1-0.48)c$. For $\vec v_1 = 0.6c\,\vec u_x$ and $\vec v_2 = 0.6c\,\vec u_y$, orthogonal and of equal speed, $\cos\theta = 0$ and
+giving $v_{\mathrm{rel}} = \sqrt{1-(12/13)^2} = \frac{5}{13} \approx 0.3846154$, which is the velocity-subtraction value $(0.8-0.6)/(1-0.48)$. For $\vec v_1 = 0.6\,\vec u_x$ and $\vec v_2 = 0.6\,\vec u_y$, orthogonal and of equal speed, $\cos\theta = 0$ and
 
 $$
 \gamma_{\mathrm{rel}} = \gamma_1\gamma_2 = \left(\frac{5}{4}\right)^2 = \frac{25}{16} = 1.5625,
 \qquad
-v_{\mathrm{rel}} = c\sqrt{1-\frac{256}{625}} = \frac{\sqrt{369}}{25}\,c \approx 0.7683749\,c .
+v_{\mathrm{rel}} = \sqrt{1-\frac{256}{625}} = \frac{\sqrt{369}}{25} \approx 0.7683749 .
 $$
 
-This is the equal-rapidity orthogonal instance worked in the companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*, which obtains the same $0.7683749\,c$ both as the composed speed $c\tanh\theta_{\mathrm{rpd}}$ of the product rotor and from the velocity-addition formula applied twice. For equal orthogonal rapidities the relative speed and the composed speed coincide, $\gamma_{\mathrm{rel}} = \cosh\theta_{\mathrm{rpd}}$, so the agreement of the invariant contraction with the explicitly composed rotor is a check on the sign and direction conventions of the boost.
+This is the equal-rapidity orthogonal instance worked in the companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*, which obtains the same $0.7683749$ both as the composed speed $\tanh\theta_{\mathrm{rpd}}$ of the product rotor and from the velocity-addition formula applied twice. For equal orthogonal rapidities the relative speed and the composed speed coincide, $\gamma_{\mathrm{rel}} = \cosh\theta_{\mathrm{rpd}}$, so the agreement of the invariant contraction with the explicitly composed rotor is a check on the sign and direction conventions of the boost.
 
 ## The Rapidity Barrier
 
-The barrier at $v = c$ has a second, group-theoretic expression, and it is the one that shows why the speed of light is unreachable rather than merely unexceeded. A boost is generated by the Hermitian unit-norm biquaternion
+The barrier at $v = 1$ has a second, group-theoretic expression, and it is the one that shows why the speed of light is unreachable rather than merely unexceeded. A boost is generated by the Hermitian unit-norm biquaternion
 
 $$
 \tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u,
@@ -276,7 +276,7 @@ $$
 as verified in the companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*. The corresponding velocities compose by the hyperbolic addition law
 
 $$
-w = c\tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2})
+w = \tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2})
 = \frac{v_1+v_2}{1+v_1v_2} .
 $$
 
@@ -292,7 +292,7 @@ $$
 1 - \tanh\theta_{\mathrm{rpd}} = \frac{2}{\exp(2\theta_{\mathrm{rpd}})+1} \;\longrightarrow\; 0 .
 $$
 
-A finite composition of boosts has a finite total rapidity $\theta_{\mathrm{rpd},1}+\cdots+\theta_{\mathrm{rpd},n}$, hence a speed strictly below $c$; to reach the cone one would need an infinite rapidity, and no finite sequence of subluminal operations supplies it. This is the sense in which the light cone lies at infinity in the group parameter. The barrier is not a ceiling that a process approaches and stops at; it is a limit that is approached but never attained, and the group is non-compact precisely because its boost parameter is unbounded. The check is elementary: composing the subluminal speed $\beta = 0.9$ with itself $n$ times in the hyperbolic sense gives $\beta_n = \tanh(n\,\mathrm{atanh}\,0.9)$, for which $1-\beta_n \approx 2\exp(-2n\,\mathrm{atanh}\,0.9)$; at $n = 5$ the deficit is $8.08\times10^{-7}$, at $n = 10$ it is $3.26\times10^{-13}$, and it remains positive for every finite $n$, becoming indistinguishable from zero in double precision only when the deficit falls below the representable range, near $n = 13$.
+A finite composition of boosts has a finite total rapidity $\theta_{\mathrm{rpd},1}+\cdots+\theta_{\mathrm{rpd},n}$, hence a speed strictly below $1$; to reach the cone one would need an infinite rapidity, and no finite sequence of subluminal operations supplies it. This is the sense in which the light cone lies at infinity in the group parameter. The barrier is not a ceiling that a process approaches and stops at; it is a limit that is approached but never attained, and the group is non-compact precisely because its boost parameter is unbounded. The check is elementary: composing the subluminal speed $\beta = 0.9$ with itself $n$ times in the hyperbolic sense gives $\beta_n = \tanh(n\,\mathrm{atanh}\,0.9)$, for which $1-\beta_n \approx 2\exp(-2n\,\mathrm{atanh}\,0.9)$; at $n = 5$ the deficit is $8.08\times10^{-7}$, at $n = 10$ it is $3.26\times10^{-13}$, and it remains positive for every finite $n$, becoming indistinguishable from zero in double precision only when the deficit falls below the representable range, near $n = 13$.
 
 The same bound appears in the contraction of a null wavevector with an observer, treated in the companion article *Exercise: The Relativistic Doppler Effect*: the measured frequency $-\mathrm{Sc}(\tilde P_{\Phi}\tilde{V}_{\Phi}^{\natural})$ is strictly positive for every future timelike $\tilde{V}_{\Phi}$ and every future null $\tilde P_{\Phi}$, so a light signal cannot be brought to zero frequency by a change of observer. The impossibility of bringing that contraction to zero, the impossibility of closing the relative-velocity deficit, and the vanishing of $\langle\tilde P_{\Phi}\rangle_{\natural}$ are three faces of the same cone.
 
@@ -312,12 +312,12 @@ $$
 \Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= \partial^2/\partial R_{1t}^2 + \Delta_\Phi,
 $$
 
-the series' d'Alembertian. For a wave whose phase is the scalar $s = \mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural}) = -\omega r'_t/c + 2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, the chain rule gives the corpus identity
+the series' d'Alembertian. For a wave whose phase is the scalar $s = \mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural}) = -\omega r'_t + 2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, the chain rule gives the corpus identity
 
 $$
 \Box_\Phi f(s) = \langle\tilde P_{\Phi}\rangle_{\natural}\,\frac{d^2f}{ds^2}(s),
 \qquad
-\langle\tilde P_{\Phi}\rangle_{\natural} = -\frac{\omega^2}{c^2} + |2\pi\vec\nu_\Phi|^2,
+\langle\tilde P_{\Phi}\rangle_{\natural} = -\omega^2 + |2\pi\vec\nu_\Phi|^2,
 $$
 
 because $s$ is linear and $\Box_\Phi s = 0$. The exponential $\exp(s)$ is therefore an eigenfunction with eigenvalue $\langle\tilde P_{\Phi}\rangle_{\natural}$, and the oscillatory positive-frequency wave $\exp(is)$ has eigenvalue $-\langle\tilde P_{\Phi}\rangle_{\natural}$, the two differing by the overall sign that leaves the kernel unchanged. In either case the characteristic variety, the set on which the symbol vanishes, is exactly the null cone $\mathcal{Z}$. The cone is therefore the characteristic cone of the algebra's own wave operator, and the companion article *The Light Cone as the Biquaternion Zero-Divisor Cone* records the equivalent zero-divisor statement.
@@ -360,13 +360,13 @@ $J_{+}(p)$ and $J_{-}(p)$ are the **causal future** and **causal past** of $p$, 
 
 The information-theoretic content is the following pair of statements.
 
-**What can be exchanged.** A signal emitted at $p$ can be received exactly at the events of $J_{+}(p)$. Within that set the delay is bounded below by the straight-line light travel time, $\delta r'_t \ge |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)|/c$, with equality exactly for a null displacement. For two events in $J_{+}(p)$ the relay of the transitivity section shows that a chain of causal segments is again a causal segment, so the reachable set is closed under relays. Nothing in this statement distinguishes one interaction from another: the reachable set is fixed by the causal order alone.
+**What can be exchanged.** A signal emitted at $p$ can be received exactly at the events of $J_{+}(p)$. Within that set the delay is bounded below by the straight-line light travel time, $\delta r'_t \ge |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, with equality exactly for a null displacement. For two events in $J_{+}(p)$ the relay of the transitivity section shows that a chain of causal segments is again a causal segment, so the reachable set is closed under relays. Nothing in this statement distinguishes one interaction from another: the reachable set is fixed by the causal order alone.
 
 **What cannot be exchanged.** No admissible signal connects $p$ to any event of $E(p)$. A process that starts inside the cone and is built from continuous causal steps remains inside the cone, as the connectivity and invariance arguments of the preceding sections show, so it cannot arrive at a spacelike-separated event. Equivalently, an influence that reached $E(p)$ would have to leave the cone at some intermediate event, which is the negation of the causal postulate.
 
 The honest qualification is that the second statement is a physical postulate, not a theorem of the algebra. The algebra contains spacelike elements of $\mathbb{B}_{\Phi}$ with $N > 0$, and it assigns them an inverse and a well-defined norm; it does not by itself exclude a process that propagates on them. What the algebra does is fix the structure on which the postulate is imposed: the three invariant strata, the partial order, the relative-velocity bound and the characteristic cone. Given the postulate that physical signals travel on or inside the cone, the barrier is then complete: the elsewhere is informationally inert, the cone is its boundary, and no change of frame moves the boundary. The sharpness of the barrier is the sharpness of the postulate, and the clean separation of the two — the algebra's invariant structure on the one hand, the causal postulate on the other — is the contribution of the biquaternion interpretation.
 
-There is no corresponding barrier for observers at a single event: two observers may coincide at an event and separate thereafter, and each later event of either worldline lies in the causal future of that coincidence, though events on the two worldlines after the coincidence need not be causally related to one another. The barrier is between events and between velocities, not between observers as such. What the relative-velocity bound adds is that the relative speed of the two observers remains below $c$, and no finite sequence of frame changes can make it reach $c$.
+There is no corresponding barrier for observers at a single event: two observers may coincide at an event and separate thereafter, and each later event of either worldline lies in the causal future of that coincidence, though events on the two worldlines after the coincidence need not be causally related to one another. The barrier is between events and between velocities, not between observers as such. What the relative-velocity bound adds is that the relative speed of the two observers remains below $1$, and no finite sequence of frame changes can make it reach $1$.
 
 The conventions and the results taken over from the relativity series are those of the following companion articles:
 
@@ -386,7 +386,7 @@ The conventions and the results taken over from the relativity series are those 
 
 The causal structure of the material sector $\mathbb{B}_{\Phi}$ is the structure of the biquaternion norm $\langle\tilde{Q}_1\rangle_{\natural} = \tilde{Q}_1\tilde{Q}_1^{\natural}$ and of its vanishing set, the light cone.
 
-1. **The interval and its sign.** For the displacement $\tilde{Q}_{qp} = ic\,\delta r'_t\,e_t + \delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, the interval is $\langle\tilde{Q}_{qp}\rangle_{\natural} = -c^2(\delta r'_t)^2 + |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)|^2$, and its sign divides Minkowski space into the spacelike, null and timelike regions. The null set is the light cone, which the companion article *The Light Cone as the Biquaternion Zero-Divisor Cone* identifies with the material-sector part of the zero-divisor set of the algebra.
+1. **The interval and its sign.** For the displacement $\tilde{Q}_{qp} = i\,\delta r'_t\,e_t + \delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$, the interval is $\langle\tilde{Q}_{qp}\rangle_{\natural} = -(\delta r'_t)^2 + |\delta(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)|^2$, and its sign divides Minkowski space into the spacelike, null and timelike regions. The null set is the light cone, which the companion article *The Light Cone as the Biquaternion Zero-Divisor Cone* identifies with the material-sector part of the zero-divisor set of the algebra.
 
 2. **The causal order.** The relation $p \preceq q$, defined by $\langle\tilde{Q}_{qp}\rangle_{\natural} \le 0$ with $\delta r'_t \ge 0$, is a partial order. Transitivity follows from the triangle inequality: a sum of future-directed nonspacelike displacements is future-directed nonspacelike, with equality in $\langle\cdot\rangle_{\natural}$ only for null segments that are parallel and equally oriented.
 
@@ -394,7 +394,7 @@ The causal structure of the material sector $\mathbb{B}_{\Phi}$ is the structure
 
 4. **The topological barrier.** The complement of the cone has three connected components, and $\langle\cdot\rangle_{\natural}$ can change sign along a continuous path only at the cone. A continuous causal process therefore reaches the elsewhere only by leaving the cone.
 
-5. **The relative-velocity barrier.** The invariant contraction of two future timelike four-velocities satisfies $-\mathrm{Sc}(\tilde{V}_{\Phi,1}\tilde{V}_{\Phi,2}^{\natural})/c^2 = \gamma_1\gamma_2(1-\beta_1\beta_2\cos\theta) = \gamma_{\mathrm{rel}} \ge 1$, with equality only for equal velocities; the relative speed is strictly below $c$.
+5. **The relative-velocity barrier.** The invariant contraction of two future timelike four-velocities satisfies $-\mathrm{Sc}(\tilde{V}_{\Phi,1}\tilde{V}_{\Phi,2}^{\natural}) = \gamma_1\gamma_2(1-\beta_1\beta_2\cos\theta) = \gamma_{\mathrm{rel}} \ge 1$, with equality only for equal velocities; the relative speed is strictly below $1$.
 
 6. **The rapidity barrier.** Boosts compose additively in rapidity, $\beta = \tanh\theta_{\mathrm{rpd}}$, so the barrier $\beta = 1$ lies at $\theta_{\mathrm{rpd}} = \infty$ and is attained by no finite composition.
 
@@ -413,7 +413,6 @@ The information-theoretic interpretation is that $J_{+}(p)$ is the set of events
 | $\mathbb{B}_{\Psi}$ | Hermitian subspace (informational sector) |
 | $e_t=1,\vec e_x,\vec e_y,\vec e_z$ | Quaternion basis, $\vec e_{\imath}^2=-e_t$ |
 | $i$ | Central scalar imaginary, $i^2=-1$ |
-| $c$, $c_0$ | Speed of light in the medium, and in vacuum |
 | $\tilde{Q}_1^{\natural}$, $\bar{\tilde{Q}_1}$, $\tilde{Q}_1^{*} = \overline{\tilde{Q}_1^{\natural}}$ | Quaternion, complex and Hermitian conjugation |
 | $\tilde R_\Phi = i r'_{t}\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Material four-position |
 | $\tilde{Q}_{qp} = \tilde{Q}_q - \tilde{Q}_p$ | Displacement from $p$ to $q$ |
@@ -425,10 +424,10 @@ The information-theoretic interpretation is that $J_{+}(p)$ is the set of events
 | $J_{+}(p)$, $J_{-}(p)$, $E(p)$ | Causal future, causal past, and elsewhere of $p$ |
 | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$, $\langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural}=e_t$ | Boost rotor (unit-norm biquaternion) |
 | $\tilde R_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ | Rotor conjugation |
-| $\tilde{V}_{\Phi} = \gamma(ic\,e_t+\vec v)$, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ | Four-velocity |
-| $\beta = |\vec v|/c$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |
+| $\tilde{V}_{\Phi} = \gamma(i\,e_t+\vec v)$, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-1$ | Four-velocity |
+| $\beta = |\vec v|$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |
 | $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=\beta$ | Rapidity |
-| $\gamma_{\mathrm{rel}} = \gamma_1\gamma_2(1-\beta_1\beta_2\cos\theta)$ | Relative Lorentz factor, $= -\mathrm{Sc}(\tilde{V}_{\Phi,1}\tilde{V}_{\Phi,2}^{\natural})/c^2$ |
+| $\gamma_{\mathrm{rel}} = \gamma_1\gamma_2(1-\beta_1\beta_2\cos\theta)$ | Relative Lorentz factor, $= -\mathrm{Sc}(\tilde{V}_{\Phi,1}\tilde{V}_{\Phi,2}^{\natural})$ |
 | $\tilde\nabla_\Phi, (\tilde\nabla_\Phi)^{\natural}$ | Biquaternionic gradient and its conjugate |
 | $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= \partial^2/\partial R_{1t}^2+\Delta_\Phi$ | d'Alembertian, series convention |
 | $SO^+(1,3)\cong SL(2,\mathbb{C})/\{\pm e_t\}$ | Restricted Lorentz group |

@@ -28,7 +28,7 @@ The corpus's whole wave-number notation rests on that one centrality, and two st
 | object | $\tilde\Xi^{\dagger}\tilde\Xi$ | $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ |
 | what it is | the Hermitian form | the quaternion norm |
 | on the state module | positive definite | identically zero |
-| differential statement | $c\,\partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec J=0$ | $(\Box_\Phi-4\pi^2\nu_m^2)\tilde F=0$ |
+| differential statement | $\partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec J=0$ | $(\Box_\Phi-4\pi^2\nu_m^2)\tilde F=0$ |
 | transformed statement | $\omega\tilde\rho-2\pi\vec\nu_\Phi\cdot\tilde{\vec J}=0$ | $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^2$ |
 | what it names | a conserved count | a fixed surface |
 | what it counts | particles | wave crests |
@@ -40,7 +40,7 @@ Read together, the table is the duality: one form gives a number conserved in sp
 
 ### 3. The switch, in one step
 
-Transforming the continuity equation in space and time, with the corpus's plane wave $\exp(i(2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t/c))$, gives $c\partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec J=0\mapsto-i\omega\tilde\rho+2\pi i\vec\nu_\Phi\cdot\tilde{\vec J}=0\iff\omega\tilde\rho-2\pi\vec\nu_\Phi\cdot\tilde{\vec J}=0$. The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, hence real; the image carries $\omega$, not $\nu_t^{\prime}$, since $\nu_t^{\prime}=\omega/(2\pi c)$ and the $c$ in front of the derivative is what turns it into $\omega$.
+Transforming the continuity equation in space and time, with the corpus's plane wave $\exp(i(2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t))$, gives $\partial_{r'_t}\rho+\vec\nabla_\Phi\cdot\vec J=0\mapsto-i\omega\tilde\rho+2\pi i\vec\nu_\Phi\cdot\tilde{\vec J}=0\iff\omega\tilde\rho-2\pi\vec\nu_\Phi\cdot\tilde{\vec J}=0$. The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, hence real; the image carries $\omega$, not $\nu_t^{\prime}$, since $\nu_t^{\prime}=\omega/(2\pi)$ and the derivative is what turns it into $\omega$.
 
 The derivative has become a dot product: the four-current is orthogonal to the four-wave-number in the metric $(+1,-1,-1,-1)$ at each point of wave-number space. And $(\Box_\Phi-4\pi^2\nu_m^2)\tilde F=0\mapsto(-4\pi^2\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}-4\pi^2\nu_m^2)\tilde F=0$: the operator becomes a number that multiplies rather than differentiates, and on shell the bracket vanishes and the equation holds for every $\tilde F$ — the algebraic form of "the field is a superposition of on-shell plane waves".
 
@@ -48,11 +48,11 @@ Neither image is an equation for the state alone, because the transform of $\rho
 
 ### 4. The Schrödinger case, and the one place the wave arm is not a level set
 
-With $\frac{1}{2\pi}=mc/(2\pi\nu_m)$ and $r'_t=ct$, the corpus's $\frac{i}{2\pi}c\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ becomes, for a constant potential, $\frac{i}{2\pi}\partial_t\Xi_{\mathrm{wfn}}=-\frac{c}{8\pi^2\nu_m}\vec\nabla_\Phi^2\Xi_{\mathrm{wfn}}+V\Xi_{\mathrm{wfn}}\mapsto f_{\mathrm{frq}}=\frac{\nu_\Phi^2}{2m}+V$, and dividing by $\frac{1}{2\pi}$ leaves $E=p^2/(2m)+V$ with $E=f_{\mathrm{frq}}$ and $p=\nu_\Phi$.
+With $\frac{1}{2\pi}=m/(2\pi\nu_m)$ and $r'_t=t$, the corpus's $\frac{i}{2\pi}\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ becomes, for a constant potential, $\frac{i}{2\pi}\partial_t\Xi_{\mathrm{wfn}}=-\frac{1}{8\pi^2\nu_m}\vec\nabla_\Phi^2\Xi_{\mathrm{wfn}}+V\Xi_{\mathrm{wfn}}\mapsto f_{\mathrm{frq}}=\frac{\nu_\Phi^2}{2m}+V$, and dividing by $\frac{1}{2\pi}$ leaves $E=p^2/(2m)+V$ with $E=f_{\mathrm{frq}}$ and $p=\nu_\Phi$.
 
-The bookkeeping: the corpus counts energy from the rest energy, so $\nu_t^{\prime}-\nu_m-\frac{\nu_\Phi^2}{2\nu_m}=0\iff E-mc^2=\frac{p^2}{2m}+V$, obtained by dividing the rest clock out with $e^{i\theta_{\mathrm{pha}}}=e^{-i\theta_{\mathrm{rst}}}\chi$ and $\theta_{\mathrm{rst}}=2\pi\nu_mr'_t$.
+The bookkeeping: the corpus counts energy from the rest energy, so $\nu_t^{\prime}-\nu_m-\frac{\nu_\Phi^2}{2\nu_m}=0\iff E-m=\frac{p^2}{2m}+V$, obtained by dividing the rest clock out with $e^{i\theta_{\mathrm{pha}}}=e^{-i\theta_{\mathrm{rst}}}\chi$ and $\theta_{\mathrm{rst}}=2\pi\nu_mr'_t$.
 
-This is the one place where the wave arm is not a level set of a norm: the symbol is affine — one term linear in $\nu_t^{\prime}$ beside a term quadratic in $\nu_\Phi$ — while every quaternion norm is homogeneous of degree two in all four slots. The relation is true of a classical particle, a plane wave and every mode of the quantum field; what distinguishes the quantum case is not the relation but what it constrains. The relativistic case is the same move with a different symbol: $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi=0$ gives $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^2\iff\nu_t^{\prime2}-\nu_\Phi^2=\nu_m^2$, and with $\nu_t^{\prime}=\frac{E}{c}$ and $\vec\nu_\Phi=\vec p$ this is $\frac{E^2}{c^2}-|\vec p|^2=m^2c^2$, nothing expanded and no limit taken.
+This is the one place where the wave arm is not a level set of a norm: the symbol is affine — one term linear in $\nu_t^{\prime}$ beside a term quadratic in $\nu_\Phi$ — while every quaternion norm is homogeneous of degree two in all four slots. The relation is true of a classical particle, a plane wave and every mode of the quantum field; what distinguishes the quantum case is not the relation but what it constrains. The relativistic case is the same move with a different symbol: $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi=0$ gives $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^2\iff\nu_t^{\prime2}-\nu_\Phi^2=\nu_m^2$, and with $\nu_t^{\prime}=E$ and $\vec\nu_\Phi=\vec p$ this is $E^2-|\vec p|^2=m^2$, nothing expanded and no limit taken.
 
 ### 5. Where the transcription stops, and the accuracy it reaches
 

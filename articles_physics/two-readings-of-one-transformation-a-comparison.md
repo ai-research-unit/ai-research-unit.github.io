@@ -29,7 +29,7 @@ $$
 \text{informational:}\quad \tilde{Ϛ}_\Psi\longmapsto\tilde U\tilde{Ϛ}_\Psi\tilde U^{*}.
 $$
 
-The formula is the same; the elements acted on are not. A four-momentum is anti-Hermitian of norm $-m^{2}c^{2}$; a state is Hermitian of trace one. Nothing in the congruence knows the difference, and that is the point: the group acts on the whole algebra and the two slices are two invariant subspaces.
+The formula is the same; the elements acted on are not. A four-momentum is anti-Hermitian of norm $-m^{2}$; a state is Hermitian of trace one. Nothing in the congruence knows the difference, and that is the point: the group acts on the whole algebra and the two slices are two invariant subspaces.
 
 **Both slices are invariant because the star commutes with the congruence.** For $\tilde Q$ Hermitian, $(\tilde U\tilde Q\tilde U^{*})^{*}=\tilde U\tilde Q\tilde U^{*}$; for $\tilde Q$ anti-Hermitian, the same computation with the two signs gives an anti-Hermitian element. So the action never mixes the slices, and a reader may compute on either one and know where the answer lives.
 

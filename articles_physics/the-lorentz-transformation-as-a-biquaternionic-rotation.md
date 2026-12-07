@@ -17,7 +17,7 @@ This article develops the biquaternionic formulation of the Lorentz transformati
 
 The article is organized as follows. First the $i r'_t$ convention and the Euclidean form of the metric are recalled, because this is what makes the Lorentz transformation a rotation. Then the boost biquaternion is defined and its properties established. The rotor conjugation is stated and verified against the standard component formulas. The relation between the boost biquaternion and the four-velocity is derived. The group structure is identified, and the optical experiments that select this group rather than the Galilean one are recorded, with their ownership marked. Finally, the subtleties introduced by the complex nature of the rotation and by the local complex structure are discussed.
 
-The conventions are those of the companion articles: the biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, the quaternion basis is $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$, the scalar imaginary is $i$, and the biquaternionic gradient is $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \vec e_x\partial/\partial R_x + \vec e_y\partial/\partial R_y + \vec e_z\partial/\partial R_z$. Throughout, the symbol $c$ denotes the **speed of light in the medium**, $c = 1/\sqrt{\epsilon\mu}$, and $c_0$ denotes the **vacuum speed of light**, $c_0 = 1/\sqrt{\epsilon_0\mu_0}$. In vacuum, $c = c_0$. The symbol $\vec v_b$ (or $\vec v$) is reserved for particle and frame velocities. A pure boost is written $\tilde U_{\Psi,\mathrm b}$, the rotation factor $\tilde u_{\mathrm r}$, and the general rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; the boost formulas below are the case $\tilde u_{\mathrm r}=e_t$, and a general transformation is recovered by multiplying the boost on the right by the rotation.
+The conventions are those of the companion articles: the biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, the quaternion basis is $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$, the scalar imaginary is $i$, and the biquaternionic gradient is $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \vec e_x\partial/\partial R_x + \vec e_y\partial/\partial R_y + \vec e_z\partial/\partial R_z$. Throughout, the symbol $c$ denotes the **speed of light in the medium**, $c = 1/\sqrt{\epsilon\mu}$, and $c_0$ denotes the **vacuum speed of light**, $c_0 = 1$. In vacuum, $c = 1$. The symbol $\vec v_b$ (or $\vec v$) is reserved for particle and frame velocities. A pure boost is written $\tilde U_{\Psi,\mathrm b}$, the rotation factor $\tilde u_{\mathrm r}$, and the general rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; the boost formulas below are the case $\tilde u_{\mathrm r}=e_t$, and a general transformation is recovered by multiplying the boost on the right by the rotation.
 
 ## The $i r'_t$ Convention and the Euclidean Metric
 
@@ -206,7 +206,7 @@ The rotor conjugation can be verified against the standard component formulas fo
 The scalar part of $\tilde{A}_{\Phi,2}$ is
 
 $$
-\mathrm{Sc}(\tilde U_{\Psi,\mathrm b}\tilde{A}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}) = i\gamma\left(\frac{\xi}{c} - \frac{\vec v_b\cdot\vec A}{c}\right) = i\frac{\xi_2}{c},
+\mathrm{Sc}(\tilde U_{\Psi,\mathrm b}\tilde{A}_{\Phi}\tilde U_{\Psi,\mathrm b}^{*}) = i\gamma\left(\xi - \vec v_b\cdot\vec A\right) = i\xi_2,
 $$
 
 where the standard relations $\cosh\theta_{\mathrm{rpd}} = \gamma$ and $\sinh\theta_{\mathrm{rpd}} = \gamma v_b$ have been used. This gives
@@ -215,12 +215,12 @@ $$
 \xi_2 = \gamma(\xi - \vec v_b\cdot\vec A),
 $$
 
-which is the standard Lorentz transformation of the scalar potential (in units where $\vec A$ is measured in the same units as $\xi$ divided by velocity, i.e., the SI convention).
+which is the standard Lorentz transformation of the scalar potential (with $\vec A$ measured in the same units as $\xi$, the Planck convention).
 
 The vector part gives
 
 $$
-\vec A_2 = \vec A + \frac{\gamma - 1}{u^2}(\vec v_b\cdot\vec A)\vec v_b - \gamma\frac{\xi}{c^2}\vec v_b,
+\vec A_2 = \vec A + \frac{\gamma - 1}{u^2}(\vec v_b\cdot\vec A)\vec v_b - \gamma\xi\vec v_b,
 $$
 
 which is the standard Lorentz transformation of the vector potential, including the longitudinal projection term and the contribution from the scalar potential.
@@ -232,23 +232,23 @@ So the rotor conjugation $\tilde{A}_{\Phi,2} = \tilde U_{\Psi,\mathrm b}\tilde{A
 The two biquaternions $\tilde{V}_{\Phi}$ (four-velocity) and $\tilde U_{\Psi,\mathrm b}$ (boost) are distinct but related. Given the four-velocity
 
 $$
-\tilde{V}_{\Phi} = \gamma\left(ic\,e_t + \vec v\right),
+\tilde{V}_{\Phi} = \gamma\left(i\,e_t + \vec v\right),
 $$
 
 the associated boost biquaternion is
 
 $$
-\boxed{\;\tilde U_{\Psi,\mathrm b} = \sqrt{-\frac{i}{c}\tilde{V}_{\Phi}^{\natural}}\;}
+\boxed{\;\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}}\;}
 $$
 
-where the square root is the biquaternion square root (multivalued by sign) and $\tilde{V}_{\Phi}^{\natural} = \gamma(ic\,e_t - \vec v)$ is the quaternion conjugate.
+where the square root is the biquaternion square root (multivalued by sign) and $\tilde{V}_{\Phi}^{\natural} = \gamma(i\,e_t - \vec v)$ is the quaternion conjugate.
 
 ### Derivation
 
-The derivation is a direct computation. Define the unit four-velocity $\tilde{V}_{\Phi}/c = \gamma(i\,e_t + \vec v)$, so that $(\tilde{V}_{\Phi}/c)^{\natural} = \gamma(i\,e_t - \vec v)$. Then
+The derivation is a direct computation. Define the unit four-velocity $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$, so that $\tilde{V}_{\Phi}^{\natural} = \gamma(i\,e_t - \vec v)$. Then
 
 $$
--i(\tilde{V}_{\Phi}/c)^{\natural} = -i\gamma(i\,e_t - \vec v) = \gamma\,e_t + i\gamma\vec v.
+-i\tilde{V}_{\Phi}^{\natural} = -i\gamma(i\,e_t - \vec v) = \gamma\,e_t + i\gamma\vec v.
 $$
 
 On the other hand, the square of the boost biquaternion is
@@ -262,21 +262,21 @@ where the identification $\vec u_{\mathrm b} = \vec u_v$ (boost direction aligne
 Comparing the two expressions,
 
 $$
-\tilde U_{\Psi,\mathrm b}^2 = -i(\tilde{V}_{\Phi}/c)^{\natural} = -\frac{i}{c}\tilde{V}_{\Phi}^{\natural},
+\tilde U_{\Psi,\mathrm b}^2 = -i\tilde{V}_{\Phi}^{\natural},
 $$
 
 and hence
 
 $$
-\tilde U_{\Psi,\mathrm b} = \sqrt{-\frac{i}{c}\tilde{V}_{\Phi}^{\natural}}.
+\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}}.
 $$
 
 ### Interpretation
 
-The formula $\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}/c}$ says:
+The formula $\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}}$ says:
 
 - The **four-velocity** $\tilde{V}_{\Phi}$ describes the state of motion of a particle or frame.
-- The **boost biquaternion** $\tilde U_{\Psi,\mathrm b}$ is the "square root" of the (quaternion conjugate of the) unit four-velocity, up to a factor of $-i/c$.
+- The **boost biquaternion** $\tilde U_{\Psi,\mathrm b}$ is the "square root" of the (quaternion conjugate of the) unit four-velocity, up to a factor of $-i$.
 
 The square root is **multivalued by sign**: both $\tilde U_{\Psi,\mathrm b}$ and $-\tilde U_{\Psi,\mathrm b}$ square to the same biquaternion. The two branches implement the **same** Lorentz transformation, since $\tilde U_{\Psi,\mathrm b}$ and $-\tilde U_{\Psi,\mathrm b}$ differ by the kernel element $-1$ of the two-to-one map $SL(2,\mathbb{C}) \to SO^+(1,3)$; the boost by $-\theta_{\mathrm{rpd}}$ is a different element, the quaternion conjugate $\tilde U_{\Psi,\mathrm b}^{\natural}$. The conventional branch is selected by requiring the real scalar part of $\tilde U_{\Psi,\mathrm b}$ to be positive, i.e., $\cosh(\theta_{\mathrm{rpd}}/2) > 0$.
 
@@ -394,7 +394,7 @@ That sentence is the one that matters for the corpus. The two postulates of 1905
 
 The formal derivation above decides neither of the two things the experiments decide:
 
-1. **The angle.** Nothing in the algebra forces the boost's rotation angle to be imaginary; that is what the constancy of $c$ forces, at second order, and the first-order experiments place the same constraint on the velocity-addition law.
+1. **The angle.** Nothing in the algebra forces the boost's rotation angle to be imaginary; that is what the constancy of the light speed forces, at second order, and the first-order experiments place the same constraint on the velocity-addition law.
 2. **The parameterisation.** The rapidity $\theta_{\mathrm{rpd}}$, with $\tanh\theta_{\mathrm{rpd}} = v_b$ and the $\cosh(\theta_{\mathrm{rpd}}/2)$ and $\sinh(\theta_{\mathrm{rpd}}/2)$ of the boost biquaternion, is an interpretation of the experiments and not of the algebra.
 
 Conversely, the experiments do not decide between the biquaternion formulation and the matrix one. They are experiments on the group, and a faithful representation cannot fail them; a reformulation must be judged by what it predicts beyond the group. That is the same point the empirical-status article makes from the other direction.
@@ -423,9 +423,9 @@ The Lorentz group $SO(1,3)$ acts on this slice as the subgroup of $SO(4, \mathbb
 
 ## The Local Complex Structure
 
-The boost biquaternion $\tilde U_{\Psi,\mathrm b}$ uses the speed of light $c$ through the rapidity $\theta_{\mathrm{rpd}}$: $\tanh\theta_{\mathrm{rpd}} = v_b/c$. In a material medium with permittivity $\epsilon$ and permeability $\mu$, the local speed of light is $c = 1/\sqrt{\epsilon\mu}$, which may differ from the vacuum speed $c_0$.
+The boost biquaternion $\tilde U_{\Psi,\mathrm b}$ uses the speed of light through the rapidity $\theta_{\mathrm{rpd}}$: $\tanh\theta_{\mathrm{rpd}} = v_b$ in vacuum. In a material medium with permittivity $\epsilon$ and permeability $\mu$, the local speed of light is $c = 1/\sqrt{\epsilon\mu}$ and $\tanh\theta_{\mathrm{rpd}} = v_b/c$, which may differ from the vacuum value of one.
 
-This means that the rapidity and the boost biquaternion are **local** quantities: they depend on the local electromagnetic properties of the medium. In vacuum, $c = c_0$ and the rapidity is a fixed function of the velocity. In a medium, $c$ varies from point to point, and the boost biquaternion varies accordingly.
+This means that the rapidity and the boost biquaternion are **local** quantities: they depend on the local electromagnetic properties of the medium. In vacuum, $c = 1$ and the rapidity is a fixed function of the velocity. In a medium, $c$ varies from point to point, and the boost biquaternion varies accordingly.
 
 This is consistent with the program of the companion articles on the $i r'_t$ convention and on complexified spacetime: the complex structure is **local**, determined by the local electromagnetic properties of the medium. The boost biquaternion inherits this locality, and it becomes a **field** in the same sense as the electromagnetic field.
 
@@ -457,10 +457,10 @@ $$
 
 For a pure boost, $\tilde U_{\Psi,\mathrm b} \in \mathbb{B}_{\Psi}$ (Hermitian, unit norm). The rapidity $\theta_{\mathrm{rpd}}$ is related to the velocity $\vec v_b$ by $\tanh\theta_{\mathrm{rpd}} = v_b$.
 
-The **four-velocity biquaternion** $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$, which lives in $\mathbb{B}_{\Phi}$, is related to the boost biquaternion by
+The **four-velocity biquaternion** $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$, which lives in $\mathbb{B}_{\Phi}$, is related to the boost biquaternion by
 
 $$
-\tilde U_{\Psi,\mathrm b} = \sqrt{-\frac{i}{c}\tilde{V}_{\Phi}^{\natural}}
+\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}}
 $$
 
 the square root being multivalued by sign, with the physical branch selected by $\mathrm{Sc}(\tilde U_{\Psi,\mathrm b}) > 0$.
@@ -480,10 +480,9 @@ The transformation itself is fixed by experiment, not by the algebra: aberration
 | $\mathbb{B}_{\Phi}$ | Anti-Hermitian subspace (imaginary scalar, real vector) |
 | $\mathbb{B}_{H}$ | Quaternion subspace (home of the spatial rotation rotors) |
 | $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
-| $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | Speed of light in vacuum |
 | $\beta = v$ | Velocity ratio of a frame or particle |
 | $\gamma = 1/\sqrt{1-\beta^2}$ | Lorentz factor |
-| $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | Four-velocity biquaternion |
+| $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity biquaternion |
 | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | Boost biquaternion (Hermitian for pure boosts) |
 | $\theta_{\mathrm{rpd}}$ | Rapidity, $\tanh\theta_{\mathrm{rpd}} = v_b$ |
 | $\vec u_{\mathrm b}$ | Unit vector in boost direction |

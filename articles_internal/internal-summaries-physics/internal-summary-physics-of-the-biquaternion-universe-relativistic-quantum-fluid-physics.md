@@ -51,9 +51,9 @@ $$
 and the relativistic form is one product against the four-velocity:
 
 $$
-\bigl\langle\tilde V_\Phi,\tilde\nabla_\Phi f\bigr\rangle_{\natural}=c\,\partial_{r'_t}f+\vec v\!\cdot\!\nabla f,
+\bigl\langle\tilde V_\Phi,\tilde\nabla_\Phi f\bigr\rangle_{\natural}=\partial_{r'_t}f+\vec v\!\cdot\!\nabla f,
 \qquad
-\bigl\langle\tilde\nabla_\Phi,\tilde J_\Phi\bigr\rangle_{\natural}=c\,\partial_{r'_t}\rho_{\mathrm{num}}+\vec\nabla_\Phi\!\cdot\!(\rho_{\mathrm{num}}\vec v).
+\bigl\langle\tilde\nabla_\Phi,\tilde J_\Phi\bigr\rangle_{\natural}=\partial_{r'_t}\rho_{\mathrm{num}}+\vec\nabla_\Phi\!\cdot\!(\rho_{\mathrm{num}}\vec v).
 $$
 
 **The non-trivial claim.** The continuity equation is the scalar part of the derivative dotted with the current, and the Euler equation is the vector part of the same object. One product gives both.
@@ -117,11 +117,11 @@ $$
 **The two fluid equations.**
 
 $$
-\Bigl(\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\Bigr)^{2}-|\nabla S_{\tilde\Xi}|^{2}=m^{2}c^{2}-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi\varrho}{\varrho},
+\Bigl(\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\Bigr)^{2}-|\nabla S_{\tilde\Xi}|^{2}=m^{2}-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi\varrho}{\varrho},
 $$
 
 $$
-\frac{E^{2}}{c^{2}}-|\vec p|^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}},\qquad
+E^{2}-|\vec p|^{2}=m^{2}+2mQ_{\mathrm{qnt}},\qquad
 Q_{\mathrm{qnt}}=-\frac{h^{2}}{8\pi^{2}m}\frac{\Box_\Phi\varrho}{\varrho}.
 $$
 
@@ -146,7 +146,7 @@ $$
 $$
 
 $$
-\kappa_1=\frac{h}{m}=\frac{c}{\nu_m},\qquad |\vec v|=\frac{h|n|}{2\pi m\,r},\qquad |\vec J_\Phi|=\rho_{\mathrm{num}}|\vec v|=\frac{A^{2}h|n|}{2\pi m}\,r\to0 .
+\kappa_1=\frac{h}{m}=\frac{1}{\nu_m},\qquad |\vec v|=\frac{h|n|}{2\pi m\,r},\qquad |\vec J_\Phi|=\rho_{\mathrm{num}}|\vec v|=\frac{A^{2}h|n|}{2\pi m}\,r\to0 .
 $$
 
 **The non-trivial claim.** The circulation is quantized because the phase is an angle, and the phase is single-valued only up to $2\pi n$. The current vanishes on the node, so the vortex core carries no current: the quantisation is a topological statement about the nodal set, and the nodal set is where the polar form fails.
@@ -160,7 +160,7 @@ $$
 
 $$
 \oint\tilde P^{\mathrm{mech}}\!\cdot\!d\vec l=h\,n+ϙ\digamma_{\mathrm{flx},B},\qquad
-\tilde P^{\mathrm{mech}}\tilde P^{\mathrm{mech}}=-m^{2}c^{2}-2mQ_{\mathrm{qnt}} .
+\tilde P^{\mathrm{mech}}\tilde P^{\mathrm{mech}}=-m^{2}-2mQ_{\mathrm{qnt}} .
 $$
 
 **The non-trivial claim.** In a charged superfluid the vorticity *is* the magnetic field, and the circulation is the sum of the flux quantisation and the Aharonov–Bohm phase. This is the algebraic content of the London equation: the field is not an independent object when the fluid is charged and irrotational.
@@ -195,12 +195,12 @@ $$
 **The energy–momentum and the pressure.**
 
 $$
-\sum_{\imath}\varepsilon_{\imath} T_{{\imath}{\imath}}=mc^{2}\Omega=mc^{2}\rho\cos\theta,\qquad
-p=\tfrac13\bigl(\varepsilon_{\mathrm{den}}-mc^{2}\rho\cos\theta\bigr),
+\sum_{\imath}\varepsilon_{\imath} T_{{\imath}{\imath}}=m\Omega=m\rho\cos\theta,\qquad
+p=\tfrac13\bigl(\varepsilon_{\mathrm{den}}-m\rho\cos\theta\bigr),
 $$
 
 $$
-T_{{\imath}{\jmath}}=mc^{2}\Omega\,u_{\imath} u_{\jmath},\qquad u_{\imath}=\frac{P_{\imath}}{mc}.
+T_{{\imath}{\jmath}}=m\Omega\,u_{\imath} u_{\jmath},\qquad u_{\imath}=\frac{P_{\imath}}{m}.
 $$
 
 **The non-trivial claim.** The perfect-fluid form is recovered, with the pressure given by the conformal anomaly. The spin contributes to the trace and not to the flow, so the fluid is a perfect fluid with an equation of state fixed by the spin angle.

@@ -7,7 +7,7 @@
 
 The word for the relation is not *truncation* but *evaluation*: one expression, read at one point of field space and in one set of variables.
 
-The case takes neither of the two limits the corpus's four readings vary: no $c\to\infty$, since the covariant derivative keeps all four indices with $\varepsilon_{\imath\jmath}=(1,-1,-1,-1)$ and the flow's equation stays second order; and no classical limit, since the eight Weyl fields remain fields in the action and the condensate remains a sixteen-component matrix field rather than a point on its vacuum manifold. The band's name asserts the absence of the two limits, nothing more.
+The case takes neither of the two limits the corpus's four readings vary: no $v\to0$ limit, since the covariant derivative keeps all four indices with $\varepsilon_{\imath\jmath}=(1,-1,-1,-1)$ and the flow's equation stays second order; and no classical limit, since the eight Weyl fields remain fields in the action and the condensate remains a sixteen-component matrix field rather than a point on its vacuum manifold. The band's name asserts the absence of the two limits, nothing more.
 
 What the article does not do: it does not re-derive the expression and it does not derive the fluid equations — it fixes the Lagrangian, states what was chosen, and gives the one number the choice produces, the scalar mass content of the same six coefficients at the vacuum.
 

@@ -78,7 +78,7 @@ Every number above is a spin average. The polarized Thomson amplitude is one sca
 
 **The polarization sum is the transverse projector** $P_{ij}=\delta_{ij}-\vec u_{\Phi,i}\vec u_{\Phi,j}$, and the unpolarized average is the product of two of them, $\tfrac{r_e^{2}}{2}P'_{ij}P_{ij}$, whose sphere integral gives $\sigma_T=8\pi r_e^{2}/3$. When the spin is resolved the amplitude becomes **trilinear** in $(\vec\varepsilon,\vec\varepsilon_{\mathrm{out}},\vec s)$ — the electron entering through the trace part.
 
-**The mass is the one external scale, and it is a norm**: $\langle\tilde P_{\Phi,e}\rangle_{\natural}=-m^{2}c^{2}$ against $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural}=0$, so $x=f/(mc^{2})$ is a ratio of two biquaternion norms. What the algebra does not give is the dynamics: $r_e^{2}$ and $(\omega' /\omega)^{2}$ are the field theory's.
+**The mass is the one external scale, and it is a norm**: $\langle\tilde P_{\Phi,e}\rangle_{\natural}=-m^{2}$ against $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural}=0$, so $x=f/m$ is a ratio of two biquaternion norms. What the algebra does not give is the dynamics: $r_e^{2}$ and $(\omega' /\omega)^{2}$ are the field theory's.
 
 ### 6. Gauge invariance, signs and traces
 
