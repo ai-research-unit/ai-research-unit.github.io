@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/the-one-coupling-that-returns-the-standard-model_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -101,7 +102,7 @@ $$
 and the solution exists only while the bracket is positive. Two consequences follow at once:
 
 - $g_R$ comes out below $g_L$, between $0.62$ and $0.73$ of it over the admissible region, so the fourth line's right-handed sector is weaker than its left-handed one at the threshold.
-- The ratio $M_X/M_{W_R}=8\,g_4/g_R$ — $8$ at equal couplings and rising with $g_4/g_R$ — lies between $12$ and $18$ over the admissible region, so a leptoquark floor of $200$ TeV corresponds to a $W_R$ floor of $11$ to $16$ TeV. The $W_R$ bound is an order of magnitude weaker than the leptoquark bound, and that is the sense in which the $W_R$ is the lighter of the two.
+- The ratio $M_X/M_{W_R}=8\,g_4/g_R$ — $8$ at equal couplings and rising with $g_4/g_R$ — lies between $12$ and $18$ over the admissible region, so a leptoquark floor of $6.5\times10^{-15}$ corresponds to a $W_R$ floor of $3.6\times10^{-16}$ to $5.2\times10^{-16}$. The $W_R$ bound is an order of magnitude weaker than the leptoquark bound, and that is the sense in which the $W_R$ is the lighter of the two.
 
 **3.3 What it confirms.** The relation reproduces $\alpha_{\mathrm{em}}$, $\alpha_s$ and $\sin^2\theta_W$ at $M_Z$ exactly and for any admissible pair of scales, because each is built from those three numbers at $M_Z$ and run up. Those three are data at $M_Z$ — $\alpha^{-1}(M_Z)=127.95$ and $\sin^2\theta_W=0.23122$ among them — and the relation is imposed on top of them. A statement that reproduces its own inputs is a consistency condition, and a consistency condition confirms nothing.
 
@@ -118,11 +119,11 @@ $$
 
 | $M_X$ | $g_4^2$ | $\mathcal B(K_L\to\mu e)$ | against $4.7\times10^{-12}$ |
 |---|---|---|---|
-| $200$ TeV | $0.736$ | $8.9\times10^{-12}$ | excluded |
-| $233$ TeV | $0.730$ | $4.7\times10^{-12}$ | at the limit |
-| $300$ TeV | $0.718$ | $1.7\times10^{-12}$ | allowed, margin $2.8$ |
+| $6.54\times10^{-15}$ | $0.736$ | $8.9\times10^{-12}$ | excluded |
+| $7.61\times10^{-15}$ | $0.730$ | $4.7\times10^{-12}$ | at the limit |
+| $9.80\times10^{-15}$ | $0.718$ | $1.7\times10^{-12}$ | allowed, margin $2.8$ |
 
-The table takes $|U_{de}U_{s\imath}|=1$, the largest value; a smaller entry multiplies every rate by its fourth power and lowers the bound by its square root, and the identity branch gives zero at every mass. The bound is $M_X\gtrsim230$ TeV for that largest value and under that assumption, and it is a band of a factor of two rather than an order of magnitude, because the rate carries the fourth power of the mass. This is the only number in the model that a search can contradict, and it is a coupling's number: the rate is proportional to $g_4^4$, and the bound follows only once $g_4$ is replaced by a measured $\alpha_s$. The channel, its quantum numbers, its tree-level character and the reason $K_S$ does not do the same are structural and are in [Lepton Flavour in the Primordial Model](lepton-flavour-in-the-primordial-model.html); the substitution that turns the channel into a mass bound is what this section adds.
+The table takes $|U_{de}U_{s\imath}|=1$, the largest value; a smaller entry multiplies every rate by its fourth power and lowers the bound by its square root, and the identity branch gives zero at every mass. The bound is $M_X\gtrsim7.5\times10^{-15}$ for that largest value and under that assumption, and it is a band of a factor of two rather than an order of magnitude, because the rate carries the fourth power of the mass. This is the only number in the model that a search can contradict, and it is a coupling's number: the rate is proportional to $g_4^4$, and the bound follows only once $g_4$ is replaced by a measured $\alpha_s$. The channel, its quantum numbers, its tree-level character and the reason $K_S$ does not do the same are structural and are in [Lepton Flavour in the Primordial Model](lepton-flavour-in-the-primordial-model.html); the substitution that turns the channel into a mass bound is what this section adds.
 
 ## The Boundary Condition, and Why It Fails
 
@@ -132,20 +133,20 @@ The table takes $|U_{de}U_{s\imath}|=1$, the largest value; a smaller entry mult
 
 | condition | the scale where it holds | what is wrong there |
 |---|---|---|
-| $\sin^2\theta_W=\tfrac38$ | $1.0\times10^{10}$ TeV | $\alpha_3^{-1}=36.8$ against $\alpha_L^{-1}=42.4$, $13\%$ short |
-| $g_4=g_L$ | $9.8\times10^{13}$ TeV | $\sin^2\theta_W=0.4365$ against $\tfrac38$, $16\%$ high |
+| $\sin^2\theta_W=\tfrac38$ | $3.27\times10^{-7}$ | $\alpha_3^{-1}=36.8$ against $\alpha_L^{-1}=42.4$, $13\%$ short |
+| $g_4=g_L$ | $3.20\times10^{-3}$ | $\sin^2\theta_W=0.4365$ against $\tfrac38$, $16\%$ high |
 
 The two scales are four decades apart, and no single scale is both. That is the failure: one boundary value cannot satisfy two conditions that hold at different energies.
 
 **4.2 Why it fails.** The condition ties a coupling that runs at $c_4=\tfrac{32}{3}$ to one that runs at $c_2=\tfrac{19}{6}$, and their difference accumulates. The failure is not a mistake in the arithmetic; it is the statement that the equality is not preserved by the matter content between the thresholds.
 
-**[ALGEBRA]** The size of the failure is worth one number, because "four decades" sounds structural and the residual is not. At the first scale the gap is $\alpha_3^{-1}-\alpha_L^{-1}=42.4-36.8=5.6$ units, accumulated over $\ln\left(1.0\times10^{13}\ \mathrm{GeV}/M_Z\right)=25.4$ e-folds. Closing it there needs a change in the differential running $b_3-b_L$ of
+**[ALGEBRA]** The size of the failure is worth one number, because "four decades" sounds structural and the residual is not. At the first scale the gap is $\alpha_3^{-1}-\alpha_L^{-1}=42.4-36.8=5.6$ units, accumulated over $\ln\left(3.27\times10^{-7}/M_Z\right)=25.4$ e-folds. Closing it there needs a change in the differential running $b_3-b_L$ of
 
 $$
 \Delta b=\frac{5.6\times2\pi}{25.4}=1.4 .
 $$
 
-**[SPECULATION]** One or two extra multiplets' worth of differential running, then — not a structural obstruction. The corpus already contains the scales that could host them ($10^{14}$, $10^{15}$ and $10^{16}$ GeV each appear), so the live question is which of its own structures sits between $10^{13}$ and $10^{17}$ GeV and carries $\Delta b\approx1.4$ in $b_3-b_L$. If one does, the "failure" is a threshold the ledger has not yet inserted. If none does, that is the specification the missing fifth structure has to meet, and it is a sharper statement than "unification fails".
+**[SPECULATION]** One or two extra multiplets' worth of differential running, then — not a structural obstruction. The corpus already contains the scales that could host them ($3.3\times10^{-6}$, $3.3\times10^{-5}$ and $3.3\times10^{-4}$ each appear), so the live question is which of its own structures sits between $3.3\times10^{-7}$ and $3.3\times10^{-3}$ and carries $\Delta b\approx1.4$ in $b_3-b_L$. If one does, the "failure" is a threshold the ledger has not yet inserted. If none does, that is the specification the missing fifth structure has to meet, and it is a sharper statement than "unification fails".
 
 4.3 What the failure does not touch. It destroys the prediction $\tfrac38$ and it does not touch the group, the sixteen, the charges, the anomalies, the boson count or the leptoquark content. Those are algebraic and they do not depend on any coupling value.
 
@@ -234,8 +235,8 @@ The last column is where the scale enters, and it enters twice: once in the rati
 | the angle at the threshold | $\tfrac35/(1+\tfrac35)$ | $\tfrac38$ exact |
 | the two routes to $g_Y$ | normalisation against expansion | agree exactly |
 | the matching has a solution | $1/g_Y^2>1/(4g_{B-L}^2)$ | holds for $g_R/g_L\in[0.62,0.73]$ |
-| the $\tfrac38$ scale | running the measured pair up | $1.0\times10^{10}$ TeV |
-| the $g_4=g_L$ scale | running the measured pair up | $9.8\times10^{13}$ TeV |
+| the $\tfrac38$ scale | running the measured pair up | $3.27\times10^{-7}$ |
+| the $g_4=g_L$ scale | running the measured pair up | $3.20\times10^{-3}$ |
 | the separation | the two scales | four decades, so no single scale is both |
 | the parity freeze | $c_{2L}$ against $c_{2R}$ above $M_{\mathrm{VR}}$ | equal, so the gap does not run |
 | the required asymmetry | $2\pi\times44.6/27$ | about $10$, or thirty doublets |
@@ -247,7 +248,7 @@ The recovery is not a derivation: it shows that the measured numbers below are c
 
 The output is not a prediction: $g_R$ moves with the chosen scales, between $0.62$ and $0.73$ of $g_L$ (*The One Scale*).
 
-$\tfrac38$ is not a prediction of the unified case: it holds at $1.0\times10^{10}$ TeV, where the strong coupling is $13\%$ short (*The Boundary Condition, and Why It Fails*).
+$\tfrac38$ is not a prediction of the unified case: it holds at $3.3\times10^{-7}$, where the strong coupling is $13\%$ short (*The Boundary Condition, and Why It Fails*).
 
 The failure of the unified case is not arithmetic: the equality is not preserved by the matter content between $M_Z$ and $M_{\mathrm{VR}}$ (*The Boundary Condition, and Why It Fails*).
 
