@@ -57,7 +57,7 @@ equivalently $a_2=\gamma(a-\vec v_b\cdot\vec A/c)$ and $\vec A_2=\vec A+\frac{\g
 
 ### 3. Longitudinal: two reciprocal factors, and the redshift
 
-For a receding observer ($\theta=0$), $\omega_2=\gamma\omega_0(1-\beta)=\omega_0\sqrt{(1-\beta)/(1+\beta)}$; for an approaching one ($\theta=\pi$), $\omega_2=\gamma\omega_0(1+\beta)=\omega_0\sqrt{(1+\beta)/(1-\beta)}$. The product is $\gamma^{2}\omega_0^{2}(1-\beta^{2})=\omega_0^{2}$: the two factors are reciprocals, as symmetry requires, since reversing the velocity is the same physical situation with emission and reception interchanged. Since $\lambda=2\pi c/\omega$, the receding wavelength is $\lambda_2=\lambda_0\sqrt{(1+\beta)/(1-\beta)}$ and the redshift $z=(\lambda_2-\lambda_0)/\lambda_0$ obeys
+For a receding observer ($\theta=0$), $\omega_2=\gamma\omega_0(1-\beta)=\omega_0\sqrt{(1-\beta)/(1+\beta)}$; for an approaching one ($\theta=\pi$), $\omega_2=\gamma\omega_0(1+\beta)=\omega_0\sqrt{(1+\beta)/(1-\beta)}$. The product is $\gamma^{2}\omega_0^{2}(1-\beta^{2})=\omega_0^{2}$: the two factors are reciprocals, as symmetry requires, since reversing the velocity is the same physical situation with emission and reception interchanged. Since $\lambda=2\pi\,c/\omega$, the receding wavelength is $\lambda_2=\lambda_0\sqrt{(1+\beta)/(1-\beta)}$ and the redshift $z=(\lambda_2-\lambda_0)/\lambda_0$ obeys
 
 $$
 1+z=\sqrt{\frac{1+\beta}{1-\beta}},\qquad \beta=\frac{(1+z)^{2}-1}{(1+z)^{2}+1}.
@@ -95,16 +95,18 @@ The half-angles are $60.00^{\circ}$ at $\beta=0.5$, $25.84^{\circ}$ at $0.9$ and
 
 ### 6. The numbers, and the non-relativistic expansion
 
-With the H$\alpha$ line at rest wavelength $\lambda_0=656.281$ nm (so $c_0/\lambda_0=4.568050\times10^{14}$ Hz) and $\beta=0.10$ (hence $\gamma=1.0050378$), $\lambda_2=\lambda_0\,\jmath_t/\jmath_2$:
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-| configuration | $\jmath_2/\jmath_t$ | $\lambda_2$ (nm) | shift (nm) |
+With the H$\alpha$ line at rest wavelength $\lambda_0=1.61991\times10^{28}$ (so $c_0/\lambda_0=6.17319\times10^{-29}$) and $\beta=0.10$ (hence $\gamma=1.0050378$), $\lambda_2=\lambda_0\,\jmath_t/\jmath_2$:
+
+| configuration | $\jmath_2/\jmath_t$ | $\lambda_2$ | shift |
 |---|---|---|---|
-| receding, $\theta=0$ | $0.9045340337$ | $725.545945$ | $+69.264945$ |
-| approaching, $\theta=\pi$ | $1.1055415968$ | $593.628500$ | $-62.652500$ |
-| transverse A, $\theta=\pi/2$ (source frame) | $1.0050378153$ | $652.991350$ | $-3.289650$ |
-| transverse B, $\theta_2=\pi/2$ (observer frame) | $0.9949874371$ | $659.587222$ | $+3.306222$ |
+| receding, $\theta=0$ | $0.9045340337$ | $1.79087\times10^{28}$ | $+1.70967\times10^{27}$ |
+| approaching, $\theta=\pi$ | $1.1055415968$ | $1.46526\times10^{28}$ | $-1.54646\times10^{27}$ |
+| transverse A, $\theta=\pi/2$ (source frame) | $1.0050378153$ | $1.61179\times10^{28}$ | $-8.11988\times10^{25}$ |
+| transverse B, $\theta_2=\pi/2$ (observer frame) | $0.9949874371$ | $1.62807\times10^{28}$ | $+8.16079\times10^{25}$ |
 
-The two transverse ratios differ by $\gamma^{2}=1.0101$, so their shifts have opposite signs and unequal magnitudes; the longitudinal entries are the two reciprocal shifts. At $\beta=0.5$ the receding wavelength is $1136.712$ nm and the approaching one $378.904$ nm.
+The two transverse ratios differ by $\gamma^{2}=1.0101$, so their shifts have opposite signs and unequal magnitudes; the longitudinal entries are the two reciprocal shifts. At $\beta=0.5$ the receding wavelength is $2.80576\times10^{28}$ and the approaching one $9.35253\times10^{27}$.
 
 Ives–Stilwell geometry (a source on a circle seen from its centre): the emission is perpendicular to the line of sight in the observer frame at every instant, so case B applies and $\jmath_2/\jmath_0=1/\gamma=\sqrt{1-\beta^{2}}$; at $\beta=0.05$, $1-1/\gamma=1.250782\times10^{-3}$ against the leading $\beta^{2}/2=1.250000\times10^{-3}$, the exact shift being $0.063\%$ larger, the correction being the $\beta^{4}/8$ term. This is the "second-order Doppler shift", measured as a displacement of spectral lines.
 
