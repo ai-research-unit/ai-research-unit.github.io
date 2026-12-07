@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/exercise-the-relativistic-kinematics-of-a-two-body-decay_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 This is one of the exercises in the relativity series. It is a set of worked problems in the relativistic kinematics of a two-body decay, using the framework and the notation of the companion article *The Relativistic Two-Body Problem in Biquaternionic Form*. That article is the parent of this exercise: it sets up the kinematics, and what follows applies it. Nothing new is introduced, and every result below is obtained from the tools already defined there.
@@ -277,41 +279,41 @@ and the **maximum** is $\theta = \pi$. For $\gamma \gg 1$, $\theta_{\min} \appro
 
 **Statement.** Evaluate the two-body formulas for $K_{+} \to \pi_{+}\pi_{0}$, and for the limits $\pi_{0} \to \gamma\gamma$ (two massless daughters) and $\pi_{+} \to \mu_{+} \xi_{\mathrm{neu},\imath}$ (one massless daughter). Compare with the non-relativistic approximation.
 
-**Solution.** We use the standard masses $m_{K_{+}} = 8.8006\times10^{-28}$ kg, $m_{\pi_{+}} = 2.4881\times10^{-28}$ kg, $m_{\pi_{0}} = 2.4062\times10^{-28}$ kg, $m_\mu = 1.8835\times10^{-28}$ kg, and quote energies in MeV and momenta in kg m s$^{-1}$, the invertibles every display below carries.
+**Solution.** We use the standard masses $m_{K_{+}} = 1.6132\times10^{-20}$, $m_{\pi_{+}} = 4.5607\times10^{-21}$, $m_{\pi_{0}} = 4.4106\times10^{-21}$, $m_\mu = 3.4525\times10^{-21}$, and quote energies and momenta as the same dimensionless Planck ratio, which every display below carries.
 
 For $K_{+} \to \pi_{+}\pi_{0}$, with $M = m_{K_{+}}$, $m_1 = m_{\pi_{+}}$, $m_2 = m_{\pi_{0}}$:
 $$
-Q = 219.13\ \mathrm{MeV},
+Q = 7.1604\times10^{-21},
 $$
 $$
-E_1^* = E_{\pi_{+}}^* = 248.12\ \mathrm{MeV},
+E_1^* = E_{\pi_{+}}^* = 8.1077\times10^{-21},
 \qquad
-E_2^* = E_{\pi_{0}}^* = 245.56\ \mathrm{MeV},
+E_2^* = E_{\pi_{0}}^* = 8.0240\times10^{-21},
 \qquad
-E_1^* + E_2^* = 493.68\ \mathrm{MeV} = Mc^2,
+E_1^* + E_2^* = 1.6132\times10^{-20} = Mc^2,
 $$
 $$
-p^*c = 205.14\ \mathrm{MeV},
+p^*c = 6.7032\times10^{-21},
 \qquad
 v_{\pi_{+}}^*/c = 0.826783,
 \qquad
 v_{\pi_{0}}^*/c = 0.835384 .
 $$
-The kinetic energies are $T_{\mathrm{kin},\pi_{+}} = 108.55\ \mathrm{MeV}$ and $T_{\mathrm{kin},\pi_{0}} = 110.58\ \mathrm{MeV}$, whose sum is $219.13\ \mathrm{MeV}$ $= Q$, as required; the mass-shell residual $E_{\pi_{+}}^{*2} - m_{\pi_{+}}^2c^4 - p^{*2}c^2$ vanishes to round-off.
+The kinetic energies are $T_{\mathrm{kin},\pi_{+}} = 3.5470\times10^{-21}$ and $T_{\mathrm{kin},\pi_{0}} = 3.6133\times10^{-21}$, whose sum is $7.1604\times10^{-21}$ $= Q$, as required; the mass-shell residual $E_{\pi_{+}}^{*2} - m_{\pi_{+}}^2c^4 - p^{*2}c^2$ vanishes to round-off.
 
-The non-relativistic approximation of Problem 6 gives, with $\mu = m_1m_2/(m_1+m_2) = 68.618\ \mathrm{MeV}$,
+The non-relativistic approximation of Problem 6 gives, with $\mu = m_1m_2/(m_1+m_2) = 2.2422\times10^{-21}$,
 $$
-p^*_{\rm NR}c = \sqrt{2\mu Q} = 173.41\ \mathrm{MeV},
+p^*_{\rm NR}c = \sqrt{2\mu Q} = 5.6664\times10^{-21},
 $$
 which is low by $15.46\%$; and the partition $T_{\mathrm{kin},1}/Q$ is $0.495348$ exactly, against the approximation $m_2/(m_1+m_2) = 0.491634$, an error of $0.75\%$. The momentum formula is poor here because $Q/(m_1+m_2) \approx 0.80$, far from the non-relativistic regime.
 
-A decay with a smaller release, $\Lambda \to p\pi_{-}$ ($M = 1.9889\times10^{-27}$ kg, $m_p = 1.6726\times10^{-27}$ kg, $m_{\pi_{+}} = 2.4881\times10^{-28}$ kg, so $Q = 37.841\ \mathrm{MeV}$, only $3.51\%$ of the mass sum), illustrates the opposite regime:
+A decay with a smaller release, $\Lambda \to p\pi_{-}$ ($M = 3.6457\times10^{-20}$, $m_p = 3.0659\times10^{-20}$, $m_{\pi_{+}} = 4.5607\times10^{-21}$, so $Q = 1.2365\times10^{-21}$, only $3.51\%$ of the mass sum), illustrates the opposite regime:
 $$
-E_p^* = 943.65\ \mathrm{MeV},
+E_p^* = 3.0835\times10^{-20},
 \qquad
-E_{\pi_{-}}^* = 172.04\ \mathrm{MeV},
+E_{\pi_{-}}^* = 5.6216\times10^{-21},
 \qquad
-p^*c = 100.58\ \mathrm{MeV},
+p^*c = 3.2866\times10^{-21},
 $$
 $$
 v_p^*/c = 0.106586,
@@ -322,24 +324,24 @@ v_{\pi_{-}}^*/c = 0.584645,
 \qquad
 \frac{m_{\pi_{-}}}{m_p+m_{\pi_{-}}} = 0.129491 .
 $$
-Here $\sqrt{2\mu Q} = 95.891\ \mathrm{MeV}$, low by $4.66\%$, and the partition is in error by $8.9\%$.
+Here $\sqrt{2\mu Q} = 3.1334\times10^{-21}$, low by $4.66\%$, and the partition is in error by $8.9\%$.
 
-The two limiting checks confirm the formula in the regime $\beta_a^* = 1$. For the massless decay $\pi_{0} \to \gamma\gamma$ ($M = m_{\pi_{0}} = 2.4062\times10^{-28}$ kg),
+The two limiting checks confirm the formula in the regime $\beta_a^* = 1$. For the massless decay $\pi_{0} \to \gamma\gamma$ ($M = m_{\pi_{0}} = 4.4106\times10^{-21}$),
 $$
-E_\gamma^* = p^*c = \frac{Mc^2}{2} = 67.49\ \mathrm{MeV},
+E_\gamma^* = p^*c = \frac{Mc^2}{2} = 2.2053\times10^{-21},
 \qquad Q = Mc^2 .
 $$
-For $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ with a massless neutrino ($M = m_{\pi_{+}} = 2.4881\times10^{-28}$ kg, $m_1 = m_\mu = 1.8835\times10^{-28}$ kg, $m_2 = 0$),
+For $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ with a massless neutrino ($M = m_{\pi_{+}} = 4.5607\times10^{-21}$, $m_1 = m_\mu = 3.4525\times10^{-21}$, $m_2 = 0$),
 $$
-E_{\imath}^* = 109.78\ \mathrm{MeV},
+E_{\imath}^* = 3.5872\times10^{-21},
 \qquad
-E_{\jmath}^* = 29.79\ \mathrm{MeV},
+E_{\jmath}^* = 9.7343\times10^{-22},
 \qquad
-p^*c = 29.79\ \mathrm{MeV},
+p^*c = 9.7343\times10^{-22},
 \qquad
 v_{\imath}^*/c = 0.271385,
 $$
-with $Q = 33.912\ \mathrm{MeV}$ and $T_{\mathrm{kin},\imath} = 4.1199\ \mathrm{MeV}$. In this decay $\mu = 0$, so the non-relativistic momentum formula $\sqrt{2\mu Q}$ vanishes and fails completely: a massless, necessarily ultrarelativistic daughter lies outside the non-relativistic limit.
+with $Q = 1.1081\times10^{-21}$ and $T_{\mathrm{kin},\imath} = 1.3462\times10^{-22}$. In this decay $\mu = 0$, so the non-relativistic momentum formula $\sqrt{2\mu Q}$ vanishes and fails completely: a massless, necessarily ultrarelativistic daughter lies outside the non-relativistic limit.
 
 ## Problem 6: The Non-Relativistic Limit
 
@@ -405,7 +407,7 @@ We have worked the relativistic kinematics of a two-body decay as an application
 
 4. **Threshold and opening angle.** The threshold is $M \ge m_1+m_2$; in the COM frame the opening angle is $\pi$, and for two massless daughters the lab opening angle has minimum $\theta_{\min} = \arccos(1 - 2/\gamma^2) \approx 2/\gamma$ at symmetric emission.
 
-5. **Numbers.** For $K_{+} \to \pi_{+}\pi_{0}$ the exact values are $p^*c = 205.14\ \mathrm{MeV}$ and $T_{\mathrm{kin},\pi_{+}} = 108.55\ \mathrm{MeV}$, $T_{\mathrm{kin},\pi_{0}} = 110.58\ \mathrm{MeV}$; for $\Lambda \to p\pi_{-}$, $p^*c = 100.58\ \mathrm{MeV}$. The massless limits $\pi_{0} \to \gamma\gamma$ and $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ reproduce $E_\gamma^* = Mc^2/2$ and the standard pion-decay energies.
+5. **Numbers.** For $K_{+} \to \pi_{+}\pi_{0}$ the exact values are $p^*c = 6.7032\times10^{-21}$ and $T_{\mathrm{kin},\pi_{+}} = 3.5470\times10^{-21}$, $T_{\mathrm{kin},\pi_{0}} = 3.6133\times10^{-21}$; for $\Lambda \to p\pi_{-}$, $p^*c = 3.2866\times10^{-21}$. The massless limits $\pi_{0} \to \gamma\gamma$ and $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ reproduce $E_\gamma^* = Mc^2/2$ and the standard pion-decay energies.
 
 6. **Non-relativistic limit.** The exact formulas reduce to $K_a \approx (m_b/(m_1+m_2))Q$, $p^* \approx \sqrt{2\mu Q} = \mu v_{\rm rel}$, and Galilean velocity addition, with relative errors of order $Q/((m_1+m_2)c^2)$.
 

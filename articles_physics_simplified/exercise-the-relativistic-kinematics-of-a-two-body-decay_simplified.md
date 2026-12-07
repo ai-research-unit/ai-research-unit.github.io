@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/exercise-the-relativistic-kinematics-of-a-two-body-decay.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** A parent of mass $M$ decaying as $A\to1+2$ has, in its own rest frame (which is the daughters' centre-of-momentum frame), the fixed daughter energies $E_{1,2}^{*}=(M^{2}+m_{1,2}^{2}-m_{2,1}^{2})c^{2}/2M$ and common momentum $p^{*}=\frac{c}{2M}\sqrt{[M^{2}-(m_1+m_2)^{2}][M^{2}-(m_1-m_2)^{2}]}$, and every laboratory result follows by boosting with the biquaternion rotor — so the decay is allowed exactly when $M\ge m_1+m_2$, i.e. when the released energy $Q=(M-m_1-m_2)c^{2}$ is non-negative.
 
 ## The Load-Bearing Ideas
@@ -119,16 +121,31 @@ and the maximum is $\pi$; for $\gamma\gg1$, $\theta_{\min}\approx2/\gamma$, the 
 
 ### 5. The numbers, and the non-relativistic limit
 
-With $m_{K_+}=8.8006\times10^{-28}$ kg, $m_{\pi_+}=2.4881\times10^{-28}$ kg, $m_{\pi_0}=2.4062\times10^{-28}$ kg and $m_\mu=1.8835\times10^{-28}$ kg:
+With $m_{K_+}=1.6132\times10^{-20}$, $m_{\pi_+}=4.5607\times10^{-21}$, $m_{\pi_0}=4.4106\times10^{-21}$ and $m_\mu=3.4525\times10^{-21}$:
 
-| decay | $Q$ (MeV) | $p^{*}c$ exact (MeV) | $p^{*}c$ from $\sqrt{2\mu Q}$ (MeV) | error | partition error |
+| decay | $Q$ | $p^{*}c$ exact | $p^{*}c$ from $\sqrt{2\mu Q}$ | error | partition error |
 |---|---|---|---|---|---|
-| $K_+\to\pi_+\pi_0$ | $219.130$ | $205.138$ | $173.413$ | $15.46\%$ | $0.75\%$ |
-| $\Lambda\to p\pi_-$ | $37.8405$ | $100.579$ | $95.8908$ | $4.66\%$ | $8.9\%$ |
+| $K_+\to\pi_+\pi_0$ | $7.1604\times10^{-21}$ | $6.7032\times10^{-21}$ | $5.6664\times10^{-21}$ | ${15.46}\%$ | ${0.75}\%$ |
+| $\Lambda\to p\pi_-$ | $1.2365\times10^{-21}$ | $3.2866\times10^{-21}$ | $3.1334\times10^{-21}$ | ${4.66}\%$ | ${8.9}\%$ |
 
-For $K_+\to\pi_+\pi_0$: $E_{\pi_+}^{*}=248.12\ \mathrm{MeV}$, $E_{\pi_0}^{*}=245.56\ \mathrm{MeV}$, summing to $493.68\ \mathrm{MeV}$ $=Mc^{2}$; $v_{\pi_+}^{*}/c=0.826783$ and $v_{\pi_0}^{*}/c=0.835384$; the kinetic energies $108.55\ \mathrm{MeV}$ and $110.58\ \mathrm{MeV}$ sum to $Q=219.13\ \mathrm{MeV}$, and the mass-shell residual vanishes to round-off. With $\mu=m_1m_2/(m_1+m_2)=68.618\ \mathrm{MeV}$ the approximation $\sqrt{2\mu Q}$ is low by $15.46\%$, and the partition $T_{\mathrm{kin},1}/Q=0.495348$ stands against $m_2/(m_1+m_2)=0.491634$, an error of $0.75\%$ — the momentum formula fails because $Q/(m_1+m_2)\approx0.80$, far from the non-relativistic regime.
+For $K_+\to\pi_+\pi_0$: $E_{\pi_+}^{*}=8.1077\times10^{-21}$, $E_{\pi_0}^{*}=8.0240\times10^{-21}$,
+summing to $1.6132\times10^{-20}$ $=Mc^{2}$; $v_{\pi_+}^{*}/c=0.826783$ and
+$v_{\pi_0}^{*}/c=0.835384$; the kinetic energies $3.5470\times10^{-21}$ and $3.6133\times10^{-21}$
+sum to $Q=7.1604\times10^{-21}$, and the mass-shell residual vanishes to round-off. With
+$\mu=m_1m_2/(m_1+m_2)=2.2422\times10^{-21}$ the approximation $\sqrt{2\mu Q}$ is low by ${15.46}\%$,
+and the partition $T_{\mathrm{kin},1}/Q=0.495348$ stands against $m_2/(m_1+m_2)=0.491634$, an error
+of ${0.75}\%$ — the momentum formula fails because $Q/(m_1+m_2)\approx0.80$, far from the
+non-relativistic regime.
 
-For $\Lambda\to p\pi_-$ (only $3.51\%$ of the mass sum released): $E_p^{*}=943.65\ \mathrm{MeV}$, $E_{\pi_-}^{*}=172.04\ \mathrm{MeV}$, $p^{*}c=100.58\ \mathrm{MeV}$, $v_p^{*}/c=0.106586$, $v_{\pi_-}^{*}/c=0.584645$, $K_p/Q=0.142057$ against $m_{\pi_-}/(m_p+m_{\pi_-})=0.129491$. The limiting checks: for $\pi_0\to\gamma\gamma$, $E_\gamma^{*}=p^{*}c=Mc^{2}/2=67.488\ \mathrm{MeV}$ and $Q=Mc^{2}$; for $\pi_+\to\mu_+\xi_{\mathrm{neu},\imath}$ with a massless neutrino, $E_{\imath}^{*}=109.78\ \mathrm{MeV}$, $E_{\jmath}^{*}=29.792\ \mathrm{MeV}$, $p^{*}c=29.792\ \mathrm{MeV}$, $v_{\imath}^{*}/c=0.271385$, $Q=33.912\ \mathrm{MeV}$ and $T_{\mathrm{kin},\imath}=4.1199\ \mathrm{MeV}$ — and there $\mu=0$, so $\sqrt{2\mu Q}$ vanishes and fails completely, a massless ultrarelativistic daughter lying outside the limit.
+For $\Lambda\to p\pi_-$ (only ${3.51}\%$ of the mass sum released): $E_p^{*}=3.0835\times10^{-20}$,
+$E_{\pi_-}^{*}=5.6216\times10^{-21}$, $p^{*}c=3.2866\times10^{-21}$, $v_p^{*}/c=0.106586$,
+$v_{\pi_-}^{*}/c=0.584645$, $K_p/Q=0.142057$ against $m_{\pi_-}/(m_p+m_{\pi_-})=0.129491$. The
+limiting checks: for $\pi_0\to\gamma\gamma$, $E_\gamma^{*}=p^{*}c=Mc^{2}/2=2.2052\times10^{-21}$ and
+$Q=Mc^{2}$; for $\pi_+\to\mu_+\xi_{\mathrm{neu},\imath}$ with a massless neutrino,
+$E_{\imath}^{*}=3.5872\times10^{-21}$, $E_{\jmath}^{*}=9.7350\times10^{-22}$,
+$p^{*}c=9.7350\times10^{-22}$, $v_{\imath}^{*}/c=0.271385$, $Q=1.1081\times10^{-21}$ and
+$T_{\mathrm{kin},\imath}=1.3462\times10^{-22}$ — and there $\mu=0$, so $\sqrt{2\mu Q}$ vanishes and
+fails completely, a massless ultrarelativistic daughter lying outside the limit.
 
 The limit itself. Writing $M=m_1+m_2+Q/c^{2}$ and $\mu=m_1m_2/(m_1+m_2)$, the exact partition gives $T_{\mathrm{kin},1}=\frac{m_2}{m_1+m_2}Q+O(Q^{2}/((m_1+m_2)c^{2}))$ and $T_{\mathrm{kin},2}=\frac{m_1}{m_1+m_2}Q+O(\cdots)$: the light daughter carries the larger share. The two factors under the root are $M^{2}-(m_1+m_2)^{2}=\frac{Q}{c^{2}}(2(m_1+m_2)+Q/c^{2})$ and $M^{2}-(m_1-m_2)^{2}=(2m_1+Q/c^{2})(2m_2+Q/c^{2})$, so keeping leading terms
 
@@ -136,7 +153,7 @@ $$
 p^{*}\approx\sqrt{\frac{2Qm_1m_2}{m_1+m_2}}=\sqrt{2\mu Q},\qquad p^{*}\approx\mu\,v_{\rm rel},
 $$
 
-the second form from $v_{\rm rel}=v_1^{*}+v_2^{*}=p^{*}(1/m_1+1/m_2)=p^{*}/\mu$; the energies follow as $K_a\approx p^{*2}/(2m_a)$, and $Q\approx\frac12\mu v_{\rm rel}^{2}$ matches the parent's relative-rapidity relation. For a moving parent, $E_a\approx m_ac^{2}+\frac12m_a\lvert\vec V+\vec v_a^{*}\rvert^{2}$ and $\vec p_a\approx m_a(\vec V+\vec v_a^{*})$, so velocities add Galileanly and $\sum_a\vec p_a\approx(m_1+m_2)\vec V$ because $\vec p_1^{*}=-\vec p_2^{*}$ makes the internal momenta cancel. The relative errors are of order $Q/((m_1+m_2)c^{2})$ and $v_a^{*2}/c^{2}$, which is why $3.5\%$ release gives $4.7\%$ and $8.9\%$ errors while $0.80$ release fails at the $15\%$ level.
+the second form from $v_{\rm rel}=v_1^{*}+v_2^{*}=p^{*}(1/m_1+1/m_2)=p^{*}/\mu$; the energies follow as $K_a\approx p^{*2}/(2m_a)$, and $Q\approx\frac12\mu v_{\rm rel}^{2}$ matches the parent's relative-rapidity relation. For a moving parent, $E_a\approx m_ac^{2}+\frac12m_a\lvert\vec V+\vec v_a^{*}\rvert^{2}$ and $\vec p_a\approx m_a(\vec V+\vec v_a^{*})$, so velocities add Galileanly and $\sum_a\vec p_a\approx(m_1+m_2)\vec V$ because $\vec p_1^{*}=-\vec p_2^{*}$ makes the internal momenta cancel. The relative errors are of order $Q/((m_1+m_2)c^{2})$ and $v_a^{*2}/c^{2}$, which is why $3.5\%$ release gives $4.7\%$ and ${8.9}\%$ errors while $0.80$ release fails at the $15\%$ level.
 
 ## What the Exercise Does Not Claim
 
@@ -152,7 +169,7 @@ the second form from $v_{\rm rel}=v_1^{*}+v_2^{*}=p^{*}(1/m_1+1/m_2)=p^{*}/\mu$;
 2. The decay is allowed exactly when $M\ge m_1+m_2$, equivalently $Q\ge0$, and $Q$ is the total daughter kinetic energy split as $T_{\mathrm{kin},1}=Q(2m_2+Q/c^{2})/2M$.
 3. A moving parent is handled by the rotor $\tilde U_{\rm CM}=\sqrt{-(i/Mc)\tilde P_{\Phi,A}^{\natural}}$, which carries the lab to the COM frame and gives lab energies $\gamma E_a^{*}(1+Vv_a^{*}\cos\theta_a^{*}/c^{2})$ bounded by forward and backward emission, with the return made by the conjugate.
 4. In a three-body decay the pair masses obey $m_1+m_2\le M_{12}\le M-m_3$ and the exact sum rule $\sum_{i<j}M_{ij}^{2}=M^{2}+m_1^{2}+m_2^{2}+m_3^{2}$, and massless daughters emerge within the cone $\cos\theta_{\min}=1-2/\gamma^{2}$.
-5. The numbers confirm the picture — $Q=219.13\ \mathrm{MeV}$ and $p^{*}c=205.14\ \mathrm{MeV}$ for $K_+\to\pi_+\pi_0$, against $\sqrt{2\mu Q}=173.41\ \mathrm{MeV}$, $15.46\%$ low — while the non-relativistic limit recovers $p^{*}\approx\sqrt{2\mu Q}$ and Galilean velocity addition only for $Q\ll(m_1+m_2)c^{2}$.
+5. The numbers confirm the picture — $Q=7.1604\times10^{-21}$ and $p^{*}c=6.7032\times10^{-21}$ for $K_+\to\pi_+\pi_0$, against $\sqrt{2\mu Q}=5.6664\times10^{-21}$, ${15.46}\%$ low — while the non-relativistic limit recovers $p^{*}\approx\sqrt{2\mu Q}$ and Galilean velocity addition only for $Q\ll(m_1+m_2)c^{2}$.
 
 ## One-Sentence Version
 
