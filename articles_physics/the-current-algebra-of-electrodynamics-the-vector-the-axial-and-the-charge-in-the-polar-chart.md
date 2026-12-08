@@ -155,7 +155,7 @@ simplification, stated as a number and not as a hope.
 The axial current obeys the same equal-time algebra, with the same Schwinger term, and its divergence is the anomaly:
 
 $$
-\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F\tilde F+2m\bar\psi i\gamma_5\psi .
+\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F\tilde F+2m\left(\bar\psi\,\psi\,\vec e_z\right) .
 $$
 
 **The divergence's coefficient, in numbers.** With $ϙ^{2}=4\pi\alpha$ the anomaly coefficient is
@@ -173,7 +173,7 @@ which is $2m$ with the constant of action at one. The mass term is what breaks t
 what breaks it after the mass is taken to zero.
 
 **The algebra's role.** The axial charge's commutator with the pseudoscalar density is the chiral rotation's. Writing
-$P=\bar\psi i\gamma_5\psi$ and rotating $\psi\mapsto e^{i\alpha\gamma_5}\psi$, the bilinear moves by
+$P=\bar\psi\,\psi\,\vec e_z$ and rotating $\psi\mapsto e^{i\alpha\gamma_5}\psi$, the bilinear moves by
 $\delta P=2i\alpha\,\bar\psi\psi$, so $[Q_5,P]=2i\,\bar\psi\psi$ at equal times. The algebra therefore ties the
 pseudoscalar to the scalar condensate, and the anomaly makes the axial charge non-conserved. The
 Goldberger–Treiman relation is the algebra's textbook consequence: $g_Am_N=f_\pi g_{\pi NN}$, and the numbers

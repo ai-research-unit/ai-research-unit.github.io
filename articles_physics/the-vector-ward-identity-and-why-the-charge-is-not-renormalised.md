@@ -179,7 +179,7 @@ The vector identity is exact; the axial one is not. For the axial vertex $\Gamma
 divergence and the vertex identity read
 
 $$
-\partial_\mu J^{5}_\mu=2m\,\bar\psi\gamma_5\psi
+\partial_\mu J^{5}_\mu=2m\left(-i\bar\psi\,\psi\,\vec e_z\right)
 +\frac{\alpha}{4\pi}Q^{2}F_{\mu\nu}\tilde F_{\mu\nu},
 \qquad
 k_\mu\Gamma^{5}_\mu(p,p-k)

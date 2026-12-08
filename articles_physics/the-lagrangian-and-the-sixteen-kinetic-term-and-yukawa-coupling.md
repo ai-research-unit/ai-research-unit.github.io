@@ -13,7 +13,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The answer.** Two pieces and two coefficients, three numbers.
 
 $$
-\boxed{\;\mathcal{L}_{\xi}=\sum_{f=1}^{8}\bar\xi_{f}\,i\gamma_{\imath}D_{\imath}\,\xi_{f},
+\boxed{\;\mathcal{L}_{\xi}=-\sum_{f=1}^{8}\sum_{\imath}\bar\xi_{f}\,\vec e_{\imath}\,(D_{\imath}\xi_{f})\,\vec e_{\tau(\imath)},
 \qquad
 \mathcal{L}_{\mathrm{Yuk}}=y\,\bar\xi\,Ξ_{0}\,\xi+y'\,\bar\xi\,\tfrac14(\operatorname{tr}Ξ)\,\xi+\text{h.c.}\;}
 $$

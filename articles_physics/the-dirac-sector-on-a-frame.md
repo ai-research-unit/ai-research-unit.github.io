@@ -95,7 +95,7 @@ The first row is the corpus's "one mode is a dust" and it is exact: a single pla
 
 The two consequences, and they must be separated.
 
-*Conserved charge.* A total divergence integrates to a boundary term, which vanishes for a localised field. So $\int d^{3}x\,\Xi_{0\imath}=0$, and the antisymmetric part contributes nothing to the total energy–momentum. This is why the symmetric part is the conserved density and the antisymmetric part is not, and it is the statement the corpus makes in §*The Spin-Half Energy-Momentum Tensor* of *The Spin-Half Fluid of the Biquaternion Dirac Field*.
+*Conserved charge.* A total divergence integrates to a boundary term, which vanishes for a localised field. So $\int d^{3}x\,\Xi_{0\imath}=0$, and the antisymmetric part contributes nothing to the total energy–momentum. This is why the symmetric part is the conserved density and the antisymmetric part is not, and it is the statement the corpus makes in [The Spin-Half Energy-Momentum Tensor](the-spin-half-energy-momentum-tensor.html).
 
 *Local density.* At a point the antisymmetric part is as real as the symmetric one. It is not measurable as a charge, but it is the source that a torsion equation would have, and it does not vanish except for constant spin.
 
@@ -109,7 +109,7 @@ The corpus carries the spin tensor as twenty-four components cut to twelve by th
 
 The Frenkel condition on a frame. It is the vanishing of the scalar part of the spin current along the flow, and *Spin Conservation and the Frenkel Condition* derives it as exactly that. On a frame it is a condition on the dual frame's contraction with the spin current, so it inherits the frame's six-dimensional redundancy in the same way the source does.
 
-**The torque.** §*The Spin-Half Energy-Momentum Tensor* of *The Spin-Half Fluid of the Biquaternion Dirac Field* records the spin law as
+**The torque.** [The Spin-Half Energy-Momentum Tensor](the-spin-half-energy-momentum-tensor.html) records the spin law as
 
 $$
 \sum_{\imath\in\{x,y,z\}}\partial_{\imath}S_{\Psi,k,k\jmath}=\tau_{k\jmath},

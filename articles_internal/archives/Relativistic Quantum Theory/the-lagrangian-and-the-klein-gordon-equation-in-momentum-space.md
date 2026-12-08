@@ -5,9 +5,9 @@
 
 ## Introduction
 
-The variational parent states one sentence in passing and drops it. At its §*The Action on the Carrier and on the Algebra* it writes that for a constant $\tilde M$ the plane-wave problem becomes the eigenvalue problem $(\omega^{2}-c^{2}\,4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$, "whose four branches are the four eigenvalues". The sentence is stated, used as a remark about what a non-central coefficient would do, and not developed. This article develops it.
+The variational parent states one sentence in passing and drops it. At its §*The Action on the Carrier and on the Algebra* it writes that for a constant $\tilde M$ the plane-wave problem becomes the eigenvalue problem $(\omega^{2}-4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$, "whose four branches are the four eigenvalues". The sentence is stated, used as a remark about what a non-central coefficient would do, and not developed. This article develops it.
 
-The finding is a count, and the count is not four. Under the transform the equation becomes $(\omega^{2}/c^{2}-4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$, an eigenvalue problem for one operator on $\mathbb{B}$. For a Hermitian $\tilde M=a\,e_t+i\vec v\cdot\vec e$ the spectrum of left multiplication is $a+\lvert\vec v\rvert$ and $a-\lvert\vec v\rvert$, each with multiplicity two. **There are two eigenvalues and four frequencies, and the doubling is not the sector pair.**
+The finding is a count, and the count is not four. Under the transform the equation becomes $(\omega^{2}-4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$, an eigenvalue problem for one operator on $\mathbb{B}$. For a Hermitian $\tilde M=a\,e_t+i\vec v\cdot\vec e$ the spectrum of left multiplication is $a+\lvert\vec v\rvert$ and $a-\lvert\vec v\rvert$, each with multiplicity two. **There are two eigenvalues and four frequencies, and the doubling is not the sector pair.**
 
 The governing thesis is one sentence. The free Klein–Gordon symbol is a central scalar; it commutes with everything, including the sector projectors; therefore the free scalar theory carries no sector content at all, and every sector statement at Klein–Gordon level is a statement about the potential. This is why the article is about $\tilde M$ and not about $\tilde\nabla_\Phi$. The Dirac family gets its sector selection from the Hermiticity of a first-order symbol; the scalar family gets it from the reality of the second-order action.
 
@@ -21,7 +21,7 @@ The companion asks a different question of the same equation. *The Fourier Trans
 
 The algebra and its units are those of *Algebra and Element Conventions*, the gradient, the d'Alembertian and the symbol rule those of *Operator and Calculus Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and Common Elements Conventions*. The kernel and its $i\epsilon$ prescription are those of *The Klein–Gordon Propagator and Its Green's Functions in Biquaternionic Form*.
 
-The bookkeeping is stated once. With $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$, $2\pi\nu_t'=\omega/c$, $\nu_m=mc$ and $r_t'=ct'$,
+The bookkeeping is stated once. With $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$, $2\pi\nu_t'=\omega$, $\nu_m=mc$ and $r_t'=ct'$,
 
 $$
 \langle\tilde\Upsilon_\Phi\rangle_\natural=-2\pi\nu_t'{}^{2}+4\pi^{2}\nu_{\Phi}^{2},
@@ -54,18 +54,18 @@ The third article of the family reads the polar word, and this one does not. *Th
 Finding 1. Substituting $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$ into $(\Box_\Phi-\tilde M)\tilde\Xi=0$ and using the symbol rule gives, in one line,
 
 $$
-\left(\frac{\omega^{2}}{c^{2}}-4\pi^{2}\nu_{\Phi}^{2}\right)\tilde\Xi_0=\tilde M\,\tilde\Xi_0 .
+\left(\omega^{2}-4\pi^{2}\nu_{\Phi}^{2}\right)\tilde\Xi_0=\tilde M\,\tilde\Xi_0 .
 $$
 
-The right side is left multiplication, and that is the whole content. The parent's position-space equation has $\tilde M$ multiplying the field at each event; its transform is the same left multiplication at each wave number, because a constant element has no position dependence to transform. The equation is therefore an eigenvalue problem with $\tilde M$ as the operator and $\omega^{2}/c^{2}-\nu_{\Phi}^{2}$ as the eigenvalue.
+The right side is left multiplication, and that is the whole content. The parent's position-space equation has $\tilde M$ multiplying the field at each event; its transform is the same left multiplication at each wave number, because a constant element has no position dependence to transform. The equation is therefore an eigenvalue problem with $\tilde M$ as the operator and $\omega^{2}-\nu_{\Phi}^{2}$ as the eigenvalue.
 
-The parent's display has a bookkeeping defect, and it is repaired here rather than copied. The parent prints $(\omega^{2}-c^{2}\,4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$. Take $\tilde M=4\pi^{2}\nu_m^{2}e_t$, which the parent's own §*The Two Settings* permits: the right side then has dimension $\mathrm{L}^{-2}$, because $\nu_m$ is an inverse length, while the left side has dimension $\mathrm{T}^{-2}$, because $\omega$ is an inverse time. The two differ by $c^{2}$. The parent's own §*The Equation and Its Operator* fixes $\nu_t'{}^{2}-\nu_{\Phi}^{2}=+\nu_m^{2}$ with $2\pi\nu_t'=\omega/c$, which is the corrected display. The parent's eigenvalue form is therefore its reading with the speed of light divided out, and the article uses the corrected form throughout.
+The parent's display is the reading with the temporal coordinate a length. The parent prints $(\omega^{2}-4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$. Take $\tilde M=4\pi^{2}\nu_m^{2}e_t$, which the parent's own §*The Two Settings* permits: the right side has dimension $\mathrm{L}^{-2}$, because $\nu_m$ is an inverse length, and the left side has the same dimension, because $\omega$ is an inverse length too. The parent's own §*The Equation and Its Operator* fixes $\nu_t'{}^{2}-\nu_{\Phi}^{2}=+\nu_m^{2}$ with $2\pi\nu_t'=\omega$, the same display, and the article uses that form throughout.
 
-The repair is measured, not asserted. On the case $c=2$, $2\pi\nu_m=1.4$, $2\pi\vec\nu_\Phi=(0.9,-0.5,0.3)$ and a Hermitian potential $\tilde M=4\pi^{2}\nu_m^{2}e_t+i(0.3,-0.2,0.5)\cdot\vec e$, the two eigenvalues of $\tilde M$ are $2.576441$ and $1.343559$. On the corresponding solutions the corrected left side returns those two numbers to all printed digits; the parent's expression $\omega^{2}-c^{2}\nu_{\Phi}^{2}$ returns $10.305766$ and $5.374234$, which are the same numbers multiplied by $c^{2}=4$. The residual of the corrected form is $0.0$ and the discrepancy of the uncorrected form is exactly the factor, so the defect is a bookkeeping slip and not a physical disagreement.
+The check is measured, not asserted. On the case $2\pi\nu_m=1.4$, $2\pi\vec\nu_\Phi=(0.9,-0.5,0.3)$ and a Hermitian potential $\tilde M=4\pi^{2}\nu_m^{2}e_t+i(0.3,-0.2,0.5)\cdot\vec e$, the two eigenvalues of $\tilde M$ are $2.576441$ and $1.343559$. On the corresponding solutions $\omega^{2}-4\pi^{2}\nu_{\Phi}^{2}$ returns those two numbers to all printed digits, with residual $0.0$.
 
 What the transform buys is a diagonal basis for the coupling. The parent says that a non-central $\tilde M$ turns the four independent coefficients into four coupled channels. In momentum space the coupling is one $4\times4$ matrix acting on one four-component amplitude, and the channels are its eigenvectors. The transform does not remove the coupling; it exhibits the basis in which the coupling is diagonal, and that basis is available because $\tilde M$ is constant.
 
-The eigenvalue is a frequency squared, so the count doubles again. Each eigenvalue $\eta$ of $\tilde M$ gives $\omega^{2}=c^{2}(4\pi^{2}\nu_{\Phi}^{2}+\eta)$ and therefore two frequencies $\pm c\sqrt{\nu_{\Phi}^{2}+\eta}$, one per sign of $\omega$. The eigenvalue problem fixes the dispersion relation; it does not fix the sign of the frequency, and no choice of $\vec\nu_\Phi$ removes the negative root.
+The eigenvalue is a frequency squared, so the count doubles again. Each eigenvalue $\eta$ of $\tilde M$ gives $\omega^{2}=4\pi^{2}\nu_{\Phi}^{2}+\eta$ and therefore two frequencies $\pm\sqrt{\nu_{\Phi}^{2}+\eta}$, one per sign of $\omega$. The eigenvalue problem fixes the dispersion relation; it does not fix the sign of the frequency, and no choice of $\vec\nu_\Phi$ removes the negative root.
 
 The licence travels with the finding: everything in this section needs $\tilde M$ constant, because the symbol exists only there, and a position-dependent $\tilde M$ replaces the matrix by a convolution with no eigenvalue problem at all.
 
@@ -81,7 +81,7 @@ The proof is one algebraic identity. Put $q=\vec v\cdot\vec e$, the pure vector 
 
 The count is measured. Over three hundred random draws of $(a,\vec v)$ the sorted computed spectrum matched the sorted display to $3.1\times10^{-15}$, and the characteristic polynomial of the computed spectrum matched the polynomial $(x-a)^{2}-\lvert\vec v\rvert^{2}$ squared, coefficient by coefficient, to $1.6\times10^{-13}$. The doubling is therefore not a numerical accident of the examples.
 
-Two eigenvalues, four frequencies, and the parent's "four branches" is a count of the second kind. The parent counts four eigenvalues. Two of them are distinct and each is doubled. If one counts the frequencies $\pm c\sqrt{\nu_{\Phi}^{2}+\eta}$ instead, one gets four values, each carrying the multiplicity of its $\eta$. Both counts reach four; neither is a count of four independent branches, and the phrase "four branches" hides which count is meant. The article writes "two eigenvalues, each doubled" and "four frequencies, each doubled" and uses no other count.
+Two eigenvalues, four frequencies, and the parent's "four branches" is a count of the second kind. The parent counts four eigenvalues. Two of them are distinct and each is doubled. If one counts the frequencies $\pm\sqrt{\nu_{\Phi}^{2}+\eta}$ instead, one gets four values, each carrying the multiplicity of its $\eta$. Both counts reach four; neither is a count of four independent branches, and the phrase "four branches" hides which count is meant. The article writes "two eigenvalues, each doubled" and "four frequencies, each doubled" and uses no other count.
 
 The doubling is the central complex structure, and the sectors sit inside each branch. Because $i$ is central, $L(\tilde M)(i\tilde\Xi)=iL(\tilde M)\tilde\Xi$, so every eigenspace is closed under multiplication by $i$. Because left multiplication commutes with right multiplication, the eigenspace of $\eta$ is the right ideal $\mathbb{B}w$ generated by any one eigenvector $w$. That ideal contains $ww^{*}$, which is Hermitian, and $i\,ww^{*}$, which is anti-Hermitian. **So each branch carries both sectors, and the sector split does not separate the branches.** An eigenspace cannot lie inside one sector, because it is closed under multiplication by $i$ and $i$ exchanges the sectors. The smallest Hermiticity defect attainable inside an eigenspace was $0.000$ over forty branches, reached by $ww^{*}$ itself, and no eigenspace is a sector.
 
@@ -104,7 +104,7 @@ So the material sector is excluded, and the exclusion is a selection rule. A Kle
 The formal consequence, stated after the exclusion and not before. If one keeps the anti-Hermitian potential anyway, the equation still has plane-wave solutions, because the algebra does not care about the reality of an integral. Their eigenvalues are purely imaginary, by §*The Action in Momentum Space: The Spectrum of Left Multiplication*, so
 
 $$
-\frac{\omega^{2}}{c^{2}}=4\pi^{2}\nu_{\Phi}^{2}+i\,\eta,
+\omega^{2}=4\pi^{2}\nu_{\Phi}^{2}+i\,\eta,
 \qquad \eta\in\mathbb{R},
 $$
 
@@ -142,9 +142,9 @@ $$
 a\geq\lvert\vec v\rvert .
 $$
 
-The mechanism is one substitution. With $\eta=a-\lvert\vec v\rvert$ the dispersion is $\omega^{2}=c^{2}(4\pi^{2}\nu_{\Phi}^{2}+a-\lvert\vec v\rvert)$. At small wave number the bracket is dominated by $a-\lvert\vec v\rvert$; when that is negative, $\omega^{2}$ is negative for every $\nu_{\Phi}$ below $\sqrt{\lvert\vec v\rvert-a}$, and $\omega$ is imaginary there. The mode is evanescent in time: it does not oscillate, it grows or decays.
+The mechanism is one substitution. With $\eta=a-\lvert\vec v\rvert$ the dispersion is $\omega^{2}=4\pi^{2}\nu_{\Phi}^{2}+a-\lvert\vec v\rvert$. At small wave number the bracket is dominated by $a-\lvert\vec v\rvert$; when that is negative, $\omega^{2}$ is negative for every $\nu_{\Phi}$ below $\sqrt{\lvert\vec v\rvert-a}$, and $\omega$ is imaginary there. The mode is evanescent in time: it does not oscillate, it grows or decays.
 
-The threshold itself is the massless case. At $a=\lvert\vec v\rvert$ the lower branch vanishes and its dispersion is $\omega^{2}=c^{2}\,4\pi^{2}\nu_{\Phi}^{2}$, the cone. The upper branch has $\eta=2\lvert\vec v\rvert$ and its dispersion is the massive one with $4\pi^{2}\nu_m^{2}=2\lvert\vec v\rvert$. So the two branches are one massless and one massive cone, and the potential's two parts decide which is which.
+The threshold itself is the massless case. At $a=\lvert\vec v\rvert$ the lower branch vanishes and its dispersion is $\omega^{2}=4\pi^{2}\nu_{\Phi}^{2}$, the cone. The upper branch has $\eta=2\lvert\vec v\rvert$ and its dispersion is the massive one with $4\pi^{2}\nu_m^{2}=2\lvert\vec v\rvert$. So the two branches are one massless and one massive cone, and the potential's two parts decide which is which.
 
 The occurrence is common, and the count says so. Over three hundred draws with $a$ standard normal and $\vec v$ standard normal in three dimensions, the lower branch was negative in $276$ of them. The vector part of a random Hermitian potential has three components and its length is typically larger than one component, so a positive scalar part does not by itself keep the spectrum non-negative. **A potential whose scalar part is not larger than the length of its vector part has a tachyon branch**, and that is the generic case for unconstrained coefficients. What the threshold is not: it is not a bound on the energy of a state, and it is not a statement about the sign of the charge. It is a statement about the sign of one eigenvalue of one operator, and its only consequence is the sign of $\omega^{2}$ at small $\nu_{\Phi}$. The parent's two defects — indefinite charge and negative energies — are separate, and neither is decided by this inequality.
 
@@ -172,9 +172,9 @@ One caution the article keeps. The transform is taken at fixed wave number and f
 
 ## The Constraints the Action Imposes: The Constraint Is the Mass Shell
 
-The action's equation is an eigenvalue problem, and that is where the constraint sits. In this chart the field equation reads $\bigl(\omega^{2}/c^{2}-4\pi^{2}\nu_{\Phi}^{2}\bigr)\tilde\Xi_0=\tilde M\tilde\Xi_0$, so the operator's symbol acts on the amplitude and the condition for a nonzero amplitude is that the symbol be singular at that momentum. Nothing is imposed on the amplitude itself.
+The action's equation is an eigenvalue problem, and that is where the constraint sits. In this chart the field equation reads $\bigl(\omega^{2}-4\pi^{2}\nu_{\Phi}^{2}\bigr)\tilde\Xi_0=\tilde M\tilde\Xi_0$, so the operator's symbol acts on the amplitude and the condition for a nonzero amplitude is that the symbol be singular at that momentum. Nothing is imposed on the amplitude itself.
 
-The singular set is the mass shell. The eigenvalue $\tilde M$ contributes $\nu_m^{2}$ on the central part and nothing on the spatial ones, so the singular set is $\omega^{2}/c^{2}-4\pi^{2}\nu_{\Phi}^{2}=4\pi^{2}\nu_m^{2}$ on the branch the amplitude occupies: the cone at $\nu_m=0$ and a two-sheeted surface at finite mass, the two sheets being the two signs of the frequency.
+The singular set is the mass shell. The eigenvalue $\tilde M$ contributes $\nu_m^{2}$ on the central part and nothing on the spatial ones, so the singular set is $\omega^{2}-4\pi^{2}\nu_{\Phi}^{2}=4\pi^{2}\nu_m^{2}$ on the branch the amplitude occupies: the cone at $\nu_m=0$ and a two-sheeted surface at finite mass, the two sheets being the two signs of the frequency.
 
 The mass is the only thing that separates the sheets. A constant connection translates the frequency and rotates the wave vector and leaves the separation at $2\nu_m$, which is why the dispersion relation of this article and the polar article's agree after the substitution that takes one chart to the other. The constraint is therefore one scalar equation on four numbers, and everything else the action says is about the amplitude.
 
@@ -216,7 +216,7 @@ Can the Peirce restriction be imposed inside one eigenspace? The eigenspace of a
 
 ## Summary
 
-The transform of the variational parent's coupled four-channel equation is one eigenvalue problem, $(\omega^{2}/c^{2}-4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$, with the parent's $c^{2}$ restored: the parent prints $\omega^{2}-c^{2}\nu_{\Phi}^{2}$, whose dimension is $\mathrm{T}^{-2}$ against the potential's $\mathrm{L}^{-2}$, and at $c=2$ the two forms differ by the factor $4$.
+The transform of the variational parent's coupled four-channel equation is one eigenvalue problem, $(\omega^{2}-4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$, in the parent's own form: $\omega$ and $\nu_\Phi$ are both inverse lengths, so the symbol and the potential share one dimension.
 
 For a Hermitian $\tilde M=a\,e_t+i\vec v\cdot\vec e$ the spectrum is $a\pm\lvert\vec v\rvert$, each doubled, because $L(\vec v\cdot\vec e)^{2}=-\lvert\vec v\rvert^{2}I$ and the minimal polynomial is quadratic on a four-dimensional space. Measured at $3.1\times10^{-15}$ over three hundred draws. There are two eigenvalues and four frequencies, each doubled; "four branches" names the second count and hides the first.
 
@@ -228,12 +228,12 @@ The lower branch is negative when $\lvert\vec v\rvert>a$, which happened in $276
 
 | Symbol | Meaning |
 | --- | --- |
-| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wavevector; $2\pi\nu_t'=\omega/c$ |
+| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wavevector; $2\pi\nu_t'=\omega$ |
 | $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\nu_t'{}^{2}+\nu_{\Phi}^{2}$ | Its quaternionic norm |
 | $\tilde M$ | The constant potential; Hermitian $a\,e_t+i\vec v\cdot\vec e$ or anti-Hermitian $i\,a\,e_t+\vec v\cdot\vec e$ |
 | $L(\tilde M)$ | Left multiplication by $\tilde M$; complex-linear on $\mathbb{B}$ |
 | $\operatorname{eig}L(\tilde M)=a\pm\lvert\vec v\rvert$ | The spectrum, each value twice |
-| $\omega^{2}/c^{2}-\nu_{\Phi}^{2}$ | The eigenvalue of $\Box_\Phi$ in wave-number units |
+| $\omega^{2}-\nu_{\Phi}^{2}$ | The eigenvalue of $\Box_\Phi$ in wave-number units |
 | $\mathrm{Sc}(\tilde\Xi^{*}\tilde M\tilde\Xi)$ | The potential density; real iff $\tilde M$ Hermitian |
 | $a\geq\lvert\vec v\rvert$ | The non-negativity condition; its failure is the tachyon threshold |
 | $ww^{*}$ | The Hermitian representative of the eigenspace $\mathbb{B}w$ |

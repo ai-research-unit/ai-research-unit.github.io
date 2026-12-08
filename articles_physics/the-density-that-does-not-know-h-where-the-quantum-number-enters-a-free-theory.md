@@ -48,7 +48,7 @@ $$
 \mathcal L_{\mathrm{free}}=-\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}-\tfrac14F_{\mu\nu}F_{\mu\nu}
 -\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}-\tfrac14Z_{\mu\nu}Z_{\mu\nu}
 +M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu
-+\sum_f\bar\psi_f(i\gamma_\mu\partial_\mu-m_f)\psi_f
+-\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)} - \sum_f m_f\bar\psi_f\psi_f
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2 .
 $$
 

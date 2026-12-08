@@ -122,7 +122,7 @@ exactly the statement that the reduction's spin dependence is a coupling effect,
 
 The free density is where the vanishing is decided, and it is decided by the absence of the gauge rows' cross terms.
 
-**What the density has.** The Dirac row is $\bar\psi(i\gamma_\mu\partial_\mu-m)\psi$; the gauge rows are the four
+**What the density has.** The Dirac row is $-\sum_{\mu}\bar\psi\,\vec e_{\mu}\,(\partial_{\mu}\psi)\,\vec e_{\tau(\mu)} - m\bar\psi\psi$; the gauge rows are the four
 curvature squares. There is no row that multiplies a fermion bilinear by a curvature, because such a row is a vertex
 and the ray deleted all fifty-three of them.
 

@@ -1542,6 +1542,12 @@
 <a href="articles_physics/the-spin-half-fluid-of-the-biquaternion-dirac-field.html">The Spin-Half Fluid of the Biquaternion Dirac Field</a>
 <!-- the spin-half fluid: the polar data, the flow that is not a gradient, vorticity and its source, the frozen-frame sector, the fluid at a point and the three fluids compared; with the Takabayasi correspondence and the spin-half energy-momentum tensor as sections. -->
 
+<a href="articles_physics/the-spin-half-fluid-and-the-takabayasi-correspondence.html">The Spin-Half Fluid and the Takabayasi Correspondence</a>
+<!-- the Takabayasi comparison: the tensor formulation, the variable mapping, the four brackets and their non-closure, the current and the spin, the domain, the mass term and the stress, and the two consequences computed -- his density is the current's modulus and the mass term couples to the angle.  -->
+
+<a href="articles_physics/the-spin-half-energy-momentum-tensor.html">The Spin-Half Energy-Momentum Tensor</a>
+<!-- the sixteen-component stress: the count, the symmetric and antisymmetric parts, the trace and the pressure, the spin tensor as one element, the pair of conservation laws, the Gordon spin term and the Frenkel condition. -->
+
 #### The Skeleton: Five Steps from the Lagrangian to the Fluid Equations
 
 <!-- the skeleton itself, stated once at no particular group and then taken apart step by step. It begins at the action and
@@ -2508,7 +2514,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The Diagram and the Cross Section
 
-<!-- **The section turns the functionals into rules and amplitudes.** Four articles: the Feynman rules of the fifteen and the eight, the fermion--connection vertex entry by entry, LSZ at the matrix rung, and the three diagrams that exercise the rules. The rules are the model's; the reduction is where amputation and
+<!-- **The section turns the functionals into rules and amplitudes.** Five articles: the Feynman rules of the fifteen and the eight, the fermion--connection vertex entry by entry, LSZ at the matrix rung, the three diagrams that exercise the rules, and the tree-level apparatus above $M_{\mathrm{VR}}$ with no loop to use its propagators in. The rules are the model's; the reduction is where amputation and
      the mass shell fail to commute. -->
 
 <a href="articles_physics/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">The Feynman Rules of the Primordial Model: The Vertices of the Fifteen and the Eight</a>
@@ -2536,6 +2542,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      are instances of. The effective action of the same mode sits with the scalar field it belongs to, in
      *The Chiral Theory and the Lagrangian*; the theorem sits here because what it governs is the
      breaking. -->
+
+<a href="articles_physics/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html">The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$: Seven Vertices, Sixteen Scalar Propagators and No Loop to Use Them In</a>
+<!-- the apparatus at tree order: the seven vertices the sixteen scalars admit, the sixteen propagators they exchange, the amplitude each diagram returns, and the reason no loop stands behind them — the expansion has no renormalised next order to compare with. -->
 
 <a href="articles_physics/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift.html">The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift</a>
 <!-- the apparatus the corner adds: one semiclassical propagator with its Van Vleck determinant and one eikonal phase shift, and no new vertex, ghost or gauge parameter. **Above $M_{\mathrm{VR}}$ the potential is the scalar's own six-term potential**, so the phase shift is nonzero and vanishes where the amplitude does; below $M_{\mathrm{VR}}$ it would be the condensate's. The exact island is the Cartan's commuting wave. -->
@@ -5896,6 +5905,12 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <a href="articles_physics/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html">The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit</a>
 <!-- the solutions in the algebra: plane waves at rest and at momentum, the polarisation biquaternion, the spin sums and the completeness relation, orthogonality and covariant normalisation, the bilinears, the Pauli limit and the Weyl split; with the explicit solutions (the field as a gradient, the spherical and cylindrical cases) and the degenerate ones (the cone's two sectors) as sections. The free-layer article states the equation in its gamma form; the sums, the normalisation and the biquaternion plane wave are here. -->
+
+<a href="articles_physics/explicit-solutions-of-the-biquaternionic-dirac-equation.html">Explicit Solutions of the Biquaternionic Dirac Equation</a>
+<!-- the solutions in closed form: the plane-wave kernel on the light cone, the massive branches, the field as the gradient of a scalar, and the spherical and cylindrical harmonics. -->
+
+<a href="articles_physics/degenerate-solutions-of-the-biquaternionic-dirac-equation.html">Degenerate Solutions of the Biquaternionic Dirac Equation</a>
+<!-- the sector solutions: three objects called L and R, massive plane waves in the degenerate frame, the $\Sigma_{01}$ and $\Sigma_{00}$ sectors, the massless case, and what degeneracy is not. -->
 
 <!-- a non-trivial background's solutions would stand here; the free layer has no background. -->
 

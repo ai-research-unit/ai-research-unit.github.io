@@ -17,7 +17,7 @@ What the complete polar decomposition cannot see is the spin, and that is the sh
 
 The word, its two branches, the logarithmic derivative, the two polar equations and the Lorenz display are the polar article's. What is added here is the fluid identification, the Euler equation, the decomposition of the field strength, the equation of state, and the comparison with the other two fluid articles of the block.
 
-The flow is normalised to $\sum_{\imath}\varepsilon_{\imath} u_{\imath} u_{\imath}=-1$, so the corpus's four-velocity is $v_{\Phi,\imath}=c\,u_{\imath}$ and the acceleration displayed is $a_{\imath}=\sum_{\jmath}\varepsilon_{\jmath} u_{\jmath}\partial_{\jmath} u_{\imath}$; the physical acceleration is $c^2a_{\imath}$. The subscript $\Phi$ of the material sector is dropped where no confusion arises.
+The flow is normalised to $\sum_{\imath}\varepsilon_{\imath} u_{\imath} u_{\imath}=-1$, so the corpus's four-velocity is $v_{\Phi,\imath}=u_{\imath}$ and the acceleration displayed is $a_{\imath}=\sum_{\jmath}\varepsilon_{\jmath} u_{\jmath}\partial_{\jmath} u_{\imath}$; the physical acceleration is $a_{\imath}$. The subscript $\Phi$ of the material sector is dropped where no confusion arises.
 
 ## The Word, Read as Fluid Data
 
@@ -179,7 +179,7 @@ $$
 p_{\mathrm{mass}}=\tfrac13m^{2}\Bigl(\sum_{\imath,\jmath}A_{\imath} A_{\jmath}\mathsf{P}_{\imath\jmath}-\tfrac12\sum_{\imath,\jmath}g_{\imath\jmath}\mathsf{P}_{\imath\jmath}A^{2}\Bigr)=\tfrac12m^{2}\varrho^{2}.
 $$
 
-**So the mass term is a stiff fluid: $\epsilon=p=\tfrac12m^{2}\varrho^{2}$ and the sound speed is $c$.** This is the equation of state that §*The Euler Equation* read off the density-gradient force, and the agreement is the check that the force and the stress are the same object.
+**So the mass term is a stiff fluid: $\epsilon=p=\tfrac12m^{2}\varrho^{2}$ and the sound speed is $1$.** This is the equation of state that §*The Euler Equation* read off the density-gradient force, and the agreement is the check that the force and the stress are the same object.
 
 The field-strength part is traceless, transverse-anisotropic, and invisible to the word. It is quadratic in $F$, its trace vanishes identically, and its transverse traceless projection is nonzero wherever the field strength's own transverse part is — so the stress is that of a perfect fluid only where $F$ is negligible against the mass, which is the long-wavelength limit. The word has no parameter that could carry this part: the four parameters are a scale, a direction and a sign, and the anisotropy is a function of the field strength's three electric and three magnetic components in the flow frame.
 
@@ -193,7 +193,7 @@ The Dirac word is a decomposition of an element of $\mathbb{B}$ into four factor
 2. The density is positive wherever the chart exists. $\varrho=\sqrt{-A^{2}}>0$ by construction, and it cannot vanish: the chart fails first, on the lightlike set. The scalar fluid can be zero at a point; this one cannot.
 3. The continuity equation is the Lorenz condition. $\sum_{\imath}\partial_{\imath}(ru_{\imath})=0$ is not an analogue of continuity but the condition itself, and it removes one of the four parameters, leaving the three helicities.
 4. The acceleration is kinematic, not dynamical. $a_{\imath}=-\nabla_{\imath}\ln \varrho-E_{\imath}/\varrho$ holds for every potential of the form $A=ru$, whether or not it solves anything. The dynamics is in the closure of §*The Correspondence, Compared with the Other Two*.
-5. It carries a stiff pressure. $p=\epsilon=\tfrac12m^{2}\varrho^{2}$ and the sound speed is $c$, read off the density-gradient force and confirmed by projecting the mass term of the stress.
+5. It carries a stiff pressure. $p=\epsilon=\tfrac12m^{2}\varrho^{2}$ and the sound speed is $1$, read off the density-gradient force and confirmed by projecting the mass term of the stress.
 6. It carries a transverse force that no other field fluid has. $E_{\imath}/\varrho$ is the only non-gradient force in the three cases, and it is what makes the flow non-geodesic.
 7. An irrotational flow is geodesic. $u=\partial\xi_{\mathrm{pot}}$ forces $a=0$; equivalently $E=-\vec\nabla_\Phi \varrho$. A fluid with a stiff pressure that falls freely.
 8. It generates vorticity although it is barotropic. The baroclinic torque vanishes, since $p$ is a function of $\varrho$ alone, and yet $\vec\nabla_\Phi\wedge(E/\varrho)\ne0$ generates vorticity wherever $E$ is not parallel to $\vec\nabla_\Phi \varrho$. No classical fluid does this.
@@ -339,7 +339,7 @@ The Dirac word over-describes its fluid and the Proca word under-describes its f
 | $\mathsf{P}_{\imath\jmath}=g_{\imath\jmath}+u_{\imath} u_{\jmath}$ | the projector onto the rest space |
 | $\nabla_{\imath}=\sum_{\jmath}\mathsf{P}_{\imath\jmath}\partial_{\jmath}$ | the transverse gradient |
 | $S=\mathrm{Sc}((\tilde\nabla_\Phi)^\natural\tilde A_\Phi)$ | the Lorenz scalar, equal to $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} A_{\imath}$ |
-| $\nu_m=mc$ | the mass wave number |
+| $\nu_m=m$ | the mass wave number |
 | $\langle\tilde Q\rangle_\natural$ | the quaternionic norm |
 
 ## Further Reading

@@ -110,13 +110,13 @@ The corpus's one identity yields four laws. On a frame each acquires a frame-dep
 | phase, $\tilde\Xi\mapsto\tilde\Xi e^{i\alpha}$ | $\sum_{\imath}\partial_{\imath}J_{\imath}=0$ | $\sum_{\imath}\nabla_{\imath}J_{\imath}=0$ | the connection in $D_{\imath}$ |
 | translation | $\sum_{\imath}\partial_{\imath}T_{\imath\jmath}=0$ | $\sum_{\imath}\nabla_{\imath}T_{\imath\jmath}=0$ | the Christoffels, as above |
 | rotation | $\sum_{\imath}\partial_{\imath}S_{\imath\jmath k}=\tau_{\jmath k}$ | $\sum_{\imath}\nabla_{\imath}S_{\imath\jmath k}=\tau_{\jmath k}$ | the contortion, if torsion is present |
-| probability, $\tilde\Xi\mapsto e^{i\beta}\tilde\Xi$ | $\sum_{\imath}\partial_{\imath}(\bar{\tilde\Xi}\gamma_{\imath}\tilde\Xi)=0$ | same with $\nabla$ | the connection, and it cancels for a $U(1)$ phase |
+| probability, $\tilde\Xi\mapsto e^{i\beta}\tilde\Xi$ | $\sum_{\imath}\partial_{\imath}(i\bar{\tilde\Xi}\,\vec e_{\imath}\,\tilde\Xi\,\vec e_{\tau(\imath)})=0$ | same with $\nabla$ | the connection, and it cancels for a $U(1)$ phase |
 
 Two entries deserve a sentence.
 
 *The rotation law is already a torque.* Its right-hand side is not zero even flat, and the corpus's spin-half article computes it as a commutator with the rotor connection. On a frame the torque's connection is the same $\vec\Omega_{\imath}$ the Dirac sector could not determine. So two of the four laws — translation and rotation — end at the same open object.
 
-*The probability law's connection cancels.* A $U(1)$ phase rotation's current is built from $\bar{\tilde\Xi}\gamma_{\imath}\tilde\Xi$, and $\gamma_{\imath}$ is covariantly constant in a metric-compatible connection, so the connection's contribution to $\sum_{\imath}\nabla_{\imath}j_{\imath}$ cancels against its conjugate. This is why the corpus can state the probability current's conservation without a connection, and it is the one of the four laws that transports without repair.
+*The probability law's connection cancels.* A $U(1)$ phase rotation's current is built from $i\bar{\tilde\Xi}\,\vec e_{\imath}\,\tilde\Xi\,\vec e_{\tau(\imath)}$, and $\gamma_{\imath}$ is covariantly constant in a metric-compatible connection, so the connection's contribution to $\sum_{\imath}\nabla_{\imath}j_{\imath}$ cancels against its conjugate. This is why the corpus can state the probability current's conservation without a connection, and it is the one of the four laws that transports without repair.
 
 ## What the Article Establishes and What It Leaves
 

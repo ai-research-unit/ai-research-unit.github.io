@@ -5,9 +5,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 ----> <a href="the-proca-equation-massive-spin-1-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The Proca system is one biquaternion equation, $\tilde\nabla_\Phi\tilde F=4\pi^2\nu_m^2\tilde A_\Phi$ with $\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$, and the mass term alone does the structural work: it makes the Lorenz condition $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)=0$ a consequence of the equation, breaks local invariance, and leaves three polarizations at each wavevector with $\omega^2=4\pi^2c^2(\vec\nu_\Phi^2+\nu_m^2)$.
+**Claim.** The Proca system is one biquaternion equation, $\tilde\nabla_\Phi\tilde F=4\pi^2\nu_m^2\tilde A_\Phi$ with $\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$, and the mass term alone does the structural work: it makes the Lorenz condition $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)=0$ a consequence of the equation, breaks local invariance, and leaves three polarizations at each wavevector with $\omega^2=4\pi^2(\vec\nu_\Phi^2+\nu_m^2)$.
 
-**Symbols:** $\tilde A_\Phi\in\mathbb{B}_\Phi$ the anti-Hermitian four-potential; $\tilde F\in\mathbb{B}_V$ the pure-vector field strength; $\tilde\nabla_\Phi$ the biquaternionic gradient; $\natural$ the quaternion conjugate; $\mathrm{Sc}$ the scalar part; $\Box_\Phi$ the d'Alembertian; $\nu_m=mc$ the mass wave number; $S$ the Lorenz scalar; $\tilde\Upsilon_\Phi=i\frac{\omega}{2\pi c}e_t+\vec\nu_\Phi$ the wave-number element; $\theta_{\mathrm{pwp}}$ the plane-wave phase; $A_t$ the temporal amplitude; $\vec a$ the spatial amplitude; $\kappa$ a coupling.
+**Symbols:** $\tilde A_\Phi\in\mathbb{B}_\Phi$ the anti-Hermitian four-potential; $\tilde F\in\mathbb{B}_V$ the pure-vector field strength; $\tilde\nabla_\Phi$ the biquaternionic gradient; $\natural$ the quaternion conjugate; $\mathrm{Sc}$ the scalar part; $\Box_\Phi$ the d'Alembertian; $\nu_m=mc$ the mass wave number; $S$ the Lorenz scalar; $\tilde\Upsilon_\Phi=i\frac{\omega}{2\pi}e_t+\vec\nu_\Phi$ the wave-number element; $\theta_{\mathrm{pwp}}$ the plane-wave phase; $A_t$ the temporal amplitude; $\vec a$ the spatial amplitude; $\kappa$ a coupling.
 
 ## The Load-Bearing Ideas
 
@@ -43,15 +43,15 @@ The algebra's form of the drop is a rank: left multiplication by the on-shell sy
 
 ### 4. Plane waves: the dispersion relation and the counting
 
-With $\tilde A_\Phi=\tilde A_{\Phi,0}\exp(-i\theta_{\mathrm{pwp}})$, $\tilde A_{\Phi,0}=A_te_t+\vec a$ (so $A_t$ is purely imaginary and $\vec a$ real), and $\theta_{\mathrm{pwp}}=\omega r_t^{\prime}/c-2\pi\vec\nu_\Phi\cdot\vec r$, the Klein–Gordon reduction requires
+With $\tilde A_\Phi=\tilde A_{\Phi,0}\exp(-i\theta_{\mathrm{pwp}})$, $\tilde A_{\Phi,0}=A_te_t+\vec a$ (so $A_t$ is purely imaginary and $\vec a$ real), and $\theta_{\mathrm{pwp}}=\omega r_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec r$, the Klein–Gordon reduction requires
 
 $$
-\frac{\omega^2}{c^2}-4\pi^2\vec\nu_\Phi^2=4\pi^2\nu_m^2,\qquad\text{i.e.}\qquad \omega^2=4\pi^2c^2(\vec\nu_\Phi^2+\nu_m^2),
+\omega^2-4\pi^2\vec\nu_\Phi^2=4\pi^2\nu_m^2,\qquad\text{i.e.}\qquad \omega^2=4\pi^2(\vec\nu_\Phi^2+\nu_m^2),
 $$
 
 the physical relativistic dispersion relation; the angle is real, so the exponent is a phase and not a decay.
 
-The Lorenz condition on a plane wave reads $\mathrm{Sc}(2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde A_{\Phi,0})=-\frac{\omega}{c}A_t+2\pi i\vec\nu_\Phi\cdot\vec a$, fixing $A_t=2\pi i\frac{c}{\omega}\vec\nu_\Phi\cdot\vec a$ — purely imaginary for real $\vec\nu_\Phi$ and $\vec a$, so the potential stays in $\mathbb{B}_\Phi$, and no condition is placed on the direction of $\vec a$.
+The Lorenz condition on a plane wave reads $\mathrm{Sc}(2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde A_{\Phi,0})=-\omega A_t+2\pi i\vec\nu_\Phi\cdot\vec a$, fixing $A_t=\frac{2\pi i}{\omega}\vec\nu_\Phi\cdot\vec a$ — purely imaginary for real $\vec\nu_\Phi$ and $\vec a$, so the potential stays in $\mathbb{B}_\Phi$, and no condition is placed on the direction of $\vec a$.
 
 The amplitude data are the three real components of $\vec a$: the time component is not independent, and the dispersion relation fixes $\omega$ without reducing the amplitudes. Hence two transverse directions in the plane orthogonal to $\vec\nu_\Phi$ and one longitudinal along it; the counting is linear in the field, so a superposition of two independent plane waves suffices to test it.
 
@@ -75,7 +75,7 @@ The algebra adds a compact statement of the pairing, a one-line derivation of th
 2. Its mass term is the only non-invariant piece of the density, so local invariance fails and the Lorenz condition follows from the equation rather than being imposed.
 3. The derivation uses three facts — pure-vector field strength, central scalar d'Alembertian, finite mass — and yields $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)=0$.
 4. At $m=0$ the constraint changes status, the count falls from three to two, and local invariance emerges, while the symbol, the left-hand side and the carrier stay continuous, the rank dropping from four to two.
-5. On a plane wave the dispersion relation is $\omega^2=4\pi^2c^2(\vec\nu_\Phi^2+\nu_m^2)$, the Lorenz condition fixes $A_t=2\pi i(c/\omega)\vec\nu_\Phi\cdot\vec a$, and the three real components of $\vec a$ are the two transverse and one longitudinal polarizations.
+5. On a plane wave the dispersion relation is $\omega^2=4\pi^2(\vec\nu_\Phi^2+\nu_m^2)$, the Lorenz condition fixes $A_t=2\pi i/\omega\vec\nu_\Phi\cdot\vec a$, and the three real components of $\vec a$ are the two transverse and one longitudinal polarizations.
 
 ## One-Sentence Version
 

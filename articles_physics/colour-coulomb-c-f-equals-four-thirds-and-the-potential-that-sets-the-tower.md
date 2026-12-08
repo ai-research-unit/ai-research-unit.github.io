@@ -10,7 +10,7 @@ corner's parameter is tied to the coupling; this one shows what the coupling mul
 effective density, and its colour content is one Casimir.
 
 **The term it exploits.** The quark bilinear's coupling to the time component of the gluon,
-$g_s\bar q\gamma^0T^aqA^a_0$, together with the $G^2$ term that gives the field its propagator. In the static limit
+$g_s\left(i\bar q\,\vec e_{0}\,T^a\,q\,\vec e_{\tau(0)}\right)A^a_0$, together with the $G^2$ term that gives the field its propagator. In the static limit
 these two produce $-\tfrac43\alpha_s/(2\pi\,r)$, and the coefficient comes entirely from $T^aT^a=C_F$.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
@@ -36,7 +36,7 @@ magnetic moment, the Darwin term and the two four-fermion (annihilation) operato
 ## The Density and the Action from the Force
 
 **From the density to the potential, in three steps.** First, the fermion bilinear
-$\bar q\,i\gamma^\mu D_\mu q$ contains the interaction $g_s\bar q\gamma^\mu T^aqA^a_\mu$. Second, the $A_0$ component
+$-\sum_{\mu}\bar q\,\vec e_{\mu}\,(D_{\mu}q)\,\vec e_{\tau(\mu)}$ contains the interaction $g_s\left(i\bar q\,\vec e_{\mu}\,T^a\,q\,\vec e_{\tau(\mu)}\right)A^a_\mu$. Second, the $A_0$ component
 solves its own equation with the quark charge density as source. Third, the energy of the resulting field is the
 potential the second quark feels. Each step is a truncation and each is stated.
 
@@ -59,7 +59,7 @@ $v^2$ the Coulomb solution sets. Remove the Coulomb term and the tower has no sc
 ## The Field Equation
 
 **The static equation.** In the static limit the gluon's equation reduces to Gauss's law,
-$\partial_\imath G^{a\imath0}=g_s\bar q\gamma^0T^aq$, linearised in the field. Its solution for a point colour charge
+$\partial_\imath G^{a\imath0}=g_s\left(i\bar q\,\vec e_{0}\,T^a\,q\,\vec e_{\tau(0)}\right)$, linearised in the field. Its solution for a point colour charge
 is $A^a_0=g_sT^a/(8\pi^2\,r)$, and the energy of the field is the potential.
 
 **The linearisation's status.** The full equation has the $f^{ab}$ term, and the linearisation drops it. The dropped

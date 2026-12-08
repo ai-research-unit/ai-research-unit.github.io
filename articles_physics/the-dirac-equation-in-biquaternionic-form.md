@@ -18,10 +18,10 @@ $$
 which is the pair of *Operator and Calculus Conventions*. Every derivative in $\tilde\nabla_\Phi$ carries an inverse length, so the coefficient on the right must carry one too, and it is written as the reciprocal of a length:
 
 $$
-\nu_m=mc.
+\nu_m=m.
 $$
 
-That wave number is the reciprocal of the Compton wavelength of the field, and it is the only one the article needs. It is defined in *The Three Wavenumbers of a Particle*, where it is written $\nu_m=mc$. Below, the mass coefficient is always written $\nu_m$ and the mass-squared term always $\nu_m^{2}$. Since $mc=h\,2\pi\nu_m$, the rest energy is $m\,c^{2}$ and the mass shell is $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}\,c^{2}$, so every mass statement is read in this one length. At $m=0$ the pair decouples into the two one-sided equations $\tilde\nabla_\Phi\tilde\Xi_{R}=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L}=0$, one for each value. No matrix, no column and no array enters either line. A frame is declared once, because the value of a part is read by the frame's third direction, and no further choice is made.
+That wave number is the reciprocal of the Compton wavelength of the field, and it is the only one the article needs. It is defined in *The Three Wavenumbers of a Particle*, in the original Planck units used throughout the corpus, where $c=1$ and a time is a length. Below, the mass coefficient is always written $\nu_m$ and the mass-squared term always $\nu_m^{2}$: the rest energy is $\nu_m$ and the mass shell is $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-\nu_m^{2}$, so every mass statement is read in this one length. At $m=0$ the pair decouples into the two one-sided equations $\tilde\nabla_\Phi\tilde\Xi_{R}=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_{L}=0$, one for each value. No matrix, no column and no array enters either line. A frame is declared once, because the value of a part is read by the frame's third direction, and no further choice is made.
 
 **The carrier: this article works on *Introduction to the Spin-Half Bispinor Spaces*.** The spin fixes which subspace of $\mathbb{B}$ may hold a solution, and for spin one-half the fixing is sharp. The operator acts by left multiplication, so a carrier must be closed under multiplication on the left by an **arbitrary** element, and the subspaces of an algebra with that property are its left ideals. The minimal ones here are two-dimensional over $\mathbb{C}$, so a spin-half value needs one of them, and the field uses two: each value is one minimal left ideal $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$, and the field is their sum, which is the whole algebra. The family — the plane, the two spinor spaces $S_\pm$ and the bispinor space that is their sum — is [Introduction to the Spin-Half Bispinor Spaces](the-spin-half-bispinor-spaces.html), where the two consequences are also proved: the carrier absorbs an arbitrary coupling, and no non-zero subspace of the material sector is a left ideal, so a spin-half field cannot be confined to it. Nothing about the carrier is derived below.
 
@@ -29,7 +29,7 @@ This article develops the biquaternionic formulation of the Dirac equation. The 
 
 The article is organized as follows. First the gradient and the equation are stated, then the algebra and the two components of the pair, the value being read as a rule on elements and not as a space. The **value** is not the operator chirality of *Operator Chirality on the Biquaternion Algebra*: that label is a side of an operator and needs neither an element nor a frame, while the value is read from an element and one declared direction. The solutions of the equation have their own article, *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*, and the relation to the Maxwell equation is in *Maxwell's Equations in the Biquaternionic Formulation*; neither is repeated from elsewhere. The two-sided form, the potentials and the algebra discussion follow, and a closing section states which constructions the literature carries beside a Dirac equation and which of them the equation does not need. *The Legacy Pauli Gamma Formulation* prints the older display for the reader who has to compare with it.
 
-The conventions are those of the companion articles: the algebra and its units are those of *Algebra and Element Conventions*, the coordinates, the metric and the frame those of *Frame and Metric Conventions*, and the invertibles and the two writings of the temporal slot those of *Physics Units and Common Elements Conventions*. No formula of theirs is repeated here. Two points are this article's own. The symbol $c$ is the speed of light **in the medium** and $c_0$ the vacuum speed, so that $c=c_0$ only in vacuum and a result quoted with $c$ is a result in the medium. A squared three-vector such as $\vec v^2$ or $\vec p^2$ is the Euclidean square, not the quaternion square, which is its negative; the symbol $v$ is kept for particle and frame velocities.
+The conventions are those of the companion articles: the algebra and its units are those of *Algebra and Element Conventions*, the coordinates, the metric and the frame those of *Frame and Metric Conventions*, and the invertibles and the two writings of the temporal slot those of *Physics Units and Common Elements Conventions*. No formula of theirs is repeated here. One point is this article's own: a squared three-vector such as $\vec v^2$ or $\vec p^2$ is the Euclidean square, not the quaternion square, which is its negative, and the symbol $v$ is kept for particle and frame velocities. The speed of light is one throughout, $c=1$, as in the original Planck units of *Physics Units and Common Elements Conventions*.
 
 ## The Gradient and the Equation
 
@@ -50,7 +50,7 @@ $$
 \;}
 $$
 
-for a field of mass $m$. The gradient differentiates with respect to the coordinates $R_{\imath}$ and carries the unit of an inverse length, so the term it is equated to carries that unit as well: $m$ alone carries a mass, and $\nu_m$ carries the inverse length. The quotient $1/(2\pi\nu_m)=\frac{1}{2\pi (m\,c)}$ is the length of one radian of the mass phase. The parameter $\alpha$ of the harmonic amplitude equation is an inverse length in both entries, and it writes them as $\nu_t^{\prime}$ and $\nu_m$. Here $\nu_t^{\prime}=\frac{E}{c}$ is the energy length.
+for a field of mass $m$. The gradient differentiates with respect to the coordinates $R_{\imath}$ and carries the unit of an inverse length, so the term it is equated to carries that unit as well: $m$ alone carries a mass, and $\nu_m$ carries the inverse length. The quotient $1/(2\pi\nu_m)=\frac{1}{2\pi m}$ is the length of one radian of the mass phase. The parameter $\alpha$ of the harmonic amplitude equation is an inverse length in both entries, and it writes them as $\nu_t^{\prime}$ and $\nu_m$. Here $\nu_t^{\prime}=E$ is the energy length.
 
 The field is one element $\tilde\Xi=\tilde\Xi_{L}+\tilde\Xi_{R}$ of $\mathbb{B}$, and its two parts are the two components that the subscript names. Each line applies the gradient to one component and equates the result to a multiple of the other: the gradient is off-diagonal in the pair, and $\nu_m$ is the coefficient that relates the two. The mass multiplies on the left and is central, so it keeps the value: it relates the two components without moving anything across.
 
@@ -154,7 +154,7 @@ where $\overline{\cdot}$ is the coefficient conjugation of *Algebra and Element 
 
 **Three kinds of action in one operator.** The display mixes a left action, an antilinear map and a right action, and the mixture is the dictionary's content rather than a slip of notation. The time derivative and $\vec\nabla_\Phi$ act from the left; the bar acts on the coefficients, has no side, and is the antilinear entry; the multiplication by $\vec e_z$ acts from the right. How such a combination is printed is fixed by the conventions (*Product and Form Conventions*, both copies): the side is carried by position and never by a mark. The mass term is therefore $\overline{F}\,\vec e_z$ and not a product of two operator letters: the bar is applied to the field and the unit multiplies what comes out. Because $\vec e_z$ has real coefficients, the bar commutes with that multiplication, $\overline{F\vec e_z}=\overline{F}\,\vec e_z$, so the source's order and the corpus's are one operator.
 
-**Why the $1/c$.** The operator adds an inverse time to an inverse length, and only $i\partial/\partial r'_t$ is an inverse length like $\vec\nabla_\Phi$, and the mass term carries that same unit by the identification made at the box. The source prints the equation with the speed of light divided out, where the first factor is $i\partial/\partial r'_t$.
+**Why the two terms add.** The operator adds an inverse time to an inverse length, and $i\partial/\partial r'_t$ is an inverse length like $\vec\nabla_\Phi$ because a time is a length here; the mass term carries that same unit by the identification made at the box. The source keeps the speed of light in that factor and writes the operator with it; in the units of this article the factor is $i\partial/\partial r'_t$.
 
 **One sector, two coordinates.** The operator is read on the material sector $\mathbb{B}_{\Phi}$, where $Q_t=i q'_t$ and $Q_{\imath}=q_{\imath}$. There $R_t=i r'_t$ is the complex time coordinate, so $\partial/\partial r'_t$ differentiates with respect to the physical time and $\partial/\partial R_{\imath}$ is the physical spatial derivative: the two symbols name the two coordinates of one sector and do not mix two conventions. Since $\partial/\partial R_t=-i\partial/\partial r'_t$,
 
@@ -272,7 +272,7 @@ $$
 F = \tfrac12\,f\,\bigl(e_t+\alpha/\sqrt{\alpha^2}\bigr)\exp(i\theta_{\mathrm{pwt}}) + \tfrac12\,f\,\bigl(e_t-\alpha/\sqrt{\alpha^2}\bigr)\exp(-i\theta_{\mathrm{pwt}}),
 $$
 
-Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t/c$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
+Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
 
 where the two factors $\tfrac12(e_t\pm\alpha/\sqrt{\alpha^2})$ are complementary projections built from the unit in the direction of the parameter, and they multiply the field on the right; and $f$ is a solution of the shifted amplitude equation $\vec\nabla_\Phi f+f\alpha=0$. The pair of signs of the frequency and the pair of right multiplications are one pairing: each half of the field is a projected shifted equation.
 
@@ -294,7 +294,7 @@ $$
 \vec\nabla_\Phi f + f\alpha = 0,\qquad \alpha=-i\omega\,\vec e_x ,
 $$
 
-which is the shifted equation in the source's normalization, the frequency entering as the inverse length $\omega/c$. The parameter is an inverse length, as $\vec\nabla_\Phi$ is, so the frequency enters it as $\omega/c$: the general-units form of this $\alpha$ is $-i\frac{\omega}{c}\vec e_x$, the inverse length that *Maxwell's Equations in the Biquaternionic Formulation* prints as $\nu_t^{\prime}$. The corpus's *Biquaternion Regular Functions* writes it with $D=i\vec\nabla_\Phi$, where the same equation reads $Df+f(i\alpha)=0$. The source writes the same amplitude equation in its matrix form, with an operator it calls $D_\omega$; that operator and $\vec\nabla_\Phi+\cdot\,\alpha$ carry the same kernel, so the analysis is the same. The source derives its results in this massless case — the case it calls the neutrino — while the massive parameter $\alpha = -\bigl(i(\omega/c) \vec e_x + 2\pi\nu_m \vec e_y\bigr)$, the same inverse length, is the one carried by the boundary-value treatment of the bag in *Confinement and the Loss of Partonic Information in Biquaternionic Form*.
+which is the shifted equation in the source's normalization, the frequency entering as the inverse length it is here. The parameter is an inverse length, as $\vec\nabla_\Phi$ is, and in the source's units the same $\alpha$ carries the frequency divided by the speed of light; the inverse length that remains is what *Maxwell's Equations in the Biquaternionic Formulation* prints as $\nu_t^{\prime}$. The corpus's *Biquaternion Regular Functions* writes it with $D=i\vec\nabla_\Phi$, where the same equation reads $Df+f(i\alpha)=0$. The source writes the same amplitude equation in its matrix form, with an operator it calls $D_\omega$; that operator and $\vec\nabla_\Phi+\cdot\,\alpha$ carry the same kernel, so the analysis is the same. The source derives its results in this massless case — the case it calls the neutrino — while the massive parameter $\alpha = -\bigl(i\omega \vec e_x + 2\pi\nu_m \vec e_y\bigr)$, the same inverse length, is the one carried by the boundary-value treatment of the bag in *Confinement and the Loss of Partonic Information in Biquaternionic Form*.
 
 With that one remark the three theorems of the hyperholomorphic theory hold for the harmonic field in the same shape as for the electromagnetic field of the companion *The Time-Harmonic Maxwell Operator and the Quaternionic Cauchy Integral*: a **Cauchy integral formula**, with the Cauchy-type operator $\mathcal{C}_{\mathrm{cau},\omega}$ of the amplitude equation acting as the identity on a field of the kernel that is continuous up to the boundary; the **Plemelj–Sokhotski formulas**, which express the one-sided boundary limits of $\mathcal{C}_{\mathrm{cau},\omega} f$ for Hölder data through the principal-value integral; and a **boundary-value criterion**, that a Hölder function on the boundary is the boundary value of a solution of the amplitude equation if and only if it is its own $\mathcal{C}_{\mathrm{cau},\omega}$ image. This is the refund of the price recorded in *An Explicit Dictionary with Conjugation in the Mass Term*: the conjugation obstructs the Cauchy kernel on the two-sided image, and changing the variable back hands the kernel over. It is also the whole content of the second half of the source's title, and it is the Dirac half of the source's thesis — the same parametric equation, at one value of its parameter, is the time-harmonic Maxwell system and, at another, the time-harmonic Dirac system, so that one Cauchy theory serves both. The Dirac case is an instance of the general boundary-value criterion $P_\alpha f = f$ of *Biquaternion Regular Functions*; what the physics register adds to the general statement is the identification of the parameter and the fields.
 
@@ -327,46 +327,46 @@ This is the biquaternion form of the Minkowski interval. The Lorentzian sign pat
 The **four-velocity biquaternion** is
 
 $$
-\tilde{V}_{\Phi} = \gamma(ic\, e_t + \vec v),
+\tilde{V}_{\Phi} = \gamma(i\, e_t + \vec v),
 $$
 
 where $\vec v$ is the ordinary three-velocity of the particle and
 
 $$
-\gamma = \frac{1}{\sqrt{1 - \vec v^2/c^2}}
+\gamma = \frac{1}{\sqrt{1 - \vec v^2}}
 $$
 
 is the Lorentz factor. The four-velocity satisfies the **normalization condition**
 
 $$
-\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = \gamma^2\big(-c^2 + \vec v^2\big) = -c^2.
+\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = \gamma^2\big(-1 + \vec v^2\big) = -1.
 $$
 
-This is the biquaternion form of the standard relativistic normalization $\sum_{\imath}\varepsilon_{\imath} v_{\imath} v_{\imath} = -c^2$.
+This is the biquaternion form of the standard relativistic normalization $\sum_{\imath}\varepsilon_{\imath} v_{\imath} v_{\imath} = -1$.
 
 ### The Four-Momentum
 
 The **four-momentum biquaternion** is
 
 $$
-\tilde{P}_{\Phi} =m\,\tilde{V}_{\Phi} =m\,c\,\gamma\left(i\,e_t + \frac{\vec v}{c}\right) = i\,\frac{E}{c}\, e_t + \vec p,
+\tilde{P}_{\Phi} =m\,\tilde{V}_{\Phi} =m\,\gamma\left(i\,e_t + \vec v\right) = iE\, e_t + \vec p,
 $$
 
-which is $m\tilde{V}_{\Phi}$; here $E =m\,c^{2}\,\gamma$ is the relativistic energy and $\vec p =m\,\gamma\,\vec v$ is the relativistic three-momentum. The scalar part of $\tilde{P}_{\Phi}$ is $iE/c$, and the vector part is $\vec p$.
+which is $m\tilde{V}_{\Phi}$; here $E =m\,\gamma$ is the relativistic energy and $\vec p =m\,\gamma\,\vec v$ is the relativistic three-momentum. The scalar part of $\tilde{P}_{\Phi}$ is $iE$, and the vector part is $\vec p$.
 
 The four-momentum satisfies the **mass-shell relation**
 
 $$
-\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} =m^{2}\,\tilde{V}_{\Phi}\,\tilde{V}_{\Phi}^{\natural} = -m^{2}\,c^{2}.
+\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} =m^{2}\,\tilde{V}_{\Phi}\,\tilde{V}_{\Phi}^{\natural} = -m^{2}.
 $$
 
 This is the biquaternion form of the standard relativistic energy-momentum relation
 
 $$
-E^2 = \vec p^2 c^2 +m^{2}\,c^{4},
+E^2 = \vec p^2 +m^{2},
 $$
 
-which is obtained by expanding $-m^{2}\,c^{2}= -(E/c)^2 + \vec p^2$.
+which is obtained by expanding $-m^{2}= -E^2 + \vec p^2$.
 
 ### The Four-Acceleration and Four-Force
 
@@ -378,8 +378,8 @@ The **four-acceleration biquaternion** is $\tilde{A}_{\Phi} = d\tilde{V}_{\Phi}/
 |---|---|---|
 | Four-position | $\tilde R_\Phi = i r'_t\, e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | — |
 | Interval | $ds^2 = \langle d\tilde R_\Phi\rangle_{\natural} = d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}$ | $= -d{r'_{t}}^2 +dr_x^2+dr_y^2+dr_z^2$ |
-| Four-velocity | $\tilde{V}_{\Phi} = \gamma(ic\, e_t + \vec v)$ | $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -c^2$ |
-| Four-momentum | $\tilde{P}_{\Phi} =m\,\tilde{V}_{\Phi}$ | $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}\,c^{2}$ |
+| Four-velocity | $\tilde{V}_{\Phi} = \gamma(i\, e_t + \vec v)$ | $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -1$ |
+| Four-momentum | $\tilde{P}_{\Phi} =m\,\tilde{V}_{\Phi}$ | $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}$ |
 | Four-force | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}} = d\tilde{P}_{\Phi}/d\tau$ | — |
 
 These kinematic relations are the biquaternion form of standard relativistic mechanics, and they are the natural setting for the biquaternionic Dirac equation.
@@ -461,7 +461,7 @@ The convention is worth a remark, because the more familiar one takes the *Hermi
 
 The map $\flat$ is the algebra's **real structure**, and its shape is that of a charge-conjugation (Majorana) pairing: it relates the field to its own conjugate. It is *not* the mass term. A coupling built on $\flat$ pairs $\tilde\Xi$ with $\tilde\Xi^{\flat}$ rather than relating two independent chiralities, and because $\flat$ is antilinear such a coupling is not invariant under the continuous central phase — precisely the two differences between a Majorana-type pairing and an ordinary Dirac mass. The single-field equation $\tilde\nabla_\Phi\tilde\Xi = 2\pi\nu_m\,\tilde\Xi^{\flat}$ is a real-linear equation of that type; it is a different equation from the one studied here, and its central-phase plane waves sit on the *spacelike* locus, not on the physical mass shell. The map $\flat$ is retained in the framework for what it is genuinely for — conjugation, the $\mathbb{B}_{\Psi}/\mathbb{B}_{\Phi}$ split, the trace and bilinear pairings, and the real-form question of Dirac versus Majorana fermions, which the companion articles on chirality, the neutrino, and the CPT theorem develop. In the present article $\flat$ is used only for conjugation, never as the mass.
 
-**The associated Klein–Gordon equation.** Applying $(\tilde\nabla_\Phi)^{\natural}$ to the first member of the pair and substituting the second gives $\Box_\Phi\tilde\Xi_{R}=\tilde\Xi_{R}\,4\pi^{2}\nu_m^{2}$, and likewise for $\tilde\Xi_{L}$. With $\frac{1}{2\pi}$ and $c$ restored, each chiral component satisfies
+**The associated Klein–Gordon equation.** Applying $(\tilde\nabla_\Phi)^{\natural}$ to the first member of the pair and substituting the second gives $\Box_\Phi\tilde\Xi_{R}=\tilde\Xi_{R}\,4\pi^{2}\nu_m^{2}$, and likewise for $\tilde\Xi_{L}$. With the $2\pi$ of the gradient restored, each chiral component satisfies
 
 $$
 \left(\Box_\Phi - 4\pi^{2}\nu_m^{2}\right)\tilde\Xi_{L,R} = 0 ,
@@ -471,7 +471,7 @@ in agreement with the companion article on the Klein–Gordon equation. This is 
 
 ## The Solutions and the Correspondence Elsewhere
 
-**The solutions.** The plane waves, the massless and the massive kernel conditions, the spherical and cylindrical solutions, and the field read as the gradient of a scalar potential are developed in *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*, together with the shifted gradient, the completion, the nullness of the elementary field and the constrained redundancy of the potential.
+**The solutions.** The plane waves, the massless and the massive kernel conditions, the spherical and cylindrical solutions, and the field read as the gradient of a scalar potential are developed in *Explicit Solutions of the Biquaternionic Dirac Equation*, together with the shifted gradient, the completion, the nullness of the elementary field and the constrained redundancy of the potential.
 
 **The correspondence.** The Maxwell correspondence, the static-medium dictionary, the mass-shell condition and the Lanczos feedback reading are developed in *Maxwell's Equations in the Biquaternionic Formulation*.
 
@@ -527,7 +527,7 @@ The biquaternion formulation adds three things:
 
 **2. A compact notation for the value.** The value is a letter, $L$ or $R$. No index is written: the field is one element, its two parts are named by the letter of their component, and the mass is the coefficient that relates them.
 
-**3. A natural language for relativistic kinematics.** The four-velocity $\tilde{V}_{\Phi}$, the four-momentum $\tilde{P}_{\Phi}$, and the mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}\,c^{2}$ are all natural objects in the biquaternion algebra. The Dirac equation is naturally stated in terms of these objects, and the plane-wave solutions are naturally written in terms of the wave biquaternion $\tilde\Upsilon_{\Phi}=\tilde{P}_{\Phi}$ and the four-position $\tilde R_\Phi$.
+**3. A natural language for relativistic kinematics.** The four-velocity $\tilde{V}_{\Phi}$, the four-momentum $\tilde{P}_{\Phi}$, and the mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}$ are all natural objects in the biquaternion algebra. The Dirac equation is naturally stated in terms of these objects, and the plane-wave solutions are naturally written in terms of the wave biquaternion $\tilde\Upsilon_{\Phi}=\tilde{P}_{\Phi}$ and the four-position $\tilde R_\Phi$.
 
 ### The Mass as a Non-Integrable Phase
 
@@ -547,7 +547,7 @@ $$
 U_{\mathrm{vec},\imath} = \frac{p_{\imath}}{m}
 $$
 
-satisfies $\sum_{\imath}\varepsilon_{\imath} U_{\mathrm{vec},\imath} U_{\mathrm{vec},\imath} = 1$. The momentum per unit mass is a unit vector, and the source reads it as the unit vector that carries the mass term. The condition is this article's own mass shell and not a new one: dividing $\langle\tilde\Upsilon_\Phi\rangle_{\natural}=-\nu_m^{2}$ by $\nu_m^{2}$ gives $-(\nu_t'/\nu_m)^{2}+|\vec\nu_\Phi/\nu_m|^{2}=1$, and the two brackets are $U_{\mathrm{vec},t}=E/(mc^{2})$ and $U_{\mathrm{vec},k}=p_{\imath}/(mc)$, the slots of $\tilde V_\Phi/c$ for a plane wave. What the source adds is the reading of that unit vector as the carrier of the mass term, and the reading is a statement about the equation of §*The Biquaternionic Dirac Equation* and not about a different one.
+satisfies $\sum_{\imath}\varepsilon_{\imath} U_{\mathrm{vec},\imath} U_{\mathrm{vec},\imath} = 1$. The momentum per unit mass is a unit vector, and the source reads it as the unit vector that carries the mass term. The condition is this article's own mass shell and not a new one: dividing $\langle\tilde\Upsilon_\Phi\rangle_{\natural}=-\nu_m^{2}$ by $\nu_m^{2}$ gives $-(\nu_t'/\nu_m)^{2}+|\vec\nu_\Phi/\nu_m|^{2}=1$, and the two brackets are $U_{\mathrm{vec},t}=E/m$ and $U_{\mathrm{vec},k}=p_{\imath}/m$, the slots of $\tilde V_\Phi$ for a plane wave. What the source adds is the reading of that unit vector as the carrier of the mass term, and the reading is a statement about the equation of §*The Biquaternionic Dirac Equation* and not about a different one.
 
 This interpretation is the origin of the *triality construction* recorded in the companion articles. The two parts of the field, the vector they combine into, and the unit vector $K$ are the three objects that the order-three map permutes; the mass term is the coupling that the order-three (cubic) form expresses. The reader who wants the construction itself is referred to *The s-Vector Representation of the Dirac Spinor in Biquaternionic Form*, *Triality and the Ding Construction for the Dirac Spinor in Biquaternionic Form*, and *Dual Equivalence of the Dirac and Topologically Massive Connections*. The present article records only the origin: the mass is a unit vector, a non-integrable phase, and it is the object the triality construction is built on.
 
@@ -718,9 +718,9 @@ $$
 
 one for each letter of the pair; the single equation $\tilde\nabla_\Phi\tilde\Xi=0$ is the member written $R$. The letters $L$ and $R$ name the two components of the pair; the value is a separate property of an element, read by the basis operator, the value of a product is the value of its right factor, and left multiplication keeps it. The mass multiplies on the left and is central, so it relates the two components and moves no value across. The value is read by one test on the element, $\tilde X\vec e_z=-i\tilde X$ for $L$ and $\tilde X\vec e_z=+i\tilde X$ for $R$, so no column, no basis, no projector and no space of spinors is needed for the reading, and the ideals enter as carriers and not as definitions; §*The Letters Are Not Defined by Idempotents* states why the letters are fixed without one, and §*The Approaches the Equation Does Not Need* states for each of them what it would supply and why the equation does without it. In the massless limit, in the frame whose third direction is the momentum's, each part carries one helicity, the two parts being the two eigenspaces of the value test there and the letter of the pair being the other value (§*Chirality*). The member written $R$ has the same form as the source-free biquaternion Maxwell equation, and the member written $L$ is its conjugate. The structural identity is the statement that both fields are read in the same algebra — no matrix, no column and no separate space. Each part satisfies the Klein–Gordon equation $(\Box_\Phi - 4\pi^{2}\nu_m^{2})\tilde\Xi_{L,R} = 0$.
 
-The relativistic kinematic relations are expressed in the same language: the four-velocity $\tilde{V}_{\Phi} = \gamma(ic\, e_t + \vec v)$ satisfies $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -c^2$, the four-momentum $\tilde{P}_{\Phi} =m\,\tilde{V}_{\Phi}$ satisfies the mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}\,c^{2}$, and the four-position $\tilde R_\Phi = i r'_t\, e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ gives the invariant interval $ds^2 = \langle d\tilde R_\Phi\rangle_{\natural} = d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}$.
+The relativistic kinematic relations are expressed in the same language: the four-velocity $\tilde{V}_{\Phi} = \gamma(i\, e_t + \vec v)$ satisfies $\tilde{V}_{\Phi}\tilde{V}_{\Phi}^{\natural} = -1$, the four-momentum $\tilde{P}_{\Phi} =m\,\tilde{V}_{\Phi}$ satisfies the mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}$, and the four-position $\tilde R_\Phi = i r'_t\, e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ gives the invariant interval $ds^2 = \langle d\tilde R_\Phi\rangle_{\natural} = d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}$.
 
-**The solutions** are in *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*: the massless plane wave with $\tilde\Upsilon_{\Phi}\tilde\Xi_{0} = 0$ and its two-state kernel on the light cone, the massive plane waves with the mass shell $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, whose two frequency branches and two spin states give the four solutions the field carries, and the completed spherical and cylindrical harmonics.
+**The solutions** are in *Explicit Solutions of the Biquaternionic Dirac Equation*: the massless plane wave with $\tilde\Upsilon_{\Phi}\tilde\Xi_{0} = 0$ and its two-state kernel on the light cone, the massive plane waves with the mass shell $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, whose two frequency branches and two spin states give the four solutions the field carries, and the completed spherical and cylindrical harmonics.
 
 A second form of the same equation is Kravchenko's, and it is two-sided: $\bigl(i\partial/\partial r'_t+\vec\nabla_\Phi\bigr)F-i\,\overline{F}\,\vec e_z\,2\pi\nu_m=0$, whose free part is $-(\tilde\nabla_\Phi)^{\natural}$ and whose mass term is a coefficient conjugation together with the right multiplication by the direction $\vec e_z$. The conjugation obstructs the analytic theory, so it is moved into the change of variable, and the conjugation-free operator
 
@@ -749,14 +749,12 @@ The biquaternion framework provides a compact and unified language for the Maxwe
 | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec e_z)$ | The idempotents derived from the frame's third unit; right multiplication by them returns the two parts, and they are not what defines the letters |
 | $\gamma_5$ | The fifth basis operator of the frame, the chirality basis operator; its array is printed in *The Legacy Pauli Gamma Formulation* |
 | $i_1,i_2,i_3$ | The source's symbols for the quaternion units $\vec e_x,\vec e_y,\vec e_z$; the scalar imaginary is its $i$ as here |
-| $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
-| $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | Speed of light in vacuum |
 | $\vec v$ | Particle three-velocity |
-| $\gamma = 1/\sqrt{1 - \vec v^2/c^2}$ | Lorentz factor |
+| $\gamma = 1/\sqrt{1 - \vec v^2}$ | Lorentz factor |
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position biquaternion |
-| $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | Four-velocity biquaternion |
-| $\tilde{P}_{\Phi} =m\,\tilde{V}_{\Phi}$ | Four-momentum biquaternion, since $m\,c=mc$; the shell is $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}\,c^{2}$ |
-| $\nu_m=mc$ | The mass wave number of the field, the one wave number of the article; $\mathsf{L}^{-1}$, the coefficient of the mass term, and $\nu_m^{2}$ the coefficient of the Klein–Gordon mass term. Its inverse $\lambda_m=1/\nu_m$ is the Compton wavelength; one radian of it is the quotient $1/(2\pi\nu_m)=\frac{1}{2\pi m\,c}$. Defined in *The Three Wavenumbers of a Particle* |
+| $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$ | Four-velocity biquaternion |
+| $\tilde{P}_{\Phi} =m\,\tilde{V}_{\Phi}$ | Four-momentum biquaternion; the shell is $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-m^{2}$ |
+| $\nu_m=m$ | The mass wave number of the field, the one wave number of the article; $\mathsf{L}^{-1}$, the coefficient of the mass term, and $\nu_m^{2}$ the coefficient of the Klein–Gordon mass term. Its inverse $\lambda_m=1/\nu_m$ is the Compton wavelength; one radian of it is the quotient $1/(2\pi\nu_m)=\frac{1}{2\pi m}$. Defined in *The Three Wavenumbers of a Particle* |
 | $\tilde\nabla_\Phi$ | Biquaternionic gradient (Dirac operator), the first-order element of *Operator and Calculus Conventions* |
 | $(\tilde\nabla_\Phi)^{\natural}$ | Its quaternion conjugate |
 | $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ | d'Alembertian, central scalar |
@@ -771,7 +769,7 @@ The biquaternion framework provides a compact and unified language for the Maxwe
 | $\xi_{\mathrm{scl}}$ | Scalar (pseudoscalar-potential) coefficient of the shifted Dirac operator |
 | $\tfrac12(e_t\pm\alpha/\sqrt{\alpha^2})$ | The two complementary projections of the harmonic field, multiplying on the right; they split it into the two signs of the frequency, and in the source's reading the two helicities |
 | $\mathcal{C}_{\mathrm{cau},\omega}$ | The Cauchy-type operator of the amplitude equation; the Cauchy integral formula, the Plemelj–Sokhotski formulas and the boundary-value criterion $\tilde\Xi = \mathcal{C}_{\mathrm{cau},\omega}\tilde\Xi$ on $\Gamma$ hold for it |
-| $\tilde\Upsilon_{\Phi}=\tilde{P}_{\Phi}=i \nu_t^{\prime}e_t+\vec\nu_\Phi$ | Wave biquaternion; $2\pi\nu_t^{\prime}=\omega/c$ |
+| $\tilde\Upsilon_{\Phi}=\tilde{P}_{\Phi}=i \nu_t^{\prime}e_t+\vec\nu_\Phi$ | Wave biquaternion; $2\pi\nu_t^{\prime}=\omega$ |
 | $U_{\mathrm{vec},\imath}$ | Unit complex four-vector carrying the mass term, $2\pi\nu_m\tilde\Xi^{\dagger}iR_{\mathrm{axf},\vec e_x}\tilde\Xi=\tilde\Xi^{\dagger}iR_{\mathrm{axf},\vec e_x}(iK_t\,e_t\tilde\Xi \vec e_x+i\sum_{\imath\in\{x,y,z\}} B_{\mathrm{boost},k}\,\vec e_{\imath}\tilde\Xi \vec e_y)$; $U_{\mathrm{vec},\imath}=\frac{p_{\imath}}{m}$ on shell, $\sum_{\imath}\varepsilon_{\imath} U_{\mathrm{vec},\imath} U_{\mathrm{vec},\imath}=1$ |
 | $iR_{\mathrm{axf},\vec e_x}$ | The timelike basis operator, the Dirac adjoint in the bilinear covariants |
 | $\lvert F\rvert^2 = \langle F\rangle_{*} = \sum_{\imath}\lvert F_{\imath}\rvert^2$ | Hermitian norm of the biquaternion field, the definite one; the probability density of a complex field |
@@ -780,10 +778,11 @@ The biquaternion framework provides a compact and unified language for the Maxwe
 ## Further Reading
 
 - [Introduction to the Spin-Half Bispinor Spaces](the-spin-half-bispinor-spaces.html), for the two minimal left ideals as the carriers of the two values, the exactness of the closure, and the theorem that no subspace of the material sector is a left ideal.
-- *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*, for the plane waves, the massless and massive kernel conditions, the completed spherical and cylindrical solutions and the field as the gradient of a scalar potential.
+- [Explicit Solutions of the Biquaternionic Dirac Equation](explicit-solutions-of-the-biquaternionic-dirac-equation.html), for the plane waves, the massless and massive kernel conditions, the completed spherical and cylindrical solutions and the field as the gradient of a scalar potential.
+- [The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit](the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html), for the pairing, the bilinears, the non-relativistic limit and the massless two-component case.
 - *Maxwell's Equations in the Biquaternionic Formulation*, for the identity of form with the Maxwell equation, the mass term, the static-medium dictionary, the mass shell as a condition and the Lanczos feedback reading.
 - [The AXF Matrices: Axis-Free, Integer Entries](the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the AXF matrices replace the Pauli and gamma matrices.
-- [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html), for the definition of the wave number $\nu_m=mc$ and of the two state wave numbers $\nu_{\Phi}$ and $\nu_t^{\prime}$, their values for the electron, the proton and the other particles, and the unit argument that fixes the coefficient of the mass term.
+- [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html), for the definition of the wave number $\nu_m=m$ and of the two state wave numbers $\nu_{\Phi}$ and $\nu_t^{\prime}$, their values for the electron, the proton and the other particles, and the unit argument that fixes the coefficient of the mass term.
 - P. A. M. Dirac, "The quantum theory of the electron," *Proceedings of the Royal Society A* **117** (1928) 610–624, for the original Dirac equation.
 - P. A. M. Dirac, *The Principles of Quantum Mechanics* (Oxford, 1930), for the foundational treatment of the Dirac equation.
 - J. D. Bjorken and S. D. Drell, *Relativistic Quantum Mechanics* (McGraw-Hill, 1964), for the standard physics treatment.

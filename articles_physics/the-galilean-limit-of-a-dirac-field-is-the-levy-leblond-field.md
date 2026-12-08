@@ -111,7 +111,7 @@ and the four-component Lévy–Leblond Lagrangian is its lift, with the constrai
 derivative. The canonical momenta are not all independent: the conjugate to the constrained component vanishes,
 which is the Lagrangian's statement that the component is not dynamical.
 
-**What the layer's density becomes.** The Dirac row $\bar\psi(i\gamma_\mu\partial_\mu-m)\psi$, with the rest-energy
+**What the layer's density becomes.** The Dirac row $-\sum_{\mu}\bar\psi\,\vec e_{\mu}\,(\partial_{\mu}\psi)\,\vec e_{\tau(\mu)} - m\bar\psi\psi$, with the rest-energy
 phase removed and the terms of first order in $v$ kept to leading order, becomes the Lévy–Leblond Lagrangian. The mass appears as the
 coefficient of the constraint, not as a term of the dispersion; the dispersion is $p^{2}/2m$ and the mass is what
 multiplies it.

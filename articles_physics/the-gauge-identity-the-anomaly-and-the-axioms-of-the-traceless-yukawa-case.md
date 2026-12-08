@@ -61,7 +61,7 @@ $$
 \partial_{\mu}j^{\mu}_{5}=2i\,\bar\xi\,M\,\gamma_{5}\,\xi+\frac{g_{4}^{2}}{16\pi^{2}}\epsilon^{\mu\nu\kappa\lambda}\operatorname{tr}F_{\mu\nu}F_{\kappa\lambda},
 $$
 
-with $M=y\Xi_{0}$. The mass term is traceless, so the trace direction contributes nothing to the axial divergence. In the parent the trace piece $y'(\operatorname{tr}\Xi)\bar\xi\gamma_{5}\xi$ was present; the case removes it.
+with $M=y\Xi_{0}$. The mass term is traceless, so the trace direction contributes nothing to the axial divergence. In the parent the trace piece $y'(\operatorname{tr}\Xi)\left(-i\bar\xi\,\xi\,\vec e_z\right)$ was present; the case removes it.
 
 **What that means for $CP$.** A complex Yukawa coefficient can carry a phase, and a relative phase between two coefficients is invariant under the axial rotation that removes a single coefficient's phase. The parent has two coefficients and therefore one invariant phase, $\arg(y'/y)$. The case has one, whose phase the axial rotation removes. So the matter sector has no $CP$-violating parameter, and the only $CP$-odd parameter left in the theory is the topological angle $\theta_{4}$.
 

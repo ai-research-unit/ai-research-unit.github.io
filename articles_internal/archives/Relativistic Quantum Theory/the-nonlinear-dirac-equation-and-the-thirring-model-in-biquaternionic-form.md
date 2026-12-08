@@ -110,7 +110,7 @@ with $Ξ$ cubic. The three standard models differ only in which bilinear builds 
 
 The **Einstein–Cartan–Sciama–Kibble** theory is general relativity with an independent connection. The torsion is the antisymmetric part of the connection, and the field equation that follows from varying the connection makes the torsion proportional to the spin current of the matter. For a Dirac field the spin current is the axial current $A_{\imath}$ of this article, so the torsion is a function of $A_{\imath}$ rather than an independent field.
 
-Eliminating the torsion returns an interaction of the matter with itself. The torsion enters the covariant derivative through an axial-axial term, so substituting its own expression for it gives a four-fermion interaction of the axial–axial type, with a coefficient fixed by the gravitational coupling. In the notation of this article the interaction is $+\frac{3\kappa}{16}\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath}$, where $\kappa$ is the Einstein gravitational constant, $8\pi G/c^4$. The coefficient is fixed by the elimination and not adjustable, which is what makes the resulting equation a prediction of the geometric extension rather than a model.
+Eliminating the torsion returns an interaction of the matter with itself. The torsion enters the covariant derivative through an axial-axial term, so substituting its own expression for it gives a four-fermion interaction of the axial–axial type, with a coefficient fixed by the gravitational coupling. In the notation of this article the interaction is $+\frac{3\kappa}{16}\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath}$, where $\kappa$ is the Einstein gravitational constant, $8\pi G$. The coefficient is fixed by the elimination and not adjustable, which is what makes the resulting equation a prediction of the geometric extension rather than a model.
 
 ## The Two Standard Models
 
@@ -215,7 +215,7 @@ Two further limits are inherited from other gaps. The Einstein–Cartan route ne
 
 ## Verified Two-Dimensional Relations
 
-The two-dimensional identities on which the Thirring model's one coupling rests were checked directly, in exact arithmetic on the algebra over the Gaussian integers, so every residual below is exactly $0$ and not merely small. The frame is the $\mathbb{B}_{\Phi}$ frame of the conventions article, whose metric is $g_{tt}=-c^{2}$ and $g_{xx}=+1$, so that $\varepsilon_t=-g_{tt}=+1$ on the time index and $\varepsilon_{\imath}=-g_{\imath\imath}=-1$ on the spatial ones.
+The two-dimensional identities on which the Thirring model's one coupling rests were checked directly, in exact arithmetic on the algebra over the Gaussian integers, so every residual below is exactly $0$ and not merely small. The frame is the $\mathbb{B}_{\Phi}$ frame of the conventions article, whose metric is $g_{tt}=-1$ and $g_{xx}=+1$, so that $\varepsilon_t=-g_{tt}=+1$ on the time index and $\varepsilon_{\imath}=-g_{\imath\imath}=-1$ on the spatial ones.
 
 ### The Two Slot Actions
 
@@ -358,7 +358,7 @@ Each bilinear, however, is a pairing and not a product: it is the scalar part of
 | $T_{\imath\jmath}$ | Tensor bilinear; $T_{0k}=\mathrm{Sc}(\tilde{Ξ}^*i\,i\vec e_{\imath}\tilde{Ξ}\vec e_z\vec e_x)$, $T_{j\imath}=\mathrm{Sc}(\tilde{Ξ}^*i\,i\vec e_j\vec e_{\imath}\tilde{Ξ}\vec e_x)$ for $j\ne k$, $T_{\imath\imath}=0$ |
 | $\varepsilon_{\imath} = -g_{\imath\imath}$ | Sign of the index $\mu$ |
 | $g$ | Self-coupling of the Thirring and Soler models |
-| $\kappa = 8\pi G/c^4$ | Einstein gravitational constant |
+| $\kappa = 8\pi G$ | Einstein gravitational constant |
 | $\frac{3\kappa}{8}\sum_{\imath}\varepsilon_{\imath} A_{\imath}\,e_{\imath}\tilde{Ξ}\vec e_z\vec e_{\mathrm{spt}(\imath)}$ | Hehl–Datta term in the equation ($\frac{3\kappa}{16}\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath}$ as a Lagrangian term) |
 | $X$, $M$ | Spin–torsion coupling and torsion mass (propagating-torsion case) |
 | $\sum_{\imath}\varepsilon_{\imath} A_{\imath} A_{\imath} = -\sum_{\imath}\varepsilon_{\imath} V_{\imath} V_{\imath}$ | Two-dimensional current duality (verified exactly) |

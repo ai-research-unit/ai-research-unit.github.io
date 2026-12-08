@@ -38,7 +38,7 @@ do so in two different ways.
 | rows | operator | $d_{\mathrm{op}}$ | $d_{\text{coeff}}$ | total | kind |
 |---|---|---|---|---|---|
 | $1$ | $F_{\imath\jmath}F_{\imath\jmath}$ | $4$ | $0$ | $4$ | marginal |
-| $2$ | $\bar\xi\gamma_{\imath}D_{\imath}\xi$ | $4$ | $0$ | $4$ | marginal |
+| $2$ | $+\sum_{\imath}i\bar\xi\,\vec e_{\imath}\,(D_{\imath}\xi)\,\vec e_{\tau(\imath)}$ | $4$ | $0$ | $4$ | marginal |
 | $3$ | $(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)$ | $4$ | $0$ | $4$ | marginal |
 | $4$ | $\operatorname{tr}\Xi^{2}$ | $2$ | $2$ | $4$ | relevant |
 | $5$ | $(\operatorname{tr}\Xi)^{2}$ | $2$ | $2$ | $4$ | relevant |

@@ -138,7 +138,7 @@ the ghost's contribution.
 what the anomaly's coefficient is, and the computation is the category's one exact perturbative result that is not a
 running.
 
-**The result.** $\partial_{\imath} j^5_{\imath}=\dfrac{g_s^2N_f}{16\pi^2}\sum_aG_{a,\imath\jmath}\tilde G_{a,\imath\jmath} +2\sum_fm_f\bar q_fi\gamma_5q_f$,
+**The result.** $\partial_{\imath} j^5_{\imath}=\dfrac{g_s^2N_f}{16\pi^2}\sum_aG_{a,\imath\jmath}\tilde G_{a,\imath\jmath} +2\sum_fm_f\left(-i\bar q_fi\,q_f\,\vec e_z\right)$,
 and the first term is not multiplied by any coupling that could make it small.
 
 **Why the coefficient is exact.** Adler and Bardeen showed that the anomaly's coefficient receives no corrections

@@ -32,7 +32,7 @@ With one connection, one fermion and one scalar, the dimension-four candidates a
 | candidate | dimension | admitted? | note |
 |---|---|---|---|
 | $\operatorname{tr}\sum F_{\imath\jmath}F_{\imath\jmath}$ | $4$ | yes | the gauge kinetic term |
-| $\bar\Xi\,\gamma_{\imath} D_{\imath}\Xi$ | $4$ | yes | the fermion kinetic term |
+| $+\sum_{\imath}i\bar\Xi\,\vec e_{\imath}\,(D_{\imath}\Xi)\,\vec e_{\tau(\imath)}$ | $4$ | yes | the fermion kinetic term |
 | $\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)$ | $4$ | yes | the scalar kinetic term |
 | $(\operatorname{tr}\Xi^2)^2$ and the other quartics | $4$ | yes | all admitted; none selected — [the residue](which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open.html) |
 | $\bar\Xi\,\Xi\,\Xi$ (Yukawa) | $4$ | yes | with the scalar insertion |

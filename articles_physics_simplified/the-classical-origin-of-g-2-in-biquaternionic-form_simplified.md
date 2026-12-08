@@ -39,7 +39,7 @@ The same factor appears in the intrinsic coupling: with $\tilde S_{\Psi,k}=\frac
 
 ## What the Article Does Not Claim
 
-It does not derive the magnitude of the moment: $g$ is fixed as a ratio, while the scale — one Bohr magneton $\mu_B=ec\frac{1}{4\pi\nu_{m_e}}$ — is imported, since it needs the $h$ the band lacks. It does not claim any convective distribution gives $g=2$: generically it does not, and the $5/8$ construction is built to satisfy the condition. It does not claim the anomaly: $g-2$ is a radiative correction outside the algebra. It does not claim $g=2$ for the electron alone: it holds for any structureless spin-$\frac12$ configuration. It does not claim a dynamical coincidence: the two is a ratio of weights fixed by the double cover.
+It does not derive the magnitude of the moment: $g$ is fixed as a ratio, while the scale — one Bohr magneton $\mu_B=e\frac{1}{4\pi\nu_{m_e}}$ — is imported, since it needs the $h$ the band lacks. It does not claim any convective distribution gives $g=2$: generically it does not, and the $5/8$ construction is built to satisfy the condition. It does not claim the anomaly: $g-2$ is a radiative correction outside the algebra. It does not claim $g=2$ for the electron alone: it holds for any structureless spin-$\frac12$ configuration. It does not claim a dynamical coincidence: the two is a ratio of weights fixed by the double cover.
 
 ## Five-Sentence Summary
 

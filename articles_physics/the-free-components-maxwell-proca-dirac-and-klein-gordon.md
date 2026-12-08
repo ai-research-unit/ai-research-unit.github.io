@@ -73,7 +73,7 @@ Dirac is the spin-1/2 leaf. Its density is
 
 $$
 \mathcal L_{\mathrm{Dirac}}
-=\bar\psi_e\left(i\gamma_\mu\partial_\mu-m_e\right)\psi_e .
+=-\sum_{\mu}\bar\psi_e\,\vec e_{\mu}\,(\partial_{\mu}\psi_e)\,\vec e_{\tau(\mu)} - m_e\bar\psi_e\psi_e .
 $$
 
 Its equation is

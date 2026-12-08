@@ -14,7 +14,7 @@ corner prints.
 
 **The term it deletes.** The loop's contribution is the quantum piece of the coefficient in front of
 $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$: the residue $-b_0g_s^3/(16\pi^2)$ that the counterterm absorbs, together with
-the running that residue generates. The quark kinetic term $\bar q\,i\gamma_\mu D_\mu q$ carries a matching
+the running that residue generates. The quark kinetic term $-\sum_{\mu}\bar q\,\vec e_{\mu}\,(D_{\mu}q)\,\vec e_{\tau(\mu)}$ carries a matching
 correction of the same order and the mass term $-\bar q\,m q$ carries an anomalous dimension of the same order. At
 $\varepsilon_{\mathrm{cls}}\to0$ the density is the same four pieces with every coefficient at its tree value.
 

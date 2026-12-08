@@ -104,10 +104,10 @@ $$
 \qquad\Longleftrightarrow\qquad
 \langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-4\pi^{2}\nu_m^{2}
 \qquad\Longleftrightarrow\qquad
-\langle\tilde P_{\Phi}\rangle_{\natural}=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2},
+\langle\tilde P_{\Phi}\rangle_{\natural}=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2},
 $$
 
-a level set of the biquaternion norm on the material four-wavevector, read indifferently as the wave number $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=i \nu_t^{\prime}e_t+\vec\nu_\Phi$ or as the momentum $\tilde P_{\Phi}=h\,\tilde\Upsilon_{\Phi}$. The two differ by the division alone, so they have the same level sets and different dimensions: $2\pi\nu_t^{\prime}=\omega/c$ and $\nu_{\Phi}=|\vec\nu_\Phi|$ are inverse lengths, and the subtraction above is a subtraction of like quantities, which the momentum form is not. The quadratic form of the path integral is thus the biquaternion norm of $\mathbb{B}_{\Phi}$, shifted by the mass: the exponent's saddle is the biquaternion norm's level set, and the Gaussian's width is the operator whose symbol is that biquaternion norm minus the mass. This is the sense in which the framework's contribution to the scalar path integral is geometry rather than a new mechanism.
+a level set of the biquaternion norm on the material four-wavevector, read indifferently as the wave number $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=i \nu_t^{\prime}e_t+\vec\nu_\Phi$ or as the momentum $\tilde P_{\Phi}=h\,\tilde\Upsilon_{\Phi}$. The two differ by the division alone, so they have the same level sets and different dimensions: $2\pi\nu_t^{\prime}=\omega$ and $\nu_{\Phi}=|\vec\nu_\Phi|$ are inverse lengths, and the subtraction above is a subtraction of like quantities, which the momentum form is not. The quadratic form of the path integral is thus the biquaternion norm of $\mathbb{B}_{\Phi}$, shifted by the mass: the exponent's saddle is the biquaternion norm's level set, and the Gaussian's width is the operator whose symbol is that biquaternion norm minus the mass. This is the sense in which the framework's contribution to the scalar path integral is geometry rather than a new mechanism.
 
 ## The Generating Functional and the Free Gaussian
 
@@ -216,7 +216,7 @@ The classical equation's momentum-space form is the vanishing of the symbol of t
 
 $$
 \left(\nu_t^{\prime\,2}-\nu_{\Phi}^{2}-\nu_m^{2}\right)\xi_{\mathrm{cl}}(\omega,\vec\nu_\Phi)=-J(\omega,\vec\nu_\Phi),
-\qquad 2\pi\nu_t^{\prime}=\frac{\omega}{c},
+\qquad 2\pi\nu_t^{\prime}=\omega,
 $$
 
 so that the propagator is the inverse of the biquaternion norm shifted by the mass. In the framework's terms, the saddle condition is that the wave biquaternion of a free mode, $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$, lies on the level set $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-\nu_m^{2}$ of the biquaternion norm of $\mathbb{B}_{\Phi}$, and the source moves the field off the shell by an amount measured by the biquaternion norm through the kernel. This is the third formulation's version of the same biquaternion-norm geometry that the equation and the propagator exhibit.
@@ -225,12 +225,12 @@ so that the propagator is the inverse of the biquaternion norm shifted by the ma
 
 ### The transfer to the quaternion subspace
 
-The oscillatory functional integral is converted into a decaying one by the Wick rotation, which the companion article *Interpretation of the Wick Rotation in the Biquaternion Universe* identifies with the passage from the material sector to the quaternion subspace: the imaginary time coefficient $i r'_t$ is relabelled as the real coefficient $c\tau$, and a point of $\mathbb{B}_{\Phi}$ becomes a point of $\mathbb{B}_{H}$,
+The oscillatory functional integral is converted into a decaying one by the Wick rotation, which the companion article *Interpretation of the Wick Rotation in the Biquaternion Universe* identifies with the passage from the material sector to the quaternion subspace: the imaginary time coefficient $i r'_t$ is relabelled as the real coefficient $\tau$, and a point of $\mathbb{B}_{\Phi}$ becomes a point of $\mathbb{B}_{H}$,
 
 $$
 \tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\;\in\;\mathbb{B}_{\Phi}
 \qquad\longmapsto\qquad
-\tilde{Q}_E=c\tau\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\;\in\;\mathbb{B}_{H} .
+\tilde{Q}_E=\tau\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\;\in\;\mathbb{B}_{H} .
 $$
 
 On $\mathbb{B}_{H}$ the biquaternion norm is positive definite, and this is exactly what the Euclidean functional integral needs. The action becomes
@@ -317,10 +317,10 @@ The semiclassical expansion about a source has the classical Klein–Gordon equa
 | $\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $\mathbb{B}_{H}$ | Quaternion subspace, target of the Wick rotation |
 | $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Material coordinate, $\in\mathbb{B}_{\Phi}$ |
-| $\tilde{Q}_E=c\tau\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Euclidean coordinate, $\in\mathbb{B}_{H}$ |
+| $\tilde{Q}_E=\tau\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Euclidean coordinate, $\in\mathbb{B}_{H}$ |
 | $\tilde{Ξ}=\xi e_t$ | Scalar (spin-$0$) field, valued in the centre |
-| $\tilde P_{\Phi}=\frac{1}{2\pi}\,(i\omega/c\,e_t+2\pi\vec\nu_\Phi)$ | Material four-wavevector, $\in\mathbb{B}_{\Phi}$ |
-| $\langle\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm; $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-\nu_m^{2}$, equivalently $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}c^{2}$, is the mass shell |
+| $\tilde P_{\Phi}=\frac{1}{2\pi}\,(i\omega\,e_t+2\pi\vec\nu_\Phi)$ | Material four-wavevector, $\in\mathbb{B}_{\Phi}$ |
+| $\langle\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm; $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-\nu_m^{2}$, equivalently $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}$, is the mass shell |
 | $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ | d'Alembertian, series convention |
 | $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal $\nu_m=mc$ is the mass parameter |
 | $\Omega_{\vec\nu_\Phi}=\sqrt{\nu_{\Phi}^{2}+\nu_m^{2}}=\nu_t^{\prime}$ | On-shell frequency, an inverse length: the temporal wave number |

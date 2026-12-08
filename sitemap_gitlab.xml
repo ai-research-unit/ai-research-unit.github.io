@@ -993,6 +993,14 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-spin-half-fluid-and-the-takabayasi-correspondence.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-spin-half-energy-momentum-tensor.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -1527,6 +1535,10 @@
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html</loc>
     <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift.html</loc>
@@ -2694,7 +2706,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-nonlinear-sigma-model-in-biquaternionic-form.html</loc>
@@ -3229,6 +3241,14 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/explicit-solutions-of-the-biquaternionic-dirac-equation.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics/degenerate-solutions-of-the-biquaternionic-dirac-equation.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -3518,7 +3538,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html</loc>
@@ -3526,7 +3546,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop.html</loc>
@@ -3534,7 +3554,7 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-dimension-six-operator-count-tr-f-cubed-and-its-siblings.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-quark-loop-is-the-whole-difference-what-quenching-removes-from-the-coefficient.html</loc>
@@ -4229,10 +4249,6 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_physics/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html</loc>
-    <lastmod>2026-12-04</lastmod>
-  </url>
-  <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/introduction-to-the-biquaternion-universe_simplified.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -4921,6 +4937,14 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/explicit-solutions-of-the-biquaternionic-dirac-equation_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-dirac-equation_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms_simplified.html</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
@@ -5218,6 +5242,14 @@
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-spin-half-fluid-of-the-biquaternion-dirac-field_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-spin-half-fluid-and-the-takabayasi-correspondence_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-spin-half-energy-momentum-tensor_simplified.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -5755,6 +5787,10 @@
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange_simplified.html</loc>
     <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in_simplified.html</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift_simplified.html</loc>
@@ -8447,10 +8483,6 @@
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry_simplified.html</loc>
     <lastmod>2026-12-08</lastmod>
-  </url>
-  <url>
-    <loc>https://a-i-research-unit.gitlab.io/articles_physics_simplified/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://a-i-research-unit.gitlab.io/articles_maths/introduction-to-the-mathematical-corpus.html</loc>

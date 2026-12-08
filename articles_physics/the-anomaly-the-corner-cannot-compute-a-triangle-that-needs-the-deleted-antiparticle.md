@@ -21,7 +21,7 @@ it.
 $$
 \boxed{\;
 \partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}
-+2im_f\bar\psi\gamma_5\psi,
++2im_f\left(-i\bar\psi\,\psi\,\vec e_z\right),
 \qquad
 \frac{e^{2}}{4\pi^{2}}=\frac{\alpha}{\pi}=2.32\times10^{-3},
 \qquad
@@ -37,7 +37,7 @@ and why the answer is a structural one.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the axial current is
-$j^{\mu}_{5}=\bar\psi\gamma^{\mu}\gamma_5\psi$. The anomaly's coefficient is $e^{2}/4\pi^{2}=\alpha/\pi$, and the
+$j^{\mu}_{5}=\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_z\vec e_{\tau(\mu)}$. The anomaly's coefficient is $e^{2}/4\pi^{2}=\alpha/\pi$, and the
 anomalous moment is $a_e=F_2(0)=\alpha/2\pi=1.1614\times10^{-3}$. The triangle's three vertices are one axial and two
 vector, or two axial and one vector; both forms carry the same closed fermion line. The normalisation is stated
 once: the coefficient $e^{2}/4\pi^{2}$ is the one belonging to the invariant
@@ -51,7 +51,7 @@ factor is the dual's, not the loop's, and it is the only factor that separates t
 The anomaly is where the corner's field content touches the axioms of the quantised theory, and the touch is
 informative.
 
-**What the corner has.** The classical axial current's divergence is $2im_f\bar\psi\gamma_5\psi$, and it is an
+**What the corner has.** The classical axial current's divergence is $2im_f\left(-i\bar\psi\,\psi\,\vec e_z\right)$, and it is an
 identity of the equations of motion. The corner keeps it, because it is a classical identity. The corner's axial
 current is conserved in the massless limit, and that conservation is what the classical symmetry says.
 
@@ -168,7 +168,7 @@ difference between a local term and a measure.
 ## The Chain
 
 **The chain's head.** The density's axial current, built from the two spinor fields at the same point. Its classical
-divergence is $2im_f\bar\psi\gamma_5\psi$, which vanishes for a massless fermion: the classical current is conserved,
+divergence is $2im_f\left(-i\bar\psi\,\psi\,\vec e_z\right)$, which vanishes for a massless fermion: the classical current is conserved,
 and that conservation is the theory's stated axial symmetry.
 
 **The chain's broken link.** The one-loop triangle corrects the divergence by a term proportional to
@@ -211,7 +211,7 @@ Its applications are the statements that use the number once it is imported, and
 ## Checks
 
 1. The coefficient. $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$.
-2. The axial divergence. $2im_f\bar\psi\gamma_5\psi$ at the classical level.
+2. The axial divergence. $2im_f\left(-i\bar\psi\,\psi\,\vec e_z\right)$ at the classical level.
 3. The anomaly's term. $\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}$.
 4. The exactness. Adler–Bardeen: the one-loop coefficient is exact.
 5. The triangle's line. Closed through both energy signs.

@@ -21,7 +21,7 @@ $$
 \boxed{\;
 \mathcal L_{\mathrm{em}}
 =-\tfrac14 F_{\mu\nu}F_{\mu\nu}
-+\sum_{f\in\mathrm{ch}}\bar\psi_f\,i\gamma_\mu\partial_\mu\psi_f
++\sum_{f\in\mathrm{ch}}-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)}
 -2\pi ϙ\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f
 -\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f
 +\mathcal L_{\mathrm{scalar}}\;,\qquad
@@ -42,7 +42,7 @@ index low, $F_{\mu\nu}F_{\mu\nu}=2(\vec B\cdot\vec B-\vec E\cdot\vec E)$ in the 
 makes the field's energy $\tfrac12(\vec E^2+\vec B^2)$ positive. The coefficient is not free: rescaling $A_\mu$
 moves it, and the rescaling is fixed by the normalisation of the charge in the covariant derivative.
 
-**The Dirac term.** $\bar\psi_f i\gamma_\mu\partial_\mu\psi_f$ is the free kinetic term, and the interaction is written
+**The Dirac term.** $-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)}$ is the free kinetic term, and the interaction is written
 separately as the vertex. Written with the covariant derivative the two are one line, which is the form the fields
 slot prints. The split form is the one the diagram slot uses, because the quadratic part and the interaction part must
 be separated before a propagator and a vertex can be read off.
@@ -241,12 +241,12 @@ The same $ϙ$ appears three times.
 
 $$
 J_\mu=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_\mu}
-=2\pi ϙ\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu Q_f\psi_f
+=2\pi ϙ\sum_{f\in\mathrm{ch}}\left(i\bar\psi_f\,\vec e_{\mu}\,Q_f\,\psi_f\,\vec e_{\tau(\mu)}\right)
 +\text{the scalar's two-derivative piece},
 $$
 
 and in the units where the action is measured in units of $1/(2\pi)$ the prefactor is one and $J_\mu$ takes the form
-$ϙ\sum_f\bar\psi_f\gamma_\mu Q_f\psi_f$ that the rest of the category prints.
+$ϙ\sum_f\left(i\bar\psi_f\,\vec e_{\mu}\,Q_f\,\psi_f\,\vec e_{\tau(\mu)}\right)$ that the rest of the category prints.
 
 **In the vertex.** Expanding the derivative gives $-2\pi ϙ\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f$, whose
 coefficient is the same number.

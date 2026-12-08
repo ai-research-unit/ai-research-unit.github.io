@@ -5,7 +5,7 @@
 
 **Claim.** The seed identity $\tilde\nabla_\Phi S_{\tilde\Xi}=\tilde P_\Phi$ makes the transform's phase the action, the amplitude is what spreads the support, and the quantum potential is the residue of the missing symbol — so the polar theory has a symbol exactly when the amplitude is constant.
 
-**Symbols:** $S_{\tilde\Xi}$ the action with $\theta_{\mathrm{pha}}=2\piS_{\tilde\Xi}$; $\varrho\ge0$ the amplitude and $\rho_{\mathrm{num}}=\varrho^2$; $\tilde P_\Phi=i(E)e_t+\vec p$ the four-momentum with $E=-\partial S_{\tilde\Xi}/\partial r_t^{\prime}$; $\tilde\Upsilon_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}$ the wave number; $\theta_{\mathrm{pwp}}=\mathrm{Sc}(\tilde\Upsilon_\Phi\tilde R_\Phi^\natural)$ the plane-wave phase; $\Box_\Phi/\varrho$ the curvature bracket; $\mathcal{F}$ the transform; $k_\theta$ the phase's wave number; $\vec u_r$ the transform of $\varrho$.
+**Symbols:** $S_{\tilde\Xi}$ the action with $\theta_{\mathrm{pha}}=2\pi S_{\tilde\Xi}$; $\varrho\ge0$ the amplitude and $\rho_{\mathrm{num}}=\varrho^2$; $\tilde P_\Phi=i(E)e_t+\vec p$ the four-momentum with $E=-\partial S_{\tilde\Xi}/\partial r_t^{\prime}$; $\tilde\Upsilon_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}$ the wave number; $\theta_{\mathrm{pwp}}=\mathrm{Sc}(\tilde\Upsilon_\Phi\tilde R_\Phi^\natural)$ the plane-wave phase; $\Box_\Phi/\varrho$ the curvature bracket; $\mathcal{F}$ the transform; $k_\theta$ the phase's wave number; $\vec u_r$ the transform of $\varrho$.
 
 ## The Load-Bearing Ideas
 

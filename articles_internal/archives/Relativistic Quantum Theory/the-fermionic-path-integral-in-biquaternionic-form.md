@@ -9,7 +9,7 @@ The companion article *The Path Integral in Biquaternionic Form* settles what th
 
 Throughout this article $\theta_{\mathrm{act}}:=2\pi \mathrm{Re}\,S$ is the angle of the action: it is real whenever the action is real, and it is the angle the wave form carries. The weight $\kappa_{\mathrm{act}}:=-2\pi \mathrm{Im}\,S$ accompanies it, zero for a real action and positive for a decaying amplitude, so that $\exp(i\theta_{\mathrm{act}})=\exp(i\theta_{\mathrm{act}})\exp(-\kappa_{\mathrm{act}})$. A complex action carries both factors; a real action carries the angle alone.
 
-**Units.** Throughout, a four-momentum is $(p_0,\vec p)$ with $p_0=E/c$, the mass shell is $E^2=\vec p^{\,2}c^2+m^{2}\,c^{4}$, and every mass enters through the mass wave number $\nu_m=mc$.
+**Units.** Throughout, a four-momentum is $(p_0,\vec p)$ with $p_0=E$, the mass shell is $E^2=\vec p^{\,2}+m^{2}$, and every mass enters through the mass wave number $\nu_m=mc$.
 
 This article applies those findings to the spin-$\tfrac12$ field, where the histories are **anticommuting**. The fermionic path integral differs from the bosonic one in exactly one structural place — the integration variables are odd, so the integral is Berezin's rather than Lebesgue's — and that one difference propagates into every formula. The article establishes:
 
@@ -106,12 +106,12 @@ one gradient per part, and each line composed with the conjugate of the other is
 **The symbol.** On the plane wave $\tilde{Ξ}=\tilde{Ξ}_{0}\exp(-iEr'_t+i\vec p\cdot\vec r)$ the gradient acts as left multiplication by the momentum element
 
 $$
-i h\,\tilde\Upsilon_{\Phi}=i\tilde P_{\Phi}=-\frac{E}{c}\,e_t+i\vec p ,
+i h\,\tilde\Upsilon_{\Phi}=i\tilde P_{\Phi}=-E\,e_t+i\vec p ,
 \qquad
--\frac{1}{4\pi^{2}}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=\frac{E^2}{c^2}-|\vec p|^{2}=-N ,
+-\frac{1}{4\pi^{2}}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=E^2-|\vec p|^{2}=-N ,
 $$
 
-with $\tilde P_{\Phi}=i(E/c)\,e_t+\vec p$ the wave biquaternion. The derivatives bring $-E$ from the time coordinate, through $\partial/\partial R_t=-i\partial/\partial r'_t$ followed by $\partial/\partial r'_t\to-iE$, and $+ip_{\imath}$ from each spatial one. The two lines on a plane wave are therefore
+with $\tilde P_{\Phi}=iE\,e_t+\vec p$ the wave biquaternion. The derivatives bring $-E$ from the time coordinate, through $\partial/\partial R_t=-i\partial/\partial r'_t$ followed by $\partial/\partial r'_t\to-iE$, and $+ip_{\imath}$ from each spatial one. The two lines on a plane wave are therefore
 
 $$
 \big(w_L,w_R\big)\longmapsto\big(i h\,\tilde\Upsilon_{\Phi}\,w_R,\ -i h\,\tilde\Upsilon_{\Phi}^{\natural}w_L\big),
@@ -224,25 +224,25 @@ to machine precision (ratio $1+0i$), and the four two-point amplitudes divided b
 
 ### The Biquaternion Form of the Kernel
 
-Write the wave biquaternion $\tilde P_{\Phi}=i(E/c)\,e_t+\vec p$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$. The symbol of the pair on the plane wave $\exp\!\big(-i(\frac{2\pi E}{c})r'_t+i(2\pi \vec p)\cdot\vec r\big)$ is the left multiplication by $2\pi i\tilde\Upsilon_{\Phi}=i\tilde P_{\Phi}$ of §*The Two Lines on the Algebra*, with $-\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-N$, so the two lines composed give $-N$ times the identity, and the kernel of the pair at momentum $p$ is the companion lines divided by $-(N+m^{2}c^{2})$, which is the standard $(\text{line}+mc)/\bigl(-(N+m^{2}c^{2})\bigr)$. The Gaussian weight of the finite-mode section carries the mass-shifted pair with the minus sign $-i$, so the free two-point amplitude is the action
+Write the wave biquaternion $\tilde P_{\Phi}=iE\,e_t+\vec p$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$. The symbol of the pair on the plane wave $\exp\!\big(-i(2\pi E)r'_t+i(2\pi \vec p)\cdot\vec r\big)$ is the left multiplication by $2\pi i\tilde\Upsilon_{\Phi}=i\tilde P_{\Phi}$ of §*The Two Lines on the Algebra*, with $-\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-N$, so the two lines composed give $-N$ times the identity, and the kernel of the pair at momentum $p$ is the companion lines divided by $-(N+m^{2})$, which is the standard $(\text{line}+mc)/\bigl(-(N+m^{2})\bigr)$. The Gaussian weight of the finite-mode section carries the mass-shifted pair with the minus sign $-i$, so the free two-point amplitude is the action
 
 $$
-S_F(p)=-\frac{i\big(\tilde P_{\Phi}\,w_R+imc\,w_L,\ \tilde P_{\Phi}^{\natural}w_L+imc\,w_R\big)}{N+m^{2}\,c^{2}-i\epsilon}.
+S_F(p)=-\frac{i\big(\tilde P_{\Phi}\,w_R+im\,w_L,\ \tilde P_{\Phi}^{\natural}w_L+im\,w_R\big)}{N+m^{2}-i\epsilon}.
 $$
 
 The propagator companion writes its own amplitude as $\mathcal{A}_p+mc$ over the same denominator, with $\mathcal{A}_p$ an action whose energy term multiplies $\vec e_x$ on the right and whose momentum terms multiply $\vec e_{\imath}$ on the left and $\vec e_y$ on the right, and the symbol here is the left action of the gradient on each part of the pair. The two are not the same map, and they share the pole set because the square of each is multiplication by $-N$. Written with the invertibles, the numerator has its two imaginary units multiplied to $-1$ and becomes
 
 $$
-S_F(p):\ (w_L,w_R)\,\longmapsto\frac{\big(\tilde P_{\Phi}\,w_R-imc\,w_L,\ \tilde P_{\Phi}^{\natural}w_L-imc\,w_R\big)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}-i\epsilon},
+S_F(p):\ (w_L,w_R)\,\longmapsto\frac{\big(\tilde P_{\Phi}\,w_R-im\,w_L,\ \tilde P_{\Phi}^{\natural}w_L-im\,w_R\big)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon},
 $$
 
-its denominator being $N+m^{2}c^{2}-i\epsilon$; multiplying numerator and denominator by $-1$ returns the preceding form.
+its denominator being $N+m^{2}-i\epsilon$; multiplying numerator and denominator by $-1$ returns the preceding form.
 
 The determinant is therefore that of the operator whose inverse is $S_F$ up to the overall $i$ that the Minkowski weight carries, with the deformed mass-shell denominator; the deformation lies along the $i r'_t$ axis of the material sector. Each line composed with the conjugate of the other is the d'Alembertian, so the two lines on a plane wave have eigenvalues $\pm\mu$ with $\mu^{2}=-N$, in four opposite pairs, and each pair contributes $(\mu-2\pi\nu_m)(-\mu-2\pi\nu_m)=4\pi^{2}\nu_m^{2}-\mu^2$. The determinant is thus the fourth power of the scalar mode factor,
 
 $$
-\det\big(\Box_\Phi-4\pi^{2}\nu_m^{2}\big)=\big(N+m^{2}\,c^{2}\big)^4
-=\exp\Big[4\!\int\frac{d^4p}{h^{4}}\,\ln\big(\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}-i\epsilon\big)\Big],
+\det\big(\Box_\Phi-4\pi^{2}\nu_m^{2}\big)=\big(N+m^{2}\big)^4
+=\exp\Big[4\!\int\frac{d^4p}{h^{4}}\,\ln\big(\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon\big)\Big],
 $$
 
 formally, up to a field-independent constant and with the standard subtractions understood; the fourth power is a count of the four pairs of opposite eigenvalues, not of any decomposition of the field. The generalities companion's finding is inherited: the algebra names the axis of the deformation, the boundary condition chooses its orientation, and the determinant does not distinguish them.
@@ -283,7 +283,7 @@ $$
 S_{\mathrm{E}}=\int d\tau\,d^3r\;\mathrm{Sc}\big(\bar{\tilde{Ξ}}_{L}\,\tilde\nabla_\Phi\tilde{Ξ}_{R}+\bar{\tilde{Ξ}}_{R}\,(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}+2\pi\nu_m\,(\bar{\tilde{Ξ}}_{L}\tilde{Ξ}_{L}+\bar{\tilde{Ξ}}_{R}\tilde{Ξ}_{R})\big),
 $$
 
-with $\tilde\nabla_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}$ the corpus gradient and its conjugate read at $r'_t=-i\tau$: the substitution moves the coordinate $Q_t=i q'_t$ to $Q_t=c\tau$ and renames no operator, so the gradient is the one of §*The Two Lines on the Algebra* and the integral is the same density written on the real slice. The kinetic operator is anti-Hermitian and the mass term Hermitian, and the plus sign on the mass is the one that makes the kernel of the Gaussian the pair at $+\nu_m$. The Euclidean determinant is therefore real, and positive for real $m$; a continuous phase appears only when a non-Hermitian deformation is added.
+with $\tilde\nabla_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}$ the corpus gradient and its conjugate read at $r'_t=-i\tau$: the substitution moves the coordinate $Q_t=i q'_t$ to $Q_t=\tau$ and renames no operator, so the gradient is the one of §*The Two Lines on the Algebra* and the integral is the same density written on the real slice. The kinetic operator is anti-Hermitian and the mass term Hermitian, and the plus sign on the mass is the one that makes the kernel of the Gaussian the pair at $+\nu_m$. The Euclidean determinant is therefore real, and positive for real $m$; a continuous phase appears only when a non-Hermitian deformation is added.
 
 **Antiperiodic boundary conditions.** The Euclidean fermionic integral that computes a thermal trace is taken over fields on a circle of circumference $\beta=\frac{1}{2\pi k_{B}\,T}$ in $\tau$ with the fermions antiperiodic,
 
@@ -293,7 +293,7 @@ $$
 
 which is the same statement as the Matsubara frequencies $\omega_n=(2n+1)\pi/\beta$, and the same sign as the anticommutator. The identity $e^{i\theta_{\mathrm{pwt}}}=-1$ holds exactly for every integer $n$; it was checked for $n=0,1,2$. The boundary condition is what makes the Euclidean determinant a product over half-integer Matsubara modes rather than integer ones, and it is the path-integral statement of the spin–statistics pairing.
 
-The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t/c$ for a length and $\omega r'_t$ for a time, so the angle is real.
+The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t$ for a length and $\omega r'_t$ for a time, so the angle is real.
 
 **The partition function.** On the Euclidean circle the free integral is a determinant,
 
@@ -356,10 +356,10 @@ The fermionic path integral of the biquaternion spin-$\tfrac12$ field is the Ber
 The Gaussian is the determinant, verified exactly for a general complex $2\times2$ matrix in the convention $\int d\varkappa^*d\varkappa\,\varkappa\varkappa^*=1$; the two-point function is the inverse kernel in the stated index order, $\langle\tilde{Ξ}_{a}\tilde{Ξ}_{b}^{\dagger}\rangle=(M^{-1})_{ab}$, verified to nine decimals; the generating functional is $Z[\varsigma_{\mathrm{grs}},\bar\varsigma_{\mathrm{grs}}]=\det M\exp[-\bar\varsigma_{\mathrm{grs}} M^{-1}\varsigma_{\mathrm{grs}}]$ in the Minkowski weight, with the plus sign in the Euclidean one; and for the field the kernel is the companion's amplitude carried on the two parts of the field
 
 $$
-S_F(p):\ (w_L,w_R)\,\longmapsto\frac{\big(\tilde P_{\Phi}\,w_R-imc\,w_L,\ \tilde P_{\Phi}^{\natural}w_L-imc\,w_R\big)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}-i\epsilon},
+S_F(p):\ (w_L,w_R)\,\longmapsto\frac{\big(\tilde P_{\Phi}\,w_R-im\,w_L,\ \tilde P_{\Phi}^{\natural}w_L-im\,w_R\big)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon},
 $$
 
-with the two imaginary units of the numerator multiplied to $-1$. The determinant of the pair is $(N+m^{2}\,c^{2})^4$, which is $\det(\Box_\Phi-4\pi^{2}\nu_m^{2})$ on the same carrier, because each line composed with its partner is $-N$, so the eigenvalues are $\pm\mu$ in four opposite pairs and each pair contributes $m^2-\mu^2$.
+with the two imaginary units of the numerator multiplied to $-1$. The determinant of the pair is $(N+m^{2})^4$, which is $\det(\Box_\Phi-4\pi^{2}\nu_m^{2})$ on the same carrier, because each line composed with its partner is $-N$, so the eigenvalues are $\pm\mu$ in four opposite pairs and each pair contributes $m^2-\mu^2$.
 
 For an antisymmetric quadratic form the integral is a Pfaffian: $\int d\tilde{Ξ}\,\exp(-\frac12\tilde{Ξ} A\tilde{Ξ})=\mathrm{Pf}(A)$ and $\mathrm{Pf}^2=\det A$, both recomputed (the first to $10^{-16}$, the second to $5\times10^{-16}$). This is the algebra's real-structure pairing at work: $\flat$ makes available the field-to-its-own-conjugate pairing, the measure normalizes it, and the sign is a convention rather than an algebra invariant. The Wick rotation turns the oscillatory weight into a decaying one, and the thermal integral is a determinant with antiperiodic boundary conditions, $\tilde{Ξ}(\tau+\beta)=-\tilde{Ξ}(\tau)$; the identity $e^{i\theta_{\mathrm{pwt}}}=-1$ is exact for every integer $n$ and equivalent to $\omega_n=(2n+1)\pi/\beta$.
 
@@ -382,11 +382,11 @@ The algebra contributes the centrality of the phase, the sector location of the 
 | $\langle\tilde{Ξ}_{a}\tilde{Ξ}_{b}^{\dagger}\rangle=(M^{-1})_{ab}$ | Two-point function (inverse kernel, stated index order); the adjoint's right multiplication cancels from the ratio |
 | $Z[\varsigma_{\mathrm{grs}},\bar\varsigma_{\mathrm{grs}}]=\det M\,\exp[-\bar\varsigma_{\mathrm{grs}} M^{-1}\varsigma_{\mathrm{grs}}]$ | Free generating functional in the Minkowski weight; the Euclidean one carries $+\bar\varsigma_{\mathrm{grs}} M^{-1}\varsigma_{\mathrm{grs}}$ |
 | $Z_0[\varsigma_{\mathrm{grs}},\bar\varsigma_{\mathrm{grs}}]=\det(\Box_\Phi-4\pi^{2}\nu_m^{2})\exp[-\int\bar\varsigma_{\mathrm{grs}} S_F\varsigma_{\mathrm{grs}}]$ | Field-level free functional |
-| $i h\,\tilde\Upsilon_{\Phi}=i\tilde P_{\Phi}=-\frac{E}{c}\,e_t+i\vec p$, $-\frac{1}{4\pi^{2}}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-N$ | Symbol of the gradient on a plane wave |
-| $(w_L,w_R)\mapsto(i h\,\tilde\Upsilon_{\Phi}\,w_R,-i h\,\tilde\Upsilon_{\Phi}^{\natural}w_L)$ | The two lines on a plane wave; their composition is $-N$ times the identity, with $N=-\frac{E^{2}}{c^{2}}+|\vec p|^{2}$ |
+| $i h\,\tilde\Upsilon_{\Phi}=i\tilde P_{\Phi}=-E\,e_t+i\vec p$, $-\frac{1}{4\pi^{2}}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-N$ | Symbol of the gradient on a plane wave |
+| $(w_L,w_R)\mapsto(i h\,\tilde\Upsilon_{\Phi}\,w_R,-i h\,\tilde\Upsilon_{\Phi}^{\natural}w_L)$ | The two lines on a plane wave; their composition is $-N$ times the identity, with $N=-E^{2}+|\vec p|^{2}$ |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | The pair, as two first-order lines on a pair of elements of $\mathbb{B}$, with the material gradient on each; each line composed with its partner is $\Box_\Phi$, and the same pair read at $r'_t=-i\tau$ is the same two lines |
-| $S_F(p):\ (w_L,w_R)\mapsto\frac{(\tilde P_{\Phi}\,w_R-imc\,w_L,\ \tilde P_{\Phi}^{\natural}w_L-imc\,w_R)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}-i\epsilon}$ | Kernel; the two imaginary units of the numerator multiply to $-1$ |
-| $\det(\Box_\Phi-4\pi^{2}\nu_m^{2})=(N+m^{2}\,c^{2})^4$ | Determinant; the four opposite eigenvalue pairs of the two lines give the fourth power of the scalar mode factor |
+| $S_F(p):\ (w_L,w_R)\mapsto\frac{(\tilde P_{\Phi}\,w_R-im\,w_L,\ \tilde P_{\Phi}^{\natural}w_L-im\,w_R)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon}$ | Kernel; the two imaginary units of the numerator multiply to $-1$ |
+| $\det(\Box_\Phi-4\pi^{2}\nu_m^{2})=(N+m^{2})^4$ | Determinant; the four opposite eigenvalue pairs of the two lines give the fourth power of the scalar mode factor |
 | $\int d\tilde{Ξ}_{2N}\cdots d\tilde{Ξ}_{1}\,\exp(-\frac12\tilde{Ξ} A\tilde{Ξ})=\mathrm{Pf}(A)$, $\mathrm{Pf}^2=\det A$ | Pfaffian for an antisymmetric form |
 | $\flat=-{}^{*}$ | Real structure; makes the field-to-conjugate pairing available |
 | $\exp(iS)\to \exp(-S_{\mathrm{E}})$ | Wick rotation ($i r'_t$ direction becomes real) |

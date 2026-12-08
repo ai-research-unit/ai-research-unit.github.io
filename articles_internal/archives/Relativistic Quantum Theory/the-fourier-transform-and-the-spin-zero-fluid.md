@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The spin-zero fluid's one defect is that its four-velocity is invertible only where the quantum potential vanishes, and a mode is exactly a point where it does. That is the article's finding, and it is a statement about supports. The shell is $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$, so a mode — whose scale is constant and whose $Q_{\mathrm{qnt}}$ therefore vanishes — sits exactly on the mass shell, and it sits there with a unit four-velocity and with no qualification at all.
+The spin-zero fluid's one defect is that its four-velocity is invertible only where the quantum potential vanishes, and a mode is exactly a point where it does. That is the article's finding, and it is a statement about supports. The shell is $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$, so a mode — whose scale is constant and whose $Q_{\mathrm{qnt}}$ therefore vanishes — sits exactly on the mass shell, and it sits there with a unit four-velocity and with no qualification at all.
 
 The defect is a radial displacement of the support, and that is the second finding. The quantum potential enters the shell's right-hand side, so it changes the radius of the local hyperboloid and not its centre. The charged companion's potential does the opposite: it enters as a translation and leaves the radius alone. **Two potentials, one radial and one translational, and the momentum-space picture separates them without any algebra.**
 
@@ -18,7 +18,7 @@ Position in the block. This is the Fourier companion of [The Spin-Zero Fluid](th
 The free companion's: $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon\,e_t$ on a central field, $\rho_{\mathrm{num}}=\varrho^{2}$, $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime 2}$ on the material sector, and
 
 $$
-Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
 \qquad
 \tilde V_{\Phi}=\frac{\tilde P_{\Phi}}{m},
 \qquad
@@ -26,10 +26,10 @@ Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
 \qquad
 \rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}},
 \qquad
-\nu_m=mc.
+\nu_m=m.
 $$
 
-The symbol rule is the Schrödinger rung's, with the temporal slot written once: a plane wave carries $e^{2\pi i(\vec\nu_\Phi\cdot\vec r-\nu_t'r_t')}$ with $2\pi\nu_t'=\omega/c=\frac{E}{c}$, so $\partial/\partial r_t'\mapsto-2\pi i\nu_t'$ and $\tilde\nabla_\Phi\mapsto 2\pi i\tilde\Upsilon_\Phi$ with $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$.
+The symbol rule is the Schrödinger rung's, with the temporal slot written once: a plane wave carries $e^{2\pi i(\vec\nu_\Phi\cdot\vec r-\nu_t'r_t')}$ with $2\pi\nu_t'=\omega=E$, so $\partial/\partial r_t'\mapsto-2\pi i\nu_t'$ and $\tilde\nabla_\Phi\mapsto 2\pi i\tilde\Upsilon_\Phi$ with $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$.
 
 ## The Mode, and the Second-Order Shell
 
@@ -58,9 +58,9 @@ $$
 and this is not an approximation in any parameter. The amplitude equation, which is the mass shell with the curvature term, therefore loses its curvature term and becomes the mass shell outright:
 
 $$
-\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2},
+E^{2}-\lvert\vec p\rvert^{2}=m^{2},
 \qquad
-E=\frac{1}{2\pi} c\,2\pi\nu_t',
+E=\nu_t',
 \qquad
 \vec p=h\,\vec\nu_\Phi .
 $$
@@ -69,8 +69,7 @@ The unit velocity is then exact.
 
 $$
 \langle\tilde V_\Phi\rangle_{\natural}
-=-\frac{1}{m^{2}}\Bigl(\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}\Bigr)
-=-c^{2}
+=-\frac{1}{m^{2}}\Bigl(E^{2}-\lvert\vec p\rvert^{2}\Bigr) =-1
 $$
 
 at a mode, by the display above and by nothing else. The check on the two modes $(2\pi\vec\nu_\Phi,2\pi\nu_t')=(0.7,1.220656)$ and $(0.3,1.044031)$, with lengths in units of $1/\nu_m$ and momenta in units of $mc$, gave $\langle\tilde V_\Phi\rangle_{\natural}=-1.000000$ in both cases.
@@ -85,7 +84,7 @@ A transform is a measure on a support, and the two potentials of the block act o
 
 | what is added | what it does to the shell | the momentum-space face |
 | --- | --- | --- |
-| the quantum potential $Q_{\mathrm{qnt}}$ | changes the radius: $m^{2}c^{2}\mapsto m^{2}c^{2}+2mQ_{\mathrm{qnt}}$ | the local support is a hyperboloid of a different size |
+| the quantum potential $Q_{\mathrm{qnt}}$ | changes the radius: $m^{2}\mapsto m^{2}+2mQ_{\mathrm{qnt}}$ | the local support is a hyperboloid of a different size |
 | the connection $\varkappa\tilde A_\Phi$ | changes the centre: $\tilde\Upsilon_\Phi\mapsto\tilde\Upsilon_\Phi-\varkappa\tilde A_\Phi$ | the local support is a translated hyperboloid |
 
 The first row is this article's and the second is the charged companion's, and the comparison is the reason to state both. A radius cannot be removed by a change of variable and a centre can: a shift of a variable does not change a radius, and a translation is undone by a translation. **So the quantum potential is an intrinsic deformation of the support and the connection is a change of chart**, and the two statements are the two articles' first results in the momentum-space language.
@@ -120,7 +119,7 @@ The zero label is also the only label at which the action and the transform meet
 
 ## The Two Sheets
 
-A mode lies on one sheet. The charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ with $\gamma=E/(mc^{2})$, so its sign is the sign of the mode's energy:
+A mode lies on one sheet. The charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ with $\gamma=E/m$, so its sign is the sign of the mode's energy:
 
 $$
 \rho_{\mathrm{chg}}=\frac{\nu_t'}{2\pi mc}\lvert a\rvert^{2}\ \text{ for the mode }(2\pi\vec\nu_\Phi,2\pi\nu_t'),
@@ -138,7 +137,7 @@ The passage from this rung to the one below removes the mass from the shell, and
 
 | | the Schrödinger rung | the Klein–Gordon rung |
 | --- | --- | --- |
-| the shell | none: the Hamilton–Jacobi equation constrains nothing | $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$ |
+| the shell | none: the Hamilton–Jacobi equation constrains nothing | $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$ |
 | the support of a solution | any set of points of the momentum space | a measure on the two-sheeted hyperboloid |
 | the sign of the density | one sign, always | the sign of the energy |
 | the velocity | $h\,\vec\nu_{\Phi}/m$, unbounded | $h\,\vec\nu_{\Phi}/m$ with $\gamma$ fixed by the shell |
@@ -159,7 +158,7 @@ The denial. The transform carries $\mathbb{B}_\Phi$-valued fields to $\mathbb{B}
 
 ## Open Questions
 
-1. Whether the radius reading is a bound. The companion's charge-sign boundary is a condition on the parameters; in momentum space the question is whether the shifted radius $m^{2}c^{2}+2mQ_{\mathrm{qnt}}$ can be made negative by a large enough curvature and, if so, what the support looks like there. The companion's discussion of the charge-sign boundary suggests the answer is a change of the support's topology, and the article does not settle it.
+1. Whether the radius reading is a bound. The companion's charge-sign boundary is a condition on the parameters; in momentum space the question is whether the shifted radius $m^{2}+2mQ_{\mathrm{qnt}}$ can be made negative by a large enough curvature and, if so, what the support looks like there. The companion's discussion of the charge-sign boundary suggests the answer is a change of the support's topology, and the article does not settle it.
 
 2. The measure of the admixture. $Q_{\mathrm{qnt}}$ is one scalar measure of how far the local field is from a single mode. Whether a spectral measure exists that is additive over modes and reduces to $Q_{\mathrm{qnt}}$ at a single mode is open, and the non-additivity proved at the rung below is evidence against the simplest candidate.
 
@@ -167,7 +166,7 @@ The denial. The transform carries $\mathbb{B}_\Phi$-valued fields to $\mathbb{B}
 
 ## Summary
 
-A mode has a constant scale, so its quantum potential vanishes exactly, and the mass shell it satisfies is the plain one, $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}$. Its four-velocity is therefore an invertible element exactly, and the companion's qualification — an invertible element only where the quantum potential vanishes — is a statement that a mode is exactly such a place.
+A mode has a constant scale, so its quantum potential vanishes exactly, and the mass shell it satisfies is the plain one, $E^{2}-\lvert\vec p\rvert^{2}=m^{2}$. Its four-velocity is therefore an invertible element exactly, and the companion's qualification — an invertible element only where the quantum potential vanishes — is a statement that a mode is exactly such a place.
 
 The quantum potential is a measure of the distance between the local field and a single point of the shell. It acts on the radius of the support; the connection acts on the centre. A radius cannot be removed by a change of variable and a centre can, so the quantum potential is an intrinsic deformation and the connection is a change of chart.
 
@@ -180,13 +179,13 @@ The passage to the first-order rung removes the shell and with it the radius rea
 | Symbol | Meaning |
 |---|---|
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon\,e_t$ | The central field, in its word |
-| $2\pi\nu_t'=\omega/c=\frac{E}{c}$, $\vec\nu_\Phi=\vec p$ | The label of a mode |
+| $2\pi\nu_t'=\omega=E$, $\vec\nu_\Phi=\vec p$ | The label of a mode |
 | $\nu_m=mc$ | The mass wave number |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime 2}$ | The d'Alembertian on the material sector |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential; zero at a mode |
 | $\tilde V_\Phi=\tilde P_\Phi/m=\tilde\nabla_\Phi S_{\tilde\Xi}/m$ | The four-velocity |
-| $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}-2Q_{\mathrm{qnt}}/m$ | Its norm; $-c^{2}$ at a mode |
-| $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$, $\gamma=E/(mc^{2})$ | The conserved density |
+| $\langle\tilde V_\Phi\rangle_{\natural}=-1-2Q_{\mathrm{qnt}}/m$ | Its norm; $-1$ at a mode |
+| $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$, $\gamma=E/m$ | The conserved density |
 | $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The wave number element |
 | $\mathcal N(\tilde\Upsilon_\Phi)=\nu_t'{}^{\,2}-\lvert\vec\nu_\Phi\rvert^{2}-\nu_m^{2}$ | The symbol; its zero set is the mass shell, and the support of a solution is that set |
 | $\varepsilon=\pm1$ | The branch |

@@ -111,7 +111,7 @@ $$
 
 ## The Axial Current and What Survives
 
-**The axial current exists.** The eight Weyl fields carry a global axial charge, and the current $j^{\imath}_{5}=\sum_{i}\bar\xi_{i}\gamma^{\imath}\gamma_{5}\xi_{i}$ is a composite of matter fields alone.
+**The axial current exists.** The eight Weyl fields carry a global axial charge, and the current $j^{\imath}_{5}=\sum_{i}\left(\bar\xi_{i}\,\vec e_{\imath}\,\xi_{i}\,\vec e_z\vec e_{\tau(\imath)}\right)$ is a composite of matter fields alone.
 
 **Its divergence has a matter piece.** The classical divergence is proportional to the fermion mass terms, which come from the Yukawa coupling to $\Xi$, and at one loop the divergence acquires the matter sector's anomaly. The gauge contribution to that divergence is what vanishes:
 

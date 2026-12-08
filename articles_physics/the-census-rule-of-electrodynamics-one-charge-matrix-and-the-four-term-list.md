@@ -90,12 +90,12 @@ Each slot is filled by the unique invariant it admits, with the charge matrix in
 indices contracted give a scalar, and the other contraction, $\epsilon_{\imath\jmath\rho\sigma}F_{\imath\jmath} F_{\rho\sigma}$,
 is the total derivative the completeness article removes.
 
-**The fermion's kinetic term.** $\bar\psi\,\gamma_{\imath} D_{\imath}\psi$ with
+**The fermion's kinetic term.** $+\sum_{\imath}i\bar\psi\,\vec e_{\imath}\,(D_{\imath}\psi)\,\vec e_{\tau(\imath)}$ with
 $D_{\imath}=\partial_{\imath}+2\pi iϙQA_{\imath}$. The charge enters here, once per species, as an eigenvalue of $Q$ —
 the only place in the list where the matrix is read as a matrix.
 
 **The fermion's mass.** $\bar\psi\psi$, coefficient $m_fc$. There is one such structure per species, because the other
-bilinear, $\bar\psi\gamma_5\psi$, is removed by a chiral rotation: multiplying the left and right halves by opposite
+bilinear, $-i\bar\psi\,\psi\,\vec e_z$, is removed by a chiral rotation: multiplying the left and right halves by opposite
 phases changes it by a total derivative and leaves the kinetic term invariant, so it is a field redefinition and not a
 parameter.
 

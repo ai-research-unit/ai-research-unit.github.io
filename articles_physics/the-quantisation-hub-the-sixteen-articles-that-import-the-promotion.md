@@ -18,7 +18,7 @@ Where each of the sixteen sits. The six quantisations are in the spin band of th
 ## The Six Quantisations
 
 - [Canonical Quantization of the Biquaternion Klein–Gordon Field](the-free-fields-second-quantisation-the-field-operator-and-the-fock-space.html)
-- [The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html)
+- [Canonical Quantization of the Biquaternion Dirac Field](the-spin-statistics-theorem-in-biquaternionic-form.html)
 - [Canonical Quantization of the Biquaternion Maxwell Field](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html)
 
 ## The Ladder and the State Space

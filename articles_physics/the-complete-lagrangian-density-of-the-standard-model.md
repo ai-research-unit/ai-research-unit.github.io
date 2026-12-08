@@ -80,7 +80,7 @@ with
 $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
-\mathcal L_{1/2}&=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2}&=-\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\tau(\mu)},\\
 \mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)\\
@@ -115,7 +115,7 @@ $$
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
-\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+-\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\tau(\mu)},\\
 \mathcal L_{0}={}&
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
@@ -156,7 +156,7 @@ $$
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
-\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+-\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\tau(\mu)},\\
 \mathcal L_{0}={}&
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu\tfrac{g^2}{8}(v+h)^2\left(W_{1,\mu}W_{1,\mu}+W_{2,\mu}W_{2,\mu}\right)
@@ -190,7 +190,7 @@ $$
 \mathcal L_G^{\mathrm{exp}}+\mathcal L_W^{\mathrm{exp}}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
-\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+-\sum_f\sum_\mu\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\tau(\mu)},\\
 \mathcal L_{0}={}&
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
@@ -233,7 +233,7 @@ $$
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
 \mathcal L_{1/2}={}&
-\sum_i\sum_\mu\bar\psi_i\,i\gamma_\mu D_\mu\psi_i,\\
+-\sum_i\sum_\mu\bar\psi_i\,\vec e_{\mu}\,(D_{\mu}\psi_i)\,\vec e_{\tau(\mu)},\\
 \mathcal L_{0}={}&
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu M_W^2W^+_\mu W^-_\mu
@@ -302,7 +302,7 @@ A parameter is a number that multiplies a term, except $\theta_{\mathrm{QCD}}$, 
 | Block | Name | Compact writing | Expanded writing |
 |---|---|---|---|
 | $\mathcal L_{1}$ | spin-1 term | $-\tfrac14\sum F^2$ | mass eigenstates or expanded vertices |
-| $\mathcal L_{1/2}$ | spin-1/2 term | $\sum_f\sum_\mu\bar\psi i\gamma_\mu D_\mu\psi$ | twelve explicit fields |
+| $\mathcal L_{1/2}$ | spin-1/2 term | $-\sum_f\sum_\mu\bar\psi\,\vec e_{\mu}\,(D_{\mu}\psi)\,\vec e_{\tau(\mu)}$ | twelve explicit fields |
 | $\mathcal L_{0}$ | spin-0 term | $\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda(H^\dagger H-v^2/2)^2$ | $h$ kinetic, $hVV$, $hhVV$, $M_V^2VV$, $h$ mass, $h^3$, $h^4$ |
 | $\mathcal L_{1/2\otimes0}$ | spin-1/2–spin-0 interaction term | explicit chiral Yukawa | masses and $h\bar ff$ |
 | $\mathcal L_{1,\mathrm{top}}$ | spin-1 topological term | $\frac{\theta g_s^2}{32\pi^2}G\tilde G$ | explicit $G\tilde G$ |

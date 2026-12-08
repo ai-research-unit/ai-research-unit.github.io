@@ -41,7 +41,7 @@ $\Lambda_3=4.64\times10^{-21}$, always with its subscript.
 
 ## Fields, Representations and Admissible Terms
 
-**The dimension-four list, in one line.** $-\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$, $\bar q\,i\gamma_\mu D_\mu q$,
+**The dimension-four list, in one line.** $-\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$, $-\sum_{\mu}\bar q\,\vec e_{\mu}\,(D_{\mu}q)\,\vec e_{\tau(\mu)}$,
 $-\bar q\,m q$, $\theta g_s^2/(32\pi^2)G\tilde G$. Four terms, eight parameters, and no operator of dimension five or
 six. The list is complete at dimension four because gauge invariance, Lorentz invariance and the field content leave
 nothing else.

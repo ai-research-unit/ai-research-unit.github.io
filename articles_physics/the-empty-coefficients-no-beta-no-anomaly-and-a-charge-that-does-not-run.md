@@ -72,14 +72,14 @@ article's main structural point.
 The anomaly is the place where the corner's emptiness is most informative, because the anomaly is the one
 one-loop number that is exact.
 
-**What the anomaly is.** The axial current $j^{\mu}_{5}=\bar\psi\gamma^{\mu}\gamma_5\psi$ is conserved at the
-classical level when $m_f=0$, and its divergence is $2im_f\bar\psi\gamma_5\psi$. The triangle diagram adds a term
+**What the anomaly is.** The axial current $j^{\mu}_{5}=\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_z\vec e_{\tau(\mu)}$ is conserved at the
+classical level when $m_f=0$, and its divergence is $2im_f\left(-i\bar\psi\,\psi\,\vec e_z\right)$. The triangle diagram adds a term
 proportional to $F\tilde F$ whose coefficient is fixed by the fermion's charge and multiplicity and by nothing
 else:
 
 $$
 \partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}
-+2im_f\bar\psi\gamma_5\psi .
++2im_f\left(-i\bar\psi\,\psi\,\vec e_z\right) .
 $$
 
 The coefficient $e^{2}/4\pi^{2}$ is not a correction to a tree term; it is the whole of the anomaly, and it is

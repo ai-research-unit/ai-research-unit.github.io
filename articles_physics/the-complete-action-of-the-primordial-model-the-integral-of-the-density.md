@@ -93,7 +93,7 @@ Every row counts four in the mass grading, and the table says so row by row.
 | row | operator | operator's grading | overall coefficient | where the coupling stands |
 |---|---|---|---|---|
 | $1$ | $\sum_{\imath}\varepsilon_{\imath}\sum_{\jmath}\varepsilon_{\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ | four | $-\tfrac14$ | $g_{4}$ inside $F$ |
-| $2$ | $\bar\xi\gamma_{\imath}D_{\imath}\xi$ | four | $+1$ | $g_{4}$ inside $D$ |
+| $2$ | $+\sum_{\imath}i\bar\xi\,\vec e_{\imath}\,(D_{\imath}\xi)\,\vec e_{\tau(\imath)}$ | four | $+1$ | $g_{4}$ inside $D$ |
 | $3$ | $\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}(D_{\imath}Ξ)^{\dagger}(D_{\imath}Ξ)$ | four | $+1$ | $g_{4}$ inside $D$, and $g_{4}^{2}$ in the $AAΞΞ$ piece |
 | $4$, $5$ | $\operatorname{tr}Ξ^{2}$, $(\operatorname{tr}Ξ)^{2}$ | two | $-\mu_{\Xi}$, $-\mu_{s}$, of grading two | — |
 | $6$–$9$ | the four quartics | four | $-\lambda_{1},\dots,-\lambda_{4}$ | — |

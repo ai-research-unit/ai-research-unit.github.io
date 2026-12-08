@@ -65,9 +65,9 @@ vertex gives $C_F=\tfrac43$. The ratio $9/4$ is therefore not a dynamical statem
 gluon's charge under its own group is larger than the quark's, and larger by a rational number.
 
 **The current that sources the field.** Varying the tree action gives
-$D_\mu G^{\mu\nu}_a=g_s\bar q\gamma^\nu T_aq$ with $D_\mu^{ac}=\partial_\mu\delta^{ac}+g_sf^{abc}A^b_\mu$. Moving the
+$D_\mu G^{\mu\nu}_a=g_s\left(i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\tau(\nu)}\right)$ with $D_\mu^{ac}=\partial_\mu\delta^{ac}+g_sf^{abc}A^b_\mu$. Moving the
 structure-constant term to the right-hand side produces an effective current
-$j^\nu_a=\bar q\gamma^\nu T_aq-f_{abc}G^{b\nu\mu}A^c_\mu$, whose second term is the gluon's own contribution. So the
+$j^\nu_a=i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\tau(\nu)}-f_{abc}G^{b\nu\mu}A^c_\mu$, whose second term is the gluon's own contribution. So the
 field sources itself, and the statement "the source is the matter current" is false at tree order in this category and
 true in the abelian one.
 
@@ -78,7 +78,7 @@ coefficient and its own article in this corner.
 
 ## The Field Equation
 
-**The equation, and its nonlinearity.** The classical equation is $D_\mu G^{\mu\nu}_a=g_s\bar q\gamma^\nu T_aq$, and
+**The equation, and its nonlinearity.** The classical equation is $D_\mu G^{\mu\nu}_a=g_s\left(i\bar q\,\vec e_{\nu}\,T_a\,q\,\vec e_{\tau(\nu)}\right)$, and
 the covariant derivative contains the field. So the equation is nonlinear in $A$ even when the right-hand side is zero.
 The vacuum equations of this category have nontrivial solutions, and that is a statement about the equation and not
 about its quantization.
@@ -88,7 +88,7 @@ do not: the sum of two solutions fails the equation by a term proportional to $g
 first order in the coupling, so it is not a small correction to a linear law; it is the absence of the law.
 
 **Gauss's law and the constraint.** The time component of the equation is a constraint,
-$D_\imath G^{\imath0}_a=g_s\bar q\gamma^0T_aq$, and it is first class: its bracket with itself closes on the
+$D_\imath G^{\imath0}_a=g_s\left(i\bar q\,\vec e_{0}\,T_a\,q\,\vec e_{\tau(0)}\right)$, and it is first class: its bracket with itself closes on the
 structure constants. That closure is the classical statement of the non-abelianity, and it survives the corner. In
 the abelian case the same bracket closes on zero and the constraint is a single abelian statement.
 

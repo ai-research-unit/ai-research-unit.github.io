@@ -33,7 +33,7 @@ There are two senses of "first-order root", and the article separates them. A **
 
 Three results:
 
-- **The root is a pair, not an operator.** The product $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is $\Box_\Phi$, and each factor alone is not a root: on the material sector the square of the gradient is $\Box_\Phi-2\Delta_\Phi-\frac{2i}{c}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial^2/\partial r'_t\,\partial q_{\imath}$. No first-order operator with constant coefficients in the algebra has a scalar square, because a scalar square needs four elements that anticommute pairwise with squares $+1,-1,-1,-1$, and the algebra contains no such quadruple.
+- **The root is a pair, not an operator.** The product $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is $\Box_\Phi$, and each factor alone is not a root: on the material sector the square of the gradient is $\Box_\Phi-2\Delta_\Phi-2i\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial^2/\partial r'_t\,\partial q_{\imath}$. No first-order operator with constant coefficients in the algebra has a scalar square, because a scalar square needs four elements that anticommute pairwise with squares $+1,-1,-1,-1$, and the algebra contains no such quadruple.
 - **The free equation is first order in one field.** $\tilde\nabla_\Phi\tilde{Ξ}=0$ implies $\Box_\Phi\tilde{Ξ}=0$, and at a null momentum it selects a two-dimensional subspace of the four-dimensional solution space of the second-order equation.
 - **The mass needs the two parts.** A scalar mass commutes with the gradient, so it cannot be the zero-order term of a first-order factor. It is the coupling of the two members of the pair, and eliminating one member returns $\Box_\Phi\tilde{Ξ}=4\pi^{2}\nu_m^{2}\tilde{Ξ}$.
 
@@ -49,7 +49,7 @@ $$
 
 because the substitution turns $\partial^2/\partial R_t^2$ into $-\partial^2/\partial x_0^2$ and leaves the three spatial derivatives alone. This is the form the rest of the article uses.
 
-Throughout, $c$ is the speed of light in the medium and $\frac{1}{2\pi}$ the action of one radian of phase. The mass enters as the wave number $\nu_m=mc$, and that number is the coefficient of the pair.
+Throughout, lengths and times share one unit and $\frac{1}{2\pi}$ is the action of one radian of phase. The mass enters as the wave number $\nu_m=m$, and that number is the coefficient of the pair.
 
 ## The Operator and Its Symbol
 
@@ -90,10 +90,10 @@ and the second identity is the symbol of $\Box_\Phi$. The mass shell is the leve
 $$
 4\pi^{2}\nu_t^{\prime\,2}-\lvert2\pi\vec\nu_\Phi\rvert^2=4\pi^{2}\nu_m^{2}
 \quad\Longleftrightarrow\quad
-E^2=\vec p^{\,2}c^2+m^2c^4 ,
+E^2=\vec p^{\,2}+m^2 ,
 $$
 
-with $2\pi\vec\nu_\Phi=\vec p\,2\pi$. Here $\nu_{\Phi}=p$ and $\nu_t^{\prime}=\frac{E}{c}$ are the momentum and energy wave numbers.
+with $2\pi\vec\nu_\Phi=\vec p\,2\pi$. Here $\nu_{\Phi}=p$ and $\nu_t^{\prime}=E$ are the momentum and energy wave numbers.
 
 The symbol of $\Box_\Phi$ is the interval of the wave covector, and the mass shell is that symbol set to $\nu_m^{2}$. The symbol of the gradient is a zero divisor on exactly the same set: left multiplication by $-2\pi i\tilde\Upsilon_{\Phi}$ is invertible off the cone and has rank two on it. The equation $\tilde\nabla_\Phi\tilde{Ξ}=0$ therefore has a nonzero plane-wave solution exactly where the massless Klein–Gordon equation does, and it halves the solution space there, as §*What the Root Does Not Carry* records.
 
@@ -185,7 +185,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-with the same coefficient $\nu_m=m\,c$ as above. Substituting the first into the second gives $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde{Ξ}_{R}=4\pi^{2}\nu_m^{2}\tilde{Ξ}_{R}$, that is
+with the same coefficient $\nu_m=m$ as above. Substituting the first into the second gives $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde{Ξ}_{R}=4\pi^{2}\nu_m^{2}\tilde{Ξ}_{R}$, that is
 
 $$
 \Box_\Phi\tilde{Ξ}_{R}=4\pi^{2}\nu_m^{2}\tilde{Ξ}_{R} ,
@@ -291,8 +291,7 @@ A field whose value is one complex number has no first-order equation: the four 
 | $\tilde\nabla_\Phi$ | Biquaternionic gradient, an element with derivative coefficients, acting on the left |
 | $(\tilde\nabla_\Phi)^{\natural}$ | Its quaternion conjugate, the second factor of $\Box_\Phi$ |
 | $\Box_\Phi$ | d'Alembertian; its Lorentz form is derived in §*The Equation* |
-| $c$ | The speed of light in the medium |
-| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal $2\pi\nu_m=2\pi mc$ is the angular mass wave number |
+| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal $2\pi\nu_m=2\pi m$ is the angular mass wave number |
 | $\nu_{\Phi,\imath}$ | The wave covector of a plane wave |
 | $\omega=-\vec e_z$ | The pseudoscalar of the algebra, $\omega^2=-e_t$ |
 | $-2\pi i\tilde\Upsilon_{\Phi}=2\pi\nu_t^{\prime}-2\pi i\vec\nu_\Phi$ | The symbol of the gradient, an element of $\mathbb{B}$ |

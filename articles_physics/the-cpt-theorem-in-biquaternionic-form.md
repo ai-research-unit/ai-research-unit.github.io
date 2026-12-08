@@ -76,7 +76,7 @@ The two readings of one dynamics are the pair and the coordinate form of each me
 
 **The pair.** The gradient $\tilde\nabla_\Phi$ acts by left multiplication, and its quaternion conjugate squares with it to the scalar d'Alembertian. The chiral pair is the first-order dynamics of the algebra, and both of its equations are one-sided: no right multiplication appears in it, so no chirality operator appears either. Each member is first order, both are linear in the field, and the mass is the only term that carries the field from one entry to the other. Applying $(\tilde\nabla_\Phi)^{\natural}$ to the first member and substituting the second gives
 $$
-(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde{Ξ}_{R}=\Box_\Phi\tilde{Ξ}_{R}=m\,(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=4\pi^{2}\nu_m^{2}\tilde{Ξ}_{R},
+(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde{Ξ}_{R}=\Box_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\,(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=4\pi^{2}\nu_m^{2}\tilde{Ξ}_{R},
 \qquad\text{that is}\qquad\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde{Ξ}_{R}=0,
 $$
 

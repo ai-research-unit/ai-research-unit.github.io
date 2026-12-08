@@ -96,7 +96,7 @@ and it is conserved by the Klein–Gordon equation.
 **The Dirac.** The current is
 
 $$
-j_\mu=\bar\psi\gamma_\mu\psi,
+j_\mu=i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\tau(\mu)},
 $$
 
 and it is conserved by the Dirac equation.

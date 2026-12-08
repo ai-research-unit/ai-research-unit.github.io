@@ -74,8 +74,8 @@ The $h\partial h V$ row is the sharpest redundancy. A term $\sum_{\mu}\varepsilo
 | $\bar{\tilde\Xi}\tilde\Xi$ | $0$ | $3$ | nine of twelve | a mass; no ancestor for the neutrino |
 | $\bar{\tilde\Xi}\tilde\Xi h$ | $0$ | $4$ | nine | the Higgs–fermion pieces |
 | $\bar{\tilde\Xi}\tilde\Xi h$, pseudoscalar | $0$ | $4$ | no | removable by a chiral rotation |
-| $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\tilde\Xi\,V_{\mu}$ | $0$ | $4$ | yes, five | QCD, QED, the two charged currents, the neutral current |
-| $\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\gamma_{\mu}\tilde\Xi\,\partial_{\mu}$ | $1$ | $4$ | yes, twelve | the kinetic pieces |
+| $\sum_{\mu}\left(\varepsilon_{\mu}i\bar{\tilde\Xi}\,\vec e_{\mu}\,\tilde\Xi\,\vec e_{\tau(\mu)}\right)\,V_{\mu}$ | $0$ | $4$ | yes, five | QCD, QED, the two charged currents, the neutral current |
+| $\sum_{\mu}\left(\varepsilon_{\mu}i\bar{\tilde\Xi}\,\vec e_{\mu}\,\tilde\Xi\,\vec e_{\tau(\mu)}\right)\,\partial_{\mu}$ | $1$ | $4$ | yes, twelve | the kinetic pieces |
 | $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}\bar{\tilde\Xi}\sigma_{\mu\nu}\tilde\Xi\,V_{\mu\nu}$ | $0$ | $5$ | no | dimension; the dipole family |
 | $\bar{\tilde\Xi}\tilde\Xi\,h^2$ | $0$ | $5$ | no | dimension |
 

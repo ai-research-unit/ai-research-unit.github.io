@@ -47,8 +47,8 @@ fast is $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, or $E_{\mathrm c}=B_{\math
 The representation is fixed before the limit is taken. The spinor is the direct sum of two Weyl spinors,
 $\psi=\psi_{\mathrm L}\oplus\psi_{\mathrm R}$, each in the $(1/2,0)$ or $(0,1/2)$ of the Lorentz group, and the
 mass term couples them. The Dirac matrices act on the four components; the algebra is $\mathrm{Cl}(1,3)$, and the
-only admissible bilinears at dimension four are $\bar\psi\psi$, $\bar\psi\gamma_\mu\psi$ and
-$\bar\psi\gamma_\mu\gamma_5\psi$ with their antisymmetric partners.
+only admissible bilinears at dimension four are $\bar\psi\psi$, $i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\tau(\mu)}$ and
+$\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_z\vec e_{\tau(\mu)}$ with their antisymmetric partners.
 
 **What the corner keeps.** Every one of these structures. The limit $\varepsilon_{\mathrm{cls}}\to0$ does not change the
 representation, does not project onto a chiral half, and does not remove the mass term. The four components are
@@ -71,7 +71,7 @@ classical spinor is two-component, which it is not.
 The action is the Dirac action with the external field fixed,
 
 $$
-S_{\mathrm D}=\int\mathrm d^{4}x\;\bar\psi\bigl(i\gamma_\mu D_\mu-m\bigr)\psi ,
+S_{\mathrm D}=\int\mathrm d^{4}x-\sum_{\mu}\bar\psi\,\vec e_{\mu}\,(D_{\mu}\psi)\,\vec e_{\tau(\mu)} - m\bar\psi\psi ,
 $$
 
 and it is real for the Hermitian $\gamma$ convention. Its variation gives the field equation, and its
@@ -108,7 +108,7 @@ which is the precise sense in which the antiparticle survives as a solution whil
 
 **The chiral decomposition.** Writing $\psi=\psi_{\mathrm L}\oplus\psi_{\mathrm R}$ turns the equation into two
 coupled first-order equations, the coupling being $m_f$. In the massless case the two decouple and each chiral
-current is conserved; with mass the axial current is not conserved, and its divergence is $2im\bar\psi\gamma_5\psi$.
+current is conserved; with mass the axial current is not conserved, and its divergence is $2im\left(-i\bar\psi\,\psi\,\vec e_z\right)$.
 The corner keeps that identity, because it is an identity of the classical equation and carries no loop.
 
 **The second-order form.** Squaring the equation gives
@@ -215,7 +215,7 @@ spinor.
 4. The deleted object. The transition amplitude between branches, of order $\alpha$, not the states.
 5. The $C$-invariance. $C\bar\psi^{\mathrm T}$ solves the equation in $-A$; the antiparticle survives as a solution.
 6. The squared equation. $D^{2}+\tfrac{e}{2}\sigma_{\mu\nu}F_{\mu\nu}+m^{2}=0$, with $g=2$ at tree level.
-7. The axial divergence. $2im\bar\psi\gamma_5\psi$, a classical identity, no loop.
+7. The axial divergence. $2im\left(-i\bar\psi\,\psi\,\vec e_z\right)$, a classical identity, no loop.
 8. The critical field. $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, $E_{\mathrm c}=B_{\mathrm c}=5.12\times10^{-44}$.
 9. The Klein step. Height $V_{0}>3.340\times10^{-23}$ over a Compton wavelength $5.988\times10^{22}$.
 10. The Coulomb breakdown. $Z\alpha>1$ loses self-adjointness; the classical shadow of the pair channel.

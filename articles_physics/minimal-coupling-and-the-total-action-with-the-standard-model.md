@@ -83,7 +83,7 @@ The matter term, written out.
 $$
 \mathcal L_{\mathrm{SM}}=
 \underbrace{-\tfrac14\sum G_{\imath m}G_{\jmath n}F_{a,\imath\jmath}F_{a,mn}}_{\text{gauge}}
-\underbrace{-\sum_{f}\bar{\tilde\Xi}_{f}\,\gamma_{\imath}D_{\imath}\tilde\Xi_{f}}_{\text{fermion}}
+\underbrace{-\sum_{f}\sum_{\imath}i\bar{\tilde\Xi}_{f}\,\vec e_{\imath}\,(D_{\imath}\tilde\Xi_{f})\,\vec e_{\tau(\imath)}}_{\text{fermion}}
 \underbrace{-\tfrac12\sum G_{\imath\jmath}(D_{\imath}\Xi_{\mathrm{Hig}})^{\dagger}(D_{\jmath}\Xi_{\mathrm{Hig}})-V(\Xi_{\mathrm{Hig}})}_{\text{Higgs}}
 \underbrace{-\left(Y_{fg}\,\bar{\tilde\Xi}_{f}\Xi_{\mathrm{Hig}}\tilde\Xi_{g}+\text{h.c.}\right)}_{\text{Yukawa}}
 +\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{1,\mathrm{top}}

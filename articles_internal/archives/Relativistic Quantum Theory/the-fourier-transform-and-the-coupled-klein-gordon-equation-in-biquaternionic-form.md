@@ -28,7 +28,7 @@ $$
 \qquad
 \tilde\Upsilon_\Phi=2\pi i\nu_t'e_t+2\pi\vec\nu_\Phi,
 \qquad
-2\pi\nu_t'=\frac{\omega}{c},
+2\pi\nu_t'=\omega,
 \qquad
 \langle\tilde\Upsilon_\Phi\rangle_\natural=-2\pi\nu_t'{}^{2}+4\pi^{2}\nu_{\Phi}^{2}.
 $$
@@ -45,7 +45,7 @@ c_{\imath}=2\pi i\,ϙA_{\imath}=i\,a_{\imath}\ \text{imaginary},
 a_{\imath}:=2\pi ϙA_{\imath} .
 $$
 
-The coefficient $c_{\imath}$ always carries an index and the speed of light $c$ never does; the corpus's $r_t'=ct'$ is the only place the letter appears unindexed. The writing $A_t=ia_t'$ is the parent's and it is the one the anti-Hermiticity of $\tilde A_\Phi$ produces: $\tilde A_\Phi^{*}=-\tilde A_\Phi$ holds exactly when $a_t'$ and $\vec A$ are both real.
+The coefficient $c_{\imath}$ always carries an index; with the temporal coordinate a length, $r_t'=t'$, there is no unindexed speed letter beside it. The writing $A_t=ia_t'$ is the parent's and it is the one the anti-Hermiticity of $\tilde A_\Phi$ produces: $\tilde A_\Phi^{*}=-\tilde A_\Phi$ holds exactly when $a_t'$ and $\vec A$ are both real.
 
 The mechanical wave number is $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$, whose temporal slot is $-\nu_t'+c_t$ in the gradient's units. First, the transform carries $\mathbb{B}$-valued functions to $\mathbb{B}$-valued functions and never carries a material-sector field to an informational-sector one; the fork below is about classes of scalars and not about sectors. Second, a symbol exists only where the coefficients are constant, which is the licence used throughout and the first entry in *Limits*. Third, a Legendre transform between a field and its conjugate momentum grants no Fourier reading, and nothing below is one.
 
@@ -155,7 +155,7 @@ $$
 
 The first is the parent's $(\omega-c_t)^{2}-\lvert\vec\kappa\rvert^{2}-4\pi^{2}\nu_m^{2}=0$, the second its $\omega^{2}-\lvert\vec\kappa\rvert^{2}-4\pi^{2}\nu_m^{2}-c_t^{2}=0$, with $\omega$ standing for $\nu_t'$ in the parent's letters. Both displays in the parent are correct, and no transposition of a real and an imaginary part is needed to read them.
 
-Its roots are $2\pi\nu_t'=\pm\sqrt{\lvert\vec\kappa\rvert^{2}+4\pi^{2}\nu_m^{2}}+c_t$: at $2\pi\nu_m=0.7$ and $\lvert\vec\kappa\rvert=3$ they are $+2.770584$ and $-3.390584$ against the free $\pm3.080584$. The pair translates by $c_t=-0.310000$ and its separation stays $6.161169$. A common real displacement of both branches is a shift of the energy, since $E=\frac{1}{2\pi} c\,2\pi\nu_t'$: $E\mapsto E+\frac{1}{2\pi} c\,c_t=E-ϙ c\,a_t'$, which is the parent's $E\mapsto E+ϙ c\,a_t'$ with the sign of $c_t$ carried through.
+Its roots are $2\pi\nu_t'=\pm\sqrt{\lvert\vec\kappa\rvert^{2}+4\pi^{2}\nu_m^{2}}+c_t$: at $2\pi\nu_m=0.7$ and $\lvert\vec\kappa\rvert=3$ they are $+2.770584$ and $-3.390584$ against the free $\pm3.080584$. The pair translates by $c_t=-0.310000$ and its separation stays $6.161169$. A common real displacement of both branches is a shift of the energy, since $E=\nu_t'$: $E\mapsto E+\frac{1}{2\pi} c_t=E-ϙ a_t'$, which is the parent's $E\mapsto E+ϙ a_t'$ with the sign of $c_t$ carried through.
 
 Its roots are $\pm\sqrt{\lvert\vec\kappa\rvert^{2}+\nu_m^{2}+c_t^{2}}$, here $\pm3.096143$: no displacement, and a separation of $6.192286$ against the free $6.161169$. A separation that grows with the square of the potential is a shift of the mass squared, $\nu_m^{2}\mapsto \nu_m^{2}+c_t^{2}$, and the mass shift is second order where the energy shift is first.
 
@@ -205,7 +205,7 @@ Which of the three the corpus should drop is not decided here, and the corrected
 
 Both operators of §*The Two Symbols* are self-adjoint in the corpus's writing, so both are the Euler–Lagrange operators of some real quadratic functional; the article exhibits the difference between the two functionals as the cross term $2c_t(c_t-\nu_t')$ and shows which one the corpus's action is, in the variational companion. What the paired functional *is* — whether it is a cross bilinear between two charge-conjugate factors, and whether it has a name in the standard literature — is open.
 
-The linear shell moves the energy by $ϙc\,a_t'$ and the quadratic shell by $c_t^{2}/2\nu_t'$, and nothing in the article says which of the two a physical scalar in a constant potential follows. That is the parent's question, restated as a question about a power rather than about a real part, and it is not answered here.
+The linear shell moves the energy by $ϙ a_t'$ and the quadratic shell by $c_t^{2}/2\nu_t'$, and nothing in the article says which of the two a physical scalar in a constant potential follows. That is the parent's question, restated as a question about a power rather than about a real part, and it is not answered here.
 
 ## Summary
 
@@ -221,7 +221,7 @@ differing by the real cross term $2c_t(c_t-\nu_t')$, which is $2.0522$ at the va
 
 A symbol is real in a slot exactly when the connection's coefficient has the reality of that slot's gradient symbol. The temporal symbol is real and the three spatial ones are imaginary, so the condition is the anti-Hermitian writing $\tilde A_\Phi^{*}=-\tilde A_\Phi$, and the corpus's convention is the reality condition rather than a convention about signs. Measured over $500$ random material connections, both symbols are real to $8.1\times10^{-13}$; over $500$ draws with a real temporal coefficient and arbitrary complex spatial coefficients the paired symbol stays real to $8.3\times10^{-13}$ while the squared symbol reaches an imaginary part of $34.78$.
 
-The parent's shells are correct. The first displaces both roots by the same real $c_t$ and leaves their separation at $6.161169$: a linear shift of the energy, $E\mapsto E+ϙc\,a_t'$. The second leaves the roots where they are and opens the separation to $6.192286$: a mass-squared shift by $c_t^{2}$. The fork is a fork about the power of the response, not about the reality of a number, and neither reading has a pole off the real axis.
+The parent's shells are correct. The first displaces both roots by the same real $c_t$ and leaves their separation at $6.161169$: a linear shift of the energy, $E\mapsto E+ϙ a_t'$. The second leaves the roots where they are and opens the separation to $6.192286$: a mass-squared shift by $c_t^{2}$. The fork is a fork about the power of the response, not about the reality of a number, and neither reading has a pole off the real axis.
 
 The parent's measured complex symbol, $-8.8876+1.86i$, is reproduced exactly by a real coefficient $0.31$ in a spatial slot, since $-8.9837+c^{2}=-8.8876$ and $2\kappa c=1.86$. That is a coefficient of the wrong parity, which the material connection never supplies. The field strength then classifies the operator's order: a delta is a multiplier, a derivative of a delta is first order, a function is a convolution — one, three and $256$ occupied modes in the three cases measured.
 
@@ -229,7 +229,7 @@ The parent's measured complex symbol, $-8.8876+1.86i$, is reproduced exactly by 
 
 | Symbol | Meaning |
 | --- | --- |
-| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wave number; $2\pi\nu_t'=\omega/c$ |
+| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wave number; $2\pi\nu_t'=\omega$ |
 | $\sigma_{\imath}$ | The free slot symbol: $\sigma_t=-2\pi\nu_t'$ real, $\sigma_{\imath}=i\kappa_{\imath}$ imaginary |
 | $\tilde A_\Phi=i a_t'e_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$ | The connection, anti-Hermitian in the material writing |
 | $c_{\imath}=2\pi iϙA_{\imath}$ | The per-slot connection coefficient; $c_t=-2\pi ϙa_t'$ real, $c_{\imath}=ia_{\imath}$ imaginary |

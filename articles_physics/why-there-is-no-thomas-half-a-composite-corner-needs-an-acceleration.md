@@ -105,7 +105,7 @@ exactly. The composite degenerates to the intersection.
 
 The density is where the acceleration's absence is decided, and it is decided by the absence of a force term.
 
-**The rows.** The free density has no row that couples a carrier to a background: no $e\bar\psi\gamma_\mu\psi A_\mu$,
+**The rows.** The free density has no row that couples a carrier to a background: no $e\left(i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\tau(\mu)}\right) A_\mu$,
 no Yukawa, no quartic. The Euler–Lagrange equation for a carrier is therefore the free equation, and its solution is
 a straight line.
 

@@ -33,9 +33,9 @@ The formalism is that of *The Lagrangian and Hamiltonian Mechanics*, and the act
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre; $\mathbb{B}_{\Psi}$ is the Hermitian fixed subspace and $\mathbb{B}_{\Phi}$ the anti-Hermitian one. The asterisk is Hermitian conjugation, the superscript $\natural$ is quaternion conjugation, $\mathrm{Sc}$ is the coefficient of $e_t$. The measure is $\mathrm{d}^{4}x=\mathrm{d}r'_t\,\mathrm{d}r_x\,\mathrm{d}r_y\,\mathrm{d}r_z$ with $r'_t=c\,t'$, so the material time is a length and no $c$ appears beside a temporal derivative. The four-position is $\tilde R_\Phi=i r'_t e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$. Each symbol is defined where it first appears, and all of them are collected in §*Summary of Notation*.
+The conventions are restated here so that every sign below is checkable from this page alone. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre; $\mathbb{B}_{\Psi}$ is the Hermitian fixed subspace and $\mathbb{B}_{\Phi}$ the anti-Hermitian one. The asterisk is Hermitian conjugation, the superscript $\natural$ is quaternion conjugation, $\mathrm{Sc}$ is the coefficient of $e_t$. The measure is $\mathrm{d}^{4}x=\mathrm{d}r'_t\,\mathrm{d}r_x\,\mathrm{d}r_y\,\mathrm{d}r_z$ with $r'_t=t'$, so the material time is a length and no $c$ appears beside a temporal derivative. The four-position is $\tilde R_\Phi=i r'_t e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$. Each symbol is defined where it first appears, and all of them are collected in §*Summary of Notation*.
 
-The d'Alembertian, and the dispersion relation it fixes. The gradient is $\tilde\nabla_\Phi=e_t\,\partial/\partial R_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial r_{\imath}$ with $R_t=i r'_t$, and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^{2}/\partial r'{}^{2}_{t}$ on the material sector. On a plane wave $\exp\big(-i(\omega r'_t/c-2\pi\vec\nu_\Phi\cdot\vec r)\big)$ the operator returns $\omega^{2}-c^{2}\,4\pi^{2}\nu_{\Phi}^{2}$ times the wave, so the equation requires $\omega^{2}=c^{2}\,4\pi^{2}\nu_{\Phi}^{2}+c^{2}\,4\pi^{2}\nu_m^{2}$. That is the parent's dispersion relation, and it fixes the sign of the mass term in the action below.
+The d'Alembertian, and the dispersion relation it fixes. The gradient is $\tilde\nabla_\Phi=e_t\,\partial/\partial R_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial r_{\imath}$ with $R_t=i r'_t$, and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^{2}/\partial r'{}^{2}_{t}$ on the material sector. On a plane wave $\exp\big(-i(\omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r)\big)$ the operator returns $\omega^{2}-4\pi^{2}\nu_{\Phi}^{2}$ times the wave, so the equation requires $\omega^{2}=4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_m^{2}$. That is the parent's dispersion relation, and it fixes the sign of the mass term in the action below.
 ## The Action in Element Form
 
 The action is
@@ -176,7 +176,7 @@ where $S$ on the right is the scalar action of one complex coefficient. There ar
 
 What follows for the equation. On the centre there is one coefficient, one action and one solution set $S$. On the whole algebra the four coefficients are independent and the solution space is $\mathbb{C}^{4}\otimes_{\mathbb{C}}S$, which is four fields; the parent's §*A value outside the centre, and the four equations* is the same statement read on the equation. The variational form adds the reason: the independence is the orthogonality of the four units under the pairing, so no choice of coefficients can produce a coupling that the Lagrangian does not contain.
 
-**What breaks it.** A non-central Hermitian coefficient $\tilde M$ in the potential term does couple the coefficients. Left multiplication by $\tilde M$ is a real-linear map of $\mathbb{B}$, Hermitian for the $\mathrm{Sc}$ pairing when $\tilde M$ is Hermitian, so the potential term is still real, but it is now a Hermitian $4\times4$ matrix in the basis $e_{\imath}$ rather than four numbers. The equation keeps its form, $\left(\Box_\Phi-\tilde M\right)\tilde\Xi=0$, and the four copies become four coupled channels. For a constant $\tilde M$ the plane-wave problem becomes the eigenvalue problem $(\omega^{2}-c^{2}\,4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$, whose four branches are the four eigenvalues. The free field is the case in which $\tilde M$ is central and the branches coincide.
+**What breaks it.** A non-central Hermitian coefficient $\tilde M$ in the potential term does couple the coefficients. Left multiplication by $\tilde M$ is a real-linear map of $\mathbb{B}$, Hermitian for the $\mathrm{Sc}$ pairing when $\tilde M$ is Hermitian, so the potential term is still real, but it is now a Hermitian $4\times4$ matrix in the basis $e_{\imath}$ rather than four numbers. The equation keeps its form, $\left(\Box_\Phi-\tilde M\right)\tilde\Xi=0$, and the four copies become four coupled channels. For a constant $\tilde M$ the plane-wave problem becomes the eigenvalue problem $(\omega^{2}-4\pi^{2}\nu_{\Phi}^{2})\tilde\Xi_0=\tilde M\tilde\Xi_0$, whose four branches are the four eigenvalues. The free field is the case in which $\tilde M$ is central and the branches coincide.
 
 ## The Noether Currents
 
@@ -200,7 +200,7 @@ $$
 
 which vanishes on every solution. The identity is exact off shell: its right side is the equation contracted with $\tilde\Xi^{*}$ and projected on the scalar part, so it is zero exactly when the bracket is.
 
-Where the factor comes from. On the positive-frequency mode $\Xi_t=A\exp(-2\pi i\nu'_t r'_t)$ the derivative is $\partial_{r'_t}\Xi_t=-2\pi i\nu'_t\Xi_t$ with $2\pi\nu'_t=\omega/c$, so $i(\partial_{r'_t}\Xi_t)^{*}\Xi_t=-2\pi\nu'_t\lvert A\rvert^{2}$ and the temporal component is $j_{r'_t}=-4\pi\nu'_t\lvert A\rvert^{2}$. The parent's density on the same mode is
+Where the factor comes from. On the positive-frequency mode $\Xi_t=A\exp(-2\pi i\nu'_t r'_t)$ the derivative is $\partial_{r'_t}\Xi_t=-2\pi i\nu'_t\Xi_t$ with $2\pi\nu'_t=\omega$, so $i(\partial_{r'_t}\Xi_t)^{*}\Xi_t=-2\pi\nu'_t\lvert A\rvert^{2}$ and the temporal component is $j_{r'_t}=-4\pi\nu'_t\lvert A\rvert^{2}$. The parent's density on the same mode is
 
 $$
 \rho_{\mathrm{chg}}=\frac{i}{4\pi\nu_m}\big(\Xi_t^{*}\partial_{r'_t}\Xi_t-\Xi_t\partial_{r'_t}\Xi_t^{*}\big)
@@ -217,7 +217,7 @@ $$
 
 with the factor computed above and not fitted. The constant is a normalization convention. The sign is not: it is the sign of the action, and it is the same for every field.
 
-The defect is visible here. The density of the action's Noether charge changes sign with the branch, exactly as the parent's does, and for the same reason. On $\tilde\Xi=A e^{-i\omega r'_t/c}$ with $\omega>0$ it is $-2(\omega/c)\lvert A\rvert^{2}$ and on the other branch it is $+2(\omega/c)\lvert A\rvert^{2}$. So the variational principle does not repair the negative-probability problem; it locates the problem in the symmetry current, where it is one line of computation. What the action adds is the converse: a symmetry whose charge is indefinite is a symmetry whose generator is not a number operator, and that is the algebraic content of the parent's §*The Conserved Current and the Two Defects*.
+The defect is visible here. The density of the action's Noether charge changes sign with the branch, exactly as the parent's does, and for the same reason. On $\tilde\Xi=A e^{-i\omega r'_t/c}$ with $\omega>0$ it is $-2\omega\lvert A\rvert^{2}$ and on the other branch it is $+2\omega\lvert A\rvert^{2}$. So the variational principle does not repair the negative-probability problem; it locates the problem in the symmetry current, where it is one line of computation. What the action adds is the converse: a symmetry whose charge is indefinite is a symmetry whose generator is not a number operator, and that is the algebraic content of the parent's §*The Conserved Current and the Two Defects*.
 
 ### Time translation: the energy
 
@@ -229,7 +229,7 @@ $$
 
 which is the Hamiltonian of the previous section and is non-negative term by term.
 
-The contrast with the charge. The energy is positive on both branches and the charge is not, and the difference is not a matter of normalization. The energy density is a sum of four moduli squared per coefficient; the charge density is a difference of two products of the field and its rate. A plane wave checks both: with $\tilde\Xi=A e^{-i\omega r'_t/c}$ at $\vec\nu_\Phi=0$ the energy density is $\big(\omega^{2}/c^{2}+\nu_m^{2}\big)\lvert A\rvert^{2}$, the same for $+\omega$ and $-\omega$, while the charge density flips sign. So the two defects of the parent are one defect: what fails is the charge, and the energy is what shows that the failure is not a failure of positivity of the theory.
+The contrast with the charge. The energy is positive on both branches and the charge is not, and the difference is not a matter of normalization. The energy density is a sum of four moduli squared per coefficient; the charge density is a difference of two products of the field and its rate. A plane wave checks both: with $\tilde\Xi=A e^{-i\omega r'_t/c}$ at $\vec\nu_\Phi=0$ the energy density is $\big(\omega^{2}+\nu_m^{2}\big)\lvert A\rvert^{2}$, the same for $+\omega$ and $-\omega$, while the charge density flips sign. So the two defects of the parent are one defect: what fails is the charge, and the energy is what shows that the failure is not a failure of positivity of the theory.
 
 The factor of two, and the trace. With the convention $2\,\mathrm{Sc}(\tilde Q)=2Q_t$ the energy density is $\mathrm{Sc}\big[(\partial_{r'_t}\tilde\Xi)^{*}\partial_{r'_t}\tilde\Xi+\dots\big]$, which is the form the stress tensor article uses. The two expressions differ by the convention and by nothing else.
 
@@ -307,7 +307,7 @@ The second-order structure appears in the variational principle as the conjugate
 | $\mathrm{Sc}$ | Coefficient of $e_t$ |
 | $\tilde\nabla_\Phi$ | Biquaternionic gradient, $\partial/\partial R_t$ and $\partial/\partial r_{\imath}$ |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r'{}^{2}_{t}$ | d'Alembertian on the material sector |
-| $r'_t=c\,t'$ | Material time, a length |
+| $r'_t=t'$ | Material time, a length |
 | $\tilde\Xi=\sum_{\imath}\Xi_{\imath} e_{\imath}$ | The Klein–Gordon field, four complex coefficients |
 | $\Xi_{\imath}$ | Coefficient of $e_{\imath}$; the four are independent in the free theory |
 | $\nu_m=mc$ | Mass wave number |

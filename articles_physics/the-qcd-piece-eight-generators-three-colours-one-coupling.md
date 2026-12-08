@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f}\bar q_f\gamma_\mu T_{a} q_f\,G_{a,\mu}\;\longrightarrow\;\text{one row, one constant }g_s\;}
+\boxed{\;\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f}\left(i\bar q_f\,\vec e_{\mu}\,T_{a}\,q_f\,\vec e_{\tau(\mu)}\right)\,G_{a,\mu}\;\longrightarrow\;\text{one row, one constant }g_s\;}
 $$
 
 Why one row and not eighteen. A reader who multiplies six flavours by three colours and expects eighteen terms is counting the components of the sum. The piece is the monomial, and the sums over flavour and colour are inside it. The convention that makes the sum one piece is the first of the four in [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html), and it is what keeps the count finite.

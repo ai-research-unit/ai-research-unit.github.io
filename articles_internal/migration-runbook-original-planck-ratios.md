@@ -8,6 +8,10 @@ The list below is the whole of the state. It is four readings because four instr
 and the confusion this note caused for a week came from quoting one of them as if it were the other three: a page
 passed the sweep while carrying `k_B`, because the sweep has never seen `k_B`.
 
+> **Two rows of the table below have moved.** The sweep now reads **2 933 files, 0 hard**; the census reads
+> **open 150 files / 520 working sites**. Both changes are recorded in §*The archive reading pass*; the table itself
+> is left as the dated reading it was.
+
 | instrument | what it can see | reading now |
 |---|---|---|
 | `migration_sweep.py --all` | the unit shapes, `\hbar`, `h`-products, an emptied `\frac` | **2 904 files, 0 failing, 0 hard**, 8 `word` and 593 `mixed` (review), 77 `angle`, 0 `markup`, 0 `empty` |
@@ -196,6 +200,132 @@ first, or the check is 751 false alarms.
   field 45, stated 10, exempt 28;
 - the working tree holds 443 converted pages and the two tools; no commit was made in this pass.
 
+
+## The archive reading pass, 2026-12-09, after the twelfth — twenty-seven pages, thirteen false alarms, and the two defects a census cannot read
+
+The queue handed to this pass was a 41-page list of the vacuum family in `archives/Relativistic Quantum Theory/`, taken
+from a census older than the three commits that closed most of it. At `34aa17eb4` **three of the 41 were still
+`open`**; the rest had already been reclassified to `name` or `medium` by the census corrections and by those
+commits. The pass read the list anyway, page by page, converted only where the page's own conventions licensed the
+deletion, and gated each page after the edit. **Twenty-seven archive pages carry an edit in the working tree; none is
+committed; 393 letters left the archive corpus (3 192 → 2 799) and four pages now carry no `c` at all.**
+
+**The `open` class grew while its work fell.** At `34aa17eb4` the archives read **3 files / 24 sites**; they read
+**8 files / 20 sites** now. The five extra files are pages that *left* a role because the conversion removed the
+letter the census had used as evidence: two carried the phrase `speed of light in the medium` as their `medium`
+evidence, one carried `c=\frac` as its `name` evidence, two sat in the empty-evidence `name` fallback. No page gained
+a speed. **The census is not monotone under conversion**: its file column can rise on a pass that removes work, and
+its site column is the only one that moved in the direction of the edit.
+
+### One letter, six jobs, decided per site
+
+| job | shape on these pages | verdict |
+|---|---|---|
+| the kinetic speed | `m c`, `m c^{2}`, `p^{2}c^{2}+m^{2}c^{4}` | deleted; the mass survives |
+| the time coordinate | `r'_{t}=c t'`, `c\tau`, `\partial_{ct}` | `t'`, `\tau`, `\partial_{t}` |
+| the divisor | `E/c`, `\omega/c`, `\rho/(m c^{2})`, `Q/c` | the numerator alone |
+| the potential's prefactor | `c^{2}a`, `-c^{2}`, `\kappa=8\pi G/c^{4}` | `a`, `-1`, `8\pi G` |
+| the medium speed | `1/\sqrt{\epsilon\mu}`, a sound speed | kept, and the page is `medium` |
+| a name | `\check c`, `c_5`, `c^{(5)}`, `$c$-number`, the coefficient `c`, `N_c`, the spin `s` | untouched |
+
+### Three pages that hold two jobs in one span
+
+- **`the-lagrangian-and-the-klein-gordon-equation`** carries `a,b,c` as a coefficient triple and `r_t'=c t'` as the
+  time coordinate. The triple is a name and stays; the coordinate is a speed and went. The census counts all four
+  letters as one class and is right about none of them.
+- **`the-fourier-transform-and-the-coupled-klein-gordon-equation-in-biquaternionic-form`** keeps eighteen `c`, and
+  every one is the **connection coefficient**: `c=0.31`, `\sigma+c`, `-\kappa^{2}+c^{2}`, `2\kappa c=1.86`. The
+  speed that stood on the page, `\omega r'/c`, had already gone in an earlier pass. All eighteen are names and none
+  is work; the tree-wide rename of the coefficient (to `\chi`) is a decision, not a substitution.
+- **`the-path-integral-and-the-coupled-klein-gordon-equation-in-biquaternionic-polar-variables_simplified`** declares
+  `c=2\piϛ\tilde A_\Phi` and keeps nine letters on that declaration; the letter it lost was the
+  `c/8\pi^{2}\nu_m` quotient.
+
+**A page verdict is not a site verdict, and the page verdict is inferred from the same letters the pass removes.**
+The triage is right about the shape of a page and wrong about its sites in both directions; this is the third pass
+to record one direction and the first to record both on one page and one role that moved under the edit.
+
+### The thirteen false alarms, named
+
+The gate reports **14 hard hits on 11 archive pages**. Thirteen are detector artifacts, and naming them is the only
+way the number stays readable:
+
+| class | pages | what the detector matched | what the page says |
+|---|---|---|---|
+| the decade | higher-spin…, explicit-solutions…, the-dirac-equation… | `0s` after a digit | `1930s`, `1980s` |
+| the spin label | the-determination-of-the-possible-spins…_simplified | `2s` | `$2s+1$` |
+| the quotient by a square | the-spin-zero-fluid, the pauli exercise, the renormalisation note (×2), the-running-of-the-charge, thomson–compton, zero-divisors, the dirac parent | `/(m\gamma^{2})`, `/(m^{2})`, `/8\pi^{2}/(bq^{2})`, `/(mi\omega)`, `p(x)^{2}`, `\varepsilon/(2m)` | correct algebra: no base lost a square |
+| the helicity label | thomson–compton | `\mathrm{h}_{\mathrm{out}}` | the outgoing helicity, not an hour |
+
+The fourteenth was real: `\theta_{\mathrm{pha}}=2\piS_{\tilde\Xi}` — the thin space eaten, the twelfth pass's defect
+2 in a new place — repaired to `2\pi S_{\tilde\Xi}`.
+
+### The two defects no census reads
+
+- **the parity.** `wave-particle-duality-and-the-galilean-limit_simplified` read
+  `($\lvert\nu_{\mathrm s}\rvert\ll2\nu_m, not a limit on a speed)`. The deletion of `$c\to\infty$` had taken the
+  closing `$` with it, so the span swallowed the rest of the line and the sentence lost its predicate. **The gate
+  passed it** — it checks shapes span by span, and the span is now wrong rather than banned. **The sweep's
+  `markup` column caught it**: one odd `$` in prose, the only hard hit in 2 933 files. Repaired.
+- **the glue.** `2\piS_{\tilde\Xi}`. Here the gate caught it and the census could not: the census counts `c`, and
+  the letter that lost its space was `S`.
+
+Both are the twelfth pass's defects 5 and 2 in a new place. **Deletion damage is what outlives the letter:** the
+page reads clean to every counter of `c` and prints red or nonsense to the reader.
+
+### The blind spot this pass found: powers outside 2–5
+
+The census's `c2` class is `c^{2}`…`c^{5}` by construction. **`at order $c^{0}$`** — the pauli exercise, L194 — is
+therefore invisible to the census, and `c^{0}` is not a unit shape, so the sweep does not see it either. It means
+*order one*. **One site, left as it stands:** the sentence needs "at order one", not a rule. Its twin `N_c^{0}` on
+`the-particular-cases-of-qcd--large-n-c-worked` is a colour power and stays. **The same glyph pattern, the opposite
+verdict, and the base decides.**
+
+### The numbers that are not conversion
+
+Three pages carried verification arithmetic computed with `c=2`: the circulation `\sinh\theta(1)-\sinh\theta(0)` in
+the spin-half fluid, and the `c=2` clause in the stress-tensor and fourier-spin-zero checks. They were re-expressed,
+not scaled. A converted page whose check still reads `c=2` is a page whose numbers no longer test the text.
+
+### The twins: one still prints the old form
+
+`the-first-order-root-of-the-biquaternion-klein-gordon-operator_simplified` still writes
+$E^{2}=\vec p^{2}c^{2}+m^{2}c^{4}$ in three places — the mass-shell display, its repeat in the kept-list, and the
+symbol line — while the parent writes the shell in frequencies. **A pair is one unit of work**; this is the second
+recorded instance of a twin lagging its parent, and the reason the archive queue is counted by page and not by pair.
+
+### The state after the pass
+
+| instrument | reading |
+|---|---|
+| `migration_sweep.py --all` | **2 933 files, 0 failing, 0 hard**, `markup` 0, `empty` 0, `word` 8, `mixed` 609, `angle` 77 |
+| `migration_c_scan.py --all` | **open 150 files / 725 letters / 520 work**; medium 231 (4 734 excused), name 550 (1 495 unclassified), ghost 58, field 45, record 41, stated 9, exempt 4 |
+| the archives | 170 pages carry a `c`; **open 8 / 20 sites** (at `34aa17eb4`: 3 / 24), medium 50, name 111 |
+| the corpus, letters of `c` | **12 490** (at `34aa17eb4`: 12 943); working sites **7 891** (8 348) |
+| `migration_gate.py` on the archives | 11 pages / 14 hits, **13 classified as artifacts above**, 1 repaired; every edited page passes |
+
+**A counting hazard found while diffing against `34aa17eb4`.** Four live pairs exist only in the working tree — the
+spin-half fluid and the Takabayasi correspondence, the spin-half energy–momentum tensor, and the explicit and
+degenerate solutions of the biquaternionic Dirac equation, each with its `_simplified` twin. They enter every census
+number and no clone: `articles_physics/` is not ignored, they are simply unadded. **The commit that ends this
+migration has to add them, or the corpus these numbers measure is not the corpus a reader receives.**
+
+### What remains, and the five fronts it is really in
+
+| # | front | size now | what it needs |
+|---|---|---|---|
+| 1 | **the archives' residual 20** | 8 pages: the `\nu_m=mc` cell, `r'_{t}=ct'`, `\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(mc^{2})`, `E^{2}=p^{2}c^{2}+m^{2}c^{4}` on the lagging twin, `-mc\,\partial\rho_{\mathrm{chg}}` | one substitution each, then the gate; hours, not a pass |
+| 2 | **the live corpus** | open 120 files / 434 sites (70 + 50) | a sentence per page; no rule reaches the `$c=1$` pages the twelfth pass counted at 220, nor the symbol-table cells |
+| 3 | **the internal articles** | open 22 files / 66 sites, beside the `record` 41 and `stated` 9 | the same reading, on pages that argue with one another |
+| 4 | **the name pages** | 550 files / 1 495 letters the `named` column does not classify (archives: 56 pages) | a read; every second letter is a cosine, an index or a coefficient |
+| 5 | **the medium family** | 231 files / 4 734 letters, all excused; the `1/\sqrt{\epsilon\mu}` row is on **137** pages (28 in the archives) | an audit, not an edit: `--strict-medium` lists the pages that excuse a letter while carrying `m c` or a quotient |
+| 6 | **the units front** | 0 hard; 8 `word`, all review-level prose (the barn, the metres, "in second [order]"); 609 `mixed` | the `mixed` read is still the last pass, and still a reader's |
+| 7 | **the constants front** | re-read today: 848 files, `hbar` 196, `eps0` 46, `mu0` 12, `kB` 14, `G` 1 | **scope first**: the row at the top of this note (525 files; 0 / 9 / 6 / 0 / 0) was taken on a narrower tree. The audits are `record` and are never edited; a medium page needs `\epsilon_0` by declaration. Until the scope is stated, neither number is quotable |
+| 8 | **the report and the commit** | `migration-reports/sweep-2-progress.md`, the 27 edited pages, `migration_convert.py` | the report last, from these numbers; the commit, and the force-add decision the earlier passes deferred |
+
+**What this pass did not do.** It did not convert a page whose letter is a name, did not rename the connection
+coefficient, did not touch the medium family, and did not commit. It repaired two deletions that had damaged the
+text, because damage is not a migration decision.
 
 ## The repair pass, 2026-12-08 — the rule that ate the letter inside groups
 

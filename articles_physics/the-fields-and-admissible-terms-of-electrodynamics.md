@@ -19,7 +19,7 @@ the short list is the category's content.
 $$
 \boxed{\;
 \mathcal L^{(4)}=-\tfrac14 F_{\mu\nu}F_{\mu\nu}
-+\sum_{f\in\mathrm{ch}}\bar\psi_f\,i\gamma_\mu D_\mu\psi_f
++\sum_{f\in\mathrm{ch}}-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\tau(\mu)}
 -\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f
 +\bigl[(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi
 -\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}\bigr]
@@ -78,12 +78,12 @@ Six structures, counted once each.
 so it carries no parameter: the residue of the field rescaling is the charge, and the charge is counted at the vertex.
 The $-$ sign in front is the choice that makes the energy positive.
 
-**The fermion kinetic term.** $\bar\psi_f i\gamma_\mu D_\mu\psi_f$ is one structure per species, and the derivative
+**The fermion kinetic term.** $-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\tau(\mu)}$ is one structure per species, and the derivative
 contains the charge. Its coefficient is fixed by the normalisation of $\psi_f$. Expanding the derivative separates
 the free kinetic term from the vertex,
 $$
-\bar\psi_f i\gamma_\mu D_\mu\psi_f
-=\bar\psi_f i\gamma_\mu\partial_\mu\psi_f
+-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(D_{\mu}\psi_f)\,\vec e_{\tau(\mu)}
+=-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)}
 -2\pi ϙ\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f ,
 $$
 and the second term is the whole interaction of the category. The equality of the charge in the derivative and the
@@ -191,7 +191,7 @@ census rule reads, and it is worth seeing once in the category itself.
 | $F_{\imath\jmath}$ | $2$ | two of them make four, and no more fit |
 
 **Why the fermion is the awkward one.** Its dimension is a half-integer, so no product of fermion bilinears alone can
-reach four: $(\bar\psi\psi)^{2}$ is six and $(\bar\psi\gamma_{\imath}\psi)^{2}$ is six. The fermion can only appear in
+reach four: $(\bar\psi\psi)^{2}$ is six and $(i\bar\psi\,\vec e_{\imath}\,\psi\,\vec e_{\tau(\imath)})^{2}$ is six. The fermion can only appear in
 pairs $\bar\psi\ldots\psi$, and the ellipsis must have dimension one — one derivative, one mass, or one power of a
 scalar. That is the structural reason the fermion's list is two rows long and not more, and the reason the four-fermion
 operators sit at dimension six rather than four.
@@ -216,8 +216,8 @@ second expansion is the seagull and the seagull is where a naive count goes wron
 **The first expansion.** With $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and the charge matrix inserted,
 
 $$
-\bar\psi_f\,i\gamma_{\imath} D_{\imath}\psi_f
-=\bar\psi_f\,i\gamma_{\imath}\partial_{\imath}\psi_f
+-\sum_{\imath}\bar\psi_f\,\vec e_{\imath}\,(D_{\imath}\psi_f)\,\vec e_{\tau(\imath)}
+=-\sum_{\imath}\bar\psi_f\,\vec e_{\imath}\,(\partial_{\imath}\psi_f)\,\vec e_{\tau(\imath)}
 -2\piϙ\bar\psi_f\gamma_{\imath} A_{\imath} Q_f\psi_f ,
 $$
 

@@ -8,7 +8,7 @@
 **The claim.** The list has twelve fermion kinetic pieces, one per species: six quarks summed over colour, three charged leptons, three neutrinos.
 
 $$
-\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar{\tilde\Xi}_f\gamma_\mu\partial_\mu\tilde\Xi_f ,
+\mathcal{L}_{\mathrm{ferm}}=-\sum_{f=1}^{12}\sum_{\mu}\bar{\tilde\Xi}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde\Xi_f)\,\vec e_{\tau(\mu)} ,
 \qquad
 \tilde\Xi_f\in\{u,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\} .
 $$
@@ -31,10 +31,10 @@ $$
 
 | Species | Colour | Chirality | Piece |
 |---|---|---|---|
-| $u,t$ | $\mathbf3$ | $L$, $R$ | $i\bar q\gamma_\mu\partial_\mu q$, summed over colour and flavour |
+| $u,t$ | $\mathbf3$ | $L$, $R$ | $-\sum_{\mu}\bar q\,\vec e_{\mu}\,(\partial_{\mu}q)\,\vec e_{\tau(\mu)}$, summed over colour and flavour |
 | $d,s,b$ | $\mathbf3$ | $L$, $R$ | the same, with the down-type flavour sum |
-| $e,\mu,\tau$ | $\mathbf1$ | $L$, $R$ | $i\bar\ell\gamma_\mu\partial_\mu\ell$ |
-| $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $L$ only | $i\bar\nu_L\gamma_\mu\partial_\mu\nu_L$ |
+| $e,\mu,\tau$ | $\mathbf1$ | $L$, $R$ | $-\sum_{\mu}\bar\ell\,\vec e_{\mu}\,(\partial_{\mu}\ell)\,\vec e_{\tau(\mu)}$ |
+| $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $L$ only | $-\sum_{\mu}\bar\nu_L\,\vec e_{\mu}\,(\partial_{\mu}\nu_L)\,\vec e_{\tau(\mu)}$ |
 
 The coefficient is one for all twelve. This is the one place in the list where twelve rows share a coefficient, and the coefficient is fixed by the canonical anticommutator rather than measured. It is why the twelve can be written as one sum and still counted as twelve rows: [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) counts canonical terms, and a canonical term with unit coefficient is still a term.
 
@@ -45,9 +45,9 @@ The colour sum is inside one piece. A quark kinetic term summed over three colou
 The nine are Dirac, the three are Weyl.
 
 $$
-i\bar{\tilde\Xi}_f\gamma_\mu\partial_\mu\tilde\Xi_f
+-\sum_{\mu}\bar{\tilde\Xi}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde\Xi_f)\,\vec e_{\tau(\mu)}
 \qquad\text{and}\qquad
-i\sum_{\mu}\varepsilon_{\mu}\bar\nu_{L}\gamma_{\mu}\partial_{\mu}\nu_{L}=\tfrac12\,i\sum_{\mu}\varepsilon_{\mu}\bar\nu\gamma_{\mu}(1-\gamma_5)\partial_{\mu}\nu .
+-\sum_{\mu}\varepsilon_{\mu}\bar\nu_{L}\,\vec e_{\mu}\,(\partial_{\mu}\nu_{L})\,\vec e_{\tau(\mu)}=\tfrac12\,i\sum_{\mu}\varepsilon_{\mu}\bar\nu\gamma_{\mu}(1-\gamma_5)\partial_{\mu}\nu .
 $$
 
 **Why the difference.** A Dirac field has two chiral components and a mass term couples them. A neutrino in this content has one, because there is no right-handed neutrino to couple to. The kinetic term survives the loss of the second component; the mass term does not.
@@ -61,7 +61,7 @@ Why the difference is not a defect. The kinetic term of a Weyl field is a perfec
 **Vector and axial.**
 
 $$
-j_{V,f,\mu}=\bar{\tilde\Xi}_f\gamma_\mu\tilde\Xi_f ,
+j_{V,f,\mu}=i\bar{\tilde\Xi}_f\,\vec e_{\mu}\,\tilde\Xi_f\,\vec e_{\tau(\mu)} ,
 \qquad
 j_{A,f,\mu}=\bar{\tilde\Xi}_f\,e_{\mu}\tilde\Xi_f\,\vec e_z\vec e_{\tau(\mu)} .
 $$
@@ -74,7 +74,7 @@ $$
 
 Why the currents matter here rather than in the interaction articles. Each interaction piece of the list couples one of these currents to one connection: the photon to $j_V$ with the charge as coefficient, the gluon to the colour current, the $Z$ to a fixed combination of $j_V$ and $j_A$, and the $W$ to the left-handed charged current. The kinetic pieces are what make the currents conserved, and current conservation is what the Ward identities of the gauge sector need.
 
-The axial current is not conserved by the mass. $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\bar{\tilde\Xi}_f\gamma_5\tilde\Xi_f$, so the mass pieces break the axial symmetry explicitly. The divergence is the axial anomaly's classical partner, and the interplay of the two is the subject of [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html).
+The axial current is not conserved by the mass. $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\left(-i\bar{\tilde\Xi}_f\,\tilde\Xi_f\,\vec e_z\right)$, so the mass pieces break the axial symmetry explicitly. The divergence is the axial anomaly's classical partner, and the interplay of the two is the subject of [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html).
 
 ## Why the Pieces Are Not Nine
 
@@ -89,10 +89,10 @@ The one reading under which nine is correct. If the census counted only pieces w
 1. The count. $6+3+3=12$.
 2. The colour sum. Three colours inside one quark piece, and one coefficient for all three.
 3. The dimension. $\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi$ has dimension $3+1=4$.
-4. The Hermiticity. $i\bar{\tilde\Xi}\gamma_\mu\partial_\mu\tilde\Xi$ is Hermitian up to a total derivative, which is why the $i$ is there and why the coefficient is real.
+4. The Hermiticity. $-\sum_{\mu}\bar{\tilde\Xi}\,\vec e_{\mu}\,(\partial_{\mu}\tilde\Xi)\,\vec e_{\tau(\mu)}$ is Hermitian up to a total derivative, which is why the $i$ is there and why the coefficient is real.
 5. The projector. $\bigl[\tfrac12(1-\gamma_5)\bigr]^2=\tfrac12(1-\gamma_5)$, so the Weyl piece is written once with a factor $\tfrac12$.
 6. The current count. $9\times2+3\times1=21$.
-7. The axial divergence. $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\bar{\tilde\Xi}_f\gamma_5\tilde\Xi_f$, nonzero exactly for the nine massive species.
+7. The axial divergence. $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\left(-i\bar{\tilde\Xi}_f\,\tilde\Xi_f\,\vec e_z\right)$, nonzero exactly for the nine massive species.
 8. The equation of motion. $i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f=0$ for the three neutrinos and $i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f=m_f\tilde\Xi_f$ for the nine, which is the content of the twelve pieces alone.
 9. The parameter independence. The twelve pieces carry one coefficient between them, and it is not one of the eighteen.
 10. The corpus's writing. $\bar{\tilde\Xi}i\tilde\nabla_\Phi\tilde\Xi$ per Weyl field, forty-five of them, which is the same count as twenty-one Dirac species — six quark flavours in three colours and three charged leptons — plus three left-handed neutrinos.

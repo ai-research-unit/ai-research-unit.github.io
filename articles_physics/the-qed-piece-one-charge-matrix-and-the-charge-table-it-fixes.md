@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\mathcal{L}_{\mathrm{QED}}=-e\sum_{f}\bar{\tilde\Xi}\gamma_\mu Q_f\tilde\Xi\,A_\mu\;,\qquad Q=\mathrm{diag}\Bigl(\tfrac23,\tfrac23,\tfrac23,-\tfrac13,-\tfrac13,-\tfrac13,-1,-1,-1,0,0,0\Bigr)\;}
+\boxed{\;\mathcal{L}_{\mathrm{QED}}=-e\sum_{f}\left(i\bar{\tilde\Xi}\,\vec e_{\mu}\,Q_f\,\tilde\Xi\,\vec e_{\tau(\mu)}\right)\,A_\mu\;,\qquad Q=\mathrm{diag}\Bigl(\tfrac23,\tfrac23,\tfrac23,-\tfrac13,-\tfrac13,-\tfrac13,-1,-1,-1,0,0,0\Bigr)\;}
 $$
 
 Why one row and not twelve. The piece is one monomial with one coupling and one matrix. The twelve species enter as the entries of the matrix, and a reader who writes twelve separate terms has written the same row expanded. The first convention of [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html) folds the sum.
@@ -24,7 +24,7 @@ Why one row and not twelve. The piece is one monomial with one coupling and one 
 **Written out.**
 
 $$
-\mathcal{L}_{\mathrm{QED}}=-e\sum_{f}\bar{\tilde\Xi}\,\gamma_\mu Q_f\,\tilde\Xi\,A_\mu ,
+\mathcal{L}_{\mathrm{QED}}=-e\sum_{f}\left(i\bar{\tilde\Xi}\,\vec e_{\mu}\,Q_f\,\tilde\Xi\,\vec e_{\tau(\mu)}\right)\,A_\mu ,
 $$
 
 with $\tilde\Xi$ running over the twelve species and $Q_f$ the entry of the charge matrix for that species.

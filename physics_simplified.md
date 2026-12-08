@@ -840,6 +840,12 @@
 <a href="articles_physics_simplified/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit_simplified.html">The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit (simplified)</a>
 <!-- the dispersion, the spin sums, the normalisation, the bilinears, the Pauli limit and the Weyl split; with the explicit and degenerate families as sections. -->
 
+<a href="articles_physics_simplified/explicit-solutions-of-the-biquaternionic-dirac-equation_simplified.html">Explicit Solutions of the Biquaternionic Dirac Equation (simplified)</a>
+<!-- the light-cone kernel, the massive branches and the field as a gradient, in five sentences. -->
+
+<a href="articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-dirac-equation_simplified.html">Degenerate Solutions of the Biquaternionic Dirac Equation (simplified)</a>
+<!-- the two degenerate sectors and the massless case: what the solutions look like where the frame is not generic. -->
+
 ### The Applications
 
 <!-- what the solutions are for: the bound-state spectra, the non-relativistic reduction, zitterbewegung,
@@ -1500,7 +1506,13 @@
 <!-- the field and its word, the equation in polar variables, the current and the spin, the norm proposition and the four brackets. -->
 
 <a href="articles_physics_simplified/the-spin-half-fluid-of-the-biquaternion-dirac-field_simplified.html">The Spin-Half Fluid of the Biquaternion Dirac Field (simplified)</a>
-<!-- the polar data, the flow that is not a gradient, vorticity, the frozen-frame sector and the three fluids; with the Takabayasi correspondence and the spin tensor as sections. -->
+<!-- the polar data, the flow that is not a gradient, vorticity, the frozen-frame sector and the three fluids. -->
+
+<a href="articles_physics_simplified/the-spin-half-fluid-and-the-takabayasi-correspondence_simplified.html">The Spin-Half Fluid and the Takabayasi Correspondence (simplified)</a>
+<!-- the graded comparison with the 1957 tensor formulation, its five rows and the two computed consequences: the density is the current's modulus, and the equation of state fixes the trace but not the shear. -->
+
+<a href="articles_physics_simplified/the-spin-half-energy-momentum-tensor_simplified.html">The Spin-Half Energy-Momentum Tensor (simplified)</a>
+<!-- the sixteen components in two parts, the trace as the mass term, the spin tensor as one element, and the Frenkel condition as the vanishing of the scalar part. -->
 
 #### The Skeleton: Five Steps from the Lagrangian to the Fluid Equations
 
@@ -2448,7 +2460,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The Diagram and the Cross Section
 
-<!-- **The section turns the functionals into rules and amplitudes.** Four articles: the Feynman rules of the fifteen and the eight, the fermion--connection vertex entry by entry, LSZ at the matrix rung, and the three diagrams that exercise the rules. The rules are the model's; the reduction is where amputation and
+<!-- **The section turns the functionals into rules and amplitudes.** Five articles: the Feynman rules of the fifteen and the eight, the fermion--connection vertex entry by entry, LSZ at the matrix rung, the three diagrams that exercise the rules, and the tree-level apparatus above $M_{\mathrm{VR}}$ with no loop to use its propagators in. The rules are the model's; the reduction is where amputation and
      the mass shell fail to commute. -->
 
 <a href="articles_physics_simplified/the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen_simplified.html">The Feynman Rules of the Primordial Model: The Vertices of the Fifteen and the Eight (simplified)</a>
@@ -2476,6 +2488,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      are instances of. The effective action of the same mode sits with the scalar field it belongs to, in
      *The Chiral Theory and the Lagrangian*; the theorem sits here because what it governs is the
      breaking. -->
+
+<a href="articles_physics_simplified/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in_simplified.html">The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$: Seven Vertices, Sixteen Scalar Propagators and No Loop to Use Them In (simplified)</a>
+<!-- the seven vertices and the sixteen propagators, the amplitude each tree diagram returns, and why there is no loop to put them in. -->
 
 <a href="articles_physics_simplified/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift_simplified.html">The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift (simplified)</a>
 <!-- the apparatus the corner adds: one semiclassical propagator with its Van Vleck determinant and one eikonal phase shift, and no new vertex, ghost or gauge parameter. **Above $M_{\mathrm{VR}}$ the potential is the scalar's own six-term potential**, so the phase shift is nonzero and vanishes where the amplitude does; below $M_{\mathrm{VR}}$ it would be the condensate's. The exact island is the Cartan's commuting wave. -->

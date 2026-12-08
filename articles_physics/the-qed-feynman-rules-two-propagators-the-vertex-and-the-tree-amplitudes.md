@@ -59,7 +59,7 @@ $$
 \mathcal L_{\mathrm{em}}=\mathcal L_{\mathrm{free}}+\mathcal L_{\mathrm{int}},
 \qquad
 \mathcal L_{\mathrm{free}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}
-+\bar\psi\bigl(i\gamma_\mu\partial_\mu-m\bigr)\psi ,
+-\sum_{\mu}\bar\psi\,\vec e_{\mu}\,(\partial_{\mu}\psi)\,\vec e_{\tau(\mu)} - m\bar\psi\psi ,
 \qquad
 \mathcal L_{\mathrm{int}}=-ϙ\,\bar\psi\gamma_\mu A_\mu Q\psi .
 $$

@@ -19,7 +19,7 @@ This article is also where the vorticity is treated, and no separate article car
 Three results are new here.
 
 - The scalar field's velocity is the gradient of its action, exactly, so its velocity one-form is closed. The Dirac field's velocity is a unit element squared, so its one-form is closed only in the rigid case. The difference is the whole content of the word "spin fluid".
-- Written on the component spelling of the element, the vorticity 2-form is the antisymmetrised gradient of the frame element, and it vanishes exactly where the frame is constant. A spatially varying rapidity is enough to make it non-zero, and the check below exhibits a shear flow with a circulation of $0.434\,556$ against a closed form that agrees to fifteen digits.
+- Written on the component spelling of the element, the vorticity 2-form is the antisymmetrised gradient of the frame element, and it vanishes exactly where the frame is constant. A spatially varying rapidity is enough to make it non-zero, and the check below exhibits a shear flow with a circulation of $0.217\,278$ against a closed form that agrees to fifteen digits.
 - The scalar field has no frame element to vary. Freezing the Dirac frame gives a rigid flow, and a rigid flow is locally a gradient flow. So the gradient sector is the frozen sector, and the Dirac field leaves it as soon as its rapidity or its direction varies.
 
 Two cautions are stated once and used throughout. The first is that *closure* and *rigidity* are different conditions: closure is the vanishing of the antisymmetric part of the velocity's gradient, rigidity the vanishing of the symmetric part. This article is about closure. [Covariant Local Equilibrium and Tolman Temperature](../../../articles_physics/covariant-local-equilibrium-and-tolman-temperature.html) is about rigidity, and a reader who conflates them will read the two articles as contradicting each other. The second is that *rotor* in this article's title names the frame element $\tilde U$ of the word, which the polar article splits into a boost and a spatial rotor. Where the split matters, the two factors are named separately and the frame element is not called a rotor.
@@ -43,18 +43,18 @@ with $\varrho$ the scale, $e^{i\theta_{\mathrm{pha}}}$ the central phase, $\tild
 The four-velocity is the inverse square of the frame element, and that is the fact the whole article turns on. The polar article proves
 
 $$
-\tilde V_{\Phi}=ic\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(ic\,e_t+\vec v\bigr),
+\tilde V_{\Phi}=i\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(i\,e_t+\vec v\bigr),
 \qquad
-\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
+\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
 \qquad
 \gamma=\cosh\theta_{\mathrm{rpd}},
 \qquad
-\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}.
+\langle\tilde V_{\Phi}\rangle_{\natural}=-1.
 $$
 
 The square is not decoration and it is not an error of the display. A velocity is bilinear in the spinor, so the frame enters it twice; the word deposits the boost once in the frame and twice in the four-vector. The conventions record the factor of two as the commonest error in the corpus, and the polar article's §*The boost is the four-velocity* is where the factors are counted. This article takes the display as given.
 
-The norm being $-c^{2}$ is stronger than the corresponding statement for the scalar field. There the four-velocity is a unit element only where the quantum potential vanishes, because the scalar velocity is a gradient and a gradient of a solution is not automatically on the mass shell; here the frame element is invertible by construction, so the velocity is invertible wherever the field is non-zero. The density is a separate factor and carries no part of the normalisation.
+The norm being $-1$ is stronger than the corresponding statement for the scalar field. There the four-velocity is a unit element only where the quantum potential vanishes, because the scalar velocity is a gradient and a gradient of a solution is not automatically on the mass shell; here the frame element is invertible by construction, so the velocity is invertible wherever the field is non-zero. The density is a separate factor and carries no part of the normalisation.
 
 ### The spin is the rotor's image of the axis
 
@@ -125,13 +125,13 @@ The scalar flow is therefore closed: it is the gradient of a single function, an
 
 **The Dirac velocity is a unit element squared, and the square of a unit element is not the derivative of anything.** The display quoted above says $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$. There is no scalar function whose gradient this is, for a reason of counting: a unit timelike element has three independent parameters, the rapidity and the two angles of its axis, and a gradient $\partial_{\imath} S$ has one function of the four coordinates. Four equations cannot be solved by one function unless the four are tied by three conditions, and the conditions are exactly the vanishing of the vorticity.
 
-The counting is worth writing out because it is the whole obstruction. A closed one-form on four coordinates has, at each event, four components subject to the six conditions $\partial_{\imath} v_{\jmath}=\partial_{\jmath} v_{\imath}$; the solution set is one function. The velocity of the word has four components subject to one condition, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$, so it has three functions of the four coordinates. The gap between three and one is two functions at each event, and those two functions are what the word "spin fluid" names. The scalar field has one function, its action, and no gap.
+The counting is worth writing out because it is the whole obstruction. A closed one-form on four coordinates has, at each event, four components subject to the six conditions $\partial_{\imath} v_{\jmath}=\partial_{\jmath} v_{\imath}$; the solution set is one function. The velocity of the word has four components subject to one condition, $\langle\tilde V_\Phi\rangle_{\natural}=-1$, so it has three functions of the four coordinates. The gap between three and one is two functions at each event, and those two functions are what the word "spin fluid" names. The scalar field has one function, its action, and no gap.
 
 The two functions have a classical name and the medium has a classical type. Two functions beyond a gradient is the count of a Clebsch pair: a velocity that is not a gradient reads $\vec\nabla_\Phi\xi_{\mathrm{pot},\mathrm{clb}}/m+\alpha_{\mathrm{clb}}\vec\nabla_\Phi\beta_{\mathrm{clb}}/m$, and its vorticity is the wedge of the pair — in the case where that wedge is the whole vorticity, which is the rank-two case and the only rotational case three dimensions allows. The rank question is settled two paragraphs below, in §*What the Clebsch reading tells*: the vorticity proper is rank two for every solution, and only the raw derivative reaches higher, through the acceleration. What no pair supplies is the orientation, which the Dirac field carries as the rotor and which a classical fluid does not have at all. A medium with a velocity and an independent orientation is a Cosserat medium, a micropolar fluid, and in its relativistic form the Weyssenhoff–Raabe spin fluid; the classical fluid is its constrained case, in which the orientation is locked to the velocity gradient and the stress is symmetric. The kinematics of the spin-half fluid are those of the general member, and [The Clebsch Potentials and the Rank of the Vorticity](../../../articles_physics/the-clebsch-potentials-and-the-rank-of-the-vorticity.html) carries the identification with the count.
 
 ### The closure test, written out
 
-The Dirac velocity is closed only in the rigid case. Take the component spelling of the element, $v_{\Phi,t}=ic\gamma$ and $v_{\Phi,k}=\gamma v_{\imath}$, with $\gamma=\cosh\theta_{\mathrm{rpd}}$ and $\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$. Closure requires $\partial_{\imath} v_{\Phi,t}=\partial_t v_{\Phi,k}$, that is,
+The Dirac velocity is closed only in the rigid case. Take the component spelling of the element, $v_{\Phi,t}=ic\gamma$ and $v_{\Phi,k}=\gamma v_{\imath}$, with $\gamma=\cosh\theta_{\mathrm{rpd}}$ and $\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$. Closure requires $\partial_{\imath} v_{\Phi,t}=\partial_t v_{\Phi,k}$, that is,
 
 $$
 ic\,\frac{\partial\gamma}{\partial r_{\imath}}
@@ -182,16 +182,16 @@ $$
 \qquad
 \vec u_{\mathrm b}=\vec e_y,
 \qquad
-v_{\Phi,y}(r_x)=c\sinh\theta_{\mathrm{rpd}}(r_x),
+v_{\Phi,y}(r_x)=\sinh\theta_{\mathrm{rpd}}(r_x),
 $$
 
-the last equality being $\gamma v_y=c\cosh\theta_{\mathrm{rpd}}\tanh\theta_{\mathrm{rpd}}=c\sinh\theta_{\mathrm{rpd}}$. Then
+the last equality being $\gamma v_y=\cosh\theta_{\mathrm{rpd}}\tanh\theta_{\mathrm{rpd}}=\sinh\theta_{\mathrm{rpd}}$. Then
 
 $$
-\omega_{xy}=\frac{\partial v_{\Phi,y}}{\partial r_x}=c\cosh\theta_{\mathrm{rpd}}\,\frac{\partial\theta_{\mathrm{rpd}}}{\partial r_x}\ne0,
+\omega_{xy}=\frac{\partial v_{\Phi,y}}{\partial r_x}=\cosh\theta_{\mathrm{rpd}}\,\frac{\partial\theta_{\mathrm{rpd}}}{\partial r_x}\ne0,
 $$
 
-and the flow has a circulation around any loop in the $xy$ plane that spans a difference of rapidity. The check was run with $c=2$ and the rapidity profile above. At $r_x=0.2$, $0.7$ and $1.1$ the difference quotient of $v_{\Phi,y}$ and the closed form $c\cosh\theta\,\partial\theta/\partial r_x$ agreed to $1.1\times10^{-10}$ or better, with two of the three agreeing to the last bit. The circulation of the flow, $\oint v_{\Phi,y}\,dr_x$ around the unit square $0\le r_x\le1$, $0\le r_y\le1$ and equal by Stokes to $\int\!\int\omega_{xy}\,dr_xdr_y$ over it, was $0.434\,555\,977\,568\,337$ against the closed form $c[\sinh\theta(1)-\sinh\theta(0)]=0.434\,555\,977\,568\,337$, agreeing to all fifteen digits printed. The same loop on the scalar flow of a quadratic action gave a curl of exactly zero.
+and the flow has a circulation around any loop in the $xy$ plane that spans a difference of rapidity. The check was run with unit speed and the rapidity profile above. At $r_x=0.2$, $0.7$ and $1.1$ the difference quotient of $v_{\Phi,y}$ and the closed form $\cosh\theta\,\partial\theta/\partial r_x$ agreed to $1.1\times10^{-10}$ or better, with two of the three agreeing to the last bit. The circulation of the flow, $\oint v_{\Phi,y}\,dr_x$ around the unit square $0\le r_x\le1$, $0\le r_y\le1$ and equal by Stokes to $\int\!\int\omega_{xy}\,dr_xdr_y$ over it, was $0.217\,277\,988\,784\,168\,5$ against the closed form $[\sinh\theta(1)-\sinh\theta(0)]=0.217\,277\,988\,784\,168\,5$, agreeing to all fifteen digits printed. The same loop on the scalar flow of a quadratic action gave a curl of exactly zero.
 
 So the vorticity is real, it is produced by the frame's gradient alone, and the scalar sector cannot produce it. That is the difference the title of this article names.
 
@@ -218,7 +218,7 @@ What can reach rank four is the raw derivative, and it reaches it through the ac
 
 The reading's real yield is not a rank but two structural statements, and both are about what the spin-half fluid does not carry. The first is that its vorticity has no independent dynamics. The object it is built from is the frame's logarithmic derivative, which is the Maurer–Cartan form of the Lorentz group and is flat by construction, $\mathrm{d}(\tilde U^{-1}\mathrm{d}\tilde U)+(\tilde U^{-1}\mathrm{d}\tilde U)\wedge(\tilde U^{-1}\mathrm{d}\tilde U)=0$. So the vorticity is a function of the frame and of nothing else, and it obeys no transport law of its own: there is no field whose evolution is a vorticity equation, and the Helmholtz and Kelvin statements of a classical fluid have no counterpart here. A classical rotational flow has a vorticity that is derived and then transported; the spin-half fluid has a vorticity that is read off the frame and never transported.
 
-The second is that the invariant of a loop is a Lorentz transformation and not a number. For the scalar flow the circulation around a loop is the period of the potential and, where the potential is an angle, an integer multiple of $c/\nu_m$. For the Dirac flow the same loop integral is the holonomy of the frame's connection, an element of the Lorentz group, and the closed scalar's quantum sits inside it as the central factor rather than as the whole element. So the quantised circulation of [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) is the abelian shadow of a non-abelian holonomy, and the Clebsch pair is not two extra fluid fields: it is a way of writing three functions the frame already had, so the count of eight is untouched by it.
+The second is that the invariant of a loop is a Lorentz transformation and not a number. For the scalar flow the circulation around a loop is the period of the potential and, where the potential is an angle, an integer multiple of $1/\nu_m$. For the Dirac flow the same loop integral is the holonomy of the frame's connection, an element of the Lorentz group, and the closed scalar's quantum sits inside it as the central factor rather than as the whole element. So the quantised circulation of [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) is the abelian shadow of a non-abelian holonomy, and the Clebsch pair is not two extra fluid fields: it is a way of writing three functions the frame already had, so the count of eight is untouched by it.
 
 ## The Frozen-Frame Sector
 
@@ -240,7 +240,7 @@ The identification is worth stating as an inclusion rather than as an analogy. E
 
 Four things are lost when the frame is frozen, and each is individually checkable.
 
-- **The vorticity.** A closed one-form has zero curl, so the circulation around every loop vanishes. The shear flow of the check above has a circulation of $0.434\,556$; the scalar flow on the same loop has exactly zero.
+- **The vorticity.** A closed one-form has zero curl, so the circulation around every loop vanishes. The shear flow of the check above has a circulation of $0.217\,278$; the scalar flow on the same loop has exactly zero.
 - **The spin part of the current.** The Gordon spin term is the divergence of an antisymmetric bilinear. With a constant frame and a constant spin direction the bilinear is constant, so its divergence vanishes and the whole current is the convection part.
 - **The magnetic moment.** The spin density is still non-zero, but its divergence contributes nothing to the current, so a static spin density produces no magnetisation current. That is the right statement for a uniformly magnetised medium and the wrong one for a bounded sample, which is why the frozen sector is the sector of bulk statements.
 - **The antisymmetric stress.** The stress element of the scalar field is symmetric in its two slots, because it is built from a single gradient. The Dirac field's stress has an antisymmetric part whenever the spin direction varies, and that part is the torque density. [The Quantum Stress Tensor of the Biquaternion Scalar Field](../../../articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) has no place for it.
@@ -259,7 +259,7 @@ $$
 \vec s(x)=\tilde u_{\mathrm r}(x)\,\vec e_z\,\tilde u_{\mathrm r}^{\natural}(x),
 $$
 
-with $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ and $\vec s^{2}=-e_t$. The frame element is an element of $\mathbb{B}_\Phi$ and is written with its indices low, as the frame conventions require; the spin direction is a real unit vector and the spin element is $\rho_{\mathrm{num}}^{1/2}(\frac{1}{2\pi 2})i\vec s$ in $\mathbb{B}_\Psi$.
+with $\langle\tilde V_\Phi\rangle_{\natural}=-1$ and $\vec s^{2}=-e_t$. The frame element is an element of $\mathbb{B}_\Phi$ and is written with its indices low, as the frame conventions require; the spin direction is a real unit vector and the spin element is $\rho_{\mathrm{num}}^{1/2}(\frac{1}{2\pi 2})i\vec s$ in $\mathbb{B}_\Psi$.
 
 The triple is not a set of independent fields. The Dirac equation ties the three, and the tie is what the polar article leaves open in its §*What the general field leaves open*: the equation relates the two parts' words, and the algebra supplies no canonical rule fixing one from the other. A fluid reading of the Dirac field has therefore to impose the tie as a closure, exactly as the non-relativistic spin-fluid literature does, and the articles on spin fluid physics do that.
 
@@ -287,7 +287,7 @@ Twelve statements, each one line, and each with its reason. This is what the spi
 8. The vorticity is the antisymmetrised gradient of the frame, sourced by the frame's logarithmic derivative and by nothing else — not by the density, which cancels out of the velocity, and not by the central angle, which no bilinear reads.
 9. The vorticity proper is rank two for every solution. The projected part annihilates the velocity and is a two-form on three dimensions; only the raw derivative reaches higher, through the acceleration.
 10. The vorticity has no dynamics of its own. The frame's logarithmic derivative is flat by construction, so there is no vorticity equation, no Helmholtz transport and no conserved helicity: the vorticity is read off the frame and never transported.
-11. A loop integral of the flow is a Lorentz holonomy and not a number. The quantised circulation $c/\nu_m$ sits inside it as the central factor, so the scalar's circulation is the abelian shadow of a non-abelian holonomy.
+11. A loop integral of the flow is a Lorentz holonomy and not a number. The quantised circulation $1/\nu_m$ sits inside it as the central factor, so the scalar's circulation is the abelian shadow of a non-abelian holonomy.
 12. The degenerate set is the nodal set, $\varrho=0$, of codimension two, and the frozen-frame sector is the dust the whole structure collapses to when the frame stops varying.
 
 ## The Three Fluids
@@ -356,11 +356,11 @@ Not claimed. It is not claimed that the vorticity and the spin direction are tie
 
 Compared with the block's other two fluids, this one is the only one whose word carries the spin, and the only one whose fluid data leave the stress undetermined. The scalar fluid is a gradient flow with a Korteweg stress and no orientation; the spin-one fluid is a charged flow with a London response and no orientation; this one carries an orientation, and the orientation is exactly the extra structure that a Cosserat medium has and a dust does not. The counts run two, four and eight for parameters and equations alike, and no case is a truncation of another.
 
-The Dirac field's fluid is a triple at each event: the proper density $\rho_{\mathrm{num}}$, the frame element $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(ic e_t+\vec v)$ with $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$, and the spin direction $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$. The current is the density times the frame element, the spin is the density's square root times $(\frac{1}{2\pi 2})i\vec s$, and the central angle is read by neither. The Gordon decomposition splits the current into a convection part and a bound spin part, which is a magnetisation current and contributes nothing to the total charge.
+The Dirac field's fluid is a triple at each event: the proper density $\rho_{\mathrm{num}}$, the frame element $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(ic e_t+\vec v)$ with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, and the spin direction $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$. The current is the density times the frame element, the spin is the density's square root times $(\frac{1}{2\pi 2})i\vec s$, and the central angle is read by neither. The Gordon decomposition splits the current into a convection part and a bound spin part, which is a magnetisation current and contributes nothing to the total charge.
 
-The flow is not a gradient. The scalar field's velocity is $\tilde\nabla_\Phi S_{\tilde\Xi}/m$, so its one-form is closed identically; the Dirac field's velocity is a unit element squared, so its one-form is closed only when the frame is constant. The counting makes the obstruction visible: a unit timelike element carries three functions of the coordinates and a gradient carries one, so two functions at each event are unaccounted for, and those two are the frame's variation. The vorticity $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ is the antisymmetrised gradient of the frame element, read through the velocity; it vanishes for the scalar flow, it is non-zero for a shear flow with a varying rapidity, and the check gave a circulation of $0.434\,555\,977\,568\,337$ against the same closed form to fifteen digits.
+The flow is not a gradient. The scalar field's velocity is $\tilde\nabla_\Phi S_{\tilde\Xi}/m$, so its one-form is closed identically; the Dirac field's velocity is a unit element squared, so its one-form is closed only when the frame is constant. The counting makes the obstruction visible: a unit timelike element carries three functions of the coordinates and a gradient carries one, so two functions at each event are unaccounted for, and those two are the frame's variation. The vorticity $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ is the antisymmetrised gradient of the frame element, read through the velocity; it vanishes for the scalar flow, it is non-zero for a shear flow with a varying rapidity, and the check gave a circulation of $0.217\,277\,988\,784\,168\,5$ against the same closed form to fifteen digits.
 
-The Clebsch reading adds little to the rank and something to the structure. The vorticity proper is rank two for every solution, because a projected vorticity is a two-form on three dimensions and every such two-form is simple; the rank-four row belongs to the raw derivative and to the acceleration, and it is reached only when the flow accelerates about an axis it also rotates about. What the reading adds is that the vorticity is a function of the boost's gradient and obeys no transport law, so the classical invariants of a rotational flow have no counterpart, and that the invariant of a loop is the frame's holonomy, an element of the Lorentz group, of which the scalar's $c/\nu_m$ is the central factor.
+The Clebsch reading adds little to the rank and something to the structure. The vorticity proper is rank two for every solution, because a projected vorticity is a two-form on three dimensions and every such two-form is simple; the rank-four row belongs to the raw derivative and to the acceleration, and it is reached only when the flow accelerates about an axis it also rotates about. What the reading adds is that the vorticity is a function of the boost's gradient and obeys no transport law, so the classical invariants of a rotational flow have no counterpart, and that the invariant of a loop is the frame's holonomy, an element of the Lorentz group, of which the scalar's $1/\nu_m$ is the central factor.
 
 The scalar case is the frozen-frame sector: with no frame element there is nothing whose gradient could open the one-form, and with a constant frame the flow is rigid and a rigid one-form is exact. Freezing the frame loses the vorticity, the spin part of the current, the magnetisation current and the antisymmetric stress. What remains is a dust with a constant spin direction, which is the scalar fluid of the polar-form article up to the phase.
 
@@ -380,7 +380,7 @@ The scalar case is the frozen-frame sector: with no frame element there is nothi
 | $\theta_{\mathrm{rpd}}$ | Rapidity of the boost |
 | $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor |
 | $\vec u_{\mathrm b}$ | Unit vector of the boost axis |
-| $\vec v=c\tanh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ | Three-velocity |
+| $\vec v=\tanh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ | Three-velocity |
 | $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-velocity of the fluid |
 | $\tilde U_{\Psi,\mathrm b}$ | The boost factor of the frame |
 | $\tilde u_{\mathrm r}$ | The spatial rotor |

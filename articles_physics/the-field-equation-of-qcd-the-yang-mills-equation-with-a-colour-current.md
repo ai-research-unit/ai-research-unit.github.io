@@ -26,7 +26,7 @@ current is covariantly conserved rather than conserved.
 $$
 \sum_{\jmath}D_{\jmath}G_{a,\imath\jmath}=g_s\,j_{a,\imath},
 \qquad
-j_{a,\imath}=\sum_f\bar q_f\,\varepsilon_{\imath}\gamma_{\imath}T_a\,q_f,
+j_{a,\imath}=\sum_f\left(\varepsilon_{\imath}i\bar q_f\,\vec e_{\imath}\,T_a\,q_f\,\vec e_{\tau(\imath)}\right),
 $$
 
 with $D$ acting on the octet through $-if_{abc}$. The left side carries the gluon's own current through the
@@ -145,12 +145,12 @@ representation theory, which the derivation never touches.
 
 ## The Colour Current, Component by Component
 
-The current $j_{a,\imath}=\sum_f\bar q_f\varepsilon_{\imath}\gamma_{\imath} T_aq_f$ is an octet of four-vectors, and a
+The current $j_{a,\imath}=\sum_f\left(\varepsilon_{\imath}i\bar q_f\,\vec e_{\imath}\,T_a\,q_f\,\vec e_{\tau(\imath)}\right)$ is an octet of four-vectors, and a
 reader who wants to see the colour at work should write one component.
 
 **The singlet piece, and why it is not the source.** Contract the current with $T_a$ and trace:
-$\sum_aT_{a,ij}j_{a,\imath}\propto(\bar q_i\gamma_{\imath} q_j-\tfrac1{N_c}\delta_{ij}\bar q_k\gamma_{\imath} q_k)$, which
-is the colour-octet part of the quark bilinear. The singlet part $\bar q_k\gamma_{\imath} q_k$ does not couple to the
+$\sum_aT_{a,ij}j_{a,\imath}\propto(i\bar q_i\,\vec e_{\imath}\,q_j\,\vec e_{\tau(\imath)}-\tfrac1{N_c}\delta_{ij}\left(i\bar q_k\,\vec e_{\imath}\,q_k\,\vec e_{\tau(\imath)}\right))$, which
+is the colour-octet part of the quark bilinear. The singlet part $i\bar q_k\,\vec e_{\imath}\,q_k\,\vec e_{\tau(\imath)}$ does not couple to the
 gluon, which is the statement that the gluon couples to colour and not to quark number. This is the exact counterpart
 of the photon coupling to charge: the gluon couples to the octet part of the bilinear and is blind to the singlet.
 

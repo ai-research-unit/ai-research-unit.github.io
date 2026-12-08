@@ -164,12 +164,12 @@ $s[(\xi'-\xi)\bar cB/2]$, and an $s$-exact insertion has no physical matrix elem
 
 ## The Axial Anomaly
 
-The axial current is $j^{5}_\mu=\bar\psi\gamma_\mu\gamma_5\psi$. Classically it is conserved when $m=0$; quantum
+The axial current is $j^{5}_\mu=\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_z\vec e_{\tau(\mu)}$. Classically it is conserved when $m=0$; quantum
 mechanically it is not:
 
 $$
 \partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}
-+2m\bar\psi i\gamma_5\psi .
++2m\left(\bar\psi\,\psi\,\vec e_z\right) .
 $$
 
 **The triangle.** The divergence is the triangle diagram's, and the diagram is the only one that contributes. The

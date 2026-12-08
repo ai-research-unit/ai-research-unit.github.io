@@ -29,7 +29,7 @@ $$
 
 with $\varrho>0$, $\varepsilon=\pm1$, and $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rpd}}$ about the unit axis $\vec u_{\mathrm b}$. The branch followed here is the timelike one; the spacelike branch is named where it matters.
 
-The letters. The measure is $\mathrm{d}^{4}r$, $\partial/\partial R_t=-i\,\partial/\partial r'_t$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$, and $\nu_m=mc$. The fluid's velocity is the unit four-vector $u_{\imath}$, the field is $A_{\imath}=\varrho u_{\imath}$, and the derivative of the direction is $\Omega_{\imath\jmath}=D_{\imath}u_{\jmath}-D_{\jmath}u_{\imath}$ with $D$ the projected gradient. The field strength splits algebraically,
+The letters. The measure is $\mathrm{d}^{4}r$, $\partial/\partial R_t=-i\,\partial/\partial r'_t$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$, and $\nu_m=m$. The fluid's velocity is the unit four-vector $u_{\imath}$, the field is $A_{\imath}=\varrho u_{\imath}$, and the derivative of the direction is $\Omega_{\imath\jmath}=D_{\imath}u_{\jmath}-D_{\jmath}u_{\imath}$ with $D$ the projected gradient. The field strength splits algebraically,
 
 $$
 F_{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u
@@ -144,7 +144,7 @@ The transverse projection's explicit form. The Euler equation is stated by struc
 
 ## Summary
 
-The Proca polar action varies into four equations, and the fluid's two are the divergence across them and the transverse part of the frame's transport. The divergence is the Lorenz condition, which is continuity because the field is the current. The part orthogonal to the flow is the Euler equation, with a density-gradient force and no other. The scale's equation is the fourth and is not a fluid equation. The mass term is algebraic and quadratic, so the pressure is a function of the density alone, the equation of state is stiff with sound speed $c$, and the vorticity has no baroclinic source. One divergence, one projection, and an equation of state read off the only non-derivative term of the action.
+The Proca polar action varies into four equations, and the fluid's two are the divergence across them and the transverse part of the frame's transport. The divergence is the Lorenz condition, which is continuity because the field is the current. The part orthogonal to the flow is the Euler equation, with a density-gradient force and no other. The scale's equation is the fourth and is not a fluid equation. The mass term is algebraic and quadratic, so the pressure is a function of the density alone, the equation of state is stiff with sound speed $1$, and the vorticity has no baroclinic source. One divergence, one projection, and an equation of state read off the only non-derivative term of the action.
 
 ## Summary of Notation
 
@@ -158,7 +158,7 @@ The Proca polar action varies into four equations, and the fluid's two are the d
 | $F_{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u$ | the algebraic split of the field strength |
 | $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ | the Lorenz scalar |
 | $\epsilon=p=\tfrac12m^{2}\varrho^{2}$ | stiff equation of state, from the mass term |
-| $\nu_m$ | $mc$ |
+| $\nu_m$ | $m$ |
 
 ## Further Reading
 
