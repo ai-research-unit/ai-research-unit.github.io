@@ -253,8 +253,8 @@ Every number below was recomputed from the measured masses before it was written
 | the step ratio as a phase | $\frac{\sqrt3}{2}\cot\delta-\frac12$ at the fitted $\delta$ | $3.332\,62$; $10/3$ needs $\delta=12.7305^{\circ}$ |
 | equal steps, if the ladder were an equal-spacing tower | $2\sqrt{\rho_2}-\sqrt{\rho_1}$ against $\sqrt{\rho_3}$ | $27.76$ against $58.97$ |
 | the logarithmic steps | $\ln 206.77$, $\ln 16.82$ | $5.332$, $2.823$ |
-| the thermal ratio at $4.956\times10^{-21}$ | $e^{-(m_\mu-m_e)/k_BT}$ | $0.501$ |
-| the thermal ratio at $8.363\times10^{-20}$ | $e^{-(m_\tau-m_e)/k_BT}$ | $0.500$ |
+| the thermal ratio at $4.956\times10^{-21}$ | $e^{-(m_\mu-m_e)/T}$ | $0.501$ |
+| the thermal ratio at $8.363\times10^{-20}$ | $e^{-(m_\tau-m_e)/T}$ | $0.500$ |
 | the width ratio against the fifth power | $1.3486\times10^{6}$ against $1.3451\times10^{6}$ | agrees to 0.26 per cent |
 | Koide's ratio | $(1+206.768\,28+3477.228\,28)/(1+14.379\,44+58.968\,03)^{2}$ | $0.666\,660\,51$ against $2/3$ |
 | Koide's spread | $\sigma/\mu$ from $\sqrt{\rho_i}$ | $0.999\,990\,8$ |

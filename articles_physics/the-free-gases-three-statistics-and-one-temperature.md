@@ -13,7 +13,7 @@ are its statistics, and why is there one temperature?
 $$
 \boxed{\;
 \ln Z=\mp\sum_k\ln\left(1\mp e^{-\beta\omega_k}\right),\qquad
-\beta=\frac{1}{k_BT},\qquad
+\beta=\frac{1}{T},\qquad
 \text{three statistics, one temperature}.\;}
 $$
 

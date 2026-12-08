@@ -14,7 +14,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 From the local-thermal-structure article, quoted and not re-derived,
 
 $$
-\beta=\frac{m}{2\pi\nu_mk_BT},
+\beta=\frac{m}{2\pi\nu_mT},
 $$
 
 with $\beta$ the imaginary-time circumference, a length in these letters, $m$ the mass, $\nu_m$ the mass frequency, $k_B$ Boltzmann's constant, $T$ the temperature. The only use made of it here is that $\beta$ is a *period* and not a number: a length measured along a direction, and the direction is what the boost acts on. In the rest frame the thermal displacement is
@@ -93,7 +93,7 @@ the pressure a scalar under a boost along the flow — a boost along the flow le
 
 Entropy density carries one factor of $\gamma$, the total entropy being a scalar: $s_{\mathrm{ent}}=\gamma s_{\mathrm{ent,rest}}$, $S=\int d^{3}r\,s_{\mathrm{ent}}$ — the density grows by $\gamma$ and the volume contracts by $1/\gamma$, and the two cancel, which is why the second law can be stated in any frame.
 
-Free energy is a scalar because $Z$ and $\beta$ are: with $F=-k_BT\log Z=-(\frac{1}{2\pi\beta})\log Z$,
+Free energy is a scalar because $Z$ and $\beta$ are: with $F=-T\log Z=-(\frac{1}{2\pi\beta})\log Z$,
 
 $$
 F_{\mathrm{obs}}=F_{\mathrm{rest}}=-p_{\mathrm{th}}V_0,

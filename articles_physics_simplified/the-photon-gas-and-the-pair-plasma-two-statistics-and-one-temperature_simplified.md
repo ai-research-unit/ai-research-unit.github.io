@@ -5,18 +5,18 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The photon gas contributes two polarisations and $aT^4$; the pair plasma contributes two species with opposite chemical potentials, and neutrality gives $\mu=0$: $\varepsilon_\gamma=aT^{4}$, $n_\gamma=16\pi\zeta(3)(k_BT)^{3}$, $\varepsilon_{e^{+}e^{-}}=\frac78\varepsilon_\gamma$ and $n_{e^{-}}=\frac34 n_\gamma$ per species, so the mixture has $g_{*}=2+\frac78\times4=5.5$. The pair's total energy is $\frac74\varepsilon_\gamma$ and the mixture's is $(1+\frac74)aT^4=\frac{11}{4}aT^4=g_*\,aT^4/2$.
+**Claim.** The photon gas contributes two polarisations and $aT^4$; the pair plasma contributes two species with opposite chemical potentials, and neutrality gives $\mu=0$: $\varepsilon_\gamma=aT^{4}$, $n_\gamma=16\pi\zeta(3)(T)^{3}$, $\varepsilon_{e^{+}e^{-}}=\frac78\varepsilon_\gamma$ and $n_{e^{-}}=\frac34 n_\gamma$ per species, so the mixture has $g_{*}=2+\frac78\times4=5.5$. The pair's total energy is $\frac74\varepsilon_\gamma$ and the mixture's is $(1+\frac74)aT^4=\frac{11}{4}aT^4=g_*\,aT^4/2$.
 
 ## The Load-Bearing Ideas
 
 ### 1. The photon integral evaluated
 
-The energy density is twice the one-polarisation integral, because the photon has two transverse states. With $\mathrm d^3p=4\pi p^2\mathrm dp$ and $x=cp/k_BT$, so $p=(k_BT)x$ and $\mathrm dp=(k_BT)\mathrm dx$,
+The energy density is twice the one-polarisation integral, because the photon has two transverse states. With $\mathrm d^3p=4\pi p^2\mathrm dp$ and $x=cp/T$, so $p=(T)x$ and $\mathrm dp=(T)\mathrm dx$,
 
 $$
-\varepsilon_\gamma=2\int\mathrm d^{3}p\frac{cp}{e^{cp/k_BT}-1}
-=8\pi(k_BT)^{4}\int_0^\infty\frac{x^{3}\mathrm dx}{e^{x}-1}
-=\frac{8\pi^{5}}{15}(k_BT)^{4},
+\varepsilon_\gamma=2\int\mathrm d^{3}p\frac{cp}{e^{cp/T}-1}
+=8\pi(T)^{4}\int_0^\infty\frac{x^{3}\mathrm dx}{e^{x}-1}
+=\frac{8\pi^{5}}{15}(T)^{4},
 $$
 
 using $\int x^3\mathrm dx/(e^x-1)=\Gamma(4)\zeta(4)=6\cdot\pi^4/90=\pi^4/15$. The coefficient is $8\pi^5/15$ and not $\pi^2/15$: the difference is $(2\pi)^3$, the conversion from angular measure to cycles, the same conversion that turns $h$ into the angular action. Writing $\varepsilon_\gamma=aT^4$,
@@ -29,10 +29,10 @@ The constant is fixed by the Planck cell of phase space, which is why a room-tem
 
 ### 2. The number, the pressure and the entropy
 
-One fewer power of $x$ gives $n_\gamma=8\pi(k_BT)^3\int_0^\infty x^2\mathrm dx/(e^x-1)$ with $\int x^2\mathrm dx/(e^x-1)=2\zeta(3)$, so
+One fewer power of $x$ gives $n_\gamma=8\pi(T)^3\int_0^\infty x^2\mathrm dx/(e^x-1)$ with $\int x^2\mathrm dx/(e^x-1)=2\zeta(3)$, so
 
 $$
-n_\gamma=16\pi\zeta(3)(k_BT)^{3}=60.42\,T^{3},
+n_\gamma=16\pi\zeta(3)(T)^{3}=60.42\,T^{3},
 $$
 
 since $16\pi\zeta(3)=60.42$. The pressure is $p_\gamma=\varepsilon_\gamma/3$, because a massless mode's energy scales as $V^{-1/3}$; the entropy is $s_\gamma=(\varepsilon_\gamma+p_\gamma)/T=\frac43aT^3$, so $\varepsilon_\gamma/s_\gamma=3T/4$, which at $7.673\times10^{-33}$ is $5.755\times10^{-33}$ or the same number of energy units per unit entropy. The chemical potential is zero because the photon number is not conserved: the only conserved number in the electromagnetic sector is the charge, which the photon does not carry. That value is the statement that a photon gas is the archetype of a $p=\varepsilon/3$ fluid, and the entropy is the quantity that survives a change of volume without a temperature being assigned to it.
@@ -46,13 +46,13 @@ since $16\pi\zeta(3)=60.42$. The pressure is $p_\gamma=\varepsilon_\gamma/3$, be
 
 ### 3. The pair plasma: neutrality and the two integrals
 
-Each species has two spin states, and the electron's number is $n_{e^-}=2\int\mathrm d^3p\,(e^{(E_p-\mu)/k_BT}+1)^{-1}$ with $E_p=\sqrt{p^2+m^2}$; the positron's is the same with $\mu\to-\mu$. Neutrality reads $n(\mu)=n(-\mu)$, and $n(\mu)$ is strictly increasing because differentiating the integrand in $\mu$ multiplies it by $e^{(E-\mu)/k_BT}/(e^{(E-\mu)/k_BT}+1)^2>0$, so $\mu=0$. In the massless limit at $\mu=0$, $E_p=cp$ and
+Each species has two spin states, and the electron's number is $n_{e^-}=2\int\mathrm d^3p\,(e^{(E_p-\mu)/T}+1)^{-1}$ with $E_p=\sqrt{p^2+m^2}$; the positron's is the same with $\mu\to-\mu$. Neutrality reads $n(\mu)=n(-\mu)$, and $n(\mu)$ is strictly increasing because differentiating the integrand in $\mu$ multiplies it by $e^{(E-\mu)/T}/(e^{(E-\mu)/T}+1)^2>0$, so $\mu=0$. In the massless limit at $\mu=0$, $E_p=cp$ and
 
 $$
-n=8\pi(k_BT)^{3}\int_0^\infty\frac{x^{2}\mathrm dx}{e^{x}+1}
-=12\pi\zeta(3)(k_BT)^{3}=\frac34 n_\gamma,
+n=8\pi(T)^{3}\int_0^\infty\frac{x^{2}\mathrm dx}{e^{x}+1}
+=12\pi\zeta(3)(T)^{3}=\frac34 n_\gamma,
 \qquad
-\varepsilon=\frac78\cdot\frac{8\pi^{5}}{15}(k_BT)^{4}=\frac78\varepsilon_\gamma,
+\varepsilon=\frac78\cdot\frac{8\pi^{5}}{15}(T)^{4}=\frac78\varepsilon_\gamma,
 $$
 
 because the Fermi integrals are $(1-2^{-2})\Gamma(3)\zeta(3)=\frac34\cdot2\zeta(3)$ and $(1-2^{-3})\Gamma(4)\zeta(4)=\frac78\cdot\pi^4/15$. The $\frac34$ is the exclusion principle removing one quarter of the bosonic count; the energy weights the high-$x$ tail more heavily, so exclusion costs $\frac18$ there against $\frac14$ in the number. The two fractions are therefore not independent: they are the two moments of the same Fermi integral, and the difference between them is what makes a massive pair plasma's pressure fall below $\varepsilon/3$. Two species double the values: $\varepsilon_{e^+e^-}=\frac74\varepsilon_\gamma=1.75\,aT^4$ and $n_{e^-}+n_{e^+}=\frac32n_\gamma$.
@@ -64,7 +64,7 @@ because the Fermi integrals are $(1-2^{-2})\Gamma(3)\zeta(3)=\frac34\cdot2\zeta(
 
 ### 4. The threshold, the mass correction and freeze-out
 
-The mass correction, expanding in $m^2/E^2$, is $n=n_0[1-(\ln2/(3\zeta(3)))(m_e/k_BT)^2]$ with $\ln2/(3\zeta(3))=0.192$, so at $k_BT=2m_e$ the density is low by $0.192/4=4.8$ per cent; the energy's correction has a different coefficient, which is why a massive pair plasma has $p<\varepsilon/3$. The pair threshold is $2m_e=3.340\times10^{-23}$, or $3.351\times10^{-23}$ if all the energy is thermal, but suppression begins at $k_BT=m_e=1.670\times10^{-23}$, that is $T=1.670\times10^{-23}$, because the tail supplies the second half. At $k_BT\ll m_e$ the density is the Boltzmann form $n_{e^-}\approx2(2\pi m_ek_BT)^{3/2}e^{-(m_e-\mu)/k_BT}$, and freeze-out occurs at $k_BT\sim m_e$ divided by a factor of twenty, about $8.17\times10^{-25}$, where $e^{-20}=2.06\times10^{-9}$ leaves about one pair per $10^9$ photons. The observed electron excess is the same order — the baryon-to-photon ratio is $6\times10^{-10}$ — but it is a baryon asymmetry, not a thermal relic; the article states an order, not an identity. The Boltzmann form is the low-temperature tail of the same integral, and the freeze-out temperature is where the tail's exponential begins to cost more than the expansion can supply.
+The mass correction, expanding in $m^2/E^2$, is $n=n_0[1-(\ln2/(3\zeta(3)))(m_e/T)^2]$ with $\ln2/(3\zeta(3))=0.192$, so at $T=2m_e$ the density is low by $0.192/4=4.8$ per cent; the energy's correction has a different coefficient, which is why a massive pair plasma has $p<\varepsilon/3$. The pair threshold is $2m_e=3.340\times10^{-23}$, or $3.351\times10^{-23}$ if all the energy is thermal, but suppression begins at $T=m_e=1.670\times10^{-23}$, that is $T=1.670\times10^{-23}$, because the tail supplies the second half. At $T\ll m_e$ the density is the Boltzmann form $n_{e^-}\approx2(2\pi m_eT)^{3/2}e^{-(m_e-\mu)/T}$, and freeze-out occurs at $T\sim m_e$ divided by a factor of twenty, about $8.17\times10^{-25}$, where $e^{-20}=2.06\times10^{-9}$ leaves about one pair per $10^9$ photons. The observed electron excess is the same order — the baryon-to-photon ratio is $6\times10^{-10}$ — but it is a baryon asymmetry, not a thermal relic; the article states an order, not an identity. The Boltzmann form is the low-temperature tail of the same integral, and the freeze-out temperature is where the tail's exponential begins to cost more than the expansion can supply.
 
 ### 5. The mixture
 
@@ -85,11 +85,11 @@ with the relation $\varepsilon=g_*\,aT^4/2$, the $\frac12$ being the photon's tw
 | $e^{+}$ | $2$ | $\frac78$ | $1.75$ |
 | total | $6$ | — | $5.5$ |
 
-The one temperature is the equilibrium's, maintained by pair annihilation and Compton scattering, and it fails only when the reactions fall out of equilibrium. For $k_BT\gg m_e$, $g_*=5.5$; for $k_BT\ll m_e$ the pairs are suppressed and $g_*\to2$ — at $k_BT=3.268\times10^{-24}$ the factor $e^{-5.11}=6.0\times10^{-3}$ makes the pair contribution about $0.02$, so $g_*=2.02$. The crossover is not a step but the exponential, its width the factor twenty between $8.17\times10^{-25}$ and $1.670\times10^{-23}$.
+The one temperature is the equilibrium's, maintained by pair annihilation and Compton scattering, and it fails only when the reactions fall out of equilibrium. For $T\gg m_e$, $g_*=5.5$; for $T\ll m_e$ the pairs are suppressed and $g_*\to2$ — at $T=3.268\times10^{-24}$ the factor $e^{-5.11}=6.0\times10^{-3}$ makes the pair contribution about $0.02$, so $g_*=2.02$. The crossover is not a step but the exponential, its width the factor twenty between $8.17\times10^{-25}$ and $1.670\times10^{-23}$.
 
 ### 6. Entropy, the temperature's history, and the anomaly's residue
 
-The entropy density is $s=\frac43g_{*s}aT^3$ with $g_{*s}=g_*$ when every species is massless, and entropy conservation in a comoving volume, $sa^3=\text{const}$, gives $T\propto1/(a\,g_{*s}^{1/3})$. When the pairs annihilate and $g_{*s}$ drops from $5.5$ to $2$, the photon temperature is raised by $(5.5/2)^{1/3}=1.40$ relative to the scaling it would have had, which is why the cosmic neutrino background is cooler than the microwave background by $(4/11)^{1/3}=0.714$. The entropy argument is the only place the two temperatures are related, and it is a statement about the photon bath alone: the neutrinos decouple while $g_{*s}$ still counts them, and the photons are heated afterwards by the pairs' annihilation. The pressure's deviation from $\varepsilon/3$ has a piece of order $\alpha^2(k_BT)^4/m^4$ at low temperature, the thermal Euler–Heisenberg term and the trace anomaly's residue; at $k_BT=m_e$ its relative size is $\alpha^2=(1/137.036)^2=5.3\times10^{-5}$, falling as $(k_BT/m_e)^4$.
+The entropy density is $s=\frac43g_{*s}aT^3$ with $g_{*s}=g_*$ when every species is massless, and entropy conservation in a comoving volume, $sa^3=\text{const}$, gives $T\propto1/(a\,g_{*s}^{1/3})$. When the pairs annihilate and $g_{*s}$ drops from $5.5$ to $2$, the photon temperature is raised by $(5.5/2)^{1/3}=1.40$ relative to the scaling it would have had, which is why the cosmic neutrino background is cooler than the microwave background by $(4/11)^{1/3}=0.714$. The entropy argument is the only place the two temperatures are related, and it is a statement about the photon bath alone: the neutrinos decouple while $g_{*s}$ still counts them, and the photons are heated afterwards by the pairs' annihilation. The pressure's deviation from $\varepsilon/3$ has a piece of order $\alpha^2(T)^4/m^4$ at low temperature, the thermal Euler–Heisenberg term and the trace anomaly's residue; at $T=m_e$ its relative size is $\alpha^2=(1/137.036)^2=5.3\times10^{-5}$, falling as $(T/m_e)^4$.
 
 ## What the Article Does Not Claim
 
@@ -101,8 +101,8 @@ The entropy density is $s=\frac43g_{*s}aT^3$ with $g_{*s}=g_*$ when every specie
 
 ## Five-Sentence Summary
 
-1. The photon energy is $2\int\mathrm d^3p\,cp/(e^{cp/k_BT}-1)=8\pi^5/15\,(k_BT)^4=aT^4$ with $a=163.2$.
-2. The photon number is $16\pi\zeta(3)(k_BT)^3=60.42\,T^{3}$, with zero chemical potential because the number is not conserved.
+1. The photon energy is $2\int\mathrm d^3p\,cp/(e^{cp/T}-1)=8\pi^5/15\,(T)^4=aT^4$ with $a=163.2$.
+2. The photon number is $16\pi\zeta(3)(T)^3=60.42\,T^{3}$, with zero chemical potential because the number is not conserved.
 3. The pair plasma has $\mu=0$ by neutrality and, per species, $\frac34$ of the photon number and $\frac78$ of its energy, from $1-2^{-2}$ and $1-2^{-3}$.
 4. The mixture has $g_*=2+\frac78\times4=5.5$ and $\varepsilon=\frac{11}{4}aT^4=2.75\,aT^4$ at one temperature.
 5. Entropy conservation gives $T\propto1/(a g_{*s}^{1/3})$, so pair annihilation reheats the photons by $(5.5/2)^{1/3}=1.40$.

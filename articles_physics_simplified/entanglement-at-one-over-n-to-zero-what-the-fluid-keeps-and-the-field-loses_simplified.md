@@ -11,7 +11,7 @@ $$
 \boxed{\;
 5\ \text{variables per point}:\ n,\ \mathbf u,\ \varepsilon;
 \qquad
-S=-k_B\int n\ln n
+S=-\int n\ln n
 \;}
 $$
 
@@ -50,7 +50,7 @@ Density and velocity correlations survive; the phase's two-point function, the e
 
 ### 6. The entropy is the Boltzmann functional
 
-$S=-k_B\int n\ln n$ counts the one-particle distribution's configurations. It scales with the volume, while
+$S=-\int n\ln n$ counts the one-particle distribution's configurations. It scales with the volume, while
 the field's entanglement entropy scales with the area, which is the sharpest sign that the two count
 different things. The lost information is countable: the entanglement entropy of one mode at $r=1$ is $1.6$
 nats, or $2.3$ bits, and the Boltzmann functional does not contain it.

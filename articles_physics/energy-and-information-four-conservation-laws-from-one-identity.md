@@ -693,7 +693,7 @@ The phrase admits three readings, and only one of them is exact.
 
 The **additive reading** is $E=m+h_0 I$. It is exact only if $I$ is defined as the kinetic energy in units of the rest energy, $I=\cosh\theta_{\mathrm{rpd}}-1$, and then the coefficient is not a universal $h_0$ but the mass itself, $E=m(1+I)$. The quantity $I$ is a frame factor, not an entropy, and the additive split is the rest energy plus the kinetic energy.
 
-The **ledger reading** is that the material and informational accounts describe the same energy in two ways. Within one isolated system the identity $E=m$ is exact, and the entropy is a function of the state. Across a partition the accounts exchange: the erasure of one bit in a memory lowers the memory's entropy by $\log2$ and delivers at least $k_BT\log2$ of heat to the environment. The exchange rate is the temperature, and it is a property of the partition, not a constant of nature.
+The **ledger reading** is that the material and informational accounts describe the same energy in two ways. Within one isolated system the identity $E=m$ is exact, and the entropy is a function of the state. Across a partition the accounts exchange: the erasure of one bit in a memory lowers the memory's entropy by $\log2$ and delivers at least $T\log2$ of heat to the environment. The exchange rate is the temperature, and it is a property of the partition, not a constant of nature.
 
 The **duality reading** is the one the algebra supports without a new postulate: the doubled scalar part is energy on the material side and normalisation on the informational side; the norm is mass on the material side and information on the informational side. This is a statement about two readings of two operations, not about a decomposition of one number. It is exact, and it needs no $h_0$.
 
@@ -750,7 +750,7 @@ If one insists on an $h_0$, four readings are available, and they are quantities
 | --- | --- | --- | --- |
 | action per nat | $h_0=\frac{1}{2\pi}$ | an action | a convention, $1$ nat $=1$ radian |
 | action per bit | $h_0=\frac{\log2}{2\pi}$ | an action | a convention joining two units |
-| Landauer quantum | $h_0=k_BT\log2$ | an energy | thermodynamic, temperature-dependent |
+| Landauer quantum | $h_0=T\log2$ | an energy | thermodynamic, temperature-dependent |
 | phase-space basis operator | $h_0=1$ | an action | semiclassical, one state per basis operator |
 
 The first two are conventions: they join the phase unit to the information unit by a definition, and neither is forced by the algebra. The third is no constant of nature. It is the energy cost of erasure at a temperature, and it varies with the state of the bath. The fourth identifies a phase-space basis operator with a state, and it is imported from statistical mechanics.
@@ -759,7 +759,7 @@ The first two are conventions: they join the phase unit to the information unit 
 
 The corpus has no $h_0$. The algebra fixes the cone scale and the bit, and it imports $\frac{1}{2\pi}$ and $k_B$. A universal constant converting energy into information would be a new postulate, and the article records it as a proposal rather than a result.
 
-The slot that a naive $h_0$ would occupy is already occupied twice, by two different rates. In mechanics the rate is unity, and it is exact: $E=m$ for a system at rest, and $E=m\cosh\theta_{\mathrm{rpd}}$ for a particle in motion. In thermodynamics the rate is $T$, and it is a state variable: $Q_{\min}=k_BT\log2$ per bit erased. The two rates are not independent, because the thermal energy of a body contributes to its rest mass, and that is the double-counting objection of the previous section. A single $h_0$ would have to replace both, and the corpus gives no equation in which it would sit without changing one of them.
+The slot that a naive $h_0$ would occupy is already occupied twice, by two different rates. In mechanics the rate is unity, and it is exact: $E=m$ for a system at rest, and $E=m\cosh\theta_{\mathrm{rpd}}$ for a particle in motion. In thermodynamics the rate is $T$, and it is a state variable: $Q_{\min}=T\log2$ per bit erased. The two rates are not independent, because the thermal energy of a body contributes to its rest mass, and that is the double-counting objection of the previous section. A single $h_0$ would have to replace both, and the corpus gives no equation in which it would sit without changing one of them.
 
 What would fix $h_0$ is a derivation of $\frac{1}{2\pi}$ from the algebra. The corpus does not have one: $\frac{1}{2\pi}$ enters through the phase and the spin generators, and no algebraic condition selects its value. Absent that derivation, $h_0$ remains a name for a missing bridge, and the honest statement is the one the corpus already makes about its scales: the algebra supplies the arena and imports the dynamics.
 
@@ -820,7 +820,7 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 - The two freedoms are of different kinds. On $\mathbb{B}_{\Phi}$ the free number is a frame label, and the Lorentz group moves it. On $\mathbb{B}_{\Psi}$ the reversible group fixes both numbers, and the norm moves only under a loss of information.
 - The doubled scalar part identifies nothing on either side. An electron and a proton at $3.27\times10^{-20}$ share it, and so do a pure and a maximally mixed state. The norm is the identifying number of both ledgers.
 - The two sectors are separated by the sign of the discriminant: non-positive for the four-momentum, non-negative for the state.
-- There is no $h_0$ in the corpus. The algebra supplies the cone scale and the bit, and imports $\frac{1}{2\pi}$ and $k_B$. The two exchange rates the corpus does have are unity (mechanics) and $k_BT$ (thermodynamics).
+- There is no $h_0$ in the corpus. The algebra supplies the cone scale and the bit, and imports $\frac{1}{2\pi}$ and $k_B$. The two exchange rates the corpus does have are unity (mechanics) and $T$ (thermodynamics).
 - The slogan "energy equals mass plus information" is exact as a duality of readings, and false as an additive decomposition. The exact additive split is rest energy plus kinetic energy, $E=m+T$.
 
 ## Summary of Notation
@@ -863,6 +863,6 @@ The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\
 - [Spin Entropy and the Lorentz Group in Biquaternionic Form](the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.html), for the invariance at sharp momentum and the Wigner-rotation increase.
 - [The Material–Informational Split as a Superselection Structure in Biquaternionic Form](the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html), for the absence of a conserved sector charge.
 - [Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) and [Exercise: Four-Momentum Conservation in a Collision](exercise-four-momentum-conservation-in-a-collision.html), for the conservation of the total four-momentum and the invariant mass.
-- [Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form](landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html), for the exchange rate $k_BT\log2$.
+- [Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form](landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.html), for the exchange rate $T\log2$.
 - [Norm and Pairing Conventions](norm-and-pairing-conventions.html) and [Product and Form Conventions](product-and-form-conventions.html), for the scalar part, the two forms and the two norms.
 - [The Central Scalar Limit of Classical Mechanics in Biquaternionic Form](the-central-scalar-limit-of-classical-mechanics-in-biquaternionic-form.html), for the non-relativistic placement of mass and energy in the centre of $\mathbb{B}_{\Psi}$.

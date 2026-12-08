@@ -257,7 +257,7 @@ was checked for a model retarded function at $\beta=2$ and several frequencies; 
 | $A(\omega)=-i(G_{R}-G_{A})$ | Spectral function, $A\ge0$ |
 | $G_{\mathrm{Kel}}=\coth(\beta\omega/2)(G_{R}-G_{A})$ | Fluctuation–dissipation relation |
 | $n_{\mathrm B}(\omega)=1/(\exp(\beta\omega)-1)$ | Bose occupation number |
-| $\beta=\frac{1}{2\pi k_{B}\,T}$ | Inverse temperature (input) |
+| $\beta=\frac{1}{2\pi T}$ | Inverse temperature (input) |
 
 ## Further Reading
 

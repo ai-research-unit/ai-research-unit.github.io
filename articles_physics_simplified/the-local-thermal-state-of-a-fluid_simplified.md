@@ -13,10 +13,10 @@ and the same Tolman relation, so the norm is $-c^{2}$ rather than $-1$. -->
 ### 1. The data: three fields, plus the period, and nothing else independent
 
 $$
-\rho_{\mathrm{num}}(x)=\lVert\tilde\Xi(x)\rVert^{2},\qquad p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}},\qquad \beta(x)=\frac{mc}{2\pi\nu_mk_BT(x)},\qquad T(x)c(x)=\text{const},
+\rho_{\mathrm{num}}(x)=\lVert\tilde\Xi(x)\rVert^{2},\qquad p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}},\qquad \beta(x)=\frac{mc}{2\pi\nu_mT(x)},\qquad T(x)c(x)=\text{const},
 $$
 
-with $\tilde\Xi$ the field element, $\lVert\cdot\rVert$ the norm at the event in the local frame, $m$ the mass, $c$ the light speed, $\nu_m$ the mass frequency, $k_B$ Boltzmann's constant, $T$ the temperature, $p_{\mathrm{qnt}}$ the zero-temperature gradient part, and the last display Tolman's law as quoted — the period and the local light speed trade off along an equilibrium, which is how the corpus writes that a temperature field in a gravitational field is not constant.
+with $\tilde\Xi$ the field element, $\lVert\cdot\rVert$ the norm at the event in the local frame, $m$ the mass, $c$ the light speed, $\nu_m$ the mass frequency, $T$ the temperature, $p_{\mathrm{qnt}}$ the zero-temperature gradient part, and the last display Tolman's law as quoted — the period and the local light speed trade off along an equilibrium, which is how the corpus writes that a temperature field in a gravitational field is not constant.
 
 The density is the amplitude squared and is the only density the framework offers without a further hypothesis — not written as a bare letter, because the corpus's rule is that the proper density is $\rho_{\mathrm{num}}$; a different density is a different object with its own label ($\rho_{\mathrm{chg}}=ϙ\gamma\rho_{\mathrm{num}}$). The polar form's temporal-slot coefficient and the Wigner article's zeroth momentum moment agree with it, and the agreement is what makes the identification physical rather than notational; a density is a density at every temperature — the temperature fixes *which* density a thermal state has, through the state's normalisation, so the density is a field of the state, not of the temperature.
 
@@ -60,7 +60,7 @@ $$
 w_{\mathrm{fl}}+p_{\mathrm{th}}=Ts_{\mathrm{ent}}+\mu_{\mathrm{chm}}n_{\mathrm{num}},\qquad dp_{\mathrm{th}}=s_{\mathrm{ent}}dT+n_{\mathrm{num}}d\mu_{\mathrm{chm}},
 $$
 
-Euler and Gibbs–Duhem, both local, every symbol carrying a suppressed $x$. Since $\beta=A/T$ with $A=\frac{1}{2\pi k_B}$ constant and $dT=-(T/\beta)d\beta$,
+Euler and Gibbs–Duhem, both local, every symbol carrying a suppressed $x$. Since $\beta=A/T$ with $A=\frac{1}{2\pi}$ constant and $dT=-(T/\beta)d\beta$,
 
 $$
 \frac{\partial p_{\mathrm{th}}}{\partial\beta}=-\frac{\beta}{T}s_{\mathrm{ent}}\quad(\text{fixed }\mu_{\mathrm{chm}}),\qquad\text{i.e.}\quad s_{\mathrm{ent}}=-\frac{\beta}{T}\frac{\partial p_{\mathrm{th}}}{\partial\beta}.
@@ -109,7 +109,7 @@ Numerically, at $a=1$, $T=2$: $p_{\mathrm{th}}=16/3=5.333\,333\,333$, $s_{\mathr
 
 ## Five-Sentence Summary
 
-1. The local thermal state is the triple of density $\lVert\tilde\Xi\rVert^{2}$, thermal pressure and flow element $\tilde P_\Phi/m$ of norm $-c^{2}$, read at the pointwise period $\beta(x)=mc/(2\pi\nu_mk_BT(x))$, with the entropy density and chemical potential functions of these rather than independent fields.
+1. The local thermal state is the triple of density $\lVert\tilde\Xi\rVert^{2}$, thermal pressure and flow element $\tilde P_\Phi/m$ of norm $-c^{2}$, read at the pointwise period $\beta(x)=mc/(2\pi\nu_mT(x))$, with the entropy density and chemical potential functions of these rather than independent fields.
 2. The flow's gradient decomposes into expansion, vorticity and acceleration with all indices low, and the rigidity condition kills the expansion and shear while the rotating case moves to the thermal form with $T$ in the denominator.
 3. A local equation of state must be determinate, thermodynamically consistent and integrable, and determinacy holds only for a rigid flow, since an expanding one adds $-\zeta\theta$ and with it a dependence on the neighbourhood.
 4. Consistency is Euler's relation and Gibbs–Duhem, giving $\partial p_{\mathrm{th}}/\partial\beta=-(\beta/T)s_{\mathrm{ent}}$, and integrability is the existence of one potential $f$ whose mixed derivatives commute — the requirement most often skipped because the two identities can be imposed without one.

@@ -452,7 +452,7 @@ and the prescription is a deformation of the mass-shell scalar. The added term $
 | $\tilde P_{\Phi}=iE\,e_t+\vec p$ | Four-momentum biquaternion, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ |
 | $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$ | Biquaternion mass-shell condition |
 | $\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+m^{2}$ | Mass-shell operator; Feynman shift $\mathcal{M}(\tilde Q_{\Phi})-i\epsilon\,e_t$ |
-| $\beta=1/(k_BT)$, $\omega_\beta$, $\alpha_{t'}$ | Inverse temperature, thermal state, Heisenberg evolution |
+| $\beta=1/(T)$, $\omega_\beta$, $\alpha_{t'}$ | Inverse temperature, thermal state, Heisenberg evolution |
 | $F_{AB}(t'+i\beta)=F_{BA}(-t')$ | KMS condition |
 | $\omega_n=(2n+1)\pi/\beta$ | Fermionic Matsubara frequencies |
 

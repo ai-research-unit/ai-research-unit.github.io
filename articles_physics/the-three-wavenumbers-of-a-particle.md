@@ -644,7 +644,7 @@ Why neutrons and not protons. A proton at $8.4475\times10^{-31}$ has a thermal w
 
 ### The Thermal Wave Number
 
-Temperature supplies a momentum. A thermal ensemble has $p_T$ with $p_T^{2}=2\pi mk_BT$ — the momentum is named through its square, because a root of a mass times an energy is a half power of the base units — so
+Temperature supplies a momentum. A thermal ensemble has $p_T$ with $p_T^{2}=2\pi mT$ — the momentum is named through its square, because a root of a mass times an energy is a half power of the base units — so
 
 $$
 \nu_T =p_T .

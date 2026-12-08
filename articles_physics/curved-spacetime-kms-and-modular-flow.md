@@ -31,7 +31,7 @@ F_{AB}\ \text{analytic in}\ 0<\mathrm{Im}r'_t<\beta,
 F_{AB}(r'_t+i\beta)=F_{BA}(-r'_t).
 $$
 
-This is [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html)'s statement, and the corpus's $\beta=\frac{1}{2\pi k_B\,T}$ is a time and $\beta$ the imaginary-time circumference, a length. Nothing in this article changes the statement; what it changes is what the width is a function of.
+This is [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html)'s statement, and the corpus's $\beta=\frac{1}{2\pi T}$ is a time and $\beta$ the imaginary-time circumference, a length. Nothing in this article changes the statement; what it changes is what the width is a function of.
 
 ### Two widths, and why there are two
 
@@ -109,7 +109,7 @@ The KMS condition on the horizon is the identification of imaginary time with pe
 $$
 r'_t\sim r'_t+i\,\beta_H,
 \qquad
-\beta_H=\frac{1}{2\pi}\frac{h}{k_B\,T_H},
+\beta_H=\frac{1}{2\pi}\frac{h}{T_H},
 $$
 
 where the second display is the corpus's $\beta$ evaluated at the horizon temperature. So the covariant bookkeeping costs one thing and no more: the number that was a constant in flat space is evaluated at the horizon's temperature and then multiplied by the lapse for the observers. The rest of the KMS structure — the strip, the boundary condition, the Matsubara spectrum, the characterization of the thermal state — is unchanged, and this article does not restate it.
@@ -209,7 +209,7 @@ The analytic continuation past the horizon is the same continuation that gives t
 
 ## What Is Established and What Is Interpretation
 
-Established (physics, imported). The KMS condition and its characterization of thermal equilibrium; the Bisognano–Wichmann theorem, so that the modular flow of a wedge is the boost; the Unruh temperature $T=m a/(4\pi\nu_m\pi k_B)$ with $\beta=2\pi/a$; the Hawking temperature with $\beta_H=2\pi/\kappa=2\pi/\kappa_\omega$; the Euclidean regularity period $8\pi GM$; the Tolman profile $T(x)=T_H/\ell(x)$.
+Established (physics, imported). The KMS condition and its characterization of thermal equilibrium; the Bisognano–Wichmann theorem, so that the modular flow of a wedge is the boost; the Unruh temperature $T=m a/(4\pi^{2}\nu_m)$ with $\beta=2\pi/a$; the Hawking temperature with $\beta_H=2\pi/\kappa=2\pi/\kappa_\omega$; the Euclidean regularity period $8\pi GM$; the Tolman profile $T(x)=T_H/\ell(x)$.
 
 Established (this article's bookkeeping). The two widths and their relation $\beta(x)=\beta_H\ell(x)$; the modular parameter as the Killing time in units of the flow's width, $s=r'_t/\beta_H$, from $2\pi s=\kappa_\omega r'_t$; the collapse of the observer's circle and the survival of the flow's at the horizon; the numerical table for the Schwarzschild lapse at four radii, with $\beta(r)T(r)=\beta_H T_H$ at every one; the identification of the Euclidean regularity period with $\beta_H$ in the units of the table.
 
@@ -233,8 +233,8 @@ This is standard relativistic thermodynamics in the corpus's letters, with no fr
 | $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$ | Material and informational sectors |
 | $i$ | Central scalar imaginary |
 | $r'_t$ | Temporal coordinate of the material sector, a length |
-| $\beta=\frac{1}{2\pi k_B\,T}$ | Inverse temperature, an imaginary-time circumference |
-| $\beta_H=\frac{1}{2\pi}\frac{h}{k_B\,T_H}$ | The flow's inverse temperature on the horizon, in length units |
+| $\beta=\frac{1}{2\pi T}$ | Inverse temperature, an imaginary-time circumference |
+| $\beta_H=\frac{1}{2\pi}\frac{h}{T_H}$ | The flow's inverse temperature on the horizon, in length units |
 | $\beta(x)=\beta_H\,\ell(x)$ | The observer's local inverse temperature |
 | $\ell(x)$ | Lapse: proper time per unit Killing time; $0$ at the horizon, $1$ at infinity |
 | $T(x)=T_H/\ell(x)$ | The observer's local temperature, Tolman's law |

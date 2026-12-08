@@ -92,8 +92,8 @@ $$
 so the speed falls with the first power of the mass, and the electron-to-top ratio becomes $m_t/m_e=3.38\times10^{5}$
 instead of $582$. The same pair of carriers, a different process, a different ratio.
 
-**At fixed temperature.** A thermal carrier has $v\sim\sqrt{3k_BT/m}$, the same square-root law as fixed
-energy with $T$ replaced by $\tfrac32k_BT$. The bath is the process.
+**At fixed temperature.** A thermal carrier has $v\sim\sqrt{3T/m}$, the same square-root law as fixed
+energy with $T$ replaced by $\tfrac32T$. The bath is the process.
 
 **Why the choice matters.** The corner's coordinate is the solution's, and a solution is specified by the process:
 an energy, a momentum, a temperature, a boundary condition. The layer supplies the mass; the process supplies the

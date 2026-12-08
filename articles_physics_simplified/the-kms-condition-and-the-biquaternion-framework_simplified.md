@@ -3,13 +3,13 @@
 ----> <a href="../articles_physics/the-kms-condition-and-the-biquaternion-framework.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The KMS condition (named after Kubo, Martin and Schwinger) — that the correlation functions of a thermal state extend analytically into a strip of width $\beta=\frac{1}{2\pi k_BT}$ in the complex time plane and satisfy a boundary relation that exchanges the two operators and reverses the time argument — has imaginary time built into it, and the material sector $\mathbb{B}_{\Phi}$ of the biquaternion algebra has imaginary time intrinsically, its time coordinate being $i t'$ by construction, so the condition acquires a natural algebraic home there: the shift $t'\to t'+i\beta$ is a shift along a direction the algebra already supplies, and the modular Hamiltonian that generates it is a Hermitian element, hence lies in the informational sector $\mathbb{B}_{\Psi}$.
+**Claim.** The KMS condition (named after Kubo, Martin and Schwinger) — that the correlation functions of a thermal state extend analytically into a strip of width $\beta=\frac{1}{2\pi T}$ in the complex time plane and satisfy a boundary relation that exchanges the two operators and reverses the time argument — has imaginary time built into it, and the material sector $\mathbb{B}_{\Phi}$ of the biquaternion algebra has imaginary time intrinsically, its time coordinate being $i t'$ by construction, so the condition acquires a natural algebraic home there: the shift $t'\to t'+i\beta$ is a shift along a direction the algebra already supplies, and the modular Hamiltonian that generates it is a Hermitian element, hence lies in the informational sector $\mathbb{B}_{\Psi}$.
 
 ## The Load-Bearing Ideas
 
 ### 1. Statement of the condition
 
-For a quantum system at inverse temperature $\beta=\frac{1}{2\pi k_BT}$ ($k_B$ Boltzmann's constant, $T$ the temperature), a state $\omega_\beta$ (a positive linear functional, $\omega_\beta(e_t)=1$, with $e_t$ the algebra's unit) and time translations $\alpha_{t'}$ (the Heisenberg evolution, with $t'=r'_t$), the thermal correlation function is
+For a quantum system at inverse temperature $\beta=\frac{1}{2\pi T}$ ($k_B$ Boltzmann's constant, $T$ the temperature), a state $\omega_\beta$ (a positive linear functional, $\omega_\beta(e_t)=1$, with $e_t$ the algebra's unit) and time translations $\alpha_{t'}$ (the Heisenberg evolution, with $t'=r'_t$), the thermal correlation function is
 
 $$
 F_{AB}(t')=\omega_\beta\bigl(A\,\alpha_{t'}(B)\bigr),

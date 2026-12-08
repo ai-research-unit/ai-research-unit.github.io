@@ -19,7 +19,7 @@ The three are different kinds of failure. Dark matter is an inventory failure: t
 - The dark matter is $5.36$ times the baryon density, and the model's only dark candidates are excluded: neutrinos by their mass, the Higgs by its lifetime, the neutron by decaying. So the inventory is empty and the failure is structural.
 - The neutral-current bound is the cleanest exclusion in the model. The $Z$ width counts neutrino species: $N_{\xi_{\mathrm{neu}}}=2.9963\pm0.0074$. A fourth generation with a light neutrino is excluded by the same measurement that confirms the first three.
 - The baryon asymmetry is $\digamma_{\mathrm{bau}}=6.1\times10^{-10}$, one baryon per $1.6\times10^{9}$ photons. The Standard Model cannot produce it, and the reason is not that its CP violation is small — it is that $B-L$ is conserved exactly, so from a symmetric start the answer is zero, and not merely small.
-- The sphaleron is at $2.938\times10^{-16}$, and its rate is Boltzmann-suppressed: $\exp(-E_{\mathrm{sph}}/k_BT)=10^{-39}$ at $T=3.266\times10^{-18}$ and *exactly zero* today. Its physical consequence is a proton lifetime above $2.335\times10^{210}$.
+- The sphaleron is at $2.938\times10^{-16}$, and its rate is Boltzmann-suppressed: $\exp(-E_{\mathrm{sph}}/T)=10^{-39}$ at $T=3.266\times10^{-18}$ and *exactly zero* today. Its physical consequence is a proton lifetime above $2.335\times10^{210}$.
 - The electroweak phase transition is a crossover, not a first-order transition, for any Higgs above about $2.346\times10^{-18}$. At $4.088\times10^{-18}$ there is no bubble nucleation, hence no departure from equilibrium, hence the third Sakharov condition fails outright.
 
 [The theta-vacuum](the-theta-vacuum-in-biquaternionic-form.html) and [instanton](instantons-and-solitons-in-biquaternionic-form.html) articles supply the anomaly identity that makes $B$ violation possible and the topology that quantises it — and they do *not* supply the sphaleron, for a reason this article states exactly: the sphaleron is not self-dual, so the biquaternionic instanton construction has no counterpart for it.
@@ -234,7 +234,7 @@ where the dimensionless function of the quartic is $B=1.90$ at the measured coup
 
 The rate is the exponent, and the table gives it.
 
-| $T$ | $E_{\mathrm{sph}}/T$ | $\exp(-E_{\mathrm{sph}}/k_BT)$ |
+| $T$ | $E_{\mathrm{sph}}/T$ | $\exp(-E_{\mathrm{sph}}/T)$ |
 |---|---|---|
 | $1.633\times10^{-18}$ | $180$ | $10^{-78}$ |
 | $3.266\times10^{-18}$ | $90$ | $10^{-39}$ |
@@ -353,7 +353,7 @@ The table gives each number the article uses and says whether it was imported or
 | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{B,\imath}=N_g g^2F\tilde F/32\pi^2$ | Imported; derived in the corpus's anomaly articles |
 | $\delta B=\delta L=3$, $\delta(B-L)=0$ | Imported; the integer from the $\theta$-vacuum article |
 | $E_{\mathrm{sph}}=2.938\times10^{-16}$, $B=1.90$ | Imported energy; $B$ recomputed here |
-| $\exp(-E_{\mathrm{sph}}/k_BT)=10^{-39}$ at $3.266\times10^{-18}$ | Computed here |
+| $\exp(-E_{\mathrm{sph}}/T)=10^{-39}$ at $3.266\times10^{-18}$ | Computed here |
 | $\tau_p>2.335\times10^{210}$ | Imported ('t Hooft) |
 | $m_H>2.352\times10^{-18}$ gives a crossover; $T_c=5.212\times10^{-18}$ | Imported; the comparison with $m_H=4.088\times10^{-18}$ computed here |
 | $B=28L/79$ | Computed here from the standard conversion factor |
@@ -367,7 +367,7 @@ The dark matter is $5.36$ times the baryon density, and the model's spectrum is 
 
 The baryon asymmetry is $\digamma_{\mathrm{bau}}=6.1\times10^{-10}$, one per $1.6\times10^{9}$ photons, and it cannot be an initial condition because inflation erases it. The model satisfies the three Sakharov conditions nominally and fails all three quantitatively: the sphaleron violates $B$, but $B-L$ is conserved exactly, so from $B-L=0$ the answer is zero and not merely small; the CKM phase has $J=3.13\times10^{-5}$ and yields $\digamma_{\mathrm{bau}}\sim10^{-20}$, eleven orders short; and the electroweak transition is a crossover for any Higgs above $2.346\times10^{-18}$, so there is no departure from equilibrium at $4.088\times10^{-18}$.
 
-The sphaleron is a $2.938\times10^{-16}$ saddle point, and its rate is $\exp(-E_{\mathrm{sph}}/k_BT)$: $10^{-39}$ at $3.266\times10^{-18}$, $10^{-24}$ near $T_c$, and exactly zero today. Its physical consequence is a proton lifetime above $2.335\times10^{210}$.
+The sphaleron is a $2.938\times10^{-16}$ saddle point, and its rate is $\exp(-E_{\mathrm{sph}}/T)$: $10^{-39}$ at $3.266\times10^{-18}$, $10^{-24}$ near $T_c$, and exactly zero today. Its physical consequence is a proton lifetime above $2.335\times10^{210}$.
 
 The framework supplies the anomaly identity, the quantised winding number, the instanton gas and the Majorana condition, and it does not supply the sphaleron — because the sphaleron is not self-dual and the algebra's topological machinery is. The framework's topological apparatus stops at the barrier.
 

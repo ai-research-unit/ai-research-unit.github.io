@@ -108,7 +108,7 @@ The same formula, a different process, a different number.
 **The atomic case.** A hydrogen electron has $v=\alpha=7.3\times10^{-3}$ and $v^{2}/4=1.3\times10^{-5}$. The
 coincidence with $(Z\alpha)^{2}/4$ is the statement that the atom's momentum is the charge's, not the layer's.
 
-**The thermal case.** At temperature $T$, a non-relativistic carrier has $v\sim\sqrt{3k_BT/m}$. At room
+**The thermal case.** At temperature $T$, a non-relativistic carrier has $v\sim\sqrt{3T/m}$. At room
 temperature and for the electron this is $1.3\times10^{-5}$, and the correction is $4\times10^{-11}$. The bath sets
 the number.
 

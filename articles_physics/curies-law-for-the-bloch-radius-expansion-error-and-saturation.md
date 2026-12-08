@@ -27,9 +27,9 @@ One convention fixes the signs. The magnetisation is the signed vector, $\vec s_
 
 For small $\Theta$ the radius is the rapidity. Expanding $\tanh\Theta=\Theta-\Theta^{3}/3+\dots$,
 $$
-\lvert\vec s_\Psi\rvert=\frac{\lvert\vec h_\Psi\rvert}{k_B T}\Bigl(1-\frac{\Theta^{2}}{3}+\dots\Bigr) ,
+\lvert\vec s_\Psi\rvert=\frac{\lvert\vec h_\Psi\rvert}{T}\Bigl(1-\frac{\Theta^{2}}{3}+\dots\Bigr) ,
 $$
-so the leading term is $\lvert\vec h_\Psi\rvert/(k_BT)$ and the relative error of the linear approximation is $\Theta^{2}/3$.
+so the leading term is $\lvert\vec h_\Psi\rvert/(T)$ and the relative error of the linear approximation is $\Theta^{2}/3$.
 
 Measured against predicted.
 
@@ -125,7 +125,7 @@ What changes at negative $\beta$ is the sign of the vector, not its length. The 
 
 The framework has one value of the spin and no parameter to change it. The carrier is a single qubit, so $J=\tfrac12$ is fixed, and the Curie constant is correspondingly fixed. Comparing at the same saturation moment $\mu$,
 $$
-C_{1/2}=\frac{\mu^{2}}{k_B},\qquad C_{\mathrm{cl}}=\frac{\mu^{2}}{3k_B},\qquad \frac{C_{1/2}}{C_{\mathrm{cl}}}=3 .
+C_{1/2}=\mu^{2},\qquad C_{\mathrm{cl}}=\frac{\mu^{2}}{3},\qquad \frac{C_{1/2}}{C_{\mathrm{cl}}}=3 .
 $$
 The slopes at the origin are exact: $\mathrm{d}\tanh\Theta/\mathrm{d}\Theta=1$ and $\mathrm{d}L/\mathrm{d}u=\tfrac13$ at $u=0$, and their ratio is $3$ exactly, which is the ratio of the two constants written above.
 

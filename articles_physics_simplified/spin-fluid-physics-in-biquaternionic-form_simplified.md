@@ -44,10 +44,10 @@ $$
 is the antisymmetric part of the flow's gradient; the polarization $\omega_{k\jmath}$ says how the elements spin about their own centres. A fluid can rotate without polarized elements and be polarized without rotating, and the labels ($\mathrm{vrt}$ on the vorticity) keep the two apart. Local equilibrium ties them:
 
 $$
-\mu_{\mathrm{eq},\mathrm{spn}}=\frac{f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}}{2},\qquad P_{\mathrm{pol}}=\tanh\Bigl(\frac{\mu_{\mathrm{eq},\mathrm{spn}}}{k_BT}\Bigr),
+\mu_{\mathrm{eq},\mathrm{spn}}=\frac{f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}}{2},\qquad P_{\mathrm{pol}}=\tanh\Bigl(\frac{\mu_{\mathrm{eq},\mathrm{spn}}}{T}\Bigr),
 $$
 
-with $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}$ the rotation vector's frequency magnitude and $P_{\mathrm{pol}}$ one element's polarization. At $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=6.454\times10^{-22}$ and $k_BT=4.901\times10^{-21}$ the polarization is $0.065\,738$ — a rotation fast by hadronic standards polarizes the fluid only weakly — and at $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=2.151\times10^{-21}$ it is $0.215\,946$. The relation is the equilibrium one, used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation. The energy density gains the spin-rotation coupling $e_{\mathrm{rot}}=-\tfrac12\omega_{\mathrm{vrt},k\jmath}S_{\Psi,k\jmath}$ — a polarized element aligned with the rotation sits lower in energy, a misaligned one higher; the replacement of the angular velocity by the vorticity is valid only in local equilibrium.
+with $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}$ the rotation vector's frequency magnitude and $P_{\mathrm{pol}}$ one element's polarization. At $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=6.454\times10^{-22}$ and $T=4.901\times10^{-21}$ the polarization is $0.065\,738$ — a rotation fast by hadronic standards polarizes the fluid only weakly — and at $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=2.151\times10^{-21}$ it is $0.215\,946$. The relation is the equilibrium one, used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation. The energy density gains the spin-rotation coupling $e_{\mathrm{rot}}=-\tfrac12\omega_{\mathrm{vrt},k\jmath}S_{\Psi,k\jmath}$ — a polarized element aligned with the rotation sits lower in energy, a misaligned one higher; the replacement of the angular velocity by the vorticity is valid only in local equilibrium.
 
 ### 4. Spin gradients feed the stress and the production
 
@@ -89,7 +89,7 @@ $$
 \frac{\partial p_{\mathrm{th}}}{\partial\omega_{k\jmath}}\neq S_{\Psi,k\jmath}\qquad\text{when }\omega_{k\jmath}\neq\omega_{\mathrm{eq},k\jmath},
 $$
 
-the two sides being different objects rather than two values of one — the left the derivative of the equation of state along the equilibrium surface, the right the actual spin density, which relaxes towards that surface at its own rate. The surface is where the measurements are: the $\Lambda$ hyperon's polarization and vector-meson spin alignment in a heavy-ion collision are read as the polarization the local vorticity and temperature fix, at $\mu_{\mathrm{spn}}=\omega/(4\pi)$ and $\tanh(\mu_{\mathrm{spn}}/k_BT)$.
+the two sides being different objects rather than two values of one — the left the derivative of the equation of state along the equilibrium surface, the right the actual spin density, which relaxes towards that surface at its own rate. The surface is where the measurements are: the $\Lambda$ hyperon's polarization and vector-meson spin alignment in a heavy-ion collision are read as the polarization the local vorticity and temperature fix, at $\mu_{\mathrm{spn}}=\omega/(4\pi)$ and $\tanh(\mu_{\mathrm{spn}}/T)$.
 
 The count:
 

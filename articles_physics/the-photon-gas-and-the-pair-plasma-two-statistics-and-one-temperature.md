@@ -21,7 +21,7 @@ photon's energy and $\frac34$ of its number per species, and the mixture has the
 $$
 \boxed{\;
 \varepsilon_\gamma=aT^{4},\quad
-n_\gamma=16\pi\zeta(3)(k_BT)^{3},\quad
+n_\gamma=16\pi\zeta(3)(T)^{3},\quad
 \varepsilon_{e^{+}e^{-}}=\frac78\varepsilon_\gamma,\quad
 n_{e^{-}}=\frac34 n_\gamma,\quad
 g_{*}=2+\frac78\times4=5.5
@@ -36,7 +36,7 @@ background. It states the two ideal gases and their mixture.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$
 with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$. The mode count uses the action quantum: one state occupies
-one cell of phase space, and $k_B$ is written explicitly in every thermal factor.
+one cell of phase space, and Boltzmann\'s constant is one, so the thermal factors carry only the temperature.
 
 ## The Photon Gas
 
@@ -44,18 +44,18 @@ one cell of phase space, and $k_B$ is written explicitly in every thermal factor
 transverse states:
 
 $$
-\varepsilon_\gamma=2\int\mathrm d^{3}p\frac{cp}{e^{p/k_BT}-1}.
+\varepsilon_\gamma=2\int\mathrm d^{3}p\frac{cp}{e^{p/T}-1}.
 $$
 
-Use spherical coordinates, $\mathrm d^{3}p=4\pi p^{2}\mathrm dp$, and the variable $x=p/k_BT$, so that
-$p=k_BTx$ and $\mathrm dp=k_BT\,\mathrm dx$. Then $\mathrm d^{3}p=4\pi(k_BT)^{3}x^{2}\mathrm dx$
-and $p=k_BTx$:
+Use spherical coordinates, $\mathrm d^{3}p=4\pi p^{2}\mathrm dp$, and the variable $x=p/T$, so that
+$p=Tx$ and $\mathrm dp=T\,\mathrm dx$. Then $\mathrm d^{3}p=4\pi(T)^{3}x^{2}\mathrm dx$
+and $p=Tx$:
 
 $$
 \varepsilon_\gamma
-=2\int_0^\infty4\pi(k_BT)^{3}x^{2}\mathrm dx\,\frac{k_BTx}{e^{x}-1}
-=8\pi(k_BT)^{4}\int_0^\infty\frac{x^{3}\mathrm dx}{e^{x}-1}
-=\frac{8\pi^{5}}{15}(k_BT)^{4}.
+=2\int_0^\infty4\pi(T)^{3}x^{2}\mathrm dx\,\frac{Tx}{e^{x}-1}
+=8\pi(T)^{4}\int_0^\infty\frac{x^{3}\mathrm dx}{e^{x}-1}
+=\frac{8\pi^{5}}{15}(T)^{4}.
 $$
 
 The last step uses $\int_0^\infty x^{3}\mathrm dx/(e^{x}-1)=\Gamma(4)\zeta(4)=6\cdot\pi^{4}/90=\pi^{4}/15$. The
@@ -74,9 +74,9 @@ is negligible and the microwave background is not.
 **The number.** The same substitution with one fewer power of $x$ gives
 
 $$
-n_\gamma=2\int\mathrm d^{3}p\frac{1}{e^{p/k_BT}-1}
-=8\pi(k_BT)^{3}\int_0^\infty\frac{x^{2}\mathrm dx}{e^{x}-1}
-=16\pi\zeta(3)(k_BT)^{3},
+n_\gamma=2\int\mathrm d^{3}p\frac{1}{e^{p/T}-1}
+=8\pi(T)^{3}\int_0^\infty\frac{x^{2}\mathrm dx}{e^{x}-1}
+=16\pi\zeta(3)(T)^{3},
 $$
 
 using $\int x^{2}\mathrm dx/(e^{x}-1)=2\zeta(3)$. Numerically $16\pi\zeta(3)=60.42$ and
@@ -120,7 +120,7 @@ in the electromagnetic sector is the charge, which the photon does not carry.
 **The integral.** Each species has two spin states, and the electron's number is
 
 $$
-n_{e^{-}}=2\int\mathrm d^{3}p\frac{1}{e^{(E_p-\mu)/k_BT}+1},
+n_{e^{-}}=2\int\mathrm d^{3}p\frac{1}{e^{(E_p-\mu)/T}+1},
 \qquad
 E_p=\sqrt{p^{2}+m^{2}} .
 $$
@@ -129,22 +129,22 @@ The positron's integral is the same with $\mu\to-\mu$, which is charge conjugati
 
 **The neutrality, proved.** The plasma is neutral, $n_{e^{-}}(\mu)=n_{e^{+}}(\mu)=n_{e^{-}}(-\mu)$. The function
 $n(\mu)$ is strictly increasing, because differentiating the integrand with respect to $\mu$ multiplies it by
-$e^{(E-\mu)/k_BT}/(e^{(E-\mu)/k_BT}+1)^{2}>0$. A strictly increasing function takes each value once, so
+$e^{(E-\mu)/T}/(e^{(E-\mu)/T}+1)^{2}>0$. A strictly increasing function takes each value once, so
 $n(\mu)=n(-\mu)$ forces $\mu=-\mu$ and hence $\mu=0$. The proof is the whole of the neutrality condition in the ideal
 gas; with a background of ions the equality is $n_{e^{-}}-n_{e^{+}}=n_{\mathrm{ion}}$ and the same monotonicity fixes a
 non-zero $\mu$.
 
-**The massless limit, in full.** At $\mu=0$ and $m\to0$, $E_p=cp$ and the substitution $x=p/k_BT$ gives
+**The massless limit, in full.** At $\mu=0$ and $m\to0$, $E_p=cp$ and the substitution $x=p/T$ gives
 
 $$
-n=2\int\mathrm d^{3}p\frac{1}{e^{p/k_BT}+1}
-=8\pi(k_BT)^{3}\int_0^\infty\frac{x^{2}\mathrm dx}{e^{x}+1}.
+n=2\int\mathrm d^{3}p\frac{1}{e^{p/T}+1}
+=8\pi(T)^{3}\int_0^\infty\frac{x^{2}\mathrm dx}{e^{x}+1}.
 $$
 
 The Fermi integral is $\int x^{2}\mathrm dx/(e^{x}+1)=(1-2^{-2})\Gamma(3)\zeta(3)=\frac34\cdot2\zeta(3)$, so
 
 $$
-n=12\pi\zeta(3)(k_BT)^{3}=\frac34 n_\gamma .
+n=12\pi\zeta(3)(T)^{3}=\frac34 n_\gamma .
 $$
 
 The $\frac34$ is the factor $1-2^{-2}$: the exclusion principle removes one quarter of the bosonic count.
@@ -152,14 +152,14 @@ The $\frac34$ is the factor $1-2^{-2}$: the exclusion principle removes one quar
 **The energy, in full.** One more power of $x$:
 
 $$
-\varepsilon=2\int\mathrm d^{3}p\frac{cp}{e^{p/k_BT}+1}
-=8\pi(k_BT)^{4}\int_0^\infty\frac{x^{3}\mathrm dx}{e^{x}+1}.
+\varepsilon=2\int\mathrm d^{3}p\frac{cp}{e^{p/T}+1}
+=8\pi(T)^{4}\int_0^\infty\frac{x^{3}\mathrm dx}{e^{x}+1}.
 $$
 
 Now $\int x^{3}\mathrm dx/(e^{x}+1)=(1-2^{-3})\Gamma(4)\zeta(4)=\frac78\cdot\frac{\pi^{4}}{15}$, so
 
 $$
-\varepsilon=\frac78\cdot\frac{8\pi^{5}}{15}(k_BT)^{4}=\frac78\varepsilon_\gamma .
+\varepsilon=\frac78\cdot\frac{8\pi^{5}}{15}(T)^{4}=\frac78\varepsilon_\gamma .
 $$
 
 The exponent in the suppression factor is $1-2^{-3}$ and not $1-2^{-2}$: the energy integral weights the high-$x$ tail
@@ -185,49 +185,49 @@ them once.
 The number ratio is $\frac34$ and the energy ratio is $\frac78$, and the difference is not a convention: the energy
 weights the tail, where the exclusion is cheaper in relative terms.
 
-**The mass correction.** For $k_BT$ large compared with $m_e$ the integrals expand in $m^{2}/E^{2}$. The
+**The mass correction.** For $T$ large compared with $m_e$ the integrals expand in $m^{2}/E^{2}$. The
 leading number correction is
 
 $$
-n=n_0\left[1-\frac{\ln 2}{3\zeta(3)}\left(\frac{m_e}{k_BT}\right)^{2}\right],
+n=n_0\left[1-\frac{\ln 2}{3\zeta(3)}\left(\frac{m_e}{T}\right)^{2}\right],
 \qquad
 \frac{\ln 2}{3\zeta(3)}=0.192 ,
 $$
 
-so at $k_BT=2m_e$ the density is low by $0.192/4=4.8$ per cent. The energy's correction has a different
+so at $T=2m_e$ the density is low by $0.192/4=4.8$ per cent. The energy's correction has a different
 coefficient, and that difference is why a massive pair plasma has $p<\varepsilon/3$: the trace of the stress tensor is
 proportional to the mass, and the mass is the only scale that can break the tracelessness.
 
 **The pressure.** $p=\varepsilon/3$ in the massless limit; the mass makes the equation of state softer, and the
-correction is of order $(m/k_BT)^{2}$.
+correction is of order $(m/T)^{2}$.
 
 **The threshold and the two temperatures.** The pair threshold is $2m_e=3.340\times10^{-23}$, which is
 $3.351\times10^{-23}$ when the whole energy is thermal. In practice the suppression begins at
-$k_BT=m_e=1.670\times10^{-23}$, that is $T=1.670\times10^{-23}$, because the tail supplies the second
-half. Below $k_BT\sim m_e$ the density is suppressed by $e^{-m/k_BT}$, and the pairs annihilate. The
+$T=m_e=1.670\times10^{-23}$, that is $T=1.670\times10^{-23}$, because the tail supplies the second
+half. Below $T\sim m_e$ the density is suppressed by $e^{-m/T}$, and the pairs annihilate. The
 suppression is why the present universe has no pair plasma and the early one did.
 
 ## The Freeze-Out
 
-**The Boltzmann tail.** At $k_BT\ll m_e$ the Fermi integral is dominated by $E\approx m_e+p^{2}/2m_e$, and
+**The Boltzmann tail.** At $T\ll m_e$ the Fermi integral is dominated by $E\approx m_e+p^{2}/2m_e$, and
 
 $$
-n_{e^{-}}\approx2\,(2\pi m_ek_BT)^{3/2}e^{-(m_e-\mu)/k_BT},
+n_{e^{-}}\approx2\,(2\pi m_eT)^{3/2}e^{-(m_e-\mu)/T},
 $$
 
 the non-relativistic Maxwell–Boltzmann form with the spin factor two. The density falls exponentially, and the pairs
 disappear when the annihilation rate $\Gamma=n\langle\sigma v\rangle$ falls below the expansion rate $H$.
 
 **The numbers.** The annihilation cross section is $\pi r_e^{2}=1.52\times10^{40}$, with
-$r_e=6.956\times10^{19}$. At $k_BT=3.268\times10^{-23}$ the photon density is
+$r_e=6.956\times10^{19}$. At $T=3.268\times10^{-23}$ the photon density is
 $2.13\times10^{-66}$, so the rate is of order $1.35\times10^{-26}$ against $H$ of order
 $1.35\times10^{-43}$. Equilibrium holds by seventeen orders of magnitude.
 
-**The freeze-out temperature.** The decoupling occurs at $k_BT\sim m_e$ divided by a factor of twenty, about $8.17\times10^{-25}$, where the
+**The freeze-out temperature.** The decoupling occurs at $T\sim m_e$ divided by a factor of twenty, about $8.17\times10^{-25}$, where the
 Boltzmann factor is
 
 $$
-e^{-m_e/k_BT}=e^{-20}=2.06\times10^{-9}.
+e^{-m_e/T}=e^{-20}=2.06\times10^{-9}.
 $$
 
 The residual pair abundance is therefore of order one part in $10^{9}$ of the photon number. The observed electron
@@ -269,8 +269,8 @@ decoupling is the standard example. The category's thermodynamics is the equilib
 the cosmology's. After decoupling the photon temperature falls as $1/a$ and the neutrino temperature as $1/a$ with a
 different effective count, so the ratio is fixed by the entropy transfer at the decoupling.
 
-**The two limits.** For $k_BT\gg m_e$, $g_*=5.5$ and $\varepsilon=2.75\,aT^{4}$. For $k_BT\ll m_e$ the pairs
-are Boltzmann-suppressed and $g_*\to2$: at $k_BT=3.268\times10^{-24}$ the factor $e^{-5.11}=6.0\times10^{-3}$ makes the
+**The two limits.** For $T\gg m_e$, $g_*=5.5$ and $\varepsilon=2.75\,aT^{4}$. For $T\ll m_e$ the pairs
+are Boltzmann-suppressed and $g_*\to2$: at $T=3.268\times10^{-24}$ the factor $e^{-5.11}=6.0\times10^{-3}$ makes the
 pair contribution to $g_*$ about $0.02$, so $g_*=2.02$ and $\varepsilon=aT^{4}$ to two per cent. The crossover is not a
 step; it is the exponential, and its width is the factor twenty between $8.17\times10^{-25}$ and $1.670\times10^{-23}$.
 
@@ -289,10 +289,10 @@ number this article can state without computing the decoupling in detail.
 
 ## The Trace Anomaly's Residue
 
-The pressure's deviation from $\varepsilon/3$ has a piece of order $\alpha^{2}(k_BT)^{4}/m^{4}$ at low temperature, and
+The pressure's deviation from $\varepsilon/3$ has a piece of order $\alpha^{2}(T)^{4}/m^{4}$ at low temperature, and
 the piece is the thermal Euler–Heisenberg term. It is the trace anomaly's finite-temperature residue, and the
-effective theory's article computes the coefficient. At $k_BT=m_e$ the relative size is
-$\alpha^{2}=(1/137.036)^{2}=5.3\times10^{-5}$, and it falls as $(k_BT/m_e)^{4}$.
+effective theory's article computes the coefficient. At $T=m_e$ the relative size is
+$\alpha^{2}=(1/137.036)^{2}=5.3\times10^{-5}$, and it falls as $(T/m_e)^{4}$.
 
 **Why it is small.** The deviation is a loop effect and a power suppression, and it matters only where the temperature
 is comparable to the mass. The article states its origin and leaves the coefficient to the effective theory. The
@@ -301,20 +301,20 @@ available, and the fourth power is the dimension of the energy density.
 
 ## Checks
 
-1. The photon integral. $\int x^{3}\mathrm dx/(e^{x}-1)=\pi^{4}/15$; $\varepsilon_\gamma=8\pi^{5}/15\,(k_BT)^{4}$.
+1. The photon integral. $\int x^{3}\mathrm dx/(e^{x}-1)=\pi^{4}/15$; $\varepsilon_\gamma=8\pi^{5}/15\,(T)^{4}$.
 2. The radiation constant. $a=163.2$.
 3. The photon number. $\int x^{2}\mathrm dx/(e^{x}-1)=2\zeta(3)$; $n_\gamma=60.42\,T^{3}$.
 4. The present number. $T=7.673\times10^{-33}$ gives $n_\gamma=2.733\times10^{-95}$.
 5. The present energy. $\varepsilon_\gamma=5.655\times10^{-127}$.
 6. The present mass density. $\varepsilon=5.655\times10^{-126}$.
-7. The present entropy. $s=\frac43aT^{3}=9.83\times10^{-95}=9.84\times10^{-95}k_B$ per Planck volume.
+7. The present entropy. $s=\frac43aT^{3}=9.83\times10^{-95}$ per Planck volume.
 8. The pair's neutrality. $\mu=0$, because $n(\mu)$ is strictly increasing and $n(\mu)=n(-\mu)$.
 9. The pair's number. $12\pi\zeta(3)/(16\pi\zeta(3))=\frac34$.
 10. The pair's energy. $(1-2^{-3})=\frac78$ per species; $\frac74$ in total.
 11. The mixture. $g_*=2+\frac78\times4=5.5$; $\varepsilon=2.75\,aT^{4}$.
 12. The threshold. Both temperatures in the body, now: $2m_e=3.340\times10^{-23}$; $3.351\times10^{-23}$, with suppression from $1.670\times10^{-23}$.
-13. The freeze-out, at a twentieth of the electron mass: $k_BT\sim8.17\times10^{-25}$; $e^{-20}=2.06\times10^{-9}$.
-14. The residue. $\alpha^{2}(k_BT)^{4}/m^{4}$; $5.3\times10^{-5}$ relative at $k_BT=m_e$.
+13. The freeze-out, at a twentieth of the electron mass: $T\sim8.17\times10^{-25}$; $e^{-20}=2.06\times10^{-9}$.
+14. The residue. $\alpha^{2}(T)^{4}/m^{4}$; $5.3\times10^{-5}$ relative at $T=m_e$.
 
 ## Summary
 
@@ -323,7 +323,7 @@ opposite potentials, neutrality giving $\mu=0$, and $\frac34$ and $\frac78$ of t
 species in the massless limit.
 
 The mixture has $g_{*}=5.5$, $\varepsilon=2.75\,aT^{4}$ and one temperature in equilibrium. The trace anomaly's residue
-is the pressure's deviation from $\varepsilon/3$, of order $\alpha^{2}(k_BT)^{4}/m^{4}$, and the entropy count fixes the
+is the pressure's deviation from $\varepsilon/3$, of order $\alpha^{2}(T)^{4}/m^{4}$, and the entropy count fixes the
 temperature's history through $T\propto1/(a g_{*s}^{1/3})$.
 
 ## Summary of Notation

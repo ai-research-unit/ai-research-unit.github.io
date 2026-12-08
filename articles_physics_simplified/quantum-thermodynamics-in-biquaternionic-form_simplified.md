@@ -38,7 +38,7 @@ $$
 E=h_t-\lvert\vec h_{\Psi}\rvert\tanh r_x,\qquad S=\log2+\log\cosh r_x-r_x\tanh r_x,\qquad F=h_t-\frac{\log2+\log\cosh r_x}{\beta},
 $$
 
-the entropy being the binary entropy of the level populations $\eta_{\pm}=\tfrac12(1\pm\tanh x)$. The heat capacity is a fluctuation, $C=k_B\beta^{2}\,\mathrm{Var}(\tilde H_{\Psi})$ with $\mathrm{Var}(\tilde H_{\Psi})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}(\tilde H_{\Psi}^{2})^{*})-(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi}^{*}))^{2}$; since $\tilde H_{\Psi}^{2}=(h_t^{2}+\lvert\vec h_{\Psi}\rvert^{2})e_t+2ih_t\vec h_{\Psi}\in\mathbb{B}_{\Psi}$, the same form gives $\mathrm{Var}(\tilde H_{\Psi})=\lvert\vec h_{\Psi}\rvert^{2}\mathrm{sech}^{2}x$, hence $C=x^{2}\mathrm{sech}^{2}x$ in units of $k_B$ — the two-level Schottky heat capacity, non-negative because a variance is, vanishing at both ends of the temperature range and with maximum $C_{\max}=0.439229$ at $x=1.199679$, the root of $x\tanh x=1$. The framework adds nothing to the value; it supplies the route, both terms being scalar extractions.
+the entropy being the binary entropy of the level populations $\eta_{\pm}=\tfrac12(1\pm\tanh x)$. The heat capacity is a fluctuation, $C=\beta^{2}\,\mathrm{Var}(\tilde H_{\Psi})$ with $\mathrm{Var}(\tilde H_{\Psi})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}(\tilde H_{\Psi}^{2})^{*})-(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_{\Psi}^{*}))^{2}$; since $\tilde H_{\Psi}^{2}=(h_t^{2}+\lvert\vec h_{\Psi}\rvert^{2})e_t+2ih_t\vec h_{\Psi}\in\mathbb{B}_{\Psi}$, the same form gives $\mathrm{Var}(\tilde H_{\Psi})=\lvert\vec h_{\Psi}\rvert^{2}\mathrm{sech}^{2}x$, hence $C=x^{2}\mathrm{sech}^{2}x$ — the two-level Schottky heat capacity, non-negative because a variance is, vanishing at both ends of the temperature range and with maximum $C_{\max}=0.439229$ at $x=1.199679$, the root of $x\tanh x=1$. The framework adds nothing to the value; it supplies the route, both terms being scalar extractions.
 
 The independent check: $h_t=0.4$, $\vec h_{\Psi}=(0.5,0.2,-0.6)$, $\beta=0.8$, so $\lvert\vec h_{\Psi}\rvert=0.8062258$, $x=0.6449806$, eigenvalues $1.2062258$ and $-0.4062258$; then $Z=2\exp(-0.32)\cosh(0.6449806)=1.7649944$, equal to $\exp(-0.8\cdot1.2062258)+\exp(-0.8\cdot(-0.4062258))$, and $E=-0.0581630$, $S=0.5216171$, $F=-0.7101844$, $C=0.2816555$, satisfying $F=E-S/\beta$ to machine precision. A four-level product Hamiltonian — two independent qubits $(h_{t,1},\vec h_{\Psi,1})=(0.3,(0.2,0,-0.4))$, $(h_{t,2},\vec h_{\Psi,2})=(-0.7,(0.1,0.5,0.2))$ at $\beta=1.1$ — gives $Z=8.2828313$, equal both to the product of the single-qubit partition functions and to the direct sum of the four level weights; the four levels are a product of two qubits, not a state on a four-dimensional module, so the example illustrates additivity and does not instantiate the matrix rung.
 
@@ -56,10 +56,10 @@ The caveat: $\mathcal{F}$ is defined where $\log\tilde{Ϛ}_{\Psi}$ exists, in th
 
 ### 4. Legendre structure: every member a scalar extraction
 
-With $A(\beta):=\log Z$ and $\beta=1/(k_BT)$ ($k_B$ Boltzmann's constant, $T$ temperature),
+With $A(\beta):=\log Z$ and $\beta=1/(T)$ ($T$ temperature),
 
 $$
-E=-\frac{\partial A}{\partial\beta},\qquad S=k_B(A+\beta E)=k_B\Bigl(A-\beta\frac{\partial A}{\partial\beta}\Bigr),\qquad F=-\frac{A}{\beta}=E-TS,
+E=-\frac{\partial A}{\partial\beta},\qquad S=A+\beta E=A-\beta\frac{\partial A}{\partial\beta},\qquad F=-\frac{A}{\beta}=E-TS,
 $$
 
 so $A$ and $S$ are Legendre conjugates in $\beta$ and $E$: from the first two, $\partial S/\partial E=\beta$, the thermodynamic identity $\mathrm{d}E=T\,\mathrm{d}S$ at fixed spectrum, and the involution returns $A=S-\beta E$; $F=E-TS$ is the Legendre transform of the energy in the entropy, with $T=\partial E/\partial S$, and $\partial F/\partial T=-S$. All four hold for the explicit qubit functions, numerically on the checked case: $S=A+\beta E$ and $F=E-S/\beta$ to $10^{-31}$, finite differences reproducing $\partial S/\partial E=\beta=0.8$ and $\partial F/\partial T=-S$ to eight digits — and for the four-level product Hamiltonian. The Legendre structure is standard thermodynamics; the framework's contribution is that every member of the chain is a scalar extraction from $\mathbb{B}_{\Psi}$, $F=-\beta^{-1}A$ with $A=\log Z=\mathrm{Sc}(H_{\mathrm{modular}}-\beta\tilde H_{\Psi})$.
@@ -129,7 +129,7 @@ The high-temperature limit is exactly where the convergence condition acts: the 
 1. The Gibbs state exists only where $Z=2\,\mathrm{Sc}\exp(-\beta H)$ converges — the half-plane $\mathrm{Re}\,\beta>0$ in the unbounded case, every real $\beta$ at finite level — and the convergence decides the infinite-temperature limit, the qubit's $Z\to2$ against the oscillator's divergence.
 2. Its energy, entropy, free energy and heat capacity are all scalar extractions from $\mathbb{B}_{\Psi}$, the heat capacity the Schottky $C=x^{2}\mathrm{sech}^{2}x$ with maximum $0.439229$ at $x=1.199679$, checked at $h_t=0.4$, $\vec h_{\Psi}=(0.5,0.2,-0.6)$, $\beta=0.8$.
 3. The Gibbs state is the minimiser of the free-energy functional, interior for every finite $\beta$ and reaching the boundary only in the limit, equivalently the maximum-entropy state at fixed energy.
-4. The Legendre chain $A=\log Z$, $E=-\partial_\beta A$, $S=k_B(A+\beta E)$, $F=E-TS$ holds to $10^{-31}$, with the free energy the shift in $H_{\mathrm{modular}}=\beta(\tilde H_{\Psi}-Fe_t)\in\mathbb{B}_{\Psi}$ that makes it Hermitian.
+4. The Legendre chain $A=\log Z$, $E=-\partial_\beta A$, $S=A+\beta E$, $F=E-TS$ holds to $10^{-31}$, with the free energy the shift in $H_{\mathrm{modular}}=\beta(\tilde H_{\Psi}-Fe_t)\in\mathbb{B}_{\Psi}$ that makes it Hermitian.
 5. Of the third law's three forms the Nernst version is reproduced as a statement about $N$ (agreeing to $1.3\times10^{-13}$), unattainability is imported with only its geometric half proved, and absolute entropy is refuted exactly by the degenerate $\tilde H_{\Psi}=h_te_t$ with $S=\log2$ at every $\beta$.
 
 ## One-Sentence Version

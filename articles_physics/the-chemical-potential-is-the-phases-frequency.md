@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **The claim.** The chemical potential of this corpus's fluid is not a new field: it is the rate at which the polar word's phase advances. Written out, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_\mu$ with $\omega_\mu=-\partial_{t'}\theta_{\mathrm{pha}}$ the phase's frequency. Two things follow, and both are already claims the corpus makes without this article. The chemical potential is not an independent datum, which is why the local thermal state has three independent fields and not four; and the thermal weight's $\mu$ is a holonomy, the phase's advance around one turn of the imaginary-time circle. This article states the identification, carries the constants, and says what it does not give.
 
-**What is established.** Four things. First, the identification is exact in the corpus's letters, and it is a *reading* of the energy slot rather than a new equation: the phase's temporal gradient is the energy per particle, its spatial gradient is the momentum. Second, $\mu$ is derived and not postulated, so the count of independent data at an event stays at three. Third, the dimensionless combination $\beta\omega_\mu$ is the twist of the thermal circle's boundary condition, and with $\beta=\frac{1}{2\pi k_BT}$ it is $\frac{\mu_{\mathrm{chm}}}{k_BT}$ — the standard exponent, obtained as a number of turns. Fourth, Gibbs–Duhem's $\mu$-derivative has a sign opposite to its $\beta$-derivative for a reason that is now visible: a higher $\mu$ is a faster phase and a higher pressure, a longer $\beta$ is a lower temperature and a lower pressure.
+**What is established.** Four things. First, the identification is exact in the corpus's letters, and it is a *reading* of the energy slot rather than a new equation: the phase's temporal gradient is the energy per particle, its spatial gradient is the momentum. Second, $\mu$ is derived and not postulated, so the count of independent data at an event stays at three. Third, the dimensionless combination $\beta\omega_\mu$ is the twist of the thermal circle's boundary condition, and with $\beta=\frac{1}{2\pi T}$ it is $\frac{\mu_{\mathrm{chm}}}{T}$ — the standard exponent, obtained as a number of turns. Fourth, Gibbs–Duhem's $\mu$-derivative has a sign opposite to its $\beta$-derivative for a reason that is now visible: a higher $\mu$ is a faster phase and a higher pressure, a longer $\beta$ is a lower temperature and a lower pressure.
 
 The identification is general; the count is the scalar column's. $\mu_{\mathrm{chm}}=-\partial_{t'}S$ is a statement about a phase, so it applies wherever the word has one — and a word with several phases has several potentials. The matrix rung's word carries four diagonal phases and therefore four chemical potentials, which is the chemical-potential row of [The Rung Dictionary](the-lagrangian-of-a-model-four-declarations-fix-one-density.html); the count three that this article justifies is the one-component column's. A reader who needs the multi-component case reads the four potentials as the same identification applied four times, and the reason the count still adds no independent field is unchanged: each potential is a rate of a phase, not a field.
 
@@ -67,7 +67,7 @@ The matrix rung, where the count is visible. At the primordial rung the word's p
 
 ## The Twist: μ as the Holonomy of the Thermal Circle
 
-The thermal circle, and what a phase does around it. At temperature $T$ the imaginary-time direction is a circle of circumference $\beta=\frac{1}{2\pi k_BT}$, a period. Transport the phase once around that circle and it does not return to itself: over the period it advances by
+The thermal circle, and what a phase does around it. At temperature $T$ the imaginary-time direction is a circle of circumference $\beta=\frac{1}{2\pi T}$, a period. Transport the phase once around that circle and it does not return to itself: over the period it advances by
 
 $$
 \theta_{\mathrm{pha}}(\tau+\beta)-\theta_{\mathrm{pha}}(\tau)=-2\pi\beta\,\mu_{\mathrm{chm}}=-\beta\omega_\mu ,
@@ -75,13 +75,13 @@ $$
 
 a pure number. So the boundary condition on the field is twisted, and the twist angle is $\beta\omega_\mu$.
 
-The same number as the Boltzmann exponent. With $\beta=\frac{1}{2\pi k_BT}$,
+The same number as the Boltzmann exponent. With $\beta=\frac{1}{2\pi T}$,
 
 $$
-\beta\omega_\mu=\frac{\mu_{\mathrm{chm}}}{k_BT},
+\beta\omega_\mu=\frac{\mu_{\mathrm{chm}}}{T},
 $$
 
-so the field is multiplied by $e^{-\mu_{\mathrm{chm}}/(k_BT)}$ on going once around. **That multiplier is the fugacity**, and the grand-canonical weight $\exp\bigl(-(E-\mu_{\mathrm{chm}}N)/(k_BT)\bigr)$ is now a statement about turns of the phase: each particle carries one turn's worth of phase, and one turn costs $-\mu_{\mathrm{chm}}/(k_BT)$ of exponent.
+so the field is multiplied by $e^{-\mu_{\mathrm{chm}}/(T)}$ on going once around. **That multiplier is the fugacity**, and the grand-canonical weight $\exp\bigl(-(E-\mu_{\mathrm{chm}}N)/(T)\bigr)$ is now a statement about turns of the phase: each particle carries one turn's worth of phase, and one turn costs $-\mu_{\mathrm{chm}}/(T)$ of exponent.
 
 The two statements of one object, and the corpus uses both. In the imaginary-time language the twist is a **holonomy**: the Matsubara frequencies are shifted, and the shift is the background connection's temporal component integrated around the circle. In the real-time language the twist is a **frequency**: the phase rotates, and $\mu$ is its rate. **Neither is more fundamental**, and the identification $\mu=-\partial_{t'}S$ is what makes them the same number.
 
@@ -127,7 +127,7 @@ It does not extend to a gauge charge without a choice. For a gauged $U(1)$ the p
 
 The chemical potential is the rate of the polar word's phase: $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_\mu$ with $\omega_\mu=-\partial_{t'}\theta_{\mathrm{pha}}$. It is the temporal component of the same gradient whose spatial components are the momentum, so it is read from the configuration and is not an independent field — which is what makes the local thermal state's count three and not four. A real field has no phase and no chemical potential, and the matrix rung has four, one per diagonal phase.
 
-Around the thermal circle the phase does not return to itself: it advances by $\beta\omega_\mu=\frac{\mu_{\mathrm{chm}}}{k_BT}$ turns, so the boundary condition is twisted and the fugacity $e^{-\mu_{\mathrm{chm}}/(k_BT)}$ is the holonomy. The imaginary-time holonomy and the real-time frequency are one number, and the pair $(\beta,\mu)$ is a circumference and a twist rather than two independent fields.
+Around the thermal circle the phase does not return to itself: it advances by $\beta\omega_\mu=\frac{\mu_{\mathrm{chm}}}{T}$ turns, so the boundary condition is twisted and the fugacity $e^{-\mu_{\mathrm{chm}}/(T)}$ is the holonomy. The imaginary-time holonomy and the real-time frequency are one number, and the pair $(\beta,\mu)$ is a circumference and a twist rather than two independent fields.
 
 Gibbs–Duhem then reads as a statement about rates: the pressure rises with both, and the apparent sign difference between the $T$ and $\beta$ derivatives is the reciprocal. Euler's relation is homogeneity of the action's density, and the mass is the zero of $\mu$ — the offset the corpus's mass wave number writes as a rate.
 
@@ -143,9 +143,9 @@ The identification gives no equation of state, no value, no new conservation law
 | $\omega_\mu=-\partial_{t'}\theta_{\mathrm{pha}}$ | The phase's frequency, in inverse seconds |
 | $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_\mu$ | The chemical potential, an energy per particle |
 | $\partial_{t'}=\partial_{r'_t}$ | The derivative with respect to the time $t'=r'_t$ |
-| $\beta=\frac{1}{2\pi k_BT}$ | The thermal period, a time; the circumference of the imaginary-time circle |
-| $\beta\omega_\mu=\frac{\mu_{\mathrm{chm}}}{k_BT}$ | The twist of the thermal circle's boundary condition; the fugacity's exponent |
-| $e^{-\mu_{\mathrm{chm}}/(k_BT)}$ | The fugacity; the phase's multiplier on one turn of the thermal circle |
+| $\beta=\frac{1}{2\pi T}$ | The thermal period, a time; the circumference of the imaginary-time circle |
+| $\beta\omega_\mu=\frac{\mu_{\mathrm{chm}}}{T}$ | The twist of the thermal circle's boundary condition; the fugacity's exponent |
+| $e^{-\mu_{\mathrm{chm}}/(T)}$ | The fugacity; the phase's multiplier on one turn of the thermal circle |
 | $2\pi\nu_m=2\pi\,m$ | The mass wave number as a rate; the rest-energy offset of $\mu_{\mathrm{chm}}$ |
 | $w_{\mathrm{fl}},p_{\mathrm{th}},s_{\mathrm{ent}},n_{\mathrm{num}}$ | Energy density, thermal pressure, entropy density, number density |
 | $n_{\mathrm{num}}=\rho_{\mathrm{num}}$ | The identification at rest, where the proper density is the number density |

@@ -123,14 +123,14 @@ The second flow therefore fails the rigidity condition in two of its families of
 The inverse temperature of this category is a time; read in the length coordinate $r'_t$, the circumference of the imaginary-time circle is the length $c\beta$. Quoted from that article, without derivation:
 
 $$
-\beta=\frac{m\,c}{2\pi\nu_m\,k_B\,T},
+\beta=\frac{m\,c}{2\pi\nu_m\,T},
 \qquad
-c\beta=\frac{c}{2\pi k_B\,T}.
+c\beta=\frac{c}{2\pi T}.
 $$
 
 The two displays are that article's, and its own check of the second was numerical at $T=7.67\times10^{-33}$, $8.45\times10^{-31}$ and $2.82\times10^{-30}$, where the ratio of the material-sector circumference to $\beta c$ came out as $1$ to twelve decimal places. This article quotes the displays and the check and derives neither.
 
-The letter is not free. $\beta$ is the inverse temperature, a time; the imaginary-time circumference in the length coordinate $r'_t$ is $c\beta$, a length, because $r'_t$ is a length in this corpus and the KMS shift is $r'_t\mapsto r'_t+i c\beta$. The form in which the inverse temperature is the action quantum divided by $k_BT$, with no $c$, belongs to a description in which the temporal coordinate is a time; here the temporal coordinate is a length, so the circumference is $c\beta$ and the factor $\frac{1}{2\pi}$ appears with the $c$ that converts the length into a time. A reader who omits that $c$ and identifies the circumference with $\beta$ has dropped the corpus's own $c$ and will find every subsequent length display off by that factor. [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html) states the same display and the same reading.
+The letter is not free. $\beta$ is the inverse temperature, a time; the imaginary-time circumference in the length coordinate $r'_t$ is $c\beta$, a length, because $r'_t$ is a length in this corpus and the KMS shift is $r'_t\mapsto r'_t+i c\beta$. The form in which the inverse temperature is the action quantum divided by $T$, with no $c$, belongs to a description in which the temporal coordinate is a time; here the temporal coordinate is a length, so the circumference is $c\beta$ and the factor $\frac{1}{2\pi}$ appears with the $c$ that converts the length into a time. A reader who omits that $c$ and identifies the circumference with $\beta$ has dropped the corpus's own $c$ and will find every subsequent length display off by that factor. [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html) states the same display and the same reading.
 
 ### Tolman's law, quoted
 
@@ -161,7 +161,7 @@ v_{\Phi,t}=ic,
 \qquad
 v_{\Phi,k}=0,
 \qquad
-\beta(x)=\frac{m\,c}{2\pi\nu_m\,k_B\,T(x)},
+\beta(x)=\frac{m\,c}{2\pi\nu_m\,T(x)},
 \qquad
 T(x)\,c(x)=\text{const},
 $$
@@ -178,7 +178,7 @@ $$
 
 where the last equality is Tolman's law differentiated. So a varying medium violates rigidity by exactly the logarithmic gradient of the Tolman temperature. That is not a defect of the spelling: it is that article's own answer, which is that the thermal structure is *global only in the limit in which $c$ is constant*, and that a varying medium carries a local and not a global equilibrium. The violation and the temperature gradient are one phenomenon, and the number in the last display is the measure of how far the state is from global equilibrium.
 
-The verdict, in one sentence. A local temperature is available, it is the pointwise period $\beta(x)=mc/(2\pi\nu_mk_BT(x))$, and the local thermal state is rigid at an event exactly where the medium is uniform there, failing by the Tolman gradient everywhere else — which is standard relativistic thermodynamics in the corpus's letters, with no framework interpretation.
+The verdict, in one sentence. A local temperature is available, it is the pointwise period $\beta(x)=mc/(2\pi\nu_mT(x))$, and the local thermal state is rigid at an event exactly where the medium is uniform there, failing by the Tolman gradient everywhere else — which is standard relativistic thermodynamics in the corpus's letters, with no framework interpretation.
 
 ### The decision the gate asks for
 
@@ -255,11 +255,11 @@ A flow that satisfies both is a uniform translation, and it is the only one. A f
 
 ## What Is Established and What Is Interpretation
 
-Established. The rigidity condition on the component spelling of the velocity, with its three consequences — a constant Lorentz factor in time, no expansion and no shear, and the acceleration locked to the rapidity gradient. The non-constraint on the vorticity, and the consequent non-rigidity of the relativistic rigid rotation. The exactness of the condition on a uniform translation and its failure on a transverse shear flow, with the numbers $0$ and $0.471\,438$. The pointwise temperature $\beta=mc/(2\pi\nu_mk_BT)$ as a length, quoted from that article together with its numerical check. Tolman's law $Tc=\text{const}$ and the check $T=8.45\times10^{-31}$ at $c=1$ against $T=5.63\times10^{-31}$ at $c=1.5$, quoted. The verification by substitution that a fluid at rest in the local frame satisfies the six purely spatial components identically and the four temporal ones exactly when the medium is uniform at the event, and the identification of the violation in a varying medium with the logarithmic gradient of the Tolman temperature.
+Established. The rigidity condition on the component spelling of the velocity, with its three consequences — a constant Lorentz factor in time, no expansion and no shear, and the acceleration locked to the rapidity gradient. The non-constraint on the vorticity, and the consequent non-rigidity of the relativistic rigid rotation. The exactness of the condition on a uniform translation and its failure on a transverse shear flow, with the numbers $0$ and $0.471\,438$. The pointwise temperature $\beta=mc/(2\pi\nu_mT)$ as a length, quoted from that article together with its numerical check. Tolman's law $Tc=\text{const}$ and the check $T=8.45\times10^{-31}$ at $c=1$ against $T=5.63\times10^{-31}$ at $c=1.5$, quoted. The verification by substitution that a fluid at rest in the local frame satisfies the six purely spatial components identically and the four temporal ones exactly when the medium is uniform at the event, and the identification of the violation in a varying medium with the logarithmic gradient of the Tolman temperature.
 
 Interpretation. That the rigidity condition, the pointwise period and the Tolman law together constitute *covariant local equilibrium* in this framework. The three are standard relativistic thermodynamics; what the interpretation adds is the claim that the letters of this category are a faithful transcription of them, and that claim is the article's, not the physics'.
 
-Not claimed. That a pointwise metric exists — that article's answer is that the thermal structure is a pointwise period and not a pointwise metric, and this article adopts that answer and does not reopen it. That the mechanical form and the thermal form coincide in the flat frame — they do not, and the difference is stated. That the rigidity condition determines the temperature — it does not, and the division of labour is stated. That the corpus's $\beta$ is the action quantum over $k_BT$ — it is not, and the difference is a factor of $c$.
+Not claimed. That a pointwise metric exists — that article's answer is that the thermal structure is a pointwise period and not a pointwise metric, and this article adopts that answer and does not reopen it. That the mechanical form and the thermal form coincide in the flat frame — they do not, and the difference is stated. That the rigidity condition determines the temperature — it does not, and the division of labour is stated. That the corpus's $\beta$ is the action quantum over $T$ — it is not, and the difference is a factor of $c$.
 
 ## Summary
 
@@ -271,7 +271,7 @@ $$
 
 written on the component spelling of the velocity element, with the index low and the derivative the algebra's own. It is the vanishing of the symmetric part of the velocity's gradient, and it has three consequences: the Lorentz factor does not vary in time, the spatial current density has neither expansion nor shear, and the flow's acceleration is locked to the rapidity gradient so that a static rigid flow is inertial. Vorticity is unconstrained, but the relativistic rigid rotation fails the acceleration condition, so the only global rigid flow in the flat frame is a uniform translation. The condition was checked at one event with central differences of step $10^{-6}$: a uniform translation gave a residual of exactly $0$ in all sixteen entries, and the transverse shear flow gave $0.471\,438$ at the spatial pair, matching $\partial_{r_x}(\gamma v_y)$ computed independently, while satisfying the acceleration pair exactly.
 
-The pointwise temperature of [The Local Thermal Structure: k_B as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html) is $\beta=mc/(2\pi\nu_mk_BT)$, an imaginary-time circumference and therefore a length, with $c\beta=mc^{2}/(2\pi\nu_mk_BT)$ for the material sector's circumference; both are quoted, with that article's check at $7.67\times10^{-33}$, $8.45\times10^{-31}$ and $2.82\times10^{-30}$. Tolman's law is quoted as $Tc=\text{const}$, so $T\propto1/c\propto n$, with that article's two-point check $T_0=8.45\times10^{-31}$ at $c=1$ and $T=5.63\times10^{-31}$ at $c=1.5$. A fluid at rest in the local frame satisfies the six purely spatial components of the rigidity condition identically, and the four components that carry the temporal slot are $2i\partial_{\imath} c$: they vanish where the medium is uniform and in a varying medium the condition fails by $i c\,\partial\ln c/\partial r_{\imath}=-i c\,\partial\ln T/\partial r_{\imath}$, the logarithmic gradient of the Tolman temperature. The medium therefore admits local and not global equilibrium, which is that article's own answer.
+The pointwise temperature of [The Local Thermal Structure: k_B as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html) is $\beta=mc/(2\pi\nu_mT)$, an imaginary-time circumference and therefore a length, with $c\beta=mc^{2}/(2\pi\nu_mT)$ for the material sector's circumference; both are quoted, with that article's check at $7.67\times10^{-33}$, $8.45\times10^{-31}$ and $2.82\times10^{-30}$. Tolman's law is quoted as $Tc=\text{const}$, so $T\propto1/c\propto n$, with that article's two-point check $T_0=8.45\times10^{-31}$ at $c=1$ and $T=5.63\times10^{-31}$ at $c=1.5$. A fluid at rest in the local frame satisfies the six purely spatial components of the rigidity condition identically, and the four components that carry the temporal slot are $2i\partial_{\imath} c$: they vanish where the medium is uniform and in a varying medium the condition fails by $i c\,\partial\ln c/\partial r_{\imath}=-i c\,\partial\ln T/\partial r_{\imath}$, the logarithmic gradient of the Tolman temperature. The medium therefore admits local and not global equilibrium, which is that article's own answer.
 
 The verdict on the gate is that a local temperature is available, and that the pointwise thermal state is rigid at the events where the medium is uniform and fails the condition by the Tolman gradient at the rest. It is a pointwise period on the field of states and not a pointwise metric, as that article establishes; this article adopts that answer and does not reopen it. The mechanical form of the condition is the one the flat frame can carry, and the thermal form — the Killing property of $v_{\Phi,\imath}/T$ — belongs to the curved bookkeeping of [Curved-Spacetime KMS and Modular Flow](curved-spacetime-kms-and-modular-flow.html), where the lapse supplies the Christoffel term the flat frame lacks.
 
@@ -298,8 +298,8 @@ The verdict on the gate is that a local temperature is available, and that the p
 | $\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ | Three-velocity |
 | $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ | Vorticity, the antisymmetric half of the gradient |
 | $\partial_{\imath} v_{\Phi,\jmath}+\partial_{\jmath} v_{\Phi,\imath}$ | Rigidity, the symmetric half of the gradient |
-| $\beta=\frac{m\,c}{2\pi\nu_m\,k_B\,T}$ | Inverse temperature: the imaginary-time circumference, a length |
-| $c\beta=\frac{c}{2\pi k_B\,T}$ | The same circumference in the material sector's units |
+| $\beta=\frac{m\,c}{2\pi\nu_m\,T}$ | Inverse temperature: the imaginary-time circumference, a length |
+| $c\beta=\frac{c}{2\pi T}$ | The same circumference in the material sector's units |
 | $T$ | Temperature |
 | $T\,c=\text{const}$ | Tolman's law in the corpus's letters, so $T\propto1/c\propto n$ |
 | $c=1/\sqrt{\epsilon\mu}$ | Local speed of light, the medium's scale |

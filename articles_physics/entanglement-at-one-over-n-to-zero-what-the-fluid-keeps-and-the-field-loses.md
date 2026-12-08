@@ -22,7 +22,7 @@ $$
 \boxed{\;
 5\ \text{variables per point}:\ n,\ \mathbf u,\ \varepsilon;
 \qquad
-S=-k_B\int n\ln n
+S=-\int n\ln n
 \;}
 $$
 
@@ -110,7 +110,7 @@ numbers, both called entropy, and only one of them is deleted by the projection.
 
 The surviving entropy is the Boltzmann functional, and its form says what the description retains.
 
-**The functional.** $S=-k_B\int n\ln n$ is the Boltzmann entropy of a distribution with density $n$. It counts the
+**The functional.** $S=-\int n\ln n$ is the Boltzmann entropy of a distribution with density $n$. It counts the
 configurations consistent with the five variables.
 
 **What it counts.** It counts the one-particle information: how the particles are distributed in space and momentum.
@@ -160,11 +160,11 @@ cold, slowly varying systems it is small; for atomic states it is not.
 
 **How many bits.** The Boltzmann functional's size says how much the description retains, and the number is worth computing once.
 
-**The formula.** For a gas, $S=Nk_B[\tfrac52-\ln(n\lambda^{3})]$ with $\lambda$ the thermal wavelength. It is
+**The formula.** For a gas, $S=N[\tfrac52-\ln(n\lambda^{3})]$ with $\lambda$ the thermal wavelength. It is
 extensive in $N$.
 
 **The number.** For one mole of a gas at room temperature and atmospheric pressure, $S\approx1.09\times10^{25}$.
-Dividing by $k_B\ln2$ gives about $1.6\times10^{25}$ bits.
+Dividing by $\ln2$ gives about $1.6\times10^{25}$ bits.
 
 **What those bits are.** They are the one-particle distribution's bits: which particle is in which cell of phase
 space. They are not the entanglement bits between particles.

@@ -205,7 +205,7 @@ There is no contradiction because the two statements quantify over different cla
 
 ### The Thermal Faces
 
-Two further interpretations belong to the same split and are not new bridges. The material and informational ledgers are exchanged by the central $i$, which reverses the norm; the temperature is the thermodynamic rate at which one ledger is converted into the other, and erasure is the non-invertible operation that pays the price in the material ledger, $k_BT\log2$ per bit. The arrow that orders the exchange is the split of the acting monoid into the invertibles and non-invertibles, not the central $i$, which is invertible. Both are thermodynamic interpretations of the split; neither adds a fifth kind to the catalogue.
+Two further interpretations belong to the same split and are not new bridges. The material and informational ledgers are exchanged by the central $i$, which reverses the norm; the temperature is the thermodynamic rate at which one ledger is converted into the other, and erasure is the non-invertible operation that pays the price in the material ledger, $T\log2$ per bit. The arrow that orders the exchange is the split of the acting monoid into the invertibles and non-invertibles, not the central $i$, which is invertible. Both are thermodynamic interpretations of the split; neither adds a fifth kind to the catalogue.
 
 ## Limits
 

@@ -9,10 +9,10 @@ Maxwell's demon is a being who watches the molecules of a gas, sorts the fast on
 
 This article works the demon's cycle through the biquaternion framework. The demon's device uses both of the framework's sectors, and the accounting between them is the whole content of the paradox. The **gas** is a material system: its energy is carried by the material sector $\mathbb{B}_{\Phi}$ as the timelike component of a four-vector. The **record** is an informational state: it is an element of the sector $\mathbb{B}_{\Psi}$, a classical bit in a pointer basis, and its information content is the entropy functional of the companion article *Coarse-Graining and the Biquaternion Entropy Functional*, a function of the sector's biquaternion norm. The demon's three operations are then the framework's three operations: a **correlation** step, which creates the mutual information between gas and record at no cost to the total entropy and belongs to the algebra's reversible class; a **feedback** step, also reversible, which converts the correlation into work; and an **erasure** step, which is the non-unital channel of the companion article *Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form* and is the only irreversible operation of the three.
 
-The accounting is exact in the ideal case and losing in every other. If the record is a perfect record of the gas, the extractable work is $k_BT\log2$ and the erasure cost is $k_BT\log2$, so the net work of the cycle is zero: the demon breaks even and no more. If the record is imperfect, with error probability $e$, the extractable work is bounded by $k_BT\,I$ with the mutual information $I = \log 2 - H_2(e)$, while the erasure still costs the full $k_BT\log2$ of the record; the cycle then **loses** at least $k_BT\,H_2(e)$ per run. The demon's failure is quantitative and monotone in its noise. The general statement is
+The accounting is exact in the ideal case and losing in every other. If the record is a perfect record of the gas, the extractable work is $T\log2$ and the erasure cost is $T\log2$, so the net work of the cycle is zero: the demon breaks even and no more. If the record is imperfect, with error probability $e$, the extractable work is bounded by $T\,I$ with the mutual information $I = \log 2 - H_2(e)$, while the erasure still costs the full $T\log2$ of the record; the cycle then **loses** at least $T\,H_2(e)$ per run. The demon's failure is quantitative and monotone in its noise. The general statement is
 
 $$
-W_{\rm net} \;\le\; k_BT\left(I - H(D)\right) \;\le\; 0 ,
+W_{\rm net} \;\le\; T\left(I - H(D)\right) \;\le\; 0 ,
 $$
 
 where $H(D)$ is the entropy of the demon's memory and $I$ is its mutual information with the gas; since $I \le H(D)$, the bracket is never positive.
@@ -116,31 +116,31 @@ There are therefore two irreversible steps available in the cycle — the regist
 The feedback step converts the correlation into work. For the Szilard engine in step 2, the particle occupies one half of the box with certainty once the record is definite, and the isothermal expansion from $V/2$ to $V$ against the piston does
 
 $$
-\boxed{\;W_{\rm ext} = \int_{V/2}^{V} P\,dV = k_BT\int_{V/2}^{V}\frac{dV}{V} = k_BT\log 2 = 0.6931471806\,k_BT\;}
+\boxed{\;W_{\rm ext} = \int_{V/2}^{V} P\,dV = T\int_{V/2}^{V}\frac{dV}{V} = T\log 2 = 0.6931471806\,T\;}
 $$
 
-of work on the piston, using the ideal-gas relation $P = k_BT/V$ for one particle. The numerical value is that of $\log 2$ in units of $k_BT$. The gas returns to its initial macrostate at the end, so its entropy change over the cycle is zero and its internal energy is unchanged; the work comes from the bath's heat, absorbed during the expansion.
+of work on the piston, using the ideal-gas relation $P = T/V$ for one particle. The numerical value is that of $\log 2$ in units of $T$. The gas returns to its initial macrostate at the end, so its entropy change over the cycle is zero and its internal energy is unchanged; the work comes from the bath's heat, absorbed during the expansion.
 
 The entropy balance of the step is exact. During the isothermal expansion the entropy of the one-particle gas rises by
 
 $$
-\delta S_{\rm gas} = k_B\log\frac{V}{V/2} = k_B\log 2 ,
+\delta S_{\rm gas} = \log\frac{V}{V/2} = \log 2 ,
 $$
 
-and the heat absorbed from the bath is $\mathcal{Q} = T\,\delta S_{\rm gas} = k_BT\log2$, so the bath's entropy falls by $k_B\log2$ and the total of gas and bath is unchanged. The work delivered to the piston is exactly the heat absorbed, $W_{\rm ext} = \mathcal{Q}$, because the internal energy of an ideal gas is unchanged at fixed temperature. Nothing in this step is irreversible, and the bound is saturated.
+and the heat absorbed from the bath is $\mathcal{Q} = T\,\delta S_{\rm gas} = T\log2$, so the bath's entropy falls by $\log2$ and the total of gas and bath is unchanged. The work delivered to the piston is exactly the heat absorbed, $W_{\rm ext} = \mathcal{Q}$, because the internal energy of an ideal gas is unchanged at fixed temperature. Nothing in this step is irreversible, and the bound is saturated.
 
 ### The General Bound
 
 For an imperfect record the extractable work is less. The standard result for measurement-feedback processes — the Sagawa–Ueda bound — is
 
 $$
-W_{\rm ext} \;\le\; -\delta F_{\rm gas} + k_BT\,I ,
+W_{\rm ext} \;\le\; -\delta F_{\rm gas} + T\,I ,
 $$
 
-where $I$ is the mutual information established by the measurement and $\delta F_{\rm gas}$ the change of the free energy of the gas. For the isothermal expansion the internal energy of the ideal gas is unchanged, so $-\delta F_{\rm gas} = k_BT\,\delta S_{\rm gas}$, and in that case the bound may equally be written $W_{\rm ext} \le k_BT(I + \delta S_{\rm gas})$. For the cyclic engine the gas returns to its initial macrostate, so $\delta F_{\rm gas} = 0$ and
+where $I$ is the mutual information established by the measurement and $\delta F_{\rm gas}$ the change of the free energy of the gas. For the isothermal expansion the internal energy of the ideal gas is unchanged, so $-\delta F_{\rm gas} = T\,\delta S_{\rm gas}$, and in that case the bound may equally be written $W_{\rm ext} \le T(I + \delta S_{\rm gas})$. For the cyclic engine the gas returns to its initial macrostate, so $\delta F_{\rm gas} = 0$ and
 
 $$
-\boxed{\;W_{\rm ext} \;\le\; k_BT\,I\;}.
+\boxed{\;W_{\rm ext} \;\le\; T\,I\;}.
 $$
 
 The bound is saturated by a quasistatic feedback that uses all the correlation. For a record with error probability $e$ — the demon's bit agrees with the gas with probability $1-e$ — the mutual information is
@@ -149,7 +149,7 @@ $$
 I = \log 2 - H_2(e), \qquad H_2(e) = -e\log e - (1-e)\log(1-e),
 $$
 
-which is verified numerically: $I(0) = \log 2 = 0.6931472$, $I(0.1) = 0.3680642$, $I(0.5) = 0$. A perfect demon extracts $k_BT\log2$; a maximally noisy demon extracts nothing.
+which is verified numerically: $I(0) = \log 2 = 0.6931472$, $I(0.1) = 0.3680642$, $I(0.5) = 0$. A perfect demon extracts $T\log2$; a maximally noisy demon extracts nothing.
 
 ### The Gas as a Coarse-Grained Description
 
@@ -174,10 +174,10 @@ $$
 \mathcal{E}_{\vec u} : \tilde{Ϛ}_{\Psi,D} \longmapsto \tilde\Pi_{\mathrm{id},1}(\vec u),
 $$
 
-the non-unital channel of the companion article *Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form*, whose entropy debit on the memory is $\delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi,D})$ and whose material cost is at least $k_BT\,\mathcal{S}(\tilde{Ϛ}_{\Psi,D})$. For the ideal demon the record is a full bit, $\mathcal{S}(\tilde{Ϛ}_{\Psi,D}) = \log 2$, so
+the non-unital channel of the companion article *Landauer's Principle and the Material–Informational Exchange in Biquaternionic Form*, whose entropy debit on the memory is $\delta\mathcal{S} = -\mathcal{S}(\tilde{Ϛ}_{\Psi,D})$ and whose material cost is at least $T\,\mathcal{S}(\tilde{Ϛ}_{\Psi,D})$. For the ideal demon the record is a full bit, $\mathcal{S}(\tilde{Ϛ}_{\Psi,D}) = \log 2$, so
 
 $$
-\boxed{\;W_{\rm erase} \;\ge\; k_BT\log 2\;}.
+\boxed{\;W_{\rm erase} \;\ge\; T\log 2\;}.
 $$
 
 ### The Net Work
@@ -186,7 +186,7 @@ Collect the terms. The cycle is closed, so the work extracted minus the work spe
 
 $$
 W_{\rm net} = W_{\rm ext} - W_{\rm erase}
-\;\le\; k_BT\,I - k_BT\,H(D) ,
+\;\le\; T\,I - T\,H(D) ,
 $$
 
 where $H(D) = \mathcal{S}(\tilde{Ϛ}_{\Psi,D})$ is the entropy of the memory. Since the memory's entropy is at least its correlation with the gas,
@@ -198,14 +198,14 @@ $$
 with equality exactly when the record is a deterministic function of the gas — a perfect copy, or its complement — so that there is no residual uncertainty in the record once the gas is known. Therefore
 
 $$
-\boxed{\;W_{\rm net} \;\le\; k_BT\left(I - H(D)\right) \;\le\; 0\;}.
+\boxed{\;W_{\rm net} \;\le\; T\left(I - H(D)\right) \;\le\; 0\;}.
 $$
 
 The demon never gains. Three regimes make the accounting concrete.
 
-- **Perfect demon** ($e = 0$): $I = H(D) = \log 2$, so $W_{\rm ext} = W_{\rm erase} = k_BT\log2$ and $W_{\rm net} = 0$. The cycle is reversible and breaks even.
-- **Noisy demon** ($0 < e < \tfrac{1}{2}$): $I = \log2 - H_2(e) < \log2 = H(D)$, so $W_{\rm net}\le -k_BT\,H_2(e) < 0$. The demon loses, and loses more the noisier it is. At $e = 0.1$ the guaranteed loss is $0.3250830\,k_BT$ per run.
-- **Useless demon** ($e = \tfrac{1}{2}$): $I = 0$, so $W_{\rm net}\le -k_BT\log2$; the demon pays the erasure and extracts nothing.
+- **Perfect demon** ($e = 0$): $I = H(D) = \log 2$, so $W_{\rm ext} = W_{\rm erase} = T\log2$ and $W_{\rm net} = 0$. The cycle is reversible and breaks even.
+- **Noisy demon** ($0 < e < \tfrac{1}{2}$): $I = \log2 - H_2(e) < \log2 = H(D)$, so $W_{\rm net}\le -T\,H_2(e) < 0$. The demon loses, and loses more the noisier it is. At $e = 0.1$ the guaranteed loss is $0.3250830\,T$ per run.
+- **Useless demon** ($e = \tfrac{1}{2}$): $I = 0$, so $W_{\rm net}\le -T\log2$; the demon pays the erasure and extracts nothing.
 
 The general bound is the modern form of the demon's resolution: the extractable work is bounded by the mutual information, the erasure cost is bounded below by the memory's entropy, and the second is never smaller than the first.
 
@@ -216,12 +216,12 @@ The whole cycle can be written as a work-and-heat ledger, one row per step. For 
 | Step | Sector touched | Work done by the device | Heat exchanged with the bath |
 |---|---|---|---|
 | Correlation (measurement) | $\mathbb{B}_{\Psi}$ (record) | $0$ | $0$ |
-| Feedback (isothermal expansion) | $\mathbb{B}_{\Phi}$ (gas, bath) | $+k_BT\log 2$ | $-k_BT\log 2$ (absorbed) |
+| Feedback (isothermal expansion) | $\mathbb{B}_{\Phi}$ (gas, bath) | $+T\log 2$ | $-T\log 2$ (absorbed) |
 | Restoration | $\mathbb{B}_{\Phi}$ | $0$ | $0$ |
-| Erasure | $\mathbb{B}_{\Psi}$ (record) | $-k_BT\log 2$ | $+k_BT\log 2$ (released) |
+| Erasure | $\mathbb{B}_{\Psi}$ (record) | $-T\log 2$ | $+T\log 2$ (released) |
 | **Total** | | $\mathbf{0}$ | $\mathbf{0}$ |
 
-The work extracted in the feedback is exactly returned in the erasure, and the heat absorbed during the expansion is exactly released during the reset, so the bath returns to its initial state. The correlation step is thermodynamically free: the joint state of gas and record is unchanged in entropy by the measurement, because the record's marginal entropy is paid for by the correlation rather than by the bath. For the noisy demon the feedback row delivers only $k_BT(\log2 - H_2(e))$ while the erasure row still costs $k_BT\log2$, so the total work is $-k_BT\,H_2(e)$ and the deficit is released as extra heat. The two-sector ledger is the bookkeeping that the demon cannot evade.
+The work extracted in the feedback is exactly returned in the erasure, and the heat absorbed during the expansion is exactly released during the reset, so the bath returns to its initial state. The correlation step is thermodynamically free: the joint state of gas and record is unchanged in entropy by the measurement, because the record's marginal entropy is paid for by the correlation rather than by the bath. For the noisy demon the feedback row delivers only $T(\log2 - H_2(e))$ while the erasure row still costs $T\log2$, so the total work is $-T\,H_2(e)$ and the deficit is released as extra heat. The two-sector ledger is the bookkeeping that the demon cannot evade.
 
 ### The Alternative Accounting
 
@@ -233,12 +233,12 @@ The cycle fails for a structural reason, and the framework states it exactly. Th
 
 | Step | Algebra | Reversible? | Work | Entropy change of the sector touched |
 |---|---|---|---|---|
-| Correlation (measure) | reversible permutation (rotor class) | yes | $0$ | record: $+k_B\log2$, offset by the correlation |
-| Feedback | reversible step (rotor class) | yes | $\le k_BT I$ | gas: $+k_B\log2$; bath: $-k_B\log2$ |
+| Correlation (measure) | reversible permutation (rotor class) | yes | $0$ | record: $+\log2$, offset by the correlation |
+| Feedback | reversible step (rotor class) | yes | $\le T I$ | gas: $+\log2$; bath: $-\log2$ |
 | Registration (if charged) | idempotent projection $Ξ_{\vec u}$ | no | $\ge 0$ | record: $\ge 0$ |
-| Erasure (standard charge) | non-unital reset $\mathcal{E}_{\vec u}$ | no | $\ge k_BT H(D)$ | memory: $-k_BH(D)$; bath: $+k_BH(D)$ |
+| Erasure (standard charge) | non-unital reset $\mathcal{E}_{\vec u}$ | no | $\ge T H(D)$ | memory: $-H(D)$; bath: $+H(D)$ |
 
-Each entry is the change of the object the row touches, and the reversible rows balance exactly within themselves: the gas gains what the bath loses, and the memory's debit is the bath's credit. At the close of the cycle the gas and the record have returned to their initial states, so the net entropy produced is the bath's own, $-k_B\,I + k_B\,H(D)$: it vanishes for the ideal cycle, where $I = H(D) = \log2$, and equals $k_BH_2(e)$ for the noisy demon, which must dump the shortfall as extra heat. Two entries carry a qualification. The gas's $+k_B\log2$ in the feedback row is a **coarse-grained** increase: the demon's description of the gas is the two-basis operator description "which half", and it is the entropy of that description which rises as the accessible volume widens, while the gas bit's marginal state in $\mathbb{B}_{\Psi}$ — the maximally mixed state — is the same before and after, and the fine-grained (Gibbs) entropy of the gas is conserved by the underlying Hamiltonian evolution, as in the companion article *Coarse-Graining and the Biquaternion Entropy Functional*. The record's $+k_B\log2$ in the correlation row is likewise a marginal entropy, and it is returned as the correlation, so that the joint entropy of gas and record is unchanged by the copy.
+Each entry is the change of the object the row touches, and the reversible rows balance exactly within themselves: the gas gains what the bath loses, and the memory's debit is the bath's credit. At the close of the cycle the gas and the record have returned to their initial states, so the net entropy produced is the bath's own, $-I + H(D)$: it vanishes for the ideal cycle, where $I = H(D) = \log2$, and equals $H_2(e)$ for the noisy demon, which must dump the shortfall as extra heat. Two entries carry a qualification. The gas's $+\log2$ in the feedback row is a **coarse-grained** increase: the demon's description of the gas is the two-basis operator description "which half", and it is the entropy of that description which rises as the accessible volume widens, while the gas bit's marginal state in $\mathbb{B}_{\Psi}$ — the maximally mixed state — is the same before and after, and the fine-grained (Gibbs) entropy of the gas is conserved by the underlying Hamiltonian evolution, as in the companion article *Coarse-Graining and the Biquaternion Entropy Functional*. The record's $+\log2$ in the correlation row is likewise a marginal entropy, and it is returned as the correlation, so that the joint entropy of gas and record is unchanged by the copy.
 
 The reversible steps are the demon's power: they create and consume the correlation at no cost to the total entropy, and they have a vanishing Lyapunov spectrum, because a permutation of the joint classical states and a rotor conjugation are both isometries of the description they act on. The irreversible steps are its price: they are contractions, they lower the memory's entropy without returning what they remove to the description itself, and they produce entropy once the compensating environment is included. The demon's entire scheme would work if the record could be reused forever — if the cycle could close with reversible steps alone. It cannot, because the record must be made definite and must be reset, and both are contractions. That is the content of the paradox in this algebra: **the informational sector can hold a correlation reversibly, and it cannot dispose of one reversibly.**
 
@@ -246,7 +246,7 @@ The framework also makes plain what it does not supply. The interaction that cor
 
 ## What Is Derived and What Is Imported
 
-**Derived from the algebra.** The representation of the demon's record as a classical state $\tilde{Ϛ}_{\Psi,D} = p_+\tilde\Pi_{\mathrm{id},1} + p_-\tilde\Pi_{\mathrm{id},2}$ of the informational sector, with entropy $\mathcal{S}(\tilde{Ϛ}_{\Psi,D}) = h(|p_+ - p_-|)$; the identification of the reversible steps with the algebra's reversible class — the correlation as a permutation of the joint classical states and the feedback as a reversible thermodynamic step, whose single-sector representative is the rotor conjugation that preserves the biquaternion norm and has a vanishing Lyapunov spectrum; the identification of the registration step with the idempotent projection; the identification of the erasure step with the non-unital reset and its entropy debit; the sector assignment of the gas to $\mathbb{B}_{\Phi}$ and the record to $\mathbb{B}_{\Psi}$; and the final inequality $W_{\rm net}\le k_BT(I - H(D))\le0$, with the perfect demon saturating at zero and the noisy demon strictly losing. The numerical values — $\log2 = 0.6931472$ for the perfect work and cost, $I(0.1) = 0.3680642$, and the loss $0.3250830\,k_BT$ at $e=0.1$ — were checked by direct computation of the Shannon quantities.
+**Derived from the algebra.** The representation of the demon's record as a classical state $\tilde{Ϛ}_{\Psi,D} = p_+\tilde\Pi_{\mathrm{id},1} + p_-\tilde\Pi_{\mathrm{id},2}$ of the informational sector, with entropy $\mathcal{S}(\tilde{Ϛ}_{\Psi,D}) = h(|p_+ - p_-|)$; the identification of the reversible steps with the algebra's reversible class — the correlation as a permutation of the joint classical states and the feedback as a reversible thermodynamic step, whose single-sector representative is the rotor conjugation that preserves the biquaternion norm and has a vanishing Lyapunov spectrum; the identification of the registration step with the idempotent projection; the identification of the erasure step with the non-unital reset and its entropy debit; the sector assignment of the gas to $\mathbb{B}_{\Phi}$ and the record to $\mathbb{B}_{\Psi}$; and the final inequality $W_{\rm net}\le T(I - H(D))\le0$, with the perfect demon saturating at zero and the noisy demon strictly losing. The numerical values — $\log2 = 0.6931472$ for the perfect work and cost, $I(0.1) = 0.3680642$, and the loss $0.3250830\,T$ at $e=0.1$ — were checked by direct computation of the Shannon quantities.
 
 **Imported from standard thermodynamics and information theory.** The Szilard engine and its isothermal work; the Sagawa–Ueda bound on measurement-feedback work; the Landauer cost of erasure; the ideal-gas equation of state; the Clausius relation; and the definition and properties of the mutual information. These are standard, and are transcribed as such.
 
@@ -259,22 +259,22 @@ The demon's device is a loop through both sectors of the framework. The gas is m
 The cycle's four steps are the framework's operations. The **correlation** created by the measurement is a reversible permutation — the rotor class of the algebra: reversible, no work, no entropy — and it creates the mutual information $I$ between gas and record. The **registration** of a definite record is an idempotent projection, a coarse-graining. The **feedback** is a reversible step, and it extracts work bounded by
 
 $$
-W_{\rm ext} \;\le\; -\delta F_{\rm gas} + k_BT\,I ,
+W_{\rm ext} \;\le\; -\delta F_{\rm gas} + T\,I ,
 $$
 
-which for the cyclic engine, where $\delta F_{\rm gas} = 0$, reduces to $W_{\rm ext}\le k_BT\,I$. The Szilard realisation attains $W_{\rm ext} = k_BT\log2$ for a perfect record, and $I = \log2 - H_2(e) \le \log2$ for a record with error $e$. The **erasure** is a non-unital channel, the only step that lowers the memory's entropy, and it costs at least
+which for the cyclic engine, where $\delta F_{\rm gas} = 0$, reduces to $W_{\rm ext}\le T\,I$. The Szilard realisation attains $W_{\rm ext} = T\log2$ for a perfect record, and $I = \log2 - H_2(e) \le \log2$ for a record with error $e$. The **erasure** is a non-unital channel, the only step that lowers the memory's entropy, and it costs at least
 
 $$
-W_{\rm erase} \ge k_BT\,H(D) = k_BT\,\mathcal{S}(\tilde{Ϛ}_{\Psi,D}) \ge k_BT\,I .
+W_{\rm erase} \ge T\,H(D) = T\,\mathcal{S}(\tilde{Ϛ}_{\Psi,D}) \ge T\,I .
 $$
 
 The net work of the closed cycle is therefore
 
 $$
-W_{\rm net} \le k_BT\left(I - H(D)\right) \le 0,
+W_{\rm net} \le T\left(I - H(D)\right) \le 0,
 $$
 
-with equality for the perfect demon, which breaks even at $k_BT\log2$ extracted and $k_BT\log2$ spent, and a strict loss $k_BT\,H_2(e)$ for the noisy demon. The demon's reversible steps create and consume the correlation for free; its irreversible steps — registration, when the record is not already definite, and erasure in every case — are where the cost appears. The informational sector can hold a correlation reversibly and cannot dispose of one reversibly, and that asymmetry is the demon's defeat.
+with equality for the perfect demon, which breaks even at $T\log2$ extracted and $T\log2$ spent, and a strict loss $T\,H_2(e)$ for the noisy demon. The demon's reversible steps create and consume the correlation for free; its irreversible steps — registration, when the record is not already definite, and erasure in every case — are where the cost appears. The informational sector can hold a correlation reversibly and cannot dispose of one reversibly, and that asymmetry is the demon's defeat.
 
 ## Summary of Notation
 
@@ -298,10 +298,10 @@ with equality for the perfect demon, which breaks even at $k_BT\log2$ extracted 
 | $I(G\!:\!D) = H(G)+H(D)-H(G,D)$ | Mutual information of gas and record |
 | $I = \log 2 - H_2(e)$ | Mutual information of a record with error $e$ |
 | $H_2(e) = -e\log e - (1-e)\log(1-e)$ | Binary entropy of the error |
-| $W_{\rm ext} \le -\delta F_{\rm gas} + k_BT\,I$ | Sagawa–Ueda bound; $W_{\rm ext}\le k_BT I$ for the closed cycle |
-| $W_{\rm ext} = k_BT\log 2$ | Szilard work (one perfect bit) |
-| $W_{\rm erase} \ge k_BT\,H(D)$ | Erasure cost (Landauer) |
-| $W_{\rm net} \le k_BT(I - H(D)) \le 0$ | Demon's net work (second law restored) |
+| $W_{\rm ext} \le -\delta F_{\rm gas} + T\,I$ | Sagawa–Ueda bound; $W_{\rm ext}\le T I$ for the closed cycle |
+| $W_{\rm ext} = T\log 2$ | Szilard work (one perfect bit) |
+| $W_{\rm erase} \ge T\,H(D)$ | Erasure cost (Landauer) |
+| $W_{\rm net} \le T(I - H(D)) \le 0$ | Demon's net work (second law restored) |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
 

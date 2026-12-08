@@ -100,7 +100,7 @@ $$
 The **heat capacity** is a fluctuation. Differentiating $E$ at fixed spectrum,
 
 $$
-C=\frac{\partial E}{\partial T}=k_B\,\beta^2\,\mathrm{Var}(\tilde H_\Psi),
+C=\frac{\partial E}{\partial T}=\beta^2\,\mathrm{Var}(\tilde H_\Psi),
 \qquad
 \mathrm{Var}(\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}(\tilde{H}_\Psi^2)^{*})-\big(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})\big)^2 .
 $$
@@ -111,7 +111,7 @@ $$
 \mathrm{Var}(\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde{H}_\Psi^2)-\big(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})\big)^2=|\vec h_\Psi|^2\,\mathrm{sech}^2x .
 $$
 
-Hence $C=x^2\mathrm{sech}^2x$ in units of $k_B$: the two-level **Schottky heat capacity**. It is non-negative because a variance is, and it vanishes at both ends of the temperature range, with a maximum $C_{\max}=0.439229$ at $x=1.199679$, the root of $x\tanh x=1$. The framework adds nothing to the value; it supplies the route, since both $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$ and $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}(\tilde{H}_\Psi^2)^{*})$ are scalar extractions.
+Hence $C=x^2\mathrm{sech}^2x$: the two-level **Schottky heat capacity**. It is non-negative because a variance is, and it vanishes at both ends of the temperature range, with a maximum $C_{\max}=0.439229$ at $x=1.199679$, the root of $x\tanh x=1$. The framework adds nothing to the value; it supplies the route, since both $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$ and $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}(\tilde{H}_\Psi^2)^{*})$ are scalar extractions.
 
 **Numerical check on an independently chosen case.** Take $h_t=0.4$, $\vec h_\Psi=(0.5,0.2,-0.6)$, $\beta=0.8$. Then $|\vec h_\Psi|=0.8062258$, $x=0.6449806$, and the eigenvalues are $h_t\pm|\vec h_\Psi|=1.2062258$ and $-0.4062258$. The Hermitian form gives,
 
@@ -156,16 +156,16 @@ One caveat belongs here. The functional $\mathcal F$ is defined where $\log\tild
 
 ## Legendre Structure and Thermodynamic Identities
 
-The thermodynamic potentials are not independent; they are Legendre transforms of one another, with $\log Z$ as the generating function. With $\beta=1/(k_BT)$ the inverse temperature,
+The thermodynamic potentials are not independent; they are Legendre transforms of one another, with $\log Z$ as the generating function. With $\beta=1/(T)$ the inverse temperature,
 
 $$
 A(\beta):=\log Z,\qquad
 E=-\frac{\partial A}{\partial\beta},\qquad
-S=k_B\left(A+\beta E\right)=k_B\left(A-\beta\frac{\partial A}{\partial\beta}\right),\qquad
+S=A+\beta E=A-\beta\frac{\partial A}{\partial\beta},\qquad
 F=-\frac{A}{\beta}=E-TS.
 $$
 
-The first two say that $A$ and $S$ are Legendre conjugates in the variables $\beta$ and $E$: from $S=k_B(A+\beta E)$ and $E=-\partial A/\partial\beta$ one finds
+The first two say that $A$ and $S$ are Legendre conjugates in the variables $\beta$ and $E$: from $S=A+\beta E$ and $E=-\partial A/\partial\beta$ one finds
 
 $$
 \frac{\partial S}{\partial E}=\beta,
@@ -292,7 +292,7 @@ Cooling a system whose splitting is a milli-unit into the regime where $S$ has v
 
 The framework adds an **interpretation** with three components.
 
-First, the computational spine is algebraic: the partition function, every thermal average, the entropy, and the heat capacity are obtained by extracting a scalar part from a product of $\mathbb{B}_{\Psi}$ elements, and the only factor that is not algebraic is the $2$ that counts the two levels. The variance form of the heat capacity, $C=k_B\beta^2[2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde{H}_\Psi^2)-(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*}))^2]$, shows the interpretation at work.
+First, the computational spine is algebraic: the partition function, every thermal average, the entropy, and the heat capacity are obtained by extracting a scalar part from a product of $\mathbb{B}_{\Psi}$ elements, and the only factor that is not algebraic is the $2$ that counts the two levels. The variance form of the heat capacity, $C=\beta^2[2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde{H}_\Psi^2)-(2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*}))^2]$, shows the interpretation at work.
 
 Second, the state is geometric: the Gibbs state is the point $\vec s_{\Psi}=-\tanh(\beta|\vec h_\Psi|)\vec u_\Psi$ in the Bloch ball, and temperature traverses the ball from its centre toward its boundary.
 
@@ -331,13 +331,13 @@ The framework reproduces standard thermodynamics and claims no new law. Its addi
 | $r_x=\beta|\vec h_\Psi|$ | Thermal parameter |
 | $N=\tfrac14(1-|\vec s_{\Psi}|^{2})=\tfrac14\operatorname{sech}^{2}x$ | Quaternionic norm of the state; $N=0$ at the pure states, $N=\tfrac14$ at the centre |
 | $E=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=h_t-|\vec h_\Psi|\tanh r_x$ | Internal energy |
-| $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=\log2+\log\cosh x-x\tanh x$ | Entropy (units of $k_B$) |
+| $S=-2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi})=\log2+\log\cosh x-x\tanh x$ | Entropy |
 | $F=E-S/\beta=h_t-(\log2+\log\cosh x)/\beta$ | Free energy |
-| $C=\partial E/\partial T=k_B\beta^2\mathrm{Var}(\tilde H_\Psi)=r_x^2\mathrm{sech}^2x$ | Heat capacity (Schottky form) |
+| $C=\partial E/\partial T=\beta^2\mathrm{Var}(\tilde H_\Psi)=r_x^2\mathrm{sech}^2x$ | Heat capacity (Schottky form) |
 | $A(\beta)=\log Z$, $S=A+\beta E$, $F=E-TS$ | Legendre structure |
 | $H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi,\beta}=\beta(\tilde H_\Psi-Fe_t)$ | Modular Hamiltonian (in $\mathbb{B}_{\Psi}$) |
 | $F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t')$ | KMS boundary relation |
-| $\beta=1/(k_BT)$ | Inverse temperature |
+| $\beta=1/(T)$ | Inverse temperature |
 
 ## Further Reading
 

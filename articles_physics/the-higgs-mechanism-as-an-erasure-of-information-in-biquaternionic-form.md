@@ -220,7 +220,7 @@ The formal structure is shared — a preferred subalgebra, an idempotent-looking
 
 ### The Landauer Comparison
 
-The word erasure has a precise meaning in the thermodynamics of computation, and it is worth drawing the comparison explicitly. **Landauer's principle** states that the erasure of one bit of information in a system in contact with a heat bath at temperature $T$ dissipates at least $k_B T\ln2$ of heat: erasing a record has a thermodynamic cost, because the information must go somewhere.
+The word erasure has a precise meaning in the thermodynamics of computation, and it is worth drawing the comparison explicitly. **Landauer's principle** states that the erasure of one bit of information in a system in contact with a heat bath at temperature $T$ dissipates at least $T\ln2$ of heat: erasing a record has a thermodynamic cost, because the information must go somewhere.
 
 The Higgs mechanism's erasure does not incur that cost, and the reason is the article's thesis. The object erased is a **redundant coordinate**, not a record. A redundant coordinate is not the kind of thing that must go somewhere; it was never a physical degree of freedom, and the "erasure" of a redundant coordinate is a change of description, not a physical process. What the mechanism does to the physical degrees of freedom is to **re-encode** them: the longitudinal mode is physical and exists in both descriptions, as the absorbed Goldstone mode before the choice of representative and as the third polarization after it. Re-encoding is reversible and costs no heat. The apparent paradox — a continuous label erased at no thermodynamic cost — dissolves once the label is identified as a coordinate along an orbit rather than a bit of record.
 
@@ -295,7 +295,7 @@ This distinguishes the mechanism from the two neighbours. Unlike confinement, wh
 | $2+2 = 1+3$ | Degree-of-freedom balance; conservation |
 | $S(\tilde{Ϛ}_{\Psi,1}\|\tilde{Ϛ}_{\Psi,2})$ | Relative entropy; invariant under the re-encoding |
 | $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$, $|\vec s_{\Psi}|\leq1$ | State of the informational sector (Bloch ball) |
-| $k_BT\ln2$ | Landauer cost of erasing a physical bit (not incurred here) |
+| $T\ln2$ | Landauer cost of erasing a physical bit (not incurred here) |
 | $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*}) = 2\langle\tilde{Ϛ}_{\Psi},\tilde H_\Psi\rangle_{*}$ | Trace reading of the Hermitian form; $2\,\mathrm{Sc}(e_t) = 2$ |
 | $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |

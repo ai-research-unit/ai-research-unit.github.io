@@ -3,51 +3,51 @@
 ----> <a href="../articles_physics/the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The thermal state is the Gibbs trace over the promoted Fock space, $Z=\mathrm{Tr}\,e^{-H/k_BT}$, and with the photon's two polarisations and the pair's two spin states counted it gives $\varepsilon_\gamma=(8\pi^{5}/15)(k_BT)^{4}$, $p_\gamma=\varepsilon_\gamma/3$, and $n_{e^{-}}=n_{e^{+}}\Longrightarrow\mu=0$. One temperature governs two statistics, and the trace is what defines both.
+**Claim.** The thermal state is the Gibbs trace over the promoted Fock space, $Z=\mathrm{Tr}\,e^{-H/T}$, and with the photon's two polarisations and the pair's two spin states counted it gives $\varepsilon_\gamma=(8\pi^{5}/15)(T)^{4}$, $p_\gamma=\varepsilon_\gamma/3$, and $n_{e^{-}}=n_{e^{+}}\Longrightarrow\mu=0$. One temperature governs two statistics, and the trace is what defines both.
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Load-Bearing Ideas
 
 ### 1. The trace and its factorisation
 
-The thermal state is $\rho=Z^{-1}e^{-H/k_BT}$ with $Z=\mathrm{Tr}\,e^{-H/k_BT}$, and every expectation is $\mathrm{Tr}(\rho\,\mathcal O)$; the two statistics enter through the trace's basis, bosons with $+$ and fermions with $-$. Because $H=\sum_r\omega_r n_r$ and the modes are independent, the trace factorises into a product of geometric series:
+The thermal state is $\rho=Z^{-1}e^{-H/T}$ with $Z=\mathrm{Tr}\,e^{-H/T}$, and every expectation is $\mathrm{Tr}(\rho\,\mathcal O)$; the two statistics enter through the trace's basis, bosons with $+$ and fermions with $-$. Because $H=\sum_r\omega_r n_r$ and the modes are independent, the trace factorises into a product of geometric series:
 
 $$
-Z_{\mathrm B}=\prod_r\bigl(1-e^{-\omega_r/k_BT}\bigr)^{-1},
+Z_{\mathrm B}=\prod_r\bigl(1-e^{-\omega_r/T}\bigr)^{-1},
 \qquad
-Z_{\mathrm F}=\prod_r\bigl(1+e^{-\omega_r/k_BT}\bigr),
+Z_{\mathrm F}=\prod_r\bigl(1+e^{-\omega_r/T}\bigr),
 \qquad
-\langle n_r\rangle_{\mathrm B}=\frac{1}{e^{\omega_r/k_BT}-1},
+\langle n_r\rangle_{\mathrm B}=\frac{1}{e^{\omega_r/T}-1},
 \qquad
-\langle n_r\rangle_{\mathrm F}=\frac{1}{e^{(\omega_r-\mu)/k_BT}+1}.
+\langle n_r\rangle_{\mathrm F}=\frac{1}{e^{(\omega_r-\mu)/T}+1}.
 $$
 
 Taking the logarithm turns the product into a sum and differentiating turns the sum into the occupation. The two occupation numbers are the whole thermal content of the statistics, and the rest is a sum over modes:
 
 | quantity | boson | fermion |
 |---|---|---|
-| $\log Z_r$ | $-\log(1-e^{-\omega/k_BT})$ | $+\log(1+e^{-\omega/k_BT})$ |
-| $\langle n_r\rangle$ | $(e^{\omega/k_BT}-1)^{-1}$ | $(e^{\omega/k_BT}+1)^{-1}$ |
-| $\langle n_r\rangle$ at $\omega\ll k_BT$ | $k_BT/\omega$ | $1/2$ |
-| $\langle n_r\rangle$ at $\omega\gg k_BT$ | $e^{-\omega/k_BT}$ | $e^{-\omega/k_BT}$ |
+| $\log Z_r$ | $-\log(1-e^{-\omega/T})$ | $+\log(1+e^{-\omega/T})$ |
+| $\langle n_r\rangle$ | $(e^{\omega/T}-1)^{-1}$ | $(e^{\omega/T}+1)^{-1}$ |
+| $\langle n_r\rangle$ at $\omega\ll T$ | $T/\omega$ | $1/2$ |
+| $\langle n_r\rangle$ at $\omega\gg T$ | $e^{-\omega/T}$ | $e^{-\omega/T}$ |
 
 ### 2. The pressure, and the KMS condition
 
-The pressure is the volume derivative at fixed temperature, $p=k_BT\,\partial\log Z/\partial V$. A massless mode has $\omega=ck$ with $k\propto V^{-1/3}$, so $\partial\omega/\partial V=-\omega/(3V)$ and
+The pressure is the volume derivative at fixed temperature, $p=T\,\partial\log Z/\partial V$. A massless mode has $\omega=ck$ with $k\propto V^{-1/3}$, so $\partial\omega/\partial V=-\omega/(3V)$ and
 
 $$
 p=-\sum_r\langle n_r\rangle\frac{\partial\omega_r}{\partial V}=\frac{1}{3V}\sum_r\omega_r\langle n_r\rangle=\frac{\varepsilon}{3}.
 $$
 
-The factor $\frac13$ is therefore not an assumed equation of state for radiation: it is the scaling of a massless mode's energy with the volume, and a massive mode changes it. The KMS condition states the same state differently: its correlators are periodic in imaginary time with period $h/(k_BT)$, which at $T=7.673\times10^{-33}$ is $1.30\times10^{32}$.
+The factor $\frac13$ is therefore not an assumed equation of state for radiation: it is the scaling of a massless mode's energy with the volume, and a massive mode changes it. The KMS condition states the same state differently: its correlators are periodic in imaginary time with period $h/(T)$, which at $T=7.673\times10^{-33}$ is $1.30\times10^{32}$.
 
 ### 3. The photon gas
 
 Two polarisations, $\omega=k$, and one state per unit cell give
 
 $$
-\varepsilon_\gamma=2\int\mathrm d^{3}p\frac{p}{e^{p/k_BT}-1}
-=\frac{8\pi^{5}}{15}(k_BT)^{4}
+\varepsilon_\gamma=2\int\mathrm d^{3}p\frac{p}{e^{p/T}-1}
+=\frac{8\pi^{5}}{15}(T)^{4}
 =aT^{4},
 \qquad
 a=1.632\times10^{2} .
@@ -56,7 +56,7 @@ $$
 The coefficient is $\pi^2/15$ written with $h$: the $8\pi^5/15$ is $\pi^2/15$ times $(2\pi)^3$, the conversion from angular measure to cycles, using $\int_0^\infty x^3\mathrm dx/(e^x-1)=\pi^4/15$. The pressure is $\varepsilon_\gamma/3$, the massless gas's equation of state and the same tracelessness as the Maxwell stress. With $\int x^2\mathrm dx/(e^x-1)=2\zeta(3)$, the number is
 
 $$
-n_\gamma=16\pi\zeta(3)(k_BT)^{3}=1.349\times10^{-96}\left(\frac{T}{2.816\times10^{-33}}\right)^{3} ,
+n_\gamma=16\pi\zeta(3)(T)^{3}=1.349\times10^{-96}\left(\frac{T}{2.816\times10^{-33}}\right)^{3} ,
 $$
 
 not conserved — the photon is its own antiparticle and $\mu_\gamma=0$ — so it is a function of $T$. The entropy is $s_\gamma=4\varepsilon_\gamma/(3T)=4aT^3/3$, and $\varepsilon_\gamma/s_\gamma=3T/4$, which at $7.673\times10^{-33}$ is $5.744\times10^{-33}$ or $5.751\times10^{-33}$ per unit entropy.
@@ -71,15 +71,15 @@ not conserved — the photon is its own antiparticle and $\mu_\gamma=0$ — so i
 
 ### 4. The pair plasma
 
-Electrons and positrons each have two spin states, with $\mu_{e^-}=-\mu_{e^+}=\mu$. Neutrality, $n_{e^-}-n_{e^+}=0$, reads $n(\mu)=n(-\mu)$; since $n(\mu)$ is strictly increasing — its integrand's derivative in $\mu$ is positive — this forces $\mu=0$. With a background of ions the condition is $n_{e^-}-n_{e^+}=n_{\mathrm{ion}}$ and fixes a non-zero $\mu$. In the massless limit at $\mu=0$ each species has $n=12\pi\zeta(3)(k_BT)^{3}$, which is $\frac34$ of the photon's number, and $\varepsilon=\frac78\frac{\pi^2}{15}(k_BT)^4$ per species, because the Fermi integrals carry $1-2^{-2}=\frac34$ and $1-2^{-3}=\frac78$. The pair total is $\frac74\varepsilon_\gamma=1.75\,aT^4$, with $p=\varepsilon/3$. Below the threshold the pairs annihilate: $2m_e=3.340\times10^{-23}$ is $3.351\times10^{-23}$ if all the energy is thermal, but suppression begins at $k_BT=m_e=1.670\times10^{-23}$ because the tail supplies the second half. The mass correction is
+Electrons and positrons each have two spin states, with $\mu_{e^-}=-\mu_{e^+}=\mu$. Neutrality, $n_{e^-}-n_{e^+}=0$, reads $n(\mu)=n(-\mu)$; since $n(\mu)$ is strictly increasing — its integrand's derivative in $\mu$ is positive — this forces $\mu=0$. With a background of ions the condition is $n_{e^-}-n_{e^+}=n_{\mathrm{ion}}$ and fixes a non-zero $\mu$. In the massless limit at $\mu=0$ each species has $n=12\pi\zeta(3)(T)^{3}$, which is $\frac34$ of the photon's number, and $\varepsilon=\frac78\frac{\pi^2}{15}(T)^4$ per species, because the Fermi integrals carry $1-2^{-2}=\frac34$ and $1-2^{-3}=\frac78$. The pair total is $\frac74\varepsilon_\gamma=1.75\,aT^4$, with $p=\varepsilon/3$. Below the threshold the pairs annihilate: $2m_e=3.340\times10^{-23}$ is $3.351\times10^{-23}$ if all the energy is thermal, but suppression begins at $T=m_e=1.670\times10^{-23}$ because the tail supplies the second half. The mass correction is
 
 $$
-n=n_0\left[1-\frac{\ln 2}{3\zeta(3)}\left(\frac{m_e}{k_BT}\right)^{2}\right],
+n=n_0\left[1-\frac{\ln 2}{3\zeta(3)}\left(\frac{m_e}{T}\right)^{2}\right],
 \qquad
 \frac{\ln 2}{3\zeta(3)}=0.192 ,
 $$
 
-so at $k_BT=2m_e$ the density is low by $0.192/4=4.8$ per cent. Freeze-out occurs at $k_BT\sim m_e/20\approx8.169\times10^{-25}$, where $e^{-20}=2.06\times10^{-9}$, leaving about one pair per $10^9$ photons.
+so at $T=2m_e$ the density is low by $0.192/4=4.8$ per cent. Freeze-out occurs at $T\sim m_e/20\approx8.169\times10^{-25}$, where $e^{-20}=2.06\times10^{-9}$, leaving about one pair per $10^9$ photons.
 
 ### 5. The mixture
 
@@ -98,7 +98,7 @@ $$
 | $e^{+}$ | $2$ | $\frac78$ | $1.75$ |
 | total | $6$ | — | $5.5$ |
 
-Below $k_BT\ll m_e$ the pairs are gone and $g_*=2$; the transition is not a jump but the Boltzmann suppression of the two fermion lines. That the temperature is one is a rate statement: at $k_BT=3.268\times10^{-23}$ the photon density is $n_\gamma=2.1\times10^{-66}$, the annihilation cross section is $\pi r_e^2=8.35\times10^{125}$, and the rate $n\langle\sigma v\rangle$ is of order $1.35\times10^{-26}$ against an expansion rate of order $1.35\times10^{-43}$.
+Below $T\ll m_e$ the pairs are gone and $g_*=2$; the transition is not a jump but the Boltzmann suppression of the two fermion lines. That the temperature is one is a rate statement: at $T=3.268\times10^{-23}$ the photon density is $n_\gamma=2.1\times10^{-66}$, the annihilation cross section is $\pi r_e^2=8.35\times10^{125}$, and the rate $n\langle\sigma v\rangle$ is of order $1.35\times10^{-26}$ against an expansion rate of order $1.35\times10^{-43}$.
 
 ### 6. The degenerate limit: two numbers where one was enough
 
@@ -114,7 +114,7 @@ And the gap is sharper here than one rung down: the Fock space **knows the spin*
 
 ### 7. What second quantisation changes, and the anomaly's residue
 
-The classical gas has no exclusion and no stimulated emission; the trace has both, and the two occupations are the difference. A classical Maxwell gas would have $n_\gamma$ independent of $T$, while the trace ties it to $T$ through $\mu_\gamma=0$. Normal ordering removes the zero-point sum, so the vacuum energy is zero by convention and the thermal energy is the excitation's; a different convention shifts the zero and changes nothing observable. The numbers are the trace's chemical potentials: $\mu_\gamma=0$ exactly, and $\mu_{e^-}=-\mu_{e^+}$ fixed by neutrality. The trace anomaly survives at finite temperature as a deviation of the pressure from $\varepsilon/3$ of order $\alpha^2(k_BT)^4/m^4$, the thermal Euler–Heisenberg term; at $k_BT=m_e$ its relative size is $\alpha^2=(1/137)^2=5.3\times10^{-5}$, falling as $(k_BT/m_e)^4$.
+The classical gas has no exclusion and no stimulated emission; the trace has both, and the two occupations are the difference. A classical Maxwell gas would have $n_\gamma$ independent of $T$, while the trace ties it to $T$ through $\mu_\gamma=0$. Normal ordering removes the zero-point sum, so the vacuum energy is zero by convention and the thermal energy is the excitation's; a different convention shifts the zero and changes nothing observable. The numbers are the trace's chemical potentials: $\mu_\gamma=0$ exactly, and $\mu_{e^-}=-\mu_{e^+}$ fixed by neutrality. The trace anomaly survives at finite temperature as a deviation of the pressure from $\varepsilon/3$ of order $\alpha^2(T)^4/m^4$, the thermal Euler–Heisenberg term; at $T=m_e$ its relative size is $\alpha^2=(1/137)^2=5.3\times10^{-5}$, falling as $(T/m_e)^4$.
 
 ## What the Article Does Not Claim
 
@@ -126,11 +126,11 @@ The classical gas has no exclusion and no stimulated emission; the trace has bot
 
 ## Five-Sentence Summary
 
-1. The thermal state is $\rho=Z^{-1}e^{-H/k_BT}$ over the promoted Fock space, and $H=\sum\omega_r n_r$ factorises the trace into Bose and Fermi geometric series.
-2. The pressure is $\varepsilon/3$ because a massless mode's energy scales as $V^{-1/3}$, and the KMS period is $h/(k_BT)=1.30\times10^{32}$ at $7.673\times10^{-33}$.
+1. The thermal state is $\rho=Z^{-1}e^{-H/T}$ over the promoted Fock space, and $H=\sum\omega_r n_r$ factorises the trace into Bose and Fermi geometric series.
+2. The pressure is $\varepsilon/3$ because a massless mode's energy scales as $V^{-1/3}$, and the KMS period is $h/(T)=1.30\times10^{32}$ at $7.673\times10^{-33}$.
 3. The photon gas has $\varepsilon_\gamma=aT^4$ with $a=1.632\times10^{2}$, $n_\gamma=1.349\times10^{-96}(T/2.816\times10^{-33})^3$ and $\mu_\gamma=0$.
 4. The pair plasma has $\mu=0$ by neutrality and, per species, $\frac34$ of the photon's number and $\frac78$ of its energy, so the pair totals $1.75\,aT^4$.
-5. The mixture has $g_*=5.5$ and $\varepsilon=2.75\,aT^4$, with the trace anomaly's residue of order $\alpha^2(k_BT)^4/m^4$.
+5. The mixture has $g_*=5.5$ and $\varepsilon=2.75\,aT^4$, with the trace anomaly's residue of order $\alpha^2(T)^4/m^4$.
 
 ## One-Sentence Version
 
@@ -140,4 +140,4 @@ The Gibbs trace over the promoted Fock space gives a photon gas with two polaris
 
 - The derivations of the Bose and Fermi products, the full KMS discussion, the integral evaluations, the entropy derivation, the freeze-out and Boltzmann-tail details, the vacuum-energy and second-quantisation discussion in full, the checks list, the summary of notation, the summary, and the further reading.
 
-Kept: the boxed trace, density and neutrality; the factorisation with $Z_{\mathrm B}$, $Z_{\mathrm F}$ and both occupations plus the comparison table; $p=\varepsilon/3$ from $\partial\omega/\partial V=-\omega/(3V)$ and the KMS period; $aT^4$, $a=1.632\times10^{2}$, $n_\gamma$ and the present-universe table; the neutrality proof, $\frac34$ and $\frac78$, the threshold, the $0.192$ mass correction and the $e^{-20}$ freeze-out; $g_*=5.5$, the species table and the $10^{17}$-against-$1.35\times10^{-43}$ rate; and the trace anomaly's $\alpha^2(k_BT)^4/m^4$.
+Kept: the boxed trace, density and neutrality; the factorisation with $Z_{\mathrm B}$, $Z_{\mathrm F}$ and both occupations plus the comparison table; $p=\varepsilon/3$ from $\partial\omega/\partial V=-\omega/(3V)$ and the KMS period; $aT^4$, $a=1.632\times10^{2}$, $n_\gamma$ and the present-universe table; the neutrality proof, $\frac34$ and $\frac78$, the threshold, the $0.192$ mass correction and the $e^{-20}$ freeze-out; $g_*=5.5$, the species table and the $10^{17}$-against-$1.35\times10^{-43}$ rate; and the trace anomaly's $\alpha^2(T)^4/m^4$.

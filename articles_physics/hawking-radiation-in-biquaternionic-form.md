@@ -13,7 +13,7 @@ $$
 T =\frac{\kappa}{2\pi},
 $$
 
-where $\kappa$ is the **surface gravity** of the horizon and the action of one radian of phase is $\frac{1}{2\pi}$; $k_B$ is the Boltzmann constant. For the Schwarzschild horizon $\kappa=1/(4GM)$, so
+where $\kappa$ is the **surface gravity** of the horizon and the action of one radian of phase is $\frac{1}{2\pi}$; Boltzmann\'s constant is one. For the Schwarzschild horizon $\kappa=1/(4GM)$, so
 
 $$
 T_{\mathrm H} =\frac{1}{8\pi G M},

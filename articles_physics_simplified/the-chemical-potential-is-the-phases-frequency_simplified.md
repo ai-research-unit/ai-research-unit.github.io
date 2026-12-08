@@ -47,19 +47,19 @@ The count is the scalar column's. The identification is general — a word with 
 
 ### 3. The twist: $\mu$ is the holonomy of the thermal circle
 
-At temperature $T$ the imaginary-time direction is a circle of circumference $\beta=\frac{1}{2\pi k_BT}$ ($k_B$ Boltzmann's constant). Transport the phase once around that circle and it does not return to itself:
+At temperature $T$ the imaginary-time direction is a circle of circumference $\beta=\frac{1}{2\pi T}$ ($k_B$ Boltzmann's constant). Transport the phase once around that circle and it does not return to itself:
 
 $$
 \theta_{\mathrm{pha}}(\tau+\beta)-\theta_{\mathrm{pha}}(\tau)=-2\pi\beta\mu_{\mathrm{chm}}=-\beta\omega_\mu ,
 $$
 
-a pure number, so the boundary condition on the field is twisted, with twist angle $\beta\omega_\mu$. With $\beta=\frac{1}{2\pi k_BT}$,
+a pure number, so the boundary condition on the field is twisted, with twist angle $\beta\omega_\mu$. With $\beta=\frac{1}{2\pi T}$,
 
 $$
-\beta\omega_\mu=\frac{\mu_{\mathrm{chm}}}{k_BT},
+\beta\omega_\mu=\frac{\mu_{\mathrm{chm}}}{T},
 $$
 
-so the field is multiplied by $e^{-\mu_{\mathrm{chm}}/(k_BT)}$ on going once around — that multiplier is the fugacity, and the grand-canonical weight $\exp(-(E-\mu_{\mathrm{chm}}N)/(k_BT))$ becomes a statement about turns of the phase: each particle carries one turn's worth of phase, and one turn costs $-\mu_{\mathrm{chm}}/(k_BT)$ of exponent. The two statements of one object: in imaginary time the twist is a holonomy — Matsubara frequencies shifted by the background connection's temporal component around the circle; in real time a frequency — the phase rotating at rate $\mu$. Neither is more fundamental, and the identification $\mu=-\partial_{t'}S$ is what makes them the same number. So a local thermal state is specified by one period and one twist: $\beta$ and $\mu$ are the length and the holonomy of the same circle, not two independent thermodynamic fields — a point has no circle, but it carries the period and twist of its own imaginary-time neighbourhood. A reader who thinks of $\mu$ as a density-like field will over-count the local data; one who thinks of it as a twist will count three.
+so the field is multiplied by $e^{-\mu_{\mathrm{chm}}/(T)}$ on going once around — that multiplier is the fugacity, and the grand-canonical weight $\exp(-(E-\mu_{\mathrm{chm}}N)/(T))$ becomes a statement about turns of the phase: each particle carries one turn's worth of phase, and one turn costs $-\mu_{\mathrm{chm}}/(T)$ of exponent. The two statements of one object: in imaginary time the twist is a holonomy — Matsubara frequencies shifted by the background connection's temporal component around the circle; in real time a frequency — the phase rotating at rate $\mu$. Neither is more fundamental, and the identification $\mu=-\partial_{t'}S$ is what makes them the same number. So a local thermal state is specified by one period and one twist: $\beta$ and $\mu$ are the length and the holonomy of the same circle, not two independent thermodynamic fields — a point has no circle, but it carries the period and twist of its own imaginary-time neighbourhood. A reader who thinks of $\mu$ as a density-like field will over-count the local data; one who thinks of it as a twist will count three.
 
 ### 4. Gibbs–Duhem read as a statement about rates
 
@@ -87,13 +87,13 @@ Two statements, one potential: Euler and Gibbs–Duhem are not independent — t
 
 1. The chemical potential is the rate of the polar word's phase, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_\mu$, the temporal component of the same gradient whose spatial components are the momentum.
 2. It is therefore derived and not postulated — a real field has $\mu=0$, no change of it is possible at fixed configuration, and the matrix rung simply repeats the identification four times for four diagonal phases.
-3. Around the thermal circle the phase advances by $-\beta\omega_\mu=-\mu_{\mathrm{chm}}/(k_BT)$, so the boundary condition is twisted and the fugacity is the holonomy, making $(\beta,\mu)$ a circumference and a twist rather than two independent fields.
+3. Around the thermal circle the phase advances by $-\beta\omega_\mu=-\mu_{\mathrm{chm}}/(T)$, so the boundary condition is twisted and the fugacity is the holonomy, making $(\beta,\mu)$ a circumference and a twist rather than two independent fields.
 4. Gibbs–Duhem reads as rates — $n_{\mathrm{num}}=\partial p_{\mathrm{th}}/\partial\mu_{\mathrm{chm}}>0$ at fixed $T$, $s_{\mathrm{ent}}=-(\beta/T)\partial p_{\mathrm{th}}/\partial\beta$ with $\partial p_{\mathrm{th}}/\partial\beta<0$ — while Euler's relation is homogeneity, saturating at $w_{\mathrm{fl}}=3p_{\mathrm{th}}$ for radiation and carrying the mass as $\mu$'s rest-energy offset $m$.
 5. The identification gives no equation of state, no value, no new conservation law, no sign convention and no gauge extension without a choice — it gives the object, and the object is a derivative.
 
 ## One-Sentence Version
 
-The chemical potential is the phase's frequency — the temporal partner of the guidance relation $\vec v=\vec\nabla_\Phi S/m$ — hence a derived quantity, a twist of the thermal circle equal to $\mu_{\mathrm{chm}}/(k_BT)$, and an object that constrains nothing beyond what the field already fixes.
+The chemical potential is the phase's frequency — the temporal partner of the guidance relation $\vec v=\vec\nabla_\Phi S/m$ — hence a derived quantity, a twist of the thermal circle equal to $\mu_{\mathrm{chm}}/(T)$, and an object that constrains nothing beyond what the field already fixes.
 
 ## What This Simplification Omits
 

@@ -95,10 +95,10 @@ Local equilibrium ties the two together, and the tie is the source of the spin-r
 $$
 \mu_{\mathrm{eq},\mathrm{spn}}=\frac{f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}}{2},
 \qquad
-P_{\mathrm{pol}}=\tanh\left(\frac{\mu_{\mathrm{eq},\mathrm{spn}}}{k_B T}\right),
+P_{\mathrm{pol}}=\tanh\left(\frac{\mu_{\mathrm{eq},\mathrm{spn}}}{T}\right),
 $$
 
-with $\omega_{\mathrm{vrt},\mathrm{mag}}$ the magnitude of the rotation vector and $P_{\mathrm{pol}}$ the polarization of one element. At $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=6.454\times10^{-22}$ and $k_BT=4.901\times10^{-21}$ the polarization is $0.065\,738$, so a rotation fast by hadronic standards polarizes the fluid only weakly; at $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=2.151\times10^{-21}$ the polarization is $0.215\,946$. The relation is the equilibrium one and is used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation.
+with $\omega_{\mathrm{vrt},\mathrm{mag}}$ the magnitude of the rotation vector and $P_{\mathrm{pol}}$ the polarization of one element. At $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=6.454\times10^{-22}$ and $T=4.901\times10^{-21}$ the polarization is $0.065\,738$, so a rotation fast by hadronic standards polarizes the fluid only weakly; at $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=2.151\times10^{-21}$ the polarization is $0.215\,946$. The relation is the equilibrium one and is used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation.
 
 With the polarization and the vorticity both present, the energy density gains
 
@@ -177,7 +177,7 @@ $$
 \qquad\text{when }\omega_{k\jmath}\neq\omega_{\mathrm{eq},k\jmath},
 $$
 
-and the inequality is the statement that the two sides are different objects rather than two values of one. The left side is the derivative of the equation of state along the equilibrium surface; the right side is the actual spin density, which relaxes towards that surface at its own rate. They agree only on the surface. That surface is where the measurements are: the $\Lambda$ hyperon's polarization and the spin alignment of vector mesons in a heavy-ion collision are read as the polarization the local vorticity and temperature fix, with the spin potential $\mu_{\mathrm{spn}}=\omega/(4\pi)$ and the polarization $\tanh(\mu_{\mathrm{spn}}/k_BT)$ — and away from it the same relation is a target for the relaxation and not a closure.
+and the inequality is the statement that the two sides are different objects rather than two values of one. The left side is the derivative of the equation of state along the equilibrium surface; the right side is the actual spin density, which relaxes towards that surface at its own rate. They agree only on the surface. That surface is where the measurements are: the $\Lambda$ hyperon's polarization and the spin alignment of vector mesons in a heavy-ion collision are read as the polarization the local vorticity and temperature fix, with the spin potential $\mu_{\mathrm{spn}}=\omega/(4\pi)$ and the polarization $\tanh(\mu_{\mathrm{spn}}/T)$ — and away from it the same relation is a target for the relaxation and not a closure.
 
 ### Why the closure fails
 
@@ -229,7 +229,7 @@ Interpretation, and marked as such. That the spin element is $\tfrac{1}{4\pi}$ t
 
 A spin fluid has two intensive variables. The spin potential $\mu_{\mathrm{spn}}$ is conjugate to the spin polarization, whose element is the rotor's generator conjugated into the fluid's frame, $\tilde S_{\Psi,k}=\tfrac{1}{4\pi}\tilde u_{\mathrm r}\tilde e_{k\jmath}\tilde u_{\mathrm r}^{\natural}\omega_{k\jmath}$, with the six components $\omega_{k\jmath}$ antisymmetric and every index low. The first law gains one term, $dw_{\mathrm{fl}}=Tds_{\mathrm{ent}}+\mu_{\mathrm{chm}}d\rho_{\mathrm{num}}+\tfrac12\omega_{k\jmath}dS_{\Psi,k,k\jmath}$, and the equation of state gains one argument.
 
-Rotational flow and spin gradients couple. The vorticity $\omega_{\mathrm{vrt},\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ is not the polarization, and in equilibrium $\mu_{\mathrm{eq},\mathrm{spn}}=f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}/2$ with $P_{\mathrm{pol}}=\tanh(\mu_{\mathrm{eq},\mathrm{spn}}/k_BT)$, which is $0.065\,738$ at $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=6.454\times10^{-22}$ and $0.215\,946$ at $2.151\times10^{-21}$ for $k_BT=4.901\times10^{-21}$. The spin-rotation energy is $e_{\mathrm{rot}}=-\tfrac12\omega_{\mathrm{vrt},k\jmath}S_{\Psi,k,k\jmath}$ and the spin gradient contributes to the stress.
+Rotational flow and spin gradients couple. The vorticity $\omega_{\mathrm{vrt},\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ is not the polarization, and in equilibrium $\mu_{\mathrm{eq},\mathrm{spn}}=f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}/2$ with $P_{\mathrm{pol}}=\tanh(\mu_{\mathrm{eq},\mathrm{spn}}/T)$, which is $0.065\,738$ at $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=6.454\times10^{-22}$ and $0.215\,946$ at $2.151\times10^{-21}$ for $T=4.901\times10^{-21}$. The spin-rotation energy is $e_{\mathrm{rot}}=-\tfrac12\omega_{\mathrm{vrt},k\jmath}S_{\Psi,k,k\jmath}$ and the spin gradient contributes to the stress.
 
 Spin diffusion is $J_{\Psi,\mathrm{spn},k}=-\kappa_{\mathrm{spn}}\partial_{\imath}\mu_{\mathrm{spn}}$, with the production $\sigma_{\mathrm{ent,spn}}=T^{-1}\kappa_{\mathrm{spn}}(\partial_{\imath}\mu_{\mathrm{spn}})(\partial_{\imath}\mu_{\mathrm{spn}})\ge0$, real by the inherited declaration. Spin relaxation drives the polarization to its equilibrium value on the time scale $\tau_{\mathrm{spn}}$; with $\tau_{\mathrm{spn}}=1.234\times10^{19}$ the surviving fraction is $0.367\,879$ after $1.234\times10^{19}$ and $4.540\times10^{-5}$ after $1.234\times10^{20}$.
 

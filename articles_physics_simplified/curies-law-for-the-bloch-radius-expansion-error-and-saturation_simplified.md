@@ -12,10 +12,10 @@
 Expanding $\tanh\Theta=\Theta-\Theta^{3}/3+\dots$,
 
 $$
-\lvert\vec s_{\Psi}\rvert=\frac{\lvert\vec h_{\Psi}\rvert}{k_BT}\Bigl(1-\frac{\Theta^{2}}{3}+\dots\Bigr) ,
+\lvert\vec s_{\Psi}\rvert=\frac{\lvert\vec h_{\Psi}\rvert}{T}\Bigl(1-\frac{\Theta^{2}}{3}+\dots\Bigr) ,
 $$
 
-so the leading term is $\lvert\vec h_{\Psi}\rvert/(k_BT)$ ($k_B$ the Boltzmann constant, $T$ the temperature) and the relative error of the linear approximation is $\Theta^{2}/3$.
+so the leading term is $\lvert\vec h_{\Psi}\rvert/(T)$ ($T$ the temperature; Boltzmann\'s constant is one) and the relative error of the linear approximation is $\Theta^{2}/3$.
 
 | $\Theta$ | $\lvert\vec s_{\Psi}\rvert$ | measured $1-r/\Theta$ | $\Theta^{2}/3$ | ratio |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ Negative temperature: the radius is even in $\beta$, since $\lvert\vec s_{\Psi}\
 The carrier is a single qubit, so $J=\tfrac12$ (the spin) is fixed and the Curie constant is fixed. At the same saturation moment $\mu$,
 
 $$
-C_{1/2}=\frac{\mu^{2}}{k_B},\qquad C_{\mathrm{cl}}=\frac{\mu^{2}}{3k_B},\qquad \frac{C_{1/2}}{C_{\mathrm{cl}}}=3 ,
+C_{1/2}=\mu^{2},\qquad C_{\mathrm{cl}}=\frac{\mu^{2}}{3},\qquad \frac{C_{1/2}}{C_{\mathrm{cl}}}=3 ,
 $$
 
 the slopes at the origin being exact — $\mathrm{d}\tanh\Theta/\mathrm{d}\Theta=1$ and $\mathrm{d}L/\mathrm{d}u=\tfrac13$ at $u=0$ — so the ratio is $3$ exactly. Three is $(J+1)/J$ at $J=\tfrac12$, the classical result being the $J\to\infty$ limit of $J(J+1)/3$. With the same saturation and the same Curie constant the two laws are $\tanh\Theta$ and $L(3\Theta)$ with $L(u)=\coth u-1/u$; they differ by $0.002016$ at $\Theta=0.2$, $0.023992$ at $0.5$, $0.089958$ at $1$, $0.130682$ at $2$. The framework reproduces Curie's law exactly and the classical curve only as $\Theta\to0$; the two-level system saturates faster, as it must, having only two levels to fill — a reader who wants the Langevin curve wants a spin the algebra does not carry, a statement about the carrier, not the temperature.
