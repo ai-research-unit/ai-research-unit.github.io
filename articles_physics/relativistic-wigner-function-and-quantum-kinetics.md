@@ -125,7 +125,7 @@ $$
 -\frac{\partial V}{\partial r_{\imath}}\frac{\partial W}{\partial p_{\imath}}=0 .
 $$
 
-The rule is the polar form's, the same one that gives $E=-\partial S_{\tilde\Xi}/\partial r'_t$ there. With $c=1$ the length coordinate is the time and the factor is one, so a reinstated factor is a division by one and the drift speed is the polar form's velocity.
+The rule is the polar form's, the same one that gives $E=-\partial S_{\tilde\Xi}/\partial r'_t$ there. With the speed one the length coordinate is the time and the factor is one, so a reinstated factor is a division by one and the drift speed is the polar form's velocity.
 
 ### On the mass shell, and off it
 

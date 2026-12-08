@@ -141,7 +141,7 @@ $$
 \tilde{F} = i\vec E - \vec B,
 $$
 
-so that $\vec E$ is the imaginary vector part and $\vec B = \mu\vec H$ the real vector part up to the factor $c$. The rotation rate of a charge $ϙ$ in this field is
+so that $\vec E$ is the imaginary vector part and $\vec B = \mu\vec H$ the real vector part up to the factor of the speed. The rotation rate of a charge $ϙ$ in this field is
 
 $$
 \boxed{\;\vec\Omega_{\mathrm{LT}} = -\frac{ϙ}{m}\left(i\vec E + \vec B\right) = -\frac{ϙ}{m}\,\tilde{F}^{*}\;}

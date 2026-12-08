@@ -145,7 +145,7 @@ The interior of a black hole has a perfectly good coordinate volume on any given
 
 2. The first law's geometric conjugate to $\kappa$ is $\delta A$. The intensive quantity the horizon carries is the surface gravity $\kappa$, and the first law pairs it with the variation of the area, $(\kappa/8\pi G)\,\delta A$. There is no $\kappa\,\delta V$ term. The first law therefore singles out the area as the geometric variable conjugate to the horizon's temperature, and the entropy is the accumulation of that conjugate: $dS=(\delta A)/(4G)$ follows from $T\,dS=(\kappa/8\pi G)\,dA$ together with $T=\kappa/2\pi$.
 
-3. Dimensions leave no other choice. With $c$, $G$ and the action constant all one, the only dimensionless combination linear in the horizon's own geometry is the area itself, $A$. A dimensionless entropy assembled from the horizon data must therefore be $S=\alpha\,A$ for a pure number $\alpha$, and the number is fixed to $1/4$ by reason 2. There is no corresponding dimensionless "volume per Planck volume" that is a state function, by reason 1.
+3. Dimensions leave no other choice. With $G$ and the action constant all one, the only dimensionless combination linear in the horizon's own geometry is the area itself, $A$. A dimensionless entropy assembled from the horizon data must therefore be $S=\alpha\,A$ for a pure number $\alpha$, and the number is fixed to $1/4$ by reason 2. There is no corresponding dimensionless "volume per Planck volume" that is a state function, by reason 1.
 
 4. The Euclidean section localises the entropy at the horizon. The Euclidean Schwarzschild (or Kerr–Newman) section is a "cigar"; the Euclidean time circle shrinks to a point at the horizon, a **codimension-two** locus. The on-shell gravitational action's horizon contribution is a boundary term at that locus and is proportional to its area; differentiating the resulting free energy with respect to the temperature gives $S=A/4G$ (Gibbons and Hawking). This is the same Euclidean computation the Hawking article used to fix the period $\beta=2\pi/\kappa$, read as an action rather than as a period. The localisation is what makes the result an area and not a volume: the entropy is the contribution of the shrinking circle, and that circle shrinks on a two-surface, not on a three-volume.
 
@@ -222,7 +222,7 @@ in the Planck ratios, with the dictionary of the Conventions. In the explicit ch
 
 ### The Kerr–Newman Horizon
 
-With $G$ and $c$ divided out, the Kerr–Newman solution has
+With $G$ divided out, the Kerr–Newman solution has
 
 $$
 \mathcal{H}_{\mathrm{hor}}=r^2-2Mr+a^2+Ϙ^2,
@@ -296,7 +296,7 @@ but it is not an independent law: it is the **Euler relation** for a weighted-ho
 
 ### The Scaling of the Family
 
-Consider the Kerr–Newman family with $G$ and $c$ divided out. A global scaling of the metric, $g_{\imath\jmath}\to\digamma_{\mathrm{cfm}}^2 g_{\imath\jmath}$, maps a solution with parameters $(M,J,Ϙ)$ to a solution with
+Consider the Kerr–Newman family with $G$ divided out. A global scaling of the metric, $g_{\imath\jmath}\to\digamma_{\mathrm{cfm}}^2 g_{\imath\jmath}$, maps a solution with parameters $(M,J,Ϙ)$ to a solution with
 
 $$
 (M,J,Ϙ)\;\longrightarrow\;(\digamma_{\mathrm{cfm}} M,\ \digamma_{\mathrm{cfm}}^2 J,\ \digamma_{\mathrm{cfm}} Ϙ).
@@ -389,7 +389,7 @@ $$
 
 The correction is therefore a term $-2PV$, absent in the asymptotically flat case, and it is not a small rescaling of the flat relation but a genuinely new term proportional to the volume conjugate to $\Lambda$.
 
-**The Schwarzschild–AdS check.** With $G$ and $c$ divided out, with the metric function $f=1-2M/r-\Lambda r^2/3$ and $\Lambda<0$ for anti-de Sitter, the horizon condition $f(r_+)=0$ gives
+**The Schwarzschild–AdS check.** With $G$ divided out, with the metric function $f=1-2M/r-\Lambda r^2/3$ and $\Lambda<0$ for anti-de Sitter, the horizon condition $f(r_+)=0$ gives
 
 $$
 M=\frac{r_+}{2}-\frac{\Lambda r_+^3}{6},

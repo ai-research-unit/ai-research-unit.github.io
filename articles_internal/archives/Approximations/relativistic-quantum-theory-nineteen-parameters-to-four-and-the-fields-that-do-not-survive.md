@@ -133,7 +133,7 @@ $e$ survives the projection as a *derived* number and arrives here *primitive*. 
 
 $\theta_W$ does not merely lose its carrier, it loses its meaning, because it was the angle between two neutral connections and here there is one. That is a stronger statement than "the $Z$ is heavy": a heavy $Z$ leaves the angle definable and unmeasurable, whereas one neutral connection leaves it undefined.
 
-And two constants appear that are not parameters at all. The action quantum $h$ enters the covariant derivative's phase, $\tilde\nabla_\Phi+2\pi i q\tilde A_\Phi$, and the speed $c$ enters $\Box_\Phi$. The display carries neither, being written in units where both are one, and no row is multiplied by either. The census's own test settles it: a parameter is a number a row is multiplied by. $h$ multiplies nothing; it sits in the argument of an exponential, which is a rewriting of a derivative. So the category has four parameters and two unit conversions, and a count of six would be a count in the wrong kind.
+And two constants appear that are not parameters at all. The action quantum $h$ enters the covariant derivative's phase, $\tilde\nabla_\Phi+2\pi i q\tilde A_\Phi$, and the speed enters $\Box_\Phi$. The display carries neither, being written in units where both are one, and no row is multiplied by either. The census's own test settles it: a parameter is a number a row is multiplied by. $h$ multiplies nothing; it sits in the argument of an exponential, which is a rewriting of a derivative. So the category has four parameters and two unit conversions, and a count of six would be a count in the wrong kind.
 
 ## The Three Blocks Are Not Equidistant
 
@@ -265,7 +265,7 @@ Three instances, and they are the same instance three times.
 6. The spin-$1$ block. No row added: the curvature is already counted and the mass borrows rows $48$–$49$'s form.
 7. The spin-$0$ block. One row added, $5$; one constant freed, $6$'s.
 8. The parameters. $2$ from the nineteen, $2$ the nineteen never had, total $4$.
-9. The units. $h$ and $c$ multiply no row, so they are not parameters.
+9. The units. The action quantum and the speed multiply no row, so with both set to one they are not parameters.
 10. The error. The measurement's, and a scope that no precision recovers.
 11. The discipline. Four requirements, each replaced by a list.
 12. The chain. Four arrows, the first forced by the tower's blindness, the second by $e\le\min(g,g_{\mathrm Y})$, the third and fourth by discreteness.

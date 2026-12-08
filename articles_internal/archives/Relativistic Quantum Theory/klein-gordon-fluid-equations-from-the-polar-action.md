@@ -13,7 +13,7 @@ The claim, in one sentence. Continuity is the phase's equation, the mass shell w
 
 Two consequences that the two-field chart cannot state.
 
-*First, the field's rapidity is the flow's Lorentz factor on shell.* The density is $\rho_{\mathrm{num}}=\varrho^{2}$ and the charge density is $\gamma\varrho^{2}$ with $\gamma=\cosh\theta_{\mathrm{rpd}}$, while the flow's own Lorentz factor is $E/(mc^{2})$ on the mass shell. The two agree on shell, so the chart's rapidity carries the flow's $\gamma$ and is not an internal angle. That is an identity of the polar displays and it is what makes the frame a fluid variable here.
+*First, the field's rapidity is the flow's Lorentz factor on shell.* The density is $\rho_{\mathrm{num}}=\varrho^{2}$ and the charge density is $\gamma\varrho^{2}$ with $\gamma=\cosh\theta_{\mathrm{rpd}}$, while the flow's own Lorentz factor is $E/(m)$ on the mass shell. The two agree on shell, so the chart's rapidity carries the flow's $\gamma$ and is not an internal angle. That is an identity of the polar displays and it is what makes the frame a fluid variable here.
 
 *Second, the frame appears in the density and not only in the potential.* At the Schrödinger rung the frame entered the guidance equation through the potential and the density was frame-free. Here the frame multiplies the density, so a fluid reading that suppresses the frame suppresses part of the density. The difference between the two rungs is the order of the action.
 
@@ -35,7 +35,7 @@ $$
 
 with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd}}\ge0$, $\theta_{\mathrm{axr}}\in[0,2\pi]$, and unit real axes.
 
-The letters. The action variable is $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, the proper density is $\rho_{\mathrm{num}}=\varrho^{2}$, the Lorentz factor is $\gamma=\cosh\theta_{\mathrm{rpd}}$, and the charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}=\rho_{\mathrm{num}}E/(mc^{2})$ on shell. The four-velocity is $\tilde V_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}/m$, with $\sum_{\imath}\varepsilon_{\imath}V_{\Phi,\imath}V_{\Phi,\imath}=-c^{2}$ on the mass shell. The d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$ with $r'_t=c\,t'$, the four-gradient is $\tilde\nabla_\Phi$, and $\nu_m=mc$. The quantum potential is $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$.
+The letters. The action variable is $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, the proper density is $\rho_{\mathrm{num}}=\varrho^{2}$, the Lorentz factor is $\gamma=\cosh\theta_{\mathrm{rpd}}$, and the charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}=\rho_{\mathrm{num}}E/(m)$ on shell. The four-velocity is $\tilde V_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}/m$, with $\sum_{\imath}\varepsilon_{\imath}V_{\Phi,\imath}V_{\Phi,\imath}=-1$ on the mass shell. The d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$ with $r'_t=t'$, the four-gradient is $\tilde\nabla_\Phi$, and $\nu_m=m$. The quantum potential is $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$.
 
 The bracket. $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$, which splits into a real scale rate, a central imaginary phase rate, a Hermitian boost connection and a real-vector rotor connection. The action is quadratic in it with algebraic weight $\tilde\Xi^{*}\tilde\Xi\cdot$, which is the property everything below uses.
 
@@ -56,7 +56,7 @@ The two terms, and what each can do. The kinetic term is quadratic in the bracke
 **The central class.** $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_t$. The metric collapses to $(1,\varrho^{2})$ in the scale and the phase, the cross terms vanish, and the action is Madelung's with a mass,
 
 $$
-\mathcal L=-\varrho^{2}\Bigl(\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}S_{\tilde\Xi}\partial_{\imath}S_{\tilde\Xi}+m^{2}c^{2}\Bigr)-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}\varepsilon_{\imath}\bigl(\partial_{\imath}\varrho\bigr)^{2},
+\mathcal L=-\varrho^{2}\Bigl(\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}S_{\tilde\Xi}\partial_{\imath}S_{\tilde\Xi}+m^{2}\Bigr)-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}\varepsilon_{\imath}\bigl(\partial_{\imath}\varrho\bigr)^{2},
 $$
 
 up to the corpus's normalization, which is [The Lagrangian and the Spin-Zero Fluid](the-lagrangian-and-the-spin-zero-fluid.html)'s display and is cited here.
@@ -84,7 +84,7 @@ What the general word adds. Nothing to this equation. The phase's bracket is one
 Varying $\varrho$. The scale appears in the kinetic term through the weight and in the mass term algebraically, and its equation is a mass shell with a curvature term,
 
 $$
-\sum_{\imath}\varepsilon_{\imath}V_{\Phi,\imath}V_{\Phi,\imath}=-c^{2}-\frac{2Q_{\mathrm{qnt}}}{m},
+\sum_{\imath}\varepsilon_{\imath}V_{\Phi,\imath}V_{\Phi,\imath}=-1-\frac{2Q_{\mathrm{qnt}}}{m},
 \qquad
 Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\frac{\Box_\Phi\varrho}{2m\varrho},
 $$
@@ -150,7 +150,7 @@ gives three pieces: the free kinetic term, the interaction, and a quadratic term
 
 ## What the Alternative Route Adds and What It Relabels
 
-**Adds.** The exact statement that the pair closes only where the frame is frozen, and that the frame is what carries the rapidity's gradient into the mass shell. The on-shell identification $\cosh\theta_{\mathrm{rpd}}=E/(mc^{2})$, which makes the chart's rapidity the flow's Lorentz factor. The count of eight and eight against the first-order rungs' eight and two. And the location of the mass term as an algebraic object that supplies a mass shell and a stress and no metric.
+**Adds.** The exact statement that the pair closes only where the frame is frozen, and that the frame is what carries the rapidity's gradient into the mass shell. The on-shell identification $\cosh\theta_{\mathrm{rpd}}=E/(m)$, which makes the chart's rapidity the flow's Lorentz factor. The count of eight and eight against the first-order rungs' eight and two. And the location of the mass term as an algebraic object that supplies a mass shell and a stress and no metric.
 
 **Does not add.** No new equation; the pair is the relativistic Madelung pair and the article says so. No new solution. The frame's explicit equations in the operator setting are stated structurally; the polar companion does not print the general Jacobian and this article does not either.
 
@@ -174,14 +174,14 @@ The polar action of the Klein–Gordon field is second order and regular, and it
 | $\varrho$, $\theta_{\mathrm{pha}}$, $\theta_{\mathrm{rpd}}$, $\theta_{\mathrm{axr}}$ | scale, phase, rapidity, rotor angle |
 | $\vec u_{\mathrm b}$, $\vec u_{\mathrm r}$ | boost and rotor axes |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | proper density |
-| $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor; equals $E/(mc^{2})$ on shell |
+| $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor; equals $E/(m)$ on shell |
 | $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | charge density |
 | $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | action variable |
 | $\tilde V_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}/m$ | four-velocity |
 | $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$ | four-type bracket |
 | $G_{ab}$ | parameter metric, $\cosh$ on the squares and $\sinh$ on the cross terms |
 | $Q_{\mathrm{qnt}}$ | $-\frac{1}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$ |
-| $\nu_m$ | $mc$ |
+| $\nu_m$ | $m$ |
 
 ## Further Reading
 

@@ -47,7 +47,7 @@ with the fermionic term carrying the Berezin pairing and the sign that goes with
 
 **The inverse kernels are the propagators, and they are the band's.** Fifteen massless connections, eight massless Weyl fields, sixteen scalars: fifteen at $m^{2}=\mu_{\Xi}$ and the trace direction at $m^{2}=\mu_{\Xi}+4\mu_{s}$. The list is [the tree-level apparatus](the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html)'s, and this article cites it rather than writing sixteen propagators again: what the connected functional adds is the statement that these sixteen masses are the eigenvalues of one block, and that the block's two values are the two masses of [the mass article](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html).
 
-**The four is $\operatorname{tr}\mathbb 1$.** The trace direction is one real field, and its mass differs from the fifteen by $4\mu_{s}$ because $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$ separate on the identity: along $\Xi=c\,\mathbb 1$, $\operatorname{tr}\Xi^{2}=4c^{2}$ and $(\operatorname{tr}\Xi)^{2}=16c^{2}$, so the coefficient along the trace is $\mu_{\Xi}+4\mu_{s}$ and the $4$ is the dimension of the defining representation. That is the only numerical statement the Gaussian makes that a reader cannot read off the density.
+**The four is $\operatorname{tr}\mathbb 1$.** The trace direction is one real field, and its mass differs from the fifteen by $4\mu_{s}$ because $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$ separate on the identity: along $\Xi=\mathbb 1$, $\operatorname{tr}\Xi^{2}=4$ and $(\operatorname{tr}\Xi)^{2}=16$, so the coefficient along the trace is $\mu_{\Xi}+4\mu_{s}$ and the $4$ is the dimension of the defining representation. That is the only numerical statement the Gaussian makes that a reader cannot read off the density.
 
 ## The Classical Limit
 
@@ -128,7 +128,7 @@ and the corpus's stronger pair $\mu_{\Xi}>0$, $\mu_{s}>0$ is sufficient and is w
 
 | family | what is exact | what it says about $W$ |
 |---|---|---|
-| the trace direction, $\Xi=c\,\mathbb 1$ | every commutator with $A$ vanishes | $W$ reduces to a function of one real source, $J_{\mathrm{tr}}$ |
+| the trace direction, $\Xi=\mathbb 1$ | every commutator with $A$ vanishes | $W$ reduces to a function of one real source, $J_{\mathrm{tr}}$ |
 | the constant background | the covariant derivative acts as a constant matrix | $W$ is a polynomial in the sources at uniform $J$ |
 | the force-free limit, $g_{4}=0$ | the system decouples into fifteen copies of one | $W$ factorises over the algebra, one factor per generator |
 | the eikonal corner | the phase is the line integral of the potential | $W$'s leading term is one integral along the path |

@@ -78,7 +78,7 @@ This is one element read in two sectors, the generator $\tilde P_{\Phi}$ and its
 
 | site | what it said | why it was loose | now |
 | --- | --- | --- | --- |
-| *The N Norm* | "the mass is the scale $r$", $m=\lvert N\rvert^{1/2}$, in units with $c=1$ | $r$ carries the unit of momentum, so $r=m$ and $m=r$ | $r=m$, $m=r$ |
+| *The N Norm* | "the mass is the scale $r$", $m=\lvert N\rvert^{1/2}$, in units with the speed one | $r$ carries the unit of momentum, so $r=m$ and $m=r$ | $r=m$, $m=r$ |
 | *The Four Forms and the Four Norms* | "the mass is the value of that product on the sector" | the product is $N$, of dimension momentum squared | $N=-m^{2}$, $m=\sqrt{-N}$ |
 
 **The remaining sites are operators or coefficients and are consistent.** *The Petiau System* promotes the mass to $\tilde m_{\mathrm{fld}}$ (written $\tilde E_{\Psi}$ when this audit was made; the sector letter was one of the defects removed afterwards), whose eigenvalues are the masses of a doublet; *The Pion* and the Yukawa article carry a Hermitian mass matrix whose spectrum is real and non-negative. Both are the mass operator, and a single mass is their central case. *The Euler and Continuity Equations* carries $\rho_{\mathrm{mass}}=m\rho_{\mathrm{num}}$, a real coefficient.
@@ -176,7 +176,7 @@ A real scalar is central and Hermitian, so it lies in $\mathbb{B}_{\Psi}$. An im
 
 **A third objection is that the boxed definition mentions a constant.** If mass were an algebraic invariant, it would not need one.
 
-**The answer is that in these units the constant is one and the invariant is the norm.** The algebraic invariant is $\langle\tilde P_{\Phi}\rangle_{\natural}$, and with $c=1$ it is already a mass squared. Writing $m^{2}=-\langle\tilde P_{\Phi}\rangle_{\natural}$ identifies a mass squared with a momentum squared because in these units the two are the same number.
+**The answer is that in these units the constant is one and the invariant is the norm.** The algebraic invariant is $\langle\tilde P_{\Phi}\rangle_{\natural}$, and with the speed one it is already a mass squared. Writing $m^{2}=-\langle\tilde P_{\Phi}\rangle_{\natural}$ identifies a mass squared with a momentum squared because in these units the two are the same number.
 
 ## Summary
 

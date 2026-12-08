@@ -166,7 +166,7 @@ $$
 M(N) = M_e\left(1 + \tfrac{3}{2}\,\alpha^{-1}\sum_{n=0}^{N} n^4\right),
 $$
 
-where $\alpha$ is the fine-structure constant, $M_e$ the electron mass, and $N=0,1,2,\dots$ a new quantum number counting the leptons of the chain $e,\mu,\tau,\dots$. The increment from one lepton to the next is a quantised self-energy of magnitude $\tfrac{3}{2}\alpha^{-1}M_e c^2 N^4$, proportional to the **fourth power** of the quantum number — the same fourth power that the Petiau Hamiltonian carries. Read against the data, the formula gives the following.
+where $\alpha$ is the fine-structure constant, $M_e$ the electron mass, and $N=0,1,2,\dots$ a new quantum number counting the leptons of the chain $e,\mu,\tau,\dots$. The increment from one lepton to the next is a quantised self-energy of magnitude $\tfrac{3}{2}\alpha^{-1}M_e  N^4$, proportional to the **fourth power** of the quantum number — the same fourth power that the Petiau Hamiltonian carries. Read against the data, the formula gives the following.
 
 | $N$ | lepton | Barut's formula | measured |
 |---|---|---|---|

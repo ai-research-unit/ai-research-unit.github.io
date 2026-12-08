@@ -22,7 +22,7 @@
 | carrier | propagator | pole | residue |
 |---|---|---|---|
 | photon | $\dfrac{-i g_{\mu\nu}}{k^{2}+i0}+(\xi-1)\dfrac{i k_\mu k_\nu}{(k^{2}+i0)^{2}}$ | $k^{2}=0$ | $1$ |
-| fermion | $\dfrac{i(\slashed p+m_{1/2}c)}{p^{2}-m_{1/2}^{2}c^{2}+i0}$ | $p^{2}=m_{1/2}^{2}c^{2}$ | $1$ |
+| fermion | $\dfrac{i(\slashed p+m_{1/2})}{p^{2}-m_{1/2}^{2}+i0}$ | $p^{2}=m_{1/2}^{2}$ | $1$ |
 | scalar | $\dfrac{i}{k^{2}-4\pi^{2}\nu_0^{2}+i0}$ | $k^{2}=4\pi^{2}\nu_0^{2}$ | $1$ |
 
 **Why the photon's has two pieces.** The first is the transverse part, the part that propagates the two physical polarisations. The second is the gauge part, proportional to $k_\mu k_\nu$, and its coefficient $(\xi-1)$ is the parameter's seat. At $\xi=1$ — Feynman gauge — the second piece vanishes and the propagator is $-ig_{\mu\nu}/k^{2}$; at $\xi=0$ — Lorenz gauge — the second piece is $-ik_\mu k_\nu/k^{4}$ and the propagator is transverse.
@@ -65,7 +65,7 @@ with $\omega$ a fixed function; the Feynman gauge is $\omega=0$ with a particula
 
 **The photon's pole at $k^{2}=0$.** The residue is the transverse projector, and the pole's position is the statement that the photon is massless. A mass term would move the pole to $k^{2}=m_1^{2}$, and that is the massive branch's propagator: same structure, different pole.
 
-**The fermion's pole at $p^{2}=m_{1/2}^{2}c^{2}$.** The residue is $\slashed p+m$, and on shell it is $2m$ times the spin sum. The pole's position defines the physical mass, and 5.2's self-energy article is the statement that the one-loop pole is the physical mass and the tree-level one is the parameter.
+**The fermion's pole at $p^{2}=m_{1/2}^{2}$.** The residue is $\slashed p+m$, and on shell it is $2m$ times the spin sum. The pole's position defines the physical mass, and 5.2's self-energy article is the statement that the one-loop pole is the physical mass and the tree-level one is the parameter.
 
 **The scalar's pole at $k^{2}=4\pi^{2}\nu_0^{2}$.** The residue is one, and the pole's position defines $m_0$. The scalar's self-energy is the same structure as the fermion's with the spin sum replaced by one.
 
@@ -109,7 +109,7 @@ with $\omega$ a fixed function; the Feynman gauge is $\omega=0$ with a particula
 
 **The photon's pole.** At $k^{2}=0$, and its residue is the transverse projector. The pole's position is the masslessness; the residue's structure is the two polarisations. A mass term would move the pole to $m_1^{2}$ and add a third polarisation, and 8.1's branch is that theory.
 
-**The fermion's pole.** At $p^{2}=m_{1/2}^{2}c^{2}$, and its residue is $\slashed p+m_{1/2}c$. On shell the residue is $2m$ times the spin sum, and the factor two is the spinor completeness's. The pole's width after loops is the decay rate, and the model's fermion has no decay channel at its own mass.
+**The fermion's pole.** At $p^{2}=m_{1/2}^{2}$, and its residue is $\slashed p+m_{1/2}$. On shell the residue is $2m$ times the spin sum, and the factor two is the spinor completeness's. The pole's width after loops is the decay rate, and the model's fermion has no decay channel at its own mass.
 
 **The scalar's pole.** At $k^{2}=4\pi^{2}\nu_0^{2}$, with residue one. The scalar's pole is the simplest, and its residue's one is the statement that the scalar has no spin sum.
 
@@ -150,7 +150,7 @@ Three propagators, one gauge parameter, three poles, three unit residues. The pa
 | $g_{\mu\nu}$ | the metric |
 | $\slashed p=\gamma^{\mu}p_\mu$ | the Dirac slash |
 | $\xi$ | the gauge parameter |
-| $\nu_0,\nu_{1/2}$ | $m_0c$, $m_{1/2}c$ |
+| $\nu_0,\nu_{1/2}$ | $m_0$, $m_{1/2}$ |
 | $i0$ | the Feynman prescription |
 | residue | the coefficient of $1/(p^{2}-m^{2})$ at the pole |
 

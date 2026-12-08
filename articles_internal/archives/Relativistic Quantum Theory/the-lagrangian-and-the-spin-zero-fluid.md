@@ -5,11 +5,11 @@
 
 ## Introduction
 
-At the rung above, the velocity is on a shell, and the action makes the shell an equation rather than a hypothesis. [The Spin-Zero Fluid](the-spin-zero-fluid.html) derives the flow from a mass shell that it states as a constraint: $\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}=-c^{2}-2Q_{\mathrm{qnt}}/m$. Here the same relation is the Euler–Lagrange equation of the density, so the fluid's kinematics is a consequence of varying an action and not a condition imposed on it.
+At the rung above, the velocity is on a shell, and the action makes the shell an equation rather than a hypothesis. [The Spin-Zero Fluid](the-spin-zero-fluid.html) derives the flow from a mass shell that it states as a constraint: $\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}=-1-2Q_{\mathrm{qnt}}/m$. Here the same relation is the Euler–Lagrange equation of the density, so the fluid's kinematics is a consequence of varying an action and not a condition imposed on it.
 
 Three results.
 
-*First, the action has two terms and both are energies per proper volume.* A dust term, $-\frac{m\rho_{\mathrm{num}}}{2}[\sum_{\imath} V_{\imath} V_{\imath}+c^{2}]$, which is the mass shell multiplied by a density, and a gradient energy, $-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, which is the quantum term. The first term's bracket vanishes on shell, so the action's dust part measures the departure from the shell; the second term does not vanish anywhere.
+*First, the action has two terms and both are energies per proper volume.* A dust term, $-\frac{m\rho_{\mathrm{num}}}{2}[\sum_{\imath} V_{\imath} V_{\imath}+]$, which is the mass shell multiplied by a density, and a gradient energy, $-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, which is the quantum term. The first term's bracket vanishes on shell, so the action's dust part measures the departure from the shell; the second term does not vanish anywhere.
 
 *Second, the two variations give continuity and the shell, and the acceleration law is the shell's gradient.* Two real fields, $\varrho$ and $S_{\tilde\Xi}$, two equations, and no constraint. That is the count the block's article asserts and this article derives: the third equation is the second's gradient, and it is not independent.
 
@@ -19,7 +19,7 @@ Position in the block. This is the variational companion of [The Spin-Zero Fluid
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$, $\rho_{\mathrm{num}}=\varrho^{2}$, $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, $\tilde P_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}=i(E/c)e_t+\vec p$, $\tilde V_\Phi=\tilde P_\Phi/m$, $\nu_m=mc$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial{r'_{t}}^{2}$ with $r'_t=ct$. The temporal slot carries the $i$, so $\sum_{\imath} p_{\imath} p_{\imath}=-m^{2}c^{2}$ on the free shell. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ and the conjugations are $*$ and $^{\natural}$. The action is a functional over four-dimensional space with $\mathrm{d}^4\varrho=\mathrm{d}r'_t\,\mathrm{d}^3\varrho$.
+The conventions are restated here so that every sign below is checkable from this page alone. $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$, $\rho_{\mathrm{num}}=\varrho^{2}$, $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, $\tilde P_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}=i(E)e_t+\vec p$, $\tilde V_\Phi=\tilde P_\Phi/m$, $\nu_m=m$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial{r'_{t}}^{2}$ with $r'_t=t$. The temporal slot carries the $i$, so $\sum_{\imath} p_{\imath} p_{\imath}=-m^{2}$ on the free shell. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ and the conjugations are $*$ and $^{\natural}$. The action is a functional over four-dimensional space with $\mathrm{d}^4\varrho=\mathrm{d}r'_t\,\mathrm{d}^3\varrho$.
 
 ## The Action in the Fluid Variables
 
@@ -32,16 +32,16 @@ $$
 with $\rho_{\mathrm{fr}}=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\varrho^{2}$ the scalar part of the frame density, the frame's rapidity being trivial at this rung, so the frame density and $\rho_{\mathrm{num}}$ are the same number. The two squares are separate because the bracket's real and imaginary parts are of different types and do not mix under the scalar part. Substituting $\rho_{\mathrm{fr}}=\rho_{\mathrm{num}}$ and multiplying by $\frac{1}{4\pi^{2}}/2m$ to put the terms in the fluid's units,
 
 $$
-\boxed{\;\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}\Bigl[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+c^{2}\Bigr]-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}\;}
+\boxed{\;\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}\Bigl[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+\Bigr]-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}\;}
 $$
 
 with $V_{\Phi,\imath}=\partial_{\imath} S_{\tilde\Xi}/m=\partial_{\imath}\theta_{\mathrm{pha}}/\nu_m$.
 
-The dust term's bracket is the shell's left-hand side. That is not a coincidence of notation: the bracket is $\sum_{\imath} V_{\imath} V_{\imath}+c^{2}$, which the block's article sets equal to $-2Q_{\mathrm{qnt}}/m$, so the first term is $-\frac{m\rho_{\mathrm{num}}}{2}\cdot(-2Q_{\mathrm{qnt}}/m)=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}$ on shell. **The dust term is not zero on shell and the action is not a constraint generator in disguise**: what vanishes on the free shell is the bracket at $Q_{\mathrm{qnt}}=0$, and the quantum potential is exactly what the bracket measures.
+The dust term's bracket is the shell's left-hand side. That is not a coincidence of notation: the bracket is $\sum_{\imath} V_{\imath} V_{\imath}+1$, which the block's article sets equal to $-2Q_{\mathrm{qnt}}/m$, so the first term is $-\frac{m\rho_{\mathrm{num}}}{2}\cdot(-2Q_{\mathrm{qnt}}/m)=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}$ on shell. **The dust term is not zero on shell and the action is not a constraint generator in disguise**: what vanishes on the free shell is the bracket at $Q_{\mathrm{qnt}}=0$, and the quantum potential is exactly what the bracket measures.
 
 The two terms are energies per proper volume, and the current is not. $\rho_{\mathrm{num}}$ is the proper density and the action is written against proper volume; the current's temporal component is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$, the charge density, and it is measured against lab volume. The factor $\gamma$ between them is a Jacobian and not a dynamical statement, and it is why the block's notation table carries two densities with one action. At the rung below there is one density because there is no norm for a $\gamma$.
 
-There is no term in $\rho_{\mathrm{num}}$ alone apart from the mass term, and that is why the fluid has no equation of state. A barotropic fluid's pressure is the derivative of an energy with respect to the density at fixed entropy; here the only such derivative is $mc^{2}$, a constant per particle, so the bulk pressure vanishes identically. What survives is the gradient energy's pressure, which is the block's $\sigma_{Q,ij}$. The absence of an equation of state is visible in the action as the absence of a term, and the block's denial of one is the same statement made about the equations.
+There is no term in $\rho_{\mathrm{num}}$ alone apart from the mass term, and that is why the fluid has no equation of state. A barotropic fluid's pressure is the derivative of an energy with respect to the density at fixed entropy; here the only such derivative is $m$, a constant per particle, so the bulk pressure vanishes identically. What survives is the gradient energy's pressure, which is the block's $\sigma_{Q,ij}$. The absence of an equation of state is visible in the action as the absence of a term, and the block's denial of one is the same statement made about the equations.
 
 ## The Variation: Two of Them
 
@@ -58,13 +58,13 @@ which is $\partial_{\imath} J_{\Phi,\imath}=0$ with $\tilde J_\Phi=\rho_{\mathrm
 Varying the amplitude gives the mass shell, and the shell contains the quantum potential through the d'Alembertian. The gradient term varies as
 
 $$
-\delta\int-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}=+\frac{c}{(2\pi)^{2}\nu_m}\int\Box_\Phi \varrho\,\delta \varrho,
+\delta\int-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}=+\frac{1}{(2\pi)^{2}\nu_m}\int\Box_\Phi \varrho\,\delta \varrho,
 $$
 
-and $\delta \varrho=\delta\rho_{\mathrm{num}}/(2\varrho)$, so the contribution per unit $\delta\rho_{\mathrm{num}}$ is $\frac{\Box_\Phi \varrho}{8\pi^{2}m\varrho}=-Q_{\mathrm{qnt}}$. The dust term contributes $-\frac{m}{2}[\sum_{\imath} V_{\imath} V_{\imath}+c^{2}]$. Hence
+and $\delta \varrho=\delta\rho_{\mathrm{num}}/(2\varrho)$, so the contribution per unit $\delta\rho_{\mathrm{num}}$ is $\frac{\Box_\Phi \varrho}{8\pi^{2}m\varrho}=-Q_{\mathrm{qnt}}$. The dust term contributes $-\frac{m}{2}[\sum_{\imath} V_{\imath} V_{\imath}+]$. Hence
 
 $$
-\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}=-c^{2}-\frac{2Q_{\mathrm{qnt}}}{m},
+\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}=-1-\frac{2Q_{\mathrm{qnt}}}{m},
 $$
 
 which is the block's display, arrived at as an equation of motion.
@@ -99,7 +99,7 @@ Three consequences, and the block states each of them in another language.
 
 *The functional has no ground state, and that is not a defect of the fluid reading.* A field theory with an indefinite quadratic form has no lowest configuration, which is why the relativistic object of this block is a field and not a fluid with a rest state. The action says this before any quantization, and the second category's Fock space is where the two signs become particles and antiparticles.
 
-At the rung below the form is definite and the difference is the whole of the difference between the two rungs. The Schrödinger fluid's gradient energy is $\frac{c}{8\pi^{2}\nu_m}\int(\vec\nabla_\Phi \varrho)^{2}$, a sum of squares, and its quantum potential is a Laplacian's. One operator, one sign, one sheet.
+At the rung below the form is definite and the difference is the whole of the difference between the two rungs. The Schrödinger fluid's gradient energy is $\frac{1}{8\pi^{2}\nu_m}\int(\vec\nabla_\Phi \varrho)^{2}$, a sum of squares, and its quantum potential is a Laplacian's. One operator, one sign, one sheet.
 
 ## The Constraints the Action Imposes: There Is No Subsidiary Condition
 
@@ -115,7 +115,7 @@ What the section does not claim. It does not claim the fluid equals the element 
 
 **The article's claim is a count, and the count is exact.** Two real fields, $\varrho$ and $S_{\tilde\Xi}$, give two Euler–Lagrange equations: continuity, from the phase, and the mass shell, from the density. There is no constraint, because no momentum vanishes: both fields are canonical. The acceleration law that the block's article states as a separate equation is not a third equation here — it is the gradient of the shell.
 
-The hand check. The shell is $\sum_{\imath} V_{\imath} V_{\imath}=-c^{2}-2Q_{\mathrm{qnt}}/m$ with $V_{\imath}=\partial_{\imath} S/m$. Differentiating it with respect to the spatial coordinates and using $\partial_{r'_t}V_{\imath}=\partial_{\imath} V_{r'_t}$ gives
+The hand check. The shell is $\sum_{\imath} V_{\imath} V_{\imath}=-1-2Q_{\mathrm{qnt}}/m$ with $V_{\imath}=\partial_{\imath} S/m$. Differentiating it with respect to the spatial coordinates and using $\partial_{r'_t}V_{\imath}=\partial_{\imath} V_{r'_t}$ gives
 
 $$
 \frac{\partial\vec V}{\partial r'_t}+(\vec V\cdot\vec\nabla_\Phi)\vec V=-\vec\nabla_\Phi\Bigl(\frac{Q_{\mathrm{qnt}}}{m}\Bigr),
@@ -133,7 +133,7 @@ $$
 T_{\imath\jmath}=\bigl(\partial_{\jmath} S_{\tilde\Xi}\bigr)\frac{\partial\mathcal L_{\mathrm{fl}}}{\partial(\partial_{\imath} S_{\tilde\Xi})}+\bigl(\partial_{\jmath} \varrho\bigr)\frac{\partial\mathcal L_{\mathrm{fl}}}{\partial(\partial_{\imath} \varrho)}-\delta_{\imath\jmath}\mathcal L_{\mathrm{fl}},
 $$
 
-and it splits into the two terms the action has. The first is the dust's: $\partial\mathcal L_{\mathrm{fl}}/\partial(\partial_{\imath} S_{\tilde\Xi})=-\rho_{\mathrm{num}}V_{\Phi,\imath}$, so that term is $-m\rho_{\mathrm{num}}V_{\Phi,\imath}V_{\Phi,\jmath}$, the stress of a pressureless flow, whose time–time component is $\gamma^{2}\rho_{\mathrm{num}}mc^{2}$ because the density and the energy are both boosted. The second is the gradient energy's, and it is the block's $\sigma_{Q,ij}$ extended to four dimensions. Two cautions about the sum. It is the canonical tensor, and the block's $w_{\mathrm{fl}}$ is the improved one: the two differ by an improvement term, so the comparison below is of structure and not of normalisation. And it is not the fluid's stress in the sense of a one-particle distribution, because the dust term is quadratic in the velocity where a fluid's action is linear in a density.
+and it splits into the two terms the action has. The first is the dust's: $\partial\mathcal L_{\mathrm{fl}}/\partial(\partial_{\imath} S_{\tilde\Xi})=-\rho_{\mathrm{num}}V_{\Phi,\imath}$, so that term is $-m\rho_{\mathrm{num}}V_{\Phi,\imath}V_{\Phi,\jmath}$, the stress of a pressureless flow, whose time–time component is $\gamma^{2}\rho_{\mathrm{num}}m$ because the density and the energy are both boosted. The second is the gradient energy's, and it is the block's $\sigma_{Q,ij}$ extended to four dimensions. Two cautions about the sum. It is the canonical tensor, and the block's $w_{\mathrm{fl}}$ is the improved one: the two differ by an improvement term, so the comparison below is of structure and not of normalisation. And it is not the fluid's stress in the sense of a one-particle distribution, because the dust term is quadratic in the velocity where a fluid's action is linear in a density.
 
 What the action adds here is the reason the block's identity holds. [The Quantum Stress Tensor of the Biquaternion Scalar Field](../../../articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) proves $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_{\imath} Q_{\mathrm{qnt}}$ by a direct computation on the wave equation, and it records the caveat that the identity needs an amplitude stationary in the material time. Here the same identity is the translation invariance's conservation law together with the shell, and the caveat is visible: the four-dimensional stress is the divergence-free object, and the three-by-three block is a projection of it whose divergence carries the temporal derivative only when that derivative vanishes. **The action does not repair the caveat; it explains where it comes from.**
 
@@ -169,9 +169,9 @@ The nodal set in four dimensions. The chart fails at $\varrho=0$, and at this ru
 
 ## Summary
 
-The action. $\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+c^{2}]-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, a dust term and a gradient energy, both per proper volume.
+The action. $\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+]-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, a dust term and a gradient energy, both per proper volume.
 
-The variations. The phase gives $\partial_{\imath}(\rho_{\mathrm{num}}V_{\Phi,\imath})=0$; the amplitude gives $\sum_{\imath} V_{\imath} V_{\imath}=-c^{2}-2Q_{\mathrm{qnt}}/m$; the gradient of the second is $\mathrm{d}\vec p/\mathrm{d}t=-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$.
+The variations. The phase gives $\partial_{\imath}(\rho_{\mathrm{num}}V_{\Phi,\imath})=0$; the amplitude gives $\sum_{\imath} V_{\imath} V_{\imath}=-1-2Q_{\mathrm{qnt}}/m$; the gradient of the second is $\mathrm{d}\vec p/\mathrm{d}t=-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$.
 
 The shell. An equation of motion and not a hypothesis; two fields, two equations, no constraint.
 
@@ -187,14 +187,14 @@ The stress. The translation current, dust plus gradient; the block's three-by-th
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | Proper density; the action's density |
 | $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | Charge density; the current's temporal component |
 | $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | Phase; the current's potential |
-| $\tilde P_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}$ | Four-momentum; $\tilde P_\Phi=i(E/c)e_t+\vec p$ |
-| $\tilde V_\Phi=\tilde P_\Phi/m$ | Four-velocity; on shell $\sum_{\imath} V_{\imath} V_{\imath}=-c^{2}-2Q_{\mathrm{qnt}}/m$ |
+| $\tilde P_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}$ | Four-momentum; $\tilde P_\Phi=i(E)e_t+\vec p$ |
+| $\tilde V_\Phi=\tilde P_\Phi/m$ | Four-velocity; on shell $\sum_{\imath} V_{\imath} V_{\imath}=-1-2Q_{\mathrm{qnt}}/m$ |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | Quantum potential; indefinite |
-| $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial{r'_{t}}^{2}$ | Central d'Alembertian; $r'_t=ct$ |
-| $\mathcal E_{\mathrm{grad}}=-\frac{c}{8\pi^{2}\nu_m}\int\sum_{\imath}(\partial_{\imath} \varrho)^{2}$ | Gradient energy; indefinite |
-| $T_{\imath\jmath}$ | Canonical stress; $T_{00}=\rho_{\mathrm{chg}}mc^{2}$ on shell |
-| $\gamma=E/(mc^{2})$ | Signed Lorentz factor; the Jacobian between the two densities |
-| $\nu_m=mc$ | Mass wave number |
+| $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial{r'_{t}}^{2}$ | Central d'Alembertian; $r'_t=t$ |
+| $\mathcal E_{\mathrm{grad}}=-\frac{1}{8\pi^{2}\nu_m}\int\sum_{\imath}(\partial_{\imath} \varrho)^{2}$ | Gradient energy; indefinite |
+| $T_{\imath\jmath}$ | Canonical stress; $T_{00}=\rho_{\mathrm{chg}}m$ on shell |
+| $\gamma=E/(m)$ | Signed Lorentz factor; the Jacobian between the two densities |
+| $\nu_m=m$ | Mass wave number |
 | $\varepsilon=\pm1$ | The branch; the action does not select it |
 | $\mathcal L_{\mathrm{fl}}$ | The Lagrangian density in the fluid variables |
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part |

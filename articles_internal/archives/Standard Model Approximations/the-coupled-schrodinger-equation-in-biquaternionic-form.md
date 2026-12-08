@@ -8,7 +8,7 @@
 *The Schrödinger Equation in Biquaternionic Form* writes
 
 $$
-i \frac{1}{2\pi}\,c\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\,\tilde\Xi,
+i \frac{1}{2\pi}\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\,\tilde\Xi,
 \qquad
 \tilde H_\Psi=h_t\,e_t+i\vec h_\Psi\in\mathbb{B}_{\Psi},
 \qquad
@@ -22,7 +22,7 @@ This article puts the electromagnetic connection into that equation. The replace
 $$
 \tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi,
 \qquad
-\tilde A_\Phi=i\,\frac{\omicron_{\mathrm{pot}}}{c}\,e_t+\vec A,
+\tilde A_\Phi=i\,\omicron_{\mathrm{pot}} \,e_t+\vec A,
 $$
 
 with $\omicron_{\mathrm{pot}}$ the electric potential and $\vec A$ the vector potential, both real, and $ϙ$ the coupling the minimal coupling introduces. The coupled equation is
@@ -59,7 +59,7 @@ The two shifts are the canonical-to-kinetic dictionary of the older literature, 
 
 **One setting is not the other.** The free article distinguishes a constant-element setting, in which the equation is an ordinary differential equation with the closed-form propagator, from an operator setting, in which it is the ordinary Schrödinger equation. The coupling has a different face in each: a shift of two numbers in the first, a covariant Laplacian in the second. The two are kept apart below, and no result is transferred between them.
 
-**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$; $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are the Hermitian and anti-Hermitian fixed subspaces; $*$ is Hermitian conjugation and $\natural$ quaternion conjugation; $\mathrm{Sc}$ is the coefficient of $e_t$; the density is $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ and the free article's $\rho=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=2n$ is twice it. Time is $t'$ and the parent's material length is $r'_t=c\,t'$, so $\partial/\partial r'_t=c^{-1}\partial/\partial t'$ and $i \frac{1}{2\pi} c\,\partial_{r'_t}=i \frac{1}{2\pi}\,\partial_{t'}$; the article uses $t'$ and never mixes the two. The charge $ϙ$ is the minimal coupling's coupling constant, a parameter the algebra does not fix; its value and its sign are inserted, as *The Electron in Biquaternionic Form* records.
+**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$; $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are the Hermitian and anti-Hermitian fixed subspaces; $*$ is Hermitian conjugation and $\natural$ quaternion conjugation; $\mathrm{Sc}$ is the coefficient of $e_t$; the density is $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ and the free article's $\rho=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=2n$ is twice it. Time is $t'$ and the parent's material length is $r'_t=t'$, so $\partial/\partial r'_t=1\partial/\partial t'$ and $i \frac{1}{2\pi}\,\partial_{r'_t}=i \frac{1}{2\pi}\,\partial_{t'}$; the article uses $t'$ and never mixes the two. The charge $ϙ$ is the minimal coupling's coupling constant, a parameter the algebra does not fix; its value and its sign are inserted, as *The Electron in Biquaternionic Form* records.
 
 ## Conventions and the Sign Bookkeeping
 
@@ -71,7 +71,7 @@ $$
 a'_t\in\mathbb{R},\quad\vec A\in\mathbb{R}^{3},
 $$
 
-and the article writes $\omicron_{\mathrm{pot}}:=c\,a'_t$ for the electric potential, so that $ϙ\omicron_{\mathrm{pot}}$ is an energy. This is the same identification the Klein–Gordon companion makes when it writes the four-momentum shift as $\frac{1}{2\pi} c\,P_t=E+ϙ\omicron_{\mathrm{pot}}$ and $\frac{1}{2\pi}\vec P=\vec p-q\vec A$; the letters differ and the object does not.
+and the article writes $\omicron_{\mathrm{pot}}:=a'_t$ for the electric potential, so that $ϙ\omicron_{\mathrm{pot}}$ is an energy. This is the same identification the Klein–Gordon companion makes when it writes the four-momentum shift as $\frac{1}{2\pi}\,P_t=E+ϙ\omicron_{\mathrm{pot}}$ and $\frac{1}{2\pi}\vec P=\vec p-q\vec A$; the letters differ and the object does not.
 
 **The two signs, and why they differ.** In the $t'$ language the covariant derivative's slots are
 
@@ -179,7 +179,7 @@ $$
 
 $$
 j_{\imath}=\frac{1}{4\pi mi}\,\mathrm{Sc}\Big(\tilde\Xi^{*}D_{\imath}\tilde\Xi-\big(D_{\imath}\tilde\Xi\big)^{*}\tilde\Xi\Big)
-=\frac{c}{2\pi\nu_m}\,\mathrm{Im}\,\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}\tilde\Xi\big),
+=\frac{1}{2\pi\nu_m}\,\mathrm{Im}\,\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}\tilde\Xi\big),
 $$
 
 and the temporal component is the density,
@@ -233,13 +233,13 @@ The element has the same form as $\tilde H_\Psi$, with two real numbers shifted,
 
 **The statement.** The coupled Schrödinger system is the non-relativistic limit of the coupled Klein–Gordon system — scalar electrodynamics — in the same sense in which the free Schrödinger equation is the non-relativistic limit of the free Klein–Gordon equation. The free statement is the free article's open question 4 and this article does not close it either; what the coupling adds is a check that the two limiting procedures agree.
 
-**The two slots must agree.** Write the coupled Klein–Gordon equation in the component form of its companion, $\big(\sum_{\imath} D_{\imath}^{2}-\nu_m^{2}\big)\tilde\Xi=0$, and set $\tilde\Xi=e^{-ik_m r'_t}\tilde\Xi_{\mathrm{nr}}$ with $\nu_m=mc$. The temporal slot then produces a term linear in $\nu_m$, which is the mass, and the balance of that term against the spatial covariant Laplacian gives
+**The two slots must agree.** Write the coupled Klein–Gordon equation in the component form of its companion, $\big(\sum_{\imath} D_{\imath}^{2}-\nu_m^{2}\big)\tilde\Xi=0$, and set $\tilde\Xi=e^{-ik_m r'_t}\tilde\Xi_{\mathrm{nr}}$ with $\nu_m=m$. The temporal slot then produces a term linear in $\nu_m$, which is the mass, and the balance of that term against the spatial covariant Laplacian gives
 
 $$
 i \frac{1}{2\pi}\,D_t\tilde\Xi_{\mathrm{nr}}\simeq\frac{1}{2m}\sum_{\imath\in\{x,y,z\}}\big(-i \frac{1}{2\pi} D_{\imath}\big)^{2}\tilde\Xi_{\mathrm{nr}},
 $$
 
-with the same $D_{\imath}$ and the same $D_t$ as above. The sign check is the one that matters: the temporal slot of the Klein–Gordon equation carries $+2\pi iϙA_t$ with $A_t=i\omicron_{\mathrm{pot}}/c$, and after the mass phase is removed it becomes $\partial_{t'}-2\pi iϙ\omicron_{\mathrm{pot}}$, which is this article's $D_t$. Had the metric sign been dropped, the potential would have entered with the wrong sign in one slot and the limit would not close.
+with the same $D_{\imath}$ and the same $D_t$ as above. The sign check is the one that matters: the temporal slot of the Klein–Gordon equation carries $+2\pi iϙA_t$ with $A_t=i\omicron_{\mathrm{pot}}$, and after the mass phase is removed it becomes $\partial_{t'}-2\pi iϙ\omicron_{\mathrm{pot}}$, which is this article's $D_t$. Had the metric sign been dropped, the potential would have entered with the wrong sign in one slot and the limit would not close.
 
 **What the limit does not preserve.** The Klein–Gordon density is the temporal slot of its current and changes sign with the branch; the Schrödinger density is a norm. The limit therefore keeps the positive-frequency branch and discards the other, and the discarded branch is not a small correction — it is a second field. The same remark is the free article's, and the coupling does not alter it.
 
@@ -271,7 +271,7 @@ D_t=\partial_{t'}-2\pi i\,ϙ\omicron_{\mathrm{pot}},
 D_{\imath}=\partial_{\imath}+2\pi i\,ϙA_{\imath},
 $$
 
-with $\tilde\Xi\in\mathbb{B}$ one general element, $ϙ$ the coupling and $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ the material connection. The two signs of the two slots differ by the metric, not by a convention, and the mechanical momentum is $\vec\pi=-i \frac{1}{2\pi}\nabla-q\vec A$.
+with $\tilde\Xi\in\mathbb{B}$ one general element, $ϙ$ the coupling and $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$ the material connection. The two signs of the two slots differ by the metric, not by a convention, and the mechanical momentum is $\vec\pi=-i \frac{1}{2\pi}\nabla-q\vec A$.
 
 The field remains one element of $\mathbb{B}$ and the coupling changes nothing about the carrier, because the connection's coefficients are central and left multiplication by them is scalar multiplication. The theory is four copies of the standard charged scalar field sharing one connection.
 
@@ -298,11 +298,11 @@ In the constant setting the coupling is a shift of two numbers, $\tilde H_{\rm g
 | $i$ | Central scalar imaginary |
 | $*,\ \natural$ | Hermitian conjugation, quaternion conjugation |
 | $\mathrm{Sc}$ | Scalar part |
-| $t'$, $r'_t=c\,t'$ | The variable of the article and the parent's material time |
+| $t'$, $r'_t=t'$ | The variable of the article and the parent's material time |
 | $\tilde\Xi\in\mathbb{B}$ | The field: one general element, eight real components |
 | $ϙ$ | The coupling constant; minus the electric charge of the older convention |
-| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ | The material-sector connection; $\omicron_{\mathrm{pot}}$ and $\vec A$ real |
-| $\omicron_{\mathrm{pot}}=c\,a'_t$ | The electric potential, so that $ϙ\omicron_{\mathrm{pot}}$ is an energy |
+| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$ | The material-sector connection; $\omicron_{\mathrm{pot}}$ and $\vec A$ real |
+| $\omicron_{\mathrm{pot}}=a'_t$ | The electric potential, so that $ϙ\omicron_{\mathrm{pot}}$ is an energy |
 | $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$ | The covariant derivative |
 | $D_t=\partial_{t'}-2\pi iϙ\omicron_{\mathrm{pot}}$, $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | Its slots in the $t'$ language |
 | $\vec\pi_{\imath}=-i \frac{1}{2\pi} D_{\imath}=-i \frac{1}{2\pi}\partial_{\imath}+ϙA_{\imath}$ | The mechanical momentum |

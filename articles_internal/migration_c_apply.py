@@ -45,12 +45,19 @@ RULES = (
     (re.compile(r'(?<![A-Za-z\\])m\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*4\s*\}|4(?!\d))'), r'm^{2}'),
     (re.compile(r'(?<![A-Za-z\\])m\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'm^{2}'),
     (re.compile(r'(?<![A-Za-z\\])p\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'p^{2}'),
+    # i times the speed: the imaginary unit is never an index letter here, and
+    # the left guard keeps a subscript pair (i,c) out
+    (re.compile(r'(?<![A-Za-z\\_])(?<![_^]\{)i\s*c(?![A-Za-z])'), r'i'),
+    # the same product before the time basis element, written c e_t
+    (re.compile(r'(?<![A-Za-z\\_])(?<![_^]\{)i\s*c(?=\s*e[_\{]t)'), r'i'),
     (re.compile(r'(?<![A-Za-z\\])m\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'm'),
     (re.compile(r'(?<![A-Za-z\\])m\s*\\?,?\s*c(?![A-Za-z_^])'), r'm'),
     # an unbraced power that runs into a digit: c^24\pi^2 is the square of the
     # speed times four pi squared, read by any regex as c to the twenty-fourth
     (re.compile(r'(?<![A-Za-z\\^_])c\s*\^\s*2\s*(?=\d)'), ''),
     (re.compile(r'(?<![A-Za-z\\^_])c\s*\^\s*\{\s*2\s*\}\s*(?=\d)'), ''),
+    # the curvature coupling: (c^4/16 pi G) R is (1/16 pi G) R
+    (re.compile(r'(?<![A-Za-z\\^_])c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*/\s*(?=\d|\\pi)'), '1/'),
     # a power at the head of a term
     (re.compile(r'(^|[=+\-(\[])\s*c\s*\^\s*\{\s*-\s*[1-5]\s*\}'), lambda m: m.group(1) + '1'),
     (re.compile(r'(^|[=\-(\[])\s*c\s*\^\s*(?:\{\s*2\s*\}|2(?!\d))(?![0-9])'), lambda m: m.group(1) + '1'),
@@ -70,7 +77,9 @@ RULES = (
     # the speed as the last factor of a span
     (re.compile(r'(\\rvert|\\rVert)\s*c(?![A-Za-z_^])'), r'\1'),
     (re.compile(r'(\\pm|\\mp|\\times|\\cdot)\s*c(?![A-Za-z_])'), r'\1 1'),
-    (re.compile(r'(?<=[A-Za-z0-9\)\}\]\|\}])\s*c\s*$'), ''),
+    # A bare letter before the speed is a product of two letters, not a
+    # factor: the matrix entry a^{2}+bc is not a^{2}+b.
+    (re.compile(r'(?<=[0-9\)\}\]\|\}])\s*c\s*$'), ''),
     # the ratios
     (re.compile(r'(?<![A-Za-z\\])v\s*/\s*c(?![A-Za-z_])'), r'v'),
     (re.compile(r'(?<![A-Za-z\\_])c\s*/\s*v(?![A-Za-z_])'), r'1/v'),
@@ -94,7 +103,12 @@ RULES = (
     (re.compile(r'(?<=[\|\}])\s*\\?,?\s*c(?![A-Za-z_^])'), ''),
     (re.compile(r'\\,\s*c(?![A-Za-z_])'), ' '),
     (re.compile(r'Z\s*\\alpha\s*c(?![A-Za-z_])'), r'Z\\alpha'),
-    (re.compile(r'(?:<|>|\\le|\\ge|\\lt|\\gt)\s*c(?![A-Za-z_])'), lambda m: m.group(0)[:m.group(0).index('c')].rstrip() + '1'),
+    # A comparison with the speed is a statement about a velocity: v<c, |p|<c.
+    # b<c compares two indices, and a<b<c is a chain of them; both keep the
+    # letter.  The left side must be a velocity, an energy-like symbol or a
+    # modulus, never a bare index.
+    (re.compile(r'((?<![A-Za-z\\])[vur](?![A-Za-z])|\\rvert|\||\d|\))(<|>|\\le|\\ge|\\lt|\\gt)\s*c(?![A-Za-z_])'),
+     lambda m: m.group(1) + m.group(2) + '1'),
     # the square at the end of an expression
     (re.compile(r'(^|[=+\-])\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*$'), lambda m: m.group(1) + '1'),
     # a coefficient that ends in pi, and the speed before a modulus
@@ -176,6 +190,21 @@ def _group(s, i):
 
 PURE_SPEED = re.compile(r'^c(?:\s*\^\s*(?:\{\s*-?\s*[2-5]\s*\}|-?[2-5]))?$')
 DECLARATION = re.compile(r'^c\s*=\s*1$')
+C_TERM = r'c(?:\s*\^\s*\{?\s*\d+\s*\}?)?'
+SELF_DEFINITION = re.compile(
+    r'^\s*' + C_TERM + r'\s*\\?=\s*' + C_TERM + r'\s*$'
+    r'|^\s*' + C_TERM + r'\s*\\in\s*\\\{\s*[^}]*\\\}\s*$')
+
+
+def self_definition(span):
+    """A relation whose two sides are the letter alone defines the letter.
+
+    c^{2}=c and c in {0,1} are the idempotent projector of the informational
+    pages, not the speed; the power rule would read them as 1=c.  A dispersion
+    relation is not this: there the letter appears as c^{2} inside a longer
+    expression on each side, and the rules must reach it.
+    """
+    return bool(SELF_DEFINITION.match(span))
 PURE_POWER = re.compile(r'^c\s*\^\s*(?:\{\s*-?\s*[2-5]\s*\}|-?[2-5])$')
 
 
@@ -217,6 +246,9 @@ def convert_span(span):
     # around it has to be rewritten, which no substitution can do
     if DECLARATION.match(span.strip()):
         return span
+    # a relation that defines the letter leaves it alone
+    if self_definition(span):
+        return span
     # a font-switched or operator-bound letter is a label, not the speed: the
     # critical field F_{\mathrm c}, the transpose Q_{\mathrm c}, the matrix
     # whose determinant is written \det c must keep their letter
@@ -229,6 +261,12 @@ def convert_span(span):
     for rx, rep in RULES:
         span = rx.sub(rep, span)
     span = re.sub(r'(?<=[A-Za-z\u03d9}])\s+1\s*/', '/', span)
+    # the removals leave a space before a closer and a thin space after a
+    # relation; both are valid TeX and both are noise
+    # \ ] is a thin space before a bracket, not a display delimiter: a space
+    # that follows a backslash is never free to remove
+    span = re.sub(r'(?<!\\)\s+([)\]}])', r'\1', span)
+    span = re.sub(r'(:?=)\s*\\,(?=\S)', r'\1', span)
     return re.sub(r'\x01(\d+)\x02', lambda m: held[int(m.group(1))], span)
 
 

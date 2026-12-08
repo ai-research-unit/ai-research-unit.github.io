@@ -22,7 +22,7 @@
 | line | rule |
 |---|---|
 | photon | $\dfrac{-i g_{\mu\nu}}{k^{2}+i0}+(\xi-1)\dfrac{i k_\mu k_\nu}{(k^{2}+i0)^{2}}$ |
-| fermion | $\dfrac{i(\slashed p+m_{1/2}c)}{p^{2}-m_{1/2}^{2}c^{2}+i0}$ |
+| fermion | $\dfrac{i(\slashed p+m_{1/2})}{p^{2}-m_{1/2}^{2}+i0}$ |
 | scalar | $\dfrac{i}{k^{2}-4\pi^{2}\nu_0^{2}+i0}$ |
 
 **Why the photon's has the gauge part.** Because the gauge is not fixed by the functional; the parameter $\xi$ labels the choice, and 3.8 proves it cancels. A calculation may set $\xi=1$ at the start, and the theorem guarantees the result is the same.
@@ -44,7 +44,7 @@
 
 **Why the four-scalar vertex has no momentum dependence.** It comes from the quartic, which contains no derivative. Its rule is a constant, and its symmetry factor is the interesting part (below).
 
-**Why there is no three-photon and no four-photon vertex.** The group is abelian: the field strength is $c\,\mathrm{Vect}((\tilde\nabla)^{\natural}\tilde A)$ and contains no $\tilde A^{3}$ or $\tilde A^{4}$ term. The absence is 1.1's abelian absence, and its consequence for diagrams is stated next.
+**Why there is no three-photon and no four-photon vertex.** The group is abelian: the field strength is $\,\mathrm{Vect}((\tilde\nabla)^{\natural}\tilde A)$ and contains no $\tilde A^{3}$ or $\tilde A^{4}$ term. The absence is 1.1's abelian absence, and its consequence for diagrams is stated next.
 
 ## The Signs and the Symmetry Factors
 

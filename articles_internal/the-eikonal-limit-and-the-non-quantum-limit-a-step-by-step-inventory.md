@@ -1127,7 +1127,7 @@ The mathematics alone does not settle the question, and the article does not pre
 
 ### 10.1 The Four Numbers
 
-For an electron at $\beta=0.01$, with $m=1.6698\times10^{-23}$, $c=1$ and $h=1$:
+For an electron at $\beta=0.01$, with $m=1.6698\times10^{-23}$, the speed one and $h=1$:
 
 | number | definition | value | what it fixes |
 |---|---|---|---|

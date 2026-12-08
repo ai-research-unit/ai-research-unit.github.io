@@ -12,7 +12,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 Seven energy levels, strictly descending, each with a different status. *How it is fixed* says whether the level is an input, a consequence, or a measurement.
 
-**Every entry is an energy.** None of them is a mass. The symbol $M$ is the corpus's letter for an energy level, and the column on the left of each row says which level it is; the value is in Planck energies. The conversion that would let a reader call these masses — setting $c=1$ and reading $Mc^{2}$ as $M$ — is not used here, and no row is named for a mass.
+**Every entry is an energy.** None of them is a mass. The symbol $M$ is the corpus's letter for an energy level, and the column on the left of each row says which level it is; the value is in Planck energies. The conversion that would let a reader call these masses — setting the speed one and reading $Mc^{2}$ as $M$ — is not used here, and no row is named for a mass.
 
 | symbol | energy name | value | what sits at that energy | how it is fixed | status |
 | --- | --- | --- | --- | --- | --- |

@@ -265,7 +265,7 @@ The article is transcription: standard relativistic thermodynamics in the corpus
 | $\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}$ | Boost factor |
 | $p_{\Phi,\jmath}$ | Flow momentum components, $p_{\Phi,t}=iE$ |
 | $E$ | Energy |
-| $m$, $c=1$ | Mass and speed of light |
+| $m$ | Mass and speed of light |
 | $\frac{1}{2\pi}$ | Action quantum |
 | $\nu_m$ | Mass wave number |
 | $Z$ | Partition function, a scalar |

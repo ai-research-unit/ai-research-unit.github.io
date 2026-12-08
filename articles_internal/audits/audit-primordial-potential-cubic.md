@@ -28,7 +28,7 @@
 | quartic gap, $D$ against the even split | $\tfrac13\lambda_{1}X^{2}$ | $(\tfrac{7}{12}-\tfrac14)\lambda_1$ |
 | threshold, single $c_{3}$ | $\tfrac13/0.5774=0.5774$ | **matches the article** |
 | threshold, $2c_{3}$ | $\tfrac13/1.1547=0.2887$ | would need $0.289$ |
-| $\operatorname{tr}\Xi^{3}$ on the identity, $X=4c^{2}$ | $X^{3/2}/2=0.5\,X^{3/2}$ | computed |
+| $\operatorname{tr}\Xi^{3}$ on the identity, $X=4$ | $X^{3/2}/2=0.5\,X^{3/2}$ | computed |
 | advantage over the identity, single $c_{3}$ | $0.5774+0.5=1.0774$ | **matches "$0.577+0.5$"** |
 | threshold against the identity, single $c_{3}$ | $\tfrac13/1.0774=0.3095$ | **matches $0.31$** |
 | threshold against the identity, $2c_{3}$ | $\tfrac13/(1.1547+1)=0.1547$ | would need $0.155$ |

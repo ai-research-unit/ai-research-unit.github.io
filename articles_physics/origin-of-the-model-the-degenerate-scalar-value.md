@@ -171,7 +171,7 @@ therefore the point where representation and mass agree, and that agreement is w
 
 **One number, $4\mu_{s}$.** The parent's trace mass is $\mu_{\Xi}+4\mu_{s}$ and the fifteen sit at $\mu_{\Xi}$.
 The difference is $4\mu_{s}$, and the factor is $\operatorname{tr}\mathbb 1$: the trace direction is
-$\Xi=c\mathbb 1$, so $\operatorname{tr}\Xi^{2}=4c^{2}$ while $(\operatorname{tr}\Xi)^{2}=16c^{2}$, and the
+$\Xi=\mathbb 1$, so $\operatorname{tr}\Xi^{2}=4$ while $(\operatorname{tr}\Xi)^{2}=16$, and the
 ratio is four. Any statement of the form "the trace is heavier" is a statement that the coefficient of row $5$
 is positive. Deleting row $5$ removes exactly that statement and nothing else.
 

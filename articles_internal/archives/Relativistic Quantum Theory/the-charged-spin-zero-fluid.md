@@ -37,7 +37,7 @@ What is not here. No new solution, no new prediction, no new particle. The artic
 
 Position in the block. This article is the charged companion of [The Spin-Zero Fluid](the-spin-zero-fluid.html). Its siblings are [The Charged Spin-Half Fluid](the-charged-spin-half-fluid-charge-couples-to-the-lorentz-force-spin-does-not.html) and [The Charged Spin-One Fluid](../../../articles_internal/archives/Charged-Proca/the-charged-spin-one-fluid.html), and the three are compared side by side in §*The Three Charged Fluids*. The free article's own table of the three free fluids is in that article and in the two free companions, and the present table is its charged counterpart.
 
-Conventions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $^{*}$ is Hermitian conjugation and $^{\natural}$ quaternion conjugation; $\mathrm{Sc}$ is the coefficient of $e_t$. The material time is $r'_t=c\,t'$, the d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$, and $\nu_m=mc$. The connection is $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ and $\vec A$ real, the coupling is $ϙ$, the action is $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, and $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout.
+Conventions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $^{*}$ is Hermitian conjugation and $^{\natural}$ quaternion conjugation; $\mathrm{Sc}$ is the coefficient of $e_t$. The material time is $r'_t=t'$, the d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$, and $\nu_m=m$. The connection is $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ and $\vec A$ real, the coupling is $ϙ$, the action is $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, and $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout.
 
 ## The Bracket the Connection Reaches
 
@@ -67,10 +67,10 @@ What that says in the fluid's letters. The phase bracket names the momentum, so 
 $$
 \tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi,
 \qquad
-\tilde P_\Phi=i\frac{E}{c}e_t+\vec p,
+\tilde P_\Phi=iE e_t+\vec p,
 $$
 
-with $E=-\frac{1}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ and $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ the free readings. Slot by slot the shift is $E\mapsto E+ϙc\,a'_t$ and $\vec p\mapsto\vec p-q\vec A$ — one substitution in one element, with the two signs the metric's and not a convention.
+with $E=-\frac{1}{2\pi}\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ and $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ the free readings. Slot by slot the shift is $E\mapsto E+ϙ\,a'_t$ and $\vec p\mapsto\vec p-q\vec A$ — one substitution in one element, with the two signs the metric's and not a convention.
 
 The one-line reason, and the reason it matters for the fluid. A central connection acts on the word as a whole, so it can move the phase and cannot reach inside the product $e^{i\theta_{\mathrm{pha}}}\varepsilon$ to change the branch. **The branch $\varepsilon$ is untouched by the coupling**, and that is the first of the article's negative results: the charge does not repair the sign of the charge density.
 
@@ -79,9 +79,9 @@ The one-line reason, and the reason it matters for the fluid. A central connecti
 The marker density is unchanged, and the conserved density is now invariant. The word's scale is $\varrho$ and $\rho_{\mathrm{num}}=\varrho^{2}$ in both cases; the free article's $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ survives with the mechanical $\gamma$,
 
 $$
-c\,\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}}{m}\bigl(E+ϙc\,a'_t\bigr),
+\,\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}}{m}\bigl(E+ϙ\,a'_t\bigr),
 \qquad
-\gamma=-\frac{1}{c}\,V^{t},
+\gamma=-1 \,V^{t},
 $$
 
 and the bracket is invariant under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\pi ϙ\Lambda$, $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$, because the two shifts cancel inside it. The free current was not invariant and the coupling repairs that; the repair is a cancellation inside one bracket, where the element form's is a cancellation between two terms of a bilinear.
@@ -91,9 +91,9 @@ The velocity is the mechanical one and it is the only velocity the fluid has. Wr
 $$
 \tilde V_\Phi=\frac{1}{m}\tilde P_{\mathrm{mech},\Phi},
 \qquad
-\tilde P_{\mathrm{mech},\Phi}\tilde P_{\mathrm{mech}\natural,\Phi}=-m^{2}c^{2}-2mQ_{\mathrm{qnt}},
+\tilde P_{\mathrm{mech},\Phi}\tilde P_{\mathrm{mech}\natural,\Phi}=-m^{2}-2mQ_{\mathrm{qnt}},
 \qquad
-\tilde V_\Phi\tilde V_\Phi^{\natural}=-c^{2}-\frac{2Q_{\mathrm{qnt}}}{m}.
+\tilde V_\Phi\tilde V_\Phi^{\natural}=-1-\frac{2Q_{\mathrm{qnt}}}{m}.
 $$
 
 The last display is the free article's statement with the potential folded in, and it says what it said before: the four-velocity is invertible exactly where the quantum potential vanishes, and nowhere else. The coupling does not change that and cannot: a shift of the momentum cannot change the relation between the momentum's norm and the mass.
@@ -160,7 +160,7 @@ What that earns and what it does not. The relation $h n+ϙ\digamma_{\mathrm{flx}
 The gradient of the coupled mass shell gives the Lorentz force and the free quantum force, and the two terms come from the one gradient. The mass shell is
 
 $$
-\tilde P_{\mathrm{mech}}\cdot\tilde P_{\mathrm{mech}}=-m^{2}c^{2}-2mQ_{\mathrm{qnt}},
+\tilde P_{\mathrm{mech}}\cdot\tilde P_{\mathrm{mech}}=-m^{2}-2mQ_{\mathrm{qnt}},
 $$
 
 and differentiating it and contracting with the velocity gives, in four-vector form,
@@ -194,11 +194,11 @@ The quantum potential is untouched, and the reason is worth stating. $Q_{\mathrm
 
 ## The Sign, the Threshold and the Klein Paradox
 
-The potential moves the zero of the mechanical energy, and the charge density follows it. On the negative-frequency branch $E<0$, and the bracket $E+ϙc\,a'_t$ changes sign where $|ϙc\,a'_t|=|E|$. On a fixed branch the charge density can therefore be positive at large potential and negative at small, and the surface where it vanishes is where the negative-frequency solution has become a positive-charge one.
+The potential moves the zero of the mechanical energy, and the charge density follows it. On the negative-frequency branch $E<0$, and the bracket $E+ϙ\,a'_t$ changes sign where $|ϙ\,a'_t|=|E|$. On a fixed branch the charge density can therefore be positive at large potential and negative at small, and the surface where it vanishes is where the negative-frequency solution has become a positive-charge one.
 
 That surface is the pair-threshold, and the article claims the kinematics and no more. The number density $\varrho^{2}$ never changes sign and never vanishes there; what changes sign is the charge density, which is the number density times the mechanical phase rate. So the free article's "two defects are one defect" — the sign of the charge and the indefiniteness of the density — is unchanged in structure: the coupling moves the boundary and does not remove it. The field theory of the boundary, in which a negative-frequency branch stopped by a sufficiently strong electric potential is a pair-producing configuration, is [The Klein Paradox in Biquaternionic Form](the-klein-paradox-in-biquaternionic-form.html)'s subject, and the present article's contribution is the fluid statement: a fluid whose charge density is a positive number density times a mechanical phase rate has a charge-sign boundary wherever that rate vanishes, and a constant potential translates the boundary without abolishing it.
 
-The local transformation does not move the boundary. The bracket is invariant, so the surface $E+ϙc\,a'_t=0$ is an invariant set, and the worry that the threshold is a representative artefact is answered in one line.
+The local transformation does not move the boundary. The bracket is invariant, so the surface $E+ϙ\,a'_t=0$ is an invariant set, and the worry that the threshold is a representative artefact is answered in one line.
 
 ## The Reverse Map
 
@@ -219,7 +219,7 @@ A reader's objection, and the answer. The objection is that the mechanical veloc
 Twelve statements, each one line, and each with its reason. This is what the charged scalar fluid is.
 
 1. The word is unchanged and the coupling is a shift, not a parameter. The scale, the angle and the branch; the connection enters the phase bracket, and the count of the field's data is the free article's.
-2. The marker density is $\varrho^{2}$ and the conserved density is the mechanical phase rate times it. $c\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+ϙca'_t)/m$, and it is invariant, which the free one was not.
+2. The marker density is $\varrho^{2}$ and the conserved density is the mechanical phase rate times it. $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+ϙca'_t)/m$, and it is invariant, which the free one was not.
 3. The velocity is the mechanical momentum over the mass, and it is the only velocity the fluid has. It is invertible exactly where $Q_{\mathrm{qnt}}$ vanishes, as before.
 4. The flow is irrotational exactly where the field strength vanishes. $\omega=ϙF/m$, exact, with no quantum correction.
 5. The vorticity's rank is the field strength's: $0$, $2$ or $4$, and $4$ exactly where $\vec E\cdot\vec B\ne0$. No free fluid of the block reaches rank four with its vorticity proper.
@@ -239,8 +239,8 @@ The three relativistic charged articles can be put side by side, and the table i
 | --- | --- | --- | --- |
 | the carrier | a complex function: two parameters | a word of four factors: eight parameters | the same word: eight parameters |
 | the density | $\rho_{\mathrm{num}}=\lvert\Xi\rvert^{2}$ | $\rho_{\mathrm{num}}$, read from the word | the scale, which is not a norm |
-| the velocity | $\tilde P_{\mathrm{mech}}/m$ | the frame, $ic\tilde U_{\Psi,\mathrm b}^{-2}$ | the field's direction, $\tilde A/\varrho$ |
-| is it an invertible element? | only where the quantum potential vanishes | always, $\langle\tilde V_\Phi\rangle_\natural=-c^{2}$ | its boost is; the element is not a four-vector |
+| the velocity | $\tilde P_{\mathrm{mech}}/m$ | the frame, $i\tilde U_{\Psi,\mathrm b}^{-2}$ | the field's direction, $\tilde A/\varrho$ |
+| is it an invertible element? | only where the quantum potential vanishes | always, $\langle\tilde V_\Phi\rangle_\natural=-1$ | its boost is; the element is not a four-vector |
 | the vorticity | the field strength, $ϙF/m$ | the frame's gradient, and not $ϙF/m$ | not established; the free case's is $F$ minus a radial term |
 | the vorticity's rank | $0$, $2$ or $4$ | $2$ for the proper part | the free case's is $2$ |
 | the loop invariant | $h n/m+ϙ\digamma_{\mathrm{flx}}/m$ | a Lorentz transformation times a phase | for $ϙ=0$ an integer; for $ϙ\ne0$, not known |
@@ -309,15 +309,15 @@ The charge-sign boundary moves with the potential at $|ϙca'_t|=|E|$ and is inva
 | $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | The covariant derivative; central per component |
 | $ϙ$ | The coupling |
 | $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The action |
-| $\tilde P_\Phi=i\frac{E}{c}e_t+\vec p$ | The canonical momentum; $E=-\frac{1}{2\pi} c\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ |
+| $\tilde P_\Phi=iE e_t+\vec p$ | The canonical momentum; $E=-\frac{1}{2\pi}\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ |
 | $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$ | The mechanical momentum; invariant |
-| $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ | The four-velocity; $\tilde V_\Phi\tilde V_\Phi^{\natural}=-c^{2}-2Q_{\mathrm{qnt}}/m$ |
-| $\rho_{\mathrm{chg}}$ | The conserved density; $c\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+ϙca'_t)/m$ |
+| $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ | The four-velocity; $\tilde V_\Phi\tilde V_\Phi^{\natural}=-1-2Q_{\mathrm{qnt}}/m$ |
+| $\rho_{\mathrm{chg}}$ | The conserved density; $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+ϙca'_t)/m$ |
 | $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ | The field strength; $\det F$ is $(\vec E\cdot\vec B)^{2}$ up to a factor |
 | $\omega_{\imath\jmath}$ | The vorticity; $\omega=ϙF/m$ |
 | $\digamma_{\mathrm{flx}}$ | The flux through a loop; $\oint\vec A\cdot\mathrm{d}\vec l$ |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential; untouched by the coupling |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 
 ## Further Reading
 

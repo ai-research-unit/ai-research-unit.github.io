@@ -402,7 +402,7 @@ that is, $\tilde Z$ commutes with the whole sector, hence with the algebra the s
 
 ### Worked case 11 — the norm conserved, and the norm that explodes
 
-**Take** $\tilde H_\Psi$ of case 1, $c=1$, and a random state vector $\tilde\Xi_0=(1+0i,\ 0.2+0.3i,\ 0,\ 0.1)$ with $2\,\mathrm{Sc}(\tilde\Xi_0^{*}\tilde\Xi_0)=2.28$.
+**Take** $\tilde H_\Psi$ of case 1, the speed one, and a random state vector $\tilde\Xi_0=(1+0i,\ 0.2+0.3i,\ 0,\ 0.1)$ with $2\,\mathrm{Sc}(\tilde\Xi_0^{*}\tilde\Xi_0)=2.28$.
 
 | generator | $t=0$ | $t=0.5$ | $t=1$ |
 | --- | --- | --- | --- |

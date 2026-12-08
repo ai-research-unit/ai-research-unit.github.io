@@ -40,16 +40,16 @@ are one term and they are exact for a different reason than the trace's expansio
 2. **The numerator diverges at $\Xi=0$.** For fifteen scalars $m=0$, so $1/(2\pi m)$ has a zero in its
    denominator. This is not a limit: the coefficient is set to zero, and there is no finite length left behind.
 
-3. **The parent's m is the deleted mass.** $1.23\times10^{14}$ at $M_{\mathrm{VR}}$ is $1/(2\pi\mu_{\Xi}c)$
+3. **The parent's m is the deleted mass.** $1.23\times10^{14}$ at $M_{\mathrm{VR}}$ is $1/(2\pi\mu_{\Xi})$
    evaluated where $\mu_{\Xi}\neq0$. Carry that number here and a deleted coefficient travels with it.
 
 4. **No rest frame, no velocity reading.** $\gamma=1/\sqrt{1-\beta^{2}}$ needs a frame where the mode is at rest. A
-   massless mode moves at $c$ in every frame, so $\gamma$ is undefined and $\varepsilon=1/(\gamma\beta)$ has no value.
+   massless mode moves at the speed of light in every frame, so $\gamma$ is undefined and $\varepsilon=1/(\gamma\beta)$ has no value.
 
 5. **Both readings fail together.** The adiabatic reading needs a length; the velocity reading needs a frame. On the
    fifteen at $\Xi=0$ neither is available, and for the same reason.
 
-6. **The trace keeps its length.** One mode at $4\mu_{s}$ has a Compton wavelength $1/(4\pi\sqrt{\mu_{s}}c)$,
+6. **The trace keeps its length.** One mode at $4\mu_{s}$ has a Compton wavelength $1/(4\pi\sqrt{\mu_{s}})$,
    independent of $\mu_{\Xi}$, so the corner applies to it exactly as in the parent.
 
 7. **Off the vacuum the corner returns.** At $\phi\neq0$ the fifteen's masses are $h_{i}\phi^{2}$, which vanish only

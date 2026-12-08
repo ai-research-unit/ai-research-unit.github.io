@@ -21,7 +21,7 @@ The proof of no mixing is the census read at two points. A term pairing $A$ with
 
 ### 2. The inverses are the propagators, and the masses are two
 
-Fifteen massless connections, eight massless Weyl fields, sixteen scalars: fifteen at $m^{2}=\mu_{\Xi}$ and the trace direction at $m^{2}=\mu_{\Xi}+4\mu_{s}$. The $4$ is $\operatorname{tr}\mathbb 1$: along $\Xi=c\mathbb 1$, $\operatorname{tr}\Xi^{2}=4c^{2}$ and $(\operatorname{tr}\Xi)^{2}=16c^{2}$, so the two invariants separate on the identity and there is no third mass. The propagators are the apparatus article's and are cited, not recounted.
+Fifteen massless connections, eight massless Weyl fields, sixteen scalars: fifteen at $m^{2}=\mu_{\Xi}$ and the trace direction at $m^{2}=\mu_{\Xi}+4\mu_{s}$. The $4$ is $\operatorname{tr}\mathbb 1$: along $\Xi=\mathbb 1$, $\operatorname{tr}\Xi^{2}=4$ and $(\operatorname{tr}\Xi)^{2}=16$, so the two invariants separate on the identity and there is no third mass. The propagators are the apparatus article's and are cited, not recounted.
 
 What this article adds to the list is a statement about it: those sixteen masses are the eigenvalues of one block, and the block has two values and not sixteen. The count is fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$, which is the whole of the scalar spectrum at this rung and the reason no third mass appears in anything quoted from it.
 

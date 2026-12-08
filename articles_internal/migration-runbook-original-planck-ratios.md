@@ -5453,6 +5453,63 @@ already filed under `medium` or `name`. The remaining 2 100 bare hits are the re
 rules do not touch can be a coefficient, a subscript that leaked out of a brace, or the constant in a form this
 pass did not state, and no shape separates them.
 
+## The twelfth pass — a rule that truncated subscripts, and a queue measured honestly, 2026-12-06
+
+**What the `c` tool did to subscripts, and how it was found.** The eleventh pass wrote its subscript guard as
+`(?<![A-Za-z\\])c_?\s*`, where the guard and the `_` could consume a *separator*: inside `\varepsilon_{abc}` the
+letter `c` was the last element of a three-letter group, the guard let the match start after the `b`, and the
+deletion took the `c` and the group's closing brace with it — `\varepsilon_{ab`. The census cannot see this. The
+letter is gone, which is what the census asks, and the span still has work, so the page stayed in the queue and the
+damage sat inside it. The commit that introduced it (`50d073ebd`, 443 archive pages) left 403 truncated groups:
+`\varepsilon_{abc}`, `S_{c\imath\jmath}`, `\Theta_{kc}`, `\{a,b,c\}`, `\mathrm{...c...}`. All 403 are restored
+(`312e79b4a`): 349 verified against the parent→child diff of the same sentence at the same context, 54 by hand.
+
+**The acceptance test is now a property of the span, not a reading.** Before a converted span is written, the
+multiset of its braced groups and the parity of its dollar signs must be unchanged; a span that fails is kept whole
+and counts as unfaithful. On the restored corpus that test reads zero. The lesson is the one the eleventh pass
+already wrote about the greedy brace, in a second place: a regex over TeX has to prove that it deleted a *token*,
+not a delimiter, and the only proof that scales is a structural invariant.
+
+**Three more rule defects, all found by testing the tool against inputs, not pages.**
+1. *The comparison.* The guard for `<c` was written `(?:<|>|\\le|\\ge)\s*c`, so `b<c` became `b<1` — but `<` there
+   compares two indices. The rule now fires only when `c` is the whole right operand and the left operand is not a
+   single index letter; `v<c` and `|p|<c` still convert, `b<c` and `a<b<c` do not.
+2. *The single-letter deletion.* `c` written between two letters (`bc`) was read as the speed and deleted. Adjacency
+   on both sides is now a refusal.
+3. *The self-definition guard overreached.* It was written as "the letter appears on both sides of the `=`", which
+   is true of `c^{2}=c` — and of every dispersion relation, `E^{2}/c^{2}-p^{2}=m^{2}c^{2}`, which is the largest
+   single class in the archive queue. The guard now requires the two sides to be the letter alone (with a power):
+   `c^{2}=c` and `c\in\{0,1\}` are definitions, a dispersion relation is not.
+
+**One blind spot, measured.** `ic\tilde U^{-2}` — the imaginary unit times the speed, written without a space — was
+neither converted nor counted, because both the rule and the census required `c` not to follow a letter. Four such
+sites existed in converted pages, all repaired by hand; the rule and the census now see `i c` and `i c e_t`.
+
+**The census was over-counting in four ways, and the queue shrank when they were fixed.** A page with no working site
+at all was printed as `open` (355 pages, now `name`); `\{a,b,c\}` is a set of indices and `b<c` compares two of them
+(now `name`); `c=\tfrac32` is a coefficient (now `name`); and a page that says in prose that its letter is
+medium-dependent or variable was counted as the vacuum constant (now `medium`). None of these is a conversion — the
+letter stays, and it is not the speed.
+
+**What ran.** 48 pages converted atomically (the whole page, or nothing: the rule of the eleventh pass), and 11
+pages whose last holding site was a declaration rewritten as a sentence — `with $c=1$` → `with the speed one`,
+`$c=1$ and $h=1$` → `the speed one and $h=1$`. The rewritten sentence is accepted under the same rule as a span: the
+page is written only if its census comes back clean. 18 candidate pages were refused by that rule and are untouched.
+
+**The numbers.** `open 637 files / 1 583 sites` (start of the pass, before the honesty fix) → `open 197 files /
+1 097 sites`: `bare` 1 634, `c^2` 198, `quotient` 44, `named` 537. `name 547`, `medium 239`, `exempt 28`,
+`stated 9`, `ghost 60`, `field 45`. The units gate is unchanged: `token 0 / bare 0 / hybrid 0 / word 8 /
+header 0 / symbol 0 / quotient 0 / hbar 0 / action 0`, `failing 0`, `hard hits 0` over 2 905 files.
+
+**What the 197 pages are.** 143 have a bare `c` as their only holding site, and 54 of those hold it only inside a
+prose `$c$`. A sample of their sentences says what the letter is, and it is not the speed: `Why the contact is not a
+$c$` (a coupling), `A modulus squared is real for every $c$` (a channel parameter), `the overlap $c$` (a fidelity),
+`the companion writes it $c$` (a name the corpus renames). Of the rest, the recurring shapes are the
+Coleman–Weinberg coefficient (`f/A+c-\ln A`, 13 pages), `c\ne0` and `c\neq1` (6 pages, statements about the letter),
+`\bar c` (3 pages, a complex amplitude), and `SU(3)_c^3` (a colour index). None of these is a conversion; each is a
+sentence or a marker, and the marker is the corpus's mechanism for saying so.
+
+
 ## What remains — the whole list
 
 **The three collections are finished; the archives are not, and they are now in scope.** Over the 2 869 live pages
@@ -5463,11 +5520,15 @@ with the same defects — unpublished, since the deploy repository ignores `/art
 run — and that the archives have never been through the `c` pass at all. The eleventh pass gave them the mechanical
 half of it; the reading half is item 1.
 
-1. **The `c` pass over the archives — the largest open job.** `open 355 files / 4 113 sites` after the eleventh
-   pass: `mc` 876, `c^2` 771, `quotient` 339, `ct` 27, `bare` 2 100. The mechanical part is now a tool
-   (`migration_c_apply.py --dry | --queue | --apply`) that converts a page atomically or not at all, and its queue
-   prints the 256 pages the rules reach and cannot finish. What is left is the bare letter, and a bare `c` in these
-   pages is the constant in a form the rules did not state — measured on a sample of the largest files, not asserted.
+1. **The `c` pass over the archives — the largest open job.** `open 197 files / 1 097 sites` after the twelfth
+   pass: `bare` 1 634, `c^2` 198, `quotient` 44, `named` 537. The mechanical part is a tool
+   (`migration_c_apply.py --dry | --queue | --apply`) that converts a page atomically or not at all. What is left is
+   the bare letter: 143 of the 197 pages hold nothing else, and 54 hold it only inside a prose `$c$`. The tool's
+   residual print now separates the shapes, and they are, in order: a coefficient named `c` (the Coleman–Weinberg
+   `f/A+c-\ln A`, 13 pages), a statement about the letter (`c\ne0`, `c\neq1`, 6 pages), a complex amplitude
+   (`\bar c`, 3), a colour index (`SU(3)_c^3`), and the prose `$c$` of a symbol list or a caveat. None is a
+   conversion. The job is one of two verdicts per page — a sentence that names the quantity without the letter, or a
+   `<!-- migration:name -->` marker that says the letter is a name — and the verdict needs a reader, not a rule.
    No archive has a live or simplified twin (`0 of 610`), so `migration_c_twin_diff.py` has nothing to compare and
    the reading has to be done on the census columns alone.
 2. **The approximation corner labels — an editorial decision, not a substitution.** The `Approximations` collection

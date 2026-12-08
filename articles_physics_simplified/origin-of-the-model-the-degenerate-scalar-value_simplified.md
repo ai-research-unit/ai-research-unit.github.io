@@ -48,8 +48,8 @@ is zero.
 
 ### 4. The trace term buys $4\mu_{s}$, and the purchase is not made
 
-The trace direction is $\Xi=c\mathbb 1$, so $\operatorname{tr}\Xi^{2}=4c^{2}$ and
-$(\operatorname{tr}\Xi)^{2}=16c^{2}$: the ratio is four, and that is the whole of the parent's trace mass. Row
+The trace direction is $\Xi=\mathbb 1$, so $\operatorname{tr}\Xi^{2}=4$ and
+$(\operatorname{tr}\Xi)^{2}=16$: the ratio is four, and that is the whole of the parent's trace mass. Row
 $5$ is also the entire reason a matrix scalar is needed rather than a doublet — a doublet has one quadratic
 invariant and cannot weigh its components differently. Deleting the row keeps the matrix and removes the second
 weight.

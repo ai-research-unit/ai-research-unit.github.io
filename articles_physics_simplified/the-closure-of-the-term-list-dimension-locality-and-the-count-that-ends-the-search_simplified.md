@@ -9,7 +9,7 @@
 
 ### 1. The three bounds
 
-Locality: the density at a point depends on the fields and finitely many of their derivatives — without it a term could carry any number of derivatives and the list would not close. Dimension: with $c=1$ and the action carrying no dimension, a derivative has dimension one, a vector field one, a scalar one, a fermion $\frac32$, and the density must have dimension four, so a term's dimension is
+Locality: the density at a point depends on the fields and finitely many of their derivatives — without it a term could carry any number of derivatives and the list would not close. Dimension: with the speed one and the action carrying no dimension, a derivative has dimension one, a vector field one, a scalar one, a fermion $\frac32$, and the density must have dimension four, so a term's dimension is
 
 $$
 d=k+\sum_i p_i\,\delta_i

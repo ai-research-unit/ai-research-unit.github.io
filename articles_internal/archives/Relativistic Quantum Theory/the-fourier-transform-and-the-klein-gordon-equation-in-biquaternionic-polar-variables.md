@@ -26,25 +26,25 @@ The seed is quoted once. On the material sector $\partial/\partial R_t=-i\,\part
 $$
 \tilde\nabla_\Phi S_{\tilde\Xi}
 =-i\frac{\partial S_{\tilde\Xi}}{\partial r_t'}e_t+\vec\nabla_\Phi S_{\tilde\Xi}
-=i\frac{E}{c}e_t+\vec p
+=iE e_t+\vec p
 =\tilde P_\Phi,
 \qquad
 \tilde\Upsilon_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi},
 \qquad
-E=-c\,\frac{\partial S_{\tilde\Xi}}{\partial r_t'} .
+E=-\,\frac{\partial S_{\tilde\Xi}}{\partial r_t'} .
 $$
 
 The word is quoted once. $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}$ for a central field, with $\varrho\geq0$ the amplitude, $\theta_{\mathrm{pha}}$ the phase and $S_{\tilde\Xi}=\frac{1}{2\pi}\,\theta_{\mathrm{pha}}$. The parent's amplitude equation and transport equation are
 
 $$
-\left(\frac{\partial S_{\tilde\Xi}}{\partial r_t'}\right)^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}c^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
+\left(\frac{\partial S_{\tilde\Xi}}{\partial r_t'}\right)^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
 \qquad
 \vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi})-\frac{\partial}{\partial r_t'}\Bigl(\rho_{\mathrm{num}}\frac{\partial S_{\tilde\Xi}}{\partial r_t'}\Bigr)=0,
 $$
 
 with $\rho_{\mathrm{num}}=\varrho^{2}$.
 
-The bookkeeping is stated once. $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$, $2\pi\nu_t'=\omega/c$, $\nu_m=mc$, $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\nu_t'{}^{2}+\nu_{\Phi}^{2}$, and the phase is $\theta_{\mathrm{pwp}}=\omega r_t'-2\pi\vec\nu_\Phi\cdot\vec r$ for a positive-frequency plane wave.
+The bookkeeping is stated once. $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$, $2\pi\nu_t'=\omega$, $\nu_m=m$, $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\nu_t'{}^{2}+\nu_{\Phi}^{2}$, and the phase is $\theta_{\mathrm{pwp}}=\omega r_t'-2\pi\vec\nu_\Phi\cdot\vec r$ for a positive-frequency plane wave.
 
 ## The Phase of the Transform Is the Action
 
@@ -60,7 +60,7 @@ What the seed therefore explains is the transform's own kernel. In the element f
 
 The count is exact and it is a single mode. On a grid of $128$ samples a field $e^{-i\theta}$ with a linear $\theta$ whose gradient is nine grid units of wave number came back occupying one sample of the transform, at the predicted index, with coefficient $1.000$ and every other coefficient below $5.0\times10^{-16}$ of it. The phase alone never produces a second occupied mode.
 
-The identity also fixes the sign, and the sign is the parent's. With $E=-c\,\partial S/\partial r_t'$ the temporal slot of $\tilde\nabla_\Phi S$ is $+iE/c$, which is the temporal slot of $\tilde P_\Phi$; the parent records this as the reason the factor $c$ appears where it does. The transform inherits the sign without a choice: $\theta_{\mathrm{pwp}}=\omega r_t'-2\pi\vec\nu_\Phi\cdot\vec r$ is $\mathrm{Sc}(\tilde\Upsilon_\Phi\tilde R_\Phi^\natural)$, and no convention is left open.
+The identity also fixes the sign, and the sign is the parent's. With $E=-\,\partial S/\partial r_t'$ the temporal slot of $\tilde\nabla_\Phi S$ is $+iE$, which is the temporal slot of $\tilde P_\Phi$; the parent records this as the reason the factor of the speed appears where it does. The transform inherits the sign without a choice: $\theta_{\mathrm{pwp}}=\omega r_t'-2\pi\vec\nu_\Phi\cdot\vec r$ is $\mathrm{Sc}(\tilde\Upsilon_\Phi\tilde R_\Phi^\natural)$, and no convention is left open.
 
 What the finding does not say. It does not say that the phase of a general field is the action of a classical path, and it does not say that $\theta_{\mathrm{pha}}$ is linear. It says that wherever both objects are defined, the transform's angle is $2\pi S$; for a general field the action is not linear and the transform's angle is not a single number at all, which is the subject of the next section.
 

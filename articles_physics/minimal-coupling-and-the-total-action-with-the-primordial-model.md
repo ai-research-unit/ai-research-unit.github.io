@@ -245,7 +245,7 @@ $$
 \frac{\partial}{\partial\Xi}\left[V(\Xi)+\xi_{R}R\operatorname{tr}\Xi\right]=2\mu_{\Xi}\Xi+2\mu_{s}\left(\operatorname{tr}\Xi\right)\mathbb 1+\left(\text{quartics}\right)+\xi_{R}R\,\mathbb 1=0 .
 $$
 
-At $\Xi=0$ the left side is $\xi_{R}R\,\mathbb 1$ and not zero. So the symmetric point is not a stationary point of the coupled system unless $\xi_{R}=0$. **Verified:** writing $\Xi=c\,\mathbb 1$ plus a traceless block and minimising $4\mu_{\Xi}c^{2}+16\mu_{s}c^{2}+4\xi_{R}Rc$,
+At $\Xi=0$ the left side is $\xi_{R}R\,\mathbb 1$ and not zero. So the symmetric point is not a stationary point of the coupled system unless $\xi_{R}=0$. **Verified:** writing $\Xi=\mathbb 1$ plus a traceless block and minimising $4\mu_{\Xi}+16\mu_{s}+4\xi_{R}Rc$,
 
 $$
 \langle\operatorname{tr}\Xi\rangle=4c_{\min}=-\frac{2\xi_{R}R}{\mu_{\Xi}+4\mu_{s}} .

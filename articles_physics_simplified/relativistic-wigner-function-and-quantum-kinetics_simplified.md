@@ -57,7 +57,7 @@ $$
 \frac{\partial W}{\partial r'_t}+\frac{p_{\imath}}{m}\frac{\partial W}{\partial r_{\imath}}-\frac{\partial V}{\partial r_{\imath}}\frac{\partial W}{\partial p_{\imath}}=0,
 $$
 
-the same rule that gives $E=-\partial S_{\tilde\Xi}/\partial r'_t$; with $c=1$ the length coordinate is the time and the factor is one, so a reinstated factor is a division by one and the drift speed is the polar form's velocity.
+the same rule that gives $E=-\partial S_{\tilde\Xi}/\partial r'_t$; with the speed one the length coordinate is the time and the factor is one, so a reinstated factor is a division by one and the drift speed is the polar form's velocity.
 
 ### 4. The order-$\frac{1}{4\pi^{2}}$ term: what it does and what it cannot touch
 

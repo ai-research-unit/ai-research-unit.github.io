@@ -677,7 +677,7 @@ The linear entropy of the state of a particle is half the square of the inverse 
 
 A boost acts on the ball as velocity addition, which is the statement that the ball is the velocity space. A boost of rapidity $\theta$ along the state's own axis carries the radius by the addition law of the previous section, $r'=(r+\tanh\theta)/(1+r\tanh\theta)$. Writing the radius as the hyperbolic tangent of a rapidity, $r=\tanh\rho$, the law is $\rho'=\rho+\theta$. The ball is therefore the Klein model of velocity space: its radius is the hyperbolic tangent of the rapidity, its centre is the rest frame, its boundary is the speed of light, and a boost is a hyperbolic translation. The Euclidean radius that measures mixedness and the hyperbolic distance that measures rapidity are the same coordinate in two readings.
 
-The velocity is read off the state; with $c=1$ the four-velocity is the element itself.
+The velocity is read off the state; with the speed one the four-velocity is the element itself.
 
 $$
 \tilde V_\Phi=i\,e_t+\vec v=i\,e_t-\vec s_{\Psi} .

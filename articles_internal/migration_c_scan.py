@@ -66,6 +66,9 @@ MEDIUM = re.compile(
     r"|c\s*=\s*c_0"
     # c^2 = T/rho: a page that defines a wave speed of its own by its ratio
     r"|c\s*\^\s*2\s*=\s*[A-Za-z\\][^,;$\n]{0,20}/\s*[A-Za-z\\]"
+    # the page says in prose that its letter is not the vacuum constant
+    r"|medium-?dependent\s+\$?c\b|variable-\$?c\b|\$c\$\s+(?:is|are)\s+(?:a\s+)?variable"
+    r"|where\s+\$c\$\s+varies|\$c\$\s+varies|local\s+\$c\$"
 )
 # A notation table that gives c a meaning answers half the question, and only
 # half: the row is read against the shapes. The prose form ("one factor c is the
@@ -107,8 +110,12 @@ NAME_PAGE = re.compile(
 # (a complex parameter of an exponential).  Both are names.  c = 1 and c = c_0
 # are excluded because those are the statement that the speed *is* one.
 DEF_NAME = re.compile(
-    r"(?<![A-Za-z\\])c\s*=\s*(?:\\vec|[-+]?\d*\.?\d+\s*[-+]\s*\d*\.?\d*\s*i|[A-Z][A-Za-z]?)"
+    r"(?<![A-Za-z\\])c\s*=\s*(?:\\vec|\\[dt]?frac|[-+]?\d*\.?\d+\s*[-+]\s*\d*\.?\d*\s*i|[A-Z][A-Za-z]?)"
 )
+# c^{2}=c and c in {0,1}: the idempotent projector of the informational pages.
+# The power shape reads it as a mass shell, and no other rule can tell.
+PROJECTOR = re.compile(r"(?<![A-Za-z\\])c\s*\^\s*\{?\s*2\s*\}?\s*=\s*c(?![A-Za-z])"
+                       r"|(?<![A-Za-z\\])c\s*\\in\s*\\\{\s*0\s*,\s*1\s*\\\}")
 # A quaternion coefficient: a+bi+cj+dk names the third basis coefficient c.
 QUAT = re.compile(r"(?<![A-Za-z\\])c\s*[jk](?![A-Za-z])")
 # The "above m c" family spends c as a scalar amplitude of a potential, and the
@@ -141,6 +148,9 @@ NUMBER = re.compile(r"\{(\d+)\}")
 # c_0 is not a name: it is the vacuum anchor and reads 1.
 NAME = re.compile(r"(?<![A-Za-z\\])c_\s*(?:\{(?:[^{}]|\{[^{}]*\})*\}|[A-Za-z](?![A-Za-z]))")
 SUB_C = re.compile(r"[A-Za-z\\]_\s*\{?\s*c(?![A-Za-z])")
+# b<c compares two indices and a<b<c is a chain of them; the letter is an index
+# there.  A velocity on the left (v<c, r<c) is the speed and stays work.
+INDEX_CMP = re.compile(r"(?<![A-Za-z\\])[a-hj-l]\s*(?:<|>|\\lt|\\gt|\\le|\\ge)\s*c(?![A-Za-z])")
 
 
 def spans(text):
@@ -151,7 +161,12 @@ def spans(text):
 # A span that is a list of index letters -- (a,b,c), (b,c), u,d,c,s,t,b -- spends
 # c as one index among several.  It is a name, and dropping the whole span keeps
 # the count honest: the letter is not the speed in any reading of the page.
-INDEX_LIST = re.compile(r'^\s*[\(\[]?\s*[a-z](?:\s*,\s*[a-z])+\s*[\)\]]?\s*$')
+INDEX_LIST = re.compile(
+    r'^\s*[\(\[]?\s*[a-z](?:\s*,\s*[a-z])+\s*[\)\]]?\s*$'
+    # \{a,b,c\} and the equality of two such sets: the letter is one index of
+    # a set, and the set is a name, not a formula.
+    r'|^\s*\\\{[a-z](?:\s*,\s*[a-z])+\\\}(?:\s*=\s*\\\{[a-z](?:\s*,\s*[a-z])+\\\})?\s*$'
+)
 
 
 def body_of(text):
@@ -164,7 +179,8 @@ def body_of(text):
     # spell an expression that neither of them contains: "\nu_m=m" next to a
     # display starting "$c$" read as $\nu_m = m c$.
     raw = "$ ".join(s for s in spans(text) if not INDEX_LIST.match(s))
-    return NUMBER.sub(r"\1", NOISE.sub(" ", SUB_C.sub(" ", NAME.sub(" ", raw))))
+    return INDEX_CMP.sub(" ", NUMBER.sub(
+        r"\1", NOISE.sub(" ", SUB_C.sub(" ", NAME.sub(" ", raw)))))
 
 
 def named_of(text):
@@ -203,10 +219,16 @@ def scan(path):
     elif TOLMAN.search(text) or MEDIUM.search(text) or MEDIUM.search(twin_text(path)):
         role = "medium"
     elif (COSINE.search(text) or DEF_NAME.search(text) or QUAT.search(text)
-          or NAME_PAGE.search(text) or NUMERIC_NAME.search(text)):
+          or NAME_PAGE.search(text) or NUMERIC_NAME.search(text) or PROJECTOR.search(text)):
         role = "name"
     else:
         role = "open"
+    # A page the shapes see and the names account for every time is not a page
+    # to read: the letter is an index on it (c_{ab}, c_{\imath\jmath}), and the
+    # queue is only the residue after the names are subtracted.
+    if role == "open" and total == counts["named"]:
+        role = "name"
+        ev_def = "every letter is a name"
     if role == "open":
         m = DEF_ROW.search(text)
         if m and not LIGHT.search(m.group(1)) and len(re.findall(r"[A-Za-z]{3,}", m.group(1))) >= 2:

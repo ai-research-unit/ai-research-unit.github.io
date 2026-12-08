@@ -49,7 +49,7 @@ fifteen times at $\mu_{\Xi}$ and once at $\mu_{\Xi}+4\mu_{s}$.
 Weyl field has two helicities. The scalar is counted once per real component, sixteen. The count is the one the
 thermal weight uses, and it is the one the rest of the article runs on.
 
-**What the parent's refusal rests on.** A massless population moves at $c$ at every temperature, with no rest frame and
+**What the parent's refusal rests on.** A massless population moves at the speed of light at every temperature, with no rest frame and
 no $\sqrt{T/m}$ to expand in. Forty-six of sixty-two cannot be slowed. But sixteen can, so the refusal is not
 unconditional: it needs the statement that the sixteen are kinematically inaccessible, and the parent supplies it as
 $T\gtrsim M_{\mathrm{VR}}\gtrsim\mu_{\Xi}$, an inequality that points the wrong way for slowing.
@@ -124,7 +124,7 @@ fluid.
 | the population's rest frame | a massive component at rest | no | nothing |
 | the bath's frame | the radiation's stress tensor | yes | no component has a $v$ |
 
-**Why choosing a better frame cannot help.** A boost changes $v$ but not the fact that every component moves at $c$ in
+**Why choosing a better frame cannot help.** A boost changes $v$ but not the fact that every component moves at the speed of light in
 every frame. The corner's limit is frame-independent here only because it is empty in all of them.
 
 ## Why the Count and the Bath Are Different Numbers

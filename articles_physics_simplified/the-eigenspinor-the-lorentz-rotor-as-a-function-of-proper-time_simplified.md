@@ -63,7 +63,7 @@ because a pure vector is anti-fixed by quaternion conjugation, $\vec V^{\natural
 
 ### 4. The field is the rotation rate
 
-With the field-strength biquaternion $\tilde F=i\vec E-\vec B$ (pure vector: $\vec E$ the electric field as imaginary vector part, $\vec B=\mu\vec H$ the magnetic field as real vector part up to the factor $c$), the rate of a charge $q$ in this field is the single identification
+With the field-strength biquaternion $\tilde F=i\vec E-\vec B$ (pure vector: $\vec E$ the electric field as imaginary vector part, $\vec B=\mu\vec H$ the magnetic field as real vector part up to the factor of the speed), the rate of a charge $q$ in this field is the single identification
 
 $$
 \vec\Omega_{\mathrm{LT}}=-\frac{q}{m}\Bigl(i\vec E+\vec B\Bigr)=-\frac{q}{m}\,\tilde F^{*},
