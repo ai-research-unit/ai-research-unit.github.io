@@ -77,18 +77,18 @@
 <h2 id="introduction">Introduction</h2>
 <p>The classical Coulomb problem is the motion of a charged particle in the inverse-square electrostatic field of a fixed charge. Its force law,</p>
 <p>$$
-\vec F = \frac{ϙ_1ϙ_2}{4\pi\epsilon_0}\frac{\vec u_r}{r^2},
+\vec F = \frac{ϙ_1ϙ_2}{4\pi}\frac{\vec u_r}{r^2},
 $$</p>
-<p>is the same inverse-square form as the Kepler force, with the coupling $\kappa = -ϙ_1ϙ_2/(4\pi\epsilon_0)$ replacing $GMm$; for opposite charges the coupling is attractive and the problem is the Kepler problem with a different constant. The orbits are the conic sections derived in the preceding article of this subcategory, and the present article does not repeat them. Its subject is the symmetry that the $1/r$ potential conceals.</p>
+<p>is the same inverse-square form as the Kepler force, with the coupling $\kappa = -ϙ_1ϙ_2/(4\pi)$ replacing $GMm$; for opposite charges the coupling is attractive and the problem is the Kepler problem with a different constant. The orbits are the conic sections derived in the preceding article of this subcategory, and the present article does not repeat them. Its subject is the symmetry that the $1/r$ potential conceals.</p>
 <p>The inverse-square force conserves not only the angular momentum $\vec L = \vec r\times\vec p$ but also the <strong>Runge–Lenz vector</strong> $\vec A = \vec p\times\vec L - m\kappa\vec u_r$. Together these six quantities close under the Poisson bracket into a Lie algebra, and for bound orbits the algebra is $\mathrm{SO}(4)$, the six-dimensional rotation algebra of four-dimensional space. The symmetry is <strong>hidden</strong> in the sense that it is not a symmetry of space; it is a symmetry of the phase space that mixes the conserved orbital vectors. It is the classical origin of the $n^2$ degeneracy of the non-relativistic hydrogen spectrum, and the quantization of the same algebra is how Pauli obtained the Balmer formula before the Schrödinger equation existed.</p>
 <p>The article develops the symmetry in the framework's notation and states plainly what the framework does and does not supply. The generators $\vec L$ and $\vec A$ are real vectors, $\vec L$ is the vector part of the quaternion product $\vec r\vec p$, the clock is $t'=r'_t$ with the material coordinate carrying the length $r'_t$, and every rate is written against $t'$ so that $\vec p=m\,d\vec r/dt'$, and the brackets are computed with the Poisson bracket of the companion article <em>Similitudes Between the Poisson Bracket and the Quantum Commutator</em>. What the framework does <strong>not</strong> supply is the compact algebra $\mathrm{SO}(4)$ itself: the biquaternion algebra is finite-dimensional, and its largest compact subalgebra is the material sector $\mathbb{B}_{\Phi} \cong \mathrm{U}(2)$, of real dimension four, so a compact six-dimensional algebra does not embed in it. The six-dimensional algebra it does carry is its scalar-free part, the Lorentz algebra $\mathrm{SL}(2,\mathbb{C}) \cong \mathrm{SO}(3,1)$ of rotations and boosts — the split real form of the very same complexification as $\mathrm{SO}(4)$, and the symmetry type of the unbound case below. The extra generators of the bound-state symmetry live in the phase space of the particle, not in $\mathbb{B}$, and the article is explicit about that boundary. The non-relativistic hydrogen article records the same boundary from the quantum side, as an open question about the algebraic origin of the degeneracy; the present article supplies the classical symmetry algebra, locates it correctly, and fixes how far the algebra's own structure reaches towards it.</p>
 <h2 id="the-classical-coulomb-problem">The Classical Coulomb Problem</h2>
 <h3 id="the-force-and-the-potential">The Force and the Potential</h3>
 <p>Two point charges at separation $r$ interact with the Coulomb force. For a light charge $ϙ_1$ moving in the field of a fixed heavy charge $ϙ_2$ the force is central and inverse-square,</p>
 <p>$$
-V(r) = \frac{ϙ_1ϙ_2}{4\pi\epsilon_0}\frac{1}{r} , \qquad \vec F = \frac{ϙ_1ϙ_2}{4\pi\epsilon_0}\frac{\vec u_r}{r^2} .
+V(r) = \frac{ϙ_1ϙ_2}{4\pi}\frac{1}{r} , \qquad \vec F = \frac{ϙ_1ϙ_2}{4\pi}\frac{\vec u_r}{r^2} .
 $$</p>
-<p>Writing $\kappa = -ϙ_1ϙ_2/(4\pi\epsilon_0)$ puts the force in the Kepler form $\vec F = -\kappa\vec u_r/r^2$: for opposite charges $ϙ_1ϙ_2 &lt; 0$ so $\kappa &gt; 0$ and the force is attractive, while for like charges $\kappa &lt; 0$ and the force is repulsive. The potential $\tilde{Ξ} = V(r)e_t$ is a central scalar in $\mathbb{B}_{\Psi}$, the force is a real vector in $\mathbb{B}_{\Phi}$ commuting with the position, $[\vec r,\vec F] = 0$, and the whole central-scalar machinery of the preceding articles applies without change.</p>
+<p>Writing $\kappa = -ϙ_1ϙ_2/(4\pi)$ puts the force in the Kepler form $\vec F = -\kappa\vec u_r/r^2$: for opposite charges $ϙ_1ϙ_2 &lt; 0$ so $\kappa &gt; 0$ and the force is attractive, while for like charges $\kappa &lt; 0$ and the force is repulsive. The potential $\tilde{Ξ} = V(r)e_t$ is a central scalar in $\mathbb{B}_{\Psi}$, the force is a real vector in $\mathbb{B}_{\Phi}$ commuting with the position, $[\vec r,\vec F] = 0$, and the whole central-scalar machinery of the preceding articles applies without change.</p>
 <p>The two-body problem reduces to the one-body form by separating the centre of mass, exactly as in the gravitational case, with $m$ the reduced mass and $\vec r$ the relative coordinate. In the atomic case the heavy charge is a nucleus and the reduced mass is close to the electron mass.</p>
 <h3 id="the-absence-of-intrinsic-magnetism">The Absence of Intrinsic Magnetism</h3>
 <p>The subcategory in which this article sits is that of effects <strong>without intrinsic magnetism</strong>, and the Coulomb problem is the archetype. The particle is structureless: it carries charge and mass and nothing else. It has no magnetic moment, because a magnetic moment requires either an internal current distribution or an intrinsic spin, and neither is present. Its motion in the electrostatic field produces a magnetic field by Ampère's law — a uniformly moving charge is a current — but that field is the field of the particle's orbital motion, not of an intrinsic magnetic moment, and it does not react back on the particle in the electrostatic problem. The spin-dependent couplings that would make an intrinsic moment visible, the spin-orbit coupling and the Zeeman and Stern–Gerlach interactions, are absent here and belong to the sibling subcategories on intrinsic magnetism and on higher multipoles.</p>
@@ -96,7 +96,7 @@ $$</p>
 <h3 id="the-bound-and-unbound-orbits">The Bound and Unbound Orbits</h3>
 <p>The effective potential and the orbit classification are those of the Kepler problem, with $\kappa$ carrying the sign of the interaction:</p>
 <p>$$
-V_{\text{eff}}(r) = \frac{ϙ_1ϙ_2}{4\pi\epsilon_0}\frac{1}{r} + \frac{L^2}{2mr^2} = -\frac{\kappa}{r} + \frac{L^2}{2mr^2} .
+V_{\text{eff}}(r) = \frac{ϙ_1ϙ_2}{4\pi}\frac{1}{r} + \frac{L^2}{2mr^2} = -\frac{\kappa}{r} + \frac{L^2}{2mr^2} .
 $$</p>
 <p>For the attractive case $\kappa &gt; 0$: the energy is negative for bound orbits and the orbit is an ellipse with the focus at the fixed charge,</p>
 <p>$$
@@ -104,13 +104,13 @@ r(\theta) = \frac{p}{1 + e\cos(\theta-\theta_0)}, \qquad p = \frac{L^2}{m\kappa}
 $$</p>
 <p>with semi-major axis $a = -\kappa/(2E)$; for $E \geq 0$ the orbit is a parabola or a hyperbola. For the repulsive case $\kappa &lt; 0$ the effective potential is monotonically decreasing, every orbit is unbound, and the orbit is one branch of a hyperbola. The repulsive case is the Rutherford scattering configuration; its deflection is treated in the standard literature and is not needed for the symmetry algebra, which concerns the bound and unbound cases through the sign of the energy.</p>
 <h3 id="the-repulsive-case-and-rutherford-scattering">The Repulsive Case and Rutherford Scattering</h3>
-<p>The repulsive orbit is worth one line because it is the experimental face of the classical Coulomb problem. With $\kappa &lt; 0$, and writing the asymptotic speed as $v_\infty$ so that $E = \tfrac12 mv_\infty^2$ and $L = mv_\infty b$ with $b$ the impact parameter, the eccentricity is $e = \sqrt{1 + 2EL^2/(m\kappa^2)} &gt; 1$ and the orbit is a hyperbola. The deflection angle $\Theta$ between the incoming and outgoing asymptotes satisfies</p>
+<p>The repulsive orbit is worth one line because it is the experimental face of the classical Coulomb problem. With $\kappa &lt; 0$, and writing the asymptotic speed as $v_\infty$ so that $E = \tfrac12 mv_\infty^2$ and $L = mv_\infty b$ with $b$ the impact parameter, the eccentricity is $e = \sqrt{1 + \frac{2EL^{2}}{m\kappa^{2}}} &gt; 1$ and the orbit is a hyperbola. The deflection angle $\Theta$ between the incoming and outgoing asymptotes satisfies</p>
 <p>$$
 \tan\frac{\Theta}{2} = \frac{|\kappa|}{mv_\infty^2 b} ,
 $$</p>
 <p>so that the deflection grows without bound as the impact parameter decreases, and it is toward the force centre for attraction and away from it for repulsion. The classical differential cross section that follows is the Rutherford formula,</p>
 <p>$$
-\frac{d\sigma}{d\Omega} = \left(\frac{|\kappa|}{2mv_\infty^2}\right)^2\frac{1}{\sin^4(\Theta/2)} = \left(\frac{|ϙ_1ϙ_2|}{16\pi\epsilon_0 E}\right)^2\frac{1}{\sin^4(\Theta/2)} ,
+\frac{d\sigma}{d\Omega} = \left(\frac{|\kappa|}{2mv_\infty^2}\right)^2\frac{1}{\sin^4(\Theta/2)} = \left(\frac{|ϙ_1ϙ_2|}{16\pi E}\right)^2\frac{1}{\sin^4(\Theta/2)} ,
 $$</p>
 <p>whose agreement with experiment established the nuclear model of the atom. The formula uses only the classical orbit; no spin, no magnetic moment and no quantum state enters. The particle is the structureless charged point of the central-scalar limit, and the scattering is its purely electrostatic response.</p>
 <h2 id="the-six-conserved-quantities">The Six Conserved Quantities</h2>
@@ -271,7 +271,7 @@ $$</p>
 <p><strong>The boundary the gammas make plain.</strong> The $\mathrm{SU}(2)\oplus\mathrm{SU}(2)$ of the symmetry section is the pair of multipliers, left against right, and the gamma dictionary shows that the two copies are of different kinds: the left multipliers are bivectors, and the right ones are not, $R_{\vec e_x}$ being the vector $\gamma_0$ up to $-i$, $R_{\vec e_y}$ a trivector and $R_{\vec e_z}$ the product of all four. The bivector space is six-dimensional over $\mathbb{C}$ and closed under the commutator, so the two $\mathrm{su}(2)$'s are not its self-dual and anti-self-dual halves; reading them so replaces the action of the algebra on itself by a split of the Lorentz generators, which is a different object. What the algebra reaches is the $\mathrm{so}(3,1)$ of its bivectors together with the $\mathrm{so}(4)$ of its own module structure, and the hidden symmetry of the Coulomb problem is in neither.</p>
 <p><strong>The display.</strong> Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.</p>
 <h2 id="summary">Summary</h2>
-<p>The classical Coulomb problem is the inverse-square force with coupling $\kappa = -ϙ_1ϙ_2/(4\pi\epsilon_0)$. Its force is a central real vector in $\mathbb{B}_{\Phi}$, its potential a central scalar in $\mathbb{B}_{\Psi}$, and its orbits the conic sections. For the attractive case $\kappa &gt; 0$, with the mass written $m$ as everywhere else in this subcategory,</p>
+<p>The classical Coulomb problem is the inverse-square force with coupling $\kappa = -ϙ_1ϙ_2/(4\pi)$. Its force is a central real vector in $\mathbb{B}_{\Phi}$, its potential a central scalar in $\mathbb{B}_{\Psi}$, and its orbits the conic sections. For the attractive case $\kappa &gt; 0$, with the mass written $m$ as everywhere else in this subcategory,</p>
 <p>$$
 p = \frac{L^2}{m\kappa}, \qquad e = \sqrt{1 + \frac{2EL^2}{m\kappa^2}} , \qquad a = -\frac{\kappa}{2E} .
 $$</p>
@@ -321,11 +321,11 @@ $$</p>
 <td>Position, momentum: real vectors in $\operatorname{span}\{\vec e_x,\vec e_y,\vec e_z\}$</td>
 </tr>
 <tr>
-<td>$ϙ_1, ϙ_2$, $\epsilon_0$</td>
-<td>Charges; vacuum permittivity</td>
+<td>$ϙ_1, ϙ_2$</td>
+<td>Charges; the vacuum permittivity is one</td>
 </tr>
 <tr>
-<td>$\kappa = -ϙ_1ϙ_2/(4\pi\epsilon_0)$</td>
+<td>$\kappa = -ϙ_1ϙ_2/(4\pi)$</td>
 <td>Coulomb coupling; $\kappa&gt;0$ attractive</td>
 </tr>
 <tr>
@@ -385,7 +385,7 @@ $$</p>
 <td>Semi-latus rectum, semi-major axis</td>
 </tr>
 <tr>
-<td>$e = \sqrt{1 + 2EL^2/(m\kappa^2)}$</td>
+<td>$e = \sqrt{1 + \frac{2EL^{2}}{m\kappa^{2}}}$</td>
 <td>Eccentricity</td>
 </tr>
 </tbody>

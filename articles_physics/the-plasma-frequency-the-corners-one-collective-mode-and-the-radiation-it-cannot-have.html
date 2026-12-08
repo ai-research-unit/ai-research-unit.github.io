@@ -80,12 +80,12 @@
 the corner's fluid supports. The double limit's field sector is elliptic, and an elliptic field has no waves. The
 article asks whether anything oscillates, at what frequency, and why the oscillation cannot radiate.</p>
 <p><strong>The claim.</strong> The corner has one collective mode, the plasma oscillation at
-$\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$, and it is longitudinal and non-radiating. The transverse light modes have
+$\omega_p=\sqrt{ne^{2}/m_e}$, and it is longitudinal and non-radiating. The transverse light modes have
 decoupled in the double limit, so the mode exists but cannot emit: the corner has an oscillator and no antenna.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;
-\omega_p=\sqrt{\frac{ne^{2}}{\epsilon_0m_e}}=1.892\times10^{-27}
+\omega_p=\sqrt{\frac{ne^{2}}{m_e}}=1.892\times10^{-27}
 \quad(n=3.990\times10^{-75}),
 \qquad
 \omega^{2}=\omega_p^{2}\ \text{at}\ k\to0,
@@ -103,8 +103,8 @@ The corresponding free-space wavelength is $2\pi/\omega_p=3.332\times10^{27}$.</
 <p>The plasma oscillation is the displacement of the electron fluid against the ion background, and its frequency comes
 from the electrostatic restoring force.</p>
 <p><strong>The mechanism.</strong> Displace the electron gas by $\delta x$; a surface charge appears, the electric field inside is
-$E=ne\delta x/\epsilon_0$, and the electron feels the force $-eE$. Newton's law gives
-$m_e\delta\ddot x=-ne^{2}\delta x/\epsilon_0$, and the frequency is the plasma frequency. The ion background is
+$E=ne\delta x$, and the electron feels the force $-eE$. Newton's law gives
+$m_e\delta\ddot x=-ne^{2}\delta x$, and the frequency is the plasma frequency. The ion background is
 fixed at the corner's order, because the ions' mass is larger by the mass ratio and their motion is slower by the
 square root of it.</p>
 <p><strong>The mode's character.</strong> The oscillation is longitudinal: the displacement is along the wavevector, the electric
@@ -130,12 +130,12 @@ of that equation.</p>
 \qquad
 m_e\partial_t\delta\mathbf v=-e\nabla\delta\phi,
 \qquad
-\nabla^{2}\delta\phi=-\frac{e\,\delta n}{\epsilon_0}.
+\nabla^{2}\delta\phi=-e\,\delta n.
 $$</p>
 <p>The system is closed and gives the plasma frequency. Its three equations are the corner's: the continuity equation
 with the accumulation term kept, the Newton's law with the electrostatic force, and the Poisson equation.</p>
 <p><strong>The silence.</strong> A time-dependent longitudinal electric field with no magnetic field is not a solution of Maxwell's
-equations: Maxwell requires $\nabla\times\mathbf B=\mu_0\mathbf j+\mu_0\epsilon_0\partial_t\mathbf E$, and the
+equations: Maxwell requires $\nabla\times\mathbf B=\mathbf j+\partial_t\mathbf E$, and the
 oscillating current supplies exactly the right curl. The corner's equations have no $\mathbf B$ in them, so the mode
 is self-consistent but not electromagnetic. In the full theory the same mode exists and is still longitudinal and
 non-radiating: the plasma oscillation is not a light wave in either theory. The difference is that the full theory
@@ -180,7 +180,7 @@ cannot shine.</p>
 <p><strong>The chain's head.</strong> The density's electron field, coarse-grained into a fluid with a number density and a velocity
 field. The coarse-graining is the corner's, and it uses no $1/(2\pi)$.</p>
 <p><strong>The chain's mode.</strong> The fluid's longitudinal displacement obeys a harmonic equation with frequency
-$\omega_p=(ne^{2}/\epsilon_0m_e)^{1/2}$, and the frequency is independent of the wavelength at the corner's order.
+$\omega_p=(ne^{2}/m_e)^{1/2}$, and the frequency is independent of the wavelength at the corner's order.
 The mode is the chain's only oscillatory output.</p>
 <p><strong>The chain's silence.</strong> The transverse sector has no propagating mode, because the corner's field equations are
 elliptic. The chain therefore produces one mode and deletes the other, and the deletion is the corner's.</p>
@@ -201,7 +201,7 @@ best-defined collective number.</p>
 <p><strong>The comparison with the quantised plasma.</strong> In the quantised theory the mode's quanta are plasmons with energy
 $\nu_p$, and the zero-point energy is subtracted by normal ordering. The corner keeps the frequency and loses the
 quanta, and the loss is the same loss the photon gas suffers.</p>
-<p><strong>The frequency's independence of $h$.</strong> $\omega_p$ is built from $n$, $e$, $m_e$ and $\epsilon_0$, and it contains no
+<p><strong>The frequency's independence of $h$.</strong> $\omega_p$ is built from $n$, $e$ and $m_e$, and it contains no
 $1/(2\pi)$. The mode's quantum would have energy $\nu_p$, but the frequency itself is the corner's, and the plasma's
 reflectivity is a classical prediction that the quantised theory inherits.</p>
 <p><strong>The mode's longitudinal character.</strong> A longitudinal oscillation has no magnetic field to first order, so it cannot
@@ -213,21 +213,21 @@ is $1.892\times10^{-27}$, in the ultraviolet; for the ionosphere's $6.650\times1
 corner's only dissipation mechanism. Landau damping, which needs a distribution function, is the kinetic branch's and
 it is absent from the fluid.</p>
 <p><strong>The mode's restoring force, in one line.</strong> The displacement $\delta x$ produces a surface charge $ne\delta x$, hence
-a field $ne\delta x/\epsilon_0$, hence a restoring force $ne^{2}\delta x/\epsilon_0$ per electron, and the ratio to
+a field $ne\delta x$, hence a restoring force $ne^{2}\delta x$ per electron, and the ratio to
 $m_e\delta x$ is $\omega_p^{2}$. Every number in the mode is in that line.</p>
 <p><strong>What the mode is not.</strong> It is not a photon with a mass: the dispersion is $\omega=\omega_p$ at $k=0$ and the
 longitudinal mode has no magnetic field, so the corner's plasma has a gap without a propagating branch. The gap is
 the difference between a plasma and a dielectric.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li>The frequency. $\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$.</li>
+<li>The frequency. $\omega_p=\sqrt{ne^{2}/m_e}$.</li>
 <li>The value. $1.892\times10^{-27}$ at $n=3.990\times10^{-75}$.</li>
 <li>The energy. $\frac{1}{2\pi}\omega_p=2.974\times10^{-28}$.</li>
 <li>The wavelength. $2\pi/\omega_p=3.332\times10^{27}$.</li>
 <li>The mode's character. Longitudinal; $\nabla\times\mathbf E=0$.</li>
 <li>The dispersion. $\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$.</li>
 <li>The gap. $\omega\to\omega_p$ as $k\to0$.</li>
-<li>The restoring force. $m_e\delta\ddot x=-ne^{2}\delta x/\epsilon_0$.</li>
+<li>The restoring force. $m_e\delta\ddot x=-ne^{2}\delta x$.</li>
 <li>The ion's role. Fixed at the corner's order.</li>
 <li>The transverse sector. $\omega^{2}=k^{2}$ with $v\to0$, decoupled.</li>
 <li>The silence. No $\mathbf B$ in the corner's equations; the mode is not a light wave.</li>
@@ -237,7 +237,7 @@ the difference between a plasma and a dielectric.</p>
 <li>The count. One mode, with the pressure and the ion dynamics stated as the conditions.</li>
 </ol>
 <h2 id="summary">Summary</h2>
-<p>The corner's one collective mode is the plasma oscillation at $\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$, longitudinal
+<p>The corner's one collective mode is the plasma oscillation at $\omega_p=\sqrt{ne^{2}/m_e}$, longitudinal
 and gapped, with the pressure's dispersion as its only $k$-dependence. The transverse modes have decoupled, so the
 mode cannot radiate: the corner has an oscillator and no antenna.</p>
 <div class="table-scroll"><table>

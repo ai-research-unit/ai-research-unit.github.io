@@ -75,34 +75,34 @@
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 <p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
-<p><strong>Claim.</strong> The Debye length $\sqrt{\epsilon_0kT/ne^{2}}$ contains no power of the action constant; but the same screening formula written through the compressibility becomes the Thomas–Fermi length when the gas is degenerate, and that length contains the action constant explicitly. The constant re-enters through the density of states, and the crossover is at $kT\sim E_F$.</p>
+<p><strong>Claim.</strong> The Debye length $\sqrt{kT/ne^{2}}$ contains no power of the action constant; but the same screening formula written through the compressibility becomes the Thomas–Fermi length when the gas is degenerate, and that length contains the action constant explicitly. The constant re-enters through the density of states, and the crossover is at $kT\sim E_F$.</p>
 <p>$$
 \boxed{\;
-\lambda_D=\sqrt{\frac{\epsilon_0kT}{ne^{2}}}=1.70\times10^{28}
+\lambda_D=\sqrt{\frac{kT}{ne^{2}}}=1.70\times10^{28}
 \quad(n=6.65\times10^{-84},T=2.82\times10^{-29}),
 \qquad
-\lambda_{TF}=\sqrt{\frac{\epsilon_0E_F}{ne^{2}}}=2.47\times10^{24}
+\lambda_{TF}=\sqrt{\frac{E_F}{ne^{2}}}=2.47\times10^{24}
 \quad(n=6.65\times10^{-76})
 \;}
 $$</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-screened-potential">1. The screened potential</h3>
-<p>A test charge in the gas is screened: $\phi=\frac{q}{4\pi\epsilon_0r}e^{-r/\lambda_D}$. Poisson's equation with the linearised Boltzmann response, $\delta n=n\,e\phi/kT$, gives the length. The derivation uses the classical distribution — the Boltzmann factor is the $\varepsilon_{\mathrm{cls}}\to0$ limit of the Fermi distribution — and that is where the classicality enters.</p>
+<p>A test charge in the gas is screened: $\phi=\frac{q}{4\pi r}e^{-r/\lambda_D}$. Poisson's equation with the linearised Boltzmann response, $\delta n=n\,e\phi/kT$, gives the length. The derivation uses the classical distribution — the Boltzmann factor is the $\varepsilon_{\mathrm{cls}}\to0$ limit of the Fermi distribution — and that is where the classicality enters.</p>
 <h3 id="2-what-the-length-measures">2. What the length measures</h3>
 <p>$\lambda_D$ is the distance over which the gas can rearrange its charge. It grows with $T$, because a hotter gas has more thermal energy to spend on rearrangement, and shrinks with $n$ and $e$, because a denser or more strongly charged gas screens more effectively.</p>
 <h3 id="3-the-degenerate-limit">3. The degenerate limit</h3>
 <p>Below $kT\sim E_F$ the response becomes $\delta n=\frac32n\,\delta\mu/E_F$, and the length becomes
-$\lambda_{TF}=\sqrt{\epsilon_0E_F/ne^{2}}$. The two are one formula with the thermal energy replaced by the Fermi energy.</p>
+$\lambda_{TF}=\sqrt{E_F/ne^{2}}$. The two are one formula with the thermal energy replaced by the Fermi energy.</p>
 <h3 id="4-where-the-action-constant-enters">4. Where the action constant enters</h3>
 <p>$$
 E_F=\frac{1}{2m_e}\Bigl(\frac{3n}{8\pi}\Bigr)^{2/3}=5.88\times10^{-29},
 \qquad
-\lambda_{TF}\propto\frac{n^{-1/6}}{\sqrt{m_ee^{2}/\epsilon_0}}.
+\lambda_{TF}\propto\frac{n^{-1/6}}{\sqrt{m_ee^{2}}}.
 $$</p>
 <p>The field equation has no action constant; the constitutive relation does. The constant enters through the density of states, and the screening length is the clearest example of a classical length carrying a quantum constant.</p>
 <h3 id="5-the-unified-form">5. The unified form</h3>
 <p>$$
-k_s^{2}=\frac{e^{2}}{\epsilon_0}\frac{\partial n}{\partial\mu},
+k_s^{2}=e^{2}\frac{\partial n}{\partial\mu},
 \qquad
 \frac{\partial n}{\partial\mu}=\frac{n}{kT}\ \text{classical},
 \qquad
@@ -151,11 +151,11 @@ $$</p>
 </ul>
 <h2 id="five-sentence-summary">Five-Sentence Summary</h2>
 <ol>
-<li>The Debye length $\sqrt{\epsilon_0kT/ne^{2}}$ is classical and contains no power of the action constant.</li>
+<li>The Debye length $\sqrt{kT/ne^{2}}$ is classical and contains no power of the action constant.</li>
 <li>It comes from Poisson's equation with the Boltzmann response, and its value is $1.70\times10^{28}$ for a laboratory plasma.</li>
 <li>In the degenerate regime the response becomes $\frac32n/E_F$ and the length becomes the Thomas–Fermi length, $2.47\times10^{24}$ for a metal.</li>
 <li>The Fermi energy contains the action constant, so the degenerate length does too: $\lambda_{TF}\propto n^{-1/6}/\sqrt{m}$.</li>
-<li>Both lengths are $k_s^{-2}=\frac{e^{2}}{\epsilon_0}\partial n/\partial\mu$: one formula, with the action constant in the response.</li>
+<li>Both lengths are $k_s^{-2}=e^{2}\partial n/\partial\mu$: one formula, with the action constant in the response.</li>
 </ol>
 <h2 id="one-sentence-version">One-Sentence Version</h2>
 <p>The Debye length is classical and constant-free, but its degenerate successor, the Thomas–Fermi length, contains the action constant through the density of states, so the constant re-enters a classical length at the crossover $kT\sim E_F$.</p>

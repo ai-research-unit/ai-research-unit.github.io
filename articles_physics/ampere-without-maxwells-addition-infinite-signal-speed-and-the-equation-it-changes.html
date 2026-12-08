@@ -89,9 +89,9 @@ retardation no longer exists to be excited.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;
-\nabla\!\cdot\!\mathbf E=\frac{\rho}{\epsilon_0},
+\nabla\!\cdot\!\mathbf E=\rho,
 \qquad
-\nabla\times\mathbf B=\mu_0\mathbf j,
+\nabla\times\mathbf B=\mathbf j,
 \qquad
 \nabla\!\cdot\!\mathbf B=0,
 \qquad
@@ -117,27 +117,27 @@ the electric field. Its time derivative is of order $(v)^{2}$, so Faraday's law 
 at leading order, and Ampère's law loses its displacement current, which is of the same order. The leading system is
 the decoupled electrostatic and magnetostatic pair.</p>
 <p><strong>The order counting.</strong> The electric field's divergence is sourced by the charge and is order one. The magnetic
-field's curl is sourced by the current and is order $v$. The displacement current, $\epsilon_0\partial\mathbf E/\partial t$,
+field's curl is sourced by the current and is order $v$. The displacement current, $\partial\mathbf E/\partial t$,
 is order $(v)^{2}$ times the conduction current, so it is omitted at the leading order and appears at the next.</p>
-<p><strong>The equation that changes.</strong> Taking the divergence of Ampère's law gives $0=\mu_0\nabla\!\cdot\!\mathbf j$. The
+<p><strong>The equation that changes.</strong> Taking the divergence of Ampère's law gives $0=\nabla\!\cdot\!\mathbf j$. The
 continuity equation, $\partial_t\rho+\nabla\!\cdot\!\mathbf j=0$, therefore holds only if $\partial_t\rho=0$. The
 double limit's field equation does not merely approximate Maxwell's; it <em>asserts</em> that the current is divergenceless,
 and that assertion is false whenever charge accumulates. The equation it changes is the continuity equation, and
 Maxwell's addition is exactly the term that restores it.</p>
-<p><strong>The repair's structure.</strong> Adding $\epsilon_0\partial_t\mathbf E$ to Ampère's law restores the continuity equation,
-because $\nabla\!\cdot\!\partial_t\mathbf E=\partial_t\rho/\epsilon_0$. The displacement current is therefore not a
+<p><strong>The repair's structure.</strong> Adding $\partial_t\mathbf E$ to Ampère's law restores the continuity equation,
+because $\nabla\!\cdot\!\partial_t\mathbf E=\partial_t\rho$. The displacement current is therefore not a
 correction to the magnetic field's source; it is the term that makes the source consistent with charge
 conservation. The article states the repair's logic because it is the reason the term cannot be omitted in a
 time-dependent problem even when it is numerically small.</p>
 <h2 id="the-solutions">The Solutions</h2>
 <p>The solutions are the static fields, and their signal speed is infinite.</p>
-<p><strong>The Coulomb solution.</strong> $\mathbf E=\frac{q}{4\pi\epsilon_0}\frac{\vec u_r}{r^{2}}$ for a point charge at
+<p><strong>The Coulomb solution.</strong> $\mathbf E=\frac{q}{4\pi}\frac{\vec u_r}{r^{2}}$ for a point charge at
 rest. If the charge moves, the field at a distance $r$ changes at the same instant, because the equation has no
 time derivative and no retardation. The signal speed is infinite, and the infinity is the statement that the
 equation is elliptic.</p>
-<p><strong>The Biot–Savart solution.</strong> $\mathbf B=\frac{\mu_0}{4\pi}\int\frac{\mathbf j\times\vec u_r}{r^{2}}\,\mathrm d^{3}r'$
+<p><strong>The Biot–Savart solution.</strong> $\mathbf B=\frac{1}{4\pi}\int\frac{\mathbf j\times\vec u_r}{r^{2}}\,\mathrm d^{3}r'$
 for a steady current. It too is instantaneous: changing the current changes the field everywhere at once.</p>
-<p><strong>No wave.</strong> The wave equation for the potentials becomes Poisson's equation, $\nabla^{2}\phi=-\rho/\epsilon_0$ with
+<p><strong>No wave.</strong> The wave equation for the potentials becomes Poisson's equation, $\nabla^{2}\phi=-\rho$ with
 no $\partial_t^{2}$ term. A Poisson equation has no propagating solutions, so the corner has no light. That is the
 sharpest statement of the corner's field sector: it is a theory of fields without waves.</p>
 <p><strong>The retarded solution's absence.</strong> The Liénard–Wiechert potential's retardation, the $t-r$ argument, is the
@@ -195,7 +195,7 @@ matters because the corner's defect is a missing term and not a divergent coeffi
 accurately, and the error is the ratio of the two time scales. The price is therefore small for circuits and
 unbounded for antennas, and the article's applications are the small-ratio ones.</p>
 <h2 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h2>
-<p><strong>The deformation that restores Maxwell.</strong> Adding $\epsilon_0\partial_t\mathbf E$ to Ampère's law restores the
+<p><strong>The deformation that restores Maxwell.</strong> Adding $\partial_t\mathbf E$ to Ampère's law restores the
 hyperbolic system, and the restoration is a single term in one equation. The deformation is the corpus's Maxwell
 theory, and the corner's absence is the difference between two equations that differ by one derivative.</p>
 <p><strong>The deformation to Galilean invariance.</strong> The corner's equations are Galilean invariant, and Maxwell's are not: the
@@ -220,19 +220,19 @@ with its dynamical time, and the ratio is the radiation's small parameter. Circu
 order $10^{-3}$ at the scale of a bench circuit, which is why the corner's circuit laws are accurate and its antenna is absent.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li>The electronstatic equation. $\nabla\!\cdot\!\mathbf E=\rho/\epsilon_0$.</li>
-<li>The magnetostatic equation. $\nabla\times\mathbf B=\mu_0\mathbf j$, no displacement current.</li>
-<li>The divergence of Ampère. $0=\mu_0\nabla\!\cdot\!\mathbf j$.</li>
+<li>The electronstatic equation. $\nabla\!\cdot\!\mathbf E=\rho$.</li>
+<li>The magnetostatic equation. $\nabla\times\mathbf B=\mathbf j$, no displacement current.</li>
+<li>The divergence of Ampère. $0=\nabla\!\cdot\!\mathbf j$.</li>
 <li>The continuity equation. $\partial_t\rho+\nabla\!\cdot\!\mathbf j=0$, so $\partial_t\rho=0$ is required.</li>
 <li>The signal speed. Infinite; the equations are elliptic.</li>
-<li>The wave equation. Poisson's, $\nabla^{2}\phi=-\rho/\epsilon_0$.</li>
+<li>The wave equation. Poisson's, $\nabla^{2}\phi=-\rho$.</li>
 <li>The induced electric field. Order $(v)^{2}$; $\nabla\times\mathbf E=0$ at leading order.</li>
 <li>The displacement current's order. $(v)^{2}$ times the conduction current.</li>
 <li>The circuit's drift velocity. Of order $3.3\times10^{-12}$, so $(v)^{2}\sim10^{-23}$.</li>
-<li>The Coulomb solution. $\frac{q}{4\pi\epsilon_0}\vec u_r/r^{2}$, instantaneous.</li>
+<li>The Coulomb solution. $\frac{q}{4\pi}\vec u_r/r^{2}$, instantaneous.</li>
 <li>The Biot–Savart solution. Instantaneous, with relative error $(v)^{2}$.</li>
 <li>The capacitor. $\nabla\!\cdot\!\mathbf j\neq0$; the corner has no solution.</li>
-<li>The repair. $\epsilon_0\partial_t\mathbf E$ restores continuity.</li>
+<li>The repair. $\partial_t\mathbf E$ restores continuity.</li>
 <li>The antenna. Radiation at $v^{3}$; outside the corner.</li>
 <li>The type change. Hyperbolic to elliptic, a singular limit.</li>
 </ol>
@@ -251,8 +251,8 @@ is the continuity equation, and Maxwell's addition is exactly its repair.</p>
 <tbody>
 <tr>
 <td>Ampère's law</td>
-<td>$\mu_0\mathbf j$</td>
-<td>$\mu_0\mathbf j+\mu_0\epsilon_0\partial_t\mathbf E$</td>
+<td>$\mathbf j$</td>
+<td>$\mathbf j+\partial_t\mathbf E$</td>
 </tr>
 <tr>
 <td>equation type</td>
@@ -301,7 +301,7 @@ term that makes the equation consistent.</p>
 <td>the magnetic field, order $v$</td>
 </tr>
 <tr>
-<td>$\epsilon_0\partial_t\mathbf E$</td>
+<td>$\partial_t\mathbf E$</td>
 <td>the displacement current</td>
 </tr>
 <tr>

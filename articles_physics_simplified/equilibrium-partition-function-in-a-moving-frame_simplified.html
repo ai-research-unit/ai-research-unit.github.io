@@ -80,9 +80,9 @@
 <h3 id="1-math6-is-a-period-along-a-direction-not-a-number">1. $\beta$ is a period along a direction, not a number</h3>
 <p>From the local-thermal-structure article, quoted and not re-derived,</p>
 <p>$$
-\beta=\frac{m}{2\pi\nu_mk_BT},
+\beta=\frac{m}{2\pi\nu_mT},
 $$</p>
-<p>with $\beta$ the imaginary-time circumference, a length in these letters, $m$ the mass, $\nu_m$ the mass frequency, $k_B$ Boltzmann's constant, $T$ the temperature. The only use made of it here is that $\beta$ is a <em>period</em> and not a number: a length measured along a direction, and the direction is what the boost acts on. In the rest frame the thermal displacement is</p>
+<p>with $\beta$ the imaginary-time circumference, a length in these letters, $m$ the mass, $\nu_m$ the mass frequency, $T$ the temperature. The only use made of it here is that $\beta$ is a <em>period</em> and not a number: a length measured along a direction, and the direction is what the boost acts on. In the rest frame the thermal displacement is</p>
 <p>$$
 \tilde\beta_{\Phi,0}=\beta\,ie_t,\qquad \langle\tilde\beta_{\Phi,0}\rangle_{\natural}=-\beta^{2},
 $$</p>
@@ -93,7 +93,7 @@ $$</p>
 \tilde\beta_{\Phi}=\beta\tilde V_{\Phi}=\beta\gamma\bigl(ie_t+\vec\beta_{\mathrm{vel}}\bigr),\qquad \langle\tilde\beta_{\Phi}\rangle_{\natural}=\beta^{2}(-1)=-\beta^{2}.
 $$</p>
 <p>The norm is unchanged by the boost, and that is the whole of the statement that the period is a scalar. What the boost changes is the <em>direction</em> of the displacement: it acquires a spatial part $\beta\gamma\vec\beta_{\mathrm{vel}}$, so the thermal circle is tilted in any frame in which the fluid moves. In components, all indices low, $\beta_{\Phi,t}=i\beta\gamma$ and $\beta_{\Phi,k}=\beta\gamma\beta_{\mathrm{vel},k}$ — the temporal component is $i$ times a length, the $i$ belonging to the element exactly as $p_{\Phi,t}=iE$ carries the $i$ of the same slot, and the product of two $i$'s is what makes the contraction below real.</p>
-<h3 id="3-the-exponent-is-a-contraction-and-it-is-boost-independent-hence-math31-is-a-scalar">3. The exponent is a contraction, and it is boost-independent — hence $Z$ is a scalar</h3>
+<h3 id="3-the-exponent-is-a-contraction-and-it-is-boost-independent-hence-math30-is-a-scalar">3. The exponent is a contraction, and it is boost-independent — hence $Z$ is a scalar</h3>
 <p>With $p_{\Phi,\jmath}=m\tilde V_{\Phi,\jmath}$ the flow momentum, the thermal exponent is</p>
 <p>$$
 -2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}=-2\pi\beta m\langle\tilde V_{\Phi}\rangle_{\natural}=-2\pi\beta m(-1)=\beta\nu_m=\beta\,2\pi\nu_m,
@@ -109,7 +109,7 @@ Z=2\,\mathrm{Sc}\Bigl(\exp\Bigl(-2\pi\beta_{\Phi,\jmath}p_{\Phi,\jmath}\Bigr)\Bi
 $$</p>
 <p>the moving frame does not have its own partition function. Why the trace cannot see the boost, in one sentence: a trace is a sum over states of a scalar weight, a boost relabels the states unitarily, and a sum over a complete set is invariant under a unitary relabelling — the partition function is frame-independent for the same reason the dimension of a Hilbert space is. At $\vec\beta_{\mathrm{vel}}=0$, $\gamma=1$ the rest-frame article is recovered exactly, the check that the boost has been inserted and nothing else; the article adds one parameter $\vec\beta_{\mathrm{vel}}$ and one structural fact, that the thermal element is an element with a direction.</p>
 <p>The Matsubara condition along a tilted circle: $\tilde\Xi(\tilde R_\Phi+\tilde\beta_\Phi)=\pm\tilde\Xi(\tilde R_\Phi)$, plus for bosons and minus for fermions, the shift having a spatial part so that field values at points separated by a spacelike displacement are identified too; a mode is allowed when $2\pi\nu_{\Phi,\jmath}\beta_{\Phi,\jmath}=2\pi n$, whose spacing is $2\pi/\beta$ at rest and $2\pi/(\beta\gamma)$ in a frame where the fluid moves. The caution the letters require: the usual $\omega_n=2\pi n/\beta$ is in a moving frame the spacing along the tilted circle, not the energy spacing, which is $\gamma$ times larger by the time dilation of the period; a reader who quotes $2\pi n/\beta$ without the tilt has the right spacing and the wrong axis. The invariant statement is the contraction, and it is the only one that survives the boost without bookkeeping.</p>
-<h3 id="4-the-observed-temperature-is-math54-because-the-observer-reads-the-temporal-component">4. The observed temperature is $T/\gamma$, because the observer reads the temporal component</h3>
+<h3 id="4-the-observed-temperature-is-math53-because-the-observer-reads-the-temporal-component">4. The observed temperature is $T/\gamma$, because the observer reads the temporal component</h3>
 <p>With $\beta_{\Phi,t}=i\beta\gamma$, the period the observer measures is $\gamma$ times the rest-frame one,</p>
 <p>$$
 \beta_{\mathrm{obs}}=\gamma\beta,\qquad T_{\mathrm{obs}}=\frac{T}{\gamma},\qquad \beta_{\mathrm{obs}}T_{\mathrm{obs}}=\beta T,
@@ -166,7 +166,7 @@ w_{\mathrm{fl}}=(w_{\mathrm{fl,rest}}+p_{\mathrm{th}})\gamma^{2}-p_{\mathrm{th}}
 $$</p>
 <p>the pressure a scalar under a boost along the flow — a boost along the flow leaves the transverse stresses untouched and transforms only the temporal and longitudinal components, and since the trace of the stress is a scalar, a $\gamma^{2}$ growth of the energy density forces the pressure to be fixed. At $\beta_{\mathrm{vel}}\to1$ the energy density grows without bound while the pressure stays fixed.</p>
 <p>Entropy density carries one factor of $\gamma$, the total entropy being a scalar: $s_{\mathrm{ent}}=\gamma s_{\mathrm{ent,rest}}$, $S=\int d^{3}r\,s_{\mathrm{ent}}$ — the density grows by $\gamma$ and the volume contracts by $1/\gamma$, and the two cancel, which is why the second law can be stated in any frame.</p>
-<p>Free energy is a scalar because $Z$ and $\beta$ are: with $F=-k_BT\log Z=-(\frac{1}{2\pi\beta})\log Z$,</p>
+<p>Free energy is a scalar because $Z$ and $\beta$ are: with $F=-T\log Z=-(\frac{1}{2\pi\beta})\log Z$,</p>
 <p>$$
 F_{\mathrm{obs}}=F_{\mathrm{rest}}=-p_{\mathrm{th}}V_0,
 $$</p>
