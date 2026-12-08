@@ -13,22 +13,22 @@
 
 ## The Amplitude
 
-**The conventions, once.** Propagator $i\slashed{k}/k^{2}$ for a massless fermion; vertex $-ig\gamma^{\mu}t^{a}$; a closed fermion loop carries $-1$; $\operatorname{tr}(t^{a}t^{b})=T_R\delta^{ab}$. The amplitude for the vacuum polarization with one Dirac field in the loop is
+**The conventions, once.** Propagator $i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)/k^{2}$ for a massless fermion; vertex $g\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t^{a}$; a closed fermion loop carries $-1$; $\operatorname{tr}(t^{a}t^{b})=T_R\delta^{ab}$. The amplitude for the vacuum polarization with one Dirac field in the loop is
 
 $$
-i\Pi^{\mu\nu}_{ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\operatorname{tr}\left[(-ig\gamma^{\mu}t^{a})\frac{i(\slashed{k}+\slashed{q})}{(k+q)^{2}}(-ig\gamma^{\nu}t^{b})\frac{i\slashed{k}}{k^{2}}\right],
+i\Pi^{\mu\nu}_{ab}(q)=(-1)\int\frac{d^{d}k}{(2\pi)^{d}}\operatorname{tr}\left[g\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t^{a}\,\frac{i\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)}{(k+q)^{2}}\,g\,L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t^{b}\,\frac{i\,\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)}{k^{2}}\right],
 $$
 
 and the three signs multiply to one: $(-ig)^{2}=-g^{2}$ from the vertices, $(i)^{2}=-1$ from the two propagators, $-1$ from the closed loop, and $(-g^{2})(-1)(-1)=-g^{2}$. Hence
 
 $$
-i\Pi^{\mu\nu}_{ab}(q)=-g^{2}T_R\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\operatorname{tr}\left[\gamma^{\mu}(\slashed{k}+\slashed{q})\gamma^{\nu}\slashed{k}\right]}{k^{2}(k+q)^{2}} .
+i\Pi^{\mu\nu}_{ab}(q)=-g^{2}T_R\delta_{ab}\int\frac{d^{d}k}{(2\pi)^{d}}\frac{\operatorname{tr}\left[L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\right]}{k^{2}(k+q)^{2}} .
 $$
 
-**The trace.** With $\operatorname{tr}[\gamma^{\mu}\gamma^{\alpha}\gamma^{\nu}\gamma^{\beta}]=4(g^{\mu\alpha}g^{\nu\beta}-g^{\mu\nu}g^{\alpha\beta}+g^{\mu\beta}g^{\nu\alpha})$,
+**The trace.** With $\operatorname{tr}[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\alpha}}R_{\vec e_{\mathrm{spt}(\alpha)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,iL_{e_{\beta}}R_{\vec e_{\mathrm{spt}(\beta)}}]=4(g^{\mu\alpha}g^{\nu\beta}-g^{\mu\nu}g^{\alpha\beta}+g^{\mu\beta}g^{\nu\alpha})$,
 
 $$
-\operatorname{tr}\left[\gamma^{\mu}(\slashed{k}+\slashed{q})\gamma^{\nu}\slashed{k}\right]
+\operatorname{tr}\left[L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\bigl(\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)+\bigl(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigr)L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigl(i\sum_{\imath}k_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\right]
 =4\left[(k+q)^{\mu}k^{\nu}+(k+q)^{\nu}k^{\mu}-g^{\mu\nu}(k^{2}+k\cdot q)\right].
 $$
 

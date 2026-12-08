@@ -407,7 +407,7 @@ $$
 \Box_A = \partial^2/\partial \tau^2 - \Delta_\Phi ,
 $$
 
-so each component of $B$ solves a Klein–Gordon–Fock-type equation whose mass is the norm $(\vec F,\vec F)$ of the coefficient, plus one first-order directional term. *The Klein–Gordon Equation in Biquaternionic Form* treats that operator and the sense in which the vector coefficient makes it factor into first-order operators, which is the point of contrast with its scalar-coefficient case. The inhomogeneous equation is solved by convolution with the fundamental solution
+so each component of $B$ solves a Klein–Gordon–Fock-type equation whose mass is the norm $(\vec F,\vec F)$ of the coefficient, plus one first-order directional term. *The Free Klein–Gordon Equation in Biquaternionic Form* treats that operator and the sense in which the vector coefficient makes it factor into first-order operators, which is the point of contrast with its scalar-coefficient case. The inhomogeneous equation is solved by convolution with the fundamental solution
 
 $$
 \tilde{Ξ}(\tau,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) = \frac{\exp(i\theta_{\mathrm{spa}})}{4\pi|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|},\qquad \theta_{\mathrm{spa}}=(\vec F,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\mathbb{R},\left((1-a)\,\delta(\tau-|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|) + a\,\delta(\tau+|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|)\right) + \tilde{Ξ}_(\tau,r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),

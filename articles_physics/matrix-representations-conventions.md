@@ -50,6 +50,46 @@ Each row is the operator identity read on the element that follows the bar: $\ga
 
 **The test.** Open the article at a body section and read the symbols. A sigma or a gamma in a body section is a violation. The display is replaced by its basis operators before the article is published, and the array moves to the legacy section if it is worth keeping.
 
+**The operator level, not only the bilinear.** The six rows above decide a bilinear at once, because the right factor is the element that follows the bar. The same five substitutions decide an *operator*, and the operators are where a body section used to print a contraction: a momentum, a derivative, a propagator, a trace. A contraction is written with the index repeated low, so no metric enters and the weight sits inside the product:
+$$
+\gamma\cdot p=\sum_{\mu}\gamma_{\mu}p_{\mu}\mapsto i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},\qquad
+i\gamma\cdot\partial\mapsto-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu},
+\qquad
+i\gamma\cdot D\mapsto-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu},
+$$
+with $p$ any four-vector. The second and third rows are the first with the $i$ of the operator folded into the $i$ of the substitution, $i\cdot i=-1$; the same folding gives the massless bilinear of the last row above, $i\bar S\gamma_{\mu}\partial_{\mu}S\mapsto-\sum_{\mu}\bar S\,e_{\mu}(\partial_{\mu}S)\,\vec e_{\mathrm{spt}(\mu)}$. The square of the contraction is the metric,
+$$
+\bigl(\gamma\cdot p\bigr)^2=p^{2}I,\qquad p^{2}=p_t^{2}-\lvert\vec p\rvert^{2},
+$$
+and it is what makes the free propagator the difference of two squares and the spin sums close:
+$$
+S(p)=\frac{i}{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m+i\epsilon},\qquad
+\sum_s u_s(p)\bar u_s(p)=i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m,\qquad
+\sum_s v_s(p)\bar v_s(p)=i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m .
+$$
+The pole is $p^{2}=m^{2}$, the determinant follows from the square, $\det(\gamma\cdot p-m)=(p^{2}-m^{2})^{2}$, and the vector Ward identity follows from the linearity of the contraction. The last is the one place where a single $i$ is carried along the whole line, because both sides are the same contraction:
+$$
+\sum_{\mu}k_{\mu}\gamma_{\mu}=\gamma\cdot k=\bigl(\gamma\cdot p-m\bigr)-\bigl(\gamma\cdot(p-k)-m\bigr)
+\ \mapsto\
+i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}
+=\bigl(\gamma\cdot p-m\bigr)-\bigl(\gamma\cdot(p-k)-m\bigr)
+$$
+with the two bracketed differences read through the first row of this paragraph. *The slash is not used*: $\not p$ and $\slashed p$ are not part of the notation, and a slashed momentum is the contraction above, written out.
+
+**The trace, in the same frame.** A trace of a string of frame basis operators is read in absolute value from the same table, with one sign per factor of $i$ and the weight $\varepsilon$ on each diagonal entry. The four-component trace is the one of the $2\times2$ image doubled, $4\,\mathrm{Sc}$, so it is real on the frame basis operators and the identities are the ones the QED and QCD body sections cite:
+
+| legacy | body |
+|---|---|
+| $\mathrm{tr}\,\gamma_{\mu}\gamma_{\nu}$ | $\mathrm{tr}\,\bigl(iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr)=4\varepsilon_{\mu}\delta_{\mu\nu}$ |
+| $\mathrm{tr}\,\gamma_{\mu}\gamma_{\nu}\gamma_{\alpha}\gamma_{\beta}$ | $\mathrm{tr}\,\bigl(iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,iL_{e_{\alpha}}R_{\vec e_{\mathrm{spt}(\alpha)}}\,iL_{e_{\beta}}R_{\vec e_{\mathrm{spt}(\beta)}}\bigr)=4\bigl(\varepsilon_{\mu}\delta_{\mu\alpha}\varepsilon_{\nu}\delta_{\nu\beta}-\varepsilon_{\mu}\delta_{\mu\nu}\varepsilon_{\alpha}\delta_{\alpha\beta}+\varepsilon_{\mu}\delta_{\mu\beta}\varepsilon_{\nu}\delta_{\nu\alpha}\bigr)$ |
+| $\mathrm{tr}\,\gamma_5\gamma_{\imath}\gamma_{\jmath}\gamma_{\rho}\gamma_{\sigma}$ | $\mathrm{tr}\,\bigl(-iR_{\vec e_z}\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\,iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\,iL_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}\,iL_{e_{\sigma}}R_{\vec e_{\mathrm{spt}(\sigma)}}\bigr)=-4i\,\epsilon_{\imath\jmath\rho\sigma}$ |
+| $\mathrm{tr}\,\gamma\cdot a\,\gamma\cdot b$ | $\mathrm{tr}\,\bigl(i\sum_{\mu}a_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,i\sum_{\nu}b_{\nu}L_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr)=4\,a\cdot b$ |
+| odd string | $0$ |
+
+**The chirality operator in a projector.** The fifth enters a body formula as $-iR_{\vec e_z}$, so the left-handed projector is $\tfrac12(1-\gamma_5)\mapsto\tfrac12(1+iR_{\vec e_z})$, and a product with a frame basis operator folds the two $i$'s, $\gamma_{\mu}\gamma_5\mapsto L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}\vec e_z}$ and $\gamma_5\gamma_{\mu}\mapsto L_{e_{\mu}}R_{\vec e_z\vec e_{\mathrm{spt}(\mu)}}$. Both are the two-sided operator of the frame, with the two right multipliers composed in the order of the product.
+
+**Checked on the corpus's own operators.** The five identities above were verified numerically on the $4\times4$ operators $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and $-iR_{\vec e_z}$ at random momenta: the Clifford relation $\{iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\}=2\varepsilon_{\mu}\delta_{\mu\nu}I_4$, the square $(\gamma\cdot p)^2=p^2I$, the determinant $\det(\gamma\cdot p-m)=(p^{2}-m^{2})^{2}$, the anticommutator $\{\gamma\cdot p,\gamma_5\}=0$, the two- and four-index traces, and $\mathrm{tr}\,\gamma_5\gamma_0\gamma_1\gamma_2\gamma_3=-4i$. The sign of every entry is the one the substitution fixes; none is chosen to fit.
+
 **Why this is a rule and not a taste.** An array carries a frame, a dimension and a sign pattern inside a symbol, and the sentence that prints it does not say so. A basis operator carries none of the three. That is the defect stated in full in *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*, and it is the reason the two formulations are kept as a record and not used as a language.
 
 ## The Matrix Models

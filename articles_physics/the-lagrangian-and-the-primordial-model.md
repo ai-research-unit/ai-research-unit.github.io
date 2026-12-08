@@ -261,7 +261,7 @@ The corpus's informational reduction does not have that property. $2\,\mathrm{Sc
 The curvature's variation is the covariant derivative of the variation, $\delta\mathbb{F}_{\imath\jmath}=D_{\imath}\delta\mathbb{A}_{\jmath}-D_{\jmath}\delta\mathbb{A}_{\imath}$, so stationarity of the connection piece alone gives $D_{\imath}F_{\imath\jmath}=0$. With the matter pieces present,
 
 $$
-\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=+g_4\Bigl(\sum_{f}\bar\xi_{f}\,\gamma_{\jmath}\,t_{a}\,\xi_{f}+2i\operatorname{tr}\bigl(\bigl(D_{\jmath}Ξ\bigr)\bigl[t_{a},Ξ\bigr]\bigr)\Bigr),
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=+g_4\Bigl(\sum_{f}i\bar\xi_{f}\,\vec e_{\jmath}\,t_{a}\,\xi_{f}\,\vec e_{\mathrm{spt}(\jmath)}+2i\operatorname{tr}\bigl(\bigl(D_{\jmath}Ξ\bigr)\bigl[t_{a},Ξ\bigr]\bigr)\Bigr),
 $$
 
 The fermion term is a vector current and the scalar term is bilinear in $Ξ$. Three things about that line are worth stating, because each is easy to lose in a display assembled from parts.

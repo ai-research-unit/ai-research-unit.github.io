@@ -35,10 +35,10 @@ because the letters are the evidence it classifies a page by.
 | # | remaining | size today | what it needs |
 |---|---|---|---|
 | 1 | **the letter $c$, page by page** | 135 open files / 450 working sites | a sentence per page: the letter is the vacuum anchor and goes, or it is a name and is named where it is used. No rule reaches the `$c=1$` pages or the symbol-table cells |
-| 2 | **the `mixed` rows** | 609, review-level | a reader's pass, last and not first. `mixed` fires on every table of exponents; it is where a surviving count of an old unit hides |
-| 3 | **the uncommitted pages** | 22 modified in the working tree, gate PASS on all | the commit. A page on one disk is not in the corpus a reader receives |
+| 2 | **the mass shell and the action constant still printed** | 25 files / 63 lines in scope; 6 of them published | a read of the file, because **no instrument sees it** (§*The residual no instrument reads*) |
+| 3 | **the `mixed` rows** | 609, review-level | a reader's pass, last and not first. `mixed` fires on every table of exponents; it is where a surviving count of an old unit hides |
 | 4 | **the tooling and the reports** | `migration_convert.py`, `migration-reports/` | a decision, not a task: `git add -f` them, or accept that a clone cannot reproduce these numbers (§*Commit*) |
-| 5 | **the three subject pairs** | 6 files | the author's decision, not an edit (§*Three pairs that are not migration work*) |
+| — | ~~the three subject pairs~~ | closed 2026-12-07 | all six files pass the sweep; the open question is whether the author accepts the rewritten theses (§*Three pairs that are not migration work*) |
 
 The `angle` column (77) is `rad` and `sr`, kept on purpose; the `word` column (8) is prose — the barn of the
 pole-and-barn paradox, "a meter of the content", "in second [order]". Neither is a queue.
@@ -57,7 +57,7 @@ The instruments are not interchangeable, and the census is not a gate.
 | `migration_sweep.py` | a $\mathrm{...}$ unit token, a bare unit after math, a hybrid unit, a unit word, a unit in a header or caption, a per-unit symbol, a quotient over a Planck unit, `\hbar`, the plain `h` action, an emptied `\frac`, the `$` parity | the letter $c$ (`AUX = {"c"}` makes it invisible), a unit spelled as a name, a wrong exponent behind nine zeros, invalid TeX that renders red |
 | `migration_gate.py` | nine shapes, per page, on one file | damage that is not a shape: a span that is now wrong rather than banned |
 | `migration_c_scan.py` | the letter $c$, into roles (`open`, `medium`, `name`, `ghost`, `field`, `record`, `stated`, `exempt`) | a coefficient from a speed in the same span; a page that leaves a role because the conversion removed its evidence |
-| `migration_constants_scan.py` | `k_B`, `\epsilon_0`, `\mu_0`, `G`, `\hbar`, bare `h` | a constant the pattern does not spell (`8\pi G` was invisible for five passes) |
+| `migration_constants_scan.py` | `k_B`, `\epsilon_0`, `\mu_0`, `G`, `\hbar`, bare `h` | a constant the pattern does not spell (`8\pi G` was invisible for five passes), and **it ignores the `<!-- migration: dimensional audit -->` marker**: its 196 `\hbar` files are almost all `articles_internal/audits/` records that the sweep exempts, so the two readings of `\hbar` never agree and neither is wrong |
 | `migration_c_twin_diff.py` | a parent against its `_simplified` twin | the archives, which have no twins by construction |
 
 **The sweep cannot see damage that is not a shape**, and no pair is done at nine zeros: the zeros are necessary and
@@ -73,7 +73,7 @@ never sufficient (§*F. What the sweep cannot see*). The check that closes the a
 | the steps | *Per-Article Steps* · *Check* · *Calibration* · *Done Means* · *Commit* |
 | the open decision | *Three pairs that are not migration work* |
 | the decisions in force | *The naming: $c_0$ is the vacuum speed, and being $1$ it is almost never printed* · *The field strength is a medium object, and its $c$ is not a defect* · *`\epsilon_r` and `\mu_r` are the relative doublet, and it is now retired* · *E. The constant is the claim — no exemption, the constant is $1$* · *G. Out of scope, fixed* · *The constant the census could not see: `G`, 1 site to 143* · *D6. One internal page prescribes the opposite, and it is a blocker* · *D7. The redirect table: what was fabricated, and the check that closes it* · *No public article points into `articles_internal` — 2026-12-06* |
-| the traps | *KaTeX is not a gate, and the house style already renders red* · *F. What the sweep cannot see, so no pair is done at nine zeros* · *The nine defects, and none of them was visible to an instrument* · *The two defects no census reads* · *The thirteen false alarms, named* · *The blind spot this pass found: powers outside 2–5* · *The numbers that are not conversion* · *The twins: one still prints the old form* · *The repair pass, 2026-12-08 — the rule that ate the letter inside groups* · *Corrections found while running this note* · *Instrument note: the hyphen* |
+| the traps | *KaTeX is not a gate, and the house style already renders red* · *F. What the sweep cannot see, so no pair is done at nine zeros* · *The residual no instrument reads* · *The nine defects, and none of them was visible to an instrument* · *The two defects no census reads* · *The thirteen false alarms, named* · *The blind spot this pass found: powers outside 2–5* · *The numbers that are not conversion* · *The twins: one still prints the old form* · *The repair pass, 2026-12-08 — the rule that ate the letter inside groups* · *Corrections found while running this note* · *Instrument note: the hyphen* |
 
 ## Read These First
 
@@ -583,10 +583,14 @@ is right about `-A` and wrong about the file, because a tracked file ignores `.g
 
 ## Three pairs that are not migration work
 
-**Still open: the author answers these three, and no agent may choose among them by editing.**
+**Closed by the conversion of 2026-12-07, and left standing as the record of how the rule was decided.** All six files
+pass the sweep today; the theses were rewritten rather than dropped — the primordial page now says in §*Conventions*
+that the unit speed and the constant of action are one, and its dimensional check survives because the extra $L/T$ is
+the unit velocity. **What is open is not the instrument but the author's assent to the rewrite**, and it is the one
+item in this file no agent may close by editing.
 
-**The three physics pairs the sweep still fails are pages whose subject is the constant**, and reading them settles
-that the instrument is right to fail and the migration is the wrong instrument:
+**The three physics pairs were pages whose subject is the constant**, and reading them settles that a page whose
+thesis *is* the constant cannot be migrated without replacing the thesis:
 
 - **the-complete-action-of-the-primordial-model** (2 files). Its §*Conventions* states the opposite of the migration's
   premise: *"Time, length and mass are kept as three separate dimensions ... and neither $c$ nor $h$ is set to one: a
@@ -989,6 +993,33 @@ example: `\ln(91.2/0.087)` is two energies with no token and no shape. The check
 old numeral, searched for after the units are gone, in every form it was printed in — and it is the reason a pair is
 read once by hand after the instruments print zero.
 
+
+## The residual no instrument reads
+
+**Audited 2026-12-08, and it is the reason a zero on all four instruments is not a finished corpus.** Two shapes survive
+every detector, because `c` is in the sweep's `AUX` set and `h` is caught only in the one action position the pattern
+names. Both are the Core Operation unperformed: a factor of a constant that is one, printed.
+
+| what is printed | where | why nothing caught it |
+|---|---|---|
+| $\tfrac{\omega^{2}}{c^{2}}=\tfrac{(2\pi)^{2}E^{2}}{h^{2}}-4\pi^{2}\nu_m^{2}\iff E^{2}=p^{2}c^{2}+m^{2}c^{4}$, boxed | `maxwells-equations-in-the-biquaternionic-formulation`, §*The Dirac Equation Is the Maxwell Equation with a Mass* | `c` is AUX; `h` sits in a fraction and is not the action shape; the page is `medium`, so its role excuses the page |
+| $\alpha^{2}=\tfrac{(2\pi)^{2}E^{2}}{h^{2}}-4\pi^{2}\nu_m^{2}$ | the same section, one paragraph above | as above |
+| $h\,\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$, $-h^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=E^{2}-\lvert\vec p\rvert^{2}$ | `operator-and-calculus-conventions`, the symbol paragraph | `h` multiplied by an element, not written as an action |
+| $\int\tfrac{d^{4}p}{h^{4}}\bigl(\omega^{2}-\tfrac{(2\pi)^{2}\vec p^{2}}{h^{2}}-4\pi^{2}\nu_m^{2}\bigr)G$ | `the-klein-gordon-propagator-and-its-greens-functions-in-biquaternionic-form` | `h` in the measure and the denominator |
+| $\tilde W_{\imath}=h\,\tilde P_{\imath}$ | `p-t-and-the-representation-labels` | the same |
+| $M_A^{2}=\tfrac{(2\pi)^{2}ϙ^{2}v^{2}}{h^{2}}$ | `the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form`, quoted | the same |
+| $\epsilon=nmc^{2}$ | `the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule`, the sound-speed paragraph | the rest energy written with the letter; `c` is AUX |
+
+**Counted whole, the shape is not rare.** Twenty-five files in the scope print a mass shell in the old form — $mc^{2}$,
+$p^{2}c^{2}+m^{2}c^{4}$, $E=\gamma mc^{2}$ — in 63 lines: 15 in `articles_internal/archives/` (the relativistic particle,
+the hydrogen atom, zitterbewegung, Thomson and Compton, the Dirac path integral), 3 published (`maxwells-equations…`,
+`the-electrodynamic-fluid…`, and one more), 1 internal, and 6 audits that quote the old form on purpose. Eighteen are
+`medium`, `name` or `exempt` pages, which is how they pass: **the role is a page verdict, and the mass shell is not the
+job the verdict was made for.**
+
+**The detector that would see it is one line and has not been written:** a mass in the same product as the letter
+($m\,c$, $mc^{2}$, $p^{2}c^{2}+m^{2}c^{4}$), reported per site and not per page. Until it exists, item 2 of §*What
+remains* is a read and not a gate.
 
 ## The nine defects, and none of them was visible to an instrument
 

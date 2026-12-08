@@ -21,9 +21,9 @@ $$
 \boxed{\;
 \text{photon}:\ \frac{-i}{k^{2}+i\epsilon}\Bigl(\delta_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^{2}}\Bigr),
 \qquad
-\text{fermion}:\ \frac{i}{\gamma_\mu p_\mu-m+i\epsilon},
+\text{fermion}:\ \frac{i}{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m+i\epsilon},
 \qquad
-\text{vertex}:\ -iϙ\,\gamma_\mu Q
+\text{vertex}:\ ϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}Q
 \;}
 $$
 
@@ -32,8 +32,8 @@ with $u,\bar u,v,\bar v$ on the fermion legs and $\epsilon_\mu(k)$ on the photon
 | the object | the factor |
 |---|---|
 | photon line | $\dfrac{-i}{k^{2}+i\epsilon}\Bigl(\delta_{\mu\nu}-(1-\xi)\dfrac{k_\mu k_\nu}{k^{2}}\Bigr)$ |
-| fermion line | $\dfrac{i}{\gamma_\mu p_\mu-m+i\epsilon}$ |
-| vertex | $-iϙ\,\gamma_\mu Q$ |
+| fermion line | $\dfrac{i}{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m+i\epsilon}$ |
+| vertex | $ϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}Q$ |
 | incoming fermion | $u(p)$ |
 | outgoing fermion | $\bar u(p)$ |
 | incoming antifermion | $\bar v(p)$ |
@@ -88,26 +88,26 @@ and the current is conserved.
 **The fermion line.** The inverse of the free Dirac operator,
 
 $$
-S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon}.
+S(p)=\frac{i}{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m+i\epsilon}.
 $$
 
 **The vertex.** The interaction term is one vertex,
 
 $$
--iϙ\,\gamma_\mu Q ,
+ϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}Q ,
 $$
 
 with $Q$ the charge matrix and the same $ϙ$ that sits in the derivative. In the units the density slot prints,
-the vertex is $-i\,2\piϙ\gamma_\mu Q$; the two displays are one rule, the first with the angle's $2\pi$ absorbed.
+the vertex is $2\piϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}Q$; the two displays are one rule, the first with the angle's $2\pi$ absorbed.
 
 **Why the vertex has the factor it has.** The exponent is $i\,2\pi S$, so expanding it to first order in the
 interaction brings a factor $i\,2\pi$ times $\mathcal L_{\mathrm{int}}$; the $-i$ of the rule is that $i$ combined
 with the minus sign of $\mathcal L_{\mathrm{int}}$. Three functional derivatives — one with respect to each field —
-bring down the three fields and leave the coefficient $-iϙ\gamma_\mu Q$. Nothing else in the density is cubic,
+bring down the three fields and leave the coefficient $ϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}Q$. Nothing else in the density is cubic,
 so nothing else can produce a vertex.
 
 **Why one $ϙ$ and not one per leg.** The coupling sits in the covariant derivative once, and the vertex is the
-derivative's expansion. Written as $ϙ\gamma_\mu Q$ it is one number times one matrix; written as a per-leg
+derivative's expansion. Written as $iϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}Q$ it is one number times one operator; written as a per-leg
 coupling it would be three numbers that the gauge invariance ties together. The single $ϙ$ is the statement
 that the vertex is the kinetic term's cross term.
 
@@ -121,20 +121,20 @@ two identical fermions are exchanged.
 
 ## The External Legs and the Spin Sums
 
-**The on-shell conditions.** A fermion leg satisfies $(\gamma_\mu p_\mu-m)u(p)=0$ and
-$\bar u(p)(\gamma_\mu p_\mu-m)=0$, with $p^{2}=m^{2}$; an antifermion leg satisfies the same equations with $v$ and
+**The on-shell conditions.** A fermion leg satisfies $(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)u(p)=0$ and
+$\bar u(p)(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)=0$, with $p^{2}=m^{2}$; an antifermion leg satisfies the same equations with $v$ and
 $\bar v$. A photon leg satisfies $k^{2}=0$ and $k_\mu\epsilon_\mu=0$. The last condition is the transversality that
 makes the amplitude $\xi$-independent.
 
 **The completeness relations.** The two spin sums close the fermion lines,
 
 $$
-\sum_s u_s(p)\bar u_s(p)=\gamma_\mu p_\mu+m,
+\sum_s u_s(p)\bar u_s(p)=i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m,
 \qquad
-\sum_s v_s(p)\bar v_s(p)=\gamma_\mu p_\mu-m,
+\sum_s v_s(p)\bar v_s(p)=i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m,
 $$
 
-so a squared amplitude's fermion line becomes a Dirac trace with the projection $(\gamma\cdot p+m)$ in place of each
+so a squared amplitude's fermion line becomes a Dirac trace with the projection $\bigl(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m\bigr)$ in place of each
 external pair. The photon's sum is $\sum_\lambda\epsilon_\mu\epsilon_\nu\to-\delta_{\mu\nu}$ in Feynman gauge, with
 the longitudinal pieces dropping against the conserved current.
 
@@ -142,8 +142,8 @@ the longitudinal pieces dropping against the conserved current.
 
 $$
 \mathrm{tr}\,\mathbf 1=4,\qquad
-\mathrm{tr}\,\gamma_\mu\gamma_\nu=4\varepsilon_\mu\delta_{\mu\nu},\qquad
-\mathrm{tr}\,\gamma_\mu\gamma_\nu\gamma_\alpha\gamma_\beta
+\mathrm{tr}\,\bigl(iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr)=4\varepsilon_\mu\delta_{\mu\nu},\qquad
+\mathrm{tr}\,\bigl(iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,iL_{e_{\alpha}}R_{\vec e_{\mathrm{spt}(\alpha)}}\,iL_{e_{\beta}}R_{\vec e_{\mathrm{spt}(\beta)}}\bigr)
 =4\bigl(\varepsilon_\mu\delta_{\mu\nu}\varepsilon_\alpha\delta_{\alpha\beta}
 -\varepsilon_\mu\delta_{\mu\alpha}\varepsilon_\nu\delta_{\nu\beta}
 +\varepsilon_\mu\delta_{\mu\beta}\varepsilon_\nu\delta_{\nu\alpha}\bigr),
@@ -156,7 +156,7 @@ matrix; the table is the whole of the algebra the tree needs.
 because the initial state is unpolarised. The averaged square is the observable, and the division is the flux
 factor's partner.
 
-**What the vertex predicts at tree.** The vertex is $\gamma_\mu$ and nothing else: there is no
+**What the vertex predicts at tree.** The vertex is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and nothing else: there is no
 $\sigma_{\mu\nu}q_\nu$ term, so the tree-level magnetic moment is the Dirac one, $g=2$. A form factor
 $F_2(q^{2})$ would be a second structure, and at dimension four the list has none: the Pauli term
 $\bar\psi\sigma_{\mu\nu}F_{\mu\nu}\psi$ is dimension five, with a coefficient of inverse mass, and
@@ -187,7 +187,7 @@ $$
 $$
 
 with $p$ and $p'$ the incoming and outgoing scalar momenta and $Q=\pm1$ for the charged singlet. The $(p+p')$ is the
-derivative acting on the two external legs, and it is the scalar's counterpart of the fermion's $\gamma_\mu$.
+derivative acting on the two external legs, and it is the scalar's counterpart of the fermion's $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$.
 
 **The seagull.** From the same term's $A_\mu A_\mu$ piece,
 
@@ -208,7 +208,7 @@ so the photon couples to nothing at two points. The absence is the same abelian 
 vertex, read in the diagram language.
 
 **Why the scalar has one and the fermion does not.** The scalar's kinetic term is quadratic in $D_\mu$, so squaring
-the derivative produces $A_\mu A_\mu$; the fermion's is linear in $\gamma_\mu D_\mu$, so the connection appears once
+the derivative produces $A_\mu A_\mu$; the fermion's is linear in $i\sum_{\mu}D_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, so the connection appears once
 and no second-order term exists to produce a seagull. The difference is the operator's order and not the charge's.
 
 ## The Worked Amplitude: $e^{+}e^{-}\to\mu^{+}\mu^{-}$
@@ -263,8 +263,8 @@ exchange,
 
 $$
 i\mathcal M=-ϙ^{2}\,\epsilon^{*}_{\mu}(k')\epsilon_{\nu}(k)\;
-\bar u(p')\left[\gamma_\mu\frac{i}{\gamma\cdot(p+k)-m}\gamma_\nu
-+\gamma_\nu\frac{i}{\gamma\cdot(p-k')-m}\gamma_\mu\right]u(p),
+\bar u(p')\left[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\frac{i}{i\sum_{\imath}(p+k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m}iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}
++iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\frac{i}{i\sum_{\imath}(p-k')_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}-m}iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\right]u(p),
 $$
 
 and its spin-summed square is the Klein–Nishina cross section. At low energy it reduces to the Thomson value
@@ -340,7 +340,7 @@ table fixes at tree, and none of them is a new rule.
 ## Checks
 
 1. The propagators. Two, with the stated denominators and $i\epsilon$.
-2. The vertex. $-iϙ\gamma_\mu Q$, the charge of the derivative.
+2. The vertex. $ϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}Q$, the charge of the derivative.
 3. The conversion. The angle's $2\pi$ multiplies each vertex.
 4. The external legs. $u,\bar u,v,\bar v,\epsilon$; on shell, $p^{2}=m^{2}$ and $k\cdot\epsilon=0$.
 5. The signs. $-1$ per closed fermion loop and per exchange.
@@ -357,7 +357,7 @@ table fixes at tree, and none of them is a new rule.
 ## Summary
 
 Two propagators and one vertex, plus the scalar's two if the scalar is kept. The photon propagator carries the gauge
-parameter; the fermion propagator is the free Dirac inverse; the vertex is $-iϙ\gamma_\mu Q$ in unit-action
+parameter; the fermion propagator is the free Dirac inverse; the vertex is $ϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}Q$ in unit-action
 units.
 
 The tree amplitudes are Compton, Bhabha, Møller, Coulomb and pair annihilation, and crossing makes them one analytic
@@ -373,7 +373,7 @@ pattern with one more diagram, one sign or one polarisation sum.
 |---|---|
 | $D_{\mu\nu}(k)$ | the photon propagator |
 | $S(p)$ | the Dirac propagator |
-| $-iϙ\gamma_\mu Q$ | the vertex, unit-action units |
+| $ϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}Q$ | the vertex, unit-action units |
 | $\xi$ | the gauge parameter |
 | $Q$ | the charge matrix, entries $\tfrac23$, $-\tfrac13$, $-1$ |
 | $s,t,u$ | the Mandelstam variables, $s+t+u=\sum_im_i^{2}$ |

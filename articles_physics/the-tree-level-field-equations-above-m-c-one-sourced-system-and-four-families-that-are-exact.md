@@ -50,7 +50,7 @@ The equation, its current, and the two pieces of the current.
 $$
 \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}\,j_{a,\jmath},
 \qquad
-j_{a,\jmath}=\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}+2i\operatorname{tr}\bigl((D_{\jmath}\Xi)[t_{a},\Xi]\bigr).
+j_{a,\jmath}=\sum_{f}i\bar\xi_{f}\,\vec e_{\jmath}\,t_{a}\,\xi_{f}\,\vec e_{\mathrm{spt}(\jmath)}+2i\operatorname{tr}\bigl((D_{\jmath}\Xi)[t_{a},\Xi]\bigr).
 $$
 
 The first piece is the fermion's and the second is the scalar's, and they are not of the same kind. The fermion bilinear is a number per label; the scalar piece is bilinear in $\Xi$ and carries a derivative, so it is the current of a field that is itself charged. Both are what makes the fifteen equations one system, and the second is [the fluid chart](su4-fluid-equations-from-the-primordial-action.html)'s centrifugal current: a flow of a stratified condensate carries charge in its internal rotation.

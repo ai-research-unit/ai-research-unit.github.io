@@ -61,11 +61,11 @@ zero: the current is conserved except at the points where the fermion fields sit
 two external legs. The identity is therefore a statement about the vertex and the two propagators at once, which is why
 it relates $Z_1$ to $Z_2$ and not to $Z_3$.
 
-**The tree check.** At tree level the vertex is $\gamma_\mu$ and the inverse propagator is $\gamma\cdot p-m$. Then
+**The tree check.** At tree level the vertex is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and the inverse propagator is $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$. Then
 
 $$
-k_\mu\gamma_\mu=\gamma\cdot k
-=\bigl(\gamma\cdot p-m\bigr)-\bigl(\gamma\cdot(p-k)-m\bigr)
+i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}
+=\bigl(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)-\bigl(i\sum_{\mu}(p-k)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)
 =S^{-1}(p)-S^{-1}(p-k),
 $$
 
@@ -175,7 +175,7 @@ comparison of the three a measurement of one number rather than of three.
 
 ## The Axial Contrast
 
-The vector identity is exact; the axial one is not. For the axial vertex $\Gamma^{5}_\mu=\gamma_\mu\gamma_5$ the
+The vector identity is exact; the axial one is not. For the axial vertex $\Gamma^{5}_\mu=L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}\vec e_z}$ the
 divergence and the vertex identity read
 
 $$
@@ -183,7 +183,7 @@ $$
 +\frac{\alpha}{4\pi}Q^{2}F_{\mu\nu}\tilde F_{\mu\nu},
 \qquad
 k_\mu\Gamma^{5}_\mu(p,p-k)
-=S^{-1}(p)\gamma_5+\gamma_5S^{-1}(p-k)-2m\,\Gamma_5+\text{(anomaly)},
+=-i\,S^{-1}(p)R_{\vec e_z}-i\,R_{\vec e_z}S^{-1}(p-k)-2m\,\Gamma_5+\text{(anomaly)},
 $$
 
 and the last term is the anomaly: it survives as $m\to0$ and it is finite. The axial current is still multiplicatively
@@ -269,7 +269,7 @@ pole is absent.
 ## Checks
 
 1. The identity. $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$; exact, all orders.
-2. The tree check. $k_\mu\gamma_\mu=\gamma\cdot k=(\gamma\cdot p-m)-(\gamma\cdot(p-k)-m)$.
+2. The tree check. $i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)-(i\sum_{\mu}(p-k)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)$.
 3. The constants. $Z_1=Z_2$; the fermionic pair cancels in the charge.
 4. The charge. $ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0$.
 5. The Feynman-gauge values. $Z_1=Z_2=1-\alpha/(4\pi\bar\epsilon)$; $Z_3=1-\alpha/(3\pi\bar\epsilon)$.

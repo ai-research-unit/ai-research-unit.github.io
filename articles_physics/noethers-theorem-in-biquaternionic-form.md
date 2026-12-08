@@ -216,7 +216,7 @@ $$
 \qquad\text{so}\qquad
 \rho=\frac{1}{ic}\Big(+2i\frac{\omega}{c}\lvert\xi_{\mathrm{scl}}\rvert^{2}\Big)=\frac{2\omega}{c^{2}}\lvert\xi_{\mathrm{scl}}\rvert^{2}>0 .
 $$
-The $c^{2}$ and not a single $c$ is the whole content of the two conventions being used at once: one $c$ sits in the phase, $\omega r'_t/c$, and the other in the relation between the density and the temporal component, $J_t=ic\rho$. This is the sign convention of *The Klein–Gordon Equation in Biquaternionic Form*, and it is what fixes the sign of $\tilde{J}_{\Phi}$ above.
+The $c^{2}$ and not a single $c$ is the whole content of the two conventions being used at once: one $c$ sits in the phase, $\omega r'_t/c$, and the other in the relation between the density and the temporal component, $J_t=ic\rho$. This is the sign convention of *The Free Klein–Gordon Equation in Biquaternionic Form*, and it is what fixes the sign of $\tilde{J}_{\Phi}$ above.
 
 ### Conservation and the Identity Behind It
 
@@ -252,7 +252,7 @@ The last case is the honest statement of the theorem: the current is conserved *
 
 ### Relation to the Current Already in the Corpus
 
-*The Klein–Gordon Equation in Biquaternionic Form* posits the current with $\rho =\frac{i}{2\,m}(\tilde{Ξ}^{*}\partial/\partial r'_t\tilde{Ξ} - \tilde{Ξ}\partial/\partial r'_t\tilde{Ξ}^{*})$ and $\vec j = -\frac{i\,c}{4\pi\nu_m}(\tilde{Ξ}^{*}\vec\nabla_\Phi\tilde{Ξ} - \tilde{Ξ}\vec\nabla_\Phi\tilde{Ξ}^{*})$. Comparing component by component, that current equals $+\frac{c}{4\pi\nu_m}\tilde{J}_{\Phi}$: the Noether derivation reproduces the current the parent states, and fixes the normalization only up to the constant $\frac{c}{4\pi\nu_m}$ that a current may always be multiplied by. What the derivation adds is **why** that combination is the conserved one, and that it is forced by the phase symmetry rather than chosen.
+*The Free Klein–Gordon Equation in Biquaternionic Form* posits the current with $\rho =\frac{i}{2\,m}(\tilde{Ξ}^{*}\partial/\partial r'_t\tilde{Ξ} - \tilde{Ξ}\partial/\partial r'_t\tilde{Ξ}^{*})$ and $\vec j = -\frac{i\,c}{4\pi\nu_m}(\tilde{Ξ}^{*}\vec\nabla_\Phi\tilde{Ξ} - \tilde{Ξ}\vec\nabla_\Phi\tilde{Ξ}^{*})$. Comparing component by component, that current equals $+\frac{c}{4\pi\nu_m}\tilde{J}_{\Phi}$: the Noether derivation reproduces the current the parent states, and fixes the normalization only up to the constant $\frac{c}{4\pi\nu_m}$ that a current may always be multiplied by. What the derivation adds is **why** that combination is the conserved one, and that it is forced by the phase symmetry rather than chosen.
 
 **Relation to the Maxwell source.** In the Maxwell article the source conservation is $Z\,\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = 0$ with $\tilde J_{\Phi} = ic\rho\,e_t + \vec J$. Expanding, $Z\,\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = \partial/\partial r'_t\,\rho/\epsilon + Z\,\mathrm{div}\,\vec J$, so the Maxwell integrability condition is the same continuity equation as the conservation of $\tilde{J}_{\Phi}$ above. The electric four-current of the material sector is the Noether current of the central phase; the redundancy localized in *The Minimal Coupling in Biquaternionic Form* is the localization of the symmetry that produces it.
 

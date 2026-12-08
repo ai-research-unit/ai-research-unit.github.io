@@ -89,7 +89,7 @@ would have fifteen fields; the case does not.
 $\Xi$:
 
 $$
-i\gamma^{\mu}D_{\mu}\xi-\bigl(y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0,
+-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}(D_{\mu}\xi)-\bigl(y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0,
 $$
 
 in the two-component notation the corpus uses, with the second structure acting on the trace channel. Both

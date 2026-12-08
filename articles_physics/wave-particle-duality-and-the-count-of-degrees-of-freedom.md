@@ -350,4 +350,4 @@ What is not derived. Local invariance, the value of a mass, the mechanism of the
 - *Maxwell's Equations in the Biquaternionic Formulation*, for the field strength as a pure vector and the scalar part as the Lorenz condition.
 - *Canonical Quantization of the Biquaternion Graviton Field*, for the transverse-traceless count of two on the symmetric square.
 - *The First-Order Root of the Biquaternion Klein–Gordon Operator*, for the block determinant that is one number to the fourth power.
-- *The Klein–Gordon Equation in Biquaternionic Form*, for the dispersion relation as the level set of the norm.
+- *The Free Klein–Gordon Equation in Biquaternionic Form*, for the dispersion relation as the level set of the norm.

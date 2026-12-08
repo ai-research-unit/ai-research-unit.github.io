@@ -103,7 +103,7 @@ The eight Yang–Mills equations are the vorticity's.
 $$
 \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{3}\,j_{a,\jmath},
 \qquad
-j_{a,\jmath}=\bar\xi\gamma_{\jmath}t_{a}\xi+2i\operatorname{tr}\bigl((D_{\jmath}\Xi_{3})[t_{a},\Xi_{3}]\bigr).
+j_{a,\jmath}=i\bar\xi\,\vec e_{\jmath}\,t_{a}\,\xi\,\vec e_{\mathrm{spt}(\jmath)}+2i\operatorname{tr}\bigl((D_{\jmath}\Xi_{3})[t_{a},\Xi_{3}]\bigr).
 $$
 
 The covariant continuity is a consequence, and the ordinary one fails.

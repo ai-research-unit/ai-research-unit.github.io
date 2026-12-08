@@ -91,7 +91,7 @@ the overall $\frac{2}{45}$ is the proper-time integral's.
 representation writes that logarithm as an integral over a parameter $s$:
 
 $$
-\ln\det(i\gamma\cdot D-m)
+\ln\det\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}-m\bigr)
 =-\int_0^\infty\frac{\mathrm ds}{s}\,e^{-sm^{2}}\,
 \operatorname{tr}e^{s\,\frac{i}{2}\sigma_{\mu\nu}F_{\mu\nu}},
 $$
@@ -102,8 +102,8 @@ the Euler–Heisenberg density. The $s$-integral of $s^{2}e^{-sm^{2}}$ is $2/m^{
 $\sigma$'s supplies the rational coefficient; together they produce $\frac{2\alpha^{2}}{45m^{4}}$.
 
 **The coefficients.** The $4$ multiplies the square of the Maxwell invariant and the $7$ the square of the
-pseudoscalar. The ratio is the trace algebra's: the Dirac trace of four $\gamma$'s gives the $4$, and the trace with
-one $\gamma_5$ gives the $7$. The scalar loop has no $\gamma_5$ and gives a quarter of the fermion's, with the same
+pseudoscalar. The ratio is the trace algebra's: the trace of four frame basis operators gives the $4$, and the trace with
+one chirality operator gives the $7$. The scalar loop has no chirality operator and gives a quarter of the fermion's, with the same
 ratio. The quarter is exact, not approximate: the scalar's spin sum is one against the fermion's four, and no other
 factor distinguishes the two loops at this order.
 
@@ -120,7 +120,7 @@ structure: $F^{3}$ vanishes in four dimensions because the totally antisymmetric
 no invariant, and the parity-odd $F\tilde F$ is a total derivative.
 
 **The derivation route.** The proper-time representation of the fermion determinant,
-$\ln\det(i\gamma\cdot D-m)=-\int\mathrm ds/s\,e^{-sm^{2}}\,\mathrm{tr}\,e^{s\ldots}$, expands in the field strength
+$\ln\det\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}-m\bigr)=-\int\mathrm ds/s\,e^{-sm^{2}}\,\mathrm{tr}\,e^{s\ldots}$, expands in the field strength
 and produces the two structures. The calculation is the section above: the trace gives the $4$ and the $7$, and
 the scalar's line is the exact quarter. The expansion's first term is the Maxwell action, the second is the quartic density, and the truncation
 drops the sixth power, suppressed by $(p/m_e)^{4}$ again.

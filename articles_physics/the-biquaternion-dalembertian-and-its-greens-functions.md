@@ -27,7 +27,7 @@ The article is organised as follows. The gradient and the d'Alembertian are esta
 
 - Companion article *Algebra and Element Conventions*, for the series d'Alembertian, the metric (its three levels are ruled on in *The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra*), and the d'Alembertian convention.
 - Companion article *Exercise: The Retarded Potentials and the Green's Function*, for the retarded kernel and boundary condition specialised to the electromagnetic potential.
-- Companion article *The Klein–Gordon Equation in Biquaternionic Form*, for the second-order equation the operator carries.
+- Companion article *The Free Klein–Gordon Equation in Biquaternionic Form*, for the second-order equation the operator carries.
 - Companion article *The Free Dirac Equation in Biquaternionic Form*, for the first-order equation built from the gradient and the spinor on which it acts.
 - Companion article *Bispinor Fields and the Fundamental Solution of the Generalized Maxwell–Dirac Equation*, for the solution theory of the shifted operator: its fundamental solution on the light cone, the general solution of the inhomogeneous equation, the harmonic bispinors, and the class in which the homogeneous equation has only the trivial solution.
 - Companion article *Matrix Representations Conventions*, §*The Clifford Structure*, for the reversal and the pairing formula used in the kernel identities.

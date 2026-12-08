@@ -47,14 +47,14 @@ The nine are Dirac, the three are Weyl.
 $$
 -\sum_{\mu}\bar{\tilde\Xi}_f\,\vec e_{\mu}\,(\partial_{\mu}\tilde\Xi_f)\,\vec e_{\mathrm{spt}(\mu)}
 \qquad\text{and}\qquad
--\sum_{\mu}\varepsilon_{\mu}\bar\nu_{L}\,\vec e_{\mu}\,(\partial_{\mu}\nu_{L})\,\vec e_{\mathrm{spt}(\mu)}=\tfrac12\,i\sum_{\mu}\varepsilon_{\mu}\bar\nu\gamma_{\mu}(1-\gamma_5)\partial_{\mu}\nu .
+-\sum_{\mu}\varepsilon_{\mu}\bar\nu_{L}\,\vec e_{\mu}\,(\partial_{\mu}\nu_{L})\,\vec e_{\mathrm{spt}(\mu)}=\tfrac12\Bigl(-\sum_{\mu}\varepsilon_{\mu}\bar\nu\,\vec e_{\mu}(\partial_{\mu}\nu)\vec e_{\mathrm{spt}(\mu)}-i\sum_{\mu}\varepsilon_{\mu}\bar\nu\,\vec e_{\mu}(\partial_{\mu}\nu)\vec e_z\vec e_{\mathrm{spt}(\mu)}\Bigr) .
 $$
 
 **Why the difference.** A Dirac field has two chiral components and a mass term couples them. A neutrino in this content has one, because there is no right-handed neutrino to couple to. The kinetic term survives the loss of the second component; the mass term does not.
 
-Why the difference is not a defect. The kinetic term of a Weyl field is a perfectly good dimension-four invariant of the residual group: $\nu_L$ has $Q=0$ and no colour, so $i\bar\nu_L\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\nu_L$ is invariant. It is the *mass* term that the content forbids, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) shows that the exclusion is a statement about the unbroken theory and not about this piece.
+Why the difference is not a defect. The kinetic term of a Weyl field is a perfectly good dimension-four invariant of the residual group: $\nu_L$ has $Q=0$ and no colour, so $-\sum_{\mu}\varepsilon_{\mu}\bar\nu_L\,\vec e_{\mu}(\partial_{\mu}\nu_L)\,\vec e_{\mathrm{spt}(\mu)}$ is invariant. It is the *mass* term that the content forbids, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) shows that the exclusion is a statement about the unbroken theory and not about this piece.
 
-**The projector is idempotent.** $\tfrac12(1-\gamma_5)$ squares to itself, so writing the Weyl piece with the projector twice would give the same term; the display uses it once, which is why the factor is $\tfrac12$ and not $\tfrac14$.
+**The projector is idempotent.** $\tfrac12(1+iR_{\vec e_z})$ squares to itself, so writing the Weyl piece with the projector twice would give the same term; the display uses it once, which is why the factor is $\tfrac12$ and not $\tfrac14$.
 
 ## The Two Currents Each Piece Defines
 
@@ -66,7 +66,7 @@ j_{V,f,\mu}=i\bar{\tilde\Xi}_f\,\vec e_{\mu}\,\tilde\Xi_f\,\vec e_{\mathrm{spt}(
 j_{A,f,\mu}=\bar{\tilde\Xi}_f\,e_{\mu}\tilde\Xi_f\,\vec e_z\vec e_{\mathrm{spt}(\mu)} .
 $$
 
-**Eleven and one.** A Dirac species defines both. A left-handed neutrino defines one combination only, $j_V-j_A$, because $(1-\gamma_5)$ acting on a left-handed field returns twice the field. The count of independent currents is therefore
+**Eleven and one.** A Dirac species defines both. A left-handed neutrino defines one combination only, $j_V-j_A$, because $(1+iR_{\vec e_z})$ acting on a left-handed field returns twice the field. The count of independent currents is therefore
 
 $$
 9\times2+3\times1=21 .
@@ -88,12 +88,12 @@ The one reading under which nine is correct. If the census counted only pieces w
 
 1. The count. $6+3+3=12$.
 2. The colour sum. Three colours inside one quark piece, and one coefficient for all three.
-3. The dimension. $\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi$ has dimension $3+1=4$.
+3. The dimension. $i\sum_{\mu}\varepsilon_{\mu}\bar{\tilde\Xi}\,\vec e_{\mu}(\partial_{\mu}\tilde\Xi)\,\vec e_{\mathrm{spt}(\mu)}$ has dimension $3+1=4$.
 4. The Hermiticity. $-\sum_{\mu}\bar{\tilde\Xi}\,\vec e_{\mu}\,(\partial_{\mu}\tilde\Xi)\,\vec e_{\mathrm{spt}(\mu)}$ is Hermitian up to a total derivative, which is why the $i$ is there and why the coefficient is real.
-5. The projector. $\bigl[\tfrac12(1-\gamma_5)\bigr]^2=\tfrac12(1-\gamma_5)$, so the Weyl piece is written once with a factor $\tfrac12$.
+5. The projector. $\bigl[\tfrac12(1+iR_{\vec e_z})\bigr]^2=\tfrac12(1+iR_{\vec e_z})$, so the Weyl piece is written once with a factor $\tfrac12$.
 6. The current count. $9\times2+3\times1=21$.
 7. The axial divergence. $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}j_{A,f,\mu}=2im_f\left(-i\bar{\tilde\Xi}_f\,\tilde\Xi_f\,\vec e_z\right)$, nonzero exactly for the nine massive species.
-8. The equation of motion. $i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f=0$ for the three neutrinos and $i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f=m_f\tilde\Xi_f$ for the nine, which is the content of the twelve pieces alone.
+8. The equation of motion. $-\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}\tilde\Xi_f=0$ for the three neutrinos and $-\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}\tilde\Xi_f=m_f\tilde\Xi_f$ for the nine, which is the content of the twelve pieces alone.
 9. The parameter independence. The twelve pieces carry one coefficient between them, and it is not one of the eighteen.
 10. The corpus's writing. $\bar{\tilde\Xi}i\tilde\nabla_\Phi\tilde\Xi$ per Weyl field, forty-five of them, which is the same count as twenty-one Dirac species — six quark flavours in three colours and three charged leptons — plus three left-handed neutrinos.
 
@@ -113,7 +113,7 @@ The three neutrino kinetic pieces are in the list because a field that is couple
 |---|---|
 | $\tilde\Xi_f$ | A Dirac species, summed over colour where it has colour |
 | $\nu_{L}$ | A left-handed neutrino, one Weyl field |
-| $\gamma_\mu$, $\gamma_5$ | The Dirac matrices of the frame |
+| $\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}$, $-iR_{\vec e_z}$ | the frame basis operator and the chirality operator of the frame |
 | $j_{V,f,\mu}$, $j_{A,f,\mu}$ | Vector and axial currents |
 | $21$ | The count of independent currents, $9\times2+3$ |
 

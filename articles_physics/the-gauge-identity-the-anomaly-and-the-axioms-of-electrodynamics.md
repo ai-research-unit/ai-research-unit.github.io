@@ -34,7 +34,7 @@ stands.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\mu\nu}$ with
 four $+1$, the weight is $(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$ and $\alpha^{-1}=137.036$,
-the quantum is $2\pi$, the gauge coupling $2\piϙ$; the vertex below is $\gamma_\mu$.
+the quantum is $2\pi$, the gauge coupling $2\piϙ$; the vertex below is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$.
 
 ## The Ward Identity
 
@@ -56,10 +56,10 @@ $$
 (p'-p)_\mu\Gamma_\mu(p',p)=S^{-1}(p')-S^{-1}(p).
 $$
 
-**The tree-level check.** At tree level $\Gamma_\mu=\gamma_\mu$ and $S^{-1}(p)=\slashed p-m$. Then
+**The tree-level check.** At tree level $\Gamma_\mu=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and $S^{-1}(p)=i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$. Then
 
 $$
-(p'-p)_\mu\gamma_\mu=\slashed p'-\slashed p=(\slashed p'-m)-(\slashed p-m)=S^{-1}(p')-S^{-1}(p),
+i\sum_{\mu}(p'-p)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=i\sum_{\mu}p'_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=\bigl(i\sum_{\mu}p'_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)-\bigl(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)=S^{-1}(p')-S^{-1}(p),
 $$
 
 with no remainder. The check fixes the normalisation: the vertex carries no charge here, since a $ϙ$ in
@@ -69,8 +69,8 @@ $\Gamma_\mu$ would need $ϙ$ on the right as well.
 $-k_\mu\Gamma_\mu(p-k,p)=S^{-1}(p-k)-S^{-1}(p)$, which is the boxed form with the labels reversed. The $k$ is the
 photon's momentum, and the longitudinal part is the two propagators' difference across the vertex.
 
-**Beyond the tree: the split.** Write $\Gamma_\mu=\gamma_\mu+\Lambda_\mu$ and
-$S^{-1}(p)=\slashed p-m-\Sigma(p)$. The tree terms cancel and the identity leaves
+**Beyond the tree: the split.** Write $\Gamma_\mu=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+\Lambda_\mu$ and
+$S^{-1}(p)=i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m-\Sigma(p)$. The tree terms cancel and the identity leaves
 
 $$
 k_\mu\Lambda_\mu(p,p-k)=\Sigma(p-k)-\Sigma(p).
@@ -86,10 +86,10 @@ $$
 $$
 
 **Why $Z_1=Z_2$.** Near the pole the renormalised objects are
-$S^{-1}(p)=Z_2^{-1}(\slashed p-m)+\dots$ and $\Gamma_\nu=Z_1^{-1}\gamma_\nu+\dots$, with
+$S^{-1}(p)=Z_2^{-1}(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)+\dots$ and $\Gamma_\nu=Z_1^{-1}iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}+\dots$, with
 $\Gamma_\mu=Z_1\Gamma^{\mathrm{bare}}_\mu$, $S=Z_2S^{\mathrm{bare}}$ and
-$A_\mu=Z_3^{1/2}A^{\mathrm{bare}}_\mu$. The derivative identity at $\slashed p=m$ reads
-$Z_1^{-1}\gamma_\nu=Z_2^{-1}\gamma_\nu$, so
+$A_\mu=Z_3^{1/2}A^{\mathrm{bare}}_\mu$. The derivative identity at $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=m$ reads
+$Z_1^{-1}iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}=Z_2^{-1}iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}$, so
 
 $$
 Z_1=Z_2 .
@@ -116,7 +116,7 @@ number and it divides out. The charge still runs; the running is $Z_3$'s residue
 **What the identity does not fix.** Decompose the vertex on the two structures the current allows,
 
 $$
-\Gamma_\mu=\gamma_\mu F_1(k^{2})+\frac{i\sigma_{\mu\nu}k_\nu}{2m}F_2(k^{2}).
+\Gamma_\mu=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,F_1(k^{2})+\frac{i\sigma_{\mu\nu}k_\nu}{2m}F_2(k^{2}).
 $$
 
 The identity fixes $F_1(0)=1$, the charge, and says nothing about $F_2(0)=\alpha/(2\pi)=1.161\times10^{-3}$, the
@@ -233,7 +233,7 @@ $$
 \theta\,\frac{ϙ^{2}}{16\pi^{2}}\,\epsilon_{\mu\nu\rho\sigma}F_{\mu\nu}F_{\rho\sigma}
 $$
 
-in the functional, with $\theta$ a parameter, and the axial anomaly above carry the **same coefficient**, and the reason is not a coincidence of normalisation: an axial rotation $\psi\mapsto e^{i\alpha\gamma_{5}}\psi$ **shifts** $\theta$ by $2\alpha$. The anomaly is the statement that the axial rotation is not a symmetry because it **moves a parameter**; the $\theta$ term is the statement that the parameter it moves is **observable**. **One structure, seen from its two sides** — from the transformation, and from the functional.
+in the functional, with $\theta$ a parameter, and the axial anomaly above carry the **same coefficient**, and the reason is not a coincidence of normalisation: an axial rotation $\psi\mapsto\psi\,e^{\alpha\vec e_z}$ **shifts** $\theta$ by $2\alpha$. The anomaly is the statement that the axial rotation is not a symmetry because it **moves a parameter**; the $\theta$ term is the statement that the parameter it moves is **observable**. **One structure, seen from its two sides** — from the transformation, and from the functional.
 
 **Why a total derivative is not invisible.** The anomaly density is a total derivative, so it cannot appear in the local equations of motion; a reader who concludes that it therefore does nothing is half right. It is invisible in the **equations** and visible in the **measure** — that is exactly what Fujikawa's Jacobian says — so the physics it changes is the physics of boundary data: the transported axial charge, the instanton number, the vacuum's $\theta$ dependence. **A total derivative can be a parameter and not an effect**, and the anomaly is the proof.
 
@@ -344,7 +344,7 @@ anomalies and counted the trace and the conformal as two objects; the table is t
 
 ## Checks
 
-1. The tree level. $(p'-p)_\mu\gamma_\mu=\slashed p'-\slashed p=S^{-1}(p')-S^{-1}(p)$.
+1. The tree level. $i\sum_{\mu}(p'-p)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=i\sum_{\mu}p'_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=S^{-1}(p')-S^{-1}(p)$.
 2. The Ward identity. $k_\mu\Gamma_\mu=S^{-1}(p)-S^{-1}(p-k)$; exact.
 3. $Z_1=Z_2$. From $\Gamma_\nu(p,p)=\partial S^{-1}/\partial p_\nu$; the charge renormalised by $Z_3$,
    $ϙ_{\mathrm R}=Z_3^{-1/2}ϙ_0$.

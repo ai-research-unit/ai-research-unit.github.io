@@ -21,7 +21,7 @@ The scope is relativistic and quantum, and one boundary matters. The biquaternio
 
 - Companion article *The Conformal Group in Biquaternionic Form*, for the conformal algebra, the inversion, the special conformal transformations, and the boundary between the algebra and the group.
 - Companion article *Algebra and Element Conventions*, for the biquaternion norm, the d'Alembertian and the $i r'_t$ conventions; *The Free Dirac Equation in Biquaternionic Form*, for the mass term.
-- Companion article *The Klein–Gordon Equation in Biquaternionic Form*, for the massive equation whose massless limit is taken here.
+- Companion article *The Free Klein–Gordon Equation in Biquaternionic Form*, for the massive equation whose massless limit is taken here.
 - Companion article *Maxwell's Equations in the Biquaternionic Formulation*, for the conformally invariant massless vector field.
 - Companion article *Canonical Quantization of the Biquaternion Maxwell Field*, for the quantised massless field and its trace-free stress tensor.
 

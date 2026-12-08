@@ -56,8 +56,8 @@ of the regulator slot. Written as a table, the one-loop content of the category 
 | object | divergent part | counterterm | finite part |
 |---|---|---|---|
 | $\Pi_{\mu\nu}$ | $(k_\mu k_\nu-k^{2}g_{\mu\nu})\,\delta\Pi$ | $Z_3$ | the running, the Uehling potential |
-| $\Gamma_\mu$ | $\gamma_\mu\,\delta\Gamma$ | $Z_1$ | $F_2(0)$, the anomalous moment |
-| $\Sigma$ | $\delta m+\delta Z_2\,(\gamma\cdot p-m)$ | $Z_2,\ \delta m$ | the mass's scale dependence |
+| $\Gamma_\mu$ | $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,\delta\Gamma$ | $Z_1$ | $F_2(0)$, the anomalous moment |
+| $\Sigma$ | $\delta m+\delta Z_2\,(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)$ | $Z_2,\ \delta m$ | the mass's scale dependence |
 
 **Why they are not independent.** The Ward identity makes the vertex's divergence equal the self-energy's, so the
 vertex and the self-energy share one counterterm. The independent constants are two: $Z_3$ for the photon and $Z_2$
@@ -70,12 +70,12 @@ The one-loop photon self-energy is the fermion bubble,
 
 $$
 \Pi_{\mu\nu}(k)=-ϙ^{2}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
-\mathrm{tr}\bigl[\gamma_\mu S(p)\gamma_\nu S(p-k)\bigr],
+\mathrm{tr}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,S(p)\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,S(p-k)\bigr],
 $$
 
 and the trace leaves a transverse tensor times a scalar integral.
 
-**The trace.** With $S(p)=i(\gamma\cdot p+m)/(p^{2}-m^{2})$ the trace is
+**The trace.** With $S(p)=i(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m)/(p^{2}-m^{2})$ the trace is
 $4[2p_\mu p_\nu-p_\mu k_\nu-p_\nu k_\mu+g_{\mu\nu}(m^{2}-p^{2}+p\cdot k)]$. The $p_\mu p_\nu$ term carries the
 divergence, and the rest reorganises, after the shift below, into the transverse projector times a scalar. That is the
 whole of the tensor algebra; no separate cancellation is needed, because the projector is the only rank-two tensor
@@ -142,7 +142,7 @@ computes the potential and its atomic effect.
 The vertex correction is
 
 $$
-\Gamma_\mu(p,p')=\gamma_\mu F_1(q^{2})+\frac{i\sigma_{\mu\nu}q_\nu}{2m}F_2(q^{2}),
+\Gamma_\mu(p,p')=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,F_1(q^{2})+\frac{i\sigma_{\mu\nu}q_\nu}{2m}F_2(q^{2}),
 $$
 
 with $q=p'-p$. The two form factors are the charge and the magnetic moment, and at one loop
@@ -206,7 +206,7 @@ $$
 The fermion self-energy corrects the propagator,
 
 $$
-S'(p)=\frac{i}{\gamma_\mu p_\mu-m-\Sigma(p)},
+S'(p)=\frac{i}{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m-\Sigma(p)},
 $$
 
 and its divergent part is absorbed by $Z_2$ and $\delta m$. The finite part is the mass's scale dependence, and the

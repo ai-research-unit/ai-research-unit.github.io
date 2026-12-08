@@ -134,12 +134,12 @@ The rule is written for the scalar problem; the criterion does not depend on tha
 
 ## The Mass Sits Below the Derivative
 
-A first-order equation needs one step before the eikonal is read. Write the Dirac operator as $\gamma\cdot\partial-\nu_m$. Its principal symbol is $\gamma\cdot\pi$, and the mass is a lower-order term, so the principal determinant knows nothing of the mass:
+A first-order equation needs one step before the eikonal is read. Write the Dirac operator as $i\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-\nu_m$. Its principal symbol is $i\sum_{\mu}\pi_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, and the mass is a lower-order term, so the principal determinant knows nothing of the mass:
 
 $$
-\det\left(\gamma\cdot\pi-\nu_m\right)=\left(\pi^{2}-\nu_m^{2}\right)^{2} ,
+\det\left(i\sum_{\mu}\pi_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-\nu_m\right)=\left(\pi^{2}-\nu_m^{2}\right)^{2} ,
 \qquad
-\det\left(\gamma\cdot\pi\right)=\left(\pi^{2}\right)^{2} .
+\det\left(i\sum_{\mu}\pi_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\right)=\left(\pi^{2}\right)^{2} .
 $$
 
 The rule. Read the eikonal from the principal symbol of the operator whose mass is not below the derivative. For a first-order equation that operator is the square, and squaring is what the chiral pair does. For a second-order equation the mass is already in the principal symbol, so no step is needed.

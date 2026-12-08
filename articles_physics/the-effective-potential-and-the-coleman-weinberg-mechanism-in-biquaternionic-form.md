@@ -35,7 +35,7 @@ The findings are the following, and they are separated at the outset in the corp
 - Companion article *The Functional Determinant in Biquaternionic Form*, for the determinant, its proper-time form and its regularization.
 - Companion article *The Renormalization Group in Biquaternionic Form*, for the scale dependence of the renormalized couplings.
 - Companion article *The Conformal Anomaly in Biquaternionic Form*, for the anomalous part of the one-loop effective action.
-- Companion article *The Klein–Gordon Equation in Biquaternionic Form*, for the free scalar field and its Lagrangian.
+- Companion article *The Free Klein–Gordon Equation in Biquaternionic Form*, for the free scalar field and its Lagrangian.
 - Companion article *Noether's Theorem in Biquaternionic Form*, for the construction of the current from the central scalar action.
 - Companion article *The Minimal Coupling in Biquaternionic Form*, for the making local of the central phase.
 

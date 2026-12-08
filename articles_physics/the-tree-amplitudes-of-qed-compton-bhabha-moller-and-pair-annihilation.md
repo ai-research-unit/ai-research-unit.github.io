@@ -52,21 +52,21 @@ propagator, each vertex the coupling times the algebra's vector, and each closed
 | incoming antifermion | $\bar v_s(p)$ | co-spinor |
 | outgoing antifermion | $v_s(p)$ | spinor |
 | photon | $\epsilon_\mu(k)$ | vector |
-| fermion propagator | $i(\gamma_\mu p_\mu+m)/(p^{2}-m^{2}+i\epsilon)$ | $2\times2$ |
+| fermion propagator | $i(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m)/(p^{2}-m^{2}+i\epsilon)$ | $2\times2$ |
 | photon propagator | $-i\delta_{\mu\nu}/(k^{2}+i\epsilon)$ | $4\times4$ |
-| vertex | $-iϙ\,\gamma_\mu$ | vector |
+| vertex | $ϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ | vector |
 | closed fermion loop | $-1$ and a trace | — |
 | exchange of two fermions | $-1$ | — |
 
 The two propagators are the completeness relations read off shell:
 
 $$
-S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon}=\frac{i(\gamma_\mu p_\mu+m)}{p^{2}-m^{2}+i\epsilon},
+S(p)=\frac{i}{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m+i\epsilon}=\frac{i(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m)}{p^{2}-m^{2}+i\epsilon},
 \qquad
 D_{\mu\nu}(k)=\frac{-i\delta_{\mu\nu}}{k^{2}+i\epsilon},
 $$
 
-where the numerator of $S$ is $\sum_s u_s(p)\bar u_s(p)$ in the massless case and $\gamma\cdot p+m$ in general. The
+where the numerator of $S$ is $\sum_s u_s(p)\bar u_s(p)$ in the massless case and $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m$ in general. The
 photon's numerator is Feynman gauge's; the gauge-dependent part is proportional to $k_\mu k_\nu$ and drops against a
 conserved current, which is the Ward identity of the section below.
 
@@ -277,11 +277,11 @@ Ward identity on the external legs. The check is the spinor identity
 
 $$
 k_\mu\left(i\bar u(p')\,\vec e_{\mu}\,u(p)\,\vec e_{\mathrm{spt}(\mu)}\right)
-=\bar u(p')\bigl[(\gamma\cdot p')-(\gamma\cdot p)\bigr]u(p)=0
+=\bar u(p')\bigl[(i\sum_{\mu}p'_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}})-(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}})\bigr]u(p)=0
 \qquad(p'=p+k,\ \text{both on shell}),
 $$
 
-because $\gamma\cdot p\,u(p)=m\,u(p)$ and $\bar u(p')\gamma\cdot p'=m\,\bar u(p')$. The same identity contracts the
+because $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,u(p)=m\,u(p)$ and $\bar u(p')i\sum_{\mu}p'_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=m\,\bar u(p')$. The same identity contracts the
 internal photon: $k_\mu\Pi_{\mu\nu}=0$, so the $k_\mu k_\nu$ part of the propagator never meets a conserved current
 and the amplitude is independent of the gauge parameter and of the longitudinal polarisation. This is why the
 Feynman-gauge numerator above is enough.
@@ -313,18 +313,18 @@ variables. The four identities that do all the work are
 
 $$
 \operatorname{tr}\mathbf 1=4,\qquad
-\operatorname{tr}(\gamma\cdot a\,\gamma\cdot b)=4\,a\cdot b,
+\operatorname{tr}\bigl(i\sum_{\imath}a_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},\,i\sum_{\imath}b_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)=4\,a\cdot b,
 $$
 $$
-\operatorname{tr}(\gamma\cdot a\,\gamma\cdot b\,\gamma\cdot c\,\gamma\cdot d)
+\operatorname{tr}\bigl(i\sum_{\imath}a_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},\,i\sum_{\imath}b_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},\,i\sum_{\imath}c_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},\,i\sum_{\imath}d_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)
 =4\bigl[(a\cdot b)(c\cdot d)-(a\cdot c)(b\cdot d)+(a\cdot d)(b\cdot c)\bigr],
 \qquad
-\operatorname{tr}\gamma_5(\text{two vectors})=0 .
+\operatorname{tr}R_{\vec e_z}(\text{two vectors})=0 .
 $$
 
 The first two are the reason a massless amplitude is homogeneous in the momenta; the third is the reason the muon-pair
 square is a sum of two terms, $t^{2}$ and $u^{2}$, rather than four. The trace algebra is the $4$ and $7$ of the
-effective theory, read at the tree. The $\gamma_5$ trace vanishes for two vectors, which is why the parity-even
+effective theory, read at the tree. The chirality trace vanishes for two vectors, which is why the parity-even
 processes of this article carry no $\epsilon^{\mu\nu\rho\sigma}$; the parity-odd ones appear when four vectors meet
 the axial vertex.
 

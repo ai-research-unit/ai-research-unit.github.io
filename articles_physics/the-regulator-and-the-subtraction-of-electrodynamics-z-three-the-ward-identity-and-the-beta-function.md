@@ -44,13 +44,13 @@ and its divergent part is a constant times the transverse projector. The transve
 calculation: it is the Ward identity, and it is what forbids the mass term $m_\gamma^{2}\delta_{\mu\nu}$ that a
 non-transverse polarisation would generate.
 
-**The integral.** The one-loop diagram is a fermion loop with two photon legs. With the vertex $-iϙ\gamma_\mu$
+**The integral.** The one-loop diagram is a fermion loop with two photon legs. With the vertex $ϙ\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$
 and the fermion propagator of the rules article,
 
 $$
 i\Pi_{\mu\nu}(k)=-(-iϙ)^{2}\int\frac{\mathrm d^{4}q}{(2\pi)^{4}}
-\operatorname{tr}\left[\gamma_\mu\frac{i(\gamma\cdot(q+k)+m)}{(q+k)^{2}-m^{2}}
-\gamma_\nu\frac{i(\gamma\cdot q+m)}{q^{2}-m^{2}}\right].
+\operatorname{tr}\left[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\frac{i(i\sum_{\imath}(q+k)_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)}{(q+k)^{2}-m^{2}}
+iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\frac{i(i\sum_{\imath}q_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+m)}{q^{2}-m^{2}}\right].
 $$
 
 The two propagators are combined with Feynman parameters, the loop momentum is shifted, and the trace is taken with the
@@ -84,7 +84,7 @@ measure against one power from each of the two fermion propagators, with no deri
 divergence would need a dimension-two counterterm, and the only one available is a photon mass. Gauge invariance
 removes it, and the surviving $D=0$ logarithm is the $Z_3$. The fermion self-energy has $D=1$, but the would-be
 linear divergence is absent in the gauge-invariant regulator; the surviving logarithm is proportional to
-$\gamma\cdot p-m$ and splits between $Z_2$ and $\delta m$. The vertex has $D=0$ and one logarithm, and the Ward
+$i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$ and splits between $Z_2$ and $\delta m$. The vertex has $D=0$ and one logarithm, and the Ward
 identity is the statement that the two logarithms are equal.
 
 **What the divergence is not.** It is not a fermion mass divergence: the fermion mass is protected by chirality at one
@@ -153,11 +153,11 @@ $$
 with $\Gamma_\mu$ the vertex and $S$ the fermion propagator. It is the abelian Ward–Takahashi identity, and it is
 exact: the local phase's conservation is the statement.
 
-**The tree check.** The bare vertex is $\gamma_\mu$ and the bare inverse propagator is $\gamma\cdot p-m$, so
+**The tree check.** The bare vertex is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and the bare inverse propagator is $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, so
 
 $$
-k_\mu\gamma_\mu=\gamma\cdot k
-=\bigl(\gamma\cdot p-m\bigr)-\bigl(\gamma\cdot(p-k)-m\bigr)
+i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}
+=\bigl(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)-\bigl(i\sum_{\mu}(p-k)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)
 =S^{-1}(p)-S^{-1}(p-k).
 $$
 
@@ -165,7 +165,7 @@ Between on-shell spinors the right-hand side vanishes, $\bar u(p)[S^{-1}(p)-S^{-
 statement $k_\mu J_\mu=0$ for the conserved current. The identity is the off-shell version of the same conservation.
 
 **The all-orders argument.** Insert the momentum $k$ into the vertex and use
-$k_\mu\gamma_\mu=(\gamma\cdot p-m)-(\gamma\cdot(p-k)-m)$ on the internal line. The two terms are the same diagram with
+$i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)-(i\sum_{\mu}(p-k)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)$ on the internal line. The two terms are the same diagram with
 the internal fermion propagator replaced by its inverse at $p$ and at $p-k$, and the difference telescopes into the
 difference of the two fermion self-energies. A shift of the loop momentum is the only step, and dimensional
 regularisation preserves it for the logarithm; the quadratic piece, which would make the shift ambiguous, is absent by
@@ -225,8 +225,8 @@ one sentence.
 
 **Why the shape is forced.** The divergent part of every Green's function is a polynomial in the external momenta of
 the same degree as the term that produced it. The photon self-energy's divergence is $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$,
-which is the $F^{2}$ vertex; the fermion self-energy's is $\gamma\cdot p-m$, which is the kinetic and mass vertices; the
-vertex's is $\gamma_\mu$, which is the vertex itself. There is no fourth shape, because the abelian list has no fourth
+which is the $F^{2}$ vertex; the fermion self-energy's is $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, which is the kinetic and mass vertices; the
+vertex's is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, which is the vertex itself. There is no fourth shape, because the abelian list has no fourth
 structure. The subtraction is the list read backwards.
 
 **The finite part.** Minimal subtraction removes the pole and nothing else, so the finite part is the scheme's. The

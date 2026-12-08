@@ -10,7 +10,7 @@ The standing of this article. Everything below is standard theory, written in th
 The claim. Quantum chromodynamics is one Lagrangian with four pieces and four vertices.
 
 $$
-\mathcal{L}_{\mathrm{QCD}}=-\frac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}+\sum_f\barΞ_{\mathrm{wfn},f}\left(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}-m_f\right)Ξ_{\mathrm{wfn},f}+\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}} .
+\mathcal{L}_{\mathrm{QCD}}=-\frac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}+\sum_f\barΞ_{\mathrm{wfn},f}\left(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}-m_f\right)Ξ_{\mathrm{wfn},f}+\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}} .
 $$
 
 The quark $Ξ_{\mathrm{wfn},f}$ is a triplet, one per flavour $f$; the gluon $G_{a,\imath}$ is a octet; the vertices are the quark–gluon, the three-gluon, the four-gluon and the ghost–gluon, and they exhaust the tree-level content. The $\theta$ term is a fifth piece, a total derivative in perturbation theory, and it is named here and left to its own article.
@@ -19,7 +19,7 @@ Why the number three is not in the Lagrangian. Nothing in the algebra or in the 
 
 ## Conventions
 
-The corpus's coordinates, stated once. The derivative is $\partial/\partial R_{\imath}$, every four-index sum obeys the sign rule $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$, and the metric is the corpus's $(1,1,1,1)$ on the biquaternion coordinates, so a display here and the same display in a text with a mostly-minus metric differ by the sign of every summed pair. A Dirac matrix is written low and contracted as $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} X_{\imath}$ with $\varepsilon_t=+1$. The measure is $\mathrm{d}^4r$.
+The corpus's coordinates, stated once. The derivative is $\partial/\partial R_{\imath}$, every four-index sum obeys the sign rule $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$, and the metric is the corpus's $(1,1,1,1)$ on the biquaternion coordinates, so a display here and the same display in a text with a mostly-minus metric differ by the sign of every summed pair. The frame basis operator is written low and contracted as $i\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}X_{\imath}$ with $\varepsilon_t=+1$. The measure is $\mathrm{d}^4r$.
 
 The index bookkeeping. Triplet indices are $i,j,k,l=1,2,3$; adjoint indices are $a,b,c,d,e=1,\dots,8$; flavour is $f$, and the triplet index never mixes with flavour. The generators are $T_{a}=\digamma_{\mathrm{gmn},a}/2$ with $\mathrm{Tr}\left(T_{a}T_{b}\right)=\frac12\delta_{ab}$; the covariant derivative is $D_{\imath}=\partial/\partial R_{\imath}-ig_sG_{a,\imath} T_{a}$ on the triplet, $-T_{a}^{*}$ on the antitriplet, and $-if_{abc}$ on the octet.
 
@@ -32,7 +32,7 @@ One convention is a restriction. Spinors, generators and projectors are written 
 The four pieces, in the corpus's coordinates. With $\partial/\partial R_{\imath}$ the derivative of [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html) and the sign rule $\sum_{\imath} X_{\imath} Y_{\imath}=-X\cdot Y$ applying to every display,
 
 $$
-\mathcal{L}_{\mathrm{QCD}}=-\frac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}+\sum_f\barΞ_{\mathrm{wfn},f}\left(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}-m_f\right)Ξ_{\mathrm{wfn},f}-\frac{1}{2\zeta}\sum_{a,\imath}\left(\frac{\partial G_{a,\imath}}{\partial R_{\imath}}\right)^2+\sum_{a}\bar c_{a}\left(-\frac{\partial^2}{\partial R_{\imath}\partial R_{\imath}}\right)c_{a}+\mathcal{L}_{cG} .
+\mathcal{L}_{\mathrm{QCD}}=-\frac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}+\sum_f\barΞ_{\mathrm{wfn},f}\left(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}-m_f\right)Ξ_{\mathrm{wfn},f}-\frac{1}{2\zeta}\sum_{a,\imath}\left(\frac{\partial G_{a,\imath}}{\partial R_{\imath}}\right)^2+\sum_{a}\bar c_{a}\left(-\frac{\partial^2}{\partial R_{\imath}\partial R_{\imath}}\right)c_{a}+\mathcal{L}_{cG} .
 $$
 
 The pieces, named. The first is the connection kinetic term; the second the quark term, one per flavour, with the covariant derivative carrying the strong connection in the triplet; the third the fixing term with parameter $\zeta$; the fourth and fifth the ghost kinetic and ghost–gluon terms. The list is complete for perturbation theory. The $\theta$ term,
@@ -193,10 +193,10 @@ What reality does not buy. The spectrum is not in the display. The density is re
 Three variations and what each returns. Varying $G_{a,\imath}$,
 
 $$
-D_{\jmath} G_{a,\imath\jmath}=g_s\sum_f\barΞ_{\mathrm{wfn},f}\left(\varepsilon_{\imath}\gamma_{\imath} T_{a}\right)Ξ_{\mathrm{wfn},f} ,
+D_{\jmath} G_{a,\imath\jmath}=g_s\sum_f i\varepsilon_{\imath}\barΞ_{\mathrm{wfn},f}\,\vec e_{\imath}T_{a}\Xi_{\mathrm{wfn},f}\,\vec e_{\mathrm{spt}(\imath)} ,
 $$
 
-with the covariant divergence on the left because the field strength is a commutator; varying $\barΞ_{\mathrm{wfn},f}$ gives the covariant Dirac equation $\left(i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}-m_f\right)Ξ_{\mathrm{wfn},f}=0$, and varying $Ξ_{\mathrm{wfn},f}$ gives its conjugate. The source is the adjoint current, and it carries the same $T_{a}$ the covariant derivative carries: the charge in $D_{\imath}$ is the charge in $j_{a,\imath}$, which is the normalisation check the Maxwell article performs for $e$.
+with the covariant divergence on the left because the field strength is a commutator; varying $\barΞ_{\mathrm{wfn},f}$ gives the covariant Dirac equation $\left(-\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}-m_f\right)Ξ_{\mathrm{wfn},f}=0$, and varying $Ξ_{\mathrm{wfn},f}$ gives its conjugate. The source is the adjoint current, and it carries the same $T_{a}$ the covariant derivative carries: the charge in $D_{\imath}$ is the charge in $j_{a,\imath}$, which is the normalisation check the Maxwell article performs for $e$.
 
 The identity that is not an equation. Because $G_{a,\imath\jmath}$ is a commutator it satisfies $D_{[\imath}G_{a,\jmath\rho]}=0$ identically, for every configuration, on shell or off. That is the Bianchi identity, it constrains nothing, and it is not the field equation. The two stand to each other as $\mathrm{d}F=0$ stands to $\mathrm{d}\star F=J$.
 
@@ -257,14 +257,14 @@ Propagators.
 | Line | Factor |
 |---|---|
 | Gluon $ab$, $\mu\jmath$ | $\dfrac{-i\delta_{ab}}{k^2+i\epsilon}\left[\delta_{\imath\jmath}-(1-\zeta)\dfrac{k_{\imath} k_{\jmath}}{k^2}\right]$ |
-| Quark $ij$ | $\dfrac{i\left(m-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} k_{\imath}\right)_{ij}}{k^2-m^2+i\epsilon}$ |
+| Quark $ij$ | $\dfrac{i\left(m-i\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}k_{\imath}\right)_{ij}}{k^2-m^2+i\epsilon}$ |
 | Ghost $ab$ | $\dfrac{i\delta_{ab}}{k^2+i\epsilon}$ |
 
 Vertices.
 
 | Vertex | Group factor | Lorentz structure |
 |---|---|---|
-| Quark–gluon | $T_{a,ij}$ | $-ig_s\varepsilon_{\imath}\gamma_{\imath}$ |
+| Quark–gluon | $T_{a,ij}$ | $g_s\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ |
 | Three-gluon | $g_sf_{abc}$ | $(p_1-p_2)_\rho\delta_{\imath\jmath}+(p_2-p_3)_{\imath}\delta_{\jmath\rho}+(p_3-p_1)_{\jmath}\delta_{\rho\imath}$ |
 | Four-gluon | $-ig_s^2$ times the group combination of the display below | $\delta_{\imath\rho}\delta_{\jmath\sigma}-\delta_{\imath\sigma}\delta_{\jmath\rho}$ with the two permutations |
 | Ghost–gluon | $-g_sf_{abc}$ | $p_{\imath}$, with $p$ the momentum of the incoming antighost |
@@ -282,10 +282,10 @@ Why the three-gluon rule has no explicit $i$ and the four-gluon rule has one. Th
 The quark–gluon vertex, in one line. The interaction term in the quark piece is
 
 $$
--g_s\sum_{a,\imath}\varepsilon_{\imath}\barΞ_{\mathrm{wfn}}\gamma_{\imath} T_{a}G_{a,\imath}Ξ_{\mathrm{wfn}} ,
+-g_s\sum_{a,\imath}i\varepsilon_{\imath}\barΞ_{\mathrm{wfn}}\,\vec e_{\imath}T_{a}G_{a,\imath}\Xi_{\mathrm{wfn}}\,\vec e_{\mathrm{spt}(\imath)} ,
 $$
 
-with the sign from $\left(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\right)\left(-ig_sT_{a}G_{a,\imath}\right)=+g_s\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} T_{a}G_{a,\imath}$. The vertex is $i$ times this coefficient with the fields removed, so it is $-ig_s\varepsilon_{\imath}\gamma_{\imath} T_{a,ij}$.
+with the sign from $\left(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\right)\left(-ig_sT_{a}G_{a,\imath}\right)=+i g_s\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}T_{a}G_{a,\imath}$. The vertex is $i$ times this coefficient with the fields removed, so it is $g_s\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}T_{a,ij}$.
 
 The three-gluon vertex, in three lines. Expanding $-\frac14\sum GG$ and keeping the terms with one field strength linear in the field and two powers of the field,
 
@@ -392,12 +392,12 @@ The two quadratic Casimir invariants. From the explicit matrices, $\sum_aT_{a}T_
 The adjoint current, and the conservation it has. The current that couples to $G_{a,\imath}$ is
 
 $$
-j_{a,\imath}=\sum_f\barΞ_{\mathrm{wfn},f}\left(\varepsilon_{\imath}\gamma_{\imath} T_{a}\right)Ξ_{\mathrm{wfn},f} ,
+j_{a,\imath}=\sum_f i\varepsilon_{\imath}\barΞ_{\mathrm{wfn},f}\,\vec e_{\imath}T_{a}\Xi_{\mathrm{wfn},f}\,\vec e_{\mathrm{spt}(\imath)} ,
 $$
 
 and it is covariantly conserved, $D_{\imath} j_{a,\imath}=0$, not ordinarily conserved: its ordinary divergence is $\partial_{\imath} j_{a,\imath}=g_sf_{abc}G_{b,\imath} j_{c,\imath}$, which does not vanish. The current carries the triplet index it couples to, so it cannot be a singlet, and the statement is the same one the non-abelian article makes about the field equation. It is also why this corpus writes no strong charge operator: a conserved charge needs a singlet current, and confinement is exactly the statement that no singlet current exists.
 
-The sign of the charge. $g_s$ enters $D_{\imath}$ with $-i$ and the quark–gluon vertex with $-ig_s\varepsilon_{\imath}\gamma_{\imath} T_{a}$, so a quark carries $+1$ in units of $g_s$ and an antiquark $-1$. Under $g_s\to-g_s$ the odd vertices flip and the even ones do not, which is the sentence the Feynman-rule section makes about copying a sign out of a book: only $g_s^2$ and the relative signs fixed by the Ward identity reach an observable.
+The sign of the charge. $g_s$ enters $D_{\imath}$ with $-i$ and the quark–gluon vertex with $g_s\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}T_{a}$, so a quark carries $+1$ in units of $g_s$ and an antiquark $-1$. Under $g_s\to-g_s$ the odd vertices flip and the even ones do not, which is the sentence the Feynman-rule section makes about copying a sign out of a book: only $g_s^2$ and the relative signs fixed by the Ward identity reach an observable.
 
 Energy, momentum and the trace anomaly. The translation current is the symmetric stress tensor, and its trace is not zero:
 
@@ -465,7 +465,7 @@ The framework supplies the sign rule and the projectors and nothing else. The gr
 | $C_F=4/3$ | Quadratic Casimir of the triplet, $\sum_aT_{a}T_{a}=C_FI$ |
 | $C_A=3$ | Quadratic Casimir of the adjoint, $\sum_{c,e}f_{ace}f_{bce}=C_A\delta_{ab}$ |
 | $D_{\imath}$ | Covariant derivative, $\partial_{\imath}-ig_sG_{a,\imath} T_{a}$ |
-| $j_{a,\imath}$ | Adjoint current, $\sum_f\barΞ_{\mathrm{wfn},f}\varepsilon_{\imath}\gamma_{\imath} T_{a}Ξ_{\mathrm{wfn},f}$; covariantly conserved |
+| $j_{a,\imath}$ | Adjoint current, $\sum_f i\varepsilon_{\imath}\barΞ_{\mathrm{wfn},f}\,\vec e_{\imath}T_{a}\Xi_{\mathrm{wfn},f}\,\vec e_{\mathrm{spt}(\imath)}$; covariantly conserved |
 | $j_{5,\imath}$ | Flavour-singlet axial current, with the mass and anomaly terms in its divergence |
 | $\sum_{\imath}\varepsilon_{\imath}\theta_{\imath\imath}$ | Trace of the stress tensor; equal to $\beta(g_s)G_{a}G_{a}/2g_s$ |
 | $\zeta$ | Parameter; $\zeta=1$ is Feynman fixing condition |
@@ -476,7 +476,7 @@ The framework supplies the sign rule and the projectors and nothing else. The gr
 | $R$ | $\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu_{-})$ |
 | $\Pi_{\imath\jmath}(k)$ | $k_{\imath} k_{\jmath}-k^2\delta_{\imath\jmath}$, the tree inverse propagator |
 | $p_1,p_2,p_3$ | Incoming momenta of the three gluon legs, $p_1+p_2+p_3=0$ |
-| $\gamma_{\imath}$ | Dirac matrices, written low; the quark propagator is $i(m_f-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} k_{\imath})/(k^2-m_f^2+i\epsilon)$ |
+| $\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}$ | the frame basis operator, written low; the quark propagator is $i(m_f-i\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}k_{\imath})/(k^2-m_f^2+i\epsilon)$ |
 | $m_f$ | Mass of quark flavour $f$, a parameter imported from the Yukawa sector |
 | $Q_f$ | Electric charge of flavour $f$, in units of $e$ |
 | $b_0$ | One-loop coefficient of the beta function, $b_0=\frac{11}{3}C_A-\frac43T_RN_f$ |

@@ -19,7 +19,7 @@ $$
 \boxed{\;
 D_{\mu\nu}(k)=\frac{-i}{k^{2}+i\epsilon}\left(\delta_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^{2}}\right),
 \qquad
-S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon},
+S(p)=\frac{i}{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m+i\epsilon},
 \qquad
 \Delta(k)=\frac{i}{k^{2}-m_0^{2}+i\epsilon}
 \;}
@@ -63,7 +63,7 @@ else.
 | line | the operator $K(k)$ | the algebraic inverse | the pole |
 |---|---|---|---|
 | photon | $k^{2}\delta_{\mu\nu}-(1-\tfrac{1}{\xi})k_\mu k_\nu$ | $\frac{1}{k^{2}}P^{\mathrm T}_{\mu\nu}+\frac{\xi}{k^{2}}P^{\mathrm L}_{\mu\nu}$ | $k^{2}=0$ |
-| fermion | $\gamma_\mu p_\mu-m$ | $\frac{\gamma_\mu p_\mu+m}{p^{2}-m^{2}}$ | $p^{2}=m^{2}$ |
+| fermion | $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$ | $\frac{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m}{p^{2}-m^{2}}$ | $p^{2}=m^{2}$ |
 | scalar | $k^{2}-m_0^{2}$ | $\frac{1}{k^{2}-m_0^{2}}$ | $k^{2}=m_0^{2}$ |
 
 ## The Photon Propagator
@@ -182,24 +182,24 @@ states the two-step proof and the polynomial argument in $(\xi-1)$.
 
 ## The Dirac Propagator
 
-The free Dirac operator is $i\gamma_\mu\partial_\mu-m$, and its Fourier transform is $\gamma_\mu p_\mu-m$. The inverse
+The free Dirac operator is $-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m$, and its Fourier transform is $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$. The inverse
 is the matrix
 
 $$
-S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon}
-=\frac{i(\gamma_\mu p_\mu+m)}{p^{2}-m^{2}+i\epsilon},
+S(p)=\frac{i}{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m+i\epsilon}
+=\frac{i(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m)}{p^{2}-m^{2}+i\epsilon},
 $$
 
-with the numerator from the algebraic identity $(\gamma\cdot p-m)(\gamma\cdot p+m)=p^{2}-m^{2}$.
+with the numerator from the algebraic identity $(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m)=p^{2}-m^{2}$.
 
-**The Clifford identity.** The algebra is $\{\gamma_\mu,\gamma_\nu\}=2\varepsilon_\mu\delta_{\mu\nu}I_4$ with the metric $\delta_{\mu\nu}=(1,1,1,1)$ and the weight $\varepsilon=(1,-1,-1,-1)$, so
-$(\gamma\cdot p)^{2}=p^{2}$ and the product above is the difference of two squares. The same identity is what makes the
+**The Clifford identity.** The algebra is $\{iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\}=2\varepsilon_\mu\delta_{\mu\nu}I_4$ with the metric $\delta_{\mu\nu}=(1,1,1,1)$ and the weight $\varepsilon=(1,-1,-1,-1)$, so
+$\bigl(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\bigr)^{2}=p^{2}$ and the product above is the difference of two squares. The same identity is what makes the
 inverse a matrix and not a scalar: the operator is a $4\times4$ matrix at every $p$, and its inverse is the matrix on
 the right of the display.
 
 **Verification.** Multiplying the two factors gives
-$(\gamma\cdot p-m)\cdot i(\gamma\cdot p+m)/(p^{2}-m^{2})=i$, which is the statement $K S=-i$ of the first section with
-$K=\gamma\cdot p-m$.
+$(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)\cdot i(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m)/(p^{2}-m^{2})=i$, which is the statement $K S=-i$ of the first section with
+$K=i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$.
 
 **The poles.** The propagator has poles at $p^{2}=m^{2}$, and the $i\epsilon$ prescription puts the positive-energy
 pole below the axis and the negative-energy pole above. The prescription is the Feynman one, and it is what makes the
@@ -211,33 +211,33 @@ propagator the time-ordered product's expectation.
 | negative energy | $p_0=-E+i\epsilon$ | above the axis | the antiparticle propagates backward in time |
 
 **The residue.** Near the pole the numerator is on shell and equals $2m$,
-$\gamma_\mu p_\mu+m\to2m$, so
+$i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m\to2m$, so
 $S\approx2mi/(p^{2}-m^{2})$, and since $p^{2}-m^{2}\approx2m(p_0-E)$ near the positive pole,
 $S\approx i/(p_0-E)$. The residue in $p_0$ is $i$, and the $2m$ is the spin sum's normalisation: on shell the two
 spinors' completeness relation cancels it.
 
-**The spin structure.** The numerator $\gamma\cdot p+m$ is the sum over the two spin states' spinors,
-$\sum_su_s(p)\bar u_s(p)=\gamma\cdot p+m$. The identity is what makes the spin sums close in the amplitudes, and it is
+**The spin structure.** The numerator $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m$ is the sum over the two spin states' spinors,
+$\sum_su_s(p)\bar u_s(p)=i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m$. The identity is what makes the spin sums close in the amplitudes, and it is
 the reason a fermion line's trace is a Dirac trace. The negative-energy sum is the same object with the mass's sign
-reversed, $\sum_sv_s(p)\bar v_s(p)=\gamma\cdot p-m$, and the two together are the statement that the four components
+reversed, $\sum_sv_s(p)\bar v_s(p)=i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$, and the two together are the statement that the four components
 split into two particles and two antiparticles.
 
 **The traces.** A closed fermion line is a trace, and the trace table is short:
 
 $$
 \mathrm{tr}\,\mathbf 1=4,\qquad
-\mathrm{tr}\,\gamma_\mu\gamma_\nu=4\varepsilon_\mu\delta_{\mu\nu},\qquad
-\mathrm{tr}\,\gamma_\mu\gamma_\nu\gamma_\alpha\gamma_\beta
+\mathrm{tr}\,\bigl(iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr)=4\varepsilon_\mu\delta_{\mu\nu},\qquad
+\mathrm{tr}\,\bigl(iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\,iL_{e_{\alpha}}R_{\vec e_{\mathrm{spt}(\alpha)}}\,iL_{e_{\beta}}R_{\vec e_{\mathrm{spt}(\beta)}}\bigr)
 =4\bigl(\varepsilon_\mu\delta_{\mu\nu}\varepsilon_\alpha\delta_{\alpha\beta}
 -\varepsilon_\mu\delta_{\mu\alpha}\varepsilon_\nu\delta_{\nu\beta}
 +\varepsilon_\mu\delta_{\mu\beta}\varepsilon_\nu\delta_{\nu\alpha}\bigr),
 $$
 
-with every trace of an odd number of $\gamma$'s zero. The $4$ is the dimension of the spinor space, and it is the factor
+with every trace of an odd number of frame basis operators zero. The $4$ is the dimension of the spinor space, and it is the factor
 that multiplies every closed fermion loop.
 
-**The massless limit.** At $m=0$ the propagator is $i\gamma\cdot p/p^{2}$, with the single pole at $p^{2}=0$. Because
-$\{\gamma\cdot p,\gamma_5\}=0$ when $m=0$, the massless propagator anticommutes with $\gamma_5$; a mass term is
+**The massless limit.** At $m=0$ the propagator is $-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}/p^{2}$, with the single pole at $p^{2}=0$. Because
+$\{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},\gamma_5\}=0$ when $m=0$, the massless propagator anticommutes with $\gamma_5$; a mass term is
 precisely the piece that does not, so the mass is the only chirality-changing parameter in the quadratic operator.
 That is why a massless fermion's on-shell states have definite helicity and why a mass is a mixing of the two chiral
 halves.
@@ -272,7 +272,7 @@ three. The complexity of the photon's is the gauge's, and the complexity of the 
 | line | the pole | the residue | the numerator | the gauge parameter | on-shell states |
 |---|---|---|---|---|---|
 | photon | $k^{2}=0$ | $-iP^{\mathrm T}_{\mu\nu}$ | none | $\xi$ | two transverse |
-| fermion | $p^{2}=m^{2}$ | $i$ in $p_0$ | $\gamma\cdot p+m$ | none | two spin |
+| fermion | $p^{2}=m^{2}$ | $i$ in $p_0$ | $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m$ | none | two spin |
 | scalar | $k^{2}=m_0^{2}$ | $i/2m_0$ | none | none | one |
 
 The table is the free theory's whole content: the poles are the masses, the residues are the normalisations, the
@@ -305,10 +305,10 @@ unit residues are the statement $Z_3=Z_2=1$ at tree order, not a theorem about t
 6. Landau gauge. $\xi=0$: $D=-iP^{\mathrm T}_{\mu\nu}/k^{2}$, and $D^{-1}D=-iP^{\mathrm T}$.
 7. The longitudinal contraction. $k_\mu D_{\mu\nu}k_\nu=-i\xi$; nonzero for every $\xi\neq0$.
 8. The exchange. $J_1DJ_2=-iJ_1\cdot J_2/k^{2}$ for conserved currents, in every gauge.
-9. The Dirac square. $(\gamma p-m)(\gamma p+m)=p^{2}-m^{2}$; $\{\gamma_\mu,\gamma_\nu\}=2\varepsilon_\mu\delta_{\mu\nu}$.
+9. The Dirac square. $(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m)=p^{2}-m^{2}$; $\{iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\}=2\varepsilon_\mu\delta_{\mu\nu}$.
 10. The poles. $p_0=\pm E\mp i\epsilon$; positive below the axis, negative above.
 11. The residue. $2mi/(p^{2}-m^{2})\to i/(p_0-E)$; the $2m$ is the spin sum.
-12. The traces. $\mathrm{tr}\,\mathbf 1=4$, $\mathrm{tr}\,\gamma_\mu\gamma_\nu=4\varepsilon_\mu\delta_{\mu\nu}$, odd traces zero.
+12. The traces. $\mathrm{tr}\,\mathbf 1=4$, $\mathrm{tr}\,\bigl(iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr)=4\varepsilon_\mu\delta_{\mu\nu}$, odd traces zero.
 13. The scalar. Residue $i/2m_0$; one component; no $\xi$.
 14. The count. Two lines, three with the scalar; two transverse photon states and two fermion spins.
 
@@ -316,7 +316,7 @@ unit residues are the statement $Z_3=Z_2=1$ at tree order, not a theorem about t
 
 A propagator is the inverse of the quadratic operator. The photon's operator has the gauge zero mode, so the gauge
 fixing is needed and the inverse carries the parameter $\xi$; the parameter cancels from physical amplitudes by the
-Ward identity. The Dirac inverse is the matrix $i(\gamma\cdot p+m)/(p^{2}-m^{2}+i\epsilon)$, with the spin sum as its
+Ward identity. The Dirac inverse is the operator $i(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m)/(p^{2}-m^{2}+i\epsilon)$, with the spin sum as its
 numerator. The scalar adds a third, parameter-free line.
 
 The three lines differ in three places only: the pole, which is the mass; the residue, which is the normalisation; and
@@ -338,7 +338,7 @@ theory is exact at the order it is written.
 | $S(p)$ | the Dirac propagator |
 | $\Delta(k)$ | the scalar propagator |
 | $i\epsilon$ | the Feynman prescription |
-| $\gamma_\mu$ | the Dirac matrices, $\{\gamma_\mu,\gamma_\nu\}=2\varepsilon_\mu\delta_{\mu\nu}I_4$ |
+| $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ | the frame basis operator of the coordinate, $\{iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\}=2\varepsilon_\mu\delta_{\mu\nu}I_4$ |
 | $Z_2,Z_3$ | the fermion and photon wavefunction renormalisations |
 
 ## Further Reading

@@ -18,7 +18,7 @@ The scope of the worked case is relativistic. §*The Four Declarations*, §*The 
 - Companion article *Relativistic Mechanics in Biquaternionic Form*, for the four-position, four-velocity, four-momentum, mass shell, and the free-particle action in the $i r'_t$ convention.
 - Companion article *Noether's Theorem in Biquaternionic Form*, for the conserved current and the stress–energy tensor read off the Lagrangians fixed here.
 - Companion article *Algebra and Element Conventions*, for the biquaternion norm, the four conjugations, the mass term, and the Lagrangian sign convention.
-- Companion article *The Klein–Gordon Equation in Biquaternionic Form*, for the second-order field equation that the scalar Lagrangian varies to.
+- Companion article *The Free Klein–Gordon Equation in Biquaternionic Form*, for the second-order field equation that the scalar Lagrangian varies to.
 - Companion article *Maxwell's Equations in the Biquaternionic Formulation*, for the field-strength biquaternion and the electromagnetic action.
 - Companion article *The Free Dirac Equation in Biquaternionic Form*, for the first-order action and the chirality-off-diagonal mass term.
 
@@ -326,7 +326,7 @@ S[\tilde{Ξ}] = \int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi} ,
 \qquad
 \mathcal{L} = +\,\mathrm{Sc}\!\left[\bigl((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*}\bigr)\bigl(\tilde\nabla_\Phi\tilde{Ξ}\bigr)\right] + (2\pi\nu_m)^{2}\,\mathrm{Sc}\!\left[\tilde{Ξ}^{*}\tilde{Ξ}\right]\;},
 $$
-the form fixed by the companion *Noether's Theorem in Biquaternionic Form* and the companion *The Klein–Gordon Equation in Biquaternionic Form*. Expanding the scalar parts,
+the form fixed by the companion *Noether's Theorem in Biquaternionic Form* and the companion *The Free Klein–Gordon Equation in Biquaternionic Form*. Expanding the scalar parts,
 $$
 \mathcal{L} = +\,(\partial/\partial R_t\,\xi^*)(\partial/\partial R_t\,\xi) + \sum_{\imath\in\{x,y,z\}}(\partial/\partial R_{\imath}\,\xi^*)(\partial/\partial R_{\imath}\,\xi) + (2\pi\nu_m)^{2}\,\xi^*\xi
 = -\Bigl|\frac{\partial\xi}{\partial r'_t}\Bigr|^{2}+\bigl|\vec\nabla\xi\bigr|^{2}+(2\pi\nu_m)^{2}\lvert\xi\rvert^{2},

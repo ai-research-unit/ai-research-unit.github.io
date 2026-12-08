@@ -367,7 +367,7 @@ $$
 $$
 Thus *both* transports are the same real structure-constant term $-g_{4}\sum_{b,c}f_{abc}A_{b}(\cdot)_{c}$, which is exactly what "one object, two occurrences" should mean.
 
-**Reality of $j$.** The fermion bilinear $\bar\xi\gamma_{\mu}t_{a}\xi$ is real. The condensate piece $2i\operatorname{tr}\bigl((D_{\mu}\Xi)[t_{a},\Xi]\bigr)$: $D_{\mu}\Xi$ is Hermitian, $[t_{a},\Xi]$ is anti-Hermitian, and the trace of Hermitian $\times$ anti-Hermitian is purely imaginary, so $2i\times$ imaginary is real. Hence $j_{a,\mu}$ is real and the structure-constant display carries no $i$. If one instead normalises $j\to ij$ (anti-Hermitian), the printed $+ig_{4}$ returns; the overall phase of $j$ is a convention and the physics is untouched. The convention used throughout is the real, Hermitian one.
+**Reality of $j$.** The fermion bilinear $i\bar\xi\,\vec e_{\mu}\,t_{a}\,\xi\,\vec e_{\mathrm{spt}(\mu)}$ is real. The condensate piece $2i\operatorname{tr}\bigl((D_{\mu}\Xi)[t_{a},\Xi]\bigr)$: $D_{\mu}\Xi$ is Hermitian, $[t_{a},\Xi]$ is anti-Hermitian, and the trace of Hermitian $\times$ anti-Hermitian is purely imaginary, so $2i\times$ imaginary is real. Hence $j_{a,\mu}$ is real and the structure-constant display carries no $i$. If one instead normalises $j\to ij$ (anti-Hermitian), the printed $+ig_{4}$ returns; the overall phase of $j$ is a convention and the physics is untouched. The convention used throughout is the real, Hermitian one.
 
 ## Appendix B: The Hessian and the Signed Weights, Verified Symbolically
 

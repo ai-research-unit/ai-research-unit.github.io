@@ -36,7 +36,7 @@ $$
 **The parent's inverse propagator.** For the fermion pair,
 
 $$
-S_{F}^{-1}(p)=i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}+y\,\Xi+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1,
+S_{F}^{-1}(p)=-\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+y\,\Xi+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1,
 $$
 
 with the two structures in the mass slot.
@@ -44,7 +44,7 @@ with the two structures in the mass slot.
 **The case's.** Setting $y'=0$ and keeping the projector,
 
 $$
-S_{F}^{-1}(p)=i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}+y\,\Xi_{0}
+S_{F}^{-1}(p)=-\sum_{\imath}\varepsilon_{\imath}p_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}+y\,\Xi_{0}
 =\bigl(iD\!\!\!/\,\big|_{\text{free}}\bigr)+y\,\Xi_{0}.
 $$
 
@@ -64,7 +64,7 @@ One structure, traceless.
 
 **The ghosts.** Fifteen Grassmann fields with the parent's ghost action, which carries $f_{abc}\bar c_{a}A_{b}c_{c}$. The ghost's anticommutator is free; its dynamics are not. This is the stage's sharpest difference from the force-free sibling, where the ghosts are free and the determinant is a constant.
 
-**The Weyl fields.** Eight two-component fields with the kinetic term $\bar\xi\,i\!\!\not\!D\xi$, quantised with the free fermionic anticommutator. The covariant derivative keeps $g_{4}$, so the fermion–connection vertex is present and the fermion's dispersion in a background is the parent's.
+**The Weyl fields.** Eight two-component fields with the kinetic term $\bar\xi\bigl(-\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\bigr)\xi$, quantised with the free fermionic anticommutator. The covariant derivative keeps $g_{4}$, so the fermion–connection vertex is present and the fermion's dispersion in a background is the parent's.
 
 **The scalar.** One Hermitian matrix with $\tfrac12\operatorname{tr}(D\Xi)^{2}-V(\Xi)$, quantised with the free bosonic commutator. Its sixteen real components split $15+1$ in the *free* spectrum, at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$; the split is the content's and not the value's.
 

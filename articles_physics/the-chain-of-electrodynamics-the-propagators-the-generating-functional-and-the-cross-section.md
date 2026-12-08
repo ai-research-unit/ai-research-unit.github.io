@@ -160,11 +160,11 @@ with $\xi$ the gauge parameter and $\delta_{\mu\nu}$ the unit metric. The fermio
 Dirac operator,
 
 $$
-S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon}.
+S(p)=\frac{i}{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m+i\epsilon}.
 $$
 
 **The two are the same statement.** Each is a solution of $K(k)D(k)=-i$, with $K$ the quadratic operator: for the
-photon, the gauge-fixed $k^{2}\delta_{\mu\nu}-(1-1/\xi)k_\mu k_\nu$, and for the fermion, $\gamma_\mu p_\mu-m$. The
+photon, the gauge-fixed $k^{2}\delta_{\mu\nu}-(1-1/\xi)k_\mu k_\nu$, and for the fermion, $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$. The
 poles are the masses, $k^{2}=0$ and $p^{2}=m^{2}$, and the residues are the fields' normalisations. A rung that only
 states inverses is a rung with no dynamics in it.
 
