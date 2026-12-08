@@ -19,6 +19,15 @@ passed the sweep while carrying `k_B`, because the sweep has never seen `k_B`.
 > `c t'`, one quotient and 43 squares**, all read as names. §*The fifteenth pass* has the table, the medium audit that
 > withdrew the `--strict-medium` premise, and the mixed-row reading.
 
+> **Status at the sixteenth pass, 2026-12-06** (digest `9307cefd2ff2`). Sweep **2 934 files, 0 failing, 0 hard**.
+> Census: **open 135 pages / 654 letters / 204 named / 450 work** — parent 113/396, `_simplified` 46/150, internal
+> 22/54, archives 1/1 — with **0 `m c`, 0 `c t'`, 1 quotient, 37 squares in 14 pages**. Constants: `\hbar` 196 (all
+> `audits`, none in scope), `k_B` 10 (audits and archives), `\epsilon_0` 33, `\mu_0` 12, and **`G` 143 — a
+> deliberate symbol, not a queue**: the census pattern had never matched `8\pi G`/`16\pi G` and reported 1, and the
+> deletion pass that followed from the corrected count was reverted on the corpus's own stated convention.
+> §*The sixteenth pass* records the corner-label correction, the seven converted pages, the `G` reading, and the two
+> instrument fixes.
+
 | instrument | what it can see | reading now |
 |---|---|---|
 | `migration_sweep.py --all` | the unit shapes, `\hbar`, `h`-products, an emptied `\frac` | **2 904 files, 0 failing, 0 hard**, 8 `word` and 593 `mixed` (review), 77 `angle`, 0 `markup`, 0 `empty` |
@@ -5539,6 +5548,12 @@ action against `h`, a mass large against the Planck mass, a velocity that is a f
 is coherent. That is an editorial decision about a coordinate system rather than a substitution, so it is left whole
 rather than half-done, and it is not counted among the sweep's failures.
 
+> **Corrected at the sixteenth pass (2026-12-06).** The reading above is the eighth pass's, and the state it describes
+> is gone: no page in scope writes `$h\to0$` (the one `$h\to0_{\pm}$` is a magnetic field) or `$G\to0$`, and the
+> quantum coordinate was renamed `\varepsilon_{\mathrm{cls}}\to0` by `30a036506`. The paragraph is kept because its
+> diagnosis was right about the class — a coordinate that a constant of one forbids — and wrong about which
+> coordinates existed. The measurement is in §*The sixteenth pass*.
+
 ## The eleventh pass — the residual units closed, and a tool that refuses half a file, 2026-12-08
 
 **The gate first.** The eighteen failing files were the *What remains* list of the tenth pass, and they are now
@@ -5674,14 +5689,12 @@ half of it; the reading half is item 1.
    `<!-- migration:name -->` marker that says the letter is a name — and the verdict needs a reader, not a rule.
    No archive has a live or simplified twin (`0 of 610`), so `migration_c_twin_diff.py` has nothing to compare and
    the reading has to be done on the census columns alone.
-2. **The approximation corner labels — an editorial decision, not a substitution.** The `Approximations` collection
-   writes its limits as coordinates: `$h\to0$` (83 sites), `$m\to0$`, `$G\to0$`, and 9 sentences that define an
-   action *modulo* `$h$`. With `h=1` nothing tends to zero, so a corner has to be re-described — a large action
-   against `h`, a mass large against the Planck mass — before the collection is coherent. The eleventh pass removed
-   the `v/c` form of the same label (`v/c\to0` now reads `v\to0`, which is right, since `c` is one and the velocity is
-   already a fraction), so the lattice is now half renamed: the velocity axis reads as a limit of a dimensionless
-   quantity and the other two do not. Either the labels are rewritten or the collection keeps a coordinate that no
-   longer exists in its own units.
+2. ~~**The approximation corner labels.**~~ **Void — measured and withdrawn at the sixteenth pass.** There is no
+   `$h\to0$` and no `$G\to0$` in the corpus: `grep` returns 0 for each, and the one `$h\to0_{\pm}$` is a magnetic
+   field on the informational-sector page. The quantum coordinate was already renamed `\varepsilon_{\mathrm{cls}}\to0`
+   (264 occurrences, `30a036506`); the rest of the lattice is `v\to0`, `m\to0`, `T\to0`, `\beta\to0`, `1/N\to0`,
+   `1/g_4\to0` — dimensionless ratios, every one. The eighth pass's "83 sites" was a count of a tree that no longer
+   existed, and carrying it forward unfixed cost two passes; §*The sixteenth pass* records the correction.
 3. **Publish the deploy folder — the one open decision.** The build is rebuilt and current on
    `../ai-research-unit-deploy`, branch `pages`: 194 modified pages, the three renamed slugs retired with redirects,
    four sitemaps rewritten at 4 743 URLs. `git -C ../ai-research-unit-deploy add -A && git commit` there is the
@@ -5893,3 +5906,118 @@ sentence each.
 a printed number were checked against the page's own arithmetic: `1.40` in the Weinberg sentence is unchanged,
 `a/4\pi^{2}` keeps the Unruh value at the `c=k_B=1` the page states, and the `1/(4\pi)` monopole potential keeps
 `ϙ/(4\pi r)` = the `\kappa` the same page prints.
+
+---
+## The sixteenth pass — a corner label that cannot exist, the squared names, and a constant the census could not see, 2026-12-06
+
+The fifteenth pass left four items. Three were read again this pass and one of them was wrong on its face.
+
+### The corner labels: there is no `h\to0` and no `G\to0`, and there cannot be
+
+The eighth pass recorded "83 sites of `$h\to 0$`" as a class the shapes cannot read, and the fifteenth pass repeated it
+as open editorial work. It is neither open nor a class. A `grep` of the live corpus returns **zero** for `$h\to0$`
+and **zero** for `$G\to0$`: with `h=1` and `G=1` neither letter can be a coordinate, and the corpus does not write
+one. The single `$h\to 0_{\pm}$` in scope is a **magnetic field** on *The Informational Sector in the Primordial Model*
+— a table of magnetisations at $h=10^{-6}$ down to $h=0$ and the two one-sided limits — and it is a field, not the
+constant. The ε_cls campaign of `30a036506` had already replaced the quantum-coordinate label: **264 occurrences**
+in live and simplified carry `\varepsilon_{\mathrm{cls}}\to0`, and `$\hbar\to0$` has no occurrence in scope.
+
+What the `Approximations` lattice actually writes, counted over `articles_physics` and `articles_physics_simplified`:
+`v\to0` 186, `m\to0` 50, `T\to0` 46, `\beta\to0` 39, `1/N\to0` 35, `p/\Lambda\to0` 32, `1/\alpha_4\to0` 17,
+`g_s\to0` 13, `1/g_4\to0` 2. Every one is a **dimensionless ratio or a coupling** — the mass, the temperature, the velocity as
+a fraction of one, the reciprocal of a large-$N$ count — and every one can tend to zero without touching a constant
+that is one. The lattice is coherent as it stands, and the eighth pass's paragraph is annotated in place rather than
+deleted, because the reading was right about the defect and wrong about its size.
+
+**The lesson, recorded because the item cost two passes.** A queue inherited without its measurement becomes an
+instruction. "83 sites of `h\to0`" was a true count in the eighth pass's tree and a false one in the twelfth's; both
+passes quoted the number and neither re-ran the grep. The rule now in force: an item carried forward without a
+digest and a count is a rumour, and §*What remains* is re-measured, not copied.
+
+### What was converted — seven pages, and one letter renamed
+
+| page | site | became |
+|---|---|---|
+| *The Derivative, the Field and the Transform* + `_simplified` | the chiral-shift coefficient `\mathsf D+c\gamma_5`, `c^{2}=-\eta`, "the constant `$c$`", the table row | `\varkappa`, as *Congruence Twistors* renamed its trace coefficient |
+| *The Tree Amplitudes of QED* | `(1-c)^{2}+(1+c)^{2}=2(1+c^{2})` | `\cos\theta` written out — the letter was the cosine and was never defined |
+| *The Field Equations of the Case with No Force* | `\Xi=c\,\mathbb 1` at first use | "the trace ray `\Xi=c\,\mathbb 1`, with `c` the ray's amplitude" |
+| *The Solutions of the Degenerate Scalar Case* | `\Xi=c\mathbb 1` | the same clause; the amplitude of the identity, not the speed |
+| *The Non-Relativistic Limit* | "Throughout, `$c$` is the light speed," | dropped: `\beta=\lvert\vec v\rvert` was already the dimensionless ratio and `c` was never used again |
+| *Curved-Spacetime KMS* | the table row that gives `$c$` as "Speed of light" | "The speed of light in the medium, `c=1/n`", which is what the page's prose says |
+| *The Empirical Status* (archive) | `8\pi G/c^{4}` | `8\pi G` |
+| *Minimal Coupling* `_simplified` | symbol row "`$c$` and `$G$` the light speed and Newton's constant" | "`$G$` Newton's constant" |
+
+Two of these are renames and six are naming clauses. The distinction matters: a coefficient the reader can mistake for
+the speed is renamed; a symbol the page needs in fourteen places is named once at its first use. The `c^{2}` family is
+now **37 sites in 14 pages**, and every one is a coefficient, an index or a group label (`c^{2}=-\eta`, `\Xi=c\mathbb 1`,
+`SU(3)_c^{2}`, `(1-c)^{2}` with `c` the cosine). Nothing in `open` prints a speed.
+
+### The constant the census could not see: `G`, 1 site to 143
+
+`migration_constants_scan.py` reported `G` = **1** for the whole tree, and the fifth pass recorded "`G` 16, untouched"
+before that. Both numbers were produced by a pattern that never matched a site:
+
+```
+(?:8|16)\s*\\pi\s*\\,?\s*G        the `\\,?` requires a literal backslash and an optional comma
+```
+
+`16\pi G` and `8\pi G` — the entire gravitational normalization of the corpus — have a space or nothing between `\pi`
+and `G`, so the pattern failed on every one of them, and the census counted only the rarer `G/c`, `G\rho` and
+`\frac{G}{n}` shapes. Corrected to `(?:\\,)?`, the same run reads **143 sites in 37 pages**: `1/16\pi G` in the
+Einstein–Hilbert action, `1/8\pi G` in the Gibbons–Hawking–York term, `8\pi G T_{\imath\jmath}` in the field equation.
+
+**They are not a queue, and the first reading of them as one was wrong.** A deletion pass was run and then reverted,
+because three statements in the corpus make `G` a deliberate symbol and each becomes false without it:
+
+1. *Black Hole Thermodynamics* states the convention in one sentence: "the form with the explicit `1/G` is the one in
+   which the geometric coefficient is displayed; every other constant is already `1`, and `G=1` in these units too, so
+   the two forms agree."
+2. *The Action from the Density* runs a **dimensional ledger** in which `[8\pi G]=L^{2}` and `[16\pi G]=L^{2}`. A pure
+   number has no exponent; deleting the letter turns a true dimension statement into a false one.
+3. The one-loop pages speak of the **running of `1/G`**, which is a statement about a coupling and has no meaning if
+   the letter is gone.
+
+`G` is therefore a bookkeeping symbol on the same footing as the dimension names `M`, `L`, `T` — "each name is the
+number one" — and different from `c`, `k_B`, `\epsilon_0` and `\hbar`, whose deletion leaves every sentence intact.
+The distinction is the one the units article already draws: *a display that drops a constant is a claim that the
+constant is one* — a claim the corpus makes for the speeds and the thermal constants and does not make for `G`.
+
+**What the reverted pass leaves behind.** The census now reads 143 and prints it as a read; the `G` row in the table
+of §*What remains* is restated accordingly. Two sites where `c` sat beside `G` were fixed as `c`-only: `8\pi G/c^{4}`
+became `8\pi G`, and the minimal-coupling symbol row lost `$c$` and kept `$G$`. Nothing else changed.
+
+### Two instrument corrections, both found by reading a page
+
+- **Rule 4 and the quotient ring.** `\mathbb{C}[\epsilon]/(\epsilon^{2})` is the dual numbers, and the rule that reads
+  `/(m^{2})` as "a factor was lost" fired on it. A bracket before the slash now exempts the site; `/(m^{2})` and
+  `/(\gamma^{2})` still fail, and the page passes without an edit.
+- **`medium`, from prose.** *Internal Summary: Thermodynamics* declares "the temperature and the **local speed of
+  light** are inversely related" and was counted `open` because the rule knew only "speed of light in the medium".
+  The declaration forms now include "local speed of light" and "the local speed of light is local". The page moved to
+  `medium`, where its own text puts it, and `T c=\mathrm{const}` is the local speed's statement, kept.
+
+### The census after the pass — digest `9307cefd2ff2`
+
+| role | files | letters | named | work | mc | c2 | ct | quo | bare |
+|---|---|---|---|---|---|---|---|---|---|
+| open | 135 | 654 | 204 | 450 | 0 | 37 | 0 | 1 | 412 |
+| medium | 232 | 5 143 | 432 | 4 711 | 101 | 779 | 63 | 641 | 3 127 |
+| name | 550 | 4 772 | 3 367 | 1 405 | 92 | 146 | 0 | 63 | 1 104 |
+| stated | 9 | 94 | 0 | 94 | 0 | 0 | 0 | 10 | 84 |
+| ghost | 58 | 762 | 461 | 301 | 0 | 20 | 0 | 2 | 279 |
+| field | 45 | 259 | 67 | 192 | 0 | 69 | 0 | 3 | 120 |
+| record | 41 | 559 | 67 | 492 | 79 | 52 | 8 | 60 | 293 |
+| exempt | 4 | 63 | 0 | 63 | 3 | 15 | 0 | 0 | 45 |
+| **total** | 1 074 | 12 306 | 4 598 | 7 708 | 275 | 1 118 | 71 | 780 | 5 464 |
+
+`open` by collection: parent 113 pages / 396 sites, `_simplified` 46 / 150, internal 22 / 54, archives 1 / 1. By shape:
+**0 `mc`, 0 `ct`, 1 quotient, 37 squares in 14 pages, 412 bare letters.** The quotient is the single `\alpha^{2}=-1/c`
+on *Structure: Lie Correspondence*, where `c` is the scalar in `J^{2}=c\,\mathrm I` and the sentence says so.
+
+**Constants, re-measured.** `\hbar` 196 — none in `articles_physics`, `articles_physics_simplified` or `articles_internal` outside `archives`/`audits`. `k_B` 10 — all in `audits` and `archives`.
+`\epsilon_0` 33. `\mu_0` 12. `G` 143 — the normalization, kept by the convention above.
+
+**Verification.** `migration_sweep.py --all`: 2 934 files, **0 failing, 0 hard hits**, `word` 8, `mixed` 609,
+`angle` 77. `migration_gate.py` on the eight pages changed in this pass and on the 36 restored by the revert: 0 failing. The two renames were checked
+against the page's own later sentences (`\varkappa` in the table row, the display and the caveat), and the two naming
+clauses were read against the sentence that follows them.

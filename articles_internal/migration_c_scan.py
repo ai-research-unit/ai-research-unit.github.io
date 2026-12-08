@@ -75,6 +75,7 @@ MEDIUM = re.compile(
     r"sound speed|speed of sound"
     r"|(?:\\frac\{\s*1\s*\}|1)\s*\{?\s*/?\s*\}?\s*\\sqrt\{\s*\\epsilon\s*\\mu\s*\}"
     r"|speed of light in the medium"
+    r"|the (?:local )?speed of light is local|local speed of light"
     r"|in the medium"
     r"|c\s*=\s*c_0"
     # c^2 = T/rho: a page that defines a wave speed of its own by its ratio

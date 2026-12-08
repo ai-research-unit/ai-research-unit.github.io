@@ -254,7 +254,7 @@ This is standard relativistic thermodynamics in the corpus's letters, with no fr
 | $r_s=2GM$ | Schwarzschild radius |
 | $G,\ M$ | Gravitational constant and mass |
 | $\nu_m=m$ | Mass wave number |
-| $c$ | Speed of light |
+| $c$ | The speed of light in the medium, $c=1/n$ |
 | $\delta_{\imath\jmath}$ | The one metric of the corpus, all coefficients $+1$ |
 
 ## Further Reading
