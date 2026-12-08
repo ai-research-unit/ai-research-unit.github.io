@@ -166,6 +166,74 @@ It does not remove the defect. The charge density's sign is the energy's sign in
 
 It does not produce a non-relativistic theory by itself. The second truncation, the one that produces Newton's mechanics, is a further step: it needs $\beta\to0$ as well as $\epsilon\to0$, and the two are different limits. This article takes $\epsilon\to0$ at fixed $\beta$ and says so.
 
+## The Coupled Limit
+
+The coupled equation is the parent's with the connection, $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ with $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and $\tilde A_\Phi=i a'_{t}e_{t}+\vec A$ real. On the central class the covariant derivative factors exactly,
+
+$$
+\tilde\nabla_{\mathrm{gco},\Phi,\imath}\bigl(\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}\bigr)
+=\varepsilon\,e^{i\theta_{\mathrm{pha}}}\bigl(\partial_{\imath}\varrho+i\varrho\,\kappa_{\mathrm{kin},\imath}\bigr)e_{t},
+\qquad
+\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\piϙA_{\imath},
+$$
+
+so the connection is one central scalar per slot, and the pair is the free pair read on the two mechanical variables,
+
+$$
+\mathcal E=-\Bigl(\frac{\partial S_{\tilde\Xi}}{\partial r'_{t}}-ϙ\,a'_{t}\Bigr),
+\qquad
+\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A .
+$$
+
+$$
+\mathcal E^{2}-\lvert\vec\pi\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
+\qquad
+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec\pi\bigr)+\frac{\partial}{\partial r'_{t}}\bigl(\rho_{\mathrm{num}}\mathcal E\bigr)=0 .
+$$
+
+At $ϙ=0$ these are §*The Word, the Pair, and the Norm*'s two boxed lines term for term, so the coupling is a substitution and not a modification. The letter carries a sign worth stating once: $ϙ$ is the coupling and $-ϙ$ the electric charge, as in the charged companion's fluid article, while *Relativistic Mechanics from the Dirac Wave* writes the same eikonal with the letter relabelled to the charge and records the relabelling in §*The Connection, and the Lorentz Force*.
+
+**The criterion is read on the mechanical momentum.** The rule stated with the two parameters was that a coupled family measures the scale's gradient against what the covariant derivative differentiates, which is now $\vec\pi$ and not $\vec\nabla_\Phi S_{\tilde\Xi}$:
+
+$$
+\epsilon=\frac{1}{2\pi\nu_{\pi}L},
+\qquad
+\nu_{\pi}=\lvert\vec\pi\rvert,
+\qquad
+L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert .
+$$
+
+The reason is one line. Under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piϙ\Gamma$ and $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$ the canonical gradient shifts by $ϙ\vec\nabla_\Phi\Gamma$ and $\vec\pi$ does not, so a smallness defined on $\vec\nabla_\Phi S_{\tilde\Xi}$ changes value under a local transformation and the limit would be a statement about the chart. **The second parameter does not move at all**: $\delta=1/(2\pi\nu_mL)$ is built from the mass wave number, the Compton wavelength is the field's and not the potential's, and $\delta=\epsilon\gamma\beta$ survives with the same $\gamma\beta$.
+
+The potential can sharpen the first parameter and cannot touch the second. A large potential raises $\lvert\vec\pi\rvert$ and lowers $\epsilon$, so the coupling costs no accuracy and can buy some, and the price is a hypothesis this article states and does not meet: the potential must vary slowly on the length $L$. A potential varying as fast as the phase would make the leading term vary as fast as the scale, and the expansion would be in the wrong quantity.
+
+**The vorticity splits in two.** With $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ and $\vec V=\vec\pi/m$ the current velocity's curl is the field's exactly,
+
+$$
+\vec\nabla_\Phi\times\vec V=\frac{1}{m}\vec\nabla_\Phi\times\bigl(\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A\bigr)=\frac{ϙ}{m}\vec B ,
+$$
+
+because the curl of a gradient vanishes; the free article's irrotational flow is the case $ϙ=0$ of this display. The kinematic velocity $\vec v=\vec\pi/\mathcal E$ is not, and the difference is a relativistic effect of the second order:
+
+$$
+\vec\nabla_\Phi\times\vec v
+=\frac{ϙ}{\mathcal E}\vec B+\vec\nabla_\Phi\Bigl(\frac{1}{\mathcal E}\Bigr)\times\vec\pi .
+$$
+
+The second term survives with the field switched off, so it is not the coupling's; it is absent from the non-relativistic family because there the denominator is the constant mass and the two velocities coincide. The fluid reading of the first curl is the charged companion's: its vorticity two-form is $ϙF/m$, of rank $0$, $2$ or $4$ and four exactly where $\vec E\cdot\vec B\ne0$ — a rank no free fluid of the block reaches with its vorticity proper.
+
+**The ledger.** The order table of §*The Two Parameters* survives with one substitution, and nothing in it mentions $ϙ$:
+
+| object | order in $\epsilon$ | order against $m^{2}$ | kept by the limit |
+|---|---|---|---|
+| $\mathcal E$, $\vec\pi$ | $0$ | $1$ | yes |
+| $\frac{1}{2\pi}\vec\nabla_\Phi\ln \varrho$ | $1$ | — | no |
+| $\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ | $2$ | $\delta^{2}$ | no |
+
+**The coupling changes the value of every leading term and the accuracy of none.** A large potential moves the leading terms and creates no parameter, so it cannot spoil the expansion it does not enter.
+
+What is not re-derived. The mass shell, the flow $\vec v=\vec\pi/\mathcal E$ and the Lorentz force $\mathrm{d}\vec\pi/\mathrm{d}t'=-ϙ(\vec E+\vec v\times\vec B)$ are §*The Connection, and the Lorentz Force* of *Relativistic Mechanics from the Dirac Wave*'s: the order-zero algebra is one gradient's norm, the same algebra here, and a second copy would differ in the carrier and in nothing else. What this article adds is the ordering of that shell against the scale's parameter, which that article does not carry.
+
 ## Verification
 
 The parent's pair was checked against the equation. With $\tilde\Xi=\varrho\exp(2\pi iS)$, a real $\varrho>0$ and a real $S$, the residual of $\Box_\Phi\tilde\Xi-4\pi^{2}\nu_m^{2}\tilde\Xi$, divided by the exponential, is
@@ -181,7 +249,7 @@ The norm reading was checked against the pair. The scalar part of $\langle\tilde
 
 The two parameters were checked against each other. $\delta=\frac{1}{2\pi mL}$ and $\epsilon=\frac{1}{2\pi (\lvert\vec p\rvert L)}$ give $\delta/\epsilon=\lvert\vec p\rvert/m=\gamma\beta$, so $\delta<\epsilon$ exactly when $\gamma\beta<1$. The relation was checked for $\beta=0.1$ and $\beta=0.9$.
 
-The discarded term's two sizes were checked. $2m\lvert Q_{\mathrm{qnt}}\rvert/(m^{2})=\frac{1}{4\pi^{2}}/(m^{2}L^{2})=\delta^{2}$ and $\lvert Q_{\mathrm{qnt}}\rvert/T_{\mathrm{kin}}=\frac{1}{4\pi^{2}}|\Box_\Phi \varrho|/(2m\varrho\,T_{\mathrm{kin}})\sim\epsilon^{2}$, the second with the Gaussian profile.
+The discarded term's two sizes were checked. $2\lvert Q_{\mathrm{qnt}}\rvert/m=\frac{1}{4\pi^{2}}/(m^{2}L^{2})=\delta^{2}$ and $\lvert Q_{\mathrm{qnt}}\rvert/T_{\mathrm{kin}}=\frac{1}{4\pi^{2}}|\Box_\Phi \varrho|/(2m\varrho\,T_{\mathrm{kin}})\sim\epsilon^{2}$, the second with the Gaussian profile.
 
 What was not checked. No numerical solution of the time-dependent Klein–Gordon equation was run and no flux was computed. The claims are about terms and identities, and both were verified as algebra.
 
@@ -194,6 +262,8 @@ Order zero is the mass shell, and in the algebra it is the parent's statement th
 Order one is the transport equation, exact and untouched, which says the current is the proper density times the four-velocity and the charge density is that density times $\gamma$. The charge density's sign is the energy's sign, and the limit inherits the defect and does not repair it.
 
 Order two is the quantum potential, a functional of the density alone and built from the d'Alembertian rather than the Laplacian. Its size is $\delta^{2}$ against the rest energy and $\epsilon^{2}$ against the kinetic energy. The second parameter $\delta=\epsilon\gamma\beta$ is the one-particle condition, it is independent of $\epsilon$, and neither implies the other.
+
+With a connection the pair is the same pair in the mechanical variables, and the coupling is one substitution. The criterion moves from $\vec\nabla_\Phi S_{\tilde\Xi}$ to $\vec\pi$, because only $\vec\pi$ is invariant under the local transformation; $\delta$ does not move, because the Compton wavelength is the field's; and the order table does not move, because the substitution creates no parameter. The current velocity's vorticity becomes $ϙ\vec B/m$, and the kinematic velocity's acquires an energy-gradient term that survives with the field switched off, so it is the second order's and not the coupling's. **The coupling changes the value of every leading term and the accuracy of none.**
 
 ## Summary of Notation
 
@@ -209,11 +279,14 @@ Order two is the quantum potential, a functional of the density alone and built 
 | $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}$ | The mass shell as a norm |
 | $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde P_\Phi/m$ | The conserved current |
 | $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(m)=\gamma\rho_{\mathrm{num}}$ | The charge density |
-| $\epsilon=1/(2\pi\nu_{\Phi}L)$ | The semiclassical parameter |
+| $\epsilon=1/(2\pi\nu_{\Phi}L)=1/(2\pi\nu_{\pi}L)$ | The semiclassical parameter; $\nu_{\pi}=\lvert\vec\pi\rvert$ in a coupled family |
 | $\delta=1/(2\pi\nu_mL)=\epsilon\gamma\beta$ | The one-particle parameter |
+| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | The covariant derivative; $ϙ$ the coupling, $-ϙ$ the electric charge |
+| $\mathcal E=-(\partial_{r'_{t}}S_{\tilde\Xi}-ϙa'_{t})$, $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A$ | The mechanical energy and momentum |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential |
 
 ## Further Reading
 
 - [The Schrödinger Equation in the Non-Quantum Limit](the-schrodinger-equation-in-the-non-quantum-limit.html), the first-order companion: an energy balance instead of a normalisation.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for the parameter and the difference between the limit and the approximation.
+- [The Charged Spin-Zero Fluid: Vorticity Is the Field Strength](the-charged-spin-zero-fluid.html), the same pair read as a fluid, with the vorticity's rank and the Lorentz force in the flow.

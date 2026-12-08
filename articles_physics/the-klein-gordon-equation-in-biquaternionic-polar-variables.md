@@ -459,13 +459,104 @@ Three things are nevertheless not a relabelling.
 
 The ledger is therefore: the equation, no; the coordinates, yes. What the coordinates add is that the algebra's structure and the fluid's structure are one structure written twice.
 
+## The Coupled Word
+
+**The connection enters as one additive central element, and it reaches two brackets.** Adding the connection to the logarithmic derivative of §*The Momentum and the Current* gives
+
+$$
+\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi
+=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi+2\pi i\,ϙA_{\imath},
+\qquad
+\tilde A_\Phi=i a'_{t}e_{t}+\vec A ,
+$$
+
+with $a'_{t}$ and $\vec A$ real, and the added term is central, so it cannot produce a Hermitian vector or a real vector part: the boost and the rotor are closed to it. Which of the two central brackets it joins is fixed by the slot, not by the field, because the potential's temporal coefficient is imaginary:
+
+$$
+2\pi i\,ϙA_{t}=2\pi i\,ϙ\,(i a'_{t})=-2\piϙ\,a'_{t}
+\qquad\text{(real central)},
+\qquad
+2\pi i\,ϙA_{\imath}=2\pi i\,ϙA_{\imath}
+\qquad\text{(central imaginary)} .
+$$
+
+| slot | the share | its type | the bracket it joins |
+|---|---|---|---|
+| temporal | $-2\piϙ\,a'_{t}$ | real central | the scale bracket |
+| three spatial | $2\pi iϙA_{\imath}$ | central imaginary | the phase bracket |
+
+**A table that assigns the connection to the phase bracket alone is right for the three spatial slots and wrong for the temporal one.** The type of the share is fixed by the reality of the potential's coefficients and not by the equation, so the two rows above are a statement about the connection; the physical reading of them is a statement about the field, and it is one substitution:
+
+$$
+E\mapsto E+ϙ\,a'_{t},
+\qquad
+\vec p\mapsto\vec p+ϙ\vec A,
+\qquad
+E=-\frac{\partial S_{\tilde\Xi}}{\partial r'_{t}}=-\frac{1}{2\pi}\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_{t}},
+\quad
+\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}} .
+$$
+
+The real share is what moves the energy and the imaginary one what moves the momentum, and since the energy and the momentum are the temporal and spatial slots of one element, the two substitutions are one substitution in $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$.
+
+**The word's domain is unchanged.** The word still needs $\varrho>0$ and nothing else; the connection is a set of functions and imposes no condition on the field, so the bijection onto the nonzero complex scalars of §*The Field and Its Word* is unaffected and the coupling adds no condition.
+
+**The covariant derivative factors exactly, and the pair is the free pair in the mechanical variables.** For the central field,
+
+$$
+\tilde\nabla_{\mathrm{gco},\Phi,\imath}\bigl(\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}\bigr)
+=\varepsilon\,e^{i\theta_{\mathrm{pha}}}\bigl(\partial_{\imath}\varrho+i\varrho\,\kappa_{\mathrm{kin},\imath}\bigr)e_{t},
+\qquad
+\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\piϙA_{\imath},
+$$
+
+and the parenthesis is central, so the derivation is a computation among scalars and the algebra's order of operations is not used. Separating the square into its real and imaginary parts,
+
+$$
+\Bigl(\frac{\partial S_{\tilde\Xi}}{\partial r'_{t}}-ϙ\,a'_{t}\Bigr)^{2}-\bigl\lvert\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A\bigr\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
+\qquad
+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec\pi\bigr)+\frac{\partial}{\partial r'_{t}}\bigl(\rho_{\mathrm{num}}\mathcal E\bigr)=0,
+$$
+
+with $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A$ and $\mathcal E=-(\partial_{r'_{t}}S_{\tilde\Xi}-ϙa'_{t})$. At $ϙ=0$ these are the two boxed lines of §*The Equation in Polar Variables* term for term.
+
+**The quantum potential is the free one and the frozen frame is not a constraint.** $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$ carries the scale and its second derivatives, the scale is inert, and no derivative of the potential reaches it: the coupling shifts the two leading terms of the mass shell and leaves the order-two term alone. The count is two functions, two second-order equations, and momenta that are the velocities; the connection enters as an additive shift of the brackets and adds no condition. Holding the six frame parameters fixed is therefore a restriction on the description imposed before the variation, not a relation that the equations cannot remove — a loss of description, and not a constraint. *The Covariant Derivative and Connection in Biquaternionic Form* makes the same count on the eight-parameter chart, where no multiplier is needed either.
+
+**The current is invariant, the vorticity is the field, and the circulation is the winding plus the flux.** With $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde P_{\mathrm{mech},\Phi}/m$ the current is the density times the mechanical four-velocity, and its invariance is a cancellation inside one component rather than between two terms of a bilinear: the phase's shift and the potential's cancel. The velocity's curl is
+
+$$
+\vec\nabla_\Phi\times\vec\pi=\vec\nabla_\Phi\times\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec\nabla_\Phi\times\vec A=ϙ\vec B ,
+$$
+
+exactly, with no approximation and no quantum correction, so the free flow's irrotationality is the case $\vec B=0$ of one display and is a property of the connection the field is coupled to. Around a closed loop,
+
+$$
+\oint\vec\pi\cdot\mathrm{d}\vec l
+=\oint\vec p\cdot\mathrm{d}\vec l+ϙ\oint\vec A\cdot\mathrm{d}\vec l
+=h\,n+ϙ\,\digamma_{\mathrm{flx}},
+$$
+
+the first term because $\vec p$ is a gradient and the phase's single valuedness makes its circulation an integer multiple of $h$, the second because the circulation of the vector potential is the flux through any surface the loop bounds. The flux term survives on a loop that encircles a solenoid and passes through no field: the circulation is not determined by the vorticity the loop carries, because the potential is not determined by the field.
+
+**What the chart cannot carry is the second operator, and the reason is a type change.** The chart's pair is the pair of $\Box_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$, the component equation. The algebra's equation $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ differs from it by a curvature term,
+
+$$
+\tilde\Xi^{-1}\Bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\Bigr)\tilde\Xi
+=\tilde\Xi^{-1}\Bigl(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\Bigr)\tilde\Xi
++iϙ\,\tilde\Xi^{-1}\tilde F\,\tilde\Xi ,
+$$
+
+and the second term is the field strength conjugated by the field. $\tilde F$ is a pure vector and therefore one bracket in the element form; conjugated by the field it is a general element, its components spread over all four brackets, because the boost's conjugation mixes the Hermitian and real-vector directions and the central phase does not undo the mixing. **A two-function pair cannot hold a four-bracket term.** So the chart carries the coupled theory exactly when the curvature term is absent or is projected away, and those are one condition: a central field is admissible exactly where the field strength vanishes. The connection article states the same obstruction as the difference between the two candidate operators for a charged scalar, and its §*Does the Action Decide?* settles which one the framework's action produces; what this section adds is the chart's side of the reason.
+
+**The chart computes a curl and cannot perform an antisymmetrisation.** The temptation, on seeing $\vec B$ above, is to say the field strength has entered the pair. It has not. A curl is a derivative of one factor, and the chart differentiates; an antisymmetrisation is a product of two factors with the order reversed, and the chart carries one factor squared. So $\vec B$ enters as the vorticity of the mechanical flow, which is a statement about a vector field, and $\tilde F$ does not enter the pair at all, which is a statement about the fork. The two operations are different, and a row that says $\tilde F$ appears in the pair is wrong for that reason.
+
 ## Open Questions
 
 1. **The locus where the effective mass vanishes.** The amplitude equation carries $m^{2}-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$. That combination can vanish and can change sign on a set of events even though $m\neq0$. Whether such a locus has a physical interpretation, or is an artefact of the variables, is not settled here. The natural guess is that it is where the de Broglie wavelength of the amplitude variation reaches the Compton length, and a guess is all it is.
 
 2. **The nodal set.** At a node the phase is undefined, the current vanishes, and the transport equation stays meaningful while the action does not. Whether the winding of the action around a nodal line carries a topological charge, and whether that charge is an object of the algebra rather than of the phase, is taken up in *The Nodal Set and Quantized Circulation*.
 
-3. **Minimal coupling.** The current is $\rho_{\mathrm{num}}\tilde P_{\Phi}/m$, and the minimal coupling of the corpus adds a coupling times the four-potential to the four-momentum inside the equation. Whether the same replacement acts on the current, and whether $Q_{\mathrm{qnt}}$ is untouched, is a question for the coupled treatment; nothing here decides it.
+3. **Minimal coupling.** The current is $\rho_{\mathrm{num}}\tilde P_{\Phi}/m$, and the minimal coupling adds a coupling times the four-potential to the four-momentum. Both halves are decided in §*The Coupled Word*: the replacement acts on the current, and $Q_{\mathrm{qnt}}$ is untouched. What the coupled treatment costs is one hypothesis — the potential varying slowly on the scale $L$ — and that belongs to the limit, not to the chart.
 
 4. **The current of a general field.** The bilinear that serves as the current for a central field admits two readings once the field is general: the scalar-slot coefficient of each directional product, which is additive over the four coefficients, and the vector slots of the algebra, which hold no diagonal term at all. The two readings cannot both give the conserved current of a sector-valued element. Whether the correct current is one of them, another bilinear of the even algebra, or needs the odd element as [the Dirac companion](the-dirac-equation-in-biquaternionic-polar-variables.html) argues in its §*The Bilinear That Is Not the Current*, is open. It is the first question for the general field, and nothing in the scalar case answers it.
 
@@ -490,6 +581,8 @@ The current is $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde P_{\Phi}/m$, with $\rh
 The algebra's polar word degenerates on a central field: the scale is the amplitude, the frame rotor is $e_t$, the rotor is $\pm e_t$, and six of the eight parameters are frozen. The form's domain is the complement of the nodal set, and for a central field the nodal set is exactly where the field meets the zero-divisor cone. That is the opposite of the Dirac case, where the cone is the massless shell and a nowhere-zero solution can lie on it.
 
 **A value outside the centre is not a harder version of this one; it is four copies of it, and four copies are four fields.** The carrier admits one, so the statement below is the algebra's and not the spin-zero field's: it records what the operator does when the value is not restricted, which is the four-scalar theory the centre excludes. Because $\Box_\Phi$ is central, the equation is the four equations for the coefficients, the solution space is $\mathbb{C}^{4}\otimes S$, and each coefficient carries its own pair, so eight real functions obey eight real equations with no constraint among them. A constant polarization is the intermediate case: $\tilde\Xi=\tilde Q_{\mathrm{amp}}g$ solves the equation exactly when $g$ does, the four coefficients are proportional, and the density is $\langle\tilde Q_{\mathrm{amp}}\rangle_{*}\lvert g\rvert^{2}E/(m)$, which is one scalar solution with a free biquaternion weight and is what a plane wave is. The charge density of a general field is exactly additive over the four coefficients with the same sign for all, and so is the current read one spatial direction at a time, $\vec j=\sum_{\imath}\rho_{\imath}\nabla S_{\imath}/m$. What fails is the reading that puts the current in the vector slots of the algebra: those slots hold no diagonal term, so that reading is empty on every field the article treats and off-diagonal on a general one. The companion's bilinear is a current for a central field, its extension rests on which reading is chosen, and that choice is open.
+
+**The coupled case is the same pair in the mechanical variables, and the chart's contribution is the type table.** The connection enters as one additive central element, real in the temporal slot and central imaginary in the three spatial ones, so it joins the scale bracket and the phase bracket and neither frame bracket. The factorisation is exact, the pair is the free pair with $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A$ and $\mathcal E=-(\partial_{r'_t}S_{\tilde\Xi}-ϙa'_t)$, and $Q_{\mathrm{qnt}}$ is untouched because the scale is inert. The current is then invariant, the vorticity is $ϙ\vec B$ exactly, the circulation is $h\,n+ϙ\digamma_{\mathrm{flx}}$, and the frozen frame remains a restriction on the description and not a constraint. What the chart cannot carry is the algebra's second operator: the curvature term, one bracket in the element form, is a general element after conjugation by the field, and a two-function pair cannot hold it.
 
 ## Summary of Notation
 
@@ -517,6 +610,12 @@ The algebra's polar word degenerates on a central field: the scale is the amplit
 | $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=iEe_t+\vec p$ | Four-momentum as the gradient of the action |
 | $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}$ | Four-wavevector |
 | $\nu_m=m$ | Mass wave number |
+| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | Covariant derivative; $ϙ$ the coupling, $-ϙ$ the electric charge |
+| $\tilde A_\Phi=i a'_{t}e_{t}+\vec A$ | Four-potential; $a'_{t}$ and $\vec A$ real |
+| $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}+ϙ\vec A,\ \mathcal E=-(\partial_{r'_{t}}S_{\tilde\Xi}-ϙa'_{t})$ | Mechanical momentum and energy |
+| $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\piϙA_{\imath}$ | The bracket's coefficient in the coupled case |
+| $\digamma_{\mathrm{flx}}=\oint\vec A\cdot\mathrm{d}\vec l$ | Magnetic flux through a loop |
+| $\tilde F,\ \vec B$ | Field strength; $\vec B=\vec\nabla_\Phi\times\vec A$ |
 | $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}$ | Relativistic quantum potential; central and real |
 | $u=\ln \varrho$ | Logarithm of the amplitude; $Q_{\mathrm{qnt}}$ is read on $u$ |
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | Quaternionic norm; on $\tilde\Xi$ it is $\Xi_t^{2}$ |
@@ -544,4 +643,4 @@ The algebra's polar word degenerates on a central field: the scale is the amplit
 - Takehiko Takabayasi, "Relativistic hydrodynamics of the Dirac matter," *Progress of Theoretical Physics Supplement* **4** (1957) 1–80, for the relativistic polar variables. The spin-$\tfrac12$ field carries an eight-parameter word that is degenerate for a spin-$0$ wave, and the spin-$0$ case of the same programme is the pair derived here.
 - Peter R. Holland, *The Quantum Theory of Motion* (Cambridge University Press, 1993), for the relativistic quantum potential, its non-locality, and the difficulty with the speed of light recorded in §*Open Questions*.
 - Walter Greiner, *Relativistic Quantum Mechanics: Wave Equations* (Springer, 1990), for the Klein–Gordon equation, its current and its two defects.
-- The companion articles: [The Free Klein–Gordon Equation in Biquaternionic Form](the-free-klein-gordon-equation-in-biquaternionic-form.html), for the complex form, its current, its two defects and the conjugate pair; [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), for the stress of the same polar variables; *The Nodal Set and Quantized Circulation*, for the phase around a node; [The Schrödinger equation in the Non-Quantum Limit](the-schrodinger-equation-in-the-non-quantum-limit.html), for the non-relativistic pair; [Relativistic Mechanics from the Dirac Wave](relativistic-mechanics-from-the-dirac-wave.html), for the phase as the action and its subscript; [Zero Divisors as a Physical Locus in Biquaternionic Form](the-light-cone-as-the-biquaternion-zero-divisor-cone.html), for the cone as the nodal set; [The Dirac Equation in Biquaternionic Polar Variables](the-dirac-equation-in-biquaternionic-polar-variables.html), for the case in which the frame does not degenerate and the algebra's bilinear is shown not to be the current; [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the word and its domain; and [The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html), for the same word applied to the non-relativistic equation; and *The Fourier Transform and the Klein–Gordon Equation in Biquaternionic Polar Variables*, for the transform of the word, the amplitude as what removes the symbol, and the quantum potential as the residue.
+- The companion articles: [The Free Klein–Gordon Equation in Biquaternionic Form](the-free-klein-gordon-equation-in-biquaternionic-form.html), for the complex form, its current, its two defects and the conjugate pair; [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), for the stress of the same polar variables; *The Nodal Set and Quantized Circulation*, for the phase around a node; [The Schrödinger equation in the Non-Quantum Limit](the-schrodinger-equation-in-the-non-quantum-limit.html), for the non-relativistic pair; [Relativistic Mechanics from the Dirac Wave](relativistic-mechanics-from-the-dirac-wave.html), for the phase as the action and its subscript; [Zero Divisors as a Physical Locus in Biquaternionic Form](the-light-cone-as-the-biquaternion-zero-divisor-cone.html), for the cone as the nodal set; [The Dirac Equation in Biquaternionic Polar Variables](the-dirac-equation-in-biquaternionic-polar-variables.html), for the case in which the frame does not degenerate and the algebra's bilinear is shown not to be the current; [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the word and its domain; and [The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html), for the same word applied to the non-relativistic equation; *The Fourier Transform and the Klein–Gordon Equation in Biquaternionic Polar Variables*, for the transform of the word, the amplitude as what removes the symbol, and the quantum potential as the residue; and [The Charged Spin-Zero Fluid: Vorticity Is the Field Strength](the-charged-spin-zero-fluid.html), for the same coupled pair read as a fluid, with the Lorentz force in the flow.

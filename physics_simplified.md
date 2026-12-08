@@ -1515,10 +1515,13 @@
 <!-- the scalar polar chart in one page: the word and its collapse on the cone, the amplitude and transport pair, the quantum potential, the current as density times four-velocity, the two defects and the sign mechanism, the Takabayasi identification, and the limit. -->
 
 <a href="articles_physics_simplified/the-spin-zero-fluid_simplified.html">The Spin-Zero Fluid (simplified)</a>
+<!-- the scalar fluid in one page: one amplitude and one phase, the mass shell with the curvature and the transport, the density that is the charge density, the Euler equation as the gradient of the amplitude equation, the vanishing vorticity two-form, the stress that is not a pressure, and the ledger. -->
+
+<a href="articles_physics_simplified/the-charged-spin-zero-fluid_simplified.html">The Charged Spin-Zero Fluid: Vorticity Is the Field Strength (simplified)</a>
+<!-- the charged scalar fluid in one page: the connection that lands in the two central brackets and in neither frame bracket, the velocity mechanical and no longer a gradient, the vorticity $\varkappa F/m$ with its rank, the circulation $hn+\varkappa\digamma_{\mathrm{flx}}$, the Lorentz force and the moving charge-sign boundary. -->
 
 <a href="articles_physics_simplified/the-quantum-stress-tensor-of-the-biquaternion-scalar-field_simplified.html">The Quantum Stress Tensor of the Biquaternion Scalar Field (simplified)</a>
 <!-- the scalar stress in one page: the canonical tensor from the polar pair, its flow and quantum parts, the quantum potential as a divergence up to a square, the four-dimensional carrier, and the conservation. -->
-<!-- the scalar fluid in one page: one amplitude and one phase, the mass shell with the curvature and the transport, the density that is the charge density, the Euler equation as the gradient of the amplitude equation, the vanishing vorticity two-form, the stress that is not a pressure, and the ledger. -->
 
 <a href="articles_physics_simplified/the-dirac-equation-in-biquaternionic-polar-variables_simplified.html">The Dirac Equation in Biquaternionic Polar Variables (simplified)</a>
 <!-- the field and its word, the equation in polar variables, the current and the spin, the norm proposition and the four brackets. -->
