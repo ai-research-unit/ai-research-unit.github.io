@@ -7,7 +7,7 @@ pass sections, 107 commits, every queue as it was measured — is in
 the numbers inside the rules are definitions and worked examples, and they do not move. Where a § named here is not in
 this file, it is in the history file.
 
-## The state today — 2026-12-08, `00969ede48b0`
+## The state today — 2026-12-08, `a8d822329f54`
 
 Four instruments, four readings, and no one of them is "the status". The mistake this note was written to stop is
 quoting one as if it were the other three: a page passes the sweep while carrying $k_B$, because the sweep has never
@@ -15,14 +15,14 @@ seen $k_B$.
 
 | instrument | command | reading |
 |---|---|---|
-| the units sweep | `migration_sweep.py --all` | **2 894 files, 0 failing, 0 hard**; `word` 8, `mixed` 592, `angle` 77, `markup` 0, `hbar` 0, `empty` 0; 691 files carry the sentence, 34 are exempt |
-| the gate | `migration_gate.py FILE` | **passes on every page this pass touched** (30 content pages, 0 hard hits); it is not run on this note or the history file, which quote the banned shapes |
-| the $c$ census | `migration_c_scan.py --all` | **open 132 files / 639 letters / 203 named / 436 work**; medium 218 (4 706 letters excused), name 541, ghost 58, field 45, record 41, stated 9, exempt 4 (2026-12-08, digest `00969ede48b0`) |
+| the units sweep | `migration_sweep.py --all` | **2 895 files, 0 failing, 0 hard**; `word` 8, `mixed` 592, `angle` 77, `markup` 0, `hbar` 0, `empty` 0; 691 files carry the sentence, 34 are exempt |
+| the gate | `migration_gate.py FILE` | **passes on 24 of the 33 pages the last pass touched**; the 9 that fail are 7 archive drafts whose cross-links name slugs that do not exist and the two index pages, every one failing before that pass and with fewer hits after it; it is not run on this note or the history file, which quote the banned shapes |
+| the $c$ census | `migration_c_scan.py --all` | **open 134 files / 641 letters / 204 named / 437 work**; medium 214 (4 497 letters excused), name 542, ghost 58, field 45, record 41, stated 9, exempt 4 (2026-12-08, digest `a8d822329f54`) |
 | the constants census | `migration_constants_scan.py --all` | 860 files: **`\hbar` 196, `k_B` 10, `\epsilon_0` 33, `\mu_0` 12, `G` 140**, `h?` 4 644 (a read, not a queue) |
 
 **The units gate is closed, and it is the gate the migration was chartered to close.** No unit token, no bare unit, no
 hybrid unit, no per-unit symbol, no quotient over a Planck unit, no `\hbar`, no plain `h` in an action position, and no
-odd `$` in 2 894 files.
+odd `$` in 2 895 files.
 
 **The letter $c$ is not closed, and the number is not a queue of 436.** Most of what the census calls work is a name —
 a cosine, a coefficient, a colour index, `\check c`, `\det c`, `(a,b,c)` — and the census cannot tell a coefficient
@@ -34,10 +34,11 @@ because the letters are the evidence it classifies a page by.
 
 | # | remaining | size today | what it needs |
 |---|---|---|---|
-| 1 | **the letter $c$, page by page** | 132 open files / 436 working sites (2026-12-08, digest `00969ede48b0`), and by the reads of that pass almost all of it is a name: the colour index, the coefficient $c$ of $f/A+c$ and $c\ln(s/\mu^{2})+d$, `(a,b,c)`, the charm letter, the article titles that contain the letter, the symbol-table cells, the $c=1$ declarations, and the medium family by the verdict table's own row. The path-integral family's fourteen files and the published pages of the same pass are converted and were never *in* this queue | a sentence per page: the letter is the vacuum anchor and goes, or it is a name and is named where it is used. No rule reaches the `$c=1$` pages or the symbol-table cells. The archive drafts were read outside the queue because the $c(M)$ appendix classifies each of them `name` — a page is filed by one letter of its appendix, and the queue could not have found them |
-| 2 | **the mass shell and the action constant still printed** | 12 mass-shell sites in 5 files, every one read and kept: 4 on the units note that quotes what it argues against, 4 on the medium page, 3 on the Maxwell dispersion box, 1 on the one-electron transcription (2026-12-08, the same five shapes as the count above); 5 archive drafts converted across this pass and the one before | a read of the file, because **no instrument sees it** (§*The residual no instrument reads*). The shape `mc^2` is invisible to a scan that excludes a `c` preceded by a letter — the same blind spot as `\textmu`, found again |
-| 3 | **the `mixed` rows** | 609, review-level | a reader's pass, last and not first. `mixed` fires on every table of exponents; it is where a surviving count of an old unit hides |
-| 4 | **the tooling and the reports** | `migration_convert.py`, `migration-reports/` | a decision, not a task: `git add -f` them, or accept that a clone cannot reproduce these numbers (§*Commit*) |
+| 1 | **the letter $c$, page by page** | 134 open files / 437 working sites (2026-12-08, digest `a8d822329f54`), and by the reads of that pass almost all of it is a name: the colour index, the coefficient $c$ of $f/A+c$ and $c\ln(s/\mu^{2})+d$, `(a,b,c)`, the charm letter, the article titles that contain the letter, the symbol-table cells, the $c=1$ declarations, and the medium family by the verdict table's own row. The path-integral family's fourteen files and the published pages of the same pass are converted and were never *in* this queue | a sentence per page: the letter is the vacuum anchor and goes, or it is a name and is named where it is used. No rule reaches the `$c=1$` pages or the symbol-table cells. The archive drafts were read outside the queue because the $c(M)$ appendix classifies each of them `name` — a page is filed by one letter of its appendix, and the queue could not have found them |
+| 2 | **the mass shell and the action constant still printed** | **10 sites in 4 pages, every one read and kept**: `\vec B=\vec v\times\vec E/c^{2}` in the moving-charge exercise and its twin (6), the `E^{2}=p^{2}c^{2}+m^{2}c^{4}` and `\omega^{2}/c^{2}` halves of one `\iff` chain plus an `\vec E/c` unit remark on the Maxwell page (3), the eigenvalues `\pm E/c` on the Lorentz-force page (2), `(\vec E/c)\sin\omicron` in the duality rotation on the nilpotent-ladder page (1). Two further families are the **record** and are never converted: the SI forms the units note quotes in order to argue against them, and the four old conversions the vacuum-value note exists to retract | a one-line change per site, each with one display for context (§*The residual no instrument reads* in the history). The shape `mc^2` is invisible to a scan that excludes a `c` preceded by a letter — the same blind spot as `\textmu` |
+| 3 | **the `mixed` rows** | 592, review-level | a reader's pass, last and not first. `mixed` fires on every table of exponents; it is where a surviving count of an old unit hides |
+| 4 | **the pages written with the `c`-explicit clock** | 4 drafts and 2 index pages: the BMT draft (`ic\,e_t`, `-c^{2}` norm, `F(V)=-P(VF)/c`, `F_{tk}=E_{\imath}/c`, `\alpha+\beta c^{2}=1`), *Exercise: Thomas Precession* and *Exercise: the Relativistic Doppler Effect* (`\omega r'_t/c`, `ic\,e_t`, `d/dt'=c\,d/dr'_t`), *Noether's Theorem*, and `physics.md` with its twin (38 and 34 gate hits, `\hbar` and `h/2\pi` in comments and displays) | **a whole-page pass, not a find-and-replace**: the clock `r'_t=c\,t'` is one object with the four-velocity and the phases that carry it, and a page converted in part is a wrong page (§*What was withdrawn* in the history). The Doppler pair and the Thomas exercise were reverted twice for exactly this |
+| 5 | **the tooling and the reports** | `migration_convert.py`, `migration-reports/` | a decision, not a task: `git add -f` them, or accept that a clone cannot reproduce these numbers (§*Commit*) |
 | — | ~~the three subject pairs~~ | closed 2026-12-07 | all six files pass the sweep; the open question is whether the author accepts the rewritten theses (§*Three pairs that are not migration work*) |
 
 The `angle` column (77) is `rad` and `sr`, kept on purpose; the `word` column (8) is prose — the barn of the
@@ -1046,6 +1047,29 @@ delimiters from an edit in the tree; the third was created at 18:22, mid-pass, a
 file was being written while it was read. The census reads 142 `open` files / 461 working sites, `medium` 218, `name` 539,
 `ghost` 58, `field` 45, `record` 41 — and the conversions of this pass moved letters between those buckets without moving
 `open` at all: its one added site is the page that appeared while the pass ran.
+
+### The residual after the seventeenth pass — 10 sites in 4 pages, 2026-12-08
+
+The ten mass-shell sites the table above left standing were re-read, and **one of the two declared reasons does not
+hold**. The external-field parent was called a medium page because it carried the symbol-table row
+$c=1/\sqrt{\epsilon\mu}$; the page carries no $\epsilon$ and no $Z$, and its one $\mu$ is the definition of the
+induction against $\vec H$. Its field strength is already written $i\vec E-\vec B$, and by the
+foundation article's own rule — *a page whose field is the vacuum one writes $i\vec E-\vec B$ and no $c$* — it is a
+vacuum page. The row was inherited, not meant. The page and its twin are converted, 46 and 4 sites, and they pass.
+
+The other declared reason stands: the biquaternion one-electron atom is an entrywise comparison of a source's printed
+system, and what it quotes it quotes.
+
+| what is still printed | sites | pages | why it is a queue and not a conversion already made |
+|---|---|---|---|
+| $\vec B=\vec v\times\vec E/c^{2}$ | 6 | *Exercise: The Electromagnetic Field of a Uniformly Moving Charge* and its twin | one display per page, but deciding whether the corpus's $\vec E$–$c\vec B$ convention wants $\vec v\times\vec E/c$ instead needs the field-strength rule read against the exercise's own answer |
+| $E^{2}=p^{2}c^{2}+m^{2}c^{4}$ and $\omega^{2}/c^{2}$ in one $\iff$ chain, plus an $\vec E/c$ unit remark | 3 | *Maxwell's Equations in the Biquaternionic Formulation* | the chain is a medium section that declares $c=1/\sqrt{\epsilon\mu}$; converting the right half without the boxed left half is the half-page the freeze exists to prevent |
+| the eigenvalues $\pm E/c$ | 2 | *The Lorentz Force in Biquaternion Form* | the spectrum of a pure electric or magnetic frame; the eigenvalue is a length rate and the page's field strength carries $c$ |
+| $(\vec E/c)\sin\omicron_{\mathrm{ang}}$ | 1 | *The Vacuum and the Nilpotent Ladder* | the duality rotation acts on the pair $(\vec E,c\vec B)$ throughout the page |
+| $mc_0$, $\nu_m=mc_0/h$ | 3 | *Physics Units and the Original Planck Units* and its twin | the SI forms the note quotes in order to argue against them |
+| $E=mc^{2}$, $\nu=E/(c\,h)$ | 4 | *Vacuum-Value-Normalization* (internal) | the four old conversions the note exists to retract |
+
+The last two rows are the record and are never converted. The first four are ten sites and four displays.
 
 ## The nine defects, and none of them was visible to an instrument
 
