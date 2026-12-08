@@ -133,20 +133,20 @@ $$</p>
 <h2 id="the-pair">The Pair</h2>
 <p><strong>Substituting the word into the Klein–Gordon equation replaces one complex equation by two real ones, exactly.</strong> With $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$ on the material sector,</p>
 <p>$$
-\left(\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\right)^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}c^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho}
+\left(\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\right)^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho}
 \qquad\text{and}\qquad
 \vec\nabla_\Phi\cdot\!\left(\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi}\right)-\frac{\partial}{\partial r'_t}\!\left(\rho_{\mathrm{num}}\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\right)=0 .
 $$</p>
 <p>The first is the amplitude equation and the second is the transport equation. The equivalence runs both ways: every solution of the pair gives a solution of the equation, and every nowhere-zero solution of the equation gives a solution of the pair.</p>
 <h3 id="the-amplitude-equation-is-the-mass-shell-with-a-curvature-term">The amplitude equation is the mass shell with a curvature term</h3>
-<p>Write the momentum as the algebra writes it, $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=i(E/c)e_t+\vec p$, with $E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$ and $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$. Then the amplitude equation is</p>
+<p>Write the momentum as the algebra writes it, $\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=iEe_t+\vec p$, with $E=-\partial S_{\tilde\Xi}/\partial r'_t$ and $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$. Then the amplitude equation is</p>
 <p>$$
-\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}},
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}},
 \qquad
-Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}.
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}.
 $$</p>
 <p>The only thing the amplitude does is shift the mass shell, and it shifts it by a curvature. $Q_{\mathrm{qnt}}$ is the d'Alembertian of the amplitude divided by the amplitude. It is not a function of the density's value: by the parent article's identity it is $\tfrac12\Box_\Phi\ln\rho_{\mathrm{num}}+\tfrac14(\partial\ln\rho_{\mathrm{num}})^{2}$, so two fields with the same density at an event and different density gradients have different $Q_{\mathrm{qnt}}$ there. That single fact decides the last section of this article.</p>
-<p>A constant amplitude has $\Box_\Phi \varrho=0$ — a plane wave is one instance and a wave with a uniform envelope is another — so $Q_{\mathrm{qnt}}=0$ and the shell is $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}c^{2}$. A general wave adds one term, and the term is the whole quantum content of the fluid.</p>
+<p>A constant amplitude has $\Box_\Phi \varrho=0$ — a plane wave is one instance and a wave with a uniform envelope is another — so $Q_{\mathrm{qnt}}=0$ and the shell is $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^{2}$. A general wave adds one term, and the term is the whole quantum content of the fluid.</p>
 <h3 id="the-transport-equation-is-the-continuity-equation">The transport equation is the continuity equation</h3>
 <p>The transport equation is the divergence of the current. With $\tilde J_{\Phi}=(\rho_{\mathrm{num}}/m)\tilde P_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ and $\tilde V_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}/m$, the scalar part of the divergence is</p>
 <p>$$
@@ -154,23 +154,23 @@ $$</p>
 $$</p>
 <p>and the bracket is the transport equation. Conservation and the imaginary part of the equation are the same equation, not two that agree.</p>
 <h2 id="the-density-the-fluid-carries">The Density the Fluid Carries</h2>
-<p>The current has a temporal component and a spatial part, and the two are different densities. The temporal slot is the charge density, $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(mc^{2})$, and the spatial part is $\rho_{\mathrm{num}}\vec p/m$. The four-current is</p>
+<p>The current has a temporal component and a spatial part, and the two are different densities. The temporal slot is the charge density, $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/m$, and the spatial part is $\rho_{\mathrm{num}}\vec p/m$. The four-current is</p>
 <p>$$
-\tilde J_{\Phi}=ic\rho_{\mathrm{chg}}\,e_t+\rho_{\mathrm{num}}\frac{\vec p}{m}
+\tilde J_{\Phi}=i\rho_{\mathrm{chg}}e_t+\rho_{\mathrm{num}}\frac{\vec p}{m}
 \qquad
-\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}},\quad \gamma=\frac{E}{mc^{2}},\quad \vec v=\frac{\vec p}{m\gamma}.
+\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}},\quad \gamma=\frac{E}{m},\quad \vec v=\frac{\vec p}{m\gamma}.
 $$</p>
-<p><strong>The conserved density is the charge density and not the marker density.</strong> Writing the transport equation in physical time, with $\partial_{r'_t}=c^{-1}\partial_t$, gives</p>
+<p><strong>The conserved density is the charge density and not the marker density.</strong> Writing the transport equation in physical time, with $\partial_{r'_t}=\partial_t$, gives</p>
 <p>$$
 \partial_{t}\rho_{\mathrm{chg}}+\vec\nabla_\Phi\cdot\!\left(\rho_{\mathrm{chg}}\vec v\right)=0 .
 $$</p>
 <p>The algebra is one line: $\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec p)=m\nabla\cdot(\rho_{\mathrm{chg}}\vec v)$ because $\vec p=\gamma m\vec v$ and $\rho_{\mathrm{num}}\gamma=\rho_{\mathrm{chg}}$, and $\partial_{r'_t}(\rho_{\mathrm{num}}\partial_{r'_t}S_{\tilde\Xi})=-mc\,\partial_{r'_t}\rho_{\mathrm{chg}}$.</p>
 <p>The marker density obeys a different equation, and the difference is the time dilation. $\rho_{\mathrm{num}}$ is the density in the fluid's own frame; $\rho_{\mathrm{chg}}$ is the density in the frame in which the flow is measured. They differ by $\gamma$, and $\gamma$ is not constant along the flow. A reader who writes $\partial_t\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec v)=0$ has written the continuity equation of a different fluid; the correct statement carries $\rho_{\mathrm{chg}}$ on both occurrences.</p>
-<p>The scalar field has no boost factor, so $\gamma$ is signed. $\gamma=E/(mc^{2})$ and on the negative sheet $E&lt;0$, so $\gamma&lt;0$ and the four-velocity is past-directed. This is not a pathology of the notation; it is the sign defect of the charge density that the parent article records, in the fluid's own terms.</p>
+<p>The scalar field has no boost factor, so $\gamma$ is signed. $\gamma=E/(m)$ and on the negative sheet $E&lt;0$, so $\gamma&lt;0$ and the four-velocity is past-directed. This is not a pathology of the notation; it is the sign defect of the charge density that the parent article records, in the fluid's own terms.</p>
 <h2 id="the-euler-equation">The Euler Equation</h2>
 <p>A fluid's acceleration law is the gradient of its energy equation, and here that gradient is one line. Differentiating the mass shell in space, with $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=-\partial_t S_{\tilde\Xi}$ so that $\partial_jE=-\partial_tp_j$, and using $\partial_jp_{\imath}=\partial_{\imath} p_j$,</p>
 <p>$$
-\frac{E}{c^{2}}\partial_jE-p_{\imath}\partial_jp_{\imath}=m\partial_jQ_{\mathrm{qnt}}
+E\partial_jE-p_{\imath}\partial_jp_{\imath}=m\partial_jQ_{\mathrm{qnt}}
 \qquad\Longrightarrow\qquad
 \left(\partial_t+\vec v\cdot\nabla\right)p_j=-\frac{1}{\gamma}\partial_jQ_{\mathrm{qnt}} .
 $$</p>
@@ -200,7 +200,7 @@ $$</p>
 <p>The scalar fluid is irrotational in the covariant sense, always, off the nodes. The spinor fluid is not: its velocity is a unit element squared rather than a gradient, so its vorticity 2-form is the antisymmetrised gradient of the frame element. That is the technical content of the phrase <em>spin fluid</em>, and the comparison is drawn in <a href="the-spin-half-fluid-and-the-takabayasi-correspondence.html">The Spin-Half Fluid and the Takabayasi Correspondence</a>.</p>
 <h2 id="no-equation-of-state">No Equation of State</h2>
 <p><strong>A fluid has an equation of state when its pressure is a function of its density at the same event.</strong> The scalar fluid has no such function, and the reason is the curvature in $Q_{\mathrm{qnt}}$.</p>
-<p>The objection is that the quantum term looks like a pressure. In the non-relativistic fluid the term $-\vec\nabla_\Phi Q$ is conventionally called the quantum pressure, and the name suggests a $p(\rho_{\mathrm{num}})$. The name is a misnomer twice over. First, $Q_{\mathrm{qnt}}$ depends on the density's first and second derivatives and not on its value, so a barotropic pressure would have to be a differential operator rather than a function: $Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}[\tfrac12\Box_\Phi\ln\rho_{\mathrm{num}}+\tfrac14(\partial\ln\rho_{\mathrm{num}})^{2}]$. Second, the force is the gradient of an energy and not the gradient of a pressure over a density: $-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$ is not $-\rho_{\mathrm{num}}^{-1}\vec\nabla_\Phi p$ for any function $p$ of the density's value.</p>
+<p>The objection is that the quantum term looks like a pressure. In the non-relativistic fluid the term $-\vec\nabla_\Phi Q$ is conventionally called the quantum pressure, and the name suggests a $p(\rho_{\mathrm{num}})$. The name is a misnomer twice over. First, $Q_{\mathrm{qnt}}$ depends on the density's first and second derivatives and not on its value, so a barotropic pressure would have to be a differential operator rather than a function: $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}[\tfrac12\Box_\Phi\ln\rho_{\mathrm{num}}+\tfrac14(\partial\ln\rho_{\mathrm{num}})^{2}]$. Second, the force is the gradient of an energy and not the gradient of a pressure over a density: $-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$ is not $-\rho_{\mathrm{num}}^{-1}\vec\nabla_\Phi p$ for any function $p$ of the density's value.</p>
 <p>The class the fluid belongs to has a name, and naming it is the honest statement. A fluid whose stress depends on the gradients of its density rather than on the density alone is a Korteweg fluid, and a Korteweg fluid has no equation of state in the algebraic sense and a perfectly definite stress. This fluid is of that class, and the parent article's identity is what shows it: its pressure is a function of $\rho_{\mathrm{num}}$ and of the first two derivatives of $\rho_{\mathrm{num}}$, and of nothing else.</p>
 <p>What does exist is a stress, and the stress is not a pressure. The quantum force has the divergence form $\partial_{\imath}\sigma_{j\imath}$ with the tensor $\sigma$ exhibited in <a href="../../../articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html">The Quantum Stress Tensor of the Biquaternion Scalar Field</a>, and that tensor is not isotropic: it is not $p\,\delta_{ij}$ for any scalar $p$. A divergence of an anisotropic stress is a force, not a pressure. So the fluid is one with a quantum stress and without an equation of state, and the two statements are consistent because a stress tensor carries more than a scalar pressure.</p>
 <p>The reader's check is the order of the derivatives. A barotropic pressure makes the force density $-\vec\nabla_\Phi p(\rho_{\mathrm{num}})=-p'(\rho_{\mathrm{num}})\vec\nabla_\Phi\rho_{\mathrm{num}}$, a term along the density's gradient and first order in it. The force density here is $\rho_{\mathrm{num}}\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, and $Q_{\mathrm{qnt}}$ already carries two derivatives of $\ln\rho_{\mathrm{num}}$, so the force is third order. No function of the density's value can turn two derivatives into none.</p>
@@ -245,17 +245,17 @@ and it is not anticipated here.</p>
 </tr>
 </tbody>
 </table></div>
-<p>The force item is exact in the four-vector form, and the derivation is one line of the mass shell. Every index is written low, as the conventions require: the temporal slot of $\tilde\nabla_\Phi$ carries the $-i$, so $\partial_{\imath} p_{\jmath}=\partial_{\jmath} p_{\imath}$ holds with no metric in sight and no index to raise. Differentiating $\sum_{\jmath} p_{\jmath} p_{\jmath}=-m^{2}c^{2}-2mQ_{\mathrm{qnt}}$ with $p_{\imath}=\partial_{\imath} S_{\tilde\Xi}$,</p>
+<p>The force item is exact in the four-vector form, and the derivation is one line of the mass shell. Every index is written low, as the conventions require: the temporal slot of $\tilde\nabla_\Phi$ carries the $-i$, so $\partial_{\imath} p_{\jmath}=\partial_{\jmath} p_{\imath}$ holds with no metric in sight and no index to raise. Differentiating $\sum_{\jmath} p_{\jmath} p_{\jmath}=-m^{2}-2mQ_{\mathrm{qnt}}$ with $p_{\imath}=\partial_{\imath} S_{\tilde\Xi}$,</p>
 <p>$$
 \sum_{\jmath}p_{\jmath}\,\partial_{\jmath}p_{\imath}=-m\,\partial_{\imath}Q_{\mathrm{qnt}}
 \qquad\Longrightarrow\qquad
 \sum_{\jmath}V_{\jmath}\,\partial_{\jmath}V_{\imath}=-\partial_{\imath}\frac{Q_{\mathrm{qnt}}}{m},
 \qquad
-\sum_{\jmath}V_{\jmath}V_{\jmath}=-c^{2}-\frac{2Q_{\mathrm{qnt}}}{m} .
+\sum_{\jmath}V_{\jmath}V_{\jmath}=-1-\frac{2Q_{\mathrm{qnt}}}{m} .
 $$</p>
-<p>The normalisation is invertible only where the quantum potential vanishes, and the display says so. The mass shell fixes the norm of $\tilde V_\Phi=\tilde P_\Phi/m$ at $-c^{2}-2Q_{\mathrm{qnt}}/m$, so the four-velocity is invertible on the free shell and on nothing else; the flow is bounded by $\lvert\vec v\rvert&lt;c$ exactly while the shell stays timelike, that is while $Q_{\mathrm{qnt}}&gt;-mc^{2}/2$. That is the qualification the first-order rung removes, and it is the reason the non-relativistic fluid's acceleration law carries no $\gamma$: with no norm there is no bound, and a velocity that nothing bounds has no Lorentz factor to carry.</p>
+<p>The normalisation is invertible only where the quantum potential vanishes, and the display says so. The mass shell fixes the norm of $\tilde V_\Phi=\tilde P_\Phi/m$ at $-1-2Q_{\mathrm{qnt}}/m$, so the four-velocity is invertible on the free shell and on nothing else; the flow is bounded by $\lvert\vec v\rvert&lt;1$ exactly while the shell stays timelike, that is while $Q_{\mathrm{qnt}}&gt;-m/2$. That is the qualification the first-order rung removes, and it is the reason the non-relativistic fluid's acceleration law carries no $\gamma$: with no norm there is no bound, and a velocity that nothing bounds has no Lorentz factor to carry.</p>
 <p>The four-acceleration is minus the gradient of one scalar per unit mass, with no remainder. That is the criterion's third item verbatim, and the potential it names is $\digamma_{\mathrm{acc}}=Q_{\mathrm{qnt}}/m$: the quantum term alone, with $V=0$. The scalar fluid is therefore the pressureless member of the reverse map's family, and the family's nonlinear term is absent rather than small.</p>
-<p>The two frame failures carry $\gamma$ for one reason, and the reason is already in §The Vorticity. $\vec v$ is not the spatial part of a four-vector, $\gamma\vec v$ is, so a criterion written in $\vec v$ is a criterion written in a frame, and a projection costs a factor of $\gamma$ at each step. The four-velocity is $\tilde V_\Phi=\gamma\vec v+i\gamma c\,e_t$, so $\sum_{\jmath} V_{\jmath}\partial_{\jmath}=\gamma c\,\partial_{r'_t}+\gamma\vec v\cdot\nabla=\gamma\,\mathrm{D}$: the covariant derivative and the frame's differ by the single factor $\gamma$. Applying it to $p_j$ and then to $v_j=p_j/(m\gamma)$ gives</p>
+<p>The two frame failures carry $\gamma$ for one reason, and the reason is already in §The Vorticity. $\vec v$ is not the spatial part of a four-vector, $\gamma\vec v$ is, so a criterion written in $\vec v$ is a criterion written in a frame, and a projection costs a factor of $\gamma$ at each step. The four-velocity is $\tilde V_\Phi=\gamma\vec v+i\gamma e_t$, so $\sum_{\jmath} V_{\jmath}\partial_{\jmath}=\gamma\,\partial_{r'_t}+\gamma\vec v\cdot\nabla=\gamma\,\mathrm{D}$: the covariant derivative and the frame's differ by the single factor $\gamma$. Applying it to $p_j$ and then to $v_j=p_j/(m\gamma)$ gives</p>
 <p>$$
 \mathrm{D}p_j=-\frac{1}{\gamma}\partial_jQ_{\mathrm{qnt}},
 \qquad
@@ -267,7 +267,7 @@ $$</p>
 <p>Where $\gamma$ is constant along the flow the frame form closes, and there the potential is $\digamma_{\mathrm{acc}}=Q_{\mathrm{qnt}}/(m\gamma^{2})$. The non-relativistic limit is such a case, and so is any flow of uniform rapidity. The criterion is a statement about four-vectors; read in a frame it is exact only where the frame and the flow agree, and the agreement is $\mathrm{D}\gamma=0$.</p>
 <p>The fourth item is met degenerately, and the degeneracy is worth naming. A barotropic fluid has $p_{\mathrm{th}}=p_{\mathrm{th}}(\rho_{\mathrm{mass}})$; here $p_{\mathrm{th}}=0$, and the constant function is a function of the density. The barotropic condition is satisfied vacuously rather than by a law of state, and the criterion is met as a statement about a <em>potential</em> and not as a statement about a <em>law</em>.</p>
 <p>The distinction matters because the pressure of the family and the potential of the criterion are not the same object. $V(\rho_{\mathrm{num}})$ is a function of the density's value; $Q_{\mathrm{qnt}}$ is not, as §<em>No Equation of State</em> shows in three ways. So the scalar fluid closes the criterion with a potential that the criterion's own third clause does not anticipate: a function of the density's derivatives. The closure is local and it is not barotropic in the constitutive sense.</p>
-<p>The consequence is linearity, and the reason is the sharpest statement in this article. With $V=0$ the reverse map has nothing left to add; the only potential in sight is $Q_{\mathrm{qnt}}$, and $Q_{\mathrm{qnt}}$ is not a term of the equation at all. It is $-\frac{1}{4\pi^{2}}/(2m)$ times $\Box_\Phi \varrho$ over $\varrho$, which is the kinetic operator acting on the amplitude and divided by it. In the variable $Ξ_{\mathrm{wfn}}$ that operator is linear and no potential appears; in the variables $(\varrho,S_{\tilde\Xi})$ the same operator produces a term that looks like a potential and is not one. So the fluid's potential is the free equation's own curvature, and the test of whether a fluid is the reading of a <em>free</em> equation is whether a $V$ is added on top of it. Here none is, and with $\nu_m=mc$ the equation is</p>
+<p>The consequence is linearity, and the reason is the sharpest statement in this article. With $V=0$ the reverse map has nothing left to add; the only potential in sight is $Q_{\mathrm{qnt}}$, and $Q_{\mathrm{qnt}}$ is not a term of the equation at all. It is $-\frac{1}{4\pi^{2}}/(2m)$ times $\Box_\Phi \varrho$ over $\varrho$, which is the kinetic operator acting on the amplitude and divided by it. In the variable $Ξ_{\mathrm{wfn}}$ that operator is linear and no potential appears; in the variables $(\varrho,S_{\tilde\Xi})$ the same operator produces a term that looks like a potential and is not one. So the fluid's potential is the free equation's own curvature, and the test of whether a fluid is the reading of a <em>free</em> equation is whether a $V$ is added on top of it. Here none is, and with $\nu_m=m$ the equation is</p>
 <p>$$
 \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)Ξ_{\mathrm{wfn}}=0 .
 $$</p>
@@ -277,7 +277,7 @@ $$</p>
 =\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho}+\Bigl[\Bigl(\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\Bigr)^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}\Bigr]
 +\frac{i h}{2\pi \varrho}\Bigl[2\vec\nabla_\Phi \varrho\cdot\nabla S_{\tilde\Xi}-2\frac{\partial \varrho}{\partial r'_t}\frac{\partial S_{\tilde\Xi}}{\partial r'_t}+\varrho\,\Box_\Phi S_{\tilde\Xi}\Bigr] .
 $$</p>
-<p>The real part is the amplitude equation term by term, and the imaginary part is the transport equation. Set equal to $m^{2}c^{2}$ the first returns the mass shell with the curvature added; set equal to zero the second is $\varrho^{-1}$ times $\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi})-\partial_{r'_t}(\rho_{\mathrm{num}}\partial_{r'_t}S_{\tilde\Xi})$. So the two directions of the map meet here with no remainder: the pair is the linear equation read in fluid variables, and the linear equation is the pair written in one complex unknown.</p>
+<p>The real part is the amplitude equation term by term, and the imaginary part is the transport equation. Set equal to $m^{2}$ the first returns the mass shell with the curvature added; set equal to zero the second is $\varrho^{-1}$ times $\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi})-\partial_{r'_t}(\rho_{\mathrm{num}}\partial_{r'_t}S_{\tilde\Xi})$. So the two directions of the map meet here with no remainder: the pair is the linear equation read in fluid variables, and the linear equation is the pair written in one complex unknown.</p>
 <p>That exactness is what the block's other articles cannot have, and it is worth saying why. For the Gross–Pitaevskii fluid the map runs the other way and the equation it produces is nonlinear; for a classical fluid the equation its $Ξ_{\mathrm{wfn}}$ obeys is nonlocal and is not a wave equation at all. The scalar fluid is the one case in the block where both directions close on a local linear equation, and the reason is that $V=0$ is the only member of the family in which nothing is added to the free operator.</p>
 <p>Linearity of the equation is not linearity of the fluid, and the gap is the interference term. Superposition holds for $Ξ_{\mathrm{wfn}}$: $Ξ_{\mathrm{wfn},1}+Ξ_{\mathrm{wfn},2}$ solves. It fails for the fluid's data, because $\rho_{\mathrm{num}}=\lvertΞ_{\mathrm{wfn}}\rvert^{2}$ and</p>
 <p>$$
@@ -320,11 +320,11 @@ $$</p>
 <p>The transport equation cannot tell the sheets apart. It is linear in $\partial S_{\tilde\Xi}/\partial r'_t$ and invariant under $S_{\tilde\Xi}\to-S_{\tilde\Xi}$, and both rows satisfy it with the same amplitude. The identification of particles needs a further structure, and that structure is the second quantization of <em>Biquaternion Universe Quantum Fields</em>, not this block.</p>
 <h2 id="the-limits">The Limits</h2>
 <h3 id="the-non-relativistic-limit">The non-relativistic limit</h3>
-<p>With the rest energy removed the pair becomes the Madelung system. The action carries $mc^{2}t$, the amplitude equation becomes the quantum Hamilton–Jacobi equation with the WKB potential $Q_{\mathrm{qnt}}\to-\frac{c}{8\pi^{2}\nu_m}\frac{\vec\nabla_\Phi^{2}\varrho}{\varrho}$, and the transport equation becomes the continuity equation of the Schrödinger fluid. The factor $1/\gamma$ of the acceleration law goes to one. The parent article carries the derivation and this article does not repeat it.</p>
+<p>With the rest energy removed the pair becomes the Madelung system. The action carries $mt$, the amplitude equation becomes the quantum Hamilton–Jacobi equation with the WKB potential $Q_{\mathrm{qnt}}\to-\frac{1}{8\pi^{2}\nu_m}\frac{\vec\nabla_\Phi^{2}\varrho}{\varrho}$, and the transport equation becomes the continuity equation of the Schrödinger fluid. The factor $1/\gamma$ of the acceleration law goes to one. The parent article carries the derivation and this article does not repeat it.</p>
 <p>A fluid reading that did not reproduce the Madelung pair in the non-relativistic limit would be a different fluid. It does, term by term, and that is the warrant for calling the relativistic object a fluid at all.</p>
 <p>The limit has an article of its own, and it is not a footnote. <a href="../../../articles_physics/schrodinger-fluid-equations-from-the-polar-action.html">The Schrödinger Fluid</a> reads the same pair as a fluid in its own right and states what the mass shell was supplying: the normalisation that bounds the velocity and puts $\gamma$ into the inertia, the sign that makes the density two-sheeted, and the dispersion constraint that the pair does not have. Read as a ladder, the first-order fluid is the bottom rung and this one is the rung above, and the table of the three quantities is the measure of the step.</p>
 <h3 id="the-cosmological-reading">The cosmological reading</h3>
-<p>The same pair is the fluid of a light scalar field in cosmology. The variable $\rho_{\mathrm{num}}=\varrho^{2}$ is the squared amplitude and not the energy density; in the non-relativistic regime of structure formation it plays the role of the mass density, and the field's energy density is $mc^{2}\rho_{\mathrm{num}}$ plus a kinetic term and the gradient term $\frac{1}{4\pi^{2}}\lvert\nabla \varrho\rvert^{2}/(2m)$, the last being the one that is dropped above the de Broglie scale. The phase gradient is the bulk momentum, and $Q_{\mathrm{qnt}}$ is the term that suppresses structure below the de Broglie wavelength. That is the wave dark-matter reading, and it is the one place where the scalar fluid of this block is measured rather than written.</p>
+<p>The same pair is the fluid of a light scalar field in cosmology. The variable $\rho_{\mathrm{num}}=\varrho^{2}$ is the squared amplitude and not the energy density; in the non-relativistic regime of structure formation it plays the role of the mass density, and the field's energy density is $m\rho_{\mathrm{num}}$ plus a kinetic term and the gradient term $\frac{1}{4\pi^{2}}\lvert\nabla \varrho\rvert^{2}/(2m)$, the last being the one that is dropped above the de Broglie scale. The phase gradient is the bulk momentum, and $Q_{\mathrm{qnt}}$ is the term that suppresses structure below the de Broglie wavelength. That is the wave dark-matter reading, and it is the one place where the scalar fluid of this block is measured rather than written.</p>
 <p><strong>The reading is not a claim of this corpus.</strong> The corpus's field is a first-quantized element with one mass; a cosmological scalar is a classical field with a potential. What the two share is the pair of equations and the identification of the variables, and the sharing is worth one paragraph because it tells a reader where to look for the physics.</p>
 <h2 id="the-properties-listed">The Properties, Listed</h2>
 <p>Twelve statements, each one line, and each with its reason. This is what the scalar fluid is.</p>
@@ -485,7 +485,7 @@ $$</p>
 <p>Not claimed. It is not claimed that the fluid's linear equation makes its data linear: they obey the nonlinear system above, and the interference term is the measure. It is not claimed that the barotropic condition is met by a law of state; it is met by $p_{\mathrm{th}}=0$. It is not claimed that the fluid is a superfluid. The circulation of $\vec p/m$ agrees with a superfluid's and the object is one element, not a condensate. It is not claimed that the quantum stress is a pressure; the companion article says the opposite and this one agrees. It is not claimed that the fluid has a thermodynamics; it has no temperature and no state.</p>
 <h2 id="summary">Summary</h2>
 <p>The scalar field's word collapses to a scale, an angle and a branch, so the fluid carries three data at each event: the marker density $\rho_{\mathrm{num}}=\varrho^{2}$, the action $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, and the sign $\varepsilon$.</p>
-<p>The one complex equation separates into two real equations without remainder. The amplitude equation is the mass shell with the amplitude's curvature added, $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$ with $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$. The transport equation is the conservation of the current $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$.</p>
+<p>The one complex equation separates into two real equations without remainder. The amplitude equation is the mass shell with the amplitude's curvature added, $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$ with $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$. The transport equation is the conservation of the current $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$.</p>
 <p>The conserved density is the charge density $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$, not the marker density, and the continuity equation is $\partial_t\rho_{\mathrm{chg}}+\vec\nabla_\Phi\cdot(\rho_{\mathrm{chg}}\vec v)=0$.</p>
 <p>The gradient of the mass shell is the acceleration law, $\mathrm{d}\vec p/\mathrm{d}t=-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$, with $\vec p=m\gamma\vec v$. The force is a gradient and nothing else, and the inertia is $\gamma m$.</p>
 <p>The four-velocity is a gradient, so the vorticity 2-form vanishes off the nodes. The curl of the three-velocity need not vanish, and it is a frame artefact. The circulation of the momentum is zero around a loop that links no node, and $h n$ around one that does.</p>
@@ -532,7 +532,7 @@ $$</p>
 <td>Material time coordinate, a length</td>
 </tr>
 <tr>
-<td>$\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=i(E/c)e_t+\vec p$</td>
+<td>$\tilde P_{\Phi}=\tilde\nabla_\Phi S_{\tilde\Xi}=iEe_t+\vec p$</td>
 <td>Four-momentum</td>
 </tr>
 <tr>
@@ -548,7 +548,7 @@ $$</p>
 <td>Three-velocity</td>
 </tr>
 <tr>
-<td>$\gamma=E/(mc^{2})$</td>
+<td>$\gamma=E/(m)$</td>
 <td>Signed Lorentz factor, $\cosh\theta$ on the future sheet</td>
 </tr>
 <tr>
@@ -568,7 +568,7 @@ $$</p>
 <td>Vorticity 2-form</td>
 </tr>
 <tr>
-<td>$\nu_m=mc$</td>
+<td>$\nu_m=m$</td>
 <td>Mass wave number</td>
 </tr>
 <tr>
@@ -584,8 +584,8 @@ $$</p>
 <td>Scalar part</td>
 </tr>
 <tr>
-<td>$c$</td>
-<td>Speed of light in the medium</td>
+<td>unit speed</td>
+<td>Fixed at one; the page carries no medium and no other speed</td>
 </tr>
 </tbody>
 </table></div>

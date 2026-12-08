@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dirac Equation: What the Algebra Supplies and What It Imports (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Of the Dirac equation&#x27;s ingredients, the algebra derives the operator, the chiral pair, the mass term&#x27;s shape, the dispersion, the spin sums…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dirac-equation-what-the-algebra-supplies-and-what-it-imports-simplified"><strong>The Dirac Equation: What the Algebra Supplies and What It Imports (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-dirac-equation-what-the-algebra-supplies-and-what-it-imports.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Of the Dirac equation's ingredients, the algebra derives the operator, the chiral pair, the mass term's shape, the dispersion, the spin sums, minimal coupling and the tree-level $g=2$; it represents the frame, the choice of ideal and the normalisation; it imports the mass value, the charge value, the anomaly, the generation count, and the promotion to a quantum field.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-columns-not-two">1. Three columns, not two</h3>
+<p>A derived entry is recomputable from the algebra's product and the equation; a represented entry is a chart convention that changes no prediction; an imported entry is a number or a postulate the algebra does not supply. Any claim about "deriving the Dirac equation" is a claim about the first column only.</p>
+<h3 id="2-the-operator-and-the-pair-are-forced">2. The operator and the pair are forced</h3>
+<p>The gradient is the algebra's one derivative, first order by construction and squaring to the d'Alembertian through its conjugate. The pair is one element whose two values a frame direction reads, not two fields added by hand.</p>
+<h3 id="3-the-mass-is-a-shape-derived-and-a-value-imported">3. The mass is a shape derived and a value imported</h3>
+<p>The mass term must be off-diagonal (a diagonal term pairs nothing), symmetric (one element, and parity exchanges the values) and applied on the right (the one place the equation multiplies on the other side). Its value $m$ is a parameter.</p>
+<h3 id="4-the-solutions-are-derived-the-normalisation-is-chosen">4. The solutions are derived, the normalisation is chosen</h3>
+<p>The dispersion, the spin sums, completeness, the bilinears and the Pauli limit follow; the spinor normalisation and the phases are conventions that cancel from observables. The tree-level $g=2$ is the equation's one quantitative prediction.</p>
+<h3 id="5-the-promotion-is-transcribed-and-the-numbers-are-outside">5. The promotion is transcribed, and the numbers are outside</h3>
+<p>Anticommutators and a Fock space come from one substitution that is a postulate, not a theorem; the statistics are derived conditional on it. The charge, the anomaly, the mass ratios and the generation count are Standard Model input.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<p>The Dirac equation can be taken apart into an operator, a carrier, a mass term, solutions, couplings and a promotion. The algebra forces the operator, the pair, the mass term's shape and the solutions, and predicts $g=2$ at tree level. It represents the frame, the choice of minimal ideal and the normalisation constants. It imports the mass and charge values, the anomaly and the generation count, and transcribes the promotion to a quantum field. The boundary between the columns is what makes the derived claims checkable.</p>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The algebra derives the Dirac equation's grammar and imports the Standard Model's numbers, with $g=2$ as the one prediction that crosses between them.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<p>The full article's derivation of each entry, the table of fourteen ingredients with its status column, the argument for why parity forces the symmetric mass coupling, and the three computations that would move an imported entry into the derived column.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

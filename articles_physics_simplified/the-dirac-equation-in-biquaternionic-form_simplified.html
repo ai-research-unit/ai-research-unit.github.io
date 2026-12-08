@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Dirac Equation in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the biquaternion algebra the Dirac equation needs no matrices: the field is one element of, the operator is the element multiplying it on the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-dirac-equation-in-biquaternionic-form-simplified"><strong>The Dirac Equation in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-dirac-equation-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In the biquaternion algebra the Dirac equation needs no matrices: the field is one element $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ of $\mathbb{B}$, the operator is the element $\tilde\nabla_\Phi$ multiplying it on the left, and the mass is the single central coefficient tying the two parts together in the chiral pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$.</p>
+<p><strong>Symbols:</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$, $\vec e_\imath^2=-e_t$, $i$ central; $\tilde\nabla_\Phi$ the gradient (the Dirac operator), first order and left-multiplying; $\natural$ quaternion conjugation; $\nu_m=m$ the mass wave number, the reciprocal of the Compton wavelength; $\Box_\Phi$ the scalar d'Alembertian; $\vec e_z$ the frame's declared third direction; $L,R$ the two values (letters) a test returns; $\tilde\Pi_{\mathrm{id},\pm}$ the frame idempotents; $\flat=-{}^{*}$ the anti-Hermitian conjugation; $\vec v$ a unit vector perpendicular to the declared axis.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-equation-is-a-pair-and-each-part-obeys-kleingordon">1. The equation is a pair, and each part obeys Klein–Gordon</h3>
+<p>The pair is $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$. The gradient carries the unit of an inverse length, so the coefficient must too: $\nu_m$ carries the inverse length while $m$ alone carries a mass, and $1/(2\pi\nu_m)$ is the Compton wavelength $\frac{1}{m}$.</p>
+<p>The gradient is off-diagonal in the pair: each line applies it to one component and equates the result to a multiple of the other, so the mass is what couples them. At $\nu_m=0$ the pair decouples into two one-sided equations, $\tilde\nabla_\Phi\tilde\Xi_R=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=0$, and a field of a single value obeys one of them.</p>
+<p>Applying the conjugate to the first member and substituting the second gives $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde\Xi_R=\Box_\Phi\tilde\Xi_R=\tilde\Xi_R4\pi^2\nu_m^2$, that is $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi_R=0$, and likewise for $\tilde\Xi_L$: each part obeys the Klein–Gordon equation, with no matrix square and no second metric.</p>
+<h3 id="2-the-value-is-a-rule-not-a-space">2. The value is a rule, not a space</h3>
+<p>The value of an element is fixed by one multiplication: $\tilde X\vec e_z=-i\tilde X$ means $\tilde X$ carries the value $L$, and $\tilde X\vec e_z=+i\tilde X$ means it carries $R$. Three rules follow: a product takes the value of its right factor, left multiplication keeps the value, and the equation uses nothing else — the gradient multiplies on the left, a central scalar is a left multiplier, and no term of the pair moves a value across.</p>
+<p>What the reading does not use: no column, no basis, no frame beyond the declared one, no ideal, no idempotent, no projector and no state space. The letters $L$ and $R$ are not defined by choosing an idempotent; the side is a membership, and multiplication defines the two maps $L(a)(\tilde X)=a\tilde X$ and $R(b)(\tilde X)=\tilde Xb$ with nothing chosen.</p>
+<h3 id="3-chirality-is-a-side-and-value-coincides-with-helicity-only-in-one-frame">3. Chirality is a side, and value coincides with helicity only in one frame</h3>
+<p>A right multiplier supplies the other side, and the basis operator $-iR_{\vec e_z}$ is one such operator; it is an example of the right slot and not the definition of a value. At $m=0$ each part carries one helicity in the frame whose third direction is the momentum's, and the coincidence is derived: on the light cone with $\vec\nu_\Phi\parallel\vec e_z$ and $\nu_t^{\prime}&gt;0$, $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\nu_t^{\prime}\vec e_z=2i\nu_t^{\prime}\tilde\Pi_{\mathrm{id},-}$ with $\tilde\Pi_{\mathrm{id},-}=\frac12(e_t-i\vec e_z)$, so the wave equation is $\tilde\Pi_{\mathrm{id},-}\tilde\Xi_R=0$, whose annihilator is the right ideal $\tilde\Pi_{\mathrm{id},+}\mathbb{B}$.</p>
+<p>The two vocabularies are opposite in this frame, and that is the point: the two parts are exactly the two eigenspaces of the value test, and the letter of the pair is the other value. What the coincidence does not say: a superposition carries modes of different momenta, so no single $\vec e_z$ is aligned with all of them, and the two parts of a general massless field have no definite value — the identification is a statement about one plane wave in one frame.</p>
+<p>A limit stated once: left multiplication cannot tell the two components apart, because a left multiplier keeps every value.</p>
+<h3 id="4-the-one-sided-equation-and-the-two-sided-dictionary-are-not-one-equation">4. The one-sided equation and the two-sided dictionary are not one equation</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>one-sided equation</th>
+<th>two-sided equation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the equation</td>
+<td>$\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$</td>
+<td>$(i\partial/\partial r_t^{\prime}+\vec\nabla_\Phi)F-i\overline{F}\vec e_z2\pi\nu_m=0$</td>
+</tr>
+<tr>
+<td>the action</td>
+<td>left, by $\tilde\nabla_\Phi$ and its conjugate</td>
+<td>left by the derivative, right by $\vec e_z$ in the mass term, plus the coefficient bar</td>
+</tr>
+<tr>
+<td>the field</td>
+<td>one element $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$</td>
+<td>one element $F$</td>
+</tr>
+<tr>
+<td>the mass</td>
+<td>the central coefficient relating the two parts, keeping the value</td>
+<td>$-i\overline{F}\vec e_z\nu_m$: a conjugation together with a direction</td>
+</tr>
+<tr>
+<td>the subscript</td>
+<td>two components, $L$ and $R$</td>
+<td>none, the direction $\vec e_z$ standing in its place</td>
+</tr>
+<tr>
+<td>the use</td>
+<td>the corpus's formulation and its kinematics</td>
+<td>the dictionary, the Cauchy theory and the integral representation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The dictionary is a change of variable that makes the equation two-sided, and the price of the change is the conjugation in the mass term: the one-sided pair is the definition, the two-sided equation the form in which the analytic theory is available. Removing the conjugation is what buys the analytic theory back: for a time-harmonic field the amplitude obeys $\vec\nabla_\Phi f+f\alpha=0$ with $\alpha=-i\omega\vec e_x$ (the frequency entering as the inverse length $\omega$), and with that remark the hyperholomorphic Cauchy integral formula and its companion theorems hold for the harmonic field in the same shape as for the electromagnetic field.</p>
+<h3 id="5-the-harmonic-field-and-the-objects-the-equation-does-not-need">5. The harmonic field, and the objects the equation does not need</h3>
+<p>For a time-harmonic field of real frequency $\omega$ the general solution is a sum of two exponentials with opposite signs, $F=\frac12f(e_t+\alpha/\sqrt{\alpha^2})\exp(i\theta_{\mathrm{pwt}})+\frac12f(e_t-\alpha/\sqrt{\alpha^2})\exp(-i\theta_{\mathrm{pwt}})$ with $\theta_{\mathrm{pwt}}=\omega r_t^{\prime}$, the two factors being complementary projections multiplying on the right and $f$ solving the shifted amplitude equation; the source relates its two projections to particle helicity. These two projections are not the two values: the value is a property of the element and no parameter enters it, while the projections are built from the parameter $\alpha$ and carry the frequency and the mass.</p>
+<p>The objects the equation does not need: a column of four numbers (the field is the element itself, and a column is the element read in a basis and multiplied from outside), four anticommuting arrays (the anticommutation is a product of the algebra's units), a separate state space (the algebra acts on itself by left multiplication), a Peirce decomposition (the value is a letter returned by a test), a chiral projector (the test returns the value, and a projector is derived from the basis operator when wanted), a Clifford algebra (the sign is the side on which an operator multiplies), and a second-order equation (it follows from the gradient being an element).</p>
+<h3 id="6-the-mass-is-not-the-algebras-real-structure">6. The mass is not the algebra's real structure</h3>
+<p>The algebra carries, besides $\natural$ and ${}^{*}$, the antilinear involution $\tilde\Xi^{\flat}=-\tilde\Xi^{*}=-\overline{\tilde\Xi^{\natural}}$, order-reversing with a twist $(\tilde Q_2\tilde Q_1)^{\flat}=-\tilde Q_1^{\flat}\tilde Q_2^{\flat}$, acting by a sign on the two Hermitian sectors: $\tilde\Xi^{\flat}=+\tilde\Xi$ on $\mathbb{B}_\Phi$ and $-\tilde\Xi$ on $\mathbb{B}_\Psi$, so its fixed space is the anti-Hermitian sector $\mathbb{B}_\Phi$.</p>
+<p>That $\flat$ is the algebra's real structure, and its shape is that of a charge-conjugation (Majorana) pairing: it relates the field to its own conjugate. It is not the mass term: a coupling built on $\flat$ pairs $\tilde\Xi$ with $\tilde\Xi^{\flat}$ rather than relating the two parts, and the pair's mass is linear and central.</p>
+<p>The two-sided display, $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_Li\vec v$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_Ri\vec v$ with $\vec v$ a unit real vector perpendicular to the declared axis, lands each line inside one value on both sides, the mass carrying the exchange, and the square is unchanged because $(i\vec v)^2=+1$.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Dirac equation is the chiral pair on one element of $\mathbb{B}$, with a left-multiplying gradient and a central mass coefficient $\nu_m=m$ that couples the two parts.</li>
+<li>Each part obeys the Klein–Gordon equation because the gradient's product with its conjugate is the scalar d'Alembertian, with no matrix square.</li>
+<li>The letters $L$ and $R$ are values returned by the test $\tilde X\vec e_z=\pm i\tilde X$, with products taking the value of the right factor and left multiplication keeping it.</li>
+<li>The one-sided pair is the definition, while the two-sided form with the conjugation and the direction $\vec e_z$ in its mass term is a change of variable that buys the Cauchy theory and the integral representation.</li>
+<li>The algebra's real structure $\flat$ has the shape of a Majorana pairing but is not the mass, and the equation needs no column, no anticommuting arrays, no state space, no projector and no Clifford algebra.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The biquaternionic Dirac equation is a chiral pair on one element of the algebra, with a left-multiplying gradient, a central mass coefficient $\nu_m=m$ and values read by a test rather than by idempotents, so no matrices, columns, projectors or Clifford algebra are needed and the algebra's real structure $\flat$ is not the mass.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The relativistic kinematics section, the explicit dictionary with conjugation in detail, the conjugation-free operator and its reality, the integral representation beyond the quoted result, the relationship to the legacy Pauli gamma formulation, the open questions, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the chiral pair in full; the unit argument for $\nu_m$ with the Compton wavelength; the massless decoupling; the Klein–Gordon derivation with $4\pi^2\nu_m^2$; the value rule and its three rules; the list of objects the reading does not use; the non-idempotent definition of the letters with $L(a)$ and $R(b)$; the chirality-as-side remark and $-iR_{\vec e_z}$; the helicity derivation with the idempotent and the right ideal; the superposition qualification; the left-multiplication limit; the one-sided/two-sided table with all six rows; the price of the dictionary; the harmonic amplitude equation and the Cauchy formula; the two projections with $\theta_{\mathrm{pwt}}$ and their difference from the values; the seven unnecessary objects; the full $\flat$ definition with its twist and sector signs; the not-the-mass statement; and the two-sided display with $(i\vec v)^2=+1$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

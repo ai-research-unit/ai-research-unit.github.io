@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Origin of g = 2 in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The gyromagnetic factor, defined by, is fixed as a ratio by the algebra: a convective configuration carries electromagnetic weight one and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-origin-of-g-2-in-biquaternionic-form-simplified"><strong>The Classical Origin of g = 2 in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-classical-origin-of-g-2-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The gyromagnetic factor $g$, defined by $\vec\mu=g\frac{ϙ}{2m}\vec S$, is fixed as a ratio by the algebra: a convective configuration carries electromagnetic weight one and rotational weight one, giving $g=1$, while an intrinsic configuration carries electromagnetic weight one and rotational weight one half — the rotor's double cover — giving $g=2$.</p>
+<p><strong>Symbols:</strong> $\vec\mu$ magnetic moment, $\vec S$ angular momentum, $\gamma$ gyromagnetic ratio, $g$ gyromagnetic factor, $ϙ$ charge, $m$ mass; $\rho_c,\rho_m$ charge and mass densities; $\mathcal M_{ij}$ the charge inertia tensor, $I_{ij}$ the mass inertia tensor; $\vec\omega$ angular velocity; $\vec j$ current density, $\vec r$ position; $g_\imath=-\frac12\vec e_\imath$ the half-unit generator; $\tilde u$ the rotation rotor, $\theta$ its angle; $\tilde S_{\Psi,k}$ the spin observable; $w_{\mathrm{U}(1)}$ electromagnetic weight, $w_{\mathrm{rot}}$ rotational weight; $h$ the action quantum, $\nu_m=m$ the mass wave number; $\mu_B$ the Bohr magneton; $a=(g-2)/2$ the anomaly, $\alpha$ the fine-structure constant.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-convective-theorem-gives-math27-and-only-proportional-densities-do">1. The convective theorem gives $g=1$, and only proportional densities do</h3>
+<p>A rigid rotor carries $\vec\mu=\frac12\mathcal M\vec\omega$ and $\vec L=I\vec\omega$, where the two inertia tensors are built from the same geometric kernel $r^{2}\delta_{ij}-r_ir_j$ and differ only in the density weighting it — so the whole classical problem is the comparison of two integrals. If $\rho_c=\frac{ϙ}{m}\rho_m$ then $\mathcal M=\frac{ϙ}{m}I$, $\vec\mu=\frac{ϙ}{2m}\vec L$, and $\gamma_{\mathrm{conv}}=\frac{ϙ}{2m}$, $g=1$: the classical theorem, independent of the body's shape. Otherwise $g$ is the ratio of the two inertia integrals; unit-radius, unit-charge, unit-mass axisymmetric bodies give the table below.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Charge distribution</th>
+<th>Mass distribution</th>
+<th>$\mathcal M_{zz}$</th>
+<th>$I_{zz}$</th>
+<th>$g=\mathcal M_{zz}/I_{zz}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>uniform sphere</td>
+<td>uniform sphere</td>
+<td>$2/5$</td>
+<td>$2/5$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>thin shell</td>
+<td>thin shell</td>
+<td>$2/3$</td>
+<td>$2/3$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>ring</td>
+<td>ring</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>shell</td>
+<td>uniform sphere</td>
+<td>$2/3$</td>
+<td>$2/5$</td>
+<td>$5/3$</td>
+</tr>
+<tr>
+<td>ring</td>
+<td>uniform sphere</td>
+<td>$1$</td>
+<td>$2/5$</td>
+<td>$5/2$</td>
+</tr>
+<tr>
+<td>uniform sphere</td>
+<td>thin shell</td>
+<td>$2/5$</td>
+<td>$2/3$</td>
+<td>$3/5$</td>
+</tr>
+<tr>
+<td>uniform sphere</td>
+<td>ring</td>
+<td>$2/5$</td>
+<td>$1$</td>
+<td>$2/5$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The mixed cases give rational values above or below one, and the largest, $5/2$, is not two.</p>
+<h3 id="2-convection-cannot-reach-math62-generically">2. Convection cannot reach $g=2$ generically</h3>
+<p>The convective condition is $\mathcal M_{zz}=2\frac{ϙ}{m}I_{zz}$ — one scalar condition for a given axis, a tensor condition in general — and a generic rigid body does not satisfy it. It is attainable by design: a body with charge on the equator and mass $5/8$ uniformly distributed through a sphere and $3/8$ on a thin shell satisfies it, since $I_{zz}=\frac12ma^{2}=\frac58(\frac25ma^{2})+\frac38(\frac23ma^{2})$, and $5/8$ is exact — but only by a distribution built to satisfy it. The physical reason is that intrinsic magnetism is not a convective current: the rotor's moment is the first spatial moment of $\rho_c\vec v$, and its ratio to the angular momentum is the ratio of the two inertia integrals, so no generic convective distribution gives two.</p>
+<h3 id="3-the-algebraic-factor-two-is-the-half-unit-and-the-double-cover">3. The algebraic factor two is the half-unit and the double cover</h3>
+<p>Rotation is generated by the quaternion units, and the generator acting on the intrinsic two-dimensional module is the half-unit $g_\imath=-\frac12\vec e_\imath$, with $[g_i,g_j]=-\epsilon_{\imath\jmath\ell}g_\imath$; a rotation is $\tilde u=\exp(\frac\theta2\sum_\imath\vec u_\imath\vec e_\imath)=\exp(-\theta\vec u_\imath g_\imath)$, and the spin observable $\tilde S_{\Psi,k}=-i\frac{1}{2\pi}g_\imath=\frac{1}{4\pi}i\vec e_\imath$ has eigenvalues $\pm\frac{1}{4\pi}$. The half in the generator is the half-integer weight of the spin. It is visible in the rotor as the double cover: $\tilde u(\theta,\vec u)=\cos\frac\theta2e_t+\sin\frac\theta2\sum_\imath\vec u_\imath\vec e_\imath$ satisfies $\tilde u(\theta+2\pi,\vec u)=-\tilde u(\theta,\vec u)$ and $\tilde u(\theta+4\pi,\vec u)=\tilde u(\theta,\vec u)$; a material vector is rotated by conjugation, the sign cancels, so a vector returns after $\theta=2\pi$ while the rotor needs $4\pi$. The electromagnetic coupling is the phase of the central $\mathrm U(1)$ generated by $i$ and gives weight one to both configurations; the rotational coupling is the phase of the rotor and gives weight one to a material configuration and one half to an intrinsic one. Hence $\frac{\mu}{L}=\frac{ϙ}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\mathrm{rot}}}$: for a convective configuration $w_{\mathrm{U}(1)}=1$, $w_{\mathrm{rot}}=1$, giving $g=1$; for an intrinsic one $w_{\mathrm{U}(1)}=1$, $w_{\mathrm{rot}}=\frac12$, so $\frac{\mu}{S}=\frac{ϙ}{2m}\cdot\frac{1}{1/2}=\frac{ϙ}{m}$ and $g=2$. The factor two is therefore not a dynamical coincidence of a distribution but the ratio of two weights, fixed by the double cover.</p>
+<h3 id="4-checks-the-magnitude-and-the-anomaly">4. Checks, the magnitude, and the anomaly</h3>
+<p>The same factor appears in the intrinsic coupling: with $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_\imath$ and $\vec B$, the product $\tilde S_{\Psi,k}B_\imath=\frac{1}{4\pi}i\vec B$ is the Hermitian element identified with the Pauli term $-\frac{ϙ1/\nu_m}{2}\boldsymbol\sigma\cdot\vec B$, and writing it as $-\vec\mu\cdot\vec B$ gives $\vec\mu=(\frac{ϙ}{m})\vec S$, hence $g=2$. The Landé vector model agrees: $g_{s_{\mathrm{tot}}}=1+\frac{s_{\mathrm{tot}}(s_{\mathrm{tot}}+1)+s(s+1)-l(l+1)}{2s_{\mathrm{tot}}(s_{\mathrm{tot}}+1)}$ gives $1$ for a pure orbital state ($s=0$, $s_{\mathrm{tot}}=l$) and $2$ for a pure spin state ($l=0$, $s_{\mathrm{tot}}=s=\frac12$, fraction $[3/4+3/4-0]/[2\cdot3/4]=1$). The relativistic route to the same number is the tree-level Dirac result: eliminating the small component leaves the Pauli term $-\frac{ϙ}{4\pi m}\boldsymbol\sigma\cdot\vec B\leftrightarrow-\frac{ϙ}{4\pi m}i\vec B$, whose comparison with $-\vec\mu\cdot\vec B$ gives $\vec\mu=(\frac{ϙ}{m})\vec S$; the coefficient $1/2m$ is produced by the elimination, not inserted, and the two-component structure is the double cover. The framework's value is $g=2$ exactly for any structureless spin-$\frac12$ configuration; the measured magnitude is $\lvert g_e\rvert=2.00231930436$ with $a=\frac{g-2}{2}=1.159652\times10^{-3}$, the anomaly being the one-loop Schwinger value $a\approx\alpha/2\pi=1.161410\times10^{-3}$ plus higher-order corrections. The anomaly is a radiative correction outside the classical algebra.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<p>It does not derive the magnitude of the moment: $g$ is fixed as a ratio, while the scale — one Bohr magneton $\mu_B=ec\frac{1}{4\pi\nu_{m_e}}$ — is imported, since it needs the $h$ the band lacks. It does not claim any convective distribution gives $g=2$: generically it does not, and the $5/8$ construction is built to satisfy the condition. It does not claim the anomaly: $g-2$ is a radiative correction outside the algebra. It does not claim $g=2$ for the electron alone: it holds for any structureless spin-$\frac12$ configuration. It does not claim a dynamical coincidence: the two is a ratio of weights fixed by the double cover.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A convective rigid rotor with proportional charge and mass densities has $g=1$ for any shape, and generic mixed distributions give rational values such as $5/3$ and $5/2$, never two.</li>
+<li>Convection reaches $g=2$ only by a designed distribution, such as $5/8$ uniform plus $3/8$ shell mass.</li>
+<li>The intrinsic generator is the half-unit $-\frac12\vec e_\imath$, whose half makes the rotor a double cover returning only after $4\pi$.</li>
+<li>The electromagnetic weight is one for both configurations while the rotational weight is one half for intrinsic ones, so $\mu/S=(ϙ/2m)\cdot2=ϙ/m$ and $g=2$.</li>
+<li>The Landé model, the Dirac elimination and the intrinsic coupling all confirm it, with $\lvert g_e\rvert=2.00231930436$ and the anomaly $1.159652\times10^{-3}$ outside the algebra.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>$g=2$ is not a property of any charge distribution but the ratio of the electromagnetic weight one to the rotational weight one half of an intrinsic configuration — the rotor's double cover — while a convective configuration has both weights one and $g=1$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full definitions and algebra of the moment and angular momentum; the commutator-algebra check in detail; the notation table and further reading; the summary's restatement; the historical commentary.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the convective theorem and the inertia-ratio table; the condition for $g=2$ and the $5/8$ construction; the half-unit, double cover, weights and ratio formula; the intrinsic coupling, Landé and Dirac checks; $\lvert g_e\rvert$, $a$ and the Schwinger value; every non-claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

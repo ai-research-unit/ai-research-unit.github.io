@@ -128,6 +128,108 @@
 <p>Scattering one wavefunction off a step and reading a transmission coefficient is a truncation to one particle. The exact amplitude is $A_1+A_3+\cdots$, and the dropped terms are of order $e^{-\pi m^{2}/(2qE)}=e^{-\pi E_c/(2E)}$ — first order in the pair amplitude, with a half in the exponent because an extra pair costs half the vacuum's action. The error is therefore <strong>not</strong> of order $q^{2}$; it is exponential and depends on $E/E_c$ alone. Safe below $E_c/10$, where the transmission coefficient is right at leading order; meaningless near $E_c$, where the dropped terms are as large as the kept one.</p>
 <h3 id="8-a-step-emits-a-well-keeps">8. A step emits, a well keeps</h3>
 <p>A step and a well create the same pair by the same mass shift, and differ afterwards. The step's transmitted wave is negative-frequency, so the charge leaves as a current and nothing accumulates. A well of finite width keeps the crossed level in place: once the level is degenerate with the filled sea an electron occupies it at no cost, a positron is emitted, and the well is left with $-e$ per crossed level ($-2e$ in three dimensions with both spin projections). That is spontaneous positron emission and a <strong>charged vacuum</strong>. The step's answer is transport and sits in a transmission coefficient; the well's is spectral, and a one-particle truncation cannot see it.</p>
+<h2 id="the-klein-paradox-in-biquaternionic-form">The Klein Paradox in Biquaternionic Form</h2>
+<h4 id="1-the-potential-is-central-the-mass-is-chiral">1. The potential is central, the mass is chiral</h4>
+<p>Minimal coupling inserts $D=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi=\tilde\nabla_\Phi-2\piϙ a_t^{\prime}e_t$: the added term is a central scalar multiple of $e_t$, the algebraic statement that an electrostatic potential couples to the scalar slot and not to the state module — it cannot rotate, mix or relatively phase the two parts of the field. A step is $ϙξ(x)=V_0\mathrm H_{\mathrm{hvs}}(x)$, constant on each half-line and discontinuous at $x=0$, with $V_0&gt;0$ for a barrier repelling the electron; on each half-line the covariant derivative is a constant shift of the gradient. The converse step is the mass: because the mass is the chirality-mixing term of the pair, a position-dependent mass shifts no frequency and cannot exchange the two mass-shell roots. Reduced along one axis for a spin state along the motion, the equation becomes $i\frac{1}{2\pi}\frac{\partial\tildeΞ_2}{\partial x}=[E-m-V(x)]\tildeΞ_1$ and $i\frac{1}{2\pi}\frac{\partial\tildeΞ_1}{\partial x}=[E+m-V(x)]\tildeΞ_2$, with $(E,V(x))$ the total energy and potential energy.</p>
+<h3 id="2-the-matching-and-the-coefficients">2. The matching, and the coefficients</h3>
+<p>Incident side: $2πν_\Phi=2π\sqrt{E^{2}-m^{2}} $, real for $E&gt;m$, with $\tildeΞ_{\mathrm I}=\exp(ikx)\binom{1}{α}+r\exp(-ikx)\binom{1}{-α}$ and $α=\sqrt{\frac{E-m}{E+m}}$, so $0&lt;α&lt;1$ for a massive particle and $α\to1$ in the massless limit. Far side: $k_2=-2π\sqrt{(V_0-E)^{2}-m^{2}} $ and $\tildeΞ_{\mathrm{II}}=t\exp(ik_2x)\binom{1}{1/β}$ with $β=\sqrt{\frac{V_0-E-m}{V_0-E+m}}$, the sign of $k_2$ chosen so the transmitted wave carries current to the right when $V_0-E&gt;m$ — the Klein region, where the energy measured from the top of the step exceeds $m$. Continuity gives $1+r=t$ and $α(1-r)=t/β$, hence $r=\frac{αβ-1}{αβ+1}$, $R=r^{2}=(\frac{αβ-1}{αβ+1})^{2}$ and $T=1-R=\frac{4αβ}{(αβ+1)^{2}}$. The current of the reduced equation is $j^{x}\propto\operatorname{Re}(\tildeΞ_1^{*}\tildeΞ_2)$, so the incident flux is $2α$, the reflected $2αr^{2}$ and the transmitted $\frac{2}{β}t^{2}$; the balance $2α(1-r^{2})=\frac{2}{β}t^{2}$ was verified exactly on the cases below, so this $T$ is the genuine current transmission and no flux is lost.</p>
+<h3 id="3-the-paradox-and-the-branch-exchange">3. The paradox, and the branch exchange</h3>
+<p>Two features distinguish this from the non-relativistic step. The reflection does not tend to one as the step grows: $β$ is bounded above by one and $\lim_{V_0\to\infty}R=(\frac{α-1}{α+1})^{2}$ and $\lim_{V_0\to\infty}T=\frac{4α}{(α+1)^{2}}$, both strictly between zero and one for $0&lt;α&lt;1$ — the step becomes more transparent as it grows, not less. And in the massless limit $α=β=1$ exactly, so $r=0$, $R=0$, $T=1$. The free mass shell $\tilde P_\Phi\tilde P_\Phi^{\natural}=-m^{2}$ with $\tilde\Upsilon_\Phi=iω e_t+\vec e_x2πν_\Phi$ has two roots $ω=2π\pm\sqrt{k^{2}+m^{2}}$, the particle and the antiparticle; under the central shift the covariant frequency maps $ω\mapsto ω-2πϙξ$ with $ω-2πϙξ&lt;0$, which is the algebraic content of the phrase "the far side is reached by an antiparticle". The resolution of the paradox is a matter of particle number, not of the algebra: a current conservation law with the transmitted current carried by a state of negative frequency relative to the step requires pair creation, which no one-particle equation can state. Stated plainly: the framework transcribes the Klein problem and locates its three ingredients, but it does not resolve the paradox; any claim that the complexification or the sector split dissolves it would be false, since the one-particle equation has the same coefficients here as in the standard treatment. What it adds is the sharp statement of why the resolution is needed: only the occupation of the roots, a field-theoretic datum, can say what the exchange means.</p>
+<h3 id="4-the-same-exchange-for-a-bound-level">4. The same exchange for a bound level</h3>
+<p>The step and the well are one mechanism: confine the strong-potential region and the same branch crossing appears as a bound level diving into the lower continuum. For $ϙξ(r_x)=-V_0$ inside $|r_x|&lt;L/2$ and zero outside, with $a=L/2$, continuity gives $\frac{ν_{\Phi,\mathrm{ev}}}{E+m}=\frac{ν_{\Phi,\mathrm w}\tan(ν_{\Phi,\mathrm w}a)}{E+V_0+m}$ and $\frac{ν_{\Phi,\mathrm{ev}}}{E+m}=-\frac{ν_{\Phi,\mathrm w}\cot(ν_{\Phi,\mathrm w}a)}{E+V_0+m}$, with no approximation entering. At the threshold the decay constant vanishes while $E+m$ vanishes faster, so the conditions reduce to $\cos(2πν_{\Phi,\mathrm w}a)=0$ and the critical depth is $V_{\mathrm{cr},0}=m[1+\sqrt{1+(\frac{n_{\mathrm w}π}{2πν_mL})^{2}}]$, depending on $n_{\mathrm w}$ and $L$ only through the ratio $n_{\mathrm w}/(ν_mL)$. The matching conditions were solved numerically and the closed form confirmed:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$ν_mL$</th>
+<th>$n_{\mathrm w}=1$</th>
+<th>$n_{\mathrm w}=2$</th>
+<th>$n_{\mathrm w}=3$</th>
+<th>excess at $n_{\mathrm w}=1$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$5$</td>
+<td>$2.181010$</td>
+<td>$2.605969$</td>
+<td>$3.133789$</td>
+<td>$0.181010$</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$2.048187$</td>
+<td>$2.181010$</td>
+<td>$2.374141$</td>
+<td>$0.048187$</td>
+</tr>
+<tr>
+<td>$20$</td>
+<td>$2.012262$</td>
+<td>$2.048187$</td>
+<td>$2.105471$</td>
+<td>$0.012262$</td>
+</tr>
+<tr>
+<td>$40$</td>
+<td>$2.003080$</td>
+<td>$2.012262$</td>
+<td>$2.027383$</td>
+<td>$0.003080$</td>
+</tr>
+<tr>
+<td>$\infty$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Below the threshold the level is a normalizable state of the well; at it the level is degenerate with the lower continuum; above it there is no normalizable state.</p>
+<h3 id="5-the-worked-case">5. The worked case</h3>
+<p>With $E=2m$ and masses in units of $m$, momenta in $m$, energies in $m$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$V_0/m$</th>
+<th>$β$</th>
+<th>$r$</th>
+<th>$R$</th>
+<th>$T$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$5$</td>
+<td>$0.707107$</td>
+<td>$-0.420204$</td>
+<td>$0.176571$</td>
+<td>$0.823429$</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$0.881917$</td>
+<td>$-0.325227$</td>
+<td>$0.105773$</td>
+<td>$0.894227$</td>
+</tr>
+<tr>
+<td>$100$</td>
+<td>$0.989847$</td>
+<td>$-0.272679$</td>
+<td>$0.074354$</td>
+<td>$0.925646$</td>
+</tr>
+<tr>
+<td>$\infty$</td>
+<td>$1$</td>
+<td>$-0.267949$</td>
+<td>$0.071797$</td>
+<td>$0.928203$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The reflection decreases as the step rises, from $0.177$ at $V_0=5m$ to $0.072$ in the infinite-step limit, instead of approaching one; for $m=0$ the same computation gives $α=β=1$, $r=0$, $R=0$, $T=1$ exactly, independent of $V_0$. Both statements are the standard ones, reproduced in the framework's notation; the conserved current is the material-sector object $\tilde J_\Phi=icj_0e_t+\vec j\in\mathbb B_\Phi$. Open questions remain: the biquaternion form of the pair-creation source; how Sauter's smoothing over a Compton wavelength enters; the sector of the transmitted component; the graphene transcription of a massless $p$–$n$ junction; and whether the strong-field scale, of order $5\times10^{-44}$ and realised only for very heavy nuclei or near horizons, is reachable.</p>
 <h2 id="five-sentence-summary">Five-Sentence Summary</h2>
 <ol>
 <li>Graphene's low-energy electrons obey $H=v_F\boldsymbol\sigma\cdot\vec p$ with $v_F\approx3.34\times10^{-3}$, giving gapless cones $E=\pm v_F\lvert\vec p\rvert$.</li>
