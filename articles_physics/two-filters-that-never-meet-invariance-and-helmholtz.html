@@ -226,7 +226,7 @@ $$</p>
 <h2 id="the-second-filter-is-group-blind">The Second Filter Is Group-Blind</h2>
 <p>The theorem's hypothesis mentions no group. Helmholtz's test is the self-adjointness of the equation's linearisation with respect to the $L^2$ pairing; the adjoint moves derivatives by integration by parts and flips signs, and nothing in that operation refers to a symmetry. The theorem holds for a mechanical equation in one variable and for a field equation in four, as §<em>The Three Conditions for a Second-Order System</em> states: "a field equation and a mechanical equation are graded by the same list."</p>
 <p>The corpus's proof of blindness is its own quoted failure. The damped oscillator fails condition 2 for every nonzero damping, and the viscous fluid is the field version of the same failure — one line, exact, and with no group anywhere in the neighbourhood. If a group were what decides existence, a viscous fluid would have to be described by some group's theory and would fail for a group reason. It is not, and it does not.</p>
-<p>The converse blindness is the sharper one. The same theorem passes for <strong>every carrier the corpus uses</strong> — spin $0$, $\tfrac12$ and $1$ at unit or at a constant local multiplier — and it passes regardless of which group, if any, gauges them. §<em>The Test</em> records the reason: the Dirac operator is not self-adjoint in the ordinary pairing and becomes so in the one weighted by $\gamma_{0}$, which is the $\bar{\tilde\Xi}$ of the Dirac density. The $\gamma_{0}$ is a multiplier, and a multiplier knows nothing about $\mathrm{SU}(3)$.</p>
+<p>The converse blindness is the sharper one. The same theorem passes for <strong>every carrier the corpus uses</strong> — spin $0$, $\tfrac12$ and $1$ at unit or at a constant local multiplier — and it passes regardless of which group, if any, gauges them. §<em>The Test</em> records the reason: the Dirac operator is not self-adjoint in the ordinary pairing and becomes so in the one weighted by $\mathbf{g}_{0}$, which is the $\bar{\tilde\Xi}$ of the Dirac density. The $\mathbf{g}_{0}\equiv iL_{e_t}R_{\vec e_x}$, the frame basis operator, is a multiplier, and a multiplier knows nothing about $\mathrm{SU}(3)$.</p>
 <p>So the second filter's output is one binary answer per equation, and the answer is the same across groups. That is the sense in which it "does not know about groups" — not that it is ignorant of symmetry, but that a change of group cannot change its verdict.</p>
 <h2 id="a-group-cannot-manufacture-a-density">A Group Cannot Manufacture a Density</h2>
 <p>The direction that does hold, and it is one-way. Invariance operates on candidates that are already densities. If no density's variation produces the equation — if the linearisation is not self-adjoint — then no group's invariance requirement can create one, because invariance is a condition <em>on</em> a density and not a construction <em>of</em> one.</p>
@@ -262,7 +262,7 @@ $$</p>
 <tr>
 <td>variational at a constant local multiplier</td>
 <td>a density exists; the pairing is weighted</td>
-<td>Dirac, with $\gamma_{0}$</td>
+<td>Dirac, with $\mathbf{g}_{0}$</td>
 </tr>
 <tr>
 <td>not variational at any local multiplier</td>
@@ -310,8 +310,8 @@ $$</p>
 <td>the ordinary calculus of variations on the density; the algebra supplies no new derivative, and the Helmholtz test is group-blind</td>
 </tr>
 <tr>
-<td>$\gamma_{0}$ as the Dirac case's multiplier</td>
-<td>$\tilde\Xi^{\dagger}\gamma_{0}=\bar{\tilde\Xi}$: the multiplier is the Dirac adjoint's own matrix, a constant local $\mu$</td>
+<td>$\mathbf{g}_{0}$ as the Dirac case's multiplier</td>
+<td>$\tilde\Xi^{\dagger}\mathbf{g}_{0}=\bar{\tilde\Xi}$: the multiplier is the Dirac adjoint's own matrix, a constant local $\mu$</td>
 </tr>
 <tr>
 <td>the damped oscillator's multiplier</td>
@@ -331,7 +331,7 @@ $$</p>
 <h2 id="summary">Summary</h2>
 <p>An equation is some action's Euler–Lagrange equation exactly when its linearisation is self-adjoint in the pairing of the fields, and for a second-order system that is three conditions on the coefficients: the mass matrix is symmetric, the first-order part is the total derivative of the mass matrix, and the algebraic part is a gradient up to the antisymmetric piece the first-order part may carry. The test is finite, local and checkable by differentiation. The damped oscillator fails the second condition for every nonzero damping, which is the exact content of <em>the viscous term has no action</em>; a multiplier $e^{\gamma t/m}$ repairs the algebraic damping at the price of an explicit time dependence, and a damping that is a spatial operator demands a nonlocal multiplier and therefore a nonlocal action. Rayleigh's function and viscosity are separated by exactly this difference.</p>
 <p>The corpus's criterion is Helmholtz's test at multiplier one and at one named coordinate, so it is strictly stronger, and three grades follow: unit multiplier, nonzero multiplier, no multiplier. The middle grade — variational, but not as that coordinate's momentum — is the one the criterion exists to exclude, and the theorem is what makes the criterion's failures meaningful.</p>
-<p>Invariance asks whether a term is allowed inside a density; Helmholtz asks whether an equation comes from any density at all. Different objects, different mathematics, different verdicts, and no constraint of either on the other. Helmholtz is group-blind: its hypothesis mentions no symmetry, its quoted failure has no group in it, and its verdict is the same for every carrier the corpus uses, with the Dirac case passing at a constant local multiplier that is $\gamma_{0}$. <strong>One interaction exists and is one-way</strong>: invariance selects a subspace of densities, Helmholtz characterises their image, and narrowing the domain cannot enlarge the image.</p>
+<p>Invariance asks whether a term is allowed inside a density; Helmholtz asks whether an equation comes from any density at all. Different objects, different mathematics, different verdicts, and no constraint of either on the other. Helmholtz is group-blind: its hypothesis mentions no symmetry, its quoted failure has no group in it, and its verdict is the same for every carrier the corpus uses, with the Dirac case passing at a constant local multiplier that is $\mathbf{g}_{0}$. <strong>One interaction exists and is one-way</strong>: invariance selects a subspace of densities, Helmholtz characterises their image, and narrowing the domain cannot enlarge the image.</p>
 <p>Passing Helmholtz does not mean an admitted term exists. A massless abelian vector passes and its kernel is non-invertible; that is gauge degeneracy, repaired by adding a term, where a non-variational equation is repaired by nothing. The four grades — unit multiplier invertible, variational-not-invertible, constant multiplier, not variational — must be kept apart, and only the last is Helmholtz's veto.</p>
 <p>The composition runs: carrier, pairing, count, invariance, residue, Helmholtz. Each filter's domain is supplied by the one before, and the last asks its question of the output — which is why existence, which sounds like the first question, is asked last. The theorem fixes no sign, no normalisation, no stability and no single-history reading of dissipation; it fixes which equations can be varied, and that is the question the corpus's criterion asks.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -368,8 +368,8 @@ $$</p>
 <td>Rayleigh's dissipation function; its force is $\partial\mathcal R/\partial\dot\xi$</td>
 </tr>
 <tr>
-<td>$\gamma_{0}$</td>
-<td>The Dirac multiplier; $\tilde\Xi^\dagger\gamma_{0}=\bar{\tilde\Xi}$</td>
+<td>$\mathbf{g}_{0}$</td>
+<td>The Dirac multiplier; $\tilde\Xi^\dagger\mathbf{g}_{0}=\bar{\tilde\Xi}$</td>
 </tr>
 <tr>
 <td>$\mathcal D$, $\mathcal E$</td>
