@@ -52,7 +52,7 @@ The statement is exact and is worth one paragraph, because it is what makes the 
 
 ### The two actions of the unit-norm group
 
-A unit-norm biquaternion is a Lorentz rotor. The general Lorentz rotor is $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; its two factors are the boost, with the rapidity $\theta_{\mathrm{rpd}}$ real below $c$, and the rotation, with $\theta_{\mathrm{axr}}$ the rotation angle,
+A unit-norm biquaternion is a Lorentz rotor. The general Lorentz rotor is $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; its two factors are the boost, with the rapidity $\theta_{\mathrm{rpd}}$ real, below one, and the rotation, with $\theta_{\mathrm{axr}}$ the rotation angle,
 $$
 \tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b} \quad(\text{boost}), \qquad
 \tilde u_{\mathrm r} = \cos\frac{\theta_{\mathrm{axr}}}{2}\,e_t + \sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm r} \quad(\text{rotation}),
@@ -216,7 +216,7 @@ The congruence is nevertheless the correct action on the spinor ray and on the p
 
 ### The little group as a stabilizer
 
-Let the particle have four-velocity $\tilde{V}_{\Phi}$, a future-directed timelike element of $\mathbb{B}_{\Phi}$ normalized by $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$. Its **little group** is the subgroup of $SL(2,\mathbb{C})$ that fixes it,
+Let the particle have four-velocity $\tilde{V}_{\Phi}$, a future-directed timelike element of $\mathbb{B}_{\Phi}$ normalized by $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$. Its **little group** is the subgroup of $SL(2,\mathbb{C})$ that fixes it,
 $$
 \mathrm{Little}(\tilde{V}_{\Phi}) = \bigl\{\tilde U : \tilde U\tilde{V}_{\Phi}\tilde U^{*} = \tilde{V}_{\Phi}\bigr\}.
 $$
@@ -270,7 +270,7 @@ The frame dependence of everything that follows enters through the momentum argu
 $$
 \tilde{S}_{\Psi,k} =\frac{1}{4\pi}\,i \vec e_{\imath} , \qquad [\tilde{S}_{\Psi,j},\tilde{S}_{\Psi,k}] =i\,\frac{1}{2\pi}\,\epsilon_{j\imath l}\,\tilde{S}_{\Psi,l},
 $$
-and the Born pairing $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$. The four-momentum is the material element $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}\in\mathbb{B}_{\Phi}$, with $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}\,c^{2}$; it is not an observable but the frame datum that labels which little-group qubit is in question.
+and the Born pairing $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})$. The four-momentum is the material element $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}\in\mathbb{B}_{\Phi}$, with $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}$; it is not an observable but the frame datum that labels which little-group qubit is in question.
 
 **Generators.** The generators of the two transformation groups lie in the two sectors. The rotation generators are the scalar-free anti-Hermitian elements, the pure vectors
 $$
@@ -313,7 +313,7 @@ which fixes the rest four-velocity, is a unit real quaternion, and acts on the B
 | $z = u_x/u_t$ | Möbius coordinate on the pure-state sphere $\mathbb{CP}^1$ |
 | $\tilde{\mathcal L}_{\Phi}(u) = i\mathsf{M}_2^{-1}(|u\rangle\langle u|)$ | Future null four-vector of a pure state, $\langle\tilde{\mathcal L}_{\Phi}\rangle_{\natural} = 0$ |
 | $\vec u_p = -\vec u_s$ | Null direction opposite the Bloch direction |
-| $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ |
+| $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$ |
 | $\mathrm{Little}(\tilde{V}_{\Phi})$ | Stabilizer of $\tilde{V}_{\Phi}$: $\mathrm{U}(2)$ massive, $E(2)$ massless |
 | $\tilde U_{\mathrm{lor},\tilde{V}_{\Phi}}$ | Standard boost carrying $\tilde{V}_{\Phi}$ to rest |
 | $\tilde U_{\mathrm{Wig}}(\tilde U_{\mathrm{lor}},\tilde{V}_{\Phi}) = \tilde U_{\mathrm{lor},\tilde{V}_{\Phi,2}}\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor},\tilde{V}_{\Phi}}{}^{-1}$ | Wigner rotation, $\in SU(2)$ |

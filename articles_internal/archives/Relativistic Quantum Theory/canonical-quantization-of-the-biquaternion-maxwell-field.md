@@ -24,7 +24,7 @@ The article is organized as follows. The next section fixes the natural variable
 The classical theory of the companion article is one equation for one object:
 
 $$
-\boxed{\;\tilde\nabla_\Phi\tilde{F}=-Z\,\tilde{J}_{\Phi},\qquad \tilde{F}=i\vec E-c\vec B,\qquad \tilde J_{\Phi}=ic\rho\,e_t+\vec J\;}.
+\boxed{\;\tilde\nabla_\Phi\tilde{F}=-Z\,\tilde{J}_{\Phi},\qquad \tilde{F}=i\vec E-\vec B,\qquad \tilde J_{\Phi}=ic\rho\,e_t+\vec J\;}.
 $$
 
 The field strength $\tilde{F}$ is a biquaternion with vanishing scalar part. It is **invariant**, and it is the object that the equation is written for. This is what it means to say that the field strength is the natural variable of the biquaternionic formulation. Two properties make it natural, and both are worth recording before the difficulty is described.
@@ -38,7 +38,7 @@ $$
 $$
 where $R_0$ and $\vec R$ are the scalar and vector parts of $-Z\,\tilde J_{\Phi}$.
 
-Because $\vec E$ is the imaginary part of $\vec F$ and $-c\vec B$ is its real part, the real part of $\mathrm{div}\,\vec F=R_0$ is $\mathrm{div}\,\vec B=0$, the imaginary part is Gauss's law $\mathrm{div}(\epsilon\vec E)=\rho$, and the vector equation reproduces Faraday's law from its imaginary part and the Ampère–Maxwell law from its real part. A single complex equation thus contains all four Maxwell equations, with the field's own complex structure doing the bookkeeping. This is the cleanest expression of why the biquaternion formulation prefers $\tilde{F}$.
+Because $\vec E$ is the imaginary part of $\vec F$ and $-\vec B$ is its real part, the real part of $\mathrm{div}\,\vec F=R_0$ is $\mathrm{div}\,\vec B=0$, the imaginary part is Gauss's law $\mathrm{div}(\epsilon\vec E)=\rho$, and the vector equation reproduces Faraday's law from its imaginary part and the Ampère–Maxwell law from its real part. A single complex equation thus contains all four Maxwell equations, with the field's own complex structure doing the bookkeeping. This is the cleanest expression of why the biquaternion formulation prefers $\tilde{F}$.
 
 The difficulty is that **none of this gives a canonical structure**. Canonical quantization needs a Lagrangian, a field, and a momentum conjugate to it, and the two are paired by the Legendre transform. The first-order equation $\tilde\nabla_\Phi\tilde{F}=-Z\,\tilde{J}_{\Phi}$ has no momentum conjugate to $\tilde{F}$: it is a first-order equation, and one cannot perform a Legendre transform on it directly. Worse, there is no local Lagrangian in four dimensions whose Euler–Lagrange equation is the first-order Maxwell system when $\tilde{F}$ is the only field. A polynomial invariant built from $\tilde{F}$ alone, such as the biquaternion norm $\tilde{F}\tilde{F}^{\natural}$, has an algebraic variation and gives $\tilde{F}=0$ rather than the field equation; a Lagrangian built from derivatives of $\tilde{F}$ gives a higher-derivative equation. The two homogeneous Maxwell equations that $\tilde\nabla_\Phi\tilde{F}=0$ encodes are, on the potential, the **Bianchi identity** $\tilde{F}=(\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}-\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$; they are not equations of motion. To vary $\tilde{F}$ into the field equation one must impose that identity as a constraint, and the multiplier one introduces for it is precisely the potential. This is worked out in the next section.
 
@@ -162,7 +162,7 @@ A_{\imath}(x)=\int\!d^{3}\nu_{\Phi}A_{\mathrm{mode},m}\sum_{r=0}^{3}
 +\epsilon^{(r)*}_{\imath}(2\pi\vec\nu_\Phi)\,a_{\mathrm{fop},r}^{\dagger}(2\pi\vec\nu_\Phi)\,\exp(+ik\cdot x)\right],
 $$
 
-where $A_{\mathrm{mode},m}^{2}=\frac{c}{2\omega_{\mathrm{mode},m}}$, a length: the mode amplitude is named through its square, because a root of a frequency is a half power of the base units, and $\omega_{\mathrm{mode},m}=c\lvert2\pi\vec\nu_\Phi\rvert$ an angular frequency for the massless field, $k\cdot x=2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)-\omega_{\mathrm{mode},m} r'_t/c$, and with polarization vectors normalized as $\langle\epsilon^{(r)},\epsilon^{(s)}\rangle_{\natural}=\sigma_{\mathrm{met},r}\delta_{rs}$, where $(\sigma_{\mathrm{met},0},\sigma_{\mathrm{met},1},\sigma_{\mathrm{met},2},\sigma_{\mathrm{met},3})=(-1,+1,+1,+1)$, the one minus being the square of the $i$ that the time coefficient carries, $Q_t=i q'_t$, and the natural form on the four units $e_t,\vec e_x,\vec e_y,\vec e_z$ being $\delta_{\imath\jmath}$. The mode operators carry the corresponding commutators,
+where $A_{\mathrm{mode},m}^{2}=\frac{1}{2\omega_{\mathrm{mode},m}}$, a length: the mode amplitude is named through its square, because a root of a frequency is a half power of the base units, and $\omega_{\mathrm{mode},m}=\lvert2\pi\vec\nu_\Phi\rvert$ an angular frequency for the massless field, $k\cdot x=2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)-\omega_{\mathrm{mode},m} r'_t$, and with polarization vectors normalized as $\langle\epsilon^{(r)},\epsilon^{(s)}\rangle_{\natural}=\sigma_{\mathrm{met},r}\delta_{rs}$, where $(\sigma_{\mathrm{met},0},\sigma_{\mathrm{met},1},\sigma_{\mathrm{met},2},\sigma_{\mathrm{met},3})=(-1,+1,+1,+1)$, the one minus being the square of the $i$ that the time coefficient carries, $Q_t=i q'_t$, and the natural form on the four units $e_t,\vec e_x,\vec e_y,\vec e_z$ being $\delta_{\imath\jmath}$. The mode operators carry the corresponding commutators,
 
 $$
 \boxed{\;\big[a_{\mathrm{fop},r}(\vec\nu_\Phi),a_{\mathrm{fop},s}^{\dagger}(\vec\nu_2)\big]
@@ -218,7 +218,7 @@ $$
 \big[a_{\mathrm{fop}}(\vec\nu_\Phi),a_{\mathrm{fop}}^{\dagger}(\vec\nu_2)\big]=\delta^{(3)}(\vec\nu_\Phi-\vec\nu_2),
 $$
 
-with dispersion $\omega_{\mathrm{mode},m}=c\sqrt{4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_m^{2}}$. Its Fock space has positive-definite norm, there is no constraint, and no fixing condition has to be imposed: the Legendre transform is regular. The massless scalar field has one mode. The photon has **two** physical transverse modes and reaches them only after the two unphysical modes — the timelike and the longitudinal — have been removed by a subsidiary condition. The photon is not a scalar particle with an extra label; the reduction from four components to two is performed by the structure, and that structure is what the algebra does not fix. If the connection is given a mass, as in the Proca theory, the redundancy is absent, the constraint structure changes, and a third (longitudinal) polarization becomes physical — which shows that the two-polarization count is a consequence of the local symmetry, not of the number of field components.
+with dispersion $\omega_{\mathrm{mode},m}=\sqrt{4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_m^{2}}$. Its Fock space has positive-definite norm, there is no constraint, and no fixing condition has to be imposed: the Legendre transform is regular. The massless scalar field has one mode. The photon has **two** physical transverse modes and reaches them only after the two unphysical modes — the timelike and the longitudinal — have been removed by a subsidiary condition. The photon is not a scalar particle with an extra label; the reduction from four components to two is performed by the structure, and that structure is what the algebra does not fix. If the connection is given a mass, as in the Proca theory, the redundancy is absent, the constraint structure changes, and a third (longitudinal) polarization becomes physical — which shows that the two-polarization count is a consequence of the local symmetry, not of the number of field components.
 
 ## Comparison with the Dirac Case
 
@@ -247,7 +247,7 @@ The verdict is therefore not a ranking. **Maxwell is a transcription of standard
 
 ## Summary
 
-The biquaternion Maxwell equation $\tilde\nabla_\Phi\tilde{F}=-Z\,\tilde{J}_{\Phi}$ is first order, and its natural variable $\tilde{F}=i\vec E-c\vec B$ is invariant; its real and imaginary parts separate the homogeneous and the inhomogeneous Maxwell equations. But $\tilde{F}$ has no canonical partner, and no local Lagrangian in four dimensions produces the field equation by varying $\tilde{F}$ alone. Canonical quantization must therefore return to the potential $\tilde{A}_{\Phi}$, and with it the redundancy $\tilde{A}_{\Phi,2}=\tilde{A}_{\Phi}-\tilde\nabla_\Phi\Gamma$, whose field is $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ with $S_2=S-\Box_\Phi\Gamma$.
+The biquaternion Maxwell equation $\tilde\nabla_\Phi\tilde{F}=-Z\,\tilde{J}_{\Phi}$ is first order, and its natural variable $\tilde{F}=i\vec E-\vec B$ is invariant; its real and imaginary parts separate the homogeneous and the inhomogeneous Maxwell equations. But $\tilde{F}$ has no canonical partner, and no local Lagrangian in four dimensions produces the field equation by varying $\tilde{F}$ alone. Canonical quantization must therefore return to the potential $\tilde{A}_{\Phi}$, and with it the redundancy $\tilde{A}_{\Phi,2}=\tilde{A}_{\Phi}-\tilde\nabla_\Phi\Gamma$, whose field is $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ with $S_2=S-\Box_\Phi\Gamma$.
 
 The Legendre transform is singular. The conjugate momenta are $\pi_{\imath}=-F_{t\imath}$, so $\pi_0\approx0$ is primary and Gauss's law $\mathrm{div}\,\vec\pi\approx0$ is secondary; both are **first class** and generate local transformations. The phase-space count $8-2\times2=4$ gives two field degrees of freedom. In the notation of the companion articles the constraints are $\mathrm{Sc}(\tilde\pi_{\mathrm{id}})\approx0$ and $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde\pi_{\mathrm{id}})\approx0$, the same scalar-part shape as the charge-conservation condition $Z\,\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi})=0$.
 
@@ -268,7 +268,7 @@ The extension is a transcription of standard canonical quantization into the fra
 | $(\tilde\nabla_\Phi)^{\natural}$ | Quaternion-conjugate gradient |
 | $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$ | d'Alembertian |
 | $\tilde{A}_{\Phi}=i\,a'_t\,e_t+\vec A$ | Potential biquaternion (in $\mathbb{B}_{\Phi}$) |
-| $\tilde{F}=i\vec E-c\vec B$ | Field-strength biquaternion (vanishing scalar part) |
+| $\tilde{F}=i\vec E-\vec B$ | Field-strength biquaternion (vanishing scalar part) |
 | $\tilde J_{\Phi}=ic\rho\,e_t+\vec J$ | Four-current; the source enters as $Z\,\tilde J_{\Phi}$ |
 | $\tilde\nabla_\Phi\tilde{F}=-Z\,\tilde{J}_{\Phi}$ | Biquaternionic Maxwell equation |
 | $\Gamma$ | Phase function, $\tilde{A}_{\Phi,2}=\tilde{A}_{\Phi}-\tilde\nabla_\Phi\Gamma$ |

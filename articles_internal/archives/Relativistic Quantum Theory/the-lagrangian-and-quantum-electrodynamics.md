@@ -19,7 +19,7 @@ $$
 \tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,q\tilde A_\Phi ,
 $$
 
-with $q$ the electron's charge, $q=-e<0$ in the corpus's convention, and with $\tilde A_\Phi$ central so that the derivative multiplies from either side without a choice. The field strength is $\tilde F=c\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)$ and the field term is $\tfrac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)$, exactly as in the Maxwell article. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ for the matter and $\mathrm{Re}\,\mathrm{Sc}(\cdot\,\cdot)$ for the field; the measure is $\mathrm{d}^{4}r$; $\nu_m=mc$.
+with $q$ the electron's charge, $q=-e<0$ in the corpus's convention, and with $\tilde A_\Phi$ central so that the derivative multiplies from either side without a choice. The field strength is $\tilde F=\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)$ and the field term is $\tfrac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)$, exactly as in the Maxwell article. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ for the matter and $\mathrm{Re}\,\mathrm{Sc}(\cdot\,\cdot)$ for the field; the measure is $\mathrm{d}^{4}r$; $\nu_m=m$.
 
 ## The Action in Element Form
 
@@ -141,7 +141,7 @@ $$
 | $\rho_{\mathrm{chg}}$ | Charge density, $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ |
 | $J_{\imath},\ J_{t},\ \vec J$ | Vector current and its components |
 | $\vec v$ | Fixed spin direction of the mass bilinear |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $S,\ \mathcal{L}$ | Action and Lagrangian density |
 
 ## Further Reading

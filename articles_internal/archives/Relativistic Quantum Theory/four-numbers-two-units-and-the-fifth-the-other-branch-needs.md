@@ -7,7 +7,7 @@
 
 **The question.** How many numbers does the model have? Four different articles in the corpus answer with four different counts — four, four, four and five — and a reader who puts them side by side concludes that the corpus contradicts itself. It does not. The counts are different because the *branches* are different, and each branch deletes one number from a common inventory.
 
-**The answer.** The functional of 1.1 has **five** numbers that multiply rows: $m_{1/2}$, $m_0$, $q$, $\varpi_{\mathrm{cpl}}$, and — in the other branch — $m_1$. It has **two** units that multiply no row: $h$ and $c$. This branch, the massless one, prints four numbers because it sets $m_1=0$; the massive branch prints four because it sets $\varpi_{\mathrm{cpl}}=0$ (a massive vector already has a longitudinal mode, and a quartic is not what that branch is testing). The parent article prints four because it does both. Five is printed nowhere because no branch keeps both.
+**The answer.** The functional of 1.1 has **five** numbers that multiply rows: $m_{1/2}$, $m_0$, $q$, $\varpi_{\mathrm{cpl}}$, and — in the other branch — $m_1$. It has **two** conventions that multiply no row: $h$ and the unit speed, the latter fixed at one. This branch, the massless one, prints four numbers because it sets $m_1=0$; the massive branch prints four because it sets $\varpi_{\mathrm{cpl}}=0$ (a massive vector already has a longitudinal mode, and a quartic is not what that branch is testing). The parent article prints four because it does both. Five is printed nowhere because no branch keeps both.
 
 **Why this article is needed.** The count is not bookkeeping. Each number is one measurement, each measurement is one renormalisation condition, and the count of parameters is the count of things the theory cannot predict. A reader who thinks the model has three numbers will believe it predicts more than it does; a reader who thinks it has six will believe it predicts less. The census is the first thing an honest reader needs.
 
@@ -19,7 +19,7 @@
 
 **Why the test is the right one.** A parameter is a degree of freedom of the theory: it is what an experiment measures and what the theory cannot derive. A unit is a choice of ruler: it is what a convention fixes and what no experiment measures. The distinction is exactly the distinction between "a number in the action" and "a number in the units", and it is operational rather than verbal.
 
-**How to apply it.** Take the coefficient, ask whether the functional multiplies a field monomial by it. If yes, it is a parameter. If the number appears only in the relation between the action and the exponent — in $e^{iS}$, in $c$ inside $\tilde F$ — it is a unit, because no field monomial carries it.
+**How to apply it.** Take the coefficient, ask whether the functional multiplies a field monomial by it. If yes, it is a parameter. If the number appears only in the relation between the action and the exponent — in $e^{iS}$, in the unit speed inside $\tilde F$ — it is a convention, because no field monomial carries it.
 
 **The one subtlety.** A number can multiply a row *and* be fixed by a convention. The gauge parameter $\xi$ is the example: it multiplies a row of the *gauge-fixed* functional, but physical amplitudes do not depend on it. The census below counts parameters of the *unfixed* functional, where $\xi$ does not appear at all, and 3.8 treats $\xi$'s disappearance as its own theorem. So $\xi$ is neither a parameter nor a unit here; it is a gauge artefact, and the census is stated on the unfixed functional to keep it out.
 
@@ -43,13 +43,13 @@
 
 ## The Two Units
 
-**Why $h$ is a unit.** $h$ appears in the exponent $e^{iS}$ and in the covariant derivative's coefficient $2\pi q$. Neither appearance is a row: the exponent is the definition of the path integral, and the derivative's coefficient is a normalisation fixed by the requirement that the phase advance by $2\pi$ when the line integral equals $h/q$. Change $h$ and every mass frequency $\nu=mc$ changes, but no ratio of masses changes, and no observable changes. That is the definition of a unit.
+**Why $h$ is a unit.** $h$ appears in the exponent $e^{iS}$ and in the covariant derivative's coefficient $2\pi q$. Neither appearance is a row: the exponent is the definition of the path integral, and the derivative's coefficient is a normalisation fixed by the requirement that the phase advance by $2\pi$ when the line integral equals $h/q$. Change $h$ and every mass frequency $\nu=m$ changes, but no ratio of masses changes, and no observable changes. That is the definition of a unit.
 
-**Why $c$ is a unit.** $c$ appears inside $\tilde F=c\,\mathrm{Vect}(\ldots)$ and in the relation between the time and space units. It multiplies no monomial's coefficient: $\tilde F\tilde F^{\natural}$ is $c^{2}$ times a bilinear, and the $c^{2}$ is absorbed into the definition of the electric field's units. Change $c$ and every length is relabelled in time units; no ratio changes.
+**Why the unit speed is a convention.** It appears inside $\tilde F=\mathrm{Vect}(\ldots)$ and in the relation between the time and space units. It multiplies no monomial's coefficient: $\tilde F\tilde F^{\natural}$ is a bilinear, and the unit speed is absorbed into the definition of the electric field's units. It is fixed at one, so it cannot be varied; no ratio depends on it.
 
-**Why the count of units is two and not more.** The corpus's units are the ones needed to make the four coordinates one object and the action dimensionless: one for time against space, one for action against energy. A third unit — a mass unit, say — would be redundant, because the frequencies $\nu_m$ already carry mass in inverse-length units. The reduction to two is the corpus's own, and it is what makes the four coordinates of $\mathbb{B}$ commensurable.
+**Why the count of units is two and not more.** The corpus's units are the ones needed to make the four coordinates one object and the action dimensionless: one for time against space — fixed at one in original Planck units — and one for action against energy. A third unit — a mass unit, say — would be redundant, because the frequencies $\nu_m$ already carry mass in inverse-length units. The reduction to two is the corpus's own, and it is what makes the four coordinates of $\mathbb{B}$ commensurable.
 
-**What would make a unit a parameter.** If the functional contained a row whose coefficient were $h$ or $c$ — a term $\lambda h\,\tilde\Xi^{4}$ with $\lambda$ dimensionless, say — then $h$ would multiply that row and the census would have to count the pair $(\lambda,h)$ as one parameter. The functional does not contain such a row, which is why the two constants stay units.
+**What would make a unit a parameter.** If the functional contained a row whose coefficient were $h$ or the unit speed — a term $\lambda h\,\tilde\Xi^{4}$ with $\lambda$ dimensionless, say — then $h$ would multiply that row and the census would have to count the pair $(\lambda,h)$ as one parameter. The functional does not contain such a row, which is why the two constants stay units.
 
 ## The Three Published Counts
 
@@ -73,7 +73,7 @@
 
 ## The Ratios, and What Is Genuinely Predicted
 
-**The dimensionless content.** With two units, the four parameters produce two dimensionless ratios — $m_0/m_{1/2}$ and $\varpi_{\mathrm{cpl}}h^{2}/(m_{1/2}^{2}c^{2})$, in the corpus's units. Everything else the model says is a function of those two ratios and of $q$.
+**The dimensionless content.** With two units, the four parameters produce two dimensionless ratios — $m_0/m_{1/2}$ and $\varpi_{\mathrm{cpl}}h^{2}/m_{1/2}^{2}$, in the corpus's units. Everything else the model says is a function of those two ratios and of $q$.
 
 **What the corpus's nineteen-parameter comparison means.** The corpus's *Eighteen Parameters of the Standard Model* counts the display's parameters and finds nineteen. The difference — nineteen against four — is the quantitative statement of the category's scope. It is not that the model is simpler and therefore better; it is that the model is a *corner*, and a corner has fewer rows.
 
@@ -87,17 +87,17 @@
 
 **Step three: read the quartic.** The term $\varpi_{\mathrm{cpl}}(\tilde\Xi^{\natural}\tilde\Xi)^{2}$ has a coupling with dimension zero and no derivative. It is a number, and it is the fourth.
 
-**Step four: count the units.** The speed $c$ converts time to length; the action unit $h$ converts the phase to a number. Both are units in the sense that changing them rescales every quantity, and neither is a prediction.
+**Step four: count the units.** The unit speed converts time to length and is fixed at one; the action unit $h$ converts the phase to a number. Neither is a prediction.
 
 **Step five: count the branch's addition.** The Proca branch's mass $m_1$ is a fifth number, and it is the one the massless decision removes. The count is therefore four in the taken branch and five in the other, and the difference is the decision's content.
 
-**Step six: check the dimensions.** The four numbers plus two units have dimensions: $[q]=0$, $[h]=$ action, $[c]=$ velocity, $[m]=$ mass, $[\varpi]=0$. Every term of the functional is a product of these with the fields' canonical dimensions, and the check is that every term has dimension four.
+**Step six: check the dimensions.** The four numbers plus two units have dimensions: $[q]=0$, $[h]=$ action, $[m]=$ mass, $[\varpi]=0$. Every term of the functional is a product of these with the fields' canonical dimensions, and the check is that every term has dimension four.
 
 **Why the count is not five in this branch.** Because a fifth number would need a fifth structure, and the structure — the vector mass — is excluded by the gauge symmetry. The exclusion is 1.1's, and the count is its arithmetic.
 
 ## Objections
 
-**"Why is $q$ not a unit?"** Because it multiplies a field and a derivative and its value is what an experiment measures. A unit is a convention for expressing measurements; a charge is a measurement. The distinction is the same one that separates $c$ from a velocity.
+**"Why is $q$ not a unit?"** Because it multiplies a field and a derivative and its value is what an experiment measures. A unit is a convention for expressing measurements; a charge is a measurement. The distinction is the same one that separates the unit speed from a velocity.
 
 **"Why is $\varpi_{\mathrm{cpl}}$ counted if it is unmeasurable?"** Because the count is of the functional's structure and not of the experiment's reach. A parameter can be unmeasurable and still be a parameter; the article's count is structural, and 1.2's note about its unmeasurability is a separate remark.
 
@@ -153,7 +153,7 @@ Five numbers multiply rows — two masses, one charge, one quartic, one vector m
 | $\varpi_{\mathrm{cpl}}$ | quartic coupling | parameter, dimension $(\text{field})^{-2}(\text{length})^{-4}$ |
 | $m_1$ | vector mass | parameter of the other branch |
 | $h$ | action quantum | unit |
-| $c$ | speed of light | unit |
+| unit speed | fixed at one | convention |
 | $\xi$ | gauge parameter | neither: a gauge artefact |
 
 ## Further Reading

@@ -85,7 +85,7 @@ $$
 P(p)^2=p_0^2-\vec p^2,
 $$
 
-and the mass-shell condition is $P(p)^2=m^{2}c^{2}$, that is $p_0^2-\vec p^{\,2}=m^{2}c^{2}$.
+and the mass-shell condition is $P(p)^2=m^{2}$, that is $p_0^2-\vec p^{\,2}=m^{2}$.
 
 ### The two Dirac equations of the external states
 
@@ -99,7 +99,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-with $\tilde\nabla_\Phi$ the biquaternionic gradient and $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate. At $m=0$ the two lines decouple into the two Weyl equations $\tilde\nabla_\Phi\tilde{Ξ}_{R}=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=0$, one for each value read by the test. The mass is the only term that relates the two parts. Both gradients act from the left, so this pair is **one-sided**. The electron state is the element $\tilde u(p)$ and the positron state the element $\tilde v(k)$; charge conjugation $\mathcal C$ pairs each with its conjugate. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+with $\tilde\nabla_\Phi$ the biquaternionic gradient and $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate. At $m=0$ the two lines decouple into the two Weyl equations $\tilde\nabla_\Phi\tilde{Ξ}_{R}=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=0$, one for each value read by the test. The mass is the only term that relates the two parts. Both gradients act from the left, so this pair is **one-sided**. The electron state is the element $\tilde u(p)$ and the positron state the element $\tilde v(k)$; charge conjugation $\mathcal C$ pairs each with its conjugate. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 **The two-sided form.** Read on the whole algebra rather than one-sidedly, the same physics is the single equation
 
@@ -138,7 +138,7 @@ with $a$ the element of the outgoing line and $b$ that of the incoming one. The 
 Two currents contract with the sign vector,
 
 $$
-J(a,b)\cdot J(c,d)=\sum_{\imath\in\{t,1,2,3\}}\varepsilon_{\imath}\,J_{\imath}(a,b)\,J_{\imath}(c,d),
+J(p_1,p_2)\cdot J(p_3,p_4)=\sum_{\imath\in\{t,1,2,3\}}\varepsilon_{\imath}\,J_{\imath}(p_1,p_2)\,J_{\imath}(p_3,p_4),
 \qquad \varepsilon=(1,-1,-1,-1),
 $$
 
@@ -387,7 +387,7 @@ In the biquaternion framework the amplitude is the contraction of material-secto
 | $\mathsf{V}_{\mathrm{vol}}: X\mapsto -iX\vec e_z$ | Volume basis operator of the frame |
 | $P(p): X\mapsto p_0iX\vec e_x-\sum_{\imath\in\{x,y,z\}} p_{\imath} i\vec e_{\imath} X\vec e_y$ | Momentum basis operator; $P(p)^2=p_0^2-\vec p^2$ |
 | $J_{\imath}(a,b)$ | Current of a line, $J_t=\mathrm{Sc}(a^*b)$, $J_{\imath}=\mathrm{Sc}(a^*\vec e_{\imath} b\vec e_z)$ |
-| $J(a,b)\cdot J(c,d)$ | Contraction with the sign vector, $\sum_{\imath}\varepsilon_{\imath} J_{\imath}(a,b)J_{\imath}(c,d)$ |
+| $J(p_1,p_2)\cdot J(p_3,p_4)$ | Contraction with the sign vector, $\sum_{\imath}\varepsilon_{\imath} J_{\imath}(p_1,p_2)J_{\imath}(p_3,p_4)$ |
 | $\tilde u(p)$, $\tilde v(k)$ | Electron and positron state elements |
 | $\mathcal M_t,\mathcal M_s$ | Exchange and annihilation amplitudes |
 | $\mathcal M=\mathcal M_t+\mathcal M_s$ | Total amplitude with the relative sign |

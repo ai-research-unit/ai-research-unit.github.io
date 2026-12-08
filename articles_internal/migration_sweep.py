@@ -582,8 +582,16 @@ def report(r, strict=False):
 
 
 def scope():
+    """Every page the migration owns, in one order.
+
+    The tree is walked once per directory and the result is sorted and
+    de-duplicated, so two runs over the same disk print the same list.  A
+    census is only comparable to another census that prints the same digest
+    (see scope_digest): the earlier queue numbers drifted because they were
+    quoted against a tree that had since changed.
+    """
     root = pathlib.Path(".")
-    out = []
+    seen = {}
     for d, pat in (("articles_physics", "*.md"),
                    ("articles_physics_simplified", "*.md"),
                    ("articles_internal", "**/*.md")):
@@ -594,14 +602,24 @@ def scope():
                 continue
             if p.name.startswith("migration-"):
                 continue
-            out.append(p)
-    return out
+            seen[str(p)] = p
+    return [seen[k] for k in sorted(seen)]
+
+
+def scope_digest(paths=None):
+    """(count, sha256 prefix) of the scope, for the census header."""
+    import hashlib
+    paths = [str(p) for p in (scope() if paths is None else paths)]
+    h = hashlib.sha256("\n".join(sorted(paths)).encode()).hexdigest()[:12]
+    return len(paths), h
 
 
 def main(argv):
     if "--scope" in argv:
         for p in scope():
             print(p)
+        n, h = scope_digest()
+        print(f"# tree {n} files sha256={h}", file=sys.stderr)
         return 0
     as_json = None
     argv = list(argv)

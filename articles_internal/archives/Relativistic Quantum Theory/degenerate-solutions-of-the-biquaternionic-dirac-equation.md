@@ -29,7 +29,7 @@ $$
 \;}
 $$
 
-with $\nu_m=mc$ the mass wave number, that is the reciprocal of the Compton wavelength. The field is one element $\tilde\Xi=\tilde\Xi_{L}+\tilde\Xi_{R}$ of $\mathbb{B}$. The gradient differentiates with respect to the coordinates $R_{\imath}$ and is an element of the algebra that multiplies on the left; the mass is a central coefficient. No column, no anticommuting array, no separate state space and no idempotent enters the statement.
+with $\nu_m=m$ the mass wave number, that is the reciprocal of the Compton wavelength. The field is one element $\tilde\Xi=\tilde\Xi_{L}+\tilde\Xi_{R}$ of $\mathbb{B}$. The gradient differentiates with respect to the coordinates $R_{\imath}$ and is an element of the algebra that multiplies on the left; the mass is a central coefficient. No column, no anticommuting array, no separate state space and no idempotent enters the statement.
 
 At $\nu_m=0$ the pair decouples into two one-sided equations,
 
@@ -51,7 +51,7 @@ $$
 \Sigma_{00}=\{\tilde Q^{2}=0,\ \tilde Q\neq0\},
 $$
 
-which are the idempotent multiples and the nilpotents of index two. The scalar $\eta$ is the non-zero eigenvalue, and $\eta=2Q_t$; the companion writes it $c$, and this article writes $\eta$ so that the letter $c$ stays the speed of light.
+which are the idempotent multiples and the nilpotents of index two. The scalar $\eta$ is the non-zero eigenvalue, and $\eta=2Q_t$; the companion writes it as a letter of its own, and this article writes $\eta$ so that the letter is not mistaken for the unit speed.
 
 ## Three Things Called L and R
 
@@ -113,7 +113,7 @@ The third object cannot be the second, and the reason is one associativity step.
 
 For a plane wave $\tilde\Xi=\tilde\Xi_{0}\exp(i\theta_{\mathrm{pwp}})$ with $\theta_{\mathrm{pwp}}=2\pi\vec\nu_\Phi\cdot\vec r-2\pi\nu'_tr'_t$ and $\tilde\Upsilon_{\Phi}=i\nu'_te_t+\vec\nu_\Phi$, the gradient acts as left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$ and its conjugate as left multiplication by $2\pi i\tilde\Upsilon_{\Phi}^{\natural}$. The pair becomes
 
-Here $\theta_{\mathrm{pwp}}$ is the plane-wave angle: it is $\vec\nu_\Phi\cdot\vec r-\omega r'_t/c$ with a real wave vector and a real frequency, so it is real.
+Here $\theta_{\mathrm{pwp}}$ is the plane-wave angle: it is $\vec\nu_\Phi\cdot\vec r-\omega r'_t$ with a real wave vector and a real frequency, so it is real.
 
 $$
 2\pi i\tilde\Upsilon_{\Phi}\tilde\Xi_{0,R}=2\pi\nu_m\tilde\Xi_{0,L},
@@ -410,8 +410,8 @@ The letters $L$ and $R$ are the pair's two components and are fixed by the equat
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | Biquaternion algebra |
 | $\tilde\Xi=\tilde\Xi_{L}+\tilde\Xi_{R}$ | The Dirac field and the pair's two components |
 | $\tilde\Xi_{0}$ | The polarization biquaternion of a plane wave |
-| $\nu_m=mc$ | Mass wave number; the reciprocal of the Compton wavelength |
-| $\tilde\Upsilon_{\Phi}=i\nu'_te_t+\vec\nu_\Phi$ | Wave biquaternion; $2\pi\nu'_t=\omega/c$ |
+| $\nu_m=m$ | Mass wave number; the reciprocal of the Compton wavelength |
+| $\tilde\Upsilon_{\Phi}=i\nu'_te_t+\vec\nu_\Phi$ | Wave biquaternion; $2\pi\nu'_t=\omega$ |
 | $\gamma=\nu'_t/\nu_m$ | Lorentz factor of the plane wave, on shell |
 | $N(\tilde Q)=\tilde Q\tilde Q^{\natural}=\langle\tilde Q\rangle_{\natural}$ | Quaternionic norm; the determinant of the matrix model; its zero set is the cone |
 | $\langle\tilde Q\rangle_{*}=\lvert Q_t\rvert^{2}+\lvert\vec Q\rvert^{2}$ | Definite Hermitian norm; measures the size, never zero off the apex |
@@ -419,7 +419,7 @@ The letters $L$ and $R$ are the pair's two components and are fixed by the equat
 | $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | Square of the vector part; $N=Q_t^{2}+B^{2}$ |
 | $\mathcal N=\{N=0\}$ | The cone of zero divisors |
 | $\Sigma_{01}$, $\Sigma_{00}$ | The two non-zero sectors of the cone |
-| $\eta=2Q_t$ | The non-zero eigenvalue of a $\Sigma_{01}$ element; the companion's $c$ |
+| $\eta=2Q_t$ | The non-zero eigenvalue of a $\Sigma_{01}$ element; the companion's letter |
 | $\tilde\Pi_{\mathrm{id}}=\tilde\Xi/\eta$ | The idempotent of a $\Sigma_{01}$ element |
 | $A=e_t+(i/\nu_m)\tilde\Upsilon_{\Phi}$ | The momentum factor; $\tilde\Xi_{0}=A\tilde\Xi_{0,R}$ |
 | $u$, $R_u$ | A declared scalar-free unit with $u^{2}=-e_t$, and its right multiplier |

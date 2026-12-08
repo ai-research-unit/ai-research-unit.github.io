@@ -79,7 +79,7 @@ Each is $i$ times a space vector as well, $i\,(i\vec e_{\imath})=-\vec e_{\imath
 **The eight real functions.** The source writes its field as four complex components carrying eight real functions $a,b,c,d,e,f,g,h$. The eight enter through four complex combinations,
 
 $$
-u=a+ih,\qquad v=f+ib,\qquad w=c+ig,\qquad t=d+ie ,
+u=a+ih,\qquad v=f+ib,\qquad w=c_{\mathrm{D}}+ig,\qquad t=d+ie ,
 $$
 
 and the four entries of its array are $\xi_1=u+w$, $\xi_3=t-v$, $\xi_2=t+v$, $\xi_4=u-w$. The corpus's field $\tilde{Ξ}$ carries eight real functions too, one in $\mathbb H_{\mathbb B}$ and one in $i\mathbb H_{\mathbb B}$ for each of the four directions, and the Daviau map is the assignment of the eight of the source to the eight real units of §*The Three Space Vectors and the Dictionary*.
@@ -87,10 +87,10 @@ and the four entries of its array are $\xi_1=u+w$, $\xi_3=t-v$, $\xi_2=t+v$, $\x
 **Derived form (the expansion).** Read back through the corpus's matrix model, the four entries give
 
 $$
-\boxed{\;\tilde{Ξ}=a\,e_t+d\,i\vec e_x+b\,i\vec e_y+c\,i\vec e_z-e\,\vec e_x+f\,\vec e_y-g\,\vec e_z+h\,i\;}
+\boxed{\;\tilde{Ξ}=a\,e_t+d\,i\vec e_x+b\,i\vec e_y+c_{\mathrm{D}}\,i\vec e_z-e\,\vec e_x+f\,\vec e_y-g\,\vec e_z+h\,i\;}
 $$
 
-with the coefficients $(a,d,b,c,-e,f,-g,h)$ on the units $(e_t,\,i\vec e_x,\,i\vec e_y,\,i\vec e_z,\,\vec e_x,\,\vec e_y,\,\vec e_z,\,i)$.
+with the coefficients $(a,d,b,c_{\mathrm{D}},-e,f,-g,h)$ on the units $(e_t,\,i\vec e_x,\,i\vec e_y,\,i\vec e_z,\,\vec e_x,\,\vec e_y,\,\vec e_z,\,i)$.
 
 *Proof.* Substitute the four complex combinations into the four entries and read the eight real functions against the eight units. The computation was carried out symbolically on the eight parameters and gives the coefficients displayed. The source prints the coefficient of $i$ with the opposite sign in one place; the sign above is the one the substitution gives, and the one the star of the next section requires.
 
@@ -166,7 +166,7 @@ $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},\qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R} ,
 $$
 
-in which the gradient multiplies on the left in each line and the mass is the central coefficient that relates the two components. Chirality here is not an extra operator: it is the split of the field into its L part and its R part, and the mass is what mixes the two. The operator is one-sided, and the two lines are the two values. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+in which the gradient multiplies on the left in each line and the mass is the central coefficient that relates the two components. Chirality here is not an extra operator: it is the split of the field into its L part and its R part, and the mass is what mixes the two. The operator is one-sided, and the two lines are the two values. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 **The two-sided equation, and the mass direction.** Kravchenko's equation is a single equation on $\mathbb{B}$, written $\mathcal NF=0$, with
 
@@ -240,7 +240,7 @@ The physical point the corpus records is that the left-versus-right question of 
 
 The Pauli and gamma formulation is legacy: the reasons are explained in the article *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused*. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, and the frame is named on the coordinate.
 
-No gamma symbol is used in the body of this article; the five appear here for reference, as basis operators of the full operator algebra. They are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a different algebra. Here $L_a$ and $R_b$ are the left and right multiplications, $L_a\tilde{Ξ}=a\tilde{Ξ}$ and $R_b\tilde{Ξ}=\tilde{Ξ} b$, and $c(M)$ is the coefficient matrix of $M$ in the basis of the sixteen products.
+No gamma symbol is used in the body of this article; the five appear here for reference, as basis operators of the full operator algebra. They are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a different algebra. Here $L_a$ and $R_b$ are the left and right multiplications, $L_a\tilde{Ξ}=a\tilde{Ξ}$ and $R_b\tilde{Ξ}=\tilde{Ξ} b$, and $C(M)$ is the coefficient matrix of $M$ in the basis of the sixteen products.
 
 $$
 \gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\quad \gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\quad \gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\quad \gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\quad \gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z} .
@@ -252,7 +252,7 @@ $$
 \gamma_0=iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x},\quad \gamma_1=iL_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y},\quad \gamma_2=iL_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y},\quad \gamma_3=iL_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y},\quad \gamma_5=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z} .
 $$
 
-A single product is a pure tensor; the products form the seven-dimensional cone $\operatorname{rank}c(M)\le1$, and a general element is a sum of at most four, with $\ell(M)=\operatorname{rank}c(M)$. The first is the odd basis operator of the Dirac adjoint, the $\beta$ of the Hamiltonian frame; the last is the chirality basis operator.
+A single product is a pure tensor; the products form the seven-dimensional cone $\operatorname{rank}C(M)\le1$, and a general element is a sum of at most four, with $\ell(M)=\operatorname{rank}C(M)$. The first is the odd basis operator of the Dirac adjoint, the $\beta$ of the Hamiltonian frame; the last is the chirality basis operator.
 
 $\gamma_5$ is the reference-frame basis operator of the chirality operator; the central grading $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ — the difference of the two central idempotents of the complexified algebra, so $\chi^2=e_t$ — is a different object, represented by $\gamma_5$ on the Dirac module.
 
@@ -279,7 +279,7 @@ The formulation is an equivalent rewriting and carries no new physics. Its value
 | $e_t$, $i\vec e_{\imath}$, $\vec e_{\imath}$, $i$ | The eight real units the map uses |
 | $\tilde{Ξ}$ | The field, a general element of $\mathbb{B}$ |
 | $a,\dots,h$ | The eight real functions of the field |
-| $\tilde{Ξ}=a\,e_t+d\,i\vec e_x+b\,i\vec e_y+c\,i\vec e_z-e\,\vec e_x+f\,\vec e_y-g\,\vec e_z+h\,i$ | The Daviau map, on the eight real units |
+| $\tilde{Ξ}=a\,e_t+d\,i\vec e_x+b\,i\vec e_y+c_{\mathrm{D}}\,i\vec e_z-e\,\vec e_x+f\,\vec e_y-g\,\vec e_z+h\,i$ | The Daviau map, on the eight real units |
 | $\overline{\tilde{Ξ}}$ | The star of the source: the corpus's complex conjugation, not ${}^{*}$ |
 | $\mathfrak D=e_t\partial/\partial R_t+i\vec e_y\partial/\partial R_x+i\vec e_z\partial/\partial R_y+i\vec e_x\partial/\partial R_z$ | The cyclically permuted gradient |
 | $\tilde A_{\Phi}=A_t\,e_t+A_x\,i\vec e_y+A_y\,i\vec e_z+A_z\,i\vec e_x$ | The potential in the same basis |

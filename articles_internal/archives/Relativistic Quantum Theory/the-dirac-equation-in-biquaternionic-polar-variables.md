@@ -137,7 +137,7 @@ $$
 =\mathcal B_{\Psi}^{-1},
 $$
 
-so the exponent inside the boost is half the rapidity of the frame it produces. The rapidity $\theta_{\mathrm{rpd}}$ is the kinematic one throughout: $\gamma=\cosh\theta_{\mathrm{rpd}}$ and $\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ are read from $\tilde U_{\Psi,\mathrm b}^{2}$ and never from $\tilde U_{\Psi,\mathrm b}$ itself. Every factor of two in this article comes from that square and from nowhere else.
+so the exponent inside the boost is half the rapidity of the frame it produces. The rapidity $\theta_{\mathrm{rpd}}$ is the kinematic one throughout: $\gamma=\cosh\theta_{\mathrm{rpd}}$ and $\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ are read from $\tilde U_{\Psi,\mathrm b}^{2}$ and never from $\tilde U_{\Psi,\mathrm b}$ itself. Every factor of two in this article comes from that square and from nowhere else.
 
 Two factors have norm one and two are central, and that sentence carries the whole of the next section. The two norms of the word are not a property of the four factors taken together: they are the statement that two of them are invertible and two are central, and the split of the four into those two pairs is where the two norms come from.
 
@@ -225,11 +225,11 @@ $$
 \tilde\nabla_\Phi\theta_{\mathrm{pha}}
 =e_t\frac{\partial\theta_{\mathrm{pha}}}{\partial R_t}+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}
 =-i\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_t}e_t+\vec\nabla_\Phi\theta_{\mathrm{pha}}
-=i\frac{E}{c}e_t+\vec p
+=iE\,e_t+\vec p
 =\tilde\Upsilon_{\Phi},
 $$
 
-with $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ and $E=-\frac{1}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_t$. The temporal slot of the gradient is $-i\partial\theta_{\mathrm{pha}}/\partial r'_t$ and the temporal slot of the wavevector is $\frac{2\pi iE}{c}$, so the two match slot by slot and no factor is inserted by hand. The factor $c$ is the algebra's own statement: $r'_t$ is a length, so a derivative in $r'_t$ is a rate over a length, and an energy is a rate times an action.
+with $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ and $E=-\frac{1}{2\pi}\partial\theta_{\mathrm{pha}}/\partial r'_t$. The temporal slot of the gradient is $-i\partial\theta_{\mathrm{pha}}/\partial r'_t$ and the temporal slot of the wavevector is $2\pi iE$, so the two match slot by slot and no factor is inserted by hand. No factor is inserted by hand: in these units an energy is a rate, and a derivative in $r'_t$ is that rate over a length with the unit speed equal to one.
 
 The reading is exact for a plane wave, where the angle is linear and the gradient is the wavevector. For a general field it is the eikonal reading, and it defines the momentum at each event. The proof uses only that the angle is real and that the gradient is the algebra's derivative, so it applies to a general field unchanged.
 
@@ -240,23 +240,23 @@ The third factor is the velocity.
 *Proposition.* With $\tilde U_{\Psi,\mathrm b}$ the word's boost,
 
 $$
-\tilde V_{\Phi}=ic\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(ic\,e_t+\vec v\bigr),
+\tilde V_{\Phi}=i\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(ic\,e_t+\vec v\bigr),
 \qquad
-\tilde P_{\Phi}=imc\,\tilde U_{\Psi,\mathrm b}^{-2},
+\tilde P_{\Phi}=im\,\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
-\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
+\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
 \qquad
 \gamma=\cosh\theta_{\mathrm{rpd}}.
 $$
 
-*Proof.* Squaring the boost gives $\cosh\theta_{\mathrm{rpd}}\,e_t+i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$, so its inverse is $\cosh\theta_{\mathrm{rpd}}\,e_t-i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$. Multiplying by $ic$ gives $ic\cosh\theta_{\mathrm{rpd}}+c\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$, which is $\gamma(ic\,e_t+\vec v)$ with the two identifications written.
+*Proof.* Squaring the boost gives $\cosh\theta_{\mathrm{rpd}}\,e_t+i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$, so its inverse is $\cosh\theta_{\mathrm{rpd}}\,e_t-i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$. Multiplying by $ic$ gives $i\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$, which is $\gamma(i\,e_t+\vec v)$ with the two identifications written.
 
 The inverse square is not decoration. The velocity of this field is bilinear in the field, so the frame appears in it twice: once in the boost the word deposits, and once again when the four-vector is formed. The conventions name that factor $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ and record the factor of two as the commonest error in the corpus (*Norm and Pairing Conventions*, §*The Four Objects Called a Boost*). A reader who takes the frame for the velocity finds a four-velocity of half the rapidity.
 
-The norm of the velocity is the unit of the algebra times $-c^{2}$, in one line,
+The norm of the velocity is minus the unit of the algebra, in one line,
 
 $$
-\langle\tilde V_{\Phi}\rangle_{\natural}=i^{2}c^{2}\,\tilde U_{\Psi,\mathrm b}^{-2}\tilde U_{\Psi,\mathrm b}^{2}=-c^{2},
+\langle\tilde V_{\Phi}\rangle_{\natural}=i^{2}\,\tilde U_{\Psi,\mathrm b}^{-2}\tilde U_{\Psi,\mathrm b}^{2}=-1,
 $$
 
 because the natural conjugation inverts an invertible element. The four-velocity of the word is therefore a unit timelike element for every field, not only for a plane wave: the boost is invertible by construction and the density is a separate factor.
@@ -294,7 +294,7 @@ The third relation of the momentum-space system is the dispersion relation, and 
 
 **The strongest objection.** The proposition is a restatement and not a result. Its hypothesis defines $\tilde\Upsilon_{\Phi}$ as $ik_m$ times an invertible element, so the two halves of the hypothesis are the same half, and the conclusion repeats the definition. The objection is correct, and the article claims no more than the identity: what the proposition fixes is the direction of the reading, since the same line can be read from the momentum to the frame or from the frame to the momentum.
 
-**What is standard in it.** The geometric content is the textbook one. The normalized four-momentum $\tilde P_{\Phi}/(mc)$ is a point of the unit hyperboloid, that hyperboloid is the Lorentz orbit of the time axis, and in the spinor language the orbit is the space of boosts. The corpus names a point of that orbit by an element of the algebra. The naming is its own and the orbit is not.
+**What is standard in it.** The geometric content is the textbook one. The normalized four-momentum $\tilde P_{\Phi}/m$ is a point of the unit hyperboloid, that hyperboloid is the Lorentz orbit of the time axis, and in the spinor language the orbit is the space of boosts. The corpus names a point of that orbit by an element of the algebra. The naming is its own and the orbit is not.
 
 That is why the plane-wave system closes. The relation $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$ looks like a fourth equation on the same data and is not one; it is the statement that the boost in the word is a boost. A reader who counts four relations against three frame parameters has found the identity just written.
 
@@ -329,7 +329,7 @@ i\tilde\Xi\tilde\Xi^{*}=i\rho_{\mathrm{num}}\bigl(\cosh\theta_{\mathrm{rpd}}\,e_
 =\rho_{\mathrm{num}}\bigl(i\cosh\theta_{\mathrm{rpd}}\,e_t-\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}\bigr).
 $$
 
-Compare the two displays term by term. The temporal slots agree in sign. The spatial parts are opposite. The bilinear is the current of the mirror image of the motion, up to the factor $c$ that the four-velocity carries and the product of the field does not.
+Compare the two displays term by term. The temporal slots agree in sign. The spatial parts are opposite. The bilinear is the current of the mirror image of the motion, up to the factor of the unit speed that the four-velocity carries and the product of the field does not.
 
 **Why the sign is reversed, in one line.** The star conjugation fixes the boost and inverts the rotor, so applied to the field it leaves the boost in place and cancels the rotor; the bilinear therefore carries the velocity twice and the spin not at all. The outer factor $i$ then reverses the spatial part, because a real spatial vector times $i$ is imaginary while the temporal slot is already imaginary.
 
@@ -420,7 +420,7 @@ A slow state is one whose boost is small and whose angle is dominated by the res
 $$
 \theta_{\mathrm{pha}}=-2\pi\nu_m r'_t+\sigma,
 \qquad
-2\pi\nu_m r'_t=mc^{2}\,t,
+2\pi\nu_m r'_t=m\,t,
 $$
 
 so that the field's own phase advances at $2\pi\,\nu_m$ and the norm's angle at $2\pi\,2m$. The angle is a number of radians and not an energy; $\frac{1}{2\pi}$ is what makes it so, and the same $\frac{1}{2\pi}$ makes $\sigma$ dimensionless.
@@ -441,7 +441,7 @@ $$
 
 so the word becomes $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}$: a scale, a phase and a rotor. That is the non-relativistic word, and it is the whole polar content of the two-component description.
 
-The velocity's first correction is second order, since $\cosh\theta_{\mathrm{rpd}}=1+\theta_{\mathrm{rpd}}^{2}/2$ and $\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}=c\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$; the temporal slot therefore departs from $ic$ at order $\theta_{\mathrm{rpd}}^{2}/2$, which is the kinetic energy over $mc^{2}$. The boost is the relativistic correction and the rotor is the part that survives at every speed.
+The velocity's first correction is second order, since $\cosh\theta_{\mathrm{rpd}}=1+\theta_{\mathrm{rpd}}^{2}/2$ and $\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}=\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$; the temporal slot therefore departs from $i$ at order $\theta_{\mathrm{rpd}}^{2}/2$, which is the kinetic energy over $m$. The boost is the relativistic correction and the rotor is the part that survives at every speed.
 
 The mass term follows the same pattern. In the word its factor is $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$, and at small rapidity $\mathcal B_{\Psi}=e_t-i\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}+\cdots$, so the relation becomes $\tilde\Xi_{0}^{L}=-\tilde\Xi_{0}^{R}$ at leading order and the corrections are the boost. The limit keeps its leading term.
 
@@ -487,7 +487,7 @@ The field is one element and the two letters of the pair name its two parts. The
 
 The two norms separate. The quaternionic norm is $\langle\tilde\Xi\rangle_{\natural}=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ and the Hermitian norm is $\langle\tilde\Xi\rangle_{*}=\gamma\rho_{\mathrm{num}}$, the difference being that the star conjugation fixes the Hermitian boost while the natural conjugation inverts it and leaves the central $i$ alone. The density is the modulus of the first and it is the Lorentz scalar; the Hermitian norm is its time-dilated image. The norm's argument is twice the word's angle, and the doubling is the factor of two behind zitterbewegung.
 
-The derivative of the word separates into four brackets: a scale term, a phase term, a boost connection and a rotor connection. Read as fluid laws they are continuity, guidance, velocity transport and spin transport: a spin fluid, not a Madelung fluid. The variational companion substitutes the decomposition into the action and finds the kinetic term in closed form, $\frac{1}{2\pi} c\,\varrho^{2}(\cosh\theta_{\mathrm{rpd}}\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$ with $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$ the rotor's body angular velocity and $\vec u_{\mathrm{rot}}$ the boost axis carried into the body frame. The momentum conjugate to the spin there is $-\frac{1}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$, so the spin is canonical only for a moving frame, and it carries no momentum at rest. The phase term is the four-momentum, $\tilde\nabla_\Phi\theta_{\mathrm{pha}}=\tilde\Upsilon_{\Phi}$; the boost is the four-velocity, $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(ic\,e_t+\vec v)$ with $\vec v=c\tanh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ and $\gamma=\cosh\theta_{\mathrm{rpd}}$. The inverse square appears because a four-vector is bilinear in the field. Its natural norm is $-c^{2}$, so the word's velocity is a unit timelike element for every field.
+The derivative of the word separates into four brackets: a scale term, a phase term, a boost connection and a rotor connection. Read as fluid laws they are continuity, guidance, velocity transport and spin transport: a spin fluid, not a Madelung fluid. The variational companion substitutes the decomposition into the action and finds the kinetic term in closed form, $\frac{1}{2\pi}\varrho^{2}(\cosh\theta_{\mathrm{rpd}}\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$ with $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$ the rotor's body angular velocity and $\vec u_{\mathrm{rot}}$ the boost axis carried into the body frame. The momentum conjugate to the spin there is $-\frac{1}{2\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$, so the spin is canonical only for a moving frame, and it carries no momentum at rest. The phase term is the four-momentum, $\tilde\nabla_\Phi\theta_{\mathrm{pha}}=\tilde\Upsilon_{\Phi}$; the boost is the four-velocity, $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(i\,e_t+\vec v)$ with $\vec v=\tanh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$ and $\gamma=\cosh\theta_{\mathrm{rpd}}$. The inverse square appears because a four-vector is bilinear in the field. Its natural norm is $-1$, so the word's velocity is a unit timelike element for every field.
 
 The mass term is a frame factor, and its scale is the scalar $\nu_m$. In polar variables the pair reads $\tilde\Xi_{0}^{L}=-\mathcal B_{\Psi}\tilde\Xi_{0}^{R}$ with $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$, because $\nu_m$ cancels against the momentum it multiplies; at rest the factor is the identity and the relation is the plain sign. The factor has unit norm, so the scalar reappears in the mass shell, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, which is the frame's unitarity and not a fourth equation. Both sentences are readings of the chart, and the invariant is $\nu_m$.
 
@@ -505,8 +505,8 @@ The word fails on the zero divisors and nowhere else, that is on the $N$-degener
 | $\tilde\Xi=\tilde\Xi_{L}+\tilde\Xi_{R}$ | The field, one element of $\mathbb{B}$; the letters name the two parts |
 | $\tilde\nabla_\Phi,\ (\tilde\nabla_\Phi)^{\natural}$ | Biquaternionic gradient and its quaternion conjugate, $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Box_\Phi$ |
 | $\tilde R_\Phi=i r'_te_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$ | Four-position |
-| $r'_t=c\,t^{\prime}$ | Material time, a length |
-| $\nu_m=mc$ | Mass wave number; the reciprocal of the Compton wavelength |
+| $r'_t=t^{\prime}$ | Material time, a length |
+| $\nu_m=m$ | Mass wave number; the reciprocal of the Compton wavelength |
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The polar word |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | Scale and density; real and central |
 | $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ | The word's angle; the norm's argument is $2\theta_{\mathrm{pha}}$ |
@@ -517,10 +517,10 @@ The word fails on the zero divisors and nowhere else, that is on the $N$-degener
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | Quaternionic norm; on the field $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ |
 | $\langle\tilde Q\rangle_{*}=\operatorname{Sc}(\tilde Q\tilde Q^{*})$ | Hermitian norm; on the field $\gamma\rho_{\mathrm{num}}$ |
 | $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor of the frame |
-| $\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ | Velocity of the frame |
+| $\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ | Velocity of the frame |
 | $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-vector factor; $\cosh\theta_{\mathrm{rpd}}\,e_t-i\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ |
-| $\tilde V_{\Phi}=ic\,\mathcal B_{\Psi}$ | Four-velocity of the word; $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}$ |
-| $\tilde P_{\Phi}=imc\,\mathcal B_{\Psi}$, $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$ | Four-momentum and four-wavevector; $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$ |
+| $\tilde V_{\Phi}=i\,\mathcal B_{\Psi}$ | Four-velocity of the word; $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$ |
+| $\tilde P_{\Phi}=im\,\mathcal B_{\Psi}$, $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$ | Four-momentum and four-wavevector; $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$ |
 | $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$, $\vec u_s^{2}=-e_t$ | Spin direction |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | Current |
 | $\tilde S_{\Psi}=\rho_{\mathrm{num}}\tfrac{h}{4\pi}i\vec u_s$ | Spin element |

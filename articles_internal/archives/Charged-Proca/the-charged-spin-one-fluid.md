@@ -46,7 +46,7 @@ What is not here. No new solution and no new particle. The article's subject is 
 
 Position in the block. This article is the charged companion of [The Spin-One Fluid](../Relativistic%20Quantum%20Theory/the-spin-one-fluid.html). Its siblings are [The Charged Spin-Zero Fluid](../Standard Model Approximations/the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html) and [The Charged Spin-Half Fluid](../../../articles_physics/the-classical-spin-half-fluid-continuity-the-lorentz-force-and-the-bmt-spin-transport.html), and §*The Three Charged Fluids* compares the three.
 
-Conventions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $^{\natural}$ is quaternion conjugation, $^{*}$ Hermitian conjugation, $\mathrm{Sc}$ the coefficient of $e_t$. The material sector is $\mathbb{B}_\Phi=\{i a'_t e_t+\vec A\}$ with $a'_t$ and $\vec A$ real, and the connection is $\tilde A_\Phi\in\mathbb{B}_\Phi$. The coupling is $ϙ$, $\nu_m=mc$, and $\langle\tilde A\rangle_\natural:=\tilde A\tilde A^{\natural}$ is the natural norm, a central complex number. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout.
+Conventions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $^{\natural}$ is quaternion conjugation, $^{*}$ Hermitian conjugation, $\mathrm{Sc}$ the coefficient of $e_t$. The material sector is $\mathbb{B}_\Phi=\{i a'_t e_t+\vec A\}$ with $a'_t$ and $\vec A$ real, and the connection is $\tilde A_\Phi\in\mathbb{B}_\Phi$. The coupling is $ϙ$, $\nu_m=m$, and $\langle\tilde A\rangle_\natural:=\tilde A\tilde A^{\natural}$ is the natural norm, a central complex number. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout.
 
 ## The Word and the Two Restorations
 
@@ -185,7 +185,7 @@ and the free article's two results are that the mass term is a perfect fluid wit
 
 $$
 \epsilon_{\mathrm{mass}}=p_{\mathrm{mass}}=\tfrac12 m^{2}\varrho^{2},
-\qquad c_s=c,
+\qquad c_s=1,
 $$
 
 and that the field-strength part has no scalar part, is transverse-anisotropic and is invisible to the word. The coupled stress has the same shape with $A$ complex and $F$ the covariant field strength, and the qualitative behaviour of both parts is unchanged: the mass term is the stiff part and the field-strength part is the part the word cannot see.
@@ -236,7 +236,7 @@ The three relativistic charged articles can be put side by side, and the table i
 | the carrier | a complex function: two parameters | a word of four factors: eight parameters | the same word: eight parameters |
 | the density | $\rho_{\mathrm{num}}=\lvert\Xi\rvert^{2}$ | $\rho_{\mathrm{num}}$, read from the word | the scale, which is not a norm |
 | the velocity | $\tilde P_{\mathrm{mech}}/m$ | the frame, $ic\tilde U_{\Psi,\mathrm b}^{-2}$ | the field's direction, $\tilde A/\varrho$ |
-| is it an invertible element? | only where the quantum potential vanishes | always, $\langle\tilde V_\Phi\rangle_\natural=-c^{2}$ | its boost is; the element is not a four-vector |
+| is it an invertible element? | only where the quantum potential vanishes | always, $\langle\tilde V_\Phi\rangle_\natural=-1$ | its boost is; the element is not a four-vector |
 | the vorticity | the field strength, $ϙF/m$ | the frame's gradient, and not $ϙF/m$ | not established; the free case's is $F$ minus a radial term |
 | the vorticity's rank | $0$, $2$ or $4$ | $2$ for the proper part | the free case's is $2$ |
 | the loop invariant | $h n/m+ϙ\digamma_{\mathrm{flx}}/m$ | a Lorentz transformation times a phase | for $ϙ=0$ an integer; for $ϙ\ne0$, not known |
@@ -307,7 +307,7 @@ The stiff equation of state survives as a formula on the sector where the field 
 | $\tilde A/\varrho$ | The direction; the free article's velocity |
 | $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A)$ | The ordinary divergence; the amplitude on the constraint surface |
 | $ϙ$ | The coupling |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 
 ## Further Reading
 

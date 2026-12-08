@@ -3,6 +3,12 @@
 
     python3 articles_internal/migration_c_scan.py FILE [FILE ...]
     python3 articles_internal/migration_c_scan.py --all [--json OUT] [--role R]
+    python3 articles_internal/migration_c_scan.py --all --strict-medium
+
+--strict-medium lists the pages whose role excuses the letter but which still
+carry an unambiguous conversion shape (m c, c t', the divided speed): a medium
+speed is a name, but m c on the same page is a factor to remove.  The role is a
+page verdict, and this flag reads the sites under it.
 
 Exit 0 always: this is a census, not a gate.  `migration_sweep.py` cannot see
 this class at all, and the letter c is the one symbol the corpus spells five
@@ -18,6 +24,7 @@ Roles, decided from the page, not from the character:
   ghost   Faddeev-Popov: c is an anticommuting field.  Keep or rename; never
           delete.
   field   the "above m c" family: c is the amplitude of a potential, V(c).
+  record  an audit: a dated record of what a page said.  Never edited.
   name    the page defines c as a cosine, c = cos(theta/2): every bare c is
           that name.  The cosines c_a, c_b, the coefficients c_F, c_d, c_s,
           the colour number N_c and the structure constant c_{{ij}} are
@@ -53,10 +60,11 @@ defined a speed without announcing it: role `open` is a page to read, not a
 page to edit.
 """
 import json
+import pathlib
 import re
 import sys
 
-from migration_sweep import scope
+from migration_sweep import scope, scope_digest
 
 MATH = re.compile(r"\$\$(.+?)\$\$|\$([^$]+)\$", re.S)
 
@@ -214,7 +222,12 @@ def scan(path):
     if not total:
         return None
     ev_def = ""
-    if FIELD_FILE.search(str(path)):
+    if "audits" in pathlib.PurePath(str(path)).parts:
+        # An audit is a record of what a page said on a date.  Its letter is
+        # evidence, not a claim: migrate the article, never the audit.
+        role = "record"
+        ev_def = "audit record"
+    elif FIELD_FILE.search(str(path)):
         role = "field"
     elif GHOST.search(text) and re.search(r"\\bar\s*\{?\s*c", text):
         role = "ghost"
@@ -273,13 +286,25 @@ def main(argv):
                 role = val
             del argv[i:i + 2]
     files = [a for a in argv if not a.startswith("--")]
+    strict_medium = "--strict-medium" in argv
+    argv = [a for a in argv if a != "--strict-medium"]
     if "--all" in argv:
         files = [str(p) for p in scope()]
     if not files:
         print(__doc__)
         return 2
     rows = [r for r in (scan(f) for f in files) if r]
+    n_tree, digest = scope_digest() if "--all" in argv else (len(rows), "subset")
+    print(f"# tree {n_tree} pages sha256={digest}  (a count is only comparable to one with the same digest)")
     rows.sort(key=lambda r: -r["total"])
+    if strict_medium:
+        # The hard shapes are conversions by construction: a mass times the
+        # speed, a coordinate scaled by it, a speed divided out.  A page whose
+        # role excuses its bare letters can still carry these, and the queue
+        # must see them or the page leaves the queue half-migrated.
+        rows = [r for r in rows if r["role"] != "record"
+                and r["counts"]["mc"] + r["counts"]["ct"]]
+        rows.sort(key=lambda r: -(r["counts"]["mc"] + r["counts"]["ct"]))
     if role:
         rows = [r for r in rows if r["role"] == role]
     for r in rows:
@@ -287,9 +312,10 @@ def main(argv):
         print(f"{r['total']:5d}  {r['role']:6s}  c2={c['c2']:4d} ct={c['ct']:3d} "
               f"quo={c['quo']:4d} mc={c['mc']:3d} named={c['named']:3d} "
               f"bare={c['bare']:4d}  {r['path']}"
+              + (f"  hard={c['mc'] + c['ct']}" if strict_medium else "")
               + (f"   [{r['evidence']}]" if r["evidence"] else ""))
     print()
-    for want in ("open", "stated", "exempt", "medium", "ghost", "field", "name"):
+    for want in ("open", "stated", "exempt", "medium", "ghost", "field", "name", "record"):
         sel = [r for r in rows if r["role"] == want]
         if not sel:
             continue

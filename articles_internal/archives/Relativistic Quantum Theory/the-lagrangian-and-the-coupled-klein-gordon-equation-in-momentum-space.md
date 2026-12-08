@@ -98,7 +98,7 @@ So the variational principle's role here is narrower than it looks. It supplies 
 
 The pairing. Settled once and inherited. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$, and the kinetic term here is its modulus squared. The alternative was rejected in the element article and the rejection is unchanged by the connection.
 
-The type of the coefficient. The symbol is real only in the corpus's writing, and the difference is the whole content. Applying the parity lemma of the main article, the squared symbol $\sum_{\imath}(\sigma_{\imath}+c_{\imath})^{2}$ is real in the temporal slot when $c_t$ is real — that is, when $A_t$ is imaginary — and real in a spatial slot when $c_{\imath}$ is imaginary — that is, when $A_{\imath}$ is real. Both conditions together are $\tilde A_\Phi^{*}=-\tilde A_\Phi$. A modulus squared is real for every $c$; a symbol is real for the anti-Hermitian $c$ and for no other.
+The type of the coefficient. The symbol is real only in the corpus's writing, and the difference is the whole content. Applying the parity lemma of the main article, the squared symbol $\sum_{\imath}(\sigma_{\imath}+c_{\imath})^{2}$ is real in the temporal slot when $c_t$ is real — that is, when $A_t$ is imaginary — and real in a spatial slot when $c_{\imath}$ is imaginary — that is, when $A_{\imath}$ is real. Both conditions together are $\tilde A_\Phi^{*}=-\tilde A_\Phi$. A modulus squared is real for every $c_{\imath}$; a symbol is real for the anti-Hermitian $c_{\imath}$ and for no other.
 
 The selection rule. Not examined here. A connection is not a potential: it enters the gradient, not the potential's slot, so there is no admissible sector to exclude. What the connection does do to the symbol is the next subsection's question.
 

@@ -3,9 +3,9 @@
 ----> <a href="four-numbers-two-units-and-the-fifth-the-other-branch-needs.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The taken branch of the model has **four parameters** — two masses, one charge, one quartic — and **two units** — $c$ and $h$. A fifth number, the vector mass, is what the branch not taken would add.
+**Claim.** The taken branch of the model has **four parameters** — two masses, one charge, one quartic — and **two conventions** — the unit speed, fixed at one, and $h$. A fifth number, the vector mass, is what the branch not taken would add.
 
-**Symbols:** $m_{1/2}$ the fermion mass; $m_0$ the scalar mass; $q$ the charge; $\varpi_{\mathrm{cpl}}$ the quartic; $c$ and $h$ the units; $m_1$ the absent vector mass.
+**Symbols:** $m_{1/2}$ the fermion mass; $m_0$ the scalar mass; $q$ the charge; $\varpi_{\mathrm{cpl}}$ the quartic; the unit speed, fixed at one, and $h$ the conventions; $m_1$ the absent vector mass.
 
 ## The Load-Bearing Ideas
 
@@ -31,7 +31,7 @@ In the massive branch a Proca mass $m_1$ would be a fifth parameter. It is not i
 
 ### 6. Why the units cannot be parameters
 
-If $c$ were a parameter, changing it would change the theory. It does not: it changes the units in which the same theory is written. The same holds for $h$. Units are the language; parameters are the content.
+If the unit speed were a parameter, changing it would change the theory. It does not: it changes the units in which the same theory is written. The same holds for $h$. Units are the language; parameters are the content.
 
 ### 7. What the count buys
 

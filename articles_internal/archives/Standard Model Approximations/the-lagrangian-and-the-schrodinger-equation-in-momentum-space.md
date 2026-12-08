@@ -27,7 +27,7 @@ $$
 S[\tilde\Xi,\tilde\Xi^{*}]=\int\mathrm{d}t'\;\mathrm{Sc}\!\left[\frac{i h}{4\pi}\big(\tilde\Xi^{*}\partial\tilde\Xi-(\partial\tilde\Xi^{*})\tilde\Xi\big)-\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi\right].
 $$
 
-The parent writes it in $r'_t$ with a factor $c$; the substitution $i \frac{1}{2\pi}\,c\,\partial_{r'_t}=i \frac{1}{2\pi}\,\partial_{t'}$ is exact and is used here once.
+The parent writes it in $r'_t$; the substitution $i \frac{1}{2\pi}\,\partial_{r'_t}=i \frac{1}{2\pi}\,\partial_{t'}$ is exact and is used here once.
 
 The two kinds of coefficient. A *Hermitian coefficient* is $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with real numbers. A *root* is $\tilde Z$ with $\tilde Z^{2}=-e_t$; the four used below are $i$, $\vec e_z$, $\vec e_x$ and $(\vec e_x+\vec e_z)/\sqrt2$. Every root is anti-Hermitian, because $\vec e_{\imath}^{*}=-\vec e_{\imath}$ and $i^{*}=-i$.
 
@@ -60,12 +60,12 @@ What the substitution does not do. It does not discretise, and it does not assum
 
 The pairing. Settled once and inherited. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$, the Hermitian form, and the quaternionic alternative was rejected in the reality part of §*The Action* of *The Lagrangian and the Schrödinger Equation*. The coefficient examined below is what replaces the $i$ there, and the pairing is not.
 
-The type of the coefficient. The equation with a root. Write $\frac{1}{2\pi}\,c\,\tilde Z\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ with $\tilde Z^{2}=-e_t$, in the parent's own form. The action that produces it has the kinetic coefficient $\frac{1}{2\pi} c\,\tilde Z$ in place of $i \frac{1}{2\pi} c$, because the variation must return the equation's own operator.
+The type of the coefficient. The equation with a root. Write $\frac{1}{2\pi}\,\tilde Z\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ with $\tilde Z^{2}=-e_t$, in the parent's own form. The action that produces it has the kinetic coefficient $\frac{1}{2\pi}\tilde Z$ in place of $i \frac{1}{2\pi}$, because the variation must return the equation's own operator.
 
-The reality condition. With $K=\frac{c}{4\pi}\big(\tilde\Xi^{*}\tilde Z\partial\tilde\Xi-(\partial\tilde\Xi^{*})\tilde Z\tilde\Xi\big)$,
+The reality condition. With $K=\frac{1}{4\pi}\big(\tilde\Xi^{*}\tilde Z\partial\tilde\Xi-(\partial\tilde\Xi^{*})\tilde Z\tilde\Xi\big)$,
 
 $$
-K^{*}=\frac{c}{4\pi}\Big((\partial\tilde\Xi^{*})\tilde Z^{*}\tilde\Xi-\tilde\Xi^{*}\tilde Z^{*}\partial\tilde\Xi\Big),
+K^{*}=\frac{1}{4\pi}\Big((\partial\tilde\Xi^{*})\tilde Z^{*}\tilde\Xi-\tilde\Xi^{*}\tilde Z^{*}\partial\tilde\Xi\Big),
 $$
 
 so $K^{*}=K$ exactly when $\tilde Z^{*}=-\tilde Z$. **The action is real exactly when the root is anti-Hermitian**, and every root of $-e_t$ is.
@@ -78,7 +78,7 @@ What the reality does not use. It does not use the centrality of the root, and i
 
 The selection rule. Not examined here. The Hamiltonian is Hermitian by the article's licence, so no sector is excluded; the anti-Hermitian potential and its complex frequency are the scalar family's, where the potential is a free element.
 
-What reality does not buy. The stronger requirement. The parent requires the generator $-\frac{2\pi \tilde Z\tilde H_\Psi}{c}$ to be anti-Hermitian for every Hermitian $\tilde H_\Psi$, so that the flow preserves the norm. In $t'$ the generator is $2\pi\tilde Z^{-1}\tilde H_\Psi$, and its anti-Hermiticity is
+What reality does not buy. The stronger requirement. The parent requires the generator $-2\pi \tilde Z\tilde H_\Psi$ to be anti-Hermitian for every Hermitian $\tilde H_\Psi$, so that the flow preserves the norm. In $t'$ the generator is $2\pi\tilde Z^{-1}\tilde H_\Psi$, and its anti-Hermiticity is
 
 $$
 \big(\tilde Z^{-1}\tilde H_\Psi\big)^{*}=-\tilde Z^{-1}\tilde H_\Psi
@@ -111,8 +111,8 @@ A caveat in the other direction. Reality of the spectrum does not imply that the
 The boundary term. Varying $\tilde\Xi^{*}$ and integrating the kinetic term by parts gives
 
 $$
-\delta S=\int\mathrm{d}t'\;\mathrm{Sc}\Big[\delta\tilde\Xi^{*}\big(\frac{1}{2\pi} c\,\tilde Z\,\partial\tilde\Xi-\tilde H_\Psi\tilde\Xi\big)\Big]
--\frac{c}{4\pi}\Big[\mathrm{Sc}\big(\delta\tilde\Xi^{*}\tilde Z\tilde\Xi\big)\Big]_{\mathrm{bdy}},
+\delta S=\int\mathrm{d}t'\;\mathrm{Sc}\Big[\delta\tilde\Xi^{*}\big(\frac{1}{2\pi}\tilde Z\,\partial\tilde\Xi-\tilde H_\Psi\tilde\Xi\big)\Big]
+-\frac{1}{4\pi}\Big[\mathrm{Sc}\big(\delta\tilde\Xi^{*}\tilde Z\tilde\Xi\big)\Big]_{\mathrm{bdy}},
 $$
 
 and the boundary term vanishes when $\delta\tilde\Xi^{*}$ vanishes at both ends. **The boundary condition is a condition on the field's variation and not on its value**, and it is the same condition for every root.
@@ -122,7 +122,7 @@ Reality is what makes the second variation redundant. Because the action is real
 $$
 \delta S=2\,\mathrm{Re}\int\mathrm{d}t'\;\mathrm{Sc}\big[\delta\tilde\Xi^{*}E\big],
 \qquad
-E=\frac{1}{2\pi} c\,\tilde Z\,\partial\tilde\Xi-\tilde H_\Psi\tilde\Xi,
+E=\frac{1}{2\pi}\tilde Z\,\partial\tilde\Xi-\tilde H_\Psi\tilde\Xi,
 $$
 
 and it holds for every anti-Hermitian root, for the same reason the action is real. Two variations for the price of one is the payoff of the reality established above.
@@ -252,8 +252,8 @@ Parseval is the Noether charge's transform, $Q_N=\sum_j\lvert c_j\rvert^{2}$, ex
 | $S_\omega[\tilde X]=\int\mathrm{d}t'\,\langle\tilde X,\sigma(\omega)\tilde X\rangle$ | The action at fixed frequency; the quadratic form whose kernel is the symbol |
 | $\sigma(\omega)=f_{\mathrm{frq}}\,e_t-\tilde H_\Psi$ | The symbol; the Euler–Lagrange operator of $S_\omega$ |
 | $\tilde Z^{2}=-e_t$, $\tilde Z^{*}=-\tilde Z$ | A root; anti-Hermitian, hence the action is real |
-| $\frac{1}{2\pi} c\,\tilde Z$ | The kinetic coefficient of the action with a root |
-| $E=\frac{1}{2\pi} c\,\tilde Z\partial\tilde\Xi-\tilde H_\Psi\tilde\Xi$ | The Euler–Lagrange bracket; its vanishing is the equation |
+| $\frac{1}{2\pi}\tilde Z$ | The kinetic coefficient of the action with a root |
+| $E=\frac{1}{2\pi}\tilde Z\partial\tilde\Xi-\tilde H_\Psi\tilde\Xi$ | The Euler–Lagrange bracket; its vanishing is the equation |
 | $100$, $32$, $30$, $37$ | Draws with a real spectrum, out of one hundred, for $i$, $\vec e_z$, $\vec e_x$, $(\vec e_x+\vec e_z)/\sqrt2$ |
 | $h_t^{2}\ge h_\perp^{2}$ | The cone on which the pencil has real zeros |
 | $Q_N=\sum_j\lvert c_j\rvert^{2}$ | The charge; Parseval's identity |

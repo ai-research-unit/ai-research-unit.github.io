@@ -24,6 +24,10 @@ TOKEN = re.compile(r"(?<![_^{])\\mathrm\{(" + "|".join(UNITS) + r")\}")
 # are the involution, while `\mathrm{J}` after a number is the joule.  Measured: eight files in
 # the corpus carry the subscripted form, and every unsubscripted `\mathrm{J}` is a joule.
 SCRIPT_J = re.compile(r"\\mathrm\{J\}(?=[_(])")
+# The same rule for the V: a roman V that no number precedes is the pure-vector
+# part of an element (_{\\mathrm{V}}) or the quaternion's V symbol, not the volt.
+# A volt always follows a number or a display, and BARE owns that shape.
+SCRIPT_V = re.compile(r"(?<![0-9\ue000])\\mathrm\{V\}")
 PLACEHOLDER = "\ue000"
 BARE = re.compile(r"(?:" + PLACEHOLDER + r"|[0-9])\s*(" + "|".join(UNITS) + r")\b")
 SCALE = re.compile(r"\b(l|t|m|E|T|q|p|A|F|B|H)_[P]\b")
@@ -68,7 +72,8 @@ def main(path):
 
     # 1. unit tokens
     hits = [(i + 1, l) for i, l in enumerate(lines)
-            if TOKEN.search(SCRIPT_J.sub(lambda m: "#" * len(m.group(0)), l))]
+            if TOKEN.search(SCRIPT_V.sub(lambda m: "#" * len(m.group(0)),
+                                         SCRIPT_J.sub(lambda m: "#" * len(m.group(0)), l)))]
     print(f"[1] unit tokens: {len(hits)}")
     for i, l in hits:
         print(f"    {i}: {l.strip()[:150]}")

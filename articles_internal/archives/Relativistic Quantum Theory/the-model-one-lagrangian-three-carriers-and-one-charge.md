@@ -25,7 +25,7 @@
 
 **The two conjugations.** $\xi^{*}$ is the quaternion conjugation composed with complex conjugation, and $\xi^{\natural}$ is the reversion. They agree on the real subspace and differ by a sign on the vector part's square; the corpus's *Fundamental and Derived Elements* derives both, and the action below uses $\natural$ on bosonic bilinears and $*$ on fermionic ones, as the parent articles do.
 
-**The gradient.** $\tilde\nabla_\Phi$ is the corpus's four-gradient in the $\Phi$-gauge, with $\tilde\nabla_\Phi\tilde\nabla_\Phi^{\natural}=\Box$. The d'Alembertian's sign convention is the one fixed in the Klein–Gordon article: a plane wave $e^{i(\vec k\cdot\vec r-\omega t)}$ solves $(\Box+\omega^{2}/c^{2}-\vec k^{2})\phi=0$.
+**The gradient.** $\tilde\nabla_\Phi$ is the corpus's four-gradient in the $\Phi$-gauge, with $\tilde\nabla_\Phi\tilde\nabla_\Phi^{\natural}=\Box$. The d'Alembertian's sign convention is the one fixed in the Klein–Gordon article: a plane wave $e^{i(\vec k\cdot\vec r-\omega t)}$ solves $(\Box+\omega^{2}-\vec k^{2})\phi=0$.
 
 **The covariant derivative.** With $q$ the charge and $h$ the action quantum,
 
@@ -35,9 +35,9 @@ $$
 
 where $\tilde A_\Phi$ is the central connection and the coefficient is the corpus's standard $2\pi q$, chosen so that the phase of a charged field advances by $2\pi$ when the potential's line integral equals $h/q$.
 
-**The field strength.** $\tilde F=c\,\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)$, with the $c$ carrying the dimensions the corpus's electromagnetism articles fix. Its scalar part vanishes identically, which is the algebraic statement that $\tilde F$ is a two-form.
+**The field strength.** $\tilde F=\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)$, with the unit speed carrying the dimensions the corpus's electromagnetism articles fix. Its scalar part vanishes identically, which is the algebraic statement that $\tilde F$ is a two-form.
 
-**The measure and the frequencies.** $\mathrm{d}^{4}r$ is the four-volume element and $\nu_m=mc$ is the frequency associated with a mass $m$. Below, $\nu_0=m_0c$ for the scalar and $\nu_{1/2}=m_{1/2}c$ for the fermion.
+**The measure and the frequencies.** $\mathrm{d}^{4}r$ is the four-volume element and $\nu_m=m$ is the frequency associated with a mass $m$. Below, $\nu_0=m_0$ for the scalar and $\nu_{1/2}=m_{1/2}$ for the fermion.
 
 **The pairing.** $\mathrm{Sc}(\xi^{*}\xi)$ for the fermionic bilinears and $\mathrm{Re}\,\mathrm{Sc}(\xi\xi)$ for the bosonic ones. The difference is the one the corpus's Dirac and Maxwell articles already use, and it is what makes the fermionic kinetic term first order and the bosonic one second order.
 
@@ -55,7 +55,7 @@ $$
 
 **Five terms, and the count is the article's first claim.** The field term, the fermion's kinetic term with its mass, the scalar's kinetic term, the scalar's mass term, and the scalar's quartic. No term is a correction to another; each is a separate structure with its own coefficient, and the coefficient inventory is what 1.2 counts.
 
-**The dimensions, term by term.** Every term has dimension of action density, because every term is multiplied by $\mathrm{d}^4r$ inside a functional whose exponential is $e^{iS}$. The field term's $\tilde F\tilde F^{\natural}$ has dimension $(\text{field})^{2}(\text{length})^{-4}$ after the $c$ is accounted for; the fermion's $\bar\psi\tilde\nabla\psi$ has dimension $(\text{field})^{2}(\text{length})^{-1}$, and the $\nu_{1/2}$ term restores the missing length because $\nu$ is an inverse length. The scalar's terms are the same bookkeeping one power of the field higher. Nothing in the five terms is dimensionally anomalous, and that is the statement that the functional is power-counting renormalisable in four dimensions — a claim 6.5 tests at one loop.
+**The dimensions, term by term.** Every term has dimension of action density, because every term is multiplied by $\mathrm{d}^4r$ inside a functional whose exponential is $e^{iS}$. The field term's $\tilde F\tilde F^{\natural}$ has dimension $(\text{field})^{2}(\text{length})^{-4}$ after the unit speed is accounted for; the fermion's $\bar\psi\tilde\nabla\psi$ has dimension $(\text{field})^{2}(\text{length})^{-1}$, and the $\nu_{1/2}$ term restores the missing length because $\nu$ is an inverse length. The scalar's terms are the same bookkeeping one power of the field higher. Nothing in the five terms is dimensionally anomalous, and that is the statement that the functional is power-counting renormalisable in four dimensions — a claim 6.5 tests at one loop.
 
 **Order in the coupling.** Expand the covariant derivative: $\tilde\nabla_{\mathrm{gco}}=\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$. The functional therefore contains terms of order $q^{0}$ (the free actions), $q^{1}$ (the three-point vertices) and $q^{2}$ (the seagull). It contains no term of order $q^{3}$ or higher, and that is the statement that the coupling is minimal: every higher power of the connection in the action is a power of the *same* two terms, not a new structure.
 
@@ -141,14 +141,14 @@ One functional, five terms, three carriers, one charge, four free numbers. The p
 | $\tilde\nabla_\Phi$ | the four-gradient in the $\Phi$-gauge |
 | $\tilde\nabla_{\mathrm{gco},\Phi}$ | the covariant derivative, $\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$ |
 | $\tilde A_\Phi$ | the central connection, the photon |
-| $\tilde F$ | $c\,\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)$ |
+| $\tilde F$ | $\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)$ |
 | $\psi$ | the charged Dirac field |
 | $\tilde\Xi$ | the charged complex scalar field |
 | $q$ | the one charge |
 | $m_{1/2},\ m_0$ | the fermion and scalar masses |
-| $\nu_{1/2},\ \nu_0$ | $m_{1/2}c$, $m_0c$ |
+| $\nu_{1/2},\ \nu_0$ | $m_{1/2}$, $m_0$ |
 | $\varpi_{\mathrm{cpl}}$ | the quartic coupling |
-| $h,\ c$ | the action quantum and the speed of light |
+| $h$ | the action quantum |
 
 ## Further Reading
 
@@ -162,7 +162,7 @@ One functional, five terms, three carriers, one charge, four free numbers. The p
 
 **Why derive it here.** The current is the third of the three appearances of $q$, and it is the one a reader can check against the functional with no further import. It is also the object that makes the Ward identity a statement about this action and not about quantum field theory in general.
 
-**The variation.** Vary $\tilde A_\Phi\mapsto\tilde A_\Phi+\delta\tilde A_\Phi$ and keep only the terms linear in $\delta\tilde A_\Phi$. The field term contributes $-\tfrac12\mathrm{Sc}(\tilde F\,\delta\tilde F^{\natural})$, and $\delta\tilde F=c\,\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\delta\tilde A_\Phi\bigr)$. Integrating by parts moves the derivative off $\delta\tilde A_\Phi$ and produces the divergence of $\tilde F$.
+**The variation.** Vary $\tilde A_\Phi\mapsto\tilde A_\Phi+\delta\tilde A_\Phi$ and keep only the terms linear in $\delta\tilde A_\Phi$. The field term contributes $-\tfrac12\mathrm{Sc}(\tilde F\,\delta\tilde F^{\natural})$, and $\delta\tilde F=\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\delta\tilde A_\Phi\bigr)$. Integrating by parts moves the derivative off $\delta\tilde A_\Phi$ and produces the divergence of $\tilde F$.
 
 **The matter contribution.** Each covariant derivative contributes
 

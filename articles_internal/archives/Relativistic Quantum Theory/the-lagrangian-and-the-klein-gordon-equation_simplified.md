@@ -5,7 +5,7 @@
 
 **Claim.** One action in element form has the biquaternion Klein–Gordon equation $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi=0$ as its Euler–Lagrange equation, its three continuous symmetries give the charge, the energy and the stress, and it separates exactly into four scalar actions, one per coefficient — so the biquaternion form adds a compact statement of the equation and one derivation of three currents, and no new physics.
 
-**Symbols:** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ the algebra with $e_t=1$, $\vec e_\imath^2=-e_t$ and central $i$; $\tilde\Xi=\Xi_te_t+\Xi_x\vec e_x+\Xi_y\vec e_y+\Xi_z\vec e_z$ the field; $\tilde\Xi^{*}$ the Hermitian conjugate, treated as independent in the variation; $\mathrm{Sc}$ the coefficient of $e_t$; $\tilde\nabla_\Phi$ the gradient with $R_t=ir_t^{\prime}$ and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^2/\partial r_t^{\prime 2}$; $\nu_m=mc$; $j$ the charge current; $\rho_{\mathrm{chg}}$ the parent's charge density; $T_{\imath\jmath}$ the stress; $\mathcal{L}$ the Lagrangian density; $\tilde M$ the potential coefficient.
+**Symbols:** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ the algebra with $e_t=1$, $\vec e_\imath^2=-e_t$ and central $i$; $\tilde\Xi=\Xi_te_t+\Xi_x\vec e_x+\Xi_y\vec e_y+\Xi_z\vec e_z$ the field; $\tilde\Xi^{*}$ the Hermitian conjugate, treated as independent in the variation; $\mathrm{Sc}$ the coefficient of $e_t$; $\tilde\nabla_\Phi$ the gradient with $R_t=ir_t^{\prime}$ and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^2/\partial r_t^{\prime 2}$; $\nu_m=m$; $j$ the charge current; $\rho_{\mathrm{chg}}$ the parent's charge density; $T_{\imath\jmath}$ the stress; $\mathcal{L}$ the Lagrangian density; $\tilde M$ the potential coefficient.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ $S[\tilde\Xi,\tilde\Xi^{*}]=\int d^4x\,\mathrm{Sc}[(\partial_{r_t^{\prime}}\tild
 
 Varying $\tilde\Xi$ with $\tilde\Xi^{*}$ independent — legitimate over $\mathbb{C}$ and the standard device for an action first order in the conjugate — gives $S[\tilde\Xi+\delta\tilde\Xi]-S[\tilde\Xi]=2\,\mathrm{Re}\int d^4x\,\mathrm{Sc}[\delta\tilde\Xi^{*}(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi]$, and since $\mathrm{Sc}$ is non-degenerate on $\mathbb{B}$ the bracket must vanish: $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi=0$ as an element, which is eight real equations.
 
-The three signs are fixed from one plane wave: with coefficients $(a,b,c)$ the Euler–Lagrange equation forces $a\nu_t^{\prime 2}+b\nu_\Phi^2=c\nu_m^2$, and the convention $\Box_\Phi=\Delta_\Phi-\partial_{r_t^{\prime}}^2$ requires $\nu_t^{\prime 2}-\nu_\Phi^2=+\nu_m^2$, so $(a,b,c)=(1,-1,1)$. The overall normalisation is fixed once: there is no factor of $\frac12$, so the charge and energy below carry the constants written and no others.
+The three signs are fixed from one plane wave: with coefficients $(a,b,d)$ the Euler–Lagrange equation forces $a\nu_t^{\prime 2}+b\nu_\Phi^2=d\nu_m^2$, and the convention $\Box_\Phi=\Delta_\Phi-\partial_{r_t^{\prime}}^2$ requires $\nu_t^{\prime 2}-\nu_\Phi^2=+\nu_m^2$, so $(a,b,d)=(1,-1,1)$. The overall normalisation is fixed once: there is no factor of $\frac12$, so the charge and energy below carry the constants written and no others.
 
 ### 2. Why the Hermitian pairing and not the quaternionic one
 

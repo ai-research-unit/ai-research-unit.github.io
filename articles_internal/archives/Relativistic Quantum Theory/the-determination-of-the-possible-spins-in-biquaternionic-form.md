@@ -142,9 +142,9 @@ which give $C=2\,\frac{1}{4\pi^{2}}$ on all three states. The value is $\frac{1}
 
 **The physical interpretation.** A vector field. In the rest frame of a massive vector the three weights are the three polarizations. For a massless one the longitudinal state is removed and two helicities remain. The photon, the $W_{\pm}$, the $Z$ and the gluons are the observed instances.
 
-**The massless count and the cone.** The two helicities are the self-dual and the anti-self-dual halves of the field strength, $\vec E+i c\vec B$ and $\vec E-i c\vec B$. The removed state is the longitudinal direction $\vec u_\Phi$, the unit vector along the momentum, which is the helicity-zero eigenvector. The algebra exhibits the third eigenvector; it does not remove it. The removal is a fixing condition, and the principle that fixes the representative is imported.
+**The massless count and the cone.** The two helicities are the self-dual and the anti-self-dual halves of the field strength, $\vec E+i\vec B$ and $\vec E-i\vec B$. The removed state is the longitudinal direction $\vec u_\Phi$, the unit vector along the momentum, which is the helicity-zero eigenvector. The algebra exhibits the third eigenvector; it does not remove it. The removal is a fixing condition, and the principle that fixes the representative is imported.
 
-**Masslessness, the cone and $N=0$.** The mass shell is the level set $N=-m^2c^2$ of the norm $N=\langle\tilde P_{\Phi}\rangle_\natural$ of the four-momentum. The massless case is $N=0$, the zero-divisor cone. On that cone the little group is the double cover of $E(2)$. The algebra marks the cone: among the level sets of $N$ on the material sector, $N=0$ is the only one that is a cone, the only one on which the four-momentum is not invertible, and the only one invariant under rescaling. It does not choose $m=0$: the norm is homogeneous, so the algebra carries no preferred mass. The choice $m=0$ is an input.
+**Masslessness, the cone and $N=0$.** The mass shell is the level set $N=-m^2$ of the norm $N=\langle\tilde P_{\Phi}\rangle_\natural$ of the four-momentum. The massless case is $N=0$, the zero-divisor cone. On that cone the little group is the double cover of $E(2)$. The algebra marks the cone: among the level sets of $N$ on the material sector, $N=0$ is the only one that is a cone, the only one on which the four-momentum is not invertible, and the only one invariant under rescaling. It does not choose $m=0$: the norm is homogeneous, so the algebra carries no preferred mass. The choice $m=0$ is an input.
 
 ## Why There Is No Fourth
 
@@ -174,7 +174,7 @@ $$
 W_{\imath}=\tfrac12\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}M_{\jmath\rho}P_\sigma .
 $$
 
-In the rest frame $W_0=0$ and $\vec W=mc\vec S$, so $\vec W^2=\frac{1}{4\pi^{2}}\,m^{2}\,c^{2}\,s\,(s+1)$. With the corpus norm convention, in which the norm of the four-momentum is $N=-m^2c^2$, the invariant is $-\sum_{\imath}  W_{\imath} W_{\imath}=-\frac{1}{4\pi^{2}}\,N\,s\,(s+1)=\frac{1}{4\pi^{2}}\,m^{2}\,c^{2}\,s\,(s+1)$. The rotation Casimir is the rest-frame shadow of the covariant invariant.
+In the rest frame $W_0=0$ and $\vec W=m\vec S$, so $\vec W^2=\frac{1}{4\pi^{2}}\,m^{2}\,s\,(s+1)$. With the corpus norm convention, in which the norm of the four-momentum is $N=-m^2$, the invariant is $-\sum_{\imath}  W_{\imath} W_{\imath}=-\frac{1}{4\pi^{2}}\,N\,s\,(s+1)=\frac{1}{4\pi^{2}}\,m^{2}\,s\,(s+1)$. The rotation Casimir is the rest-frame shadow of the covariant invariant.
 
 **The Lorentz label.** Under left multiplication by $SL(2,\mathbb{C})$ the algebra carries the chiral spinor $(\tfrac12,0)$ with multiplicity two; under conjugation it carries the four-vector $(\tfrac12,\tfrac12)$. The conjugate chirality $(0,\tfrac12)$ is the conjugate module $S_{\mathrm c}$, with a conjugate-linear action; it is not a complex $\mathbb{B}$-module. The rotation spin $s$ is the little-group label; it is not the full Lorentz label, and the split of the four-vector into $0\oplus1$ is the work of the compact subgroup.
 
@@ -206,7 +206,7 @@ where $\theta_{\mathrm{sol}}$ is the oriented solid angle of the loop, with the 
 
 **No mass and no dynamics.** The Casimir is kinematical. No mass, no Hamiltonian and no equation of motion follow from it.
 
-**No masslessness.** The mass shell is the level set $N=-m^2c^2$; the null case $N=0$ is the zero-divisor cone. The cone marks the massless case but does not choose it. Masslessness is an input.
+**No masslessness.** The mass shell is the level set $N=-m^2$; the null case $N=0$ is the zero-divisor cone. The cone marks the massless case but does not choose it. Masslessness is an input.
 
 **No fourth elementary spin.** The closure is for $\mathbb{B}$ alone. Higher spin requires a tensor product, and a tensor product is not a subcarrier of $\mathbb{B}$.
 
@@ -238,7 +238,7 @@ The physical interpretation is the scalar, the spinor and the vector, and the ob
 | $C=\tilde S_{\Psi,\mathrm{adj}}^2$ | The Casimir, $\sum_{\imath\in\{x,y,z\}}(\tilde S_{\Psi,\mathrm{adj},k})^2$ |
 | $s$ | The spin label |
 | $\vec u$ | A unit real pure quaternion, an axis |
-| $N=\langle\tilde P_{\Phi}\rangle_\natural$ | The biquaternion norm of the four-momentum; $N=-m^2c^2$ |
+| $N=\langle\tilde P_{\Phi}\rangle_\natural$ | The biquaternion norm of the four-momentum; $N=-m^2$ |
 | $W_{\imath}$ | The Pauli–Lubanski vector |
 
 ## Further Reading
@@ -253,5 +253,5 @@ The physical interpretation is the scalar, the spinor and the vector, and the ob
 - [The Spin–Statistics Theorem in Biquaternionic Form](../../../articles_physics/the-spin-statistics-theorem-in-biquaternionic-form.html), for the theorem, its ingredients and the algebra's own fermionic mode.
 - [The Spinor Module in Biquaternionic Form and Its Lorentz Action](../../../articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html), for the module, the symplectic form and the Lorentz action.
 - [The Photon in Biquaternionic Form](../../../articles_physics/the-photon-in-biquaternionic-form.html), for the helicity operator, the self-dual split and the reduction by the redundancy to two polarizations.
-- [The Null Four-Momentum: The Cone Derives $c$, the Mass Term Is Added](../../../articles_physics/the-null-four-momentum.html), for the mass shell as a norm level set, the $N=0$ cone, and the verdict that masslessness is an input.
+- [The Null Four-Momentum: The Cone, and the Mass Term Added](../../../articles_physics/the-null-four-momentum.html), for the mass shell as a norm level set, the $N=0$ cone, and the verdict that masslessness is an input.
 - [The Group of Invertibles, the Cone and the Orders](../../../articles_physics/the-group-of-invertibles-the-cone-and-the-orders.html), for the massless spectrum carried by the cone.

@@ -9,7 +9,7 @@ At this rung the coupling adds no term to the action; it changes one variable. T
 
 *First, the action is written in invariant variables, so its local invariance is not a symmetry but a redundancy already quotiented out.* The free action's phase $S_{\tilde\Xi}$ and the potentials appear only in the combination $\partial_{\imath} S_{\tilde\Xi}-q A_{\imath}$. The action is therefore a functional of $\varrho$ and that combination alone, and no shift of either moves it. At the first-order rung the invariance had to be checked term by term inside two brackets; here the bracket is one object and the checking is a definition.
 
-*Second, the mass shell is unchanged in form and the whole of the coupling is in the velocity.* The variation of the density returns $\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}=-c^{2}-2Q_{\mathrm{qnt}}/m$, the free display verbatim, with $V$ the mechanical velocity. The connection's spatial part enters the velocity and not the shell: the shell's right-hand side carries the density and the d'Alembertian, and the coupling cannot reach either.
+*Second, the mass shell is unchanged in form and the whole of the coupling is in the velocity.* The variation of the density returns $\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}=-1-2Q_{\mathrm{qnt}}/m$, the free display verbatim, with $V$ the mechanical velocity. The connection's spatial part enters the velocity and not the shell: the shell's right-hand side carries the density and the d'Alembertian, and the coupling cannot reach either.
 
 *Third, the vorticity is the field strength, and the action says why it costs nothing.* The velocity's curl is the curl of a potential, so $\omega_{\imath\jmath}=ϙ F_{\imath\jmath}/m$ is an identity about the variables and not an equation about the flow. In the Clebsch language the connection supplies the second and third potentials, and their rank is the field's.
 
@@ -24,12 +24,12 @@ The conventions are restated here so that every sign below is checkable from thi
 One substitution, in the four-derivative of the phase, and the action is the free one written in the new variable.
 
 $$
-\boxed{\;\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}\Bigl[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+c^{2}\Bigr]-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2},
+\boxed{\;\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}\Bigl[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+1\Bigr]-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2},
 \qquad
 V_{\Phi,\imath}=\frac{\partial_{\imath} S_{\tilde\Xi}-q A_{\imath}}{m}\;}
 $$
 
-Compare the two displays: the dust term, the coefficient $m\rho_{\mathrm{num}}/2$, the $c^{2}$, the gradient energy with its $\frac{1}{4\pi^{2}}/2m$ — every symbol is the free one. What is different is that $V$ is no longer a pure gradient, and the whole of the coupling is in that one word.
+Compare the two displays: the dust term, the coefficient $m\rho_{\mathrm{num}}/2$, the unit term, the gradient energy with its $\frac{1}{4\pi^{2}}/2m$ — every symbol is the free one. What is different is that $V$ is no longer a pure gradient, and the whole of the coupling is in that one word.
 
 The connection is a central element of $\mathbb{B}_\Phi$, so it multiplies the phase factor of the word and commutes past the amplitude. A term built from $\varrho$ and its derivatives therefore cannot contain $\tilde A_\Phi$ at all. In the action that is the second term: **the gradient energy is the unique term the coupling cannot reach, and it is the whole of the quantum sector.**
 
@@ -48,7 +48,7 @@ which is $\partial_{\imath}\tilde J_{\Phi,\imath}=0$ with $\tilde J_\Phi=\rho_{\
 Varying the amplitude gives the free shell verbatim.
 
 $$
-\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}=-c^{2}-\frac{2Q_{\mathrm{qnt}}}{m},
+\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}=-1-\frac{2Q_{\mathrm{qnt}}}{m},
 \qquad
 Q_{\mathrm{qnt}}=-\frac{\Box_\Phi \varrho}{8\pi^{2}m\varrho},
 $$
@@ -101,11 +101,11 @@ A rotational fluid written in Eulerian variables needs the pair $(\alpha_{\mathr
 
 Three objects are exactly the free ones.
 
-*The gradient energy.* $-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, unchanged, because it carries the amplitude and the connection reaches the phase.
+*The gradient energy.* $-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, unchanged, because it carries the amplitude and the connection reaches the phase.
 
 *The quantum potential and the quantum stress.* $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and its derivatives, and the block's identity $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_{\imath} Q_{\mathrm{qnt}}$ is unchanged with it.
 
-*The mass shell's right-hand side.* $-c^{2}-2Q_{\mathrm{qnt}}/m$ is the free display's, and the coupling's only trace in the shell is that the velocity is mechanical.
+*The mass shell's right-hand side.* $-1-2Q_{\mathrm{qnt}}/m$ is the free display's, and the coupling's only trace in the shell is that the velocity is mechanical.
 
 So the coupling's entire content is one substitution in one variable, and the action states that in a form no equation-by-equation account can. The block's charged article says the same thing in three sentences — the force becomes the Lorentz force, the quantum force stays, the density is untouched — and the action says it as one line: the variables are $(\varrho,W)$ and only $W$ is charged.
 
@@ -123,7 +123,7 @@ The charge's sign is $q$'s and the density is positive, so a change of sign of $
 
 **The free article's irrotationality is the statement $F=0$.** [The Spin-Zero Fluid](the-spin-zero-fluid.html) derives the free flow's irrotationality from the velocity being a gradient, and the derivation is right; what the coupling adds is that the premise was never about the field. **A fluid that is irrotational because its velocity is a gradient is a fluid coupled to a connection with no curl**, and the coupling is what makes that reading available. The vorticity's display $\omega_{\imath\jmath}=ϙF_{\imath\jmath}/m$ is then not a new result but the free result plus the recognition of what it assumed.
 
-**The charge-sign boundary is an invariant set, and that answers the objection one always gets.** On a fixed branch the charge density is $\rho_{\mathrm{num}}(E+ϙc\,a'_t)/m c$, so it changes sign where $E+ϙc\,a'_t=0$; and because that bracket is the invariant one, the surface is fixed by the pair and by no choice of representative. **The threshold is not an artefact of the gauge**, the number density $\varrho^{2}$ never changes sign and never vanishes there, and what crosses zero is the charge density and nothing else. That is the Klein paradox's kinematics stated as a statement about invariance rather than about a solution — the dynamics is the spin-zero article's, and this article claims the invariance and no more.
+**The charge-sign boundary is an invariant set, and that answers the objection one always gets.** On a fixed branch the charge density is $\rho_{\mathrm{num}}(E+ϙa'_t)/m$, so it changes sign where $E+ϙa'_t=0$; and because that bracket is the invariant one, the surface is fixed by the pair and by no choice of representative. **The threshold is not an artefact of the gauge**, the number density $\varrho^{2}$ never changes sign and never vanishes there, and what crosses zero is the charge density and nothing else. That is the Klein paradox's kinematics stated as a statement about invariance rather than about a solution — the dynamics is the spin-zero article's, and this article claims the invariance and no more.
 
 **And the one thing the connection cannot do.** It is central per component, so it multiplies the phase factor and commutes past the amplitude; it cannot reach inside the product $e^{i\theta_{\mathrm{pha}}}\varepsilon$ and therefore **cannot change the branch**. A local transformation moves the phase and the potential together and leaves the branch where it was, so **charge conjugation is not an effect of the connection** — it is the algebra's own operation on $\varepsilon$, and the coupling is blind to it. That blindness is why the coupling can be written as one substitution in one variable and why no charge-dependent term can appear in anything built from $\varrho$.
 
@@ -151,13 +151,13 @@ At the frame's degeneracy, where the potential's extremum is not unique. The art
 
 ## Open Questions
 
-$\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ with $\gamma=(E+ϙ a'_t)/(mc^{2})$, so the charge density's sign is the energy's and the action's indefiniteness is inherited. Whether a single functional covers both signs, and whether the two are related by charge conjugation, is the second category's question; the action states the problem and does not solve it.
+$\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ with $\gamma=(E+ϙ a'_t)/m$, so the charge density's sign is the energy's and the action's indefiniteness is inherited. Whether a single functional covers both signs, and whether the two are related by charge conjugation, is the second category's question; the action states the problem and does not solve it.
 
 The chart fails at $\varrho=0$, and here the failure is on a surface that also carries a phase singularity with a flux through it. The block's charged article states the flux quantisation; whether the action requires a boundary term there is open.
 
 ## Summary
 
-The action. $\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+c^{2}]-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, with $V_{\imath}=(\partial_{\imath} S-q A_{\imath})/m$: the free action in a new variable.
+The action. $\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+1]-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, with $V_{\imath}=(\partial_{\imath} S-q A_{\imath})/m$: the free action in a new variable.
 
 The variations. The phase gives $\partial_{\imath}(\rho_{\mathrm{num}}V_{\Phi,\imath})=0$; the amplitude gives the free shell verbatim; the gradient of the second is $\mathrm{d}\vec p_{\mathrm{mech}}/\mathrm{d}t=-ϙ(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$.
 
@@ -178,13 +178,13 @@ What the charge changes. One variable. The gradient energy, the quantum potentia
 | $W_{\imath}=(\partial_{\imath} S_{\tilde\Xi}-q A_{\imath})/m$ | Mechanical four-velocity; the action's second argument |
 | $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$ | Mechanical momentum; $m\tilde V_\Phi$ |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | Proper density; invariant |
-| $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | Charge density; the current's temporal component over $c$ |
+| $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | Charge density; the current's temporal component |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | Quantum potential; coupling-blind |
-| $\mathcal E_{\mathrm{grad}}=-\frac{c}{8\pi^{2}\nu_m}\int\sum_{\imath}(\partial_{\imath} \varrho)^{2}$ | Gradient energy; coupling-blind |
+| $\mathcal E_{\mathrm{grad}}=-\frac{1}{8\pi^{2}\nu_m}\int\sum_{\imath}(\partial_{\imath} \varrho)^{2}$ | Gradient energy; coupling-blind |
 | $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ | Field strength; $m\omega=ϙ F$ |
 | $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$ | Field strengths |
-| $\gamma=E/(mc^{2})$ | Signed Lorentz factor |
-| $\nu_m=mc$ | Mass wave number |
+| $\gamma=E/m$ | Signed Lorentz factor |
+| $\nu_m=m$ | Mass wave number |
 | $\mathcal L_{\mathrm{fl}}$ | The Lagrangian density in the fluid variables |
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part |
 

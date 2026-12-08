@@ -13,7 +13,7 @@ The finding is one sentence. The connection enters the exponent as a shift of on
 
 Four consequences follow, and each is stated exactly or checked.
 
-- The element form's three-term split is the expansion of the chart's single shifted square, and the two interaction terms have the shapes $2c\varrho^{2}\partial\theta_{\mathrm{pha}}$ and $c^{2}\varrho^{2}$ and no other.
+- The element form's three-term split is the expansion of the chart's single shifted square, and the two interaction terms have the shapes $2c_{\imath}\varrho^{2}\partial_{\imath}\theta_{\mathrm{pha}}$ and $c_{\imath}^{2}\varrho^{2}$ and no other.
 - The measure is untouched, because its Jacobian is the scale and the scale is invariant, so the chart's invariance needs no link variable and no argument.
 - The amplitude equation keeps the connection out of its quantum term, and the transport equation becomes the mechanical one; both are the two saddles, exactly as in the free article.
 - The chart's bracket is a squared modulus and therefore real for every connection, so its symbol is real; the equation's squared operator has an imaginary part wherever $\bar c_{\imath}\ne-c_{\imath}$. The chart carries the action's reading of the fork and cannot carry the equation's, and the reason is that the cross term the equation's reading needs has no chart counterpart.
@@ -69,7 +69,7 @@ which is the free phase term, a term linear in the potential, and a term quadrat
 
 The shapes are fixed by the density. The linear term is the density times the phase rate times the potential, which is the current's slot: the polar companion's current is $\rho_{\mathrm{num}}\tilde P_{\mathrm{mech}}/m$ and its phase part is exactly $\rho_{\mathrm{num}}\kappa_{\mathrm{kin}}$. The quadratic term is the density times the potential squared, with the temporal component entering with $+$ and the three spatial ones with $-$ because the bracket is a difference of a temporal and a spatial square. **The sign difference between the scalar and vector potential's squares is the metric's**, and it is the chart's form of the element companion's remark that the two potentials are the two slots of one element.
 
-The fourth term that is absent. The exponent contains no term linear in the potential and linear in the amplitude's gradient. The two interaction terms are $2c\varrho^{2}\partial\theta_{\mathrm{pha}}$ and $c^{2}\varrho^{2}$, and neither contains $\partial \varrho$. **This absence is a structural fact about the chart and it decides the fork of the next but one section.**
+The fourth term that is absent. The exponent contains no term linear in the potential and linear in the amplitude's gradient. The two interaction terms are $2c_{\imath}\varrho^{2}\partial_{\imath}\theta_{\mathrm{pha}}$ and $c_{\imath}^{2}\varrho^{2}$, and neither contains $\partial \varrho$. **This absence is a structural fact about the chart and it decides the fork of the next but one section.**
 
 The quadratic term is not removable and it is what the invariance needs. The linear term alone changes by a total derivative under a local transformation, and the quadratic term is what supplies the remainder; the polar variational companion records the same cancellation as its third result. In the chart the local invariance is visible as an identity between two displayed terms, and this is sharper than the element form's statement, which has to combine the two terms' contributions in the exponent.
 
@@ -92,9 +92,9 @@ $$
 =4\pi^{2}\nu_m^{2}-\frac{\Box_\Phi \varrho}{\varrho},
 $$
 
-which is the polar equation companion's amplitude equation with the mechanical bracket in place of the free one. Read through $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ it is $(\partial_{r'_t}S_{\tilde\Xi}-ϛa'_t)^{2}-\lvert\nabla S_{\tilde\Xi}+ϛ\vec A\rvert^{2}=m^{2}c^{2}-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$, the mass shell with the mechanical momentum and the quantum potential.
+which is the polar equation companion's amplitude equation with the mechanical bracket in place of the free one. Read through $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ it is $(\partial_{r'_t}S_{\tilde\Xi}-ϛa'_t)^{2}-\lvert\nabla S_{\tilde\Xi}+ϛ\vec A\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$, the mass shell with the mechanical momentum and the quantum potential.
 
-The quantum potential is untouched. It is $-\frac{c}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$, a functional of the scale alone, and the connection does not appear in it because the connection does not appear in the amplitude's terms. This is the chart's sharpest statement about the coupling: the coupling changes the relation between the phase's rate and the momentum, and it changes nothing about the curvature of the density.
+The quantum potential is untouched. It is $-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$, a functional of the scale alone, and the connection does not appear in it because the connection does not appear in the amplitude's terms. This is the chart's sharpest statement about the coupling: the coupling changes the relation between the phase's rate and the momentum, and it changes nothing about the curvature of the density.
 
 Stationarity in the angle gives the mechanical transport equation. Varying $\theta_{\mathrm{pha}}$ gives $\sum_{\imath}\partial_{\imath}\bigl(\varrho^{2}\kappa_{\mathrm{kin},\imath}\bigr)=0$, which is the divergence of the density times the mechanical four-velocity. The free article's saddle is the same equation with the free rate, so the coupling's whole effect on the constraint is to replace the phase's gradient by the mechanical one.
 
@@ -108,9 +108,9 @@ The fork, in one sentence. The element companion distinguishes two operators: th
 
 The chart's bracket is the action's. It is a squared modulus, $\lvert(\partial_{\imath}+c_{\imath})\Xi\rvert^{2}=(\partial_{\imath} \varrho)^{2}+\varrho^{2}(\kappa_{\mathrm{kin},\imath})^{2}$, so the exponent is real for every connection and the quadratic form is real. **The chart writes the action's object and nothing else**, and the reason is that a chart of a modulus can write a squared modulus and cannot write a square of an operator.
 
-The equation's reading needs a term the chart does not have. The squared operator's real part carries a term proportional to $c_{\imath}\partial_{\imath} \varrho$, the amplitude–potential cross term, and §*The Two Interaction Terms and Their Shapes* shows that the chart's exponent has no such term: its two interaction terms are $2c\varrho^{2}\partial\theta_{\mathrm{pha}}$ and $c^{2}\varrho^{2}$. **The absence is exact and it is not an approximation**: the chart has two variables and one of them, the angle, carries the whole of the connection, so a term multiplying the potential by the other variable's gradient cannot appear.
+The equation's reading needs a term the chart does not have. The squared operator's real part carries a term proportional to $c_{\imath}\partial_{\imath} \varrho$, the amplitude–potential cross term, and §*The Two Interaction Terms and Their Shapes* shows that the chart's exponent has no such term: its two interaction terms are $2c_{\imath}\varrho^{2}\partial_{\imath}\theta_{\mathrm{pha}}$ and $c_{\imath}^{2}\varrho^{2}$. **The absence is exact and it is not an approximation**: the chart has two variables and one of them, the angle, carries the whole of the connection, so a term multiplying the potential by the other variable's gradient cannot appear.
 
-The consequence is measured. On a periodic grid the symbol of the action's form is real for every coefficient, its imaginary part $1.6\times10^{-17}$; the symbol of the squared form has an imaginary part $2\Sigma c$ in the slot where $\bar c\ne-c$, measured $1.86$ against $2\times2.9973\times0.31=1.858$. **A complex symbol is not a dispersion relation**, so the squared reading's slot is the one that needs the total-derivative bookkeeping the element companion records as an open question.
+The consequence is measured. On a periodic grid the symbol of the action's form is real for every coefficient, its imaginary part $1.6\times10^{-17}$; the symbol of the squared form has an imaginary part $2\Sigma c_{\imath}$ in the slot where $\bar c_{\imath}\ne-c_{\imath}$, measured $1.86$ against $2\times2.9973\times0.31=1.858$. **A complex symbol is not a dispersion relation**, so the squared reading's slot is the one that needs the total-derivative bookkeeping the element companion records as an open question.
 
 What the chart therefore decides and does not decide. It decides which reading is the geometric one: the action's, because the chart can only write it. It does not decide which is correct physics; that is the element companion's open question, and the chart's contribution is to show that the two are not two coordinate systems of one object but two objects, of which only one is a squared modulus.
 
@@ -153,11 +153,11 @@ The honest ledger. The chart contributes one sentence about where the connection
 
 ## Summary
 
-The coupled Klein–Gordon integral read in the chart is the free one with one bracket translated. The connection enters as $\kappa_{\mathrm{kin}}=\partial\theta_{\mathrm{pha}}+2\pi ϛA$, the amplitude's two terms and the mass term are untouched, and the exponent's two interaction terms are $2c\varrho^{2}\partial\theta_{\mathrm{pha}}$ and $c^{2}\varrho^{2}$. The element companion's three-term split is the expansion of this one shift.
+The coupled Klein–Gordon integral read in the chart is the free one with one bracket translated. The connection enters as $\kappa_{\mathrm{kin}}=\partial\theta_{\mathrm{pha}}+2\pi ϛA$, the amplitude's two terms and the mass term are untouched, and the exponent's two interaction terms are $2c_{\imath}\varrho^{2}\partial_{\imath}\theta_{\mathrm{pha}}$ and $c_{\imath}^{2}\varrho^{2}$. The element companion's three-term split is the expansion of this one shift.
 
 The measure is invariant for one reason: its Jacobian is the scale and the scale is invariant. The two saddles are the amplitude equation with the mechanical bracket and the mechanical transport equation, both exact, the second verified to $10^{-13}$ against its Fresnel factor and to $10^{-16}$ against the discrete divergence condition. The quantum potential is untouched because the amplitude's terms are.
 
-The chart carries the action's reading of the covariant square and cannot carry the equation's, because the equation's reading needs a cross term between the potential and the amplitude's gradient and the chart's exponent has none. The measured symbol of the action's form is real for every connection; the squared form's is not, its imaginary part being $2\Sigma c$ in the slot where $\bar c\ne-c$. **That is the chart's contribution to the fork: the two readings are two objects, and only one of them is a squared modulus.**
+The chart carries the action's reading of the covariant square and cannot carry the equation's, because the equation's reading needs a cross term between the potential and the amplitude's gradient and the chart's exponent has none. The measured symbol of the action's form is real for every connection; the squared form's is not, its imaginary part being $2\Sigma c_{\imath}$ in the slot where $\bar c_{\imath}\ne-c_{\imath}$. **That is the chart's contribution to the fork: the two readings are two objects, and only one of them is a squared modulus.**
 
 ## Summary of Notation
 
@@ -168,16 +168,16 @@ The chart carries the action's reading of the covariant square and cannot carry 
 | $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\pi ϛA_{\imath}$ | The mechanical phase rate; the connection's only address |
 | $\tilde\nabla_{\mathrm{gco},\Phi,\imath}(\varrho e^{i\theta_{\mathrm{pha}}}e_t)=e^{i\theta_{\mathrm{pha}}}\bigl(\partial_{\imath} \varrho+i \varrho\kappa_{\mathrm{kin},\imath}\bigr)e_t$ | The exact factorisation of the covariant derivative |
 | $\prod_x \varrho\,\mathrm{d}\varrho\,\mathrm{d}\theta_{\mathrm{pha}}$ | The polar measure; unchanged by a local transformation |
-| $2c\varrho^{2}\partial\theta_{\mathrm{pha}}$ | The linear interaction term; the current's slot |
-| $c^{2}\varrho^{2}$ | The quadratic interaction term; no derivative |
+| $2c_{\imath}\varrho^{2}\partial_{\imath}\theta_{\mathrm{pha}}$ | The linear interaction term; the current's slot |
+| $c_{\imath}^{2}\varrho^{2}$ | The quadratic interaction term; no derivative |
 | $\frac{(2\pi)^{2} ϛ^{2}\varrho^{2}}{h^{2}}\bigl((a'_t)^{2}-\lvert\vec A\rvert^{2}\bigr)$ | The quadratic term in the material slots; the relative sign is the metric's |
 | $\kappa_{\mathrm{kin}}\!\cdot\kappa_{\mathrm{kin}}=4\pi^{2}\nu_m^{2}-\Box_\Phi \varrho/\varrho$ | The amplitude equation; the scale's saddle |
 | $\sum_{\imath}\partial_{\imath}\bigl(\varrho^{2}\kappa_{\mathrm{kin},\imath}\bigr)=0$ | The mechanical transport equation; the angle's saddle |
-| $-\frac{c}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$ | The quantum potential; independent of the connection |
+| $-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$ | The quantum potential; independent of the connection |
 | $\sum_{\imath}(\partial_{\imath}-\bar c_{\imath})(\partial_{\imath}+c_{\imath})$ | The action's paired operator; the chart's object |
 | $\sum_{\imath}(\partial_{\imath}+c_{\imath})^{2}$ | The equation's squared operator; needs a cross term the chart lacks |
-| $2\Sigma c$ | The squared operator's symbol's imaginary part where $\bar c\ne-c$ |
-| $\nu_m=mc$ | The mass parameter |
+| $2\Sigma c_{\imath}$ | The squared operator's symbol's imaginary part where $\bar c_{\imath}\ne-c_{\imath}$ |
+| $\nu_m=m$ | The mass parameter |
 
 ## Further Reading
 

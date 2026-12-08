@@ -16,7 +16,7 @@ The article's sharpest result is the force, and it is order zero alone. Differen
 $$
 \frac{d\vec\pi}{dt'}=q\bigl(\vec E+\vec v\times\vec B\bigr),
 \qquad
-\vec v=\frac{c^{2}\vec\pi}{\mathcal E},
+\vec v=\frac{\vec\pi}{\mathcal E},
 \qquad
 \mathcal E=E-q\omicron_{\mathrm{pot}} ,
 $$
@@ -27,13 +27,13 @@ The criterion must be written on the mechanical momentum, and here the argument 
 
 The second parameter is the free one. $\delta=1/(2\pi\nu_mL)$ does not involve the connection, because the Compton wavelength is the field's and not the potential's. The coupling changes neither parameter.
 
-What the article establishes, in five sentences. The parent's pair is the free pair with two substitutions, and the quantum potential is untouched. Order zero is the mass shell in the mechanical four-momentum, $\mathcal E^{2}/c^{2}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}$, and its gradient is the Lorentz force with $\vec v=c^{2}\vec\pi/\mathcal E$. Order one is the transport equation with the mechanical current, which is invariant and exact. The vorticity is the field's for the current velocity $\vec\pi/m$ and the field's plus an energy-gradient term for the kinematic velocity, and that split has no counterpart in the non-relativistic family because there the two velocities coincide.
+What the article establishes, in five sentences. The parent's pair is the free pair with two substitutions, and the quantum potential is untouched. Order zero is the mass shell in the mechanical four-momentum, $\mathcal E^{2}-\lvert\vec\pi\rvert^{2}=m^{2}$, and its gradient is the Lorentz force with $\vec v=\vec\pi/\mathcal E$. Order one is the transport equation with the mechanical current, which is invariant and exact. The vorticity is the field's for the current velocity $\vec\pi/m$ and the field's plus an energy-gradient term for the kinematic velocity, and that split has no counterpart in the non-relativistic family because there the two velocities coincide.
 
 What is not new. The covariant Madelung pair for a charged scalar field, the mass shell in mechanical variables, the Lorentz force from a Hamilton–Jacobi equation and the vorticity of a charged flow are all standard. Added here: the ordering of the parent's own factorisation against one parameter, the exact form of the vorticity split with the energy-gradient term named, and the statement that the coupling changes the value of every leading term and the accuracy of none.
 
-The sign, stated once. The parent writes the coupling as $ϙ$ with $ϙ=-q$; its mass shell carries $+ϙ c a'_{t}$ in the mechanical energy and its transport carries $-q\vec A$ in the current. Every display here uses $q$, the electric charge, $\vec\pi=\vec\nabla_\Phi S-q\vec A$ and $\mathcal E=E-q\omicron_{\mathrm{pot}}$ with $E=-c\,\partial_{r'_{t}}S$.
+The sign, stated once. The parent writes the coupling as $ϙ$ with $ϙ=-q$; its mass shell carries $+ϙ a'_{t}$ in the mechanical energy and its transport carries $-q\vec A$ in the current. Every display here uses $q$, the electric charge, $\vec\pi=\vec\nabla_\Phi S-q\vec A$ and $\mathcal E=E-q\omicron_{\mathrm{pot}}$ with $E=-\partial_{r'_{t}}S$.
 
-Conventions. Those of the coupled polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$; the connection $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_{t}+\vec A$; $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iq\tilde A_{\imath}$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ with $r'_{t}=ct'$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\nu_m=mc$; $\epsilon=1/(\pi_{\Phi}L)$ with $\pi_{\Phi}=2\pi \lvert\vec\pi\rvert$.
+Conventions. Those of the coupled polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$; the connection $\tilde A_\Phi=i\omicron_{\mathrm{pot}}e_{t}+\vec A$; $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iq\tilde A_{\imath}$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ with $r'_{t}=t'$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\nu_m=m$; $\epsilon=1/(\pi_{\Phi}L)$ with $\pi_{\Phi}=2\pi \lvert\vec\pi\rvert$.
 
 ## The Factorisation and the Pair
 
@@ -51,19 +51,19 @@ and the parenthesis is central, so the derivation is a computation among scalars
 The pair, in the article's letters.
 
 $$
-\Bigl(\frac{\partial S}{\partial r'_{t}}+\frac{q\omicron_{\mathrm{pot}}}{c}\Bigr)^{2}-\lvert\vec\nabla_\Phi S-q\vec A\rvert^{2}=m^{2}c^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
+\Bigl(\frac{\partial S}{\partial r'_{t}}+q\omicron_{\mathrm{pot}}\Bigr)^{2}-\lvert\vec\nabla_\Phi S-q\vec A\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
 \qquad
-\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec\pi\bigr)+\frac{\partial}{\partial r'_{t}}\Bigl(\rho_{\mathrm{num}}\Bigl(\partial_{r'_{t}}S+\frac{q\omicron_{\mathrm{pot}}}{c}\Bigr)\Bigr)=0 .
+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec\pi\bigr)+\frac{\partial}{\partial r'_{t}}\Bigl(\rho_{\mathrm{num}}\Bigl(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}}\Bigr)\Bigr)=0 .
 $$
 
-The first is the amplitude equation and the second the transport equation, and both are the free ones with the two substitutions. The temporal bracket of the second is $-\mathcal E/c$, because $E=-c\,\partial_{r'_{t}}S$, so the two equations already speak in the mechanical variables and the sign is the one the free pair has.
+The first is the amplitude equation and the second the transport equation, and both are the free ones with the two substitutions. The temporal bracket of the second is $-\mathcal E$, because $E=-\partial_{r'_{t}}S$, so the two equations already speak in the mechanical variables and the sign is the one the free pair has.
 
 The mass shell in mechanical variables.
 
 $$
-\frac{\mathcal E^{2}}{c^{2}}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}},
+\mathcal E^{2}-\lvert\vec\pi\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}},
 \qquad
-Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
 \qquad
 \mathcal E=E-q\omicron_{\mathrm{pot}} .
 $$
@@ -91,7 +91,7 @@ The order table is the free table with one substitution.
 Delete the quantum potential.
 
 $$
-\frac{\mathcal E^{2}}{c^{2}}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2},
+\mathcal E^{2}-\lvert\vec\pi\rvert^{2}=m^{2},
 $$
 
 the mass shell of a charge $q$ in the potentials, written in the mechanical energy and momentum.
@@ -101,9 +101,9 @@ The two mechanical variables are the two invariant combinations. $\mathcal E$ is
 The flow. Differentiating the shell along the characteristics,
 
 $$
-\vec v=\frac{d\vec x}{dt'}=\frac{c^{2}\vec\pi}{\mathcal E},
+\vec v=\frac{d\vec x}{dt'}=\frac{\vec\pi}{\mathcal E},
 \qquad
-\lvert\vec v\rvert<c \quad\text{where}\quad \mathcal E^{2}>0 ,
+\lvert\vec v\rvert<1 \quad\text{where}\quad \mathcal E^{2}>0 ,
 $$
 
 so the velocity is the mechanical momentum over the mechanical energy, and the bound is the shell's own content.
@@ -111,13 +111,13 @@ so the velocity is the mechanical momentum over the mechanical energy, and the b
 The gradient of the shell is the Lorentz force, and the identity is exact. With $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$ and $\vec B=\vec\nabla_\Phi\times\vec A$,
 
 $$
--\frac{c^{2}}{2\mathcal E}\,\partial_{i}\Bigl(\frac{\mathcal E^{2}}{c^{2}}-\lvert\vec\pi\rvert^{2}\Bigr)=\frac{d\pi_{i}}{dt'}-q\bigl(\vec E+\vec v\times\vec B\bigr)_{i},
+-\frac{1}{2\mathcal E}\,\partial_{i}\Bigl(\mathcal E^{2}-\lvert\vec\pi\rvert^{2}\Bigr)=\frac{d\pi_{i}}{dt'}-q\bigl(\vec E+\vec v\times\vec B\bigr)_{i},
 $$
 
 so on the shell the left side vanishes and
 
 $$
-\boxed{\ \frac{d\vec\pi}{dt'}=q\bigl(\vec E+\vec v\times\vec B\bigr),\qquad \vec v=\frac{c^{2}\vec\pi}{\mathcal E}\ }
+\boxed{\ \frac{d\vec\pi}{dt'}=q\bigl(\vec E+\vec v\times\vec B\bigr),\qquad \vec v=\frac{\vec\pi}{\mathcal E}\ }
 $$
 
 Two cancellations carry it and both are identities. The mixed derivatives of $S$ commute, which produces $-\partial_{t'}\pi_{i}-q\partial_{t'}A_{i}$; and $\vec\pi$ is a gradient minus $q\vec A$, which produces the curl of $\vec A$ with the sign that makes it $\vec B$.
@@ -135,10 +135,10 @@ $$
 \qquad
 \vec j_{\mathrm{mech}}=\frac{\rho_{\mathrm{num}}}{m}\vec\pi,
 \qquad
-\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}\,\mathcal E}{mc^{2}} ,
+\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}\,\mathcal E}{m} ,
 $$
 
-with the mechanical energy in the charge density and the mechanical momentum in the current, the material length $r'_{t}=ct'$ supplying the one factor between the two forms. **Both are invariant and the free pair's were not**: that is what the coupling buys.
+with the mechanical energy in the charge density and the mechanical momentum in the current, the material length $r'_{t}=t'$ supplying the one factor between the two forms. **Both are invariant and the free pair's were not**: that is what the coupling buys.
 
 It is exact and the limit does not touch it. No term is dropped at any order, and the equation is the free one with the substitutions. The current's carrier is the mechanical momentum, and the reason is the one the variational companion states: the conjugate momentum of the phase is $\rho\vec\pi$ and not $\rho\vec\nabla_\Phi S$.
 
@@ -150,7 +150,7 @@ $$
 
 because the curl of a gradient vanishes identically. The canonical flow is irrotational and the current flow is rotational exactly where the field is, and both statements are exact and inherited.
 
-The kinematic velocity's vorticity is not, and the difference is a relativistic effect the corpus should name. With $\vec v=c^{2}\vec\pi/\mathcal E$ and $\Gamma=\mathcal E/c^{2}$ a scalar field,
+The kinematic velocity's vorticity is not, and the difference is a relativistic effect the corpus should name. With $\vec v=\vec\pi/\mathcal E$ and $\Gamma=\mathcal E$ a scalar field,
 
 $$
 \vec\nabla_\Phi\times\vec v=\vec\nabla_\Phi\times\Bigl(\frac{\vec\pi}{\Gamma}\Bigr)
@@ -172,15 +172,15 @@ the same statement as the non-relativistic companion's, and here it is the relat
 The discarded term.
 
 $$
-Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}
-=-\frac{c}{8\pi^{2}\nu_m}\left[\frac{1}{2}\Box_\Phi\ln\rho_{\mathrm{num}}+\frac{1}{4}\left(\partial\ln\rho_{\mathrm{num}}\right)^{2}\right],
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}
+=-\frac{1}{8\pi^{2}\nu_m}\left[\frac{1}{2}\Box_\Phi\ln\rho_{\mathrm{num}}+\frac{1}{4}\left(\partial\ln\rho_{\mathrm{num}}\right)^{2}\right],
 $$
 
 the free article's two forms, with the d'Alembertian and with the density alone.
 
 Nothing about the coupling appears in either form. The scale is invariant under the symmetry group, the logarithm of the density is invariant, and the second derivatives are ordinary. **The quantum potential is the free one, term for term**, and the parent states it as its first finding.
 
-Its size is the free size in both denominators. Against the rest energy it is $\delta^{2}=\frac{1}{4\pi^{2}}/(m^{2}c^{2}L^{2})$; against the kinetic energy it is $\epsilon^{2}$. Neither involves $q$, so a strong potential does not make the approximation worse, and a rapidly varying one does — which is the hypothesis the next section states.
+Its size is the free size in both denominators. Against the rest energy it is $\delta^{2}=\frac{1}{4\pi^{2}}/(m^{2}L^{2})$; against the kinetic energy it is $\epsilon^{2}$. Neither involves $q$, so a strong potential does not make the approximation worse, and a rapidly varying one does — which is the hypothesis the next section states.
 
 ## What the Coupling Costs and What It Does Not
 
@@ -194,13 +194,13 @@ It changes one thing qualitatively, and it is the vorticities. In the non-relati
 
 ## Verification
 
-The Lorentz-force identity was checked with no assumption on the potentials. With arbitrary $S$, $\omicron_{\mathrm{pot}}$ and $\vec A$, $\vec\pi=\vec\nabla_\Phi S-q\vec A$, $\mathcal E=-\partial_{t'}S-q\omicron_{\mathrm{pot}}$ and $\vec v=c^{2}\vec\pi/\mathcal E$, the three components of
+The Lorentz-force identity was checked with no assumption on the potentials. With arbitrary $S$, $\omicron_{\mathrm{pot}}$ and $\vec A$, $\vec\pi=\vec\nabla_\Phi S-q\vec A$, $\mathcal E=-\partial_{t'}S-q\omicron_{\mathrm{pot}}$ and $\vec v=\vec\pi/\mathcal E$, the three components of
 
 $$
--\frac{c^{2}}{2\mathcal E}\partial_{i}\Bigl(\frac{\mathcal E^{2}}{c^{2}}-\lvert\vec\pi\rvert^{2}\Bigr)-\Bigl(\frac{d\pi_{i}}{dt'}-q(\vec E+\vec v\times\vec B)_{i}\Bigr)
+-\frac{1}{2\mathcal E}\partial_{i}\Bigl(\mathcal E^{2}-\lvert\vec\pi\rvert^{2}\Bigr)-\Bigl(\frac{d\pi_{i}}{dt'}-q(\vec E+\vec v\times\vec B)_{i}\Bigr)
 $$
 
-vanish identically. The check was made with $c\neq1$ so that the factors of $c$ are exercised, and the sample point had $\lvert\vec v\rvert<c$ as the shell requires.
+vanish identically. The check was made algebraically, and the sample point had $\lvert\vec v\rvert<1$ as the shell requires.
 
 The vorticity was checked by direct differentiation. $\vec\nabla_\Phi\times(\vec\nabla_\Phi S-q\vec A)=-q\vec\nabla_\Phi\times\vec A$ because the curl of a gradient vanishes; the second term of the kinematic vorticity follows from $\vec\nabla_\Phi\times(f\vec X)=f\vec\nabla_\Phi\times\vec X+\vec\nabla_\Phi f\times\vec X$ with $f=1/\Gamma$.
 
@@ -214,7 +214,7 @@ What was not checked. No numerical solution of the coupled time-dependent proble
 
 The parent's covariant derivative factors exactly on the central field, with the connection as one additive term in the phase's gradient. The limit is therefore one substitution in the free pair, and it changes no order.
 
-Order zero is the mass shell in the mechanical energy and momentum, and its gradient is the Lorentz force with $\vec v=c^{2}\vec\pi/\mathcal E$. The force is the same bracket as the non-relativistic family's and the kinematics is not: $\vec\pi=\gamma m\vec v$ here and $\vec\pi=m\vec v$ there.
+Order zero is the mass shell in the mechanical energy and momentum, and its gradient is the Lorentz force with $\vec v=\vec\pi/\mathcal E$. The force is the same bracket as the non-relativistic family's and the kinematics is not: $\vec\pi=\gamma m\vec v$ here and $\vec\pi=m\vec v$ there.
 
 Order one is the transport equation in the mechanical current, invariant and exact, and it carries two exact companions the limit inherits: the current velocity's vorticity is $-(q/m)\vec B$, and the circulation is $h n-q\digamma_{\mathrm{flx}}$. The kinematic velocity's vorticity differs from the current velocity's by the energy's gradient, a relativistic effect that the non-relativistic family cannot have.
 
@@ -226,14 +226,14 @@ Order two is the free quantum potential, with the free size in both denominators
 |---|---|
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ | The parent's polar word on the central class |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | The scale; the proper density |
-| $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, $E=-c\,\partial_{r'_{t}}S$ | The action; the canonical energy |
-| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_{t}+\vec A$ | The connection |
+| $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, $E=-\partial_{r'_{t}}S$ | The action; the canonical energy |
+| $\tilde A_\Phi=i\omicron_{\mathrm{pot}}e_{t}+\vec A$ | The connection |
 | $q$; the parent's $ϙ=-q$ | The electric charge; the parent's coupling |
 | $\vec\pi=\vec\nabla_\Phi S-q\vec A$ | Mechanical momentum |
 | $\mathcal E=E-q\omicron_{\mathrm{pot}}$ | Mechanical energy |
-| $\vec v=c^{2}\vec\pi/\mathcal E$ | Kinematic velocity |
+| $\vec v=\vec\pi/\mathcal E$ | Kinematic velocity |
 | $\vec V=\vec\pi/m$ | Current velocity |
-| $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}\mathcal E/(mc^{2})$ | Charge density |
+| $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}\mathcal E/m$ | Charge density |
 | $\epsilon=1/(\pi_{\Phi}L)$, $\delta=1/(2\pi\nu_mL)$ | The semiclassical and one-particle parameters |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential; the free one |
 | $\digamma_{\mathrm{flx}}$ | Magnetic flux through a surface the loop bounds |

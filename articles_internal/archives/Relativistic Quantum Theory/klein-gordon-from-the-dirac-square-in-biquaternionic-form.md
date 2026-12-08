@@ -25,7 +25,7 @@ $$
 
 one member per chiral half, the first acted on by $\tilde\nabla_\Phi$ and the second by $(\tilde\nabla_\Phi)^{\natural}$. No single letter gathers the two: a letter there would hide the adjoint, the metric and the signs that the two lines show, and nothing below needs it. The pair holds no element beyond the two gradients, and nothing in it multiplies on the right: the corpus's *two-sided* operator, the one that multiplies on the left and on the right at once, is a different object on a different carrier. Both readings reach the same central $\Box_\Phi$ from the same product. In the algebra the square is the **product** $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, not $\tilde\nabla_\Phi$ alone, and the **conjugate** cancels the cross terms; on the pair each half is acted on by one such product, so the composition is $\Box_\Phi$ on both halves at once. Neither reading makes the plain square $\tilde\nabla_\Phi^2$ scalar: the conjugate is what does the work, and it has to be written in one form or the other. The section *The Square on the Chiral Pair* carries the second reading.
 
-The question is sharp because the companion article on the Klein–Gordon equation asked the mirror-image question and returned a negative result. *The Klein–Gordon Equation in Biquaternionic Form* shows that $\Box_\Phi-4\pi^{2}\nu_m^{2}$ has **no first-order scalar square root inside the algebra** $\mathbb{B}$: the first-order terms of a product $((\tilde\nabla_\Phi)^{\natural}+ A)(\tilde\nabla_\Phi + B)$ can be cancelled only with $B = -A$ and $A$ anticommuting with all three units $\vec e_x,\vec e_y,\vec e_z$, and no such element exists. If the Klein–Gordon operator has no scalar square root, how does a first-order equation — the Dirac pair — imply it? The answer, worked out below, is that the square root is **not scalar**: it is the gradient acting on the two chiral halves, with the mass the same scalar in each and the gradients exchanging them. The scalar obstruction of the spin-$0$ article is exactly the evidence that the square root must be operator-valued. Here $\nu_m=m\,c$ is the mass wave number, the inverse of the mass length.
+The question is sharp because the companion article on the Klein–Gordon equation asked the mirror-image question and returned a negative result. *The Klein–Gordon Equation in Biquaternionic Form* shows that $\Box_\Phi-4\pi^{2}\nu_m^{2}$ has **no first-order scalar square root inside the algebra** $\mathbb{B}$: the first-order terms of a product $((\tilde\nabla_\Phi)^{\natural}+ A)(\tilde\nabla_\Phi + B)$ can be cancelled only with $B = -A$ and $A$ anticommuting with all three units $\vec e_x,\vec e_y,\vec e_z$, and no such element exists. If the Klein–Gordon operator has no scalar square root, how does a first-order equation — the Dirac pair — imply it? The answer, worked out below, is that the square root is **not scalar**: it is the gradient acting on the two chiral halves, with the mass the same scalar in each and the gradients exchanging them. The scalar obstruction of the spin-$0$ article is exactly the evidence that the square root must be operator-valued. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 Three boundaries are respected. The Klein–Gordon **propagator** and the **scalar path integral** are the subject of the spin-$0$ companions and are not treated here. The d'Alembertian and its Green's functions are the subject of *The Biquaternion D'Alembertian and Its Green's Functions*, and the involution lattice is not reopened. What is treated here is the algebraic transfer from the first-order pair to the second-order equation, the kernel it produces, and the sense in which the transfer is irreversible.
 
@@ -35,13 +35,13 @@ $$
 \Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= (\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi = \Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2 ,
 $$
 
-with $Q_t=i q'_t$, so that each time derivative carries the factor $(ic)^{-1} = -i/c$ when it is written in $r'_t$ and the time part is $-c^{-2}$ times the second derivative in $r'_t$. The imaginary unit satisfies $i^2 = -1$, and every product of two of them is reduced before a display is written: the collapse is what turns $(i\omega/c)^2$ into $-\omega^2/c^2$, and what makes $i\,\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural})$ a purely imaginary exponent whose exponential has unit modulus. The mass parameter of the operator pair is measured in inverse-length units; restoring $\frac{1}{2\pi}$ and $c$, it is the mass wave number, the inverse Compton wavelength
+with $Q_t=i q'_t$, so that each time derivative carries the factor $i^{-1} = -i$ when it is written in $r'_t$ and the time part is minus the second derivative in $r'_t$. The imaginary unit satisfies $i^2 = -1$, and every product of two of them is reduced before a display is written: the collapse is what turns $(i\omega)^2$ into $-\omega^2$, and what makes $i\,\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural})$ a purely imaginary exponent whose exponential has unit modulus. The mass parameter of the operator pair is measured in inverse-length units; restoring $\frac{1}{2\pi}$, it is the mass wave number, the inverse Compton wavelength
 
 $$
-\nu_m=m\,c,
+\nu_m=m,
 $$
 
-so that the mass-shell condition reads $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}\,c^{2}$ and the second-order equation reads $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ} = 0$. The two symbols stand in the ratio $\nu_m=m\,c$, so a display that writes $m$ where an inverse length is meant is writing $\nu_m$; the second-order operator is $\Box_\Phi-4\pi^{2}\nu_m^{2}$ in the algebra and carries the same $\nu_m^{2}$ with the physical units restored. This is the length the Klein–Gordon article carries as $1/(2\pi\nu_m)$, and the sign of $\Box_\Phi$ is the series sign, the one *Exercise: Chirality and the Weyl Spinors* reaches from the squares of the two chiral equations.
+so that the mass-shell condition reads $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}$ and the second-order equation reads $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ} = 0$. The two symbols coincide, $\nu_m=m$, so a display that writes $m$ where an inverse length is meant is writing $\nu_m$; the second-order operator is $\Box_\Phi-4\pi^{2}\nu_m^{2}$ in the algebra and carries the same $\nu_m^{2}$ with the physical units restored. This is the length the Klein–Gordon article carries as $1/(2\pi\nu_m)$, and the sign of $\Box_\Phi$ is the series sign, the one *Exercise: Chirality and the Weyl Spinors* reaches from the squares of the two chiral equations.
 
 ## The Gradient and Its Square
 
@@ -145,12 +145,12 @@ $$
 \Box_\Phi = \partial^2/\partial R_t^2 + \partial^2/\partial R_x^2 .
 $$
 
-The chiral pair retains its form and the reduction gives $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}_{L,R} = 0$ exactly as before. Each half is a whole biquaternion in the reduced theory as in the full one, so the chirality still splits the pair in two and the mass couples the halves exactly as before. The plane-wave substitution gives $\tilde\Upsilon_{\Phi} = i\frac{\omega}{2\pi c}e_t + \nu_{\Phi,x}\vec e_x$ and
+The chiral pair retains its form and the reduction gives $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}_{L,R} = 0$ exactly as before. Each half is a whole biquaternion in the reduced theory as in the full one, so the chirality still splits the pair in two and the mass couples the halves exactly as before. The plane-wave substitution gives $\tilde\Upsilon_{\Phi} = i\frac{\omega}{2\pi}e_t + \nu_{\Phi,x}\vec e_x$ and
 
 $$
 \tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural} = -\nu_t^{\prime\,2} + \nu_{\Phi}^{2} = -\nu_m^{2},
 \qquad\text{hence}\qquad
-\omega^2 = 4\pi^{2}c^{2}\left(\nu_{\Phi}^{2} + \nu_m^{2}\right) ,
+\omega^2 = 4\pi^{2}\left(\nu_{\Phi}^{2} + \nu_m^{2}\right) ,
 $$
 
 the 1+1-dimensional dispersion. Everything the three-dimensional case does, the reduced case does with a single wave number, and the second-order operator is again central.
@@ -235,12 +235,12 @@ one scalar operator on each half. The second is the square of the first: the two
 Write the four-wavevector and the four-position as
 
 $$
-\tilde\Upsilon_{\Phi} = i\frac{\omega}{2\pi c}e_t + \vec\nu_\Phi\in\mathbb{B}_{\Phi},
+\tilde\Upsilon_{\Phi} = i\frac{\omega}{2\pi}e_t + \vec\nu_\Phi\in\mathbb{B}_{\Phi},
 \qquad
 \tilde R_\Phi = i r'_t\,e_t + \vec r\in\mathbb{B}_{\Phi},
 $$
 
-with $\vec\nu_\Phi = \nu_{\Phi x}\vec e_x + \nu_{\Phi y}\vec e_y + \nu_{\Phi z}\vec e_z$ and $\vec r = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$. Here $\vec\nu_\Phi^2$ abbreviates the sum $\nu_{\Phi,1}^2+\nu_{\Phi,2}^2+\nu_{\Phi,3}^2$ of the squares of the components, not the quaternion product, which is its negative, $\vec\nu_\Phi\,\vec\nu_\Phi = -\vec\nu_\Phi^2e_t$. The phase is $2\pi\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde{R}_\Phi^{\natural}) = 2\pi\vec\nu_\Phi\cdot\vec r - \omega r'_t/c$, the scalar part of the product with the conjugate four-position. The exponent $2\pi i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde{R}_\Phi^{\natural})$ is a purely imaginary central element, so the exponential is central and differentiates as an ordinary exponential. On a plane wave,
+with $\vec\nu_\Phi = \nu_{\Phi x}\vec e_x + \nu_{\Phi y}\vec e_y + \nu_{\Phi z}\vec e_z$ and $\vec r = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$. Here $\vec\nu_\Phi^2$ abbreviates the sum $\nu_{\Phi,1}^2+\nu_{\Phi,2}^2+\nu_{\Phi,3}^2$ of the squares of the components, not the quaternion product, which is its negative, $\vec\nu_\Phi\,\vec\nu_\Phi = -\vec\nu_\Phi^2e_t$. The phase is $2\pi\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde{R}_\Phi^{\natural}) = 2\pi\vec\nu_\Phi\cdot\vec r - \omega r'_t$, the scalar part of the product with the conjugate four-position. The exponent $2\pi i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde{R}_\Phi^{\natural})$ is a purely imaginary central element, so the exponential is central and differentiates as an ordinary exponential. On a plane wave,
 
 $$
 \partial/\partial r'_t \longmapsto -2\pi i\nu_t^{\prime}, \qquad \partial/\partial r_{\imath}\longmapsto 2\pi i\nu_{\Phi,k}, \qquad \partial/\partial R_t \longmapsto -2\pi\nu_m,
@@ -249,26 +249,26 @@ $$
 and therefore
 
 $$
-\tilde\nabla_\Phi \longmapsto -\frac{\omega}{c}e_t + 2\pi i\vec\nu_\Phi, \qquad
-(\tilde\nabla_\Phi)^{\natural}\longmapsto -\frac{\omega}{c}e_t - 2\pi i\vec\nu_\Phi, \qquad
-\Box_\Phi \longmapsto \frac{\omega^2}{c^2} - 4\pi^{2}\vec\nu_\Phi^2 .
+\tilde\nabla_\Phi \longmapsto -\omega e_t + 2\pi i\vec\nu_\Phi, \qquad
+(\tilde\nabla_\Phi)^{\natural}\longmapsto -\omega e_t - 2\pi i\vec\nu_\Phi, \qquad
+\Box_\Phi \longmapsto \omega^2 - 4\pi^{2}\vec\nu_\Phi^2 .
 $$
 
 The biquaternion norm of the wave biquaternion is
 
 $$
-\langle\tilde\Upsilon_{\Phi}\rangle_{\natural} = \tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural} = \left(i\frac{\omega}{2\pi c}\right)^2 + \left(\nu_1^2+\nu_2^2+\nu_3^2\right) = -\frac{\omega^2}{4\pi^{2}c^{2}} + \vec\nu_\Phi^2 = -\frac{1}{4\pi^{2}}\Box_\Phi ,
+\langle\tilde\Upsilon_{\Phi}\rangle_{\natural} = \tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural} = \left(i\frac{\omega}{2\pi}\right)^2 + \left(\nu_1^2+\nu_2^2+\nu_3^2\right) = -\frac{\omega^2}{4\pi^{2}} + \vec\nu_\Phi^2 = -\frac{1}{4\pi^{2}}\Box_\Phi ,
 $$
 
 the last equality holding on the plane wave, so the second-order equation $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ} = 0$ is the mass-shell condition
 
 $$
-\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}\,c^{2},
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2},
 \qquad\text{equivalently}\qquad
-\omega^2 = 4\pi^{2}c^{2}\left(\nu_{\Phi}^{2} + \nu_m^{2}\right),
+\omega^2 = 4\pi^{2}\left(\nu_{\Phi}^{2} + \nu_m^{2}\right),
 $$
 
-which is $E^2 = \vec p^2c^2 + m^2c^4$ under $E =f_{\mathrm{frq}}$, $\vec p =h\,\vec\nu_\Phi$ and $\nu_m=m\,c$. The sign is the series sign and is consistent with the Klein–Gordon article: the operator $\Box_\Phi-4\pi^{2}\nu_m^{2}$ vanishes on the same shell on which the biquaternion norm equals $-\nu_m^{2}$.
+which is $E^2 = \vec p^2 + m^2$ under $E =f_{\mathrm{frq}}$, $\vec p =h\,\vec\nu_\Phi$ and $\nu_m=m$. The sign is the series sign and is consistent with the Klein–Gordon article: the operator $\Box_\Phi-4\pi^{2}\nu_m^{2}$ vanishes on the same shell on which the biquaternion norm equals $-\nu_m^{2}$.
 
 The kernel of the square is larger than the kernel of the pair, and the difference is the information the square discards. For a fixed three-momentum $\vec p$, a **scalar** field obeying the Klein–Gordon equation has a two-dimensional complex solution space, spanned by the positive- and negative-frequency modes $\exp(\mp i\theta_{\mathrm{pwp}})$. A biquaternion field has four complex coefficients, and $(\Box_\Phi-4\pi^{2}\nu_m^{2})$ acts coefficient by coefficient without mixing them, so the same pair of modes occurs once for each coefficient: an eight-dimensional complex solution space at fixed $\vec p$. The pair carries two such fields, so its second-order solution space at fixed $\vec p$ is sixteen-dimensional.
 
@@ -294,7 +294,7 @@ The mass is therefore what makes the square **imply** the first-order equation r
 
 The transfer from the first-order pair to the second-order equation can now be accounted for.
 
-**Carried.** The mass shell, with the relativistic dispersion $E^2 = \vec p^2c^2 + m^2c^4$; the mass-squared coefficient of the second-order operator, produced by the coupling rather than inserted; the decoupling of the four coefficient fields, a consequence of the centrality of $\Box_\Phi$; the exchange of the two halves by the two lines, which is what makes each line carry one chiral half into the other in the first-order equation; and the statement that both chiral halves obey the same second-order equation, which is the pair identity, the composition of the two lines giving $\Box_\Phi-4\pi^{2}\nu_m^{2}$ read on each half.
+**Carried.** The mass shell, with the relativistic dispersion $E^2 = \vec p^2 + m^2$; the mass-squared coefficient of the second-order operator, produced by the coupling rather than inserted; the decoupling of the four coefficient fields, a consequence of the centrality of $\Box_\Phi$; the exchange of the two halves by the two lines, which is what makes each line carry one chiral half into the other in the first-order equation; and the statement that both chiral halves obey the same second-order equation, which is the pair identity, the composition of the two lines giving $\Box_\Phi-4\pi^{2}\nu_m^{2}$ read on each half.
 
 **Not carried.** The sign of the mass, the chirality of each half, the amplitude carried by each half, and the relation between the halves at each frequency branch. The square is even in $m$ and chirality-blind; it cannot distinguish a solution of the pair from a second-order solution that violates the pair. The passage is therefore one-way: every solution of the first-order pair is a solution of the second-order equation, and not conversely.
 
@@ -302,7 +302,7 @@ The transfer from the first-order pair to the second-order equation can now be a
 
 There is a final structural remark. The passage from the pair to the square is the passage from an operator that exchanges the halves to one that acts in each. In the two lines the gradient exchanges the halves and the mass acts in each; composing the two mass-shifted maps cancels the exchange and leaves $\Box_\Phi-4\pi^{2}\nu_m^{2}$ in each half, so what has been traced out is exactly the exchange. The sign attached to each half is the one the supersymmetric structure of the first-order operator exploits, and *Supersymmetric Quantum Physics in the Biquaternion Framework* develops it. The Klein–Gordon equation is the bosonic shadow of the fermionic square root: it is what remains of a first-order operator once the exchange of the two halves is cancelled.
 
-In the algebra the only identities used are $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= (\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi = \Box_\Phi$, which is exact, and the mass-shell condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}\,c^{2}$, which is the definition of the on-shell four-momentum; no array enters. The pair reading uses the same identity twice, once for each half: the composition is $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ on one half and $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$ on the other. No array enters that reading either.
+In the algebra the only identities used are $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= (\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi = \Box_\Phi$, which is exact, and the mass-shell condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}$, which is the definition of the on-shell four-momentum; no array enters. The pair reading uses the same identity twice, once for each half: the composition is $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ on one half and $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$ on the other. No array enters that reading either.
 
 ## The Converse Direction
 
@@ -406,7 +406,7 @@ On the pair the same square is written as two lines. The two lines exchange the 
 
 The square root is not scalar. The companion article on the Klein–Gordon equation proves that $\Box_\Phi-4\pi^{2}\nu_m^{2}$ has no first-order scalar factorisation in $\mathbb{B}$, because a scalar coefficient would have to anticommute with all three quaternion units and none does. The Dirac square root escapes the obstruction by being operator-valued and by exchanging the halves: it is the conjugate pair $(\tilde\nabla_\Phi,(\tilde\nabla_\Phi)^{\natural})$ acting on the two chiral halves, with the mass the same scalar in each. Written as the pair, the identity is that composing the two lines gives $\Box_\Phi-4\pi^{2}\nu_m^{2}$ in each half; written as the two lines with the mass moved to the other side, it is that each line composed with its partner is $\Box_\Phi$ in each half. The scalar no-go and the operator-valued square root are the same multiplication table seen from two sides.
 
-The square carries the mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}\,c^{2}$, hence $E^2 = \vec p^2c^2 + m^2c^4$, and the mass-squared coefficient of the second-order operator; it does not carry the sign of the mass, the chirality of each half, or the relation between the halves that selects the first-order solution space from the larger second-order one. At fixed three-momentum the pair's second-order space has complex dimension sixteen and the first-order equation selects eight of them, so the square is a necessary and not a sufficient condition. The Klein–Gordon operator is the bosonic shadow of a first-order object that exchanges the two halves.
+The square carries the mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}$, hence $E^2 = \vec p^2 + m^2$, and the mass-squared coefficient of the second-order operator; it does not carry the sign of the mass, the chirality of each half, or the relation between the halves that selects the first-order solution space from the larger second-order one. At fixed three-momentum the pair's second-order space has complex dimension sixteen and the first-order equation selects eight of them, so the square is a necessary and not a sufficient condition. The Klein–Gordon operator is the bosonic shadow of a first-order object that exchanges the two halves.
 
 The converse holds exactly for the free pair. Read the first member as a definition, $\tilde{Ξ}_{L} =\frac{1}{2\pi\nu_m}\tilde\nabla_\Phi\tilde{Ξ}_{R}$; the second member then becomes $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}_{R} = 0$, so the free Dirac solutions stand in bijection with the free Klein–Gordon solutions of one chiral half, and the second half is the gradient of the first. In this two-term form there is no redundancy, because the only shift the gradient annihilates is the massless Weyl field, which takes the potential off the mass shell; the source's four-scalar form of the same construction does carry the residual redundancy $\xi_{\mathrm{scl}}\mapsto\xi_{\mathrm{scl}}+\kappa$ with $D^*\kappa = 0$, and that is what earns the phrase *the Dirac field is a connection*. The correspondence is exact for the free field and stops at minimal coupling, where the commutator of the two generalized gradients is the field strength. Its smallest illustration is the static Yukawa pair, generator $e^{-2\pi\nu_m r}/r$ and second half $-(1+2\pi\nu_m r)e^{-2\pi\nu_m r}\vec r/(2\pi\nu_m r^3)$, on which the Dirac density is positive definite and the Klein–Gordon density vanishes.
 
@@ -426,14 +426,14 @@ The converse holds exactly for the free pair. Read the first member as a definit
 | $\tilde\nabla_\Phi^2 = \left(\partial^2/\partial R_t^2 - \lvert\vec\nabla_\Phi\rvert^2\right)e_t + 2\,\partial/\partial R_t\,\vec\nabla_\Phi$ | Square of the gradient alone; non-central, with a vector remainder |
 | $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= (\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi = \Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ | d'Alembertian, series convention |
 | $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_{\imath} Q_{\imath}^2$ | Biquaternion norm |
-| $\tilde P_{\Phi} = h\,\tilde\Upsilon_{\Phi} = h\left(i\frac{\omega}{2\pi c}\,e_t + \vec\nu_\Phi\right)$ | Four-wavevector, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}\,c^{2}$ |
-| $\tilde R_\Phi = i r'_t\,e_t + \vec r$, with $\vec r = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position; with $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$ the phase is $\theta_{\mathrm{pwp}}=2\pi\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde{R}_\Phi^{\natural})=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t/c$, that is $2\pi\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural})$ |
+| $\tilde P_{\Phi} = h\,\tilde\Upsilon_{\Phi} = h\left(i\frac{\omega}{2\pi}\,e_t + \vec\nu_\Phi\right)$ | Four-wavevector, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}$ |
+| $\tilde R_\Phi = i r'_t\,e_t + \vec r$, with $\vec r = r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position; with $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$ the phase is $\theta_{\mathrm{pwp}}=2\pi\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde{R}_\Phi^{\natural})=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t$, that is $2\pi\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural})$ |
 | $1/(2\pi\nu_m)$ | The length of one radian of the operator pair's mass phase, $\frac{1}{2\pi\nu_m}$ |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}$ | The one-sided pair; linear, with the mass the same scalar in each half |
 | $\tilde{Ξ}_{L} =\frac{1}{2\pi\nu_m}\tilde\nabla_\Phi\tilde{Ξ}_{R}$ | The second half as the gradient of the first; the pair's equivalent form, exact whenever $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}_{R} = 0$ |
 | $\langle\tilde{Ξ}\rangle_{*} = \sum_{\imath}\lvert\tilde{Ξ}_{\imath}\rvert^2$ | Hermitian norm of a field, positive definite; the Dirac density of the pair |
 | $\tilde{Ξ} = (\tilde{Ξ}_{L},\tilde{Ξ}_{R})$ | The chiral pair as an ordered pair of elements |
-| $E^2 = \vec p^2c^2 + m^2c^4$ | Dispersion relation |
+| $E^2 = \vec p^2 + m^2$ | Dispersion relation |
 
 ## Further Reading
 

@@ -65,12 +65,12 @@ $$
 Three features of this rewriting are structural rather than cosmetic. First, the integration variable is a function into the **centre**, so the path integral is an ordinary functional integral over complex functions, equivalently over pairs of real functions, and the state module on which spinor fields live is not integrated over at all. Second, the quadratic form in the exponent is the biquaternion norm shifted by the mass: the momentum-space symbol of $(\Box_\Phi-\mu^2)$ on the plane wave $\exp(-i\theta_{\mathrm{pwp}})$ is
 
 $$
-\frac{\omega^2}{c^2}-4\pi^{2}\nu_{\Phi}^{2}-\mu^2
+\omega^2-4\pi^{2}\nu_{\Phi}^{2}-\mu^2
 =-\left(\langle\tilde P_{\Phi}\rangle_{\natural}+\mu^2\right),
 \qquad
 \langle\tilde P_{\Phi}\rangle_{\natural}=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural},
 \qquad
-\tilde P_{\Phi}=i\frac{\omega}{c}\,e_t+2\pi\vec\nu_\Phi,
+\tilde P_{\Phi}=i\omega\,e_t+2\pi\vec\nu_\Phi,
 $$
 
 Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
@@ -96,7 +96,7 @@ $$
 \big[\pi\,\partial\xi_{\mathrm{scl}}/\partial r'_t+\pi^\dagger\left(\partial\xi_{\mathrm{scl}}/\partial r'_t\right)^{\dagger}-\mathcal{H}(\xi_{\mathrm{scl}},\pi)\big]\right),
 $$
 
-the **phase-space** or Hamiltonian form of the functional integral. The momentum is now an independent integration variable, and because the field is complex both kinetic terms appear, with the corresponding boundary terms fixed at the endpoints. Because the Hamiltonian is quadratic in $\pi$, the momentum integral is a Gaussian and can be performed explicitly; it reproduces the Lagrangian form, since with the Hamiltonian $\mathcal{H}=c^{2}\pi\pi^{\dagger}+|\vec\nabla_\Phi\xi_{\mathrm{scl}}|^{2}+\mu^{2}|\xi_{\mathrm{scl}}|^{2}$ the saddle value of $\pi\partial\xi_{\mathrm{scl}}/\partial r'_t+\pi^{\dagger}\left(\partial\xi_{\mathrm{scl}}/\partial r'_t\right)^{\dagger}-\mathcal{H}$ is $2|\partial\xi_{\mathrm{scl}}/\partial r'_t|^{2}-|\partial\xi_{\mathrm{scl}}/\partial r'_t|^{2}-|\vec\nabla_\Phi\xi_{\mathrm{scl}}|^{2}-\mu^{2}|\xi_{\mathrm{scl}}|^{2}=\mathcal{L}$. The saddle point of the momentum integral is
+the **phase-space** or Hamiltonian form of the functional integral. The momentum is now an independent integration variable, and because the field is complex both kinetic terms appear, with the corresponding boundary terms fixed at the endpoints. Because the Hamiltonian is quadratic in $\pi$, the momentum integral is a Gaussian and can be performed explicitly; it reproduces the Lagrangian form, since with the Hamiltonian $\mathcal{H}=\pi\pi^{\dagger}+|\vec\nabla_\Phi\xi_{\mathrm{scl}}|^{2}+\mu^{2}|\xi_{\mathrm{scl}}|^{2}$ the saddle value of $\pi\partial\xi_{\mathrm{scl}}/\partial r'_t+\pi^{\dagger}\left(\partial\xi_{\mathrm{scl}}/\partial r'_t\right)^{\dagger}-\mathcal{H}$ is $2|\partial\xi_{\mathrm{scl}}/\partial r'_t|^{2}-|\partial\xi_{\mathrm{scl}}/\partial r'_t|^{2}-|\vec\nabla_\Phi\xi_{\mathrm{scl}}|^{2}-\mu^{2}|\xi_{\mathrm{scl}}|^{2}=\mathcal{L}$. The saddle point of the momentum integral is
 
 $$
 \frac{\partial\mathcal{H}}{\partial\pi}=\partial\xi_{\mathrm{scl}}/\partial r'_t
@@ -113,7 +113,7 @@ S[\xi_{\mathrm{scl},cl}+\varsigma_{\mathrm{grs}}]=S[\xi_{\mathrm{scl},cl}]
 +\int d^4r\,\varsigma_{\mathrm{grs}}^\dagger\!\left(\Box_\Phi-\mu^2\right)\!\varsigma_{\mathrm{grs}}+O(\varsigma_{\mathrm{grs}}^3),
 $$
 
-the linear term vanishing by the equation of motion, and the quadratic term carrying no $\tfrac12$ because the central-valued field is complex and its quadratic form is the bilinear $\varsigma_{\mathrm{grs}}^\dagger(\Box_\Phi-\mu^2)\varsigma_{\mathrm{grs}}$ — the same complex-versus-real counting that the finite-dimensional Gaussian below exhibits. For the free theory the fluctuation integral is Gaussian and the dependence on the background drops out of the determinant, so the free kernel is **exact**, not merely semiclassical; the one-dimensional model of this statement is the free-particle kernel $K=\sqrt{m\,c\big/\big(2\,\pi\,i\,\frac{1}{2\pi}\,T\big)}\,\exp(\frac{i\,m\,c\,\delta x^{2}}{2\,\frac{1}{2\pi}\,T})$, a reciprocal length against the length $T$ (the $c$ is required: with $T$ a length the radicand is a squared reciprocal length only when $m\,c$ stands over $T$), which the path integral reproduces exactly, and the standard reference for the construction is the path-integral literature. In the interacting theory the determinant depends on the background and the semiclassical expansion becomes the loop expansion treated below.
+the linear term vanishing by the equation of motion, and the quadratic term carrying no $\tfrac12$ because the central-valued field is complex and its quadratic form is the bilinear $\varsigma_{\mathrm{grs}}^\dagger(\Box_\Phi-\mu^2)\varsigma_{\mathrm{grs}}$ — the same complex-versus-real counting that the finite-dimensional Gaussian below exhibits. For the free theory the fluctuation integral is Gaussian and the dependence on the background drops out of the determinant, so the free kernel is **exact**, not merely semiclassical; the one-dimensional model of this statement is the free-particle kernel $K=\sqrt{m\big/\big(2\,\pi\,i\,\frac{1}{2\pi}\,T\big)}\,\exp(\frac{i\,m\,\delta x^{2}}{2\,\frac{1}{2\pi}\,T})$, a reciprocal length against the length $T$ ($m$ is a reciprocal length, so $m/T$ is a squared reciprocal length), which the path integral reproduces exactly, and the standard reference for the construction is the path-integral literature. In the interacting theory the determinant depends on the background and the semiclassical expansion becomes the loop expansion treated below.
 
 ## The Generating Functional and the Free Gaussian
 
@@ -194,7 +194,7 @@ which is the equal-time commutator imposed in the companion quantization. The co
 
 ## The Euclidean Formulation and the Lattice Determinant
 
-The functional integral is made convergent by continuing to imaginary time. Writing $r'_t=-i\tau$, so that the material coordinate's time component becomes the real coefficient $c\tau$ and the phase becomes a decaying weight, the action continues to the **Euclidean action**
+The functional integral is made convergent by continuing to imaginary time. Writing $r'_t=-i\tau$, so that the material coordinate's time component becomes the real coefficient $\tau$ and the phase becomes a decaying weight, the action continues to the **Euclidean action**
 
 $$
 S_E[\tilde{Ξ}]=\int d^4r_E\left[(\partial/\partial\tau\,{\xi_{\mathrm{scl}}}^*)(\partial/\partial\tau\,\xi_{\mathrm{scl}})
@@ -275,7 +275,7 @@ Four statements summarise what the framework contributes to the scalar functiona
 
 **The quadratic form is the biquaternion norm.** The momentum-space symbol of the Gaussian's operator is $-(\langle\tilde P_{\Phi}\rangle_{\natural}+\mu^2)$ with $\langle\tilde P_{\Phi}\rangle_{\natural}=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}$, and it vanishes on the mass shell, the level set $\langle\tilde P_{\Phi}\rangle_{\natural}=-\mu^2$. The shell's geometry, the Gaussian's width and the pole of the propagator are three interpretations of one algebraic object, and the framework's convention for $\Box_\Phi$ makes them mutually consistent.
 
-**The phase is central, and the Wick rotation is a sector relabelling.** The phase $\exp(i\theta_{\mathrm{act}})$ is a central $*$-unitary, so it multiplies the whole configuration space uniformly. The continuation to imaginary time is the relabelling of the material coordinate $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\in\mathbb{B}_{\Phi}$ by the real coefficient $c\tau$, which is the passage to the quaternion subspace on which the biquaternion norm is positive definite; this is the standard Wick rotation read as a change of sector, and it is what makes the Euclidean Gaussian converge.
+**The phase is central, and the Wick rotation is a sector relabelling.** The phase $\exp(i\theta_{\mathrm{act}})$ is a central $*$-unitary, so it multiplies the whole configuration space uniformly. The continuation to imaginary time is the relabelling of the material coordinate $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\in\mathbb{B}_{\Phi}$ by the real coefficient $\tau$, which is the passage to the quaternion subspace on which the biquaternion norm is positive definite; this is the standard Wick rotation read as a change of sector, and it is what makes the Euclidean Gaussian converge.
 
 **The algebra supplies nothing beyond the centre.** There is no bosonic ladder in $\mathbb{B}$, as the companion Fock-space article's trace argument shows, so the mode expansion, the Fock space and the perturbative expansion that the path integral organises are all constructed on an imported module. The functional integral's algebraic content is exhausted by the centrality of the field and the biquaternion-norm geometry of the quadratic form.
 
@@ -318,7 +318,7 @@ The framework's contribution is the centrality of the configuration space, the b
 | $Z_N(J)=(2\pi)^{N/2}(\det A)^{-1/2}\exp(J^{T}A^{-1}J/2)$, $Z_N\propto(\det A)^{-1}\exp(J^*A^{-1}J)$ | Finite-dimensional Gaussian identity, real and complex |
 | $\mathcal{G}_F$ | Feynman propagator; free two-point function |
 | $\mathcal{G}_F(\tilde P_{\Phi})=-i/(\langle\tilde P_{\Phi}\rangle_{\natural}+\mu^2-i\epsilon)$ | Propagator in material notation |
-| $\tilde P_{\Phi}=\frac{1}{2\pi}\,(i\omega/c\,e_t+2\pi\vec\nu_\Phi)$, $\langle\tilde P_{\Phi}\rangle_{\natural}=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}$ | Material four-wavevector and biquaternion norm |
+| $\tilde P_{\Phi}=\frac{1}{2\pi}\,(i\omega\,e_t+2\pi\vec\nu_\Phi)$, $\langle\tilde P_{\Phi}\rangle_{\natural}=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}$ | Material four-wavevector and biquaternion norm |
 | $\pi_{\mathrm{fop}}=-\frac{i\,h}{2\pi \xi_{\mathrm{scl}}}$ | Momentum representation; yields $[\xi_{\mathrm{fop}},\pi_{\mathrm{fop}}]=i\,\frac{1}{2\pi}\,\delta^{(3)}$ |
 | $S_E[\tilde{Ξ}]=\int\mathrm{Sc}(\tilde{Ξ}^{*}(-\Box_\Phi+\mu^2)\tilde{Ξ})$ | Euclidean action (Wick rotation) |
 | $\vert\langle0_{\mathrm{out}}\vert0_{\mathrm{in}}\rangle\vert^2=\vert Z[\tilde Q_5]\vert^2/\vert Z[0]\vert^2$ | Vacuum persistence amplitude |

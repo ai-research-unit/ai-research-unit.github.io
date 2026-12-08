@@ -42,7 +42,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=0,
 $$
 
-one equation per chirality. The single equation $\tilde\nabla_\Phi\tilde{Ξ}=0$ is the member written $R$, not the whole massless field. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+one equation per chirality. The single equation $\tilde\nabla_\Phi\tilde{Ξ}=0$ is the member written $R$, not the whole massless field. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 Two formulations now carry the name *Dirac equation*, and they must not be read as one. The pair above is the corpus's **one-sided** equation: both gradients act from the left, and the mass is the off-diagonal pairing of the two chiral halves. Kravchenko's **two-sided** equation, for a biquaternion field $F$,
 
@@ -60,7 +60,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-whose solutions, normalizations, and spin sums are established in the parent article and are used below without rederivation. Throughout, a mass enters only through the mass wave number $\nu_m=mc$, so every $m$ below stands for $\nu_m$; the dimensionful constants are written out where a dimensional statement is at issue, in the inverse temperature $\beta=\frac{1}{2\pi k_{B}\,T}$, in the plane-wave phase $\mathrm{Sc}2\pi \tilde{P}_{\Phi}\,\tilde{R}_{\Phi}^{\natural}$, and in the mass-shell condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}\,c^{2}$.
+whose solutions, normalizations, and spin sums are established in the parent article and are used below without rederivation. Throughout, a mass enters only through the mass wave number $\nu_m=m$, so every $m$ below stands for $\nu_m$; the dimensionful constants are written out where a dimensional statement is at issue, in the inverse temperature $\beta=\frac{1}{2\pi k_{B}\,T}$, in the plane-wave phase $\mathrm{Sc}2\pi \tilde{P}_{\Phi}\,\tilde{R}_{\Phi}^{\natural}$, and in the mass-shell condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}$.
 
 ### The Two First-Order Equations and the Map They Define
 
@@ -96,11 +96,11 @@ with $Q_{\imath}$ running over the three spatial coordinates. The sides are the 
 On a plane wave the same action is the momentum form
 
 $$
-\tilde X\longmapsto i\frac{E_{\vec p}}{c}\,\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}}  p_{\imath}\,\vec e_{\imath}\tilde X\vec e_y,
+\tilde X\longmapsto iE_{\vec p}\,\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}}  p_{\imath}\,\vec e_{\imath}\tilde X\vec e_y,
 \qquad\text{whose square is } -N ,
 $$
 
-with $p_0=E_{\vec p}/c$ and $p_{\imath}$ the physical momentum components, and $N=\langle\tilde P_\Phi\rangle_{\natural}=-p_0^{2}+\lvert\vec p\rvert^{2}$ the norm of the four-momentum, so that $N=-m^{2}\,c^{2}$ on the mass shell. The lower index of $p_{\imath}$ is a label and not a metric contraction: the signs are carried by $\varepsilon$. That sign vector is what the plane wave produces. On $\exp(-i\theta_{\mathrm{pwp}})$ the time derivative gives $-\frac{2\pi iE_{\vec p}}{c}$ and the spatial derivatives $+2\pi ip_{\imath}$, so the time term contributes $i\frac{E_{\vec p}}{c}\tilde X\vec e_x$ and the spatial terms $-ip_{\imath}\vec e_{\imath}\tilde X\vec e_y$. On the material sector the derivative action and the momentum action square to $\Box_\Phi$ and to $-N$ respectively, the second equal to $-m^{2}c^{2}$ on the mass shell.
+with $p_0=E_{\vec p}$ and $p_{\imath}$ the physical momentum components, and $N=\langle\tilde P_\Phi\rangle_{\natural}=-p_0^{2}+\lvert\vec p\rvert^{2}$ the norm of the four-momentum, so that $N=-m^{2}$ on the mass shell. The lower index of $p_{\imath}$ is a label and not a metric contraction: the signs are carried by $\varepsilon$. That sign vector is what the plane wave produces. On $\exp(-i\theta_{\mathrm{pwp}})$ the time derivative gives $-2\pi iE_{\vec p}$ and the spatial derivatives $+2\pi ip_{\imath}$, so the time term contributes $iE_{\vec p}\tilde X\vec e_x$ and the spatial terms $-ip_{\imath}\vec e_{\imath}\tilde X\vec e_y$. On the material sector the derivative action and the momentum action square to $\Box_\Phi$ and to $-N$ respectively, the second equal to $-m^{2}$ on the mass shell.
 
 Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
@@ -218,7 +218,7 @@ The three reasons are aspects of one theorem. We note only that they all point t
 The classical equation is linear, so its general solution is a superposition of the plane waves constructed in the parent article. Those solutions come in two branches: the positive-frequency branch spanned by the amplitudes $\tilde{Ξ}_{+}^{(r)}(\vec p)\exp(-i\theta_{\mathrm{pwp}})$ and the negative-frequency branch spanned by $\tilde{Ξ}_{-}^{(r)}(\vec p)\exp(+i\theta_{\mathrm{pwp}})$, with $r=1,2$ and
 
 $$
-E_{\vec p}=+\sqrt{\vec p^{\,2}c^2+m^{2}\,c^{4}},\qquad  p\cdot x:=\frac{E_{\vec p}}{c}r'_t-\vec p\cdot X,
+E_{\vec p}=+\sqrt{\vec p^{\,2}+m^{2}},\qquad  p\cdot x:=E_{\vec p}r'_t-\vec p\cdot X,
 $$
 
 for the point $x=(X,r'_t)$; each amplitude is an element of $\mathbb{B}$. The covariant normalizations, orthogonality, and spin sums established there are written with the Dirac pairing
@@ -241,9 +241,9 @@ $$
 
 $$
 \sum_{r=1}^{2}\tilde{Ξ}_{+}^{(r)}\big\langle\tilde{Ξ}_{+}^{(r)},\tilde{Ξ}\big\rangle_{\mathrm D}
-=i\frac{E_{\vec p}}{c}\tilde{Ξ}\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_y+mc\,\tilde{Ξ},\qquad
+=iE_{\vec p}\tilde{Ξ}\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_y+m\,\tilde{Ξ},\qquad
 \sum_{r=1}^{2}\tilde{Ξ}_{-}^{(r)}\big\langle\tilde{Ξ}_{-}^{(r)},\tilde{Ξ}\big\rangle_{\mathrm D}
-=i\frac{E_{\vec p}}{c}\tilde{Ξ}\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_y-mc\,\tilde{Ξ}
+=iE_{\vec p}\tilde{Ξ}\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_y-m\,\tilde{Ξ}
 \qquad\text{for every }\tilde{Ξ}\in\mathbb{B}.
 $$
 
@@ -257,7 +257,7 @@ $$
 +b_{\mathrm{fop},r}^{\dagger}(\vec p)\,\tilde{Ξ}_{-}^{(r)}(\vec p)\,\exp(+i\theta_{\mathrm{pwp}})\Big]\;}.
 $$
 
-where $A_{\vec p}^{2}=\frac{c}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{\vec p}^{2}=\frac{1}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
 The field and its adjoint,
 
@@ -267,17 +267,17 @@ $$
 +b_{\mathrm{fop},s}(2\pi\vec\nu_\Phi)\,\tilde{Ξ}_{-}^{(s)*}(2\pi\vec\nu_\Phi)\,\exp(-ik\cdot r_y)\Big],
 $$
 
-where $A_{2\pi\vec\nu_\Phi}^{2}=\frac{c}{4\pi E_{2\pi\vec\nu_\Phi}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{2\pi\vec\nu_\Phi}^{2}=\frac{1}{4\pi E_{2\pi\vec\nu_\Phi}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
 with $k\cdot r_y:=E_{2\pi\vec\nu_\Phi}r'_t-2\pi\vec\nu_\Phi\cdot Y$, together define the operator-valued field. The **annihilation** operators $a_{\mathrm{fop},r}(\vec p)$ multiply the positive-frequency solutions, and the **creation** operators $b_{\mathrm{fop},r}^{\dagger}(\vec p)$ multiply the negative-frequency solutions. The attribution of a creation operator to the negative-frequency branch is the operator form of the reinterpretation of the Dirac sea: the modes of "negative frequency" are the antiparticles of positive energy.
 
 Two structural remarks belong here. First, $\tilde{Ξ}_{\mathrm{fop}}$ is **not Hermitian**, and it should not be: a complex Dirac field carries a conserved charge, and particle and antiparticle are distinct. Second, each amplitude is a biquaternion plane wave $\tilde{Ξ}_{0}\exp\!\left(i\,\mathrm{Sc}2\pi \tilde{P}_{\Phi}\,\tilde{R}_{\Phi}^{\natural}\right)$, with $\tilde P_{\Phi}$ the wave biquaternion and $\tilde R_\Phi$ the four-position biquaternion of the parent article. The two branches are the two signs of the energy root of the single biquaternion mass-shell condition
 
 $$
-\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2},
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2},
 $$
 
-and the polarization equation, $i\frac{E_{\vec p}}{c}\tilde{Ξ}_{0}\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde{Ξ}_{0}\vec e_y-mc\,\tilde{Ξ}_{0}=0$, is the algebraic form of the momentum-space equation. Promoting the coefficients to operators is thus a transcription of the standard mode expansion onto the parent article's biquaternion plane waves; it is not, by itself, a derivation of the expansion from the algebra.
+and the polarization equation, $iE_{\vec p}\tilde{Ξ}_{0}\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde{Ξ}_{0}\vec e_y-m\,\tilde{Ξ}_{0}=0$, is the algebraic form of the momentum-space equation. Promoting the coefficients to operators is thus a transcription of the standard mode expansion onto the parent article's biquaternion plane waves; it is not, by itself, a derivation of the expansion from the algebra.
 
 ## Anticommutators of the Mode Operators
 
@@ -317,9 +317,9 @@ The two phases are **opposite**: the positive-frequency term carries $e^{+i\thet
 
 $$
 \sum_r\tilde{Ξ}_{+}^{(r)}\,\mathrm{Sc}\big(\tilde{Ξ}_{+}^{(r)*}\tilde{Ξ}\big)
-=i\frac{E_{\vec p}}{c}\big(\tilde{Ξ}i\vec e_x\big)\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\big(\tilde{Ξ}i\vec e_x\big)\vec e_y+mc\,\big(\tilde{Ξ}i\vec e_x\big),\qquad
+=iE_{\vec p}\big(\tilde{Ξ}i\vec e_x\big)\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\big(\tilde{Ξ}i\vec e_x\big)\vec e_y+m\,\big(\tilde{Ξ}i\vec e_x\big),\qquad
 \sum_r\tilde{Ξ}_{-}^{(r)}\,\mathrm{Sc}\big(\tilde{Ξ}_{-}^{(r)*}\tilde{Ξ}\big)
-=i\frac{E_{\vec p}}{c}\big(\tilde{Ξ}i\vec e_x\big)\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\big(\tilde{Ξ}i\vec e_x\big)\vec e_y-mc\,\big(\tilde{Ξ}i\vec e_x\big).
+=iE_{\vec p}\big(\tilde{Ξ}i\vec e_x\big)\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\big(\tilde{Ξ}i\vec e_x\big)\vec e_y-m\,\big(\tilde{Ξ}i\vec e_x\big).
 
 $$
 
@@ -330,10 +330,10 @@ Multiplying by the two phases and adding, with $\theta_{\mathrm{pwp}}=\vec p\cdo
 $$
 \sum_r\Big[\tilde{Ξ}_{+}^{(r)}\mathrm{Sc}\big(\tilde{Ξ}_{+}^{(r)*}\tilde{Ξ}\big)e^{+i\theta_{\mathrm{pwp}}}
 +\tilde{Ξ}_{-}^{(r)}\mathrm{Sc}\big(\tilde{Ξ}_{-}^{(r)*}\tilde{Ξ}\big)e^{-i\theta_{\mathrm{pwp}}}\Big]
-=2\cos\theta_{\mathrm{pwp}}\,\Big[i\frac{E_{\vec p}}{c}\big(\tilde{Ξ}i\vec e_x\big)\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\big(\tilde{Ξ}i\vec e_x\big)\vec e_y\Big]+2im\sin\theta_{\mathrm{pwp}}\,\big(\tilde{Ξ}\,i\vec e_x\big),
+=2\cos\theta_{\mathrm{pwp}}\,\Big[iE_{\vec p}\big(\tilde{Ξ}i\vec e_x\big)\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\big(\tilde{Ξ}i\vec e_x\big)\vec e_y\Big]+2im\sin\theta_{\mathrm{pwp}}\,\big(\tilde{Ξ}\,i\vec e_x\big),
 $$
 
-the four terms grouping as $e^{+i\theta_{\mathrm{pwp}}}$ times the action with $+mc$ and $e^{-i\theta_{\mathrm{pwp}}}$ times the action with $-mc$. Each piece now has a definite parity in $\vec p$: the time part of the action contributes $i\frac{E_{\vec p}}{c}(\tilde{Ξ} i\vec e_x)\vec e_x=\frac{E_{\vec p}}{c}\tilde{Ξ}$, because $i\vec e_x\cdot i\vec e_x=i^2\vec e_x^2=e_t$, and it is even, since $E_{\vec p}$ and the units are; the spatial part $-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}(\tilde{Ξ} i\vec e_x)\vec e_y$ and the mass term $2im\sin\theta_{\mathrm{pwp}}(\tilde{Ξ} i\vec e_x)$ are odd. The even part is $2E_{\vec p}\cos\theta_{\mathrm{pwp}}$ times the identity and, after division by $2E_{\vec p}$, integrates to $\delta^{(3)}(\vec r_{12})$; the odd parts vanish under symmetric integration. Hence the equal-time relation holds. The cancellation of the odd terms is exactly what the opposite phases of the two branches accomplish; had both phases been equal, the cross terms would have survived and the canonical relation would have failed.
+the four terms grouping as $e^{+i\theta_{\mathrm{pwp}}}$ times the action with $+m$ and $e^{-i\theta_{\mathrm{pwp}}}$ times the action with $-m$. Each piece now has a definite parity in $\vec p$: the time part of the action contributes $iE_{\vec p}(\tilde{Ξ} i\vec e_x)\vec e_x=E_{\vec p}\tilde{Ξ}$, because $i\vec e_x\cdot i\vec e_x=i^2\vec e_x^2=e_t$, and it is even, since $E_{\vec p}$ and the units are; the spatial part $-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}(\tilde{Ξ} i\vec e_x)\vec e_y$ and the mass term $2im\sin\theta_{\mathrm{pwp}}(\tilde{Ξ} i\vec e_x)$ are odd. The even part is $2E_{\vec p}\cos\theta_{\mathrm{pwp}}$ times the identity and, after division by $2E_{\vec p}$, integrates to $\delta^{(3)}(\vec r_{12})$; the odd parts vanish under symmetric integration. Hence the equal-time relation holds. The cancellation of the odd terms is exactly what the opposite phases of the two branches accomplish; had both phases been equal, the cross terms would have survived and the canonical relation would have failed.
 
 ### The Fock Space and Pauli Exclusion
 
@@ -560,15 +560,15 @@ The extension is a transcription of standard canonical quantization onto the par
 | $\langle\tilde{Ξ},\tilde{Ξ}\rangle_{\mathrm D}=\mathrm{Sc}(\tilde{Ξ}^*i\tilde{Ξ}\vec e_x)$ | Dirac pairing; equals $\bar{\tilde{Ξ}}\tilde{Ξ}$ |
 | $e_{\imath}$ | Basis unit: $e_t$ for ${\imath}=t$, $\vec e_{\imath}$ for $\mu=k$ |
 | $\tilde X\mapsto-\frac{\partial\tilde X}{\partial r'_t}\vec e_x-\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial\tilde X}{\partial R_{\imath}}\vec e_y$ | Massless action of the pair read on one element; its square is $\Box_\Phi$ |
-| $\tilde X\mapsto i\frac{E_{\vec p}}{c}\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde X\vec e_y$ | The same action on a plane wave; its square is $-N$ |
+| $\tilde X\mapsto iE_{\vec p}\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde X\vec e_y$ | The same action on a plane wave; its square is $-N$ |
 | $\mathcal{L}$ | Dirac Lagrangian density of the two lines |
 | $\pi=\partial\mathcal{L}/\partial(\partial\tilde{Ξ}/\partial r'_t)=i\tilde{Ξ}^*$ | Conjugate momentum; $\pi-i\tilde{Ξ}^*\approx0$ is second class |
 | $\tilde{Ξ}_{\pm}^{(r)}(\vec p)$ | Parent article's positive- and negative-frequency element amplitudes |
 | $X,Y,\vec r_{12}=X-Y$ | Spatial points and their separation |
-| $p_{\imath}=(E_{\vec p},\vec p)$, $N=-p_0^{2}+\vec p^{2}=-m^{2}\,c^{2}$ | Four-momentum, mass shell; the index labels, $\varepsilon$ carries the signs |
+| $p_{\imath}=(E_{\vec p},\vec p)$, $N=-p_0^{2}+\vec p^{2}=-m^{2}$ | Four-momentum, mass shell; the index labels, $\varepsilon$ carries the signs |
 | $\varepsilon=(+1,-1,-1,-1)$ | Sign vector of the momentum label in the plane-wave action |
 | $\tilde P_{\Phi}$, $\tilde R_\Phi$ | Wave biquaternion and four-position biquaternion of the parent article |
-| $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2}$ | Biquaternionic mass-shell condition |
+| $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$ | Biquaternionic mass-shell condition |
 | $\tilde{Ξ}_{\mathrm{fop}}$, $a_{\mathrm{fop},r}(\vec p)$, $b_{\mathrm{fop},r}(\vec p)$ | Quantized field; particle and antiparticle annihilation operators |
 | $\{a_{\mathrm{fop},r}(\vec p),a_{\mathrm{fop},s}^{\dagger}(\vec p^{\,\prime})\}=h^{3}\delta_{rs}\delta^{(3)}(\vec p-\vec p^{\,\prime})$ | Mode anticommutator |
 | $H$, $:\!H\!:$ | Hamiltonian and its normal-ordered form |
