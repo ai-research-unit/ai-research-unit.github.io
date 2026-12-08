@@ -84,36 +84,36 @@ Charge conjugation is a **conjugate-linear** map on the Dirac module. In four di
 $$
 \tilde{Ξ}^{\mathrm{sp}c} \;=\; C\,(\tilde{Ξ}^{\mathrm{sp}\dagger}iR_{\vec e_x}^{\mathrm{axf}})^{T},
 \qquad
-\tilde{Ξ}^{\mathrm{sp}\dagger}iR_{\vec e_x}^{\mathrm{axf}}\;=\; \tilde{Ξ}^{\mathrm{sp}\dagger}\gamma_0 ,
+\tilde{Ξ}^{\mathrm{sp}\dagger}iR_{\vec e_x}^{\mathrm{axf}}\;=\; \tilde{Ξ}^{\mathrm{sp}\dagger}\mathbf{g}_{0} ,
 $$
 
 and the matrix is fixed by the requirement that the kinetic term be preserved,
 
 $$
-C\,\gamma_{{\imath}\,}^{T}\,C^{-1} \;=\; -\,\gamma_{{\imath}}.
+C\,\mathbf{g}_{\imath}^{T}\,C^{-1} \;=\; -\,\mathbf{g}_{\imath}.
 $$
 
 The transpose, not the inverse or the conjugate, appears because $C$ is the matrix of a bilinear pairing on the module. Two features of this definition must be stated before it is used, and they are the two traps of the subject.
 
-**The matrix is basis-dependent, and the reality condition is basis-dependent in form.** A change of Clifford basis $\gamma_{\imath}\mapsto S\gamma_{\imath} S^{-1}$ sends $C\mapsto SCS^{T}$, so the explicit matrix changes with the basis even though the map it defines does not. In the block basis of the Conventions, with $g=\mathrm{diag}(+,-,-,-)$, the choice
+**The matrix is basis-dependent, and the reality condition is basis-dependent in form.** A change of Clifford basis $\mathbf{g}_{\imath}\mapsto S\mathbf{g}_{\imath} S^{-1}$ sends $C\mapsto SCS^{T}$, so the explicit matrix changes with the basis even though the map it defines does not. In the block basis of the Conventions, with $g=\mathrm{diag}(+,-,-,-)$, the choice
 
 $$
-C \;=\; i\gamma_2\gamma_0 \;=\; \begin{pmatrix}\epsilon&0\\ 0&-\epsilon\end{pmatrix},
+C \;=\; i\mathbf{g}_{2}\mathbf{g}_{0} \;=\; \begin{pmatrix}\epsilon&0\\ 0&-\epsilon\end{pmatrix},
 \qquad
 \epsilon \;=\; i\sigma_2 \;=\; \begin{pmatrix}0&1\\ -1&0\end{pmatrix},
 $$
 
-is antisymmetric, $C^{T}=-C$, with $C^2=-I_4$ and $C^{\dagger}=C^{-1}$, and it satisfies $C\gamma_{{\imath}}^{T}C^{-1}=-\gamma_{\imath}$ for ${\imath}=0,1,2,3$. The same map written in the Dirac basis $\gamma_{\mathrm D}^{0}=\mathrm{diag}(I_2,-I_2)$ has the charge-conjugation matrix $S C S^{T}$, which is a different matrix. The existence of a charge-conjugation matrix is a statement about the signature, not about the basis; its form is a statement about the basis. A calculation that fixes a sign by comparing "$C$" across two papers that use different Clifford bases is comparing two different matrices.
+is antisymmetric, $C^{T}=-C$, with $C^2=-I_4$ and $C^{\dagger}=C^{-1}$, and it satisfies $C\mathbf{g}_{\imath}^{T}C^{-1}=-\mathbf{g}_{\imath}$ for ${\imath}=0,1,2,3$. The same map written in the Dirac basis $\mathbf{g}_{0}=\mathrm{diag}(I_2,-I_2)$ has the charge-conjugation matrix $S C S^{T}$, which is a different matrix. The existence of a charge-conjugation matrix is a statement about the signature, not about the basis; its form is a statement about the basis. A calculation that fixes a sign by comparing "$C$" across two papers that use different Clifford bases is comparing two different matrices.
 
 | Statement | Verification |
 |---|---|
-| $\{\gamma_{\imath},\gamma_{\jmath}\}=2g_{{\imath}{\jmath}}I_4$, $\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3=\mathrm{diag}(-I_2,I_2)$ | all $16$ commutators and anticommutators, exact |
-| $C^{T}=-C$, $C^2=-I_4$, $C^\dagger=C^{-1}$ | exact, $C=i\gamma_2\gamma_0$ |
-| $C\gamma_{{\imath}}^{T}C^{-1}=-\gamma_{\imath}$ | all ${\imath}=0,1,2,3$ |
+| $\{\mathbf{g}_{\imath},\mathbf{g}_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$, $\mathsf{V}_{\mathrm{vol}}=i\mathbf{g}_{0}\mathbf{g}_{1}\mathbf{g}_{2}\mathbf{g}_{3}=\mathrm{diag}(-I_2,I_2)$ | all $16$ commutators and anticommutators, exact |
+| $C^{T}=-C$, $C^2=-I_4$, $C^\dagger=C^{-1}$ | exact, $C=i\mathbf{g}_{2}\mathbf{g}_{0}$ |
+| $C\mathbf{g}_{\imath}^{T}C^{-1}=-\mathbf{g}_{\imath}$ | all ${\imath}=0,1,2,3$ |
 
 **Remaining issue.** $C^{-1}$ in the defining relation. Line 74 states $C^{\dagger}=C^{-1}$, and the notation row at 119 repeats it. The inverse is already the Hermitian adjoint.
 
-**Fix.** $C^{-1}\to C^{\dagger}$ at lines 61 and 120. Value unchanged. The transpose of $\gamma_{{\imath}}$ remains, and a biquaternion two-sided operator has no transpose.
+**Fix.** $C^{-1}\to C^{\dagger}$ at lines 61 and 120. Value unchanged. The transpose of $\mathbf{g}_{\imath}$ remains, and a biquaternion two-sided operator has no transpose.
 
 ### 4. [The Biquaternion Basis of a Unified Field Fibre Bundle](../articles_physics/the-biquaternion-basis-of-a-unified-field-fibre-bundle.html), lines 116, 220
 
@@ -125,7 +125,7 @@ $$
 
 attributed by the source to Majorana. It was verified to be $*$-unitary and involutive, $\tilde Q^\dagger \tilde Q = \tilde Q^2 = I_4$, with a worst deviation of $2.2\times10^{-16}$.
 
-The source's own generators are printed in its Eq. (28) as $\gamma_0 = \sigma_0\oplus\sigma_0$ with $\gamma_k = \begin{pmatrix} 0 & -\sigma_k \\ \sigma_k & 0\end{pmatrix}$. As printed they are **not** a Clifford set: $\{\gamma_0,\gamma_k\} = 2\gamma_k$, which does not vanish, so the displayed $\gamma_0$ has lost a sign and must be $\sigma_0\oplus(-\sigma_0)$. With that single correction the four generators satisfy the whole algebra for the metric $\mathrm{diag}(+1,-1,-1,-1)$ — every square and every anticommutator verified exactly. The correction does not touch $G$ itself, because the source writes $G = a_0I_4 + \boldsymbol\gamma\!\cdot\!\vec a$ with the identity, not $\gamma_0$, in the timelike slot.
+**Quoted in the legacy notation, and only here.** The next three sentences reproduce the source's printed arrays in the legacy spelling, as *Matrix Representations Conventions*, §*The Rule on Pauli and Gamma Matrices* allows for a quotation; every body display of this article is written on the algebra. The source's own generators are printed in its Eq. (28) as $\gamma_0 = \sigma_0\oplus\sigma_0$ with $\gamma_k = \begin{pmatrix} 0 & -\sigma_k \\ \sigma_k & 0\end{pmatrix}$. As printed they are **not** a Clifford set: $\{\gamma_0,\gamma_k\} = 2\gamma_k$, which does not vanish, so the displayed $\gamma_0$ has lost a sign and must be $\sigma_0\oplus(-\sigma_0)$. With that single correction the four generators satisfy the whole algebra for the metric $\mathrm{diag}(+1,-1,-1,-1)$ — every square and every anticommutator verified exactly. The correction does not touch $G$ itself, because the source writes $G = a_0I_4 + \boldsymbol\gamma\!\cdot\!\vec a$ with the identity, not $\gamma_0$, in the timelike slot.
 
 **The verified effect.** The source's Eq. (34) is the transformation the corpus needs, and with it the source's stated purpose is achieved. Recomputing $G_2 = \tilde UG\tilde U^{-1}$ term by term and recomposing it gives
 
@@ -207,7 +207,7 @@ None of the seven is a defect. They are listed because the earlier version of th
 
 Charge conjugation is the pseudoautomorphism $\bar{A}=\Pi A^{*}\Pi^{-1}$ of a real Clifford algebra, and the matrix $\Pi$ that implements it is fixed by the algebra's division ring. Over a real division ring $K\cong\mathbb{R}$ it is proportional to the identity and the conjugation is trivial; over a quaternionic ring $K\cong\mathbb{H}$ it is a genuine product of generators and the conjugation interchanges particle and antiparticle; over the complex field it is a conjugation between conjugate representations. The three cases are the three charge classes: charged particles at $Q=+1$, neutral particles with antiparticles at $Q=0$, and truly neutral particles at $Q=\bar{0}$. The twice-conjugated spinor is $\bar{\bar{\xi}}=\pm\xi$, with the sign the sign of $\Pi\bar{\Pi}$; for the fundamental representation of $\mathrm{Spin}^{+}(1,3)$ the sign is $+1$, so $C^{2}=1$, an invariant fact of the spinor structure and the algebraic expression of the standard requirement on charge conjugation.
 
-- The charge-conjugation pseudoautomorphism is $\bar{A}=\Pi A^{*}\Pi^{-1}$, conjugate-linear, with $\Pi\gamma_{\vec u_a}\Pi^{-1}=-\gamma_{\vec u_a}$; it is not an automorphism of the real form, and this is the algebra-level form of the CPT article's finding that $C$'s internal matrix is odd.
+- The charge-conjugation pseudoautomorphism is $\bar{A}=\Pi A^{*}\Pi^{-1}$, conjugate-linear, with $\Pi\mathbf{g}_{\vec u_a}\Pi^{-1}=-\mathbf{g}_{\vec u_a}$; it is not an automorphism of the real form, and this is the algebra-level form of the CPT article's finding that $C$'s internal matrix is odd.
 
 **Remaining issue.** The map $\bar A=\Pi A^{*}\Pi^{-1}$ is the subject of the article. $\Pi$ is a product of odd Clifford generators, outside $\mathbb{B}$, and $\Pi^{2}=\pm1$, so the inverse is an involution. The map is conjugate-linear in $A$, so no Hermitian pair reproduces it.
 
@@ -221,7 +221,7 @@ $$
 A\;\mapsto\;\bar{A}=\Pi\,A^{*}\,\Pi^{-1},
 $$
 
-the **complex conjugation** of the algebra element followed by the inner automorphism by a matrix $\Pi$. Here $\Pi$ is a product of Clifford generators and is determined only up to a scalar, and it does not preserve the real subalgebra — it conjugates the generators with a sign, $\Pi\gamma_{a^{\mathrm{fop}}}\Pi^{-1}=-\gamma_{a^{\mathrm{fop}}}$ — which is exactly why the map is a *pseudo*automorphism rather than an automorphism of $\mathrm{Cl}_{n,m}$. Theorem 1 of the source fixes the form of $\Pi$ by the division ring of the real subalgebra: for a real division ring $K\cong\mathbb{R}$ it is proportional to the unit matrix, and for a quaternionic one $K\cong\mathbb{H}$ it is a product of generators with $\Pi\bar{\Pi}=\pm I$. The matrix $\Pi$ is the charge-conjugation matrix, and it is at the algebra level the object that the module computation above fixes to $\eta_C=i\gamma_2$ up to the free phase; the classification is also where that free phase comes from, since $\Pi$ is determined only up to a scalar. The twisted character of $C$ — that it is not one of the algebra's three untwisted involutions — is the classification's form of this article's operational finding that $C$'s internal matrix is **odd** and outside $\mathbb{B}$.
+the **complex conjugation** of the algebra element followed by the inner automorphism by a matrix $\Pi$. Here $\Pi$ is a product of Clifford generators and is determined only up to a scalar, and it does not preserve the real subalgebra — it conjugates the generators with a sign, $\Pi\gamma_{a^{\mathrm{fop}}}\Pi^{-1}=-\gamma_{a^{\mathrm{fop}}}$ — which is exactly why the map is a *pseudo*automorphism rather than an automorphism of $\mathrm{Cl}_{n,m}$. Theorem 1 of the source fixes the form of $\Pi$ by the division ring of the real subalgebra: for a real division ring $K\cong\mathbb{R}$ it is proportional to the unit matrix, and for a quaternionic one $K\cong\mathbb{H}$ it is a product of generators with $\Pi\bar{\Pi}=\pm I$. The matrix $\Pi$ is the charge-conjugation matrix, and it is at the algebra level the object that the module computation above fixes to $\eta_C=i\mathbf{g}_{2}$ up to the free phase; the classification is also where that free phase comes from, since $\Pi$ is determined only up to a scalar. The twisted character of $C$ — that it is not one of the algebra's three untwisted involutions — is the classification's form of this article's operational finding that $C$'s internal matrix is **odd** and outside $\mathbb{B}$.
 
 The Clifford-algebra literature supplies a second interpretation of the same eight operations: they are the three non-trivial fundamental automorphisms of $\mathrm{Cl}_{n,m}$ — the grade involution, the reversion and their composite, the Clifford conjugation — together with their composites with the charge-conjugation pseudoautomorphism $A\mapsto\Pi A^{*}\Pi^{-1}$, and they generate $\mathbb{Z}_2\times\mathbb{Z}_2\times\mathbb{Z}_2$. The algebra's own conjugations $\bar{\cdot}$, ${}^{*}$ and ${}^{\natural}$ are exactly the three untwisted maps, while $C$ is the twisted one, which is the algebraic form of the article's finding that $C$ is not an inner operation of $\mathbb{B}$. That classification is transcribed, and the step from it to the module intertwiners is left open.
 
@@ -237,7 +237,7 @@ The word "charge conjugation" is used at four levels in the corpus, and the tabl
 |---|---|---|---|
 | 1, the algebra | $\flat=-{}^{*}$ | $\mathbb{B}$, real dim $8$ | the algebra's real structure, fixed space $\mathbb{B}_{\Phi}$; the **shape** of a charge-conjugation pairing |
 | 2, the Clifford algebra | $\bar{A}=\Pi A^{*}\Pi^{-1}$ | $\mathrm{Cl}_{n,m}$ | the charge-conjugation **pseudoautomorphism**; $\Pi$ is odd and lies outside $\mathbb{B}$ |
-| 3, the module | $C[\tilde{Ξ}^{\mathrm{sp}}]=i\gamma_{2}\tilde{Ξ}^{\mathrm{sp}*}$ | $\Delta$ | **charge conjugation**; the particle–antiparticle operation |
+| 3, the module | $C[\tilde{Ξ}^{\mathrm{sp}}]=i\mathbf{g}_{2}\tilde{Ξ}^{\mathrm{sp}*}$ | $\Delta$ | **charge conjugation**; the particle–antiparticle operation |
 | 4, the module real structure | $\bar{\cdot}$ | $\Delta\cong S\oplus\bar{S}$ | the fixed-point real structure transported to the module; fixed points $\mathbb{H}_{\mathbb{B}}$ |
 
 **Remaining issue.** Level 2 of a four-level table. Deleting the row leaves three levels and breaks the classification. The same row states that $\Pi$ is odd and outside $\mathbb{B}$.

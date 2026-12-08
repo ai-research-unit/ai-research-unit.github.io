@@ -7,7 +7,7 @@ Model*, *The Approximations of the Primordial Phase* and *The Approximations of 
 
 The subject is *Biquaternion Universe Quantum Chromodynamics* and nothing else. The Lagrangian is fixed once:
 
-$$-\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}+\sum_{f=1}^{6}\bar q_f(i\gamma_\mu D_\mu-m_f)q_f+\theta\,\frac{g_s^2}{32\pi^2}G^a_{\mu\nu}\tilde G^a_{\mu\nu}$$
+$$-\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}+\sum_{f=1}^{6}\bar q_f(i\mathbf{g}_{\mu} D_\mu-m_f)q_f+\theta\,\frac{g_s^2}{32\pi^2}G^a_{\mu\nu}\tilde G^a_{\mu\nu}$$
 
 with $D_\mu=\partial_\mu+ig_sA^a_\mu T^a$, one simple group of rank two, the triplet and the octet imported, six
 flavours and one angle. Eight parameters: $g_s$, $\theta$ and six masses. $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$,

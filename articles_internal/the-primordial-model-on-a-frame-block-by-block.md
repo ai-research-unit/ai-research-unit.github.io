@@ -47,7 +47,7 @@ On a frame the fermion's derivative gains $\vec\Gamma_{\imath}$, the spin connec
 | block | flat | on a frame |
 |---|---|---|
 | $\mathcal L_{1}$ | $-\tfrac14\sum_{a}\sum_{\imath\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ | $-\tfrac14\sum_{a}\sum_{\imath\jmath mn}G_{\imath m}G_{\jmath n}F_{a,\imath\jmath}F_{a,mn}$ |
-| $\mathcal L_{1/2}$ | $\sum_{f}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}$ | same shape, $D_{\imath}\to D_{\imath}+\vec\Gamma_{\imath}$, $\gamma_{\imath}$ read off the frame |
+| $\mathcal L_{1/2}$ | $\sum_{f}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\bigr)\xi_{f}$ | same shape, $D_{\imath}\to D_{\imath}+\vec\Gamma_{\imath}$, $\mathbf{g}_{\imath}$ read off the frame |
 | $\mathcal L_{0}$, kinetic | $\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)$ | $-\tfrac12\sum_{\imath\jmath}G_{\imath\jmath}\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\jmath}\Xi)$ |
 | $\mathcal L_{0}$, potential | $V(\Xi)$, six coefficients | unchanged |
 | $\mathcal L_{1/2\otimes0}$ | $\sum y\,\bar\xi\Xi_{0}\xi+y'(\operatorname{tr}\Xi)\bar\xi\xi+\text{h.c.}$ | unchanged |
@@ -95,7 +95,7 @@ and the bracket vanishes because the connection is torsion-free. So the field st
 **Flat.**
 
 $$
-\mathcal L_{1/2}=\sum_{f=1}^{8}\bar\xi_{f}\Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Big)\xi_{f},
+\mathcal L_{1/2}=\sum_{f=1}^{8}\bar\xi_{f}\Big(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\Big)\xi_{f},
 \qquad
 D_{\imath}\xi_{f}=\Big(\partial_{\imath}-ig_{4}A_{a,\imath}t_{a}\Big)\xi_{f}.
 $$
@@ -103,14 +103,14 @@ $$
 **On a frame.**
 
 $$
-\mathcal L_{1/2}=\sum_{f=1}^{8}\bar\xi_{f}\Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Big)\xi_{f},
+\mathcal L_{1/2}=\sum_{f=1}^{8}\bar\xi_{f}\Big(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\Big)\xi_{f},
 \qquad
 D_{\imath}\xi_{f}=\Big(\partial_{\imath}+\vec\Gamma_{\imath}-ig_{4}A_{a,\imath}t_{a}\Big)\xi_{f},
 $$
 
-with $\gamma_{\imath}$ satisfying $\{\gamma_{\imath},\gamma_{\jmath}\}=2g_{\imath\jmath}$.
+with $\mathbf{g}_{\imath}$ satisfying $\{\mathbf{g}_{\imath},\mathbf{g}_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$.
 
-**What changed.** The operator is written identically; what changes is that $\gamma_{\imath}$ is no longer a fixed set of matrices but a function of the frame, and the derivative gains $\vec\Gamma_{\imath}$.
+**What changed.** The operator is written identically; what changes is that $\mathbf{g}_{\imath}$ is no longer a fixed set of matrices but a function of the frame, and the derivative gains $\vec\Gamma_{\imath}$.
 
 **Why this block and no other.** A spinor is a representation of the local Lorentz group, so when the frame rotates from point to point its components change and the derivative must be corrected. A metric cannot do the correction, because there is no invariant way to contract a derivative with $g_{\imath\jmath}$ alone. Ordinary general relativity therefore introduces a vierbein $e^{a}_{\ \imath}$ by hand, gives it a spin connection $\omega_{\imath}^{\ ab}$, and then proves by the tetrad postulate that the pair carries no information beyond the metric. Here the frame $\tilde E_{\Phi,\imath}$ is the primitive and $g_{\imath\jmath}$ is its Gram matrix, so the object GR bolts on is where the construction started. That is this framework's one structural advantage in the section, and it is a statement about this row of the table and no other.
 
@@ -261,7 +261,7 @@ with
 $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_{a=1}^{15}\sum_{\imath\jmath mn}G_{\imath m}G_{\jmath n}F_{a,\imath\jmath}F_{a,mn},\\
-\mathcal L_{1/2}&=\sum_{f=1}^{8}\bar\xi_{f}\Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Big)\xi_{f},
+\mathcal L_{1/2}&=\sum_{f=1}^{8}\bar\xi_{f}\Big(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\Big)\xi_{f},
 \qquad
 D_{\imath}=\partial_{\imath}+\vec\Gamma_{\imath}-ig_{4}A_{a,\imath}t_{a},\\
 \mathcal L_{0}&=-\tfrac12\sum_{\imath\jmath}G_{\imath\jmath}\operatorname{tr}\big(D_{\imath}\Xi\big)^{\dagger}\big(D_{\jmath}\Xi\big)-V(\Xi),\\
@@ -295,7 +295,7 @@ The two terms are worth reading as physics rather than as a formula. The first i
 | block | explicit $g$? | source |
 |---|---|---|
 | $\mathcal L_{1}$ | yes, twice | $F_{a,\imath n}F_{a,\jmath}{}^{n}-\tfrac14g_{\imath\jmath}F_{a}^{2}$ |
-| $\mathcal L_{1/2}$ | through $\gamma_{\imath}$ and $\vec\Gamma_{\imath}$ | canonical $+$ Belinfante |
+| $\mathcal L_{1/2}$ | through $\mathbf{g}_{\imath}$ and $\vec\Gamma_{\imath}$ | canonical $+$ Belinfante |
 | $\mathcal L_{0}$ | once per derivative | $\operatorname{tr}(\partial_{\imath}\Xi\,\partial_{\jmath}\Xi)+g_{\imath\jmath}\mathcal L_{0}$ |
 | $\mathcal L_{1/2\otimes0}$ | no | $g_{\imath\jmath}\mathcal L_{1/2\otimes0}$ |
 | $\mathcal L_{1,\mathrm{top}}$ | no | $0$ |

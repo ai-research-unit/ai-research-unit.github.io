@@ -119,7 +119,7 @@ with $\mathcal{V}=\left(\partial_\tau\Theta_0,-\nabla_y\Theta_0\right)$ the ray'
 
 For a second-order operator the mass sits at order zero with the two derivatives, so the eikonal is the massive dispersion. Klein–Gordon and Proca are of this kind.
 
-For a first-order operator the mass sits one order below the derivative, so the eikonal is the *massless* dispersion and the mass shell appears only in the square. This was checked on the Dirac symbol: with $\nu_m=0.7$ and $\nu^{2}=0.5$, just off the mass shell, $\det(\gamma\cdot\pi-\nu_m)=(\pi^{2}-\nu_m^{2})^{2}=1.0\times10^{-4}$, while the principal determinant is $\det(\gamma\cdot\pi)=(\pi^{2})^{2}=0.25$, nonzero. **The principal symbol of a Dirac operator knows nothing of the mass.** The limit must therefore be taken on the composed or squared operator, which is exactly what the chiral pair does when it is squared.
+For a first-order operator the mass sits one order below the derivative, so the eikonal is the *massless* dispersion and the mass shell appears only in the square. This was checked on the Dirac symbol: with $\nu_m=0.7$ and $\nu^{2}=0.5$, just off the mass shell, $\det(\mathbf{g}_{\mu}\pi_{\mu}-\nu_m)=(\pi^{2}-\nu_m^{2})^{2}=1.0\times10^{-4}$, while the principal determinant is $\det(\mathbf{g}_{\mu}\pi_{\mu})=(\pi^{2})^{2}=0.25$, nonzero. **The principal symbol of a Dirac operator knows nothing of the mass.** The limit must therefore be taken on the composed or squared operator, which is exactly what the chiral pair does when it is squared.
 
 **Step six: write the output and the error.** The output is the triple $p_{\imath}=\partial_{\imath} S$, the transport equation, and the quantum potential. The error is
 

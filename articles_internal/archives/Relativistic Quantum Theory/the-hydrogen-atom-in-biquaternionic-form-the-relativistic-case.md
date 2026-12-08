@@ -8,7 +8,7 @@
 The relativistic hydrogen atom is the **Dirac–Coulomb problem**: a spin-$\tfrac12$ particle of mass $m$ bound by the central potential
 
 $$
-V(r) = -\frac{\kappa}{r}, \qquad \kappa = \frac{\mathfrak{Z}e^2}{4\pi\epsilon_0},
+V(r) = -\frac{\kappa}{r}, \qquad \kappa = \frac{\mathfrak{Z}e^{2}}{4\pi},
 $$
 
 with $\mathfrak{Z}$ the nuclear charge number (written $Z$ in the non-relativistic companion, and $\mathfrak{Z}$ here so that it cannot be read as a spatial index). It is the relativistic completion of the problem treated in the companion article *The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case*, and the differences are structural rather than quantitative. There the Coulomb Hamiltonian was the central scalar $\tilde H_\Psi = h_t\,e_t$; the spin was a spectator, the orbital and spin operators occupied complementary slots that commuted, and the level depended on $n$ alone. Here the Hamiltonian is no longer central, the spin is dynamical, and the level depends on $n$ and $s_{\mathrm{tot}}$.
@@ -32,10 +32,10 @@ $$
 \tilde A_{\Phi} = i\,a'_t\,e_t + \vec A \in \mathbb{B}_{\Phi},
 $$
 
-and a static point nucleus is the special case $\vec A = 0$ with $\xi_{\mathrm{scl}} = \mathfrak{Z}e/(4\pi\epsilon_0 r)$, so that the potential energy of a charge $ϙ$ in it is $ϙ\xi_{\mathrm{scl}}$, which for the electron, $ϙ = -e$, is $ϙ\xi_{\mathrm{scl}} = -e\mathfrak{Z}e/(4\pi\epsilon_0 r) = -\kappa/r$. Two honest remarks, both inherited from the non-relativistic article, belong here. First, the $1/r$ form is **input**: the companion Maxwell article produces the field of a point charge as an imaginary vector in $\mathbb{B}_{\Psi}$, but the point-charge source is supplied, not derived. Second, the framework does not supply the value of $\kappa$ or of the dimensionless coupling
+and a static point nucleus is the special case $\vec A = 0$ with $\xi_{\mathrm{scl}} = \mathfrak{Z}e/(4\pi r)$, so that the potential energy of a charge $ϙ$ in it is $ϙ\xi_{\mathrm{scl}}$, which for the electron, $ϙ = -e$, is $ϙ\xi_{\mathrm{scl}} = -e\mathfrak{Z}e/(4\pi r) = -\kappa/r$. Two honest remarks, both inherited from the non-relativistic article, belong here. First, the $1/r$ form is **input**: the companion Maxwell article produces the field of a point charge as an imaginary vector in $\mathbb{B}_{\Psi}$, but the point-charge source is supplied, not derived. Second, the framework does not supply the value of $\kappa$ or of the dimensionless coupling
 
 $$
-\alpha =\frac{e^{2}}{4\,\pi\,\frac{1}{2\pi}\,c\,\epsilon_{0}}, \qquad \kappa = \mathfrak{Z}\frac{1}{2\pi}\,c\,\alpha,
+\alpha =\frac{e^{2}}{4\pi\,\frac{1}{2\pi}}, \qquad \kappa = \mathfrak{Z}\frac{\alpha}{2\pi},
 $$
 
 which enters the spectrum as a parameter.
@@ -59,9 +59,9 @@ A second form, Kravchenko's two-sided equation, is a change of representation ra
 
 Read in the basis operator frame, where a basis operator acts on the element as $\tilde Q\mapsto a\tilde Qb$, the pair becomes the standard Dirac–Coulomb equation. Write $\beta$ for the basis operator $\tilde Q\mapsto i\tilde Q\vec e_x$ and $\alpha_{\imath}$ for the basis operator $\tilde Q\mapsto\vec e_{\imath}\tilde Q\vec e_z$. Then
 
-$$i\,\frac{1}{2\pi}\,c\frac{\partial\tilde{Ξ}}{\partial  r'_t}
-= -i\,\frac{1}{2\pi}\,c\sum_{\imath\in\{x,y,z\}}  \vec e_{\imath}\,\frac{\partial\tilde{Ξ}}{\partial x_{\imath}}\,\vec e_z
-+ i mc^2\,\tilde{Ξ}\,\vec e_x + V(r)\,\tilde{Ξ} ,
+$$i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}}{\partial  r'_t}
+= -i\,\frac{1}{2\pi}\sum_{\imath\in\{x,y,z\}}  \vec e_{\imath}\,\frac{\partial\tilde{Ξ}}{\partial x_{\imath}}\,\vec e_z
++ i m\,\tilde{Ξ}\,\vec e_x + V(r)\,\tilde{Ξ} ,
 $$
 
 with $V(r) = ϙ\xi_{\mathrm{scl}} = -\kappa/r$. The basis operator $\beta$ acts on one side only — its left factor is the time unit, which multiplies as the identity — while the three $\alpha_{\imath}$ act on both sides. What the equation uses is their algebra: each squares to the identity action, and distinct ones anticommute,
@@ -74,7 +74,7 @@ $$
 \alpha_{\imath}\beta+\beta\alpha_{\imath} = 0 ,
 $$
 
-the anticommutators because $\vec e_i\vec e_j=-\vec e_j\vec e_i$ with $\vec e_z\vec e_z=-e_t$ common to both terms, and because $\vec e_x\vec e_z=-\vec e_z\vec e_x$. So that $(c\sum_{\imath\in\{x,y,z\}}\alpha_{\imath} p_{\imath}+\beta mc^2)^2 = c^2\vec p^{\,2}+m^2c^4$ on the free field.
+the anticommutators because $\vec e_i\vec e_j=-\vec e_j\vec e_i$ with $\vec e_z\vec e_z=-e_t$ common to both terms, and because $\vec e_x\vec e_z=-\vec e_z\vec e_x$. So that $(\sum_{\imath\in\{x,y,z\}}\alpha_{\imath} p_{\imath}+\beta m)^2 = \vec p^{\,2}+m^{2}$ on the free field.
 
 In this frame the four generators have the Euclidean sign pattern, every square being the identity action. Multiplying the three $\alpha_{\imath}$ by $\beta$ on both sides flips them, $\beta\alpha_{\imath}\beta=-\alpha_{\imath}$, so the four generators
 
@@ -92,20 +92,20 @@ A structural caveat must accompany this transcription. The basis operator $\beta
 
 In the non-relativistic problem the Hamiltonian is a scalar multiple of the identity, $\tilde H_\Psi = h_t\,e_t$, and its vanishing vector part is what makes the spin a spectator. The relativistic corrections change this. The kinetic and Darwin corrections remain scalar; the spin–orbit correction occupies the vector slots of $\mathbb{B}_{\Psi}$, and that is the algebraic change. The Zeeman term below is non-central in the same way, but it vanishes in the Coulomb problem, where $\vec A = 0$ and hence $\vec B = 0$.
 
-At relative order $c^{-2}$ the elimination of the small component produces the effective large-component Hamiltonian
+At relative order $\vec p^{2}/m^{2}$ the elimination of the small component produces the effective large-component Hamiltonian
 
 $$
 H =\frac{\vec \pi^{2}}{2\,m} + ϙ\xi_{\mathrm{scl}} - \frac{ϙ}{m}\sum_{\imath\in\{x,y,z\}}  B_{\imath}\tilde S_{\Psi,k}
-- \frac{\vec\pi^4}{8m^3c^2}
+- \frac{\vec\pi^4}{8m^3}
 + \frac{1}{8\,4\pi^{2}\nu_m^{2}}\vec\nabla_\Phi^2 V
-- \frac{ϙ}{2m^2c^2}\sum_{\imath\in\{x,y,z\}}  (\vec E\times\vec\pi)_{\imath}\tilde S_{\Psi,k},
+- \frac{ϙ}{2m^2}\sum_{\imath\in\{x,y,z\}}  (\vec E\times\vec\pi)_{\imath}\tilde S_{\Psi,k},
 $$
 
 with $\vec\pi = \vec p - ϙ\vec A$ the kinetic momentum, whose last three terms are the relativistic kinetic correction, the Darwin term, and the spin–orbit coupling. It is derived in the companion exercise on the Pauli equation, which checks the coefficients against the exact spectrum; it is quoted here only for its structure. The **spin–orbit** term is the one that changes the character of the Hamiltonian. For a central potential it reads
 
 $$
--\frac{ϙ}{2m^2c^2}\sum_{\imath\in\{x,y,z\}} (\vec E\times\vec\pi)_{\imath}\tilde S_{\Psi,k}
-= \frac{1}{2m^2c^2}\frac{1}{r}\frac{dV}{dr}\,\sum_{\imath\in\{x,y,z\}} L_{\mathrm{orb},k}\tilde S_{\Psi,k} ,
+-\frac{ϙ}{2m^2}\sum_{\imath\in\{x,y,z\}} (\vec E\times\vec\pi)_{\imath}\tilde S_{\Psi,k}
+= \frac{1}{2m^2}\frac{1}{r}\frac{dV}{dr}\,\sum_{\imath\in\{x,y,z\}} L_{\mathrm{orb},k}\tilde S_{\Psi,k} ,
 $$
 
 and in the framework's operators the coupling is
@@ -226,7 +226,7 @@ The companion non-relativistic article already quotes the following formula in i
 The exact bound-state energies of the Dirac–Coulomb problem are
 
 $$
-\boxed{\;E_{n s_{\mathrm{tot}}} = mc^2\left[1 + \frac{(\mathfrak{Z}\alpha)^2}{\bigl(n - \delta_{s_{\mathrm{tot}}}\bigr)^2}\right]^{-1/2}\;}
+\boxed{\;E_{n s_{\mathrm{tot}}} = m\left[1 + \frac{(\mathfrak{Z}\alpha)^2}{\bigl(n - \delta_{s_{\mathrm{tot}}}\bigr)^2}\right]^{-1/2}\;}
 $$
 
 with the Sommerfeld parameter
@@ -237,7 +237,7 @@ $$
 
 and with the labels of the previous section. The spectrum depends on $n$ and $s_{\mathrm{tot}}$ only, which is the analytic statement of the degeneracy pattern: the two $l$ values at fixed $s_{\mathrm{tot}}<n-\tfrac12$ share an energy, and the $2s_{\mathrm{tot}}+1$ values of $s_{\mathrm{tot},z}$ do as well.
 
-The formula is the standard exact Dirac–Coulomb result. It is quoted, not derived here, and it is not derived anywhere in the corpus from the algebra's own equation. The companion solutions article and its exercise carry out the non-relativistic limit and the $c^{-2}$ corrections and check them against this formula; the exact bound-state solution — the radial Dirac–Coulomb equations and their Laguerre solution — is transcribed in the algebra's notation in *Biquaternion Representation of Spin One Half and the Relativistic One-Electron Atom*, which re-encodes the matrix solution as a biquaternion and says so. What neither supplies is the derivation: the radial system obtained from the algebra's equation, with the mass term and the coupling as the corpus carries them. The domain of the formula is
+The formula is the standard exact Dirac–Coulomb result. It is quoted, not derived here, and it is not derived anywhere in the corpus from the algebra's own equation. The companion solutions article and its exercise carry out the non-relativistic limit and the $\vec p^{2}/m^{2}$ corrections and check them against this formula; the exact bound-state solution — the radial Dirac–Coulomb equations and their Laguerre solution — is transcribed in the algebra's notation in *Biquaternion Representation of Spin One Half and the Relativistic One-Electron Atom*, which re-encodes the matrix solution as a biquaternion and says so. What neither supplies is the derivation: the radial system obtained from the algebra's equation, with the mass term and the coupling as the corpus carries them. The domain of the formula is
 
 $$
 \mathfrak{Z}\alpha < s_{\mathrm{tot}} + \tfrac12 ,
@@ -245,7 +245,7 @@ $$
 
 since otherwise the square root is imaginary. At the endpoint the root vanishes, and for the lowest state of that $s_{\mathrm{tot}}$, $n = s_{\mathrm{tot}}+\tfrac12$, the formula returns $E=0$; beyond it the formula has no real branch. For $s_{\mathrm{tot}}=\tfrac12$ the endpoint is $\mathfrak{Z}\alpha=1$, that is $\mathfrak{Z}=\alpha^{-1}\approx 137$, and the supercritical regime beyond it is outside the article.
 
-**The endpoint at $E=0$ is not the lower continuum.** The gap of the free theory is $(-mc^{2},mc^{2})$, so its lower edge is $-mc^{2}$ and $E=0$ lies halfway across it: the formula terminates in the middle of the gap and not in the negative continuum. The termination is an artefact of the point nucleus. The $1/r$ potential is singular at the origin, and once $\mathfrak{Z}\alpha$ passes $1$ the radial spinor oscillates without limit there: it belongs to no square-integrable domain, and the equation stops at $E=0$ before any level can dive. A nucleus of finite radius removes the singularity, and then the level continues to descend: it reaches $E=-mc^{2}$ at $\mathfrak{Z}\approx173$ for a realistic nuclear radius, and that crossing is the **dive**. The value depends on the radius, because the spinor samples the interior and a larger nucleus pushes the level less. Beyond the crossing the level is degenerate with the lower continuum, the vacuum of the atom carries a net charge, and the one-particle formula has nothing further to say; the mechanism, and its exact one-dimensional analogue, are those of *Pair Creation in a Bounded Region in Biquaternionic Form*.
+**The endpoint at $E=0$ is not the lower continuum.** The gap of the free theory is $(-m,m)$, so its lower edge is $-m$ and $E=0$ lies halfway across it: the formula terminates in the middle of the gap and not in the negative continuum. The termination is an artefact of the point nucleus. The $1/r$ potential is singular at the origin, and once $\mathfrak{Z}\alpha$ passes $1$ the radial spinor oscillates without limit there: it belongs to no square-integrable domain, and the equation stops at $E=0$ before any level can dive. A nucleus of finite radius removes the singularity, and then the level continues to descend: it reaches $E=-m$ at $\mathfrak{Z}\approx173$ for a realistic nuclear radius, and that crossing is the **dive**. The value depends on the radius, because the spinor samples the interior and a larger nucleus pushes the level less. Beyond the crossing the level is degenerate with the lower continuum, the vacuum of the atom carries a net charge, and the one-particle formula has nothing further to say; the mechanism, and its exact one-dimensional analogue, are those of *Pair Creation in a Bounded Region in Biquaternionic Form*.
 
 ### The non-relativistic limit and the fine structure
 
@@ -254,8 +254,8 @@ Expanding in powers of $(\mathfrak{Z}\alpha)^2$ reproduces the non-relativistic 
 $$
 \boxed{\;
 \begin{aligned}
-E_{n s_{\mathrm{tot}}} &= mc^2 - \frac{mc^2(\mathfrak{Z}\alpha)^2}{2n^2}\\[2pt]
-&\quad - \frac{mc^2(\mathfrak{Z}\alpha)^4}{2n^3}\left(\frac{1}{s_{\mathrm{tot}}+\tfrac12} - \frac{3}{4n}\right)
+E_{n s_{\mathrm{tot}}} &= m - \frac{m(\mathfrak{Z}\alpha)^2}{2n^2}\\[2pt]
+&\quad - \frac{m(\mathfrak{Z}\alpha)^4}{2n^3}\left(\frac{1}{s_{\mathrm{tot}}+\tfrac12} - \frac{3}{4n}\right)
 + O\bigl((\mathfrak{Z}\alpha)^6\bigr) .
 \end{aligned}\;}
 $$
@@ -263,13 +263,13 @@ $$
 The leading term is the non-relativistic $E_n$ of the companion article,
 
 $$
-E_n = -\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}} = -\frac{mc^2(\mathfrak{Z}\alpha)^2}{2n^2},
+E_n = -\frac{m\,\kappa^{2}}{2\,\frac{1}{4\pi^{2}}\,n^{2}} = -\frac{m(\mathfrak{Z}\alpha)^2}{2n^2},
 $$
 
 and the next is the **fine structure**
 
 $$
-\delta E_{\text{fs}} = -\frac{mc^2(\mathfrak{Z}\alpha)^4}{2n^3}\left(\frac{1}{s_{\mathrm{tot}}+\tfrac12} - \frac{3}{4n}\right),
+\delta E_{\text{fs}} = -\frac{m(\mathfrak{Z}\alpha)^4}{2n^3}\left(\frac{1}{s_{\mathrm{tot}}+\tfrac12} - \frac{3}{4n}\right),
 $$
 
 whose $s_{\mathrm{tot}}$-dependence is the $l$-splitting read off the exact formula. The expansion was recomputed exactly, in rational arithmetic, for every $n \le 6$ and every $s_{\mathrm{tot}}$ allowed at that $n$, and again in closed form for general $n$ at $s_{\mathrm{tot}} = \tfrac12, \tfrac32, \tfrac52$: the coefficient of $(\mathfrak{Z}\alpha)^2$ is $-1/(2n^2)$ and the coefficient of $(\mathfrak{Z}\alpha)^4$ is $-\tfrac{1}{2n^3}(\tfrac{1}{s_{\mathrm{tot}}+1/2}-\tfrac{3}{4n})$ in every case, with no discrepancy.
@@ -330,7 +330,7 @@ $$
 
 with $\epsilon=(1,-1,-1,-1)$ the sign vector, $-iR_{\mathrm{axf},\vec e_z}$ the chirality basis operator — the representative on the field of the central grading $\chi=i\tilde{Ζ}_{\mathrm{ad}}$, $\chi^2=e_t$ — and $j_{5\imath}=\tilde{Ξ}^{\natural}G_{\imath}(-iR_{\mathrm{axf},\vec e_z})\tilde{Ξ}$, where $G_{\imath}$ are the four basis operator generators of *Noether's Theorem in Biquaternionic Form*: $G_t$ acts as $\tilde Q\mapsto i\tilde Q\vec e_x$ and $G_{\imath}$ as $\tilde Q\mapsto i\vec e_{\imath}\tilde Q\vec e_y$. These are the frame elements of *The Legacy Pauli Gamma Formulation*: $G_t$ is the $\beta$ of the Hamiltonian above, and $G_{\imath}$ is $\beta\alpha_{\imath}$, the Hamiltonian's $\alpha_{\imath}$ preceded by $\beta$ — so the two frames differ by that one factor and by nothing else. The vector current is the same expression with the chirality factor omitted. The right-hand side is proportional to $m$, so the axial current is conserved only in the massless limit, while the vector current is conserved for the massive field. This was verified numerically in the Noether article on a superposition of two on-shell plane waves (axial ratio $1.000000$, vector divergence $5.3\times10^{-10}$, both currents conserved at $m = 0$).
 
-The consequences should be stated plainly. The Coulomb potential can be inserted into the algebra-level equation $\tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}$ by the standard minimal coupling, and in the algebra reading the central phase passes through the mass term; the charge is carried by the massive sector. The precise algebra-level transcription of the electromagnetic coupling — the biquaternion form of $\vec p \to \vec p - ϙ\vec A$ and $i\,\\frac{1}{2\pi}\,c\\partial/\\partial r'_t\\to i\,\\frac{1}{2\pi}\,c\\partial/\\partial r'_t-ϙ\\xi_{\\mathrm{scl}}$ — is set out in the companion article *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, which derives the coupled equation and proves it covariant. What the corpus does not supply is the radial Dirac–Coulomb solution inside the algebra. Until it is supplied, the relativistic hydrogen atom in biquaternionic form is a transcription of the standard solution into the framework's algebra, not a derivation from the framework's own field equation.
+The consequences should be stated plainly. The Coulomb potential can be inserted into the algebra-level equation $\tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}$ by the standard minimal coupling, and in the algebra reading the central phase passes through the mass term; the charge is carried by the massive sector. The precise algebra-level transcription of the electromagnetic coupling — the biquaternion form of $\vec p \to \vec p - ϙ\vec A$ and $i\,\\frac{1}{2\pi}\\partial/\\partial r'_t\\to i\,\\frac{1}{2\pi}\\partial/\\partial r'_t-ϙ\\xi_{\\mathrm{scl}}$ — is set out in the companion article *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, which derives the coupled equation and proves it covariant. What the corpus does not supply is the radial Dirac–Coulomb solution inside the algebra. Until it is supplied, the relativistic hydrogen atom in biquaternionic form is a transcription of the standard solution into the framework's algebra, not a derivation from the framework's own field equation.
 
 ## The Finite Basis and the Balance of the Two Parts
 
@@ -341,45 +341,45 @@ The transcription above is written for continuous fields, and a numerical realiz
 The field splits into the two eigenspaces of $\beta$: the part $\beta$ fixes and the part it negates. That $\beta^2=1$ is what makes them complementary, and nothing below uses orthogonality — the split is a direct-sum decomposition, and neither the pair nor the condition depends on a Hermitian structure. Write the two parts $\tilde{Ξ}_{\mathrm{lar}}$ and $\tilde{Ξ}_{\mathrm{sml}}$, in the order used by the companion exercise on the non-relativistic limit, where they are called the large and small components. The rest energy dominates the dynamics, so write
 
 $$
-\tilde{Ξ} = \exp\!\left(-c\,2\pi\nu_m\,i\,r'_{t}\right)
+\tilde{Ξ} = \exp\!\left(-2\pi\nu_m\,i\,r'_{t}\right)
 \bigl(\tilde{Ξ}_{\mathrm{lar}}+\tilde{Ξ}_{\mathrm{sml}}\bigr).
 $$
 
 Substituting, cancelling the common phase and projecting onto the two eigenspaces gives the coupled pair; the projection is what puts the momentum term off-diagonal, since $\alpha_{\imath}$ carries one eigenspace into the other by $\alpha_{\imath}\beta=-\beta\alpha_{\imath}$,
 
-$$i\,\frac{1}{2\pi}\,c\frac{\partial\tilde{Ξ}_{\mathrm{lar}}}{\partial  r'_t}
-= c\sum_{\imath\in\{x,y,z\}}  \pi_{\imath}\,\vec e_{\imath}\tilde{Ξ}_{\mathrm{sml}}\,\vec e_z + V\tilde{Ξ}_{\mathrm{lar}} ,
+$$i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{lar}}}{\partial  r'_t}
+= \sum_{\imath\in\{x,y,z\}}  \pi_{\imath}\,\vec e_{\imath}\tilde{Ξ}_{\mathrm{sml}}\,\vec e_z + V\tilde{Ξ}_{\mathrm{lar}} ,
 $$
 
-$$i\,\frac{1}{2\pi}\,c\frac{\partial\tilde{Ξ}_{\mathrm{sml}}}{\partial  r'_t}
-= c\sum_{\imath\in\{x,y,z\}}  \pi_{\imath}\,\vec e_{\imath}\tilde{Ξ}_{\mathrm{lar}}\,\vec e_z - 2mc^2\tilde{Ξ}_{\mathrm{sml}} + V\tilde{Ξ}_{\mathrm{sml}} ,
+$$i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{sml}}}{\partial  r'_t}
+= \sum_{\imath\in\{x,y,z\}}  \pi_{\imath}\,\vec e_{\imath}\tilde{Ξ}_{\mathrm{lar}}\,\vec e_z - 2m\tilde{Ξ}_{\mathrm{sml}} + V\tilde{Ξ}_{\mathrm{sml}} ,
 $$
 
 with $V(r) = ϙ\xi_{\mathrm{scl}} = -\kappa/r$ and the kinetic momentum $\vec\pi = \vec p-q\vec A$. The Coulomb problem has $\vec A = 0$, so that $\vec\pi = \vec p$ there. A finite basis chooses an expansion for each of the two parts — functions $\{f_{\imath}\}$ for the large part, and a set of its own for the small — and the two choices are independent unless a further condition is imposed.
 
-The condition is read off the corpus's own elimination. Neglecting, in the second equation, the terms that are small compared with $2mc^2$ is what produces the Pauli Hamiltonian; it also produces the relation
+The condition is read off the corpus's own elimination. Neglecting, in the second equation, the terms that are small compared with $2m$ is what produces the Pauli Hamiltonian; it also produces the relation
 
 $$
-\tilde{Ξ}_{\mathrm{sml}} =\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}  \pi_{\imath}\,\vec e_{\imath}\tilde{Ξ}_{\mathrm{lar}}\,\vec e_z + O(c^{-3}),
+\tilde{Ξ}_{\mathrm{sml}} =\frac{1}{2m}\sum_{\imath\in\{x,y,z\}}  \pi_{\imath}\,\vec e_{\imath}\tilde{Ξ}_{\mathrm{lar}}\,\vec e_z + O(\vec p^{3}/m^{3}),
 $$
 
 in which the small part carries the momentum of the large one. **The small part is not an independent object.** A finite basis makes the two expansions independent by construction, so a basis drawn without attention to the relation violates it, and the violation is not harmless: a basis whose two expansions are unrelated exhibits the **variational collapse** of the Dirac problem — spurious solutions, and a computed spectrum that is not bounded below and does not converge to the correct levels (Stanton and Havriliak 1984; Dyall and Fægri 2007). The remedy is not a numerical device laid on the algebra; it is the relation above, imposed as a condition on the basis.
 
 ### The balancing action
 
-Generate the small functions from the large ones by the action that stands in that relation. In the framework's terms the gradient's vector part, scaled by $c/\nu_m/2c$, is
+Generate the small functions from the large ones by the action that stands in that relation. In the framework's terms the gradient's vector part, scaled by $1/(2m)$, is
 
 $$
 \dfrac{1}{4\pi\nu_m}\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\,\frac{\partial}{\partial x_{\imath}}
-= \frac{i}{2mc}\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath} ,
+= \frac{i}{2m}\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath} ,
 $$
 
-the second form because $\frac{1}{2\pi}\partial/\partial x_{\imath} = ip_{\imath}$. The relation carries $\vec p$ itself, so the action is that object with the factor $i$ removed: left multiplication by $\vec p/(2mc)$, followed by the right multiplier $\vec e_z$, which is what carries the large part into the small one, since $R_{\vec e_z}$ anticommutes with $\beta$ while $L_{\vec p}$ commutes with it. The constant $i$ is the one that carries $\partial_{\imath}$ to $2\pi p_{\imath}$; it multiplies every image alike and changes neither the span of the small space nor the condition, so the relation is what fixes the action and the other form differs from it by that convention alone. Applied to the large functions, the action produces the small ones: the condition is that the small expansion be the image of the large one under it, every large function $f_{\imath}$ contributing the two entries of
+the second form because $\frac{1}{2\pi}\partial/\partial x_{\imath} = ip_{\imath}$. The relation carries $\vec p$ itself, so the action is that object with the factor $i$ removed: left multiplication by $\vec p/(2m)$, followed by the right multiplier $\vec e_z$, which is what carries the large part into the small one, since $R_{\vec e_z}$ anticommutes with $\beta$ while $L_{\vec p}$ commutes with it. The constant $i$ is the one that carries $\partial_{\imath}$ to $2\pi p_{\imath}$; it multiplies every image alike and changes neither the span of the small space nor the condition, so the relation is what fixes the action and the other form differs from it by that convention alone. Applied to the large functions, the action produces the small ones: the condition is that the small expansion be the image of the large one under it, every large function $f_{\imath}$ contributing the two entries of
 
-$$\frac{1}{2\,m\,c}\,\vec p\,f_{\imath}\,\vec e_z .
+$$\frac{1}{2m}\,\vec p\,f_{\imath}\,\vec e_z .
 $$
 
-The condition is called **kinetic balance** when the small set is any set that can represent those images, and **restricted kinetic balance** when it is taken to be exactly the images (Stanton and Havriliak 1984; Dyall and Fægri 2007). In the framework's words it is the non-relativistic relation of the companion exercise read as a condition on the basis rather than as a limit. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+The condition is called **kinetic balance** when the small set is any set that can represent those images, and **restricted kinetic balance** when it is taken to be exactly the images (Stanton and Havriliak 1984; Dyall and Fægri 2007). In the framework's words it is the non-relativistic relation of the companion exercise read as a condition on the basis rather than as a limit. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 The framework's contribution is one identification and no more. The operator is the momentum's vector part — the gradient's, up to the constant $i$ — so the balance is a statement in the algebra's own slots; that the operator is spin-type is the corpus's placement of the spin in those same vector slots, since $\tilde S_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$; and that it is first order in the gradient is why the small functions carry one derivative more than the large. Nothing else in the condition is algebraic: the basis sets, and the variational argument that makes the condition necessary, belong to the literature quoted.
 
@@ -428,7 +428,7 @@ The accounting can be put in one table, in the form used by the companion electr
 | Coulomb potential $V = -\kappa/r$, coupling $\kappa$, $\alpha$, $\mathfrak{Z}$ | Input | point-charge source; values inserted |
 | Algebra-level minimal coupling of the massive field | Worked out; massive case covariant in the algebra reading | linear chiral pair; central phase passes through the mass; minimal-coupling article |
 | Finite basis for the field | Not in the corpus | input; a basis is supplied, not derived |
-| Balance of the large and small parts (kinetic balance) | Algebraic (the relation used as a condition) | $\tilde{Ξ}_{\mathrm{sml}} =\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}\pi_{\imath}\vec e_{\imath}\tilde{Ξ}_{\mathrm{lar}}\vec e_z+O(c^{-3})$; the balancing action $\tilde Q\mapsto\frac{1}{2\,m\,c}\vec p\,\tilde Q\,\vec e_z$ |
+| Balance of the large and small parts (kinetic balance) | Algebraic (the relation used as a condition) | $\tilde{Ξ}_{\mathrm{sml}} =\frac{1}{2m}\sum_{\imath\in\{x,y,z\}}\pi_{\imath}\vec e_{\imath}\tilde{Ξ}_{\mathrm{lar}}\vec e_z+O(\vec p^{3}/m^{3})$; the balancing action $\tilde Q\mapsto\frac{1}{2m}\vec p\,\tilde Q\,\vec e_z$ |
 | Magnetic balance and the phase of the basis | Forced by the covariance identity | $\tilde\nabla_{\mathrm{gco},\Phi,2}(\digamma_{\mathrm{cph}}\tilde{Ξ}) = \digamma_{\mathrm{cph}} \tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}$, $\tilde A_{\Phi,2} = \tilde A_{\Phi}-\tilde\nabla_\Phi\Gamma$; minimal-coupling article |
 | Basis sets, and the variational collapse of an unbalanced basis | Input | Stanton and Havriliak 1984; Dyall and Fægri 2007 |
 | Deviation from standard physics | None found | the spectrum is the standard one |
@@ -444,7 +444,7 @@ Three entries deserve a sentence. The first is that the algebraic content is rea
 5. **Radiative corrections.** The Lamb shift and the anomalous moment are loop effects; the framework's classical equation does not contain them (as the electron article records for $g-2$), and a framework account would require the quantized theory.
 6. **Many-electron and finite-nuclear-size effects.** The article is for one electron in a fixed point-Coulomb field; the framework's account of the electron–electron interaction and of nuclear structure is not developed here.
 7. **Empirical content.** The spectrum predicts nothing beyond standard relativistic quantum physics for hydrogen. Whether any framework-level effect distinguishes the two remains the standing open question.
-8. **A complex self-dual Coulomb field.** The construction that generates the Dirac field from a scalar half — *Klein–Gordon from the Dirac Square in Biquaternionic Form*, §*The Converse Direction* — survives an external field only when the complex external field is (anti)self-dual, because minimal coupling makes the two generalized gradients stop commuting and the difference of their products is the field strength. Kassandrov (arXiv:1706.08397) gives the Coulomb case, and the condition takes a definite form: with $\xi_{\mathrm{scl}} = \mathfrak{Z}e/(4\pi\epsilon_0 r)$ and a vector potential whose only nonzero component is $A_{\theta_{\mathrm{azm}}} = i\xi_{\mathrm{scl}}\tan(\theta/2)$, the subscript naming the azimuthal component, the complex field is (anti)self-dual, $\vec B = i\vec E$. Its real part is the electric Coulomb field, its imaginary part is a magnetic monopole of imaginary strength, and the monopole's string lies on the negative $z$ axis. Whether the spectrum can then be obtained as the spectrum of a scalar equation in that complexified background, and what the imaginary part does to the levels, is not worked out anywhere in the corpus. Kassandrov poses the same question and calls it fundamental for the scheme. The question is worth recording because it makes the complexification a condition on the dynamics rather than a convenience of notation.
+8. **A complex self-dual Coulomb field.** The construction that generates the Dirac field from a scalar half — *Klein–Gordon from the Dirac Square in Biquaternionic Form*, §*The Converse Direction* — survives an external field only when the complex external field is (anti)self-dual, because minimal coupling makes the two generalized gradients stop commuting and the difference of their products is the field strength. Kassandrov (arXiv:1706.08397) gives the Coulomb case, and the condition takes a definite form: with $\xi_{\mathrm{scl}} = \mathfrak{Z}e/(4\pi r)$ and a vector potential whose only nonzero component is $A_{\theta_{\mathrm{azm}}} = i\xi_{\mathrm{scl}}\tan(\theta/2)$, the subscript naming the azimuthal component, the complex field is (anti)self-dual, $\vec B = i\vec E$. Its real part is the electric Coulomb field, its imaginary part is a magnetic monopole of imaginary strength, and the monopole's string lies on the negative $z$ axis. Whether the spectrum can then be obtained as the spectrum of a scalar equation in that complexified background, and what the imaginary part does to the levels, is not worked out anywhere in the corpus. Kassandrov poses the same question and calls it fundamental for the scheme. The question is worth recording because it makes the complexification a condition on the dynamics rather than a convenience of notation.
 
 ## The Legacy Pauli Gamma Formulation
 
@@ -551,7 +551,7 @@ The relativistic hydrogen atom in biquaternionic form is the Dirac–Coulomb pro
 The exact bound-state energies are the Sommerfeld–Dirac formula
 
 $$
-E_{n s_{\mathrm{tot}}} = mc^2\left[1 + \frac{(\mathfrak{Z}\alpha)^2}{\bigl(n-\delta_{s_{\mathrm{tot}}}\bigr)^2}\right]^{-1/2},
+E_{n s_{\mathrm{tot}}} = m\left[1 + \frac{(\mathfrak{Z}\alpha)^2}{\bigl(n-\delta_{s_{\mathrm{tot}}}\bigr)^2}\right]^{-1/2},
 $$
 
 with
@@ -563,13 +563,13 @@ $$
 whose expansion
 
 $$
-E_{n s_{\mathrm{tot}}} = mc^2 - \frac{mc^2(\mathfrak{Z}\alpha)^2}{2n^2}
-- \frac{mc^2(\mathfrak{Z}\alpha)^4}{2n^3}\left(\frac{1}{s_{\mathrm{tot}}+\tfrac12}-\frac{3}{4n}\right) + O\bigl((\mathfrak{Z}\alpha)^6\bigr)
+E_{n s_{\mathrm{tot}}} = m - \frac{m(\mathfrak{Z}\alpha)^2}{2n^2}
+- \frac{m(\mathfrak{Z}\alpha)^4}{2n^3}\left(\frac{1}{s_{\mathrm{tot}}+\tfrac12}-\frac{3}{4n}\right) + O\bigl((\mathfrak{Z}\alpha)^6\bigr)
 $$
 
 returns the non-relativistic $E_n$ at leading order and the fine structure at the next, the latter verified by exact rational arithmetic against the kinetic, spin–orbit, and Darwin terms of the companion exercise. The spectrum is the standard one and no deviation is predicted.
 
-A numerical realization of the transcription needs one further object that the corpus does not carry, a **finite basis**: functions $\{f_{\imath}\}$ for the large part of the field, the functions of the small part being generated from them. The framework puts one condition on the choice. Its own non-relativistic relation, $\tilde{Ξ}_{\mathrm{sml}} =\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}\pi_{\imath}\vec e_{\imath}\tilde{Ξ}_{\mathrm{lar}}\vec e_z+O(c^{-3})$, says that the small part is not independent of the large, and read as a condition on the basis it requires the small functions to be generated by the balancing action $\tilde Q\mapsto\frac{1}{2\,m\,c}\vec p\,\tilde Q\,\vec e_z$; this is the restricted kinetic balance of relativistic quantum chemistry, and without it a finite basis fails variationally. With a field present the momentum in that action is the kinetic one, $\vec p-q\vec A$, and the basis functions themselves carry the central phase $\digamma_{\mathrm{cph}}$; both are forced by the covariance identity $\tilde\nabla_{\mathrm{gco},\Phi,2}(\digamma_{\mathrm{cph}}\tilde{Ξ}) = \digamma_{\mathrm{cph}} \tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}$ with $\tilde A_{\Phi,2} = \tilde A_{\Phi}-\tilde\nabla_\Phi\Gamma$, and these are the restricted magnetic balance and the London atomic orbitals of the same literature. The condition is on the workspace and not on the algebra, and it supplies no radial solution.
+A numerical realization of the transcription needs one further object that the corpus does not carry, a **finite basis**: functions $\{f_{\imath}\}$ for the large part of the field, the functions of the small part being generated from them. The framework puts one condition on the choice. Its own non-relativistic relation, $\tilde{Ξ}_{\mathrm{sml}} =\frac{1}{2m}\sum_{\imath\in\{x,y,z\}}\pi_{\imath}\vec e_{\imath}\tilde{Ξ}_{\mathrm{lar}}\vec e_z+O(\vec p^{3}/m^{3})$, says that the small part is not independent of the large, and read as a condition on the basis it requires the small functions to be generated by the balancing action $\tilde Q\mapsto\frac{1}{2m}\vec p\,\tilde Q\,\vec e_z$; this is the restricted kinetic balance of relativistic quantum chemistry, and without it a finite basis fails variationally. With a field present the momentum in that action is the kinetic one, $\vec p-q\vec A$, and the basis functions themselves carry the central phase $\digamma_{\mathrm{cph}}$; both are forced by the covariance identity $\tilde\nabla_{\mathrm{gco},\Phi,2}(\digamma_{\mathrm{cph}}\tilde{Ξ}) = \digamma_{\mathrm{cph}} \tilde\nabla_{\mathrm{gco},\Phi}\tilde{Ξ}$ with $\tilde A_{\Phi,2} = \tilde A_{\Phi}-\tilde\nabla_\Phi\Gamma$, and these are the restricted magnetic balance and the London atomic orbitals of the same literature. The condition is on the workspace and not on the algebra, and it supplies no radial solution.
 
 One gap is load-bearing and is left visible. The corpus's biquaternion Dirac equation carries the linear, chirality-off-diagonal mass pair $\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}$, through which a local central phase passes in the algebra reading; on the operator-frame-frame reading of the element the same left multiplication is the axial rotation. The massive equation therefore admits the algebra-level minimal coupling in the algebra reading, and the vector $\mathrm{U}(1)$ (fermion number) is exact there, with the axial symmetry broken instead. What the corpus does not supply is the radial Dirac–Coulomb solution inside the algebra: the algebra-level form of the coupling is set out in *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, and the spectrum above is obtained in the operator-frame-frame transcription, which is the form in which the standard Dirac–Coulomb solution is known. The relativistic hydrogen atom is therefore, in this framework, an algebraically structured **transcription** of the standard solution — with the spin algebra, the sector placement, the good quantum numbers, and the level bookkeeping genuinely algebraic, and the derivation from the framework's own field equation an open problem.
 
@@ -594,10 +594,10 @@ One gap is load-bearing and is left visible. The corpus's biquaternion Dirac equ
 | $\tilde Q^\natural$ | Conjugate under the anti-automorphism $\natural$, which fixes the central $i$ and negates the spatial units; $(\tilde\nabla_\Phi)^{\natural}$, $\tilde A_{\Phi}^\natural$, $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$ are its images |
 | $\tilde A_{\Phi} = i\,a'_t\,e_t + \vec A \in \mathbb{B}_{\Phi}$ | Electromagnetic four-potential |
 | $V(r) = ϙ\xi_{\mathrm{scl}} = -\kappa/r$ | Coulomb potential energy |
-| $\kappa = \mathfrak{Z}e^2/(4\pi\epsilon_0) = \mathfrak{Z}\frac{1}{2\pi}\,c\,\alpha$ | Coulomb coupling |
-| $\mathfrak{Z}$ | Nuclear charge number; $\kappa=\mathfrak{Z}\frac{1}{2\pi}\,c\,\alpha$ |
+| $\kappa = \mathfrak{Z}e^{2}/(4\pi) = \mathfrak{Z}\alpha/(2\pi)$ | Coulomb coupling |
+| $\mathfrak{Z}$ | Nuclear charge number; $\kappa=\mathfrak{Z}\alpha/(2\pi)$ |
 | $ϙ$ | Electric charge (corpus convention, Greek koppa); $ϙ=-e$ for the electron |
-| $\alpha = e^2/(4\,\pi\,\frac{1}{2\pi}\,c\,\epsilon_{0})$ | Fine-structure constant |
+| $\alpha = e^{2}/(4\pi\cdot\frac{1}{2\pi})$ | Fine-structure constant |
 | $L_{\mathrm{orb},k} = -i\,\frac{1}{2\pi}\,\epsilon_{k l\,n_{\mathrm{idx}}}\,x_{l}\partial/\partial x_m$ | Orbital angular momentum |
 | $L_{\mathrm{orb},k} e_t$ | Orbital operators, scalar slot, in $\mathbb{B}_{\Psi}$ |
 | $\tilde S_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$ | Spin operators, vector slots, in $\mathbb{B}_{\Psi}$ |
@@ -605,13 +605,13 @@ One gap is load-bearing and is left visible. The corpus's biquaternion Dirac equ
 | $\sum_{\imath\in\{x,y,z\}} (L_{\mathrm{orb},k}e_t)\tilde S_{\Psi,k}$ | Spin–orbit operator, in $\mathbb{B}_{\Psi}$; eigenvalues $\frac{1}{8\pi^{2}}[s_{\mathrm{tot}}(s_{\mathrm{tot}}+1)-l(l+1)-\tfrac34]$ |
 | $\lvert n,l,s_{\mathrm{tot}},s_{\mathrm{tot},z}\rangle$ | Coupled relativistic basis |
 | $E_{n s_{\mathrm{tot}}}$, $\delta_{s_{\mathrm{tot}}}$ | Exact Sommerfeld–Dirac energy and the Sommerfeld parameter |
-| $\delta E_{\text{fs}} = -\frac{mc^2(\mathfrak{Z}\alpha)^4}{2n^3}\bigl(\frac{1}{s_{\mathrm{tot}}+1/2}-\frac{3}{4n}\bigr)$ | Fine-structure shift |
+| $\delta E_{\text{fs}} = -\frac{m(\mathfrak{Z}\alpha)^4}{2n^3}\bigl(\frac{1}{s_{\mathrm{tot}}+1/2}-\frac{3}{4n}\bigr)$ | Fine-structure shift |
 | $\tilde\nabla_{\mathrm{gco},\Phi} = \tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_{\Phi}$ | Covariant derivative (minimal-coupling article) |
 | $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural} = (\tilde\nabla_\Phi)^{\natural}+2\pi i\,ϙ\tilde A_{\Phi}^{\natural}$ | $\natural$-image of the covariant derivative; operator of the second chiral member |
 | $j_{5\imath}=\tilde{Ξ}^{\natural}G_{\imath}(-iR_{\mathrm{axf},\vec e_z})\tilde{Ξ}$ | Axial current; $G_{\imath}$ the four basis operator generators, the vector current omitting the chirality basis operator |
 | $\tilde{Ξ}_{\mathrm{lar}}$, $\tilde{Ξ}_{\mathrm{sml}}$ | Large and small parts of the field: the eigenspaces of $\beta$ for $+1$ and $-1$ (companion Pauli exercise; not the chiral pair) |
 | $\{f_{\imath}\}$ | Large-part functions of the finite basis; the small-part functions are their image under the balancing action |
-| $\tilde Q\mapsto\frac{1}{2\,m\,c}\vec p\,\tilde Q\,\vec e_z$ | Balancing action; the image of the large basis is the small basis (kinetic balance) |
+| $\tilde Q\mapsto\frac{1}{2m}\vec p\,\tilde Q\,\vec e_z$ | Balancing action; the image of the large basis is the small basis (kinetic balance) |
 | $\mathrm{Vect}(\tilde\nabla_{\mathrm{gco},\Phi})$ | Vector part of the covariant derivative; balancing operator with a field present (magnetic balance) |
 | $\digamma_{\mathrm{cph}} = \exp(i\theta_{\mathrm{cph}})$, $\tilde A_{\Phi,2} = \tilde A_{\Phi}-\tilde\nabla_\Phi\Gamma$ | Central phase and connection transformation (*The Covariant Derivative and Connection in Biquaternionic Form*); the phase a basis function carries |
 

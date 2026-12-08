@@ -101,7 +101,7 @@ $$
 
 | class | example |
 |---|---|
-| admitted | $-\tfrac12\operatorname{tr}\sum FF$ (cyclicity); $\bar\Xi(i\gamma D-m)\Xi$ (conjugate rep) |
+| admitted | $-\tfrac12\operatorname{tr}\sum FF$ (cyclicity); $\bar\Xi(\mathbf{D}-m)\Xi$ (conjugate rep) |
 | not admitted | $m^2\sum A_{\imath} A_{\imath}$ for a **connection** |
 | admitted only after a change of status | the same mass term under Stueckelberg shift or Higgs insertion |
 | admitted and inert | $\theta\sum F\tilde F$ — invariant, a total derivative |
@@ -130,7 +130,7 @@ $$
 
 **Three bounds: locality bounds derivatives, dimension bounds fields, the carrier bounds contractions.** Hence the candidate list is finite.
 
-**At $d=4$ with one connection, one fermion, one scalar:** $F^2$; $\bar\Xi\gamma D\Xi$; $(D\Xi)^\dagger D\Xi$; the quartics; the Yukawa; $\varepsilon FF$ (admitted, inert); $m^2A^2$ (candidate, fails invariance). **Out of range:** $\operatorname{tr}F^3$ ($d=6$), $\bar\Xi\sigma F\Xi$ ($d=5$), $(\bar\Xi\Xi)^2$ ($d=6$).
+**At $d=4$ with one connection, one fermion, one scalar:** $F^2$; $\bar\Xi\mathbf{D}\Xi$; $(D\Xi)^\dagger D\Xi$; the quartics; the Yukawa; $\varepsilon FF$ (admitted, inert); $m^2A^2$ (candidate, fails invariance). **Out of range:** $\operatorname{tr}F^3$ ($d=6$), $\bar\Xi\sigma F\Xi$ ($d=5$), $(\bar\Xi\Xi)^2$ ($d=6$).
 
 **Each row fails for one of three unrelated reasons — no such term / not invariant / out of range.** Naming which is part of the claim. **$F^3$ is excluded by dimension and not by $d_{abc}$** (which vanishes only for $\mathrm{SU}(2)$).
 
@@ -189,7 +189,7 @@ $$
 |---|---|---|
 | unit multiplier, invertible | Klein–Gordon, Proca | — |
 | variational, **not invertible** | Maxwell, Yang–Mills | add a fixing term / ghosts |
-| **constant local multiplier** | Dirac, multiplier $\gamma^0$; $\digamma_{\mathrm{fer}}^\dagger\gamma^0=\bar\digamma_{\mathrm{fer}}$ | — |
+| **constant local multiplier** | Dirac, multiplier $\mathbf{g}_{0}$; $\digamma_{\mathrm{fer}}^\dagger\mathbf{g}_{0}=\bar\digamma_{\mathrm{fer}}$ | — |
 | **not variational at any local multiplier** | the viscous term | **none** |
 
 **Only the fourth is Helmholtz's veto.** Gauge degeneracy is the second and must never be reported as a missing action.
@@ -222,7 +222,7 @@ $$
 | $\delta_\alpha T$ | invariance variation of a candidate term |
 | $d=k+\sum p_i\delta_i$ | dimension of a term |
 | $DE=(DE)^\dagger$ | Helmholtz self-adjointness test |
-| $\gamma^0$ | the Dirac multiplier; $\bar\digamma_{\mathrm{fer}}=\digamma_{\mathrm{fer}}^\dagger\gamma^0$ |
+| $\mathbf{g}_{0}$ | the Dirac multiplier; $\bar\digamma_{\mathrm{fer}}=\digamma_{\mathrm{fer}}^\dagger\mathbf{g}_{0}$ |
 | $t_a$ | normalised generators, $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ |
 | $\theta_4$ | declared topological coefficient, $d=4$, inert |
 

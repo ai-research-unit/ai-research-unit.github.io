@@ -82,7 +82,7 @@ which is a unit real quaternion, because the exponential of an anti-Hermitian qu
 | Where the actions land | The carriers: four vector articles | The order parameter: four scalar articles |
 | What is imported | The hypercharge values, the group, the chiral assignment | The colour group, the triplet, $N_c=3$, the running |
 
-**The one-line form.** Electroweak can write $\tfrac14F^2$ and cannot write $\bar\digamma_{\mathrm{fer}} i\gamma D\digamma_{\mathrm{fer}}$; strong can write $\mathrm{Tr}\,\partial_{\imath} U\partial_{\imath} U^{\dagger}$ and cannot write $\tfrac14G^2$. Each part's band follows from that sentence, and nothing else is needed.
+**The one-line form.** Electroweak can write $\tfrac14F^2$ and cannot write $\bar\digamma_{\mathrm{fer}} \mathbf{D}\digamma_{\mathrm{fer}}$; strong can write $\mathrm{Tr}\,\partial_{\imath} U\partial_{\imath} U^{\dagger}$ and cannot write $\tfrac14G^2$. Each part's band follows from that sentence, and nothing else is needed.
 
 **Why this is not a filing accident.** A filing accident would be reversible by moving an article. This is not: moving the Higgs article to spin $1$ would make it false, and moving QCD to spin $0$ would make it false. The band is a claim about the object, and the object's carrier is a fact about the algebra.
 

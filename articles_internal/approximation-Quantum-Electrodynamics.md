@@ -7,7 +7,7 @@ Model* and *The Approximations of the Primordial Phase*, which do the same job o
 $M_{\mathrm{VR}}$.
 
 The subject is *Biquaternion Universe Quantum Electrodynamics* and nothing else. The Lagrangian is fixed once:
-$-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_f\bar\psi_f(i\gamma_\mu D_\mu-m_f)\psi_f$, plus the optional charged scalar
+$-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_f\bar\psi_f(i\mathbf{g}_{\mu} D_\mu-m_f)\psi_f$, plus the optional charged scalar
 line, with $D_\mu=\partial_\mu+ieA_\mu Q_f$, one abelian group and one charge. A limit counts here only if it can be
 taken inside that expression. Anything that changes the group, the carriers or the charge is on the other axis and is
 not a corner of this note.

@@ -33,7 +33,7 @@ D_{t'}=\partial_{t'}-2\pi i\,ϙ\omicron_{\mathrm{pot}},
 D_{\imath}=\partial_{\imath}+2\pi i\,ϙA_{\imath}.
 $$
 
-The mechanical momentum is $\vec\pi=\vec p-q\vec A$ and the mechanical energy is $\mathcal E=E-ϙ\omicron_{\mathrm{pot}}$. The local transformation is $\digamma_{\mathrm{cph}}=\exp(2\pi iϙ\Gamma)$ with $\Gamma$ real, and $\tilde A_\Phi\mapsto\tilde A_\Phi-\partial\Gamma$.
+The mechanical momentum is $\vec\pi=\vec p-q\vec A$ and the mechanical energy is $\mathcal E=E-q\omicron_{\mathrm{pot}}$, the same charge $q=-ϙ$ in both slots, so that both are invariant under the gauge map. The local transformation is $\digamma_{\mathrm{cph}}=\exp(2\pi iϙ\Gamma)$ with $\Gamma$ real, and $\tilde A_\Phi\mapsto\tilde A_\Phi-\partial\Gamma$.
 
 The two settings. In the **constant setting** the connection's coefficients are constants and its only slot is the energy; in the **operator setting** it sits in the spatial derivatives as well. The fluid equations need the second, and §*The Action in the Word* states it. Where a closed form is quoted from the polar companion, the setting is named.
 
@@ -62,7 +62,7 @@ The consequence for the metric. The kinetic term is $\mathrm{Sc}(\tilde\Xi^{*}\t
 The constant setting's closed form. When the coefficients are constants the whole coupling is one substitution in the potential,
 
 $$
-V_{\mathrm{gco}}=(h_t-ϙ\omicron_{\mathrm{pot}})\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,\bigl((\vec h_\Psi-q\vec A)\cdot\vec u_{\mathrm b}\bigr),
+V_{\mathrm{gco}}=(h_t-q\omicron_{\mathrm{pot}})\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,\bigl((\vec h_\Psi-q\vec A)\cdot\vec u_{\mathrm b}\bigr),
 $$
 
 and every other term of the Lagrangian is the free one letter for letter. The phase coefficient $-\frac{1}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ is untouched, the cross term $\frac{1}{4\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}(\vec\Omega\cdot\vec u_{\mathrm b})$ is untouched, and the four vanishing momenta stay vanishing.

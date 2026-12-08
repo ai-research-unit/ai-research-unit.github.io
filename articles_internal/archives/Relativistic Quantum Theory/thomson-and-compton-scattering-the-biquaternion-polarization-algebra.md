@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-Photon–electron scattering is the simplest process in which light, charge, and spin meet, and it is the process in which the polarization of the photon is an observable rather than a label. In its classical limit it is **Thomson scattering**: a free charge driven by a plane wave radiates at the same frequency, and the cross-section depends on the incident and outgoing polarization through the single geometric factor $|\varepsilon_{\mathrm{fop},\mathrm{out}}\cdot\varepsilon_{\mathrm{fop}}|^2$. In its quantum form it is **Compton scattering**: a photon of four-momentum $\tilde P_{\Phi,\mathrm{ph}}$ scatters off an electron of four-momentum $\tilde P_{\Phi,e}$ into $\tilde P_{\Phi,\mathrm{ph},\mathrm{out}}$ and $\tilde P_{\Phi,\mathrm{out},e}$, the frequency changes by the Compton shift, and the cross-section is the Klein–Nishina formula. The two are one process in two limits. The Thomson limit is $x =\frac{\omega}{0\,c\,2\pi\nu_m\,\to}$, the regime in which the recoil is negligible and the electron stays effectively at rest, so it is the limit in which the electron is **heavy**; it is not the massless limit, which is the opposite regime and belongs to the conformal article. This article develops the **polarization algebra** of the process in biquaternion form — the encoding of the photon's polarization states as elements of the algebra, the coherence biquaternion that carries the Stokes parameters, and the helicity operator — and uses it to organise the Thomson cross-section, its polarization transfer, and the Klein–Nishina generalisation.
+Photon–electron scattering is the simplest process in which light, charge, and spin meet, and it is the process in which the polarization of the photon is an observable rather than a label. In its classical limit it is **Thomson scattering**: a free charge driven by a plane wave radiates at the same frequency, and the cross-section depends on the incident and outgoing polarization through the single geometric factor $|\varepsilon_{\mathrm{fop},\mathrm{out}}\cdot\varepsilon_{\mathrm{fop}}|^2$. In its quantum form it is **Compton scattering**: a photon of four-momentum $\tilde P_{\Phi,\mathrm{ph}}$ scatters off an electron of four-momentum $\tilde P_{\Phi,e}$ into $\tilde P_{\Phi,\mathrm{ph},\mathrm{out}}$ and $\tilde P_{\Phi,\mathrm{out},e}$, the frequency changes by the Compton shift, and the cross-section is the Klein–Nishina formula. The two are one process in two limits. The Thomson limit is $x =\frac{\omega}{2\pi\nu_m}\to0$, the regime in which the recoil is negligible and the electron stays effectively at rest, so it is the limit in which the electron is **heavy**; it is not the massless limit, which is the opposite regime and belongs to the conformal article. This article develops the **polarization algebra** of the process in biquaternion form — the encoding of the photon's polarization states as elements of the algebra, the coherence biquaternion that carries the Stokes parameters, and the helicity operator — and uses it to organise the Thomson cross-section, its polarization transfer, and the Klein–Nishina generalisation.
 
 Four results are established. First, the **polarization states are native to the material sector**. The transverse polarizations of a plane wave are the two real directions of the vector part of $\mathbb{B}_{\Phi}$ orthogonal to the propagation direction $\vec u_{\imath}$, and the two circular polarizations are the complex combinations that diagonalise left multiplication by $\vec u_{\imath}$, with eigenvalues $\mp i$; this is the companion photon article's characterisation, restated here because every formula below uses it. Second, the **coherence biquaternion** $\tilde{Ϛ}_{\Psi}$ is the state element of $\mathbb{B}_{\Psi}$ whose direction is the normalised Stokes vector and whose scale is the intensity $S_0$, so it carries the Stokes parameters; its biquaternion norm $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \frac14(S_0^2 - |\vec S|^2)$ measures the degree of polarization: the fully polarized states lie on the biquaternion-norm cone of $\mathbb{B}_{\Psi}$, whose section at $S_0=1$ is the Poincaré sphere, and the interior is the partially polarized ball. Third, the **Thomson cross-section is a pairing of two material-sector vectors**. Its polarization dependence is $|\varepsilon_{\mathrm{fop},\mathrm{out}}\cdot\varepsilon_{\mathrm{fop}}|^2 = |\mathrm{Sc}(\vec\varepsilon_{\mathrm{out}}^{*}\vec\varepsilon)|^2$, and the sum over the outgoing polarizations is the algebra's transverse projector; the magnitude $r_e^2$ is not supplied by the algebra. The unpolarized Thomson cross-section integrates to $8\pi r_e^2/3$, which is $4.053\times10^{40}$ with the CODATA classical electron radius; the polarization sum over the two physical states was verified to reproduce the transverse projector $\delta_{ij}-\vec u_{\Phi,i}\vec u_{\Phi,j}$; the Compton shift was verified to put the recoil electron on its mass shell; and the Klein–Nishina differential cross-section was integrated numerically, agreed with the standard analytic total to a relative error below $10^{-9}$, and reduced to the Thomson value as $x\to0$. Fourth, the **electron-spin sums are one action, not a matrix**. The completeness relation sends a biquaternion $\tilde{Ξ}$ to $ip_0\tilde{Ξ}\vec e_x-\sum_{\imath\in\{x,y,z\}} ip_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_y+\nu_m\tilde{Ξ}$, and resolving the spin replaces that action by half of itself applied to the two parts that the target's spin four-vector $s$ separates. The two halves were verified to be projections of rank one, orthogonal to each other, and summing to the unresolved action; the spin asymmetry of the quantum cross-section is the part that changes sign with $s$, the same axial direction through which the photon's circular polarization enters.
 
@@ -15,7 +15,7 @@ The scope is relativistic and quantum, and it is the worked application that clo
 
 - Companion article *The Photon in Biquaternionic Form*, for the polarization space as the material sector, the circular basis, and the helicity operator.
 - Companion article *Conformal Invariance and the Massless Limit in Biquaternionic Form*, for the massless limit proper, and for why it is the opposite regime to the one taken here.
-- Companion article *The Field-Strength Biquaternion and Its Invariants*, for $\tilde{F} = i\vec E - c\vec B$, the Riemann–Silberstein vector, and the self-dual split.
+- Companion article *The Field-Strength Biquaternion and Its Invariants*, for $\tilde{F} = i\vec E - \vec B$, the Riemann–Silberstein vector, and the self-dual split.
 - Companion article *Maxwell's Equations in the Biquaternionic Formulation*, for the free field whose plane waves are scattered.
 - Companion article *The Dirac Equation in Biquaternionic Form*, for the electron whose rest frame is the scattering frame.
 - Companion article *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*, for the plane-wave solutions, the covariant normalisation, and the spin sums used in the last section.
@@ -28,9 +28,9 @@ The scope is relativistic and quantum, and it is the worked application that clo
 
 The scalar imaginary of the algebra is written $i$. It is central, $i^2=-1$, and it commutes with $e_t,\vec e_x,\vec e_y,\vec e_z$; every factor of $i$ below is this one unit, so a product of two factors of $i$ is $-1$ and the simplifications of the displays are uses of that single identity.
 
-A plane-wave solution of the source-free Maxwell equations with wave biquaternion $\tilde P_{\Phi,\mathrm{ph}} = i(\omega/c)e_t + 2\pi\vec\nu_\Phi$ has a polarization biquaternion that is a pure vector, $\vec\varepsilon$, and the field-strength biquaternion of the wave is
+A plane-wave solution of the source-free Maxwell equations with wave biquaternion $\tilde P_{\Phi,\mathrm{ph}} = i\omega e_t + 2\pi\vec\nu_\Phi$ has a polarization biquaternion that is a pure vector, $\vec\varepsilon$, and the field-strength biquaternion of the wave is
 $$
-\tilde{F} = i\vec E - c\vec B
+\tilde{F} = i\vec E - \vec B
 = \tilde P_{\Phi,\mathrm{ph}}\,\vec\varepsilon \quad\text{up to a phase and a normalisation},
 $$
 so that the electric and magnetic fields are the real and imaginary parts of the same quaternion. Transversality is the condition
@@ -101,7 +101,7 @@ $$
 \qquad
 \sin 2\xi_{\mathrm p} = \frac{S_3}{\sqrt{S_1^2+S_2^2+S_3^2}} ,
 $$
-with $\xi_{\mathrm p}>0$ right-handed and $\xi_{\mathrm p}<0$ left-handed, and the sign of the $S_3$ coefficient in the coherence biquaternion is the algebraic carrier of the handedness. The subscript $\mathrm p$ marks the two parameters of the polarization ellipse, so that they are not read as the rapidity $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=v/c$, or the chirality $\xi$ of the framework. Two combinations are invariant under the rotations of the transverse plane that the algebra generates. The **trace part** $\frac12S_0e_t$ is the intensity, the rotation-invariant scalar of the coherence biquaternion, and the **biquaternion norm** $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \frac14(S_0^2-|\vec S|^2)$ is the purity, also invariant because the rotation acts on $\vec S$ by the vector rotation. Every other feature of the beam — the orientation of the ellipse, the azimuth of the Stokes vector — is a frame-dependent coordinate, and the decomposition
+with $\xi_{\mathrm p}>0$ right-handed and $\xi_{\mathrm p}<0$ left-handed, and the sign of the $S_3$ coefficient in the coherence biquaternion is the algebraic carrier of the handedness. The subscript $\mathrm p$ marks the two parameters of the polarization ellipse, so that they are not read as the rapidity $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=v$, or the chirality $\xi$ of the framework. Two combinations are invariant under the rotations of the transverse plane that the algebra generates. The **trace part** $\frac12S_0e_t$ is the intensity, the rotation-invariant scalar of the coherence biquaternion, and the **biquaternion norm** $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \frac14(S_0^2-|\vec S|^2)$ is the purity, also invariant because the rotation acts on $\vec S$ by the vector rotation. Every other feature of the beam — the orientation of the ellipse, the azimuth of the Stokes vector — is a frame-dependent coordinate, and the decomposition
 $$
 \tilde{Ϛ}_{\Psi} = \frac12 S_0 e_t + \tilde{Ϛ}_{\Psi,\mathrm{pol}} ,
 \qquad
@@ -123,19 +123,19 @@ where $\vec N_+$ is the self-dual half and $\vec N_-$ the anti-self-dual one, co
 
 ### The classical cross-section
 
-A free electron of charge $-e$ and mass $m$ in a plane wave of amplitude $E_0$ acquires the oscillating velocity $\vec v = e\vec E/(mi\omega)$: the phase is $\exp(-i\theta_{\mathrm{pwt}})$, so $\partial/\partial r'_t \to -i\omega/c$ and the equation $m\,d\vec v/dr'_t = -e\vec E$ gives that velocity. The driven displacement has the amplitude $x_0 = eE_0/(m\omega^2)$, one power of $\omega$ below the velocity's, so the dipole moment $\vec p = -e\vec r$ has $\ddot{\vec p} = -e\ddot{\vec r} = +e^2\vec E_0/m$, independent of the frequency. One power of $\omega$ cancels against the $\omega^2$ of the second derivative, and that cancellation is the whole of the frequency independence at this level. The electron radiates as that dipole, and the Larmor formula gives the time-averaged power per unit solid angle,
+A free electron of charge $-e$ and mass $m$ in a plane wave of amplitude $E_0$ acquires the oscillating velocity $\vec v = e\vec E/(mi\omega)$: the phase is $\exp(-i\theta_{\mathrm{pwt}})$, so $\partial/\partial r'_t \to -i\omega$ and the equation $m\,d\vec v/dr'_t = -e\vec E$ gives that velocity. The driven displacement has the amplitude $x_0 = eE_0/(m\omega^2)$, one power of $\omega$ below the velocity's, so the dipole moment $\vec p = -e\vec r$ has $\ddot{\vec p} = -e\ddot{\vec r} = +e^2\vec E_0/m$, independent of the frequency. One power of $\omega$ cancels against the $\omega^2$ of the second derivative, and that cancellation is the whole of the frequency independence at this level. The electron radiates as that dipole, and the Larmor formula gives the time-averaged power per unit solid angle,
 $$
 \Bigl\langle\frac{dP}{d\Omega}\Bigr\rangle
-= \frac{1}{16\pi^2\epsilon_0 c^3}\,\bigl\langle|\ddot{\vec p}_{\perp}|^2\bigr\rangle
-= \frac{e^4E_0^2}{32\pi^2\epsilon_0 c^3 m^2}\,
+= \frac{1}{16\pi^2}\,\bigl\langle|\ddot{\vec p}_{\perp}|^2\bigr\rangle
+= \frac{e^4E_0^2}{32\pi^2 m^2}\,
 \bigl|\varepsilon_{\mathrm{fop},\mathrm{out}}\cdot\varepsilon_{\mathrm{fop}}\bigr|^2 ,
 $$
-the factor $\tfrac12$ coming from $\langle\cos^2\omega r'_t/c\rangle$. Dividing by the incident intensity $I = \tfrac12\epsilon_0 cE_0^2$ gives the Thomson differential cross-section
+the factor $\tfrac12$ coming from $\langle\cos^2\omega r'_t\rangle$. Dividing by the incident intensity $I = \tfrac12 E_0^2$ gives the Thomson differential cross-section
 $$
 \boxed{\;
 \frac{d\sigma_T}{d\Omega} = r_e^2\,\bigl|\varepsilon_{\mathrm{fop},\mathrm{out}}\cdot\varepsilon_{\mathrm{fop}}\bigr|^2 ,
 \qquad
-r_e = \frac{e^2}{4\pi\epsilon_0 mc^2}\;},
+r_e = \frac{e^{2}}{4\pi m}\;},
 $$
 where $\varepsilon_{\mathrm{fop}}$ and $\varepsilon_{\mathrm{fop},\mathrm{out}}$ are the incident and outgoing **linear** polarization unit vectors. In the biquaternion form the geometric factor is a pairing in the material sector,
 $$
@@ -155,7 +155,7 @@ $$
 $$
 where $\theta_{\mathrm{sct}}$ is the angle between the incident polarization and the outgoing propagation direction; this was verified on one hundred random geometries to $10^{-15}$. For an incident beam polarized **in** the scattering plane, $\theta_{\mathrm{sct}}$ is the complement of the scattering angle, the sum is $\cos^2\theta$, and it vanishes at $90^\circ$ — no light is scattered along the direction of the incident polarization, which is the dipole's null axis. For an incident beam polarized **perpendicular** to the plane, $\theta_{\mathrm{sct}} = \pi/2$ and the sum is one at every angle, so the scattered light stays fully polarized in that direction.
 
-Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t/c$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
+Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
 
 ### The helicity amplitudes
 
@@ -218,11 +218,11 @@ which is the analogue of the linear degree $P(\theta)$ above: it equals one forw
 
 ### The Thomson limit and the one scale
 
-The frequency independence of the Thomson cross-section is a statement about scales, and the scale that matters is the electron's mass, not its absence. The limit is $x =\frac{f_{\mathrm{frq}}}{m\,c^{2}}\to0$ at fixed $m$: the photon's energy is small compared with the rest energy, the frequency shift is of order $x$, and the electron stays effectively at rest. It is therefore the limit in which the electron is **heavy**; the massless limit of *Conformal Invariance and the Massless Limit in Biquaternionic Form* is the opposite regime, $x\gg1$, in which the electron's mass is negligible and the cross-section is the Klein–Nishina one of the next section.
+The frequency independence of the Thomson cross-section is a statement about scales, and the scale that matters is the electron's mass, not its absence. The limit is $x =\frac{f_{\mathrm{frq}}}{m}\to0$ at fixed $m$: the photon's energy is small compared with the rest energy, the frequency shift is of order $x$, and the electron stays effectively at rest. It is therefore the limit in which the electron is **heavy**; the massless limit of *Conformal Invariance and the Massless Limit in Biquaternionic Form* is the opposite regime, $x\gg1$, in which the electron's mass is negligible and the cross-section is the Klein–Nishina one of the next section.
 
 What is scale-free is the field and not the charge. The source-free Maxwell action in four dimensions carries no dimensional parameter, so the incident and radiated waves have no intrinsic length; the charge supplies the only one there is,
 $$
-r_e = \frac{e^2}{4\pi\epsilon_0 mc^2} ,
+r_e = \frac{e^{2}}{4\pi m} ,
 $$
 and the classical cross-section must therefore be $r_e^2$ times a dimensionless function of the angles. No frequency can appear, because a second length would be needed to make one. Dimensional analysis alone fixes the $\omega$-independence, and the conformal weight of the Maxwell field — two for the field strength, one for the potential — is the reason the field side of the problem has no scale to contribute. The next sections show the scale that the quantum theory reintroduces, and it is the mass that supplies it.
 
@@ -233,17 +233,17 @@ and the classical cross-section must therefore be $r_e^2$ times a dimensionless 
 When the photon energy is comparable with the electron rest energy the electron recoils and the scattered frequency is lower:
 $$
 \boxed{\;
-\omega_{\mathrm{out}} =\frac{\omega}{1 +\frac{f_{\mathrm{frq}}}{m\,c^{2}}\,(1-\cos\theta)}\;},
+\omega_{\mathrm{out}} =\frac{\omega}{1 +\frac{f_{\mathrm{frq}}}{m}\,(1-\cos\theta)}\;},
 $$
 the **Compton shift**, where $\theta$ is the scattering angle. It follows from the conservation of the four-momentum, $\tilde P_{\Phi,\mathrm{ph}} + \tilde P_{\Phi,e} = \tilde P_{\Phi,\mathrm{ph},\mathrm{out}} + \tilde P_{\Phi,\mathrm{out},e}$, together with the on-shell conditions
 $$
-\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural} = 0 , \qquad \langle\tilde P_{\Phi,e}\rangle_{\natural} = -m^2c^2 ,
+\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural} = 0 , \qquad \langle\tilde P_{\Phi,e}\rangle_{\natural} = -m^{2} ,
 $$
-and it is the biquaternion-norm statement of the kinematics: the photon stays on the null cone and the electron stays on its mass shell. The formula was verified by an independent route: for four scattering angles and four incident energies ($1.6\times10^{-20}$, $8.2\times10^{-20}$, $3.2\times10^{-19}$ and $3.2676\times10^{-28}$) the recoil four-momentum reconstructed from energy–momentum conservation satisfied $E_e^2 - p^2c^2 = m^2c^4$ to $(1.5684\times10^{-50})^{2}$, so the shifted frequency is the one that puts the electron back on shell. No approximation beyond the rest-frame kinematics and the plane-wave conditions enters, and the derivation is the standard one; the note that belongs to this series is that the kinematics is a statement entirely about the biquaternion norm on the two momenta.
+and it is the biquaternion-norm statement of the kinematics: the photon stays on the null cone and the electron stays on its mass shell. The formula was verified by an independent route: for four scattering angles and four incident energies ($1.6\times10^{-20}$, $8.2\times10^{-20}$, $3.2\times10^{-19}$ and $3.2676\times10^{-28}$) the recoil four-momentum reconstructed from energy–momentum conservation satisfied $E_e^2 - p^2 = m^2$ to $(1.5684\times10^{-50})^{2}$, so the shifted frequency is the one that puts the electron back on shell. No approximation beyond the rest-frame kinematics and the plane-wave conditions enters, and the derivation is the standard one; the note that belongs to this series is that the kinematics is a statement entirely about the biquaternion norm on the two momenta.
 
 ### The recoil electron
 
-The shift is one half of the kinematics; the other half is the recoil. In the laboratory frame the initial electron is at rest, $\tilde P_{\Phi,e} = imc\,e_t$, and conservation of the four-momentum fixes the recoil momentum to $\tilde P_{\Phi,\mathrm{out},e} = \tilde P_{\Phi,e} + \tilde P_{\Phi,\mathrm{ph}} - \tilde P_{\Phi,\mathrm{ph},\mathrm{out}}$, whose components have the standard form: energy $E_{\mathrm{out},e} = mc^2 +f_{\mathrm{frq}}-f_{\mathrm{frq},\mathrm{out}}$, and momentum in the scattering plane, on the side opposite the scattered photon, at the angle $\theta_{\mathrm{azm},e}$ from the incident direction,
+The shift is one half of the kinematics; the other half is the recoil. In the laboratory frame the initial electron is at rest, $\tilde P_{\Phi,e} = imc\,e_t$, and conservation of the four-momentum fixes the recoil momentum to $\tilde P_{\Phi,\mathrm{out},e} = \tilde P_{\Phi,e} + \tilde P_{\Phi,\mathrm{ph}} - \tilde P_{\Phi,\mathrm{ph},\mathrm{out}}$, whose components have the standard form: energy $E_{\mathrm{out},e} = m +f_{\mathrm{frq}}-f_{\mathrm{frq},\mathrm{out}}$, and momentum in the scattering plane, on the side opposite the scattered photon, at the angle $\theta_{\mathrm{azm},e}$ from the incident direction,
 $$
 \tan\theta_{\mathrm{azm},e} = \frac{\omega_{\mathrm{out}}\sin\theta}{\omega - \omega_{\mathrm{out}}\cos\theta} ,
 $$
@@ -264,9 +264,9 @@ $$
 \frac{1+x}{x^3}\left(\frac{2x(1+x)}{1+2x} - \ln(1+2x)\right)
 + \frac{\ln(1+2x)}{2x} - \frac{1+3x}{(1+2x)^2}
 \right] ,
-\qquad x =\frac{f_{\mathrm{frq}}}{m\,c^{2}}\;}.
+\qquad x =\frac{f_{\mathrm{frq}}}{m}\;}.
 $$
-The differential formula was integrated over the sphere at five energies ($x = 0.01, 0.1, 0.5, 1, 5$), and the result agreed with the analytic total to a relative error below $10^{-9}$ at every energy; the analytic total itself is the standard closed form and was used only as the comparison. The **Thomson limit** was checked separately: at $x = 10^{-4}$ the total is $8.3760\,r_e^2$ against $8\pi r_e^2/3 = 8.3776\,r_e^2$, so the Klein–Nishina cross-section tends to the Thomson value as the recoil vanishes, as it must. The scale that the quantum theory reintroduces is the same $x$: the cross-section depends on the single dimensionless ratio $\frac{f_{\mathrm{frq}}}{m\,c^{2}}$, and only in its vanishing does the classical, frequency-independent result return.
+The differential formula was integrated over the sphere at five energies ($x = 0.01, 0.1, 0.5, 1, 5$), and the result agreed with the analytic total to a relative error below $10^{-9}$ at every energy; the analytic total itself is the standard closed form and was used only as the comparison. The **Thomson limit** was checked separately: at $x = 10^{-4}$ the total is $8.3760\,r_e^2$ against $8\pi r_e^2/3 = 8.3776\,r_e^2$, so the Klein–Nishina cross-section tends to the Thomson value as the recoil vanishes, as it must. The scale that the quantum theory reintroduces is the same $x$: the cross-section depends on the single dimensionless ratio $\frac{f_{\mathrm{frq}}}{m}$, and only in its vanishing does the classical, frequency-independent result return.
 
 ### The high-energy limit
 
@@ -274,7 +274,7 @@ The opposite limit is also elementary and is worth recording because it shows th
 $$
 \sigma_{\mathrm{KN}}(x) \approx \frac{\pi r_e^2}{x}\Bigl(\ln 2x + \tfrac12\Bigr) ,
 $$
-the standard high-energy asymptotics. It was verified numerically against the analytic total at five energies: the ratio of the exact value to the asymptotic form is $0.989$ at $x = 100$, $0.997$ at $x = 500$, and $0.999$ at $x = 1000$ ($0.9893$, $0.9975$, $0.9987$ before rounding), so the asymptotic law is approached from below. The two pieces of the asymptotic form have different origins. The $1/x$ is dimensional: $r_e^2/x = r_e^2\,c\,2\pi\nu_m/\omega$ is the only combination of the two lengths available once the photon wavelength is short compared with the Compton wavelength. The logarithm comes from angles, not from the forward peak: with $r = 1/(1+x\sin^2(\theta/2))$ the band $1/\sqrt x\ll\theta\ll1$ contributes a term of order $\frac{r_e^2}{x}\int_1^{x}du/u = \frac{r_e^2}{x}\ln x$, each decade of angle contributing equally, and that band carries $63\%$ of the total at $x=100$ and $73\%$ at $x=1000$ (verified by numerical integration). The Thomson constant $8\pi r_e^2/3$ is entirely gone, and the only trace of the electron mass is the argument $x =\frac{f_{\mathrm{frq}}}{m\,c^{2}}$ of the logarithm. The two limits together, $\sigma_T$ at $x\to0$ and $\pi r_e^2(\ln 2x+\frac12)/x$ at $x\to\infty$, are the two ends of the one function $\sigma_{\mathrm{KN}}(x)$, and the whole energy dependence of the process is the single dimensionless scale the mass supplies. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+the standard high-energy asymptotics. It was verified numerically against the analytic total at five energies: the ratio of the exact value to the asymptotic form is $0.989$ at $x = 100$, $0.997$ at $x = 500$, and $0.999$ at $x = 1000$ ($0.9893$, $0.9975$, $0.9987$ before rounding), so the asymptotic law is approached from below. The two pieces of the asymptotic form have different origins. The $1/x$ is dimensional: $r_e^2/x = r_e^2\,2\pi\nu_m/\omega$ is the only combination of the two lengths available once the photon wavelength is short compared with the Compton wavelength. The logarithm comes from angles, not from the forward peak: with $r = 1/(1+x\sin^2(\theta/2))$ the band $1/\sqrt x\ll\theta\ll1$ contributes a term of order $\frac{r_e^2}{x}\int_1^{x}du/u = \frac{r_e^2}{x}\ln x$, each decade of angle contributing equally, and that band carries $63\%$ of the total at $x=100$ and $73\%$ at $x=1000$ (verified by numerical integration). The Thomson constant $8\pi r_e^2/3$ is entirely gone, and the only trace of the electron mass is the argument $x =\frac{f_{\mathrm{frq}}}{m}$ of the logarithm. The two limits together, $\sigma_T$ at $x\to0$ and $\pi r_e^2(\ln 2x+\frac12)/x$ at $x\to\infty$, are the two ends of the one function $\sigma_{\mathrm{KN}}(x)$, and the whole energy dependence of the process is the single dimensionless scale the mass supplies. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 ### Polarization in Compton scattering
 
@@ -331,17 +331,17 @@ Write $D(p)$ for the action that sends a biquaternion $\tilde{Ξ}$ to
 $$
 \tilde{Ξ}\longmapsto i p_{0}\,\tilde{Ξ}\vec e_x-\sum_{\imath\in\{x,y,z\}} i p_{\imath}\,\vec e_{\imath}\tilde{Ξ}\vec e_y+\nu_m\,\tilde{Ξ} ,
 $$
-with $p_0 = E/c$ and $k$ running over $x,y,z$, and read it as three terms. The first carries the energy: it multiplies the state on its right side by $\vec e_x$, with coefficient $ip_0$. The second carries the momentum: three components, each multiplying on the left by $\vec e_{\imath}$ and on the right by $\vec e_y$, with coefficient $-ip_{\imath}$. The third carries the mass, and no unit stands between its coefficient and the state. The completeness relation is the statement that this one action is the spin sum:
+with $p_0 = E$ and $k$ running over $x,y,z$, and read it as three terms. The first carries the energy: it multiplies the state on its right side by $\vec e_x$, with coefficient $ip_0$. The second carries the momentum: three components, each multiplying on the left by $\vec e_{\imath}$ and on the right by $\vec e_y$, with coefficient $-ip_{\imath}$. The third carries the mass, and no unit stands between its coefficient and the state. The completeness relation is the statement that this one action is the spin sum:
 $$
 \sum_{r=1}^{2}\tilde w^{(r)}(\vec p)\,\bigl\langle \tilde w^{(r)}(\vec p),\tilde{Ξ}\bigr\rangle_{\mathrm D}=D(p)\tilde{Ξ} .
 $$
 The left side is a sum of two pairings, each multiplied by the solution it pairs, and the two sides agree for every $\tilde{Ξ}$; the equality is therefore a statement about one action on the algebra, and it can be checked term by term.
 
-Here $\langle\tilde w,\tilde w\rangle_{\mathrm D}=2m\,c$ is the covariant normalisation, and $\langle\tilde{Ξ},\tilde{Ξ}\rangle_{\mathrm D}=2\,\mathrm{Sc}(\tilde{Ξ}^*\tilde{Ξ}\,i\vec e_x)$ is the Dirac pairing of the companion Solutions article. This is the **momentum-space** completeness relation: it sends every state into the two-dimensional space of the positive-frequency solutions of the one-sided pair, on which $D(p)\tilde{Ξ} = 2m\,c\tilde{Ξ}$, and applying it twice returns $2m\,c$ times itself,
+Here $\langle\tilde w,\tilde w\rangle_{\mathrm D}=2m$ is the covariant normalisation, and $\langle\tilde{Ξ},\tilde{Ξ}\rangle_{\mathrm D}=2\,\mathrm{Sc}(\tilde{Ξ}^*\tilde{Ξ}\,i\vec e_x)$ is the Dirac pairing of the companion Solutions article. This is the **momentum-space** completeness relation: it sends every state into the two-dimensional space of the positive-frequency solutions of the one-sided pair, on which $D(p)\tilde{Ξ} = 2m\tilde{Ξ}$, and applying it twice returns $2m$ times itself,
 $$
-D(p)\bigl(D(p)\tilde{Ξ}\bigr)=2m\,c\,D(p)\tilde{Ξ} \qquad\text{on shell}.
+D(p)\bigl(D(p)\tilde{Ξ}\bigr)=2m\,D(p)\tilde{Ξ} \qquad\text{on shell}.
 $$
-It is not the two-sided dictionary equation of *The Dirac Equation in Biquaternionic Form*; the two are separated in the Gamma Formulation below. Divided by $2m\,c$ the action is a projection of rank two, and its complement $\tilde{Ξ}\mapsto\tilde{Ξ}-\frac{1}{2\,m}D(p)\tilde{Ξ}$ is the negative-frequency projection; the two sum to the identity action. The averaged spin is therefore one projection, and its three terms are the whole of it.
+It is not the two-sided dictionary equation of *The Dirac Equation in Biquaternionic Form*; the two are separated in the Gamma Formulation below. Divided by $2m$ the action is a projection of rank two, and its complement $\tilde{Ξ}\mapsto\tilde{Ξ}-\frac{1}{2\,m}D(p)\tilde{Ξ}$ is the negative-frequency projection; the two sum to the identity action. The averaged spin is therefore one projection, and its three terms are the whole of it.
 
 ### The resolved spin
 
@@ -363,7 +363,7 @@ D_{-s}(p):\quad \tilde{Ξ}\longmapsto \tfrac12\,D(p)\bigl(B_{-s}\tilde{Ξ}\bigr)
 $$
 and they add term by term to $D(p)\tilde{Ξ}$, because $B_s\tilde{Ξ}+B_{-s}\tilde{Ξ}=2\tilde{Ξ}$. The spin enters the bracket in all four slots, so the split names the target's spin direction: the axial direction it uses is $s$ itself, no invertible element of the coefficient basis is singled out as its axis, and writing $-s$ for $s$ exchanges the two sums and changes nothing else.
 
-The identity was verified at $m=1.3$ and $\vec p=(0.4,-0.7,0.9)$, with $s$ a unit spacelike four-vector orthogonal to $p$. Each of the two, divided by $2m\,c$, is a projection of rank one and trace one; the two are mutually orthogonal; and they sum to $D(p)$ to below $10^{-15}$. Spin resolution is therefore a decomposition of the shell into two orthogonal projections, and the unpolarized average is the trace part of the spin biquaternion, exactly as before.
+The identity was verified at $m=1.3$ and $\vec p=(0.4,-0.7,0.9)$, with $s$ a unit spacelike four-vector orthogonal to $p$. Each of the two, divided by $2m$, is a projection of rank one and trace one; the two are mutually orthogonal; and they sum to $D(p)$ to below $10^{-15}$. Spin resolution is therefore a decomposition of the shell into two orthogonal projections, and the unpolarized average is the trace part of the spin biquaternion, exactly as before.
 
 Two further features of the split are properties of the algebra. Each term of $D(p)$ is a state multiplied by one unit on each side, and multiplying the state once more on either side composes the invertibles of that side and multiplies the coefficients; the result is again a term of that shape. A split built from such multiplications therefore stays inside the algebra's own multiplication, and each resolved sum is a sum of terms shaped like the shell's three. And the cross-section difference between the two is twice the part of the squared amplitude that changes sign with $s$, which is why the asymmetry is a spin observable and why the photon's circular polarization and the electron's spin enter through the same axial direction.
 
@@ -398,7 +398,7 @@ The polarization **purity is the biquaternion norm**: $P^2 = 1-\langle\tilde{Ϛ}
 
 The scattering **amplitude is a pairing**: the Thomson amplitude is $\mathrm{Sc}(\vec\varepsilon_{\mathrm{out}}^{*}\vec\varepsilon)$, the cross-section is its modulus squared, and the polarization sum is the transverse projector. Every ingredient is one of the algebra's two pairings applied to polarization vectors, exactly as the action article's Lagrangians are pairings of fields and gradients.
 
-The **mass enters as the one external scale**: the Klein–Nishina function depends only on $x =\frac{f_{\mathrm{frq}}}{m\,c^{2}}$, and the Thomson cross-section is its $x\to0$ limit, in which the recoil is negligible and the electron is effectively at rest. In the biquaternion-norm language the electron's mass is $\langle\tilde P_{\Phi,e}\rangle_{\natural} = -m^2c^2$ and the photon's is $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural} = 0$, so the kinematics joins a timelike momentum to a null one, and $x$ is the photon's energy in units of the electron's rest energy.
+The **mass enters as the one external scale**: the Klein–Nishina function depends only on $x =\frac{f_{\mathrm{frq}}}{m}$, and the Thomson cross-section is its $x\to0$ limit, in which the recoil is negligible and the electron is effectively at rest. In the biquaternion-norm language the electron's mass is $\langle\tilde P_{\Phi,e}\rangle_{\natural} = -m^{2}$ and the photon's is $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural} = 0$, so the kinematics joins a timelike momentum to a null one, and $x$ is the photon's energy in units of the electron's rest energy.
 
 What the framework does **not** supply is the dynamics. The Thomson cross-section and the Klein–Nishina formula are consequences of the Maxwell–Dirac action and its quantisation, not of the algebra; the algebra organises the polarization bookkeeping and exhibits the states, the observables, and the geometric factors as elements of one structure, but the $r_e^2$ and the $(\omega_{\mathrm{out}}/\omega)^2$ come from the field theory. This is the same boundary the photon article draws: the framework transcribes the standard physics faithfully, and the specific facts attached to the photon and the electron are supplied from outside.
 
@@ -510,7 +510,7 @@ in which the gradient acts by left multiplication only, the field is a section o
 $$
 D(p) = p_{0}\,\gamma_0-\sum_{\imath\in\{x,y,z\}} p_{\imath}\,\gamma_{\imath}+m\,L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t} ,
 \qquad
-D(p)\tilde{Ξ} = 2m\,c\,\tilde{Ξ} \ \ \text{on the positive-frequency solutions},
+D(p)\tilde{Ξ} = 2m\,\tilde{Ξ} \ \ \text{on the positive-frequency solutions},
 $$
 
 The same expressions, in the axis-free display:
@@ -518,10 +518,10 @@ The same expressions, in the axis-free display:
 $$
 D(p) = p_{0}\,\gamma_0-\sum_{\imath\in\{x,y,z\}} p_{\imath}\,\gamma_{\imath}+m\,L_{\mathrm{axf},e_t}R_{\mathrm{axf},e_t} ,
 \qquad
-D(p)\tilde{Ξ} = 2m\,c\,\tilde{Ξ} \ \ \text{on the positive-frequency solutions},
+D(p)\tilde{Ξ} = 2m\,\tilde{Ξ} \ \ \text{on the positive-frequency solutions},
 $$
 
-and the basis operator obeys $D(p)^2 = 2m\,c\,D(p)$ on shell, so $D(p)/2m\,c$ is the projector of rank two that the previous section uses. The basis operator that carries its chirality is $\gamma_5=-iR_{\mathrm{axf},\vec e_z}$, a pure right multiplier, and its projectors $\tfrac12(1\pm\gamma_5)$ separate the chiral halves; the central sign $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ is the same operator written centrally, and $\tfrac12(e_t\pm\xi)$ are its central idempotents.
+and the basis operator obeys $D(p)^2 = 2m\,D(p)$ on shell, so $D(p)/2m$ is the projector of rank two that the previous section uses. The basis operator that carries its chirality is $\gamma_5=-iR_{\mathrm{axf},\vec e_z}$, a pure right multiplier, and its projectors $\tfrac12(1\pm\gamma_5)$ separate the chiral halves; the central sign $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ is the same operator written centrally, and $\tfrac12(e_t\pm\xi)$ are its central idempotents.
 
 The second is Kravchenko's **two-sided** equation, the dictionary form on $\mathbb{B}$,
 $$
@@ -549,7 +549,7 @@ The polarization algebra of photon–electron scattering in the biquaternion fra
 
 Thomson scattering has the differential cross-section $d\sigma_T/d\Omega = r_e^2|\varepsilon_{\mathrm{fop},\mathrm{out}}\cdot\varepsilon_{\mathrm{fop}}|^2 = r_e^2|\mathrm{Sc}(\vec\varepsilon_{\mathrm{out}}^{*}\vec\varepsilon)|^2$, whose outgoing-polarization sum is $r_e^2\sin^2Ζ$ (verified to $10^{-15}$) and whose unpolarized average is $r_e^2(1+\cos^2\theta)/2$, integrating to $\sigma_T = 8\pi r_e^2/3$, which is $4.053\times10^{40}$ with the CODATA classical electron radius. The Mueller matrix transfers linear polarization with degree $P(\theta) = \sin^2\theta/(1+\cos^2\theta)$, equal to one at $90^\circ$ (verified at six angles), carries circular polarization with degree $P_c(\theta) = 2\cos\theta/(1+\cos^2\theta)$, which vanishes at $90^\circ$ and reverses sign beyond it, and does not convert circular to linear polarization.
 
-Compton scattering shifts the frequency to $\omega_{\mathrm{out}} = \omega/[1+(\frac{f_{\mathrm{frq}}}{m\,c^{2}})(1-\cos\theta)]$, verified to put the recoil electron on its mass shell to $(1.5684\times10^{-50})^{2}$; the Klein–Nishina differential cross-section integrates to the standard analytic total to a relative error below $10^{-9}$ at five energies and reduces to the Thomson value as $x\to0$ ($8.3760\,r_e^2$ at $x=10^{-4}$ against $8.3776\,r_e^2$). The polarized cross-section carries an azimuthal $\cos2\theta_{\mathrm{azm}}$ modulation and an electron-spin asymmetry $\propto\vec s\cdot(\vec u_{\imath}\times\vec u_{\mathrm{out},k})$, standard results cited rather than re-derived. In the framework the electron's spin sum is one action on a biquaternion, $D(p)$ sending $\tilde{Ξ}$ to $ip_0\tilde{Ξ}\vec e_x-\sum_{\imath\in\{x,y,z\}} ip_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_y+\nu_m\tilde{Ξ}$, and its spin-resolved form is the pair of orthogonal projections
+Compton scattering shifts the frequency to $\omega_{\mathrm{out}} = \omega/[1+(\frac{f_{\mathrm{frq}}}{m})(1-\cos\theta)]$, verified to put the recoil electron on its mass shell to $(1.5684\times10^{-50})^{2}$; the Klein–Nishina differential cross-section integrates to the standard analytic total to a relative error below $10^{-9}$ at five energies and reduces to the Thomson value as $x\to0$ ($8.3760\,r_e^2$ at $x=10^{-4}$ against $8.3776\,r_e^2$). The polarized cross-section carries an azimuthal $\cos2\theta_{\mathrm{azm}}$ modulation and an electron-spin asymmetry $\propto\vec s\cdot(\vec u_{\imath}\times\vec u_{\mathrm{out},k})$, standard results cited rather than re-derived. In the framework the electron's spin sum is one action on a biquaternion, $D(p)$ sending $\tilde{Ξ}$ to $ip_0\tilde{Ξ}\vec e_x-\sum_{\imath\in\{x,y,z\}} ip_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_y+\nu_m\tilde{Ξ}$, and its spin-resolved form is the pair of orthogonal projections
 $$
 D_{\pm s}(p):\quad \tilde{Ξ}\longmapsto \tfrac12\,D(p)\bigl(B_{\pm s}\tilde{Ξ}\bigr),
 \qquad
@@ -561,8 +561,8 @@ which sum back to $D(p)$, each being a projection of rank one; the asymmetry is 
 
 | Symbol | Meaning |
 |---|---|
-| $\tilde P_{\Phi,\mathrm{ph}} = i(\omega/c)e_t+2\pi\vec\nu_\Phi$ | Photon wave biquaternion; $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural} = 0$ |
-| $\tilde P_{\Phi,e}$ | Electron four-momentum; $\langle\tilde P_{\Phi,e}\rangle_{\natural} = -m^2c^2$; at rest $\tilde P_{\Phi,e} = imc\,e_t$ |
+| $\tilde P_{\Phi,\mathrm{ph}} = i\omega e_t+2\pi\vec\nu_\Phi$ | Photon wave biquaternion; $\langle\tilde P_{\Phi,\mathrm{ph}}\rangle_{\natural} = 0$ |
+| $\tilde P_{\Phi,e}$ | Electron four-momentum; $\langle\tilde P_{\Phi,e}\rangle_{\natural} = -m^{2}$; at rest $\tilde P_{\Phi,e} = im\,e_t$ |
 | $\varepsilon_{\mathrm{fop}}, \varepsilon_{\mathrm{fop},\mathrm{out}}$ | Incident and outgoing linear polarization unit vectors |
 | $\varepsilon_{\mathrm{fop},\pm} = (\varepsilon_{\mathrm{fop},1}\pm i\varepsilon_{\mathrm{fop},2})/\sqrt2$ | Circular polarizations; $\vec u_\Phi\varepsilon_{\mathrm{fop},\pm} = \mp i\varepsilon_{\mathrm{fop},\pm}$ |
 | $\digamma_{\mathrm{hlc}} = \vec u_\Phi\cdot\vec S = \tfrac{i}{2}\mathrm{ad}_{\vec u_\Phi}$, with $\digamma_{\mathrm{hlc}}\varepsilon = \mathrm{Vect}(i\vec u_\Phi\varepsilon)$ | Helicity operator; spectral values $\{+1,0,-1\}$, representative $i\vec u_\Phi\in\mathbb{B}_{\Psi}$ |
@@ -571,25 +571,25 @@ which sum back to $D(p)$, each being a projection of rank one; the asymmetry is 
 | $\tilde{Ϛ}_{\Psi}$ | Coherence biquaternion, the state element of $\mathbb{B}_{\Psi}$ scaled by the intensity $S_0$; $\vec S=\sum_{\imath\in\{x,y,z\}} S_{\imath}\vec e_{\imath}$ is its vector part |
 | $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = \frac14(S_0^2-\lvert\vec S\rvert^2)$ | Purity; the degree of polarization is $P = \lvert\vec S\rvert/S_0$ |
 | cone $\langle\tilde{Ϛ}_{\Psi}\rangle_{\natural} = 0$ | Fully polarized states; its section at $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}) = 1$ is the Poincaré sphere |
-| $r_e = e^2/(4\pi\epsilon_0 mc^2)$ | Classical electron radius |
+| $r_e = e^{2}/(4\pi m)$ | Classical electron radius |
 | $d\sigma_T/d\Omega = r_e^2\lvert\varepsilon_{\mathrm{fop},\mathrm{out}}\cdot\varepsilon_{\mathrm{fop}}\rvert^2$ | Thomson differential cross-section |
 | $\sigma_T = 8\pi r_e^2/3$ | Thomson total cross-section; $4.053\times10^{40}$ |
 | Mueller matrix (scattering-plane basis) | $d\sigma_T/d\Omega$ as the linear map on $(I,Q,\mathcal U,\mathcal V)$; $Q$ positive for polarization perpendicular to the scattering plane |
 | $P(\theta) = \sin^2\theta/(1+\cos^2\theta)$ | Degree of linear polarization of unpolarized Thomson-scattered light |
 | $P_c(\theta) = 2\cos\theta/(1+\cos^2\theta)$ | Degree of circular polarization retained by a circularly polarized beam |
 | $\omega_{\mathrm{out}} = \omega/[1+x(1-\cos\theta)]$ | Compton shift |
-| $x =\frac{f_{\mathrm{frq}}}{m\,c^{2}}$ | The one dimensionless scale |
+| $x =\frac{f_{\mathrm{frq}}}{m}$ | The one dimensionless scale |
 | $d\sigma_{\mathrm{KN}}/d\Omega$ | Klein–Nishina differential cross-section |
 | $\sigma_{\mathrm{KN}}(x)\to\sigma_T$ | Thomson limit |
 | $A(\omega,\theta)+B(\omega,\theta)\cos2\theta_{\mathrm{azm}}$ | Azimuthal modulation for a linearly polarized incident beam; $\lvert B/A\rvert$ is the analysing power |
 | $\vec s\cdot(\vec u_\Phi\times\vec u_{\mathrm{out},k})$ | Electron-spin asymmetry (magnetic Compton) |
 | $\tilde{Ϛ}_{\Psi,e} = \frac12(e_t+i\vec s)\in\mathbb{B}_{\Psi}$ | Electron spin biquaternion; $\langle\tilde{Ϛ}_{\Psi,e}\rangle_{\natural} = \frac14(1-\lvert\vec s\rvert^2)$ |
-| $D(p)$ | The shell action, $\tilde{Ξ}\mapsto ip_0\tilde{Ξ}\vec e_x-\sum_{\imath\in\{x,y,z\}} ip_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_y+\nu_m\tilde{Ξ}$; the spin sum $\sum_r\tilde w^{(r)}\langle\tilde w^{(r)},\cdot\rangle_{\mathrm D}$, a projection of rank two when divided by $2m\,c$ |
+| $D(p)$ | The shell action, $\tilde{Ξ}\mapsto ip_0\tilde{Ξ}\vec e_x-\sum_{\imath\in\{x,y,z\}} ip_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_y+\nu_m\tilde{Ξ}$; the spin sum $\sum_r\tilde w^{(r)}\langle\tilde w^{(r)},\cdot\rangle_{\mathrm D}$, a projection of rank two when divided by $2m$ |
 | $\Sigma_s$ | Spin action, $\tilde{Ξ}\mapsto is_0\tilde{Ξ}\vec e_x-\sum_{\imath\in\{x,y,z\}} is_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_y$; the shell's pattern with $s$ in place of $p$ and no mass term |
 | $B_s$ | The bracket of the split, $\tilde{Ξ}\mapsto\tilde{Ξ}+s_0\tilde{Ξ}\vec e_y+\sum_{\imath\in\{x,y,z\}} s_{\imath}\vec e_{\imath}\tilde{Ξ}\vec e_x$; half of it is a projection, and $B_s+B_{-s}$ is twice the identity action |
 | $D_s(p)$ | The resolved shell, $\tilde{Ξ}\mapsto\tfrac12 D(p)(B_s\tilde{Ξ})$; $\frac{1}{2\,m}D_s$ is a projection of rank one, and $D_s+D_{-s}=D(p)$ |
 | $s$, $s\cdot p=0$, $s^2=-1$ | Spin four-vector of the target; rest frame $(0,\vec s)$, with $\vec s$ the Bloch vector of the state |
-| $\langle\tilde{Ξ},\tilde{Ξ}\rangle_{\mathrm D}=2\,\mathrm{Sc}(\tilde{Ξ}^*\tilde{Ξ}\,i\vec e_x)$ | Dirac pairing; $\langle\tilde w,\tilde w\rangle_{\mathrm D}=2m\,c$ |
+| $\langle\tilde{Ξ},\tilde{Ξ}\rangle_{\mathrm D}=2\,\mathrm{Sc}(\tilde{Ξ}^*\tilde{Ξ}\,i\vec e_x)$ | Dirac pairing; $\langle\tilde w,\tilde w\rangle_{\mathrm D}=2m$ |
 
 ## Further Reading
 

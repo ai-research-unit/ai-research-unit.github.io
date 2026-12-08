@@ -87,8 +87,8 @@ with the physical measure $d^3y\,dr'_{t,2}$ over the source point $\tilde{R}_{\P
 A second convention is fixed at the same time: the whole article works with the operator $\Box_\Phi-4\pi^{2}\nu_m^{2}$ and never with $-\Box_\Phi+4\pi^{2}\nu_m^{2}$, so that the momentum-space amplitude carries no compensating minus. With the measure $d^4p=d^3p\,d\omega$, whose fourth component is $p_0=\omega$, and the phase $\exp(-i\theta_{\mathrm{pwp}})$, the defining equation becomes
 
 $$
-\int\frac{d^4p}{h^{4}}\left(\omega^2-\frac{(2\pi)^{2} \vec p^2}{h^{2}}-4\pi^{2}\nu_m^{2}\right)G(\omega,\vec p)\,\exp(-i\theta_{\mathrm{pwp}})
-=-\int\frac{d^4p}{h^{4}}\exp(-i\theta_{\mathrm{pwp}}),
+\int d^{4}p\left(\omega^2-(2\pi)^{2}\vec p^{2}-4\pi^{2}\nu_m^{2}\right)G(\omega,\vec p)\,\exp(-i\theta_{\mathrm{pwp}})
+=-\int d^{4}p\,\exp(-i\theta_{\mathrm{pwp}}),
 $$
 
 so the amplitude is
@@ -341,7 +341,7 @@ $$
 G_F(\omega,\vec p)=\frac{1}{\vec p^2+4\pi^{2}\nu_m^{2}-\omega^2-i\epsilon}
 =\frac{1}{N+4\pi^{2}\nu_m^{2}-i\epsilon},
 \qquad
-G_F(\tilde R_\Phi)=\int\frac{d^4p}{h^{4}}\,G_F(\omega,\vec p)\,\exp(-i\theta_{\mathrm{pwp}}) .
+G_F(\tilde R_\Phi)=\int d^{4}p\,G_F(\omega,\vec p)\,\exp(-i\theta_{\mathrm{pwp}}) .
 $$
 
 Its frequency integral was given above; its position-space content is the time-ordered correlation function,
@@ -366,7 +366,7 @@ a complex scalar times the identity; the module factor is absent, as it must be 
 For spacelike separations the Feynman propagator is the Wick-rotated Euclidean kernel, and the Wick rotation is the identification of the material sector with the quaternion subspace recalled in the companion article *Interpretation of the Wick Rotation in the Biquaternion Universe*. The rotation is quoted as the standard route; the denominator it produces is positive without it, because $\vec p_E^2$ is the **Hermitian form** of a material element, $\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*}=(2\pi\nu_{\mathrm{eu},0})^2+\vec p^2=\vec p_E^2$ for $\tilde{P}_{\Phi,E}=ik_{\mathrm{eu},0}e_t+\vec p\in\mathbb{B}_{\Phi}$, positive because the form is definite and not because a metric was rotated, the two routes agreeing by the identity $\langle 2\pi i\nu_{\mathrm{eu},0}e_t+\vec p,\,2\pi i\nu_{\mathrm{eu},0}e_t+\vec p\rangle_{*}=\langle -2\pi\nu_{\mathrm{eu},0}e_t+\vec p\rangle_{\natural}$ — the same identity that carries the thermal and renormalization-group routes of the companions. The Euclidean kernel
 
 $$
-G_E(\tilde{Q}_E)=\int\frac{d^4p_E}{h^{4}}\,\frac{\exp(\,i\,p_E\cdot x_E)}{\vec p_E^2+4\pi^{2}\nu_m^{2}}
+G_E(\tilde{Q}_E)=\int d^{4}p_E\,\frac{\exp(\,i\,p_E\cdot x_E)}{\vec p_E^2+4\pi^{2}\nu_m^{2}}
 $$
 
 is the standard massive Euclidean propagator, whose closed form is the modified Bessel (Yukawa) kernel

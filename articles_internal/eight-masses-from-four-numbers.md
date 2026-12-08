@@ -104,7 +104,7 @@ Three of the four flavour parameters of the frame appear in the papers' mass for
 
 ### The CKM matrix in one paragraph
 
-[ALGEBRA] A quark has a state in which it couples to the $W$ boson, and a state in which it has a definite mass. The two bases need not coincide. The matrix that rotates one into the other is the Cabibbo–Kobayashi–Maskawa matrix $V_{\mathrm{CKM}}$, and the charged current reads $W^{+}_{\imath}\,\bar u_i \gamma^{\imath} (V_{\mathrm{CKM}})_{ij} d_j$: the $W$ couples an up-type quark of one generation to a superposition of down-type quarks of all three.
+[ALGEBRA] A quark has a state in which it couples to the $W$ boson, and a state in which it has a definite mass. The two bases need not coincide. The matrix that rotates one into the other is the Cabibbo–Kobayashi–Maskawa matrix $V_{\mathrm{CKM}}$, and the charged current reads $W^{+}_{\imath}\,\bar u_i \mathbf{g}_{\imath} (V_{\mathrm{CKM}})_{ij} d_j$: the $W$ couples an up-type quark of one generation to a superposition of down-type quarks of all three.
 
 [ALGEBRA] The matrix is $3\times3$ and unitary, so it carries nine real parameters. Six quark fields can each be rephased, and one overall phase does nothing, so five phases are unobservable. Nine minus five leaves four: three angles and one phase. The count is a computation, not a convention, and it is the reason a CP-odd phase is a parameter of the model rather than a choice of basis.
 

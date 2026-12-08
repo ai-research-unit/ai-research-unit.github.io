@@ -306,7 +306,7 @@ constant's *magnitude* is free while its *sign* is not: $\varpi_{\mathrm{cpl}}>0
 bounded below, which the Model's §*The Stress and the Energy* states as the one constraint the count does not remove.
 
 **One further vertex count, since the article prints none.** Expanding the derivative gives three vertex types and
-only three: $\bar\psi\gamma\tilde A\psi$, $\tilde\Xi^{\natural}\tilde A\tilde\Xi$ and
+only three: $\bar\psi\mathbf{g}_{\mu}\tilde A_{\mu}\psi$, $\tilde\Xi^{\natural}\tilde A\tilde\Xi$ and
 $\tilde\Xi^{\natural}\tilde A\tilde A\tilde\Xi$, at orders $q^{1},q^{1},q^{2}$. There is no $q^{3}$ and no fourth
 type, which is the statement that the coupling is minimal: every higher power of the connection is a power of the same
 two terms and not a new structure.

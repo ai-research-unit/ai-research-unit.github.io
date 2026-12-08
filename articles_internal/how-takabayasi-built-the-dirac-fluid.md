@@ -31,10 +31,10 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 | name | symbol | expression | type |
 | --- | --- | --- | --- |
 | scalar | $\Omega$ | $\bar\digamma_{\mathrm{fer}}\digamma_{\mathrm{fer}}$ | scalar |
-| pseudoscalar | $\Omega$ | $i\bar\digamma_{\mathrm{fer}}\gamma_5\digamma_{\mathrm{fer}}$ | pseudoscalar |
-| vector | $S_{\imath}$ | $i\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\digamma_{\mathrm{fer}}$ | vector |
-| pseudovector | $S_{\imath}$ | $-i\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\gamma_5\digamma_{\mathrm{fer}}$ | pseudovector |
-| tensor | $M_{{\imath}{\jmath}}$ | $-\bar\digamma_{\mathrm{fer}}\sigma_{{\imath}{\jmath}}\digamma_{\mathrm{fer}}$ | antisymmetric tensor |
+| pseudoscalar | $\Omega$ | $i\bar\digamma_{\mathrm{fer}}\mathsf{V}_{\mathrm{vol}}\digamma_{\mathrm{fer}}$ | pseudoscalar |
+| vector | $S_{\imath}$ | $i\bar\digamma_{\mathrm{fer}}\mathbf{g}_{\imath}\digamma_{\mathrm{fer}}$ | vector |
+| pseudovector | $S_{\imath}$ | $-i\bar\digamma_{\mathrm{fer}}\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\digamma_{\mathrm{fer}}$ | pseudovector |
+| tensor | $M_{{\imath}{\jmath}}$ | $-\bar\digamma_{\mathrm{fer}}S_{{\imath}{\jmath}}\digamma_{\mathrm{fer}}$ | antisymmetric tensor |
 
 **The sixteen are not independent.** Nine kinematical identities relate them. The identities are algebraic. They hold at each event for every spinor. The paper calls them kinematical because they use no equation of motion.
 
@@ -80,7 +80,7 @@ $$
 
 **The physical interpretation is immediate.** $\rho$ is the particle density in the local rest frame. $v_{\imath}$ is the four-velocity. $w_{\imath}$ is the spin direction; the intrinsic angular momentum per particle is $(\frac{1}{4\pi})w_{\imath}$. The condition $w_{\imath} w^{\imath}=1$ says the spin has constant magnitude everywhere. $\theta$ is an internal angle that mixes the scalar and pseudoscalar densities.
 
-**A note on the pseudovector.** The pseudovector is sometimes written as $-\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\digamma_{\mathrm{fer}}$ without $\gamma_5$ and without the $i$. That object is a vector, not a pseudovector. The correct bilinear is $-i\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\gamma_5\digamma_{\mathrm{fer}}$. The identities above hold only with the axial factor.
+**A note on the pseudovector.** The pseudovector is sometimes written as $-\bar\digamma_{\mathrm{fer}}\mathbf{g}_{\imath}\digamma_{\mathrm{fer}}$ without $\mathsf{V}_{\mathrm{vol}}$ and without the $i$. That object is a vector, not a pseudovector. The correct bilinear is $-i\bar\digamma_{\mathrm{fer}}\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\digamma_{\mathrm{fer}}$. The identities above hold only with the axial factor.
 
 ## Step Two: The Missing Phase
 
@@ -242,7 +242,7 @@ At leading order $\mu^0\approx m\rho\cos\theta$. The gradient term is the quantu
 
 **Charge conjugation shifts $\theta$ by $\pi$.** The density and velocity are invariant. The spin and momentum change sign. The proper mass density changes sign. A negative-energy motion of the Dirac field becomes a positive-energy motion of the charge-conjugate field. This is the hole-theory reinterpretation in fluid variables.
 
-**At zero mass $\theta$ shifts by a constant.** The shift $\theta\to\theta+\alpha$ corresponds to a chiral transformation of the spinor, up to the sign convention of $\gamma_5$. The massless Dirac equation is invariant. The angle is the variable of the chiral symmetry.
+**At zero mass $\theta$ shifts by a constant.** The shift $\theta\to\theta+\alpha$ corresponds to a chiral transformation of the spinor, up to the sign convention of $\mathsf{V}_{\mathrm{vol}}$. The massless Dirac equation is invariant. The angle is the variable of the chiral symmetry.
 
 **$\theta$ is not a phase.** The phase is the argument of the spinor; it is the missing function of the first-kind quantities. $\theta$ is the angle between two bilinears. They are different objects. The paper keeps them separate, and the count keeps them separate.
 
@@ -435,13 +435,13 @@ The scale is the density. The boost is the velocity. The rotor is the spin. The 
 
 ## What Was Checked
 
-**The bilinear identities were checked on 100 random spinors.** The representation is the Dirac representation with $\gamma_0=\beta$ and $\gamma_k=\beta\alpha_k$, the metric $(+,-,-,-)$, and $\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3$. The definitions are those of the table. The largest residuals are $1.4\times10^{-13}$ for $S_{\imath} S^{\imath}=-\rho^2$, $6.0\times10^{-14}$ for $S_{\imath}S^{\imath}=\rho^2$, and $3.3\times10^{-14}$ for $S_{\imath}S^{\imath}=0$.
+**The bilinear identities were checked on 100 random spinors.** The representation is the Dirac representation with $\mathbf{g}_{0}=\beta$ and $\mathbf{g}_{k}=\beta\alpha_k$, the metric $(+,-,-,-)$, and $\mathsf{V}_{\mathrm{vol}}=i\mathbf{g}_{0}\mathbf{g}_{1}\mathbf{g}_{2}\mathbf{g}_{3}$. The definitions are those of the table. The largest residuals are $1.4\times10^{-13}$ for $S_{\imath} S^{\imath}=-\rho^2$, $6.0\times10^{-14}$ for $S_{\imath}S^{\imath}=\rho^2$, and $3.3\times10^{-14}$ for $S_{\imath}S^{\imath}=0$.
 
 **The unit-vector conditions were checked on the same 100 spinors.** The largest residuals are $5.0\times10^{-14}$ for $v_{\imath} v^{\imath}=-1$, $1.6\times10^{-14}$ for $w_{\imath} w^{\imath}=1$, and $1.4\times10^{-14}$ for $v_{\imath} w^{\imath}=0$.
 
 **The closure of the first term of the second subsidiary condition was checked on 100 random unit fields.** The fields satisfy the three first subsidiary conditions at each point. The curl of the term is zero to the truncation error of the difference scheme; the largest value is $2.4\times10^{-5}$ with a step of $10^{-4}$. The term is a curl, so its curl vanishes identically.
 
-**The charge-conjugation rule was checked on random spinors.** With $\digamma_{\mathrm{fer},c}=i\gamma_2\gamma_0\bar\digamma_{\mathrm{fer}}^T$, both $\Omega$ and $\Omega$ change sign. The angle therefore shifts by $\pi$, as stated.
+**The charge-conjugation rule was checked on random spinors.** With $\digamma_{\mathrm{fer},c}=i\mathbf{g}_{2}\mathbf{g}_{0}\bar\digamma_{\mathrm{fer}}^T$, both $\Omega$ and $\Omega$ change sign. The angle therefore shifts by $\pi$, as stated.
 
 **The counts were checked by arithmetic.** The bilinear count is $16-9=7$. The effective-function count is $1+1+3+2+1=8$. The equation count is $1+1+1+1+2+2=8$.
 
@@ -463,16 +463,16 @@ The scale is the density. The boost is the velocity. The rotor is the spin. The 
 | --- | --- |
 | $\eta_{{\imath}{\jmath}}$ | metric, $\mathrm{diag}(+1,-1,-1,-1)$; indices are raised and lowered with it |
 | $\digamma_{\mathrm{fer}}$ | Dirac spinor, four complex components |
-| $\bar\digamma_{\mathrm{fer}}$ | Dirac adjoint, $\digamma_{\mathrm{fer}}^\dagger\gamma_0$ |
-| $\tau^A$ | the sixteen Dirac matrices, $A=1,\dots,16$ |
-| $\gamma_{\imath}$ | Dirac matrices, $\{\gamma_{\imath},\gamma_{\jmath}\}=2\eta_{{\imath}{\jmath}}$ |
-| $\gamma_5$ | $i\gamma_0\gamma_1\gamma_2\gamma_3$ |
-| $\sigma_{{\imath}{\jmath}}$ | $\frac{i}{2}[\gamma_{\imath},\gamma_{\jmath}]$ |
+| $\bar\digamma_{\mathrm{fer}}$ | Dirac adjoint, $\digamma_{\mathrm{fer}}^\dagger\mathbf{g}_{0}$ |
+| $\tau^A$ | the sixteen basis products, $A=1,\dots,16$ |
+| $\mathbf{g}_{\imath}$ | frame basis operators, $\{\mathbf{g}_{\imath},\mathbf{g}_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$ |
+| $\mathsf{V}_{\mathrm{vol}}$ | $i\mathbf{g}_{0}\mathbf{g}_{1}\mathbf{g}_{2}\mathbf{g}_{3}$ |
+| $S_{{\imath}{\jmath}}$ | $\frac{i}{2}[\mathbf{g}_{\imath},\mathbf{g}_{\jmath}]$ |
 | $\Omega$ | scalar bilinear $\bar\digamma_{\mathrm{fer}}\digamma_{\mathrm{fer}}$ |
-| $\Omega$ | pseudoscalar bilinear $i\bar\digamma_{\mathrm{fer}}\gamma_5\digamma_{\mathrm{fer}}$ |
-| $S_{\imath}$ | vector bilinear $i\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\digamma_{\mathrm{fer}}$ |
-| $S_{\imath}$ | pseudovector bilinear $-i\bar\digamma_{\mathrm{fer}}\gamma_{\imath}\gamma_5\digamma_{\mathrm{fer}}$ |
-| $M_{{\imath}{\jmath}}$ | tensor bilinear $-\bar\digamma_{\mathrm{fer}}\sigma_{{\imath}{\jmath}}\digamma_{\mathrm{fer}}$ |
+| $\Omega$ | pseudoscalar bilinear $i\bar\digamma_{\mathrm{fer}}\mathsf{V}_{\mathrm{vol}}\digamma_{\mathrm{fer}}$ |
+| $S_{\imath}$ | vector bilinear $i\bar\digamma_{\mathrm{fer}}\mathbf{g}_{\imath}\digamma_{\mathrm{fer}}$ |
+| $S_{\imath}$ | pseudovector bilinear $-i\bar\digamma_{\mathrm{fer}}\mathbf{g}_{\imath}\mathsf{V}_{\mathrm{vol}}\digamma_{\mathrm{fer}}$ |
+| $M_{{\imath}{\jmath}}$ | tensor bilinear $-\bar\digamma_{\mathrm{fer}}S_{{\imath}{\jmath}}\digamma_{\mathrm{fer}}$ |
 | $\rho$ | density, $\rho^2=\Omega^2+\Omega^2$ |
 | $\theta$ | internal angle, $\tan\theta=\Omega/\Omega$ |
 | $v_{\imath}$ | unit timelike velocity, $S_{\imath}=\rho v_{\imath}$ |

@@ -27,7 +27,7 @@ cites those numbers:
 | row | block | structure | constant | type |
 |---|---|---|---|---|
 | $1$ | $\mathcal L_{1}$ | $-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ | — | $AAA$, $AAAA$ |
-| $2$ | $\mathcal L_{1/2}$ | $\sum_{f}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}$ | — | $\bar\xi A\xi$ |
+| $2$ | $\mathcal L_{1/2}$ | $\sum_{f}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\bigr)\xi_{f}$ | — | $\bar\xi A\xi$ |
 | $3$ | $\mathcal L_{0}$ | $\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)$ | — | $A\Xi\Xi$, $AA\Xi\Xi$ |
 | $4$ | $\mathcal L_{0}$ | $-\mu_{\Xi}\operatorname{tr}\Xi^{2}$ | $\mu_{\Xi}$ | two-point |
 | $5$ | $\mathcal L_{0}$ | $-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}$ | $\mu_{s}$ | two-point |
@@ -70,7 +70,7 @@ $$
 \begin{aligned}
 \mathcal L={}&
 \underbrace{-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}}_{1}
-\underbrace{{}+\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
+\underbrace{{}+\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
 \underbrace{{}+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)}_{3}\\
 &{}\underbrace{{}-\mu_{\Xi}\operatorname{tr}\Xi^{2}}_{4}
 \underbrace{{}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}}_{5}
@@ -100,7 +100,7 @@ of the two is printed.
 $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath} &&\text{(row 1)},\\
-\mathcal L_{1/2}&=\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f} &&\text{(row 2)},\\
+\mathcal L_{1/2}&=\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\bigr)\xi_{f} &&\text{(row 2)},\\
 \mathcal L_{0}&=\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)-V(\Xi) &&\text{(rows 3 to 9)},\\
 \mathcal L_{1/2\otimes0}&=y\,\bar\xi\Xi_{0}\xi+y'\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\xi+\text{h.c.} &&\text{(rows 10, 11)},\\
 \mathcal L_{1,\mathrm{top}}&=\theta_{4}\,\frac{g_{4}^{2}}{16\pi^{2}}\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda} &&\text{(no row)}.

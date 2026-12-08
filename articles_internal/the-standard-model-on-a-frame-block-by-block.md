@@ -42,14 +42,14 @@ D_{\imath}\psi=\Big(\partial_{\imath}+ig_{s}T_{a}G_{a,\imath}+ig\tau_{a}W_{a,\im
 D_{\imath}H=\Big(\partial_{\imath}+ig\tau_{a}W_{a,\imath}+ig_{Y}YB_{\imath}\Big)H,
 $$
 
-with $\tau_{a}=\sigma_{a}/2$ on the doublet. On a frame the fermion's derivative gains $\vec\Gamma_{\imath}$; the scalar's does not, and §4.3 says why. Note what is *absent* from the scalar's derivative: no spin connection, and no colour. The Higgs is a colour singlet, so the strong sector never touches it — a fact that survives the frame unchanged and that is why the QCD anomaly enters the trace through the gluons alone.
+with $\tau_{a}$ the three weak-isospin generators on the doublet, $[\tau_{a},\tau_{b}]=i\varepsilon_{abc}\tau_{c}$. On a frame the fermion's derivative gains $\vec\Gamma_{\imath}$; the scalar's does not, and §4.3 says why. Note what is *absent* from the scalar's derivative: no spin connection, and no colour. The Higgs is a colour singlet, so the strong sector never touches it — a fact that survives the frame unchanged and that is why the QCD anomaly enters the trace through the gluons alone.
 
 ## 3. The answer, on one page
 
 | block | flat | on a frame |
 |---|---|---|
 | $\mathcal L_{1}$ | $-\tfrac14\sum_{a}\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu}$ | $-\tfrac14\sum_{a}\sum_{\imath\jmath mn}G_{\imath m}G_{\jmath n}F_{a,\imath\jmath}F_{a,mn}$ |
-| $\mathcal L_{1/2}$ | $\sum_{f}\bar\psi_{f}\,i\gamma_{\mu}D_{\mu}\psi_{f}$ | $\sum_{f}\bar\psi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\psi_{f}$, $D_{\imath}\to D_{\imath}+\vec\Gamma_{\imath}$ |
+| $\mathcal L_{1/2}$ | $\sum_{f}\bar\psi_{f}\,i\mathbf{g}_{\mu}D_{\mu}\psi_{f}$ | $\sum_{f}\bar\psi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\bigr)\psi_{f}$, $D_{\imath}\to D_{\imath}+\vec\Gamma_{\imath}$ |
 | $\mathcal L_{0}$, kinetic | $\sum_{\mu}(D_{\mu}H)^{\dagger}(D_{\mu}H)$ | $-\tfrac12\sum_{\imath\jmath}G_{\imath\jmath}(D_{\imath}H)^{\dagger}(D_{\jmath}H)$ |
 | $\mathcal L_{0}$, potential | $-\lambda\bigl(H^{\dagger}H-\tfrac{v^{2}}{2}\bigr)^{2}$ | unchanged |
 | $\mathcal L_{1/2\otimes0}$ | $-\sum\bigl(y_{u}\bar Q_{L}\tilde H u_{R}+\dots\bigr)+\text{h.c.}$ | unchanged |
@@ -97,22 +97,22 @@ and the bracket vanishes for a torsion-free connection. So the field strength bu
 **Flat.**
 
 $$
-\mathcal L_{1/2}=\sum_{f}\sum_{\mu}\bar\psi_{f}\,i\gamma_{\mu}D_{\mu}\psi_{f}.
+\mathcal L_{1/2}=\sum_{f}\sum_{\mu}\bar\psi_{f}\,i\mathbf{g}_{\mu}D_{\mu}\psi_{f}.
 $$
 
 **On a frame.**
 
 $$
-\mathcal L_{1/2}=\sum_{f}\bar\psi_{f}\Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Big)\psi_{f},
+\mathcal L_{1/2}=\sum_{f}\bar\psi_{f}\Big(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\Big)\psi_{f},
 \qquad
 D_{\imath}\psi_{f}=\Big(\partial_{\imath}+\vec\Gamma_{\imath}+\text{(gauge)}\Big)\psi_{f},
 $$
 
-with $\{\gamma_{\imath},\gamma_{\jmath}\}=2g_{\imath\jmath}$.
+with $\{\mathbf{g}_{\imath},\mathbf{g}_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$.
 
-**What changed.** The operator's shape, and only this block's. On a frame $\gamma_{\imath}$ becomes a function of the frame rather than a fixed set of matrices, and the derivative gains $\vec\Gamma_{\imath}$.
+**What changed.** The operator's shape, and only this block's. On a frame $\mathbf{g}_{\imath}$ becomes a function of the frame rather than a fixed set of matrices, and the derivative gains $\vec\Gamma_{\imath}$.
 
-**Why the two spellings differ, and why that is bookkeeping.** The flat display writes $i\gamma_{\mu}D_{\mu}$ summed over $\mu$ with the signature already inside $\gamma_{\mu}$; the frame display writes $-i\sum\varepsilon_{\imath}\gamma_{\imath}D_{\imath}$ with the weight explicit. One is the signature absorbed into the gamma algebra, the other written out; they are the same Dirac operator. What matters is that the weight $\varepsilon_{\imath}$ must be present somewhere, and in the explicit form it is present as a factor. A reader who drops it gets a kinetic term whose time-derivative part has the wrong sign.
+**Why the two spellings differ, and why that is bookkeeping.** The flat display writes $i\mathbf{g}_{\mu}D_{\mu}$ summed over $\mu$ with the signature already inside $\mathbf{g}_{\mu}$; the frame display writes $-i\sum\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}$ with the weight explicit. One is the signature absorbed into the operator $\mathbf{g}_{\mu}$, the other written out; they are the same Dirac operator. What matters is that the weight $\varepsilon_{\imath}$ must be present somewhere, and in the explicit form it is present as a factor. A reader who drops it gets a kinetic term whose time-derivative part has the wrong sign.
 
 **Why this block and no other.** A spinor is a representation of the local Lorentz group, so its components rotate when the frame rotates from point to point, and the derivative must be corrected. A metric alone cannot do the correction: there is no invariant way to contract a derivative with $g_{\imath\jmath}$ for a spinor. Ordinary general relativity therefore introduces a vierbein by hand, gives it a spin connection, and proves by the tetrad postulate that the pair adds nothing to the metric. Here the frame $\tilde E_{\Phi,\imath}$ is primitive and $g_{\imath\jmath}$ is its Gram matrix, so the object GR bolts on is the starting point of the construction.
 
@@ -239,7 +239,7 @@ with
 $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_{a=1}^{12}\sum_{\imath\jmath mn}G_{\imath m}G_{\jmath n}F_{a,\imath\jmath}F_{a,mn},\\
-\mathcal L_{1/2}&=\sum_{f}\bar\psi_{f}\Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Big)\psi_{f},
+\mathcal L_{1/2}&=\sum_{f}\bar\psi_{f}\Big(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\Big)\psi_{f},
 \qquad
 D_{\imath}=\partial_{\imath}+\vec\Gamma_{\imath}+\text{(gauge)},\\
 \mathcal L_{0}&=-\tfrac12\sum_{\imath\jmath}G_{\imath\jmath}\big(D_{\imath}H\big)^{\dagger}\big(D_{\jmath}H\big)-\lambda\Big(H^{\dagger}H-\frac{v^{2}}{2}\Big)^{2},\\
@@ -267,7 +267,7 @@ The two terms are the measure's variation and the explicit metric dependence, an
 | block | explicit $g$? | source |
 |---|---|---|
 | $\mathcal L_{1}$ | yes, twice | $F_{a,\imath n}F_{a,\jmath}{}^{n}-\tfrac14g_{\imath\jmath}F_{a}^{2}$ |
-| $\mathcal L_{1/2}$ | through $\gamma_{\imath}$ and $\vec\Gamma_{\imath}$ | canonical $+$ Belinfante |
+| $\mathcal L_{1/2}$ | through $\mathbf{g}_{\imath}$ and $\vec\Gamma_{\imath}$ | canonical $+$ Belinfante |
 | $\mathcal L_{0}$ | once per derivative | $(\partial_{\imath}H)^{\dagger}(\partial_{\jmath}H)+g_{\imath\jmath}\mathcal L_{H}$ |
 | $\mathcal L_{1/2\otimes0}$ | no | $g_{\imath\jmath}\mathcal L_{\mathrm{Yuk}}$ |
 | $\mathcal L_{1,\mathrm{top}}$ | no | $0$ |
@@ -396,7 +396,7 @@ The divergence comes from the $\Box R$ and $R^{2}$ terms of the heat-kernel coef
 
 ## 12. Conventions that bite, one line each
 
-1. **The fermion's two spellings.** The flat density writes $i\gamma_{\mu}D_{\mu}$; the frame version writes $-i\sum\varepsilon_{\imath}\gamma_{\imath}D_{\imath}$. Same operator, one with the signature inside the gammas and one with the weight explicit. Declared once, used consistently.
+1. **The fermion's two spellings.** The flat density writes $i\mathbf{g}_{\mu}D_{\mu}$; the frame version writes $-i\sum\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}$. Same operator, one with the signature inside the gammas and one with the weight explicit. Declared once, used consistently.
 2. **The scalar's normalisation and sign.** The flat density writes $+\sum_{\mu}(D_{\mu}H)^{\dagger}(D_{\mu}H)$; the frame version writes $-\tfrac12\sum G(D H)^{\dagger}(D H)$. The two differ by the signature convention and by a normalisation. All physical ratios quoted here — $m_{h}^{2}/M_{W}^{2}$, $R_{c}/v^{2}$, the trace's coefficient structure — are independent of that choice, because they are ratios of quadratic quantities.
 3. **The $4$ in $-4V$.** It is $\dim M=4$, not the number of components of the doublet. The trace of a stress is a four-dimensional trace, and the potential's coefficient is four for that reason alone.
 4. **The two gauges.** §4.6. The tree-level density is unitary gauge; the one-loop determinant uses Goldstones and ghosts. Do not mix them in one display.

@@ -424,13 +424,13 @@ The scalar field $S$ has no independent physical meaning. It is an artifact of t
 $$
 4\pi^{2}\nu_{\Phi}^{2}=\alpha^{2},\qquad
 \alpha=-\Bigl(iE\vec e_x+\vec e_y\,2\pi\nu_m\Bigr),\qquad
-\alpha^{2}=\frac{(2\pi)^{2}E^{2}}{h^{2}}-4\pi^{2}\nu_m^{2},
+\alpha^{2}=(2\pi)^{2}E^{2}-4\pi^{2}\nu_m^{2},
 $$
 
 the square being central because the two units anticommute. With $\omega=2\pi c\,\nu_\Phi$,
 
 $$
-\boxed{\;\frac{\omega^{2}}{c^{2}}=\frac{(2\pi)^{2}E^{2}}{h^{2}}-4\pi^{2}\nu_m^{2}\iff E^{2}=p^{2}c^{2}+m^{2}c^{4}.\;}
+\boxed{\;\frac{\omega^{2}}{c^{2}}=(2\pi)^{2}E^{2}-4\pi^{2}\nu_m^{2}\iff E^{2}=p^{2}c^{2}+m^{2}c^{4}.\;}
 $$
 
 **So the relativistic dispersion relation is the price of the correspondence rather than an input to it**, and at $\nu_m=0$ no condition is needed at all — which is why the massless case is the exact identity and the massive one is an identity only on shell.

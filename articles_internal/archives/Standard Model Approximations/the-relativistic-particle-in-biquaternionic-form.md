@@ -44,9 +44,9 @@ $$
 Off the null set, $\langle d\tilde R_\Phi\rangle_{\natural}$ has the sign of $-d\tau^2$ for a real number $d\tau$, and the **proper time** is defined by
 
 $$
-\boxed{\; c^2\,d\tau^2 = -\,\langle d\tilde R_\Phi\rangle_{\natural} = c^2d{r'_{t}}^2 -(dr_x^2+dr_y^2+dr_z^2) \;}
+\boxed{\; d\tau^2 = -\,\langle d\tilde R_\Phi\rangle_{\natural} = d{r'_{t}}^2 -(dr_x^2+dr_y^2+dr_z^2) \;}
 \qquad\Longrightarrow\qquad
-d\tau = dr'_t\sqrt{1 - \frac{\vec v^2}{c^2}},
+d\tau = dr'_t\sqrt{1 - \vec v^2},
 \qquad \vec v = \frac{d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}{dr'_t} .
 $$
 
@@ -62,7 +62,7 @@ $$
 
 Two structural remarks. First, $d\tau$ is real and positive for a future-directed timelike curve, and it is a scalar under the rotor conjugation that implements the Lorentz group (the companion article *The Lorentz Transformation as a Biquaternionic Rotation*), because $\langle\cdot\rangle_{\natural}$ is preserved by that action; this is what makes it a usable parameter. Second, the definition is invariant under reparametrization, so a worldline carries a canonical affine parameter up to an additive constant, and it is by $d\tau$ that the four-velocity is normalized below.
 
-The curve is **causal** if $\langle d\tilde R_\Phi\rangle_{\natural} \leq 0$ everywhere and **timelike** if the inequality is strict. A physical particle has a timelike worldline, and the statement that no signal exceeds $c$ is the statement that its tangent never leaves the interior of the null cone. Nothing in this article requires the curve to be straight; acceleration is admitted, and the four-force that produces it is treated in the companion articles *The Lorentz Force in Biquaternion Form* and *The Relativistic Particle in an External Field, in Biquaternionic Form*.
+The curve is **causal** if $\langle d\tilde R_\Phi\rangle_{\natural} \leq 0$ everywhere and **timelike** if the inequality is strict. A physical particle has a timelike worldline, and the statement that no signal travels faster than light is the statement that its tangent never leaves the interior of the null cone. Nothing in this article requires the curve to be straight; acceleration is admitted, and the four-force that produces it is treated in the companion articles *The Lorentz Force in Biquaternion Form* and *The Relativistic Particle in an External Field, in Biquaternionic Form*.
 
 ## The Four-Velocity and the Rapidity
 
@@ -73,7 +73,7 @@ $$
 = \frac{dr'_t}{d\tau}\left(ic\,e_t + \frac{d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)}{dr'_t}\right)
 = \gamma\left(ic\,e_t + \vec v\right)\ },
 \qquad
-\gamma = \frac{dr'_t}{d\tau} = \frac{1}{\sqrt{1-\vec v^2/c^2}} .
+\gamma = \frac{dr'_t}{d\tau} = \frac{1}{\sqrt{1-\vec v^2}} .
 $$
 
 It lies in $\mathbb{B}_{\Phi}$ because both terms do: $ic\,e_t$ is the imaginary scalar direction of the material sector and $\vec v$ is a real vector. Its biquaternion norm is the defining normalization of the parameter:
@@ -81,41 +81,41 @@ It lies in $\mathbb{B}_{\Phi}$ because both terms do: $ic\,e_t$ is the imaginary
 $$
 \langle\tilde{V}_{\Phi}\rangle_{\natural} = \tilde{V}_{\Phi}\,\tilde{V}_{\Phi}^{\natural}
 = \gamma^2\left[(ic)^2 + \vec v^2\right]
-= \gamma^2\left(-c^2 + \vec v^2\right)
-= -c^2\gamma^2\left(1 - \frac{\vec v^2}{c^2}\right) = -c^2 .
+= \gamma^2\left(-1 + \vec v^2\right)
+= -\gamma^2\left(1 - \vec v^2\right) = -1 .
 $$
 
-The four-velocity is therefore a **unit timelike vector**: its tip runs over the future sheet of the hyperboloid $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ inside $\mathbb{B}_{\Phi}$.
+The four-velocity is therefore a **unit timelike vector**: its tip runs over the future sheet of the hyperboloid $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$ inside $\mathbb{B}_{\Phi}$.
 
-The relation between the four-velocity and the ordinary velocity is worth reading as a statement about the algebra rather than about motion. The two real data $\gamma$ and $\vec v$ combine into one element of $\mathbb{B}_{\Phi}$; the constraint $N = -c^2$ removes one real degree of freedom, leaving the three components of $\vec v$ as the independent data, exactly as it must. The time component is then not independent: it is fixed by the three-velocity through
+The relation between the four-velocity and the ordinary velocity is worth reading as a statement about the algebra rather than about motion. The two real data $\gamma$ and $\vec v$ combine into one element of $\mathbb{B}_{\Phi}$; the constraint $N = -1$ removes one real degree of freedom, leaving the three components of $\vec v$ as the independent data, exactly as it must. The time component is then not independent: it is fixed by the three-velocity through
 
 $$
-\mathrm{Sc}(\tilde{V}_{\Phi}) = ic\,\gamma = ic\,\frac{1}{\sqrt{1-\vec v^2/c^2}} .
+\mathrm{Sc}(\tilde{V}_{\Phi}) = i\gamma = i\,\frac{1}{\sqrt{1-\vec v^2}} .
 $$
 
 It is convenient to parametrize the hyperboloid by the **rapidity** $\theta_{\mathrm{rpd}}$, defined by
 
 $$
-v = c\tanh\theta_{\mathrm{rpd}},
+v = \tanh\theta_{\mathrm{rpd}},
 \qquad
 \gamma = \cosh\theta_{\mathrm{rpd}},
 \qquad
-\gamma v = c\sinh\theta_{\mathrm{rpd}},
+\gamma v = \sinh\theta_{\mathrm{rpd}},
 $$
 
 so that
 
 $$
-\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rpd}}\,(ic\,e_t) + \sinh\theta_{\mathrm{rpd}}\,(c\,\vec u)
-= ic\cosh\theta_{\mathrm{rpd}}\,e_t + c\sinh\theta_{\mathrm{rpd}}\,\vec u,
+\tilde{V}_{\Phi} = \cosh\theta_{\mathrm{rpd}}\,(i\,e_t) + \sinh\theta_{\mathrm{rpd}}\,\vec u
+= i\cosh\theta_{\mathrm{rpd}}\,e_t + \sinh\theta_{\mathrm{rpd}}\,\vec u,
 $$
 
-with $\vec u = \vec v/v$ the unit direction of motion. In this parametrization the normalization $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ reads $c^2(-\cosh^2\theta_{\mathrm{rpd}} + \sinh^2\theta_{\mathrm{rpd}}) = -c^2$, which is an identity. The rapidity is the additive parametrization of the velocity: for motion along a fixed direction the composition of two velocities corresponds to the sum of their rapidities,
+with $\vec u = \vec v/v$ the unit direction of motion. In this parametrization the normalization $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$ reads $-\cosh^2\theta_{\mathrm{rpd}} + \sinh^2\theta_{\mathrm{rpd}} = -1$, which is an identity. The rapidity is the additive parametrization of the velocity: for motion along a fixed direction the composition of two velocities corresponds to the sum of their rapidities,
 
 $$
 \theta_{\mathrm{rpd},\mathrm{tot}} = \theta_{\mathrm{rpd},1} + \theta_{\mathrm{rpd},2},
 \qquad
-\frac{v_1 + v_2}{1 + v_1v_2/c^2} = c\tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2}),
+\frac{v_1 + v_2}{1 + v_1v_2} = \tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2}),
 $$
 
 which is the standard velocity-addition law and is reproduced by the rotor composition of the next section. That the additive variable is a hyperbolic angle, and not the velocity itself, is the algebraic statement that the mass-shell hyperboloid is not a vector space.
@@ -126,9 +126,9 @@ The **four-momentum** of a particle of rest mass $m$ is the four-velocity scaled
 
 $$
 \tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = \gamma m\left(ic\,e_t + \vec v\right)
-= i\,\frac{E}{c}\,e_t + \vec p,
+= iE\,e_t + \vec p,
 \qquad
-E = \gamma mc^2,
+E = \gamma m,
 \qquad
 \vec p = \gamma m\vec v,
 $$
@@ -136,26 +136,26 @@ $$
 so that the energy is the imaginary scalar part multiplied by $-ic$ — equivalently, the physical energy is $E = -ic\,\mathrm{Sc}(\tilde{P}_{\Phi})$ — and the momentum is the real vector part. The four-momentum lies in $\mathbb{B}_{\Phi}$. Its biquaternion norm is the **mass-shell relation**:
 
 $$
-\boxed{\; \langle\tilde{P}_{\Phi}\rangle_{\natural} = \tilde{P}_{\Phi}\,\tilde{P}_{\Phi}^{\natural} = -\frac{E^2}{c^2} + \vec p^2 = -m^2c^2 \;}
+\boxed{\; \langle\tilde{P}_{\Phi}\rangle_{\natural} = \tilde{P}_{\Phi}\,\tilde{P}_{\Phi}^{\natural} = -E^{2} + \vec p^2 = -m^{2} \;}
 \qquad\Longleftrightarrow\qquad
-E^2 = \vec p^2c^2 + m^2c^4 .
+E^2 = \vec p^2 + m^2 .
 $$
 
-This is one of the few places in the framework where an equation of physics is *identical* to an algebraic statement about the biquaternion norm: the mass shell is the level set $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$, and the dispersion relation is its coordinate form. The rest mass is, up to the factor $-c^2$, the biquaternion norm of the four-momentum; the massless case is where the biquaternion norm vanishes, which is the zero-divisor cone.
+This is one of the few places in the framework where an equation of physics is *identical* to an algebraic statement about the biquaternion norm: the mass shell is the level set $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$, and the dispersion relation is its coordinate form. The rest mass squared is minus the biquaternion norm of the four-momentum; the massless case is where the biquaternion norm vanishes, which is the zero-divisor cone.
 
-The geometric content is worth drawing out. In the four real coordinates $(E/c, p_x, p_y, p_z)$ the relation $E^2 = \vec p^2c^2 + m^2c^4$ is a two-sheeted hyperboloid, and only the future sheet $E \geq mc^2$ is the particle's. The four-momentum is future-directed and timelike:
+The geometric content is worth drawing out. In the four real coordinates $(E, p_x, p_y, p_z)$ the relation $E^2 = \vec p^2 + m^2$ is a two-sheeted hyperboloid, and only the future sheet $E \geq m$ is the particle's. The four-momentum is future-directed and timelike:
 
 $$
-\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2 < 0
+\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2 < 0
 \qquad (m > 0),
 $$
 
-and the invariant $\langle\tilde{P}_{\Phi}\rangle_{\natural}$ is what the Lorentz group preserves, so the classification of a particle as massive is frame-independent. The relation between the two energy equations is worth recording: in the rest frame $\vec p = 0$ and $E = mc^2$, so the imaginary scalar part of the four-momentum at rest is $i mc$, which is the rest energy in the $i r'_t$ convention.
+and the invariant $\langle\tilde{P}_{\Phi}\rangle_{\natural}$ is what the Lorentz group preserves, so the classification of a particle as massive is frame-independent. The relation between the two energy equations is worth recording: in the rest frame $\vec p = 0$ and $E = m$, so the imaginary scalar part of the four-momentum at rest is $i m$, which is the rest energy in the $i r'_t$ convention.
 
-Two limits fix the picture. As $m\to 0$ with $\vec p$ held fixed the mass shell collapses onto the null cone $\langle\tilde{P}_{\Phi}\rangle_{\natural} = 0$, and the particle becomes the zero divisor of the companion article *The Light Cone as the Biquaternion Zero-Divisor Cone*. As $v\ll c$ the energy separates into the rest energy and the kinetic term,
+Two limits fix the picture. As $m\to 0$ with $\vec p$ held fixed the mass shell collapses onto the null cone $\langle\tilde{P}_{\Phi}\rangle_{\natural} = 0$, and the particle becomes the zero divisor of the companion article *The Light Cone as the Biquaternion Zero-Divisor Cone*. As $v\ll 1$ the energy separates into the rest energy and the kinetic term,
 
 $$
-E = \gamma mc^2 = mc^2 + \tfrac12 m\vec v^2 + O(\vec v^4/c^2),
+E = \gamma m = m + \tfrac12 m\vec v^2 + O(\vec v^4),
 $$
 
 which is the subject of the penultimate section.
@@ -180,12 +180,12 @@ $$
 \tilde U_{\Psi,\mathrm b}^{*} = \tilde U_{\Psi,\mathrm b} ,
 $$
 
-with $\theta_{\mathrm{rpd}}$ the rapidity and $\vec u$ the boost direction. The convention for which rotor carries which frame is fixed by the companion article *The Lorentz Transformation as a Biquaternionic Rotation*, whose rotor for a particle of four-velocity $\tilde{V}_{\Phi}$ is $\tilde U_{\Psi,\mathrm b} = \sqrt{-\tfrac{i}{c}\tilde{V}_{\Phi}^{\natural}}$, with the boost direction aligned with the particle velocity. With that rotor, the transformation $\tilde R_\Phi\mapsto\tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}^{*}$ carries the four-velocity $\gamma(ic\,e_t+\vec v)$ of a particle moving with velocity $\vec v = c\tanh\theta_{\mathrm{rpd}}\,\vec u$ to the rest four-velocity $ic\,e_t$.
+with $\theta_{\mathrm{rpd}}$ the rapidity and $\vec u$ the boost direction. The convention for which rotor carries which frame is fixed by the companion article *The Lorentz Transformation as a Biquaternionic Rotation*, whose rotor for a particle of four-velocity $\tilde{V}_{\Phi}$ is $\tilde U_{\Psi,\mathrm b} = \sqrt{-i\tilde{V}_{\Phi}^{\natural}}$, with the boost direction aligned with the particle velocity. With that rotor, the transformation $\tilde R_\Phi\mapsto\tilde U_{\Psi,\mathrm b}\tilde R_\Phi\tilde U_{\Psi,\mathrm b}^{*}$ carries the four-velocity $\gamma(i\,e_t+\vec v)$ of a particle moving with velocity $\vec v = \tanh\theta_{\mathrm{rpd}}\,\vec u$ to the rest four-velocity $i\,e_t$.
 
 Composition of two boosts is composition of their rotors. For two **collinear** boosts the rotors commute and their rapidities add: if the first has rapidity $\theta_{\mathrm{rpd},1}$ and the second $\theta_{\mathrm{rpd},2}$ along the same direction, the product is the boost of rapidity $\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2}$, and the composed velocity is
 
 $$
-v_{\mathrm{tot}} = c\tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2}) = \frac{v_1+v_2}{1+v_1v_2/c^2},
+v_{\mathrm{tot}} = \tanh(\theta_{\mathrm{rpd},1}+\theta_{\mathrm{rpd},2}) = \frac{v_1+v_2}{1+v_1v_2},
 $$
 
 which is the standard addition law. The verification is elementary in the quaternion algebra: the boost rotor of rapidity $\theta_{\mathrm{rpd}}$ along $\vec u$ acts on the rest four-velocity as
@@ -194,7 +194,7 @@ $$
 \tilde U_{\Psi,\mathrm b}\,\bigl(ic\,e_t\bigr)\,\tilde U_{\Psi,\mathrm b}^{*}
 = ic\,e_t\,\tilde U_{\Psi,\mathrm b}^2
 = ic\left(\cosh\theta_{\mathrm{rpd}}\,e_t + i\sinh\theta_{\mathrm{rpd}}\,\vec u\right)
-= ic\cosh\theta_{\mathrm{rpd}}\,e_t - c\sinh\theta_{\mathrm{rpd}}\,\vec u
+= i\cosh\theta_{\mathrm{rpd}}\,e_t - \sinh\theta_{\mathrm{rpd}}\,\vec u
 = \gamma\left(ic\,e_t - \vec v\right),
 $$
 
@@ -204,29 +204,29 @@ For **non-collinear** boosts the rotors do not commute, and their product is not
 
 ## The Free Action
 
-The action of a free relativistic particle is the invariant length of its worldline, measured in units of $mc$:
+The action of a free relativistic particle is the invariant length of its worldline, measured in units of $m$:
 
 $$
-\boxed{\ S[\tilde R_\Phi] = -mc\int\sqrt{-\,d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}}
-= -mc\int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}
-= -mc^2\int\frac{dr'_t}{\gamma}\ }\ .
+\boxed{\ S[\tilde R_\Phi] = -m\int\sqrt{-\,d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}}
+= -m\int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}
+= -m\int\frac{dr'_t}{\gamma}\ }\ .
 $$
 
 The sign is fixed by the requirement that a free particle move forward in time with positive energy, and the square root is real on a causal worldline by the definition of the proper time. In terms of the coordinate velocity the Lagrangian is
 
 $$
-\mathrm{Lag}(\vec v) = -mc^2\sqrt{1-\vec v^2/c^2} = -\frac{mc^2}{\gamma} .
+\mathrm{Lag}(\vec v) = -m\sqrt{1-\vec v^2} = -\frac{m}{\gamma} .
 $$
 
 The canonical momentum conjugate to $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ is the vector part of the four-momentum,
 
 $$
 \frac{\partial \mathrm{Lag}}{\partial\vec v}
-= -mc^2\cdot\frac{-\vec v/c^2}{\sqrt{1-\vec v^2/c^2}}
+= -m\cdot\frac{-\vec v}{\sqrt{1-\vec v^2}}
 = \gamma m\vec v = \vec p,
 $$
 
-so the free Lagrangian's canonical momentum is the physical momentum. Its Legendre transform is the free energy $E = \vec p\cdot\vec v - \mathrm{Lag} = \gamma mc^2$, and the equation of motion is the vanishing of the Euler–Lagrange derivative,
+so the free Lagrangian's canonical momentum is the physical momentum. Its Legendre transform is the free energy $E = \vec p\cdot\vec v - \mathrm{Lag} = \gamma m$, and the equation of motion is the vanishing of the Euler–Lagrange derivative,
 
 $$
 \frac{d}{dr'_t}\frac{\partial \mathrm{Lag}}{\partial\vec v} - \left(\frac{\partial \mathrm{Lag}}{\partial r_x}\vec e_x+\frac{\partial \mathrm{Lag}}{\partial r_y}\vec e_y+\frac{\partial \mathrm{Lag}}{\partial r_z}\vec e_z\right) = \frac{d\vec p}{dr'_t} = 0 ,
@@ -244,61 +244,61 @@ The action has the two properties that make it the starting point of the theory.
 
 ## The Non-Relativistic Limit
 
-Expanding the four-velocity and the energy in powers of $\vec v^2/c^2$ recovers the non-relativistic description as the leading term of the algebra. The spatial part of the four-velocity is
+Expanding the four-velocity and the energy in powers of $\vec v^2$ recovers the non-relativistic description as the leading term of the algebra. The spatial part of the four-velocity is
 
 $$
 \tilde{V}_{\Phi} = \gamma\left(ic\,e_t + \vec v\right)
-= ic\,e_t + \vec v + O(\vec v^3/c^2),
+= i\,e_t + \vec v + O(\vec v^3),
 $$
 
 so the imaginary scalar component becomes the constant $ic$ and the vector component becomes the ordinary velocity. The four-momentum becomes
 
 $$
-\tilde{P}_{\Phi} = i\,\frac{E}{c}\,e_t + \vec p
-= i\,mc\,e_t + m\vec v + O(\vec v^3/c^2),
+\tilde{P}_{\Phi} = iE\,e_t + \vec p
+= i\,m\,e_t + m\vec v + O(\vec v^3),
 $$
 
 with the mass shell reducing to
 
 $$
-E = mc^2 + \frac{\vec p^2}{2m} + O(p^4/m^3c^2),
+E = m + \frac{\vec p^2}{2m} + O(p^4/m^2),
 \qquad
-\vec p = m\vec v + O(v^3/c^2).
+\vec p = m\vec v + O(v^3).
 $$
 
-The rest energy $mc^2$ is the constant imaginary scalar part; it is a constant of the motion in the non-relativistic limit and is dropped, leaving the kinetic energy $p^2/2m$. The biquaternion norm of the four-momentum is exactly $-m^2c^2$ in the relativistic theory, and the non-relativistic expansion preserves it through a cancellation between the two terms. Expanding each separately,
+The rest energy $m$ is the constant imaginary scalar part; it is a constant of the motion in the non-relativistic limit and is dropped, leaving the kinetic energy $p^2/2m$. The biquaternion norm of the four-momentum is exactly $-m^{2}$ in the relativistic theory, and the non-relativistic expansion preserves it through a cancellation between the two terms. Expanding each separately,
 
 $$
--\frac{E^2}{c^2} = -m^2c^2 - m^2\vec v^2 + O(v^4/c^2),
+-E^{2} = -m^{2} - m^2\vec v^2 + O(v^4),
 \qquad
-\vec p^2 = m^2\vec v^2 + O(v^4/c^2),
+\vec p^2 = m^2\vec v^2 + O(v^4),
 $$
 
 so that
 
 $$
-\langle\tilde{P}_{\Phi}\rangle_{\natural} = -\frac{E^2}{c^2} + \vec p^2 = -m^2c^2 + O(v^4/c^2).
+\langle\tilde{P}_{\Phi}\rangle_{\natural} = -E^{2} + \vec p^2 = -m^{2} + O(v^4).
 $$
 
-The leading corrections cancel because the mass shell is an exact relation: the kinetic energy $\tfrac12 m\vec v^2$ in $E$ and the momentum $\vec p = m\vec v$ are the two halves of the same invariant. The biquaternion norm does not vanish in the non-relativistic limit — the particle stays well inside the cone, at an invariant distance $m^2c^2$ from the apex — and the non-relativistic theory is in this sense the interior approximation of the relativistic one. It is the same comparison the companion article *The Light Cone as the Biquaternion Zero-Divisor Cone* draws from the momentum-space side.
+The leading corrections cancel because the mass shell is an exact relation: the kinetic energy $\tfrac12 m\vec v^2$ in $E$ and the momentum $\vec p = m\vec v$ are the two halves of the same invariant. The biquaternion norm does not vanish in the non-relativistic limit — the particle stays well inside the cone, at an invariant distance $m^{2}$ from the apex — and the non-relativistic theory is in this sense the interior approximation of the relativistic one. It is the same comparison the companion article *The Light Cone as the Biquaternion Zero-Divisor Cone* draws from the momentum-space side.
 
 ## What the Algebra Supplies and What It Transcribes
 
-**Supplied by the algebra.** The identification of the interval with the biquaternion norm, and therefore the identity of the causal trichotomy with the sign of $\langle\cdot\rangle_{\natural}$; the placement of the worldline, the four-velocity and the four-momentum in the material sector $\mathbb{B}_{\Phi}$; the normalization $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ as an algebraic unit condition rather than a separate postulate; and the packaging of the velocity and the frame transformation in a single rotor. The mass shell $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$ is a level set of the algebra's own form.
+**Supplied by the algebra.** The identification of the interval with the biquaternion norm, and therefore the identity of the causal trichotomy with the sign of $\langle\cdot\rangle_{\natural}$; the placement of the worldline, the four-velocity and the four-momentum in the material sector $\mathbb{B}_{\Phi}$; the normalization $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$ as an algebraic unit condition rather than a separate postulate; and the packaging of the velocity and the frame transformation in a single rotor. The mass shell $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^{2}$ is a level set of the algebra's own form.
 
-**Transcribed from standard physics.** The proper-time definition, the Lorentz factor, the velocity-addition law, the Lagrangian $\mathrm{Lag} = -mc^2/\gamma$, the canonical momentum, the dispersion relation and the non-relativistic expansion are standard relativistic mechanics, and the biquaternion formulation reproduces them rather than replacing them. The parameter $c$ and the mass $m$ are inputs; the algebra supplies the home of each object but not its value.
+**Transcribed from standard physics.** The proper-time definition, the Lorentz factor, the velocity-addition law, the Lagrangian $\mathrm{Lag} = -m/\gamma$, the canonical momentum, the dispersion relation and the non-relativistic expansion are standard relativistic mechanics, and the biquaternion formulation reproduces them rather than replacing them. The mass $m$ is an input; the algebra supplies the home of each object but not its value.
 
 **Interpretation.** The interpretation of $\mathbb{B}_{\Phi}$ as the material sector, and of a timelike worldline in it as a physical particle, is the framework's structural hypothesis, stated in the foundational articles *Introduction to the Biquaternion Universe* and *Four-Vectors and the Interval*. The kinematic statements above are exact and standard; the hypothesis is what gives them their sector interpretation.
 
 ## Open Questions
 
-1. **The action's normalization in a medium.** The medium speed $c = 1/\sqrt{\epsilon\mu}$ enters the proper time and the action as the local scale. Is the free-particle action in a medium strictly the length functional of the local biquaternion norm, or does a dispersive medium require the particle's mass to be renormalized to the local $c$? The framework treats $c$ as local but does not fix the dynamical origin of the medium.
+1. **The action's normalization in a medium.** The medium speed $1/\sqrt{\epsilon\mu}$, which is not one, enters the proper time and the action as the local scale. Is the free-particle action in a medium strictly the length functional of the local biquaternion norm, or does a dispersive medium require the particle's mass to be renormalized to the local medium speed? The framework treats the speed as local but does not fix the dynamical origin of the medium.
 
 2. **Accelerated worldlines and the cone.** A uniformly accelerated worldline has a horizon — the Rindler horizon — which is a null surface. Does the zero-divisor cone of the next article acquire a distinguished role for accelerated observers, and can the horizon be written as a level set of a Killing biquaternion norm in $\mathbb{B}_{\Phi}$?
 
 3. **The many-particle problem.** The four-velocity and four-momentum here are those of a single particle. The proper-time normalization does not sum across particles with different Lorentz factors; the multi-particle conservation statement requires the coordinate-time form of the companion article *Exercise: Four-Momentum Conservation in a Collision*, and a clean biquaternion many-body kinematics is not developed here.
 
-4. **Rest mass as a norm.** The identity $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$ makes the rest mass the biquaternion norm of the momentum. Does the framework constrain the possible mass spectrum in any way, or is $m$ an arbitrary parameter of the same kind as in the standard theory?
+4. **Rest mass as a norm.** The identity $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^{2}$ makes the rest mass the biquaternion norm of the momentum. Does the framework constrain the possible mass spectrum in any way, or is $m$ an arbitrary parameter of the same kind as in the standard theory?
 
 5. **Coupling to the informational sector.** The particle is described entirely in $\mathbb{B}_{\Phi}$. Whether there is a kinematical coupling between a worldline and the informational sector $\mathbb{B}_{\Psi}$ — beyond the Lorentz action of the rotor — is not addressed here; it is the central open question of the foundational article *Introduction to the Biquaternion Universe*, and it is outside the scope of a classical kinematic account.
 
@@ -319,7 +319,7 @@ The relativistic particle is a timelike worldline in the material sector $\mathb
 $$
 \tilde R_\Phi(\tau) = i r'_{t}\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z,
 \qquad
-d\tau^2 = -\frac{1}{c^2}\langle d\tilde R_\Phi\rangle_{\natural} = d{r'_{t}}^2 - \frac{dr_x^2+dr_y^2+dr_z^2}{c^2},
+d\tau^2 = -\langle d\tilde R_\Phi\rangle_{\natural} = d{r'_{t}}^2 - (dr_x^2+dr_y^2+dr_z^2),
 $$
 
 along which the four-velocity
@@ -327,29 +327,29 @@ along which the four-velocity
 $$
 \tilde{V}_{\Phi} = \frac{d\tilde R_\Phi}{d\tau} = \gamma\left(ic\,e_t + \vec v\right),
 \qquad
-\gamma = \frac{1}{\sqrt{1-\vec v^2/c^2}},
+\gamma = \frac{1}{\sqrt{1-\vec v^2}},
 $$
 
-satisfies the unit-norm condition $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$. The four-momentum
+satisfies the unit-norm condition $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$. The four-momentum
 
 $$
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\,\frac{E}{c}\,e_t + \vec p,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p,
 \qquad
-E = \gamma mc^2,
+E = \gamma m,
 \quad
 \vec p = \gamma m\vec v,
 $$
 
-satisfies the mass-shell relation $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$, equivalently $E^2 = \vec p^2c^2 + m^2c^4$. The rapidity $\theta_{\mathrm{rpd}}$, with $v = c\tanh\theta_{\mathrm{rpd}}$ and $\gamma = \cosh\theta_{\mathrm{rpd}}$, makes the four-velocity $\tilde{V}_{\Phi} = ic\cosh\theta_{\mathrm{rpd}}\,e_t + c\sinh\theta_{\mathrm{rpd}}\,\vec u$ and makes collinear velocity addition the sum of rapidities. The free action is the invariant length
+satisfies the mass-shell relation $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^{2}$, equivalently $E^2 = \vec p^2 + m^2$. The rapidity $\theta_{\mathrm{rpd}}$, with $v = \tanh\theta_{\mathrm{rpd}}$ and $\gamma = \cosh\theta_{\mathrm{rpd}}$, makes the four-velocity $\tilde{V}_{\Phi} = i\cosh\theta_{\mathrm{rpd}}\,e_t + \sinh\theta_{\mathrm{rpd}}\,\vec u$ and makes collinear velocity addition the sum of rapidities. The free action is the invariant length
 
 $$
-S[\tilde R_\Phi] = -mc\int\sqrt{-\,d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}}
-= -mc^2\int\frac{dr'_t}{\gamma},
+S[\tilde R_\Phi] = -m\int\sqrt{-\,d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}}
+= -m\int\frac{dr'_t}{\gamma},
 \qquad
-\mathrm{Lag}(\vec v) = -\frac{mc^2}{\gamma},
+\mathrm{Lag}(\vec v) = -\frac{m}{\gamma},
 $$
 
-whose canonical momentum is $\vec p = \gamma m\vec v$ and whose equation of motion is $\tilde{P}_{\Phi} = \mathrm{const}$. The non-relativistic limit gives $\tilde{V}_{\Phi} = ic\,e_t + \vec v$, $E = mc^2 + \vec p^2/2m$ and $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2 + O(v^4/c^2)$.
+whose canonical momentum is $\vec p = \gamma m\vec v$ and whose equation of motion is $\tilde{P}_{\Phi} = \mathrm{const}$. The non-relativistic limit gives $\tilde{V}_{\Phi} = i\,e_t + \vec v$, $E = m + \vec p^2/2m$ and $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^{2} + O(v^4)$.
 
 The interval is the biquaternion norm, the mass shell is its level set, the causal trichotomy is its sign, and the frame transformation is a rotor conjugation; the rest is standard relativistic mechanics transcribed into the algebra.
 
@@ -364,17 +364,17 @@ The interval is the biquaternion norm, the mass shell is its level set, the caus
 | ${}^{\natural},\ \bar{\cdot},\ {}^{*}=({}^{\natural})^{\,*},\ {}^\flat=-{}^{*}$ | Quaternion, complex, Hermitian, anti-Hermitian conjugations |
 | $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_{\imath} Q_{\imath}^2$ | Biquaternion norm (level 1: identity on $\mathbb{C}$) |
 | $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Four-position, in $\mathbb{B}_{\Phi}$ |
-| $d\tau^2 = -\langle d\tilde R_\Phi\rangle_{\natural}/c^2$ | Proper time |
-| $\tilde{V}_{\Phi} = \gamma(ic\,e_t + \vec v)$, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ | Four-velocity, unit timelike |
-| $\gamma = 1/\sqrt{1-\vec v^2/c^2}$ | Lorentz factor |
-| $\theta_{\mathrm{rpd}}$, $v = c\tanh\theta_{\mathrm{rpd}}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Rapidity |
-| $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE/c\,e_t + \vec p$ | Four-momentum |
-| $E = \gamma mc^2$, $\vec p = \gamma m\vec v$ | Energy and momentum |
-| $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$ | Mass-shell relation |
+| $d\tau^2 = -\langle d\tilde R_\Phi\rangle_{\natural}$ | Proper time |
+| $\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)$, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$ | Four-velocity, unit timelike |
+| $\gamma = 1/\sqrt{1-\vec v^2}$ | Lorentz factor |
+| $\theta_{\mathrm{rpd}}$, $v = \tanh\theta_{\mathrm{rpd}}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Rapidity |
+| $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE\,e_t + \vec p$ | Four-momentum |
+| $E = \gamma m$, $\vec p = \gamma m\vec v$ | Energy and momentum |
+| $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^{2}$ | Mass-shell relation |
 | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$, $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural}=e_t$ | Boost rotor, in $\mathbb{B}_{\Psi}$ |
 | $\tilde R_\Phi\mapsto\tilde U_{\mathrm{lor}}\tilde R_\Phi\tilde U_{\mathrm{lor}}{}^{*}$ | Rotor conjugation on $\mathbb{B}_{\Phi}$ |
-| $S = -mc\int\sqrt{-d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}}$, $\mathrm{Lag} = -mc^2/\gamma$ | Free action and Lagrangian |
-| $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
+| $S = -m\int\sqrt{-d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}}$, $\mathrm{Lag} = -m/\gamma$ | Free action and Lagrangian |
+| $1/\sqrt{\epsilon\mu}$ | Speed of light in a medium; it is one in vacuum |
 
 ## Further Reading
 

@@ -43,7 +43,7 @@ $$
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}
-&=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+&=\sum_f\sum_\mu\bar\psi_f\,i\mathbf{g}_{\mu} D_\mu\psi_f,\\
 \mathcal L_{0}
 &=\sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
@@ -69,7 +69,7 @@ $$
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
 \mathcal L_{1/2}
-&=\sum_i\sum_\mu\bar\psi_i\,i\gamma_\mu D_\mu\psi_i,\\
+&=\sum_i\sum_\mu\bar\psi_i\,i\mathbf{g}_{\mu} D_\mu\psi_i,\\
 \mathcal L_{0}
 &=\sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu M_W^2W^+_\mu W^-_\mu
@@ -100,7 +100,7 @@ not change the block count.
 | $\mathcal L_{1}^{A}$ | photon kinetic |
 | $\mathcal L_{1}^{Z}$ | $Z$ kinetic |
 | $\mathcal L_{1}^{W_\pm}$ | $W_\pm$ kinetic, including $WW\gamma$ and $WWZ$ |
-| $\mathcal L_{1/2}^{\mathrm{kin}}$ | $\sum_i\bar\psi_i\,i\gamma_\mu\partial_\mu\psi_i$ |
+| $\mathcal L_{1/2}^{\mathrm{kin}}$ | $\sum_i\bar\psi_i\,i\mathbf{g}_{\mu}\partial_\mu\psi_i$ |
 | $\mathcal L_{1/2}^{\mathrm{QCD}}$ | gluon vertex |
 | $\mathcal L_{1/2}^{\mathrm{QED}}$ | photon vertex |
 | $\mathcal L_{1/2}^{\mathrm{CCq}}$ | quark charged current |
@@ -225,8 +225,8 @@ $h\bar ff$ couplings, and $\theta_{\mathrm{QCD}}$. Here $f$ runs over charged fe
 $$
 \mathcal L_{\mathrm{em}}
 =-\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
-+\sum_{f\in\mathrm{ch}}\bar\psi_f\,i\gamma_\mu\partial_\mu\psi_f
--e\,\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu A_\mu Q\psi_f
++\sum_{f\in\mathrm{ch}}\bar\psi_f\,i\mathbf{g}_{\mu}\partial_\mu\psi_f
+-e\,\sum_{f\in\mathrm{ch}}\bar\psi_f\mathbf{g}_{\mu} A_\mu Q\psi_f
 -\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f.
 $$
 
@@ -246,8 +246,8 @@ all lepton terms.
 $$
 \mathcal L_{\mathrm{QCD}}
 =-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
-+\sum_q\bar q\,i\gamma_\mu\partial_\mu q
--g_s\,\sum_q\bar q\gamma_\mu\sum_aG_{a,\mu}T_aq
++\sum_q\bar q\,i\mathbf{g}_{\mu}\partial_\mu q
+-g_s\,\sum_q\bar q\mathbf{g}_{\mu}\sum_aG_{a,\mu}T_aq
 -\sum_qm_q\bar qq
 +\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 $$
@@ -270,9 +270,9 @@ $$
 \mathcal L_{\mathrm{QCD+QED}}
 =-\tfrac14\sum_a\sum_{\mu\nu}G_{a,\mu\nu}G_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
-+\sum_{f\in q,\ell_{\mathrm{ch}}}\bar f\,i\gamma_\mu\partial_\mu f
--g_s\,\sum_q\bar q\gamma_\mu\sum_aG_{a,\mu}T_aq
--e\,\sum_{f\in q,\ell_{\mathrm{ch}}}\bar f\gamma_\mu A_\mu Qf
++\sum_{f\in q,\ell_{\mathrm{ch}}}\bar f\,i\mathbf{g}_{\mu}\partial_\mu f
+-g_s\,\sum_q\bar q\mathbf{g}_{\mu}\sum_aG_{a,\mu}T_aq
+-e\,\sum_{f\in q,\ell_{\mathrm{ch}}}\bar f\mathbf{g}_{\mu} A_\mu Qf
 -\sum_{f\in q,\ell_{\mathrm{ch}}}m_f\bar ff
 +\frac{\theta g_s^2}{32\pi^2}\sum_a\sum_{\mu\nu}G_{a,\mu\nu}\tilde G_{a,\mu\nu}.
 $$
@@ -344,8 +344,8 @@ $\theta_{\mathrm{QCD}}$.
 $$
 \mathcal L_{\mathrm{QED}}
 =-\tfrac14\sum_{\mu\nu}F_{\mu\nu}F_{\mu\nu}
-+\bar\psi_e\,i\gamma_\mu\partial_\mu\psi_e
--e\,\bar\psi_e\gamma_\mu A_\mu Q\psi_e
++\bar\psi_e\,i\mathbf{g}_{\mu}\partial_\mu\psi_e
+-e\,\bar\psi_e\mathbf{g}_{\mu} A_\mu Q\psi_e
 -m_e\bar\psi_e\psi_e.
 $$
 
@@ -441,7 +441,7 @@ $$
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu}
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
-+\sum_f\bar\psi_f\left(i\gamma_\mu\partial_\mu-m_f\right)\psi_f
++\sum_f\bar\psi_f\left(i\mathbf{g}_{\mu}\partial_\mu-m_f\right)\psi_f
 +M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu.
 $$
 
@@ -494,7 +494,7 @@ Kept:
 
 $$
 \mathcal L_{\mathrm{Dirac}}
-=\bar\psi_e\left(i\gamma_\mu\partial_\mu-m_e\right)\psi_e.
+=\bar\psi_e\left(i\mathbf{g}_{\mu}\partial_\mu-m_e\right)\psi_e.
 $$
 
 #### Klein–Gordon

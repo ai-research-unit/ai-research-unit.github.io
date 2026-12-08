@@ -335,7 +335,7 @@ Z_{\imath}=\cos\theta_W\,W_{{\imath} 3}-\sin\theta_W\,B_{\imath},\quad A_{\imath
 $$
 
 $$
-\mathcal{L}_Z=\frac{g}{\cos\theta_W}\sum_{f,{\imath}}\varepsilon_{\imath} Z_{\imath}\bar f\gamma_{\imath}\Big[\big(T_{3f}-Q_f\sin^2\theta_W\big)P_L-Q_f\sin^2\theta_W\,P_R\Big]f .
+\mathcal{L}_Z=\frac{g}{\cos\theta_W}\sum_{f,{\imath}}\varepsilon_{\imath} Z_{\imath}\bar f\mathbf{g}_{\imath}\Big[\big(T_{3f}-Q_f\sin^2\theta_W\big)P_L-Q_f\sin^2\theta_W\,P_R\Big]f .
 $$
 
 **The non-trivial claim.** Three things the algebra supplies and two it does not. Supplied: the carrier of the massive vector as an element of $\mathbb{B}_{\Xi_{\mathrm{Hig}}}$; the three polarisations and the Proca equation; the **charge eigenvalues $\pm1$ of the charged $W$, as the eigenvalues of the adjoint action of the Cartan generator** $\tfrac12\mathrm{ad}_{i\vec e_z}$ on $\vec e_x\pm i\vec e_y$; and the self-couplings, whose structure constants are the quaternion commutator's, read off rather than inserted. The cubic and quartic vertices are the adjoint action written as a vertex, and the **abelian factor does not self-couple** because the central direction has vanishing structure constants — the algebra's own statement of what "abelian" means. Not supplied: the $W$ mass (imported with the factor $\tfrac12$ that is the scalar's isospin) and the chiral coupling.
@@ -349,7 +349,7 @@ $$
 **The contact interaction, whose shape is exact and whose strength is not.**
 
 $$
-J^{+}_{\imath}=\tilde{\Xi}_{\mathrm u}^{\dagger}iR_{\vec e_x}\,\gamma_{\imath}(1-\gamma_5)\tilde{\Xi}_{\mathrm d},
+J^{+}_{\imath}=\tilde{\Xi}_{\mathrm u}^{\dagger}iR_{\vec e_x}\,\mathbf{g}_{\imath}(1-\mathsf{V}_{\mathrm{vol}})\tilde{\Xi}_{\mathrm d},
 \qquad
 \mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J^{+}_{\imath} J^{-}_{\imath},\qquad \frac{G_{\mathrm F}}{\sqrt2}=\frac{g^2}{8M_W^2},
 $$

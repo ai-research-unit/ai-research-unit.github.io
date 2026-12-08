@@ -306,31 +306,31 @@ of the $\mathrm{SU}(5)$ subgroup, with dimensions $1+5+10=16$, and confirms that
 
 ### The Spinor Ladder
 
-**Every rung has a spinor, and its dimension is a power of two.** The Clifford algebra of $\mathbb{R}^{n}$ has a representation on $\mathbb{C}^{2^{\lfloor n/2\rfloor}}$, and the verification constructs the gamma matrices for $n=2$ to $n=11$ and confirms both the algebra and the dimension.
+**Every rung has a spinor, and its dimension is a power of two.** The Clifford algebra of $\mathbb{R}^{n}$ has a representation on $\mathbb{C}^{2^{\lfloor n/2\rfloor}}$, and the verification constructs the matrix representatives $\mathbf{g}_{\imath}$ for $n=2$ to $n=11$ and confirms both the algebra and the dimension.
 
 | $n$ | Dirac spinor $\dim_{\mathbb{C}}$ | the physics |
 |---|---|---|
 | $2$ | $2$ | one Dirac fermion in two dimensions |
 | $3$ | $2$ | the non-relativistic spinor, $\mathrm{SU}(2)$ |
 | $4$ | $4$ | the Dirac spinor, two Weyl spinors of dimension $2$ |
-| $5$ | $4$ | the same spinor with a fifth gamma, the domain wall |
+| $5$ | $4$ | the same spinor with a fifth frame basis operator, the domain wall |
 | $6$ | $8$ | two Weyl spinors of dimension $4$, the $4$ of $\mathrm{SU}(4)$ |
 | $7$ | $8$ | the spinor of $G_{2}$ and the octonionic line |
 | $8$ | $16$ | one Majorana–Weyl spinor of dimension $16$ |
 | $10$ | $32$ | the $16$ of $\mathrm{SO}(10)$, one generation |
 | $11$ | $32$ | the gravitino of eleven-dimensional supergravity |
 
-**The chirality of the even rungs.** For even $n$ the product of all gamma matrices is a chirality operator up to a phase, and the verification confirms that its square is $+1$ when $n\equiv0\pmod 4$ and $-1$ when $n\equiv2\pmod 4$, which is why the four-dimensional $\gamma_{5}$ needs the factor $i$. The verification also confirms $\gamma_{5}^{2}=1$, $\{\gamma_{5},\gamma^{{\imath}}\}=0$, $\operatorname{tr}\gamma_{5}=0$ and that the projector $P_{L}$ has rank $2$ on the four-dimensional spinor space. That rank is the dimension of the Weyl spinor, and it is the number of independent chiral components of the electron.
+**The chirality of the even rungs.** For even $n$ the product of all $\mathbf{g}_{\imath}$ is a chirality operator up to a phase, and the verification confirms that its square is $+1$ when $n\equiv0\pmod 4$ and $-1$ when $n\equiv2\pmod 4$, which is why the four-dimensional $\mathsf{V}_{\mathrm{vol}}$ needs the factor $i$. The verification also confirms $\mathsf{V}_{\mathrm{vol}}^{2}=1$, $\{\mathsf{V}_{\mathrm{vol}},\mathbf{g}_{\imath}\}=0$, $\operatorname{tr}\mathsf{V}_{\mathrm{vol}}=0$ and that the projector $P_{L}$ has rank $2$ on the four-dimensional spinor space. That rank is the dimension of the Weyl spinor, and it is the number of independent chiral components of the electron.
 
 **The Lorentz action.** The spinor generator is
 
 $$
 S(\omega)=\exp\Bigl(\tfrac{i}{4}\omega_{{\imath}{\jmath}}\sigma^{{\imath}{\jmath}}\Bigr),
 \qquad
-\sigma^{{\imath}{\jmath}}=\tfrac{i}{2}[\gamma^{{\imath}},\gamma^{{\jmath}}],
+\sigma^{{\imath}{\jmath}}=\tfrac{i}{2}[\mathbf{g}_{\imath},\mathbf{g}_{\jmath}],
 $$
 
-and the verification confirms on forty random $\omega$ that $S\gamma^{{\imath}}S^{-1}=\Lambda^{{\imath}}{}_{{\jmath}}\gamma^{{\jmath}}$ with $\Lambda=\exp(\eta\omega)$, at $9\times10^{-15}$. This is the statement that a spinor transforms under the Lorentz group through the cover, and the sign convention that makes it work is the one recorded here. The corpus records the construction in *The Spinor Representation of the Lorentz Group in Biquaternionic Form* and *The Spinor Module in Biquaternionic Form and Its Lorentz Action*.
+and the verification confirms on forty random $\omega$ that $S\mathbf{g}_{\imath}S^{-1}=\Lambda^{{\imath}}{}_{{\jmath}}\mathbf{g}_{\jmath}$ with $\Lambda=\exp(\eta\omega)$, at $9\times10^{-15}$. This is the statement that a spinor transforms under the Lorentz group through the cover, and the sign convention that makes it work is the one recorded here. The corpus records the construction in *The Spinor Representation of the Lorentz Group in Biquaternionic Form* and *The Spinor Module in Biquaternionic Form and Its Lorentz Action*.
 
 **Why the rung is the right object and not a convenience.** The spinor is not an optional extra attached to the rotation group. It is the representation of the Clifford algebra, and the Clifford algebra is what the rotation group's *square root* looks like. The Dirac operator is a square root of the Laplacian for exactly this reason, and the corpus records that identity in *Klein–Gordon from the Dirac Square in Biquaternionic Form*. A theory of a spinor is a theory of the square root of the geometry, and the dimension of the spinor is the size of that root.
 
@@ -374,14 +374,14 @@ and the verification confirms on forty random $\omega$ that $S\gamma^{{\imath}}S
 
 ## Verification
 
-The script constructs the spin generators from the raising and lowering operators, the gamma matrices by the iterative tensor construction, the Gell-Mann matrices from the standard list, and the instanton profile from the quaternionic unit vector. All arithmetic is in double precision.
+The script constructs the spin generators from the raising and lowering operators, the matrix representatives $\mathbf{g}_{\imath}$ by the iterative tensor construction, the Gell-Mann matrices from the standard list, and the instanton profile from the quaternionic unit vector. All arithmetic is in double precision.
 
 | check | result |
 |---|---|
 | $\exp(-2\pi i\,n\cdot J)=(-1)^{2j}\mathrm I$ for $j=0,\tfrac12,\dots,3$ | defect from $0$ to $1.5\times10^{-14}$ |
 | spinor rotation $\exp(-2\pi i n\cdot\sigma/2)$ and $\exp(-4\pi i n\cdot\sigma/2)$ | $-\mathrm I$ to $1.2\times10^{-16}$, $+\mathrm I$ to $2.4\times10^{-16}$ |
-| $S\gamma^{{\imath}}S^{-1}=\Lambda^{{\imath}}{}_{{\jmath}}\gamma^{{\jmath}}$, forty random $\omega$ | $8.9\times10^{-15}$ |
-| $\gamma_{5}^{2}=1$, $\{\gamma_{5},\gamma^{{\imath}}\}=0$, $\operatorname{tr}\gamma_{5}=0$, $\operatorname{rank}P_{L}=2$ | exact, exact, exact, $2$ |
+| $S\mathbf{g}_{\imath}S^{-1}=\Lambda^{{\imath}}{}_{{\jmath}}\mathbf{g}_{\jmath}$, forty random $\omega$ | $8.9\times10^{-15}$ |
+| $\mathsf{V}_{\mathrm{vol}}^{2}=1$, $\{\mathsf{V}_{\mathrm{vol}},\mathbf{g}_{\imath}\}=0$, $\operatorname{tr}\mathsf{V}_{\mathrm{vol}}=0$, $\operatorname{rank}P_{L}=2$ | exact, exact, exact, $2$ |
 | Clifford algebra and $\dim=2^{\lfloor n/2\rfloor}$, $n=2,\dots,11$ | algebra exact, dimensions as tabled |
 | chirality square $+1$ for $n=0\bmod4$ and $-1$ for $n=2\bmod4$ | exact |
 | hydrogen level $n$: $\sum_{l<n}(2l+1)=n^{2}=\dim(j,j)$ | agrees for $n\le6$ |
@@ -405,7 +405,7 @@ The script constructs the spin generators from the raising and lowering operator
 | $\sigma_{a}$ | the Pauli matrices, the $j=\tfrac12$ generators |
 | $S(\omega)$ | the spinor representative of the Lorentz transformation $\Lambda(\omega)$ |
 | $\sigma^{{\imath}{\jmath}}$ | the Lorentz generators in the spinor representation |
-| $\gamma_{5}$ | the chirality operator, $i\gamma^{0}\gamma^{1}\gamma^{2}\gamma^{3}$ in four dimensions |
+| $\mathsf{V}_{\mathrm{vol}}$ | the chirality operator, $i\mathbf{g}_{0}\mathbf{g}_{1}\mathbf{g}_{2}\mathbf{g}_{3}$ in four dimensions |
 | $\eta^{a}_{{\imath}{\jmath}}$, $\bar\eta^{a}_{{\imath}{\jmath}}$ | the self-dual and anti-self-dual 't Hooft symbols |
 | $Q$ | the instanton number, $\frac{1}{32\pi^{2}}\int\operatorname{tr}F\tilde F$ |
 | $E_{n}$ | the hydrogen energy, $-4.44\times10^{-28}/n^{2}$ |

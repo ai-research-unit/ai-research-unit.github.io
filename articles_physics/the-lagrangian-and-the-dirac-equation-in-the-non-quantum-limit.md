@@ -153,7 +153,7 @@ $$
 \tilde A_\Phi=\tilde A_{\imath}\,\mathrm{d}R^{\imath},
 $$
 
-with $ϙ$ the field's charge, $ϙ=-e$ for the electron. The rotor's term is untouched, because the rotor's bracket is a real vector part and the connection is central; the potential $U$ is untouched, because the mass function knows nothing of the connection. **One shift, one place, and the rest of the display stands.**
+with $ϙ$ the coupling in the operator's sign — the kinetic momentum is $\vec\pi+ϙ\vec A$ — the opposite letter to *Relativistic Mechanics from the Dirac Wave*'s $\vec p-ϙ\vec A$. The rotor's term is untouched, because the rotor's bracket is a real vector part and the connection is central; the potential $U$ is untouched, because the mass function knows nothing of the connection. **One shift, one place, and the rest of the display stands.**
 
 ### What the Shift Leaves Alone
 

@@ -11,7 +11,7 @@ every vertex deleted:
 
 $$-\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}-\tfrac14F_{\mu\nu}F_{\mu\nu}-\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}+m_W^2W^+_\mu W^-_\mu+\tfrac12m_Z^2Z_\mu Z_\mu
-+\sum_{f=1}^{12}\bar\psi_f(i\gamma_\mu\partial_\mu-m_f)\psi_f
++\sum_{f=1}^{12}\bar\psi_f(i\mathbf{g}_{\mu}\partial_\mu-m_f)\psi_f
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2$$
 
 Twenty-nine rows, no vertex, five blocks folded to four, ten parameters: the nine charged-fermion masses and $m_h$.

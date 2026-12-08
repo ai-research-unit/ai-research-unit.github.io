@@ -461,7 +461,7 @@ $$
 
 that is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}_{R}=0$ and $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}_{L}=0$. Each part obeys the Klein–Gordon equation on its own, with the same second-order operator.
 
-The symbol. On a plane wave the gradient acts as left multiplication by the wave element, $\tilde\nabla_\Phi\mapsto 2\pi i\tilde\Upsilon_{\Phi}$ with $h\,\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=i(E)e_t+\vec p$, so that $-h^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=E^{2}-\lvert\vec p\rvert^{2}=-N$, the four-momentum being $p_0=E$. The symbol of the two equations is the two lines with each gradient read at its plane-wave value and the common factor $2\pi$ divided out,
+The symbol. On a plane wave the gradient acts as left multiplication by the wave element, $\tilde\nabla_\Phi\mapsto 2\pi i\tilde\Upsilon_{\Phi}$ with $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=i(E)e_t+\vec p$, so that $-\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=E^{2}-\lvert\vec p\rvert^{2}=-N$, the four-momentum being $p_0=E$. The symbol of the two equations is the two lines with each gradient read at its plane-wave value and the common factor $2\pi$ divided out,
 
 $$
 i\tilde\Upsilon_{\Phi}\,w_R=\nu_m\,w_L,

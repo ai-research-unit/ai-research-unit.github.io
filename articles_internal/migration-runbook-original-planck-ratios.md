@@ -34,8 +34,8 @@ because the letters are the evidence it classifies a page by.
 
 | # | remaining | size today | what it needs |
 |---|---|---|---|
-| 1 | **the letter $c$, page by page** | 135 open files / 450 working sites | a sentence per page: the letter is the vacuum anchor and goes, or it is a name and is named where it is used. No rule reaches the `$c=1$` pages or the symbol-table cells |
-| 2 | **the mass shell and the action constant still printed** | 25 files / 63 lines in scope; 6 of them published | a read of the file, because **no instrument sees it** (§*The residual no instrument reads*) |
+| 1 | **the letter $c$, page by page** | 141 open files / 460 working sites (2026-12-08, digest `2c5dcd49340e`); the five archive drafts that carried a printed $c$ are converted and were never *in* this queue | a sentence per page: the letter is the vacuum anchor and goes, or it is a name and is named where it is used. No rule reaches the `$c=1$` pages or the symbol-table cells. The archive drafts were read outside the queue because the $c(M)$ appendix classifies each of them `name` — a page is filed by one letter of its appendix, and the queue could not have found them |
+| 2 | **the mass shell and the action constant still printed** | 12 mass-shell sites in 5 files, every one read and kept: 4 on the units note that quotes what it argues against, 4 on the medium page, 3 on the Maxwell dispersion box, 1 on the one-electron transcription (2026-12-08, the same five shapes as the count above); 5 archive drafts converted on the pass | a read of the file, because **no instrument sees it** (§*The residual no instrument reads*). The shape `mc^2` is invisible to a scan that excludes a `c` preceded by a letter — the same blind spot as `\textmu`, found again |
 | 3 | **the `mixed` rows** | 609, review-level | a reader's pass, last and not first. `mixed` fires on every table of exponents; it is where a surviving count of an old unit hides |
 | 4 | **the tooling and the reports** | `migration_convert.py`, `migration-reports/` | a decision, not a task: `git add -f` them, or accept that a clone cannot reproduce these numbers (§*Commit*) |
 | — | ~~the three subject pairs~~ | closed 2026-12-07 | all six files pass the sweep; the open question is whether the author accepts the rewritten theses (§*Three pairs that are not migration work*) |
@@ -994,32 +994,56 @@ old numeral, searched for after the units are gone, in every form it was printed
 read once by hand after the instruments print zero.
 
 
-## The residual no instrument reads
+## The residual no instrument reads — audited and partly converted, 2026-12-08
 
-**Audited 2026-12-08, and it is the reason a zero on all four instruments is not a finished corpus.** Two shapes survive
-every detector, because `c` is in the sweep's `AUX` set and `h` is caught only in the one action position the pattern
-names. Both are the Core Operation unperformed: a factor of a constant that is one, printed.
+**A zero on all four instruments is not a finished corpus.** Two shapes survive every detector, because `c` is in the
+sweep's `AUX` set and `h` is caught only in the one action position the pattern names. Both are the Core Operation
+unperformed: a factor of a constant that is one, printed. The census role excuses both, and the role is a *page*
+verdict while the two shapes are *site* facts.
 
-| what is printed | where | why nothing caught it |
+**Eight pages were read and converted in this pass.** Each was edited at the site and re-run; all eight pass with
+`0 hard, 0 review`, and none carries the shape afterwards.
+
+| page | what was printed | what it reads now |
 |---|---|---|
-| $\tfrac{\omega^{2}}{c^{2}}=\tfrac{(2\pi)^{2}E^{2}}{h^{2}}-4\pi^{2}\nu_m^{2}\iff E^{2}=p^{2}c^{2}+m^{2}c^{4}$, boxed | `maxwells-equations-in-the-biquaternionic-formulation`, §*The Dirac Equation Is the Maxwell Equation with a Mass* | `c` is AUX; `h` sits in a fraction and is not the action shape; the page is `medium`, so its role excuses the page |
-| $\alpha^{2}=\tfrac{(2\pi)^{2}E^{2}}{h^{2}}-4\pi^{2}\nu_m^{2}$ | the same section, one paragraph above | as above |
-| $h\,\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$, $-h^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=E^{2}-\lvert\vec p\rvert^{2}$ | `operator-and-calculus-conventions`, the symbol paragraph | `h` multiplied by an element, not written as an action |
-| $\int\tfrac{d^{4}p}{h^{4}}\bigl(\omega^{2}-\tfrac{(2\pi)^{2}\vec p^{2}}{h^{2}}-4\pi^{2}\nu_m^{2}\bigr)G$ | `the-klein-gordon-propagator-and-its-greens-functions-in-biquaternionic-form` | `h` in the measure and the denominator |
-| $\tilde W_{\imath}=h\,\tilde P_{\imath}$ | `p-t-and-the-representation-labels` | the same |
-| $M_A^{2}=\tfrac{(2\pi)^{2}ϙ^{2}v^{2}}{h^{2}}$ | `the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form`, quoted | the same |
-| $\epsilon=nmc^{2}$ | `the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule`, the sound-speed paragraph | the rest energy written with the letter; `c` is AUX |
+| `maxwells-equations-in-the-biquaternionic-formulation` | $\alpha^{2}=\tfrac{(2\pi)^{2}E^{2}}{h^{2}}-4\pi^{2}\nu_m^{2}$ and the boxed same with $\omega^{2}/c^{2}$ on the left | $\alpha^{2}=(2\pi)^{2}E^{2}-4\pi^{2}\nu_m^{2}$ and the boxed same. The $c$ stays: the page declares $c=1/\sqrt{\epsilon\mu}$ at line 12 and this section is a medium section, the vacuum limit being §*The Vacuum Limit* |
+| `operator-and-calculus-conventions` | $h\,\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$, $-h^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=E^{2}-\lvert\vec p\rvert^{2}$ | $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$, $-\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=E^{2}-\lvert\vec p\rvert^{2}$ |
+| `the-klein-gordon-propagator-and-its-greens-functions-in-biquaternionic-form` | $\int\tfrac{d^{4}p}{h^{4}}\bigl(\omega^{2}-\tfrac{(2\pi)^{2}\vec p^{2}}{h^{2}}-4\pi^{2}\nu_m^{2}\bigr)G$, and two more $d^{4}p/h^{4}$ measures | $\int d^{4}p\,(\omega^{2}-(2\pi)^{2}\vec p^{2}-4\pi^{2}\nu_m^{2})G$, and $\int d^{4}p$ at the two others. All three were done: one measure converted and two left is the half-page the freeze exists to prevent |
+| `the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule` | $\epsilon=nmc^{2}$ | $\epsilon=nm$ — and it is what makes the next clause true, since $\mathrm dp/\mathrm d\epsilon=v_F^{2}/3$ follows from $p=\tfrac15nmv_F^{2}$ only with $\epsilon=nm$ |
+| `exercise-chirality-and-the-weyl-spinors` | $\nu_m=mc$, $iE/c\,e_t$, $-E^{2}/c^{2}+\vec p^{2}=-m^{2}c^{2}$, $E^{2}=\vec p^{2}c^{2}+m^{2}c^{4}$, $\nu_t^{\prime}=E/c$ | $\nu_m=m$, $iE\,e_t$, $-E^{2}+\vec p^{2}=-m^{2}$, $E^{2}=\vec p^{2}+m^{2}$, $\nu_t^{\prime}=E$. The $c(M)$ coefficient matrix and the $\gamma_c$, $S_{cd}$ indices keep their letter: a name and an index, not the speed |
+| `the-path-integral-in-biquaternionic-form_simplified` | $h$ and $c$ in the symbol list, $h\operatorname{Sc}(\dots)$, $\varepsilon V/mc^{2}$, $\nu_m=mc$, durations $\varepsilon/c$, $r_t^{\prime}\mapsto-ic\tau$, $(ir_t^{\prime},\dots)\mapsto(c\tau,\dots)$, the limit $h\to0$, $c=1/\sqrt{\epsilon\mu}$ in the open list | the two symbols gone from the list, $\operatorname{Sc}(\dots)$, $\varepsilon V/m$, $\nu_m=m$, the lengths *are* the durations, $r_t^{\prime}\mapsto-i\tau$, $(ir_t^{\prime},\dots)\mapsto(\tau,\dots)$, the limit of large action $S\gg1$, and the speed $1/\sqrt{\epsilon\mu}$ as a value |
+| `the-relativistic-particle-in-an-external-field-in-biquaternionic-form_simplified` | $\tilde V_\Phi=\gamma(ice_t+\vec v)$, $\xi=a'_tc$, $\vec v=\vec pc^{2}/E$ | $\gamma(ie_t+\vec v)$, $\xi=a'_t$, $\vec v=\vec p/E$ |
+| `the-relativistic-particle-in-biquaternionic-form_simplified` (Standard Model Approximations) | $E=\gamma mc^{2}$ twice, $\mathrm{Lag}=-mc^{2}/\gamma$ | $E=\gamma m$, $\mathrm{Lag}=-m/\gamma$ |
 
-**Counted whole, the shape is not rare.** Twenty-five files in the scope print a mass shell in the old form — $mc^{2}$,
-$p^{2}c^{2}+m^{2}c^{4}$, $E=\gamma mc^{2}$ — in 63 lines: 15 in `articles_internal/archives/` (the relativistic particle,
-the hydrogen atom, zitterbewegung, Thomson and Compton, the Dirac path integral), 3 published (`maxwells-equations…`,
-`the-electrodynamic-fluid…`, and one more), 1 internal, and 6 audits that quote the old form on purpose. Eighteen are
-`medium`, `name` or `exempt` pages, which is how they pass: **the role is a page verdict, and the mass shell is not the
-job the verdict was made for.**
+**Two of the audit's own findings were wrong, and the reading is what showed it.**
 
-**The detector that would see it is one line and has not been written:** a mass in the same product as the letter
-($m\,c$, $mc^{2}$, $p^{2}c^{2}+m^{2}c^{4}$), reported per site and not per page. Until it exists, item 2 of §*What
-remains* is a read and not a gate.
+- `p-t-and-the-representation-labels` prints $\tilde W_{\imath}=h\,\tilde P_{\imath}$ and then says *"$h$ is the
+  helicity"*. The letter is a name here; the pattern saw the action constant. **Not a site.**
+- `the-effective-potential-and-the-coleman-weinberg-mechanism…` quotes $M_A^{2}=\tfrac{(2\pi)^{2}ϙ^{2}v^{2}}{h^{2}}$ and
+  calls it the same statement as $M_A^{2}=2ϙ^{2}\rho$ with $\rho=v^{2}/2$. The two differ by $4\pi^{2}$ unless the
+  companion's $ϙ$ carries a $2\pi$, and that convention is not on the page. **Left standing, and it is item 3 below.**
+
+**What remains, measured on 2026-12-08 after the eight conversions.**
+
+| class | size | what it needs |
+|---|---|---|
+| **the mass shell in an archive draft** | **closed 2026-12-08.** 5 of the 7 drafts converted together with their $c$ (the hydrogen atom, the relativistic particle, Thomson and Compton, zitterbewegung, the external field *simplified*); 2 kept with a reason — the external-field parent is a medium page that declares $c=1/\sqrt{\epsilon\mu}$ and keeps $-m^2c^2$ as the published *Lorentz Force* article does, and the biquaternion one-electron atom is an entrywise comparison of a source's printed system. 12 mass-shell sites remain in 5 files, all read: 4 on the units note that quotes what it argues against, 4 on the external-field parent, 3 on the Maxwell dispersion box, 1 on the one-electron transcription | a reader, not a pattern: $mc^2$ is invisible to a scan whose `c` must not follow a letter, which is how it survived the pass that converted $E=\gamma mc^2$ beside it |
+| **the letter $c$ in those same drafts** | **closed on the same pass:** 216 sites read — the relativistic particle (56), the external field (51), Thomson and Compton (41), zitterbewegung (33), the hydrogen atom (28), the biquaternion one-electron atom (7). 5 drafts converted, 2 declared. The census never listed them in `open`: the $c(M)$ appendix that four of them carry files each as `name`, and the symbol-table row for $c=1/\sqrt{\epsilon\mu}$ that the others inherit files them `medium` — the first row false for a free particle in vacuum, the second true only of the one medium page | the page, always. A file is filed by one letter of its appendix, and that letter is not the one the page is about |
+| **$h$ printed as the action constant** | 139 sites in 73 files by the pattern ($d^{4}p/h^{4}$, $\dots/h^{2}$, $h\,\tilde\Upsilon$), of which the scanned sample is mostly the Fourier measure of the propagator and the Fourier-transform series | a classification first, because the same pattern also fires on $h$ the Higgs field, $h_{\imath\jmath}$ the graviton perturbation, $h$ the helicity, and $h\,n$ in the Planck and Boltzmann rows. The measure $d^{4}p/h^{4}$ is $d^{4}\nu$ and is the largest clean block |
+| **the D6 page** | `vacuum-value-normalization-energy-mass-wave-number-and-length`, 4 sites | nothing: the page's thesis is that no constant is set to one. It is a competing convention and belongs in §*D6*, not in this queue |
+| **the six audits** | `audit-h`, `audit-hm`, `audit-k`, `audit-SI-progress`, `dimensional-sweep-words-5`, `audit-lagrangian-existence` | nothing: a record quotes the text it was written against |
+
+**The instruments still cannot see either class**, and no detector is proposed here for the reason the freeze gives: a
+pattern that reads $m\,c$ also reads $m_h\,c$, and a pattern that reads $h^{2}$ in a denominator also reads the Higgs
+mass. What closed the eight pages was a reader with the page open, which is the only method this file has ever
+recorded as working.
+
+**Corpus state at this audit** (2026-12-08, digest `2c5dcd49340e`): 2 892 pages, 34 exempt, `word` 8, `mixed` 592,
+`angle` 77, and **two pages failing on `markup` alone** — `the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon`
+and its `_simplified` twin, 16 and 8 hard hits, odd `$` in prose. Broken delimiters from an edit in the tree, not from
+either class here; left alone because the file was being written while it was read. The census reads 141 `open` files /
+460 working sites, `medium` 218, `name` 539, `ghost` 58, `field` 45, `record` 41 — and the eight conversions of this
+pass moved letters between those buckets without moving `open` by one, which is the census's own warning about itself.
 
 ## The nine defects, and none of them was visible to an instrument
 

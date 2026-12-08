@@ -185,9 +185,9 @@ operators, and four more that violate baryon number. With three generations the 
 
 | class | examples | what it does |
 |---|---|---|
-| four-fermion, charged | $(\bar q\gamma q)(\bar q\gamma q)$ | contact interactions, proton decay (with leptons) |
+| four-fermion, charged | $(\bar q\mathbf{g}_{\mu} q)(\bar q\mathbf{g}_{\mu} q)$ | contact interactions, proton decay (with leptons) |
 | four-fermion, neutral | $(\bar\ell\gamma\ell)(\bar\ell\gamma\ell)$ | compositeness bounds |
-| dipoles | $\bar q\sigma_{\mu\nu}q\,G^{\mu\nu}$, $\bar\ell\sigma_{\mu\nu}\ell\,B^{\mu\nu}$ | anomalous moments, electric dipole moments |
+| dipoles | $\bar qS_{\mu\nu}q\,G^{\mu\nu}$, $\bar\ellS_{\mu\nu}\ell\,B^{\mu\nu}$ | anomalous moments, electric dipole moments |
 | Higgs–gauge | $H^\dagger H\,B_{\mu\nu}B^{\mu\nu}$ | shifts $h\to\gamma\gamma$, $h\to ZZ$ |
 | Higgs–fermion | $H^\dagger H\,\bar L H e_R$ | shifts Yukawa couplings |
 | pure Higgs | $\left(H^\dagger H\right)^{3}$ | shifts the trilinear and quartic |
@@ -490,7 +490,7 @@ quadratic: a factor ten in precision is a factor three in $\Lambda$.
 
 ### 8.11 The neutron electric dipole moment, $d=6$
 
-The chromo-electric dipole operator $\bar q\sigma_{\mu\nu}q\,G^{\mu\nu}$ contributes to $d_n$ at the scale
+The chromo-electric dipole operator $\bar qS_{\mu\nu}q\,G^{\mu\nu}$ contributes to $d_n$ at the scale
 $e m_q/\Lambda^{2}$ times a QCD matrix element. The bound $d_n<4.44\times10^{6}\,e$ puts $\Lambda$ in
 the few-TeV range for a coefficient of order one.
 

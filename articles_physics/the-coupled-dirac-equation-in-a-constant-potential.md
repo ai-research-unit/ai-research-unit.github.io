@@ -42,7 +42,7 @@ The algebra, the free pair and $\nu_m$ are the free article's; the covariant der
 
 **The potential.** The connection is the Maxwell biquaternion with a real scalar potential and a real vector potential, $\tilde A_\Phi=i\,a_te_t+\vec A$ with $a_t$ and $\vec A$ real — the Maxwell article's $A_0=i\,a'_t$ with $a'_t=\xi_{\mathrm{scp}}/c$. It lies in the material sector, $ϙ\tilde A_\Phi$ carries the units of a wavevector, and $ϙ a_t$ is therefore an energy shift with no convention of its own.
 
-**The charge, and the sign the corpus carries twice.** $ϙ$ is the field's charge, $ϙ=-e$ for the electron. *Relativistic Mechanics from the Dirac Wave* writes the mechanical momentum as $\vec p-ϙ\vec A$ and the force as $+ϙ(\vec E+\vec v\times\vec B)$; both are the statements below under $ϙ\mapsto-ϙ$, where the mechanical momentum is $\vec\pi+ϙ\vec A$ and the force $-ϙ(\vec E+\vec v\times\vec B)$. The two articles differ in the sign attached to the coupling and in nothing else; this one keeps the operator's sign, because that is the sign the covariant derivative fixes.
+**The charge, and the sign the corpus carries twice.** $ϙ$ is the coupling; in this article's letters the kinetic momentum is $\vec\pi+ϙ\vec A$ and the force is $-ϙ(\vec E+\vec v\times\vec B)$, because those are what the covariant derivative fixes. *The Electron in Biquaternionic Form* and *Relativistic Mechanics from the Dirac Wave* write the mechanical momentum as $\vec p-ϙ\vec A$ and the force as $+ϙ(\vec E+\vec v\times\vec B)$, with $ϙ=-e$ for the electron. The two are one law with the sign of $ϙ$ reversed; this article keeps the operator's sign, because that is the sign the covariant derivative fixes.
 
 Units are the free article's: $c=1$, and a time is a length.
 
