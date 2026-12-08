@@ -1,7 +1,7 @@
 # __Migration to Original Planck Ratios: The Runbook__
 
-**This file is the procedure, the decisions and the traps. It is not a log.** The dated, pass-by-pass record — 31
-pass sections, 107 commits, every queue as it was measured — is in
+**This file is the procedure, the decisions and the traps. It is not a log.** The dated, pass-by-pass record — 29
+sections, 19 of them passes, every queue as it was measured — is in
 `migration-runbook-original-planck-ratios-history.md`, beside this file and out of every scanner's scope by the same
 `migration-` name this file carries. A **status** number here is a reading with a date, a command and a digest;
 the numbers inside the rules are definitions and worked examples, and they do not move. Where a § named here is not in
