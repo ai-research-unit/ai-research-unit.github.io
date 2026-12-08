@@ -79,7 +79,7 @@
 <p><strong>The theorem is universal; the columns are not.</strong> The identity behind every display below — the current's divergence is the field equation contracted with the symmetry variation — holds for any carrier, and what the rung fixes is the <em>pairing</em> the current is read with: the Hermitian form for the complex scalar, the spinor bilinear for the Dirac field, the weighted vector sum for the Proca field, the trace for the matrix rung. <strong>Two columns are worked here, the scalar and the Dirac; the other three are named in <a href="the-lagrangian-of-a-model-four-declarations-fix-one-density.html">The Rung Dictionary</a> and computed in their band articles</strong>, and a reader who needs them should not read a scalar display as a general one — the order of the factors in the bilinear is what changes, and at a rung whose values do not commute it changes the current.</p>
 <p>The two ends of the theorem are both already in the read list. <em>Relativistic Mechanics in Biquaternionic Form</em> gives the free-particle action</p>
 <p>$$
-S = -mc\int\sqrt{-\,d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}},
+S = -m\int\sqrt{-\,d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}},
 $$</p>
 <p>whose integrand is built from the biquaternion norm of the displacement biquaternion, and it gives the conservation of the four-current in the framework form $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}) = 0$. This article joins the two ends: it derives the current from the symmetry of the action, for the two kinds of symmetry the framework contains.</p>
 <p><strong>Two kinds of symmetry.</strong> A relativistic action has</p>
@@ -134,7 +134,7 @@ $$</p>
 <p><strong>The sectors.</strong> $\mathbb{B}_{\Phi}$ is the $\flat$-fixed space, the <strong>material</strong> sector, which holds the four-vectors, $\tilde R_\Phi=ir'_t\,e_t+\vec r$ with $r'_t$ and $\vec r$ real. $\mathbb{B}_{\Psi}$ is the $*$-fixed space, the <strong>informational</strong> sector. $\mathbb{B}_{C}=\mathrm{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre, and a field in it is $\tilde\Xi=\xi_{\mathrm{scl}}e_t$.</p>
 <p><strong>The coordinates and the operators.</strong> $R_t=ir'_t$, so $\partial/\partial R_t=-i\,\partial/\partial r'_t$; the gradient is $\tilde\nabla_\Phi=\sum_{\imath}e_{\imath}\partial/\partial R_{\imath}$ and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^{2}/\partial{r'_t}^{2}$, where $\Delta_\Phi=\sum_{\imath\in\{x,y,z\}}\partial^{2}/\partial R_{\imath}^{2}$. <strong>The temporal derivative is not a real operator</strong>, so $\partial(\xi^{*})/\partial R_t$ is $+i$ times the conjugate of $\partial\xi/\partial R_t$ and not $-i$; every time component below uses the derivative acting on the function it is written on, never the conjugate of a derivative.</p>
 <p><strong>The pairings.</strong> $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)$, the bilinear form, complex and indefinite of realified inertia $(4,4)$; $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$, the Hermitian form, real and positive definite of realified inertia $(8,0)$. The field Lagrangian uses the second.</p>
-<p><strong>The units.</strong> $m$ a mass, $c$ the speed of light in the medium ($c_0$ in vacuum), $\vec v$ a particle or frame velocity, $d^{4}r=dr'_t\,dx\,dy\,dz$. The mass enters as an inverse length, the <strong>mass parameter</strong> $m_0:=mc$, whose square carries the dimensions of $\Box_\Phi$, and the <strong>mass wave number</strong> is $\nu_m:=m_0/(2\pi)$.</p>
+<p><strong>The units.</strong> $m$ a mass, $c$ the speed of light in the medium ($c_0$ in vacuum), $\vec v$ a particle or frame velocity, $d^{4}r=dr'_t\,dx\,dy\,dz$. The mass enters as an inverse length, the <strong>mass parameter</strong> $m_0:=m$, whose square carries the dimensions of $\Box_\Phi$, and the <strong>mass wave number</strong> is $\nu_m:=m_0/(2\pi)$.</p>
 <p><strong>The plane wave.</strong> $\theta_{\mathrm{pwp}}=\omega r'_t/c-2\pi\vec\nu_\Phi\cdot\vec r\in\mathbb{R}$ and $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$, with $\omega$ an angular frequency and $\vec\nu_\Phi$ a spatial wave number. With $\tilde P_{\Phi}=i\frac{\omega}{c}e_t+2\pi\vec\nu_\Phi$ this is $\tilde\Xi\propto\exp(-i\theta_{\mathrm{pwp}})=\exp(i\,\mathrm{Sc}(\tilde P_{\Phi}\tilde R_\Phi^{\natural}))$, and the mass shell is $\omega^{2}=c^{2}4\pi^{2}\vec\nu_\Phi^{2}+m_0^{2}c^{2}$.</p>
 <p><strong>The one sign that matters.</strong> Three objects carry a common overall sign, and the choice is fixed by the positivity of the energy density, not by convenience:</p>
 <div class="table-scroll"><table>
@@ -174,7 +174,7 @@ with the uniform $+$ in the $Q$ frame, which is what makes its temporal term neg
 <h3 id="the-particle">The Particle</h3>
 <p>The free relativistic particle of rest mass $m$ has the action</p>
 <p>$$
-S[\tilde R_\Phi] = -mc\int\sqrt{-\,d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}},
+S[\tilde R_\Phi] = -m\int\sqrt{-\,d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}},
 \qquad d\tilde R_\Phi = ic\,dr'_t\,e_t + d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\in\mathbb{B}_{\Phi} .
 $$</p>
 <p>Because $d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural} = -d{r'_{t}}^2 +dr_x^2+dr_y^2+dr_z^2 = -c^2d\tau^2$ with $\tau$ the proper time, the action is $S = -m\int dr'_t/\gamma$, and the Lagrangian in the coordinate time $r'_t$ is</p>
@@ -348,7 +348,7 @@ $$</p>
 \boxed{\ \tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = i\frac{E}{c}\,e_t + \vec p\ }
 \qquad (\tilde{V}_{\Phi} = \gamma(i\,e_t + \vec v)).
 $$</p>
-<p>The mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}\,c^{2}$ follows, since $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-(E/c)^2+\vec p^{\,2}$ and $E^2=\vec p^{\,2}c^2+m^2c^4$. Translation invariance is thus the symmetry whose Noether charge is the four-momentum; the four-momentum is conserved for a free particle, $d\tilde{P}_{\Phi}/d\tau = 0$, because $\mathrm{Lag}$ has no explicit $\tilde{Q}$-dependence. As an independent check, a particle with the momentum in units of $mc$ and the energy in units of $m$, $\vec p = (0.6,0,0)$ and $E = \sqrt{1.36}$ was boosted by the rotor $\tilde U = \cosh(\theta_{\mathrm{rpd}}/2) + i\sinh(\theta_{\mathrm{rpd}}/2)\vec e_x$ with $\theta_{\mathrm{rpd}} = 1.2$, the conjugation being $\tilde U\tilde P_{\Phi}\tilde U^{*}$: the result is $E' = 1.206$ and $p'_x = -0.674$, which are the component formulas $E'=\cosh\theta_{\mathrm{rpd}}\,E-\sinh\theta_{\mathrm{rpd}}\,p_x$ and $p'_x=\cosh\theta_{\mathrm{rpd}}\,p_x-\sinh\theta_{\mathrm{rpd}}\,E$, and the biquaternion norm is $-1$ in both frames, confirming that the Noether charge transforms as a four-vector.</p>
+<p>The mass-shell relation $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural} = -m^{2}$ follows, since $\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}=-E^2+\vec p^{\,2}$ and $E^2=\vec p^{\,2}+m^2$. Translation invariance is thus the symmetry whose Noether charge is the four-momentum; the four-momentum is conserved for a free particle, $d\tilde{P}_{\Phi}/d\tau = 0$, because $\mathrm{Lag}$ has no explicit $\tilde{Q}$-dependence. As an independent check, a particle with the momentum in units of $m$ and the energy in units of $m$, $\vec p = (0.6,0,0)$ and $E = \sqrt{1.36}$ was boosted by the rotor $\tilde U = \cosh(\theta_{\mathrm{rpd}}/2) + i\sinh(\theta_{\mathrm{rpd}}/2)\vec e_x$ with $\theta_{\mathrm{rpd}} = 1.2$, the conjugation being $\tilde U\tilde P_{\Phi}\tilde U^{*}$: the result is $E' = 1.206$ and $p'_x = -0.674$, which are the component formulas $E'=\cosh\theta_{\mathrm{rpd}}\,E-\sinh\theta_{\mathrm{rpd}}\,p_x$ and $p'_x=\cosh\theta_{\mathrm{rpd}}\,p_x-\sinh\theta_{\mathrm{rpd}}\,E$, and the biquaternion norm is $-1$ in both frames, confirming that the Noether charge transforms as a four-vector.</p>
 <h3 id="the-conservation-law-for-a-system-stated-correctly">The Conservation Law for a System, Stated Correctly</h3>
 <p>For an isolated system of bodies $a$ the conserved object is the <strong>total</strong> four-momentum, and the correct statement is</p>
 <p>$$
@@ -495,7 +495,7 @@ $$</p>
 $$</p>
 <p>the last equality being the Poynting theorem. The factor $i$ is uniform across the two terms, as a temporal component must be in the $i r'_t$ convention, and dividing it out recovers $c\,\partial W/\partial r'_t + \mathrm{div}\,\vec S + \vec J\cdot\vec E = 0$. The real form $\tilde\Sigma_{\Psi} = W + \frac{1}{c}\vec S$ fails exactly this test: its scalar divergence carries the $i$ on the time term only, and on a free plane wave it equals $\frac{1-i}{c}\partial W/\partial r'_t$, which is not zero. What <em>Exercise: The Electromagnetic Energy–Momentum Tensor</em> isolates is that factor $i$ on the Poynting part, and the equation $\tilde\nabla_\Phi\tilde\Sigma_{\Psi} = -\tilde{\mathcal F}$, taken as a biquaternion identity with a power–force density on the right, is not what the corpus establishes for either form: what it verifies is the scalar statement above, not the vector one. Read as a Noether statement, $\mathrm{Sc}(\tilde\nabla_\Phi\tilde\Sigma_{\Psi}) = \frac{i}{c}\vec J\cdot\vec E$ says the translation current is conserved up to the work done on the charges — the source is present, so the field alone is not closed.</p>
 <h3 id="a-caution-on-the-math437-convention">A Caution on the $i r'_t$ Convention</h3>
-<p>The energy density is not $\mathcal{L}_{\mathrm{scl},\xi}$ and is not obtained from it by a flat sum: $T_{00}=|\dot\xi_{\mathrm{scl}}|^2+|\vec\nabla_\Phi\xi_{\mathrm{scl}}|^2+4\pi^{2}\nu_m^{2}\lvert\xi_{\mathrm{scl}}\rvert^2$ while $\mathcal{L}_{\mathrm{scl},\xi}=-|\dot\xi_{\mathrm{scl}}|^2+|\vec\nabla_\Phi\xi_{\mathrm{scl}}|^2+4\pi^{2}\nu_m^{2}\lvert\xi_{\mathrm{scl}}\rvert^2$, with the mass wave number $\nu_m=\frac{mc}{2\pi}$ and its reciprocal $\frac{1}{\nu_m}$. The gradient and $\Box_\Phi$ live in the $Q_{\imath}$ frame, where $Q_0=i q'_t$; the tensor lives in $x_{\imath}=(r'_{t},r_x,r_y,r_z)$, where the time component is real and the minus is written on the time derivative. Mixing the two charts produces the wrong sign on the time derivative, and the mismatch is the same $1/i^2=-1$ that makes the time term of the uniform $Q$-frame sum of $\mathcal{L}$ negative once written in the real coordinates. This is the same caution the energy–momentum exercise records for the trace.</p>
+<p>The energy density is not $\mathcal{L}_{\mathrm{scl},\xi}$ and is not obtained from it by a flat sum: $T_{00}=|\dot\xi_{\mathrm{scl}}|^2+|\vec\nabla_\Phi\xi_{\mathrm{scl}}|^2+4\pi^{2}\nu_m^{2}\lvert\xi_{\mathrm{scl}}\rvert^2$ while $\mathcal{L}_{\mathrm{scl},\xi}=-|\dot\xi_{\mathrm{scl}}|^2+|\vec\nabla_\Phi\xi_{\mathrm{scl}}|^2+4\pi^{2}\nu_m^{2}\lvert\xi_{\mathrm{scl}}\rvert^2$, with the mass wave number $\nu_m=\frac{m}{2\pi}$ and its reciprocal $\frac{1}{\nu_m}$. The gradient and $\Box_\Phi$ live in the $Q_{\imath}$ frame, where $Q_0=i q'_t$; the tensor lives in $x_{\imath}=(r'_{t},r_x,r_y,r_z)$, where the time component is real and the minus is written on the time derivative. Mixing the two charts produces the wrong sign on the time derivative, and the mismatch is the same $1/i^2=-1$ that makes the time term of the uniform $Q$-frame sum of $\mathcal{L}$ negative once written in the real coordinates. This is the same caution the energy–momentum exercise records for the trace.</p>
 <h2 id="lorentz-invariance-and-the-angular-momentum-bivector">Lorentz Invariance and the Angular-Momentum Bivector</h2>
 <h3 id="the-particle-bivector">The Particle Bivector</h3>
 <p>Lorentz invariance is a spacetime symmetry like translation, and it has a Noether current too. For a free particle the conserved quantity is the antisymmetric pair</p>
@@ -634,7 +634,7 @@ $$</p>
 <td>d'Alembertian, $Q_t=i q'_t$</td>
 </tr>
 <tr>
-<td>$S = -mc\int\sqrt{-d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}}$</td>
+<td>$S = -m\int\sqrt{-d\tilde R_\Phi\,d\tilde{R}_\Phi^{\natural}}$</td>
 <td>Free-particle action</td>
 </tr>
 <tr>
@@ -670,7 +670,7 @@ $$</p>
 <td>Field Lagrangian density, $Q$ frame; its overall sign is the one for which $T_{00}&gt;0$</td>
 </tr>
 <tr>
-<td>$\nu_m$, $m_0=2\pi\nu_m=mc$</td>
+<td>$\nu_m$, $m_0=2\pi\nu_m=m$</td>
 <td>Mass wave number, and the mass parameter, the mass in the units of $\Box_\Phi$; $m_0^{2}$ is the coefficient of the mass term</td>
 </tr>
 <tr>

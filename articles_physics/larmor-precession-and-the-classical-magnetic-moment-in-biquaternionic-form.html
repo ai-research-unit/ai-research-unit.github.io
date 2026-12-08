@@ -148,11 +148,11 @@ $$</p>
 $$</p>
 <p>In the biquaternion algebra both are read off the <strong>same product</strong> $\vec\mu\,\vec B$:</p>
 <p>$$
-E = \mathrm{Sc}\!\left(\vec\mu\,\vec B\right),
+E = \mathrm{S}\!\left(\vec\mu\,\vec B\right),
 \qquad
 \vec\tau = \mathrm{Vect}\!\left(\vec\mu\,\vec B\right),
 $$</p>
-<p>where $\mathrm{Sc}$ and $\mathrm{Vect}$ are the scalar and vector parts. The energy is the scalar part and the torque the vector part, and no second product is needed. This is the biquaternion form of the elementary fact that the magnetic interaction is a single bilinear of two axial vectors, whose symmetric part is the energy and whose antisymmetric part is the torque.</p>
+<p>where $\mathrm{S}$ and $\mathrm{Vect}$ are the scalar and vector parts. The energy is the scalar part and the torque the vector part, and no second product is needed. This is the biquaternion form of the elementary fact that the magnetic interaction is a single bilinear of two axial vectors, whose symmetric part is the energy and whose antisymmetric part is the torque.</p>
 <p>The energy has its minimum when the moment is aligned with the field, $E = -\mu B$, and its maximum when it is anti-aligned, $E = +\mu B$; the torque vanishes in both cases because $\vec\mu\times\vec B = 0$ there. These two alignments are the stable and unstable equilibria of the moment in the field, and the precession below is the motion about a tilted configuration, in which the energy is constant and the torque does no work.</p>
 <h3 id="the-work-and-the-conservation-of-energy">The Work and the Conservation of Energy</h3>
 <p>Because the torque is always perpendicular to the moment, $\vec\tau\cdot\vec\mu = 0$, and because the torque is also perpendicular to the field, the energy $E = -\vec\mu\cdot\vec B$ is conserved in a static uniform field:</p>
@@ -188,7 +188,7 @@ $$</p>
 <p>$$
 \boxed{\;d\vec\mu/dr'_t = \tfrac{1}{2}\left[\,\vec\mu,\;\vec\omega_G\,\right]\;}.
 $$</p>
-<p>The equation of motion is thus an <strong>inner derivation</strong> of the algebra, $d\vec\mu/dr'_t = -\mathrm{ad}_{\vec\omega_G/2}(\vec\mu) = \mathrm{ad}_{\vec\omega_L/2}(\vec\mu)$. The Larmor generator $\vec\omega_G$ is the negative of the angular velocity $\vec\omega_L = -\gamma\vec B$ of the precession: the first is the element written in the bracket, the second generates the derivation, and the two are listed separately in the notation table. Its antisymmetry is manifest — a commutator changes sign when its arguments are exchanged — and its doubled scalar part vanishes, $2\,\mathrm{Sc}[\vec\mu,\vec\omega_G] = 0$, which is the algebraic statement that the rotation preserves the biquaternion norm.</p>
+<p>The equation of motion is thus an <strong>inner derivation</strong> of the algebra, $d\vec\mu/dr'_t = -\mathrm{ad}_{\vec\omega_G/2}(\vec\mu) = \mathrm{ad}_{\vec\omega_L/2}(\vec\mu)$. The Larmor generator $\vec\omega_G$ is the negative of the angular velocity $\vec\omega_L = -\gamma\vec B$ of the precession: the first is the element written in the bracket, the second generates the derivation, and the two are listed separately in the notation table. Its antisymmetry is manifest — a commutator changes sign when its arguments are exchanged — and its doubled scalar part vanishes, $2\,\mathrm{S}[\vec\mu,\vec\omega_G] = 0$, which is the algebraic statement that the rotation preserves the biquaternion norm.</p>
 <p>This is the classical bracket form of the dynamics. The Hamiltonian of the moment in the field is $H = -\gamma\,\vec S\cdot\vec B$, and the classical evolution of any observable is $df/dr'_t = \{f,H\}$; the companion article <em>Similitudes Between the Poisson Bracket and the Quantum Commutator</em> shows that the components of angular momentum satisfy $\{S_i,S_j\} = \epsilon_{\imath\jmath\ell}S_{\imath}$, from which</p>
 <p>$$
 dS_{i}/dr'_t = \{S_i,H\} = -\gamma B_j\,\{S_i,S_j\} = -\gamma B_j\,\epsilon_{\imath\jmath\ell}S_{\imath} = \gamma\,(\vec S\times\vec B)_i,
@@ -278,7 +278,7 @@ $$</p>
 <p>$$
 \mu_B = \frac{e\,1/\nu_{m_e}}{4\pi} = 1.624\times10^{20},
 $$</p>
-<p>Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_ec}$ is the electron mass length.</p>
+<p>Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_e}$ is the electron mass length.</p>
 <p>per unit spin for the electron.</p>
 <h3 id="the-orbital-value-and-a-preview">The Orbital Value, and a Preview</h3>
 <p>For a rigid rotor with proportional charge and mass densities, the moment and the angular momentum are related by the ratio of the two inertia tensors, and the moment is $\vec\mu = (ϙ/2m)\vec L$. The Larmor frequency of an orbital moment is therefore fixed by $ϙ/2m$ and does not require any intrinsic structure. The intrinsic case is different: a moment attributed to the body is not a convective current, and the value of $\gamma$ is not fixed by any charge density. The companion article <em>The Einstein–de Haas and Barnett Effects in Biquaternionic Form</em> treats the reciprocal pair of effects in which a change of an intrinsic moment rotates the body and a rotation of the body magnetizes it; and the account of why the intrinsic gyromagnetic ratio is exactly twice the orbital one is the next subsection. Both presuppose the Larmor equation derived here, and both work with the same rotor.</p>
@@ -317,7 +317,7 @@ $$</p>
 <p>$$
 \vec\mu\,\vec B = -\,\vec\mu\cdot\vec B\,e_t + \vec\mu\times\vec B,
 $$</p>
-<p>so that the energy is $E = \mathrm{Sc}(\vec\mu\vec B) = -\vec\mu\cdot\vec B$ and the torque is $\vec\tau = \mathrm{Vect}(\vec\mu\vec B) = \vec\mu\times\vec B$.</p>
+<p>so that the energy is $E = \mathrm{S}(\vec\mu\vec B) = -\vec\mu\cdot\vec B$ and the torque is $\vec\tau = \mathrm{Vect}(\vec\mu\vec B) = \vec\mu\times\vec B$.</p>
 <p>The torque equation for a moment tied to an angular momentum by $\vec\mu = \gamma\vec S$ is the <strong>Larmor equation</strong></p>
 <p>$$
 \boxed{\;d\vec\mu/dr'_t = \gamma\,\vec\mu\times\vec B,
@@ -426,7 +426,7 @@ $$</p>
 <td>Precession as rotor conjugation</td>
 </tr>
 <tr>
-<td>$E = -\vec\mu\cdot\vec B = \mathrm{Sc}(\vec\mu\vec B)$</td>
+<td>$E = -\vec\mu\cdot\vec B = \mathrm{S}(\vec\mu\vec B)$</td>
 <td>Magnetic energy</td>
 </tr>
 <tr>

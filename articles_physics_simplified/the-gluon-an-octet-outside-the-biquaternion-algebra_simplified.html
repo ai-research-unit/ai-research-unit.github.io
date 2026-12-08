@@ -88,11 +88,11 @@ $$</p>
 <p>QCD is the connection theory of $SU(3)$ with coupling $g_s$, whose connections are eight massless vectors $G_{\imath a}$, $a=1,\dots,8$, one per generator $\digamma_{\mathrm{gmn},a}/2$:</p>
 <p>$$
 S_{\mathrm{QCD}}=-\frac14\int d^4r\sum_a G_{\imath\jmath a}G_{\imath\jmath a},\qquad
-G_{\imath\jmath a}=\frac{\partial G_{\jmath a}}{\partial R_{\imath}}-\frac{\partial G_{\imath a}}{\partial R_{\jmath}}+g_s\sum_{b,c}f_{abc}G_{\imath b}G_{\jmath c},
+G_{\imath\jmath a}=\frac{\partial G_{\jmath a}}{\partial R_{\imath}}-\frac{\partial G_{\imath a}}{\partial R_{\jmath c}}+g_s\sum_{b,c}f_{abc}G_{\imath b}G_{\jmath},
 $$</p>
 <p>with structure constants defined by</p>
 <p>$$
-[\digamma_{\mathrm{gmn},a},\digamma_{\mathrm{gmn},b}]=2i\sum_c f_{abc}\digamma_{\mathrm{gmn},c},\qquad
+[\digamma_{\mathrm{gmn},a},\digamma_{\mathrm{gmn},b}]=2i\sum_c f_{abc}\digamma_{\mathrm{gmn}},\qquad
 \{\digamma_{\mathrm{gmn},a},\digamma_{\mathrm{gmn},b}\}=\frac43\delta_{ab}I+2\sum_c d_{abc}\digamma_{\mathrm{gmn},c},
 $$</p>
 <p>$\digamma_{\mathrm{gmn},a}$ the Gell-Mann matrices normalised by $\operatorname{Tr}(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b})=2\delta_{ab}$, the first tensor totally antisymmetric and the second totally symmetric. The independent nonzero components were recomputed directly from the Gell-Mann matrices, the signs reproduced exactly, the imaginary parts zero to machine precision:</p>
@@ -123,7 +123,7 @@ $$</p>
 <p>The dimension of the modules. A module over $M_2(\mathbb{C})$ is a complex vector space acted on linearly, the simple module is $\mathbb{C}^2$, and every module is a sum of copies, so every $\mathbb{B}$-module has even complex dimension; the triplet is three-dimensional over $\mathbb{C}$ and so cannot be an intrinsic $\mathbb{B}$-module. The octet itself has complex dimension eight, which is even, so this obstruction does <em>not</em> exclude the adjoint by itself: the gluon's failure is not an odd-dimensional representation but that the group whose adjoint it is cannot be realised — the module obstruction and the group obstruction are different, and only the first is a counting argument on the representation.</p>
 <p>The symmetric invariant. The framework's products supply the antisymmetric structure constants and only those: $f_{abc}=2\varepsilon_{abc}$ in the unnormalised basis $e_a$, equivalently $f_{abc}=\varepsilon_{abc}$ in the normalised basis $T_a=\tfrac12e_a$, and $[T_a,T_b]=2i\sum_c\varepsilon_{abc}T_c$ for the Hermitian generators $T_a=ie_a\in\mathbb{B}_\Psi$. There is no symmetric object, since</p>
 <p>$$
-\{T_a,T_b\}=\tfrac14(e_ae_b+e_be_a)=-\tfrac12\delta_{ab}e_t=2\operatorname{Sc}(T_aT_b)\,e_t,
+\{T_a,T_b\}=\tfrac14(e_ae_b+e_be_a)=-\tfrac12\delta_{ab}e_t=2\operatorname{S}(T_aT_b)\,e_t,
 $$</p>
 <p>verified in the defining representation: the anticommutator is central, proportional to the trace rather than to a generator, and the traceless symmetric invariant vanishes, $d_{abc}=0$. $SU(3)$ by contrast has a nonzero totally symmetric $d_{abc}$. A framework whose invariant tensors are exhausted by the antisymmetric $\varepsilon$ supplies the three-gluon and four-gluon vertices in form — they are built from $f$ alone — but not the full invariant tensor algebra of the strong group; the symmetric tensor would have to be imported along with the group.</p>
 <p>The octonion route and the price of non-associativity. The one structure that is eight-dimensional, carries $SU(3)$ and lies next to the quaternions is the octonions $\mathbb{O}$, with</p>
