@@ -117,10 +117,10 @@ $$</p>
 zero: the current is conserved except at the points where the fermion fields sit, and the two contact terms are the
 two external legs. The identity is therefore a statement about the vertex and the two propagators at once, which is why
 it relates $Z_1$ to $Z_2$ and not to $Z_3$.</p>
-<p><strong>The tree check.</strong> At tree level the vertex is $\gamma_\mu$ and the inverse propagator is $\gamma\cdot p-m$. Then</p>
+<p><strong>The tree check.</strong> At tree level the vertex is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and the inverse propagator is $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$. Then</p>
 <p>$$
-k_\mu\gamma_\mu=\gamma\cdot k
-=\bigl(\gamma\cdot p-m\bigr)-\bigl(\gamma\cdot(p-k)-m\bigr)
+i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}
+=\bigl(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)-\bigl(i\sum_{\mu}(p-k)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m\bigr)
 =S^{-1}(p)-S^{-1}(p-k),
 $$</p>
 <p>and between on-shell spinors the two sides vanish separately: $k_\mu\left(i\bar u(p)\,\vec e_{\mu}\,u(p-k)\,\vec e_{\mathrm{spt}(\mu)}\right)=0$. The on-shell
@@ -232,14 +232,14 @@ loop and beyond; the $3.5\%$ is the common factor.</p>
 Bhabha forward peak, because all three are the same vertex at different momenta. The identity is what makes the
 comparison of the three a measurement of one number rather than of three.</p>
 <h2 id="the-axial-contrast">The Axial Contrast</h2>
-<p>The vector identity is exact; the axial one is not. For the axial vertex $\Gamma^{5}_\mu=\gamma_\mu\gamma_5$ the
+<p>The vector identity is exact; the axial one is not. For the axial vertex $\Gamma^{5}_\mu=L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}\vec e_z}$ the
 divergence and the vertex identity read</p>
 <p>$$
 \partial_\mu J^{5}_\mu=2m\left(-i\bar\psi\,\psi\,\vec e_z\right)
 +\frac{\alpha}{4\pi}Q^{2}F_{\mu\nu}\tilde F_{\mu\nu},
 \qquad
 k_\mu\Gamma^{5}_\mu(p,p-k)
-=S^{-1}(p)\gamma_5+\gamma_5S^{-1}(p-k)-2m\,\Gamma_5+\text{(anomaly)},
+=-i\,S^{-1}(p)R_{\vec e_z}-i\,R_{\vec e_z}S^{-1}(p-k)-2m\,\Gamma_5+\text{(anomaly)},
 $$</p>
 <p>and the last term is the anomaly: it survives as $m\to0$ and it is finite. The axial current is still multiplicatively
 renormalised, but the conservation law is broken by a finite term, so there is no conserved axial charge to protect.</p>
@@ -322,7 +322,7 @@ pole is absent.</p>
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The identity. $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$; exact, all orders.</li>
-<li>The tree check. $k_\mu\gamma_\mu=\gamma\cdot k=(\gamma\cdot p-m)-(\gamma\cdot(p-k)-m)$.</li>
+<li>The tree check. $i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}=(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)-(i\sum_{\mu}(p-k)_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m)$.</li>
 <li>The constants. $Z_1=Z_2$; the fermionic pair cancels in the charge.</li>
 <li>The charge. $ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0$.</li>
 <li>The Feynman-gauge values. $Z_1=Z_2=1-\alpha/(4\pi\bar\epsilon)$; $Z_3=1-\alpha/(3\pi\bar\epsilon)$.</li>
