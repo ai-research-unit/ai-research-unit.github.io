@@ -85,7 +85,7 @@ An algebra that could be asked to do everything would determine its own paramete
 
 ## Physical Readings
 
-Each obstruction has a positive interpretation, and the catalogue is best read as their index: the zero divisors are the light cone, the absence of a central split is the absence of intrinsic superselection structure, the failure of commutativity is the orientation of the material composition, and the failure of the sesquilinear brackets to close is the absence of a Lie algebra for interference. Read as a whole it is the framework's ledger of forbidden structures — not conservation laws, since a forbidden structure is not a conserved quantity — and it is what a proposed addition must be checked against.
+Each obstruction has a positive interpretation, and the catalogue is best read as their index: the zero divisors are the light cone, the absence of a central split is the absence of intrinsic superselection structure, the failure of commutativity is the orientation of the material composition, and the failure of the sesquilinear brackets to close is the absence of a Lie algebra for interference. Read as a whole it is the framework's ledger of forbidden structures — not conservation laws, since a forbidden structure is not a conserved quantity — and it is what a proposed addition must be checked against. The longest worked case is [The Spectral-Triple Obstruction: Why the Natural Candidate Fails](the-spectral-triple-obstruction-why-the-natural-candidate-fails_simplified.html), which assembles the framework's own algebra, Hilbert space and Dirac operator into the natural spectral-triple candidate and records the four axioms it fails.
 
 ## Five-Sentence Summary
 
