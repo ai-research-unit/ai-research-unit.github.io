@@ -88,7 +88,7 @@ measurable $1.470\times10^{-33}$ and not a convention.</p>
 \boxed{\;
 [D_\mu,D_\nu]=-ieF_{\mu\nu},
 \qquad
-\mathcal{D}^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
+\mathbf{D}^{2}=D^{2}+\frac{e}{2}S^{\mu\nu}F_{\mu\nu},
 \qquad
 \frac{g-1}{2}=\frac12
 \;}
@@ -102,29 +102,29 @@ used are $\alpha=0.007297$, $m_e=1.670\times10^{-23}$ and the gyromagnetic ratio
 the hydrogen fine-structure splitting $1.473\times10^{-33}$, which is $1.470\times10^{-33}$.</p>
 <h2 id="squaring-the-dirac-operator">Squaring the Dirac Operator</h2>
 <p>The Dirac equation is first order, and its square is second order. The square is where the spin term appears.</p>
-<p><strong>The equation.</strong> The slash is not used; the Dirac operator is $\mathcal{D}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}$, and every $\mathbf{D}$ of the legacy writing below is this operator. For a charged fermion in a background field,
-$(\mathcal{D}-m)\psi=0$ with $D_\mu=\partial_\mu+ieA_\mu$. Applying $(\mathcal{D}+m)$ gives</p>
+<p><strong>The equation.</strong> The slash is not used; the Dirac operator is $\mathbf{D}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}$, the operator named once in <em>Matrix Representations Conventions</em>, and its free field is $\mathbf{D}_{\partial}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}$ For a charged fermion in a background field,
+$(\mathbf{D}-m)\psi=0$ with $D_\mu=\partial_\mu+ieA_\mu$. Applying $(\mathbf{D}+m)$ gives</p>
 <p>$$
-\left(\mathcal{D}+m\right)\left(\mathcal{D}-m\right)\psi
-=\left(\mathcal{D}^{2}-m^{2}\right)\psi=0.
+\left(\mathbf{D}+m\right)\left(\mathbf{D}-m\right)\psi
+=\left(\mathbf{D}^{2}-m^{2}\right)\psi=0.
 $$</p>
 <p><strong>The identity.</strong> The square of the slashed covariant derivative is</p>
 <p>$$
-\mathcal{D}^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
+\mathbf{D}^{2}=D^{2}+\frac{e}{2}S^{\mu\nu}F_{\mu\nu},
 \qquad
-\sigma^{\mu\nu}=\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr].
+S^{\mu\nu}=\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr].
 $$</p>
 <p>The second term is the spin coupling, and its coefficient is $\tfrac12$ relative to the orbital coupling in $D^{2}$.</p>
 <p><strong>Where the commutator enters.</strong> The identity follows from
 $[D_\mu,D_\nu]=-ieF_{\mu\nu}$, which is the statement that the covariant derivatives do not commute. The spin term is
 the commutator, and the commutator is the field strength. There is no other source for it.</p>
-<p><strong>The half.</strong> The $\tfrac12$ in front of $\sigma^{\mu\nu}F_{\mu\nu}$ is not put in by hand. It comes from the
+<p><strong>The half.</strong> The $\tfrac12$ in front of $S^{\mu\nu}F_{\mu\nu}$ is not put in by hand. It comes from the
 antisymmetrisation of $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}$, which is the only Lorentz-invariant way to pair the indices. The
 coefficient of the spin coupling is therefore fixed once the Dirac equation is fixed.</p>
 <p><strong>Why the square is not the same equation twice.</strong> The product
-$(\mathcal{D}+m)(\mathcal{D}-m)$ vanishes if either factor does, and the two factors are the particle and antiparticle
+$(\mathbf{D}+m)(\mathbf{D}-m)$ vanishes if either factor does, and the two factors are the particle and antiparticle
 branches. In a free theory the two branches have the same dispersion relation, $p^{2}=m^{2}$, and the square is
-degenerate. The field strength lifts the degeneracy: the commutator term adds $+e\sigma^{\mu\nu}F_{\mu\nu}/2$ to one
+degenerate. The field strength lifts the degeneracy: the commutator term adds $+eS^{\mu\nu}F_{\mu\nu}/2$ to one
 branch and the same term with the opposite sign to the other, because the charge enters the covariant derivative with
 opposite sign. The two forms in the next section are that statement written in two-component language.</p>
 <h2 id="the-two-forms">The Two Forms</h2>
@@ -270,8 +270,8 @@ thing this article adds is that ratio and that exclusion.</p>
 <td>the field strength</td>
 </tr>
 <tr>
-<td>$\sigma^{\mu\nu}$</td>
-<td>$\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr]$</td>
+<td>$S^{\mu\nu}$</td>
+<td>the spin basis operator, $\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr]$</td>
 </tr>
 <tr>
 <td>$g$</td>
