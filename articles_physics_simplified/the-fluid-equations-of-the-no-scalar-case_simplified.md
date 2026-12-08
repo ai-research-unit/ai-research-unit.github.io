@@ -20,7 +20,7 @@ nothing else.
 
 ### 3. The fermion current
 
-$j_{a,\imath}=\bar\xi\gamma_{\imath}T_{a}\xi$: the only source, in the adjoint, and not a chart — there is no
+$j_{a,\imath}=\bar\xi\mathbf{g}_{\imath}T_{a}\xi$: the only source, in the adjoint, and not a chart — there is no
 frame to define a charge density in.
 
 ### 4. The continuity

@@ -6,7 +6,7 @@
 **Claim.** The list has one neutral-current row for all twelve species,
 
 $$
-\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_f\bar f\gamma_\mu\Bigl(T_3^f\frac{1-\gamma_5}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu,
+\mathcal{L}_{\mathrm{NC}}=-\frac{g}{\cos\theta_W}\sum_f\bar f\mathbf{g}_\mu\Bigl(T_3^f\frac{1-\mathsf{V}_{\mathrm{vol}}}{2}-Q_f\sin^2\theta_W\Bigr)f\,Z_\mu,
 $$
 
 with two coefficient tables inside it — one for the vector coupling and one for the axial — and its two zeros are not the same kind of zero: the neutrino's is definitional, since $Q=0$ makes its vector coupling equal its axial coupling, and the right-handed one is content, since the right-handed neutrino is absent and the right-handed axial current has no field to be built from.
@@ -36,10 +36,10 @@ The $A$ terms cancel in the same step: collecting them gives $g\sin\theta_WT_3+g
 ### 2. The two couplings per species
 
 $$
-T_3\frac{1-\gamma_5}{2}-Q\sin^2\theta_W=\frac12\Bigl[\bigl(T_3-2Q\sin^2\theta_W\bigr)-T_3\gamma_5\Bigr],
+T_3\frac{1-\mathsf{V}_{\mathrm{vol}}}{2}-Q\sin^2\theta_W=\frac12\Bigl[\bigl(T_3-2Q\sin^2\theta_W\bigr)-T_3\mathsf{V}_{\mathrm{vol}}\Bigr],
 $$
 
-so with the convention $\mathcal{L}\supset-\frac{g}{2\cos\theta_W}\bar f\gamma_\mu(c_V-c_A\gamma_5)fZ_\mu$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
+so with the convention $\mathcal{L}\supset-\frac{g}{2\cos\theta_W}\bar f\mathbf{g}_\mu(c_V-c_A\mathsf{V}_{\mathrm{vol}})fZ_\mu$ the two numbers are $c_V=T_3-2Q\sin^2\theta_W$ and $c_A=T_3$.
 
 | Species | $T_3$ | $Q$ | $c_V$ | $c_A$ |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ Two entries per Dirac species and one per right-handed fermion: the table separa
 
 First zero, content: $c_A=0$ for right-handed fields. $T_3$ vanishes on a right-handed field, so the axial coupling vanishes and the right-handed neutral current is purely vector; for the charged fermions this follows from their being singlets, for the neutrino from the field not existing at all — the right-handed neutrino is absent, so there is no right-handed neutrino current to have a coupling.
 
-Second zero, definitional: $c_V=c_A$ for the neutrino. The neutrino has $Q=0$, so the vector coupling equals the axial coupling and the combination $(1-\gamma_5)$ survives as a whole; this is the photon's zero read through the $Z$ — the same entry of the charge matrix that removes the photon coupling removes the neutrino's vector coupling, and the equality is a rewriting of $Q=0$.
+Second zero, definitional: $c_V=c_A$ for the neutrino. The neutrino has $Q=0$, so the vector coupling equals the axial coupling and the combination $(1-\mathsf{V}_{\mathrm{vol}})$ survives as a whole; this is the photon's zero read through the $Z$ — the same entry of the charge matrix that removes the photon coupling removes the neutrino's vector coupling, and the equality is a rewriting of $Q=0$.
 
 The count: twelve left-handed species and nine right-handed ones, since the three neutrinos have no right-handed partner, so twenty-one independent numbers — the count of the independent currents of the twelve fermion kinetic pieces, and the agreement is no coincidence, the same bilinears being counted. The near-zero for the electron, $c_V=-\tfrac12+2\sin^2\theta_W\approx-0.038$, is small because $\sin^2\theta_W\approx0.23$ is close to $\tfrac14$: a reader who sees a number of order $10^{-2}$ will look for a symmetry that would make it zero and will not find one, since the smallness is an accident of the measured angle. The row is the twenty-ninth of the forty-seven.
 

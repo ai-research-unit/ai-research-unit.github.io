@@ -26,7 +26,7 @@ What "free" means here, and what it does not. A free part is the quadratic piece
 | row | piece | coefficient | propagates | real components |
 |---|---|---|---|---|
 | $1$ | $-\tfrac14\sum_a F_a F_a$ | $\tfrac14$ | fifteen vectors | $30$ |
-| $2$ | $+\sum_f\bar\xi\bigl(-i\sum\varepsilon\gamma D\bigr)\xi$ | $1$ | eight Weyl fields | $16$ |
+| $2$ | $+\sum_f\bar\xi\bigl(-i\sum_{\mu}\varepsilon_{\mu}\mathbf{g}_{\mu}D_{\mu}\bigr)\xi$ | $1$ | eight Weyl fields | $16$ |
 | $3$ | $+\operatorname{tr}(D\Xi)^{\dagger}(D\Xi)$ | $1$ | one Hermitian matrix | $16$ |
 
 One coupling sits in all three, because the covariant derivative sits in rows $2$ and $3$ and the curvature is the derivative of the connection in row $1$. So the free parts already contain every interaction of the category that carries a derivative, and the table is the reason [the audit](the-audit-above-m-c-every-constant-against-every-piece.html) finds $g_{4}$ in five of the seven vertex types.

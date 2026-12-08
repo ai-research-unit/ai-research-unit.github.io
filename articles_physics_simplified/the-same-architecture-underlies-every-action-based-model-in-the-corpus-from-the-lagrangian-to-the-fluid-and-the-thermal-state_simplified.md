@@ -47,7 +47,7 @@ The architecture is force-agnostic; it is not group-blind. It does not name a fo
 | slot | real scalar | Dirac spinor |
 |---|---|---|
 | carrier | scalar, dimension $1$ | spinor, dimension $2$ |
-| density | $\tfrac12\partial\phi\,\partial\phi-V(\phi)$ | $\bar\psi(i\gamma\partial-m)\psi$ |
+| density | $\tfrac12\partial\phi\,\partial\phi-V(\phi)$ | $\bar\psi(\mathbf{D}_{\partial}-m)\psi$ |
 | field equation | Klein–Gordon | Dirac |
 | current | the shift current, $\partial\phi$ | the vector current, $\bar\psi\gamma\psi$ |
 | promotion | commutator; spin $0$, Bose statistics | anticommutator; spin $\tfrac12$, Fermi statistics |

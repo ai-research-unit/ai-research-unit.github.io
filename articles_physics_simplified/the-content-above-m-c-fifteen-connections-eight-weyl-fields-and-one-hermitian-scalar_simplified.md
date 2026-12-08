@@ -36,7 +36,7 @@ Fifteen and not sixteen, the adjoint of $\mathrm{SU}(4)$ being $\mathbf{15}$ bec
 There is no second value to count: each Weyl field has two states and nothing else, so the quartet contributes eight and the conjugate eight. A two-valued copy index is what the doubling writes at $M_{\mathrm{VR}}$, and it is not in this phase. The pair $\mathbf4\oplus\bar{\mathbf4}$ is what makes a Dirac mass possible at all, since a mass needs a left-handed and a right-handed field of the same charge and the content supplies them — so the absent fermion mass is a choice and not a prohibition, which is the one place this phase differs in kind from the Standard Model's. And the currents are vector currents whose ordinary divergence does not vanish:
 
 $$
-j_{\xi,a,\imath}=\sum_{f=1}^{8}\bar\xi_f\gamma_{\imath}t_a\xi_f,\qquad \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\ne0,\qquad \sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\xi,a,\imath}=0,
+j_{\xi,a,\imath}=\sum_{f=1}^{8}\bar\xi_f\mathbf{g}_{\imath}t_a\xi_f,\qquad \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\ne0,\qquad \sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\xi,a,\imath}=0,
 $$
 
 so no conserved charge exists in this phase, the corpus's conserved charges being properties of the residual group below $M_{\mathrm{VR}}$.

@@ -29,7 +29,7 @@ Three terms and the criterion sizes them: $\vec\nabla_\Phi S_{\tilde\Xi}$ of siz
 
 ### 5. The mass sits below the derivative
 
-A first-order equation needs one step before the eikonal is read: for $\gamma\cdot\partial-\nu_m$ the principal symbol is $\gamma\cdot\pi$ and the mass is a lower-order term, so $\det(\gamma\cdot\pi-\nu_m)=(\pi^{2}-\nu_m^{2})^{2}$ against $\det(\gamma\cdot\pi)=(\pi^{2})^{2}$. The rule: read the eikonal from the principal symbol of the operator whose mass is not below the derivative — for a first-order equation that operator is the square, and squaring is what the chiral pair does; second-order equations need no such step. The rule is applied in the corpus before it is stated, in the Dirac limit taken on the square.
+A first-order equation needs one step before the eikonal is read: for $\mathbf{g}_\mu\partial_\mu-\nu_m$ the principal symbol is $\mathbf{g}_\mu\pi_\mu$ and the mass is a lower-order term, so $\det(\mathbf{g}_\mu\pi_\mu-\nu_m)=(\pi^{2}-\nu_m^{2})^{2}$ against $\det(\mathbf{g}_\mu\pi_\mu)=(\pi^{2})^{2}$. The rule: read the eikonal from the principal symbol of the operator whose mass is not below the derivative — for a first-order equation that operator is the square, and squaring is what the chiral pair does; second-order equations need no such step. The rule is applied in the corpus before it is stated, in the Dirac limit taken on the square.
 
 ### 6. The classical equations, and the flow they deliver
 

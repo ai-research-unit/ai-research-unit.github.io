@@ -38,7 +38,7 @@ One consequence before any counting: the photon's mass is not zero by assumption
 ### 3. Twenty of the forty-nine rows survive
 
 $$
-\mathcal{L}_{\mathrm{em}}=\underbrace{-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}}_{2}+\underbrace{\sum_{f}\bar{\tilde{\Xi}}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde{\Xi}_f}_{13\text{–}21}-\underbrace{e\,\bar{\tilde{\Xi}}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde{\Xi}}_{26}-\underbrace{\sum_{f}m_f\bar{\tilde{\Xi}}_f\tilde{\Xi}_f}_{30\text{–}38},
+\mathcal{L}_{\mathrm{em}}=\underbrace{-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}}_{2}+\underbrace{\sum_{f}\bar{\tilde{\Xi}}_f\,i\sum_{\mu}\varepsilon_{\mu}\mathbf{g}_{\mu}\partial_{\mu}\tilde{\Xi}_f}_{13\text{–}21}-\underbrace{e\,\bar{\tilde{\Xi}}\sum_{\mu}\varepsilon_{\mu}\mathbf{g}_{\mu}A_{\mu}Q\tilde{\Xi}}_{26}-\underbrace{\sum_{f}m_f\bar{\tilde{\Xi}}_f\tilde{\Xi}_f}_{30\text{–}38},
 $$
 
 with $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$ the photon's field strength, $A_\mu$ the photon field and $Q$ the charge matrix — the photon kinetic term, the nine charged fermion kinetics (rows 13–21), the QED interaction (row 26) and the nine fermion masses (rows 30–38), and each survivor is a row this category's articles use.

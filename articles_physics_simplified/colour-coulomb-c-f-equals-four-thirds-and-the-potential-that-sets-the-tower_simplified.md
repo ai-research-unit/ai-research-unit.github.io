@@ -18,14 +18,14 @@ $$
 |---|---|
 | corner | 2, the non-relativistic limit |
 | coordinate | $v\to0$ |
-| term exploited | $g_s\bar q\gamma^0T^aqA^a_0$ plus $G^2$, in the static limit |
+| term exploited | $g_s\bar q\mathbf{g}^0T^aqA^a_0$ plus $G^2$, in the static limit |
 | number printed | $C_F=\tfrac43$, $C_F\alpha_s=0.356$, four tower operators |
 | refused | a fitted $C_F$, an exact Coulomb term, a fundamental potential |
 
 ## The Load-Bearing Ideas
 
 ### 1. Three steps from density to potential
-The bilinear gives $g_s\bar q\gamma^\mu T^aqA^a_\mu$; $A_0$ solves its equation with the charge density as source; the field's energy is the potential. Each step is a truncation and each is stated.
+The bilinear gives $g_s\bar q\mathbf{g}^\mu T^aqA^a_\mu$; $A_0$ solves its equation with the charge density as source; the field's energy is the potential. Each step is a truncation and each is stated.
 
 ### 2. The colour factor
 $\sum_aT^a_{ij}T^a_{kl}$ with the singlet projector gives $T^aT^a=C_F\mathbf 1$, $C_F=\tfrac43$. So the coefficient of $-1/r$ is $\tfrac43\alpha_s/(2\pi)$ and no other colour factor enters at this order.

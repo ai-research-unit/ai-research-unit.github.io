@@ -11,7 +11,7 @@ $$
 \boxed{\;
 [D_\mu,D_\nu]=-ieF_{\mu\nu},
 \qquad
-\left(i\not D\right)^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
+\mathbf{D}^{2}=D^{2}+\frac{e}{2}S^{\mu\nu}F_{\mu\nu},
 \qquad
 \frac{g-1}{2}=\frac12
 \;}
@@ -21,7 +21,7 @@ $$
 
 ### 1. The square produces the spin term
 
-Applying $(i\not D+m)$ to the Dirac equation gives $(\not D^{2}+m^{2})\psi=0$. The identity $\not D^{2}=D^{2}+\tfrac{e}{2}\sigma^{\mu\nu}F_{\mu\nu}$ puts the spin coupling in with coefficient $\tfrac12$ relative to the orbital coupling.
+Applying $(\mathbf{D}+m)$ to $(\mathbf{D}-m)\psi=0$ gives $(\mathbf{D}^{2}-m^{2})\psi=0$. The identity $\mathbf{D}^{2}=D^{2}+\tfrac{e}{2}S^{\mu\nu}F_{\mu\nu}$ puts the spin coupling in with coefficient $\tfrac12$ relative to the orbital coupling.
 
 ### 2. The commutator is the field strength
 
@@ -29,7 +29,7 @@ The identity follows from $[D_\mu,D_\nu]=-ieF_{\mu\nu}$: the covariant derivativ
 
 ### 3. Two orders, two forms
 
-The projectors $P_\pm=\tfrac12(1\pm\gamma^{0})$ cut the spinor into large and small components. Eliminating
+The projectors $P_\pm=\tfrac12(1\pm\mathbf{g}^{0})$ cut the spinor into large and small components. Eliminating
 one first gives the Pauli equation for the particle; eliminating the other first gives the antiparticle
 equation. The two forms have opposite signs on the spin term. They are one equation in two projections. The
 two forms are degenerate in a free theory and split only through the field strength, which enters with
@@ -73,7 +73,7 @@ precession and the measured splitting all give $\tfrac12$, and a convention cann
 
 ## Five-Sentence Summary
 
-1. Squaring the Dirac operator gives $\not D^{2}=D^{2}+\tfrac{e}{2}\sigma^{\mu\nu}F_{\mu\nu}$.
+1. Squaring the Dirac operator gives $\mathbf{D}^{2}=D^{2}+\tfrac{e}{2}S^{\mu\nu}F_{\mu\nu}$.
 2. The spin term comes from the non-commutation of covariant derivatives.
 3. The two orders of the double cut give the particle and antiparticle forms with opposite spin signs.
 4. The half is $(g-1)/2$ at $g=2$, and it is fixed by the density.

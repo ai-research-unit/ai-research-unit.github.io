@@ -7,7 +7,7 @@
 
 $$
 Z=\bigl[Z_{\mathrm{conn}}\bigr]^{15}\det(\Box)^{15}\int\mathcal D\Xi\;e^{\,i\!\int\mathcal L_{\Xi}}\;\det M(\Xi),
-\qquad M(\Xi)=i\partial\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .
+\qquad M(\Xi)=\mathbf{D}_{\partial}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .
 $$
 
 ## The Load-Bearing Ideas

@@ -22,7 +22,7 @@ Three results the companion articles quote and do not derive: the angle is defin
 Before mixing there are two neutral currents, $W_{3,\imath}$ of $\mathrm{SU}(2)_L$ and $B_{\imath}$ of $\mathrm{U}(1)_Y$:
 
 $$
-\mathcal{L}_{\mathrm{neutral}}=g\,W_{3,\imath}J_{3,\imath}+g_{\mathrm{Y}}B_{\imath}J_{Y,\imath},\qquad J_{3,\imath}=\sum_fT_{3f}\bar f\gamma_{\imath}f,\qquad J_{Y,\imath}=\sum_fY_f\bar f\gamma_{\imath}f,
+\mathcal{L}_{\mathrm{neutral}}=g\,W_{3,\imath}J_{3,\imath}+g_{\mathrm{Y}}B_{\imath}J_{Y,\imath},\qquad J_{3,\imath}=\sum_fT_{3f}\bar f\mathbf{g}_{\imath}f,\qquad J_{Y,\imath}=\sum_fY_f\bar f\mathbf{g}_{\imath}f,
 $$
 
 with $T_{3f}$ the weak isospin of the left part and $Y_f$ the hypercharge. Both are neutral, since $T_3$ and $Y$ commute with $Q$; what removes flavour mixing is universality — the $Z$ coupling being one set of numbers for all three generations, so the vertex is proportional to the unit in flavour space and the rotations cancel as $X^{\dagger}X=1$. Neither current is separately observable, since a $W_3$ or a $B$ does not propagate as a mass eigenstate; the counting already fixes part of the answer, because two neutral fields with one massless eigenstate mean the massless combination must be the one whose axial coupling cancels, and that is a condition on the angle.
@@ -60,7 +60,7 @@ $$
 and because $T_3$ acts only on left-handed fields while $Q$ acts on both, the bracket separates by chirality:
 
 $$
-J_{3,\imath}-\sin^2\theta_WJ_{Q,\imath}=\sum_f\bar f\gamma_{\imath}\Bigl[\bigl(T_{3f}-Q_f\sin^2\theta_W\bigr)P_L-Q_f\sin^2\theta_WP_R\Bigr]f,
+J_{3,\imath}-\sin^2\theta_WJ_{Q,\imath}=\sum_f\bar f\mathbf{g}_{\imath}\Bigl[\bigl(T_{3f}-Q_f\sin^2\theta_W\bigr)P_L-Q_f\sin^2\theta_WP_R\Bigr]f,
 $$
 
 $$

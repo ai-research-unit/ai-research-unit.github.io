@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-coupled-proca-equation-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Coupling the Proca field to a connection forces the carrier from the real material sector to the whole algebra, because the sector is not closed under multiplication ($\vec e_x\vec e_x=-e_t$); on that complex carrier the mass term stays invariant, the field strength acquires a bilinear extra term the free curl does not have, the Lorenz condition survives exactly in covariant form because the curvature term of the covariant d'Alembertian is traceless, a constant scalar potential shifts the energy exactly, and the phase symmetry the free field lacks supplies the charge current the inhomogeneous Maxwell equation needs.
+**Claim.** Coupling the Proca field to a connection forces the carrier from the real material sector to the whole algebra, because the sector is not closed under multiplication ($\vec e_x\vec e_x=-e_t$); on that complex carrier the mass term stays invariant, the field strength acquires a bilinear extra term the free curl does not have, the Lorenz condition survives in covariant form as an identity with a source — the curvature term of the covariant d'Alembertian is a pure vector, but it multiplies the pure-vector field strength into a scalar — a constant scalar potential shifts the energy exactly, and the phase symmetry the free field lacks supplies the charge current the inhomogeneous Maxwell equation needs.
 
 **Symbols:** $\tilde A\in\mathbb{B}$ the complex potential (eight real numbers), $\tilde A_\Phi\in\mathbb{B}_\Phi$ the connection; $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$ the covariant derivative; $\natural$ the quaternion conjugate, $*$ coefficient conjugation, $\mathrm{Sc}$ the scalar part, $\mathrm{Vect}$ the pure-vector part ($\mathbb{B}_V$); $\tilde F$ the field strength, $\tilde F_\Phi$ the connection's curvature; $\tilde C=2\pi iϙ\tilde A_\Phi$ the coupling element of a constant background; $\tilde\Upsilon_\Phi$ the wavevector biquaternion; $\nu_m=m$ the mass wave number; $ϙ$ the charge; $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$ the central phase; $j_\imath$ the charge current.
 
@@ -27,17 +27,15 @@ The second term is bilinear in the two potentials and runs from $0.7$ to $12$ ov
 
 Under $\tilde A\mapsto\digamma_{\mathrm{cph}}\tilde A$, $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Gamma$ with $\digamma_{\mathrm{cph}}$ central, the derivative and the field strength are covariant, and both sides of the equation acquire one factor $\digamma_{\mathrm{cph}}$. The mass term is linear in the field, so it acquires the same factor and breaks nothing; the *bilinear* mass term of the action is invariant because $\digamma\bar\digamma=1$. The free mass term is quadratic in a real field, the phase would have to cancel against itself, and it cannot — which is exactly why a massive charged vector field exists and a massive real one cannot be charged.
 
-### 4. The constraint survives, and the ordinary divergence does not
+### 4. The constraint survives with a source, and the ordinary divergence does not
 
-The covariant d'Alembertian splits as $\sum_\imath\tilde\nabla_{\mathrm{gco},\Phi,\imath}^2+2\pi iϙ\tilde F_\Phi$, a central scalar part plus a pure vector, and the trace of the equation forces
+The covariant d'Alembertian splits as $\sum_\imath\tilde\nabla_{\mathrm{gco},\Phi,\imath}^2+2\pi iϙ\tilde F_\Phi$: a central scalar part plus a pure vector. The scalar part of the *operator* is free of the curvature — but the operator's vector part multiplies the field strength, which is itself a pure vector, and the scalar part of a product of two pure vectors is $-\vec u\cdot\vec v$. So the trace of the equation is an identity with a source,
 
 $$
-\mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)=0
-\qquad\Longleftrightarrow\qquad
-\frac{\partial a'_t}{\partial r'_t}+\vec\nabla_\Phi\cdot\vec A=-2\pi i\,ϙ\,\mathrm{Sc}\bigl(\tilde A_\Phi^{\natural}\tilde A\bigr),
+\mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)=\frac{2\pi iϙ}{4\pi^{2}\nu_m^{2}}\,\mathrm{Sc}\bigl(\tilde F_\Phi\tilde F\bigr),
 $$
 
-exactly, in a background of constant field strength as well as in a flat one: $3\times10^{-13}$ against $4\times10^{-13}$ on a lattice, the same number. The left statement is covariant; the right is the ordinary divergence and is fixed by the potential, not zero. The curvature cannot spoil the trace because it is scalar-free; what it moves is the frame's transport.
+the background curvature contracted with the field strength over the mass squared. It is homogeneous in exactly three settings: no curvature, no charge, or a field strength orthogonal to the background. The composite's scalar part is $-2\pi iϙ b$ to $10^{-16}$ on a constant field strength in the background $A_x=b\,r'_t$, and zero in the other three. The ordinary divergence is fixed twice over — by the potential's bilinear term and by this — and it is not zero.
 
 ### 5. A constant scalar potential is an exact shift, and the current exists
 
@@ -48,15 +46,15 @@ For $\tilde C$ central and real, the symbol gains a term in the temporal slot on
 1. The coupling cannot live in the material sector, because the sector is not closed, so the carrier enlarges to $\mathbb{B}$ and the free field becomes its real slice.
 2. On the complex carrier the mass term is invariant, so the equation is exactly covariant with a mass, which is why a massive charged vector exists.
 3. The field strength carries the connection through a bilinear term of size $0.7$ to $12$, the algebra's form of the non-abelian commutator term.
-4. The covariant Lorenz condition survives exactly because the curvature term of the covariant d'Alembertian is traceless, while the ordinary divergence is fixed by the potential.
+4. The covariant Lorenz condition survives as an identity with a source, $2\pi iϙ\,\mathrm{Sc}(\tilde F_\Phi\tilde F)/4\pi^2\nu_m^2$, because the operator's pure-vector curvature term multiplies the pure-vector field strength into a scalar; the ordinary divergence is fixed by the potential's bilinear term as well.
 5. A constant scalar potential shifts every energy by $ϙ a'_t$ exactly, and the phase symmetry supplies the conserved current the free field cannot have.
 
 ## One-Sentence Version
 
-The Proca field cannot be charged inside its own sector, and moving it to the complex carrier buys exact massive covariance, a field strength with a bilinear connection term, an exact covariant Lorenz condition, an exact energy shift in a constant scalar potential, and the charge current the free theory lacks.
+The Proca field cannot be charged inside its own sector, and moving it to the complex carrier buys exact massive covariance, a field strength with a bilinear connection term, a covariant Lorenz condition with a curvature source, an exact energy shift in a constant scalar potential, and the charge current the free theory lacks.
 
 ## What This Simplification Omits
 
 - The operator and conjugate-operator displays, the sign-pair derivation, the chain-rule proofs of covariance, the mirror-by-$\natural$ remark, the commutator and Bianchi discussion, the component covariant curl, the constant-background vector-potential case in full, the open questions and the notation table.
 
-Kept: the claim; the symbol list; the closure argument with its dimension count and the mass-term identity; the two-term field strength with its measured range and the Dirac contrast; the covariance statement with the reason the mass survives; the constraint with both readings and the lattice check; the exact scalar shift and the current with what it is not.
+Kept: the claim; the symbol list; the closure argument with its dimension count and the mass-term identity; the two-term field strength with its measured range and the Dirac contrast; the covariance statement with the reason the mass survives; the constraint with its curvature source, its three vanishing settings and the exact check; the exact scalar shift and the current with what it is not.

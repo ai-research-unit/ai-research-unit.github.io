@@ -49,7 +49,7 @@ The interaction is one vertex, and the expansion in its power contracts the fiel
 $$
 D_{\mu\nu}(k)=\frac{-i}{k^{2}+i\epsilon}\left(\delta_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^{2}}\right),
 \qquad
-S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon}.
+S(p)=\frac{i}{\mathbf{g}_\mu p_\mu-m+i\epsilon}.
 $$
 
 Each solves $K(k)D(k)=-i$, the poles are the masses $k^2=0$ and $p^2=m^2$, and the residues are the fields' normalisations. The gauge parameter $\xi$ is a choice of representative, not a parameter of the theory: it cancels from physical amplitudes when the external photons are transverse and the current is conserved, the Ward identity at the propagator.

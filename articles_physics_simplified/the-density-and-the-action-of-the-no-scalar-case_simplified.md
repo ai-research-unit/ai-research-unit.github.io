@@ -13,7 +13,7 @@ outside the rows; the parameter set is $g_{4}$ alone.
 
 $$
 \mathcal L=-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
-+\sum_{f}\bar\xi_{f}\bigl(-i\varepsilon\!\cdot\!\gamma D\bigr)\xi_{f},\qquad
++\sum_{f}\bar\xi_{f}\bigl(-i\varepsilon\!\cdot\!\mathbf{g} D\bigr)\xi_{f},\qquad
 D_{\imath}=\partial_{\imath}-ig_{4}\sum_{a}A_{a,\imath}t_{a}.
 $$
 

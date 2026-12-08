@@ -47,12 +47,12 @@ The commutators vanish because the identity commutes with everything, so the tra
 ### 2. The fermion: no precession because the operator is dimension five
 
 $$
-\bigl(iD\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0,\qquad \xi=u\,e^{iS},\qquad \bigl(\gamma\!\cdot\!\partial S\bigr)u=0\ \text{at leading order},\qquad \partial_{\lambda}u=\tfrac{i}{2}g_4\,\gamma\!\cdot\!A\,u,
+\bigl(\mathbf{D}\,+\mathbb{M}(\Xi)\bigr)\xi=0,\qquad \xi=u\,e^{iS},\qquad \Bigl(i\sum_{\mu}\partial_{\mu}S\,\mathbf{g}_{\mu}\Bigr)u=0\ \text{at leading order},\qquad \partial_{\lambda}u=\tfrac{i}{2}g_4\,\mathbf{g}_\mu A_\mu\,u,
 $$
 
 with $\lambda$ the parameter along the ray: the leading equation is the massless on-shell condition, so the corner's fermion is on the light cone with its momentum the phase's gradient, and the amplitude's transport is a parallel transport by the connection along the ray — a Wilson line, the fermion's version of the same exchange.
 
-Why the helicity does not precess is a dimension count: the helicity along the ray is $\gamma_5$ projected on the momentum and is conserved if the transport commutes with it; the transport $\gamma\!\cdot\!A$ contains no field strength, and the operator that would rotate the spin relative to the momentum is $\sigma_{\imath\jmath}F_{\imath\jmath}$ — the Pauli term, dimension five, exactly what the derivative cut excludes. So "helicity does not precess" is not a property of the eikonal approximation at all: it is a property of the dimension-four Lagrangian, and it would fail at order $1/\Lambda$ if the cut were lifted.
+Why the helicity does not precess is a dimension count: the helicity along the ray is $\mathsf{V}_{\mathrm{vol}}$ projected on the momentum and is conserved if the transport commutes with it; the transport $\mathbf{g}_\mu A_\mu$ contains no field strength, and the operator that would rotate the spin relative to the momentum is $S_{\imath\jmath}F_{\imath\jmath}$ — the Pauli term, dimension five, exactly what the derivative cut excludes. So "helicity does not precess" is not a property of the eikonal approximation at all: it is a property of the dimension-four Lagrangian, and it would fail at order $1/\Lambda$ if the cut were lifted.
 
 This splits the corner's one sentence into two: the first reason is the masslessness, which removes the rest frame the BMT equation needs; the second is the cut, which removes the only operator that could rotate the spin relative to the momentum — so the corner supplies the ray, the masslessness the absent BMT, and the cut the absent Pauli rotation, and a reader who lifts the cut at order $1/\Lambda$ finds a spin that precesses after all. The mass matrix does not enter at leading order and enters at the next: $\mathbb{M}(\Xi)$ is linear in the amplitude and competes with the transport, and at the vacuum it vanishes and the transport is the whole story — which is why the corner's fermion is free above $M_{\mathrm{VR}}$ and would not be below it.
 

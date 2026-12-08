@@ -25,7 +25,7 @@ $$
 ## The Load-Bearing Ideas
 
 ### 1. What quenching is, exactly
-The fermion determinant $\det(i\gamma D-m)$ is set to one and the valence propagators are kept. So quarks propagate and do not polarise. That is why quenching is not pure Yang–Mills: pure Yang–Mills deletes the quark rows of the density, and quenching does not.
+The fermion determinant $\det(\mathbf{D}-m)$ is set to one and the valence propagators are kept. So quarks propagate and do not polarise. That is why quenching is not pure Yang–Mills: pure Yang–Mills deletes the quark rows of the density, and quenching does not.
 
 ### 2. Where the determinant sits in the coefficient
 The one-loop gluon self-energy has three diagrams, and the quark bubble is the one whose value is the logarithm of the determinant's second variation. Removing the determinant removes that diagram and leaves the gluon and ghost loops, whose combined weight is $\tfrac{11}{3}C_A=11$.
@@ -50,7 +50,7 @@ The corner deletes an order, the case deletes a row of the loop content. Their e
 The glue sector: the string tension, the pure-gauge spectrum, the topological susceptibility's order of magnitude. It is wrong on sea-quark effects, and the error is the coefficient's error. The split is clean and stated in exactly these terms.
 
 ### 9. What the determinant's logarithm is
-The fermion determinant contributes $\mathrm{tr}\ln(i\gamma_\mu D_\mu-m)$, and its one-loop piece in a background field
+The fermion determinant contributes $\mathrm{tr}\ln(i\mathbf{g}_\mu D_\mu-m)$, and its one-loop piece in a background field
 is the quark loop — the closed fermion line that quenching sets to one. It contributes $-\tfrac23$ per flavour to $b_0$,
 a third of the gauge sector's $11$.
 

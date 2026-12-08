@@ -119,10 +119,10 @@ $$
 
 is the symplectic form of the lattice, and the quantisation condition is the statement that it takes integer values on integer vectors: the physical pairing $\varkappa_e\varkappa_{m,2}-\varkappa_{e,2}\varkappa_m$ equals $4\pi\langle v,v_2\rangle$, which lies in $2\pi\mathbb{Z}$ precisely when $\langle v,v_2\rangle$ is an integer. For the minimal dyons $v=(1,0)$, $v_2=(0,1)$ the pairing is $1$, corresponding to the physical product $e\cdot\frac{4\pi}{e}=4\pi$ — two Dirac quanta, the factor of two being the one that fixes $g_m=4\pi/e$.
 
-A matrix $\gamma\in SL(2,\mathbb{Z})$ acts by $v\mapsto\gamma v$, and because $\det\gamma=1$ it preserves the pairing:
+A matrix $\mathsf{T}\in SL(2,\mathbb{Z})$ acts by $v\mapsto\mathsf{T} v$, and because $\det\mathsf{T}=1$ it preserves the pairing:
 
 $$
-\langle\gamma v,\gamma v_2\rangle=\det\Bigl(\gamma\begin{pmatrix}m&m_2\\ n&n_2\end{pmatrix}\Bigr)=\det\gamma\cdot\langle v,v_2\rangle,
+\langle\mathsf{T} v,\mathsf{T} v_2\rangle=\det\Bigl(\mathsf{T}\begin{pmatrix}m&m_2\\ n&n_2\end{pmatrix}\Bigr)=\det\mathsf{T}\cdot\langle v,v_2\rangle,
 $$
 
 so the group preserving the Dirac pairing of integer charges is exactly $SL(2,\mathbb{Z})$ (up to the overall sign irrelevant on the lattice) — the precise reason the modular group and not some other arithmetic group governs the duality.

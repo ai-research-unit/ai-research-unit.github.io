@@ -18,7 +18,7 @@ Three statements follow. The vorticity is not created, it is counted: no questio
 ### 2. The Euler equation, and the continuity that is covariant only
 
 $$
-\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=+g_4\,j_{a,\jmath},\qquad j_{a,\jmath}=\sum_f\bar\xi_f\gamma_{\jmath}t_a\xi_f+2i\operatorname{tr}\bigl((D_{\jmath}\Xi)[t_a,\Xi]\bigr),
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=+g_4\,j_{a,\jmath},\qquad j_{a,\jmath}=\sum_f\bar\xi_f\mathbf{g}_{\jmath}t_a\xi_f+2i\operatorname{tr}\bigl((D_{\jmath}\Xi)[t_a,\Xi]\bigr),
 $$
 
 with $\varepsilon_{\imath}=(1,-1,-1,-1)$ the metric weights; the plus sign comes because the $\varepsilon_{\nu}$ cancels between the terms and the matter piece's minus ends up on the left, which is why the current carries a lower index and no $\varepsilon$ of its own. Written out,

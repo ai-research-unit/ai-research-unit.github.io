@@ -40,7 +40,7 @@ $\operatorname{tr}\Xi=0$ would be a different model with fifteen fields.
 ### 4. The fermion equation and the Gauss law
 
 $$
-i\gamma^{\mu}D_{\mu}\xi-\bigl(y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0
+i\mathbf{g}^{\mu}D_{\mu}\xi-\bigl(y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0
 $$
 
 keeps both Yukawa structures, so the fermion equation is the parent's; at $\Xi=0$ the mass term vanishes. The

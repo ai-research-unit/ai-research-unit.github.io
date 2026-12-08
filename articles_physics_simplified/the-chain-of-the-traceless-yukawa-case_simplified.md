@@ -3,18 +3,18 @@
 ----> <a href="../articles_physics/the-chain-of-the-traceless-yukawa-case.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The fermion integral produces $\det(iD\!\!\!/\,+y\Xi_{0})$, which depends on $\Xi_{0}$ alone and therefore on fifteen components and not on the trace. The whole fermion sector — and the whole gauge sector, since $[t_{a},\mathbb 1]=0$ — is trace-blind. The scalar potential is not, so the case has a split of *carriers*, not a factorisation of the integral.
+**Claim.** The fermion integral produces $\det(\mathbf{D}\,+y\Xi_{0})$, which depends on $\Xi_{0}$ alone and therefore on fifteen components and not on the trace. The whole fermion sector — and the whole gauge sector, since $[t_{a},\mathbb 1]=0$ — is trace-blind. The scalar potential is not, so the case has a split of *carriers*, not a factorisation of the integral.
 
 ## The Load-Bearing Ideas
 
 ### 1. The determinant
 
 $$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi\Bigr)
-=\det\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(\mathbf{D}\,+y\Xi_{0}\bigr)\xi\Bigr)
+=\det\bigl(\mathbf{D}\,+y\Xi_{0}\bigr).
 $$
 
-The parent's argument is $iD\!\!\!/\,+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$. The case's differs by the trace term alone.
+The parent's argument is $\mathbf{D}\,+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$. The case's differs by the trace term alone.
 
 ### 2. Trace blindness
 
@@ -64,7 +64,7 @@ The $t$-integral is a weight and a function of $\Xi_{0}$. It is free of fermions
 
 ### The determinant's route
 
-The same conclusion by the determinant: $\operatorname{tr}\ln(i\not{D}+y\Xi_{0})$ is a function of the quartet's eigenvalues, so the effective action's $t$-dependence stops at the tree potential. The Gaussian route and the determinant route agree, which is the check.
+The same conclusion by the determinant: $\operatorname{tr}\ln(\mathbf{D}+y\Xi_{0})$ is a function of the quartet's eigenvalues, so the effective action's $t$-dependence stops at the tree potential. The Gaussian route and the determinant route agree, which is the check.
 
 ## At a Glance
 

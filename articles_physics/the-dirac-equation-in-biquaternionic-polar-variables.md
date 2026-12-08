@@ -182,7 +182,7 @@ $$
 \qquad
 2\pi i\tilde\Upsilon_{\Phi}^{\natural}\tilde\Xi_{0}^{L}=2\pi\nu_m\tilde\Xi_{0}^{R},
 \qquad
-\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-4\pi^{2}\nu_m^{2},
+\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2},
 $$
 
 which the parent derives. Nothing in this section is new: the three relations are the parent's, and the polar form says only what the quantities in them are.
@@ -414,7 +414,7 @@ Two things follow, and the second is the important one. The element has a limit,
 
 ## The Coupled Word
 
-The equation this article has read in the word is the free one. The coupled equation adds a single term, and because that term is central per component it reaches exactly two of the four brackets. The element-form statement of the coupling, its covariance, and the obstruction to transferring it to the two-sided form are *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*'s; nothing in this section re-derives them. What the chart adds is the location of the term among the four brackets, and the two consequences that follow from the location.
+The equation this article has read in the word is the free one. The coupled equation adds a single term, and because that term is central per component it adds one number to a slot and multiplies no factor. The element-form statement of the coupling, its covariance, and the obstruction to transferring it to the two-sided form are *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*'s; nothing in this section re-derives them. What the chart adds is the location of the term among the four brackets, and the two consequences that follow from the location.
 
 ### The Logarithmic Derivative, Coupled
 
@@ -430,30 +430,23 @@ $$
 
 The four parent brackets are unchanged in form; the connection contributes the single added number. That is the whole of the coupling in this chart.
 
-### Which Brackets the Connection Touches
+### What the Connection Adds, Slot by Slot
 
-The added term is one element of the material sector per component, and $\mathbb{B}_\Phi$ is the central imaginary line plus the real vector part. Multiplying by $i$ carries it into the central imaginary line plus the Hermitian vector part, which are the second and third brackets:
+The added term is central, so it does not factor the word: the coupled bracket is the free bracket plus one element, not the free bracket times a factor. In the Maxwell letters, $\tilde A_\Phi=i\,a_te_t+\vec A$ with $a_t$ and $\vec A$ real, the shift is one number per slot,
 
 $$
-2\pi i\,ϙ\tilde A_\Phi
-=\underbrace{2\pi i\,ϙA_t}_{\text{central imaginary}}
-+\underbrace{2\pi i\,ϙ\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}}_{\text{Hermitian vector}} .
+ϙ\tilde A_\Phi=iϙa_t+ϙ\vec A ,
 $$
 
-| bracket | type | the connection's share |
-| --- | --- | --- |
-| $\tfrac12\partial_{\imath}\ln\varrho^{2}$ | real central scalar | none |
-| $i\partial_{\imath}\theta_{\mathrm{pha}}+2\pi i\,ϙA_{\imath}$ | central imaginary | the temporal slot of $2\pi i\,ϙ\tilde A_\Phi$ |
-| $\tilde u_{\mathrm r}^{-1}\bigl(\tilde U_{\Psi,\mathrm b}^{-1}\partial_{\imath}\tilde U_{\Psi,\mathrm b}\bigr)\tilde u_{\mathrm r}$ | Hermitian | the spatial slot of $2\pi i\,ϙ\tilde A_\Phi$ |
-| $\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}$ | real vector part | none |
+a central imaginary temporal part and a real vector spatial part — the same two types as the temporal and the spatial parts of $\tilde\Upsilon_\Phi=i\pi_te_t+\vec\pi$. The energy is shifted by $ϙa_t$, the momentum by $ϙ\vec A$, and no bracket gains a factor: the scale and the rotor are multiplied by nothing.
 
-The scale and the rotor are the two brackets a multiplication by a central scalar cannot reach, and the reason is type and not size. What that buys is a clean statement of where the potential can act: on the momentum and on the velocity, never on the density and never on the spin direction.
+**What that buys, stated sharply.** The density is not rescaled and the spin direction is not rotated by the coupling, because a term that is added to a bracket cannot multiply the bracket's share; the density and the spin change only through the frame, and the frame changes only because the boost is the kinetic one (§*The Boost Is the Kinetic One* below). The distinction is of type and not of size, which is why no choice of the potential's strength can turn a coupling to the density into a coupling to the spin or the other way round.
 
 **The reparameterisation, in the chart.** A pure gradient potential is absorbed by a shift of the angle,
 $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piϙ\Lambda$ with $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$,
 and $\varrho$, $\tilde U_{\Psi,\mathrm b}$, $\tilde u_{\mathrm r}$ are fixed. The covariant wavevector
 $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$ is invariant, and so is the curvature
-$\tilde F$ of *Maxwell's Equations in the Biquaternionic Formulation*. The angle is a coordinate; the frame factors are the invariant part of the word, and the coupling does not touch them.
+$\tilde F$ of *Maxwell's Equations in the Biquaternionic Formulation*. The angle is a coordinate; the frame factors are the invariant part of the word, and a **gauge** reparameterisation does not touch them. The physical effect of the coupling is a different statement and it is not a gauge one: the frame the equation names becomes the kinetic one, which is the next subsection's subject.
 
 ### The Boost Is the Kinetic One
 
@@ -462,7 +455,7 @@ The mass-shell proposition applies to whichever wavevector the equation names, s
 $$
 \tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\,\tilde U_{\Psi,\mathrm{b}}^{-2},
 \qquad
-\tilde V_\Phi=ic\,\tilde U_{\Psi,\mathrm{b}}^{-2},
+\tilde V_\Phi=i\,\tilde U_{\Psi,\mathrm{b}}^{-2},
 \qquad
 \vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
 \qquad
@@ -482,10 +475,10 @@ In one sentence: the velocity is built from the wavevector the background leaves
 $$
 \tilde\Upsilon_{\Phi,\mathrm{gco}}\tilde\Upsilon_{\Phi,\mathrm{gco}}^{\natural}=-\nu_m^{2},
 \qquad
-\bigl(\pi_t+ϙA_t\bigr)^{2}-\bigl\lvert\vec\pi+ϙ\vec A\bigr\rvert^{2}=\nu_m^{2},
+\bigl(\pi_t+ϙa_t\bigr)^{2}-\bigl\lvert\vec\pi+ϙ\vec A\bigr\rvert^{2}=\nu_m^{2},
 $$
 
-with $\tilde\Upsilon_\Phi=i\pi_te_t+\vec\pi$ the canonical wavevector and $\tilde A_\Phi=\sum_\imath A_\imath e_\imath$ the real material-sector potential of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, so that $A_t$ is real and the temporal combination $\pi_t+ϙA_t$ is the kinetic energy in these letters. The hyperboloid is the free one translated — the same surface with a new origin — so a constant potential shifts every level and opens no gap, for the reason the element form gives: a shift of a variable cannot change a radius. That reading is worked out in full, with the charges that go with it, in *The Coupled Dirac Equation in a Constant Potential*.
+with $\tilde\Upsilon_\Phi=i\pi_te_t+\vec\pi$ the canonical wavevector and $\tilde A_\Phi=i\,a_te_t+\vec A$ the material-sector potential of *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism*, $a_t$ and $\vec A$ real, so that $\pi_t+ϙa_t$ is the kinetic energy in these letters. The hyperboloid is the free one translated — the same surface with a new origin — so a constant potential shifts every level and opens no gap, for the reason the element form gives: a shift of a variable cannot change a radius. That reading is worked out in full, with the charges that go with it, in *The Coupled Dirac Equation in a Constant Potential*.
 
 **The objection, and the answer.** The objection is that the chart has renamed: the covariant wavevector is defined as the canonical one plus the potential, so "the boost is carried by the covariant wavevector" is a definition. The objection is correct as far as it goes, and the answer is the one the mass shell already gives: what the identity fixes is the direction of the reading. Read from the potential to the frame, the coupling changes the boost and hence the velocity; read from the frame to the potential, the velocity is what survives when the potential is removed. The naming is the corpus's convention and not a consequence of the algebra, and the chart says so rather than claiming a derivation.
 
@@ -495,7 +488,7 @@ The connection is central per component, and a central multiplication acts on th
 
 **In this chart the magnetic moment is not a rotor rotation.** The coupling enters the momentum bracket and the boost bracket, the spin's own transport is the free one, and the precession an experiment sees is the composition of the rotor's rate with the transport of the frame that carries it — Thomas precession, with the biquaternionic expansion in *The Classical Origin of $g=2$ in Biquaternionic Form*. A reader who expects the chart to write Larmor precession as a rotor equation will not find it, and the absence is structural.
 
-**The one-boost argument for the ratio two.** The factor of the word that carries the velocity also carries the magnetic moment, because both are read from the same boost: $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ and $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ are the two readings of one frame, and the minimal substitution adds one central element that cannot distinguish them. There is one boost in the word, so a coupling that shifts the gradient cannot give the velocity and the magnetic moment different coefficients; with the orbital coefficient one, the spin's is two. That locates the ratio and does not derive its value from first principles, which is the g-2 article's subject.
+**Both readings come from one frame.** The velocity and the magnetic moment are read from the same boost: $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}$ is one reading and $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ the other, and the minimal substitution adds one central element that neither reading can distinguish. That is why the coupling moves the two together, and why the ratio between the convective coefficient and the spin's is the algebra's and not the coupling's. The value of that ratio — the factor two, and the reason a convection alone gives one — is *The Classical Origin of $g=2$ in Biquaternionic Form*'s subject, and this section does not re-derive it.
 
 ## The Non-Relativistic Limit
 

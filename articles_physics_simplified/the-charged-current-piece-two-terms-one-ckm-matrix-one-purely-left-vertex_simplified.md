@@ -6,7 +6,7 @@
 **Claim.** The charged current is one block with two terms and not one term,
 
 $$
-\mathcal{L}_{\mathrm{CC}}=-\frac{g}{\sqrt2}\Bigl(\sum_\mu\varepsilon_\mu\bigl(\bar u_L\gamma_\mu V_{\mathrm{CKM}}d_L\,W_{+,\mu}+\bar\nu_L\gamma_\mu e_L\,W_{+,\mu}\bigr)\Bigr)+\mathrm{h.c.},
+\mathcal{L}_{\mathrm{CC}}=-\frac{g}{\sqrt2}\Bigl(\sum_\mu\varepsilon_\mu\bigl(\bar u_L\mathbf{g}_\mu V_{\mathrm{CKM}}d_L\,W_{+,\mu}+\bar\nu_L\mathbf{g}_\mu e_L\,W_{+,\mu}\bigr)\Bigr)+\mathrm{h.c.},
 $$
 
 two rows, one coupling $\frac{g}{\sqrt2}$, and one mixing matrix in the quark row alone — the two terms share a coupling and a purely left-handed vertex and differ in everything else, the first carrying colour and the mixing matrix and the second carrying neither, and the census counts them as two rows because a row is a term with its own coefficient.
@@ -19,11 +19,11 @@ Two and not one because a single piece would need one coefficient for both curre
 
 ### 1. The coupling and the $V-A$ structure
 
-The coupling comes from two places: the $W$ field is the combination $W_\pm=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$ — so in the projector form the coefficient per chirality is $g/(2\sqrt2)$, and since $\bar u_L\gamma_\mu d_L=\tfrac12\bar u\gamma_\mu(1-\gamma_5)d$, the left-handed form carries $g/\sqrt2$.
+The coupling comes from two places: the $W$ field is the combination $W_\pm=(W_1\mp iW_2)/\sqrt2$, which supplies $1/\sqrt2$, and the isospin ladder supplies $\tfrac12$ — so in the projector form the coefficient per chirality is $g/(2\sqrt2)$, and since $\bar u_L\mathbf{g}_\mu d_L=\tfrac12\bar u\mathbf{g}_\mu(1-\mathsf{V}_{\mathrm{vol}})d$, the left-handed form carries $g/\sqrt2$.
 
-Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $\bar{\tilde\Xi}_L\gamma_\mu\tilde\Xi_L$ and its conjugate $\bar{\tilde\Xi}_R\gamma_\mu\tilde\Xi_R$ — a vector current would be the sum of the two, and the weak current is one of them.
+Both rows annihilate left-handed fields and create right-handed ones, which is the statement that the current is $\bar{\tilde\Xi}_L\mathbf{g}_\mu\tilde\Xi_L$ and its conjugate $\bar{\tilde\Xi}_R\mathbf{g}_\mu\tilde\Xi_R$ — a vector current would be the sum of the two, and the weak current is one of them.
 
-The conjugate is inside the piece: the $+\mathrm{h.c.}$ doubles the field content and not the piece count, since writing the two terms separately would give four rows, and the census counts a term with its conjugate as one — the two rows here are the twenty-seventh and twenty-eighth of the forty-seven, and $\bar{\tilde\Xi}\gamma_\mu\tilde\Xi W_\mu$ has dimension four.
+The conjugate is inside the piece: the $+\mathrm{h.c.}$ doubles the field content and not the piece count, since writing the two terms separately would give four rows, and the census counts a term with its conjugate as one — the two rows here are the twenty-seventh and twenty-eighth of the forty-seven, and $\bar{\tilde\Xi}\mathbf{g}_\mu\tilde\Xi W_\mu$ has dimension four.
 
 ### 2. Why the mixing matrix appears in one piece only
 

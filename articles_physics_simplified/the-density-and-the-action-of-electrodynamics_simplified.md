@@ -12,7 +12,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 ### 1. The density
 
 $$
-\mathcal L_{\mathrm{em}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_{f\in\mathrm{ch}}\bar\psi_f i\gamma_\mu\partial_\mu\psi_f-2\piϙ\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f+\mathcal L_{\mathrm{scalar}},
+\mathcal L_{\mathrm{em}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_{f\in\mathrm{ch}}\bar\psi_f i\mathbf{g}_\mu\partial_\mu\psi_f-2\piϙ\sum_{f\in\mathrm{ch}}\bar\psi_f\mathbf{g}_\mu A_\mu Q_f\psi_f-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f+\mathcal L_{\mathrm{scalar}},
 $$
 $$
 \mathcal L_{\mathrm{scalar}}=(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2},
@@ -61,7 +61,7 @@ with $\theta=2\pi S$ dimensionless; the $\theta$ term is a surface term at every
 $$
 A_\mu\longmapsto A_\mu-\frac{1}{2\piϙ}\partial_\mu\Lambda,
 $$
-with $D_\mu=\partial_\mu+2\pi iϙA_\mu$; a coupling outside the derivative or with another power leaves an uncancelled term. The same $ϙ$ appears in the derivative, the current $J_\mu=-\partial\mathcal L/\partial A_\mu=2\piϙ\sum_f\bar\psi_f\gamma_\mu Q_f\psi_f$ plus the scalar's piece, and the vertex $-2\piϙ\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f$. Their equality is the tree-level Ward identity, making the charge universal: a particle's coupling to the field, its contribution to the source and its response to the potential are one number and not three. $ϙ=-e$, with $e^{2}/(4\pi)=\alpha$, and the sign is the content's, not the algebra's. Minimal coupling is moreover forced: a coupling outside the derivative leaves a term in $\partial_\mu\Lambda$ that no shift of $A_\mu$ absorbs, and a coupling with a different power of $A_\mu$ leaves a mismatch at order $ϙ^{2}$.
+with $D_\mu=\partial_\mu+2\pi iϙA_\mu$; a coupling outside the derivative or with another power leaves an uncancelled term. The same $ϙ$ appears in the derivative, the current $J_\mu=-\partial\mathcal L/\partial A_\mu=2\piϙ\sum_f\bar\psi_f\mathbf{g}_\mu Q_f\psi_f$ plus the scalar's piece, and the vertex $-2\piϙ\bar\psi_f\mathbf{g}_\mu A_\mu Q_f\psi_f$. Their equality is the tree-level Ward identity, making the charge universal: a particle's coupling to the field, its contribution to the source and its response to the potential are one number and not three. $ϙ=-e$, with $e^{2}/(4\pi)=\alpha$, and the sign is the content's, not the algebra's. Minimal coupling is moreover forced: a coupling outside the derivative leaves a term in $\partial_\mu\Lambda$ that no shift of $A_\mu$ absorbs, and a coupling with a different power of $A_\mu$ leaves a mismatch at order $ϙ^{2}$.
 
 ### 6. The current, the stress, and the free layer
 

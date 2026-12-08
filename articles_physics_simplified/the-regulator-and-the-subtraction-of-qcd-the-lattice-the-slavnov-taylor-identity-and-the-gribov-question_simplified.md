@@ -27,7 +27,7 @@ The coefficient of the counterterm, of $\ln\mu$, and of the running are one numb
 Faddeev–Popov assumed the representative condition cuts each orbit once. It does not, for large fields. Nothing perturbative is spoiled — the boundary is beyond the loop expansion's reach — but the claim that the gauge-fixed integral *is* the theory is. The lattice avoids the question by not fixing.
 
 ### 5. Dimensional regularisation, in practice
-$d=4-2\epsilon$, two integrals, poles in $\epsilon$. The $1/d$ from the loop momentum's trace matters when it multiplies a pole, and $\gamma_5$ has no consistent $d$-dimensional definition — which is why the one-loop coefficient, which contains no $\gamma_5$, is the category's safest number.
+$d=4-2\epsilon$, two integrals, poles in $\epsilon$. The $1/d$ from the loop momentum's trace matters when it multiplies a pole, and $\mathsf{V}_{\mathrm{vol}}$ has no consistent $d$-dimensional definition — which is why the one-loop coefficient, which contains no $\mathsf{V}_{\mathrm{vol}}$, is the category's safest number.
 
 ### 6. The counterterms, enumerated
 $Z_3$ (gluon), $Z_2$ (quark), $Z_m$ (mass), $Z_{g_s}$ (coupling), and the vertex constants $Z_1$, $Z_1^{3g}$, $Z_1^{4g}$. The Slavnov–Taylor identities force the vertex constants to equal the wavefunction ones, so there is one coupling.

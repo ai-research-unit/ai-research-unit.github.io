@@ -179,13 +179,13 @@ $$
 is the symplectic form of the lattice, and the quantisation condition is the statement that it takes integer values on integer vectors: the physical pairing $ϙ_e ϙ_{m,2}-ϙ_{e,2}ϙ_m$ equals $4\pi\langle v,v_2\rangle$, which lies in $2\pi\mathbb Z$ precisely when $\langle v,v_2\rangle$ is an integer. For the minimal dyons $v=(1,0)$ and $v_2=(0,1)$ the pairing is $1$, corresponding to the physical product $e\cdot\frac{4\pi}{e}=4\pi$ of an invertible element electric and an invertible element magnetic charge — two Dirac quanta, the factor of two being the one that fixes $g_m=4\pi/e$. A matrix
 
 $$
-\gamma=\begin{pmatrix}a&b\\ c&d\end{pmatrix}\in SL(2,\mathbb Z)
+\mathsf{T}=\begin{pmatrix}a&b\\ c&d\end{pmatrix}\in SL(2,\mathbb Z)
 $$
 
-acts on the lattice by $v\mapsto\gamma v$, and because $\det\gamma=1$ it preserves the determinant and hence the pairing:
+acts on the lattice by $v\mapsto\mathsf{T} v$, and because $\det\mathsf{T}=1$ it preserves the determinant and hence the pairing:
 
 $$
-\langle \gamma v,\gamma v_2\rangle=\det\bigl(\gamma\begin{pmatrix}m&m_2\\ n&n_2\end{pmatrix}\bigr)=\det\gamma\cdot\langle v,v_2\rangle .
+\langle \mathsf{T} v,\mathsf{T} v_2\rangle=\det\bigl(\mathsf{T}\begin{pmatrix}m&m_2\\ n&n_2\end{pmatrix}\bigr)=\det\mathsf{T}\cdot\langle v,v_2\rangle .
 $$
 
 The group that preserves the Dirac pairing of integer charges is therefore exactly $SL(2,\mathbb Z)$ (up to the overall sign that is irrelevant on the lattice), and this is the precise reason the modular group and not some other arithmetic group governs the duality.

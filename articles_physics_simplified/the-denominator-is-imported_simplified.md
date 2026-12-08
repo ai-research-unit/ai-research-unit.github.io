@@ -16,7 +16,7 @@ $$
 $$
 
 Here $\varepsilon$ is the adiabatic ratio $\bar\lambda_{C}/\lambda$ and **not** the sign pattern
-$\varepsilon_{\imath}$ in the fermion weight $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}$. The case
+$\varepsilon_{\imath}$ in the fermion weight $\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}$. The case
 is a truncation and not a value, so the scalar sector is the error bar on every comparison with the parent.
 
 **The corner, followed into the case.** The parent writes a field as an amplitude times a fast phase and gets two

@@ -39,7 +39,7 @@ Twenty rows survive in four groups: $1+9+1+9$ — the curvature, nine charged fe
 | --- | --- | --- |
 | $2$ | $-\frac14\sum_{\mu\nu}\varepsilon_\mu\varepsilon_\nu F_{\mu\nu}F_{\mu\nu}$ | what the field *is* |
 | $13$–$21$ | nine charged fermion kinetic terms | what a source *is* |
-| $26$ | $-e\bar{\tilde\Xi}\sum_\mu\varepsilon_\mu\gamma_\mu A_\mu Q\tilde\Xi$ | the only place the two meet |
+| $26$ | $-e\bar{\tilde\Xi}\sum_\mu\varepsilon_\mu\mathbf{g}_\mu A_\mu Q\tilde\Xi$ | the only place the two meet |
 | $30$–$38$ | nine fermion masses | the source's dispersion relation |
 
 The correspondence is one-to-one between a group and a kind of article. The photon's composition is stated in two frames and the two should not be confused: in the display the neutral connection is a mixture of two, $(W^3,B)$ rotated by $\theta_W$ into $(Z,A)$; in the four-line frame it is a different statement. What is absent is as legible as what is present: no $hAA$ or $hZA$ because the photon has no mass term to multiply by $(v+h)^2$; no photon mass row, since there is no row $50$ and the residual group is unbroken; no six gauge self-couplings, because $\mathrm{U}(1)$ is abelian; no $AA$ scattering, since there is no vertex at dimension four and Euler–Heisenberg is dimension eight; and no charged or neutral currents, since the $W$ and $Z$ are decoupled.

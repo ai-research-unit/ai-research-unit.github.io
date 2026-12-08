@@ -21,13 +21,13 @@ The five processes are Compton, $\gamma e^{-}\to\gamma e^{-}$; Bhabha, $e^{+}e^{
 
 | object | expression |
 |---|---|
-| fermion propagator | $i(\gamma_\mu p_\mu+m)/(p^{2}-m^{2}+i\epsilon)$ |
+| fermion propagator | $i(\mathbf{g}_\mu p_\mu+m)/(p^{2}-m^{2}+i\epsilon)$ |
 | photon propagator | $-i\delta_{\mu\nu}/(k^{2}+i\epsilon)$ |
-| vertex | $-iϙ\,\gamma_\mu$ |
+| vertex | $-iϙ\,\mathbf{g}_\mu$ |
 | closed fermion loop | $-1$ and a trace |
 | exchange of two fermions | $-1$ |
 
-Each external leg carries a free spinor — $u_s(p)$, $\bar u_s(p)$, $\bar v_s(p)$, $v_s(p)$ — or the photon's $\epsilon_\mu(k)$. The two propagators are the completeness relations read off shell, $S(p)=i(\gamma_\mu p_\mu+m)/(p^{2}-m^{2}+i\epsilon)$ and $D_{\mu\nu}(k)=-i\delta_{\mu\nu}/(k^{2}+i\epsilon)$, the latter the Feynman-gauge numerator whose gauge-dependent part drops against a conserved current. Every amplitude is a product of vertices, so its order is the vertex count: all five processes have two vertices and are order $ϙ^{2}$, and Coulomb is the apparent exception — one vertex against an external static source — but its cross section is still order $ϙ^{2}$ because the source current carries one power. At tree the only sign that acts is the exchange's, and it acts in Møller and Bhabha; the closed-loop $-1$ is zero here by construction.
+Each external leg carries a free spinor — $u_s(p)$, $\bar u_s(p)$, $\bar v_s(p)$, $v_s(p)$ — or the photon's $\epsilon_\mu(k)$. The two propagators are the completeness relations read off shell, $S(p)=i(\mathbf{g}_\mu p_\mu+m)/(p^{2}-m^{2}+i\epsilon)$ and $D_{\mu\nu}(k)=-i\delta_{\mu\nu}/(k^{2}+i\epsilon)$, the latter the Feynman-gauge numerator whose gauge-dependent part drops against a conserved current. Every amplitude is a product of vertices, so its order is the vertex count: all five processes have two vertices and are order $ϙ^{2}$, and Coulomb is the apparent exception — one vertex against an external static source — but its cross section is still order $ϙ^{2}$ because the source current carries one power. At tree the only sign that acts is the exchange's, and it acts in Møller and Bhabha; the closed-loop $-1$ is zero here by construction.
 
 ### 2. The kinematics
 
@@ -43,7 +43,7 @@ At $\sqrt{s}=3.27\times10^{-20}$ the momentum is $p\approx1.63\times10^{-20}$ an
 
 ### 3. The worked example $e^{+}e^{-}\to\mu^{+}\mu^{-}$
 
-One $s$-channel photon gives $i\mathcal M=iϙ^{2}\,\bar v(p_2)\gamma_\mu u(p_1)\,\frac{1}{s}\,\bar u(p_3)\gamma_\mu v(p_4)$, and its spin-summed, averaged square is
+One $s$-channel photon gives $i\mathcal M=iϙ^{2}\,\bar v(p_2)\mathbf{g}_\mu u(p_1)\,\frac{1}{s}\,\bar u(p_3)\mathbf{g}_\mu v(p_4)$, and its spin-summed, averaged square is
 $$
 \overline{|\mathcal M|^{2}}=2ϙ^{4}\frac{t^{2}+u^{2}}{s^{2}}
 =ϙ^{4}\bigl(1+\cos^{2}\theta\bigr)
@@ -82,7 +82,7 @@ Every number above is a spin average. The polarized Thomson amplitude is one sca
 
 ### 6. Gauge invariance, signs and traces
 
-Each amplitude is invariant under $\epsilon\to\epsilon+\lambda k$ for an external photon, and the invariance is the Ward identity on the external legs: $k_\mu\,\bar u(p')\gamma_\mu u(p)=\bar u(p')\bigl[(\gamma\cdot p')-(\gamma\cdot p)\bigr]u(p)=0$ for $p'=p+k$ on shell, because $\gamma\cdot p\,u(p)=m\,u(p)$ and $\bar u(p')\gamma\cdot p'=m\,\bar u(p')$. The same identity contracts the internal photon, $k_\mu\Pi_{\mu\nu}=0$, so the $k_\mu k_\nu$ part of the propagator never meets a conserved current and the amplitude is independent of the gauge parameter and of the longitudinal polarisation — which is why the Feynman-gauge numerator is enough. The signs are $-1$ per closed loop, zero at tree, and $-1$ per exchange, which acts in Møller and Bhabha. The traceless identities that produce the polynomial form are $\operatorname{tr}\mathbf 1=4$, $\operatorname{tr}(\gamma\cdot a\,\gamma\cdot b)=4\,a\cdot b$ and $\operatorname{tr}(\gamma\cdot a\,\gamma\cdot b\,\gamma\cdot c\,\gamma\cdot d)=4[(a\cdot b)(c\cdot d)-(a\cdot c)(b\cdot d)+(a\cdot d)(b\cdot c)]$; the first two make a massless amplitude homogeneous in the momenta, and the third is why the muon-pair square is $t^{2}+u^{2}$ rather than four terms. The cross section is $\mathrm d\sigma=\overline{|\mathcal M|^{2}}\,\mathrm d\Phi_n/\bigl(4\sqrt{(p_1\cdot p_2)^{2}-m_1^{2}m_2^{2}}\bigr)$, whose massless limit is $\overline{|\mathcal M|^{2}}/(16\pi^{2}s)$ per unit solid angle.
+Each amplitude is invariant under $\epsilon\to\epsilon+\lambda k$ for an external photon, and the invariance is the Ward identity on the external legs: $k_\mu\,\bar u(p')\mathbf{g}_\mu u(p)=\bar u(p')\bigl[(\mathbf{g}_\mu p'_\mu)-(\mathbf{g}_\mu p_\mu)\bigr]u(p)=0$ for $p'=p+k$ on shell, because $\mathbf{g}_\mu p_\mu\,u(p)=m\,u(p)$ and $\bar u(p')\mathbf{g}_\mu p'_\mu=m\,\bar u(p')$. The same identity contracts the internal photon, $k_\mu\Pi_{\mu\nu}=0$, so the $k_\mu k_\nu$ part of the propagator never meets a conserved current and the amplitude is independent of the gauge parameter and of the longitudinal polarisation — which is why the Feynman-gauge numerator is enough. The signs are $-1$ per closed loop, zero at tree, and $-1$ per exchange, which acts in Møller and Bhabha. The traceless identities that produce the polynomial form are $\operatorname{tr}\mathbf 1=4$, $\operatorname{tr}(\mathbf{g}_\mu a_\mu\,\mathbf{g}_\nu b_\nu)=4\,a\cdot b$ and $\operatorname{tr}(\mathbf{g}_\mu a_\mu\,\mathbf{g}_\nu b_\nu\,\mathbf{g}_\rho c_\rho\,\mathbf{g}_\sigma d_\sigma)=4[(a\cdot b)(c\cdot d)-(a\cdot c)(b\cdot d)+(a\cdot d)(b\cdot c)]$; the first two make a massless amplitude homogeneous in the momenta, and the third is why the muon-pair square is $t^{2}+u^{2}$ rather than four terms. The cross section is $\mathrm d\sigma=\overline{|\mathcal M|^{2}}\,\mathrm d\Phi_n/\bigl(4\sqrt{(p_1\cdot p_2)^{2}-m_1^{2}m_2^{2}}\bigr)$, whose massless limit is $\overline{|\mathcal M|^{2}}/(16\pi^{2}s)$ per unit solid angle.
 
 ## What the Article Does Not Claim
 

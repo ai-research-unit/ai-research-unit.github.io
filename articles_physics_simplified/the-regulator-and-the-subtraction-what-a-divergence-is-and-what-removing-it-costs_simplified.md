@@ -22,7 +22,7 @@ Its address is the Seeley–DeWitt coefficient $a_{d/2}$ of the heat kernel; in 
 |---|---|---|
 | sharp cutoff | unitarity, causality | Lorentz and gauge invariance; it makes power divergences visible |
 | Pauli–Villars | Lorentz, gauge at one loop | unitarity (indefinite metric), chiral symmetry |
-| dimensional | Lorentz, gauge, chiral at one loop | supersymmetry, $\gamma_5$ beyond one loop, the $\epsilon$ tensor; power divergences vanish by construction |
+| dimensional | Lorentz, gauge, chiral at one loop | supersymmetry, $\mathsf{V}_{\mathrm{vol}}$ beyond one loop, the $\epsilon$ tensor; power divergences vanish by construction |
 | zeta function | diffeomorphism and gauge invariance, the spectral geometry | power divergences; the mass shell; the finite part is a scheme constant |
 
 **No regulator preserves all of them.** If a classical symmetry $G$ cannot be preserved by any regulator that preserves the rest, every computation breaks $G$ by a term that survives the regulator's removal — and its coefficient is the *same* in every such regulator, which is why the anomaly is physical. The trace and conformal anomalies are the two faces of this.

@@ -26,7 +26,7 @@ Above VR the vacuum is $\Xi=0$, so no direction of the adjoint is distinguished,
 
 ### 3. The vertex list, and what each family does to a fermion line
 
-The vertex is $ig_4\gamma_{\imath}(t_a)_{ij}$ for a fermion in the quartet and $ig_4\gamma_{\imath}(-t_a^{\mathsf{T}})_{ij}$ for one in the conjugate; the list is short because the group is one group — fifteen fields, sixteen fermions, one table.
+The vertex is $ig_4\mathbf{g}_{\imath}(t_a)_{ij}$ for a fermion in the quartet and $ig_4\mathbf{g}_{\imath}(-t_a^{\mathsf{T}})_{ij}$ for one in the conjugate; the list is short because the group is one group — fifteen fields, sixteen fermions, one table.
 
 | family | the array | the lines it joins | the charge it carries |
 |---|---|---|---|

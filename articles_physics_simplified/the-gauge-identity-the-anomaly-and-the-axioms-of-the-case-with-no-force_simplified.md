@@ -50,6 +50,6 @@ De-gauging does not break the symmetry; it removes the charges, leaving a redund
 
 Put the identity on the vacuum polarisation: $k_{\imath}\Pi^{\imath\jmath}_{ab}=0$. The case's polarisation is not merely transverse, it is zero, so the identity holds vacuously and $Z_{3}=1$ exactly — no charge renormalisation, and the beta function's zero seen from the two-point function.
 
-The *gauge* anomaly is absent twice over. The *matter* anomaly is not: the axial current $\sum_{i}\bar\xi_{i}\gamma^{\imath}\gamma_{5}\xi_{i}$ exists, and its divergence keeps the Yukawa's contribution while the connection's term vanishes. "The anomaly is absent" is a sentence about one triangle, and generalising it deletes physics the case still has.
+The *gauge* anomaly is absent twice over. The *matter* anomaly is not: the axial current $\sum_{i}\bar\xi_{i}\mathbf{g}^{\imath}\mathsf{V}_{\mathrm{vol}}\xi_{i}$ exists, and its divergence keeps the Yukawa's contribution while the connection's term vanishes. "The anomaly is absent" is a sentence about one triangle, and generalising it deletes physics the case still has.
 
 Read one axiom at a time: the group changes; the content does not; reflection positivity is the free theory's ordinary one, the biquaternion chart's positivity being read through the Hermitian GNS form; the mass gap is not the kind of thing a free massless sector has; clustering holds for the free connection by Riemann–Lebesgue, and the matter sector's is the parent's open question.

@@ -6,7 +6,7 @@
 **Claim.** Quantum chromodynamics is one Lagrangian with four pieces and four vertices:
 
 $$
-\mathcal{L}_{\mathrm{QCD}}=-\frac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}+\sum_f\bar{\Xi}_{\mathrm{wfn},f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}-m_f\Bigr)\Xi_{\mathrm{wfn},f}+\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}},
+\mathcal{L}_{\mathrm{QCD}}=-\frac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}+\sum_f\bar{\Xi}_{\mathrm{wfn},f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}-m_f\Bigr)\Xi_{\mathrm{wfn},f}+\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}},
 $$
 
 with the quark $\Xi_{\mathrm{wfn},f}$ a triplet, one per flavour $f$; the gluon $G_{a,\imath}$ an octet; and the vertices the quark–gluon, the three-gluon, the four-gluon and the ghost–gluon, which exhaust the tree-level content. The $\theta$ term is a fifth piece, a total derivative in perturbation theory, named here and left to its own article.
@@ -23,7 +23,7 @@ Fixing and ghosts are not optional: the quadratic kernel of the connection alone
 
 One coupling fixes every vertex: because the field strength is a commutator, the three-gluon rule carries $g_s$ and the four-gluon rule $g_s^2$, and a separate self-coupling would make the theory something else.
 
-The four vertex rules, with momenta incoming and the coupling entering through the covariant derivative: the quark–gluon vertex is $-ig_s\varepsilon_{\imath}\gamma_{\imath}T_{a,ij}$; the three-gluon vertex is $g_sf_{abc}\bigl[(p_1-p_2)_\rho\delta_{\imath\jmath}+(p_2-p_3)_{\imath}\delta_{\jmath\rho}+(p_3-p_1)_{\jmath}\delta_{\rho\imath}\bigr]$; the four-gluon vertex is $-ig_s^2$ times $f_{abe}f_{cde}(\delta_{\imath\rho}\delta_{\jmath\sigma}-\delta_{\imath\sigma}\delta_{\jmath\rho})$ with the two permutations of the legs; and the ghost–gluon vertex is $-g_sf_{abc}\,p_{\imath}$, with $p$ the momentum of the incoming antighost.
+The four vertex rules, with momenta incoming and the coupling entering through the covariant derivative: the quark–gluon vertex is $-ig_s\varepsilon_{\imath}\mathbf{g}_{\imath}T_{a,ij}$; the three-gluon vertex is $g_sf_{abc}\bigl[(p_1-p_2)_\rho\delta_{\imath\jmath}+(p_2-p_3)_{\imath}\delta_{\jmath\rho}+(p_3-p_1)_{\jmath}\delta_{\rho\imath}\bigr]$; the four-gluon vertex is $-ig_s^2$ times $f_{abe}f_{cde}(\delta_{\imath\rho}\delta_{\jmath\sigma}-\delta_{\imath\sigma}\delta_{\jmath\rho})$ with the two permutations of the legs; and the ghost–gluon vertex is $-g_sf_{abc}\,p_{\imath}$, with $p$ the momentum of the incoming antighost.
 
 Why the three-gluon rule has no explicit $i$ and the four-gluon rule has one: the cubic term carries one derivative, and in momentum space a derivative brings a factor $-i$, cancelling the $i$ every vertex receives; the quartic term carries no derivative and keeps it.
 
@@ -52,7 +52,7 @@ The group factors are $C_F=4/3$, $C_A=3$ and $T_R=1/2$ (the Casimirs of the fund
 
 ### 4. What the variation gives, and what it does not
 
-Varying $G_{a,\imath}$ gives $D_{\jmath}G_{a,\imath\jmath}=g_s\sum_f\bar{\Xi}_{\mathrm{wfn},f}(\varepsilon_{\imath}\gamma_{\imath}T_a)\Xi_{\mathrm{wfn},f}$ — the covariant divergence on the left because the field strength is a commutator, and the source the adjoint current; varying the quark gives the covariant Dirac equation and its conjugate.
+Varying $G_{a,\imath}$ gives $D_{\jmath}G_{a,\imath\jmath}=g_s\sum_f\bar{\Xi}_{\mathrm{wfn},f}(\varepsilon_{\imath}\mathbf{g}_{\imath}T_a)\Xi_{\mathrm{wfn},f}$ — the covariant divergence on the left because the field strength is a commutator, and the source the adjoint current; varying the quark gives the covariant Dirac equation and its conjugate.
 
 The fourth variation returns no equation: because $G_{a,\imath\jmath}$ is a commutator it satisfies $D_{[\imath}G_{a,\jmath\rho]}=0$ identically, on shell or off — the Bianchi identity, which constrains nothing and stands to the field equation as $\mathrm{d}F=0$ stands to the inhomogeneous Maxwell equation.
 

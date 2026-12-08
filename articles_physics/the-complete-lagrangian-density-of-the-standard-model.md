@@ -93,7 +93,7 @@ One curvature symbol $F_{a,\mu\nu}$ stands for all gauge fields, and
 $$
 D_\mu=\partial_\mu+ig_s\sum_aT_aG_{a,\mu}+ig\sum_a\tau_aW_{a,\mu}+ig_YYB_\mu,
 $$
-with $\tau_a=\sigma_a/2$ on the doublet, and in $\mathcal L_0$ the quartic coupling is $\lambda=m_h^2/(2v^2)$.
+with $\tau_a$ the three weak-isospin generators on the doublet, $[\tau_a,\tau_b]=i\varepsilon_{abc}\tau_c$, and in $\mathcal L_0$ the quartic coupling is $\lambda=m_h^2/(2v^2)$.
 
 The gauge-interaction rewriting is not independent:
 $$

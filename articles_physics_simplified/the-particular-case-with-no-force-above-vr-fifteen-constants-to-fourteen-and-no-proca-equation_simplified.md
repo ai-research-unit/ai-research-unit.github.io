@@ -34,7 +34,7 @@ Every commutator is gone — the curvature has none, the scalar derivative has n
 The connection sector factorises and the fermions integrate out exactly:
 
 $$
-Z=\Bigl[Z_{\mathrm{conn}}\Bigr]^{15}\int\!\mathcal{D}\Xi\;e^{\,i\!\int\mathcal{L}_{\Xi}}\;\det M(\Xi),\qquad M(\Xi)=\Bigl[i\partial\!\!\!/+y\,\Xi_0+y'(\operatorname{tr}\Xi)\Bigr].
+Z=\Bigl[Z_{\mathrm{conn}}\Bigr]^{15}\int\!\mathcal{D}\Xi\;e^{\,i\!\int\mathcal{L}_{\Xi}}\;\det M(\Xi),\qquad M(\Xi)=\Bigl[\mathbf{D}_{\partial}+y\,\Xi_0+y'(\operatorname{tr}\Xi)\Bigr].
 $$
 
 What factorises is the connection sector and the free part of the fermion sector; what does not is the Yukawa coupling, since $\mathcal{L}_{Y}$ still couples the Weyl fields bilinearly to $\Xi$, so the determinant is field-dependent and the scalar integral is not the scalar sector's own. The collapse buys this and no more: no ghost loops (the ghosts are free and their determinant constant), no gauge-fixing dependence (no amplitude depends on $\zeta$), no running of a gauge coupling (there is none to run), only the trivial abelian Ward identities on the free connections and no non-trivial matter-current identity, and Yukawa vertices present as the whole of the remaining dynamics. So the honest statement is a factorisation of the gauge sector and an exactness of the fermion determinant, not a reduction of the S-matrix to the scalar sector's. And the row count of the ledger does not fall, because $g_4$ is the only one of the ten constants that multiplies a piece inside a row instead of being a row's coefficient: rows $1$, $2$ and $3$ have coefficient $1$ each, so the case cannot delete them but does collapse them from three written rows to two multiplicities.

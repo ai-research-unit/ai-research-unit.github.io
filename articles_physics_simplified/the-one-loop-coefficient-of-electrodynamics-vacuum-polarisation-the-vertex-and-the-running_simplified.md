@@ -33,10 +33,10 @@ The one-loop photon self-energy is the fermion bubble,
 
 $$
 \Pi_{\mu\nu}(k)=-ϙ^{2}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
-\mathrm{tr}\bigl[\gamma_\mu S(p)\gamma_\nu S(p-k)\bigr],
+\mathrm{tr}\bigl[\mathbf{g}_\mu S(p)\mathbf{g}_\nu S(p-k)\bigr],
 $$
 
-and the trace leaves a transverse tensor times a scalar. With $S(p)=i(\gamma\cdot p+m)/(p^{2}-m^{2})$ the trace is $4[2p_\mu p_\nu-p_\mu k_\nu-p_\nu k_\mu+g_{\mu\nu}(m^{2}-p^{2}+p\cdot k)]$, and the $p_\mu p_\nu$ term carries the divergence while the rest reorganises, after the shift, into the transverse projector times a scalar; the projector is the only rank-two tensor available that vanishes at $k=0$, so no separate cancellation is needed. Combining the denominators with a parameter $x$, shifting $p\mapsto p+xk$ and dropping the odd term leaves one dimension:
+and the trace leaves a transverse tensor times a scalar. With $S(p)=i(\mathbf{g}_\mu p_\mu+m)/(p^{2}-m^{2})$ the trace is $4[2p_\mu p_\nu-p_\mu k_\nu-p_\nu k_\mu+g_{\mu\nu}(m^{2}-p^{2}+p\cdot k)]$, and the $p_\mu p_\nu$ term carries the divergence while the rest reorganises, after the shift, into the transverse projector times a scalar; the projector is the only rank-two tensor available that vanishes at $k=0$, so no separate cancellation is needed. Combining the denominators with a parameter $x$, shifting $p\mapsto p+xk$ and dropping the odd term leaves one dimension:
 
 $$
 \Pi(k^{2})=\frac{2\alpha}{\pi}\int_0^{1}\mathrm dx\,x(1-x)
@@ -65,11 +65,11 @@ vanishing at $k^{2}=4m^{2}$ like the square root of the excess energy and tendin
 The vertex correction is
 
 $$
-\Gamma_\mu(p,p')=\gamma_\mu F_1(q^{2})+\frac{i\sigma_{\mu\nu}q_\nu}{2m}F_2(q^{2}),
+\Gamma_\mu(p,p')=\mathbf{g}_\mu F_1(q^{2})+\frac{iS_{\mu\nu}q_\nu}{2m}F_2(q^{2}),
 \qquad q=p'-p,
 $$
 
-with $F_1(0)=1+\frac{\alpha}{3\pi}(\ln\frac{m}{\mu_{\mathrm{IR}}}+\cdots)$ and $F_2(0)=\frac{\alpha}{2\pi}$. $F_1$ multiplies the structure the tree vertex already has, so it is the charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation, tied to $Z_2$; $F_2$ multiplies $\sigma_{\mu\nu}q_\nu$, a structure the tree vertex does not have, so its value at $q^{2}=0$ is a new number — which is why the moment is the cleaner test. It is $a=(g-2)/2=\alpha/(2\pi)=1.1614\times10^{-3}$, with the two-loop term $-0.328\,478\,965(\alpha/\pi)^{2}$ smaller by $\alpha/\pi\approx2.3\times10^{-3}$ and the three-loop term smaller again. The infrared logarithm in $F_1$ cancels against bremsstrahlung's when the two are added, by Bloch–Nordsieck, and only the sum has a limit as $\mu_{\mathrm{IR}}\to0$.
+with $F_1(0)=1+\frac{\alpha}{3\pi}(\ln\frac{m}{\mu_{\mathrm{IR}}}+\cdots)$ and $F_2(0)=\frac{\alpha}{2\pi}$. $F_1$ multiplies the structure the tree vertex already has, so it is the charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation, tied to $Z_2$; $F_2$ multiplies $S_{\mu\nu}q_\nu$, a structure the tree vertex does not have, so its value at $q^{2}=0$ is a new number — which is why the moment is the cleaner test. It is $a=(g-2)/2=\alpha/(2\pi)=1.1614\times10^{-3}$, with the two-loop term $-0.328\,478\,965(\alpha/\pi)^{2}$ smaller by $\alpha/\pi\approx2.3\times10^{-3}$ and the three-loop term smaller again. The infrared logarithm in $F_1$ cancels against bremsstrahlung's when the two are added, by Bloch–Nordsieck, and only the sum has a limit as $\mu_{\mathrm{IR}}\to0$.
 
 ### 4. Three structures, three sectors
 
@@ -88,7 +88,7 @@ The sector reading names **which object** the anomaly multiplies. It does not co
 The self-energy corrects the propagator,
 
 $$
-S'(p)=\frac{i}{\gamma_\mu p_\mu-m-\Sigma(p)},
+S'(p)=\frac{i}{\mathbf{g}_\mu p_\mu-m-\Sigma(p)},
 $$
 
 and its divergent part is absorbed by $Z_2$ and $\delta m$. The finite part is the mass's scale dependence: writing $\mathrm dm/\mathrm d\ln\mu=-\gamma_m m$, the one-loop value is $\gamma_m=3\alpha/(2\pi)=3.48\times10^{-3}$, small enough that the electron's mass is nearly scale-independent between atomic and $Z$ scales, but not zero. Its proportionality to $m$ is the statement that the correction vanishes in the chiral limit: no mass is generated for a massless fermion in the abelian sector at one loop, and this is the one place where the category's masslessness is protected by a symmetry rather than a tuning.

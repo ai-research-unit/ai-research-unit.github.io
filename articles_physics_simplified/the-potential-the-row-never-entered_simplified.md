@@ -38,7 +38,7 @@ computed — and that one is the quartic's too.
 
 ### 3. The fermion loop does not move
 
-The case's determinant is $\det(iD\!\!\!/\,+y\Xi_{0})$, whose argument has no $t$: $\Xi_{0}$ is the projector's image
+The case's determinant is $\det(\mathbf{D}\,+y\Xi_{0})$, whose argument has no $t$: $\Xi_{0}$ is the projector's image
 and the projector removes the direction $t$ points along. So the one-loop fermion term is a function of $v$, not of $t$:
 no tilt, no curvature, no displacement — it shifts the level of the potential and leaves every derivative alone.
 
@@ -47,7 +47,7 @@ no tilt, no curvature, no displacement — it shifts the level of the potential 
 | the quartic tilt | the scalar quartics, kept rows | no | no: a quartic holds no Yukawa |
 | the scalar loop | the quartics' Hessian | no | no: the Hessian holds no Yukawa |
 | the gauge loop | $\operatorname{tr}\Xi^{2}$ and $g_{4}$ | no | no: no fermion in the object |
-| the fermion loop | $\det(iD\!\!\!/\,+y\Xi_{0})$ | yes | no: the argument has no trace |
+| the fermion loop | $\det(\mathbf{D}\,+y\Xi_{0})$ | yes | no: the argument has no trace |
 
 ### 4. Why the audit is exact, and what a changed object would have cost
 

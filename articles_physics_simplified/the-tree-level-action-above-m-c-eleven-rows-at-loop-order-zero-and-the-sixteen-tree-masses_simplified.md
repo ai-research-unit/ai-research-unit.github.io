@@ -12,7 +12,7 @@
 | row | content | fields | dimension | tree-level role |
 |---|---|---|---|---|
 | $1$ | $-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ | $A$ | $4$ | propagator, $AAA$, $AAAA$ |
-| $2$ | $\sum_f\bar\xi_f\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_f$ | $\xi$ | $4$ | propagator, $\bar\xi A\xi$ |
+| $2$ | $\sum_f\bar\xi_f\bigl(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\bigr)\xi_f$ | $\xi$ | $4$ | propagator, $\bar\xi A\xi$ |
 | $3$ | $\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)$ | $\Xi$ | $4$ | propagator, $A\Xi\Xi$, $AA\Xi\Xi$ |
 | $4$ | $-\mu_{\Xi}\operatorname{tr}\Xi^2$ | $\Xi$ | $2+2$ | mass, traceless block |
 | $5$ | $-\mu_s\bigl(\operatorname{tr}\Xi\bigr)^2$ | $\Xi$ | $2+2$ | mass, trace direction |

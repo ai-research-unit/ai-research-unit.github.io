@@ -40,7 +40,7 @@ A diagram's order is $p^{2L+2+\sum(d_i-2)N_{d_i}}$: finitely many terms at each 
 At $\mu=\Lambda_{\mathrm{QCD}}$ the correlation functions must agree. The logarithms' coefficients match because the chiral anomaly's coefficient and the loop's are the same number; the constants are the matching's output.
 
 ### 9. The heavy-quark expansion
-$h_v$ with $\slashed vh_v=h_v$; the leading term is $iv\cdot D$, the corrections the kinetic and chromomagnetic terms. The $B$–$B^*$ degeneracy and the Isgur–Wise normalisation are the symmetry's consequences.
+$h_v$ with $\mathbf{g}_\mu v_\mu h_v=h_v$; the leading term is $iv\cdot D$, the corrections the kinetic and chromomagnetic terms. The $B$–$B^*$ degeneracy and the Isgur–Wise normalisation are the symmetry's consequences.
 
 ### 10. The operator product expansion
 $J(x)J(0)=\sum_iC_i(x)O_i(0)$: perturbative coefficients times non-perturbative matrix elements. It explains scaling violations and the $1/Q^2$ corrections; it does not explain the condensates' sizes.

@@ -22,7 +22,7 @@ Four photons attach to the loop in $4!=24$ ordered ways; a cyclic rotation gives
 
 ### 2. The contraction
 
-Each of the four loop segments carries a propagator $1/(\not p+m_e)$, and at low external momentum each is $1/m_e$. The measure and four vertices give $\alpha^{2}/m_e^{4}$, and the spinor structure reduces to the two four-photon invariants. The expansion's next term has two derivatives and is the dimension-10 correction the corner omits.
+Each of the four loop segments carries a propagator $1/(\mathbf{g}_\mu p_\mu+m_e)$, and at low external momentum each is $1/m_e$. The measure and four vertices give $\alpha^{2}/m_e^{4}$, and the spinor structure reduces to the two four-photon invariants. The expansion's next term has two derivatives and is the dimension-10 correction the corner omits.
 
 ### 3. Gauge invariance is the sum's
 

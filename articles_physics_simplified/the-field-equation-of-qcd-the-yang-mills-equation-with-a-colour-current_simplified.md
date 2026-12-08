@@ -8,7 +8,7 @@
 ## The Load-Bearing Ideas
 
 ### 1. The three equations
-$$\sum_{\jmath}D_{\jmath}G_{a,\imath\jmath}=g_s\,j_{a,\imath},\qquad \Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}-m_f\Big)q_f=0,\qquad \sum_{\imath}D_{\imath}\tilde G_{a,\imath\jmath}=0 .$$
+$$\sum_{\jmath}D_{\jmath}G_{a,\imath\jmath}=g_s\,j_{a,\imath},\qquad \Big(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}-m_f\Big)q_f=0,\qquad \sum_{\imath}D_{\imath}\tilde G_{a,\imath\jmath}=0 .$$
 Set $f_{abc}=0$ and $T_a=1$ and the first is Maxwell's with a conserved source: that is the whole of the abelian comparison.
 
 ### 2. First structural difference: covariant conservation
@@ -26,7 +26,7 @@ It does not confine: a freely propagating gluon is a solution. It does not fix $
 Vary the action with respect to the connection and use the Bianchi identity. The result is $D_{\jmath} G_{a,\imath\jmath}=g_sj_{a,\imath}$ with $D_{\jmath}=\partial_{\jmath}+g_sf_{abc}G_{b,\jmath}$, and the derivative is covariant because the variation is.
 
 ### 6. The colour current, component by component
-$j_{a,\imath}=g_s\sum_f\bar q_f\gamma_{\imath} T_aq_f$ in the triplet, plus the gluon's own $f_{abc}G_{b,\jmath}G_{c,\jmath\imath}$ in the adjoint. The quark term's colour matrix is the triplet's; the gluon term's structure constants are the adjoint's.
+$j_{a,\imath}=g_s\sum_f\bar q_f\mathbf{g}_{\imath} T_aq_f$ in the triplet, plus the gluon's own $f_{abc}G_{b,\jmath}G_{c,\jmath\imath}$ in the adjoint. The quark term's colour matrix is the triplet's; the gluon term's structure constants are the adjoint's.
 
 ### 7. Gauss's law, solved and unsoiled
 $D_{\imath} G_{a,0\imath}=g_sj_{a,0}$ is a constraint, not an evolution equation: it fixes the longitudinal part of the electric field from the charge density. Its covariant derivative is what makes it consistent with the colour current's non-conservation.

@@ -23,7 +23,7 @@ The curvatures and the Proca masses; the self-interactions are absent.
 ### 2. The fermion line
 
 $$
-\sum_f\bar\psi_f\left(i\gamma_\mu\partial_\mu-m_f\right)\psi_f .
+\sum_f\bar\psi_f\left(i\mathbf{g}_\mu\partial_\mu-m_f\right)\psi_f .
 $$
 
 The kinetic term and the mass; the gauge vertex is absent.

@@ -20,7 +20,7 @@ Z[J]=\int\mathcal D\Xi\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal 
 $$
 
 The measures, the sources, the ghost insertion and the fermion determinant
-$\det(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1)$ are the parent's. Only the two quadratic terms are
+$\det(\mathbf{D}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1)$ are the parent's. Only the two quadratic terms are
 missing from $S$.
 
 ### 2. The scalar Gaussian

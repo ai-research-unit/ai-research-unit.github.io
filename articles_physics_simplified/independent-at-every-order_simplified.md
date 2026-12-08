@@ -9,7 +9,7 @@ $\Xi_{0}$ vanishes identically — at every order. The other five are unchanged 
 order they print, and raising the order is exactly what can put it there.
 
 $$
-\boxed{\;\det\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)=F\bigl[\Xi_{0}\bigr],\qquad \partial_{t}F=0\ \text{at fixed }\Xi_{0}\ \text{at every order},\qquad\text{while the other five are unchanged at the order they print: corner 9 is the strongest of the six, not the weakest.}\;}
+\boxed{\;\det\bigl(\mathbf{D}\,+y\Xi_{0}\bigr)=F\bigl[\Xi_{0}\bigr],\qquad \partial_{t}F=0\ \text{at fixed }\Xi_{0}\ \text{at every order},\qquad\text{while the other five are unchanged at the order they print: corner 9 is the strongest of the six, not the weakest.}\;}
 $$
 
 ## The Load-Bearing Ideas
@@ -49,7 +49,7 @@ expansion small. Its "unchanged" cannot be strengthened anywhere, so it is not i
 ### 5. The sixth: a function of $\Xi_{0}$ alone
 
 $$
-\Gamma_{\mathrm{f}}=-i\frac{1}{2\pi}\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
+\Gamma_{\mathrm{f}}=-i\frac{1}{2\pi}\,\operatorname{tr}\ln\bigl(\mathbf{D}\,+y\Xi_{0}\bigr).
 $$
 
 The scalar enters only through the mass insertion $y\Xi_{0}$ and the commutator $[t_{a},\Xi_{0}]$; the trace direction
@@ -59,7 +59,7 @@ to list:
 
 | where $t$ could enter | the parent | the case |
 | --- | --- | --- |
-| the propagator | $(iD\!\!\!/\,+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1)^{-1}$ | $(iD\!\!\!/\,+y\Xi_{0})^{-1}$ |
+| the propagator | $(\mathbf{D}\,+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1)^{-1}$ | $(\mathbf{D}\,+y\Xi_{0})^{-1}$ |
 | the Yukawa vertex | trace part $4y't\,\mathbb 1$ | $y\Xi_{0}$, traceless |
 | the gauge vertex | $[t_{a},\Xi_{0}]$ | $[t_{a},\Xi_{0}]$ |
 | the counterterms | from the same functions | from the same functions |

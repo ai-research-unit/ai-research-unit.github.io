@@ -6,7 +6,7 @@
 **Claim.** At $g_4=0$ the collapsed Lagrangian generates three equations of three different kinds — one linear and decoupled, one nonlinear and matrix-valued, one first-order and linear in $\xi$ for a prescribed $\Xi$ — so the equations collapse exactly as the Lagrangian did: the connection's equation is one prototype repeated fifteen times, the scalar's is one matrix equation and not sixteen, and the fermion's mass matrix vanishes in the vacuum, leaving sixteen massless Weyl systems above VR.
 
 $$
-\underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0}_{15\ \text{copies}}\qquad\big|\qquad \Box\Xi+\mu_{\Xi}\Xi+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1}+(\text{quartic})=0\qquad\big|\qquad \bigl(i\partial\!\!\!/\,+y\,\Xi_0+y'(\operatorname{tr}\Xi)\bigr)\xi=0
+\underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0}_{15\ \text{copies}}\qquad\big|\qquad \Box\Xi+\mu_{\Xi}\Xi+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1}+(\text{quartic})=0\qquad\big|\qquad \bigl(\mathbf{D}_{\partial}\,+y\,\Xi_0+y'(\operatorname{tr}\Xi)\bigr)\xi=0
 $$
 
 ## The Load-Bearing Ideas
@@ -19,7 +19,7 @@ At $g_4=0$ no term mentions $A$ except the field strength with $F=\mathrm{d}A$, 
 |---|---|---|---|---|
 | $A_{a,\imath}$ | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0$ | $2$ | yes | nothing |
 | $\Xi$ | $\Box\Xi+\tfrac12\nabla_{\Xi}V=0$ | $2$ | no (quartic) | $\xi\bar\xi$ through $\mathcal{L}_Y$ |
-| $\bar\xi$ | $\bigl(i\partial\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0$ | $1$ | in $\xi$, given $\Xi$ | $\Xi$ |
+| $\bar\xi$ | $\bigl(\mathbf{D}_{\partial}\,+\mathbb{M}(\Xi)\bigr)\xi=0$ | $1$ | in $\xi$, given $\Xi$ | $\Xi$ |
 
 The word that matters in the last column is *nothing*: at $g_4=0$ no current multiplies the connection, so the connection equation is sourceless not by choice but because the term that would carry a current has the coupling as a factor — that is the equation-level content of *force-free*, and it is why the first equation is solvable while the second is not.
 
@@ -53,12 +53,12 @@ with $\Lambda_4$ defined as whatever multiplies $c^3$ divided by $c$ — the coe
 ### 4. The fermion equation, and the mass that is not in the vacuum
 
 $$
-\mathbb{M}(\Xi)=y\,\Xi_0+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1},\qquad \Xi_0\equiv\Xi-\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1},\qquad \bigl(i\partial\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0 .
+\mathbb{M}(\Xi)=y\,\Xi_0+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1},\qquad \Xi_0\equiv\Xi-\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1},\qquad \bigl(\mathbf{D}_{\partial}\,+\mathbb{M}(\Xi)\bigr)\xi=0 .
 $$
 
 $\Xi_0$ is the traceless part, so $\mathbb{M}$ splits exactly as the potential does — one term on the traceless block and one on the trace — which is why $y$ and $y'$ are two constants and not one. In the vacuum $\mathbb{M}(0)=0$, because every term is linear in $\Xi$ and the vacuum is $\Xi=0$: the equation at the vacuum is the free prototype sixteen times, each field one Weyl field, one helicity plus its antiparticle. This resolves what looks like a contradiction with the action article and is not one: there, setting $y=y'=0$ made a mass impossible because the only structure that could carry it would be gone; here the structure is present and its value in the vacuum is zero, because a Yukawa mass needs a nonzero $\Xi$ to multiply — so $y\ne0$ does not mean the fermions are massive above VR, it means the phase has the apparatus for a mass and no expectation value to feed it.
 
-At a constant background the equation becomes free with a constant matrix and can be diagonalised, each eigenvector propagating with its eigenvalue as its mass: $\Xi_0$ acts on the quartet index, so its four eigenvalues give four masses, and the Yukawa numbers $y_{\alpha\beta}$, $y'_{\alpha\beta}$ weight which flavour pairs sit at which of them — at $\bar\Xi=0$ all four are zero and every one of the sixteen fields sits at zero mass. And squaring the equation is legitimate only for a constant background: with $\Xi$ varying, $\mathbb{M}(\Xi)$ does not commute with $\partial\!\!\!/\,$, so the square produces derivative-of-$\Xi$ terms that are not a mass term.
+At a constant background the equation becomes free with a constant matrix and can be diagonalised, each eigenvector propagating with its eigenvalue as its mass: $\Xi_0$ acts on the quartet index, so its four eigenvalues give four masses, and the Yukawa numbers $y_{\alpha\beta}$, $y'_{\alpha\beta}$ weight which flavour pairs sit at which of them — at $\bar\Xi=0$ all four are zero and every one of the sixteen fields sits at zero mass. And squaring the equation is legitimate only for a constant background: with $\Xi$ varying, $\mathbb{M}(\Xi)$ does not commute with $-i\mathbf{D}_{\partial}\,$, so the square produces derivative-of-$\Xi$ terms that are not a mass term.
 
 ### 5. Which solutions are exact
 

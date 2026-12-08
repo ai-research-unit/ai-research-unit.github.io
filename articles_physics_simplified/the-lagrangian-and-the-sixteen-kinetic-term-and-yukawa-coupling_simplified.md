@@ -6,7 +6,7 @@
 **Claim.** The eight Weyl fields contribute two pieces and two coefficients:
 
 $$
-\mathcal{L}_{\xi}=\sum_{f=1}^{8}\bar\xi_f\,i\gamma_{\imath}D_{\imath}\,\xi_f,\qquad \mathcal{L}_{\mathrm{Yuk}}=y\,\bar\xi\,\Xi_0\,\xi+y'\,\bar\xi\,\tfrac14(\operatorname{tr}\Xi)\,\xi+\text{h.c.},
+\mathcal{L}_{\xi}=\sum_{f=1}^{8}\bar\xi_f\,i\mathbf{g}_{\imath}D_{\imath}\,\xi_f,\qquad \mathcal{L}_{\mathrm{Yuk}}=y\,\bar\xi\,\Xi_0\,\xi+y'\,\bar\xi\,\tfrac14(\operatorname{tr}\Xi)\,\xi+\text{h.c.},
 $$
 
 one covariant derivative with fifteen matrices of each kind, and one complex coefficient per Yukawa structure — the kinetic term fixed by the representation and carrying no free number, the Yukawa block carrying three real numbers.

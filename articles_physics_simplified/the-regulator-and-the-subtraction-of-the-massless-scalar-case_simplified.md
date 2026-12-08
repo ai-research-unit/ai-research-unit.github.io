@@ -16,7 +16,7 @@ are regulated by one common additive shift applied inside the supertrace.
 |---|---|---|
 | $\det(-D^{2}+H)^{-1/2}$ | $16$ scalars | kept |
 | $\det(\Delta_{1})^{-1/2}\det(\Delta_{\mathrm{gh}})$ | $15$ connections + ghosts | kept |
-| $\det(iD\!\!\!/+M)^{+1}$ | $8$ Weyl fields | kept |
+| $\det(\mathbf{D}+M)^{+1}$ | $8$ Weyl fields | kept |
 
 Nothing is dropped: $g_{4}\neq0$ and both Yukawa rows are present. What the case deletes is a *term* — the two
 scalar masses — and with them every diagram needing a scalar mass insertion.

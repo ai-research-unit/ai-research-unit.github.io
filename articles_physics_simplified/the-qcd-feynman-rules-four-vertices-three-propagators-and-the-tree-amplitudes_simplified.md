@@ -5,7 +5,7 @@
 
 **Claim.** Every number this category computes comes from three propagators and four vertices. The signs matter: a reader who imports the quark–gluon vertex from the opposite convention gets every interference term wrong and every squared amplitude right.
 
-**The convention.** Momenta incoming; $D_{\imath}=\partial_{\imath}-ig_sG_{a,\imath}T_a$; the quark–gluon vertex is $-ig_s\varepsilon_{\imath}\gamma_{\imath} T_{a,ij}$.
+**The convention.** Momenta incoming; $D_{\imath}=\partial_{\imath}-ig_sG_{a,\imath}T_a$; the quark–gluon vertex is $-ig_s\varepsilon_{\imath}\mathbf{g}_{\imath} T_{a,ij}$.
 
 ## The Load-Bearing Ideas
 
@@ -14,7 +14,7 @@
 | Line | Factor |
 |---|---|
 | Gluon | $\dfrac{-i\delta_{ab}}{k^2+i\epsilon}\big[\delta_{\imath\jmath}-(1-\zeta)\dfrac{k_{\imath} k_{\jmath}}{k^2}\big]$ |
-| Quark | $\dfrac{i(m_f-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} k_{\imath})_{ij}}{k^2-m_f^2+i\epsilon}$ |
+| Quark | $\dfrac{i(m_f-\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath} k_{\imath})_{ij}}{k^2-m_f^2+i\epsilon}$ |
 | Ghost | $\dfrac{i\delta_{ab}}{k^2+i\epsilon}$ |
 
 ### 2. Four vertices
@@ -30,7 +30,7 @@ $q\bar q\to q\bar q$, $qg\to qg$, $q\bar q\to gg$, $gg\to gg$ — the last with 
 Soft and collinear divergences cancel between real emission and virtual correction only for infrared-safe observables. A jet is the operational answer. A differential cross section at fixed parton number is not finite — the perturbative shadow of confinement.
 
 ### 6. The propagators, with denominators
-Gluon $\Delta^{ab}_{\imath\jmath}$ with a transverse projector and the gauge parameter; quark $i\delta^{ij}/(\slashed k-m_f)$; ghost $i\delta^{ab}/k^2$. The colour factors are $\delta^{ab}$ and $\delta^{ij}$: the quadratic part is colour-diagonal.
+Gluon $\Delta^{ab}_{\imath\jmath}$ with a transverse projector and the gauge parameter; quark $i\delta^{ij}/(\mathbf{g}_\mu k_\mu-m_f)$; ghost $i\delta^{ab}/k^2$. The colour factors are $\delta^{ab}$ and $\delta^{ij}$: the quadratic part is colour-diagonal.
 
 ### 7. The four-gluon vertex, in two colour structures
 Three pairings minus one linear combination leaves two independent structures; in the trace basis they are the planar and the $1/N_c$ terms. The vertex has no derivative because the curvature's commutator has none.

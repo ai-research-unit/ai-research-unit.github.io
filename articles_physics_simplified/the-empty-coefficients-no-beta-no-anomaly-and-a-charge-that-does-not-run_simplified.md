@@ -35,7 +35,7 @@ The first two vanish because they are loops: the loop expansion is an expansion 
 The axial divergence is
 
 $$
-\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}+2im_f\bar\psi\gamma_5\psi ,
+\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}+2im_f\bar\psi\mathsf{V}_{\mathrm{vol}}\psi ,
 $$
 
 and the coefficient $e^{2}/4\pi^{2}$ is the whole of the anomaly, fixed by the triangle's topology, exact at one loop. It is not the first term of a series the corner is truncating: it exists only when the triangle exists. The triangle's fermion line is closed through both energy signs, so the corner has the branch as a solution and not as a loop. It can be told the number and use it; it can derive none of it.

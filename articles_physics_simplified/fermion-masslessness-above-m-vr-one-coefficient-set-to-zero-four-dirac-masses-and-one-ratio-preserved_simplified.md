@@ -35,7 +35,7 @@ The sum over the quartet index is forced. A mass matrix carrying the adjoint ind
 
 ### 2. Exactly one bilinear of dimension three
 
-A fermion has dimension $\tfrac32$, so two fermions with no derivative have dimension three, and the Lorentz-scalar options are $\bar\xi\xi$ and $\bar\xi\gamma_5\xi$, which differ by a chiral rotation of the fields. The tensor $\bar\xi\sigma_{\imath\jmath}\xi$ carries two Lorentz indices and is not a mass; it needs a field strength, which makes it dimension five. So the mass is the unique gauge-invariant fermion bilinear of dimension three — the same closure-of-the-list count the corpus applies to the whole density.
+A fermion has dimension $\tfrac32$, so two fermions with no derivative have dimension three, and the Lorentz-scalar options are $\bar\xi\xi$ and $\bar\xi\mathsf{V}_{\mathrm{vol}}\xi$, which differ by a chiral rotation of the fields. The tensor $\bar\xiS_{\imath\jmath}\xi$ carries two Lorentz indices and is not a mass; it needs a field strength, which makes it dimension five. So the mass is the unique gauge-invariant fermion bilinear of dimension three — the same closure-of-the-list count the corpus applies to the whole density.
 
 ### 3. Nothing forbids it, because the content is vector-like
 

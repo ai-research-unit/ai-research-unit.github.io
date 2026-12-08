@@ -25,9 +25,9 @@ Four things are established, and they are exact statements of structure.
 
 *First, the carrier must change.* The free Proca field is an element of the material sector $\mathbb{B}_\Phi$, and the material sector is not closed under its own product. A coupling that multiplies the field by a connection element therefore carries the field out of the sector unless the field is complexified, and the complexified carrier is $\mathbb{B}$ itself. The coupling is what forces $\tilde A\in\mathbb{B}$, and the free field is the real slice of the coupled one (§*The Carrier*).
 
-*Second, the field strength carries the connection, unlike the Dirac case.* The Proca equation contains $\tilde F$, and $\tilde F$ is built from the covariant gradient, so the connection enters the equation twice: once through the derivative and once through the field strength. In the Dirac equation the field strength is not in the equation at all, and the coupling enters once. The extra term is $2\pi iϙ\,\mathrm{Vect}(\tilde A_{\Phi}^{\natural}\tilde A)$, it is bilinear in the two potentials, and it is the algebra's form of the term that a non-abelian field strength carries.
+*Second, the field strength carries the connection, unlike the Dirac case.* The Proca equation contains $\tilde F$, and $\tilde F$ is built from the covariant gradient, so the connection enters the equation twice: once through the derivative and once through the field strength. In the Dirac equation the field strength is not in the equation at all, and the coupling enters once. The extra term is $2\pi iϙ\,\mathrm{Vect}(\tilde A_{\Phi}^{\natural}\tilde A)$, it is bilinear in the two potentials, and it is the term the *ordinary* curl lacks and the covariant curl supplies.
 
-*Third, the Lorenz condition survives, and it survives in covariant form.* The second-order operator $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}$ is the sum of the squared covariant components plus the curvature, and the curvature term is a pure vector, so it has no scalar part. The scalar part of the coupled equation therefore forces $\mathrm{Sc}((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A)=0$ exactly, with no term to spare. What is not forced is the *ordinary* divergence: the covariant condition differs from it by a term bilinear in the connection.
+*Third, the Lorenz condition survives in covariant form, with a source.* The covariant d'Alembertian is the sum of the squared covariant components plus the curvature, and the curvature term is a pure vector — but the field strength is a pure vector too, and a product of two pure vectors has a scalar part. The trace of the coupled equation therefore gives an identity and not a homogeneous constraint: $\mathrm{Sc}((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A)=\frac{2\pi iϙ}{4\pi^{2}\nu_m^{2}}\,\mathrm{Sc}(\tilde F_\Phi\tilde F)$, the background's contraction with the field strength over the mass squared. It is homogeneous exactly where that contraction vanishes — no curvature, no charge, or a field strength orthogonal to the background. What is not forced either way is the *ordinary* divergence: the covariant condition differs from it by a term bilinear in the connection.
 
 *Fourth, the carrier now has a central phase, so the field now has a charge.* The free Proca field is real, the central imaginary leaves the material sector, and the free article's conclusion is that there is no second current. A complex field has the phase, the phase is a symmetry of the coupled equation, and the Noether current exists. That current is the source the inhomogeneous Maxwell equation needs, and its existence is the reason the free article could not supply one.
 
@@ -187,13 +187,13 @@ $$
 
 The second term is nonzero. Its size runs from $0.7$ to $12$ over a hundred random draws of a material connection and a general element, so it is not a small correction to the derivative term; it is comparable to it and sometimes larger. Its structure is a product of two potentials, linear in each.
 
-What the extra term is. It is the algebra's form of the term that distinguishes a non-abelian field strength from an abelian one. In components the commutator of two covariant derivatives on a charged field is $[D_{\imath},D_{\jmath}]=2\pi iϙF_{\Phi,\imath\jmath}$, and the field strength built from the covariant curl is not the ordinary curl. The algebra produces the same structure from the non-commutativity of the units alone: since the connection multiplies the field as one element and the gradient's units multiply it as units, the two orders differ, and the difference is $2\pi i\,ϙ\,\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$.
+What the extra term is. It is the antisymmetrised product of the connection with the field, $A_{\Phi\imath}A_{\jmath}-A_{\Phi\jmath}A_{\imath}$, and it is exactly what the strength of an *abelian* charged field carries: $\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}$ is not covariant for a field that transforms by a phase, and the covariant curl adds this term to repair it. **It has nothing to do with a non-abelian connection.** The commutator of two covariant derivatives, $[D_{\imath},D_{\jmath}]=2\pi iϙF_{\Phi,\imath\jmath}$, is a different object — the connection's own curvature, quadratic in the connection and zero for every flat one — while this term is bilinear in the connection and the field and vanishes only when one of the two potentials is zero. The algebra produces it from its own units without an added Lie algebra: the connection multiplies the field as one element and the gradient's units multiply it as units, the two orders differ, and the difference is $2\pi i\,ϙ\,\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$.
 
 The Bianchi identity is not available in the same form. For a neutral field strength the antisymmetric part of the gradient of the field strength vanishes identically, because partial derivatives commute. With the connection the corresponding statement carries the curvature, and this article does not need it: the Proca equation is first order in $\tilde F$ and does not use a Bianchi identity. The identity itself, and why it is the Jacobi identity in this algebra, is [Connection Curvature and the Bianchi Identity in Biquaternionic Form](connection-curvature-and-the-bianchi-identity-in-biquaternionic-form.html)'s.
 
 What the free article's $\tilde F$ was. It was the same expression with the connection set to zero, and in that limit the extra term vanishes and the two terms of the display collapse. The free field strength is the $\vartheta_{\mathrm{cph}}=0$ slice of the coupled one, exactly as the free field is the real slice of the coupled one.
 
-## The Lorenz Condition in Covariant Form
+## The Lorenz Condition and Its Source
 
 The operator identity. The covariant d'Alembertian splits into a scalar part and a curvature part:
 
@@ -202,32 +202,35 @@ $$
 =\sum_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}+2\pi i\,ϙ\tilde F_{\Phi},
 $$
 
-with $\tilde F_{\Phi}$ the curvature of the connection. The first term is scalar — each $\tilde\nabla_{\mathrm{gco},\Phi,\imath}$ is central, so the four squares are central operators and their sum multiplies every element uniformly. The second term is a pure vector, and a pure vector has no scalar part.
+with $\tilde F_{\Phi}$ the curvature of the connection, as [The Covariant Derivative and Connection in Biquaternionic Form](the-covariant-derivative-and-connection-in-biquaternionic-form.html) derives it. The first term is scalar — each $\tilde\nabla_{\mathrm{gco},\Phi,\imath}$ is central, so the four squares are central operators and their sum multiplies every element uniformly. The second term is a pure vector. **A pure vector has no scalar part of its own, and that is not the statement that its product with the field has none**: the scalar part of a product of two pure vectors is $-\vec u\cdot\vec v$, and the field strength is a pure vector. The distance between those two sentences is the section's content, and its neglect is what makes the constraint look source-free.
 
-The scalar part of the equation therefore forces the constraint. Applying $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$ to the equation and taking the scalar part,
+The trace of the equation, with the source. Apply the conjugate to the equation and take the scalar part. The first term of the identity dies because $\mathrm{Sc}(\tilde F)=0$; the second does not:
 
 $$
 4\pi^{2}\nu_m^2\,\mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)
 =\mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde F\bigr)
-=\sum_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}\,\mathrm{Sc}\bigl(\tilde F\bigr)=0,
+=\sum_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}\,\mathrm{Sc}\bigl(\tilde F\bigr)+2\pi i\,ϙ\,\mathrm{Sc}\bigl(\tilde F_{\Phi}\tilde F\bigr)
+=2\pi i\,ϙ\,\mathrm{Sc}\bigl(\tilde F_{\Phi}\tilde F\bigr),
 $$
 
-since $\tilde F$ is a pure vector. The constraint is exact, it holds for every configuration that solves the equation, and it is *covariant*:
+and therefore
 
 $$
-\mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)=0
-\qquad\Longleftrightarrow\qquad
-\frac{\partial a'_t}{\partial r'_t}+\vec\nabla_\Phi\cdot\vec A
-=-2\pi i\,ϙ\,\mathrm{Sc}\bigl(\tilde A_\Phi^{\natural}\tilde A\bigr).
+\boxed{\;\mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)
+=\frac{2\pi i\,ϙ}{4\pi^{2}\nu_m^{2}}\,\mathrm{Sc}\bigl(\tilde F_{\Phi}\tilde F\bigr)\;}
 $$
 
-The two readings of that line. The left reading is the covariant Lorenz condition, and it is the one the equation forces. The right reading is the ordinary divergence, and it is *not* zero: it is fixed by the potential, slot by slot, since $\mathrm{Sc}(\tilde A_\Phi^{\natural}\tilde A)$ is one scalar built from the two potentials. For a purely electric constant connection, $\tilde A_\Phi=i a\,e_t$ with $a$ real, the right side is $2\pi iϙ a\,a'_t$, so even a constant electrostatic potential moves the ordinary divergence, and it moves it proportionally to the field's own temporal component.
+**The constraint survives as an identity, and it is inhomogeneous.** The covariant divergence of the potential is not zero: it is the background curvature contracted with the field strength, divided by the mass. The contraction $\mathrm{Sc}(\tilde F_\Phi\tilde F)$ is the two-form inner product of the background with the field strength — the object the standard treatment writes $F_{\Phi,\mu\nu}F^{\mu\nu}$ — and it vanishes in exactly three situations: no curvature, no charge, or a field strength orthogonal to the background in that sense. Every other configuration has a divergence.
 
-**Why the curvature does not spoil it.** The naive expectation is that a background field strength should source the constraint, as it does for a non-abelian massive vector. The algebra's answer is precise and different: the curvature term in the operator identity is scalar-free. The trace sees only $\sum_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}$, the four operators commute with each other as central operators, and the commutator's contribution is confined to the scalar-free part of the equation. The constraint is untouched; the *transport of the frame* is what the curvature moves, and that is the polar companion's subject.
+**Why the operator's trace is not the equation's trace.** $\mathrm{Sc}$ of the *operator* is $\sum_\imath\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}$, free of the curvature, and the curvature sits in the operator's vector part. Applied to a scalar, that vector part stays a pure vector and the scalar part of the equation is untouched: that is the connection article's scalar case, and it is correct there. Applied to the Proca field it is not, because the operator's vector part multiplies a pure vector and a product of two pure vectors has a scalar part. The two traces are different objects, and the constraint is sourced at first order in $ϙ\tilde F_\Phi$.
 
-A check on a lattice. Applying the composite to a random pure-vector field on a periodic lattice gives a scalar part of size $3\times10^{-13}$ in the free case and $4\times10^{-13}$ in a background with constant field strength — the same number, which is the numerical form of the statement that the curvature does not enter the trace. The same computation with the cross terms of the composite deleted — that is, with the algebra's units treated as commuting — gives zero identically, which locates the whole effect in the non-commutativity of the units.
+The two readings of the constraint. The left reading is the covariant Lorenz condition, and it is the one the equation forces, with the background on the right. The right reading is the ordinary divergence, and it is *not* zero either: it is fixed by the potential slot by slot, since $\mathrm{Sc}(\tilde A_\Phi^{\natural}\tilde A)$ is one scalar built from the two potentials, and it inherits the curvature's source. For a purely electric constant connection, $\tilde A_\Phi=i a\,e_t$ with $a$ real, the potential's term is $2\pi iϙ a\,a'_t$, so even a constant electrostatic potential moves the ordinary divergence, and it moves it proportionally to the field's own temporal component.
 
-What the free article's constraint was. The free condition $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)=0$ is the $\vartheta_{\mathrm{cph}}=0$ slice of the covariant one, and the ordinary divergence agrees with it there because the connection's term vanishes. The coupling therefore does not weaken the constraint; it separates two statements that coincide in the free theory.
+**The check.** Applying the composite $\sum_\imath e_\imath^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\sum_\jmath e_\jmath\tilde\nabla_{\mathrm{gco},\Phi,\jmath}$ to a constant field strength in the background $A_x=b\,r'_t$, so that $F_{\Phi,tx}=b$, gives a scalar part of $-2\pi iϙ b$ uniformly, to $10^{-16}$. With the field strength in the $y$ direction instead — orthogonal to the curvature's plane — it is zero to $10^{-16}$; with $b=0$ it is zero; with $ϙ=0$ it is zero. The four values are the display at four settings and they are the reason the identity is written with the curvature element and not with its trace.
+
+**What the source is in the standard terms.** This is the known constraint of a charged massive vector field: the divergence of the potential is proportional to $F_{\Phi,\mu\nu}F^{\mu\nu}$, and it is the term that makes the longitudinal mode's effective mass background-dependent. The algebra's contribution is not the result but its location — the whole source is one trace, $\mathrm{Sc}(\tilde F_\Phi\tilde F)$, computed by the operator identity the corpus already has, and not a separate computation with a separate sign convention.
+
+What the free article's constraint was. The free condition $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)=0$ is the slice on which both sources vanish — the curvature because it is zero, the potential's bilinear term because there is no connection — and the ordinary divergence agrees with it there. The coupling therefore separates three statements that coincide in the free theory: the covariant condition, the ordinary divergence, and the vanishing of each.
 
 ## A Constant Background
 
@@ -277,8 +280,8 @@ Why the free article could not have it. A real field has no phase to rotate, so 
 
 - A single-element coupling: one operator, one sign pair, one charge. The four classical substitutions are one addition.
 - The closure statement: the carrier must be $\mathbb{B}$, and the free field is its real slice.
-- The covariant field strength and its bilinear extra term, which is the algebra's form of the term an abelian curl does not have.
-- The covariant Lorenz condition, exact, with the curvature confined to the traceless part.
+- The covariant field strength and its bilinear extra term, which is the term the ordinary curl lacks: $\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}$ is not covariant for a charged potential, and the bilinear term is what repairs it.
+- The covariant Lorenz condition as an identity with the source $\frac{2\pi iϙ}{4\pi^{2}\nu_m^{2}}\mathrm{Sc}(\tilde F_\Phi\tilde F)$, and the three settings in which the source vanishes.
 - The charge, which the free field does not have.
 
 **Does not add.**
@@ -286,11 +289,11 @@ Why the free article could not have it. A real field has no phase to rotate, so 
 - No new solution and no new prediction: the equation is the standard minimally coupled Proca equation.
 - No derivation of the charge's value or sign: $ϙ$ is a parameter.
 - No claim that the coupling is forced by the algebra: it is forced by the *localization* of the central phase, which is the minimal coupling's premise and not the algebra's theorem.
-- No claim that the extra term in the field strength is non-abelian in the group-theoretic sense. It is bilinear in the two potentials and it is what the algebra produces; whether it is best read as a non-abelian structure or as the abelian theory's covariant curl is a question of interpretation, and the article records the identity and not the interpretation.
+- No claim that the extra term in the field strength is non-abelian in the group-theoretic sense, and no claim that it is new physics. It is the covariant curl's own term, bilinear in the two potentials, and the standard abelian treatment of a charged vector field has it; what the algebra adds is its derivation from the non-commutativity of the units and its exact size.
 
 ## Open Questions
 
-Whether the extra term is observable. The term $2\pi iϙ\,\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$ is bilinear in the potentials, hence quadratic in the fields and linear in the coupling. In the standard abelian theory the corresponding term is absent and the field strength is the ordinary curl. Whether the difference is a different theory or a different splitting of the same theory between the field term and the interaction term is not settled here, and it is the first thing a variational treatment should answer: §*The Coupled Action* writes the action and states where the two readings part.
+Whether the constraint's source is observable. The divergence is $2\pi iϙ\,\mathrm{Sc}(\tilde F_\Phi\tilde F)/4\pi^{2}\nu_m^{2}$, so a background whose curvature contracts with the field strength moves the longitudinal mode's effective mass, and a strong enough background drives it through zero. That is the vector-condensation regime of a charged massive vector field, and what the algebra does not supply is the sign and the size of the effect for a given background: the identity fixes the source and not its spectrum. What a variational treatment should answer is whether the source enters the action's own constraint the same way, and §*The Coupled Action* writes the action without answering it.
 
 Whether a constant background with curvature is exactly solvable. The symbol is a $4\times4$ matrix with a linear dependence on the coordinate through the connection, so the constant-background computation does not apply. The article's exact statements are confined to zero curvature, and the next case — a constant field strength — is not attempted.
 
@@ -310,7 +313,7 @@ $$
 
 with the field an element of $\mathbb{B}$ and the free field its real slice.
 
-The carrier must be complex because the material sector is not closed: $\vec e_x\vec e_x=-e_t$ leaves it. The field strength carries the connection because the potential is charged, and the extra term is bilinear in the two potentials. The Lorenz condition survives in covariant form, exactly, because the curvature term of the covariant d'Alembertian is traceless, and the ordinary divergence is then fixed by the potential. A constant scalar potential shifts the energy by $ϙ\,a'_t$ and nothing else. The complex carrier has a central phase, the phase is a symmetry, and the current exists; it is the source the free article could not supply.
+The carrier must be complex because the material sector is not closed: $\vec e_x\vec e_x=-e_t$ leaves it. The field strength carries the connection because the potential is charged, and the extra term is bilinear in the two potentials. The Lorenz condition survives in covariant form as an identity with a source: the curvature term of the covariant d'Alembertian is a pure vector, but it multiplies the field strength into a scalar, so the covariant divergence is $2\pi iϙ\,\mathrm{Sc}(\tilde F_\Phi\tilde F)/4\pi^{2}\nu_m^{2}$ and is homogeneous only where that contraction vanishes. A constant scalar potential shifts the energy by $ϙ\,a'_t$ and nothing else. The complex carrier has a central phase, the phase is a symmetry, and the current exists; it is the source the free article could not supply.
 
 The equation is standard. The algebra's contribution is the closure argument, the one-element coupling, the trace computation that gives the constraint, and the current.
 
@@ -348,9 +351,9 @@ The equation is standard. The algebra's contribution is the closure argument, th
 - On the material slice the conjugation is minus the identity, $\tilde A_\Phi^{*}=-\tilde A_\Phi$, exactly.
 - The pairing $\mathrm{Re}\,\mathrm{Sc}(\tilde F\,\overline{\tilde F'})$ is phase invariant to $2\times10^{-15}$.
 - The field term's drift under the phase is of the same order as the term — measured at $4.8$ against $3.8$ in the mean over random draws — so it is not a small correction and the term is genuinely non-invariant.
-- The free symbol's determinant vanishes at $\omega^{2}=4\pi^{2}(\vec\nu_\Phi^{2}+\nu_m^{2})$ to $2\times10^{-26}$ in absolute value and is $\mathcal{O}(10^{5})$ away from it, which is the check that the symbol of §*A Constant Background* is the free article's.
+- The constraint's source is the curvature's contraction and not a number of order machine precision: the composite's scalar part on a constant field strength in the background $A_x=b\,r'_t$ is $-2\pi iϙ b$ to $10^{-16}$, and it is zero to $10^{-16}$ for the orthogonal field strength, for $b=0$ and for $ϙ=0$. The four values are §*The Lorenz Condition and Its Source*'s check, and the free symbol's determinant is the Fourier article's closed form, $-4\pi^{2}\nu_m^{2}(k^{2}-4\pi^{2}\nu_m^{2})^{3}$, not re-derived here.
 
-**Not recomputed here**, and quoted from the band's own sources: the lattice values $3\times10^{-13}$ and $4\times10^{-13}$ in §*The Lorenz Condition in Covariant Form*, the range $0.7$ to $12$ for the extra term in §*The Field Strength Carries the Connection*, and the three ratios in §*The Coupled Word* of the polar companion. Each is a measurement of an identity that is exact above; a reader who wants the numbers should treat them as the source band's and re-measure them before quoting.
+**Not recomputed here**, and quoted from the band's own sources: the range $0.7$ to $12$ for the extra term in §*The Field Strength Carries the Connection*, and the three ratios in §*The Coupled Word* of the polar companion. Each is a measurement of an identity that is exact above; a reader who wants the numbers should treat them as the source band's and re-measure them before quoting.
 
 ## Further Reading
 
@@ -367,4 +370,4 @@ The equation is standard. The algebra's contribution is the closure argument, th
 - Alexandre Proca, "Sur la théorie ondulatoire des électrons positifs et négatifs," *Journal de Physique et le Radium* **7** (1936) 347–353, for the massive vector equation.
 - J. D. Bjorken and S. D. Drell, *Relativistic Quantum Fields* (McGraw-Hill, 1965), for the standard minimally coupled massive vector field and its constraint.
 - Chris Doran and Anthony Lasenby, *Geometric Algebra for Physicists* (Cambridge, 2003), for the covariant derivative and the field strength in geometric algebra.
-- Ta-Pei Cheng and Ling-Fong Li, *Gauge Theory of Elementary Particle Physics* (Oxford, 1984), for the non-abelian field strength and the term an abelian curl does not carry.
+- Ta-Pei Cheng and Ling-Fong Li, *Gauge Theory of Elementary Particle Physics* (Oxford, 1984), for the covariant curl of a charged vector field and for the case, not used here, in which the connection is non-abelian.

@@ -38,8 +38,8 @@ The three-gluon vertex is $\mathcal O(g_s)$ and the four-gluon vertex $\mathcal 
 Contracting with external gluons gives $C_A=3$; contracting the quark vertex gives $C_F=\tfrac43$. The ratio is $3/(4/3)=9/4=2.25$: the gluon's charge under its own group is two and a quarter times the quark's, and the number is rational because it is a bookkeeping of the algebra.
 
 ### 5. The field sources itself
-Moving the structure-constant term of $D_\mu G^{\mu\nu}_a=g_s\bar q\gamma^\nu T_aq$ to the right gives
-$j^\nu_a=\bar q\gamma^\nu T_aq-f_{abc}G^{b\nu\mu}A^c_\mu$. The second term is the gluon's own contribution, so "the source is the matter current" is false at tree order here and true in the abelian case.
+Moving the structure-constant term of $D_\mu G^{\mu\nu}_a=g_s\bar q\mathbf{g}^\nu T_aq$ to the right gives
+$j^\nu_a=\bar q\mathbf{g}^\nu T_aq-f_{abc}G^{b\nu\mu}A^c_\mu$. The second term is the gluon's own contribution, so "the source is the matter current" is false at tree order here and true in the abelian case.
 
 ### 6. Superposition fails at first order
 The sum of two solutions misses the equation by $g_sf^{abc}A^bA^c$, which is first order in $g_s$. At the $Z$ pole $g_s=\sqrt{4\pi\times0.1179}=1.218$, so the defect is not small at unit field strength. There is no exact Coulomb solution for a coloured source either, and plane waves solve only the free equation.

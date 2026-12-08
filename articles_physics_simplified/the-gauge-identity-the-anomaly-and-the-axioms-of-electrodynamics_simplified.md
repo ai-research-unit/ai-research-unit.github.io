@@ -11,7 +11,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ### 1. The identity, and why it is not an anomaly
 
-The identity is the local phase's conservation between two fermion states, $(p'-p)_\mu\Gamma_\mu(p',p)=S^{-1}(p')-S^{-1}(p)$, exact at every order. At tree level $\Gamma_\mu=\gamma_\mu$ and $S^{-1}(p)=\slashed p-m$, so $(p'-p)_\mu\gamma_\mu=\slashed p'-\slashed p=S^{-1}(p')-S^{-1}(p)$ and the check fixes the normalisation. Putting $p'=p-k$ gives the boxed form with the labels reversed, $k$ being the photon's momentum and the longitudinal part the two propagators' difference. Beyond the tree, $\Gamma_\mu=\gamma_\mu+\Lambda_\mu$ and $S^{-1}(p)=\slashed p-m-\Sigma(p)$ leave $k_\mu\Lambda_\mu(p,p-k)=\Sigma(p-k)-\Sigma(p)$, so a two-point computation fixes the vertex's longitudinal content; differentiating at $k=0$ gives $\Gamma_\nu(p,p)=\partial S^{-1}(p)/\partial p_\nu$. Near the pole $\Gamma_\nu=Z_1^{-1}\gamma_\nu+\dots$ and $S^{-1}=Z_2^{-1}(\slashed p-m)+\dots$, so the identity reads $Z_1^{-1}\gamma_\nu=Z_2^{-1}\gamma_\nu$ and $Z_1=Z_2$. Hence $ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0$: the vertex and the fermion renormalise together and the charge runs only through $Z_3$. On $\Gamma_\mu=\gamma_\mu F_1(k^{2})+\frac{i\sigma_{\mu\nu}k_\nu}{2m}F_2(k^{2})$ the identity fixes $F_1(0)=1$ and says nothing about $F_2(0)=\alpha/(2\pi)=1.161\times10^{-3}$, since only the longitudinal slot is contracted with $k_\mu$.
+The identity is the local phase's conservation between two fermion states, $(p'-p)_\mu\Gamma_\mu(p',p)=S^{-1}(p')-S^{-1}(p)$, exact at every order. At tree level $\Gamma_\mu=\mathbf{g}_\mu$ and $S^{-1}(p)=\mathbf{g}_\mu p_\mu-m$, so $(p'-p)_\mu\mathbf{g}_\mu=\mathbf{g}_\mu p'_\mu-\mathbf{g}_\mu p_\mu=S^{-1}(p')-S^{-1}(p)$ and the check fixes the normalisation. Putting $p'=p-k$ gives the boxed form with the labels reversed, $k$ being the photon's momentum and the longitudinal part the two propagators' difference. Beyond the tree, $\Gamma_\mu=\mathbf{g}_\mu+\Lambda_\mu$ and $S^{-1}(p)=\mathbf{g}_\mu p_\mu-m-\Sigma(p)$ leave $k_\mu\Lambda_\mu(p,p-k)=\Sigma(p-k)-\Sigma(p)$, so a two-point computation fixes the vertex's longitudinal content; differentiating at $k=0$ gives $\Gamma_\nu(p,p)=\partial S^{-1}(p)/\partial p_\nu$. Near the pole $\Gamma_\nu=Z_1^{-1}\mathbf{g}_\nu+\dots$ and $S^{-1}=Z_2^{-1}(\mathbf{g}_\mu p_\mu-m)+\dots$, so the identity reads $Z_1^{-1}\mathbf{g}_\nu=Z_2^{-1}\mathbf{g}_\nu$ and $Z_1=Z_2$. Hence $ϙ_{\mathrm R}=Z_1^{-1}Z_2Z_3^{-1/2}ϙ_0=Z_3^{-1/2}ϙ_0$: the vertex and the fermion renormalise together and the charge runs only through $Z_3$. On $\Gamma_\mu=\mathbf{g}_\mu F_1(k^{2})+\frac{iS_{\mu\nu}k_\nu}{2m}F_2(k^{2})$ the identity fixes $F_1(0)=1$ and says nothing about $F_2(0)=\alpha/(2\pi)=1.161\times10^{-3}$, since only the longitudinal slot is contracted with $k_\mu$.
 
 ### 2. BRST, and what the abelian case simplifies
 
@@ -31,10 +31,10 @@ since $\xi\mapsto\xi'$ moves the action by the $s$-exact term $s[(\xi'-\xi)\bar 
 
 ### 3. The axial anomaly
 
-The axial current $j^{5}_\mu=\bar\psi\gamma_\mu\gamma_5\psi$ is conserved classically when $m=0$ and not quantum mechanically:
+The axial current $j^{5}_\mu=\bar\psi\mathbf{g}_\mu\mathsf{V}_{\mathrm{vol}}\psi$ is conserved classically when $m=0$ and not quantum mechanically:
 
 $$
-\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}+2m\bar\psi i\gamma_5\psi .
+\partial_\mu j^{5}_\mu=\frac{ϙ^{2}}{16\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}+2m\bar\psi i\mathsf{V}_{\mathrm{vol}}\psi .
 $$
 
 The divergence is the triangle's, and the triangle is the only contributing diagram; the coefficient is exact at one loop because the anomaly is a topological property of the fermion determinant. It is one number because the AVV amplitude's three longitudinal contractions are not independent — the external momenta sum to zero and the trace is cyclic — so two vector Ward identities can be imposed and the third is fixed: the coefficient is a theorem, not a regulator choice. Higher orders cannot change it: two-loop corrections cancel by $Z_1=Z_2$, and Fujikawa's Jacobian is a one-loop determinant. Hence $\pi^{0}\to\gamma\gamma$, which the classical axial symmetry would forbid, has rate

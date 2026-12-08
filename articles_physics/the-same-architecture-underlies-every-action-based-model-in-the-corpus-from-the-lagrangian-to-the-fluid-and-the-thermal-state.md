@@ -91,7 +91,7 @@ The table is schematic and is here to show the use of the fixed/supplied table, 
 | slot | real scalar | Dirac spinor |
 |---|---|---|
 | carrier | scalar, dimension $1$ | spinor, dimension $2$ |
-| density | a kinetic term and a potential, $\tfrac12\partial\phi\,\partial\phi-V(\phi)$ | the Dirac density, $\bar\psi(i\gamma\partial-m)\psi$ |
+| density | a kinetic term and a potential, $\tfrac12\partial\phi\,\partial\phi-V(\phi)$ | the Dirac density, $\bar\psi(\mathbf{D}_{\partial}-m)\psi$ |
 | field equation | Klein–Gordon | Dirac |
 | current | the shift current, $\partial\phi$ | the vector current, $\bar\psi\gamma\psi$ |
 | promotion | commutator; spin $0$, Bose statistics | anticommutator; spin $\tfrac12$, Fermi statistics |

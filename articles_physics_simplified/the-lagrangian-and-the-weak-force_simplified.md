@@ -7,7 +7,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Symbols:** $W_{\pm,\imath}$ the complex massive vector fields with mass $M_W=2.6265\times10^{-18}$, $W_{+,\imath\jmath}=\partial_\imath W_{+,\jmath}-\partial_\jmath W_{+,\imath}$ its curvature, $J_{+,\imath}=\bar{\tilde{\Xi}}_{\mathrm{u}}\,\gamma_\imath(1-\gamma_5)\tilde{\Xi}_{\mathrm{d}}$ the charged current with $\mathrm{u}$ and $\mathrm{d}$ the upper and lower members of a doublet and $J_{-,\imath}=J_{+,\imath}^{\dagger}$, $g$ the coupling, and $G_F=1.0920\times10^{34}$ the Fermi constant.
+**Symbols:** $W_{\pm,\imath}$ the complex massive vector fields with mass $M_W=2.6265\times10^{-18}$, $W_{+,\imath\jmath}=\partial_\imath W_{+,\jmath}-\partial_\jmath W_{+,\imath}$ its curvature, $J_{+,\imath}=\bar{\tilde{\Xi}}_{\mathrm{u}}\,\mathbf{g}_\imath(1-\mathsf{V}_{\mathrm{vol}})\tilde{\Xi}_{\mathrm{d}}$ the charged current with $\mathrm{u}$ and $\mathrm{d}$ the upper and lower members of a doublet and $J_{-,\imath}=J_{+,\imath}^{\dagger}$, $g$ the coupling, and $G_F=1.0920\times10^{34}$ the Fermi constant.
 
 The action is
 
@@ -41,7 +41,7 @@ In the unitary fixing condition the $W$'s three polarizations are all physical a
 
 ### 3. The vertex is chiral, the coefficient is a ratio of two numbers
 
-The interaction's structure is fixed by the algebra's chirality projection — the right multiplication by $\vec e_z$, whose component form is $(1-\gamma_5)$ — and its strength by the ratio $g^2/M_W^2$; neither is a new parameter.
+The interaction's structure is fixed by the algebra's chirality projection — the right multiplication by $\vec e_z$, whose component form is $(1-\mathsf{V}_{\mathrm{vol}})$ — and its strength by the ratio $g^2/M_W^2$; neither is a new parameter.
 
 This is the one place where a weak-interaction statement is exact in the algebra and not transcribed: the projection is an algebraic operation and the current an algebra bilinear, so the vertex is carried, while the mass and the coupling are not — the article's status is therefore mixed.
 
@@ -49,7 +49,7 @@ What the structure predicts: $\Gamma(\pi\to e\xi_{\mathrm{neu}})/\Gamma(\pi\to\m
 
 ### 4. The charged current is the ladder current, and the weak isospin current is not conserved by the vacuum
 
-Before breaking, the fermion sector is invariant under global $\mathrm{SU}(2)_L$ with Noether currents $J_{a,\imath}=\bar{\tilde{\Xi}}\gamma_\imath\tau_a\tilde{\Xi}$; the ladder combinations $J_{\pm,\imath}=J_{1,\imath}\mp iJ_{2,\imath}$ are the charged currents, and the $W$'s interaction term is what making the symmetry local does to them.
+Before breaking, the fermion sector is invariant under global $\mathrm{SU}(2)_L$ with Noether currents $J_{a,\imath}=\bar{\tilde{\Xi}}\mathbf{g}_\imath\tau_a\tilde{\Xi}$; the ladder combinations $J_{\pm,\imath}=J_{1,\imath}\mp iJ_{2,\imath}$ are the charged currents, and the $W$'s interaction term is what making the symmetry local does to them.
 
 The charged current is conserved in the massless limit and fails to be conserved when the fermions have mass, because a mass term couples the two chiralities and the current is one of them; the divergence is proportional to the mass. The axial current's divergence contains the triangle anomaly, which cancels between the doublet's members in the Standard Model. Translation invariance gives $T_{\imath\jmath}$ with fermion and $W$ contributions, nonzero trace because of the mass. And no conserved charge survives the breaking except the electric charge: the weak isospin current is not conserved by the vacuum, which is the same statement as the $W$'s mass.
 
@@ -71,6 +71,6 @@ Eliminating the $W$ from its own charged-current action is an exact Gaussian int
 
 ## What This Simplification Omits
 
-- The introduction's placing of the article in the electroweak sector, the conventions section, the open question on whether the $(1-\gamma_5)$ projection is derivable, the summary, the notation table and the further reading.
+- The introduction's placing of the article in the electroweak sector, the conventions section, the open question on whether the $(1-\mathsf{V}_{\mathrm{vol}})$ projection is derivable, the summary, the notation table and the further reading.
 
 Kept: the claim and the full action with every symbol and both constants; the standing; the momentum-space equation and its solution; the exact non-local action with the propagator; the expansion, the $O(\partial^2/M_W^2)$ correction and the $1.55\times10^{-6}$ at $3.2644\times10^{-21}$; the coefficient counting; the scale and unitarity bound $4\pi\,M_W/g$ with the forty years; the unitary-versus-covariant fixing remark; the chiral vertex as the algebra's projection with the mixed-status statement; all three predicted ratios; the three non-predictions; the $\mathrm{SU}(2)_L$ currents, the ladder combinations and the mass-proportional divergence; the anomaly cancellation and the trace remark; the non-conservation of weak isospin by the vacuum; and the adds-and-relabels ledger.

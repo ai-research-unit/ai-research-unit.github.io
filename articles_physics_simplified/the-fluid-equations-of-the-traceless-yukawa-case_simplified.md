@@ -31,7 +31,7 @@ Continuity is an identity, not an equation: the phase is quotiented by $\mathrm{
 | moment | contains $y$ | change |
 |---|---|---|
 | $\xi^{\dagger}\xi$ (density) | no | none |
-| $\bar\xi\gamma_{\imath}\xi$ (current) | yes, mass correction | $\Xi_{0}$ for $\Xi$ |
+| $\bar\xi\mathbf{g}_{\imath}\xi$ (current) | yes, mass correction | $\Xi_{0}$ for $\Xi$ |
 | spin bilinear | yes | same substitution |
 | $\bar\xi\xi$ (scalar density) | yes | trace coupling removed |
 

@@ -19,7 +19,7 @@ $\mu_{\Xi}\operatorname{tr}\Xi^{2}$.
 ### 2. The fermion step
 
 $$
-\det\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\ \longrightarrow\ \det(iD\!\!\!/)
+\det\bigl(\mathbf{D}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\ \longrightarrow\ \det(\mathbf{D})
 \ \text{at }\Xi=0 .
 $$
 

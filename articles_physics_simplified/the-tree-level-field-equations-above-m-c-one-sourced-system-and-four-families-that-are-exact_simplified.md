@@ -6,7 +6,7 @@
 **Claim.** With the coupling restored, the tree-level Euler–Lagrange system is three equations — a sourced, nonlinear Yang–Mills equation for the fifteen connections, one covariant matrix wave equation for the sixteen real scalars, and a first-order equation for the fermions whose mass matrix vanishes at the vacuum — and only four families of solution can be written down, because the system is coupled where the force-free case decoupled.
 
 $$
-\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath}\quad\big|\quad D^2\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}\quad\big|\quad\bigl(iD\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath}\quad\big|\quad D^2\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}\quad\big|\quad\bigl(\mathbf{D}\,+\mathbb{M}(\Xi)\bigr)\xi=0
 $$
 
 ## The Load-Bearing Ideas
@@ -17,7 +17,7 @@ $$
 |---|---|---|---|---|
 | $A_{a,\imath}$ | $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath}$ | $2$ | no — $D$ contains $A$ | $\xi\bar\xi$ and $\Xi$ |
 | $\Xi$ | $D^2\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}$ | $2$ | no — quartic and covariant | $\xi\bar\xi$ |
-| $\bar\xi$ | $\bigl(iD\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0$ | $1$ | in $\xi$, given $A$ and $\Xi$ | $A$ and $\Xi$ |
+| $\bar\xi$ | $\bigl(\mathbf{D}\,+\mathbb{M}(\Xi)\bigr)\xi=0$ | $1$ | in $\xi$, given $A$ and $\Xi$ | $A$ and $\Xi$ |
 
 Against the force-free table, where the first row reads *yes* and the last column reads *nothing*, here the connection is sourced and therefore nonlinear, and the equation it obeys is the one the fluid chart calls the Euler equation. The two covariant derivatives are the two ways the connection acts, both carrying the single coupling:
 
@@ -30,7 +30,7 @@ the scalar in the adjoint and the fermion in the fundamental times a blind copy 
 ### 2. The connection equation: sourced, nonlinear and fifteen at once
 
 $$
-\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath},\qquad j_{a,\jmath}=\sum_f\bar\xi_f\gamma_{\jmath}t_a\xi_f+2i\operatorname{tr}\bigl((D_{\jmath}\Xi)[t_a,\Xi]\bigr).
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath},\qquad j_{a,\jmath}=\sum_f\bar\xi_f\mathbf{g}_{\jmath}t_a\xi_f+2i\operatorname{tr}\bigl((D_{\jmath}\Xi)[t_a,\Xi]\bigr).
 $$
 
 The first piece is the fermion's and the second the scalar's, and they are not of the same kind: the fermion bilinear is a number per label, while the scalar piece is bilinear in $\Xi$ and carries a derivative, so it is the current of a field that is itself charged — and that second piece is the fluid chart's centrifugal current, a flow of a stratified condensate carrying charge in its internal rotation.
@@ -62,10 +62,10 @@ Linearising about the vacuum gives the spectrum: with $\Xi=\Xi_0+\frac{c}{\sqrt8
 ### 4. The fermion equation: a mass matrix that vanishes at the vacuum
 
 $$
-\mathbb{M}(\Xi)=y\,\Xi_0+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1},\qquad \bigl(iD\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0 .
+\mathbb{M}(\Xi)=y\,\Xi_0+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb{1},\qquad \bigl(\mathbf{D}\,+\mathbb{M}(\Xi)\bigr)\xi=0 .
 $$
 
-The mass matrix splits as $\Xi$ does, one term on the traceless block and one on the trace, which is why there are two Yukawa matrices and eight numbers; at the vacuum $\mathbb{M}(0)=0$, since every term is linear in $\Xi$, so the equation is the free prototype sixteen times. In a constant background the matrix can be diagonalised and its eigenvalues are the masses: $\Xi_0$ acts on the quartet index, so its four eigenvalues supply four masses, and $y_{\alpha\beta}$, $y'_{\alpha\beta}$ weight which flavour pairs sit at which — at $\bar\Xi=0$ all four vanish and all sixteen fields are massless. Squaring the equation is legitimate only where the background is constant: with $\Xi$ varying, $\mathbb{M}(\Xi)$ does not commute with $D\!\!\!/\,$, so the square produces $D\!\!\!/\,\mathbb{M}$ terms that are not a mass — which is why the corpus never quotes a position-dependent fermion mass. And the covariant derivative is where the coupling reaches the fermions, the same $g_4$ as in the other two equations, so the three equations carry one parameter between them.
+The mass matrix splits as $\Xi$ does, one term on the traceless block and one on the trace, which is why there are two Yukawa matrices and eight numbers; at the vacuum $\mathbb{M}(0)=0$, since every term is linear in $\Xi$, so the equation is the free prototype sixteen times. In a constant background the matrix can be diagonalised and its eigenvalues are the masses: $\Xi_0$ acts on the quartet index, so its four eigenvalues supply four masses, and $y_{\alpha\beta}$, $y'_{\alpha\beta}$ weight which flavour pairs sit at which — at $\bar\Xi=0$ all four vanish and all sixteen fields are massless. Squaring the equation is legitimate only where the background is constant: with $\Xi$ varying, $\mathbb{M}(\Xi)$ does not commute with $-i\mathbf{D}\,$, so the square produces $-i\mathbf{D}\,\mathbb{M}$ terms that are not a mass — which is why the corpus never quotes a position-dependent fermion mass. And the covariant derivative is where the coupling reaches the fermions, the same $g_4$ as in the other two equations, so the three equations carry one parameter between them.
 
 ### 5. The four families, and which are exact
 
@@ -77,7 +77,7 @@ The mass matrix splits as $\Xi$ does, one term on the traceless block and one on
 | $\xi$ in a fixed $\Xi$ | no — back-reaction omitted | the bilinear source in both equations |
 | coupled | not in closed form | — |
 
-The gauge sector alone means $\Xi=0$, $\xi=0$ and $A$ solving $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=0$ — pure gauge, or an instanton, or a superposition of well-separated ones — exact for the whole system but exact and not closed-form. The scalar sector alone takes $A=0$, $\xi=0$ and $\partial^2\Xi+\tfrac12\nabla V=0$, the force-free scalar problem verbatim. The fermions alone take $A=0$, $\Xi=0$, leaving $i\partial\!\!\!/\,\xi=0$, sixteen massless Weyl fields with no interaction because $\Xi=0$ kills the Yukawa vertex. The mixed family is exact for that background and not a solution of the coupled system, because $\xi\ne0$ puts the bilinear $\mathcal{Y}$ into the scalar equation and $j$ into the connection equation. The sharpest statement of what the coupling costs: the force-free family *connections at any amplitude with everything else at the vacuum* exists here too, but the connection's equation inside it is nonlinear, so "any amplitude" becomes "any solution of a nonlinear equation" — a difference in what is known and not in what is true.
+The gauge sector alone means $\Xi=0$, $\xi=0$ and $A$ solving $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=0$ — pure gauge, or an instanton, or a superposition of well-separated ones — exact for the whole system but exact and not closed-form. The scalar sector alone takes $A=0$, $\xi=0$ and $\partial^2\Xi+\tfrac12\nabla V=0$, the force-free scalar problem verbatim. The fermions alone take $A=0$, $\Xi=0$, leaving $\mathbf{D}_{\partial}\,\xi=0$, sixteen massless Weyl fields with no interaction because $\Xi=0$ kills the Yukawa vertex. The mixed family is exact for that background and not a solution of the coupled system, because $\xi\ne0$ puts the bilinear $\mathcal{Y}$ into the scalar equation and $j$ into the connection equation. The sharpest statement of what the coupling costs: the force-free family *connections at any amplitude with everything else at the vacuum* exists here too, but the connection's equation inside it is nonlinear, so "any amplitude" becomes "any solution of a nonlinear equation" — a difference in what is known and not in what is true.
 
 ### 6. What changes when the coupling returns
 

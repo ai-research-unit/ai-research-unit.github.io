@@ -364,13 +364,13 @@ $$
 
 the phase translated and the other seven parameters fixed, exact to $10^{-16}$. For a pure connection $A_{\imath}=\partial_{\imath}\Lambda$ the added term is a derivative of $2\piϙ\Lambda$, so the whole effect is a reparameterisation of one coordinate. The one caveat is the chart's: for a finite shift the translated angle may leave the normal-form interval, and the excess is absorbed by the other factors, so the field is closed under the symmetry and the chart is not.
 
-**The equation in the chart, and the constraint.** The second-order operator becomes the first-order brackets contracted with the units as the field's own frame sees them, $\tilde A^{-1}e_{\imath}^{\natural}\tilde A$ — a contraction with a *field-dependent* frame, which is the chart's real content: the equation is the free one written in the field's frame, with the connection shifted. The trace is the constraint, one real equation among the eight:
+**The equation in the chart, and the constraint.** The second-order operator becomes the first-order brackets contracted with the units as the field's own frame sees them, $\tilde A^{-1}e_{\imath}^{\natural}\tilde A$ — a contraction with a *field-dependent* frame, which is the chart's real content: the equation is the free one written in the field's frame, with the connection shifted. The trace is the constraint, one complex equation among the four — two real ones among the eight:
 
 $$
-\mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)=0,
+\mathrm{Sc}\bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A\bigr)=\frac{2\pi iϙ}{4\pi^{2}\nu_m^{2}}\,\mathrm{Sc}\bigl(\tilde F_\Phi\tilde F\bigr),
 $$
 
-the covariant Lorenz condition, built from the scale and phase brackets and the connection's temporal slot, with the frame's brackets absent from it — because the curvature is traceless and the trace is blind to the frame. The element form computes it; the chart shows why it is blind.
+the covariant Lorenz condition, built from the scale and phase brackets and the connection's temporal slot, with the frame's brackets absent from it — because the trace of the *operator* is blind to the frame. What the trace is not blind to is the curvature multiplied by the field strength: the constraint is inhomogeneous, with $2\pi iϙ\,\mathrm{Sc}(\tilde F_\Phi\tilde F)/4\pi^{2}\nu_m^{2}$ on the right, and the chart's scale and phase brackets are exactly the slots that carry the connection into it.
 
 The mass term's frame factor is where the chart is sharper than anything in the element form: with the rotor trivial the invariant length is $\varrho^{2}$ to $10^{-14}$ for every rapidity, and with the rotor engaged and collinear with the boost the ratio $\mathrm{Sc}(\tilde A^{*}\tilde A^{\natural})/\varrho^{2}$ is independent of the rapidity — $0.7648$ at rapidities $0$, $2$ and $5$ alike for $\theta_{\mathrm{axr}}=0.7$ — while with the two axes perpendicular the same angle gives $0.7648$, $0.7010$ and $0.4401$ at rapidities $0$, $1$ and $2$. **The mass term is the one object in the action that sees the frame's non-Lorentz part, and it sees it only through the angle between the rotor's axis and the boost's.** The coupling does not change that sentence, because the connection cannot reach either angle.
 

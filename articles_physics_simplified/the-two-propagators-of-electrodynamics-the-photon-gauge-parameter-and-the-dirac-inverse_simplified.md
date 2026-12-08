@@ -7,8 +7,8 @@
 $$
 D_{\mu\nu}(k)=\frac{-i}{k^{2}+i\epsilon}\Bigl(\delta_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^{2}}\Bigr),
 \qquad
-S(p)=\frac{i}{\gamma_\mu p_\mu-m+i\epsilon}
-=\frac{i(\gamma_\mu p_\mu+m)}{p^{2}-m^{2}+i\epsilon}.
+S(p)=\frac{i}{\mathbf{g}_\mu p_\mu-m+i\epsilon}
+=\frac{i(\mathbf{g}_\mu p_\mu+m)}{p^{2}-m^{2}+i\epsilon}.
 $$
 The photon's inverse exists for every $\xi$ because the operator is transverse, and only the transverse part is fixed by the action; the longitudinal part is the gauge choice, and amplitudes are independent of it. The fermion's inverse is the Dirac operator's, not the Klein–Gordon one's, and the difference is the spin structure that makes the trace table and the magnetic moment.
 
@@ -16,7 +16,7 @@ The photon's inverse exists for every $\xi$ because the operator is transverse, 
 
 ### 1. Two inverses of two quadratic forms
 
-The free density is quadratic, $\mathcal L_0=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\bar\psi(i\gamma_\mu\partial_\mu-m)\psi$, and each quadratic form has an inverse in momentum space, defined by $D_{\mu\rho}(k)D^{-1}_{\rho\nu}(k)=\delta_{\mu\nu}$ for the photon and $S(p)S^{-1}(p)=\mathbf 1$ for the fermion. The photon's operator is
+The free density is quadratic, $\mathcal L_0=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\bar\psi(i\mathbf{g}_\mu\partial_\mu-m)\psi$, and each quadratic form has an inverse in momentum space, defined by $D_{\mu\rho}(k)D^{-1}_{\rho\nu}(k)=\delta_{\mu\nu}$ for the photon and $S(p)S^{-1}(p)=\mathbf 1$ for the fermion. The photon's operator is
 $$
 \bigl(D^{-1}\bigr)_{\mu\nu}(k)=k^{2}\delta_{\mu\nu}-k_\mu k_\nu ,
 $$
@@ -24,11 +24,11 @@ the transverse projector times $k^{2}$, and it is not invertible on the whole sp
 $$
 D_{\mu\nu}(k)=\frac{-i}{k^{2}}\Bigl(\delta_{\mu\nu}-(1-\xi)\frac{k_\mu k_\nu}{k^{2}}\Bigr),
 $$
-with $\xi$ the one free number; the check is $(k^{2}\delta_{\mu\rho}-k_\mu k_\rho)D_{\rho\nu}=-i\delta_{\mu\nu}$ for every $\xi$, because the longitudinal term is annihilated by the projector. The $+i\epsilon$ moves the poles off the real axis, $k_0=\pm(|\vec k|-i\epsilon)$, so the contour can be rotated; it is the boundary condition that makes the line time-ordered. The fermion's operator is $\gamma_\mu p_\mu-m$, whose inverse is
+with $\xi$ the one free number; the check is $(k^{2}\delta_{\mu\rho}-k_\mu k_\rho)D_{\rho\nu}=-i\delta_{\mu\nu}$ for every $\xi$, because the longitudinal term is annihilated by the projector. The $+i\epsilon$ moves the poles off the real axis, $k_0=\pm(|\vec k|-i\epsilon)$, so the contour can be rotated; it is the boundary condition that makes the line time-ordered. The fermion's operator is $\mathbf{g}_\mu p_\mu-m$, whose inverse is
 $$
-S(p)=\frac{i}{\gamma_\mu p_\mu-m}=\frac{i(\gamma_\mu p_\mu+m)}{p^{2}-m^{2}},
+S(p)=\frac{i}{\mathbf{g}_\mu p_\mu-m}=\frac{i(\mathbf{g}_\mu p_\mu+m)}{p^{2}-m^{2}},
 $$
-the second form multiplying by $\gamma_\mu p_\mu+m$ and using $(\gamma\cdot p)^{2}=p^{2}$; the pole is at $p^{2}=m^{2}$, and the $+i\epsilon$ is again the boundary condition. Both propagators are distributions, not functions: the pole prescription is part of the definition, and dropping it changes the answer.
+the second form multiplying by $\mathbf{g}_\mu p_\mu+m$ and using $(\mathbf{g}_\mu p_\mu)^{2}=p^{2}$; the pole is at $p^{2}=m^{2}$, and the $+i\epsilon$ is again the boundary condition. Both propagators are distributions, not functions: the pole prescription is part of the definition, and dropping it changes the answer.
 
 ### 2. The gauge parameter
 
@@ -36,7 +36,7 @@ The photon's quadratic operator is transverse, so it fixes $D_{\mu\nu}$ only up 
 
 ### 3. The Dirac inverse
 
-The Dirac operator is first order, $\gamma_\mu p_\mu-m$, and its inverse is not the Klein–Gordon propagator $i/(p^{2}-m^{2})$: multiplying by $\gamma_\mu p_\mu+m$ gives the scalar denominator times the matrix numerator, so the propagator carries a spin structure the scalar's does not. The numerator is the completeness relation continued off shell, $\gamma_\mu p_\mu+m=\sum_su_s(p)\bar u_s(p)$, projecting onto positive-energy solutions on shell; the residue at $p^{2}=m^{2}$ is the wave-function normalisation. The two poles are the particle and the antiparticle, and the $i\epsilon$ puts the particle pole below and the antiparticle pole above the real axis, which is what makes the Feynman propagator the time-ordered product $\langle0|T\psi(x)\bar\psi(y)|0\rangle$. The Klein–Gordon propagator is the square's inverse, $i/(p^{2}-m^{2})$, and it has the same poles; the Dirac propagator differs by the numerator, which is why a fermion loop is a trace with a $\gamma\cdot p+m$ at each external pair and a scalar loop is not. The massless limit is smooth, $S(p)=i\gamma_\mu p_\mu/p^{2}$, and the pole at $p^{2}=0$ is the same one the photon has.
+The Dirac operator is first order, $\mathbf{g}_\mu p_\mu-m$, and its inverse is not the Klein–Gordon propagator $i/(p^{2}-m^{2})$: multiplying by $\mathbf{g}_\mu p_\mu+m$ gives the scalar denominator times the matrix numerator, so the propagator carries a spin structure the scalar's does not. The numerator is the completeness relation continued off shell, $\mathbf{g}_\mu p_\mu+m=\sum_su_s(p)\bar u_s(p)$, projecting onto positive-energy solutions on shell; the residue at $p^{2}=m^{2}$ is the wave-function normalisation. The two poles are the particle and the antiparticle, and the $i\epsilon$ puts the particle pole below and the antiparticle pole above the real axis, which is what makes the Feynman propagator the time-ordered product $\langle0|T\psi(x)\bar\psi(y)|0\rangle$. The Klein–Gordon propagator is the square's inverse, $i/(p^{2}-m^{2})$, and it has the same poles; the Dirac propagator differs by the numerator, which is why a fermion loop is a trace with a $\mathbf{g}_\mu p_\mu+m$ at each external pair and a scalar loop is not. The massless limit is smooth, $S(p)=i\mathbf{g}_\mu p_\mu/p^{2}$, and the pole at $p^{2}=0$ is the same one the photon has.
 
 ### 4. Why the two are enough
 
@@ -55,14 +55,14 @@ They are not the dressed propagators: the self-energy and the vacuum polarisatio
 ## Five-Sentence Summary
 
 1. The photon propagator is the inverse of $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$, exists for every $\xi$ because the operator is transverse, and carries the gauge freedom in its longitudinal part.
-2. The fermion propagator is the inverse of $\gamma_\mu p_\mu-m$, with the numerator $\gamma_\mu p_\mu+m$ and the Klein–Gordon denominator $p^{2}-m^{2}$.
+2. The fermion propagator is the inverse of $\mathbf{g}_\mu p_\mu-m$, with the numerator $\mathbf{g}_\mu p_\mu+m$ and the Klein–Gordon denominator $p^{2}-m^{2}$.
 3. The $i\epsilon$ is the Feynman contour, putting the particle pole below and the antiparticle pole above the real axis.
 4. $\xi$ cancels against conserved currents, which is why Feynman gauge is enough; the scalar propagator has no $\xi$, no spin sum and no numerator.
 5. The tree lines are the first term of the dressed series, and their unit residues say $Z_3=Z_2=1$ at tree order.
 
 ## One-Sentence Version
 
-The photon and fermion propagators are the inverses of $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$ and $\gamma_\mu p_\mu-m$, the first carrying a gauge parameter that cancels against conserved currents and the second carrying the spin numerator that distinguishes it from the Klein–Gordon propagator.
+The photon and fermion propagators are the inverses of $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$ and $\mathbf{g}_\mu p_\mu-m$, the first carrying a gauge parameter that cancels against conserved currents and the second carrying the spin numerator that distinguishes it from the Klein–Gordon propagator.
 
 ## What This Simplification Omits
 

@@ -12,7 +12,7 @@ fermion — with one coupling. The parent has seven and four. The rule set is th
 
 $$
 D_{ab,\imath\jmath}=\frac{-i\delta_{ab}}{k^{2}}\Bigl(g_{\imath\jmath}-(1-\zeta)\frac{k_{\imath}k_{\jmath}}{k^{2}}\Bigr),
-\qquad D_{ab}=\frac{i\delta_{ab}}{k^{2}},\qquad S_{f}=\frac{i\varepsilon\!\cdot\!\gamma k}{k^{2}}.
+\qquad D_{ab}=\frac{i\delta_{ab}}{k^{2}},\qquad S_{f}=\frac{i\varepsilon\!\cdot\!\mathbf{g} k}{k^{2}}.
 $$
 
 No scalar propagator and no mixed propagator: the matrix is block-diagonal in gauge, ghost and fermion.
@@ -20,7 +20,7 @@ No scalar propagator and no mixed propagator: the matrix is block-diagonal in ga
 ### 2. The vertices
 
 $g_{4}f_{abc}$ times the standard momentum structure; $-ig_{4}^{2}$ times two structure-constant brackets;
-$-ig_{4}\gamma_{\imath}t_{a}$ on the fundamental, $+ig_{4}\gamma_{\imath}t_{a}^{*}$ on the conjugate. Four
+$-ig_{4}\mathbf{g}_{\imath}t_{a}$ on the fundamental, $+ig_{4}\mathbf{g}_{\imath}t_{a}^{*}$ on the conjugate. Four
 scalar-attached vertex types are absent because there is no scalar leg to draw.
 
 ### 3. The colour factors

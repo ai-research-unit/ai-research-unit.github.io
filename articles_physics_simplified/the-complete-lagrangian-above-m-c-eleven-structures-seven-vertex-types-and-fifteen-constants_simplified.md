@@ -54,7 +54,7 @@ with
 $$
 \begin{aligned}
 \mathcal L_1&=-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath} &&\text{(row 1)},\\
-\mathcal L_{1/2}&=\sum_{f=1}^8\bar\xi_f\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_f &&\text{(row 2)},\\
+\mathcal L_{1/2}&=\sum_{f=1}^8\bar\xi_f\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\bigr)\xi_f &&\text{(row 2)},\\
 \mathcal L_0&=\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)-V(\Xi) &&\text{(rows 3 to 9)},\\
 \mathcal L_{1/2\otimes0}&=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}\Xi_0\,\xi_{\beta}+y'_{\alpha\beta}(\operatorname{tr}\Xi)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.} &&\text{(rows 10, 11)},\\
 \mathcal L_{1,\mathrm{top}}&=\theta_4\frac{g_4^2}{16\pi^2}\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda} &&\text{(no row)},\\
@@ -88,13 +88,13 @@ These are the Standard Model's five blocks. The difference is the group, the con
 |---|---|---|---|---|
 | $AAA$ | $\mathcal L_1$ | $1$ | $g_4$ | $80$ nonzero brackets of $105$ pairs |
 | $AAAA$ | $\mathcal L_1$ | $1$ | $g_4^2$ | $120$ symmetric pairs |
-| $\bar\xi A\xi$ | $\mathcal L_{1/2}$ | $2$ | $g_4$ | one $\gamma_{\imath}$, $15$ generators, two blocks |
+| $\bar\xi A\xi$ | $\mathcal L_{1/2}$ | $2$ | $g_4$ | one $\mathbf{g}_{\imath}$, $15$ generators, two blocks |
 | $A\Xi\Xi$ | $\mathcal L_0$ | $3$ | $g_4$ | $15$ |
 | $AA\Xi\Xi$ | $\mathcal L_0$ | $3$ | $g_4^2$ | $120$ symmetric pairs |
 | $\Xi\Xi\Xi\Xi$ | $\mathcal L_0$ | $6$–$9$ | $6$ | four monomials |
 | $\bar\xi\xi\Xi$ | $\mathcal L_{1/2\otimes0}$ | $10$, $11$ | $3$ | two structures |
 
-The fifth column counts arrays and not couplings: $80$ is not eighty couplings and $120$ is not a hundred and twenty — the coupling is one number in each row and the arrays are the components the group forces it into. Row $1$ carries both gauge vertices with their ratio fixed, the quartic being the square of the commutator, so it exists because the triple does and a theory with no triple vertex has no quartic one. Row $2$ carries one gamma structure and hence one vertex shape, since at dimension four the bilinear can carry $\gamma_{\imath}$ and nothing else, the Pauli term being dimension five. Row $3$ produces the two mixed vertices with one and two generator indices, a hundred and twenty and not two hundred and twenty-five because $\operatorname{tr}[A_a,\Xi]^{\dagger}[A_b,\Xi]$ is symmetric in the pair. Rows $6$–$9$ are one shape with four monomials and no vertex separates $\lambda_1$ from $\lambda_2$: the amplitude is $\lambda_1\mathcal{O}_1+\dots+\lambda_4\mathcal{O}_4$ on the four external legs, and four constants stand behind that vertex and not six because rows $4$ and $5$ are quadratic and $\partial^4(\mu_{\Xi}\operatorname{tr}\Xi^2)=0$ identically. Rows $10$ and $11$ are one shape in the Feynman rules and two rows in the ledger, which is why eleven rows give seven types and not eleven.
+The fifth column counts arrays and not couplings: $80$ is not eighty couplings and $120$ is not a hundred and twenty — the coupling is one number in each row and the arrays are the components the group forces it into. Row $1$ carries both gauge vertices with their ratio fixed, the quartic being the square of the commutator, so it exists because the triple does and a theory with no triple vertex has no quartic one. Row $2$ carries one gamma structure and hence one vertex shape, since at dimension four the bilinear can carry $\mathbf{g}_{\imath}$ and nothing else, the Pauli term being dimension five. Row $3$ produces the two mixed vertices with one and two generator indices, a hundred and twenty and not two hundred and twenty-five because $\operatorname{tr}[A_a,\Xi]^{\dagger}[A_b,\Xi]$ is symmetric in the pair. Rows $6$–$9$ are one shape with four monomials and no vertex separates $\lambda_1$ from $\lambda_2$: the amplitude is $\lambda_1\mathcal{O}_1+\dots+\lambda_4\mathcal{O}_4$ on the four external legs, and four constants stand behind that vertex and not six because rows $4$ and $5$ are quadratic and $\partial^4(\mu_{\Xi}\operatorname{tr}\Xi^2)=0$ identically. Rows $10$ and $11$ are one shape in the Feynman rules and two rows in the ledger, which is why eleven rows give seven types and not eleven.
 
 ### 4. The gauge rows and the two ledgers
 

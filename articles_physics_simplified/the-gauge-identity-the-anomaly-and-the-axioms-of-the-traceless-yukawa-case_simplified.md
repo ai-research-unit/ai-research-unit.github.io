@@ -34,7 +34,7 @@ The cubic anomaly is $\operatorname{tr}(\{T^{a},T^{b}\}T^{c})$ over the fermion 
 ### 4. The axial current
 
 $$
-\partial_{\mu}j^{\mu}_{5}=2i\,\bar\xi\,M\gamma_{5}\xi+\frac{g_{4}^{2}}{16\pi^{2}}\epsilon^{\mu\nu\kappa\lambda}\operatorname{tr}F_{\mu\nu}F_{\kappa\lambda},
+\partial_{\mu}j^{\mu}_{5}=2i\,\bar\xi\,M\mathsf{V}_{\mathrm{vol}}\xi+\frac{g_{4}^{2}}{16\pi^{2}}\epsilon^{\mu\nu\kappa\lambda}\operatorname{tr}F_{\mu\nu}F_{\kappa\lambda},
 \qquad
 M=y\Xi_{0}.
 $$

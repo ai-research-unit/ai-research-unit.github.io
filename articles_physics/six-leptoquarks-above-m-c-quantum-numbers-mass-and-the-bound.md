@@ -119,7 +119,7 @@ So the scale is not free and not low. Whatever else the model does, the sextet c
 **The chain, stated once, because the corpus's shorthand hides a factor of three.** The decay bounds the operator coefficient, not the mass:
 
 $$
-\mathcal L_{\text{eff}}\supset\frac{g_4^{2}}{2M_X^{2}}\bigl(\bar q\gamma q\bigr)\bigl(\bar\ell\gamma\ell\bigr)
+\mathcal L_{\text{eff}}\supset\frac{g_4^{2}}{2M_X^{2}}\bigl(\bar q\mathbf{g}_\mu q\bigr)\bigl(\bar\ell\mathbf{g}_\mu\ell\bigr)
 \quad\Longrightarrow\quad
 M_X>\frac{\Lambda\,g_4}{\sqrt2},\qquad \Lambda>1.47\times10^{-14}.
 $$

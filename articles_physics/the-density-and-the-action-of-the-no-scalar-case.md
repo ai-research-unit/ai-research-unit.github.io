@@ -55,7 +55,7 @@ $$
 
 with $\bar\xi_{f}$ in the conjugate representation, where the derivative acts with $-t_{a}^{*}$. The index
 $f=1,\dots,8$ runs over the Weyl fields; the sum is over eight summands and sixteen states. Expanding the
-covariant derivative gives the kinetic term $\bar\xi\, i\varepsilon\!\cdot\!\gamma\partial\,\xi$ and the
+covariant derivative gives the kinetic term $\bar\xi\, i\varepsilon\!\cdot\!\mathbf{g}\partial\,\xi$ and the
 $\bar\xi A\xi$ structure.
 
 **The multiplicities.** The corpus writes the two rows as $15\,\mathcal L_{\mathrm{conn}}$ and
@@ -210,7 +210,7 @@ invertible and breaks the local invariance. Restoring it requires the ghost fiel
 ghost term, fifteen of them. Both the fixing and the ghost are statements about the path integral: they are the
 promotion's, and they are not physical terms of the density.
 
-**The fermion's kernel is the Dirac operator.** $\mathcal K_{f}=-i\varepsilon\!\cdot\!\gamma D$ is invertible for
+**The fermion's kernel is the Dirac operator.** $\mathcal K_{f}=-i\varepsilon\!\cdot\!\mathbf{g} D$ is invertible for
 a generic connection, and its determinant $\det(iD)$ is the case's central quantum object. It is the only matter
 determinant the case has: the parent's scalar determinant is absent, and there is no Yukawa to couple the two.
 This is the one place the case is structurally simpler than the parent, and it is why the chain of *The Chain*
@@ -273,7 +273,7 @@ fermion's kernel is the Dirac operator whose determinant is the case's central q
 | symbol | meaning |
 | --- | --- |
 | $\mathcal L_{1}$ | $-\tfrac14\sum F F$, the curvature row |
-| $\mathcal L_{2}$ | $\sum_{f}\bar\xi_{f}(-i\varepsilon\!\cdot\!\gamma D)\xi_{f}$, the fermion row |
+| $\mathcal L_{2}$ | $\sum_{f}\bar\xi_{f}(-i\varepsilon\!\cdot\!\mathbf{g} D)\xi_{f}$, the fermion row |
 | $15\,\mathcal L_{\mathrm{conn}}$, $16\,\mathcal L_{\mathrm{Weyl}}$ | the multiplicities: generators and states |
 | $\theta_{4}\varkappa$ | the theta action, an integer times an angle |
 | $\zeta$ | the gauge-fixing parameter, not $\xi$ |

@@ -58,8 +58,8 @@ For the fermion, the source is Grassmann and the integral gives the determinant 
 
 $$
 Z[\bar\eta,\eta]=\int\mathcal D\bar\psi\mathcal D\psi\,
-\exp\left(2\pi i\int\left(\bar\psi(i\gamma\partial-m)\psi+\bar\eta\psi+\bar\psi\eta\right)\right)
-=\det(i\gamma\partial-m)\exp\left(-2\pi i\bar\eta\Delta_D\eta\right).
+\exp\left(2\pi i\int\left(\bar\psi(\mathbf{D}_{\partial}-m)\psi+\bar\eta\psi+\bar\psi\eta\right)\right)
+=\det(\mathbf{D}_{\partial}-m)\exp\left(-2\pi i\bar\eta\Delta_D\eta\right).
 $$
 
 For the vector, the source is a conserved current and the integral gives the inverse Maxwell or Proca operator.
@@ -80,10 +80,10 @@ $$
 \Delta_{\mathrm{KG}}(k)=\frac{i}{k^2-m^2+i\epsilon}.
 $$
 
-**The Dirac.** The operator is $i\gamma\partial-m$, and the inverse is
+**The Dirac.** The operator is $\mathbf{D}_{\partial}-m$, and the inverse is
 
 $$
-\Delta_{\mathrm{D}}(p)=\frac{i}{\gamma p-m+i\epsilon}.
+\Delta_{\mathrm{D}}(p)=\frac{i}{\mathbf{g}_\mu p_\mu-m+i\epsilon}.
 $$
 
 **The Maxwell.** The operator is the transverse projector times $-\Box$, and the inverse is the transverse part

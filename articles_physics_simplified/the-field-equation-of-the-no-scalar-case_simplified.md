@@ -12,9 +12,9 @@ there is no scalar.
 ### 1. The equations
 
 $$
-\sum_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f},
+\sum_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}\sum_{f}\bar\xi_{f}\mathbf{g}_{\jmath}t_{a}\xi_{f},
 \qquad
--i\varepsilon\!\cdot\!\gamma D\,\xi_{f}=0,
+-i\varepsilon\!\cdot\!\mathbf{g} D\,\xi_{f}=0,
 \qquad
 \sum_{[\imath}D_{\jmath}F_{\kappa\lambda]}=0 .
 $$
@@ -23,7 +23,7 @@ One coupling in both equations: the same $g_{4}$ multiplies the current and sits
 
 ### 2. The current
 
-$j_{a,\jmath}=\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}$: fifteen components, the fermion's alone. The
+$j_{a,\jmath}=\sum_{f}\bar\xi_{f}\mathbf{g}_{\jmath}t_{a}\xi_{f}$: fifteen components, the fermion's alone. The
 parent's scalar piece is absent, not zero. Its covariant conservation $\sum_{\jmath}D_{\jmath}j_{a,\jmath}=0$ is
 forced by the Bianchi identity and is not a separate assumption.
 

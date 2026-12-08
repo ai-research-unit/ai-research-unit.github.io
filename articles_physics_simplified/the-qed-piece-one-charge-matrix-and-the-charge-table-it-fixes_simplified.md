@@ -6,7 +6,7 @@
 **Claim.** The electromagnetic interaction contributes one row to the forty-seven, containing every charged field in the content through one matrix $Q$ whose entries are fixed by the hypercharges — the matrix is not a parameter but a table, and the table is the charge assignment of the twelve species:
 
 $$
-\mathcal{L}_{\mathrm{QED}}=-e\sum_f\bar{\tilde\Xi}\gamma_\mu Q_f\tilde\Xi\,A_\mu,\qquad Q=\mathrm{diag}\Bigl(\tfrac23,\tfrac23,\tfrac23,-\tfrac13,-\tfrac13,-\tfrac13,-1,-1,-1,0,0,0\Bigr).
+\mathcal{L}_{\mathrm{QED}}=-e\sum_f\bar{\tilde\Xi}\mathbf{g}_\mu Q_f\tilde\Xi\,A_\mu,\qquad Q=\mathrm{diag}\Bigl(\tfrac23,\tfrac23,\tfrac23,-\tfrac13,-\tfrac13,-\tfrac13,-1,-1,-1,0,0,0\Bigr).
 $$
 
 One row and not twelve because the piece is one monomial with one coupling and one matrix, the twelve species entering as the entries of the matrix — a reader who writes twelve separate terms has written the same row expanded.

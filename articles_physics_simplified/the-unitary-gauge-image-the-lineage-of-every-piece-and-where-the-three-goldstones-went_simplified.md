@@ -28,7 +28,7 @@ The apparent mismatch of eight and twelve has its error on the unbroken side: th
 | A | $-\tfrac14 G_{a,\mu\nu}G_{a,\mu\nu}$ summed | the gluon curvature | $1$ |
 | B | $-\tfrac14 W_{a,\mu\nu}W_{a,\mu\nu}-\tfrac14 B_{\mu\nu}B_{\mu\nu}$ summed | the electroweak curvatures | $3$ |
 | C | $-(D_\mu H)^\dagger(D_\mu H)-\mu^2H^\dagger H+\varpi_{\mathrm{cpl}}(H^\dagger H)^2$ summed | the scalar | $8$ |
-| D | $i\bar{\tilde\Xi}\gamma_\mu D_\mu\tilde\Xi$ summed, over twelve species | the fermion kinetic term | $17$ |
+| D | $i\bar{\tilde\Xi}\mathbf{g}_\mu D_\mu\tilde\Xi$ summed, over twelve species | the fermion kinetic term | $17$ |
 | E | $-\bar QHY_dd-\bar Q\tilde HY_uu-\bar LHY_ee+\mathrm{h.c.}$ | the Yukawa term | $18$ |
 | — | $\theta_{\mathrm{QCD}}G\tilde G$ | the topological term | $0$ |
 

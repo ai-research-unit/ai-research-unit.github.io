@@ -24,7 +24,7 @@ $$
 ## The Load-Bearing Ideas
 
 ### 1. What the corner does and does not delete
-No row of the density is deleted and the parameter count stays at eight. The corner deletes the loop's correction to every coefficient: the residue $-b_0g_s^3/(16\pi^2)$ in front of $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$, the matching correction to the quark kinetic term $\bar q\,i\gamma_\mu D_\mu q$, and the anomalous dimension of the mass term $-\bar q\,m q$. What survives is the same four pieces at their tree values.
+No row of the density is deleted and the parameter count stays at eight. The corner deletes the loop's correction to every coefficient: the residue $-b_0g_s^3/(16\pi^2)$ in front of $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$, the matching correction to the quark kinetic term $\bar q\,i\mathbf{g}_\mu D_\mu q$, and the anomalous dimension of the mass term $-\bar q\,m q$. What survives is the same four pieces at their tree values.
 
 ### 2. Why the weight is the price
 One power of $\frac{1}{2\pi}$ is one closed loop, so the corner spends one weight per loop and prints it once. The weight is $\alpha_s/\pi=0.1179/3.14159=3.753\times10^{-2}$. It is not an error bar; it is the price of the cut.

@@ -178,7 +178,7 @@ Each leaf has the same empty diagram, with its own propagator.
 |---|---|---|
 | Maxwell | $\mathbb 1$ | transverse part divided by $k^2$ |
 | Proca | $\mathbb 1$ | transverse part divided by $k^2-m^2$ |
-| Dirac | $\mathbb 1$ | $i/(\gamma p-m+i\epsilon)$ |
+| Dirac | $\mathbb 1$ | $i/(\mathbf{g}_\mu p_\mu-m+i\epsilon)$ |
 | Klein–Gordon | $\mathbb 1$ | $i/(k^2-m^2+i\epsilon)$ |
 
 The four identities are the four leaves' scattering content. None has a transition, because none has a vertex.

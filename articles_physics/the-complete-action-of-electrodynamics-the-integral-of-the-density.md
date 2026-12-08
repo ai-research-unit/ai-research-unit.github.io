@@ -44,7 +44,7 @@ The action is one integral, and four things stand in it.
 
 | the piece | what it is | where it is fixed |
 |---|---|---|
-| $\mathcal L_{\mathrm{em}}$ | one real scalar density, an energy per volume | the fields slot; $\mathcal L_{\mathrm{em}}=-\tfrac14F^{2}+\bar\psi(i\gamma D-m)\psi+\cdots$ |
+| $\mathcal L_{\mathrm{em}}$ | one real scalar density, an energy per volume | the fields slot; $\mathcal L_{\mathrm{em}}=-\tfrac14F^{2}+\bar\psi(\mathbf{D}-m)\psi+\cdots$ |
 | $\mathrm d^{4}r_{\Phi}$ | the volume element, four lengths | this article, §*The Two Frames* |
 | $1$ | the conversion of a temporal length into a time, which is one | this article, §*The Dimension* |
 | $\Omega$ | the region, with boundary $\partial\Omega$ | this article, §*The Boundary* |
@@ -228,7 +228,7 @@ $D_{\imath}=\partial_{\imath}+\kappa A_{\imath}$ to $\partial_{\imath}-\kappa A_
 the current and leaves Maxwell's equation
 unchanged.
 
-**The sign check.** With the density $-\tfrac14F^{2}$ and the source term $-\kappa\bar\psi\gamma A\psi$, the variation
+**The sign check.** With the density $-\tfrac14F^{2}$ and the source term $-\kappa\bar\psi\mathbf{g}_\mu A_\mu\psi$, the variation
 gives $\partial F=+J$, which is the inhomogeneous Maxwell equation in the corpus's weight convention. A reader who
 gets $\partial F=-J$ has used the opposite sign in the covariant derivative and must flip the vertex with it.
 

@@ -21,7 +21,7 @@ $$
 F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}+i\kappa[A_{\imath},A_{\jmath}],
 $$
 
-with the coupling and the generator normalisation of the factor. The current is the fermion current plus the scalar current. For the strong factor it is $J^{\nu}_{a}=g_{s}\bar q\gamma^{\nu}T_{a}q$; for the electroweak factor it is the chiral fermion current plus $g(H^{\dagger}T_{a}D^{\nu}H-(D^{\nu}H)^{\dagger}T_{a}H)$ and the hypercharge analogue.
+with the coupling and the generator normalisation of the factor. The current is the fermion current plus the scalar current. For the strong factor it is $J^{\nu}_{a}=g_{s}\bar q\mathbf{g}^{\nu}T_{a}q$; for the electroweak factor it is the chiral fermion current plus $g(H^{\dagger}T_{a}D^{\nu}H-(D^{\nu}H)^{\dagger}T_{a}H)$ and the hypercharge analogue.
 
 The scalar current is the part a pure gauge theory does not have. It is why the electroweak equation is not QCD with another group: the Higgs carries the quantum numbers, the vacuum gives it a background, and the connection acquires a mass. Acting on the equation with $D_{\nu}$ and using the Bianchi identity gives $D_{\nu}J^{\nu}=0$; the conservation is the compatibility of the equation with the curvature identity, not a separate law.
 
@@ -30,7 +30,7 @@ The scalar current is the part a pure gauge theory does not have. It is why the 
 There are six quarks and six leptons, twelve species in twenty-four fields once colour and chirality are counted. Each species obeys
 
 $$
-(i\gamma^{\mu}D_{\mu}-M_{f})\psi_{f}=0,
+(i\mathbf{g}^{\mu}D_{\mu}-M_{f})\psi_{f}=0,
 $$
 
 with $D_{\mu}$ carrying the gluon, weak and hypercharge connections in the representation of the field, and $M_{f}$ the Yukawa mass matrix at the vacuum, $M_{f}=y_{f}v/\sqrt2$. For the quarks the matrix is the one the CKM rotation diagonalises; for the leptons the one the PMNS rotation diagonalises.

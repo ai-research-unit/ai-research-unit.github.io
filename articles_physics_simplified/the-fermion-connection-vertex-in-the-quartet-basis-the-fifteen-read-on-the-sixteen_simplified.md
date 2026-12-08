@@ -41,7 +41,7 @@ One charge, one column: there is no $Q$ to print, because the transfer is fixed 
 ### 5. The conjugate half, and where the minus actually sits
 
 $$
-\Gamma_{a,\imath}\bigl(\bar\xi\bigr)=-ig_4\gamma_{\imath}t_a^{\mathsf{T}},
+\Gamma_{a,\imath}\bigl(\bar\xi\bigr)=-ig_4\mathbf{g}_{\imath}t_a^{\mathsf{T}},
 $$
 
 because $C^{-1}t_aC=-t_a^{\mathsf{T}}$ for the generators of a real form — and the minus is not a convention: a vertex read off the quartet half and copied to the conjugate half with the same sign is wrong on every entry, and the error is invisible in a square. The transfer is computed with row and column exchanged, so every entry of the conjugate half carries the opposite $B-L$: $+\tfrac43$ where the quartet half had $-\tfrac43$ — the sextet's six fields come in conjugate pairs, three at $+\tfrac43$ and three at $-\tfrac43$. The equality of the two halves' counts is a check on the transpose, since transposing moves nonzero entries and does not create or destroy them, so $32=32$ is automatic — and the per-family count is a check that no family is diagonal-heavy: the corner has four entries and transposes to four.

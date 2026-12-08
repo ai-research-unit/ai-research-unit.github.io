@@ -22,7 +22,7 @@ And *one* does not mean one parameter: the scalar's six coefficients, the Yukawa
 ### 1. The display, and what *one* means in it
 
 $$
-\mathcal{L}=-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}+\sum_f\bar\xi_f\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_f+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)-V(\Xi)+\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}}+\mathcal{L}_{\mathrm{Yuk}}
+\mathcal{L}=-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}+\sum_f\bar\xi_f\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\Bigr)\xi_f+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)-V(\Xi)+\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}}+\mathcal{L}_{\mathrm{Yuk}}
 $$
 
 with one covariant derivative $D_{\imath}=\partial_{\imath}-ig_4\sum_{a=1}^{15}A_{a,\imath}t_a$ and one connection coupling. The identity that carries the word: the coupling is the same $g_4$ in the representative's kinetic term, in the fermion's and in the scalar's — nothing else in the display says *one force*, since there are seven terms, four dynamical pieces and a sum over fifteen generators, and the single coupling appearing three times at the same value is the whole content.

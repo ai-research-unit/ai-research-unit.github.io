@@ -21,7 +21,7 @@ $$
 | field | the propagator |
 |---|---|
 | Klein–Gordon | $i/(k^2-m^2+i\epsilon)$ |
-| Dirac | $i/(\gamma p-m+i\epsilon)$ |
+| Dirac | $i/(\mathbf{g}_\mu p_\mu-m+i\epsilon)$ |
 | Maxwell | transverse part divided by $k^2$ |
 | Proca | transverse part divided by $k^2-m^2$ |
 
@@ -59,7 +59,7 @@ action is the classical action.
 | field | the propagator |
 |---|---|
 | Klein–Gordon | $i/(k^2-m^2+i\epsilon)$ |
-| Dirac | $i/(\gamma p-m+i\epsilon)$ |
+| Dirac | $i/(\mathbf{g}_\mu p_\mu-m+i\epsilon)$ |
 | Maxwell | transverse part divided by $k^2$ |
 | Proca | transverse part divided by $k^2-m^2$ |
 

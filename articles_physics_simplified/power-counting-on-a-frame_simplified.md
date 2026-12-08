@@ -5,7 +5,7 @@
 
 **Claim.** Because the frame is dimensionless in the units where the Gram matrix multiplies coordinate differentials carrying length, the operator menu at mass dimension four is finite and enumerable — thirteen entries for the corpus's field content — and the three curvature squares are not independent in four dimensions, the Gauss–Bonnet combination being a total derivative, so only $R^{2}$ and the Ricci square carry dynamics while the coefficients $\Lambda$, $\alpha$ and $\beta$ remain unfixed.
 
-**Symbols:** $\tilde E_{\Phi,\imath}$ the frame legs with Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ (dimensionless in these units), $G_{\imath\jmath}$ its inverse, $\varepsilon_\imath$ signature signs, $D_\imath$ the frame derivative; $\Xi_{\mathrm{Hig}}$ the Higgs doublet, $\tilde\Xi$ the fermion field, $\gamma_\imath$ the gamma matrices, $F_{\imath\jmath}$ the gauge field strength; $R_{\imath\jmath kl}$ the Riemann tensor, $R_{\imath\jmath}$ the Ricci tensor, $R$ the curvature scalar, $C_{\imath\jmath kl}$ the trace-free (Weyl) part, $\mathrm{GB}$ the Gauss–Bonnet density; $M$ the mass, $L$ the de Sitter length, $f=1-2M/r+r^{2}/L^{2}$, $r,\theta,\theta_{\mathrm{azm}}$ coordinates; $\Lambda$ the cosmological constant, $\alpha,\beta$ curvature-square couplings, $G$ Newton's constant, the light speed, $M_{\mathrm{VR}}$ the corpus's scale above which the local-scale conversion applies, $E$ an energy.
+**Symbols:** $\tilde E_{\Phi,\imath}$ the frame legs with Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ (dimensionless in these units), $G_{\imath\jmath}$ its inverse, $\varepsilon_\imath$ signature signs, $D_\imath$ the frame derivative; $\Xi_{\mathrm{Hig}}$ the Higgs doublet, $\tilde\Xi$ the fermion field, $\mathbf{g}_\imath$ the gamma matrices, $F_{\imath\jmath}$ the gauge field strength; $R_{\imath\jmath kl}$ the Riemann tensor, $R_{\imath\jmath}$ the Ricci tensor, $R$ the curvature scalar, $C_{\imath\jmath kl}$ the trace-free (Weyl) part, $\mathrm{GB}$ the Gauss–Bonnet density; $M$ the mass, $L$ the de Sitter length, $f=1-2M/r+r^{2}/L^{2}$, $r,\theta,\theta_{\mathrm{azm}}$ coordinates; $\Lambda$ the cosmological constant, $\alpha,\beta$ curvature-square couplings, $G$ Newton's constant, the light speed, $M_{\mathrm{VR}}$ the corpus's scale above which the local-scale conversion applies, $E$ an energy.
 
 ## The Load-Bearing Ideas
 
@@ -16,7 +16,7 @@ The Gram matrix is the metric, and the metric is dimensionless in the units wher
 | Derivatives | Entries | Count |
 | --- | --- | --- |
 | 0 | $\Lambda$; the scalar mass $\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$; the scalar quartic $\Xi_{\mathrm{Hig}}^{4}$; the fermion quartic $(\bar{\tilde\Xi}\tilde\Xi)^{2}$; the Yukawa $\bar{\tilde\Xi}\tilde\Xi\,\Xi_{\mathrm{Hig}}$ | 5 |
-| 1 | the fermion kinetic $\bar{\tilde\Xi}\sum_\imath\varepsilon_\imath\gamma_\imath D_\imath\tilde\Xi$ | 1 |
+| 1 | the fermion kinetic $\bar{\tilde\Xi}\sum_\imath\varepsilon_\imath\mathbf{g}_\imath D_\imath\tilde\Xi$ | 1 |
 | 2 | the scalar kinetic $\sum_\imath\varepsilon_\imath D_\imath\Xi_{\mathrm{Hig}}D_\imath\Xi_{\mathrm{Hig}}^{\dagger}$; the gauge kinetic $\sum_{\imath\jmath}\varepsilon_\imath\varepsilon_\jmath F_{\imath\jmath}F_{\imath\jmath}$; the conformal coupling $\xi R\,\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$; $R$ itself | 4 |
 | 4 | $R^{2}$; the Ricci square; the Riemann square | 3 |
 

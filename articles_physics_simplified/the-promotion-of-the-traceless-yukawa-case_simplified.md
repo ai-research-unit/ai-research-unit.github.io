@@ -22,9 +22,9 @@ The Yukawa block is an interaction: it does not enter the promotion except in th
 ### 2. The one change
 
 $$
-S_{F}^{-1}(p)=i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}+y\,\Xi_{0}
+S_{F}^{-1}(p)=i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}p_{\imath}+y\,\Xi_{0}
 \quad\text{instead of}\quad
-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}+y\,\Xi+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1 .
+i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}p_{\imath}+y\,\Xi+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1 .
 $$
 
 With one structure there is nothing to mix: the mass eigenvalues are the eigenvalues of $y\Xi_{0}$, which on $D$ are $-3yv$ and $+yv$ three times.

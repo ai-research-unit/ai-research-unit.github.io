@@ -28,7 +28,7 @@ The trace component is nevertheless **not closed**: $\lambda_{3}$ and $\lambda_{
 ### 3. The fermion equation and the mass matrix
 
 $$
-\Bigl(i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}+y\,\Xi_{0}\Bigr)\xi=0,
+\Bigl(i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}+y\,\Xi_{0}\Bigr)\xi=0,
 \qquad
 M(\Xi)=y\,\Xi_{0}.
 $$

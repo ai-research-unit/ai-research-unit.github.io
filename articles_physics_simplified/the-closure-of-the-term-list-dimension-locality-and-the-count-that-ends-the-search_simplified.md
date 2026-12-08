@@ -24,14 +24,14 @@ With one connection, one fermion and one scalar the dimension-four candidates ar
 | candidate | dimension | admitted? | note |
 |---|---|---|---|
 | $\operatorname{tr}\sum F_{\imath\jmath}F_{\imath\jmath}$ | $4$ | yes | the gauge kinetic term |
-| $\bar\Xi\gamma_{\imath}D_{\imath}\Xi$ | $4$ | yes | the fermion kinetic term |
+| $\bar\Xi\mathbf{g}_{\imath}D_{\imath}\Xi$ | $4$ | yes | the fermion kinetic term |
 | $\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)$ | $4$ | yes | the scalar kinetic term |
 | $(\operatorname{tr}\Xi^{2})^{2}$ and the other quartics | $4$ | yes | all admitted, none selected — the residue |
 | $\bar\Xi\,\Xi\,\Xi$ (Yukawa) | $4$ | yes | with the scalar insertion |
 | $\sum\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda}$ | $4$ | yes, and inert | a total derivative |
 | $m^{2}\sum A_{\imath}A_{\imath}$ | $4$ | no | the gauge mass fails invariance |
 | $\operatorname{tr}F^{3}$ | $6$ | out of range at $d=4$ | excluded by dimension here; at $d=6$ the group decides — $d_{abc}=0$ for $\mathrm{SU}(2)$ only |
-| $\bar\Xi\sum\varepsilon_{\imath}\varepsilon_{\jmath}\sigma_{\imath\jmath}F_{\imath\jmath}\Xi$ | $5$ | out of range | the Pauli term; non-renormalisable |
+| $\bar\Xi\sum\varepsilon_{\imath}\varepsilon_{\jmath}S_{\imath\jmath}F_{\imath\jmath}\Xi$ | $5$ | out of range | the Pauli term; non-renormalisable |
 | $(\bar\Xi\Xi)^{2}$ | $6$ | out of range | a four-fermion term |
 
 Read the table as three verdicts per row — there is such a term, it is invariant or not, its dimension is admissible or not: the first is the count's, the second the filter's, the third the closure's, and a row can fail any of the three for a different reason. That is why sentences about excluded terms should say which of the three they use: the $F^{3}$ exclusion is dimensional and the gauge-mass exclusion is invariance, two different arguments — and the $d_{abc}$ question is a third, not idle, because at dimension four it does not arise while at dimension six it decides $\operatorname{tr}F^{3}$ by group. The table is short because the field content is short: add a second scalar and $\Xi_{1}^{\dagger}\Xi_{2}$ appears, add a second fermion and a mixing Yukawa appears — the claim is not that the list is short in general but that it is finite for a given content.

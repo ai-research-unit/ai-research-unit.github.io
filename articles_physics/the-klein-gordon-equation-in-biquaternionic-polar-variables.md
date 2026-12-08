@@ -139,10 +139,10 @@ $$
 
 which is the mass shell with the mass term shifted by the quantum potential. The shift is the only place the amplitude enters, and it enters as a curvature: $Q_{\mathrm{qnt}}$ is the d'Alembertian of the amplitude divided by the amplitude.
 
-**The companion's dispersion relation, and its remainder.** Dividing by $\frac{1}{4\pi^{2}}$ and multiplying by $-1$ puts the same statement on the four-wavevector,
+**The companion's dispersion relation, and its remainder.** Multiplying by $-1$ puts the same statement on the four-wavevector,
 
 $$
-\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-4\pi^{2}\nu_m^{2}+\frac{\Box_\Phi \varrho}{\varrho},
+\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-\nu_m^{2}+\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
 $$
 
 which is the companion's $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-\nu_m^{2}$ with one term added. The added term vanishes exactly when $\Box_\Phi \varrho=0$: a plane wave of constant amplitude satisfies that, and a wave packet, a bound state, or any field whose amplitude is not annihilated by $\Box_\Phi$ does not.

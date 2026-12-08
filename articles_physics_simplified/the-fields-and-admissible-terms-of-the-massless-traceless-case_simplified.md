@@ -41,7 +41,7 @@ untouched. The case declares one structure absent from its expression; it does n
 | row | term | coefficient |
 |---|---|---|
 | $1$ | $-\tfrac14F_{\mu\nu}F^{\mu\nu}$ | $g_{4}$ |
-| $2$ | $\bar\xi iD\!\!\!/\xi$ | $g_{4}$ |
+| $2$ | $\bar\xi \mathbf{D}\xi$ | $g_{4}$ |
 | $3$ | $\operatorname{tr}(D_{\mu}\Xi)^{2}$ | $g_{4}$ |
 | $4$ | $-\mu_{\Xi}\operatorname{tr}\Xi^{2}$ | **deleted** |
 | $5$ | $-\mu_{s}(\operatorname{tr}\Xi)^{2}$ | $\mu_{s}$ |

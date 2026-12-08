@@ -46,12 +46,12 @@ $$
 The proper-time representation writes the determinant's trace logarithm as
 
 $$
-\ln\det(i\gamma\cdot D-m)
+\ln\det(i\mathbf{g}_\mu D_\mu-m)
 =-\int_0^\infty\frac{\mathrm ds}{s}\,e^{-sm^{2}}\,
-\operatorname{tr}e^{s\,\frac{i}{2}\sigma_{\mu\nu}F_{\mu\nu}},
+\operatorname{tr}e^{s\,\frac{i}{2}S_{\mu\nu}F_{\mu\nu}},
 $$
 
-and expanding the exponential gives a polynomial whose quadratic term is the Maxwell counterterm and whose quartic term is the Euler–Heisenberg density: the $s$-integral of $s^{2}e^{-sm^{2}}$ is $2/m^{6}$ and the trace of four $\sigma$'s supplies the rational coefficient, together producing $\frac{2\alpha^{2}}{45m^{4}}$. The $4$ multiplies the Maxwell invariant's square and the $7$ the pseudoscalar's, the ratio being the trace algebra's — four $\gamma$'s give the $4$, the trace with one $\gamma_5$ gives the $7$ — and the scalar loop, with no $\gamma_5$, gives a quarter with the same ratio, exactly, since its spin sum is one against the fermion's four. With $\alpha=1/137.036$ the prefactor is $\frac{2\alpha^{2}}{45}=2.37\times10^{-6}$, so the density is $2.37\times10^{-6}$ times $F^{4}$ in units of $m_e^{4}$; in Planck units, with $m_e^{4}=7.775\times10^{-92}$, the coefficient is $3.07\times10^{85}$. The result is exact because the expansion is in $F/F_{\mathrm c}$ and the two structures are the only gauge-invariant, Lorentz-invariant, parity-even combinations of four field strengths: $F^{3}$ vanishes in four dimensions and the parity-odd $F\tilde F$ is a total derivative.
+and expanding the exponential gives a polynomial whose quadratic term is the Maxwell counterterm and whose quartic term is the Euler–Heisenberg density: the $s$-integral of $s^{2}e^{-sm^{2}}$ is $2/m^{6}$ and the trace of four $\sigma$'s supplies the rational coefficient, together producing $\frac{2\alpha^{2}}{45m^{4}}$. The $4$ multiplies the Maxwell invariant's square and the $7$ the pseudoscalar's, the ratio being the trace algebra's — four $\gamma$'s give the $4$, the trace with one $\mathsf{V}_{\mathrm{vol}}$ gives the $7$ — and the scalar loop, with no $\mathsf{V}_{\mathrm{vol}}$, gives a quarter with the same ratio, exactly, since its spin sum is one against the fermion's four. With $\alpha=1/137.036$ the prefactor is $\frac{2\alpha^{2}}{45}=2.37\times10^{-6}$, so the density is $2.37\times10^{-6}$ times $F^{4}$ in units of $m_e^{4}$; in Planck units, with $m_e^{4}=7.775\times10^{-92}$, the coefficient is $3.07\times10^{85}$. The result is exact because the expansion is in $F/F_{\mathrm c}$ and the two structures are the only gauge-invariant, Lorentz-invariant, parity-even combinations of four field strengths: $F^{3}$ vanishes in four dimensions and the parity-odd $F\tilde F$ is a total derivative.
 
 ### 3. The dictionary
 

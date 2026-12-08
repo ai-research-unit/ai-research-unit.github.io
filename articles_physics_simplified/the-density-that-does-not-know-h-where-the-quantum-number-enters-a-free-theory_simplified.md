@@ -75,7 +75,7 @@ rows; the zero is not small but absent.
 
 $$
 \partial_\mu G^a_{\mu\nu}=0,\quad \partial_\mu F_{\mu\nu}=0,\quad
-(i\gamma_\mu\partial_\mu-m_f)\psi_f=0,\quad (\Box+m_h^2)h=0 .
+(i\mathbf{g}_\mu\partial_\mu-m_f)\psi_f=0,\quad (\Box+m_h^2)h=0 .
 $$
 
 Not one coefficient carries the constant, and none of them can: the constant has the dimensions of action while every

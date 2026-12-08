@@ -11,7 +11,7 @@
 
 $$
 \mathcal L_{y'=0}=-\tfrac14\sum F^{2}
-+\sum_{f}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}
++\sum_{f}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath}\bigr)\xi_{f}
 +\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)-V(\Xi)
 +y\,\bar\xi\,\Xi_{0}\,\xi+\text{h.c.}
 +\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta_{4}} .

@@ -53,14 +53,14 @@ Only the density count changes: the fluid's three labels are the block's. The si
 The restricted action is
 
 $$
-S_3=\int\mathrm{d}^4r\,\Bigl\{\operatorname{tr}(D_{\imath}\Xi_3)^{\dagger}(D_{\imath}\Xi_3)-\tfrac14\sum_{a=1}^{8}F_{a,\imath\jmath}F_{a,\imath\jmath}-V_3(\sigma,\Xi_3)+\bar{\xi}_f(-i\gamma_{\imath} D_{\imath})\xi_f\Bigr\},
+S_3=\int\mathrm{d}^4r\,\Bigl\{\operatorname{tr}(D_{\imath}\Xi_3)^{\dagger}(D_{\imath}\Xi_3)-\tfrac14\sum_{a=1}^{8}F_{a,\imath\jmath}F_{a,\imath\jmath}-V_3(\sigma,\Xi_3)+\bar{\xi}_f(-i\mathbf{g}_{\imath} D_{\imath})\xi_f\Bigr\},
 $$
 
 with $\xi_f$ the quark field of flavour $f$: the kinetic term is the parent's with $\Xi_{\mathrm{ofb}}=0$ and $\sigma$ constant, since expanding $\operatorname{tr}(D\Xi)^{\dagger}(D\Xi)$ gives the block term plus $2(D\Xi_{\mathrm{ofb}})^{\dagger}(D\Xi_{\mathrm{ofb}})$ plus $(\partial\sigma)^2$, and setting the off-block to zero drops the middle one and freezes the last.
 
 The block's equation is the parent's projected, $D_{\imath} D_{\imath}\Xi_3+\partial V_3/\partial\Xi_3=J_3$ with $J_3$ the triplet part of the quark current: its three diagonal pieces are the densities' wave equations (the label equations) and its six off-diagonal pieces are the frame's transport (the frame equations).
 
-The eight Yang–Mills equations are the vorticity's, $\sum_{\imath}\varepsilon_{\imath} D_{\imath} F_{a,\imath\jmath}=g_3j_{a,\jmath}$ with $j_{a,\jmath}=\bar{\xi}\gamma_{\jmath} t_a\xi+2i\operatorname{tr}((D_{\jmath}\Xi_3)[t_a,\Xi_3])$. Covariant continuity follows and ordinary continuity fails by exactly one term, $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=-g_3\sum_{b,c}f_{abc}\sum_{\imath}\varepsilon_{\imath} A_{b,\imath}j_{c,\imath}$ — the same term as the vorticity's transport. No linear combination of the eight is ordinarily conserved, since such a combination would be a central element of $\mathfrak{su}(3)$, and $\mathfrak{su}(3)$ is simple: the strong fluid conserves its current covariantly and conserves no colour charge ordinarily.
+The eight Yang–Mills equations are the vorticity's, $\sum_{\imath}\varepsilon_{\imath} D_{\imath} F_{a,\imath\jmath}=g_3j_{a,\jmath}$ with $j_{a,\jmath}=\bar{\xi}\mathbf{g}_{\jmath} t_a\xi+2i\operatorname{tr}((D_{\jmath}\Xi_3)[t_a,\Xi_3])$. Covariant continuity follows and ordinary continuity fails by exactly one term, $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} j_{a,\imath}=-g_3\sum_{b,c}f_{abc}\sum_{\imath}\varepsilon_{\imath} A_{b,\imath}j_{c,\imath}$ — the same term as the vorticity's transport. No linear combination of the eight is ordinarily conserved, since such a combination would be a central element of $\mathfrak{su}(3)$, and $\mathfrak{su}(3)$ is simple: the strong fluid conserves its current covariantly and conserves no colour charge ordinarily.
 
 In place of an incompressibility it has a Gauss law: the temporal component of the Yang–Mills equation carries no $\partial_t^2$ of $A_0$ because the eight have no mass term, so it fixes $A_0$ from the charges.
 

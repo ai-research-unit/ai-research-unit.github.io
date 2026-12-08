@@ -212,7 +212,7 @@ The quantised fields have the four propagators:
 | field | the propagator |
 |---|---|
 | Klein–Gordon | $i/(k^2-m^2+i\epsilon)$ |
-| Dirac | $i/(\gamma p-m+i\epsilon)$ |
+| Dirac | $i/(\mathbf{g}_\mu p_\mu-m+i\epsilon)$ |
 | Maxwell | the transverse part divided by $k^2$ |
 | Proca | the transverse part divided by $k^2-m^2$ |
 

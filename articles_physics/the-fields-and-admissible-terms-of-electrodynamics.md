@@ -243,7 +243,7 @@ vertex's: there is no independent parameter. A reader who counts it as a separat
 has counted the Taylor series' second term as a new function.
 
 **Why the fermion has no seagull.** The fermion's vertex carries no momentum factor, so the second-order term is
-$\bar\psi\gamma A\gamma A\psi$, which is dimension six and is not part of the dimension-four list. The asymmetry
+$\bar\psi\mathbf{g}_\mu A_\mu\mathbf{g}_\nu A_\nu\psi$, which is dimension six and is not part of the dimension-four list. The asymmetry
 between the two matter carriers is the same asymmetry that gave the scalar three slots and the fermion two.
 
 ## The Composites

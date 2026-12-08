@@ -15,7 +15,7 @@ scale nor, generically, a direction.
 $$
 \begin{aligned}
 \mathcal L={}&-\tfrac14\operatorname{tr}F_{\mu\nu}F^{\mu\nu}
-+\bar\xi\,iD\!\!\!/\,\xi+\operatorname{tr}\bigl(D_{\mu}\Xi\bigr)^{2}\\
++\bar\xi\,\mathbf{D}\,\xi+\operatorname{tr}\bigl(D_{\mu}\Xi\bigr)^{2}\\
 &-\lambda_{1}\operatorname{tr}\Xi^{4}-\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
 -\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
 -\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}

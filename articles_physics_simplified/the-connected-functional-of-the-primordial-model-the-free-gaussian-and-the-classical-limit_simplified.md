@@ -12,7 +12,7 @@
 No admissible two-point row of this phase pairs a connection with a scalar or a fermion with a connection: the first would need a derivative and is a three-point structure, the second is forbidden by the content's quantum numbers. So the quadratic part separates,
 
 $$
-\mathcal{L}^{(2)}=\tfrac12 A_{a}\bigl(\Box\,\delta_{ab}\bigr)A_{b}+\bar\xi_{\alpha}\bigl(i\slashed\partial\bigr)_{\alpha\beta}\xi_{\beta}-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2},
+\mathcal{L}^{(2)}=\tfrac12 A_{a}\bigl(\Box\,\delta_{ab}\bigr)A_{b}+\bar\xi_{\alpha}\bigl(i\mathbf{g}_\mu\partial_\mu\bigr)_{\alpha\beta}\xi_{\beta}-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2},
 $$
 
 and $W$ is three Gaussians with three kernels $K_{A}$, $K_{\xi}$, $K_{\Xi}$.

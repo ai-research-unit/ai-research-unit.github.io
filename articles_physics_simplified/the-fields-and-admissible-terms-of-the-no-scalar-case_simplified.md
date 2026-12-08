@@ -43,7 +43,7 @@ fixing and the ghost are the promotion's and not the density's.
 ### 4. The three interaction types
 
 $AAA$ and $AAAA$ from the curvature, with the eighty nonzero brackets; $\bar\xi A\xi$ from the fermion kinetic
-term, with $-ig_{4}\gamma_{\imath}t_{a}$. No $A\Xi\Xi$, no $AA\Xi\Xi$, no quartic, no Yukawa — because there is
+term, with $-ig_{4}\mathbf{g}_{\imath}t_{a}$. No $A\Xi\Xi$, no $AA\Xi\Xi$, no quartic, no Yukawa — because there is
 no $\Xi$ to write them in.
 
 ### 5. The symmetry

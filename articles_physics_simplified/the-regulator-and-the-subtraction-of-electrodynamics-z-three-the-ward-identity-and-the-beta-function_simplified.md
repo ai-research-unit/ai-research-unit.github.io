@@ -20,8 +20,8 @@ per unit-charge Dirac fermion, with $\bar\epsilon$ the dimensional-regularisatio
 The photon's self-energy is transverse, $\Pi_{\mu\nu}(k)=\bigl(k^{2}\delta_{\mu\nu}-k_\mu k_\nu\bigr)\Pi(k^{2})$, the transversality being the Ward identity, which forbids the mass term $m_\gamma^{2}\delta_{\mu\nu}$. The one-loop diagram is a fermion loop with two photon legs,
 $$
 i\Pi_{\mu\nu}(k)=-(-iϙ)^{2}\int\frac{\mathrm d^{4}q}{(2\pi)^{4}}
-\operatorname{tr}\left[\gamma_\mu\frac{i(\gamma\cdot(q+k)+m)}{(q+k)^{2}-m^{2}}
-\gamma_\nu\frac{i(\gamma\cdot q+m)}{q^{2}-m^{2}}\right],
+\operatorname{tr}\left[\mathbf{g}_\mu\frac{i(\mathbf{g}_\mu(q_\mu+k_\mu)+m)}{(q+k)^{2}-m^{2}}
+\mathbf{g}_\nu\frac{i(\mathbf{g}_\mu q_\mu+m)}{q^{2}-m^{2}}\right],
 $$
 and it is finite except for one pole:
 $$
@@ -35,7 +35,7 @@ The integral of $x(1-x)$ is the whole coefficient: $1/6$ times $ϙ^{2}/(2\pi^{2}
 
 ### 2. The Ward identity and $Z_1=Z_2$
 
-The identity is $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$, with $\Gamma_\mu$ the vertex and $S$ the fermion propagator, and it is exact. The tree check is one line: $k_\mu\gamma_\mu=\gamma\cdot k=(\gamma\cdot p-m)-(\gamma\cdot(p-k)-m)=S^{-1}(p)-S^{-1}(p-k)$, which between on-shell spinors vanishes, the statement $k_\mu J_\mu=0$. At all orders the inserted momentum replaces the internal propagator by its inverse at $p$ and $p-k$, so the difference telescopes; the shift is exact for the logarithm, the quadratic piece being absent by transversality. Writing $\Gamma_\mu=Z_1\Gamma^{\mathrm{bare}}_\mu$, $S=Z_2S^{\mathrm{bare}}$ and $A_\mu=Z_3^{1/2}A^{\mathrm{bare}}_\mu$, the identity in renormalised quantities and the bare identity together give $Z_1=Z_2$, and the charge's renormalisation is
+The identity is $k_\mu\Gamma_\mu(p,p-k)=S^{-1}(p)-S^{-1}(p-k)$, with $\Gamma_\mu$ the vertex and $S$ the fermion propagator, and it is exact. The tree check is one line: $k_\mu\mathbf{g}_\mu=\mathbf{g}_\mu k_\mu=(\mathbf{g}_\mu p_\mu-m)-(\mathbf{g}_\mu(p_\mu-k_\mu)-m)=S^{-1}(p)-S^{-1}(p-k)$, which between on-shell spinors vanishes, the statement $k_\mu J_\mu=0$. At all orders the inserted momentum replaces the internal propagator by its inverse at $p$ and $p-k$, so the difference telescopes; the shift is exact for the logarithm, the quadratic piece being absent by transversality. Writing $\Gamma_\mu=Z_1\Gamma^{\mathrm{bare}}_\mu$, $S=Z_2S^{\mathrm{bare}}$ and $A_\mu=Z_3^{1/2}A^{\mathrm{bare}}_\mu$, the identity in renormalised quantities and the bare identity together give $Z_1=Z_2$, and the charge's renormalisation is
 
 | constant | one-loop value | divergence | gauge dependence |
 |---|---|---|---|
@@ -55,10 +55,10 @@ Minimal subtraction adds
 $$
 \mathcal L_{\mathrm{ct}}
 =-\tfrac14\delta Z_3\,F_{\mu\nu}F_{\mu\nu}
-+\delta Z_2\,\bar\psi i\gamma_\mu\partial_\mu\psi
++\delta Z_2\,\bar\psi i\mathbf{g}_\mu\partial_\mu\psi
 -\delta m\,\bar\psi\psi ,
 $$
-with $\delta Z_3=-ϙ^{2}/(12\pi^{2}\bar\epsilon)$, $\delta Z_2=\delta Z_1$ and $\delta m$ proportional to $m$ at one loop. The counterterm is local, dimension four, and of the same shape as the terms the fields slot admitted, so the subtraction never introduces a structure the list does not contain — the renormalisability of the category in one sentence. The shape is forced: the divergent part of every Green's function is a polynomial in the external momenta of the same degree as the term that produced it — the photon self-energy's is $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$, the $F^{2}$ vertex; the fermion self-energy's is $\gamma\cdot p-m$; the vertex's is $\gamma_\mu$ — and there is no fourth shape, because the abelian list has no fourth structure. The subtraction is the list read backwards.
+with $\delta Z_3=-ϙ^{2}/(12\pi^{2}\bar\epsilon)$, $\delta Z_2=\delta Z_1$ and $\delta m$ proportional to $m$ at one loop. The counterterm is local, dimension four, and of the same shape as the terms the fields slot admitted, so the subtraction never introduces a structure the list does not contain — the renormalisability of the category in one sentence. The shape is forced: the divergent part of every Green's function is a polynomial in the external momenta of the same degree as the term that produced it — the photon self-energy's is $k^{2}\delta_{\mu\nu}-k_\mu k_\nu$, the $F^{2}$ vertex; the fermion self-energy's is $\mathbf{g}_\mu p_\mu-m$; the vertex's is $\mathbf{g}_\mu$ — and there is no fourth shape, because the abelian list has no fourth structure. The subtraction is the list read backwards.
 
 ### 4. The beta function
 
@@ -83,7 +83,7 @@ Three regulators give the same coefficient and different bookkeeping:
 |---|---|---|
 | cutoff $\Lambda$ | $1-\dfrac{\alpha}{3\pi}\ln\dfrac{\Lambda^{2}}{m^{2}}$ | breaks gauge invariance; the quadratic piece $\propto\Lambda^{2}/m^{2}$ would carry a photon mass |
 | Pauli–Villars $M$ | $1-\dfrac{\alpha}{3\pi}\ln\dfrac{M^{2}}{m^{2}}$ | a heavy ghost with wrong-sign metric; unitarity only below $M$ |
-| dimensional | $1-\dfrac{\alpha}{3\pi}\dfrac{1}{\bar\epsilon}$ | the quadratic piece vanishes; $\gamma_5$ needs a prescription that keeps the axial Ward identity |
+| dimensional | $1-\dfrac{\alpha}{3\pi}\dfrac{1}{\bar\epsilon}$ | the quadratic piece vanishes; $\mathsf{V}_{\mathrm{vol}}$ needs a prescription that keeps the axial Ward identity |
 
 They agree because a logarithm is a logarithm: $\ln(\Lambda^{2}/m^{2})$, $\ln(M^{2}/m^{2})$ and $\bar\epsilon^{-1}$ differ by constants and by the scale, and the coefficient multiplying all three is the residue — which is the $\beta$ function. Minimal subtraction is the cheapest because it removes $\bar\epsilon^{-1}$ and nothing else, so the finite part is unambiguous once the scale is named.
 

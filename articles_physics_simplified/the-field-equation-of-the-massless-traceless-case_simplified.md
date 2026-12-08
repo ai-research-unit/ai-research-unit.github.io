@@ -54,7 +54,7 @@ fifteen connections are massless and the equation is Yang–Mills, not Proca.
 ### 5. The fermion equation
 
 $$
-\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi=0 .
+\bigl(\mathbf{D}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi=0 .
 $$
 
 Both structures are proportional to the scalar, so at $\Xi=0$ the eight Weyl fields are massless. At a

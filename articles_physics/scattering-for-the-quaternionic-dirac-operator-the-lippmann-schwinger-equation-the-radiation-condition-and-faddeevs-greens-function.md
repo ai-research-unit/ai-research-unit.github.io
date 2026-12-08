@@ -317,54 +317,54 @@ For a general quaternion-valued $b$ the two products do not combine and the subs
 
 ### The Green's operator
 
-Faddeev's decomposition is to write the wave vector as $2\pi\vec\nu_\Phi=\digamma_{\mathrm{wvn}}+t\gamma$ with $\gamma\in S^2$ a direction, $\digamma_{\mathrm{wvn}}\cdot\gamma=0$, and to conjugate by the plane wave along $\gamma$. Applied to $\exp(it\gamma\cdot x)w(x)$ the Helmholtz operator gives
+Faddeev's decomposition is to write the wave vector as $2\pi\vec\nu_\Phi=\digamma_{\mathrm{wvn}}+t\vec u$ with $\vec u\in S^2$ a direction, $\digamma_{\mathrm{wvn}}\cdot\vec u=0$, and to conjugate by the plane wave along $\vec u$. Applied to $\exp(it\vec u\cdot x)w(x)$ the Helmholtz operator gives
 
 $$
-(\Delta_\Phi+4\pi^{2}\nu_{\Phi}^2)\bigl(\exp(it\gamma\cdot r_x)w\bigr) = \exp(it\gamma\cdot r_x)\bigl(-h_t^2+4\pi^{2}\nu_{\Phi}^2+2it\gamma\cdot\nabla+\Delta_\Phi\bigr)w ,
+(\Delta_\Phi+4\pi^{2}\nu_{\Phi}^2)\bigl(\exp(it\vec u\cdot r_x)w\bigr) = \exp(it\vec u\cdot r_x)\bigl(-h_t^2+4\pi^{2}\nu_{\Phi}^2+2it\vec u\cdot\nabla+\Delta_\Phi\bigr)w ,
 $$
 
-so the operator to invert is $-\Delta_\Phi-2it\gamma\cdot\nabla-\digamma_{\mathrm{spc}}^2$ with
+so the operator to invert is $-\Delta_\Phi-2it\vec u\cdot\nabla-\digamma_{\mathrm{spc}}^2$ with
 
 $$
 \digamma_{\mathrm{spc}}^2 = 4\pi^{2}\nu_{\Phi}^2-t^2 .
 $$
 
-Its Fourier transform is multiplication by $\zeta^2+2t\gamma\cdot\zeta-\digamma_{\mathrm{spc}}^2$; replacing the real $t$ by a complex parameter $z$, the symbol is invertible away from $\operatorname{Im}(z)=0$, and the **Faddeev Green's operator** is defined by the inverse of that symbol,
+Its Fourier transform is multiplication by $\zeta^2+2t\vec u\cdot\zeta-\digamma_{\mathrm{spc}}^2$; replacing the real $t$ by a complex parameter $z$, the symbol is invertible away from $\operatorname{Im}(z)=0$, and the **Faddeev Green's operator** is defined by the inverse of that symbol,
 
 $$
-\boxed{\;\bigl(g_\gamma(\digamma_{\mathrm{spc}},z)f\bigr)(x) = \frac{1}{h^{3}}\int \frac{\exp(ix\cdot\zeta)}{\zeta^2+2z\gamma\cdot\zeta-\digamma_{\mathrm{spc}}^2}\,f(\zeta)\,d\zeta ,
-\qquad \gamma\in S^2,\ \digamma_{\mathrm{spc}}\ge0,\ z\in\mathbb{C}_+ = \{z : \operatorname{Im}(z)>0\}\;},
+\boxed{\;\bigl(g_\vec u(\digamma_{\mathrm{spc}},z)f\bigr)(x) = \frac{1}{h^{3}}\int \frac{\exp(ix\cdot\zeta)}{\zeta^2+2z\vec u\cdot\zeta-\digamma_{\mathrm{spc}}^2}\,f(\zeta)\,d\zeta ,
+\qquad \vec u\in S^2,\ \digamma_{\mathrm{spc}}\ge0,\ z\in\mathbb{C}_+ = \{z : \operatorname{Im}(z)>0\}\;},
 $$
 
-with the boundary value $g_\gamma(\digamma_{\mathrm{spc}},t+i0)$ for real $t$. The symbol is non-degenerate for $\operatorname{Im}(z)\ne0$, so the integral converges absolutely for Schwartz $f$: this is the gain of the construction, an invertible symbol where the Helmholtz symbol is not.
+with the boundary value $g_\vec u(\digamma_{\mathrm{spc}},t+i0)$ for real $t$. The symbol is non-degenerate for $\operatorname{Im}(z)\ne0$, so the integral converges absolutely for Schwartz $f$: this is the gain of the construction, an invertible symbol where the Helmholtz symbol is not.
 
 ### The bounds, and the two Faddeev Green's functions
 
-The properties of $g_\gamma$ are quoted from Isozaki: for $s>\tfrac12$ it is continuous in $(\digamma_{\mathrm{spc}},\gamma,z)$ except at $(\digamma_{\mathrm{spc}},z)=(0,0)$, it is analytic in $z\in\mathbb{C}_+$, and for every $\delta_0>0$ and $0\le\alpha\le2$ there is $C$ with
+The properties of $g_\vec u$ are quoted from Isozaki: for $s>\tfrac12$ it is continuous in $(\digamma_{\mathrm{spc}},\vec u,z)$ except at $(\digamma_{\mathrm{spc}},z)=(0,0)$, it is analytic in $z\in\mathbb{C}_+$, and for every $\delta_0>0$ and $0\le\alpha\le2$ there is $C$ with
 
 $$
-\lVert g_\gamma(\digamma_{\mathrm{spc}},z)\rVert_{(L^{2,s}\to H^{\alpha,s})} \le \frac{C}{(\digamma_{\mathrm{spc}}+\lvert z\rvert)^{1-\alpha}}, \qquad \digamma_{\mathrm{spc}}+\lvert z\rvert\ge\delta_0 .
+\lVert g_\vec u(\digamma_{\mathrm{spc}},z)\rVert_{(L^{2,s}\to H^{\alpha,s})} \le \frac{C}{(\digamma_{\mathrm{spc}}+\lvert z\rvert)^{1-\alpha}}, \qquad \digamma_{\mathrm{spc}}+\lvert z\rvert\ge\delta_0 .
 $$
 
-The two Green's functions of the shifted operators are then obtained by applying the first-order operator to $g_\gamma$: the source gives
+The two Green's functions of the shifted operators are then obtained by applying the first-order operator to $g_\vec u$: the source gives
 
 $$
-\boxed{\;G_{\mathrm{lor},\gamma}(\digamma_{\mathrm{spc}},z) = (D_3+L_{iz\gamma}-2\pi\nu_{\Phi})\,g_\gamma(\digamma_{\mathrm{spc}},z)\;}
+\boxed{\;G_{\mathrm{lor},\vec u}(\digamma_{\mathrm{spc}},z) = (D_3+L_{iz\vec u}-2\pi\nu_{\Phi})\,g_\vec u(\digamma_{\mathrm{spc}},z)\;}
 $$
 
-for the left-multiplication case, obtained from $(D_3+L_{iz\gamma}-2\pi\nu_{\Phi})(D_3+L_{iz\gamma}+2\pi\nu_{\Phi}) = -\Delta_\Phi-2iz\gamma\cdot\nabla-\digamma_{\mathrm{spc}}^2$ with $\digamma_{\mathrm{spc}}^2=4\pi^{2}\nu_{\Phi}^2-z^2$, and a **different** Faddeev Green's function
+for the left-multiplication case, obtained from $(D_3+L_{iz\vec u}-2\pi\nu_{\Phi})(D_3+L_{iz\vec u}+2\pi\nu_{\Phi}) = -\Delta_\Phi-2iz\vec u\cdot\nabla-\digamma_{\mathrm{spc}}^2$ with $\digamma_{\mathrm{spc}}^2=4\pi^{2}\nu_{\Phi}^2-z^2$, and a **different** Faddeev Green's function
 
 $$
-\boxed{\;G_{\mathrm R,\gamma}(\digamma_{\mathrm{spc}},z) = (D_3+L_{iz\gamma}-R_{i\imath})\,g_\gamma(\digamma_{\mathrm{spc}},z)\;}
+\boxed{\;G_{\mathrm R,\vec u}(\digamma_{\mathrm{spc}},z) = (D_3+L_{iz\vec u}-R_{i\imath})\,g_\vec u(\digamma_{\mathrm{spc}},z)\;}
 $$
 
-for the right-multiplication case, from the corresponding factorisation with the right multiplications. The two differ because the two sides of the multiplication differ, and the source's own remark is the blunt one: "the multiplication from the other side leads to a different Faddeev's Green's function". The properties are restated as a theorem: the same continuity and analyticity as $g_\gamma$, and for $s>\tfrac12$, $\digamma_{\mathrm{spc}}+\lvert z\rvert\ge\delta_0$ and $0\le\alpha\le1$ a constant $C$ with
+for the right-multiplication case, from the corresponding factorisation with the right multiplications. The two differ because the two sides of the multiplication differ, and the source's own remark is the blunt one: "the multiplication from the other side leads to a different Faddeev's Green's function". The properties are restated as a theorem: the same continuity and analyticity as $g_\vec u$, and for $s>\tfrac12$, $\digamma_{\mathrm{spc}}+\lvert z\rvert\ge\delta_0$ and $0\le\alpha\le1$ a constant $C$ with
 
 $$
-\lVert g_\gamma(\digamma_{\mathrm{spc}},z)\rVert_{(L^{2,s}\to H^{\alpha,s})} \le C\,(\digamma_{\mathrm{spc}}+\lvert z\rvert)^{\alpha} .
+\lVert g_\vec u(\digamma_{\mathrm{spc}},z)\rVert_{(L^{2,s}\to H^{\alpha,s})} \le C\,(\digamma_{\mathrm{spc}}+\lvert z\rvert)^{\alpha} .
 $$
 
-This last estimate is printed with the *opposite* dependence on $\digamma_{\mathrm{spc}}+\lvert z\rvert$ from the proposition above it — increasing where the earlier bound decreases — and the two ranges of $\alpha$ do not coincide. As printed, the second is not a smoothing estimate and the first is; the discrepancy is recorded here and in the companion `.context`, and the reciprocal is to be checked against Isozaki's paper before either bound is relied on. The theorem's preamble speaks of the two $G_{\mathrm{lor},\gamma}$ and $G_{\mathrm R,\gamma}$ while its three items are printed with $g_\gamma$, one more instance of the chapter's loose use of the two symbols; the bounds are meant for the Green's functions of the shifted operators, which is how they are read here. The chapter's closing sentence draws the conclusion of the whole construction: with Faddeev's Green's function the inverse problem can be attacked, and its solution $u$ may be assumed to have the structure $u=\exp(2\pi i\vec\nu_{\Phi}\cdot x)b$, which is the appropriate setting for optical coherence tomography.
+This last estimate is printed with the *opposite* dependence on $\digamma_{\mathrm{spc}}+\lvert z\rvert$ from the proposition above it — increasing where the earlier bound decreases — and the two ranges of $\alpha$ do not coincide. As printed, the second is not a smoothing estimate and the first is; the discrepancy is recorded here and in the companion `.context`, and the reciprocal is to be checked against Isozaki's paper before either bound is relied on. The theorem's preamble speaks of the two $G_{\mathrm{lor},\vec u}$ and $G_{\mathrm R,\vec u}$ while its three items are printed with $g_\vec u$, one more instance of the chapter's loose use of the two symbols; the bounds are meant for the Green's functions of the shifted operators, which is how they are read here. The chapter's closing sentence draws the conclusion of the whole construction: with Faddeev's Green's function the inverse problem can be attacked, and its solution $u$ may be assumed to have the structure $u=\exp(2\pi i\vec\nu_{\Phi}\cdot x)b$, which is the appropriate setting for optical coherence tomography.
 
 ## What the Source Establishes, Transcribes, and Does Not
 
@@ -379,7 +379,7 @@ This last estimate is printed with the *opposite* dependence on $\digamma_{\math
 - The radiation condition of Proposition 7.3 in both forms, and the additional decay hypothesis in the zero-divisor case.
 - The Lippmann–Schwinger equation (8.5) and its equivalence with the differential problem.
 - The weak-singularity bounds, the compactness they give, the unique continuation principle and the uniqueness theorem.
-- Faddeev's decomposition, the Green's operator $g_\gamma$, Isozaki's bounds and the two Green's functions $G_{\mathrm{lor},\gamma}$ and $G_{\mathrm R,\gamma}$.
+- Faddeev's decomposition, the Green's operator $g_\vec u$, Isozaki's bounds and the two Green's functions $G_{\mathrm{lor},\vec u}$ and $G_{\mathrm R,\vec u}$.
 
 **Established, in the sense that it was recomputed here.**
 
@@ -419,7 +419,7 @@ This last estimate is printed with the *opposite* dependence on $\digamma_{\math
 9. **The refractive index.** $N=n+i\kappa$ gives $N^2=n^2-\kappa^2+2in\kappa$, so $\operatorname{Re}\mu\epsilon=n^2-\kappa^2$ and $\operatorname{Im}\mu\epsilon=2n\kappa$.
 10. **The zero divisor.** $(1+i\vec u_x)(1-i\vec u_x)=1+|\vec u_x|^2=0$, so the radiation condition cannot be divided by it and the extra hypothesis $f=o(r^{-1})$ carries the decay.
 11. **The variable coefficient.** $D_\alpha\vec B=D_3\vec B+\vec B\alpha(x)=-\mathrm{div}\,\vec B+\mathrm{curl}\,\vec B+\alpha\vec B$, so $D_\alpha\vec B=0$ is $\mathrm{div}\,\vec B=0$ together with $\mathrm{curl}\,\vec B+\alpha\vec B=0$.
-12. **The Faddeev symbol.** $-\Delta_\Phi-2it\gamma\cdot\nabla-\digamma_{\mathrm{spc}}^2$ has symbol $\zeta^2+2t\gamma\cdot\zeta-\digamma_{\mathrm{spc}}^2$ with $\digamma_{\mathrm{spc}}^2=4\pi^2\nu_\Phi^2-t^2$, invertible for $\operatorname{Im}z\ne0$.
+12. **The Faddeev symbol.** $-\Delta_\Phi-2it\vec u\cdot\nabla-\digamma_{\mathrm{spc}}^2$ has symbol $\zeta^2+2t\vec u\cdot\zeta-\digamma_{\mathrm{spc}}^2$ with $\digamma_{\mathrm{spc}}^2=4\pi^2\nu_\Phi^2-t^2$, invertible for $\operatorname{Im}z\ne0$.
 13. **The wavenumber.** $2\pi\nu_\Phi=\omega\sqrt{\epsilon\mu}=\omega$ gives $\nu_\Phi=\omega/(2\pi)$ and a phase $\exp(-i\theta_{\mathrm{pwt}})$ of modulus one.
 
 ## Summary
@@ -430,7 +430,7 @@ The **Lippmann–Schwinger equation** is equivalent to the differential problem 
 
 **Uniqueness and existence** follow from the Fredholm alternative with two inputs: the compactness of the integral operator, which is the weak singularity $\lvert x-y\rvert^{-2}, \lvert x-y\rvert^{-1}$ of the kernels, and the uniqueness of the homogeneous solution, which is the unique continuation principle applied to a system derived by applying $D_3$ a second time. The proof closes through the radiation condition: the field is represented by a sphere integral that the condition makes vanish, so the field vanishes outside a ball, and unique continuation carries the vanishing inward.
 
-**Faddeev's Green's function** is obtained by conjugating the operator by a plane wave along a direction $\gamma$, which replaces the Helmholtz symbol by the non-degenerate $\zeta^2+2z\gamma\cdot\zeta-\digamma_{\mathrm{spc}}^2$; its bounds, quoted from Isozaki, are what the multidimensional inverse-scattering method uses. The construction is applied separately to the two sides of the multiplication, and — this is the source's own remark — the right-multiplication operator has a *different* Faddeev Green's function from the left-multiplication one. The whole chapter is written for vector fields, and the inverse problem proper is not solved in it; what it supplies is the apparatus of the direct problem in quaternionic form and the Green's function that an inversion would need.
+**Faddeev's Green's function** is obtained by conjugating the operator by a plane wave along a direction $\vec u$, which replaces the Helmholtz symbol by the non-degenerate $\zeta^2+2z\vec u\cdot\zeta-\digamma_{\mathrm{spc}}^2$; its bounds, quoted from Isozaki, are what the multidimensional inverse-scattering method uses. The construction is applied separately to the two sides of the multiplication, and — this is the source's own remark — the right-multiplication operator has a *different* Faddeev Green's function from the left-multiplication one. The whole chapter is written for vector fields, and the inverse problem proper is not solved in it; what it supplies is the apparatus of the direct problem in quaternionic form and the Green's function that an inversion would need.
 
 ## Summary of Notation
 
@@ -452,9 +452,9 @@ The **Lippmann–Schwinger equation** is equivalent to the differential problem 
 | (8.1)–(8.4) | The scattering problem: homogeneous incident field, inhomogeneous total field, outgoing scattered field |
 | (8.5) | The Lippmann–Schwinger integral equation; equivalent to (8.1)–(8.4) |
 | $L^{2,s}$, $H^{\alpha,s}$ | Weighted $L^2$ and weighted Sobolev spaces of the compactness and the bounds |
-| $2\pi\vec\nu_\Phi=\digamma_{\mathrm{wvn}}+t\gamma$, $\digamma_{\mathrm{spc}}^2=4\pi^{2}\nu_{\Phi}^2-t^2$ | Faddeev's decomposition of the wave vector along a unit direction $\gamma$ |
-| $g_\gamma(\digamma_{\mathrm{spc}},z)$ | Faddeev's Green's operator; symbol $(\zeta^2+2z\gamma\cdot\zeta-\digamma_{\mathrm{spc}}^2)^{-1}$, $z\in\mathbb{C}_+$ |
-| $G_{\mathrm{lor},\gamma}(\digamma_{\mathrm{spc}},z)$, $G_{\mathrm R,\gamma}(\digamma_{\mathrm{spc}},z)$ | The two Faddeev Green's functions of the shifted operators, one for each side of the multiplication |
+| $2\pi\vec\nu_\Phi=\digamma_{\mathrm{wvn}}+t\vec u$, $\digamma_{\mathrm{spc}}^2=4\pi^{2}\nu_{\Phi}^2-t^2$ | Faddeev's decomposition of the wave vector along a unit direction $\vec u$ |
+| $g_\vec u(\digamma_{\mathrm{spc}},z)$ | Faddeev's Green's operator; symbol $(\zeta^2+2z\vec u\cdot\zeta-\digamma_{\mathrm{spc}}^2)^{-1}$, $z\in\mathbb{C}_+$ |
+| $G_{\mathrm{lor},\vec u}(\digamma_{\mathrm{spc}},z)$, $G_{\mathrm R,\vec u}(\digamma_{\mathrm{spc}},z)$ | The two Faddeev Green's functions of the shifted operators, one for each side of the multiplication |
 
 ## Further Reading
 
@@ -464,7 +464,7 @@ The **Lippmann–Schwinger equation** is equivalent to the differential problem 
 - V. V. Kravchenko and M. V. Shapiro, "On a generalized system of Cauchy–Riemann equations with a quaternionic parameter", *Russian Academy of Sciences, Doklady* **47** (1993) 315–319, for the kernel $C_{\imath}=-D_{-2\pi\nu_{\Phi}}F_{\imath}$.
 - L. D. Faddeev, "Increasing solutions of the Schrödinger equation", *Doklady Akademii Nauk SSSR* **165** (1965) 514–517, for the exponentially growing Green's function and the plane-wave substitution.
 - S. Bernstein, "Lippmann–Schwinger's integral equation for quaternionic Dirac operators", online (2003), the earlier paper by the same author in which the Lippmann–Schwinger equation for the quaternionic Dirac operator is announced; the chapter of the Further Reading above carries it further and cites it as [4].
-- H. Isozaki, "Inverse scattering theory for Dirac operators", *Annales de l'Institut Henri Poincaré, section A* **66** (1997) 237–270, for Faddeev's Green's operator $g_\gamma$, its bounds and their use in the inverse problem, quoted in the last section.
+- H. Isozaki, "Inverse scattering theory for Dirac operators", *Annales de l'Institut Henri Poincaré, section A* **66** (1997) 237–270, for Faddeev's Green's operator $g_\vec u$, its bounds and their use in the inverse problem, quoted in the last section.
 - A. I. Nachman and M. J. Ablowitz, "A multidimensional inverse scattering method", *Studies in Applied Mathematics* **71** (1984) 243–250; R. Beals and R. R. Coifman, "Multidimensional inverse scattering and nonlinear partial differential equations", *Proceedings of Symposia in Pure Mathematics* **43** (1985) 45–70; and J. Sylvester and G. Uhlmann, "A global uniqueness theorem for an inverse boundary value problem", *Annals of Mathematics* **125** (1987) 153–169, for the Faddeev method in multidimensions.
 - A. McIntosh and M. Mitrea, "Clifford algebras and Maxwell's equations in Lipschitz domains", *Mathematical Methods in the Applied Sciences* **22** (1999) 1599–1629, for the Dirac-operator form of Maxwell's equations on Lipschitz domains.
 - C. Müller, "On the behavior of solutions of the differential equation $\Delta_\Phi u=F(x,u)$ in a neighborhood of a point", *Communications on Pure and Applied Mathematics* **7** (1954) 505–515, for the unique continuation principle.

@@ -516,7 +516,7 @@ The framework supplies the abelian mechanism whole and stops at three items: the
 | $v$ | Vacuum expectation value, $\sqrt2\langle\omicron_{\mathrm{pot}}^0\rangle=8.0456\times10^{-18}$ |
 | $h$ | The radial excitation of the neutral component |
 | $\omicron_{\mathrm{pot},0}$ | The vacuum $\frac{1}{\sqrt2}(0,v)^{T}$ |
-| $\tau_a=\sigma_a/2$ | Weak-isospin generators in the doublet |
+| $\tau_a$, $[\tau_a,\tau_b]=i\varepsilon_{abc}\tau_c$, $\operatorname{tr}\tau_a\tau_b=\tfrac12\delta_{ab}$ | Weak-isospin generators in the doublet |
 | $M^2$ | The $4\times4$ squared-mass matrix in the basis $(W_1,W_2,W_3,B)$ |
 | $M_W$, $M_Z$, $M_H$ | The three masses; $M_Z=M_W/\cos\theta_W$, $M_H=\sqrt{2\digamma_{\mathrm{qtc}}}\,v$ |
 | $A_{\imath}$, $Z_{\imath}$ | The photon and the neutral massive field |

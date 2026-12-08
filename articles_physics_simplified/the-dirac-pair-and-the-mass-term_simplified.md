@@ -28,18 +28,18 @@ $$
 so the four complex dimensions of the algebra are the four of the Dirac spinor; in that reading $\xi$ is the column index and $\upsilon_{\mathrm{spr}}$ the row index, and the two chiralities are the two tensor factors' transformations — which is why the algebra's regular representation is Dirac and not Weyl. In the chiral basis — the one in which the grading is diagonal, the basis adapted to the pair — the matrices are built from the two off-diagonal blocks,
 
 $$
-\gamma_{0}=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad \gamma_{\imath}=\begin{pmatrix}0&\sigma_{\imath}\\-\sigma_{\imath}&0\end{pmatrix},
+\mathbf{g}_{0}=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad \mathbf{g}_{\imath}=\begin{pmatrix}0&\sigma_{\imath}\\-\sigma_{\imath}&0\end{pmatrix},
 $$
 
-with the $2\times2$ blocks acting on the two spinors. The chiral algebra is checked directly: $\{\gamma_5,\gamma_{\imath}\}=0$ for all four $\mu$, $\gamma_5^{2}=1$, and $\gamma_5$ is diagonal with eigenvalues $(-1,-1,+1,+1)$ — the upper block of $\Xi_{\mathrm{sp}}$ carrying $-1$ and the lower block $+1$ in this convention — all three statements holding exactly in the $4\times4$ realisation.
+with the $2\times2$ blocks acting on the two spinors. The chiral algebra is checked directly: $\{\mathsf{V}_{\mathrm{vol}},\mathbf{g}_{\imath}\}=0$ for all four $\mu$, $\mathsf{V}_{\mathrm{vol}}^{2}=1$, and $\mathsf{V}_{\mathrm{vol}}$ is diagonal with eigenvalues $(-1,-1,+1,+1)$ — the upper block of $\Xi_{\mathrm{sp}}$ carrying $-1$ and the lower block $+1$ in this convention — all three statements holding exactly in the $4\times4$ realisation.
 
 ### 3. The mass is an off-diagonal coupling
 
 $$
-m\,\Xi_{\mathrm{sp}}^{\dagger}\gamma_{0}\Xi_{\mathrm{sp}}=m\bigl(\xi^{\dagger}\upsilon_{\mathrm{spr}}+\upsilon_{\mathrm{spr}}^{\dagger}\xi\bigr)=2m\,\mathrm{Re}\bigl(\xi^{\dagger}\upsilon_{\mathrm{spr}}\bigr).
+m\,\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}=m\bigl(\xi^{\dagger}\upsilon_{\mathrm{spr}}+\upsilon_{\mathrm{spr}}^{\dagger}\xi\bigr)=2m\,\mathrm{Re}\bigl(\xi^{\dagger}\upsilon_{\mathrm{spr}}\bigr).
 $$
 
-The bilinear is off-diagonal in the two halves: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and never pairs a half with itself; with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$, both $\Xi_{\mathrm{sp}}^{\dagger}\gamma_{0}\Xi_{\mathrm{sp}}$ and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ come out $0.600000000$. So the mass is a *coupling* and not a self-energy: it has no diagonal part at all.
+The bilinear is off-diagonal in the two halves: it pairs $\xi$ with $\upsilon_{\mathrm{spr}}$ and $\upsilon_{\mathrm{spr}}$ with $\xi$, and never pairs a half with itself; with $\xi=(1,0)$ and $\upsilon_{\mathrm{spr}}=(0.3+0.2i,0.5)$, both $\Xi_{\mathrm{sp}}^{\dagger}\mathbf{g}_{0}\Xi_{\mathrm{sp}}$ and $2\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$ come out $0.600000000$. So the mass is a *coupling* and not a self-energy: it has no diagonal part at all.
 
 Parity exchanges the two chiralities, so a bilinear pairing them is parity-invariant while one pairing a half with itself would not be. That is the group-theoretic reason a Dirac mass is allowed: the term is a singlet of the full Lorentz group including parity, built from one field of each chirality. The converse is the reason a single Weyl spinor cannot have a Dirac mass: there is no second chirality in the field content to pair with, and the only available self-pairing is the antilinear one of the Majorana option.
 
@@ -48,7 +48,7 @@ The mass is the term that converts one chirality into the other: an equation for
 ### 4. Chirality is not helicity
 
 $$
-P_{\pm}=\tfrac12\bigl(1\pm\gamma_5\bigr),\qquad P_{\pm}^{2}=P_{\pm},\quad P_{+}P_{-}=0,\quad P_{+}+P_{-}=1,
+P_{\pm}=\tfrac12\bigl(1\pm\mathsf{V}_{\mathrm{vol}}\bigr),\qquad P_{\pm}^{2}=P_{\pm},\quad P_{+}P_{-}=0,\quad P_{+}+P_{-}=1,
 $$
 
 $$
@@ -84,7 +84,7 @@ This is representation theory and stops at the carrier and the coupling: the equ
 1. The two spinor representations $(\tfrac12,0)$ and $(0,\tfrac12)$ are inequivalent and conjugate, differing by the sign of the boost, so a single Weyl spinor cannot pair with itself linearly.
 2. The Dirac spinor is their direct sum, of complex dimension four, and is also the algebra itself, with the chiral basis making the grading diagonal.
 3. The mass term is the off-diagonal bilinear $2m\,\mathrm{Re}(\xi^{\dagger}\upsilon_{\mathrm{spr}})$, parity-allowed because parity exchanges the halves, and it is the coefficient at which one chirality converts into the other.
-4. Chirality is the $\gamma_5$ eigenvalue and coincides with helicity only at $m=0$, where the halves decouple and each is separately a good field.
+4. Chirality is the $\mathsf{V}_{\mathrm{vol}}$ eigenvalue and coincides with helicity only at $m=0$, where the halves decouple and each is separately a good field.
 5. The Majorana option is the antilinear self-pairing, available for a single Weyl spinor and physically realised, built on a different real structure and stated on the module rather than the algebra.
 
 ## One-Sentence Version

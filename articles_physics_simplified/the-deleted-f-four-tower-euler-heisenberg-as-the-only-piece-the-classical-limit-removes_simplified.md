@@ -64,7 +64,7 @@ No dimension-eight counterterm exists, so nothing subtracts the coefficient: it 
 
 ### 7. The chain, and where the deletion sits
 
-Integrating the fermion out gives $\det(i\not D-m_e)$, whose logarithm expands in even powers of $F$ with $n-1$ powers of $1/m_e$; the first term is the $F^{4}$ operator, with weights $1/90$ and $7/360$ from the heat-kernel coefficient $a_2$. The deletion sits at the head of that chain, so every tree observable is untouched: one deletion accounts for the whole remainder, and no second is available. The same deletion removes the Schwinger pair-production exponent, so the weak-field tower and the strong-field absence are one absence.
+Integrating the fermion out gives $\det(\mathbf{D}-m_e)$, whose logarithm expands in even powers of $F$ with $n-1$ powers of $1/m_e$; the first term is the $F^{4}$ operator, with weights $1/90$ and $7/360$ from the heat-kernel coefficient $a_2$. The deletion sits at the head of that chain, so every tree observable is untouched: one deletion accounts for the whole remainder, and no second is available. The same deletion removes the Schwinger pair-production exponent, so the weak-field tower and the strong-field absence are one absence.
 
 ## The Numbers
 

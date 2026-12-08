@@ -21,7 +21,7 @@ $$
 
 ### 1. The corner deletes a correction, not a term
 
-The density is fixed, $-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_f\bar\psi_f(i\gamma_\mu D_\mu-m_f)\psi_f$, and no term in it carries $1/(2\pi)$ explicitly. Sending $\varepsilon_{\mathrm{cls}}\to0$ therefore deletes the *loop correction* to each coefficient, not the coefficient. The remainder is the correction over the tree term, which is one, so it is a pure number: $\alpha/\pi$ times a logarithm or a constant. There is no absolute size to quote, because the density offers no unit for one.
+The density is fixed, $-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_f\bar\psi_f(i\mathbf{g}_\mu D_\mu-m_f)\psi_f$, and no term in it carries $1/(2\pi)$ explicitly. Sending $\varepsilon_{\mathrm{cls}}\to0$ therefore deletes the *loop correction* to each coefficient, not the coefficient. The remainder is the correction over the tree term, which is one, so it is a pure number: $\alpha/\pi$ times a logarithm or a constant. There is no absolute size to quote, because the density offers no unit for one.
 
 ### 2. Where the ratio comes from
 

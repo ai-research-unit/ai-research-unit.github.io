@@ -9,7 +9,7 @@
 |---|---|---|---|---|
 | connections | $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath}$ | $2$ | $2$ | order $3$ from $\operatorname{tr}F^3/\Lambda^2$ |
 | scalar | $D^2\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}$ | $2$ | $2$ | order $4$ from $\Xi D^4\Xi/\Lambda^2$ |
-| fermions | $\bigl(iD\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0$ | $1$ | $1$ | order $1$ still, with a Pauli term |
+| fermions | $\bigl(\mathbf{D}\,+\mathbb{M}(\Xi)\bigr)\xi=0$ | $1$ | $1$ | order $1$ still, with a Pauli term |
 
 ## The Load-Bearing Ideas
 
@@ -34,7 +34,7 @@ with $\Xi$ the scalar and $\mathcal{Y}$ the Yukawa source: two derivatives and n
 The fermion's equation is first order, and that is the standard exception and not an inconsistency:
 
 $$
-\bigl(iD\!\!\!/\,+\mathbb{M}(\Xi)\bigr)\xi=0,\qquad D\!\!\!/\,=\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath},
+\bigl(\mathbf{D}\,+\mathbb{M}(\Xi)\bigr)\xi=0,\qquad -i\mathbf{D}\,=\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}D_{\imath},
 $$
 
 one derivative, one initial datum per real component — and a first-order equation's square is second order, which is why the fermion's dispersion is the same $p^2=m^2$ as a scalar's: the order changes and the mass shell does not. The objection that a first-order equation among second-order ones means the system is not of a single type is answered by the truncation being a statement about the Lagrangian's operator content and not about the equations' orders: dimension four means every term has at most one derivative per field, a term with one derivative on a fermion bilinear is dimension four while a term with two is not — so the orders differ because the fields' dimensions differ, and the Lagrangian's grading is the uniform object.
@@ -54,7 +54,7 @@ The subtraction is the Gauss law's and it is two components per generator, becau
 
 | operator | added to | the equation becomes | order | ghost? |
 |---|---|---|---|---|
-| $\bar\xi\sigma_{\imath\jmath}\xi F^{\imath\jmath}/\Lambda$ | fermion | first order with a magnetic-moment term | $1$ | no |
+| $\bar\xiS_{\imath\jmath}\xi F^{\imath\jmath}/\Lambda$ | fermion | first order with a magnetic-moment term | $1$ | no |
 | $\bar\xi\xi\operatorname{tr}\Xi^2/\Lambda$ | scalar | cubic in $\xi$, still second order | $2$ | no |
 | $(\bar\xi\xi)^2/\Lambda^2$ | scalar | quartic in $\xi$, still second order | $2$ | no |
 | $\operatorname{tr}F_{\imath\jmath}F_{\jmath\kappa}F_{\kappa\imath}/\Lambda^2$ | gauge | $D(F^2)$, three derivatives of $A$ | $3$ | yes |

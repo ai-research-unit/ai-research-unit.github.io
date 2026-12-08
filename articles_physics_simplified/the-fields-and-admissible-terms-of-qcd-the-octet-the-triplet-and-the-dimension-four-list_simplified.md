@@ -23,7 +23,7 @@ The quark is split into Dirac fields because, with $\mathrm{SU}(2)$ projected aw
 
 $$
 \mathcal L_{\mathrm{QCD}}=-\tfrac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}
-+\sum_f\bar q_f\Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}-m_f\Big)q_f
++\sum_f\bar q_f\Big(-i\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath} D_{\imath}-m_f\Big)q_f
 +\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}.
 $$
 

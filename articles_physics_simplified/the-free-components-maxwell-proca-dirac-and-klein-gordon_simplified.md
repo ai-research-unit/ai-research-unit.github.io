@@ -33,9 +33,9 @@ Two rows, zero vertices, one parameter.
 
 $$
 \mathcal L_{\mathrm{Dirac}}
-=\bar\psi_e(i\gamma_\mu\partial_\mu-m_e)\psi_e,
+=\bar\psi_e(i\mathbf{g}_\mu\partial_\mu-m_e)\psi_e,
 \qquad
-(i\gamma_\mu\partial_\mu-m_e)\psi_e=0 .
+(i\mathbf{g}_\mu\partial_\mu-m_e)\psi_e=0 .
 $$
 
 Two rows, zero vertices, one parameter.

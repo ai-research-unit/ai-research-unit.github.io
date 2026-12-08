@@ -35,7 +35,7 @@ A Grassmann number obeys $\theta^{2}=0$ and $\theta\eta=-\eta\theta$. Neither re
 
 ### 3. The density is even, so it is safe
 
-The fermion row is a bilinear, $\bar\psi_f(i\gamma_\mu\partial_\mu-m_f)\psi_f$, and a bilinear in odd objects is even. The density commutes with itself, the action is a number, and every observable is a bilinear. That is why a classical fermion can have an energy density and a fluid description even though the field that generates them is odd.
+The fermion row is a bilinear, $\bar\psi_f(i\mathbf{g}_\mu\partial_\mu-m_f)\psi_f$, and a bilinear in odd objects is even. The density commutes with itself, the action is a number, and every observable is a bilinear. That is why a classical fermion can have an energy density and a fluid description even though the field that generates them is odd.
 
 ### 4. The count
 

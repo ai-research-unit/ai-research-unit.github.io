@@ -37,7 +37,7 @@ De-gauging acts on $g$, $g_{\mathrm{Y}}$, $y_f$ and $\varpi_{\mathrm{cpl}}$ and 
 
 Two behaviours, and neither is zero.
 
-Contact operators pass through untouched: $\mathcal{O}_{ll}=\tfrac12(\bar\ell\gamma_\mu\ell)(\bar\ell\gamma_\mu\ell)$ with coefficient $C_{ll}/\Lambda^2$ contains no $g$, no $y_f$, no $v$ and no $H$, so the ray leaves it and its four-point vertex in place — a theory carrying it has a non-zero vertex count however the couplings are chosen.
+Contact operators pass through untouched: $\mathcal{O}_{ll}=\tfrac12(\bar\ell\mathbf{g}_\mu\ell)(\bar\ell\mathbf{g}_\mu\ell)$ with coefficient $C_{ll}/\Lambda^2$ contains no $g$, no $y_f$, no $v$ and no $H$, so the ray leaves it and its four-point vertex in place — a theory carrying it has a non-zero vertex count however the couplings are chosen.
 
 Higgs-multiplicity operators diverge: $\frac{C_6}{\Lambda^2}(H^{\dagger}H)^3=\frac{C_6}{8\Lambda^2}(v+h)^6$ contains $\frac{C_6}{8\Lambda^2}h^6+\frac{3C_6v}{4\Lambda^2}h^5+\frac{15C_6v^2}{8\Lambda^2}h^4+\frac{5C_6v^3}{2\Lambda^2}h^3$. The six-point vertex carries no $v$ and every vertex below it grows — $v^1$, $v^2$, $v^3$ — so the operator is not merely present in the limit but present at every order below it, unbounded as $v\to\infty$. Gauge-field operators sit in the first class with a qualification: a dimension-six three-gluon operator carries powers of $g_s$ through the field strength's definition.
 

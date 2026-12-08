@@ -35,7 +35,7 @@ Osterwalder–Schrader: verified order by order perturbatively, and non-perturba
 $k^{\imath}\Gamma_{a,\imath}=g_sT_a[S^{-1}(p)-S^{-1}(p-k)]+$ ghost, and $k^{\imath}\Gamma^{3g}=g_sf_{abc}[\Pi(k_2)-\Pi(k_3)]$. The ghost term is the price of the non-abelian transformation, and the identities force $Z_1=Z_3$, hence one coupling.
 
 ### 8. The triangle, computed
-$\partial_{\imath} j^5_{\imath}=(g_s^2N_f/16\pi^2)G\tilde G+2\sum_fm_f\bar qi\gamma_5q$. Adler–Bardeen: the coefficient is exact at one loop. The vector current's triangle vanishes, so the colour current has no anomaly.
+$\partial_{\imath} j^5_{\imath}=(g_s^2N_f/16\pi^2)G\tilde G+2\sum_fm_f\bar qi\mathsf{V}_{\mathrm{vol}}q$. Adler–Bardeen: the coefficient is exact at one loop. The vector current's triangle vanishes, so the colour current has no anomaly.
 
 ### 9. The $\mathrm{U}(1)$ problem and the $\eta'$
 The anomaly breaks the axial $\mathrm{U}(1)$, so there is no ninth Goldstone. We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. Witten–Veneziano gives $m_{\eta'}^2=(2N_f/f_\pi^2)\chi_t$, which with $\chi_t\approx1.1968\times10^{-81}$ gives $3.1043\times10^{-20}$ against $3.1304\times10^{-20}$ measured.

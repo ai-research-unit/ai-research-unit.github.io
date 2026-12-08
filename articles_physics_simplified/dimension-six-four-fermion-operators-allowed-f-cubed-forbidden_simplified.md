@@ -3,13 +3,13 @@
 ----> <a href="../articles_physics/dimension-six-four-fermion-operators-allowed-f-cubed-forbidden.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** At dimension 6 the four-fermion operators $(\bar\psi\psi)^{2}$ and $(\bar\psi\gamma_\mu\psi)^{2}$ are allowed — gauge and Lorentz invariant, built from the density's fields. The purely photonic $F^{3}=F_{\mu\nu}F^{\nu\rho}F_{\rho}{}^{\mu}$ is forbidden identically: the trace of an antisymmetric matrix's odd power vanishes, and $F\wedge F\wedge F$ is a 6-form, zero in four dimensions.
+**Claim.** At dimension 6 the four-fermion operators $(\bar\psi\psi)^{2}$ and $(\bar\psi\mathbf{g}_\mu\psi)^{2}$ are allowed — gauge and Lorentz invariant, built from the density's fields. The purely photonic $F^{3}=F_{\mu\nu}F^{\nu\rho}F_{\rho}{}^{\mu}$ is forbidden identically: the trace of an antisymmetric matrix's odd power vanishes, and $F\wedge F\wedge F$ is a 6-form, zero in four dimensions.
 
 $$
 \boxed{\;
 F^{3}=\operatorname{tr}F^{3}=0\ \text{identically in }d=4,
 \qquad
-\bigl(\bar\psi\psi\bigr)^{2},\ \bigl(\bar\psi\gamma_\mu\psi\bigr)^{2}\ \text{allowed}
+\bigl(\bar\psi\psi\bigr)^{2},\ \bigl(\bar\psi\mathbf{g}_\mu\psi\bigr)^{2}\ \text{allowed}
 \;}
 $$
 
@@ -29,8 +29,8 @@ $A_\mu$ has dimension 1, $F_{\mu\nu}$ dimension 2, $\psi$ dimension $\frac32$. A
 
 | dimension | photonic | four-fermion |
 |---|---|---|
-| 4 | $F^{2}$ | $\bar\psi(i\not D-m)\psi$ |
-| 6 | none ($F^{3}=0$) | $(\bar\psi\psi)^{2}$, $(\bar\psi\gamma_\mu\psi)^{2}$ |
+| 4 | $F^{2}$ | $\bar\psi(\mathbf{D}-m)\psi$ |
+| 6 | none ($F^{3}=0$) | $(\bar\psi\psi)^{2}$, $(\bar\psi\mathbf{g}_\mu\psi)^{2}$ |
 | 8 | $(F^{2})^{2}$, $(F\tilde F)^{2}$ | — |
 
 ### 4. The gap sets the error bar
@@ -49,8 +49,8 @@ The photon gas's correction is $\alpha^{2}(T/m_e)^{4}$; light-by-light's leading
 
 | operator | status | coefficient |
 |---|---|---|
-| $(\bar\psi\gamma_\mu\psi)(\bar\psi\gamma^{\mu}\psi)$ | allowed | $e^{2}/m_e^{2}$ |
-| $(\bar\psi\gamma_\mu\gamma_5\psi)^{2}$ | absent (parity) | — |
+| $(\bar\psi\mathbf{g}_\mu\psi)(\bar\psi\mathbf{g}^{\mu}\psi)$ | allowed | $e^{2}/m_e^{2}$ |
+| $(\bar\psi\mathbf{g}_\mu\mathsf{V}_{\mathrm{vol}}\psi)^{2}$ | absent (parity) | — |
 | $F^{3}$ | forbidden | $0$ exactly |
 | $F^{2}\bar\psi\psi$ | higher order | — |
 

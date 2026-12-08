@@ -61,7 +61,7 @@ The writings are not rival theories. They are the same density in different vari
 $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_a\sum_{\mu\nu}F_{a,\mu\nu}F_{a,\mu\nu},\\
-\mathcal L_{1/2}&=\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\mathcal L_{1/2}&=\sum_f\sum_\mu\bar\psi_f\,i\mathbf{g}_\mu D_\mu\psi_f,\\
 \mathcal L_{0}&=\sum_\mu(D_\mu H)^\dagger(D_\mu H)-\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
 \mathcal L_{1/2\otimes0}&=
 -\sum_{u,d,e}\left(y_u\bar Q_L\tilde H u_R+y_d\bar Q_L H d_R+y_e\bar L_L H e_R\right)+\mathrm{h.c.},\\
@@ -78,7 +78,7 @@ $$
 The gauge interaction is already inside $D_\mu$. Written separately it is
 $$
 \mathcal L_{1/2}^{\mathrm{gi}}
-=-\sum_f\sum_\mu\bar\psi_f\gamma_\mu\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\psi_f,
+=-\sum_f\sum_\mu\bar\psi_f\mathbf{g}_\mu\left(g_s\sum_aG_{a,\mu}T_a+g\sum_aW_{a,\mu}\tau_a+g_YB_\mu Y\right)\psi_f,
 $$
 which is the same term as vertices and not a sixth block.
 
@@ -92,7 +92,7 @@ $$
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
-\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\sum_f\sum_\mu\bar\psi_f\,i\mathbf{g}_\mu D_\mu\psi_f,\\
 \mathcal L_{0}={}&
 \sum_\mu(D_\mu H)^\dagger(D_\mu H)
 -\lambda\left(H^\dagger H-\frac{v^2}{2}\right)^2,\\
@@ -113,7 +113,7 @@ $$
 -\tfrac14\sum_a\sum_{\mu\nu}W_{a,\mu\nu}W_{a,\mu\nu}
 -\tfrac14\sum_{\mu\nu}B_{\mu\nu}B_{\mu\nu},\\
 \mathcal L_{1/2}={}&
-\sum_f\sum_\mu\bar\psi_f\,i\gamma_\mu D_\mu\psi_f,\\
+\sum_f\sum_\mu\bar\psi_f\,i\mathbf{g}_\mu D_\mu\psi_f,\\
 \mathcal L_{0}={}&
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu\tfrac{g^2}{8}(v+h)^2\left(W_{1,\mu}W_{1,\mu}+W_{2,\mu}W_{2,\mu}\right)
@@ -137,7 +137,7 @@ $$
 -\tfrac14\sum_{\mu\nu}Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12\sum_{\mu\nu}W^+_{\mu\nu}W^-_{\mu\nu},\\
 \mathcal L_{1/2}={}&
-\sum_i\sum_\mu\bar\psi_i\,i\gamma_\mu D_\mu\psi_i,\\
+\sum_i\sum_\mu\bar\psi_i\,i\mathbf{g}_\mu D_\mu\psi_i,\\
 \mathcal L_{0}={}&
 \sum_\mu\tfrac12\partial_\mu h\,\partial_\mu h
 +\sum_\mu M_W^2W^+_\mu W^-_\mu
