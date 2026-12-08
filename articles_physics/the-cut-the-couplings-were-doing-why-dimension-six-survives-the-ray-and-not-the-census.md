@@ -101,7 +101,7 @@ The counting is the same and the notation differs.
 
 The field equation is where the census's load-bearing role becomes a statement about linearity.
 
-**The equations.** Varying the twenty-nine rows gives $(i\gamma_\mu\partial_\mu-m_f)\psi_f=0$ for the twelve Dirac
+**The equations.** Varying the twenty-nine rows gives $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\psi_f=0$ for the twelve Dirac
 rows, $\partial_\mu G^{a}_{\mu\nu}=0$ and its Abelian counterparts for the four curvature rows, the Proca equations
 $(\Box+M^{2})W=0$, and $(\Box+m_h^{2})h=0$ for the scalar. Every equation is linear.
 

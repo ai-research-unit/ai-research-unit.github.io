@@ -13,7 +13,7 @@ The answer, in one table.
 |---|---|---|---|---|
 | connections | $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}j_{a,\jmath}$ | $2$ | $2$ | order $3$ from $\operatorname{tr}F^{3}/\Lambda^{2}$ |
 | scalar | $D^{2}\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}$ | $2$ | $2$ | order $4$ from $\Xi D^{4}\Xi/\Lambda^{2}$ |
-| fermions | $\bigl(iD\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0$ | $1$ | $1$ | order $1$ still, with a Pauli term |
+| fermions | $\bigl(\mathbf{D}+\mathbb M(\Xi)\bigr)\xi=0$ | $1$ | $1$ | order $1$ still, with a Pauli term |
 
 Two second-order systems and one first-order pair, and the count of initial data is the reason the truncation is a stability condition and not only a bookkeeping rule. A second-order equation needs two data per component and no more; a fourth-order equation needs four, one of which carries negative energy. That is Ostrogradsky's theorem, and the truncation is what keeps the phase on the right side of it.
 
@@ -46,9 +46,9 @@ Again two derivatives and no more, the commutator terms carrying one derivative 
 The fermion's equation is first order, and that is the standard exception and not an inconsistency.
 
 $$
-\bigl(iD\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0,
+\bigl(\mathbf{D}+\mathbb M(\Xi)\bigr)\xi=0,
 \qquad
-D\!\!\!/\,=\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}.
+\mathcal{D}=i\sum_{\imath}\varepsilon_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}.
 $$
 
 One derivative, one initial datum per real component. A first-order equation's square is second order, which is why the fermion's dispersion is the same $p^{2}=m^{2}$ as a scalar's — the order changes and the mass shell does not.

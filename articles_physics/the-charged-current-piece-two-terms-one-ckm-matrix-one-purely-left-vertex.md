@@ -85,7 +85,7 @@ The two rows are two of the five interaction rows the fermion kinetic term produ
 | $V_{\mathrm{CKM}}$ | The quark mixing matrix, four parameters |
 | $u_L$, $d_L$ | Up-type and down-type left-handed quark fields, colour triplets |
 | $\nu_L$, $e_L$ | Neutrino and charged lepton left-handed fields, colour singlets |
-| $g/\sqrt2$ | The coupling of the $(1-\gamma_5)$ structure |
+| $g/\sqrt2$ | The coupling of the $(1+iR_{\vec e_z})$ structure |
 
 ## Further Reading
 

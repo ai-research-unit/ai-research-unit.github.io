@@ -169,7 +169,7 @@ the two terms is the one that makes the dispersion $k^2=m^2$ and the energy posi
 
 $$
 \frac{\delta S}{\delta\bar\psi_f}
-=\left(i\gamma_\mu\partial_\mu-m_f\right)\psi_f=0 .
+=\left(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f\right)\psi_f=0 .
 $$
 
 The variation with respect to $\psi_f$ gives the conjugate equation.
@@ -201,7 +201,7 @@ The four equations are:
 |---|---|
 | photon, gluons | $\partial_\mu F_{\mu\nu}=0$ |
 | $W^\pm$, $Z$ | $\partial_\mu F_{\mu\nu}+M^2A_\nu=0$ |
-| fermions | $(i\gamma_\mu\partial_\mu-m_f)\psi_f=0$ |
+| fermions | $(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\psi_f=0$ |
 | scalar | $(\Box-m_h^2)h=0$ |
 
 The equations are the content the next rung solves. The density article states them because the variation is the

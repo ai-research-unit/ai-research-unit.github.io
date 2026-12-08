@@ -102,7 +102,7 @@ ghost term in the parent, so none is removed here.
 **The object.**
 
 $$
-Z_{f}=\det\bigl(iD\bigr)=\det\Bigl(\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr),
+Z_{f}=\det\bigl(iD\bigr)=\det\Bigl(i\sum_{\imath}\varepsilon_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\Bigr),
 $$
 
 the determinant of the Dirac operator in the fundamental. It is the case's only matter determinant and the only

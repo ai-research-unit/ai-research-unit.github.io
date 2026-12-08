@@ -55,11 +55,11 @@ only difference from the parent's functional is the two missing quadratic terms 
 **The fermion integral.** The eight Weyl fields enter quadratically:
 
 $$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
-=\det\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr),
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(\mathbf{D}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
+=\det\bigl(\mathbf{D}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr),
 $$
 
-and at $\Xi=0$ this is $\det(iD\!\!\!/)$, the massless determinant. Neither Yukawa row moved, so the fermion step
+and at $\Xi=0$ this is $\det(\mathbf{D})$, the massless determinant. Neither Yukawa row moved, so the fermion step
 is the parent's in form and its value changes only because the background does.
 
 **The ghost and connection integrals.** They are the parent's, field-dependent through $A$ and independent of

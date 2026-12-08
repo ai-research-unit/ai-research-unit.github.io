@@ -82,7 +82,7 @@ What blindness does not mean. It does not mean the three sectors look alike. The
 | --- | --- | --- | --- | --- |
 | scalar $\Xi$ | yes | yes | no | $\partial_{\imath}\Xi$ contracted with $G$; a commutator, and no spin |
 | fifteen connections | yes | twice | no | $F$ is a two-form and needs no Christoffel symbol |
-| eight Weyl fields | yes | yes | yes | $\gamma_{\imath}$ and $\vec\Gamma_{\imath}$ are not functions of $g$ |
+| eight Weyl fields | yes | yes | yes | $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ and $\vec\Gamma_{\imath}$ are not functions of $g$ |
 | ghosts, fifteen | yes | yes | no | a scalar with the wrong statistics |
 | gravity | yes | yes | yes | the frame is the variable, not a field on it |
 
@@ -103,7 +103,7 @@ The matter term, which is the census's eleven rows with the two gauge rows and t
 $$
 \mathcal L_{\mathrm{primordial}}=
 \underbrace{-\tfrac14\sum_{a}\sum_{\imath\jmath}G_{\imath m}G_{\jmath n}F_{a,\imath\jmath}F_{a,mn}}_{1}
-\underbrace{{}+\sum_{f=1}^{8}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f}}_{2}
+\underbrace{{}+\sum_{f=1}^{8}\bar\xi_{f}\Bigl(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\Bigr)\xi_{f}}_{2}
 \underbrace{{}+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\jmath}\Xi\bigr)G_{\imath\jmath}}_{3}
 $$
 

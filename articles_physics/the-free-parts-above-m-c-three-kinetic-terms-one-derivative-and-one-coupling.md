@@ -11,7 +11,7 @@
 
 $$
 \boxed{\;-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}\;\equiv\;-\tfrac12\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath},\qquad
-+\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f},\qquad
++\sum_{f=1}^{8}\bar\xi_{f}\bigl(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\bigr)\xi_{f},\qquad
 +\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr).\;}
 $$
 
@@ -71,7 +71,7 @@ $$
 
 The coefficient is one and the field is complex, and the two facts belong together: a complex field has two real components and a first-order equation, so the $\tfrac12$ that a real second-order field needs has nowhere to go.
 
-The $-i$ and the weight are not decoration. They are [the Dirac operator](index-and-notation-conventions.html) written with its sum out, $-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}$, and the same operator stands in [the primordial action](the-lagrangian-and-the-primordial-model.html) and in the strong sector. The overall sign is a convention and not a second theory: the other sign is reached by $\xi\mapsto\gamma_{5}\xi$ together with $g_{4}\mapsto-g_{4}$, and the free spectrum is $\pm\sqrt{k^{2}}$ under both. But the sign fixes the printed sign of the $\bar\xi A\xi$ vertex and of the fermion's term in $j_{a}$, so this block prints the one sign and no reader should flip it alone.
+The $-i$ and the weight are not decoration. They are [the Dirac operator](index-and-notation-conventions.html) written with its sum out, $\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}$, and the same operator stands in [the primordial action](the-lagrangian-and-the-primordial-model.html) and in the strong sector. The overall sign is a convention and not a second theory: the other sign is reached by $\xi\mapsto\gamma_{5}\xi$ together with $g_{4}\mapsto-g_{4}$, and the free spectrum is $\pm\sqrt{k^{2}}$ under both. But the sign fixes the printed sign of the $\bar\xi A\xi$ vertex and of the fermion's term in $j_{a}$, so this block prints the one sign and no reader should flip it alone.
 
 The eight are $\mathbf4\oplus\bar{\mathbf4}$, and the covariant derivative is block-diagonal on that split. The quartet half carries $t_{a}$ and the conjugate half carries $-t_{a}^{T}$; **the minus is not a convention** — a $\bar{\mathbf4}$ transforms with the transpose-inverse, and a vertex that forgot it would give the $\mathrm{SU}(4)^{3}$ index $+4$ instead of $0$. The algebra acts on the quartet index and on nothing else, and that is the one structural statement the row makes.
 

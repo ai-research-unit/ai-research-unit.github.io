@@ -5,7 +5,7 @@
 
 ## Introduction
 
-This article prints the fermion side of the connection interaction: the fifteen arrays of $\mathfrak{su}(4)$ acting on the eight fields, entry by entry, with the quantum numbers of every entry. It is the companion of [The Feynman Rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html), which states the rule $\Gamma_{a,\imath}=-ig_{4}\gamma_{\imath}t_{a}$ and hands the matrices to this article.
+This article prints the fermion side of the connection interaction: the fifteen arrays of $\mathfrak{su}(4)$ acting on the eight fields, entry by entry, with the quantum numbers of every entry. It is the companion of [The Feynman Rules](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html), which states the rule $\Gamma_{a,\imath}=g_{4}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$ and hands the matrices to this article.
 
 Three questions it answers, and one it does not.
 
@@ -153,7 +153,7 @@ Each of the six is one entry in the quartet and one in the conjugate, so the lep
 The conjugate fields carry the transposed matrix with a minus, and the minus is not a convention.
 
 $$
-\Gamma_{a,\imath}\bigl(\bar\xi\bigr)=-ig_{4}\gamma_{\imath}t_{a}^{T},
+\Gamma_{a,\imath}\bigl(\bar\xi\bigr)=g_{4}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}^{T},
 $$
 
 because $C^{-1}t_{a}C=-t_{a}^{T}$ for the generators of a real form. A vertex read off the quartet half and copied to the conjugate half with the same sign is wrong on every entry, and the error is invisible in a square.

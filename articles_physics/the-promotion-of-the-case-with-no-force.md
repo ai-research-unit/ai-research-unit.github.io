@@ -25,7 +25,7 @@ $$
 
 **The ghosts.** Fifteen anticommuting scalars $c_{a}$, $\bar c_{a}$ with the free action $\sum_{a}\bar c_{a}\Box c_{a}$. Their commutator is the anticommutator of free scalar ghosts, and the sign is the one the measure requires.
 
-**The Weyl fields.** Eight two-component fields with the free kinetic term $\bar\xi\,\partial\!\!\!/\xi$. Their commutator is the free fermionic one, and the sixteen states are the components of $\mathbf4\oplus\bar{\mathbf4}$.
+**The Weyl fields.** Eight two-component fields with the free kinetic term $-i\bar\xi\,\mathbf{D}_{\partial}\xi$. Their commutator is the free fermionic one, and the sixteen states are the components of $\mathbf4\oplus\bar{\mathbf4}$.
 
 **The scalar.** One Hermitian $4\times4$ matrix with its kinetic term and the potential $V(\Xi)$. Its commutator is the free bosonic one, and its sixteen real components split $15+1$ — fifteen traceless modes and one trace — which is the content's split and not the value's.
 

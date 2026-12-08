@@ -50,7 +50,7 @@ Eight Weyl fields carry sixteen states. Each Weyl field has two helicities, and 
 The currents are vector currents and their ordinary divergence does not vanish.
 
 $$
-j_{\xi,a,\imath}=\sum_{f=1}^{8}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
+j_{\xi,a,\imath}=\sum_{f=1}^{8}\bar\xi_{f}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}\xi_{f},
 \qquad
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{\xi,a,\imath}\neq0,\qquad
 \sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{\xi,a,\imath}=0 .

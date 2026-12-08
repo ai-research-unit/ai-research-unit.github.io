@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0}_{15\ \text{copies}}\qquad\big|\qquad \Box\Xi+\mu_{\Xi}\Xi+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1+(\text{quartic})=0\qquad\big|\qquad \bigl(i\partial\!\!\!/\,+y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0\;}
+\boxed{\;\underbrace{\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0}_{15\ \text{copies}}\qquad\big|\qquad \Box\Xi+\mu_{\Xi}\Xi+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1+(\text{quartic})=0\qquad\big|\qquad \bigl(\mathbf{D}_{\partial}+y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0\;}
 $$
 
 Three equations, and they are of three different kinds: one linear and decoupled, one nonlinear and matrix-valued, one first-order and linear in $\xi$ for a prescribed $\Xi$. The first is the prototype's equation repeated fifteen times, so the *equations* collapse exactly as the Lagrangian did. The second is one equation and not sixteen, and its trace forces the four in $\mu_{\Xi}+4\mu_{s}$ — that is where the normalisation question is settled. The third has a mass matrix that vanishes in the vacuum, so above VR the fermions are massless even though the Yukawa coupling is not zero.
@@ -46,7 +46,7 @@ $$
 |---|---|---|---|---|
 | $A_{a,\imath}$ | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}=0$ | $2$ | yes | nothing |
 | $\Xi$ | $\Box\Xi+\tfrac12\nabla_{\Xi}V=0$ | $2$ | no (quartic) | $\xi\bar\xi$ through $\mathcal{L}_{Y}$ |
-| $\bar\xi$ | $\bigl(i\partial\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0$ | $1$ | in $\xi$, given $\Xi$ | $\Xi$ |
+| $\bar\xi$ | $\bigl(\mathbf{D}_{\partial}+\mathbb M(\Xi)\bigr)\xi=0$ | $1$ | in $\xi$, given $\Xi$ | $\Xi$ |
 
 The word that matters in the last column is *nothing*. At $g_{4}=0$ no current multiplies the connection, so the connection equation is sourceless not by choice but because the term that would carry a current has the coupling as a factor. That is the equation-level content of *force-free*, and it is the reason the first equation is solvable while the second is not.
 
@@ -159,7 +159,7 @@ $$
 \qquad
 \Xi_{0}\equiv\Xi-\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1,
 \qquad
-\bigl(i\partial\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0 .
+\bigl(\mathbf{D}_{\partial}+\mathbb M(\Xi)\bigr)\xi=0 .
 $$
 
 $\Xi_{0}$ is the traceless part, so $\mathbb M$ splits exactly as the potential does: one term on the traceless block and one on the trace, which is why the two Yukawa matrices $y$ and $y'$ are two constants and not one.
@@ -167,7 +167,7 @@ $\Xi_{0}$ is the traceless part, so $\mathbb M$ splits exactly as the potential 
 In the vacuum $\mathbb M(0)=0$, because every term in it is linear in $\Xi$ and the vacuum is $\Xi=0$. So the equation at the vacuum is the free prototype, sixteen times:
 
 $$
-\bigl(i\partial\!\!\!/\,\bigr)\xi=0,
+\bigl(\mathbf{D}_{\partial}\bigr)\xi=0,
 \qquad \xi\ \text{one Weyl field, one helicity, plus its antiparticle}.
 $$
 
@@ -175,7 +175,7 @@ This resolves what looks like a contradiction in the action article and is not o
 
 The distinction is worth one line of algebra. If $\Xi$ is displaced to a constant background $\bar\Xi$, the equation becomes free with a constant matrix and can be diagonalised: each eigenvector of $\mathbb M(\bar\Xi)$ propagates with its eigenvalue as its mass. The matrix has two ingredients and neither is a single number — $\Xi_{0}$ acts on the quartet index, so its four eigenvalues give four masses, and the Yukawa numbers $y_{\alpha\beta}$, $y'_{\alpha\beta}$ weight which flavour pairs sit at which of them. At $\bar\Xi=0$ all four eigenvalues are zero and every one of the sixteen fields sits at zero mass, which is the vacuum.
 
-Squaring the equation is legitimate only for a constant background. With $\Xi$ varying, $\mathbb M(\Xi)$ does not commute with $\partial\!\!\!/\,$, so $\bigl(i\partial\!\!\!/\,+\mathbb M\bigr)^{2}$ produces derivative-of-$\Xi$ terms that are not a mass term; the second-order form closes only where the background is constant, which is the same condition under which the eigenvalues above are masses.
+Squaring the equation is legitimate only for a constant background. With $\Xi$ varying, $\mathbb M(\Xi)$ does not commute with $\mathbf{D}_{\partial}$, so $\bigl(\mathbf{D}_{\partial}+\mathbb M\bigr)^{2}$ produces derivative-of-$\Xi$ terms that are not a mass term; the second-order form closes only where the background is constant, which is the same condition under which the eigenvalues above are masses.
 
 ## Which Solutions Are Exact
 
@@ -185,7 +185,7 @@ Four kinds of solution, and only three of them are exact for the whole coupled s
 
 **The scalar alone.** Take $\xi=0$ and solve the matrix wave equation for $\Xi$. This is exact, and it is a genuinely nonlinear problem with the invariant trace direction as its only closed reduction.
 
-The fermions in a prescribed $\Xi$. Take $\Xi$ a fixed solution of the scalar equation and solve $\bigl(i\partial\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0$. Exact for that $\Xi$, but not a solution of the coupled system, because $\xi\ne0$ puts a fermion bilinear into the scalar equation — the variation of $\mathcal{L}_{Y}$ with respect to $\Xi$ is that bilinear, $y_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$ on the traceless part and $y'_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$ on the trace, which is a source and not a coefficient.
+The fermions in a prescribed $\Xi$. Take $\Xi$ a fixed solution of the scalar equation and solve $\bigl(\mathbf{D}_{\partial}+\mathbb M(\Xi)\bigr)\xi=0$. Exact for that $\Xi$, but not a solution of the coupled system, because $\xi\ne0$ puts a fermion bilinear into the scalar equation — the variation of $\mathcal{L}_{Y}$ with respect to $\Xi$ is that bilinear, $y_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$ on the traceless part and $y'_{\alpha\beta}\bar\xi_{\alpha}\xi_{\beta}$ on the trace, which is a source and not a coefficient.
 
 **The coupled system.** No closed-form family is known and none is claimed. What one can say exactly is that the back-reaction is bilinear, so the coupled system is a scalar equation with a quadratic fermion source, and any perturbative treatment is an expansion in the Yukawa numbers rather than in the coupling — the coupling is gone, and the small parameter has changed.
 

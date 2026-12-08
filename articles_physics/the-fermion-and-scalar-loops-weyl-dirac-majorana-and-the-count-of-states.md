@@ -16,7 +16,7 @@
 **The diagram.** A fermion circling a loop with two external gauge legs. Its value is
 
 $$
-i\Pi^{\mu\nu}_{ab}(q)=-\int\frac{d^{d}k}{(2\pi)^{d}}\operatorname{tr}\left[(-ig\gamma^{\mu}t_{a})\frac{i(\not k+m)}{k^{2}-m^{2}}(-ig\gamma^{\nu}t_{b})\frac{i(\not k+\not q+m)}{(k+q)^{2}-m^{2}}\right],
+i\Pi^{\mu\nu}_{ab}(q)=-\int\frac{d^{d}k}{(2\pi)^{d}}\operatorname{tr}\left[(giL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}t_{a})\frac{im-\sum_{\rho}k_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{k^{2}-m^{2}}(giL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{b})\frac{im-\sum_{\rho}(k+q)_{\rho}L_{e_{\rho}}R_{\vec e_{\mathrm{spt}(\rho)}}}{(k+q)^{2}-m^{2}}\right],
 $$
 
 and the three factors in it are the whole computation:

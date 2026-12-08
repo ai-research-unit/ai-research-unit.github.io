@@ -49,7 +49,7 @@ eight cannot appear in it, and none does. The $F^{4}$ term appears only when the
 path integral, and its coefficient is then fixed by the one-loop fermion determinant.
 
 **The one-loop origin.** The fermion determinant in a background field,
-$\ln\det(i\gamma_\mu D_\mu-m)$, expands in powers of the field strength. The second variation gives the
+$\ln\det(-\sum_{\mu}iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}} D_{\mu}-m)$, expands in powers of the field strength. The second variation gives the
 polarisation, a dimension-four term that is absorbed by $Z_3$; the fourth variation gives a dimension-eight term
 that is not absorbed by any counterterm of the density, because there is no dimension-eight counterterm to absorb
 it. The finite remainder is the Euler–Heisenberg Lagrangian.
@@ -172,7 +172,7 @@ the article records it as the boundary of the formula.
 **The density.** Maxwell plus Dirac. The tower is not put in by hand; it is what the fermion determinant leaves when
 the fermion is integrated out of a background field.
 
-**The determinant.** Integrating the fermion out gives $e^{-\Gamma[A]}=\det(i\not D-m_e)$, and the logarithm of the
+**The determinant.** Integrating the fermion out gives $e^{-\Gamma[A]}=\det(\mathbf{D}-m_e)$, and the logarithm of the
 determinant is the sum of one-loop vacuum diagrams in the external field. Expanding the logarithm in the field gives
 a series whose $n$-th term carries $2n$ powers of $F$ and $n-1$ powers of $1/m_e$: even powers only, because the
 determinant of a Dirac operator pairs each mode with its charge conjugate.

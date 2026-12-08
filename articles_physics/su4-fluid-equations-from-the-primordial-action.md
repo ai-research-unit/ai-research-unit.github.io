@@ -60,7 +60,7 @@ Seven terms, and only four of them carry fluid content.
 | piece | what it is | what it is in the fluid |
 | --- | --- | --- |
 | $-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ | the fifteen | the vorticity's own energy and transport |
-| $\sum_{f}\bar\xi_{f}(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath})\xi_{f}$ | the sixteen | the source that rides the flow |
+| $\sum_{f}\bar\xi_{f}(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath})\xi_{f}$ | the sixteen | the source that rides the flow |
 | $\operatorname{tr}(D_{\imath}Ξ)^{\dagger}(D_{\imath}Ξ)$ | the condensate | the eigenvalue labels' gradients and the frame's velocity |
 | $V(Ξ)$ | the condensate | the equation of state |
 | $\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}}$ | the representative | the gauge choice, no fluid content |
@@ -93,11 +93,11 @@ The equation, as the Lagrangian article writes it.
 $$
 \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=+g_{4}\,j_{a,\jmath},
 \qquad
-j_{a,\jmath}=\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}
+j_{a,\jmath}=\sum_{f}\bar\xi_{f}iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}t_{a}\xi_{f}
 +2i\operatorname{tr}\bigl((D_{\jmath}Ξ)[t_{a},Ξ]\bigr).
 $$
 
-Why the sign is plus, and why the current carries no $\varepsilon$ of its own. The weighted variation gives $\delta S/\delta A_{a,\nu}=\varepsilon_{\nu}\bigl(\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\nu}-g_{4}j_{a,\nu}\bigr)$, so stationarity is $+g_{4}j_{a,\nu}$: the $\varepsilon_{\nu}$ cancels between the terms, and the matter piece's minus ends up on the left. **The fermion term does the same**, contributing $-g_{4}\varepsilon_{\nu}\bar\xi\gamma_{\nu}t_{a}\xi$ — which is why the current carries a lower index and no $\varepsilon$ of its own; a display that keeps one inside the bilinear has cancelled one and left the other. **The cross-check is free Maxwell**: $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{\imath\nu}=j_{\nu}$ is the component form of the same equation with the weight written out; keeping a lower index on the left and a $\varepsilon_{\nu}$ on the right counts the metric twice.
+Why the sign is plus, and why the current carries no $\varepsilon$ of its own. The weighted variation gives $\delta S/\delta A_{a,\nu}=\varepsilon_{\nu}\bigl(\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\nu}-g_{4}j_{a,\nu}\bigr)$, so stationarity is $+g_{4}j_{a,\nu}$: the $\varepsilon_{\nu}$ cancels between the terms, and the matter piece's minus ends up on the left. **The fermion term does the same**, contributing $-g_{4}\varepsilon_{\nu}\bar\xiiL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{a}\xi$ — which is why the current carries a lower index and no $\varepsilon$ of its own; a display that keeps one inside the bilinear has cancelled one and left the other. **The cross-check is free Maxwell**: $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{\imath\nu}=j_{\nu}$ is the component form of the same equation with the weight written out; keeping a lower index on the left and a $\varepsilon_{\nu}$ on the right counts the metric twice.
 
 The spatial components are the Euler equation. A vorticity whose covariant divergence is a current is carried by a flow and stressed by a source; the fifteen components are the fifteen internal directions, and the statement holds component by component.
 

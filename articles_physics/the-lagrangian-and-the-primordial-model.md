@@ -20,7 +20,7 @@ Three things are established.
 $$
 \mathcal{L}
 =-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
-+\sum_{f}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f}
++\sum_{f}\bar\xi_{f}\Bigl(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\Bigr)\xi_{f}
 +\operatorname{tr}\bigl(D_{\imath}Ξ\bigr)^{\dagger}\bigl(D_{\imath}Ξ\bigr)-V(Ξ)
 +\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}}+\mathcal{L}_{\mathrm{Yuk}} ,
 $$
@@ -55,7 +55,7 @@ So the coefficients are not the same numbers, and the difference is two things r
 
 **The traces.** $\operatorname{tr}$ is the matrix trace on $\mathbb{B}\cong M_2(\mathbb{C})$ enlarged to the $4\times4$ matrices that represent $\mathfrak{su}(4)$; $\mathrm{Sc}$ is the coefficient of $e_t$ in an element of $\mathbb{B}$. The two are different functionals and only the first is used in the action, for the reason §*The Trace and Not the Reduction* gives.
 
-**The fields.** $A_{a,\imath}$ is the connection of generator $a$, real; $F_{a,\imath\jmath}$ its field strength; $\xi_{\alpha}$, $\alpha\in\{t,r,g,b\}$, the Weyl fields of $\mathbf{4}\oplus\bar{\mathbf{4}}$; $\bar\xi_{\alpha}$ their conjugates, eight fields in all; $Ξ$ the scalar, a $4\times4$ Hermitian matrix in the quartet index, so $15+1=16$ real parameters; $\gamma_{\imath}$ the Dirac matrices, written low.
+**The fields.** $A_{a,\imath}$ is the connection of generator $a$, real; $F_{a,\imath\jmath}$ its field strength; $\xi_{\alpha}$, $\alpha\in\{t,r,g,b\}$, the Weyl fields of $\mathbf{4}\oplus\bar{\mathbf{4}}$; $\bar\xi_{\alpha}$ their conjugates, eight fields in all; $Ξ$ the scalar, a $4\times4$ Hermitian matrix in the quartet index, so $15+1=16$ real parameters; $L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ the frame basis operator, written low.
 
 ## The Display
 
@@ -84,7 +84,7 @@ Why nothing else appears at dimension four. The invariant, parity-even, dimensio
 The fermion piece in the corpus's coordinates. The kinetic term is
 
 $$
-\mathcal{L}_{\xi}=\sum_{f}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f},
+\mathcal{L}_{\xi}=\sum_{f}\bar\xi_{f}\Bigl(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\Bigr)\xi_{f},
 \qquad
 D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_4\sum_{a}A_{a,\imath}\,\begin{pmatrix}t_{a}&0\\0&-t_{a}^{T}\end{pmatrix}\xi_{f},
 $$
@@ -268,7 +268,7 @@ The fermion term is a vector current and the scalar term is bilinear in $Ξ$. Th
 
 One $g_4$ and one sign, and the sign is plus. Both terms come from the same variation of the same action, so both carry one power of $g_4$ and the same sign; factoring the $g_4$ out, $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=+g_4\,j_{a,\jmath}$ with $j$ the bracket, is the same equation and the form the strong sector prints. The plus is what the weighted variation gives: $\delta S_g/\delta A_{a,\nu}=\varepsilon_{\nu}\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\nu}$ and $\delta S_\Phi/\delta A_{a,\nu}=-2ig_4\varepsilon_{\nu}\operatorname{tr}((D_{\nu}Ξ)[t_{a},Ξ])$, so the two $\varepsilon_{\nu}$ cancel, the minus stays on the matter side, and moving it across the equation is where the plus comes from. A display that keeps a minus on the right has let one of the two $\varepsilon_{\nu}$ go. The sibling article on the scalar matrix writes the same equation with $g_4$ inside $j$, $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,t\imath}=-2ig_4\operatorname{tr}((D_{t}Ξ)[t_{a},Ξ])$, and the two agree because $F_{t\imath}=-F_{\imath t}$: moving the index order across the equation flips the left side and the current together, so neither version is a different theory and a reader who compares the two without the index order will find a sign that is not there.
 
-**One $\varepsilon$ per contraction.** The $\varepsilon_{\jmath}$ on the left is the weight of the contracted derivative; the current carries a lower index and no $\varepsilon$ of its own. The fermion bilinear is therefore $\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}$ and not $\sum_{f}\bar\xi_{f}\varepsilon_{\jmath}\gamma_{\jmath}t_{a}\xi_{f}$, and the two differ by a sign on the three spatial components while agreeing on the temporal one — which is why a stray $\varepsilon$ there survives every check of the Gauss law and shows up only in the current's spatial part.
+**One $\varepsilon$ per contraction.** The $\varepsilon_{\jmath}$ on the left is the weight of the contracted derivative; the current carries a lower index and no $\varepsilon$ of its own. The fermion bilinear is therefore $\sum_{f}\bar\xi_{f}iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}t_{a}\xi_{f}$ and not $\sum_{f}\bar\xi_{f}\varepsilon_{\jmath}iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}t_{a}\xi_{f}$, and the two differ by a sign on the three spatial components while agreeing on the temporal one — which is why a stray $\varepsilon$ there survives every check of the Gauss law and shows up only in the current's spatial part.
 
 The factor two is the commutator's two orderings. The scalar term is $\partial\mathcal{L}_{\Phi}/\partial A_{a,\jmath}=-2ig_4\operatorname{tr}((D_{\jmath}Ξ)[t_{a},Ξ])$: the $2$ is $\{D_{\jmath}Ξ,[t_{a},Ξ]\}$ against the trace, and the $i$ is what makes the two orderings add rather than cancel (*The scalar piece*). Deleting either is not a normalisation choice; the factor multiplies the three-point vertex, so a cross section moves by four.
 

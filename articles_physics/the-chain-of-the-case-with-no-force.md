@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;Z=\bigl[Z_{\mathrm{conn}}\bigr]^{15}\;Z_{\mathrm{ghost}}^{15}\int\mathcal D\Xi\;e^{\,i\!\int\mathcal L_{\Xi}}\;\det M(\Xi),\qquad M(\Xi)=i\partial\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .\;}
+\boxed{\;Z=\bigl[Z_{\mathrm{conn}}\bigr]^{15}\;Z_{\mathrm{ghost}}^{15}\int\mathcal D\Xi\;e^{\,i\!\int\mathcal L_{\Xi}}\;\det M(\Xi),\qquad M(\Xi)=\mathbf{D}_{\partial}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .\;}
 $$
 
 **Two statements.** The kernel is block diagonal, because no admissible two-point structure pairs two different carriers, so each Gaussian integrates out separately and leaves a constant or a determinant. And the gauge sector leaves *only* a constant: the connection determinant is transverse-field normalisation and the ghost determinant is $\det\Box$, both field-independent, so neither contributes a functional of $\Xi$.
@@ -27,7 +27,7 @@ The quadratic part of the action is a sum over carriers, and no term mixes two o
 | --- | --- | --- |
 | fifteen connections | $\tfrac14\sum_{a}F_{a}^{2}$ plus the fixing | $[Z_{\mathrm{conn}}]^{15}$, a constant |
 | fifteen ghosts | $\sum_{a}\bar c_{a}\Box c_{a}$ | $\det(\Box)^{15}$, a constant |
-| eight Weyl fields | $\bar\xi\,i\partial\!\!\!/\xi+\bar\xi\,\mathbb M(\Xi)\xi$ | $\det M(\Xi)$ |
+| eight Weyl fields | $\bar\xi\,\mathbf{D}_{\partial}xi+\bar\xi\,\mathbb M(\Xi)\xi$ | $\det M(\Xi)$ |
 | scalar | $\tfrac12\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}(\partial_{\imath}\Xi)^{2}-V(\Xi)$ | kept as an integral |
 
 **Why the kernel is block diagonal.** A two-point structure pairs two fields, and the census admits no structure that pairs a connection with a fermion, a connection with a scalar, or a fermion with a scalar at two points. The mixing terms that a broken phase would carry — the $A$–$\Xi$ mixing that gives a vector its mass, for instance — are absent, and their absence is the same fact as the no-Proca result read at the level of the quadratic form rather than at the level of a mass term.
@@ -55,7 +55,7 @@ The fermion integral is exact, because the fermions appear only quadratically.
 
 $$
 \int\mathcal D\xi\,\mathcal D\bar\xi\;e^{\,i\!\int\bar\xi\,M(\Xi)\xi}=\det M(\Xi),
-\qquad M(\Xi)=i\partial\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .
+\qquad M(\Xi)=\mathbf{D}_{\partial}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1 .
 $$
 
 **Four properties of $M(\Xi)$, and each is a statement about the case.**
@@ -63,7 +63,7 @@ $$
 - **It is linear in $\Xi$** and has no constant part. There is no bare mass, so $M$ vanishes at $\Xi=0$ and the fermions are massless in the vacuum.
 - **It splits $15+1$ exactly**, because $\Xi=\Xi_{0}+\tfrac14(\operatorname{tr}\Xi)\mathbb{1}$ and the two Yukawa structures are one on the traceless part and one on the trace. That split is why the block carries two constants and not one.
 - **It closes only for constant backgrounds.** A background $\Xi(x)$ makes $M$ a differential operator whose determinant is not the exponential of a local functional without the derivative expansion; the exact statement is the fermion determinant as a whole.
-- **Its $\gamma$-trace structure is the corpus's**, and the $i\partial\!\!\!/$ part contributes the free Weyl determinant that the case's fermion sector would have had with $y=y'=0$.
+- **Its $\gamma$-trace structure is the corpus's**, and the $\mathbf{D}_{\partial}$ part contributes the free Weyl determinant that the case's fermion sector would have had with $y=y'=0$.
 
 **Why this is the one object the chain does not reduce.** Every other carrier's integral has produced a constant. The Yukawa determinant cannot: it depends on $\Xi$, and it is the whole of the coupling between the fermions and the scalar. It is the case's only nontrivial functional and the subject of the next three articles.
 
@@ -128,9 +128,9 @@ $$
 
 The determinant behaves differently in three regimes, and the article's later sections use all three.
 
-**The vacuum, $\Xi=0$.** $M(0)=i\partial\!\!\!/$, so $\det M(0)$ is the free Weyl determinant for sixteen states. This is the limit in which the fermions are massless and the case has no Yukawa physics at all: the determinant is a constant times the free one.
+**The vacuum, $\Xi=0$.** $M(0)=\mathbf{D}_{\partial}$, so $\det M(0)$ is the free Weyl determinant for sixteen states. This is the limit in which the fermions are massless and the case has no Yukawa physics at all: the determinant is a constant times the free one.
 
-**A constant background, $\Xi=\Xi_{0}$.** $M$ is a constant matrix plus $i\partial\!\!\!/$, and the determinant is computable by the constant-field methods — the eigenvalues of $M$ give the masses. This is the limit the effective potential uses, and it is exact for the potential because the potential is defined on constant backgrounds.
+**A constant background, $\Xi=\Xi_{0}$.** $M$ is a constant matrix plus $\mathbf{D}_{\partial}$, and the determinant is computable by the constant-field methods — the eigenvalues of $M$ give the masses. This is the limit the effective potential uses, and it is exact for the potential because the potential is defined on constant backgrounds.
 
 **A slowly varying background.** The derivative expansion applies, the leading term is the constant-background result, and the corrections are the Seeley–DeWitt coefficients with derivatives. This is the limit in which the effective action's tower above dimension four appears.
 
@@ -171,7 +171,7 @@ The chain of the case is three Gaussians and one determinant. The connections an
 | symbol | meaning |
 | --- | --- |
 | $Z_{\mathrm{conn}}$ | the transverse connection Gaussian, a constant |
-| $M(\Xi)$ | $i\partial\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$, the fermion operator |
+| $M(\Xi)$ | $\mathbf{D}_{\partial}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$, the fermion operator |
 | $\det M(\Xi)$ | the exact fermion determinant for prescribed $\Xi$ |
 | $J_{\Xi},J_{\xi}$ | the surviving sources |
 

@@ -35,7 +35,7 @@ $$
 
 The last line is the projector property: taking the traceless part twice changes nothing, because the traceless part has no trace to remove. Sixteen real components go to fifteen, and the one that leaves is the direction $\mathbb 1$.
 
-**The mass matrix.** The fermion equation of [the field-equation article](the-field-equation-of-the-traceless-yukawa-case.html) is $\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi=0$, so the mass insertion is
+**The mass matrix.** The fermion equation of [the field-equation article](the-field-equation-of-the-traceless-yukawa-case.html) is $\bigl(\mathbf{D}+y\Xi_{0}\bigr)\xi=0$, so the mass insertion is
 
 $$
 \mathbb M(\Xi)=y\,\Xi_{0}.

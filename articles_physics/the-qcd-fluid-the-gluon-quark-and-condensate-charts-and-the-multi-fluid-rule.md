@@ -167,7 +167,7 @@ is the chart's definition.
 
 **The currents.** The particle current $j_{\imath}=i\bar q\,\vec e_{\imath}\,q\,\vec e_{\mathrm{spt}(\imath)}$, the axial current
 $j^5_{\imath}=\bar q\,e_{\imath}q\,\vec e_z\vec e_{\mathrm{spt}(\imath)}$, and the energy-momentum tensor
-$T_{\imath\jmath}=\tfrac{i}{4}\bar q(\gamma_{\imath}\overleftrightarrow{D}_{\jmath}+\gamma_{\jmath} \overleftrightarrow{D}_{\imath})q$.
+$T_{\imath\jmath}=-\tfrac{1}{4}\bar q(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\overleftrightarrow{D}_{\jmath}+iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}} \overleftrightarrow{D}_{\imath})q$.
 
 **The frame.** A Dirac fluid has a four-velocity and a spin, and the spin's transport is governed by the
 Bargmann–Michel–Telegdi equation in the abelian case. The category's statement is that the colour connection does not

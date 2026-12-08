@@ -39,7 +39,7 @@ $$
 J^{\nu}_{a}=g\left(i\bar\psi\,\vec e_{\nu}\,T_{a}\,\psi\,\vec e_{\mathrm{spt}(\nu)}\right)
 +g\,\Bigl(H^{\dagger}T_{a}D^{\nu}H-(D^{\nu}H)^{\dagger}T_{a}H\Bigr),
 \qquad
-J^{\nu}_{Y}=g_{Y}\,\bar\psi\,\gamma^{\nu}Y\psi
+J^{\nu}_{Y}=g_{Y}\,\bar\psi\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}Y\psi
 +g_{Y}\Bigl(H^{\dagger}YD^{\nu}H-(D^{\nu}H)^{\dagger}YH\Bigr).
 $$
 
@@ -52,7 +52,7 @@ The scalar current is the part the pure gauge theory does not have. It is the re
 The fermion sector is twelve species — six quarks and six leptons — in twenty-four fields once colour and chirality are counted. Each species obeys
 
 $$
-\boxed{\;(i\gamma^{\mu}D_{\mu}-M_{f})\psi_{f}=0,\;}
+\boxed{\;(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}-M_{f})\psi_{f}=0,\;}
 $$
 
 where $D_{\mu}$ contains the gluon, the weak and the hypercharge connections in the representation of the field, and $M_{f}$ is the mass matrix produced by the Yukawa block. For a single species the matrix is the number $y_{f}v/\sqrt2$; for the quarks it is the matrix that the CKM rotation diagonalises, and for the leptons the matrix that the PMNS rotation diagonalises.

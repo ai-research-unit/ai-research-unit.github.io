@@ -39,7 +39,7 @@ protects.
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\mu\nu}$ with four
 $+1$, the weight is $(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and the quantum is $2\pi$
 throughout. The coupling is $2\piϙ$, so the interaction term is $-(2\piϙ)\bar\psi\tilde A_\Phi\psi$ and the vertex
-is $-iϙ\gamma_\mu$ once the $2\pi$ is absorbed into the charge's definition.
+is $ϙL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ once the $2\pi$ is absorbed into the charge's definition.
 
 ## The Substitution
 
@@ -67,7 +67,7 @@ tensor product. The statistics is the parity's, and the bracket is one bracket w
 **The coupling is not promoted.** The interaction term is $-(2\piϙ)\bar\psi\tilde A_\Phi\psi$, and the promotion
 changes the fields in it, not its coefficient. The $2\pi$ in the coupling and the $2\pi$ in the bracket are the
 same constant in two places, and they are not multiplied: a vertex is an operator insertion and a bracket is a
-commutator. This is why the promoted vertex is the classical one, $-iϙ\gamma_\mu$: the promotion adds no vertex of
+commutator. This is why the promoted vertex is the classical one, $ϙL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$: the promotion adds no vertex of
 its own, and the ordering is its only change to the product.
 
 **What the map is not.** It is not an algebra homomorphism: the ordering of a product is the ambiguity, and normal
@@ -277,7 +277,7 @@ $$
 | a second coupling $ϙ'$ on a second current | $ϙ'$ | none of the three, which is the point: it is a *second* constant and the count goes to two |
 | an axial admixture $ϙ_A\bar\Xi\,e_{\imath}\Xi\vec e_{\mathrm{spt}(\imath)}\vec e_z A^{\imath}$ | $ϙ_A$ | the current's: $J^{t}$ becomes $ϙ\rho_{\mathrm{chg}}$ **plus** an axial piece that survives at $\nu_m=0$ and not for $\nu_m\neq0$, so one $ϙ$ no longer sources the field |
 | a contact term between the two fields | a length, or a second $ϙ$ | the transformation's: no local phase relates it, so it is a constant with no appearance in the symmetry |
-| a Pauli term $\bar\Xi[\gamma_{\imath},\gamma_{\jmath}]\Xi F^{{\imath\jmath}}$ | a second magnetic coupling | the derivative's: it is not produced by localising the phase, and its coefficient is free |
+| a Pauli term $\bar\Xi\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr]\Xi F^{{\imath\jmath}}$ | a second magnetic coupling | the derivative's: it is not produced by localising the phase, and its coefficient is free |
 
 **The rule this yields is worth stating, because it generalises past QED.** *The number of appearances of a constant is fixed by the symmetry the constant serves, and a term that no symmetry forces is a free constant.* A gauge coupling must appear wherever the gauge symmetry acts — in the derivative, in the transformation, and in the source — because those are the three places the symmetry reaches. A mass has no symmetry to serve, so it appears **once**, in the mass term, and that single appearance is not a deficiency of the bookkeeping: it is the statement that nothing protects it.
 

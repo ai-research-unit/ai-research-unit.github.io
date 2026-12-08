@@ -21,7 +21,7 @@ An action is a sum of terms of dimension four, each multiplied by a coupling wit
 | $\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}}$ (mass) | 0 | scalar bilinear | the scalar sector |
 | $\Xi_{\mathrm{Hig}}^{4}$ | 0 | scalar quartic | the scalar sector |
 | $(\bar{\tilde\Xi}\tilde\Xi)^{2}$ | 0 | fermion quartic | contact terms |
-| $\bar{\tilde\Xi}\,\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}\tilde\Xi$ | 1 | fermion kinetic | the Dirac sector |
+| $\bar{\tilde\Xi}\,\sum_{\imath}\varepsilon_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} D_{\imath}\tilde\Xi$ | 1 | fermion kinetic | the Dirac sector |
 | $\bar{\tilde\Xi}\tilde\Xi\,\Xi_{\mathrm{Hig}}$ | 0 | Yukawa | the mass terms |
 | $\sum_{\imath}\varepsilon_{\imath}D_{\imath}\Xi_{\mathrm{Hig}}\,D_{\imath}\Xi_{\mathrm{Hig}}^{\dagger}$ | 2 | scalar kinetic | the scalar sector |
 | $\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}$ | 2 | gauge kinetic | the Maxwell sector |

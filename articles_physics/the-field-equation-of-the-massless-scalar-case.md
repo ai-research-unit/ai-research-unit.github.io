@@ -92,7 +92,7 @@ D_{\mu}F^{\mu\nu}=g_{4}J^{\nu},
 J^{\nu}=J^{\nu}_{\text{fermion}}+J^{\nu}_{\text{scalar}},
 $$
 
-with the fermion current $\bar\xi\gamma^{\nu}t_{a}\xi$ and the scalar current $i[\Xi,D^{\nu}\Xi]$ in the
+with the fermion current $\bar\xiiL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}t_{a}\xi$ and the scalar current $i[\Xi,D^{\nu}\Xi]$ in the
 adjoint. This is the parent's equation character for character, and neither deleted coefficient appears in it.
 
 - **The scalar current vanishes at $\Xi=0$.** A zero background sources nothing, so $(A,\Xi)=(0,0)$ is a
@@ -109,7 +109,7 @@ freedom — is therefore inherited without modification. The case is not a de-ga
 ## The Fermion Equation
 
 $$
-\bigl(iD\!\!\!/+y\,\Xi_{0}+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1\bigr)\xi=0 .
+\bigl(\mathbf{D}+y\,\Xi_{0}+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1\bigr)\xi=0 .
 $$
 
 **At $\Xi=0$ the mass matrix vanishes.** Both structures are proportional to the scalar, so at the symmetric

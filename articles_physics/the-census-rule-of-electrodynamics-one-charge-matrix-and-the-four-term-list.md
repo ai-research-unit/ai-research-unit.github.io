@@ -59,7 +59,7 @@ dimensions of the fields:
 | field | engineering dimension | the slots at dimension four |
 |---|---|---|
 | $A_{\imath}$, the connection | $1$ | one: $F^{2}$, built from two derivatives of $A$ |
-| $\psi$, Dirac | $\tfrac32$ | two: $\bar\psi\,\partial\!\!\!/\psi$, and $\bar\psi\psi$ with a coefficient of dimension one |
+| $\psi$, Dirac | $\tfrac32$ | two: $-i\bar\psi\,\mathbf{D}_{\partial}\psi$, and $\bar\psi\psi$ with a coefficient of dimension one |
 | $\Xi$, scalar | $1$ | three: $(D\Xi)^{\natural}(D\Xi)$, $\Xi^{\natural}\Xi$ with a squared coefficient, $(\Xi^{\natural}\Xi)^{2}$ |
 
 The counting is arithmetic. A term of dimension four is a product of fields and derivatives whose dimensions sum to
@@ -195,7 +195,7 @@ projection promotes from derived to primitive.
 **Why a diagonal matrix is still a matrix.** A reader may ask why the corpus carries a matrix when one number would
 do. One number does not do: the vertex's strength depends on the species, and the dependence is what the sums above
 compute. A single charge multiplies the matrix; the matrix says which species feels what fraction of it. Writing the
-vertex as $ϙ\gamma_{\imath}$ alone would be writing the electron's coupling and calling it the photon's.
+vertex as $ϙiL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ alone would be writing the electron's coupling and calling it the photon's.
 
 ## The Four Kinds
 

@@ -79,7 +79,7 @@ written here with its dimension, and the point of the table is that the fourth c
 | Piece | Expression | Dimension | Status |
 |---|---|---|---|
 | Connection kinetic | $-\tfrac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}$ | 4 | allowed |
-| Quark kinetic | $\sum_f\bar q_f\left(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}\right)q_f$ | 4 | allowed |
+| Quark kinetic | $\sum_f\bar q_f\left(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\right)q_f$ | 4 | allowed |
 | Quark mass | $-\sum_f m_f\bar q_f q_f$ | 4 | allowed, six coefficients |
 | Theta | $\theta_{\mathrm{QCD}}\,\dfrac{g_s^2}{32\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$ | 4 | allowed, one coefficient |
 
@@ -269,7 +269,7 @@ the kinetic term is $-\tfrac14\sum_{a,\imath,\jmath}\tilde G_{a,\imath\jmath}\ti
 component form written once with a tilde. The algebra does not shorten it, because the colour index is a free index
 and the sum over $a$ is a trace in the colour space that the algebra does not see.
 
-**The quark kinetic term.** This one does shorten: $-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}$ is a single
+**The quark kinetic term.** This one does shorten: $\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}$ is a single
 biquaternionic derivative contracted with the Dirac matrices, and the triplet index rides along untouched. The
 shortness is the statement that the algebra acts on the spacetime index and the colour index is inert under it.
 

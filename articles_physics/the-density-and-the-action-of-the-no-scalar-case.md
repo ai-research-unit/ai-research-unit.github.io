@@ -13,7 +13,7 @@ version of this article</a>
 
 $$
 \boxed{\;\mathcal L=-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
-+\sum_{f}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f},\qquad
++\sum_{f}\bar\xi_{f}\Bigl(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\Bigr)\xi_{f},\qquad
 D_{\imath}=\partial_{\imath}-ig_{4}\sum_{a}A_{a,\imath}t_{a}.\;}
 $$
 
@@ -48,7 +48,7 @@ $AAA$ structure from $\partial A\cdot A^{2}$ and the $AAAA$ structure from $A^{4
 **Row $2$: the fermions.** The fermion row is
 
 $$
-\mathcal L_{2}=\sum_{f}\bar\xi_{f}\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f},
+\mathcal L_{2}=\sum_{f}\bar\xi_{f}\Bigl(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\Bigr)\xi_{f},
 \qquad
 D_{\imath}\xi_{f}=\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}t_{a}\xi_{f},
 $$
@@ -144,7 +144,7 @@ kinetic term for each of the fifteen connections. A Lorentzian reading flips the
 $\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ and not $F_{a,\imath\jmath}F_{a}^{\ \imath\jmath}$:
 with the unit metric the two writings coincide and the first is the one that shows the sum of squares.
 
-**The $\varepsilon$ weight.** The fermion row carries $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}$,
+**The $\varepsilon$ weight.** The fermion row carries $\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} D_{\imath}$,
 the corpus's weighted contraction, with $\varepsilon$ the sign pattern that makes the bilinear
 Hermitian in the biquaternionic representation. The weight is the parent's and is not a choice the case makes.
 

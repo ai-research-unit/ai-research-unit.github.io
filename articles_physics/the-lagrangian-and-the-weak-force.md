@@ -45,7 +45,7 @@ What is not new. The charged current, its $V-A$ form and every rate in the paren
 
 The conventions are restated here so that every sign below is checkable from this page. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the fermions are elements $\tilde\Xi\in\mathbb{B}$ and the bilinear pairing is $\bar{\tilde\Xi}=\tilde\Xi^{\dagger}iC_0$.
 
-The current. $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\bigl(i\,e_{\imath}\tilde\Xi_{\mathrm d}\vec e_{\mathrm{spt}(\imath)}-e_{\imath}\tilde\Xi_{\mathrm d}\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)$, with $\mathrm u$ the upper and $\mathrm d$ the lower member of a doublet; $J_{-,\imath}=(J_{+,\imath})^{\dagger}$. The right multiplication by $\vec e_z$ is the corpus's chirality insertion, and the factor $(1-\gamma_5)$ is its component form.
+The current. $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\bigl(i\,e_{\imath}\tilde\Xi_{\mathrm d}\vec e_{\mathrm{spt}(\imath)}-e_{\imath}\tilde\Xi_{\mathrm d}\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)$, with $\mathrm u$ the upper and $\mathrm d$ the lower member of a doublet; $J_{-,\imath}=(J_{+,\imath})^{\dagger}$. The right multiplication by $\vec e_z$ is the corpus's chirality insertion, and the factor $(1+iR_{\vec e_z})$ is its component form.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -81,7 +81,7 @@ The type of the coefficient. One dimensionless coupling and one mass, and their 
 
 What that means for the theory's status. The contact action is non-renormalizable by power counting, because a coupling of dimension minus two requires an infinite tower of counterterms. That is not a defect of the elimination; it is the statement that the $W$ must be restored above the scale where the expansion fails, and the restoration is the electroweak action.
 
-The selection rule. The selection rule is $SU(2)_L$ and it selects one chirality. The current contains $(1-\gamma_5)$, so only left-handed fermions couple; the right-handed components are singlets and do not. The selection is exact and it is the reason the theory is called chiral, and it is also the reason a fermion mass term is forbidden before breaking: a mass couples left to right.
+The selection rule. The selection rule is $SU(2)_L$ and it selects one chirality. The current contains $(1+iR_{\vec e_z})$, so only left-handed fermions couple; the right-handed components are singlets and do not. The selection is exact and it is the reason the theory is called chiral, and it is also the reason a fermion mass term is forbidden before breaking: a mass couples left to right.
 
 **What reality does not buy. Reality does not buy a rate, a mass, or a valid high-energy completion.** Three things the reality of the action does not supply:
 
@@ -121,7 +121,7 @@ $$
 
 with the second term of the expansion suppressed by $k^2/M_W^2$. At a momentum transfer of $3.2644\times10^{-21}$ the ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay, and this is why the $W$ is never seen as a propagating degree of freedom in that setting.
 
-The coefficient, counted from the action and not remembered. The interaction carries $\frac{g}{2\sqrt2}$; squaring it gives $\frac{g^2}{8}$, and the eliminated mass supplies $M_W^{-2}$, so the contact is $-\frac{g^2}{8M_W^2}J_{+}J_{-}$ and the coefficient is $\frac{G_F}{\sqrt2}$ with no further factor. A reader who meets $\frac{4G_F}{\sqrt2}$ in a textbook is reading a current written $i\barΞ_{\mathrm{wfn}}\,\vec e_{\imath}\,P_LΞ_{\mathrm{wfn}}\,\vec e_{\mathrm{spt}(\imath)}$: the projector $P_L$ halves the current, so the product of two such currents is four times smaller and the coefficient four times larger. With the full $(1-\gamma_5)$ current used here, the $\frac{4G_F}{\sqrt2}$ form would be wrong by that factor and the muon rate too large by sixteen. The rate computed from the coefficient above, $\Gamma=G_F^2m_\mu^5/(192\pi^3)=9.8356\times10^{-39}$, is $\tau_{\imath}=1.6180\times10^{37}$ against the measured $1.6256\times10^{37}$ — $0.44\%$ short, which is the size of the radiative correction the tree-level formula omits — and that agreement is the check on the coefficient.
+The coefficient, counted from the action and not remembered. The interaction carries $\frac{g}{2\sqrt2}$; squaring it gives $\frac{g^2}{8}$, and the eliminated mass supplies $M_W^{-2}$, so the contact is $-\frac{g^2}{8M_W^2}J_{+}J_{-}$ and the coefficient is $\frac{G_F}{\sqrt2}$ with no further factor. A reader who meets $\frac{4G_F}{\sqrt2}$ in a textbook is reading a current written $i\barΞ_{\mathrm{wfn}}\,\vec e_{\imath}\,P_LΞ_{\mathrm{wfn}}\,\vec e_{\mathrm{spt}(\imath)}$: the projector $P_L$ halves the current, so the product of two such currents is four times smaller and the coefficient four times larger. With the full $(1+iR_{\vec e_z})$ current used here, the $\frac{4G_F}{\sqrt2}$ form would be wrong by that factor and the muon rate too large by sixteen. The rate computed from the coefficient above, $\Gamma=G_F^2m_\mu^5/(192\pi^3)=9.8356\times10^{-39}$, is $\tau_{\imath}=1.6180\times10^{37}$ against the measured $1.6256\times10^{37}$ — $0.44\%$ short, which is the size of the radiative correction the tree-level formula omits — and that agreement is the check on the coefficient.
 
 ## The Constraints the Action Imposes: The Contact Is a Limit with a Scale
 
@@ -145,7 +145,7 @@ What the structure predicts. The ratio $\Gamma(\pi\to e\xi_{\mathrm{neu}})/\Gamm
 
 ## The Noether Currents: The Charged Current Is the Ladder Current
 
-The current's origin. Before breaking, the fermion sector is invariant under global $SU(2)_L$, and the Noether currents are $J_{a,\imath}=\bar{\tilde\Xi}\gamma_{\imath}\tau_{a}\tilde\Xi$. The ladder combinations $J_{\pm,\imath}=J_{1,\imath}\mp iJ_{2,\imath}$ are the charged currents, and the $W$'s interaction term is the making local of exactly these.
+The current's origin. Before breaking, the fermion sector is invariant under global $SU(2)_L$, and the Noether currents are $J_{a,\imath}=i\bar{\tilde\Xi}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\tau_{a}\tilde\Xi$. The ladder combinations $J_{\pm,\imath}=J_{1,\imath}\mp iJ_{2,\imath}$ are the charged currents, and the $W$'s interaction term is the making local of exactly these.
 
 Conservation and its failure. The charged current is conserved in the massless limit and fails to be conserved when the fermions have mass, because a mass term couples the two chiralities and the current is one of them. The divergence is proportional to the mass, and that proportionality is the statement that the axial part alone is the one with the anomaly.
 
@@ -173,7 +173,7 @@ The distinction that matters. The action is local and the effective action is no
 
 ## Open Questions
 
-Is the $(1-\gamma_5)$ projection derivable from the algebra's structure? The corpus writes it as the right multiplication by $\vec e_z$ and treats the projection as exact. Whether the choice of that unit imaginary vector is fixed by something deeper, or is a convention matching the observed chirality, is not settled.
+Is the $(1+iR_{\vec e_z})$ projection derivable from the algebra's structure? The corpus writes it as the right multiplication by $\vec e_z$ and treats the projection as exact. Whether the choice of that unit imaginary vector is fixed by something deeper, or is a convention matching the observed chirality, is not settled.
 
 ## Summary
 

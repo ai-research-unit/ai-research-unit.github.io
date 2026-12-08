@@ -94,8 +94,8 @@ with the sum over the frame's rotations. The right-hand side is the potential's 
 **The fermion's contribution.** For a Dirac field with a matrix mass,
 
 $$
-T^{\xi}_{\mu\nu}=\tfrac{i}{4}\bigl(\bar\xi\gamma_{\mu}\overset{\leftrightarrow}{D}_{\nu}\xi+\bar\xi\gamma_{\nu}\overset{\leftrightarrow}{D}_{\mu}\xi\bigr)
--\eta_{\mu\nu}\bigl(\bar\xi\,i\!\!\not\!D\xi-\bar\xi\,\mathbb M\,\xi\bigr),
+T^{\xi}_{\mu\nu}=-\tfrac{1}{4}\bigl(\bar\xiiL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\overset{\leftrightarrow}{D}_{\nu}\xi+\bar\xiiL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\overset{\leftrightarrow}{D}_{\mu}\xi\bigr)
+-\eta_{\mu\nu}\bigl(\bar\xi\,\mathbf{D}\xi-\bar\xi\,\mathbb M\,\xi\bigr),
 $$
 
 and its trace is

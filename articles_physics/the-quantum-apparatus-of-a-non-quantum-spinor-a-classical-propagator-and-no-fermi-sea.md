@@ -26,14 +26,14 @@ The received letters, recorded once. The literature writes the classical spinor 
 The Dirac equation is
 
 $$
-\left(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}-k_m\right)\tilde\Xi_{\mathrm{sp}}=0,
+\left(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}-k_m\right)\tilde\Xi_{\mathrm{sp}}=0,
 $$
 
 and its Green's function is the inverse of the first-order operator,
 
 $$
 S(x-y)=\int\frac{d^{4}k}{(2\pi)^{4}}\,
-\frac{i\left(k_m-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}k_{\imath}\right)}{k^{2}-k_m^{2}}\,
+\frac{i\left(k_m-i\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}k_{\imath}\right)}{k^{2}-k_m^{2}}\,
 e^{ik(x-y)},
 $$
 
@@ -93,7 +93,7 @@ The non-quantum spinor has a classical Green's function and no quantum apparatus
 | --- | --- |
 | $k_m$ | the mass wave number |
 | $S(x-y)$ | the classical spinor Green's function |
-| $\gamma_{\imath}$ | the Dirac matrices |
+| $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ | the frame basis operator |
 | $\tilde\Xi_{\mathrm{sp}}$ | the classical spinor |
 
 ## Further Reading

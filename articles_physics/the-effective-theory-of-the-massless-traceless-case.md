@@ -41,7 +41,7 @@ background:
 | --- | --- | --- | --- | --- |
 | sixteen scalars | $\det(-D^{2}+H)^{-1/2}$ | $+1$ | $\tfrac32$ | $+\operatorname{tr}H^{2}$ |
 | fifteen connections + fixing + ghosts | $\det(\Delta_{1})^{-1/2}\det(\Delta_{\mathrm{gh}})$ | $+3$ | $\tfrac56$ | $+3g_{4}^{4}\sum w_{a}^{2}$ |
-| eight Weyl fields | $\det(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1)^{+1}$ | $-4$ | $\tfrac32$ | $-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ |
+| eight Weyl fields | $\det(\mathbf{D}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1)^{+1}$ | $-4$ | $\tfrac32$ | $-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ |
 
 **Why three and not four.** The connection's determinant has four polarisations before the fixing and the ghost
 determinant removes the longitudinal one, leaving three with the constant $\tfrac56$ — the would-be Goldstones

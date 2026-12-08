@@ -159,14 +159,14 @@ One substitution changes the frame. $Q_t=i q'_t$ in physics, $Q_t=i q'_t$ in the
 
 One formula serves every sector. The norm is one polynomial in four variables. An author does not select a case, a branch or a sign before computing; the case is a condition on the coefficients, and the formula is blind to it.
 
-**One symbol does two jobs.** The $i$ of $Q_t=i q'_t$ supplies the minus of the interval, by $i^2=-1$, and it also marks the temporal coefficient as imaginary, which is what the material reading of time stands on. A single symbol carries the geometry and the interpretation together. Absorption separates the two jobs: the minus moves into $g_{00}=-1$, and the $i$ either leaves the coordinate, taking the reading with it, or stays, and then the sign is written twice.
+**One symbol does two jobs.** The $i$ of $Q_t=i q'_t$ supplies the minus of the interval, by $i^2=-1$, and it also marks the temporal coefficient as imaginary, which is what the material reading of time stands on. A single symbol carries the geometry and the interpretation together. The frame basis operators are $\mathbf{g}_{\imath}=iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, the operators the conventions article calls the Clifford generators; they satisfy $\mathbf{g}_{t}^{2}=1$ and $\mathbf{g}_{\imath}^{2}=-1$. Absorption separates the two jobs: the minus moves into $g_{00}=-1$, and the $i$ either leaves the coordinate, taking the reading with it, or stays, and then the sign is written twice.
 
 | object the scheme must carry | unit metric | absorbed metric |
 |---|---|---|
 | metrics named | one, for the whole series | one per frame |
 | change of frame | one substitution | a substitution plus a congruence law |
 | index machinery | none | raising and lowering |
-| Clifford relation | $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$ | $+2g$ after $\gamma\mapsto i\gamma$, else $-2g$ |
+| Clifford relation | $\{\mathbf{g}_{\imath},\mathbf{g}_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$ | $+2g$ after $\mathbf{g}\mapsto i\mathbf{g}$, else $-2g$ |
 | second home of the minus | held by the coordinate, where the $i$ also marks time imaginary | held by a matrix entry, where the $i$ has no second job |
 | auditable by squaring | yes | no |
 
@@ -180,7 +180,7 @@ $$
 x_0=r'_{t},\qquad x_{\imath}=r_{\imath},\qquad -{r'_{t}}^2+r_x^2+r_y^2+r_z^2=g_{\imath\jmath}x_{\imath} x_{\jmath},\qquad g=\mathrm{diag}(-1,1,1,1).
 $$
 
-The $i$ has left the coordinate. What it leaves behind in the metric is the minus it produced, and the $i$ itself reappears, if it is kept at all, only in the rescaled generators, $\gamma'_{\imath}=i\gamma_{\imath}$. That is what *absorbing* means, and it can be done.
+The $i$ has left the coordinate. What it leaves behind in the metric is the minus it produced, and the $i$ itself reappears, if it is kept at all, only in the rescaled generators, $\mathbf{g}'_{\imath}=i\mathbf{g}_{\imath}$. That is what *absorbing* means, and it can be done.
 
 **The absorbed metric is the plain weight, negated.** In one line,
 
@@ -192,15 +192,15 @@ because the real-coordinate interval is $-\varepsilon_{\imath} x_{\imath}^2$: th
 
 ### What the absorbed form buys
 
-- The familiar Clifford relation with a plus. Setting $\gamma'_{\imath}=i\gamma_{\imath}$ gives $\{\gamma'_{\imath},\gamma'_{\jmath}\}=2g_{\imath\jmath}I_4$ with the metric on the right having the textbook signs.
+- The familiar Clifford relation with a plus. Setting $\mathbf{g}'_{\imath}=i\mathbf{g}_{\imath}$ gives $\{\mathbf{g}'_{\imath},\mathbf{g}'_{\jmath}\}=2g_{\imath\jmath}$ with the metric on the right having the textbook signs.
 - The language of the textbooks and of general relativity. There the metric is the leading object, and a reader arrives expecting it.
-- A one-line translation. $g=-\varepsilon$ and $\gamma'=i\gamma$ convert between the two schemes.
+- A one-line translation. $g=-\varepsilon$ and $\mathbf{g}'=i\mathbf{g}$ convert between the two schemes.
 
 None of the three is a gain in content. Each is a gain in familiarity, and familiarity is not nothing: it is the reason the alternative is stated here in full rather than dismissed.
 
 ### What it costs
 
-1. The $i$ is relocated, not removed. With the original generators the relation reads $\{\gamma_{\imath},\gamma_{\jmath}\}=-2g_{\imath\jmath}I_4$, carrying a stray minus; with the rescaled generators the $i$ sits inside each matrix, $\gamma'=i\gamma$. In both writings the $i$ is inside an object, where a reader cannot see it.
+1. The $i$ is relocated, not removed. With the original generators the relation reads $\{\mathbf{g}_{\imath},\mathbf{g}_{\jmath}\}=-2g_{\imath\jmath}$, carrying a stray minus; with the rescaled generators the $i$ sits inside each operator, $\mathbf{g}'=i\mathbf{g}$. In both writings the $i$ is inside an object, where a reader cannot see it.
 2. Two metrics instead of one. The frame carries a metric again, so each frame must be declared with its metric and every display must say which is in force. That is a convention at the head of each article, and a convention can be stated wrongly.
 3. A congruence law in place of a substitution. The change of frame becomes a matrix statement, $g_{\mathbb{B}_{\Phi}}=\Lambda^{\mathsf T}g_{\mathbb{B}}\Lambda$, with a matrix, a transpose and a law. The unit scheme writes $Q_t=i q'_t$ and stops.
 4. Index machinery returns. With $g\neq\delta$ raising and lowering are live operations, so every index question acquires two parts: is it up or down, and in which metric.
@@ -264,7 +264,7 @@ The order of the two objects is inverted with respect to the textbook. The inter
 
 The Lorentzian interval follows from the same metric, with the sign delivered by the coordinate rather than by the metric. With $Q_t=i q'_t$ the norm is $(i r'_t)^2+r_x^2+r_y^2+r_z^2=-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$: the minus is the square of the $i$ in the coordinate, the real form has one negative direction, and the coefficient tuple is still $\delta_{\imath\jmath}$. The informational reading gives the mirror, $h_t^2-(h'_{x})^2-(h'_{y})^2-(h'_{z})^2$, with the signs exchanged, from the same metric and a different coordinate.
 
-The alternative is stated and refused. Absorbing the $i$ into a metric on the material sector gives $g=\mathrm{diag}(-1,1,1,1)$, which is $-\varepsilon$, and it recovers the Clifford metric after $\gamma\mapsto i\gamma$. It is equivalent, and it is the textbooks' language. It is refused because it relocates the $i$ into an object instead of removing it, because it makes a frame carry a metric again, because it replaces one substitution by a congruence law, because it brings back the index machinery, because it makes the minus un-auditable, because it removes the anchor of the material reading, and because it opens the door to a mixed text whose symptom is a time term of $+{r'_{t}}^2$.
+The alternative is stated and refused. Absorbing the $i$ into a metric on the material sector gives $g=\mathrm{diag}(-1,1,1,1)$, which is $-\varepsilon$, and it recovers the Clifford metric after $\mathbf{g}\mapsto i\mathbf{g}$. It is equivalent, and it is the textbooks' language. It is refused because it relocates the $i$ into an object instead of removing it, because it makes a frame carry a metric again, because it replaces one substitution by a congruence law, because it brings back the index machinery, because it makes the minus un-auditable, because it removes the anchor of the material reading, and because it opens the door to a mixed text whose symptom is a time term of $+{r'_{t}}^2$.
 
 The series therefore keeps the metric $1,1,1,1$ and keeps the $i$ of $i r'_t$ and $i h'_{x_{\imath}}$ in the coordinate, separate and explicit.
 
@@ -283,8 +283,8 @@ The series therefore keeps the metric $1,1,1,1$ and keeps the $i$ of $i r'_t$ an
 | $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ | The material interval, one negative direction |
 | $h_t^2-(h'_{x})^2-(h'_{y})^2-(h'_{z})^2$ | The informational interval, one positive direction |
 | $g=\mathrm{diag}(-1,1,1,1)$ | The absorbed metric of the rejected alternative; equal to $-\varepsilon_{\imath}\delta_{\imath\jmath}$ |
-| $\gamma_{\imath}$, $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$ | The Clifford map of the series; $\gamma_0^2=I_4$ and $\gamma_{\imath}^2=-I_4$ |
-| $\gamma'_{\imath}=i\gamma_{\imath}$ | The generators that give $+2g_{\imath\jmath}$; the $i$ inside the array |
+| $\mathbf{g}_{\imath}$, $\{\mathbf{g}_{\imath},\mathbf{g}_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}$ | The Clifford map of the series; $\mathbf{g}_{t}^{2}=1$ and $\mathbf{g}_{\imath}^{2}=-1$ |
+| $\mathbf{g}'_{\imath}=i\mathbf{g}_{\imath}$ | The generators that give $+2g_{\imath\jmath}$; the $i$ inside the array |
 | $B=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$ | Boost rotor; it preserves the norm with no metric entering |
 
 ## Further Reading

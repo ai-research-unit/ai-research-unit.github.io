@@ -196,7 +196,7 @@ a consistency condition and not a coincidence, and it is checked by computing bo
 
 ## The Matter's Stress
 
-**The fermion's canonical tensor.** $T^{\text{can}}_{\imath\jmath}=\tfrac{i}{2}\bigl(\bar\psi\gamma_{\imath} \partial_{\jmath}\psi-\partial_{\jmath}\left(i\bar\psi\,\vec e_{\imath}\,\psi\,\vec e_{\mathrm{spt}(\imath)}\right)\bigr)-\delta_{\imath\jmath}\mathcal L$
+**The fermion's canonical tensor.** $T^{\text{can}}_{\imath\jmath}=\tfrac{i}{2}\bigl(\bar\psiiL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} \partial_{\jmath}\psi-\partial_{\jmath}\left(i\bar\psi\,\vec e_{\imath}\,\psi\,\vec e_{\mathrm{spt}(\imath)}\right)\bigr)-\delta_{\imath\jmath}\mathcal L$
 is not
 symmetric either; the Belinfante improvement with the spin current of the spinor makes it symmetric, and the result is
 the standard symmetric tensor whose $T_{00}$ is $\psi^{\dagger}H\psi$.

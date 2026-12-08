@@ -116,7 +116,7 @@ Two entries deserve a sentence.
 
 *The rotation law is already a torque.* Its right-hand side is not zero even flat, and the corpus's spin-half article computes it as a commutator with the rotor connection. On a frame the torque's connection is the same $\vec\Omega_{\imath}$ the Dirac sector could not determine. So two of the four laws — translation and rotation — end at the same open object.
 
-*The probability law's connection cancels.* A $U(1)$ phase rotation's current is built from $i\bar{\tilde\Xi}\,\vec e_{\imath}\,\tilde\Xi\,\vec e_{\mathrm{spt}(\imath)}$, and $\gamma_{\imath}$ is covariantly constant in a metric-compatible connection, so the connection's contribution to $\sum_{\imath}\nabla_{\imath}j_{\imath}$ cancels against its conjugate. This is why the corpus can state the probability current's conservation without a connection, and it is the one of the four laws that transports without repair.
+*The probability law's connection cancels.* A $U(1)$ phase rotation's current is built from $i\bar{\tilde\Xi}\,\vec e_{\imath}\,\tilde\Xi\,\vec e_{\mathrm{spt}(\imath)}$, and $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ is covariantly constant in a metric-compatible connection, so the connection's contribution to $\sum_{\imath}\nabla_{\imath}j_{\imath}$ cancels against its conjugate. This is why the corpus can state the probability current's conservation without a connection, and it is the one of the four laws that transports without repair.
 
 ## What the Article Establishes and What It Leaves
 

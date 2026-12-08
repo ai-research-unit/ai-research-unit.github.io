@@ -122,7 +122,7 @@ The spin current is the density times the velocity times the spin. Its divergenc
 The Dirac stress is the parent's, and its isotropic part is the pressure.
 
 $$
-T_{\imath\jmath}=\frac{1}{2\pi}\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde\Xi^{*}\gamma_{\imath}\partial_{\jmath}\tilde\Xi\bigr)
+T_{\imath\jmath}=\frac{1}{2\pi}\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde\Xi^{*}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\jmath}\tilde\Xi\bigr)
 -\eta_{\imath\jmath}L,
 \qquad
 p=\tfrac13\sum_{\imath}T_{\imath\imath}.

@@ -43,7 +43,7 @@ The six diagrams are the orderings, and their sum is the amplitude.
 gives the same diagram, and there are four rotations, so the distinct diagrams are $24/4=6$. The reversal of the
 loop's orientation is the charge conjugate diagram and gives the same amplitude, so it is not counted separately.
 
-**The propagators.** Each of the four segments of the loop carries a fermion propagator $1/(\not p+m_e)$, and at low
+**The propagators.** Each of the four segments of the loop carries a fermion propagator $1/(i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+m_e)$, and at low
 external momentum each is $1/m_e$ up to the external momenta's insertions. The loop's measure and the four vertices
 give $\alpha^{2}/m_e^{4}$ times the spinor structure, and the spinor structure is the four-photon invariant.
 

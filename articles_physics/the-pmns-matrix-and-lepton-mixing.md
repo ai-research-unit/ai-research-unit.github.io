@@ -25,7 +25,7 @@ The order. The matrix and its placement, then the parameterisation and the count
 The definition. The charged-current interaction in the mass basis carries
 
 $$
-\mathcal{L}_{W}\supset\frac{g}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} W_{-,\imath}\,\bar e_{L}\gamma_{\imath} U_{\mathrm{PMNS}}\,\xi_{\mathrm{neu},L}+\text{h.c.},
+\mathcal{L}_{W}\supset\frac{g}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} W_{-,\imath}\,i\bar e_{L}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} U_{\mathrm{PMNS}}\,\xi_{\mathrm{neu},L}+\text{h.c.},
 \qquad
 U_{\mathrm{PMNS}}=U_e^{\dagger}U_{\jmath} ,
 $$

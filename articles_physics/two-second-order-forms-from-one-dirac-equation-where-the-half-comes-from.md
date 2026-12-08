@@ -41,12 +41,12 @@ the hydrogen fine-structure splitting $1.473\times10^{-33}$, which is $1.470\tim
 
 The Dirac equation is first order, and its square is second order. The square is where the spin term appears.
 
-**The equation.** The slashed operator is not written; the Dirac operator is $\mathcal{D}\equiv i\not D=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}$, and every occurrence of $i\not D$ below is that operator. For a charged fermion in a background field,
+**The equation.** The slash is not used; the Dirac operator is $\mathcal{D}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}$, and every $\mathbf{D}$ of the legacy writing below is this operator. For a charged fermion in a background field,
 $(\mathcal{D}-m)\psi=0$ with $D_\mu=\partial_\mu+ieA_\mu$. Applying $(\mathcal{D}+m)$ gives
 
 $$
-\left(i\not D+m\right)\left(i\not D-m\right)\psi
-=-\left(\not D^{2}+m^{2}\right)\psi=0.
+\left(\mathcal{D}+m\right)\left(\mathcal{D}-m\right)\psi
+=\left(\mathcal{D}^{2}-m^{2}\right)\psi=0.
 $$
 
 **The identity.** The square of the slashed covariant derivative is
@@ -64,7 +64,7 @@ $[D_\mu,D_\nu]=-ieF_{\mu\nu}$, which is the statement that the covariant derivat
 the commutator, and the commutator is the field strength. There is no other source for it.
 
 **The half.** The $\tfrac12$ in front of $\sigma^{\mu\nu}F_{\mu\nu}$ is not put in by hand. It comes from the
-antisymmetrisation of $\gamma^\mu\gamma^\nu$, which is the only Lorentz-invariant way to pair the indices. The
+antisymmetrisation of $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}$, which is the only Lorentz-invariant way to pair the indices. The
 coefficient of the spin coupling is therefore fixed once the Dirac equation is fixed.
 
 **Why the square is not the same equation twice.** The product
@@ -79,7 +79,7 @@ opposite sign. The two forms in the next section are that statement written in t
 The double cut is the projection onto two-component spinors, and it can be done in two orders. The two orders give
 two second-order equations.
 
-**The projectors.** Write $P_\pm=\tfrac12(1\pm\gamma^{0})$. The large and small components are $\psi_\pm=P_\pm\psi$.
+**The projectors.** Write $P_\pm=\tfrac12(1\pm iL_{e_t}R_{\vec e_x})$. The large and small components are $\psi_\pm=P_\pm\psi$.
 Applying the projectors to the squared equation gives two equations for $\psi_+$ and $\psi_-$.
 
 **The two orders.** Eliminating $\psi_-$ first gives the equation for $\psi_+$; eliminating $\psi_+$ first gives the
@@ -109,7 +109,7 @@ The spin–orbit coupling is proportional to $(g-1)/2$, because the Thomas prece
 this is $\tfrac12$.
 
 **Reading two: the commutator.** The spin term is the commutator $[D_\mu,D_\nu]$, and the orbital term is $D^{2}$.
-The ratio of their coefficients is $\tfrac12$ because the antisymmetrised product $\gamma^{[\mu}\gamma^{\nu]}$ carries
+The ratio of their coefficients is $\tfrac12$ because the antisymmetrised product $\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr]$ carries
 a factor $\tfrac12$ relative to the symmetric product.
 
 **Reading three: the Thomas precession.** The comoving frame rotates as the velocity turns, and the rotation rate is
@@ -227,7 +227,7 @@ thing this article adds is that ratio and that exclusion.
 |---|---|
 | $D_\mu$ | the covariant derivative, $\partial_\mu+ieA_\mu$ |
 | $F_{\mu\nu}$ | the field strength |
-| $\sigma^{\mu\nu}$ | $\tfrac{i}{2}[\gamma^\mu,\gamma^\nu]$ |
+| $\sigma^{\mu\nu}$ | $\tfrac{i}{2}\bigl[iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\bigr]$ |
 | $g$ | the gyromagnetic ratio, $2$ at the tree level |
 | $1.473\times10^{-33}$ | the hydrogen $2P$ fine-structure splitting |
 

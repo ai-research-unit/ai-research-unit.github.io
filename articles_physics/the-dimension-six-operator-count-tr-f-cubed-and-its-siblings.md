@@ -141,7 +141,7 @@ corner's classification is what tells the reader that the classification, and no
 ## The Regulator and the Subtraction
 
 **Evanescent operators.** In $d=4-2\epsilon$ dimensions there are operators that vanish at $\epsilon=0$ but not before:
-those built with $\gamma_5$ or with the antisymmetric $\epsilon_{\mu\nu\rho\sigma}$. They mix with the physical
+those built with $-iR_{\vec e_z}$ or with the antisymmetric $\epsilon_{\mu\nu\rho\sigma}$. They mix with the physical
 dimension-six operators, and the mixing coefficients are $\mathcal O(\epsilon)$ — small, but multiplied by
 $1/\epsilon$ divergences they produce finite contributions that must be subtracted by hand.
 

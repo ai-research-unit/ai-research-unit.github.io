@@ -58,7 +58,7 @@ rather than as a divergence.
 The corner is defined on singlets, and the restriction is not a technicality.
 
 **What a singlet is.** An operator invariant under the colour group. The meson interpolating operator
-$\bar q\gamma^{5}q$ summed over colour is a singlet; a single quark's colour charge is not.
+$-i\bar qR_{\vec e_z}q$ summed over colour is a singlet; a single quark's colour charge is not.
 
 **Why only singlets.** A non-singlet correlator at large $N$ either vanishes or grows with $N$, so its limit is not
 a number. The corner has nothing to say about it.

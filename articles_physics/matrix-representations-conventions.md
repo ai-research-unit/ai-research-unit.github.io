@@ -76,6 +76,13 @@ i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}
 $$
 with the two bracketed differences read through the first row of this paragraph. *The slash is not used*: $\not p$ and $\slashed p$ are not part of the notation, and a slashed momentum is the contraction above, written out.
 
+**The slashed derivative, named once.** A slashed derivative is a contraction and is written with the same long form, but it recurs often enough to deserve a name. Write
+$$
+\mathbf{D}\equiv i\not D=i\sum_{\mu}\gamma_{\mu}D_{\mu}=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu},\qquad
+\mathbf{D}_{\partial}\equiv i\not\partial=-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu},
+$$
+so that $\mathbf{D}$ is the covariant one and $\mathbf{D}_{\partial}$ its free field. The symbol is $\mathbf{D}$, upright and bold, and *not* $\mathcal{D}$: the calligraphic $\mathcal{D}$ is the path-integral measure $\int\mathcal{D}A$ throughout the corpus, and reusing it for the Dirac operator would put a measure and an operator on one glyph. The definitions are series-wide and live here, as the measure's does. With them the legacy shorthands translate in one step: $iD\!\!\!/\,\mapsto\mathbf{D}$, $i\partial\!\!\!/\,\mapsto\mathbf{D}_{\partial}$, and the un-dotted ones carry the reciprocal $i$, $D\!\!\!/\,\mapsto-i\mathbf{D}$ and $\partial\!\!\!/\,\mapsto-i\mathbf{D}_{\partial}$; a slashed momentum stays a plain contraction, $\not p=\gamma\cdot p\mapsto i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, and a slashed unit of the frame, $\slashed v$, is the same contraction with $v$ in place of $p$.
+
 **The trace, in the same frame.** A trace of a string of frame basis operators is read in absolute value from the same table, with one sign per factor of $i$ and the weight $\varepsilon$ on each diagonal entry. The four-component trace is the one of the $2\times2$ image doubled, $4\,\mathrm{Sc}$, so it is real on the frame basis operators and the identities are the ones the QED and QCD body sections cite:
 
 | legacy | body |
@@ -87,6 +94,19 @@ with the two bracketed differences read through the first row of this paragraph.
 | odd string | $0$ |
 
 **The chirality operator in a projector.** The fifth enters a body formula as $-iR_{\vec e_z}$, so the left-handed projector is $\tfrac12(1-\gamma_5)\mapsto\tfrac12(1+iR_{\vec e_z})$, and a product with a frame basis operator folds the two $i$'s, $\gamma_{\mu}\gamma_5\mapsto L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}\vec e_z}$ and $\gamma_5\gamma_{\mu}\mapsto L_{e_{\mu}}R_{\vec e_z\vec e_{\mathrm{spt}(\mu)}}$. Both are the two-sided operator of the frame, with the two right multipliers composed in the order of the product.
+
+**The short name, for a long string.** A trace, a product of four contractions or a table cell repeats $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ often enough that the repetition hides the structure. The frame basis operator is therefore also written $\mathbf{g}_{\imath}\equiv iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, and the abbreviation is a name and not a new object: $\mathbf{g}_{\imath}\mathbf{g}_{\jmath}+\mathbf{g}_{\jmath}\mathbf{g}_{\imath}=2\varepsilon_{\imath}\delta_{\imath\jmath}$, $\mathbf{g}_{t}^{2}=1$ and $\mathbf{g}_{\imath}^{2}=-1$ for a spatial index. An article that uses $\mathbf{g}_{\imath}$ defines it in the sentence where it first appears; an article that writes the operator once writes it in full. The rescaled generator that the absorbed-metric scheme puts inside each array is $\mathbf{g}'_{\imath}=i\mathbf{g}_{\imath}$, and it is the same operator with the $i$ moved.
+
+**Where the weight sits, and where it does not.** The weight $\varepsilon_{\imath}$ belongs to a **contraction** and to nothing else. A contraction — of a derivative, of a momentum, of a connection — is $\sum_{\imath}\varepsilon_{\imath}\mathbf{g}_{\imath}X_{\imath}$, and the $\varepsilon_{\imath}$ is the weight of the contracted coordinate, carried once:
+
+| object | written | weight |
+|---|---|---|
+| kinetic row | $\sum_{\mu}\varepsilon_{\mu}\bar\psi\,\vec e_{\mu}(D_{\mu}\psi)\,\vec e_{\mathrm{spt}(\mu)}$ and $\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}$, the overall sign taken from the article's own Dirac equation | one, on the contracted index |
+| free propagator | $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$ | none, $p$ is not a derivative |
+| single bilinear | $i\bar\psi\,\vec e_{\imath}t_{a}\psi\,\vec e_{\mathrm{spt}(\imath)}$ | none |
+| bilinear contracted with a derivative | $\sum_{\jmath}\varepsilon_{\jmath}\,i\bar\psi\,\vec e_{\jmath}t_{a}\psi\,\vec e_{\mathrm{spt}(\jmath)}$ | one, from the contraction |
+
+A bilinear carries no $\varepsilon$ of its own; the weight appears when the bilinear is contracted, and it appears once. Carrying the weight on both the bilinear and its contraction applies the sign twice, and the error is invisible in the temporal component, where $\varepsilon_t=+1$, so it survives every check of the Gauss law and shows only in the spatial part of the current. The rule is stated where the corpus derives it, in *The Lagrangian and the Primordial Model*, §*One $\varepsilon$ per contraction*.
 
 **Checked on the corpus's own operators.** The five identities above were verified numerically on the $4\times4$ operators $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and $-iR_{\vec e_z}$ at random momenta: the Clifford relation $\{iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},iL_{e_{\nu}}R_{\vec e_{\mathrm{spt}(\nu)}}\}=2\varepsilon_{\mu}\delta_{\mu\nu}I_4$, the square $(\gamma\cdot p)^2=p^2I$, the determinant $\det(\gamma\cdot p-m)=(p^{2}-m^{2})^{2}$, the anticommutator $\{\gamma\cdot p,\gamma_5\}=0$, the two- and four-index traces, and $\mathrm{tr}\,\gamma_5\gamma_0\gamma_1\gamma_2\gamma_3=-4i$. The sign of every entry is the one the substitution fixes; none is chosen to fit.
 

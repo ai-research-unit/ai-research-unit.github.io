@@ -48,9 +48,9 @@ The corner and the category differ, as they do in every quadrant of this section
 The two limits act on one row, and the second is the one that deletes rather than corrects.
 
 $$
-\bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi
+\bar{\tilde\Xi}\bigl(-\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}-m\bigr)\tilde\Xi
 \;\xrightarrow{\ \varepsilon_{\mathrm{cls}}\to0\ }\;
-\bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi\Big|_{\text{tree}}
+\bar{\tilde\Xi}\bigl(-\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}D_{\mu}-m\bigr)\tilde\Xi\Big|_{\text{tree}}
 \;\xrightarrow{\ v\to0\ }\;
 \tilde\Xi^\dagger\Bigl(\frac{\mathbf p^{2}}{2m}+V+\frac{1}{2m^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi .
 $$

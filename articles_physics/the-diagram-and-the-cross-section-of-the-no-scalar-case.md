@@ -88,10 +88,10 @@ of the amplitude, and it is the parent's.
 **The fermion–gauge vertex.**
 
 $$
-V^{a}_{\imath}=-ig_{4}\gamma_{\imath}t_{a}
+V^{a}_{\imath}=g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}
 $$
 
-on the fundamental, and $+ig_{4}\gamma_{\imath}t_{a}^{*}$ on the conjugate. It is the only vertex with a fermion
+on the fundamental, and $-g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}^{*}$ on the conjugate. It is the only vertex with a fermion
 leg, and it is the only place the fermion number enters the rules.
 
 **The absent vertices.** No $A\Xi\Xi$, no $AA\Xi\Xi$, no $\Xi^{4}$, no $\bar\xi\Xi\xi$, no
@@ -138,7 +138,7 @@ propagator, and it is the parent's check.
 | fermion propagator | $i\varepsilon\!\cdot\!\gamma k/k^{2}$ | $f$; spinor | $\delta_{ff'}$ |
 | three-gauge vertex | $g_{4}f_{abc}[(k_{1}-k_{2})_{\kappa}g_{\imath\jmath}+\text{cyc}]$ | $a,b,c$; $\imath,\jmath,\kappa$ | $f_{abc}$ |
 | four-gauge vertex | $-ig_{4}^{2}[f_{abe}f_{cde}(g_{\imath\kappa}g_{\jmath\lambda}-g_{\imath\lambda}g_{\jmath\kappa})+\text{perm}]$ | $a,b,c,d$; four | $f_{abe}f_{cde}$ |
-| fermion–gauge vertex | $-ig_{4}\gamma_{\imath}t_{a}$ | $a$; spinor pair | $t_{a}$ |
+| fermion–gauge vertex | $g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$ | $a$; spinor pair | $t_{a}$ |
 
 **The table's two properties.** Every entry carries exactly one power of $g_{4}$ per vertex and none per
 propagator, so a diagram's coupling is $g_{4}^{V}$ with $V$ the number of vertices. And every entry's colour
@@ -166,7 +166,7 @@ supplied a third, zero-helicity external state and would have made the all-plus 
 through $\Xi$-exchange. The case's cleaner helicity structure is the scalar's absence read in the amplitudes.
 
 **The fermion's part.** The massless fermion's two helicities are the two chiralities, and the vertex
-$\gamma_{\imath}t_{a}$ preserves the chirality in the massless limit. The case's four Dirac fields therefore
+$L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$ preserves the chirality in the massless limit. The case's four Dirac fields therefore
 contribute four independent helicity pairs and no chirality mixing.
 
 **The check the structure permits.** A helicity amplitude is a function of the spinor products $\langle ij\rangle$
@@ -273,7 +273,7 @@ literature.
 | --- | --- |
 | $V^{abc}_{\imath\jmath\kappa}$ | the three-gauge vertex, $g_{4}f_{abc}$ times momenta |
 | $V^{abcd}_{\imath\jmath\kappa\lambda}$ | the four-gauge vertex, $g_{4}^{2}$ times two brackets |
-| $V^{a}_{\imath}$ | $-ig_{4}\gamma_{\imath}t_{a}$, the fermion–gauge vertex |
+| $V^{a}_{\imath}$ | $g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$, the fermion–gauge vertex |
 | $C_{A}=4$, $C_{F}=15/8$ | the two Casimirs the amplitudes use |
 | $32/15$ | $C_{A}/C_{F}$, the self-coupling's excess |
 

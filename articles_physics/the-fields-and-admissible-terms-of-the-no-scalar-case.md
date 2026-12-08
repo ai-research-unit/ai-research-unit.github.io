@@ -175,7 +175,7 @@ count is the field list's; the state count is the spectrum's; and the two differ
 second carries a product of two structure constants and no derivative. The eighty nonzero brackets of the
 hundred and five pairs are the whole of the dynamics of these two vertices, and they are the parent's.
 
-**From the fermion kinetic term.** $\bar\xi A\xi$, with the vertex $-ig_{4}\gamma_{\imath}t_{a}$ in the quartet
+**From the fermion kinetic term.** $\bar\xi A\xi$, with the vertex $g_{4}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$ in the quartet
 basis. The fifteen generators are read on the sixteen-dimensional space of two quartets, and the vertex is
 block-diagonal in the two copies, with $t_{a}$ on $\mathbf4$ and $-t_{a}^{*}$ on $\bar{\mathbf4}$.
 

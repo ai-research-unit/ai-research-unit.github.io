@@ -79,7 +79,7 @@ $$
 Its equation is
 
 $$
-(i\gamma_\mu\partial_\mu-m_e)\psi_e=0,
+(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_e)\psi_e=0,
 $$
 
 with the chiral split at $m_e=0$. Its propagator is $i/(\gamma p-m_e+i\epsilon)$. Its ledger is two rows (the kinetic

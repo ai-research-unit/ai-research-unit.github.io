@@ -22,7 +22,7 @@ classical corner is not the Dirac theory with the loop switched off; it is the D
 
 $$
 \boxed{\;
-\bigl(i\gamma_\mu\partial_\mu+e\gamma_\mu A_\mu-m\bigr)\psi=0
+\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}+i e\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}-m\bigr)\psi=0
 \ \text{with}\ \psi\in\mathbb{C}^{4},
 \qquad
 \sigma_{\mathrm{pair}}\propto\alpha^{2}\ \text{deleted},
@@ -38,7 +38,7 @@ what the four-component object keeps when the loop is removed.
 
 **Standing.** The density is the fixed one, with $D_\mu=\partial_\mu+ieA_\mu Q_f$, and the Dirac field is one
 four-component complex spinor per charged species. The charge conjugation matrix $C$ satisfies
-$C\gamma_\mu^{\mathrm T}C^{-1}=-\gamma_\mu$, and the mass term is the only structure that mixes the two chiral
+$C\bigl(L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\bigr)^{\mathsf T}C^{-1}=-L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$, and the mass term is the only structure that mixes the two chiral
 halves. The pair threshold is $2m_e=3.340\times10^{-23}$, and the field at which the deleted production would become
 fast is $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, or $E_{\mathrm c}=B_{\mathrm c}=5.12\times10^{-44}$.
 
@@ -98,7 +98,7 @@ resolution is the promotion's.
 The field equation is the Dirac equation in the fixed external field,
 
 $$
-\bigl(i\gamma_\mu\partial_\mu+e\gamma_\mu A_\mu-m\bigr)\psi=0 ,
+\bigl(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}+i e\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}-m\bigr)\psi=0 ,
 $$
 
 and it is first order, so the initial data are four complex functions on a spacelike surface, subject to no

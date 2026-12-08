@@ -8,7 +8,7 @@
 **The claim.** The angle $\theta_W$ is not a third coupling. It is the one angle by which the two neutral connections must be rotated to make the photon couple as pure electric charge, and once it is so defined the $Z$ coupling follows with no further freedom:
 
 $$
-\mathcal{L}_Z=\frac{g}{\cos\theta_W}\sum_{f,\imath}\varepsilon_{\imath} Z_{\imath}\bar f\gamma_{\imath}\Big[\big(T_{3f}-Q_f\sin^2\theta_W\big)P_L-Q_f\sin^2\theta_W\,P_R\Big]f .
+\mathcal{L}_Z=\frac{g}{\cos\theta_W}\sum_{f,\imath}\varepsilon_{\imath} Z_{\imath}\,i\bar fL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\Big[\big(T_{3f}-Q_f\sin^2\theta_W\big)P_L-Q_f\sin^2\theta_W\,P_R\Big]f .
 $$
 
 **The answer.**
@@ -128,7 +128,7 @@ which is the standard form, and the combination $e/(\sin\theta_W\cos\theta_W)$ i
 The chiral decomposition. Because $T_3$ acts only on left-handed fields and $Q$ acts on both, the bracket separates by chirality:
 
 $$
-J_{3,\imath}-\sin^2\theta_WJ_{Q,\imath}=\sum_f\bar f\gamma_{\imath}\Big[\big(T_{3f}-Q_f\sin^2\theta_W\big)P_L-Q_f\sin^2\theta_WP_R\Big]f ,
+J_{3,\imath}-\sin^2\theta_WJ_{Q,\imath}=\sum_f i\bar fL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\Big[\big(T_{3f}-Q_f\sin^2\theta_W\big)P_L-Q_f\sin^2\theta_WP_R\Big]f ,
 \qquad
 P_{L,R}=\tfrac12\left(1\mp\gamma_{5}\right).
 $$
@@ -199,7 +199,7 @@ The effective Lagrangian. With the table's couplings,
 $$
 \mathcal{L}_{\mathrm{eff},\mathrm{NC}}=-\frac{4G_F}{\sqrt2}\sum_{f,f'}J_{Z,\imath,f}J_{Z,\imath,f'} ,
 \qquad
-J_{Z,\imath,f}=\bar f\gamma_{\imath}\left(g_{Vf}+g_{Af}\gamma_{5}\right)f ,
+J_{Z,\imath,f}=\bar f\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\left(g_{Vf}-i g_{Af}R_{\vec e_{z}}\right)f ,
 $$
 
 and every low-energy neutral-current experiment is a measurement of a product of these couplings.

@@ -34,7 +34,7 @@ sections cite row by row.
 $$
 \begin{aligned}
 \mathcal L_{\mu_{\Xi}=\mu_{s}=0}={}&-\tfrac14\operatorname{tr}F_{\mu\nu}F^{\mu\nu}
-+\bar\xi\,iD\!\!\!/\,\xi
++\bar\xi\,\mathbf{D}\xi
 +\operatorname{tr}\bigl(D_{\mu}\Xi\bigr)^{2}\\
 &-\lambda_{1}\operatorname{tr}\Xi^{4}-\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
 -\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}

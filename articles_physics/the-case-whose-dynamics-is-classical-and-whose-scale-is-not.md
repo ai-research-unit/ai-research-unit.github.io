@@ -113,7 +113,7 @@ add to it.
 
 | corpus article | the equation | what a loop would add |
 | --- | --- | --- |
-| *The Solutions* | $D_{\imath}F^{\imath\jmath}=0$ and $\gamma^{\imath}D_{\imath}\xi=0$ | the running of $g_{4}$ inside $D_{\imath}$ |
+| *The Solutions* | $D_{\imath}F^{\imath\jmath}=0$ and $\mathbf{D}\xi=0$ | the running of $g_{4}$ inside $D_{\imath}$ |
 | *The Force* | the Wong pair for $p_{\imath}$ and $Q_{a}$ | the charge's renormalisation, a two-loop statement |
 | *The Fluid* | the sourced Gauss law and the vorticity transport | the current's anomalous divergence |
 | *The Diagram* | the three vertex types and their propagators | the loop corrections those vertices carry |

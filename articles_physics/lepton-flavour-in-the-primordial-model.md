@@ -23,7 +23,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The operator.** Integrating out the sextet at tree level gives one four-fermion operator per chirality:
 
 $$
-\frac{g_4^{2}}{2M_X^{2}}\Bigl[\sum_{\imath}\varepsilon_{\imath}(\bar q\,\gamma_{\imath}P_L\ell)(\bar q'\,\gamma_{\imath}P_L\ell')+(L\to R)\Bigr].
+\frac{g_4^{2}}{2M_X^{2}}\Bigl[\sum_{\imath}\varepsilon_{\imath}(\bar q\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}P_L\ell)(\bar q'\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}P_L\ell')+(L\to R)\Bigr].
 $$
 
 One coupling, so the two chiralities come with equal coefficients, and that equality is exact here: the quartet and the conjugate quartet are made local by the same $g_4$. **There is no $LR$ term**, because an $LR$ term would need a scalar that carries both chiralities, and $Ξ$ couples $\bar\xi\xi$ and not $\bar\xi\xi$ of the same chirality.
@@ -97,7 +97,7 @@ The four powers are the part that does not depend on the assumption. The rate fa
 **The selection rule.** For a pseudoscalar meson only the axial part of the operator acts, because the vector matrix element vanishes by parity:
 
 $$
-\langle0\rvert\bar d\gamma_{\imath}s\lvert K^{0}\rangle=0 .
+\langle0\rvert i\bar dL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}s\lvert K^{0}\rangle=0 .
 $$
 
 So the $K_L$ channel is the one that exists and the $K_S$ channel is suppressed by $|\epsilon_K|^{2}\sim10^{-20}$, which is a statement about the operator's Lorentz structure and not about its coefficient.

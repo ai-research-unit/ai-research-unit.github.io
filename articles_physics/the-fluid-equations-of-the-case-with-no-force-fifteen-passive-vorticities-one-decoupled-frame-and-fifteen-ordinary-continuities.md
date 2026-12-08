@@ -250,7 +250,7 @@ The proof, and it has to come from the matter sector. At $g_{4}=0$ the covariant
 | current | expression | divergence | closes? |
 |---|---|---|---|
 | scalar | $j_{\mathrm{sc},a}=2i\operatorname{tr}\bigl((\partial_{\imath}\Xi)[t_{a},\Xi]\bigr)$ | $2i\operatorname{tr}\bigl((\Box\Xi)[t_{a},\Xi]\bigr)+$ cyclic | yes, on shell, for any invariant $V$ |
-| fermion | $\bar\xi\gamma_{\imath}t_{a}\xi$ | $\propto\bar\xi\,[\mathbb M(\Xi),t_{a}]\,\xi$ | only if $[\mathbb M,t_{a}]=0$ |
+| fermion | $i\bar\xiiL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}\xi$ | $\propto\bar\xi\,[\mathbb M(\Xi),t_{a}]\,\xi$ | only if $[\mathbb M,t_{a}]=0$ |
 
 The scalar row, in full. The cyclic term vanishes by cyclicity of the trace; the first term vanishes **on shell**, because $\Box\Xi=-\tfrac12\nabla_{\Xi}V$ and $\nabla_{\Xi}V$ is a polynomial in $\Xi$ — the potential is built from the invariants $\operatorname{tr}\Xi^{n}$ — so it commutes with $\Xi$ and the trace of its commutator is zero. The fifteen scalar charges close exactly, for any potential the census admits, and the invariance of the potential under $\Xi\mapsto U\Xi U^{\dagger}$ is the whole of the reason.
 

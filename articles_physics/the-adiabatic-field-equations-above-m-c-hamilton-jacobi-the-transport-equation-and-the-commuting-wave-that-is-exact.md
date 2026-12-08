@@ -71,7 +71,7 @@ For the general matrix the phase equation is sixteen equations and not one, beca
 The equation, the substitution, and the two orders.
 
 $$
-\bigl(iD\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0,
+\bigl(\mathbf{D}+\mathbb M(\Xi)\bigr)\xi=0,
 \qquad
 \xi=u\,e^{iS},
 \qquad

@@ -20,7 +20,7 @@ What the article does not do. It does not compute a loop, it does not compute a 
 The vertices, restated so the diagrams can be read without turning back.
 
 $$
-\Gamma_{a,\imath}=-ig_{4}\gamma_{\imath}\bigl(t_{a}\otimes\mathbb{1}_{2}\bigr),
+\Gamma_{a,\imath}=g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigl(t_{a}\otimes\mathbb{1}_{2}\bigr),
 $$
 
 with $t_{a}$ the normalised generator of [the rules article](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html)'s normalisation section, and the heavy propagator in the limit $k^{2}\ll M_X^{2}$
@@ -51,7 +51,7 @@ The group factor is one, and the corpus says so with a reason. The quark legs co
 The amplitude, and its shape.
 
 $$
-i\mathcal{M}=i\,\frac{g_4^{2}}{2M_X^{2}}\Bigl[\sum_{\imath}\varepsilon_{\imath}(\bar q\,\gamma_{\imath}P_L\ell)(\bar q'\,\gamma_{\imath}P_L\ell')+(L\to R)\Bigr],
+i\mathcal{M}=i\,\frac{g_4^{2}}{2M_X^{2}}\Bigl[\sum_{\imath}\varepsilon_{\imath}(\bar q\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}P_L\ell)(\bar q'\,iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}P_L\ell')+(L\to R)\Bigr],
 $$
 
 with the factor $\tfrac12$ carried in the corpus's operator; it is not a sum over the triplet index, and the sum over the triplet index was disposed of in the paragraph above. The $V-A$ at each vertex is the model's: the left-handed block couples $P_{L}$, the right-handed block $P_{R}$, and both appear because both chiralities of the mixed plane exist. The operator is the one the corpus prints in [the lepton-flavour article](lepton-flavour-in-the-primordial-model.html), and the $L\to R$ line is not an afterthought: it is the second of the two planes of the pair.

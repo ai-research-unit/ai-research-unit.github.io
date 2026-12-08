@@ -42,7 +42,7 @@ $$
 \mathcal{L}_{\mathrm{conn}}&={}-\tfrac14\,\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath},
 \qquad F_{\imath\jmath}=\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}
 &&\text{one prototype connection}\\[2pt]
-\mathcal{L}_{\mathrm{Weyl}}&={}\bar\xi\,\Bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}\Bigr)\xi
+\mathcal{L}_{\mathrm{Weyl}}&={}\bar\xi\,\Bigl(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\partial_{\imath}\Bigr)\xi
 &&\text{one prototype Weyl field}\\[2pt]
 \mathcal{L}_{\Xi}&={}\sum_{\imath}\varepsilon_{\imath}\operatorname{tr}\bigl(\partial_{\imath}\Xi\bigr)^{\dagger}\bigl(\partial_{\imath}\Xi\bigr)
 -\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}
@@ -86,7 +86,7 @@ This is the simplification, and it is a collapse rather than a deletion. The ele
 | as written above VR | at $g_{4}=0$ |
 |---|---|
 | $-\tfrac14\sum_{a=1}^{15}F_{a}^{2}$ with $F=\mathrm{d}A+g_{4}[A,A]$ | $15\times\bigl(-\tfrac14F^{2}\bigr)$, one prototype |
-| $\sum_{f=1}^{8}\bar\xi_{f}\,i\partial\!\!\!/\xi_{f}$ with $D=\partial-ig_{4}A$ | $16\times\bigl(\bar\xi\,i\partial\!\!\!/\xi\bigr)$, one prototype |
+| $\sum_{f=1}^{8}\bar\xi_{f}\,\mathbf{D}_{\partial}xi_{f}$ with $D=\partial-ig_{4}A$ | $16\times\bigl(\bar\xi\,\mathbf{D}_{\partial}xi\bigr)$, one prototype |
 | rows $4$–$9$, the masses and quartics | $\mathcal{L}_{\Xi}$, unchanged, six constants |
 | rows $10$, $11$, the two Yukawa structures | $\mathcal{L}_{Y}$, unchanged, eight constants |
 | *aux:* $-\tfrac{1}{2\zeta}\sum_{a}(\partial\!\cdot\!A_{a})^{2}$ | $15\,\mathcal{L}_{\mathrm{gf}}$, one fixing |
@@ -114,7 +114,7 @@ Fourth, the connection sector factorises, and this is the real simplification. B
 $$
 Z=\Bigl[Z_{\mathrm{conn}}\Bigr]^{15}\int\!\mathcal{D}\Xi\;e^{\,i\!\int\mathcal{L}_{\Xi}}\;\det M(\Xi),
 \qquad
-M(\Xi)=\Bigl[i\partial\!\!\!/+y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\Bigr].
+M(\Xi)=\Bigl[\mathbf{D}_{\partial}+y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\Bigr].
 $$
 
 What factorises is the connection sector and the free part of the fermion sector. What does not factorise is the Yukawa coupling, and this is the one place where the case resists the collapse: $\mathcal{L}_{Y}$ still couples the Weyl fields bilinearly to $\Xi$, so the determinant $M(\Xi)$ is field-dependent and the scalar integral is not the scalar sector's own. What the collapse buys is narrower and exact:
@@ -266,7 +266,7 @@ The simplification is a collapse and a factorisation. A multiplicity is the hone
 The gauge sector then factorises and the fermion sector does not. The fifteen connections leave the path integral as a constant, and the Weyl fields can be integrated out exactly in the presence of $\Xi$, **leaving a field-dependent Yukawa determinant**:
 
 $$
-Z=\Bigl[Z_{\mathrm{conn}}\Bigr]^{15}\int\!\mathcal{D}\Xi\;e^{\,i\!\int\mathcal{L}_{\Xi}}\;\det\bigl[i\partial\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr].
+Z=\Bigl[Z_{\mathrm{conn}}\Bigr]^{15}\int\!\mathcal{D}\Xi\;e^{\,i\!\int\mathcal{L}_{\Xi}}\;\det\bigl[\mathbf{D}_{\partial}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr].
 $$
 
 So there are no ghost loops, no gauge-fixing dependence and no running of a gauge coupling — because there is no gauge coupling — but the Yukawa coupling remains and the scalar integral is not the scalar sector's own. The only interactions left are the quartic and the Yukawa, both written without a derivative, so every vertex is momentum-independent and momentum lives only in the propagators.

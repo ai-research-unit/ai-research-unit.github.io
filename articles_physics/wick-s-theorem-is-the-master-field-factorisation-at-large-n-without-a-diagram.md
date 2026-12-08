@@ -102,7 +102,7 @@ function is $G$ itself, and every higher correlator is a product of $G$'s.
 identical blocks. A singlet source couples to the trace, and the trace of a block-diagonal inverse is the sum of the
 blocks' inverses: the singlet's two-point function is three times the one-colour one.
 
-**The mode structure.** In momentum space the inverse is $p^{2}-m^{2}$ for the scalar and $\gamma_\mu p_\mu-m$ for
+**The mode structure.** In momentum space the inverse is $p^{2}-m^{2}$ for the scalar and $i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m$ for
 each Dirac row. The inverse is diagonal in mode number, so factorisation is the statement that distinct modes do not
 mix. The operator that would mix them is a vertex.
 

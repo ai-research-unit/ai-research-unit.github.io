@@ -16,14 +16,14 @@ every squared amplitude right, which is the worst possible failure mode: the tot
 The conventions are stated once, here, and every amplitude below uses them.
 
 **The convention, in one line.** Momenta incoming at every vertex; $D_{\imath}=\partial_{\imath}-ig_sG_{a,\imath}T_a$;
-the quark–gluon vertex therefore carries $-ig_s\varepsilon_{\imath}\gamma_{\imath} T_a$.
+the quark–gluon vertex therefore carries $g_s\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} T_a$.
 
 ## The Three Propagators
 
 | Line | Factor |
 |---|---|
 | Gluon | $\dfrac{-i\delta_{ab}}{k^2+i\epsilon}\Big[\delta_{\imath\jmath}-(1-\zeta)\dfrac{k_{\imath} k_{\jmath}}{k^2}\Big]$ |
-| Quark | $\dfrac{i\,(m_f-\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} k_{\imath})_{ij}}{k^2-m_f^2+i\epsilon}$ |
+| Quark | $\dfrac{i\,(m_f-i\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} k_{\imath})_{ij}}{k^2-m_f^2+i\epsilon}$ |
 | Ghost | $\dfrac{i\,\delta_{ab}}{k^2+i\epsilon}$ |
 
 **What each carries.** The gluon carries an adjoint pair and the gauge parameter; the $\zeta$-dependent piece cancels
@@ -38,7 +38,7 @@ negative backward, which is the statement that the vacuum is empty of excitation
 
 | Vertex | Group factor | Lorentz structure |
 |---|---|---|
-| Quark–gluon | $T_{a,ij}$ | $-ig_s\varepsilon_{\imath}\gamma_{\imath}$ |
+| Quark–gluon | $T_{a,ij}$ | $g_s\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ |
 | Three-gluon | $g_sf_{abc}$ | $(p_1-p_2)_\rho\delta_{\imath\jmath}+(p_2-p_3)_{\imath}\delta_{\jmath\rho}+(p_3-p_1)_{\jmath}\delta_{\rho\imath}$ |
 | Four-gluon | $-ig_s^2$ times the structure-constant combination | $\delta_{\imath\rho}\delta_{\jmath\sigma}-\delta_{\imath\sigma}\delta_{\jmath\rho}$ with the two permutations |
 | Ghost–gluon | $-g_sf_{abc}$ | $p_{\imath}$, with $p$ the momentum of the incoming antighost |
@@ -128,7 +128,7 @@ generators, which is the statement that the quadratic part has a colour-diagonal
 **The quark.**
 
 $$
-S^{ij}_f(k)=\frac{i\delta^{ij}}{\slashed k-m_f+i\epsilon},
+S^{ij}_f(k)=\frac{i\delta^{ij}}{i\sum_{\mu}k_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}-m_f+i\epsilon},
 $$
 
 with the triplet index carried by $\delta^{ij}$ and the flavour by $m_f$. One propagator per flavour, and the six

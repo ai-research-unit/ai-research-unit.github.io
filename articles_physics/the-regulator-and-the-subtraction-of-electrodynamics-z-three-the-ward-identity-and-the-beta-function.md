@@ -113,7 +113,7 @@ returns the same coefficient $\alpha/3\pi$ and a different bookkeeping of what t
 |---|---|---|
 | cutoff | $1-\dfrac{\alpha}{3\pi}\ln\dfrac{\Lambda^{2}}{m^{2}}$ | breaks gauge invariance; the quadratic piece $\propto\Lambda^{2}/m^{2}$ is gauge-dependent and would carry a photon mass |
 | Pauli–Villars | $1-\dfrac{\alpha}{3\pi}\ln\dfrac{M^{2}}{m^{2}}$ | a heavy ghost with wrong-sign metric; unitarity only below $M$ |
-| dimensional | $1-\dfrac{\alpha}{3\pi}\dfrac{1}{\bar\epsilon}$, $\bar\epsilon^{-1}=\dfrac{2}{4-d}-\gamma_{\mathrm E}+\ln4\pi$ | the quadratic piece vanishes identically, and $\gamma_5$ needs a prescription that keeps the axial Ward identity |
+| dimensional | $1-\dfrac{\alpha}{3\pi}\dfrac{1}{\bar\epsilon}$, $\bar\epsilon^{-1}=\dfrac{2}{4-d}-\gamma_{\mathrm E}+\ln4\pi$ | the quadratic piece vanishes identically, and $-iR_{\vec e_z}$ needs a prescription that keeps the axial Ward identity |
 
 **The dictionary.** The three agree because a logarithm is a logarithm: $\ln(\Lambda^{2}/m^{2})$,
 $\ln(M^{2}/m^{2})$ and $\bar\epsilon^{-1}$ differ by constants and by the scale at which the finite part is quoted, and

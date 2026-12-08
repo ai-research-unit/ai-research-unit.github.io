@@ -43,7 +43,7 @@ $$
 k_{\mu}\Gamma^{\mu}(p+k,p)=S_{F}^{-1}(p+k)-S_{F}^{-1}(p),
 $$
 
-with $S_{F}^{-1}(p)=i p\!\!\!/\,+y\Xi_{0}$ in the case. The right-hand side is the difference of two inverse propagators, so the mass term cancels in the difference: $y\Xi_{0}-y\Xi_{0}=0$. The identity is satisfied with the case's propagator for the same reason it is satisfied with the parent's — the mass term is momentum-independent and cancels.
+with $S_{F}^{-1}(p)=y\Xi_{0}-\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ in the case. The right-hand side is the difference of two inverse propagators, so the mass term cancels in the difference: $y\Xi_{0}-y\Xi_{0}=0$. The identity is satisfied with the case's propagator for the same reason it is satisfied with the parent's — the mass term is momentum-independent and cancels.
 
 **The scalar's identity.** The gauge variation of the Yukawa term produces the commutator structure that the $A\Xi\Xi$ vertex supplies. In the case the vertex is $[t_{a},\Xi_{0}]$, and since $[t_{a},\mathbb 1]=0$ this is $[t_{a},\Xi]$. So the identity's two sides are the parent's, with the trace direction simply absent from both.
 

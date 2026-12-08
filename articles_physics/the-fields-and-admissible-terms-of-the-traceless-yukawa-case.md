@@ -119,7 +119,7 @@ The ten rows the case keeps, with their coefficients:
 | row | term | coefficient |
 | --- | --- | --- |
 | $1$ | $-\tfrac14\sum F_{a,\imath\jmath}F_{a,\imath\jmath}$ | $1$ |
-| $2$ | $\sum_{f}\bar\xi_{f}\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}$ | $1$ |
+| $2$ | $\sum_{f}\bar\xi_{f}\bigl(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\bigr)\xi_{f}$ | $1$ |
 | $3$ | $\operatorname{tr}(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)$ | $1$ |
 | $4$ | $\mu_{\Xi}\operatorname{tr}\Xi^{2}$ | $\mu_{\Xi}$ |
 | $5$ | $\mu_{s}(\operatorname{tr}\Xi)^{2}$ | $\mu_{s}$ |

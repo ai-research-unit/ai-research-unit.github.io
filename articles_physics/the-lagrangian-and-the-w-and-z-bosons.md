@@ -181,9 +181,9 @@ The abelian formula is the same formula. The corpus's charged-scalar formula $M_
 The currents of the global group. Before making local, the action is invariant under constant $SU(2)_L\times\mathrm{U}(1)_Y$, and the Noether currents are
 
 $$
-J_{a,\imath}=\frac{g}{2}\,\omicron_{\mathrm{hgs}}^{\dagger}\tau_{a} i\!\overleftrightarrow{D_{\imath}}\omicron_{\mathrm{hgs}}+\barΞ_{\mathrm{wfn}}\gamma_{\imath}\tau_{a}Ξ_{\mathrm{wfn}} ,
+J_{a,\imath}=\frac{g}{2}\,\omicron_{\mathrm{hgs}}^{\dagger}\tau_{a} i\!\overleftrightarrow{D_{\imath}}\omicron_{\mathrm{hgs}}+i\barΞ_{\mathrm{wfn}}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\tau_{a}Ξ_{\mathrm{wfn}} ,
 \qquad
-J_{Y,\imath}=g_{\mathrm Y}\,Y_{\mathrm{hch}}\,\omicron_{\mathrm{hgs}}^{\dagger}i\!\overleftrightarrow{D_{\imath}}\omicron_{\mathrm{hgs}}+\barΞ_{\mathrm{wfn}}\gamma_{\imath} YΞ_{\mathrm{wfn}} ,
+J_{Y,\imath}=g_{\mathrm Y}\,Y_{\mathrm{hch}}\,\omicron_{\mathrm{hgs}}^{\dagger}i\!\overleftrightarrow{D_{\imath}}\omicron_{\mathrm{hgs}}+i\barΞ_{\mathrm{wfn}}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} YΞ_{\mathrm{wfn}} ,
 $$
 
 which are exactly the sources in the equations of motion. The identification of the two is not a coincidence: it is the statement that making local a global symmetry makes its Noether current the source of the connection, and it is the reason the variation with respect to the connection and the Noether construction give the same object.

@@ -277,7 +277,7 @@ same $ϙ^{2}$, which is the statement that the annihilation and the scattering u
 
 ## What Crossing Does Not Do
 
-It does not change the coupling. The vertex is the same $-iϙ\gamma_\mu$ in every region, and the residue of
+It does not change the coupling. The vertex is the same $ϙiL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ in every region, and the residue of
 every photon pole is the same $ϙ^{2}$; the two amplitudes at a crossed pair of points differ by kinematics, not
 by a coupling.
 

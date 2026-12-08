@@ -63,7 +63,7 @@ The first and the sixth rows own the section. The first defines the operator and
 
 **The characteristic set.** The symbol of the gradient is $S(\xi)=\sum_{\imath}\xi_{\imath}\mathsf M_2(e_{\imath})$, and $\det S(\xi)=\sum_{\imath}\xi_{\imath}^{2}=N(\xi)$. The characteristic set is the zero-divisor cone, so the operator is elliptic at a real covector exactly when the covector is not null.
 
-**The root.** $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ has no first-order root by left multiplication alone. The root exists in the operator algebra of the regular module, $\mathsf D^{2}=\Box_\Phi I$, and a shift by the pseudoscalar gives $\mathsf D_{\imath}=\mathsf D+\varkappa\gamma_5$ with $\varkappa^{2}=-\eta$ and $\det\mathsf D_{\imath}=(\Box_\Phi-\eta)^{2}$.
+**The root.** $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ has no first-order root by left multiplication alone. The root exists in the operator algebra of the regular module, $\mathsf D^{2}=\Box_\Phi I$, and a shift by the pseudoscalar gives $\mathsf D_{\imath}=\mathsf D+-i\varkappa R_{\vec e_z}$ with $\varkappa^{2}=-\eta$ and $\det\mathsf D_{\imath}=(\Box_\Phi-\eta)^{2}$.
 
 **The regular field.** $\tilde\nabla_\Phi\tilde\Xi=0$ is four equations in the four components. Left and right regularity differ only in the sign of the curl term. Every regular field is harmonic, hence real-analytic, and satisfies the mean value property.
 
@@ -133,7 +133,7 @@ $$
 
 a minus on the time term and a plus on the three space terms.
 
-There is no root inside the algebra. A first-order operator $D$ with $D^{2}=\Box_\Phi I$ cannot be built from the four units alone. The algebra is four-dimensional over $\mathbb{C}$, and the attempt fails at the fourth generator: three of them exist inside $\mathbb{B}$, namely $i\vec e_x$, $i\vec e_y$, $i\vec e_z$, which square to $e_t$ and anticommute in pairs, and the fourth has no left multiplication to supply it. The obstruction is the dimension of the minimal module: the Clifford relation $\{\gamma_{\imath},\gamma_{\jmath}\}=2\delta_{\imath\jmath}I$ needs a carrier of complex dimension four, while a minimal left ideal of $\mathbb{B}$ has complex dimension two.
+There is no root inside the algebra. A first-order operator $D$ with $D^{2}=\Box_\Phi I$ cannot be built from the four units alone. The algebra is four-dimensional over $\mathbb{C}$, and the attempt fails at the fourth generator: three of them exist inside $\mathbb{B}$, namely $i\vec e_x$, $i\vec e_y$, $i\vec e_z$, which square to $e_t$ and anticommute in pairs, and the fourth has no left multiplication to supply it. The obstruction is the dimension of the minimal module: the Clifford relation $\{iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\}=2\delta_{\imath\jmath}$ needs a carrier of complex dimension four, while a minimal left ideal of $\mathbb{B}$ has complex dimension two.
 
 **What does work.** The root exists in the operator algebra of the regular module, $\operatorname{End}(\mathbb{B})\cong M_4(\mathbb{C})$. The two minimal left ideals $S_{\pm}=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ are exchanged by an element $u$ with $u^{2}=e_t$, the grading $G=R_{\tilde\Pi_{\mathrm{id},+}}-R_{\tilde\Pi_{\mathrm{id},-}}$ anticommutes with $R_u$, and the two-sided generators
 
@@ -146,7 +146,7 @@ satisfy the Clifford relation. The resulting operator $\mathsf D$ is two-sided, 
 The shift, and the mass. A parameter is introduced by adding the pseudoscalar,
 
 $$
-\mathsf D_{\imath}=\mathsf D+\varkappa\gamma_5,\qquad \varkappa^{2}=-\eta,\qquad
+\mathsf D_{\imath}=\mathsf D+-i\varkappa R_{\vec e_z},\qquad \varkappa^{2}=-\eta,\qquad
 \det\mathsf D_{\imath}=(\Box_\Phi-\eta)^{2},
 $$
 
@@ -375,7 +375,7 @@ with the parity-matched lattice $\ker\exp\cap\mathbb{C}[\tilde Q]=\{\pi im\,e_t+
 
 ### III.1.c — The Root Is the Propagation
 
-**The object.** A first-order operator $\mathsf D$ with $\mathsf D^{2}=\Box_\Phi I$, and its shifted form $\mathsf D_{\imath}=\mathsf D+\varkappa\gamma_5$ with $\det\mathsf D_{\imath}=(\Box_\Phi-\eta)^{2}$.
+**The object.** A first-order operator $\mathsf D$ with $\mathsf D^{2}=\Box_\Phi I$, and its shifted form $\mathsf D_{\imath}=\mathsf D+-i\varkappa R_{\vec e_z}$ with $\det\mathsf D_{\imath}=(\Box_\Phi-\eta)^{2}$.
 
 **The warrant.** No root exists by left multiplication alone, because a minimal left ideal has complex dimension two and the Clifford relation needs four. The root exists in the operator algebra of the regular module, built from the two ideals, the exchange $u$ and the grading $G$, and its shifted form has the chiral rows $D_+Ξ_{\mathrm{wfn},+}=cΞ_{\mathrm{wfn},-}$ and $D_-Ξ_{\mathrm{wfn},-}=-cΞ_{\mathrm{wfn},+}$.
 
@@ -517,8 +517,8 @@ The elementary functions are the flows written out. Every direct function lies i
 | the Cauchy formula | $\tilde\Xi(\tilde R_0)$ | boundary integral minus volume integral against $G_{\mathrm{fn}}$ |
 | the residue | $\mathrm{Res}$ | the boundary integral at an isolated singularity |
 | the first-order root | $\mathsf D$ | two-sided, with $\mathsf D^{2}=\Box_\Phi I$ |
-| the shift | $\varkappa$ | $\mathsf D_{\imath}=\mathsf D+\varkappa\gamma_5$, $\varkappa^{2}=-\eta$ |
-| the pseudoscalar | $\gamma_5$ | the two-sided generator of the chirality |
+| the shift | $\varkappa$ | $\mathsf D_{\imath}=\mathsf D+-i\varkappa R_{\vec e_z}$, $\varkappa^{2}=-\eta$ |
+| the pseudoscalar | $-iR_{\vec e_z}$ | the two-sided generator of the chirality |
 | the chiral halves | $Ξ_{\mathrm{wfn},\pm}$ | the two minimal left ideals $S_\pm=\mathbb{B}\tilde\Pi_{\mathrm{id},\pm}$ |
 | the group of invertibles | $\mathbb{B}^{\times}$ | real dimension $8$ |
 | the norm-one group | $\mathbb{B}^{\times}_1$ | real dimension $6$, centre $\{\pm e_t\}$ |

@@ -266,7 +266,7 @@ and the infinite-volume limit is taken after the variation rather than before it
 
 **Variation.** The field equations are the stationarity conditions of the functional, and a functional is what has
 stationarity conditions. Setting $\delta S=0$ for every $\delta\phi$ vanishing on $\partial\Omega$ gives
-$\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$ and $(i\gamma_{\imath} D_{\imath}-m)\psi=0$.
+$\partial_{\imath} F_{\imath\jmath}=J_{\jmath}$ and $(-\sum_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} D_{\imath}-m)\psi=0$.
 
 **The path integral.** The quantum weight is $\exp(i\theta)=\exp(2\pi iS)$, so the action is the exponent's
 argument. The generating functional is an integral over configurations weighted by it, and no weight can be written

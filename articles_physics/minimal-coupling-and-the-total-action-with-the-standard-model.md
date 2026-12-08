@@ -66,7 +66,7 @@ What blindness does not mean. It does not mean the coupling is uninformative. Th
 | --- | --- | --- | --- | --- |
 | scalar, Higgs | yes | yes | no | $\partial_{\imath}\Xi_{\mathrm{Hig}}$ contracted with $G$; no spin |
 | gauge | yes | twice | no | $F$ is a two-form and needs no connection |
-| fermion | yes | yes | yes | $\gamma_{\imath}$ and $\vec\Gamma_{\imath}$ are not functions of $g$ |
+| fermion | yes | yes | yes | $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ and $\vec\Gamma_{\imath}$ are not functions of $g$ |
 | ghost | yes | yes | no | a scalar with the wrong statistics |
 | gravity | yes | yes | yes | the frame is the variable, not a field on it |
 

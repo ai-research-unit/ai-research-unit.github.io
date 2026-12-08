@@ -108,7 +108,7 @@ $$
 \mathcal L_{\mathrm{free}}=
 -\tfrac14\sum_{a}\varepsilon_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}F_{a,\mu\nu}
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
-+\sum_f\bar{\tilde\Xi}_f\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m_f\bigr)\tilde\Xi_f
++\sum_f\bar{\tilde\Xi}_f\bigl(-\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f\bigr)\tilde\Xi_f
 +M_W^2W_{+,\mu} W^{-\mu}+\tfrac12M_Z^2Z_\mu Z_\mu
 $$
 
@@ -123,7 +123,7 @@ $$
 \qquad
 (\Box+m_h^2)h=0,
 \qquad
-(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}-m_f)\tilde\Xi_f=0 .
+(-\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\tilde\Xi_f=0 .
 $$
 
 The nine massless generators are the eight gluons and the photon; the three massive ones are $W_{\pm}$ and $Z$. Writing a single $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}F_{a,\mu\nu}=0$ over all twelve would hide that split, and the split is the whole content of rows $48$ and $49$: what the Proca mass does to a free equation is the one thing in this sector that the massless formula does not say.

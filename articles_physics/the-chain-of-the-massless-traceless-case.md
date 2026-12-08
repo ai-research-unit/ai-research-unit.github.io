@@ -45,11 +45,11 @@ only difference from the parent's functional is the missing $\mu_{\Xi}$ term ins
 **The fermion integral.** The eight Weyl fields enter quadratically:
 
 $$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
-=\det\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr).
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(\mathbf{D}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
+=\det\bigl(\mathbf{D}+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr).
 $$
 
-At $\Xi=0$ this is $\det(iD\!\!\!/)$, the massless determinant. It is the parent's operator evaluated at the
+At $\Xi=0$ this is $\det(\mathbf{D})$, the massless determinant. It is the parent's operator evaluated at the
 case's background; neither Yukawa row moved, so the fermion step is unchanged in form and its value changes only
 because the background does.
 
@@ -177,7 +177,7 @@ is field-independent, which is the statement that matters.
 
 1. The measures, sources and ghost insertion are the parent's; the only change in $S$ is the missing
    $\mu_{\Xi}\operatorname{tr}\Xi^{2}$.
-2. The fermion determinant is the parent's operator at the case's background; it is $\det(iD\!\!\!/)$ at
+2. The fermion determinant is the parent's operator at the case's background; it is $\det(\mathbf{D})$ at
    $\Xi=0$.
 3. $H(0)=\operatorname{diag}(0,\dots,0,4\mu_{s})$ in the $\mathbf{15}\oplus\mathbf1$ decomposition.
 4. The scalar determinant factorises into fifteen massless factors and one massive factor.

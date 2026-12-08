@@ -62,7 +62,7 @@ The phase is not a massless phase. It has no vector mass and no fermion mass, an
 
 The three counts add to sixty-two. $30+16+16$. The vectors are massless because a mass term for a connection is not invariant, not because the vacuum is far away: $m^{2}A_{\imath}A_{\imath}$ fails the invariance condition here exactly as it fails it below $M_{\mathrm{VR}}$.
 
-One fermion kinetic structure and not two, and the reason is chirality and not a coefficient. A kinetic term with $\gamma_{\imath}\gamma_{5}$ differs from the vector one by $\gamma_{5}$, which acts as $\pm1$ on a Weyl field; so the two are the same row up to a sign on each chirality, and the row counts once.
+One fermion kinetic structure and not two, and the reason is chirality and not a coefficient. A kinetic term with $L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}\vec e_z}$ differs from the vector one by $-iR_{\vec e_z}$, which acts as $\pm1$ on a Weyl field; so the two are the same row up to a sign on each chirality, and the row counts once.
 
 ## The Lagrangian
 
@@ -72,7 +72,7 @@ $$
 \begin{aligned}
 \mathcal{L}={}&
 \underbrace{-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}}_{1}
-\underbrace{{}+\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f}}_{2}
+\underbrace{{}+\sum_{f=1}^{8}\bar\xi_{f}\bigl({\textstyle\sum_{\imath}}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\bigr)\xi_{f}}_{2}
 \underbrace{{}+\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)}_{3}\\[3pt]
 &{}\underbrace{{}-\mu_{\Xi}\operatorname{tr}\Xi^{2}}_{4}
 \underbrace{{}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}}_{5}

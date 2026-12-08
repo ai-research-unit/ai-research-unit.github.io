@@ -54,7 +54,7 @@ Four pieces, and the vertex budget is in the third column.
 
 $$
 \mathcal{L}=-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}
-+\sum_{f}\bar\xi_{f}\Bigl(-i\sum_{\imath}\gamma_{\imath}D_{\imath}\Bigr)\xi_{f}
++\sum_{f}\bar\xi_{f}\Bigl(\sum_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\Bigr)\xi_{f}
 +\operatorname{tr}\bigl(D_{\imath}Ξ\bigr)^{\dagger}\bigl(D_{\imath}Ξ\bigr)-V(Ξ)
 +\mathcal{L}_{\mathrm{gf}}+\mathcal{L}_{\mathrm{gh}}+\mathcal{L}_{\mathrm{Yuk}} .
 $$
@@ -121,7 +121,7 @@ The degeneracy is the statement, and it is exact. All fifteen sit at $k^{2}=0$ b
 
 ## The Vertex List
 
-The vertex is $ig_{4}\gamma_{\imath}(t_{a})_{ij}$ for a fermion in the quartet, and $ig_{4}\gamma_{\imath}(-t_{a}^{\mathsf T})_{ij}$ for one in the conjugate. The matrices $(t_{a})$ are the printed arrays up to the rescaling of the previous section. The list is short because the group is one group: fifteen fields, sixteen fermions, one table.
+The vertex is $-g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}(t_{a})_{ij}$ for a fermion in the quartet, and $+g_{4}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}(t_{a}^{\mathsf T})_{ij}$ for one in the conjugate. The matrices $(t_{a})$ are the printed arrays up to the rescaling of the previous section. The list is short because the group is one group: fifteen fields, sixteen fermions, one table.
 
 The count, and how it is built.
 

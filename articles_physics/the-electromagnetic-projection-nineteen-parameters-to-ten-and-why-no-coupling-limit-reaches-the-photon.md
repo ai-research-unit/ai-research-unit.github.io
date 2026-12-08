@@ -77,8 +77,8 @@ The projection keeps twenty of the forty-nine, and each survivor is a row this c
 $$
 \mathcal L_{\mathrm{em}}
 =\underbrace{-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}}_{2}
-+\underbrace{\sum_{f}\bar{\tilde\Xi}_f\,i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}\partial_{\mu}\tilde\Xi_f}_{13\text{–}21}
--\underbrace{e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi}_{26}
++\underbrace{\sum_{f}\bar{\tilde\Xi}_f\Bigl(-\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}\Bigr)\tilde\Xi_f}_{13\text{–}21}
+-\underbrace{i e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}Q\tilde\Xi}_{26}
 -\underbrace{\sum_{f}m_f\bar{\tilde\Xi}_f\tilde\Xi_f}_{30\text{–}38}
 $$
 
@@ -212,7 +212,7 @@ What the sector cannot do is as informative as what it can. It has no scalar, no
 | $Q$ | the electric charge, $Q=T_3+Y$, the generator of what is kept |
 | $e$ | $g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, bounded by $\min(g,g_{\mathrm Y})$ |
 | row $2$ | the photon's kinetic term, $-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}$ |
-| row $26$ | the abelian vertex, $-e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}A_{\mu}Q\tilde\Xi$ |
+| row $26$ | the abelian vertex, $-i e\,\bar{\tilde\Xi}\sum_{\mu}\varepsilon_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}A_{\mu}Q\tilde\Xi$ |
 | the twenty | rows $2$, $13$–$21$, $26$, $30$–$38$ |
 | $\mathcal L_{\mathrm{em}}$ | the sector's Lagrangian, twenty rows and no scalar |
 

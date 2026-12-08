@@ -30,7 +30,7 @@ three kernels, no mixing between them, and the tree-level connected functional i
 **One integral, three blocks.** The quadratic part of the primordial density is a sum of three terms, one per carrier, and no term pairs two carriers:
 
 $$
-\mathcal{L}^{(2)}=\tfrac12 A_{a}\bigl(\Box\,\delta_{ab}\bigr)A_{b}+\bar\xi_{\alpha}\bigl(i\slashed\partial\bigr)_{\alpha\beta}\xi_{\beta}-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}.
+\mathcal{L}^{(2)}=\tfrac12 A_{a}\bigl(\Box\,\delta_{ab}\bigr)A_{b}+\bar\xi_{\alpha}\bigl(\mathbf{D}_{\partial}\bigr)_{\alpha\beta}\xi_{\beta}-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}.
 $$
 
 The first term is the connection's, with the fifteen generators' Killing form in the trace normalisation the machinery fixes; the second is the eight Weyl fields', one first-order operator each; the third is the scalar's, with two coefficients and not one.

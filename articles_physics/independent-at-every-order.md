@@ -14,7 +14,7 @@ they print, is the difference worth stating?
 **The answer.**
 
 $$
-\boxed{\;\det\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)=F\bigl[\Xi_{0}\bigr],\qquad \partial_{t}F=0\ \text{at fixed }\Xi_{0}\ \text{at every order},\qquad\text{while the other five are unchanged at the order they print: corner 9 is the strongest of the six, not the weakest.}\;}
+\boxed{\;\det\bigl(\mathbf{D}+y\Xi_{0}\bigr)=F\bigl[\Xi_{0}\bigr],\qquad \partial_{t}F=0\ \text{at fixed }\Xi_{0}\ \text{at every order},\qquad\text{while the other five are unchanged at the order they print: corner 9 is the strongest of the six, not the weakest.}\;}
 $$
 
 **The claim.** Corner 9, the homogeneous limit, is the strongest of the six unchanged corners, not the weakest. Its
@@ -83,7 +83,7 @@ expansion small, so its "unchanged" cannot be strengthened — it is unchanged a
 **The functional.** The fermion integral is a determinant, and the determinant's argument is the case's operator:
 
 $$
-\Gamma_{\mathrm{f}}=-i\frac{1}{2\pi}\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
+\Gamma_{\mathrm{f}}=-i\frac{1}{2\pi}\,\operatorname{tr}\ln\bigl(\mathbf{D}+y\Xi_{0}\bigr).
 $$
 
 The only places the scalar enters are the mass insertion $y\Xi_{0}$ and, through the covariant derivative, the
@@ -118,7 +118,7 @@ conclusion.
 
 | where $t$ could enter | the parent | the case |
 | --- | --- | --- |
-| the propagator | $(iD\!\!\!/\,+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1)^{-1}$ | $(iD\!\!\!/\,+y\Xi_{0})^{-1}$ |
+| the propagator | $(\mathbf{D}+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1)^{-1}$ | $(\mathbf{D}+y\Xi_{0})^{-1}$ |
 | the Yukawa vertex | $y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$, whose trace part is $4y't\,\mathbb 1$ | $y\Xi_{0}$, traceless |
 | the gauge vertex | $[t_{a},\Xi]=[t_{a},\Xi_{0}]$, since $[t_{a},\mathbb 1]=0$ | $[t_{a},\Xi_{0}]$ |
 | the counterterms | from the same two- and three-point functions | from the same two- and three-point functions |
@@ -270,7 +270,7 @@ structure's tracelessness as well as the row's deletion, and the article says so
 | $y$, $y'$ | the traceless Yukawa coupling, and the deleted trace one |
 | $\Xi_{0}$, $t$ | the traceless part, and $t=\tfrac14\operatorname{tr}\Xi$ |
 | $D$ | $\operatorname{diag}(-3,1,1,1)$, a direction in field space, not a vacuum expectation value |
-| $\Gamma_{\mathrm{f}}$ | $-i\frac{1}{2\pi}\operatorname{tr}\ln(iD\!\!\!/\,+y\Xi_{0})$, the fermion part of the effective action |
+| $\Gamma_{\mathrm{f}}$ | $-i\frac{1}{2\pi}\operatorname{tr}\ln(\mathbf{D}+y\Xi_{0})$, the fermion part of the effective action |
 | $b_{0}$ | $34/3$, the gauge coupling's one-loop coefficient, unchanged in the case |
 | $\operatorname{tr}(Y^{\dagger}Y)$ | the Yukawa invariant that enters the two-loop coefficient |
 

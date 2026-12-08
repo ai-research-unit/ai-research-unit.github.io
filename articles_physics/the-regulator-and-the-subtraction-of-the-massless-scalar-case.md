@@ -46,7 +46,7 @@ measure of every loop is $\mu^{2\varepsilon}\int d^{d}k/(2\pi)^{d}$.
 | --- | --- | --- | --- |
 | $\det(-D^{2}+H)^{-1/2}$ | $16$ real scalars | nothing | the case's own sector |
 | $\det(\Delta_{1})^{-1/2}\det(\Delta_{\mathrm{gh}})$ | $15$ connections, ghosts | nothing | $g_{4}\neq0$, the parent's |
-| $\det(iD\!\!\!/+M)^{+1}$ | $8$ Weyl fields | nothing | both Yukawa rows present |
+| $\det(\mathbf{D}+M)^{+1}$ | $8$ Weyl fields | nothing | both Yukawa rows present |
 
 Nothing is dropped, and that is the case's statement: with $g_{4}\neq0$ and both Yukawa rows kept, all four
 determinants are present. The one thing the case drops is a *term*, not a field: the two scalar masses, and with

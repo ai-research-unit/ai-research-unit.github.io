@@ -182,7 +182,7 @@ is symmetric, against $\epsilon^{\imath\jmath\rho\sigma}$, which is antisymmetri
 derivative contributes nothing to the variation with the fields fixed on the boundary, so its coefficient is
 unobservable in perturbation theory and is a boundary datum — the $\theta$ angle, and the projection omits it.
 
-**The equations of motion.** $D_{\imath} F_{\imath\jmath}=j_{\jmath}$ and $i\gamma_{\imath} D_{\imath}\psi=m\psi$ remove the
+**The equations of motion.** $D_{\imath} F_{\imath\jmath}=j_{\jmath}$ and $-\sum_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}} D_{\imath}\psi=m\psi$ remove the
 structures that vanish on shell. The count that matters is the on-shell one: two structures differing by a term
 proportional to a field equation describe the same physics, and a complete list is a list of *inequivalent* rows.
 

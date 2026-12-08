@@ -54,7 +54,7 @@ $$
 | structure | coefficient | parent | case |
 | --- | --- | --- | --- |
 | $\operatorname{tr}F^{2}$ | $1/g_{4}^{2}$ | yes | yes |
-| $\bar\xi\,i\!\!\not\!D\xi$ | $Z_{\xi}$ | yes | yes |
+| $\bar\xi\,\mathbf{D}\xi$ | $Z_{\xi}$ | yes | yes |
 | $\operatorname{tr}(D\Xi)^{2}$ | $Z_{\Xi}$ | yes | yes |
 | $\operatorname{tr}\Xi^{2}$ | $\mu_{\Xi}$ | yes | yes |
 | $(\operatorname{tr}\Xi)^{2}$ | $\mu_{s}$ | yes | yes |

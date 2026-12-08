@@ -35,7 +35,7 @@ rather than in a ratio of lengths.
 ## Two Rows, Both Marginal
 
 **The display.** Row $1$ is the curvature square, $-\tfrac14\sum F_{a,\imath\jmath}F_{a,\imath\jmath}$; row $2$ is
-the fermion kinetic term, $\sum_{f}\bar\xi_{f}(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath})\xi_{f}$.
+the fermion kinetic term, $\sum_{f}\bar\xi_{f}(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath})\xi_{f}$.
 Neither has a coefficient with a mass dimension, and neither has an operator dimension other than four.
 
 | row | operator | $d_{\mathrm{op}}$ | $d_{\mathrm{coeff}}$ | kind |

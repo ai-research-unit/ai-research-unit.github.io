@@ -182,7 +182,7 @@ changes is the dictionary between the two.
 $$
 \partial_\mu G^a_{\mu\nu}=0,\qquad
 \partial_\mu F_{\mu\nu}=0,\qquad
-(i\gamma_\mu\partial_\mu-m_f)\psi_f=0,\qquad
+(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\psi_f=0,\qquad
 (\Box+m_h^2)h=0,
 $$
 
@@ -192,7 +192,7 @@ constant: every coefficient is a mass, a derivative or a pure number.
 $$
 \partial_\mu G^a_{\mu\nu}=0,\qquad
 \partial_\mu F_{\mu\nu}=0,\qquad
-(i\gamma_\mu\partial_\mu-m_f)\psi_f=0,\qquad
+(-\sum_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\partial_{\mu}-m_f)\psi_f=0,\qquad
 (\Box+m_h^2)h=0,
 $$
 

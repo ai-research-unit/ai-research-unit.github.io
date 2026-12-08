@@ -51,7 +51,7 @@ Sixteen states, eight fields, and the pair is what makes a mass possible. A Dira
 The current the kinetic term produces.
 
 $$
-j_{\xi,a,\imath}=\sum_{f=1}^{8}\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f},
+j_{\xi,a,\imath}=\sum_{f=1}^{8}\bar\xi_{f}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}\xi_{f},
 $$
 
 a vector current, bilinear in the fields, and the only source of the connection above $M_{\mathrm{VR}}$ apart from the scalar's. Its ordinary divergence is not zero; its covariant divergence is. So no symmetry charge exists in this phase, and the corpus's conserved charges are properties of the residual group below $M_{\mathrm{VR}}$.
@@ -62,7 +62,7 @@ a vector current, bilinear in the fields, and the only source of the connection 
 | --- | --- | --- |
 | $\bar\xi A\xi$ for $\xi\in\mathbf4$ | $15$ | one per generator, per field, summed over the four |
 | $\bar\xi A\xi$ for $\xi\in\bar{\mathbf4}$ | $15$ | the conjugate matrices, the same count |
-| distinct Lorentz structures | $1$ | $\gamma_{\imath}$, no $\sigma_{\imath\jmath}$ at dimension four |
+| distinct Lorentz structures | $1$ | $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, no $\sigma_{\imath\jmath}$ at dimension four |
 
 At dimension four there is no Pauli term and no dipole coupling, because $\bar\xi\sigma_{\imath\jmath}F_{\imath\jmath}\xi$ has dimension five. The kinetic term is therefore minimal and the connection vertex is fixed by the representation alone, with no free coefficient to adjust.
 
@@ -140,7 +140,7 @@ What the Yukawa sector does not fix. $v_{C}$ is fixed by the matching and not by
 | the Weyl count | $\mathbf4\oplus\bar{\mathbf4}$ | $8$ |
 | the state count | $2$ per Weyl | $16$ |
 | the connection vertices per representation | one per generator per field | $15$ |
-| Lorentz structures at dimension four | $\gamma_{\imath}$ only | $1$ |
+| Lorentz structures at dimension four | $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ only | $1$ |
 | the Yukawa singlets | $\bar{\mathbf4}\otimes(\mathbf{15}\oplus\mathbf1)\otimes\mathbf4$ | exactly $1$, from the $\mathbf1$ |
 | the quartet's singlets | $\bar{\mathbf4}\otimes\mathbf4\otimes\mathbf4$ | $0$ |
 | the Yukawa parameters | $4$ real minus $1$ axial rotation | $3$ |

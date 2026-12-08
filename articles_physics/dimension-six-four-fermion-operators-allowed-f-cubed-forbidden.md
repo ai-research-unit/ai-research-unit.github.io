@@ -104,7 +104,7 @@ list's.
 
 The dimension-6 list is the effective theory's second rung, and its emptiness is the corner's structural fact.
 
-**The list at each dimension.** Dimension 4: $F^{2}$ and $\bar\psi(i\not D-m)\psi$. Dimension 5: none (a fermion
+**The list at each dimension.** Dimension 4: $F^{2}$ and $\bar\psi(\mathbf{D}-m)\psi$. Dimension 5: none (a fermion
 bilinear needs a pair). Dimension 6: the four-fermion operators, and the photonic $F^{3}$ which vanishes. Dimension
 7: none for the photonic sector. Dimension 8: the four-photon operators. The list has gaps, and the gaps are
 symmetry's.
@@ -234,7 +234,7 @@ correction is at dimension 8 and the remainder is $(p/m_e)^{4}$.
 
 | dimension | photonic | four-fermion |
 |---|---|---|
-| 4 | $F^{2}$ | $\bar\psi(i\not D-m)\psi$ |
+| 4 | $F^{2}$ | $\bar\psi(\mathbf{D}-m)\psi$ |
 | 6 | none ($F^{3}=0$) | $(\bar\psi\psi)^{2}$, $(i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\mathrm{spt}(\mu)})^{2}$ |
 | 8 | $(F^{2})^{2}$, $(F\tilde F)^{2}$ | — |
 

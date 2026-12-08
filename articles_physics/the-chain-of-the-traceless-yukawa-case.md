@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\det\bigl(iD\!\!\!/\,+y\,\Xi_{0}\bigr)\text{ depends on }\Xi_{0}\text{ only, hence on fifteen components and not on the trace: the trace direction carries no fermion and the fermionic part of the functional is trace-blind.}\;}
+\boxed{\;\det\bigl(\mathbf{D}+y\,\Xi_{0}\bigr)\text{ depends on }\Xi_{0}\text{ only, hence on fifteen components and not on the trace: the trace direction carries no fermion and the fermionic part of the functional is trace-blind.}\;}
 $$
 
 **The two statements.** First, the determinant is a function of $\Xi_{0}$ alone. It is not approximately trace-independent and it is not trace-independent after a truncation: $\Xi_{0}$ is the only place $y$ enters the quadratic form, and $\Xi_{0}$ is annihilated by the trace shift. Second, this does not factorise the whole functional. The scalar potential does depend on $t$, so the trace direction contributes a weight to every $\Xi_{0}$-configuration and not a separate integral.
@@ -33,11 +33,11 @@ The six measures, the source roster and the Faddeev–Popov insertion are the pa
 **The fermion integral.** The eight Weyl fields enter quadratically, so the integral is a determinant:
 
 $$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi\Bigr)
-=\det\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(\mathbf{D}+y\Xi_{0}\bigr)\xi\Bigr)
+=\det\bigl(\mathbf{D}+y\Xi_{0}\bigr).
 $$
 
-**The determinant's argument.** The operator is the parent's with the mass insertion $y\Xi_{0}$. The parent's is $iD\!\!\!/\,+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$; the two differ by the trace term, which the case does not have.
+**The determinant's argument.** The operator is the parent's with the mass insertion $y\Xi_{0}$. The parent's is $\mathbf{D}+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$; the two differ by the trace term, which the case does not have.
 
 ## Why the Determinant Is Trace-Blind
 
@@ -74,7 +74,7 @@ $$
 **The determinant's factorisation.** Because $M$ is diagonal on $D$ with one entry $-3yv$ and three $+yv$, the one-loop determinant is a product:
 
 $$
-\det\bigl(i\partial\!\!\!/\,+yvD\bigr)
+\det\bigl(\mathbf{D}_{\partial}+yvD\bigr)
 =\prod_{p}\bigl(p^{2}+9y^{2}v^{2}\bigr)\bigl(p^{2}+y^{2}v^{2}\bigr)^{3},
 $$
 
@@ -120,7 +120,7 @@ where $S_{\text{rest}}$ contains every row but the potential's $t$-dependence. T
 
 **The definition.** $W=-\frac{i}{2\pi}\ln Z$, and the classical limit is the action at its stationary point. Nothing in the definition changes.
 
-**What the case adds.** The fermion determinant's contribution to $W$ is $\operatorname{tr}\ln(iD\!\!\!/\,+y\Xi_{0})$, which is $t$-independent. So the trace direction's contribution to $W$ is the potential's alone, and the fermionic contribution is a function of $\Xi_{0}$.
+**What the case adds.** The fermion determinant's contribution to $W$ is $\operatorname{tr}\ln(\mathbf{D}+y\Xi_{0})$, which is $t$-independent. So the trace direction's contribution to $W$ is the potential's alone, and the fermionic contribution is a function of $\Xi_{0}$.
 
 **The cross section's route.** The chain ends at the cross section through the amputated Green functions. Since every fermion line carries $\Xi_{0}$, the case's amplitudes are the parent's with $\Xi_{0}$ for $\Xi$ — the statement [the applications article](the-applications-of-the-traceless-yukawa-case.html) makes at the level of processes.
 
@@ -129,7 +129,7 @@ where $S_{\text{rest}}$ contains every row but the potential's $t$-dependence. T
 **The Gaussian is done; what is left is the logarithm.** Writing the determinant's contribution to the connected functional,
 
 $$
-\Gamma_{\mathrm{f}}=-\,\frac{i}{2\pi}\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)
+\Gamma_{\mathrm{f}}=-\,\frac{i}{2\pi}\,\operatorname{tr}\ln\bigl(\mathbf{D}+y\Xi_{0}\bigr)
 =-\frac{i}{4\pi}\operatorname{tr}\ln\Bigl(\Box+\mathbb M^{2}+\tfrac{i}{2}\sigma_{\mu\nu}F_{\mu\nu}\Bigr),
 $$
 
@@ -191,7 +191,7 @@ so the fermion loop does generate $t$-dependent terms — $t^{2}$, $t^{3}$ and $
 ## Checks
 
 1. The fermion integral is a determinant because the eight Weyl fields enter quadratically.
-2. The determinant's argument is $iD\!\!\!/\,+y\Xi_{0}$; the parent's is $iD\!\!\!/\,+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$.
+2. The determinant's argument is $\mathbf{D}+y\Xi_{0}$; the parent's is $\mathbf{D}+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$.
 3. $\Xi_{0}$ is invariant under $\Xi\to\Xi+c\mathbb 1$ for every $c$, so the determinant is trace-blind.
 4. $\Xi$ has sixteen real components and $\Xi_{0}$ fifteen; the determinant sees fifteen.
 5. On $D$, $\operatorname{tr}M^{2}=12y^{2}v^{2}$, $\operatorname{tr}M^{4}=84y^{4}v^{4}$ and $\det M=-3y^{4}v^{4}$.
@@ -203,14 +203,14 @@ so the fermion loop does generate $t$-dependent terms — $t^{2}$, $t^{3}$ and $
 
 ## Summary
 
-The case's fermion determinant is $\det(iD\!\!\!/\,+y\Xi_{0})$. It depends on $\Xi_{0}$ only, so it is independent of the trace: fifteen components and not sixteen, and the trace shift leaves it unchanged. On the reference direction it is one heavy factor and three light ones, with $\operatorname{tr}M^{2}=12y^{2}v^{2}$, $\operatorname{tr}M^{4}=84y^{4}v^{4}$ and $\det M=-3y^{4}v^{4}$. The gauge sector is trace-blind for the same reason. The scalar potential is not: it depends on $t$ through $t^{2}$, $t^{4}$ and a linear term in $t$ proportional to $\operatorname{tr}\Xi_{0}^{3}$, so the split the case has is a split of carriers — fermions and gauge free of the trace, the potential not — and not a factorisation of the integral.
+The case's fermion determinant is $\det(\mathbf{D}+y\Xi_{0})$. It depends on $\Xi_{0}$ only, so it is independent of the trace: fifteen components and not sixteen, and the trace shift leaves it unchanged. On the reference direction it is one heavy factor and three light ones, with $\operatorname{tr}M^{2}=12y^{2}v^{2}$, $\operatorname{tr}M^{4}=84y^{4}v^{4}$ and $\det M=-3y^{4}v^{4}$. The gauge sector is trace-blind for the same reason. The scalar potential is not: it depends on $t$ through $t^{2}$, $t^{4}$ and a linear term in $t$ proportional to $\operatorname{tr}\Xi_{0}^{3}$, so the split the case has is a split of carriers — fermions and gauge free of the trace, the potential not — and not a factorisation of the integral.
 
 ## Summary of Notation
 
 | symbol | meaning |
 | --- | --- |
 | $Z$, $W$ | the generating and connected functionals |
-| $\det(iD\!\!\!/\,+y\Xi_{0})$ | the fermion determinant after the Gaussian |
+| $\det(\mathbf{D}+y\Xi_{0})$ | the fermion determinant after the Gaussian |
 | $\operatorname{tr}\Xi_{0}^{2},\operatorname{tr}\Xi_{0}^{3},\operatorname{tr}\Xi_{0}^{4}$ | the invariants the determinant depends on |
 | $t$ | the trace coordinate, $\operatorname{tr}\Xi=4t$ |
 | $\lambda_{1},\lambda_{3}$ | the coefficients whose cross terms tilt the trace direction |

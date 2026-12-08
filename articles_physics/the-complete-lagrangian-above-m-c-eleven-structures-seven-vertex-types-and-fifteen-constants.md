@@ -103,7 +103,7 @@ with
 $$
 \begin{aligned}
 \mathcal L_{1}&=-\tfrac14\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath} &&\text{(row 1)},\\
-\mathcal L_{1/2}&=\sum_{f=1}^{8}\bar\xi_{f}\bigl(-i{\textstyle\sum_{\imath}}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\bigr)\xi_{f} &&\text{(row 2)},\\
+\mathcal L_{1/2}&=\sum_{f=1}^{8}\bar\xi_{f}\bigl({\textstyle\sum_{\imath}}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}\bigr)\xi_{f} &&\text{(row 2)},\\
 \mathcal L_{0}&=\operatorname{tr}\bigl(D_{\imath}\Xi\bigr)^{\dagger}\bigl(D_{\imath}\Xi\bigr)-V(\Xi) &&\text{(rows 3 to 9)},\\
 \mathcal L_{1/2\otimes0}&=\sum_{\alpha,\beta}y_{\alpha\beta}\,\bar\xi_{\alpha}\Xi_{0}\,\xi_{\beta}+y'_{\alpha\beta}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.} &&\text{(rows 10, 11)},\\
 \mathcal L_{1,\mathrm{top}}&=\theta_{4}\,\frac{g_{4}^{2}}{16\pi^{2}}\sum_{\imath,\jmath,\kappa,\lambda}\varepsilon_{\imath}\varepsilon_{\jmath}\varepsilon_{\kappa}\varepsilon_{\lambda}\varepsilon_{\imath\jmath\kappa\lambda}\operatorname{tr}F_{\imath\jmath}F_{\kappa\lambda} &&\text{(no row)},\\
@@ -139,7 +139,7 @@ Seven types, and each one is read off a written row.
 |---|---|---|---|---|
 | $AAA$ | $\mathcal L_{1}$ | $1$ | $g_{4}$ | $80$ nonzero brackets of $105$ pairs |
 | $AAAA$ | $\mathcal L_{1}$ | $1$ | $g_{4}^{2}$ | $120$ symmetric pairs |
-| $\bar\xi A\xi$ | $\mathcal L_{1/2}$ | $2$ | $g_{4}$ | one $\gamma_{\imath}$, $15$ generators, two blocks |
+| $\bar\xi A\xi$ | $\mathcal L_{1/2}$ | $2$ | $g_{4}$ | one frame basis operator, $15$ generators, two blocks |
 | $A\Xi\Xi$ | $\mathcal L_{0}$ | $3$ | $g_{4}$ | $15$ |
 | $AA\Xi\Xi$ | $\mathcal L_{0}$ | $3$ | $g_{4}^{2}$ | $120$ symmetric pairs |
 | $\Xi\Xi\Xi\Xi$ | $\mathcal L_{0}$ | $6$–$9$ | $6$ | four monomials |
@@ -158,7 +158,7 @@ $$
 
 The triple vertex is one Lorentz structure and the count of nonzero structure constants. $\mathrm{SU}(4)$ has $\binom{15}{2}=105$ pairs and **eighty of them do not commute**; the other twenty-five do. The quartic is the square of the commutator, so it exists because the triple does and its strength is fixed once the triple's is. A theory with no triple vertex has no quartic one, which is why the abelian factor below $M_{\mathrm{VR}}$ has neither.
 
-Row $2$ carries one gamma structure, and hence one vertex shape. At dimension four the fermion bilinear can carry $\gamma_{\imath}$ and nothing else; the Pauli term is dimension five and belongs to the tower the census cuts off. So the vertex is $\bar\xi_{f}\gamma_{\imath}t_{a}\xi_{f}$ with $f$ summed and the copy index absent.
+Row $2$ carries one gamma structure, and hence one vertex shape. At dimension four the fermion bilinear can carry $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ and nothing else; the Pauli term is dimension five and belongs to the tower the census cuts off. So the vertex is $\bar\xi_{f}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}\xi_{f}$ with $f$ summed and the copy index absent.
 
 Row $3$ produces two mixed vertices, and their realisations carry one generator index and two.
 

@@ -80,7 +80,7 @@ its gauge term. This corner is a *composition* of two deletions and is not a cat
 **With $y'=0$.** The traceless-Yukawa corner: row $11$ deleted, nine rows, one Yukawa structure. The scalar
 sector is unchanged. Also a composition.
 
-**With $y=0$.** No Yukawa at all: the fermions decouple from the scalar, the determinant is $\det(iD\!\!\!/)$, and
+**With $y=0$.** No Yukawa at all: the fermions decouple from the scalar, the determinant is $\det(\mathbf{D})$, and
 $A$ loses the fermion term. The case's direction rule becomes purely scalar-plus-gauge.
 
 **With $\theta_{4}=0$.** No change to any count: the angle has no row and the potential does not see it.

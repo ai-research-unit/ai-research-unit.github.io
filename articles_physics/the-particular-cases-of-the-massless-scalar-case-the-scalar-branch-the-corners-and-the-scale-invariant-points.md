@@ -88,7 +88,7 @@ masses are $\phi y\,u_{\mathrm{eig},i}$ with no trace term. Also a composition.
 $(y'-\tfrac14 y)\operatorname{tr}\mathsf U_{\mathrm{dir}}$, i.e. $\mathsf U_{\mathrm{dir}}$'s trace alone. The direction rule becomes blind to
 $u_{\mathrm{eig},i}$ except through $\operatorname{tr}\mathsf U_{\mathrm{dir}}$, which flattens the comparison across unitary orbits.
 
-**With $y=y'=0$.** No Yukawa at all: the fermions decouple, the determinant is $\det(iD\!\!\!/)$, and $A$ loses the
+**With $y=y'=0$.** No Yukawa at all: the fermions decouple, the determinant is $\det(\mathbf{D})$, and $A$ loses the
 fermion term. The case's direction rule becomes purely scalar-plus-gauge.
 
 **With $\theta_{4}=0$.** No change to any count: the angle has no row and the potential does not see it.

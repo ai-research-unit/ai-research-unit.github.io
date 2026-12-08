@@ -42,14 +42,14 @@ sixteen scalars, because the scalars are the only field with an intrinsic length
 $\varepsilon=m/p=1/(\gamma\beta)$, so the adiabatic ratio and the velocity ratio are the same number.
 
 **A warning about the symbol.** The corpus uses $\varepsilon$ twice. The fermion row's weight is written
-$\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}$, where $\varepsilon_{\imath}$ is a sign pattern on the
+$i\sum_{\imath}\varepsilon_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}$, where $\varepsilon_{\imath}$ is a sign pattern on the
 four directions; this article's $\varepsilon$ is the adiabatic ratio and **not** that one. The two never meet in a
 formula, but they meet in a reader.
 
 | symbol | what it is | where it lives |
 | --- | --- | --- |
 | $\varepsilon=\bar\lambda_{C}/\lambda$ | the adiabatic ratio, this article's subject | the short-wavelength corner |
-| $\varepsilon_{\imath}$ | the sign pattern in $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}$ | the fermion row's weight |
+| $\varepsilon_{\imath}$ | the sign pattern in $i\sum_{\imath}\varepsilon_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}$ | the fermion row's weight |
 | $\bar\lambda_{C}$ | a Compton wavelength, $1/(2\pi m)$ | absent here, no mass |
 | $\lambda$ | the background's variation length | imported here, no scale |
 

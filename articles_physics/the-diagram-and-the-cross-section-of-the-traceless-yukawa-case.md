@@ -27,7 +27,7 @@ $$
 | --- | --- | --- |
 | $AAA$ | $f_{abc}$ with three momenta | one momentum per leg |
 | $AAAA$ | $f_{abe}f_{cde}$ and its permutations | none |
-| $\bar\xi A\xi$ | $\gamma_{\imath}t_{a}$ | none |
+| $\bar\xi A\xi$ | $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}t_{a}$ | none |
 | $A\Xi\Xi$ | $[t_{a},\cdot]$ and one momentum | one momentum |
 | $AA\Xi\Xi$ | $[t_{a},[t_{b},\cdot]]$ | none |
 | $\Xi^{4}$ | the four quartics | none |

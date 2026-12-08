@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}j_{a,\jmath}\quad\big|\quad D^{2}\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}\quad\big|\quad\bigl(iD\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0\;}
+\boxed{\;\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}j_{a,\jmath}\quad\big|\quad D^{2}\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}\quad\big|\quad\bigl(\mathbf{D}+\mathbb M(\Xi)\bigr)\xi=0\;}
 $$
 
 Three equations, and the first is sourced. The connection's equation carries a current built from the fermions and from the scalar's covariant derivative, so the fifteen are coupled through it and no superposition holds. The second is one matrix equation for sixteen real components, and on its trace direction it is one scalar equation with an exact quartic coefficient. The third is first order and linear in $\xi$ for a prescribed background, and its mass matrix vanishes at the vacuum.
@@ -29,7 +29,7 @@ One variation per field, and the middle column is where the coupling sits.
 |---|---|---|---|---|
 | $A_{a,\imath}$ | $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}j_{a,\jmath}$ | $2$ | no — $D$ contains $A$ | $\xi\bar\xi$ and $\Xi$ |
 | $\Xi$ | $D^{2}\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}$ | $2$ | no — quartic and covariant | $\xi\bar\xi$ |
-| $\bar\xi$ | $\bigl(iD\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0$ | $1$ | in $\xi$, given $A$ and $\Xi$ | $A$ and $\Xi$ |
+| $\bar\xi$ | $\bigl(\mathbf{D}+\mathbb M(\Xi)\bigr)\xi=0$ | $1$ | in $\xi$, given $A$ and $\Xi$ | $A$ and $\Xi$ |
 
 Compare the third column with [the force-free table](the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html), where the first row reads *yes* and the last column reads *nothing*. That is the whole difference between the two articles: here the connection is sourced and therefore nonlinear, and the equation it obeys is the one the fluid chart calls the Euler equation.
 
@@ -121,14 +121,14 @@ Sixteen first-order systems and one matrix.
 $$
 \mathbb M(\Xi)=y\,\Xi_{0}+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1,
 \qquad
-\bigl(iD\!\!\!/\,+\mathbb M(\Xi)\bigr)\xi=0 .
+\bigl(\mathbf{D}+\mathbb M(\Xi)\bigr)\xi=0 .
 $$
 
 The mass matrix splits as $\Xi$ does, one term on the traceless block and one on the trace, which is why there are two Yukawa matrices and eight numbers. **At the vacuum $\mathbb M(0)=0$**, since every term is linear in $\Xi$, so the equation is the free prototype sixteen times.
 
 In a constant background the matrix can be diagonalised, and its eigenvalues are the masses. Each eigenvector of $\mathbb M(\bar\Xi)$ propagates with its eigenvalue; $\Xi_{0}$ acts on the quartet index, so its four eigenvalues supply four masses, and $y_{\alpha\beta}$, $y'_{\alpha\beta}$ weight which flavour pairs sit at which of them. At $\bar\Xi=0$ all four vanish and all sixteen fields are massless — the phase's tree spectrum, and the reason the corner article's fermions are free.
 
-Squaring the equation is legitimate only where the background is constant. With $\Xi$ varying, $\mathbb M(\Xi)$ does not commute with $D\!\!\!/\,$, so $\bigl(iD\!\!\!/\,+\mathbb M\bigr)^{2}$ produces $D\!\!\!/\,\mathbb M$ terms that are not a mass. That is the same condition under which the eigenvalues above are masses, and it is why the corpus never quotes a position-dependent fermion mass.
+Squaring the equation is legitimate only where the background is constant. With $\Xi$ varying, $\mathbb M(\Xi)$ does not commute with $\mathbf{D}$, so $\bigl(\mathbf{D}+\mathbb M\bigr)^{2}$ produces $D\!\!\!/\,\mathbb M$ terms that are not a mass. That is the same condition under which the eigenvalues above are masses, and it is why the corpus never quotes a position-dependent fermion mass.
 
 The covariant derivative in the equation is where the coupling reaches the fermions, and it is the same $g_{4}$ as in the other two equations. So the three equations carry one parameter between them, and the tree-level theory's whole coupling content is that one number in three places.
 
@@ -140,7 +140,7 @@ Four kinds of solution, and the count is smaller than the force-free case's beca
 
 **The scalar sector alone.** Take $A=0$, $\xi=0$ and solve $D^{2}\Xi+\tfrac12\nabla V=0$, which with $A=0$ is $\partial^{2}\Xi+\tfrac12\nabla V=0$. This is exact for the whole system — the connection equation is satisfied at $A=0$ because both sides vanish — and it is the force-free scalar problem verbatim.
 
-**The fermions alone.** Take $A=0$, $\Xi=0$: the equation is $i\partial\!\!\!/\,\xi=0$, **exact, and free**, sixteen massless Weyl fields with no interaction at this order because $\Xi=0$ kills the Yukawa vertex.
+**The fermions alone.** Take $A=0$, $\Xi=0$: the equation is $\mathbf{D}_{\partial}\xi=0$, **exact, and free**, sixteen massless Weyl fields with no interaction at this order because $\Xi=0$ kills the Yukawa vertex.
 
 The mixed family, and where exactness stops. Take $\Xi$ a fixed solution and solve for $\xi$; the fermion equation is then linear and solvable. It is exact for that background and not a solution of the coupled system, because $\xi\ne0$ puts the bilinear $\mathcal{Y}$ into the scalar equation and $j$ into the connection equation. The back-reaction is the reason the force-free category could list a family this article cannot.
 

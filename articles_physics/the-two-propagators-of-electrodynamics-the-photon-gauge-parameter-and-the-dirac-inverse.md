@@ -237,7 +237,7 @@ with every trace of an odd number of frame basis operators zero. The $4$ is the 
 that multiplies every closed fermion loop.
 
 **The massless limit.** At $m=0$ the propagator is $-i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}/p^{2}$, with the single pole at $p^{2}=0$. Because
-$\{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},\gamma_5\}=0$ when $m=0$, the massless propagator anticommutes with $\gamma_5$; a mass term is
+$\{i\sum_{\mu}p_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}},-iR_{\vec e_z}\}=0$ when $m=0$, the massless propagator anticommutes with $-iR_{\vec e_z}$; a mass term is
 precisely the piece that does not, so the mass is the only chirality-changing parameter in the quadratic operator.
 That is why a massless fermion's on-shell states have definite helicity and why a mass is a mixing of the two chiral
 halves.

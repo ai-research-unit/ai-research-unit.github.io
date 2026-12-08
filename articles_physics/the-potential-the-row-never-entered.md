@@ -89,7 +89,7 @@ the deletion does not act on the rows that make the potential.
 
 ## The Loop That Does Not Move
 
-**The fermion loop's argument.** The case's fermion determinant is $\det(iD\!\!\!/\,+y\Xi_{0})$. Its argument carries
+**The fermion loop's argument.** The case's fermion determinant is $\det(\mathbf{D}+y\Xi_{0})$. Its argument carries
 $\Xi_{0}$ and nothing else; the trace coordinate $t$ is not in it, because $\Xi_{0}$ is the projector's image and the
 projector removes exactly the direction $t$ points along. So the one-loop fermion term,
 
@@ -120,7 +120,7 @@ consequence is narrow — in the case the loop is not merely small in its $t$-de
 | the quartic tilt | the scalar quartics, kept rows | no | no: a quartic holds no Yukawa |
 | the scalar loop $V_{1}^{\Xi}$ | the Hessian of the quartics | no | no: the Hessian holds no Yukawa |
 | the gauge loop $V_{1}^{A}$ | $\operatorname{tr}\Xi^{2}$ and $g_{4}$ | no | no: no fermion in the object |
-| the fermion loop $V_{1}^{\xi}$ | $\det(iD\!\!\!/\,+y\Xi_{0})$ | yes | no: the argument is $\Xi_{0}$, which has no $t$ |
+| the fermion loop $V_{1}^{\xi}$ | $\det(\mathbf{D}+y\Xi_{0})$ | yes | no: the argument is $\Xi_{0}$, which has no $t$ |
 
 Only the last row can hold a fermion mass, and its argument is the one object in the list that carries no trace: that is
 the whole reason the deletion has nothing to act on here.

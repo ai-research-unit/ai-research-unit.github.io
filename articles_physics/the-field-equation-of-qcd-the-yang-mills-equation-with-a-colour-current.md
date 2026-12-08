@@ -36,7 +36,7 @@ conserved source — that is the whole of the abelian comparison.
 **The quark's.**
 
 $$
-\Big(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}-m_f\Big)q_f=0,
+\Big(\sum_{\imath}\varepsilon_{\imath}L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}-m_f\Big)q_f=0,
 $$
 
 one per flavour, with $D$ in the triplet. It is the free Dirac equation with $\partial\mapsto D$, and minimal coupling
