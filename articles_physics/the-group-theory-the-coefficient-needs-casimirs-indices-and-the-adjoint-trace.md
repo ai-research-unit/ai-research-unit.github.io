@@ -16,10 +16,10 @@
 **The two objects.** A compact simple group of dimension $d_A$ has $d_A$ generators $t_a$ obeying
 
 $$
-[t_a,t_b]=i f_{ab}t_c ,
+[t_a,t_b]=i f_{abc}t_c ,
 $$
 
-with $f_{ab}$ totally antisymmetric. The adjoint representation is the algebra acting on itself, $(t_a^{\text{adj}})_{b}=-if_{ab}$, and it is real and $d_A$-dimensional.
+with $f_{abc}$ totally antisymmetric. The adjoint representation is the algebra acting on itself, $(t_a^{\text{adj}})_{bc}=-if_{abc}$, and it is real and $d_A$-dimensional.
 
 **The index.** For an irreducible representation $R$,
 
@@ -136,7 +136,7 @@ At $\mathrm{SU}(N)$ with the corpus's normalisation: $C_A=N$, $T_R=\tfrac12$, $C
 | symbol | meaning |
 | --- | --- |
 | $t_a$ | the generators, $\operatorname{tr}(t_at_b)=T(R)\delta_{ab}$ |
-| $f_{ab}$ | the structure constants, $[t_a,t_b]=if_{ab}t_c$ |
+| $f_{abc}$ | the structure constants, $[t_a,t_b]=if_{abc}t_c$ |
 | $T(R)$ | the index of $R$; $\tfrac12$ for the fundamental |
 | $C_2(R)$ | the quadratic Casimir, $\sum_at_at_a=C_2(R)\mathbb 1$ |
 | $C_A$ | $C_2(\text{adjoint})=T(\text{adjoint})$; equals $N$ at $\mathrm{SU}(N)$ |

@@ -5,7 +5,7 @@
 
 **Claim.** The electroweak theory is one action with two phases — the breaking is a classical statement about where a potential's minimum sits, not a change of action — and the vector masses $m_W=gv/2$ and $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ are the coefficients its scalar gradient term produces about that minimum.
 
-**Symbols:** $W_{a,\imath}$ the three $\mathrm{SU}(2)_L$ connections with $a=1,2,3$ and $\imath$ the spacetime index, $B_\imath$ the $\mathrm{U}(1)_Y$ connection, $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{ab}W_{b,\imath}W_{c,\jmath}$ and $B_{\imath\jmath}$ their field strengths, $\omicron_{\mathrm{hgs}}$ the complex doublet, $\tau_a=\sigma_a/2$ the generators in the doublet (so $T_3$ has eigenvalues $\pm\tfrac12$), $g$ and $g_{\mathrm Y}$ the couplings, $Y_{\mathrm{hch}}=+\tfrac12$ the doublet's hypercharge, and $\digamma_{\mathrm{qt}}$ the quartic coupling.
+**Symbols:** $W_{a,\imath}$ the three $\mathrm{SU}(2)_L$ connections with $a=1,2,3$ and $\imath$ the spacetime index, $B_\imath$ the $\mathrm{U}(1)_Y$ connection, $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath}W_{c,\jmath}$ and $B_{\imath\jmath}$ their field strengths, $\omicron_{\mathrm{hgs}}$ the complex doublet, $\tau_a=\sigma_a/2$ the generators in the doublet (so $T_3$ has eigenvalues $\pm\tfrac12$), $g$ and $g_{\mathrm Y}$ the couplings, $Y_{\mathrm{hch}}=+\tfrac12$ the doublet's hypercharge, and $\digamma_{\mathrm{qt}}$ the quartic coupling.
 
 The action, in four terms:
 

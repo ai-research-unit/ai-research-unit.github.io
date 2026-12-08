@@ -25,11 +25,11 @@ and the writing of the two rows to *The Density and the Action*.
 
 **The gauge sector.** Fifteen connections $A_{a,\imath}$, $a=1,\dots,15$, in the adjoint of $\mathrm{SU}(4)$.
 The adjoint is fifteen-dimensional because $4^{2}-1=15$; the fifteen are the generators' own representation,
-and the structure constants $f_{ab}$ are the adjoint's. The connections are Hermitian and the field strength is
+and the structure constants $f_{abc}$ are the adjoint's. The connections are Hermitian and the field strength is
 
 $$
 F_{a,\imath\jmath}=\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}
-+g_{4}\sum_{b,c}f_{ab}A_{b,\imath}A_{c,\jmath},
++g_{4}\sum_{b,c}f_{abc}A_{b,\imath}A_{c,\jmath},
 $$
 
 the parent's, with the parent's $g_{4}$.

@@ -22,18 +22,18 @@ $$
 
 | | whole | halved |
 | --- | --- | --- |
-| bracket | $2\epsilon_{ab}$ | $\epsilon_{ab}$ |
+| bracket | $2\epsilon_{abc}$ | $\epsilon_{abc}$ |
 | $\operatorname{tr}X^{2}$ | $-4$ | $-1$ |
 | $\det$ | $1$ | $1/16$ |
-| coefficients of $A_{ta},A_{b}$ in the six | $\pm\tfrac12$ | $\pm1$ |
+| coefficients of $A_{ta},A_{bc}$ in the six | $\pm\tfrac12$ | $\pm1$ |
 
-**What it does not buy.** The six stay in $\mathfrak{su}(4)$ at any normalisation: they are anti-Hermitian and traceless whatever the scalar. What the half changes is the **coordinates**, not the membership. With the halves, each of the six planes $A_{ta}$ and $A_{b}$ is an integer combination of the six with coefficients $\pm1$; with the arrays whole, the same two lines carry $\pm\tfrac12$. **So the halved six put those six planes inside the $\mathbb{Z}$-span of the six, and the whole six do not.** The other nine of the fifteen lie outside that span either way. That is the precise content of
+**What it does not buy.** The six stay in $\mathfrak{su}(4)$ at any normalisation: they are anti-Hermitian and traceless whatever the scalar. What the half changes is the **coordinates**, not the membership. With the halves, each of the six planes $A_{ta}$ and $A_{bc}$ is an integer combination of the six with coefficients $\pm1$; with the arrays whole, the same two lines carry $\pm\tfrac12$. **So the halved six put those six planes inside the $\mathbb{Z}$-span of the six, and the whole six do not.** The other nine of the fifteen lie outside that span either way. That is the precise content of
 $$
-A_{ta}=-(T^{L}_{a}+T^{R}_{a}),\qquad A_{b}=-(T^{L}_{a}-T^{R}_{a}),
+A_{ta}=-(T^{L}_{a}+T^{R}_{a}),\qquad A_{bc}=-(T^{L}_{a}-T^{R}_{a}),
 $$
 and it is the only line in this note that a different normalisation would falsify.
 
-**And $\tfrac12$ is not the only choice that does it.** Every $\lambda=1/(2n)$ gives integer coordinates: $n=1$ gives $\pm1$, $n=2$ gives $\pm2$, and so on without end. **The half is simply the largest $\lambda$ of that family**, the one with the smallest integers, and that together with the standard structure constant $\epsilon_{ab}$ and the rational trace $-1$ is the whole of the argument. A convention, and a reasonable one, not a theorem.
+**And $\tfrac12$ is not the only choice that does it.** Every $\lambda=1/(2n)$ gives integer coordinates: $n=1$ gives $\pm1$, $n=2$ gives $\pm2$, and so on without end. **The half is simply the largest $\lambda$ of that family**, the one with the smallest integers, and that together with the standard structure constant $\epsilon_{abc}$ and the rational trace $-1$ is the whole of the argument. A convention, and a reasonable one, not a theorem.
 
 ## Section A. My Six, Each as the Half of Its Maths Partner
 
@@ -133,8 +133,8 @@ $$
 | --- | --- |
 | $T^{L}_{a}=\tfrac12\ell_a$, $T^{R}_{a}=\tfrac12 r_a$ / the inverse | $6/6$, $6/6$ |
 | anti-Hermitian and traceless | $12/12$ |
-| $[\ell_a,\ell_b]=2\epsilon_{ab}\ell_c$ / $[r_a,r_b]=-2\epsilon_{ab}r_c$ | $3/3$, $3/3$ |
-| $[T^{L}_{a},T^{L}_{b}]=\epsilon_{ab}T^{L}_{c}$ / $[T^{R}_{a},T^{R}_{b}]=-\epsilon_{ab}T^{R}_{c}$ | $3/3$, $3/3$ |
+| $[\ell_a,\ell_b]=2\epsilon_{abc}\ell_c$ / $[r_a,r_b]=-2\epsilon_{abc}r_c$ | $3/3$, $3/3$ |
+| $[T^{L}_{a},T^{L}_{b}]=\epsilon_{abc}T^{L}_{c}$ / $[T^{R}_{a},T^{R}_{b}]=-\epsilon_{abc}T^{R}_{c}$ | $3/3$, $3/3$ |
 | $\operatorname{tr}X^{2}$ whole / halved | $-4$, $-1$ |
 | $\det$ whole / halved | $1$, $1/16$ |
 | $A_{ta}=-(T^{L}_{a}+T^{R}_{a})$ | $3/3$ |

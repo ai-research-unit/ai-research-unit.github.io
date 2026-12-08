@@ -68,7 +68,7 @@ $$
 $$
 [D_{\imath},D_{\jmath}]=-ig\,F_{\imath\jmath},
 \qquad
-\sum_{\text{cycli}}[D_{\imath},[D_{\jmath},D_{k}]]=0\ \text{(Bianchi, from Jacobi)}.
+\sum_{\text{cyclic}}[D_{\imath},[D_{\jmath},D_{k}]]=0\ \text{(Bianchi, from Jacobi)}.
 $$
 
 **The non-trivial claim.** The Bianchi identity in the algebra **is** the Jacobi identity, and the covariant derivative on the curvature is **two-sided, not one-sided** — a one-sided derivative reproduces the abelian statement and fails the non-abelian one. The identities are not transcribed; only the topological integrality is.

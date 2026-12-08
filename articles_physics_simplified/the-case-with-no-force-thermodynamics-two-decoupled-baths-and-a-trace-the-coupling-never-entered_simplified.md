@@ -17,7 +17,7 @@ $$
 S[g_4=0]=S_{\mathrm{sca}}[\Xi,\xi]+S_{\mathrm{cxn}}[A],\qquad \frac{\delta S}{\delta A}=0\ \text{contains no }\Xi .
 $$
 
-The exchange term $-g_4f_{ab}A_bX_c$ is the only place the connection meets the scalar, so with $g_4=0$ the two sectors' equations separate and their partition functions multiply — and a product of partition functions is a sum of entropies, which is the whole content of "two baths".
+The exchange term $-g_4f_{abc}A_bX_c$ is the only place the connection meets the scalar, so with $g_4=0$ the two sectors' equations separate and their partition functions multiply — and a product of partition functions is a sum of entropies, which is the whole content of "two baths".
 
 What follows is a caution and not a result: two sectors that do not interact need not share a temperature, so equilibrium between them is an assumption about their common history and not a consequence of the action. A reader who writes one $T$ for the phase at $g_4=0$ has imposed a constraint the theory does not impose — and in the early universe the constraint is exactly what a coupling would have enforced.
 
@@ -67,7 +67,7 @@ The sum of the two baths is *not* an equilibrium equation of state: $p$ is not a
 
 ## Five-Sentence Summary
 
-1. Because the exchange term $-g_4f_{ab}A_bX_c$ is the only place the connection meets the scalar, $g_4=0$ separates the action and makes the entropy a sum of two sectors' entropies.
+1. Because the exchange term $-g_4f_{abc}A_bX_c$ is the only place the connection meets the scalar, $g_4=0$ separates the action and makes the entropy a sum of two sectors' entropies.
 2. Two non-interacting sectors need not share a temperature, so one $T$ for the phase is an assumption about history rather than a consequence of the action.
 3. The trace $4V-\sum\dot\Xi^2$ contains no $g_4$ and does not move, and the connection mass $g_4^2(\rho_k-\rho_l)^2$ vanishes for every splitting, so the trace is the scalar's everywhere.
 4. Fifteen abelian continuities bring fifteen chemical potentials, fourteen independent because the trace direction's charge is a function of the densities, and none of them is populated.

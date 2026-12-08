@@ -14,7 +14,7 @@ version of this article</a>
 $$
 \boxed{\;\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r^{\jmath},
 \qquad
-\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{ab}\dot r^{\jmath}A_{b,\jmath}Q_{c}.\;}
+\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.\;}
 $$
 
 Two Wong terms: the Lorentz-like term that changes the momentum and the precession term that changes the charge.
@@ -60,7 +60,7 @@ is no potential.
 **The precession.**
 
 $$
-\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{ab}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
+\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
 $$
 
 It is the parallel transport of the charge in the adjoint: $Q$ is a vector in the fifteen-dimensional space and
@@ -110,11 +110,11 @@ the force law, and the two objects belong to different articles.
 ## The Invariants of the Charge
 
 **The quadratic Casimir.** $\sum_{a}Q_{a}Q_{a}$ is conserved: differentiating and using the precession gives
-$2g_{4}\sum_{a,b,c}f_{ab}Q_{a}Q_{c}\dot r^{\jmath}A_{b,\jmath}=0$, because $f_{ab}$ is antisymmetric while
+$2g_{4}\sum_{a,b,c}f_{abc}Q_{a}Q_{c}\dot r^{\jmath}A_{b,\jmath}=0$, because $f_{abc}$ is antisymmetric while
 $Q_{a}Q_{c}$ is symmetric.
 
 **The cubic invariant.** For $\mathrm{SU}(4)$ the ring of invariant polynomials has a cubic generator,
-$d_{ab}Q_{a}Q_{b}Q_{c}$ with $d_{ab}=\operatorname{tr}(t_{a}\{t_{b},t_{c}\})$, and it too is conserved, for the
+$d_{abc}Q_{a}Q_{b}Q_{c}$ with $d_{abc}=\operatorname{tr}(t_{a}\{t_{b},t_{c}\})$, and it too is conserved, for the
 same reason: the precession is an adjoint rotation and every invariant of the orbit is fixed.
 
 **Why the invariants matter.** They are the labels of the trajectory's colour state, and their constancy is the
@@ -190,7 +190,7 @@ Diagram and the Cross Section*'s.
 5. No scalar force, no potential gradient, no mass-dependent term.
 6. The trajectory's current is covariantly conserved, and the Wong equations are its characteristics.
 7. A null probe stays null: the force does no work on it, because $\dot r^{2}=0$.
-8. $\sum Q_{a}Q_{a}$ and $d_{ab}Q_{a}Q_{b}Q_{c}$ are conserved; the components $Q_{a}$ are not.
+8. $\sum Q_{a}Q_{a}$ and $d_{abc}Q_{a}Q_{b}Q_{c}$ are conserved; the components $Q_{a}$ are not.
 9. In light-cone gauge a plane wave transports no charge: $k^{\jmath}A_{b,\jmath}=0$.
 7. The force law and the field equation are two readings of one identity.
 
@@ -208,7 +208,7 @@ parent's two scalar terms are absent and not zeroed, and the case's force is the
 | --- | --- |
 | $Q_{a}(s)$ | the trajectory's charge in the adjoint |
 | $F_{a,\imath\jmath}\dot r^{\jmath}$ | the colour field projected on the charge |
-| $f_{ab}$ | the structure constants, the precession's coefficients |
+| $f_{abc}$ | the structure constants, the precession's coefficients |
 | $j_{a,\jmath}$ | the trajectory's current |
 | $\sum_{\jmath}D_{\jmath}j_{a,\jmath}=0$ | the conservation the Wong equations express |
 

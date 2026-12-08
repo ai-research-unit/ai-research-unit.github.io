@@ -12,7 +12,7 @@ $$
 +\frac{\theta_{\mathrm{QCD}}g_s^2}{32\pi^2}\sum_{a,\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath},
 $$
 
-with $D_{\imath}=\partial_{\imath}-ig_sG_{a,\imath}T_a$ and $G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_sf_{ab}G_{b,\imath}G_{c,\jmath}$.
+with $D_{\imath}=\partial_{\imath}-ig_sG_{a,\imath}T_a$ and $G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$.
 
 ## The Load-Bearing Ideas
 
@@ -32,7 +32,7 @@ $g_s$, six masses, $\theta_{\mathrm{QCD}}$. $\Lambda_{\mathrm{QCD}}$ is what the
 The equation of motion, the vertices and the anomaly's coefficient are all latent in these four terms. None of them needs a new piece.
 
 ### 6. The curvature, term by term
-$G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_sf_{ab}G_{b,\imath}G_{c,\jmath}$. The first two terms are the abelian curl; the third is the commutator, and squaring it is the source of the three-gluon and four-gluon vertices.
+$G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$. The first two terms are the abelian curl; the third is the commutator, and squaring it is the source of the three-gluon and four-gluon vertices.
 
 ### 7. The trace normalisation
 $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$ fixes every coefficient in the density: the $-\tfrac14$ of the curvature square, the $1$ of the Dirac term, and the $g_s$ in the covariant derivative. Change the normalisation and all four pieces rescale together, which is why the normalisation is a convention and not a parameter.

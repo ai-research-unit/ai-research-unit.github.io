@@ -246,7 +246,7 @@ so every element of the algebra appears as a "state" in the reconstruction. The 
 
 The trace state plays for $\mathbb{B}$ the role that the vacuum plays for a field algebra: it is the reference state relative to which the algebra's own structure is displayed. Its two differences from the vacuum are worth naming. It is **mixed**, so its representation is reducible, and it is **not null**, so its modular structure exists. The two reference states are thus at opposite ends of the state space:
 $$
-\tilde{Ϛ}_{\Psi,\text{va}} = \tilde\Pi_{\mathrm{id}}(\vec u) \ \ (\text{pure, null, irreducible GNS}),
+\tilde{Ϛ}_{\Psi,\text{vac}} = \tilde\Pi_{\mathrm{id}}(\vec u) \ \ (\text{pure, null, irreducible GNS}),
 \qquad
 \tilde{Ϛ}_{\Psi,\text{tr}} = \tfrac12 e_t \ \ (\text{mixed, invertible, regular GNS}).
 $$

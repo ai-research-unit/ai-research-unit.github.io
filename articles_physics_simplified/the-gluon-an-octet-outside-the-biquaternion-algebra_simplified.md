@@ -25,14 +25,14 @@ QCD is the connection theory of $SU(3)$ with coupling $g_s$, whose connections a
 
 $$
 S_{\mathrm{QCD}}=-\frac14\int d^4r\sum_a G_{\imath\jmath a}G_{\imath\jmath a},\qquad
-G_{\imath\jmath a}=\frac{\partial G_{\jmath a}}{\partial R_{\imath}}-\frac{\partial G_{\imath a}}{\partial R_{\jmath}}+g_s\sum_{b,c}f_{ab}G_{\imath b}G_{\jmath},
+G_{\imath\jmath a}=\frac{\partial G_{\jmath a}}{\partial R_{\imath}}-\frac{\partial G_{\imath a}}{\partial R_{\jmath c}}+g_s\sum_{b,c}f_{abc}G_{\imath b}G_{\jmath},
 $$
 
 with structure constants defined by
 
 $$
-[\digamma_{\mathrm{gmn},a},\digamma_{\mathrm{gmn},b}]=2i\sum_c f_{ab}\digamma_{\mathrm{gmn}},\qquad
-\{\digamma_{\mathrm{gmn},a},\digamma_{\mathrm{gmn},b}\}=\frac43\delta_{ab}I+2\sum_c d_{ab}\digamma_{\mathrm{gmn}},
+[\digamma_{\mathrm{gmn},a},\digamma_{\mathrm{gmn},b}]=2i\sum_c f_{abc}\digamma_{\mathrm{gmn}},\qquad
+\{\digamma_{\mathrm{gmn},a},\digamma_{\mathrm{gmn},b}\}=\frac43\delta_{ab}I+2\sum_c d_{abc}\digamma_{\mathrm{gmn},c},
 $$
 
 $\digamma_{\mathrm{gmn},a}$ the Gell-Mann matrices normalised by $\operatorname{Tr}(\digamma_{\mathrm{gmn},a}\digamma_{\mathrm{gmn},b})=2\delta_{ab}$, the first tensor totally antisymmetric and the second totally symmetric. The independent nonzero components were recomputed directly from the Gell-Mann matrices, the signs reproduced exactly, the imaginary parts zero to machine precision:
@@ -57,7 +57,7 @@ $$
 
 the last form for $N_f$ Dirac quark flavours, positive — $b_0=11$ in the pure theory and $b_0=7$ for six flavours — so the coupling decreases at short distances (asymptotic freedom) and grows at long distances, where the theory confines, with non-singlet states absent and the potential between static triplet sources growing linearly, the area law of the Wilson loop with a string tension.
 
-Three facts about the octet are the ones to hold against the algebra: its dimension is eight, $\dim\mathrm{SU}(3)=8$; its group's defining representation is the three-dimensional triplet of the quarks; and its invariant tensors include both the antisymmetric $f_{ab}$ and the symmetric $d_{ab}$, the latter genuinely $SU(3)$ — for $SU(2)$ the corresponding symmetric invariant vanishes identically. So the octet presupposes a three-dimensional module and an eight-dimensional compact algebra.
+Three facts about the octet are the ones to hold against the algebra: its dimension is eight, $\dim\mathrm{SU}(3)=8$; its group's defining representation is the three-dimensional triplet of the quarks; and its invariant tensors include both the antisymmetric $f_{abc}$ and the symmetric $d_{abc}$, the latter genuinely $SU(3)$ — for $SU(2)$ the corresponding symmetric invariant vanishes identically. So the octet presupposes a three-dimensional module and an eight-dimensional compact algebra.
 
 ### 2. What the framework reaches: the free constituent
 
@@ -77,13 +77,13 @@ which is the maximal compact subalgebra of $\mathbb{B}$, the compact real form o
 
 The dimension of the modules. A module over $M_2(\mathbb{C})$ is a complex vector space acted on linearly, the simple module is $\mathbb{C}^2$, and every module is a sum of copies, so every $\mathbb{B}$-module has even complex dimension; the triplet is three-dimensional over $\mathbb{C}$ and so cannot be an intrinsic $\mathbb{B}$-module. The octet itself has complex dimension eight, which is even, so this obstruction does *not* exclude the adjoint by itself: the gluon's failure is not an odd-dimensional representation but that the group whose adjoint it is cannot be realised — the module obstruction and the group obstruction are different, and only the first is a counting argument on the representation.
 
-The symmetric invariant. The framework's products supply the antisymmetric structure constants and only those: $f_{ab}=2\varepsilon_{ab}$ in the unnormalised basis $e_a$, equivalently $f_{ab}=\varepsilon_{ab}$ in the normalised basis $T_a=\tfrac12e_a$, and $[T_a,T_b]=2i\sum_c\varepsilon_{ab}T_c$ for the Hermitian generators $T_a=ie_a\in\mathbb{B}_\Psi$. There is no symmetric object, since
+The symmetric invariant. The framework's products supply the antisymmetric structure constants and only those: $f_{abc}=2\varepsilon_{abc}$ in the unnormalised basis $e_a$, equivalently $f_{abc}=\varepsilon_{abc}$ in the normalised basis $T_a=\tfrac12e_a$, and $[T_a,T_b]=2i\sum_c\varepsilon_{abc}T_c$ for the Hermitian generators $T_a=ie_a\in\mathbb{B}_\Psi$. There is no symmetric object, since
 
 $$
 \{T_a,T_b\}=\tfrac14(e_ae_b+e_be_a)=-\tfrac12\delta_{ab}e_t=2\operatorname{S}(T_aT_b)\,e_t,
 $$
 
-verified in the defining representation: the anticommutator is central, proportional to the trace rather than to a generator, and the traceless symmetric invariant vanishes, $d_{ab}=0$. $SU(3)$ by contrast has a nonzero totally symmetric $d_{ab}$. A framework whose invariant tensors are exhausted by the antisymmetric $\varepsilon$ supplies the three-gluon and four-gluon vertices in form — they are built from $f$ alone — but not the full invariant tensor algebra of the strong group; the symmetric tensor would have to be imported along with the group.
+verified in the defining representation: the anticommutator is central, proportional to the trace rather than to a generator, and the traceless symmetric invariant vanishes, $d_{abc}=0$. $SU(3)$ by contrast has a nonzero totally symmetric $d_{abc}$. A framework whose invariant tensors are exhausted by the antisymmetric $\varepsilon$ supplies the three-gluon and four-gluon vertices in form — they are built from $f$ alone — but not the full invariant tensor algebra of the strong group; the symmetric tensor would have to be imported along with the group.
 
 The octonion route and the price of non-associativity. The one structure that is eight-dimensional, carries $SU(3)$ and lies next to the quaternions is the octonions $\mathbb{O}$, with
 
@@ -131,15 +131,15 @@ a traceless anti-Hermitian $3\times3$ complex matrix, an element of $\mathfrak{s
 
 ### 5. The boundary of the category
 
-Three statements summarise the boundary and must not be conflated: the free gluon is reached — a fixed gluon is a massless spin-one material vector whose free equation, helicity decomposition, invariants and quantisation are the framework's, as for the photon; the triplet multiplet is not reached — the octet presupposes $SU(3)$, whose compact algebra is eight-dimensional against the algebra's four, and whose triplet is three-dimensional against every $\mathbb{B}$-module being even-dimensional; and the self-couplings are reached in form, not in triplet data — the three- and four-gluon vertices have the same Lie-algebraic structure as the framework's $SU(2)$ self-couplings with $f_{ab}$ in place of $2\varepsilon_{ab}$, the framework supplying the form and importing the $SU(3)$ tensors.
+Three statements summarise the boundary and must not be conflated: the free gluon is reached — a fixed gluon is a massless spin-one material vector whose free equation, helicity decomposition, invariants and quantisation are the framework's, as for the photon; the triplet multiplet is not reached — the octet presupposes $SU(3)$, whose compact algebra is eight-dimensional against the algebra's four, and whose triplet is three-dimensional against every $\mathbb{B}$-module being even-dimensional; and the self-couplings are reached in form, not in triplet data — the three- and four-gluon vertices have the same Lie-algebraic structure as the framework's $SU(2)$ self-couplings with $f_{abc}$ in place of $2\varepsilon_{abc}$, the framework supplying the form and importing the $SU(3)$ tensors.
 
 So the algebra carries the electroweak factor exactly, carries a single gluon's free kinematics, and does not carry the octet or its triplet.
 
 ## Five-Sentence Summary
 
-1. QCD's gluon is the $\mathfrak{su}(3)$-valued connection with eight components, self-couplings built from $f_{ab}$ and $d_{ab}$, $b_0=11-\tfrac23N_f$ (positive, $11$ pure and $7$ at six flavours) and confinement.
+1. QCD's gluon is the $\mathfrak{su}(3)$-valued connection with eight components, self-couplings built from $f_{abc}$ and $d_{abc}$, $b_0=11-\tfrac23N_f$ (positive, $11$ pure and $7$ at six flavours) and confinement.
 2. The framework reaches a fixed gluon completely: a massless, neutral, spin-one material vector satisfying the Maxwell equation, with the index kept as external data.
-3. The octet fails on four counts: the compact algebra is four-dimensional against eight; the module obstruction rules out the triplet (though not the even-dimensional octet); the symmetric invariant $d_{ab}$ vanishes identically since $\{T_a,T_b\}$ is central; and the octonion route pays with non-associativity, whose Jacobiator is six times the associator and which the whole connection construction needs.
+3. The octet fails on four counts: the compact algebra is four-dimensional against eight; the module obstruction rules out the triplet (though not the even-dimensional octet); the symmetric invariant $d_{abc}$ vanishes identically since $\{T_a,T_b\}$ is central; and the octonion route pays with non-associativity, whose Jacobiator is six times the associator and which the whole connection construction needs.
 4. The octet can be embedded in $M_4(\mathbb{C})\cong M_2(\mathbb{B})$ with $SU(3)\subset\mathrm{U}(3)\subset\mathrm{U}(4)$, $\dim_{\mathbb{R}}SU(4)=15$, at the price of the index becoming external.
 5. Hence the boundary: free kinematics reached, multiplet not reached, self-couplings reached in form only.
 
@@ -151,4 +151,4 @@ The gluon's free kinematics is wholly the framework's, but its octet is not, bec
 
 - The summary, the notation table and further reading; the conventions paragraph restating the companion articles; the extended chain-algebra octonionic aside; the closed forms of embedded $SU(3)$ elements in biquaternion parameters; the informational interpretation and lattice references; and the supplied/imported/not-supplied ledger in full.
 
-Kept: the claim with $\dim\mathrm{U}(2)=4$ against $\dim\mathrm{SU}(3)=8$ and the electroweak factor; the $\mathbf{8}_0\subset\mathbf{15}$ restatement with $8=15-1-6$ and $\mathfrak{su}(4)\cap\operatorname{Comm}L(\mathbb{H})=\mathfrak{su}(2)$; the tier T3 and the Layer-A/Layer-B reading with $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$ and the Conway words; the QCD action and field strength with $g_s$ and $f_{ab}$; both Gell-Mann displays with the normalisation; every listed $f$ and $d$ component; the recomputation check with machine-precision imaginary parts; the beta function with $b_0=11$ and $b_0=7$ at six flavours; asymptotic freedom and the area law; the three octet facts and the vanishing $SU(2)$ symmetric invariant; the free-constituent statement and both qualifications; $\mathbb{B}_\Phi$ and the Cartan decomposition; the compactness and negative-norm argument; the module argument including the even-dimension escape for the octet; the structure constants $f_{ab}=2\varepsilon_{ab}$ in both bases; the anticommutator display and $d_{ab}=0$; the octonion data with $G_2$, $\dim14$, $\mathbb{R}\oplus\mathbb{C}^3$, the Fano plane; the non-associativity and Jacobiator display; the connection-construction dependence on the Jacobi identity; the embedding display with $SU(3)\subset\mathrm{U}(3)\subset\mathrm{U}(4)$ and $\dim_{\mathbb{R}}SU(4)=15$; the $\mathcal{A}_{\imath}$ display and the external-index price; and the three boundary statements.
+Kept: the claim with $\dim\mathrm{U}(2)=4$ against $\dim\mathrm{SU}(3)=8$ and the electroweak factor; the $\mathbf{8}_0\subset\mathbf{15}$ restatement with $8=15-1-6$ and $\mathfrak{su}(4)\cap\operatorname{Comm}L(\mathbb{H})=\mathfrak{su}(2)$; the tier T3 and the Layer-A/Layer-B reading with $\mathrm{Stab}_{\mathrm{SU}(4)}(\mathbb{C}e_t)$ and the Conway words; the QCD action and field strength with $g_s$ and $f_{abc}$; both Gell-Mann displays with the normalisation; every listed $f$ and $d$ component; the recomputation check with machine-precision imaginary parts; the beta function with $b_0=11$ and $b_0=7$ at six flavours; asymptotic freedom and the area law; the three octet facts and the vanishing $SU(2)$ symmetric invariant; the free-constituent statement and both qualifications; $\mathbb{B}_\Phi$ and the Cartan decomposition; the compactness and negative-norm argument; the module argument including the even-dimension escape for the octet; the structure constants $f_{abc}=2\varepsilon_{abc}$ in both bases; the anticommutator display and $d_{abc}=0$; the octonion data with $G_2$, $\dim14$, $\mathbb{R}\oplus\mathbb{C}^3$, the Fano plane; the non-associativity and Jacobiator display; the connection-construction dependence on the Jacobi identity; the embedding display with $SU(3)\subset\mathrm{U}(3)\subset\mathrm{U}(4)$ and $\dim_{\mathbb{R}}SU(4)=15$; the $\mathcal{A}_{\imath}$ display and the external-index price; and the three boundary statements.

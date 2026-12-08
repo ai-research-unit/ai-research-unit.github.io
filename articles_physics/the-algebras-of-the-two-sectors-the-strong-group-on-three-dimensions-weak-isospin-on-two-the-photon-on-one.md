@@ -72,7 +72,7 @@ $$
 
 The isomorphism is not the physics. This is the distinction the sector lives or dies by.
 
-**3.1 The algebra.** $\mathfrak{su}(2)$ is spanned by three generators obeying $[T_a,T_b]=i\varepsilon_{ab}T_c$, and the model has two copies of it, one per weak factor. As abstract algebras the two are isomorphic; as subalgebras of $\mathfrak{su}(4)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(2)$ they are different subspaces.
+**3.1 The algebra.** $\mathfrak{su}(2)$ is spanned by three generators obeying $[T_a,T_b]=i\varepsilon_{abc}T_c$, and the model has two copies of it, one per weak factor. As abstract algebras the two are isomorphic; as subalgebras of $\mathfrak{su}(4)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(2)$ they are different subspaces.
 
 **3.2 The two modules.** The left copy acts on $\mathbb C^2_L$, the right on $\mathbb C^2_R$, and the carrier sees neither: both weak factors are external to the $\mathbf4$ and act on the two-index structure $(\mathbf2,\mathbf1)$ and $(\mathbf1,\mathbf2)$. So the two copies are told apart by their modules and by nothing else.
 

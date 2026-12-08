@@ -274,7 +274,7 @@ $$
 
 The gammas are a frame of $\mathrm{Cl}_{1,3}(\mathbb{C})=M_4(\mathbb{C})$, not a different algebra. The generator of the charged current of this article is $\gamma_{\imath}$ in these names, and the label $L$ of the body is what the older notation writes with the projector $P_L$; that projector is a named object of the older notation, and it needs no formula here.
 
-**The squares.** Every square is a basis operator square, with $L_aR_bL_cR_d=L_{a}R_{db}$, and the only sources of a sign are $i^2=-1$ and the squares of the imaginary units, $\vec e_{\imath}^2=-e_t$ and $e_t^2=e_t$:
+**The squares.** Every square is a basis operator square, with $L_aR_bL_cR_d=L_{ac}R_{db}$, and the only sources of a sign are $i^2=-1$ and the squares of the imaginary units, $\vec e_{\imath}^2=-e_t$ and $e_t^2=e_t$:
 
 $$
 \gamma_5^2=(-i)^2L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}=(-1)L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z^2}=(-1)(-I_4)=I_4,
@@ -311,7 +311,7 @@ $$
 
 $$
 [\gamma_{\imath},\gamma_{\jmath}]=2\gamma_{\imath}\gamma_{\jmath}\quad(\imath\ne\jmath),\qquad
-[\gamma_a,S_{cd}]=\varepsilon_a\delta_{a}\gamma_d-\varepsilon_a\delta_{ad}\gamma_c,\qquad
+[\gamma_a,S_{cd}]=\varepsilon_a\delta_{ac}\gamma_d-\varepsilon_a\delta_{ad}\gamma_c,\qquad
 S_{cd}=\tfrac14[\gamma_c,\gamma_d] .
 $$
 

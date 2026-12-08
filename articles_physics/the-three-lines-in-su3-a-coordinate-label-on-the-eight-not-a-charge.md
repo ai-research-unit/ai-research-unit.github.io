@@ -110,7 +110,7 @@ $$
 
 **with $\lambda_{\mathrm{emb},3}=\operatorname{diag}(0,1,-1,0)$ and $\lambda_{\mathrm{emb},8}=\tfrac{1}{\sqrt3}\operatorname{diag}(0,1,1,-2)$.** Three things follow, and each corrects a natural guess.
 
-- The factor $i$ is a convention, not a rescaling. The corpus's generators are anti-Hermitian and Gell-Mann's are Hermitian; $d_{a}=i\,(\text{real symmetri})$ throughout, exactly as the planes are $iS_{jk}$.
+- The factor $i$ is a convention, not a rescaling. The corpus's generators are anti-Hermitian and Gell-Mann's are Hermitian; $d_{a}=i\,(\text{real symmetric})$ throughout, exactly as the planes are $iS_{jk}$.
 - The individual norms agree. $\operatorname{tr}(d_{a}^{\dagger}d_{a})=2$ and $\operatorname{tr}(\lambda_{a}\lambda_{b})=2\delta_{ab}$, so $d_{2}$ is *literally* $i\lambda_{\mathrm{emb},3}$ and no normalisation differs between the two conventions.
 - The change of basis is not orthogonal. $d_{3}$ is a unit-coefficient combination of the two, and $\operatorname{tr}(d_{2}^{\dagger}d_{3})=-1$, so the corpus's pair is a sheared basis of the same plane, not a rotated one.
 

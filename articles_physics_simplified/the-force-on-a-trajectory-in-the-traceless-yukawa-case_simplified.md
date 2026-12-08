@@ -12,7 +12,7 @@
 $$
 m\frac{dv_{\mu}}{d\tau}=g\sum_{a}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}q_{a}v_{\nu},
 \qquad
-\frac{dq_{a}}{d\tau}=-g\sum_{b,c}f_{ab}\sum_{\mu}\varepsilon_{\mu}v_{\mu}A_{b,\mu}q_{c}.
+\frac{dq_{a}}{d\tau}=-g\sum_{b,c}f_{abc}\sum_{\mu}\varepsilon_{\mu}v_{\mu}A_{b,\mu}q_{c}.
 $$
 
 The force is the field strength and the velocity; the precession is the connection and the structure constants. Neither contains $y$ or $y'$, so neither moves.

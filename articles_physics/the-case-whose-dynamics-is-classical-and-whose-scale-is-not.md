@@ -80,7 +80,7 @@ Weyl fields at two states each, sixteen.
 $$
 \frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}(s)F_{a,\imath\jmath}\dot r^{\jmath},
 \qquad
-\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{ab}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
+\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
 $$
 
 Both equations are statements about a prescribed classical connection. There is no action constant in either, and there is

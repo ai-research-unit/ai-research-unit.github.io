@@ -24,6 +24,7 @@ constant, so a page that spends c as a name keeps its c and stays in the queue.
 The queue is a reading list, not a work estimate.
 """
 import re
+from collections import Counter
 import sys
 
 import pathlib
@@ -46,10 +47,22 @@ RULES = (
     (re.compile(r'(?<![A-Za-z\\])p\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'p^{2}'),
     (re.compile(r'(?<![A-Za-z\\])m\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'm'),
     (re.compile(r'(?<![A-Za-z\\])m\s*\\?,?\s*c(?![A-Za-z_^])'), r'm'),
+    # an unbraced power that runs into a digit: c^24\pi^2 is the square of the
+    # speed times four pi squared, read by any regex as c to the twenty-fourth
+    (re.compile(r'(?<![A-Za-z\\^_])c\s*\^\s*2\s*(?=\d)'), ''),
+    (re.compile(r'(?<![A-Za-z\\^_])c\s*\^\s*\{\s*2\s*\}\s*(?=\d)'), ''),
+    # a power at the head of a term
+    (re.compile(r'(^|[=+\-(\[])\s*c\s*\^\s*\{\s*-\s*[1-5]\s*\}'), lambda m: m.group(1) + '1'),
+    (re.compile(r'(^|[=\-(\[])\s*c\s*\^\s*(?:\{\s*2\s*\}|2(?!\d))(?![0-9])'), lambda m: m.group(1) + '1'),
+    # a number times the square of the speed is that number
+    (re.compile(r'(?<=[0-9\}])\s*c\s*\^\s*\{\s*[2-5]\s*\}'), ''),
+    (re.compile(r'(?<=[0-9\}])\s*c\s*\^\s*[2-5](?!\d)'), ''),
     (re.compile(r'([A-Za-z])\s*\^\s*(?:\{\s*(\d)\s*\}|(\d)(?!\d))\s*c\s*\^\s*(?:\{\s*(\d)\s*\}|(\d)(?!\d))'),
      lambda m: m.group(1) + '^{' + (m.group(2) or m.group(3)) + '}'),
     # the speed as the last factor inside a group, including after a subscript sign
-    (re.compile(r'(?<=[A-Za-z0-9\)\}\]\}])\s*c(?=\s*\})'), ''),
+    # the speed as the last factor of a brace group; a letter before it is a
+    # subscript, not a factor: S_{abc} and \text{cyclic} must keep the letter
+    (re.compile(r'(?<=[0-9\)\}\]\}])\s*c(?=\s*\})'), ''),
     (re.compile(r'(?<=_[-+])\s*c(?=\s*\})'), ''),
     # a power-counting label: the small parameter of these expansions is the
     # velocity, so a term of order one over the speed squared is order v squared
@@ -76,7 +89,7 @@ RULES = (
     # The macros that begin a term: a vector, a derivative, a Greek letter.  A
     # relation is not a term: c\neq 1 is a statement about the constant, and
     # deleting the letter leaves \neq 1, which says nothing.
-    (re.compile(r'(?<![A-Za-z\\_])c(?=\\(?!neq|ne|le|ge|leq|geq|ll|gg|lt|gt|to|rightarrow|leftarrow|pm|mp|times|cdot|approx|equiv|sim|simeq|cong|in|notin|subset|cup|cap|quad|qquad|text|mathrm|left|right|bigl|bigr|Big|big|lvert|rvert|vert|langle|rangle|label|tag|nonumber|notag|hspace))'), ''),
+    (re.compile(r'(?<![A-Za-z\\_])(?<![_^]\{)c(?=\\(?!\}|neq|ne|le|ge|leq|geq|ll|gg|lt|gt|to|rightarrow|leftarrow|pm|mp|times|cdot|approx|equiv|sim|simeq|cong|in|notin|subset|cup|cap|quad|qquad|text|mathrm|left|right|bigl|bigr|Big|big|lvert|rvert|vert|langle|rangle|label|tag|nonumber|notag|hspace))'), ''),
     # after a modulus, a thin space, or a coupling: a trailing factor
     (re.compile(r'(?<=[\|\}])\s*\\?,?\s*c(?![A-Za-z_^])'), ''),
     (re.compile(r'\\,\s*c(?![A-Za-z_])'), ' '),
@@ -120,6 +133,17 @@ DAMAGE = (
     re.compile(r'\\frac\s*\{\s*\}\s*\{'),
     re.compile(r'\(\s*\)'),
 )
+
+
+# A group is an index or a word, never a unit. Losing one is invisible to every
+# shape and validity test: \varepsilon_{abc} and \varepsilon_{ab} both parse and
+# both read as converted, so the guard is on the tokens themselves.
+GROUP = re.compile(r'_\{[^{}]{1,24}\}|\\text\{[^{}]{1,24}\}|\\\{[^{}]{1,24}\\}')
+
+
+def unfaithful(before, after):
+    """Groups the conversion dropped -- the one change no other test can see."""
+    return sorted(Counter(GROUP.findall(before)) - Counter(GROUP.findall(after)))
 
 
 def damaged(text):
@@ -193,13 +217,14 @@ def convert_span(span):
     # around it has to be rewritten, which no substitution can do
     if DECLARATION.match(span.strip()):
         return span
-    # a font-switched letter is a label, not the speed: the critical field
-    # F_{\mathrm c} and the transpose Q_{\mathrm c} must keep their letter
+    # a font-switched or operator-bound letter is a label, not the speed: the
+    # critical field F_{\mathrm c}, the transpose Q_{\mathrm c}, the matrix
+    # whose determinant is written \det c must keep their letter
     held = []
     def hold(m):
         held.append(m.group(0))
         return '\x01%d\x02' % (len(held) - 1)
-    span = re.sub(r'\\mathrm\s*c(?![A-Za-z])', hold, span)
+    span = re.sub(r'\\(?:mathrm|det|mathbf)\s*c(?![A-Za-z])', hold, span)
     span = defrac(span)
     for rx, rep in RULES:
         span = rx.sub(rep, span)
@@ -218,6 +243,20 @@ PROSE = (
     (re.compile(r'\$c\$\s+the speed of light\s*,\s*'), ''),
     (re.compile(r'\$c\$\s+the speed of light\b'), 'the speed'),
     (re.compile(r'\s+in units of \$c\$'), ''),
+    (re.compile(r'\$G\$ and \$c\$ divided out'), '$G$ divided out'),
+    (re.compile(r'[Ww]ith \$c\$, \$G\$ and the action constant'), 'With $G$ and the action constant'),
+    (re.compile(r'moves at \$c\$'), 'moves at the speed of light'),
+    (re.compile(r'speed below \$c\$'), 'subluminal speed'),
+    (re.compile(r'\$r_s\$ and \$c\$'), '$r_s$'),
+    # the symbol list: "$c$ the light speed" is the entry, and the entry is the
+    # declaration; the words stay, the letter goes
+    (re.compile(r'\$c\$\s+(?:the\s+)?(?:local\s+)?(?:light|lighting)\s*speed'), 'the light speed'),
+    (re.compile(r'\$c\$\s+(?:the\s+)?limiting\s+speed'), 'the limiting speed'),
+    (re.compile(r'the\s+(?:local\s+)?light\s+speed\s+\$c\$'), 'the light speed'),
+    (re.compile(r'the\s+speed\s+\$c\$'), 'the speed'),
+    (re.compile(r'the factor \$c\$'), 'the factor of the speed'),
+    (re.compile(r'\$c\$ is in the arena'), 'the speed is in the arena'),
+    (re.compile(r'at fixed \$c\$ and \$e\$'), 'at fixed speed and charge'),
     (re.compile(r'power of \$c\$'), 'power of the speed'),
     (re.compile(r'factors of \$c\$'), 'factors of the speed'),
     (re.compile(r'\$h\$ and \$c\$ multiply no row, so they are not parameters\.'),
@@ -225,7 +264,17 @@ PROSE = (
 )
 
 
+ROW_SPEED = re.compile(r'^[^\n]*\|\s*\$c(?:=1)?\$\s*\|\s*[^|\n]*(?:[Ss]peed of light|light speed|limiting speed)[^|\n]*\|[^\n]*\n', re.M)
+ROW_CELL = re.compile(r'\|\s*\$c(?:=1)?\$\s*,\s*')
+ROW_TAIL = re.compile(r',\s*\$c(?:=1)?\$\s*(?=\|)')
+
+
 def prose(text):
+    # a symbol-table row whose entry *is* the constant: with the speed one the
+    # row is the declaration and goes; a row that also names an object keeps it
+    text = ROW_SPEED.sub('', text)
+    text = ROW_CELL.sub('| ', text)
+    text = ROW_TAIL.sub(' ', text)
     for rx, rep in PROSE:
         text = rx.sub(rep, text)
     return text
@@ -237,7 +286,11 @@ def convert(text):
         out.append(text[last:m.start()])
         group = 1 if m.group(1) is not None else 2
         delim = "$$" if group == 1 else "$"
-        out.append(delim + convert_span(m.group(group)) + delim)
+        before = m.group(group)
+        after = convert_span(before)
+        # a rule that drops an index or a word has broken the span; the span is
+        # then left as it stands, so a latent defect cannot travel into a page
+        out.append(delim + (before if unfaithful(before, after) else after) + delim)
         last = m.end()
     out.append(text[last:])
     return prose("".join(out))

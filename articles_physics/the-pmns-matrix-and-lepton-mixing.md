@@ -51,7 +51,7 @@ physical parameters — if the neutrinos are Dirac. The $5$, not $6$, is the poi
 **What changes when they are Majorana.** A Majorana mass term $\bar\xi_{\mathrm{neu}}\xi_{\mathrm{neu}}$ is not invariant under an arbitrary rephasing: only the sign is free. Each neutrino field therefore loses one rephasing, and the count rises by two:
 
 $$
-4\ \text{Dira}\quad\longrightarrow\quad 6\ \text{Majorana}
+4\ \text{Dirac}\quad\longrightarrow\quad 6\ \text{Majorana}
 =
 3\ \text{angles}+1\ \text{Dirac phase}+2\ \text{Majorana phases}.
 $$

@@ -42,7 +42,7 @@ $$
 \qquad
 \tilde A_{\Phi}=\sum_{a}\tilde A_{\Phi,a}T_{a},
 \qquad
-[T_{a},T_{b}]=i f_{ab}T_{c},
+[T_{a},T_{b}]=i f_{abc}T_{c},
 $$
 with $T_{a}$ a basis of the group's Lie algebra and $\kappa$ the coupling. The *count* of the category is the number of these generators that the category gauges, $\dim\mathfrak{g}$.
 

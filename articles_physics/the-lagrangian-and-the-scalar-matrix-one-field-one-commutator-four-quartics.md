@@ -60,7 +60,7 @@ Four kinds of term, counted.
 $$
 \operatorname{tr}\bigl(D_{\imath}Ξ\bigr)^{\dagger}\bigl(D_{\imath}Ξ\bigr)
 =
-\underbrace{\operatorname{tr}\partial_{\imath}Ξ^{\dagger}\partial_{\imath}Ξ}_{\text{kineti}}
+\underbrace{\operatorname{tr}\partial_{\imath}Ξ^{\dagger}\partial_{\imath}Ξ}_{\text{kinetic}}
 \underbrace{-2ig_4A_{a,\imath}\operatorname{tr}\bigl(\partial_{\imath}Ξ\,[t_{a},Ξ]\bigr)}_{\text{one connection}}
 \underbrace{+g_4^{2}A_{a,\imath}A_{b,\imath}\operatorname{tr}\bigl([t_{a},Ξ]^{\dagger}[t_{b},Ξ]\bigr)}_{\text{two connections}} .
 $$

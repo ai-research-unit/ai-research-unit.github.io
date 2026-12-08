@@ -401,7 +401,7 @@ The script constructs the spin generators from the raising and lowering operator
 
 | symbol | meaning |
 |---|---|
-| $J_{a}$ | the angular momentum generators, $[J_{a},J_{b}]=i\epsilon_{ab}J_{c}$ |
+| $J_{a}$ | the angular momentum generators, $[J_{a},J_{b}]=i\epsilon_{abc}J_{c}$ |
 | $\sigma_{a}$ | the Pauli matrices, the $j=\tfrac12$ generators |
 | $S(\omega)$ | the spinor representative of the Lorentz transformation $\Lambda(\omega)$ |
 | $\sigma^{{\imath}{\jmath}}$ | the Lorentz generators in the spinor representation |

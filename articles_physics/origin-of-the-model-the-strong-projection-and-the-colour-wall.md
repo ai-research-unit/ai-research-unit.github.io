@@ -38,14 +38,14 @@ which is which on every page.
 **Why this article exists.** Every later article in the category prints a colour index. A colour index is not an
 element of $\mathbb{B}$, and a reader who is not told so at the front will read the rest of the category as a
 derivation. This article states the wall once, with its premise, so that the nineteen articles behind it can use
-$g_s$, $T_a$ and $f_{ab}$ without each one re-opening the question. It also fixes the conventions, because a
+$g_s$, $T_a$ and $f_{abc}$ without each one re-opening the question. It also fixes the conventions, because a
 category that writes $\sum_{\imath}\varepsilon_{\imath}$ and a category that writes a mostly-minus metric are not the same
 category.
 
 ## What the Category Is
 
 **The group.** $\mathrm{SU}(3)$ colour: simple, rank two, dimension eight, three colours, one coupling $g_s$. The
-structure constants $f_{ab}$ and the Casimirs are properties of the representation and not parameters:
+structure constants $f_{abc}$ and the Casimirs are properties of the representation and not parameters:
 $C_A=3$ for the adjoint, $C_F=\tfrac43$ for the fundamental, $T_R=\tfrac12$ for the normalisation. The group is
 unbroken below the restructuring scale; the vacuum carries no colour charge.
 
@@ -172,7 +172,7 @@ term is $-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}-m_f$.
 **Indices.** Triplet $i,j,k,l=1,2,3$; adjoint $a,b,,\dots,8$; flavour $f$. The triplet index never mixes with
 flavour. Generators $T_a=\digamma_{\mathrm{gmn},a}/2$ with $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$; the covariant
 derivative is $D_{\imath}=\partial/\partial R_{\imath}-ig_sG_{a,\imath}T_a$ on the triplet, $-T_a^{*}$ on the
-antitriplet, and $-if_{ab}$ on the octet.
+antitriplet, and $-if_{abc}$ on the octet.
 
 **Gauge parameter.** $\zeta$, with $\zeta=1$ the Feynman representative.
 
@@ -250,7 +250,7 @@ $\mathbb{B}\otimes\mathfrak{su}(3)$. The algebra acts on the spacetime index and
 every operation that touches the spacetime index alone — the exterior derivative, the Hodge star on a fixed colour
 component, the split into electric and magnetic parts — is the algebra's and is exact.
 
-**Reachable: the curvature's definition.** $\tilde G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}- \partial_{\jmath} G_{a,\imath}+g_sf_{ab}G_{b,\imath}G_{c,\jmath}$
+**Reachable: the curvature's definition.** $\tilde G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}- \partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$
 is a definition, and the only part of it the algebra
 supplies is the antisymmetrised derivative. The commutator term is a matrix product in the colour space, which is
 associativity applied to an imported product.
@@ -325,7 +325,7 @@ and, with it, the only explanation in the corpus of why the number of colours is
 fix it. What the primordial category does not supply is the reason the restructuring happens at the scale it does.
 
 **Beside: electrodynamics.** The abelian category supplies the model for what a partial dictionary looks like when it
-is total, the conventions that make the two comparable, and the limit $f_{ab}\to0$ that turns every strong equation
+is total, the conventions that make the two comparable, and the limit $f_{abc}\to0$ that turns every strong equation
 into an electromagnetic one. Almost every section of this category states its content twice for that reason: once in
 the strong form and once as the abelian limit, so that the reader can see which part of a statement is colour and
 which part is gauge theory.
@@ -379,7 +379,7 @@ Model's strong sector makes, and the category reproduces them without adjusting 
 | $N_c=3$ | the number of colours | measured |
 | $\mathbf 3$, $\bar{\mathbf 3}$, $\mathbf 8$ | fundamental, antifundamental, adjoint | group theory |
 | $T_a$, $a=1,\dots,8$ | the generators, $T_a=\digamma_{\mathrm{gmn},a}/2$ | imported |
-| $f_{ab}$, $d_{ab}$ | structure constants, symmetric tensor | imported |
+| $f_{abc}$, $d_{abc}$ | structure constants, symmetric tensor | imported |
 | $C_A=3$, $C_F=\tfrac43$, $T_R=\tfrac12$ | Casimirs | functions of $N_c$ |
 | $G_{a,\imath}$ | the gluon potential, adjoint-valued one-form | native kinematics |
 | $G_{a,\imath\jmath}$ | the field strength | native kinematics |

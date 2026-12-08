@@ -240,7 +240,7 @@ The existence half of the self-duality story is an explicit solution. The standa
 Work on the Euclidean slice with the $\mathrm{SU}(2)$ basis $T_a=\tfrac12 \vec e_a$, $a=1,2,3$, so that
 
 $$
-[T_a,T_b]=\epsilon_{ab}T_c,
+[T_a,T_b]=\epsilon_{abc}T_c,
 \qquad
 2\,\mathrm{S}(T_aT_b)=-\tfrac12\delta_{ab},
 $$
@@ -365,7 +365,7 @@ This article has treated the localised finite-energy solutions of the biquaterni
 | $\langle\tilde{F}\rangle_{\natural}=\tilde{F}\tilde{F}^{\natural}=-(I_1+2iI_2)$ | The biquaternion norm |
 | $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a}\vec e_a$ | Non-abelian connection, $\mathrm{SU}(2)=\mathrm{span}_{\mathbb R}\{\vec e_x,\vec e_y,\vec e_z\}$ |
 | $\mathcal{F}=\tfrac12\sum_{\imath,\jmath} F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$ | Biquaternion representative of the non-abelian curvature |
-| $T_a=\tfrac12 \vec e_a$ | $\mathrm{SU}(2)$ generators, $[T_a,T_b]=\sum_c\epsilon_{ab}T_c$ |
+| $T_a=\tfrac12 \vec e_a$ | $\mathrm{SU}(2)$ generators, $[T_a,T_b]=\sum_c\epsilon_{abc}T_c$ |
 | $D_{\imath}$ | Covariant derivative |
 | $\mathrm{Tr}$ | Matrix trace on the group factor |
 | $\mathrm{S}$ | Scalar part of an element; the reading of a biquaternion product |

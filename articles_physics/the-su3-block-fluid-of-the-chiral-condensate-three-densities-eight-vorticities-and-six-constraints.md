@@ -112,7 +112,7 @@ $$
 \sum_{\imath}\varepsilon_{\imath}D_{\imath}j_{a,\imath}=0
 \quad\Longrightarrow\quad
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}j_{a,\imath}
-=-g_{3}\sum_{b,c}f_{ab}\sum_{\imath}\varepsilon_{\imath}A_{b,\imath}j_{c,\imath}.
+=-g_{3}\sum_{b,c}f_{abc}\sum_{\imath}\varepsilon_{\imath}A_{b,\imath}j_{c,\imath}.
 $$
 
 The failure is one term and it is the same term as the vorticity's transport. No linear combination of the eight is ordinarily conserved: such a combination would be a central element of $\mathfrak{su}(3)$, and $\mathfrak{su}(3)$ is simple. So the strong fluid conserves its current covariantly and conserves no colour charge ordinarily, exactly as the primordial fluid conserves none of the fifteen.
@@ -173,7 +173,7 @@ No generic solution is known. The eight Yang–Mills equations are not integrabl
 
 1. $4=\mathbf1\oplus\mathbf3$ and $1+6+9=16$: the block decomposition exhausts the parent's components.
 2. The eight connections are the adjoint of the stabiliser; the ninth direction is the $\mathrm{U}(3)$ trace, identified with $B-L$.
-3. The ordinary continuity fails by $-g_{3}f_{ab}A_{b}j_{c}$, the same term as the vorticity's transport.
+3. The ordinary continuity fails by $-g_{3}f_{abc}A_{b}j_{c}$, the same term as the vorticity's transport.
 4. No linear combination of the eight is ordinarily conserved, because $\mathfrak{su}(3)$ is simple.
 5. The restriction is consistent only on $J_{\mathrm{ofb}}=0$; the six off-block equations are constraints and not fluid equations.
 6. At the symmetric point the three densities collapse to one and $\operatorname{tr}\Xi_{3}=3\rho$ is the chiral condensate.

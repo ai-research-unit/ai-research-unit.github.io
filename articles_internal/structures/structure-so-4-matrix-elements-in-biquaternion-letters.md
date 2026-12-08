@@ -14,7 +14,7 @@
 
 | the trap | the correction |
 |---|---|
-| the right multiplication is a representation like the left | it is a representation of the opposite algebra, $[R_a,R_b]=-2\varepsilon_{ab}R_c$ |
+| the right multiplication is a representation like the left | it is a representation of the opposite algebra, $[R_a,R_b]=-2\varepsilon_{abc}R_c$ |
 | the left multiplication *is* the self-dual triple | it is minus the triple, $L_{\vec e_a}=-\omega_a$ |
 | $J_+J_-=J^{2}-J_3^{2}+J_3$, as in the textbooks | $J_+J_-=J^{2}-J_3^{2}+iJ_3$ for the anti-Hermitian generators |
 
@@ -59,23 +59,23 @@ This is the biquaternion form of the paper's $3+3=6$: the two summands are the l
 
 ### The Bracket, and the Sign of the Right Side
 
-**The left side is a representation.** The map $\tilde Q\mapsto L_{\tilde Q}$ is multiplicative, $L_{\tilde Q_1}L_{\tilde Q_2}=L_{\tilde Q_1\tilde Q_2}$, so it is a homomorphism of algebras and therefore of Lie algebras. With $[\vec e_a,\vec e_b]=2\varepsilon_{ab}\vec e_c$ on the base,
+**The left side is a representation.** The map $\tilde Q\mapsto L_{\tilde Q}$ is multiplicative, $L_{\tilde Q_1}L_{\tilde Q_2}=L_{\tilde Q_1\tilde Q_2}$, so it is a homomorphism of algebras and therefore of Lie algebras. With $[\vec e_a,\vec e_b]=2\varepsilon_{abc}\vec e_c$ on the base,
 
 $$
-[\mathcal{L}_a,\mathcal{L}_b]=2\varepsilon_{ab}\,\mathcal{L}_c .
+[\mathcal{L}_a,\mathcal{L}_b]=2\varepsilon_{abc}\,\mathcal{L}_c .
 $$
 
 **The right side is an anti-representation.** The map $\tilde Q\mapsto R_{\tilde Q}$ reverses the order, $R_{\tilde Q_1}R_{\tilde Q_2}=R_{\tilde Q_2\tilde Q_1}$, because a product is associative, so
 
 $$
-[\mathcal{R}_a,\mathcal{R}_b]=\mathcal{R}_{[\vec e_b,\vec e_a]}=-2\varepsilon_{ab}\,\mathcal{R}_c .
+[\mathcal{R}_a,\mathcal{R}_b]=\mathcal{R}_{[\vec e_b,\vec e_a]}=-2\varepsilon_{abc}\,\mathcal{R}_c .
 $$
 
 **Two representations of one algebra on two sides are two different things.** The left copy is a subalgebra of $M_4(\mathbb{C})$ isomorphic to $\mathbb{B}$, the right copy is a subalgebra isomorphic to the opposite algebra $\mathbb{B}_{\mathrm{opp}}$ (*Families of Matrix Representations*, §*What the Laws Give the Two Families*), and the opposite algebra is the algebra with the bracket reversed. The minus sign is therefore structural and not a slip, and it is the first place where a translation made in a hurry invents one.
 
 **The cross brackets vanish.** $[\mathcal{L}_a,\mathcal{R}_b]=0$ for all nine pairs, because multiplication is associative: $\vec e_a(\tilde\Xi\vec e_b)=(\vec e_a\tilde\Xi)\vec e_b$. This is the algebra statement behind the commutativity of the two isoclinic spheres.
 
-**The cure for the sign is one minus.** Put $\mathcal{R}'_a=-\mathcal{R}_a$. Then $[\mathcal{R}'_a,\mathcal{R}'_b]=2\varepsilon_{ab}\mathcal{R}'_c$, the two triples bracket with the same constants, and the algebra splits as two ideals. The cure is the choice $\mathcal{R}'_a=-R_{\vec e_a}=\tau_a$, and not a rescaling.
+**The cure for the sign is one minus.** Put $\mathcal{R}'_a=-\mathcal{R}_a$. Then $[\mathcal{R}'_a,\mathcal{R}'_b]=2\varepsilon_{abc}\mathcal{R}'_c$, the two triples bracket with the same constants, and the algebra splits as two ideals. The cure is the choice $\mathcal{R}'_a=-R_{\vec e_a}=\tau_a$, and not a rescaling.
 
 ### The Dictionary with the Self-Dual Triples
 
@@ -89,7 +89,7 @@ and the six identities are exact.
 
 **What this says in words.** The self-dual triple is minus the left multiplication by the three real vector units; the anti-self-dual triple is minus the right multiplication by the same three. The paper's two ideals therefore have a one-word description each, and the description names the object the ideal acts on: the left ideal rotates the factor written before the field, the right ideal the factor written after it.
 
-**The two dictionaries name the generator with opposite signs.** The other article writes $J_a^{+}=-\tfrac12\omega_a$ and $J_a^{-}=\tfrac12\tau_a$, with $[J_a^{+},J_b^{+}]=\varepsilon_{ab}J_c^{+}$. In the letters $J_a^{+}=L_{\vec e_a/2}$, the left multiplication by $\tfrac12\vec e_a$, which is $L_{-J_a}$ for the abstract generator $J_a=-\tfrac12\vec e_a$ of *$\mathfrak{su}(2)$, $\mathfrak{su}(n)$ and the Anti-Hermitian Question in Biquaternion Language*. So the two articles name the same generator with opposite signs, and the brackets follow the naming: $[J_a^{+},J_b^{+}]=+\varepsilon_{ab}J_c^{+}$ against $[J_a,J_b]=-\varepsilon_{ab}J_c$. Both are consistent, because $L$ is a homomorphism and carries whichever sign the generator carries, and a computation that mixes the two namings reverses every bracket it touches.
+**The two dictionaries name the generator with opposite signs.** The other article writes $J_a^{+}=-\tfrac12\omega_a$ and $J_a^{-}=\tfrac12\tau_a$, with $[J_a^{+},J_b^{+}]=\varepsilon_{abc}J_c^{+}$. In the letters $J_a^{+}=L_{\vec e_a/2}$, the left multiplication by $\tfrac12\vec e_a$, which is $L_{-J_a}$ for the abstract generator $J_a=-\tfrac12\vec e_a$ of *$\mathfrak{su}(2)$, $\mathfrak{su}(n)$ and the Anti-Hermitian Question in Biquaternion Language*. So the two articles name the same generator with opposite signs, and the brackets follow the naming: $[J_a^{+},J_b^{+}]=+\varepsilon_{abc}J_c^{+}$ against $[J_a,J_b]=-\varepsilon_{abc}J_c$. Both are consistent, because $L$ is a homomorphism and carries whichever sign the generator carries, and a computation that mixes the two namings reverses every bracket it touches.
 
 ### The Casimir of Each Copy
 
@@ -318,7 +318,7 @@ checked on the $2\times2$ with residual zero, and $\sum_a J_a^{2}=-\tfrac34$. Th
 
 ## Summary
 
-**The algebra.** $\mathfrak{so}(4)$ is the span of the left and the right multiplications by the three real vector units, $L_{\vec e_a}=-\omega_a$ and $R_{\vec e_a}=-\tau_a$, six operators that span a six-dimensional space, which is every antisymmetric matrix. The left side is a representation and the right side an anti-representation, $[\mathcal{L}_a,\mathcal{L}_b]=2\varepsilon_{ab}\mathcal{L}_c$ against $[\mathcal{R}_a,\mathcal{R}_b]=-2\varepsilon_{ab}\mathcal{R}_c$, and the cross brackets vanish. Each copy has Casimir $-3$ on the four real dimensions, that is $-\tfrac34$ at spin one half.
+**The algebra.** $\mathfrak{so}(4)$ is the span of the left and the right multiplications by the three real vector units, $L_{\vec e_a}=-\omega_a$ and $R_{\vec e_a}=-\tau_a$, six operators that span a six-dimensional space, which is every antisymmetric matrix. The left side is a representation and the right side an anti-representation, $[\mathcal{L}_a,\mathcal{L}_b]=2\varepsilon_{abc}\mathcal{L}_c$ against $[\mathcal{R}_a,\mathcal{R}_b]=-2\varepsilon_{abc}\mathcal{R}_c$, and the cross brackets vanish. Each copy has Casimir $-3$ on the four real dimensions, that is $-\tfrac34$ at spin one half.
 
 **The group.** $\mathrm{SO}(4)$ is $S^{3}\times S^{3}$ modulo $\{\pm(e_t,e_t)\}$, acting by $\tilde q\,x\,\tilde p^{\natural}$. The action is bilinear, of degree one in each versor, orthogonal of determinant one. The diagonal is the rotor, it fixes $e_t$, and it is the stabiliser of a point, so $\mathrm{SO}(4)/S^{3}_{\mathrm{diag}}\cong S^{3}$.
 
@@ -349,8 +349,8 @@ checked on the $2\times2$ with residual zero, and $\sum_a J_a^{2}=-\tfrac34$. Th
 | $\lvert\pm\pm\rangle$ | the four joint states of $\mathcal{L}_z$ and $\mathcal{R}_z$ |
 | $q_t$, $\vec q_{V}$ | the scalar component and the vector part of the versor |
 | $d^{j}_{mm'}$ | the reduced matrix element, $N\lvert\vec q_{V}\rvert^{m-m'}q_t^{m+m'}P_{j-m}^{(m-m',m+m')}(2q_t^{2}-1)$ |
-| $J_a$ | the abstract generator $-\tfrac12\vec e_a$, with $[J_a,J_b]=-\varepsilon_{ab}J_c$ |
-| $\varepsilon_{ab}$ | the Levi-Civita symbol, $\varepsilon_{xyz}=+1$ |
+| $J_a$ | the abstract generator $-\tfrac12\vec e_a$, with $[J_a,J_b]=-\varepsilon_{abc}J_c$ |
+| $\varepsilon_{abc}$ | the Levi-Civita symbol, $\varepsilon_{xyz}=+1$ |
 
 ## Further Reading
 
@@ -374,8 +374,8 @@ Scratch scripts under `/tmp/bq/`, outside the repository, recompute every claim 
 |---|---|---|
 | $L_{\vec e_a}=-\omega_a$ and $R_{\vec e_a}=-\tau_a$ | the six matrices | $0$ |
 | the six are independent and span the antisymmetric matrices | rank of the $16\times6$ array; a generic antisymmetric matrix | $6$; $0$ |
-| $[\mathcal{L}_a,\mathcal{L}_b]=2\varepsilon_{ab}\mathcal{L}_c$ | six brackets | $0$ |
-| $[\mathcal{R}_a,\mathcal{R}_b]=-2\varepsilon_{ab}\mathcal{R}_c$ | six brackets | $0$ |
+| $[\mathcal{L}_a,\mathcal{L}_b]=2\varepsilon_{abc}\mathcal{L}_c$ | six brackets | $0$ |
+| $[\mathcal{R}_a,\mathcal{R}_b]=-2\varepsilon_{abc}\mathcal{R}_c$ | six brackets | $0$ |
 | $[\mathcal{L}_a,\mathcal{R}_b]=0$ | nine brackets | $0$ |
 | $\sum_a\mathcal{L}_a^{2}=-3\,\mathrm I_4$ | the sum | $0$ |
 | $\sum_a(\tfrac12\mathcal{L}_a)^{2}=-\tfrac34$ | the sum | $0$ |

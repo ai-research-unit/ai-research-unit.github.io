@@ -631,7 +631,7 @@ A=K\exp(iB),
 \qquad
 K\in\mathrm{SO}(n,\mathbb{R}),
 \qquad
-B\in\mathfrak{so}(n,\mathbb{R})\ \text{real antisymmetri}.
+B\in\mathfrak{so}(n,\mathbb{R})\ \text{real antisymmetric}.
 $$
 
 **Proof.** The matrix $A^{*}A$ is Hermitian positive definite, so it has a unique Hermitian positive definite square root $P$, and $K=AP^{-1}$ is unitary. From $A^{\mathsf T}A=\mathrm I$ one gets $P^{\mathsf T}P=\mathrm I$, that is $\bar PP=\mathrm I$, and then $K$ is also complex orthogonal: $K^{\mathsf T}K=P^{-1}A^{\mathsf T}AP^{-1}=P^{-2}$ combined with $\bar PP=\mathrm I$ forces $K^{\mathsf T}K=\mathrm I$. A matrix both unitary and complex orthogonal is real by the proposition of the first section, so $K\in\mathrm{SO}(n,\mathbb{R})$. Writing $P=\exp(H)$ with $H$ Hermitian and using $\bar PP=\mathrm I$ gives $\bar H=-H$, and in the decomposition $H=S+iT$ with $S$ real symmetric and $T$ real anti-Hermitian this forces $S=0$, so $H=iB$ with $B$ real anti-Hermitian.

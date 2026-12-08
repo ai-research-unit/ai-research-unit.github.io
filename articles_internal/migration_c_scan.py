@@ -130,6 +130,8 @@ NOISE = re.compile(
     # \mathrm c is a named object (the critical field, the transpose), not the
     # letter: the unbraced form is written five thousand times in the corpus.
     r"\\mathrm\s*\{[^}]*\}|\\mathrm\s+[A-Za-z]|\\text\s*\{[^}]*\}|\\text\s+[A-Za-z]"
+    r"|\\det\s*c(?![A-Za-z])|\\mathbf\s*c(?![A-Za-z])|c_\{\s*\d\d\s*\}"
+    r"|\\\(\s*[a-z](?:\s*,\s*[a-z])+\s*\\\)"
     r"|\\operatorname\{[^}]*\}|\\[A-Za-z]+"
     r"|[\^_]\{(?![0-9]+\s*\})(?:[^{}]|\{[^{}]*\})*\}"
 )
@@ -146,6 +148,12 @@ def spans(text):
         yield m.group(1) or m.group(2)
 
 
+# A span that is a list of index letters -- (a,b,c), (b,c), u,d,c,s,t,b -- spends
+# c as one index among several.  It is a name, and dropping the whole span keeps
+# the count honest: the letter is not the speed in any reading of the page.
+INDEX_LIST = re.compile(r'^\s*[\(\[]?\s*[a-z](?:\s*,\s*[a-z])+\s*[\)\]]?\s*$')
+
+
 def body_of(text):
     # A marker records a verdict *about* the letter and names it in its own
     # sentence; counting the marker as a site made a documented page look worse
@@ -155,7 +163,7 @@ def body_of(text):
     # The spans are joined with "$" so that two neighbouring displays cannot
     # spell an expression that neither of them contains: "\nu_m=m" next to a
     # display starting "$c$" read as $\nu_m = m c$.
-    raw = "$ ".join(spans(text))
+    raw = "$ ".join(s for s in spans(text) if not INDEX_LIST.match(s))
     return NUMBER.sub(r"\1", NOISE.sub(" ", SUB_C.sub(" ", NAME.sub(" ", raw))))
 
 

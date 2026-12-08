@@ -25,8 +25,8 @@ the rotation and boost generators: the $J_{\imath}$ are anti-Hermitian, $J_{\ima
 
 | $[\cdot,\cdot]$ | $J_b$ | $K_b$ |
 |---|---|---|
-| $J_a$ | $\epsilon_{ab}J_c$ | $\epsilon_{ab}K_c$ |
-| $K_a$ | $\epsilon_{ab}K_c$ | $-\epsilon_{ab}J_c$ |
+| $J_a$ | $\epsilon_{abc}J_c$ | $\epsilon_{abc}K_c$ |
+| $K_a$ | $\epsilon_{abc}K_c$ | $-\epsilon_{abc}J_c$ |
 
 The three blocks say three different things:
 
@@ -75,19 +75,19 @@ because the scalar parts cancel and the vector products are antisymmetric.
 With $J_a=\tfrac12\vec e_a$:
 
 $$
-[J_a,J_b]=\tfrac14[\vec e_a,\vec e_b]=\tfrac12\epsilon_{ab}\vec e_c=\epsilon_{ab}J_c .
+[J_a,J_b]=\tfrac14[\vec e_a,\vec e_b]=\tfrac12\epsilon_{abc}\vec e_c=\epsilon_{abc}J_c .
 $$
 
 With $K_a=\tfrac12 i\vec e_a$:
 
 $$
-[K_a,K_b]=\tfrac14 i^{2}[\vec e_a,\vec e_b]=-\tfrac14\cdot2\epsilon_{ab}\vec e_c=-\epsilon_{ab}J_c ,
+[K_a,K_b]=\tfrac14 i^{2}[\vec e_a,\vec e_b]=-\tfrac14\cdot2\epsilon_{abc}\vec e_c=-\epsilon_{abc}J_c ,
 $$
 
 and the mixed bracket
 
 $$
-[J_a,K_b]=\tfrac14 i[\vec e_a,\vec e_b]=\tfrac i2\epsilon_{ab}\vec e_c=\epsilon_{ab}K_c .
+[J_a,K_b]=\tfrac14 i[\vec e_a,\vec e_b]=\tfrac i2\epsilon_{abc}\vec e_c=\epsilon_{abc}K_c .
 $$
 
 So the whole table is the one identity plus the factor $i$.
@@ -99,7 +99,7 @@ Three signs chain together and a reader must keep them apart:
 | sign | where it comes from |
 |---|---|
 | $+2$ in $[\vec e_\alpha,\vec e_\beta]=2\vec e_\alpha\times\vec e_\beta$ | the algebra's orientation |
-| $-$ in $[K_a,K_b]=-\epsilon_{ab}J_c$ | the $i^{2}=-1$ of the boost generators |
+| $-$ in $[K_a,K_b]=-\epsilon_{abc}J_c$ | the $i^{2}=-1$ of the boost generators |
 | $-$ in the product's rotation axis being along $-\vec u_1\times\vec u_2$ | the order of the factors, as computed below |
 
 The third is a convention about which boost comes first, and it flips when the order of the two boosts is exchanged. The first two are fixed by the corpus's basis and are not conventions of this article.
@@ -259,7 +259,7 @@ Exchanging the two boosts does not give the inverse rotation; it gives a rotatio
 
 ## Summary
 
-The bracket table has three blocks; the third, $[K_a,K_b]=-\epsilon_{ab}J_c$, is the statement that two boosts compose to a boost times a rotation. The table follows from the single identity $[\vec a,\vec b]=2\vec a\times\vec b$ plus the factor $i$ in the boost generators. The product of two boosts has a real scalar part, an imaginary vector part that is the new boost direction, and a real vector part proportional to $\vec u_1\times\vec u_2$ that is the rotation. That rotation is the Thomas–Wigner rotation; its axis is along $\vec u_1\times\vec u_2$, its exact angle is fixed by $\tan\frac{\theta_{\mathrm{wgn}}}{2}=\lvert\vec v\rvert/S$ with $\vec v$ the product's real vector part and $S$ its scalar part, and to leading order $\theta_{\mathrm{wgn}}=\tfrac12\theta_{\mathrm{rpd},1}\theta_{\mathrm{rpd},2}\sin\theta$. Boosts fail to add because the bracket of two boost generators is a rotation, and the failure is not small.
+The bracket table has three blocks; the third, $[K_a,K_b]=-\epsilon_{abc}J_c$, is the statement that two boosts compose to a boost times a rotation. The table follows from the single identity $[\vec a,\vec b]=2\vec a\times\vec b$ plus the factor $i$ in the boost generators. The product of two boosts has a real scalar part, an imaginary vector part that is the new boost direction, and a real vector part proportional to $\vec u_1\times\vec u_2$ that is the rotation. That rotation is the Thomas–Wigner rotation; its axis is along $\vec u_1\times\vec u_2$, its exact angle is fixed by $\tan\frac{\theta_{\mathrm{wgn}}}{2}=\lvert\vec v\rvert/S$ with $\vec v$ the product's real vector part and $S$ its scalar part, and to leading order $\theta_{\mathrm{wgn}}=\tfrac12\theta_{\mathrm{rpd},1}\theta_{\mathrm{rpd},2}\sin\theta$. Boosts fail to add because the bracket of two boost generators is a rotation, and the failure is not small.
 
 ## Summary of Notation
 
@@ -267,7 +267,7 @@ The bracket table has three blocks; the third, $[K_a,K_b]=-\epsilon_{ab}J_c$, is
 |---|---|
 | $J_{\imath}=\tfrac12\vec e_{\imath}$ | rotation generator |
 | $K_{\imath}=\tfrac12 i\vec e_{\imath}$ | boost generator |
-| $\epsilon_{ab}$ | the alternating symbol |
+| $\epsilon_{abc}$ | the alternating symbol |
 | $a_i=\tfrac12\theta_{\mathrm{rpd},i}$ | half-rapidity of the $i$-th boost |
 | $\vec u_i$, $\theta$ | boost direction and angle between the two directions |
 | $\theta_{\mathrm{wgn}}$ | the Thomas–Wigner rotation angle |

@@ -192,7 +192,7 @@ deletion is the one the corner's thermodynamics notices.
 
 **The relaxation rate is the coupling's square.** Two sectors equilibrate by exchanging energy, and the exchange rate
 per mode is set by the coupling of the interaction that carries the energy. In the parent the exchange term is
-$-g_{4}f_{ab}A_{b}X_{c}$, so the rate is of order $g_{4}^{2}$ times a phase-space factor. At the value the rate is
+$-g_{4}f_{abc}A_{b}X_{c}$, so the rate is of order $g_{4}^{2}$ times a phase-space factor. At the value the rate is
 zero, so the equilibration time is infinite and the two baths keep whatever temperatures their history gave them.
 
 **Why that is a statement about a channel and not about a rate.** The difference is the one the category draws

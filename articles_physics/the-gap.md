@@ -52,7 +52,7 @@ The gap is the curvature itself. The algebra supplies the tetrad, the dyad, the 
 | $\mathcal N=\{\tilde Q:\langle\tilde Q\rangle_{\natural}=0\}$ | the null cone, equal to the zero-divisor set with the origin; real dimension six, link $S^{2}\times S^{3}$ |
 | $g_{ab}[\mathrm{NP}]$ | tetrad metric, off-diagonal |
 | $\varepsilon(o,o')$ | symplectic pairing of the spinor module |
-| $\Gamma_{ab}=(\nabla_a e_b)\cdot e_c$ | connection coefficients in the tetrad |
+| $\Gamma_{abc}=(\nabla_a e_b)\cdot e_c$ | connection coefficients in the tetrad |
 | $\kappa,\sigma,\rho,\tau,\pi,\varsigma_{\mathrm{nps}},\imath,\jmath,\varepsilon,\gamma,\beta,\alpha$ | the twelve spin coefficients |
 | $D,\mathcal{N}_{\mathrm{NP}},\delta,\bar\delta$ | directional derivatives along $l,n,m,\bar m$ |
 | $C_{abcd}$ | Weyl tensor |

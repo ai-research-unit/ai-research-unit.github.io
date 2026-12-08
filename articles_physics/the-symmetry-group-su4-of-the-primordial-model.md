@@ -34,7 +34,7 @@ What "given the carrier" means, stated plainly at the outset. The algebra derive
 
 Definition (the group of the category). The category's *group* is the internal group whose generators its connection carries,
 $$
-\tilde A=\sum_{a}\tilde A_{a}T_{a},\qquad [T_{a},T_{b}]=i\sum_{c}f_{ab}T_{c},\qquad a=1,\dots,15,
+\tilde A=\sum_{a}\tilde A_{a}T_{a},\qquad [T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c},\qquad a=1,\dots,15,
 $$
 with $g_4$ the single coupling. The *count* of the category is $\dim\mathfrak{g}=15$.
 

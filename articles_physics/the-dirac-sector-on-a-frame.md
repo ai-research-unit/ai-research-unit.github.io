@@ -36,7 +36,7 @@ $$
 and the spin tensor and its generator are
 
 $$
-S_{\imath\jmath}=\bar{\tilde\Xi}\,\gamma_{c}\,\Sigma_{\imath\jmath}\,\tilde\Xi,
+S_{c\imath\jmath}=\bar{\tilde\Xi}\,\gamma_{c}\,\Sigma_{\imath\jmath}\,\tilde\Xi,
 \qquad
 \Sigma_{\imath\jmath}=\tfrac{i}{2}\left[\gamma_{\imath},\gamma_{\jmath}\right].
 $$
@@ -44,7 +44,7 @@ $$
 The Belinfante relation asserted by the corpus is
 
 $$
-T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\,\partial_{c}S_{\imath\jmath},
+T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\,\partial_{c}S_{c\imath\jmath},
 $$
 
 with the factor $\tfrac12$ and the minus sign. The only thing this article adds to it is the verification.
@@ -80,7 +80,7 @@ Why the antisymmetric part cannot be dropped by an argument from the count. It i
 **The statement.** For the Dirac field the antisymmetric part of the canonical stress is not an independent object. It is a total divergence, and the corpus's Belinfante relation states which:
 
 $$
-T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\,\partial_{c}S_{\imath\jmath}.
+T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\,\partial_{c}S_{c\imath\jmath}.
 $$
 
 **The verification.** Two plane waves with momenta $k_1=(2.104,\,1.2,\,0.8,\,0.6)$ and $k_2=(1.700,\,-0.4,\,1.0,\,0.9)$, on shell for $m=1$, with random normalised positive-energy spinors, were superposed and the canonical stress computed at the origin:
@@ -89,7 +89,7 @@ $$
 | --- | --- |
 | largest entry of $T_{\mathrm{can}}-T_{\mathrm{can}}^{\mathsf T}$, one plane wave | $4.4\times10^{-16}$ |
 | largest entry of $T_{\mathrm{can}}-T_{\mathrm{can}}^{\mathsf T}$, two plane waves | $0.812$ |
-| relative error of $T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\partial_{c}S_{\imath\jmath}$, two plane waves | $2.2\times10^{-10}$ |
+| relative error of $T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\partial_{c}S_{c\imath\jmath}$, two plane waves | $2.2\times10^{-10}$ |
 
 The first row is the corpus's "one mode is a dust" and it is exact: a single plane wave's canonical stress is symmetric, so the field of constant spin has no antisymmetric part. The second row is the same statement contrapositively: two waves with different momenta have a spin density that varies in space, and the antisymmetric part appears. The third row is the relation itself, with the corpus's factor and sign, confirmed to ten digits.
 
@@ -126,7 +126,7 @@ The link to the frame variation. The torque is the antisymmetric object that *ba
 **Established.**
 
 1. The Dirac action on a frame depends on it in three ways — measure, dual frame, connection — and only the third can produce an antisymmetric frame variation.
-2. The antisymmetric part of the canonical stress is a divergence: $T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\partial_{c}S_{\imath\jmath}$ verified to $2.2\times10^{-10}$, with the corpus's factor and sign.
+2. The antisymmetric part of the canonical stress is a divergence: $T_{\mathrm{can},[\imath\jmath]}=-\tfrac12\sum_{c}\varepsilon_{c}\partial_{c}S_{c\imath\jmath}$ verified to $2.2\times10^{-10}$, with the corpus's factor and sign.
 3. It vanishes for constant spin (one plane wave, $4.4\times10^{-16}$) and is $0.812$ for a two-wave superposition: the spin variation is what creates it.
 4. It carries no charge, being a total divergence, and it is nevertheless a local density and the torsion source.
 
@@ -152,7 +152,7 @@ The sector's gap is the connection. The form of the antisymmetric part is comput
 | $\tilde F_{\Phi,\imath}D_{\imath}$ | frame's first-order operator, dual frame times covariant derivative |
 | $\vec\Gamma_{\imath},\ \vec\Omega_{\imath}$ | spin connection and rotor logarithmic derivative |
 | $T_{\mathrm{can},\imath\jmath}$ | canonical energy–momentum tensor |
-| $S_{\imath\jmath}=\bar{\tilde\Xi}\gamma_{c}\Sigma_{\imath\jmath}\tilde\Xi$ | spin current |
+| $S_{c\imath\jmath}=\bar{\tilde\Xi}\gamma_{c}\Sigma_{\imath\jmath}\tilde\Xi$ | spin current |
 | $\Sigma_{\imath\jmath}=\tfrac{i}{2}[\gamma_{\imath},\gamma_{\jmath}]$ | Lorentz generator |
 | $\Theta_{\mathrm{sym}},\ \Xi$ | symmetric and antisymmetric parts of the frame variation |
 | $S_{k\imath\jmath}$ | the corpus's spin tensor, twenty-four components, twelve after Frenkel |

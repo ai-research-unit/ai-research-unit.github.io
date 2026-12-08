@@ -31,7 +31,7 @@ $$
 S[g_{4}=0]=S_{\mathrm{sca}}[\Xi,\xi]+S_{\mathrm{cxn}}[A],\qquad \frac{\delta S}{\delta A}=0\ \text{contains no }\Xi .
 $$
 
-The exchange term $-g_{4}f_{ab}A_{b}X_{c}$ is the only place the connection meets the scalar, so with $g_{4}=0$ the two sectors' equations separate and their partition functions multiply. A product of partition functions is a sum of entropies, and that is the whole content of "two baths".
+The exchange term $-g_{4}f_{abc}A_{b}X_{c}$ is the only place the connection meets the scalar, so with $g_{4}=0$ the two sectors' equations separate and their partition functions multiply. A product of partition functions is a sum of entropies, and that is the whole content of "two baths".
 
 What follows is a caution and not a result. Two sectors that do not interact need not share a temperature; equilibrium between them is then an assumption about their common history and not a consequence of the action. A reader who writes one $T$ for the phase at $g_{4}=0$ has imposed a constraint the theory does not impose — and in the early universe the constraint is exactly what a coupling would have enforced.
 
@@ -87,7 +87,7 @@ $$
 
 ## What Equilibrium Would Require
 
-**The relaxation rate is the coupling's square.** Two sectors equilibrate by exchanging energy, and the exchange rate per mode is set by the coupling of the interaction that carries the energy. In the parent the exchange term is $-g_{4}f_{ab}A_{b}X_{c}$, so the rate is of order $g_{4}^{2}$ times a phase-space factor.
+**The relaxation rate is the coupling's square.** Two sectors equilibrate by exchanging energy, and the exchange rate per mode is set by the coupling of the interaction that carries the energy. In the parent the exchange term is $-g_{4}f_{abc}A_{b}X_{c}$, so the rate is of order $g_{4}^{2}$ times a phase-space factor.
 
 **At the value the rate is zero.** So the equilibration time is infinite, and the two baths keep whatever temperatures their history gave them. The statement is not "the relaxation is slow" but "there is no channel", and the difference is the same one the category draws everywhere: a rate proportional to a coupling's square, evaluated at zero, is zero and not small.
 
@@ -121,7 +121,7 @@ The two-temperature state is easiest to read as a table, and the table is the ar
 
 ## Checks
 
-1. $S$ is additive because the action separates: the cross term is $-g_{4}f_{ab}A_{b}X_{c}$ and it is linear in $g_{4}$.
+1. $S$ is additive because the action separates: the cross term is $-g_{4}f_{abc}A_{b}X_{c}$ and it is linear in $g_{4}$.
 2. $4V-\sum\dot\Xi^{2}$ contains no $g_{4}$, so the trace is unchanged by the substitution.
 3. $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}=0$ for every splitting at $g_{4}=0$, so no connection mass term fills the trace.
 4. Fifteen abelian continuities against $\mathfrak{su}(4)$'s lack of a centre: fourteen independent charges after the trace direction.

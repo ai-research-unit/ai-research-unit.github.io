@@ -25,10 +25,10 @@ The parent's balance separates into a force-shaped piece and a precession-shaped
 
 | term | what it carries | factor | at $g_{4}=0$ |
 | --- | --- | --- | --- |
-| the pair-momentum balance's transport | $f_{ab}A_{b,\imath}$ contracted with the flow | $g_{4}$ | $0$ |
+| the pair-momentum balance's transport | $f_{abc}A_{b,\imath}$ contracted with the flow | $g_{4}$ | $0$ |
 | the frame's parallel transport | $D_{\imath}U_{\mathrm{frm}}=\partial_{\imath}U_{\mathrm{frm}}-ig_{4}A_{a,\imath}t_{a}U_{\mathrm{frm}}$ | $g_{4}$ | $\partial_{\imath}U_{\mathrm{frm}}$ |
 
-**The first term dies because the structure constants are zero as well as the coupling.** At $g_{4}\ne0$ the transport term is $-g_{4}f_{ab}A_{b,\imath}$ acting on the pair's charge; at the value both the coupling and $f_{ab}$ are zero, so the vanishing is double and the term is not approximately small.
+**The first term dies because the structure constants are zero as well as the coupling.** At $g_{4}\ne0$ the transport term is $-g_{4}f_{abc}A_{b,\imath}$ acting on the pair's charge; at the value both the coupling and $f_{abc}$ are zero, so the vanishing is double and the term is not approximately small.
 
 **The second term dies because the covariant derivative becomes ordinary.** The frame is still transported — its entries still change along the flow — but the transport no longer refers to the connection, so nothing rotates the pair label. The frame's own rotation $\Omega=U^{\dagger}\partial U$ survives as a pure Maurer–Cartan object, which is the fluid article's subject and not a force.
 
@@ -91,11 +91,11 @@ $$
 \frac{d\Pi_{\imath,kl}}{d\tau}
 =\underbrace{\bigl(\partial_{\imath}P\bigr)_{kl}}_{\text{the density's gradient}}
 +\underbrace{[\Omega_{\imath},P]_{kl}}_{\text{the frame's rotation}}
--\underbrace{g_{4}f_{ab}A_{b,\imath}\,\Pi_{c,kl}}_{\text{the exchange}}
+-\underbrace{g_{4}f_{abc}A_{b,\imath}\,\Pi_{c,kl}}_{\text{the exchange}}
 +\underbrace{g_{4}\bigl(A_{a,\imath}\Pi_{kl}\bigr)}_{\text{the transport of the label}} .
 $$
 
-**Which terms die and which do not.** The first two carry no coupling and stand: the density's gradient and the frame's rotation are the centrifugal block's contents, and the fluid article counts them as the drive. The third and fourth carry $g_{4}$, and the third carries $f_{ab}$ as well. So at the value the balance is the first two terms against nothing:
+**Which terms die and which do not.** The first two carry no coupling and stand: the density's gradient and the frame's rotation are the centrifugal block's contents, and the fluid article counts them as the drive. The third and fourth carry $g_{4}$, and the third carries $f_{abc}$ as well. So at the value the balance is the first two terms against nothing:
 
 $$
 \frac{d\Pi_{\imath,kl}}{d\tau}=\bigl(\partial_{\imath}P\bigr)_{kl}+[\Omega_{\imath},P]_{kl},
@@ -153,7 +153,7 @@ The most common misreading of the case is to see a non-zero field strength and i
 
 ## Checks
 
-1. Both Wong terms carry $g_{4}$; the first carries $f_{ab}$ as well, so its vanishing is double.
+1. Both Wong terms carry $g_{4}$; the first carries $f_{abc}$ as well, so its vanishing is double.
 2. The covariant derivative becomes ordinary, so the frame's transport refers to no connection.
 3. The centrifugal term survives and is a self-pairing, not a force.
 4. The pair momentum is conserved, so the worldline is straight.
@@ -181,7 +181,7 @@ Both of the parent's Wong terms carry the connection, so at $g_{4}=0$ both vanis
 | $q_{kl}=\rho_{k}-\rho_{l}$ | the density splitting, the pair's inertia |
 | $\Omega_{\imath}=U^{\dagger}\partial_{\imath}U$ | the frame's pure Maurer–Cartan rotation |
 | $U_{\mathrm{frm}}$ | the frame, transported by the covariant derivative |
-| $f_{ab}$ | the structure constants, zero at this value |
+| $f_{abc}$ | the structure constants, zero at this value |
 
 ## Further Reading
 

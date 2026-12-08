@@ -13,7 +13,7 @@ One coupling, no scalar force, no potential gradient.
 $$
 \frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}F_{a,\imath\jmath}\dot r^{\jmath},
 \qquad
-\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{ab}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
+\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
 $$
 
 The first changes the momentum; the second parallel-transports the charge. There is no third term.

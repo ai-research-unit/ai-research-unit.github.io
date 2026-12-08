@@ -31,7 +31,7 @@ couples to.
 ## The Gluon Chart
 
 **The currents.** Three: the energy current, the momentum current, and the colour current. The first two are the
-energy-momentum tensor's rows; the third is $j_{a,\imath}=-f_{ab}\sum_{\jmath} G_{b,\jmath}G_{c,\imath\jmath}$, the
+energy-momentum tensor's rows; the third is $j_{a,\imath}=-f_{abc}\sum_{\jmath} G_{b,\jmath}G_{c,\imath\jmath}$, the
 gluon's own colour current, which is nonzero because the gluon carries the adjoint.
 
 **The compressibility.** The gluon fluid has one, because the curvature square is not conformally invariant at the
@@ -143,12 +143,12 @@ T_{\imath\jmath}=\sum_{a,\varkappa}G_{a,\imath\varkappa}G_{a,\jmath\varkappa}
 -\tfrac14\eta_{\imath\jmath}\sum_{a,\varkappa\lambda}G_{a,\varkappa\lambda}G_{a,\varkappa\lambda},
 $$
 
-and the colour current $J_{a,\imath}=g_sf_{ab}G_{b,\jmath}G_{c,\jmath\imath}$ carried by the field itself.
+and the colour current $J_{a,\imath}=g_sf_{abc}G_{b,\jmath}G_{c,\jmath\imath}$ carried by the field itself.
 
 **The conservation law.** $\partial_{\imath} T_{\imath\jmath}=g_s\sum_aG_{a,\imath\jmath}j_{a,\imath}$, with $j$ the quark
 current: the gluon chart's energy-momentum is not conserved alone, and the exchange is with the quark chart.
 
-**The colour current's conservation.** $\partial_{\imath} J_{a,\imath}+g_sf_{ab}G_{b,\imath}J_{c,\imath}=0$: covariantly
+**The colour current's conservation.** $\partial_{\imath} J_{a,\imath}+g_sf_{abc}G_{b,\imath}J_{c,\imath}=0$: covariantly
 conserved and not conserved, which is the fluid restatement of the field-equation article's statement.
 
 **The trace.** $T^{\imath}_{\imath}=-\tfrac14G^2$ at the classical level, which is nonzero for a general configuration and
@@ -285,7 +285,7 @@ to the other without changing notation, and the notation tables are written to m
 | $\langle\bar q_iq_j\rangle$ | the condensate matrix |
 | $J_{\mathrm{ofb}}$ | off-block source |
 | $T_a$ | generators |
-| $f_{ab}$ | structure constants |
+| $f_{abc}$ | structure constants |
 | $\rho$, $p$ | density and pressure |
 
 ## Summary

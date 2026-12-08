@@ -24,7 +24,7 @@ Why eight and not six. A count that begins at the electroweak sector finds six: 
 **Three gluons, one constant.**
 
 $$
-\Gamma_{abc,\mu\nu\rho}(k_1,k_2,k_3)=-\,g_s f_{ab}\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+\Gamma_{abc,\mu\nu\rho}(k_1,k_2,k_3)=-\,g_s f_{abc}\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
 $$
 
 with all momenta incoming. The colour factor is the structure constant and nothing else; the Lorentz structure is antisymmetric under the exchange of two legs, as the colour factor is.
@@ -109,7 +109,7 @@ The eight are not eight parameters. They are eight functions of three. A reader 
 3. The ratio of triples. $g\cos\theta_W/e=\cot\theta_W$.
 4. The geometric-mean identity. $c_{WWAA}c_{WWZZ}=e^2g^2\cos^2\theta_W=(eg\cos\theta_W)^2=c_{WWWZ}^2$.
 5. The no-three-$W$ rule. Charge conservation on three charged fields.
-6. The colour factor. $f_{ab}$ for the triple and $f_{abe}f_{cde}$ for the quartic, so the second is the square of the first in the same sense that the electroweak quartic is the square of the electroweak triple.
+6. The colour factor. $f_{abc}$ for the triple and $f_{abe}f_{cde}$ for the quartic, so the second is the square of the first in the same sense that the electroweak quartic is the square of the electroweak triple.
 7. The vertex total. $47+6=53$, and the finer monomial total over all eight structures is $47+8=55$.
 8. The parameter total. Three couplings for the eight structures, and no nineteenth.
 9. The corpus's ceiling. No element of $\mathbb{B}$ carries three colour lines, so the gluon pair is written with external indices and the electroweak six are not.
@@ -129,7 +129,7 @@ The eight structures do not add rows to the list. They group into four families,
 
 | Symbol | Meaning |
 |---|---|
-| $f_{ab}$, $\varepsilon_{ab}$ | Structure constants |
+| $f_{abc}$, $\varepsilon_{abc}$ | Structure constants |
 | $g_s$, $e$, $g$, $\theta_W$ | Couplings and mixing angle |
 | $\Gamma_{\gamma WW}$, $\Gamma_{ZWW}$ | Triple gauge vertices |
 | $c_{4V}$ | The quartic coefficient, one of $g^2$, $e^2$, $g^2\cos^2\theta_W$, $eg\cos\theta_W$ |

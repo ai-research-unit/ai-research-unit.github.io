@@ -38,11 +38,11 @@ The sign of the kinetic terms. Each is negative, so that the Hamiltonian is posi
 Three are written with a commutator and one is not.
 
 $$
-G_{a,\mu\nu}=\partial_{\mu}G_{a,\nu}-\partial_{\nu}G_{a,\mu}+g_{s}\sum_{b,c}f_{ab}G_{b,\mu}G_{c,\nu} ,
+G_{a,\mu\nu}=\partial_{\mu}G_{a,\nu}-\partial_{\nu}G_{a,\mu}+g_{s}\sum_{b,c}f_{abc}G_{b,\mu}G_{c,\nu} ,
 $$
 
 $$
-W_{a,\mu\nu}=\partial_{\mu}W_{a,\nu}-\partial_{\nu}W_{a,\mu}+g\sum_{b,c}\varepsilon_{ab}W_{b,\mu}W_{c,\nu} ,
+W_{a,\mu\nu}=\partial_{\mu}W_{a,\nu}-\partial_{\nu}W_{a,\mu}+g\sum_{b,c}\varepsilon_{abc}W_{b,\mu}W_{c,\nu} ,
 \qquad
 B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu .
 $$
@@ -114,7 +114,7 @@ The four pieces are the first four rows of the forty-seven and the beginning of 
 | $Z_{\mu\nu}$ | $Z$ curvature, linear in the mass basis |
 | $W_{\pm,\mu\nu}$ | Charged curvature, with the $A$ and $Z$ couplings |
 | $W_{3,\mu\nu}$ | Neutral $SU(2)$ curvature, carrying the $W_{+}W_{-}$ bilinear |
-| $f_{ab}$, $\varepsilon_{ab}$ | Structure constants of the two non-abelian factors |
+| $f_{abc}$, $\varepsilon_{abc}$ | Structure constants of the two non-abelian factors |
 | $\theta_W$ | The rotation angle between $(W_{3},B)$ and $(Z,A)$ |
 
 ## Further Reading

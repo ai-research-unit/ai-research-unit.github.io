@@ -134,7 +134,7 @@ This is where the rank-two limitation meets the topological density: a single bi
 On the Euclidean slice with the $\mathrm{SU}(2)$ basis $T_a=\tfrac12\vec e_a$, $a=1,2,3$,
 
 $$
-[T_a,T_b]=\epsilon_{ab}T_c,\qquad 2\operatorname{S}(T_aT_b)=-\tfrac12\delta_{ab},
+[T_a,T_b]=\epsilon_{abc}T_c,\qquad 2\operatorname{S}(T_aT_b)=-\tfrac12\delta_{ab},
 $$
 
 the second following from $\vec e_a=-i\sigma_a$ and $\operatorname{Tr}(\sigma_a\sigma_b)=2\delta_{ab}$, and with $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a}T_a$, $\tilde{\mathcal{F}}=\tilde\nabla_\Phi\mathcal{A}+\tfrac12[\mathcal{A},\mathcal{A}]$, the instanton is

@@ -32,7 +32,7 @@ Three blocks, each a statement of its own: $[\mathfrak k,\mathfrak k]\subset\mat
 
 ### 3. The structure constants, and the check that is not a proof
 
-With $[T_a,T_b]=f_{ab}T_c$ over $J_x,J_y,J_z,K_x,K_y,K_z$: $f_{ijk}=\epsilon_{\imath\jmath\ell}$, $f_{i,j+3,k+3}=\epsilon_{\imath\jmath\ell}$, $f_{i+3,j+3,k}=-\epsilon_{\imath\jmath\ell}$ — antisymmetric, and satisfying Jacobi because it is a commutator table in an associative algebra: there is nothing to prove. The table is checked by direct multiplication on all thirty-six ordered pairs, and the check is structural — the generators are the traceless part of an associative algebra, so the table holds by construction; what a numerical check can catch is a mis-transcription, a wrong sign in one entry, and it is done that way, on the $2\times2$ images, in exact arithmetic on the integer entries.
+With $[T_a,T_b]=f_{abc}T_c$ over $J_x,J_y,J_z,K_x,K_y,K_z$: $f_{ijk}=\epsilon_{\imath\jmath\ell}$, $f_{i,j+3,k+3}=\epsilon_{\imath\jmath\ell}$, $f_{i+3,j+3,k}=-\epsilon_{\imath\jmath\ell}$ — antisymmetric, and satisfying Jacobi because it is a commutator table in an associative algebra: there is nothing to prove. The table is checked by direct multiplication on all thirty-six ordered pairs, and the check is structural — the generators are the traceless part of an associative algebra, so the table holds by construction; what a numerical check can catch is a mis-transcription, a wrong sign in one entry, and it is done that way, on the $2\times2$ images, in exact arithmetic on the integer entries.
 
 ### 4. Why this is the Lorentz table and not another
 

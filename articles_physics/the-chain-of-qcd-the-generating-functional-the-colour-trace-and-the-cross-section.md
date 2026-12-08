@@ -54,7 +54,7 @@ combination — multiplying the squared kinematic amplitude. This factorisation 
 
 **What it forbids.** A process whose colour factor vanishes is absent, not small. The classic case is the
 $q\bar q\to gg$ amplitude with the two gluons in the *antisymmetric* octet: its colour weight is the structure-constant
-combination $f_{ab}$, while the quark loop's $\mathrm{Tr}(T_aT_b)$ is symmetric in $a,b$, so the antisymmetric part
+combination $f_{abc}$, while the quark loop's $\mathrm{Tr}(T_aT_b)$ is symmetric in $a,b$, so the antisymmetric part
 vanishes identically. The vanishing is a group-theoretic fact and it is why the colour factor is worth computing before
 the integrals.
 
@@ -132,7 +132,7 @@ interpretation.
 
 **In the amplitude.** Every closed colour line gives $\mathrm{Tr}(T_{a_1}\dots T_{a_n})$, and the trace is what makes
 the amplitude a scalar in colour. For two generators the trace is $\tfrac12\delta_{ab}$; for three it is
-$\tfrac14(d_{ab}+if_{ab})$; for four it is a combination of the two invariant tensors.
+$\tfrac14(d_{abc}+if_{abc})$; for four it is a combination of the two invariant tensors.
 
 **In the squared amplitude.** Squaring and summing over colours produces $\sum_a\mathrm{Tr}(T_aXT_aY)$, which is the
 colour factor of the exchange. The identity $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c}\delta_{ij} \delta_{kl})$
@@ -217,7 +217,7 @@ $\Gamma$ have the same dimension — none — and the loop terms carry powers of
 coupling over $16\pi^{2}$.
 
 **The trace identities.** $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$, $\mathrm{Tr}(T_a)=0$,
-$\mathrm{Tr}(T_aT_bT_c)=\tfrac14(d_{ab}+if_{ab})$, $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c} \delta_{ij}\delta_{kl})$.
+$\mathrm{Tr}(T_aT_bT_c)=\tfrac14(d_{abc}+if_{abc})$, $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c} \delta_{ij}\delta_{kl})$.
 Four identities, consistent with one another, and all four are used in the Feynman-rules
 article.
 
@@ -237,7 +237,7 @@ article's computation therefore agree by construction, and the agreement is the 
 | $\Gamma$ | effective action, the Legendre transform |
 | $\phi_{a,\imath}$ | the classical gluon field |
 | $J_{a,\imath}$, $\eta$ | sources |
-| $T_a$, $f_{ab}$ | generators and structure constants |
+| $T_a$, $f_{abc}$ | generators and structure constants |
 | $C_F$, $C_A$, $T_R$ | Casimirs and trace normalisation |
 | $N_c$ | number of colours |
 

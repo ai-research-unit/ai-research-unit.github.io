@@ -42,10 +42,10 @@ It works because the two words of a pair are the same signed permutation and dif
 The halves relate to the fifteen by
 
 $$
-A_{ta}=-\bigl(T_{L,a}+T_{R,a}\bigr),\qquad A_{b}=-\epsilon_{ab}\bigl(T_{L,a}-T_{R,a}\bigr),
+A_{ta}=-\bigl(T_{L,a}+T_{R,a}\bigr),\qquad A_{bc}=-\epsilon_{abc}\bigl(T_{L,a}-T_{R,a}\bigr),
 $$
 
-inverted as $T_{L,a}=-\tfrac12(A_{ta}+\epsilon_{ab}A_{b})$ and $T_{R,a}=-\tfrac12(A_{ta}-\epsilon_{ab}A_{b})$, with $A_{b}$ written for $b<1$ and $\epsilon_{ab}=+1$ for a cyclic order — the $\epsilon$ a convention and not a sign of the algebra: write the pairs in cyclic order and $\epsilon=+1$ everywhere. The half in the definition of $T$ is exactly what makes those two lines integral, and the six relations are independent, so the six add no direction: the rank is fifteen with them and fifteen without, each of the six distinct from the fifteen — one array per generator, and six arrays that are two-term sums of the other fifteen.
+inverted as $T_{L,a}=-\tfrac12(A_{ta}+\epsilon_{abc}A_{bc})$ and $T_{R,a}=-\tfrac12(A_{ta}-\epsilon_{abc}A_{bc})$, with $A_{bc}$ written for $b<c$ and $\epsilon_{abc}=+1$ for a cyclic order — the $\epsilon$ a convention and not a sign of the algebra: write the pairs in cyclic order and $\epsilon=+1$ everywhere. The half in the definition of $T$ is exactly what makes those two lines integral, and the six relations are independent, so the six add no direction: the rank is fifteen with them and fifteen without, each of the six distinct from the fifteen — one array per generator, and six arrays that are two-term sums of the other fifteen.
 
 The normalisation, said once: the fifteen are Gaussian-integer arrays, every entry in $\{0,\pm1,\pm i\}$, with $\operatorname{tr}(X^{\dagger}X)=2$ on all fifteen; the entry $-3$ survives only in the sum $D=M_x+M_y+M_z$, which is not a generator, and its norm $\lvert D\rvert^2=12$ is the norm of the sum and not of any member; the six are real half-integer arrays, entries in $\{0,\pm\tfrac12\}$, and no display mixes them.
 
@@ -56,7 +56,7 @@ The grid is $4\times4$, cell $(i,j)$ moving index $j$ into index $i$; each cell 
 | block | cells | arrays | bosons | mass below VR |
 |---|---|---|---|---|
 | the $t$ row and column, off the corner | $6$ | $A_{ta}$, $iS_{ta}$ | the sextet $X_a$, $\bar X_a$ | $32v^2$ |
-| the $3\times3$ spatial block, off the diagonal | $6$ | $A_{b}$, $iS_{b}$ | the off-diagonal gluons | $0$ |
+| the $3\times3$ spatial block, off the diagonal | $6$ | $A_{bc}$, $iS_{bc}$ | the off-diagonal gluons | $0$ |
 | the diagonal frame | $4$ cells, $3$ generators | $iM_j$ | the frame; below VR $T_{c,3}$, $T_{c,8}$, $B'$ | $0$ |
 | the corner cell | $1$ | none: the trace | not a generator; $iD$ is the sum of the frame | — |
 | $T_{L,a}$, $T_{R,a}$ (not on the grid) | $4$ cells each | half-planes | no boson | $32v^2$ on one half, $0$ on the other |

@@ -29,8 +29,8 @@ $$
 j_{a,\imath}=\sum_f\bar q_f\,\varepsilon_{\imath}\gamma_{\imath}T_a\,q_f,
 $$
 
-with $D$ acting on the octet through $-if_{ab}$. The left side carries the gluon's own current through the
-structure constants; the right side is the quark's. Set $f_{ab}=0$ and $T_a=1$ and the equation is Maxwell's with a
+with $D$ acting on the octet through $-if_{abc}$. The left side carries the gluon's own current through the
+structure constants; the right side is the quark's. Set $f_{abc}=0$ and $T_a=1$ and the equation is Maxwell's with a
 conserved source — that is the whole of the abelian comparison.
 
 **The quark's.**
@@ -58,12 +58,12 @@ right side.
 $D_{\imath} j_{a,\imath}=0$ — covariantly, not ordinarily. In components,
 
 $$
-\frac{\partial j_{a,\imath}}{\partial R_{\imath}}+g_sf_{ab}G_{b,\imath}j_{c,\imath}=0 .
+\frac{\partial j_{a,\imath}}{\partial R_{\imath}}+g_sf_{abc}G_{b,\imath}j_{c,\imath}=0 .
 $$
 
 **What the extra term means.** The quark's colour current is not conserved: a quark moving through a gluon field
 exchanges colour with the field, and the field carries the difference. In the abelian theory the analogous term is
-absent because $f_{ab}=0$, and the electric current is conserved outright. This is the sharpest single difference
+absent because $f_{abc}=0$, and the electric current is conserved outright. This is the sharpest single difference
 between the two categories' equations of motion, and it is a difference in the conservation law rather than in the
 equation's form.
 
@@ -135,7 +135,7 @@ together gives nothing new, because the density has no term that mixes the varia
 that the two equations are the whole content of the density.
 
 **The Bianchi identity has no variation.** It follows from the definition of the curvature and the Jacobi identity:
-$\sum_{\text{cycli}}D_{[\imath}G_{\jmath\varkappa]}=0$ because the commutator of covariant derivatives is the
+$\sum_{\text{cyclic}}D_{[\imath}G_{\jmath\varkappa]}=0$ because the commutator of covariant derivatives is the
 curvature. Writing it with the dual is the same identity contracted with $\epsilon$. It is therefore not an equation
 and cannot be varied: it holds for every configuration, on shell or off.
 
@@ -159,8 +159,8 @@ along $T_3$ and $T_8$ are the two conserved colour "charges" of a coloured state
 colour dynamics tracks. The other six components are the raising and lowering operators, and they change the colour
 labels rather than measuring them.
 
-**The generator's action on the current.** Because $D$ acts on the octet through $-if_{ab}$, the covariant
-divergence of the current is $\partial_{\imath} j_{a,\imath}+g_sf_{ab}G_{b,\imath}j_{c,\imath}$. The second term is the
+**The generator's action on the current.** Because $D$ acts on the octet through $-if_{abc}$, the covariant
+divergence of the current is $\partial_{\imath} j_{a,\imath}+g_sf_{abc}G_{b,\imath}j_{c,\imath}$. The second term is the
 statement that the colour current precesses: a current along $T_3$ rotated by a field along $T_8$ acquires a component
 along $T_2$, and so on. This is the field-theoretic version of the Wong precession of the trajectory article, and the
 two are the same equation read at different levels of description.
@@ -183,7 +183,7 @@ non-abelian analogue of Coulomb's law and it is *not* Coulomb's law.
 **The abelian solution.** $\nabla\cdot\vec E=\rho$ gives $\vec E=\nabla\phi$ with $\nabla^2\phi=\rho$, so the field of
 a point charge falls as $1/r^2$ and the potential as $1/r$.
 
-**The non-abelian statement.** $\sum_iD_iG_{a,0i}=g_sj_{a,0}$ with $D_i$ containing $g_sf_{ab}G_{b,i}$. The
+**The non-abelian statement.** $\sum_iD_iG_{a,0i}=g_sj_{a,0}$ with $D_i$ containing $g_sf_{abc}G_{b,i}$. The
 constraint is now a nonlinear equation for the field given the charge, and its solution depends on the field itself.
 Two consequences follow immediately: the field of a colour source is not a superposition of the fields of its parts,
 and the energy stored in the field of a separated pair is not the sum of two Coulomb energies.
@@ -225,7 +225,7 @@ what the colour *does* should read the first three rows; a reader who wants to k
 the rest.
 
 **The limit's parameter.** There is no continuous parameter that takes QCD to QED while keeping the quarks: setting
-$f_{ab}=0$ changes the group, not a coupling. The de-gauging limit of the case article is the other one, $g_s\to0$,
+$f_{abc}=0$ changes the group, not a coupling. The de-gauging limit of the case article is the other one, $g_s\to0$,
 and it removes the field rather than the non-abelianity. The two limits are different and the category keeps them
 apart.
 
@@ -288,7 +288,7 @@ indices is two, on both sides.
 **The dimension check.** $[G_{a,\imath\jmath}]=2$, $[D]=1$, so $[D G]=3$; $[j]=3$ and $[g_s]=0$. Both sides have
 dimension three, which is the statement that the equation is marginal and the coupling dimensionless.
 
-**The abelian reduction.** Setting $f_{ab}=0$ and $T_a=1$ gives $\partial_{\jmath} F_{\imath\jmath}=j_{\imath}$ and
+**The abelian reduction.** Setting $f_{abc}=0$ and $T_a=1$ gives $\partial_{\jmath} F_{\imath\jmath}=j_{\imath}$ and
 $\partial_{\imath} j_{\imath}=0$. Both are the electromagnetic equations of motion, and the second is now a consequence of
 the first rather than an independent statement — the same logical relation as in the strong case, with the extra term
 absent.
@@ -302,7 +302,7 @@ and eight gauge parameters; two physical polarisations per colour, sixteen in al
 appears in another article of the category and all of them agree.
 
 **The sign check.** With the convention $D_{\imath}=\partial_{\imath}-ig_sG_{a,\imath}T_a$, the precession term in the
-current's divergence is $+g_sf_{ab}G_{b,\imath}j_{c,\imath}$; flipping the sign of $g_s$ flips it and simultaneously
+current's divergence is $+g_sf_{abc}G_{b,\imath}j_{c,\imath}$; flipping the sign of $g_s$ flips it and simultaneously
 flips the vertex, so every observable is unchanged. The check is that the two flips cancel, which they do.
 
 ## Summary of Notation
@@ -312,17 +312,17 @@ flips the vertex, so every observable is unchanged. The check is that the two fl
 | $G_{a,\imath}$ | the connection |
 | $G_{a,\imath\jmath}$ | the curvature |
 | $\tilde G_{a,\imath\jmath}$ | the dual curvature |
-| $D_{\imath}$ | $\partial_{\imath}-ig_sG_{a,\imath}T_a$ on the triplet, $-if_{ab}$ on the octet |
+| $D_{\imath}$ | $\partial_{\imath}-ig_sG_{a,\imath}T_a$ on the triplet, $-if_{abc}$ on the octet |
 | $j_{a,\imath}$ | the quark colour current |
 | $q_f$ | one Dirac field per flavour |
-| $T_a$, $f_{ab}$ | generators and structure constants |
+| $T_a$, $f_{abc}$ | generators and structure constants |
 | $g_s$ | the strong coupling |
 | $\zeta$ | the gauge parameter |
 
 ## Summary
 
 Three lines: the Yang–Mills equation with a triplet current, the covariant Dirac equation, and the Bianchi identity.
-Two structural differences from electrodynamics, both traceable to $f_{ab}\neq0$: the current is covariantly
+Two structural differences from electrodynamics, both traceable to $f_{abc}\neq0$: the current is covariantly
 conserved rather than conserved, and Gauss's law is a first-class constraint whose algebra closes on the structure
 constants. Nothing is added to the parent's equation, and nothing about confinement or the coupling's value is in it.
 

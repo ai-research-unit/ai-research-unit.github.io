@@ -114,12 +114,12 @@ $k^{\imath}\Gamma_{a,\imath}(p,p-k)=g_sT_a\bigl[S^{-1}(p)-S^{-1}(p-k)\bigr]+\tex
 transformation's parameter is a field. The extra term is not a correction; it is what restores the identity's
 consequence.
 
-**The identity for the three-gluon vertex.** $k^{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{ab}\bigl[\Pi_{\jmath\rho}(k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$, with $\Pi$ the transverse part of the inverse
+**The identity for the three-gluon vertex.** $k^{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho}(k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$, with $\Pi$ the transverse part of the inverse
 propagator. The longitudinal part of the vertex is fixed by the propagator's transverse projection.
 
 **Why the ghost is the price.** The non-abelian gauge transformation is $G\mapsto\Omega G\Omega^{-1}+\Omega\partial \Omega^{-1}$,
 and the inhomogeneous term's derivative structure is not the same as the abelian one. The ghost carries
-the difference, and its coupling through $f_{ab}$ is the statement.
+the difference, and its coupling through $f_{abc}$ is the statement.
 
 **What the identities enforce.** That the four vertices' renormalisations are equal to the wavefunction's:
 $Z_1/Z_3=Z_1^{3g}/Z_3=Z_1^{4g}/Z_3=1$ up to higher orders. The equality is why there is one coupling.

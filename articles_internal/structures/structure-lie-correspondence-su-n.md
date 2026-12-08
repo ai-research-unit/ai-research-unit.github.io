@@ -190,7 +190,7 @@ For $\mathrm{SO}(n)$ the global object was the spin group, because $\mathrm{SO}(
 
 ## The Isomorphism $\mathfrak{su}(2)\cong\mathfrak{so}(3)$ and the Non-Isomorphism of the Groups
 
-**The algebra isomorphism.** With $T_a=i\sigma_a$ the brackets are $[T_a,T_b]=-2\varepsilon_{ab}T_c$, checked numerically with defect zero. The adjoint maps $\operatorname{ad}_{T_a}$ are therefore three real $3\times3$ matrices, and they are antisymmetric, since $\operatorname{ad}$ of an anti-Hermitian element is anti-self-adjoint for the Hilbert–Schmidt product. In the basis $T_1,T_2,T_3$ they are
+**The algebra isomorphism.** With $T_a=i\sigma_a$ the brackets are $[T_a,T_b]=-2\varepsilon_{abc}T_c$, checked numerically with defect zero. The adjoint maps $\operatorname{ad}_{T_a}$ are therefore three real $3\times3$ matrices, and they are antisymmetric, since $\operatorname{ad}$ of an anti-Hermitian element is anti-self-adjoint for the Hilbert–Schmidt product. In the basis $T_1,T_2,T_3$ they are
 
 $$
 \operatorname{ad}_{T_1}=-2\begin{pmatrix}0&0&0\\0&0&-1\\0&1&0\end{pmatrix},
@@ -200,7 +200,7 @@ $$
 \operatorname{ad}_{T_3}=-2\begin{pmatrix}0&1&0\\-1&0&0\\0&0&0\end{pmatrix},
 $$
 
-that is, $-2$ times the three generators of $\mathfrak{so}(3)$ in the same numbering. The bracket relation $[\operatorname{ad}_{T_a},\operatorname{ad}_{T_b}]=-2\varepsilon_{ab}\operatorname{ad}_{T_c}$ holds with defect zero, so $A\mapsto\operatorname{ad}_A$ is an isomorphism of Lie algebras $\mathfrak{su}(2)\to\mathfrak{so}(3)$.
+that is, $-2$ times the three generators of $\mathfrak{so}(3)$ in the same numbering. The bracket relation $[\operatorname{ad}_{T_a},\operatorname{ad}_{T_b}]=-2\varepsilon_{abc}\operatorname{ad}_{T_c}$ holds with defect zero, so $A\mapsto\operatorname{ad}_A$ is an isomorphism of Lie algebras $\mathfrak{su}(2)\to\mathfrak{so}(3)$.
 
 **The groups are not isomorphic.** $\mathrm{SU}(2)$ is the sphere $S^{3}$, simply connected, with centre $\{\pm\mathrm I\}$, and $\mathrm{SO}(3)$ has fundamental group $\mathbb Z/2$ and trivial centre. The map $\mathrm{SU}(2)\to\mathrm{SO}(3)$ given by $U\mapsto\operatorname{Ad}_U$ is the double cover. So the same algebra carries two groups, and the correspondence with the algebra holds for both: it is onto for both, it is a diffeomorphism near the identity for both, and only the global statements differ. This is the cleanest illustration in the corpus of the sentence "the algebra determines the group locally, and the simply connected group globally".
 
@@ -338,7 +338,7 @@ Scratch scripts under `/tmp/vlie/` (not part of the corpus) recompute the claims
 | the kernel of $\exp$ on $\mathfrak{su}(2)$ | $100$ directions at $\lvert a\rvert=2\pi$, and at $\lvert a\rvert=\pi$ | $2.6\times10^{-14}$; the value at $\pi$ is $-\mathrm I$ to $1.4\times10^{-15}$ |
 | $d\exp$ is singular exactly at $\theta\in\pi\mathbb Z$ | finite-difference rank on a basis of $\mathfrak{su}(2)$ | rank $3$ at $\theta=0.4$, rank $1$ at $\pi$ and at $2\pi$ |
 | the singular set is where $\operatorname{ad}$ has eigenvalue $2\pi ik$ | eigenvalues of $\operatorname{ad}_A$, $A=i\theta\sigma_3$ | $\pm0.8i$, $\pm2\pi i$, $\pm4\pi i$ at $\theta=0.4,\pi,2\pi$ |
-| $[T_a,T_b]=-2\varepsilon_{ab}T_c$ | all nine brackets against the basis | defect $0$ |
+| $[T_a,T_b]=-2\varepsilon_{abc}T_c$ | all nine brackets against the basis | defect $0$ |
 | $\operatorname{ad}_{T_a}=-2J_a$ and the bracket relation | the three adjoint matrices | antisymmetry $0$; bracket defect $0$ |
 | $\kappa(A,B)=2n\operatorname{tr}(AB)$ | adjoint representation at $n=2,3,4$ | $4.6\times10^{-15}$, $5.1\times10^{-15}$, $1.3\times10^{-14}$ |
 | the real dimension | size of the basis $X_{ij},Y_{ij},i(E_{ii}-E_{nn})$ | $0,3,8,15,24,35,48,63$ at $n=1,\dots,8$ |

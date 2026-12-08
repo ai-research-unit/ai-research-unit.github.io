@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/composition-of-two-boosts-the-commutator-table-and-non-additivity.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Two boosts do not compose to a boost: their product is a boost times a rotation that grows like the product of the two rapidities and vanishes only when the two directions are collinear — the Thomas–Wigner rotation, here a single term of a product — and the reason is the one bracket-table entry $[K_a,K_b]=-\epsilon_{ab}J_c$, the commutator of two boosts being a rotation.
+**Claim.** Two boosts do not compose to a boost: their product is a boost times a rotation that grows like the product of the two rapidities and vanishes only when the two directions are collinear — the Thomas–Wigner rotation, here a single term of a product — and the reason is the one bracket-table entry $[K_a,K_b]=-\epsilon_{abc}J_c$, the commutator of two boosts being a rotation.
 
 ## The Load-Bearing Ideas
 
@@ -13,12 +13,12 @@ With $J_{\imath}=\tfrac12\vec e_{\imath}$ (the rotation generators, anti-Hermiti
 
 | $[\cdot,\cdot]$ | $J_b$ | $K_b$ |
 |---|---|---|
-| $J_a$ | $\epsilon_{ab}J_c$ | $\epsilon_{ab}K_c$ |
-| $K_a$ | $\epsilon_{ab}K_c$ | $-\epsilon_{ab}J_c$ |
+| $J_a$ | $\epsilon_{abc}J_c$ | $\epsilon_{abc}K_c$ |
+| $K_a$ | $\epsilon_{abc}K_c$ | $-\epsilon_{abc}J_c$ |
 
 The three blocks say three different things: $[J,J]=\epsilon J$ — rotations close into a Lie algebra, the compact $\mathfrak{so}(3)$; $[J,K]=\epsilon K$ — the boosts form a vector under rotations, so a rotation carries a boost direction into another boost direction; $[K,K]=-\epsilon J$ — the commutator of two boosts is a rotation, with a minus sign relative to the rotation algebra. The third block is the whole content of "boosts are not additive": its antisymmetry means the bracket of two boosts is a rotation about the axis perpendicular to both, and the minus sign is what makes the real span of the $K$'s a hyperbolic rather than a circular geometry — the subalgebra spanned by the boosts alone is not closed, and if it were closed with a plus sign the boosts would form a compact group and rapidity would be periodic.
 
-Everything is the one identity $[\vec e_\alpha,\vec e_\beta]=2\vec e_\alpha\times\vec e_\beta$ — proved in one line from $\vec a\vec b=-\vec a\cdot\vec b+\vec a\times\vec b$, the scalar parts cancelling and the vector products being antisymmetric — plus the factor $i$: $[J_a,J_b]=\tfrac14[\vec e_a,\vec e_b]=\epsilon_{ab}J_c$, $[K_a,K_b]=\tfrac14i^{2}[\vec e_a,\vec e_b]=-\epsilon_{ab}J_c$, $[J_a,K_b]=\tfrac14 i[\vec e_a,\vec e_b]=\epsilon_{ab}K_c$. Three signs must be kept apart: the $+2$ in the vector identity, from the algebra's orientation; the $-$ in $[K_a,K_b]$, from $i^{2}=-1$; and the $-$ in the product's rotation axis lying along $-\vec u_1\times\vec u_2$, a convention about which boost comes first, which flips when the order is exchanged.
+Everything is the one identity $[\vec e_\alpha,\vec e_\beta]=2\vec e_\alpha\times\vec e_\beta$ — proved in one line from $\vec a\vec b=-\vec a\cdot\vec b+\vec a\times\vec b$, the scalar parts cancelling and the vector products being antisymmetric — plus the factor $i$: $[J_a,J_b]=\tfrac14[\vec e_a,\vec e_b]=\epsilon_{abc}J_c$, $[K_a,K_b]=\tfrac14i^{2}[\vec e_a,\vec e_b]=-\epsilon_{abc}J_c$, $[J_a,K_b]=\tfrac14 i[\vec e_a,\vec e_b]=\epsilon_{abc}K_c$. Three signs must be kept apart: the $+2$ in the vector identity, from the algebra's orientation; the $-$ in $[K_a,K_b]$, from $i^{2}=-1$; and the $-$ in the product's rotation axis lying along $-\vec u_1\times\vec u_2$, a convention about which boost comes first, which flips when the order is exchanged.
 
 ### 2. The product of two boosts, exactly
 

@@ -156,7 +156,7 @@ carries it, and the identity is the statement that the ghost's contribution rest
 would otherwise break. In the abelian limit the ghost decouples and the identity reduces to the Ward identity.
 
 **The identity for the three-gluon vertex.**
-$k^{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{ab}\bigl[\Pi_{\jmath\rho} (k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$ with
+$k^{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho} (k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$ with
 $\Pi$ the gluon's inverse propagator. The longitudinal part of the vertex is the
 difference of the transverse projections, which is why the vacuum polarisation's longitudinal part cancels.
 

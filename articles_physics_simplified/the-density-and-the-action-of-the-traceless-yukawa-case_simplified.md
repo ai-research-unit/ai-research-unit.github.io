@@ -47,7 +47,7 @@ $\Xi$ has sixteen real components; the projector removes the trace and keeps fif
 
 ### 4. The unchanged sectors
 
-- **Gauge.** Curvature with $f_{ab}$, both covariant derivatives, eighty brackets, five connection-carrying interaction types, ghosts, anomaly cancellation.
+- **Gauge.** Curvature with $f_{abc}$, both covariant derivatives, eighty brackets, five connection-carrying interaction types, ghosts, anomaly cancellation.
 - **Potential.** Two masses and four quartics; the fifteen traceless modes have mass $\mu_{\Xi}$, the trace mode $\mu_{\Xi}+4\mu_{s}$ after canonical normalisation.
 - **Auxiliary.** The fixing with $\zeta$ and the ghosts, because fifteen connections need a slice; $\theta_{4}$ multiplies a total derivative and no row.
 

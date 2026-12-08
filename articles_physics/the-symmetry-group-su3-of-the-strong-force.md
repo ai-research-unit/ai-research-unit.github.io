@@ -34,7 +34,7 @@ The wall, stated at the outset because the article's credibility depends on it. 
 
 Definition (the group of the category). The category's *group* is the internal group whose generators its connection carries,
 $$
-\tilde A=\sum_{a}\tilde A_{a}T_{a},\qquad [T_{a},T_{b}]=i\sum_{c}f_{ab}T_{c},\qquad a=1,\dots,8 ,
+\tilde A=\sum_{a}\tilde A_{a}T_{a},\qquad [T_{a},T_{b}]=i\sum_{c}f_{abc}T_{c},\qquad a=1,\dots,8 ,
 $$
 with $g_3$ the coupling. The *count* is $\dim\mathfrak{su}(3)=8$.
 

@@ -18,10 +18,10 @@ Eight and not six because the gluon piece contributes the three-gluon and four-g
 ### 1. The gluon pair: one number squared and one number
 
 $$
-\Gamma_{abc,\mu\nu\rho}(k_1,k_2,k_3)=-g_sf_{ab}\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
+\Gamma_{abc,\mu\nu\rho}(k_1,k_2,k_3)=-g_sf_{abc}\bigl[g_{\mu\nu}(k_1-k_2)_\rho+g_{\nu\rho}(k_2-k_3)_\mu+g_{\rho\mu}(k_3-k_1)_\nu\bigr],
 $$
 
-with all momenta incoming, $g_s$ the strong coupling and $f_{ab}$ the structure constants; the colour factor is the structure constant and nothing else, and the Lorentz structure is antisymmetric under exchange of two legs, as the colour factor is.
+with all momenta incoming, $g_s$ the strong coupling and $f_{abc}$ the structure constants; the colour factor is the structure constant and nothing else, and the Lorentz structure is antisymmetric under exchange of two legs, as the colour factor is.
 
 $$
 \Gamma_{abcd,\mu\nu\rho\sigma}=-i\,g_s^2\bigl[f_{abe}f_{cde}(g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho})+\text{two permutations}\bigr].

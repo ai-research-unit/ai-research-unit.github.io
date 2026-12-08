@@ -215,8 +215,8 @@ $$
 \begin{aligned}
 \mathcal L_G^{\mathrm{exp}}={}&
 -\tfrac14\sum_a\sum_{\mu\nu}(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})^2\\
-&-\tfrac{g_s}{2}\sum_{a,b,c}\sum_{\mu\nu}f_{ab}(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})G_{b,\mu}G_{c,\nu}\\
-&-\tfrac{g_s^2}{4}\sum_{a,b,c,d,e}\sum_{\mu\nu}f_{ab}f_{ade}G_{b,\mu}G_{c,\nu}G_{d,\mu}G_{e,\nu},
+&-\tfrac{g_s}{2}\sum_{a,b,c}\sum_{\mu\nu}f_{abc}(\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu})G_{b,\mu}G_{c,\nu}\\
+&-\tfrac{g_s^2}{4}\sum_{a,b,c,d,e}\sum_{\mu\nu}f_{abc}f_{ade}G_{b,\mu}G_{c,\nu}G_{d,\mu}G_{e,\nu},
 \end{aligned}
 $$
 and $\mathcal L_W^{\mathrm{exp}}$ the same expression with $W_{a,\mu}$, $g$ and the $\mathrm{SU}(2)$ structure constants. This is the full unbroken-basis writing with every gauge vertex visible. It shows the triple and quartic vertices one by one; it hides the compactness of the curvature.

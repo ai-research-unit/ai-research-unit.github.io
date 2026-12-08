@@ -634,7 +634,7 @@ No article text is edited except E1, which gains its hub paragraph. No build fil
 
 **The section states two things, and they are independent.**
 
-1. **Each symmetry group decides which spin carriers exist for it and which terms survive invariance.** The bound of three is the algebra's and is the same everywhere; the content inside the bound is the group's. $\mathrm{SU}(3)$ has a spinor and a vector and no scalar; $\mathrm{U}(1)$ has the vector only; $\mathrm{SU}(2)\times\mathrm{U}(1)$ has all three. On the density side the group enters twice: in the candidate space ($d_{ab}$ exists for $\mathrm{SU}(3)$/$\mathrm{SU}(4)$ and vanishes for $\mathrm{SU}(2)$) and in the condition (the transformation law tested is the group's).
+1. **Each symmetry group decides which spin carriers exist for it and which terms survive invariance.** The bound of three is the algebra's and is the same everywhere; the content inside the bound is the group's. $\mathrm{SU}(3)$ has a spinor and a vector and no scalar; $\mathrm{U}(1)$ has the vector only; $\mathrm{SU}(2)\times\mathrm{U}(1)$ has all three. On the density side the group enters twice: in the candidate space ($d_{abc}$ exists for $\mathrm{SU}(3)$/$\mathrm{SU}(4)$ and vanishes for $\mathrm{SU}(2)$) and in the condition (the transformation law tested is the group's).
 2. **Whether a Lagrangian exists at all for a given carrier is decided by Helmholtz's conditions, which do not know about groups.** The viscous term has no group anywhere near it; a non-variational equation is non-variational in every sector.
 
 **The error B.5 and B.9 contained.** The funnel was described as reaching *the same short list in four sectors*, and that was used as evidence that the group is not what decides. **The coincidence is real at dimension four only, and it is a fact about dimension**, not about groups: $\operatorname{tr}F^3$ ($d=6$) and the Pauli term ($d=5$) are outside the range where the four lists could differ. **At dimension six the lists differ by rank**, because the invariant ring is $\operatorname{tr}F^k$, $k=2,\dots,N$.
@@ -645,7 +645,7 @@ No article text is edited except E1, which gains its hub paragraph. No build fil
 |---|---|
 | `physics.md`, section head | the two claims stated as the section's charter, verbatim, before the filter list |
 | `what-a-group-can-accept-...` | opening recast: the group **selects the sector's spin content**; the roster is the bound, not the decision |
-| `one-obstruction-four-groups-...` | new §*What the Groups Do Decide*: the exclusion is group-blind, the survivor set is group-specific, and $d_{ab}$ decides $\operatorname{tr}F^3$ at $d=6$ |
+| `one-obstruction-four-groups-...` | new §*What the Groups Do Decide*: the exclusion is group-blind, the survivor set is group-specific, and $d_{abc}$ decides $\operatorname{tr}F^3$ at $d=6$ |
 | `the-closure-of-the-term-list-...` | the $F^3$ row and three summary sentences now distinguish *out of range at $d=4$* from *group-decided at $d=6$* |
 
 Plus the same correction in `which-terms-survive-...` (the group's two entries) and in the internal summary (§Introduction and §5).

@@ -41,7 +41,7 @@ with $T^{1},T^{2},T^{3}$ the weak isospin generators and $Y$ the hypercharge. Th
 
 Proposition (the count is four, and it is three plus one). The group has three non-abelian generators forming an $\mathfrak{su}(2)$ and one abelian generator.
 
-*Proof.* $\dim\mathfrak{su}(2)=2^{2}-1=3$ and $\dim\mathfrak{u}(1)=1$, and the algebra is their direct sum, so the count is four and the rank is $1+1=2$. The three close under the commutator, $[T_{a},T_{b}]=i\epsilon_{ab}T_{c}$, and $Y$ commutes with all of them because it generates the abelian factor. Verified by the dimension formula and by the commutator of the two algebras.
+*Proof.* $\dim\mathfrak{su}(2)=2^{2}-1=3$ and $\dim\mathfrak{u}(1)=1$, and the algebra is their direct sum, so the count is four and the rank is $1+1=2$. The three close under the commutator, $[T_{a},T_{b}]=i\epsilon_{abc}T_{c}$, and $Y$ commutes with all of them because it generates the abelian factor. Verified by the dimension formula and by the commutator of the two algebras.
 
 Proposition (the rank, and why the endpoint needs five). The rank of this rung is two, and the endpoint of the breaking needs rank five.
 

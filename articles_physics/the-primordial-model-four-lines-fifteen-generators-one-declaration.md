@@ -134,7 +134,7 @@ What the fifteen fields are, with no block structure imposed.
 | the arrays | count | mass above $M_{\mathrm{VR}}$ | mass below $M_{\mathrm{VR}}$ |
 | --- | --- | --- | --- |
 | $A_{ta}$, $iS_{ta}$, $a=x,y,z$ | $6$ | $0$ | $32v^{2}$ |
-| $A_{b}$, $iS_{b}$, $b<1$ in $x,y,z$ | $6$ | $0$ | $0$ |
+| $A_{bc}$, $iS_{bc}$, $b<1$ in $x,y,z$ | $6$ | $0$ | $0$ |
 | $iM_{x}$, $iM_{y}$, $iM_{z}$ | $3$ | $0$ | $0$ |
 
 The table is by array and not by block, because the blocks are a choice. Above $M_{\mathrm{VR}}$ all fifteen are massless: no vacuum has formed, so there is no $D$ and $M^{2}=2v^{2}[D,[D,\cdot\,]]$ has nothing to act with. Below $M_{\mathrm{VR}}$ six of them are heavy and nine are massless, and the six are the ones that touch the lepton line. A reader who sorts the fifteen into three blocks before reading this table has made the choice $D$ makes, one section early.
@@ -337,7 +337,7 @@ What would count as the algebra supplying chirality. A one-sided action of the a
 | the commutant | $8\to4\to3$ | $\mathfrak{su}(2)$ |
 | $\mathfrak{so}(4)$ inside the fifteen | $\operatorname{span}\{A_{ab}\}$ | $\dim6$, rank $2$, closed |
 | $[\mathfrak k_L,\mathfrak k_R]$ | all nine pairs | $0$ |
-| the condensate on $\mathfrak{so}(4)$ | $2(1-(-3))^{2}$ on $A_{ta}$, $0$ on $A_{b}$ | $32v^{2}$ and $0$ |
+| the condensate on $\mathfrak{so}(4)$ | $2(1-(-3))^{2}$ on $A_{ta}$, $0$ on $A_{bc}$ | $32v^{2}$ and $0$ |
 | the trace norms | $\operatorname{tr}(A^{2})$, $\operatorname{tr}\bigl((iM_{j})^{2}\bigr)$, $\operatorname{tr}\bigl((iD)^{2}\bigr)$ | $-2$, $-2$, $-12$ |
 
 ## Distinctions That Are Easy to Lose
