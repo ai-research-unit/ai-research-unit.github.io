@@ -48,7 +48,7 @@ Four operators of the first two excluded dimensions, with their coefficients' di
 
 | operator | $d_{\mathrm{op}}$ | $d_{\text{coeff}}$ | what it would do |
 |---|---|---|---|
-| $\bar\xi\sigma_{\imath\jmath}\xi F^{\imath\jmath}$ | $5$ | $-1$ | an anomalous moment, hence a precessing helicity |
+| $\bar\xiS_{\imath\jmath}\xi F^{\imath\jmath}$ | $5$ | $-1$ | an anomalous moment, hence a precessing helicity |
 | $\bar\xi\xi\operatorname{tr}\Xi^{2}$ | $5$ | $-1$ | a mass from the scalar's bilinear, with no condensate |
 | $(\bar\xi\xi)^{2}$ | $6$ | $-2$ | a four-fermion contact term |
 | $\operatorname{tr}F_{\imath\jmath}F_{\jmath\kappa}F_{\kappa\imath}$ | $6$ | $-2$ | a third-order gauge self-coupling |

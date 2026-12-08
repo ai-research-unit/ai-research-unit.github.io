@@ -52,7 +52,7 @@ and the sum over $\alpha$ is forced. A mass matrix carrying the adjoint index wo
 
 A phase rotation of $\xi$ against $\bar\xi$ removes the phase of $m$, so the physical content of the coefficient is one real number, its modulus. Writing $m=0$ is therefore one statement and not four, and the four masses it sets to zero are degenerate at zero.
 
-**What the count of bilinears excludes.** There is exactly one gauge-invariant fermion bilinear of dimension three. A fermion has dimension $\tfrac32$, so two fermions without derivatives have dimension three, and the Lorentz-scalar options are $\bar\xi\xi$ and $-i\bar\xi\,\xi\,\vec e_z$, which are the same mass term up to a chiral rotation of the fields. The tensor $\bar\xi\sigma_{\imath\jmath}\xi$ is dimension three as well but carries two Lorentz indices, so it is not a mass; it becomes an operator of dimension five when contracted with a field strength, and dimension five is outside the phase's list. The closure of the term list is the same counting applied to the whole density.
+**What the count of bilinears excludes.** There is exactly one gauge-invariant fermion bilinear of dimension three. A fermion has dimension $\tfrac32$, so two fermions without derivatives have dimension three, and the Lorentz-scalar options are $\bar\xi\xi$ and $-i\bar\xi\,\xi\,\vec e_z$, which are the same mass term up to a chiral rotation of the fields. The tensor $\bar\xiS_{\imath\jmath}\xi$ is dimension three as well but carries two Lorentz indices, so it is not a mass; it becomes an operator of dimension five when contracted with a field strength, and dimension five is outside the phase's list. The closure of the term list is the same counting applied to the whole density.
 
 ## What the Group Permits and What It Does Not Say
 
@@ -178,7 +178,7 @@ Both are massless above their scale and massive below it. The difference is not 
 5. The parameter count. One complex $m$, one rephasing, one real modulus.
 6. The degeneracy. Four Dirac masses equal because the mass is proportional to $\delta^{\alpha}{}_{\beta}$.
 7. The dimension. Two fermions of dimension $\tfrac32$ give three, so the mass is the only Lorentz-scalar bilinear of dimension three.
-8. The exclusion of the tensor. $\bar\xi\sigma_{\imath\jmath}\xi$ carries two Lorentz indices and needs a field strength, so it is dimension five.
+8. The exclusion of the tensor. $\bar\xiS_{\imath\jmath}\xi$ carries two Lorentz indices and needs a field strength, so it is dimension five.
 9. The eigenvalues. With $\Xi=v\operatorname{diag}(-3,1,1,1)$ and a bare mass, the masses are $-3yv+m$ once and $yv+m$ three times.
 10. The ratio at zero. $(3yv-0)/(yv+0)=3$, exactly.
 11. The ratio away from zero. $m=0.2\,yv$ gives $2.8/1.2=2.33$, so the prediction is destroyed by a small bare mass.

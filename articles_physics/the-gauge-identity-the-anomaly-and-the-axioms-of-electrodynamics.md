@@ -116,7 +116,7 @@ number and it divides out. The charge still runs; the running is $Z_3$'s residue
 **What the identity does not fix.** Decompose the vertex on the two structures the current allows,
 
 $$
-\Gamma_\mu=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,F_1(k^{2})+\frac{i\sigma_{\mu\nu}k_\nu}{2m}F_2(k^{2}).
+\Gamma_\mu=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,F_1(k^{2})+\frac{iS_{\mu\nu}k_\nu}{2m}F_2(k^{2}).
 $$
 
 The identity fixes $F_1(0)=1$, the charge, and says nothing about $F_2(0)=\alpha/(2\pi)=1.161\times10^{-3}$, the

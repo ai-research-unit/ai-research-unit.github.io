@@ -23,7 +23,7 @@ $$
 \Gamma_t:=iR_{\mathrm{axf},\vec e_x},\qquad \Gamma_{\imath}:=iL_{\mathrm{axf},\vec e_k}R_{\mathrm{axf},\vec e_y},\qquad \xi:=-iR_{\mathrm{axf},\vec e_z}=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z},
 $$
 
-the label $\mathrm{axf}$ naming the axis-free frame of the regular representation as in *Matrix Representations Conventions*. **The coordinate frame is $\mathbb{B}_{\Phi}$ throughout**, the material frame with $x_0=r'_{t}$, and no formula below crosses into the $\mathbb{B}$ frame. In that frame $\{\Gamma_{\imath},\Gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$ and $\xi^2=I_4$, with $\varepsilon=(1,-1,-1,-1)$ and $\xi$ anticommuting with every $\Gamma_{\imath}$. The projectors are $P_L=\tfrac12(I_4-\xi)$ and $P_R=\tfrac12(I_4+\xi)$, and the Dirac adjoint is $\tilde{Ξ}^{\dagger}iR_{\vec e_x}$. Where the Dirac matrices are named they are these same basis operators in this same frame, $\gamma_{\imath}=\Gamma_{\imath}$ and $\gamma_5=\xi$. Every identity stated below was checked by exact matrix multiplication on the Dirac module, on eight pairs $(g_V,g_A)$ and all four values of $\mu$, to a maximum deviation of $2.3\times10^{-16}$.
+the label $\mathrm{axf}$ naming the axis-free frame of the regular representation as in *Matrix Representations Conventions*. **The coordinate frame is $\mathbb{B}_{\Phi}$ throughout**, the material frame with $x_0=r'_{t}$, and no formula below crosses into the $\mathbb{B}$ frame. In that frame $\{\Gamma_{\imath},\Gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$ and $\xi^2=I_4$, with $\varepsilon=(1,-1,-1,-1)$ and $\xi$ anticommuting with every $\Gamma_{\imath}$. The projectors are $P_L=\tfrac12(I_4-\xi)$ and $P_R=\tfrac12(I_4+\xi)$, and the Dirac adjoint is $\tilde{Ξ}^{\dagger}iR_{\vec e_x}$. Where the Dirac matrices are named in the literature they are these same basis operators in this same frame, $\mathbf{g}_{\imath}=\Gamma_{\imath}$ and $\mathsf V_{\mathrm{vol}}=\xi$. Every identity stated below was checked by exact matrix multiplication on the Dirac module, on eight pairs $(g_V,g_A)$ and all four values of $\mu$, to a maximum deviation of $2.3\times10^{-16}$.
 
 ## The Process, the Contact and the Rates
 
@@ -266,7 +266,7 @@ What the framework does not supply is the coupling, the scale, the selection of 
 | $\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}$ | Material and informational sectors |
 | $L_aR_b$ | Basis operator, $L_aR_b\tilde{Ξ}=a\tilde{Ξ} b$; applying it twice gives $a^2\tilde{Ξ} b^2$ |
 | $\Gamma_t=iR_{\vec e_x}$, $\Gamma_{\imath}=iL_{\vec e_k}R_{\vec e_y}$ | Frame basis operators, $\{\Gamma_{\imath},\Gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$ |
-| $\xi=-iR_{\vec e_z}$ | Chirality basis operator, $\xi^2=I_4$, the image of $\gamma_5$ |
+| $\xi=-iR_{\vec e_z}$ | Chirality basis operator, $\xi^2=I_4$, the image of $\mathsf V_{\mathrm{vol}}=-iR_{\vec e_z}$ |
 | $P_L=\tfrac12(I_4-\xi)$, $P_R=\tfrac12(I_4+\xi)$ | Chiral projectors, $P_LP_R=0$ |
 | $\vec\Pi_{\mathrm{nil},1}=\tfrac12(i\vec e_x-\vec e_y)$, $\vec\Pi_{\mathrm{nil},2}=\tfrac12(i\vec e_x+\vec e_y)$ | Peirce nilpotents, $\vec\Pi_{\mathrm{nil},a}^2=0$; they are the canonical frame's $\vec\Pi_{\mathrm{nil},-}$ and $\vec\Pi_{\mathrm{nil},+}$ |
 | $\tilde\Pi_{\mathrm{id},+}=\tfrac12(e_t+i\vec e_z)=\vec\Pi_{\mathrm{nil},1}\vec\Pi_{\mathrm{nil},2}$ | Hermitian idempotent of the algebra |

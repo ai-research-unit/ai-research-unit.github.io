@@ -62,9 +62,9 @@ a vector current, bilinear in the fields, and the only source of the connection 
 | --- | --- | --- |
 | $\bar\xi A\xi$ for $\xi\in\mathbf4$ | $15$ | one per generator, per field, summed over the four |
 | $\bar\xi A\xi$ for $\xi\in\bar{\mathbf4}$ | $15$ | the conjugate matrices, the same count |
-| distinct Lorentz structures | $1$ | $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, no $\sigma_{\imath\jmath}$ at dimension four |
+| distinct Lorentz structures | $1$ | $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$, no $S_{\imath\jmath}$ at dimension four |
 
-At dimension four there is no Pauli term and no dipole coupling, because $\bar\xi\sigma_{\imath\jmath}F_{\imath\jmath}\xi$ has dimension five. The kinetic term is therefore minimal and the connection vertex is fixed by the representation alone, with no free coefficient to adjust.
+At dimension four there is no Pauli term and no dipole coupling, because $\bar\xiS_{\imath\jmath}F_{\imath\jmath}\xi$ has dimension five. The kinetic term is therefore minimal and the connection vertex is fixed by the representation alone, with no free coefficient to adjust.
 
 ## The Yukawa Operator
 

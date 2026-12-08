@@ -146,7 +146,7 @@ deleting candidates one reason at a time.
 | $G\tilde G$ | yes | yes | gluon | 4 | kept, one coefficient |
 | $G_{a,\imath}G_{a,\imath}$ | yes | no | gluon | 2 | forbidden |
 | $G_{a,\imath\jmath}G_{b,\jmath\imath}$ | — | — | gluon | 4 | not independent of the first row |
-| $\bar q_f\sigma_{\imath\jmath}G_{a,\imath\jmath}q_f$ | yes | yes | quark, gluon | 5 | tower |
+| $\bar q_fS_{\imath\jmath}G_{a,\imath\jmath}q_f$ | yes | yes | quark, gluon | 5 | tower |
 | $(\bar q_fq_f)^2$ | yes | yes | quark | 6 | tower |
 | $\bar q_fT_aq_f\,\bar q_gT_aq_g$ | yes | yes | quark | 6 | tower |
 | $-i\bar q_f\,q_f\,\vec e_z$ | pseudoscalar | yes | quark | 3 | not a scalar |

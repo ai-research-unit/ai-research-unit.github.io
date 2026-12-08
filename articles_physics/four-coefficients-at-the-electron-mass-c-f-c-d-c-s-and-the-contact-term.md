@@ -188,7 +188,7 @@ subtraction is performed, and only their logarithms, $\alpha\ln(m_e/\mu)$, are p
 the constants and leaves the observables alone, because the observables are the sum of the coefficients and their
 matrix elements.
 
-**$c_F$ is the exception.** The magnetic operator $\bar\psi\sigma_{\mu\nu}\psi F^{\mu\nu}$ has vanishing anomalous
+**$c_F$ is the exception.** The magnetic operator $\bar\psiS_{\mu\nu}\psi F^{\mu\nu}$ has vanishing anomalous
 dimension, because it flips chirality and the massless loop cannot generate it. Its coefficient is therefore
 scale-independent, and $a_e$ is the same number at the electron mass and at any other scale — the one coefficient of
 the four that a comparison of two different experiments can test without a scheme's help.

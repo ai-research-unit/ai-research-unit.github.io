@@ -72,7 +72,7 @@ Four operators, and only one of them raises the order.
 
 | operator | added to | the equation becomes | order | ghost? |
 |---|---|---|---|---|
-| $\bar\xi\sigma_{\imath\jmath}\xi F^{\imath\jmath}/\Lambda$ | fermion | first order with a magnetic-moment term | $1$ | no |
+| $\bar\xiS_{\imath\jmath}\xi F^{\imath\jmath}/\Lambda$ | fermion | first order with a magnetic-moment term | $1$ | no |
 | $\bar\xi\xi\operatorname{tr}\Xi^{2}/\Lambda$ | scalar | cubic in $\xi$, still second order | $2$ | no |
 | $(\bar\xi\xi)^{2}/\Lambda^{2}$ | scalar | quartic in $\xi$, still second order | $2$ | no |
 | $\operatorname{tr}F_{\imath\jmath}F_{\jmath\kappa}F_{\kappa\imath}/\Lambda^{2}$ | gauge | $D(F^{2})$, three derivatives of $A$ | $3$ | yes |
@@ -106,7 +106,7 @@ What the equivalence does not say. It does not say the theory is stable — a bo
 1. The gauge and scalar equations carry exactly two derivatives; the commutator terms carry one derivative of the field and one of the connection.
 2. The fermion's equation carries one derivative, and its square gives the same $p^{2}=m^{2}$ as a scalar's.
 3. $4\times15=60\to2\times15=30$: two components removed per Gauss law, and the fifteen laws are first class.
-4. The Pauli term adds no derivative: $\sigma_{\imath\jmath}F^{\imath\jmath}$ is order zero in derivatives acting on $\xi$.
+4. The Pauli term adds no derivative: $S_{\imath\jmath}F^{\imath\jmath}$ is order zero in derivatives acting on $\xi$.
 5. $\operatorname{tr}F^{3}$ is third order in $A$, hence three data per component, hence a ghost.
 6. $\Xi D^{4}\Xi$ is fourth order, hence the textbook Ostrogradsky case, and is dimension six.
 7. Each excluded operator's coefficient has negative dimension, so each requires the one scale $\Lambda$.

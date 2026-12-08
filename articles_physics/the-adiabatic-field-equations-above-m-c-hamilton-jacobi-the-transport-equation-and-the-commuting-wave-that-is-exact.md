@@ -82,7 +82,7 @@ $$
 
 The leading equation is the massless on-shell condition, so the corner's fermion is on the light cone and its momentum is the phase's gradient. The amplitude's transport is a parallel transport by the connection along the ray, i.e. a Wilson line, and it is the fermion's version of the same exchange.
 
-Why the helicity does not precess, and the reason is a dimension count. The helicity along the ray is $\gamma_{5}$ projected on the momentum, and it is conserved if the transport commutes with it. The transport is $\gamma\!\cdot\!A$ and contains no field strength; the operator that would rotate the spin relative to the momentum is $\sigma_{\imath\jmath}F_{\imath\jmath}$, which is the Pauli term, dimension five, and is exactly what the derivative cut excludes. So the corner's "helicity does not precess" is not a property of the eikonal approximation at all: it is a property of the dimension-four Lagrangian, and it would fail at order $1/\Lambda$ if the cut were lifted.
+Why the helicity does not precess, and the reason is a dimension count. The helicity along the ray is $\gamma_{5}$ projected on the momentum, and it is conserved if the transport commutes with it. The transport is $\gamma\!\cdot\!A$ and contains no field strength; the operator that would rotate the spin relative to the momentum is $S_{\imath\jmath}F_{\imath\jmath}$, which is the Pauli term, dimension five, and is exactly what the derivative cut excludes. So the corner's "helicity does not precess" is not a property of the eikonal approximation at all: it is a property of the dimension-four Lagrangian, and it would fail at order $1/\Lambda$ if the cut were lifted.
 
 This is the article's sharpest identification, and it splits the corner's one sentence into two. The corner says the helicity is conserved by the vector-like coupling, and that is one of two reasons. **The first is the masslessness**, which removes the rest frame the BMT equation needs; **the second is the cut**, which removes the only dimension-four-relevant operator that could rotate the spin relative to the momentum. So the corner supplies the ray, the masslessness supplies the absent BMT, and the cut supplies the absent Pauli rotation — and a reader who lifts the cut at order $1/\Lambda$ finds a spin that precesses after all.
 
@@ -133,7 +133,7 @@ The two singularities are of the same kind, and the corpus should say so once. T
 4. For $A_{\imath}=\varepsilon_{\imath}ae^{ik\cdot x}t_{a}$ one has $[A_{\imath},A_{\jmath}]=0$, so $\mathbb F=\mathrm{d}A$ and $k^{2}=0$ with $k\!\cdot\!\varepsilon=0$ is exact.
 5. The Cartan has three generators, so at most three commuting directions superpose exactly; the rank of $\mathrm{SU}(4)$ is three.
 6. The exchange is quadratic in the amplitude and independent of $\partial S$, so it is a coupling count and not a gradient count.
-7. $\sigma_{\imath\jmath}F_{\imath\jmath}$ has dimension five: one $\sigma$ and one $F$, so it is excluded at dimension four.
+7. $S_{\imath\jmath}F_{\imath\jmath}$ has dimension five: one $\sigma$ and one $F$, so it is excluded at dimension four.
 8. $p^{2}=0$ with $u$ a two-component spinor gives one helicity per field, sixteen in all.
 
 ## Summary
@@ -153,7 +153,7 @@ The fermion's conserved helicity is not the corner's. It is the truncation's: th
 | Wilson transport | $\partial_{\lambda}u=\tfrac{i}{2}g_{4}\gamma\!\cdot\!A\,u$, the fermion's amplitude transport |
 | commuting wave | a connection along one generator or the Cartan, exact at any amplitude |
 | caustic | the locus where $\partial^{2}A/A$ compares with $(\partial S)^{2}$ and both corner equations fail |
-| $\sigma_{\imath\jmath}F_{\imath\jmath}$ | the Pauli term, dimension five, the operator that would precess the helicity |
+| $S_{\imath\jmath}F_{\imath\jmath}$ | the Pauli term, dimension five, the operator that would precess the helicity |
 
 ## Further Reading
 

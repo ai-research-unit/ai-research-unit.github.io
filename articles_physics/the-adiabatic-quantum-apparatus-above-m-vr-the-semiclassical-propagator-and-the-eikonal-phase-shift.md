@@ -68,7 +68,7 @@ The connection's exact island is the Cartan. A connection wave along one generat
 
 ## The Fermion and Connection Sectors
 
-The fermion's leading order is the massless on-shell condition, and its transport is a Wilson line. The helicity does not precess for two reasons: masslessness removes the rest frame that the BMT equation needs, and the derivative cut removes the Pauli operator $\sigma_{\imath\jmath}F_{\imath\jmath}$ that would rotate the spin. **Neither reason is a new vertex**; both are absences in the rules.
+The fermion's leading order is the massless on-shell condition, and its transport is a Wilson line. The helicity does not precess for two reasons: masslessness removes the rest frame that the BMT equation needs, and the derivative cut removes the Pauli operator $S_{\imath\jmath}F_{\imath\jmath}$ that would rotate the spin. **Neither reason is a new vertex**; both are absences in the rules.
 
 The connection's leading order is the free equation, with the exact commuting wave as the island. The corner does not add a connection--connection vertex; the three- and four-connection vertices are the band's and are simply not used at leading order.
 

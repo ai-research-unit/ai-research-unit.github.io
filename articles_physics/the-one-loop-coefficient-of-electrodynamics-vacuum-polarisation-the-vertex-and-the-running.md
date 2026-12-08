@@ -142,7 +142,7 @@ computes the potential and its atomic effect.
 The vertex correction is
 
 $$
-\Gamma_\mu(p,p')=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,F_1(q^{2})+\frac{i\sigma_{\mu\nu}q_\nu}{2m}F_2(q^{2}),
+\Gamma_\mu(p,p')=iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,F_1(q^{2})+\frac{iS_{\mu\nu}q_\nu}{2m}F_2(q^{2}),
 $$
 
 with $q=p'-p$. The two form factors are the charge and the magnetic moment, and at one loop
@@ -155,7 +155,7 @@ $$
 
 **The form factors' division of labour.** $F_1$ multiplies the structure the tree vertex already has, so it is the
 charge's correction and its value at $q^{2}=0$ is the wavefunction renormalisation. $F_2$ multiplies a structure the
-tree vertex does not have, $\sigma_{\mu\nu}q_\nu$, which is a magnetic moment; its value at $q^{2}=0$ is therefore a new
+tree vertex does not have, $S_{\mu\nu}q_\nu$, which is a magnetic moment; its value at $q^{2}=0$ is therefore a new
 number, not a correction to an old one. That division is why the moment is the cleaner test: $F_1(0)$ is tied to
 $Z_2$, and $F_2(0)$ is tied to nothing and is a pure prediction.
 

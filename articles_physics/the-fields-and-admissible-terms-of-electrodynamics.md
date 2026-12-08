@@ -147,7 +147,7 @@ The terms the category cannot write, with the reason for each. The distinction b
   [The Electrodynamic Effective Theory](the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html)
   computes their coefficients.
 - **The four-fermion operators.** Dimension six.
-- **$\bar\psi\sigma_{\mu\nu}F_{\mu\nu}\psi$.** Dimension five; it is the anomalous magnetic moment's operator and its
+- **$\bar\psiS_{\mu\nu}F_{\mu\nu}\psi$.** Dimension five; it is the anomalous magnetic moment's operator and its
   coefficient is a loop effect.
 - **The scalar's $\Xi^{6}$ and $|\Xi|^{6}$.** Dimension six.
 

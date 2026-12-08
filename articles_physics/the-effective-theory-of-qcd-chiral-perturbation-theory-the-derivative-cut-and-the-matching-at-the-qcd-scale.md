@@ -193,7 +193,7 @@ inside the gauge theory.
 **The field.** $h_v(x)$ with $v$ the quark's four-velocity and $i\sum_{\mu}v_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}\,h_v=h_v$. The propagator is
 $i(1+i\sum_{\mu}v_{\mu}L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}})/2(v\cdot k+i\epsilon)$: no mass in the denominator, and the residual momentum $k$ is small.
 
-**The Lagrangian.** $\mathcal L_{\mathrm{HQET}}=\bar h_v(iv\cdot D)h_v+\dfrac{1}{2m_Q}\bar h_v(\mathbf{D}_\perp)^2h_v +\dfrac{g_s}{4m_Q}\bar h_v\sigma_{\imath\jmath}G_{\imath\jmath}h_v+\dots$,
+**The Lagrangian.** $\mathcal L_{\mathrm{HQET}}=\bar h_v(iv\cdot D)h_v+\dfrac{1}{2m_Q}\bar h_v(\mathbf{D}_\perp)^2h_v +\dfrac{g_s}{4m_Q}\bar h_vS_{\imath\jmath}G_{\imath\jmath}h_v+\dots$,
 with the first correction the kinetic energy
 and the second the chromomagnetic moment.
 

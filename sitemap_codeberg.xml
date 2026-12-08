@@ -202,7 +202,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/conceptual-conventions.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/introduction-to-the-biquaternion-algebra-physical-interpretations.html</loc>
@@ -674,7 +674,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-covariant-derivative-and-connection-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-minimal-coupling-of-the-biquaternion-dirac-field-to-electromagnetism.html</loc>
@@ -998,6 +998,10 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-spin-zero-fluid.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics/the-charged-spin-zero-fluid.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -1574,7 +1578,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-quantum-apparatus-of-the-mean-field-one-saddle-one-fluctuation-operator-and-the-propagator-at-shifted-masses.html</loc>
@@ -2978,7 +2982,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/every-resonance-is-infinitely-narrow-the-width-the-corner-deletes.html</loc>
@@ -3030,7 +3034,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-klein-gordon-equation-in-the-non-quantum-limit.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics/the-quantum-apparatus-of-a-non-quantum-scalar-the-greens-function-of-irrotational-dust.html</loc>
@@ -4990,7 +4994,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-covariant-derivative-and-connection-in-biquaternionic-form_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/connection-curvature-and-the-bianchi-identity-in-biquaternionic-form_simplified.html</loc>
@@ -5334,6 +5338,10 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-spin-zero-fluid_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-charged-spin-zero-fluid_simplified.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -7366,7 +7374,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-klein-gordon-equation-in-the-non-quantum-limit_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.codeberg.page/articles_physics_simplified/the-quantum-apparatus-of-a-non-quantum-scalar-the-greens-function-of-irrotational-dust_simplified.html</loc>

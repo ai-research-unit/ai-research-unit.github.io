@@ -36,7 +36,7 @@ At dimension four the fermion bilinear has exactly one frame-basis-operator stru
 | candidate | verdict | reason |
 |---|---|---|
 | $iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ | admitted | vector, dimension four |
-| $\sigma_{\imath\jmath}=\tfrac{i}{2}\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr]$ | excluded | the Pauli term is dimension five |
+| $S_{\imath\jmath}=\tfrac{i}{2}\bigl[iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},iL_{e_{\jmath}}R_{\vec e_{\mathrm{spt}(\jmath)}}\bigr]$ | excluded | the Pauli term is dimension five |
 | $L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}\vec e_z}$ | excluded | parity-odd and equivalent to the vector up to a total derivative, or axial with no partner |
 | $\mathbb 1$ | excluded | would be a scalar density with a fermion bilinear and no derivative, dimension four but not a current |
 

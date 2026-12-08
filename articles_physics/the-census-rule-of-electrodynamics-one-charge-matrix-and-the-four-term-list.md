@@ -231,7 +231,7 @@ diagonal matrix commutes with the propagator it multiplies.
 for it, and the nothing is exact — not a small coupling, a zero.
 
 **The tower.** The rule is dimension four. At dimension five the magnetic-moment operator
-$\bar\psi\sigma_{\imath\jmath}F_{\imath\jmath}\psi$ appears with a coefficient of inverse mass, and at dimension six
+$\bar\psiS_{\imath\jmath}F_{\imath\jmath}\psi$ appears with a coefficient of inverse mass, and at dimension six
 the four-fermion operators appear. The effective theory counts them with the same four steps at higher dimension, and
 the truncation is a choice of where to stop.
 

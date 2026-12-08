@@ -130,7 +130,7 @@ where $S_{\text{rest}}$ contains every row but the potential's $t$-dependence. T
 
 $$
 \Gamma_{\mathrm{f}}=-\,\frac{i}{2\pi}\,\operatorname{tr}\ln\bigl(\mathbf{D}+y\Xi_{0}\bigr)
-=-\frac{i}{4\pi}\operatorname{tr}\ln\Bigl(\Box+\mathbb M^{2}+\tfrac{i}{2}\sigma_{\mu\nu}F_{\mu\nu}\Bigr),
+=-\frac{i}{4\pi}\operatorname{tr}\ln\Bigl(\Box+\mathbb M^{2}+\tfrac{i}{2}S_{\mu\nu}F_{\mu\nu}\Bigr),
 $$
 
 the squaring is exact for a constant background and the last term is the spin's coupling to the curvature. The case's insertion enters only through $\mathbb M^{2}=y^{2}\Xi_{0}^{2}$, and $\Xi_{0}^{2}$ is trace-blind for the trivial reason that $\Xi_{0}$ is.

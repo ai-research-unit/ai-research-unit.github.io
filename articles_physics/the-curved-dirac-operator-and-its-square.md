@@ -148,38 +148,38 @@ The check that was run. The identity was recomputed on a conformal metric in two
 
 ## Where the One Quarter Comes From
 
-The identity is worth checking against the derivation that does not use the algebra at all, because the point of the article is that the two agree.
+The identity is worth checking against the derivation that stays at the level of the $4\times4$ representative and never multiplies algebra elements, because the point of the article is that the two agree.
 
-The Clifford derivation, in three steps. Let $\gamma_a$ be a set of generators with $\gamma_a\gamma_b+\gamma_b\gamma_a=2\delta_{ab}$ and let $D=\sum_a\gamma_a\nabla_a$ with $\nabla_a$ the spin connection in the frame. Then
-
-$$
-D^{2}=\sum_{a,b}\gamma_a\gamma_b\nabla_a\nabla_b
-=\sum_{a,b}\gamma_a\gamma_b\left(\nabla_{(a}\nabla_{b)}+\tfrac12[\nabla_a,\nabla_b]\right)
-=\nabla^{*}\nabla+\tfrac12\sum_{a,b}\gamma_a\gamma_b R_{ab},
-$$
-
-where the symmetric part is the connection Laplacian, up to the curvature of the frame itself, and $R_{ab}$ is the curvature two-form acting on spinors. The first step uses the anticommutator to symmetrise, the second separates the commutator, and the third replaces the commutator by the curvature. The remaining task is to evaluate the Clifford contraction of the curvature.
-
-The contraction, and the factor. The curvature two-form on spinors is built from the spin generators $S_{cd}=\tfrac14[\gamma_c,\gamma_d]$, so $R_{ab}=\tfrac12R_{abcd}S_{cd}$, and since $[\gamma_c,\gamma_d]=2\gamma_c\gamma_d$ for $c\neq d$ while the antisymmetry of $R_{abcd}$ kills the $c=d$ terms,
+The representative derivation, in three steps. Write $\mathbf{g}_a\equiv iL_{e_a}R_{\vec e_{\mathrm{spt}(a)}}$ for the frame basis operator of the orthonormal frame, with $\mathbf{g}_a\mathbf{g}_b+\mathbf{g}_b\mathbf{g}_a=2\varepsilon_a\delta_{ab}I_4$, and let $\mathbf{D}=\sum_a\mathbf{g}_a\nabla_a$ with $\nabla_a$ the spin connection in the frame. Then
 
 $$
-R_{ab}=\tfrac14R_{abcd}\,\gamma_c\gamma_d .
+\mathbf{D}^{2}=\sum_{a,b}\mathbf{g}_a\mathbf{g}_b\nabla_a\nabla_b
+=\sum_{a,b}\mathbf{g}_a\mathbf{g}_b\left(\nabla_{(a}\nabla_{b)}+\tfrac12[\nabla_a,\nabla_b]\right)
+=\nabla^{*}\nabla+\tfrac12\sum_{a,b}\mathbf{g}_a\mathbf{g}_b R_{ab},
+$$
+
+where the symmetric part is the connection Laplacian, up to the curvature of the frame itself, and $R_{ab}$ is the curvature two-form acting on spinors. The first step uses the anticommutator to symmetrise, the second separates the commutator, and the third replaces the commutator by the curvature. The remaining task is to evaluate the contraction of the curvature against the basis operators.
+
+The contraction, and the factor. The curvature two-form on the representative is built from the spin generators $S_{cd}=\tfrac14[\mathbf{g}_c,\mathbf{g}_d]$, so $R_{ab}=\tfrac12R_{abcd}S_{cd}$, and since $[\mathbf{g}_c,\mathbf{g}_d]=2\mathbf{g}_c\mathbf{g}_d$ for $c\neq d$ while the antisymmetry of $R_{abcd}$ kills the $c=d$ terms,
+
+$$
+R_{ab}=\tfrac14R_{abcd}\,\mathbf{g}_c\mathbf{g}_d .
 $$
 
 Then
 
 $$
-\tfrac12\sum_{a,b}\gamma_a\gamma_b R_{ab}
-=\tfrac18\sum_{a,b,c,d}R_{abcd}\,\gamma_a\gamma_b\gamma_c\gamma_d
+\tfrac12\sum_{a,b}\mathbf{g}_a\mathbf{g}_b R_{ab}
+=\tfrac18\sum_{a,b,c,d}R_{abcd}\,\mathbf{g}_a\mathbf{g}_b\mathbf{g}_c\mathbf{g}_d
 =\tfrac18\cdot 2\,\mathrm{Ric}
 =\tfrac14\,\mathrm{Ric},
 $$
 
-and the four-gamma contraction with the Riemann tensor equals twice the scalar curvature: the identity $\sum_{a,b,c,d}R_{abcd}\gamma_a\gamma_b\gamma_c\gamma_d=2R$ follows from writing $\gamma_a\gamma_b=\gamma_{ab}+\delta_{ab}$, discarding the $\delta_{ab}$ term by the antisymmetry of $R_{abcd}$ in the first pair, and reducing $\gamma_{ab}\gamma_{cd}R_{abcd}$ by the pair antisymmetries and the Bianchi identity. So the coefficient is $\tfrac18\times2=\tfrac14$, and it is what it has to be for the known result.
+and the four-operator contraction with the Riemann tensor equals twice the scalar curvature: the identity $\sum_{a,b,c,d}R_{abcd}\mathbf{g}_a\mathbf{g}_b\mathbf{g}_c\mathbf{g}_d=2R$ follows from writing $\mathbf{g}_a\mathbf{g}_b=\mathbf{g}_{ab}+\varepsilon_a\delta_{ab}$ with $\mathbf{g}_{ab}\equiv\tfrac12[\mathbf{g}_a,\mathbf{g}_b]$, discarding the $\varepsilon_a\delta_{ab}$ term by the antisymmetry of $R_{abcd}$ in the first pair, and reducing $\mathbf{g}_{ab}\mathbf{g}_{cd}R_{abcd}$ by the pair antisymmetries and the Bianchi identity. So the coefficient is $\tfrac18\times2=\tfrac14$, and it is what it has to be for the known result.
 
-The coefficient is representation-independent; the curvature is not. The factor $\tfrac18$ in front of the four-gamma contraction is forced by the algebra of the Clifford generators and by the $\tfrac14$ in the spin generators, and it is the same in any representation in which the generators obey the Clifford relations. What depends on the representation is which curvature appears: for the spin representation the four-gamma contraction reduces to the scalar curvature alone, while for a representation carrying extra indices a Ricci term survives alongside. Both statements together are the honest form of "the coefficient is the same number on both sides": the $\tfrac14$ is universal and the curvature is the representation's, and the framework's basis operator happens to sit in a representation whose curvature term is the scalar one, so the formulas coincide rather than merely resembling each other.
+The coefficient is representation-independent; the curvature is not. The factor $\tfrac18$ in front of the four-operator contraction is forced by the algebra of the frame basis operators and by the $\tfrac14$ in the spin generators, and it is the same in any representation in which the generators obey the Clifford relations. What depends on the representation is which curvature appears: for the spin representation the four-operator contraction reduces to the scalar curvature alone, while for a representation carrying extra indices a Ricci term survives alongside. Both statements together are the honest form of "the coefficient is the same number on both sides": the $\tfrac14$ is universal and the curvature is the representation's, and the framework's basis operator happens to sit in a representation whose curvature term is the scalar one, so the formulas coincide rather than merely resembling each other.
 
-Two checks that the coefficient is not adjustable. The flat limit forbids a rescaling of the whole right-hand side, since the flat square must be exactly $-\Box$. Dimensional analysis forbids a rescaling of the curvature term alone, since the curvature has dimension inverse length squared and the coefficient must be a pure number. So the only freedom would be a different number with the same dimensions, and the Clifford contraction fixes it.
+Two checks that the coefficient is not adjustable. The flat limit forbids a rescaling of the whole right-hand side, since the flat square must be exactly $-\Box$. Dimensional analysis forbids a rescaling of the curvature term alone, since the curvature has dimension inverse length squared and the coefficient must be a pure number. So the only freedom would be a different number with the same dimensions, and the contraction of the basis operators fixes it.
 
 ## Minimal Coupling, and the Pauli Term
 

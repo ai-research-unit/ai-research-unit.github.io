@@ -47,7 +47,7 @@ six. The list is complete at dimension four because gauge invariance, Lorentz in
 nothing else.
 
 **Why dimension five is empty.** A single insertion of a dimension-five operator requires a fermion bilinear times a
-field strength, $\bar q\sigma_{\mu\nu}T^a q\,G^{a\mu\nu}$, and a Lorentz-invariant such term needs a mass to carry the
+field strength, $\bar qS_{\mu\nu}T^a q\,G^{a\mu\nu}$, and a Lorentz-invariant such term needs a mass to carry the
 extra dimension, so it is absent in the massless limit and present with a coefficient $1/m$. In this density it is a
 heavy-quark correction, which is the case the next article in this plan refuses.
 

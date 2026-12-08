@@ -112,8 +112,8 @@ current is conserved; with mass the axial current is not conserved, and its dive
 The corner keeps that identity, because it is an identity of the classical equation and carries no loop.
 
 **The second-order form.** Squaring the equation gives
-$\bigl(D^{2}+\tfrac{e}{2}\sigma_{\mu\nu}F_{\mu\nu}+m^{2}\bigr)\psi=0$, the Pauli–Dirac equation. The
-$\sigma_{\mu\nu}F_{\mu\nu}$ term is the magnetic moment at tree level, $g=2$, and it is present at $\varepsilon_{\mathrm{cls}}=0$. The
+$\bigl(D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}+m^{2}\bigr)\psi=0$, the Pauli–Dirac equation. The
+$S_{\mu\nu}F_{\mu\nu}$ term is the magnetic moment at tree level, $g=2$, and it is present at $\varepsilon_{\mathrm{cls}}=0$. The
 corner's moment is exactly two, with no anomaly, because the anomaly is the loop correction the corner deletes.
 
 ## The Solutions
@@ -214,7 +214,7 @@ spinor.
 3. The pair threshold. $2m_e=3.340\times10^{-23}$.
 4. The deleted object. The transition amplitude between branches, of order $\alpha$, not the states.
 5. The $C$-invariance. $C\bar\psi^{\mathrm T}$ solves the equation in $-A$; the antiparticle survives as a solution.
-6. The squared equation. $D^{2}+\tfrac{e}{2}\sigma_{\mu\nu}F_{\mu\nu}+m^{2}=0$, with $g=2$ at tree level.
+6. The squared equation. $D^{2}+\tfrac{e}{2}S_{\mu\nu}F_{\mu\nu}+m^{2}=0$, with $g=2$ at tree level.
 7. The axial divergence. $2im\left(-i\bar\psi\,\psi\,\vec e_z\right)$, a classical identity, no loop.
 8. The critical field. $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, $E_{\mathrm c}=B_{\mathrm c}=5.12\times10^{-44}$.
 9. The Klein step. Height $V_{0}>3.340\times10^{-23}$ over a Compton wavelength $5.988\times10^{22}$.
@@ -254,7 +254,7 @@ and a $C$-symmetric one, and the promotion is what resolves the split.
 | $B_{\mathrm c}$ | $m_e^{2}/e=5.12\times10^{-44}$ |
 | $E_{\mathrm c}$ | $B_{\mathrm c}=5.12\times10^{-44}$ |
 | $u_s,v_s$ | positive- and negative-energy plane-wave spinors |
-| $\sigma_{\mu\nu}F_{\mu\nu}$ | the tree-level moment term |
+| $S_{\mu\nu}F_{\mu\nu}$ | the tree-level moment term |
 
 ## Further Reading
 

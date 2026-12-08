@@ -84,7 +84,7 @@ because the $9.1218\times10^{-36}$ it leaves over is exactly what the next two o
 
 The two terms are the real and the imaginary parts of the same one-loop structure, read at different kinematics.
 
-**The vertex function.** The vertex correction is $F_1(q^{2})iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+F_2(q^{2})\frac{i\sigma_{\mu\nu}q_\nu}{2m}$.
+**The vertex function.** The vertex correction is $F_1(q^{2})iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}+F_2(q^{2})\frac{iS_{\mu\nu}q_\nu}{2m}$.
 At $q^{2}=0$ the two form factors are $F_1(0)=1$ (the charge) and $F_2(0)=\alpha/2\pi$ (the anomaly). The Lamb shift
 samples the form factors at $q^{2}$ of order the atomic momentum transfer, not at zero, and the difference
 $F_1(q^{2})-F_1(0)$ is the part that shifts the levels.

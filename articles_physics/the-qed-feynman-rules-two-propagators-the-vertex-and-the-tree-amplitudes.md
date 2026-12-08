@@ -157,9 +157,9 @@ because the initial state is unpolarised. The averaged square is the observable,
 factor's partner.
 
 **What the vertex predicts at tree.** The vertex is $iL_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}$ and nothing else: there is no
-$\sigma_{\mu\nu}q_\nu$ term, so the tree-level magnetic moment is the Dirac one, $g=2$. A form factor
+$S_{\mu\nu}q_\nu$ term, so the tree-level magnetic moment is the Dirac one, $g=2$. A form factor
 $F_2(q^{2})$ would be a second structure, and at dimension four the list has none: the Pauli term
-$\bar\psi\sigma_{\mu\nu}F_{\mu\nu}\psi$ is dimension five, with a coefficient of inverse mass, and
+$\bar\psiS_{\mu\nu}F_{\mu\nu}\psi$ is dimension five, with a coefficient of inverse mass, and
 [The Census Rule](the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list.html) puts it in the
 tower. The one-loop correction generates it anyway, $F_2(0)=\alpha/2\pi$, so
 $g-2=\alpha/\pi=0.0023193$; that number is not in this table, and

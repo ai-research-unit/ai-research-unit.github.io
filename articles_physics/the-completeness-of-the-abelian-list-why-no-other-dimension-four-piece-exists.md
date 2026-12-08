@@ -118,10 +118,10 @@ the kinetic term invariant, so it is a field redefinition. In the massless case 
 the mass; in the massive case it removes the pseudoscalar from the parameter list.
 
 **Two derivatives.** $\bar\psi\,\Box\psi$ is dimension five and is removed by the equations of motion (it is
-$\bar\psi m^{2}\psi$ on shell). $\bar\psi\sigma_{\imath\jmath}F_{\imath\jmath}\psi$ is dimension five and is the
+$\bar\psi m^{2}\psi$ on shell). $\bar\psiS_{\imath\jmath}F_{\imath\jmath}\psi$ is dimension five and is the
 magnetic-moment operator — the first row of the tower, not of this list.
 
-**With the field strength, no derivative.** $\bar\psi\sigma_{\imath\jmath}F_{\imath\jmath}\psi$ again: dimension
+**With the field strength, no derivative.** $\bar\psiS_{\imath\jmath}F_{\imath\jmath}\psi$ again: dimension
 $\tfrac32+\tfrac32+2=5$. Nothing at four.
 
 ### Four fermions
@@ -151,7 +151,7 @@ $Q_f=-1$ for every species. $\bar\psi\psi\,\Xi^{\natural}\Xi$ has dimension five
 absent, and that absence is the projection's: in the full display the Higgs is a doublet and the Yukawa is a
 different structure.
 
-**Fermion and field strength.** $\bar\psi\sigma_{\imath\jmath}F_{\imath\jmath}\psi$ — dimension five, again.
+**Fermion and field strength.** $\bar\psiS_{\imath\jmath}F_{\imath\jmath}\psi$ — dimension five, again.
 
 **Scalar and field strength.** $(\Xi^{\natural}\Xi)F_{\imath\jmath}$ is dimension four and has a free index pair, so
 it is not a scalar; contracting it with itself gives $(\Xi^{\natural}\Xi)^{2}F^{2}$, dimension six. Nothing at four.
@@ -243,7 +243,7 @@ mistaken for emptiness:
 
 | dimension | the first structures | coefficient |
 |---|---|---|
-| $5$ | $\bar\psi\sigma_{\imath\jmath}F_{\imath\jmath}\psi$; $(\Xi^{\natural}\Xi)^{2}$ times a derivative | $1/\Lambda$ |
+| $5$ | $\bar\psiS_{\imath\jmath}F_{\imath\jmath}\psi$; $(\Xi^{\natural}\Xi)^{2}$ times a derivative | $1/\Lambda$ |
 | $6$ | $(i\bar\psi\,\vec e_{\imath}\,\psi\,\vec e_{\mathrm{spt}(\imath)})^{2}$ and its Fierz relatives; $F^{3}$-type | $1/\Lambda^{2}$ |
 | $8$ | $F^{4}$, $(F\tilde F)^{2}$ | $1/\Lambda^{4}$ |
 

@@ -120,7 +120,7 @@ so. The same corner, two sectors, two completely different series.
 
 The anomaly is real, finite and measured, and the display has no row for it.
 
-**The operator is dimension five.** The Pauli term $\bar\psi\sigma^{\mu\nu}\psi F_{\mu\nu}$ has dimension five. The
+**The operator is dimension five.** The Pauli term $\bar\psiS^{\mu\nu}\psi F_{\mu\nu}$ has dimension five. The
 census stops at four, so the term is not in the eight lines. The loop produces it with a coefficient proportional to
 $\alpha/2\pi$, and the coefficient is a function of the parameters, not a new parameter. This is the distinction
 [the census-rule article](../articles_physics/the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html)

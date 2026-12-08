@@ -76,7 +76,7 @@ The $h\partial h V$ row is the sharpest redundancy. A term $\sum_{\mu}\varepsilo
 | $\bar{\tilde\Xi}\tilde\Xi h$, pseudoscalar | $0$ | $4$ | no | removable by a chiral rotation |
 | $\sum_{\mu}\left(\varepsilon_{\mu}i\bar{\tilde\Xi}\,\vec e_{\mu}\,\tilde\Xi\,\vec e_{\mathrm{spt}(\mu)}\right)\,V_{\mu}$ | $0$ | $4$ | yes, five | QCD, QED, the two charged currents, the neutral current |
 | $\sum_{\mu}\left(\varepsilon_{\mu}i\bar{\tilde\Xi}\,\vec e_{\mu}\,\tilde\Xi\,\vec e_{\mathrm{spt}(\mu)}\right)\,\partial_{\mu}$ | $1$ | $4$ | yes, twelve | the kinetic pieces |
-| $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}\bar{\tilde\Xi}\sigma_{\mu\nu}\tilde\Xi\,V_{\mu\nu}$ | $0$ | $5$ | no | dimension; the dipole family |
+| $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}\bar{\tilde\Xi}S_{\mu\nu}\tilde\Xi\,V_{\mu\nu}$ | $0$ | $5$ | no | dimension; the dipole family |
 | $\bar{\tilde\Xi}\tilde\Xi\,h^2$ | $0$ | $5$ | no | dimension |
 
 **$n_F=4$.** Every four-fermion monomial has dimension six and is excluded by dimension alone. This is the class the effective field theory adds, and [What the List Omits](what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html) records it.
@@ -93,7 +93,7 @@ Five candidates that a reader will look for, and the answer for each.
 | $m_g^2\sum_{a}\sum_{\mu}\varepsilon_{\mu}G_{a,\mu}G_{a,\mu}$ | $2$ | forbidden, the same argument, colour adjoint |
 | $\tfrac12m_\nu\bar\nu^c_L\nu_L$ | $3$ | no dimension-four ancestor: the operator is dimension five before breaking |
 | $h\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}F_{\mu\nu}F_{\mu\nu}$ | $5$ | dimension, and no ancestor; generated at one loop |
-| $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}\bar{\tilde\Xi}\sigma_{\mu\nu}\tilde\Xi F_{\mu\nu}$ | $5$ | dimension; the anomalous moment is a loop effect |
+| $\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}\bar{\tilde\Xi}S_{\mu\nu}\tilde\Xi F_{\mu\nu}$ | $5$ | dimension; the anomalous moment is a loop effect |
 
 The neutrino mass deserves its own paragraph, because the residual criterion admits it. $\tfrac12m_\nu\bar\nu^c_L\nu_L$ carries no colour, no charge and dimension three. It is a perfectly good invariant of $SU(3)_c\times U(1)_{\mathrm{em}}$, and a list built on residual invariance alone would contain it. It is excluded because the broken-phase term has to come from somewhere: its only ancestor is the Weinberg operator $\frac{c_{ab}}{\Lambda}(L^T i\tau_2H)(L^T i\tau_2H)$, of dimension five, which is not in the symmetric-phase list either. The absence is therefore a statement about the unbroken theory. It is not a statement that neutrinos are massless in nature, and [The Nine Dirac Masses](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html) says so.
 

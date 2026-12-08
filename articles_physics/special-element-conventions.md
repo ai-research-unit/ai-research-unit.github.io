@@ -140,7 +140,7 @@ $$
 $$
 is a pure right multiplier; it squares to the identity, its scalar part is zero, and its two eigenspaces are of equal size. It is therefore an example of the right slot, and an example is never the definition of the label. Choose another $u$ and the basis operator changes while every label of every operator stays where it was.
 
-The glyph is a name for one such basis operator. Where the corpus prints the basis operator of the third direction it writes $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$, and the subscript names that one operator and carries no part of the label. The definition of that operator and its gamma arrays are in *Operator Chirality on the Biquaternion Algebra* and *Matrix Representations Conventions*, §*The Legacy Pauli Gamma Formulation*; the gamma display prints the same operator as $\gamma_5$, whose index belongs to that display and to no other.
+The glyph is a name for one such basis operator. Where the corpus prints the basis operator of the third direction it writes $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$, and the subscript names that one operator and carries no part of the label. The definition of that operator and its gamma arrays are in *Operator Chirality on the Biquaternion Algebra* and *Matrix Representations Conventions*, §*The Legacy Pauli Gamma Formulation*; the legacy display prints the same operator as $\gamma_5$, whose index belongs to that display and to no other.
 
 The subscript on an element. A basis operator acts on an element by right multiplication, and its spectrum is $+1,+1,-1,-1$, so the subscript of the element takes the two values $L$ and $R$: $\tilde Q_L$ is the $-1$ part and $\tilde Q_R$ the $+1$ part, in the letters of the Dirac literature. A product takes the letter of its right factor, and left multiplication keeps the letter. The subscript is a function of the element and of the basis operator chosen; the choice fixes which basis operator is used and not which value is called left. The rule, with the three uses of the two letters, is *Matrix Representations Conventions*, §*The Legacy Pauli Gamma Formulation*.
 
@@ -198,7 +198,7 @@ An elementary spinor is an element of a carrier, a minimal left ideal $S_\pm(\ve
 | $\vec\Pi_{\mathrm{nil},1},\vec\Pi_{\mathrm{nil},2}$ | The standard Peirce pair, $\tfrac12(i\vec e_x\mp\vec e_y)$, pure and written with the arrow |
 | $s$, $s_z$ | Spin and its projection, $\tilde S_{\Psi}^2=\frac{1}{4\pi^{2}}\,s\,(s+1)$ and $\tilde S_{\Psi,z}=\frac{1}{2\pi}\,s_{z}$; $s_{\mathrm{tot},z}$ for a total |
 | left slot, right slot, both slots | Operator chirality: the side on which an operator multiplies, read from the basis operator |
-| $\mathsf{V}_{\mathrm{vol}}$ | The chirality basis operator of a frame, $-iR_{\vec e_z}$ in the axis-free frame, a pure right multiplier; the gamma display writes it $\gamma_5$ |
+| $\mathsf{V}_{\mathrm{vol}}$ | The chirality basis operator of a frame, $-iR_{\vec e_z}$ in the axis-free frame, a pure right multiplier; the legacy display writes it $\gamma_5$ |
 | $\tilde Q_L$, $\tilde Q_R$ | The two parts of an element named by the subscript; the value is returned by the chirality basis operator |
 | $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$ | The generator of the rotation algebra |
 | $\vec S$ | The generator read as one vector, $\vec u\cdot\vec S=u_{\imath}\tilde S_{\Psi,k}$; pure, so arrowed and without the tilde |
