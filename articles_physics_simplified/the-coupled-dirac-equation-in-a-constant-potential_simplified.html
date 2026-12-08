@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Coupled Dirac Equation in a Constant Potential (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A constant potential is a pure gradient, so the minimally coupled biquaternion Dirac equation it carries is the free equation at a shifted…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-coupled-dirac-equation-in-a-constant-potential-simplified"><strong>The Coupled Dirac Equation in a Constant Potential (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-coupled-dirac-equation-in-a-constant-potential.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A constant potential is a pure gradient, so the minimally coupled biquaternion Dirac equation it carries is the free equation at a shifted wavevector, $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$: the mass shell is translated and never resized, no constant potential opens a gap, and the conserved charges are the standard ones with the gradient made covariant — the covariant energy exceeding the canonical one by $ϙA_tc$, which is the level shift read from the other side.</p>
+<p><strong>Symbols:</strong> $\tilde\Xi=\tilde\Xi_0e^{i\theta}$ the biquaternion Dirac field and its plane-wave form; $\tilde\Upsilon_\Phi=\frac{1}{2\pi}\tilde\nabla_\Phi\theta$ the canonical wavevector, $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$ the covariant one; $\tilde A_\Phi=\sum_\imath A_\imath e_\imath$ the constant potential, $ϙ$ the charge, $\Gamma=-\sum_\imath A_\imath R_\imath$ the phase function that removes it; $\nu_m$ the mass wave number, the radius; $\kappa_t,\vec\kappa$ and $\pi_t,\vec\pi$ the kinetic and canonical components; $c$ the speed of light; $\vec J$ the angular momentum with spin $\vec S$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-constant-potential-is-a-pure-gradient">1. A constant potential is a pure gradient</h3>
+<p>On flat space $\Gamma=-\sum_\imath A_\imath R_\imath$ has $\partial_\imath\Gamma=-A_\imath$, so $\tilde A_\Phi=-\tilde\nabla_\Phi\Gamma$ up to a constant part that shifts nothing. The transformation $\tilde\Xi\mapsto\exp(-2\pi iϙ\sum_\imath A_\imath R_\imath)\tilde\Xi$ is one central phase with a linear argument and carries the coupled equation to the free one. This is also why it is the only exact case: a constant connection is a multiplier, and a varying one turns the operator into a convolution with no wavevector to read.</p>
+<h3 id="2-one-addition-to-the-wavevector-and-the-translated-hyperboloid">2. One addition to the wavevector, and the translated hyperboloid</h3>
+<p>Acting on a plane wave, $\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=2\pi i\tilde\Upsilon_{\Phi,\mathrm{gco}}\tilde\Xi$. The coupled pair becomes the free pair at the shifted argument, and eliminating one member gives the dispersion relation in two writings of one surface:</p>
+<p>$$
+\tilde\Upsilon_{\Phi,\mathrm{gco}}\tilde\Upsilon_{\Phi,\mathrm{gco}}^{\natural}=-\nu_m^{2},
+\qquad
+\bigl(\pi_t+ϙA_t\bigr)^{2}-\bigl\lvert\vec\pi+ϙ\vec A\bigr\rvert^{2}=\nu_m^{2},
+\qquad
+\kappa_t^{2}-\lvert\vec\kappa\rvert^{2}=\nu_m^{2}.
+$$</p>
+<p>The radius is $\nu_m$ in all three; the potential moves the centre and nothing else. A uniform $A_t$ moves every level by $ϙA_tc$ and leaves every spacing unchanged, and no constant potential opens a gap, because a shift of a variable cannot change a radius and a gap would need a scale of its own.</p>
+<p><strong>The guard.</strong> The norm of a sum is not the sum of the norms: the cross terms are the whole of the difference. Checked over fifty random pairs, the correct identity holds to machine precision while the additive form deviates by up to $4.2$. Dropping the cross terms would give a theory in which the potential rescales the mass.</p>
+<h3 id="3-the-second-order-reading-says-the-same-thing">3. The second-order reading says the same thing</h3>
+<p>For constant $\tilde A_\Phi$ the field strength vanishes, so the identity $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}=\sum_\imath\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}+2\pi iϙ\tilde F$ loses its curvature term and leaves the free wave operator with every component shifted. First order and second order are one statement, as a gauge transformation requires.</p>
+<h3 id="4-the-charges-and-the-share-the-potential-keeps">4. The charges, and the share the potential keeps</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>charge</th>
+<th>written</th>
+<th>plane-wave value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>energy, $A$ static in $r'_t$</td>
+<td>$\int\mathrm{d}^3r\,\mathrm{Re}\,\mathrm{Sc}[\tilde\Xi^*\frac{i}{2\pi}c\,\partial_{r'_t}\tilde\Xi]$</td>
+<td>$c\kappa_t$ covariant, $c\pi_t$ canonical, differing by $ϙA_tc$</td>
+</tr>
+<tr>
+<td>momentum, $A$ static in $x_\imath$</td>
+<td>$\int\mathrm{d}^3r\,\mathrm{Re}\,\mathrm{Sc}[\tilde\Xi^*(-\frac{i}{2\pi})\vec\nabla_\Phi\tilde\Xi]$</td>
+<td>covariant = canonical shifted by $ϙ\vec A$</td>
+</tr>
+<tr>
+<td>angular momentum</td>
+<td>orbital part on $\nabla_{\mathrm{gco}}$, plus the spin $\vec S$</td>
+<td>the covariant orbital generator</td>
+</tr>
+</tbody>
+</table></div>
+<p>The pattern is one sentence: the canonical charge is the kinetic charge plus the potential's share. The angular-momentum modification is not optional — a rotation that moves the field and leaves the potential fixed is not a symmetry of the coupled equation, so with the ordinary derivative the orbital part alone would not be conserved. The charges are <strong>formal</strong>: convergence, regularisation and agreement with the operator expressions are not examined.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A constant potential is a pure gradient, so one central phase with a linear argument carries the coupled equation to the free one, and a constant connection is the only case where that substitution is exact.</li>
+<li>On a plane wave the coupling is one addition to the wavevector, $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$, and the pair becomes the free pair at the shifted argument.</li>
+<li>The mass shell is the free hyperboloid in the kinetic variables, so the potential translates it and cannot resize it: a uniform $A_t$ shifts every level by $ϙA_tc$ and no constant potential opens a gap.</li>
+<li>The second-order reading agrees because the curvature vanishes at constant $\tilde A_\Phi$, leaving the free wave operator with shifted components.</li>
+<li>The conserved charges are the standard ones with the gradient made covariant, the covariant energy exceeding the canonical one by $ϙA_tc$, and the angular momentum needs the covariant orbital generator because a rotation must move the potential with the field.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because a constant potential is a pure gradient, the minimally coupled Dirac equation becomes the free equation at the shifted wavevector, so the mass shell is translated and not resized, no constant potential opens a gap, and the conserved charges differ from the free ones by exactly the potential's share, $ϙA_tc$ in the energy.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The step-by-step removal of the connection in the full article's §<em>A Constant Potential Is a Pure Gradient</em>, the second-order derivation, and the section stating what is not claimed.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the pure-gradient argument with its reason for being the only exact case; the shifted pair with all three writings of the mass shell; the guard against adding norms, with its numbers; the second-order agreement; the charge table with the covariant orbital generator and the formal-charge caveat.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
