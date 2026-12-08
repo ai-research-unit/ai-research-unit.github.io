@@ -224,7 +224,7 @@ to machine precision (ratio $1+0i$), and the four two-point amplitudes divided b
 
 ### The Biquaternion Form of the Kernel
 
-Write the wave biquaternion $\tilde P_{\Phi}=iE\,e_t+\vec p$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$. The symbol of the pair on the plane wave $\exp\!\big(-i(2\pi E)r'_t+i(2\pi \vec p)\cdot\vec r\big)$ is the left multiplication by $2\pi i\tilde\Upsilon_{\Phi}=i\tilde P_{\Phi}$ of §*The Two Lines on the Algebra*, with $-\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-N$, so the two lines composed give $-N$ times the identity, and the kernel of the pair at momentum $p$ is the companion lines divided by $-(N+m^{2})$, which is the standard $(\text{line}+mc)/\bigl(-(N+m^{2})\bigr)$. The Gaussian weight of the finite-mode section carries the mass-shifted pair with the minus sign $-i$, so the free two-point amplitude is the action
+Write the wave biquaternion $\tilde P_{\Phi}=iE\,e_t+\vec p$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$. The symbol of the pair on the plane wave $\exp\!\big(-i(2\pi E)r'_t+i(2\pi \vec p)\cdot\vec r\big)$ is the left multiplication by $2\pi i\tilde\Upsilon_{\Phi}=i\tilde P_{\Phi}$ of §*The Two Lines on the Algebra*, with $-\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-N$, so the two lines composed give $-N$ times the identity, and the kernel of the pair at momentum $p$ is the companion lines divided by $-(N+m^{2})$, which is the standard $(\text{line}+m)/\bigl(-(N+m^{2})\bigr)$. The Gaussian weight of the finite-mode section carries the mass-shifted pair with the minus sign $-i$, so the free two-point amplitude is the action
 
 $$
 S_F(p)=-\frac{i\big(\tilde P_{\Phi}\,w_R+im\,w_L,\ \tilde P_{\Phi}^{\natural}w_L+im\,w_R\big)}{N+m^{2}-i\epsilon}.

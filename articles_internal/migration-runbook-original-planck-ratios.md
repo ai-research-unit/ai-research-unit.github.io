@@ -7,7 +7,7 @@ pass sections, 107 commits, every queue as it was measured — is in
 the numbers inside the rules are definitions and worked examples, and they do not move. Where a § named here is not in
 this file, it is in the history file.
 
-## The state today — 2026-12-08, `9307cefd2ff2`
+## The state today — 2026-12-08, `00969ede48b0`
 
 Four instruments, four readings, and no one of them is "the status". The mistake this note was written to stop is
 quoting one as if it were the other three: a page passes the sweep while carrying $k_B$, because the sweep has never
@@ -15,16 +15,16 @@ seen $k_B$.
 
 | instrument | command | reading |
 |---|---|---|
-| the units sweep | `migration_sweep.py --all` | **2 934 files, 0 failing, 0 hard**; `word` 8, `mixed` 609, `angle` 77, `markup` 0, `empty` 0; 695 files carry the sentence, 34 are exempt |
-| the gate | `migration_gate.py FILE` | **passes on every page changed in the working tree** (22 pages, 0 hard hits); it is not run on this note or the history file, which quote the banned shapes |
-| the $c$ census | `migration_c_scan.py --all` | **open 135 files / 654 letters / 204 named / 450 work** — parent 67 / 373, `_simplified` 46 / 194, internal 21 / 86, archives 1 / 1; medium 232 (4 711 letters excused), name 550, ghost 58, field 45, record 41, stated 9, exempt 4 |
+| the units sweep | `migration_sweep.py --all` | **2 894 files, 0 failing, 0 hard**; `word` 8, `mixed` 592, `angle` 77, `markup` 0, `hbar` 0, `empty` 0; 691 files carry the sentence, 34 are exempt |
+| the gate | `migration_gate.py FILE` | **passes on every page this pass touched** (30 content pages, 0 hard hits); it is not run on this note or the history file, which quote the banned shapes |
+| the $c$ census | `migration_c_scan.py --all` | **open 132 files / 639 letters / 203 named / 436 work**; medium 218 (4 706 letters excused), name 541, ghost 58, field 45, record 41, stated 9, exempt 4 (2026-12-08, digest `00969ede48b0`) |
 | the constants census | `migration_constants_scan.py --all` | 860 files: **`\hbar` 196, `k_B` 10, `\epsilon_0` 33, `\mu_0` 12, `G` 140**, `h?` 4 644 (a read, not a queue) |
 
 **The units gate is closed, and it is the gate the migration was chartered to close.** No unit token, no bare unit, no
 hybrid unit, no per-unit symbol, no quotient over a Planck unit, no `\hbar`, no plain `h` in an action position, and no
-odd `$` in 2 934 files.
+odd `$` in 2 894 files.
 
-**The letter $c$ is not closed, and the number is not a queue of 450.** Most of what the census calls work is a name —
+**The letter $c$ is not closed, and the number is not a queue of 436.** Most of what the census calls work is a name —
 a cosine, a coefficient, a colour index, `\check c`, `\det c`, `(a,b,c)` — and the census cannot tell a coefficient
 from a speed on the same page. Its unit is the **page**, and each page is a read (§*One letter, six jobs, decided per
 site*). The census is also **not monotone under conversion**: its file column can rise on a pass that removes work,
@@ -34,7 +34,7 @@ because the letters are the evidence it classifies a page by.
 
 | # | remaining | size today | what it needs |
 |---|---|---|---|
-| 1 | **the letter $c$, page by page** | 142 open files / 461 working sites (2026-12-08, digest `2662b905239a`; one file of the count was written into the tree during the pass); the five archive drafts that carried a printed $c$ are converted and were never *in* this queue | a sentence per page: the letter is the vacuum anchor and goes, or it is a name and is named where it is used. No rule reaches the `$c=1$` pages or the symbol-table cells. The archive drafts were read outside the queue because the $c(M)$ appendix classifies each of them `name` — a page is filed by one letter of its appendix, and the queue could not have found them |
+| 1 | **the letter $c$, page by page** | 132 open files / 436 working sites (2026-12-08, digest `00969ede48b0`), and by the reads of that pass almost all of it is a name: the colour index, the coefficient $c$ of $f/A+c$ and $c\ln(s/\mu^{2})+d$, `(a,b,c)`, the charm letter, the article titles that contain the letter, the symbol-table cells, the $c=1$ declarations, and the medium family by the verdict table's own row. The path-integral family's fourteen files and the published pages of the same pass are converted and were never *in* this queue | a sentence per page: the letter is the vacuum anchor and goes, or it is a name and is named where it is used. No rule reaches the `$c=1$` pages or the symbol-table cells. The archive drafts were read outside the queue because the $c(M)$ appendix classifies each of them `name` — a page is filed by one letter of its appendix, and the queue could not have found them |
 | 2 | **the mass shell and the action constant still printed** | 12 mass-shell sites in 5 files, every one read and kept: 4 on the units note that quotes what it argues against, 4 on the medium page, 3 on the Maxwell dispersion box, 1 on the one-electron transcription (2026-12-08, the same five shapes as the count above); 5 archive drafts converted across this pass and the one before | a read of the file, because **no instrument sees it** (§*The residual no instrument reads*). The shape `mc^2` is invisible to a scan that excludes a `c` preceded by a letter — the same blind spot as `\textmu`, found again |
 | 3 | **the `mixed` rows** | 609, review-level | a reader's pass, last and not first. `mixed` fires on every table of exponents; it is where a surviving count of an old unit hides |
 | 4 | **the tooling and the reports** | `migration_convert.py`, `migration-reports/` | a decision, not a task: `git add -f` them, or accept that a clone cannot reproduce these numbers (§*Commit*) |
