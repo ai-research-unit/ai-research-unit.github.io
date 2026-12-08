@@ -197,6 +197,46 @@ first, or the check is 751 false alarms.
 - the working tree holds 443 converted pages and the two tools; no commit was made in this pass.
 
 
+## The repair pass, 2026-12-08 — the rule that ate the letter inside groups
+
+The commit before this one (`50d073ebd`) removed the letter $c$ with a lookbehind that excluded any Roman letter but
+not the brace of a subscript, so the rule fired wherever a group follows a letter: $\varepsilon_{abc}A_c \to
+\varepsilon_{ab}A_c$, $S_{c\imath\jmath} \to S_{\imath\jmath}$, $\Theta_{kc} \to \Theta_{k}$, $\{a,b,c\} \to \{a,b,\}$,
+and `\text{cyclic}` $\to$ `\text{cycli}`. The loss is silent: the text stays valid markdown, the sweep stays at zero
+hard hits, and the group-integrity check that would have seen it did not exist.
+
+**Repair: 403 groups in 109 files** (289 changed lines). Nothing was mass-replayed and nothing was taken from a
+revision without proof:
+
+- **349** restored where a recorded parent$\to$child commit shows the group present in the parent and the truncated
+  form at the same context in the child — the migration commits only, never an arbitrary old revision;
+- **31** restored line-scoped inside the defective commit itself, where the truncated and intact line align one-to-one;
+- **13** index sites verified by hand, each against the parent line: the $f_{abc}=\varepsilon_{abc}$ relations, the two
+  `iN` rows of the SU(4) comparison, the Riemann identity's `R_{bc}`/`g_{bc}`, the axf pairs, and two `b<c` written
+  `b<1`;
+- **10** prefix-`c` indices in the Dirac sector, where the letter is the first index and the truncation kept the rest.
+
+**What is deliberately not restored: 4 groups, all `_{c\tau}`** ($\partial_{c\tau}$ in the path-integral page). There
+the $c$ is a factor multiplying $\tau$ and one is the correct value; the residual is the signature of a correct
+deletion, not of damage.
+
+**The tools now refuse this class.** The removal rule carries a subscript guard (`(?<![_^]\{)`) and an escaped-brace
+exclusion, so a letter after `_{`/`^{` or before `\}` is never a speed factor. `convert()` compares the group
+multiset of each span before and after and raises on any loss, so a silent truncation fails the run instead of the
+reader. The scan's `NOISE` regex (line 134) had a double-escaped class and now matches.
+
+**Verification at `312e79b4a`:** `migration_sweep.py --all` reads **2 905 files, 0 failing, 0 hard**, `token` 0,
+`bare` 0, `markup` 0, `empty` 0, `word` 8, `mixed` 593, `angle` 77. The census reads **open 637 files / 1 583 working
+sites / 4 364 letters**.
+
+**What this pass did not do, and why.** The 637 open pages are the reading queue the twelfth pass described: matrix
+names (`\mathrm{Det}(\mathbf c)`, `c_{00}c_{11}-c_{01}c_{10}`), standalone `$c$` in prose, symbol lists, and the
+220-odd pages whose only blocker is `$c=1$` as a whole span. No substitution converts those, and the census that
+counts them still carries its own two error classes (12 pages / 12 sites: `\check c`, `c(M)`, `\det c` read as work).
+Converting them needs a human sentence, not a rule.
+
+
+
 ## Read These First
 
 - [Physics Units and the Original Planck Units](../articles_physics/physics-units-and-the-original-planck-units.html) — **the authority.** §*The Physics Dimensions*, §*The Original Planck Units: The 1899 Set* (the rule, the scales, the conversion entries), and the object table that gives the Planck unit of every object the corpus writes.
