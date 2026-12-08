@@ -538,7 +538,7 @@ $$
 
 the first term because $\vec p$ is a gradient and the phase's single valuedness makes its circulation an integer multiple of $h$, the second because the circulation of the vector potential is the flux through any surface the loop bounds. The canonical term is untouched by the coupling and the mechanical one is shifted by the flux, which is *The Charged Spin-Zero Fluid*'s §*The Circulation*; its point for this chart is that the walk from $\vec B$ to the loop integral is not reversible, because the potential is not determined by the field.
 
-**The chart's pair is the pair of the component equation, and it cannot see the other operator at all.** The chart's pair is the pair of $\Box_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$. The algebra's equation $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ differs from it by a curvature term,
+**The chart carries the component equation and cannot see the other operator at all.** Its pair is the pair of $\Box_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$. The algebra's equation $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ differs from it by a curvature term,
 
 $$
 \tilde\Xi^{-1}\Bigl((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\Bigr)\tilde\Xi
@@ -546,7 +546,7 @@ $$
 +2\pi iϙ\,\tilde\Xi^{-1}\tilde F\,\tilde\Xi ,
 $$
 
-the coefficient being $2\piϙ$ — the connection article's $i\kappa\tilde F$ at $\kappa=2\piϙ$.
+the added coefficient $2\pi iϙ$ being the connection article's $i\kappa$ at $\kappa=2\piϙ$.
 
 **The added term has no scalar part, and that is an identity.** $\mathrm{Sc}$ is the trace, $\mathrm{Sc}(XY)=\mathrm{Sc}(YX)$, so $\mathrm{Sc}(\tilde\Xi^{-1}\tilde F\tilde\Xi)=\mathrm{Sc}(\tilde F\tilde\Xi\tilde\Xi^{-1})=\mathrm{Sc}(\tilde F)=0$ for every field and every connection: conjugating a pure vector cannot give it a scalar part. The curvature term is a pure complex vector, so it lands in the two frame brackets — the real vector part from $\vec B$ and the imaginary one from $\vec E$ — and in neither of the pair's two central brackets.
 
