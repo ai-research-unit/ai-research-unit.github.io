@@ -5,7 +5,7 @@
 
 **Claim.** The scalar's pressure is its energy density minus twice the potential, so its equation-of-state parameter sweeps the interval $[-1,+1]$ as the roll varies, no function $p(\varepsilon)$ exists, and the quantum potential adds a third, directional argument that the standard repair absorbs by making the equation of state a functional of the density.
 
-**Symbols:** $\xi_{\mathrm{scl}}$ the real scalar (written $\varphi$ in the literature); $\dot\xi_{\mathrm{scl}}$ its time derivative; $V$ the potential; $\varepsilon$ the energy density; $p$ the pressure; $w=p/\varepsilon$ the equation-of-state parameter; $\partial\xi_{\mathrm{scl}}$ the spatial gradient; $\rho$ the density; $Q_{\mathrm{qnt}}=-\frac{h^2}{8\pi^2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}}$ the quantum potential; $T^i{}_i$ the stress trace.
+**Symbols:** $\xi_{\mathrm{scl}}$ the real scalar (written $\varphi$ in the literature); $\dot\xi_{\mathrm{scl}}$ its time derivative; $V$ the potential; $\varepsilon$ the energy density; $p$ the pressure; $w=p/\varepsilon$ the equation-of-state parameter; $\partial\xi_{\mathrm{scl}}$ the spatial gradient; $\rho$ the density; $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}}$ the quantum potential; $T^i{}_i$ the stress trace.
 
 ## The Load-Bearing Ideas
 
@@ -19,7 +19,7 @@ With $\varepsilon$ given, $\dot\xi_{\mathrm{scl}}^2=2(\varepsilon-V)$ and, more 
 
 ### 3. The gradient term and the quantum stress
 
-The spatial gradient is the third argument, and it is where the quantum potential lives: $p=\frac12\dot\xi_{\mathrm{scl}}^2-\frac16(\partial\xi_{\mathrm{scl}})^2-V$ with $Q_{\mathrm{qnt}}=-\frac{h^2}{8\pi^2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}}$, computed from $T^i{}_i/3$. So a state whose density varies has a pressure that varies with direction; the stress is not isotropic, and an anisotropic stress has no scalar equation of state at all — it has three principal pressures, of which the closure's $p$ is the average. Folding $Q_{\mathrm{qnt}}$ into the potential is the standard repair and is what makes the closure work in the quantum fluid articles: $V\to V+Q_{\mathrm{qnt}}$ makes the pressure a function of the density again, at a stated price. The price stated exactly: the repaired $p$ depends on $\nabla^2\sqrt{\rho}/\sqrt{\rho}$, so it is a functional and not a function, and integrability in the strict sense is recovered only for a state whose density is linear in the coordinates.
+The spatial gradient is the third argument, and it is where the quantum potential lives: $p=\frac12\dot\xi_{\mathrm{scl}}^2-\frac16(\partial\xi_{\mathrm{scl}})^2-V$ with $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}}$, computed from $T^i{}_i/3$. So a state whose density varies has a pressure that varies with direction; the stress is not isotropic, and an anisotropic stress has no scalar equation of state at all — it has three principal pressures, of which the closure's $p$ is the average. Folding $Q_{\mathrm{qnt}}$ into the potential is the standard repair and is what makes the closure work in the quantum fluid articles: $V\to V+Q_{\mathrm{qnt}}$ makes the pressure a function of the density again, at a stated price. The price stated exactly: the repaired $p$ depends on $\nabla^2\sqrt{\rho}/\sqrt{\rho}$, so it is a functional and not a function, and integrability in the strict sense is recovered only for a state whose density is linear in the coordinates.
 
 ### 4. Three solutions, and the ends of the interval
 

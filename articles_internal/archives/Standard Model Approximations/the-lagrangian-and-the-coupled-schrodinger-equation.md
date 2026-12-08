@@ -11,11 +11,11 @@
 
 $$
 S=\int dt'\,d^{3}x\;\mathrm{Sc}\Big[\frac{i h}{4\pi}\big(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\big)
--\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
+-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
 +ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi^{*}\tilde\Xi\Big],
 $$
 
-with $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ and $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$. It is the free action with two replacements: every spatial derivative becomes the covariant one, and one term in the potential is added. That is the whole of the coupling in the action, and it is the same one rule that the element-form companion states for the equation.
+with $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$. It is the free action with two replacements: every spatial derivative becomes the covariant one, and one term in the potential is added. That is the whole of the coupling in the action, and it is the same one rule that the element-form companion states for the equation.
 
 **Three findings.**
 
@@ -29,7 +29,7 @@ with $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ and $\tilde A_\
 
 ## Conventions
 
-**The conventions are restated here so that every sign below is checkable from this page alone.** The algebra, the two sectors, the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$, the two settings and the letters are the free variational companion's, with one addition: the connection $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$, the coupling $ϙ$, and the covariant derivative $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi iϙ}{h}\tilde A_\Phi$. The charge $ϙ$ is minus the electric charge of the older convention, so the mechanical momentum is $\vec\pi=-i \frac{h}{2\pi}\nabla-q\vec A$ and the potential energy is $-ϙ\omicron_{\mathrm{pot}}$. Time is $t'$ and $r'_t=c\,t'$ is the parent's material length.
+**The conventions are restated here so that every sign below is checkable from this page alone.** The algebra, the two sectors, the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$, the two settings and the letters are the free variational companion's, with one addition: the connection $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$, the coupling $ϙ$, and the covariant derivative $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$. The charge $ϙ$ is minus the electric charge of the older convention, so the mechanical momentum is $\vec\pi=-i \frac{1}{2\pi}\nabla-q\vec A$ and the potential energy is $-ϙ\omicron_{\mathrm{pot}}$. Time is $t'$ and $r'_t=c\,t'$ is the parent's material length.
 
 ## The Action in Element Form, Coupled
 
@@ -58,8 +58,8 @@ a sum of four moduli. This is the one place where the coupling changes the actio
 **The two writings of the kinetic term.** The action's gradient term can be written as a modulus or as an operator sandwich,
 
 $$
--\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
-=\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}^{2}\tilde\Xi\big)+\partial_{\imath}\,\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}\tilde\Xi\big),
+-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
+=\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}^{2}\tilde\Xi\big)+\partial_{\imath}\,\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}\tilde\Xi\big),
 $$
 
 because $D_{\imath}^{\dagger}=-D_{\imath}$. The two differ by a total divergence, so they give the same variation and the same equation, and the article uses the modulus form because it is manifestly positive and the operator form because it makes the variation one line.
@@ -79,7 +79,7 @@ and it is conserved because $\tilde H_{\mathrm{gco},\Psi}$ commutes with itself:
 **The operator setting.** The energy density is
 
 $$
-e=\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\mathrm{Sc}\big((D_{\imath}\tilde\Xi)^{*}(D_{\imath}\tilde\Xi)\big)-ϙ\omicron_{\mathrm{pot}}\,n,
+e=\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\mathrm{Sc}\big((D_{\imath}\tilde\Xi)^{*}(D_{\imath}\tilde\Xi)\big)-ϙ\omicron_{\mathrm{pot}}\,n,
 $$
 
 which is the free article's density with the covariant gradient and the potential energy. Its spatial integral is the expectation of $H_{\mathrm{gco}}$ on solutions, up to a boundary term, and **it is conserved for a time-independent connection**: the potential's contribution to the time derivative is exactly the work the field does against the potential, and the two cancel in the integral.
@@ -94,17 +94,17 @@ which is the free article's density with the covariant gradient and the potentia
 
 $$
 \frac{\delta S}{\delta\tilde\Xi^{*}}
-=i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi+\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}} D_{\imath}^{2}\tilde\Xi+ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi
-=\;i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi-\frac{1}{2m}\sum_{\imath\in\{x,y,z\}}\big(-i \frac{h}{2\pi} D_{\imath}\big)^{2}\tilde\Xi+ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi .
+=i \frac{1}{2\pi}\,\partial_{t'}\tilde\Xi+\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}} D_{\imath}^{2}\tilde\Xi+ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi
+=\;i \frac{1}{2\pi}\,\partial_{t'}\tilde\Xi-\frac{1}{2m}\sum_{\imath\in\{x,y,z\}}\big(-i \frac{1}{2\pi} D_{\imath}\big)^{2}\tilde\Xi+ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi .
 $$
 
 Setting it to zero and multiplying by $-1$ gives
 
 $$
-i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi=\frac{1}{2m}\sum_{\imath\in\{x,y,z\}}\big(-i \frac{h}{2\pi} D_{\imath}\big)^{2}\tilde\Xi-ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi,
+i \frac{1}{2\pi}\,\partial_{t'}\tilde\Xi=\frac{1}{2m}\sum_{\imath\in\{x,y,z\}}\big(-i \frac{1}{2\pi} D_{\imath}\big)^{2}\tilde\Xi-ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi,
 $$
 
-which is the companion's equation, with $\vec\pi_{\imath}=-i \frac{h}{2\pi} D_{\imath}$ the mechanical momentum. The two signs in the residual are worth one check: the gradient term's plus sign in $\delta S/\delta\tilde\Xi^{*}$ is the boundary-term identity of the preceding section read backwards, and the potential term's plus sign is the sign of $+ϙ\omicron_{\mathrm{pot}}$ in the action. Both signs are the free article's and the coupling only renames the letters.
+which is the companion's equation, with $\vec\pi_{\imath}=-i \frac{1}{2\pi} D_{\imath}$ the mechanical momentum. The two signs in the residual are worth one check: the gradient term's plus sign in $\delta S/\delta\tilde\Xi^{*}$ is the boundary-term identity of the preceding section read backwards, and the potential term's plus sign is the sign of $+ϙ\omicron_{\mathrm{pot}}$ in the action. Both signs are the free article's and the coupling only renames the letters.
 
 **Eight real equations, not one.** $\delta\tilde\Xi^{*}$ ranges over the eight real components of $\mathbb{B}$, and $\mathrm{Sc}$ is non-degenerate, so the vanishing of the bracket for every variation is the vanishing of the bracket as an element of $\mathbb{B}$. The eight components of the residual are the eight real Euler–Lagrange equations; they are not independent statements but one statement in eight coordinates, and the article states it once. The polar companion is the same statement in the chart's eight coordinates, and its §*The Euler–Lagrange Equations* is where the coordinate version of this paragraph lives.
 
@@ -114,7 +114,7 @@ which is the companion's equation, with $\vec\pi_{\imath}=-i \frac{h}{2\pi} D_{\
 
 ## The Constraints the Action Imposes: Local Invariance of the Action
 
-**The transformation.** Let $\Gamma$ be a real function, $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi iϙ\Gamma}{h})$, and let the field and the connection transform as
+**The transformation.** Let $\Gamma$ be a real function, $\digamma_{\mathrm{cph}}=\exp(2\pi iϙ\Gamma)$, and let the field and the connection transform as
 
 $$
 \tilde\Xi\longmapsto\digamma_{\mathrm{cph}}\tilde\Xi,
@@ -126,7 +126,7 @@ $$
 
 **The gradient term.** $D_{\imath}\tilde\Xi\mapsto\digamma_{\mathrm{cph}} D_{\imath}\tilde\Xi$ by the covariance identity, and $\digamma_{\mathrm{cph}}$ is a central unit, so $|D_{\imath}\tilde\Xi|^{2}$ is invariant. The term contributes nothing to the variation of the action.
 
-**The kinetic term, and its gain.** With $\vartheta=\frac{2\pi ϙ\Gamma}{h}$ the two halves of the kinetic term become
+**The kinetic term, and its gain.** With $\vartheta=2\pi ϙ\Gamma$ the two halves of the kinetic term become
 
 $$
 \tilde\Xi'{}^{*}\partial_{t'}\tilde\Xi'=\tilde\Xi^{*}\partial_{t'}\tilde\Xi+i\,\partial_{t'}\vartheta\,\tilde\Xi^{*}\tilde\Xi,
@@ -138,7 +138,7 @@ because the central factors cancel in pairs and the derivative of the unit contr
 
 $$
 \Delta K=\frac{i h}{4\pi}\cdot 2i\,\partial_{t'}\vartheta\,\tilde\Xi^{*}\tilde\Xi
-=-\frac{h}{2\pi}\,\partial_{t'}\vartheta\,\tilde\Xi^{*}\tilde\Xi
+=-\frac{1}{2\pi}\,\partial_{t'}\vartheta\,\tilde\Xi^{*}\tilde\Xi
 =-ϙ\,\partial_{t'}\Gamma\,\tilde\Xi^{*}\tilde\Xi,
 $$
 
@@ -157,7 +157,7 @@ and taking $\mathrm{Sc}$ gives $-ϙ\,\partial_{t'}\Gamma\,n$.
 $$
 \partial_{t'}\mathcal P_{\imath}+\sum_\zeta\partial_\zeta T_{\zeta k}=-\rho_{\mathrm{chg}}\big(\vec E+\vec v\times\vec B\big)_{\imath},
 \qquad
-\mathcal P_{\imath}=\frac{h}{2\pi}\,\mathrm{Im}\,\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}\tilde\Xi\big)=m\,j_{\imath},
+\mathcal P_{\imath}=\frac{1}{2\pi}\,\mathrm{Im}\,\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}\tilde\Xi\big)=m\,j_{\imath},
 $$
 
 with $\mathcal P$ the momentum density, $T$ the stress tensor, $\rho_{\mathrm{chg}}:=ϙn$ the charge density, $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$ and $\vec B=\vec\nabla_\Phi\times\vec A$. The overall minus sign is the coupling's: the corpus's $ϙ$ is minus the electric charge, so a charge density $\rho_{\mathrm{chg}}$ feels $-\rho_{\mathrm{chg}}(\vec E+\vec v\times\vec B)$ in these letters, which is $+q(\vec E+\vec v\times\vec B)$ in the older ones.
@@ -171,7 +171,7 @@ with $\mathcal P$ the momentum density, $T$ the stress tensor, $\rho_{\mathrm{ch
 **The global symmetry.** For constant $\alpha$ the transformation is $\tilde\Xi\mapsto e^{i\alpha}\tilde\Xi$ and the action is invariant. The Noether construction gives the current of the element-form companion,
 
 $$
-j_{\imath}=\frac{h}{4\pi mi}\,\mathrm{Sc}\Big(\tilde\Xi^{*}D_{\imath}\tilde\Xi-\big(D_{\imath}\tilde\Xi\big)^{*}\tilde\Xi\Big),
+j_{\imath}=\frac{1}{4\pi mi}\,\mathrm{Sc}\Big(\tilde\Xi^{*}D_{\imath}\tilde\Xi-\big(D_{\imath}\tilde\Xi\big)^{*}\tilde\Xi\Big),
 $$
 
 and the temporal component is the density $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$. The derivation is the free article's with every derivative covariant, and the connection's terms cancel in pairs; the article does not repeat it.
@@ -180,8 +180,8 @@ and the temporal component is the density $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)
 
 $$
 -\frac{\partial L}{\partial A_{\imath}}
-=\frac{hc}{8\pi^{2}\nu_m}\cdot 2\,\mathrm{Re}\sum_{\imath}\frac{2\pi iϙ}{h}\,\overline{\big(D_{\imath}\tilde\Xi\big)_{\imath}}\,\tilde\Xi_{\imath}
-=-\frac{h ϙ}{2\pi m}\,\mathrm{Im}\,\mathrm{Sc}\big((D_{\imath}\tilde\Xi)^{*}\tilde\Xi\big)
+=\frac{c}{8\pi^{2}\nu_m}\cdot 2\,\mathrm{Re}\sum_{\imath}2\pi iϙ\,\overline{\big(D_{\imath}\tilde\Xi\big)_{\imath}}\,\tilde\Xi_{\imath}
+=-\frac{ϙ}{2\pi m}\,\mathrm{Im}\,\mathrm{Sc}\big((D_{\imath}\tilde\Xi)^{*}\tilde\Xi\big)
 =ϙ\,j_{\imath},
 $$
 
@@ -209,7 +209,7 @@ The coupled action is
 
 $$
 S=\int dt'\,d^{3}x\;\mathrm{Sc}\Big[\frac{i h}{4\pi}\big(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\big)
--\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
+-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
 +ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi^{*}\tilde\Xi\Big],
 $$
 
@@ -220,7 +220,7 @@ The local phase transformation leaves the action invariant exactly, with the kin
 The current is the free article's with covariant derivatives,
 
 $$
-j_{\imath}=\frac{h}{4\pi mi}\,\mathrm{Sc}\Big(\tilde\Xi^{*}D_{\imath}\tilde\Xi-\big(D_{\imath}\tilde\Xi\big)^{*}\tilde\Xi\Big),
+j_{\imath}=\frac{1}{4\pi mi}\,\mathrm{Sc}\Big(\tilde\Xi^{*}D_{\imath}\tilde\Xi-\big(D_{\imath}\tilde\Xi\big)^{*}\tilde\Xi\Big),
 \qquad
 j_t=n,
 $$
@@ -242,15 +242,15 @@ The energy is $E=\mathrm{Sc}(\tilde\Xi^{*}\tilde H_{\rm gco,\Psi}\tilde\Xi)$ in 
 | $\tilde\Xi\in\mathbb{B}$ | The field |
 | $ϙ$ | The coupling; minus the electric charge of the older convention |
 | $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ | The material connection; $\omicron_{\mathrm{pot}}$ and $\vec A$ real |
-| $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ | The spatial covariant derivative |
-| $\vec\pi_{\imath}=-i \frac{h}{2\pi} D_{\imath}=-i \frac{h}{2\pi}\partial_{\imath}+ϙA_{\imath}$ | The mechanical momentum |
+| $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | The spatial covariant derivative |
+| $\vec\pi_{\imath}=-i \frac{1}{2\pi} D_{\imath}=-i \frac{1}{2\pi}\partial_{\imath}+ϙA_{\imath}$ | The mechanical momentum |
 | $S$ | The action; $L$ its density per unit $t'$ |
 | $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ | The density; $\rho=2n$ is the free article's |
 | $j_{\imath}$, $j_t=n$ | The particle current |
 | $ϙj_{\imath}$, $\rho_{\mathrm{chg}}=ϙn$ | The charge current and the charge density |
 | $\tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$ | The coupled Hamiltonian of the constant setting |
 | $e$ | The energy density of the operator setting |
-| $\Gamma$, $\digamma_{\mathrm{cph}}=e^{\frac{2\pi iϙ\Gamma}{h}}$ | The phase function and factor |
+| $\Gamma$, $\digamma_{\mathrm{cph}}=e^{2\pi iϙ\Gamma}$ | The phase function and factor |
 | $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$ | The fields of the connection |
 
 ## Further Reading

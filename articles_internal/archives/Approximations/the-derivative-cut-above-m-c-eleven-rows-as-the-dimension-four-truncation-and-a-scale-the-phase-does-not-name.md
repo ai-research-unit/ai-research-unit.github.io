@@ -1,5 +1,7 @@
 # __The Derivative Cut Above $M_{\mathrm{VR}}$: Eleven Rows as the Dimension-Four Truncation, and a Scale the Phase Does Not Name__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

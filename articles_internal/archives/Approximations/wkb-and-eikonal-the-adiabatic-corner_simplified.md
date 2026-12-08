@@ -6,7 +6,7 @@
 **Claim.** Move two coordinates at once — the loop order and the adiabatic ratio, meaning the action varies rapidly compared with the wavelength — and the wave equation becomes a phase carried along a trajectory, giving the WKB approximation in bound systems and the eikonal approximation in scattering: one phase, one trajectory, one spin that precesses.
 
 $$
-\Xi\sim\frac{1}{\sqrt{|\mathbf{p}|}}\exp\!\Bigl(\frac{2\pi i}{h}\int\mathbf{p}\cdot d\mathbf{x}\Bigr),\qquad \dot{\mathbf{p}}=-\nabla V,\qquad \frac{ds_\mu}{d\tau}=\text{BMT},
+\Xi\sim\frac{1}{\sqrt{|\mathbf{p}|}}\exp\!\Bigl(2\pi i\int\mathbf{p}\cdot d\mathbf{x}\Bigr),\qquad \dot{\mathbf{p}}=-\nabla V,\qquad \frac{ds_\mu}{d\tau}=\text{BMT},
 $$
 
 with $\mathbf{p}$ the momentum, $V$ the potential and $s_\mu$ the spin four-vector obeying the BMT precession equation. What survives is interference between nearby paths; what dies is every path whose action is not stationary.
@@ -17,7 +17,7 @@ Why this corner is separate from the classical one: classical relativity sends $
 
 ### 1. The corner does not delete a term; it evaluates the density on one path
 
-Substituting $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ into the general scalar row turns one complex row into two real equations:
+Substituting $\Xi=\sqrt\rho\,e^{iS2\pi}$ into the general scalar row turns one complex row into two real equations:
 
 $$
 \tfrac12\partial_\mu\Xi\,\partial_\mu\Xi-\tfrac12m^2\Xi^2\quad\longrightarrow\quad(\partial S)^2-m^2=0,\qquad \partial_\mu\bigl(\rho\,\partial_\mu S\bigr)=0,
@@ -29,11 +29,11 @@ $$
 S_{\mathrm{eik}}=\int\mathbf{p}\cdot d\mathbf{x}-\int H\,dt,\qquad \chi(\mathbf{b})=-\frac{2\pi}{hv}\int_{-\infty}^{\infty}V(\mathbf{b},z)\,dz,\qquad \sigma=\frac{4\pi}{hv}\int V\,dz,
 $$
 
-with $\mathbf{b}$ the impact parameter, $\chi$ the eikonal phase and $\sigma$ the total cross-section it gives. What is deleted is the transverse variation of the amplitude and the second functional derivative of the action — those two carrying the interference and the $\mathcal{O}\!\left(\frac{h^2}{4\pi^2}\right)$ corrections that produce Airy and rainbow structure — so the corner's "Lagrangian" is a number on a path and not a density on spacetime.
+with $\mathbf{b}$ the impact parameter, $\chi$ the eikonal phase and $\sigma$ the total cross-section it gives. What is deleted is the transverse variation of the amplitude and the second functional derivative of the action — those two carrying the interference and the $\mathcal{O}\!\left(\frac{1}{4\pi^2}\right)$ corrections that produce Airy and rainbow structure — so the corner's "Lagrangian" is a number on a path and not a density on spacetime.
 
 ### 2. The arrow: an ansatz, with the orders collected
 
-Step one, the phase: write $\Xi=A\,e^{iS\frac{2\pi}{h}}$ with $A$ slowly varying, substitute into the Klein–Gordon or Schrödinger equation, and collect powers of $\frac{h}{2\pi}$ — at order $\left(\frac{h}{2\pi}\right)^0$ the phase satisfies $(\partial S)^2=m^2$, which is Hamilton–Jacobi, and at order $\left(\frac{h}{2\pi}\right)^1$ the amplitude satisfies the transport equation $\partial_\mu(A^2\partial_\mu S)=0$.
+Step one, the phase: write $\Xi=A\,e^{iS2\pi}$ with $A$ slowly varying, substitute into the Klein–Gordon or Schrödinger equation, and collect powers of $\frac{1}{2\pi}$ — at order $\left(\frac{1}{2\pi}\right)^0$ the phase satisfies $(\partial S)^2=m^2$, which is Hamilton–Jacobi, and at order $\left(\frac{1}{2\pi}\right)^1$ the amplitude satisfies the transport equation $\partial_\mu(A^2\partial_\mu S)=0$.
 
 Step two, the spin: the spin does not enter the phase but the transport — the spin vector is parallel-transported along the trajectory and precesses by the BMT equation, so the corner carries both the orbital phase and the spin precession from the same trajectory.
 
@@ -58,9 +58,9 @@ The Airy connection at a turning point: where $p$ vanishes the WKB solution is r
 
 ### 4. What the corner cannot reproduce
 
-No tunnelling: a forbidden region requires a complex action, and the transmitted amplitude is $e^{-2\,\mathrm{Im}\,S\frac{2\pi}{h}}$, exponentially small in $\frac{h}{2\pi}$ and therefore invisible in the asymptotic series — the corner can be extended to produce the exponential, but the extension is a non-perturbative statement of a different kind.
+No tunnelling: a forbidden region requires a complex action, and the transmitted amplitude is $e^{-2\,\mathrm{Im}\,S2\pi}$, exponentially small in $\frac{1}{2\pi}$ and therefore invisible in the asymptotic series — the corner can be extended to produce the exponential, but the extension is a non-perturbative statement of a different kind.
 
-No interference between non-stationary paths: stationary phase keeps the paths whose action is stationary and discards the rest, so two slits give two stationary paths and the corner keeps their interference, but any path whose action differs from the stationary one by more than $\frac{h}{2\pi}$ is discarded with every diffraction correction.
+No interference between non-stationary paths: stationary phase keeps the paths whose action is stationary and discards the rest, so two slits give two stationary paths and the corner keeps their interference, but any path whose action differs from the stationary one by more than $\frac{1}{2\pi}$ is discarded with every diffraction correction.
 
 No exact spectrum beyond two cases: the WKB series is asymptotic — exact for Coulomb and oscillator, approximate for everything else, divergent if pushed, with the anharmonic oscillator reproduced to the correct order and not beyond. And no caustics without repair: at a turning point the amplitude diverges and the repair is a local Airy analysis, while where several caustics meet the repair needs a higher special function and until one is supplied the corner is silent.
 
@@ -86,4 +86,4 @@ The adiabatic corner keeps one phase, one trajectory and one precessing spin, re
 
 - The summary, notation table, further reading, the checks section, and the cross-references to classical relativity, the Airy analysis and the muon-measurement articles.
 
-Kept: the claim with the boxed asymptotics; the stationary-phase contrast with classical relativity; the amplitude-phase reduction to both equations; the eikonal phase, $\chi(\mathbf{b})$ and $\sigma$; the deleted set with the Airy-and-rainbow note and the not-a-density remark; all three arrow steps with both orders and the scattering form; the WKB-versus-eikonal table; all four reproductions with $\oint p\,dq=h(n+\tfrac12)$, $a=(g-2)/2$ and the $\tfrac12$; all four failures with the tunnelling exponential and the $\frac{h}{2\pi}$ discard rule; and the error parameter $\epsilon$ with $Z\alpha$, $10^{-2}$ and the Fresnel zone $\sqrt{\lambda L}$.
+Kept: the claim with the boxed asymptotics; the stationary-phase contrast with classical relativity; the amplitude-phase reduction to both equations; the eikonal phase, $\chi(\mathbf{b})$ and $\sigma$; the deleted set with the Airy-and-rainbow note and the not-a-density remark; all three arrow steps with both orders and the scattering form; the WKB-versus-eikonal table; all four reproductions with $\oint p\,dq=h(n+\tfrac12)$, $a=(g-2)/2$ and the $\tfrac12$; all four failures with the tunnelling exponential and the $\frac{1}{2\pi}$ discard rule; and the error parameter $\epsilon$ with $Z\alpha$, $10^{-2}$ and the Fresnel zone $\sqrt{\lambda L}$.

@@ -1,5 +1,7 @@
 # __Local and Low Energy: The Derivative Cut and the Fermi Theory (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="local-and-low-energy-the-derivative-cut.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -33,7 +35,7 @@ $$
 \frac{g^2/2}{q^2-M_W^2}\longrightarrow-\frac{g^2}{2M_W^2}\Bigl(1+\frac{q^2}{M_W^2}+\cdots\Bigr).
 $$
 
-Step two, the contact term: the leading piece is a four-fermion operator with no propagator, and its coefficient defines the Fermi constant, $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=1.1663787\times10^{-5}\ \mathrm{GeV}^{-2}$.
+Step two, the contact term: the leading piece is a four-fermion operator with no propagator, and its coefficient defines the Fermi constant, $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=1.0924\times10^{34}$.
 
 Step three, the corrections are the tower: the terms in $q^2/M_W^2$ are the dimension-six operators of the local expansion and are the size of the error — so the arrow has produced both the leading term and its own error bar.
 
@@ -61,9 +63,9 @@ And the $d\le4$ list itself: this is the only corner whose content is a finite l
 
 ### 5. What the corner cannot reproduce
 
-The $W$ as a propagating field: above its threshold the $W$ is a degree of freedom with a width and a resonance shape, while the corner has a contact term and a contact term has no resonance — the $W$ width, $2.085\ \mathrm{GeV}$, is a matching condition here and a process in the uncut corner.
+The $W$ as a propagating field: above its threshold the $W$ is a degree of freedom with a width and a resonance shape, while the corner has a contact term and a contact term has no resonance — the $W$ width, $6.8129\times10^{-20}$, is a matching condition here and a process in the uncut corner.
 
-The logarithms above the threshold: a process at $10\ \mathrm{TeV}$ in a theory matched at $m_Z$ has logs of $10\ \mathrm{TeV}/m_Z$ that the corner cannot generate and that must be resummed by the renormalisation group — a corner without resummation is accurate to one logarithm and no further.
+The logarithms above the threshold: a process at $3.2676\times10^{-16}$ in a theory matched at $m_Z$ has logs of $3.2676\times10^{-16}/m_Z$ that the corner cannot generate and that must be resummed by the renormalisation group — a corner without resummation is accurate to one logarithm and no further.
 
 The loop-induced vertices are coefficients and not loops: here $h\to\gamma\gamma$ is a contact term whose coefficient was computed by matching, so if that coefficient is set to its tree-level value, which is zero, the corner predicts zero — the failure that makes the derivative cut and the loop cut non-commuting.
 
@@ -82,10 +84,10 @@ The corner's radius is the threshold itself: below $M_W$ it is accurate to a par
 ## Five-Sentence Summary
 
 1. Sending $p/\Lambda\to0$ cuts the tower of dimensions five and above and leaves $\mathcal{L}^{(4)}$ — the census rule's dimension-four condition stated as a limit.
-2. Integrating out the $W$ inside that cut replaces the charged and neutral currents by contact terms with $G_F/\sqrt2=g^2/8M_W^2=1.1663787\times10^{-5}\ \mathrm{GeV}^{-2}$.
+2. Integrating out the $W$ inside that cut replaces the charged and neutral currents by contact terms with $G_F/\sqrt2=g^2/8M_W^2=1.0924\times10^{34}$.
 3. The corner therefore has two error bars, $(p/\Lambda)^2$ and $p^2/M_W^2$, and the second is always the larger.
 4. It reproduces the muon lifetime at $2.1969811\ \mu s$, $\beta$ decay, and the finiteness of the $d\le4$ list, with leading error $1.7\times10^{-6}$ and next order $3\times10^{-12}$.
-5. It cannot produce a $W$ resonance of width $2.085\ \mathrm{GeV}$, large logarithms above its matching scale, a loop-induced vertex at its tree value, or any explanation of the nineteen numbers.
+5. It cannot produce a $W$ resonance of width $6.8129\times10^{-20}$, large logarithms above its matching scale, a loop-induced vertex at its tree value, or any explanation of the nineteen numbers.
 
 ## One-Sentence Version
 
@@ -95,4 +97,4 @@ Cutting the derivative tower at dimension four leaves a theory that is exact in 
 
 - The summary, notation table, further reading, the checks section, the tower's dimension-eight remark in full, and the cross-references to the census rule, loop-induced pieces, completeness and lattice articles.
 
-Kept: the claim with the boxed limit and the "Λ is in none of the eight lines" clause; the census-rule derivation; the four-fermion contact term with $G_F$; the two-error-bar statement with both ratios; all three arrow steps with the propagator expansion and $1.1663787\times10^{-5}\ \mathrm{GeV}^{-2}$; the other thresholds; the tower table; the thousands-of-coefficients reasoning; the $10^{-3}$ testability statement; the muon lifetime with $2.1969811\ \mu s$ and $192\pi^3/(G_F^2m_\mu^5)$; $\beta$ decay and the list check; all four failures with $2.085\ \mathrm{GeV}$, $10\ \mathrm{TeV}$, the zero tree-level $h\to\gamma\gamma$ and $206.77$; and the three-row error table with the threshold radius and the part-in-$10^6$ accuracy.
+Kept: the claim with the boxed limit and the "Λ is in none of the eight lines" clause; the census-rule derivation; the four-fermion contact term with $G_F$; the two-error-bar statement with both ratios; all three arrow steps with the propagator expansion and $1.0924\times10^{34}$; the other thresholds; the tower table; the thousands-of-coefficients reasoning; the $10^{-3}$ testability statement; the muon lifetime with $2.1969811\ \mu s$ and $192\pi^3/(G_F^2m_\mu^5)$; $\beta$ decay and the list check; all four failures with $6.8129\times10^{-20}$, $3.2676\times10^{-16}$, the zero tree-level $h\to\gamma\gamma$ and $206.77$; and the three-row error table with the threshold radius and the part-in-$10^6$ accuracy.

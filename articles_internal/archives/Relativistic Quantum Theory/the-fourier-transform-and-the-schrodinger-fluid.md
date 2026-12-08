@@ -17,11 +17,11 @@ What the article does not do. It adds no solution and no equation. The transform
 
 ## Conventions
 
-The algebra and the word are the polar article's: $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon\,e_t$ on a central field, with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ and $\varepsilon=\pm1$. The density is $\rho_{\mathrm{num}}=\varrho^{2}=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$, the action is $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$, the velocity is $\vec v=\vec\nabla_\Phi S/m$, and the quantum potential is
+The algebra and the word are the polar article's: $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon\,e_t$ on a central field, with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ and $\varepsilon=\pm1$. The density is $\rho_{\mathrm{num}}=\varrho^{2}=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$, the action is $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, the velocity is $\vec v=\vec\nabla_\Phi S/m$, and the quantum potential is
 
 $$
-Q=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho}
-=-\frac{hc}{16\pi^{2}\nu_m}\Bigl(\Delta_\Phi\ln\rho_{\mathrm{num}}+\tfrac12\lvert\nabla\ln\rho_{\mathrm{num}}\rvert^{2}\Bigr).
+Q=-\frac{c}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho}
+=-\frac{c}{16\pi^{2}\nu_m}\Bigl(\Delta_\Phi\ln\rho_{\mathrm{num}}+\tfrac12\lvert\nabla\ln\rho_{\mathrm{num}}\rvert^{2}\Bigr).
 $$
 
 The transform is the transform of [The Derivative, the Field and the Transform](../../../articles_physics/the-derivative-the-field-and-the-transform.html), with the symbol rule of [The Fourier Transform and the Dirac Equation in Biquaternionic Polar Variables](the-fourier-transform-and-the-dirac-equation-in-biquaternionic-polar-variables.html):
@@ -34,7 +34,7 @@ $$
 \text{a plane wave }e^{i(2\pi\vec\nu_{\Phi}\cdot\vec r-\omega t')}.
 $$
 
-The wave number is $\vec\nu_{\Phi}=\frac{\vec p}{h}$ and the frequency is $\omega=\frac{2\pi E}{h}$, so no new symbol is introduced and no fourth use is made of a wave number. Time is $t'$ and $\frac{h}{2\pi}$ is written explicitly.
+The wave number is $\vec\nu_{\Phi}=\vec p$ and the frequency is $\omega=2\pi E$, so no new symbol is introduced and no fourth use is made of a wave number. Time is $t'$ and $\frac{1}{2\pi}$ is written explicitly.
 
 ## The Mode, and the One Bracket It Occupies
 
@@ -53,7 +53,7 @@ $$
 $$
 \rho_{\mathrm{num}}=\lvert a\rvert^{2},
 \qquad
-\vec v=\frac{h\vec\nu_{\Phi}}{m},
+\vec v=\frac{\vec\nu_{\Phi}}{m},
 \qquad
 Q=0,
 \qquad
@@ -132,7 +132,7 @@ $$
 
 around a loop that links a nodal line of winding $n$. A mode has no such loop, so the quantum of circulation is invisible to every single mode. **The quantum $c/\nu_m$ is a statement about a pair of modes and not about a wave.**
 
-The vorticity does not follow the same rule, and the difference is worth stating. The velocity is $\frac{h}{2\pi}\nabla\theta/m$, so
+The vorticity does not follow the same rule, and the difference is worth stating. The velocity is $\frac{1}{2\pi}\nabla\theta/m$, so
 
 $$
 \vec\nabla_\Phi\times\vec v=\frac{c}{2\pi\nu_m}\vec\nabla_\Phi\times\nabla\theta=0
@@ -189,11 +189,11 @@ The momentum of a mode lives in the phase bracket and the quantum data live in t
 |---|---|
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon\,e_t$ | The central field, in its word |
 | $a$ | The complex amplitude of a mode |
-| $\vec\nu_{\Phi}=\frac{\vec p}{h}$, $\omega=\frac{2\pi E}{h}$ | The label of a mode |
+| $\vec\nu_{\Phi}=\vec p$, $\omega=2\pi E$ | The label of a mode |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | The density; constant at a mode |
 | $\vec v=\vec\nabla_\Phi S/m=h\,\vec\nu_{\Phi}/m$ | The velocity; constant at a mode |
-| $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | The quantum potential; zero at a mode |
-| $\sigma_{Q,ij}=\frac{hc}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ | The quantum stress; zero at a mode |
+| $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | The quantum potential; zero at a mode |
+| $\sigma_{Q,ij}=\frac{c}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ | The quantum stress; zero at a mode |
 | $2\sqrt{\rho_1\rho_2}\cos(\theta_1-\theta_2)$ | The interference term of a superposition |
 | $\digamma_{\mathrm{amp}}$, $\Delta k$ | The second amplitude relative to the first, and the separation of the two labels; the mean curvature they add is $\tfrac12\digamma_{\mathrm{amp}}^{2}(\Delta k)^{2}$ |
 | $\varepsilon=\pm1$ | The branch; the datum the transform does not read |

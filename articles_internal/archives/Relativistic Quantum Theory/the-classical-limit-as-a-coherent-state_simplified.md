@@ -3,7 +3,7 @@
 ----> <a href="the-classical-limit-as-a-coherent-state.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The classical field is the expectation of the quantum field in a **coherent state**, and the limit is $\hbar\to0$ at fixed classical amplitude — not $\hbar\to0$ at fixed photon number.
+**Claim.** The classical field is the expectation of the quantum field in a **coherent state**, and the limit is $\frac{1}{2\pi}\to0$ at fixed classical amplitude — not $\frac{1}{2\pi}\to0$ at fixed photon number.
 
 **Symbols:** $|\alpha\rangle$ a coherent state; $D(\alpha)$ the displacement operator; $\bar\phi=\langle\alpha|\phi_{\mathrm{fop}}|\alpha\rangle$.
 
@@ -19,7 +19,7 @@ $\langle\alpha|\phi_{\mathrm{fop}}|\alpha\rangle$ equals the classical solution 
 
 ### 3. The variance
 
-The variance is $\hbar/2\omega$ per mode, independent of $\alpha$. The mean grows with $|\alpha|$ and the variance does not, so the relative fluctuation vanishes as $|\alpha|\to\infty$.
+The variance is $\frac{1}{2\pi}/2\omega$ per mode, independent of $\alpha$. The mean grows with $|\alpha|$ and the variance does not, so the relative fluctuation vanishes as $|\alpha|\to\infty$.
 
 ### 4. Why the limit is not "$n\to\infty$"
 
@@ -39,7 +39,7 @@ It is the consistency check on the promotion. If the classical limit failed to r
 
 ### 8. What the limit does not recover
 
-The loops. They are the $\hbar$-corrections, and the limit is the tree-level theory. The limit recovers the functional; the loops are what the limit's beyond supplies.
+The loops. They are the $\frac{1}{2\pi}$-corrections, and the limit is the tree-level theory. The limit recovers the functional; the loops are what the limit's beyond supplies.
 
 ## The Construction, in Words
 
@@ -47,7 +47,7 @@ The loops. They are the $\hbar$-corrections, and the limit is the tree-level the
 
 **Compute.** The field's expectation is the classical solution; the variance is the vacuum's.
 
-**Scale.** Take $|\alpha|\to\infty$ with $\hbar|\alpha|^{2}$ fixed. The relative fluctuation vanishes and the expectation stays finite.
+**Scale.** Take $|\alpha|\to\infty$ with $\frac{1}{2\pi}|\alpha|^{2}$ fixed. The relative fluctuation vanishes and the expectation stays finite.
 
 **Check.** The result is the classical functional. The check passes, and that is the article's point.
 

@@ -10,16 +10,16 @@ The limit in one sentence. The coupling is one addition to the phase's bracket, 
 The parent's single substitution. [The Coupled Dirac Equation in Biquaternionic Polar Variables](the-coupled-dirac-equation-in-the-non-quantum-limit.html) shows that the whole of the classical coupling is one addition to the wavevector,
 
 $$
-\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{ϙ}{h}\tilde A_\Phi,
+\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi,
 \qquad
- \frac{h}{2\pi} c\,\kappa_t=E+ϙ cA_t,
+ \frac{1}{2\pi} c\,\kappa_t=E+ϙ cA_t,
 \qquad
  h\,\vec\kappa=\vec p-q\vec A ,
 $$
 
-with $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$ and $E=-\frac{h}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_{t}$ the free readings. The scalar and vector potentials are the temporal and spatial slots of one element, so no second rule is needed and no sign can be chosen independently.
+with $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ and $E=-\frac{1}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_{t}$ the free readings. The scalar and vector potentials are the temporal and spatial slots of one element, so no second rule is needed and no sign can be chosen independently.
 
-The consequence that reorganises the whole limit. The parent's mass-shell proposition says that a wavevector with $4\pi^{2}\tilde\Upsilon\tilde\Upsilon^{\natural}=-\nu_m^{2}$ is $ik_m$ times an inverse-square boost. Applied to the *mechanical* wavevector it gives $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$, so the boost in the complete polar decomposition is the kinetic one and $\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ is the velocity of the trajectory. The canonical momentum is then the mechanical one plus the potential, $\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-\frac{ϙ}{h}\tilde A_\Phi$, and the word's frame is a frame for the kinetic variables.
+The consequence that reorganises the whole limit. The parent's mass-shell proposition says that a wavevector with $4\pi^{2}\tilde\Upsilon\tilde\Upsilon^{\natural}=-\nu_m^{2}$ is $ik_m$ times an inverse-square boost. Applied to the *mechanical* wavevector it gives $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$, so the boost in the complete polar decomposition is the kinetic one and $\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ is the velocity of the trajectory. The canonical momentum is then the mechanical one plus the potential, $\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi$, and the word's frame is a frame for the kinetic variables.
 
 What that does to order zero. The eikonal is the mechanical mass shell, and the polarisation condition relates the two chiral halves through the *kinetic* boost. A reader who keeps the canonical momentum in the frame's slot gets a boost that is not the trajectory's, and the error is first order in the potential.
 
@@ -31,13 +31,13 @@ What is not new. The minimal substitution into the Dirac equation, the kinetic f
 
 The restriction. The word is defined where $N(\tilde\Xi)\neq0$; the equation and its limit are statements on that domain.
 
-The signs. The parent writes the coupling as $ϙ$ with $ϙ=-q$. Every display here uses $q$, the electric charge, $\vec\pi=\vec p-q\vec A$ and $\mathcal E=E-q\omicron_{\mathrm{pot}}$; the parent's $\frac{h}{2\pi} c\kappa_t=E+ϙcA_t$ is $E-q\omicron_{\mathrm{pot}}$ in these letters.
+The signs. The parent writes the coupling as $ϙ$ with $ϙ=-q$. Every display here uses $q$, the electric charge, $\vec\pi=\vec p-q\vec A$ and $\mathcal E=E-q\omicron_{\mathrm{pot}}$; the parent's $\frac{1}{2\pi} c\kappa_t=E+ϙcA_t$ is $E-q\omicron_{\mathrm{pot}}$ in these letters.
 
-Conventions. Those of the coupled polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_{t}+\vec A$; $\tilde\Upsilon_{\Phi,\mathrm{gco}}$ the mechanical wavevector; $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ the kinetic four-velocity; $\nu_m=\frac{mc}{h}$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\epsilon=1/(\pi_{\Phi}L)$ with $\pi_{\Phi}=\frac{2\pi \lvert\vec\pi\rvert}{h}$.
+Conventions. Those of the coupled polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_{t}+\vec A$; $\tilde\Upsilon_{\Phi,\mathrm{gco}}$ the mechanical wavevector; $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ the kinetic four-velocity; $\nu_m=mc$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\epsilon=1/(\pi_{\Phi}L)$ with $\pi_{\Phi}=2\pi \lvert\vec\pi\rvert$.
 
 ## One Addition and Two Frames
 
-The addition. $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{ϙ}{h}\tilde A_\Phi$. The temporal slot is $\frac{h}{2\pi} c\kappa_t=E-q\omicron_{\mathrm{pot}}$ and the spatial one is $\frac{h}{2\pi}\vec\kappa=\vec\pi$: one element's two slots give the two mechanical variables and nothing else.
+The addition. $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$. The temporal slot is $\frac{1}{2\pi} c\kappa_t=E-q\omicron_{\mathrm{pot}}$ and the spatial one is $\frac{1}{2\pi}\vec\kappa=\vec\pi$: one element's two slots give the two mechanical variables and nothing else.
 
 The frame. By the parent's proposition,
 
@@ -51,9 +51,9 @@ $$
 
 so the rapidity is the kinetic one and the four-velocity is the trajectory's. The parent's display for the same statement is $\tilde P_{\Phi,\mathrm{gco}}=m\tilde V_\Phi$, with $\vec\pi=\gamma m\vec v$.
 
-The two frames and their relations. The canonical wavevector is $\tilde\Upsilon_\Phi=i(\frac{E}{h\,c})e_{t}+\frac{\vec p}{h}$; the mechanical one is $i(\frac{2\pi \mathcal E}{h\,c})e_{t}+\frac{2\pi \vec\pi}{h}$; and the two differ by the potential's slots. **The word's boost is the mechanical one's inverse square, the canonical one's is not**, and the difference is the whole content of the coupled polar chart.
+The two frames and their relations. The canonical wavevector is $\tilde\Upsilon_\Phi=i(\frac{E}{c})e_{t}+\vec p$; the mechanical one is $i(\frac{2\pi \mathcal E}{c})e_{t}+2\pi \vec\pi$; and the two differ by the potential's slots. **The word's boost is the mechanical one's inverse square, the canonical one's is not**, and the difference is the whole content of the coupled polar chart.
 
-The connection statement, in the parent's sharpest form. For a pure gradient potential $A_{\imath}=\partial_{\imath}\Lambda$, the coupled derivative acts as $i\partial_{\imath}(\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}\Lambda)$: the entire effect of the potential is a reparameterisation of one coordinate. That is why the criterion must live on the invariant combination and why the chart's symmetry group is a translation.
+The connection statement, in the parent's sharpest form. For a pure gradient potential $A_{\imath}=\partial_{\imath}\Lambda$, the coupled derivative acts as $i\partial_{\imath}(\theta_{\mathrm{pha}}+2\pi ϙ\Lambda)$: the entire effect of the potential is a reparameterisation of one coordinate. That is why the criterion must live on the invariant combination and why the chart's symmetry group is a translation.
 
 ## The Criterion on the Mechanical Wavevector
 
@@ -67,7 +67,7 @@ The order table, which is the free table.
 |---|---|---|
 | mechanical wavevector $\tilde\Upsilon_{\Phi,\mathrm{gco}}$ | $0$ | yes |
 | the frame's connections | $1$ | yes, as transport |
-| $\frac{h}{2\pi}\nabla_\Phi\ln \varrho$ | $1$ | no as a source, yes as a transport |
+| $\frac{1}{2\pi}\nabla_\Phi\ln \varrho$ | $1$ | no as a source, yes as a transport |
 | products of two first-order objects | $2$ | yes, as the iteration |
 
 Nothing in it mentions the potential's strength. A large potential moves the mechanical wavevector and its frame; it creates no parameter. The coupling costs no accuracy, exactly as in the scalar families.
@@ -144,7 +144,7 @@ It does not remove the amplitude's absence. The equation is first order, so no a
 
 ## Verification
 
-The substitution was checked to be one addition. $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{ϙ}{h}\tilde A_\Phi$ has temporal slot $i(E+ϙcA_t)\frac{2\pi}{h\,c}$ and spatial slots $(\vec p-q\vec A)\frac{2\pi}{h}$, which are $\frac{2\pi i\mathcal E}{h\,c}$ and $\frac{2\pi \vec\pi}{h}$; the two slots match the mechanical variables slot by slot, with no independent sign.
+The substitution was checked to be one addition. $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$ has temporal slot $i(E+ϙcA_t)\frac{2\pi}{c}$ and spatial slots $(\vec p-q\vec A)2\pi$, which are $\frac{2\pi i\mathcal E}{c}$ and $2\pi \vec\pi$; the two slots match the mechanical variables slot by slot, with no independent sign.
 
 The shell's form was checked. Applying the parent's proposition to the mechanical wavevector gives $\tilde\Upsilon_{\Phi,\mathrm{gco}}\tilde\Upsilon_{\Phi,\mathrm{gco}}^{\natural}=-\nu_m^{2}$, whose real content is $\mathcal E^{2}/c^{2}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}$; the free case is recovered at $\omicron_{\mathrm{pot}}=\vec A=0$ term for term.
 
@@ -170,8 +170,8 @@ The order structure is the free one, and the equation being first order means th
 |---|---|
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The polar word; defined where $N(\tilde\Xi)\neq0$ |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | The scale; the density |
-| $\tilde\Upsilon_\Phi=i(\frac{E}{h\,c})e_{t}+\frac{\vec p}{h}$ | The canonical wavevector |
-| $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i(\frac{\mathcal E}{h\,c})e_{t}+\frac{\vec\pi}{h}$ | The mechanical wavevector |
+| $\tilde\Upsilon_\Phi=i(\frac{E}{c})e_{t}+\vec p$ | The canonical wavevector |
+| $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i(\frac{\mathcal E}{c})e_{t}+\vec\pi$ | The mechanical wavevector |
 | $\vec\pi=\vec p-q\vec A$, $\mathcal E=E-q\omicron_{\mathrm{pot}}$ | Mechanical momentum and energy |
 | $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(ic\,e_{t}+\vec v)$ | The kinetic four-velocity |
 | $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$ | The kinetic boost's inverse square |

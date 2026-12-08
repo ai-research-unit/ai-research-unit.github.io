@@ -1,11 +1,13 @@
 # __Zitterbewegung in Biquaternionic Form__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="zitterbewegung-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-The **Zitterbewegung** — the "trembling motion" — is the oscillatory part of the position of a Dirac particle. It was found by Schrödinger in 1930, in the course of solving the free Dirac equation. In the single-particle theory the velocity operator has eigenvalues $\pm c$, so a Dirac particle cannot have a sharp velocity; a wave packet assembled from positive- and negative-frequency plane waves has a mean position whose expectation value carries a rapid oscillation. Its angular frequency is $2c\,2\pi\nu_t^{\prime}$, which equals $2c\,2\pi\nu_m$ for a particle at rest, and its amplitude is of the order of half of one radian of the mass phase, $\dfrac{1}{4\pi\nu_m}$. Here $\nu_m=\frac{mc}{h}$ and $\nu_t^{\prime}=\frac{E}{h\,c}$ are the mass and energy wave numbers.
+The **Zitterbewegung** — the "trembling motion" — is the oscillatory part of the position of a Dirac particle. It was found by Schrödinger in 1930, in the course of solving the free Dirac equation. In the single-particle theory the velocity operator has eigenvalues $\pm c$, so a Dirac particle cannot have a sharp velocity; a wave packet assembled from positive- and negative-frequency plane waves has a mean position whose expectation value carries a rapid oscillation. Its angular frequency is $2c\,2\pi\nu_t^{\prime}$, which equals $2c\,2\pi\nu_m$ for a particle at rest, and its amplitude is of the order of half of one radian of the mass phase, $\dfrac{1}{4\pi\nu_m}$. Here $\nu_m=mc$ and $\nu_t^{\prime}=\frac{E}{c}$ are the mass and energy wave numbers.
 
 The biquaternion framework of these articles splits $\mathbb{B}$ by Hermitian conjugation into two sectors, $\mathbb{B} = \mathbb{B}_{\Psi} \oplus \mathbb{B}_{\Phi}$, which multiplication by the central $i$ exchanges. The natural suggestion is that this is the same split the Zitterbewegung exploits: that the positive- and negative-energy parts of the field *are* its $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ parts, and that the trembling is therefore the observable face of the complexification.
 
@@ -23,10 +25,10 @@ $$
 
 (*The Dirac Equation in Biquaternionic Form*, §*Statement*). The standard picture, which this section follows, reads the equation first order in time,
 
-$$i\,\frac{h}{2\pi}\,c\frac{\partial\tilde{Ξ}}{\partial  r'_t} = H\tilde{Ξ}, \qquad H = c\sum_{\imath\in\{x,y,z\}} p_{\imath}\,\alpha_{\imath} + \beta\,mc^2,
+$$i\,\frac{1}{2\pi}\,c\frac{\partial\tilde{Ξ}}{\partial  r'_t} = H\tilde{Ξ}, \qquad H = c\sum_{\imath\in\{x,y,z\}} p_{\imath}\,\alpha_{\imath} + \beta\,mc^2,
 $$
 
-with $p_{\imath}=-i\,\frac{h}{2\pi}\partial/\partial r_{\imath}$ and the two maps
+with $p_{\imath}=-i\,\frac{1}{2\pi}\partial/\partial r_{\imath}$ and the two maps
 
 $$
 \alpha_{\imath}:\ \tilde Q\mapsto\vec e_{\imath}\,\tilde Q\,\vec e_z, \qquad \beta:\ \tilde Q\mapsto i\,\tilde Q\,\vec e_x .
@@ -40,7 +42,7 @@ $$
 
 so the velocity $c\alpha_{\imath}$ has eigenvalues $\pm c$ and the Hamiltonian has eigenvalues $\pm E$ with $E = \sqrt{\vec p^2c^2 + m^2c^4}$.
 
-The oscillation follows from the Heisenberg equation. Because $\{\alpha_{\imath},H\} = 2cp_{\imath}\,\mathrm{id}$, the velocity in the Heisenberg picture has the exact form, with $\frac{h}{2\pi}$ kept explicit
+The oscillation follows from the Heisenberg equation. Because $\{\alpha_{\imath},H\} = 2cp_{\imath}\,\mathrm{id}$, the velocity in the Heisenberg picture has the exact form, with $\frac{1}{2\pi}$ kept explicit
 
 $$
 \boxed{\;\alpha_{\imath}(r'_t) = \frac{cp_{\imath}}{H} + \exp(i\theta_{\mathrm{evo}})\Big(\alpha_{\imath}(0) - \frac{cp_{\imath}}{H}\Big)\exp(-i\theta_{\mathrm{evo}})\;},
@@ -52,14 +54,14 @@ $$
 \exp(i\theta_{\mathrm{evo}})\,A_{\imath}\,\exp(-i\theta_{\mathrm{evo}})=A_{\imath}\,\exp(-2i\theta_{\mathrm{evo}})=\exp(2i\theta_{\mathrm{evo}})\,A_{\imath},
 $$
 
-and the last form is what makes the integration below elementary. On the two energy branches the eigenvalues of the oscillating factor are $\exp(\pm \frac{2\pi 2\,iEr'_{t}}{h\,c})$, so the angular frequency is $2c\,2\pi\nu_t^{\prime}$, and integrating once gives the position
+and the last form is what makes the integration below elementary. On the two energy branches the eigenvalues of the oscillating factor are $\exp(\pm \frac{2\pi 2\,iEr'_{t}}{c})$, so the angular frequency is $2c\,2\pi\nu_t^{\prime}$, and integrating once gives the position
 
 $$
-\boxed{\;r_{\imath}(r'_t) = r_{\imath}(0) + \frac{c^2p_{\imath}}{H}\,r'_t \;-\;\frac{i\,h\,c}{4\pi \,H}\Big(\exp(2i\theta_{\mathrm{evo}})-1\Big)A_{\imath}\;}.
+\boxed{\;r_{\imath}(r'_t) = r_{\imath}(0) + \frac{c^2p_{\imath}}{H}\,r'_t \;-\;\frac{i\,c}{4\pi \,H}\Big(\exp(2i\theta_{\mathrm{evo}})-1\Big)A_{\imath}\;}.
 
 $$
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{h}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
 At rest, $H = \beta mc^2$ and the oscillating term has frequency $2c\,2\pi\nu_m$ and amplitude of order $\dfrac{1}{4\pi\nu_m}$, half of one radian of the mass phase. The interference interpretation is immediate: a positive-frequency component $\exp(-i\theta_{\mathrm{pwt}})$ and a negative-frequency component $\exp(+i\theta_{\mathrm{pwt}})$ beat at $2c\,2\pi\nu_t^{\prime}$, and the trembling term is exactly that beat.
 
@@ -87,7 +89,7 @@ The conjugation $\flat$ is the algebra's real structure, not the mass term (§*T
 The plane-wave solutions are
 
 $$
-\tilde{Ξ}=\tilde{Ξ}_{0}\exp\!\Big(i\,\mathrm{Sc}\big(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural}\big)\frac{2\pi}{h}\Big),\frac{\tilde{P}_{\Phi}}{h}=\frac{i\,e_{t}\,E}{h\,c}+\vec\nu_\Phi,
+\tilde{Ξ}=\tilde{Ξ}_{0}\exp\!\Big(i\,\mathrm{Sc}\big(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural}\big)2\pi\Big),\tilde{P}_{\Phi}=\frac{i\,e_{t}\,E}{c}+\vec\nu_\Phi,
 \qquad
 \tilde R_\Phi=e_t(i r'_t)+\vec r,
 $$
@@ -101,9 +103,9 @@ $$
 The two roots of that condition — positive and negative frequency — are the two branches
 
 $$
-\tilde{Ξ}^{(+)}=\tilde{Ξ}_{0}^{(+)}\exp\!\Big(-i\frac{2\pi Er'_t/c-\vec p\cdot\vec r}{h}\Big),
+\tilde{Ξ}^{(+)}=\tilde{Ξ}_{0}^{(+)}\exp\!\Big(-i2\pi Er'_t/c-\vec p\cdot\vec r\Big),
 \qquad
-\tilde{Ξ}^{(-)}=\tilde{Ξ}_{0}^{(-)}\exp\!\Big(+i\frac{2\pi Er'_t/c-\vec p\cdot\vec r}{h}\Big),
+\tilde{Ξ}^{(-)}=\tilde{Ξ}_{0}^{(-)}\exp\!\Big(+i2\pi Er'_t/c-\vec p\cdot\vec r\Big),
 $$
 
 constructed in the parent, with $E = +\sqrt{\vec p^2c^2 + m^2c^4}$ and constant elements $\tilde{Ξ}_{0}^{(\pm)}$. The normalisation and the non-relativistic reduction belong to the parent; the present article uses only the branches and the mass shell.
@@ -135,16 +137,16 @@ The identity boxed in *The Standard Picture* is exact, and $cp_{\imath}/H$ in it
 
 The identity was checked by direct computation on a case chosen here rather than on the rest case that motivated it: momentum $\vec p/mc = (0.3,\,0.2,\,-0.1)$, so $|\vec p| = 0.374\,mc$ and $E = 1.0677\,mc^2$, at the three times $r'_t = 0.017, 0.05, 0.23$ in units of $1/\nu_m/c$. The left side $\exp(i\theta_{\mathrm{evo}})\alpha_{\imath} \exp(-i\theta_{\mathrm{evo}})$ and both equivalent forms on the right agreed to machine precision, the largest coefficient of the difference below $10^{-15}$ over all three components and all times. The integrated position formula was checked the same way, against a direct integration of $c\alpha_{\imath}(r'_t)$ from the eigen-decomposition of $H$; the largest coefficient of the difference was below $5\times10^{-16}$. The rest case is then a consequence, $E = mc^2$, not an input.
 
-The frequency is $2c\,2\pi\nu_t^{\prime}$ on general grounds and $2c\,2\pi\nu_m$ at rest. The numbers for the electron, $m_ec^2 = 511\ \mathrm{keV}$ and $h=4.1357\times10^{-15}\ \mathrm{eV}$ s, are
+The frequency is $2c\,2\pi\nu_t^{\prime}$ on general grounds and $2c\,2\pi\nu_m$ at rest. The numbers for the electron, $m_ec^2 = 1.6697\times10^{-23}$ and $h=1.0001$, are
 
 $$
-\boxed{\;\omega_{Z,\text{rest}} = 2c\,2\pi\nu_{m_e} = 1.55269\times10^{21}\ \text{rad s}^{-1},
-\qquad f_Z = \frac{\omega_Z}{2\pi} = 2.47118\times10^{20}\ \text{Hz}\;},
+\boxed{\;\omega_{Z,\text{rest}} = 2c\,2\pi\nu_{m_e} = 2.098\times10^{-22},
+\qquad f_Z = \frac{\omega_Z}{2\pi} = 3.3393\times10^{-23}\;},
 $$
 
-Here $1/(2\pi\nu_{m_e})=\frac{h}{2\pi m_ec}$ is the electron mass length.
+Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_ec}$ is the electron mass length.
 
-which is the standard value. On a relativistic case chosen independently, with Lorentz factor $2$ so $E = 2mc^2$, the formula gives $2c\,2\pi\nu_t^{\prime} = 4c\,2\pi\nu_m = 3.10538\times10^{21}\ \text{rad s}^{-1}$ — twice the rest value, as the formula requires and as the rest case alone would not reveal. The oscillation amplitude is $\dfrac{1}{4\pi\nu_m}$, which for the electron is $193.1$ fm, half of one radian of the mass phase, $386.2$ fm. Both the frequency and the amplitude are the standard ones; the biquaternion notation reproduces them without alteration.
+which is the standard value. On a relativistic case chosen independently, with Lorentz factor $2$ so $E = 2mc^2$, the formula gives $2c\,2\pi\nu_t^{\prime} = 4c\,2\pi\nu_m = 3.10538\times10^{21}\ \text{rad s}^{-1}$ — twice the rest value, as the formula requires and as the rest case alone would not reveal. The oscillation amplitude is $\dfrac{1}{4\pi\nu_m}$, which for the electron is $4.7663\times10^{21}$, half of one radian of the mass phase, $9.5326\times10^{21}$. Both the frequency and the amplitude are the standard ones; the biquaternion notation reproduces them without alteration.
 
 It should be said clearly that this derivation uses the map $\beta$ of *The Standard Picture*, which multiplies the field on the right, and that no left multiplication by an element of $\mathbb{B}$ does the same. That will matter in the test that follows.
 
@@ -168,7 +170,7 @@ $$
 \exp(2i\theta_{\mathrm{evo}})=\big(\exp(i\theta_{\mathrm{evo}})\big)^2.
 $$
 
-The rest-frame eigenvalues of the free-evolution phase are $\exp(\pm 2\pi i r'_t\,\nu_m)$, one of which is the sector rotation above; the eigenvalues of the oscillating factor at general momentum are $\exp(\pm \frac{2\pi 2\,iEr'_{t}}{h\,c})$, the sign set by the energy branch, so only the magnitude of the frequency is physical. So the trembling is not the sector rotation itself; it is the second harmonic of it. The factor of two is the statement that the beat of two branches of opposite frequency is twice the frequency of either branch, and it is the same factor by which the rest-energy phase and the Zitterbewegung frequency differ.
+The rest-frame eigenvalues of the free-evolution phase are $\exp(\pm 2\pi i r'_t\,\nu_m)$, one of which is the sector rotation above; the eigenvalues of the oscillating factor at general momentum are $\exp(\pm \frac{2\pi 2\,iEr'_{t}}{c})$, the sign set by the energy branch, so only the magnitude of the frequency is physical. So the trembling is not the sector rotation itself; it is the second harmonic of it. The factor of two is the statement that the beat of two branches of opposite frequency is twice the frequency of either branch, and it is the same factor by which the rest-energy phase and the Zitterbewegung frequency differ.
 
 Two consequences deserve emphasis. First, since the rest-energy phase rotates the sectors and its rate is the mass, the scale of the trembling — the mass gap $2mc^2$ — is set by the same quantity that sets the sector rotation. That is the real content of the suggestion that the trembling and the complexification are related. Second, a relation of scale is not a relation of identity: the trembling is a beat of two energy branches, the sector rotation is a rotation in the algebra, and the following section shows these are different decompositions.
 
@@ -204,7 +206,7 @@ What survives is a relation of *scale and phase*, not of identity. The mass sets
 
 ## Zitterbewegung and the Electron
 
-The Zitterbewegung is usually introduced as a property of the electron, and a [companion article on the electron in biquaternionic form](the-electron-in-biquaternionic-form.html) has since been written in this group. Nothing in the present article depends on it. The two agree on the result: the electron article records the same frequencies and amplitudes, reports that the identification of the energy branches with the sectors fails, and keeps the relation of scale and phase. Its electron gives the numbers $1.55269\times10^{21}\ \text{rad s}^{-1}$ and $193.1$ fm, which are the ones computed above, and its rest energy is the scale of both the sector rotation and the trembling.
+The Zitterbewegung is usually introduced as a property of the electron, and a [companion article on the electron in biquaternionic form](the-electron-in-biquaternionic-form.html) has since been written in this group. Nothing in the present article depends on it. The two agree on the result: the electron article records the same frequencies and amplitudes, reports that the identification of the energy branches with the sectors fails, and keeps the relation of scale and phase. Its electron gives the numbers $2.098\times10^{-22}$ and $4.7663\times10^{21}$, which are the ones computed above, and its rest energy is the scale of both the sector rotation and the trembling.
 
 ## The Legacy Pauli Gamma Formulation
 
@@ -244,7 +246,7 @@ The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{C
 
 ## Summary
 
-The Zitterbewegung was derived in the biquaternion notation of the series. The Heisenberg velocity satisfies the exact identity $\alpha_{\imath}(r'_t) = cp_{\imath}/H + \exp(i\theta_{\mathrm{evo}})(\alpha_{\imath}(0)-cp_{\imath}/H)\exp(-i\theta_{\mathrm{evo}})$, checked at momentum $|\vec p| = 0.374\,mc$ and three times, to machine precision (the largest coefficient of the difference below $10^{-15}$); the integrated position formula was checked against a direct integration on the same case, with the largest coefficient of the difference below $5\times10^{-16}$. The oscillating term has frequency $2c\,2\pi\nu_t^{\prime}$, equal to $2c\,2\pi\nu_m$ at rest, and the electron value $1.55269\times10^{21}\ \text{rad s}^{-1}$ and amplitude $\dfrac{1}{4\pi\nu_m} = 193.1$ fm were confirmed.
+The Zitterbewegung was derived in the biquaternion notation of the series. The Heisenberg velocity satisfies the exact identity $\alpha_{\imath}(r'_t) = cp_{\imath}/H + \exp(i\theta_{\mathrm{evo}})(\alpha_{\imath}(0)-cp_{\imath}/H)\exp(-i\theta_{\mathrm{evo}})$, checked at momentum $|\vec p| = 0.374\,mc$ and three times, to machine precision (the largest coefficient of the difference below $10^{-15}$); the integrated position formula was checked against a direct integration on the same case, with the largest coefficient of the difference below $5\times10^{-16}$. The oscillating term has frequency $2c\,2\pi\nu_t^{\prime}$, equal to $2c\,2\pi\nu_m$ at rest, and the electron value $2.098\times10^{-22}$ and amplitude $\dfrac{1}{4\pi\nu_m} = 4.7663\times10^{21}$ were confirmed.
 
 The genuinely algebraic content is that the mass is the central coefficient that couples the two components of the pair, that the real structure $\flat$ acts with opposite signs on the two sectors, and that the rest-energy phase $\exp(-i\theta_{\mathrm{rst}}) = \cos(r'_t\,2\pi\nu_m)e_t - \sin(r'_t\,2\pi\nu_m)(ie_t)$ rotates the two sectors into one another at $c\,\nu_m$. The Zitterbewegung phase is the square of this evolution phase, so its frequency is exactly twice the sector-rotation frequency.
 
@@ -261,7 +263,7 @@ The structural claim that motivated the article fails. The positive- and negativ
 | $\tilde{Ξ}$, $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The field, one element of $\mathbb{B}$, and its two parts, one per letter of the pair |
 | $\tilde{Ξ}^{(+)}, \tilde{Ξ}^{(-)}$ | The two frequency branches; $\tilde{Ξ}_{0}^{(\pm)}$ their constant elements |
 | $\tilde R_\Phi$ | The four-position biquaternion of the parent |
-| $\tilde\Upsilon_{\Phi}$ | The wave biquaternion of the parent, $2\pi\vec\nu_\Phi=\vec p\,\frac{2\pi}{h}$ |
+| $\tilde\Upsilon_{\Phi}$ | The wave biquaternion of the parent, $2\pi\vec\nu_\Phi=\vec p\,2\pi$ |
 | $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}\,c^{2}$ | Biquaternionic mass-shell condition |
 | $\flat$ | The anti-Hermitian conjugation (the algebra's real structure, not the mass term), *Algebra and Element Conventions* |
 | $\tilde\nabla_\Phi$ | The biquaternionic gradient (Dirac operator), *Operator and Calculus Conventions* |
@@ -275,7 +277,7 @@ The structural claim that motivated the article fails. The positive- and negativ
 | $\dfrac{1}{4\pi\nu_m}$ | Zitterbewegung amplitude (order) |
 | $c(M)$, $\ell(M)$ | Coefficient matrix of an element in the sixteen products, and its rank (length) |
 
-Here $\nu_{\Phi}=\frac{p}{h}$ is the momentum wave number.
+Here $\nu_{\Phi}=p$ is the momentum wave number.
 
 ## Further Reading
 

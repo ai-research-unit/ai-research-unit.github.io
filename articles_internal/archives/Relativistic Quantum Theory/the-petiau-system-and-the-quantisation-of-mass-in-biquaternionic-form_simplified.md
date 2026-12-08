@@ -1,5 +1,7 @@
 # __The Petiau System and the Quantisation of Mass in Biquaternionic Form (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-petiau-system-and-the-quantisation-of-mass-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -34,7 +36,7 @@ Constructing the Hamiltonian of the closed system from its first integrals gives
 
 ### 5. The empirical comparison, and its exact status
 
-Barut's leptonic formula (1979) is $M(N)=M_e(1+\frac32\alpha^{-1}\sum_{n=0}^{N}n^{4})$, with the increment from one lepton to the next growing as $N^{4}$: it gives $9.109\times10^{-31}$ kg for the electron against $9.109\times10^{-31}$ measured, $1.882\times10^{-28}$ against $1.884\times10^{-28}$ for the muon, and $3.184\times10^{-27}$ against $3.180\times10^{-27}$ for the tau, agreement at a few parts in $10^{3}$ for a one-parameter formula, and it predicts a fourth charged lepton at about $1.836\times10^{-26}$ kg and a fifth near $6.596\times10^{-26}$ kg. The fourth is excluded by the $Z$ width, and any reading of the formula as a framework prediction has to explain its absence, which the source does not. The quark extension takes a different lightest mass, $M_u=M_e/7.47$, and the source's attempt to explain the number rather than fit it is $M_e/M_u=[\sin(\pi/4)/\sin(\pi/12)]^{2}=7.464$, the two exceptional moduli of the elliptic functions being the harmonic and equianharmonic cases. The three parts have three statuses: the formula is an external empirical fit, the fourth-power contact between $H=C_0\mu^{4}k^{2}$ and the $n^{4}$ increment is a numerical resemblance, and the moduli ratio $7.464$ is exact arithmetic while the assignment of the harmonic case to leptons and the equianharmonic case to quarks is a choice. None of the three derives a mass from the algebra: the input masses $M_e$ and $M_u$ are measured, and the framework supplies the $n^{4}$ shape only by analogy with a quartic Hamiltonian.
+Barut's leptonic formula (1979) is $M(N)=M_e(1+\frac32\alpha^{-1}\sum_{n=0}^{N}n^{4})$, with the increment from one lepton to the next growing as $N^{4}$: it gives $1.6697\times10^{-23}$ for the electron against $9.109\times10^{-31}$ measured, $1.882\times10^{-28}$ against $1.884\times10^{-28}$ for the muon, and $3.184\times10^{-27}$ against $3.180\times10^{-27}$ for the tau, agreement at a few parts in $10^{3}$ for a one-parameter formula, and it predicts a fourth charged lepton at about $3.3654\times10^{-19}$ and a fifth near $1.209\times10^{-18}$. The fourth is excluded by the $Z$ width, and any reading of the formula as a framework prediction has to explain its absence, which the source does not. The quark extension takes a different lightest mass, $M_u=M_e/7.47$, and the source's attempt to explain the number rather than fit it is $M_e/M_u=[\sin(\pi/4)/\sin(\pi/12)]^{2}=7.464$, the two exceptional moduli of the elliptic functions being the harmonic and equianharmonic cases. The three parts have three statuses: the formula is an external empirical fit, the fourth-power contact between $H=C_0\mu^{4}k^{2}$ and the $n^{4}$ increment is a numerical resemblance, and the moduli ratio $7.464$ is exact arithmetic while the assignment of the harmonic case to leptons and the equianharmonic case to quarks is a choice. None of the three derives a mass from the algebra: the input masses $M_e$ and $M_u$ are measured, and the framework supplies the $n^{4}$ shape only by analogy with a quartic Hamiltonian.
 
 ## Five-Sentence Summary
 
@@ -42,7 +44,7 @@ Barut's leptonic formula (1979) is $M(N)=M_e(1+\frac32\alpha^{-1}\sum_{n=0}^{N}n
 2. The eigenvalues give a degenerate doublet for a real scalar, a split doublet for a Hermitian idempotent, and one massless mode for a singular mass field.
 3. Petiau's third equation closes the system, reduces to Lanczos for a constant spin-0 field, and destroys the superposition principle.
 4. The closed system has double-periodic waves with quantised amplitude and proper mass, and its Hamiltonian is $H=C_0\mu^{4}k^{2}$, quartic in the proper mass.
-5. Barut's formula fits the lepton masses to a few parts in $10^{3}$ and predicts a fourth charged lepton near $1.836\times10^{-26}$ kg that the $Z$ width excludes, and neither the formula nor the $7.464$ moduli ratio derives a mass from the algebra.
+5. Barut's formula fits the lepton masses to a few parts in $10^{3}$ and predicts a fourth charged lepton near $3.3654\times10^{-19}$ that the $Z$ width excludes, and neither the formula nor the $7.464$ moduli ratio derives a mass from the algebra.
 
 ## One-Sentence Version
 

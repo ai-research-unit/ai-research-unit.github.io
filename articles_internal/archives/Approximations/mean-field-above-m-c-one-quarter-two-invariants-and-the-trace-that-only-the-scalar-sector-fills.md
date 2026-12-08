@@ -30,7 +30,7 @@ $$
 The second is the gradient expansion, the dropping of the quantum potential
 
 $$
-Q=-\frac{h^{2}}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+Q=-\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
 and the two moves are independent. $1/N$ truncates the interactions; the gradient expansion truncates the derivatives. A reader who takes one and quotes the other's error has quoted the wrong number.
@@ -93,7 +93,7 @@ Three things, and all three are structural.
 
 The reduction to two invariants. A free energy of two arguments instead of sixteen components is the corner's real economy, and it survives the fact that the order parameter is zero.
 
-**The gradient scale.** The scalar's Compton wavelength, $5.0\times10^{-21}\ \mathrm{m}$ at $M_{\mathrm{VR}}$, is the length the gradient expansion expands in, and the parameter is $(\ell/L)^{2}$. It is the same length the adiabatic corner uses, so the two corners share one small parameter.
+**The gradient scale.** The scalar's Compton wavelength, $1.2341\times10^{14}$ at $M_{\mathrm{VR}}$, is the length the gradient expansion expands in, and the parameter is $(\ell/L)^{2}$. It is the same length the adiabatic corner uses, so the two corners share one small parameter.
 
 ## Checks
 
@@ -105,7 +105,7 @@ The reduction to two invariants. A free energy of two arguments instead of sixte
 6. The static quadratic case. $V=\tfrac12\sum m_{i}^{2}\Xi_{i}^{2}$ and $\dot\Xi=0$, so $\rho-3p=2\sum m_{i}^{2}\Xi_{i}^{2}$.
 7. The massless gas. No mass term for the connections or the Weyl fields, so their trace is zero and $p=\rho/3$ for a bath of them.
 8. The coherent case. A homogeneous kinetic-dominated mode has $p\approx\rho$, which is why the corner does not claim radiation-like behaviour for it.
-9. The gradient scale. $\ell=5.0\times10^{-21}\ \mathrm{m}$, the parameter $(\ell/L)^{2}$.
+9. The gradient scale. $\ell=1.2341\times10^{14}$, the parameter $(\ell/L)^{2}$.
 10. The zero mean field. No condensate, no vortex and no axis above VR.
 
 ## Summary
@@ -122,10 +122,10 @@ What the corner refuses is a condensate, a direction, an equation of state beyon
 |---|---|
 | large-$N$ corner | the truncation in $1/N$ with the quantum potential dropped |
 | $N$ | the number of lines, four; $1/N=\tfrac14$ is the corner's expansion parameter |
-| $Q$ | the quantum potential $-\frac{h^{2}}{4\pi^{2}}\nabla^{2}\sqrt\rho/(2m\sqrt\rho)$, dropped by the gradient expansion |
+| $Q$ | the quantum potential $-\frac{1}{4\pi^{2}}\nabla^{2}\sqrt\rho/(2m\sqrt\rho)$, dropped by the gradient expansion |
 | $\rho-3p$ | the trace of the stress; $4V-\sum\dot\Xi_{i}^{2}$ for a homogeneous configuration |
 | two invariants | $\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$, the arguments of the free energy |
-| $\ell$ | the scalar's Compton wavelength, $5.0\times10^{-21}\ \mathrm{m}$, the gradient scale |
+| $\ell$ | the scalar's Compton wavelength, $1.2341\times10^{14}$, the gradient scale |
 
 ## Further Reading
 

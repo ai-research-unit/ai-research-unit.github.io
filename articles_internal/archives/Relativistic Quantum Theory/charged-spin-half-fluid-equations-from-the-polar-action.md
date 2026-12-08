@@ -33,14 +33,14 @@ with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd
 
 On the ordering, stated once. The free companion orders the boost first and obtains a cross term between the rotor's rate and the boost axis in the temporal slot. The coupled companion orders the rotor first and obtains the phase's term alone. The two orderings describe the same field and differ by conjugating the boost axis by the rotor; the split of the eight equations into evolutions and constraints differs between them, and this article uses the coupled companion's split throughout and does not transfer the free one.
 
-The connection. $\tilde A_\Phi=i a'_t e_t+\vec A$ with real components, $ϙ$ the coupling, $q=-ϙ$, and $\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$. The mechanical momentum is $\vec\pi=\vec p-q\vec A$. The densities are $\rho_{\mathrm{num}}=\varrho^{2}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$, $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$.
+The connection. $\tilde A_\Phi=i a'_t e_t+\vec A$ with real components, $ϙ$ the coupling, $q=-ϙ$, and $\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+2\pi iϙA_{\imath}$. The mechanical momentum is $\vec\pi=\vec p-q\vec A$. The densities are $\rho_{\mathrm{num}}=\varrho^{2}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$, $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$.
 
 ## The Action in the Word
 
 The functional. The coupled companion's action is
 
 $$
-S=\int\mathrm{d}^{4}\varrho\;\Bigl[-\frac{h}{2\pi}c\,\rho_{\mathrm{num}}\,\partial_{r'_t}\theta_{\mathrm{pha}}-\rho_{\mathrm{num}}\,V\Bigr],
+S=\int\mathrm{d}^{4}\varrho\;\Bigl[-\frac{1}{2\pi}c\,\rho_{\mathrm{num}}\,\partial_{r'_t}\theta_{\mathrm{pha}}-\rho_{\mathrm{num}}\,V\Bigr],
 $$
 
 with $\rho_{\mathrm{num}}$ the frame density and $V$ the potential's scalar part in the frame.
@@ -154,10 +154,10 @@ The coupled Dirac polar action varies into the charged spin-half fluid's equatio
 | --- | --- |
 | $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde u_{\mathrm r}\tilde U_{\Psi,\mathrm b}$ | the word, coupled companion's ordering |
 | $\rho_{\mathrm{num}}=\varrho^{2}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$ | proper density and Lorentz factor |
-| $\mathcal A_{\mathrm{gco},\imath}$ | $\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ |
+| $\mathcal A_{\mathrm{gco},\imath}$ | $\mathcal A_{\imath}+2\pi iϙA_{\imath}$ |
 | $\vec\pi=\vec p-q\vec A$ | mechanical momentum |
 | $\vec u_{\mathrm{rot}}$ | boost axis in the body frame |
-| $p_{\theta_{\mathrm{axr}}}$ | spin momentum, $-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$ |
+| $p_{\theta_{\mathrm{axr}}}$ | spin momentum, $-\frac{1}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$ |
 | $V$ | potential, frame-dependent and phase-independent |
 | $ϙ$, $q=-ϙ$ | coupling and electric charge |
 

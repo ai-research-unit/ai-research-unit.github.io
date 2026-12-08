@@ -1,5 +1,7 @@
 # __The Uehling Potential and the Lamb Shift__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-uehling-potential-and-the-lamb-shift_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -9,7 +11,7 @@
 
 **Why the static limit is a different article from the scattering one.** Because the vacuum polarisation's $k$-dependence is what matters. At $k^{2}\to0$ the loop is a constant; at $k^{2}\sim m^{2}$ it is a logarithm; and the potential is the Fourier transform of the whole function. 5.1 computed the divergence; this article computes the finite $k$-dependence's consequence.
 
-**Why the Lamb shift is the model's sharpest quantitative test.** Because it is a measured number — $1057$ MHz for the $2s_{1/2}$–$2p_{1/2}$ splitting — and the model's loops contribute to it. The article's job is to say which part the model's loops produce and which part they do not.
+**Why the Lamb shift is the model's sharpest quantitative test.** Because it is a measured number — $1.4283\times10^{-34}$ for the $2s_{1/2}$–$2p_{1/2}$ splitting — and the model's loops contribute to it. The article's job is to say which part the model's loops produce and which part they do not.
 
 **What the article does not do.** It does not compute the full QED Lamb shift — the corpus's QED articles have the vertex correction — and it does not discuss the proton's finite size. It computes the Uehling potential, its matrix elements, and its share of the shift.
 
@@ -51,13 +53,13 @@ with $r_0$ a short-distance cutoff.
 
 ## The Lamb Shift
 
-**The measured number.** $\Delta E(2s_{1/2}-2p_{1/2})=1057.8$ MHz.
+**The measured number.** $\Delta E(2s_{1/2}-2p_{1/2})=1.4294\times10^{-34}$.
 
-**The two contributions.** The vacuum polarisation's Uehling term and the vertex correction. The two are the same order in $\alpha$ and have **opposite signs**: the Uehling term is negative for the $2s$ state's energy and the vertex correction is positive, and their sum is the measured $1057$ MHz.
+**The two contributions.** The vacuum polarisation's Uehling term and the vertex correction. The two are the same order in $\alpha$ and have **opposite signs**: the Uehling term is negative for the $2s$ state's energy and the vertex correction is positive, and their sum is the measured $1.4283\times10^{-34}$.
 
 **Why the two have opposite signs.** Because they are different physical effects: the Uehling term is the charge's screening and the vertex correction is the electron's own field's response. The two are the same loop's two halves, and their signs are fixed by their definitions.
 
-**Why the article does not attribute the whole $1057$ MHz to the model.** Because the vertex correction is the larger part, and it is not the Uehling term's subject. The article's claim is that the model's Uehling term is *one* of the two, with a definite sign and magnitude, and that the sum is the measured number.
+**Why the article does not attribute the whole $1.4283\times10^{-34}$ to the model.** Because the vertex correction is the larger part, and it is not the Uehling term's subject. The article's claim is that the model's Uehling term is *one* of the two, with a definite sign and magnitude, and that the sum is the measured number.
 
 **What the model's scalar would add.** A scalar loop of mass $m_0$ would add a Uehling term one quarter as large, with the same sign. If $m_0$ were light, the shift would be measurably different; the model's prediction is the conditional "if there is a light charged scalar, the Lamb shift is larger by a quarter of the fermion's Uehling term".
 
@@ -101,7 +103,7 @@ with $r_0$ a short-distance cutoff.
 
 **The signs.** The Uehling term lowers the $s$-state's energy; the vertex correction raises it; the magnetic term's sign depends on the state's $j$. The measured shift is the sum, and the sum's positivity is the vertex correction's dominance.
 
-**The magnitudes.** In units of the shift, the Uehling term is about $-27$ MHz, the vertex correction about $+1017$ MHz, and the magnetic term the remainder. The numbers are QED's, and the article quotes them to show that the Uehling term is a small part with a definite sign.
+**The magnitudes.** In units of the shift, the Uehling term is about $-3.6485\times10^{-36}$, the vertex correction about $+1.3743\times10^{-34}$, and the magnetic term the remainder. The numbers are QED's, and the article quotes them to show that the Uehling term is a small part with a definite sign.
 
 **The model's addition.** A scalar of mass $m_0$ adds a Uehling term one quarter as large. If $m_0$ is light, the addition is measurable; if heavy, it is not. The model's prediction is the conditional, and the condition is 1.2's unknown parameter.
 
@@ -141,7 +143,7 @@ The Uehling potential is the vacuum polarisation's Fourier transform: steeper in
 | $\alpha=q^{2}/4\pi$ | the fine-structure constant |
 | $\Delta E_{n\ell}$ | the energy shift |
 | $r_0$ | the short-distance cutoff |
-| $1057$ MHz | the measured $2s_{1/2}$–$2p_{1/2}$ splitting |
+| $1.4283\times10^{-34}$ | the measured $2s_{1/2}$–$2p_{1/2}$ splitting |
 
 ## Further Reading
 

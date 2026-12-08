@@ -400,7 +400,7 @@ The spin bands here file parent equations, not terms.
 | 20 | Free Klein–Gordon: second-order $\Box_\Phi$ on $\tilde\Xi$ | polar, momentum space |
 | 21 | Interacting scalar: adds $-\tfrac{\varpi_{\mathrm{cpl}}}{4}N^{2}$, a quartic in the invariant, so the equation gains a cubic | — |
 | 22 | Coupled Klein–Gordon: covariant derivatives plus the Maxwell term, two fields in one functional | polar, momentum space |
-| 23 | Relativistic scalar fluid: $-\tfrac{m\varrho}{2}[\sum V_\Phi V_\Phi+c^{2}]-\tfrac{hc}{8\pi^{2}\nu_m}\sum(\partial\varrho)^{2}$; the gradient energy is the d'Alembertian, so it is **indefinite** | the charged spin-zero fluid is 24 |
+| 23 | Relativistic scalar fluid: $-\tfrac{m\varrho}{2}[\sum V_\Phi V_\Phi+c^{2}]-\tfrac{c}{8\pi^{2}\nu_m}\sum(\partial\varrho)^{2}$; the gradient energy is the d'Alembertian, so it is **indefinite** | the charged spin-zero fluid is 24 |
 | 24 | Coupled scalar fluid: density and phase, the connection inside the phase's derivative | — |
 | 25 | Goldstone effective action: every term carries a derivative, so no term without one can appear; the soft limit is a property of the functional's structure and not of the dynamics that produced it | — |
 

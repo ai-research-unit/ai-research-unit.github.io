@@ -5,7 +5,7 @@
 
 **Claim.** The free Proca integral is an ordinary Gaussian — no insertion, no orbit, no compensating determinant — because the mass term removes the obstruction the massless integral has, and the operator splits exactly as $P=(\Box_\Phi-4\pi^2\nu_m^2)P_T-4\pi^2\nu_m^2P_L$ with $P_L$ of rank one, so $\det P=-4\pi^2\nu_m^2(k^2-4\pi^2\nu_m^2)^3$ and the one-loop effective action is exactly three times a scalar's.
 
-**Symbols:** $\tilde A_\Phi=i a_t^{\prime}e_t+\vec A$ the anti-Hermitian potential (four real components); $\tilde F$ the field strength; $\nu_m=mc/h$; $P$ the Proca operator; $D\tilde A_\Phi=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the divergence; $P_L=\tilde\nabla_\Phi\Box_\Phi^{-1}D$ the longitudinal projector and $P_T=1-P_L$ its complement; $k^2$ the symbol of $\Box_\Phi$; $\tilde J_\Phi$ the material source; $h$ Planck's constant; $\xi$ the Maxwell fixing parameter.
+**Symbols:** $\tilde A_\Phi=i a_t^{\prime}e_t+\vec A$ the anti-Hermitian potential (four real components); $\tilde F$ the field strength; $\nu_m=mc$; $P$ the Proca operator; $D\tilde A_\Phi=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the divergence; $P_L=\tilde\nabla_\Phi\Box_\Phi^{-1}D$ the longitudinal projector and $P_T=1-P_L$ its complement; $k^2$ the symbol of $\Box_\Phi$; $\tilde J_\Phi$ the material source; $h$ Planck's constant; $\xi$ the Maxwell fixing parameter.
 
 ## The Load-Bearing Ideas
 
@@ -15,9 +15,9 @@ The reality of the field is the condition $\tilde A_\Phi^*=-\tilde A_\Phi$, whic
 
 The source couples without conjugation: for $\tilde J_\Phi\in\mathbb{B}_\Phi$ the product $\tilde J_\Phi\tilde A_\Phi$ is Hermitian, so $\mathrm{Sc}(\tilde J_\Phi\tilde A_\Phi)$ is real, and $S_J=S+\int d^4r\,\mathrm{Sc}(\tilde J_\Phi\tilde A_\Phi)$ — the star has nothing to do on an anti-Hermitian element except return it.
 
-The integral is $Z[\tilde J_\Phi]=\int\mathcal{D}\tilde A_\Phi\exp(\frac{2\pi i}{h}S+\frac{2\pi i}{h}\int d^4r\,\mathrm{Sc}(\tilde J_\Phi\tilde A_\Phi))$ with the flat measure on the anti-Hermitian configurations: no insertion, no orbit, no determinant to compensate. On a lattice the statement is an ordinary finite-dimensional integral and is exact: at $N$ sites the field is $4N$ real numbers and $Z_N[J]=(2\pi)^{2N}(\det A)^{-1/2}\exp(\frac12J^TA^{-1}J)$. At one site with eigenvalues $0.7,1.3,2.1,3.4$ and a random source, direct quadrature gave $24.507861622165$ and the closed form $24.507861623587$, a relative agreement of $5.8\times10^{-11}$.
+The integral is $Z[\tilde J_\Phi]=\int\mathcal{D}\tilde A_\Phi\exp(2\pi iS+2\pi i\int d^4r\,\mathrm{Sc}(\tilde J_\Phi\tilde A_\Phi))$ with the flat measure on the anti-Hermitian configurations: no insertion, no orbit, no determinant to compensate. On a lattice the statement is an ordinary finite-dimensional integral and is exact: at $N$ sites the field is $4N$ real numbers and $Z_N[J]=(2\pi)^{2N}(\det A)^{-1/2}\exp(\frac12J^TA^{-1}J)$. At one site with eigenvalues $0.7,1.3,2.1,3.4$ and a random source, direct quadrature gave $24.507861622165$ and the closed form $24.507861623587$, a relative agreement of $5.8\times10^{-11}$.
 
-The two-point function is the inverse of the quadratic form: $\langle\tilde A_\Phi(x)\tilde A_\Phi(y)\rangle=i\frac{h}{2\pi}P^{-1}(x-y)$, and that inverse is the Proca propagator.
+The two-point function is the inverse of the quadratic form: $\langle\tilde A_\Phi(x)\tilde A_\Phi(y)\rangle=i\frac{1}{2\pi}P^{-1}(x-y)$, and that inverse is the Proca propagator.
 
 ### 2. The operator's three–one split needs no frame
 

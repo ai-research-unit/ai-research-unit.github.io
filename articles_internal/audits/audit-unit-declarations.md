@@ -1,5 +1,7 @@
 # __Audit: Unit Declarations, and the Tool That Finds Them__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **A tool and its audit, frozen here as one document.** The listing of §11 is the whole program, verbatim, and the runnable copy sits at `_reserve/py/detect-unit-declarations.py` (the docstring's older path, `_reserve/detect-unit-declarations`, was never created). The self-test prints `21 / 21 cases`, and that is the check that accepts the copy.
 
 *What the file is for.* It finds the chains of physical constants set to one — `$\hbar=1$`, `$c=\hbar=m=1$`, `$G=c=\hbar=k_B=1$` — reports each with its file and line, and offers a repair that cannot write the defect back.

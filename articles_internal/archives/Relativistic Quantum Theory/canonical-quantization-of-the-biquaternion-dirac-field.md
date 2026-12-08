@@ -42,7 +42,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=0,
 $$
 
-one equation per chirality. The single equation $\tilde\nabla_\Phi\tilde{Ξ}=0$ is the member written $R$, not the whole massless field. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+one equation per chirality. The single equation $\tilde\nabla_\Phi\tilde{Ξ}=0$ is the member written $R$, not the whole massless field. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 Two formulations now carry the name *Dirac equation*, and they must not be read as one. The pair above is the corpus's **one-sided** equation: both gradients act from the left, and the mass is the off-diagonal pairing of the two chiral halves. Kravchenko's **two-sided** equation, for a biquaternion field $F$,
 
@@ -60,7 +60,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-whose solutions, normalizations, and spin sums are established in the parent article and are used below without rederivation. Throughout, a mass enters only through the mass wave number $\nu_m=\frac{mc}{h}$, so every $m$ below stands for $\nu_m$; the dimensionful constants are written out where a dimensional statement is at issue, in the inverse temperature $\beta=\frac{h}{2\pi k_{B}\,T}$, in the plane-wave phase $\mathrm{Sc}\frac{2\pi \tilde{P}_{\Phi}\,\tilde{R}_{\Phi}^{\natural}}{h}$, and in the mass-shell condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}\,c^{2}$.
+whose solutions, normalizations, and spin sums are established in the parent article and are used below without rederivation. Throughout, a mass enters only through the mass wave number $\nu_m=mc$, so every $m$ below stands for $\nu_m$; the dimensionful constants are written out where a dimensional statement is at issue, in the inverse temperature $\beta=\frac{1}{2\pi k_{B}\,T}$, in the plane-wave phase $\mathrm{Sc}2\pi \tilde{P}_{\Phi}\,\tilde{R}_{\Phi}^{\natural}$, and in the mass-shell condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}\,c^{2}$.
 
 ### The Two First-Order Equations and the Map They Define
 
@@ -100,9 +100,9 @@ $$
 \qquad\text{whose square is } -N ,
 $$
 
-with $p_0=E_{\vec p}/c$ and $p_{\imath}$ the physical momentum components, and $N=\langle\tilde P_\Phi\rangle_{\natural}=-p_0^{2}+\lvert\vec p\rvert^{2}$ the norm of the four-momentum, so that $N=-m^{2}\,c^{2}$ on the mass shell. The lower index of $p_{\imath}$ is a label and not a metric contraction: the signs are carried by $\varepsilon$. That sign vector is what the plane wave produces. On $\exp(-i\theta_{\mathrm{pwp}})$ the time derivative gives $-\frac{2\pi iE_{\vec p}}{h\,c}$ and the spatial derivatives $+\frac{2\pi ip_{\imath}}{h}$, so the time term contributes $i\frac{E_{\vec p}}{c}\tilde X\vec e_x$ and the spatial terms $-ip_{\imath}\vec e_{\imath}\tilde X\vec e_y$. On the material sector the derivative action and the momentum action square to $\Box_\Phi$ and to $-N$ respectively, the second equal to $-m^{2}c^{2}$ on the mass shell.
+with $p_0=E_{\vec p}/c$ and $p_{\imath}$ the physical momentum components, and $N=\langle\tilde P_\Phi\rangle_{\natural}=-p_0^{2}+\lvert\vec p\rvert^{2}$ the norm of the four-momentum, so that $N=-m^{2}\,c^{2}$ on the mass shell. The lower index of $p_{\imath}$ is a label and not a metric contraction: the signs are carried by $\varepsilon$. That sign vector is what the plane wave produces. On $\exp(-i\theta_{\mathrm{pwp}})$ the time derivative gives $-\frac{2\pi iE_{\vec p}}{c}$ and the spatial derivatives $+2\pi ip_{\imath}$, so the time term contributes $i\frac{E_{\vec p}}{c}\tilde X\vec e_x$ and the spatial terms $-ip_{\imath}\vec e_{\imath}\tilde X\vec e_y$. On the material sector the derivative action and the momentum action square to $\Box_\Phi$ and to $-N$ respectively, the second equal to $-m^{2}c^{2}$ on the mass shell.
 
-Here $\theta_{\mathrm{pwp}}:=\frac{2\pi p\cdot x}{h}=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
+Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
 ### The Lagrangian
 
@@ -257,7 +257,7 @@ $$
 +b_{\mathrm{fop},r}^{\dagger}(\vec p)\,\tilde{Ξ}_{-}^{(r)}(\vec p)\,\exp(+i\theta_{\mathrm{pwp}})\Big]\;}.
 $$
 
-where $A_{\vec p}^{2}=\frac{h c}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{\vec p}^{2}=\frac{c}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
 The field and its adjoint,
 
@@ -267,11 +267,11 @@ $$
 +b_{\mathrm{fop},s}(2\pi\vec\nu_\Phi)\,\tilde{Ξ}_{-}^{(s)*}(2\pi\vec\nu_\Phi)\,\exp(-ik\cdot r_y)\Big],
 $$
 
-where $A_{2\pi\vec\nu_\Phi}^{2}=\frac{h c}{4\pi E_{2\pi\vec\nu_\Phi}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{2\pi\vec\nu_\Phi}^{2}=\frac{c}{4\pi E_{2\pi\vec\nu_\Phi}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
 with $k\cdot r_y:=E_{2\pi\vec\nu_\Phi}r'_t-2\pi\vec\nu_\Phi\cdot Y$, together define the operator-valued field. The **annihilation** operators $a_{\mathrm{fop},r}(\vec p)$ multiply the positive-frequency solutions, and the **creation** operators $b_{\mathrm{fop},r}^{\dagger}(\vec p)$ multiply the negative-frequency solutions. The attribution of a creation operator to the negative-frequency branch is the operator form of the reinterpretation of the Dirac sea: the modes of "negative frequency" are the antiparticles of positive energy.
 
-Two structural remarks belong here. First, $\tilde{Ξ}_{\mathrm{fop}}$ is **not Hermitian**, and it should not be: a complex Dirac field carries a conserved charge, and particle and antiparticle are distinct. Second, each amplitude is a biquaternion plane wave $\tilde{Ξ}_{0}\exp\!\left(i\,\mathrm{Sc}\frac{2\pi \tilde{P}_{\Phi}\,\tilde{R}_{\Phi}^{\natural}}{h}\right)$, with $\tilde P_{\Phi}$ the wave biquaternion and $\tilde R_\Phi$ the four-position biquaternion of the parent article. The two branches are the two signs of the energy root of the single biquaternion mass-shell condition
+Two structural remarks belong here. First, $\tilde{Ξ}_{\mathrm{fop}}$ is **not Hermitian**, and it should not be: a complex Dirac field carries a conserved charge, and particle and antiparticle are distinct. Second, each amplitude is a biquaternion plane wave $\tilde{Ξ}_{0}\exp\!\left(i\,\mathrm{Sc}2\pi \tilde{P}_{\Phi}\,\tilde{R}_{\Phi}^{\natural}\right)$, with $\tilde P_{\Phi}$ the wave biquaternion and $\tilde R_\Phi$ the four-position biquaternion of the parent article. The two branches are the two signs of the energy root of the single biquaternion mass-shell condition
 
 $$
 \tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2},
@@ -398,7 +398,7 @@ E_0=-\sum_{r}\int\!\frac{d^3p}{h^{3}}\,h^{3}\delta^{(3)}(\vec 0)\,E_{\vec p}
 =-\,2V\!\int\!\frac{d^3p}{h^{3}}\,E_{\vec p}.
 $$
 
-Here $V$ is the volume in which the theory is placed, and $h^{3}\delta^{(3)}(\vec 0)=V$ is the standard transcription of the continuum normalization. The constant is negative and quartically divergent, in contrast with the positive zero-point energy $\tfrac12\sum hf_{\mathrm{frq}}$ of a scalar field, and it is a c-number: it commutes with everything and does not affect the operator equations of motion. Normal ordering is the convention that removes it. For fermions the normal-ordering prescription moves every creation operator to the left of every annihilation operator and inserts a minus sign for each transposition of two fermion operators; for example $:\!b_{\mathrm{fop},r}(\vec p)b_{\mathrm{fop},r}^{\dagger}(\vec\nu_\Phi)\!:=-b_{\mathrm{fop},r}^{\dagger}(\vec\nu_\Phi)b_{\mathrm{fop},r}(\vec p)$. With this definition the constant term in $H$ is removed by construction.
+Here $V$ is the volume in which the theory is placed, and $h^{3}\delta^{(3)}(\vec 0)=V$ is the standard transcription of the continuum normalization. The constant is negative and quartically divergent, in contrast with the positive zero-point energy $\tfrac12\sum f_{\mathrm{frq}}$ of a scalar field, and it is a c-number: it commutes with everything and does not affect the operator equations of motion. Normal ordering is the convention that removes it. For fermions the normal-ordering prescription moves every creation operator to the left of every annihilation operator and inserts a minus sign for each transposition of two fermion operators; for example $:\!b_{\mathrm{fop},r}(\vec p)b_{\mathrm{fop},r}^{\dagger}(\vec\nu_\Phi)\!:=-b_{\mathrm{fop},r}^{\dagger}(\vec\nu_\Phi)b_{\mathrm{fop},r}(\vec p)$. With this definition the constant term in $H$ is removed by construction.
 
 The same mode algebra gives the other conserved charges. The normal-ordered four-momentum is
 
@@ -443,7 +443,7 @@ This article deliberately stops here. The full **spin–statistics theorem** —
 
 ## Relation to the KMS Thermal Framework
 
-The KMS article characterizes thermal equilibrium by an analytic property of correlation functions. For operators $A,B$ in the algebra and a state $\omega_\beta$ at inverse temperature $\beta=\frac{h}{2\pi k_{B}\,T}$, the thermal correlation function is
+The KMS article characterizes thermal equilibrium by an analytic property of correlation functions. For operators $A,B$ in the algebra and a state $\omega_\beta$ at inverse temperature $\beta=\frac{1}{2\pi k_{B}\,T}$, the thermal correlation function is
 
 $$
 F_{A B}(t')=\omega_\beta\big(A\,\alpha_{t'}(B)\big),
@@ -577,7 +577,7 @@ The extension is a transcription of standard canonical quantization onto the par
 | $(-1)^F$ | Fermion-parity grading |
 | $ϙ$, $Ϙ_{\mathrm{fop}}$ | Field charge unit, and the charge operator counting charge in those units |
 | $\mu$ | Chemical potential of the thermal state; elsewhere the same letter is an index, as in $p_{\imath}$ and $\vec e_{\imath}$ |
-| $\beta=\frac{h}{2\pi k_{B}\,T}$, $\omega_\beta$, $\alpha_{t'}$ | Inverse temperature, thermal state, the evolution generated by the state's Hamiltonian |
+| $\beta=\frac{1}{2\pi k_{B}\,T}$, $\omega_\beta$, $\alpha_{t'}$ | Inverse temperature, thermal state, the evolution generated by the state's Hamiltonian |
 | $F_{A B}(t'+i\beta)=F_{B A}(-t')$ | KMS condition |
 | $H_{\mathrm{modular}}=-\log\rho$ | Modular Hamiltonian (Hermitian, in $\mathbb{B}_{\Psi}$) |
 | $\omega_n=(2n+1)\pi/\beta$ | Fermionic Matsubara frequencies |

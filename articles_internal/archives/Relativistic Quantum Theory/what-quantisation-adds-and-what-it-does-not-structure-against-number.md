@@ -49,15 +49,15 @@
 
 *The vacuum.* The vacuum is a particular element of the module — the minimal idempotent's image, which the corpus's *The Biquaternion Vacuum as a Minimal Idempotent* constructs. The promotion does not supply a vacuum; the algebra does.
 
-*The imaginary unit.* The $1/i\hbar$ needs an $i$ that commutes with everything, and the algebra's centre supplies it. Without the centre's complex structure, the factor would not be definable inside the algebra, and the promotion would have to be imported whole.
+*The imaginary unit.* The $1/i\frac{1}{2\pi}$ needs an $i$ that commutes with everything, and the algebra's centre supplies it. Without the centre's complex structure, the factor would not be definable inside the algebra, and the promotion would have to be imported whole.
 
 **What the algebra withholds.** Everything else. The ladder, the vertices, the propagators and the loops are *applied to* the module and are not contained in it. 9.2's per-carrier ledger is the detailed version of that sentence.
 
 ## The Obstruction: No Bosonic Ladder
 
-**The claim.** There is no oscillator pair inside $\mathbb{B}_\Psi$ satisfying $[\tilde Q_1,\tilde Q_2]=i\hbar\,e_t$.
+**The claim.** There is no oscillator pair inside $\mathbb{B}_\Psi$ satisfying $[\tilde Q_1,\tilde Q_2]=i\frac{1}{2\pi}\,e_t$.
 
-**The proof.** Both $\tilde Q_1$ and $\tilde Q_2$ are Hermitian elements of the algebra. Their commutator is therefore anti-Hermitian: $[\tilde Q_1,\tilde Q_2]^{\dagger}=-[\tilde Q_1,\tilde Q_2]$. But $i\hbar e_t$ is *anti*-Hermitian too — $(i\hbar e_t)^{\dagger}=-i\hbar e_t$ — so the Hermiticity does not immediately forbid the equation. What forbids it is the *centre*: the right side is central (it is a multiple of $e_t$), so the left side must be central, so $[\tilde Q_1,\tilde Q_2]$ commutes with every element. But a commutator of two elements of a simple algebra's Hermitian sector is central only if it vanishes, and $i\hbar e_t\neq0$. Contradiction.
+**The proof.** Both $\tilde Q_1$ and $\tilde Q_2$ are Hermitian elements of the algebra. Their commutator is therefore anti-Hermitian: $[\tilde Q_1,\tilde Q_2]^{\dagger}=-[\tilde Q_1,\tilde Q_2]$. But $i\frac{1}{2\pi} e_t$ is *anti*-Hermitian too — $(i\frac{1}{2\pi} e_t)^{\dagger}=-i\frac{1}{2\pi} e_t$ — so the Hermiticity does not immediately forbid the equation. What forbids it is the *centre*: the right side is central (it is a multiple of $e_t$), so the left side must be central, so $[\tilde Q_1,\tilde Q_2]$ commutes with every element. But a commutator of two elements of a simple algebra's Hermitian sector is central only if it vanishes, and $i\frac{1}{2\pi} e_t\neq0$. Contradiction.
 
 **What is done instead.** The ladder is built *over* the module: $\tilde Q_1,\tilde Q_2$ become operators on a Fock space constructed from the module, not elements of the algebra. This is exactly what standard quantisation does, and the algebra's contribution is to supply the module the Fock space is built on.
 
@@ -75,7 +75,7 @@
 
 **The claim.** The promotion cannot enlarge the symmetry group, and the group's dimension is bounded by the centre's.
 
-**The argument.** The promotion's $\hbar$-dependent factor is central, and every symmetry the promoted theory has must commute with it. The symmetries that commute with the centre are exactly the phase rotations of the centre — the $U(1)$ — and no larger group. So the promoted theory's internal symmetry is $U(1)$, and it is $U(1)$ because the algebra's centre is one-dimensional.
+**The argument.** The promotion's $\frac{1}{2\pi}$-dependent factor is central, and every symmetry the promoted theory has must commute with it. The symmetries that commute with the centre are exactly the phase rotations of the centre — the $U(1)$ — and no larger group. So the promoted theory's internal symmetry is $U(1)$, and it is $U(1)$ because the algebra's centre is one-dimensional.
 
 **Why the ceiling matters.** It is the structural reason the category cannot reach the Standard Model's $\mathrm{SU}(2)\times\mathrm{SU}(3)$. The absence is not a choice of scope; it is a theorem about the algebra's centre, and 9.1's parent article states it as the reason the display's group is not reachable.
 

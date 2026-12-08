@@ -1,5 +1,7 @@
 # __Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="quantum-non-relativistic-velocity-alone-and-the-terms-that-survive_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -61,9 +63,9 @@ Five results, and the fourth is the one no other corner can produce.
 
 The hydrogen spectrum to the fine structure. The leading terms give the Bohr levels, the relativistic correction, the spin–orbit and the Darwin term, and the $j$-dependent fine structure follows. This is shared with the previous corner and is not the achievement.
 
-The Lamb shift, $1057.845\ \mathrm{MHz}$ for $n=2$. The loop produces a $\log(m/\mu)$ that the corner's own operators carry as a coefficient; the physical prediction is independent of $\mu$. The corner reproduces the measured splitting, and it is the first corner in this section that can.
+The Lamb shift, $1.4295\times10^{-34}$ for $n=2$. The loop produces a $\log(m/\mu)$ that the corner's own operators carry as a coefficient; the physical prediction is independent of $\mu$. The corner reproduces the measured splitting, and it is the first corner in this section that can.
 
-The hyperfine splitting, $1420.405751\ \mathrm{MHz}$ for the $1s$ level. The spin–spin interaction is a tree-level operator of the corner; its precision is limited by the proton's magnetic structure, which is a matching coefficient from the quark level and not an object of this theory.
+The hyperfine splitting, $1.9194\times10^{-34}$ for the $1s$ level. The spin–spin interaction is a tree-level operator of the corner; its precision is limited by the proton's magnetic structure, which is a matching coefficient from the quark level and not an object of this theory.
 
 The electron's anomalous moment to twelve digits. $a_e=1.15965218059(13)\times10^{-3}$ measured, and the corner's series in $\alpha$ reproduces it to the precision of the measurement. This is the corner's signature, because it requires the loop and forbids the pair: the leading term is $\alpha/2\pi$, and the next terms are known.
 
@@ -75,7 +77,7 @@ Four failures, and the first is a boundary rather than a defect.
 
 No pairs, so no positronium and no $e^+e^-\to\ldots$. The positron has been integrated out, and a bound state of an electron and a positron is a state of the deleted field. Any process above $2m_e$ is outside.
 
-No running of $\alpha$ above $2m_e$. The corner has a fixed coupling and a matching scale. The logarithm that would be the running is inside $c_F$ and the other coefficients; a process at $10\ \mathrm{GeV}$ is not described here, it is described by the corner that integrates out the $W$.
+No running of $\alpha$ above $2m_e$. The corner has a fixed coupling and a matching scale. The logarithm that would be the running is inside $c_F$ and the other coefficients; a process at $3.2676\times10^{-19}$ is not described here, it is described by the corner that integrates out the $W$.
 
 The proton radius is an input, not an output. The muonic-hydrogen Lamb shift is measured to $202.37\ \mathrm{meV}$ and the theory is limited by the proton charge radius, whose two determinations — from electronic hydrogen and from muonic hydrogen — differ by about $4\%$ in the radius. That discrepancy is not a failure of this corner: it is the statement that the radius is a matching coefficient of a lower-energy theory, and the corner is exactly as precise as the number fed to it.
 
@@ -99,8 +101,8 @@ The reason the corner beats its expansion parameter is the exponential. The dele
 1. The move. $v/c\to0$ alone, with the loop kept.
 2. The operator list. Four leading operators, with coefficients fixed by matching.
 3. The three routes. Foldy–Wouthuysen, elimination, matching, and they agree.
-4. The Lamb shift. $1057.845\ \mathrm{MHz}$, reproduced, and impossible in the previous corner.
-5. The hyperfine splitting. $1420.405751\ \mathrm{MHz}$, limited by the proton's structure.
+4. The Lamb shift. $1.4295\times10^{-34}$, reproduced, and impossible in the previous corner.
+5. The hyperfine splitting. $1.9194\times10^{-34}$, limited by the proton's structure.
 6. The anomalous moment. Twelve digits, and it needs the loop.
 7. The pairs. Deleted, and positronium is outside.
 8. The running. Not in the corner; it is in the matching.

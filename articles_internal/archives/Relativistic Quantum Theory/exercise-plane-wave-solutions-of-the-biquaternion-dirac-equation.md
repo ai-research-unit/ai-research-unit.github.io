@@ -1,5 +1,7 @@
 # __Exercise: Plane-Wave Solutions of the Biquaternion Dirac Equation__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="exercise-plane-wave-solutions-of-the-biquaternion-dirac-equation_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -62,14 +64,14 @@ $$
 -2\pi i\tilde\Upsilon_{\Phi}=2\pi\nu_t^{\prime}-2\pi i\vec\nu_\Phi,
 $$
 
-with $2\pi\nu_t^{\prime}=\omega/c$ the temporal wave number and $\vec\nu_\Phi=\frac{\vec p}{h}$ the vector wave number. The wave element is that of the material sector, imaginary scalar part and real vector part, and its two scalar squares are
+with $2\pi\nu_t^{\prime}=\omega/c$ the temporal wave number and $\vec\nu_\Phi=\vec p$ the vector wave number. The wave element is that of the material sector, imaginary scalar part and real vector part, and its two scalar squares are
 
 $$
 (-2\pi i\tilde\Upsilon_{\Phi})^{\natural}(-2\pi i\tilde\Upsilon_{\Phi})=4\pi^{2}\nu_t^{\prime\,2}-\lvert2\pi\vec\nu_\Phi\rvert^2=-\frac{(2\pi)^{2} N}{h^{2}},\qquad
 \tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N,\qquad N=-p_{t}^{\prime\,2}+\lvert\vec p\rvert^2 .
 $$
 
-Each line is one use of $i^2=-1$ and one use of $\vec\nu_\Phi^{\,2}=-\lvert\vec\nu_\Phi\rvert^2$, and the two lines agree because $\tilde\Upsilon_{\Phi}=\frac{\tilde P_{\Phi}}{h}$. The symbol of the free equation is the left multiplication by $+i h\,\tilde\Upsilon_{\Phi}$, that is by $i\tilde P_{\Phi}$: the gradient and the wave element are the same object read twice. The two squares vanish together exactly when $N=0$, and that is the null wave element of Problem 4, where the symbol loses rank and the solutions of the free equation become the kernel.
+Each line is one use of $i^2=-1$ and one use of $\vec\nu_\Phi^{\,2}=-\lvert\vec\nu_\Phi\rvert^2$, and the two lines agree because $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$. The symbol of the free equation is the left multiplication by $+i h\,\tilde\Upsilon_{\Phi}$, that is by $i\tilde P_{\Phi}$: the gradient and the wave element are the same object read twice. The two squares vanish together exactly when $N=0$, and that is the null wave element of Problem 4, where the symbol loses rank and the solutions of the free equation become the kernel.
 
 **The two parts.** The value of an element is read by the right action $\tilde Q\mapsto-i\tilde Q\vec e_z$. The action applied twice returns the element, so its spectrum is $+1,+1,-1,-1$: two values, of two complex dimensions each. A basis of the part of value $+1$ is
 
@@ -113,7 +115,7 @@ $$
 
 which is the mass shell of Problem 6 and the Klein–Gordon equation of the first part.
 
-**Conventions.** The solutions carry $\frac{h}{2\pi}$ and $c$ explicitly; Problem 6 collects the same expressions in the mass-length form. The frame is the $\mathbb{B}_{\Phi}$ frame of *Frame and Metric Conventions*, §*The $\mathbb{B}_{\Phi}$ Frame*, and the values are read on its third direction, $\vec e_z$. The helicity direction is $\vec u_p=\vec p/\lvert\vec p\rvert$, and the helicity element is $\tilde{Ζ}=i\vec u_p$, a root of the central value $+1$, $\tilde{Ζ}^2=e_t$. The Hermitian conjugation $^{*}$ is the one of *Algebra and Element Conventions*, §*The Conjugations*, and the contraction of the gradient with a momentum is written out rather than slashed, as *Index Notation and Corpus Conventions* requires: hence the element $i\tilde P_{\Phi}$ for the symbol and no slash anywhere in the article.
+**Conventions.** The solutions carry $\frac{1}{2\pi}$ and $c$ explicitly; Problem 6 collects the same expressions in the mass-length form. The frame is the $\mathbb{B}_{\Phi}$ frame of *Frame and Metric Conventions*, §*The $\mathbb{B}_{\Phi}$ Frame*, and the values are read on its third direction, $\vec e_z$. The helicity direction is $\vec u_p=\vec p/\lvert\vec p\rvert$, and the helicity element is $\tilde{Ζ}=i\vec u_p$, a root of the central value $+1$, $\tilde{Ζ}^2=e_t$. The Hermitian conjugation $^{*}$ is the one of *Algebra and Element Conventions*, §*The Conjugations*, and the contraction of the gradient with a momentum is written out rather than slashed, as *Index Notation and Corpus Conventions* requires: hence the element $i\tilde P_{\Phi}$ for the symbol and no slash anywhere in the article.
 
 ## Problem 1: The solutions at rest and at general momentum
 
@@ -337,9 +339,9 @@ $$
 \boxed{\;\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2}}.
 $$
 
-Equivalently, with $E=hf_{\mathrm{frq}}$ and $\vec p=h\,\vec\nu_\Phi$, the norm is quadratic, so $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=\langle\tilde P_{\Phi}\rangle_{\natural}/\frac{h^{2}}{4\pi^{2}}=-4\pi^{2}\nu_m^{2}$. The mass shell is not a new postulate: it is the statement that the four-wavevector is a timelike element of $\mathbb{B}_{\Phi}$ with the same quaternionic norm as the four-momentum. Here $\nu_m=\frac{mc}{h}$ and $\nu_{\Phi}=\frac{p}{h}$ are the mass and momentum wave numbers.
+Equivalently, with $E=f_{\mathrm{frq}}$ and $\vec p=h\,\vec\nu_\Phi$, the norm is quadratic, so $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=\langle\tilde P_{\Phi}\rangle_{\natural}/\frac{1}{4\pi^{2}}=-4\pi^{2}\nu_m^{2}$. The mass shell is not a new postulate: it is the statement that the four-wavevector is a timelike element of $\mathbb{B}_{\Phi}$ with the same quaternionic norm as the four-momentum. Here $\nu_m=mc$ and $\nu_{\Phi}=p$ are the mass and momentum wave numbers.
 
-The two roots $\omega=\pm\sqrt{c^{2}\,4\pi^{2}\nu_{\Phi}^{2}+c^2\,4\pi^{2}\nu_m^{2}}$ are the two frequency branches, and they are the two families $\tilde w$ and $\tilde v$ constructed above; the two helicity values within each branch give the four-dimensional complex solution space. As a numerical check, for an electron ($mc^2=8.1871\times10^{-14}\ \mathrm{J}$) at $\lvert\vec p\rvert=5.3443\times10^{-22}\ \mathrm{kg\,m\,s^{-1}}$, the dispersion gives $E=1.7992\times10^{-13}\ \mathrm{J}$ and $E^2-\vec p^2c^2=2.6112\times10^{5}\ \mathrm{keV^{2}}=(mc^2)^2$; the wave biquaternion has $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-6.706054\times10^{24}\ \mathrm{m}^{-2}$, agreeing with $-\nu_m^{2}$ to the digits shown.
+The two roots $\omega=\pm\sqrt{c^{2}\,4\pi^{2}\nu_{\Phi}^{2}+c^2\,4\pi^{2}\nu_m^{2}}$ are the two frequency branches, and they are the two families $\tilde w$ and $\tilde v$ constructed above; the two helicity values within each branch give the four-dimensional complex solution space. As a numerical check, for an electron ($mc^2=1.6694\times10^{-23}$) at $\lvert\vec p\rvert=5.3443\times10^{-22}\ \mathrm{kg\,m\,s^{-1}}$, the dispersion gives $E=3.6687\times10^{-23}$ and $E^2-\vec p^2c^2=2.788\times10^{-46}=(mc^2)^2$; the wave biquaternion has $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-1.1007\times10^{-44}$, agreeing with $-\nu_m^{2}$ to the digits shown.
 
 ## Problem 7: The helicity pieces and the piece determinant
 

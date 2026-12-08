@@ -1,6 +1,6 @@
 # __The Darwin Lagrangian: The Exact $v^{2}$ Current–Current Term and Its $(Z\alpha)^2$ Error__
 
-----> <a href="../articles_physics_simplified/the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

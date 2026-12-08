@@ -72,7 +72,7 @@ The spin's antisymmetry is why the torque is a commutator. The connection's symm
 
 ### The Trace Is the Mass Density
 
-**The trace of the symmetric part is fixed by the field, and it equals the mass term.** The canonical trace is the scalar bilinear. With the Dirac equation written in the weight form, $\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}-2\pi\nu_m\bigr)\tilde\Xi=0$, the two terms inside the bracket of $-\tfrac i2\bigl[\sum_{\imath}\varepsilon_{\imath}\bar{\tilde\Xi}\gamma_{\imath}\partial_{\imath}\tilde\Xi-\sum_{\imath}\varepsilon_{\imath}(\partial_{\imath}\bar{\tilde\Xi})\gamma_{\imath}\tilde\Xi\bigr]$ are $+ik_m\Omega$ and $-ik_m\Omega$, so the bracket times $\tfrac i2$ is $\nu_m\Omega$. The Belinfante improvement leaves that alone, because the improvement is a divergence antisymmetric in its last two indices and its own trace vanishes. With $\Omega=\bar{\tilde\Xi}\tilde\Xi=\rho\cos\theta$ and $\frac{h}{2\pi} c\,\nu_m=mc^{2}$,
+**The trace of the symmetric part is fixed by the field, and it equals the mass term.** The canonical trace is the scalar bilinear. With the Dirac equation written in the weight form, $\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}-2\pi\nu_m\bigr)\tilde\Xi=0$, the two terms inside the bracket of $-\tfrac i2\bigl[\sum_{\imath}\varepsilon_{\imath}\bar{\tilde\Xi}\gamma_{\imath}\partial_{\imath}\tilde\Xi-\sum_{\imath}\varepsilon_{\imath}(\partial_{\imath}\bar{\tilde\Xi})\gamma_{\imath}\tilde\Xi\bigr]$ are $+ik_m\Omega$ and $-ik_m\Omega$, so the bracket times $\tfrac i2$ is $\nu_m\Omega$. The Belinfante improvement leaves that alone, because the improvement is a divergence antisymmetric in its last two indices and its own trace vanishes. With $\Omega=\bar{\tilde\Xi}\tilde\Xi=\rho\cos\theta$ and $\frac{1}{2\pi} c\,\nu_m=mc^{2}$,
 
 $$
 \sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=mc^{2}\Omega .
@@ -228,7 +228,7 @@ The trace of the symmetric part is the mass term, $\sum_{\imath}\varepsilon_{\im
 | $\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}=\tfrac12\vec\Omega_{\imath}$ | Rotor connection |
 | $\tau_{k\jmath}$ | Torque, the spin law's source |
 | $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ | Vorticity 2-form |
-| $\nu_m=\frac{mc}{h}$ | Mass wave number |
+| $\nu_m=mc$ | Mass wave number |
 | $\rho=r^{2}$ | Density |
 | $\Omega=\bar{\tilde\Xi}\tilde\Xi=\rho\cos\theta$ | Scalar bilinear, the mass density's number |
 | $\theta$ | Internal angle between mass density and particle density |

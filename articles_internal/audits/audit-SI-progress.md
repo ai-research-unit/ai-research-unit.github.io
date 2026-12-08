@@ -1,5 +1,7 @@
 # __Audit SI: Progress__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status.* All 75 articles of §5 of [the audit](audit-SI.html) are repaired. The final scan reports M-eV 0/0, E-eV 6 lines in 2 files, L-nonm 0/0, T-nons 0/0, M-nonkg 0/0, union 2 files. The six residual lines are refusal quotes, listed below with their reasons; each of the two files is a doctrine article that names the refused spelling in order to forbid it.
 
 **Method.** Every converted number was computed in python from the exact 2019 constants, never by hand: $1\ \mathrm{eV}=1.602\,176\,634\times10^{-19}\ \mathrm{J}$, $1\ \mathrm{GeV}/c^{2}=1.782\,661\,921\times10^{-27}\ \mathrm{kg}$, $1\ \mathrm{fm}=10^{-15}\ \mathrm{m}$, $1\ \mathrm{ps}=10^{-12}\ \mathrm{s}$, $T=E/k_B$ with $k_B=1.380\,649\times10^{-23}\ \mathrm{J\,K^{-1}}$. The article's own precision was kept. Each repair was gated by the §4 scan, run from the repository root after the article was finished, and no article was left with a table that mixes kilograms and electronvolts.

@@ -1617,7 +1617,7 @@
 <a href="articles_physics_simplified/the-kms-condition-and-the-biquaternion-framework_simplified.html">The KMS Condition and the Biquaternion Framework (simplified)</a>
 <!-- the KMS condition; the material sector and its intrinsic imaginary time; the KMS condition in the biquaternion framework; directions for future work. -->
 
-<a href="articles_physics_simplified/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time_simplified.html">The Local Thermal Structure: the Temperature as the Scale of Imaginary Time (simplified)</a>
+<a href="articles_physics_simplified/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time_simplified.html">The Local Thermal Structure: the Temperature as the Scale of Imaginary Time (simplified)</a>
 <!-- answers the question "Is $k_B$ a scale of the same kind as $c$?"; the local complex structure recalled as a fixed algebraic direction with one real positive local scale $c$, so $c$ is required by the algebra to give the norm a length; the thermal structure read on the same direction with the scale $\beta=\frac{h}{2\pi k_BT}$, pointwise as $\beta(x\,\vec e_x+y\,\vec e_y+z\,\vec e_z)$, global only in equilibrium, with the exact identity $c\beta=\frac{hc}{2\pi}/(k_BT)$; the parallel (a fixed direction with one local real scale) and the disanalogy (an algebra scale against a state scale), the verdict being that a local thermal structure exists on the field of states and not on the manifold — a pointwise period, not a pointwise metric; the checkable consequence, Tolman's law $T\sqrt{-g_{00}}=\text{const}$ on the framework's $g_{00}=-c^2$, giving $Tc=\text{const}$ and $T\propto1/c\propto n$, so the local temperature tracks the local light speed; the Unruh and Hawking temperatures as the corpus's two established local temperatures and the thermal circle with the Matsubara frequencies as the spectrum of the same algebraic direction read with the state's scale; the relation to the Wick rotation; what is established, what is interpretation, what is open. physical readings. -->
 
 <a href="articles_physics_simplified/the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework_simplified.html">The Hermitian Tomita–Takesaki Theory under the Biquaternion Framework (simplified)</a>
@@ -2875,7 +2875,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 #### The nine, refused and unnamed
 
-<a href="articles_physics_simplified/forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down_simplified.html">Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down (simplified)</a>
+<a href="articles_physics_simplified/forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down_simplified.html">Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down (simplified)</a>
 
 <a href="articles_physics_simplified/thirteen-refusals-thirteen-counts_simplified.html">Thirteen Refusals, Thirteen Counts (simplified)</a>
 
@@ -6937,7 +6937,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics_simplified/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive_simplified.html">The Ledger of Two Collapses: Which Two of the Four Terms Survive (simplified)</a>
 <!-- origin of the model: $\tfrac12(\nabla A_0)^2+\tfrac12(\nabla\times\mathbf A)^2$ loses its magnetic half to the velocity cut and its magnetic *dynamics* to the loop cut; the two losses are at different orders and the ledger says which is which – a distinction no other corner can draw, because elsewhere a deletion is either exact or approximate and never both. -->
 
-<a href="articles_physics_simplified/the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error_simplified.html">The Darwin Lagrangian: The Exact $c^{-2}$ Current–Current Term and Its $(Z\alpha)^2$ Error (simplified)</a>
+<a href="articles_physics_simplified/the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error_simplified.html">The Darwin Lagrangian: The Exact $c^{-2}$ Current–Current Term and Its $(Z\alpha)^2$ Error (simplified)</a>
 <!-- the density and the action from the force: the $c^{-2}$ interaction is exact at its order and *is* the classical face of the Darwin term in corner 2's tower; the two corners reach the same operator by two routes, and this is where the corpus can show it. -->
 
 <a href="articles_physics_simplified/ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes_simplified.html">Ampère Without Maxwell's Addition: Infinite Signal Speed and the Equation It Changes (simplified)</a>

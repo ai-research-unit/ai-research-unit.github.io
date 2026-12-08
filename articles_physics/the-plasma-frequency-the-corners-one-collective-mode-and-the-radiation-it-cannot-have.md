@@ -251,5 +251,5 @@ exactly zero radiation channels, and the two facts are the same fact seen from t
 - [The Classical Scalar Fluid](the-classical-scalar-fluid-a-perfect-fluid-whose-density-is-the-energy-and-whose-flow-is-the-gradient.html). The fluid description the mode borrows.
 - [The Classical Fluid Thermodynamics](the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html). The closure the mode's dispersion uses.
 - [Debye Screening](debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length.html). The corner's other collective length.
-- [The Darwin Lagrangian](the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error.html). The interaction between the fluid's elements.
+- [The Darwin Lagrangian](the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error.html). The interaction between the fluid's elements.
 - [Radiation from Accelerated Charges](radiation-from-accelerated-charges-in-biquaternionic-form.html). The channel the corner lacks.

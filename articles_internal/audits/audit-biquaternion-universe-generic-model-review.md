@@ -1,5 +1,7 @@
 # __Audit: Biquaternion Universe Generic Model — Review__
 
+
+*Conventions.* We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 *Status of this file.* **Internal note, filed 2026-12-02, not an article.** It is the review record of the 136 articles of the `physics.md` category *Biquaternion Universe Generic Model* (fifteen menu subsections, lines 446–1660 of `physics.md`). Nothing in `articles_physics/` was changed by this review. Every item below is either a verified error, a convention inconsistency, or a check that passed; the distinction is stated per item. See `audit-appendix.md` for the rule that keeps review records out of the article count.
 
 *Scope.* All 136 menu-linked articles, the menu text, the two hubs (`the-lagrangian-method-...`, `the-quantisation-hub-...`, `the-chain-after-the-action-...`), and the cross-references they make. Checks were run on the whole set: link resolution, required sections, H1/menu agreement, display balance, `\square`/`\blacksquare`, duplicate paragraphs, internal links, filename slugs, and `§*...*` section pointers.
@@ -129,18 +131,18 @@ There is a second, smaller error in the same row. "No fundamental singlet" is no
 **The text.** The thermal articles write
 
 $$
-\beta=\frac{h}{2\pi k_BT},\qquad r'_t\mapsto r'_t+i\beta,
+\beta=\frac{1}{2\pi k_BT},\qquad r'_t\mapsto r'_t+i\beta,
 $$
 
-and *Covariant Local Equilibrium* line 131 says "$\beta$ is the imaginary-time circumference and it carries the dimension of length, because $r'_t$ is a length in this corpus and the KMS shift is $r'_t\mapsto r'_t+i\beta$." But $h/(2\pi k_BT)$ has dimension **time**, not length. The length is $c\beta=hc/(2\pi k_BT)$, which the same articles also write. The sentence "the thermal circle has circumference $\beta$ *in the coordinate $r'_t$*" (Local Thermal Structure line 40) is therefore dimensionally impossible: a circumference in a length coordinate is a length, and $\beta$ is a time.
+and *Covariant Local Equilibrium* line 131 says "$\beta$ is the imaginary-time circumference and it carries the dimension of length, because $r'_t$ is a length in this corpus and the KMS shift is $r'_t\mapsto r'_t+i\beta$." But $\frac{1}{2\pi}k_BT)$ has dimension **time**, not length. The length is $c\beta=c/(2\pi k_BT)$, which the same articles also write. The sentence "the thermal circle has circumference $\beta$ *in the coordinate $r'_t$*" (Local Thermal Structure line 40) is therefore dimensionally impossible: a circumference in a length coordinate is a length, and $\beta$ is a time.
 
-The formula in *Covariant Local Equilibrium* line 124, $\beta=mc/(2\pi\nu_mk_BT)$, is consistent with $\beta=h/(2\pi k_BT)$ if $\nu_m=mc/h$ is the mass **wave number** (inverse length), which is the corpus's convention (`the-lagrangian-of-a-model...` line 57 defines $\nu_m=m_0/(2\pi)$ with $m_0=mc$, so $\nu_m$ is an inverse length). The formula gives a time; the prose calls it a length.
+The formula in *Covariant Local Equilibrium* line 124, $\beta=mc/(2\pi\nu_mk_BT)$, is consistent with $\beta=\frac{1}{2\pi}k_BT)$ if $\nu_m=mc$ is the mass **wave number** (inverse length), which is the corpus's convention (`the-lagrangian-of-a-model...` line 57 defines $\nu_m=m_0/(2\pi)$ with $m_0=mc$, so $\nu_m$ is an inverse length). The formula gives a time; the prose calls it a length.
 
 **Why it matters.** The KMS shift is the definition of the thermal circle. If the coordinate is $r'_t$ (a length), the shift must be $i c\beta$; if the shift is $i\beta$, the coordinate must be $t=r'_t/c$. The two choices differ by the factor $c$ that the category's action article insists on keeping. The error propagates to the Matsubara frequencies: $\omega_n=2\pi n/\beta$ is a frequency (inverse time), and it is the correct conjugate to $t$, not to $r'_t$; written as the conjugate to $r'_t$, it is an inverse length and the Fourier exponent is dimensionally wrong. The numerical checks ($c\beta$ vs $\beta c$) pass because they compare the same length to itself; they do not catch the coordinate mismatch.
 
 **Fix.** Choose one convention and state it once:
-- **(a)** Keep $r'_t$ as the length coordinate. Define the thermal period as $\beta_L:=c\beta=hc/(2\pi k_BT)$ (a length), write the KMS shift $r'_t\mapsto r'_t+i\beta_L$, and write the Matsubara frequencies as $2\pi n/\beta_L$ (inverse length).
-- **(b)** Keep $\beta=h/(2\pi k_BT)$ as the time. Use the time coordinate $\tau=r'_t/c$ for the thermal circle, $r'_t\mapsto r'_t+i c\beta$, and keep $\omega_n=2\pi n/\beta$ (inverse time).
+- **(a)** Keep $r'_t$ as the length coordinate. Define the thermal period as $\beta_L:=c\beta=c/(2\pi k_BT)$ (a length), write the KMS shift $r'_t\mapsto r'_t+i\beta_L$, and write the Matsubara frequencies as $2\pi n/\beta_L$ (inverse length).
+- **(b)** Keep $\beta=\frac{1}{2\pi}k_BT)$ as the time. Use the time coordinate $\tau=r'_t/c$ for the thermal circle, $r'_t\mapsto r'_t+i c\beta$, and keep $\omega_n=2\pi n/\beta$ (inverse time).
 
 Either repair is local to the thermal articles; the rest of the category is unaffected.
 
@@ -280,7 +282,7 @@ The $1/c$ is not decoration: $[\mathcal L]=ML^{-1}T^{-2}$ (energy density) and $
 | `the-background-field-method-...-the-invariant-effective-action.md` | *... the Gauge-Invariant Effective Action* |
 | `criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination.md` | *Criterion for a Fluid Equation: One Polar Coordinate's Euler–Lagrange Equation, Not a Combination* |
 | `curies-law-for-the-bloch-radius-expansion-error-and-saturation.md` | *Curie's Law for the Bloch Radius: Expansion, Error and Saturation* |
-| `relativistic-wigner-function-and-quantum-kinetics.md` | *The $\frac{h}{2\pi}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping* |
+| `relativistic-wigner-function-and-quantum-kinetics.md` | *The $\frac{1}{2\pi}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping* |
 | `the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.md` | *The Second Coefficient: Why $b_0$ and $b_1$ Are Scheme-Independent* |
 | `the-coefficient-across-su-n-a-table-at-seven-group-ranks.md` | *The Coefficient Across $\mathrm{SU}(n)$: A Table at Seven Group Ranks* |
 
@@ -300,17 +302,17 @@ The `*no fourth*.**` is a mis-nested italic/bold pair: it renders "no fourth" in
 
 ---
 
-## A12. `\hbar` in *The Coordinates of an Approximation* — **symbol inconsistency, low**
+## A12. `\frac{1}{2\pi}` in *The Coordinates of an Approximation* — **symbol inconsistency, low**
 
 **Where.** `articles_physics/the-coordinates-of-an-approximation-ratios-not-parameters.md`, lines 18, 23, 29, 41, 67.
 
-**The text.** The six-coordinate table uses "$\hbar$ over the action of the configuration" and "$\hbar/(2\pi\,\partial S)$"; the prose uses "$\hbar\to0$" and "$\hbar/(2\pi\partial S)$".
+**The text.** The six-coordinate table uses "$\frac{1}{2\pi}$ over the action of the configuration" and "$\frac{1}{2\pi}/(2\pi\,\partial S)$"; the prose uses "$\frac{1}{2\pi}\to0$" and "$\frac{1}{2\pi}/(2\pi\partial S)$".
 
-**The convention.** The category's chain article states the rule explicitly (`the-chain-after-the-action-...`, line 64): "the corpus's symbol is $\frac{h}{2\pi}$ throughout; $\hbar$ appears in no display of this chain". The generating-functional article says the same at line 46. The plan's notation rule is "Never $\hbar$; always $h/(2\pi)$". This article is the one place in the category that uses the forbidden symbol as a working variable.
+**The convention.** The category's chain article states the rule explicitly (`the-chain-after-the-action-...`, line 64): "the corpus's symbol is $\frac{1}{2\pi}$ throughout; $\frac{1}{2\pi}$ appears in no display of this chain". The generating-functional article says the same at line 46. The plan's notation rule is "Never $\frac{1}{2\pi}$; always $\frac{1}{2\pi}$". This article is the one place in the category that uses the forbidden symbol as a working variable.
 
-There is also a possible factor-of-$2\pi$ in the ratio. If $\hbar=h/(2\pi)$ is the action per radian, the adiabatic ratio "action quantum over the action's variation over one wavelength" is $\hbar/(2\pi\,\partial S)$ only if $\partial S$ is the action per unit phase; if $\partial S$ is the action per wavelength, the denominator should be $\partial S$, not $2\pi\partial S$. The article does not define $\partial S$, so the display is ambiguous as well as off-convention.
+There is also a possible factor-of-$2\pi$ in the ratio. If $\frac{1}{2\pi}=\frac{1}{2\pi}$ is the action per radian, the adiabatic ratio "action quantum over the action's variation over one wavelength" is $\frac{1}{2\pi}/(2\pi\,\partial S)$ only if $\partial S$ is the action per unit phase; if $\partial S$ is the action per wavelength, the denominator should be $\partial S$, not $2\pi\partial S$. The article does not define $\partial S$, so the display is ambiguous as well as off-convention.
 
-**Fix.** Replace $\hbar$ by $h/(2\pi)$ everywhere in the article, and define $\partial S$ once (action per wavelength or per radian) so that the $2\pi$ is either justified or removed. This is a symbol pass, not a physics change.
+**Fix.** Replace $\frac{1}{2\pi}$ by $\frac{1}{2\pi}$ everywhere in the article, and define $\partial S$ once (action per wavelength or per radian) so that the $2\pi$ is either justified or removed. This is a symbol pass, not a physics change.
 
 ---
 
@@ -350,7 +352,7 @@ These were checked and are clean; they are recorded so that a later reader does 
 | banned `\begin{align}` / `\begin{array}` | 0 (`\begin{aligned}` inside `$$` only, which the plan allows) |
 | unpaired `$` (after removing `$$` and `\$`) | 0 |
 | duplicate paragraphs (≥160 chars) within an article | one verbatim display repeated: *Causal Dissipative Fluid Physics*, lines 12 and 58 (see A14) |
-| `2\pi/h` vs `\hbar` | the chain and generating-functional displays use $h/(2\pi)$; $\hbar$ occurs only in *The Coordinates of an Approximation* (A12) and in two meta-sentences that forbid it |
+| `2\pi` vs `\frac{1}{2\pi}` | the chain and generating-functional displays use $\frac{1}{2\pi}$; $\frac{1}{2\pi}$ occurs only in *The Coordinates of an Approximation* (A12) and in two meta-sentences that forbid it |
 | raised indices / unit metric | the fluid and frame displays use all-low indices and $\delta_{\imath\jmath}$ with all $+1$; the QFT loop articles use the standard $g^{\mu\nu}$, which is the literature's notation and not the algebra's component spelling |
 
 **Numbers re-computed and found correct.**
@@ -360,7 +362,7 @@ These were checked and are clean; they are recorded so that a later reader does 
 - $\mathrm{SU}(n)$ uniform content: $b_0=17n/6$; table $5.667,8.5,11.333,14.167,17,28.333$; d.o.f. $3n^2+4n-2$ at $n=4$ gives $62$; $g_*$ gives $60$; $n=1$ row $0$ against formal $17/6$ is explained.
 - Standard Model census: $4+8+17+18=47$, $47+2=49$, $47+6=53$, $47-27=20$, $18+1=19$.
 - Current algebra: $\varrho=1.3$, $\theta_{\mathrm{rpd}}=0.9$ gives $J=2.42192\,ie_t+1.73481\,\vec e_x$ and $\langle J\rangle_\natural=-2.8561$; $\theta_{\mathrm{axr}}=1.2$ gives $\vec u_s=0.932039\,\vec e_x+0.362358\,\vec e_z$.
-- Tolman check: $T_0=300$ K at $c=1$, $T=200$ K at $c=1.5$, $Tc=300$ at both.
+- Tolman check: $T_0=8.4465\times10^{-31}$ at $c=1$, $T=5.631\times10^{-31}$ at $c=1.5$, $Tc=300$ at both.
 - Bogoliubov coset dimensions: $O(2n)/U(n)$ has $n(n-1)$; $Sp(2n,\mathbb R)/U(n)$ has $n(n+1)$.
 - Entropy production: $\zeta\theta^2=0.025$, $2\digamma\sigma^2=0.120$, $\kappa(\partial T)^2/T=0.010$, sum $0.155$, divided by $T=2$ gives $0.0775$.
 - Determinant on the fibre: $\Gamma_1=\tfrac12\log\kappa^8=4\log\kappa$ per mode, eight times a real scalar.

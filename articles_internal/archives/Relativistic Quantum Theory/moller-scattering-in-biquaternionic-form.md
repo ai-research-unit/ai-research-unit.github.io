@@ -1,5 +1,7 @@
 # __Møller Scattering in Biquaternionic Form__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="moller-scattering-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -83,7 +85,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-where $\tilde\nabla_\Phi$ is the biquaternionic gradient and $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate, in the sense of *Algebra and Element Conventions*. The two subscripts are the two values of the chirality of the declared frame: $\tilde{Ξ}_{L}$ is the part of value $L$, the minus one, and $\tilde{Ξ}_{R}$ the part of value $R$, the plus one, and only the zero element carries both. A product takes the letter of its right factor, and a left multiplication keeps it. At $m=0$ the two lines decouple into the two Weyl equations $\tilde\nabla_\Phi\tilde{Ξ}_{R}=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=0$, one for each value. The mass is the only term that couples them, and it couples them off the diagonal. Both gradients act from the left, so this pair is **one-sided**. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+where $\tilde\nabla_\Phi$ is the biquaternionic gradient and $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate, in the sense of *Algebra and Element Conventions*. The two subscripts are the two values of the chirality of the declared frame: $\tilde{Ξ}_{L}$ is the part of value $L$, the minus one, and $\tilde{Ξ}_{R}$ the part of value $R$, the plus one, and only the zero element carries both. A product takes the letter of its right factor, and a left multiplication keeps it. At $m=0$ the two lines decouple into the two Weyl equations $\tilde\nabla_\Phi\tilde{Ξ}_{R}=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=0$, one for each value. The mass is the only term that couples them, and it couples them off the diagonal. Both gradients act from the left, so this pair is **one-sided**. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 **The mass on the right.** Read on the whole algebra rather than on the carrier of the field, the same physics is the single equation
 
@@ -265,9 +267,9 @@ A_{\mathrm{PV}} = -\,m_eE_{\mathrm{beam}}\,\frac{G_{\mathrm F}}{\sqrt2\,\pi\alph
 \frac{2y(1-y)}{1+y^4+(1-y)^4}\,Q_{W,e},
 $$
 
-and the two forms agree by $4\sin^2\theta/(3+\cos^2\theta)^2=2y(1-y)/(1+y^4+(1-y)^4)$. With the definition adopted here, $A_{\mathrm{PV}}$ is negative for $Q_{W,e}>0$; MOLLER quotes the same number with the opposite convention $(\sigma_R-\sigma_L)/(\sigma_R+\sigma_L)$ and the opposite overall sign. The asymmetry is of order $10^{-7}$, a hundred parts per billion, because $m_ec^{2}E_{\mathrm{beam}}\sim1.6\times10^{-3}\ \mathrm{eV}$$^{2}$ and $G_{\mathrm F}/(\sqrt2\pi\alpha)\sim1\times10^{23}\ \mathrm{TeV}$$^{-2}$.
+and the two forms agree by $4\sin^2\theta/(3+\cos^2\theta)^2=2y(1-y)/(1+y^4+(1-y)^4)$. With the definition adopted here, $A_{\mathrm{PV}}$ is negative for $Q_{W,e}>0$; MOLLER quotes the same number with the opposite convention $(\sigma_R-\sigma_L)/(\sigma_R+\sigma_L)$ and the opposite overall sign. The asymmetry is of order $10^{-7}$, a hundred parts per billion, because $m_ec^{2}E_{\mathrm{beam}}\sim5.2282\times10^{-32}$ and $G_{\mathrm F}/(\sqrt2\pi\alpha)\sim3.2676\times10^{6}$.
 
-It was measured at SLAC (E158), which finds $A_{\mathrm{PV}}=-131\pm14\pm10$ parts per billion and determines $\sin^2\theta_{\mathrm W}$; the approved MOLLER experiment at Jefferson Laboratory is designed for $E_{\mathrm{beam}}=11\ \mathrm{GeV}$, where the same formula gives $A_{\mathrm{PV}}\approx-4\times10^{-8}$, forty parts per billion. The first discussion is due to Zel'dovich (1959). It is the cleanest experimental reason Møller scattering is still studied, and it is the physical content of the framework's statement that the photon coupling is parity-symmetric while a left-handed coupling is not.
+It was measured at SLAC (E158), which finds $A_{\mathrm{PV}}=-131\pm14\pm10$ parts per billion and determines $\sin^2\theta_{\mathrm W}$; the approved MOLLER experiment at Jefferson Laboratory is designed for $E_{\mathrm{beam}}=3.5944\times10^{-19}$, where the same formula gives $A_{\mathrm{PV}}\approx-4\times10^{-8}$, forty parts per billion. The first discussion is due to Zel'dovich (1959). It is the cleanest experimental reason Møller scattering is still studied, and it is the physical content of the framework's statement that the photon coupling is parity-symmetric while a left-handed coupling is not.
 
 ## The Biquaternion Reading
 

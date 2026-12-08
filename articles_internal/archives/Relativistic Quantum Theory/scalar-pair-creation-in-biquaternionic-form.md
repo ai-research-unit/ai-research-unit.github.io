@@ -282,7 +282,7 @@ The process is standard scalar quantum field theory in an external background, t
 | $\mathcal{L}_{\mathrm{int}}=-g\,\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})\xi$ | Central interaction |
 | $\omega_{\vec\nu_\Phi}^2(r'_t)=4\pi^{2}\left(\vec\nu_\Phi^2+\nu_m^{2}\right)+g\xi(r'_t)$ | Time-dependent frequency |
 | $\tilde\Upsilon_{\Phi,\vec\nu_\Phi}(r'_t)=i\nu_{t,\vec\nu_\Phi}^{\prime}(r'_t)e_t+\vec\nu_\Phi$, $\nu_{t,\vec\nu_\Phi}^{\prime}=\omega_{\vec\nu_\Phi}/(2\pi)$ | Material four-wave-number; $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}$ its biquaternion norm |
-| $\nu_m=\frac{m\,c}{h}$ | Mass wave number; the mass term of the operator is $4\pi^{2}\nu_m^{2}$ |
+| $\nu_m=m\,c$ | Mass wave number; the mass term of the operator is $4\pi^{2}\nu_m^{2}$ |
 | $\omega_{\mathrm{in}},\omega_{\mathrm{out}}$ | Asymptotic frequencies |
 | $\alpha_{\vec\nu_\Phi},\beta_{\vec\nu_\Phi}$ | Bogoliubov coefficients, $\vert\alpha\vert^2-\vert\beta\vert^2=1$ |
 | $r_{\vec\nu_\Phi}$, $\tanh r_{\vec\nu_\Phi}=\vert\beta_{\vec\nu_\Phi}/\alpha_{\vec\nu_\Phi}\vert$ | Squeezing parameter |

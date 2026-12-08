@@ -1,5 +1,7 @@
 # __Migration Nu: The Wavenumber $\nu$ and the Element $\tilde\Upsilon$__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Decided and measured, not yet executed.** The decision is fixed and the census is taken; the order of operations of §10 has not been run. Counts are as of the day of measurement, on `articles_physics` with 678 articles.
 
 *What the file is for.* It is the whole bookkeeping of one substitution, $k=2\pi\nu$. The substitution is one line; everything else here exists because the naive version of it, a search-and-replace that leaves the $2\pi$ alone, produces a corpus wrong by $2\pi$ in every exponent and by $4\pi^{2}$ in every d'Alembertian, and renders perfectly while doing so.

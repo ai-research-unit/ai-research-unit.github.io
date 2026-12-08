@@ -1,5 +1,7 @@
 # __Local and Low Energy: The Derivative Cut and the Fermi Theory__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="local-and-low-energy-the-derivative-cut_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -50,7 +52,7 @@ $$
 Step two: the contact term. The leading piece is a four-fermion operator with no propagator, and its coefficient defines the Fermi constant:
 
 $$
-\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=1.1663787\times10^{-5}\ \mathrm{GeV}^{-2}.
+\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=1.0924\times10^{34}.
 $$
 
 Step three: the corrections are the tower. The terms in $q^2/M_W^2$ are the dimension-six operators of the local expansion, and they are the size of the error. The arrow has therefore produced both the leading term and its own error bar.
@@ -81,15 +83,15 @@ $\beta$ decay and the whole charged-current phenomenology. Neutron decay, pion d
 
 **The $d\le4$ list itself.** The corner is the only one whose content is a finite list, and reproducing the list — that no other $d\le4$ piece exists — is the check performed in [The Completeness of the List](../../../articles_physics/the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html).
 
-The running, as a matching condition. $\alpha_s$ at $1\ \mathrm{GeV}$ and at $m_Z$ are related by integrating out the heavy quarks; the corner does not run, it *matches*, and the two descriptions agree at the threshold by construction.
+The running, as a matching condition. $\alpha_s$ at $3.2676\times10^{-20}$ and at $m_Z$ are related by integrating out the heavy quarks; the corner does not run, it *matches*, and the two descriptions agree at the threshold by construction.
 
 ## What the Corner Cannot Reproduce
 
 Four failures, and the third is a warning about the whole category.
 
-The $W$ as a propagating field. Above its threshold the $W$ is a degree of freedom with a width and a resonance shape. The corner has a contact term, and a contact term has no resonance. The $W$ width, $2.085\ \mathrm{GeV}$, is a matching condition here and a process in case 1.
+The $W$ as a propagating field. Above its threshold the $W$ is a degree of freedom with a width and a resonance shape. The corner has a contact term, and a contact term has no resonance. The $W$ width, $6.8129\times10^{-20}$, is a matching condition here and a process in case 1.
 
-The logarithms above the threshold. A process at $10\ \mathrm{TeV}$ in a theory matched at $m_Z$ has logs of $10\ \mathrm{TeV}/m_Z$ that the corner cannot generate; they must be resumed by the renormalisation group. A corner without resummation is accurate to one logarithm and no further.
+The logarithms above the threshold. A process at $3.2676\times10^{-16}$ in a theory matched at $m_Z$ has logs of $3.2676\times10^{-16}/m_Z$ that the corner cannot generate; they must be resumed by the renormalisation group. A corner without resummation is accurate to one logarithm and no further.
 
 The loop-induced vertices are coefficients, not loops. In the corner $h\to\gamma\gamma$ is a contact term whose coefficient was computed by matching. If that coefficient is set to its tree-level value, which is zero, the corner predicts zero. This is the failure that makes the derivative cut and the loop cut non-commuting, and it is the reason [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) insists on the order.
 
@@ -112,7 +114,7 @@ The corner's radius is the threshold itself. Below $M_W$ it is accurate to a par
 1. The move. $p/\Lambda\to0$, and nothing else.
 2. The rule. The census condition $d\le4$ is this limit.
 3. The archetype. $G_F/\sqrt2=g^2/8M_W^2$, from the $W$ propagator at low momentum.
-4. The number. $G_F=1.1663787\times10^{-5}\ \mathrm{GeV}^{-2}$.
+4. The number. $G_F=1.0924\times10^{34}$.
 5. The lifetime. $2.1969811\ \mu s$, from $G_F$ and phase space.
 6. The tower. $d=5$ omitted and named; $d=6$ excluded by dimension.
 7. The size of the tower. Thousands of coefficients, which is why the cut is at four.

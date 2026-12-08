@@ -1,6 +1,6 @@
 # __The Local Thermal Structure: the Temperature as the Scale of Imaginary Time (simplified)__
 
-----> <a href="../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html">Full version of this article</a>
+----> <a href="../articles_physics/the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.

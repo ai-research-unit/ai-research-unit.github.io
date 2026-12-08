@@ -1,5 +1,7 @@
 # __The Classical Spinning Particle: The Bargmann–Michel–Telegdi Equation in Biquaternionic Form__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -92,7 +94,7 @@ $$
 \langle\tilde{S}_{\Psi}\rangle_\natural=\vec s^{2},
 $$
 
-is a Lorentz invariant and is constant on any solution of the equations below; it is the classical counterpart of the fixed spin quantum number $\frac{h}{4\pi}$.
+is a Lorentz invariant and is constant on any solution of the equations below; it is the classical counterpart of the fixed spin quantum number $\frac{1}{4\pi}$.
 
 The **intrinsic magnetic moment** is
 

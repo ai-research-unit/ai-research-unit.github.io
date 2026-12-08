@@ -19,7 +19,7 @@ It is a minimal idempotent's image, and the idempotent is an element of the alge
 
 ### 3. The imaginary unit is native
 
-$1/i\hbar$ needs a central $i$, and the centre supplies it. Because the $i$ is inside the algebra, the promotion is internal rather than imposed from outside.
+$1/i\frac{1}{2\pi}$ needs a central $i$, and the centre supplies it. Because the $i$ is inside the algebra, the promotion is internal rather than imposed from outside.
 
 ### 4. The one fermionic mode
 

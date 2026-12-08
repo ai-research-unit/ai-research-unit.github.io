@@ -1,6 +1,6 @@
 # __The Darwin Lagrangian: The Exact $v^{2}$ Current–Current Term and Its $(Z\alpha)^2$ Error__
 
-----> <a href="../articles_physics/the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error.html">Full version of this article</a>
+----> <a href="../articles_physics/the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The $v^{2}$ current–current term is exact at its order — its coefficient is fixed by the charge and current densities with no freedom — and its error is $(Z\alpha)^{2}=5.3\times10^{-5}$ relative to itself, the size of the omitted $v^{4}$ terms.

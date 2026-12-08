@@ -1,5 +1,7 @@
 # __Audit: The Sextet Mass Normalisation, Option A Executed__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **A corpus-wide convention change, executed 2026-11-25 on the user's instruction ("A").** Eleven files, twenty-nine edits, build clean.
 
 ## What Was Wrong

@@ -1,5 +1,7 @@
 # __Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -39,9 +41,9 @@ What the three share: each produces the same operator list, and each produces co
 
 The hydrogen spectrum to the fine structure: the leading terms give the Bohr levels, the relativistic correction, the spin–orbit and Darwin terms, and the $j$-dependent fine structure follows — shared with the previous corner and not the achievement.
 
-The Lamb shift, $1057.845\ \mathrm{MHz}$ for $n=2$: the loop produces a $\log(m/\mu)$ that the corner's own operators carry as a coefficient, the physical prediction is independent of $\mu$, and this is the first corner in the section that can reproduce the measured splitting.
+The Lamb shift, $1.4295\times10^{-34}$ for $n=2$: the loop produces a $\log(m/\mu)$ that the corner's own operators carry as a coefficient, the physical prediction is independent of $\mu$, and this is the first corner in the section that can reproduce the measured splitting.
 
-The hyperfine splitting, $1420.405751\ \mathrm{MHz}$ for the $1s$ level: the spin–spin interaction is a tree-level operator of the corner, its precision limited by the proton's magnetic structure, a matching coefficient from the quark level and not an object of this theory.
+The hyperfine splitting, $1.9194\times10^{-34}$ for the $1s$ level: the spin–spin interaction is a tree-level operator of the corner, its precision limited by the proton's magnetic structure, a matching coefficient from the quark level and not an object of this theory.
 
 The electron's anomalous moment to twelve digits: $a_e=1.15965218059(13)\times10^{-3}$ measured, and the corner's series in $\alpha$ reproduces it to the precision of the measurement — the corner's signature, because it requires the loop and forbids the pair, the leading term being $\alpha/2\pi$. And the $1s$–$2s$ transition in hydrogen, measured to a relative $10^{-15}$ and predicted to that accuracy once the proton radius is supplied, the corner not being the limit but the radius.
 
@@ -49,7 +51,7 @@ The electron's anomalous moment to twelve digits: $a_e=1.15965218059(13)\times10
 
 No pairs, so no positronium and no $e^+e^-\to\ldots$: the positron has been integrated out, and a bound state of an electron and a positron is a state of the deleted field, so any process above $2m_e$ is outside.
 
-No running of $\alpha$ above $2m_e$: the corner has a fixed coupling and a matching scale, the logarithm that would be the running is inside $c_F$ and the other coefficients, and a process at $10\ \mathrm{GeV}$ is described not here but by the corner that integrates out the $W$.
+No running of $\alpha$ above $2m_e$: the corner has a fixed coupling and a matching scale, the logarithm that would be the running is inside $c_F$ and the other coefficients, and a process at $3.2676\times10^{-19}$ is described not here but by the corner that integrates out the $W$.
 
 The proton radius is an input and not an output: the muonic-hydrogen Lamb shift is measured to $202.37\ \mathrm{meV}$ and the theory is limited by the proton charge radius, whose two determinations — from electronic hydrogen and from muonic hydrogen — differ by about $4\%$ in the radius, and that discrepancy is the statement that the radius is a matching coefficient of a lower-energy theory. And the Uehling potential's long tail is a matching, not a derivation: the vacuum-polarisation correction is a loop of the deleted field, appearing in the corner as a contact term plus a series valid only at distances longer than $1/m$, so at distances of order $1/m$ the corner has nothing to say.
 
@@ -69,7 +71,7 @@ The reason the corner beats its own expansion parameter is the exponential: the 
 1. Taking $v/c\to0$ while keeping the loop gives NRQED, whose operators carry coefficients fixed by matching rather than new parameters.
 2. The antiparticle is integrated out and reappears inside $c_F=1+\alpha/\pi+\cdots$, which is why the Lamb shift survives here and not in the previous corner.
 3. Foldy–Wouthuysen, integrating out the antiparticle, and matching all agree on the operator list and on coefficients that are functions of $\alpha$ and $\log(m/\mu)$.
-4. The corner reproduces the Lamb shift at $1057.845\ \mathrm{MHz}$, the hyperfine splitting at $1420.405751\ \mathrm{MHz}$, $a_e$ to twelve digits and the $1s$–$2s$ transition to $10^{-15}$.
+4. The corner reproduces the Lamb shift at $1.4295\times10^{-34}$, the hyperfine splitting at $1.9194\times10^{-34}$, $a_e$ to twelve digits and the $1s$–$2s$ transition to $10^{-15}$.
 5. It has no pairs, no running above $2m_e$, and its real limitation is the proton radius, while its expansion parameter $5.3\times10^{-5}$ is beaten by the exponential $e^{-274}$.
 
 ## One-Sentence Version
@@ -80,4 +82,4 @@ Sending $v/c\to0$ without touching the loop yields NRQED, whose matched coeffici
 
 - The summary, notation table, further reading, the checks section, the boxed display's repetition in the derivation, the fine-structure operator detail, and the cross-references to the classical non-relativistic, Thomas-precession and matching articles.
 
-Kept: the claim with the full NRQED Lagrangian and the definitions of $D_0$ and $\mathbf{D}$; the earlier-corner contrast with $c_F$ and the Lamb shift; the row-by-row reduction; the deleted and surviving sets with the $c_F$ explanation; the field row and the minimal-coupling survival; all three routes with their mechanisms and the $2m$ scale; the no-new-parameters statement; all five reproductions with $1057.845\ \mathrm{MHz}$, $1420.405751\ \mathrm{MHz}$, $1.15965218059(13)\times10^{-3}$, $\alpha/2\pi$ and $10^{-15}$; all four failures with $2m_e$, $10\ \mathrm{GeV}$, $202.37\ \mathrm{meV}$ and the $4\%$ radius discrepancy and the $1/m$ distance; and the four-row error table with $e^{-274}$.
+Kept: the claim with the full NRQED Lagrangian and the definitions of $D_0$ and $\mathbf{D}$; the earlier-corner contrast with $c_F$ and the Lamb shift; the row-by-row reduction; the deleted and surviving sets with the $c_F$ explanation; the field row and the minimal-coupling survival; all three routes with their mechanisms and the $2m$ scale; the no-new-parameters statement; all five reproductions with $1.4295\times10^{-34}$, $1.9194\times10^{-34}$, $1.15965218059(13)\times10^{-3}$, $\alpha/2\pi$ and $10^{-15}$; all four failures with $2m_e$, $3.2676\times10^{-19}$, $202.37\ \mathrm{meV}$ and the $4\%$ radius discrepancy and the $1/m$ distance; and the four-row error table with $e^{-274}$.

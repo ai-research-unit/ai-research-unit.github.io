@@ -5,7 +5,7 @@
 
 **Claim.** The Proca equation $\tilde\nabla_\Phi\tilde F=4\pi^2\nu_m^2\tilde A_\Phi$ is the Euler–Lagrange equation of $S[\tilde A_\Phi]=\int d^4r\,[\frac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)-\frac12 4\pi^2\nu_m^2\langle\tilde A_\Phi\rangle_{\natural}]$, and what the variational reading adds is interpretation rather than new physics: the Lorenz condition follows from the equation instead of being imposed, one degree of freedom is removed, and the only conserved currents are energy–momentum and angular momentum, because the carrier has no central phase.
 
-**Symbols:** $\tilde A_\Phi\in\mathbb{B}_\Phi$ the anti-Hermitian potential with scalar potential $a_t^{\prime}$ and vector part $\vec A$; $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the pure-vector field strength; $\Box_\Phi$ the d'Alembertian; $\nu_m=mc/h$ the mass wave number; $\mathrm{Sc}$ the scalar part; $\mathrm{Re}$ the real part; $\natural$ the quaternion conjugate; $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the scalar divergence; $\Gamma$ a real scalar shift parameter.
+**Symbols:** $\tilde A_\Phi\in\mathbb{B}_\Phi$ the anti-Hermitian potential with scalar potential $a_t^{\prime}$ and vector part $\vec A$; $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the pure-vector field strength; $\Box_\Phi$ the d'Alembertian; $\nu_m=mc$ the mass wave number; $\mathrm{Sc}$ the scalar part; $\mathrm{Re}$ the real part; $\natural$ the quaternion conjugate; $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the scalar divergence; $\Gamma$ a real scalar shift parameter.
 
 ## The Load-Bearing Ideas
 

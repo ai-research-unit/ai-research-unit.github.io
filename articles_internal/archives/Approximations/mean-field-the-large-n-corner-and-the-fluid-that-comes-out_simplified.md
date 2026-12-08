@@ -15,13 +15,13 @@ with $\rho$ the density, $u_\mu$ the four-velocity, $p$ the pressure and $s_\mu$
 
 ### 1. One deletion and one addition
 
-The amplitude–phase split is exact and the corner's one deletion is the quantum potential: substituting $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ into the general Schrödinger-type row gives, identically and with no approximation,
+The amplitude–phase split is exact and the corner's one deletion is the quantum potential: substituting $\Xi=\sqrt\rho\,e^{iS2\pi}$ into the general Schrödinger-type row gives, identically and with no approximation,
 
 $$
-\mathcal{L}=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{h^2}{32\pi^2m}\frac{(\nabla\rho)^2}{\rho},
+\mathcal{L}=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{1}{32\pi^2m}\frac{(\nabla\rho)^2}{\rho},
 $$
 
-with $S$ the phase and $V$ the potential — and the corner deletes the second term, which is the quantum potential in its density form, $-\frac{h^2}{8\pi^2m}\frac{\nabla^2\sqrt\rho}{\sqrt\rho}$ up to a total derivative:
+with $S$ the phase and $V$ the potential — and the corner deletes the second term, which is the quantum potential in its density form, $-\frac{1}{8\pi^2m}\frac{\nabla^2\sqrt\rho}{\sqrt\rho}$ up to a total derivative:
 
 $$
 \mathcal{L}_{\mathrm{fluid}}=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\varepsilon(\rho).
@@ -39,9 +39,9 @@ with the quantised circulation $\oint\mathbf{u}\cdot d\mathbf{l}=hn/m$ the resid
 
 ### 2. The arrow: three steps, the third being the truncation
 
-Step one, the amplitude–phase split: write the field as $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$, so that $\rho$ is a density and $u_\mu=\partial_\mu S/m$ is a velocity — the substitution is exact, nothing discarded yet.
+Step one, the amplitude–phase split: write the field as $\Xi=\sqrt\rho\,e^{iS2\pi}$, so that $\rho$ is a density and $u_\mu=\partial_\mu S/m$ is a velocity — the substitution is exact, nothing discarded yet.
 
-Step two, the quantum potential: the real part of the equation produces $u_\nu\partial_\nu u_\mu=\partial_\mu\bigl(-\frac{h^2}{8\pi^2m^2}\frac{\Box\sqrt\rho}{\sqrt\rho}\bigr)$, which is Euler's equation with an extra pressure-like term — the only term not a function of $\rho$ and $u$ alone through a local equation of state, and what makes the system quantum.
+Step two, the quantum potential: the real part of the equation produces $u_\nu\partial_\nu u_\mu=\partial_\mu\bigl(-\frac{1}{8\pi^2m^2}\frac{\Box\sqrt\rho}{\sqrt\rho}\bigr)$, which is Euler's equation with an extra pressure-like term — the only term not a function of $\rho$ and $u$ alone through a local equation of state, and what makes the system quantum.
 
 Step three, the gradient expansion: the quantum potential is $\mathcal{O}(\ell^2/L^2)$, where $\ell$ is the scale over which $\rho$ varies at the level of a wavelength and $L$ the scale over which it varies macroscopically; dropping it leaves Euler's equation for a perfect fluid with the pressure supplied by the equation of state, and that drop is the corner.
 
@@ -71,7 +71,7 @@ No tunnelling: a fluid cannot cross a barrier it lacks the energy for, because t
 |---|---|---|
 | the gradient expansion | $(\ell/L)^2$ | small for a slowly varying density, and controllable |
 | the $1/N$ expansion | $1/N=1/3$ for colour | not small, and not improvable by experiment |
-| the neglected quantum potential | $\frac{h^2}{4\pi^2}\Box\sqrt\rho/(2m^2\sqrt\rho)$ | zero by construction in the corner |
+| the neglected quantum potential | $\frac{1}{4\pi^2}\Box\sqrt\rho/(2m^2\sqrt\rho)$ | zero by construction in the corner |
 
 The honest statement is that $1/N=1/3$ is not a small parameter: for QED with one species the expansion is in $1$ and there is no $N$, while for QCD with three colours it is in $1/3$ and a $30\%$ error is not an error bar but a warning — which is why the large-$N$ corner is used for *structure* (which operators are leading, which suppressed, why the meson spectrum is narrow) rather than for numbers.
 

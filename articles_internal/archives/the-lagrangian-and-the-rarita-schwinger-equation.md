@@ -12,7 +12,7 @@ What the article still does. It states the action's standard form by name; it li
 
 ## Conventions
 
-The conventions are the parent's, unchanged. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the field is a family $\tilde\Xi_{\imath}\in\mathbb{B}$ with $\mu=0,1,2,3$, each split into its two chiral parts; the gradient is $\tilde\nabla_\Phi$, its quaternion conjugate $(\tilde\nabla_\Phi)^{\natural}$, the d'Alembertian $\Box_\Phi$; $\nu_m=\frac{mc}{h}$; the sign vector of the frame is $\varepsilon=(1,-1,-1,-1)$; the fixed direction of the trace constraint is $\vec e_z$.
+The conventions are the parent's, unchanged. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the field is a family $\tilde\Xi_{\imath}\in\mathbb{B}$ with $\mu=0,1,2,3$, each split into its two chiral parts; the gradient is $\tilde\nabla_\Phi$, its quaternion conjugate $(\tilde\nabla_\Phi)^{\natural}$, the d'Alembertian $\Box_\Phi$; $\nu_m=mc$; the sign vector of the frame is $\varepsilon=(1,-1,-1,-1)$; the fixed direction of the trace constraint is $\vec e_z$.
 
 One symbol is used and not defined by this article. The literature's action is written with matrices that act on the spinor index. The parent's equation has no matrix, because the algebra's left and right multiplication supplies the action of the frame directly. Where this article names the standard action, it does so in the literature's notation and marks the matrices as unnamed, since their biquaternionic counterparts are the object the corpus has not built.
 
@@ -106,7 +106,7 @@ $$
 | $e_t=1,\ \vec e_{\imath}^{2}=-e_t$ | Basis and its squares |
 | $\tilde\Xi_{\imath}$ | Rarita–Schwinger field, four elements of $\mathbb{B}$ |
 | $\tilde\Xi_{\imath,R},\ \tilde\Xi_{\imath,L}$ | The two chiral parts of each component |
-| $\nu_m=\frac{mc}{h}$ | Mass wave number |
+| $\nu_m=mc$ | Mass wave number |
 | $\vec e_z$ | Fixed direction of the trace constraint |
 | $\varepsilon=(1,-1,-1,-1)$ | Sign vector of the frame |
 | $Ξ_{\mathrm{wfn},\imath},\ \gamma_{\imath},\ \gamma_{\imath\jmath}$ | The literature's matrices, printed low and not adopted |

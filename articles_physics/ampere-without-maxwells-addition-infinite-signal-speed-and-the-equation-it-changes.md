@@ -247,6 +247,6 @@ term that makes the equation consistent.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html). Maxwell's system in full.
 - [The Cokernel of Maxwell's Symbol](the-cokernel-of-maxwells-symbol-charge-conservation-and-the-second-condition-on-the-cone.html). Charge conservation as the condition the symbol implies.
 - [The Maxwell Sector on a Frame](the-maxwell-sector-on-a-frame.html). The field sector before the velocity collapse.
-- [The Darwin Lagrangian](the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error.html). The interaction the instantaneous potentials produce.
+- [The Darwin Lagrangian](the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error.html). The interaction the instantaneous potentials produce.
 - [The Plasma Frequency](the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have.html). The collective mode the elliptic system supports.
 - [Radiation from Accelerated Charges](radiation-from-accelerated-charges-in-biquaternionic-form.html). The $v^{3}$ term the corner omits.

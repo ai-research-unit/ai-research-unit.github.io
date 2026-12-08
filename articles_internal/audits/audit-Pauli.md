@@ -1,5 +1,7 @@
 # __Migration $axf$: Removing the Pauli Chain as a Tool, in Three Levels__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **A working instruction, not a record.** It tells an editor how to rewrite one article so that it never *uses* the Pauli chain as a tool, and then simplifies its equations in three passes: cells instead of arrays, then biquaternion objects instead of matrices.
 
 *The reason of the migration is stated elsewhere*, in `articles_physics/why-axf-matrices-instead-of-pauli-and-gamma-matrices.md`. This file does not restate that reason; it enforces it.

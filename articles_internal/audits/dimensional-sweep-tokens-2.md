@@ -1,5 +1,7 @@
 # Dimensional sweep — slice 2 (token inventory)
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 Read-only inventory of the 44 articles of sweep slice 2. Checked against *Physics Units and the Original Planck Units* (§*The Physics Dimensions*, §*The Original Planck Units: The 1899 Set*, and the object table), *Common Elements Conventions* and *Migration Shards: Step One*. No article was edited.
 
 **What counts as a real unit.** A `\mathrm{...}` token inside math whose content is a unit of measurement. A power written outside the braces belongs to the same token (`\mathrm{GeV}^{-2}` counts under `\mathrm{GeV}`); a power written inside is its own token (`\mathrm{GeV^{-2}}`). Shape A below (unit symbols written outside math, e.g. `$250$ TeV`) and shapes B–E are counted separately in §6, because they are not `\mathrm` tokens and the migration brief lists them as a separate sweep.

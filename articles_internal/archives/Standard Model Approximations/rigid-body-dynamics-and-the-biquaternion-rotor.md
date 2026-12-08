@@ -1,5 +1,7 @@
 # __Rigid-Body Dynamics and the Biquaternion Rotor__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="rigid-body-dynamics-and-the-biquaternion-rotor_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 

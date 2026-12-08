@@ -103,7 +103,7 @@ A_{\imath}(x) = \varepsilon_{\imath}(\vec p)\,\exp(-i\theta_{\mathrm{pwp}}),
 \qquad \sum_{\imath} p_{\imath}\varepsilon_{\imath} = 0,
 $$
 
-Here $\theta_{\mathrm{pwp}}:=\frac{2\pi p\cdot x}{h}=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
+Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
 with $\omega_{\vec p}=\sqrt{\vec p^2+\mu^2}$ and the invariant phase $\sum_{\imath} p_{\imath} x_{\imath}=\omega_{\vec p}r'_t/c-\vec p\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ of the series convention, the material four-wavevector being $\tilde P_{\Phi}=i\omega_{\vec p}e_t+\vec p$, with $p_t^2=-\omega_{\vec p}^2$, and its biquaternion norm $\langle\tilde P_{\Phi}\rangle_{\natural}=(\vec p^2-\omega_{\vec p}^2)e_t$, so that $N=-\langle\tilde P_{\Phi}\rangle_{\natural}$ as in the scalar companion. The Lorenz condition is the transversality condition $\sum_{\imath} p_{\imath}\varepsilon_{\imath}=0$ — the plain contraction $\omega_{\vec p}\varepsilon_0+\vec p\cdot\vec\varepsilon$ of the four components — one complex linear condition on the four components of $\varepsilon_{\imath}$, leaving three independent polarizations. These are the two transverse polarizations, with $\varepsilon_{\imath}=(0,\vec\varepsilon_T)$ and $\vec p\cdot\vec\varepsilon_T=0$, and the longitudinal one,
 
@@ -333,7 +333,7 @@ The massless limit is the limit in which the two constraints become first class,
 | $\varepsilon_{r\imath}$ ($r=1,2,3$), $\varepsilon_{\mathrm{L}\imath}$ | Transverse and longitudinal polarizations |
 | $\sum_r\varepsilon_{r\imath}\varepsilon_{r\jmath}=\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/\mu^2$ | Polarization completeness; $P^2=P$, $\mathrm{tr}P=3$, $\sum_{\jmath} P_{\imath\jmath}p_{\jmath}=0$ |
 | $a_{\mathrm{fop},r}(\vec p),a_{\mathrm{fop},r}^{\dagger}(\vec p)$ | Mode operators with $[a_{\mathrm{fop},r},a_{\mathrm{fop},s}^{\dagger}]=\delta_{rs}h^{3}\delta^{(3)}$ |
-| $:H:=\int d^3p/h^{3}\,\omega_{\vec p}\sum_ra_{\mathrm{fop},r}^{\dagger}a_{\mathrm{fop},r}$ | Normal-ordered Hamiltonian |
+| $:H:=\int d^3p\,\omega_{\vec p}\sum_ra_{\mathrm{fop},r}^{\dagger}a_{\mathrm{fop},r}$ | Normal-ordered Hamiltonian |
 | $D_{\imath\jmath}(p)=-i(\delta_{\imath\jmath}+p_{\imath} p_{\jmath}/\mu^{2})/(N+\mu^{2}-i\epsilon)$ | Proca propagator; residue is the polarization projector |
 | $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | Pairing formula |
 

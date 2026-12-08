@@ -1,5 +1,7 @@
 # Audit: the sector glyphs $\Phi$ and $\Psi$
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *What this file is.* The reservation of the two sector letters, the sites that break it, the glyph each site takes, and the order in which the sites are repaired. It is a measurement and a plan, not a rule: where a count disagrees with the conventions articles, the count is evidence and the rule is a claim.
 
 *How the counts are made.* One site is one occurrence inside a math span. Prose is not counted, and a token inside `\mathrm{…}`, `\text{…}` and their kin is not counted. Each occurrence is filed by position: **subscript**, where the letter labels a carrier read on that sector; **base**, where it stands on its own; **lowercase**, which is a site wherever it stands. The scanner is `_reserve/py/audit-phi-psi.py`; the repair tool is `_reserve/py/fix-phi-psi.py`.

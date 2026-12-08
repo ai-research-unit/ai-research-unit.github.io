@@ -27,7 +27,7 @@ Above VR the phase supplies three candidate lengths and only one of them is a sc
 
 | length | value above VR | what it can serve as |
 |---|---|---|
-| the Compton wavelength of the scalar | $5.0\times10^{-21}\ \mathrm{m}$ at $M_{\mathrm{VR}}$ | the only intrinsic scale the phase has |
+| the Compton wavelength of the scalar | $1.2341\times10^{14}$ at $M_{\mathrm{VR}}$ | the only intrinsic scale the phase has |
 | the scale of a scalar configuration | none named | nothing: the phase has no soliton |
 | the separation of two particles | the process's | a scattering length, and hence a process statement |
 
@@ -38,7 +38,7 @@ The consequence is stated once and used below: the corner above VR has an intrin
 The phase, and the transport, in the form the corpus writes them.
 
 $$
-\Xi(x)\;\sim\;\frac{1}{\sqrt{\lvert\mathbf p\rvert}}\exp\!\Bigl(\frac{2\pi\,i}{h}\int\mathbf p\cdot d\mathbf x\Bigr),
+\Xi(x)\;\sim\;\frac{1}{\sqrt{\lvert\mathbf p\rvert}}\exp\!\Bigl(2\pi\,i\int\mathbf p\cdot d\mathbf x\Bigr),
 \qquad
 \partial_{\imath}\bigl(\lvert\Xi\rvert^{2}\partial^{\imath}S\bigr)=0 .
 $$
@@ -83,10 +83,10 @@ $$
 \varepsilon=\frac{\lambda\lvert\partial^{2}S\rvert}{\lvert\partial S\rvert^{2}}=\frac{\lambda}{L},
 $$
 
-and $L$ is the quantity the phase does not fix. For a massive scalar whose only scale is its own Compton wavelength, $L=\frac{h}{2\pi mc}$ and
+and $L$ is the quantity the phase does not fix. For a massive scalar whose only scale is its own Compton wavelength, $L=\frac{1}{2\pi mc}$ and
 
 $$
-\varepsilon=\frac{2\pi\lambda\,m c}{h}=\frac{mc}{p}=\frac{1}{\gamma\beta},
+\varepsilon=2\pi\lambda\,m c=\frac{mc}{p}=\frac{1}{\gamma\beta},
 $$
 
 which is the inverse of the velocity coordinate. So for the scalars the corner's error bar is the non-relativistic expansion's error bar, read backwards: the corner is good when the scalar is fast, and the velocity corner is good when it is slow. The two are not independent, and a reader who quotes both as separate errors has counted one number twice.

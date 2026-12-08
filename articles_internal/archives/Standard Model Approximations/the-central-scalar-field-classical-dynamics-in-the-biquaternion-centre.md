@@ -134,7 +134,7 @@ $$
 The operator $\Delta_\Phi-(\nu_m)^{2}$ is the inverse of a screened Poisson operator, and its Green's function decays exponentially:
 
 $$
-G_{\imath}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=\frac{\exp(-r/h/(mc))}{8\pi \pi r}, \qquad
+G_{\imath}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=\frac{\exp(-r/(mc))}{8\pi \pi r}, \qquad
 \left(\Delta_\Phi-(2\pi\nu_m)^{2}\right)G_{\imath}=-\delta^{(3)}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z) ,
 $$
 
@@ -147,9 +147,9 @@ with $r=|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|$. The scale $\frac{1}{2\pi\n
 Let the source be a point of strength $Ϙ$ at the origin, $\rho(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=Ϙ\,\delta^{(3)}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$. The static field is
 
 $$
-\boxed{\ \xi(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=gQ\,G_{\imath}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=\frac{gQ\,\exp(-r/h/(mc))}{8\pi \pi r}\ },
+\boxed{\ \xi(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=gQ\,G_{\imath}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=\frac{gQ\,\exp(-r/(mc))}{8\pi \pi r}\ },
 \qquad\text{that is}\qquad
-\tilde{Ξ}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=\frac{gQ\,\exp(-r/h/(mc))}{8\pi \pi r}\,e_t ,
+\tilde{Ξ}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=\frac{gQ\,\exp(-r/(mc))}{8\pi \pi r}\,e_t ,
 $$
 
 the **Yukawa field**. In the massless limit,
@@ -215,7 +215,7 @@ The divergence is the classical self-energy of the point-source idealization and
 Let a test source of coupling $g_{\mathrm t}$ and unit strength be placed in the field of the point source. The interaction Lagrangian of the test source is $g_{\mathrm t}\rho_2\,\xi$ with $\rho_2$ its density, so its potential energy in the field is
 
 $$
-\boxed{\ E(r)=-g_{\mathrm t}\,\xi(r)=-\frac{g\,g_{\mathrm t}Ϙ\,\exp(-r/h/(mc))}{8\pi \pi r}=-\frac{\kappa\,\exp(-r/h/(mc))}{2\pi r}\ },
+\boxed{\ E(r)=-g_{\mathrm t}\,\xi(r)=-\frac{g\,g_{\mathrm t}Ϙ\,\exp(-r/(mc))}{8\pi \pi r}=-\frac{\kappa\,\exp(-r/(mc))}{2\pi r}\ },
 \qquad \kappa=\frac{g\,g_{\mathrm t}Ϙ}{4\pi}>0 ,
 $$
 
@@ -349,7 +349,7 @@ has the field equation $(\Box_\Phi-(2\pi\nu_m)^{2})\tilde{Ξ}=-g\rho\,e_t$, with
 A static point source of strength $Ϙ$ produces the Yukawa field
 
 $$
-\tilde{Ξ}=\frac{gQ\,\exp(-r/h/(mc))}{8\pi \pi r}\,e_t,
+\tilde{Ξ}=\frac{gQ\,\exp(-r/(mc))}{8\pi \pi r}\,e_t,
 \qquad\text{whose massless limit is}\qquad
 \tilde{Ξ}=\frac{gQ}{4\pi r}\,e_t .
 $$
@@ -359,7 +359,7 @@ The static field's energy density is $T_{tt}=\tfrac12(\vec\nabla_\Phi\xi)^2+\tfr
 A test source of coupling $g_{\mathrm t}$ has the central potential energy
 
 $$
-E(r)=-\frac{\kappa \exp(-r/h/(mc))}{2\pi r}, \qquad \kappa=\frac{g\,g_{\mathrm t}Ϙ}{4\pi}>0,
+E(r)=-\frac{\kappa \exp(-r/(mc))}{2\pi r}, \qquad \kappa=\frac{g\,g_{\mathrm t}Ϙ}{4\pi}>0,
 $$
 
 whose massless limit $E=-\kappa/r$ is exactly the inverse-square central potential of the sibling article *The Relativistic Central Force Problem in Biquaternionic Form*. The force is central because the field's value space is the rotationally invariant subspace, so $[\vec r,\vec F]=0$, the angular momentum $\vec L=\tfrac12[\vec r,\vec p]$ is conserved, and the orbit is the precessing conic of that article in the massless case.

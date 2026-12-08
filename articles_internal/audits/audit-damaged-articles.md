@@ -1,5 +1,7 @@
 # __Repairing the Overbolded Articles: The Five Operations, the Bold That Stays, and the Hundred and Thirty-One Files__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Planned and measured, not executed.** The damage is counted and the files are listed in §8; no article has been repaired. The numbers: 131 files, 611 874 words, 10 604 bold spans.
 
 *What the file is for.* It repairs one fault, proliferation of bold, without touching the physics. It fixes what earns bold, the five operations that remove the rest, the order of the batch, and the eleven checks that accept a repaired file.

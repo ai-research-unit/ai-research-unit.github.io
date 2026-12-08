@@ -18,12 +18,12 @@ The equation. The coupled Klein–Gordon equation is the free one with covariant
 $$
 (\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi,
 \qquad
-\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{iϙ}{h}\tilde A_\Phi,
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+iϙ\tilde A_\Phi,
 \qquad
 \tilde A_\Phi=i\,a'_t\,e_t+\vec A,
 $$
 
-with $a'_t$ and $\vec A$ real, so that $\tilde A_\Phi$ is an element of the material sector $\mathbb{B}_\Phi$ and its four coefficients are the scalar and the vector potential. The connection is central per component in the abelian case, which is the fact the whole article turns on: $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ is a central operator, it commutes with the complete polar decomposition, and it adds one scalar to each bracket of the logarithmic derivative without disturbing the bracket's type.
+with $a'_t$ and $\vec A$ real, so that $\tilde A_\Phi$ is an element of the material sector $\mathbb{B}_\Phi$ and its four coefficients are the scalar and the vector potential. The connection is central per component in the abelian case, which is the fact the whole article turns on: $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ is a central operator, it commutes with the complete polar decomposition, and it adds one scalar to each bracket of the logarithmic derivative without disturbing the bracket's type.
 
 Three things are established.
 
@@ -37,7 +37,7 @@ What is not here. No new solution, no new prediction, no new particle. The artic
 
 Position in the block. This article is the charged companion of [The Spin-Zero Fluid](the-spin-zero-fluid.html). Its siblings are [The Charged Spin-Half Fluid](the-charged-spin-half-fluid-charge-couples-to-the-lorentz-force-spin-does-not.html) and [The Charged Spin-One Fluid](../../../articles_internal/archives/Charged-Proca/the-charged-spin-one-fluid.html), and the three are compared side by side in §*The Three Charged Fluids*. The free article's own table of the three free fluids is in that article and in the two free companions, and the present table is its charged counterpart.
 
-Conventions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $^{*}$ is Hermitian conjugation and $^{\natural}$ quaternion conjugation; $\mathrm{Sc}$ is the coefficient of $e_t$. The material time is $r'_t=c\,t'$, the d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$, and $\nu_m=\frac{mc}{h}$. The connection is $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ and $\vec A$ real, the coupling is $ϙ$, the action is $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$, and $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout.
+Conventions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $^{*}$ is Hermitian conjugation and $^{\natural}$ quaternion conjugation; $\mathrm{Sc}$ is the coefficient of $e_t$. The material time is $r'_t=c\,t'$, the d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$, and $\nu_m=mc$. The connection is $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ and $\vec A$ real, the coupling is $ϙ$, the action is $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, and $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout.
 
 ## The Bracket the Connection Reaches
 
@@ -46,7 +46,7 @@ The coupling enters the logarithmic derivative as one added central element, and
 $$
 \tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi
 =\frac{1}{2}\frac{\partial\ln\rho_{\mathrm{num}}}{\partial R_{\imath}}
-+i\Bigl(\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}+\frac{2\pi ϙ}{h}A_{\imath}\Bigr)
++i\Bigl(\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}+2\pi ϙA_{\imath}\Bigr)
 +\tilde u_{\mathrm r}^{-1}\Bigl(\tilde U_{\Psi,\mathrm b}^{-1}\frac{\partial\tilde U_{\Psi,\mathrm b}}{\partial R_{\imath}}\Bigr)\tilde u_{\mathrm r}
 +\tilde u_{\mathrm r}^{-1}\frac{\partial\tilde u_{\mathrm r}}{\partial R_{\imath}},
 $$
@@ -56,7 +56,7 @@ and the four terms are the free article's four brackets with the connection's sh
 | bracket | type | the connection's share |
 | --- | --- | --- |
 | $\tfrac12\partial_{\imath}\ln \varrho^{2}$ | real central scalar | none |
-| $i\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi iϙ}{h}A_{\imath}$ | central imaginary, with a real part | the whole slot |
+| $i\partial_{\imath}\theta_{\mathrm{pha}}+2\pi iϙA_{\imath}$ | central imaginary, with a real part | the whole slot |
 | $\tilde u_{\mathrm r}^{-1}(\tilde U_{\Psi,\mathrm b}^{-1}\partial_{\imath}\tilde U_{\Psi,\mathrm b})\tilde u_{\mathrm r}$ | Hermitian | none |
 | $\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}$ | real vector part | none |
 
@@ -70,7 +70,7 @@ $$
 \tilde P_\Phi=i\frac{E}{c}e_t+\vec p,
 $$
 
-with $E=-\frac{h}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ and $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$ the free readings. Slot by slot the shift is $E\mapsto E+ϙc\,a'_t$ and $\vec p\mapsto\vec p-q\vec A$ — one substitution in one element, with the two signs the metric's and not a convention.
+with $E=-\frac{1}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ and $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ the free readings. Slot by slot the shift is $E\mapsto E+ϙc\,a'_t$ and $\vec p\mapsto\vec p-q\vec A$ — one substitution in one element, with the two signs the metric's and not a convention.
 
 The one-line reason, and the reason it matters for the fluid. A central connection acts on the word as a whole, so it can move the phase and cannot reach inside the product $e^{i\theta_{\mathrm{pha}}}\varepsilon$ to change the branch. **The branch $\varepsilon$ is untouched by the coupling**, and that is the first of the article's negative results: the charge does not repair the sign of the charge density.
 
@@ -84,7 +84,7 @@ c\,\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}}{m}\bigl(E+ϙc\,a'_t\bigr),
 \gamma=-\frac{1}{c}\,V^{t},
 $$
 
-and the bracket is invariant under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+\frac{2\pi ϙ\Lambda}{h}$, $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$, because the two shifts cancel inside it. The free current was not invariant and the coupling repairs that; the repair is a cancellation inside one bracket, where the element form's is a cancellation between two terms of a bilinear.
+and the bracket is invariant under $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\pi ϙ\Lambda$, $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$, because the two shifts cancel inside it. The free current was not invariant and the coupling repairs that; the repair is a cancellation inside one bracket, where the element form's is a cancellation between two terms of a bilinear.
 
 The velocity is the mechanical one and it is the only velocity the fluid has. Write
 
@@ -147,7 +147,7 @@ $$
 =h\,n+ϙ\,\digamma_{\mathrm{flx}},
 $$
 
-the first term because $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$ is a gradient and the phase's single valuedness makes its circulation an integer multiple of $h$, the second because the circulation of the vector potential is the magnetic flux through any surface the loop bounds.
+the first term because $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ is a gradient and the phase's single valuedness makes its circulation an integer multiple of $h$, the second because the circulation of the vector potential is the magnetic flux through any surface the loop bounds.
 
 The canonical quantisation is untouched and the mechanical one is shifted. [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html) proves that a loop linking a nodal line carries $\oint\vec p\cdot\mathrm{d}\vec l=h n$, and that the circulation of $\vec p/m$ is $hn/m$. That statement is unchanged, because it is a statement about the angle and the nodes and neither the coupling nor the connection enters it. What the coupling changes is the fluid's circulation, and it changes it by the flux: $\omega=ϙF/m$, so the loop integral of the velocity is $h n/m+ϙ\digamma_{\mathrm{flx}}/m$.
 
@@ -190,7 +190,7 @@ was verified to hold in both slots with no residual term. Each of the three term
 
 The Lorentz force is a force and not a stress, and that is the structural statement. A flow whose only force is a gradient has no transverse force and therefore generates no vorticity; the free article says exactly this, and it is why the free scalar fluid cannot rotate. The coupling adds a transverse force without adding a stress, because the field is external: the quantum stress is computed from $\varrho$ and its derivatives, the connection does not enter it, and the field's own stress belongs to the field. So the charged scalar fluid has a prescribed vorticity, a transverse force, and still one stress.
 
-The quantum potential is untouched, and the reason is worth stating. $Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ depends on the amplitude and its second derivatives. The coupling shifts the momentum and not the amplitude; the amplitude equation is the mass shell with the mechanical momentum and the same curvature term. So the third-order character of the force survives, and with it the free article's "no equation of state", which this article does not restate because nothing in it moves.
+The quantum potential is untouched, and the reason is worth stating. $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ depends on the amplitude and its second derivatives. The coupling shifts the momentum and not the amplitude; the amplitude equation is the mass shell with the mechanical momentum and the same curvature term. So the third-order character of the force survives, and with it the free article's "no equation of state", which this article does not restate because nothing in it moves.
 
 ## The Sign, the Threshold and the Klein Paradox
 
@@ -210,7 +210,7 @@ $$
 
 and the third member is not a condition on the flow alone: the flow and the connection are one datum, and neither determines the other. That is what the coupling does to the correspondence, and it is a change of the domain and not of the strength of either arrow.
 
-The two arrows are still of different strengths, and the asymmetry is now a quotient. The field gives a density, an action and a mechanical momentum, exactly and with no conditions. The reverse direction takes a positive density, an action and a connection and returns $\tilde\Xi=\varrho e^{\frac{2\pi iS_{\tilde\Xi}}{h}}\varepsilon$, but two triples differing by a local transformation give the same field. **The map is well defined on orbits and not on triples**, and the free article's bijection on the $N$-regular set is the $ϙ=0$ slice of a bijection on orbits. Nothing is lost and nothing is gained: the count of the field's data is unchanged, because the connection was never the field's datum.
+The two arrows are still of different strengths, and the asymmetry is now a quotient. The field gives a density, an action and a mechanical momentum, exactly and with no conditions. The reverse direction takes a positive density, an action and a connection and returns $\tilde\Xi=\varrho e^{2\pi iS_{\tilde\Xi}}\varepsilon$, but two triples differing by a local transformation give the same field. **The map is well defined on orbits and not on triples**, and the free article's bijection on the $N$-regular set is the $ϙ=0$ slice of a bijection on orbits. Nothing is lost and nothing is gained: the count of the field's data is unchanged, because the connection was never the field's datum.
 
 A reader's objection, and the answer. The objection is that the mechanical velocity is defined as the canonical one plus the potential, so "the vorticity is the field strength" is a definition and not a result. The objection is right about the definition and wrong about the content: what the display fixes is that the fluid's vorticity is *not an independent variable*, and that is a statement about the fluid and not about the letters. A free fluid could have had a vorticity of its own and did not; this one has the field's and cannot have another.
 
@@ -261,7 +261,7 @@ The correspondence still has three steps, and the charge changes the second. The
 
 The forward arrow is unchanged and exact. Any nowhere-zero solution of the coupled equation gives a positive density, an action and a mechanical momentum, by the polar substitution, and the substitution is a bijection on the $N$-regular set. The connection is a datum of the equation and not of the solution, so it costs the arrow nothing.
 
-The reverse arrow now takes three data and returns one field. Given $(\rho_{\mathrm{num}},S_{\tilde\Xi},A)$ with $\rho_{\mathrm{num}}>0$, the field is $\varrho e^{\frac{2\pi iS_{\tilde\Xi}}{h}}\varepsilon$, and it solves the coupled equation iff the pair of §*The Force* and §*The Vorticity* holds. The extra structure is therefore no longer a constitutive law internal to the fluid; it is a connection external to it, and the classical object it names is a charged fluid with a prescribed field.
+The reverse arrow now takes three data and returns one field. Given $(\rho_{\mathrm{num}},S_{\tilde\Xi},A)$ with $\rho_{\mathrm{num}}>0$, the field is $\varrho e^{2\pi iS_{\tilde\Xi}}\varepsilon$, and it solves the coupled equation iff the pair of §*The Force* and §*The Vorticity* holds. The extra structure is therefore no longer a constitutive law internal to the fluid; it is a connection external to it, and the classical object it names is a charged fluid with a prescribed field.
 
 | | the word's data | what the reverse map needs beyond it | the medium it makes |
 | --- | --- | --- | --- |
@@ -285,7 +285,7 @@ Not claimed. It is not claimed that the charged fluid has a vorticity dynamics: 
 
 ## Summary
 
-The charged Klein–Gordon equation is $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ with $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi iϙ}{h}\tilde A_\Phi$, and the word is the free article's $\varrho e^{i\theta_{\mathrm{pha}}}\varepsilon$ substituted into it.
+The charged Klein–Gordon equation is $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ with $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$, and the word is the free article's $\varrho e^{i\theta_{\mathrm{pha}}}\varepsilon$ substituted into it.
 
 The connection is central per component, so it merges with the scale and the phase brackets and cannot reach the branch. On the central field the kinematics is therefore exactly a shift of the phase rate, and the shift is the classical substitution in one element: $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$.
 
@@ -306,18 +306,18 @@ The charge-sign boundary moves with the potential at $|ϙca'_t|=|E|$ and is inva
 | $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ | The phase coordinate; moves under a local transformation |
 | $\varepsilon$ | The branch; untouched by the connection |
 | $\tilde A_\Phi=i a'_t e_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$ | The connection; $a'_t$ and $\vec A$ real, so $\tilde A_\Phi\in\mathbb{B}_\Phi$ |
-| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ | The covariant derivative; central per component |
+| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | The covariant derivative; central per component |
 | $ϙ$ | The coupling |
-| $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ | The action |
-| $\tilde P_\Phi=i\frac{E}{c}e_t+\vec p$ | The canonical momentum; $E=-\frac{h}{2\pi} c\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$ |
+| $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The action |
+| $\tilde P_\Phi=i\frac{E}{c}e_t+\vec p$ | The canonical momentum; $E=-\frac{1}{2\pi} c\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ |
 | $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$ | The mechanical momentum; invariant |
 | $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ | The four-velocity; $\tilde V_\Phi\tilde V_\Phi^{\natural}=-c^{2}-2Q_{\mathrm{qnt}}/m$ |
 | $\rho_{\mathrm{chg}}$ | The conserved density; $c\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}(E+ϙca'_t)/m$ |
 | $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ | The field strength; $\det F$ is $(\vec E\cdot\vec B)^{2}$ up to a factor |
 | $\omega_{\imath\jmath}$ | The vorticity; $\omega=ϙF/m$ |
 | $\digamma_{\mathrm{flx}}$ | The flux through a loop; $\oint\vec A\cdot\mathrm{d}\vec l$ |
-| $Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential; untouched by the coupling |
-| $\nu_m=\frac{mc}{h}$ | The mass wave number |
+| $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential; untouched by the coupling |
+| $\nu_m=mc$ | The mass wave number |
 
 ## Further Reading
 

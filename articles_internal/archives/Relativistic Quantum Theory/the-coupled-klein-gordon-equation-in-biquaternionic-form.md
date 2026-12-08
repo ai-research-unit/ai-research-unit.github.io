@@ -14,21 +14,21 @@ $$
 \qquad
 \Box_{\mathrm{gco},\Phi}=\sum_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2},
 \qquad
-\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+\frac{i\,ϙ}{h}A_{\imath},
+\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+i\,ϙA_{\imath},
 $$
 
-with $\tilde\Xi\in\mathbb{B}$ the field, $\tilde A_\Phi=\sum_{\imath} A_{\imath} e_{\imath}$ the connection of the Maxwell article restricted to its material sector, $ϙ$ the coupling, $\nu_m=\frac{mc}{h}$, and the sum over the four gradient components in the corpus's convention of *Operator and Calculus Conventions*. The operator is the one the free equation uses with $\partial_{\imath}$ replaced by $\tilde\nabla_{\mathrm{gco},\Phi,\imath}$, slot by slot; that is the whole prescription, and §*The Field Equation and the Carrier* shows what it produces.
+with $\tilde\Xi\in\mathbb{B}$ the field, $\tilde A_\Phi=\sum_{\imath} A_{\imath} e_{\imath}$ the connection of the Maxwell article restricted to its material sector, $ϙ$ the coupling, $\nu_m=mc$, and the sum over the four gradient components in the corpus's convention of *Operator and Calculus Conventions*. The operator is the one the free equation uses with $\partial_{\imath}$ replaced by $\tilde\nabla_{\mathrm{gco},\Phi,\imath}$, slot by slot; that is the whole prescription, and §*The Field Equation and the Carrier* shows what it produces.
 
 **Four findings, and the second is the reason the article exists.**
 
-*First, the coupling is one rule and not four.* The connection is one element of $\mathbb{B}_\Phi$ with central scalar coefficients, so $\frac{2\pi i\,ϙ}{h}$ times it is a central scalar in every slot and the covariant derivative is a central operator. There is no ordering question, no commutator to compute, and no choice of relative sign between the scalar and the vector potentials: the four substitutions are the four slots of one element (§*The Coupling Prescription*).
+*First, the coupling is one rule and not four.* The connection is one element of $\mathbb{B}_\Phi$ with central scalar coefficients, so $2\pi i\,ϙ$ times it is a central scalar in every slot and the covariant derivative is a central operator. There is no ordering question, no commutator to compute, and no choice of relative sign between the scalar and the vector potentials: the four substitutions are the four slots of one element (§*The Coupling Prescription*).
 
 *Second, the free case hides an ambiguity that the connection exposes.* In the free theory the algebra's own second-order operator $\tilde\nabla_\Phi^{\natural}\tilde\nabla_\Phi$ and the scalar d'Alembertian $\sum_{\imath}\partial_{\imath}^{2}$ agree identically, so the free Klein–Gordon equation has two writings that cannot be told apart. With the connection they differ, and the difference is the field strength:
 
 $$
 (\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}(\xi e_t)
 =\Big(\sum_{\imath} \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}\xi\Big)e_t
-+\frac{2\pi i\,ϙ}{h}\,\xi\,\tilde F .
++2\pi i\,ϙ\,\xi\,\tilde F .
 $$
 
 The second term is a pure vector, so a central field cannot satisfy the covariant second-order equation in a region of nonzero curvature; and the *component* equation $\Box_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$, which is the one the action produces and the one this article adopts, differs from it by exactly that term (§*The Covariant Square and What It Forbids*, §*The Two Coupled Equations*).
@@ -44,8 +44,8 @@ The second term is a pure vector, so a central field cannot satisfy the covarian
 **The operator.** Minimal coupling replaces the four-gradient by the covariant derivative,
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_\Phi
-=\sum_{\imath} e_{\imath}\Big(\partial_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath}\Big),
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi
+=\sum_{\imath} e_{\imath}\Big(\partial_{\imath}+2\pi i\,ϙA_{\imath}\Big),
 $$
 
 and the second equality is the reason nothing has to be chosen. The connection's coefficients $A_{\imath}$ are complex scalars — central — so they pass through the invertibles, and the sum over the four slots of one element is the sum over four scalar operators. The covariant derivative is therefore an operator with central coefficients, and the algebra's non-commutativity never enters at this order.
@@ -53,7 +53,7 @@ and the second equality is the reason nothing has to be chosen. The connection's
 **The conjugate.** The second-order operator uses the quaternion conjugate of the gradient, $(\tilde\nabla_\Phi)^{\natural}$, and the corresponding covariant operator is
 
 $$
-(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=(\tilde\nabla_\Phi)^{\natural}+\frac{2\pi i\,ϙ}{h}\tilde A_\Phi^{\natural}
+(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=(\tilde\nabla_\Phi)^{\natural}+2\pi i\,ϙ\tilde A_\Phi^{\natural}
 =e_t\tilde\nabla_{\mathrm{gco},\Phi,t}-\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,k},
 $$
 
@@ -64,7 +64,7 @@ the conjugation applied to the units and not to the connection's coefficients, w
 **The two potentials are the two slots of one element.** For a material connection $\tilde A_\Phi=i\,a'_t\,e_t+\vec A$ with $a'_t$ and $\vec A$ real, the temporal coefficient is imaginary and the three spatial coefficients are real. So
 
 $$
-\frac{2\pi i\,ϙ}{h}\tilde A_\Phi=-\frac{2\pi ϙ}{h}a'_t\,e_t+\frac{2\pi i\,ϙ}{h}\vec A ,
+2\pi i\,ϙ\tilde A_\Phi=-2\pi ϙa'_t\,e_t+2\pi i\,ϙ\vec A ,
 $$
 
 a real central number in the temporal slot and imaginary central numbers in the spatial ones. The sign difference is not a convention of this article: it is the metric, and it is the same sign difference that appears in the Proca companion's four-momentum shift. The article records it once here and uses it in §*The Field Equation and the Carrier*.
@@ -76,7 +76,7 @@ a real central number in the temporal slot and imaginary central numbers in the 
 **The transformation.** Let $\Lambda$ be a real scalar function and set
 
 $$
-\tilde\Xi\mapsto e^{\frac{2\pi i\,ϙ\Lambda}{h}}\,\tilde\Xi,
+\tilde\Xi\mapsto e^{2\pi i\,ϙ\Lambda}\,\tilde\Xi,
 \qquad
 \tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda,
 \qquad\text{that is}\qquad
@@ -85,12 +85,12 @@ $$
 
 The field's factor is a central unit, so it multiplies the field on either side and the transformation is the localization of the centre's $\mathrm{U}(1)$ — the minimal coupling article's construction, applied to a scalar.
 
-**The first derivative is covariant, exactly.** With $D_{\imath}:=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ and the primed connection,
+**The first derivative is covariant, exactly.** With $D_{\imath}:=\partial_{\imath}+2\pi iϙA_{\imath}$ and the primed connection,
 
 $$
-D_{\imath}'\big(e^{\frac{2\pi i\,ϙ\Lambda}{h}}\tilde\Xi\big)
-=e^{\frac{2\pi i\,ϙ\Lambda}{h}}\Big(\partial_{\imath}+\frac{2\pi i\,ϙ}{h}\partial_{\imath}\Lambda+\frac{2\pi i\,ϙ}{h}A_{\imath}-\frac{2\pi i\,ϙ}{h}\partial_{\imath}\Lambda\Big)\tilde\Xi
-=e^{\frac{2\pi i\,ϙ\Lambda}{h}}D_{\imath}\tilde\Xi .
+D_{\imath}'\big(e^{2\pi i\,ϙ\Lambda}\tilde\Xi\big)
+=e^{2\pi i\,ϙ\Lambda}\Big(\partial_{\imath}+2\pi i\,ϙ\partial_{\imath}\Lambda+2\pi i\,ϙA_{\imath}-2\pi i\,ϙ\partial_{\imath}\Lambda\Big)\tilde\Xi
+=e^{2\pi i\,ϙ\Lambda}D_{\imath}\tilde\Xi .
 $$
 
 The two $\partial_{\imath}\Lambda$ terms cancel because one comes from the derivative of the unit and the other from the transformation of the connection; nothing else in the computation can cancel them, and that is why the connection's transformation law is forced rather than chosen. The identity is exact and holds for a general element, not only for a central one, because the unit and the coefficients are central.
@@ -98,14 +98,14 @@ The two $\partial_{\imath}\Lambda$ terms cancel because one comes from the deriv
 **The second derivative is covariant, and the field strength is the reason.** Applying $D_{\imath}'$ once more,
 
 $$
-D_{\imath}'D_{\imath}'\big(e^{\frac{2\pi i\,ϙ\Lambda}{h}}\tilde\Xi\big)
-=e^{\frac{2\pi i\,ϙ\Lambda}{h}}D_{\imath} D_{\imath}\tilde\Xi ,
+D_{\imath}'D_{\imath}'\big(e^{2\pi i\,ϙ\Lambda}\tilde\Xi\big)
+=e^{2\pi i\,ϙ\Lambda}D_{\imath} D_{\imath}\tilde\Xi ,
 $$
 
 because the two derivatives act on the same central unit and the cancellation of the gradients repeats slot by slot. So $\Box_{\mathrm{gco},\Phi}$ is covariant, the mass term is invariant (two factors, opposite phases, both central), and the coupled equation is covariant. The commutator of two covariant derivatives is the curvature,
 
 $$
-\big[D_{\imath},D_{\jmath}\big]=\frac{2\pi i\,ϙ}{h}\Big(\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}\Big)=\frac{2\pi i\,ϙ}{h}F_{\imath\jmath},
+\big[D_{\imath},D_{\jmath}\big]=2\pi i\,ϙ\Big(\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}\Big)=2\pi i\,ϙF_{\imath\jmath},
 $$
 
 a multiplication by a scalar multiple of the identity, which is the abelian statement that the field strength carries no matrix.
@@ -120,12 +120,12 @@ $$
 \boxed{\;
 (\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}(\xi e_t)
 =\Big(\sum_{\imath} \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}\xi\Big)e_t
-+\frac{2\pi i\,ϙ}{h}\,\xi\,\tilde F\;}
++2\pi i\,ϙ\,\xi\,\tilde F\;}
 $$
 
 with $\tilde F=\mathrm{Vect}\big((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\big)$ the field strength of the covariant-derivative article. The first term is central and is the scalar d'Alembertian with the connection in every slot; the second is a pure vector, and it is the curvature.
 
-**Why the second term is where it is.** The composition $\sum_{\imath\jmath}e_{\imath}^{\natural}e_{\jmath} D_{\imath} D_{\jmath}$ has a diagonal part, which is $\sum_{\imath} D_{\imath}^{2}$ because $e_{\imath}^{\natural}e_{\imath}=e_t$ for every $\mu$, and an off-diagonal part. In the free case the off-diagonal part cancels pairwise, because $\partial_{\imath}\partial_{\jmath}$ is symmetric and $e_{\imath}^{\natural}e_{\jmath}$ is antisymmetric in the pair. With the connection the derivatives no longer commute, the symmetric part still cancels and the antisymmetric part does not: what survives is the commutator, and the commutator is $F_{\imath\jmath}$. The surviving sum is $\sum_{\imath<\jmath}e_{\imath}^{\natural}e_{\jmath}\,[D_{\imath},D_{\jmath}]$, and for a material connection it collapses to the one element $\frac{2\pi iϙ}{h}\tilde F$.
+**Why the second term is where it is.** The composition $\sum_{\imath\jmath}e_{\imath}^{\natural}e_{\jmath} D_{\imath} D_{\jmath}$ has a diagonal part, which is $\sum_{\imath} D_{\imath}^{2}$ because $e_{\imath}^{\natural}e_{\imath}=e_t$ for every $\mu$, and an off-diagonal part. In the free case the off-diagonal part cancels pairwise, because $\partial_{\imath}\partial_{\jmath}$ is symmetric and $e_{\imath}^{\natural}e_{\jmath}$ is antisymmetric in the pair. With the connection the derivatives no longer commute, the symmetric part still cancels and the antisymmetric part does not: what survives is the commutator, and the commutator is $F_{\imath\jmath}$. The surviving sum is $\sum_{\imath<\jmath}e_{\imath}^{\natural}e_{\jmath}\,[D_{\imath},D_{\jmath}]$, and for a material connection it collapses to the one element $2\pi iϙ\tilde F$.
 
 **The consequence, stated as a prohibition.** Multiply the identity by $\xi^{-1}$ and read the two sides. The kinetic and mass terms of the covariant equation $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ are central, so the vector part must vanish, and it does so only where $\tilde F\,\xi=0$. Since $\xi\ne0$ wherever the field is regular, the statement is
 
@@ -144,7 +144,7 @@ No central field is a solution of the covariant square's equation in a region of
 
 *Let the field leave the centre.* Keep the full equation in $\mathbb{B}$ and let the field acquire vector components. Then the equation is consistent and covariant, and its four coefficients are coupled by $\tilde F$: the curvature term is pure vector, so it converts a scalar coefficient into vector coefficients and the reverse. That theory is not the standard one, because the standard charged scalar has one component and no curvature coupling.
 
-**The check.** The identity was verified on a periodic lattice of $16^4$ points with a band-limited field and a periodic connection, in three configurations. With a constant connection — a pure gradient — the residual's vector part after subtracting the scalar equation is $5\times10^{-15}$ of the field, which is machine zero. With a constant field strength of magnitude $0.7$ in units of $ϙ$, with $2\pi\nu_m=1.3$, the scalar part of the residual equals $(\sum_{\imath} D_{\imath}^{2}-\nu_m^{2})\xi$ to $0.0$ and the vector part is nonzero and equal to $\frac{2\pi iϙ}{h}\xi\tilde F$ to $4\times10^{-15}$; the measured coefficient at a sampled point is $0.21+0.48i$ against a predicted $0.21+0.48i$. With a purely electric connection varying in space, the vector part appears along the direction of the electric field and nowhere else, again to $5\times10^{-15}$. The identity is exact and the numerical work only locates the terms.
+**The check.** The identity was verified on a periodic lattice of $16^4$ points with a band-limited field and a periodic connection, in three configurations. With a constant connection — a pure gradient — the residual's vector part after subtracting the scalar equation is $5\times10^{-15}$ of the field, which is machine zero. With a constant field strength of magnitude $0.7$ in units of $ϙ$, with $2\pi\nu_m=1.3$, the scalar part of the residual equals $(\sum_{\imath} D_{\imath}^{2}-\nu_m^{2})\xi$ to $0.0$ and the vector part is nonzero and equal to $2\pi iϙ\xi\tilde F$ to $4\times10^{-15}$; the measured coefficient at a sampled point is $0.21+0.48i$ against a predicted $0.21+0.48i$. With a purely electric connection varying in space, the vector part appears along the direction of the electric field and nowhere else, again to $5\times10^{-15}$. The identity is exact and the numerical work only locates the terms.
 
 ## The Two Coupled Equations
 
@@ -156,7 +156,7 @@ $$
 \text{(E2)}\quad \Box_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi,
 $$
 
-with $\Box_{\mathrm{gco},\Phi}=\sum_{\imath} \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}$. In the free limit they coincide, because $\tilde\nabla_\Phi^{\natural}\tilde\nabla_\Phi=\sum_{\imath}\partial_{\imath}^{2}=\Box_\Phi$ as operators. With the connection they do not, and the difference is the curvature: for a central field, E1 minus E2 is $\frac{2\pi iϙ}{h}\tilde\Xi\,\tilde F$, and for a general element it is the curvature term written in the field's own frame.
+with $\Box_{\mathrm{gco},\Phi}=\sum_{\imath} \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}$. In the free limit they coincide, because $\tilde\nabla_\Phi^{\natural}\tilde\nabla_\Phi=\sum_{\imath}\partial_{\imath}^{2}=\Box_\Phi$ as operators. With the connection they do not, and the difference is the curvature: for a central field, E1 minus E2 is $2\pi iϙ\tilde\Xi\,\tilde F$, and for a general element it is the curvature term written in the field's own frame.
 
 **E2 is the minimal substitution.** The free equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde\Xi=0$, and the prescription "replace the derivative by the covariant derivative in the equation as written" acts on the scalar operator, not on the algebra's factorisation of it. The result is E2. This is the prescription the Proca and Dirac companions use and the one the phrase *minimal coupling* names.
 
@@ -228,7 +228,7 @@ $$
 
 which is real: the second term is the complex conjugate of the first, so the difference is $2i$ times a real number and the factor $i$ makes the whole real. The check is exact and does not need a numerical test, but the lattice check returns the imaginary part as $0.00\times10^{0}$ over random fields.
 
-**Conservation, and what conserves it.** Differentiating and using $\partial_{\imath}\tilde\Xi^{*}=\big(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\big)^{*}+\frac{2\pi iϙ}{h}A_{\imath}\tilde\Xi^{*}$ together with $\partial_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}\tilde\Xi-\frac{2\pi iϙ}{h}A_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi$, the connection's terms cancel in pairs and
+**Conservation, and what conserves it.** Differentiating and using $\partial_{\imath}\tilde\Xi^{*}=\big(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\big)^{*}+2\pi iϙA_{\imath}\tilde\Xi^{*}$ together with $\partial_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}\tilde\Xi-2\pi iϙA_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi$, the connection's terms cancel in pairs and
 
 $$
 \partial_{\imath} J_{\imath}=-\frac{1}{2\pi\nu_m}\,\mathrm{Im}\,\mathrm{Sc}\Big[\tilde\Xi^{*}\big(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\big)\tilde\Xi\Big].
@@ -236,7 +236,7 @@ $$
 
 The right side is the equation's residual contracted with the field and projected on the imaginary part of the scalar part, so it vanishes on every solution of E2 and the current is conserved. The identity is exact off shell and was verified on the lattice to $6\times10^{-13}$ with a varying connection in both a temporal and a spatial slot.
 
-**The current picks the equation.** The right side contains $\Box_{\mathrm{gco},\Phi}$ and not $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}$, so the conservation is a conservation for E2 and not for E1. That is a third, independent reason to prefer E2: the current that the phase symmetry supplies belongs to it. For E1 the same computation leaves the curvature behind, and the residual is $\frac{2\pi iϙ}{h}\tilde F\tilde\Xi$ rather than zero.
+**The current picks the equation.** The right side contains $\Box_{\mathrm{gco},\Phi}$ and not $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}$, so the conservation is a conservation for E2 and not for E1. That is a third, independent reason to prefer E2: the current that the phase symmetry supplies belongs to it. For E1 the same computation leaves the curvature behind, and the residual is $2\pi iϙ\tilde F\tilde\Xi$ rather than zero.
 
 **What the coupling repairs and what it does not.** The free current $\tilde J_\Phi$ is not invariant: shifting the phase of the field by a function changes $\rho$ and $\vec j$ by terms in the gradient of the shift. The coupled current is invariant, because every derivative in it is covariant and the field's factor cancels between the two terms. What the coupling does not repair is the sign: on the negative-frequency branch the temporal component is negative, exactly as in the free article, and no choice of connection changes that. The two defects of the free article therefore separate under the coupling — one is repaired, the other is a property of the carrier and stays.
 
@@ -247,7 +247,7 @@ The right side is the equation's residual contracted with the field and projecte
 **The connection's equation.** The current is what the inhomogeneous Maxwell equation needs. Varying the matter action with respect to the connection gives
 
 $$
-\frac{\delta S_{\mathrm{c}}}{\delta A_{\imath}}=-\frac{2\pi ϙ}{h}\,J_{\imath} ,
+\frac{\delta S_{\mathrm{c}}}{\delta A_{\imath}}=-2\pi ϙ\,J_{\imath} ,
 $$
 
 with the sign from the two appearances of $A_{\imath}$ in the squared covariant derivative, and adding the field term of the Maxwell article gives the coupled system
@@ -255,7 +255,7 @@ with the sign from the two appearances of $A_{\imath}$ in the squared covariant 
 $$
 \tilde\nabla_\Phi\tilde F=-Z\tilde J_{\mathrm{(src)},\Phi},
 \qquad
-\tilde J_{\mathrm{(src)},\Phi}\ \propto\ \frac{2\pi ϙ}{h}J ,
+\tilde J_{\mathrm{(src)},\Phi}\ \propto\ 2\pi ϙJ ,
 $$
 
 where the proportionality is the normalisation of the field term, which the Maxwell article fixes once and this article does not re-derive. The sign is fixed and the constant is a convention; the identification of the source with the matter current is neither.
@@ -303,7 +303,7 @@ the same shift the Proca companion records, and for the same reason: the tempora
 
 **The multiplicity of the coefficients.** The standard charged scalar has one complex component; the algebra's transcription has four, all with the same charge. Whether the framework intends the four as a physical multiplicity, as a polarization space that the equation does not constrain, or as an artefact of transcribing a scalar into an algebra built for spin is not answered by the equation and is not answered here.
 
-**The normalisation of the coupling to the field.** The proportionality between $\frac{2\pi ϙ}{h}J$ and the Maxwell source is fixed by the field term's normalisation, which the Maxwell article fixes on the material slice and the coupled Proca article records as open for the complex carrier. The same question returns here with the same status.
+**The normalisation of the coupling to the field.** The proportionality between $2\pi ϙJ$ and the Maxwell source is fixed by the field term's normalisation, which the Maxwell article fixes on the material slice and the coupled Proca article records as open for the complex carrier. The same question returns here with the same status.
 
 ## Summary
 
@@ -312,7 +312,7 @@ The coupled Klein–Gordon equation is
 $$
 \left(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\right)\tilde\Xi=0,
 \qquad
-\Box_{\mathrm{gco},\Phi}=\sum_{\imath}\Big(\partial_{\imath}+\frac{i\,ϙ}{h}A_{\imath}\Big)^{2},
+\Box_{\mathrm{gco},\Phi}=\sum_{\imath}\Big(\partial_{\imath}+i\,ϙA_{\imath}\Big)^{2},
 $$
 
 and it is the free equation with the derivative replaced slot by slot. The connection's coefficients are central, so the coupling is one rule, the field stays in the centre and the equation stays one complex equation for one charged scalar; the covariant derivative is the only change. A value outside the centre would give four charged scalars with one charge and one connection, and the curvature term is what keeps the central field from satisfying the algebra's own covariant square, E1.
@@ -321,7 +321,7 @@ The free theory has two writings of its second-order operator, $\tilde\nabla_\Ph
 
 $$
 (\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}(\xi e_t)
-=\Big(\sum_{\imath} \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}\xi\Big)e_t+\frac{2\pi i\,ϙ}{h}\,\xi\,\tilde F ,
+=\Big(\sum_{\imath} \tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}\xi\Big)e_t+2\pi i\,ϙ\,\xi\,\tilde F ,
 $$
 
 and the difference is a pure vector, so a central field is forbidden wherever the field strength is nonzero. The article adopts the component equation, which is the action's, which decouples, and which the current belongs to; it records the algebra's alternative and does not adopt it.
@@ -339,15 +339,15 @@ The current is $J_{\imath}=\frac{i}{4\pi\nu_m}\mathrm{Sc}\big(\tilde\Xi^{*}\tild
 | $\tilde\Xi=\sum_{\imath}\Xi_{\imath} e_{\imath}$ | The field, a general element of $\mathbb{B}$ |
 | $\tilde A_\Phi=\sum_{\imath} A_{\imath} e_{\imath}$ | The connection; $A_t=i a'_t$ imaginary, $A_{\imath}$ real in the material case |
 | $ϙ$ | The coupling |
-| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ | The central per-slot covariant derivative |
+| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | The central per-slot covariant derivative |
 | $\tilde\nabla_{\mathrm{gco},\Phi}$, $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}$ | The covariant gradient and its quaternion conjugate |
 | $\Box_{\mathrm{gco},\Phi}=\sum_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}$ | The covariant d'Alembertian |
 | $\tilde F=\mathrm{Vect}\big((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\big)$ | The field strength; a pure vector, scalar-free |
-| $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ | Its components; $[D_{\imath},D_{\jmath}]=\frac{2\pi iϙ}{h}F_{\imath\jmath}$ |
+| $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ | Its components; $[D_{\imath},D_{\jmath}]=2\pi iϙF_{\imath\jmath}$ |
 | (E1), (E2) | $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$; $\Box_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ |
 | $S_{\mathrm{c}}$, $S_{\mathrm{a}}$ | The slot-summed action (adopted); the algebra-invariant action (recorded) |
 | $J_{\imath}$ | The charge current |
-| $\nu_m=\frac{mc}{h}$ | The mass wave number |
+| $\nu_m=mc$ | The mass wave number |
 | $r'_t=ct'$ | The material time |
 
 ## Further Reading

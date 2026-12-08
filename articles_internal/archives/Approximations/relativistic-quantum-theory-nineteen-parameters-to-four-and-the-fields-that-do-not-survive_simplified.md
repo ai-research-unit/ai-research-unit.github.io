@@ -52,7 +52,7 @@ The other entries go with their carriers: $g$, $g_{\mathrm Y}$, $\theta_W$ with 
 
 Two entries look like losses and are not. $e$ survives the projection as a derived number and arrives here primitive — in the display it is $gg_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}$, here a number with no parent, and the restriction inherits it already stripped. $\theta_W$ does not merely lose its carrier, it loses its meaning, since it was the angle between two neutral connections and here there is one — a stronger statement than "the $Z$ is heavy", because a heavy $Z$ leaves the angle definable and unmeasurable whereas one neutral connection leaves it undefined.
 
-And two constants appear that are not parameters at all: the action quantum $h$ enters the covariant derivative's phase $\frac{2\pi iq}{h}\tilde A_\Phi$ and the speed $c$ enters $\Box_\Phi$ — neither multiplies any row, and the census's own test settles it, a parameter being a number a row is multiplied by.
+And two constants appear that are not parameters at all: the action quantum $h$ enters the covariant derivative's phase $2\pi iq\tilde A_\Phi$ and the speed $c$ enters $\Box_\Phi$ — neither multiplies any row, and the census's own test settles it, a parameter being a number a row is multiplied by.
 
 ### 4. The three blocks are not equidistant
 
@@ -96,11 +96,11 @@ Cases 6 and 8 are refused because they are the non-abelian cases — the derivat
 
 **The two tables above grade rows; this grades a property of a particle**, with three values. **Derived**: the algebra and the equation force it and the step is nameable (spin-$\tfrac12$, from $\mathbb{B}\cong M_2(\mathbb{C})$). **Represented**: the algebra fixes the *slot* and cannot supply the *number* — test: replace the number by a letter and every claim survives. **Outside**: no slot at all, not a number missing but a structure (the anomalous moment, the $V-A$ coupling).
 
-**The grades sort along one line.** Every *derived* item is a **form** — a representation, a conservation law, a coupling structure. Every *represented* item is a **number** — $m_e$, $e$, $\frac{h}{4\pi}$. The reason is one sentence: **an algebraic identity contains no numbers.** Three instances, and they are one instance three times:
+**The grades sort along one line.** Every *derived* item is a **form** — a representation, a conservation law, a coupling structure. Every *represented* item is a **number** — $m_e$, $e$, $\frac{1}{4\pi}$. The reason is one sentence: **an algebraic identity contains no numbers.** Three instances, and they are one instance three times:
 
 | Property | Form, derived | Value, represented |
 |---|---|---|
-| spin | the two-dimensional representation; the half-integer weight | the magnitude $\frac{h}{4\pi}$ |
+| spin | the two-dimensional representation; the half-integer weight | the magnitude $\frac{1}{4\pi}$ |
 | current | $\tilde J_\Phi\in\mathbb{B}_\Phi$ and $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=0$ | the charge $e$ and its sign |
 | mass | the mass term couples the two chirality values off-diagonally, uniquely among Lorentz-invariant couplings | $m_e$ |
 

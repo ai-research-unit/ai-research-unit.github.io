@@ -29,7 +29,7 @@ $$
 \;}
 $$
 
-with $\nu_m=\frac{mc}{h}$ the mass wave number, that is the reciprocal of the Compton wavelength. The field is one element $\tilde\Xi=\tilde\Xi_{L}+\tilde\Xi_{R}$ of $\mathbb{B}$. The gradient differentiates with respect to the coordinates $R_{\imath}$ and is an element of the algebra that multiplies on the left; the mass is a central coefficient. No column, no anticommuting array, no separate state space and no idempotent enters the statement.
+with $\nu_m=mc$ the mass wave number, that is the reciprocal of the Compton wavelength. The field is one element $\tilde\Xi=\tilde\Xi_{L}+\tilde\Xi_{R}$ of $\mathbb{B}$. The gradient differentiates with respect to the coordinates $R_{\imath}$ and is an element of the algebra that multiplies on the left; the mass is a central coefficient. No column, no anticommuting array, no separate state space and no idempotent enters the statement.
 
 At $\nu_m=0$ the pair decouples into two one-sided equations,
 
@@ -410,7 +410,7 @@ The letters $L$ and $R$ are the pair's two components and are fixed by the equat
 | $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ | Biquaternion algebra |
 | $\tilde\Xi=\tilde\Xi_{L}+\tilde\Xi_{R}$ | The Dirac field and the pair's two components |
 | $\tilde\Xi_{0}$ | The polarization biquaternion of a plane wave |
-| $\nu_m=\frac{mc}{h}$ | Mass wave number; the reciprocal of the Compton wavelength |
+| $\nu_m=mc$ | Mass wave number; the reciprocal of the Compton wavelength |
 | $\tilde\Upsilon_{\Phi}=i\nu'_te_t+\vec\nu_\Phi$ | Wave biquaternion; $2\pi\nu'_t=\omega/c$ |
 | $\gamma=\nu'_t/\nu_m$ | Lorentz factor of the plane wave, on shell |
 | $N(\tilde Q)=\tilde Q\tilde Q^{\natural}=\langle\tilde Q\rangle_{\natural}$ | Quaternionic norm; the determinant of the matrix model; its zero set is the cone |

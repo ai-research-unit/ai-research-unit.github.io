@@ -3,7 +3,7 @@
 ----> <a href="the-coupled-schrodinger-equation-in-the-non-quantum-limit.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The connection changes two terms of the free pair and no order of either: the criterion is the mechanical wave number $\pi_\Phi=\frac{2\pi\lvert\vec\pi\rvert}{h}$ with $\vec\pi=\vec\nabla_\Phi S-q\vec A$, order zero is the eikonal whose gradient is the Lorentz force, order one is the exact transport carried by $\vec\pi/m$ with the field's vorticity and the flux-subtracted circulation, and order two is the free quantum potential, unchanged.
+**Claim.** The connection changes two terms of the free pair and no order of either: the criterion is the mechanical wave number $\pi_\Phi=2\pi\lvert\vec\pi\rvert$ with $\vec\pi=\vec\nabla_\Phi S-q\vec A$, order zero is the eikonal whose gradient is the Lorentz force, order one is the exact transport carried by $\vec\pi/m$ with the field's vorticity and the flux-subtracted circulation, and order two is the free quantum potential, unchanged.
 
 **Symbols:** $S$ the action; $\vec\pi=\vec\nabla_\Phi S-q\vec A$ the kinetic momentum; $q$ the charge; $\vec A$ the vector potential; $\omicron_{\mathrm{pot}}$ the electric potential; $m$ the mass; $\varrho$ the scale; $\epsilon=1/(\pi_\Phi L)$ the small parameter with $L^{-1}=\lvert\vec\nabla_\Phi\ln\varrho\rvert$; $\mathcal E$ the kinetic energy; $Q$ the quantum potential; $\nu_m$ the mass frequency; $\digamma_{\mathrm{flx}}$ the magnetic flux; $n$ the winding.
 
@@ -11,13 +11,13 @@
 
 ### 1. The criterion must be written on the kinetic momentum
 
-The phase's gradient is not what the covariant derivative produces; $\frac{2\pi\vec\pi}{h}$ is, so the large quantity is $\pi_\Phi=\frac{2\pi\lvert\vec\pi\rvert}{h}$ and the scale's variation is measured by $\epsilon=\frac{1}{\pi_\Phi L}$, $L^{-1}=\lvert\vec\nabla_\Phi\ln\varrho\rvert$. A criterion on the canonical gradient would fail local invariance: under $\theta_{\mathrm{pha}}\to\theta_{\mathrm{pha}}+\frac{2\pi q\Gamma}{h}$ and $\vec A\to\vec A+\vec\nabla_\Phi\Gamma$ the canonical gradient shifts while $\vec\pi$ does not. The order table is the free table with one substitution:
+The phase's gradient is not what the covariant derivative produces; $2\pi\vec\pi$ is, so the large quantity is $\pi_\Phi=2\pi\lvert\vec\pi\rvert$ and the scale's variation is measured by $\epsilon=\frac{1}{\pi_\Phi L}$, $L^{-1}=\lvert\vec\nabla_\Phi\ln\varrho\rvert$. A criterion on the canonical gradient would fail local invariance: under $\theta_{\mathrm{pha}}\to\theta_{\mathrm{pha}}+2\pi q\Gamma$ and $\vec A\to\vec A+\vec\nabla_\Phi\Gamma$ the canonical gradient shifts while $\vec\pi$ does not. The order table is the free table with one substitution:
 
 | object | order in $\epsilon$ | kept by the limit | kept by the first correction |
 | --- | --- | --- | --- |
 | $\vec\pi=\vec\nabla_\Phi S-q\vec A$ | $0$ | yes | yes |
-| $\frac{h}{2\pi}\vec\nabla_\Phi\ln\varrho$ | $1$ | no | yes |
-| $\frac{h^{2}}{4\pi^{2}}\Delta_\Phi\varrho/\varrho$ | $2$ | no | no |
+| $\frac{1}{2\pi}\vec\nabla_\Phi\ln\varrho$ | $1$ | no | yes |
+| $\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/\varrho$ | $2$ | no | no |
 
 Nothing in the table mentions the potential's strength: $q\vec A$ enters the leading term, and a large potential shifts the leading term without changing its order.
 
@@ -31,7 +31,7 @@ The transport is exact and untouched, $\partial_{t'}\varrho^{2}+\vec\nabla_\Phi\
 
 ### 4. Order two is unchanged, and so is its failure
 
-The deleted term is the same function, $Q=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$, with the ordinary Laplacian and no potential in it: the covariant derivative acts on the phase, the quantum potential is built from the scale, and the scale is inert under the symmetry. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ and $\epsilon=1/(\pi_\Phi\sigma)$, $\frac{\lvert Q\rvert}{\mathcal E}=\epsilon^{2}\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\rvert$, reaching one at $x\simeq2\sigma/\epsilon$ for every $\epsilon$, so no region fixed in advance carries a uniform approximation. The coupling adds no order, changes no coefficient of $\epsilon^{2}$ and moves no place where the expansion fails.
+The deleted term is the same function, $Q=-\frac{c}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$, with the ordinary Laplacian and no potential in it: the covariant derivative acts on the phase, the quantum potential is built from the scale, and the scale is inert under the symmetry. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ and $\epsilon=1/(\pi_\Phi\sigma)$, $\frac{\lvert Q\rvert}{\mathcal E}=\epsilon^{2}\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\rvert$, reaching one at $x\simeq2\sigma/\epsilon$ for every $\epsilon$, so no region fixed in advance carries a uniform approximation. The coupling adds no order, changes no coefficient of $\epsilon^{2}$ and moves no place where the expansion fails.
 
 ### 5. What the coupling costs
 

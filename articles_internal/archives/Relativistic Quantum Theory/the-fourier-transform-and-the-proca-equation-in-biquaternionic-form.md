@@ -228,7 +228,7 @@ The massless limit is a failure of invertibility: $\lvert\det\sigma\rvert$ falls
 | --- | --- |
 | $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wave number; $2\pi\nu_t'=\omega/c$ |
 | $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ | The interval in wave numbers; the Klein–Gordon symbol |
-| $\nu_m=\frac{mc}{h}$ | The mass wave number; $4\pi^{2}\nu_m^{2}=0.49$ at $2\pi\nu_m=0.7$ |
+| $\nu_m=mc$ | The mass wave number; $4\pi^{2}\nu_m^{2}=0.49$ at $2\pi\nu_m=0.7$ |
 | $\tilde A_\Phi=i\,a_t'e_t+\vec A$ | The potential; $(a_t',\vec a)$ its four-vector amplitude |
 | $[kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a$ | The Lorenz form of the amplitude; symbol of $S$ up to $-i$ |
 | $\sigma_{\imath\jmath}=(k^{2}-4\pi^{2}\nu_m^{2})\delta_{\imath\jmath}-2\pi\nu_{\imath} 2\pi\nu_{\jmath}$ | The Proca symbol |

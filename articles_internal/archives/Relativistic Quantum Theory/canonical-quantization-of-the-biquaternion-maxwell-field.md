@@ -72,7 +72,7 @@ $$
 
 Two equivalent formulations of the classical theory are therefore available, and the choice matters for quantization.
 
-**The second-order, potential formulation.** The field is $\tilde{A}_{\Phi}$; the Lagrangian density is $\mathcal{L}=\frac{h}{2\pi}\left(-\tfrac14 \sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right)$; it is second order, and it is the formulation in which the Legendre transform and the canonical momentum are defined. This is the route the rest of the article follows.
+**The second-order, potential formulation.** The field is $\tilde{A}_{\Phi}$; the Lagrangian density is $\mathcal{L}=\frac{1}{2\pi}\left(-\tfrac14 \sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\right)$; it is second order, and it is the formulation in which the Legendre transform and the canonical momentum are defined. This is the route the rest of the article follows.
 
 **The first-order, Palatini formulation.** If one wants the field strength to remain the independent variable, one takes $\tilde{F}$ and $\tilde{A}_{\Phi}$ as independent and uses the first-order action
 

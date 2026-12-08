@@ -152,7 +152,7 @@ Six modes: two photon polarisations from a first-class pair and a gauge orbit, t
 | $\slashed p=\gamma^\mu p_\mu$ | the Dirac slash |
 | $u_{1,2}$ | the two positive-frequency spinors |
 | $v_{1,2}$ | the two negative-frequency spinors |
-| $\nu_0,\ \nu_{1/2}$ | $m_0c/h$, $m_{1/2}c/h$ |
+| $\nu_0,\ \nu_{1/2}$ | $m_0c$, $m_{1/2}c$ |
 | mode | one independent solution at fixed momentum |
 | species | one operator per momentum, antiparticle included |
 

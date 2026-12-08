@@ -40,7 +40,7 @@
 | seagull, photon–photon–scalar–scalar | $+2iq^{2}g^{\mu\nu}$ | 4.1, 4.6 |
 | four-scalar | $-i\varpi_{\mathrm{cpl}}$ (with symmetry factor) | 1.1 |
 
-**Why the seagull's coefficient is $2iq^{2}$.** The expansion of the covariant derivative's square gives $(2\pi q/h)^{2}\tilde A^{2}\tilde\Xi^{2}$, and the $2$ is the binomial coefficient of the two cross terms. The factor is fixed by the gauge invariance of 4.6, and a different factor would make the tree amplitude non-invariant.
+**Why the seagull's coefficient is $2iq^{2}$.** The expansion of the covariant derivative's square gives $(2\pi q)^{2}\tilde A^{2}\tilde\Xi^{2}$, and the $2$ is the binomial coefficient of the two cross terms. The factor is fixed by the gauge invariance of 4.6, and a different factor would make the tree amplitude non-invariant.
 
 **Why the four-scalar vertex has no momentum dependence.** It comes from the quartic, which contains no derivative. Its rule is a constant, and its symmetry factor is the interesting part (below).
 

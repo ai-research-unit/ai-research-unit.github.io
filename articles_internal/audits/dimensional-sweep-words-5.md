@@ -1,5 +1,7 @@
 # Dimensional sweep - units written as English words (slice 5)
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 **Read-only audit. No article was edited.** Scope: the 1044 full articles of slice 5 -- every
 `articles_physics/*.md` file except `physics-units-and-the-original-planck-units.md` itself
 (1045 files on disk minus the units authority article), about 3.9M words.

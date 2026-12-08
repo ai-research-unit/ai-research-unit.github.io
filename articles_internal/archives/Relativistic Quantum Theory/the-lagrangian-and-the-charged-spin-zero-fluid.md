@@ -17,19 +17,19 @@ This is the variational companion of *The Charged Spin–Zero Fluid*'s equation 
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. Those of the free companion, with the connection: $ϙ$ is the coupling, $q=-ϙ$ the electric charge; $\tilde A_\Phi=i a'_t e_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$ with $a'_t=\omicron_{\mathrm{pot}}$; the covariant derivative is $\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$; $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$; $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$. A local transformation is $S_{\tilde\Xi}\mapsto S_{\tilde\Xi}+ϙ\Gamma$ together with $A_{\imath}\mapsto A_{\imath}-\partial_{\imath}\Gamma$, that is $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+\frac{2\pi ϙ\Gamma}{h}$. The temporal slot's sign is the one that looks odd and is not: the invariant is $W_0=(\partial_{t'}S_{\tilde\Xi}+ϙ a'_t)/m$, so the scalar potential moves against the phase and not with it, where the first-order rung's bracket $\partial_{t'}S-ϙ\omicron_{\mathrm{pot}}$ carries the opposite sign on the phase and the potential moves with it. The two rungs differ in the sign of one bracket and in nothing else, and a reader moving between the two articles should expect the scalar potential to shift in opposite directions.
+The conventions are restated here so that every sign below is checkable from this page alone. Those of the free companion, with the connection: $ϙ$ is the coupling, $q=-ϙ$ the electric charge; $\tilde A_\Phi=i a'_t e_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$ with $a'_t=\omicron_{\mathrm{pot}}$; the covariant derivative is $\partial_{\imath}+2\pi iϙA_{\imath}$; $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$; $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$, $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$. A local transformation is $S_{\tilde\Xi}\mapsto S_{\tilde\Xi}+ϙ\Gamma$ together with $A_{\imath}\mapsto A_{\imath}-\partial_{\imath}\Gamma$, that is $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\pi ϙ\Gamma$. The temporal slot's sign is the one that looks odd and is not: the invariant is $W_0=(\partial_{t'}S_{\tilde\Xi}+ϙ a'_t)/m$, so the scalar potential moves against the phase and not with it, where the first-order rung's bracket $\partial_{t'}S-ϙ\omicron_{\mathrm{pot}}$ carries the opposite sign on the phase and the potential moves with it. The two rungs differ in the sign of one bracket and in nothing else, and a reader moving between the two articles should expect the scalar potential to shift in opposite directions.
 
 ## The Action in the Fluid Variables
 
 One substitution, in the four-derivative of the phase, and the action is the free one written in the new variable.
 
 $$
-\boxed{\;\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}\Bigl[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+c^{2}\Bigr]-\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2},
+\boxed{\;\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}\Bigl[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+c^{2}\Bigr]-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2},
 \qquad
 V_{\Phi,\imath}=\frac{\partial_{\imath} S_{\tilde\Xi}-q A_{\imath}}{m}\;}
 $$
 
-Compare the two displays: the dust term, the coefficient $m\rho_{\mathrm{num}}/2$, the $c^{2}$, the gradient energy with its $\frac{h^{2}}{4\pi^{2}}/2m$ — every symbol is the free one. What is different is that $V$ is no longer a pure gradient, and the whole of the coupling is in that one word.
+Compare the two displays: the dust term, the coefficient $m\rho_{\mathrm{num}}/2$, the $c^{2}$, the gradient energy with its $\frac{1}{4\pi^{2}}/2m$ — every symbol is the free one. What is different is that $V$ is no longer a pure gradient, and the whole of the coupling is in that one word.
 
 The connection is a central element of $\mathbb{B}_\Phi$, so it multiplies the phase factor of the word and commutes past the amplitude. A term built from $\varrho$ and its derivatives therefore cannot contain $\tilde A_\Phi$ at all. In the action that is the second term: **the gradient energy is the unique term the coupling cannot reach, and it is the whole of the quantum sector.**
 
@@ -50,7 +50,7 @@ Varying the amplitude gives the free shell verbatim.
 $$
 \sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}=-c^{2}-\frac{2Q_{\mathrm{qnt}}}{m},
 \qquad
-Q_{\mathrm{qnt}}=-\frac{h^{2}\Box_\Phi \varrho}{8\pi^{2}m\varrho},
+Q_{\mathrm{qnt}}=-\frac{\Box_\Phi \varrho}{8\pi^{2}m\varrho},
 $$
 
 because the variation of the gradient term is the free article's and the variation of the dust term is $-\frac{m}{2}$ times the bracket. The right-hand side is coupling-blind, and that is the action's version of the block's statement that the quantum potential is charge-blind: it carries $\varrho$ and its d'Alembertian, and the connection is not in it.
@@ -101,7 +101,7 @@ A rotational fluid written in Eulerian variables needs the pair $(\alpha_{\mathr
 
 Three objects are exactly the free ones.
 
-*The gradient energy.* $-\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, unchanged, because it carries the amplitude and the connection reaches the phase.
+*The gradient energy.* $-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, unchanged, because it carries the amplitude and the connection reaches the phase.
 
 *The quantum potential and the quantum stress.* $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and its derivatives, and the block's identity $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_{\imath} Q_{\mathrm{qnt}}$ is unchanged with it.
 
@@ -119,7 +119,7 @@ The charge's sign is $q$'s and the density is positive, so a change of sign of $
 
 ## The Velocity Is the Observable, and the Threshold Is Invariant
 
-**The free fluid's velocity is not a gauge-invariant object and the charged fluid's is, and that is a stronger statement than it looks.** The local transformation takes $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+\frac{2\piϙ\Lambda}{h}$ and $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$, moving the two halves of $W_{\imath}=(\partial_{\imath}S_{\tilde\Xi}-qA_{\imath})/m$ in opposite directions and leaving $W$ fixed. **So the velocity is an observable of the chart and the canonical momentum is not** — and that is why the action's two arguments are $\varrho$ and $W$, as the section above says, rather than $\varrho$ and $S$.
+**The free fluid's velocity is not a gauge-invariant object and the charged fluid's is, and that is a stronger statement than it looks.** The local transformation takes $\theta_{\mathrm{pha}}\mapsto\theta_{\mathrm{pha}}+2\piϙ\Lambda$ and $\tilde A_\Phi\mapsto\tilde A_\Phi-\tilde\nabla_\Phi\Lambda$, moving the two halves of $W_{\imath}=(\partial_{\imath}S_{\tilde\Xi}-qA_{\imath})/m$ in opposite directions and leaving $W$ fixed. **So the velocity is an observable of the chart and the canonical momentum is not** — and that is why the action's two arguments are $\varrho$ and $W$, as the section above says, rather than $\varrho$ and $S$.
 
 **The free article's irrotationality is the statement $F=0$.** [The Spin-Zero Fluid](the-spin-zero-fluid.html) derives the free flow's irrotationality from the velocity being a gradient, and the derivation is right; what the coupling adds is that the premise was never about the field. **A fluid that is irrotational because its velocity is a gradient is a fluid coupled to a connection with no curl**, and the coupling is what makes that reading available. The vorticity's display $\omega_{\imath\jmath}=ϙF_{\imath\jmath}/m$ is then not a new result but the free result plus the recognition of what it assumed.
 
@@ -157,7 +157,7 @@ The chart fails at $\varrho=0$, and here the failure is on a surface that also c
 
 ## Summary
 
-The action. $\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+c^{2}]-\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, with $V_{\imath}=(\partial_{\imath} S-q A_{\imath})/m$: the free action in a new variable.
+The action. $\mathcal L_{\mathrm{fl}}=-\frac{m\rho_{\mathrm{num}}}{2}[\sum_{\imath} V_{\Phi,\imath}V_{\Phi,\imath}+c^{2}]-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath} \varrho)^{2}$, with $V_{\imath}=(\partial_{\imath} S-q A_{\imath})/m$: the free action in a new variable.
 
 The variations. The phase gives $\partial_{\imath}(\rho_{\mathrm{num}}V_{\Phi,\imath})=0$; the amplitude gives the free shell verbatim; the gradient of the second is $\mathrm{d}\vec p_{\mathrm{mech}}/\mathrm{d}t=-ϙ(\vec E+\vec v\times\vec B)-\gamma^{-1}\vec\nabla_\Phi Q_{\mathrm{qnt}}$.
 
@@ -174,17 +174,17 @@ What the charge changes. One variable. The gradient energy, the quantum potentia
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ | The word; the free article's, unchanged |
 | $ϙ$ | Coupling; minus the electric charge, $q=-ϙ$ |
 | $\tilde A_\Phi=i a'_t e_t+\vec A$ | The connection; $a'_t=\omicron_{\mathrm{pot}}$ |
-| $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ | Phase; representative-dependent |
+| $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | Phase; representative-dependent |
 | $W_{\imath}=(\partial_{\imath} S_{\tilde\Xi}-q A_{\imath})/m$ | Mechanical four-velocity; the action's second argument |
 | $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$ | Mechanical momentum; $m\tilde V_\Phi$ |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | Proper density; invariant |
 | $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | Charge density; the current's temporal component over $c$ |
-| $Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | Quantum potential; coupling-blind |
-| $\mathcal E_{\mathrm{grad}}=-\frac{hc}{8\pi^{2}\nu_m}\int\sum_{\imath}(\partial_{\imath} \varrho)^{2}$ | Gradient energy; coupling-blind |
+| $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | Quantum potential; coupling-blind |
+| $\mathcal E_{\mathrm{grad}}=-\frac{c}{8\pi^{2}\nu_m}\int\sum_{\imath}(\partial_{\imath} \varrho)^{2}$ | Gradient energy; coupling-blind |
 | $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}$ | Field strength; $m\omega=ϙ F$ |
 | $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$ | Field strengths |
 | $\gamma=E/(mc^{2})$ | Signed Lorentz factor |
-| $\nu_m=\frac{mc}{h}$ | Mass wave number |
+| $\nu_m=mc$ | Mass wave number |
 | $\mathcal L_{\mathrm{fl}}$ | The Lagrangian density in the fluid variables |
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part |
 

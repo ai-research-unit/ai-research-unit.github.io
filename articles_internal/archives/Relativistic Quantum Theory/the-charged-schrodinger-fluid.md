@@ -18,28 +18,28 @@ What the article supplies, in four statements.
 
 The article is a reading and not a derivation. The covariant pair is [The Coupled Schrödinger Equation in Biquaternionic Polar Variables](../Standard Model Approximations/the-coupled-schrodinger-equation-in-biquaternionic-polar-variables.html), §*The Central Field in the Operator Setting*: the covariant continuity equation, the covariant Hamilton–Jacobi equation, and the statement that the quantum potential is unchanged. This article takes them and asks what the object is in fluid words.
 
-Conventions. The free companion's, and the coupled polar article's for the connection: $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ with $\omicron_{\mathrm{pot}}$ and $\vec A$ real, the coupling $\varkappa$ being minus the electric charge, so that $\vec\pi=-i \frac{h}{2\pi}\nabla-q\vec A$ and the potential energy enters as $-\varkappa\omicron_{\mathrm{pot}}$. Time is $t'$, the density is $\rho_{\mathrm{num}}=\varrho^{2}$, the action is $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$, and the quantum potential is $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$. The local transformation is $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi i\varkappa\Gamma}{h})$ with $\Gamma$ real.
+Conventions. The free companion's, and the coupled polar article's for the connection: $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ with $\omicron_{\mathrm{pot}}$ and $\vec A$ real, the coupling $\varkappa$ being minus the electric charge, so that $\vec\pi=-i \frac{1}{2\pi}\nabla-q\vec A$ and the potential energy enters as $-\varkappa\omicron_{\mathrm{pot}}$. Time is $t'$, the density is $\rho_{\mathrm{num}}=\varrho^{2}$, the action is $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, and the quantum potential is $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$. The local transformation is $\digamma_{\mathrm{cph}}=\exp(2\pi i\varkappa\Gamma)$ with $\Gamma$ real.
 
 ## The Word Collapses, and the Connection Joins the Phase
 
 The field is central, $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon\,e_t$, and the covariant derivative is the free one with a central addition in each slot,
 
 $$
-\tilde\Xi^{-1}D_{t'}\tilde\Xi=\partial_{t'}\ln \varrho+i\Bigl(\partial_{t'}\theta_{\mathrm{pha}}-\frac{2\pi \varkappa}{h}\omicron_{\mathrm{pot}}\Bigr),
+\tilde\Xi^{-1}D_{t'}\tilde\Xi=\partial_{t'}\ln \varrho+i\Bigl(\partial_{t'}\theta_{\mathrm{pha}}-2\pi \varkappa\omicron_{\mathrm{pot}}\Bigr),
 \qquad
-\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\partial_{\imath}\ln \varrho+i\Bigl(\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi \varkappa}{h}A_{\imath}\Bigr).
+\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\partial_{\imath}\ln \varrho+i\Bigl(\partial_{\imath}\theta_{\mathrm{pha}}+2\pi \varkappaA_{\imath}\Bigr).
 $$
 
-The addition is a central imaginary number, so it has one place to go. The logarithmic derivative splits into a real scalar, a central imaginary, a Hermitian element and a real vector; $-\frac{2\pi i\varkappa}{h}\omicron_{\mathrm{pot}}$ and $+\frac{2\pi i\varkappa}{h}A_{\imath}$ are central imaginary, so they join the second part and no other. On a central field there is no third and no fourth part to receive anything; on a general field there is, and they still receive nothing, because the addition's type does not depend on the field.
+The addition is a central imaginary number, so it has one place to go. The logarithmic derivative splits into a real scalar, a central imaginary, a Hermitian element and a real vector; $-2\pi i\varkappa\omicron_{\mathrm{pot}}$ and $+2\pi i\varkappaA_{\imath}$ are central imaginary, so they join the second part and no other. On a central field there is no third and no fourth part to receive anything; on a general field there is, and they still receive nothing, because the addition's type does not depend on the field.
 
 Three quantities are therefore invariant before any calculation. The scale is: $\partial_{\imath}\ln \varrho$ is untouched. The density is, because it is a function of the scale. The quantum potential is, because it is built from $\varrho$ and its ordinary Laplacian, and the gradient the connection could shift is the phase's and not the scale's. The statement is exact and it is the article's sharpest one: *the field cannot make a quantum fluid denser or its quantum pressure stronger; it can only turn the phase.*
 
 The two invariant combinations are the kinetic momentum and the kinetic energy.
 
 $$
-\vec\pi=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}-q\vec A=\vec\nabla_\Phi S-q\vec A,
+\vec\pi=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}-q\vec A=\vec\nabla_\Phi S-q\vec A,
 \qquad
-\mathcal E=-\frac{h}{2\pi}\,\partial_{t'}\theta_{\mathrm{pha}}+\varkappa\omicron_{\mathrm{pot}} .
+\mathcal E=-\frac{1}{2\pi}\,\partial_{t'}\theta_{\mathrm{pha}}+\varkappa\omicron_{\mathrm{pot}} .
 $$
 
 Both are invariant term by term: the phase's gradient shifts by $\varkappa\nabla\Gamma$ and $\vec A$ by $-\vec\nabla_\Phi\Gamma$; the phase's rate shifts by $-\varkappa\partial_{t'}\Gamma$ and $\omicron_{\mathrm{pot}}$ by $+\partial_{t'}\Gamma$. Neither the phase nor its rate is invariant alone, and the pairing is the statement that the fluid's data are the invariants and the chart's coordinates are not.
@@ -133,7 +133,7 @@ The rank is two, and the electric field never enters. $\vec\omega$ is a three-ve
 **The canonical circulation is quantised always and the kinetic circulation only where the flux vanishes.** Around a loop that links a nodal line,
 
 $$
-\oint\vec v\cdot\mathrm{d}\vec l=\frac{h\,n+\varkappa\,\digamma_{\mathrm{flx}}}{m},
+\oint\vec v\cdot\mathrm{d}\vec l=\frac{n+\varkappa\,\digamma_{\mathrm{flx}}}{m},
 \qquad
 \digamma_{\mathrm{flx}}=\oint\vec A\cdot\mathrm{d}\vec l=\int_{\Sigma}\vec B\cdot\mathrm{d}\vec S,
 $$
@@ -148,7 +148,7 @@ The Aharonov–Bohm statement and the fluxoid are the same identity read twice. 
 
 ## What the Coupling Does Not Change
 
-**Density, quantum potential and stress are untouched, and the reason is one type.** $\rho_{\mathrm{num}}=\varrho^{2}$ is the scale's; $Q$ is the scale's Laplacian; $\sigma_{Q,ij}=\frac{hc}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ is the scale's second derivatives. The connection is central imaginary, joins the phase bracket, and cannot reach the scale. So the stress identity of the free article holds verbatim, with the same tensor and the same force:
+**Density, quantum potential and stress are untouched, and the reason is one type.** $\rho_{\mathrm{num}}=\varrho^{2}$ is the scale's; $Q$ is the scale's Laplacian; $\sigma_{Q,ij}=\frac{c}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ is the scale's second derivatives. The connection is central imaginary, joins the phase bracket, and cannot reach the scale. So the stress identity of the free article holds verbatim, with the same tensor and the same force:
 
 $$
 \partial_{j}\sigma_{Q,ij}=-\rho_{\mathrm{num}}\,\partial_{i}Q,
@@ -213,19 +213,19 @@ The stress identity, the absence of an equation of state and the non-dissipativi
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon\,e_t$ | The central field, in its word |
 | $\varkappa$ | Coupling; minus the electric charge, $q=-\varkappa$ |
 | $\omicron_{\mathrm{pot}}$, $\vec A$ | Scalar and vector potentials |
-| $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ | Action; representative-dependent |
+| $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | Action; representative-dependent |
 | $\vec p_{\mathrm{can}}=\vec\nabla_\Phi S$ | Canonical momentum; a gradient |
 | $\vec\pi=\vec\nabla_\Phi S-q\vec A$ | Kinetic momentum; invariant |
 | $\vec v=\vec\pi/m$ | Velocity; invariant |
-| $\mathcal E=-\frac{h}{2\pi}\partial_{t'}\theta_{\mathrm{pha}}+\varkappa\omicron_{\mathrm{pot}}$ | Kinetic energy; invariant |
+| $\mathcal E=-\frac{1}{2\pi}\partial_{t'}\theta_{\mathrm{pha}}+\varkappa\omicron_{\mathrm{pot}}$ | Kinetic energy; invariant |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | Density; invariant |
 | $\vec j=\rho_{\mathrm{num}}\vec v$ | Current; the charge current is $\varkappa\vec j$ |
-| $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | Quantum potential; unchanged by the coupling |
-| $\sigma_{Q,ij}=\frac{hc}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ | Quantum stress; unchanged by the coupling |
+| $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | Quantum potential; unchanged by the coupling |
+| $\sigma_{Q,ij}=\frac{c}{16\pi^{2}\nu_m}\rho_{\mathrm{num}}\partial_{i}\partial_{j}\ln\rho_{\mathrm{num}}$ | Quantum stress; unchanged by the coupling |
 | $\vec\omega=\vec\nabla_\Phi\times\vec v$ | Vorticity; $\varkappa\vec B/m$ |
 | $\vec E=-\vec\nabla_\Phi\omicron_{\mathrm{pot}}-\partial_{t'}\vec A$, $\vec B=\vec\nabla_\Phi\times\vec A$ | Field strengths |
 | $\digamma_{\mathrm{flx}}=\oint\vec A\cdot\mathrm{d}\vec l$ | Magnetic flux through a spanning surface |
-| $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi i\varkappa\Gamma}{h})$ | Local transformation |
+| $\digamma_{\mathrm{cph}}=\exp(2\pi i\varkappa\Gamma)$ | Local transformation |
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part |
 
 ## Further Reading

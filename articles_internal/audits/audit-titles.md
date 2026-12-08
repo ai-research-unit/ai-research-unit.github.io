@@ -1,5 +1,7 @@
 # Audit of Titles and File Names
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *What this file is.* A measurement of the agreement between the title of each article and the name of its file, over both published collections. Written 2026-11-23 on the working tree. **The rule the repair follows: when a title and a file name disagree, the title wins and the file is renamed** (§*The rule: the file name follows the title*). It lists what differs, sorts the differences by cause, separates the tolerated spellings from the defects, and closes with the options. §The Repair records the repair that followed, so the measurement above §The Repair is the state before it.
 
 *The rule it measures.* The corpus states the rule twice, in *Index and Notation Conventions*:

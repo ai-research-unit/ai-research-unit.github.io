@@ -19,7 +19,7 @@
 
 **Why the test is the right one.** A parameter is a degree of freedom of the theory: it is what an experiment measures and what the theory cannot derive. A unit is a choice of ruler: it is what a convention fixes and what no experiment measures. The distinction is exactly the distinction between "a number in the action" and "a number in the units", and it is operational rather than verbal.
 
-**How to apply it.** Take the coefficient, ask whether the functional multiplies a field monomial by it. If yes, it is a parameter. If the number appears only in the relation between the action and the exponent — in $e^{iS/h}$, in $c$ inside $\tilde F$ — it is a unit, because no field monomial carries it.
+**How to apply it.** Take the coefficient, ask whether the functional multiplies a field monomial by it. If yes, it is a parameter. If the number appears only in the relation between the action and the exponent — in $e^{iS}$, in $c$ inside $\tilde F$ — it is a unit, because no field monomial carries it.
 
 **The one subtlety.** A number can multiply a row *and* be fixed by a convention. The gauge parameter $\xi$ is the example: it multiplies a row of the *gauge-fixed* functional, but physical amplitudes do not depend on it. The census below counts parameters of the *unfixed* functional, where $\xi$ does not appear at all, and 3.8 treats $\xi$'s disappearance as its own theorem. So $\xi$ is neither a parameter nor a unit here; it is a gauge artefact, and the census is stated on the unfixed functional to keep it out.
 
@@ -43,7 +43,7 @@
 
 ## The Two Units
 
-**Why $h$ is a unit.** $h$ appears in the exponent $e^{iS/h}$ and in the covariant derivative's coefficient $2\pi q/h$. Neither appearance is a row: the exponent is the definition of the path integral, and the derivative's coefficient is a normalisation fixed by the requirement that the phase advance by $2\pi$ when the line integral equals $h/q$. Change $h$ and every mass frequency $\nu=mc/h$ changes, but no ratio of masses changes, and no observable changes. That is the definition of a unit.
+**Why $h$ is a unit.** $h$ appears in the exponent $e^{iS}$ and in the covariant derivative's coefficient $2\pi q$. Neither appearance is a row: the exponent is the definition of the path integral, and the derivative's coefficient is a normalisation fixed by the requirement that the phase advance by $2\pi$ when the line integral equals $h/q$. Change $h$ and every mass frequency $\nu=mc$ changes, but no ratio of masses changes, and no observable changes. That is the definition of a unit.
 
 **Why $c$ is a unit.** $c$ appears inside $\tilde F=c\,\mathrm{Vect}(\ldots)$ and in the relation between the time and space units. It multiplies no monomial's coefficient: $\tilde F\tilde F^{\natural}$ is $c^{2}$ times a bilinear, and the $c^{2}$ is absorbed into the definition of the electric field's units. Change $c$ and every length is relabelled in time units; no ratio changes.
 
@@ -81,7 +81,7 @@
 
 ## The Derivation, Step by Step
 
-**Step one: read the derivative.** The covariant derivative of 1.1 is $\tilde\nabla_{\mathrm{gco}}=\tilde\nabla_\Phi+\frac{2\pi iq}{h}\tilde A_\Phi$. It contains one coupling, $q$, and one constant, $h$. The $q$ is dimensionless in natural units and the $h$ carries the dimensions, so the pair $(q,h)$ is one number and one unit.
+**Step one: read the derivative.** The covariant derivative of 1.1 is $\tilde\nabla_{\mathrm{gco}}=\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$. It contains one coupling, $q$, and one constant, $h$. The $q$ is dimensionless in natural units and the $h$ carries the dimensions, so the pair $(q,h)$ is one number and one unit.
 
 **Step two: read the kinetic terms' scales.** The fermion's mass term is $m_{1/2}\bar\psi\psi$ and the scalar's is $m_0^{2}\tilde\Xi^{\natural}\tilde\Xi$. The two masses are two independent numbers, and they cannot be related by the algebra, because the algebra is scale-free.
 

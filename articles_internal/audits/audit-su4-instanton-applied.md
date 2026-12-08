@@ -1,5 +1,7 @@
 # __What Was Applied: The $\mathrm{SU}(4)$ Instanton__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Companion to `audit-su4-instanton.md`.* **The decisions were taken and the patches made. Two articles changed: the instanton article and the Lagrangian article.**
 
 ## The Changes

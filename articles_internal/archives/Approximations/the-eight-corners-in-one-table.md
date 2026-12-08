@@ -1,5 +1,7 @@
 # __The Eight Corners in One Table__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-eight-corners-in-one-table_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -73,7 +75,7 @@ $$
 Case 7, $1/N\to0$ and small gradients. The amplitude–phase split is exact and the quantum-potential term is the only thing dropped.
 
 $$
-\mathcal L_7=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{h^{2}}{32\pi^{2}m}\frac{(\nabla\rho)^2}{\rho}\;\longrightarrow\;-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\varepsilon(\rho)
+\mathcal L_7=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{1}{32\pi^{2}m}\frac{(\nabla\rho)^2}{\rho}\;\longrightarrow\;-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\varepsilon(\rho)
 $$
 
 **Case 8, no expansion.** Nothing is deleted and nothing is expanded; the $\theta$ line, absent as a row in unitary gauge, is a row here.
@@ -98,11 +100,11 @@ Six contributions, four corners, and one matching coefficient.
 
 | Contribution | Size | Corner |
 |---|---|---|
-| the Bohr levels | $13.6\ \mathrm{eV}$ | 3 |
-| fine structure, $2p_{3/2}$–$2p_{1/2}$ | $10.969\ \mathrm{GHz}$ | 3, or 4 for the loop-corrected version |
-| the Lamb shift, $2s_{1/2}$–$2p_{1/2}$ | $1057.845\ \mathrm{MHz}$ | 4, and impossible in 3 |
-| hyperfine, $1s$ | $1420.405751\ \mathrm{MHz}$ | 4, limited by the proton's magnetism |
-| the proton charge radius | $0.84\ \mathrm{fm}$ | 6, a matching coefficient |
+| the Bohr levels | $4.4439\times10^{-28}$ | 3 |
+| fine structure, $2p_{3/2}$–$2p_{1/2}$ | $1.4822\times10^{-33}$ | 3, or 4 for the loop-corrected version |
+| the Lamb shift, $2s_{1/2}$–$2p_{1/2}$ | $1.4295\times10^{-34}$ | 4, and impossible in 3 |
+| hyperfine, $1s$ | $1.9194\times10^{-34}$ | 4, limited by the proton's magnetism |
+| the proton charge radius | $2.0734\times10^{19}$ | 6, a matching coefficient |
 | finite nuclear size beyond the radius | $\mathcal{O}(r_p^2)$ corrections | 6, higher orders |
 
 The lesson is in the fifth row. The proton radius is not computed by any corner of this lattice; it is measured, and it enters case 4 as an input. The muonic-hydrogen Lamb shift is measured to $202.37\ \mathrm{meV}$ and the theory is limited by this input, whose electronic and muonic determinations differ by about $4\%$. A prediction "to twelve digits" is therefore a prediction to twelve digits *given* a number that is known to four.
@@ -151,7 +153,7 @@ The table is not monotone in any coordinate. That is the section's final structu
 3. The non-monotonicity. Accuracy is not ordered by any single coordinate.
 4. The kinds of error. Four: a power of $\alpha$, a power of $Z\alpha$, $1/N$, and none.
 5. Hydrogen. Six contributions from four corners, and the radius is an input.
-6. The radius. $0.84\ \mathrm{fm}$, measured, and it limits a twelve-digit prediction.
+6. The radius. $2.0734\times10^{19}$, measured, and it limits a twelve-digit prediction.
 7. The muon. Four corners in one number.
 8. The hadronic vacuum polarisation. $6.9\times10^{-8}$, and the two determinations disagree.
 9. The significance. $5.2\sigma$ with data-driven input, about $1\sigma$ with lattice input.

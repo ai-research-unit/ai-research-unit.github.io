@@ -21,7 +21,7 @@ The word is not the free article's word, and the difference is the article's fir
 
 **Three things are established.**
 
-*First, the coupling enters the logarithmic derivative as one central scalar per slot.* Because each component of the connection is a central scalar, $\frac{2\pi iϙ}{h}A_{\imath}$ passes through $\tilde A^{-1}$ and joins the logarithmic derivative without disturbing its types. It merges with the two central brackets — the scale and the phase — and it cannot reach either of the two frame brackets. That is a statement of type and not of size: a central scalar cannot produce a real vector part and cannot produce a Hermitian vector.
+*First, the coupling enters the logarithmic derivative as one central scalar per slot.* Because each component of the connection is a central scalar, $2\pi iϙA_{\imath}$ passes through $\tilde A^{-1}$ and joins the logarithmic derivative without disturbing its types. It merges with the two central brackets — the scale and the phase — and it cannot reach either of the two frame brackets. That is a statement of type and not of size: a central scalar cannot produce a real vector part and cannot produce a Hermitian vector.
 
 *Second, the local transformation is a translation of one parameter.* Multiplication of the field by a central unit multiplies the word and acts on $\theta_{\mathrm{pha}}$ alone. Infinitesimally that is exact with every other parameter fixed; the check is exact to machine precision. The chart therefore linearises the symmetry group, and the connection's whole content in the chart is that one coordinate is not physical.
 
@@ -69,11 +69,11 @@ The two branches are gone and nothing replaces them. The free article's branch s
 
 $$
 \tilde A^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde A
-=\tilde A^{-1}\frac{\partial\tilde A}{\partial R_{\imath}}+\frac{2\pi i\,ϙ}{h}A_{\imath}
+=\tilde A^{-1}\frac{\partial\tilde A}{\partial R_{\imath}}+2\pi i\,ϙA_{\imath}
 =\frac{\partial\ln \varrho}{\partial R_{\imath}}
 +i\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}
 +\tilde A^{-1}\frac{\partial\tilde A}{\partial R_{\imath}}\Big|_{\text{frame}}
-+\frac{2\pi i\,ϙ}{h}A_{\imath} .
++2\pi i\,ϙA_{\imath} .
 $$
 
 The last written term is the frame's share, and the point of the display is that the connection's term is separable: it is one central scalar per component, added after the word has been differentiated, with no factor of $\tilde A$ or $\tilde A^{-1}$ attached to it. That separability is not an approximation. It follows from $\tilde A_\Phi$ having central scalar coefficients, which is the abelian case, and it fails the moment the connection's coefficients are elements rather than scalars.
@@ -88,17 +88,17 @@ $$
 
 The four terms have four different algebraic types: a real central scalar; a central imaginary number; a Hermitian vector conjugated by the rotor; a real vector part. Those are the four brackets of the polar corpus, and the word's four factors produce them one for one.
 
-The connection touches two of the four. The added term's temporal slot is $\frac{2\pi iϙ}{h}A_t=-\frac{2\pi ϙ}{h}a'_t$ for a material connection $A_t=i a'_t$, a *real* central number; its spatial slots are $\frac{2\pi iϙ}{h}A_{\imath}$, central imaginary numbers because $A_{\imath}$ is real. So in every slot the connection is central, real in the temporal one and imaginary in the spatial ones, and the central scalars are spanned by the scale bracket and the phase bracket. The connection therefore merges with those two and with nothing else. In particular it cannot produce a Hermitian vector, so it cannot reach the boost bracket, and it cannot produce a real vector part, so it cannot reach the rotor bracket.
+The connection touches two of the four. The added term's temporal slot is $2\pi iϙA_t=-2\pi ϙa'_t$ for a material connection $A_t=i a'_t$, a *real* central number; its spatial slots are $2\pi iϙA_{\imath}$, central imaginary numbers because $A_{\imath}$ is real. So in every slot the connection is central, real in the temporal one and imaginary in the spatial ones, and the central scalars are spanned by the scale bracket and the phase bracket. The connection therefore merges with those two and with nothing else. In particular it cannot produce a Hermitian vector, so it cannot reach the boost bracket, and it cannot produce a real vector part, so it cannot reach the rotor bracket.
 
 The physical reading of that type statement. The connection shifts the four-momentum and does nothing else at this order. Slot by slot,
 
 $$
-\frac{h}{2\pi} c\,\kappa_t=E+ϙ c\,a'_t,
+\frac{1}{2\pi} c\,\kappa_t=E+ϙ c\,a'_t,
 \qquad
- \frac{h}{2\pi}\vec\kappa=\vec p-q\vec A,
+ \frac{1}{2\pi}\vec\kappa=\vec p-q\vec A,
 $$
 
-with $E=-\frac{h}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ and $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$ the free readings. The scalar and vector potentials are the two slots of one element, so the two classical substitutions are one substitution and no relative sign can be chosen. That is the coupled Dirac article's statement in the bosonic case, and it holds here for the same reason: the connection is one element and its slots are the algebra's.
+with $E=-\frac{1}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ and $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ the free readings. The scalar and vector potentials are the two slots of one element, so the two classical substitutions are one substitution and no relative sign can be chosen. That is the coupled Dirac article's statement in the bosonic case, and it holds here for the same reason: the connection is one element and its slots are the algebra's.
 
 What the type statement does not say. It does not say that the potential cannot affect the frame. It says that the potential cannot affect the frame *at the level of the logarithmic derivative*, that is, not through the additive term. The frame responds to the potential through the equation, because the equation relates the brackets to each other and a shift in one moves the others. The distinction is the difference between the coupling's location and its consequences, and the free Dirac polar article makes the same distinction for the spin.
 
@@ -118,11 +118,11 @@ so the local transformation is the translation of $\theta_{\mathrm{pha}}$ by $\v
 
 **Why it is exact.** $\digamma_{\mathrm{cph}}$ is central, so it passes to the left through the whole word and multiplies the leftmost factor; and the leftmost factor is the phase factor, whose argument is additive. No other factor is touched, because no other factor carries a central scalar.
 
-What it says about the connection. For a pure-connection, $A_{\imath}=\partial_{\imath}\Lambda$, the added term is $\frac{2\pi iϙ}{h}\partial_{\imath}\Lambda$, so
+What it says about the connection. For a pure-connection, $A_{\imath}=\partial_{\imath}\Lambda$, the added term is $2\pi iϙ\partial_{\imath}\Lambda$, so
 
 $$
-i\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}+\frac{2\pi i\,ϙ}{h}A_{\imath}
-=i\frac{\partial}{\partial R_{\imath}}\Bigl(\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}\Lambda\Bigr),
+i\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}+2\pi i\,ϙA_{\imath}
+=i\frac{\partial}{\partial R_{\imath}}\Bigl(\theta_{\mathrm{pha}}+2\pi ϙ\Lambda\Bigr),
 $$
 
 and the whole effect of the potential is absorbed by a reparameterisation of one coordinate. That is the polar statement of local invariance, and it is a statement about the angle and not about the field.
@@ -205,7 +205,7 @@ $$
 
 with eight real parameters and the word a bijection onto the N-regular set. The free field's two-factor word is the real slice of this one: the phase and the rotor are the two factors that reality removes and the charge restores, and the norm $\langle\tilde A\rangle_\natural=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ is the single line that shows it.
 
-The connection is central per slot, so it merges with the scale and the phase brackets and cannot touch the boost or the rotor; the four-momentum shift $\frac{h}{2\pi} c\kappa_t=E+ϙca'_t$, $\frac{h}{2\pi}\vec\kappa=\vec p-q\vec A$ is one substitution in one element. The local transformation is the translation of $\theta_{\mathrm{pha}}$ alone, exact infinitesimally. The equation is second order, the chart exhibits no primary constraint, and that is the difference between this sector and the first-order sectors of the Schrödinger and Dirac companions. The mass term is $\varrho^{2}$ exactly when the rotor is trivial, because the boost is a Lorentz transformation and the rotor is not.
+The connection is central per slot, so it merges with the scale and the phase brackets and cannot touch the boost or the rotor; the four-momentum shift $\frac{1}{2\pi} c\kappa_t=E+ϙca'_t$, $\frac{1}{2\pi}\vec\kappa=\vec p-q\vec A$ is one substitution in one element. The local transformation is the translation of $\theta_{\mathrm{pha}}$ alone, exact infinitesimally. The equation is second order, the chart exhibits no primary constraint, and that is the difference between this sector and the first-order sectors of the Schrödinger and Dirac companions. The mass term is $\varrho^{2}$ exactly when the rotor is trivial, because the boost is a Lorentz transformation and the rotor is not.
 
 ## Summary of Notation
 
@@ -218,14 +218,14 @@ The connection is central per slot, so it merges with the scale and the phase br
 | $\theta_{\mathrm{axr}}\in[0,2\pi],\ \vec u_{\mathrm r}\in S^{2}$ | Angle and axis of the rotor |
 | $\mathbb{B}$, $\mathbb{B}_\Phi$, $\mathbb{B}_\Psi$ | The algebra, its material and informational sectors |
 | $\tilde A_\Phi=A_te_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$ | The connection; $A_t=i a'_t$ imaginary, $A_{\imath}$ real in the material case |
-| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ | The central per-component covariant derivative |
+| $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | The central per-component covariant derivative |
 | $\Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U$, $\rho_{\imath}=\tilde u^{-1}\partial_{\imath}\tilde u$ | The frame's two logarithmic derivatives |
 | $\tilde A^{-1}\partial_{\imath}\tilde A$ | The four brackets: scale, phase, boost, rotor |
-| $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{ϙ}{h}\tilde A_\Phi$ | Covariant wavevector; the one substitution |
-| $\kappa_t,\vec\kappa$ | Its components; $\frac{h}{2\pi} c\kappa_t=E+ϙca'_t$, $\frac{h}{2\pi}\vec\kappa=\vec p-q\vec A$ |
-| $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$ | Central phase unit; $\vartheta_{\mathrm{cph}}=\frac{2\pi ϙ\Lambda}{h}$ |
+| $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$ | Covariant wavevector; the one substitution |
+| $\kappa_t,\vec\kappa$ | Its components; $\frac{1}{2\pi} c\kappa_t=E+ϙca'_t$, $\frac{1}{2\pi}\vec\kappa=\vec p-q\vec A$ |
+| $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$ | Central phase unit; $\vartheta_{\mathrm{cph}}=2\pi ϙ\Lambda$ |
 | $\tilde F$ | Curvature of the connection; scalar-free, so blind to the constraint |
-| $\nu_m=\frac{mc}{h}$ | Mass wave number |
+| $\nu_m=mc$ | Mass wave number |
 
 ## Further Reading
 

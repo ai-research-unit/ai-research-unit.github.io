@@ -17,13 +17,13 @@ Why this corner is not case 2. [Classical Relativity](classical-relativity-the-c
 
 ## The Lagrangian of the Corner
 
-The amplitude–phase split is exact; the corner's one deletion is the quantum potential. Substituting $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ into the general Schrödinger-type row gives, identically and with no approximation,
+The amplitude–phase split is exact; the corner's one deletion is the quantum potential. Substituting $\Xi=\sqrt\rho\,e^{iS2\pi}$ into the general Schrödinger-type row gives, identically and with no approximation,
 
 $$
-\mathcal L=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{h^{2}}{32\pi^{2}m}\frac{(\nabla\rho)^2}{\rho},
+\mathcal L=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\frac{1}{32\pi^{2}m}\frac{(\nabla\rho)^2}{\rho},
 $$
 
-and the corner deletes the second term, which is the quantum potential in its density form, $-\frac{h^{2}}{8\pi^{2}m}\frac{\nabla^2\sqrt\rho}{\sqrt\rho}$ up to a total derivative:
+and the corner deletes the second term, which is the quantum potential in its density form, $-\frac{1}{8\pi^{2}m}\frac{\nabla^2\sqrt\rho}{\sqrt\rho}$ up to a total derivative:
 
 $$
 \mathcal L_{\mathrm{fluid}}=-\rho\Bigl(\dot S+\frac{(\nabla S)^2}{2m}+V\Bigr)-\varepsilon(\rho).
@@ -47,12 +47,12 @@ with the quantised circulation $\oint\mathbf u\cdot d\mathbf l=h n/m$ the residu
 
 Three steps, and the third one is the truncation.
 
-Step one: the amplitude–phase split. Write the wavefunction or the field as $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$, so that $\rho$ is a density and $u_\mu=\partial_\mu S/m$ is a velocity. The substitution is exact; nothing has been discarded yet.
+Step one: the amplitude–phase split. Write the wavefunction or the field as $\Xi=\sqrt\rho\,e^{iS2\pi}$, so that $\rho$ is a density and $u_\mu=\partial_\mu S/m$ is a velocity. The substitution is exact; nothing has been discarded yet.
 
 Step two: the quantum potential. The real part of the equation produces
 
 $$
-u_\nu\partial_\nu u_\mu=\partial_\mu\Bigl(-\frac{h^{2}}{8\pi^{2}m^2}\frac{\Box\sqrt\rho}{\sqrt\rho}\Bigr),
+u_\nu\partial_\nu u_\mu=\partial_\mu\Bigl(-\frac{1}{8\pi^{2}m^2}\frac{\Box\sqrt\rho}{\sqrt\rho}\Bigr),
 $$
 
 which is Euler's equation with an extra pressure-like term — the quantum potential. It is the only term in the equation that is not a function of $\rho$ and $u$ alone through a local equation of state, and it is what makes the system quantum.
@@ -93,7 +93,7 @@ Two coordinates, and one of them is not small in this theory.
 |---|---|---|
 | the gradient expansion | $(\ell/L)^2$ | small for a slowly varying density, and controllable |
 | the $1/N$ expansion | $1/N=1/3$ for colour | not small, and not improvable by experiment |
-| the neglected quantum potential | $\frac{h^{2}}{4\pi^{2}}\Box\sqrt\rho/(2m^2\sqrt\rho)$ | zero by construction in the corner |
+| the neglected quantum potential | $\frac{1}{4\pi^{2}}\Box\sqrt\rho/(2m^2\sqrt\rho)$ | zero by construction in the corner |
 
 The honest statement is that $1/N=1/3$ is not a small parameter. For QED with one species the expansion is in $1$ and there is no $N$; for QCD with three colours the expansion is in $1/3$, and a $30\%$ error is not an error bar but a warning. This is why the large-$N$ corner is used for *structure* — which operators are leading, which are suppressed, why the meson spectrum is narrow — rather than for numbers.
 
@@ -125,7 +125,7 @@ Its value in this section is as a demonstration that the quantum potential is a 
 | Symbol | Meaning |
 |---|---|
 | $\rho$, $u_\mu$, $s_\mu$ | density, velocity, spin density: the fluid variables |
-| quantum potential | $-\frac{h^{2}}{4\pi^{2}}\Box\sqrt\rho/(2m^2\sqrt\rho)$, the term the corner drops |
+| quantum potential | $-\frac{1}{4\pi^{2}}\Box\sqrt\rho/(2m^2\sqrt\rho)$, the term the corner drops |
 | $\ell/L$ | the gradient expansion parameter |
 | $N$ | the number of species or colours; $1/N$ is the mean-field parameter |
 | Takabayasi equations | continuity, Euler, spin transport, and closure for a spin-½ fluid |

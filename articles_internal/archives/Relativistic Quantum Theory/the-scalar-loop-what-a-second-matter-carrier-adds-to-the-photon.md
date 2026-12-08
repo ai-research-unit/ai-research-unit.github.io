@@ -39,7 +39,7 @@ $$
 i\Pi^{\mu\nu}_{\text{seagull}}=2iq^{2}g^{\mu\nu}\int\frac{\mathrm{d}^{4}p}{(2\pi)^{4}}\frac{1}{p^{2}-m_0^{2}} .
 $$
 
-**Why the coefficient is $2iq^{2}$.** The expansion of $(\tilde\nabla+\frac{2\pi iq}{h}\tilde A)^{2}$ gives a cross term $2\times\frac{2\pi iq}{h}\tilde A\tilde\nabla$ and a square term $(\frac{2\pi iq}{h})^{2}\tilde A^{2}$. The square term's coefficient is the seagull's, and the $2$ is the binomial's.
+**Why the coefficient is $2iq^{2}$.** The expansion of $(\tilde\nabla+2\pi iq\tilde A)^{2}$ gives a cross term $2\times2\pi iq\tilde A\tilde\nabla$ and a square term $(2\pi iq)^{2}\tilde A^{2}$. The square term's coefficient is the seagull's, and the $2$ is the binomial's.
 
 **Why it is a tadpole.** The seagull has one loop and no external momentum dependence: it is a closed scalar loop with two photon legs at one point. Its integral is the scalar's tadpole, and it is quadratically divergent.
 

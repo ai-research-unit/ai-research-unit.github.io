@@ -179,7 +179,7 @@ than three.
 
 ## Further Reading
 
-- [Forty-Six of Sixty-Two](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The parent's count and its three refusals.
+- [Forty-Six of Sixty-Two](forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down.html). The parent's count and its three refusals.
 - [Sixty-One of Sixty-Two](sixty-one-of-sixty-two.html). The massless-traceless case, where the count moves by fifteen.
 - [Sixty-Two of Sixty-Two](sixty-two-of-sixty-two.html). The massless-scalar case, where all sixteen scalars are massless.
 - [Origin of the Model: The Degenerate-Scalar Value](origin-of-the-model-the-degenerate-scalar-value.html). The deletion, the counts and the sixteen at $\mu_{\Xi}$.

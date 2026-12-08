@@ -5,7 +5,7 @@
 
 **Claim.** Degeneracy — $N(\tilde\Xi)=0$, the vanishing of the quaternionic norm — is not excluded by the Dirac pair: for a massive plane wave every element of $\mathbb{B}$ is the polarization of exactly one solution and the pair fixes only the split, while at $\nu_m=0$ every non-zero one-sided solution is degenerate, the cone carries exactly two non-zero sectors $\Sigma_{01}$ (a scaled projection) and $\Sigma_{00}$ (a nilpotent), and the polar word is absent on both.
 
-**Symbols:** $N(\tilde Q)=\tilde Q\tilde Q^{\natural}$ the quaternionic norm, the determinant of the matrix model and multiplicative; $\tilde Q=Q_te_t+\vec Q$ with $B^2=Q_x^2+Q_y^2+Q_z^2$ and $N=Q_t^2+B^2$; $\nu_m=mc/h$; $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ the wave biquaternion; $\theta_{\mathrm{pwp}}$ the plane-wave angle; $A=e_t+\frac{i}{2\pi\nu_m}\tilde\Upsilon_\Phi$ the factor; $\gamma=\nu_t^{\prime}/\nu_m$; $\eta$ the non-zero eigenvalue of a $\Sigma_{01}$ element, $\eta=2Q_t$; $\tilde\Pi_{\mathrm{id}}$ the idempotent; $\langle\cdot\rangle_*$ the definite norm.
+**Symbols:** $N(\tilde Q)=\tilde Q\tilde Q^{\natural}$ the quaternionic norm, the determinant of the matrix model and multiplicative; $\tilde Q=Q_te_t+\vec Q$ with $B^2=Q_x^2+Q_y^2+Q_z^2$ and $N=Q_t^2+B^2$; $\nu_m=mc$; $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ the wave biquaternion; $\theta_{\mathrm{pwp}}$ the plane-wave angle; $A=e_t+\frac{i}{2\pi\nu_m}\tilde\Upsilon_\Phi$ the factor; $\gamma=\nu_t^{\prime}/\nu_m$; $\eta$ the non-zero eigenvalue of a $\Sigma_{01}$ element, $\eta=2Q_t$; $\tilde\Pi_{\mathrm{id}}$ the idempotent; $\langle\cdot\rangle_*$ the definite norm.
 
 ## The Load-Bearing Ideas
 

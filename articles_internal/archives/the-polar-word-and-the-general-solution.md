@@ -9,14 +9,14 @@ $$
 \qquad\qquad
 \tilde\Xi(t')=\tilde Q(t')\,\tilde\Xi(0),
 \qquad
-\tilde Q(t')=\exp\Bigl(-i\frac{2\pi \tilde H_\Psi t'}{h}\Bigr).
+\tilde Q(t')=\exp\Bigl(-i2\pi \tilde H_\Psi t'\Bigr).
 $$
 
 The first is a parametrization of the field. The second is the solution of the equation. This note separates them and keeps them apart.
 
 **The difference in one sentence.** The first holds for every $N$-regular element of $\mathbb{B}$, whether or not it solves anything. The second holds only for the elements that solve the Schrödinger equation, and it says what they do in time. The first is a chart on the algebra; the second is the flow of the equation in that chart.
 
-**Why the note is needed.** A display with an amplitude, a phase, a boost and a rotor reads like an ansatz. Madelung's substitution $\tilde\Xi=A\,e^{\frac{2\pi iS}{h}}e_t$ is an ansatz: it names a class of fields and it drops six parameters. The word names no class and drops nothing. The reader who takes it for an ansatz takes it for a solution, and then asks how a solution can be a change of coordinates.
+**Why the note is needed.** A display with an amplitude, a phase, a boost and a rotor reads like an ansatz. Madelung's substitution $\tilde\Xi=A\,e^{2\pi iS}e_t$ is an ansatz: it names a class of fields and it drops six parameters. The word names no class and drops nothing. The reader who takes it for an ansatz takes it for a solution, and then asks how a solution can be a change of coordinates.
 
 **The four questions answered here.** First, in what sense the word is a parametrization and not a solution. Second, in what sense the propagator formula is the general solution. Third, how the two connect: the composition $\tilde Q\tilde\Xi$, read back in the chart. Fourth, whether the two unit factors $\tilde U_{\Psi,\mathrm b}$ and $\tilde u_{\mathrm r}$ are the identity, when they are, and why the propagator's own boost is the identity.
 
@@ -25,9 +25,9 @@ The first is a parametrization of the field. The second is the solution of the e
 **Conventions.** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $\natural$ is quaternion conjugation and $*$ the Hermitian one; $\mathrm{Sc}$ is the coefficient of $e_t$, and $2\,\mathrm{Sc}$ is the trace of the $2\times2$ image; $\langle\tilde X\rangle_{\natural}=\tilde X\tilde X^{\natural}$ is the quaternionic norm and $N(\tilde X)=\langle\tilde X\rangle_{\natural}$ its value, which is the determinant of the image. The Hamiltonian is $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t\in\mathbb{R}$ and $\vec h_\Psi\in\mathbb{R}^{3}$, so $\tilde H_\Psi^{*}=\tilde H_\Psi$. Time is $t'$ and the parent's material length is $r'_t=c\,t'$; the note uses $t'$ only. The two frequencies that recur are
 
 $$
-\omega_t=\frac{2\pi h_t}{h},
+\omega_t=2\pi h_t,
 \qquad
-\omega_\Psi=\frac{2\pi |\vec h_\Psi|}{h},
+\omega_\Psi=2\pi |\vec h_\Psi|,
 \qquad
 \vec u_\Psi=\frac{\vec h_\Psi}{|\vec h_\Psi|}\ \ (\vec h_\Psi\neq0).
 $$
@@ -98,7 +98,7 @@ $$
 \frac{\partial A^{2}}{\partial t'}+\vec\nabla_\Phi\cdot\Bigl(A^{2}\frac{\vec\nabla_\Phi S}{m}\Bigr)=0,
 $$
 
-with $A=\varrho$, $S=\frac{h}{2\pi}\alpha$. Those are Madelung's equations, and they are a rewriting of the equation for that class. A reader who meets the four-factor word after Madelung reads it as the same kind of object. It is not: Madelung's form is the word restricted to the central class, where the boost and the rotor have collapsed (§4.2).
+with $A=\varrho$, $S=\frac{1}{2\pi}\alpha$. Those are Madelung's equations, and they are a rewriting of the equation for that class. A reader who meets the four-factor word after Madelung reads it as the same kind of object. It is not: Madelung's form is the word restricted to the central class, where the boost and the rotor have collapsed (§4.2).
 
 **The word is a coordinate system, and coordinates are not dynamics.** The rest of this note is the dynamics written in those coordinates.
 
@@ -111,16 +111,16 @@ with $A=\varrho$, $S=\frac{h}{2\pi}\alpha$. Those are Madelung's equations, and 
 $$
 \boxed{\;\tilde\Xi(t')=\tilde Q(t')\,\tilde\Xi(0),
 \qquad
-\tilde Q(t')=\exp\Bigl(-i\frac{2\pi \tilde H_\Psi t'}{h}\Bigr)\;}
+\tilde Q(t')=\exp\Bigl(-i2\pi \tilde H_\Psi t'\Bigr)\;}
 $$
 
 for every $\tilde\Xi(0)\in\mathbb{B}$. The formula is exact. It is not a perturbation, not a semiclassical approximation, and not restricted to an ideal or a sector.
 
-**Why it is exact.** The equation is $i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ with $\tilde H_\Psi$ independent of $t'$. Differentiating the display gives
+**Why it is exact.** The equation is $i \frac{1}{2\pi}\,\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ with $\tilde H_\Psi$ independent of $t'$. Differentiating the display gives
 
 $$
-i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi
-=i \frac{h}{2\pi}\,\Bigl(-i\frac{2\pi \tilde H_\Psi}{h}\Bigr)\tilde Q\tilde\Xi(0)
+i \frac{1}{2\pi}\,\partial_{t'}\tilde\Xi
+=i \frac{1}{2\pi}\,\Bigl(-i2\pi \tilde H_\Psi\Bigr)\tilde Q\tilde\Xi(0)
 =\tilde H_\Psi\tilde Q\tilde\Xi(0)
 =\tilde H_\Psi\tilde\Xi,
 $$
@@ -273,7 +273,7 @@ $$
 \frac{d\theta_{\mathrm r}}{dt'}=2\omega_\Psi\cos\theta_{\mathrm{axr}},
 $$
 
-where $\theta_{\mathrm{axr}}$ is the angle between the rotor's axis and $\vec u_\Psi$. The sign follows the branch, not the physics: the branch $(\theta_{\mathrm r},\vec u_{\mathrm r})\mapsto(\theta_{\mathrm r}+2\pi,\vec u_{\mathrm r})$ replaces $\tilde u_{\mathrm r}$ by $-\tilde u_{\mathrm r}$, which the shift $\alpha\mapsto\alpha+\pi$ absorbs, and the derivative changes sign with it. The element law $\tilde u_{\mathrm r}(t')=\tilde u_Q(t')\tilde u_{\mathrm r}(0)$ carries no such ambiguity. The angle is therefore not driven at the gap unless the two axes are parallel, and over time it oscillates rather than grows: in one run with $$h=2\pi$$ and $|\vec h_\Psi|=0.83$, the values at $t'=0,1,\dots,6$ were $4.72,\,4.79,\,3.71,\,2.42,\,4.87,\,4.61,\,3.43$. The additive law
+where $\theta_{\mathrm{axr}}$ is the angle between the rotor's axis and $\vec u_\Psi$. The sign follows the branch, not the physics: the branch $(\theta_{\mathrm r},\vec u_{\mathrm r})\mapsto(\theta_{\mathrm r}+2\pi,\vec u_{\mathrm r})$ replaces $\tilde u_{\mathrm r}$ by $-\tilde u_{\mathrm r}$, which the shift $\alpha\mapsto\alpha+\pi$ absorbs, and the derivative changes sign with it. The element law $\tilde u_{\mathrm r}(t')=\tilde u_Q(t')\tilde u_{\mathrm r}(0)$ carries no such ambiguity. The angle is therefore not driven at the gap unless the two axes are parallel, and over time it oscillates rather than grows: in one run with $h=2\pi$ and $|\vec h_\Psi|=0.83$, the values at $t'=0,1,\dots,6$ were $4.72,\,4.79,\,3.71,\,2.42,\,4.87,\,4.61,\,3.43$. The additive law
 
 $$
 \theta_{\mathrm r}(t')=\theta_{\mathrm r}(0)+2\omega_\Psi t'
@@ -331,7 +331,7 @@ $$
 \alpha\equiv\arg\Xi_t\ (\mathrm{mod}\ \pi),
 $$
 
-checked on a hundred random central fields to $4.4\times10^{-16}$. Two of the four factors have collapsed: the boost is the identity and the rotor is a sign, so the word is a scale, a phase and a sign. This is Madelung's pair with $A=\varrho$ and $S=\frac{h}{2\pi}\alpha$.
+checked on a hundred random central fields to $4.4\times10^{-16}$. Two of the four factors have collapsed: the boost is the identity and the rotor is a sign, so the word is a scale, a phase and a sign. This is Madelung's pair with $A=\varrho$ and $S=\frac{1}{2\pi}\alpha$.
 
 **The sign of the rotor is the branch of the angle.** With $\alpha$ in $(-\pi/2,\pi/2]$, a central field whose argument lies outside the strip needs $\tilde u_{\mathrm r}=-e_t$. The sign is not a physical datum; it is the half-turn branch of the double cover, and it is the same ambiguity as $\alpha\mapsto\alpha+\pi$ in §1.3.
 
@@ -344,7 +344,7 @@ checked on a hundred random central fields to $4.4\times10^{-16}$. Two of the fo
 **The propagator's word has no boost at all.** The reason is the exponent. With $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ Hermitian,
 
 $$
--i\frac{2\pi \tilde H_\Psi}{h}=-\frac{2\pi i h_t}{h}\,e_t+\frac{2\pi \vec h_\Psi}{h}.
+-i2\pi \tilde H_\Psi=-2\pi i h_t\,e_t+2\pi \vec h_\Psi.
 $$
 
 The first term is an imaginary scalar and the second is a real vector. Exponentiating,
@@ -396,7 +396,7 @@ in the order $(e_t,\vec e_x,\vec e_y,\vec e_z)$, so $\omega_t=0.62$ and $\omega_
 
 ## 6. Where Each Statement Comes From
 
-**Hermitian versus anti-Hermitian.** The equation's generator is $-\frac{2\pi i\tilde H_\Psi}{h}$. Hermitian elements exponentiate to $*$-unitary ones, so the flow preserves the Hermitian norm. Inside the word, the boost is the Hermitian factor and the rotor is the real unitary one, and the two behave differently because they sit in the two sectors: $\tilde U_{\Psi,\mathrm b}\in\mathbb{B}_{\Psi}$ and $\tilde u_{\mathrm r}$ in the real quaternion subalgebra.
+**Hermitian versus anti-Hermitian.** The equation's generator is $-2\pi i\tilde H_\Psi$. Hermitian elements exponentiate to $*$-unitary ones, so the flow preserves the Hermitian norm. Inside the word, the boost is the Hermitian factor and the rotor is the real unitary one, and the two behave differently because they sit in the two sectors: $\tilde U_{\Psi,\mathrm b}\in\mathbb{B}_{\Psi}$ and $\tilde u_{\mathrm r}$ in the real quaternion subalgebra.
 
 **Why the real rotor cancels in both norms.** The rotor satisfies $\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{\natural}=e_t$ and $\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{*}=e_t$, and it commutes with the central factor because it is real. So it cancels in $\langle\tilde X\rangle_{\natural}$ and in $2\,\mathrm{Sc}(\tilde X^{\dagger}\tilde X)$. That is why neither norm reads it: the quaternionic norm sees the scale and the phase, and the Hermitian norm sees the scale and the boost.
 
@@ -413,7 +413,7 @@ in the order $(e_t,\vec e_x,\vec e_y,\vec e_z)$, so $\omega_t=0.62$ and $\omega_
 | Check | Residual |
 |---|---|
 | word rebuilt from the four coordinates | $1.6\times10^{-15}$ relative |
-| $i \frac{h}{2\pi}\,\partial_{t'}\tilde Q=\tilde H_\Psi\tilde Q$ | machine precision |
+| $i \frac{1}{2\pi}\,\partial_{t'}\tilde Q=\tilde H_\Psi\tilde Q$ | machine precision |
 | propagator's word: $\varrho=1$, boost $=e_t$ | $2.2\times10^{-16}$ |
 | propagator's word: $\alpha=-\omega_t t'$, $\tilde u_Q$ up to sign | $2.2\times10^{-16}$, $3.6\times10^{-16}$ |
 | $\tilde u_{\mathrm r}(t')=\tilde u_Q(t')\tilde u_{\mathrm r}(0)$ up to sign | $2.2\times10^{-15}$ |
@@ -446,7 +446,7 @@ $$
 
 equivalently $2\alpha\equiv2\arg\Xi_t\pmod{2\pi}$, because $\alpha=\frac12\operatorname{Arg}(\Xi_t^{2})$ and halving a congruence modulo $2\pi$ leaves a congruence modulo $\pi$. A counterexample is immediate: $\Xi_t=e^{2i}$ gives $\alpha=-1.1416$, and $2\alpha=-2.2832$ is not congruent to $2$ modulo $\pi$. The check over a hundred random central fields gives $4.4\times10^{-16}$ for the corrected form. The one-token correction has been applied to the parent article.
 
-**2. The rotor's angle is not linear, and the parent's sentence needs the qualifier.** The parent states $d\theta_{\mathrm r}/dt'=2|\vec h_\Psi|\frac{2\pi}{h}$ for the field's rotor angle. That is the propagator's rate. The field's angle runs at $2\omega_\Psi\cos\theta_{\mathrm{axr}}$ at $t'=0$ and oscillates in general (§3.3). The exact law is $\tilde u_{\mathrm r}(t')=\tilde u_Q(t')\tilde u_{\mathrm r}(0)$; the additive law is the special case of a trivial rotor or a parallel axis. The sentence belongs to the propagator's word, not to the field's.
+**2. The rotor's angle is not linear, and the parent's sentence needs the qualifier.** The parent states $d\theta_{\mathrm r}/dt'=2|\vec h_\Psi|2\pi$ for the field's rotor angle. That is the propagator's rate. The field's angle runs at $2\omega_\Psi\cos\theta_{\mathrm{axr}}$ at $t'=0$ and oscillates in general (§3.3). The exact law is $\tilde u_{\mathrm r}(t')=\tilde u_Q(t')\tilde u_{\mathrm r}(0)$; the additive law is the special case of a trivial rotor or a parallel axis. The sentence belongs to the propagator's word, not to the field's.
 
 **3. "The rotor's axis precesses at the gap" is loose.** What precesses is the frame the rotor carries. The axis of the composite $\tilde u_Q\tilde u_{\mathrm r}$ is a combination of the transported old axis, the Hamiltonian axis and their cross product; it deviates from the transported axis by up to $1.41$ rad in the check. The boost's axis does precess, because it is conjugated and not multiplied.
 
@@ -458,7 +458,7 @@ equivalently $2\alpha\equiv2\arg\Xi_t\pmod{2\pi}$, because $\alpha=\frac12\opera
 
 The polar word $\tilde\Xi=\varrho\,e^{i\alpha}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ is a parametrization of the units of $\mathbb{B}$, not a solution of the Schrödinger equation. It is a bijection between eight real coordinates and eight real components once the branches are fixed, it exists exactly on the complement of the zero-divisor cone, and it holds for every field, solution or not. A constant field has a word and fails the equation; that is the difference in one example.
 
-The general solution is $\tilde\Xi(t')=\tilde Q(t')\tilde\Xi(0)$ with $\tilde Q=\exp(-\frac{2\pi i\tilde H_\Psi t'}{h})$, exact for a time-independent Hamiltonian and for every initial element. The propagator's word is a central phase times a rotor, with scale $1$ and boost $e_t$ frozen; its phase runs at $-\omega_t$ and its rotor's angle at $2\omega_\Psi$, the mean and the gap of the two eigenvalues $h_t\pm|\vec h_\Psi|$.
+The general solution is $\tilde\Xi(t')=\tilde Q(t')\tilde\Xi(0)$ with $\tilde Q=\exp(-2\pi i\tilde H_\Psi t')$, exact for a time-independent Hamiltonian and for every initial element. The propagator's word is a central phase times a rotor, with scale $1$ and boost $e_t$ frozen; its phase runs at $-\omega_t$ and its rotor's angle at $2\omega_\Psi$, the mean and the gap of the two eigenvalues $h_t\pm|\vec h_\Psi|$.
 
 The two are linked by the composition $\tilde Q\tilde\Xi$, re-read in the chart: $\varrho$ and $\theta_{\mathrm{rpd}}$ are frozen, the phase runs, the rotor is multiplied on the left and the boost is conjugated. Six of the eight coordinates move and two are not coordinates but invariants: $\varrho$ is the fourth root of the conserved $|N|$, and $\theta_{\mathrm{rpd}}$ is the conserved Hermitian norm over $2r^{2}$. The determinant itself is not conserved; it turns with the central phase, $\langle\tilde\Xi(t')\rangle_{\natural}=e^{-2i\omega_t t'}\langle\tilde\Xi(0)\rangle_{\natural}$, which is the same statement as the phase running at $-\omega_t$. The chart does not diagonalise the flow: the element laws are linear, the coordinate laws are not, and the rotor's angle is additive only when the axes are parallel.
 
@@ -474,7 +474,7 @@ $\tilde U_{\Psi,\mathrm b}$ and $\tilde u_{\mathrm r}$ are not the identity. The
 | $\tilde\Xi$ | The field: one element of $\mathbb{B}$ |
 | $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ | Hermitian Hamiltonian |
 | $h_t,\ \vec h_\Psi$ | Its real scalar and real vector parts |
-| $\omega_t=\frac{2\pi h_t}{h},\ \omega_\Psi=\frac{2\pi \lvert\vec h_\Psi\rvert}{h}$ | The mean rate and the gap rate |
+| $\omega_t=2\pi h_t,\ \omega_\Psi=2\pi \lvert\vec h_\Psi\rvert$ | The mean rate and the gap rate |
 | $\vec u_\Psi=\vec h_\Psi/\lvert\vec h_\Psi\rvert$ | The Hamiltonian axis |
 | $N(\tilde\Xi)=\langle\tilde\Xi\rangle_{\natural}$ | Determinant; the word exists iff $N\neq0$ |
 | $\langle\tilde Q\rangle_{\natural}=e^{-2i\omega_t t'}$ | The propagator's quaternionic norm, not $e_t$ |
@@ -485,7 +485,7 @@ $\tilde U_{\Psi,\mathrm b}$ and $\tilde u_{\mathrm r}$ are not the identity. The
 | $\theta_{\mathrm r},\ \vec u_{\mathrm r}$ | Angle and axis of the rotor |
 | $\tilde U_{\Psi,\mathrm b}=\exp(i\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b})$ | The Hermitian positive boost |
 | $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm r}}{2}\vec u_{\mathrm r})$ | The real rotor |
-| $\tilde Q(t')=\exp(-\frac{2\pi i\tilde H_\Psi t'}{h})$ | The propagator |
+| $\tilde Q(t')=\exp(-2\pi i\tilde H_\Psi t')$ | The propagator |
 | $\tilde u_Q=\cos\theta\,e_t+\sin\theta\,\vec u_\Psi$ | The propagator's rotor, $\theta=\omega_\Psi t'$ |
 | $\alpha_Q=-\omega_t t'$ | The propagator's phase |
 | $\rho=2\,\mathrm{Sc}(\tilde\Xi^{\dagger}\tilde\Xi)$ | The Hermitian norm (density) |

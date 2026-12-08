@@ -15,14 +15,14 @@ Position in the block. This is the charged companion of [The Fourier Transform a
 
 ## Conventions
 
-The charged companion's: $\tilde A_\Phi=i a_t'e_t+\vec A$ with $a_t'$ and $\vec A$ real, the coupling $\varkappa$ being minus the electric charge, $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\varkappa}{h}\tilde A_\Phi$, and the local transformation $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi i\varkappa\Gamma}{h})$. The mechanical momentum is
+The charged companion's: $\tilde A_\Phi=i a_t'e_t+\vec A$ with $a_t'$ and $\vec A$ real, the coupling $\varkappa$ being minus the electric charge, $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\varkappa\tilde A_\Phi$, and the local transformation $\digamma_{\mathrm{cph}}=\exp(2\pi i\varkappa\Gamma)$. The mechanical momentum is
 
 $$
 \tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+\varkappa\tilde A_\Phi,
 \qquad
 \tilde V_\Phi=\frac{\tilde P_{\mathrm{mech},\Phi}}{m},
 \qquad
-\mathcal E=-\frac{h}{2\pi} c\,2\pi\nu_t'+\varkappa a_t' ,
+\mathcal E=-\frac{1}{2\pi} c\,2\pi\nu_t'+\varkappa a_t' ,
 $$
 
 and the field strength is $\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\tilde\nabla_\Phi\tilde A_\Phi$ read as the two-form of [Maxwell's Equations in the Biquaternionic Formulation](../../../articles_physics/maxwells-equations-in-the-biquaternionic-formulation.html). The symbol rule is the free companion's.
@@ -32,10 +32,10 @@ and the field strength is $\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-
 With a constant connection the equation is free in translated variables, so its modes are free modes with translated labels.
 
 $$
-\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{\varkappa}{h}\tilde A_\Phi ,
+\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\varkappa\tilde A_\Phi ,
 \qquad
-\Bigl(\nu_t'+\frac{\varkappa}{h}a_t'\Bigr)^{2}
--\Bigl\lvert\vec\nu_\Phi+\frac{\varkappa}{h}\vec A\Bigr\rvert^{2}=\nu_m^{2},
+\Bigl(\nu_t'+\varkappaa_t'\Bigr)^{2}
+-\Bigl\lvert\vec\nu_\Phi+\varkappa\vec A\Bigr\rvert^{2}=\nu_m^{2},
 $$
 
 that is, in the energy and the momentum,
@@ -43,7 +43,7 @@ that is, in the energy and the momentum,
 $$
 \frac{1}{c^{2}}\bigl(E+\varkappa c a_t'\bigr)^{2}-\lvert\vec p-q\vec A\rvert^{2}=m^{2}c^{2},
 \qquad
-E=\frac{h}{2\pi} c\,2\pi\nu_t',
+E=\frac{1}{2\pi} c\,2\pi\nu_t',
 \qquad
 \vec p=h\,\vec\nu_\Phi .
 $$
@@ -77,7 +77,7 @@ What survives at both rungs is the invariance statement. The curvature is the on
 The canonical and kinetic labels differ by the potential, so the transform has two supports and the choice between them is a choice of representative.
 
 $$
-\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{\varkappa}{h}\tilde A_\Phi
+\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\varkappa\tilde A_\Phi
 \qquad\Longleftrightarrow\qquad
 \text{the support in the kinetic variable}=\text{the free shell},
 $$
@@ -120,15 +120,15 @@ The fluid reads its velocity from the kinetic label, so the chart in which the f
 |---|---|
 | $\varkappa$ | The coupling; minus the electric charge |
 | $\tilde A_\Phi=i a_t'e_t+\vec A$ | The connection |
-| $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{\varkappa\tilde A_\Phi}{h}$ | The covariant label |
+| $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\varkappa\tilde A_\Phi$ | The covariant label |
 | $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+\varkappa\tilde A_\Phi$ | The mechanical momentum |
 | $\tilde V_\Phi=\tilde P_{\mathrm{mech},\Phi}/m$ | The four-velocity |
-| $\mathcal E=-\frac{h}{2\pi} c 2\pi\nu_t'+\varkappa a_t'$ | The kinetic energy |
+| $\mathcal E=-\frac{1}{2\pi} c 2\pi\nu_t'+\varkappa a_t'$ | The kinetic energy |
 | $\varkappa a_t'=mc^{2}$ | The Klein threshold |
 | $\tilde F$ | The field strength; the curvature |
 | $\omega=\varkappa F/m$ | The vorticity |
 | $Q_{\mathrm{qnt}}$ | The quantum potential; it moves the radius |
-| $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi i\varkappa\Gamma}{h})$ | The phase element; a linear $\Gamma$ translates the support |
+| $\digamma_{\mathrm{cph}}=\exp(2\pi i\varkappa\Gamma)$ | The phase element; a linear $\Gamma$ translates the support |
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part |
 
 ## Further Reading

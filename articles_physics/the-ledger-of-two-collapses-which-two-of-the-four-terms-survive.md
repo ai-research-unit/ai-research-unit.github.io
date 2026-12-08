@@ -246,7 +246,7 @@ spin as an exact label and the next relativistic order as its error.
 
 ## Further Reading
 
-- [The Darwin Lagrangian](the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error.html). The survivor computed exactly at its order.
+- [The Darwin Lagrangian](the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error.html). The survivor computed exactly at its order.
 - [Ampère Without Maxwell's Addition](ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes.html). The field equation the double limit leaves.
 - [The Plasma Frequency](the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have.html). The corner's collective mode.
 - [Debye Screening](debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length.html). The corner's other length.

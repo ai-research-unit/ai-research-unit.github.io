@@ -195,7 +195,7 @@ BARE_MAG = re.compile(r"(?<![\\\w.^{])(?:[1-9]\d{1,6})(?:\.\d+)?(?![0-9}])(?!\s*
 
 EXCLUDED_NAME = {"physics-units-and-the-original-planck-units.md",
                  "physics-units-and-the-original-planck-units_simplified.md"}
-EXCLUDED_DIRS = {"archives", "audits", "migration-reports", "__pycache__"}
+EXCLUDED_DIRS = {"migration-reports", "__pycache__"}
 
 
 # ---------------------------------------------------------------- helpers
@@ -623,13 +623,18 @@ def main(argv):
         r = sweep(f)
         results.append(r)
         hard = report(r, strict)
-        hits += hard
-        if hard:
-            failed += 1
-    tot = {k: sum(r["counts"][k] for r in results) for k in results[0]["counts"]}
+        if not r["exempt"]:
+            hits += hard
+            if hard:
+                failed += 1
+    # The records carry the pre-migration text on purpose; their counts are the
+    # subject of the record, so they are reported apart and not summed with the
+    # pages the migration is about.
+    live = [r for r in results if not r["exempt"]]
+    tot = {k: sum(r["counts"][k] for r in live) for k in results[0]["counts"]}
     print("\nTOTAL " + " ".join(f"{k}={v}" for k, v in tot.items()))
-    print(f"files {len(results)}  failing {failed}  hard hits {hits}  "
-          f"with sentence {sum(1 for r in results if r['present'])}")
+    print(f"files {len(results)}  exempt {len(results) - len(live)}  failing {failed}  "
+          f"hard hits {hits}  with sentence {sum(1 for r in live if r['present'])}")
     if as_json:
         pathlib.Path(as_json).write_text(json.dumps(results, indent=1))
         print(f"written {as_json}")

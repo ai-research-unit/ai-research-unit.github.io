@@ -1,5 +1,7 @@
 # __Audit: The SI Base Dimensions__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status.* One rule, one scan, one worklist. Every physical quantity in the physics corpus is written in the official SI base units and their powers. Nothing is expressed in a unit whose definition hides a constant.
 
 ## 1. The Rule

@@ -1,5 +1,7 @@
 # __The Petiau System and the Quantisation of Mass in Biquaternionic Form__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-petiau-system-and-the-quantisation-of-mass-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -174,7 +176,7 @@ where $\alpha$ is the fine-structure constant, $M_e$ the electron mass, and $N=0
 | 3 | — | $1.835\times10^{-26}$ | — |
 | 4 | — | $6.629\times10^{-26}$ | — |
 
-The agreement for $\mu$ and $\tau$ is at the level of a few parts in $10^3$, which for a one-parameter formula is striking. The formula predicts a fourth charged lepton at about $1.836\times10^{-26}\ \mathrm{kg}$ and a fifth near $6.596\times10^{-26}\ \mathrm{kg}$, neither of which exists in the observed spectrum — the electron, muon and tau exhaust the charged leptons, and a fourth is excluded by the $Z$-boson width. The formula is a fit to the three known leptons and does not extrapolate to a correct fourth.
+The agreement for $\mu$ and $\tau$ is at the level of a few parts in $10^3$, which for a one-parameter formula is striking. The formula predicts a fourth charged lepton at about $3.3654\times10^{-19}$ and a fifth near $1.209\times10^{-18}$, neither of which exists in the observed spectrum — the electron, muon and tau exhaust the charged leptons, and a fourth is excluded by the $Z$-boson width. The formula is a fit to the three known leptons and does not extrapolate to a correct fourth.
 
 ### The Quark Extension and the Moduli Ratio
 
@@ -218,7 +220,7 @@ Empirical, and not a framework result. Barut's leptonic formula and its quark ex
 
 4. The moduli assignment. The assignment of the harmonic and equianharmonic moduli to leptons and quarks is a choice. Whether the closed system selects the exceptional moduli — rather than admitting them among many — would be the test, and it is not made.
 
-5. The fourth lepton. Barut's formula predicts a charged lepton near $1.836\times10^{-26}\ \mathrm{kg}$, excluded by the $Z$ width. Any interpretation of the formula as a framework prediction has to explain the absence, and the source does not; the article records the formula as a fit with a wrong extrapolation.
+5. The fourth lepton. Barut's formula predicts a charged lepton near $3.3654\times10^{-19}$, excluded by the $Z$ width. Any interpretation of the formula as a framework prediction has to explain the absence, and the source does not; the article records the formula as a fit with a wrong extrapolation.
 
 ## Summary
 

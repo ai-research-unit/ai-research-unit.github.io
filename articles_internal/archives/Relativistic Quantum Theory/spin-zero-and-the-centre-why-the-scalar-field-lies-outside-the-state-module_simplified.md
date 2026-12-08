@@ -5,13 +5,13 @@
 
 **Claim.** A scalar field takes its value in the centre $\mathbb{B}_C$ (the elements fixed by conjugation under every rotation) and not in the carrier of states, and it escapes that carrier for three reasons that are one reason seen three ways: no one-dimensional module exists, the rotation-invariant subspace is the centre, and the trivial representation lives in a product of two states.
 
-**Symbols:** $\mathbb{B}$ the algebra; $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ a state, with its label $L$ or $R$; $\tilde\Pi_{\mathrm{id}}(\vec u)$ the pure state of the informational sector with unit direction $\vec u$; $\tilde r$ a unit real quaternion; $\tilde S_{\Psi,k}$ the rotation generators; $\tilde Q=\sum_\imath Q_\imath e_\imath$ a general element; $\mathbb{B}_C$ the centre; $\Box_\Phi$ the central scalar d'Alembertian; $\nu_m=mc/h$; $\tilde U$ a Lorentz element; $\mathfrak b(\tilde\Xi,\tilde\xi)=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\xi)$ the mixed pairing.
+**Symbols:** $\mathbb{B}$ the algebra; $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ a state, with its label $L$ or $R$; $\tilde\Pi_{\mathrm{id}}(\vec u)$ the pure state of the informational sector with unit direction $\vec u$; $\tilde r$ a unit real quaternion; $\tilde S_{\Psi,k}$ the rotation generators; $\tilde Q=\sum_\imath Q_\imath e_\imath$ a general element; $\mathbb{B}_C$ the centre; $\Box_\Phi$ the central scalar d'Alembertian; $\nu_m=mc$; $\tilde U$ a Lorentz element; $\mathfrak b(\tilde\Xi,\tilde\xi)=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\xi)$ the mixed pairing.
 
 ## The Load-Bearing Ideas
 
 ### 1. A state carries spin one-half and no state is rotationally invariant
 
-Left multiplication keeps the label, so the $L$ part is a carrier of the left action in its own right, and the rotation subgroup acts on it by $\tilde\Xi\mapsto\tilde r\tilde\Xi$ with generators $\tilde S_{\Psi,k}$ whose squares sum to $\tilde S_{\Psi,1}^2+\tilde S_{\Psi,2}^2+\tilde S_{\Psi,3}^2=\frac{3h^2}{16\pi^2}e_t$, exact by recomputation.
+Left multiplication keeps the label, so the $L$ part is a carrier of the left action in its own right, and the rotation subgroup acts on it by $\tilde\Xi\mapsto\tilde r\tilde\Xi$ with generators $\tilde S_{\Psi,k}$ whose squares sum to $\tilde S_{\Psi,1}^2+\tilde S_{\Psi,2}^2+\tilde S_{\Psi,3}^2=\frac{3}{16\pi^2}e_t$, exact by recomputation.
 
 No nonzero state is rotation-invariant: if $\tilde r\tilde\Xi=\tilde\Xi$ for every invertible real unit quaternion, the choice $\tilde r=-e_t$ gives $-\tilde\Xi=\tilde\Xi$, hence $\tilde\Xi=0$. The pure state carries the direction the preparation supplies — a rotor of angle $1.1$ about the normalized axis $(0.3,-0.7,0.5)$ sends $\vec e_z$ to $(-0.586,-0.524,0.618)$, a unit vector — while a rotation about $\vec u$ fixes it. A scalar field is the opposite: it has no axis, and no rotation may move it.
 

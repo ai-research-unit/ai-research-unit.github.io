@@ -1,6 +1,6 @@
 # __Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down__
 
-----> <a href="../articles_physics_simplified/forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

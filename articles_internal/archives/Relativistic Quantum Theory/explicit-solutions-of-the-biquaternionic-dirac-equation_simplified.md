@@ -5,7 +5,7 @@
 
 **Claim.** The biquaternionic Dirac pair is solved by a plane wave whose gradient becomes left multiplication by $2\pi i\tilde\Upsilon_\Phi$, so the massless member reduces to $\tilde\Upsilon_\Phi\tilde\Xi_0=0$ — a nonzero polarization exists only for a null wave biquaternion — and the massive member requires the shell condition $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^2$, that is $\nu_t^{\prime2}=\|\vec\nu_\Phi\|^2+\nu_m^2$.
 
-**Symbols:** $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ one element of $\mathbb{B}$; $\tilde\Xi_0$ the constant polarization biquaternion; $\tilde\Upsilon_\Phi=\tilde P_\Phi/h=2\pi i\nu_t^{\prime}e_t+\vec e_xk_1+\vec e_yk_2+\vec e_zk_3$ the wave biquaternion with $2\pi\nu_t^{\prime}=\omega/c$; $\tilde R_\Phi=e_t(ir_t^{\prime})+\vec e_xr_x+\vec e_yr_y+\vec e_zr_z$ the position; $\theta_{\mathrm{pwp}}$ the plane-wave angle; $\nu_m=mc/h$; $\kappa$ the shift; $\langle\cdot\rangle_\natural$ the quaternion norm; $u$ a scalar potential; $\zeta$ a scalar phase function.
+**Symbols:** $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ one element of $\mathbb{B}$; $\tilde\Xi_0$ the constant polarization biquaternion; $\tilde\Upsilon_\Phi=\tilde P_\Phi=2\pi i\nu_t^{\prime}e_t+\vec e_xk_1+\vec e_yk_2+\vec e_zk_3$ the wave biquaternion with $2\pi\nu_t^{\prime}=\omega/c$; $\tilde R_\Phi=e_t(ir_t^{\prime})+\vec e_xr_x+\vec e_yr_y+\vec e_zr_z$ the position; $\theta_{\mathrm{pwp}}$ the plane-wave angle; $\nu_m=mc$; $\kappa$ the shift; $\langle\cdot\rangle_\natural$ the quaternion norm; $u$ a scalar potential; $\zeta$ a scalar phase function.
 
 ## The Load-Bearing Ideas
 
@@ -19,7 +19,7 @@ Nonzero solutions exist only when $\tilde\Upsilon_\Phi$ is a zero divisor, that 
 
 The same single central-phase wave with $\tilde\Xi_0=\tilde\Xi_0^L+\tilde\Xi_0^R$ solves the pair, the gradient acting as left multiplication by $2\pi i\tilde\Upsilon_\Phi$ and its conjugate by $2\pi i\tilde\Upsilon_\Phi^{\natural}$, so $2\pi i\tilde\Upsilon_\Phi\tilde\Xi_0^R=2\pi\nu_m\tilde\Xi_0^L$ and $2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_0^L=2\pi\nu_m\tilde\Xi_0^R$.
 
-Eliminating $\tilde\Xi_0^L$ gives $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_0^R=-\nu_m^2\tilde\Xi_0^R$, so a nonzero solution requires $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^2$, that is $-\nu_t^{\prime2}+\|\vec\nu_\Phi\|^2=-\nu_m^2$, the standard relation $\nu_t^{\prime2}=\|\vec\nu_\Phi\|^2+\nu_m^2$ with $E=\frac{h}{2\pi}c\,2\pi\nu_t^{\prime}$.
+Eliminating $\tilde\Xi_0^L$ gives $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_0^R=-\nu_m^2\tilde\Xi_0^R$, so a nonzero solution requires $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^2$, that is $-\nu_t^{\prime2}+\|\vec\nu_\Phi\|^2=-\nu_m^2$, the standard relation $\nu_t^{\prime2}=\|\vec\nu_\Phi\|^2+\nu_m^2$ with $E=\frac{1}{2\pi}c\,2\pi\nu_t^{\prime}$.
 
 ### 3. The field as the shifted gradient of a scalar potential
 

@@ -1,5 +1,7 @@
 # __The Charged Spin-Half Fluid: Charge Couples to the Lorentz Force, Spin Does Not__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-charged-spin-half-fluid-charge-couples-to-the-lorentz-force-spin-does-not_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -10,9 +12,9 @@ The charge reaches the momentum and the frame's rapidity, and it cannot reach th
 The equation. The coupled Dirac equation in polar variables is the free one with covariant derivatives,
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi_{\mathrm D}=\frac{i}{h}2\pi\nu_m\tilde\Xi_{\mathrm D},
+\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi_{\mathrm D}=i2\pi\nu_m\tilde\Xi_{\mathrm D},
 \qquad
-\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{iϙ}{h}\tilde A_\Phi,
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+iϙ\tilde A_\Phi,
 \qquad
 \tilde\Xi_{\mathrm D}=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r},
 $$
@@ -31,7 +33,7 @@ What is not here. No new solution, no derivation of a spin equation in a backgro
 
 Position in the block. This article is the charged companion of [The Spin-Half Fluid of the Biquaternion Dirac Field](the-spin-half-fluid-of-the-biquaternion-dirac-field.html). Its siblings are [The Charged Spin-Zero Fluid](the-lagrangian-and-the-charged-spin-zero-fluid.html) and [The Charged Spin-One Fluid](../../../articles_internal/archives/Charged-Proca/the-charged-spin-one-fluid.html), and §*The Three Charged Fluids* compares the three.
 
-Conventions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $^{\natural}$ is quaternion conjugation, $^{*}$ Hermitian conjugation, $\mathrm{Sc}$ the coefficient of $e_t$. The word is $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$, $\tilde U_{\Psi,\mathrm b}$ a boost of rapidity $\theta_{\mathrm{rpd}}$ about $\vec u_{\mathrm b}$ and $\tilde u_{\mathrm r}$ a rotor of angle $\theta_{\mathrm{axr}}$ about its axis. The coupling is $ϙ$, the action is $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$, $\nu_m=\frac{mc}{h}$, and $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ and $\vec A$ real. The spin direction is $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$.
+Conventions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $^{\natural}$ is quaternion conjugation, $^{*}$ Hermitian conjugation, $\mathrm{Sc}$ the coefficient of $e_t$. The word is $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$, $\tilde U_{\Psi,\mathrm b}$ a boost of rapidity $\theta_{\mathrm{rpd}}$ about $\vec u_{\mathrm b}$ and $\tilde u_{\mathrm r}$ a rotor of angle $\theta_{\mathrm{axr}}$ about its axis. The coupling is $ϙ$, the action is $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, $\nu_m=mc$, and $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ and $\vec A$ real. The spin direction is $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$.
 
 ## The Two Brackets the Charge Can Reach
 
@@ -41,7 +43,7 @@ $$
 \tilde\Xi_{\mathrm D}^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi_{\mathrm D}
 =\frac{1}{2}\frac{\partial\ln\rho_{\mathrm{num}}}{\partial R_{\imath}}
 +i\frac{\partial\theta_{\mathrm{pha}}}{\partial R_{\imath}}
-+\frac{2\pi iϙ}{h}A_{\imath}
++2\pi iϙA_{\imath}
 +\tilde u_{\mathrm r}^{-1}\Bigl(\tilde U_{\Psi,\mathrm b}^{-1}\frac{\partial\tilde U_{\Psi,\mathrm b}}{\partial R_{\imath}}\Bigr)\tilde u_{\mathrm r}
 +\tilde u_{\mathrm r}^{-1}\frac{\partial\tilde u_{\mathrm r}}{\partial R_{\imath}},
 $$
@@ -49,9 +51,9 @@ $$
 and the added term decomposes by its own slots:
 
 $$
-\frac{2\pi iϙ}{h}\tilde A_\Phi
-=\underbrace{\frac{2\pi iϙ}{h}A_t}_{\text{central imaginary}}
-+\underbrace{\frac{2\pi iϙ}{h}\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}}_{\text{Hermitian vector}} .
+2\pi iϙ\tilde A_\Phi
+=\underbrace{2\pi iϙA_t}_{\text{central imaginary}}
++\underbrace{2\pi iϙ\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}}_{\text{Hermitian vector}} .
 $$
 
 The temporal slot is a central imaginary number and the spatial slots are Hermitian vectors, so the connection adds to the phase bracket and to the boost bracket. The scale bracket is a real central scalar and the rotor bracket is a real vector part; neither is reachable by a central multiplication, and both are therefore untouched.
@@ -59,7 +61,7 @@ The temporal slot is a central imaginary number and the spatial slots are Hermit
 | bracket | type | the connection's share | what it moves in the fluid |
 | --- | --- | --- | --- |
 | $\tfrac12\partial_{\imath}\ln\rho_{\mathrm{num}}$ | real central scalar | none | the density: nothing |
-| $i\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi iϙ}{h}A_{\imath}$ | central imaginary | the whole temporal slot | the momentum |
+| $i\partial_{\imath}\theta_{\mathrm{pha}}+2\pi iϙA_{\imath}$ | central imaginary | the whole temporal slot | the momentum |
 | $\tilde u_{\mathrm r}^{-1}(\tilde U_{\Psi,\mathrm b}^{-1}\partial_{\imath}\tilde U_{\Psi,\mathrm b})\tilde u_{\mathrm r}$ | Hermitian | the whole spatial slot | the rapidity and the axis |
 | $\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}$ | real vector part | none | the spin direction: nothing |
 
@@ -86,7 +88,7 @@ $$
 and the canonical wavevector is the covariant one less the potential:
 
 $$
-\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-\frac{ϙ}{h}\tilde A_\Phi .
+\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi .
 $$
 
 In one sentence: the boost in the word is the one the covariant wavevector names, so the velocity is kinetic and the potential sits entirely in the canonical wavevector. The classical statement is $\vec p_{\mathrm{kin}}=\vec p_{\mathrm{can}}-q\vec A$; the chart's statement is that the two wavevectors differ by one element and that the mass-shell identity is applied to the second.
@@ -103,7 +105,7 @@ and the reason is that the velocity is not the momentum over the mass but the fr
 The mass shell in canonical components is the translated hyperboloid. Expanding the identity,
 
 $$
-\Bigl(\frac{E+ϙcA_t}{h c}\Bigr)^{2}-\Bigl|\frac{\vec p-q\vec A}{h}\Bigr|^{2}=-4\pi^{2}\nu_m^{2},
+\Bigl(\frac{E+ϙcA_t}{c}\Bigr)^{2}-\Bigl|\vec p-q\vec A\Bigr|^{2}=-4\pi^{2}\nu_m^{2},
 $$
 
 so the radius is $\nu_m$ and the potential moves the centre: a constant potential shifts every level and opens no gap. The polar reason is one line: a shift of a variable cannot change a radius. The fluid reason is equally short: a shift of the momentum cannot change the frame.
@@ -172,14 +174,14 @@ $$
 \text{the loop's transport}
 =\underbrace{\text{holonomy of }\tilde U_{\Psi,\mathrm b}}_{\text{a Lorentz transformation}}
 \times
-\underbrace{\exp\Bigl(\frac{2\pi iϙ\digamma_{\mathrm{flx}}}{h}\Bigr)}_{\text{a phase}},
+\underbrace{\exp\Bigl(2\pi iϙ\digamma_{\mathrm{flx}}\Bigr)}_{\text{a phase}},
 $$
 
 and the two factors commute because the second is central. The object is an element of $\mathbb{C}^{\ast}\times SL(2,\mathbb{C})$, and that is the honest description of a charged spin fluid's circulation: a rotation of the frame and a phase, and neither of them quantised.
 
 Why the scalar case is the special one. There the velocity was a gradient plus a potential, so the loop integral split into an integer and a flux and both terms were numbers. Here the velocity is a frame, so the loop integral is a group element before the potential is added and remains one after. The charge adds a phase to a Lorentz transformation; it does not turn the transformation into a number.
 
-What survives of the free article's statement. The free article records that the spin-half fluid's circulation is the holonomy and is therefore not quantised, and that the frozen-frame sector is where the circulation vanishes. Both survive, the first with the phase attached and the second with a qualification: a constant frame has a trivial holonomy and a constant flux still gives a phase, so the frozen-frame sector's circulation becomes $e^{\frac{2\pi iϙ\digamma_{\mathrm{flx}}}{h}}$ rather than unity. That is the smallest exact statement the article can make about the charge, and it is a statement about a loop and not about an event.
+What survives of the free article's statement. The free article records that the spin-half fluid's circulation is the holonomy and is therefore not quantised, and that the frozen-frame sector is where the circulation vanishes. Both survive, the first with the phase attached and the second with a qualification: a constant frame has a trivial holonomy and a constant flux still gives a phase, so the frozen-frame sector's circulation becomes $e^{2\pi iϙ\digamma_{\mathrm{flx}}}$ rather than unity. That is the smallest exact statement the article can make about the charge, and it is a statement about a loop and not about an event.
 
 ## The Gordon Split
 
@@ -239,7 +241,7 @@ Twelve statements, each one line, and each with its reason. This is what the cha
 
 1. The word is unchanged and the coupling is confined by type. Eight parameters; the connection reaches the phase and boost brackets and not the scale or the rotor.
 2. The density is untouched. The local transformation moves the angle alone, and the scale, the rapidity, the axis and the rotor are invariant by inspection.
-3. The velocity is the kinetic one, named by the covariant wavevector: $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$ and $\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-\frac{ϙ\tilde A_\Phi}{h}$.
+3. The velocity is the kinetic one, named by the covariant wavevector: $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$ and $\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi$.
 4. The velocity is invertible for every field. $\langle\tilde V_\Phi\rangle_\natural=-c^{2}$; the normalisation is kinematical and the coupling cannot touch it.
 5. The rapidity and the axis are observables. $\vec v=c\tanh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$, and no local transformation changes either.
 6. The vorticity is the frame's gradient. Its proper part is rank two for every solution, and it is not $ϙF/m$ for any field.
@@ -302,7 +304,7 @@ Not claimed. It is not claimed that the vorticity has a dynamics, that the spin 
 
 ## Summary
 
-The coupled Dirac equation in polar variables is $\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi_{\mathrm D}=\frac{i}{h}2\pi\nu_m\tilde\Xi_{\mathrm D}$ with $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi iϙ}{h}\tilde A_\Phi$, and the word is $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$.
+The coupled Dirac equation in polar variables is $\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi_{\mathrm D}=i2\pi\nu_m\tilde\Xi_{\mathrm D}$ with $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$, and the word is $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$.
 
 The connection is central per component. Its temporal slot is a central imaginary number and joins the phase bracket; its spatial slots are Hermitian vectors and join the boost bracket. The scale is a real scalar and the rotor is a real vector part, so the density and the spin are untouched.
 
@@ -327,11 +329,11 @@ The spin direction is invariant and coupling-blind, and the Larmor precession is
 | $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | The four-velocity; $\langle\tilde V_\Phi\rangle_\natural=-c^{2}$ |
 | $\Gamma_{\imath}=\tilde U_{\Psi,\mathrm b}^{-1}\partial_{\imath}\tilde U_{\Psi,\mathrm b}$ | The frame's logarithmic derivative |
 | $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$ | The covariant wavevector |
-| $\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-\frac{ϙ}{h}\tilde A_\Phi$ | The canonical wavevector |
+| $\tilde\Upsilon_\Phi=\tilde\Upsilon_{\Phi,\mathrm{gco}}-ϙ\tilde A_\Phi$ | The canonical wavevector |
 | $\omega_{\imath\jmath}$ | The vorticity; the frame's gradient, proper part rank two |
 | $\digamma_{\mathrm{flx}}$ | The flux through a loop |
 | $ϙ$ | The coupling |
-| $\nu_m=\frac{mc}{h}$ | The mass wave number |
+| $\nu_m=mc$ | The mass wave number |
 
 ## Further Reading
 

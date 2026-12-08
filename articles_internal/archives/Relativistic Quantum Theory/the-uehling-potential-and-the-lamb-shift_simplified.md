@@ -1,5 +1,7 @@
 # __The Uehling Potential and the Lamb Shift (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-uehling-potential-and-the-lamb-shift.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -27,7 +29,7 @@ The scalar's contribution is a quarter of the fermion's, the same quarter as in 
 
 ### 5. The Lamb shift's three parts
 
-Uehling (negative), vertex correction (positive), anomalous magnetic moment (state-dependent). Their sum is the measured shift, and the Uehling part is about $-27$ MHz.
+Uehling (negative), vertex correction (positive), anomalous magnetic moment (state-dependent). Their sum is the measured shift, and the Uehling part is about $-3.6485\times10^{-36}$.
 
 ### 6. Why only $s$-states
 

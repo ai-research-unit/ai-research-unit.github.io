@@ -30,7 +30,7 @@ with the free ranges for the angles. The eight real parameters are the eight rea
 The connection and the coupling. $\tilde A_\Phi$ is the external potential, $ϙ$ the coupling, and
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_\Phi
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi
 $$
 
 in the coupled polar companion's normalization; the field strength is built from the covariant gradients,
@@ -39,9 +39,9 @@ $$
 \tilde F=\tfrac12\bigl((\tilde\nabla_\Phi)^{\natural}_{\mathrm{gco}}\tilde A-\tilde\nabla_{\mathrm{gco},\Phi}\tilde A\bigr)_{V},
 $$
 
-and it therefore carries the term $\frac{2\pi iϙ}{h}\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$ bilinear in the potential.
+and it therefore carries the term $2\pi iϙ\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$ bilinear in the potential.
 
-The metric. The chart's kinetic term is $\tfrac12\sum_{a,b}\varepsilon_{a}\varepsilon_{b}G_{ab}(q)\partial q_{a}\partial q_{b}$ with $G$ field-dependent, of sigma-model type, and the eight parameters are its coordinates. $\nu_m=\frac{mc}{h}$, and the measure is $\mathrm{d}^{4}r$.
+The metric. The chart's kinetic term is $\tfrac12\sum_{a,b}\varepsilon_{a}\varepsilon_{b}G_{ab}(q)\partial q_{a}\partial q_{b}$ with $G$ field-dependent, of sigma-model type, and the eight parameters are its coordinates. $\nu_m=mc$, and the measure is $\mathrm{d}^{4}r$.
 
 One warning, from the fluid article. The scale $\varrho$ is the fluid's amplitude and not its density. Every fluid formula is homogeneous in it: the velocity and the vorticity are independent of $\varrho$ and the stress is quadratic in it. The density the fluid carries is the charge bilinear, and the two are different objects.
 
@@ -95,8 +95,8 @@ The ordinary divergence does not vanish, and its value is the amplitude. Using t
 
 $$
 \mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A\bigr)
-=-\frac{2\pi i\,ϙ}{h}\langle\tilde A\rangle_\natural
-=-\frac{2\pi i\,ϙ}{h}\,\varrho^{2}e^{2i\theta_{\mathrm{pha}}} .
+=-2\pi i\,ϙ\langle\tilde A\rangle_\natural
+=-2\pi i\,ϙ\,\varrho^{2}e^{2i\theta_{\mathrm{pha}}} .
 $$
 
 So the field's ordinary divergence is the field's own complex norm, and the fluid's expansion is its amplitude.
@@ -112,7 +112,7 @@ The mass term is untouched, so the equation of state is the free one. The stiff 
 The field term is covariantized, so the vorticity is not the free one. The field strength is now the covariant curl, and the covariant curl of a direction is not the ordinary one:
 
 $$
-F_{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u+\frac{2\pi i\,ϙ}{h}\mathrm{Vect}\bigl(\tilde A_\Phi^{\natural}\tilde A\bigr).
+F_{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u+2\pi i\,ϙ\mathrm{Vect}\bigl(\tilde A_\Phi^{\natural}\tilde A\bigr).
 $$
 
 The third term is bilinear in the potential and the field, and it is what makes the flow rotational where the free flow could not be.
@@ -165,11 +165,11 @@ The coupled Proca polar action varies into eight equations, and the fluid's cont
 | --- | --- |
 | $\tilde A=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | the word of the complex element |
 | $\varrho$ | the fluid's amplitude, not its density |
-| $\tilde\nabla_{\mathrm{gco},\Phi}$ | $\tilde\nabla_\Phi+\frac{2\pi iϙ}{h}\tilde A_\Phi$ |
-| $\tilde F$ | covariant curl; carries $\frac{2\pi iϙ}{h}\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$ |
+| $\tilde\nabla_{\mathrm{gco},\Phi}$ | $\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$ |
+| $\tilde F$ | covariant curl; carries $2\pi iϙ\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$ |
 | $G_{ab}(q)$ | sigma-model metric of the eight-parameter chart |
 | $\mathrm{Sc}((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A)=0$ | covariant Lorenz condition, the constraint |
-| $-\frac{2\pi iϙ}{h}\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ | the ordinary divergence, the expansion |
+| $-2\pi iϙ\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ | the ordinary divergence, the expansion |
 | $\epsilon=p=\tfrac12m^{2}\varrho^{2}$ | stiff equation of state, unchanged by the coupling |
 | $m^{2}\tilde A$, $\tilde A/\varrho$, $J_{\mathrm{chg}}$ | the three currents; only the third is conserved |
 

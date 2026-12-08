@@ -18,7 +18,7 @@ The findings are stated in advance.
 5. **The holonomy is a rotor.** The accumulated spin evolution is the product of a central phase and conjugation by a unit real quaternion $\tilde{u} = \exp(-\frac{1}{2}\theta_{\mathrm{blc}}\,\vec u_x)$, where $\theta_{\mathrm{blc}}$ is the angle through which the Bloch vector is turned; the central phase and the rotation are the two faces of the same element of $\mathbb{B}$.
 6. **The adiabatic Berry phase is the slow limit of the same holonomy.** Using the rotating-frame effective field of a circularly polarised drive, the AA phase reduces to the solid-angle formula when the drive is slow, with the sign set by the sense of the loop, and it departs from it as the drive speeds up.
 
-The notation is that of the read-list articles: $\tilde{S}_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$, $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t\pm i\vec u)$, $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$, the reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)=2Q_{1,t}Q_{2,t}$, and the isomorphism $\mathsf{M}_2$ with $i\vec e_{\imath}\mapsto\sigma_{\imath}$.
+The notation is that of the read-list articles: $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t\pm i\vec u)$, $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$, the reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)=2Q_{1,t}Q_{2,t}$, and the isomorphism $\mathsf{M}_2$ with $i\vec e_{\imath}\mapsto\sigma_{\imath}$.
 
 The companion articles supply the pieces:
 - Companion article *The Berry Phase and Geometric Phases in Biquaternionic Form*, for the adiabatic connection, the curvature and the two-route check.
@@ -33,14 +33,14 @@ The companion articles supply the pieces:
 A state that evolves under a time-independent Hamiltonian $\tilde H_\Psi$ acquires the phase
 
 $$
-\tilde{Ξ}(r'_t) = \exp(-\frac{2\pi i\tilde H_\Psi}{h\,c}r'_t)\,\tilde{Ξ}(0),
+\tilde{Ξ}(r'_t) = \exp(-\frac{2\pi i\tilde H_\Psi}{c}r'_t)\,\tilde{Ξ}(0),
 \qquad\text{so}\qquad
 \tilde{Ξ}(T) = \exp(-i\theta_{\mathrm{dgp}})\,\tilde{Ξ}(0)
 $$
 
-The dynamical angle $\theta_{\mathrm{dgp}}:=\frac{2\pi}{h\,c}E\,T$ is real because the energy, the duration and $\frac{h}{2\pi} c$ are real.
+The dynamical angle $\theta_{\mathrm{dgp}}:=\frac{2\pi}{c}E\,T$ is real because the energy, the duration and $\frac{1}{2\pi} c$ are real.
 
-for an eigenstate of energy $E$. The angle $-\theta_{\mathrm{dgp}}=-\frac{2\pi}{h\,c}\int_0^T  E\,dr'_t$ is the **dynamical phase**; it is proportional to the duration, so a longer journey accumulates more of it. For a general state the energy in the exponent is the expectation $\langle\tilde H_\Psi\rangle$, and the same statement holds with $\int_0^T\langle\tilde H_\Psi\rangle\,\frac{2\pi dr'_{t}}{h\,c}$.
+for an eigenstate of energy $E$. The angle $-\theta_{\mathrm{dgp}}=-\frac{2\pi}{c}\int_0^T  E\,dr'_t$ is the **dynamical phase**; it is proportional to the duration, so a longer journey accumulates more of it. For a general state the energy in the exponent is the expectation $\langle\tilde H_\Psi\rangle$, and the same statement holds with $\int_0^T\langle\tilde H_\Psi\rangle\,\frac{2\pi dr'_{t}}{c}$.
 
 The dynamical phase is not what this article is about. It is removed by a standard subtraction, and the residue is the geometric part. The subtraction is meaningful because the two parts respond differently to a change of the speed of the journey at fixed geometry: the dynamical phase scales with the duration and the geometric phase does not.
 
@@ -49,7 +49,7 @@ The dynamical phase is not what this article is about. It is removed by a standa
 Let $|\tilde{Ξ}(r'_t)\rangle$ be a normalized solution of the Schrödinger equation that is **cyclic**, $|\tilde{Ξ}(T)\rangle = \exp(i\theta_{\mathrm{pha},\mathrm{tot}})|\tilde{Ξ}(0)\rangle$ for some real $\theta_{\mathrm{pha},\mathrm{tot}}$. Define
 
 $$
-\gamma_{AA} = \theta_{\mathrm{pha},\mathrm{tot}} +\frac{2\pi}{h\,c}\int_0^T\langle\tilde{Ξ}(r'_t)|\tilde H_\Psi(r'_t)|\tilde{Ξ}(r'_t)\rangle\,dr'_t .
+\gamma_{AA} = \theta_{\mathrm{pha},\mathrm{tot}} +\frac{2\pi}{c}\int_0^T\langle\tilde{Ξ}(r'_t)|\tilde H_\Psi(r'_t)|\tilde{Ξ}(r'_t)\rangle\,dr'_t .
 $$
 
 This is the **Aharonov–Anandan phase**. It is well defined for any cyclic evolution, adiabatic or not; it is invariant under a rephasing of the initial state; and it depends on the curve traced by the state in projective space, not on the speed at which the curve is traversed. In the biquaternion language the two terms are both real numbers built from the Hermitian form, read through the scalar part:
@@ -97,7 +97,7 @@ The formula has three immediate consequences. It is **reparametrisation invarian
 The cleanest exactly solvable case is the fixed field. Take the field along $\vec u_z$,
 
 $$
-\tilde H_\Psi = -\frac{hf_{\mathrm{frq},L}}{2}\,i\vec e_z,
+\tilde H_\Psi = -\frac{f_{\mathrm{frq},L}}{2}\,i\vec e_z,
 \qquad \omega_L = \gamma B > 0,
 $$
 
@@ -123,7 +123,7 @@ $$
 
 so the total phase is $\theta_{\mathrm{pha},\mathrm{tot}} = \pi$ and $\tilde{Ξ}(T) = -\tilde{Ξ}(0)$. The dynamical integral is elementary because $\langle\sigma_3\rangle = \cos\theta_0$ is conserved by the precession:
 
-$$\frac{2\pi}{h\,c}\int_0^T\langle\tilde H_\Psi\rangle\,dr'_t
+$$\frac{2\pi}{c}\int_0^T\langle\tilde H_\Psi\rangle\,dr'_t
 = -\frac{\omega_L}{2}\cos\theta_0\,T = -\pi\cos\theta_0 .
 $$
 
@@ -174,7 +174,7 @@ $$
 \tilde{u} = \exp(-\frac{1}{2}\theta_{\mathrm{blc}}\,\vec u_x) = \cos\frac{\theta_{\mathrm{blc}}}{2}\,e_t - \sin\frac{\theta_{\mathrm{blc}}}{2}\,\vec u_x\;},
 $$
 
-for some axis $\vec u_x$, where $\theta_{\mathrm{blc}}$ is the angle through which the Bloch vector is turned and $\exp(i\theta_{\mathrm{cen}})$ carries the dynamical part $\exp(-\frac{2\pi i}{h\,c}\int\langle\tilde H_\Psi\rangle  dr'_t)$. The two faces are:
+for some axis $\vec u_x$, where $\theta_{\mathrm{blc}}$ is the angle through which the Bloch vector is turned and $\exp(i\theta_{\mathrm{cen}})$ carries the dynamical part $\exp(-\frac{2\pi i}{c}\int\langle\tilde H_\Psi\rangle  dr'_t)$. The two faces are:
 
 - the **rotor** $\tilde{u}\in\mathbb{B}_{H}$, which rotates the Bloch vector and is observable through the orientation of the state;
 - the **central phase** $\exp(i\theta_{\mathrm{cen}})\in\mathbb{B}_{C}$, which multiplies the spinor and is observable only through interference with another amplitude.
@@ -201,14 +201,14 @@ $$
 \vec u_x(r'_t) = \left(\sin\theta_0\cos(\omega r'_t/c),\,-\sin\theta_0\sin(\omega r'_t/c),\,\cos\theta_0\right),
 $$
 
-with Hamiltonian $\tilde H_\Psi(r'_t) = -\frac{hf_{\mathrm{frq},L}}{2}i\,\vec u_x(r'_t)$ and $u_x(r'_t)_{\imath}\tilde S_{\Psi,k}$ the instantaneous spin along the field. Transforming to the frame that corotates with the field, $\tilde u_{\mathrm r}(r'_t) = \exp(-\tfrac{\omega r'_t}{2\,c}\vec e_z)$, gives the static effective Hamiltonian
+with Hamiltonian $\tilde H_\Psi(r'_t) = -\frac{f_{\mathrm{frq},L}}{2}i\,\vec u_x(r'_t)$ and $u_x(r'_t)_{\imath}\tilde S_{\Psi,k}$ the instantaneous spin along the field. Transforming to the frame that corotates with the field, $\tilde u_{\mathrm r}(r'_t) = \exp(-\tfrac{\omega r'_t}{2\,c}\vec e_z)$, gives the static effective Hamiltonian
 
 $$
-\tilde{H}_{\Psi,R} = \tilde u_{\mathrm r}^{*}\tilde H_\Psi\tilde u_{\mathrm r} -i\,\frac{h}{2\pi}\,\tilde{u}_{\mathrm r}^{*}\partial/\partial r'_t\tilde u_{\mathrm r}
-= -\frac{h}{4\pi}\Big[\left(\omega_L\cos\theta_0-\omega\right)i\vec e_z + \omega_L\sin\theta_0\,i\vec e_x\Big],
+\tilde{H}_{\Psi,R} = \tilde u_{\mathrm r}^{*}\tilde H_\Psi\tilde u_{\mathrm r} -i\,\frac{1}{2\pi}\,\tilde{u}_{\mathrm r}^{*}\partial/\partial r'_t\tilde u_{\mathrm r}
+= -\frac{1}{4\pi}\Big[\left(\omega_L\cos\theta_0-\omega\right)i\vec e_z + \omega_L\sin\theta_0\,i\vec e_x\Big],
 $$
 
-which is the same rotating-frame structure as the Rabi problem. The rotating-frame Hamiltonian is $\tilde{H}_{\Psi,R} = -\frac{h}{4\pi}\,i\,h_{\mathrm{eff},k}\vec e_{\imath}$ with
+which is the same rotating-frame structure as the Rabi problem. The rotating-frame Hamiltonian is $\tilde{H}_{\Psi,R} = -\frac{1}{4\pi}\,i\,h_{\mathrm{eff},k}\vec e_{\imath}$ with
 
 $$
 \vec h_{\mathrm{eff}} = \left(\omega_L\sin\theta_0,\;0,\;\omega_L\cos\theta_0-\omega\right),
@@ -262,7 +262,7 @@ $$
 
 one half the oriented solid angle of the curve, negative for the orientation given by the right-hand rule. For a latitude circle at polar angle $\theta_0$ the unsigned solid angle is $\theta_{\mathrm{sol}} = 2\pi(1-\cos\theta_0)$.
 
-The **Aharonov–Anandan phase** is the exact, non-adiabatic version: for a cyclic evolution, $\gamma_{AA} = \theta_{\mathrm{pha},\mathrm{tot}} +\frac{2\pi}{h\,c}\int_0^T\langle\tilde H_\Psi\rangle\,dr'_t$, with all quantities expressed through the Hermitian form, read through the scalar part. For a spin prepared along $\vec u_y$ at angle $\theta_0$ from a fixed field along $\vec u_z$, the exact result is
+The **Aharonov–Anandan phase** is the exact, non-adiabatic version: for a cyclic evolution, $\gamma_{AA} = \theta_{\mathrm{pha},\mathrm{tot}} +\frac{2\pi}{c}\int_0^T\langle\tilde H_\Psi\rangle\,dr'_t$, with all quantities expressed through the Hermitian form, read through the scalar part. For a spin prepared along $\vec u_y$ at angle $\theta_0$ from a fixed field along $\vec u_z$, the exact result is
 
 $$
 \gamma_{AA} = \pi(1-\cos\theta_0) = \frac{\theta_{\mathrm{sol}}}{2},
@@ -283,12 +283,12 @@ The geometric phase is carried by the spinor, not by the idempotent: the density
 | $i$ | Central scalar imaginary |
 | $\mathbb{B}_{\Psi}$ | Hermitian (informational) subspace |
 | $\mathbb{B}_{H}$ | Unit real quaternions; the rotation/holonomy rotors |
-| $\tilde{S}_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$ | Spin observable along $\vec e_{\imath}$ |
-| $\tilde H_\Psi = -\frac{hf_{\mathrm{frq},L}}{2}i\vec e_z$ | Fixed-field Hamiltonian |
+| $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$ | Spin observable along $\vec e_{\imath}$ |
+| $\tilde H_\Psi = -\frac{f_{\mathrm{frq},L}}{2}i\vec e_z$ | Fixed-field Hamiltonian |
 | $\omega_L = \gamma B$ | Larmor frequency |
 | $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t\pm i\vec u)$ | Pure-state idempotent; carries no phase |
 | $\tilde{Ξ}$ | Spinor; carries the geometric phase |
-| $\gamma_{AA} = \theta_{\mathrm{pha},\mathrm{tot}} +\frac{2\pi}{h\,c}\int_0^T\langle\tilde H_\Psi\rangle  dr'_t$ | Aharonov–Anandan geometric phase |
+| $\gamma_{AA} = \theta_{\mathrm{pha},\mathrm{tot}} +\frac{2\pi}{c}\int_0^T\langle\tilde H_\Psi\rangle  dr'_t$ | Aharonov–Anandan geometric phase |
 | $\mathcal{A} = i\langle n|d|n\rangle$ | Berry connection (cited from the Berry article) |
 | $\gamma_{\mathrm{geo}} = -\tfrac12\theta_{\mathrm{sol}}{}_{\mathrm{sgn}}(\mathcal{C})$ | Solid-angle formula for spin-1/2 |
 | $\theta_{\mathrm{sol}} = 2\pi(1-\cos\theta_0)$ | Unsigned solid angle of a latitude cap |

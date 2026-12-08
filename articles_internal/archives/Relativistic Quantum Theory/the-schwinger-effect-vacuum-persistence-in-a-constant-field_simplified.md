@@ -1,5 +1,7 @@
 # __The Schwinger Effect: Vacuum Persistence in a Constant Field (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-schwinger-effect-vacuum-persistence-in-a-constant-field.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -11,7 +13,7 @@
 
 ### 1. The exponential
 
-The rate is proportional to $e^{-\pi m^{2}c^{3}/(q\hbar E)}$. No power series in $q$ contains such a term, so no order of perturbation theory sees it. This is the textbook example of a non-perturbative effect.
+The rate is proportional to $e^{-\pi m^{2}c^{3}/(q\frac{1}{2\pi} E)}$. No power series in $q$ contains such a term, so no order of perturbation theory sees it. This is the textbook example of a non-perturbative effect.
 
 ### 2. Why the exponent
 
@@ -35,7 +37,7 @@ Because a scalar has no exclusion principle: there is no alternating sign. Its s
 
 ### 7. The critical field
 
-$E_c=m^{2}c^{3}/(q\hbar)\approx1.3\times10^{18}$ V/m: the scale at which the exponent is of order one. Below it the effect is exponentially suppressed.
+$E_c=m^{2}c^{3}/(q\frac{1}{2\pi})\approx1.3\times10^{18}$ V/m: the scale at which the exponent is of order one. Below it the effect is exponentially suppressed.
 
 ### 8. The connection to the effective action
 

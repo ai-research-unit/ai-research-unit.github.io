@@ -5,7 +5,7 @@
 
 **Claim.** At a mode the Proca action is one quadratic form in the four amplitudes, $\mathcal{Q}(A)=\frac12([kA]^2-(k^2-4\pi^2\nu_m^2)A\cdot A)$ with $[kA]=2\pi\nu_t^{\prime}a_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec a$, so the variational principle becomes linear algebra: stationarity is the symbol equation, the Lorenz constraint is the vanishing of the coefficient along the wave number — $\frac12\nu_m^2|A|^2$, the same number at every frequency — and the constraint is a redundancy, not a broken symmetry.
 
-**Symbols:** $k$ the four-wave-number; $k^2=4\pi^2\nu_t^{\prime2}-4\pi^2\nu_\Phi^2$; $2\pi\nu_t^{\prime}=\omega/c$; $\nu_m=mc/h$ the mass wave number; $A$ the amplitude with components $a_t^{\prime}$ and $\vec a$; $[kA]$ the scalar contraction; $\mathcal{Q}$ the mode form; $\mathcal{S}$ the symbol; $\digamma_{\mathrm{amp}}$ a longitudinal amplitude scale.
+**Symbols:** $k$ the four-wave-number; $k^2=4\pi^2\nu_t^{\prime2}-4\pi^2\nu_\Phi^2$; $2\pi\nu_t^{\prime}=\omega/c$; $\nu_m=mc$ the mass wave number; $A$ the amplitude with components $a_t^{\prime}$ and $\vec a$; $[kA]$ the scalar contraction; $\mathcal{Q}$ the mode form; $\mathcal{S}$ the symbol; $\digamma_{\mathrm{amp}}$ a longitudinal amplitude scale.
 
 ## The Load-Bearing Ideas
 

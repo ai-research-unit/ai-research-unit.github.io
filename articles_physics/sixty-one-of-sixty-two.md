@@ -28,7 +28,7 @@ the two numbers differ.
 
 **Position.** The counting article, on the shelf *Neighbouring Objects*, in *Biquaternion Universe Primordial Model
 Massless-Traceless*. It is the partner of the parent's
-[Forty-Six of Sixty-Two](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html) and of
+[Forty-Six of Sixty-Two](forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down.html) and of
 [The Thermodynamics of the Massless-Traceless Case](the-thermodynamics-of-the-massless-traceless-case.html), whose
 species table it counts.
 
@@ -197,7 +197,7 @@ carrier in view without letting a single Boltzmann-suppressed component stand in
 
 ## Further Reading
 
-- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The parent's count and its three refusals.
+- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down.html). The parent's count and its three refusals.
 - [The Thermodynamics of the Massless-Traceless Case](the-thermodynamics-of-the-massless-traceless-case.html). The species table, $g_{*}=60$ and the two baths.
 - [The Screening Length Without the Regime](the-screening-length-without-the-regime.html). The other corner whose selector vanishes.
 - [The Solutions of the Massless-Traceless Case](the-solutions-of-the-massless-traceless-case.html). Fifteen at $k^{2}=0$ and one at $k^{2}+4\mu_{s}=0$.

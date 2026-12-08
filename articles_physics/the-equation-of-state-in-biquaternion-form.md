@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 The equation of state of the biquaternion fluid is $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, a function of the proper density $\rho_{\mathrm{num}}$ and the inverse temperature $\beta$, with the first term thermal and the second a gradient correction. This article gives both terms, states what each is a function of, and says exactly where the two-part form comes from and where it stops being exact.
 
-From [The Local Thermal Structure: the Temperature as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html),
+From [The Local Thermal Structure: the Temperature as the Scale of Imaginary Time](the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time.html),
 
 $$
 \beta=\frac{1}{2\pi T},
@@ -281,4 +281,4 @@ The named caution is that $p_{\mathrm{qnt}}$ is the scalar part of the quantum s
 - E. Madelung, "Quantentheorie in hydrodynamischer Form," *Zeitschrift für Physik* **40** (1926) 322–326, for the quantum potential and the quantum pressure.
 - D. Bohm, "A suggested interpretation of the quantum theory in terms of 'hidden' variables I," *Physical Review* **85** (1952) 166–179, for the quantum potential's role in the trajectory picture.
 - T. Takabayasi, "On the formulation of quantum mechanics associated with classical pictures," *Progress of Theoretical Physics* **8** (1952) 143–182, for the fluid reading of the quantum pressure.
-- The companion articles: [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html), [The Local Thermal Structure: the Temperature as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html), [The Local Entropy Current](the-local-entropy-current.html), and The Klein–Gordon Equation in Biquaternionic Polar Variables.
+- The companion articles: [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html), [The Local Thermal Structure: the Temperature as the Scale of Imaginary Time](the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time.html), [The Local Entropy Current](the-local-entropy-current.html), and The Klein–Gordon Equation in Biquaternionic Polar Variables.

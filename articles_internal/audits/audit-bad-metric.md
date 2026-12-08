@@ -1,5 +1,7 @@
 # __Migration of the Bad Metric: One Metric, One Gradient, One d'Alembertian__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **A task template, run one article at a time.** The census is measured and the appendix that lists the articles is written; each run takes one article off that list and produces one edited file. At the census the corpus wrote the two spellings 421 times in 136 articles, and the last full pass, after the 99 grade D articles were migrated, measures 373 occurrences in 32 articles, every one of them grade A, B or C.
 
 *What the file is for.* It is the instruction a migrating agent follows for its one article: what the target displays are, how to classify every hit, what each role's edit is, what not to touch, and the checks that close the file. Read the traps of §12 before the first edit; they are the record of what went wrong when they were not read.

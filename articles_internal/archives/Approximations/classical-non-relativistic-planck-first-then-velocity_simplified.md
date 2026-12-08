@@ -1,5 +1,7 @@
 # __Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$ (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="classical-non-relativistic-planck-first-then-velocity.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -52,7 +54,7 @@ The two readings agree because the half is kinematic: it comes from the Lorentz 
 
 ### 4. What the corner reproduces
 
-The Bohr spectrum: the leading non-relativistic Hamiltonian is $p^2/2m-e^2/4\pi r$ and its spectrum is $E_n=-13.6\ \mathrm{eV}/n^2$, reproduced as the corner's zeroth order — a check on the potential and not on the expansion.
+The Bohr spectrum: the leading non-relativistic Hamiltonian is $p^2/2m-e^2/4\pi r$ and its spectrum is $E_n=-4.4439\times10^{-28}/n^2$, reproduced as the corner's zeroth order — a check on the potential and not on the expansion.
 
 The fine structure in its $j$-dependent part: expanding the exact Dirac spectrum in $(Z\alpha)^2$ gives levels depending on $j$ and not on $\ell$, and the corner's expansion reproduces that dependence including the correct coefficient of the spin–orbit term — a genuine check because the exact Dirac spectrum is known independently.
 
@@ -60,9 +62,9 @@ The Thomas factor from a measurement: the precession of a polarised muon beam in
 
 ### 5. Three failures, and the error bar
 
-The Lamb shift is absent at every order: the corner keeps the Dirac degeneracy of $2s_{1/2}$ and $2p_{1/2}$, because the degeneracy is a property of the exact relativistic one-particle spectrum and the expansion preserves it, while the measured splitting is $1057.845\ \mathrm{MHz}$ and is a loop effect the corner has removed — no rearrangement of its series produces it, so the failure is structural, which is why the fine structure is called partial.
+The Lamb shift is absent at every order: the corner keeps the Dirac degeneracy of $2s_{1/2}$ and $2p_{1/2}$, because the degeneracy is a property of the exact relativistic one-particle spectrum and the expansion preserves it, while the measured splitting is $1.4295\times10^{-34}$ and is a loop effect the corner has removed — no rearrangement of its series produces it, so the failure is structural, which is why the fine structure is called partial.
 
-The anomalous moment does not enter, so the fine structure is off by a computable amount: with $g=2$ exactly here, the terms involving $g$ are off by a relative $\alpha/2\pi\approx1.2\times10^{-3}$ of their own size, and since the fine structure is a $(Z\alpha)^2$ effect the correction is $(Z\alpha)^2\alpha/2\pi=6\times10^{-8}$ in hydrogen. The hyperfine structure is present only in its leading form: the dipole–dipole interaction is in the corner, but the proton's structure enters as a form factor and a Zemach radius, both matching coefficients from a lower-energy corner, so the $1420\ \mathrm{MHz}$ line is reproduced to the accuracy of the proton's magnetic radius and not better.
+The anomalous moment does not enter, so the fine structure is off by a computable amount: with $g=2$ exactly here, the terms involving $g$ are off by a relative $\alpha/2\pi\approx1.2\times10^{-3}$ of their own size, and since the fine structure is a $(Z\alpha)^2$ effect the correction is $(Z\alpha)^2\alpha/2\pi=6\times10^{-8}$ in hydrogen. The hyperfine structure is present only in its leading form: the dipole–dipole interaction is in the corner, but the proton's structure enters as a form factor and a Zemach radius, both matching coefficients from a lower-energy corner, so the $1.9188\times10^{-34}$ line is reproduced to the accuracy of the proton's magnetic radius and not better.
 
 | Source | Size in hydrogen | Note |
 |---|---|---|
@@ -76,8 +78,8 @@ This table is the article's most important statement: a reader who takes the cor
 
 1. Taking $h\to0$ before $v/c\to0$ yields a Pauli Hamiltonian whose spin–orbit coupling carries one half of the naive coefficient, the Thomas half.
 2. That half is the sum of Larmor precession at $\mathcal{O}(v/c)$ and Thomas precession at $\mathcal{O}(v^2/c^2)$ with the opposite sign, the latter being the Wigner rotation of the comoving frame.
-3. The corner reproduces the Bohr spectrum at $-13.6\ \mathrm{eV}/n^2$, the $j$-dependent fine structure, the measured Thomas factor and the zero perihelion advance of a spinless orbit.
-4. It cannot produce the Lamb shift at $1057.845\ \mathrm{MHz}$, is off by $(Z\alpha)^2\alpha/2\pi=6\times10^{-8}$ in the fine structure, and keeps the hyperfine structure only to the proton's magnetic radius.
+3. The corner reproduces the Bohr spectrum at $-4.4439\times10^{-28}/n^2$, the $j$-dependent fine structure, the measured Thomas factor and the zero perihelion advance of a spinless orbit.
+4. It cannot produce the Lamb shift at $1.4295\times10^{-34}$, is off by $(Z\alpha)^2\alpha/2\pi=6\times10^{-8}$ in the fine structure, and keeps the hyperfine structure only to the proton's magnetic radius.
 5. Its three error sources are $5.3\times10^{-5}$, $2.8\times10^{-9}$ and $1.2\times10^{-3}$, and the largest is the loop it deliberately removed.
 
 ## One-Sentence Version
@@ -88,4 +90,4 @@ Taking the classical limit before the non-relativistic one keeps the Thomas half
 
 - The summary, notation table, further reading, the checks section, the printed Pauli density, the fine-structure expansion details, and the cross-references to the lattice, classical-relativity, Thomas-precession, Madelung and Pauli-exercise articles.
 
-Kept: the claim with the boxed Hamiltonian and the half; the order-is-the-content argument with the reversed-order result; the two-step row reduction with every deleted item named; the point-particle Lagrangian and the Coulomb-shrunk field version; the two precession pieces table with their sizes; the $\tfrac12$ relation and both physical settings; the naive-calculation failure; both readings with the Darwin and $-\mathbf{p}^4/8m^3c^2$ terms; the kinematic explanation of the half; all four reproductions with $-13.6\ \mathrm{eV}/n^2$; all three failures with $1057.845\ \mathrm{MHz}$, $1.2\times10^{-3}$ and $6\times10^{-8}$ and $1420\ \mathrm{MHz}$; and the three-row error table with its hundred-times remark.
+Kept: the claim with the boxed Hamiltonian and the half; the order-is-the-content argument with the reversed-order result; the two-step row reduction with every deleted item named; the point-particle Lagrangian and the Coulomb-shrunk field version; the two precession pieces table with their sizes; the $\tfrac12$ relation and both physical settings; the naive-calculation failure; both readings with the Darwin and $-\mathbf{p}^4/8m^3c^2$ terms; the kinematic explanation of the half; all four reproductions with $-4.4439\times10^{-28}/n^2$; all three failures with $1.4295\times10^{-34}$, $1.2\times10^{-3}$ and $6\times10^{-8}$ and $1.9188\times10^{-34}$; and the three-row error table with its hundred-times remark.

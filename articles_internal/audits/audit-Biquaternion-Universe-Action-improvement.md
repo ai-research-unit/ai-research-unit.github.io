@@ -160,7 +160,7 @@ $$
 **The action is the density integrated against the measure of the material frame:**
 
 $$
-\boxed{\;S\equiv\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L(\tilde R_{\Phi}),\qquad [S]=\text{action}=[h]=\left[\frac{h}{2\pi}\right]=ML^{2}T^{-1}\;}
+\boxed{\;S\equiv\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L(\tilde R_{\Phi}),\qquad [S]=\text{action}=[h]=\left[\frac{1}{2\pi}\right]=ML^{2}T^{-1}\;}
 $$
 
 **Three things are being said and each has a check.**
@@ -173,7 +173,7 @@ $$
 [\mathcal L]\,[d^{4}r_{\Phi}]\,[1/c]=ML^{-1}T^{-2}\cdot L^{4}\cdot TL^{-1}=ML^{2}T^{-1},
 $$
 
-**which is $[h]$, and $[h/2\pi]$ is the same dimension with the $2\pi$ dropped**, since a pure number carries none. The ratio $2\pi S/h$ is therefore a pure number, and so is $S/(h/2\pi)$.
+**which is $[h]$, and $[\frac{1}{2\pi}]$ is the same dimension with the $2\pi$ dropped**, since a pure number carries none. The ratio $2\pi S$ is therefore a pure number, and so is $S/(\frac{1}{2\pi}$.
 
 **The dimension is a mass grading at dimension four and it is not the same statement.** A density whose rows are graded by mass, $[\mathcal L]=M^{4}$ in the natural chart, is dimension four in the standard sense; **the two statements are related by the two conversions $c$ and $h$ and neither implies the other at fixed $c$ and $h$.** A general article must carry both, because a sector states its rows by mass and the action states its value by $h$.
 
@@ -222,8 +222,8 @@ $$
 | 2 Conventions | $r_{\Phi}$, $\Omega$, $\partial\Omega$, the weight $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ as a sign vector, and the four denominators $r'_{t},r_{x},r_{y},r_{z}$ |
 | 3 The Expression | the general integral with the region named, and the two constants it carries |
 | 4 The Dimension of the Integral | $[\mathcal L]=ML^{-1}T^{-2}$, $[d^{4}r]=L^{4}$, $[1/c]=TL^{-1}$, the product $ML^{2}T^{-1}$, and the mass grading beside it |
-| 5 The Two Constants | $c$ in the measure and $h/2\pi$ in the phase, each an exchange rate and not a parameter of the algebra — **the half of *The Three Scales* that belongs to the action**, with $k_B$ handed to the thermal category |
-| 6 What the Integral Adds | the functional, $\delta S=0$, the phase $2\pi S/h$, additivity, the region and its boundary |
+| 5 The Two Constants | $c$ in the measure and $\frac{1}{2\pi}$ in the phase, each an exchange rate and not a parameter of the algebra — **the half of *The Three Scales* that belongs to the action**, with $k_B$ handed to the thermal category |
+| 6 What the Integral Adds | the functional, $\delta S=0$, the phase $2\pi S$, additivity, the region and its boundary |
 | 7 Boundary Terms and the Zero | total derivatives to $\partial\Omega$; the additive constant; the one density whose integral is an integer |
 | 8 What the Integral Does Not Change | every count of the density survives — terms, vertices, blocks, parameters |
 | 9 The Action of a Truncation and the Tower | dimension four now, higher dimensions later, the value changed and the dimension not |
@@ -320,7 +320,7 @@ $$
 | article | words | destination | why |
 |---|---|---|---|
 | Ostrogradsky | $2{,}457$ | **as an article** in *The Density and the Action* | it is a named theorem, and it is the reason for the shape's ceiling; §7 forbids folding it in |
-| The Three Scales | $2{,}797$ | section of *The Complete Action of a Model* ($c$ and $h/2\pi$); $k_B$ to the thermal category | two of the three constants are literally in the boxed formula |
+| The Three Scales | $2{,}797$ | section of *The Complete Action of a Model* ($c$ and $\frac{1}{2\pi}$); $k_B$ to the thermal category | two of the three constants are literally in the boxed formula |
 | Bosonization in Two Dimensions | $7{,}399$ | *The Lagrangian Method*, cross-linked from *The Dictionary* | it is an exact equivalence between two models: the dictionary's largest instance |
 | The Spectral Triple of the Biquaternion Algebra | $11{,}160$ | *Biquaternion Universe Mathematics* | one inbound link; the physics corpus never uses it |
 
@@ -509,7 +509,7 @@ $$
 | $\Omega$, $\partial\Omega$ | the region the action is integrated over and its boundary, where the surface term of a total derivative lives |
 | $d^{4}r_{\Phi}$ | the measure, of dimension $L^{4}$ |
 | $1/c$ | the conversion that carries $TL^{-1}$ and turns an energy times a length into an action; $c$ is never set to one |
-| $h$, $h/2\pi$ | the action quantum and the reduced action quantum, both of dimension $ML^{2}T^{-1}$; the ratio $2\pi S/h$ is a pure number |
+| $h$, $\frac{1}{2\pi}$ | the action quantum and the reduced action quantum, both of dimension $ML^{2}T^{-1}$; the ratio $2\pi S$ is a pure number |
 | $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ | the plain sign weight of the product, a sign vector and not a metric; every sum that carries it names its index and its set |
 | $[\mathcal L]=M^{4}$ | the mass grading of a dimension-four density in the natural chart, a different statement from $[S]=ML^{2}T^{-1}$ |
 | the four declarations | carrier roster, group and representations, field content and reality type, coefficients |

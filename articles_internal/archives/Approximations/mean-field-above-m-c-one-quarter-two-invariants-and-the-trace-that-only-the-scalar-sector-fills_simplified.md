@@ -18,7 +18,7 @@ the group being $\mathrm{SU}(4)$, so the parameter is $\tfrac14$ against colour'
 The first move is the large-$N$ truncation, and the only $N$ the phase supplies is the number of lines: $N=4$, $1/N=0.25$, $1/N^2=0.0625$. The second is the gradient expansion, the dropping of the quantum potential
 
 $$
-Q=-\frac{h^2}{8\pi^2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}},
+Q=-\frac{1}{8\pi^2m}\frac{\nabla^2\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
 and the two moves are independent: $1/N$ truncates the interactions and the gradient expansion truncates the derivatives, so a reader who takes one and quotes the other's error has quoted the wrong number. The identification $N=4$ is the corner's one modelling choice, and it is stated as one — the phase has four lines, so a large-$N$ reading has to start there, and a larger $N$ would be a different model the corpus does not have. What is not a choice is the warning that follows: $\tfrac14$ is larger than the corrections the corner drops, so the corner is a statement about which terms are leading and never an error bar on a number.
@@ -51,7 +51,7 @@ No condensate, no vortex, no directional sound speed: all three need a nonzero o
 
 ### 5. What the corner is good for
 
-The leading operators: at large $N$ the potential's quartics organise by their scaling and the two invariants are the two that survive at leading order, which is why the potential has two quadratics and four quartics rather than a longer list. The reduction to two invariants: a free energy of two arguments instead of sixteen components is the corner's real economy, and it survives the fact that the order parameter is zero. And the gradient scale: the scalar's Compton wavelength, $5.0\times10^{-21}\ \mathrm{m}$ at $M_{\mathrm{VR}}$, is the length the gradient expansion expands in, with parameter $(\ell/L)^2$ — the same length the adiabatic corner uses, so the two corners share one small parameter.
+The leading operators: at large $N$ the potential's quartics organise by their scaling and the two invariants are the two that survive at leading order, which is why the potential has two quadratics and four quartics rather than a longer list. The reduction to two invariants: a free energy of two arguments instead of sixteen components is the corner's real economy, and it survives the fact that the order parameter is zero. And the gradient scale: the scalar's Compton wavelength, $1.2341\times10^{14}$ at $M_{\mathrm{VR}}$, is the length the gradient expansion expands in, with parameter $(\ell/L)^2$ — the same length the adiabatic corner uses, so the two corners share one small parameter.
 
 ## Five-Sentence Summary
 
@@ -59,7 +59,7 @@ The leading operators: at large $N$ the potential's quartics organise by their s
 2. The minimum sits at $\Xi=0$, so the mean field is zero and the free energy depends on two invariants with no direction in it.
 3. The trace identity $\rho-3p=4V-\sum_i\dot\Xi_i^2$ follows from the corpus's own stress, and its static quadratic value $2\sum_i m_i^2\Xi_i^2$ is filled by the scalar masses alone.
 4. A coherent configuration is not radiation-like even when massless, while a gas of massless fields gives $p=\rho/3$ exactly, making the trace a thermometer for the scalar sector.
-5. The corner refuses a condensate, an equation of state, an error bar and any statement about the broken phase's fluid, and is good for the leading operators, the two-invariant reduction and the gradient scale $5.0\times10^{-21}\ \mathrm{m}$.
+5. The corner refuses a condensate, an equation of state, an error bar and any statement about the broken phase's fluid, and is good for the leading operators, the two-invariant reduction and the gradient scale $1.2341\times10^{14}$.
 
 ## One-Sentence Version
 
@@ -69,4 +69,4 @@ With $N=4$ and a zero mean field, the corner gives a free energy in two invarian
 
 - The scope paragraph, the letters note, the checks list, the summary, the notation table and further reading.
 
-Kept: the boxed statement; both moves with $0.25$ and $0.0625$; the modelling-choice remark and the no-error-bar warning; the $F$ display and the $16\to2$ economy with the axis warning; both stress components and the trace identity; all three consequences with the masses; all four refusals; and all three uses including $5.0\times10^{-21}\ \mathrm{m}$ and $(\ell/L)^2$.
+Kept: the boxed statement; both moves with $0.25$ and $0.0625$; the modelling-choice remark and the no-error-bar warning; the $F$ display and the $16\to2$ economy with the axis warning; both stress components and the trace identity; all three consequences with the masses; all four refusals; and all three uses including $1.2341\times10^{14}$ and $(\ell/L)^2$.

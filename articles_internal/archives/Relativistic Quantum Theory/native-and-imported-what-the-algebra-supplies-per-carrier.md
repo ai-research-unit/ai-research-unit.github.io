@@ -91,7 +91,7 @@
 
 **The vacuum's role.** The vacuum is the minimal idempotent's image, and the idempotent is an element of the algebra. A different idempotent would give a different vacuum and a different Fock space, and the choice of idempotent is the choice of the algebra's representation.
 
-**The imaginary unit's role.** The promotion's $1/i\hbar$ needs a central $i$, and the centre supplies it. Without a central imaginary unit the factor would not be definable inside the algebra, and the promotion would be an external operation. The centre's $i$ is the reason the promotion is *internal*.
+**The imaginary unit's role.** The promotion's $1/i\frac{1}{2\pi}$ needs a central $i$, and the centre supplies it. Without a central imaginary unit the factor would not be definable inside the algebra, and the promotion would be an external operation. The centre's $i$ is the reason the promotion is *internal*.
 
 **The spinor structure's role.** The algebra's elements carry a spinorial representation of the Lorentz group, and the fermion's field is that representation's. The photon's field is the vector representation, which the algebra also carries, and the scalar's is the trivial one. The three representations are the three carriers' and the algebra carries all three.
 

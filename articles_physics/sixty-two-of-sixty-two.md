@@ -27,7 +27,7 @@ zeroes are values and the count carries no error bar.
 
 **Position.** The counting article, on the shelf *Neighbouring Objects*, in *Biquaternion Universe Primordial Model
 Massless-Scalar*. It is the partner of the parent's
-[Forty-Six of Sixty-Two](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html), of the sibling's
+[Forty-Six of Sixty-Two](forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down.html), of the sibling's
 [Sixty-One of Sixty-Two](sixty-one-of-sixty-two.html), and of
 [The Thermodynamics of the Massless-Scalar Case](the-thermodynamics-of-the-massless-scalar-case.html), whose species
 table it counts.
@@ -183,7 +183,7 @@ article.
 
 ## Further Reading
 
-- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The parent's count and its three refusals.
+- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down.html). The parent's count and its three refusals.
 - [Sixty-One of Sixty-Two](sixty-one-of-sixty-two.html). The sibling case, where the trace survived at $4\mu_{s}$.
 - [The Thermodynamics of the Massless-Scalar Case](the-thermodynamics-of-the-massless-scalar-case.html). The species table this article checks.
 - [No Temperature Can Fail the Inequality](no-temperature-can-fail-the-inequality.html). The temperature refusal's vacuity in full.

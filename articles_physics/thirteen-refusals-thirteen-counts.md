@@ -353,4 +353,4 @@ lacks.
 - [The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html). The projection from below, and why there is no ratio above.
 - [The De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html). The ray that degenerates to a case.
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$: No Condensate, a Quantised Helicity, and a Trace That Stays Zero](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). The weight without the degeneracy.
-- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The thirteenth refusal, counted twice.
+- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down.html). The thirteenth refusal, counted twice.

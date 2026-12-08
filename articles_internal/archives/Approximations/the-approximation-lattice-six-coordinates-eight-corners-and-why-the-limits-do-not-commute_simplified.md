@@ -1,5 +1,7 @@
 # __The Approximation Lattice: Six Coordinates, Eight Corners, and Why the Limits Do Not Commute (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -19,14 +21,14 @@ No corner adds a term, with two named exceptions — the $\theta$ line that unit
 
 | # | Coordinate | Small when | What vanishes with it |
 |---|---|---|---|
-| 1 | $\frac{h}{2\pi}$ (the constant of action over $2\pi$), or the loop order | tree level | loops, running, anomalies, vacuum polarisation, every width that is a loop effect |
+| 1 | $\frac{1}{2\pi}$ (the constant of action over $2\pi$), or the loop order | tree level | loops, running, anomalies, vacuum polarisation, every width that is a loop effect |
 | 2 | $v/c$, or $p^2/m^2$ | non-relativistic | antiparticles, pair production, every relativistic correction including spin–orbit |
 | 3 | $p/\Lambda$ ($\Lambda$ the scale of the tower) | low energy | operators of dimension five and above, hence every contact term and non-renormalisable coupling |
 | 4 | $\alpha$ (fine structure), $\alpha_s$ (strong), $y$ (Yukawa) | perturbative | solitons, instantons, monopoles, confinement, the whole non-perturbative sector |
 | 5 | $1/N$ (inverse number of lines) and the gradient | mean field | the quantum potential, fluctuations, the discrete spectrum |
-| 6 | $\frac{h}{2\pi\partial S}$ ($\partial S$ the action's variation), or $\partial S$ large | adiabatic, eikonal | interference, the fringe contrast between separated amplitudes |
+| 6 | $\frac{1}{2\pi\partial S}$ ($\partial S$ the action's variation), or $\partial S$ large | adiabatic, eikonal | interference, the fringe contrast between separated amplitudes |
 
-The numbers, so that the coordinates are not abstractions: $\alpha=1/137.036$; $\alpha_s(m_Z)=0.118$ and rising below it; $v/c=Z\alpha=7.3\times10^{-3}$ for the electron in hydrogen, so $(v/c)^2=5.3\times10^{-5}$; $p/\Lambda$ equal to $1$ at the scale of the completions the corpus does not name and $10^{-3}$ at the electroweak scale in a process at $100$ MeV; and $N=3$ for colour. $\Lambda$ is the coordinate that is not a parameter of the list: it appears in no row of the forty-nine and in none of the nineteen, it is the scale at which the eight-line Lagrangian stops being the whole story, and the theory is silent about its value — so sending $p/\Lambda\to0$ states something about the process and nothing about the theory.
+The numbers, so that the coordinates are not abstractions: $\alpha=1/137.036$; $\alpha_s(m_Z)=0.118$ and rising below it; $v/c=Z\alpha=7.3\times10^{-3}$ for the electron in hydrogen, so $(v/c)^2=5.3\times10^{-5}$; $p/\Lambda$ equal to $1$ at the scale of the completions the corpus does not name and $10^{-3}$ at the electroweak scale in a process at $3.2676\times10^{-21}$; and $N=3$ for colour. $\Lambda$ is the coordinate that is not a parameter of the list: it appears in no row of the forty-nine and in none of the nineteen, it is the scale at which the eight-line Lagrangian stops being the whole story, and the theory is silent about its value — so sending $p/\Lambda\to0$ states something about the process and nothing about the theory.
 
 ### 2. Why six and not one
 
@@ -46,9 +48,9 @@ One case leaves the display untouched, and that is a result: for $h\to0$ nothing
 
 ### 4. The two non-commuting pairs
 
-$\frac{h}{2\pi}$ and $v/c$, which is the Thomas precession: taking $h\to0$ first leaves the spin a relativistic object whose precession is the BMT equation, and expanding that in $v/c$ leaves a spin–orbit term with coefficient $\tfrac12$ of the naive value; taking $v/c\to0$ first makes the spin a Galilean vector that does not precess, and the $\tfrac12$ has nowhere to come from. So the commutator of the two limits is the Thomas term itself: the naive coefficient is the one a scalar's angular momentum would have, the measured coefficient is half of it, and the difference is the Wigner rotation of the frame that carries the spin — a definite, computable term and not a remainder of unknown size.
+$\frac{1}{2\pi}$ and $v/c$, which is the Thomas precession: taking $h\to0$ first leaves the spin a relativistic object whose precession is the BMT equation, and expanding that in $v/c$ leaves a spin–orbit term with coefficient $\tfrac12$ of the naive value; taking $v/c\to0$ first makes the spin a Galilean vector that does not precess, and the $\tfrac12$ has nowhere to come from. So the commutator of the two limits is the Thomas term itself: the naive coefficient is the one a scalar's angular momentum would have, the measured coefficient is half of it, and the difference is the Wigner rotation of the frame that carries the spin — a definite, computable term and not a remainder of unknown size.
 
-$\frac{h}{2\pi}$ and $p/\Lambda$, which is the anomalous magnetic moment: taking $p/\Lambda\to0$ first while keeping loops gives the renormalisable Standard Model with full quantum corrections, and the electron's magnetic moment is $g=2(1+\alpha/2\pi+\cdots)=2.00232\ldots$, which is measured; taking $h\to0$ first gives the tree-level theory with $g=2$ exactly and the anomaly zero.
+$\frac{1}{2\pi}$ and $p/\Lambda$, which is the anomalous magnetic moment: taking $p/\Lambda\to0$ first while keeping loops gives the renormalisable Standard Model with full quantum corrections, and the electron's magnetic moment is $g=2(1+\alpha/2\pi+\cdots)=2.00232\ldots$, which is measured; taking $h\to0$ first gives the tree-level theory with $g=2$ exactly and the anomaly zero.
 
 ### 5. What a point means
 
@@ -72,4 +74,4 @@ Six coordinates, eight corners and two non-commuting limit pairs turn the comple
 
 - The summary, notation table, further reading, the checks section, the printed origin expression, the corner-by-corner observables column, the remarks on the $\theta$ line and the equation of state, the specialisation-versus-expansion aside, and the cross-references to the census, de-gauging, Thomas-precession, completeness and limit-discipline articles.
 
-Kept: the claim with the boxed count; the lattice-versus-list argument; the no-corner-adds rule with both exceptions and the nineteen count; the six-row coordinate table; every quoted value including $1/137.036$, $0.118$, $7.3\times10^{-3}$, $5.3\times10^{-5}$, $100$ MeV and the $10^{-3}$ ratio, $N=3$, $1/3$, $\gamma=29.3$ and $0.99942$; the $\Lambda$-is-not-a-parameter statement; the independence argument; the seven named corner results; the no-new-parameter rule with case 8's two exceptions; the $h\to0$ leaves-the-display-alone result; both non-commuting pairs with $\tfrac12$, $g=2$, $2.00232\ldots$ and $\alpha/2\pi$; and the region, quadrature and error-bar discipline.
+Kept: the claim with the boxed count; the lattice-versus-list argument; the no-corner-adds rule with both exceptions and the nineteen count; the six-row coordinate table; every quoted value including $1/137.036$, $0.118$, $7.3\times10^{-3}$, $5.3\times10^{-5}$, $3.2676\times10^{-21}$ and the $10^{-3}$ ratio, $N=3$, $1/3$, $\gamma=29.3$ and $0.99942$; the $\Lambda$-is-not-a-parameter statement; the independence argument; the seven named corner results; the no-new-parameter rule with case 8's two exceptions; the $h\to0$ leaves-the-display-alone result; both non-commuting pairs with $\tfrac12$, $g=2$, $2.00232\ldots$ and $\alpha/2\pi$; and the region, quadrature and error-bar discipline.

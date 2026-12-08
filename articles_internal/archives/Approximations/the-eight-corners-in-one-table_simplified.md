@@ -1,5 +1,7 @@
 # __The Eight Corners in One Table (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-eight-corners-in-one-table.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -40,7 +42,7 @@ Third, the corners are used together: nothing in the section computes a real obs
 
 ### 3. Worked example one: the hydrogen spectrum
 
-Six contributions, four corners and one matching coefficient: the Bohr levels at $13.6\ \mathrm{eV}$ from case 3; the fine structure $2p_{3/2}$–$2p_{1/2}$ at $10.969\ \mathrm{GHz}$ from case 3, or case 4 for the loop-corrected version; the Lamb shift $2s_{1/2}$–$2p_{1/2}$ at $1057.845\ \mathrm{MHz}$ from case 4, and impossible in case 3; the hyperfine $1s$ at $1420.405751\ \mathrm{MHz}$ from case 4, limited by the proton's magnetism; the proton charge radius at $0.84\ \mathrm{fm}$ from case 6, as a matching coefficient; and finite-nuclear-size corrections of $\mathcal{O}(r_p^2)$ from case 6 at higher orders.
+Six contributions, four corners and one matching coefficient: the Bohr levels at $4.4439\times10^{-28}$ from case 3; the fine structure $2p_{3/2}$–$2p_{1/2}$ at $1.4822\times10^{-33}$ from case 3, or case 4 for the loop-corrected version; the Lamb shift $2s_{1/2}$–$2p_{1/2}$ at $1.4295\times10^{-34}$ from case 4, and impossible in case 3; the hyperfine $1s$ at $1.9194\times10^{-34}$ from case 4, limited by the proton's magnetism; the proton charge radius at $2.0734\times10^{19}$ from case 6, as a matching coefficient; and finite-nuclear-size corrections of $\mathcal{O}(r_p^2)$ from case 6 at higher orders.
 
 The lesson is in the fifth item: the proton radius is not computed by any corner of this lattice but measured and fed into case 4 as an input — the muonic-hydrogen Lamb shift is measured to $202.37\ \mathrm{meV}$ and the theory is limited by this input, whose electronic and muonic determinations differ by about $4\%$, so a prediction "to twelve digits" is a prediction to twelve digits *given* a number known only to a few per cent. The lesson generalises: every corner has such inputs, they are always matching coefficients from a corner below, and a calculation that does not say which coefficients it took as inputs has hidden its largest error.
 
@@ -60,7 +62,7 @@ Best accuracy achieved, by corner, against what sets it: case 2 reaches $10^{-3}
 
 1. Eight corners, each fixed by the coordinates moved, the theory produced, the result reproduced and the effect refused, fit into one lookup table with four distinct kinds of error bar and one corner that has none.
 2. The lattice is not a line: accuracy is not monotone in any coordinate, and the four error kinds — a power of $\alpha$, of $Z\alpha$ beaten by an exponential, of $1/3$, and none — share a column only because they share a function.
-3. The hydrogen spectrum needs four corners at once, from Bohr's $13.6\ \mathrm{eV}$ and the $1057.845\ \mathrm{MHz}$ Lamb shift to the $0.84\ \mathrm{fm}$ proton radius taken as a matching coefficient, so a twelve-digit prediction is limited by a few-per-cent input.
+3. The hydrogen spectrum needs four corners at once, from Bohr's $4.4439\times10^{-28}$ and the $1.4295\times10^{-34}$ Lamb shift to the $2.0734\times10^{19}$ proton radius taken as a matching coefficient, so a twelve-digit prediction is limited by a few-per-cent input.
 4. The muon moment needs four corners too, and its $5.2\sigma$ discrepancy ($249$ against $48$) is between two determinations of the hadronic vacuum polarisation, which belongs to the corner with no error bar.
 5. Every prediction is therefore limited by its worst corner and by the coefficients it took as inputs, which is why the lattice needs six dimensions and not one.
 
@@ -72,4 +74,4 @@ Written as one table, the eight corners show that accuracy is not monotone, that
 
 - The summary, notation table, further reading, the checks section, the eight printed modified Lagrangians, the per-corner reproductions column in table form, and the cross-references to the lattice, Case 1, mean-field and large-coupling articles.
 
-Kept: the claim with the boxed count; the not-for-reference-alone statement; the eight-row lookup table with every error entry; the reproduce/refuse list for all seven nontrivial cases; the Case 1 restriction remark; all three structural lessons including the shared-column violence; the full hydrogen assembly with $13.6\ \mathrm{eV}$, $10.969\ \mathrm{GHz}$, $1057.845\ \mathrm{MHz}$, $1420.405751\ \mathrm{MHz}$, $0.84\ \mathrm{fm}$, $202.37\ \mathrm{meV}$ and the $4\%$ input; the generalisation about hidden inputs; the full $a_\mu$ assembly with $1.16\times10^{-3}$, $1.5\times10^{-9}$, $6.9\times10^{-8}$, $9\times10^{-10}$, $116592059(22)\times10^{-11}$, $116591810(43)\times10^{-11}$, $5.2\sigma$, $249$, $48$ and the $\sim1\sigma$ lattice shift; and the eight-entry scoreboard with the non-monotonicity claim.
+Kept: the claim with the boxed count; the not-for-reference-alone statement; the eight-row lookup table with every error entry; the reproduce/refuse list for all seven nontrivial cases; the Case 1 restriction remark; all three structural lessons including the shared-column violence; the full hydrogen assembly with $4.4439\times10^{-28}$, $1.4822\times10^{-33}$, $1.4295\times10^{-34}$, $1.9194\times10^{-34}$, $2.0734\times10^{19}$, $202.37\ \mathrm{meV}$ and the $4\%$ input; the generalisation about hidden inputs; the full $a_\mu$ assembly with $1.16\times10^{-3}$, $1.5\times10^{-9}$, $6.9\times10^{-8}$, $9\times10^{-10}$, $116592059(22)\times10^{-11}$, $116591810(43)\times10^{-11}$, $5.2\sigma$, $249$, $48$ and the $\sim1\sigma$ lattice shift; and the eight-entry scoreboard with the non-monotonicity claim.

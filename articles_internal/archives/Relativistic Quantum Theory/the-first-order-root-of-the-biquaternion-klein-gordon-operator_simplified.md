@@ -5,7 +5,7 @@
 
 **Claim.** The biquaternion Klein–Gordon operator has a first-order root, and the root is not a single operator: it is the pair of the gradient and its conjugate, whose product is $\Box_\Phi$, because the square of the gradient keeps a vector remainder and no single first-order operator in $\mathbb{B}$ has $\Box_\Phi-4\pi^2\nu_m^2$ as its square.
 
-**Symbols:** $\tilde\nabla_\Phi=\sum_\imath e_\imath\partial/\partial R_\imath$ the corpus gradient, multiplying its argument on the left; $(\tilde\nabla_\Phi)^{\natural}=\sum_\imath\varepsilon_\imath e_\imath\partial/\partial R_\imath$ its conjugate, with $\varepsilon=(1,-1,-1,-1)$; $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\partial^2/\partial R_t^2+\Delta_\Phi$ with $\Delta_\Phi$ the spatial Laplacian; $\nu_m=mc/h$; $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ an element; $\tilde\Upsilon_\Phi$ the wave covector with $\nu_t^{\prime}=E/(hc)$ and $2\pi\vec\nu_\Phi=\vec p\,2\pi/h$; $\ell_M$ left multiplication by $M$.
+**Symbols:** $\tilde\nabla_\Phi=\sum_\imath e_\imath\partial/\partial R_\imath$ the corpus gradient, multiplying its argument on the left; $(\tilde\nabla_\Phi)^{\natural}=\sum_\imath\varepsilon_\imath e_\imath\partial/\partial R_\imath$ its conjugate, with $\varepsilon=(1,-1,-1,-1)$; $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\partial^2/\partial R_t^2+\Delta_\Phi$ with $\Delta_\Phi$ the spatial Laplacian; $\nu_m=mc$; $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ an element; $\tilde\Upsilon_\Phi$ the wave covector with $\nu_t^{\prime}=E/(c)$ and $2\pi\vec\nu_\Phi=\vec p\,2\pi$; $\ell_M$ left multiplication by $M$.
 
 ## The Load-Bearing Ideas
 

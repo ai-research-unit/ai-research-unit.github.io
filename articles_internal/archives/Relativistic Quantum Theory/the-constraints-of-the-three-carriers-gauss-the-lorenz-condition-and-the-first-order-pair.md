@@ -11,7 +11,7 @@
 
 **Why the distinction is the article's subject.** First-class constraints generate gauge transformations and remove *two* phase-space directions each; second-class constraints remove *one* each and change the bracket. The photon's pair therefore removes four directions and leaves two polarisations; the fermion's pair removes two and leaves two; the scalar's none removes nothing and leaves two. The count of on-shell modes — six in all — is the constraint inventory read off, and 1.4 does that reading.
 
-**Why no $\hbar$ appears.** Nothing in this article is quantised. A constraint is a statement about the rank of a matrix of second derivatives of the Lagrangian; the rank is a property of the functional, and the functional contains no $\hbar$. That the constraint structure *determines* the statistics after promotion is 2.2's subject and not this one's. Here the constraints are classical.
+**Why no $\frac{1}{2\pi}$ appears.** Nothing in this article is quantised. A constraint is a statement about the rank of a matrix of second derivatives of the Lagrangian; the rank is a property of the functional, and the functional contains no $\frac{1}{2\pi}$. That the constraint structure *determines* the statistics after promotion is 2.2's subject and not this one's. Here the constraints are classical.
 
 **Standing.** The Lagrange formulation with the corpus's measure and the corpus's sign conventions. The Dirac–Bergmann algorithm is standard and is used, not derived. Where a step is a choice — the gauge-fixing condition, in particular — the article says so.
 
@@ -94,7 +94,7 @@ which agrees with the Poisson bracket on the constraint surface and has vanishin
 **Why there is no constraint.** The scalar's kinetic term is second order: $(\tilde\nabla_{\mathrm{gco}}\tilde\Xi)^{\natural}(\tilde\nabla_{\mathrm{gco}}\tilde\Xi)$ contains $\dot{\tilde\Xi}^{\natural}\dot{\tilde\Xi}$, so the momentum is
 
 $$
-\tilde\pi_{\Xi}=\dot{\tilde\Xi}^{\natural}+\frac{2\pi iq}{h}\tilde A_t\tilde\Xi^{\natural} ,
+\tilde\pi_{\Xi}=\dot{\tilde\Xi}^{\natural}+2\pi iq\tilde A_t\tilde\Xi^{\natural} ,
 $$
 
 which is linear in $\dot{\tilde\Xi}$ and invertible. No primary constraint arises, and therefore no secondary one either.
@@ -169,7 +169,7 @@ $$
 
 ## Summary
 
-The photon's first-class pair removes four phase-space directions and leaves two polarisations; the fermion's second-class set removes four and leaves two; the scalar's regular transform removes none and leaves two. The count is the Dirac–Bergmann formula applied three times, and no step uses $\hbar$. The first-class/second-class distinction is the structural difference between the carriers, and it is where the two statistics come from — but that derivation is 2.2's, and this article stops at the bracket.
+The photon's first-class pair removes four phase-space directions and leaves two polarisations; the fermion's second-class set removes four and leaves two; the scalar's regular transform removes none and leaves two. The count is the Dirac–Bergmann formula applied three times, and no step uses $\frac{1}{2\pi}$. The first-class/second-class distinction is the structural difference between the carriers, and it is where the two statistics come from — but that derivation is 2.2's, and this article stops at the bracket.
 
 ## Summary of Notation
 

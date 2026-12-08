@@ -9,7 +9,7 @@
 
 This article varies that action and reads the equations as the charged fluid's. The result is exact and it is a contrast with the rung below: at the second-order rung the connection reaches two brackets, the phase's in space and the scale's in time, and those two are precisely the two the fluid uses. So the fluid's equations become covariant by one substitution and acquire no new term, and the frame's six equations are untouched.
 
-Why the two brackets and not one. The addition to the logarithmic derivative is $\frac{2\pi iϙ}{h}\tilde A_\Phi$, and the connection is material, $\tilde A_\Phi=i a'_t e_t+\vec A$ with real components. Multiplying by the central $i$ therefore gives a real central number in the temporal slot and an imaginary one in the spatial slots. The same connection reaches the scale's bracket in time and the phase's bracket in space, and that is a fact about the connection's own form and not about the field.
+Why the two brackets and not one. The addition to the logarithmic derivative is $2\pi iϙ\tilde A_\Phi$, and the connection is material, $\tilde A_\Phi=i a'_t e_t+\vec A$ with real components. Multiplying by the central $i$ therefore gives a real central number in the temporal slot and an imaginary one in the spatial slots. The same connection reaches the scale's bracket in time and the phase's bracket in space, and that is a fact about the connection's own form and not about the field.
 
 What the rungs' contrast amounts to. At the Schrödinger rung the action's derivative is temporal only, so the connection reaches the phase alone and the continuity equation's coefficient is untouched. Here the derivative is four-dimensional, so the connection reaches the scale as well, and the mass shell becomes the mechanical one. The two rungs are one substitution read at two orders, and the difference between them is which slots the action has.
 
@@ -24,12 +24,12 @@ The conventions are the free polar companion's, restated for the coupled article
 The connection and the coupling. $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ and $\vec A$ real, $ϙ$ the coupling with $q=-ϙ$, and
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_\Phi,
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi,
 \qquad
-\mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\mathcal A_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath}.
+\mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\mathcal A_{\imath}+2\pi i\,ϙA_{\imath}.
 $$
 
-The mechanical momentum and energy are $\vec\pi=\vec p-q\vec A$ and $\mathcal E=E-ϙ\omicron_{\mathrm{pot}}$, with $\omicron_{\mathrm{pot}}=c\,a'_t$. Time is $r'_t=c\,t'$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$, and $\nu_m=\frac{mc}{h}$.
+The mechanical momentum and energy are $\vec\pi=\vec p-q\vec A$ and $\mathcal E=E-ϙ\omicron_{\mathrm{pot}}$, with $\omicron_{\mathrm{pot}}=c\,a'_t$. Time is $r'_t=c\,t'$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$, and $\nu_m=mc$.
 
 ## The Action in the Word
 
@@ -48,7 +48,7 @@ The shift is additive, and that is the whole of the substitution. The connection
 $$
 \mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco}}\bigl(\mathcal A_{\mathrm{gco}}\bigr)^{*}\bigr]
 =\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A\mathcal A^{*}\bigr]
-+\frac{2\pi i\,ϙ}{h}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigl(A\mathcal A^{*}-\mathcal A A\bigr)\bigr]
++2\pi i\,ϙ\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigl(A\mathcal A^{*}-\mathcal A A\bigr)\bigr]
 +\frac{(2\pi)^{2}ϙ^{2}}{h^{2}}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]A^{2}.
 $$
 
@@ -91,7 +91,7 @@ Varying $\varrho$. The scale's bracket now carries the connection in the tempora
 $$
 \sum_{\imath}\varepsilon_{\imath}\pi_{\imath}\pi_{\imath}=-m^{2}c^{2}-\frac{2mQ_{\mathrm{qnt}}}{c^{2}},
 \qquad
-Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi\varrho}{2m\varrho},
+Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\frac{\Box_\Phi\varrho}{2m\varrho},
 $$
 
 with $\pi_{r'_t}=\mathcal E/c$ and $\vec\pi$ the mechanical momentum.
@@ -158,12 +158,12 @@ The coupled polar action of the Klein–Gordon field varies into the charged sca
 | --- | --- |
 | $\tilde A_\Phi=i a'_t e_t+\vec A$ | external connection |
 | $ϙ$, $q=-ϙ$ | coupling and electric charge |
-| $\mathcal A_{\mathrm{gco},\imath}$ | $\mathcal A_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}$ |
+| $\mathcal A_{\mathrm{gco},\imath}$ | $\mathcal A_{\imath}+2\pi iϙA_{\imath}$ |
 | $\vec\pi=\vec p-q\vec A$, $\mathcal E=E-ϙ\omicron_{\mathrm{pot}}$ | mechanical momentum and energy |
 | $\rho_{\mathrm{num}}=\varrho^{2}$, $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | proper and charge densities |
 | $V_{\mathrm{gco},\Phi}=\tilde\pi/m$ | mechanical four-velocity |
 | $F_{\imath\jmath}$ | field strength, the curl of the connection |
-| $Q_{\mathrm{qnt}}$ | $-\frac{h^{2}}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$, charge-blind |
+| $Q_{\mathrm{qnt}}$ | $-\frac{1}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$, charge-blind |
 
 ## Further Reading
 

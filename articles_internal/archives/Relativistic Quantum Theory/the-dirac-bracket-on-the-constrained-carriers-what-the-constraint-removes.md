@@ -67,7 +67,7 @@ which is the equal-time limit of the Dirac propagator $S(r-r')$ from 2.1. The br
 
 ## The Sign
 
-**Where the sign enters.** The promotion of 2.3 maps $\{\,,\,\}_{\mathrm D}\to\frac{1}{i\hbar}[\,,\,]_{\pm}$. The choice of $\pm$ is not free: the bracket's *symmetry* decides it. A bracket that is antisymmetric under exchange promotes to a commutator; a bracket that is symmetric under exchange promotes to an anticommutator.
+**Where the sign enters.** The promotion of 2.3 maps $\{\,,\,\}_{\mathrm D}\to\frac{1}{i\frac{1}{2\pi}}[\,,\,]_{\pm}$. The choice of $\pm$ is not free: the bracket's *symmetry* decides it. A bracket that is antisymmetric under exchange promotes to a commutator; a bracket that is symmetric under exchange promotes to an anticommutator.
 
 **Why the fermion's bracket is symmetric.** The Dirac bracket of two Grassmann-valued fields is symmetric under the exchange of the two fields, because the Grassmann nature supplies a minus sign that the antisymmetry of $C^{-1}$ cancels. That is the sign that the constraint structure produces, and it is the reason the fermion's promotion gives an anticommutator.
 

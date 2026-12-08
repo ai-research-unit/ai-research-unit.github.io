@@ -5,7 +5,7 @@
 
 **Claim.** The Klein–Gordon operator has no first-order scalar square root because its symbol is a rank-four quadric while a product of two linear forms has rank at most two, and a constant complex vector coefficient restores a factorization only at the price of non-central factors that shift the cone, supply the mass, and remove one direction of propagation.
 
-**Symbols:** $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ the wave-number element with $2\pi\nu_t^{\prime}=\omega/c$; $\langle\cdot\rangle_\natural$ the quaternion norm; $\ell_1,\ell_2$ linear forms; $\vec F=-E-iH$ the constant complex vector coefficient with real vectors $E$ and $H$; $(\cdot,\cdot)$ the Euclidean inner product; $\nu_m=mc/h$; $r_t^{\prime}=ct^{\prime}$; $\theta_{\mathrm{pwp}}$ the plane-wave phase.
+**Symbols:** $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ the wave-number element with $2\pi\nu_t^{\prime}=\omega/c$; $\langle\cdot\rangle_\natural$ the quaternion norm; $\ell_1,\ell_2$ linear forms; $\vec F=-E-iH$ the constant complex vector coefficient with real vectors $E$ and $H$; $(\cdot,\cdot)$ the Euclidean inner product; $\nu_m=mc$; $r_t^{\prime}=ct^{\prime}$; $\theta_{\mathrm{pwp}}$ the plane-wave phase.
 
 ## The Load-Bearing Ideas
 

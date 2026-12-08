@@ -5,11 +5,11 @@
 
 ## Introduction
 
-The coupled action's fixed-frequency form is the coupled symbol, and its reality is a term-by-term fact. *The Lagrangian and the Coupled Schrödinger Equation* writes the action for $i \frac{h}{2\pi} D_t\tilde\Xi=\frac{1}{2m}\sum(-i \frac{h}{2\pi} D_{\imath})^{2}\tilde\Xi$. Take a mode of one frequency and one wave vector, and the action's density becomes the symbol of *The Fourier Transform and the Coupled Schrödinger Equation in Biquaternionic Form*. The identity is the same identity as in the free case, with two shifted arguments.
+The coupled action's fixed-frequency form is the coupled symbol, and its reality is a term-by-term fact. *The Lagrangian and the Coupled Schrödinger Equation* writes the action for $i \frac{1}{2\pi} D_t\tilde\Xi=\frac{1}{2m}\sum(-i \frac{1}{2\pi} D_{\imath})^{2}\tilde\Xi$. Take a mode of one frequency and one wave vector, and the action's density becomes the symbol of *The Fourier Transform and the Coupled Schrödinger Equation in Biquaternionic Form*. The identity is the same identity as in the free case, with two shifted arguments.
 
 The kinetic term is real for every anti-Hermitian root, the gradient term is a sum of moduli, and the potential term is real because $\omicron_{\mathrm{pot}}$ is. **No cancellation is used**, so the coupling cannot make a real action complex and cannot make a complex action real.
 
-$\partial\sigma/\partial\omega=\frac{h}{2\pi}$ with or without the connection, because the connection does not depend on the frequency. The slope in the four-wavevector's temporal slot is $\frac{h}{2\pi} c$. The map from frequency to time is invertible in every coupled case, and the variational problem is unconstrained.
+$\partial\sigma/\partial\omega=\frac{1}{2\pi}$ with or without the connection, because the connection does not depend on the frequency. The slope in the four-wavevector's temporal slot is $\frac{1}{2\pi} c$. The map from frequency to time is invertible in every coupled case, and the variational problem is unconstrained.
 
 For a mode of unit norm, $E=\frac{1}{2m}\lvert h\,\vec\nu_{\Phi}-q\vec A\rvert^{2}-ϙ\omicron_{\mathrm{pot}}=-\sigma_{\mathrm{gco}}(0,2\pi\vec\nu_{\Phi})$, verified over one hundred draws with zero residual. **The symbol is the action's density, and the energy is that density with the frequency set to zero and the sign flipped**, which is the standard sign of a Lagrangian's Legendre transform.
 
@@ -23,7 +23,7 @@ The earlier companions report a sign for the frequency shift that a careless sub
 
 The coupled action, its variation, its currents and the sign of $ϙ$ are those of *The Lagrangian and the Coupled Schrödinger Equation*. The symbol and its two settings are those of *The Fourier Transform and the Coupled Schrödinger Equation in Biquaternionic Form*.
 
-With $D_t=\partial_{t'}-\frac{2\pi iϙ\omicron_{\mathrm{pot}}}{h}$ and $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ A_{\imath}}{h}$,
+With $D_t=\partial_{t'}-2\pi iϙ\omicron_{\mathrm{pot}}$ and $D_{\imath}=\partial_{\imath}+2\pi iϙ A_{\imath}$,
 
 $$
 S=\int\mathrm{d}t'\;\mathrm{Sc}\left[\frac{i h}{4\pi}\big(\tilde\Xi^{*}D_t\tilde\Xi-(D_t\tilde\Xi)^{*}\tilde\Xi\big)-\frac{1}{2m}\sum_{\imath\in\{x,y,z\}}(D_{\imath}\tilde\Xi)^{*}(D_{\imath}\tilde\Xi)\right],
@@ -31,7 +31,7 @@ $$
 
 an integral over time of a density that already contains the spatial derivatives. The action is one-dimensional and the equation is not, and that asymmetry is the parent's.
 
-The *constant* setting has a constant Hermitian Hamiltonian and a constant connection, so the symbol is an element. The *operator* setting has $H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/(2m)+V$, so the symbol is a scalar. Every display is labelled.
+The *constant* setting has a constant Hermitian Hamiltonian and a constant connection, so the symbol is an element. The *operator* setting has $H=-\frac{1}{4\pi^{2}}\Delta_\Phi/(2m)+V$, so the symbol is a scalar. Every display is labelled.
 
 $\tilde\Xi=e^{-i\omega t'}\tilde X$ in the constant setting, and $\tilde\Xi=e^{-i\omega t'+2\pi i\vec\nu_\Phi\cdot\vec r}\tilde X_0$ in the operator setting. The two substitutions differ by the spatial factor, and the difference is what makes the second setting's symbol a function of two arguments.
 
@@ -41,23 +41,23 @@ The symbol exists for a constant Hamiltonian and a constant connection. With $\v
 
 The term-by-term reality uses both. A complex $ϙ$ makes the potential term complex; a non-Hermitian Hamiltonian makes the kinetic term complex for the central root as well.
 
-The action is an integral over $t'$, so the transform is in one variable. The four-dimensional transform would put the slope at $\frac{h}{2\pi} c$ and keep every other statement, and the article does not construct it.
+The action is an integral over $t'$, so the transform is in one variable. The four-dimensional transform would put the slope at $\frac{1}{2\pi} c$ and keep every other statement, and the article does not construct it.
 
 ## The Action in Momentum Space, Coupled: At Fixed Frequency
 
 With $\tilde\Xi=e^{-i\omega t'}\tilde X$ and a constant connection, the density is
 
 $$
-\mathrm{Sc}\Big[\tilde X^{*}\big(hf_{\mathrm{frq}}\,e_t+ϙ\omicron_{\mathrm{pot}}\,e_t-\tilde H_\Psi\big)\tilde X\Big]
+\mathrm{Sc}\Big[\tilde X^{*}\big(f_{\mathrm{frq}}\,e_t+ϙ\omicron_{\mathrm{pot}}\,e_t-\tilde H_\Psi\big)\tilde X\Big]
 =\big\langle\tilde X,\sigma_{\mathrm{gco}}(\omega)\tilde X\big\rangle ,
 $$
 
-because the spatial derivatives vanish on a constant $\tilde X$ and the covariant time derivative becomes a number. The kernel is the element-form symbol of the companion, with $\sigma_{\mathrm{gco}}(\omega)=hf_{\mathrm{frq}}\,e_t-\tilde H_{\mathrm{gco},\Psi}$ and $\tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$.
+because the spatial derivatives vanish on a constant $\tilde X$ and the covariant time derivative becomes a number. The kernel is the element-form symbol of the companion, with $\sigma_{\mathrm{gco}}(\omega)=f_{\mathrm{frq}}\,e_t-\tilde H_{\mathrm{gco},\Psi}$ and $\tilde H_{\mathrm{gco},\Psi}=(h_t-ϙ\omicron_{\mathrm{pot}})e_t+i(\vec h_\Psi-q\vec A)$.
 
-With $\tilde\Xi=e^{-i\omega t'+2\pi i\vec\nu_\Phi\cdot\vec r}\tilde X_0$, the covariant spatial derivative becomes the number $i\nu_{\Phi,k}+\frac{2\pi iϙ A_{\imath}}{h}$, so
+With $\tilde\Xi=e^{-i\omega t'+2\pi i\vec\nu_\Phi\cdot\vec r}\tilde X_0$, the covariant spatial derivative becomes the number $i\nu_{\Phi,k}+2\pi iϙ A_{\imath}$, so
 
 $$
-(D_{\imath}\tilde\Xi)^{*}(D_{\imath}\tilde\Xi)=\Big(\nu_{\Phi,k}+\frac{ϙ A_{\imath}}{h}\Big)^{2}\mathrm{Sc}\big(\tilde X_0^{*}\tilde X_0\big),
+(D_{\imath}\tilde\Xi)^{*}(D_{\imath}\tilde\Xi)=\Big(\nu_{\Phi,k}+ϙ A_{\imath}\Big)^{2}\mathrm{Sc}\big(\tilde X_0^{*}\tilde X_0\big),
 $$
 
 and the density is $\sigma_{\mathrm{gco}}(\omega,\vec\nu_{\Phi})$ times $\mathrm{Sc}(\tilde X_0^{*}\tilde X_0)$, with $\sigma_{\mathrm{gco}}$ the scalar of the companion. The form's kernel is the symbol and the form's value is the symbol times the mode's norm.
@@ -120,15 +120,15 @@ On a solution the amplitude is a kernel vector, so the quadratic form vanishes a
 
 The section does not claim that every zero is a bound state or that the spectrum is bounded below. **A zero of the form is a propagation condition and nothing more**, and the article's limits section is where the two settings — the fixed-frequency reading and the evolution reading — are separated.
 
-The Schrödinger symbol is first order in the frequency, so its zero is a single condition and not a quadratic one. The pole is simple, and a simple pole is what makes the residue — the density per mode — a first derivative rather than a ratio of two roots. That is the reason the free article's density is $\frac{h}{2\pi}$ times the norm and not a difference of two branches.
+The Schrödinger symbol is first order in the frequency, so its zero is a single condition and not a quadratic one. The pole is simple, and a simple pole is what makes the residue — the density per mode — a first derivative rather than a ratio of two roots. That is the reason the free article's density is $\frac{1}{2\pi}$ times the norm and not a difference of two branches.
 
 ### The Legendre Transform
 
-$\partial\sigma_{\mathrm{gco}}/\partial\omega=\frac{h}{2\pi}$, independent of $\omicron_{\mathrm{pot}}$, of $\vec A$ and of the Hamiltonian. The connection shifts the arguments and never the slope, because it does not depend on the frequency.
+$\partial\sigma_{\mathrm{gco}}/\partial\omega=\frac{1}{2\pi}$, independent of $\omicron_{\mathrm{pot}}$, of $\vec A$ and of the Hamiltonian. The connection shifts the arguments and never the slope, because it does not depend on the frequency.
 
-With $2\pi\nu_t'=\omega/c$ the slope is $\frac{h}{2\pi} c$, and the factor is the unit that relates the two variables. The two slopes are one slope read in two units, and no physics depends on which is written.
+With $2\pi\nu_t'=\omega/c$ the slope is $\frac{1}{2\pi} c$, and the factor is the unit that relates the two variables. The two slopes are one slope read in two units, and no physics depends on which is written.
 
-$\frac{h}{2\pi}\neq0$, so the Legendre map is invertible and the variational problem has no constraint and no multiplier. The coupling does not introduce one, because the connection enters the density as a number and not as a Lagrange multiplier.
+$\frac{1}{2\pi}\neq0$, so the Legendre map is invertible and the variational problem has no constraint and no multiplier. The coupling does not introduce one, because the connection enters the density as a number and not as a Lagrange multiplier.
 
 The slope does not see $\vec\pi$, so the mechanical momentum is not a Legendre conjugate of anything in this article. It is a Noether momentum, the parent's, and the two notions coincide only in a second-order theory.
 
@@ -138,19 +138,19 @@ A nonzero mixed derivative would mean that the frequency's conjugate depends on 
 
 ## The Constraints the Action Imposes: Local Invariance of the Symbol
 
-Under a local transformation $\tilde\Xi\mapsto e^{\frac{2\pi iϙ\Gamma}{h}}\tilde\Xi$, the connection moves as $\omicron_{\mathrm{pot}}\mapsto\omicron_{\mathrm{pot}}+\partial_{t'}\Gamma$ and $\vec A\mapsto\vec A-\vec\nabla_\Phi\Gamma$. A mode's phase moves as $\theta\mapsto\theta+\frac{2\pi ϙ\Gamma}{h}$, so its frequency and wave vector move as
+Under a local transformation $\tilde\Xi\mapsto e^{2\pi iϙ\Gamma}\tilde\Xi$, the connection moves as $\omicron_{\mathrm{pot}}\mapsto\omicron_{\mathrm{pot}}+\partial_{t'}\Gamma$ and $\vec A\mapsto\vec A-\vec\nabla_\Phi\Gamma$. A mode's phase moves as $\theta\mapsto\theta+2\pi ϙ\Gamma$, so its frequency and wave vector move as
 
 $$
-\omega\longmapsto\omega-\frac{ϙ}{h}\partial_{t'}\Gamma,
+\omega\longmapsto\omega-ϙ\partial_{t'}\Gamma,
 \qquad
-2\pi\vec\nu_{\Phi}\longmapsto2\pi\vec\nu_{\Phi}+\frac{ϙ}{h}\vec\nabla_\Phi\Gamma .
+2\pi\vec\nu_{\Phi}\longmapsto2\pi\vec\nu_{\Phi}+ϙ\vec\nabla_\Phi\Gamma .
 $$
 
 Substituting the four shifts into $\sigma_{\mathrm{gco}}$ cancels $\partial_{t'}\Gamma$ in the frequency term and $\vec\nabla_\Phi\Gamma$ in the mechanical momentum, so $\sigma_{\mathrm{gco}}$ is unchanged. Verified over one hundred draws with constant $\Gamma$: the residual was $8.9\times10^{-16}$.
 
-The symbol is a function of $\mathcal E=hf_{\mathrm{frq}}+ϙ\omicron_{\mathrm{pot}}$ and $\vec\pi=h\,\vec\nu_{\Phi}-q\vec A$ and of nothing else. The four ingredients are not independent, and the symbol's two arguments are the two invariants of the polar companion.
+The symbol is a function of $\mathcal E=f_{\mathrm{frq}}+ϙ\omicron_{\mathrm{pot}}$ and $\vec\pi=h\,\vec\nu_{\Phi}-q\vec A$ and of nothing else. The four ingredients are not independent, and the symbol's two arguments are the two invariants of the polar companion.
 
-The frequency shift in the symbol is $+\frac{2\pi ϙ\omicron_{\mathrm{pot}}}{h}$ and the mode's frequency shift under a local transformation is $-\frac{2\pi ϙ\partial_{t'}\Gamma}{h}$. The two signs differ, and they must differ, because $\omicron_{\mathrm{pot}}$ and $\partial_{t'}\Gamma$ enter $\mathcal E$ with the *same* sign while $\omega$ and $\partial_{t'}\Gamma$ enter with opposite signs. **A substitution that gave $\omega\mapsto\omega+\frac{2\pi ϙ\omicron_{\mathrm{pot}}}{h}$ with the other sign would break the cancellation**, and that is how the article detects the error rather than asserting the convention.
+The frequency shift in the symbol is $+2\pi ϙ\omicron_{\mathrm{pot}}$ and the mode's frequency shift under a local transformation is $-2\pi ϙ\partial_{t'}\Gamma$. The two signs differ, and they must differ, because $\omicron_{\mathrm{pot}}$ and $\partial_{t'}\Gamma$ enter $\mathcal E$ with the *same* sign while $\omega$ and $\partial_{t'}\Gamma$ enter with opposite signs. **A substitution that gave $\omega\mapsto\omega+2\pi ϙ\omicron_{\mathrm{pot}}$ with the other sign would break the cancellation**, and that is how the article detects the error rather than asserting the convention.
 
 What the invariance does not say. It does not say that the action is invariant. The action's value moves by a total derivative, which is the parent's statement and not this article's. The symbol's invariance is stronger and it needs no boundary term, because the symbol is a density at one point and a total derivative has no local content.
 
@@ -160,7 +160,7 @@ A constant $\Gamma$ shifts both invariants by the same constants, so the symbol 
 
 The coupled symbol is the free symbol evaluated at the shifted potential, $\sigma_{\mathrm{gco}}(\omega)=\sigma(\omega;\,\tilde H_\Psi-ϙ\tilde A)$, and the claim is that this is the whole difference between the two articles. The proof is the substitution: the covariant derivative differs from the ordinary one by a central element, the transform replaces the derivative by its multiplier, and the central element adds to the multiplier and to nothing else.
 
-Write the free symbol's defining identity, $\sigma(\omega)\tilde X=\bigl(\frac{h}{2\pi}(\omega-\omega_0)-\tilde H_\Psi\bigr)\tilde X$; replacing $\tilde H_\Psi$ by $\tilde H_\Psi-ϙ\tilde A$ shifts the zero of the frequency by $\frac{2\pi ϙ\tilde A}{h}$ and leaves the slope in $\omega$ unchanged. The slope is the article's *Legendre* result, and its invariance under the coupling is the statement that the coupling is not a velocity.
+Write the free symbol's defining identity, $\sigma(\omega)\tilde X=\bigl(\frac{1}{2\pi}(\omega-\omega_0)-\tilde H_\Psi\bigr)\tilde X$; replacing $\tilde H_\Psi$ by $\tilde H_\Psi-ϙ\tilde A$ shifts the zero of the frequency by $2\pi ϙ\tilde A$ and leaves the slope in $\omega$ unchanged. The slope is the article's *Legendre* result, and its invariance under the coupling is the statement that the coupling is not a velocity.
 
 What the shift cannot do. It cannot change the reality of the symbol, because $ϙ\tilde A$ is real and adding a real element to a Hermitian one keeps it Hermitian. So the coupled article's reality statements are the free ones, and the local invariance of the symbol is the statement that a shift by a gradient moves the zero and not the spectrum.
 
@@ -169,7 +169,7 @@ What the shift cannot do. It cannot change the reality of the symbol, because $�
 The Noether charge is the spatial integral of the temporal component of the current, and by Parseval it becomes a sum over modes. At one mode the summand is the bilinear of the amplitude,
 
 $$
-\mathcal{Q}(\vec\nu_{\Phi})=\frac{h}{2\pi}\,\mathrm{Sc}\bigl[X^{*}(\vec\nu_{\Phi})X(\vec\nu_{\Phi})\bigr],
+\mathcal{Q}(\vec\nu_{\Phi})=\frac{1}{2\pi}\,\mathrm{Sc}\bigl[X^{*}(\vec\nu_{\Phi})X(\vec\nu_{\Phi})\bigr],
 $$
 
 up to the normalisation the element article fixes, so that the total charge is the integral of this density over the wave numbers. The step from the position-space charge to this display is Parseval's identity and nothing else; the companion article *The Lagrangian and the Schrödinger Equation in Momentum Space* proves it in that case and the proof transfers, because it uses only the transform and the Hermitian pairing.
@@ -194,7 +194,7 @@ The energy's first term is a sum of moduli and the second is the potential. **So
 
 $\sigma_{\mathrm{gco}}(0,\vec\nu_{\Phi})$ is bounded above by $-E_{\min}$, so the symbol at zero frequency cannot exceed the negative of the ground energy. That is the variational principle's standard inequality read on the symbol, and it is a statement about one mode.
 
-What the identity does not say. It does not say that $\sigma$ is the Hamiltonian's symbol. The Hamiltonian's symbol is $hf_{\mathrm{frq}}$ itself; the Lagrangian's symbol is $hf_{\mathrm{frq}}$ minus the Hamiltonian's. The two differ by the Legendre transform of a quadratic, and this article uses the Lagrangian's.
+What the identity does not say. It does not say that $\sigma$ is the Hamiltonian's symbol. The Hamiltonian's symbol is $f_{\mathrm{frq}}$ itself; the Lagrangian's symbol is $f_{\mathrm{frq}}$ minus the Hamiltonian's. The two differ by the Legendre transform of a quadratic, and this article uses the Lagrangian's.
 
 Composing the identity with the on-shell condition gives $E=0$ on a solution at zero frequency, which is the statement that a zero-frequency solution has zero energy under this normalisation. **The statement is a normalisation and not a physical claim**, and the article states it once.
 
@@ -208,7 +208,7 @@ No new prediction, no new solution, no statement about a varying field strength.
 
 ## Open Questions
 
-The slope in $\omega$ is $\frac{h}{2\pi}$ everywhere, and the local frequency is a function of position. Whether a local Legendre transform with a local slope exists is open.
+The slope in $\omega$ is $\frac{1}{2\pi}$ everywhere, and the local frequency is a function of position. Whether a local Legendre transform with a local slope exists is open.
 
 The energy is bounded below by the potential's bound, and the symbol at zero frequency sees that bound. Whether the bound is attained by a mode of the present class for any potential is not decided.
 
@@ -218,7 +218,7 @@ The free article's gap between the reality of an action and the reality of a spe
 
 The coupled action at fixed frequency is the coupled symbol: $\big\langle\tilde X,\sigma_{\mathrm{gco}}(\omega)\tilde X\big\rangle$ in the constant setting, and $\sigma_{\mathrm{gco}}(\omega,\vec\nu_{\Phi})$ times the mode's norm in the operator setting, with the same shift of the free symbol's arguments. The reality is term by term: the kinetic term by the anti-Hermitian root, the gradient term as a sum of moduli, the potential term because $\omicron_{\mathrm{pot}}$ is real. No cancellation is needed, which is why a central connection cannot spoil the variational structure.
 
-The Legendre slope is $\frac{h}{2\pi}$ and the mixed derivative vanishes, so the frequency and the wave vector are separated and the problem is unconstrained. The energy is minus the symbol at zero frequency, $E=-\sigma_{\mathrm{gco}}(0,2\pi\vec\nu_{\Phi})$, verified over one hundred draws with zero residual, and the sign is the Lagrangian's.
+The Legendre slope is $\frac{1}{2\pi}$ and the mixed derivative vanishes, so the frequency and the wave vector are separated and the problem is unconstrained. The energy is minus the symbol at zero frequency, $E=-\sigma_{\mathrm{gco}}(0,2\pi\vec\nu_{\Phi})$, verified over one hundred draws with zero residual, and the sign is the Lagrangian's.
 
 The symbol is invariant in the invariant coordinates: the four shifts cancel, verified to $8.9\times10^{-16}$, so $\sigma_{\mathrm{gco}}$ is a function of $\mathcal E$ and $\vec\pi$ alone. That invariance is also the resolution of the frequency shift's sign, because the opposite sign would break the cancellation.
 
@@ -227,12 +227,12 @@ The symbol is invariant in the invariant coordinates: the four shifts cancel, ve
 | Symbol | Meaning |
 | --- | --- |
 | $S_\omega[\tilde X]=\int\mathrm{d}t'\,\big\langle\tilde X,\sigma_{\mathrm{gco}}(\omega)\tilde X\big\rangle$ | The coupled action at fixed frequency; constant setting |
-| $\sigma_{\mathrm{gco}}(\omega)=hf_{\mathrm{frq}}\,e_t-\tilde H_{\mathrm{gco},\Psi}$ | The element symbol; the form's kernel |
-| $\sigma_{\mathrm{gco}}(\omega,2\pi\vec\nu_{\Phi})=hf_{\mathrm{frq}}+ϙ\omicron_{\mathrm{pot}}-\lvert h\,\vec\nu_{\Phi}-q\vec A\rvert^{2}/(2m)$ | The scalar symbol; operator setting |
-| $\mathcal E=hf_{\mathrm{frq}}+ϙ\omicron_{\mathrm{pot}}$, $\vec\pi=h\,\vec\nu_{\Phi}-q\vec A$ | The two invariants; the symbol's only arguments |
-| $\omega\mapsto\omega-\frac{2\pi ϙ}{h}\partial_{t'}\Gamma$, $2\pi\vec\nu_{\Phi}\mapsto2\pi\vec\nu_{\Phi}+\frac{ϙ}{h}\vec\nabla_\Phi\Gamma$ | The mode's representative shifts; they cancel in the symbol |
+| $\sigma_{\mathrm{gco}}(\omega)=f_{\mathrm{frq}}\,e_t-\tilde H_{\mathrm{gco},\Psi}$ | The element symbol; the form's kernel |
+| $\sigma_{\mathrm{gco}}(\omega,2\pi\vec\nu_{\Phi})=f_{\mathrm{frq}}+ϙ\omicron_{\mathrm{pot}}-\lvert h\,\vec\nu_{\Phi}-q\vec A\rvert^{2}/(2m)$ | The scalar symbol; operator setting |
+| $\mathcal E=f_{\mathrm{frq}}+ϙ\omicron_{\mathrm{pot}}$, $\vec\pi=h\,\vec\nu_{\Phi}-q\vec A$ | The two invariants; the symbol's only arguments |
+| $\omega\mapsto\omega-2\pi ϙ\partial_{t'}\Gamma$, $2\pi\vec\nu_{\Phi}\mapsto2\pi\vec\nu_{\Phi}+ϙ\vec\nabla_\Phi\Gamma$ | The mode's representative shifts; they cancel in the symbol |
 | $E=-\sigma_{\mathrm{gco}}(0,2\pi\vec\nu_{\Phi})$ | The energy as minus the symbol at zero frequency |
-| $\partial\sigma_{\mathrm{gco}}/\partial\omega=\frac{h}{2\pi}$ | The Legendre slope; unchanged by the coupling |
+| $\partial\sigma_{\mathrm{gco}}/\partial\omega=\frac{1}{2\pi}$ | The Legendre slope; unchanged by the coupling |
 | $\partial^{2}\sigma_{\mathrm{gco}}/\partial\omega\partial \nu_{\Phi,k}=0$ | The vanishing mixed derivative; the class's mark |
 | $\sum_{\imath}\lvert(D_{\imath}\tilde\Xi)_{\imath}\rvert^{2}$ | The gradient term; real and non-negative |
 

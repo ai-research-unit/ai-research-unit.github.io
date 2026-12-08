@@ -1,5 +1,7 @@
 # __The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -29,7 +31,7 @@ The instanton: a finite-action solution of the Euclidean Yang–Mills equation w
 
 The $\theta$ term: $(\theta g^2/32\pi^2)G\tilde G$ is a total derivative that the perturbative corners can integrate away, but here it cannot be integrated away, because an instanton is a configuration on which the integral of the total derivative is the winding number — so $\theta$ becomes a physical angle and the vacuum becomes a superposition of winding sectors, this corner's structural surprise.
 
-Confinement, and with it the hadron spectrum: the potential between a static quark and antiquark grows linearly at long distance with a string tension of about $1\ \mathrm{GeV/fm}$, so the asymptotic states are colour singlets — no order of perturbation theory produces this, and the mechanism is still not derived analytically, only computed on the lattice, which reproduces the hadron spectrum to a few per cent.
+Confinement, and with it the hadron spectrum: the potential between a static quark and antiquark grows linearly at long distance with a string tension of about $1.3\times10^{-39}$, so the asymptotic states are colour singlets — no order of perturbation theory produces this, and the mechanism is still not derived analytically, only computed on the lattice, which reproduces the hadron spectrum to a few per cent.
 
 The chiral condensate and the $\eta'$ mass: the axial anomaly, exact at one loop, together with instantons, gives the $\eta'$ its large mass through the Witten–Veneziano relation — a non-perturbative effect computed from a perturbative anomaly plus a topological susceptibility.
 
@@ -57,7 +59,7 @@ which is independent of $\mu$ at one loop (with $n_f$ the number of flavours) �
 
 Does that add a nineteenth parameter? No, and the distinction matters: $\Lambda$ is not free, being $\alpha_s$ read at a scale, and $\alpha_s$ is already one of the eighteen constants, so the count is unchanged — what the corner adds is a *scale*, and a scale is not a parameter but the unit in which the parameters are expressed, changeable by changing the renormalisation point.
 
-The arithmetic shows how little control there is: at one loop with $n_f=5$ and $\alpha_s(m_Z)=0.118$ the formula gives $\Lambda\approx90\ \mathrm{MeV}$ against the measured $\Lambda_{\overline{\mathrm{MS}}}^{(5)}\approx210\ \mathrm{MeV}$ — the factor of $2.4$ being the higher-order ambiguity of a series that is not converging, and the honest measure of the corner's precision when no lattice is available.
+The arithmetic shows how little control there is: at one loop with $n_f=5$ and $\alpha_s(m_Z)=0.118$ the formula gives $\Lambda\approx2.9408\times10^{-21}$ against the measured $\Lambda_{\overline{\mathrm{MS}}}^{(5)}\approx6.862\times10^{-21}$ — the factor of $2.4$ being the higher-order ambiguity of a series that is not converging, and the honest measure of the corner's precision when no lattice is available.
 
 ### 5. Four refusals
 
@@ -72,9 +74,9 @@ And no derivation of confinement: the lattice computes it and nobody derives it 
 ## Five-Sentence Summary
 
 1. This corner removes the method rather than a term: with $\alpha_s$ not small, no series exists, so nothing is deleted and the Lagrangian is the general one plus the $\theta$ line.
-2. What survives are the objects that cannot be expanded — the instanton of action $2\pi/\alpha_s$ and weight $e^{-53}\approx10^{-23}$, the physical $\theta$ angle, confinement with string tension about $1\ \mathrm{GeV/fm}$, and the $\eta'$ mass.
+2. What survives are the objects that cannot be expanded — the instanton of action $2\pi/\alpha_s$ and weight $e^{-53}\approx10^{-23}$, the physical $\theta$ angle, confinement with string tension about $1.3\times10^{-39}$, and the $\eta'$ mass.
 3. An error bar is available only from exact symmetry, from the lattice with error shrinking as $a^2$, or from large $N$ with its $1/3$ and $30\%$; everything else is uncontrolled.
-4. Dimensional transmutation defines $\Lambda=\mu e^{-2\pi/(b_0\alpha_s)}$, which is a scale and not a nineteenth parameter, and its one-loop value $\approx90\ \mathrm{MeV}$ misses the measured $210\ \mathrm{MeV}$ by a factor of $2.4$.
+4. Dimensional transmutation defines $\Lambda=\mu e^{-2\pi/(b_0\alpha_s)}$, which is a scale and not a nineteenth parameter, and its one-loop value $\approx2.9408\times10^{-21}$ misses the measured $6.862\times10^{-21}$ by a factor of $2.4$.
 5. The corner has no Feynman expansion, no general error bar, no directly observed objects, and no derivation of confinement.
 
 ## One-Sentence Version
@@ -85,4 +87,4 @@ Refusing to expand in $\alpha_s$ leaves the full Lagrangian plus the $\theta$ te
 
 - The summary, notation table, further reading, the checks section, the section on where the corner is measured indirectly, the full census comparison, and the cross-references to the census, mean-field, $\theta$-term and lattice articles.
 
-Kept: the claim with the boxed weight; the complement-of-coordinate-4 statement and the deliberate-abuse caveat; the three-line non-perturbative Lagrangian with every symbol glossed; the $\theta$-as-parameter statement; the empty-deleted-set consequences; all four survivors with $2\pi/\alpha_s$, $0.118$, $e^{-53}$, $10^{-23}$, $1\ \mathrm{GeV/fm}$ and Witten–Veneziano; the three-exceptions table; the uncontrolled-residue list and the labelling discipline; the transmutation formula with $b_0=11-\tfrac23n_f$; the not-a-nineteenth-parameter argument; the $90$ versus $210\ \mathrm{MeV}$ and factor $2.4$; and all four refusals with the fifty-three vertices.
+Kept: the claim with the boxed weight; the complement-of-coordinate-4 statement and the deliberate-abuse caveat; the three-line non-perturbative Lagrangian with every symbol glossed; the $\theta$-as-parameter statement; the empty-deleted-set consequences; all four survivors with $2\pi/\alpha_s$, $0.118$, $e^{-53}$, $10^{-23}$, $1.3\times10^{-39}$ and Witten–Veneziano; the three-exceptions table; the uncontrolled-residue list and the labelling discipline; the transmutation formula with $b_0=11-\tfrac23n_f$; the not-a-nineteenth-parameter argument; the $90$ versus $6.862\times10^{-21}$ and factor $2.4$; and all four refusals with the fifty-three vertices.

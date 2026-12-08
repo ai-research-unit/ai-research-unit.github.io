@@ -1,5 +1,7 @@
 # __The Schwinger Effect: Vacuum Persistence in a Constant Field__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-schwinger-effect-vacuum-persistence-in-a-constant-field_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -59,7 +61,7 @@ $$
 
 ## The Critical Field
 
-**The definition.** $E_c=m^{2}c^{3}/(q\hbar)$, and for the electron $E_c\approx1.32\times10^{18}$ V/m.
+**The definition.** $E_c=m^{2}c^{3}/(q\frac{1}{2\pi})$, and for the electron $E_c\approx5.12\times10^{-44}$.
 
 **Why $E_c$ is the scale.** Because the exponential's argument is $\pi m^{2}/(qE)=\pi E_c/E$. At $E=E_c$ the one-pair term is $e^{-\pi}\approx0.043$, and the series converges slowly; below it, the exponential suppresses everything.
 
@@ -140,7 +142,7 @@ A constant electric field makes the vacuum decay, with rate $\propto(qE)^{2}e^{-
 | symbol | meaning |
 |---|---|
 | $E$ | the constant electric field |
-| $E_c=m^{2}c^{3}/(q\hbar)$ | the critical field |
+| $E_c=m^{2}c^{3}/(q\frac{1}{2\pi})$ | the critical field |
 | $\Gamma$ | the decay rate per unit volume and time |
 | $n$ | the winding number, the number of pairs |
 | $(-1)^{n+1}$ | the fermionic alternation |

@@ -4,7 +4,7 @@
 
 The Rarita–Schwinger field is the field of spin $\tfrac32$: a vector-spinor $\tilde{Ξ}_{\imath}$, carrying one Lorentz vector index and one Dirac spinor index, subject to the constraint that its trace vanish. As a classical field equation the Rarita–Schwinger equation is the subject of the companion article *The Rarita–Schwinger Equation: Spin Three-Halves from the Vector Carrier and the Dirac Field*; the present article takes that equation as given and develops the **canonical quantization** of the field in the biquaternion framework: the constraint structure, the mode expansion, the anticommutators, the count of physical polarizations, and the local symmetry and the ghost structure of the massless case.
 
-**Units.** Throughout, a four-momentum is $(p_0,\vec p)$ with $p_0=E/c$, the mass shell is $E^2=\vec p^{\,2}c^2+m^{2}\,c^{4}$, and every mass enters through the mass wave number $\nu_m=\frac{mc}{h}$.
+**Units.** Throughout, a four-momentum is $(p_0,\vec p)$ with $p_0=E/c$, the mass shell is $E^2=\vec p^{\,2}c^2+m^{2}\,c^{4}$, and every mass enters through the mass wave number $\nu_m=mc$.
 
 The biquaternion framework is well suited to this field, because the two indices of $\tilde{Ξ}_{\imath}$ correspond to the two kinds of object the framework distinguishes. The vector index carries the **material** vector representation, which the article on integer-spin quantization identifies with the adjoint action on the vector part $V\subset\mathbb{B}_{\Phi}$; the spinor index carries the representation that the Dirac article identifies as the spin-$\tfrac12$ carrier. The Rarita–Schwinger field is therefore the tensor product of the two, and its decomposition is the framework's own:
 
@@ -62,7 +62,7 @@ $$
 \;}
 $$
 
-with $\tilde{Ξ}_{\imath}=\tilde{Ξ}_{\imath,L}+\tilde{Ξ}_{\imath,R}$. The two equations are the two values of the chirality subscript, not two independent dynamics: the first couples the gradient to the right-chiral value, the second the conjugate gradient to the left-chiral value, and the conjugation $\natural$ is what exchanges the two. This is the two-sided operator theorem of *Operator and Calculus Conventions*: a right action on $\tilde{Ξ}$ is a left action on $\tilde{Ξ}^{\natural}$, so the pair is complete as written and no second field is needed. The chirality basis operator acts by $\tilde{Ξ}\mapsto-i\tilde{Ξ}\vec e_z$, and it anticommutes with the four frame basis operators: each basis operator therefore carries one value into the other, which is what makes the pair a two-sided form of a single equation rather than two dynamics. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+with $\tilde{Ξ}_{\imath}=\tilde{Ξ}_{\imath,L}+\tilde{Ξ}_{\imath,R}$. The two equations are the two values of the chirality subscript, not two independent dynamics: the first couples the gradient to the right-chiral value, the second the conjugate gradient to the left-chiral value, and the conjugation $\natural$ is what exchanges the two. This is the two-sided operator theorem of *Operator and Calculus Conventions*: a right action on $\tilde{Ξ}$ is a left action on $\tilde{Ξ}^{\natural}$, so the pair is complete as written and no second field is needed. The chirality basis operator acts by $\tilde{Ξ}\mapsto-i\tilde{Ξ}\vec e_z$, and it anticommutes with the four frame basis operators: each basis operator therefore carries one value into the other, which is what makes the pair a two-sided form of a single equation rather than two dynamics. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 On the spinor module the pair is transcribed as the **basis operator equation**
 
@@ -200,9 +200,9 @@ a_r(\vec p)\,\zeta_{\imath,r}(p)\,\exp(-i\theta_{\mathrm{pwp}})
 \right] ,
 $$
 
-where $A_{\vec p}^{2}=\frac{h c}{4\pi E_p}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{\vec p}^{2}=\frac{c}{4\pi E_p}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
-Here $\theta_{\mathrm{pwp}}:=\frac{2\pi p\cdot x}{h}=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
+Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
 with $E_p=\sqrt{\vec p^2+m^2}$, $p\cdot x=E_p r'_t-\vec p\cdot\vec r$, and with the Rarita–Schwinger polarization spinors satisfying
 

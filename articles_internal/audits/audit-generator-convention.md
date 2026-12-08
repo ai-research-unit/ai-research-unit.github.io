@@ -1,5 +1,7 @@
 # __Audit: The Generator Convention, Anti-Hermitian Mathematics and Hermitian Vertices__
 
+
+*Conventions.* We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 *Status of this file.* **The check was run and the patches made.** The question was whether the mathematics corpus and the physics block disagree about the Hermiticity of the generators of $\mathfrak{su}(4)$. They do not: the mathematics fixes the anti-Hermitian algebra, the physics prints the same fifteen arrays and writes its action in the Hermitian set obtained from them by $i$ and a rescaling. **Three sentences were wrong about that passage, one of them a false statement about the structure constants, and they are corrected here.**
 
 ## 1. What the Mathematics Says
@@ -71,7 +73,7 @@ $$
 
 ## 5. What Is Not Affected
 
-**Every number in the coupling block.** $b_0=\tfrac{26}{3}$ is a physical coefficient; it does not depend on Hermiticity, only on the normalisation $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ being the one the canonical kinetic term fixes. $C_{A}=4$, $T_{R}=\tfrac12$, $T_{S}=4$, $\alpha_4(M_X)=0.058$, $\alpha_4(M_P)=0.0165$, the pole at $885\ \mathrm{MeV}$, the instanton action $8\pi^{2}/g_4^{2}=108.2$ — all unchanged. **The correction is to the language of the passage, and to one false arithmetic claim about the structure constants.**
+**Every number in the coupling block.** $b_0=\tfrac{26}{3}$ is a physical coefficient; it does not depend on Hermiticity, only on the normalisation $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ being the one the canonical kinetic term fixes. $C_{A}=4$, $T_{R}=\tfrac12$, $T_{S}=4$, $\alpha_4(M_X)=0.058$, $\alpha_4(M_P)=0.0165$, the pole at $2.8918\times10^{-20}$, the instanton action $8\pi^{2}/g_4^{2}=108.2$ — all unchanged. **The correction is to the language of the passage, and to one false arithmetic claim about the structure constants.**
 
 **The scalar count is unaffected for the same reason.** $15+1=16$ counts *real* parameters, and the two spaces have the same real dimension; the error was to say the space itself is the algebra.
 

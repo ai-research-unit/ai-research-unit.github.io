@@ -10,14 +10,14 @@
 **The answer.**
 
 $$
-\boxed{\;\Xi\sim\frac{1}{\sqrt{|\mathbf p|}}\exp\!\Bigl(\frac{2\pi\,i}{h}\int\mathbf p\cdot d\mathbf x\Bigr),\qquad \dot{\mathbf p}=-\nabla V,\qquad \frac{ds_\mu}{d\tau}=\text{BMT}\;}
+\boxed{\;\Xi\sim\frac{1}{\sqrt{|\mathbf p|}}\exp\!\Bigl(2\pi\,i\int\mathbf p\cdot d\mathbf x\Bigr),\qquad \dot{\mathbf p}=-\nabla V,\qquad \frac{ds_\mu}{d\tau}=\text{BMT}\;}
 $$
 
 Why this corner is separate from case 2. [Classical Relativity](classical-relativity-the-corner-with-no-quanta.html) sends $h\to0$ and says nothing about how fast the action varies; the result is the exact classical field equation. Here the further statement that $\partial S$ is large selects the *stationary phase* of the path integral, and that selection produces a trajectory rather than a field. The two moves are different: one removes the loop, the other removes all but one path.
 
 ## The Lagrangian of the Corner
 
-The corner does not delete a term from the density; it evaluates the density on one path and keeps the phase. Substituting $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ into the general scalar row turns one complex row into two real equations:
+The corner does not delete a term from the density; it evaluates the density on one path and keeps the phase. Substituting $\Xi=\sqrt\rho\,e^{iS2\pi}$ into the general scalar row turns one complex row into two real equations:
 
 $$
 \tfrac12\partial_\mu\Xi\,\partial_\mu\Xi-\tfrac12m^2\Xi^2
@@ -36,13 +36,13 @@ S_{\mathrm{eik}}=\int\mathbf p\cdot d\mathbf x-\int H\,dt,
 \sigma=\frac{4\pi}{h v}\int V\,dz .
 $$
 
-What is deleted is the transverse variation of the amplitude and the second functional derivative of the action. Those two carry interference and the $\mathcal O(\frac{h^{2}}{4\pi^{2}})$ corrections that produce Airy and rainbow structure; what survives is one phase per trajectory and the spin that precesses along it. So the corner's "Lagrangian" is a number on a path and not a density on spacetime, and that is the sense in which it is the weakest of the seven — the smallest object any corner of the lattice retains.
+What is deleted is the transverse variation of the amplitude and the second functional derivative of the action. Those two carry interference and the $\mathcal O(\frac{1}{4\pi^{2}})$ corrections that produce Airy and rainbow structure; what survives is one phase per trajectory and the spin that precesses along it. So the corner's "Lagrangian" is a number on a path and not a density on spacetime, and that is the sense in which it is the weakest of the seven — the smallest object any corner of the lattice retains.
 
 ## The Arrow
 
-An ansatz, substituted into the wave equation, with the orders in $\frac{h}{2\pi}$ collected.
+An ansatz, substituted into the wave equation, with the orders in $\frac{1}{2\pi}$ collected.
 
-**Step one: the phase.** Write $\Xi=A\,e^{iS\frac{2\pi}{h}}$ with $A$ slowly varying, substitute into the Klein–Gordon or Schrödinger equation, and collect powers of $\frac{h}{2\pi}$. At order $\left(\frac{h}{2\pi}\right)^{0}$ the phase satisfies $(\partial S)^2=m^2$, which is Hamilton–Jacobi. At order $\left(\frac{h}{2\pi}\right)^{1}$ the amplitude satisfies the transport equation $\partial_\mu(A^2\partial_\mu S)=0$, which is conservation of the current along the flow. The two together are the corner.
+**Step one: the phase.** Write $\Xi=A\,e^{iS2\pi}$ with $A$ slowly varying, substitute into the Klein–Gordon or Schrödinger equation, and collect powers of $\frac{1}{2\pi}$. At order $\left(\frac{1}{2\pi}\right)^{0}$ the phase satisfies $(\partial S)^2=m^2$, which is Hamilton–Jacobi. At order $\left(\frac{1}{2\pi}\right)^{1}$ the amplitude satisfies the transport equation $\partial_\mu(A^2\partial_\mu S)=0$, which is conservation of the current along the flow. The two together are the corner.
 
 **Step two: the spin.** The spin does not enter the phase; it enters the transport. The spin vector is parallel-transported along the trajectory and precesses by the BMT equation, so the corner carries both the orbital phase and the spin precession, computed from the same trajectory.
 
@@ -66,9 +66,9 @@ The Airy connection at a turning point. Where $p$ vanishes the WKB solution is r
 
 Four failures, and the first two define the corner rather than limiting it.
 
-**No tunnelling.** A forbidden region requires a complex action, and the transmitted amplitude is $e^{-2\,\mathrm{Im}\,S\frac{2\pi}{h}}$ — exponentially small in $\frac{h}{2\pi}$ and therefore invisible in the asymptotic series. The corner can be *extended* to produce the exponential, but the extension is a different, non-perturbative statement.
+**No tunnelling.** A forbidden region requires a complex action, and the transmitted amplitude is $e^{-2\,\mathrm{Im}\,S2\pi}$ — exponentially small in $\frac{1}{2\pi}$ and therefore invisible in the asymptotic series. The corner can be *extended* to produce the exponential, but the extension is a different, non-perturbative statement.
 
-No interference between non-stationary paths. Stationary phase keeps the paths whose action is stationary and discards the rest. Two slits give two stationary paths and the corner keeps their interference — but any path whose action differs from the stationary one by more than $\frac{h}{2\pi}$ is discarded, and with it every diffraction correction.
+No interference between non-stationary paths. Stationary phase keeps the paths whose action is stationary and discards the rest. Two slits give two stationary paths and the corner keeps their interference — but any path whose action differs from the stationary one by more than $\frac{1}{2\pi}$ is discarded, and with it every diffraction correction.
 
 No exact spectrum beyond two cases. The WKB series is asymptotic: exact for Coulomb and oscillator, approximate for everything else, and divergent if pushed. The anharmonic oscillator is reproduced to the correct order in the expansion and not beyond.
 
@@ -87,7 +87,7 @@ Where the corner is exact. The linear potential after the Airy connection, the C
 ## Checks
 
 1. The two coordinates. The loop order and the adiabatic ratio, moved together.
-2. The ansatz. Amplitude times phase, phase at $\mathcal{O}(1)$ and amplitude at $\mathcal{O}(\frac{h}{2\pi})$.
+2. The ansatz. Amplitude times phase, phase at $\mathcal{O}(1)$ and amplitude at $\mathcal{O}(\frac{1}{2\pi})$.
 3. The transport equation. Conservation of the current along the flow.
 4. The spin. Parallel transport plus BMT, on the same trajectory.
 5. The two names. WKB closed, eikonal open, and one expansion behind both.

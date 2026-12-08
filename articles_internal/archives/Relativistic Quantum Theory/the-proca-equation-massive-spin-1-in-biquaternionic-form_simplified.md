@@ -1,11 +1,13 @@
 # __The Proca Equation: Massive Spin 1 in Biquaternionic Form (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-proca-equation-massive-spin-1-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The Proca system is one biquaternion equation, $\tilde\nabla_\Phi\tilde F=4\pi^2\nu_m^2\tilde A_\Phi$ with $\tilde F=(\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$, and the mass term alone does the structural work: it makes the Lorenz condition $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)=0$ a consequence of the equation, breaks local invariance, and leaves three polarizations at each wavevector with $\omega^2=4\pi^2c^2(\vec\nu_\Phi^2+\nu_m^2)$.
 
-**Symbols:** $\tilde A_\Phi\in\mathbb{B}_\Phi$ the anti-Hermitian four-potential; $\tilde F\in\mathbb{B}_V$ the pure-vector field strength; $\tilde\nabla_\Phi$ the biquaternionic gradient; $\natural$ the quaternion conjugate; $\mathrm{Sc}$ the scalar part; $\Box_\Phi$ the d'Alembertian; $\nu_m=mc/h$ the mass wave number; $S$ the Lorenz scalar; $\tilde\Upsilon_\Phi=i\frac{\omega}{2\pi c}e_t+\vec\nu_\Phi$ the wave-number element; $\theta_{\mathrm{pwp}}$ the plane-wave phase; $A_t$ the temporal amplitude; $\vec a$ the spatial amplitude; $\kappa$ a coupling.
+**Symbols:** $\tilde A_\Phi\in\mathbb{B}_\Phi$ the anti-Hermitian four-potential; $\tilde F\in\mathbb{B}_V$ the pure-vector field strength; $\tilde\nabla_\Phi$ the biquaternionic gradient; $\natural$ the quaternion conjugate; $\mathrm{Sc}$ the scalar part; $\Box_\Phi$ the d'Alembertian; $\nu_m=mc$ the mass wave number; $S$ the Lorenz scalar; $\tilde\Upsilon_\Phi=i\frac{\omega}{2\pi c}e_t+\vec\nu_\Phi$ the wave-number element; $\theta_{\mathrm{pwp}}$ the plane-wave phase; $A_t$ the temporal amplitude; $\vec a$ the spatial amplitude; $\kappa$ a coupling.
 
 ## The Load-Bearing Ideas
 
@@ -37,7 +39,7 @@ Contracting the sourced equation with $\partial_\jmath$, the first term vanishes
 
 The count: with $\nu_m\neq0$ the four components minus the forced condition leave three — two transverse and one longitudinal; massless, the condition must be imposed rather than derived, and one more is lost because for a timelike wavevector $\nu_t^{\prime2}-\vec\nu_\Phi^2=\nu_m^2\neq0$, so the wavevector is not orthogonal to itself, does not lie in its own Lorenz hyperplane, and no shift along $\vec\nu_\Phi$ can remove the longitudinal direction. Checked: on the null shell $|\nu_t^{\prime2}-\nu_\Phi^2|=2.3\times10^{-16}$, the shift leaves the field strength invariant to $1.3\times10^{-15}$ and the Lorenz scalar to $1.4\times10^{-15}$.
 
-The algebra's form of the drop is a rank: left multiplication by the on-shell symbol $2\pi i\tilde\Upsilon_\Phi$ is invertible at $\nu_m\neq0$ and singular of rank two on the null shell — rank four for the massive momentum. And local invariance is not retained but appears: the mass term's shift is $2\pi^2\nu_m^2(-2\sum_\imath A_\imath\partial_\imath\Gamma+\sum_\imath\partial_\imath\Gamma\partial_\imath\Gamma)$, which is $3.45$ at $\nu_m=1\ \mathrm{fm^{-1}}$ for a random configuration of order one and exactly zero at $m=0$.
+The algebra's form of the drop is a rank: left multiplication by the on-shell symbol $2\pi i\tilde\Upsilon_\Phi$ is invertible at $\nu_m\neq0$ and singular of rank two on the null shell — rank four for the massive momentum. And local invariance is not retained but appears: the mass term's shift is $2\pi^2\nu_m^2(-2\sum_\imath A_\imath\partial_\imath\Gamma+\sum_\imath\partial_\imath\Gamma\partial_\imath\Gamma)$, which is $3.45$ at $\nu_m=4.0514\times10^{-20}$ for a random configuration of order one and exactly zero at $m=0$.
 
 ### 4. Plane waves: the dispersion relation and the counting
 
@@ -83,4 +85,4 @@ The Proca equation is one biquaternion equation whose mass term simultaneously s
 
 - The standard Proca theory section in full with its Lagrangian, constraint and rest-frame analysis, the detailed Lagrangian reduction at $m=0$, the Stueckelberg parametrisation and its continuity theorem, the reduction to the Klein–Gordon equation in components, the massive field strength and self-dual split, the conserved current and stress tensor, the Lanczos parent and the two reversal combinations, the summary, the notation table and the further reading.
 
-Kept: the claim; the symbol list; the equation with both mass normalisations; the two fixing requirements; the failed local transformation; the three-fact derivation of the Lorenz condition; the continuous/discontinuous table; the antisymmetry contraction with the $2.9\times10^{-15}$ check; both cases of the identity; the count with the timelike-wavevector reason; the null-shell, field-strength and Lorenz-scalar checks; the rank statement; the shift's $3.45$ at $\nu_m=1\ \mathrm{fm^{-1}}$ and its exact vanishing; the plane-wave dispersion relation and the explicit $A_t$; the polarization counting; and the standard-versus-adds verdict.
+Kept: the claim; the symbol list; the equation with both mass normalisations; the two fixing requirements; the failed local transformation; the three-fact derivation of the Lorenz condition; the continuous/discontinuous table; the antisymmetry contraction with the $2.9\times10^{-15}$ check; both cases of the identity; the count with the timelike-wavevector reason; the null-shell, field-strength and Lorenz-scalar checks; the rank statement; the shift's $3.45$ at $\nu_m=4.0514\times10^{-20}$ and its exact vanishing; the plane-wave dispersion relation and the explicit $A_t$; the polarization counting; and the standard-versus-adds verdict.

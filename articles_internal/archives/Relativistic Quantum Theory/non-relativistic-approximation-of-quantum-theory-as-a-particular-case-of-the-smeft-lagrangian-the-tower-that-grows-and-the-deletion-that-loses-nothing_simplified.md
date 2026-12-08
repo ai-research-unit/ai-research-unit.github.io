@@ -1,17 +1,19 @@
 # __Non Relativistic Approximation of Quantum Theory as a Particular Case of the SMEFT Lagrangian: The Tower That Grows, and the Deletion That Loses Nothing (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="non-relativistic-approximation-of-quantum-theory-as-a-particular-case-of-the-smeft-lagrangian-the-tower-that-grows-and-the-deletion-that-loses-nothing.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** This corner is Case $4$ of the $(h,v/c)$ quadrants — the velocity coordinate cut and the loop coordinate kept — and it is unlike the other three because the expansion generates an infinite tower of higher-dimension operators ($\mathbf D^{2}/2m$, $\mathbf D^{4}/8m^{3}$, $c_F\,e\boldsymbol\sigma\cdot\mathbf B/2m$, $c_D\,e\nabla\cdot\mathbf E/8m^{2}$, and on) while the parameter count stays at $19\to19$ with no coefficient free, the deleted pair survives compressed into $c_F$, the error is $e^{-2mr}$ rather than a power of the expansion parameter, and $\frac{h}{2\pi}$ enters as an axiom.
+**Claim.** This corner is Case $4$ of the $(h,v/c)$ quadrants — the velocity coordinate cut and the loop coordinate kept — and it is unlike the other three because the expansion generates an infinite tower of higher-dimension operators ($\mathbf D^{2}/2m$, $\mathbf D^{4}/8m^{3}$, $c_F\,e\boldsymbol\sigma\cdot\mathbf B/2m$, $c_D\,e\nabla\cdot\mathbf E/8m^{2}$, and on) while the parameter count stays at $19\to19$ with no coefficient free, the deleted pair survives compressed into $c_F$, the error is $e^{-2mr}$ rather than a power of the expansion parameter, and $\frac{1}{2\pi}$ enters as an axiom.
 
-**Symbols:** $h$ Planck's constant and $\frac{h}{2\pi}$ the reduced constant; $v/c$ the velocity coordinate; $m$ the fermion mass; $\mathbf D=\nabla-ie\mathbf A$ the gauge-covariant derivative and $D_0=\partial_0+ieA_0$; $\boldsymbol\sigma$ the Pauli matrices; $\mathbf B$ and $\mathbf E$ the magnetic and electric fields; $c_F,c_D$ matching coefficients; $a_e$ the electron anomalous moment; $\alpha$ the fine-structure constant and $Z$ the nuclear charge; $r$ distance and $r_j,p_k$ position and momentum components; $\delta_{jk}$ the Kronecker delta; $\Box_\Phi$ the d'Alembertian of the material sector.
+**Symbols:** $h$ Planck's constant and $\frac{1}{2\pi}$ the reduced constant; $v/c$ the velocity coordinate; $m$ the fermion mass; $\mathbf D=\nabla-ie\mathbf A$ the gauge-covariant derivative and $D_0=\partial_0+ieA_0$; $\boldsymbol\sigma$ the Pauli matrices; $\mathbf B$ and $\mathbf E$ the magnetic and electric fields; $c_F,c_D$ matching coefficients; $a_e$ the electron anomalous moment; $\alpha$ the fine-structure constant and $Z$ the nuclear charge; $r$ distance and $r_j,p_k$ position and momentum components; $\delta_{jk}$ the Kronecker delta; $\Box_\Phi$ the d'Alembertian of the material sector.
 
 ## The Load-Bearing Ideas
 
 ### 1. The quadrant, and why its scope is a consequence
 
-The four quadrants of the $(h,v/c)$ plane are relativistic quantum theory (both kept, Case $1$), relativistic non-quantum (loop cut, Case $2$), non-relativistic non-quantum (both cut, Case $3$), and this category (velocity cut, loop kept, Case $4$). The loop's presence is measurable in three places: the Lamb shift at $1057.845\ \mathrm{MHz}$, the hyperfine splitting at $1420.405751\ \mathrm{MHz}$, and the anomalous moment to twelve digits, $a_e=1.15965218059(13)\times10^{-3}$; a corner without the loop could produce none of the three. No article here uses $\Box_\Phi$: the kinetic operator is $\mathbf D^{2}/2m$ plus corrections, the spin-$0$ field equation is the Schrödinger equation, and time is a parameter rather than a coordinate on the cone. The corner covers the fermion and Maxwell rows, which is NRQED, and its scope is a consequence of the quadrant rather than editorial history: quantum information is a non-relativistic subject — no protocol needs the antiparticle and none needs a loop — so the quadrant keeping $\frac{h}{2\pi}$ while cutting $v/c$ is exactly where the information-theoretic content lives.
+The four quadrants of the $(h,v/c)$ plane are relativistic quantum theory (both kept, Case $1$), relativistic non-quantum (loop cut, Case $2$), non-relativistic non-quantum (both cut, Case $3$), and this category (velocity cut, loop kept, Case $4$). The loop's presence is measurable in three places: the Lamb shift at $1.4295\times10^{-34}$, the hyperfine splitting at $1.9194\times10^{-34}$, and the anomalous moment to twelve digits, $a_e=1.15965218059(13)\times10^{-3}$; a corner without the loop could produce none of the three. No article here uses $\Box_\Phi$: the kinetic operator is $\mathbf D^{2}/2m$ plus corrections, the spin-$0$ field equation is the Schrödinger equation, and time is a parameter rather than a coordinate on the cone. The corner covers the fermion and Maxwell rows, which is NRQED, and its scope is a consequence of the quadrant rather than editorial history: quantum information is a non-relativistic subject — no protocol needs the antiparticle and none needs a loop — so the quadrant keeping $\frac{1}{2\pi}$ while cutting $v/c$ is exactly where the information-theoretic content lives.
 
 ### 2. One cut, and the other half of it
 
@@ -38,13 +40,13 @@ Four corners delete something and only one keeps what it deleted: Case $2$ delet
 
 The discipline requires an error bar equal to the first neglected term, and this corner's number is far below the rule's estimate: the non-relativistic expansion gives $(Z\alpha)^{2}=5.3\times10^{-5}$, the omitted pair terms give $e^{-2mr}$ — $e^{-2/\alpha}\approx e^{-274}$ at the Bohr radius — the matching coefficients are $\mathcal O(\alpha^{n})$ known to high order, and the actual limitation is an external input, the proton radius. The second row is the exception: a corner deleting a field heavier than the inverse distance of interest pays an exponential rather than a power, because the deleted field's propagator at distance $r$ carries $e^{-2mr}$; so the corner's accuracy is not set by $v/c$ at all. That is why NRQED computes the electron's moment to twelve digits and the hydrogen spectrum to $10^{-15}$ — a corner whose error were $(Z\alpha)^{2}=5.3\times10^{-5}$ could do neither. The corner adds a fourth failure mode to the section's three (the moved coordinate, $5.3\times10^{-5}$; the absent loop, $1.2\times10^{-3}$; the algebra refusing — no three-level system); the new one is an imported coefficient, the proton radius, about $4\%$ between its electronic-hydrogen and muonic-hydrogen determinations, with the muonic-hydrogen Lamb shift measured to $202.37\ \mathrm{meV}$. The corner is not the limit — the limit is the radius — so the largest error term in a precision calculation is neither of the two coordinates.
 
-### 6. $\frac{h}{2\pi}$ as an axiom
+### 6. $\frac{1}{2\pi}$ as an axiom
 
-Across the four quadrants $\frac{h}{2\pi}$ has three different statuses, and this quadrant's is the strictest: it is an axiom, $[r_j,p_k]=i\frac{h}{2\pi}\delta_{jk}$, not a derived object, and the corner inherits the canonical commutator rather than generating it. Not claimed: the corner is not new physics with new knobs, and its tower is not an infinite-parameter theory in use but an ordered series; the quadrant's scope excludes positronium and pair production as external states; and no coefficient of the tower is free.
+Across the four quadrants $\frac{1}{2\pi}$ has three different statuses, and this quadrant's is the strictest: it is an axiom, $[r_j,p_k]=i\frac{1}{2\pi}\delta_{jk}$, not a derived object, and the corner inherits the canonical commutator rather than generating it. Not claimed: the corner is not new physics with new knobs, and its tower is not an infinite-parameter theory in use but an ordered series; the quadrant's scope excludes positronium and pair production as external states; and no coefficient of the tower is free.
 
 ## Five-Sentence Summary
 
-1. Case $4$ cuts the velocity coordinate and keeps the loop, giving non-relativistic quantum theory, verified by the Lamb shift at $1057.845\ \mathrm{MHz}$, the hyperfine splitting at $1420.405751\ \mathrm{MHz}$ and $a_e=1.15965218059(13)\times10^{-3}$.
+1. Case $4$ cuts the velocity coordinate and keeps the loop, giving non-relativistic quantum theory, verified by the Lamb shift at $1.4295\times10^{-34}$, the hyperfine splitting at $1.9194\times10^{-34}$ and $a_e=1.15965218059(13)\times10^{-3}$.
 2. The velocity cut turns the Dirac field into a two-component field plus a tower of $1/m$ operators, with the pair integrated out at $2m$.
 3. The ledger grows rows while parameters stay at $19\to19$, every coefficient fixed by matching.
 4. The deleted pair survives inside $c_F=1+\frac{\alpha}{\pi}+\cdots$, so deletion is integration rather than truncation.
@@ -52,10 +54,10 @@ Across the four quadrants $\frac{h}{2\pi}$ has three different statuses, and thi
 
 ## One-Sentence Version
 
-Cutting velocity while keeping the loop yields an effective theory that grows an infinite operator tower without adding a single free parameter, keeps the deleted antiparticle inside $c_F$, and pays an exponential rather than a power — with $\frac{h}{2\pi}$ as an axiom.
+Cutting velocity while keeping the loop yields an effective theory that grows an infinite operator tower without adding a single free parameter, keeps the deleted antiparticle inside $c_F$, and pays an exponential rather than a power — with $\frac{1}{2\pi}$ as an axiom.
 
 ## What This Simplification Omits
 
 - The introduction's full section map; the corner-versus-category scope discussion; the checks and corners-inside-it sections; the established-versus-interpretation summary; the notation table and further reading.
 
-Kept: the claim; the symbol list; the quadrant and its measurable loop content; the cut with its three routes; the ledger table; the deletion thesis with its test; the error analysis with the fourth failure mode; and the axiom status of $\frac{h}{2\pi}$.
+Kept: the claim; the symbol list; the quadrant and its measurable loop content; the cut with its three routes; the ledger table; the deletion thesis with its test; the error analysis with the fourth failure mode; and the axiom status of $\frac{1}{2\pi}$.

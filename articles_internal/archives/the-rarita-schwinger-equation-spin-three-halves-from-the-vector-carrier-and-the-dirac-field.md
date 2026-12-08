@@ -15,9 +15,9 @@ The two subscripts take the two values $L$ and $R$ of *Special Element Conventio
 
 The calculus is the corpus's and is cited, not restated. The first-order operator is the biquaternionic gradient $\tilde\nabla_\Phi$, its quaternion conjugate is $(\tilde\nabla_\Phi)^{\natural}$, and the d'Alembertian $\Box_\Phi$ is the quaternionic norm of the gradient, all three as fixed in *Operator and Calculus Conventions*, §*The Gradient* and §*The Quaternionic Bilinear Product, Its Form and Its Norm*. The pair of first-order equations, and the square of each line, are those of §*The Two First-Order Equations and Their Symbol* of the same article. No other letter names a derivative below.
 
-The gradient does not square to a scalar, and that is why the massive equation is a pair. With $i h\,\tilde\Upsilon_{\Phi}=-h\,\nu_t^{\prime}\,e_t+i h\,\vec\nu_\Phi$ the symbol of the gradient, the time unit commutes with the three spatial units and the mixed derivatives are symmetric, so the square keeps a vector part,
+The gradient does not square to a scalar, and that is why the massive equation is a pair. With $i h\,\tilde\Upsilon_{\Phi}=-\nu_t^{\prime}\,e_t+i h\,\vec\nu_\Phi$ the symbol of the gradient, the time unit commutes with the three spatial units and the mixed derivatives are symmetric, so the square keeps a vector part,
 $$
--\frac{h^{2}}{4\pi^{2}}\tilde\Upsilon_{\Phi}^{2}=\frac{h^{2}}{4\pi^{2}}\bigl(4\pi^{2}\nu_t^{\prime\,2}+\lvert2\pi\vec\nu_\Phi\rvert^{2}\bigr)e_t-2i \frac{h^{2}}{4\pi^{2}}2\pi\nu_t^{\prime}2\pi\vec\nu_\Phi .
+-\frac{1}{4\pi^{2}}\tilde\Upsilon_{\Phi}^{2}=\frac{1}{4\pi^{2}}\bigl(4\pi^{2}\nu_t^{\prime\,2}+\lvert2\pi\vec\nu_\Phi\rvert^{2}\bigr)e_t-2i \frac{1}{4\pi^{2}}2\pi\nu_t^{\prime}2\pi\vec\nu_\Phi .
 $$
 The computation is a derived form of this article. It says that $\tilde\nabla_\Phi^2$ is neither a scalar nor the d'Alembertian, so no first-order operator with scalar square exists in this algebra, and a single field carries no mass. The massless equation is one equation on one element, $\tilde\nabla_\Phi\tilde{Ξ}=0$, and the massive equation is the pair above, whose scalar square is $\Box_\Phi$.
 
@@ -205,7 +205,7 @@ Every number below is recorded in both languages, the algebra and a display of t
 
 *At generic lightlike momenta*: the nullity is six, the four-dimensional space of pure gradient modes $\tilde{Ξ}_{\imath}\propto\partial/\partial x_{\imath}\epsilon$ is a subspace, the divergence vanishes on the whole solution space, the trace does not, and adjoining the trace leaves four. The trace values of the solutions span a space of dimension two, which is the space of trace shifts the local transformation produces.
 
-*In the algebra*: the trace map has rank four on the sixteen complex components. On a null momentum the symbol of the gradient, $i h\,\tilde\Upsilon_{\Phi}=-h\,\nu_t^{\prime}\,e_t+i h\,\vec\nu_\Phi$, is a zero divisor. The null condition is its quaternion norm, $-\frac{h^{2}}{4\pi^{2}}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=\frac{h^{2}}{4\pi^{2}}\bigl(\nu_t^{\prime\,2}-\lvert\vec\nu_\Phi\rvert^{2}\bigr)=0$, which is $\nu_t^{\prime\,2}=\lvert\vec\nu_\Phi\rvert^{2}$, that is $\varpi^{2}=c^{2}\,4\pi^{2}\nu_{\Phi}^{2}$ at $\nu_m=0$, and not $\nu_t^{\prime\,2}=-\lvert\vec\nu_\Phi\rvert^{2}$. Then left multiplication by $i h\,\tilde\Upsilon_{\Phi}$ has rank two and a two-dimensional kernel, checked on four independent null momenta. On a non-null momentum the same left multiplication has rank four and no kernel. That kernel is where the two helicities live, and it is the algebraic reason the massless count is the count it is.
+*In the algebra*: the trace map has rank four on the sixteen complex components. On a null momentum the symbol of the gradient, $i h\,\tilde\Upsilon_{\Phi}=-\nu_t^{\prime}\,e_t+i h\,\vec\nu_\Phi$, is a zero divisor. The null condition is its quaternion norm, $-\frac{1}{4\pi^{2}}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=\frac{1}{4\pi^{2}}\bigl(\nu_t^{\prime\,2}-\lvert\vec\nu_\Phi\rvert^{2}\bigr)=0$, which is $\nu_t^{\prime\,2}=\lvert\vec\nu_\Phi\rvert^{2}$, that is $\varpi^{2}=c^{2}\,4\pi^{2}\nu_{\Phi}^{2}$ at $\nu_m=0$, and not $\nu_t^{\prime\,2}=-\lvert\vec\nu_\Phi\rvert^{2}$. Then left multiplication by $i h\,\tilde\Upsilon_{\Phi}$ has rank two and a two-dimensional kernel, checked on four independent null momenta. On a non-null momentum the same left multiplication has rank four and no kernel. That kernel is where the two helicities live, and it is the algebraic reason the massless count is the count it is.
 
 *The transverse map.* The map $T$ of §*The Transverse Condition on the Vector Index* was checked on fifty generic families of three components: it is unchanged by a second application to $3\times10^{-16}$, it annihilates every longitudinal family $\tilde\xi_{\imath}=\vec e_{\imath}\tilde\zeta$, it fixes every family with $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\tilde\xi_{\imath}=0$, and its rank over the vector index is two.
 
@@ -261,9 +261,9 @@ $$
 \qquad\text{i.e.}\qquad
 \varpi^2 = c^{2}\,4\pi^{2}\nu_{\Phi}^{2} + c^2\,4\pi^{2}\nu_m^{2},
 $$
-the same physical massive shell as the Proca field. The trace constraint and the subsidiary conditions then reduce the sixteen components to the four states of the quartet, with the three-momentum on the shell. The dispersion relation is therefore common to the massive spin-one and spin-$\tfrac32$ fields, as it must be: the mass shell is a property of the representation's Casimir and not of the index structure. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+the same physical massive shell as the Proca field. The trace constraint and the subsidiary conditions then reduce the sixteen components to the four states of the quartet, with the three-momentum on the shell. The dispersion relation is therefore common to the massive spin-one and spin-$\tfrac32$ fields, as it must be: the mass shell is a property of the representation's Casimir and not of the index structure. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
-The angle is $\theta_{\mathrm{pwp}}=\frac{p\cdot x}{h}=\omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r$: a real four-momentum paired with a real position over $\frac{h}{2\pi}$, so the angle is real.
+The angle is $\theta_{\mathrm{pwp}}=p\cdot x=\omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r$: a real four-momentum paired with a real position over $\frac{1}{2\pi}$, so the angle is real.
 
 ## Comparison with Spin One and Spin One-Half
 
@@ -323,7 +323,7 @@ The field is a tensor product of the algebra's four-vector structure and its Dir
 | $\tilde\nabla_\Phi$, $(\tilde\nabla_\Phi)^{\natural}$ | The gradient and its quaternion conjugate; the only first-order operators of the article |
 | $\Box_\Phi$ | The d'Alembertian in the material reading, the quaternionic norm of the gradient |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | The pair of *Operator and Calculus Conventions*, §*The Two First-Order Equations and Their Symbol* |
-| $i h\,\tilde\Upsilon_{\Phi}$ | Symbol of the gradient, $-h\,\nu_t^{\prime}\,e_t+i h\,\vec\nu_\Phi$ |
+| $i h\,\tilde\Upsilon_{\Phi}$ | Symbol of the gradient, $-\nu_t^{\prime}\,e_t+i h\,\vec\nu_\Phi$ |
 | $\omega=-\vec e_z$, $\omega^2=-e_t$ | The right multiplier that carries the source's $i$; eigenvalue $+i$ on the $L$ value and $-i$ on the $R$ value |
 | $e_t$, $i\vec e_{\imath}$ | The four units that square to $+e_t$; the images of the source's four generators |
 | $\tilde{Ξ}_{\imath}\in\mathbb{B}$ | Biquaternion-valued components of the field, $\mu=0,1,2,3$ |

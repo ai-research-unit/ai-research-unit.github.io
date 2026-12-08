@@ -35,7 +35,7 @@ $$
 
 with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd}}\ge0$, $\theta_{\mathrm{axr}}\in[0,2\pi]$, and unit real axes.
 
-The letters. The action variable is $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$, the proper density is $\rho_{\mathrm{num}}=\varrho^{2}$, the Lorentz factor is $\gamma=\cosh\theta_{\mathrm{rpd}}$, and the charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}=\rho_{\mathrm{num}}E/(mc^{2})$ on shell. The four-velocity is $\tilde V_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}/m$, with $\sum_{\imath}\varepsilon_{\imath}V_{\Phi,\imath}V_{\Phi,\imath}=-c^{2}$ on the mass shell. The d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$ with $r'_t=c\,t'$, the four-gradient is $\tilde\nabla_\Phi$, and $\nu_m=\frac{mc}{h}$. The quantum potential is $Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$.
+The letters. The action variable is $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, the proper density is $\rho_{\mathrm{num}}=\varrho^{2}$, the Lorentz factor is $\gamma=\cosh\theta_{\mathrm{rpd}}$, and the charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}=\rho_{\mathrm{num}}E/(mc^{2})$ on shell. The four-velocity is $\tilde V_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}/m$, with $\sum_{\imath}\varepsilon_{\imath}V_{\Phi,\imath}V_{\Phi,\imath}=-c^{2}$ on the mass shell. The d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$ with $r'_t=c\,t'$, the four-gradient is $\tilde\nabla_\Phi$, and $\nu_m=mc$. The quantum potential is $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$.
 
 The bracket. $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$, which splits into a real scale rate, a central imaginary phase rate, a Hermitian boost connection and a real-vector rotor connection. The action is quadratic in it with algebraic weight $\tilde\Xi^{*}\tilde\Xi\cdot$, which is the property everything below uses.
 
@@ -56,7 +56,7 @@ The two terms, and what each can do. The kinetic term is quadratic in the bracke
 **The central class.** $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_t$. The metric collapses to $(1,\varrho^{2})$ in the scale and the phase, the cross terms vanish, and the action is Madelung's with a mass,
 
 $$
-\mathcal L=-\varrho^{2}\Bigl(\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}S_{\tilde\Xi}\partial_{\imath}S_{\tilde\Xi}+m^{2}c^{2}\Bigr)-\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath}\varepsilon_{\imath}\bigl(\partial_{\imath}\varrho\bigr)^{2},
+\mathcal L=-\varrho^{2}\Bigl(\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}S_{\tilde\Xi}\partial_{\imath}S_{\tilde\Xi}+m^{2}c^{2}\Bigr)-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}\varepsilon_{\imath}\bigl(\partial_{\imath}\varrho\bigr)^{2},
 $$
 
 up to the corpus's normalization, which is [The Lagrangian and the Spin-Zero Fluid](the-lagrangian-and-the-spin-zero-fluid.html)'s display and is cited here.
@@ -86,7 +86,7 @@ Varying $\varrho$. The scale appears in the kinetic term through the weight and 
 $$
 \sum_{\imath}\varepsilon_{\imath}V_{\Phi,\imath}V_{\Phi,\imath}=-c^{2}-\frac{2Q_{\mathrm{qnt}}}{m},
 \qquad
-Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\frac{\Box_\Phi\varrho}{2m\varrho},
+Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\frac{\Box_\Phi\varrho}{2m\varrho},
 $$
 
 on the central class, which is [The Spin-Zero Fluid](the-spin-zero-fluid.html)'s display arrived at as an equation of motion.
@@ -127,12 +127,12 @@ There is no spin current. The rotor's momentum is not zero — the action is sec
 
 ## The Coupling as a Shift: What It Reaches and What It Leaves
 
-**The connection does not multiply the action; it is added to the bracket.** Replacing $\mathcal A_{\imath}$ by $\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+2\pi iϙA_{\imath}/h$ and expanding,
+**The connection does not multiply the action; it is added to the bracket.** Replacing $\mathcal A_{\imath}$ by $\mathcal A_{\mathrm{gco},\imath}=\mathcal A_{\imath}+2\pi iϙA_{\imath}$ and expanding,
 
 $$
 \mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A_{\mathrm{gco}}\mathcal A_{\mathrm{gco}}^{*}\bigr]
 =\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\,\mathcal A\mathcal A^{*}\bigr]
-+\frac{2\pi i\,ϙ}{h}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigl(A\mathcal A^{*}-\mathcal A A\bigr)\bigr]
++2\pi i\,ϙ\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigl(A\mathcal A^{*}-\mathcal A A\bigr)\bigr]
 +\frac{(2\pi)^{2}ϙ^{2}}{h^{2}}\mathrm{Sc}\bigl(\tilde\Xi^{*}\tilde\Xi\bigr)A^{2},
 $$
 
@@ -176,12 +176,12 @@ The polar action of the Klein–Gordon field is second order and regular, and it
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | proper density |
 | $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor; equals $E/(mc^{2})$ on shell |
 | $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | charge density |
-| $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ | action variable |
+| $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | action variable |
 | $\tilde V_\Phi=\tilde\nabla_\Phi S_{\tilde\Xi}/m$ | four-velocity |
 | $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$ | four-type bracket |
 | $G_{ab}$ | parameter metric, $\cosh$ on the squares and $\sinh$ on the cross terms |
-| $Q_{\mathrm{qnt}}$ | $-\frac{h^{2}}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$ |
-| $\nu_m$ | $mc/h$ |
+| $Q_{\mathrm{qnt}}$ | $-\frac{1}{4\pi^{2}}\Box_\Phi\varrho/(2m\varrho)$ |
+| $\nu_m$ | $mc$ |
 
 ## Further Reading
 

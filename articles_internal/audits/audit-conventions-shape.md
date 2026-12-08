@@ -1,5 +1,7 @@
 # Audit of the Shape of the Conventions Articles
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *What this file is.* A measurement of the twenty conventions articles — the ten of the mathematical corpus and the ten of the physical corpus — as objects of writing rather than as statements of convention. It measures size, growth, historical residue, physics inside the mathematics, duplication inside each set, and paragraph shape. Written 2026-11-24 on the working tree, then used as the worklist for six passes of repair.
 
 *Where it stands.* The mathematical set is **53 248 words, from 61 982**: 8 734 words out, 13.7 per cent, over nine passes. The physical *Operator and Calculus* is 11 254, from 11 658, and the physical set is 77 525, from 77 929: the same gunk cut the same way, in its own words, with no pointer to the mathematical copy, as the ruling below requires. The measurement below is the original one and is kept as the record; the pass notes at the end of each set carry the changes.

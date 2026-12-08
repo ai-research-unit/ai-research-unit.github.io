@@ -22,13 +22,13 @@
 $$
 \bar\psi\,i\tilde\nabla_{\mathrm{gco}}\psi
 =\bar\psi\,i\tilde\nabla_\Phi\psi
--\frac{2\pi q}{h}\,\bar\psi\,\tilde A_\Phi\psi .
+-2\pi q\,\bar\psi\,\tilde A_\Phi\psi .
 $$
 
 The second term is the interaction. In the corpus's spinor notation $\tilde A_\Phi$ contracts with $\gamma^{\mu}$, and the vertex is read off as
 
 $$
--iq\gamma^{\mu}\quad\text{(with the }2\pi/h\text{ absorbed into }q\text{'s definition)} .
+-iq\gamma^{\mu}\quad\text{(with the }2\pi\text{ absorbed into }q\text{'s definition)} .
 $$
 
 **Why the vertex is a matrix.** The fermion's field is a spinor, the interaction is a bilinear, and the object that couples the two is a matrix. The $\gamma^{\mu}$ is that matrix, and it is the same $\gamma^{\mu}$ that appears in the propagator's $\slashed p$. The vertex and the propagator share their spin structure, which is the statement that the interaction is minimal.
@@ -44,8 +44,8 @@ $$
 $$
 (\tilde\nabla_{\mathrm{gco}}\tilde\Xi)^{\natural}(\tilde\nabla_{\mathrm{gco}}\tilde\Xi)
 =(\tilde\nabla_\Phi\tilde\Xi)^{\natural}(\tilde\nabla_\Phi\tilde\Xi)
-+\frac{2\pi iq}{h}\Bigl[\tilde\Xi^{\natural}\tilde A_\Phi^{\natural}\tilde\nabla_\Phi\tilde\Xi-(\tilde\nabla_\Phi\tilde\Xi)^{\natural}\tilde A_\Phi\tilde\Xi\Bigr]
-+\Bigl(\frac{2\pi q}{h}\Bigr)^{2}\tilde\Xi^{\natural}\tilde A_\Phi^{\natural}\tilde A_\Phi\tilde\Xi .
++2\pi iq\Bigl[\tilde\Xi^{\natural}\tilde A_\Phi^{\natural}\tilde\nabla_\Phi\tilde\Xi-(\tilde\nabla_\Phi\tilde\Xi)^{\natural}\tilde A_\Phi\tilde\Xi\Bigr]
++\Bigl(2\pi q\Bigr)^{2}\tilde\Xi^{\natural}\tilde A_\Phi^{\natural}\tilde A_\Phi\tilde\Xi .
 $$
 
 The middle line is the three-point vertex; the last line is the seagull.
@@ -116,11 +116,11 @@ So the seagull is fixed by a term the rest of the amplitude cannot remove, and i
 
 ## The Calculation Written Out
 
-**The fermion's vertex's normalisation.** The interaction term is $-\frac{2\pi q}{h}\bar\psi\tilde A_\Phi\psi$, and the corpus's spinor notation writes $\tilde A_\Phi$ as $\gamma^{\mu}A_\mu$. The vertex is the term's coefficient with the $2\pi/h$ absorbed into $q$'s definition, and the result is $-iq\gamma^{\mu}$.
+**The fermion's vertex's normalisation.** The interaction term is $-2\pi q\bar\psi\tilde A_\Phi\psi$, and the corpus's spinor notation writes $\tilde A_\Phi$ as $\gamma^{\mu}A_\mu$. The vertex is the term's coefficient with the $2\pi$ absorbed into $q$'s definition, and the result is $-iq\gamma^{\mu}$.
 
 **The scalar's three-point term.** Expanding the covariant derivative's square gives two cross terms, and the derivative's action on the external legs gives the sum $p+p'$. The factor is $-iq$ times the sum, and the factor of two is the binomial's.
 
-**The seagull's coefficient.** The square term gives $(\frac{2\pi q}{h})^{2}\tilde A^{2}\tilde\Xi^{2}$, whose vertex is $2iq^{2}g^{\mu\nu}$. The two is the two ways the two photons can attach, and the $g^{\mu\nu}$ is the metric's contraction.
+**The seagull's coefficient.** The square term gives $(2\pi q)^{2}\tilde A^{2}\tilde\Xi^{2}$, whose vertex is $2iq^{2}g^{\mu\nu}$. The two is the two ways the two photons can attach, and the $g^{\mu\nu}$ is the metric's contraction.
 
 **The Ward identity's check.** Replacing $\epsilon_\mu$ by $k_\mu$ at the fermion's vertex gives $\slashed k$, and $\slashed k$ is the difference of the two fermion propagators. The difference telescopes along the fermion line, and the identity holds diagram by diagram.
 

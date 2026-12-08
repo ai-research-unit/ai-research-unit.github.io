@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** Quantisation in this category is **one substitution**: $\{\,,\,\}\to\frac{1}{i\hbar}[\,,\,]$, applied to the three brackets of §2. It produces **two** statistics, not three, because two of the three carriers are bosonic. It is a **postulate**: nothing in the functional forces it, and the corpus says so in its own words.
+**The claim.** Quantisation in this category is **one substitution**: $\{\,,\,\}\to\frac{1}{i\frac{1}{2\pi}}[\,,\,]$, applied to the three brackets of §2. It produces **two** statistics, not three, because two of the three carriers are bosonic. It is a **postulate**: nothing in the functional forces it, and the corpus says so in its own words.
 
 **Why one substitution and not a procedure.** The corpus's canonical-quantisation articles each present the substitution as if it were a procedure — expand, impose, normal-order. The procedure has many steps; the *content* has one. This article separates the content from the procedure: the content is the map from bracket to commutator, the procedure is how to compute its consequences.
 
@@ -22,15 +22,15 @@
 **The map.**
 
 $$
-\{\,,\,\}\;\longrightarrow\;\frac{1}{i\hbar}\,[\,,\,] ,
+\{\,,\,\}\;\longrightarrow\;\frac{1}{i\frac{1}{2\pi}}\,[\,,\,] ,
 \qquad [A,B]=AB-BA .
 $$
 
-**The factor.** The $1/i\hbar$ is fixed by the requirement that the promoted bracket of a conjugate pair be the canonical commutator $[q,p]=i\hbar$. A different factor would rescale the operators and change the spectrum. The $i$ is fixed by the requirement that the commutator of two Hermitian operators be anti-Hermitian, which is what the left side's antisymmetry requires.
+**The factor.** The $1/i\frac{1}{2\pi}$ is fixed by the requirement that the promoted bracket of a conjugate pair be the canonical commutator $[q,p]=i\frac{1}{2\pi}$. A different factor would rescale the operators and change the spectrum. The $i$ is fixed by the requirement that the commutator of two Hermitian operators be anti-Hermitian, which is what the left side's antisymmetry requires.
 
-**What the substitution acts on.** On the bracket as a bilinear operation, not on individual fields. The promotion is therefore a map between two *algebras*, and its content is that the map preserves the bracket's algebraic relations up to terms of order $\hbar^{2}$ — the correspondence principle's precise form.
+**What the substitution acts on.** On the bracket as a bilinear operation, not on individual fields. The promotion is therefore a map between two *algebras*, and its content is that the map preserves the bracket's algebraic relations up to terms of order $\frac{1}{2\pi}^{2}$ — the correspondence principle's precise form.
 
-**Why the $\hbar$ is there and not absorbed.** Because the substitution must reduce to the classical bracket as $\hbar\to0$: $\frac{1}{i\hbar}[A,B]\to\{A,B\}$ when the commutator's leading term is $i\hbar$ times the bracket. The $\hbar$'s presence is what makes the classical limit the classical bracket, and 8.2's coherent-state article is the place where that limit is taken properly.
+**Why the $\frac{1}{2\pi}$ is there and not absorbed.** Because the substitution must reduce to the classical bracket as $\frac{1}{2\pi}\to0$: $\frac{1}{i\frac{1}{2\pi}}[A,B]\to\{A,B\}$ when the commutator's leading term is $i\frac{1}{2\pi}$ times the bracket. The $\frac{1}{2\pi}$'s presence is what makes the classical limit the classical bracket, and 8.2's coherent-state article is the place where that limit is taken properly.
 
 ## It Is a Postulate
 
@@ -60,7 +60,7 @@ $$
 
 ## The Sign Is the Bracket's
 
-**The claim.** The anticommutator's sign is not introduced by the promotion rule. The rule is one rule: $\{\,,\,\}\to\frac{1}{i\hbar}[\,,\,]_{\pm}$, with the $\pm$ determined by the bracket's symmetry. The sign is *read off* the bracket, and the bracket's sign is 2.2's computation.
+**The claim.** The anticommutator's sign is not introduced by the promotion rule. The rule is one rule: $\{\,,\,\}\to\frac{1}{i\frac{1}{2\pi}}[\,,\,]_{\pm}$, with the $\pm$ determined by the bracket's symmetry. The sign is *read off* the bracket, and the bracket's sign is 2.2's computation.
 
 **Why the distinction matters.** A reader who thinks the promotion "chooses" the anticommutator for fermions will look for a principle in the promotion that is not there. The principle is in the constraint structure: the fermion's second-class matrix has a Grassmann-compatible symmetry, and the promotion has no choice but to respect it.
 
@@ -101,13 +101,13 @@ one commutator and one anticommutator, with the same delta-function normalisatio
 
 **Linearity.** The substitution is linear in both arguments, because the bracket and the commutator are. The linearity is what makes the map well defined on sums of observables, and it is the reason the promotion can be applied mode by mode.
 
-**The correspondence limit.** $\frac{1}{i\hbar}[A,B]\to\{A,B\}+O(\hbar)$ for operators whose commutator's leading term is $i\hbar$ times the bracket. The limit is the map's defining property, and 8.2's coherent state is where it is realised.
+**The correspondence limit.** $\frac{1}{i\frac{1}{2\pi}}[A,B]\to\{A,B\}+O(\frac{1}{2\pi})$ for operators whose commutator's leading term is $i\frac{1}{2\pi}$ times the bracket. The limit is the map's defining property, and 8.2's coherent state is where it is realised.
 
-**The failure of exactness.** The map is not an algebra homomorphism: $\frac{1}{i\hbar}[AB,C]\neq\{AB,C\}$ in general, because the ordering of the product matters. The failure is the ordering ambiguity, and 3.3's normal-ordering ledger is its bookkeeping.
+**The failure of exactness.** The map is not an algebra homomorphism: $\frac{1}{i\frac{1}{2\pi}}[AB,C]\neq\{AB,C\}$ in general, because the ordering of the product matters. The failure is the ordering ambiguity, and 3.3's normal-ordering ledger is its bookkeeping.
 
 **The statistics' insertion.** The map's $\pm$ is read off the bracket's symmetry and not imposed. The reading is the reason the map produces two statistics from one rule, and 2.2 is where the symmetry is computed.
 
-**The centre's role.** The factor $1/i\hbar$ needs a central imaginary unit, and the algebra's centre supplies it. The supply is what makes the map internal, and the internality is the reason the promotion is a biquaternionic operation.
+**The centre's role.** The factor $1/i\frac{1}{2\pi}$ needs a central imaginary unit, and the algebra's centre supplies it. The supply is what makes the map internal, and the internality is the reason the promotion is a biquaternionic operation.
 
 **The irreducibility.** The map's image is an algebra of operators on the module, and the module's irreducibility is the statement that the image is complete. A reducible module would allow a finer superselection, and the model's module is irreducible.
 
@@ -150,7 +150,7 @@ One substitution, applied to three brackets, produces two statistics: commutator
 | $\{\,,\,\}$ | the classical bracket |
 | $[\,,\,]$ | the commutator |
 | $[\,,\,]_{+}$ or $\{\,,\,\}_{\text{quantum}}$ | the anticommutator |
-| $\hbar$ | $h/2\pi$ |
+| $\frac{1}{2\pi}$ | $\frac{1}{2\pi}$ |
 | $a,a^{\dagger}$ | annihilation and creation operators |
 | $\pm$ | the bracket-type sign read off the symmetry |
 

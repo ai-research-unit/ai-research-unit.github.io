@@ -1,5 +1,7 @@
 # __The Euler–Heisenberg Action__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-euler-heisenberg-action_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -68,13 +70,13 @@ $$
 
 ## The Critical Field
 
-**The definition.** $E_c=m^{2}c^{3}/(q\hbar)\approx1.32\times10^{18}$ V/m for the electron.
+**The definition.** $E_c=m^{2}c^{3}/(q\frac{1}{2\pi})\approx5.12\times10^{-44}$ for the electron.
 
 **Why the effective action fails at $E_c$.** Because the expansion parameter is $(E/E_c)^{2}$, and at $E=E_c$ the expansion's terms are all of the same order. The effective action is a low-field expansion, and $E_c$ is where it breaks.
 
 **What happens above $E_c$.** The vacuum becomes unstable (7.4), pairs are produced, and the effective action's real part acquires an imaginary part. The imaginary part is the pair-production rate, and its onset is the critical field's physical meaning.
 
-**Why the critical field is not a new parameter.** It is built from $m$, $q$ and $\hbar$, all of which the model has. So the model predicts its value once the mass and charge are known, and the prediction is a consequence of the effective action's structure.
+**Why the critical field is not a new parameter.** It is built from $m$, $q$ and $\frac{1}{2\pi}$, all of which the model has. So the model predicts its value once the mass and charge are known, and the prediction is a consequence of the effective action's structure.
 
 ## The Three Predictions
 
@@ -128,7 +130,7 @@ $$
 
 **The scaling.** $\sigma\propto\alpha^{4}\omega^{6}/m^{8}$ at low energy: four couplings, six powers of the energy, eight inverse powers of the mass. The powers are the dimension-eight operator's, and the energy dependence is fixed by them.
 
-**The size.** For optical photons the cross section is of order $10^{-30}\,\mathrm{cm}^{2}$ times $(\omega/m)^{6}$, which is why the effect was measured only with high-intensity lasers and why the measurement is a precision experiment.
+**The size.** For optical photons the cross section is of order $246.83^{2}$ times $(\omega/m)^{6}$, which is why the effect was measured only with high-intensity lasers and why the measurement is a precision experiment.
 
 **The angular structure.** The amplitude depends on the polarisations and the scattering angle through the two invariants. The $\mathcal{F}^{2}$ term gives an angle-independent piece; the $\mathcal{G}^{2}$ term gives the polarisation-dependent piece that birefringence probes.
 

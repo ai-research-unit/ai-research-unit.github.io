@@ -15,7 +15,7 @@ Three answers organise the article, and they are not the same answer.
 
 1. **Its value space.** The field is central-valued: at each event it is an operator times $e_t$, so its value-space indices are trivial, its Lorentz transformation has no spin part, and it commutes with every element of the algebra. This is the operator form of the statement that spin $0$ lives in the centre.
 2. **Its algebra.** The field is an operator-valued distribution, unbounded, and its commutator with its adjoint is a **multiple of the identity**, the commutator function. The field therefore generates a CCR algebra whose brackets are central; the non-commutativity of the field is a fixed c-number function, not an operator. This is what makes the scalar field bosonic, and it is the structure $\mathbb{B}$ cannot host, as the companion article *Fock Space and Creation/Annihilation Operators in Biquaternionic Form* proves.
-3. **Its phases.** The only biquaternion structure the field carries is the transport of the central phase $\exp(\pm i\theta_{\mathrm{pwp}})$, with the mode angle $\theta_{\mathrm{pwp}}=\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural})\frac{2\pi}{h}$ real because a scalar part over $\frac{h}{2\pi}$ is a real number, and the transport of the central phase $\exp(\pm i\theta_{\mathrm{pwp}})$ and the centrality of that phase. The mass shell is a level set of the biquaternion norm; the exponentials are central unitaries; the Lorentz rotors act trivially on them.
+3. **Its phases.** The only biquaternion structure the field carries is the transport of the central phase $\exp(\pm i\theta_{\mathrm{pwp}})$, with the mode angle $\theta_{\mathrm{pwp}}=\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural})2\pi$ real because a scalar part over $\frac{1}{2\pi}$ is a real number, and the transport of the central phase $\exp(\pm i\theta_{\mathrm{pwp}})$ and the centrality of that phase. The mass shell is a level set of the biquaternion norm; the exponentials are central unitaries; the Lorentz rotors act trivially on them.
 
 The article is organised as follows. The next section treats the field as an operator-valued distribution and fixes its value space. The following section separates its positive- and negative-frequency parts. The next section treats the real and complex cases and charge conjugation. The section after that establishes the c-number character of the field commutator. The next section gives the two-point functions and the propagator, read through the biquaternion norm. A section treats the transformation of the field operator under the Poincaré group and the central phase. The final section separates what is standard from what is open.
 
@@ -47,9 +47,9 @@ $$
 \left(a_{\mathrm{fop},\vec p}\exp(-i\theta_{\mathrm{pwp}})+{b_{\mathrm{fop},\vec p}}^\dagger \exp(+i\theta_{\mathrm{pwp}})\right),
 $$
 
-where $A_{\vec p}^{2}=\frac{h c}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{\vec p}^{2}=\frac{c}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
-Here $\theta_{\mathrm{pwp}}:=\frac{2\pi p\cdot x}{h}=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
+Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
 every coefficient multiplies the central unit $e_t$. Three consequences follow immediately and are worth stating separately.
 
@@ -81,7 +81,7 @@ so $\xi_{\mathrm{fop}}^{(+)}$ is the **annihilation part** and $\xi_{\mathrm{fop
 
 **The frequency split is Lorentz invariant.** The split is defined by the sign of the energy, and the sign of the energy is preserved by orthochronous Lorentz transformations; equivalently, the positive-frequency part continues analytically in the upper half of the complex time plane when the phase is written $\exp(-i\theta_{\mathrm{evo}})$. This is the standard statement that the Wightman function is the boundary value of an analytic function, and the framework's central phase $\exp(-i\theta_{\mathrm{pwp}})$ is the phase in which the statement is made.
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{h}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
 ## Real and Complex Scalar Fields
 
@@ -118,8 +118,8 @@ The defining property of a bosonic field is that its commutator is a c-number. F
 
 $$
 \boxed{\;\big[\xi_{\mathrm{fop}}(x),\xi_{\mathrm{fop}}^{\dagger}(y)\big]
-=\int\!\frac{d^3p}{h^{3}\,\frac{h c}{4\pi E_{\vec p}}}
-\left(\exp(-ip\cdot(x-y)\frac{2\pi}{h})-\exp(+ip\cdot(x-y)\frac{2\pi}{h})\right)
+=\int\!\frac{d^3p}{h^{3}\,\frac{c}{4\pi E_{\vec p}}}
+\left(\exp(-ip\cdot(x-y)2\pi)-\exp(+ip\cdot(x-y)2\pi)\right)
 \equiv i\mathcal{P}_{\mathrm{PJ}}(x-y)\;},
 $$
 
@@ -141,7 +141,7 @@ The field operator's content is exhausted by its correlation functions. The basi
 
 $$
 \boxed{\;W(x-y)=\langle0|\xi_{\mathrm{fop}}(x)\xi_{\mathrm{fop}}^{\dagger}(y)|0\rangle
-=\int\!\frac{d^3p}{h^{3}\,\frac{h c}{4\pi E_{\vec p}}}\,\exp(-ip\cdot(x-y)\frac{2\pi}{h})\;},
+=\int\!\frac{d^3p}{h^{3}\,\frac{c}{4\pi E_{\vec p}}}\,\exp(-ip\cdot(x-y)2\pi)\;},
 $$
 
 which is precisely the positive-frequency part of the commutator function and is annihilated by the Klein–Gordon operator in each variable,
@@ -202,7 +202,7 @@ $$
 
 and it commutes with the Poincaré action. The generator $Ϙ_{\mathrm{fop}}$ is the Noether charge of the current $\tilde J_{\Phi}\in\mathbb{B}_{\Phi}$; the phase is central, so it multiplies the field by a central $*$-unitary and does not act on the state module's spinor structure. In this sense the framework's canonical internal symmetry is the group of central phases, and the scalar field is its simplest charged representation.
 
-Two statements must be kept apart, because the corpus uses both. The phase $\exp(-i\theta_{\mathrm{cen}})$ is the **active** $\mathrm{U}(1)$ transformation of the field operator, generated by the charge. The Wick-rotated weight $\exp(-\frac{2\pi S_{E}}{h})$ is a **weight** in a functional integral on the centre, not a transformation of the field; the two are distinct and are not to be identified. The former is a symmetry, the latter is a convergence factor.
+Two statements must be kept apart, because the corpus uses both. The phase $\exp(-i\theta_{\mathrm{cen}})$ is the **active** $\mathrm{U}(1)$ transformation of the field operator, generated by the charge. The Wick-rotated weight $\exp(-2\pi S_{E})$ is a **weight** in a functional integral on the centre, not a transformation of the field; the two are distinct and are not to be identified. The former is a symmetry, the latter is a convergence factor.
 
 ## The Schrödinger Functional and the Field Basis
 

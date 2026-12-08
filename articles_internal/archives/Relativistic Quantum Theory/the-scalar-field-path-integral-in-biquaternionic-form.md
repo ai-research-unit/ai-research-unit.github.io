@@ -7,7 +7,7 @@
 
 A quantum field theory admits three formulations: the equation of motion, the operator algebra, and the functional integral. For the scalar field of this framework the first two are the subjects of the companion articles *The Klein–Gordon Equation in Biquaternionic Form* and *Canonical Quantization of the Biquaternion Klein–Gordon Field*; the third is the subject of this article. The functional integral writes the theory as a sum over field configurations weighted by the central phase $\exp(i\theta_{\mathrm{act}})$, and in doing so it makes the correlation functions of the quantized field the moments of a distribution on the space of classical configurations.
 
-Throughout this article $\theta_{\mathrm{act}}:=\frac{2\pi \mathrm{Re}\,S}{h}$ is the angle of the action: it is real whenever the action is real, and it is the angle the wave form carries. The weight $\kappa_{\mathrm{act}}:=-\frac{2\pi \mathrm{Im}\,S}{h}$ accompanies it, zero for a real action and positive for a decaying amplitude, so that $\exp(i\theta_{\mathrm{act}})=\exp(i\theta_{\mathrm{act}})\exp(-\kappa_{\mathrm{act}})$. A complex action carries both factors; a real action carries the angle alone.
+Throughout this article $\theta_{\mathrm{act}}:=2\pi \mathrm{Re}\,S$ is the angle of the action: it is real whenever the action is real, and it is the angle the wave form carries. The weight $\kappa_{\mathrm{act}}:=-2\pi \mathrm{Im}\,S$ accompanies it, zero for a real action and positive for a decaying amplitude, so that $\exp(i\theta_{\mathrm{act}})=\exp(i\theta_{\mathrm{act}})\exp(-\kappa_{\mathrm{act}})$. A complex action carries both factors; a real action carries the angle alone.
 
 The division of labour among the path-integral articles of the corpus must be stated at once. The algebraic status of the phase — that the $i$ of $\exp(i\theta_{\mathrm{act}})$ is the central scalar imaginary, that the exponent lies in the material sector, and that the phase is a central $*$-unitary element — is a general statement about the functional integral and belongs to the companion article *The Functional Integral in Biquaternionic Form*, not here; it is taken as established. The functional integral of the **one-particle** Klein–Gordon theory, with its free Gaussian and its lattice regulator, is a statement in the relativistic quantum-theory category, given by the companion article *The Path Integral and the Klein–Gordon Equation in Biquaternionic Form*, and is likewise not repeated. What is treated here is the complementary object: the functional integral of the **quantized** scalar field, its derivation from the operator formalism of the companion articles, its correlation functions, and its relation to the vacuum persistence amplitude and to pair creation.
 
@@ -43,7 +43,7 @@ with real eigenvalues for the real field and complex eigenvalues for the complex
 $$
 \langle\xi_{\mathrm{scl},f},r'_{t,f}|\xi_{\mathrm{scl},i},r'_{t,i}\rangle
 =\int_{\xi_{\mathrm{scl}}(r'_{t,i})=\xi_{\mathrm{scl},i}}^{\xi_{\mathrm{scl}}(r'_{t,f})=\xi_{\mathrm{scl},f}}\mathcal{D}\xi_{\mathrm{scl}}\;
-\exp\left(\frac{2\pi i}{h}\int_{r'_{t,i}}^{r'_{t,f}}\!dr'_t\,\mathrm{Lag}[\xi_{\mathrm{scl}},\partial\xi_{\mathrm{scl}}/\partial r'_t]\right),
+\exp\left(2\pi i\int_{r'_{t,i}}^{r'_{t,f}}\!dr'_t\,\mathrm{Lag}[\xi_{\mathrm{scl}},\partial\xi_{\mathrm{scl}}/\partial r'_t]\right),
 $$
 
 with $\mathrm{Lag}=\int d^3r\,\mathcal{L}$; the phase-space form is obtained by inserting also the momentum completeness relation, and integrating out the momentum returns the Lagrangian form above. The boundary values $\xi_{\mathrm{scl},i},\xi_{\mathrm{scl},f}$ are held fixed, and the measure is the formal product of Lebesgue measures at each time slice, $\mathcal{D}\xi_{\mathrm{scl}}=\prod_t d\xi_{\mathrm{scl}}(r'_t)$, made meaningful by a lattice regulator as in the finite-dimensional Gaussian below.
@@ -73,7 +73,7 @@ $$
 \tilde P_{\Phi}=i\frac{\omega}{c}\,e_t+2\pi\vec\nu_\Phi,
 $$
 
-Here $\theta_{\mathrm{pwp}}:=\frac{2\pi p\cdot x}{h}=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
+Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
 which vanishes precisely on the mass shell $\langle\tilde P_{\Phi}\rangle_{\natural}=-\mu^2$, so the Gaussian's width and the mass shell are one algebraic object; the propagator is the inverse of this symbol, $\mathcal{G}_F(\tilde P_{\Phi})=-i/(\langle\tilde P_{\Phi}\rangle_{\natural}+\mu^2-i\epsilon)$, exactly as the companion field article has it. Third, the phase is central, so it commutes with every element of the algebra and multiplies configuration space uniformly; no rotor and no spinor index enters. The three are the same three facts that the one-particle and propagator articles record for their own objects.
 
@@ -84,7 +84,7 @@ The time-sliced construction above can be written in either the Lagrangian or th
 $$
 \int\mathcal{D}\pi\,|\pi\rangle\langle\pi|=\mathbf{1},
 \qquad
-\langle\xi_{\mathrm{scl}}|\pi\rangle=\exp(\,\frac{2\pi i}{h}\int  d^3r\,(\pi\xi_{\mathrm{scl}}+\pi^\dagger{\xi_{\mathrm{scl}}}^\dagger)),
+\langle\xi_{\mathrm{scl}}|\pi\rangle=\exp(\,2\pi i\int  d^3r\,(\pi\xi_{\mathrm{scl}}+\pi^\dagger{\xi_{\mathrm{scl}}}^\dagger)),
 $$
 
 and using $\langle\pi|H|\xi_{\mathrm{scl}}\rangle=\langle\pi|\xi_{\mathrm{scl}}\rangle H(\xi_{\mathrm{scl}},\pi)$, the kernel becomes
@@ -92,7 +92,7 @@ and using $\langle\pi|H|\xi_{\mathrm{scl}}\rangle=\langle\pi|\xi_{\mathrm{scl}}\
 $$
 \langle\xi_{\mathrm{scl},f},r'_{t,f}|\xi_{\mathrm{scl},i},r'_{t,i}\rangle
 =\int\mathcal{D}\xi_{\mathrm{scl}}\,\mathcal{D}\pi\;
-\exp\left(\frac{2\pi i}{h}\int_{r'_{t,i}}^{r'_{t,f}}\!dr'_t\int  d^3r\,
+\exp\left(2\pi i\int_{r'_{t,i}}^{r'_{t,f}}\!dr'_t\int  d^3r\,
 \big[\pi\,\partial\xi_{\mathrm{scl}}/\partial r'_t+\pi^\dagger\left(\partial\xi_{\mathrm{scl}}/\partial r'_t\right)^{\dagger}-\mathcal{H}(\xi_{\mathrm{scl}},\pi)\big]\right),
 $$
 
@@ -113,7 +113,7 @@ S[\xi_{\mathrm{scl},cl}+\varsigma_{\mathrm{grs}}]=S[\xi_{\mathrm{scl},cl}]
 +\int d^4r\,\varsigma_{\mathrm{grs}}^\dagger\!\left(\Box_\Phi-\mu^2\right)\!\varsigma_{\mathrm{grs}}+O(\varsigma_{\mathrm{grs}}^3),
 $$
 
-the linear term vanishing by the equation of motion, and the quadratic term carrying no $\tfrac12$ because the central-valued field is complex and its quadratic form is the bilinear $\varsigma_{\mathrm{grs}}^\dagger(\Box_\Phi-\mu^2)\varsigma_{\mathrm{grs}}$ — the same complex-versus-real counting that the finite-dimensional Gaussian below exhibits. For the free theory the fluctuation integral is Gaussian and the dependence on the background drops out of the determinant, so the free kernel is **exact**, not merely semiclassical; the one-dimensional model of this statement is the free-particle kernel $K=\sqrt{m\,c\big/\big(2\,\pi\,i\,\frac{h}{2\pi}\,T\big)}\,\exp(\frac{i\,m\,c\,\delta x^{2}}{2\,\frac{h}{2\pi}\,T})$, a reciprocal length against the length $T$ (the $c$ is required: with $T$ a length the radicand is a squared reciprocal length only when $m\,c$ stands over $T$), which the path integral reproduces exactly, and the standard reference for the construction is the path-integral literature. In the interacting theory the determinant depends on the background and the semiclassical expansion becomes the loop expansion treated below.
+the linear term vanishing by the equation of motion, and the quadratic term carrying no $\tfrac12$ because the central-valued field is complex and its quadratic form is the bilinear $\varsigma_{\mathrm{grs}}^\dagger(\Box_\Phi-\mu^2)\varsigma_{\mathrm{grs}}$ — the same complex-versus-real counting that the finite-dimensional Gaussian below exhibits. For the free theory the fluctuation integral is Gaussian and the dependence on the background drops out of the determinant, so the free kernel is **exact**, not merely semiclassical; the one-dimensional model of this statement is the free-particle kernel $K=\sqrt{m\,c\big/\big(2\,\pi\,i\,\frac{1}{2\pi}\,T\big)}\,\exp(\frac{i\,m\,c\,\delta x^{2}}{2\,\frac{1}{2\pi}\,T})$, a reciprocal length against the length $T$ (the $c$ is required: with $T$ a length the radicand is a squared reciprocal length only when $m\,c$ stands over $T$), which the path integral reproduces exactly, and the standard reference for the construction is the path-integral literature. In the interacting theory the determinant depends on the background and the semiclassical expansion becomes the loop expansion treated below.
 
 ## The Generating Functional and the Free Gaussian
 
@@ -180,8 +180,8 @@ so that
 
 $$
 \big[\xi_{\mathrm{fop}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),\pi_{\mathrm{fop}}(\vec y)\big]
-=-i\,\frac{h}{2\pi}\left[\xi_{\mathrm{scl}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),\frac{\delta}{\delta\xi_{\mathrm{scl}}(\vec y)}\right]
-=i\,\frac{h}{2\pi}\,\delta^{(3)}\,(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y),
+=-i\,\frac{1}{2\pi}\left[\xi_{\mathrm{scl}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z),\frac{\delta}{\delta\xi_{\mathrm{scl}}(\vec y)}\right]
+=i\,\frac{1}{2\pi}\,\delta^{(3)}\,(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z-\vec y),
 $$
 
 which is the equal-time commutator imposed in the companion quantization. The commutator is thus not extra input: it is the statement $\delta\xi_{\mathrm{scl}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/\delta\xi_{\mathrm{scl}}(\vec y)=\delta^{(3)}$ in the functional representation. The conjugate momentum is the derivative of the action, $\pi=\delta S/\delta(\partial\xi_{\mathrm{scl}}/\partial r'_t)$ on shell, matching the classical Legendre transform.
@@ -205,12 +205,12 @@ $$
 with $\Box_\Phi=\partial^2/\partial\tau^2+\Delta_\Phi$ the Euclidean Laplacian, and the functional integral becomes
 
 $$
-Z_E=\int\mathcal{D}\tilde{Ξ}\;\exp(-S_E[\tilde{Ξ}]\frac{2\pi}{h}),
+Z_E=\int\mathcal{D}\tilde{Ξ}\;\exp(-S_E[\tilde{Ξ}]2\pi),
 $$
 
 a sum of positive weights. The step from the material coordinate $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z\in\mathbb{B}_{\Phi}$ to its Euclidean form is the replacement of the imaginary time coefficient by a real one, i.e. the passage to the quaternion subspace on which the biquaternion norm is positive definite; this is the framework's interpretation of the Wick rotation, and it is the reason the Euclidean Gaussian converges. The action is central, the weight is positive and central, and the configuration space is unchanged.
 
-**The lattice regulator.** Discretizing the Euclidean direction on a lattice of spacing $h$, the quadratic form of one degree of freedom is a tridiagonal matrix with diagonal $a=2/h^2+\mu^2$ and off-diagonal $b=-1/h^2$, and its determinant obeys the recursion
+**The lattice regulator.** Discretizing the Euclidean direction on a lattice of spacing $h$, the quadratic form of one degree of freedom is a tridiagonal matrix with diagonal $a=2+\mu^2$ and off-diagonal $b=-1$, and its determinant obeys the recursion
 
 $$
 D_n=a\,D_{n-1}-b^2D_{n-2},
@@ -261,7 +261,7 @@ whose expansion in powers of $\digamma_{\mathrm{qtc}}$ is the standard perturbat
 
 Two structural comments complete the picture.
 
-**The loop expansion is the expansion in $\frac{h}{2\pi}$.** Restoring $\frac{h}{2\pi}$, the weight is $\exp(i\theta_{\mathrm{act}})$, the propagator carries a factor $\frac{h}{2\pi}$, and a diagram with $\mathrm{Lag}$ loops carries $\frac{h^{L-1}}{(2\pi)^{L-1}}$; the semiclassical expansion of the previous section is thus the loop expansion, and the effective action $\Gamma[\xi_{\mathrm{scl}}]$, the Legendre transform of $W=\ln Z$, is the generating functional of the one-particle-irreducible vertices. The general theory of the effective action, of its renormalization and of its convexity belongs to the companion article *The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion* and is not derived here; what is specific to the scalar sector is that every term is a central scalar functional.
+**The loop expansion is the expansion in $\frac{1}{2\pi}$.** Restoring $\frac{1}{2\pi}$, the weight is $\exp(i\theta_{\mathrm{act}})$, the propagator carries a factor $\frac{1}{2\pi}$, and a diagram with $\mathrm{Lag}$ loops carries $\frac{^{L-1}}{(2\pi)^{L-1}}$; the semiclassical expansion of the previous section is thus the loop expansion, and the effective action $\Gamma[\xi_{\mathrm{scl}}]$, the Legendre transform of $W=\ln Z$, is the generating functional of the one-particle-irreducible vertices. The general theory of the effective action, of its renormalization and of its convexity belongs to the companion article *The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion* and is not derived here; what is specific to the scalar sector is that every term is a central scalar functional.
 
 **The bosonic gap persists diagrammatically.** The perturbative expansion is an expansion of the functional integral on the imported module; the mode algebra is the standard CCR algebra, and the algebra $\mathbb{B}$ contributes only the central-valuedness of the fields, sources, propagators and vertices. There is no diagrammatic object native to $\mathbb{B}$; the trace argument that forbids a bosonic mode in the algebra forbids equally any attempt to read the diagrammatic expansion as an algebraic identity inside it.
 
@@ -281,7 +281,7 @@ Four statements summarise what the framework contributes to the scalar functiona
 
 ## What Is Standard and What Is Open
 
-**Standard, and imported.** The field-eigenvalue basis, the time-slicing derivation of the functional integral, the phase-space and Lagrangian forms, and the measure; the generating functional and the functional-derivative formula for the correlation functions; the finite-dimensional Gaussian identity and the completion of the square; the free two-point function as the inverse quadratic form and the Feynman propagator; the representation of the canonical commutator by $-\frac{i\,h}{2\pi \xi_{\mathrm{scl}}}$; the Euclidean continuation, the lattice regulator and the determinant recursion; the vacuum persistence amplitude, the functional determinant and the relation of its imaginary part to pair creation; the quartic interaction, the Feynman rules with the propagator as the inverse quadratic form, and the loop expansion as the expansion in $\frac{h}{2\pi}$. None of this is re-derived here, and none of it depends on the biquaternion structure beyond the kinematical conventions.
+**Standard, and imported.** The field-eigenvalue basis, the time-slicing derivation of the functional integral, the phase-space and Lagrangian forms, and the measure; the generating functional and the functional-derivative formula for the correlation functions; the finite-dimensional Gaussian identity and the completion of the square; the free two-point function as the inverse quadratic form and the Feynman propagator; the representation of the canonical commutator by $-\frac{i\,h}{2\pi \xi_{\mathrm{scl}}}$; the Euclidean continuation, the lattice regulator and the determinant recursion; the vacuum persistence amplitude, the functional determinant and the relation of its imaginary part to pair creation; the quartic interaction, the Feynman rules with the propagator as the inverse quadratic form, and the loop expansion as the expansion in $\frac{1}{2\pi}$. None of this is re-derived here, and none of it depends on the biquaternion structure beyond the kinematical conventions.
 
 **Open in the biquaternion framework.**
 
@@ -318,8 +318,8 @@ The framework's contribution is the centrality of the configuration space, the b
 | $Z_N(J)=(2\pi)^{N/2}(\det A)^{-1/2}\exp(J^{T}A^{-1}J/2)$, $Z_N\propto(\det A)^{-1}\exp(J^*A^{-1}J)$ | Finite-dimensional Gaussian identity, real and complex |
 | $\mathcal{G}_F$ | Feynman propagator; free two-point function |
 | $\mathcal{G}_F(\tilde P_{\Phi})=-i/(\langle\tilde P_{\Phi}\rangle_{\natural}+\mu^2-i\epsilon)$ | Propagator in material notation |
-| $\tilde P_{\Phi}=\frac{h}{2\pi}\,(i\omega/c\,e_t+2\pi\vec\nu_\Phi)$, $\langle\tilde P_{\Phi}\rangle_{\natural}=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}$ | Material four-wavevector and biquaternion norm |
-| $\pi_{\mathrm{fop}}=-\frac{i\,h}{2\pi \xi_{\mathrm{scl}}}$ | Momentum representation; yields $[\xi_{\mathrm{fop}},\pi_{\mathrm{fop}}]=i\,\frac{h}{2\pi}\,\delta^{(3)}$ |
+| $\tilde P_{\Phi}=\frac{1}{2\pi}\,(i\omega/c\,e_t+2\pi\vec\nu_\Phi)$, $\langle\tilde P_{\Phi}\rangle_{\natural}=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}$ | Material four-wavevector and biquaternion norm |
+| $\pi_{\mathrm{fop}}=-\frac{i\,h}{2\pi \xi_{\mathrm{scl}}}$ | Momentum representation; yields $[\xi_{\mathrm{fop}},\pi_{\mathrm{fop}}]=i\,\frac{1}{2\pi}\,\delta^{(3)}$ |
 | $S_E[\tilde{Ξ}]=\int\mathrm{Sc}(\tilde{Ξ}^{*}(-\Box_\Phi+\mu^2)\tilde{Ξ})$ | Euclidean action (Wick rotation) |
 | $\vert\langle0_{\mathrm{out}}\vert0_{\mathrm{in}}\rangle\vert^2=\vert Z[\tilde Q_5]\vert^2/\vert Z[0]\vert^2$ | Vacuum persistence amplitude |
 | $2\,\mathrm{Sc}(e_t)=2$, $2\,\mathrm{Sc}[\tilde Q_2,\tilde Q_1]=0$ | Scalar-part identity; no bosonic mode in $\mathbb{B}$ |

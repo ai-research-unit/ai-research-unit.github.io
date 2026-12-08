@@ -1,5 +1,7 @@
 # __The Discipline of a Limit: Truncation, Error Bar, Arrow and Check__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -26,7 +28,7 @@ $$
 | Case | $\mathcal L_{\mathrm{discarded}}$ | $\mathcal L_{\mathrm{corner}}$ |
 |---|---|---|
 | $1$ | nothing | $\mathcal L^{(4)}$ |
-| $2$ | the loop sum $\sum_{n\ge1}\left(\frac{h}{2\pi}\right)^{n}\mathcal L_n$, which is not a set of terms of $\mathcal L$ | $\mathcal L^{(4)}$ at its tree value |
+| $2$ | the loop sum $\sum_{n\ge1}\left(\frac{1}{2\pi}\right)^{n}\mathcal L_n$, which is not a set of terms of $\mathcal L$ | $\mathcal L^{(4)}$ at its tree value |
 | $3$ | the lower Dirac component and $\mathcal O(v^2/c^2)$ of the upper | a Pauli row with spin–orbit |
 | $4$ | the antiparticle half and $\mathcal O(v^2/c^2)$ | $\mathcal L_{\mathrm{NRQED}}$ |
 | $5$ | everything off the extremal path | the eikonal phase |
@@ -65,7 +67,7 @@ An arrow is a derivation, and there are only three ways to draw one.
 
 | Technique | What is done | Where it is used |
 |---|---|---|
-| substitute an ansatz | write the field as an amplitude times a phase, $e^{iS\frac{2\pi}{h}}$, and read the real and imaginary parts | case 2 and case 5, the classical and adiabatic corners |
+| substitute an ansatz | write the field as an amplitude times a phase, $e^{iS2\pi}$, and read the real and imaginary parts | case 2 and case 5, the classical and adiabatic corners |
 | integrate out a heavy field | solve the heavy field's equation of motion and substitute, or expand the propagator at low momentum | case 6, the Fermi theory and every threshold |
 | expand in a basis | project on a complete set of operators of increasing dimension or increasing powers of $1/m$ | case 4, the non-relativistic expansion |
 
@@ -95,7 +97,7 @@ Every corner fails somewhere, and the failure is part of its specification.
 
 Case 2 has no anomalous moment. At tree level $g=2$ exactly, so the corner predicts $a_e=0$ against a measured $1.16\times10^{-3}$. A reader who uses case 2 for a magnetic moment gets an answer wrong in the third digit and has no way to know it from within the corner.
 
-Case 3 loses the Lamb shift, and it loses it twice. The fine structure it produces has the correct $j$-dependence and the correct Thomas factor, and it keeps the $2s_{1/2}$–$2p_{1/2}$ degeneracy that the Dirac spectrum has. The Lamb shift breaks that degeneracy by $1057.845\ \mathrm{MHz}$, and it is a loop effect, so the corner that sets $h\to0$ cannot produce it at any order of its own expansion. This is why the corner is described as fine structure *partial* and not fine structure complete.
+Case 3 loses the Lamb shift, and it loses it twice. The fine structure it produces has the correct $j$-dependence and the correct Thomas factor, and it keeps the $2s_{1/2}$–$2p_{1/2}$ degeneracy that the Dirac spectrum has. The Lamb shift breaks that degeneracy by $1.4295\times10^{-34}$, and it is a loop effect, so the corner that sets $h\to0$ cannot produce it at any order of its own expansion. This is why the corner is described as fine structure *partial* and not fine structure complete.
 
 Case 4 loses pair production, and therefore positronium. The non-relativistic corner keeps the electron and the photon and deletes the positron; a bound state of an electron and a positron is outside it, and so is every process above the pair threshold. The running of $\alpha$ above $2m_e$ is likewise outside: the corner has a fixed $\alpha$ and the logarithm must be put in by matching.
 
@@ -103,7 +105,7 @@ Case 5 fails at a turning point. The WKB wavefunction diverges where the momentu
 
 Case 6 cannot produce the $W$'s own width. The $W$ has been integrated out, so its decay is a matching condition on the four-fermion coefficient and not a process of the corner. Any question about a $W$ resonance is a question for case 1.
 
-Case 7 has no quantum potential. The mean-field corner drops the term $\frac{h^{2}}{4\pi^{2}}\nabla^2\sqrt\rho/\sqrt\rho$, which is exactly the term that produces interference between separated packets. It reproduces the Euler equation and the quantised circulation and it cannot reproduce the double slit.
+Case 7 has no quantum potential. The mean-field corner drops the term $\frac{1}{4\pi^{2}}\nabla^2\sqrt\rho/\sqrt\rho$, which is exactly the term that produces interference between separated packets. It reproduces the Euler equation and the quantised circulation and it cannot reproduce the double slit.
 
 Case 8 has no error bar. This is the honest failure of the non-perturbative corner: in general there is no expansion parameter, and a number computed there is either exact by a symmetry, controlled by a lattice spacing, or uncontrolled. [The Large-Coupling Corner](the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html) states the three exceptions.
 

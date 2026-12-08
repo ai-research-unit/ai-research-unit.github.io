@@ -15,14 +15,14 @@ This is the charged companion of [The Fourier Transform and the Spin-Half Fluid]
 
 ## Conventions
 
-The charged companion's: $\tilde A_\Phi=i a_t'e_t+\vec A$ with $a_t'$ and $\vec A$ real, the coupling $ϙ$, the covariant derivative $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi iϙ}{h}\tilde A_\Phi$, the local transformation $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi iϙ\Gamma}{h})$ with $\Gamma$ real, and
+The charged companion's: $\tilde A_\Phi=i a_t'e_t+\vec A$ with $a_t'$ and $\vec A$ real, the coupling $ϙ$, the covariant derivative $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$, the local transformation $\digamma_{\mathrm{cph}}=\exp(2\pi iϙ\Gamma)$ with $\Gamma$ real, and
 
 $$
-\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{ϙ}{h}\tilde A_\Phi ,
+\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi ,
 \qquad
 \tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
-\nu_m=\frac{mc}{h}.
+\nu_m=mc.
 $$
 
 The word is $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$, $\theta_{\mathrm{rpd}}$ the rapidity, $\theta_{\mathrm{axr}}$ the rotor's angle, $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ the spin direction, and $\rho_{\mathrm{num}}=\varrho^{2}$. The symbol rule is the spin-half fluid Fourier companion's.
@@ -48,10 +48,10 @@ $$
 \tilde u_{\mathrm r}\ \text{is not in the display at all}.
 $$
 
-The covariant derivative is a derivative plus $\frac{2\pi iϙ}{h}\tilde A_\Phi$, so at a constant connection a plane wave remains a plane wave with
+The covariant derivative is a derivative plus $2\pi iϙ\tilde A_\Phi$, so at a constant connection a plane wave remains a plane wave with
 
 $$
-\tilde\Upsilon_\Phi\longmapsto\tilde\Upsilon_\Phi-\frac{ϙ}{h}\tilde A_\Phi ,
+\tilde\Upsilon_\Phi\longmapsto\tilde\Upsilon_\Phi-ϙ\tilde A_\Phi ,
 $$
 
 a translation of four numbers. So the coupling's whole effect on a mode is a shift of four numbers, and the four numbers are the label's. The amplitude, the rotor and the spin direction are outside the shifted object by the counting above, and not by an argument about the connection's type.
@@ -65,15 +65,15 @@ The objection is that a general connection is not constant, so its action is a c
 The companion's loop invariant is a Lorentz transformation times a phase, and the article asks which factor a mode supplies.
 
 $$
-\mathcal H=\mathrm{P}\exp\oint\Bigl(\Gamma_{\imath}+\frac{2\pi iϙ}{h}A_{\imath}\Bigr)\mathrm{d}x_{\imath}
+\mathcal H=\mathrm{P}\exp\oint\Bigl(\Gamma_{\imath}+2\pi iϙA_{\imath}\Bigr)\mathrm{d}x_{\imath}
 =\underbrace{\mathcal H_{SL(2,\mathbb{C})}}_{\text{the frame's}}\cdot
-\underbrace{\exp\Bigl(\frac{2\pi iϙ\digamma_{\mathrm{flx}}}{h}\Bigr)}_{\text{the phase's}} .
+\underbrace{\exp\Bigl(2\pi iϙ\digamma_{\mathrm{flx}}\Bigr)}_{\text{the phase's}} .
 $$
 
 At a mode the frame is constant, so $\Gamma_{\imath}=0$ and the first factor is the identity.
 
 $$
-\mathcal H_{\text{mode}}=\exp\Bigl(\frac{2\pi iϙ\digamma_{\mathrm{flx}}}{h}\Bigr),
+\mathcal H_{\text{mode}}=\exp\Bigl(2\pi iϙ\digamma_{\mathrm{flx}}\Bigr),
 \qquad
 \mathcal H_{SL(2,\mathbb{C})}=1 .
 $$
@@ -86,7 +86,7 @@ Nothing in either factor is quantised: the phase is a real number modulo $2\pi$ 
 
 ## Both Slots Are Translations, and the Force Is Inter-Mode
 
-The temporal slot shifts $\nu_t'$ by $\frac{2\pi ϙa_t'}{h\,c}$ and the spatial slots shift $\vec\nu_\Phi$ by $\frac{2\pi ϙ\vec A}{h}$, and neither is a rotation, a dilation or a turn.
+The temporal slot shifts $\nu_t'$ by $\frac{2\pi ϙa_t'}{c}$ and the spatial slots shift $\vec\nu_\Phi$ by $2\pi ϙ\vec A$, and neither is a rotation, a dilation or a turn.
 
 A mode's label is constant, so a mode's velocity is constant, so a mode does not accelerate.
 
@@ -141,7 +141,7 @@ A mode is a point of the momentum space and a constant element of the spinor car
 
 The label has room for the momentum and the frame and no room for the rotor. The representative acts on the label and on nothing else, so at a constant connection the whole effect of the coupling on a mode is a translation of four numbers, and a translation cannot reach the rotor. That is the counting form of the companion's type argument, and it holds for every profile and not only for the constant one.
 
-The loop invariant is a Lorentz transformation times a phase. At a mode the frame is constant, so the Lorentz factor is the identity and the invariant is the phase $\exp(\frac{2\pi iϙ\digamma_{\mathrm{flx}}}{h})$ alone. The frozen-frame sector is exactly the set of modes, so the product $\mathbb{C}^{*}\times SL(2,\mathbb{C})$ is an inter-mode object with one factor on the diagonal.
+The loop invariant is a Lorentz transformation times a phase. At a mode the frame is constant, so the Lorentz factor is the identity and the invariant is the phase $\exp(2\pi iϙ\digamma_{\mathrm{flx}})$ alone. The frozen-frame sector is exactly the set of modes, so the product $\mathbb{C}^{*}\times SL(2,\mathbb{C})$ is an inter-mode object with one factor on the diagonal.
 
 Both slots of the connection are translations at a mode, so a mode's velocity is constant, its acceleration is zero and the Lorentz force vanishes identically. The force is inter-mode, and the phrase "the force takes the charge and the spin does not" is a dynamical statement about the label followed by a bookkeeping statement about the carrier.
 
@@ -153,16 +153,16 @@ The vorticity is $ϙF/m$ and a constant connection has no curvature, so a mode i
 |---|---|
 | $ϙ$ | The coupling |
 | $\tilde A_\Phi=i a_t'e_t+\vec A$ | The connection |
-| $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+\frac{ϙ\tilde A_\Phi}{h}$ | The covariant label |
+| $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$ | The covariant label |
 | $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$ | The label as the boost |
-| $\nu_m=\frac{mc}{h}$ | The mass wave number |
+| $\nu_m=mc$ | The mass wave number |
 | $\tilde w(\vec\nu_\Phi)$ | The carrier's element at a mode |
 | $\theta_{\mathrm{pwp}}=2\pi\nu_t'r_t'-2\pi\vec\nu_\Phi\cdot\vec r$ | The phase of a mode |
 | $\theta_{\mathrm{rpd}}$, $\theta_{\mathrm{axr}}$ | The rapidity and the rotor's angle |
 | $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | The spin direction |
-| $\mathcal H=\mathcal H_{SL(2,\mathbb{C})}\exp(\frac{2\pi iϙ\digamma_{\mathrm{flx}}}{h})$ | The loop invariant |
+| $\mathcal H=\mathcal H_{SL(2,\mathbb{C})}\exp(2\pi iϙ\digamma_{\mathrm{flx}})$ | The loop invariant |
 | $\digamma_{\mathrm{flx}}$ | The flux through the loop's spanning surface |
-| $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi iϙ\Gamma}{h})$ | The phase element; central |
+| $\digamma_{\mathrm{cph}}=\exp(2\pi iϙ\Gamma)$ | The phase element; central |
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part |
 
 ## Further Reading

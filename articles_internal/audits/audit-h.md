@@ -1,5 +1,7 @@
 # __Migration: From $\hbar$ to $h$__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* A plan, in the manner of `migration-potent.md`. The measurements are taken and reproducible. **Decision D1 is taken: Option A**, by the author, 2026-11-23 — the $2\pi$ is to be made explicit on every page.
 The method has two layers: a blind replacement of the glyph by its value, which cannot be wrong, and a canonicaliser that folds the result into one storey, which cannot be worse than ugly (§*The Blind Replace, Tested*). Both were run on a copy of the live tree on 2026-11-23 before this file was called ready: $6\,859$ sites, $5\,877$ spans, KaTeX $0$ failures before and after, $0$ LaTeX commands lost. The maths corpus has already been separated from the Planck constant (§*The Maths Corpus, Closed*), so the pass is now physics only. This file states the cost of each branch so that the decision is made on numbers and not on taste. Written 2026-11-23. The residue is audited in §22, 2026-11-29.
 

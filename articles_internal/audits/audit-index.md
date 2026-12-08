@@ -1,5 +1,7 @@
 # __Migration Index, Executed: The Dotless Letters $\imath$ and $\jmath$__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Executed, and measured.** The index role has moved from $\mu,\nu$ to $\imath,\jmath$, and the corpus now holds 19 603 `\imath`, 8 592 `\jmath` and a residue of 233 bare `\mu` that a human reads. Measured on `articles_physics`: 678 `.md` files, 177 350 math spans.
 
 *What this file is for.* It holds the decision, the census, the guards, the batch order and the checks, so that a later reader can verify the same invariants in the same order and can see which sites were deliberately left greek.

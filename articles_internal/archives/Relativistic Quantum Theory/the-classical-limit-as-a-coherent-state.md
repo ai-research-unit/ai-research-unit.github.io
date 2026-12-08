@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** The classical field is the expectation value of the quantised field in a **coherent state**, and the state is one in which the annihilation operators' eigenvalues are the classical amplitudes. The limit $\hbar\to0$ is not a separate axiom; it is the statement that the coherent state's spread is $\sqrt{\hbar}$ and its mean is $O(1)$.
+**The claim.** The classical field is the expectation value of the quantised field in a **coherent state**, and the state is one in which the annihilation operators' eigenvalues are the classical amplitudes. The limit $\frac{1}{2\pi}\to0$ is not a separate axiom; it is the statement that the coherent state's spread is $\sqrt{\frac{1}{2\pi}}$ and its mean is $O(1)$.
 
 **Why the article is the category's closing argument.** Because the whole category has moved from the classical functional (1.1) to the quantised fields (§3) to the loops (§5), and the classical limit is the way back. If the limit did not reproduce the functional, the promotion would have changed the theory; the article shows that it does not.
 
@@ -27,7 +27,7 @@ $$
 
 **Why the Poissonian weights.** Because the state is the eigenstate of $a$, and expanding in number states gives the Poisson distribution with mean $|\alpha|^{2}$. The distribution's width is $\sqrt{|\alpha|^{2}}$, which is the state's spread.
 
-**Why the state is the classical one.** Because its expectation values are the classical amplitudes and its uncertainties are minimal — the product $\Delta q\,\Delta p=\hbar/2$, the uncertainty principle's lower bound. No state is closer to a point in phase space, and the coherent state is the closest.
+**Why the state is the classical one.** Because its expectation values are the classical amplitudes and its uncertainties are minimal — the product $\Delta q\,\Delta p=\frac{1}{2\pi}/2$, the uncertainty principle's lower bound. No state is closer to a point in phase space, and the coherent state is the closest.
 
 **Why the phase is definite.** Because $\alpha$ has a phase, and the state's expectation of the field oscillates with that phase. A number eigenstate's expectation is zero; the coherent state's is the classical oscillation.
 
@@ -45,13 +45,13 @@ with $\phi_{\text{cl}}$ the solution of the classical equation.
 
 **Why the substitution is exact and not approximate.** The coherent state is an eigenstate of $a$, so the substitution is an equality and not a mean-field approximation. The state's *fluctuations* are the quantum corrections, and they are separate from the mean.
 
-**Why the fluctuations are $\sqrt{\hbar}$.** The state's width in $\phi$ is $\sqrt{\hbar/(2\omega)}$ per mode, which vanishes as $\hbar\to0$. The mean is $O(1)$, so the relative fluctuation is $\sqrt{\hbar}$, and the limit is the mean.
+**Why the fluctuations are $\sqrt{\frac{1}{2\pi}}$.** The state's width in $\phi$ is $\sqrt{\frac{1}{2\pi}/(2\omega)}$ per mode, which vanishes as $\frac{1}{2\pi}\to0$. The mean is $O(1)$, so the relative fluctuation is $\sqrt{\frac{1}{2\pi}}$, and the limit is the mean.
 
 ## The Limit
 
-**The statement.** As $\hbar\to0$ with the classical action fixed, the quantum theory's predictions reduce to the classical ones.
+**The statement.** As $\frac{1}{2\pi}\to0$ with the classical action fixed, the quantum theory's predictions reduce to the classical ones.
 
-**The mechanism.** The path integral's saddle point is the classical solution, and the fluctuations around it are $\hbar$-suppressed. The coherent state is the saddle point's quantum representative, and the limit is the saddle-point approximation's exactness.
+**The mechanism.** The path integral's saddle point is the classical solution, and the fluctuations around it are $\frac{1}{2\pi}$-suppressed. The coherent state is the saddle point's quantum representative, and the limit is the saddle-point approximation's exactness.
 
 **Why the limit is not a theorem about all states.** A number eigenstate has no classical limit: its field expectation is zero and its fluctuations are $O(1)$. The limit is a statement about *coherent* states, and the article's scope is the states that have one.
 
@@ -59,7 +59,7 @@ with $\phi_{\text{cl}}$ the solution of the classical equation.
 
 ## What the Limit Preserves
 
-**The equations of motion.** The expectation obeys the classical equation to leading order in $\hbar$, because the saddle point does. The corpus's 1.1 functional's Euler–Lagrange equations are the limit's equations.
+**The equations of motion.** The expectation obeys the classical equation to leading order in $\frac{1}{2\pi}$, because the saddle point does. The corpus's 1.1 functional's Euler–Lagrange equations are the limit's equations.
 
 **The symmetries.** The $U(1)$ survives, and the coherent state's phase is the symmetry's parameter. The Ward identities are the symmetry's quantum consequences, and their classical limit is the current's conservation.
 
@@ -97,7 +97,7 @@ with $\phi_{\text{cl}}$ the solution of the classical equation.
 
 **The expectation of the field.** With $\phi_{\mathrm{fop}}=\sum_k(2\omega_k)^{-1/2}(a_k e^{ikx}+a_k^{\dagger}e^{-ikx})$, the expectation in $\prod_k|\alpha_k\rangle$ is the same sum with $\alpha_k$ in place of $a_k$. The substitution is exact, and the sum is the classical solution with the classical amplitudes.
 
-**The variance.** The variance in $\phi_{\mathrm{fop}}$ is $\sum_k(2\omega_k)^{-1}\hbar$, and it is independent of $\alpha$. The mean grows with $|\alpha|$ and the variance does not, so the relative fluctuation is $\hbar/(2\omega|\alpha|^{2})^{1/2}$ and it vanishes as $\hbar\to0$ at fixed classical amplitude.
+**The variance.** The variance in $\phi_{\mathrm{fop}}$ is $\sum_k(2\omega_k)^{-1}\frac{1}{2\pi}$, and it is independent of $\alpha$. The mean grows with $|\alpha|$ and the variance does not, so the relative fluctuation is $\frac{1}{2\pi}/(2\omega|\alpha|^{2})^{1/2}$ and it vanishes as $\frac{1}{2\pi}\to0$ at fixed classical amplitude.
 
 **The energy.** The state's energy is $\sum_k\omega_k|\alpha_k|^{2}$ plus the zero-point sum, and the first term is the classical field's energy. The zero-point sum is the vacuum's, and the article's limit keeps the first and drops the second's relative size.
 
@@ -113,7 +113,7 @@ with $\phi_{\text{cl}}$ the solution of the classical equation.
 
 **"Why is the fermion's limit Grassmann-valued?"** Because the fermionic annihilation operators anticommute, and an eigenstate's eigenvalue must anticommute with them. The eigenvalue is therefore a Grassmann number, and the "classical" field is Grassmann-valued.
 
-**"Does the limit recover the loops' corrections?"** No. The limit is $\hbar\to0$ at fixed classical action, and the loops are the $\hbar$-corrections. The limit recovers the tree-level functional, and the loops are the limit's beyond.
+**"Does the limit recover the loops' corrections?"** No. The limit is $\frac{1}{2\pi}\to0$ at fixed classical action, and the loops are the $\frac{1}{2\pi}$-corrections. The limit recovers the tree-level functional, and the loops are the limit's beyond.
 
 **"Why does the limit matter for the category?"** Because it is the consistency check on the promotion. If the promotion changed the classical theory, the limit would not recover the functional, and the category's arc would not close.
 
@@ -125,7 +125,7 @@ with $\phi_{\text{cl}}$ the solution of the classical equation.
 
 **The polarisation.** Each mode has two polarisations, and each gets its own displacement. A classical wave with definite polarisation is a product of two coherent states with a fixed relative phase.
 
-**The limit.** Taking the displacement large at fixed $\hbar$ times the intensity gives the classical Maxwell field. The limit is the same as the scalar's, applied mode by mode.
+**The limit.** Taking the displacement large at fixed $\frac{1}{2\pi}$ times the intensity gives the classical Maxwell field. The limit is the same as the scalar's, applied mode by mode.
 
 **The laser.** A laser's output is the standard physical realisation: many photons in one mode with a definite phase, which is a coherent state. The classical limit is not a fiction; it is a laboratory condition.
 
@@ -133,7 +133,7 @@ with $\phi_{\text{cl}}$ the solution of the classical equation.
 
 ## Summary
 
-The classical field is the coherent state's expectation, the state's spread is $\sqrt{\hbar}$, and the limit is the mean. The limit preserves the equations, the symmetries, the parameters and the carriers; it does not preserve the statistics, and the fermion's limit is Grassmann-valued. The arc from functional to quantised fields and back is the category's self-consistency.
+The classical field is the coherent state's expectation, the state's spread is $\sqrt{\frac{1}{2\pi}}$, and the limit is the mean. The limit preserves the equations, the symmetries, the parameters and the carriers; it does not preserve the statistics, and the fermion's limit is Grassmann-valued. The arc from functional to quantised fields and back is the category's self-consistency.
 
 ## Summary of Notation
 
@@ -141,7 +141,7 @@ The classical field is the coherent state's expectation, the state's spread is $
 |---|---|
 | $|\alpha\rangle$ | the coherent state |
 | $a|\alpha\rangle=\alpha|\alpha\rangle$ | the eigenstate condition |
-| $\Delta q\,\Delta p=\hbar/2$ | the minimal uncertainty |
+| $\Delta q\,\Delta p=\frac{1}{2\pi}/2$ | the minimal uncertainty |
 | $\phi_{\text{cl}}$ | the classical field |
 | Grassmann number | the fermionic classical limit |
 

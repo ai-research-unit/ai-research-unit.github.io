@@ -1,5 +1,7 @@
 # __Migration Trace: The Purge of the Informational Trace__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Executed for the symbol; the word *traceless* is closed in §*The Two Carriers*; the rest of the word is open.** §11 is the record of the pilot: 29 files migrated, 36 sites re-read and repaired, and afterwards the physics corpus carries 827 symbols in 165 files and the mathematics corpus 5 220, none of them applied to a bare element. The other half is open: 61 occurrences of *trace pairing* in physics and 360 in mathematics still name a reading that is no longer a trace, and §10 is that work.
 
 *What the file is for.* It removes one symbol, $\operatorname{Tr}$ on an element of $\mathbb{B}$, from $1\,626$ sites, keeps it where it reads a matrix, and writes the factor $2$ where the reader can see it.

@@ -23,7 +23,7 @@ The companion's question is the spectrum, and it is not this article's. *The Lag
 
 The algebra and its units are those of *Algebra and Element Conventions*, the gradient, the d'Alembertian and the symbol rule those of *Operator and Calculus Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and Common Elements Conventions*. The kernel and its $i\epsilon$ prescription are those of *The Klein–Gordon Propagator and Its Green's Functions in Biquaternionic Form*; they are cited and not re-derived.
 
-The bookkeeping is quoted once. With $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$, $2\pi\nu_t'=\omega/c$, $\nu_m=\frac{mc}{h}$ and $r_t'=ct'$,
+The bookkeeping is quoted once. With $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$, $2\pi\nu_t'=\omega/c$, $\nu_m=mc$ and $r_t'=ct'$,
 
 $$
 \tilde\nabla_\Phi\longmapsto 2\pi i\tilde\Upsilon_\Phi,

@@ -5,7 +5,7 @@
 
 **Claim.** A massive plane wave has three amplitude directions — two circular with helicity $\pm1$ and one longitudinal with helicity zero — and the self-dual split resolves exactly the two circular ones, being its two halves $(1,0)$ and $(0,1)$, while it is structurally blind to the third; the split's purity is a massless property, and the mass is its measure through $\rho=(1-ck_\Phi/\omega)/(1+ck_\Phi/\omega)$.
 
-**Symbols:** $\tilde F=i\vec E-c\vec B\in\mathbb{B}_V$ the field strength with $\vec B=\mu\vec H$ and $c=1/\sqrt{\epsilon\mu}$; $\vec N=\vec E+ic\vec B$ the Riemann–Silberstein vector and $\vec N^*=\vec E-ic\vec B$ its conjugate; $\sigma=\pm1$ the helicity; $\theta_{\mathrm{pwp}}=2\pi\nu_t^{\prime}r_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec r$ the phase; $a_t^{\prime}$ the scalar amplitude; $\vec A_0$ the vector amplitude; $A_\pm,A_L$ the circular and longitudinal coefficients; $\varepsilon_{\mathrm{fop},\pm}$ the circular basis vectors; $k_\Phi=|\vec\nu_\Phi|$; $\nu_m=mc/h$; $\omega$ the angular frequency.
+**Symbols:** $\tilde F=i\vec E-c\vec B\in\mathbb{B}_V$ the field strength with $\vec B=\mu\vec H$ and $c=1/\sqrt{\epsilon\mu}$; $\vec N=\vec E+ic\vec B$ the Riemann–Silberstein vector and $\vec N^*=\vec E-ic\vec B$ its conjugate; $\sigma=\pm1$ the helicity; $\theta_{\mathrm{pwp}}=2\pi\nu_t^{\prime}r_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec r$ the phase; $a_t^{\prime}$ the scalar amplitude; $\vec A_0$ the vector amplitude; $A_\pm,A_L$ the circular and longitudinal coefficients; $\varepsilon_{\mathrm{fop},\pm}$ the circular basis vectors; $k_\Phi=|\vec\nu_\Phi|$; $\nu_m=mc$; $\omega$ the angular frequency.
 
 ## The Load-Bearing Ideas
 

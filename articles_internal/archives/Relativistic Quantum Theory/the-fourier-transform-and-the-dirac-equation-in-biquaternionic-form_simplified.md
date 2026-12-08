@@ -5,7 +5,7 @@
 
 **Claim.** The Fourier transform turns the mixed position-space Dirac operator — anti-Hermitian gradient beside Hermitian mass coefficient — into a pure multiplier whose entries are all Hermitian; the light cone is exactly the locus where the wave-number element divided by $2i\nu_t^{\prime}$ is idempotent, the transform preserves the Hermitian form by Plancherel and breaks the quaternionic norm because its scalar part is holomorphic, and the interval survives only as the level set $-\nu_m^2$ of the symbol.
 
-**Symbols:** the symbol rule $\partial/\partial R_\imath\mapsto2\pi\rho\,\omega_\imath$ with $\rho$ a root of $-1$, taken $\rho=i$; $\theta_{\mathrm{pwp}}=p\cdot x/h$; $\tilde\Upsilon_\Phi=\tilde P_\Phi/h=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ with $2\pi\nu_t^{\prime}=\omega/c$, in $\mathbb{B}_\Phi$ and anti-Hermitian, while $2\pi i\tilde\Upsilon_\Phi\in\mathbb{B}_\Psi$ is Hermitian; $\vec u_n=2\pi\vec\nu_\Phi/(2\pi\nu_t^{\prime})$ the momentum's direction; $\tilde\Pi_{\mathrm{id}}$ the wave-number projector; $\mathrm{Sc}$ the scalar part.
+**Symbols:** the symbol rule $\partial/\partial R_\imath\mapsto2\pi\rho\,\omega_\imath$ with $\rho$ a root of $-1$, taken $\rho=i$; $\theta_{\mathrm{pwp}}=p\cdot x$; $\tilde\Upsilon_\Phi=\tilde P_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ with $2\pi\nu_t^{\prime}=\omega/c$, in $\mathbb{B}_\Phi$ and anti-Hermitian, while $2\pi i\tilde\Upsilon_\Phi\in\mathbb{B}_\Psi$ is Hermitian; $\vec u_n=2\pi\vec\nu_\Phi/(2\pi\nu_t^{\prime})$ the momentum's direction; $\tilde\Pi_{\mathrm{id}}$ the wave-number projector; $\mathrm{Sc}$ the scalar part.
 
 ## The Load-Bearing Ideas
 

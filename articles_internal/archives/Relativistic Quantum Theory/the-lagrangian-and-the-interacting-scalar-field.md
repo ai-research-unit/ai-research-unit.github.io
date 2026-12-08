@@ -13,7 +13,7 @@ What is not done. No scattering amplitude, no perturbation series, no Feynman ru
 
 ## Conventions
 
-The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the field is one element $\tilde\Xi\in\mathbb{B}$ with four complex coefficients; the pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$, the Hermitian one, for the reasons the free article gives; the measure is $\mathrm{d}^{4}r$; $\nu_m=\frac{mc}{h}$.
+The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the field is one element $\tilde\Xi\in\mathbb{B}$ with four complex coefficients; the pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$, the Hermitian one, for the reasons the free article gives; the measure is $\mathrm{d}^{4}r$; $\nu_m=mc$.
 
 The addition is the coupling $\varpi_{\mathrm{cpl}}$, a real number with the dimensions that make $\varpi_{\mathrm{cpl}} N$ a squared wave number, and the density
 
@@ -145,7 +145,7 @@ $$
 | $\tilde\Xi$ | The scalar field, four complex coefficients |
 | $N=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=\varrho^{2}$ | Density, real and non-negative |
 | $\varpi_{\mathrm{cpl}}$ | Quartic coupling, real, dimension of a squared wave number per density |
-| $\nu_m=\frac{mc}{h}$ | Mass wave number |
+| $\nu_m=mc$ | Mass wave number |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r'{}^{2}_{t}$ | d'Alembertian on the material sector |
 | $j_{\imath}$ | Phase current, the free bilinear |
 | $T_{00}$ | Energy density |

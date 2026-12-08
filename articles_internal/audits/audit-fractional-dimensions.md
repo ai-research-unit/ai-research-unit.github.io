@@ -1,5 +1,7 @@
 # __Audit: The Fractional Dimensions__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status.* **Counted, and nearly finished.** This file was §9 of [the SI audit](audit-SI.html) and was split off because it answers a different question. The SI audit asks whether a quantity is written in the SI base units; this one asks whether a unit is raised to a power that no base unit can take, and what a corpus does instead. One article of 679 still carries the defect, at line 385 of the uniformly-moving-charge exercise.
 
 *What this file is for.* It holds the scan, the two families, the argument that fixes the option, the substitution table, the register of the 75 articles and the gates, so that a later reader can re-run the same scan and read the same number.
@@ -35,7 +37,7 @@
 
 ## 3. Why a Factor Removes a Half Only If It Is a Root
 
-**Exponents add.** Multiplying a display by a factor $k$ adds the exponents of $[k]$ to every exponent of the display. If $\tilde F$ carries $-\tfrac12$ on $\mathrm{M}$, then $[k]$ must carry $+\tfrac12$ on $\mathrm{M}$, and $+\tfrac12$ on $\mathrm{L}$ as well. A constant with integer exponents only — $c$, $Z$, $\mu_0$, $\hbar$, $\epsilon_0$ — cannot do it, and no choice of such a factor repairs anything. Only a root can. The corpus already contains the roots it needs, $\sqrt{\epsilon}$ and $\sqrt{\mu}$, with $\sqrt{\epsilon_0}$ and $\sqrt{\mu_0}$ in vacuum, so the admissible factors are the four roots themselves and their ratios: $1/\sqrt{\epsilon}=cZ$, $1/\sqrt{\mu}=1/Z$, $\sqrt{\epsilon}=1/(cZ)$, $\sqrt{\mu}=Z/c$ — that is, $c$, $Z$, and their inverses.
+**Exponents add.** Multiplying a display by a factor $k$ adds the exponents of $[k]$ to every exponent of the display. If $\tilde F$ carries $-\tfrac12$ on $\mathrm{M}$, then $[k]$ must carry $+\tfrac12$ on $\mathrm{M}$, and $+\tfrac12$ on $\mathrm{L}$ as well. A constant with integer exponents only — $c$, $Z$, $\mu_0$, $\frac{1}{2\pi}$, $\epsilon_0$ — cannot do it, and no choice of such a factor repairs anything. Only a root can. The corpus already contains the roots it needs, $\sqrt{\epsilon}$ and $\sqrt{\mu}$, with $\sqrt{\epsilon_0}$ and $\sqrt{\mu_0}$ in vacuum, so the admissible factors are the four roots themselves and their ratios: $1/\sqrt{\epsilon}=cZ$, $1/\sqrt{\mu}=1/Z$, $\sqrt{\epsilon}=1/(cZ)$, $\sqrt{\mu}=Z/c$ — that is, $c$, $Z$, and their inverses.
 
 ## 4. The Options
 
@@ -50,8 +52,8 @@ All rows assume $\epsilon$ and $\mu$ constant; $k$ multiplies the present $\tild
 | D | $\sqrt{\mu}$ | $i\vec E/c-\vec B$ | $\mathrm{M}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $\mathrm{T}$ (tesla) |
 | E | $c$ | — | $\mathrm{M}^{1/2}\mathrm{L}^{1/2}\mathrm{T}^{-2}$ | fails |
 | F | $1/c$ | — | $\mathrm{M}^{1/2}\mathrm{L}^{-3/2}$ | fails |
-| G | $\sqrt{\hbar/c^{3}}$ | — | $\mathrm{M}\,\mathrm{L}^{-1}$ | $\mathrm{kg\,m^{-1}}$ |
-| H | $1/\sqrt{\hbar c}$ | — | $\mathrm{L}^{-2}$ | $\mathrm{m}^{-2}$ |
+| G | $\sqrt{\frac{1}{2\pi}/c^{3}}$ | — | $\mathrm{M}\,\mathrm{L}^{-1}$ | $\mathrm{kg\,m^{-1}}$ |
+| H | $1/\sqrt{\frac{1}{2\pi} c}$ | — | $\mathrm{L}^{-2}$ | $\mathrm{m}^{-2}$ |
 
 **E and F fail** for the reason of §3: $c$ carries integer exponents. **G and H work** and exchange one fractional unit for another, which is no gain.
 

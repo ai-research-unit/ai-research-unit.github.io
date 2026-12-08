@@ -1,5 +1,7 @@
 # __Audit: The $\mathrm{SU}(4)$ Instanton — Two Factors That Are Wrong and One That Is Not__
 
+
+*Conventions.* We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 *Status of this file.* **A review, not an edit.** No article was modified. Every number below was recomputed from the article's own inputs, $g_4^{2}(M_X)=0.730$, $\alpha_4(M_X)=0.0581$ and $\alpha_4(M_{\mathrm{VR}})=1/17.31$.
 
 *What the file is for.* It records what the posted review of `articles_physics/the-su4-instanton-a-matrix-transcription-outside-the-algebra.md` got right, what it got wrong, and what it missed. **The review recommends one "must fix" and gets the physics of that fix wrong; it endorses the one paragraph that carries an error; and its one proposed derivation is arithmetically off by three.**

@@ -1,5 +1,7 @@
 # __Migration Lagrangian: One Title, One Structure, and the List of Work__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Executed: 60 articles, one prefix, one architecture, 0 failing the heading contract.** The family was thirty-eight titles with no prefix; it is now sixty articles under *The Lagrangian*, each carrying the eleven mandatory slots, with six hubs beside them.
 
 *What the file is for.* It states the naming convention, the common structure, the counts read from the sixty, the one claim per article, and the six items the family still owes.

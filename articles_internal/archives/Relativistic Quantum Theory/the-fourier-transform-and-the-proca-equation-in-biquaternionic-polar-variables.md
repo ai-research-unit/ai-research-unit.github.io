@@ -86,7 +86,7 @@ What replaces the phase is the frame, and the symbol carries it in its vector pa
 | Proca | $\sigma_{\imath\jmath}$ | even | $\lvert\sigma(-K)-\sigma(K)\rvert=0.00\times10^{0}$ |
 | Klein–Gordon | $k^{2}-\nu_m^{2}$ | even | $\lvert\sigma(-K)-\sigma(K)\rvert=0.00\times10^{0}$ |
 | Dirac | $2\pi i\tilde\Upsilon_\Phi-\nu_m$ | odd | $\lvert\sigma(-K)+\sigma(K)\rvert=4\pi\nu_m=1.400000$ |
-| Schrödinger | $-hf_{\mathrm{frq}}-h_t$ | neither | $\lvert\sigma(-\omega)+\sigma(\omega)\rvert=2h_t=1.000000$ |
+| Schrödinger | $-f_{\mathrm{frq}}-h_t$ | neither | $\lvert\sigma(-\omega)+\sigma(\omega)\rvert=2h_t=1.000000$ |
 
 The measure of an odd part is $\lvert\sigma(-K)-\sigma(K)\rvert$, which for the Dirac symbol is $2\nu_m$ and for the Schrödinger symbol $2h_t$: hence $1.400000$ and $1.000000$ at $2\pi\nu_m=0.7$ and $h_t=0.5$. So the table's second and third rows differ from the first two by a factor and not by a principle: an odd symbol's reflection doubles its constant term, and an even symbol's reflection cancels its whole value.
 
@@ -199,7 +199,7 @@ What the transform does with the piecewiseness is relocate it. A Fourier mode is
 | --- | --- |
 | $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wave number; $2\pi\nu_t'=\omega/c$ |
 | $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ | The interval in wave numbers |
-| $\nu_m=\frac{mc}{h}$ | The mass wave number |
+| $\nu_m=mc$ | The mass wave number |
 | $\tilde A_\Phi=\varepsilon i \varrho\tilde U$, $\varrho\tilde U\vec u$ | The word on the timelike and spacelike branches |
 | $\varrho,\ \varepsilon,\ \theta_{\mathrm{rpd}},\ \vec u_{\mathrm b},\ \vec u$ | Scale, branch label, rapidity, boost axis, spacelike direction |
 | $\langle A\rangle_\natural=-\lvert a_t'\rvert^{2}+\lvert\vec a\rvert^{2}$ | The invariant; an indefinite quadratic form on the amplitudes |

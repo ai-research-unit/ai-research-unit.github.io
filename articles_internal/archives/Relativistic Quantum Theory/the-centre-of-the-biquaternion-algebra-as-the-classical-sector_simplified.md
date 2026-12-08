@@ -22,8 +22,8 @@ Because $\mathsf M_2$ is an isomorphism of complex algebras, $\mathbb{B}$ is cen
 | property | statement |
 | --- | --- |
 | no dispersion, no state dependence | for Hermitian $\tilde Q_3=Q_te_t$ with $Q_t\in\mathbb{R}$: $\langle\tilde Q_3\rangle_{\tilde{Ϛ}_\Psi}=2\operatorname{Sc}(\tilde{Ϛ}_\Psi)Q_t=Q_t$ in every state, and the variance $2\operatorname{Sc}(\tilde{Ϛ}_\Psi(\tilde Q_3-Q_te_t)^2)=0$ |
-| frozen under every dynamics | $\frac{d}{dr_t^{\prime}}\tilde Q_3=\frac{1}{i\frac{h}{2\pi}}[\tilde H_\Psi,\tilde Q_3]=0$ for any Hermitian generator $\tilde H_\Psi$ |
-| where the parameters live | $\frac{h}{2\pi}$, $c$, masses and couplings enter as real multiples of the unit |
+| frozen under every dynamics | $\frac{d}{dr_t^{\prime}}\tilde Q_3=\frac{1}{i\frac{1}{2\pi}}[\tilde H_\Psi,\tilde Q_3]=0$ for any Hermitian generator $\tilde H_\Psi$ |
+| where the parameters live | $\frac{1}{2\pi}$, $c$, masses and couplings enter as real multiples of the unit |
 | the simplest commutative algebra | $Z(\mathbb{B})\cong\mathbb{C}\cong C(\{\ast\})$ under Gelfand duality, so its character space is a single point |
 
 A quantity whose expectation is the same in every state and whose uncertainty is zero is not a quantum observable in any operational sense but a parameter; the centre is exactly the set of such quantities, and it is the algebra of what is state-independent, dispersion-free, dynamically frozen and compatible with everything.

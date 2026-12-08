@@ -5,7 +5,7 @@
 
 **Claim.** The Proca field is $A_\imath=ru_\imath$ — a magnitude and a direction, hence a density and a velocity — so the spin-one fluid is the field's own parameterisation, and in it one term does two things: the mass term $\frac{\nu_m^2}{2}r^2$ removes the redundancy and supplies the Lorenz condition, which in these variables is the continuity equation $\sum_\imath\varepsilon_\imath\partial_\imath(ru_\imath)=0$.
 
-**Symbols:** $A_\imath$ the Proca potential; $r>0$ the magnitude (density); $u_\imath$ the direction (velocity) with $\sum_\imath\varepsilon_\imath u_\imath u_\imath=-1$; $\varepsilon_\imath$ the metric signs; $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ the field strength; $\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath$ the vorticity; $\nu_m=mc/h$ the mass wave number; $\Gamma$ a scalar shift; $a_\imath$ the acceleration.
+**Symbols:** $A_\imath$ the Proca potential; $r>0$ the magnitude (density); $u_\imath$ the direction (velocity) with $\sum_\imath\varepsilon_\imath u_\imath u_\imath=-1$; $\varepsilon_\imath$ the metric signs; $F_{\imath\jmath}=\partial_\imath A_\jmath-\partial_\jmath A_\imath$ the field strength; $\omega_{\imath\jmath}=\partial_\imath u_\jmath-\partial_\jmath u_\imath$ the vorticity; $\nu_m=mc$ the mass wave number; $\Gamma$ a scalar shift; $a_\imath$ the acceleration.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ Since $A=ru$, the field strength is $F_{\imath\jmath}=r\omega_{\imath\jmath}+(\p
 
 The Lagrangian, expanded with $u^2=-1$, has four terms: $\frac12[\sum_\imath(\partial_\imath r)^2-(\sum_\imath\varepsilon_\imath u_\imath\partial_\imath r)^2]-\frac{r^2}{4}\sum_{\imath,\jmath}\omega_{\imath\jmath}\omega_{\imath\jmath}$ plus a cross term and the mass — density gradient energy, vorticity energy, cross term, mass.
 
-The cross term is what makes the free acceleration law as short as the block's: $a_\imath=-\nabla_\imath\ln r-r^{-1}E_\imath$ has no quantum force, because the two pieces of $F$ are first derivatives and no second derivative of $r$ survives the variation. There is no $\frac{h}{2\pi}$ anywhere in the derivative terms; the only place the quantum of action appears is inside $\nu_m$ — so this fluid is not a Madelung fluid but a classical field read as a medium.
+The cross term is what makes the free acceleration law as short as the block's: $a_\imath=-\nabla_\imath\ln r-r^{-1}E_\imath$ has no quantum force, because the two pieces of $F$ are first derivatives and no second derivative of $r$ survives the variation. There is no $\frac{1}{2\pi}$ anywhere in the derivative terms; the only place the quantum of action appears is inside $\nu_m$ — so this fluid is not a Madelung fluid but a classical field read as a medium.
 
 ### 2. The two variations, and the one genuinely needed multiplier
 
@@ -65,4 +65,4 @@ The spin-one fluid is the Proca field read in its own variables, where the mass 
 
 - The conventions section in full, the detailed variation algebra for both variations, the rank-two vorticity argument and the rest-space projection, the fluid-chart-against-block comparison, the open questions, the summary, the notation table and the further reading.
 
-Kept: the claim; the symbol list; the field strength split with its two objects and the constant-density remark; the four-term Lagrangian and the cross term's role in the acceleration law; the absence of $\frac{h}{2\pi}$ and the Madelung contrast; the two variations and their results; the unit condition and the first-class multiplier; the divergence identity and the Lorenz condition's existence condition; the redundancy removal; continuity as integrability; the nonzero expansion; the charge argument; the stress and spin, including the mass term's two jobs and the sign remark; the adds and does-not-add list; the one-term-four-statements claim; and the pressure-versus-torque comparison.
+Kept: the claim; the symbol list; the field strength split with its two objects and the constant-density remark; the four-term Lagrangian and the cross term's role in the acceleration law; the absence of $\frac{1}{2\pi}$ and the Madelung contrast; the two variations and their results; the unit condition and the first-class multiplier; the divergence identity and the Lorenz condition's existence condition; the redundancy removal; continuity as integrability; the nonzero expansion; the charge argument; the stress and spin, including the mass term's two jobs and the sign remark; the adds and does-not-add list; the one-term-four-statements claim; and the pressure-versus-torque comparison.

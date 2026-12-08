@@ -1,5 +1,7 @@
 # __Audit and Repair: Biquaternion Universe Electrodynamics__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Internal note, not an article.** It is the review record and the repair ledger of the
 category *Biquaternion Universe Electrodynamics* in `physics.md` (seventeen slot subsections; forty-three articles as
 found, fifty-seven as left). The

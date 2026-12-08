@@ -1,5 +1,7 @@
 # __The Large-Coupling Corner Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -84,7 +86,7 @@ Four refusals, each a broken-phase object that a reader will look for.
 
 One place, and it is outside the phase's claim.
 
-The running hits a pole at $17\ \mathrm{GeV}$, four decades below the restructuring, as [the coupling article](../../../articles_physics/the-primordial-coupling.html) computes. That is where $\alpha_4$ would become large, and it is where the perturbative description ends. It lies below $M_{\mathrm{VR}}$, so it lies where the phase has already been replaced, and the coupling article says so rather than quoting a strong-coupling phenomenon as a prediction.
+The running hits a pole at $5.5549\times10^{-19}$, four decades below the restructuring, as [the coupling article](../../../articles_physics/the-primordial-coupling.html) computes. That is where $\alpha_4$ would become large, and it is where the perturbative description ends. It lies below $M_{\mathrm{VR}}$, so it lies where the phase has already been replaced, and the coupling article says so rather than quoting a strong-coupling phenomenon as a prediction.
 
 So the phase's large-coupling corner is empty in both directions. Above, the coupling is too small; below, the phase is not the description.
 
@@ -99,7 +101,7 @@ So the phase's large-coupling corner is empty in both directions. Above, the cou
 7. The stronger removal. Massless fermions make the chiral rotation exact, so $\theta_4$ is unobservable and not merely small.
 8. The condensate. $\langle\Xi\rangle=0$, so no order parameter is available.
 9. The $\eta'$ refusal. The Witten–Veneziano relation needs a condensate and a mass gap.
-10. The pole. $17\ \mathrm{GeV}$ is four decades below $M_{\mathrm{VR}}$ and outside the phase.
+10. The pole. $5.5549\times10^{-19}$ is four decades below $M_{\mathrm{VR}}$ and outside the phase.
 
 ## Summary
 
@@ -123,7 +125,7 @@ What the corner refuses is the whole broken-phase list: confinement, a chiral co
 ## Further Reading
 
 - [The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html). The same corner below $M_{\mathrm{VR}}$, where it is large and uncontrolled.
-- [The Primordial Coupling](../../../articles_physics/the-primordial-coupling.html). $b_0=\tfrac{34}{3}$, the running and the pole at $17\ \mathrm{GeV}$.
+- [The Primordial Coupling](../../../articles_physics/the-primordial-coupling.html). $b_0=\tfrac{34}{3}$, the running and the pole at $5.5549\times10^{-19}$.
 - [The $\mathrm{SU}(4)$ Instanton](../../../articles_physics/the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). The sectors, the moduli and the missing algebra invariant.
 - [The Eight Weyl Fields Above $M_{\mathrm{VR}}$](../../../articles_physics/the-eight-weyl-fields-above-m-c.html). Massless by assumption, which is why the angle rotates away.
 - [The Census Rule Above $M_{\mathrm{VR}}$](../../../articles_physics/the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates.html). Why $\theta_4$ is not among the eleven.

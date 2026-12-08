@@ -55,11 +55,11 @@ that is, under $G=\mathrm{U}(1)_{\mathrm{phase}}\times SU(2)_{\mathrm{spin}}$; t
 For a dilute gas in a uniform field the mean-field energy density of the condensate is, in the standard treatment,
 
 $$
-\boxed{\;\mathcal{E}=\frac{hc}{8\pi^{2}\nu_m}\lvert\vec\nabla_\Phi\tilde{Ξ}\rvert^2+Vn+\frac{c_0}{2}n^2+\frac{c_2}{2}n^2\,\lvert\langle\vec F\rangle\rvert^2
+\boxed{\;\mathcal{E}=\frac{c}{8\pi^{2}\nu_m}\lvert\vec\nabla_\Phi\tilde{Ξ}\rvert^2+Vn+\frac{c_0}{2}n^2+\frac{c_2}{2}n^2\,\lvert\langle\vec F\rangle\rvert^2
 +p\,\langle  F_z\rangle+q\,\langle  F_z^2\rangle\;},
 $$
 
-Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 with the spin-independent and spin-dependent contact couplings
 
@@ -120,7 +120,7 @@ $$
 \tilde F_{\imath}=\tilde S_{\Psi,k}^{(1)}+\tilde S_{\Psi,k}^{(2)},
 $$
 
-which act irreducibly on the triplet and annihilate the singlet, and whose restrictions reproduce the matrices $F_{\imath}$ above with matrix elements $\sqrt2\,\frac{h}{2\pi}$ in the standard normalisation. A condensate state is thus an element of $\mathbb{B}\otimes_\mathbb{C}\mathbb{B}$ of the form
+which act irreducibly on the triplet and annihilate the singlet, and whose restrictions reproduce the matrices $F_{\imath}$ above with matrix elements $\sqrt2\,\frac{1}{2\pi}$ in the standard normalisation. A condensate state is thus an element of $\mathbb{B}\otimes_\mathbb{C}\mathbb{B}$ of the form
 
 $$
 \rho=\tilde\Pi_{\mathrm{id,sym}}\,\rho\,\tilde\Pi_{\mathrm{id,sym}},\qquad \rho\ge0,\qquad \mathrm{Tr}\,\rho=1 ,

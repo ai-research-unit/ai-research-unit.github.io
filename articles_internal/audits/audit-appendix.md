@@ -1,5 +1,7 @@
 # __Audit: Appendix Bookkeeping — Where the Edit Leaks Into the Article__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Internal note, measured 2026-11-29, not an article.** It is not in a menu, it is not built, and it is not published: `articles_internal/` sits outside git and outside the site. The measurement is `python3 _reserve/py/audit-appendix.py`; it exits 1 when a published corpus holds a violation, so it can be run before a build.
 
 ## 1. The Rule

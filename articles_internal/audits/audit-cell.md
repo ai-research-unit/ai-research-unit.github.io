@@ -1,5 +1,7 @@
 # __Migration Cell: From the Cell Operator to the Corpus Gradient__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **A working instruction, proved on one article.** It tells an editor how to take one article that uses a cell operator — a product $L_aR_b$ of a left and a right multiplication — and rewrite every derivative in it as the corpus gradient, leaving one edited file and changing nothing else. The numbers in §6 and §8 are measured on the article it was first run on, *The Spectral Triple of the Algebra*, where the rewrite touched 183 lines of 555 and changed no verified number.
 
 *What the file is not.* It is not a licence to sweep the corpus. One article per run, one file edited, and every other site found is reported rather than repaired.

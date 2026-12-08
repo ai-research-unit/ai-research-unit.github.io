@@ -5,7 +5,7 @@
 
 **Claim.** The Dirac equation's pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$ is the Euler–Lagrange equation of one action whose kinetic terms are diagonal in the two parts and whose mass term is the only off-diagonal coupling, and its structural consequence is that the two-sided form of the same equation — the mass acting on the right — has no action of its own.
 
-**Symbols:** $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ one element of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$, $\vec e_\imath^2=-e_t$, $i$ central; $\mathrm{Sc}$ the coefficient of $e_t$; $*$ Hermitian conjugation; $\natural$ quaternion conjugation; $\nu_m=mc/h$; $\alpha,\beta$ central phase angles; $r_L,r_R$ the two residuals; $\mathcal{L}$ the Lagrangian density; $s_\imath$ the sign of the spatial derivative; $\vec v$ a fixed unit spatial direction.
+**Symbols:** $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ one element of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$, $\vec e_\imath^2=-e_t$, $i$ central; $\mathrm{Sc}$ the coefficient of $e_t$; $*$ Hermitian conjugation; $\natural$ quaternion conjugation; $\nu_m=mc$; $\alpha,\beta$ central phase angles; $r_L,r_R$ the two residuals; $\mathcal{L}$ the Lagrangian density; $s_\imath$ the sign of the spatial derivative; $\vec v$ a fixed unit spatial direction.
 
 A convention used throughout: $\tilde\Xi_L$ and $\tilde\Xi_R$ are not parts of definite value. A part of definite value is an element of a right ideal, and left multiplication by $\tilde\nabla_\Phi$ preserves the value, so the two sides of the equation could not agree.
 
@@ -13,13 +13,13 @@ A convention used throughout: $\tilde\Xi_L$ and $\tilde\Xi_R$ are not parts of d
 
 ### 1. The action, and why the real part is not a truncation
 
-$S=\frac{hc}{4\pi}\int d^4\varrho\,\mathrm{Re}\,\mathrm{Sc}[\tilde\Xi_L^{*}\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L)]$.
+$S=\frac{c}{4\pi}\int d^4\varrho\,\mathrm{Re}\,\mathrm{Sc}[\tilde\Xi_L^{*}\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L)]$.
 
 The two kinetic terms are diagonal in the parts and differ only in the sign of the spatial derivative — the left part carries $\tilde\nabla_\Phi^{\natural}$, the right part $\tilde\nabla_\Phi$ — and both reduce to $-i\partial_{r_t^{\prime}}$ in the homogeneous case. The mass term is the only term that couples the parts: a kinetic term couples a part to itself, a mass term couples one part to the other, which is why the massless theory has two independent symmetries and the massive theory one.
 
 Both gradients are self-adjoint for the Hermitian pairing: the temporal term is $e_t\partial_{R_t}=-i\partial_{r_t^{\prime}}$, left multiplication by an imaginary unit is antisymmetric for $\mathrm{Sc}(\cdot^{*}\cdot)$, and $\partial_{r_t^{\prime}}$ is anti-Hermitian, so the two signs cancel and $\int\mathrm{Sc}[\tilde\Xi^{*}\tilde\nabla_\Phi\tilde\Xi]=\int\mathrm{Sc}[\tilde\Xi^{*}\tilde\nabla_\Phi^{\natural}\tilde\Xi]$ up to a boundary term, each side real up to one. The $i$ inside the material time is the whole mechanism: it makes the temporal term self-adjoint without disturbing the spatial ones. Hence the imaginary part of the bracket is a total divergence, the real part carries the whole content, and nothing is lost by writing $\mathrm{Re}$.
 
-The constant $\frac{h}{2\pi}c$ multiplies the whole action and cancels in the variation, so residuals do not carry it while the currents carry one power of it.
+The constant $\frac{1}{2\pi}c$ multiplies the whole action and cancels in the variation, so residuals do not carry it while the currents carry one power of it.
 
 ### 2. The two settings: massless has two phases, massive has one
 
@@ -27,13 +27,13 @@ At $\nu_m=0$ the action has two independent phase symmetries, $\tilde\Xi_L\mapst
 
 ### 3. The variation gives the pair, and the count is eight and not sixteen
 
-Varying both parts and taking the real part gives $\delta S=\frac{h}{2\pi}c\,\mathrm{Re}\int d^4\varrho[\mathrm{Sc}(\delta\tilde\Xi_L^{*}r_L)+\mathrm{Sc}(\delta\tilde\Xi_R^{*}r_R)]$ with $r_L=(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L-2\pi\nu_m\tilde\Xi_R$ and $r_R=\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\tilde\Xi_L$.
+Varying both parts and taking the real part gives $\delta S=\frac{1}{2\pi}c\,\mathrm{Re}\int d^4\varrho[\mathrm{Sc}(\delta\tilde\Xi_L^{*}r_L)+\mathrm{Sc}(\delta\tilde\Xi_R^{*}r_R)]$ with $r_L=(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L-2\pi\nu_m\tilde\Xi_R$ and $r_R=\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\tilde\Xi_L$.
 
 Each residual is an element of $\mathbb{B}$ with eight real components, so the pair is sixteen real equations on sixteen real unknowns — the parent's count, and not an overdetermined system. The pairing $\mathrm{Re}\,\mathrm{Sc}(\delta\tilde\Xi^{*}\cdot)$ is non-degenerate on the eight real directions, so stationarity for every variation is exactly $r_L=r_R=0$, and no boundary term appears. At $\nu_m=0$ the residuals decouple into two independent one-sided equations, and the action becomes a sum of two independent functionals.
 
 ### 4. The constraints: a first-order pair, and the mass does not change the count
 
-The density carries one time derivative, so the momenta are not new variables: differentiating with respect to the two rates gives the two momenta as the halves' own adjoints multiplied by $\frac{hc}{4\pi}$, with the sign carried by $\tilde\nabla_\Phi$. The pair is second class: the bracket between the constraints does not vanish, because the two halves are conjugate to each other on the element's eight real coordinates, and a non-vanishing bracket is the definition of second class.
+The density carries one time derivative, so the momenta are not new variables: differentiating with respect to the two rates gives the two momenta as the halves' own adjoints multiplied by $\frac{c}{4\pi}$, with the sign carried by $\tilde\nabla_\Phi$. The pair is second class: the bracket between the constraints does not vanish, because the two halves are conjugate to each other on the element's eight real coordinates, and a non-vanishing bracket is the definition of second class.
 
 The mass term is off-diagonal and adds nothing to the count: every other term pairs a half with its own derivative, while the mass pairs the two halves and carries no derivative, and a term without a derivative changes the equations and leaves the constraint structure alone. The article does not compute the Dirac bracket and nothing depends on one; what it states is that there are two primary constraints, second class, one per half, and that the split into halves is imposed by the first-order form rather than chosen.
 
@@ -69,4 +69,4 @@ The Dirac pair follows from one element-form action with diagonal kinetic terms 
 
 - The conventions section beyond the symbols listed, the aside on the count of the pair, the open questions, the summary, the notation table and the further reading.
 
-Kept: the claim; the symbol list; the definite-value convention; the action in full; the diagonal/off-diagonal reading; the self-adjointness argument with its boundary terms and the role of the $i$; the constant $\frac{h}{2\pi}c$; both phase settings with the chiral caution; the variation with both residuals and the sixteen-equation count; the non-degeneracy of the pairing; the massless decoupling; the momentum and second-class statements; the mass term's non-effect on the count; the no-Dirac-bracket qualifier; the two-sided display and its composition reading with the range of the argument and the price of the value-reading; both currents with the polar values $\rho\gamma$ and $\rho\gamma v_\imath/c$; the spatial-component limitation; the stress tensor and energy; the absent spin current; and the adds/relabels ledger.
+Kept: the claim; the symbol list; the definite-value convention; the action in full; the diagonal/off-diagonal reading; the self-adjointness argument with its boundary terms and the role of the $i$; the constant $\frac{1}{2\pi}c$; both phase settings with the chiral caution; the variation with both residuals and the sixteen-equation count; the non-degeneracy of the pairing; the massless decoupling; the momentum and second-class statements; the mass term's non-effect on the count; the no-Dirac-bracket qualifier; the two-sided display and its composition reading with the range of the argument and the price of the value-reading; both currents with the polar values $\rho\gamma$ and $\rho\gamma v_\imath/c$; the spatial-component limitation; the stress tensor and energy; the absent spin current; and the adds/relabels ledger.

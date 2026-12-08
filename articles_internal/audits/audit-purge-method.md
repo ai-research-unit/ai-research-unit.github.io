@@ -1,5 +1,7 @@
 # __Audit: The Purge Method, Written Down So It Can Be Run Again__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Method record, and executed three times.** This is the procedure that removed the word *gauge* from `articles_physics`, `physics.md` and `articles_internal`: 1 146 tokens in 287 physics articles, 210 in the physics menu, 703 in the internal notes. It left 150 protected tokens in physics and 7 in the internal notes outside `audits/`. A third run then took the maths corpus from 1 364 tokens in 158 articles to 184 in 34, and it is recorded in §13 because it forced one change of vocabulary and one change of scope. Nothing here is proposed. Every number is measured.
 
 *What the file is for.* It states the seven stages, the four ordered rule lists, the protection set, and the battery of checks, in the order they must run, so that the same invariants can be verified again and the next word can be moved with the same method.

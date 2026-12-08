@@ -1,5 +1,7 @@
 # __Applied Migration: the Fluid Block Now Says "Fluid Physics"__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **APPLIED, 2026-11-27.** Baseline `dc73e8ae7`; the change is commit **`7549cb8b2`**, made by the repository's own commit process. The deploy folder was rebuilt in the same pass. Two old URLs are dead (§9).
 
 *What this file is for.* What changed, how it was done, and how to recheck it. It is written so the work can be repeated on a different term, and so the new vocabulary cannot drift back unnoticed.

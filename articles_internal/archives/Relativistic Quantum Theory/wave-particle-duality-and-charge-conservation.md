@@ -293,7 +293,7 @@ The counts close. The rank and the cokernel dimension add to four at every point
 | $\tilde J_\Phi$ | the four-current $ic\rho\,e_t+\vec J$ |
 | $\tilde\Upsilon_{\Phi}$ | the wave-number element $i\,\nu_t^{\prime}e_t+\vec\nu_{\Phi}$ |
 | $\tilde\Upsilon_{\Phi}^{\natural}$ | its quaternion conjugate $i\,\nu_t^{\prime}e_t-\vec\nu_{\Phi}$ |
-| $\nu_t^{\prime}$ | the energy wave number, $\frac{2\pi E}{h\,c}=\omega/c$ |
+| $\nu_t^{\prime}$ | the energy wave number, $\frac{2\pi E}{c}=\omega/c$ |
 | $\nu_{\Phi}$ | the modulus of the momentum wave number |
 | $\vec u_\Phi$ | the unit propagation direction, $\vec\nu_\Phi/\nu_{\Phi}$ |
 | $\mathbb{B}_V$, $\mathbb{B}$ | the domain and codomain of $L_{2\pi i\tilde\Upsilon_\Phi}$, of complex dimensions three and four |

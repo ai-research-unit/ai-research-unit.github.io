@@ -32,10 +32,10 @@ $$
 \qquad
 (\tilde\nabla_\Phi)^{\natural}e^{-i\theta_{\mathrm{pwp}}}=2\pi i\tilde\Upsilon_\Phi^{\natural}e^{-i\theta_{\mathrm{pwp}}},
 \qquad
-\theta_{\mathrm{pwp}}=\frac{p\cdot x}{h},
+\theta_{\mathrm{pwp}}=p\cdot x,
 $$
 
-with $\tilde\Upsilon_\Phi=\frac{\tilde P_\Phi}{h}=i\nu_t'e_t+\vec\nu_\Phi$ and $2\pi\nu_t'=\omega/c$. The four sector statements used below are $\tilde\Upsilon_\Phi\in\mathbb{B}_\Phi$ and anti-Hermitian, $2\pi i\tilde\Upsilon_\Phi\in\mathbb{B}_\Psi$ and Hermitian, $\nu_me_t\in\mathbb{B}_\Psi$ and Hermitian, and $\frac{2\pi iS}{h}\in\mathbb{B}_\Phi$ and anti-Hermitian. The transform's constant and the sign of its exponent depend on the convention, and no statement below depends on either.
+with $\tilde\Upsilon_\Phi=\tilde P_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ and $2\pi\nu_t'=\omega/c$. The four sector statements used below are $\tilde\Upsilon_\Phi\in\mathbb{B}_\Phi$ and anti-Hermitian, $2\pi i\tilde\Upsilon_\Phi\in\mathbb{B}_\Psi$ and Hermitian, $\nu_me_t\in\mathbb{B}_\Psi$ and Hermitian, and $2\pi iS\in\mathbb{B}_\Phi$ and anti-Hermitian. The transform's constant and the sign of its exponent depend on the convention, and no statement below depends on either.
 
 ## The Operator's Symbol
 

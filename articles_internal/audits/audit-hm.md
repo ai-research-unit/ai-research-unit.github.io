@@ -1,5 +1,7 @@
 # __Migration $hm$, Executed: The Planck Constant and the Mass on Opposite Sides of a Fraction__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **A record, not a plan.** The migration was executed on 2026-11-23 on the author's instruction "launch the migration". An earlier draft proposed the circulation family only and refused the kinetic and magneton families; that decision is withdrawn. The target is now $\nu_m$ for every fraction in which $h$ and $m$ stand on opposite sides. Measured on `articles_physics`: 678 `.md` files, 177 391 math spans.
 
 *What this file is for.* A reader who wants to know what was changed, what was deliberately left, and what a second pass would cost. It is also the checklist for anyone who touches the same fractions again.

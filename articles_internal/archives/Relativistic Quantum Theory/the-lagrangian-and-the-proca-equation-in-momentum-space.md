@@ -234,7 +234,7 @@ The form degenerates exactly where the symbol is singular and where the propagat
 | --- | --- |
 | $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wave number; $2\pi\nu_t'=\omega/c$ |
 | $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ | The interval in wave numbers |
-| $\nu_m=\frac{mc}{h}$ | The mass wave number |
+| $\nu_m=mc$ | The mass wave number |
 | $[kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a$ | The Lorenz form of the amplitude; the parent's $S$ up to $-i$ |
 | $\mathcal{Q}(A)=\tfrac12\{[kA]^{2}-(k^{2}-4\pi^{2}\nu_m^{2})A\!\cdot\!A\}$ | The momentum-space quadratic form |
 | $\partial\mathcal{Q}/\partial A=-\digamma_{\mathrm{frm}}\,\sigma A$ | The stationarity; the Proca symbol's vanishing |

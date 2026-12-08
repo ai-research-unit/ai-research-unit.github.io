@@ -9,11 +9,11 @@ The companion articles *Larmor Precession and the Classical Magnetic Moment in B
 
 The subject is set up to separate two questions that are easily confused. The first is the *absolute* normalization of the moment, which is fixed by the definition $\vec\mu = \tfrac{1}{2}\int\vec r\times\vec j\,d^3r$ together with the charge and mass of the carrier, and which is the content of the convective theorem below: a rigid rotor whose charge and mass densities are proportional has $\gamma = ϙ/2m$, that is $g = 1$. The second is the *relative* factor between the convective and the intrinsic cases, and it is this factor, equal to two, that the article derives. The derivation is a statement about the representations in which the two couplings of one charged configuration are carried: the electromagnetic coupling is the phase of the central $\mathrm{U}(1)$ and acts with weight one, while the angular momentum couples to the rotation and acts with weight one half on an intrinsic spin and weight one on an orbital vector. The gyromagnetic ratio is the ratio of the two weights, and the ratio is two.
 
-The article is careful about what is derived and what is imported. The value $g=2$ is **fixed as a ratio** by the algebra, and this is what the two companion articles presuppose. The *magnitude* of the moment — one Bohr magneton $\mu_B = ec\dfrac{1}{4\pi\nu_{m_e}}$ for the electron spin — is not fixed by the classical algebra, which has no $\frac{h}{2\pi}$; it is imported from the quantum normalization. The dynamical derivation of the coefficient $1/2m$ from the relativistic Dirac equation is likewise standard and is cited, not reproduced: it is a result of the companion articles *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit* and *The Electron in Biquaternionic Form*, which obtain $g=2$ by eliminating the small component. The two accounts agree, and they agree because they compute the same double-cover factor: the relativistic one dynamically, the non-relativistic one algebraically.
+The article is careful about what is derived and what is imported. The value $g=2$ is **fixed as a ratio** by the algebra, and this is what the two companion articles presuppose. The *magnitude* of the moment — one Bohr magneton $\mu_B = ec\dfrac{1}{4\pi\nu_{m_e}}$ for the electron spin — is not fixed by the classical algebra, which has no $\frac{1}{2\pi}$; it is imported from the quantum normalization. The dynamical derivation of the coefficient $1/2m$ from the relativistic Dirac equation is likewise standard and is cited, not reproduced: it is a result of the companion articles *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit* and *The Electron in Biquaternionic Form*, which obtain $g=2$ by eliminating the small component. The two accounts agree, and they agree because they compute the same double-cover factor: the relativistic one dynamically, the non-relativistic one algebraically.
 
-Here $1/(2\pi\nu_{m_e})=\frac{h}{2\pi m_ec}$ is the electron mass length.
+Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_ec}$ is the electron mass length.
 
-The conventions are those of the foundational articles and of the two companion articles of this subcategory. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with quaternion basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$, $\vec e_{\imath}^2 = -e_t$, $\vec e_{\imath} \vec e_{\jmath}=\epsilon_{\imath\jmath k}\vec e_{\imath}$ for ${\imath}\neq\jmath$, and central imaginary $i$. The material sector is the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, the informational sector the Hermitian subspace $\mathbb{B}_{\Psi}$, and $\mathbb{B}_{H}$ is the real-quaternion subspace of the rotation rotors. The magnetic moment and the angular momentum are material axial vectors, $\vec\mu = \sum_{\imath\in\{x,y,z\}} \mu_{\imath}\vec e_{\imath}$ and $\vec S = \sum_{\imath\in\{x,y,z\}} S_{\imath}\vec e_{\imath}$ in $\mathbb{B}_{H}$; the intrinsic spin observable is the $\mathbb{B}_{\Psi}$ element $\tilde{S}_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$.
+The conventions are those of the foundational articles and of the two companion articles of this subcategory. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with quaternion basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$, $\vec e_{\imath}^2 = -e_t$, $\vec e_{\imath} \vec e_{\jmath}=\epsilon_{\imath\jmath k}\vec e_{\imath}$ for ${\imath}\neq\jmath$, and central imaginary $i$. The material sector is the anti-Hermitian subspace $\mathbb{B}_{\Phi}$, the informational sector the Hermitian subspace $\mathbb{B}_{\Psi}$, and $\mathbb{B}_{H}$ is the real-quaternion subspace of the rotation rotors. The magnetic moment and the angular momentum are material axial vectors, $\vec\mu = \sum_{\imath\in\{x,y,z\}} \mu_{\imath}\vec e_{\imath}$ and $\vec S = \sum_{\imath\in\{x,y,z\}} S_{\imath}\vec e_{\imath}$ in $\mathbb{B}_{H}$; the intrinsic spin observable is the $\mathbb{B}_{\Psi}$ element $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$.
 
 ## The Gyromagnetic Factor
 
@@ -164,12 +164,12 @@ $$
 A rotation through the angle $\theta$ about $\vec u$ is the exponential $\tilde u = \exp(\tfrac{\theta}{2}\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath}) = \exp(-\theta\,\vec u_{\imath} g_{\imath})$, in which the coefficient of the rotation generator $\tfrac{1}{2}\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath}$ is $\theta/2$ while the *rotation angle* is $\theta$. The observable intrinsic angular momentum is obtained from the generator by the same central $i$ that exchanges the sectors,
 
 $$
-\tilde{S}_{\Psi,k} = -\,i\,\frac{h}{2\pi}\,g_{\imath}=\frac{h}{4\pi}\,i \vec e_{\imath} \in  \mathbb{B}_{\Psi} ,
+\tilde{S}_{\Psi,k} = -\,i\,\frac{1}{2\pi}\,g_{\imath}=\frac{1}{4\pi}\,i \vec e_{\imath} \in  \mathbb{B}_{\Psi} ,
 \qquad
-[\,\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}\,] =i\,\frac{h}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,k},
+[\,\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}\,] =i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,k},
 $$
 
-and its eigenvalues are $\pm\frac{h}{4\pi}$. The half in the angular-momentum generator $g_{\imath} = -\tfrac{1}{2}\vec e_{\imath}$ is the half-integer weight of the spin; the same half is the reason the intrinsic angular momentum of a spin comes in units of $\frac{h}{4\pi}$ and not $\frac{h}{2\pi}$.
+and its eigenvalues are $\pm\frac{1}{4\pi}$. The half in the angular-momentum generator $g_{\imath} = -\tfrac{1}{2}\vec e_{\imath}$ is the half-integer weight of the spin; the same half is the reason the intrinsic angular momentum of a spin comes in units of $\frac{1}{4\pi}$ and not $\frac{1}{2\pi}$.
 
 ### The Double Cover of the Rotor
 
@@ -214,31 +214,31 @@ The factor two is therefore not a dynamical coincidence of a particular distribu
 
 ### The Intrinsic Coupling
 
-The same factor appears in the coupling of the intrinsic moment to the field. With the spin observable $\tilde{S}_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$ and the magnetic induction $\vec B = \sum_{\imath\in\{x,y,z\}} B_{\imath}\vec e_{\imath}$, the spin–field coupling is
+The same factor appears in the coupling of the intrinsic moment to the field. With the spin observable $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$ and the magnetic induction $\vec B = \sum_{\imath\in\{x,y,z\}} B_{\imath}\vec e_{\imath}$, the spin–field coupling is
 
 $$
-\tilde{S}_{\Psi,k}B_{\imath} =\frac{h}{4\pi}\,i\vec B \in  \mathbb{B}_{\Psi} ,
+\tilde{S}_{\Psi,k}B_{\imath} =\frac{1}{4\pi}\,i\vec B \in  \mathbb{B}_{\Psi} ,
 $$
 
 the Hermitian element that the companion article on the Dirac non-relativistic limit identifies with the Pauli spin term $-\tfrac{ϙ c/\nu_m}{2}\boldsymbol{\sigma}\cdot\vec B$. Writing it as $-\vec\mu\cdot\vec B$ with $\vec\mu = (ϙ/m)\vec S$ gives the intrinsic gyromagnetic ratio $ϙ/m$, and the factor two relative to the convective ratio $ϙ/2m$ is the same half-weight of the spin: the field couples to the full vector slot $i\vec e_{\imath}$ with weight one, while the angular momentum of the spin is generated through the half-unit $g_{\imath} = -\tfrac{1}{2}\vec e_{\imath}$. The mismatch of the whole against the half is the factor two.
 
 ### Why the Ratio, and Not the Scale
 
-It is worth stating precisely what this argument does and does not fix. It fixes the *ratio* $\mu/S$ and therefore the dimensionless factor $g$, because both quantities are carried by the same algebra and their weights are algebraically determined. It does not fix the *scale* of the moment, because the proportionality constant between the angular momentum and the numerical value of the moment involves $\frac{h}{2\pi}$ and the mass, and neither is an algebraic quantity. The algebra supplies the factor two, not the Bohr magneton $\mu_B = ec\dfrac{1}{4\pi\nu_{m_e}}$; the scale is the imported quantum normalization. The distinction is the same one that the companion article *The Electron in Biquaternionic Form* draws for the electron: the framework forces the representation content and the tree-level factor $g=2$, and it inserts the mass, the charge, and the unit $\frac{h}{2\pi}$.
+It is worth stating precisely what this argument does and does not fix. It fixes the *ratio* $\mu/S$ and therefore the dimensionless factor $g$, because both quantities are carried by the same algebra and their weights are algebraically determined. It does not fix the *scale* of the moment, because the proportionality constant between the angular momentum and the numerical value of the moment involves $\frac{1}{2\pi}$ and the mass, and neither is an algebraic quantity. The algebra supplies the factor two, not the Bohr magneton $\mu_B = ec\dfrac{1}{4\pi\nu_{m_e}}$; the scale is the imported quantum normalization. The distinction is the same one that the companion article *The Electron in Biquaternionic Form* draws for the electron: the framework forces the representation content and the tree-level factor $g=2$, and it inserts the mass, the charge, and the unit $\frac{1}{2\pi}$.
 
 ## Consistency Checks
 
 ### The Commutator Algebra
 
-The factor two is visible in the commutation relations, and this is the sharpest algebraic check. With the generator $g_{\imath} = -\tfrac{1}{2}\vec e_{\imath}$ and the observable $\tilde{S}_{\Psi,k} = -i\,\frac{h}{2\pi}\,g_{\imath}$,
+The factor two is visible in the commutation relations, and this is the sharpest algebraic check. With the generator $g_{\imath} = -\tfrac{1}{2}\vec e_{\imath}$ and the observable $\tilde{S}_{\Psi,k} = -i\,\frac{1}{2\pi}\,g_{\imath}$,
 
 $$
 [\,g_i,g_j\,] = -\,\epsilon_{\imath\jmath\ell}\,g_{\imath},
 \qquad
-[\,\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}\,] =i\,\frac{h}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,k},
+[\,\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}\,] =i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,k},
 $$
 
-which are the same relation transported across the sector exchange. The numerical check is immediate: in the quaternion basis $\vec e_{\imath} \vec e_{\jmath}=\epsilon_{\imath\jmath k}\vec e_{\imath}$ for ${\imath}\neq\jmath$, so $[g_{\imath},g_{\jmath}] = \tfrac{1}{4}[\vec e_{\imath},\vec e_{\jmath}] = \tfrac{1}{2}\epsilon_{\imath\jmath k}\vec e_{\imath} = -\epsilon_{\imath\jmath k}g_{\imath}$, and the multiplication by $-i\,\frac{h}{2\pi}$ converts the structure constant $-\epsilon_{\imath\jmath\ell}$ into the $i\,\frac{h}{2\pi}\,\epsilon_{\imath\jmath\ell}$ of the spin algebra. The structure constants agree, and their sign and magnitude are precisely what the half-unit produces; a full-unit generator would have given a commutator twice as large and an angular momentum in units of $\frac{h}{2\pi}$ rather than $\frac{h}{4\pi}$.
+which are the same relation transported across the sector exchange. The numerical check is immediate: in the quaternion basis $\vec e_{\imath} \vec e_{\jmath}=\epsilon_{\imath\jmath k}\vec e_{\imath}$ for ${\imath}\neq\jmath$, so $[g_{\imath},g_{\jmath}] = \tfrac{1}{4}[\vec e_{\imath},\vec e_{\jmath}] = \tfrac{1}{2}\epsilon_{\imath\jmath k}\vec e_{\imath} = -\epsilon_{\imath\jmath k}g_{\imath}$, and the multiplication by $-i\,\frac{1}{2\pi}$ converts the structure constant $-\epsilon_{\imath\jmath\ell}$ into the $i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}$ of the spin algebra. The structure constants agree, and their sign and magnitude are precisely what the half-unit produces; a full-unit generator would have given a commutator twice as large and an angular momentum in units of $\frac{1}{2\pi}$ rather than $\frac{1}{4\pi}$.
 
 ### The Landé Vector Model
 
@@ -255,12 +255,12 @@ For a pure orbital state, $s=0$ and $s_{\mathrm{tot}}=l$, the fraction vanishes 
 The dynamical derivation of the same number is standard and is the tree-level result of the Dirac equation. Carrying the biquaternion Dirac equation to the non-relativistic regime and eliminating the small component leaves the Pauli equation with the spin term
 
 $$
--\frac{h\,ϙ}{4\pi \,m}\,\boldsymbol{\sigma}\cdot\vec B
+-\frac{ϙ}{4\pi \,m}\,\boldsymbol{\sigma}\cdot\vec B
 \;\longleftrightarrow\;
--\frac{h\,ϙ}{4\pi \,m}\,i\vec B \in \mathbb{B}_{\Psi} ,
+-\frac{ϙ}{4\pi \,m}\,i\vec B \in \mathbb{B}_{\Psi} ,
 $$
 
-Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 whose comparison with $-\vec\mu\cdot\vec B$ gives $\vec\mu = (ϙ/m)\vec S$ and hence $g=2$. The coefficient $1/2m$ is produced by the elimination and is not inserted. The computation is performed in the companion articles *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit* and *The Electron in Biquaternionic Form*, and it is the standard Dirac result; it is cited here as the standard dynamical account, not rederived.
 
@@ -298,7 +298,7 @@ g_{\imath} = -\frac{1}{2}\,\vec e_{\imath},
 [\,g_i,g_j\,] = -\epsilon_{\imath\jmath\ell}\,g_{\imath},
 $$
 
-with observable $\tilde{S}_{\Psi,k} = -i\,\frac{h}{2\pi}\,g_{\imath}=\frac{h}{4\pi}i\vec e_{\imath}$, and the rotation rotor $\tilde u = \exp(\tfrac{\theta}{2}\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath})$ is a double cover, $\tilde u(\theta+2\pi) = -\tilde u(\theta)$. A material vector transforms with weight one under the rotation and returns after $2\pi$; an intrinsic state transforms with weight one half and returns only after $4\pi$. The electromagnetic coupling is the central $\mathrm{U}(1)$ phase and acts with weight one on both. The gyromagnetic ratio is the ratio of the two weights,
+with observable $\tilde{S}_{\Psi,k} = -i\,\frac{1}{2\pi}\,g_{\imath}=\frac{1}{4\pi}i\vec e_{\imath}$, and the rotation rotor $\tilde u = \exp(\tfrac{\theta}{2}\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath})$ is a double cover, $\tilde u(\theta+2\pi) = -\tilde u(\theta)$. A material vector transforms with weight one under the rotation and returns after $2\pi$; an intrinsic state transforms with weight one half and returns only after $4\pi$. The electromagnetic coupling is the central $\mathrm{U}(1)$ phase and acts with weight one on both. The gyromagnetic ratio is the ratio of the two weights,
 
 $$
 \frac{\mu}{S} = \frac{ϙ}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\rm rot}},
@@ -326,9 +326,9 @@ The factor two is thus the double-cover factor of the biquaternion rotor, an alg
 | $\rho_c$, $\rho_m$ | Charge and mass densities |
 | $\tfrac{1}{2}\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath}$ | Rotation generator; the rotor $\tilde u$ is its exponential |
 | $g_{\imath} = -\tfrac{1}{2}\vec e_{\imath}$ | Intrinsic angular-momentum generator (half-unit) |
-| $\tilde{S}_{\Psi,k} = -i\,\frac{h}{2\pi}\,g_{\imath}=\frac{h}{4\pi}i\vec e_{\imath}$ | Spin observable in $\mathbb{B}_{\Psi}$ |
+| $\tilde{S}_{\Psi,k} = -i\,\frac{1}{2\pi}\,g_{\imath}=\frac{1}{4\pi}i\vec e_{\imath}$ | Spin observable in $\mathbb{B}_{\Psi}$ |
 | $[g_i,g_j] = -\epsilon_{\imath\jmath\ell}g_{\imath}$ | Generator algebra |
-| $[\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}] =i\,\frac{h}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,k}$ | Spin algebra |
+| $[\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}] =i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,k}$ | Spin algebra |
 | $\tilde u(\theta,\vec u) = \cos\tfrac{\theta}{2}e_t + \sin\tfrac{\theta}{2}\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath}$ | Rotation rotor (unit real quaternion) |
 | $\tilde u(\theta+2\pi) = -\tilde u(\theta)$ | Double cover |
 | $w_{\mathrm{U}(1)}$, $w_{\rm rot}$ | Central phase weight (one); rotation weight (one or one half) |

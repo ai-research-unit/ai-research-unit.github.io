@@ -1,5 +1,7 @@
 # __Classical Relativity: The Corner with No Quanta__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="classical-relativity-the-corner-with-no-quanta_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -20,7 +22,7 @@ Why this corner is the one usually called "classical". It is the corner in which
 The corner's Lagrangian is the general display with nothing removed, and that is the result rather than an omission. Write the general expression as its tree value plus its loop corrections, then set the second term to zero:
 
 $$
-\mathcal L=\underbrace{\mathcal L^{(4)}}_{\text{the census}}+\sum_{n\ge1}\left(\frac{h}{2\pi}\right)^{n}\mathcal L_n
+\mathcal L=\underbrace{\mathcal L^{(4)}}_{\text{the census}}+\sum_{n\ge1}\left(\frac{1}{2\pi}\right)^{n}\mathcal L_n
 \;\xrightarrow{\ h\to0\ }\;
 \mathcal L_{\mathrm{class}}=\mathcal L^{(4)} .
 $$
@@ -53,7 +55,7 @@ $$
 -\sum_f\frac{m_f}{v}\bar{\tilde\Xi}_f\tilde\Xi_f .
 $$
 
-The last line is a nonlinear Klein–Gordon equation, and its nonlinearity is the difference between this corner and the free one. Every term on its right is a surviving row, and the $\frac{h}{2\pi}$ limit does not touch any of them.
+The last line is a nonlinear Klein–Gordon equation, and its nonlinearity is the difference between this corner and the free one. Every term on its right is a surviving row, and the $\frac{1}{2\pi}$ limit does not touch any of them.
 
 ## The Arrow, Sector by Sector
 
@@ -61,7 +63,7 @@ The arrow has three branches, and each starts at a row of the eight lines.
 
 ### The gauge sector is already classical
 
-The curvature rows are classical actions. $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ is a function of $c$-number fields, and varying it gives the Yang–Mills equation $\sum_{\mu}\varepsilon_{\mu}D_{\mu}G_{a,\mu\nu}=j_{a,\nu}$ with no reference to $\frac{h}{2\pi}$. What the limit removes is not the equation but its corrections: the vacuum polarisation, the running of $g_s$, the $\mathrm{U}(1)$ anomaly, and the loop-induced vertices.
+The curvature rows are classical actions. $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}G_{a,\mu\nu}G_{a,\mu\nu}$ is a function of $c$-number fields, and varying it gives the Yang–Mills equation $\sum_{\mu}\varepsilon_{\mu}D_{\mu}G_{a,\mu\nu}=j_{a,\nu}$ with no reference to $\frac{1}{2\pi}$. What the limit removes is not the equation but its corrections: the vacuum polarisation, the running of $g_s$, the $\mathrm{U}(1)$ anomaly, and the loop-induced vertices.
 
 The massive vectors keep their Proca form. $-\tfrac14\sum_{a}\sum_{\mu}\varepsilon_{\mu}\sum_{\nu}\varepsilon_{\nu}W_{a,\mu\nu}W_{a,\mu\nu}+M_W^2\sum_{\mu}\varepsilon_{\mu}W_{+,\mu}W_{-,\mu}$ is the Proca Lagrangian, and its equation is $\sum_{\mu}\varepsilon_{\mu}\partial_{\mu}W_{\mu\nu}+M_W^2W_{\nu}=j_{\nu}$, hence $\sum_{\nu}\varepsilon_{\nu}\partial_{\nu}W_{\nu}=0$: four degrees of freedom, three of them physical. The mass term is a row of the list and it is not removed here, which is the statement that this corner is not the symmetric phase.
 
@@ -69,7 +71,7 @@ The massive vectors keep their Proca form. $-\tfrac14\sum_{a}\sum_{\mu}\varepsil
 
 ### The scalar sector becomes Hamilton–Jacobi
 
-The amplitude and the phase. For a complex scalar, writing $\Xi=\sqrt\rho\,e^{iS\frac{2\pi}{h}}$ and separating real and imaginary parts of the Klein–Gordon equation gives two equations: the continuity equation $\partial_\mu(\rho\,\partial_\mu S)=0$ and the Hamilton–Jacobi equation $(\partial S)^2=m^2$ with a quantum potential $-\frac{h^{2}}{4\pi^{2}}\Box\sqrt\rho/\sqrt\rho$. Send $h\to0$ and the quantum potential vanishes, leaving exactly Hamilton–Jacobi.
+The amplitude and the phase. For a complex scalar, writing $\Xi=\sqrt\rho\,e^{iS2\pi}$ and separating real and imaginary parts of the Klein–Gordon equation gives two equations: the continuity equation $\partial_\mu(\rho\,\partial_\mu S)=0$ and the Hamilton–Jacobi equation $(\partial S)^2=m^2$ with a quantum potential $-\frac{1}{4\pi^{2}}\Box\sqrt\rho/\sqrt\rho$. Send $h\to0$ and the quantum potential vanishes, leaving exactly Hamilton–Jacobi.
 
 In this category the scalar is real. The single $h$ has no phase, so the branch above does not run through the $h$ row: the real scalar's classical equation is $\Box h+V'(h)=0$, a nonlinear Klein–Gordon equation with the cubic and quartic self-couplings. The Hamilton–Jacobi reading is a statement about the *complex* scalar, and in the corpus it belongs to [The Reverse Madelung Map](../../../articles_physics/the-reverse-madelung-map-fluid-to-nonlinear-wave.html) and to the fluid articles. Stating this instead of pretending otherwise is the first requirement of [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) applied to the article itself.
 
@@ -104,11 +106,11 @@ Five failures, in descending order of size.
 
 **No anomalous magnetic moment.** $a_e=0$ against $1.1597\times10^{-3}$ measured. The relative error is $1.2\times10^{-3}$, which is $\alpha/2\pi$, and it is the corner's headline number.
 
-**No running.** The couplings are constants here. A process at $100\ \mathrm{GeV}$ and the same process at $1\ \mathrm{GeV}$ are computed with the same $\alpha_s$, and the difference between them is a loop effect that the corner does not have. The error is $\alpha_s\log(Q_1/Q_2)/\pi$, which at a decade is about $9\%$ in $\alpha_s$ — an order of magnitude worse than the nominal $\alpha_s/\pi$.
+**No running.** The couplings are constants here. A process at $3.2676\times10^{-18}$ and the same process at $3.2676\times10^{-20}$ are computed with the same $\alpha_s$, and the difference between them is a loop effect that the corner does not have. The error is $\alpha_s\log(Q_1/Q_2)/\pi$, which at a decade is about $9\%$ in $\alpha_s$ — an order of magnitude worse than the nominal $\alpha_s/\pi$.
 
 **No $h\to\gamma\gamma$.** The decay is a loop process and the corner gives exactly zero for it, against a measured branching fraction of about $2.3\times10^{-3}$. This is the cleanest example in the section of a corner that is not merely imprecise but structurally silent: no order of the corner's own expansion produces the vertex.
 
-**No Lamb shift.** The degeneracy of $2s_{1/2}$ and $2p_{1/2}$ is exact in the corner, and the measured splitting is $1057.845\ \mathrm{MHz}$.
+**No Lamb shift.** The degeneracy of $2s_{1/2}$ and $2p_{1/2}$ is exact in the corner, and the measured splitting is $1.4295\times10^{-34}$.
 
 No vacuum polarisation, hence no charge screening. The fine-structure constant is a number here, not a function of scale, and the muon's magnetic moment has no hadronic or electroweak contribution.
 
@@ -120,7 +122,7 @@ Two numbers, and they differ by a factor of twenty. For an electroweak observabl
 
 ## Checks
 
-1. The move. One coordinate, $\frac{h}{2\pi}$, and nothing else.
+1. The move. One coordinate, $\frac{1}{2\pi}$, and nothing else.
 2. The gauge equations. Yang–Mills with a source, Proca with a mass, and no running.
 3. The scalar equation. Nonlinear Klein–Gordon for the real $h$; Hamilton–Jacobi for the complex scalar, cited and not claimed.
 4. The fermion equation. Dirac unchanged, with the bilinears as velocity and spin.

@@ -1,5 +1,7 @@
 # __Audit: The Two Primordial Notes, Cases and Approximations__
 
+
+*Conventions.* We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 *Status.* Internal review record, version 6, written 2026-12-04 on the working tree. Not an article. It records the
 state of the two notes, what was wrong in earlier drafts, what was repaired, and which claims are the notes' own and
 not the corpus's.
@@ -172,13 +174,13 @@ $t=1/(2H)$:
 
 | $T$ | $t$ | note |
 |---|---|---|
-| $M_{\mathrm{VR}}=250\ \mathrm{TeV}$ | $5.0\times10^{-18}\ \mathrm{s}$ | the phase's end |
-| $M_{X}=233\ \mathrm{TeV}$ | $5.8\times10^{-18}\ \mathrm{s}$ | six per cent later |
-| $10^{19}\ \mathrm{GeV}$ | $3.1\times10^{-45}\ \mathrm{s}$ | the phase's start |
+| $M_{\mathrm{VR}}=8.169\times10^{-15}$ | $3.7002\times10^{25}$ | the phase's end |
+| $M_{X}=7.6135\times10^{-15}$ | $4.2922\times10^{25}$ | six per cent later |
+| $0.3268$ | $0.0229$ | the phase's start |
 
-So the whole phase lasts $5.0\times10^{-18}\ \mathrm{s}$. It is short *because* it is hot: $t\propto T^{-2}$, so almost
+So the whole phase lasts $3.7002\times10^{25}$. It is short *because* it is hot: $t\propto T^{-2}$, so almost
 all of the interval is spent in its last decade. A non-relativistic population needs the universe to cool through its
-own mass, and the phase ends at $250\ \mathrm{TeV}$ before that happens inside it. This is an argument the corpus
+own mass, and the phase ends at $8.169\times10^{-15}$ before that happens inside it. This is an argument the corpus
 cannot make, because it has no clock; the note makes it, and says so.
 
 ## 7. The Extensions, Labelled
@@ -199,7 +201,7 @@ $\operatorname{sign}\mu_{s}$, which the corpus does not fix.
 **B4. The swallowed verdict on the mean field.** $1/N=0.25$ against $1/16$ is a quarter — large, not exceeding. The
 note says "at the edge" for that reason.
 
-**B6. The phase's duration, $5.0\times10^{-18}\ \mathrm{s}$.** The corpus gives no temperature and no cosmic time above
+**B6. The phase's duration, $3.7002\times10^{25}$.** The corpus gives no temperature and no cosmic time above
 $M_{\mathrm{VR}}$. The number is the note's, from radiation domination, $g_{*}=60$ and $t=1/(2H)$; it is exact enough to
 one figure and it is an inference, not a quotation. The corpus statement it leans on is stronger and safer: the action
 above $M_{\mathrm{VR}}$ *does not supply a temperature at all*, which the primordial-fluid article states.

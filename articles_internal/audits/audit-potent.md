@@ -1,5 +1,7 @@
 # __Migration Potent: The Tag, the Arrow and the Two Letters It Frees__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Executed in two runs, with four corrections on the record.** The physics and mathematics corpora first, then `articles_internal/` on the author's instruction; `articles_external/` stayed out of scope. The first run tagged by rule and had to be undone: of $6\,996$ plain tags, $3\,904$ sat in paragraphs that mention no idempotent, and the tree was rebuilt from `HEAD` with stage C alone (§14).
 
 *What the file is for.* It gives the potent family one glyph family with the kind in the subscript, releases $\Upsilon$ and $\nu$ for the wave-number pass, and lists the twelve checks that close a batch.

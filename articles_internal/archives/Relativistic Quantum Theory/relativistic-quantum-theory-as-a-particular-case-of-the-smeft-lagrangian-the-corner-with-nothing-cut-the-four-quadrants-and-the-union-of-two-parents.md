@@ -22,7 +22,7 @@ $$
 \;}
 $$
 
-The four categories are the four quadrants of one plane, and this one is the quadrant with neither coordinate cut. The two axes are $\frac{h}{2\pi}$ and $v/c$; the table above is the relation between four of the corpus's largest categories, and it is worth writing because the four are usually read as four subjects rather than as one plane.
+The four categories are the four quadrants of one plane, and this one is the quadrant with neither coordinate cut. The two axes are $\frac{1}{2\pi}$ and $v/c$; the table above is the relation between four of the corpus's largest categories, and it is worth writing because the four are usually read as four subjects rather than as one plane.
 
 The sharper result, and the one worth the article. Being uncut is not the whole story, because this category is not the display itself. It carries **one field at a time**, with an abelian charge, and its masses are free. That places it at the intersection of the corpus's two *other* particular cases: the **electromagnetic projection** supplies the charge and the spin-$\tfrac12$ carrier, and the **free layer** supplies the masses and the two remaining carriers. It is the only category whose content is drawn from two others', and, as §*Two Parents, Not One* shows, neither drawing is a limit. So the case is a particular case of the display and **not** a case of either parent: the parents supply pieces, and the assembly of pieces is this category's own step. The article's job is to state the union exactly and to say what it costs.
 
@@ -86,8 +86,8 @@ The projection is [the electromagnetic one](../../../articles_physics/the-electr
 The other two blocks are not. The display has no charged massive vector — its $W$ is charged under $\mathrm{SU}(2)$ and therefore not abelian — and no charged scalar, its $H$ being a doublet. So [the coupled Proca equation](../../../articles_internal/archives/Charged-Proca/the-coupled-proca-equation-in-biquaternionic-form.html) and [the coupled Klein–Gordon equation](the-lagrangian-and-the-coupled-klein-gordon-equation.html) are **not projections of the display**. They are the free layer's carriers with the sector's charge restored:
 
 $$
-\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i q}{h}\tilde A_\Phi
-\qquad\Bigl(=\tilde\nabla_\Phi+\frac{2\pi\,iq}{h}\tilde A_\Phi\Bigr),
+\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i q\tilde A_\Phi
+\qquad\Bigl(=\tilde\nabla_\Phi+2\pi\,iq\tilde A_\Phi\Bigr),
 $$
 
 which is one substitution applied to three different carriers. The substitution is the sector's; the carriers are the free layer's.
@@ -125,7 +125,7 @@ The nineteen become four, and the four are not all of the same provenance.
 
 Three masses and one charge, and only two of the four are display parameters in the strict sense. The fermion's mass and the charge are rows $30$–$38$ and $26$; the other two are the free layer's, because a Proca mass and a Klein–Gordon mass are independent numbers once no vacuum fixes them.
 
-Two constants appear in the equations and neither is one of the nineteen. The action quantum $h$ enters the covariant derivative's phase, $e^{2\pi i q/h}$, and the speed $c$ enters the wave operator. **The display carries neither**, because it is written in units where both are one. So this category is the only one in the corpus whose Lagrangian prints a constant that the display does not contain — and the honest way to say it is that $h$ and $c$ are units here and not parameters: no measurement of the corpus's nineteen fixes them, and no row of the display is multiplied by them.
+Two constants appear in the equations and neither is one of the nineteen. The action quantum $h$ enters the covariant derivative's phase, $e^{2\pi i q}$, and the speed $c$ enters the wave operator. **The display carries neither**, because it is written in units where both are one. So this category is the only one in the corpus whose Lagrangian prints a constant that the display does not contain — and the honest way to say it is that $h$ and $c$ are units here and not parameters: no measurement of the corpus's nineteen fixes them, and no row of the display is multiplied by them.
 
 Why that distinction matters for the parameter count. A reader could object that a theory with $h$ has twenty parameters. It has four parameters and two unit conversions, and the test is the one the census applies: a parameter is a number a row is multiplied by. $h$ multiplies no row; it appears in the phase of a complex exponential, which is a rewriting of a derivative and not a term.
 
@@ -199,10 +199,10 @@ The nineteen parameters become four — three masses and a charge — and two co
 | Symbol | Meaning |
 |---|---|
 | Case 1 | the corner with no coordinate moved; this category |
-| the two axes | $\frac{h}{2\pi}$ and $v/c$, the two lattice coordinates that define the four quadrants |
+| the two axes | $\frac{1}{2\pi}$ and $v/c$, the two lattice coordinates that define the four quadrants |
 | the projection | restriction to $\mathrm{U}(1)_{\mathrm{em}}$, which supplies the charge and the spin-$\tfrac12$ carrier |
 | the free layer | the display de-gauged, which supplies the masses and the other two carriers |
-| $h$ | the action quantum, appearing in $e^{2\pi i q/h}$; a unit, not a parameter |
+| $h$ | the action quantum, appearing in $e^{2\pi i q}$; a unit, not a parameter |
 | $c$ | the speed, appearing in $\Box_\Phi$; a unit, not a parameter |
 | $m_0$, $m_{1/2}$, $m_1$ | the three free masses, one per spin block |
 | $e$ | the charge, the one display parameter the category keeps as a free number |

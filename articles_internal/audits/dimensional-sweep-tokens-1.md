@@ -1,5 +1,7 @@
 # Dimensional unit sweep — slice 1
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 Inventory of the 50 files in `articles_internal/audits/_sweep-list-1.txt`, taken before conversion.
 
 > **Status 2026-12-06.** The inventory below is a pre-conversion snapshot. All 548 real units it lists were then converted to the Original Planck Units; the 50 files now carry none (two `\mathrm{J}` hits remain and are the operator label `\mathrm{J}_{\mathrm{rfl}}`). The figures here stay as counted, not as a description of the current text.

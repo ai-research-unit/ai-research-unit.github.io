@@ -1,5 +1,7 @@
 # __The Large-Coupling Corner Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$ (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -50,7 +52,7 @@ No confinement: the group is unbroken and its coupling small, and a linear poten
 
 ### 5. Where a large coupling actually appears
 
-One place, and it is outside the phase's claim: the running hits a pole at $17\ \mathrm{GeV}$, four decades below the restructuring, which is where $\alpha_4$ would become large and where the perturbative description ends. It lies below $M_{\mathrm{VR}}$, so it lies where the phase has already been replaced, and the corpus says so rather than quoting a strong-coupling phenomenon as a prediction. So the large-coupling corner is empty in both directions: above, the coupling is too small; below, the phase is not the description.
+One place, and it is outside the phase's claim: the running hits a pole at $5.5549\times10^{-19}$, four decades below the restructuring, which is where $\alpha_4$ would become large and where the perturbative description ends. It lies below $M_{\mathrm{VR}}$, so it lies where the phase has already been replaced, and the corpus says so rather than quoting a strong-coupling phenomenon as a prediction. So the large-coupling corner is empty in both directions: above, the coupling is too small; below, the phase is not the description.
 
 ## Five-Sentence Summary
 
@@ -58,7 +60,7 @@ One place, and it is outside the phase's claim: the running hits a pole at $17\ 
 2. The instanton weight is $e^{-2\pi/\alpha_4}$, $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_P$, twenty-four and a hundred and forty-two orders below QCD's $7.5\times10^{-24}$ at the $Z$ mass.
 3. The winding sectors exist because $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$, but no instanton is a configuration the phase can have at any density.
 4. $\theta_4$ is removed by the fourth condition and is additionally redundant because massless fermions make the chiral rotation exact, so the phase has no $CP$ violation at all rather than a suppressed one.
-5. The corner refuses confinement, a chiral condensate, an $\eta'$ and a soliton, and its one genuinely strong coupling sits at the pole at $17\ \mathrm{GeV}$, below the phase's own range.
+5. The corner refuses confinement, a chiral condensate, an $\eta'$ and a soliton, and its one genuinely strong coupling sits at the pole at $5.5549\times10^{-19}$, below the phase's own range.
 
 ## One-Sentence Version
 
@@ -68,4 +70,4 @@ Asymptotic freedom empties the large-coupling corner, leaving a computable weigh
 
 - The scope paragraph, the checks list of ten items, the summary, the notation table and further reading.
 
-Kept: the boxed statement and the empty-is-interesting reading; the three ingredients with $b_0=\tfrac{34}{3}$ and $\langle\Xi\rangle=0$; the weight formula with $108.3$ and $465.4$; the table including the QCD $7.5\times10^{-24}$ comparison and the twenty-four and hundred-and-seventy-eight orders; $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$; both removals of $\theta_4$ with the chiral rotation display and the strong-$CP$ remark; all four refusals including Witten–Veneziano and the transcription point; and the $17\ \mathrm{GeV}$ pole.
+Kept: the boxed statement and the empty-is-interesting reading; the three ingredients with $b_0=\tfrac{34}{3}$ and $\langle\Xi\rangle=0$; the weight formula with $108.3$ and $465.4$; the table including the QCD $7.5\times10^{-24}$ comparison and the twenty-four and hundred-and-seventy-eight orders; $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$; both removals of $\theta_4$ with the chiral rotation display and the strong-$CP$ remark; all four refusals including Witten–Veneziano and the transcription point; and the $5.5549\times10^{-19}$ pole.

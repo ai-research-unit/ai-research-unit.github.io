@@ -29,13 +29,13 @@ $$
 \tilde\Upsilon_\Phi=2\pi i\nu_t'e_t+2\pi\vec\nu_\Phi .
 $$
 
-$c_{\imath}=\frac{2\pi iϙ}{h}A_{\imath}$ gives $c_t=-\frac{2\pi ϙa_t'}{h}$ real and $c_{\imath}=i\frac{2\pi ϙ}{h}A_{\imath}$ imaginary; the free slot symbols are $\sigma_t=-2\pi\nu_t'$ real and $\sigma_{\imath}=i\kappa_{\imath}$ imaginary; and the mechanical four-momentum is $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$, whose temporal slot is $E+ϙc\,a_t'$ and whose spatial slots are $\vec p-q\vec A$.
+$c_{\imath}=2\pi iϙA_{\imath}$ gives $c_t=-2\pi ϙa_t'$ real and $c_{\imath}=i2\pi ϙA_{\imath}$ imaginary; the free slot symbols are $\sigma_t=-2\pi\nu_t'$ real and $\sigma_{\imath}=i\kappa_{\imath}$ imaginary; and the mechanical four-momentum is $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$, whose temporal slot is $E+ϙc\,a_t'$ and whose spatial slots are $\vec p-q\vec A$.
 
 The transform does not carry a material-sector field to an informational-sector one. A symbol exists only at constant coefficients. **And a Legendre transform is not a Fourier transform**: the polar variational parent's four momenta are conjugates to the field's own parameters at each event, so they are not wave numbers, and nothing below reads them as one. This is the only place the third denial is stated.
 
 ## The Bracket Is One Charge Squared
 
-The parent's identity is $\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi+\frac{2\pi iϙ}{h}A_{\imath}$, so on a central field the bracket is $(\partial_{\imath}\ln \varrho)+i(\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi ϙ}{h}A_{\imath})$ and the two real equations are its real and imaginary parts. The modulus of that bracket is the density times the mechanical four-momentum, and the square of the modulus is the kinetic term of every functional in the family.
+The parent's identity is $\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi+2\pi iϙA_{\imath}$, so on a central field the bracket is $(\partial_{\imath}\ln \varrho)+i(\partial_{\imath}\theta_{\mathrm{pha}}+2\pi ϙA_{\imath})$ and the two real equations are its real and imaginary parts. The modulus of that bracket is the density times the mechanical four-momentum, and the square of the modulus is the kinetic term of every functional in the family.
 
 Varying $\int\bigl\lvert(\partial_{R_t}+c_t)\Xi\bigr\rvert^{2}$ with respect to $\Xi^{*}$ returns $(\partial_{R_t}+c_t)^{2}\Xi$; that is the squared reading, and it is a statement about differentiation and not about the chart's coordinates. Whatever coordinates the field is written in, the functional that the chart's bracket belongs to produces the same operator, because the operator is the functional's own variation and the coordinates are a bijection.
 
@@ -130,7 +130,7 @@ What the chart is silent on, it is silent on for one reason: its functionals are
 | $\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi$ | The covariant bracket: one additive central term |
 | $S_{\mathrm{p}}$ | The chart's kinetic functional, a modulus squared |
 | $\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}\tilde\Xi$ | The operator $S_{\mathrm{p}}$ produces: the squared reading |
-| $c_{\imath}=\frac{2\pi iϙ}{h}A_{\imath}$ | The per-slot coefficient; $c_t$ real, $c_{\imath}$ imaginary |
+| $c_{\imath}=2\pi iϙA_{\imath}$ | The per-slot coefficient; $c_t$ real, $c_{\imath}$ imaginary |
 | $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$ | The mechanical four-momentum; the chart's variable |
 | $\vec\nabla_\Phi\times(\vec p-q\vec A)=ϙ\vec B$ | The vorticity: the field strength the chart shows |
 | $2\pi\nu_t'{}_{\mathrm{mech}}=2\pi\nu_t'-c_t$ | The mechanical frequency; the squared shell is free in it |

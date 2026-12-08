@@ -19,11 +19,11 @@ The four parameters are the same four. The three carriers are the same three. Th
 
 ### 3. The algebra's positive contribution
 
-The module the operators act on, the vacuum (a minimal idempotent's image), and the central imaginary unit that $1/i\hbar$ needs. Three genuine supplies, and none of them is a ladder.
+The module the operators act on, the vacuum (a minimal idempotent's image), and the central imaginary unit that $1/i\frac{1}{2\pi}$ needs. Three genuine supplies, and none of them is a ladder.
 
 ### 4. The obstruction
 
-There is no oscillator pair inside the algebra with $[Q_1,Q_2]=i\hbar e_t$. The commutator of two Hermitian elements would have to be central, and a nonzero central commutator is impossible in the algebra's Hermitian sector. So the bosonic ladder must be imported.
+There is no oscillator pair inside the algebra with $[Q_1,Q_2]=i\frac{1}{2\pi} e_t$. The commutator of two Hermitian elements would have to be central, and a nonzero central commutator is impossible in the algebra's Hermitian sector. So the bosonic ladder must be imported.
 
 ### 5. The one native fermionic mode
 

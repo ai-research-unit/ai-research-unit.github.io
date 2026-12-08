@@ -9,7 +9,7 @@
 
 **Why not the Poisson bracket.** The Poisson bracket is defined from a Legendre transform, and 1.3 showed that two of the three carriers have singular transforms. A construction that requires an invertible transform cannot be the model's bracket. The Peierls bracket requires only that the field equation have retarded and advanced Green functions, and all three carriers have them.
 
-**Why derive the bracket at all.** Because the promotion of 2.3 needs something to promote. The substitution $\{\,,\,\}\to\frac{1}{i\hbar}[\,,\,]$ is a map from a classical bracket to a commutator, and the bracket it maps must be the model's bracket. If the bracket were imported from the Poisson structure of a different theory, the promotion would be promoting the wrong object.
+**Why derive the bracket at all.** Because the promotion of 2.3 needs something to promote. The substitution $\{\,,\,\}\to\frac{1}{i\frac{1}{2\pi}}[\,,\,]$ is a map from a classical bracket to a commutator, and the bracket it maps must be the model's bracket. If the bracket were imported from the Poisson structure of a different theory, the promotion would be promoting the wrong object.
 
 **What the construction is not.** It is not a derivation of quantum mechanics. It produces a classical bracket, and the bracket's relation to a commutator is an empirical input that 2.3 states as a postulate. This article stops at the bracket.
 

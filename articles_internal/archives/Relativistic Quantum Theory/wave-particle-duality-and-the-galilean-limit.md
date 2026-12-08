@@ -47,7 +47,7 @@ The mass shell is where the non-relativistic physics lives, and the light cone i
 
 $\sigma_{\mathcal{P}}$ is quadratic in $\nu_t^{\prime}$ and $\sigma_{\mathrm{s}}$ is linear in $\nu_{\mathrm{s}}$. That is the degree the next section uses, and it is the only degree the article needs.
 
-The mass is a wave number, $\nu_m=\frac{m\,c}{h}$, and it is a coordinate of the same kind as the other two. Scaling the triple gives
+The mass is a wave number, $\nu_m=m\,c$, and it is a coordinate of the same kind as the other two. Scaling the triple gives
 
 $$
 \sigma_{\mathcal{P}}(\digamma_{\mathrm{scl}} \nu_t^{\prime},\digamma_{\mathrm{scl}}\vec\nu_\Phi,\digamma_{\mathrm{scl}} \nu_m)=\digamma_{\mathrm{scl}}^{2}\sigma_{\mathcal{P}}(\nu_t^{\prime},\vec\nu_\Phi,\nu_m),
@@ -83,7 +83,7 @@ and the two signs are two sheets, related by $\nu_t^{\prime}\to-\nu_t^{\prime}$.
 Write the energy wave number as its rest value plus an excess,
 
 $$
-\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}},\qquad \nu_{\mathrm{s}}:=\frac{E-mc^{2}}{h c},
+\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}},\qquad \nu_{\mathrm{s}}:=\frac{E-mc^{2}}{c},
 $$
 
 so that $\nu_{\mathrm{s}}$ is the energy above rest, in the units of the corpus. It is the quantity the companion article writes as $\nu_t^{\prime}-\nu_m$ whenever it writes the affine condition, and it deserves a name because it is the only variable in which the non-relativistic symbol is simple. It is non-negative for a physical state, vanishes at rest, and is small compared with $\nu_m$ in the non-relativistic regime.
@@ -342,11 +342,11 @@ The condition on the source is homogeneous in either variable, and the symbol is
 |---|---|
 | $\sigma_{\mathcal{P}}$ | the symbol of $\Box_\Phi-4\pi^{2}\nu_m^{2}$, $\nu_t^{\prime\,2}-\nu_{\Phi}^{2}-\nu_m^{2}$; a complex number |
 | $\mathcal{S}$ | the operator with symbol $\sigma_{\mathrm{s}}$; first order in $r'_t$, second in space |
-| $\nu_{\mathrm{s}}$ | the energy above rest, $\nu_t^{\prime}-\nu_m=(E-mc^{2})\frac{1}{h\,c}$ |
+| $\nu_{\mathrm{s}}$ | the energy above rest, $\nu_t^{\prime}-\nu_m=(E-mc^{2})\frac{1}{c}$ |
 | $\sigma_{\mathrm{s}}$ | the Schrödinger symbol, $\nu_{\mathrm{s}}-\nu_{\Phi}^{2}/(2\nu_m)$; affine |
 | $\nu_m$ | the mass wave number, $\nu_m$; the gap between the two sheets at zero momentum |
-| $\nu_t^{\prime}$ | the energy wave number, $\frac{E}{h\,c}$ |
-| $\nu_{\Phi}$ | the modulus of the momentum wave number, $\frac{\lvert\vec p\rvert}{h}$ |
+| $\nu_t^{\prime}$ | the energy wave number, $\frac{E}{c}$ |
+| $\nu_{\Phi}$ | the modulus of the momentum wave number, $\lvert\vec p\rvert$ |
 | $\vec\beta_b$ | the boost velocity in units of $c$; its square enters the boost law with the coefficient $\frac{1}{2}\nu_m$ |
 | $a$, $c$, $d$ | the coefficients of $\nu_{\mathrm{s}}$, $\nu_{\Phi}^{2}$ and the constant in a trial symbol; invariance forces $a=-2c\nu_m$ and leaves $d$ free |
 | $\digamma_{\mathrm{scl}}$ | the scaling parameter that tests homogeneity |

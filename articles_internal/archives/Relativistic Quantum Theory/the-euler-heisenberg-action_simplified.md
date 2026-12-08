@@ -1,5 +1,7 @@
 # __The Euler–Heisenberg Action (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-euler-heisenberg-action.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -31,7 +33,7 @@ Each line is suppressed by its own carrier's mass to the fourth power. The sum i
 
 ### 6. The critical field
 
-$E_c=m^{2}c^{3}/(q\hbar)$, about $1.3\times10^{18}$ V/m for the electron. The expansion's parameter is $E/E_c$, and at $E_c$ the effective action fails.
+$E_c=m^{2}c^{3}/(q\frac{1}{2\pi})$, about $1.3\times10^{18}$ V/m for the electron. The expansion's parameter is $E/E_c$, and at $E_c$ the effective action fails.
 
 ### 7. The three predictions
 

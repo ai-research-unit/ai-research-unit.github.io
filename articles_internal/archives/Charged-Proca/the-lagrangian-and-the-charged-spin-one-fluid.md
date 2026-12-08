@@ -17,7 +17,7 @@ Position in the block. This is the variational companion of [The Charged Spin-On
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. $A_{\imath}$ is complex, $F_{\imath\jmath}=D_{\imath} A_{\jmath}-D_{\jmath} A_{\imath}$, $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\mathrm{ext},\imath}$, $\nu_m=\frac{mc}{h}$; $\mathcal L=-\frac14\sum_{\imath,\jmath}F^{*}_{\imath\jmath}F_{\imath\jmath}-\frac{4\pi^{2}\nu_m^{2}}{2}\sum_{\imath}\varepsilon_{\imath} A^{*}_{\imath} A_{\imath}$ in the corpus's signs, every index low. The external potential is written $\tilde A_\Phi=i a'_t e_t+\vec A$ and the coupling is $ϙ$, with $q=-ϙ$. The carrier's parameters are eight real ones; [The Charged Spin-One Fluid](the-charged-spin-one-fluid.html) records the doubling and this article does not re-derive it.
+The conventions are restated here so that every sign below is checkable from this page alone. $A_{\imath}$ is complex, $F_{\imath\jmath}=D_{\imath} A_{\jmath}-D_{\jmath} A_{\imath}$, $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\mathrm{ext},\imath}$, $\nu_m=mc$; $\mathcal L=-\frac14\sum_{\imath,\jmath}F^{*}_{\imath\jmath}F_{\imath\jmath}-\frac{4\pi^{2}\nu_m^{2}}{2}\sum_{\imath}\varepsilon_{\imath} A^{*}_{\imath} A_{\imath}$ in the corpus's signs, every index low. The external potential is written $\tilde A_\Phi=i a'_t e_t+\vec A$ and the coupling is $ϙ$, with $q=-ϙ$. The carrier's parameters are eight real ones; [The Charged Spin-One Fluid](the-charged-spin-one-fluid.html) records the doubling and this article does not re-derive it.
 
 ## The Action in the Fluid Variables
 
@@ -70,12 +70,12 @@ Written with the ordinary divergence, the condition has a source.
 $$
 \sum_{\imath}\varepsilon_{\imath} D_{\imath} A_{\imath}=0
 \qquad\Longleftrightarrow\qquad
-\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} A_{\imath}=-\frac{2\pi iϙ}{h}\sum_{\imath}\varepsilon_{\imath} A_{\mathrm{ext},\imath}A_{\imath},
+\sum_{\imath}\varepsilon_{\imath}\partial_{\imath} A_{\imath}=-2\pi iϙ\sum_{\imath}\varepsilon_{\imath} A_{\mathrm{ext},\imath}A_{\imath},
 $$
 
 and the right-hand side is not zero, is imaginary, and carries the carrier's phase. **That is the precise sense in which the condition ceases to be continuity**: the left-hand side is the divergence of the field and would be the flow's density balance, and the right-hand side is a source the flow does not supply.
 
-[The Charged Spin-One Fluid](the-charged-spin-one-fluid.html) writes $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A)=-\frac{2\pi iϙ}{h}r^{2}e^{2i\theta_{\mathrm{pha}}}$: the divergence is imaginary, it is proportional to the coupling, and it carries twice the phase. Read as a continuity equation it says that the fluid's density is not conserved by the flow, and the $e^{2i\vartheta}$ says that what spoils the conservation is not a real rate but a phase-carrying quantity — a source that is not a scalar.
+[The Charged Spin-One Fluid](the-charged-spin-one-fluid.html) writes $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A)=-2\pi iϙr^{2}e^{2i\theta_{\mathrm{pha}}}$: the divergence is imaginary, it is proportional to the coupling, and it carries twice the phase. Read as a continuity equation it says that the fluid's density is not conserved by the flow, and the $e^{2i\vartheta}$ says that what spoils the conservation is not a real rate but a phase-carrying quantity — a source that is not a scalar.
 
 *The free rung's cleanest result is gone.* There the Lorenz condition was continuity and the fluid's continuity was the mass's gift; here the condition is a constraint that the flow cannot satisfy alone.
 
@@ -95,7 +95,7 @@ Three statements, and each is unchanged.
 
 What the mass term no longer does is make the condition a conservation law. That is the fourth statement of the free rung and it is not available, for the reason the previous section gives: the source is there whether or not the mass is.
 
-And the coupling does not break the external local symmetry. Under $A\mapsto\digamma_{\mathrm{cph}} A$ with $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi iϙ\Gamma}{h})$ and $A_{\mathrm{ext},\imath}\mapsto A_{\mathrm{ext},\imath}-\partial_{\imath}\Gamma$, both terms are invariant: the derivative term because $D$ is, the algebraic term because $\lvert\digamma_{\mathrm{cph}}\rvert^{2}=1$. Two different freedoms must be kept apart: the field's own shift, which the mass breaks at both rungs, and the external group's phase rotation, which is a symmetry at the charged rung and is what makes the carrier complex.
+And the coupling does not break the external local symmetry. Under $A\mapsto\digamma_{\mathrm{cph}} A$ with $\digamma_{\mathrm{cph}}=\exp(2\pi iϙ\Gamma)$ and $A_{\mathrm{ext},\imath}\mapsto A_{\mathrm{ext},\imath}-\partial_{\imath}\Gamma$, both terms are invariant: the derivative term because $D$ is, the algebraic term because $\lvert\digamma_{\mathrm{cph}}\rvert^{2}=1$. Two different freedoms must be kept apart: the field's own shift, which the mass breaks at both rungs, and the external group's phase rotation, which is a symmetry at the charged rung and is what makes the carrier complex.
 
 ## The Structural Consequence: What the Carrier's Doubling Costs
 
@@ -107,7 +107,7 @@ The consequence for what the fluid reading can be is a boundary and the article 
 
 ## The Noether Currents: Charge, Spin and Stress
 
-Three currents, and the constraint removes part of one. The charge current is $q\rho_{\mathrm{chg}}$ and $q\rho_{\mathrm{chg}}\vec v$ with the mechanical velocity; the spin current is the rotor's momentum, $-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}$, transported by the flow; the stress is the translation current of the chart's Lagrangian.
+Three currents, and the constraint removes part of one. The charge current is $q\rho_{\mathrm{chg}}$ and $q\rho_{\mathrm{chg}}\vec v$ with the mechanical velocity; the spin current is the rotor's momentum, $-\frac{1}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}$, transported by the flow; the stress is the translation current of the chart's Lagrangian.
 
 What the constraint does to them. The Lorenz condition is the scalar part of the connection's equation, so it constrains the charge current's divergence and not the spin's. The spin current is conserved by the rotor's equation alone, and the mass term does not break its conservation — it changes what the spin means, by making the longitudinal polarisation physical.
 
@@ -156,15 +156,15 @@ The carrier. Eight real parameters against the fluid's four; the action puts the
 | Symbol | Meaning |
 |---|---|
 | $A_{\imath}$ | The complex Proca field; eight real parameters |
-| $D_{\imath}=\partial_{\imath}+\frac{2\pi iϙ}{h}A_{\mathrm{ext},\imath}$ | The covariant derivative; abelian |
+| $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\mathrm{ext},\imath}$ | The covariant derivative; abelian |
 | $F_{\mathrm{gco},\imath\jmath}=D_{\imath} A_{\jmath}-D_{\jmath} A_{\imath}$ | The covariant field strength |
 | $r$, $u_{\imath}$ | Magnitude and direction; $\sum_{\imath}\varepsilon_{\imath} u_{\imath} u_{\imath}=-1$ |
 | $\Omega_{\imath\jmath}=D_{\imath} u_{\jmath}-D_{\jmath} u_{\imath}$ | Covariant curl, contracting to minus the covariant acceleration; its projection is the vorticity and is rank two |
 | $F_{\mathrm{gco}}=r\,\Omega+\mathrm{d}r\wedge u$ | The decomposition of the field strength |
 | $\lvert A\rvert^{2}$ | The algebraic term's argument; coupling-blind |
-| $\nu_m=\frac{mc}{h}$ | Mass wave number |
+| $\nu_m=mc$ | Mass wave number |
 | $ϙ$ | Coupling; minus the electric charge |
-| $\digamma_{\mathrm{cph}}=\exp(\frac{2\pi iϙ\Gamma}{h})$ | The external phase element; a symmetry |
+| $\digamma_{\mathrm{cph}}=\exp(2\pi iϙ\Gamma)$ | The external phase element; a symmetry |
 | $\theta_{\mathrm{pha}}$ | The carrier's phase; appears squared in the divergence |
 | $\mathcal L_{\mathrm{gco}}$ | The Lagrangian density in the fluid variables with the connection |
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part |
@@ -175,4 +175,4 @@ The carrier. Eight real parameters against the fluid's four; the action puts the
 - Wolfgang Pauli, "Relativistic field theories of elementary particles," *Reviews of Modern Physics* **13** (1941) 203–232, for the constraint counting of a massive vector field and the fate of its redundancy.
 - John R. Oppenheimer and Julian S. Schwinger, "On the interaction of mesotrons and nuclear particles," *Physical Review* **60** (1941) 150, for the constraint structure of a massive vector coupled to an external field.
 - Friedrich W. Hehl, "On the kinematics of the torsion of space-time," *Foundations of Physics* **15** (1985) 451–471, for a unit vector's covariant vorticity, its transversality and its rank.
-- The companion articles: [The Lagrangian and the Coupled Proca Equation in Polar Variables](the-lagrangian-and-the-coupled-proca-equation-in-polar-variables.html), the same action in the chart and the branch's role; [The Charged Spin-One Fluid](the-charged-spin-one-fluid.html), the equations and the divergence $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A)=-\frac{2\pi iϙ}{h}r^{2}e^{2i\theta_{\mathrm{pha}}}$; [The Lagrangian and the Spin-One Fluid](../Relativistic%20Quantum%20Theory/the-lagrangian-and-the-spin-one-fluid.html), the free rung where the condition is continuity; and [The Lagrangian and the Charged Spin-Half Fluid](../../../articles_physics/the-non-uniqueness-of-the-spin-half-fluid.html), the rung where the coupling reaches neither the density's nor the spin's norm.
+- The companion articles: [The Lagrangian and the Coupled Proca Equation in Polar Variables](the-lagrangian-and-the-coupled-proca-equation-in-polar-variables.html), the same action in the chart and the branch's role; [The Charged Spin-One Fluid](the-charged-spin-one-fluid.html), the equations and the divergence $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A)=-2\pi iϙr^{2}e^{2i\theta_{\mathrm{pha}}}$; [The Lagrangian and the Spin-One Fluid](../Relativistic%20Quantum%20Theory/the-lagrangian-and-the-spin-one-fluid.html), the free rung where the condition is continuity; and [The Lagrangian and the Charged Spin-Half Fluid](../../../articles_physics/the-non-uniqueness-of-the-spin-half-fluid.html), the rung where the coupling reaches neither the density's nor the spin's norm.

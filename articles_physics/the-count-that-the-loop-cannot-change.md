@@ -221,6 +221,6 @@ formula. It also states the bound: the parent's refusals of the non-relativistic
 - [The Promotion of the No-Scalar Case](the-promotion-of-the-no-scalar-case.html). "Forty-six in all against the parent's sixty-two".
 - [The Informational Sector in the No-Scalar Case](the-informational-sector-in-the-no-scalar-case.html). The same count read as a Fock space and the missing sixteen.
 - [The Thermodynamics of the No-Scalar Case](the-thermodynamics-of-the-no-scalar-case.html). $g_{*}=44$ and the same forty-six in a thermal weight.
-- [Forty-Six of Sixty-Two: Why v over c Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The parent's count and the corner it refuses.
+- [Forty-Six of Sixty-Two: Why v over c Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down.html). The parent's count and the corner it refuses.
 - [Sixty-One of Sixty-Two](sixty-one-of-sixty-two.html). The massless-traceless case's row of the formula.
 - [Biquaternion Universe Primordial Model No-Scalar](../physics.html). The category.

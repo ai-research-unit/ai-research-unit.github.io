@@ -1,5 +1,7 @@
 # __Title Compliance Outside the First Category: A Census Against the Title Rules of the Plan__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Audit only.** No title, no slug, no menu line and no cross-reference is edited here. The measurement covers the 3 333 articles the two menus list outside their first category: 700 physics and 2 633 mathematics.
 
 *Correction applied 2026-11-26: the 24 mechanical breaches are repaired (§*The Correction Applied*), and 18 rhetorical titles, 5 drifted slugs and 1 unlinked article were closed in the same day's second pass (§*The Second Pass*). The tables above those sections record the corpus as measured.*

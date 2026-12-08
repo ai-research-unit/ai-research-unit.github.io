@@ -26,7 +26,7 @@ The algebra, the products, the two forms, the invertibles and the sectors are th
 $$
 \tilde\nabla_{\mathrm{gco},\Phi,\imath}\longmapsto i\pi_{\imath} ,
 \qquad
-\pi_{\imath}=h\nu_{\imath}-q A_{\imath} ,
+\pi_{\imath}=\nu_{\imath}-q A_{\imath} ,
 \qquad
 2\pi\nu_t'=\frac{\omega}{c} ,
 \qquad
@@ -55,7 +55,7 @@ $$
 
 where $[\,\pi A\,]=\pi_t a_t'+\vec\pi\cdot\vec a$ is the shifted Lorenz form and $A^{\dagger}A=\lvert a_t'\rvert^{2}+\lvert\vec a\rvert^{2}$ the positive amplitude norm of the complex carrier. **$\mathcal{F}$ is bilinear in $A$ and $\mathcal{M}$ is sesquilinear**, and every asymmetry in the article descends from that one fact.
 
-The stationarity is the coupled symbol. $\partial S/\partial A^{\dagger}=-\sigma_{\mathrm{gco}}A$ with $\sigma_{\mathrm{gco}}=-\pi^{2}\delta+\frac{2\pi i\varkappa}{h}F_{\Phi}-\sum_{\imath}\pi_{\imath}\pi_{\jmath}$, so the momentum-space variational principle is the coupled Proca equation. The form companion's machinery applies with $\pi$ in place of $k$, and the article uses it without repeating it.
+The stationarity is the coupled symbol. $\partial S/\partial A^{\dagger}=-\sigma_{\mathrm{gco}}A$ with $\sigma_{\mathrm{gco}}=-\pi^{2}\delta+2\pi i\varkappaF_{\Phi}-\sum_{\imath}\pi_{\imath}\pi_{\jmath}$, so the momentum-space variational principle is the coupled Proca equation. The form companion's machinery applies with $\pi$ in place of $k$, and the article uses it without repeating it.
 
 The pairing is the parent's and the article's, and they agree. The parent varies $\tilde A$ and $\tilde A^{*}$ independently with $\delta\tilde A^{*}$ on the left, which is the pairing the field term's reality dictates; at a mode that is the derivative with respect to $A^{\dagger}$. The modulus pairing would give the energy and not the equation, and the parent states the distinction and the article inherits it.
 
@@ -105,13 +105,13 @@ The variation at a mode cannot see a boundary condition, a topological charge or
 
 ### Zero, Pole and the On-Shell Action
 
-The coupled Proca mode action is $\mathcal F+\mathcal M$ with $\mathcal F=\tfrac12[\pi A]^{2}$ and $\mathcal M=\tfrac124\pi^{2}\nu_m^{2}A^{\dagger}A$, and $\pi_{\imath}=h\nu_{\imath}-qA_{\imath}$. Its stationarity is the coupled symbol, so the kernel of the form is the symbol again; what differs from the scalar case is that **the mass term makes the form positive on the transverse directions and indefinite on the longitudinal one**, so the vanishing of the form is one condition with a different character on each subspace.
+The coupled Proca mode action is $\mathcal F+\mathcal M$ with $\mathcal F=\tfrac12[\pi A]^{2}$ and $\mathcal M=\tfrac124\pi^{2}\nu_m^{2}A^{\dagger}A$, and $\pi_{\imath}=\nu_{\imath}-qA_{\imath}$. Its stationarity is the coupled symbol, so the kernel of the form is the symbol again; what differs from the scalar case is that **the mass term makes the form positive on the transverse directions and indefinite on the longitudinal one**, so the vanishing of the form is one condition with a different character on each subspace.
 
 The propagator at the wave number is the form's inverse, and the inverse fails exactly where the form is singular. For the Proca field the singularity is at the mass shell and nowhere else, because the mass term removes the longitudinal degeneracy that the massless form has: the determinant is $\nu_m^{2}$ times the transverse determinant, so the only zeros are the two mass-shell branches. That is the precise content of the article's observation that the two terms have different algebraic characters.
 
 The on-shell action vanishes, and here that is a stronger statement. On a solution the amplitude is a kernel vector, so $\mathcal F+\mathcal M=0$; but on shell $\mathcal F=-\mathcal M$ term by term, because the mass term is what the gradient term contributes at the pole. The mode action is zero because the two halves cancel, not because each is zero, and the cancellation is the Proca field's own signature.
 
-At a constant connection the shift $\pi_{\imath}=h\nu_{\imath}-qA_{\imath}$ moves the zero exactly as in the scalar case: the mass-shell locus is translated, not deformed. The mass does not move, which is why the coupled article's section on the charge and the energy says that the charge has no mass and the energy has mass-squared.
+At a constant connection the shift $\pi_{\imath}=\nu_{\imath}-qA_{\imath}$ moves the zero exactly as in the scalar case: the mass-shell locus is translated, not deformed. The mass does not move, which is why the coupled article's section on the charge and the energy says that the charge has no mass and the energy has mass-squared.
 
 It does not claim that a zero at negative frequency is a negative energy. The transform's two branches are the article's Legendre section, and the sign distinction belongs there. Zero and pole are statements about the propagator; the branch is a statement about the transform.
 
@@ -121,13 +121,13 @@ Because the determinant carries $\nu_m^{2}$ as a factor, the longitudinal mode's
 
 $\mathcal{F}$ is a square of a form linear in $\pi_t$ and $\mathcal{M}$ is independent of $\pi_t$; the resulting polynomial in $\omega$ is quadratic. So every value of the other variables corresponds to two frequencies, and the pair is the particle–antiparticle pair.
 
-The form depends on $\pi_t=hf_{\mathrm{frq}}/c+\varkappa\omicron_{\mathrm{pot}}$ quadratically, so it is even under
+The form depends on $\pi_t=f_{\mathrm{frq}}/c+\varkappa\omicron_{\mathrm{pot}}$ quadratically, so it is even under
 
 $$
-\omega\longmapsto-\omega-\frac{2\pi 2\varkappa c\,\omicron_{\mathrm{pot}}}{h} ,
+\omega\longmapsto-\omega-2\pi 2\varkappa c\,\omicron_{\mathrm{pot}} ,
 $$
 
-a reflection about $\omega=-\frac{2\pi \varkappa c\omicron_{\mathrm{pot}}}{h}$ rather than about zero. A constant scalar potential therefore moves the axis of the two-valued inversion, which is the frequency-space form of "a constant potential shifts every energy".
+a reflection about $\omega=-2\pi \varkappa c\omicron_{\mathrm{pot}}$ rather than about zero. A constant scalar potential therefore moves the axis of the two-valued inversion, which is the frequency-space form of "a constant potential shifts every energy".
 
 A first-order theory's form is linear in the frequency and its inversion is single-valued; the Dirac variational companion's inversion is of that kind. The Proca form is degree two, so its inversion is degree two, and the article states the degree rather than the analogy.
 
@@ -242,7 +242,7 @@ Whether the two-valued inversion has a reading in the currents. The charge is li
 
 ## Summary
 
-At a wave number the coupled Proca action is $\mathcal{F}+\mathcal{M}=\tfrac12[\,\pi A\,]^{2}+\tfrac124\pi^{2}\nu_m^{2}A^{\dagger}A$ with $\pi_{\imath}=h\nu_{\imath}-q A_{\imath}$, and its stationarity is the coupled symbol.
+At a wave number the coupled Proca action is $\mathcal{F}+\mathcal{M}=\tfrac12[\,\pi A\,]^{2}+\tfrac124\pi^{2}\nu_m^{2}A^{\dagger}A$ with $\pi_{\imath}=\nu_{\imath}-q A_{\imath}$, and its stationarity is the coupled symbol.
 
 The two terms have different algebraic characters and transform differently under a constant phase. $\mathcal{M}$ is sesquilinear and does not move: $0.169050$ at $\alpha=0,\,0.7,\,1.9,\,3.1$. $\mathcal{F}$ is bilinear and rotates at twice the angle: the ratio's argument is $1.400000$, $-2.483185$, $-0.083185$, which is $2\alpha$ modulo $2\pi$, while its modulus stays at $0.158799$. Invariance holds only at $\alpha\in\{0,\pi\}$, which is the parent's "only when the phase's square is one" as a table.
 
@@ -250,15 +250,15 @@ The constraint is a determination: $[kA]=0$ gives $a_t'=2\pi\vec\nu_\Phi\cdot\ve
 
 The temporal coefficient is $\tfrac12(\lvert\vec\pi\rvert^{2}+\nu_m^{2})$, with no $\pi_t^{2}$: $1.065000000$ at $\pi_t=0.9,\,1.6,\,2.4$ while the first spatial coefficient moves from $0.060$ to $2.535$. The primary constraint survives the coupling, because $F_{0k}$ contains no $\partial_0A_0$, and the count is four minus one in both theories.
 
-The charge carries no mass and the energy carries $\nu_m^{2}$: the charge's symbol is $-i\pi_{\imath}$ times a bilinear and the mass is not in the operator; the trace is $3\pi^{2}-4\nu_m^{2}$, which is $-\nu_m^{2}$ on the shell. The form is quadratic in the frequency, so the Legendre inversion is two-valued, and with a connection the two roots are reflections about $\omega=-\frac{2\pi \varkappa c\omicron_{\mathrm{pot}}}{h}$ rather than about zero.
+The charge carries no mass and the energy carries $\nu_m^{2}$: the charge's symbol is $-i\pi_{\imath}$ times a bilinear and the mass is not in the operator; the trace is $3\pi^{2}-4\nu_m^{2}$, which is $-\nu_m^{2}$ on the shell. The form is quadratic in the frequency, so the Legendre inversion is two-valued, and with a connection the two roots are reflections about $\omega=-2\pi \varkappa c\omicron_{\mathrm{pot}}$ rather than about zero.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 | --- | --- |
-| $\pi_{\imath}=h\nu_{\imath}-q A_{\imath}$ | The shifted four-momentum |
+| $\pi_{\imath}=\nu_{\imath}-q A_{\imath}$ | The shifted four-momentum |
 | $\varkappa$ | The coupling |
-| $\nu_m=\frac{mc}{h}$ | The mass wave number |
+| $\nu_m=mc$ | The mass wave number |
 | $[\,\pi A\,]=\pi_t a_t'+\vec\pi\cdot\vec a$ | The shifted Lorenz form of the amplitude |
 | $\mathcal{F}=\tfrac12[\,\pi A\,]^{2}$ | The field term at a mode; bilinear, picks up $e^{2i\alpha}$ |
 | $\mathcal{M}=\tfrac124\pi^{2}\nu_m^{2}A^{\dagger}A$ | The mass term at a mode; sesquilinear, invariant |
@@ -267,7 +267,7 @@ The charge carries no mass and the energy carries $\nu_m^{2}$: the charge's symb
 | $\tfrac12\nu_m^{2}(A\!\cdot\!A)$ | The longitudinal coefficient; magnitude $0.245000000$ at $2\pi\nu_m=0.7$ |
 | $\tfrac12(\lvert\vec\pi\rvert^{2}+\nu_m^{2})$ | The coefficient of $A_0^{2}$; no $\pi_t^{2}$ |
 | $3\pi^{2}-4\nu_m^{2}$ | The symbol's trace; $-\nu_m^{2}$ on the shell |
-| $\omega\mapsto-\omega-\frac{2\pi 2\varkappa c\omicron_{\mathrm{pot}}}{h}$ | The reflection the form is even under |
+| $\omega\mapsto-\omega-2\pi 2\varkappa c\omicron_{\mathrm{pot}}$ | The reflection the form is even under |
 
 ## Further Reading
 

@@ -271,7 +271,7 @@ $$
 \bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde{Ξ}_{R}=0,\qquad\bigl(\Box_\Phi-4\pi^{2}\nu_m^{2}\bigr)\tilde{Ξ}_{L}=0,
 $$
 
-since $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$ is scalar. Each value obeys the Klein–Gordon equation, and the first-order system is the pair, not the square root of a scalar operator. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+since $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$ is scalar. Each value obeys the Klein–Gordon equation, and the first-order system is the pair, not the square root of a scalar operator. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 The bosonization is not canonical. It depends on the choice of the neutral elements $j_{\imath}$ and $u_{\imath}$: the Lagrangian is built from $\check c$, and $\check c$ is built from $j$. Any orthogonal pair with $k\cdot k = -j\cdot j = 1$ serves, they are arbitrary but must be fixed; the remaining symbols $c_{\imath\jmath k}$, $c_{5,\rho\sigma}$ and the rest are reconstructed once $j$ and $k$ are chosen.
 

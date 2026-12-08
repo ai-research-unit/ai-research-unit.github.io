@@ -5195,37 +5195,129 @@ What is left in `work` is 1 296 bare letters of the kind the sample showed — `
 that *could* be the constant has been read, and the instruments that find them (`c2`/`quo`/`mc`/`ct`, the twin diff,
 and a manual pass over the dimensional forms table in §1) return names.
 
+## The tenth pass — the archives and the audits enter the scope, 2026-12-08
+
+**The exclusion was a directory list, and the pages it hid are built, not published.** `EXCLUDED_DIRS` held
+`archives` and `audits`; the ninth pass closed by calling them *out of scope by the rule the sweep already
+implements*. Two facts were missing from that sentence, and they point in opposite directions.
+
+The deploy repository does not publish them: `../ai-research-unit-deploy/.gitignore` carries `/articles_internal/`
+with the comment *internal testing only — built from the source repo, never committed or published*, and the sitemap
+has none of their 4 743-odd URLs. So nothing was being served that the runbook called finished; the exclusion was
+compatible with the publication rule.
+
+The tree is nevertheless built on every run, because `COLLECTIONS` recurses into `articles_internal`, and the
+migration's scope names `articles_internal` without excepting `archives` or `audits`. So 610 archived articles and
+61 audit notes were sitting one decision away from publication with `mc/h`, `h/(2\pi k_BT)`, `\mathrm{GeV}` and `c`
+as a speed still in them, and no instrument read them. A scope rule is not a publication rule; the exclusion is
+withdrawn, and whether the internal tree should be published is left where it belongs, in the publish decision.
+
+**Measured before the pass.** 671 files; `hbar` 2 159, `action` 3 249, `token` 518, `word` 482, `bare` 243,
+`hybrid` 60, `symbol` 14, `quotient` 13, `header` 2. The `c` census ran there for the first time: 7 345 sites in
+502 files — the same letter problem the ninth pass finished in the live collections, untouched in the archives.
+
+**The rules were one statement, not seven.** A numerator that begins with the constant of action — an optional
+coefficient, then `h`, then an optional power, then anything — loses the `h` and keeps the residue, because `h` is
+one at every power; an empty residue becomes `1`. The same nesting pattern reads the numerator and the denominator,
+so `\frac{h^{2}\,l}{8\pi}`, `\frac{3\,h^{2}}{16\pi^{2}}`, `\frac{hc}{8\pi}` and `\frac{h_t}{h}` are decided by one
+rule instead of by a family of special cases. Two guards are load-bearing: `(?!_)`, because `h_t` is a partial
+derivative or a biquaternion component and not Planck's constant, and the brace before the letter, because
+`\frac{\pi^{2} hc}{1440\pi}` hides the constant behind a numerator that does not end in `}`. Two defects were caught
+by the example set before the write: the earlier generic `h^{2}` rule fired inside a larger numerator and left
+`\frac{1}\Box_\Phi\varrho}{8\pi}`; and `\frac{3\,h^{2}}{16\pi^{2}}` was not read at all until the numerator rule
+took the nesting form. Both are in the harness, and both now pass.
+
+**What ran.** 610 archived articles: 452 changed, 5 154 substitutions. Units went through `FACTOR` — `GeV/fm`,
+`10^{40}$ GeV`, `10^{-14}$ kg`, `200\,\mu$m`, `1.55269\times10^{21}$ rad s^{-1}`, `10^{-18}$ eV`, and two
+`\mathrm{J\,s}` action annotations. Twenty sites needed a reading rather than a factor and were done by hand: the
+critical field, where the archive's `1.32\times10^{18}$ V/m` became the corpus's own `5.12\times10^{-44}`
+(`B_{\mathrm c}=m^{2}/ϙ` in the live Euler–Heisenberg page); `1\ \mathrm{GeV/fm}` in the large-coupling corner,
+which became `1.3\times10^{-39}`; and three inline `$$` breaks (`$1.642\times10^{6}$$^{2}$`), which became `$`. The
+archives carried no convention sentence, so 63 were added at the head of the pages that now state Planck numbers.
+
+**Result.** Over the 2 869 live pages, `hbar 0` and `action 0`: the constant of action is gone from the whole
+corpus, not only from the three collections the earlier passes named. Eighteen archive files still fail, with 27
+rows, and they are the *What remains* list below: one is a table whose columns *are* SI dimensions (the Pauli
+exercise, 17 rows), one is a table headed `(\mathrm{kg})` (the Petiau masses), and the rest are single annotations —
+`\mathrm{kg\,m\,s^{-1}}` beside a momentum, `\mathrm{rad\,s^{-1}}` beside a frequency, `\mathrm{m^{-2}}` beside a
+density, and five prose word hits (`per metre`, `in metres`, `in seconds`).
+
+**The audits, 61 files, are two kinds and were treated as two kinds.** Thirty-four carry the marker
+`<!-- migration: dimensional audit -->`: the four `dimensional-sweep` records, `audit-SI`, `audit-SI-progress`,
+`audit-h`, `audit-hm`, `audit-k`, `audit-nu`, `audit-potent`, `audit-purge-method`, `audit-trace`,
+`audit-unit-declarations`, `audit-index`, `audit-cell`, `audit-fluid`, `audit-bad-metric`, `audit-Pauli`,
+`audit-lagrangian-sections`, the three `damaged-*` repair records, `repair-flash`, the two applied passes
+(`mx-normalisation-option-a`, `su4-instanton-applied`), the three titles/appendix pages, `audit-cleaning`,
+`audit-conventions-shape`, and the three pages whose subject is a unit or a dimension (`fractional-dimensions`,
+`phi-psi`, `ai-physics-review`). A record of a count taken before a pass is falsified by rewriting the text it
+quotes; the marker says so on the page and every run prints the file as exempt with its hits. The other 27 are
+reviews of articles, and they are converted like articles: five took the convention sentence because conversion
+gave them Planck numbers, and the rest were already clean.
+
+**The scope rule now.** `EXCLUDED_DIRS` is `{migration-reports, __pycache__}`. `--all` reads 2 903 files, prints
+`exempt 34`, and computes the totals, the failing count and the sentence count over the live pages only, so a record
+can no longer hide either itself or the corpus behind a directory name. With `archives` and `audits` in scope the
+sweep reports `token 28, bare 2, hybrid 2, word 13, header 1, hbar 0, action 0, markup 3` and 18 failing files.
+
+**The three slugs.** The three `c`-bearing names are renamed with `git mv`, listed in `REDIRECTS`, and relinked in
+25 pages — the `v\to0` article, the local-thermal-structure article (two files, plain and simplified) and the
+Darwin Lagrangian. The build retires 47 slugs and the sitemap lists 4 743 pages.
+
+**A class no shape reads, found while reading a diff.** The `Approximations` collection writes its limits as
+coordinates: `$h\to0$`, `$v/c\to0$`, `$m\to0$`, `$G\to0$` are the corner labels of its lattice — 83 sites of
+`h\to0` alone, and 9 more sentences that define an action *modulo* `$h$`. With `h=1` the first of these is no longer
+a limit, nothing tends to zero, and the same holds for `G\to0` and for `v/c` once `c` is one. These pages pass every
+shape the sweep reads, and they are not migrated in any sense that matters: a corner has to be re-described (a large
+action against `h`, a mass large against the Planck mass, a velocity that is a fraction of one) before the collection
+is coherent. That is an editorial decision about a coordinate system rather than a substitution, so it is left whole
+rather than half-done, and it is not counted in the 18 files below.
+
 ## What remains — the whole list
 
-**The migration is finished.** No unit token, no `k_B`, no `G`, and no `c` standing for a dimensioned speed survives
-in the three scopes: on 9 pages the letter is gone entirely, and every remaining one is either a declared ratio (a
-medium's own speed, dimensionless already) or a name that was read and recorded. What is left
-is one publish decision, one optional URL change, two declared constants, and instrument boundaries recorded rather
-than fixed.
+**The three collections are finished; the archives are not, and they are now in scope.** Over the 2 869 live pages
+the constant of action, `k_B`, `G` and the dimensioned `c` are gone from `articles_physics`,
+`articles_physics_simplified` and `articles_internal` proper. What the removal of the directory exclusion exposed is
+that `articles_internal/archives` (610 articles) and `articles_internal/audits` (61 notes) build the same body of text
+with the same defects — unpublished, since the deploy repository ignores `/articles_internal/`, but built on every
+run — and that the archives have never been through the `c` pass at all.
 
-1. **Publish the deploy folder — the one open decision.** The build is rebuilt and current:
-   `../ai-research-unit-deploy`, branch `pages`, 71 modified files (404 insertions, 388 deletions). `git -C ../ai-research-unit-deploy add -A &&
-   git commit` there is the publish. This note does not make it, because a commit on the publishing branch is the
-   user's decision and the build files say so.
-2. **The three stale slugs**, if the URLs are to match the titles. `REDIRECTS` exists; each rename is one entry plus
-   one `git mv` per file, and the gate's link shape names every sibling that still points at the old name. Not done:
-   it is a URL change, not a unit.
-3. **The `\epsilon_0` / `\mu_0` count of 9 + 6** — the table at § *The last two constants* — is a reading, not a
+1. **The `c` pass over the archives — the largest open job.** 7 629 sites in 510 files, re-measured after the `h`
+   pass (which turned `hc` into `c` and so raised the count from 7 345). The method is the seventh and ninth pass
+   again, with one instrument missing: no archive has a live or simplified twin — measured, `0 of 610` — so
+   `migration_c_twin_diff.py` has nothing to compare and the reading has to be done on the census columns alone.
+2. **The 18 residual files, in four classes.** (a) The Pauli exercise, 17 rows in one table whose columns *are* SI
+   dimensions (`(\mathrm{kg\,m\,s^{-1}})^2`, `\mathrm{kg\,m^2\,s^{-2}}`, `\mathrm V\,m^{-1}`): in Planck units
+   every entry is `1`, so the table's argument — that the coefficients carry different powers of `h` — has to be
+   restated, not substituted; its simplified twin carries one row of the same kind. (b) The Petiau masses, a table
+   headed `Barut's formula (\mathrm{kg})` / `measured (\mathrm{kg})`: the rows are Planck mass ratios already, and
+   the header is the whole defect. (c) Single annotations on a number: `\mathrm{kg\,m\,s^{-1}}` beside a momentum
+   in the plane-wave exercise, `\mathrm{rad\,s^{-1}}` beside a frequency in the polar-variables page, the
+   `\mathrm{m^{-2}}` in the Klein–Gordon case (whose `\nu_\Phi` vector was already dimensionless: the token was a
+   leftover declaration). (d) Five prose word hits — `per metre`, `in metres` (twice), `in seconds` — each of which
+   names the dimension of a quantity the surrounding sentence already defines.
+3. **Publish the deploy folder — the one open decision.** The build is rebuilt and current on
+   `../ai-research-unit-deploy`, branch `pages`: 194 modified pages, the three renamed slugs retired with redirects,
+   four sitemaps rewritten at 4 743 URLs. `git -C ../ai-research-unit-deploy add -A && git commit` there is the
+   publish. This note does not make it, because a commit on the publishing branch is the user's decision and the
+   build files say so. The internal tree is not part of it in either direction: `/articles_internal/` is in that
+   repository's `.gitignore`, so its 610 rebuilt archive pages exist on disk and in no commit.
+4. **The three stale slugs are renamed and redirected** — `v-over-c` to `v-to-zero`, `kb-as-the-scale` to
+   `the-temperature-as-the-scale`, and the Darwin Lagrangian's `inverse-c-squared` to `v-squared`, one `git mv` pair
+   each plus one entry each in `REDIRECTS`, with 25 pages relinked. Nothing is left here but the traffic question,
+   which is the user's: a redirect keeps the URL working, not the search rank.
+5. **The `\epsilon_0` / `\mu_0` count of 9 + 6** — the table at § *The last two constants* — is a reading, not a
    queue, and the census will keep printing it.
-4. **Out of scope by the rule the sweep already implements**: `articles_internal/archives/` and
-   `articles_internal/audits/` quote `mc/h`, `h/(2\pi k_BT)` and the SI constants on purpose, because their subject
-   *is* the pre-migration text.
-5. **Instrument boundaries, recorded and not fixed.** (a) Shape 12 reads `\frac` inside math spans only, so a
+6. **Instrument boundaries, recorded and not fixed.** (a) Shape 12 reads `\frac` inside math spans only, so a
    fraction inside a fenced code block is not checked — no such block in the corpus prints one, and widening the rule
    would make every code sample a candidate. (b) The c census cannot separate a coefficient from a speed from a
-   frequency unit, which is what the seventh pass demonstrates and the ninth pass had to work around by hand; its
-   `mc` column is a question, never a verdict. (c) `migration_c_twin_diff.py` compares spans textually, so a mirror
-   that paraphrases an equation prints as a difference; the 160 remaining spans were therefore read, not counted.
-   (d) A page that declares a speed of its own while the census cannot see the declaration falls into `open`; the
-   `medium` role is a regex over four sentence forms, not an understanding — `velocity-space-as-hyperbolic-geometry`
-   is the case, and it cost a whole attempted pass before the symbols line was read.
+   frequency unit; its `mc` column is a question, never a verdict. (c) `migration_c_twin_diff.py` compares spans
+   textually, and it is blind in the archives by construction, since they have no twins. (d) A page that declares a
+   speed of its own while the census cannot see the declaration falls into `open`; the `medium` role is a regex over
+   four sentence forms, not an understanding. (e) The exemption marker is per file, so a converted review and an
+   untouched record look the same to the totals; the sweep prints the exempt files with their hit counts so the
+   difference can be read, but nothing checks that a file marked as a record really is one.
 
-And one reading that is not work: the six `word` hits are review-level false positives (the barn, the metre, "in
-second order"); the 530 `mixed` hits are exponent tables, because a Planck number beside a percentage fires the
-pattern; the 61 `angle` hits are `rad` and `sr`, kept on purpose; and the 3 241 `h?` hits on the constants census are
-the letter `h` in formulas, not the constant.
+And the readings that are not work: the `mixed` hits are exponent tables, because a Planck number beside a
+percentage fires the pattern; the `angle` hits are `rad` and `sr`, kept on purpose; the `token` and `word` hits in
+the 34 marked records are the subject of the record; and the `h?` hits on the constants census are the letter `h` in
+formulas, not the constant.

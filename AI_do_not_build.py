@@ -51,6 +51,12 @@ COLLECTIONS = [
 # So every rename leaves a stub here — a meta refresh plus a canonical — and
 # this list grows and never shrinks. Keyed by (collection, old slug).
 REDIRECTS = {
+    ("physics", "forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down"):
+        "forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down",
+    ("physics", "the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error"):
+        "the-darwin-lagrangian-the-exact-v-squared-current-current-term-and-its-z-alpha-squared-error",
+    ("physics", "the-local-thermal-structure-kb-as-the-scale-of-imaginary-time"):
+        "the-local-thermal-structure-the-temperature-as-the-scale-of-imaginary-time",
     ("physics", "the-sixteen-weyl-fields-above-m-c"):
         "the-eight-weyl-fields-above-m-c",
     ("physics", "the-content-above-m-c-fifteen-connections-sixteen-weyl-fields-and-one-hermitian-scalar"):

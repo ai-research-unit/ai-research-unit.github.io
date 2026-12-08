@@ -15,7 +15,7 @@ The functional is the photon's kinetic term, the fermion's kinetic and mass term
 
 ### 2. One derivative, therefore one charge
 
-Both matter fields couple to the photon through the same covariant derivative $\tilde\nabla_\Phi+\frac{2\pi iq}{h}\tilde A_\Phi$. Because the derivative is one object, the charge in the fermion's vertex is the same number as the charge in the scalar's. Universality is a consequence of the construction, not a fine-tuning.
+Both matter fields couple to the photon through the same covariant derivative $\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$. Because the derivative is one object, the charge in the fermion's vertex is the same number as the charge in the scalar's. Universality is a consequence of the construction, not a fine-tuning.
 
 ### 3. The group is abelian
 

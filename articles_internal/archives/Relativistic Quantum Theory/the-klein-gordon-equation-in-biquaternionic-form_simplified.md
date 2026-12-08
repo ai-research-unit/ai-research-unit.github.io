@@ -1,11 +1,13 @@
 # __The Klein–Gordon Equation in Biquaternionic Form (simplified)__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-klein-gordon-equation-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The biquaternion Klein–Gordon equation $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi=0$ has a central scalar operator with real coefficients, so it is exactly four decoupled scalar equations, its spin-zero field is one complex number and not four, its dispersion relation is the textbook one, and the framework's $\mathbb{B}_\Psi/\mathbb{B}_\Phi$ split does not organize it — the doubling it needs is the spinor one.
 
-**Symbols:** $\tilde\Xi=\Xi_te_t+\Xi_x\vec e_x+\Xi_y\vec e_y+\Xi_z\vec e_z$; $e_t=1$, $\vec e_\imath^2=-e_t$; $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^2/\partial r_t^{\prime 2}$; $\nu_m=mc/h$; $\mathbb{B}_C=\mathrm{span}_{\mathbb{R}}\{e_t,ie_t\}$ the centre; $\mathbb{B}_\Psi$ and $\mathbb{B}_\Phi$ the Hermitian $\pm1$ eigenspaces; $\tilde\Upsilon_\Phi=i\frac{\omega}{2\pi c}e_t+\vec\nu_\Phi$ the wave biquaternion; $\rho$ the charge density; $\theta_{\mathrm{rst}}=2\pi\nu_mr_t^{\prime}$ the rest phase; $f=e^{-i\theta_{\mathrm{rst}}}$.
+**Symbols:** $\tilde\Xi=\Xi_te_t+\Xi_x\vec e_x+\Xi_y\vec e_y+\Xi_z\vec e_z$; $e_t=1$, $\vec e_\imath^2=-e_t$; $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^2/\partial r_t^{\prime 2}$; $\nu_m=mc$; $\mathbb{B}_C=\mathrm{span}_{\mathbb{R}}\{e_t,ie_t\}$ the centre; $\mathbb{B}_\Psi$ and $\mathbb{B}_\Phi$ the Hermitian $\pm1$ eigenspaces; $\tilde\Upsilon_\Phi=i\frac{\omega}{2\pi c}e_t+\vec\nu_\Phi$ the wave biquaternion; $\rho$ the charge density; $\theta_{\mathrm{rst}}=2\pi\nu_mr_t^{\prime}$ the rest phase; $f=e^{-i\theta_{\mathrm{rst}}}$.
 
 ## The Load-Bearing Ideas
 
@@ -33,13 +35,13 @@ The obstruction is for a scalar coefficient; Alexeyeva's vector coefficient fare
 
 With $\tilde\Upsilon_\Phi=i\frac{\omega}{2\pi c}e_t+\vec\nu_\Phi$ and $\tilde R_\Phi=ir_t^{\prime}e_t+\vec r$, the phase $2\pi\mathrm{Sc}(\tilde\Upsilon_\Phi\tilde R_\Phi^{\natural})=2\pi(-\nu_t^{\prime}r_t^{\prime}+\vec\nu_\Phi\cdot\vec r)$ is real for $\nu_t^{\prime}=\omega/(2\pi c)$; on $\tilde\Xi=\tilde\Xi_0\exp(-i\theta_{\mathrm{pwp}})$ the exponent is central so the exponential is central, and $\Box_\Phi\tilde\Xi=4\pi^2(\nu_t^{\prime 2}-\nu_\Phi^2)\tilde\Xi$.
 
-The mass shell is $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\nu_m^2$, that is $-\nu_t^{\prime 2}+\nu_\Phi^2=-\nu_m^2$, giving $\omega^2=4\pi^2c^2(\nu_\Phi^2+\nu_m^2)$ — the standard $E^2=p^2c^2+m^2c^4$ under $E=hc\nu_t^{\prime}$ and $p=h\nu_\Phi$. The two branches $\omega=\pm2\pi c\sqrt{\nu_\Phi^2+\nu_m^2}$ are one dispersion relation with opposite signs, not two equations, and no choice of $\vec\nu_\Phi$ or $m$ removes the negative root. A case: $c/c_0=2$, $\nu_m=1.4\ \mathrm{m^{-1}}$, $\vec\nu_\Phi=(0.9,-0.5,0.3)\ \mathrm{m^{-1}}$ gives $\omega\approx3.527\,c_0\ \mathrm{m^{-1}}$.
+The mass shell is $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\nu_m^2$, that is $-\nu_t^{\prime 2}+\nu_\Phi^2=-\nu_m^2$, giving $\omega^2=4\pi^2c^2(\nu_\Phi^2+\nu_m^2)$ — the standard $E^2=p^2c^2+m^2c^4$ under $E=c\nu_t^{\prime}$ and $p=\nu_\Phi$. The two branches $\omega=\pm2\pi c\sqrt{\nu_\Phi^2+\nu_m^2}$ are one dispersion relation with opposite signs, not two equations, and no choice of $\vec\nu_\Phi$ or $m$ removes the negative root. A case: $c/c_0=2$, $\nu_m=5.6719\times10^{-35}$, $\vec\nu_\Phi=(0.9,-0.5,0.3)$ gives $\omega\approx3.527\,c_0$.
 
 ### 6. The current and its two defects
 
 For $\tilde\Xi=\Xi e_t\in\mathbb{B}_C$, $\tilde J_\Phi=ic\rho e_t+\vec j\in\mathbb{B}_\Phi$ with $\rho=\frac{i}{4\pi\nu_m}(\tilde\Xi^{*}\partial_{r_t^{\prime}}\tilde\Xi-\tilde\Xi\partial_{r_t^{\prime}}\tilde\Xi^{*})$ and $\vec j=-\frac{ic}{4\pi\nu_m}(\tilde\Xi^{*}\vec\nabla_\Phi\tilde\Xi-\tilde\Xi\vec\nabla_\Phi\tilde\Xi^{*})$; conservation is $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=0$, equivalently $c\partial_{r_t^{\prime}}\rho+\vec\nabla_\Phi\cdot\vec j=0$, a one-line verification. The current lies in the material sector, as the four-current of relativistic mechanics does.
 
-Two defects: $\rho$ is not positive definite — for the positive-frequency wave $\rho=\frac{hf_{\mathrm{frq}}}{mc^2}|N|^2>0$, while for the negative-frequency branch the same computation gives $\rho<0$ with the same magnitude, so the branches carry opposite charges; and the equation is not a single-particle equation, since a one-particle interpretation needs a positive conserved probability and a stable notion of "the" state.
+Two defects: $\rho$ is not positive definite — for the positive-frequency wave $\rho=\frac{f_{\mathrm{frq}}}{mc^2}|N|^2>0$, while for the negative-frequency branch the same computation gives $\rho<0$ with the same magnitude, so the branches carry opposite charges; and the equation is not a single-particle equation, since a one-particle interpretation needs a positive conserved probability and a stable notion of "the" state.
 
 ### 7. The sector split does not fit
 

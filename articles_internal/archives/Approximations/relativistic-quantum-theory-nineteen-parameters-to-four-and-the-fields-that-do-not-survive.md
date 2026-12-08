@@ -133,7 +133,7 @@ $e$ survives the projection as a *derived* number and arrives here *primitive*. 
 
 $\theta_W$ does not merely lose its carrier, it loses its meaning, because it was the angle between two neutral connections and here there is one. That is a stronger statement than "the $Z$ is heavy": a heavy $Z$ leaves the angle definable and unmeasurable, whereas one neutral connection leaves it undefined.
 
-And two constants appear that are not parameters at all. The action quantum $h$ enters the covariant derivative's phase, $\tilde\nabla_\Phi+\frac{2\pi i q}{h}\tilde A_\Phi$, and the speed $c$ enters $\Box_\Phi$. The display carries neither, being written in units where both are one, and no row is multiplied by either. The census's own test settles it: a parameter is a number a row is multiplied by. $h$ multiplies nothing; it sits in the argument of an exponential, which is a rewriting of a derivative. So the category has four parameters and two unit conversions, and a count of six would be a count in the wrong kind.
+And two constants appear that are not parameters at all. The action quantum $h$ enters the covariant derivative's phase, $\tilde\nabla_\Phi+2\pi i q\tilde A_\Phi$, and the speed $c$ enters $\Box_\Phi$. The display carries neither, being written in units where both are one, and no row is multiplied by either. The census's own test settles it: a parameter is a number a row is multiplied by. $h$ multiplies nothing; it sits in the argument of an exponential, which is a rewriting of a derivative. So the category has four parameters and two unit conversions, and a count of six would be a count in the wrong kind.
 
 ## The Three Blocks Are Not Equidistant
 
@@ -237,13 +237,13 @@ The two tables above grade **rows** of a Lagrangian. This section grades **prope
 - **Represented.** The algebra supplies the **slot** and cannot supply the **number**. Test: replace the number by a letter; if every claim survives, it was represented. The mass value and the charge value pass this test, which is why no amount of algebra removes them.
 - **Outside.** There is no slot at all — not a number missing but a **structure** missing. Test: does the vocabulary even exist? The anomalous moment and the $V-A$ chiral coupling fail it: nothing in $\mathbb{B}$ or in the Dirac equation is about them.
 
-**The line the framework does not cross is the line between a form and a value.** Every item that grades *Derived* is a **form**: a representation, a conservation law, a coupling structure, a sign pattern. Every item that grades *Represented* is a **number**: $m_e$, $e$, the quantum $\frac{h}{4\pi}$. The pattern is not a coincidence of this list, and the reason is one sentence: **an algebraic identity contains no numbers.** The algebra can say *which* slot a number occupies, what its sign must be, and what it multiplies — and it can never say what the number is, because the number is not in it.
+**The line the framework does not cross is the line between a form and a value.** Every item that grades *Derived* is a **form**: a representation, a conservation law, a coupling structure, a sign pattern. Every item that grades *Represented* is a **number**: $m_e$, $e$, the quantum $\frac{1}{4\pi}$. The pattern is not a coincidence of this list, and the reason is one sentence: **an algebraic identity contains no numbers.** The algebra can say *which* slot a number occupies, what its sign must be, and what it multiplies — and it can never say what the number is, because the number is not in it.
 
 Three instances, and they are the same instance three times.
 
 | Property | Form, which is derived | Value, which is represented |
 |---|---|---|
-| spin | the two-dimensional representation; the half-integer weight | the magnitude $\frac{h}{4\pi}$ |
+| spin | the two-dimensional representation; the half-integer weight | the magnitude $\frac{1}{4\pi}$ |
 | current | that $\tilde J_\Phi\in\mathbb{B}_\Phi$ and $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_\Phi)=0$ | the charge $e$ and its sign |
 | mass | that the mass term couples the two chirality values **off-diagonally**, as the unique Lorentz-invariant such coupling | $m_e$ |
 
@@ -271,7 +271,7 @@ Three instances, and they are the same instance three times.
 12. The chain. Four arrows, the first forced by the tower's blindness, the second by $e\le\min(g,g_{\mathrm Y})$, the third and fourth by discreteness.
 13. The order of the last two. They commute, so the category is a product of two independent restrictions.
 14. The reproduced cases. $2,3,4,5,7$; refused, $6$ and $8$.
-15. The grades of a property. Derived for forms — representation, conservation law, coupling structure; Represented for numbers — $m_e$, $e$, $\frac{h}{4\pi}$; Outside for structures the vocabulary lacks; and derived *conditionally* for $g=2$, which needs minimal coupling as an input.
+15. The grades of a property. Derived for forms — representation, conservation law, coupling structure; Represented for numbers — $m_e$, $e$, $\frac{1}{4\pi}$; Outside for structures the vocabulary lacks; and derived *conditionally* for $g=2$, which needs minimal coupling as an input.
 16. The line. An algebraic identity contains no numbers, so the framework derives forms and never values, in the three rows that are one row.
 17. The discriminator. Absent, and absent structurally: two spin-$\tfrac12$ fields of equal charge and mass are the same field to this algebra.
 

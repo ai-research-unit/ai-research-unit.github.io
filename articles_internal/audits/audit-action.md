@@ -212,7 +212,7 @@ carrier sentence or names the condition; `—` means the stated result contains 
 | # | article | verdict | evidence | action |
 |---|---|---|---|---|
 | 66 | *The Spectral Triple of the Biquaternion Algebra* | **X** | an external programme — non-commutative geometry — not a step of the chain | keep |
-| 67 | *The Three Scales: $c$, $\hbar$ and $k_B$* | **X** | a cross-cutting essay on the shape of the chain | keep |
+| 67 | *The Three Scales: $c$, $\frac{1}{2\pi}$ and $k_B$* | **X** | a cross-cutting essay on the shape of the chain | keep |
 | 68 | *Ostrogradsky, or Why No Rung Goes Past Two Derivatives* | **X** | a prohibition the chain obeys, not a step | keep |
 
 ### 3.8 The distribution
@@ -372,7 +372,7 @@ one-component articles declare their column and add the dictionary.
 ### 4.3 The kinetic bridge is scalar
 
 The kinetic bridge is load-bearing: the fluid's quantum pressure is read from the Wigner object's
-$\hbar$-expansion. If the object is scalar, the quantum pressure is scalar.
+$\frac{1}{2\pi}$-expansion. If the object is scalar, the quantum pressure is scalar.
 
 **The evidence.** *The Wigner Function* defines the standard function for the central case:
 
@@ -393,7 +393,7 @@ body uses the non-relativistic reduction. The body is honest about it; the title
 > operator $H=\lvert\vec u_p\rvert^{2}/2m+V(\vec u_r)$."* —
 > `relativistic-wigner-function-and-quantum-kinetics.md:17`
 
-The $\hbar$-expansion of the non-relativistic scalar Wigner function is a legitimate article; it is not a
+The $\frac{1}{2\pi}$-expansion of the non-relativistic scalar Wigner function is a legitimate article; it is not a
 relativistic Wigner article, and it is not a general kinetic bridge.
 
 **The substitution test.** Take a Dirac field. The Wigner transform is a $4\times4$ matrix (or a $2\times2$
@@ -408,7 +408,7 @@ scalar bridge cannot produce the matrix fluid's quantum pressure.
    band's element, with the internal index left open; take the trace over the internal index for the scalar
    marginal; state that the spin and matrix cases keep the index. Add the spin case as a worked example. This is
    a medium rewrite, but it preserves the bridge's slot.
-2. **Retitle and move *Relativistic Wigner*.** The current article is *The $\hbar$ Expansion of the Scalar Wigner
+2. **Retitle and move *Relativistic Wigner*.** The current article is *The $\frac{1}{2\pi}$ Expansion of the Scalar Wigner
    Function*; it belongs in the non-relativistic category, beside the Wigner article's non-relativistic
    reduction. If a relativistic Wigner article is wanted, it is a separate article and must use the relativistic
    Hamiltonian, not $p^{2}/2m+V$.
@@ -534,7 +534,7 @@ the two **R** (move or update) rows.
 |---|---|---|---|---|
 | **P1** | *Hamiltonian Field Theory* | rewrite in place: generic Legendre transform + regularity table + bracket on a module; scalar as the first column | load-bearing for three later sections; currently scalar-only | high |
 | **P2** | *The Wigner Function* | rewrite for a general element; add the spin case | the kinetic bridge's marginals are scalar | medium |
-| **P2** | *Relativistic Wigner Function* | retitle *The $\hbar$ Expansion of the Scalar Wigner Function* and move to the non-relativistic category, or rewrite the relativistic case | the title says relativistic; the body is non-relativistic scalar | low (move) |
+| **P2** | *Relativistic Wigner Function* | retitle *The $\frac{1}{2\pi}$ Expansion of the Scalar Wigner Function* and move to the non-relativistic category, or rewrite the relativistic case | the title says relativistic; the body is non-relativistic scalar | low (move) |
 | **P2** | *The Two-Fluid Model* | move to the KG band or the non-relativistic/condensed-matter category; if kept, retitle as the scalar condensate | the model is one scalar field's state, not a general fluid | low |
 | **P2** | *A Matrix-Valued Charge* | move to *Biquaternion Universe Primordial Model* beside *The Primordial Force Law and the Two Wong Terms* | the article is the $\mathrm{SU}(4)$ column, not a general tool | low |
 | **P2** | *Bosonization* | move to *Other aspects* or a special-topics list; if kept, retitle *in Two Dimensions* and put it after the general objects | a 2D duality, not a general object built on the ladder | low |
@@ -684,7 +684,7 @@ single article.**
 |---|---|---|---|
 | 3 | **S** | *Hamiltonian Field Theory* | new `## The Generic Case: The Legendre Transform on a Module` (module and dual module, $\Pi=\delta L/\delta(\partial_{t}X)$, the Hessian, the regularity table at the five rungs, the bracket as the inverse Hessian, the Dirac bracket where it fails); `## The Other Four Columns` promoted from `###` and reordered; `## What the Transcription Does and Does Not Give` and `## Summary` reframed per column, with the generic statement first and the Klein–Gordon column labelled as the worked one; three notation rows added. |
 | 26 | **S** | *The Wigner Function* | the zeroth marginal restated as the element $\tilde\Xi^{*}\tilde\Xi$ with $\mathrm{Sc}$ taken, in the introduction, in the definition and in the derivation; new `## The Internal Index` with the four columns — nothing at the central rungs, the spin density at the Dirac rung, the polarization one rank higher at the Proca rung, the four partial densities at the matrix rung — and the pressure as the scalar part of the second moment. |
-| 27 | **S** | *Relativistic Wigner Function* | retitled ***The $\hbar$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping***, with a scope paragraph separating the two halves: the expansion is the non-relativistic reduction's and fills the scalar column, the bookkeeping of the drift, the flow and the shell is relativistic, and the four-dimensional transform with the shell built in is named as not written. |
+| 27 | **S** | *Relativistic Wigner Function* | retitled ***The $\frac{1}{2\pi}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping***, with a scope paragraph separating the two halves: the expansion is the non-relativistic reduction's and fills the scalar column, the bookkeeping of the drift, the flow and the shell is relativistic, and the four-dimensional transform with the shell built in is named as not written. |
 | 37 | **I** | *The Two-Fluid Model* | kept, with the scope banner the audit's rule 4 asks for: one amplitude, two densities, no internal index, and the spin axis named as the spin-fluid articles'. |
 | 40 | **I** | *A Matrix-Valued Charge Cannot Be Contracted* | kept, with a new `## The Column This Article Works, and the Columns It Does Not`, which states the trichotomy as general and names the other three columns' fillers. |
 | 58 | **I** | *Bosonization* | retitled ***Bosonization in Two Dimensions***, a two-dimensionality banner in the first paragraph, and moved from *The Objects Built on the Ladder* to *Other aspects*, with the objects' list corrected to eight. |
@@ -865,7 +865,7 @@ Numbers are the stable identifiers of §3; 69 is the dictionary. Every row was r
 | 24 | *Schwinger–Keldysh* | **U** | the contour and the doubled field are carrier-free |
 | 25 | *The Discrete Lattice and the Thermal Circle* | **X** | two disciplines of discreteness compared; not a step |
 | 26 | *The Wigner Function* | **U1** | internal-index table at four rungs; the scalar column worked |
-| 27 | *The $\hbar$ Expansion of the Wigner Function* | **U1** | scope paragraph separating the two halves of the title |
+| 27 | *The $\frac{1}{2\pi}$ Expansion of the Wigner Function* | **U1** | scope paragraph separating the two halves of the title |
 | 28 | *The Local Thermal State* | **C** | condition: one-component; the shape every column must have is stated |
 | 29 | *The Chemical Potential* | **U1** | scope paragraph; the four matrix potentials named |
 | 30 | *The Equation of State* | **C** | condition: one-component; the multi-component pointer added |

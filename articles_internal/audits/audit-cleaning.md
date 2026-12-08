@@ -1,5 +1,7 @@
 # __Cleaning Rules: Removing the Workshop and Keeping the Physics__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Executed once, and written from that pass.** The rules below were distilled after one cleaning of `articles_internal/internal-note-the-fourth-colour-left-right-model.md`, which removed 6 403 words, every bold marker, and twelve of its thirty-two tables without touching an equation. The numbers are in §11, and they are the only evidence that the pass was mechanical rather than editorial.
 
 *What the file is for.* It is the checklist for the next cleaning: what to remove, what to keep, what to verify, and in what order. It is a pass over one file, not a licence to sweep the corpus.

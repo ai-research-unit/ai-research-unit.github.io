@@ -7,26 +7,26 @@
 
 The path integral expresses the propagator of a quantum system as a sum over histories, each weighted by $\exp(i\theta_{\mathrm{act}})$. For a particle with position degrees of freedom the histories are trajectories, and the action is the integral of a Lagrangian. For a **spin**, there is no position; the histories must be built from the state space itself, and the natural choice is the space of **spin coherent states** — the sphere of directions of the spin. The resulting path integral is the subject of this article, in the biquaternion algebra $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ of the read-list articles.
 
-Throughout this article $\theta_{\mathrm{act}}:=\frac{2\pi \mathrm{Re}\,S}{h}$ is the angle of the action: it is real whenever the action is real, and it is the angle the wave form carries. The weight $\kappa_{\mathrm{act}}:=-\frac{2\pi \mathrm{Im}\,S}{h}$ accompanies it, zero for a real action and positive for a decaying amplitude, so that $\exp(i\theta_{\mathrm{act}})=\exp(i\theta_{\mathrm{act}})\exp(-\kappa_{\mathrm{act}})$. A complex action carries both factors; a real action carries the angle alone.
+Throughout this article $\theta_{\mathrm{act}}:=2\pi \mathrm{Re}\,S$ is the angle of the action: it is real whenever the action is real, and it is the angle the wave form carries. The weight $\kappa_{\mathrm{act}}:=-2\pi \mathrm{Im}\,S$ accompanies it, zero for a real action and positive for a decaying amplitude, so that $\exp(i\theta_{\mathrm{act}})=\exp(i\theta_{\mathrm{act}})\exp(-\kappa_{\mathrm{act}})$. A complex action carries both factors; a real action carries the angle alone.
 
 The spin path integral has one feature that distinguishes it from the particle path integral and that ties it to the geometric phase: the kinetic term of the action is not a total derivative. It is the **Wess–Zumino term**
 
 $$
-S_{WZ} =i\,\frac{h}{2\pi}\int_0^T\langle  z(r'_t)|\,\partial/\partial r'_t\,|z(r'_t)\rangle\,dr'_t,
+S_{WZ} =i\,\frac{1}{2\pi}\int_0^T\langle  z(r'_t)|\,\partial/\partial r'_t\,|z(r'_t)\rangle\,dr'_t,
 $$
 
-whose value over a closed loop is $-\frac{h}{2\pi}$ times one half the oriented solid angle, i.e. the geometric phase. The path integral thus contains the geometric phase as a piece of its action, and the classical equations of motion come from varying the whole action, Wess–Zumino term included.
+whose value over a closed loop is $-\frac{1}{2\pi}$ times one half the oriented solid angle, i.e. the geometric phase. The path integral thus contains the geometric phase as a piece of its action, and the classical equations of motion come from varying the whole action, Wess–Zumino term included.
 
 This article establishes:
 
-1. **The coherent-state path integral for spin-1/2.** The resolution of identity on $\mathbb{CP}^1$, the overlap, the action $S = \int(i\,\frac{h}{2\pi}\langle  z|dz/dr'_t\rangle - \langle  z|\tilde H_\Psi|z\rangle)dr'_t$, and the measure.
+1. **The coherent-state path integral for spin-1/2.** The resolution of identity on $\mathbb{CP}^1$, the overlap, the action $S = \int(i\,\frac{1}{2\pi}\langle  z|dz/dr'_t\rangle - \langle  z|\tilde H_\Psi|z\rangle)dr'_t$, and the measure.
 2. **The Wess–Zumino term is the geometric phase.** For a closed loop of the star, $\int i\langle z|dz/dr'_t\rangle\,dr'_t = -\theta_{\mathrm{sol}}{}_{\mathrm{sgn}}/2$, exactly the solid-angle phase of the spin-1/2 holonomy; verified below on a one-parameter family of loops.
 3. **The saddle point is Larmor precession.** Varying the action with the Wess–Zumino term included gives the classical equation $d\vec s_{\Psi}/dr'_t = \frac{\gamma}{c}\,\vec s_{\Psi}\times\vec B$ (the Bloch/Larmor equation), so the classical spin is the saddle point of the spin path integral.
 4. **The spinor (Grassmann) form.** The same propagator can be written as a path integral over a two-component spinor with the constraint $\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\tilde{Ξ} = 1$; the two forms are related by the change of variables $\varkappa_{\mathrm{stg}} = \tilde{Ξ}_{2}/\tilde{Ξ}_{1}$.
 5. **The double cover is visible in the path integral.** The coherent-state integral is over the sphere of idempotents and loses the phase; the spinor integral is over the double cover and retains it. The Wess–Zumino term is the obstruction to writing the action purely in terms of the idempotent.
 6. **Topological consequences.** The Wess–Zumino term is a topological term whose coefficient is the spin; it controls spin tunnelling and the quenching of the tunnelling amplitude, and it is the same object as the curvature quantisation of the geometric-phase articles.
 
-The notation is that of the read-list articles: $\tilde{S}_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$, $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t\pm i\vec u)$, $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$, the reduction formula $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, and the isomorphism $\mathsf{M}_2$ with $i\vec e_{\imath}\mapsto\sigma_{\imath}$.
+The notation is that of the read-list articles: $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$, $\tilde\Pi_{\mathrm{id},1,2}(\vec u) = \tfrac12(e_t\pm i\vec u)$, $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t+i\vec s_{\Psi})$, the reduction formula $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, and the isomorphism $\mathsf{M}_2$ with $i\vec e_{\imath}\mapsto\sigma_{\imath}$.
 
 The companion articles supply the pieces:
 - Companion article *The Path Integral in Biquaternionic Form*, for the path integral in the algebra and its classical limit.
@@ -69,14 +69,14 @@ where $d^2z$ is the ordinary area element in the complex plane. The measure is t
 Discretise the time interval $[0,T]$ into $N$ slices of width $\epsilon = T/N$. Inserting $\mathbb{1}$ at each intermediate time and using the short-time limit of the propagator,
 
 $$
-\langle  z_{k+1}|\exp(-\frac{2\pi i\,\epsilon\,\tilde{H}_{\Psi}}{h})|z_{\imath}\rangle
-\approx  \langle  z_{k+1}|z_{\imath}\rangle\,\exp(-i\epsilon\langle  z_{\imath}|\tilde H_\Psi|z_{\imath}\rangle\frac{2\pi}{h}),
+\langle  z_{k+1}|\exp(-2\pi i\,\epsilon\,\tilde{H}_{\Psi})|z_{\imath}\rangle
+\approx  \langle  z_{k+1}|z_{\imath}\rangle\,\exp(-i\epsilon\langle  z_{\imath}|\tilde H_\Psi|z_{\imath}\rangle2\pi),
 $$
 
 the propagator becomes
 
 $$
-G_{\mathrm{prop}}(z_f,T;z_i,0) = \lim_{N\to\infty}\left(\frac{2}{\pi}\right)^{\!N}\int\prod_{k=1}^{N-1}\frac{d^2z_{\imath}}{(1+|z_{\imath}|^2)^2}\prod_{k=0}^{N-1}\langle  z_{k+1}|z_{\imath}\rangle\,\exp(-\frac{2\pi i\,\epsilon}{h}\langle  z_{\imath}|\tilde H_\Psi|z_{\imath}\rangle),
+G_{\mathrm{prop}}(z_f,T;z_i,0) = \lim_{N\to\infty}\left(\frac{2}{\pi}\right)^{\!N}\int\prod_{k=1}^{N-1}\frac{d^2z_{\imath}}{(1+|z_{\imath}|^2)^2}\prod_{k=0}^{N-1}\langle  z_{k+1}|z_{\imath}\rangle\,\exp(-2\pi i\,\epsilon\langle  z_{\imath}|\tilde H_\Psi|z_{\imath}\rangle),
 $$
 
 with $z_0 = z_i$, $z_N = z_f$. This is the spin-1/2 path integral in its fully explicit form.
@@ -91,13 +91,13 @@ $$
 \prod_{\imath}\langle  z_{k+1}|z_{\imath}\rangle
 \;\longrightarrow\;
 \exp\!\left(-\int_0^T\langle  z|\partial/\partial r'_t|z\rangle\,dr'_t\right)
-= \exp\!\left(\frac{2\pi i}{h}S_{WZ}\right),
+= \exp\!\left(2\pi iS_{WZ}\right),
 $$
 
 where the last equality defines the Wess–Zumino term of this article. The action is therefore
 
 $$
-S[z] = \int_0^T\left(i\,\frac{h}{2\pi}\langle  z|\partial/\partial r'_t|z\rangle  - \langle  z|\tilde H_\Psi(r'_t)|z\rangle\right)dr'_t,
+S[z] = \int_0^T\left(i\,\frac{1}{2\pi}\langle  z|\partial/\partial r'_t|z\rangle  - \langle  z|\tilde H_\Psi(r'_t)|z\rangle\right)dr'_t,
 $$
 
 and the propagator is $G_{\mathrm{prop}} = \int\mathcal{D}[z]\,\exp(i\theta_{\mathrm{act}})$ with the measure inherited from the resolution of the identity.
@@ -112,22 +112,22 @@ $$
 
 so that
 
-$$i\,\frac{h}{2\pi}\langle  z|\partial/\partial r'_t|z\rangle
-= -\frac{h}{2\pi}\frac{r^2}{1+r^2}\,d\theta_{\mathrm{azm}}/dr'_t
-= -\frac{h}{2\pi}\sin^2\frac{\theta}{2}\,d\theta_{\mathrm{azm}}/dr'_t .
+$$i\,\frac{1}{2\pi}\langle  z|\partial/\partial r'_t|z\rangle
+= -\frac{1}{2\pi}\frac{r^2}{1+r^2}\,d\theta_{\mathrm{azm}}/dr'_t
+= -\frac{1}{2\pi}\sin^2\frac{\theta}{2}\,d\theta_{\mathrm{azm}}/dr'_t .
 $$
 
 Over a closed loop at fixed $\theta = \theta_0$, traversed once counterclockwise,
 
 $$
-\boxed{\;S_{WZ} =i\,\frac{h}{2\pi}\,\oint\langle  z|\partial/\partial r'_t|z\rangle\,dr'_t
-= -2\,\pi\,\frac{h}{2\pi}\sin^2\frac{\theta_0}{2}
-= -\frac{h\,\theta_{\mathrm{sol}}}{4\pi},
+\boxed{\;S_{WZ} =i\,\frac{1}{2\pi}\,\oint\langle  z|\partial/\partial r'_t|z\rangle\,dr'_t
+= -2\,\pi\,\frac{1}{2\pi}\sin^2\frac{\theta_0}{2}
+= -\frac{\theta_{\mathrm{sol}}}{4\pi},
 \qquad
 \theta_{\mathrm{sol}} = 2\pi(1-\cos\theta_0)\;}.
 $$
 
-The Wess–Zumino term is therefore $-\frac{h}{2\pi}$ times one half the solid angle: the geometric phase of the closed loop. The identification was verified numerically for $\theta_0 = 0.4,\,1.0,\,1.57,\,2.2,\,2.9$, where $\int i\langle z|dz/dr'_t\rangle dr'_t$ equals $-\theta_{\mathrm{sol}}/2$ for every value.
+The Wess–Zumino term is therefore $-\frac{1}{2\pi}$ times one half the solid angle: the geometric phase of the closed loop. The identification was verified numerically for $\theta_0 = 0.4,\,1.0,\,1.57,\,2.2,\,2.9$, where $\int i\langle z|dz/dr'_t\rangle dr'_t$ equals $-\theta_{\mathrm{sol}}/2$ for every value.
 
 This is the central structural fact of the spin path integral. The "kinetic" term of the action is not a total derivative and is not expressible in terms of the star $\vec u$ alone; it is the phase of the spinor. The path integral does not merely accommodate the geometric phase — it is built from it.
 
@@ -136,20 +136,20 @@ This is the central structural fact of the spin path integral. The "kinetic" ter
 For a spin in a magnetic field the Hamiltonian is
 
 $$
-\tilde H_\Psi = -\frac{hf_{\mathrm{frq},L}}{2}\,i\,\vec u_t\cdot\mathbf{e}
+\tilde H_\Psi = -\frac{f_{\mathrm{frq},L}}{2}\,i\,\vec u_t\cdot\mathbf{e}
 = -\gamma B\,\tilde{S}_{\Psi}(\vec u_t),
 $$
 
 and its coherent-state expectation is
 
 $$
-\langle  z|\tilde H_\Psi|z\rangle  = -\frac{hf_{\mathrm{frq},L}}{2}\,\vec u(z)\cdot\vec u_t,
+\langle  z|\tilde H_\Psi|z\rangle  = -\frac{f_{\mathrm{frq},L}}{2}\,\vec u(z)\cdot\vec u_t,
 $$
 
 the classical Zeeman energy of a dipole along $\vec u(z)$. The action is thus
 
 $$
-S[z] = \int_0^T\left[-\frac{h}{2\pi}\sin^2\frac{\theta}{2}\,d\theta_{\mathrm{azm}}/dr'_t +\frac{hf_{\mathrm{frq},L}}{2}\,\vec u(z)\cdot\vec u_t\right]dr'_t,
+S[z] = \int_0^T\left[-\frac{1}{2\pi}\sin^2\frac{\theta}{2}\,d\theta_{\mathrm{azm}}/dr'_t +\frac{f_{\mathrm{frq},L}}{2}\,\vec u(z)\cdot\vec u_t\right]dr'_t,
 $$
 
 the first term geometric and the second dynamical.
@@ -161,10 +161,10 @@ the first term geometric and the second dynamical.
 Varying $S$ with respect to $\varkappa_{\mathrm{stg}}$ and $\bar\varkappa_{\mathrm{stg}}$ gives the classical equation of motion. The Wess–Zumino term supplies the symplectic structure: writing the geometric part as a one-form in the star coordinates, its exterior derivative is the area form of the sphere,
 
 $$
-\omega = -\frac{h}{4\pi}\,\sin\theta\; d\theta\wedge  d\theta_{\mathrm{azm}} ,
+\omega = -\frac{1}{4\pi}\,\sin\theta\; d\theta\wedge  d\theta_{\mathrm{azm}} ,
 $$
 
-which is $\frac{h}{2\pi}$ times the Berry curvature of the geometric-phase analysis. The Hamiltonian term supplies the energy. The resulting equation is the precession
+which is $\frac{1}{2\pi}$ times the Berry curvature of the geometric-phase analysis. The Hamiltonian term supplies the energy. The resulting equation is the precession
 
 $$
 \boxed{\;d\vec s_{\Psi}/dr'_t = \frac{\gamma}{c}\,\vec s_{\Psi}\times\vec B
@@ -175,7 +175,7 @@ the Larmor/Bloch equation for the classical spin vector, with $|\vec s_{\Psi}| =
 
 ### The Classical Limit as a Phase-Space Problem
 
-The pair (symplectic form $\omega$, energy $\langle H\rangle$) makes the sphere a classical phase space of one degree of freedom, the spin; the path integral is its quantisation. This is the statement that a spin-1/2 is a one-degree-of-freedom phase space with a curved symplectic form, and the factor $\frac{h}{2\pi}$ in $\omega$ is the loop-counting parameter of the semiclassical expansion. The leading WKB approximation to the propagator is $\exp(\frac{2\pi iS_{\mathrm{cl}}}{h})$ with $S_{\mathrm{cl}}$ the action along the classical path, and the next-order fluctuation determinant is the van Vleck factor.
+The pair (symplectic form $\omega$, energy $\langle H\rangle$) makes the sphere a classical phase space of one degree of freedom, the spin; the path integral is its quantisation. This is the statement that a spin-1/2 is a one-degree-of-freedom phase space with a curved symplectic form, and the factor $\frac{1}{2\pi}$ in $\omega$ is the loop-counting parameter of the semiclassical expansion. The leading WKB approximation to the propagator is $\exp(2\pi iS_{\mathrm{cl}})$ with $S_{\mathrm{cl}}$ the action along the classical path, and the next-order fluctuation determinant is the van Vleck factor.
 
 ## The Spinor Path Integral
 
@@ -226,10 +226,10 @@ so the object the expansion produces is the **Pfaffian**, and the determinant ap
 The Wess–Zumino term cannot be written as the integral of a local function of $\vec u$ alone, because the symplectic form of the sphere is not exact: its integral over the whole sphere has magnitude
 
 $$
-\left|\int_{S^2}\omega\right| =2\,\pi\,\frac{h}{2\pi},
+\left|\int_{S^2}\omega\right| =2\,\pi\,\frac{1}{2\pi},
 $$
 
-the flux of a unit charge, and the Chern number of the spin-1/2 band is non-zero. The Wess–Zumino term is therefore a **topological term** — a theta term — whose coefficient is the spin $s$ in units of $\frac{h}{2\pi}$; for spin-1/2 the coefficient gives the half-integer phase $\theta_{\mathrm{sol}}/2$. The quantisation problem of a spin is the quantisation of a phase space with a non-exact symplectic form, and the spin-1/2 phase is the simplest case.
+the flux of a unit charge, and the Chern number of the spin-1/2 band is non-zero. The Wess–Zumino term is therefore a **topological term** — a theta term — whose coefficient is the spin $s$ in units of $\frac{1}{2\pi}$; for spin-1/2 the coefficient gives the half-integer phase $\theta_{\mathrm{sol}}/2$. The quantisation problem of a spin is the quantisation of a phase space with a non-exact symplectic form, and the spin-1/2 phase is the simplest case.
 
 ### Spin Tunnelling and Its Quenching
 
@@ -264,9 +264,9 @@ For a spin in a magnetic field with an easy-axis anisotropy the classical ground
 
 **A path contributes a phase, and the phase needs a root of $-1$ to be written. The algebra has two kinds of root and only one kind works, for three reasons that a spin path integral makes concrete.**
 
-The roots of $-1$ in $\mathbb{B}$ are $\pm i$ on the one hand and the unit pure real quaternions $\vec u$ (of which $\vec e_x,\vec e_y,\vec e_z$ are the coordinate cases) on the other. Writing the weight of a path with a non-central root $J=\vec u$ gives $\exp(\frac{2\pi J S}{h})$, a unit real quaternion.
+The roots of $-1$ in $\mathbb{B}$ are $\pm i$ on the one hand and the unit pure real quaternions $\vec u$ (of which $\vec e_x,\vec e_y,\vec e_z$ are the coordinate cases) on the other. Writing the weight of a path with a non-central root $J=\vec u$ gives $\exp(2\pi J S)$, a unit real quaternion.
 
-**First, the generator need not be anti-Hermitian, so the evolution need not preserve the norm.** With $i$ the generator $-\frac{2\pi i H}{h}$ is anti-Hermitian and the flow is $*$-unitary. With $J$ it is anti-Hermitian only if $J$ commutes with $\tilde H_\Psi$. Take $J=\vec e_z$ and $\tilde H_\Psi=i\vec e_x$: then using $\vec e_z\vec e_x=\vec e_y$,
+**First, the generator need not be anti-Hermitian, so the evolution need not preserve the norm.** With $i$ the generator $-2\pi i H$ is anti-Hermitian and the flow is $*$-unitary. With $J$ it is anti-Hermitian only if $J$ commutes with $\tilde H_\Psi$. Take $J=\vec e_z$ and $\tilde H_\Psi=i\vec e_x$: then using $\vec e_z\vec e_x=\vec e_y$,
 
 $$
 J\tilde H_\Psi=\vec e_z(i\vec e_x)=i\,\vec e_y,
@@ -291,7 +291,7 @@ which multiplies the two components by **opposite** phases. That is a spin rotat
 
 **Third, the choice would be extra input.** The central imaginary is supplied by the algebra: $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ contains $\mathbb{C}$ by construction. A real non-central root is a *point of the Bloch sphere*, so using one fixes a preferred spin axis that the algebra does not supply — the same observation Adler's quaternionic quantum mechanics makes when it has to choose a complex structure as additional input.
 
-**An honest qualification, so the argument is not overstated.** A *fixed* non-central root does not destroy interference: two paths with phases $\exp(\frac{2\pi J S_1}{h})$ and $\exp(\frac{2\pi J S_2}{h})$ still combine to $2\cos(\frac{\delta S}{h/2\pi})$ times a unit element of the plane $\operatorname{span}\{e_t,J\}$. What fails is **canonicity and uniformity** — the phase lives in a chosen complex plane rather than in the centre, the amplitude is a quaternion rather than a complex number, and the plane is an extra input. The reason the failure matters more here than in the Schrödinger equation is the one the second argument gives: in a path integral the phase is summed over *all* paths, and a per-path phase that is really a spin rotation is not a phase the sum can be taken of.
+**An honest qualification, so the argument is not overstated.** A *fixed* non-central root does not destroy interference: two paths with phases $\exp(2\pi J S_1)$ and $\exp(2\pi J S_2)$ still combine to $2\cos(\frac{\delta S}{\frac{1}{2\pi}})$ times a unit element of the plane $\operatorname{span}\{e_t,J\}$. What fails is **canonicity and uniformity** — the phase lives in a chosen complex plane rather than in the centre, the amplitude is a quaternion rather than a complex number, and the plane is an extra input. The reason the failure matters more here than in the Schrödinger equation is the one the second argument gives: in a path integral the phase is summed over *all* paths, and a per-path phase that is really a spin rotation is not a phase the sum can be taken of.
 
 ## Open Questions
 
@@ -312,21 +312,21 @@ The path integral for a spin-1/2 is an integral over histories in the space of c
 $$
 G_{\mathrm{prop}} = \int\mathcal{D}[z]\,\exp(i\theta_{\mathrm{act}}),
 \qquad
-S[z] = \int_0^T\left(i\,\frac{h}{2\pi}\langle  z|\partial/\partial r'_t|z\rangle  - \langle  z|\tilde H_\Psi|z\rangle\right)dr'_t,
+S[z] = \int_0^T\left(i\,\frac{1}{2\pi}\langle  z|\partial/\partial r'_t|z\rangle  - \langle  z|\tilde H_\Psi|z\rangle\right)dr'_t,
 $$
 
 with the invariant measure $\frac{2}{\pi}\frac{d^2z}{(1+|z|^2)^2}$ from the resolution of identity. The kinetic term is the **Wess–Zumino term**, and over a closed loop it equals
 
 $$
-\boxed{\;S_{WZ} = -\frac{h\,\theta_{\mathrm{sol}}}{4\pi},
+\boxed{\;S_{WZ} = -\frac{\theta_{\mathrm{sol}}}{4\pi},
 \qquad \theta_{\mathrm{sol}} = 2\pi(1-\cos\theta_0)\;},
 $$
 
 one half the oriented solid angle: the geometric phase. This was verified numerically for five values of $\theta_0$.
 
-The saddle point of $S$ is the classical Larmor precession $d\vec s_{\Psi}/dr'_t = \frac{\gamma}{c}\,\vec s_{\Psi}\times\vec B$, obtained from the symplectic form $\omega = -\frac{h}{4\pi}\sin\theta\,d\theta\wedge  d\theta_{\mathrm{azm}}$ and the classical Zeeman energy $\langle\tilde H_\Psi\rangle  = -\frac{hf_{\mathrm{frq},L}}{2}\vec u\cdot\vec u_t$. The same propagator can be written as a Grassmann integral over a two-component spinor with $\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}=1$, related to the coherent-state form by $\varkappa_{\mathrm{stg}} = \tilde{Ξ}_{2}/\tilde{Ξ}_{1}$.
+The saddle point of $S$ is the classical Larmor precession $d\vec s_{\Psi}/dr'_t = \frac{\gamma}{c}\,\vec s_{\Psi}\times\vec B$, obtained from the symplectic form $\omega = -\frac{1}{4\pi}\sin\theta\,d\theta\wedge  d\theta_{\mathrm{azm}}$ and the classical Zeeman energy $\langle\tilde H_\Psi\rangle  = -\frac{f_{\mathrm{frq},L}}{2}\vec u\cdot\vec u_t$. The same propagator can be written as a Grassmann integral over a two-component spinor with $\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}=1$, related to the coherent-state form by $\varkappa_{\mathrm{stg}} = \tilde{Ξ}_{2}/\tilde{Ξ}_{1}$.
 
-In the biquaternion algebra the coherent-state integral is an integral over the sphere of idempotents $\tilde\Pi_{\mathrm{id},1}(\vec u)$ with energy $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$, and the spinor integral is its lift to the double cover; the Wess–Zumino term is the central phase of the rotor along the path. The term is topological: the symplectic form of the sphere is not exact, its total integral has magnitude $2\,\pi\,\frac{h}{2\pi}$, and the coefficient of the term is the spin. For a half-integer spin this makes the tunnelling instanton action imaginary by an odd multiple of $i\pi$, quenching the tunnelling between opposite classical states.
+In the biquaternion algebra the coherent-state integral is an integral over the sphere of idempotents $\tilde\Pi_{\mathrm{id},1}(\vec u)$ with energy $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*})$, and the spinor integral is its lift to the double cover; the Wess–Zumino term is the central phase of the rotor along the path. The term is topological: the symplectic form of the sphere is not exact, its total integral has magnitude $2\,\pi\,\frac{1}{2\pi}$, and the coefficient of the term is the spin. For a half-integer spin this makes the tunnelling instanton action imaginary by an odd multiple of $i\pi$, quenching the tunnelling between opposite classical states.
 
 ## Summary of Notation
 
@@ -337,16 +337,16 @@ In the biquaternion algebra the coherent-state integral is an integral over the 
 | $i$ | Central scalar imaginary |
 | $\mathbb{B}_{\Psi}$ | Hermitian (informational) subspace |
 | $\mathbb{B}_{H}$ | Unit real quaternions; the classical rotors |
-| $\tilde{S}_{\Psi,k} =\frac{h}{4\pi}i\vec e_{\imath}$ | Spin-1/2 operator |
+| $\tilde{S}_{\Psi,k} =\frac{1}{4\pi}i\vec e_{\imath}$ | Spin-1/2 operator |
 | $|\varkappa_{\mathrm{stg}}\rangle$ | Spin coherent state with Bloch vector $\vec u(\varkappa_{\mathrm{stg}})$ |
 | $\varkappa_{\mathrm{stg}} = \tan\tfrac{\theta}{2}\exp(i\theta_{\mathrm{azm}}) = \tilde{Ξ}_{2}/\tilde{Ξ}_{1}$ | Stereographic coordinate |
 | $\langle z_2|z\rangle = \dfrac{1+\bar z_2 z}{\sqrt{(1+|z_2|^2)(1+|z|^2)}}$ | Coherent-state overlap |
 | $\mathbb{1} = \tfrac{2}{\pi}\int\tfrac{d^2z}{(1+|z|^2)^2}|z\rangle\langle z|$ | Resolution of identity (spin-1/2) |
-| $S_{WZ} =i\,\frac{h}{2\pi}\,\oint\langle  z|\partial/\partial r'_t|z\rangle  dr'_t = -\frac{h\,\theta_{\mathrm{sol}}}{4\pi}$ | Wess–Zumino term |
-| $\omega = -\frac{h}{4\pi}\sin\theta\,d\theta\wedge  d\theta_{\mathrm{azm}}$ | Symplectic form of the sphere |
+| $S_{WZ} =i\,\frac{1}{2\pi}\,\oint\langle  z|\partial/\partial r'_t|z\rangle  dr'_t = -\frac{\theta_{\mathrm{sol}}}{4\pi}$ | Wess–Zumino term |
+| $\omega = -\frac{1}{4\pi}\sin\theta\,d\theta\wedge  d\theta_{\mathrm{azm}}$ | Symplectic form of the sphere |
 | $d\vec s_{\Psi}/dr'_t = \frac{\gamma}{c}\,\vec s_{\Psi}\times\vec B$ | Classical Larmor precession |
 | $\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x},\tilde{Ξ}$ | Grassmann spinor variables, $\tilde{Ξ}^{\dagger}iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}=1$ |
-| $\left|\int_{S^2}\omega\right| =2\,\pi\,\frac{h}{2\pi}$ | Unit-charge flux; non-exactness of $\omega$ |
+| $\left|\int_{S^2}\omega\right| =2\,\pi\,\frac{1}{2\pi}$ | Unit-charge flux; non-exactness of $\omega$ |
 
 ## Further Reading
 

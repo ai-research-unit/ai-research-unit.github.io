@@ -1,5 +1,7 @@
 # __Migration $k$: The Space Index in the Physics Corpus__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **A plan, complete and measured, not executed.** No article has been touched: the counters pass today and the baseline is taken, but the ten passes of §8 have not been run.
 
 *What the file is for.* It moves the space index from $\eta$ to $k$ in the physics and internal corpora, so that a physics subscript and a maths subscript become the same string. It is a whitelist and a set of decisions, because a global substitution of `\eta` by `k` corrupts the Minkowski metric, the shear viscosity and the 't Hooft symbols.

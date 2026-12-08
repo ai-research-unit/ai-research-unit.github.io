@@ -1,5 +1,7 @@
 # __Repairing the Formulas: Six Silent Faults and Four Mechanical Passes__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status of this file.* **Executed three times, and closed on 29 November 2026: the corpus renders $0$ failing snippets.** The fourth census reopened the count at $527$ failing regions in $125$ files and closed it at $0$ in $922\,228$ math regions of $5\,264$ files; its rules and its checks are §*21*. The first pass cleared $498$ failing formulas. The corpus drifted back to $4\,498$ under a later migration, and the second pass — four mechanical steps and one hand list, recorded in §*The Third Census* — brings the served site to $0$ in $4\,371$ pages and $890\,619$ math regions. The two build defects that manufactured a third of those records are named in §*The Build Defects That Look Like Article Faults*.
 
 *What the file is for.* It is the procedure of the last two passes that cleared them: the four mechanical repairs of a parse failure, the second pass over the class that never raises one, and the checks that accept a folder as repaired.

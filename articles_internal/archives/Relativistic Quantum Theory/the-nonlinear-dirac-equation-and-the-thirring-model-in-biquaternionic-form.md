@@ -66,7 +66,7 @@ The free field obeys the linear chiral pair
 $$\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},
 \qquad
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},$$
-in which the gradient acts by left multiplication on the field and the mass relates the two parts. This is the **one-sided** writing. Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
+in which the gradient acts by left multiplication on the field and the mass relates the two parts. This is the **one-sided** writing. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
 
 The **two-sided** writing is the action
 $$\tilde Q\longmapsto \sum_{\imath} e_{\imath}\frac{\partial\tilde Q}{\partial x_{\imath}}\vec e_{\mathrm{spt}(\imath)},$$

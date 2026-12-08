@@ -1,5 +1,7 @@
 # __The Coordinates of an Approximation: Ratios, Not Parameters__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-coordinates-of-an-approximation-ratios-not-parameters_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -7,7 +9,7 @@
 
 **The claim, and it is the article's first sentence.** *The coordinates of an approximation are ratios, not parameters.* A parameter is a number the theory must be given; a coordinate of an approximation is a comparison between two things the theory already contains, and it is the comparison that can be small. Sending a parameter to zero is a specialisation and is exact; sending a ratio to zero is a limit and owes an error bar. Every confusion in this half of the section follows from mistaking one for the other.
 
-**Why "small" needs a ratio.** A coupling of $0.3$ is neither small nor large until it is compared with something: with $1$, if the expansion is in powers of the coupling, or with a second coupling, if the expansion is in their ratio. A mass of $1\,\mathrm{GeV}$ is neither small nor large until it is compared with the energy in play. A quantity with dimensions cannot be small; only its ratio to a scale of the same dimensions can.
+**Why "small" needs a ratio.** A coupling of $0.3$ is neither small nor large until it is compared with something: with $1$, if the expansion is in powers of the coupling, or with a second coupling, if the expansion is in their ratio. A mass of $3.2676\times10^{-20}$ is neither small nor large until it is compared with the energy in play. A quantity with dimensions cannot be small; only its ratio to a scale of the same dimensions can.
 
 **The consequence for the ledger.** Each coordinate of an approximation contributes exactly one entry to the fifth column of [the ledger](../../../articles_physics/the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes.html): the size of the first neglected term, measured in that ratio. A corner with no ratio is a case, not a corner.
 
@@ -15,18 +17,18 @@
 
 | coordinate | the ratio | small means | what the corner keeps |
 |---|---|---|---|
-| the action quantum | $h/(2\pi)$ over the action of the configuration | many action quanta per classical trajectory | the classical path, with a phase |
+| the action quantum | $\frac{1}{2\pi}$ over the action of the configuration | many action quanta per classical trajectory | the classical path, with a phase |
 | the velocity | $v/c$ | slow compared with the signal speed | the leading order in $v/c$, with spin |
 | the momentum | $p/\Lambda$ | soft compared with the cut-off | a truncated display of bounded dimension |
 | the coupling | $\alpha$, and $\alpha_s$ separately | weak compared with $1$ | the loop expansion, term by term |
 | the multiplicity | $1/N$ with the gradient ratio $\ell/L$ | many constituents, slowly varying | a mean field, with a finite gradient correction |
-| the adiabatic ratio | $h/(2\pi\,\partial S)$ | the phase varying slowly along the path | a transported amplitude and a precessing spin |
+| the adiabatic ratio | $\frac{1}{2\pi}\,\partial S)$ | the phase varying slowly along the path | a transported amplitude and a precessing spin |
 
 **The coupling column needs splitting, and that is the fix.** $\alpha$ and $\alpha_s$ are not one coordinate. The electromagnetic coupling is small and the strong one is not, so a corner that expands in "the couplings" is undefined: it must name which, and the two corners it names are different corners with different domains.
 
 **The multiplicity column needs a second quantity.** $1/N$ alone does not bound a gradient. The mean-field corner requires both many constituents and a slowly varying configuration, and the ratio that measures the second is the microscopic length over the scale on which the field varies. A corner that sends $1/N$ to zero and says nothing about $\ell/L$ has not specified its error bar.
 
-**The adiabatic column is a ratio of a length to a length.** $h/(2\pi\partial S)$ compares the action quantum, $h/(2\pi)$ per radian, with the action's variation over one wavelength, $\partial S$; it is a statement about how many quanta fit in a wavelength and therefore how slowly the phase turns.
+**The adiabatic column is a ratio of a length to a length.** $\frac{1}{2\pi}\partial S)$ compares the action quantum, $\frac{1}{2\pi}$ per radian, with the action's variation over one wavelength, $\partial S$; it is a statement about how many quanta fit in a wavelength and therefore how slowly the phase turns.
 
 ## Why the Coordinates Are Not One Parameter
 
@@ -38,7 +40,7 @@
 
 **What non-commutation means here, and why it is the article's payoff.** Two limits that do not commute give different answers depending on their order, so a corner is a *path* and not a point, and the path is part of the result. The corpus has two such pairs, and both differences are computable.
 
-**The first pair: the action quantum against the velocity.** Taking $h/(2\pi)\to0$ first and then $v/c\to0$ gives a classical spinning particle with a spin–orbit coupling of one half — the Thomas half, which exists only in this order. Taking the limits the other way gives no precession at all and no half to find. The difference is not an error bar; it is a term one order produces and the other does not.
+**The first pair: the action quantum against the velocity.** Taking $\frac{1}{2\pi}\to0$ first and then $v/c\to0$ gives a classical spinning particle with a spin–orbit coupling of one half — the Thomas half, which exists only in this order. Taking the limits the other way gives no precession at all and no half to find. The difference is not an error bar; it is a term one order produces and the other does not.
 
 **The second pair: the action quantum against the momentum.** Taking the loop sum first and then the derivative cut gives $g=2\left(1+\alpha/2\pi+\cdots\right)$; taking the cut first gives $g=2$ exactly, because the cut deletes the very loop that supplies the correction. The anomalous moment is therefore a statement about the order of the two limits and not about either one alone.
 
@@ -64,13 +66,13 @@ The coordinates of an approximation are ratios, not parameters. Six of them are 
 | $p/\Lambda$ | the momentum over the cut-off; soft against the truncation |
 | $\alpha$, $\alpha_s$ | the two coupling coordinates, kept apart |
 | $1/N$, $\ell/L$ | the multiplicity and the gradient ratio; both required for mean field |
-| $h/(2\pi\partial S)$ | the adiabatic ratio; quanta per wavelength |
+| $\frac{1}{2\pi}\partial S)$ | the adiabatic ratio; quanta per wavelength |
 | path | the order in which a corner's limits are taken |
 
 ## Further Reading
 
 - [The Approximation Lattice: Six Coordinates, Eight Corners](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html), the same coordinates worked into eight corners for one model.
-- [Classical Non-Relativistic: $h/(2\pi)\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html), the first non-commuting pair performed in the order that keeps the Thomas half.
+- [Classical Non-Relativistic: $\frac{1}{2\pi}\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html), the first non-commuting pair performed in the order that keeps the Thomas half.
 - [The Eight Corners in One Table](the-eight-corners-in-one-table.html), the worked example that supplies the anomalous moment.
 - [The Ledger of a Case](../../../articles_physics/the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes.html), where the fifth column these coordinates fill is defined.
 - [When a Limit Is Not a Corner](when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed.html), the four ways a coordinate can fail to define a corner.

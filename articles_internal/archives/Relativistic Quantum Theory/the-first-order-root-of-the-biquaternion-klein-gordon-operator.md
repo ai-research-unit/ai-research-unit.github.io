@@ -24,7 +24,7 @@ The equation is
 $$
 \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}=0,
 \qquad
-\nu_m=\frac{mc}{h}.
+\nu_m=mc.
 $$
 
 The companion *The Klein–Gordon Equation in Biquaternionic Form* records that the operator is central and scalar, that the equation decouples into four scalar equations, and that no scalar first-order operator in $\mathbb{B}$ has it as its square. The companion *Klein–Gordon from the Dirac Square in Biquaternionic Form* records the other side: the first-order equation that exists is the chiral pair, its two members act on the two parts of one element, and its mass couples the two. Together they leave Open Question 3 of the Klein–Gordon article: is the pair the only first-orderisation, and why four components?
@@ -49,7 +49,7 @@ $$
 
 because the substitution turns $\partial^2/\partial R_t^2$ into $-\partial^2/\partial x_0^2$ and leaves the three spatial derivatives alone. This is the form the rest of the article uses.
 
-Throughout, $c$ is the speed of light in the medium and $\frac{h}{2\pi}$ the action of one radian of phase. The mass enters as the wave number $\nu_m=\frac{mc}{h}$, and that number is the coefficient of the pair.
+Throughout, $c$ is the speed of light in the medium and $\frac{1}{2\pi}$ the action of one radian of phase. The mass enters as the wave number $\nu_m=mc$, and that number is the coefficient of the pair.
 
 ## The Operator and Its Symbol
 
@@ -93,7 +93,7 @@ $$
 E^2=\vec p^{\,2}c^2+m^2c^4 ,
 $$
 
-with $2\pi\vec\nu_\Phi=\vec p\,\frac{2\pi}{h}$. Here $\nu_{\Phi}=\frac{p}{h}$ and $\nu_t^{\prime}=\frac{E}{h\,c}$ are the momentum and energy wave numbers.
+with $2\pi\vec\nu_\Phi=\vec p\,2\pi$. Here $\nu_{\Phi}=p$ and $\nu_t^{\prime}=\frac{E}{c}$ are the momentum and energy wave numbers.
 
 The symbol of $\Box_\Phi$ is the interval of the wave covector, and the mass shell is that symbol set to $\nu_m^{2}$. The symbol of the gradient is a zero divisor on exactly the same set: left multiplication by $-2\pi i\tilde\Upsilon_{\Phi}$ is invertible off the cone and has rank two on it. The equation $\tilde\nabla_\Phi\tilde{Ξ}=0$ therefore has a nonzero plane-wave solution exactly where the massless Klein–Gordon equation does, and it halves the solution space there, as §*What the Root Does Not Carry* records.
 
@@ -185,7 +185,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R},
 $$
 
-with the same coefficient $\nu_m=\frac{m\,c}{h}$ as above. Substituting the first into the second gives $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde{Ξ}_{R}=4\pi^{2}\nu_m^{2}\tilde{Ξ}_{R}$, that is
+with the same coefficient $\nu_m=m\,c$ as above. Substituting the first into the second gives $(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde{Ξ}_{R}=4\pi^{2}\nu_m^{2}\tilde{Ξ}_{R}$, that is
 
 $$
 \Box_\Phi\tilde{Ξ}_{R}=4\pi^{2}\nu_m^{2}\tilde{Ξ}_{R} ,
@@ -292,7 +292,7 @@ A field whose value is one complex number has no first-order equation: the four 
 | $(\tilde\nabla_\Phi)^{\natural}$ | Its quaternion conjugate, the second factor of $\Box_\Phi$ |
 | $\Box_\Phi$ | d'Alembertian; its Lorentz form is derived in §*The Equation* |
 | $c$ | The speed of light in the medium |
-| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal $2\pi\nu_m=\frac{2\pi mc}{h}$ is the angular mass wave number |
+| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal $2\pi\nu_m=2\pi mc$ is the angular mass wave number |
 | $\nu_{\Phi,\imath}$ | The wave covector of a plane wave |
 | $\omega=-\vec e_z$ | The pseudoscalar of the algebra, $\omega^2=-e_t$ |
 | $-2\pi i\tilde\Upsilon_{\Phi}=2\pi\nu_t^{\prime}-2\pi i\vec\nu_\Phi$ | The symbol of the gradient, an element of $\mathbb{B}$ |

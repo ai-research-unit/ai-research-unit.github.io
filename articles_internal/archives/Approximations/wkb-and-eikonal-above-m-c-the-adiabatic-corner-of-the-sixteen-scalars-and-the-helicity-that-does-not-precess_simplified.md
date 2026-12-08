@@ -17,7 +17,7 @@ The loop order is the first coordinate and the same one the tree-level corner al
 
 | length | value above VR | what it can serve as |
 |---|---|---|
-| the Compton wavelength of the scalar | $5.0\times10^{-21}\ \mathrm{m}$ at $M_{\mathrm{VR}}$ | the only intrinsic scale the phase has |
+| the Compton wavelength of the scalar | $1.2341\times10^{14}$ at $M_{\mathrm{VR}}$ | the only intrinsic scale the phase has |
 | the scale of a scalar configuration | none named | nothing: the phase has no soliton |
 | the separation of two particles | the process's | a scattering length, and hence a process statement |
 
@@ -26,7 +26,7 @@ The consequence, used throughout: the corner above VR has an intrinsic length an
 ### 2. What the corner keeps: the phase and the transport
 
 $$
-\Xi(x)\sim\frac{1}{\sqrt{\lvert\mathbf{p}\rvert}}\exp\!\Bigl(\frac{2\pi i}{h}\int\mathbf{p}\cdot d\mathbf{x}\Bigr),\qquad \partial_{\imath}\bigl(\lvert\Xi\rvert^2\partial^{\imath}S\bigr)=0,
+\Xi(x)\sim\frac{1}{\sqrt{\lvert\mathbf{p}\rvert}}\exp\!\Bigl(2\pi i\int\mathbf{p}\cdot d\mathbf{x}\Bigr),\qquad \partial_{\imath}\bigl(\lvert\Xi\rvert^2\partial^{\imath}S\bigr)=0,
 $$
 
 the first the ansatz and the second current conservation along the flow, both statements about one scalar mode at a time — and since the fifteen traceless ones share one mass, the transport equation is the same equation sixteen times with two masses. The eikonal formula survives as a formula: for a potential $V$ and an impact parameter $\mathbf{b}$,
@@ -55,17 +55,17 @@ $$
 \varepsilon=\frac{\lambda\lvert\partial^2S\rvert}{\lvert\partial S\rvert^2}=\frac{\lambda}{L},
 $$
 
-and $L$ is the quantity the phase does not fix. For a massive scalar whose only scale is its own Compton wavelength, $L=\frac{h}{2\pi mc}$ and
+and $L$ is the quantity the phase does not fix. For a massive scalar whose only scale is its own Compton wavelength, $L=\frac{1}{2\pi mc}$ and
 
 $$
-\varepsilon=\frac{2\pi\lambda mc}{h}=\frac{mc}{p}=\frac{1}{\gamma\beta},
+\varepsilon=2\pi\lambda mc=\frac{mc}{p}=\frac{1}{\gamma\beta},
 $$
 
 the inverse of the velocity coordinate. So for the scalars the corner's error bar is the non-relativistic expansion's error bar read backwards: the corner is good when the scalar is fast and the velocity corner is good when it is slow — the two are not independent, and a reader who quotes both as separate errors has counted one number twice. For the connections $\varepsilon$ is not defined at all, because there is no potential and hence no $L$: the honest statement is one number for the scalars, equal to $1/(\gamma\beta)$, and no number for the rest.
 
 ## Five-Sentence Summary
 
-1. The corner moves the loop cut and the adiabatic ratio, and above VR the phase supplies one intrinsic length, the scalar Compton wavelength of $5.0\times10^{-21}\ \mathrm{m}$ at $M_{\mathrm{VR}}$, and no external one.
+1. The corner moves the loop cut and the adiabatic ratio, and above VR the phase supplies one intrinsic length, the scalar Compton wavelength of $1.2341\times10^{14}$ at $M_{\mathrm{VR}}$, and no external one.
 2. The WKB ansatz and current conservation survive for the sixteen scalars, and the eikonal formula survives as a formula with no potential to apply it to.
 3. The only exact island is the quadratic truncation at the origin, where the corner is exact and unnecessary, because WKB does not terminate for a quartic.
 4. Spin precession has no carrier because massless fermions have only conserved helicity, the eikonal needs a broken group plus a varying background, and the caustic machinery has no curves to focus.
@@ -79,4 +79,4 @@ Two of the corner's three products transfer — the phase and the transport for 
 
 - The checks list of ten items, the summary, the notation table and further reading; the scope paragraph's field-list reminder.
 
-Kept: the boxed statement; both coordinates; the three-length table with the $5.0\times10^{-21}\ \mathrm{m}$ value; both displays and the sixteen-times reading; the eikonal formula and its $V$ question; the exact-island comparison; all three refusals with the commutator and the uniform-background argument; and the error-bar derivation with $1/(\gamma\beta)$ and its undefined case.
+Kept: the boxed statement; both coordinates; the three-length table with the $1.2341\times10^{14}$ value; both displays and the sixteen-times reading; the eikonal formula and its $V$ question; the exact-island comparison; all three refusals with the commutator and the uniform-background argument; and the error-bar derivation with $1/(\gamma\beta)$ and its undefined case.

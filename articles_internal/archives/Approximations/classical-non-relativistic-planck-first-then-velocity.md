@@ -1,5 +1,7 @@
 # __Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="classical-non-relativistic-planck-first-then-velocity_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -70,7 +72,7 @@ The two readings agree because the half is kinematic. It comes from the Lorentz 
 
 Four results, and the third is the one that validates the order.
 
-**The Bohr spectrum.** The leading non-relativistic Hamiltonian is $p^2/2m-e^2/4\pi r$, and its spectrum is $E_n=-13.6\ \mathrm{eV}/n^2$. The corner contains this as its zeroth order, and reproducing it is a check on the potential and not on the expansion.
+**The Bohr spectrum.** The leading non-relativistic Hamiltonian is $p^2/2m-e^2/4\pi r$, and its spectrum is $E_n=-4.4439\times10^{-28}/n^2$. The corner contains this as its zeroth order, and reproducing it is a check on the potential and not on the expansion.
 
 The fine structure, in its $j$-dependent part. Expanding the exact Dirac spectrum in $(Z\alpha)^2$ gives levels depending on $j$ and not on $\ell$, and the expansion of the corner reproduces that dependence, including the correct coefficient of the spin–orbit term. The check is genuine because the exact Dirac spectrum is known independently and its expansion is not how the corner was built.
 
@@ -82,11 +84,11 @@ The classical limit of the orbit. For $\mathbf S\to0$ the corner reduces to the 
 
 Three failures, and the first is why the fine structure is called partial.
 
-The Lamb shift is absent, and absent at every order. The corner keeps the Dirac degeneracy of $2s_{1/2}$ and $2p_{1/2}$, because the degeneracy is a property of the exact relativistic one-particle spectrum and the expansion preserves it. The measured splitting is $1057.845\ \mathrm{MHz}$, it is a loop effect, and the corner has set $h\to0$. No rearrangement of the corner's series produces it: the failure is structural, which is exactly the statement [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) requires.
+The Lamb shift is absent, and absent at every order. The corner keeps the Dirac degeneracy of $2s_{1/2}$ and $2p_{1/2}$, because the degeneracy is a property of the exact relativistic one-particle spectrum and the expansion preserves it. The measured splitting is $1.4295\times10^{-34}$, it is a loop effect, and the corner has set $h\to0$. No rearrangement of the corner's series produces it: the failure is structural, which is exactly the statement [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) requires.
 
 The anomalous moment does not enter, so the fine structure is off by a computable amount. Since $g=2$ exactly here, the spin–orbit and spin–spin terms that involve $g$ are off by a relative $\alpha/2\pi\approx1.2\times10^{-3}$ of their own size. The fine structure is a $(Z\alpha)^2$ effect, so the correction is $(Z\alpha)^2\alpha/2\pi$, which is $6\times10^{-8}$ in hydrogen — below the current precision of the Lamb shift but not below the precision of the $2s$–$2p$ measurement in muonic hydrogen.
 
-The hyperfine structure is present only in its leading form. The magnetic dipole–dipole interaction between the electron and the proton spin is in the corner, but the proton's own structure enters as a form factor and a Zemach radius, both of which are matching coefficients from a lower-energy corner rather than objects this one computes. The $1420\ \mathrm{MHz}$ line is reproduced to the accuracy of the proton's magnetic radius, and not better.
+The hyperfine structure is present only in its leading form. The magnetic dipole–dipole interaction between the electron and the proton spin is in the corner, but the proton's own structure enters as a form factor and a Zemach radius, both of which are matching coefficients from a lower-energy corner rather than objects this one computes. The $1.9188\times10^{-34}$ line is reproduced to the accuracy of the proton's magnetic radius, and not better.
 
 ## The Error Bar, Stated
 
@@ -106,7 +108,7 @@ The table is the article's most important statement. A reader who takes this cor
 2. The two precessions. Larmor and Thomas, opposite in sign, and the sum is one half the Larmor rate.
 3. The factor. One half, kinematic, from the Wigner rotation of the comoving frame.
 4. The naive error. A Galilean spin gives twice the measured coefficient.
-5. The Bohr spectrum. $13.6\ \mathrm{eV}/n^2$, as the corner's zeroth order.
+5. The Bohr spectrum. $4.4439\times10^{-28}/n^2$, as the corner's zeroth order.
 6. The Dirac check. The $(Z\alpha)^2$ expansion of the exact spectrum reproduces the $j$-dependence.
 7. The measurement. Storage-ring precession contains the Thomas term.
 8. The Lamb shift. Absent at every order, because it is a loop.

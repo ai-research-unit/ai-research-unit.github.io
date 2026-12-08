@@ -5,7 +5,7 @@
 
 **Claim.** Rewriting the companion's functional integral in the polar chart $(\varrho,\theta_{\mathrm{pha}},\varepsilon)$ changes three things and no value: the measure gains a radial Jacobian at every point, the exponent splits into a scale part and a phase part with no cross term, and stationarity in the scale and in the angle reproduces the polar pair — the amplitude equation and the transport equation — as the two saddles of one integral.
 
-**Symbols:** $\varrho\ge0$ the scale, $\theta_{\mathrm{pha}}$ the phase, $\varepsilon=\pm1$ the rotor's sign; $\mathcal{D}\tilde\Xi$ the measure; $S[\tilde\Xi]$ the action; $\nu_m=mc/h$; $\Box_\Phi$ the d'Alembertian; $S_E$ the Euclidean action; $g_{ab}$ the parameter metric; $\alpha$ the Gaussian coefficient; $\mathcal{F}$ the Fresnel factor $\sqrt{\pi/\alpha}$.
+**Symbols:** $\varrho\ge0$ the scale, $\theta_{\mathrm{pha}}$ the phase, $\varepsilon=\pm1$ the rotor's sign; $\mathcal{D}\tilde\Xi$ the measure; $S[\tilde\Xi]$ the action; $\nu_m=mc$; $\Box_\Phi$ the d'Alembertian; $S_E$ the Euclidean action; $g_{ab}$ the parameter metric; $\alpha$ the Gaussian coefficient; $\mathcal{F}$ the Fresnel factor $\sqrt{\pi/\alpha}$.
 
 ## The Load-Bearing Ideas
 

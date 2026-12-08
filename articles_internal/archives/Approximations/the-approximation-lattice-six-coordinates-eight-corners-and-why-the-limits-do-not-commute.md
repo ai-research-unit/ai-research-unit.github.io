@@ -1,5 +1,7 @@
 # __The Approximation Lattice: Six Coordinates, Eight Corners, and Why the Limits Do Not Commute__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -45,14 +47,14 @@ Each is an independent small (or large) quantity, and each suppresses a differen
 
 | # | Coordinate | Small when | What vanishes with it | Sectors touched |
 |---|---|---|---|---|
-| 1 | $\frac{h}{2\pi}$, or the loop order | tree level | loops, running, anomalies, vacuum polarisation, every width that is a loop effect | all |
+| 1 | $\frac{1}{2\pi}$, or the loop order | tree level | loops, running, anomalies, vacuum polarisation, every width that is a loop effect | all |
 | 2 | $v/c$, or $p^2/m^2$ | non-relativistic | antiparticles, pair production, and every relativistic correction including spin–orbit | $\tfrac12$, $0$, $1$ |
 | 3 | $p/\Lambda$ | low energy | operators of dimension five and above, hence every contact term and every non-renormalisable coupling | all |
 | 4 | $\alpha$, $\alpha_s$, $y$ | perturbative | solitons, instantons, monopoles, confinement, the whole non-perturbative sector | all |
 | 5 | $1/N$ and the gradient | mean field | the quantum potential, fluctuations, the discrete spectrum | fluids, large-$N$ |
-| 6 | $\frac{h}{2\pi\partial S}$, or $\partial S$ large | adiabatic, eikonal | interference, the fringe contrast between separated amplitudes | $\tfrac12$ (WKB $\to$ BMT) |
+| 6 | $\frac{1}{2\pi\partial S}$, or $\partial S$ large | adiabatic, eikonal | interference, the fringe contrast between separated amplitudes | $\tfrac12$ (WKB $\to$ BMT) |
 
-The numbers, so that the coordinates are not abstractions. $\alpha=1/137.036$; $\alpha_s(m_Z)=0.118$ and rising below it; $v/c=Z\alpha=7.3\times10^{-3}$ for the electron in hydrogen, so $(v/c)^2=5.3\times10^{-5}$; $p/\Lambda$ equal to $1$ at the scale of the completions the corpus does not have a name for, and $10^{-3}$ at the electroweak scale in a process at $100$ MeV; $N=3$ for colour, which is why the large-$N$ coordinate is the weakest of the six here.
+The numbers, so that the coordinates are not abstractions. $\alpha=1/137.036$; $\alpha_s(m_Z)=0.118$ and rising below it; $v/c=Z\alpha=7.3\times10^{-3}$ for the electron in hydrogen, so $(v/c)^2=5.3\times10^{-5}$; $p/\Lambda$ equal to $1$ at the scale of the completions the corpus does not have a name for, and $10^{-3}$ at the electroweak scale in a process at $3.2676\times10^{-21}$; $N=3$ for colour, which is why the large-$N$ coordinate is the weakest of the six here.
 
 The coordinate that is not a parameter of the list. $\Lambda$ appears in no row of the forty-nine and in none of the nineteen. It is the scale at which the eight-line Lagrangian stops being the whole story, and the theory is silent about its value. Sending $p/\Lambda\to0$ therefore states something about the *process* and nothing about the theory — which is why [The Completeness of the List](../../../articles_physics/the-completeness-of-the-list-why-no-other-dimension-four-piece-exists.html) can exclude the dimension-six operators by dimension alone while [The Loop-Induced Pieces](../../../articles_physics/the-loop-induced-pieces-the-tree-level-census-omits.html) still has to generate three of them.
 
@@ -70,7 +72,7 @@ What the six have in common is only the origin. Each coordinate is a ratio of a 
 
 Two pairs of limits do not commute, and each non-commutation is a piece of physics rather than a technicality.
 
-### First pair: $\frac{h}{2\pi}$ and $v/c$, which is the Thomas precession
+### First pair: $\frac{1}{2\pi}$ and $v/c$, which is the Thomas precession
 
 **The two orders.** Take $h\to0$ first and then $v/c\to0$: the spin is still a relativistic object, its precession is the BMT equation, and expanding that equation in $v/c$ leaves a spin–orbit term whose coefficient is $\tfrac12$ of the value a naive substitution would give. Take $v/c\to0$ first and then $h\to0$: the spin is a Galilean vector, it does not precess, and the $\tfrac12$ has nowhere to come from, because there is no comoving frame to rotate.
 
@@ -78,7 +80,7 @@ So the commutator of the two limits is the Thomas term itself. The naive coeffic
 
 This is the section's one exact demonstration. It is exact in the sense that the two orders differ by a definite, computable term, not by a remainder of unknown size, and it is why [Thomas Precession as a Biquaternion Rotor Effect](../Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html) is cited from both corners rather than from one.
 
-### Second pair: $\frac{h}{2\pi}$ and $p/\Lambda$, which is the anomalous magnetic moment
+### Second pair: $\frac{1}{2\pi}$ and $p/\Lambda$, which is the anomalous magnetic moment
 
 **The two orders.** Take $p/\Lambda\to0$ first, keeping loops: the theory is the renormalisable Standard Model with its full quantum corrections, and the electron's magnetic moment is $g=2(1+\alpha/2\pi+\cdots)=2.00232\ldots$, which is measured. Take $h\to0$ first: the tree-level theory, and $g=2$ exactly, with the anomaly zero.
 
@@ -115,12 +117,12 @@ The error bar is the deliverable. [The Discipline of a Limit](the-discipline-of-
 
 1. The count of coordinates. Six, and each suppresses a different class of term.
 2. The count of corners. Eight, one of them the origin.
-3. The first non-commutation. $\frac{h}{2\pi}$ before $v/c$ keeps the Thomas factor; the reverse order loses it, and the difference is the term.
-4. The second non-commutation. $p/\Lambda$ before $\frac{h}{2\pi}$ gives $a=\alpha/2\pi$; the reverse gives $a=0$, and the difference is the anomaly.
+3. The first non-commutation. $\frac{1}{2\pi}$ before $v/c$ keeps the Thomas factor; the reverse order loses it, and the difference is the term.
+4. The second non-commutation. $p/\Lambda$ before $\frac{1}{2\pi}$ gives $a=\alpha/2\pi$; the reverse gives $a=0$, and the difference is the anomaly.
 5. The parameter count. No corner adds a number; case 8 adds none either, it only removes the expansion.
 6. The values. $\alpha=1/137.036$; $(Z\alpha)^2=5.3\times10^{-5}$; $\alpha_s(m_Z)=0.118$; $N=3$.
 7. The coordinate outside the list. $\Lambda$ is a scale of a completion and not a parameter of the forty-nine.
-8. The independence. A muon at $\gamma=29.3$ has $v/c=0.99942$ while $\frac{h}{2\pi}$ is as small as ever, so the six do not move together.
+8. The independence. A muon at $\gamma=29.3$ has $v/c=0.99942$ while $\frac{1}{2\pi}$ is as small as ever, so the six do not move together.
 9. The direction of every move. Each corner discards; none adds.
 10. The deliverable. Every corner states its truncation and its error, and a corner that cannot is named as such.
 

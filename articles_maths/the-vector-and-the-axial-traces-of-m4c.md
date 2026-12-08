@@ -18,7 +18,11 @@ This article computes the two traces, proves the identity
 $$
 \operatorname{Tr}_{\mathrm{reg}}=\operatorname{Tr}_{\Delta}+\operatorname{Tr}_{\Delta,5},
 $$
-identifies the two coordinates of the two-sided basis that carry them, and states the vanishing on the odd sector. The five frame operators $iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}$ and the pseudoscalar basis operator $-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$, and the $\mathsf{M}_4$ map, are those of *The Gamma Frame and the Complexified Dirac Algebra of $M_4(\mathbb{C})$* and *Matrix Representations Conventions*; the two-sided basis is *The Two-Sided Operators Method to Build $M_4(\mathbb{C})$*; the chirality is *The Two Chiralities of $M_4(\mathbb{C})$*.
+identifies the two coordinates of the two-sided basis that carry them, states the vanishing on the odd sector, and reads the determinant of the embedding,
+$$
+\det\mathsf{M}_4(b)=N(b)\overline{N(b)}=\lvert N(b)\rvert^2 ,
+$$
+which is the same real-linearity seen in a value rather than in a split of the trace. The five frame operators $iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}$ and the pseudoscalar basis operator $-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$, and the $\mathsf{M}_4$ map, are those of *The Gamma Frame and the Complexified Dirac Algebra of $M_4(\mathbb{C})$* and *Matrix Representations Conventions*; the two-sided basis is *The Two-Sided Operators Method to Build $M_4(\mathbb{C})$*; the chirality is *The Two Chiralities of $M_4(\mathbb{C})$*.
 
 ## The Real-Linear Embedding
 
@@ -124,6 +128,22 @@ $$
 \operatorname{Tr}_{\Delta,5}=\operatorname{tr}P_+-\operatorname{tr}P_- .
 $$
 
+**The two chiral blocks.** The image commutes with the pseudoscalar basis operator, because $\mathsf{M}_4(a)$ is a combination of $I$ and the six bivectors and $\mathsf{M}_4(i)$ is the pseudoscalar itself; the matrix is therefore block diagonal on the two planes of $P_\pm$, and the two blocks are, up to similarity, the $2\times2$ Pauli images $\mathsf{M}_2$ of $b$ and of $\bar b$,
+$$
+\mathsf{M}_4(b)\sim
+\begin{pmatrix}
+\mathsf{M}_2(b)&0\\
+0&\mathsf{M}_2(\bar b)
+\end{pmatrix},
+$$
+whose traces $2b_0$ and $2\bar b_0$ are the chiral traces above. The block form is the entry-by-entry reading of the real-linearity: the coefficient conjugate acts on the second chirality, not on a second algebra.
+
+**The determinant of the embedding.** For every $b$,
+$$
+\det\mathsf{M}_4(b)=\det\mathsf{M}_2(b)\,\det\mathsf{M}_2(\bar b)=N(b)\overline{N(b)}=\lvert N(b)\rvert^2 ,
+$$
+with $N(b)=b_0^2+b_1^2+b_2^2+b_3^2=\langle b\rangle_{\natural}$ the quaternionic norm. The product is real and non-negative, and it is the product of the two chiral determinants $N(b)$ and $\overline{N(b)}$. The complex-linear regular matrix of the same element has $\det L_{\mathrm{pau}}(b)=N(b)^2$ (*$M_4(\mathbb{C})$ Pauli Representation*, §*The Determinant*); the embedding replaces the square of the norm by its squared modulus, and the two agree exactly where $N(b)$ is real, that is on the cone $\operatorname{Im}N(b)=0$ with $\operatorname{Im}N(b)=2\sum_\mu a_\mu a'_\mu$, which contains the real quaternion slice $b=\bar b$. This is the determinant counterpart of the trace identity: the real-linear embedding drops the phase of $N(b)$ exactly as it splits $4b_0$ into a real vector trace and a purely imaginary axial trace. The zero sets agree — $\det\mathsf{M}_4(b)=0$ exactly when $N(b)=0$ — so the two displays differ in the value and not in the invertibles.
+
 ## The Two Coordinates of the Two-Sided Basis
 
 **The trace functionals on $M_4(\mathbb{C})$.** On the two-sided basis,
@@ -214,7 +234,11 @@ $$
 \qquad
 \operatorname{Tr}_{\Delta,5}(b)=\operatorname{tr}\bigl((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})\mathsf{M}_4(b)\bigr)=4ia'_0=4i\operatorname{Im}b_0 .
 $$
-Their sum is the regular trace $4b_0$. The chiral traces are $2b_0$ and $2\bar b_0$. On the two-sided basis the vector trace reads the coefficient of $L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}=I$ and the axial trace reads the coefficient of the pseudoscalar basis operator $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$; the other fourteen coordinates are invisible. The odd elements have zero trace in both. The pair is the data the anomaly needs; the regular trace is their sum and cannot replace either member.
+Their sum is the regular trace $4b_0$. The chiral traces are $2b_0$ and $2\bar b_0$. On the two-sided basis the vector trace reads the coefficient of $L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}=I$ and the axial trace reads the coefficient of the pseudoscalar basis operator $L_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$; the other fourteen coordinates are invisible. The odd elements have zero trace in both. The pair is the data the anomaly needs; the regular trace is their sum and cannot replace either member. The image is block diagonal on the two chiral planes, with the two $2\times2$ images of $b$ and $\bar b$ as blocks, so the determinant of the embedding is the product of the two chiral determinants,
+$$
+\det\mathsf{M}_4(b)=N(b)\overline{N(b)}=\lvert N(b)\rvert^2 ,
+$$
+the squared modulus of the quaternionic norm, where the complex-linear regular matrix has $N(b)^2$; the two differ by the phase of the norm and vanish together.
 
 | quantity | value on $b=a+ia'$ | value on the basis |
 |---|---|---|
@@ -223,6 +247,7 @@ Their sum is the regular trace $4b_0$. The chiral traces are $2b_0$ and $2\bar b
 | $\operatorname{Tr}_{\mathrm{reg}}(b)$ | $4(a_0+ia'_0)$ | $4(c_{tt}+ic_{tz})$ |
 | $\operatorname{tr}(P_+\mathsf{M}_4(b))$ | $2b_0$ | — |
 | $\operatorname{tr}(P_-\mathsf{M}_4(b))$ | $2\bar b_0$ | — |
+| $\det\mathsf{M}_4(b)$ | $\lvert N(b)\rvert^2$ | — |
 | odd $X$ | $0,0$ | — |
 
 ## Summary of Notation
@@ -237,6 +262,8 @@ Their sum is the regular trace $4b_0$. The chiral traces are $2b_0$ and $2\bar b
 | $\operatorname{Tr}_{\Delta,5}$ | the axial trace $\operatorname{tr}((-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z})\mathsf{M}_4(\cdot))$ |
 | $\operatorname{Tr}_{\mathrm{reg}}$ | the regular trace $4b_0$ |
 | $c_{\mu\nu}$ | the coordinates in the two-sided basis |
+| $N(b)$ | the quaternionic norm $b_0^2+b_1^2+b_2^2+b_3^2=\langle b\rangle_{\natural}$ (*Norm and Unitary Conventions*) |
+| $\mathsf{M}_2$ | the $2\times2$ Pauli image $b\mapsto b_0I_2-i(b_1\sigma_1+b_2\sigma_2+b_3\sigma_3)$, of determinant $N(b)$ (*$M_2(\mathbb{C})$ Pauli Representation*) |
 
 ## Further Reading
 

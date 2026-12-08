@@ -99,13 +99,28 @@ def convert(text):
 # numerator h becomes 1 and a denominator h disappears; h/2pi is 1/2pi, and the
 # reduced constant is that.  Every rule is structural -- h alone, not the letter
 # h inside a word, a subscript or a name -- and each one is printed.
+FRAC = r"\\frac\{((?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*)\}"
+# a numerator built out of h: an optional coefficient, h, an optional power, and
+# whatever is left.  h is one at every power, so the residue is the numerator.
+# Braces nest inside the residue and the denominator, so both groups read them.
+NEST = r"(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*"
+H_NUM = re.compile(
+    r"\\frac\{\s*"
+    r"(?:(\d+(?:\.\d+)?)\s*(?:\\,|\\ )?\s*)?"      # 1 an optional coefficient
+    r"h(?!_)"                                      # the constant, not h_t
+    r"(?:\s*\^\s*\{?\s*(\d)\s*\}?)?"               # 2 an optional power
+    r"(?:(?:\\[,;]|\\ )\s*)*"                      # spacing after the constant
+    r"(" + NEST + r")"                             # 3 the residue
+    r"\s*\}\{(" + NEST + r")\}"                    # 4 the denominator
+)
 RULES = [
+    # the reduced constant, in the shapes it is written
     (re.compile(r"\\frac\{\s*h\s*\}\{\s*2\s*\\pi\s*\}"), r"\frac{1}{2\pi}"),
     (re.compile(r"\\frac\{\s*\\hbar\s*\}\{\s*2\s*\\pi\s*\}"), r"\frac{1}{2\pi}"),
     (re.compile(r"\\frac\{\s*h\s*\}\{\s*4\s*\\pi\s*\}"), r"\frac{1}{4\pi}"),
     (re.compile(r"\\frac\{\s*h\s*\}\{\s*8\s*\\pi\s*\}"), r"\frac{1}{8\pi}"),
-    # h^2 over a multiple of pi^2 inside a fraction: the numerator h^2 is 1
-    (re.compile(r"\\frac\{\s*h\s*\^\s*\{\s*2\s*\}\s*\}"), r"\frac{1}"),
+    (re.compile(r"(?<![\w\\])h\s*/\s*\(?\s*2\s*\\pi\s*\)?"), r"\frac{1}{2\pi}"),
+    (re.compile(r"\\hbar"), r"\frac{1}{2\pi}"),
     # any fraction over h alone: the numerator is the answer
     (re.compile(r"\\frac\{((?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*)\}\{\s*h\s*\}"), r"\1"),
     # any fraction over h that follows a factor, e.g. \frac{2\pi i S}{h}
@@ -113,9 +128,12 @@ RULES = [
     # h times a symbol
     (re.compile(r"(?<![A-Za-z\\_^'}])\s*h\s*(?:\\,|\\ )?\s*\\nu(?![A-Za-z])"), r"\nu"),
     (re.compile(r"(?<![A-Za-z\\_^'}])\s*h\s*(?:\\,|\\ )?\s*f(?![A-Za-z])"), r"f"),
-    # a trailing /h
-    (re.compile(r"/\s*h(?![A-Za-z_])"), ""),
+    (re.compile(r"(?<![A-Za-z\\_'^])\s*h\s*(?:\\,|\\ )?\s*c(?![A-Za-z])"), r"c"),
+    # a trailing /h, /h^2, /h^3, /h^4
+    (re.compile(r"/\s*h(?:\s*\^\s*\{?\s*\d\s*\}?)?(?![A-Za-z_])"), ""),
 ]
+
+
 
 
 def strip_constants(text):
@@ -127,6 +145,13 @@ def strip_constants(text):
             notes.append(f"{m.group(0)[:44]!r} -> {out[:24]!r}")
             return out
         text = rx.sub(sub, text)
+    def hnum(m):
+        coef, rest = m.group(1) or "", (m.group(3) or "").strip()
+        num = (coef + rest).strip()
+        out = "\\frac{" + (num if num else "1") + "}{" + m.group(4) + "}"
+        notes.append(f"{m.group(0)[:44]!r} -> {out[:24]!r}")
+        return out
+    text = H_NUM.sub(hnum, text)
     return text, notes
 
 

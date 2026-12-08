@@ -1,5 +1,7 @@
 # __Damaged Matrices: The Row Separator Written as a Control Space__
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 *Status.* Executed on 2026-11-30. The audit repaired $138$ row separators in $120$ matrix environments of $44$ files, all in `articles_physics`. The rescan returns $0$ in every matrix environment of the articles; the fenced snippets in this file quote the damaged source and are not part of the corpus count. It leaves $72$ control spaces in `cases`, `aligned` and `array` untouched, because those are spaces and not separators.
 
 *What this file is for.* It records the fault, the evidence that it is a source fault and not a rendering fault, the full file list, the repair rule, and the check that closes the pass.

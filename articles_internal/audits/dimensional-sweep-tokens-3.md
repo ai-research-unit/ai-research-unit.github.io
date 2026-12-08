@@ -1,5 +1,7 @@
 # Dimensional sweep — slice 3 (token inventory)
 
+<!-- migration: dimensional audit — this page records a migration pass and quotes the text it was written against; the units it names are the subject of the record, not a defect. -->
+
 Read-only inventory of the 49 articles of sweep slice 3. No article was edited, no file created or removed except this report.
 
 **Snapshot.** Measured 2026-12-06 21:18:28–2026-12-06 21:18:28 local time against the working tree as it stood then; md5 of all 49 files is in §6.3. One file, *the-hierarchy-problem-and-naturalness.md*, was edited by another process at 21:16:35 during this audit and now declares the Original Planck Units; it is counted in its post-edit state, in which it holds no unit at all. The earlier draft of this report (415 units in 42 files) was taken before that edit and is superseded by the numbers below.

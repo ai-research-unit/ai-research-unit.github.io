@@ -9,11 +9,11 @@ The Maxwell field is massless, and its masslessness is what reduces four potenti
 
 The purpose of this article is to write the Proca system in biquaternionic form and to read its content from the algebra. The equation is a single biquaternion equation for the four-potential $\tilde{A}_{\Phi}\in\mathbb{B}_{\Phi}$ and its field strength $\tilde{F}\in\mathbb{B}_{V}$. Two structural facts organise everything. First, the equation is **homogeneous but not invariant**: the source that the companion Maxwell equation attributes to an external current is supplied here by the potential itself, so the equation is linear in $\tilde{A}_{\Phi}$ and the redundancy of the massless theory is absent. Second, the divergence of the equation is not an identity: applying the conjugate gradient to the equation and taking its scalar part forces the **Lorenz condition** $S = \mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}) = 0$, exactly as taking the divergence of the standard Proca equation forces $\langle\tilde\nabla_\Phi,\tilde A_{\Phi}\rangle_{\natural} = 0$. The Lorenz condition is a consequence of the equation, not a choice of representative, and that is the algebraic statement of the disappearance of the redundancy.
 
-Once the Lorenz condition is available, the Proca equation collapses to the Klein–Gordon equation for each component, and the physical content is transparent: three real polarization directions at each wavevector — two transverse and one longitudinal — with the dispersion relation $\omega^2 = 4\pi^{2}c^{2}\left(\vec\nu_\Phi^{2} + \nu_m^{2}\right)$. The counting is done here explicitly, and it is contrasted with the massless case, where the same calculation leaves two real directions because a residual local transformation removes the third. The article closes by locating the massive field relative to the self-dual split of the companion article: the field strength remains a pure vector of the algebra and so keeps its self-dual and anti-self-dual coordinates, but it is no longer harmonic, and the mass term is precisely what the biquaternion Maxwell equation calls a source. The limit $m\to0$ is then proved rather than asserted. §*The Massless Limit: Proca at m = 0 Is Maxwell* shows that the Proca system at $\nu_m=0$ is the Maxwell system by substitution, term for term, and that what changes at the limit is the constraint and the solution space rather than the equation: the Lorenz condition falls from a consequence to a choice, the count of polarisations falls from three to two, and local invariance appears. Here $\nu_m=\frac{m\,c}{h}$ is the mass wave number, the inverse of the mass length.
+Once the Lorenz condition is available, the Proca equation collapses to the Klein–Gordon equation for each component, and the physical content is transparent: three real polarization directions at each wavevector — two transverse and one longitudinal — with the dispersion relation $\omega^2 = 4\pi^{2}c^{2}\left(\vec\nu_\Phi^{2} + \nu_m^{2}\right)$. The counting is done here explicitly, and it is contrasted with the massless case, where the same calculation leaves two real directions because a residual local transformation removes the third. The article closes by locating the massive field relative to the self-dual split of the companion article: the field strength remains a pure vector of the algebra and so keeps its self-dual and anti-self-dual coordinates, but it is no longer harmonic, and the mass term is precisely what the biquaternion Maxwell equation calls a source. The limit $m\to0$ is then proved rather than asserted. §*The Massless Limit: Proca at m = 0 Is Maxwell* shows that the Proca system at $\nu_m=0$ is the Maxwell system by substitution, term for term, and that what changes at the limit is the constraint and the solution space rather than the equation: the Lorenz condition falls from a consequence to a choice, the count of polarisations falls from three to two, and local invariance appears. Here $\nu_m=m\,c$ is the mass wave number, the inverse of the mass length.
 
 **The carrier: this article works on *Introduction to the Spin-One Anti-Hermitian Subspace*.** The spin fixes the subspace: a spin-one potential needs a four-vector, and the four-vectors of the algebra are the material sector $\mathbb{B}_{\Phi}$, of real dimension four. The restriction is not a choice of taste; it is the statement that the potential is anti-Hermitian, which is what makes its quaternionic norm real and its vector square non-negative. The subspace, its two namings — the triple for the spin and the sector for the amplitude — and the counting are [Introduction to the Spin-One Anti-Hermitian Subspace](../../../articles_physics/the-spin-one-anti-hermitian-subspace.html), and nothing about it is derived below. Two consequences follow, and both are proved there. First, the sector is closed under the Proca operator for **every** material potential, because the residual of the equation is a material element times a central scalar; the Lorenz condition makes that scalar vanish and is not what makes the residual material. Second, the sector is a real form, $i\mathbb{B}_{\Phi}=\mathbb{B}_{\Psi}$, so a continuous phase destroys it and the restriction is a restriction to the neutral field. The scalar-free part carries the field strength and the spin itself, and the Lorenz condition removes the time slot that separates the four-vector from the three states of the spin.
 
-The conventions are those of the companion articles. The algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, and central scalar imaginary $i$; the gradient is $\tilde\nabla_\Phi=e_t\partial/\partial R_t+\vec e_x\partial/\partial R_x+\vec e_y\partial/\partial R_y+\vec e_z\partial/\partial R_z$ with $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$; the potential and field strength are $\tilde{A}_{\Phi}=i\,a'_t\,e_t+\vec A$ and $\tilde{F}=(\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}-\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})=i\vec E-c\vec B$, with $c=1/\sqrt{\epsilon\mu}$ and the normalization of the potential fixed so that the two expressions for $\tilde{F}$ agree; and the mass enters as the wave number $\nu_m=\frac{m\,c}{h}$, whose reciprocal $1/(2\pi\nu_m)$ is the mass length written where the dimensions have to be displayed.
+The conventions are those of the companion articles. The algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, and central scalar imaginary $i$; the gradient is $\tilde\nabla_\Phi=e_t\partial/\partial R_t+\vec e_x\partial/\partial R_x+\vec e_y\partial/\partial R_y+\vec e_z\partial/\partial R_z$ with $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$; the potential and field strength are $\tilde{A}_{\Phi}=i\,a'_t\,e_t+\vec A$ and $\tilde{F}=(\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}-\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})=i\vec E-c\vec B$, with $c=1/\sqrt{\epsilon\mu}$ and the normalization of the potential fixed so that the two expressions for $\tilde{F}$ agree; and the mass enters as the wave number $\nu_m=m\,c$, whose reciprocal $1/(2\pi\nu_m)$ is the mass length written where the dimensions have to be displayed.
 
 ## The Standard Proca Theory
 
@@ -25,7 +25,7 @@ $$
 \mathcal{L} = -\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath} + 2\pi^{2}\nu_m^{2}\sum_{\imath} A_{\imath} A_{\imath}, \qquad F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\partial R_{\jmath} A_{\imath},
 $$
 
-where $1/(2\pi\nu_m)$ is the mass length and $\nu_m=\frac{m\,c}{h}$ is its reciprocal, and the sign of the mass term is the one that makes the energy positive. Variation with respect to $A_{\jmath}$ gives the **Proca equation**
+where $1/(2\pi\nu_m)$ is the mass length and $\nu_m=m\,c$ is its reciprocal, and the sign of the mass term is the one that makes the energy positive. Variation with respect to $A_{\jmath}$ gives the **Proca equation**
 
 $$
 \tilde\nabla_\Phi\tilde F-4\pi^{2}\nu_m^{2}\tilde A_{\Phi}=0 .
@@ -144,7 +144,7 @@ The Proca density for a real four-vector with $F_{\imath\jmath}=\partial_{\imath
 
 $$
 \mathcal{L}_{P}[A]=-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}+2\pi^{2}\nu_m^{2}\sum_{\imath} A_{\imath} A_{\imath} ,
-\qquad \nu_m=\frac{m\,c}{h}.
+\qquad \nu_m=m\,c.
 $$
 
 The first term is the Maxwell density and the second is the mass term. At $\nu_m=0$ the second vanishes identically and
@@ -243,7 +243,7 @@ $$
 +2\pi^{2}\nu_m^{2}\left(-2\sum_{\imath} A_{\imath}\,\partial_{\imath}\Gamma+\sum_{\imath}\partial_{\imath}\Gamma\,\partial_{\imath}\Gamma\right),
 $$
 
-which is $3.45$ at $\nu_m=1\ \mathrm{fm^{-1}}$ for a random configuration of order one and **exactly zero** at $m=0$. The biquaternion statement is the same and shorter: $\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ is invariant under $\tilde{A}_{\Phi}\mapsto\tilde{A}_{\Phi}-\tilde\nabla_\Phi\Gamma$ for a scalar $\Gamma$, verified to $4.1\times10^{-15}$ on one hundred random elements, while $4\pi^{2}\nu_m^{2}\tilde{A}_{\Phi}$ is not, because the potential is not invariant.
+which is $3.45$ at $\nu_m=4.0514\times10^{-20}$ for a random configuration of order one and **exactly zero** at $m=0$. The biquaternion statement is the same and shorter: $\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ is invariant under $\tilde{A}_{\Phi}\mapsto\tilde{A}_{\Phi}-\tilde\nabla_\Phi\Gamma$ for a scalar $\Gamma$, verified to $4.1\times10^{-15}$ on one hundred random elements, while $4\pi^{2}\nu_m^{2}\tilde{A}_{\Phi}$ is not, because the potential is not invariant.
 
 Local invariance is therefore not a property that the massive theory already has and the massless theory retains. It is a property that **appears** at $\nu_m=0$ and was broken at every nonzero mass, and the algebra says why in one line: the mass term is the only term in the equation built from the potential instead of from the field strength.
 
@@ -363,7 +363,7 @@ $$
 
 the physical relativistic dispersion relation.
 
-The angle is $\theta_{\mathrm{pwp}}=\frac{2\pi p\cdot x}{h}=(\omega/c)r'_t-\vec\nu_\Phi\cdot\vec r$: the material four-wave-number paired with the material position. It is real, so the exponent is a phase and not a decay, and the plane wave is the corpus's $i r'_t$ convention applied to a free mode.
+The angle is $\theta_{\mathrm{pwp}}=2\pi p\cdot x=(\omega/c)r'_t-\vec\nu_\Phi\cdot\vec r$: the material four-wave-number paired with the material position. It is real, so the exponent is a phase and not a decay, and the plane wave is the corpus's $i r'_t$ convention applied to a free mode.
 
 ### The Lorenz condition on a plane wave
 
@@ -488,7 +488,7 @@ $$
 M(N)=M_e\Bigl(1+\tfrac32\,\alpha^{-1}\sum_{n=0}^{N}n^{4}\Bigr),
 $$
 
-whose increment per lepton is $\tfrac32\alpha^{-1}M_e c^{2}N^{4}$; it reproduces $e$, $\mu$ and $\tau$ to a few parts in $10^{3}$ and predicts a fourth charged lepton near $1.836\times10^{-26}\,\mathrm{kg}$. A quark extension takes $M_u=M_e/7.47$ and explains the ratio as
+whose increment per lepton is $\tfrac32\alpha^{-1}M_e c^{2}N^{4}$; it reproduces $e$, $\mu$ and $\tau$ to a few parts in $10^{3}$ and predicts a fourth charged lepton near $3.3654\times10^{-19}$. A quark extension takes $M_u=M_e/7.47$ and explains the ratio as
 
 $$
 \frac{M_e}{M_u}=\left[\frac{\sin(\pi/4)}{\sin(\pi/12)}\right]^{2}=7.464,
@@ -547,7 +547,7 @@ The massless limit is an exact reduction and not an approximation. At $\nu_m=0$ 
 | $\tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A$ | Four-potential biquaternion in $\mathbb{B}_{\Phi}$ |
 | $\tilde{F} = (\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}-\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ | Field-strength biquaternion, pure vector |
 | $S = \mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})$ | Scalar part; the Proca equation forces $S=0$ (Lorenz condition) |
-| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal, up to the factor $2\pi$, is the mass wave number, $\nu_m=\frac{m\,c}{h}$, and the squared coefficient is $\nu_m^{2}=\frac{m^{2}c^{2}}{h^{2}}$ |
+| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal, up to the factor $2\pi$, is the mass wave number, $\nu_m=m\,c$, and the squared coefficient is $\nu_m^{2}=\frac{m^{2}c^{2}}{h^{2}}$ |
 | $\tilde P_{\Phi} = h\left(i\frac{\omega}{2\pi c}\,e_t + \vec\nu_\Phi\right)$ | Four-wavevector biquaternion, $h\tilde\Upsilon_{\Phi}$ |
 | $\omega^2 = 4\pi^{2}c^{2}\left(\vec\nu_\Phi^{2} + \nu_m^{2}\right)$ | Massive dispersion relation |
 | $\vec a$, $A_t$ | Spatial amplitude (three real components) and time component fixed by Lorenz |

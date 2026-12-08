@@ -153,9 +153,9 @@ a_r(\vec p)\,\varepsilon_{r ij}(\vec u_p)\,\exp(-i\theta_{\mathrm{pwp}})
 \right] ,
 $$
 
-where $A_{\vec p}^{2}=\frac{h c}{4\pi E_p}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{\vec p}^{2}=\frac{c}{4\pi E_p}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
-Here $\theta_{\mathrm{pwp}}:=\frac{2\pi p\cdot x}{h}=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
+Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
 with $E_p=|\vec p|$ for the massless field, $\varepsilon_{r ij}$ the two transverse-traceless polarization tensors normalized by $\sum_{i,j}\varepsilon_{r ij}\varepsilon_{s ij}^{*}=\delta_{rs}$, and the polarizations orthogonal to the momentum and traceless. The two polarizations are the two helicities $\pm2$, related by a rotation of $45^\circ$, and the sum over $r$ is the sum over them.
 

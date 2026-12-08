@@ -5,13 +5,13 @@
 
 **Claim.** In the biquaternion algebra the Dirac equation needs no matrices: the field is one element $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ of $\mathbb{B}$, the operator is the element $\tilde\nabla_\Phi$ multiplying it on the left, and the mass is the single central coefficient tying the two parts together in the chiral pair $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$, $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$.
 
-**Symbols:** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$, $\vec e_\imath^2=-e_t$, $i$ central; $\tilde\nabla_\Phi$ the gradient (the Dirac operator), first order and left-multiplying; $\natural$ quaternion conjugation; $\nu_m=mc/h$ the mass wave number, the reciprocal of the Compton wavelength; $\Box_\Phi$ the scalar d'Alembertian; $\vec e_z$ the frame's declared third direction; $L,R$ the two values (letters) a test returns; $\tilde\Pi_{\mathrm{id},\pm}$ the frame idempotents; $\flat=-{}^{*}$ the anti-Hermitian conjugation; $\vec v$ a unit vector perpendicular to the declared axis.
+**Symbols:** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$, $\vec e_\imath^2=-e_t$, $i$ central; $\tilde\nabla_\Phi$ the gradient (the Dirac operator), first order and left-multiplying; $\natural$ quaternion conjugation; $\nu_m=mc$ the mass wave number, the reciprocal of the Compton wavelength; $\Box_\Phi$ the scalar d'Alembertian; $\vec e_z$ the frame's declared third direction; $L,R$ the two values (letters) a test returns; $\tilde\Pi_{\mathrm{id},\pm}$ the frame idempotents; $\flat=-{}^{*}$ the anti-Hermitian conjugation; $\vec v$ a unit vector perpendicular to the declared axis.
 
 ## The Load-Bearing Ideas
 
 ### 1. The equation is a pair, and each part obeys Klein–Gordon
 
-The pair is $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$. The gradient carries the unit of an inverse length, so the coefficient must too: $\nu_m$ carries the inverse length while $m$ alone carries a mass, and $1/(2\pi\nu_m)$ is the Compton wavelength $\frac{h}{mc}$.
+The pair is $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_L$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R$. The gradient carries the unit of an inverse length, so the coefficient must too: $\nu_m$ carries the inverse length while $m$ alone carries a mass, and $1/(2\pi\nu_m)$ is the Compton wavelength $\frac{1}{mc}$.
 
 The gradient is off-diagonal in the pair: each line applies it to one component and equates the result to a multiple of the other, so the mass is what couples them. At $\nu_m=0$ the pair decouples into two one-sided equations, $\tilde\nabla_\Phi\tilde\Xi_R=0$ and $(\tilde\nabla_\Phi)^{\natural}\tilde\Xi_L=0$, and a field of a single value obeys one of them.
 
@@ -60,7 +60,7 @@ The two-sided display, $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_Li\vec v
 
 ## Five-Sentence Summary
 
-1. The Dirac equation is the chiral pair on one element of $\mathbb{B}$, with a left-multiplying gradient and a central mass coefficient $\nu_m=mc/h$ that couples the two parts.
+1. The Dirac equation is the chiral pair on one element of $\mathbb{B}$, with a left-multiplying gradient and a central mass coefficient $\nu_m=mc$ that couples the two parts.
 2. Each part obeys the Klein–Gordon equation because the gradient's product with its conjugate is the scalar d'Alembertian, with no matrix square.
 3. The letters $L$ and $R$ are values returned by the test $\tilde X\vec e_z=\pm i\tilde X$, with products taking the value of the right factor and left multiplication keeping it.
 4. The one-sided pair is the definition, while the two-sided form with the conjugation and the direction $\vec e_z$ in its mass term is a change of variable that buys the Cauchy theory and the integral representation.
@@ -68,7 +68,7 @@ The two-sided display, $\tilde\nabla_\Phi\tilde\Xi_R=2\pi\nu_m\tilde\Xi_Li\vec v
 
 ## One-Sentence Version
 
-The biquaternionic Dirac equation is a chiral pair on one element of the algebra, with a left-multiplying gradient, a central mass coefficient $\nu_m=mc/h$ and values read by a test rather than by idempotents, so no matrices, columns, projectors or Clifford algebra are needed and the algebra's real structure $\flat$ is not the mass.
+The biquaternionic Dirac equation is a chiral pair on one element of the algebra, with a left-multiplying gradient, a central mass coefficient $\nu_m=mc$ and values read by a test rather than by idempotents, so no matrices, columns, projectors or Clifford algebra are needed and the algebra's real structure $\flat$ is not the mass.
 
 ## What This Simplification Omits
 

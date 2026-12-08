@@ -150,7 +150,7 @@ Three propagators, one gauge parameter, three poles, three unit residues. The pa
 | $g_{\mu\nu}$ | the metric |
 | $\slashed p=\gamma^{\mu}p_\mu$ | the Dirac slash |
 | $\xi$ | the gauge parameter |
-| $\nu_0,\nu_{1/2}$ | $m_0c/h$, $m_{1/2}c/h$ |
+| $\nu_0,\nu_{1/2}$ | $m_0c$, $m_{1/2}c$ |
 | $i0$ | the Feynman prescription |
 | residue | the coefficient of $1/(p^{2}-m^{2})$ at the pole |
 

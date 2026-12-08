@@ -1,5 +1,7 @@
 # __The Counterterm Inventory: Seven, One Identity, and One Protected Zero__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="the-counterterm-inventory-seven-one-identity-and-one-protected-zero_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -55,7 +57,7 @@
 
 **Why "protected" and not "zero by assumption".** Because the protection is a dynamical statement, not a choice. The functional has no mass term (1.1), and the symmetry that forbids one is the symmetry that makes the theory work. A reader who says "the photon is massless because we did not put a mass in" has the logic backwards: the symmetry forbids putting one in.
 
-**What the protection's violation would mean.** A nonzero photon mass would require either a mass term in the functional (the Proca branch, 8.1) or a symmetry-breaking mechanism (the Higgs, absent). The model has neither, so the photon is exactly massless, and the empirical bound — $m_\gamma<10^{-18}$ eV — is a test of the protection.
+**What the protection's violation would mean.** A nonzero photon mass would require either a mass term in the functional (the Proca branch, 8.1) or a symmetry-breaking mechanism (the Higgs, absent). The model has neither, so the photon is exactly massless, and the empirical bound — $m_\gamma<3.3\times10^{-47}$ — is a test of the protection.
 
 **Why the protection is the article's most quotable result.** Because it is a *prediction* that costs nothing to state and is confirmed to twenty orders of magnitude. The model does not predict the electron's mass; it does predict that the photon's is zero, and the prediction is one of the corpus's strongest.
 

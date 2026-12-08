@@ -356,7 +356,7 @@ corner is used, exact and unnamed, and now it is named.
 
 ## Further Reading
 
-- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html). The population reading, refused on the count.
+- [Forty-Six of Sixty-Two: Why $v\to0$ Has Nothing to Slow Down](forty-six-of-sixty-two-why-v-to-zero-has-nothing-to-slow-down.html). The population reading, refused on the count.
 - [The Mean-Field Fluid Above $M_{\mathrm{VR}}$: A Gas of Quanta, Two Invariants and the Trace Only the Scalars Fill](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html). The identity, derived and read as thermodynamics.
 - [Thirteen Refusals, Thirteen Counts](thirteen-refusals-thirteen-counts.html). The full ledger of what the phase refuses, including the precession corner.
 - [The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$](the-primordial-potential-one-symmetric-minimum-above-m-c.html). Why the only background is the identity direction.

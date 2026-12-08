@@ -1,5 +1,7 @@
 # __What Renormalisation Does Not Fix: the Branch and the Cutoff__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="what-renormalisation-does-not-fix-the-branch-and-the-cutoff_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -23,11 +25,11 @@ $$
 \mu_L=\mu_0\exp\Bigl(\frac{8\pi^{2}}{b\,q^{2}(\mu_0)}\Bigr).
 $$
 
-**The scale.** With $b=\tfrac53$ and $q^{2}/4\pi\approx1/137$ at the electron's mass, $\mu_L\sim10^{40}$ GeV. The number is enormous and finite, and the article states both.
+**The scale.** With $b=\tfrac53$ and $q^{2}/4\pi\approx1/137$ at the electron's mass, $\mu_L\sim3.3\times10^{20}$. The number is enormous and finite, and the article states both.
 
 **Why the pole is not a physical prediction.** Because the one-loop solution is an approximation, and the pole's position is outside the approximation's validity. The pole's *existence* is robust — every non-asymptotically-free theory has one — and its *position* is not.
 
-**Why the pole is nevertheless a limit.** Because the model cannot be extended past $\mu_L$ without new physics. The statement is not "the theory predicts a disaster at $10^{40}$ GeV"; it is "the theory is an effective theory below a scale, and the scale is computable". The two statements are different, and the second is the honest one.
+**Why the pole is nevertheless a limit.** Because the model cannot be extended past $\mu_L$ without new physics. The statement is not "the theory predicts a disaster at $3.3\times10^{20}$"; it is "the theory is an effective theory below a scale, and the scale is computable". The two statements are different, and the second is the honest one.
 
 **What would remove the pole.** Asymptotic freedom, which the model does not have. A larger group with a negative coefficient would do it; the model's $U(1)$ has a positive one (6.2). So the pole is a consequence of the abelian move, and 1.1's absences are its cause.
 
