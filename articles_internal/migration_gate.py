@@ -30,6 +30,13 @@ SCRIPT_J = re.compile(r"\\mathrm\{J\}(?=[_(])")
 SCRIPT_V = re.compile(r"(?<![0-9\ue000])\\mathrm\{V\}")
 PLACEHOLDER = "\ue000"
 BARE = re.compile(r"(?:" + PLACEHOLDER + r"|[0-9])\s*(" + "|".join(UNITS) + r")\b")
+# A section label is not a number and a unit: `§5C` is five-C-the-section, and
+# `#4` is item four.  The labels are masked before BARE runs, so a note that
+# cites §5C is not read as five coulombs.
+SECTION = re.compile(r"[§#]\s*[0-9]+(?:\.[0-9]+)*[A-Za-z]?")
+# A line that quotes a banned shape on purpose (a before/after table, a cited
+# gate hit) carries the marker; the shape is the subject of the sentence.
+QUOTE = re.compile(r"<!--\s*migration:\s*quote\b")
 SCALE = re.compile(r"\b(l|t|m|E|T|q|p|A|F|B|H)_[P]\b")
 QUOTIENT = re.compile(r"[A-Za-z0-9}\]]\s*/\s*\(?\s*(l|t|m|E|T|q|p|A|F|B|H)_\{?P\}?")
 # The same exemption the sweep honours: a page whose subject is the dimensional
@@ -86,9 +93,10 @@ def main(path):
     prose = re.sub(r"\$\$[\s\S]+?\$\$",
                    lambda m: "\n" * m.group(0).count("\n") + PLACEHOLDER, text)
     prose = re.sub(r"\$[^$\n]+?\$", PLACEHOLDER, prose)
+    prose = SECTION.sub(" section ", prose)
     hits = []
     for i, l in enumerate(prose.splitlines()):
-        if BARE.search(l):
+        if BARE.search(l) and not QUOTE.search(lines[i]):
             hits.append((i + 1, lines[i]))
     print(f"[2] bare unit after a number or display: {len(hits)}")
     for i, l in hits:
@@ -128,7 +136,8 @@ def main(path):
 
     # 6. algebra suspects
     for rx, why in SUSPECT:
-        hits = [(i + 1, l) for i, l in enumerate(lines) if rx.search(l)]
+        hits = [(i + 1, l) for i, l in enumerate(lines)
+                if rx.search(l) and not QUOTE.search(l)]
         if hits:
             print(f"[6] {why}: {len(hits)}")
             for i, l in hits:

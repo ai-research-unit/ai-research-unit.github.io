@@ -4,7 +4,7 @@
 
 The Rarita–Schwinger field is the field of spin $\tfrac32$: a vector-spinor $\tilde{Ξ}_{\imath}$, carrying one Lorentz vector index and one Dirac spinor index, subject to the constraint that its trace vanish. As a classical field equation the Rarita–Schwinger equation is the subject of the companion article *The Rarita–Schwinger Equation: Spin Three-Halves from the Vector Carrier and the Dirac Field*; the present article takes that equation as given and develops the **canonical quantization** of the field in the biquaternion framework: the constraint structure, the mode expansion, the anticommutators, the count of physical polarizations, and the local symmetry and the ghost structure of the massless case.
 
-**Units.** Throughout, a four-momentum is $(p_0,\vec p)$ with $p_0=E/c$, the mass shell is $E^2=\vec p^{\,2}c^2+m^{2}\,c^{4}$, and every mass enters through the mass wave number $\nu_m=mc$.
+**Units.** Throughout, a four-momentum is $(p_0,\vec p)$ with $p_0=E$, the mass shell is $E^2=\vec p^{\,2}+m^{2}$, and every mass enters through the mass wave number $\nu_m=m$.
 
 The biquaternion framework is well suited to this field, because the two indices of $\tilde{Ξ}_{\imath}$ correspond to the two kinds of object the framework distinguishes. The vector index carries the **material** vector representation, which the article on integer-spin quantization identifies with the adjoint action on the vector part $V\subset\mathbb{B}_{\Phi}$; the spinor index carries the representation that the Dirac article identifies as the spin-$\tfrac12$ carrier. The Rarita–Schwinger field is therefore the tensor product of the two, and its decomposition is the framework's own:
 
@@ -42,7 +42,7 @@ $$
 \mathcal{D}_p\tilde{Ξ}:=\sum_{\imath}\varepsilon_{\imath}\,i\,e_{\imath}\,\tilde{Ξ}\,\vec e_{\mathrm{spt}(\imath)}\,p_{\imath} ,
 $$
 
-with $\mathcal{D}^2=\Box_\Phi$ and $\mathcal{D}_p^2=-N$, which is $-m^{2}c^{2}$ on the mass shell, $N=\langle\tilde P_\Phi\rangle_{\natural}$ being the norm of the four-momentum; the minus sign of $\mathcal{D}$ is the product of the imaginary unit of the frame basis operator and the one the Dirac operator carries, $i\cdot i=-1$, and $\mathcal{D}_p$ keeps the single one of the basis operator. The letter is not the pair glyph: the pair is the two lines above, and $\mathcal{D}$ is those two lines read on the module, where the right multiplication of one line is the left multiplication of the other; it is therefore one operator on the module and no operator on $\mathbb{B}\oplus\mathbb{B}$, and it is not written with a pair glyph. The second is the **trace spinor** of a vector-spinor, the metric contraction of its vector index with the frame basis operators,
+with $\mathcal{D}^2=\Box_\Phi$ and $\mathcal{D}_p^2=-N$, which is $-m^{2}$ on the mass shell, $N=\langle\tilde P_\Phi\rangle_{\natural}$ being the norm of the four-momentum; the minus sign of $\mathcal{D}$ is the product of the imaginary unit of the frame basis operator and the one the Dirac operator carries, $i\cdot i=-1$, and $\mathcal{D}_p$ keeps the single one of the basis operator. The letter is not the pair glyph: the pair is the two lines above, and $\mathcal{D}$ is those two lines read on the module, where the right multiplication of one line is the left multiplication of the other; it is therefore one operator on the module and no operator on $\mathbb{B}\oplus\mathbb{B}$, and it is not written with a pair glyph. The second is the **trace spinor** of a vector-spinor, the metric contraction of its vector index with the frame basis operators,
 
 $$
 \Sigma(\tilde{Ξ}):=\sum_{\imath}\varepsilon_{\imath}\,i\,e_{\imath}\,\tilde{Ξ}_{\imath}\,\vec e_{\mathrm{spt}(\imath)} .
@@ -62,7 +62,7 @@ $$
 \;}
 $$
 
-with $\tilde{Ξ}_{\imath}=\tilde{Ξ}_{\imath,L}+\tilde{Ξ}_{\imath,R}$. The two equations are the two values of the chirality subscript, not two independent dynamics: the first couples the gradient to the right-chiral value, the second the conjugate gradient to the left-chiral value, and the conjugation $\natural$ is what exchanges the two. This is the two-sided operator theorem of *Operator and Calculus Conventions*: a right action on $\tilde{Ξ}$ is a left action on $\tilde{Ξ}^{\natural}$, so the pair is complete as written and no second field is needed. The chirality basis operator acts by $\tilde{Ξ}\mapsto-i\tilde{Ξ}\vec e_z$, and it anticommutes with the four frame basis operators: each basis operator therefore carries one value into the other, which is what makes the pair a two-sided form of a single equation rather than two dynamics. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+with $\tilde{Ξ}_{\imath}=\tilde{Ξ}_{\imath,L}+\tilde{Ξ}_{\imath,R}$. The two equations are the two values of the chirality subscript, not two independent dynamics: the first couples the gradient to the right-chiral value, the second the conjugate gradient to the left-chiral value, and the conjugation $\natural$ is what exchanges the two. This is the two-sided operator theorem of *Operator and Calculus Conventions*: a right action on $\tilde{Ξ}$ is a left action on $\tilde{Ξ}^{\natural}$, so the pair is complete as written and no second field is needed. The chirality basis operator acts by $\tilde{Ξ}\mapsto-i\tilde{Ξ}\vec e_z$, and it anticommutes with the four frame basis operators: each basis operator therefore carries one value into the other, which is what makes the pair a two-sided form of a single equation rather than two dynamics. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 On the spinor module the pair is transcribed as the **basis operator equation**
 
@@ -90,12 +90,12 @@ $$
 \Sigma\bigl(\mathcal{D}_p\tilde{Ξ}\bigr)=2\,p\cdot\tilde{Ξ}-\mathcal{D}_p\,\Sigma(\tilde{Ξ}),
 $$
 
-the trace of the operator times the field being the divergence of the field minus the operator applied to the trace. The field equation is $(\mathcal{D}_p-mc)\tilde{Ξ}_{\imath}=0$, so its trace is
+the trace of the operator times the field being the divergence of the field minus the operator applied to the trace. The field equation is $(\mathcal{D}_p-m)\tilde{Ξ}_{\imath}=0$, so its trace is
 
 $$
 m\,\Sigma(\tilde{Ξ})=\Sigma\bigl(\mathcal{D}_p\tilde{Ξ}\bigr)=2\,p\cdot\tilde{Ξ}-\mathcal{D}_p\,\Sigma(\tilde{Ξ}) ,
 \qquad\text{that is}\qquad
-2\,p\cdot\tilde{Ξ}=\bigl(\mathcal{D}_p+ mc\bigr)\Sigma(\tilde{Ξ}) .
+2\,p\cdot\tilde{Ξ}=\bigl(\mathcal{D}_p+ m\bigr)\Sigma(\tilde{Ξ}) .
 $$
 
 The divergence of the field is therefore the trace spinor propagated by the field operator, and it vanishes when the trace does. Hence the constraint and the field equation together imply the **transversality** condition
@@ -200,14 +200,14 @@ a_r(\vec p)\,\zeta_{\imath,r}(p)\,\exp(-i\theta_{\mathrm{pwp}})
 \right] ,
 $$
 
-where $A_{\vec p}^{2}=\frac{c}{4\pi E_p}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{\vec p}^{2}=\frac{1}{4\pi E_p}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
 Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
 with $E_p=\sqrt{\vec p^2+m^2}$, $p\cdot x=E_p r'_t-\vec p\cdot\vec r$, and with the Rarita–Schwinger polarization spinors satisfying
 
 $$
-\bigl(\mathcal{D}_p- mc\bigr)\zeta_{\imath,r}=0 ,
+\bigl(\mathcal{D}_p- m\bigr)\zeta_{\imath,r}=0 ,
 \qquad
 \Sigma(\zeta_r)=0 ,
 \qquad
@@ -217,7 +217,7 @@ $$
 together with the completeness relation of the four polarizations,
 
 $$
-\sum_{r=1}^{4}\zeta_{\imath,r}\bar\zeta_{\jmath,r}=\bigl(\mathcal{D}_p+ mc\bigr)\Pi_{\imath\jmath} .
+\sum_{r=1}^{4}\zeta_{\imath,r}\bar\zeta_{\jmath,r}=\bigl(\mathcal{D}_p+ m\bigr)\Pi_{\imath\jmath} .
 $$
 
 The object $\Pi_{\imath\jmath}$ is the **transverse** traceless projector, the on-shell projector onto the intersection of the two constraints — the trace and the transversality — of rank eight on the vector-spinor space and four on the positive-energy solutions. It is not the constraint projector $P_{\imath\jmath}$ of the preceding section: transversality requires the additional momentum-dependent terms, and the contraction of $p$ with the entries of $P$ does not vanish, so the completeness relation cannot be carried by $P_{\imath\jmath}$ alone. It is the standard Rarita–Schwinger projector and is cited below. The creation and annihilation operators satisfy the fermionic algebra
@@ -241,7 +241,7 @@ The field is quantized with anticommutators, not commutators, and the reason is 
 The momentum-space propagator is the inverse of the quadratic form that the field equation and the constraint define on the constrained subspace. It is of the general form
 
 $$
-G_{\imath\jmath}(p) = \frac{i}{N+h^{2}\nu_m^{2}}\Bigl[\bigl(\mathcal{D}_p+ mc\bigr)\Pi_{\imath\jmath} + \text{(lower-spin terms)}\Bigr] ,
+G_{\imath\jmath}(p) = \frac{i}{N+\nu_m^{2}}\Bigl[\bigl(\mathcal{D}_p+ m\bigr)\Pi_{\imath\jmath} + \text{(lower-spin terms)}\Bigr] ,
 $$
 
 where the transverse projector $\Pi_{\imath\jmath}$ is the one of the completeness relation and the lower-spin terms are the parts that the constraint removes; in the standard covariant form the propagator carries the dependence on the representative of the massless case and a $p_{\imath} p_{\jmath}$ term whose coefficient involves $1/m^2$ for the massive case. The detailed form, including the dependence on the fixing parameter and the $D$-dimensional continuation, is the standard result and is cited below; the framework's contribution is the identification of the trace part of the projector with the algebra's traceless projector and the interpretation of the lower-spin terms as the removed $\left(\tfrac12\right)$ component.
@@ -379,7 +379,7 @@ $$
 and the polarization equations, the completeness relation and the propagator are
 
 $$
-(\gamma\cdot p-mc)\zeta_{\imath,r}=0,
+(\gamma\cdot p-m)\zeta_{\imath,r}=0,
 \qquad
 \gamma\cdot\zeta_r=0,
 \qquad
@@ -387,9 +387,9 @@ p\cdot\zeta_r=0,
 $$
 
 $$
-\sum_{r=1}^{4}\zeta_{\imath,r}\bar\zeta_{\jmath,r}=(\gamma\cdot p+mc)\Pi_{\imath\jmath},
+\sum_{r=1}^{4}\zeta_{\imath,r}\bar\zeta_{\jmath,r}=(\gamma\cdot p+m)\Pi_{\imath\jmath},
 \qquad
-G_{\imath\jmath}(p)=\frac{i}{N+h^{2}\nu_m^{2}}\Bigl[(\gamma\cdot p+mc)\Pi_{\imath\jmath}+\text{(lower-spin terms)}\Bigr].
+G_{\imath\jmath}(p)=\frac{i}{N+\nu_m^{2}}\Bigl[(\gamma\cdot p+m)\Pi_{\imath\jmath}+\text{(lower-spin terms)}\Bigr].
 $$
 
 **The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
@@ -428,7 +428,7 @@ In the biquaternion framework the field is the tensor product of the material fo
 | $\{a_r(\vec p),a_s^\dagger(2\pi\vec\nu_\Phi)\}=h^{3}\delta_{rs}\delta^{(3)}(\vec p-\vec p^{\,\prime})$ | Fermionic mode algebra |
 | $\zeta_{\imath,r},v_{\imath,r}$, $r=1,\dots,4$ | Polarization spinors; helicities $\pm\tfrac32,\pm\tfrac12$ |
 | $\Pi_{\imath\jmath}$ | Transverse traceless (Rarita–Schwinger) projector; rank $8$, and $4$ on positive-energy solutions |
-| $\sum_r \zeta_{\imath,r}\bar\zeta_{\jmath,r}=(\mathcal{D}_p+mc)\Pi_{\imath\jmath}$ | Completeness relation, carried by the transverse projector |
+| $\sum_r \zeta_{\imath,r}\bar\zeta_{\jmath,r}=(\mathcal{D}_p+m)\Pi_{\imath\jmath}$ | Completeness relation, carried by the transverse projector |
 | $G_{\imath\jmath}(p)$ | Propagator; inverse of the quadratic form on the constrained subspace |
 | $\varepsilon=(1,-1,-1,-1)$ | sign vector of the generators; the material interval is its negative |
 

@@ -204,7 +204,7 @@ $$
 \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\xi_{\mathrm{scl}}=0,
 $$
 
-with the biquaternion writing carrying no additional content. This is the honest verdict of the companion article, and the algebra of the present article says why it must be so: there is no axis in the field for any non-central algebraic structure to act on. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+with the biquaternion writing carrying no additional content. This is the honest verdict of the companion article, and the algebra of the present article says why it must be so: there is no axis in the field for any non-central algebraic structure to act on. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 The plane-wave solutions exhibit the same point. With the four-position $\tilde R_\Phi$ and the four-wavevector $\tilde\Upsilon_{\Phi}$ in the material sector, the phase is the real scalar $\mathrm{Sc}(\tilde P_{\Phi}\tilde{R}_\Phi^{\natural})2\pi=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t/c$, and the positive-frequency solution is
 

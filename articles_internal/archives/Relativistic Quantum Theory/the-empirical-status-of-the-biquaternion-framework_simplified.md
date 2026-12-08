@@ -22,7 +22,7 @@ Two precisions. "Empirically equivalent" is asserted case by case, for the domai
 | Domain | Framework result | Standard result reproduced |
 |---|---|---|
 | Single qubit | Bloch sphere and ball; two-sided operator update | States, observables, Born rule, projective measurement |
-| Relativistic point mechanics | interval $\langle d\tilde R_{\Phi}\rangle_{\natural}=-d{r'_{t}}^{2}+dr_x^{2}+dr_y^{2}+dr_z^{2}$; mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}c^{2}$; four-force orthogonal to momentum | Interval, mass shell, four-force orthogonality |
+| Relativistic point mechanics | interval $\langle d\tilde R_{\Phi}\rangle_{\natural}=-d{r'_{t}}^{2}+dr_x^{2}+dr_y^{2}+dr_z^{2}$; mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}$; four-force orthogonal to momentum | Interval, mass shell, four-force orthogonality |
 | Maxwell field | biquaternionic d'Alembertian and Riemann–Silberstein field | Maxwell's equations in a medium |
 | Dirac field | $\tilde\nabla_{\Phi}\tilde\Xi_{R}=2\pi\nu_m\tilde\Xi_{L}$, $(\tilde\nabla_{\Phi})^{\natural}\tilde\Xi_{L}=2\pi\nu_m\tilde\Xi_{R}$ | Dirac equation and mass term |
 | Electron $g$-factor | $g=2$ at tree level; anomaly absent | Dirac's tree-level value |
@@ -32,7 +32,7 @@ Two precisions. "Empirically equivalent" is asserted case by case, for the domai
 | CPT, Born rule, Bell/CHSH, decoherence | standard statements | standard results; CPT transcribed, not established |
 | Linearized gravity, gravitational waves | standard wave equation assumed | no derivation of the field equation |
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length. Not one entry is a difference: the agreement is exact where the algebra is used exactly and a faithful reproduction where a standard equation is transcribed. The gravitational-wave row is the weakest — the field equation is not derived, so even the agreement is carried by standard general relativity. These results are checks that the transcription is faithful — that signs, factors of two and the trace convention are right. That is a real achievement, but a faithful transcription is guaranteed to agree, so the agreement tests the transcription, not the framework's distinctive content.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length. Not one entry is a difference: the agreement is exact where the algebra is used exactly and a faithful reproduction where a standard equation is transcribed. The gravitational-wave row is the weakest — the field equation is not derived, so even the agreement is carried by standard general relativity. These results are checks that the transcription is faithful — that signs, factors of two and the trace convention are right. That is a real achievement, but a faithful transcription is guaranteed to agree, so the agreement tests the transcription, not the framework's distinctive content.
 
 ## The Load-Bearing Ideas
 

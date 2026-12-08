@@ -234,7 +234,7 @@ The parent's measured complex symbol, $-8.8876+1.86i$, is reproduced exactly by 
 | $\tilde A_\Phi=i a_t'e_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$ | The connection, anti-Hermitian in the material writing |
 | $c_{\imath}=2\pi iϙA_{\imath}$ | The per-slot connection coefficient; $c_t=-2\pi ϙa_t'$ real, $c_{\imath}=ia_{\imath}$ imaginary |
 | $a_{\imath}=2\pi ϙA_{\imath}$ | The reduced vector potential, real |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 | (E2), the squared reading | $\sum_{\imath}(\sigma_{\imath}+c_{\imath})^{2}$; shell $(2\pi\nu_t'-c_t)^{2}=\lvert\vec\kappa\rvert^{2}+4\pi^{2}\nu_m^{2}$ |
 | (E1), the paired reading | $\sum_{\imath}(\sigma_{\imath}-\bar c_{\imath})(\sigma_{\imath}+c_{\imath})$; shell $(2\pi\nu_t')^{2}=\lvert\vec\kappa\rvert^{2}+4\pi^{2}\nu_m^{2}+c_t^{2}$ |
 | $2c_t(c_t-\nu_t')$ | The difference of the two symbols; real, first order in the potential |

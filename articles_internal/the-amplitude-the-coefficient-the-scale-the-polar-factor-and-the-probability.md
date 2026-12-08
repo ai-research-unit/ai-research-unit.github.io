@@ -17,7 +17,7 @@
 
 **The four contexts.** The coefficient belongs to a single wave form written as a display. The scale belongs to the polar form of a field equation. The polar factor belongs to the decomposition theory of the algebra and to the S-matrix. The transition amplitude belongs to the path integral and to the scattering channel. The four contexts are named in §*Where Each One Is Written*.
 
-**What was recomputed.** The two identities of the polar factor, $H(\tilde Q_H)=H(\tilde Q)$ and $N(\tilde Q_H)=\lvert N(\tilde Q)\rvert$, on one hundred random complex $2\times2$ matrices, worst deviations $2.7\times10^{-15}$ and $1.3\times10^{-14}$, with the quotient unitary to $1.8\times10^{-14}$; the Born weight $\sin^{2}\frac{\theta_{\mathrm{rat}}}{2}=\tfrac12(1-\cos\theta_{\mathrm{rat}})=0.141044665$ at $\theta_{\mathrm{rat}}=0.77$ and the mixed-state weight $0.643582134$; the truncation weights $a^{2}=0.36$ kept and $1-a^{2}=0.64$ lost at $a=0.6$; and the equality of the two mode amplitudes, $\sqrt{\frac{1}{4\pi E_{\vec p}}}$ and $\sqrt{\frac{c}{2\omega_{\nu_{\Phi}}}}$, to a relative $1.4\times10^{-16}$ at $1.2342\times10^{28}$, with the square equal to the invariant measure.
+**What was recomputed.** The two identities of the polar factor, $H(\tilde Q_H)=H(\tilde Q)$ and $N(\tilde Q_H)=\lvert N(\tilde Q)\rvert$, on one hundred random complex $2\times2$ matrices, worst deviations $2.7\times10^{-15}$ and $1.3\times10^{-14}$, with the quotient unitary to $1.8\times10^{-14}$; the Born weight $\sin^{2}\frac{\theta_{\mathrm{rat}}}{2}=\tfrac12(1-\cos\theta_{\mathrm{rat}})=0.141044665$ at $\theta_{\mathrm{rat}}=0.77$ and the mixed-state weight $0.643582134$; the truncation weights $a^{2}=0.36$ kept and $1-a^{2}=0.64$ lost at $a=0.6$; and the equality of the two mode amplitudes, $\sqrt{\frac{1}{4\pi E_{\vec p}}}$ and $\sqrt{\frac{1}{2\omega_{\nu_{\Phi}}}}$, to a relative $1.4\times10^{-16}$ at $1.2342\times10^{28}$, with the square equal to the invariant measure.
 
 ## The Field Wave Form
 
@@ -33,7 +33,7 @@ so that the exponent is a pure number. The first factor is the amplitude in the 
 
 **The argument is dimensionful until the momentum is divided.** The corpus writes the plane-wave angle $\theta_{\mathrm{pwp}}=2\pi p\cdot x$, and it states the rule that a display writing $\exp(-ip\cdot x)$ over a dimensionful $p\cdot x$ has set the action to $2\pi$ at that place. The same rule governs the algebra-valued exponent $\operatorname{Sc}(\tilde\Upsilon_{\Phi}\tilde R_\Phi^{\natural})$: the four-momentum is divided by $h$ before the scalar part is taken. The exponent is an angle, and an angle is a number.
 
-**Two angles, one form.** The corpus keeps two plane-wave angles: $\theta_{\mathrm{pwp}}$ in the momentum notation and $\theta_{\mathrm{pwt}}$ in the frequency notation, the second written so that an inverse time multiplies a length only after division by $c$. An article uses one of the two and says which. A display that mixes them is a factor $c$ that no longer shows.
+**Two angles, one form.** The corpus keeps two plane-wave angles: $\theta_{\mathrm{pwp}}$ in the momentum notation and $\theta_{\mathrm{pwt}}$ in the frequency notation, the second written with the temporal wave number in place of the frequency, so that an inverse length multiplies a length. An article uses one of the two and says which. A display that mixes them loses a factor of the vacuum speed that no longer shows.
 
 **A constant coefficient is the plane-wave case.** In the ansatz above the amplitude is a single element $\tilde w$ in the Dirac article and $\tilde Q_{\mathrm{amp}}$ in the LSZ article, and the equation for it is algebraic,
 
@@ -61,7 +61,7 @@ $$
 and with the wave-number measure $d^{3}\nu_{\Phi}$ it is
 
 $$
-A_{\nu}=\sqrt{\frac{c}{2\omega_{\nu_{\Phi}}}} .
+A_{\nu}=\sqrt{\frac{1}{2\omega_{\nu_{\Phi}}}} .
 $$
 
 **The two are one object.** The bridges $p=\nu_{\Phi}$ and $E_{\vec p}=f_{\mathrm{frq},\nu_{\Phi}}$ convert either display into the other, because $\omega_{\nu_{\Phi}}=2\pi f_{\mathrm{frq},\nu_{\Phi}}$. At $1.2342\times10^{28}$ the two displays give $1.994711\times10^{-4}$ each, a relative difference $1.4\times10^{-16}$, and the square is $\frac{1}{4\pi E_{\vec p}}$ exactly: $3.978874\times10^{-8}$. The amplitude is one object read against two measures.
@@ -211,7 +211,7 @@ An object that is invariant under the largest compact group is not the same obje
 | $\theta_{\mathrm{pwp}}=2\pi p\cdot x$ | the plane-wave angle in the momentum notation |
 | $\theta_{\mathrm{pwt}}$ | the plane-wave angle in the frequency notation |
 | $A_{\vec p}=\sqrt{\frac{1}{4\pi E_{\vec p}}}$ | the mode amplitude against the measure $d^{3}p$ |
-| $A_{\nu}=\sqrt{\frac{c}{2\omega_{\nu_{\Phi}}}}$ | the same amplitude against $d^{3}\nu_{\Phi}$ |
+| $A_{\nu}=\sqrt{\frac{1}{2\omega_{\nu_{\Phi}}}}$ | the same amplitude against $d^{3}\nu_{\Phi}$ |
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | the polar word; $\varrho>0$ is the scale |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | the number density, the square of the scale |
 | $\tilde Q=\tilde Q_H\tilde Q_0$, $\tilde Q_H=(\tilde Q\tilde Q^{*})^{1/2}$ | the polar pair; $\tilde Q_H$ is the amplitude |
@@ -225,7 +225,7 @@ An object that is invariant under the largest compact group is not the same obje
 - [The H Norm: Amplitude and Frame](../articles_physics/the-h-norm-amplitude-and-frame.html), for the polar pair, the two norm identities, and the answer to the objection that the norm is Euclidean.
 - [The S-Matrix in Biquaternionic Form](../articles_physics/the-s-matrix-in-biquaternionic-form.html), for the Cartan amplitude, the truncated channel, and the Born rule.
 - [The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables](archives/Standard Model Approximations/the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), for the amplitude equation, the transport equation, and $\rho_{\mathrm{num}}=\varrho^{2}$.
-- [The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit](archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html), for the plane-wave ansatz and the algebraic equation for the constant coefficient.
+- [The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit](../articles_physics/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html), for the plane-wave ansatz and the algebraic equation for the constant coefficient.
 - [The Unstable State and the Complex Energy Pole in Biquaternionic Form](../articles_physics/the-unstable-state-and-the-complex-energy-pole-in-biquaternionic-form.html), for the resonance amplitude and its square.
 - [The LSZ Reduction Formula in Biquaternionic Form](../articles_physics/the-lsz-reduction-formula-in-biquaternionic-form.html), for the external-leg amplitude $\tilde Q_{\mathrm{amp}}$.
 - [Imaginary-Exponential Wave Forms in the Physics Corpus](wave-forms.html), for the inventory of the exponents and which of them are physical.

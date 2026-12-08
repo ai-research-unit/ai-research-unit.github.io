@@ -122,7 +122,7 @@ The worked instances went to the parent block of the same name: field equation (
 
 | # | Idea | n | Extent | End | Pointer | Why it drops |
 |---|---:|---|---|---|---|---|
-| WB6 | The chemical potential is the phase's frequency, $\mu_{\mathrm{chm}}=-\partial_{t'}S=(h/2\pi)\omega_\mu$ | 1 | section (W5) | **D** | `the-chemical-potential-is-the-phases-frequency` | the dedicated article states the identification, the constants, the holonomy and the Gibbs–Duhem reading |
+| WB6 | The chemical potential is the phase's frequency, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{1}{2\pi}\omega_\mu$ | 1 | section (W5) | **D** | `the-chemical-potential-is-the-phases-frequency` | the dedicated article states the identification, the constants, the holonomy and the Gibbs–Duhem reading |
 | WB7 | The free-field eikonal phase is $e^{ip\cdot x}$, a number and not a path-ordered matrix | 1 | section (W3) | **D** | `the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix` | the free case has no connection to order; the parent article is the general statement |
 | WB8 | The ray limit is exact for a plane wave and wrong by $\varepsilon_{\mathrm{ad}}$ for a packet | 1 | section (W1/W3) | **D** | `the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet` | the free-field statement is the parent's; the primordial phase shift is the unique half (WB3) |
 | WB9 | The Van Vleck determinant as a general object | 1 | section (W3) | **D** | `the-quantum-apparatus-of-classical-mechanics-the-action-without-an-amplitude` | stated there; only its evaluation on the primordial potential is new |

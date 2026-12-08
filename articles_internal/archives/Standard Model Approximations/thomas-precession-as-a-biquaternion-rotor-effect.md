@@ -8,12 +8,12 @@
 A particle that moves on a curved worldline carries an instantaneous rest frame whose orientation changes from one event to the next even when no torque acts on it. The rotation of that frame relative to the laboratory is the **Thomas precession**, and its angular velocity is fixed by the acceleration and the velocity alone,
 
 $$
-\vec\omega_T=\frac{1}{c^{2}}\left(\frac{\gamma^2}{\gamma+1}\right)\vec a\times\vec v,
+\vec\omega_T=\left(\frac{\gamma^2}{\gamma+1}\right)\vec a\times\vec v,
 \qquad
-\gamma=\frac{1}{\sqrt{1-\vec v^{2}/c^{2}}} ,
+\gamma=\frac{1}{\sqrt{1-\vec v^{2}}} ,
 $$
 
-with $\vec a=c\,d\vec v/dr'_t$ the laboratory acceleration and $c=1/\sqrt{\epsilon\mu}$ the speed of light in the medium. The clock is the material length $r'_t=c\,t'$, so a time step is $dr'_t/c$ and every rate below multiplies a derivative in $r'_t$ by $c$. The effect is purely **kinematic**: it involves no force, no moment, and no field, and it is present for every accelerated particle. Its non-relativistic limit is $\vec\omega_T=\tfrac{1}{2c^{2}}\vec a\times\vec v$, the "Thomas half", and it is the kinematic part of the spin–orbit coupling and of the classical precession of a relativistic spin in an electromagnetic field.
+with $\vec a=d\vec v/dr'_t$ the laboratory acceleration. The clock is the material length $r'_t=t'$, so a time step is $dr'_t$ and every rate below is a derivative in $r'_t$. The effect is purely **kinematic**: it involves no force, no moment, and no field, and it is present for every accelerated particle. Its non-relativistic limit is $\vec\omega_T=\tfrac{1}{2}\vec a\times\vec v$, the "Thomas half", and it is the kinematic part of the spin–orbit coupling and of the classical precession of a relativistic spin in an electromagnetic field.
 
 The purpose of this article is to exhibit the Thomas precession as what it algebraically is: a **rotor effect**. The argument has three steps, and none of them leaves the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$.
 
@@ -21,7 +21,7 @@ The first step is that the transformation that carries the laboratory to the ins
 
 The second step is that the composition of two boosts is **not** a boost. The product $\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}$ of two boost rotors, each a Lorentz rotor, is a unit-norm biquaternion, so it admits the **polar decomposition** $\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}=\tilde U_{\Psi,\mathrm b}\tilde{u}$ into a pure boost $\tilde U_{\Psi,\mathrm b}$ and a rotation $\tilde{u}\in\mathbb{B}_{H}$, and the rotation factor is present whenever the two boost directions are not collinear. The rotation is the **Thomas–Wigner rotation**, its exact angle is determined by the two rapidities and the angle between the directions, and it is the algebraic expression of the fact that the boosts do not form a subgroup.
 
-The third step is to **take the continuous limit**. The rest frames at the two instants $t'$ and $t'+dr'_t/c$ are related by the interval rotor $\tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\tilde U_{\vec v}^{-1}$, whose rotation factor is the Thomas–Wigner rotation of the interval. Expanding the exact product to first order in $dr'_t$ gives $\vec\omega_T$, with the axis $\vec u_{\vec a\times\vec v}$ and the coefficient $\gamma^2/(\gamma+1)$; the "Thomas half" is the value of that coefficient at $\gamma=1$. The whole of the Thomas precession is thus the linearization of a quaternion product.
+The third step is to **take the continuous limit**. The rest frames at the two instants $t'$ and $t'+dr'_t$ are related by the interval rotor $\tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\tilde U_{\vec v}^{-1}$, whose rotation factor is the Thomas–Wigner rotation of the interval. Expanding the exact product to first order in $dr'_t$ gives $\vec\omega_T$, with the axis $\vec u_{\vec a\times\vec v}$ and the coefficient $\gamma^2/(\gamma+1)$; the "Thomas half" is the value of that coefficient at $\gamma=1$. The whole of the Thomas precession is thus the linearization of a quaternion product.
 
 Three boundaries are respected. The **Wigner rotation as an information-theoretic object** belongs to *The Informational Sector in Electrodynamics: The Relativistic Qubit*; the present article is the kinematic statement. The **cover of the Lorentz group** and its topology belong to `Biquaternion Relativistic Non Quantum Theory`, subcategory `generalities`; here the cover is used only through the statement that the boost rotors are unit-norm biquaternions and that $SL(2,\mathbb{C})$ is a double cover of $SO^{+}(1,3)$. The **Larmor precession** of a magnetic moment in a magnetic field is a non-relativistic effect and belongs to `Biquaternion Non Relativistic Non Quantum Theory`, subcategory on effects with intrinsic magnetism; it appears here only as the non-relativistic limit against which the Thomas term is read.
 
@@ -34,7 +34,7 @@ The **boost rotor** of a frame moving with velocity $\vec v_b$ is the unit-norm 
 $$
 \tilde U_{\vec v_b}=\cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\,\vec u,
 \qquad
-\tanh\theta_{\mathrm{rpd},b}=\frac{v_b}{c},
+\tanh\theta_{\mathrm{rpd},b}=v_b,
 \qquad
 \vec u=\frac{\vec v_b}{v_b},
 $$
@@ -45,18 +45,18 @@ $$
 \tilde Q_2\;=\;\tilde U_{\vec v_b}\,\tilde{Q}\,\tilde U_{\vec v_b}^{*},
 $$
 
-and the conjugation preserves the material sector $\mathbb{B}_{\Phi}$. When the four-vector acted upon is a four-velocity $\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$, the conjugation produces the standard parallel–perpendicular Lorentz transformation (Companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*, for the composition of boosts and the frame four-velocity), and in the collinear case the rapidities subtract, $v_2=c\tanh(\theta_{\mathrm{rpd},v}-\theta_{\mathrm{rpd},b})$.
+and the conjugation preserves the material sector $\mathbb{B}_{\Phi}$. When the four-vector acted upon is a four-velocity $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$, the conjugation produces the standard parallel–perpendicular Lorentz transformation (Companion article *Exercise: Boosting a Four-Velocity and Rapidity Composition*, for the composition of boosts and the frame four-velocity), and in the collinear case the rapidities subtract, $v_2=\tanh(\theta_{\mathrm{rpd},v}-\theta_{\mathrm{rpd},b})$.
 
 The rotor associated with a four-velocity is the positive Hermitian square root
 
 $$
-\tilde U_{\vec v}=\sqrt{-\frac{i}{c}\,\tilde{V}_{\Phi}^{\natural}}
+\tilde U_{\vec v}=\sqrt{-i\,\tilde{V}_{\Phi}^{\natural}}
 =\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_v,
 \qquad
-\tilde U_{\vec v}\,\tilde{V}_{\Phi}\,\tilde U_{\vec v}^{*}=ic\,e_t ,
+\tilde U_{\vec v}\,\tilde{V}_{\Phi}\,\tilde U_{\vec v}^{*}=i\,e_t ,
 $$
 
-and it is the **laboratory-to-rest** rotor. The four-velocity fixes the Hermitian representative uniquely only up to sign and leaves the orientation of the rest frame free: if $\tilde{Q}$ is any unit-norm rotor with $\tilde{Q}\tilde{V}_{\Phi}\tilde{Q}^{*}=ic\,e_t$, then so is $\tilde{Q}\tilde{u}$ for every rotation $\tilde{u}\in\mathbb{B}_{H}$, because a rotation fixes the rest four-velocity $ic\,e_t$. A single four-velocity therefore determines a **boost but not a rotation**, and the orientation of the rest frame is not seen by any one of them. The Thomas precession is precisely the statement that this orientation is nevertheless determined by the **worldline**: the rest frames at successive events are related by a rotation, and it is visible only in the comparison of two of them.
+and it is the **laboratory-to-rest** rotor. The four-velocity fixes the Hermitian representative uniquely only up to sign and leaves the orientation of the rest frame free: if $\tilde{Q}$ is any unit-norm rotor with $\tilde{Q}\tilde{V}_{\Phi}\tilde{Q}^{*}=i\,e_t$, then so is $\tilde{Q}\tilde{u}$ for every rotation $\tilde{u}\in\mathbb{B}_{H}$, because a rotation fixes the rest four-velocity $i\,e_t$. A single four-velocity therefore determines a **boost but not a rotation**, and the orientation of the rest frame is not seen by any one of them. The Thomas precession is precisely the statement that this orientation is nevertheless determined by the **worldline**: the rest frames at successive events are related by a rotation, and it is visible only in the comparison of two of them.
 
 ## The Composition of Two Boosts and the Wigner Rotor
 
@@ -87,7 +87,7 @@ $$
 {\cosh^{2}\dfrac{\theta_{\mathrm{rpd}}}{2}+\sinh^{2}\dfrac{\theta_{\mathrm{rpd}}}{2}\,\cos\theta}\ } ,
 $$
 
-and its axis is the normal to the plane of the two boost directions. The general case of unequal rapidities is the same formula with two different rapidities, and it is derived in Companion article *The Two-Sheeted Cover and the Topology of the Group*, for the composition law and the finite Wigner angle. The formula has two instructive limits: for small rapidity it gives $\theta_{\mathrm{wgn}}\approx\tfrac{1}{2}(\theta_{\mathrm{rpd}})^{2}\sin\theta$, a purely relativistic effect vanishing as $v^{2}/c^{2}$, and for large rapidity it saturates at $\theta_{\mathrm{wgn}}\to\theta$, the angle between the two directions.
+and its axis is the normal to the plane of the two boost directions. The general case of unequal rapidities is the same formula with two different rapidities, and it is derived in Companion article *The Two-Sheeted Cover and the Topology of the Group*, for the composition law and the finite Wigner angle. The formula has two instructive limits: for small rapidity it gives $\theta_{\mathrm{wgn}}\approx\tfrac{1}{2}(\theta_{\mathrm{rpd}})^{2}\sin\theta$, a purely relativistic effect vanishing as $v^{2}$, and for large rapidity it saturates at $\theta_{\mathrm{wgn}}\to\theta$, the angle between the two directions.
 
 Two features of this composition law matter for what follows. First, the **rotation factor is a compact-group element**, an element of the same $SU(2)$ that carries the topology of the cover; the boost part is contractible, and every obstruction in the composition of boosts is carried by the rotation directions. Second, the rotation factor is **absent for a single boost**: a boost is Hermitian, its polar rotation factor is trivial, and no orientation is generated. The Wigner rotation is a property of a pair, or of a path, and it is the compositional side of the same compact structure whose topological side is the two-sheeted cover.
 
@@ -95,17 +95,17 @@ At equal rapidity $\theta_{\mathrm{rpd}}=1.0$ and angle $\theta=0.7$ the polar d
 
 ## The Rotor Between Neighbouring Rest Frames
 
-Let a particle have laboratory velocity $\vec v(r'_t)$, and let $\tilde U_{\vec v}$ be its lab-to-rest rotor. The rest frame at the instant $t'+dr'_t/c$ is reached from the rest frame at $t'=r'_t/c$ by the **interval rotor**
+Let a particle have laboratory velocity $\vec v(r'_t)$, and let $\tilde U_{\vec v}$ be its lab-to-rest rotor. The rest frame at the instant $t'+dr'_t$ is reached from the rest frame at $t'=r'_t$ by the **interval rotor**
 
 $$
 \tilde U_{\mathrm{int}}
 =\tilde U_{\vec v+d\vec v}\,\tilde U_{\vec v}^{-1}
 =\tilde U_{\vec v+d\vec v}\,\tilde U_{\vec v}^{\natural},
 \qquad
-d\vec v=\vec a\,\frac{dr'_t}{c} .
+d\vec v=\vec a\,dr'_t .
 $$
 
-Indeed, if $\tilde Q_2=\tilde U_{\vec v}\tilde{Q}\tilde U_{\vec v}^{*}$ are the components of a four-vector in the rest frame at $r'_t$, then the components in the rest frame at $t'+dr'_t/c$ are
+Indeed, if $\tilde Q_2=\tilde U_{\vec v}\tilde{Q}\tilde U_{\vec v}^{*}$ are the components of a four-vector in the rest frame at $r'_t$, then the components in the rest frame at $t'+dr'_t$ are
 
 $$
 \tilde Q_3=\tilde U_{\vec v+d\vec v}\tilde{Q}\tilde U_{\vec v+d\vec v}^{*}
@@ -131,61 +131,61 @@ The interval rotor makes precise in what sense the Thomas precession is a rotor 
 The Thomas precession is the angular velocity obtained from the interval rotor in the limit $dr'_t\to0$. Write the two boost directions and rapidities as in Companion article *Exercise: The Thomas Precession*, for the direct expansion of the interval rotor: $\vec u_x=\vec u_{\vec v+d\vec v}$, $\vec u_y=-\vec u_v$, with rapidities $\theta_{\mathrm{rpd},1}=\theta_{\mathrm{rpd}}+d\theta_{\mathrm{rpd}}$ and $\theta_{\mathrm{rpd},2}=\theta_{\mathrm{rpd}}$, and let $\theta$ be the angle between them, so that $\theta=\pi-\delta$ with
 
 $$
-\delta=\frac{|\vec a_\perp|}{v}\,\frac{dr'_t}{c}+O\!\left(\frac{d{r'_{t}}^{2}}{c^{2}}\right),
+\delta=\frac{|\vec a_\perp|}{v}\,dr'_t+O\!\left(d{r'_{t}}^{2}\right),
 \qquad
 \vec a_\perp=\vec a-\frac{\vec a\cdot\vec v}{v^{2}}\vec v,
 $$
 
-the perpendicular part of the acceleration. Since only the perpendicular acceleration changes the direction of the velocity, $d\theta_{\mathrm{rpd}}=\gamma^2(\vec a\cdot\vec u_v)dr'_t/c^{2}$, the rapidity gained in the time step $dr'_t/c$, and to leading order
+the perpendicular part of the acceleration. Since only the perpendicular acceleration changes the direction of the velocity, $d\theta_{\mathrm{rpd}}=\gamma^2(\vec a\cdot\vec u_v)dr'_t$, the rapidity gained in the time step $dr'_t$, and to leading order
 
 $$
-\sin\theta=\delta+O\!\left(\frac{d{r'_{t}}^{3}}{c^{3}}\right),
+\sin\theta=\delta+O\!\left(d{r'_{t}}^{3}\right),
 \qquad
-\cos\theta=-1+O\!\left(\frac{d{r'_{t}}^{2}}{c^{2}}\right).
+\cos\theta=-1+O\!\left(d{r'_{t}}^{2}\right).
 $$
 
-Substituting into the exact Wigner-angle formula, the numerator is $\sinh^{2}\tfrac{\theta_{\mathrm{rpd}}}{2}\,\delta+O((dr'_t/c)^{2})$, the $d\theta_{\mathrm{rpd}}$ terms cancel between the two products in the denominator, and the denominator is $1+O((dr'_t/c)^{2})$. Hence
+Substituting into the exact Wigner-angle formula, the numerator is $\sinh^{2}\tfrac{\theta_{\mathrm{rpd}}}{2}\,\delta+O((dr'_t)^{2})$, the $d\theta_{\mathrm{rpd}}$ terms cancel between the two products in the denominator, and the denominator is $1+O((dr'_t)^{2})$. Hence
 
 $$
-\tan\frac{\theta_W}{2}=\sinh^{2}\frac{\theta_{\mathrm{rpd}}}{2}\,\delta+O\!\left(\frac{d{r'_{t}}^{2}}{c^{2}}\right)
+\tan\frac{\theta_W}{2}=\sinh^{2}\frac{\theta_{\mathrm{rpd}}}{2}\,\delta+O\!\left(d{r'_{t}}^{2}\right)
 \;\Longrightarrow\;
-\theta_W=(\gamma-1)\frac{|\vec a_\perp|}{v}\,\frac{dr'_t}{c}+O\!\left(\frac{d{r'_{t}}^{2}}{c^{2}}\right),
+\theta_W=(\gamma-1)\frac{|\vec a_\perp|}{v}\,dr'_t+O\!\left(d{r'_{t}}^{2}\right),
 $$
 
 where $2\sinh^{2}\tfrac{\theta_{\mathrm{rpd}}}{2}=\cosh\theta_{\mathrm{rpd}}-1=\gamma-1$. The angular velocity is therefore
 
 $$
-\omega_T=c\,\frac{d\theta_W}{dr'_t}=(\gamma-1)\frac{|\vec a_\perp|}{v}
+\omega_T=\frac{d\theta_W}{dr'_t}=(\gamma-1)\frac{|\vec a_\perp|}{v}
 =\frac{\gamma-1}{v^{2}}\,|\vec a\times\vec v|,
 \qquad
-\frac{\gamma-1}{v^{2}}=\frac{\gamma^2}{c^{2}(\gamma+1)},
+\frac{\gamma-1}{v^{2}}=\frac{\gamma^2}{\gamma+1},
 $$
 
 and restoring the vector character with the axis $\vec u_{\vec a\times\vec v}$ gives the boxed result
 
 $$
-\boxed{\;\vec\omega_T=\frac{1}{c^{2}}\left(\frac{\gamma^2}{\gamma+1}\right)\vec a\times\vec v\;}.
+\boxed{\;\vec\omega_T=\left(\frac{\gamma^2}{\gamma+1}\right)\vec a\times\vec v\;}.
 $$
 
 The **Thomas half** is the non-relativistic value of the coefficient: as $v\to0$ one has $\gamma\to1$ and $\gamma^2/(\gamma+1)\to\tfrac12$, so
 
 $$
-\vec\omega_T\;\approx\;\frac{1}{2c^{2}}\,\vec a\times\vec v
-\qquad (v\ll c).
+\vec\omega_T\;\approx\;\frac{1}{2}\,\vec a\times\vec v
+\qquad (v\ll 1).
 $$
 
 The factor $\tfrac12$ is not inserted by hand: it is the limit of $\gamma^2/(\gamma+1)$, and it arises in the expansion through the cancellation of the $d\theta_{\mathrm{rpd}}$ terms in the denominator, which leaves the value $1$ rather than the larger $\cosh\theta_{\mathrm{rpd}}$ that a first guess might produce.
 
 Only the **transverse** acceleration precesses the frame. Since $\vec a\times\vec v=\vec a_\perp\times\vec v$, a purely longitudinal acceleration gives $\vec\omega_T=0$: it changes the rapidity but not the direction of the velocity, and a boost along the instantaneous direction generates no rotation. This is the first sign that a collinear configuration cannot test the direction of $\vec\omega_T$.
 
-The interval rotor $\tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\tilde U_{\vec v}^{\natural}$ is formed directly as a $2\times2$ complex matrix in the representation $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$, $\mathsf{M}_2(i)=iI_2$, and its polar decomposition $\tilde U_{\mathrm{int}}=\tilde U_{\Psi,\mathrm b}\tilde{u}$, $\tilde U_{\Psi,\mathrm b}=\sqrt{\tilde U_{\mathrm{int}}\tilde U_{\mathrm{int}}^{*}}$, $\tilde{u}=\tilde U_{\Psi,\mathrm b}^{-1}\tilde U_{\mathrm{int}}$, is carried out at $dr'_t=10^{-5}\,c$ for random non-collinear pairs $(\vec v,\vec a)$ with $|\vec v|<c$. The rotation vector of $\tilde{u}$ agrees with $\vec\omega_T\,dr'_t/c$ in both magnitude and direction to better than $10^{-10}$ in the units of the check; the collinear case gives zero on both sides. The sign is testable only off the collinear line, and it is the axis $\vec a\times\vec v$ that the exact product selects.
+The interval rotor $\tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\tilde U_{\vec v}^{\natural}$ is formed directly as a $2\times2$ complex matrix in the representation $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$, $\mathsf{M}_2(i)=iI_2$, and its polar decomposition $\tilde U_{\mathrm{int}}=\tilde U_{\Psi,\mathrm b}\tilde{u}$, $\tilde U_{\Psi,\mathrm b}=\sqrt{\tilde U_{\mathrm{int}}\tilde U_{\mathrm{int}}^{*}}$, $\tilde{u}=\tilde U_{\Psi,\mathrm b}^{-1}\tilde U_{\mathrm{int}}$, is carried out at $dr'_t=10^{-5}$ for random non-collinear pairs $(\vec v,\vec a)$ with $|\vec v|<1$. The rotation vector of $\tilde{u}$ agrees with $\vec\omega_T\,dr'_t$ in both magnitude and direction to better than $10^{-10}$ in the units of the check; the collinear case gives zero on both sides. The sign is testable only off the collinear line, and it is the axis $\vec a\times\vec v$ that the exact product selects.
 
 ## One Angle at Two Separations
 
 **The Wigner angle and the Thomas precession are one function evaluated at two separations.** The finite angle is a function of a *pair* of boosts, $\theta_W(\vec u_1,\vec u_2)$; a worldline supplies a curve of velocities and hence a curve of nearby pairs, and the precession rate is that same function divided by the separation in the limit
 
 $$
-\vec\omega_T=\frac{c}{dr'_t}\,\theta_W\bigl(\vec u_{\vec v},\vec u_{\vec v+d\vec v}\bigr)\Big|_{d\vec v\to0}.
+\vec\omega_T=\frac{1}{dr'_t}\,\theta_W\bigl(\vec u_{\vec v},\vec u_{\vec v+d\vec v}\bigr)\Big|_{d\vec v\to0}.
 $$
 
 **Nothing is added between the two.** The finite angle is the compact factor of the quaternion product $\tilde U_{\vec u_2}\tilde U_{\vec u_1}^{\natural}$; the rate is that factor's leading term when the two boosts differ by $d\vec v$; and the only input to both is the multiplication law. What the previous section computed by expansion is therefore not a new object but the coefficient of the same object at zero separation.
@@ -220,10 +220,10 @@ The error falls by two orders per decade, so the finite angle is the rate times 
 
 ## The Thomas Rotor
 
-The precession can be written as a rotor conjugation in the same half-angle form used throughout the series. Let $\vec u_\omega=\vec u_{\vec a\times\vec v}$ be the unit axis and $\theta_T(r'_t)$ the accumulated angle, $d\theta_T=\omega_T\,dr'_t/c$. A spatial triad that is carried rigidly by the instantaneous rest frame rotates relative to the laboratory according to
+The precession can be written as a rotor conjugation in the same half-angle form used throughout the series. Let $\vec u_\omega=\vec u_{\vec a\times\vec v}$ be the unit axis and $\theta_T(r'_t)$ the accumulated angle, $d\theta_T=\omega_T\,dr'_t$. A spatial triad that is carried rigidly by the instantaneous rest frame rotates relative to the laboratory according to
 
 $$
-\frac{d\vec r}{dr'_t}=\frac{1}{c}\,\vec\omega_T\times\vec r,
+\frac{d\vec r}{dr'_t}=\vec\omega_T\times\vec r,
 \qquad
 \vec r=\sum_{\imath} r_{\imath} \vec e_{\imath}\in\mathbb{B}_{H},
 $$
@@ -274,17 +274,17 @@ and the rate becomes
 
 $$
 \boxed{\ \vec\omega_T
-=\frac{\gamma^2}{\gamma+1}\left(-\Omega\frac{v^{2}}{c^{2}}\right)\vec e_z
+=\frac{\gamma^2}{\gamma+1}\left(-\Omegav^{2}\right)\vec e_z
 =-(\gamma-1)\,\Omega\,\vec e_z\ } ,
 $$
 
-using $\gamma^2v^{2}/c^{2}=\gamma^2-1=(\gamma-1)(\gamma+1)$. The precession is therefore **retrograde**: it is opposite in sense to the orbital motion. Over one orbit the laboratory time is $T=2\pi/\Omega$, and the frame turns through
+using $\gamma^2v^{2}=\gamma^2-1=(\gamma-1)(\gamma+1)$. The precession is therefore **retrograde**: it is opposite in sense to the orbital motion. Over one orbit the laboratory time is $T=2\pi/\Omega$, and the frame turns through
 
 $$
 \delta\theta_T=-(\gamma-1)\,\Omega\,T=-2\pi(\gamma-1),
 $$
 
-so a full turn of the orbit advances the rest frame by $-2\pi(\gamma-1)$ radians, i.e. by $-(\gamma-1)$ of a full turn. In the non-relativistic limit $\gamma-1\approx v^{2}/2c^{2}$, and the precession is $-v^{2}/2c^{2}$ of the orbital rate: **half of the orbital rate times $v^{2}/c^{2}$, opposite in sense**. This is the kinematic content of the Thomas half, now in its exact circular form.
+so a full turn of the orbit advances the rest frame by $-2\pi(\gamma-1)$ radians, i.e. by $-(\gamma-1)$ of a full turn. In the non-relativistic limit $\gamma-1\approx v^{2}/2$, and the precession is $-v^{2}/2$ of the orbital rate: **half of the orbital rate times $v^{2}$, opposite in sense**. This is the kinematic content of the Thomas half, now in its exact circular form.
 
 ## The Spin of a Relativistic Particle
 
@@ -296,7 +296,7 @@ The general equation of motion that contains all of this is the **Bargmann–Mic
 
 ## The Thomas Half and the Spin–Orbit Coupling
 
-The factor $\tfrac12$ in the spin–orbit coupling of the hydrogen atom is the standard physical consequence of the Thomas precession. A naive transformation to the instantaneous rest frame of an electron moving in the electrostatic field of the nucleus yields a magnetic field $\vec B_2\approx-\vec v\times\vec E/c^{2}$ in the rest frame, and the Larmor coupling of the spin to that field gives a spin–orbit term **twice** the observed value. The Thomas precession contributes the opposite half, leaving the observed coefficient. Companion article *Exercise: The Non-Relativistic Limit and the Pauli Equation*, for the spin–orbit term and the Thomas factor, records the result in exactly this form: the coefficient of the spin–orbit term carries the "Thomas factor of $\tfrac12$", and a naive Lorentz transformation to the instantaneous rest frame would give twice that value. The present article supplies the kinematics behind the factor: the leading Thomas rate is half of $\vec a\times\vec v/c^{2}$, and its exact circular form is $\vec\omega_T=-(\gamma-1)\vec\Omega$.
+The factor $\tfrac12$ in the spin–orbit coupling of the hydrogen atom is the standard physical consequence of the Thomas precession. A naive transformation to the instantaneous rest frame of an electron moving in the electrostatic field of the nucleus yields a magnetic field $\vec B_2\approx-\vec v\times\vec E$ in the rest frame, and the Larmor coupling of the spin to that field gives a spin–orbit term **twice** the observed value. The Thomas precession contributes the opposite half, leaving the observed coefficient. Companion article *Exercise: The Non-Relativistic Limit and the Pauli Equation*, for the spin–orbit term and the Thomas factor, records the result in exactly this form: the coefficient of the spin–orbit term carries the "Thomas factor of $\tfrac12$", and a naive Lorentz transformation to the instantaneous rest frame would give twice that value. The present article supplies the kinematics behind the factor: the leading Thomas rate is half of $\vec a\times\vec v$, and its exact circular form is $\vec\omega_T=-(\gamma-1)\vec\Omega$.
 
 Two further companions complete the classical picture. Companion article *The Classical Origin of g = 2 in Biquaternionic Form*, for the intrinsic gyromagnetic ratio, accounts for why that ratio is twice the convective one, which is the value at which the Larmor and Thomas contributions cancel in the spin-follows-velocity sense. Companion article *The Relativistic Particle in an External Field, in Biquaternionic Form*, for the accelerated worldline and the four-force, supplies the rest-frame sequence whose holonomy is computed here.
 
@@ -314,7 +314,7 @@ It is useful to separate the algebraic content of the derivation from the standa
 
 **Standard relativistic kinematics transcribed.**
 
-- The Thomas precession rate $\vec\omega_T=c^{-2}\gamma^2(\gamma+1)^{-1}\vec a\times\vec v$, its non-relativistic limit $\tfrac{1}{2c^{2}}\vec a\times\vec v$, and the retrograde circular result $-2\pi(\gamma-1)$ per orbit are the standard results of Thomas and of the subsequent literature.
+- The Thomas precession rate $\vec\omega_T=\gamma^2(\gamma+1)^{-1}\vec a\times\vec v$, its non-relativistic limit $\tfrac{1}{2}\vec a\times\vec v$, and the retrograde circular result $-2\pi(\gamma-1)$ per orbit are the standard results of Thomas and of the subsequent literature.
 - The connection to the spin–orbit factor $\tfrac12$ and to the anomalous magnetic moment is standard atomic and particle physics.
 - The polar decomposition of $SL(2,\mathbb{C})$, the contraction onto $SU(2)$, and the fibration of the Lorentz group over hyperbolic three-space are standard Lie-group theory, recorded in the companion article on the two-sheeted cover.
 
@@ -338,11 +338,11 @@ The Thomas precession is a **rotor effect**. The transformation from the laborat
 
 $$
 \tilde U_{\vec v}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_v
-=\sqrt{-\frac{i}{c}\,\tilde{V}_{\Phi}^{\natural}},
+=\sqrt{-i\,\tilde{V}_{\Phi}^{\natural}},
 \qquad
-\tanh\theta_{\mathrm{rpd}}=\frac{v}{c},
+\tanh\theta_{\mathrm{rpd}}=v,
 \qquad
-\tilde U_{\vec v}\tilde{V}_{\Phi}\tilde U_{\vec v}^{*}=ic\,e_t ,
+\tilde U_{\vec v}\tilde{V}_{\Phi}\tilde U_{\vec v}^{*}=i\,e_t ,
 $$
 
 and a single boost contains no rotation. The composition of two non-collinear boosts is a unit-norm biquaternion with polar decomposition $\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}=\tilde U_{\Psi,\mathrm b}\tilde{u}$, and the rotation factor $\tilde{u}\in\mathbb{B}_{H}$ is the Thomas–Wigner rotation, of exact angle
@@ -358,18 +358,18 @@ about the normal to the plane of the two boost directions. The rest frames at tw
 $$
 \tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\,\tilde U_{\vec v}^{\natural}=\tilde U_{\Psi,\mathrm b}\tilde{u},
 \qquad
-d\vec v=\vec a\,\frac{dr'_t}{c},
+d\vec v=\vec a\,dr'_t,
 $$
 
 whose rotation factor is the Thomas–Wigner rotation of the interval. Its continuous limit is the Thomas precession
 
 $$
-\vec\omega_T=\frac{1}{c^{2}}\left(\frac{\gamma^2}{\gamma+1}\right)\vec a\times\vec v,
+\vec\omega_T=\left(\frac{\gamma^2}{\gamma+1}\right)\vec a\times\vec v,
 \qquad
-\vec\omega_T\approx\frac{1}{2c^{2}}\,\vec a\times\vec v\quad(v\ll c),
+\vec\omega_T\approx\frac{1}{2}\,\vec a\times\vec v\quad(v\ll 1),
 $$
 
-along $\vec a\times\vec v$, with only the transverse acceleration contributing. The two are one function at two separations: the rate is the derivative of the Wigner angle with respect to the separation of the pair of boosts, the accumulated angle around a closed orbit is the integral of the rate — summed interval by interval, $4.188790016$ against $2\pi(\gamma-1)=4.188790205$ at twenty thousand steps — and the axis is the normal to the plane of $\vec v$ and $\vec a$ at every separation, from $0.5$ down to $10^{-3}$. The precession is realised by the half-angle rotor $\tilde{u}_T=\exp(\tfrac{1}{2}\theta_T\vec u_{\omega,\imath}\vec e_{\imath})$ acting by conjugation on the rest-frame triad, with the same double-cover half-angle that acts one-sidedly on the spinor. For uniform circular motion the frame is retrograde, $\vec\omega_T=-(\gamma-1)\vec\Omega$, turning through $-2\pi(\gamma-1)$ per orbit; in the non-relativistic limit this is half of the orbital rate times $v^{2}/c^{2}$, opposite in sense. The kinematic precession is the origin of the factor $\tfrac12$ in the spin–orbit coupling, and it is the free-field piece of the general spin equation of motion treated in the companion article on the Bargmann–Michel–Telegdi equation.
+along $\vec a\times\vec v$, with only the transverse acceleration contributing. The two are one function at two separations: the rate is the derivative of the Wigner angle with respect to the separation of the pair of boosts, the accumulated angle around a closed orbit is the integral of the rate — summed interval by interval, $4.188790016$ against $2\pi(\gamma-1)=4.188790205$ at twenty thousand steps — and the axis is the normal to the plane of $\vec v$ and $\vec a$ at every separation, from $0.5$ down to $10^{-3}$. The precession is realised by the half-angle rotor $\tilde{u}_T=\exp(\tfrac{1}{2}\theta_T\vec u_{\omega,\imath}\vec e_{\imath})$ acting by conjugation on the rest-frame triad, with the same double-cover half-angle that acts one-sidedly on the spinor. For uniform circular motion the frame is retrograde, $\vec\omega_T=-(\gamma-1)\vec\Omega$, turning through $-2\pi(\gamma-1)$ per orbit; in the non-relativistic limit this is half of the orbital rate times $v^{2}$, opposite in sense. The kinematic precession is the origin of the factor $\tfrac12$ in the spin–orbit coupling, and it is the free-field piece of the general spin equation of motion treated in the companion article on the Bargmann–Michel–Telegdi equation.
 
 ## Summary of Notation
 
@@ -382,20 +382,19 @@ along $\vec a\times\vec v$, with only the transverse acceleration contributing. 
 | $\mathbb{B}_{H}$, $\mathbb{B}_{C}$ | Real-quaternion subspace; central scalar subspace |
 | $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}$ | Biquaternion norm |
 | $\tilde{Q}^{\natural}$, $\tilde{Q}^{*}=\overline{\tilde{Q}^{\natural}}$ | Quaternion conjugate, Hermitian conjugate |
-| $\tilde{V}_{\Phi}=\gamma(ic\,e_t+\vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-c^2$ |
-| $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE/c\,e_t+\vec p$ | Four-momentum |
+| $\tilde{V}_{\Phi}=\gamma(i\,e_t+\vec v)$ | Four-velocity, $\langle\tilde{V}_{\Phi}\rangle_{\natural}=-1$ |
+| $\tilde{P}_{\Phi}=m\tilde{V}_{\Phi}=iE\,e_t+\vec p$ | Four-momentum |
 | $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde{P}_{\Phi}/d\tau$ | Four-force, in $\mathbb{B}_{\Phi}$ |
-| $c$, $c_0$ | Speed of light in the medium; in vacuum |
-| $\gamma=(1-\vec v^2/c^2)^{-1/2}$ | Lorentz factor |
-| $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=v/c$ | Rapidity |
+| $\gamma=(1-\vec v^2)^{-1/2}$ | Lorentz factor |
+| $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=v$ | Rapidity |
 | $\tilde U_{\vec v_b}=\cosh\frac{\theta_{\mathrm{rpd},b}}{2}+i\sinh\frac{\theta_{\mathrm{rpd},b}}{2}\vec u$ | Boost rotor, Hermitian, in $\mathbb{B}_{\Psi}$ |
-| $\tilde U_{\vec v}$ | Lab-to-rest rotor, $\tilde U_{\vec v}\tilde{V}_{\Phi}\tilde U_{\vec v}^{*}=ic\,e_t$ |
+| $\tilde U_{\vec v}$ | Lab-to-rest rotor, $\tilde U_{\vec v}\tilde{V}_{\Phi}\tilde U_{\vec v}^{*}=i\,e_t$ |
 | $\tilde U_{\mathrm{lor},1}\tilde U_{\mathrm{lor},2}=\tilde U_{\Psi,\mathrm b}\tilde{u}$ | Polar decomposition of a composition of boosts |
 | $\tilde{u}\in\mathbb{B}_{H}$ | Thomas–Wigner rotation (unit real quaternion) |
 | $\theta$, $\theta_W$, $\theta_{\mathrm{wgn}}$ | Angle between boost directions; Wigner angle |
-| $\vec a=c\,d\vec v/dr'_t$, $\vec a_\perp$ | Laboratory acceleration; its part perpendicular to $\vec v$ |
+| $\vec a=d\vec v/dr'_t$, $\vec a_\perp$ | Laboratory acceleration; its part perpendicular to $\vec v$ |
 | $\tilde U_{\mathrm{int}}=\tilde U_{\vec v+d\vec v}\tilde U_{\vec v}^{\natural}$ | Interval rotor between neighbouring rest frames |
-| $\vec\omega_T=\frac{\gamma^2}{c^2(\gamma+1)}\vec a\times\vec v$ | Thomas precession angular velocity |
+| $\vec\omega_T=\frac{\gamma^2}{\gamma+1}\vec a\times\vec v$ | Thomas precession angular velocity |
 | $\vec\Omega$ | Orbital angular velocity (circular motion) |
 | $\tilde{u}_T=\exp(\tfrac{1}{2}\theta_T\vec u_{\omega,\imath}\vec e_{\imath})$ | Thomas rotor (half-angle) |
 | $\vec r=\sum_{\imath} r_{\imath}\vec e_{\imath}$ | Material spatial vector |

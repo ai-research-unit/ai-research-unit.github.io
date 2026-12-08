@@ -33,7 +33,7 @@ Every article of the three categories gets exactly one verdict, and there are no
 |---|---|---|---|
 | *Non Relativistic Approximation of Quantum Theory* | $\varepsilon_{\mathrm{cls}}$ | $v\to0$ | Standard Model → *Approximations* → **The non-relativistic limit** (C2) |
 | *Relativistic Non Quantum Approximation* | $v$ | $\varepsilon_{\mathrm{cls}}\to0$ | Standard Model → *Approximations* → **The classical limit** (C1) |
-| *Non Relativistic Non Quantum Approximation* | neither | both, $h/2\pi$ first | Standard Model → *Approximations* → **The composite corner** (C3) |
+| *Non Relativistic Non Quantum Approximation* | neither | both, the quantum cut first | Standard Model → *Approximations* → **The composite corner** (C3) |
 
 Each heading keeps its three statement articles at the top, then the band's **worked ladder**, in the order the band had it. Nothing else changes for the $111$ that move: no slug, no URL, no simplified twin. The $54$ remaining files leave for the archive and leave the menu.
 
@@ -64,7 +64,7 @@ Each heading keeps its three statement articles at the top, then the band's **wo
 
 ## Category A: Non Relativistic Approximation of Quantum Theory — 92 articles
 
-*Corner 2, $v\to0$ with $h/2\pi$ kept.*
+*Corner 2, $v\to0$ with the quantum cut kept.*
 
 92 articles: **56 move into the ladder**, **10 extract a section**, **26 stand below the ladder**.
 
@@ -237,7 +237,7 @@ Each heading keeps its three statement articles at the top, then the band's **wo
 
 ## Category C: Non Relativistic Non Quantum Approximation — 38 articles
 
-*Corner 3, the ordered double cut, $h/2\pi$ first.*
+*Corner 3, the ordered double cut, quantum cut first.*
 
 38 articles: **33 move into the ladder**, **4 extract a section**, **1 stands below the ladder**.
 

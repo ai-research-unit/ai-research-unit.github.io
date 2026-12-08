@@ -241,13 +241,13 @@ whose two fixed elements are, up to the factor $\sqrt2$, the two states of the p
 
 $$
 \begin{aligned}
--\frac{c\,G}{2\pi r} -\frac{c\,k}{2\pi r}G + mc^2F -\frac{z\,ca_{0}}{2\pi r}F &= EF,\frac{c\,F}{2\pi r} -\frac{c\,k}{2\pi r}F - mc^2G -\frac{z\,ca_{0}}{2\pi r}G &= EG.
+-\frac{G}{2\pi r} -\frac{k}{2\pi r}G + mF -\frac{z\,a_{0}}{2\pi r}F &= EF,\frac{F}{2\pi r} -\frac{k}{2\pi r}F - mG -\frac{z\,a_{0}}{2\pi r}G &= EG.
 \end{aligned}
 $$
 
-which is the same pair the source's matrix route prints, $k$ the Dirac–Coulomb quantum number and $za_0$ the Coulomb coupling in units of $\frac{1}{2\pi}\,c$. The two displays were compared entrywise and are the same system; the system itself is the standard radial Dirac–Coulomb one, its $1/r$ terms, mass terms and coupling being those of the textbook problem in the source's conventions.
+which is the same pair the source's matrix route prints, $k$ the Dirac–Coulomb quantum number and $za_0$ the Coulomb coupling in units of $\frac{1}{2\pi}$. The two displays were compared entrywise and are the same system; the system itself is the standard radial Dirac–Coulomb one, its $1/r$ terms, mass terms and coupling being those of the textbook problem in the source's conventions.
 
-Its closed-form solution is given by the source as Laguerre polynomials in $\rho = Cr$ with $C = \frac{2\pi \sqrt{m^2c^4 - E^2}}{c}$ and $s = \sqrt{k^2 - z^2a_0^2}$, and its wave function is the pair of angular elements multiplied by $F(\rho)$ and $G(\rho)$, written first as an ordered pair and then as the single element of its equations (25) and (26), with the dual in (27). The scalar part of $\tilde{Ξ}^*\tilde{Ξ}$, its (28), is $1/r^2$ times the sum of the squared moduli of the two angular parts with $F^2$ and $G^2$ attached. Its (29) integrates that density over the angular variables, $\theta$ the polar angle and $\theta_{\mathrm{azm}}$ the azimuth, both real coordinates, and the density is
+Its closed-form solution is given by the source as Laguerre polynomials in $\rho = Cr$ with $C = 2\pi \sqrt{m^2 - E^2}$ and $s = \sqrt{k^2 - z^2a_0^2}$, and its wave function is the pair of angular elements multiplied by $F(\rho)$ and $G(\rho)$, written first as an ordered pair and then as the single element of its equations (25) and (26), with the dual in (27). The scalar part of $\tilde{Ξ}^*\tilde{Ξ}$, its (28), is $1/r^2$ times the sum of the squared moduli of the two angular parts with $F^2$ and $G^2$ attached. Its (29) integrates that density over the angular variables, $\theta$ the polar angle and $\theta_{\mathrm{azm}}$ the azimuth, both real coordinates, and the density is
 
 $$
 \begin{aligned}
@@ -269,17 +269,17 @@ The closed forms of $F(\rho)$ and $G(\rho)$ were not independently recomputed: t
 The source's energies are printed as
 
 $$
-E_{\mathrm{printed}} = mc^2\left(1 + \frac{za_0}{n - |k| + \sqrt{k^2 - z^2a_0^2}}\right)^{-1/2},
+E_{\mathrm{printed}} = m\left(1 + \frac{za_0}{n - |k| + \sqrt{k^2 - z^2a_0^2}}\right)^{-1/2},
 $$
 
 in which the square on the ratio is absent. The standard Sommerfeld–Dirac formula squares the whole ratio,
 
 $$
-E = mc^2\left(1 + \left(\frac{za_0}{n - |k| + \sqrt{k^2 - z^2a_0^2}}\right)^2\right)^{-1/2}
-= mc^2\left(1 + \frac{z^2a_0^2}{\left(n - |k| + \sqrt{k^2 - z^2a_0^2}\right)^2}\right)^{-1/2},
+E = m\left(1 + \left(\frac{za_0}{n - |k| + \sqrt{k^2 - z^2a_0^2}}\right)^2\right)^{-1/2}
+= m\left(1 + \frac{z^2a_0^2}{\left(n - |k| + \sqrt{k^2 - z^2a_0^2}\right)^2}\right)^{-1/2},
 $$
 
-and the difference is not cosmetic. At $n = 1$, $|k| = 1$ the exact Dirac–Coulomb ground state is $E = mc^2\sqrt{1 - z^2a_0^2}$, and the two forms compare as follows:
+and the difference is not cosmetic. At $n = 1$, $|k| = 1$ the exact Dirac–Coulomb ground state is $E = m\sqrt{1 - z^2a_0^2}$, and the two forms compare as follows:
 
 | $za_0$ | printed | with the ratio squared | exact $\sqrt{1-z^2a_0^2}$ |
 |---|---|---|---|
@@ -327,7 +327,7 @@ The corpus's side of the same correspondence is in *Matrix Representations Conve
 - The identity of the two printed radial systems, and the consistency of (28) and (29) with (25) and (26) apart from the missing $G^2$ of the $C_3$ term of (28) and the angular measure corrected to $S^2$.
 - The spectrum with the ratio squared against the exact ground-state value, at three couplings.
 
-**The following are recorded from the source and were not verified**: the closed forms of $F(\rho)$ and $G(\rho)$ and their Laguerre arguments; the two transformations the source uses to pass between its elements and the ordered pairs, whose displayed forms do not extract cleanly; the intermediate reduction from the radial equation to the two coupled equations, whose printed terms carry the $1/r$ of the definition of $R$ and the $c$ of the derivative in a bookkeeping that does not close on the page; the Hodge-operator statement (31); and the four $4\times4$ arrays of the last section, which are compared to the corpus's dictionary by their labels only.
+**The following are recorded from the source and were not verified**: the closed forms of $F(\rho)$ and $G(\rho)$ and their Laguerre arguments; the two transformations the source uses to pass between its elements and the ordered pairs, whose displayed forms do not extract cleanly; the intermediate reduction from the radial equation to the two coupled equations, whose printed terms carry the $1/r$ of the definition of $R$ and the vacuum speed of the derivative in a bookkeeping that does not close on the page; the Hodge-operator statement (31); and the four $4\times4$ arrays of the last section, which are compared to the corpus's dictionary by their labels only.
 
 ## The Legacy Pauli Gamma Formulation
 
@@ -370,7 +370,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}F=m\left(-i\overline{F}\vec e_z\right),
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 which is the second member of the pair with its left field read as $-i\overline{F}\vec e_z$: a conjugation and a fixed direction, nothing else. That is what the right multiplier carries — the second chirality slot, which the one-sided form holds in a second field, the two-sided form holds in the side of the action. The dictionary is recorded in *The Dirac Equation in Biquaternionic Form*. The chirality basis operator is $\gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z}$, the reference-frame basis operator of the chirality $\Gamma$; the central grading $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ — the difference of the two central idempotents of the complexified algebra, so $\chi^2=e_t$ — is a different object, represented by $\gamma_5$ on the Dirac module.
 

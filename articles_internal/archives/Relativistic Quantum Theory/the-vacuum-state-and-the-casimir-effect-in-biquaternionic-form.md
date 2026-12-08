@@ -71,7 +71,7 @@ A_{\imath}(x)=\int\!d^{3}\nu_{\Phi}A_{\mathrm{mode},m}\sum_{r=0}^{3}
 \big[a_{\mathrm{fop},r}(2\pi\vec\nu_\Phi),a_{\mathrm{fop},s}^{\dagger}(\vec\nu_2)\big]=\sigma_{\mathrm{met},r}\,\delta_{rs}\,\delta^{(3)}(\vec\nu_\Phi-\vec\nu_2),
 $$
 
-where $A_{\mathrm{mode},m}^{2}=\frac{c}{2\omega_{\mathrm{mode},m}}$, a length: the mode amplitude is named through its square, because a root of a frequency is a half power of the base units, and $\sigma_{\mathrm{met}}=(-1,+1,+1,+1)$, $\omega_{\mathrm{mode},m}=c\lvert2\pi\vec\nu_\Phi\rvert$ an angular frequency for the massless field, and $k\cdot x=2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)-\omega_{\mathrm{mode},m} r'_t/c$. The normal-ordered Hamiltonian is
+where $A_{\mathrm{mode},m}^{2}=\frac{1}{2\omega_{\mathrm{mode},m}}$, a length: the mode amplitude is named through its square, because a root of a frequency is a half power of the base units, and $\sigma_{\mathrm{met}}=(-1,+1,+1,+1)$, $\omega_{\mathrm{mode},m}=\lvert2\pi\vec\nu_\Phi\rvert$ an angular frequency for the massless field, and $k\cdot x=2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)-\omega_{\mathrm{mode},m} r'_t/c$. The normal-ordered Hamiltonian is
 $$
 :\!H\!:\,=\sum_{r=0}^{3}\int\!d^{3}\nu_{\Phi}\,\sigma_{\mathrm{met},r}\,f_{\mathrm{frq},k}\,a_{\mathrm{fop},r}^{\dagger}(2\pi\vec\nu_\Phi)a_{\mathrm{fop},r}(2\pi\vec\nu_\Phi),
 $$
@@ -108,7 +108,7 @@ $$
 \text{TM}_n:\ n=1,2,\dots,\qquad
 \text{TEM}:\ n=0,
 $$
-each with frequency $\omega=c\sqrt{\vec\nu_\perp^{2}+(\pi n/a)^{2}}$. The TE and TM families each carry **one** polarization for every $n\ge1$; the single $n=0$ mode is the transverse electromagnetic (TEM) mode with $\omega=c|\vec\nu_\perp|$, independent of $a$. The bare zero-point energy per unit area of the plates is therefore
+each with frequency $\omega=\sqrt{\vec\nu_\perp^{2}+(\pi n/a)^{2}}$. The TE and TM families each carry **one** polarization for every $n\ge1$; the single $n=0$ mode is the transverse electromagnetic (TEM) mode with $\omega=|\vec\nu_\perp|$, independent of $a$. The bare zero-point energy per unit area of the plates is therefore
 $$
 \frac{E(a)}{A}=\frac{c}{4\pi}\int\!\frac{d^{2}k_\perp}{(2\pi)^2}
 \Bigg[\,2\sum_{n=1}^{\infty}\sqrt{\vec\nu_\perp^{2}+\Big(\frac{\pi n}{a}\Big)^{2}}
@@ -342,7 +342,7 @@ Two gaps are left visible. The algebra has no native bosonic ladder, so the phot
 | $a$, $A$ | Plate separation and area |
 | $a,n,k_3=\pi n/a$ | Plate separation; mode index; quantized longitudinal wavevector |
 | $\vec\nu_\perp$ | Continuous transverse wavevector |
-| $\omega=c\sqrt{\vec\nu_\perp^2+(\pi n/a)^2}$ | Mode frequency; $\omega=c\lvert\vec\nu_\perp\rvert$ for the $n=0$ TEM mode |
+| $\omega=\sqrt{\vec\nu_\perp^2+(\pi n/a)^2}$ | Mode frequency; $\omega=\lvert\vec\nu_\perp\rvert$ for the $n=0$ TEM mode |
 | $E(a)$, $E_{\mathrm{cas}}$ | Zero-point energy of the bounded region; Casimir energy |
 | $F/A=-\partial/\partial a(E/A)$ | Force per unit area; negative $=$ attractive |
 | $\Lambda$ | Momentum cutoff (bare divergence) |

@@ -5,7 +5,7 @@
 
 **Claim.** A scalar field takes its value in the centre $\mathbb{B}_C$ (the elements fixed by conjugation under every rotation) and not in the carrier of states, and it escapes that carrier for three reasons that are one reason seen three ways: no one-dimensional module exists, the rotation-invariant subspace is the centre, and the trivial representation lives in a product of two states.
 
-**Symbols:** $\mathbb{B}$ the algebra; $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ a state, with its label $L$ or $R$; $\tilde\Pi_{\mathrm{id}}(\vec u)$ the pure state of the informational sector with unit direction $\vec u$; $\tilde r$ a unit real quaternion; $\tilde S_{\Psi,k}$ the rotation generators; $\tilde Q=\sum_\imath Q_\imath e_\imath$ a general element; $\mathbb{B}_C$ the centre; $\Box_\Phi$ the central scalar d'Alembertian; $\nu_m=mc$; $\tilde U$ a Lorentz element; $\mathfrak b(\tilde\Xi,\tilde\xi)=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\xi)$ the mixed pairing.
+**Symbols:** $\mathbb{B}$ the algebra; $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ a state, with its label $L$ or $R$; $\tilde\Pi_{\mathrm{id}}(\vec u)$ the pure state of the informational sector with unit direction $\vec u$; $\tilde r$ a unit real quaternion; $\tilde S_{\Psi,k}$ the rotation generators; $\tilde Q=\sum_\imath Q_\imath e_\imath$ a general element; $\mathbb{B}_C$ the centre; $\Box_\Phi$ the central scalar d'Alembertian; $\nu_m=m$; $\tilde U$ a Lorentz element; $\mathfrak b(\tilde\Xi,\tilde\xi)=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\xi)$ the mixed pairing.
 
 ## The Load-Bearing Ideas
 

@@ -27,7 +27,7 @@ $$
 (\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\Xi_L=2\pi\nu_m\tilde\Xi_R\;}
 $$
 
-with $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=(\tilde\nabla_\Phi)^{\natural}+2\pi i\,ϙ\tilde A_{\Phi}^{\natural}$ the quaternion conjugate of the operator, and with $\nu_m=mc$ the mass wave number. In the massless case the two members decouple, $\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi_R=0$ and $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\Xi_L=0$.
+with $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=(\tilde\nabla_\Phi)^{\natural}+2\pi i\,ϙ\tilde A_{\Phi}^{\natural}$ the quaternion conjugate of the operator, and with $\nu_m=m$ the mass wave number. In the massless case the two members decouple, $\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi_R=0$ and $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\Xi_L=0$.
 
 Three things are established here.
 
@@ -483,7 +483,7 @@ The naive $i\tilde\Xi\tilde\Xi^{*}$ is invariant and of the density sign, and th
 | $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ | The field, one element of $\mathbb{B}$; the letters name the two parts |
 | $\tilde\Xi^{\flat}=-\tilde\Xi^{*}$ | The anti-Hermitian conjugate; the algebra's real structure, not the mass |
 | $\tilde\nabla_\Phi,\ (\tilde\nabla_\Phi)^{\natural}$ | The gradient and its quaternion conjugate |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $\tilde A_{\Phi}=A_te_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$ | Potential biquaternion, an element of $\mathbb{B}_{\Phi}$ |
 | $\tilde A_{\Phi,2}=\tilde A_{\Phi}-\tilde\nabla_\Phi\Gamma$ | Transformation law of the connection; $\Gamma$ real |
 | $\digamma_{\mathrm{cph}}=\exp(i\theta_{\mathrm{cph}})$ | Local central phase; $\theta_{\mathrm{cph}}=2\pi ϙ\Gamma$ |
@@ -510,7 +510,7 @@ The naive $i\tilde\Xi\tilde\Xi^{*}$ is invariant and of the density sign, and th
 - [The Lagrangian and the Coupled Dirac Equation in Momentum Space](the-lagrangian-and-the-coupled-dirac-equation-in-momentum-space.html), for the action, the Noether currents and the current crux.
 - [The Lagrangian and the Dirac Equation in Polar Variables](the-lagrangian-and-the-dirac-equation-in-polar-variables.html), for the coupled action in the chart.
 - [The Gordon Decomposition of the Dirac Current in Biquaternionic Form](the-gordon-decomposition-of-the-dirac-current-in-biquaternionic-form.html), for the pairing that the current is.
-- [The Classical Origin of $g=2$ in Biquaternionic Form](the-classical-origin-of-g-2-in-biquaternionic-form.html), for the derivation of the gyromagnetic ratio.
+- [The Classical Origin of $g=2$ in Biquaternionic Form](../../../articles_physics/the-classical-origin-of-g-2-in-biquaternionic-form.md), for the derivation of the gyromagnetic ratio.
 - [Relativistic Mechanics from the Dirac Wave](../../../articles_physics/relativistic-mechanics-from-the-dirac-wave.html), for the Lorentz force and the spin term at first order.
 - [The AXF Matrices: Axis-Free, Integer Entries](../../../articles_physics/the-axf-matrices-axis-free-integer-entries.html#why-the-pauli-and-the-gamma-displays-are-refused), for the reasons the legacy frame is a frame and not the algebra.
 - P. A. M. Dirac, "The quantum theory of the electron," *Proceedings of the Royal Society A* 117 (1928) 610–624, for the original equation and the minimal coupling.

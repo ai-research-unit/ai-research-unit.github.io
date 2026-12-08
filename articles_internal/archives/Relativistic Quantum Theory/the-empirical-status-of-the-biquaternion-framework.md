@@ -56,7 +56,7 @@ The following table collects the quantitative results the series has obtained an
 | CPT, Born rule, Bell/CHSH, decoherence | Standard statements | Standard results, reproduced; CPT transcribed, not established |
 | Linearized gravity and gravitational waves | Standard wave equation assumed; no deviation predicted | No derivation of the field equation |
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 Not one entry in the table is a difference. The agreement is exact where the algebra is used exactly (the qubit, the four-vector kinematics), and it is a faithful reproduction where the framework transcribes a standard equation (Maxwell, Dirac, hydrogen, Casimir, Unruh). The gravitational-wave row is the weakest: there the framework does not derive the field equation it uses, so even the agreement is carried by standard general relativity rather than produced by the algebra.
 
@@ -304,7 +304,7 @@ The main result is therefore negative, and meant to be: the framework currently 
 - [States, Observables and the Born Weight](../../../articles_physics/states-observables-and-the-born-weight.html), for the informational hypothesis, the disclaimer that the imaginary directions are not extra space, and the admission that it makes no distinguishing prediction.
 - [Quantum Physics in Biquaternionic Form](quantum-physics-in-biquaternionic-form.html), for the exact reproduction of the single-qubit formalism.
 - [Relativistic Mechanics in Biquaternionic Form](../../../articles_physics/relativistic-mechanics-in-biquaternionic-form.html), for the transcription of the ten mechanical formulas.
-- [The Electron in Biquaternionic Form](the-electron-in-biquaternionic-form.html), for the tree-level $g=2$ and the absence of the anomaly.
+- [The Electron in Biquaternionic Form](../../../articles_physics/the-electron-in-biquaternionic-form.md), for the tree-level $g=2$ and the absence of the anomaly.
 - [The Hydrogen Atom in Biquaternionic Form: The Relativistic Case](biquaternion-representation-of-spin-one-half-and-the-relativistic-one-electron-atom.html), for the quoted spectrum and the missing derivation.
 - [The Vacuum State and the Casimir Effect in Biquaternionic Form](../../../articles_physics/the-biquaternion-vacuum-as-a-minimal-idempotent.html), for a standard result reproduced and explicitly not modified.
 - [The Unruh Effect in Biquaternionic Form](../../../articles_physics/the-unruh-effect-in-biquaternionic-form.html), for a reformulation with no discriminator.
@@ -314,7 +314,7 @@ The main result is therefore negative, and meant to be: the framework currently 
 - [The Electro-Gravimagnetic Field and the Magnetic-Charge–Mass Hypothesis](../../../articles_physics/the-electro-gravimagnetic-field-and-the-magnetic-charge-mass-hypothesis.html), for the external programme that reads the dual field strength $-i\tilde F$ as an electro-gravimagnetic field and claims solenoidal-electric, electromass and cogravity effects; recorded there, attributed, and not endorsed here.
 - [Electromagnetism in Media: The Local Complex Structure at Work](../../../articles_physics/electromagnetism-in-media-the-local-complex-structure-at-work.html), for the local complex structure as an interpretation of the standard medium parameter $c$.
 - [The Renormalization Group in Biquaternionic Form](../../../articles_physics/the-renormalization-group-in-biquaternionic-form.html), for the explicit statement that the scale and the couplings are inputs the algebra does not fix.
-- [The CPT Theorem in Biquaternionic Form](the-cpt-theorem-in-biquaternionic-form.html), for a standard theorem transcribed rather than established.
+- [The CPT Theorem in Biquaternionic Form](../../../articles_physics/the-cpt-theorem-in-biquaternionic-form.md), for a standard theorem transcribed rather than established.
 - [Entangled Subsystems in the Biquaternion Framework](entangled-subsystems-in-the-biquaternion-framework.html), for the reproduced correlation function and the standard Tsirelson bound.
 - [A Brief History of Biquaternions in Physics](../../../articles_physics/a-brief-history-of-biquaternions-in-physics.html), for the distinction between an algebra containing a structure and a physics using it.
 - [Curved Spacetime and the Biquaternion Framework](../../../articles_physics/curved-spacetime-and-the-biquaternion-framework.html), section *The Arena Alternative: Algebra Valued Coordinates*, for the Clifford-valued-coordinate arena in which the scale of the external programme recorded under *An External Programme That Supplies a Scale* is natural.
