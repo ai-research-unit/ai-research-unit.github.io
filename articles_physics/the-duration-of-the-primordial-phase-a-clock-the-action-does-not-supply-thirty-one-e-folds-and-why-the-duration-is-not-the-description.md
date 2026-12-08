@@ -36,7 +36,7 @@ $$
 
 **1.1 No time direction in the algebra.** The unbroken phase is a density on a fixed background: the action's fields are the fifteen connections, the eight Weyl fields and the matrix $\Xi$, and no scale factor, no Hubble rate and no expansion appear among them. The algebra carries no energy, no length and no time direction; that is why the phase cannot predict $M_{\mathrm{VR}}$ from above and why the number has to come from the matching below.
 
-**1.2 What the corpus does say about time.** Two things, and neither is a duration. The adiabatic articles give a *phase* that varies slowly, which is a statement about a ratio $\varepsilon$ and not about a clock. The thermal articles give a chemical potential, which is a frequency and therefore an energy. A frequency is not an age: $\omega$ fixes $\nu/2\pi$ and says nothing about how long $\nu$ is maintained.
+**1.2 What the corpus does say about time.** Two things, and neither is a duration. The adiabatic articles give a *phase* that varies slowly, which is a statement about a ratio $\varepsilon_{\mathrm{ad}}$ and not about a clock. The thermal articles give a chemical potential, which is a frequency and therefore an energy. A frequency is not an age: $\omega$ fixes $\nu/2\pi$ and says nothing about how long $\nu$ is maintained.
 
 **1.3 So the duration is not in the corpus.** Any number for it is constructed, and the construction has to be shown. That is what the rest of this article is.
 

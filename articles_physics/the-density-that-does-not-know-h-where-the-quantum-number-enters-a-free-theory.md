@@ -168,7 +168,7 @@ combination is empty. The layer's chain gives every mass as a count of the Planc
 the Planck length, and it will have used the constant twice as a conversion and measured it never.
 
 **The corollary for the corner.** A corner needs a dimensionless coordinate. The only dimensionless coordinate the
-layer can build from the reduced constant is $\frac{1}{2\pi m L}$, which is exactly $\varepsilon$: the third
+layer can build from the reduced constant is $\frac{1}{2\pi m L}$, which is exactly $\varepsilon_{\mathrm{ad}}$: the third
 corner of the plan. So the first corner, stated as a limit of the constant, is really the third corner stated in
 different words. That is not a defect; it is the reason the plan counts four coordinates and not five.
 

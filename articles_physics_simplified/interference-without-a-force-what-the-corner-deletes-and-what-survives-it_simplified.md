@@ -33,8 +33,8 @@ $$
 $$
 
 At $L=6.19\times10^{32}$ and $d=6.19\times10^{31}$ the electron gives $1.50\times10^{24}$ with its Compton wavelength and
-$7.42\times10^{26}$ with its de Broglie wavelength at $v=2.0\times10^{-3}$. The corner's own parameter $\varepsilon$ enters through
-the Compton length and must be multiplied by $1/v$ to give the pattern's wavelength: $\varepsilon$ alone does not
+$7.42\times10^{26}$ with its de Broglie wavelength at $v=2.0\times10^{-3}$. The corner's own parameter $\varepsilon_{\mathrm{ad}}$ enters through
+the Compton length and must be multiplied by $1/v$ to give the pattern's wavelength: $\varepsilon_{\mathrm{ad}}$ alone does not
 print the spacing, and that is why the corner's edge is a statement about the apparatus.
 
 ### 3. The transport survives
@@ -88,7 +88,7 @@ is exact for the energy and wrong for the pattern.
 - It does not claim interference is deleted; the geometric phase is kept and the fringes are predicted.
 - It does not claim the cross term is zero everywhere; it is zero where the tubes do not overlap.
 - It does not claim the optical case is this corner; the photon has no coordinate.
-- It does not claim $\varepsilon$ alone prints the spacing; the pattern's wavelength is the de Broglie one.
+- It does not claim $\varepsilon_{\mathrm{ad}}$ alone prints the spacing; the pattern's wavelength is the de Broglie one.
 
 ## Five-Sentence Summary
 

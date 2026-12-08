@@ -18,7 +18,7 @@ $$
 | limit | small parameter | from a process? |
 |---|---|---|
 | classical | $\varepsilon_{\mathrm{cls}}$ | the ratio, not a value of the constant |
-| short-wavelength | $\varepsilon$ | no, a velocity |
+| short-wavelength | $\varepsilon_{\mathrm{ad}}$ | no, a velocity |
 | low-energy | $p/\Lambda$ | yes, a momentum |
 | mean-field | $1/N$ | no, the group, and $N=4$ |
 | strong-coupling | $1/g_4$ | the slot, not the value |

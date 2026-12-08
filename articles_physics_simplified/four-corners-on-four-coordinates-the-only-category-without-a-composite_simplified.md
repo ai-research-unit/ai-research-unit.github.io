@@ -17,7 +17,7 @@ $$
 |---|---|---|---|
 | classical | $\varepsilon_{\mathrm{cls}}$ | vacuum energy (a constant) | $0$ |
 | non-relativistic | $v$ | $p^{4}/8m^{3}$ | $v^{2}/4$ |
-| short wavelength | $\varepsilon$ | packet diffraction | $6.1\times10^{-12}$ |
+| short wavelength | $\varepsilon_{\mathrm{ad}}$ | packet diffraction | $6.1\times10^{-12}$ |
 | mean field | $1/N$ | quantum potential | $0.333$ |
 
 Four coordinates, four corners, four numbers.

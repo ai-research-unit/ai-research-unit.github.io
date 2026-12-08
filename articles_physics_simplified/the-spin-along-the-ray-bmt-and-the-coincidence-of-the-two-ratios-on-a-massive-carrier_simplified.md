@@ -1,9 +1,9 @@
-# __The Spin Along the Ray: BMT and the Coincidence $\varepsilon=v$ on a Massive Carrier__
+# __The Spin Along the Ray: BMT and the Coincidence $\varepsilon_{\mathrm{ad}}=v$ on a Massive Carrier__
 
 ----> <a href="../articles_physics/the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The spin's transport along the eikonal ray is the BMT equation. The ratio of the spin's relative precession to the momentum's rotation is $g/2-1$, and on a massive carrier it coincides with the massless helicity's ratio, zero, exactly at $g=2$. One loop breaks the coincidence by $g-2=\alpha/\pi=2.32\times10^{-3}$. The title's other coincidence is kinematical: the de Broglie relation ties $\varepsilon$ to $v$, so the short-wavelength limit on a massive carrier is the ultra-relativistic limit.
+**Claim.** The spin's transport along the eikonal ray is the BMT equation. The ratio of the spin's relative precession to the momentum's rotation is $g/2-1$, and on a massive carrier it coincides with the massless helicity's ratio, zero, exactly at $g=2$. One loop breaks the coincidence by $g-2=\alpha/\pi=2.32\times10^{-3}$. The title's other coincidence is kinematical: the de Broglie relation ties $\varepsilon_{\mathrm{ad}}$ to $v$, so the short-wavelength limit on a massive carrier is the ultra-relativistic limit.
 
 $$
 \boxed{\;
@@ -49,7 +49,7 @@ A stored muon precesses at the anomalous rate $a_\mu eB/m_\mu$, and the frequenc
 
 ### 6. The velocity coincidence
 
-On a massive carrier $\lambda=2\pi/(\gamma mv)$, so $\varepsilon=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\gamma v)=Z\alpha\,1/(\gamma v)$ for a Coulomb centre. At $\gamma=1$ the eikonal parameter exceeds $Z\alpha$; it falls below only as $\gamma v$ exceeds $1$. The short-wavelength parameter is therefore a velocity parameter, and on a massless carrier the two collapse into $v=1$.
+On a massive carrier $\lambda=2\pi/(\gamma mv)$, so $\varepsilon_{\mathrm{ad}}=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\gamma v)=Z\alpha\,1/(\gamma v)$ for a Coulomb centre. At $\gamma=1$ the eikonal parameter exceeds $Z\alpha$; it falls below only as $\gamma v$ exceeds $1$. The short-wavelength parameter is therefore a velocity parameter, and on a massless carrier the two collapse into $v=1$.
 
 ### 7. The spin's place in the corner
 
@@ -60,9 +60,9 @@ The spin's transport is a correction to the eikonal's leading phase, and its siz
 | quantity | content |
 |---|---|
 | leading rate | the field's, along the orbit |
-| Thomas correction | order $\varepsilon$ relative |
+| Thomas correction | order $\varepsilon_{\mathrm{ad}}$ relative |
 | anomaly's share | order $\alpha$ relative |
-| coincidence | $\varepsilon=v$ at $\gamma=1$ |
+| coincidence | $\varepsilon_{\mathrm{ad}}=v$ at $\gamma=1$ |
 | failure | fields near $B_{\mathrm c}=4.4\times10^{9}$ T |
 
 ### 8. What the coincidence means
@@ -82,7 +82,7 @@ At $\gamma=1$ the small-wavelength parameter equals $v$, so the eikonal's expans
 2. A massless carrier has helicity ratio exactly one; a massive carrier with $g=2$ has the same ratio in its rest frame.
 3. The coincidence of the two ratios holds exactly at $g=2$ and is the Dirac equation's minimal structure.
 4. One loop breaks it by $g-2=\alpha/\pi=2.32\times10^{-3}$, i.e. $a_e=1.1614\times10^{-3}$ of a turn per turn.
-5. The breaking is the anomaly, its measurement the stored-muon precession, and the corner's short-wavelength parameter is on a massive carrier a velocity parameter, $\varepsilon=Z\alpha\,1/(\gamma v)$.
+5. The breaking is the anomaly, its measurement the stored-muon precession, and the corner's short-wavelength parameter is on a massive carrier a velocity parameter, $\varepsilon_{\mathrm{ad}}=Z\alpha\,1/(\gamma v)$.
 
 ## One-Sentence Version
 

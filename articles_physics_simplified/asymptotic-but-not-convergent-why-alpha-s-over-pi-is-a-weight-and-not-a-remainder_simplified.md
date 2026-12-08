@@ -58,7 +58,7 @@ and $6.6$ at $n=8$. At $n_*\approx8.5$ they stop falling, at a size of $2\times1
 truncation at order $17$ is worse than one at order $8$ by two orders of magnitude.
 
 ### 11. The neighbours that do converge
-Not every small parameter here is asymptotic. The $\varepsilon$ expansion of corner 4 truncates a renormalisation-group
+Not every small parameter here is asymptotic. The $\varepsilon_{\mathrm{ad}}$ expansion of corner 4 truncates a renormalisation-group
 flow and the $1/N$ expansion of corner 5 counts powers of $1/3$; neither has factorial growth. This corner is the one
 where more orders stop helping.
 

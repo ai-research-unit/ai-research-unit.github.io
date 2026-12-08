@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 4, coordinate $\varepsilon=\lambda/(2\pi L)\to0$, produces a logarithm $\ln(1/x)$ that multiplies the one-loop coefficient: the expansion is in $\alpha_s\ln(1/x)$, not in $\alpha_s$. At $x=10^{-4}$ the product is $1.09$, greater than one, so the remainder outgrows the leading term; the crossing is at $x=2.1\times10^{-4}$, and the leading-log resummation gives a growth of about $200$.
+**Claim.** Corner 4, coordinate $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)\to0$, produces a logarithm $\ln(1/x)$ that multiplies the one-loop coefficient: the expansion is in $\alpha_s\ln(1/x)$, not in $\alpha_s$. At $x=10^{-4}$ the product is $1.09$, greater than one, so the remainder outgrows the leading term; the crossing is at $x=2.1\times10^{-4}$, and the leading-log resummation gives a growth of about $200$.
 
 $$
 \boxed{\;\alpha_s\ln\frac1x=0.1179\times9.21=1.09\ \text{at }x=10^{-4};\qquad
@@ -15,7 +15,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 4, the short-wavelength limit |
-| coordinate | $\varepsilon=\lambda/(2\pi L)\to0$ |
+| coordinate | $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)\to0$ |
 | term exploited | the one-loop kernel's weight times $\ln(1/x)$ |
 | number printed | $1.09$ at $x=10^{-4}$; crossing $x=2.1\times10^{-4}$ |
 | refused | fixed order at small $x$, a small coupling that is not small |

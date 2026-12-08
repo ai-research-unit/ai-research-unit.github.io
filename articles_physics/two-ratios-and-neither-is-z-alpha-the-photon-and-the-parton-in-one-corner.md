@@ -7,15 +7,15 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The corner.** Corner 4, the short-wavelength limit, coordinate $\varepsilon=\lambda/(2\pi L)\to0$: the probe's
+**The corner.** Corner 4, the short-wavelength limit, coordinate $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)\to0$: the probe's
 wavelength is short against the target's size. In this corner two ratios appear, and the article's claim is that
 neither of them is $Z\alpha$.
 
 **The term it exploits.** The bilinear's coupling to the probe, which in the short-wavelength limit becomes an eikonal
-phase. The coupling's weight is $\alpha_s/\pi$, and the probe's resolution is $\varepsilon$; these are the two ratios.
+phase. The coupling's weight is $\alpha_s/\pi$, and the probe's resolution is $\varepsilon_{\mathrm{ad}}$; these are the two ratios.
 
 **The number it prints.** $\alpha_s/\pi=3.75\times10^{-2}$ and, for a $3.268\times10^{-19}$ probe on a $2.468\times10^{19}$ target,
-$\varepsilon=0.628/(2\pi\times2.469\times10^{19})=0.0197$. Two numbers, both of order a few per cent, and neither contains $Z$.
+$\varepsilon_{\mathrm{ad}}=0.628/(2\pi\times2.469\times10^{19})=0.0197$. Two numbers, both of order a few per cent, and neither contains $Z$.
 
 **What it refuses.** It refuses $Z\alpha$: the density has no electromagnetic coupling, no $Z$, no $W$, no lepton, so
 there is no $Z\alpha$ to appear. It refuses the photon as a parton: the probe is external and the density does not
@@ -25,7 +25,7 @@ contain it. And it refuses to conflate the two ratios, because one is a coupling
 
 $$
 \boxed{\;\frac{\alpha_s}{\pi}=\frac{0.1179}{\pi}=3.75\times10^{-2},\qquad
-\varepsilon=\frac{\lambda}{2\pi L}=\frac{3.059\times10^{18}}{2\pi\times2.469\times10^{19}}=0.0197
+\varepsilon_{\mathrm{ad}}=\frac{\lambda}{2\pi L}=\frac{3.059\times10^{18}}{2\pi\times2.469\times10^{19}}=0.0197
 \quad\text{for } Q=3.268\times10^{-19},\ L=2.468\times10^{19}\;}
 $$
 
@@ -41,7 +41,7 @@ and one new external scale $Q$.
 **The first ratio.** $\alpha_s/\pi$ is the loop weight: the price of one gluon correction. It is a property of the
 density and not of the probe, and it is the number the corpus's sixteenfold article derives.
 
-**The second ratio.** $\varepsilon=\lambda/(2\pi L)$ is the resolution: how finely the probe sees the target. It is a
+**The second ratio.** $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)$ is the resolution: how finely the probe sees the target. It is a
 property of the probe and the target, and it is the number that makes the corner a corner.
 
 **Why neither is $Z\alpha$.** $Z\alpha$ is the product of a charge number and the electromagnetic coupling, and the
@@ -59,13 +59,13 @@ high-energy.
 ## The Solutions
 
 **The numbers, computed.** $\alpha_s/\pi=0.1179/3.1416=3.753\times10^{-2}$; at $Q=3.268\times10^{-19}$, $\lambda=3.059\times10^{18}$ and
-$\varepsilon=3.059\times10^{18}/(1.551\times10^{20})=0.0197$.
+$\varepsilon_{\mathrm{ad}}=3.059\times10^{18}/(1.551\times10^{20})=0.0197$.
 
-**The two ratios' hierarchy.** $\varepsilon=0.0197$ is half the coupling weight $0.0375$. So the corner's resolution
-parameter is the smaller of the two, and the corner's expansion in $\varepsilon$ converges faster than its expansion in
+**The two ratios' hierarchy.** $\varepsilon_{\mathrm{ad}}=0.0197$ is half the coupling weight $0.0375$. So the corner's resolution
+parameter is the smaller of the two, and the corner's expansion in $\varepsilon_{\mathrm{ad}}$ converges faster than its expansion in
 $\alpha_s/\pi$.
 
-**The regime where they cross.** $\varepsilon=\alpha_s/\pi$ at $Q L=2\pi/(2\times3.75\times10^{-2})=83.8$: for $L=2.468\times10^{19}$,
+**The regime where they cross.** $\varepsilon_{\mathrm{ad}}=\alpha_s/\pi$ at $Q L=2\pi/(2\times3.75\times10^{-2})=83.8$: for $L=2.468\times10^{19}$,
 $Q=5.392\times10^{-19}$. Above that energy the coupling weight is the larger expansion parameter.
 
 **What the solutions establish.** Two ratios of the same order, one a coupling and one a resolution, and a crossing
@@ -79,7 +79,7 @@ because it is a coupling and not a ratio of scales.
 
 **What the comparison gives.** At $3.268\times10^{-19}$ the two are within a factor two of each other, $0.0197$ against $0.0375$;
 at the pole the wavelength ratio is seventeen times smaller; at $6.535\times10^{-20}$ it is $2.6$ times larger. So the corner's two
-small parameters cross once, and the crossing is at $Q\approx1.634\times10^{-19}$ where $\varepsilon=\alpha_s/\pi$.
+small parameters cross once, and the crossing is at $Q\approx1.634\times10^{-19}$ where $\varepsilon_{\mathrm{ad}}=\alpha_s/\pi$.
 
 **What the solutions establish.** Two parameters that are not the same object: one runs with the probe's momentum and
 one does not. The corner prints both, and a calculation that uses one as a proxy for the other is wrong by a factor
@@ -88,11 +88,11 @@ that changes sign as the energy moves.
 ## The Applications
 
 **Which ratio controls what.** The wavelength ratio controls the multipole expansion of the target's response: each
-multipole is suppressed by $\varepsilon$, so a target of $2.468\times10^{19}$ at $3.268\times10^{-19}$ needs two multipoles for one per cent. The
+multipole is suppressed by $\varepsilon_{\mathrm{ad}}$, so a target of $2.468\times10^{19}$ at $3.268\times10^{-19}$ needs two multipoles for one per cent. The
 loop weight controls the perturbative expansion of the response's coefficient: each loop is suppressed by
 $\alpha_s/\pi$, so one per cent needs two loops.
 
-**The product.** A calculation that does both expands in $\varepsilon\alpha_s/\pi$, which at $3.268\times10^{-19}$ is
+**The product.** A calculation that does both expands in $\varepsilon_{\mathrm{ad}}\alpha_s/\pi$, which at $3.268\times10^{-19}$ is
 $7.4\times10^{-4}$ and at the pole is $8.1\times10^{-5}$. The product is smaller than either factor, which is why the
 double expansion converges faster than either alone — and why the corner's precision at the pole is set by the loop and
 not by the wavelength.
@@ -103,7 +103,7 @@ and the crossing scale is the number that makes the bookkeeping necessary.
 
 ## The Chain
 
-**The chain from the wavelength to the product.** $\lambda=1/Q$ gives $\varepsilon=\lambda/(2\pi L)=1/(2\pi QL)$, so the
+**The chain from the wavelength to the product.** $\lambda=1/Q$ gives $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)=1/(2\pi QL)$, so the
 wavelength ratio is the inverse of the momentum times the size. The loop weight is $\alpha_s/\pi$, independent of both.
 Their product is $\alpha_s/(\pi QL)$, which at $3.268\times10^{-19}$ and
 $2.468\times10^{19}$ is $3.75\times10^{-2}/31.9=1.18\times10^{-3}$.
@@ -117,13 +117,13 @@ the only honest single parameter. The article's claim is the crossing, and the n
 
 ## The Particular Cases
 
-**The low-$Q$ case.** At $Q=6.535\times10^{-20}$, $\varepsilon=0.0985$: the resolution is no longer small, and the corner has not
+**The low-$Q$ case.** At $Q=6.535\times10^{-20}$, $\varepsilon_{\mathrm{ad}}=0.0985$: the resolution is no longer small, and the corner has not
 been reached. The case is the boundary at the low end.
 
-**The high-$Q$ case.** At $Q=3.268\times10^{-18}$, $\varepsilon=0.00197$ and $\alpha_s/\pi$ is the larger parameter: the corner is
+**The high-$Q$ case.** At $Q=3.268\times10^{-18}$, $\varepsilon_{\mathrm{ad}}=0.00197$ and $\alpha_s/\pi$ is the larger parameter: the corner is
 reached and the coupling is the bottleneck.
 
-**The large-target case.** $L=2.468\times10^{20}$ gives $\varepsilon$ ten times smaller at fixed $Q$: the corner is easier on a
+**The large-target case.** $L=2.468\times10^{20}$ gives $\varepsilon_{\mathrm{ad}}$ ten times smaller at fixed $Q$: the corner is easier on a
 large target, which is why nuclei are the corner's natural laboratory.
 
 **The pure-gauge case.** No bilinear, no eikonal. The case is the boundary at which the corner's model has nothing to
@@ -142,7 +142,7 @@ so $Q=5.392\times10^{-19}$ at $L=2.468\times10^{19}$.
 ## Summary
 
 Corner 4 has two ratios and neither is $Z\alpha$: the coupling weight $\alpha_s/\pi=3.75\times10^{-2}$ and the
-resolution $\varepsilon=\lambda/(2\pi L)=0.0197$ for a $3.268\times10^{-19}$ probe on a $2.468\times10^{19}$ target.
+resolution $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)=0.0197$ for a $3.268\times10^{-19}$ probe on a $2.468\times10^{19}$ target.
 
 The resolution is the smaller at low energy and the coupling weight at high; they cross at $Q=5.392\times10^{-19}$ for a $2.468\times10^{19}$
 target. So the corner's expansion is in the resolution below that energy and in the coupling above it.
@@ -154,7 +154,7 @@ probe, the parton is the target's constituent, and the density contains only the
 
 | Symbol | Meaning |
 |---|---|
-| $\varepsilon$ | $\lambda/(2\pi L)$, the resolution |
+| $\varepsilon_{\mathrm{ad}}$ | $\lambda/(2\pi L)$, the resolution |
 | $\lambda$ | the probe's wavelength, $1/Q$ |
 | $L$ | the target's size |
 | $\alpha_s/\pi$ | $3.75\times10^{-2}$ |

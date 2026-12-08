@@ -15,7 +15,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 4, the short-wavelength limit |
-| coordinate | $\varepsilon=\lambda/(2\pi L)\to0$ |
+| coordinate | $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)\to0$ |
 | term exploited | the product of Wilson lines in the amplitude's colour sum |
 | number printed | $C_A/C_F=2.25$; survivals $0.368$ and $0.105$ |
 | refused | octet transparency, equality of channels, "absorption" |

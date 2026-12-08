@@ -5,15 +5,15 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The short-wavelength corner is built on $\varepsilon=\bar\lambda_{C}/\lambda$ with
+**Claim.** The short-wavelength corner is built on $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ with
 $\bar\lambda_{C}=1/(2\pi m)$. At $\Xi=0$ fifteen of the sixteen scalars have $m=0$, so the numerator is undefined
 for them; the parent's $1.23\times10^{14}$ at $M_{\mathrm{VR}}$ is a number only because the parent's scalars carry
-$\mu_{\Xi}$. And because a massless mode has no rest frame, the identity $\varepsilon=1/(\gamma\beta)$ — the corner's
+$\mu_{\Xi}$. And because a massless mode has no rest frame, the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ — the corner's
 prize — is undefined on the same fifteen. The corner survives on the trace mode alone, and is restored on all sixteen
 off the vacuum.
 
 $$
-\boxed{\;\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{1}{2\pi m\lambda}\ \text{and}\ \varepsilon=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
+\boxed{\;\varepsilon_{\mathrm{ad}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{1}{2\pi m\lambda}\ \text{and}\ \varepsilon_{\mathrm{ad}}=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
 $$
 
 | quantity | the parent | this case |
@@ -22,9 +22,9 @@ $$
 | their Compton wavelength | $1.23\times10^{14}$ at $M_{\mathrm{VR}}$ | undefined |
 | the corner on the fifteen | a number | no numerator |
 
-**What the corner was for.** It expands an action in $\varepsilon$: the eikonal phase at order $\varepsilon^{-1}$,
-the prefactor at order $\varepsilon^{0}$, the curvature corrections after that. A large $\varepsilon$ means the series
-is useless and one says so. An undefined $\varepsilon$ is worse: there is no series, so neither "inapplicable" nor
+**What the corner was for.** It expands an action in $\varepsilon_{\mathrm{ad}}$: the eikonal phase at order $\varepsilon_{\mathrm{ad}}^{-1}$,
+the prefactor at order $\varepsilon_{\mathrm{ad}}^{0}$, the curvature corrections after that. A large $\varepsilon_{\mathrm{ad}}$ means the series
+is useless and one says so. An undefined $\varepsilon_{\mathrm{ad}}$ is worse: there is no series, so neither "inapplicable" nor
 "exactly zeroth order" describes the fifteen.
 
 **What the trace keeps that the fifteen cannot have.** The trace has the whole series, prefactor included, because its
@@ -33,7 +33,7 @@ are one term and they are exact for a different reason than the trace's expansio
 
 ## The Load-Bearing Ideas
 
-1. **The parameter is a ratio of lengths.** $\varepsilon=\bar\lambda_{C}/\lambda$ compares the field's own length with
+1. **The parameter is a ratio of lengths.** $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ compares the field's own length with
    the wavelength of its amplitude's variation. The connections and Weyl fields were never given a $\bar\lambda_{C}$;
    the corner was only ever applied to the scalars.
 
@@ -44,7 +44,7 @@ are one term and they are exact for a different reason than the trace's expansio
    evaluated where $\mu_{\Xi}\neq0$. Carry that number here and a deleted coefficient travels with it.
 
 4. **No rest frame, no velocity reading.** $\gamma=1/\sqrt{1-\beta^{2}}$ needs a frame where the mode is at rest. A
-   massless mode moves at the speed of light in every frame, so $\gamma$ is undefined and $\varepsilon=1/(\gamma\beta)$ has no value.
+   massless mode moves at the speed of light in every frame, so $\gamma$ is undefined and $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ has no value.
 
 5. **Both readings fail together.** The adiabatic reading needs a length; the velocity reading needs a frame. On the
    fifteen at $\Xi=0$ neither is available, and for the same reason.

@@ -8,12 +8,12 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 ## Introduction
 
 **The question.** This is the *Solutions* slot of the short-wavelength corner, and its question is what the small
-parameter is. The corner is $\varepsilon\to0$, and $\varepsilon$ is a ratio of lengths. The article asks which ratio,
+parameter is. The corner is $\varepsilon_{\mathrm{ad}}\to0$, and $\varepsilon_{\mathrm{ad}}$ is a ratio of lengths. The article asks which ratio,
 and separates it from the ratio of the photon's wavelength to the electron's Compton wavelength, which is a
 different number and does not vanish in the corner.
 
 **The claim.** The corner's parameter is the photon's wavelength over the scale on which the potential varies,
-$\varepsilon=\lambda_\gamma/L$, and it vanishes. The electron's own ratio over the same scale is
+$\varepsilon_{\mathrm{ad}}=\lambda_\gamma/L$, and it vanishes. The electron's own ratio over the same scale is
 $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$, which does not vanish and is the eikonal's remainder rather
 than its parameter; and $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_e)$ is a third ratio, which vanishes only
 if the photon is soft. Confusing the three turns a short-wavelength limit into a soft-photon limit or into a
@@ -23,7 +23,7 @@ non-relativistic one, and misplaces the corner's remainder.
 
 $$
 \boxed{\;
-\varepsilon=\frac{\lambda_\gamma}{L}\to0,
+\varepsilon_{\mathrm{ad}}=\frac{\lambda_\gamma}{L}\to0,
 \qquad
 \frac{\lambda_{m_e}}{2\pi L}=Z\alpha=7.3\times10^{-3},
 \qquad
@@ -47,7 +47,7 @@ The two ratios are different functions of the energy, and the corner takes one o
 
 **The eikonal's ratio.** The eikonal approximation replaces the wave by a ray when the potential varies slowly over
 a wavelength: $\lambda_\gamma\ll L$. The parameter is the ratio, and the expansion is in its powers. The corner's
-$\varepsilon\to0$ is this ratio, and its smallness is a statement about the potential's smoothness at the photon's
+$\varepsilon_{\mathrm{ad}}\to0$ is this ratio, and its smallness is a statement about the potential's smoothness at the photon's
 wavelength, not about the photon's energy in absolute terms.
 
 **The electron's ratio.** The electron supplies one length, $\lambda_{m_e}$, and its ratio to the same $L$ is the
@@ -74,7 +74,7 @@ $\lambda_{m_e}\to0$. It takes $\lambda_\gamma/L\to0$ with $\lambda_{m_e}$ fixed,
 what makes the spin's dynamics and the pair production possible at all. A corner that also sent
 $\lambda_{m_e}\to0$ would be a different corner — the massless electron's — and it is not this one.
 
-**The remainder's place.** The eikonal's error is a power of $\varepsilon$, and for the Coulomb potential the
+**The remainder's place.** The eikonal's error is a power of $\varepsilon_{\mathrm{ad}}$, and for the Coulomb potential the
 coefficient carries $Z\alpha=7.3\times10^{-3}$. The Compton ratio does not enter the remainder; it enters the
 physics the corner keeps. The article states the separation because it is the corner's most common
 misidentification.
@@ -94,7 +94,7 @@ makes no statement about $\lambda_{m_e}$ against $L$; the ratio $\lambda_{m_e}/L
 not the eikonal's.
 
 **The cross section.** The eikonal amplitude's square gives the cross section, and the cross section's error is the
-expansion's: a power of $\varepsilon$ with a $Z\alpha$ coefficient for the Coulomb potential.
+expansion's: a power of $\varepsilon_{\mathrm{ad}}$ with a $Z\alpha$ coefficient for the Coulomb potential.
 
 **The chain's lesson.** The corner's parameter is the ratio of two lengths that the density supplies at different
 links — the field's wavelength and the potential's extent — and the Compton wavelength is the third length, which
@@ -151,8 +151,8 @@ eikonal's own.
 ## The Regulator and the Subtraction
 
 **The expansion's parameter.** The corner expands in the ratio of the carrier's wavelength to the inhomogeneity's
-length, $\varepsilon=\lambda/(2\pi L)$, and the expansion is the small-wavelength limit's regulator. Its order is the
-accuracy, and its first correction is $\varepsilon^{2}$.
+length, $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)$, and the expansion is the small-wavelength limit's regulator. Its order is the
+accuracy, and its first correction is $\varepsilon_{\mathrm{ad}}^{2}$.
 
 **The two carriers, one parameter.** For the photon the parameter is $\lambda/(2\pi L)$ with
 $\lambda=2\pi/k$; for the electron it is $\lambda_{m_e}/(2\pi L)$ times $1/(\gamma v)$. The two are not equal, and
@@ -160,16 +160,16 @@ their ratio is the carrier's momentum in units of its mass, $(p/m)^{-1}$ for the
 $(\gamma v)^{-1}$ for the electron's.
 
 **What a subtraction would be.** There is nothing divergent to subtract: the phase is finite and exact in $Z\alpha$,
-and the only expansion is in $\varepsilon$. The corner's regulator is therefore kinematic, and its residue is the
+and the only expansion is in $\varepsilon_{\mathrm{ad}}$. The corner's regulator is therefore kinematic, and its residue is the
 first correction the article's title names.
 
-**The regulator's price at finite $\varepsilon$.** A finite-wavelength correction changes the phase by a term of order
-$\varepsilon^{2}Z\alpha$, and the term is what the exact eikonal does not have. The price is small and it is the only
+**The regulator's price at finite $\varepsilon_{\mathrm{ad}}$.** A finite-wavelength correction changes the phase by a term of order
+$\varepsilon_{\mathrm{ad}}^{2}Z\alpha$, and the term is what the exact eikonal does not have. The price is small and it is the only
 one, which is why the corner's statement is exact in one parameter and approximate in the other.
 
 ## Neighbouring Objects, Deformations and Branches Not Taken
 
-**The deformation to finite wavelength.** Keeping the $\varepsilon^{2}$ terms gives the next correction to the phase
+**The deformation to finite wavelength.** Keeping the $\varepsilon_{\mathrm{ad}}^{2}$ terms gives the next correction to the phase
 and to the cross section, and it is the Molière expansion's first term. The deformation is legitimate and it leaves
 the exponentiation intact, so the corner's result is its leading term rather than a different model.
 
@@ -185,8 +185,8 @@ because the electron's mass is what makes the two ratios different.
 would multiply every ratio by $2\pi$ and change no physics. The corpus writes one radian explicitly for that reason,
 and the convention is part of every number in the article.
 
-**The ratios' numerical values.** For a photon in a field varying over $2.468\times10^{32}$, $\varepsilon=\lambda/(2\pi L)$ is
-$3.8\times10^{-5}$ at optical wavelengths; for a electron of energy $3.268\times10^{-20}$ in the same field, $\varepsilon$ is
+**The ratios' numerical values.** For a photon in a field varying over $2.468\times10^{32}$, $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)$ is
+$3.8\times10^{-5}$ at optical wavelengths; for a electron of energy $3.268\times10^{-20}$ in the same field, $\varepsilon_{\mathrm{ad}}$ is
 $\lambda_{m_e}/(2\pi L)\,1/(\gamma v)=3.9\times10^{-13}\times1.4\times10^{-4}=5.4\times10^{-17}$. The two are not equal,
 and the ratio is the carrier's $\gamma$ in units of the mass.
 
@@ -198,17 +198,17 @@ article's title states the inequality rather than a limit.
 shorter ratio at the same momentum. The photon has no mass and therefore no such factor, and the two ratios differ by
 exactly the factor the mass supplies.
 
-**The name of the parameter.** The corpus calls $\varepsilon$ the small-wavelength parameter and writes it as a
+**The name of the parameter.** The corpus calls $\varepsilon_{\mathrm{ad}}$ the small-wavelength parameter and writes it as a
 ratio of lengths, never as a reduced wave number. The convention is the one the corpus's units article fixes, and it
 is why every formula here carries a $2\pi$ beside its wavelength.
 
-**The two limits confused.** $\varepsilon\to0$ at fixed carrier is not the same limit as $\varepsilon_{\mathrm{cls}}\to0$: the first
+**The two limits confused.** $\varepsilon_{\mathrm{ad}}\to0$ at fixed carrier is not the same limit as $\varepsilon_{\mathrm{cls}}\to0$: the first
 keeps the quantum and makes the wavelength short, the second removes the quantum. This article's corner is the first,
 and its remainder is $Z\alpha$ while the second corner's remainder is $\alpha/\pi$.
 
 ## Checks
 
-1. The corner's parameter. $\varepsilon=\lambda_\gamma/L$.
+1. The corner's parameter. $\varepsilon_{\mathrm{ad}}=\lambda_\gamma/L$.
 2. The Compton wavelength. $\lambda_{m_e}=5.989\times10^{22}$.
 3. The two non-eikonal ratios. $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$ and
 $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_e)$.
@@ -221,7 +221,7 @@ $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_e)$.
 10. The eikonal condition. $\lambda_\gamma\ll L$, not $\lambda_\gamma\ll\lambda_{m_e}$.
 11. The mass's status. Fixed; not sent to zero.
 12. The spin's status. Non-trivial precisely because the mass is fixed.
-13. The remainder. Power of $\varepsilon$ with a $Z\alpha=7.3\times10^{-3}$ coefficient.
+13. The remainder. Power of $\varepsilon_{\mathrm{ad}}$ with a $Z\alpha=7.3\times10^{-3}$ coefficient.
 14. The massless corner. A different corner, not this one.
 15. The soft corner. The low-energy corner, not this one.
 
@@ -245,7 +245,7 @@ electron's Compton wavelength is part of the physics the corner keeps.
 
 | symbol | meaning |
 |---|---|
-| $\varepsilon$ | $\lambda_\gamma/L$, the eikonal parameter |
+| $\varepsilon_{\mathrm{ad}}$ | $\lambda_\gamma/L$, the eikonal parameter |
 | $\lambda_\gamma$ | the photon's wavelength, $1/E_\gamma$ |
 | $\lambda_{m_e}$ | the Compton wavelength, $5.989\times10^{22}$ |
 | $L$ | the potential's scale, $a_0/Z$ for a Coulomb centre |

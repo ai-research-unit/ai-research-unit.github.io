@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 4, coordinate $\varepsilon=\lambda/(2\pi L)\to0$. The corner's chain runs from the density to the
+**The corner.** Corner 4, coordinate $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)\to0$. The corner's chain runs from the density to the
 cross section, and its middle link is this article's subject.
 
 **The term it exploits.** The bilinear's coupling to the target's field, summed over scatterings. The sum is a path

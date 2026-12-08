@@ -43,7 +43,7 @@ The surplus in the second row — eight generators, nine entries — is the inte
 ### 4. The accumulated phase is the corner's number
 
 $$
-\Phi=\frac{2\pi L}{\lambda_m}=\frac1\varepsilon
+\Phi=\frac{2\pi L}{\lambda_m}=\frac1\varepsilon_{\mathrm{ad}}
 =1.6\times10^{11}
 $$
 
@@ -88,7 +88,7 @@ loops, each term a diagram. The layer's series stops at the first term, for the 
 3. The strong sector's Wilson line is an $\mathrm{SU}(3)$ matrix because the gluons do not commute.
 4. The dimension count — one entry against nine — is the interaction the ray deleted.
 5. The accumulated phase is $2\pi L/\lambda_m=1.6\times10^{11}$ for the electron at $L=6.19\times10^{32}$, the
-   reciprocal of $\varepsilon$.
+   reciprocal of $\varepsilon_{\mathrm{ad}}$.
 
 ## One-Sentence Version
 

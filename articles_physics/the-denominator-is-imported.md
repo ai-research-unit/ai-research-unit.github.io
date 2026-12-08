@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The question.** The short-wavelength corner is the limit of a ratio, $\varepsilon=\bar\lambda_{C}/\lambda$: a
+**The question.** The short-wavelength corner is the limit of a ratio, $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$: a
 state's Compton wavelength against the length over which the background varies. A corner is only as good as its two
 halves. What are they in a case with no scalar, no mass and no scale of its own?
 
@@ -27,7 +27,7 @@ forty-six and is the weaker half of the statement.**
 
 **The scope.** Above $M_{\mathrm{VR}}$, on rows $1$ and $2$ only. The case is a truncation and not a value: nine rows
 are deleted, so every comparison with the parent owes the scalar sector as its error bar. No length is computed
-here, and no value of $\varepsilon$ is claimed.
+here, and no value of $\varepsilon_{\mathrm{ad}}$ is claimed.
 
 **Position.** The short-wavelength article, on the shelf *The Particles and the Lengths*, in *Biquaternion Universe
 Primordial Model No-Scalar*. Its companion among the nine is
@@ -36,19 +36,19 @@ these two corners as the ones that lose their own reference, and the other one l
 
 ## The Parameter, and the Two Symbols It Shares
 
-**The definition.** $\varepsilon=\bar\lambda_{C}/\lambda$, with $\bar\lambda_{C}$ a Compton wavelength and $\lambda$
-the wavelength of the background's variation. The corner is $\varepsilon\to0$. In the parent it applies to the
+**The definition.** $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$, with $\bar\lambda_{C}$ a Compton wavelength and $\lambda$
+the wavelength of the background's variation. The corner is $\varepsilon_{\mathrm{ad}}\to0$. In the parent it applies to the
 sixteen scalars, because the scalars are the only field with an intrinsic length; on them
-$\varepsilon=m/p=1/(\gamma\beta)$, so the adiabatic ratio and the velocity ratio are the same number.
+$\varepsilon_{\mathrm{ad}}=m/p=1/(\gamma\beta)$, so the adiabatic ratio and the velocity ratio are the same number.
 
-**A warning about the symbol.** The corpus uses $\varepsilon$ twice. The fermion row's weight is written
+**A warning about the symbol.** The corpus uses $\varepsilon_{\mathrm{ad}}$ twice. The fermion row's weight is written
 $i\sum_{\imath}\varepsilon_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}$, where $\varepsilon_{\imath}$ is a sign pattern on the
-four directions; this article's $\varepsilon$ is the adiabatic ratio and **not** that one. The two never meet in a
+four directions; this article's $\varepsilon_{\mathrm{ad}}$ is the adiabatic ratio and **not** that one. The two never meet in a
 formula, but they meet in a reader.
 
 | symbol | what it is | where it lives |
 | --- | --- | --- |
-| $\varepsilon=\bar\lambda_{C}/\lambda$ | the adiabatic ratio, this article's subject | the short-wavelength corner |
+| $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ | the adiabatic ratio, this article's subject | the short-wavelength corner |
 | $\varepsilon_{\imath}$ | the sign pattern in $i\sum_{\imath}\varepsilon_{\imath}iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}D_{\imath}$ | the fermion row's weight |
 | $\bar\lambda_{C}$ | a Compton wavelength, $1/(2\pi m)$ | absent here, no mass |
 | $\lambda$ | the background's variation length | imported here, no scale |
@@ -144,7 +144,7 @@ theory. That is why the corner fails twice and not once.
 
 **The derivative count.** The corner's error is a derivative count: the ratio of the amplitude's second derivative to
 the phase's gradient squared. It is small when the rays are well defined, and it needs no mass to be written. A reader
-could therefore object that $\varepsilon$ is not needed at all: the corner can be stated as a count of derivatives,
+could therefore object that $\varepsilon_{\mathrm{ad}}$ is not needed at all: the corner can be stated as a count of derivatives,
 and the count survives in the case.
 
 **The reply.** The count survives and orders nothing, because there is no slowly varying amplitude in the case to
@@ -152,7 +152,7 @@ expand. The vacuum is $A=0$, $\xi=0$; the plane waves are exact solutions with c
 varies on any scale. So the derivative count is available and its value is zero, in the sense that there is no term it
 could suppress.
 
-**What the ratio adds to the count.** It names the two lengths whose comparison the count presupposes. $\varepsilon$
+**What the ratio adds to the count.** It names the two lengths whose comparison the count presupposes. $\varepsilon_{\mathrm{ad}}$
 is that comparison made explicit, and it is the version a reader can attach to a physical situation: a state's
 wavelength against a background's. When both lengths are external, the count is still writable and the physics it
 would describe is not the case's.
@@ -160,7 +160,7 @@ would describe is not the case's.
 | bookkeeping | what it needs | available here |
 | --- | --- | --- |
 | the derivative count $\partial^{2}a/(\partial S)^{2}$ | an amplitude with a second derivative | writable, but no varying amplitude exists |
-| the ratio $\varepsilon=\bar\lambda_{C}/\lambda$ | two lengths | neither is the case's |
+| the ratio $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ | two lengths | neither is the case's |
 | the exact statement $k^{2}=0$ | nothing | yes, and it is the case's own |
 
 **Why the third row is the honest one.** The case's short-wavelength content is that its states are exactly
@@ -178,15 +178,15 @@ Compton wavelength at tree level, the numerator being generated only by the loop
 statement about a component count, and it leaves the denominator untouched: the parent's scale is still there.
 
 **This case's version.** Forty-six of forty-six have no Compton wavelength, and the case has no scale either. The
-first half is a count; the second is a structural absence. Together they say that $\varepsilon$ is a ratio of two
+first half is a count; the second is a structural absence. Together they say that $\varepsilon_{\mathrm{ad}}$ is a ratio of two
 external quantities, and a ratio of two external quantities is not an approximation of anything the case computes.
 
-**The test.** Ask what a measurement of $\varepsilon$ would measure. In the parent it would measure a ratio in
+**The test.** Ask what a measurement of $\varepsilon_{\mathrm{ad}}$ would measure. In the parent it would measure a ratio in
 which one side is a property of the scalar sector. Here it would measure the state's energy against an imported
 scale, and both numbers would have entered the case from outside. The corner's parameter is therefore a
 bookkeeping device for an external user, not a small parameter of the model.
 
-**What the claim is not.** It is not that the corner is destroyed. $\varepsilon$ is perfectly well defined once an
+**What the claim is not.** It is not that the corner is destroyed. $\varepsilon_{\mathrm{ad}}$ is perfectly well defined once an
 external scale is supplied, and an external user may use it. The claim is about the *import*: the case supplies
 neither half, so no statement about the case follows from the corner's smallness.
 
@@ -197,11 +197,11 @@ content of the corner is the statement that the state's own wavelength $1/E$ is 
 is a ratio of two lengths, and it is definable, small, and useful. What it is not is a statement about a Compton
 wavelength, because there is none.
 
-**The equivalent reading.** The same content can be written as $\varepsilon=E/\Lambda_{\mathrm{ext}}$ with
+**The equivalent reading.** The same content can be written as $\varepsilon_{\mathrm{ad}}=E/\Lambda_{\mathrm{ext}}$ with
 $\Lambda_{\mathrm{ext}}$ the imported scale. In that form the parameter is exactly what an external user means by
 "high energy compared with the cutoff", and it is the one form in which the case can state the corner at all.
 
-**Why the corner cannot order anything here.** An expansion in $\varepsilon$ orders a slowly varying amplitude
+**Why the corner cannot order anything here.** An expansion in $\varepsilon_{\mathrm{ad}}$ orders a slowly varying amplitude
 against a fast phase. The case has no slowly varying background to expand about: its vacuum is $A=0$, $\xi=0$, and
 the plane waves are exact solutions rather than approximations to a modulated wave. So the corner is definable and
 empty of case content at the same time, and the article's claim is precisely that combination.
@@ -213,7 +213,7 @@ have no argument left, and the corner's only remaining use is the external one d
 ## What This Article Adds
 
 The internal note's §4 states the corner's double failure in one paragraph. This article separates the two failures,
-prints the symbol table that keeps $\varepsilon$ apart from the fermion weight's $\varepsilon_{\imath}$, follows the
+prints the symbol table that keeps $\varepsilon_{\mathrm{ad}}$ apart from the fermion weight's $\varepsilon_{\imath}$, follows the
 parent's adiabatic ansatz into the case to show which of its two equations survives and which collapses, and lists
 every candidate denominator with its origin so that the import is visible rather than asserted. It also states the
 guard in the form the note requires: the corner is not destroyed, and the claim is about the import and not about a
@@ -223,7 +223,7 @@ breakdown.
 
 | symbol | meaning |
 | --- | --- |
-| $\varepsilon$ | the adiabatic ratio $\bar\lambda_{C}/\lambda$, this article's subject |
+| $\varepsilon_{\mathrm{ad}}$ | the adiabatic ratio $\bar\lambda_{C}/\lambda$, this article's subject |
 | $\varepsilon_{\imath}$ | the sign pattern of the fermion weight, not this article's subject |
 | $\bar\lambda_{C}$ | a Compton wavelength; absent, because every state is massless |
 | $\lambda$ | the background's variation length; imported here |

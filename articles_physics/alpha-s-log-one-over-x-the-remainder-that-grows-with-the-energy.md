@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 4, coordinate $\varepsilon=\lambda/(2\pi L)\to0$. In this corner a new large logarithm appears,
+**The corner.** Corner 4, coordinate $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)\to0$. In this corner a new large logarithm appears,
 $\ln(1/x)$, and the article's claim is that the one-loop coefficient multiplies it into a remainder that grows with the
 energy instead of shrinking.
 
@@ -166,7 +166,7 @@ is what grows.
 | $\ln(1/x)$ | the large logarithm, $9.21$ at $x=10^{-4}$ |
 | $\alpha_s$ | $0.1179$ at the $Z$ pole |
 | $N_c$ | $3$ |
-| $\varepsilon$ | the corner's resolution |
+| $\varepsilon_{\mathrm{ad}}$ | the corner's resolution |
 
 ## Further Reading
 

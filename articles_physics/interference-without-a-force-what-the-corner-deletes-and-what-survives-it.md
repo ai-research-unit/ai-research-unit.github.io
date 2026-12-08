@@ -27,7 +27,7 @@ $$
 \text{so the edge is in the apparatus}.\;}
 $$
 
-**The four parts.** (1) The corner is $\varepsilon\to0$; the coordinate is the carrier's length over the
+**The four parts.** (1) The corner is $\varepsilon_{\mathrm{ad}}\to0$; the coordinate is the carrier's length over the
 apparatus's. (2) The term it deletes is the cross term of the two-path intensity, in the region where the two tubes
 would have to diffract into each other. (3) The number it prints is the spacing at $L=6.19\times10^{32}$ and $d=6.19\times10^{31}$:
 $1.50\times10^{24}$ if the pattern is drawn with the Compton wavelength $2\pi\lambda_m$, and $7.42\times10^{26}$
@@ -36,7 +36,7 @@ the strict ray limit: the tubes are disjoint, the cross term is zero and the fri
 
 **Standing.** The carrier is the electron, with reduced wavelength $\lambda_m=1/(m_ec)=2.39\times10^{22}$
 and wavelength $\lambda=2\pi\lambda_m=1.50\times10^{23}$. The apparatus has length $L=6.19\times10^{32}$ and slit separation
-$d$. The corner's coordinate is $\varepsilon=\lambda_m/(2\pi L)=6.1\times10^{-12}$.
+$d$. The corner's coordinate is $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)=6.1\times10^{-12}$.
 
 ## Neighbouring Objects
 
@@ -70,9 +70,9 @@ $$
 
 the standard two-slit result. The $\lambda$ here is the wavelength of the pattern, which for a matter wave is the de
 Broglie wavelength $\lambda_{\mathrm{dB}}=2\pi\lambda_m/v$, not the reduced Compton wavelength $\lambda_m$ that
-defines $\varepsilon$. Written in the corner's own parameter, $\Delta x=2\pi\varepsilon/v\,L^{2}/d$: the corner's
+defines $\varepsilon_{\mathrm{ad}}$. Written in the corner's own parameter, $\Delta x=2\pi\varepsilon_{\mathrm{ad}}/v\,L^{2}/d$: the corner's
 length appears, but multiplied by the factor that converts a Compton length into a de Broglie one. The corner
-therefore does not print the spacing from $\varepsilon$ alone, and that is the point of the next paragraph.
+therefore does not print the spacing from $\varepsilon_{\mathrm{ad}}$ alone, and that is the point of the next paragraph.
 
 ## The Solutions
 
@@ -225,7 +225,7 @@ the other corners in the plan, and it is the reason this article belongs to the 
 
 | symbol | meaning |
 |---|---|
-| $\varepsilon$ | $\lambda_m/(2\pi L)$, the corner's coordinate |
+| $\varepsilon_{\mathrm{ad}}$ | $\lambda_m/(2\pi L)$, the corner's coordinate |
 | $\lambda_m$ | $1/(m_ec)$, the reduced wavelength |
 | $\lambda$ | $2\pi\lambda_m$, the wavelength |
 | $L,d$ | the apparatus's length and the slit separation |
@@ -237,7 +237,7 @@ the other corners in the plan, and it is the reason this article belongs to the 
 
 ## Further Reading
 
-- [The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon$ for a Packet](../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html). The remainder whose size this article compares with the fringe spacing.
+- [The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon_{\mathrm{ad}}$ for a Packet](../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html). The remainder whose size this article compares with the fringe spacing.
 - [The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix](../articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html). The phase difference the corner keeps.
 - [Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons](../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html). Why the optical case is outside.
 - [Wave–Particle Duality and the Count of Degrees of Freedom](../articles_physics/wave-particle-duality-and-the-count-of-degrees-of-freedom.html). The two-path content before the corner.

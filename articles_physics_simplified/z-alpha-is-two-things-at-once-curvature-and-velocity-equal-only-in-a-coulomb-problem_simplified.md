@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\varepsilon=\frac{|\nabla S|}{m_e}=Z\alpha\ \text{at}\ r=\frac{a_0}{Z},
+\varepsilon_{\mathrm{ad}}=\frac{|\nabla S|}{m_e}=Z\alpha\ \text{at}\ r=\frac{a_0}{Z},
 \qquad
 (Z\alpha)^{2}=5.3\times10^{-5}
 \;}
@@ -24,26 +24,26 @@ $Z\alpha$ is the Coulomb vertex strength, it is $v$ for the ground-state orbit, 
 ### 2. The action's gradient is the momentum
 
 For a stationary state $S=-Et+W(\mathbf x)$ and $\nabla W=\mathbf p$. The short-wavelength parameter is
-$\varepsilon(r)=p(r)/(m_e)$. In Coulomb, the virial theorem gives $p^{2}=m_eZ\alpha/(2\pi r)$, so
-$\varepsilon=\sqrt{Z\alpha\lambda_C/r}$. The gradient is local and state-dependent, while the coupling is
+$\varepsilon_{\mathrm{ad}}(r)=p(r)/(m_e)$. In Coulomb, the virial theorem gives $p^{2}=m_eZ\alpha/(2\pi r)$, so
+$\varepsilon_{\mathrm{ad}}=\sqrt{Z\alpha\lambda_C/r}$. The gradient is local and state-dependent, while the coupling is
 global and the same for every state: one is a function of position, the other a property of the vertex.
 
 ### 3. The Coulomb potential fixes the radius
 
-With $a_0=\lambda_C/(Z\alpha)$, the radius $r=a_0/Z$ gives $\varepsilon=Z\alpha$. The same radius gives
+With $a_0=\lambda_C/(Z\alpha)$, the radius $r=a_0/Z$ gives $\varepsilon_{\mathrm{ad}}=Z\alpha$. The same radius gives
 $v=Z\alpha$ from $m_ev^{2}/r=Z\alpha/(2\pi r^{2})$. The equality is the virial theorem plus the
 definition of $a_0$. The work is done by the virial theorem: for $V\propto r^{k}$ the momentum scales as
 $p^{2}\propto r^{k}$, and only $k=-1$ makes $p$ fall as $1/\sqrt{r}$ from $Z\alpha$ at the Bohr radius.
 
 ### 4. The coincidence is only at the ground state
 
-For level $n$ the radius is $n^{2}a_0/Z$, so $\varepsilon=Z\alpha/n$ while the coupling stays $Z\alpha$. The symbol has already split inside hydrogen. The corpus quotes the ground-state number.
+For level $n$ the radius is $n^{2}a_0/Z$, so $\varepsilon_{\mathrm{ad}}=Z\alpha/n$ while the coupling stays $Z\alpha$. The symbol has already split inside hydrogen. The corpus quotes the ground-state number.
 
 ### 5. Where the symbol fails
 
 At $Z=92$ the parameter is $0.67$ and the two readings still agree; what fails is the expansion that uses
 the agreement, so a high-$Z$ ion is where the coincidence survives and its use does not.
-| problem | coupling | $\varepsilon$ at the orbit | equal? |
+| problem | coupling | $\varepsilon_{\mathrm{ad}}$ at the orbit | equal? |
 |---|---|---|---|
 | Coulomb, $n=1$ | $Z\alpha$ | $Z\alpha$ | yes |
 | Coulomb, $n=2$ | $Z\alpha$ | $Z\alpha/2$ | no |

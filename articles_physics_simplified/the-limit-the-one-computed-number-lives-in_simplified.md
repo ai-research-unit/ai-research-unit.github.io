@@ -69,7 +69,7 @@ $\Xi_{0}=(\rho/2)\mathbb{1}$ commutes with all fifteen generators, so the vector
 
 ### 10. The error has a shape, if not a size
 
-A fluctuation of wavenumber $k$ compares $Zk^{2}\rho^{2}$ with $m^{2}\rho^{2}$, so the limit's error is $(k/m)^{2}=(2\pi\varepsilon)^{2}$ — the adiabatic ratio squared, times $4\pi^{2}$. The shape gives the domain: safe for $\lambda\gg\bar\lambda_C$, failed at $\lambda\sim\bar\lambda_C$. The size is unstated because neither $\lambda$ nor $\mu_\Xi$ is fixed.
+A fluctuation of wavenumber $k$ compares $Zk^{2}\rho^{2}$ with $m^{2}\rho^{2}$, so the limit's error is $(k/m)^{2}=(2\pi\varepsilon_{\mathrm{ad}})^{2}$ — the adiabatic ratio squared, times $4\pi^{2}$. The shape gives the domain: safe for $\lambda\gg\bar\lambda_C$, failed at $\lambda\sim\bar\lambda_C$. The size is unstated because neither $\lambda$ nor $\mu_\Xi$ is fixed.
 
 ### 11. Where the number is used
 
