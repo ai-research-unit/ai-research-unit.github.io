@@ -4697,3 +4697,110 @@ second and third passes; nothing this pass touched that class.
 **5. The deploy copy has not been rebuilt.** The build scripts are named `AI_do_not_build*.py`, which reads as an
 instruction, so this pass did not run them; the `.md` sources are ahead of the deploy folder for every page
 edited above.
+
+## The five constants, four of them — 2026-12-07, fifth pass at `607069a5d`
+
+The fourth pass left a named queue it had no instrument for: `k_B`, `epsilon_0`, `G`, `mu_0` and the bare `h`. This
+pass built the instrument, and the instrument changed the queue. What follows is what it measures, what it refuses to
+measure, and what it says the note has been getting wrong about its own state.
+
+### 1. The instrument, and the constant it refuses to count
+
+`articles_internal/migration_constants_scan.py` counts, inside math spans only, the symbols the sweep cannot see:
+`\hbar`, `k_B`, `\epsilon_0`, a `G` that is the gravitational constant, `\mu_0`, and `h`. It is a census: exit 0
+always, a hit is a question.
+
+Three readings, each named, are what make the number usable rather than decorative:
+
+- **`h` is printed and never counted.** In this corpus a bare `h` is the Higgs field (`h`, `h^3`, `h^4`,
+  `h\bar ff`, `hhVV` in the tree of cases), the binary entropy function (`h(|p_+ - p_-|)` in Maxwell's demon), and a
+  metric perturbation (`h_{ij}` in the linearised page), against one constant of action. 3 241 bare occurrences, and no
+  letter rule separates the three names from the fourth. This is section F's conclusion for `hN`/`hJ` reached again
+  from the other side. The value forms the corpus does print (`d^np/h^n`, `X/h`, `h/2\pi`) belong to the sweep's
+  `action` shape, which reads zero. The `\hbar` column reads **zero in scope**; the 744 occurrences the first
+  grep found are all in `audits/`, `archives/` and this note, which the sweep excludes by construction. The census
+  briefly reported them as corpus work before the scope filter was applied; that was the census lying, not the corpus.
+- **A notation row is counted apart from a factor.** `| $k_B$ | Boltzmann's constant |` is the page saying what the
+  letter is; it is not a factor of one to delete. The scan subtracts these and prints them as `declared` (24 sites at the end
+  of this pass). Without the subtraction the queue is larger than the work in it by exactly those rows, which is the
+  failure the instrument was built to fix.
+- **`k_{BC}` is not Boltzmann.** The clock-synchronisation page writes a subscripted rate `k_{BC}`; the first pattern
+  read `k_{B` and counted it. The pattern now requires the subscript to close. The page was right and the census was
+  wrong, and the census was corrected rather than the page.
+
+### 2. `k_B`: 191 work sites to 97, in two passes
+
+The authority (`physics-units-and-the-original-planck-units`) reads `c=G=h=k_B=\epsilon_0=1`, with `\mu_0` following
+from `\mu_0\epsilon_0=1/c_0^2`. So `k_B` is a factor of one, and the only question per site is whether the site is a
+factor.
+
+**The count, in two units, because the first reading was wrong.** Raw text occurrences of the letter in scope, the same
+`grep` on both trees and `migration-*` excluded: **846 → 355**. The instrument's math-span census, which is the number
+that means work: **191 → 97**. The 671 this pass first printed was the census over-counting with a `k_B` pattern that
+did not close the subscript and with no scope filter; it is recorded here because a number in this note was wrong
+before any page was touched, and a queue sized from it would have been three times too long.
+
+**Pass one, the product: 399 substitutions in 54 files.** `k_B\,T` and `k_BT` became `T`; `k_B\log` became `\log`. A
+product of one with the temperature is the temperature, and the number attached to it does not move, because a
+temperature in these units is an energy. The pairs with most of it are the demon, the electrodynamic thermodynamics,
+the photon gas and the Unruh pair.
+
+**Pass two, the bare factor: 66 work sites, each read before it was cut.** The rest of the 191 are notation rows and
+prose declarations, which are a read, and 66 factors in a denominator (`T=a/(4\pi^2 k_B)`, the Unruh and Hawking
+temperatures, `\mu^2/k_B` in Curie's law), a table cell (`W_{\rm erase}\ge k_BT H(D)`), or a Legendre transform
+(`S=k_B(A+\beta E)\to S=A+\beta E`). The census ends at 97 = 69 held + 28 declarations and prose.
+
+**Three prose claims had to change with the letters.** `the-photon-gas` said `k_B` "is written explicitly in every
+thermal factor"; the electrodynamic page said "the thermal weight uses `k_B` explicitly"; the Hawking page said "`k_B`
+is the Boltzmann constant". Each is now false as printed and each was reworded to state the constant is one. This is
+the class the note calls a claim about the constant rather than a factor, and it survives the letter.
+
+**Two pages are held, not converted.** `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time` and
+`landauers-principle-...` (69 sites, both twins) are the pages whose *subject* is that `k_B` is a scale. Section E
+specifies their rewrite — `k_B=1`, `c=1`, the period `1/(2\pi T)` carrying the physics — and the specification is not
+the state: the thermal-structure page still prints `\beta=1/(2\pi k_B T)` and `c\beta`, and its H1 still asks whether
+`k_B` is a scale of the same kind as `c`. Converting it means rewriting a thesis (the disanalogy is "algebra scale
+against state scale"), and that is the author's call, as with `the-darwin-lagrangian-...` and
+`electromagnetism-in-media-...`. Held with the reason, not marked exempt.
+
+**What the census reads now.**
+
+| symbol | sites | where |
+|---|---|---|
+| `k_B` | 97 | 69 in the two held pairs; 28 notation rows, prose, and `k_B=1` declarations |
+| `\epsilon_0` | 167 | the Coulomb, Debye and plasma family; untouched this pass |
+| `G` | 16 | untouched |
+| `\mu_0` | 12 | untouched |
+| `\hbar` | 0 in scope | 744 outside: audits, archives, this note |
+| `h` | 3 241 | a read, never a queue |
+
+### 3. What this pass found wrong in this note
+
+Each of these is verified against the tree, and each is the note describing itself inaccurately rather than the
+corpus:
+
+1. **Section E's `after` column is a target, not a state.** The thermal-structure page has not had the rewrite section
+   E specifies. Read the table as a specification and the note is right; read it as a record and it is wrong.
+2. **DEF_NAME's head of the queue is stale on the H1.** The forty-six page's H1 is already
+   `Why $v\to0$ Has Nothing to Slow Down`; what still carries `v-over-c` is the **slug and the file name**, not the
+   title. The defect is now a stale address, not a banned title.
+3. **No redirect mechanism exists in the tree.** The four unit-bearing slugs cannot be renamed "with the old address
+   resolving" as `§G` says, because there are no stub files anywhere (no `.html` with a refresh, and the site is built
+   from `.md`). Renaming the slugs is a build decision, and this pass did not take it.
+4. **"Exemptions: 0" is about markers, not about roles.** There are indeed no exemption marker strings in the corpus,
+   but the `c` census still classifies four files' 67 letters under role `exempt`. Both statements can be true; the
+   note should say which one it means.
+5. **The status block at the top of the note is the pre-conversion state.** `2232 / 0 / 0` is the sweep's shape gate,
+   which no `k_B` ever entered; it does not describe the letters.
+
+### 4. What remains
+
+1. **The two held pairs** (69 `k_B` sites, plus `c`): a thesis rewrite, author's call.
+2. **`\epsilon_0`, 167 sites**, chiefly `debye-screening-...` (20), `maxwells-equations-in-the-biquaternionic-formulation`
+   (18), `the-plasma-frequency-...` (14), `ampere-without-maxwells-addition-...` (13). The Deliberate-SI asides on the
+   Maxwell page mean each site needs the same reading, not a product rule.
+3. **`G`, 16 sites; `\mu_0`, 12.** Both are quantities the corpus uses in formulas rather than names, so a product rule
+   should fit `G` where it multiplies a mass; count first.
+4. **Four stale slugs** (`forty-six-...`, `the-darwin-lagrangian-...`, both twins), pending a stub mechanism.
+5. **The `c` census** as the fourth pass left it: 711 open files, 1 435 work sites; 140 medium files, 3 612 sites.
+6. **Deploy**: unchanged; the `.md` sources are ahead of the built pages.
