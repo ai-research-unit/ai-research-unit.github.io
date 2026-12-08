@@ -5,7 +5,7 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Claim.** The density is Maxwell plus the minimally coupled Dirac term plus an optional scalar, with one charge $ϙ$ in the derivative, the current and the vertex; the action is its four-volume integral, $S=\frac1c\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, the object varied, exponentiated and continued.
+**Claim.** The density is Maxwell plus the minimally coupled Dirac term plus an optional scalar, with one charge $ϙ$ in the derivative, the current and the vertex; the action is its four-volume integral, $S=\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, the object varied, exponentiated and continued.
 
 ## The Load-Bearing Ideas
 
@@ -55,7 +55,7 @@ The first is kept; the second is omitted as a total derivative, whose integral i
 ### 5. The action, minimal coupling, and the one charge
 
 $$
-S=\int\mathrm d^{4}r\,\mathcal L_{\mathrm{em}}=\frac1c\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}},
+S=\int\mathrm d^{4}r\,\mathcal L_{\mathrm{em}}=\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}},
 $$
 with $\theta=2\pi S$ dimensionless; the $\theta$ term is a surface term at every order. Minimal coupling is forced: under $\psi_f\mapsto e^{2\pi iQ_f\Lambda}\psi_f$ the kinetic term shifts by $\partial_\mu\Lambda$, and exactly one shift cancels it,
 $$

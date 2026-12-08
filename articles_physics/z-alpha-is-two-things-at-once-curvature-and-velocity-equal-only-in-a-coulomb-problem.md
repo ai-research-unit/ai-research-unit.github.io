@@ -138,7 +138,7 @@ anywhere except near the turning point. The corner is local and the coupling is 
 Only the first row has the coincidence, and the corpus quotes the first row's number.
 
 **Where the two readings visibly part.** In a hydrogen-like uranium ion the charge is $92$ and $Z\alpha=0.67$. The
-two readings still agree, because the agreement is kinematical: the orbit's velocity is $0.67c$ and the vertex
+two readings still agree, because the agreement is kinematical: the orbit's velocity is $0.67$ and the vertex
 strength is $0.67$. What fails is the expansion that uses the agreement. At $Z=92$ the parameter is not small, the
 non-relativistic series is worthless, and the exact Dirac solution is the only honest description. The coincidence
 therefore survives where its use fails, which is the clearest sign that the coincidence is a property of the Coulomb

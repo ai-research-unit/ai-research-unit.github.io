@@ -49,7 +49,7 @@ A stored muon precesses at the anomalous rate $a_\mu eB/m_\mu$, and the frequenc
 
 ### 6. The velocity coincidence
 
-On a massive carrier $\lambda=2\pi/(\gamma mv)$, so $\varepsilon=1/(pL)=(\lambda_{m_e}/(2\pi L))\,c/(\gamma v)=Z\alpha\,c/(\gamma v)$ for a Coulomb centre. At $\gamma=1$ the eikonal parameter exceeds $Z\alpha$; it falls below only as $\gamma v$ exceeds $c$. The short-wavelength parameter is therefore a velocity parameter, and on a massless carrier the two collapse into $v=c$.
+On a massive carrier $\lambda=2\pi/(\gamma mv)$, so $\varepsilon=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\gamma v)=Z\alpha\,1/(\gamma v)$ for a Coulomb centre. At $\gamma=1$ the eikonal parameter exceeds $Z\alpha$; it falls below only as $\gamma v$ exceeds $c$. The short-wavelength parameter is therefore a velocity parameter, and on a massless carrier the two collapse into $v=1$.
 
 ### 7. The spin's place in the corner
 
@@ -82,7 +82,7 @@ At $\gamma=1$ the small-wavelength parameter equals $v$, so the eikonal's expans
 2. A massless carrier has helicity ratio exactly one; a massive carrier with $g=2$ has the same ratio in its rest frame.
 3. The coincidence of the two ratios holds exactly at $g=2$ and is the Dirac equation's minimal structure.
 4. One loop breaks it by $g-2=\alpha/\pi=2.32\times10^{-3}$, i.e. $a_e=1.1614\times10^{-3}$ of a turn per turn.
-5. The breaking is the anomaly, its measurement the stored-muon precession, and the corner's short-wavelength parameter is on a massive carrier a velocity parameter, $\varepsilon=Z\alpha\,c/(\gamma v)$.
+5. The breaking is the anomaly, its measurement the stored-muon precession, and the corner's short-wavelength parameter is on a massive carrier a velocity parameter, $\varepsilon=Z\alpha\,1/(\gamma v)$.
 
 ## One-Sentence Version
 

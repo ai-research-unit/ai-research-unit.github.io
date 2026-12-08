@@ -70,7 +70,7 @@ The one-loop photon self-energy is the fermion bubble,
 
 $$
 \Pi_{\mu\nu}(k)=-ϙ^{2}\int\!\frac{\mathrm d^{4}p}{(2\pi)^{4}}\;
-\frac{\mathrm{tr}\bigl[\gamma_\mu S(p)\gamma_\nu S(p-k)\bigr]}{},
+\mathrm{tr}\bigl[\gamma_\mu S(p)\gamma_\nu S(p-k)\bigr],
 $$
 
 and the trace leaves a transverse tensor times a scalar integral.

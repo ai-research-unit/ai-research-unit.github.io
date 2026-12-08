@@ -21,6 +21,8 @@ Shapes it reads:
  10  mixed        a row or display holding both a Planck number and an SI one
  11  markup       a `$` parity break in prose, or an inline `$$`: the page
                   prints its own LaTeX, so no unit count can call it migrated
+ 12  empty        a `\\frac` with an empty numerator or denominator, left by a
+                  substitution that deleted the constant and kept the fraction
 
 What it cannot see, and the reader must: a column headed "length in metres"
 whose cells are already numbers, a quantity whose dimension is named nowhere, a
@@ -296,7 +298,7 @@ def sweep(path):
     counts = {k: 0 for k in
               ("token", "bare", "hybrid", "word", "header", "symbol",
                "quotient", "hbar", "action", "mixed", "angle",
-               "markup")}
+               "markup", "empty")}
 
     def add(line, shape, excerpt, hard=True):
         hits.append((line, shape, excerpt.strip()[:160], hard))
@@ -502,6 +504,34 @@ def sweep(path):
         if len(re.findall(r"(?<!\\)\$", prose)) % 2:
             add(i, "markup", "odd $ in prose | " + s)
 
+    # 12. a fraction an edit emptied: `\frac{X}{}` or `\frac{}{X}`.  A
+    #     constant deleted from a numerator or a denominator leaves the
+    #     fraction, and the page then prints a formula with a hole in it.
+    for s, e, kind in spans:
+        for m in re.finditer(r"\\[dt]?frac", text[s:e]):
+            off = s + m.start()
+            i = s + m.end()
+            groups, ok = [], True
+            for _ in range(2):
+                while i < e and text[i] in " \t\n":
+                    i += 1
+                if i >= e or text[i] != "{":
+                    ok = False
+                    break
+                depth, start = 0, i + 1
+                while i < e:
+                    if text[i] == "{":
+                        depth += 1
+                    elif text[i] == "}":
+                        depth -= 1
+                        if depth == 0:
+                            break
+                    i += 1
+                groups.append(text[start:i])
+                i += 1
+            if ok and len(groups) == 2 and (not groups[0].strip() or not groups[1].strip()):
+                add(line_of(text, off), "empty", text[off:i])
+
     # 9. the convention sentence
     present = text.count(SENTENCE)
     # Only a real unit, or a number already written in Planck units, calls for
@@ -538,7 +568,7 @@ def report(r, strict=False):
     c = r["counts"]
     print(f"   [token {c['token']}  bare {c['bare']}  hybrid {c['hybrid']}  "
           f"word {c['word']}  header {c['header']}  symbol {c['symbol']}  "
-          f"quotient {c['quotient']}  hbar {c['hbar']}  action {c['action']}  mixed {c['mixed']}  angle {c['angle']}]")
+          f"quotient {c['quotient']}  hbar {c['hbar']}  action {c['action']}  mixed {c['mixed']}  angle {c['angle']}  empty {c['empty']}]")
     state = r["sentence"]
     bad_sentence = (r["needs"] and state != "once")
     print(f"   sentence: {state}" + ("  NEEDED HERE" if bad_sentence else ""))

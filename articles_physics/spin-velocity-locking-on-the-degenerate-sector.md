@@ -150,7 +150,7 @@ $$
 
 Checked on three sector elements. At $\theta_{\mathrm{axr}}=0.5$ the spin is $(0.4794,0,0.8776)$ and $\vec u_s\cdot\vec u_v=+0.479426$; at $\pi/2$ it is $(1,0,0)$ and $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ and $+0.909297$. The values are $\sin\theta_{\mathrm{axr}}$ in each case.
 
-**So the sector's fully helical state is at $\gamma=3$ and not at the speed of light.** At $\theta_{\mathrm{axr}}=\pi/2$ the spin is entirely along the motion and the speed is $0.9428c$. That is the article's sharpest physical statement: on this sector the maximum helicity is attained at a definite subluminal speed, because higher speeds belong to larger spin angles whose spin is turning back out of alignment.
+**So the sector's fully helical state is at $\gamma=3$ and not at the speed of light.** At $\theta_{\mathrm{axr}}=\pi/2$ the spin is entirely along the motion and the speed is $0.9428$. That is the article's sharpest physical statement: on this sector the maximum helicity is attained at a definite subluminal speed, because higher speeds belong to larger spin angles whose spin is turning back out of alignment.
 
 The general configuration has the same structure with a different projection. Without $\vec e_z\perp\vec u_{\mathrm r}$ the helicity is $\cos\theta_{\mathrm{axr}}(\vec e_z\cdot\vec u_v)+\sin\theta_{\mathrm{axr}}((\vec u_{\mathrm r}\times\vec e_z)\cdot\vec u_v)$, so the two terms are weighted by the frame's orientation and the maximum is not attained at $\pi/2$. The lock on the speed is unaffected, because it does not involve the declared axis.
 
@@ -158,7 +158,7 @@ The general configuration has the same structure with a different projection. Wi
 
 **At a spin angle of a half turn the constraint has no finite solution.** The identity reads $\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\pm1$, and at $\theta_{\mathrm{axr}}=\pi$ the second factor is zero while the first is at least one, so no rapidity satisfies it.
 
-The failure is a divergence and not a jump. As the spin angle approaches $\pi$, the rapidity grows without bound and the velocity tends to $c$. Checked directly on $B^{2}$: at $\theta_{\mathrm{axr}}=\pi$ and $\vec u_{\mathrm r}\perp\vec u_{\mathrm b}$, the value is $+1$ at $\theta_{\mathrm{rpd}}=2$, $+1$ at $8$ and $+1$ at $20$ — the element moves further and further from the sector as the rapidity grows, and $B^{2}$ stays at the value $1-c_b^{2}c_a^{2}=1$ that the theorem predicts.
+The failure is a divergence and not a jump. As the spin angle approaches $\pi$, the rapidity grows without bound and the velocity tends to $1$. Checked directly on $B^{2}$: at $\theta_{\mathrm{axr}}=\pi$ and $\vec u_{\mathrm r}\perp\vec u_{\mathrm b}$, the value is $+1$ at $\theta_{\mathrm{rpd}}=2$, $+1$ at $8$ and $+1$ at $20$ — the element moves further and further from the sector as the rapidity grows, and $B^{2}$ stays at the value $1-c_b^{2}c_a^{2}=1$ that the theorem predicts.
 
 The limit is null in the motion and not in the element. The norm of the element is $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ for every rapidity, so the element stays an invertible element at the antipode's approach: it is the *velocity* that becomes null, not the field. That distinction matters for the reading, because it says that the sector's far end is a massless limit of the motion at a fixed element and not a massless element.
 
@@ -189,7 +189,7 @@ The lock is a constraint on the state and not a dynamics. It reduces the number 
 
 Established. The closed form of $B^{2}/(\varrho^{2}e^{2i\theta_{\mathrm{pha}}})$, checked on six configurations. The theorem that $\Sigma_{10}$ is exactly the orthogonal locus with $c_b^{2}c_a^{2}=1$, proved from that form. The dimension count of six. The kinematic table, checked against the word at three spin angles. The absence of a finite rapidity at the antipode, checked at three rapidities. The helicity formula in the aligned configuration, checked at three angles.
 
-Interpretation. That the sector is a fluid with one internal angle. That the fully helical state's speed of $0.9428c$ is a property of the sector rather than an artefact of the coordinates. It is not a prediction, because no solution of the Dirac equation is known to lie on the sector. That the antipode's null velocity is the chart's degeneracy rather than a massless particle. Each is argued here and none is proved.
+Interpretation. That the sector is a fluid with one internal angle. That the fully helical state's speed of $0.9428$ is a property of the sector rather than an artefact of the coordinates. It is not a prediction, because no solution of the Dirac equation is known to lie on the sector. That the antipode's null velocity is the chart's degeneracy rather than a massless particle. Each is argued here and none is proved.
 
 **Not claimed.** It is not claimed that any solution of the Dirac equation lies on the sector; the corpus has not constructed one. It is not claimed that the sector is stable or reachable. It is not claimed that the helicity statement is frame independent; it is stated in the aligned configuration and the general formula is given.
 
@@ -199,7 +199,7 @@ On the spectrally degenerate sector $B^{2}=0$ with $N\neq0$ the two frames' axes
 
 The Lorentz factor is $2\sec^{2}(\theta_{\mathrm{axr}}/2)-1$, so the speed is a function of the spin angle: rest at zero, $\gamma=3$ at a quarter turn, $\gamma=7$ at a third of a turn, and the speed of light at a half turn, where no finite rapidity solves the identity.
 
-In the aligned configuration the spin's component along the motion is $\sin\theta_{\mathrm{axr}}$, so the fully helical state sits at $\gamma=3$ and $0.9428c$, and the maximally transverse states sit at the two ends.
+In the aligned configuration the spin's component along the motion is $\sin\theta_{\mathrm{axr}}$, so the fully helical state sits at $\gamma=3$ and $0.9428$, and the maximally transverse states sit at the two ends.
 
 The lock is a constraint on the state and not a dynamics: it ties the velocity's gradient to the spin's and leaves the spin's transport equation open.
 

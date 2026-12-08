@@ -78,7 +78,7 @@ The algebra contains no $\frac{1}{2\pi}$, and the argument is three rows long.
 
 | Where $\frac{1}{2\pi}$ appears | With the algebra's numbers | What a limit on it does |
 |---|---|---|
-| the mass term | $\nu_m=mc$, $\;-\langle\tilde\Upsilon_\Phi\rangle_\natural=4\pi^2\nu_m^2$ | $\nu_m\to\infty$: the mass term diverges |
+| the mass term | $\nu_m=m$, $\;-\langle\tilde\Upsilon_\Phi\rangle_\natural=4\pi^2\nu_m^2$ | $\nu_m\to\infty$: the mass term diverges |
 | the phase | $S_{\tilde\Xi}=\mathrm{Sc}(\tilde\Upsilon_\Phi\tilde R_\Phi^{\natural})$ | a pure number; nothing left to move |
 | the bracket | $[x,p]=i\frac{1}{2\pi}$ | it vanishes, giving the Poisson bracket |
 
@@ -100,7 +100,7 @@ The limit is not the approximation. The limit says which equations survive as $\
 
 The approximation needs a domain and the limit does not, because the truncated equation holds on a region of a solution and never on the whole solution: the ratio $\epsilon^{2}\lvert x^{2}/4\sigma^{2}-\tfrac12\rvert$ reaches one at $x\simeq2\sigma/\epsilon$ for every $\epsilon$.
 
-And the classicality length is $\epsilon$'s, not the mass length's. The corpus is explicit: $\delta=\epsilon\lvert\vec p\rvert/(mc)<\epsilon$, so the limit implies the one-particle window and the window does not imply the limit. The two lengths differ by $1/(\gamma\beta)$, which is $99.995$ at the working point — so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $9.53\times10^{21}$ where the corpus puts it at $9.53\times10^{23}$.
+And the classicality length is $\epsilon$'s, not the mass length's. The corpus is explicit: $\delta=\epsilon\lvert\vec p\rvert/(m)<\epsilon$, so the limit implies the one-particle window and the window does not imply the limit. The two lengths differ by $1/(\gamma\beta)$, which is $99.995$ at the working point — so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $9.53\times10^{21}$ where the corpus puts it at $9.53\times10^{23}$.
 
 The consequence for the lattice is exact and worth writing plainly: this section's coordinate is named for the constant sent to zero, but the category's operation is $\epsilon\to0$. The name is the coordinate; the operation is the corpus's realization of it. An article that names the constant is using the section's name, and one that writes $\epsilon\to0$ is naming what was computed; the corpus writes the operation.
 
@@ -235,7 +235,7 @@ Of the constants, $c$ is derived from the multiplicativity of the norm, $m$ is a
 | Case $2$ | the corner with $\varepsilon_{\mathrm{cls}}\to0$ alone; this category |
 | $\epsilon=1/(2\pi\nu_\Phi L)$ | the amplitude's inverse variation length; the corpus's truncation |
 | $L$ | the length over which the amplitude varies; supplied by the problem |
-| $\nu_m=mc$ | the mass wavenumber, the algebra's own number where a parameter count expects $\frac{1}{2\pi}$ |
+| $\nu_m=m$ | the mass wavenumber, the algebra's own number where a parameter count expects $\frac{1}{2\pi}$ |
 | $\mathcal L^{(4)}$ | the census; the whole of this category, at tree value |
 | $\mathcal L_n$ | a loop correction; a coefficient and not a row |
 | $49\to49$ | the row ledger's non-move |

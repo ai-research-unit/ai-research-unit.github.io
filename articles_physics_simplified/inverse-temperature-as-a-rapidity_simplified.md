@@ -1,5 +1,9 @@
 # __Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound (simplified)__
 
+<!-- migration: name — the letter $c$ in this article is the name of the bound at infinity: `v\to c`
+names the same unreachable point as `T\to0`, and no display uses $c$ as a factor. Read at the ninth pass;
+no site is work. -->
+
 ----> <a href="../articles_physics/inverse-temperature-as-a-rapidity.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

@@ -81,7 +81,7 @@ $$
 which is the Minkowski inner product of the two four-momenta in the $i r'_t$ convention, with real time components $E_a$. In particular, for the four-velocities,
 
 $$
-\frac{\langle \tilde{V}_{\Phi,1}, \tilde{V}_{\Phi,2}\rangle}{} = -\gamma_1\gamma_2\left(1 - \vec v_1\cdot\vec v_2\right).
+\langle \tilde{V}_{\Phi,1}, \tilde{V}_{\Phi,2}\rangle = -\gamma_1\gamma_2\left(1 - \vec v_1\cdot\vec v_2\right).
 $$
 
 The pairing is invariant under rotor conjugation. Indeed $\langle\tilde Q,\tilde Q\rangle_{\natural}$ is invariant, and $\langle\cdot,\cdot\rangle$ is the polarization of $\langle\cdot,\cdot\rangle_{\natural}$; since rotor conjugation is linear on $\mathbb{B}_{\Phi}$, the invariance of the quadratic form implies the invariance of its polarization.
@@ -260,7 +260,7 @@ is the corresponding Lorentz factor. The four-vector lies in $\mathbb{B}_{\Phi}$
 Because the pairing is invariant under rotor conjugation, the relative Lorentz factor can be read off directly from the two four-velocities without performing the boost:
 
 $$
-\gamma_{\rm rel} = -\frac{\langle \tilde{V}_{\Phi,1}, \tilde{V}_{\Phi,2}\rangle}{}
+\gamma_{\rm rel} = -\langle \tilde{V}_{\Phi,1}, \tilde{V}_{\Phi,2}\rangle
 = \gamma_1\gamma_2\left(1 - \vec v_1\cdot\vec v_2\right).
 $$
 

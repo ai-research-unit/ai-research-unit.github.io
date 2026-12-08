@@ -42,7 +42,8 @@ SUSPECT = [
     # backslash after \pi is the idiom, not a defect.
     (re.compile(r"\\pi(?=[a-zA-Z])"), "a letter glued to \\pi: check the multiplication"),
     (re.compile(r"\^\{\}\^|\^\^"), "double superscript"),
-    (re.compile(r"\\frac\{[^{}]*\}\{\s*\}"), "empty denominator"),
+    (re.compile(r"\\frac\{(?:[^{}]|\{[^{}]*\})*\}\{\s*\}"), "empty denominator"),
+    (re.compile(r"\\frac\{\s*\}\{(?:[^{}]|\{[^{}]*\})*\}"), "empty numerator"),
 ]
 
 

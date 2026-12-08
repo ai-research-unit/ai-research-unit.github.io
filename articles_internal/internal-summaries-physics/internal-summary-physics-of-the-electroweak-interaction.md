@@ -257,7 +257,7 @@ $$
 
 $$
 \tfrac14\sum_{{\imath},{\jmath},\rho,\sigma}\epsilon_{{\imath}{\jmath}\rho\sigma}F_{{\imath}{\jmath}}F_{\rho\sigma}
-=\frac{2i}{c}\,I_2\quad(\text{Lorentzian}),\qquad I_2=\vec E\cdot\vec B .
+=2i\,I_2\quad(\text{Lorentzian}),\qquad I_2=\vec E\cdot\vec B .
 $$
 
 **The non-trivial claim.** The coefficient is **transcribed, not computed from an algebra trace**. The reason is structural and worth memorising: the four-index symbol needs four independent directions a trace can see, and in the algebra the product of four distinct units is $\pm e_t$ or $\pm\vec e_k$ and never a multiple of the pseudoscalar $\omega$, so the chirality-weighted trace is blind to it. What the algebra does supply is the *identity* of the insertion — the axial rotation is the pseudoscalar, and $\omega^2=-e_t$ is the statement that the orientation is a square root of minus the identity — and the null-cone structure, where the left action on the six bivector components has rank four and a two-dimensional kernel on the null cone with $f^2=0$ throughout ($5$ null wave vectors, residual below $2\times10^{-14}$).

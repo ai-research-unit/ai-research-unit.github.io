@@ -60,7 +60,7 @@ The derived algebra is six-dimensional and non-compact, and the compact factor i
 **The abelian topological density, as the imaginary part of the norm.** In the Maxwell sector the Pontryagin density is the framework's own invariant up to a constant:
 
 $$
-\sum_{{\imath},{\jmath}}F_{{\imath}{\jmath}}\star F_{{\imath}{\jmath}}=\frac{4i}{c}\,I_2\ \ (\text{Lorentzian}),\qquad
+\sum_{{\imath},{\jmath}}F_{{\imath}{\jmath}}\star F_{{\imath}{\jmath}}=4i\,I_2\ \ (\text{Lorentzian}),\qquad
 \sum_{{\imath},{\jmath}}F_{{\imath}{\jmath}}\star F_{{\imath}{\jmath}}=4\,I_2\ \ (\text{Euclidean}),\qquad I_2=\vec E\cdot\vec B .
 $$
 

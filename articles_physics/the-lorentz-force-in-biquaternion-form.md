@@ -344,7 +344,7 @@ Three consequences follow at once.
 **Orthogonality.** Differentiating the mass shell, $\frac{d}{d\tau}(\tilde{P}_{\Phi}\tilde{P}_{\Phi}^{\natural}) = \tilde{\mathcal F}_{\Phi,\mathrm{frc}}\tilde{P}_{\Phi}^{\natural} + \tilde{P}_{\Phi}\tilde{\mathcal F}_{\Phi,\mathrm{frc}}^{\natural} = 0$. In components this is the familiar $\sum_{\imath} F_{\mathrm{lor},\imath} P_{\imath} = 0$, which for the Lorentz force reads
 
 $$
-\left(i\frac{\gamma P_{\text{mech}}}{c}\right)\left(i\gamma mc\right) + \left(\gamma\vec f\right)\cdot\left(\gamma m\vec v\right)
+\left(i\gamma P_{\text{mech}}\right)\left(i\gamma m\right) + \left(\gamma\vec f\right)\cdot\left(\gamma m\vec v\right)
 = -\gamma^2 m\,P_{\text{mech}} + \gamma^2 m\left(\vec f\cdot\vec v\right) = 0,
 $$
 

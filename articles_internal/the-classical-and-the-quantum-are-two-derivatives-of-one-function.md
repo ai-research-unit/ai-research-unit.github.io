@@ -2,7 +2,11 @@
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**The result, in one sentence.** The log-determinant of the product of the field's exponential and the fluctuation operator splits into two pieces, exactly, at every order: the trace of the field's log, and the log-determinant of the fluctuation operator. One is the classical description, the other the quantum one, and nothing is lost or approximated in the split. The equation is Section 5; the four sections before it are the objects it is written in.
+**The claim, stated so it can be refused.** The path integral weight of this corpus's action factorises into an element-valued factor and a fluctuation determinant, $\ln\det(\tilde\Xi D)=\ln\langle\tilde\Xi\rangle_{\natural}+\ln\det D$. **Where that factorisation holds**, the classical and the quantum descriptions are two readings of one identity rather than two terms of an expansion.
+
+**The algebra is elementary and is not the point.** $\det(AB)=\det A\det B$ and $\det e^{X}=e^{\operatorname{tr}X}$ are textbook; composing them is two lines. **What is not textbook is where they apply.** The factorisation holds for the scalar sector, because the free density is built from the field's norm, and for the gauge sector with a ghost factor. It fails for gravity, where the variation is joint and the second variation carries a nonzero off-diagonal block, and it fails for spin-1/2, where the field is a module rather than an element and the bilinear is rank one. **Two of four sectors defeat it.** That table, in Section 2, is the content; the identity is the language it is written in.
+
+**What the note does not do.** It does not compute the saddle, does not integrate, and does not check that the saddle weight equals $\ln\langle\tilde\Xi\rangle_{\natural}$ on shell. It establishes an identity and delimits its use. A reader who wants a calculation will not find one here.
 
 **What this note is.** The corpus describes one system twice. Once it says where the field sits, once it says what the fluctuations about that position do. The two accounts are conventionally called the classical and the quantum, and are conventionally presented as two terms of an expansion: a leading weight and a correction. **At the level of the free layer they are not that.** They are the two derivatives of a single function, taken in two directions, and the reason they do not mix is that there is no term in which they could. **What the note does not claim** is that the two descriptions are the terms of the loop expansion, or that the mainstream's classical object has been rederived; Section 1 states the departure in a table and says what it costs.
 
@@ -132,7 +136,7 @@ With the value complex, $\Xi_t$, the density is the sum of the two real densitie
 
 ### The families of action in the corpus, and what each costs
 
-**There is not one action in this corpus but four kinds, and the density below is one of them.** The boxed equation of Section 5 will be applied to each, so it is worth saying at the outset what changes from one to the next.
+**There is not one action in this corpus but four kinds, and then a field that is not an element at all.** The boxed equation of Section 5 will be applied to each, so it is worth saying at the outset what changes from one to the next.
 
 | family | the field variable | what the second variation becomes | does the reading of Section 5 apply |
 |---|---|---|---|
@@ -140,6 +144,9 @@ With the value complex, $\Xi_t$, the density is the sum of the two real densitie
 | primordial | one field on the algebra | one operator, block by block | yes where a saddle exists; the massless-scalar case has none |
 | standard model | a multiplet | a block matrix, degenerate before gauge-fixing | per block, with one factor more than the boxed equation shows |
 | coupled with gravitation | the metric and the field | a coupled block matrix, off-diagonal block nonzero | no: there is no single product and no saddle |
+| spin-1/2 | a spinor, an element of the two-dimensional module | an operator on module times spacetime | no: a module element has no trace and no determinant |
+
+**The last row is not a fifth family but a different kind of object.** A spinor is a vector the algebra acts on, not an element of it; the only element one can build from it is the bilinear $\xi\xi^{\dagger}$, which is rank one, so $\ln\langle\xi\xi^{\dagger}\rangle_{\natural}=-\infty$ and the norm reading of Section 5 has nothing to act on. **The additivity survives one level up**, in the block determinant over the species, with the Grassmann sign for the fermion and its own phase; what does not survive is the reading of the fermion's factor as a norm.
 
 **The first two are the case this note is written for.** In them the field is a single algebra element, the saddle is one configuration, and the second variation is an operator of the kind Section 3 defines.
 
@@ -255,7 +262,9 @@ $$
 \boxed{\;\mathrm{Ld}\bigl(e^{\tilde\Sigma}D\bigr)=\underbrace{\operatorname{tr}\tilde\Sigma}_{\text{classical}}+\underbrace{\ln\det D}_{\text{quantum}}\;}
 $$
 
-The left side is one number: the log-determinant of one operator. The right side is two numbers, and they are the two descriptions. The equality is exact, holds at every order, and needs no expansion parameter.
+The left side is one number: the log-determinant of one operator. The right side is two numbers. The equality is multiplicativity of the determinant followed by the logarithm of a product of two nonzero numbers, and it is exact in the only sense available to an identity: it is an equality, so there is nothing to approximate and no order at which it could fail. **Written on the element it reads $\ln\langle\tilde\Xi D\rangle_{\natural}=\ln\langle\tilde\Xi\rangle_{\natural}+\ln\det D$, which is the same line with the field read before an image is chosen.**
+
+**That the right side is "the two descriptions" is a decision, not a deduction.** The identity is symmetric in its two factors and cannot say which is classical. Section 5's closing subsection states the three separate claims that sentence needs, and it states which of them is elementary.
 
 **The three objects, named once.**
 
@@ -289,7 +298,7 @@ $$
 \frac{\partial^{2}}{\partial A\,\partial B}\,\mathrm{Ld}(AB)=0
 $$
 
-identically, in every dimension, for every pair. **The two descriptions do not mix because a separated sum has no mixed partial**, not because a cross term is small.
+identically, in every dimension, for every pair. **The two descriptions do not mix because a separated sum has no mixed partial**, not because a cross term is small. This is the second derivative of a sum and it is not evidence of anything beyond that; its use is to say what fails when the factors are coupled, which Section 2 of the second note does.
 
 **The shortest way to write it: the log-determinant of a product of two exponentials is the sum of the two exponents' traces**, $\mathrm{Ld}(e^{\tilde\Sigma}e^{\ln D})=\operatorname{tr}\tilde\Sigma+\operatorname{tr}\ln D$, which is the boxed line with both factors put in the same form. It is the same statement and it is worth having because it shows that the split needs no determinant identity beyond I3: two exponentials multiply, and one logarithm turns the product into a sum.
 

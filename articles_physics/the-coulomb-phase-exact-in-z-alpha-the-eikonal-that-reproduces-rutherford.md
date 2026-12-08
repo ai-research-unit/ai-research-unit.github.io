@@ -50,9 +50,9 @@ straight ray at impact parameter $b$.
 $\int_{-\infty}^{\infty}\mathrm dz/\sqrt{b^{2}+z^{2}}=2\ln(2L/b)$ with $L$ an infrared cutoff, so
 $\chi(b)=2\eta\ln(b_0/b)$ with $\eta=Z\alpha/v$ — the $1/v$ is the definition's prefactor — up to an additive
 constant. The logarithm is the Coulomb potential's: a $1/r$ potential has no scale, so its integral can only be
-logarithmic. For the corner's carrier $v\to c$ and $\eta\to Z\alpha$, which is the value quoted in the box; the
+logarithmic. For the corner's carrier $v\to1$ and $\eta\to Z\alpha$, which is the value quoted in the box; the
 $1/v$ is kept because it is the same ratio the short-wavelength parameter carries,
-$\varepsilon=Z\alpha c/(\gamma v)$.
+$\varepsilon=Z\alpha/(\gamma v)$.
 
 **Why only $1/r$.** The phase's Fourier transform is a power, $(b_0/b)^{4i\eta}\to q^{-2-4i\eta}$, only because
 the phase is a single logarithm of $b$. A screened or a Yukawa potential has a phase that is not a pure logarithm,
@@ -200,7 +200,7 @@ two paths, and the fringes' displacement is the measured $\eta$. The measurement
 and it is why the article treats the phase as an observable and not as a calculational artefact.
 ## Checks
 
-1. The phase. $\chi(b)=2\eta\ln(b_0/b)$, $\eta=Z\alpha/v$; $\chi=2Z\alpha\ln(b_0/b)$ at $v\to c$.
+1. The phase. $\chi(b)=2\eta\ln(b_0/b)$, $\eta=Z\alpha/v$; $\chi=2Z\alpha\ln(b_0/b)$ at $v\to1$.
 2. The integral. $\int\mathrm dz/\sqrt{b^{2}+z^{2}}=2\ln(2L/b)$.
 3. The exponential. $e^{2i\chi}=(b_0/b)^{4iZ\alpha}$.
 4. The amplitude. The Fourier transform of the power law.
@@ -240,7 +240,7 @@ case where the trade is visible in closed form.
 | symbol | meaning |
 |---|---|
 | $\chi(b)$ | the eikonal phase |
-| $\eta$ | $Z\alpha/v$, the Coulomb parameter; $\eta\to Z\alpha$ at $v\to c$ |
+| $\eta$ | $Z\alpha/v$, the Coulomb parameter; $\eta\to Z\alpha$ at $v\to1$ |
 | $b$ | the impact parameter |
 | $b_0$ | the phase's reference length |
 | $q$ | the momentum transfer, $2p\sin(\theta/2)$ |

@@ -161,7 +161,7 @@ removes a contradiction rather than adding a topic.
 
 **Claim.** Each of the three constants is one continuation of the single premise, and each belongs to one arrow:
 $c$ to the relativistic structure, which is the algebra's own signature; the action quantum, which is $1/(2\pi)$ once
-the Planck unit is the unit, to the promotion, where the bracket becomes a commutator and $k_m=2\pi mc$ appears; the temperature to
+the Planck unit is the unit, to the promotion, where the bracket becomes a commutator and $k_m=2\pi m$ appears; the temperature to
 the thermal closure, where the inverse temperature is a rapidity of the modular flow. The three are independent because no two of them compose, which is why the corpus has three arrows
 and not one, and why the non-quantum and non-relativistic limits are different operations.
 

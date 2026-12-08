@@ -146,7 +146,7 @@ No static vortex is known. A massive vector field has no topology that would sta
 1. The chart has four parameters and no phase and no rotor.
 2. Continuity is the Lorenz condition, which is the divergence of the antisymmetric field equation.
 3. The Euler equation is the orthogonal projection; the only force is the density gradient.
-4. $\epsilon=p=\tfrac12m^{2}\varrho^{2}$ and $c_{s}=c$; the trace is $-m^{2}\varrho^{2}$.
+4. $\epsilon=p=\tfrac12m^{2}\varrho^{2}$ and $c_{s}=1$; the trace is $-m^{2}\varrho^{2}$.
 5. The baroclinic torque vanishes because $p=p(\varrho)$.
 6. The Hessian has rank three; the third polarisation is constrained.
 7. The non-quantum limit is patchwise and adds no fluid equation.
@@ -171,8 +171,8 @@ The third polarisation is a constraint and the non-quantum limit is patchwise. T
 | $\varrho,u_{\imath}$ | the density and the unit direction |
 | $\Gamma_{\imath}$ | the boost's connection |
 | $\epsilon,p$ | $\tfrac12m^{2}\varrho^{2}$ |
-| $c_{s}$ | the sound speed, $c$ |
-| $\nu_m$ | $mc$ |
+| $c_{s}$ | the sound speed, one |
+| $\nu_m$ | $m$ |
 
 ## Further Reading
 

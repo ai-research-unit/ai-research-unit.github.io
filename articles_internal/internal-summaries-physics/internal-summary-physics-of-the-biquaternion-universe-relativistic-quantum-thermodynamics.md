@@ -92,7 +92,7 @@ $$
 **The temperature as the scale of imaginary time.**
 
 $$
-\beta=\frac{1}{2\pi TT},\qquad \boxed{\;c\beta=\frac{1}{2\pi TT}\;}
+\beta=\frac{1}{2\pi T},\qquad \boxed{\;c\beta=\frac{c}{2\pi T}\;}
 $$
 
 **The non-trivial claim, and it is the sharpest in the category.** Since $\beta$ is a *length* along the temporal axis, and the same length appears in the light-cone condition, the temperature and the local speed of light are inversely related:
@@ -203,7 +203,7 @@ $$
 
 $$
 Z=2\,\mathrm{Sc}\,e^{-\beta\tilde H_\Psi},\qquad
-F_{AB}(r'_t+i\beta)=F_{BA}(-r'_t),\qquad \beta=\frac{1}{2\pi TT},\qquad c\beta=\frac{1}{2\pi TT},
+F_{AB}(r'_t+i\beta)=F_{BA}(-r'_t),\qquad \beta=\frac{1}{2\pi T},\qquad c\beta=\frac{c}{2\pi T},
 $$
 
 $$

@@ -216,7 +216,7 @@ The Gibbs state is $\tilde\varpi_{\Psi,\beta}=e^{-\beta H}/Z$ with $\mathrm{Sc}(
 
 ## 14. The Local Thermal State and the Three Tests
 
-**The local thermal state is a triple at each event**, $\bigl(\rho_{\mathrm{num}}(x),p_{\mathrm{th}}(x),\tilde V_\Phi(x)\bigr)$ at the pointwise period $\beta(x)=1/(2\pi TT(x))$, with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$, $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ and $\tilde V_\Phi=\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-1$, every index low. **The temperature is a field at each event — a pointwise period, not a pointwise metric.**
+**The local thermal state is a triple at each event**, $\bigl(\rho_{\mathrm{num}}(x),p_{\mathrm{th}}(x),\tilde V_\Phi(x)\bigr)$ at the pointwise period $\beta(x)=1/(2\pi T(x))$, with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$, $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ and $\tilde V_\Phi=\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-1$, every index low. **The temperature is a field at each event — a pointwise period, not a pointwise metric.**
 
 **The count is three and not four because the chemical potential is the phase's rate:**
 
@@ -227,7 +227,7 @@ $$
 
 **It is the temporal component of the same gradient whose spatial components are the momentum**, so it is read from the configuration and is not an independent field. A real field has no phase and no chemical potential; **the matrix rung has four, one per diagonal phase**. Around the thermal circle the phase does not return to itself: it advances by $\beta\omega_\mu$.
 
-**The equation of state separates a thermal part from a quantum part.** $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, with $p_{\mathrm{th}}=p_{\mathrm{th}}(\rho_{\mathrm{num}},\beta)$ and the quantum part a functional of the density field. The period is **quoted** as $\beta=m/(2\pi\nu_mTT)$ — a length — and nothing about it is derived here. The thermal part closes through $p_{\mathrm{th}}=n_{\mathrm{num}}(\partial w_{\mathrm{fl}}/\partial n_{\mathrm{num}})_{s_{\mathrm{ent}}}-w_{\mathrm{fl}}$, which returns $p=\tfrac23w$ for a non-relativistic degenerate gas.
+**The equation of state separates a thermal part from a quantum part.** $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, with $p_{\mathrm{th}}=p_{\mathrm{th}}(\rho_{\mathrm{num}},\beta)$ and the quantum part a functional of the density field. The period is **quoted** as $\beta=1/(2\pi T)$ — a length — and nothing about it is derived here. The thermal part closes through $p_{\mathrm{th}}=n_{\mathrm{num}}(\partial w_{\mathrm{fl}}/\partial n_{\mathrm{num}})_{s_{\mathrm{ent}}}-w_{\mathrm{fl}}$, which returns $p=\tfrac23w$ for a non-relativistic degenerate gas.
 
 **The entropy current is declared Hermitian**, $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$, all four coefficients real. **Hermiticity is exactly the condition under which $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J)=\partial_{\imath}J_{\imath}$ is a real number**, which is why the declaration is the corpus's mechanism for making entropy inequalities meaningful.
 
@@ -293,7 +293,7 @@ with three consequences: the Lorentz factor does not vary in time, the spatial c
 | $\rho_{\mathrm{num}}$ | the proper density, $\varrho^{2}=\lvert N\rvert$ |
 | $\langle\tilde Q\rangle_{*}$ | the Euclidean size, $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ |
 | $\tilde V_\Phi$ | the velocity element, $\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
-| $\beta$, $\Theta$ | the period $1/(2\pi TT)$; the thermal parameter $\beta\lvert\vec h_\Psi\rvert$ |
+| $\beta$, $\Theta$ | the period $1/(2\pi T)$; the thermal parameter $\beta\lvert\vec h_\Psi\rvert$ |
 | $p_{\mathrm{th}}$, $p_{\mathrm{qnt}}$ | the thermal pressure and the quantum pressure; $p_{\mathrm{eff}}$ their sum |
 | $\mu_{\mathrm{chm}}$ | the chemical potential, $-\partial_{t'}S$, the phase's rate |
 | $s_{\mathrm{ent}}$, $\tilde J_{\Phi,\mathrm{ent}}$ | the entropy density and the Hermitian entropy current |

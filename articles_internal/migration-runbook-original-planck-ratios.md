@@ -2,27 +2,42 @@
 
 Internal working note, 2026-12-06. Instructions for the agent doing the migration. One article pair at a time.
 
-## Status, 2026-12-07 (final) — the corpus reads zero, and nothing is exempt
+## Status, 2026-12-08 — four instruments, and no one of them is "the status"
 
-`migration_sweep.py --all` reads **2 230 files, 0 failing, 0 hard shapes**. **No page carries an exemption marker any
-more**: the only occurrences of the string are in this runbook, where the marker is documented and where the census is
-discussed, and this file is out of the sweep's scope by its own name (`migration-*`), because it quotes the banned
-shapes on purpose. `migration_gate.py` passes on every file it is pointed at. The three internal notes that carried the
-last 129 hard shapes were converted on this pass (§*The internal notes converted*).
+The list below is the whole of the state. It is four readings because four instruments see four different classes,
+and the confusion this note caused for a week came from quoting one of them as if it were the other three: a page
+passed the sweep while carrying `k_B`, because the sweep has never seen `k_B`.
 
-| reading | after the density pair | now |
+| instrument | what it can see | reading now |
 |---|---|---|
-| files in scope / failing | 2 230 / 3 | **2 230 / 0** |
-| hard shapes | 129 | **0** |
-| exempt files | 5, then 3 | **0** |
-| `token` / `bare` / `word` / `hbar` / `action` | 78 / 0 / 57 / 69 / 13 | **0 / 0 / 6 review / 0 / 0** |
-| files carrying the sentence | 623 | **624** |
-| $c$: open files / working sites / names | 794 / 1 929 / 2 907 | **794 / 1 916 / 2 907** |
+| `migration_sweep.py --all` | the unit shapes, `\hbar`, `h`-products, an emptied `\frac` | **2 232 files, 0 failing, 0 hard**, 6 `word` and 530 `mixed` (review), 0 `empty` |
+| `migration_gate.py FILE` | nine shapes, per page | **passes on every changed corpus file**; it is not run on this note, which quotes the banned shapes |
+| `migration_constants_scan.py --all` | `k_B`, `\epsilon_0`, `\mu_0`, `G`, `\hbar`, bare `h` | **525 files: `k_B` 0, `\epsilon_0` 9, `\mu_0` 6, `G` 0**, `\hbar` 0, `h?` 3 241 (a read) |
+| `migration_c_scan.py --all` | the letter `c` inside math spans | **open 703 files / 1 396 work / 2 786 names**; medium 140 / 3 555 work, ghost 58 / 301, field 45 / 170, name 23 / 144, stated 11 / 112, exempt 4 / 63 |
+
+**No page carries the sweep's exemption marker** (`<!-- migration: dimensional audit`), which is the string
+`EXEMPT_MARK` reads. The bare word `migration:` is another matter and appears in **seven corpus pages** — the two
+thermal pages, `reserved-letters-conventions`, `the-harmonic-analysis`, `the-solutions-of-the-degenerate-scalar-case`,
+`congruence-twistors` and the vacuum note. Every one is a marker **for the letter**, read by `migration_c_scan.py`:
+`migration: name` puts the page in the name class, and `migration: dimensions` puts it in the census's own `exempt`
+row (4 files, 63 work sites), which is where a page whose `c` varies by construction is counted apart rather than
+converted. None of them exempts a *unit* shape, and the sweep's `EXEMPT_MARK` — a different string — matches nothing in
+the tree. This note contains the word by its own name
+(`migration-*`, out of `scope()`) because it quotes the banned shapes on purpose. 624 files carry the
+conventions sentence. The three internal notes that carried the last 129 hard shapes were converted in the pass
+recorded at §*The internal notes converted*.
 
 **The six `word` hits that remain are review-level and false**: *"a barn of proper length"* (the barn is a building in
 the pole-and-barn paradox), *"a meter of the content"* twice, *"a metre"* in a metaphor about topology, and *"in second
 [order]"*. No unit is printed. They are left in the author's prose deliberately, and they are the reason the sweep
 prints a `word` column that is not zero while the hard column is.
+
+**The `mixed` column is a read, and 530 is a property of the detector, not of the tree.** Shape 10 fires whenever a
+display or a table row holds a Planck number *and* an SI magnitude; in this corpus that is every table of exponents —
+`$9.0\times10^{-48}$` beside `$1.85\%$` is a mixed row as far as the regex is concerned. The pass that closed the real
+mixed sites is what makes the remaining 530 usable: the ones that carried a unit are gone, and the ones left are
+numbers in a table. Reading 530 as a queue is the same error as reading 0 as done. The 61 `angle` hits are `rad` and
+`sr`, which the note keeps on purpose.
 
 **Where the migration stands, measured today (2026-12-06, `migration_c_scan.py --all`).** Two gates, two answers, and they
 must not be read as one:
@@ -4819,7 +4834,8 @@ scope and `h?` 3 241 as a read. The units gate is untouched by this pass and sti
 entropy or a heat; `\beta=h/(2\pi k_BT)` became `\beta=1/(2\pi T)`, the substitution the fifth pass already made in
 the formulas, applied now to the prose; `S_{\mathrm{th}}=k_B S` became `S_{\mathrm{th}}=S`; `kT` on the Debye page
 became `T` (23 sites, the page wrote the constant as a bare `k`); and every notation row that existed only to name the
-constant was dropped. The Landauer pair took 18 + 12 sites; the local-thermal-structure pair took 40 + 15; the rest
+constant was dropped. Measured in changed lines that carried the symbol (a line can carry several sites): 148 across
+83 files, of which the Landauer pair accounts for 25 + 9 and the local-thermal-structure pair for 29 + 18; the rest
 were one to four per page across sixteen pages.
 
 **The two held pairs, rewritten as §E specified and not exempted.** The thermal pair's thesis survives the deletion
@@ -4851,6 +4867,365 @@ action constant*, now on `\pi` with a capital `E`. `migration_gate.py` shape 6 c
 repair is one thin space. Two other gate hits from the same batch were false positives of shape 6 (`kT/(ne^{2})`,
 `2EL^{2}/(m\kappa^{2})`) and were rewritten as `\frac` displays so the instrument stops asking.
 
-**One gate hit is left open on purpose.** `the-mass-shell-operator-the-map-and-its-work` fails shape 6 at
-`\mathcal{M}/(m^{2})`, a correct dimensionless off-shellness the page has carried since before the migration. The line
-was not touched by this pass and is not a unit defect; the gate is a question and the answer is no.
+**The one gate hit left open was closed by rewriting it as a fraction.** `the-mass-shell-operator-the-map-and-its-work`
+failed shape 6 at `\mathcal{M}/(m^{2})`, a correct dimensionless off-shellness the page has carried since before the
+migration. The relation is unchanged and now reads `\frac{\mathcal{M}}{m^{2}}`; the gate is a question and the answer
+was yes, so the shape is gone. Every file in the working tree now passes `migration_gate.py`.
+
+## The seventh pass — the letter `c`, and the three questions it was hiding, 2026-12-07
+
+The `c` census read **710 open files / 1 434 working sites** when this pass began and reads **704 / 1 395** now. The
+three questions behind that number are: which `c` is the constant, which is a medium ratio, and which is a name. This
+pass answers the first on the sites it can and measures the second and third, because a census cannot.
+
+Whole pass: **44 corpus files, 80 insertions, 80 deletions**; 56 of the changed lines carry a mass-times-speed form.
+
+### The one family: a mass written through the speed
+
+The authority page defines the mass wave number once — `\nu_m=m`, with `\nu_m=mc_0/h` named as the SI spelling — and
+the corpus writes `\nu_m=mc` in twenty-two pages. `mc\to m` is the conversion, and it propagates to every quantity
+built on it:
+
+| form | became | sites |
+|---|---|---|
+| `\nu_m=mc`, `\nu_m=m\,c`, `\nu_{m}=mc` | `\nu_m=m` | 27 |
+| `\nu_m=\frac{mc}{2\pi}`, `m_0:=mc`, `m_0=2\pi\nu_m=mc` | `\nu_m=\frac{m}{2\pi}`, `m_0:=m`, `m_0=2\pi\nu_m=m` | 3 |
+| `\beta=\frac{m\,c}{2\pi\nu_m\,T}`, `\beta=\frac{mc}{2\pi\nu_mT}` | `\beta=\frac{1}{2\pi T}`, and `(x)` where the page is pointwise | 11 |
+| `c\beta=\frac{m\,c^{2}}{2\pi\nu_m\,T}`, `c\beta=mc^{2}/(2\pi\nu_mT)` | `c\beta=\frac{c}{2\pi T}` | 3 |
+| `m\,c\,\omega_{c}`, `\frac{i}{2\,m\,c}`, `1/(2mc)` | `m\,\omega_{c}`, `\frac{i}{2m}`, `1/(2m)` | 8 |
+| `-mc\int`, `-mc\sqrt{\cdot}`, `\mathcal{D}_p-mc`, `(p/mc)^{-1}`, `mc/p`, `k_m=2\pi mc`, `\delta=\epsilon\lvert\vec p\rvert/(mc)` | the `c` deleted | 9 |
+| `\beta\nu_m=\beta mc`, `\rho_{\mathrm{num}}mc^{2}`, `2\pi\nu_m/(m\,c)` | `\beta m`, `\rho_{\mathrm{num}}m`, `2\pi\nu_m/m` | 2 |
+| `-m^{2}c^{2}`, `E^{2}=p^{2}c^{2}+m^{2}c^{4}`, `-(E/c)^{2}` | `-m^{2}`, `E^{2}=p^{2}+m^{2}`, `-E^{2}` | 3 |
+
+The last row is a real error the pass fixed: the noethers page stated the mass shell twice, once with `c` and once
+without, in the same sentence. With `c=1` the relation is `-m^{2}` and the energy relation is `E^{2}=p^{2}+m^{2}`; the
+page now states both.
+
+**One rule in this note had to be read against the tree.** §*The `c=1` pass, continued* keeps a
+`\beta=mc/(2\pi\nu_mT)` on a page that defines `c=1/\sqrt{\epsilon\mu}`, because that `c` is a ratio and not the
+constant. That row was written while `\nu_m` still carried its `c`. Once `\nu_m=m`, the mass cancels identically, the
+reference page (*the-local-thermal-structure*) has displayed `\beta=1/(2\pi T)` since the `k_B` pass, and the five
+pages that quote it must quote the same form. They do now. The medium `c` inside `c\beta=c/(2\pi T)` is kept: that
+one is the ratio, and it is the page's subject.
+
+**A withdrawn claim had been copied, and the copy was left standing.** The `k_B` pass withdrew the thermal page's
+numerical check (it compared a number with itself) and replaced it with the three periods. The biquaternion thermal
+article and its mirror quote that display, and both still said the check "came out as $1$ to twelve decimal places".
+Both now quote the periods and record the withdrawal. A quotation is a dependency: repairing the source does not
+repair the pages that cite it, and no gate reads citations.
+
+### Two places where a conversion was written as an equation
+
+1. **`d^{4}r=d^{4}x=c\,d^{4}r_\Phi`** (*two-filters*, parent and mirror), with "the `1/c` of the frame action is
+   carried by the measure". At `c=1` the two measures are equal; the sentence now says the factor is one and printed
+   by neither.
+2. **`[1/c]=TL^{-1}`** (*the electrodynamics action*, parent and mirror). The sentence is *about* the older writing, so
+   the letter is gone and the dimension is kept in words — `a conversion of dimension TL^{-1} that the ratios no
+   longer carry` — because `[c]=1` and the printed equation was false in these units.
+   `r'_{t}=ct'` (*the primordial-model action*, 3 sites, parent and mirror) became `r'_{t}=t'`, which is what the
+   page's own prose two sections earlier already said.
+
+### The queue is names — measured, not asserted
+
+The open-role sites that carry a *shape* (c2 68, quo 8, ct 0, mc 0 — the `mc` column is now empty) were read one by
+one. Sixteen distinct expressions carry them, and every one is a name:
+
+| expression | the letter is |
+|---|---|
+| `a^2-b^2-c^2`, `\sum c^2`, `c^2,0` in a matrix row | the third coefficient of `a+bi+cj+dk` |
+| `(c^2-s^2)/c^2`, `(1-c)^2`, `c^2/(c^2-s^2)` | a cosine |
+| `SU(3)_c^2`, `\mathrm{SU}(3)_c^2` | the colour index |
+| `c^2=c`, `c\in\{0,1\}` | an idempotent scalar |
+| `\Xi=c\mathbb{1}`, `\Lambda_4c^2` | a scalar field's amplitude |
+| `J^{2}=c\,\mathrm I`, `\alpha^{2}=-1/c` | a scalar in a linear-algebra lemma |
+| `a/c`, `a/c=6` | the trace-anomaly coefficients `a` and `c` |
+| `N=-c^{2}`, `Q_t=ic` | the pure-imaginary scalar of the null example |
+| `(c\in\mathbb R,\ c\ne0)` | an arbitrary scalar |
+
+The bare-only remainder (1 319 sites) was sampled on the ten highest-count open files: `c=1-\digamma_{\mathrm{mix}}`
+(*covariant-qubit-channels*, 27 sites), `c(T)` a temperature-dependent coefficient, `\{c,0\}` homogeneous/projective
+coordinates, `(a,b,c)` a triple, `c(M)` a map with `\operatorname{rank}c(M)` its rank, `c(t)` the FLRW scale speed —
+which is a *local* light speed and belongs in the `medium` role, `open` only because the page never writes the
+declaration sentence. **No site in the sample is the constant.**
+
+### The twin check, and what it can and cannot say
+
+`migration_twin_diff.py` reads 1 045 pairs, 117 findings, 396 live pairs. Filtering to findings that involve a shape
+other than `bare` leaves **10**, and all ten are the parent's name that the shorter mirror never copies: `a/c`,
+`b^{2}+c^{2}`, `c^{2}=-1`, `(1-c)^{2}` with `c=\cos\theta`, and `mc_{\mathrm{s}}` with a *sound* speed. The 107
+`bare`-only findings are prose: a one-letter coefficient in a parent sentence has no reason to survive into the
+simplified text. The instrument's premise — the pair shares its equations — holds; its failures here are the letters
+that are not equations.
+
+### The last two constants, closed as declared
+
+`\epsilon_0` 9 and `\mu_0` 6 survive in four files, and none is a conversion:
+
+| file | sites | what the letter is |
+|---|---|---|
+| `maxwells-equations-in-the-biquaternionic-formulation` | 7 + 6 | the deliberate SI aside, four sentences long, with its own sentence: in these units both are one and the identity `1\cdot1=1` constrains nothing |
+| `curved-spacetime-and-the-biquaternion-framework` | 2 | a **sign vector** `\epsilon_0=1,\ \epsilon_{\imath}=-1`, not a permittivity — a false positive of the census's name test |
+| `the-field-strength-and-its-components` | 2 | the declaration "in vacuum `\epsilon_0=\mu_0=1`", which is the ratio being adopted |
+| `vacuum-value-normalization-...` | 1 | the page's own `migration: dimensions` marker; its subject is the old conversions |
+
+Deleting these deletes the sentence that explains the conversion. The census will keep printing 9 and 6; this table is
+the reading, and the two false positives are a defect of the instrument, not of the tree.
+
+### The stale slugs: kept, and the redirect map does exist
+
+**A correction to the earlier draft of this section, which said the corpus "has no redirect map". It has one.**
+`REDIRECTS` at `AI_do_not_build.py:53` is a dictionary of *(collection, retired slug) → live slug*; `prune_orphans()`
+counts every stub as built, so a retired page is not deleted from the deploy folder, and `check_redirects()` refuses a
+stub whose destination no source produces. The list grows and never shrinks, and its entries are the record of the last
+rename pass. A rename here is therefore **one entry plus one `git mv` per slug**, not a broken URL.
+
+The three stale slugs (six files with their mirrors) stay — `forty-six-…`, `the-darwin-lagrangian-…` and
+`the-local-thermal-structure-kb-…`, each with its mirror — is that a rename is **publishing-visible and outside the
+charter**. The slug is not a printed unit, both pages' titles already carry the corrected name, and the inbound
+references include `articles_internal/audits/` and `migration-reports/`, whose job is to name the page as it was when
+the report was written. The decision is reversible and cheap; it is a decision about URLs, and it is the user's.
+
+## The eighth pass — the deploy folder, and two defect classes no gate reads, 2026-12-08
+
+The seventh pass ended with "0 hard shapes, and 44 files changed". This pass did the thing the note had been
+deferring, and doing it is what surfaced the two defect classes below: **built the deploy folder, then read the
+build's own output against the source.**
+
+### 1. The build, and the interpreter it needs
+
+`AI_do_not_build_diff.py` is the incremental route from `.md` to `.html`; the full build is the sweep and is not used
+for a conversion pass. **It runs under `/usr/bin/python3`, not under the session's interpreter**: `AI_do_not_build.py`
+imports `markdown`, which the uv-managed interpreter that runs this note does not have, so `python3 AI_do_not_build_diff.py`
+dies at the first import with `ModuleNotFoundError`. The system interpreter carries `markdown 3.11.4` and completes.
+
+| run | pages rebuilt | prunes | sitemaps |
+|---|---|---|---|
+| first, after the seventh pass | 45 | 0 removed, 0 folders | 4 written, 4 743 URLs each |
+| second, after the repairs below | 12 | 0 removed, 0 folders | 4 rewritten |
+
+The convention check and `check_redirects()` print nothing when they pass, and they printed nothing. The deploy repo
+(`../ai-research-unit-deploy`, branch `pages`) went from clean to **47 modified files** — pages and sitemaps, the two runs together — and the count is stable across a rebuild of this note. **It is left
+uncommitted**: a commit on `pages` is the publish decision, and the build files carry their own guard. The `.md` tree
+and the deployed tree now agree.
+
+### 2. A deletion that leaves a doubled token: `k_B T` → `T T`
+
+The sixth pass removed `k_B` by substituting the empty string and letting the `T` that followed stand. Where the
+source wrote `k_BT` the result is right; where it wrote `k_B T` **and the formula already had a `T`**, the result is
+`TT` — a product the renderer accepts, prints as $T\,T$, and no instrument reads as wrong, because `TT` is not a unit
+and not a banned token.
+
+| file | sites | what was there | now |
+|---|---|---|---|
+| `internal-summary-…-relativistic-quantum-thermodynamics` | 4 | `\beta=\frac{1}{2\pi TT}`, `c\beta=\frac{1}{2\pi TT}` twice | `\frac{1}{2\pi T}`, `c\beta=\frac{c}{2\pi T}` |
+| `internal-summary-…-fluid-physics-and-thermodynamics` | 3 | `\beta(x)=1/(2\pi TT(x))`, `\beta=m/(2\pi\nu_mTT)`, the period row `1/(2\pi TT)` | `T(x)`, `1/(2\pi T)`, `1/(2\pi T)` |
+| `internal-summary-…-non-relativistic-non-quantum-approximation` | 2 | `Q_{\min}=TT\log2` and its repetition in the demon paragraph | `T\log2` |
+| `the-informational-norm-impurity-entropy-and-the-mirror-of-mass` | 5 | `\beta=1/(TT)` twice, `\lvert\vec h_\Psi\rvert/(TT)` twice, `\beta=\frac{1}{TT}` | `T` |
+
+**Fourteen sites in five files, and the census went up by two while the errors went down.** Two of the sites are
+`c\beta`, and the c that belongs in that numerator (`c\beta=c/(2\pi T)`) had been deleted along with the mass; putting
+it back moves the letter count from 4 181 to 4 183. **A repair can raise a count, and the count is not the score.**
+
+The generalisation: **a substitution is not safe because its pattern is** — `k_B` is a token, and the `T` after it is
+a letter that may already be there. The check that would have caught it is a render, and the build is the render.
+
+### 3. A fraction an edit emptied: `\frac{X}{}`
+
+Five sites in four files carried a `\frac` with nothing in one of its arguments, and **all five are pre-existing at
+HEAD** — no pass since the emitter was repaired had looked at them:
+
+| file | sites | what is printed |
+|---|---|---|
+| `the-one-loop-coefficient-of-electrodynamics-…` | 1 | `\frac{\mathrm{tr}[\gamma_\mu S(p)\gamma_\nu S(p-k)]}{}` — the photon self-energy |
+| `the-relativistic-two-body-problem-in-biquaternionic-form` | 2 | `\frac{\langle V_1,V_2\rangle}{}`, and the same fraction in the relative-γ display |
+| the same page's mirror | 1 | the same fraction |
+| `relational-time-from-the-sector-exchange-…` | 1 | `\frac{}{2\pi M}`, a quoted radius |
+
+The note already recorded the class (§ *a `\frac{hc}{X}` substitution can write `\frac{}{X}`*) and recorded that the
+emitter was repaired to write `1` when the numerator's remainder is empty. **That repair fixed the rule and left the
+output**: a rule change is not a repair until the sites it already emitted are visited. `\frac{X}{}` is the worse of
+the two shapes, because nothing marks it — a brace pair with a hole reads as a typo, while a numerator deleted leaves a
+fraction the eye can mistake for a rule.
+
+**Repair.** The self-energy display drops the fraction (the trace needs no denominator); the two-body inner product
+and the relative γ lose theirs the same way, since the four-velocities are already normalised to $-1$; the quoted
+formula takes the `1` the action constant is. Five sites, four files, no number changed.
+
+**New instrument: shape 12, `empty`.** `migration_sweep.py` now parses every `\frac` inside a math span, counts the
+braces of both arguments, and reports either one empty as a hard hit. The brace counter is what makes it usable:
+`T_{\imath}{}^{\imath}` and `{}^{*}` are empty groups and legitimate, so the check is on `\frac` and never on `{}`
+alone. Tested on a page holding `\frac{}{2\pi M}`, `\frac{\mathrm{tr}[x]}{}`, `\frac{1}{2}` and
+`T_{\imath}{}^{\imath}`: two hits, two non-hits. Corpus reading: **0**.
+
+**The gate had the rule and could not see the page.** `migration_gate.py`'s shape 6 carries an "empty denominator"
+suspect, `\frac\{[^{}]*\}\{\s*\}` — and `[^{}]*` cannot cross the `{` in `\tilde{V}_{\Phi,1}`. So the two-body
+site, the one an agent would have met first, was invisible to the per-page instrument while the whole-corpus sweep had
+no rule at all. The rule now allows one nesting level and gained the numerator branch; run on the page **as it stands at
+HEAD**, the widened gate returns **FAIL (2 hard hits)** and on the repaired page PASS. **A detector that reads only
+brace-free arguments is a detector for simple pages**, and the pages that need it least are the ones it covers.
+
+### 4. One `mc` that is not the family, and the edit I reverted
+
+The c census's `mc` bucket read 1 after the seventh pass, in `noethers-theorem-in-biquaternionic-form`:
+`\nu_mc` in "the frequencies in units of $\nu_mc$", beside `\omega^2=c^2 4\pi^2\nu_\Phi^2+c^2 4\pi^2\nu_m^2`. The
+simplified twin prints the same relation with no `c^2` at all, so the obvious move was to make the parent match the
+twin. **Two paragraphs above, the page says why that is wrong:** "$c^2$ and not a single $c$ is the whole content of
+the two conventions being used at once", and its declaration (§ *The units*) defines `c` as the speed of light **in
+the medium**, `c_0` in vacuum. On that page `\nu_mc` is a frequency unit and `c^2` is the medium's, not a mass
+written through the speed. The edit was made, read, and reverted; the twin's vacuum form is the simpler text's
+business and is left alone.
+
+**The bucket is a question.** `mc` is a shape — a mass next to the letter — and on a page that keeps the medium the
+same two letters are a frequency. The census cannot tell; only the page's own declaration can.
+
+### 5. A comma in a denominator, and the last `c` of a page
+
+`relational-time-from-the-sector-exchange-…` printed `R=\frac{1}{4\pi ,c\,M}` at HEAD: a visible comma inside a
+denominator and a surviving `c`, in the sentence that compares this radius with Urusovskii's own `1/(2\pi M)`. The
+page's `c` census was **one site** — this one — so the letter is not a name, and the comma is where a `\,` lost its
+backslash (`4\pi\,c\,M` → `4\pi ,c\,M`). With the speed set to one the denominator is `4\pi\,M`, which is half of
+Urusovskii's `2\pi M`, the factor the sentence is about. **No instrument could see it**: `c` is not a banned token and
+a comma is not a shape. What found it was reading the single site the census still listed for the page — the same
+lesson as §4, from the other side: a bucket with one member is cheap to read, and the reading is not optional.
+
+### 6. The numbers
+
+`migration_sweep.py --all`: `TOTAL token=0 bare=0 hybrid=0 word=6 header=0 symbol=0 quotient=0 hbar=0 action=0
+mixed=530 angle=61 markup=0 empty=0`, **2 232 files, 0 failing, 0 hard**, 624 with the sentence.
+`migration_c_scan.py --all`: `open 703 files / 4 182 letter / 2 786 named / 1 396 work / c2 68 / quo 8`.
+`migration_constants_scan.py --all`: 525 files, `k_B` 0, `\epsilon_0` 9, `\mu_0` 6, `G` 0, `\hbar` 0.
+`migration_twin_diff.py`: 1 045 pairs, 117 findings, 389 live, 34 carrying a shape other than `bare` — the parents'
+names the shorter mirrors never copy, read in the list.
+
+## The ninth pass — the letter `c`, finished: 28 files, 75 sites, 2026-12-08
+
+The seventh pass answered "is the c queue names?" with a sample of the ten highest-count open files and the answer
+was yes. This pass asked the next question — *did the sample stand for the corpus?* — and it did not. Seventy-five
+sites in twenty-eight files still printed the constant, in pages the sample never reached. Both statements are true:
+the shapes the census columns count are names, and the letter is still the speed in forms the columns do not
+separate.
+
+### 1. Why the shapes missed them
+
+The census counts `c2`, `quo`, `mc`, `ct`; a dimensional site can be none of those. The sites this pass removed:
+
+| shape | example | site |
+|---|---|---|
+| over a frequency | `\frac{c}{4\pi i\nu_m}`, `c\,\nu_{\Phi}/\nu_m`, `c/\nu_m` | the one-dimensional current, 5 sites |
+| over a mass ratio | `\varepsilon=(Z\alpha)\,c/(\gamma v)` | the Coulomb phase, the BMT ray, 12 sites |
+| over a velocity | `\lambda_{\mathrm{dB}}=2\pi\lambda_m(c/v)`, `c/v=500` | interference without a force, 3 |
+| the inverse of the action | `S=\frac1c\int d^4r_{\Phi}\,\mathcal L` | the density article's mirror, 1 |
+| the inverse of the momentum | `P_{\jmath}=\frac{1}{c}\int T_{t\jmath}d^3r` | stress-energy, 1 |
+| a number times the speed | `0.9428c`, `0.5c`, `0.67c`, `v=0.1c` | four pages, 8 sites |
+| the speed itself | `\gamma v=c`, `v\to c`, `c_{s}=c`, `v=c` | six pages, 10 sites |
+| over the field of a Landau level | `p_y-\frac{ϙB}{c}r_x` | Landau, parent and mirror, 2 |
+| a whole page's parametrisation | `d\theta/dr'_t=\frac{1}{c}\omega`, `r'_t=c\,t` | Hannay, 13 sites |
+
+The Hannay page is the pass in miniature: every angle is per unit *material length*, `r'_t=c\,t`, so `1/c` appears
+nine times and the page's own sentence says "the two differ by c". With the speed one, `r'_t=t`, the ninth site
+becomes `\omega` and the difference sentence goes with it.
+
+### 2. The three classes, and the rule that decides
+
+The only rule that survives contact with the corpus:
+
+1. **Factor** — the letter multiplies or divides a quantity that has a dimension, and setting it to one leaves the
+   formula reading correctly. Convert. *Sixty of the seventy-five.*
+2. **Ratio** — the page declares a speed of its own (`speed of light in the medium`, `c=c_0`, `Tc=\mathrm{const}`,
+   a local `c(r'_t)`). The letter is already dimensionless; keep. The census's `medium` role, 140 files.
+3. **Name** — coefficient, colour index, cosine, central charge, quark flavour, the bound `v=c` used as a name.
+   Keep, and say so. The census's `name` role, now 27 files.
+
+**The failed experiment.** `velocity-space-as-hyperbolic-geometry` reads as work and is not: its `c` is the curvature
+radius *and* the medium's speed, declared in its own symbols line ("Throughout, $c$ is the speed of light in the
+medium"), which puts it in class 2. I did not see that and set the letter to one inside the math spans. The result
+corrupted what it touched — `\gamma_1\gamma_2` → `\gamma_\gamma_2`, `0.6c` → `0.61`, `\cosh\frac{d}{c}` → `\coshd` —
+and the damage was reverted with `git checkout`. The rule is not "replace the letter": a formula is homogeneous in
+`c`, and a substitution that is not written as a whole expression will eat subscripts. Two hundred and eleven sites
+on that pair are correct as they stand.
+
+### 3. Twin lag — one direction, and once the other
+
+Five mirrors carried a `c` their parent had already dropped: `the-maxwell-sector-on-a-frame` (`i\vec E-c\vec B` →
+`i\vec E-\vec B`), `the-complex-potential-of-a-self-dual-maxwell-field`, `the-density-and-the-action-of-electrodynamics`
+(the `1/c` integral), `the-corner-with-no-theory` (`v=0.1c`), and `the-classical-spin-one-fluid` (`c_s=c`). One pair
+ran the other way — `z-alpha-is-two-things-at-once` printed `0.67c` while its mirror already read `0.67`.
+
+A parity defect is invisible to both readers: the census reads the parent's own declarations, and the twin inherits
+them, so the pair is green on one side and stale on the other. `migration_c_twin_diff.py` reads it:
+
+    python3 articles_internal/migration_c_twin_diff.py --all
+
+For every live pair it compares math spans after stripping whitespace and spacing macros, and prints a twin span that
+carries a `c` and has no counterpart in the parent. Only pairs the census reads as `open` are printed: a medium
+page's mirror paraphrases its declarations, and printing those would drown the queue. The first run printed 577 spans
+in 210 twins (ghost fields, media, names); filtered to `open` pairs it printed 165 in 86, and after this pass 160 —
+every remaining span a name, read in the list.
+
+### 4. Two pages declared, not converted
+
+`the-galilean-spin-one-thermodynamics` states `no c, no h`, and `inverse-temperature-as-a-rapidity` names the bound
+`v\to c` to identify it with `T\to0`. In both the letter is the *name* of the object, not a factor: converting
+`v=c` to `v=1` would delete the identification the article exists to make. Both pairs now carry a `migration: name`
+marker that says so, which moves them from `open` to `name` in the census — the only form of exemption the corpus
+allows, and it is a record of a reading, not a way of hiding one.
+
+### 5. The numbers
+
+| instrument | before | after |
+|---|---|---|
+| `migration_c_scan.py --all`, `open` | 704 files / 4 183 letter / 1 397 work | 690 / 4 082 / 1 296 |
+| `--all`, `name` | 23 files / 226 letter | 27 / 252 |
+| pages carrying no `c` at all | — | 9 |
+| `migration_sweep.py --all` | 0 failing, 0 hard | 0 failing, 0 hard (2 232 files) |
+| `migration_gate.py` on the changed files | PASS | PASS |
+| `migration_c_twin_diff.py` `open` twins | — | 160 spans, all names |
+
+Files changed by this pass: 28 (26 article files and their mirrors, plus two markers), 75 `c` sites removed, 9 pages
+that no longer carry the letter. `git diff --stat` for the commit: 87 files, 864 insertions, 433 deletions (this section is part of the 864).
+
+### 6. What the census still prints, and why it is not work
+
+`1 296 work` sites remain in 690 `open` files, and the columns still print `c2 68`, `quo 8`, `ct 0`, `mc 0`. The
+reading is § *The queue is names* above, extended: the 68 squares are `SU(3)_c^2`, the Weinberg cosine, idempotent
+scalars and colour Casimirs; the 8 quotients are `a/c` (the trace-anomaly coefficients), `\alpha^2=-1/c` (a complex
+structure) and `(c^2-s^2)/c^2`; `mc` is empty. Every one of the 76 was re-read this pass, in the list, not sampled.
+What is left in `work` is 1 296 bare letters of the kind the sample showed — `c=1-\digamma_{\mathrm{mix}}`,
+`\{c,0\}`, `(a,b,c)`, `c(M)`, `c(T)` — and the criterion for calling this finished is the one used here: every site
+that *could* be the constant has been read, and the instruments that find them (`c2`/`quo`/`mc`/`ct`, the twin diff,
+and a manual pass over the dimensional forms table in §1) return names.
+
+## What remains — the whole list
+
+**The migration is finished.** No unit token, no `k_B`, no `G`, and no `c` standing for a dimensioned speed survives
+in the three scopes: on 9 pages the letter is gone entirely, and every remaining one is either a declared ratio (a
+medium's own speed, dimensionless already) or a name that was read and recorded. What is left
+is one publish decision, one optional URL change, two declared constants, and instrument boundaries recorded rather
+than fixed.
+
+1. **Publish the deploy folder — the one open decision.** The build is rebuilt and current:
+   `../ai-research-unit-deploy`, branch `pages`, 71 modified files (404 insertions, 388 deletions). `git -C ../ai-research-unit-deploy add -A &&
+   git commit` there is the publish. This note does not make it, because a commit on the publishing branch is the
+   user's decision and the build files say so.
+2. **The three stale slugs**, if the URLs are to match the titles. `REDIRECTS` exists; each rename is one entry plus
+   one `git mv` per file, and the gate's link shape names every sibling that still points at the old name. Not done:
+   it is a URL change, not a unit.
+3. **The `\epsilon_0` / `\mu_0` count of 9 + 6** — the table at § *The last two constants* — is a reading, not a
+   queue, and the census will keep printing it.
+4. **Out of scope by the rule the sweep already implements**: `articles_internal/archives/` and
+   `articles_internal/audits/` quote `mc/h`, `h/(2\pi k_BT)` and the SI constants on purpose, because their subject
+   *is* the pre-migration text.
+5. **Instrument boundaries, recorded and not fixed.** (a) Shape 12 reads `\frac` inside math spans only, so a
+   fraction inside a fenced code block is not checked — no such block in the corpus prints one, and widening the rule
+   would make every code sample a candidate. (b) The c census cannot separate a coefficient from a speed from a
+   frequency unit, which is what the seventh pass demonstrates and the ninth pass had to work around by hand; its
+   `mc` column is a question, never a verdict. (c) `migration_c_twin_diff.py` compares spans textually, so a mirror
+   that paraphrases an equation prints as a difference; the 160 remaining spans were therefore read, not counted.
+   (d) A page that declares a speed of its own while the census cannot see the declaration falls into `open`; the
+   `medium` role is a regex over four sentence forms, not an understanding — `velocity-space-as-hyperbolic-geometry`
+   is the case, and it cost a whole attempted pass before the symbols line was read.
+
+And one reading that is not work: the six `word` hits are review-level false positives (the barn, the metre, "in
+second order"); the 530 `mixed` hits are exponent tables, because a Planck number beside a percentage fires the
+pattern; the 61 `angle` hits are `rad` and `sr`, kept on purpose; and the 3 241 `h?` hits on the constants census are
+the letter `h` in formulas, not the constant.

@@ -69,8 +69,8 @@ $$
 $$
 
 the standard two-slit result. The $\lambda$ here is the wavelength of the pattern, which for a matter wave is the de
-Broglie wavelength $\lambda_{\mathrm{dB}}=2\pi\lambda_m(c/v)$, not the reduced Compton wavelength $\lambda_m$ that
-defines $\varepsilon$. Written in the corner's own parameter, $\Delta x=2\pi\varepsilon\,(c/v)\,L^{2}/d$: the corner's
+Broglie wavelength $\lambda_{\mathrm{dB}}=2\pi\lambda_m/v$, not the reduced Compton wavelength $\lambda_m$ that
+defines $\varepsilon$. Written in the corner's own parameter, $\Delta x=2\pi\varepsilon/v\,L^{2}/d$: the corner's
 length appears, but multiplied by the factor that converts a Compton length into a de Broglie one. The corner
 therefore does not print the spacing from $\varepsilon$ alone, and that is the point of the next paragraph.
 
@@ -197,7 +197,7 @@ looks for the interference term in the density will not find it, and the absence
 ## Checks
 
 1. The Compton wavelength. $2\pi\lambda_m=2\pi(2.39\times10^{22})=1.50\times10^{23}$.
-2. The de Broglie wavelength at $v=2.0\times10^{-3}$. $c/v=1/(2.0\times10^{-3})=500$, so
+2. The de Broglie wavelength at $v=2.0\times10^{-3}$. $1/v=1/(2.0\times10^{-3})=500$, so
    $\lambda_{\mathrm{dB}}=500(1.50\times10^{23})=7.42\times10^{25}$.
 3. The spacing. $\lambda_{\mathrm{dB}}L/d=(7.42\times10^{25})(6.19\times10^{32})/(6.19\times10^{31})=7.42\times10^{26}$; with the Compton
    wavelength it is $1.50\times10^{24}$.

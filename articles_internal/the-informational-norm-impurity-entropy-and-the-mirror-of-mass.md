@@ -269,7 +269,7 @@ A maximally entangled pair gives $N=\tfrac14$ and $\mathcal{C}=1$; a product sta
 **The fourth reading is thermal.** The Gibbs state of a Hamiltonian $\tilde H_\Psi=h_t e_t+i\vec h_\Psi$ is the state whose vector part is
 
 $$
-\vec s_\Psi=-\tanh\bigl(\beta\lvert\vec h_\Psi\rvert\bigr)\vec u_\Psi,\qquad \beta=\frac{1}{TT},
+\vec s_\Psi=-\tanh\bigl(\beta\lvert\vec h_\Psi\rvert\bigr)\vec u_\Psi,\qquad \beta=\frac{1}{T},
 $$
 
 so
@@ -278,7 +278,7 @@ $$
 N=\tfrac14\bigl(1-\tanh^{2}(\beta\lvert\vec h\rvert)\bigr)=\frac{1}{4\cosh^{2}(\beta\lvert\vec h\rvert)} .
 $$
 
-$N$ is then monotone in the temperature, decreasing from $\tfrac14$ at $T=\infty$ to $0$ at $T=0$. §*The Thermodynamic Reading* takes this path up in full: the two ends of it, Curie's law, and the third law. The vector is the magnetisation, of maximal length one; the low-temperature saturation is the approach to the boundary, which no finite temperature reaches; and the high-temperature expansion $\lvert\vec s_\Psi\rvert\approx\lvert\vec h_\Psi\rvert/(TT)$ is Curie's law. **The three thermal statements — monotonicity in $T$, saturation, and Curie — are one formula read at three temperatures.**
+$N$ is then monotone in the temperature, decreasing from $\tfrac14$ at $T=\infty$ to $0$ at $T=0$. §*The Thermodynamic Reading* takes this path up in full: the two ends of it, Curie's law, and the third law. The vector is the magnetisation, of maximal length one; the low-temperature saturation is the approach to the boundary, which no finite temperature reaches; and the high-temperature expansion $\lvert\vec s_\Psi\rvert\approx\lvert\vec h_\Psi\rvert/T$ is Curie's law. **The three thermal statements — monotonicity in $T$, saturation, and Curie — are one formula read at three temperatures.**
 
 **A fifth reading, in the corpus, is decoherence.** A state entangled with an environment and then traced over moves inward: the purity falls, $2N$ rises, $S(N)$ rises with it. The boundary is where the environment has learned nothing and the interior is where it has. The word *trace* here belongs to the partial trace of the environment's module, which is the carrier the convention asks for. The channel is unital, and §*The Ideal Boundary* states why that is the property the inward motion rests on: a non-unital channel can move a state the other way.
 
@@ -563,7 +563,7 @@ $$
 **The high-temperature end is Curie's law, and the expansion is the whole of it.** For $x\ll1$, $\tanh x=x-x^{3}/3+\dots$, so
 
 $$
-\lvert\vec s_\Psi\rvert\approx\beta\lvert\vec h_\Psi\rvert=\frac{\lvert\vec h_\Psi\rvert}{TT},
+\lvert\vec s_\Psi\rvert\approx\beta\lvert\vec h_\Psi\rvert=\frac{\lvert\vec h_\Psi\rvert}{T},
 $$
 
 with relative error $x^{2}/3$. The magnetisation falls as the inverse temperature, and the coefficient is the magnitude of the Hamiltonian's vector part. No further input enters, so the law is the linear term of a hyperbolic tangent.
@@ -773,7 +773,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 
 **The ninth.** No reversible motion follows the thermal path. A congruence with $\lvert N(U)\rvert=1$ preserves $N$, and $N=1/(4\cosh^{2}x)$ varies along the Gibbs path, so the path is not an orbit and thermalisation is necessarily non-invertible.
 
-**Seven further statements are readings, and the corpus says so at the sites.** The identification of $N$ with *impurity* is a name for the eigenvalue product. The thermal reading requires the identification $\beta=1/(TT)$ and the Gibbs construction. The concurrence formula imports the standard two-qubit expression for a pure pair; the framework computes the reduced state's norm and does not by itself define an entanglement measure. The identification of $\mathbb{B}_{\Psi}$ with the state space of a physical theory is the programme's step, not the algebra's. The reading of the radius as a speed, $r=\tanh\rho$, is the Klein model of velocity space: the algebra supplies the ball and the boost, not the word *velocity*. And the hemisphere of radius $\tfrac12$ is the Bures picture, imported by monotonicity; the corpus fixes its boundary value, not its interior. Last, the claim that no preparation reaches exact purity needs a premise about couplings that the algebra does not supply, as §*The Ideal Boundary* states. §*The Thermodynamic Reading* is downstream of the thermal reading: its path, its two ends, Curie's law and the Schottky form are consequences of the Gibbs formula, and they are conditional on it.
+**Seven further statements are readings, and the corpus says so at the sites.** The identification of $N$ with *impurity* is a name for the eigenvalue product. The thermal reading requires the identification $\beta=1/T$ and the Gibbs construction. The concurrence formula imports the standard two-qubit expression for a pure pair; the framework computes the reduced state's norm and does not by itself define an entanglement measure. The identification of $\mathbb{B}_{\Psi}$ with the state space of a physical theory is the programme's step, not the algebra's. The reading of the radius as a speed, $r=\tanh\rho$, is the Klein model of velocity space: the algebra supplies the ball and the boost, not the word *velocity*. And the hemisphere of radius $\tfrac12$ is the Bures picture, imported by monotonicity; the corpus fixes its boundary value, not its interior. Last, the claim that no preparation reaches exact purity needs a premise about couplings that the algebra does not supply, as §*The Ideal Boundary* states. §*The Thermodynamic Reading* is downstream of the thermal reading: its path, its two ends, Curie's law and the Schottky form are consequences of the Gibbs formula, and they are conditional on it.
 
 **A reader who wants the algebra and not the programme can keep the forced list and drop the readings.** Everything in §*The State Slice*, §*The Picture* and §*The Ideal Boundary* survives the drop except the words *entropy in the thermodynamic sense*, *temperature*, *entanglement*, *speed*, *Bures* and *unreachable in practice*.
 
@@ -831,7 +831,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 
 **Temperature is a rapidity.** The identification $\theta=\beta\lvert\vec h_\Psi\rvert$ makes the thermal family one renormalised congruence orbit of the centre: $r=\tanh\theta$ and $N=1/(4\cosh^{2}\theta)$, with rapidities adding and radii composing by the velocity-addition law. The orbit itself keeps $N=\tfrac14$; only the division by $2\,\mathrm{Sc}$ produces the running impurity, which is why the family is a family of frames.
 
-**Temperature traverses the ball, and the third law is the far end of the traverse.** The Gibbs state is $\vec s_\Psi=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$, with $N=1/(4\cosh^{2}x)$ and $x=\beta\lvert\vec h_\Psi\rvert$. $T=\infty$ is the centre, $N=\tfrac14$; $T=0$ is the boundary, $N=0$, reached only as a limit. Curie's law is the linear term, $\lvert\vec s_\Psi\rvert\approx\lvert\vec h_\Psi\rvert/(TT)$; the entropy vanishes exponentially, $S_{\mathrm{vN}}\sim2xe^{-2x}$; and a central Hamiltonian makes the path a point, so the reading needs a gap.
+**Temperature traverses the ball, and the third law is the far end of the traverse.** The Gibbs state is $\vec s_\Psi=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$, with $N=1/(4\cosh^{2}x)$ and $x=\beta\lvert\vec h_\Psi\rvert$. $T=\infty$ is the centre, $N=\tfrac14$; $T=0$ is the boundary, $N=0$, reached only as a limit. Curie's law is the linear term, $\lvert\vec s_\Psi\rvert\approx\lvert\vec h_\Psi\rvert/T$; the entropy vanishes exponentially, $S_{\mathrm{vN}}\sim2xe^{-2x}$; and a central Hamiltonian makes the path a point, so the reading needs a gap.
 
 **Four objections, and three are answered by existing articles.** No generator for the path (obstruction O18, and the path is excluded from the reversible group since it crosses level sets of $N$); no principle selecting the channel (unitality is exactly the fixing of the centre); the third law reproduced and not derived (the Nernst form is untouched); the level ceiling proved, not open (every module is a sum of two-dimensional copies, and infinite dimension is allowed). Only the selection of the channel is a genuine gap.
 

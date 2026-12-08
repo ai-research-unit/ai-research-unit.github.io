@@ -12,9 +12,9 @@ The equation of state of the biquaternion fluid is $p_{\mathrm{eff}}=p_{\mathrm{
 From [The Local Thermal Structure: the Temperature as the Scale of Imaginary Time](the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html),
 
 $$
-\beta=\frac{m\,c}{2\pi\nu_m\,T},
+\beta=\frac{1}{2\pi T},
 \qquad
-c\beta=\frac{m\,c^{2}}{2\pi\nu_m\,T},
+c\beta=\frac{c}{2\pi T},
 $$
 
 the imaginary-time circumference and the same span in the material sector's units. Both displays are quotations. The article uses $\beta$ as the variable conjugate to the entropy density, that is, as the variable in which the Gibbs–Duhem relation reads $\partial p_{\mathrm{th}}/\partial\beta=-(\beta/T)\,s_{\mathrm{ent}}$, which [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html) established; it does not re-derive the relation between $\beta$ and $T$, and a reader who wants the counting of Matsubara modes goes to the article cited.
@@ -123,7 +123,7 @@ p_{\mathrm{qnt}}\sim\frac{c}{(2\pi)^{2}\nu_m}\frac{\rho_{\mathrm{num}}}{L^{2}},
 \frac{p_{\mathrm{qnt}}}{w_{\mathrm{fl}}}\sim\frac{1}{(2\pi)^{2} m^{2}c^{2}L^{2}}=\frac{1}{4\pi^{2}\nu_m^{2}L^{2}},
 $$
 
-where the second step uses $w_{\mathrm{fl}}\sim\rho_{\mathrm{num}}mc^{2}$ for a fluid at rest and $\frac{1}{2\pi\nu_m}$ for the field's own length. The ratio is the square of the field's length $1/\nu_m$ to the density's length — the corpus's only dimensionless small parameter in this sector — and it is the expansion parameter of every gradient correction in the category.
+where the second step uses $w_{\mathrm{fl}}\sim\rho_{\mathrm{num}}m$ for a fluid at rest and $\frac{1}{2\pi\nu_m}$ for the field's own length. The ratio is the square of the field's length $1/\nu_m$ to the density's length — the corpus's only dimensionless small parameter in this sector — and it is the expansion parameter of every gradient correction in the category.
 
 With $\rho_{\mathrm{num}}=\rho_{0}\exp(-r^{2}/(2\sigma^{2}))$ in one dimension,
 
@@ -188,7 +188,7 @@ A substance may have any $p_{\mathrm{th}}$ consistent with the three requirement
 
 ### The two limits
 
-The classical limit is $\varepsilon_{\mathrm{cls}}\to0$ at fixed state, and it leaves the thermal part alone. In that limit $p_{\mathrm{qnt}}\to0$, the equation of state becomes the function $p_{\mathrm{th}}(\rho_{\mathrm{num}},\beta)$, and the fluid is classical. The limit is singular in one respect: $\varepsilon_{\mathrm{cls}}\to0$ at fixed $\beta$ is $\beta \nu_m\to\infty$, since $\beta \nu_m=\beta mc$, so the classical limit is the limit in which the thermal circle is infinitely long compared with the field's length — the low-temperature limit of the same parameter.
+The classical limit is $\varepsilon_{\mathrm{cls}}\to0$ at fixed state, and it leaves the thermal part alone. In that limit $p_{\mathrm{qnt}}\to0$, the equation of state becomes the function $p_{\mathrm{th}}(\rho_{\mathrm{num}},\beta)$, and the fluid is classical. The limit is singular in one respect: $\varepsilon_{\mathrm{cls}}\to0$ at fixed $\beta$ is $\beta \nu_m\to\infty$, since $\beta\nu_m=\beta m$, so the classical limit is the limit in which the thermal circle is infinitely long compared with the field's length — the low-temperature limit of the same parameter.
 
 The other limit is $T\to0$ at fixed quantum of action, and it is the polar-form article's pure state. There the thermal part vanishes and the equation of state is
 
@@ -235,7 +235,7 @@ The pressure that appears in the entropy production of [The Local Entropy Curren
 
 ## Summary
 
-The equation of state is $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, with the thermal part a function of the proper density and the period, $p_{\mathrm{th}}=p_{\mathrm{th}}(\rho_{\mathrm{num}},\beta)$, and the quantum part a functional of the density field. The period is quoted: $\beta=mc/(2\pi\nu_mT)$, a length, with $c\beta=mc^{2}/(2\pi\nu_mT)$; nothing about it is derived here.
+The equation of state is $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, with the thermal part a function of the proper density and the period, $p_{\mathrm{th}}=p_{\mathrm{th}}(\rho_{\mathrm{num}},\beta)$, and the quantum part a functional of the density field. The period is quoted: $\beta=\frac{1}{2\pi T}$, a length, with $c\beta=\frac{c}{2\pi T}$; nothing about it is derived here.
 
 The thermal part closes through $p_{\mathrm{th}}=n_{\mathrm{num}}(\partial w_{\mathrm{fl}}/\partial n_{\mathrm{num}})_{s_{\mathrm{ent}}}-w_{\mathrm{fl}}$, which returns $p=\tfrac23w$ for a non-relativistic degenerate gas ($\gamma=\tfrac53$), $p=\tfrac13w$ for radiation ($\gamma=\tfrac43$), and $p=(\gamma-1)w$ for a general polytrope. In the corpus's variable radiation reads $p_{\mathrm{th}}=aA^{4}/(3\beta^{4})$ and $s_{\mathrm{ent}}=4aA^{3}/(3\beta^{3})$, with $\partial p_{\mathrm{th}}/\partial\beta=-4p_{\mathrm{th}}/\beta$ and the Gibbs–Duhem check $s_{\mathrm{ent}}=-(\beta/T)\partial p_{\mathrm{th}}/\partial\beta$ returning $4aT^{3}/3$. The thermal part is not barotropic in general; the barotropic case is the degenerate limit.
 
@@ -256,7 +256,7 @@ The named caution is that $p_{\mathrm{qnt}}$ is the scalar part of the quantum s
 | $w_{\mathrm{fl}}$ | Energy density |
 | $s_{\mathrm{ent}}$ | Entropy density |
 | $n_{\mathrm{num}}$ | Number density |
-| $\beta=\frac{m\,c}{2\pi\nu_m\,T}$ | Inverse temperature, the imaginary-time circumference; a length |
+| $\beta=\frac{1}{2\pi T}$ | Inverse temperature, the imaginary-time circumference; a length |
 | $c\beta=\frac{c}{2\pi T}$ | The same span in material units |
 | $T=A/\beta$ | Temperature |
 | $A=\frac{m}{2\pi\nu_m}=\frac{1}{2\pi}$ | The constant relating period and temperature, $\beta=A/T$ |

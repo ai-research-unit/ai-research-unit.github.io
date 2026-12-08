@@ -11,7 +11,7 @@
 
 ### 1. The complex potential, and duality purity
 
-With complex $\Pi$ and $\vec C$ on complexified Minkowski space, $\vec E=-\partial\vec C/\partial h_t-\vec\nabla_\Phi\Pi$, $\vec H=\vec\nabla_\Phi\times\vec C$ and $\vec N=\vec E+i\vec H$, the homogeneous Maxwell equations are equivalent to the single complex vector equation $\partial\vec C/\partial h_t+\vec\nabla_\Phi\Pi-i\vec\nabla_\Phi\times\vec C=0$ — three complex conditions on four complex unknowns — and equivalent again to $\vec E+i\vec H=0$, the duality-purity condition. In the corpus's naming, where $\vec H$ is read as $c\vec B$, $\vec E+i\vec H=0$ is the anti-self-dual sign, since the corpus calls $\vec E-ic\vec B=0$ self-dual. The system is invariant under an arbitrary smooth complex phase function, so one further condition may be imposed, the useful one being the complex Lorenz condition.
+With complex $\Pi$ and $\vec C$ on complexified Minkowski space, $\vec E=-\partial\vec C/\partial h_t-\vec\nabla_\Phi\Pi$, $\vec H=\vec\nabla_\Phi\times\vec C$ and $\vec N=\vec E+i\vec H$, the homogeneous Maxwell equations are equivalent to the single complex vector equation $\partial\vec C/\partial h_t+\vec\nabla_\Phi\Pi-i\vec\nabla_\Phi\times\vec C=0$ — three complex conditions on four complex unknowns — and equivalent again to $\vec E+i\vec H=0$, the duality-purity condition. In the corpus's naming, where $\vec H$ is read as $\vec B$, $\vec E+i\vec H=0$ is the anti-self-dual sign, since the corpus calls $\vec E-ic\vec B=0$ self-dual. The system is invariant under an arbitrary smooth complex phase function, so one further condition may be imposed, the useful one being the complex Lorenz condition.
 
 ### 2. Null coordinates turn it into a matrix and then into two components
 

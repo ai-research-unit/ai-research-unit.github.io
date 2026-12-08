@@ -212,7 +212,7 @@ and the Cramér–Rao bound is $\mathrm{Var}(\vartheta_{\mathrm{est}})\ge1/(mF(\
 **Landauer's principle.**
 
 $$
-\boxed{\;Q_{\min}=TT\log2\;}
+\boxed{\;Q_{\min}=T\log2\;}
 $$
 
 $$
@@ -221,7 +221,7 @@ $$
 
 **The non-trivial claim.** The erasure of one bit is the collapse of two idempotents into one, and the entropy drop is $\log2$ *because* the two idempotents are equiprobable in the erased state. The heat is the price of the sector exchange: the informational entropy is paid into the material sector as energy.
 
-**Maxwell's demon.** The demon measures and then acts; the measurement costs at least $TT\log2$ per bit when the record is erased, and the books balance. The algebra contributes the accounting: the record is an element of $\mathbb{B}_\Psi$, the erasure is a projection, and the energy is the scalar part of a material element.
+**Maxwell's demon.** The demon measures and then acts; the measurement costs at least $T\log2$ per bit when the record is erased, and the books balance. The algebra contributes the accounting: the record is an element of $\mathbb{B}_\Psi$, the erasure is a projection, and the energy is the scalar part of a material element.
 
 **Source.** `articles_physics/coarse-graining-and-the-biquaternion-entropy-functional.md`, `articles_internal/archives/Standard Model Approximations/fisher-information-and-the-biquaternion-norm.md`, `articles_internal/archives/Standard Model Approximations/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework.md`, `articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.md`, `articles_physics/maxwells-demon-and-the-informational-sector-in-biquaternionic-form.md`.
 

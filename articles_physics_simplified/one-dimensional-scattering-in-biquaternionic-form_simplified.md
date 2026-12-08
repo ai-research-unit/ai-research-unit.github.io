@@ -5,7 +5,7 @@
 
 **Claim.** Because $H=[-\frac{1}{8\pi^{2}m}\partial^{2}/\partial R_x^{2}+V(r_x)]e_t$ is a multiple of the identity, the scattering matrix is $\tilde{\mathcal S}_\Psi=S\otimes I_2$: every amplitude is a scalar function of the wave vector, the module is scattered trivially, and there is no spin-flip channel of any kind.
 
-**Symbols:** $V$ the potential; $V_0$ its height; $E$ the energy; $m$ the mass; $\nu_m=mc$ the mass wave number; $\nu_\Phi$ the wave number with $2\pi\nu_\Phi=\sqrt{(2\pi)^{2}2m(E-V)/h^{2}}$; $\nu_{\Phi,\mathrm{ev}}$ the decay constant when $E<V$; $t$, $r$ the transmission and reflection amplitudes; $R=\lvert r\rvert^{2}$, $T=\lvert t\rvert^{2}$; $\digamma_{\mathrm{pot}}$ the delta strength; $\beta=\frac{2\pi m\digamma_{\mathrm{pot}}}{h^{2}\nu_\Phi}$; $n_b$ the bound-state count; $\delta=\arg t$.
+**Symbols:** $V$ the potential; $V_0$ its height; $E$ the energy; $m$ the mass; $\nu_m=m$ the mass wave number; $\nu_\Phi$ the wave number with $2\pi\nu_\Phi=\sqrt{(2\pi)^{2}2m(E-V)/h^{2}}$; $\nu_{\Phi,\mathrm{ev}}$ the decay constant when $E<V$; $t$, $r$ the transmission and reflection amplitudes; $R=\lvert r\rvert^{2}$, $T=\lvert t\rvert^{2}$; $\digamma_{\mathrm{pot}}$ the delta strength; $\beta=\frac{2\pi m\digamma_{\mathrm{pot}}}{h^{2}\nu_\Phi}$; $n_b$ the bound-state count; $\delta=\arg t$.
 
 ## The Load-Bearing Ideas
 

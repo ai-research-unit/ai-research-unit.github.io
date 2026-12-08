@@ -5,7 +5,7 @@
 
 **Claim.** An anomaly is a classical symmetry that quantisation destroys — exactly, at one loop, and unrenormalised — and in this framework the axial anomaly's density is $-\frac{e^2}{2\pi^2}I_2$, a multiple of the field invariant $\vec E\cdot\vec B$, while the framework's own $\mathrm{U}(1)$ and $\mathrm{SU}(2)$ are anomaly-free identically, so the Standard Model's four cancellation conditions are transcribed and satisfied rather than derived.
 
-**Symbols:** $\tilde{\Xi}$ the state, an element of $\mathbb{B}$; $\nu_m=mc$ the mass wave number; $\mathsf{V}_{\mathrm{vol}}$ the chirality (volume-element) basis operator, equal to $-iR_{\vec e_z}$ and to $i$ times the fifth basis operator; $\tilde{\Xi}^{\dagger}iR_{\mathrm{axf},\vec e_x}$ the Dirac adjoint, a pairing and not a basis operator; $j_{5\imath}$ the axial current; $F_{\imath\jmath}$ the field strength with $F_{r'_ti}=E_i$, $F_{ij}=\epsilon_{\imath\jmath\ell}B_\imath$; $I_2=\vec E\cdot\vec B$; $Y$ the hypercharge; $T_a$ the symmetry generators; $\varkappa$ the central charge.
+**Symbols:** $\tilde{\Xi}$ the state, an element of $\mathbb{B}$; $\nu_m=m$ the mass wave number; $\mathsf{V}_{\mathrm{vol}}$ the chirality (volume-element) basis operator, equal to $-iR_{\vec e_z}$ and to $i$ times the fifth basis operator; $\tilde{\Xi}^{\dagger}iR_{\mathrm{axf},\vec e_x}$ the Dirac adjoint, a pairing and not a basis operator; $j_{5\imath}$ the axial current; $F_{\imath\jmath}$ the field strength with $F_{r'_ti}=E_i$, $F_{ij}=\epsilon_{\imath\jmath\ell}B_\imath$; $I_2=\vec E\cdot\vec B$; $Y$ the hypercharge; $T_a$ the symmetry generators; $\varkappa$ the central charge.
 
 ## The Load-Bearing Ideas
 

@@ -15,8 +15,8 @@ the momentum's rotation rate is $g/2$, and on a massive carrier this ratio coinc
 ratio, which is $1$, exactly when $g=2$. The coincidence is broken at one loop by $g-2=\alpha/\pi=2.32\times10^{-3}$.
 The title's second coincidence is the kinematical one: on a massive carrier the de Broglie relation
 $p=\gamma mv$ ties the short-wavelength parameter to the velocity ratio,
-$\varepsilon=\lambda/(2\pi L)=(\lambda_{m_e}/(2\pi L))c/(\gamma v)$, so $\varepsilon$ can be made small only by
-sending $v\to c$.
+$\varepsilon=\lambda/(2\pi L)=(\lambda_{m_e}/(2\pi L))1/(\gamma v)$, so $\varepsilon$ can be made small only by
+sending $v\to1$.
 
 **The answer.**
 
@@ -76,12 +76,12 @@ identifies the two.
 
 **The velocity coincidence.** On a massive carrier the wavelength is not an independent datum: it is
 $\lambda=2\pi/p$ with $p=\gamma mv$, so the short-wavelength parameter is
-$\varepsilon=1/(pL)=(\lambda_{m_e}/(2\pi L))\,c/(\gamma v)$. For a Coulomb centre the bracket is $Z\alpha$, so
-$\varepsilon=Z\alpha\,c/(\gamma v)$: at $\gamma=1$ the parameter is larger than $Z\alpha$ and grows as the
+$\varepsilon=1/(pL)=(\lambda_{m_e}/(2\pi L))\,1/(\gamma v)$. For a Coulomb centre the bracket is $Z\alpha$, so
+$\varepsilon=Z\alpha\,1/(\gamma v)$: at $\gamma=1$ the parameter is larger than $Z\alpha$ and grows as the
 carrier slows, and it falls only as the carrier becomes ultra-relativistic. The short-wavelength corner is therefore
 a high-velocity corner on a massive carrier, and $\varepsilon$ and $v$ are one number up to the factor
 $\lambda_{m_e}/(2\pi L)$ — the identity the title calls the coincidence. On a massless carrier the wavelength and
-the speed are both fixed by the energy, and the two parameters collapse into the single statement $v=c$.
+the speed are both fixed by the energy, and the two parameters collapse into the single statement $v=1$.
 
 **Why the coincidence is not an accident.** The value $g=2$ is the value for which the Dirac equation's magnetic
 moment is the minimal one, and the minimal coupling's spin transport is the momentum's. The coincidence is therefore
@@ -206,7 +206,7 @@ automatically, which is why the corpus's exact-solution articles can bypass the 
 13. The curved ray. Spin follows momentum at $g=2$.
 14. The muon. The anomalous precession's measurement.
 15. The two comparisons. $\alpha/\pi$ against $Z\alpha=7.3\times10^{-3}$; and
-$\varepsilon=(\lambda_{m_e}/(2\pi L))c/(\gamma v)=Z\alpha\,c/(\gamma v)$, so $\varepsilon$ is a velocity
+$\varepsilon=(\lambda_{m_e}/(2\pi L))1/(\gamma v)=Z\alpha\,1/(\gamma v)$, so $\varepsilon$ is a velocity
 parameter on a massive carrier.
 
 ## Summary

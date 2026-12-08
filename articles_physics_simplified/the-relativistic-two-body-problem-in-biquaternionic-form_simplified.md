@@ -100,7 +100,7 @@ $$
 an element of $\mathbb{B}_{\Phi}$ with $\langle\tilde{V}_{\Phi,2|1}\rangle_{\natural}=-1$, hence timelike. Because the pairing is invariant under rotor conjugation, the relative Lorentz factor is read off without performing the boost:
 
 $$
-\gamma_{\mathrm{rel}}=-\frac{\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle}{}=\gamma_1\gamma_2\Bigl(1-\vec v_1\cdot\vec v_2\Bigr)\ge1,
+\gamma_{\mathrm{rel}}=-\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle=\gamma_1\gamma_2\Bigl(1-\vec v_1\cdot\vec v_2\Bigr)\ge1,
 $$
 
 equal to $1$ exactly when $\vec v_1=\vec v_2$. With the *relative rapidity* defined by $\cosh\theta_{\mathrm{rpd},\mathrm{rel}}=\gamma_{\mathrm{rel}}$, the relative speed is $v_{\mathrm{rel}}=\tanh\theta_{\mathrm{rpd},\mathrm{rel}}$, and in an arbitrary frame

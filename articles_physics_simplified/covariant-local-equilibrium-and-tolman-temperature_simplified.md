@@ -44,10 +44,10 @@ Evaluated with $c=2$, central differences of step $10^{-6}$, at the event $(r'_t
 ### 6. The pointwise temperature and Tolman's law, quoted
 
 $$
-\beta=\frac{mc}{2\pi\nu_mT},\qquad c\beta=\frac{c}{2\pi T},
+\beta=\frac{1}{2\pi T},\qquad c\beta=\frac{c}{2\pi T},
 $$
 
-the imaginary-time circumference as the length $c\beta$, because $r'_t$ is a length and the KMS shift is $r'_t\mapsto r'_t+i c\beta$; $\beta$ itself is the inverse temperature, a time. The numerical check of the second display was at $T=7.67\times10^{-33}$, $8.45\times10^{-31}$ and $2.82\times10^{-30}$, where the ratio of the material-sector circumference to $\beta c$ came out as $1$ to twelve decimal places — quoted, not derived. The letter is not free: the form with no $c$ belongs to a description whose temporal coordinate is a time; here the temporal coordinate is a length, so the circumference is $c\beta$ and the $\frac{1}{2\pi}$ appears with the $c$ converting length to time — a reader who identifies the circumference with $\beta$ will find every subsequent length display off by that factor.
+the imaginary-time circumference as the length $c\beta$, because $r'_t$ is a length and the KMS shift is $r'_t\mapsto r'_t+i c\beta$; $\beta$ itself is the inverse temperature, a time. The second display's numerical check is withdrawn: the ratio it compared is $1$ by the definition of $\beta$, and the three temperatures $T=7.67\times10^{-33}$, $8.45\times10^{-31}$ and $2.82\times10^{-30}$ are quoted with their periods $\beta=2.074\times10^{31}$, $1.885\times10^{29}$ and $5.652\times10^{28}$ — quoted, not derived. The letter is not free: the form with no $c$ belongs to a description whose temporal coordinate is a time; here the temporal coordinate is a length, so the circumference is $c\beta$ and the $\frac{1}{2\pi}$ appears with the $c$ converting length to time — a reader who identifies the circumference with $\beta$ will find every subsequent length display off by that factor.
 
 Tolman's law: the local temperature is inversely proportional to the local speed of light,
 
@@ -99,7 +99,7 @@ A flow satisfying both is a uniform translation, and it is the only one; one sat
 2. Rigidity is the vanishing of the symmetric part of the velocity's gradient — ten equations on four functions, cut down by the unit norm and flatness — and it leaves the antisymmetric part, the vorticity, completely free.
 3. Its three consequences are a constant time-dilation factor in time, no expansion and no shear, and an acceleration locked to the rapidity gradient, so that the only global rigid flow is uniform translation and the relativistic rigid rotation fails in two families of entries.
 4. The check returns $0$ exactly for the translation and $0.471\,438$ for the transverse shear, equal to $c\cosh\theta\,\partial_{r_x}\theta$, with $0.225\,583$ in the acceleration entry.
-5. The pointwise period $\beta=mc/(2\pi\nu_mT)$ satisfies the condition exactly where the medium is uniform and fails elsewhere by the logarithmic gradient of the Tolman temperature $Tc=\text{const}$, so the equilibrium is local — which is standard thermodynamics in the corpus's letters, adding only the spelling.
+5. The pointwise period $\beta=\frac{1}{2\pi T}$ satisfies the condition exactly where the medium is uniform and fails elsewhere by the logarithmic gradient of the Tolman temperature $Tc=\text{const}$, so the equilibrium is local — which is standard thermodynamics in the corpus's letters, adding only the spelling.
 
 ## One-Sentence Version
 

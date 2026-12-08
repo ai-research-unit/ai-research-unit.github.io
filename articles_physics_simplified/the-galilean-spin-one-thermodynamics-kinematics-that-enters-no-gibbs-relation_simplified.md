@@ -1,5 +1,9 @@
 # __The Galilean Spin-One Thermodynamics: Kinematics That Enters No Gibbs Relation (simplified)__
 
+<!-- migration: name — the letter $c$ in this article is the light speed as the object the Galilean
+limit removes: the article's statement is `no c, no h`, and every $c$ names that absence rather than a
+quantity set to one. Read at the ninth pass; no site is work. -->
+
 ----> <a href="../articles_physics/the-galilean-spin-one-thermodynamics-kinematics-that-enters-no-gibbs-relation.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 

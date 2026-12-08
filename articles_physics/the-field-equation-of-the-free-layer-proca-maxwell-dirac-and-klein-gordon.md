@@ -295,7 +295,7 @@ limits are the ones the case tree uses.
 term breaks the invariance. The check is the divergence condition.
 
 **The biquaternion check.** The three biquaternion forms reproduce the three equations, with the mass as the wave
-number \(\nu_m=mc\). The check is the factor \(4\pi^2\nu_m^2\).
+number \(\nu_m=m\). The check is the factor \(4\pi^2\nu_m^2\).
 
 ## Summary
 

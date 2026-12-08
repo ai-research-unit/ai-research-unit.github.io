@@ -72,7 +72,7 @@ The number is a quarter of the square of the trajectory's speed in units of $c$,
 it. A trajectory is a solution and carries a velocity; a density is a functional of fields and carries none until a
 solution is chosen. That is why the budget is empty for want of a quantity rather than a symbol.
 
-At $v=0.1c$ the relative size is $2.5\times10^{-3}$; at $v=0.01c$, $2.5\times10^{-5}$. The same carrier presents
+At $v=0.1$ the relative size is $2.5\times10^{-3}$; at $v=0.01$, $2.5\times10^{-5}$. The same carrier presents
 every value, depending on how it is prepared.
 
 ## What the Article Does Not Claim

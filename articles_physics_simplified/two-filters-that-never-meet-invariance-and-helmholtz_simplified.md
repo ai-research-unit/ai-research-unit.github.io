@@ -22,7 +22,7 @@ The rows that matter are the fourth and the last: the second filter has no group
 
 ### 2. The test is self-adjointness of the linearisation
 
-Given $E_{a}(\xi,\partial_{\imath}\xi,\partial_{\imath}\partial_{\jmath}\xi)=0$ with $a=1,\dots,N$, the question is not whether a solution can be found — every equation has solutions — but whether $E_{a}=\delta S/\delta\xi_{a}$ for some $S=\int d^{4}r\,\mathcal{L}$ with $d^{4}r=d^{4}x=d^{4}r_{\Phi}$ the older measure (the frame article's $1/c$ is in the measure), where $\delta/\delta\xi_{a}$ is the variational derivative. With $u_{a}$ a variation, $DE$ the linearisation, and the pairing $\langle u,v\rangle=\int d^{4}r\sum_{a}u_{a}v_{a}$, the test is
+Given $E_{a}(\xi,\partial_{\imath}\xi,\partial_{\imath}\partial_{\jmath}\xi)=0$ with $a=1,\dots,N$, the question is not whether a solution can be found — every equation has solutions — but whether $E_{a}=\delta S/\delta\xi_{a}$ for some $S=\int d^{4}r\,\mathcal{L}$ with $d^{4}r=d^{4}x=d^{4}r_{\Phi}$ the older measure, where $\delta/\delta\xi_{a}$ is the variational derivative. With $u_{a}$ a variation, $DE$ the linearisation, and the pairing $\langle u,v\rangle=\int d^{4}r\sum_{a}u_{a}v_{a}$, the test is
 
 $$
 E\text{ is variational at unit multiplier}\iff DE=(DE)^{\dagger},

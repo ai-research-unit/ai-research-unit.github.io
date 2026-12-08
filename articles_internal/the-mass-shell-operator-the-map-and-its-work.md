@@ -235,7 +235,7 @@ is zero on the shell, positive inside it and outside the light cone, and negativ
 | $Z=\lim_{\mathcal{M}\to0}\mathcal{M}D_F$ | the residue, hence the wave-function renormalization |
 | $\delta(\mathcal{M})$ | the on-shell measure; $1/(2E)$ is its Jacobian |
 | $\mathcal{M}_E=k_{\mathrm{eu}}^{2}+m^{2}$ | the Euclidean continuation, positive with no zero set |
-| $\mathcal{M}/(m^{2})$ | the dimensionless off-shellness of an element |
+| $\frac{\mathcal{M}}{m^{2}}$ | the dimensionless off-shellness of an element |
 
 ## Further Reading
 

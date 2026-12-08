@@ -52,7 +52,7 @@ A thermal pressure satisfies the Euler relation and the Gibbs–Duhem relation a
 From the local thermal structure article,
 
 $$
-\beta(x)=\frac{m\,c}{2\pi\nu_m\,T(x)},
+\beta(x)=\frac{1}{2\pi T},
 \qquad
 T(x)\,c(x)=\text{const}
 $$
@@ -261,7 +261,7 @@ The quantum part violates determinacy at second order: $p_{\mathrm{qnt}}=\rho_{\
 | $s_{\mathrm{ent}}$ | Entropy density |
 | $n_{\mathrm{num}}$ | Number density |
 | $\mu_{\mathrm{chm}}$ | Chemical potential |
-| $\beta(x)=\frac{m\,c}{2\pi\nu_m\,T(x)}$ | Local inverse temperature, a length |
+| $\beta(x)=\frac{1}{2\pi T}$ | Local inverse temperature, a length |
 | $T(x)$ | Local temperature |
 | $\nu_m$ | Mass wave number |
 | $\tilde V_\Phi=\tilde P_\Phi/m$ | Flow element, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |

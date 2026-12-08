@@ -174,7 +174,7 @@ $$
 is the statement that the four-momentum
 
 $$
-P_{\jmath} = \frac{1}{c}\int T_{t\jmath}\,d^3r
+P_{\jmath} = \int T_{t\jmath}\,d^3r
 $$
 
 is time-independent, which follows by integrating the conservation law over a spatial volume and using the vanishing of the flux at infinity.

@@ -156,7 +156,7 @@ accuracy, and its first correction is $\varepsilon^{2}$.
 
 **The two carriers, one parameter.** For the photon the parameter is $\lambda/(2\pi L)$ with
 $\lambda=2\pi/k$; for the electron it is $\lambda_{m_e}/(2\pi L)$ times $c/(\gamma v)$. The two are not equal, and
-their ratio is the carrier's momentum in units of its mass, $(p/mc)^{-1}$ for the photon's case and
+their ratio is the carrier's momentum in units of its mass, $(p/m)^{-1}$ for the photon's case and
 $(\gamma v)^{-1}$ for the electron's.
 
 **What a subtraction would be.** There is nothing divergent to subtract: the phase is finite and exact in $Z\alpha$,
@@ -175,7 +175,7 @@ the exponentiation intact, so the corner's result is its leading term rather tha
 
 **The deformation to a massless carrier.** A photon has no rest mass, so its Compton wavelength is infinite and its
 ratio to the inhomogeneity is $\lambda/(2\pi L)$ alone. The electron's ratio carries the extra $c/(\gamma v)$ because
-its Compton wavelength is finite, and the coincidence of the two ratios at $\gamma v=c$ is the article's subject.
+its Compton wavelength is finite, and the coincidence of the two ratios at $\gamma v=1$ is the article's subject.
 
 **The branch with no carrier mass.** Taking $m\to0$ at fixed momentum sends the electron's ratio to zero and makes
 the electron's eikonal coincide with the photon's. The branch is the massless limit and it is not the physical one,
@@ -190,7 +190,7 @@ $3.8\times10^{-5}$ at optical wavelengths; for a electron of energy $3.268\times
 $\lambda_{m_e}/(2\pi L)c/(\gamma v)=3.9\times10^{-13}\times1.4\times10^{-4}=5.4\times10^{-17}$. The two are not equal,
 and the ratio is the carrier's $\gamma$ in units of the mass.
 
-**The equality's condition.** The two ratios coincide when $\gamma v=c$, which no massive carrier reaches. The
+**The equality's condition.** The two ratios coincide when $\gamma v=1$, which no massive carrier reaches. The
 coincidence is therefore an identity in the massless limit and an inequality in every physical case, and the
 article's title states the inequality rather than a limit.
 

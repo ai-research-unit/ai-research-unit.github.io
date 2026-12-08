@@ -3,9 +3,9 @@
 ----> <a href="../articles_physics/the-classical-spin-one-fluid-the-proca-current-the-stiff-equation-of-state-and-the-constraint.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A classical massive vector field is a fluid — $A_\imath=\varrho u_\imath$ with continuity $\partial_\imath(\varrho u_\imath)=0$, an Euler equation that is the part of the field equation orthogonal to $u$, and the stiff equation of state $\epsilon=p=\frac12m^{2}\varrho^{2}$ with $c_s=c$ — and it is the quantum Proca fluid with the quantum reading removed and nothing else changed.
+**Claim.** A classical massive vector field is a fluid — $A_\imath=\varrho u_\imath$ with continuity $\partial_\imath(\varrho u_\imath)=0$, an Euler equation that is the part of the field equation orthogonal to $u$, and the stiff equation of state $\epsilon=p=\frac12m^{2}\varrho^{2}$ with $c_s=1$ — and it is the quantum Proca fluid with the quantum reading removed and nothing else changed.
 
-**Symbols:** $\tilde A_\Phi$ the real word with scale $\varrho>0$, sign $\varepsilon=\pm1$, boost $\tilde U_{\Psi,\mathrm b}$ and, on the spacelike branch, unit axis $\vec u_{\mathrm b}$; $\langle\cdot\rangle_{\natural}$ the biquaternion norm; $A_\imath=\varrho u_\imath$ with $u_\imath$ the unit flow; $\Gamma_\imath=\tilde A_\Phi^{-1}\partial_\imath\tilde A_\Phi-\partial_\imath\ln\varrho$ the boost's connection; $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the field strength; $\nu_m=mc$; $\varepsilon$ the energy density, $p$ the pressure, $c_s$ the sound speed; $S$ the action.
+**Symbols:** $\tilde A_\Phi$ the real word with scale $\varrho>0$, sign $\varepsilon=\pm1$, boost $\tilde U_{\Psi,\mathrm b}$ and, on the spacelike branch, unit axis $\vec u_{\mathrm b}$; $\langle\cdot\rangle_{\natural}$ the biquaternion norm; $A_\imath=\varrho u_\imath$ with $u_\imath$ the unit flow; $\Gamma_\imath=\tilde A_\Phi^{-1}\partial_\imath\tilde A_\Phi-\partial_\imath\ln\varrho$ the boost's connection; $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the field strength; $\nu_m=m$; $\varepsilon$ the energy density, $p$ the pressure, $c_s$ the sound speed; $S$ the action.
 
 ## The Load-Bearing Ideas
 
@@ -42,7 +42,7 @@ It does not claim a phase or a rotor in this chart, hence no momentum bracket an
 1. The Proca chart is a scale and a direction with four parameters and no phase or rotor, so it has two brackets and not four.
 2. The divergence of the antisymmetric field equation makes the Lorenz condition the continuity equation.
 3. The orthogonal part of the field equation is Euler's, with the density gradient as the only force and no vorticity source.
-4. The mass term alone gives an isotropic stress with $\epsilon=p=\frac12m^{2}\varrho^{2}$ and $c_s=c$, so the fluid is stiff.
+4. The mass term alone gives an isotropic stress with $\epsilon=p=\frac12m^{2}\varrho^{2}$ and $c_s=1$, so the fluid is stiff.
 5. The Hessian's rank of three makes the third polarisation a constraint, and the limit's patchwise frame condition is the same fact in another vocabulary.
 
 ## One-Sentence Version

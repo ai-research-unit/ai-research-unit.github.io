@@ -141,7 +141,7 @@ part" without saying which subtraction it used has quoted two numbers that are n
 composite's contribution is to insist that only the sum is an observable.
 
 
-**The size in quarkonium.** For charmonium the velocity is about $0.5c$, so $v^{2}$ is $0.24$, and
+**The size in quarkonium.** For charmonium the velocity is about $0.5$, so $v^{2}$ is $0.24$, and
 $\alpha_s(m_c)/\pi$ is about $0.08$. Their product is $0.019$: the mixed correction is two per cent, which is the size
 of the discrepancy between a leading-order potential-model calculation and the measured spectrum. The strong sector
 does not have the luxury of dropping the product, because the product is not small. That is the same statement as

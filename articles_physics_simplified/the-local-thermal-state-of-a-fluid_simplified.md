@@ -13,7 +13,7 @@ and the same Tolman relation, so the norm is $-c^{2}$ rather than $-1$. -->
 ### 1. The data: three fields, plus the period, and nothing else independent
 
 $$
-\rho_{\mathrm{num}}(x)=\lVert\tilde\Xi(x)\rVert^{2},\qquad p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}},\qquad \beta(x)=\frac{mc}{2\pi\nu_mT(x)},\qquad T(x)c(x)=\text{const},
+\rho_{\mathrm{num}}(x)=\lVert\tilde\Xi(x)\rVert^{2},\qquad p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}},\qquad \beta(x)=\frac{1}{2\pi T(x)},\qquad T(x)c(x)=\text{const},
 $$
 
 with $\tilde\Xi$ the field element, $\lVert\cdot\rVert$ the norm at the event in the local frame, $m$ the mass, $c$ the light speed, $\nu_m$ the mass frequency, $T$ the temperature, $p_{\mathrm{qnt}}$ the zero-temperature gradient part, and the last display Tolman's law as quoted — the period and the local light speed trade off along an equilibrium, which is how the corpus writes that a temperature field in a gravitational field is not constant.
@@ -109,7 +109,7 @@ Numerically, at $a=1$, $T=2$: $p_{\mathrm{th}}=16/3=5.333\,333\,333$, $s_{\mathr
 
 ## Five-Sentence Summary
 
-1. The local thermal state is the triple of density $\lVert\tilde\Xi\rVert^{2}$, thermal pressure and flow element $\tilde P_\Phi/m$ of norm $-c^{2}$, read at the pointwise period $\beta(x)=mc/(2\pi\nu_mT(x))$, with the entropy density and chemical potential functions of these rather than independent fields.
+1. The local thermal state is the triple of density $\lVert\tilde\Xi\rVert^{2}$, thermal pressure and flow element $\tilde P_\Phi/m$ of norm $-c^{2}$, read at the pointwise period $\beta(x)=\frac{1}{2\pi T}$, with the entropy density and chemical potential functions of these rather than independent fields.
 2. The flow's gradient decomposes into expansion, vorticity and acceleration with all indices low, and the rigidity condition kills the expansion and shear while the rotating case moves to the thermal form with $T$ in the denominator.
 3. A local equation of state must be determinate, thermodynamically consistent and integrable, and determinacy holds only for a rigid flow, since an expanding one adds $-\zeta\theta$ and with it a dependence on the neighbourhood.
 4. Consistency is Euler's relation and Gibbs–Duhem, giving $\partial p_{\mathrm{th}}/\partial\beta=-(\beta/T)s_{\mathrm{ent}}$, and integrability is the existence of one potential $f$ whose mixed derivatives commute — the requirement most often skipped because the two identities can be imposed without one.

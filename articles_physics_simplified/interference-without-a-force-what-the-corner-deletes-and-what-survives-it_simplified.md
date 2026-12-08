@@ -34,7 +34,7 @@ $$
 
 At $L=6.19\times10^{32}$ and $d=6.19\times10^{31}$ the electron gives $1.50\times10^{24}$ with its Compton wavelength and
 $7.42\times10^{26}$ with its de Broglie wavelength at $v=2.0\times10^{-3}$. The corner's own parameter $\varepsilon$ enters through
-the Compton length and must be multiplied by $c/v$ to give the pattern's wavelength: $\varepsilon$ alone does not
+the Compton length and must be multiplied by $1/v$ to give the pattern's wavelength: $\varepsilon$ alone does not
 print the spacing, and that is why the corner's edge is a statement about the apparatus.
 
 ### 3. The transport survives

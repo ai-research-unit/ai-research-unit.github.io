@@ -75,7 +75,7 @@ $$
 \qquad
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R} .
 $$
-Each member acts by left multiplication, and the mass pairs the two values. Applied twice, the pair gives the scalar equation $\Box_\Phi\tilde{Ξ}=4\pi^{2}\nu_m^{2}\tilde{Ξ}$ on each value, because $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$. That is the whole of the mass, and it is why the article never writes a one-field first-order equation with a mass: in this algebra there is none. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Each member acts by left multiplication, and the mass pairs the two values. Applied twice, the pair gives the scalar equation $\Box_\Phi\tilde{Ξ}=4\pi^{2}\nu_m^{2}\tilde{Ξ}$ on each value, because $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$. That is the whole of the mass, and it is why the article never writes a one-field first-order equation with a mass: in this algebra there is none. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 **The pseudoscalar.** The chirality of the frame is the element
 $$

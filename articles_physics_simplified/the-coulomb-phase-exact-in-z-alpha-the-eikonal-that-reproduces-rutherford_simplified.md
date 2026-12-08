@@ -80,7 +80,7 @@ The phase is exact in $Z\alpha$ and approximate in $\varepsilon=\lambda/(2\pi L)
 
 ## Five-Sentence Summary
 
-1. The Coulomb eikonal phase is $2\eta\ln(b_0/b)$ with $\eta=Z\alpha/v$, the potential's line integral; it is $2Z\alpha\ln(b_0/b)$ at $v\to c$.
+1. The Coulomb eikonal phase is $2\eta\ln(b_0/b)$ with $\eta=Z\alpha/v$, the potential's line integral; it is $2Z\alpha\ln(b_0/b)$ at $v\to1$.
 2. Its exponential sums the Born series exactly in $Z\alpha$, truncating only in $\varepsilon=1/(pb)$.
 3. Its Fourier transform is the power $q^{-2-4i\eta}$, whose modulus squared is Rutherford.
 4. The complex power's phase is the observable Coulomb logarithm, invisible in the cross section but visible in interference.

@@ -29,7 +29,7 @@ $$
 E_a=\frac{\delta S}{\delta\xi_a},\qquad S=\int d^4r\;\mathcal L ,
 $$
 
-with $d^4r=d^4x=c\,d^4r_\Phi$ the older measure, so the $1/c$ of the frame action is carried by the measure; $\delta/\delta\xi_a$ is the variational derivative. The question is not whether a solution can be found — every equation has solutions — but whether the equation is the stationarity condition of a functional.
+with $d^4r=d^4x=d^4r_\Phi$ the older measure, the single factor the frame action would carry being one and printed by neither; $\delta/\delta\xi_a$ is the variational derivative. The question is not whether a solution can be found — every equation has solutions — but whether the equation is the stationarity condition of a functional.
 
 Why it is a question with a definite answer. The variational derivative is not an arbitrary operation. Its linearisation is self-adjoint by construction, because it is the second variation of a number and mixed partials commute. So an equation that is a variational derivative inherits a symmetry of its own linearisation, and that symmetry is testable without knowing $\mathcal L$. This is the whole content of the theorem: the symmetry is necessary, and Helmholtz proved it sufficient.
 
