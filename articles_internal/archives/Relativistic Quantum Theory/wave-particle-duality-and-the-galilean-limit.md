@@ -17,7 +17,7 @@ The two roots in the energy variable are separated by $2\sqrt{\nu_m^{2}+\nu_{\Ph
 
 The strongest objection is that this is a Taylor expansion about the mass shell, and that the content is standard. The expansion is real, and the article does not deny it. What the objection misses is that the truncation is exact in closed form, that the dropped term is a single named quantity rather than an error estimate, and that three qualitative facts change with the degree and none of them is small. The zero set changes topology: a two-sheeted hyperbola becomes a one-sheeted parabola. The rank changes character: a graded three-then-two becomes an all-or-nothing two-then-zero. The invariance group changes: the Lorentz group becomes the Galilei group, and with it the mass changes from a Casimir of the Poincaré algebra to a central charge of the Galilei algebra. A correction of order $\nu_{\Phi}^{4}/\nu_m^{3}$ in the position of the level set is not the same statement as any of those.
 
-*Wave–Particle Duality and the Fourier Transform*, §*Worked Case: The Schrödinger Equation*, writes the non-relativistic condition as $\nu_t^{\prime}-\nu_m-\nu_{\Phi}^{2}/(2\nu_m)=0$, records the quartic error $-\nu_{\Phi}^{4}/(8\nu_m^{3})$, and states that no element of $\mathbb{B}$ has that symbol for a norm. *The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form* supplies the truncation rule and the statement that the limit is taken on the state and not on $c$. *The Count of Degrees of Freedom* supplies the rank of the first-order symbol. What is new here is the degree as an object: the exact identity between the two symbols, the affine variable and its two homogeneous pieces, the uniqueness of the invariant symbol, the sheet count as a count of initial data, and the collapse of the graded rank.
+*Wave–Particle Duality and the Fourier Transform*, §*Worked Case: The Schrödinger Equation*, writes the non-relativistic condition as $\nu_t^{\prime}-\nu_m-\nu_{\Phi}^{2}/(2\nu_m)=0$, records the quartic error $-\nu_{\Phi}^{4}/(8\nu_m^{3})$, and states that no element of $\mathbb{B}$ has that symbol for a norm. *The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form* supplies the truncation rule and the statement that the limit is taken on the state and not on a speed. *The Count of Degrees of Freedom* supplies the rank of the first-order symbol. What is new here is the degree as an object: the exact identity between the two symbols, the affine variable and its two homogeneous pieces, the uniqueness of the invariant symbol, the sheet count as a count of initial data, and the collapse of the graded rank.
 
 ## The Symbol of the Second-Order Operator
 
@@ -47,7 +47,7 @@ The mass shell is where the non-relativistic physics lives, and the light cone i
 
 $\sigma_{\mathcal{P}}$ is quadratic in $\nu_t^{\prime}$ and $\sigma_{\mathrm{s}}$ is linear in $\nu_{\mathrm{s}}$. That is the degree the next section uses, and it is the only degree the article needs.
 
-The mass is a wave number, $\nu_m=m\,c$, and it is a coordinate of the same kind as the other two. Scaling the triple gives
+The mass is a wave number, $\nu_m=m$, and it is a coordinate of the same kind as the other two. Scaling the triple gives
 
 $$
 \sigma_{\mathcal{P}}(\digamma_{\mathrm{scl}} \nu_t^{\prime},\digamma_{\mathrm{scl}}\vec\nu_\Phi,\digamma_{\mathrm{scl}} \nu_m)=\digamma_{\mathrm{scl}}^{2}\sigma_{\mathcal{P}}(\nu_t^{\prime},\vec\nu_\Phi,\nu_m),
@@ -83,7 +83,7 @@ and the two signs are two sheets, related by $\nu_t^{\prime}\to-\nu_t^{\prime}$.
 Write the energy wave number as its rest value plus an excess,
 
 $$
-\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}},\qquad \nu_{\mathrm{s}}:=\frac{E-mc^{2}}{c},
+\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}},\qquad \nu_{\mathrm{s}}:=E-m,
 $$
 
 so that $\nu_{\mathrm{s}}$ is the energy above rest, in the units of the corpus. It is the quantity the companion article writes as $\nu_t^{\prime}-\nu_m$ whenever it writes the affine condition, and it deserves a name because it is the only variable in which the non-relativistic symbol is simple. It is non-negative for a physical state, vanishes at rest, and is small compared with $\nu_m$ in the non-relativistic regime.
@@ -174,7 +174,7 @@ The Schrödinger equation is first order in $t$ and second in $x$ because its sy
 
 ### The boost law, and its quadratic term
 
-With boost velocity $\vec v_b=c\vec\beta_b$, the momentum and the energy above rest transform as
+With boost velocity $\vec v_b=\vec\beta_b$, the momentum and the energy above rest transform as
 
 $$
 \vec\nu_\Phi\longrightarrow\vec\nu_\Phi-\nu_m\vec\beta_b ,
@@ -199,28 +199,28 @@ because the cross term of the square is $-2\nu_m\vec\nu_\Phi\cdot\vec\beta_b$, w
 Take the most general symbol of degree at most one in $\nu_{\mathrm{s}}$ and at most two in $\vec\nu_\Phi$,
 
 $$
-\sigma=a\,\nu_{\mathrm{s}}+c\,\nu_{\Phi}^{2}+d,
+\sigma=a\,\nu_{\mathrm{s}}+\kappa\,\nu_{\Phi}^{2}+d,
 $$
 
-and impose invariance. The constant $d$ is untouched by the boost, because the boost law adds to $\nu_{\mathrm{s}}$ a term that does not depend on $\nu_{\mathrm{s}}$. The difference $\sigma'-\sigma$ has a term linear in $\vec\beta_b$ with coefficient $-(a+2c\nu_m)\vec\nu_\Phi\cdot\vec\beta_b$ and a term quadratic in $\vec\beta_b$ with coefficient $\bigl(\tfrac{1}{2}a\nu_m+c\nu_m^{2}\bigr)\beta_b^{2}$. The first must vanish for every momentum, so $a=-2c\nu_m$; and then the second vanishes identically, since $\tfrac{1}{2}(-2c\nu_m)\nu_m+c\nu_m^{2}=0$. Two conditions, one free scale, one free constant, and the ratio of the two wave-number coefficients fixed by the mass.
+and impose invariance. The constant $d$ is untouched by the boost, because the boost law adds to $\nu_{\mathrm{s}}$ a term that does not depend on $\nu_{\mathrm{s}}$. The difference $\sigma'-\sigma$ has a term linear in $\vec\beta_b$ with coefficient $-(a+2\kappa\nu_m)\vec\nu_\Phi\cdot\vec\beta_b$ and a term quadratic in $\vec\beta_b$ with coefficient $\bigl(\tfrac{1}{2}a\nu_m+\kappa\nu_m^{2}\bigr)\beta_b^{2}$. The first must vanish for every momentum, so $a=-2\kappa\nu_m$; and then the second vanishes identically, since $\tfrac{1}{2}(-2\kappa\nu_m)\nu_m+\kappa\nu_m^{2}=0$. Two conditions, one free scale, one free constant, and the ratio of the two wave-number coefficients fixed by the mass.
 
 Every Galilei-invariant symbol of the stated degrees is
 
 $$
-\sigma=c\Bigl(\nu_{\mathrm{s}}-\frac{\nu_{\Phi}^{2}}{2\nu_m}\Bigr)+d=c\,\sigma_{\mathrm{s}}+d,
+\sigma=\kappa\Bigl(\nu_{\mathrm{s}}-\frac{\nu_{\Phi}^{2}}{2\nu_m}\Bigr)+d=\kappa\,\sigma_{\mathrm{s}}+d,
 $$
 
-a two-parameter family: the scale $c$ and the additive constant $d$. The constant is not an accident of the ansatz and not a gap in the argument. A constant added to a symbol is a constant potential, and a constant potential is Galilei-invariant exactly: the boost multiplies the wave function by the phase $e^{i\theta_{\mathrm{gal}}}$, with the boost angle $\theta_{\mathrm{gal}}=m\vec v_b\cdot\vec r-\frac{1}{2}m\lvert\vec v_b\rvert^{2}h_t$ real because the mass, the boost velocity, the position and the time are real, and the cross terms it brings to $i\partial_{h_t}$ and to $-\vec\nabla_\Phi^{2}/(4\pi\nu_m)$ cancel against it. The free constant of the symbol and the phase of the boost are the same freedom, seen from the two sides.
+a two-parameter family: the scale $\kappa$ and the additive constant $d$. The constant is not an accident of the ansatz and not a gap in the argument. A constant added to a symbol is a constant potential, and a constant potential is Galilei-invariant exactly: the boost multiplies the wave function by the phase $e^{i\theta_{\mathrm{gal}}}$, with the boost angle $\theta_{\mathrm{gal}}=m\vec v_b\cdot\vec r-\frac{1}{2}m\lvert\vec v_b\rvert^{2}h_t$ real because the mass, the boost velocity, the position and the time are real, and the cross terms it brings to $i\partial_{h_t}$ and to $-\vec\nabla_\Phi^{2}/(4\pi\nu_m)$ cancel against it. The free constant of the symbol and the phase of the boost are the same freedom, seen from the two sides.
 
-Fixing the zero of the energy so that $d=0$, which is what the rest clock does, leaves the one-dimensional line spanned by $\sigma_{\mathrm{s}}$. Setting $c=0$ leaves only constants, and a constant symbol has no dispersion relation at all: its zero set is empty or the whole space. **So there is no Galilei-invariant symbol of degree one in the wave numbers other than the zero symbol, and every invariant shape of these degrees is affine. Affineness is not a choice among invariant shapes, and it is not merely one member of the family: the family is affine as a whole.**
+Fixing the zero of the energy so that $d=0$, which is what the rest clock does, leaves the one-dimensional line spanned by $\sigma_{\mathrm{s}}$. Setting $\kappa=0$ leaves only constants, and a constant symbol has no dispersion relation at all: its zero set is empty or the whole space. **So there is no Galilei-invariant symbol of degree one in the wave numbers other than the zero symbol, and every invariant shape of these degrees is affine. Affineness is not a choice among invariant shapes, and it is not merely one member of the family: the family is affine as a whole.**
 
 ### The mass is the cocycle
 
-The locking constant $a=-2c\nu_m$ and the quadratic term $\tfrac{1}{2}\nu_m\beta_b^{2}$ of the boost law both carry $\nu_m$, and they must: the one is what makes the symbol invariant and the other is what has to be cancelled for it to be. The mass appears in the symbol because it appears in the boost law, and it appears in the boost law as the cocycle.
+The locking constant $a=-2\kappa\nu_m$ and the quadratic term $\tfrac{1}{2}\nu_m\beta_b^{2}$ of the boost law both carry $\nu_m$, and they must: the one is what makes the symbol invariant and the other is what has to be cancelled for it to be. The mass appears in the symbol because it appears in the boost law, and it appears in the boost law as the cocycle.
 
 In the Poincaré algebra the mass is a Casimir, an element built from the generators; in the Galilei algebra it is not in the algebra at all. It is a central charge of the extension, the boost acts on the wave function up to a phase rather than exactly, and the algebra closes only on the extended space. The quadratic term $\tfrac{1}{2}\nu_m\beta_b^{2}$ is precisely the phase, and the affine offset of the symbol is precisely its transform. The statement is an identification and not a derivation: the article computes the algebra of the symbol and the algebra of the boost, shows that the two constants coincide, and names the coincidence. What the coincidence means for the representation theory of the Galilei group is the content of the corpus's non-relativistic limit article, and nothing here adds to it.
 
-**The cocycle is a length.** Read on lengths the same constant is the mass length, because $\nu_m=1/\lambda_m$ and the coefficient $-2c\nu_m$ is $-2c/\lambda_m$. The phase the boost leaves behind is the number of mass lengths the frame moves through, at the rate $2\pi$ per length, and that is why the constant cannot be removed by a choice of zero: a length is not a representative. *The Three Wavenumbers of a Particle* reads the same constant as the mass side of the triangle, fixed while the other two turn.
+**The cocycle is a length.** Read on lengths the same constant is the mass length, because $\nu_m=1/\lambda_m$ and the coefficient $-2\kappa\nu_m$ is $-2\kappa/\lambda_m$. The phase the boost leaves behind is the number of mass lengths the frame moves through, at the rate $2\pi$ per length, and that is why the constant cannot be removed by a choice of zero: a length is not a representative. *The Three Wavenumbers of a Particle* reads the same constant as the mass side of the triangle, fixed while the other two turn.
 
 ## The Count That the Degree Fixes
 
@@ -271,10 +271,10 @@ Rank plus cokernel equals the module's dimension at every point, exactly as rank
 
 ## The Same Shift, and What It Does to the Condition
 
-$\mathrm{Sc}(\tilde\Upsilon_\Phi^{\natural}\tilde J_\Phi)=\vec\nu_\Phi\cdot\vec J-\nu_t^{\prime}c\rho$, so the condition is
+$\mathrm{Sc}(\tilde\Upsilon_\Phi^{\natural}\tilde J_\Phi)=\vec\nu_\Phi\cdot\vec J-\nu_t^{\prime}\rho$, so the condition is
 
 $$
-\vec\nu_\Phi\cdot\vec J=\nu_t^{\prime}c\rho ,
+\vec\nu_\Phi\cdot\vec J=\nu_t^{\prime}\rho ,
 $$
 
 which is homogeneous of degree one in the wave numbers: scale all of them and both sides scale once. There is no offset and no mass appears.
@@ -282,17 +282,17 @@ which is homogeneous of degree one in the wave numbers: scale all of them and bo
 Substituting $\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}}$ gives
 
 $$
-\vec\nu_\Phi\cdot\vec J=\nu_mc\rho+\nu_{\mathrm{s}}c\rho .
+\vec\nu_\Phi\cdot\vec J=\nu_m\rho+\nu_{\mathrm{s}}\rho .
 $$
 
-The second term is not an offset in the condition; it is the rest frequency of the field the current belongs to. $\rho$ and $\vec J$ are bilinear in the field, and a phase cancels between the two factors, so factoring the rest clock $e^{-i\theta_{\mathrm{rst}}}$ out of the field leaves the current unchanged. A field written with the rest clock oscillates at $\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}}$ and its condition is the line above; the same field written without it oscillates at $\nu_{\mathrm{s}}$ and its condition is $\vec\nu_\Phi\cdot\vec J=\nu_{\mathrm{s}}c\rho$. The two lines are one equation with one current, read at two frequencies. The term $\nu_mc\rho$ appears only when the current of the unfactored field is paired with the frequency of the factored one, and that pairing is a mixing of conventions and not a physical term.
+The second term is not an offset in the condition; it is the rest frequency of the field the current belongs to. $\rho$ and $\vec J$ are bilinear in the field, and a phase cancels between the two factors, so factoring the rest clock $e^{-i\theta_{\mathrm{rst}}}$ out of the field leaves the current unchanged. A field written with the rest clock oscillates at $\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}}$ and its condition is the line above; the same field written without it oscillates at $\nu_{\mathrm{s}}$ and its condition is $\vec\nu_\Phi\cdot\vec J=\nu_{\mathrm{s}}\rho$. The two lines are one equation with one current, read at two frequencies. The term $\nu_mc\rho$ appears only when the current of the unfactored field is paired with the frequency of the factored one, and that pairing is a mixing of conventions and not a physical term.
 
 The convention is the one the rest clock fixes: the phase is factored out of the field, so the density is $|Ξ_{\mathrm{wfn}}|^2$ of the factored field and the frequency written for it is $\nu_{\mathrm{s}}$. Writing $\rho=e^{-i\theta_{\mathrm{rst}}}\rho_{\mathrm{s}}$ instead, with the phase attached to the density and not to the field, would move the term to the other side with the opposite sign. The sign is a convention; the identity of the two lines is not.
 
 | Variable | The symbol | The condition $\mathrm{Sc}(\tilde\Upsilon_\Phi^{\natural}\tilde J_\Phi)=0$ |
 |---|---|---|
-| $\nu_t^{\prime}$, the frequency of the field with the rest clock | $\nu_t^{\prime\,2}-\nu_{\Phi}^{2}-\nu_m^{2}$; quadratic in $\nu_t^{\prime}$ plus a constant | $\vec\nu_\Phi\cdot\vec J=\nu_t^{\prime}c\rho$; homogeneous of degree one |
-| $\nu_{\mathrm{s}}$, the frequency of the field without it | $\nu_{\mathrm{s}}-\nu_{\Phi}^{2}/(2\nu_m)$; linear in $\nu_{\mathrm{s}}$, affine | $\vec\nu_\Phi\cdot\vec J=\nu_{\mathrm{s}}c\rho$; homogeneous of degree one |
+| $\nu_t^{\prime}$, the frequency of the field with the rest clock | $\nu_t^{\prime\,2}-\nu_{\Phi}^{2}-\nu_m^{2}$; quadratic in $\nu_t^{\prime}$ plus a constant | $\vec\nu_\Phi\cdot\vec J=\nu_t^{\prime}\rho$; homogeneous of degree one |
+| $\nu_{\mathrm{s}}$, the frequency of the field without it | $\nu_{\mathrm{s}}-\nu_{\Phi}^{2}/(2\nu_m)$; linear in $\nu_{\mathrm{s}}$, affine | $\vec\nu_\Phi\cdot\vec J=\nu_{\mathrm{s}}\rho$; homogeneous of degree one |
 
 The shift of the energy zero changes the operator, and with it the degree structure of the symbol: a quadratic form plus a constant becomes a linear term plus a quadratic one. The shift does not change the current, and a condition that is homogeneous on a current stays homogeneous in whatever frequency that current carries. Affineness is a property of the symbol and homogeneity is a property of the condition, and neither implies anything about the other. A reader who assumes that an affine symbol must bring an affine conservation law with it, or that a homogeneous conservation law must bring a homogeneous symbol, is wrong in the same way in either direction.
 
@@ -318,7 +318,7 @@ What is not lost. The dispersion relation, to the order the limit keeps, and its
 
 Everything here is at one wave number in a homogeneous medium, as in the two preceding articles. A position-dependent potential makes the symbol position-dependent, the level set a surface in a bundle, and the Galilean invariance of §*Why Affine and Not Linear* fails — a constant potential preserves both the affineness and the invariance, and a varying one preserves only the affineness.
 
-The region of validity is $\lvert \nu_{\mathrm{s}}\rvert\ll2\nu_m$, not $c\to\infty$. Setting $c\to\infty$ would contradict the Maxwell equations that supply $\nu_m$, as *The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form* says. The limit is taken on the state: the excess of the energy over rest is small compared with twice the rest energy, and the truncation error is exactly $\frac{\gamma-1}{2}$ relative. At $\beta=0.01$ that is $2.5\times10^{-5}$; at $\beta=0.1$ it is $2.5\times10^{-3}$; at $\beta=0.5$ it is $7.7\times10^{-2}$ and the word approximation has stopped being useful.
+The region of validity is $\lvert \nu_{\mathrm{s}}\rvert\ll2\nu_m$. It is a condition on the state, not a limit on a speed, and the truncation says nothing about the Maxwell equations that supply $\nu_m$. The limit is taken on the state: the excess of the energy over rest is small compared with twice the rest energy, and the truncation error is exactly $\frac{\gamma-1}{2}$ relative. At $\beta=0.01$ that is $2.5\times10^{-5}$; at $\beta=0.1$ it is $2.5\times10^{-3}$; at $\beta=0.5$ it is $7.7\times10^{-2}$ and the word approximation has stopped being useful.
 
 The dimension two quoted for the module is the two of $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^{2}$, which is the spin-$\tfrac{1}{2}$ module of *The Schrödinger Equation in Biquaternionic Form*. A scalar wave function gives dimension one and a different table; every statement about the rank is a statement about the module, and the article says so where it uses one.
 
@@ -328,13 +328,13 @@ The article shows that the reduced equation has one sheet and one datum. It does
 
 The Klein–Gordon symbol is a scalar, $\sigma_{\mathcal{P}}=\nu_t^{\prime\,2}-\nu_{\Phi}^{2}-\nu_m^{2}$: quadratic in the energy, with a constant offset, homogeneous of degree two only when the mass is scaled with it, and with a two-sheeted zero set that is a level set of the quadratic form $\nu_t^{\prime\,2}-\nu_{\Phi}^{2}$. The graded rank of three or two belongs to the first-order symbol $i\tilde\Upsilon_\Phi$ and not to it. Written in the excess of the energy over rest, $\nu_{\mathrm{s}}=\nu_t^{\prime}-\nu_m$, it factors exactly as $\sigma_{\mathcal{P}}=2\nu_m\sigma_{\mathrm{s}}+\nu_{\mathrm{s}}^{2}$ with $\sigma_{\mathrm{s}}=\nu_{\mathrm{s}}-\nu_{\Phi}^{2}/(2\nu_m)$, and the second term is the whole of what the Galilean limit drops.
 
-The symbol $\sigma_{\mathrm{s}}$ is affine: one homogeneous piece of degree one and one of degree two, no single degree, and a non-vanishing offset. It is not linear, and it cannot be, because the Galilei boost law carries the quadratic term $\frac{1}{2}\nu_m\beta_b^{2}$ and a degree-one symbol cannot absorb it. Among symbols of degree at most one in the energy and at most two in the momentum, the invariant family is two-dimensional, $c\,\sigma_{\mathrm{s}}+d$, with the two wave-number coefficients locked at $a=-2c\nu_m$ and the additive constant free. The constant is a constant potential, which the boost phase absorbs exactly, so it is the same freedom seen from the two sides; fixing the zero of the energy at $d=0$ leaves the line of $\sigma_{\mathrm{s}}$. Setting $c=0$ leaves only constants, which have no dispersion, so there is no invariant symbol of degree one in the wave numbers other than zero. **Every invariant shape of these degrees is affine.**
+The symbol $\sigma_{\mathrm{s}}$ is affine: one homogeneous piece of degree one and one of degree two, no single degree, and a non-vanishing offset. It is not linear, and it cannot be, because the Galilei boost law carries the quadratic term $\frac{1}{2}\nu_m\beta_b^{2}$ and a degree-one symbol cannot absorb it. Among symbols of degree at most one in the energy and at most two in the momentum, the invariant family is two-dimensional, $\kappa\,\sigma_{\mathrm{s}}+d$, with the two wave-number coefficients locked at $a=-2\kappa\nu_m$ and the additive constant free. The constant is a constant potential, which the boost phase absorbs exactly, so it is the same freedom seen from the two sides; fixing the zero of the energy at $d=0$ leaves the line of $\sigma_{\mathrm{s}}$. Setting $\kappa=0$ leaves only constants, which have no dispersion, so there is no invariant symbol of degree one in the wave numbers other than zero. **Every invariant shape of these degrees is affine.**
 
 The degree fixes one integer appearing three times: the order in the energy, the number of sheets, and the number of initial data. Two for the relativistic symbol and one for the Schrödinger symbol. The two sheets are separated by $2\sqrt{\nu_m^{2}+\nu_{\Phi}^{2}}$, at least $2\nu_m$, so the discarded sheet sits at $\nu_{\mathrm{s}}\approx-2\nu_m$ and is excluded by the region $\lvert \nu_{\mathrm{s}}\rvert\ll2\nu_m$ in which the truncation holds rather than by a declaration. The gap is the mass, and a massless theory would have no such region.
 
 The scalar symbol has no graded rank. Its left multiplication is invertible off the paraboloid and zero on it, so the rank is the module's dimension or nothing, and the budget rank plus cokernel closes at the module's dimension instead of at four. **The polarisation count therefore changes its origin: relativistically it is the rank of a first-order element, non-relativistically it is the dimension of the module.** That is the deepest thing the limit does, and it is invisible in the two counts themselves, which are both two.
 
-The condition on the source is homogeneous in either variable, and the symbol is not. $\vec\nu_\Phi\cdot\vec J=\nu_t^{\prime}c\rho$ and $\vec\nu_\Phi\cdot\vec J=\nu_{\mathrm{s}}c\rho$ are one equation with one current, read at the frequency of the field with the rest clock and at the frequency of the field without it; the term $\nu_mc\rho$ appears only when the current of one is paired with the frequency of the other. The shift changes the operator and with it the degree of the symbol, and it does not change the current, so the affineness of the symbol and the homogeneity of the condition are independent statements and neither implies the other. What survives the shift unchanged is the identification: the functional, the element $\tilde\Upsilon_\Phi^{\natural}$, and the vanishing that defines admissibility are the same objects in either variable. What does not survive is the second member of the cokernel, which needed a vector-valued and non-central symbol and has neither.
+The condition on the source is homogeneous in either variable, and the symbol is not. $\vec\nu_\Phi\cdot\vec J=\nu_t^{\prime}\rho$ and $\vec\nu_\Phi\cdot\vec J=\nu_{\mathrm{s}}\rho$ are one equation with one current, read at the frequency of the field with the rest clock and at the frequency of the field without it; the term $\nu_mc\rho$ appears only when the current of one is paired with the frequency of the other. The shift changes the operator and with it the degree of the symbol, and it does not change the current, so the affineness of the symbol and the homogeneity of the condition are independent statements and neither implies the other. What survives the shift unchanged is the identification: the functional, the element $\tilde\Upsilon_\Phi^{\natural}$, and the vanishing that defines admissibility are the same objects in either variable. What does not survive is the second member of the cokernel, which needed a vector-valued and non-central symbol and has neither.
 
 ## Summary of Notation
 
@@ -342,17 +342,17 @@ The condition on the source is homogeneous in either variable, and the symbol is
 |---|---|
 | $\sigma_{\mathcal{P}}$ | the symbol of $\Box_\Phi-4\pi^{2}\nu_m^{2}$, $\nu_t^{\prime\,2}-\nu_{\Phi}^{2}-\nu_m^{2}$; a complex number |
 | $\mathcal{S}$ | the operator with symbol $\sigma_{\mathrm{s}}$; first order in $r'_t$, second in space |
-| $\nu_{\mathrm{s}}$ | the energy above rest, $\nu_t^{\prime}-\nu_m=(E-mc^{2})\frac{1}{c}$ |
+| $\nu_{\mathrm{s}}$ | the energy above rest, $\nu_t^{\prime}-\nu_m=E-m$ |
 | $\sigma_{\mathrm{s}}$ | the Schrödinger symbol, $\nu_{\mathrm{s}}-\nu_{\Phi}^{2}/(2\nu_m)$; affine |
 | $\nu_m$ | the mass wave number, $\nu_m$; the gap between the two sheets at zero momentum |
-| $\nu_t^{\prime}$ | the energy wave number, $\frac{E}{c}$ |
+| $\nu_t^{\prime}$ | the energy wave number, $E$ |
 | $\nu_{\Phi}$ | the modulus of the momentum wave number, $\lvert\vec p\rvert$ |
-| $\vec\beta_b$ | the boost velocity in units of $c$; its square enters the boost law with the coefficient $\frac{1}{2}\nu_m$ |
-| $a$, $c$, $d$ | the coefficients of $\nu_{\mathrm{s}}$, $\nu_{\Phi}^{2}$ and the constant in a trial symbol; invariance forces $a=-2c\nu_m$ and leaves $d$ free |
+| $\vec\beta_b$ | the boost velocity; its square enters the boost law with the coefficient $\frac{1}{2}\nu_m$ |
+| $a$, $\kappa$, $d$ | the coefficients of $\nu_{\mathrm{s}}$, $\nu_{\Phi}^{2}$ and the constant in a trial symbol; invariance forces $a=-2\kappa\nu_m$ and leaves $d$ free |
 | $\digamma_{\mathrm{scl}}$ | the scaling parameter that tests homogeneity |
 | $\mathbb{B}\tilde\Pi_{\mathrm{id}}$ | the state module, $\cong\mathbb{C}^{2}$; the domain on which the rank statements are made |
 | $\nu_{\mathrm{s},\pm}$ | the two roots, $-\nu_m\pm\sqrt{\nu_m^{2}+\nu_{\Phi}^{2}}$ |
-| $\rho$, $\vec J$ | the charge density and the current density of $\tilde J_\Phi=ic\rho\,e_t+\vec J$ |
+| $\rho$, $\vec J$ | the charge density and the current density of $\tilde J_\Phi=i\rho\,e_t+\vec J$ |
 
 ## Further Reading
 
@@ -362,7 +362,7 @@ The condition on the source is homogeneous in either variable, and the symbol is
 
 *Wave–Particle Duality and Charge Conservation: The Cokernel of Maxwell's Symbol* for the cokernel as a condition on the source, and the conserved member that survives this limit.
 
-*The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form* for the truncation rule, the ordering argument, and the statement that the limit is taken on the state and not on $c$.
+*The Non-Relativistic Limit of Relativistic Mechanics in Biquaternionic Form* for the truncation rule, the ordering argument, and the statement that the limit is taken on the state and not on a speed.
 
 *The Schrödinger Equation in Biquaternionic Form* for the state module, the scalar imaginary, and the reason the wave function is a spinor rather than a general element.
 

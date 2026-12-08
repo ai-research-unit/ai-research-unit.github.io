@@ -88,6 +88,9 @@
 <a href="articles_physics/what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html">What the Biquaternion Algebra Cannot Do: A Catalogue of Algebraic Obstructions</a>
 <!-- how an obstruction is certified; obstructions of commutativity and the centre; of the quadratic forms; of finite dimension and zero divisors; of the sector structure; of dynamics and interpretation; of the module action; of the brackets; the catalogue in one table; the reading of the remedy for the missing canonical commutation relation through the Fourier transform, where the algebra stays finite while the carrier grows, the transform presenting the module as a direct integral of copies of the finite algebra, root-independently, with the central clock diagonalising the translations so that momentum is the fibre label and position the derivative across the fibres. physical readings. **And Frobenius closes the charge list at three classes: real, complex, quaternionic — with truly neutral the real one, not a fourth.** -->
 
+<a href="articles_physics/the-dirac-equation-what-the-algebra-supplies-and-what-it-imports.html">The Dirac Equation: What the Algebra Supplies and What It Imports</a>
+<!-- the accounting stated once: derived (the pair, the square, the chirality as a right multiplication and $g=2$ at tree level); represented (the spin as a normalised representation); imported (the mass value, the charge value and the electroweak structure). -->
+
 <a href="articles_physics/the-compact-sector-of-the-biquaternions-is-u2.html">The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators</a>
 <!-- the algebra's own compact structure; why $SU(3)$ cannot fit; the Cartan decomposition and the maximal compact subalgebra; what would be needed to pass the ceiling, the matrix enlargement $M_n(\mathbb{B})\cong M_{2n}(\mathbb{C})$-where the embedded $\mathrm{SU}(3)$ elements have explicit closed forms in biquaternion parameters; the ceiling and the Standard Model. -->
 
@@ -664,9 +667,17 @@
 
 <!-- the operations that are not continuous: charge conjugation as a real structure on the spinor module,
      parity and time reversal as the algebra's involutions, their composition CPT, and which mass terms
-     and couplings they allow. The algebra-level statement is in *Biquaternion Universe Relativity*; this
-     slot states the model-level action on the fields of this category. To write: the model's C, P, T and
-     CPT articles, and the charge-conjugation article where the carrier is a spinor. -->
+     and couplings they allow. The algebra-level statement is in *Biquaternion Universe Relativity*; the
+     three articles below state the operations, their composition and the degeneracy the last forces. -->
+
+<a href="articles_physics/antilinear-structure-and-the-two-kinds-of-mass-in-biquaternionic-form.html">Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form</a>
+<!-- what antilinear means here; why a mass is a pairing with a conjugate; the two conjugates and the two masses; two real structures on two different spaces; charge conjugation, the Spin-c structure and the neutral fields; the algebra-level self-pairing and its spacelike dispersion; the three charge classes as the three division rings. -->
+
+<a href="articles_physics/the-cpt-theorem-in-biquaternionic-form.html">The CPT Theorem in Biquaternionic Form</a>
+<!-- the three operations built explicitly and each shown to preserve the free equation; why the algebra's conjugations are not the operations; the composition checked; the group of the eight; what is established, transcribed and imported. -->
+
+<a href="articles_physics/kramers-degeneracy-and-antiunitary-symmetry-in-biquaternionic-form.html">Kramers Degeneracy and Antiunitary Symmetry in Biquaternionic Form</a>
+<!-- antiunitary maps and the two spaces; time reversal on the spinor module; T^2=-1 and the degeneracy; the quaternionic structure; the three symmetry classes and what breaks them. -->
 
 ### The Density and the Action from the Force
 
@@ -1524,6 +1535,12 @@
 
 <a href="articles_physics/the-massless-fluid-where-the-label-and-value-charts-both-fail.html">The Massless Fluid: Where the Label and Value Charts Both Fail</a>
 <!-- the corner at which the reading's two failures are one object, proved and not asserted: the fluid chart fails on the value cone $N(\tilde\Xi)=0$, two real equations on eight coordinates, and the Fourier chart fails on the pole set $N(\tilde K_{\digamma_{\mathrm{amp}}})=-k_m^{2}$, one real equation on four, because the label's norm is real when its time coefficient is imaginary, so the two sets differ in codimension before they differ in anything else and are level sets of one function exactly $k_m^{2}$ apart, meeting only at $k_m=0$; the containment that makes the corner inhabited, $N(\tilde\Pi\tilde B)=N(\tilde\Pi)N(\tilde B)=0$ for the null projector $\tilde\Pi=\tfrac12(e_t+i\vec e_z)$, so that the kernel of the null symbol is a right ideal whose every element lies on the value cone and the set the label chart keeps is inside the set the value chart refuses, verified to $9.2\times10^{-16}$ on two thousand random right multiples; the rank count that is the corner's whole mechanism, left multiplication by a null element $L_{\tilde K_{\digamma_{\mathrm{amp}}}}$ having singular values $2\lvert k\rvert$ four times and zero four times, so rank four of eight, against the scalar rung's symbol which is one number and vanishes outright at $k_m=0$ on the cone, rank eight of eight lost; the annihilation computed term by term, $(ie_t+\vec e_z)(e_t+i\vec e_z)=ie_t-\vec e_z+\vec e_z-ie_t=0$ with no null condition used, and the mirror product $\tilde K_{\digamma_{\mathrm{amp}}}\tilde\Pi_-=\tilde K_{\digamma_{\mathrm{amp}}}$ exact, so that the wrong chirality is not annihilated but passed through unchanged and helicity is locked to momentum by a rank count rather than by a kinematic remark; the inverse the label chart keeps, the least-squares one, bounded at $\lVert L^{+}\rVert=1/(2\lvert k\rvert)$ at every nonzero frequency, so that the four dimensions the symbol loses are the four that inverse leaves undetermined and the measure of the failure is the measure of the survival, in contrast with the scalar propagator's unbounded $1/\mathcal N$; the wave's two numbers separated completely, $N(\tilde\Xi)=0$ at every event because $N$ is multiplicative and $N(\tilde\Pi)=0$, while $\langle\tilde\Xi\rangle_{*}=\tfrac12\lvert\varkappa\rvert^{2}$ is constant, so that $\rho_{\mathrm{num}}=0$ and $j^{0}=\tfrac{c}{2}\lvert\varkappa\rvert^{2}$ is finite, a current with no rest frame, the product $\gamma\rho_{\mathrm{num}}c$ finite with $\gamma$ without a value; the failure's two shapes, at one point of the label space and at every event of the world line, so that "the two charts fail on one wave" has to mean one label crossed with a four-real-dimensional family of amplitudes; two corrections of the earlier article's sentence, that "one wave" is one label against a family of four real parameters and two chiralities at two labels, and that the rank lost is the rung's, four of eight at the first order and eight of eight at the scalar order, the earlier sentence's "rank four" being true at one rung only; and the vocabulary fixed, the corpus already using one-sided for the Dirac chiral pair, so the wave of this article is the null wave. -->
+
+<a href="articles_physics/the-dirac-equation-in-biquaternionic-polar-variables.html">The Dirac Equation in Biquaternionic Polar Variables</a>
+<!-- the polar chart of the Dirac field: the field and its word, the equation in polar variables, the current and the spin, the norm proposition, the four brackets, where the word ends and the non-relativistic limit; the article four live articles cite for propositions they use. -->
+
+<a href="articles_physics/the-spin-half-fluid-of-the-biquaternion-dirac-field.html">The Spin-Half Fluid of the Biquaternion Dirac Field</a>
+<!-- the spin-half fluid: the polar data, the flow that is not a gradient, vorticity and its source, the frozen-frame sector, the fluid at a point and the three fluids compared; with the Takabayasi correspondence and the spin-half energy-momentum tensor as sections. -->
 
 #### The Skeleton: Five Steps from the Lagrangian to the Fluid Equations
 
@@ -5300,6 +5317,9 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
 <a href="articles_physics/the-neutron-in-biquaternionic-form.html">The Neutron in Biquaternionic Form</a>
 <!-- the neutron as a spin-half biquaternion field; neutrality and the charge operator; composite character, no strong group, no confinement, no constituents; the magnetic moment, a neutral field with a non-zero moment; derived, represented, outside; the gaps named. -->
 
+<a href="articles_physics/the-electron-in-biquaternionic-form.html">The Electron in Biquaternionic Form</a>
+<!-- the electron as a spin-half biquaternion field: mass as a term the framework needs and cannot supply; charge as a coupling constant in the gradient; spin derived as a representation and normalised by hand; the gyromagnetic ratio as the one quantitative number the equation predicts; zitterbewegung; derived, represented, outside, with the gaps named. -->
+
 <a href="articles_physics/hadron-structure-from-qcd-the-bound-state-problem.html">Hadron Structure from QCD: the Bound-State Problem</a>
 <!-- standard input, and the one article in the stage about the number perturbation theory cannot reach. the counting problem — $2m_u+m_d=2.9408\times10^{-22}$, $0.96\%$ of the mass, the constituent mass $156$ times the current mass so $99.4\%$ of it is binding renamed — plus the counter-example that does have a Lagrangian home, $m_n-m_p=4.226\times10^{-23}$, a $0.138\%$ effect resolved by the lattice; the mass as the matrix element of the trace, with the decomposition $\sigma_{\pi N}\approx1.4704\times10^{-21}$ and $\sigma_s\approx1.307\times10^{-21}$ giving $9\%$ from quark mass terms and $91\%$ from the gluon and the anomaly, and the gap between the $1\%$ of the masses and the $9\%$ of the matrix elements identified as the condensate, $\sigma_{\pi N}/(m_u+m_d)=6.4$; the non-analyticity, $\Lambda=\mu e^{-2\pi/b_0\alpha_s}$ giving $212$, $195$, $5.4569\times10^{-21}$ at three running pairs, and the table showing the coefficient needed to imitate $e^{-c/\alpha_s}$ with $\alpha_s^{10}$ growing from $1.7\times10^{4}$ to $9.3\times10^{6}$ as $\alpha_s$ falls from $0.30$ to $0.10$, so the Taylor series is identically zero and no finite order can produce the mass; the chiral limit, with GOR reproduced at $-\langle\bar qq\rangle^{1/3}=9.3715\times10^{-21}$ and the nucleon moving only to $2.8755\times10^{-20}$, a $6\%$ movement that measures $\sigma_{\pi N}$; the four routes tabulated with the constituent model labelled circular; the lattice in four steps with an error budget that sums to about $1\%$; the spin decomposition $\tfrac12=\tfrac12(0.32)+0.09+0.25$ with $L_q$ marked a subtraction rather than a measurement, and the EMC episode recorded as a category error about a term of a sum rule; the Bjorken sum rule as the spin analogue of Gross--Llewellyn Smith, its three corrections $0.076$, $0.021$, $0.009$ and the prediction $0.190$ against a measured $0.192\pm0.004$; and three grades of answer, of which the numerical and the structural are achieved and the analytic is not expected because long-distance QCD has no small parameter. -->
 
@@ -5869,11 +5889,15 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html">The Field Equation of the Free Layer: Proca, Maxwell, Dirac and Klein–Gordon</a>
 <!-- the four free equations and their one mass: Proca with the divergence condition and three polarisations; Maxwell as the massless limit with two; Dirac with the two chiralities and the Weyl split; Klein–Gordon with the two branches; the biquaternion forms; the shells $k^2=m^2$, $k^2=0$ and $\gamma p=m$; and the massless, non-relativistic and static limits tabled with the term each deletes. -->
 
+<a href="articles_physics/the-dirac-equation-in-biquaternionic-form.html">The Dirac Equation in Biquaternionic Form</a>
+<!-- the equation derived and not quoted: the gradient and its conjugate, the two readings of the letters and why the factor reading is the one with solutions; the mass as a right multiplier; the massless member's identity with the Maxwell kernel; parity and the pairing; the letters not defined by idempotents; the approaches the equation does not need; the older display kept in its tagged section. -->
+
 ### The Solutions
 
-<!-- the four free equations are solved in the article above — Proca, Maxwell, Dirac and Klein–Gordon,
-     with their shells and their three limits — and a separate article would repeat it. This slot is
-     where a non-trivial background's solutions would stand, and the free layer has no background. -->
+<a href="articles_physics/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html">The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit</a>
+<!-- the solutions in the algebra: plane waves at rest and at momentum, the polarisation biquaternion, the spin sums and the completeness relation, orthogonality and covariant normalisation, the bilinears, the Pauli limit and the Weyl split; with the explicit solutions (the field as a gradient, the spherical and cylindrical cases) and the degenerate ones (the cone's two sectors) as sections. The free-layer article states the equation in its gamma form; the sums, the normalisation and the biquaternion plane wave are here. -->
+
+<!-- a non-trivial background's solutions would stand here; the free layer has no background. -->
 
 ### The Applications
 
@@ -6745,8 +6769,11 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 ### The Applications
 
 <!-- what the solutions are for: the hydrogen atom, the external-field solutions, the Foldy–Wouthuysen
-     reduction, zitterbewegung and the Dirac oscillator. To write: those articles, now in *Biquaternion
-     Universe Relativistic Quantum Theory*; the amplitudes are *The Diagram and the Cross Section*'s. -->
+     reduction and zitterbewegung. The step and barrier problems are a section of *Dirac Matter*; the
+     oscillator is a section of *Landau Levels*; the amplitudes are *The Diagram and the Cross Section*'s. -->
+
+<a href="articles_physics/the-classical-origin-of-g-2-in-biquaternionic-form.html">The Classical Origin of $g=2$ in Biquaternionic Form</a>
+<!-- the convective theorem, $g=1$; why convection cannot give $2$; the algebraic factor two; the measured value and the anomaly. -->
 
 ### The Force on a Trajectory from the Guidance Equation
 

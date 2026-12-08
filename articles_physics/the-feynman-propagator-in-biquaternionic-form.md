@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The companion article *Canonical Quantization of the Biquaternion Dirac Field* quantizes the biquaternion Dirac field: it promotes the field to an operator-valued distribution, imposes the equal-time anticommutators, expands the field in its plane-wave solutions, and builds the Fock space. It closes with an explicit accounting of what is standard and what remains open, and it concludes that the construction is a transcription of ordinary canonical quantization rather than a derivation from the algebra $\mathbb{B}$.
+The companion article *The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics* quantizes the biquaternion Dirac field: it promotes the field to an operator-valued distribution, imposes the equal-time anticommutators, expands the field in its plane-wave solutions, and builds the Fock space. It closes with an explicit accounting of what is standard and what remains open, and it concludes that the construction is a transcription of ordinary canonical quantization rather than a derivation from the algebra $\mathbb{B}$.
 
 The four-momentum is $\tilde P_{\Phi}=iE\,e_t+\vec p$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^\natural= -m^{2}$ on the mass shell with $\nu_m=m$ the mass wave number.
 

@@ -142,10 +142,11 @@ the longitudinal pieces dropping against the conserved current.
 
 $$
 \mathrm{tr}\,\mathbf 1=4,\qquad
-\mathrm{tr}\,\gamma_\mu\gamma_\nu=4\delta_{\mu\nu},\qquad
+\mathrm{tr}\,\gamma_\mu\gamma_\nu=4\varepsilon_\mu\delta_{\mu\nu},\qquad
 \mathrm{tr}\,\gamma_\mu\gamma_\nu\gamma_\alpha\gamma_\beta
-=4\bigl(\delta_{\mu\nu}\delta_{\alpha\beta}-\delta_{\mu\alpha}\delta_{\nu\beta}
-+\delta_{\mu\beta}\delta_{\nu\alpha}\bigr),
+=4\bigl(\varepsilon_\mu\delta_{\mu\nu}\varepsilon_\alpha\delta_{\alpha\beta}
+-\varepsilon_\mu\delta_{\mu\alpha}\varepsilon_\nu\delta_{\nu\beta}
++\varepsilon_\mu\delta_{\mu\beta}\varepsilon_\nu\delta_{\nu\alpha}\bigr),
 $$
 
 with every odd trace zero. The $4$ is the spinor dimension and the reason a closed loop is a trace of a $4\times4$

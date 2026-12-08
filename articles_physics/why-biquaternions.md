@@ -315,7 +315,7 @@ The ceiling is exact and it is stated as a result rather than a hope. The algebr
 
 ### Antimatter
 
-The negative-frequency branch of the Dirac equation is the branch the second-order form keeps, and the algebra resolves it the way quantum field theory does. If the modes commuted the energy would be unbounded below; the anticommutator makes the negative-frequency modes positive-energy antiparticles ([Canonical Quantization of the Biquaternion Dirac Field](the-spin-statistics-theorem-in-biquaternionic-form.html)). The hole theory of 1930 is the historical form of the same statement, and the algebra carries its variables without a separate fermion sea being added ([The Dirac Sea, Hole Theory and Antimatter](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html)).
+The negative-frequency branch of the Dirac equation is the branch the second-order form keeps, and the algebra resolves it the way quantum field theory does. If the modes commuted the energy would be unbounded below; the anticommutator makes the negative-frequency modes positive-energy antiparticles ([The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html)). The hole theory of 1930 is the historical form of the same statement, and the algebra carries its variables without a separate fermion sea being added ([The Dirac Sea, Hole Theory and Antimatter](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html)).
 
 ### Thermodynamics
 
@@ -459,7 +459,7 @@ The corpus articles, in the order in which this article uses them:
 - [The Compact Sector of the Biquaternions Is $\mathfrak{u}(2)$: No $\mathfrak{su}(3)$ Among the Operators](the-compact-sector-of-the-biquaternions-is-u2.html). $\mathrm{SU}(2)$ from the vector units, and why the strong group is outside.
 - [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html). Imaginary time as a coordinate.
 - [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html). States, entropy, and the null cone.
-- [Canonical Quantization of the Biquaternion Dirac Field](the-spin-statistics-theorem-in-biquaternionic-form.html). The anticommutator and the antiparticles.
+- [The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics](the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html). The anticommutator and the antiparticles.
 - [What the Biquaternion Algebra Cannot Do](what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions.html). O17 on the declared direction and O22 on the chirality-blindness of multiplication.
 - [The Empirical Status of the Biquaternion Framework](what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence.html). The parity list, and what a test would have to be.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html). The rule a concept must meet, and the concepts the corpus writes only under a declaration.

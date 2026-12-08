@@ -102,7 +102,7 @@ The sign convention deserves a paragraph of its own, because it is the series' m
 $$
 \left(\Box_\Phi - 4\pi^{2}\nu_m^{2}\right)\tilde{Ξ} = 0 ,
 $$
-whose symbol reproduces $\omega^2 = 4\pi^{2}\nu_{\Phi}^{2} + 4\pi^{2}\nu_m^{2}$. The companion article *Exercise: Chirality and the Weyl Spinors* keeps the constant of action explicit, as $\frac{1}{2\pi}$, and works with the quantum-field-theory metric $(+,-,-,-)$ and writes the same operator in real time, $\Box_\Phi = -\partial^2/\partial {r'_{t}}^2 + \vec\nabla_\Phi^2$; its mass equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ} = 0$, the same equation as here and as in every other companion. Throughout this article $\Box_\Phi$ means the series convention above and the mass term is $-\nu_m^{2}$ with $\nu_m=m$.
+whose symbol reproduces $\omega^2 = 4\pi^{2}\nu_{\Phi}^{2} + 4\pi^{2}\nu_m^{2}$. The companion article §*Massless case: the Weyl equations and chirality* of *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit* keeps the constant of action explicit, as $\frac{1}{2\pi}$, and works with the quantum-field-theory metric $(+,-,-,-)$ and writes the same operator in real time, $\Box_\Phi = -\partial^2/\partial {r'_{t}}^2 + \vec\nabla_\Phi^2$; its mass equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ} = 0$, the same equation as here and as in every other companion. Throughout this article $\Box_\Phi$ means the series convention above and the mass term is $-\nu_m^{2}$ with $\nu_m=m$.
 
 ### Self-adjointness
 

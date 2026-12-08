@@ -188,7 +188,7 @@ The three findings. The contact is an exact Gaussian elimination followed by a m
 | Symbol | Meaning |
 |---|---|
 | $\tilde\Xi_{\mathrm u}$, $\tilde\Xi_{\mathrm d}$ | upper and lower doublet fermions |
-| $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\gamma_{\imath}(1-\gamma_5)\tilde\Xi_{\mathrm d}$ | charged current |
+| $J_{+,\imath}=\bar{\tilde\Xi}_{\mathrm u}\bigl(i\,e_{\imath}\tilde\Xi_{\mathrm d}\vec e_{\tau(\imath)}-e_{\imath}\tilde\Xi_{\mathrm d}\vec e_z\vec e_{\tau(\imath)}\bigr)$ | charged current |
 | $W_{\pm,\imath}$ | charged vector fields, mass $M_W$ |
 | $g$ | weak coupling |
 | $G_F$ | Fermi constant, $1.0920\times10^{34}$ |

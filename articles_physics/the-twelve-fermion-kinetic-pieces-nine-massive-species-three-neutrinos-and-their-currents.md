@@ -63,7 +63,7 @@ Why the difference is not a defect. The kinetic term of a Weyl field is a perfec
 $$
 j_{V,f,\mu}=\bar{\tilde\Xi}_f\gamma_\mu\tilde\Xi_f ,
 \qquad
-j_{A,f,\mu}=\bar{\tilde\Xi}_f\gamma_\mu\gamma_5\tilde\Xi_f .
+j_{A,f,\mu}=\bar{\tilde\Xi}_f\,e_{\mu}\tilde\Xi_f\,\vec e_z\vec e_{\tau(\mu)} .
 $$
 
 **Eleven and one.** A Dirac species defines both. A left-handed neutrino defines one combination only, $j_V-j_A$, because $(1-\gamma_5)$ acting on a left-handed field returns twice the field. The count of independent currents is therefore

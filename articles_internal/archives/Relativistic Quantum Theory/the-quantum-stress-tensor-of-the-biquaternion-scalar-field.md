@@ -8,10 +8,10 @@
 The energy, the energy flux and the stress of the biquaternion scalar field assemble into one Hermitian element, and the quantum potential is twice the scalar part of the amplitude stress inside it. The element is
 
 $$
-\tilde\Sigma_{\Psi}=w_{\mathrm{fl}}\,e_t+\frac{i}{c}\,\vec S_{\mathrm P},
+\tilde\Sigma_{\Psi}=w_{\mathrm{fl}}\,e_t+i\,\vec S_{\mathrm P},
 $$
 
-with $w_{\mathrm{fl}}$ the energy density and $\vec S_{\mathrm P}$ the energy flux. Its scalar part is the energy density. Its quaternionic norm is the difference between the square of the energy density and the square of the flux over $c$, so the norm is the dominant-energy condition. Its scalar divergence is the energy law. And when the field is written in amplitude and phase, the part of the energy density that carries the quantum potential integrates to a positive quantity, the squared logarithmic gradient of the density. That last statement is the precise content of "the quantum potential is the divergence of the quantum stress".
+with $w_{\mathrm{fl}}$ the energy density and $\vec S_{\mathrm P}$ the energy flux. Its scalar part is the energy density. Its quaternionic norm is the difference between the square of the energy density and the square of the flux, so the norm is the dominant-energy condition. Its scalar divergence is the energy law. And when the field is written in amplitude and phase, the part of the energy density that carries the quantum potential integrates to a positive quantity, the squared logarithmic gradient of the density. That last statement is the precise content of "the quantum potential is the divergence of the quantum stress".
 
 The derivation of the tensor is not repeated here. The canonical energy–momentum tensor of the translation current is derived in [Noether's Theorem in Biquaternionic Form](../../../articles_physics/noethers-theorem-in-biquaternionic-form.html), and the field-theoretic tensor with its positive energy density, its improvement and its conservation is derived in [Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form](../../../articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html). Both are cited and neither is reproduced. What this article adds is the element, its $\natural$ reading, its polar decomposition, and the negative claim of the closing sections: the quantum stress is not a thermal pressure.
 
@@ -21,9 +21,9 @@ the fluid reading of the same variables — density, action, acceleration and vo
 Throughout, $\theta_{\mathrm{phs}}:=2\pi S_{\tilde\Xi}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{phs}})$ has modulus one.
 
 $$
-Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert},
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert},
 \qquad
-\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}} .
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}} .
 $$
 
 The mass shell is written with $Q_{\mathrm{qnt}}$ and never without it, because the shift is the only place the amplitude enters that equation. The proper density is $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$, and no single letter is used for it.
@@ -31,8 +31,8 @@ The mass shell is written with $Q_{\mathrm{qnt}}$ and never without it, because 
 Four results are established below.
 
 - The element exists and is Hermitian. Four real numbers enter it — one energy density and three flux components — and they are the four that the algebra can carry. The remaining six components of the symmetric tensor are not lost; they are simply not in this object, which is why [Noether's Theorem in Biquaternionic Form](../../../articles_physics/noethers-theorem-in-biquaternionic-form.html) writes the full tensor as a bigeneral bilinear and calls the element its energy–flux part.
-- The $\natural$ norm is the energy condition. $\langle\tilde\Sigma_\Psi\rangle_{\natural}=w_{\mathrm{fl}}^{2}-\lvert\vec S_{\mathrm P}\rvert^{2}/c^{2}$, which is non-negative exactly when the flux does not exceed $c$ times the energy density. A single traveling wave saturates it and lies on the zero-divisor cone.
-- The energy law is one scalar divergence. $\mathrm{Sc}(\tilde\nabla_\Phi\tilde\Sigma_\Psi)=-i\left[\partial w_{\mathrm{fl}}/\partial r'_t+(1/c)\vec\nabla_\Phi\cdot\vec S_{\mathrm P}\right]$, and the bracket vanishes on shell.
+- The $\natural$ norm is the energy condition. $\langle\tilde\Sigma_\Psi\rangle_{\natural}=w_{\mathrm{fl}}^{2}-\lvert\vec S_{\mathrm P}\rvert^{2}$, which is non-negative exactly when the flux does not exceed the energy density. A single traveling wave saturates it and lies on the zero-divisor cone.
+- The energy law is one scalar divergence. $\mathrm{Sc}(\tilde\nabla_\Phi\tilde\Sigma_\Psi)=-i\left[\partial w_{\mathrm{fl}}/\partial r'_t+\vec\nabla_\Phi\cdot\vec S_{\mathrm P}\right]$, and the bracket vanishes on shell.
 - The quantum part of the energy is a divergence plus a positive square. Pointwise it is indefinite in sign; in the total of a static localised state it is positive and equals the squared logarithmic gradient of the density, up to the factor the logarithm carries.
 
 ## Why the Stress Is an Element
@@ -43,17 +43,17 @@ Four results are established below.
 
 The restriction is not a defect for the purposes of this category. The fluid reading needs the energy density and the energy flux. It does not need the three momentum densities, because they are the flux in the other slot of a symmetric tensor, and it does not need the six stresses except through the pressure, which is the trace of the spatial block. The pressure is recovered below from the flux and the density, in the fluid's own frame.
 
-The element is Hermitian. With $w_{\mathrm{fl}}$ real and $\vec S_{\mathrm P}$ a real vector, the coefficient of $e_t$ is real and the three coefficients of $\vec e_{\imath}$ are $iS_{\mathrm P,k}/c$, purely imaginary. That is the defining property of $\mathbb{B}_\Psi$, the informational sector. The stress element of a material field therefore lives in the other sector. The placement is not an accident of the convention: it follows from the single $i$ in the definition, and it is the same placement that [Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form](../../../articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) records for the electromagnetic energy–momentum biquaternion $\tilde\Sigma_\Psi=W e_t+(i/c)\vec S$.
+The element is Hermitian. With $w_{\mathrm{fl}}$ real and $\vec S_{\mathrm P}$ a real vector, the coefficient of $e_t$ is real and the three coefficients of $\vec e_{\imath}$ are $iS_{\mathrm P,k}$, purely imaginary. That is the defining property of $\mathbb{B}_\Psi$, the informational sector. The stress element of a material field therefore lives in the other sector. The placement is not an accident of the convention: it follows from the single $i$ in the definition, and it is the same placement that [Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form](../../../articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) records for the electromagnetic energy–momentum biquaternion $\tilde\Sigma_\Psi=W e_t+i\vec S$.
 
 ### The definition, and the one $i$
 
 The definition is fixed as
 
 $$
-\boxed{\;\tilde\Sigma_{\Psi}=w_{\mathrm{fl}}\,e_t+\frac{i}{c}\,\vec S_{\mathrm P}\;}
+\boxed{\;\tilde\Sigma_{\Psi}=w_{\mathrm{fl}}\,e_t+i\,\vec S_{\mathrm P}\;}
 $$
 
-and the letter $\Psi$ marks the sector, not a second field. The factor $i$ is the algebra's central $i$ and it is not free: without it the element would not be Hermitian, and the scalar divergence below would not be a single complex number with a common factor. The factor $1/c$ converts the flux, which is an energy per area per time, into the same dimension as an energy density times the length unit the sector uses. Both factors are forced by the two requirements — Hermiticity and a real energy law — and neither is a convention to be chosen.
+and the letter $\Psi$ marks the sector, not a second field. The factor $i$ is the algebra's central $i$ and it is not free: without it the element would not be Hermitian, and the scalar divergence below would not be a single complex number with a common factor. The flux, an energy per area per time, already shares the dimension of an energy density once time is measured in the same length unit the sector uses. Both factors are forced by the two requirements — Hermiticity and a real energy law — and neither is a convention to be chosen.
 
 The same element covers both fields. For the electromagnetic field $w_{\mathrm{fl}}$ is $\tfrac12(\epsilon\vec E^{2}+\mu\vec H^{2})$ and $\vec S_{\mathrm P}$ is the Poynting vector $\vec E\times\vec H$. For the scalar field of this article $w_{\mathrm{fl}}$ is the time–time component of the imported tensor and $\vec S_{\mathrm P}$ is its energy flux. The element is one object and the fields differ in its value, which is why the definition is worth stating once for the category.
 
@@ -73,33 +73,33 @@ The reading is basis-fixed. A change of basis inside $\mathbb{B}$ mixes the four
 
 ### The $\natural$ reading is the energy condition
 
-**The quaternionic norm of the element is the dominant-energy condition.** Multiply the element by its quaternion conjugate, $\tilde\Sigma_\Psi^{\natural}=w_{\mathrm{fl}}e_t-(i/c)\vec S_{\mathrm P}$, and use $\vec S_{\mathrm P}\vec S_{\mathrm P}=-\lvert\vec S_{\mathrm P}\rvert^{2}e_t$:
+**The quaternionic norm of the element is the dominant-energy condition.** Multiply the element by its quaternion conjugate, $\tilde\Sigma_\Psi^{\natural}=w_{\mathrm{fl}}e_t-i\vec S_{\mathrm P}$, and use $\vec S_{\mathrm P}\vec S_{\mathrm P}=-\lvert\vec S_{\mathrm P}\rvert^{2}e_t$:
 
 $$
 \langle\tilde\Sigma_\Psi\rangle_{\natural}=\tilde\Sigma_\Psi\tilde\Sigma_\Psi^{\natural}
-=w_{\mathrm{fl}}^{2}-\frac{\lvert\vec S_{\mathrm P}\rvert^{2}}{c^{2}} .
+=w_{\mathrm{fl}}^{2}-\lvert\vec S_{\mathrm P}\rvert^{2} .
 $$
 
 The two cross terms cancel, because the temporal unit commutes with the vector part and the two products differ by a sign. The result is central and real on a Hermitian element, so it is a number at each event.
 
-A non-negative norm is a statement about the field. Write $w_{\mathrm{fl}}=\lvert\vec S_{\mathrm P}\rvert/c$ as the boundary case. Below it the norm is positive; above it the norm is negative and the element is on the far side of the cone. The condition $w_{\mathrm{fl}}\ge\lvert\vec S_{\mathrm P}\rvert/c$ is the statement that no energy flows faster than $c$ relative to the energy density that carries it, which is what the dominant-energy condition says. The algebra states it as positivity of its own quadratic form, and no extra vector inequality has to be imposed by hand.
+A non-negative norm is a statement about the field. Write $w_{\mathrm{fl}}=\lvert\vec S_{\mathrm P}\rvert$ as the boundary case. Below it the norm is positive; above it the norm is negative and the element is on the far side of the cone. The condition $w_{\mathrm{fl}}\ge\lvert\vec S_{\mathrm P}\rvert$ is the statement that the flux does not exceed the energy density that carries it, which is what the dominant-energy condition says. The algebra states it as positivity of its own quadratic form, and no extra vector inequality has to be imposed by hand.
 
 ### The null case and the cone
 
-**A single traveling wave has a stress element on the zero-divisor cone.** For a massless field of the form $f(r_x-r'_t)$ the energy density and the flux satisfy $w_{\mathrm{fl}}=\lvert\vec S_{\mathrm P}\rvert/c$ identically, so the norm vanishes at every event and the element is a zero divisor. That is not a pathology: it is the algebra's way of saying that a null field carries no rest frame. The corpus's algebraic account of the cone is in [Zero Divisors as a Physical Locus in Biquaternionic Form](../Standard Model Approximations/zero-divisors-as-a-physical-locus-in-biquaternionic-form.html), and the stress element is one more member of that locus, this one built from a physical density rather than from a field value.
+**A single traveling wave has a stress element on the zero-divisor cone.** For a massless field of the form $f(r_x-r'_t)$ the energy density and the flux satisfy $w_{\mathrm{fl}}=\lvert\vec S_{\mathrm P}\rvert$ identically, so the norm vanishes at every event and the element is a zero divisor. That is not a pathology: it is the algebra's way of saying that a null field carries no rest frame. The corpus's algebraic account of the cone is in [Zero Divisors as a Physical Locus in Biquaternionic Form](../Standard Model Approximations/zero-divisors-as-a-physical-locus-in-biquaternionic-form.html), and the stress element is one more member of that locus, this one built from a physical density rather than from a field value.
 
-The statement is checkable in one line. Take $\xi=f(k r_x-\omega r'_t/c)$ with $\omega=ck$ so that the mode is massless. Then $\partial\xi/\partial r'_t=-k f'$ and $\vec\nabla_\Phi\xi=kf'\,\vec e_x$, so $w_{\mathrm{fl}}=\tfrac12 k^{2}f'{}^{2}+\tfrac12 k^{2}f'{}^{2}=k^{2}f'{}^{2}$ and $\vec S_{\mathrm P}=-c\,(\partial\xi/\partial r'_t)\vec\nabla_\Phi\xi=c k^{2}f'{}^{2}\vec e_x$. Hence $\lvert\vec S_{\mathrm P}\rvert=c\,w_{\mathrm{fl}}$ and $\langle\tilde\Sigma_\Psi\rangle_{\natural}=0$. For a massive mode the same computation gives $w_{\mathrm{fl}}=k^{2}f'{}^{2}+\tfrac12 4\pi^{2}\nu_m^{2}f^{2}$ against $\lvert\vec S_{\mathrm P}\rvert=c\,k\lvert f'\rvert^{2}\sqrt{k^{2}+4\pi^{2}\nu_m^{2}}$, and the norm is positive for every amplitude that is not identically zero. The cone is reached by the massless case and by no other.
+The statement is checkable in one line. Take $\xi=f(k r_x-\omega r'_t)$ with $\omega=k$ so that the mode is massless. Then $\partial\xi/\partial r'_t=-k f'$ and $\vec\nabla_\Phi\xi=kf'\,\vec e_x$, so $w_{\mathrm{fl}}=\tfrac12 k^{2}f'{}^{2}+\tfrac12 k^{2}f'{}^{2}=k^{2}f'{}^{2}$ and $\vec S_{\mathrm P}=-(\partial\xi/\partial r'_t)\vec\nabla_\Phi\xi=k^{2}f'{}^{2}\vec e_x$. Hence $\lvert\vec S_{\mathrm P}\rvert=w_{\mathrm{fl}}$ and $\langle\tilde\Sigma_\Psi\rangle_{\natural}=0$. For a massive mode the same computation gives $w_{\mathrm{fl}}=k^{2}f'{}^{2}+\tfrac12 4\pi^{2}\nu_m^{2}f^{2}$ against $\lvert\vec S_{\mathrm P}\rvert=k\lvert f'\rvert^{2}\sqrt{k^{2}+4\pi^{2}\nu_m^{2}}$, and the norm is positive for every amplitude that is not identically zero. The cone is reached by the massless case and by no other.
 
 ## The Imported Tensor in Polar Variables
 
 ### The canonical tensor, quoted
 
-The canonical tensor of the real scalar component $\xi$ is derived in [Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form](../../../articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), with the sign that makes the energy density positive. Read in the one length unit of the material sector, where the temporal derivative is $\partial/\partial r'_t$ and no power of $c$ multiplies it, its three relevant entries are
+The canonical tensor of the real scalar component $\xi$ is derived in [Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form](../../../articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), with the sign that makes the energy density positive. Read in the one length unit of the material sector, where the temporal derivative is $\partial/\partial r'_t$ with no velocity factor beside it, its three relevant entries are
 
 $$
 w_{\mathrm{fl}}=\tfrac12\left(\frac{\partial\xi}{\partial r'_t}\right)^{2}+\tfrac12\lvert\nabla\xi\rvert^{2}+\tfrac12 4\pi^{2}\nu_m^{2}\xi^{2},
 \qquad
-\vec S_{\mathrm P}=-c\,\frac{\partial\xi}{\partial r'_t}\,\vec\nabla_\Phi\xi,
+\vec S_{\mathrm P}=-\frac{\partial\xi}{\partial r'_t}\,\vec\nabla_\Phi\xi,
 $$
 
 $$
@@ -107,10 +107,10 @@ T_{j\imath}=\frac{\partial\xi}{\partial r_j}\frac{\partial\xi}{\partial r_{\imat
 +\delta_{j\imath}\left(\tfrac12\left(\frac{\partial\xi}{\partial r'_t}\right)^{2}-\tfrac12\lvert\nabla\xi\rvert^{2}-\tfrac12 4\pi^{2}\nu_m^{2}\xi^{2}\right).
 $$
 
-Three statements about this display. The energy density is a sum of three squares and is positive for every configuration. The flux carries the one $c$ of the sector, because a flux is an energy per area per time and $r'_t$ is a length. And the conservation law is
+Three statements about this display. The energy density is a sum of three squares and is positive for every configuration. The flux needs no velocity factor of its own: a flux is an energy per area per time, and the temporal coordinate is a length. And the conservation law is
 
 $$
-\frac{\partial w_{\mathrm{fl}}}{\partial r'_t}+\frac{1}{c}\vec\nabla_\Phi\cdot\vec S_{\mathrm P}=0
+\frac{\partial w_{\mathrm{fl}}}{\partial r'_t}+\vec\nabla_\Phi\cdot\vec S_{\mathrm P}=0
 \qquad\text{on shell},
 $$
 
@@ -129,27 +129,27 @@ $$
 The same substitution in the flux gives
 
 $$
-\vec S_{\mathrm P}=-\,c\left[\frac{\partial\lVert\tilde\Xi\rVert}{\partial r'_t}\vec\nabla_\Phi\lVert\tilde\Xi\rVert+\rho_{\mathrm{num}}\frac{\partial\theta_{\mathrm{phs}}}{\partial r'_t}\vec\nabla_\Phi\theta_{\mathrm{phs}}\right].
+\vec S_{\mathrm P}=-\left[\frac{\partial\lVert\tilde\Xi\rVert}{\partial r'_t}\vec\nabla_\Phi\lVert\tilde\Xi\rVert+\rho_{\mathrm{num}}\frac{\partial\theta_{\mathrm{phs}}}{\partial r'_t}\vec\nabla_\Phi\theta_{\mathrm{phs}}\right].
 $$
 
-The verification is one multiplication. Writing $\xi_1=\lVert\tilde\Xi\rVert\cos\theta_{\mathrm{phs}}$ and $\xi_2=\lVert\tilde\Xi\rVert\sin\theta_{\mathrm{phs}}$, the sum $\dot\xi_1^{2}+\dot\xi_2^{2}$ is $\dot{\lVert\tilde\Xi\rVert}^{2}+\rho_{\mathrm{num}}\dot\theta_{\mathrm{phs}}^{2}$, and the sum $\vec\nabla_\Phi\xi_1\cdot\nabla\xi_1+\vec\nabla_\Phi\xi_2\cdot\nabla\xi_2$ is $\lvert\nabla\lVert\tilde\Xi\rVert\rvert^{2}+\rho_{\mathrm{num}}\lvert\nabla\theta_{\mathrm{phs}}\rvert^{2}$; the flux is minus $c$ times the same two sums with one derivative of each factor.
+The verification is one multiplication. Writing $\xi_1=\lVert\tilde\Xi\rVert\cos\theta_{\mathrm{phs}}$ and $\xi_2=\lVert\tilde\Xi\rVert\sin\theta_{\mathrm{phs}}$, the sum $\dot\xi_1^{2}+\dot\xi_2^{2}$ is $\dot{\lVert\tilde\Xi\rVert}^{2}+\rho_{\mathrm{num}}\dot\theta_{\mathrm{phs}}^{2}$, and the sum $\vec\nabla_\Phi\xi_1\cdot\nabla\xi_1+\vec\nabla_\Phi\xi_2\cdot\nabla\xi_2$ is $\lvert\nabla\lVert\tilde\Xi\rVert\rvert^{2}+\rho_{\mathrm{num}}\lvert\nabla\theta_{\mathrm{phs}}\rvert^{2}$; the flux is minus the same two sums with one derivative of each factor.
 
-The phase part is the flow. Using $\vec\nabla_\Phi\theta_{\mathrm{phs}}=2\pi \vec p$ and $\partial\theta_{\mathrm{phs}}/\partial r'_t=-\frac{2\pi E}{c}$,
+The phase part is the flow. Using $\vec\nabla_\Phi\theta_{\mathrm{phs}}=2\pi \vec p$ and $\partial\theta_{\mathrm{phs}}/\partial r'_t=-2\pi E$,
 
 $$
-\vec S_{\mathrm P}=-\,c\,\frac{\partial\lVert\tilde\Xi\rVert}{\partial r'_t}\vec\nabla_\Phi\lVert\tilde\Xi\rVert+\frac{(2\pi)^{2} \rho_{\mathrm{num}}E}{h^{2}}\,\vec p,
+\vec S_{\mathrm P}=-\frac{\partial\lVert\tilde\Xi\rVert}{\partial r'_t}\vec\nabla_\Phi\lVert\tilde\Xi\rVert+\frac{(2\pi)^{2} \rho_{\mathrm{num}}E}{h^{2}}\,\vec p,
 $$
 
 $$
 w_{\mathrm{fl}}=\tfrac12\left[\left(\frac{\partial\lVert\tilde\Xi\rVert}{\partial r'_t}\right)^{2}+\lvert\nabla\lVert\tilde\Xi\rVert\rvert^{2}\right]
-+\frac{\rho_{\mathrm{num}}}{2\frac{1}{4\pi^{2}}}\left(\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2}\right)+\tfrac124\pi^{2}\nu_m^{2}\rho_{\mathrm{num}} .
++\frac{\rho_{\mathrm{num}}}{2\frac{1}{4\pi^{2}}}\left(E^{2}+\lvert\vec p\rvert^{2}\right)+\tfrac124\pi^{2}\nu_m^{2}\rho_{\mathrm{num}} .
 $$
 
 The momentum term of the flux is $\rho_{\mathrm{num}}E\vec p/\frac{1}{4\pi^{2}}$, which is the momentum density $\rho_{\mathrm{num}}\vec p/\frac{1}{4\pi^{2}}$ carried at the energy $E$: the flux of a relativistic flow is the momentum density times the energy per momentum, and $E$ is that ratio up to the invertibles. The amplitude-gradient term is the one with no classical counterpart, and the next two sections read it.
 
 ### The mass shell inside the energy density
 
-Substituting the mass shell $E^{2}/c^{2}=\lvert\vec p\rvert^{2}+m^{2}c^{2}+2mQ_{\mathrm{qnt}}$ into the phase part and using $\nu_m=mc$ separates the energy density into three pieces:
+Substituting the mass shell $E^{2}=\lvert\vec p\rvert^{2}+m^{2}+2mQ_{\mathrm{qnt}}$ into the phase part and using $\nu_m=mc$ separates the energy density into three pieces:
 
 $$
 w_{\mathrm{fl}}=\tfrac12\left[\left(\frac{\partial\lVert\tilde\Xi\rVert}{\partial r'_t}\right)^{2}+\lvert\nabla\lVert\tilde\Xi\rVert\rvert^{2}\right]
@@ -157,7 +157,7 @@ w_{\mathrm{fl}}=\tfrac12\left[\left(\frac{\partial\lVert\tilde\Xi\rVert}{\partia
 +\frac{(2\pi)^{2} \rho_{\mathrm{num}}\,m}{h^{2}}Q_{\mathrm{qnt}} .
 $$
 
-The arithmetic is: $\rho_{\mathrm{num}}(E^{2}/c^{2}+\lvert\vec p\rvert^{2})/(2\frac{1}{4\pi^{2}})=\rho_{\mathrm{num}}\lvert\vec p\rvert^{2}/\frac{1}{4\pi^{2}}+\rho_{\mathrm{num}}m^{2}c^{2}/(2\frac{1}{4\pi^{2}})+\rho_{\mathrm{num}}mQ_{\mathrm{qnt}}/\frac{1}{4\pi^{2}}$, and the middle term plus the $\tfrac12\nu_m^{2}\rho_{\mathrm{num}}$ of the previous display is $\rho_{\mathrm{num}}\nu_m^{2}$. The factor of two on the mass term is not an error: the central field has two real components and each contributes $\tfrac12 \nu_m^{2}\xi_i^{2}$, so the complex field's mass term carries no half.
+The arithmetic is: $\rho_{\mathrm{num}}(E^{2}+\lvert\vec p\rvert^{2})/(2\frac{1}{4\pi^{2}})=\rho_{\mathrm{num}}\lvert\vec p\rvert^{2}/\frac{1}{4\pi^{2}}+\rho_{\mathrm{num}}m^{2}/(2\frac{1}{4\pi^{2}})+\rho_{\mathrm{num}}mQ_{\mathrm{qnt}}/\frac{1}{4\pi^{2}}$, and the middle term plus the $\tfrac12\nu_m^{2}\rho_{\mathrm{num}}$ of the previous display is $\rho_{\mathrm{num}}\nu_m^{2}$. The factor of two on the mass term is not an error: the central field has two real components and each contributes $\tfrac12 \nu_m^{2}\xi_i^{2}$, so the complex field's mass term carries no half.
 
 The three pieces have three different behaviours. The amplitude-gradient piece is positive and vanishes for a plane wave. The imported classical piece is what a dust of proper density $\rho_{\mathrm{num}}$ and momentum $\vec p$ would carry. The quantum piece is of indefinite sign, because $Q_{\mathrm{qnt}}$ is.
 
@@ -172,12 +172,12 @@ $$
 =e_t\frac{\partial\tilde\Sigma_\Psi}{\partial R_t}+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial\tilde\Sigma_\Psi}{\partial r_{\imath}},
 \qquad
 \mathrm{Sc}\!\left(\tilde\nabla_\Phi\tilde\Sigma_\Psi\right)
-=-i\left[\frac{\partial w_{\mathrm{fl}}}{\partial r'_t}+\frac{1}{c}\vec\nabla_\Phi\cdot\vec S_{\mathrm P}\right].
+=-i\left[\frac{\partial w_{\mathrm{fl}}}{\partial r'_t}+\vec\nabla_\Phi\cdot\vec S_{\mathrm P}\right].
 $$
 
-*Proof.* The temporal term contributes $-i\,e_t\partial_{r'_t}$ acting on $w_{\mathrm{fl}}e_t+(i/c)\vec S_{\mathrm P}$. Its scalar part is $-i\partial w_{\mathrm{fl}}/\partial r'_t$, and the term in $\vec S_{\mathrm P}$ is a vector because $e_t\vec e_{\imath}=\vec e_{\imath}$. The three spatial terms have scalar parts $-(i/c)\partial_{\imath} S_{\mathrm P,k}\,\vec e_{\imath}\vec e_{\imath}$, and $\vec e_{\imath}\vec e_{\imath}=-e_t$, so each contributes $+(i/c)\partial_{\imath} S_{\mathrm P,k}$. The sum is the bracket times $-i$.
+*Proof.* The temporal term contributes $-i\,e_t\partial_{r'_t}$ acting on $w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$. Its scalar part is $-i\partial w_{\mathrm{fl}}/\partial r'_t$, and the term in $\vec S_{\mathrm P}$ is a vector because $e_t\vec e_{\imath}=\vec e_{\imath}$. The three spatial terms have scalar parts $-i\partial_{\imath} S_{\mathrm P,k}\,\vec e_{\imath}\vec e_{\imath}$, and $\vec e_{\imath}\vec e_{\imath}=-e_t$, so each contributes $+i\partial_{\imath} S_{\mathrm P,k}$. The sum is the bracket times $-i$.
 
-The factor $i$ is uniform across the two terms, and that is the test of the definition: a definition that put $i$ on one term only would fail it. The corpus records the failure explicitly for the "real form" $\tilde\Sigma_\Psi=W+(1/c)\vec S$ of the electromagnetic element, whose scalar divergence on a free plane wave is $\frac{1-i}{c}\partial W/\partial r'_t$ and not zero. The $i$ on the flux is what makes the two terms one complex number.
+The factor $i$ is uniform across the two terms, and that is the test of the definition: a definition that put $i$ on one term only would fail it. The corpus records the failure explicitly for the "real form" $\tilde\Sigma_\Psi=W+\vec S$ of the electromagnetic element, whose scalar divergence on a free plane wave is $(1-i)\partial W/\partial r'_t$ and not zero. The $i$ on the flux is what makes the two terms one complex number.
 
 On shell the bracket vanishes. That is the imported conservation law, and its verification is the substitution of the field equation. In the polar variables it is not an independent equation: the transport equation of the polar form is exactly this bracket, up to the density factor and the mass, and the polar article proves the identity. So the energy law, the continuity equation of the four-current and the imaginary part of the Klein–Gordon equation are one equation read three ways, and the stress element is the object whose divergence makes that visible.
 
@@ -186,7 +186,7 @@ On shell the bracket vanishes. That is the imported conservation law, and its ve
 **The quantum potential is the trace of the amplitude's second-derivative tensor.** Define
 
 $$
-\mathcal{Q}_{\imath\jmath}=-\frac{c}{8\pi^{2}\nu_m}\frac{1}{\lVert\tilde\Xi\rVert}\frac{\partial^{2}\lVert\tilde\Xi\rVert}{\partial R_{\imath}\partial R_{\jmath}},
+\mathcal{Q}_{\imath\jmath}=-\frac{1}{8\pi^{2}\nu_m}\frac{1}{\lVert\tilde\Xi\rVert}\frac{\partial^{2}\lVert\tilde\Xi\rVert}{\partial R_{\imath}\partial R_{\jmath}},
 \qquad
 Q_{\mathrm{qnt}}=\sum_{\imath}\mathcal{Q}_{\imath\imath},
 $$
@@ -204,7 +204,7 @@ $$
 and since $\sum_{\imath}\partial_{\imath}(\partial_{\imath} u)=\Box_\Phi u$,
 
 $$
-Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\left[\sum_{\imath}\frac{\partial}{\partial R_{\imath}}\left(\frac{1}{\lVert\tilde\Xi\rVert}\frac{\partial\lVert\tilde\Xi\rVert}{\partial R_{\imath}}\right)+(\partial u)^{2}\right].
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\left[\sum_{\imath}\frac{\partial}{\partial R_{\imath}}\left(\frac{1}{\lVert\tilde\Xi\rVert}\frac{\partial\lVert\tilde\Xi\rVert}{\partial R_{\imath}}\right)+(\partial u)^{2}\right].
 $$
 
 The first term is a total divergence of the amplitude's own gradient over the amplitude, which is the divergence of the amplitude stress divided by the amplitude. The second is the square of the logarithmic gradient, and it is what remains when the divergence is removed. This is the sense in which the quantum potential is a divergence: it is the divergence of the amplitude's gradient, plus the term that the divergence leaves behind. The identity is the same as the logarithmic identity of [The Klein–Gordon Equation in Biquaternionic Polar Variables](the-klein-gordon-equation-in-biquaternionic-polar-variables.html), written now with the divergence displayed rather than suppressed.
@@ -214,7 +214,7 @@ The first term is a total divergence of the amplitude's own gradient over the am
 **The quantum potential enters the momentum balance as the divergence of a stress, and the stress is fixed by the identity that the divergence reproduce the force.** Write the spatial block, on the pattern of the imported tensor and with every index low,
 
 $$
-\sigma_{j\imath}=\frac{c}{16\pi^{2}\nu_m}\left[\frac{\partial^{2}\rho_{\mathrm{num}}}{\partial r_j\partial r_{\imath}}
+\sigma_{j\imath}=\frac{1}{16\pi^{2}\nu_m}\left[\frac{\partial^{2}\rho_{\mathrm{num}}}{\partial r_j\partial r_{\imath}}
 -\frac{1}{\rho_{\mathrm{num}}}\frac{\partial\rho_{\mathrm{num}}}{\partial r_j}\frac{\partial\rho_{\mathrm{num}}}{\partial r_{\imath}}\right],
 $$
 
@@ -230,7 +230,7 @@ so the force density that the quantum potential exerts is the divergence of $\si
 With $\rho_{\mathrm{num}}=f^{2}$ and $u=\ln f$, the bracket is $f^{2}(2\partial_j\partial_{\imath} u+4\partial_ju\,\partial_{\imath} u)-f^{2}(4\partial_ju\,\partial_{\imath} u)=2\rho_{\mathrm{num}}\partial_j\partial_{\imath} u$, so
 
 $$
-\sigma_{j\imath}=\frac{c}{8\pi^{2}\nu_m}\rho_{\mathrm{num}}\frac{\partial^{2}u}{\partial r_j\partial r_{\imath}},
+\sigma_{j\imath}=\frac{1}{8\pi^{2}\nu_m}\rho_{\mathrm{num}}\frac{\partial^{2}u}{\partial r_j\partial r_{\imath}},
 $$
 
 and its divergence is $\tfrac{h^{2}}{8\pi^{2}m}[\rho_{\mathrm{num}}\partial_j\Delta_\Phi u+2\rho_{\mathrm{num}}\sum_{\imath\in\{x,y,z\}}\partial_{\imath} u\,\partial_j\partial_{\imath} u]$. The right-hand side is $-\rho_{\mathrm{num}}\partial_jQ_{\mathrm{qnt}}=\tfrac{h^{2}}{8\pi^{2}m}\rho_{\mathrm{num}}\partial_j[\Box_\Phi u+(\partial u)^{2}]$, and the two agree term by term for a stationary amplitude after one use of $\partial_j(\partial u)^{2}=2\sum_{\imath\in\{x,y,z\}}\partial_{\imath} u\,\partial_j\partial_{\imath} u$.
@@ -247,7 +247,7 @@ isotropic, and negative in its diagonal. The sign reads as a *pressure* and not 
 
 What the identity does not say. $\sigma$ is the divergence-carrying stress, and its trace is not $\rho_{\mathrm{num}}Q_{\mathrm{qnt}}$: the trace is $\tfrac{h^{2}}{8\pi^{2}m}\rho_{\mathrm{num}}\Delta_\Phi u$, while $\rho_{\mathrm{num}}Q_{\mathrm{qnt}}=-\tfrac{h^{2}}{8\pi^{2}m}\rho_{\mathrm{num}}[\Box_\Phi u+(\partial u)^{2}]$, and the difference is the square of the logarithmic gradient — the same square that makes the total quantum energy positive above. So the object whose divergence is the force and the object whose trace is the pressure are two different stresses, and the difference between them is precisely the term that has no thermal analogue. [The Equation of State in Biquaternion Form](../../../articles_physics/the-equation-of-state-in-biquaternion-form.html) states the resulting caution: $\partial_{\imath} p_{\mathrm{qnt}}\neq\rho_{\mathrm{num}}\partial_{\imath} Q_{\mathrm{qnt}}$, and a fluid equation written as if it were would be wrong.
 
-The quantum energy density is the density times the quantum potential, and no normalising factor belongs in between. A density is an energy density when it is multiplied by an energy, and $Q_{\mathrm{qnt}}$ is that energy: the mass shell's $2mQ_{\mathrm{qnt}}$ carries the same dimension as $m^{2}c^{2}$. So with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$,
+The quantum energy density is the density times the quantum potential, and no normalising factor belongs in between. A density is an energy density when it is multiplied by an energy, and $Q_{\mathrm{qnt}}$ is that energy: the mass shell's $2mQ_{\mathrm{qnt}}$ carries the same dimension as $m^{2}$. So with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$,
 
 $$
 w_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}
@@ -271,7 +271,7 @@ In terms of the density,
 
 $$
 \boxed{\;\int w_{\mathrm{qnt}}\,d^{3}r=\tfrac{h^{2}}{8\pi^{2}m}\int\rho_{\mathrm{num}}\lvert\nabla u\rvert^{2}d^{3}r
-=\frac{c}{32\pi^{2}\nu_m}\int\rho_{\mathrm{num}}\lvert\nabla\ln\rho_{\mathrm{num}}\rvert^{2}d^{3}r\;}
+=\frac{1}{32\pi^{2}\nu_m}\int\rho_{\mathrm{num}}\lvert\nabla\ln\rho_{\mathrm{num}}\rvert^{2}d^{3}r\;}
 $$
 
 The two forms are the same functional, because $\lvert\nabla u\rvert^{2}=\tfrac14\lvert\nabla\ln\rho_{\mathrm{num}}\rvert^{2}$ with $u=\tfrac12\ln\rho_{\mathrm{num}}$. The factor $\frac{1}{4\pi^{2}}/2m$ is the only constant that survives in the total, and it multiplies a pure functional of the density's shape; a corpus that set it to one would be hiding the mass of the field the total belongs to. The check reported below confirms both forms against a closed form, with the quantum potential in units of $\frac{1}{4\pi^{2}}/m$, as it states.
@@ -306,7 +306,7 @@ The distinction is not pedantic. A local equation of state fixes the sound speed
 
 ### The divergence on a two-mode superposition
 
-The energy law was checked numerically on a superposition of two on-shell modes. Take $c=2$ in the check's own units — no setting of $c$ to unity is used — $2\pi\nu_m=1.3$ in inverse length, and
+The energy law was checked numerically on a superposition of two on-shell modes. The check runs in the page's one length unit, $2\pi\nu_m=1.3$ in inverse length, and
 
 $$
 \xi=\cos(2\pi\vec\nu_1\cdot\vec r-2\pi\nu_{1t}r'_t)+0.6\cos(2\pi\vec\nu_2\cdot\vec r-2\pi\nu'_{2t}r'_t),
@@ -314,7 +314,7 @@ $$
 \vec\nu_1=(1.1,0,0),\quad \vec\nu_2=(0,0.9,0),
 $$
 
-with $\nu'_{it}=\sqrt{\lvert\vec\nu_i\rvert^{2}+\nu_m^{2}}$, so that both modes are on shell simultaneously and the superposition is a solution. No factor of $c$ enters that dispersion, and the reason is the one the units carry: the temporal coordinate is a length, so $k'_{it}$ is a wave number in inverse length like the spatial ones, and the rest mass enters through $\nu_m=mc$, which already holds the $c$. Evaluating $\partial w_{\mathrm{fl}}/\partial r'_t$ and $\vec\nabla_\Phi\cdot\vec S_{\mathrm P}$ by centred differences at $r'_t=0.7$ and $(r_x,r_y,r_z)=(0.3,-0.5,0.2)$, the sum of the two was $-3.7\times10^{-5}$ at step $2.5\times10^{-3}$, $-1.5\times10^{-4}$ at step $5\times10^{-3}$, and $-5.9\times10^{-4}$ at step $10^{-2}$. The residual falls by a factor four at each halving, which is the mark of the second-order truncation of the difference and not of a failed identity. The energy density at the same event was $w_{\mathrm{fl}}=3.374$ and the flux had modulus $\lvert\vec S_{\mathrm P}\rvert=4.458$, so the dominant-energy inequality $w_{\mathrm{fl}}\ge\lvert\vec S_{\mathrm P}\rvert/c$ held with the margin $3.374$ against $2.229$.
+with $\nu'_{it}=\sqrt{\lvert\vec\nu_i\rvert^{2}+\nu_m^{2}}$, so that both modes are on shell simultaneously and the superposition is a solution. No velocity factor enters that dispersion: the temporal coordinate is a length, so $k'_{it}$ is a wave number in inverse length like the spatial ones, and the rest mass enters through $\nu_m=m$. Evaluating $\partial w_{\mathrm{fl}}/\partial r'_t$ and $\vec\nabla_\Phi\cdot\vec S_{\mathrm P}$ by centred differences at $r'_t=0.7$ and $(r_x,r_y,r_z)=(0.3,-0.5,0.2)$, the sum of the two was $-3.7\times10^{-5}$ at step $2.5\times10^{-3}$, $-1.5\times10^{-4}$ at step $5\times10^{-3}$, and $-5.9\times10^{-4}$ at step $10^{-2}$. The residual falls by a factor four at each halving, which is the mark of the second-order truncation of the difference and not of a failed identity. The energy density at the same event was $w_{\mathrm{fl}}=3.374$ and the flux had modulus $\lvert\vec S_{\mathrm P}\rvert=4.458$, so the dominant-energy inequality $w_{\mathrm{fl}}\ge\lvert\vec S_{\mathrm P}\rvert$ held with the margin $3.374$ against $2.229$.
 
 The cross terms between the two modes are the content of the check. Each mode alone satisfies the energy law identically, by the computation of §*The null case and the cone*; the superposition does not, except through the cancellation of the cross terms, and the cancellation is what the residual measures. A check on a single mode would have tested nothing.
 
@@ -338,7 +338,7 @@ The closed form is worth deriving because it gives the scale. For a Gaussian of 
 
 ## What Is Established and What Is Interpretation
 
-Established. The canonical tensor and its conservation, imported from the two cited articles. The element $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+(i/c)\vec S_{\mathrm P}$ with its scalar part, its $\natural$ norm and its scalar divergence. The polar decomposition of its two entries into an amplitude part, an imported classical part and a quantum part. The identity $\langle\tilde\Sigma_\Psi\rangle_{\natural}=w_{\mathrm{fl}}^{2}-\lvert\vec S_{\mathrm P}\rvert^{2}/c^{2}$, and the vanishing of the norm for a massless traveling wave. The trace identity for the quantum potential, the divergence identity $\partial_{\imath}\sigma_{j\imath}=-\rho_{\mathrm{num}}\partial_jQ_{\mathrm{qnt}}$ with its exact Gaussian value, the divergence-plus-square form of the quantum energy density, and the positivity of its total for a static localised state. The two numerical checks reported above.
+Established. The canonical tensor and its conservation, imported from the two cited articles. The element $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ with its scalar part, its $\natural$ norm and its scalar divergence. The polar decomposition of its two entries into an amplitude part, an imported classical part and a quantum part. The identity $\langle\tilde\Sigma_\Psi\rangle_{\natural}=w_{\mathrm{fl}}^{2}-\lvert\vec S_{\mathrm P}\rvert^{2}$, and the vanishing of the norm for a massless traveling wave. The trace identity for the quantum potential, the divergence identity $\partial_{\imath}\sigma_{j\imath}=-\rho_{\mathrm{num}}\partial_jQ_{\mathrm{qnt}}$ with its exact Gaussian value, the divergence-plus-square form of the quantum energy density, and the positivity of its total for a static localised state. The two numerical checks reported above.
 
 Interpretation. That the element is *the* stress object of the category, rather than the energy–flux part of a larger one. The count of components decides this and it is not interpretation: the element has eight real components and the tensor has ten, so the element is a part by arithmetic. What is interpretation is the choice to build the fluid reading of the following articles on the part rather than on the whole. The choice is made because the fluid reading needs the energy density and the flux, and because the two of them close the energy law. A reader who wanted the full tensor would use the bigeneral bilinear of [Noether's Theorem in Biquaternionic Form](../../../articles_physics/noethers-theorem-in-biquaternionic-form.html) and would find that the fluid reading of the following articles is unchanged, since every relation below uses only the time row.
 
@@ -346,9 +346,9 @@ Interpretation. That the element is *the* stress object of the category, rather 
 
 ## Summary
 
-The stress element of the biquaternion scalar field is $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+(i/c)\vec S_{\mathrm P}$, Hermitian, with the energy density in its scalar part and the energy flux in its vector part. It carries four of the ten components of the symmetric tensor, which is all that thermodynamics needs; the full tensor is the bigeneral bilinear of the cited Noether article. Its quaternionic norm is $w_{\mathrm{fl}}^{2}-\lvert\vec S_{\mathrm P}\rvert^{2}/c^{2}$, so positivity of the norm is the dominant-energy condition, and a massless traveling wave saturates it and lies on the zero-divisor cone. Its scalar divergence is $-i[\partial w_{\mathrm{fl}}/\partial r'_t+(1/c)\vec\nabla_\Phi\cdot\vec S_{\mathrm P}]$, and the bracket vanishes on shell: the energy law, the continuity equation and the imaginary part of the Klein–Gordon equation are one equation.
+The stress element of the biquaternion scalar field is $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$, Hermitian, with the energy density in its scalar part and the energy flux in its vector part. It carries four of the ten components of the symmetric tensor, which is all that thermodynamics needs; the full tensor is the bigeneral bilinear of the cited Noether article. Its quaternionic norm is $w_{\mathrm{fl}}^{2}-\lvert\vec S_{\mathrm P}\rvert^{2}$, so positivity of the norm is the dominant-energy condition, and a massless traveling wave saturates it and lies on the zero-divisor cone. Its scalar divergence is $-i[\partial w_{\mathrm{fl}}/\partial r'_t+\vec\nabla_\Phi\cdot\vec S_{\mathrm P}]$, and the bracket vanishes on shell: the energy law, the continuity equation and the imaginary part of the Klein–Gordon equation are one equation.
 
-In amplitude and phase the two entries separate into an amplitude-gradient piece, an imported classical piece and a quantum piece, the last being $\rho_{\mathrm{num}}Q_{\mathrm{qnt}}$ with $Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$. The quantum potential is the trace of the amplitude's second-derivative tensor, $\mathcal{Q}_{\imath\jmath}=-(\frac{1}{4\pi^{2}}/2m)\partial_{\imath}\partial_{\jmath}\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$. The force it exerts is the divergence of a second stress, $\sigma_{j\imath}=(\frac{1}{4\pi^{2}}/4m)[\partial_j\partial_{\imath}\rho_{\mathrm{num}}-\partial_j\rho_{\mathrm{num}}\partial_{\imath}\rho_{\mathrm{num}}/\rho_{\mathrm{num}}]$, with $\partial_{\imath}\sigma_{j\imath}=-\rho_{\mathrm{num}}\partial_jQ_{\mathrm{qnt}}$; for a Gaussian $\sigma_{j\imath}=-(\frac{1}{4\pi^{2}}/2m\sigma^{2})\rho_{\mathrm{num}}\delta_{j\imath}$, isotropic and negative, and the identity then holds exactly. The trace of $\mathcal{Q}$ is a total divergence of the amplitude's gradient plus the square of the logarithmic gradient. Integrated over a static localised state the divergence drops and the square remains, so the total quantum energy is $\tfrac{h^{2}}{8\pi^{2}m}\int\rho_{\mathrm{num}}\lvert\nabla u\rvert^{2}d^{3}r=\tfrac{h^{2}}{32\pi^{2}m}\int\rho_{\mathrm{num}}\lvert\nabla\ln\rho_{\mathrm{num}}\rvert^{2}d^{3}r$; the check on a Gaussian, in units of $\frac{1}{4\pi^{2}}/m$, gave $5.646281$ against a closed form of $5.646284$.
+In amplitude and phase the two entries separate into an amplitude-gradient piece, an imported classical piece and a quantum piece, the last being $\rho_{\mathrm{num}}Q_{\mathrm{qnt}}$ with $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$. The quantum potential is the trace of the amplitude's second-derivative tensor, $\mathcal{Q}_{\imath\jmath}=-(\frac{1}{4\pi^{2}}/2m)\partial_{\imath}\partial_{\jmath}\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$. The force it exerts is the divergence of a second stress, $\sigma_{j\imath}=(\frac{1}{4\pi^{2}}/4m)[\partial_j\partial_{\imath}\rho_{\mathrm{num}}-\partial_j\rho_{\mathrm{num}}\partial_{\imath}\rho_{\mathrm{num}}/\rho_{\mathrm{num}}]$, with $\partial_{\imath}\sigma_{j\imath}=-\rho_{\mathrm{num}}\partial_jQ_{\mathrm{qnt}}$; for a Gaussian $\sigma_{j\imath}=-(\frac{1}{4\pi^{2}}/2m\sigma^{2})\rho_{\mathrm{num}}\delta_{j\imath}$, isotropic and negative, and the identity then holds exactly. The trace of $\mathcal{Q}$ is a total divergence of the amplitude's gradient plus the square of the logarithmic gradient. Integrated over a static localised state the divergence drops and the square remains, so the total quantum energy is $\tfrac{h^{2}}{8\pi^{2}m}\int\rho_{\mathrm{num}}\lvert\nabla u\rvert^{2}d^{3}r=\tfrac{h^{2}}{32\pi^{2}m}\int\rho_{\mathrm{num}}\lvert\nabla\ln\rho_{\mathrm{num}}\rvert^{2}d^{3}r$; the check on a Gaussian, in units of $\frac{1}{4\pi^{2}}/m$, gave $5.646281$ against a closed form of $5.646284$.
 
 The quantum stress is not a thermal pressure. It does not depend on the temperature, it is not the derivative of a free energy with respect to a volume, its pointwise density has either sign, it is anisotropic, and it depends on second derivatives of the density at the event and so cannot close a local equation of state except as a gradient expansion. Those negatives are what the following articles must respect when they write $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$.
 
@@ -369,20 +369,20 @@ The quantum stress is not a thermal pressure. It does not depend on the temperat
 | $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$ | Proper density |
 | $S_{\tilde\Xi}$ | Action of the field |
 | $\theta_{\mathrm{phs}}=2\pi S_{\tilde\Xi}$ | Phase angle |
-| $\tilde P_{\Phi}=i(E/c)e_t+\vec p$ | Four-momentum, the gradient of the action |
+| $\tilde P_{\Phi}=iEe_t+\vec p$ | Four-momentum, the gradient of the action |
 | $\tilde V_{\Phi}=\tilde P_{\Phi}/m$ | Four-velocity of the fluid |
 | $E,\ \vec p$ | Energy and momentum of the flow |
 | $m$ | Mass of the field quantum |
 | $\nu_m=mc$ | Mass wave number |
-| $Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}$ | Quantum potential, always written with the mass shell it shifts |
+| $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}$ | Quantum potential, always written with the mass shell it shifts |
 | $u=\ln\lVert\tilde\Xi\rVert$ | Logarithm of the amplitude |
 | $(\partial u)^{2}$ | $\lvert\nabla u\rvert^{2}-(\partial u/\partial r'_t)^{2}$ |
-| $\tilde\Sigma_{\Psi}=w_{\mathrm{fl}}e_t+\frac{i}{c}\vec S_{\mathrm P}$ | Stress element, Hermitian |
+| $\tilde\Sigma_{\Psi}=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ | Stress element, Hermitian |
 | $w_{\mathrm{fl}}$ | Energy density, the time–time component of the imported tensor |
-| $\vec S_{\mathrm P}=-c\,\frac{\partial\xi}{\partial r'_t}\vec\nabla_\Phi\xi$ | Energy flux |
+| $\vec S_{\mathrm P}=-\frac{\partial\xi}{\partial r'_t}\vec\nabla_\Phi\xi$ | Energy flux |
 | $w_{\mathrm{qnt}}=\rho_{\mathrm{num}}Q_{\mathrm{qnt}}$ | Quantum part of the energy density |
-| $\mathcal{Q}_{\imath\jmath}=-\frac{c}{8\pi^{2}\nu_m}\frac{1}{\lVert\tilde\Xi\rVert}\frac{\partial^{2}\lVert\tilde\Xi\rVert}{\partial R_{\imath}\partial R_{\jmath}}$ | Amplitude stress, whose trace is $Q_{\mathrm{qnt}}$ |
-| $\sigma_{j\imath}=\frac{c}{16\pi^{2}\nu_m}\bigl[\partial_j\partial_{\imath}\rho_{\mathrm{num}}-\partial_j\rho_{\mathrm{num}}\partial_{\imath}\rho_{\mathrm{num}}/\rho_{\mathrm{num}}\bigr]$ | Divergence-carrying quantum stress, $\partial_{\imath}\sigma_{j\imath}=-\rho_{\mathrm{num}}\partial_jQ_{\mathrm{qnt}}$ |
+| $\mathcal{Q}_{\imath\jmath}=-\frac{1}{8\pi^{2}\nu_m}\frac{1}{\lVert\tilde\Xi\rVert}\frac{\partial^{2}\lVert\tilde\Xi\rVert}{\partial R_{\imath}\partial R_{\jmath}}$ | Amplitude stress, whose trace is $Q_{\mathrm{qnt}}$ |
+| $\sigma_{j\imath}=\frac{1}{16\pi^{2}\nu_m}\bigl[\partial_j\partial_{\imath}\rho_{\mathrm{num}}-\partial_j\rho_{\mathrm{num}}\partial_{\imath}\rho_{\mathrm{num}}/\rho_{\mathrm{num}}\bigr]$ | Divergence-carrying quantum stress, $\partial_{\imath}\sigma_{j\imath}=-\rho_{\mathrm{num}}\partial_jQ_{\mathrm{qnt}}$ |
 | $p_{\mathrm{th}}$, $p_{\mathrm{qnt}}$, $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ | The thermal and quantum parts of the pressure and their sum, named here and defined in the equation-of-state article |
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | Quaternionic norm |
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part |
@@ -391,10 +391,10 @@ The quantum stress is not a thermal pressure. It does not depend on the temperat
 | $\xi_1,\xi_2$ | Its components, $\lVert\tilde\Xi\rVert\cos\theta_{\mathrm{phs}}$ and $\lVert\tilde\Xi\rVert\sin\theta_{\mathrm{phs}}$ |
 | $T_{j\imath}$ | Spatial block of the imported tensor |
 | $\vec\nu_1,\vec\nu_2$ | Wave vectors of the two modes of the check |
-| $\nu'_{it}=\sqrt{\lvert\vec\nu_i\rvert^{2}+\nu_m^{2}}$ | Temporal wave numbers of the two modes; no factor of $c$, since $\nu_m$ carries it |
+| $\nu'_{it}=\sqrt{\lvert\vec\nu_i\rvert^{2}+\nu_m^{2}}$ | Temporal wave numbers of the two modes; no velocity factor, since $\nu_m$ carries it |
 | $\sigma$ | Width of the Gaussian amplitude of the check |
 | $A$ | Its peak amplitude |
-| $c$ | Speed of light in the medium |
+| unit speed | Fixed at one; the page carries no medium and no other speed |
 
 ## Further Reading
 

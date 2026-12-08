@@ -192,7 +192,7 @@ $$
 
 with the numerator from the algebraic identity $(\gamma\cdot p-m)(\gamma\cdot p+m)=p^{2}-m^{2}$.
 
-**The Clifford identity.** The algebra is $\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}$ with the metric's four $+1$, so
+**The Clifford identity.** The algebra is $\{\gamma_\mu,\gamma_\nu\}=2\varepsilon_\mu\delta_{\mu\nu}I_4$ with the metric $\delta_{\mu\nu}=(1,1,1,1)$ and the weight $\varepsilon=(1,-1,-1,-1)$, so
 $(\gamma\cdot p)^{2}=p^{2}$ and the product above is the difference of two squares. The same identity is what makes the
 inverse a matrix and not a scalar: the operator is a $4\times4$ matrix at every $p$, and its inverse is the matrix on
 the right of the display.
@@ -226,10 +226,11 @@ split into two particles and two antiparticles.
 
 $$
 \mathrm{tr}\,\mathbf 1=4,\qquad
-\mathrm{tr}\,\gamma_\mu\gamma_\nu=4\delta_{\mu\nu},\qquad
+\mathrm{tr}\,\gamma_\mu\gamma_\nu=4\varepsilon_\mu\delta_{\mu\nu},\qquad
 \mathrm{tr}\,\gamma_\mu\gamma_\nu\gamma_\alpha\gamma_\beta
-=4\bigl(\delta_{\mu\nu}\delta_{\alpha\beta}-\delta_{\mu\alpha}\delta_{\nu\beta}
-+\delta_{\mu\beta}\delta_{\nu\alpha}\bigr),
+=4\bigl(\varepsilon_\mu\delta_{\mu\nu}\varepsilon_\alpha\delta_{\alpha\beta}
+-\varepsilon_\mu\delta_{\mu\alpha}\varepsilon_\nu\delta_{\nu\beta}
++\varepsilon_\mu\delta_{\mu\beta}\varepsilon_\nu\delta_{\nu\alpha}\bigr),
 $$
 
 with every trace of an odd number of $\gamma$'s zero. The $4$ is the dimension of the spinor space, and it is the factor
@@ -304,10 +305,10 @@ unit residues are the statement $Z_3=Z_2=1$ at tree order, not a theorem about t
 6. Landau gauge. $\xi=0$: $D=-iP^{\mathrm T}_{\mu\nu}/k^{2}$, and $D^{-1}D=-iP^{\mathrm T}$.
 7. The longitudinal contraction. $k_\mu D_{\mu\nu}k_\nu=-i\xi$; nonzero for every $\xi\neq0$.
 8. The exchange. $J_1DJ_2=-iJ_1\cdot J_2/k^{2}$ for conserved currents, in every gauge.
-9. The Dirac square. $(\gamma p-m)(\gamma p+m)=p^{2}-m^{2}$; $\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}$.
+9. The Dirac square. $(\gamma p-m)(\gamma p+m)=p^{2}-m^{2}$; $\{\gamma_\mu,\gamma_\nu\}=2\varepsilon_\mu\delta_{\mu\nu}$.
 10. The poles. $p_0=\pm E\mp i\epsilon$; positive below the axis, negative above.
 11. The residue. $2mi/(p^{2}-m^{2})\to i/(p_0-E)$; the $2m$ is the spin sum.
-12. The traces. $\mathrm{tr}\,\mathbf 1=4$, $\mathrm{tr}\,\gamma_\mu\gamma_\nu=4\delta_{\mu\nu}$, odd traces zero.
+12. The traces. $\mathrm{tr}\,\mathbf 1=4$, $\mathrm{tr}\,\gamma_\mu\gamma_\nu=4\varepsilon_\mu\delta_{\mu\nu}$, odd traces zero.
 13. The scalar. Residue $i/2m_0$; one component; no $\xi$.
 14. The count. Two lines, three with the scalar; two transverse photon states and two fermion spins.
 
@@ -337,7 +338,7 @@ theory is exact at the order it is written.
 | $S(p)$ | the Dirac propagator |
 | $\Delta(k)$ | the scalar propagator |
 | $i\epsilon$ | the Feynman prescription |
-| $\gamma_\mu$ | the Dirac matrices, $\{\gamma_\mu,\gamma_\nu\}=2\delta_{\mu\nu}$ |
+| $\gamma_\mu$ | the Dirac matrices, $\{\gamma_\mu,\gamma_\nu\}=2\varepsilon_\mu\delta_{\mu\nu}I_4$ |
 | $Z_2,Z_3$ | the fermion and photon wavefunction renormalisations |
 
 ## Further Reading

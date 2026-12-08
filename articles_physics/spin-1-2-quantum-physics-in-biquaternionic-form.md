@@ -299,19 +299,21 @@ The identification extends from a single spin-1/2 particle to a **spin-1/2 field
 
 ### The Biquaternionic Dirac Equation
 
-The biquaternion Dirac equation (companion article) is the linear, chirality-off-diagonal pair
+The biquaternion Dirac equation, derived in [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html), is the linear, chirality-off-diagonal pair
 
 $$
 \boxed{\;\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}, \qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}\;},
 $$
 
-where $\tilde{Ξ} = \tilde{Ξ}_{L} + \tilde{Ξ}_{R}$ is a biquaternion-valued field with one component per chirality, and $m$ is the mass. In the massless case ($m = 0$), the pair reduces to
+where $\tilde{Ξ} = \tilde{Ξ}_{L} + \tilde{Ξ}_{R}$ is a biquaternion-valued field with one component per chirality, and $m$ is the mass. In the massless case ($m = 0$), the pair decouples into two one-sided equations,
 
 $$
-\tilde\nabla_\Phi\tilde{Ξ} = 0,
+\tilde\nabla_\Phi\tilde{Ξ}_{R} = 0,
+\qquad
+(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 0,
 $$
 
-which is a first-order equation for the field $\tilde{Ξ}$. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
+one for each value of the chirality. No single equation on $\tilde{Ξ}$ gathers the two: the two halves are read by different operators, and writing one letter for the sum would hide which operator acts on which value. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 ### The Interpretation as a Spinor Field
 

@@ -7,7 +7,7 @@
 
 The companion article *Canonical Quantization of the Biquaternion Dirac Field* promotes the classical biquaternion Dirac field to an operator-valued field. It fixes the Lagrangian of the one-sided pair, the conjugate momentum with its second-class constraint, the equal-time anticommutators, the expansion in the parent's plane-wave solutions, the mode algebra, the normal-ordered Hamiltonian and its constant, and the $\mathbb{Z}/2$ grading of the mode algebra. It closes with an explicit list of what is standard and what is open, and it names the present article's subject as one of the open items: the quantized field was handled through a representative rather than as an object in its own right, and the question of what kind of object the operator-valued biquaternion field is was left standing.
 
-**Units.** Throughout, a four-momentum is $(p_0,\vec p)$ with $p_0=E/c$, the mass shell is $E^2=\vec p^{\,2}c^2+m^{2}\,c^{4}$, and every mass enters through the mass wave number $\nu_m=mc$.
+**Units.** Throughout, a four-momentum is $(p_0,\vec p)$ with $p_0=E$, the mass shell is $E^2=\vec p^{\,2}+m^{2}$, and every mass enters through the mass wave number $\nu_m=m$.
 
 This article takes up that question. It does not repeat the quantization, which is the parent's; it asks what the resulting object *is* in the biquaternion framework, and it develops the four structures that make the operator field more than a rewrite:
 
@@ -16,7 +16,7 @@ This article takes up that question. It does not repeat the quantization, which 
 - **The operator-valued observables.** The energy–momentum, the charge and the current are operator-valued; the energy–momentum sits in the material sector $\mathbb{B}_{\Phi}$, the charge in the centre $\mathbb{B}_{C}$, and the current is a bilinear read as the scalar part of an element product, carrying fixed units of the frame. Their normal ordering has a definite sign.
 - **The two-point function as an operator-valued distribution.** The covariant anticommutator of the field is a $c$-number, and its biquaternion form is the deformed mass-shell scalar of the propagator article.
 
-The division between what is standard and what belongs to the algebra is kept explicit throughout, as in the parents. Throughout, $c$ is carried and no display sets it to one: an energy is written $E_{\vec p}$, a phase is $2\pi p\cdot x$ with $p\cdot x=\frac{E_{\vec p}}{c}r'_t-\vec p\cdot\vec r$, and the mass enters as $m\,c$ beside a momentum and as $\nu_m=m\,c$ beside an inverse length. Every derivative of the field is the corpus gradient $\tilde\nabla_\Phi$ with its quaternion conjugate $(\tilde\nabla_\Phi)^{\natural}$; the only other derivative operator written is the one inside the source's own equation, quoted once below and not used.
+The division between what is standard and what belongs to the algebra is kept explicit throughout, as in the parents. Throughout, the unit speed is fixed at one: an energy is written $E_{\vec p}$, a phase is $2\pi p\cdot x$ with $p\cdot x=E_{\vec p}r'_t-\vec p\cdot\vec r$, and the mass enters as $m$ beside a momentum and as $\nu_m=m$ beside an inverse length. Every derivative of the field is the corpus gradient $\tilde\nabla_\Phi$ with its quaternion conjugate $(\tilde\nabla_\Phi)^{\natural}$; the only other derivative operator written is the one inside the source's own equation, quoted once below and not used.
 
 ## The Operator-Valued Field
 
@@ -36,11 +36,11 @@ $$
 +b_{\mathrm{fop},r}^{\dagger}(\vec p)\,\tilde{Ξ}_{-}^{(r)}(\vec p)\,\exp(+i\theta_{\mathrm{pwp}})\Big],
 $$
 
-where $A_{\vec p}^{2}=\frac{c}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{\vec p}^{2}=\frac{1}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
 Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
-with $E_{\vec p}=+\sqrt{\vec p^{\,2}c^2+m^{2}\,c^{4}}$, $x=(r'_t,\vec r)$ and $p\cdot x=\frac{E_{\vec p}}{c}r'_t-\vec p\cdot\vec r$. The amplitudes $\tilde{Ξ}_{\pm}^{(r)}(\vec p)$ are elements of $\mathbb{B}$: they are the two branches of the biquaternion plane wave of the solutions article, the two $+$ amplitudes solving the amplitude equation there at the positive root of $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2}$ and the two $-$ amplitudes at the negative root, with $r=1,2$ counting the two solutions at each root. The mode anticommutators are
+with $E_{\vec p}=+\sqrt{\vec p^{\,2}+m^{2}}$, $x=(r'_t,\vec r)$ and $p\cdot x=E_{\vec p}r'_t-\vec p\cdot\vec r$. The amplitudes $\tilde{Ξ}_{\pm}^{(r)}(\vec p)$ are elements of $\mathbb{B}$: they are the two branches of the biquaternion plane wave of the solutions article, the two $+$ amplitudes solving the amplitude equation there at the positive root of $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$ and the two $-$ amplitudes at the negative root, with $r=1,2$ counting the two solutions at each root. The mode anticommutators are
 
 $$
 \{a_{\mathrm{fop},r}(\vec p),a_{\mathrm{fop},s}^{\dagger}(\vec q)\}
@@ -223,7 +223,7 @@ $$
 \tilde P_{\Phi,\mathrm{fop}}\tilde P_{\Phi,\mathrm{fop}}^{\natural}=-\Big(H^2-\sum_{\imath\in\{x,y,z\}} P_{\mathrm{fop},k}P_{\mathrm{fop},k}\Big)e_t,
 $$
 
-the operator counterpart of the classical condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2}$, where $\tilde P_{\Phi}$ is the $c$-number wave biquaternion of the two-point function below. The charge is different in kind: $Ϙ_{\mathrm{fop}}$ is Hermitian and scalar in the algebra factor, hence central there,
+the operator counterpart of the classical condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$, where $\tilde P_{\Phi}$ is the $c$-number wave biquaternion of the two-point function below. The charge is different in kind: $Ϙ_{\mathrm{fop}}$ is Hermitian and scalar in the algebra factor, hence central there,
 
 $$
 Ϙ_{\mathrm{fop}}=Ϙ_{\mathrm{fop}}^{\dagger}\in\mathcal{A}\otimes\mathbb{B}_{C},
@@ -282,7 +282,7 @@ It is Hermitian and even, and it is the operator whose classical limit is the sp
 $$
 \mathcal{D}:\ \tilde X\longmapsto-\frac{\partial\tilde X}{\partial r'_t}\vec e_x-\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\frac{\partial\tilde X}{\partial R_{\imath}}\vec e_y ,
 \qquad
-\mathcal{D}_p:\ \tilde X\longmapsto i\frac{E_{\vec p}}{c}\,\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\,\vec e_{\imath}\tilde X\vec e_y ,
+\mathcal{D}_p:\ \tilde X\longmapsto iE_{\vec p}\,\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\,\vec e_{\imath}\tilde X\vec e_y ,
 $$
 
 the first the operator and the second its value on the plane wave $\exp(-i\theta_{\mathrm{pwp}})$. In the time term the left factor is $e_t$, the unit of the algebra, so the term is a single right multiplication by $\vec e_x$; each spatial term carries $\vec e_{\imath}$ on the left and $\vec e_y$ on the right. The two imaginary units of the frame are already multiplied to $-1$, so no $i$ remains on the invertibles, and both squares are scalars, $\mathcal{D}^2=\Box_\Phi$ and $\mathcal{D}_p^2=-N$, the cross terms cancelling between the time term and the three spatial ones.
@@ -315,13 +315,13 @@ $$
 
 a modified Bessel function of the second kind, nonzero for every $\vec r_{12}\ne0$. The trailing $\vec e_x$ multiplies the whole bracket on the right, so every term is read with its sides in position: the mass term is a single right multiplication by $i\vec e_x$ once the outer $i$ is placed against it, with no factor on the left, and each spatial term, since $\vec e_y\vec e_x=-\vec e_z$, carries $\vec e_{\imath}$ on the left and $\vec e_z$ on the right — the same reduction the frame paragraph records. The mass term is the difference of the two spin sums of the solutions article, which is twice the mass, taken against the cosine. The gradient term is their sum, the spatial part of $\mathcal{D}$ read on the element with the derivative in place of the momentum; being odd in $\vec p$, it survives against the sine that the difference of the two phases leaves, and the integration is the companion's identity $\int\frac{d^3p}{h^{3}}\frac{p_{\imath}\sin(\vec p\cdot\vec r_{12})}{E_{\vec p}}=-\partial F/\partial r_{12,k}$. The anticommutator pairs equal phases instead, keeps only the cosine, and is a contact term at equal times. The quantized biquaternion Dirac field, like any field of spin $\tfrac12$, therefore has a local anticommutator and a nonlocal commutator; both are $c$-numbers, and microcausality is the statement about the anticommutator.
 
-**The biquaternion form.** Writing the wave biquaternion (the $c$-number symbol) $\tilde P_{\Phi}=i(E_{\vec p}/c)\,e_t+\vec p$, with $p_0=E_{\vec p}/c$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$, the momentum-space two-point function of the propagator companion is the map
+**The biquaternion form.** Writing the wave biquaternion (the $c$-number symbol) $\tilde P_{\Phi}=iE_{\vec p}\,e_t+\vec p$, with $p_0=E_{\vec p}$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$, the momentum-space two-point function of the propagator companion is the map
 
 $$
-S_F(p):\ \tilde{X}\,\longmapsto-\frac{i\bigl(i\tilde X\vec e_x p_{0}-\sum_{\imath\in\{x,y,z\}}  i\vec e_{\imath}\tilde X\vec e_y p_{\imath}+m\,\tilde X\bigr)}{N+m^{2}\,c^{2}-i\epsilon}.
+S_F(p):\ \tilde{X}\,\longmapsto-\frac{i\bigl(i\tilde X\vec e_x p_{0}-\sum_{\imath\in\{x,y,z\}}  i\vec e_{\imath}\tilde X\vec e_y p_{\imath}+m\,\tilde X\bigr)}{N+m^{2}-i\epsilon}.
 $$
 
-Distributing the outer $i$ with $i^2=-1$ gives the equivalent numerator $-\tilde X\vec e_x p_0+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\tilde X\vec e_y p_{\imath}+i m\,c\tilde X$. The numerator is $(\mathcal{D}_p+mc)\tilde X$, the momentum symbol of the display above together with the mass, the mass term being the multiplication by $m$ and not a separate operator. The denominator is the deformed mass-shell scalar, and the deformation $-i\epsilon\,e_t$ lies in the centre and along the $i r'_t$ axis of the material sector. The two-point function of the operator field is thus an operator-valued distribution whose biquaternion form is the mass-shell condition with the Feynman shift; the companion article's finding — that the algebra supplies the axis of the deformation but not its orientation — is inherited unchanged, and this article adds nothing to it.
+Distributing the outer $i$ with $i^2=-1$ gives the equivalent numerator $-\tilde X\vec e_x p_0+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\tilde X\vec e_y p_{\imath}+i m\tilde X$. The numerator is $(\mathcal{D}_p+mc)\tilde X$, the momentum symbol of the display above together with the mass, the mass term being the multiplication by $m$ and not a separate operator. The denominator is the deformed mass-shell scalar, and the deformation $-i\epsilon\,e_t$ lies in the centre and along the $i r'_t$ axis of the material sector. The two-point function of the operator field is thus an operator-valued distribution whose biquaternion form is the mass-shell condition with the Feynman shift; the companion article's finding — that the algebra supplies the axis of the deformation but not its orientation — is inherited unchanged, and this article adds nothing to it.
 
 ## What Is Standard and What Is the Algebra's
 
@@ -365,7 +365,7 @@ so the observables are the even bilinears, the operator algebra is $\mathbb{Z}/2
 
 The observables are the normal-ordered energy–momentum, charge, current and spin. The Hamiltonian is $H=\sum_r\int\frac{d^3p}{h^{3}}E_{\vec p}(a_{\mathrm{fop},r}^{\dagger}a_{\mathrm{fop},r}+b_{\mathrm{fop},r}^{\dagger}b_{\mathrm{fop},r})$ after normal ordering, with the constant $E_0=-2V\int\frac{d^3p}{h^{3}}E_{\vec p}$; the sign flip of the antiparticle term is the anticommutator, verified on the two-mode truncation. The four-momentum assembles into the operator-valued material-sector element $\tilde P_{\Phi,\mathrm{fop}}=iH e_t+P_{\mathrm{fop},k}\vec e_{\imath}\in\mathcal{A}\otimes\mathbb{B}_{\Phi}$, and the charge is central. The current is conserved as an operator equation, verified by finite differences on a superposition of two momenta and on both frequency branches, to $5.3\times10^{-10}$ and $1.2\times10^{-10}$ respectively.
 
-The covariant anticommutator is a $c$-number and vanishes for spacelike separation; for every element $\tilde X$, $\{\tilde{Ξ}_{\mathrm{fop}}(x)\mathrm{Sc}(\tilde{Ξ}_{\mathrm{fop}}^{\dagger}(y)i\vec e_x\tilde X)\}=(\mathcal{D}+2\pi\nu_m)\mathcal{G}_{\mathrm A}(x-y)\tilde X$. The commutator is a $c$-number as well but has support outside the light cone. The momentum-space two-point function is the propagator companion's map $S_F(p):\tilde X\mapsto-i(i\tilde X\vec e_x p_0-\sum_{\imath\in\{x,y,z\}} i\vec e_{\imath}\tilde X\vec e_y p_{\imath}+mc\tilde X)/(\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}-i\epsilon)$, whose biquaternion form is the deformed mass-shell condition.
+The covariant anticommutator is a $c$-number and vanishes for spacelike separation; for every element $\tilde X$, $\{\tilde{Ξ}_{\mathrm{fop}}(x)\mathrm{Sc}(\tilde{Ξ}_{\mathrm{fop}}^{\dagger}(y)i\vec e_x\tilde X)\}=(\mathcal{D}+2\pi\nu_m)\mathcal{G}_{\mathrm A}(x-y)\tilde X$. The commutator is a $c$-number as well but has support outside the light cone. The momentum-space two-point function is the propagator companion's map $S_F(p):\tilde X\mapsto-i(i\tilde X\vec e_x p_0-\sum_{\imath\in\{x,y,z\}} i\vec e_{\imath}\tilde X\vec e_y p_{\imath}+m\tilde X)/(\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon)$, whose biquaternion form is the deformed mass-shell condition.
 
 ## Summary of Notation
 
@@ -374,14 +374,14 @@ The covariant anticommutator is a $c$-number and vanishes for spacelike separati
 | $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra |
 | $e_t=1,\vec e_x,\vec e_y,\vec e_z$ | Quaternion basis, $\vec e_{\imath}^2=-e_t$ |
 | $i$ | Scalar imaginary, $i^2=-1$ |
-| $x=(r'_t,\vec r)$, $p\cdot x=\frac{E_{\vec p}}{c}r'_t-\vec p\cdot\vec r$, $p_0=E_{\vec p}/c$ | Spacetime point, plane-wave phase, and energy component |
+| $x=(r'_t,\vec r)$, $p\cdot x=E_{\vec p}r'_t-\vec p\cdot\vec r$, $p_0=E_{\vec p}$ | Spacetime point, plane-wave phase, and energy component |
 | $\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $\mathbb{B}_{H}$, $\mathbb{B}_{C}$ | Real-quaternion subspace; centre |
 | $\tilde Q^{\natural},\bar{\tilde Q},\tilde Q^{*},\tilde Q^{\flat}$ | Quaternion, complex, Hermitian and anti-Hermitian conjugates; $*=\bar{\cdot}\circ\natural$, $\flat=-*$; $\flat$ is the algebra's real structure, not the mass |
 | $\mathrm{Sc}(\tilde Q)$ | Scalar part; every bilinear of the article is the scalar part of an element product |
 | $\tilde\nabla_\Phi=e_t\partial/\partial R_t+\vec\nabla_\Phi$, $\vec\nabla_\Phi=\sum_{\imath\in\{x,y,z\}}\,\vec e_{\imath}\,\partial/\partial R_{\imath}$, $(\tilde\nabla_\Phi)^{\natural}=e_t\partial/\partial R_t-\vec\nabla_\Phi$, $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ | Biquaternionic gradient, its spatial part, its quaternion conjugate, and the d'Alembertian |
 | $\mathcal{D}$ | Two-sided contraction on one element, the pair carried on the carrier of the field and not a pair glyph; the pair itself is $\tilde\nabla_\Phi\tilde{Ξ}_{\mathrm{fop},R}=2\pi\nu_m\tilde{Ξ}_{\mathrm{fop},L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{\mathrm{fop},L}=2\pi\nu_m\tilde{Ξ}_{\mathrm{fop},R}$; read on one element, $\mathcal{D}:\tilde X\mapsto-\frac{\partial\tilde X}{\partial r'_t}\vec e_x-\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\frac{\partial\tilde X}{\partial R_{\imath}}\vec e_y$, with $\mathcal{D}^2=\Box_\Phi$ |
-| $\mathcal{D}_p$ | Momentum symbol at $p_0=E_{\vec p}/c$: $\mathcal{D}_p:\tilde X\mapsto i\frac{E_{\vec p}}{c}\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde X\vec e_y$, with $\mathcal{D}_p^2=-N$ |
+| $\mathcal{D}_p$ | Momentum symbol at $p_0=E_{\vec p}$: $\mathcal{D}_p:\tilde X\mapsto iE_{\vec p}\tilde X\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde X\vec e_y$, with $\mathcal{D}_p^2=-N$ |
 | $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ | Massive biquaternion Dirac equation (linear chiral pair) |
 | $\bigl(i\partial/\partial r'_t+\vec\nabla_\Phi\bigr)F-2\pi\nu_m\,i\overline{F}\vec e_z=0$ | Kravchenko's two-sided equation, a different operator, not quantized here |
 | $\tilde{Ξ}_{\mathrm{fop}}$ | Operator-valued biquaternion field, $\mathcal{A}\otimes\mathbb{B}$; its parts $\tilde{Ξ}_{\mathrm{fop},L}$, $\tilde{Ξ}_{\mathrm{fop},R}$ |
@@ -402,10 +402,10 @@ The covariant anticommutator is a $c$-number and vanishes for spacelike separati
 | $\mathcal{G}_{\mathrm A}(x-y)$ | Antisymmetric Pauli–Jordan kernel; support inside the light cone |
 | $G_{\mathrm{S}}(x-y)$ | Symmetric kernel of the commutator's vacuum expectation |
 | $F(\vec r_{12})=\int\frac{d^3p}{h^{3}}\frac{\cos(\vec p\cdot\vec r_{12})}{E_{\vec p}}=\frac{m}{2\pi^2\lvert\vec r_{12}\rvert}\mathrm{Ki}_{1}(m\lvert\vec r_{12}\rvert)$ | Equal-time commutator kernel, nonzero at every spacelike separation |
-| $S_F(p):\tilde X\mapsto-\frac{i(i\tilde X\vec e_x p_0-\sum_{\imath\in\{x,y,z\}} i\vec e_{\imath}\tilde X\vec e_y p_{\imath}+mc\tilde X)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}-i\epsilon}$ | Feynman propagator amplitude, as a map on elements |
-| $\tilde P_{\Phi}=i(E_{\vec p}/c)\,e_t+\vec p$, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ | $c$-number wave biquaternion and mass shell |
+| $S_F(p):\tilde X\mapsto-\frac{i(i\tilde X\vec e_x p_0-\sum_{\imath\in\{x,y,z\}} i\vec e_{\imath}\tilde X\vec e_y p_{\imath}+m\tilde X)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon}$ | Feynman propagator amplitude, as a map on elements |
+| $\tilde P_{\Phi}=iE_{\vec p}\,e_t+\vec p$, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ | $c$-number wave biquaternion and mass shell |
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 ## Further Reading
 
