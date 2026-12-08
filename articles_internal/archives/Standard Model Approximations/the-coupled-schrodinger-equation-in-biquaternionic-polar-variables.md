@@ -27,7 +27,7 @@ D_t=\partial_{t'}-2\pi i\,ϙ\omicron_{\mathrm{pot}},
 D_{\imath}=\partial_{\imath}+2\pi i\,ϙA_{\imath},
 $$
 
-with $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ the material connection, and the whole of the article is the translation of that one operator into the chart.
+with $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$ the material connection, and the whole of the article is the translation of that one operator into the chart.
 
 **Three findings, and the first is the article's structural point.**
 
@@ -39,7 +39,7 @@ with $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ the material connect
 
 **What is not claimed.** No new prediction and no new solution: the equation is the element form's and the flow is its consequence. The polar chart does not decouple the four brackets from the parameters, does not simplify the equation, and does not supply a second constant of motion. What it supplies is the reading: which bracket the connection joins, which coordinate the symmetry group translates, and which invariants the coupling leaves alone.
 
-**Conventions.** The algebra, the pairing, the sectors, the two settings and the parameter ranges are the free polar article's and are not restated. Time is $t'$, so that $i \frac{1}{2\pi}\partial_{t'}=i \frac{1}{2\pi} c\,\partial_{r'_t}$ and the element form's $r'_t=c\,t'$ is the parent's material length; the polar article uses $t'$ throughout, and so does this one. The connection is $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ with $\omicron_{\mathrm{pot}}=c\,a'_t$ and $\vec A$ real, and the coupling is $ϙ$, which is minus the electric charge of the older convention: the mechanical momentum is $\vec\pi=-i \frac{1}{2\pi}\nabla-q\vec A$ and the potential energy enters as $-ϙ\omicron_{\mathrm{pot}}$. The density is $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=\rho_{\mathrm{num}}/2$, and the word gives $n=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$.
+**Conventions.** The algebra, the pairing, the sectors, the two settings and the parameter ranges are the free polar article's and are not restated. Time is $t'$, so that $i \frac{1}{2\pi}\partial_{t'}=i \frac{1}{2\pi}\,\partial_{r'_t}$ and the element form's $r'_t=t'$ is the parent's material length; the polar article uses $t'$ throughout, and so does this one. The connection is $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$ with $\omicron_{\mathrm{pot}}=\,a'_t$ and $\vec A$ real, and the coupling is $ϙ$, which is minus the electric charge of the older convention: the mechanical momentum is $\vec\pi=-i \frac{1}{2\pi}\nabla-q\vec A$ and the potential energy enters as $-ϙ\omicron_{\mathrm{pot}}$. The density is $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=\rho_{\mathrm{num}}/2$, and the word gives $n=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$.
 
 ## The Covariant Logarithmic Derivative
 
@@ -51,7 +51,7 @@ $$
 \mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}D_{\imath}\tilde\Xi=\mathcal A_{\imath}+2\pi i\,ϙA_{\imath},
 $$
 
-and the simplification is the whole of it: in each slot the connection is a scalar multiple of the identity — $A_t=i\omicron_{\mathrm{pot}}/c$ in the temporal slot and the real $A_{\imath}$ in the spatial ones — so it commutes with the field, needs no conjugation, and no reordering. There is no $\natural$ in this section and no second carrier.
+and the simplification is the whole of it: in each slot the connection is a scalar multiple of the identity — $A_t=i\omicron_{\mathrm{pot}}$ in the temporal slot and the real $A_{\imath}$ in the spatial ones — so it commutes with the field, needs no conjugation, and no reordering. There is no $\natural$ in this section and no second carrier.
 
 **Which bracket receives it.** The four brackets of the free article are the four algebraic types into which a general element splits: a real scalar, a central imaginary, a Hermitian element and a real vector. The connection's addition in each slot is $i$ times a real number, because $\omicron_{\mathrm{pot}}$ and $A_{\imath}$ are real; that is a central imaginary number, and it therefore lies in the second bracket and in no other. The scale bracket is a real scalar and receives nothing; the boost bracket is Hermitian and receives nothing; the rotor bracket is a real vector and receives nothing. **The connection reaches the phase and only the phase.**
 
@@ -132,7 +132,7 @@ so the current is $\varrho^{2}(\vec\nabla_\Phi S-q\vec A)/m=\varrho^{2}\vec\pi/m
 $$
 \partial_{t'}S+\frac{|\vec\nabla_\Phi S-q\vec A|^{2}}{2m}-ϙ\omicron_{\mathrm{pot}}+Q=0,
 \qquad
-Q=-\frac{c}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho},
+Q=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho},
 $$
 
 the quantum Hamilton–Jacobi equation of the coupled field. The three changes from the free equation are the kinetic momentum in the kinetic term, the potential energy, and nothing else. **The quantum potential is unchanged**, and the reason is the article's first finding read on the scale: $Q$ is built from $\varrho$ and its ordinary Laplacian, and the connection cannot enter the scale gradient because it is central imaginary.
@@ -245,7 +245,7 @@ the covariant Madelung pair, with the quantum potential $Q=-\frac{1}{4\pi^{2}}\D
 | $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$ | The free logarithmic derivative |
 | $\mathcal A_{\mathrm{gco},\imath}$ | The covariant one: $\mathcal A_t-2\pi iϙ\omicron_{\mathrm{pot}}$ and $\mathcal A_{\imath}+2\pi iϙA_{\imath}$ |
 | $ϙ$ | The coupling; minus the electric charge of the older convention |
-| $\omicron_{\mathrm{pot}}$, $\vec A$ | The electric potential, $\omicron_{\mathrm{pot}}=c\,a'_t$, and the vector potential |
+| $\omicron_{\mathrm{pot}}$, $\vec A$ | The electric potential, $\omicron_{\mathrm{pot}}=\,a'_t$, and the vector potential |
 | $\vec\pi=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}-q\vec A$ | The kinetic momentum |
 | $\mathcal E=-\frac{1}{2\pi}\partial_{t'}\theta_{\mathrm{pha}}+ϙ\omicron_{\mathrm{pot}}$ | The kinetic energy |
 | $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The action of the flow |

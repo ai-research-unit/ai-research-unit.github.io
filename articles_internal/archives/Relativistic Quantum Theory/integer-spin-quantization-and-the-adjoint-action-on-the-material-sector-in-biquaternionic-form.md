@@ -232,7 +232,7 @@ $$
 \right],
 $$
 
-where $A_{\nu_\Phi}^{2}=\frac{c}{2\omega_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of a frequency is a half power of the base units.
+where $A_{\nu_\Phi}^{2}=\frac{1}{2\omega_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of a frequency is a half power of the base units.
 
 Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 

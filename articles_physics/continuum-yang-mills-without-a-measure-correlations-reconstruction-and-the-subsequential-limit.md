@@ -55,17 +55,17 @@ An observable is a gauge-invariant polynomial in the curvature and its covariant
 **The algebra's chart.** In the corpus's notation the invariant polynomials are the scalar parts,
 
 $$
-\mathrm{Sc}\big(\tilde F\tilde F\big),\qquad
-\mathrm{Sc}\big((\tilde D\tilde F)(\tilde D\tilde F)\big),\qquad\ldots
+\mathrm{S}\big(\tilde F\tilde F\big),\qquad
+\mathrm{S}\big((\tilde D\tilde F)(\tilde D\tilde F)\big),\qquad\ldots
 $$
 
 and the matrix trace is twice the scalar part,
 
 $$
-\mathrm{Tr}\,\mathsf M_2(\tilde Q)=2Q_t=2\,\mathrm{Sc}\,\tilde Q ,
+\mathrm{Tr}\,\mathsf M_2(\tilde Q)=2Q_t=2\,\mathrm{S}\,\tilde Q ,
 $$
 
-so that every trace of a product of curvatures is a scalar extraction and nothing else. The weight of $\mathrm{Sc}(\tilde F\tilde F)$ is four, of $\mathrm{Sc}((\tilde D\tilde F)(\tilde D\tilde F))$ is six, and a term of weight $d$ is accompanied by the power $a^{-d}$ of the spacing in the lattice representative.
+so that every trace of a product of curvatures is a scalar extraction and nothing else. The weight of $\mathrm{S}(\tilde F\tilde F)$ is four, of $\mathrm{S}((\tilde D\tilde F)(\tilde D\tilde F))$ is six, and a term of weight $d$ is accompanied by the power $a^{-d}$ of the spacing in the lattice representative.
 
 **Why invariance is not an extra condition.** The orbit carries no information about the state, as *Redundancy and the Information in the Orbit in Biquaternionic Form* states: the quotient by the orbit is the physical content, and a polynomial that is not invariant is a function of the representative and not of the field. Restricting the observables to invariants is therefore not a loss, and it is what makes the correlation functions well defined on the quotient.
 
@@ -80,7 +80,7 @@ The one place where a measure is written is the lattice, and there it exists for
 **The action.** The plaquette is the product of the four links around an elementary square, $\tilde U_{\imath\jmath}$, and the Wilson action is the sum of the plaquette deficits,
 
 $$
-S_W[\tilde U]=\beta\sum_{n}\sum_{\imath<\jmath}\left(1-\frac{2}{N}\mathrm{Re}\,\mathrm{Sc}\,\tilde U_{\imath\jmath}(n)\right),
+S_W[\tilde U]=\beta\sum_{n}\sum_{\imath<\jmath}\left(1-\frac{2}{N}\mathrm{Re}\,\mathrm{S}\,\tilde U_{\imath\jmath}(n)\right),
 \qquad
 \beta=\frac{2N}{\kappa^{2}} ,
 $$
@@ -90,7 +90,7 @@ with the weight $\exp\big(-2\pi\,S_W\big)$ and the coupling $\kappa=2\pi ϙ$ of 
 **The continuum limit of the plaquette.** On a smooth link $U_{\imath}=\exp(ia\kappa\mathcal{A}_{\imath})$, the plaquette is $\exp(ia^{2}\kappa F_{\imath\jmath})$ to leading order, and the deficit is the curvature squared:
 
 $$
-\frac{1}{a^{4}}\Big(1-\mathrm{Re}\,\mathrm{Sc}\,\tilde U_{\imath\jmath}\Big)\;\longrightarrow\;-\frac{1}{2}\,\mathrm{Sc}\big(F_{\imath\jmath}^{2}\big).
+\frac{1}{a^{4}}\Big(1-\mathrm{Re}\,\mathrm{S}\,\tilde U_{\imath\jmath}\Big)\;\longrightarrow\;-\frac{1}{2}\,\mathrm{S}\big(F_{\imath\jmath}^{2}\big).
 $$
 
 The identity is exact in the limit and its approach is quartic in the spacing. On a constant curvature whose eigenvalues are $\pm ir$ the two sides are $a^{-4}\big(1-\cos(a^{2}r)\big)$ and $r^{2}/2$, and their ratio is
@@ -132,7 +132,7 @@ $$
 
 For $SU(2)$, with $C_g=2$, the assessment's coefficient is $0.046439$ and sixteen times $\pi^{2}$ times it is $7.3333333333$, which is the corpus's $b_0=22/3$ to ten digits. For $SU(3)$, with $C_g=3$, the same arithmetic gives $11.0000000000$, which is the corpus's pure-glue $b_0$. The corpus's beta function and the assessment's tuning condition are one statement in two units.
 
-**The running laws are one equation.** The corpus writes $\beta_\kappa=-\kappa^{3}b_0/16\pi^{2}$; integrating, $\kappa^{2}\log(1/r)\to 8\pi^{2}/b_0$. The assessment writes $\log(1/r)\,g_W^{2}\to 1/(2b_{\mathrm{assessment},0})$. The two constants are equal identically, since $8\pi^{2}/b_0=1/(2b_{\mathrm{assessment},0})$ follows from $b_0=16\pi^{2}b_{\mathrm{assessment},0}$, and numerically they are $10.7668411648$ for $SU(2)$ and $7.1778941099$ for $SU(3)$, in both cases to ten digits. The assessment's running coupling is the corpus's $\kappa$, and the two articles that compute the running — *The Renormalization Group in Biquaternionic Form* and *Asymptotic Freedom and the Running of the Strong Coupling* — are computing the same number.
+**The running laws are one equation.** The corpus writes $\beta_\kappa=-\kappa^{3}b_0/16\pi^{2}$; integrating, $\kappa^{2}\log(1/r)\to 8\pi^{2}/b_0$. The assessment writes $\log(1/r)\,g_W^{2}\to/(2b_{\mathrm{assessment},0})$. The two constants are equal identically, since $8\pi^{2}/b_0=1/(2b_{\mathrm{assessment},0})$ follows from $b_0=16\pi^{2}b_{\mathrm{assessment},0}$, and numerically they are $10.7668411648$ for $SU(2)$ and $7.1778941099$ for $SU(3)$, in both cases to ten digits. The assessment's running coupling is the corpus's $\kappa$, and the two articles that compute the running — *The Renormalization Group in Biquaternionic Form* and *Asymptotic Freedom and the Running of the Strong Coupling* — are computing the same number.
 
 **The free-field control.** The only case where the limit can be checked by hand is the free field, and it shows the mechanism without the counterterm problem. The lattice symbol converges to the continuum one with an error quadratic in the spacing: on twenty momenta between $0.1$ and $2.0$, the largest relative error of $\frac{4}{a^{2}}\sin^{2}(ap/2)$ against $p^{2}$ is $3.329\times10^{-3}$ at $a=0.1$, $8.331\times10^{-4}$ at $a=0.05$, and $2.083\times10^{-4}$ at $a=0.025$. The one-dimensional propagator converges to $\exp(-mx)/(2m)$ in the same way: at $m=1$ and $x=1$ the relative error is $-1.998\times10^{-2}$, $-5.153\times10^{-3}$, $-1.299\times10^{-3}$, $-3.253\times10^{-4}$ and $-8.137\times10^{-5}$ at $a=0.5$, $0.25$, $0.125$, $0.0625$ and $0.03125$, falling by four at each halving. The continuum limit is the continuum propagator, and in this case a measure exists behind it as well.
 
@@ -208,7 +208,7 @@ Reconstruction turns the correlations into a relativistic theory per component, 
 | $\kappa=2\pi ϙ$ | Coupling of the companion articles |
 | $\tilde U_{\imath}=\exp(ia\kappa\mathcal{A}_{\imath})$ | Link variable; unit quaternion for $SU(2)$ |
 | $\tilde U_{\imath\jmath}$ | Plaquette, product of four links around an elementary square |
-| $S_W=\beta\sum(1-\frac{2}{N}\mathrm{Re}\,\mathrm{Sc}\,\tilde U_{\imath\jmath})$, $\beta=2N/\kappa^{2}$ | Wilson action and its normalization |
+| $S_W=\beta\sum(1-\frac{2}{N}\mathrm{Re}\,\mathrm{S}\,\tilde U_{\imath\jmath})$, $\beta=2N/\kappa^{2}$ | Wilson action and its normalization |
 | $a$ | Lattice spacing |
 | $V_d$, $F_d=V_d/N_d$ | Labels of weight $\le d$; observable quotient by the Bianchi relations |
 | $S_p(v;x)$ | Fixed-volume correlation kernel at volume index $p$ |
@@ -216,7 +216,7 @@ Reconstruction turns the correlations into a relativistic theory per component, 
 | $C_g$ | Casimir constant of the gauge algebra in the trace normalization |
 | $b_0$ | One-loop coefficient: $22/3$ for $SU(2)$, $11$ for $SU(3)$; $b_0=16\pi^{2}b_{\mathrm{assessment},0}$ |
 | $\mathrm{J}_{\mathrm{rfl}}=-\natural$ | Euclidean time reflection: $r'_t\mapsto-r'_t$, spatial coefficients fixed |
-| $\langle\tilde Q_1,\tilde Q_2\rangle_{\mathbb{R}}=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde Q_1^{*}\tilde Q_2)$ | Real bilinear form of the Euclidean action |
+| $\langle\tilde Q_1,\tilde Q_2\rangle_{\mathbb{R}}=2\,\mathrm{Re}\,\mathrm{S}(\tilde Q_1^{*}\tilde Q_2)$ | Real bilinear form of the Euclidean action |
 
 ## Further Reading
 

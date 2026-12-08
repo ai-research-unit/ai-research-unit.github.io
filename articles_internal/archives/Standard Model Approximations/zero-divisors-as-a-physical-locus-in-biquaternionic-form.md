@@ -9,17 +9,17 @@ The biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ is 
 
 The answer has three parts, and they are three images of one algebraic object under the three maps that the framework uses: the momentum-space image, the configuration-space image, and the state-space image.
 
-- **In momentum space** the locus is the mass shell of a massless particle, $E^{2}/c^{2}=\lvert\vec p\rvert^{2}$, written as $\langle\tilde P_{\Phi}\rangle_{\natural}=0$ for the momentum biquaternion $\tilde P_{\Phi}=i\frac{E}{c}e_t+\vec p$. The non-relativistic free dispersion $E=p^2 c/(2\,m\,c)$ does **not** lie on it: the on-shell momentum satisfies $N=p^2(1-p^2/4m^2c^2)$ for a free particle, with $p=\lvert\vec p\rvert$ throughout this section, which is positive (spacelike) for every $p<2mc$, vanishes exactly at $p=2mc$, and is negative beyond. The zero divisor locus is therefore the boundary of the non-relativistic description in momentum space: the free spin-0 particle approaches the locus only at the scale $2mc$, where the non-relativistic approximation is already failing for other reasons.
+- **In momentum space** the locus is the mass shell of a massless particle, $E^{2}=\lvert\vec p\rvert^{2}$, written as $\langle\tilde P_{\Phi}\rangle_{\natural}=0$ for the momentum biquaternion $\tilde P_{\Phi}=iE e_t+\vec p$. The non-relativistic free dispersion $E=p^2/(2\,m)$ does **not** lie on it: the on-shell momentum satisfies $N=p^2(1-p^2/4m^{2})$ for a free particle, with $p=\lvert\vec p\rvert$ throughout this section, which is positive (spacelike) for every $p<2m$, vanishes exactly at $p=2m$, and is negative beyond. The zero divisor locus is therefore the boundary of the non-relativistic description in momentum space: the free spin-0 particle approaches the locus only at the scale $2m$, where the non-relativistic approximation is already failing for other reasons.
 - **In configuration space** the locus is not reached by a real momentum, because a real pure momentum $p\,\vec e_{\imath}$ has $N=p^2$ and vanishes only at $p=0$. The image of $N\to0$ is the **turning surface** of the semiclassical treatment, $p(x)^2=2m(E-V(x))=0$, which is where the WKB amplitude, whose square is $A^{2}\propto1/\lvert p\rvert$, diverges and the eikonal momentum degenerates. The turning surface is the configuration-space shadow of the cone.
 - **In state space** the locus is the boundary of the pure-state manifold. The state space of the spin-0 problem is the unit-weight slice of the future light cone of the informational sector, and the pure states are exactly the points on its boundary, where the density operator is a projector.
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 The unifying statement is that the zero divisor locus is a **kinematic boundary**, not a dynamical attractor. The $*$-unitary flow of the spin-0 problem preserves membership in the locus: a rotor with unit norm carries $\langle x\rangle_{\natural}$ to $\langle x\rangle_{\natural}$, and a central phase multiplies $\langle x\rangle_{\natural}$ by a nonzero factor, so an invertible state never becomes a zero divisor and a zero-divisor envelope stays null. The locus bounds where the algebra's division property holds, where the semiclassical approximations are valid, and where the non-relativistic description is self-consistent; it does not bound propagation, because the Schrödinger equation is parabolic and its characteristics are instantaneous.
 
 The article is organised as follows. The second section recalls the algebraic criterion and classification, as input from the mathematics articles, and locates the cone in each real subspace. The third section treats the momentum-space image and the non-relativistic dispersion. The fourth treats the configuration-space image: the turning surfaces and the caustics. The fifth treats the state-space image and the invariance of the locus under the flow. The sixth collects what stops at the locus. The closing sections are the open questions, the summary, the notation table, and the external literature.
 
-The conventions are those of the companion articles: $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, central $i$; the biquaternion norm is $\langle\tilde Q\rangle_{\natural} = \langle\tilde Q,\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_{\imath} Q_{\imath}^2$, the identity matrix $\mathrm{diag}(+1,+1,+1,+1)$ as a complex-linear form; $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are the Hermitian and anti-Hermitian sectors; $\mathbb{B}_{C}$ and $\mathbb{B}_{H}$ are the centre and the real-quaternion subspace; the material coordinate is $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$; and $2\,\mathrm{Sc}(\tilde H_\Psi)$. The state module is $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$, with $\mathsf{M}_2(e_t)=I_2$ and $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$.
+The conventions are those of the companion articles: $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, central $i$; the biquaternion norm is $\langle\tilde Q\rangle_{\natural} = \langle\tilde Q,\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}=\sum_{\imath} Q_{\imath}^2$, the identity matrix $\mathrm{diag}(+1,+1,+1,+1)$ as a complex-linear form; $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are the Hermitian and anti-Hermitian sectors; $\mathbb{B}_{C}$ and $\mathbb{B}_{H}$ are the centre and the real-quaternion subspace; the material coordinate is $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$; and $2\,\mathrm{S}(\tilde H_\Psi)$. The state module is $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$, with $\mathsf{M}_2(e_t)=I_2$ and $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$.
 
 ## The Algebraic Locus
 
@@ -48,7 +48,7 @@ The pure family is the nilpotent cone; the non-pure family is the set of nonzero
 The distribution of the zero divisors across the remarkable real subspaces is what gives the locus its **physical interpretation**. The complex scalar subspace $\mathbb{B}_{C}$ and the real quaternion subspace $\mathbb{B}_{H}$ contain **no** zero divisors: they are the division subalgebras of $\mathbb{B}$, and the biquaternion norm restricts to each as a nondegenerate form. The anti-quaternion subspace $\mathbb{B}_{iH}$ likewise contains none: its biquaternion norm is negative definite. Of the remaining three, the vector subspace $\mathbb{B}_{V}$ contains the nilpotent cone, whose nonzero elements are the nilpotents $\tilde\Pi_{\mathrm{nil}}$ of the convention (§*The Nilpotent Convention* of *Special Element Conventions*), and the two Hermitian-type subspaces contain the cone:
 
 - In $\mathbb{B}_{\Psi}$ the cone is the **future light cone** of the informational sector, with the real scalar part $h_t$ as the special coordinate and the equation $h_t^2=|\vec h_\Psi|^2$.
-- In $\mathbb{B}_{\Phi}$ the cone is the **light cone** of the material sector, with the imaginary scalar part $r'_t$ as the special coordinate and the equation $c^2(r'_t)^2=|\vec r_\Phi|^2$.
+- In $\mathbb{B}_{\Phi}$ the cone is the **light cone** of the material sector, with the imaginary scalar part $r'_t$ as the special coordinate and the equation $(r'_t)^2=|\vec r_\Phi|^2$.
 
 For the material coordinate $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ the imaginary scalar part is $r'_t=r'_t$ and the spatial part is $r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$, so the $\mathbb{B}_{\Phi}$ cone is precisely the light cone of $i r'_t$-Minkowski space, ${r'_{t}}^2=|r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z|^2$. The framework's statement about the signs — the Minkowski interval is the algebra's own biquaternion norm, vanishing on the zero divisor cone — is exactly this identification.
 
@@ -73,27 +73,27 @@ so $\tilde\Pi_{\mathrm{id}}$ is a non-pure zero divisor and a **right** zero div
 For a free particle the kinematic data are an energy $E$ and a momentum $\vec p$. In the material sector they combine into the momentum biquaternion
 
 $$
-\boxed{\;\tilde P_{\Phi}=i\frac{E}{c}\,e_t+\vec p ,
+\boxed{\;\tilde P_{\Phi}=iE \,e_t+\vec p ,
 \qquad
-\langle\tilde P_{\Phi}\rangle_{\natural}=\left(i\frac{E}{c}\right)^2+\vec p^2=-\frac{E^{2}}{c^{2}}+\vec p^{\,2}\;},
+\langle\tilde P_{\Phi}\rangle_{\natural}=\left(iE \right)^2+\vec p^2=-E^{2} +\vec p^{\,2}\;},
 $$
 
-whose biquaternion norm vanishes precisely on the massless shell. The zero divisor locus in momentum space is therefore the massless shell $E=|p|c$, the boundary between the spacelike and timelike regions. Whether a physical particle sits on it is a question about its dispersion relation, and that is where the non-relativistic and relativistic interpretations separate.
+whose biquaternion norm vanishes precisely on the massless shell. The zero divisor locus in momentum space is therefore the massless shell $E=|p|$, the boundary between the spacelike and timelike regions. Whether a physical particle sits on it is a question about its dispersion relation, and that is where the non-relativistic and relativistic interpretations separate.
 
 ### The non-relativistic dispersion and the cone
 
-For the non-relativistic free particle $E=p^2 c/(2\,m\,c)$, so the on-shell momentum element has
+For the non-relativistic free particle $E=p^2/(2\,m)$, so the on-shell momentum element has
 
 $$
-\boxed{\;\langle\tilde P_{\Phi}\rangle_{\natural}=p^2-\frac{p^4}{4m^2c^2}=p^2\left(1-\frac{p^2}{4m^2c^2}\right)\;}.
+\boxed{\;\langle\tilde P_{\Phi}\rangle_{\natural}=p^2-\frac{p^4}{4m^{2}}=p^2\left(1-\frac{p^2}{4m^{2}}\right)\;}.
 $$
 
-This was verified numerically in explicit complex arithmetic with the momentum in units of $mc$: the values are $N=+0.234375,+0.750000,+0.984375$ at $p=0.5,1.0,1.5$; $N=+0.003995$ at $p=1.999$; $N=0$ at $p=2$; and $N=-0.004005,-11.250000$ at $p=2.001,3.0$. The dispersion curve is **spacelike** for all $p<2mc$, **null** at $p=2mc$, and **timelike** beyond. The non-relativistic free particle never sits on the zero divisor locus except at the single scale
+This was verified numerically in explicit complex arithmetic with the momentum in units of $m$: the values are $N=+0.234375,+0.750000,+0.984375$ at $p=0.5,1.0,1.5$; $N=+0.003995$ at $p=1.999$; $N=0$ at $p=2$; and $N=-0.004005,-11.250000$ at $p=2.001,3.0$. The dispersion curve is **spacelike** for all $p<2m$, **null** at $p=2m$, and **timelike** beyond. The non-relativistic free particle never sits on the zero divisor locus except at the single scale
 
 $$
-p=2mc,
+p=2m,
 \qquad
-E=2mc^2 ,
+E=2m ,
 $$
 
 which is the threshold at which the non-relativistic kinetic description meets the relativistic energy scale. In this precise sense the locus is the momentum-space boundary of the non-relativistic theory: the theory is consistent on the spacelike side and touches the cone exactly where it is about to fail.
@@ -101,10 +101,10 @@ which is the threshold at which the non-relativistic kinetic description meets t
 It is worth recording what the locus is **not**. A classically forbidden region has an imaginary momentum, $\vec p=ip_{\Phi,\mathrm{ev}}\vec u$ with $p_{\Phi,\mathrm{ev}}$ real and $E$ real, and the on-shell element has
 
 $$
-\langle\tilde P_{\Phi}\rangle_{\natural}=-\frac{E^2}{c^2}+(ip_{\Phi,\mathrm{ev}})^2=-\frac{E^2}{c^2}-p_{\Phi,\mathrm{ev}}^2<0 ,
+\langle\tilde P_{\Phi}\rangle_{\natural}=-E^2 +(ip_{\Phi,\mathrm{ev}})^2=-E^2 -p_{\Phi,\mathrm{ev}}^2<0 ,
 $$
 
-which is strictly timelike, not null. Tunnelling therefore does not put the particle on the zero divisor locus; the evanescent region sits well inside the timelike cone. Genuinely null momenta require complex components in more than one direction: for example $p_1=p_{\Phi,\mathrm{ev}}$, $p_2=ip_{\Phi,\mathrm{ev}}$, $p_3=0$ with $E=0$ gives $N=p_1^2+p_2^2=p_{\Phi,\mathrm{ev}}^2-p_{\Phi,\mathrm{ev}}^2=0$. Such complex null momenta are algebraic zero divisors, and they are not realised by a simple evanescent wave; they belong to the complex-momentum constructions of scattering theory, where they are the momenta of the Regge and geometric-optics descriptions. The physical locus, in the non-relativistic setting, is the real null shell at $p=2mc$ and the complex null cone of the more elaborate constructions, not the tunnelling momentum.
+which is strictly timelike, not null. Tunnelling therefore does not put the particle on the zero divisor locus; the evanescent region sits well inside the timelike cone. Genuinely null momenta require complex components in more than one direction: for example $p_1=p_{\Phi,\mathrm{ev}}$, $p_2=ip_{\Phi,\mathrm{ev}}$, $p_3=0$ with $E=0$ gives $N=p_1^2+p_2^2=p_{\Phi,\mathrm{ev}}^2-p_{\Phi,\mathrm{ev}}^2=0$. Such complex null momenta are algebraic zero divisors, and they are not realised by a simple evanescent wave; they belong to the complex-momentum constructions of scattering theory, where they are the momenta of the Regge and geometric-optics descriptions. The physical locus, in the non-relativistic setting, is the real null shell at $p=2m$ and the complex null cone of the more elaborate constructions, not the tunnelling momentum.
 
 ## The Locus in Configuration Space
 
@@ -265,7 +265,7 @@ $$
 
 verified in explicit complex arithmetic. A state can therefore be algebraically null and still carry a nonvanishing, normalisable density. The algebraic null cone is **not** the zero-probability locus, and nothing in the Born rule excludes the null solutions; they are ordinary states as far as the Hilbert-space structure is concerned.
 
-This separates two cones that must not be identified. The **complex null cone** $N=0$ is the algebraic locus of the zero divisors; it is where invertibility fails and where the solution space contains null multiples. The **real cone** inside $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ — the set $c^2(r'_t)^2=|\vec r_\Phi|^2$ in the material sector and $h_t^2=|\vec h_\Psi|^2$ in the informational sector — is a real form of it, the light cone of the corresponding real space, and it is the cone whose unit-weight slice is the state space of the density operators. The state-space boundary of the previous section is the boundary of the **informational** real cone; the algebraic null cone of the envelope is the complex locus. They are related by the $i r'_t$ assignment and by the real structure $\flat=-{}^{*}$, and the framework's different physical readings attach to different real forms of the one complex locus.
+This separates two cones that must not be identified. The **complex null cone** $N=0$ is the algebraic locus of the zero divisors; it is where invertibility fails and where the solution space contains null multiples. The **real cone** inside $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ — the set $(r'_t)^2=|\vec r_\Phi|^2$ in the material sector and $h_t^2=|\vec h_\Psi|^2$ in the informational sector — is a real form of it, the light cone of the corresponding real space, and it is the cone whose unit-weight slice is the state space of the density operators. The state-space boundary of the previous section is the boundary of the **informational** real cone; the algebraic null cone of the envelope is the complex locus. They are related by the $i r'_t$ assignment and by the real structure $\flat=-{}^{*}$, and the framework's different physical readings attach to different real forms of the one complex locus.
 
 The state module and the null solutions are then two faces of one fact. The module is generated by a zero divisor, and the solution space contains zero-divisor multiples of every solution; the algebra's own structure supplies both, and the $*$-unitary flow preserves both, because it preserves $\langle\cdot\rangle_{\natural}$. What the physics does with them is decided by which real form and which quadratic form is in use — the complex null cone for the algebraic solution space, the real cone for the state space and the momentum shell.
 
@@ -274,7 +274,7 @@ The state module and the null solutions are then two faces of one fact. The modu
 | Interpretation | What the locus bounds |
 |---|---|
 | Algebra | The division property: $N\ne0$ is exactly invertibility; $\mathcal{Z}$ is the boundary of the invertible set |
-| Momentum space | The non-relativistic dispersion: spacelike for $p<2mc$, null at $p=2mc$, timelike beyond |
+| Momentum space | The non-relativistic dispersion: spacelike for $p<2m$, null at $p=2m$, timelike beyond |
 | Configuration space | The semiclassical expansion: turning surfaces and caustics, where $p(x)=0$ and $A^{2}\propto1/\lvert p\rvert$ diverges |
 | State space | Purity: the pure states are the boundary of the unit-weight slice; the interior is the invertible (mixed) states |
 | Dynamical | Nothing: the $*$-unitary flow preserves membership, and every congruence preserves the sign of the norm |
@@ -285,7 +285,7 @@ The table is the article's content in one view. The locus is the meeting point o
 
 **1. Is there a natural measure on the cone?** The configuration-space points of the subcategory's problems are points of the material sector, whose null cone is the zero divisor cone. Whether that cone carries a distinguished measure for the path integral or the state space is open; the companion path-integral article of this subcategory raises the same question without answering it.
 
-**2. Does the non-relativistic locus have an observable sign?** The momentum-space locus is reached at $p=2mc$, which is far outside the non-relativistic regime; whether any non-relativistic experiment is sensitive to the proximity of the cone — through the sign of $\langle\tilde P_{\Phi}\rangle_{\natural}$ or the complex null momenta of scattering theory — is not established.
+**2. Does the non-relativistic locus have an observable sign?** The momentum-space locus is reached at $p=2m$, which is far outside the non-relativistic regime; whether any non-relativistic experiment is sensitive to the proximity of the cone — through the sign of $\langle\tilde P_{\Phi}\rangle_{\natural}$ or the complex null momenta of scattering theory — is not established.
 
 **3. Which real form carries the physics?** The complex null cone and the real cones of the material and informational sectors are different real forms of one locus. This article uses the real form for the state space and the momentum shell and the complex form for the algebraic solution space; whether a single interpretation covers both, and how the real structure $\flat$ relates them, is not settled here.
 
@@ -295,7 +295,7 @@ The table is the article's content in one view. The locus is the meeting point o
 
 The zero divisor set of $\mathbb{B}$ is $\mathcal{Z}=\{\tilde Q\ne0:\langle\tilde Q\rangle_{\natural}=0\}$, a complex cone of complex dimension $3$ minus the origin, split into the pure nilpotents ($Q_t=0$, $\tilde Q^2=0$) and the non-pure multiples of idempotents ($Q_t\ne0$, $\tilde Q^2=2Q_t\tilde Q$, $\tilde\Pi_{\mathrm{id}}=\tilde Q/(2Q_t)$); both identities were verified exactly for $\tilde Q=\vec e_x+i\vec e_y$ and $\tilde Q=e_t+i\vec e_x$. The cone lies in $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ and is absent from $\mathbb{B}_{C}$ and $\mathbb{B}_{H}$; in $\mathbb{B}_{\Phi}$ with $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ it is the light cone.
 
-Physically the locus has three images. In **momentum space** it is the massless shell, and the non-relativistic free dispersion has $\langle\tilde P_{\Phi}\rangle_{\natural}=p^2(1-p^2/4m^2c^2)$, spacelike for $p<2mc$, null at $p=2mc$ and timelike beyond, verified at $p=0.5,1,1.5,1.999,2,2.001,3$ with the momentum in units of $mc$. Tunnelling momenta are timelike, not null; genuine complex null momenta exist but are not evanescent waves. In **configuration space** it is the turning surface $E=V(x)$ and the caustic of the semiclassical propagator, where the WKB amplitude diverges. In **state space** it is the boundary of the unit-weight slice of the future light cone, the pure states with $|\vec s_{\Psi}|=1$ (verified to $10^{-16}$) at the boundary and the invertible mixed states inside.
+Physically the locus has three images. In **momentum space** it is the massless shell, and the non-relativistic free dispersion has $\langle\tilde P_{\Phi}\rangle_{\natural}=p^2(1-p^2/4m^{2})$, spacelike for $p<2m$, null at $p=2m$ and timelike beyond, verified at $p=0.5,1,1.5,1.999,2,2.001,3$ with the momentum in units of $m$. Tunnelling momenta are timelike, not null; genuine complex null momenta exist but are not evanescent waves. In **configuration space** it is the turning surface $E=V(x)$ and the caustic of the semiclassical propagator, where the WKB amplitude diverges. In **state space** it is the boundary of the unit-weight slice of the future light cone, the pure states with $|\vec s_{\Psi}|=1$ (verified to $10^{-16}$) at the boundary and the invertible mixed states inside.
 
 The locus is kinematically inert: $\langle\tilde U_{\mathrm{lor}}\tilde Q\rangle_{\natural}=\langle\tilde Q\rangle_{\natural}$ for a unit rotor and $\langle\exp(i\theta_{\mathrm{pha}})\tilde Q\rangle_{\natural}=\exp(2i\theta_{\mathrm{pha}})\langle\tilde Q\rangle_{\natural}$ for a central phase, both verified to machine precision, so the $*$-unitary flow can neither create nor destroy a zero divisor. The invariance is stronger than membership: $\langle\tilde U\tilde Q\tilde U^{*}\rangle_{\natural}=\lvert\langle\tilde U\rangle_{\natural}\rvert^{2}\langle\tilde Q\rangle_{\natural}$, verified to $3.1\times10^{-14}$, so any invertible element preserves the *sign* of the norm and no congruence carries an element from one of $N<0$, $N=0$, $N>0$ into another — a timelike element never crosses the light cone and a state never crosses the boundary of the ball. Only a non-invertible map changes the sign, which is why the locus is inert and why approaching it is a thermodynamic operation rather than a reversible one. The idempotent that generates the state module is itself on the locus, $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural} = \langle\tilde\Pi_{\mathrm{id}},\tilde\Pi_{\mathrm{id}}\rangle_{\natural}=0$ with $\tilde\Pi_{\mathrm{id}}^2=\tilde\Pi_{\mathrm{id}}$ and $\tilde\Pi_{\mathrm{id}}\tilde\Pi_{\mathrm{id}}^{\natural}=\tilde\Pi_{\mathrm{id}}^{\natural}\tilde\Pi_{\mathrm{id}}=0$ verified exactly, and the free solution space contains null multiples $\tilde{Ξ}=q\tilde Q$ of every solution, with $\langle \tilde{Ξ}\rangle_{\natural}=0$ identically, verified with a spreading Gaussian packet whose free-equation residual was $2\times10^{-9}$. The algebraic null cone is **not** the zero-probability locus: probabilities use the positive-definite Hermitian form $\sum_{\imath}|Q_{\imath}|^2$, which equals $2|q|^2$ for the null solution and does not vanish, so the complex cone of the algebra and the real cone of the state space and the momentum shell are different real forms of one locus and must not be identified. The locus is not a causal boundary in this subcategory, because the Schrödinger equation is parabolic and its signal cone is degenerate. The algebra's division boundary, the boundary of the non-relativistic dispersion, the boundary of the semiclassical expansion, and the boundary of the pure-state manifold are one algebraic locus read under its different real forms.
 
@@ -313,8 +313,8 @@ The locus is kinematically inert: $\langle\tilde U_{\mathrm{lor}}\tilde Q\rangle
 | $\mathbb{B}_{C}$, $\mathbb{B}_{H}$ | Division subalgebras; no zero divisors |
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | Hermitian / anti-Hermitian sectors; each contains the cone |
 | $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Material coordinate; $\mathbb{B}_{\Phi}$ cone is the light cone |
-| $\tilde P_{\Phi}=i\frac{E}{c}e_t+\vec p$ | Momentum biquaternion |
-| $\langle\tilde P_{\Phi}\rangle_{\natural}=p^2-\frac{p^4}{4m^2c^2}$ | Non-relativistic on-shell biquaternion norm; null at $p=2mc$ |
+| $\tilde P_{\Phi}=iE e_t+\vec p$ | Momentum biquaternion |
+| $\langle\tilde P_{\Phi}\rangle_{\natural}=p^2-\frac{p^4}{4m^{2}}$ | Non-relativistic on-shell biquaternion norm; null at $p=2m$ |
 | $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$, $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural}=0$ | Idempotent generating the state module; a zero divisor |
 | $\sum_{\imath}\lvert Q_{\imath}\rvert^2$ | Hermitian form (positive definite), equal to the plain form on the sector; the probability pairing, distinct from $\langle\cdot\rangle_{\natural}$ |
 | $\tilde{Ξ}=q\tilde Q$, $\langle \tilde{Ξ}\rangle_{\natural}=0$ | Null solution of the free equation for a nilpotent $\tilde Q$ |
@@ -322,7 +322,7 @@ The locus is kinematically inert: $\langle\tilde U_{\mathrm{lor}}\tilde Q\rangle
 | $\mathcal{V}_{\mathrm{VV}}$ | Van Vleck determinant; singular at caustics |
 | $\vec s_{\Psi}=(2\mathrm{Re}(\alpha\bar\beta),2\mathrm{Im}(\alpha\bar\beta),|\alpha|^2-|\beta|^2)$ | Bloch vector; $|\vec s_{\Psi}|=1$ for pure states |
 | $\flat=-{}^{*}$ | The algebra's real structure |
-| $2\,\mathrm{Sc}(\tilde H_\Psi)$ | Reduction convention |
+| $2\,\mathrm{S}(\tilde H_\Psi)$ | Reduction convention |
 
 ## Further Reading
 

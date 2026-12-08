@@ -31,7 +31,7 @@ with $a$ summed from $1$ to $8$, $\alpha,\beta$ the colour indices, $f$ the flav
 | colours | $\alpha,\beta$ | $3$ | the fundamental of $\mathrm{SU}(3)_c$ |
 | flavours | $f$ | $6$ | the quark content |
 
-The algebra of the generators is $[T_a,T_b]=i\sum_cf_{abc}T_c$ and $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$: the first is what makes the gluon self-interactions, the second is what makes the colour factor of a quark leg $C_F=\tfrac43$ — both properties of the representation, neither a parameter of the list.
+The algebra of the generators is $[T_a,T_b]=i\sum_cf_{ab}T_c$ and $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$: the first is what makes the gluon self-interactions, the second is what makes the colour factor of a quark leg $C_F=\tfrac43$ — both properties of the representation, neither a parameter of the list.
 
 Why the coupling is one number: colour is unbroken, so the vacuum carries no colour and every colour index is treated the same way, and flavour is a symmetry of the gauge interaction, so the gluon couples to the colour current and not to the flavour index — one coefficient for the whole row is the statement that $\mathrm{SU}(3)_c$ is unbroken and flavour-blind.
 
@@ -56,7 +56,7 @@ The coupling runs: $g_s$ is one of the eighteen constants at a stated scale, its
 ## Five-Sentence Summary
 
 1. QCD contributes a single row with one coupling, inside which sit eight generators, three colours and six flavours.
-2. The generators obey $[T_a,T_b]=if_{abc}T_c$ and $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$, giving both the gluon self-interactions and the quark-leg colour factor $C_F=(N_c^2-1)/2N_c=\tfrac43$.
+2. The generators obey $[T_a,T_b]=if_{ab}T_c$ and $\mathrm{tr}(T_aT_b)=\tfrac12\delta_{ab}$, giving both the gluon self-interactions and the quark-leg colour factor $C_F=(N_c^2-1)/2N_c=\tfrac43$.
 3. One coefficient suffices because colour is unbroken and the gauge interaction is flavour-blind.
 4. The row is the same in every flavour basis, so QCD has no mixing matrix, and the running of $g_s$ with its negative one-loop coefficient is a property of the coefficient, not a new row.
 5. Leptons and the photon and $Z$ are absent from the row because no field in the content carries the required combination of charges.

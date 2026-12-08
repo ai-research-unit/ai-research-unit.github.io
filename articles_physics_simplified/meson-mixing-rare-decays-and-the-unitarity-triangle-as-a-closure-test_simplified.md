@@ -37,7 +37,7 @@ The splittings:
 
 | System | Internal quarks | $f_P^2B^{}_{P}$ | $\delta m$ |
 |---|---|---|---|
-| $K^0$ | $u,c,t$ (charm dominates) | $f_K^2B_K$ | $7.16\times10^{-34}$ |
+| $K^0$ | $u,t$ (charm dominates) | $f_K^2B_K$ | $7.16\times10^{-34}$ |
 | $B^0_d$ | $t$ dominates | $f_{B_d}^2B_{B_d}$ | $6.85\times10^{-32}$ |
 | $B^0_s$ | $t$ dominates | $f_{B_s}^2B_{B_s}$ | $2.40\times10^{-30}$ |
 
@@ -62,7 +62,7 @@ Unitarity gives nine relations; the useful $b$–$d$ one is $V_{ud}V^*_{ub}+V_{c
 | $R_b$ | $0.3866$ | $\sqrt{\bar\rho^2+\bar\digamma_{\mathrm{wlf}}^2}$ |
 | $R_t$ | $0.9117$ | $\sqrt{(1-\bar\rho)^2+\bar\digamma_{\mathrm{wlf}}^2}$ |
 
-The angles are $\alpha=91.6^\circ$, $\beta=22.7^\circ$, $\gamma=65.7^\circ$ summing to $180.0^\circ$ — which is by construction and so not a test; the test is that three independent measurements give values consistent with one triangle. The area is $0.1762$ by Heron's formula and $0.1762$ from $\bar\digamma_{\mathrm{wlf}}/2$; the area is the CP violation, and $J=A^2\digamma_{\mathrm{ckm},12}^6\bar\digamma_{\mathrm{wlf}}(1-\bar\rho)=2.73\times10^{-5}$ at leading order against $2.91\times10^{-5}$ exactly from the angles and $3.08\times10^{-5}$ from the global fit, agreeing at the few-per-cent level with the spread coming from the Wolfenstein truncation.
+The angles are $\alpha=91.6^\cir$, $\beta=22.7^\cir$, $\gamma=65.7^\cir$ summing to $180.0^\cir$ — which is by construction and so not a test; the test is that three independent measurements give values consistent with one triangle. The area is $0.1762$ by Heron's formula and $0.1762$ from $\bar\digamma_{\mathrm{wlf}}/2$; the area is the CP violation, and $J=A^2\digamma_{\mathrm{ckm},12}^6\bar\digamma_{\mathrm{wlf}}(1-\bar\rho)=2.73\times10^{-5}$ at leading order against $2.91\times10^{-5}$ exactly from the angles and $3.08\times10^{-5}$ from the global fit, agreeing at the few-per-cent level with the spread coming from the Wolfenstein truncation.
 
 The five measurements:
 
@@ -70,9 +70,9 @@ The five measurements:
 |---|---|---|---|---|
 | $R_b$ | $\lvert V_{ub}\rvert/\digamma_{\mathrm{ckm},12}\lvert V_{cb}\rvert$ | Tree-level semileptonic decays | $0.386$ | $3\%$ |
 | $R_t$ | $\delta m_{B_d}/\delta m_{B_s}$ | Loop-level box diagrams | $0.911$ | $1.3\%$ |
-| $\beta$ | $\sin2\beta$ in $B\to J/\Xi_{\mathrm{wfn}}K_S$ | Tree decay with mixing | $22.2^\circ$ | $0.7^\circ$ |
-| $\gamma$ | $B\to DK$ | Pure tree, no mixing | $65.9^\circ$ | $3.5^\circ$ |
-| $\alpha$ | $B\to\pi\pi,\rho\rho,\rho\pi$ | Isospin analysis of trees | $91.9^\circ$ | $1.5^\circ$ |
+| $\beta$ | $\sin2\beta$ in $B\to J/\Xi_{\mathrm{wfn}}K_S$ | Tree decay with mixing | $22.2^\cir$ | $0.7^\cir$ |
+| $\gamma$ | $B\to DK$ | Pure tree, no mixing | $65.9^\cir$ | $3.5^\cir$ |
+| $\alpha$ | $B\to\pi\pi,\rho\rho,\rho\pi$ | Isospin analysis of trees | $91.9^\cir$ | $1.5^\cir$ |
 
 Four different kinds of physics: $R_b$ as clean as a hadronic quantity gets, $R_t$ depending on the top mass, the box function and a lattice element, $\gamma$ with no loop dependence, $\beta$ and $\alpha$ from mixing-tagged and isospin-analysed trees.
 
@@ -86,7 +86,7 @@ What would break it — a sixth measurement disagreeing at more than $3\sigma$:
 
 | Candidate | Currently | Would test |
 |---|---|---|
-| $\gamma$ from Belle II | $3.5^\circ$ | The one angle with no loop dependence |
+| $\gamma$ from Belle II | $3.5^\cir$ | The one angle with no loop dependence |
 | $B_K$ from lattice at $1\%$ | $\sim3\%$ | The height, hence $\bar\digamma_{\mathrm{wlf}}$, independently of $B$ decays |
 | $\xi$ from lattice at $1\%$ | $\sim2\%$ | $R_t$ without the SU(3)-breaking assumption |
 | $\delta m_s$ at $0.1\%$ | $0.6\%$ | The top loop directly |
@@ -99,7 +99,7 @@ None of the first four is available yet, so closure is a check with four signifi
 1. Neutral meson mixing is a two-level system whose splittings $\delta m=2|M_{12}|$ differ across the kaon and the two $B$ systems by fourteen orders of magnitude in relative size.
 2. GIM is unitarity plus non-degeneracy: $\sum V_{id}V^*_{is}V_{jd}V^*_{js}=0$ kills the constant term, so the loop measures the failure of the mass operator to be central on the flavour factor.
 3. The charm prediction gave $m_c\approx4.902\times10^{-20}$ against a discovered $J/\Xi_{\mathrm{wfn}}$ at $1.013\times10^{-19}$, a match in kind and order rather than in the wrong quantity, and the loop is now a precision input.
-4. The triangle's five independent measurements — $R_b=0.386$, $R_t=0.911$, $\beta=22.2^\circ$, $\gamma=65.9^\circ$, $\alpha=91.9^\circ$ — close at $0.3\%$ in $R_t$ and $0.8\sigma$ in $\sin2\beta$, with $J$ at $2.73$, $2.91$ and $3.08\times10^{-5}$ across three routes.
+4. The triangle's five independent measurements — $R_b=0.386$, $R_t=0.911$, $\beta=22.2^\cir$, $\gamma=65.9^\cir$, $\alpha=91.9^\cir$ — close at $0.3\%$ in $R_t$ and $0.8\sigma$ in $\sin2\beta$, with $J$ at $2.73$, $2.91$ and $3.08\times10^{-5}$ across three routes.
 5. Closure proves consistency, not uniqueness, and $\varepsilon'/\varepsilon$ at $1.66\times10^{-3}$ against a lattice $1.4\times10^{-4}$ is the one entry in the programme that does not close.
 
 ## One-Sentence Version

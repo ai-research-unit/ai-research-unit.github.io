@@ -67,7 +67,7 @@ Because it is an automorphism of the product, the adjoint preserves everything t
 - the commutator, and therefore the structure constants of the Lie algebra;
 - the norm, $\langle \tilde U\tilde Q\tilde U^{-1}\rangle_{\natural}=\langle\tilde Q\rangle_{\natural}$;
 - the spectrum, since similar matrices have equal eigenvalues;
-- the trace, since $2\,\mathrm{Sc}(\tilde U\tilde Q\tilde U^{-1})=2\,\mathrm{Sc}\tilde Q$.
+- the trace, since $2\,\mathrm{S}(\tilde U\tilde Q\tilde U^{-1})=2\,\mathrm{S}\tilde Q$.
 
 This is the action under which the algebra has its own symmetry, and it is the action the *automorphism* language of *The Rotations, the Boosts and the Groups* refers to.
 
@@ -204,7 +204,7 @@ $$
 =i\cosh\theta_{\mathrm{rpd}}\,e_t-\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
 $$
 
-which is the four-velocity of a frame moving with speed $c\tanh\theta_{\mathrm{rpd}}$ along $-\vec u_{\mathrm b}$. The sign is the passive reading: the frame is boosted along $+\vec u_{\mathrm b}$ and the coordinate velocity of the original rest frame is reversed.
+which is the four-velocity of a frame moving with speed $\tanh\theta_{\mathrm{rpd}}$ along $-\vec u_{\mathrm b}$. The sign is the passive reading: the frame is boosted along $+\vec u_{\mathrm b}$ and the coordinate velocity of the original rest frame is reversed.
 
 So the congruence moves the time axis, and it moves it by exactly the Lorentz transformation. Verified numerically at rapidity $0.8$: the image is $1.337435\,i e_t-0.888106\,\vec u_{\mathrm b}$ against $\cosh 0.8=1.337435$ and $\sinh 0.8=0.888106$.
 

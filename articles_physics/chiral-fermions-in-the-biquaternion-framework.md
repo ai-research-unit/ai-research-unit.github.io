@@ -167,9 +167,9 @@ in which the derivative acts from the left and the mass from the right through t
 
 ## What the Invariant Form Does Between the Two Values
 
-**The form the algebra supplies.** $\langle X,Y\rangle_{\natural}=\mathrm{Sc}(X^{\natural}Y)$ is invariant under the Lorentz action — only the norm-one condition is used, so the invariance holds for the **whole group** and not for a subgroup of it — and it is invariant under the conjugate action as well. There are four forms available in the corpus's conventions and **none of them is antisymmetric**; the invariant bilinear form is the quaternionic one, it is symmetric, and the antisymmetric contraction of the older calculus is a property of the carrier and not one of the four.
+**The form the algebra supplies.** $\langle X,Y\rangle_{\natural}=\mathrm{S}(X^{\natural}Y)$ is invariant under the Lorentz action — only the norm-one condition is used, so the invariance holds for the **whole group** and not for a subgroup of it — and it is invariant under the conjugate action as well. There are four forms available in the corpus's conventions and **none of them is antisymmetric**; the invariant bilinear form is the quaternionic one, it is symmetric, and the antisymmetric contraction of the older calculus is a property of the carrier and not one of the four.
 
-**What it does between the values, and this is the load-bearing fact.** Two elements of the **same** value are never paired: $\mathrm{Sc}(X^{\natural}Y)=0$ whenever $X$ and $Y$ carry the same value. On the pair (one value, the other) the form is **nondegenerate**: at $\vec u=\vec e_z$ the minus value is spanned by $e_t+i\vec e_z$ and $\vec e_x-i\vec e_y$, the plus value by $e_t-i\vec e_z$ and $\vec e_x+i\vec e_y$, and the form takes the value $2$ on each pair of corresponding elements and $0$ across.
+**What it does between the values, and this is the load-bearing fact.** Two elements of the **same** value are never paired: $\mathrm{S}(X^{\natural}Y)=0$ whenever $X$ and $Y$ carry the same value. On the pair (one value, the other) the form is **nondegenerate**: at $\vec u=\vec e_z$ the minus value is spanned by $e_t+i\vec e_z$ and $\vec e_x-i\vec e_y$, the plus value by $e_t-i\vec e_z$ and $\vec e_x+i\vec e_y$, and the form takes the value $2$ on each pair of corresponding elements and $0$ across.
 
 **So the form pairs one chirality with the other and pairs neither with itself.** A nondegenerate invariant form carries a value onto the dual of the other, and by symmetry onto its own dual too; hence **each value is self-dual**.
 
@@ -288,7 +288,7 @@ $$
 \gamma_5=-iL_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}=\xi .
 $$
 
-A single basis operator $L_aR_b$ is a pure tensor of $\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}$, of tensor rank one; as an operator on $\mathcal{S}_{\mathrm{rep}}$ its rank is four whenever $a$ and $b$ are invertible, so the two ranks must not be confused. The pure basis operators form the seven-dimensional cone of rank at most one, and a general element is a sum of at most four of them. Two basis operators multiply by $L_aR_b\,L_cR_d=L_{ac}R_{db}$, the right factors in reverse order, and the products of the four frame basis operators $\gamma_0,\dots,\gamma_3$ give the usual sixteen-element Clifford basis. Every sign among them comes from $i^2=-1$ together with $\vec e_{\imath}^2=-e_t$: for instance $\gamma_0\gamma_1=i^2L_{\mathrm{pau},e_t\vec e_x}R_{\mathrm{pau},\vec e_y\vec e_x}=-L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y\vec e_x}$, and the same four steps give $\gamma_0\gamma_1\gamma_2\gamma_3=-i\xi$, that is $\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3$.
+A single basis operator $L_aR_b$ is a pure tensor of $\mathbb{B}\otimes\mathbb{B}_{\mathrm{opp}}$, of tensor rank one; as an operator on $\mathcal{S}_{\mathrm{rep}}$ its rank is four whenever $a$ and $b$ are invertible, so the two ranks must not be confused. The pure basis operators form the seven-dimensional cone of rank at most one, and a general element is a sum of at most four of them. Two basis operators multiply by $L_aR_b\,L_cR_d=L_{a}R_{db}$, the right factors in reverse order, and the products of the four frame basis operators $\gamma_0,\dots,\gamma_3$ give the usual sixteen-element Clifford basis. Every sign among them comes from $i^2=-1$ together with $\vec e_{\imath}^2=-e_t$: for instance $\gamma_0\gamma_1=i^2L_{\mathrm{pau},e_t\vec e_x}R_{\mathrm{pau},\vec e_y\vec e_x}=-L_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y\vec e_x}$, and the same four steps give $\gamma_0\gamma_1\gamma_2\gamma_3=-i\xi$, that is $\gamma_5=i\gamma_0\gamma_1\gamma_2\gamma_3$.
 
 $\gamma_5$ is the reference-frame representative of the chirality operator. The abstract central grading $\xi_{\mathrm{ad}}=i\tilde{Ζ}_{\mathrm{ad}}$ — the difference of the two central idempotents of the complexified algebra, with $\xi_{\mathrm{ad}}^2=e_t$ — is a different object; on the Dirac module it is represented by the frame basis operator $\gamma_5=\xi$. The distinction is the one between the abstract central sign and its representative.
 
@@ -303,7 +303,7 @@ $$
 $$
 $$
 [\gamma_{\imath},\gamma_{\jmath}]=2\gamma_{\imath}\gamma_{\jmath}\quad(\imath\ne\jmath),\qquad
-[\gamma_a,S_{cd}]=\varepsilon_a\delta_{ac}\gamma_d-\varepsilon_a\delta_{ad}\gamma_c,\qquad
+[\gamma_a,S_{cd}]=\varepsilon_a\delta_{a}\gamma_d-\varepsilon_a\delta_{ad}\gamma_c,\qquad
 S_{cd}=\tfrac14[\gamma_c,\gamma_d],
 $$
 $$

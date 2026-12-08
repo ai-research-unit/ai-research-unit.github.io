@@ -9,7 +9,7 @@ The coupled action's fixed-frequency form is the coupled symbol, and its reality
 
 The kinetic term is real for every anti-Hermitian root, the gradient term is a sum of moduli, and the potential term is real because $\omicron_{\mathrm{pot}}$ is. **No cancellation is used**, so the coupling cannot make a real action complex and cannot make a complex action real.
 
-$\partial\sigma/\partial\omega=\frac{1}{2\pi}$ with or without the connection, because the connection does not depend on the frequency. The slope in the four-wavevector's temporal slot is $\frac{1}{2\pi} c$. The map from frequency to time is invertible in every coupled case, and the variational problem is unconstrained.
+$\partial\sigma/\partial\omega=\frac{1}{2\pi}$ with or without the connection, because the connection does not depend on the frequency. The slope in the four-wavevector's temporal slot is $\frac{1}{2\pi}$. The map from frequency to time is invertible in every coupled case, and the variational problem is unconstrained.
 
 For a mode of unit norm, $E=\frac{1}{2m}\lvert h\,\vec\nu_{\Phi}-q\vec A\rvert^{2}-ϙ\omicron_{\mathrm{pot}}=-\sigma_{\mathrm{gco}}(0,2\pi\vec\nu_{\Phi})$, verified over one hundred draws with zero residual. **The symbol is the action's density, and the energy is that density with the frequency set to zero and the sign flipped**, which is the standard sign of a Lagrangian's Legendre transform.
 
@@ -41,7 +41,7 @@ The symbol exists for a constant Hamiltonian and a constant connection. With $\v
 
 The term-by-term reality uses both. A complex $ϙ$ makes the potential term complex; a non-Hermitian Hamiltonian makes the kinetic term complex for the central root as well.
 
-The action is an integral over $t'$, so the transform is in one variable. The four-dimensional transform would put the slope at $\frac{1}{2\pi} c$ and keep every other statement, and the article does not construct it.
+The action is an integral over $t'$, so the transform is in one variable. The four-dimensional transform would put the slope at $\frac{1}{2\pi}$ and keep every other statement, and the article does not construct it.
 
 ## The Action in Momentum Space, Coupled: At Fixed Frequency
 
@@ -126,7 +126,7 @@ The Schrödinger symbol is first order in the frequency, so its zero is a single
 
 $\partial\sigma_{\mathrm{gco}}/\partial\omega=\frac{1}{2\pi}$, independent of $\omicron_{\mathrm{pot}}$, of $\vec A$ and of the Hamiltonian. The connection shifts the arguments and never the slope, because it does not depend on the frequency.
 
-With $2\pi\nu_t'=\omega/c$ the slope is $\frac{1}{2\pi} c$, and the factor is the unit that relates the two variables. The two slopes are one slope read in two units, and no physics depends on which is written.
+With $2\pi\nu_t'=\omega$ the slope is $\frac{1}{2\pi}$, and the factor is the unit that relates the two variables. The two slopes are one slope read in two units, and no physics depends on which is written.
 
 $\frac{1}{2\pi}\neq0$, so the Legendre map is invertible and the variational problem has no constraint and no multiplier. The coupling does not introduce one, because the connection enters the density as a number and not as a Lagrange multiplier.
 

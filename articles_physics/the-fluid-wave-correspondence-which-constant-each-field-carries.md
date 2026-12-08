@@ -24,7 +24,7 @@ The forward direction is exact and general. Every solution of a linear wave equa
 The reverse direction is conditional and its output is nonlinear. It is defined on barotropic irrotational inviscid flows that carry the quantum term, and on that class its output is
 
 $$
-i \frac{1}{2\pi}\,\partial_{t'}Ξ_{\mathrm{wfn}}=-\frac{c}{8\pi^{2}\nu_m}\Delta_\PhiΞ_{\mathrm{wfn}}+V(\rho_{\mathrm{num}})Ξ_{\mathrm{wfn}} ,
+i \frac{1}{2\pi}\,\partial_{t'}Ξ_{\mathrm{wfn}}=-\frac{1}{8\pi^{2}\nu_m}\Delta_\PhiΞ_{\mathrm{wfn}}+V(\rho_{\mathrm{num}})Ξ_{\mathrm{wfn}} ,
 \qquad
 \frac{\mathrm{d}V}{\mathrm{d}\rho_{\mathrm{num}}}=\frac{1}{\rho_{\mathrm{num}}}\frac{\mathrm{d}p_{\mathrm{th}}}{\mathrm{d}\rho_{\mathrm{num}}} ,
 $$
@@ -40,12 +40,12 @@ which is linear exactly when the pressure is constant. Both statements are in [T
 $$
 \vec v=\frac{1}{m}\vec\nabla_\Phi S ,
 \qquad
-\mathrm{D}_{\mathrm{mat}}\vec v=-\vec\nabla_\Phi\digamma_{\mathrm{acc}} ,
+\mathrm{D}_{\mathrm{mat}}\vec v=-\vec\nabla_\Phi\digamma_{\mathrm{a}} ,
 $$
 
-with $\digamma_{\mathrm{acc}}$ an acceleration potential, a scalar of dimension velocity squared.
+with $\digamma_{\mathrm{a}}$ an acceleration potential, a scalar of dimension velocity squared.
 
-Given the two, the Hamilton–Jacobi equation is a definition and not an assumption. Take the gradient of $\partial_{t'}S+\lvert\nabla S\rvert^{2}/2m+\digamma_{\mathrm{acc}}$ with $\vec v=\vec\nabla_\Phi S/m$: the first term contributes $\vec\nabla_\Phi\partial_{t'}S$, the second contributes $(\vec\nabla_\Phi S\cdot\nabla)\vec\nabla_\Phi S/m$ — the curl term of $\vec\nabla_\Phi(\lvert\vec v\rvert^{2}/2)$ vanishes because $\vec v$ is a gradient — and the third contributes $-\mathrm{D}_{\mathrm{mat}}\vec v$. The sum is zero by the second property, so the bracket is a function of time alone, and a function of time is absorbed into $S$. So $S$ exists and satisfies the equation, and nothing beyond the two properties is assumed.
+Given the two, the Hamilton–Jacobi equation is a definition and not an assumption. Take the gradient of $\partial_{t'}S+\lvert\nabla S\rvert^{2}/2m+\digamma_{\mathrm{a}}$ with $\vec v=\vec\nabla_\Phi S/m$: the first term contributes $\vec\nabla_\Phi\partial_{t'}S$, the second contributes $(\vec\nabla_\Phi S\cdot\nabla)\vec\nabla_\Phi S/m$ — the curl term of $\vec\nabla_\Phi(\lvert\vec v\rvert^{2}/2)$ vanishes because $\vec v$ is a gradient — and the third contributes $-\mathrm{D}_{\mathrm{mat}}\vec v$. The sum is zero by the second property, so the bracket is a function of time alone, and a function of time is absorbed into $S$. So $S$ exists and satisfies the equation, and nothing beyond the two properties is assumed.
 
 A gradient has no curl, so $\vec\nabla_\Phi\times\vec v=\vec 0$ is necessary, and on a simply connected domain it is sufficient. On a domain with a hole it is sufficient up to the period, which is the winding of [The Vorticity Form and the Irrotational Condition](the-vorticity-form-and-the-irrotational-condition.html).
 
@@ -55,10 +55,10 @@ The force has three parts and each can fail to be a gradient on its own. The pre
 
 So the folk statement is one condition on the velocity and two on the force, and every one of them is necessary. None is sufficient, and the insufficiency is the part the folk statement loses.
 
-With $\digamma_{\mathrm{acc}}$ arbitrary, the $Ξ_{\mathrm{wfn}}$ built from the flow obeys a Schrödinger equation whose potential is whatever $\digamma_{\mathrm{acc}}$ happens to be. For the fluid to be the reading of a wave equation of the theory's form, the potential must be
+With $\digamma_{\mathrm{a}}$ arbitrary, the $Ξ_{\mathrm{wfn}}$ built from the flow obeys a Schrödinger equation whose potential is whatever $\digamma_{\mathrm{a}}$ happens to be. For the fluid to be the reading of a wave equation of the theory's form, the potential must be
 
 $$
-\digamma_{\mathrm{acc}}=\frac{V(\rho_{\mathrm{num}})}{m}+\frac{Q_{\mathrm{qnt}}}{m} ,
+\digamma_{\mathrm{a}}=\frac{V(\rho_{\mathrm{num}})}{m}+\frac{Q_{\mathrm{qnt}}}{m} ,
 $$
 
 a function of the density plus the quantum term. Miss the first and the fluid is the reading of an equation with an external potential, which is linear and is not a law of the fluid; miss the second and the equation is nonlocal. [The Reverse Madelung Map: Fluid to Nonlinear Wave](the-reverse-madelung-map-fluid-to-nonlinear-wave.html) exhibits the first failure with a number.
@@ -123,7 +123,7 @@ So the failure of the viscous case is not a failure of the gradient test. In one
 
 It produces a linear equation whose solutions do not oscillate, and whose physical content is the smoothing of a shock into a layer of width $\digamma_{\mathrm{kin}}/u$. A reader who counts it as a wave equivalent has counted the heat equation as a wave equation.
 
-The Korteweg–de Vries equation is integrable by the inverse scattering transform, whose auxiliary problem is the linear Schrödinger equation $-\omicron_{\mathrm{aux},xx}+u\omicron_{\mathrm{aux}}=\digamma_{\mathrm{spc}}\omicron_{\mathrm{aux}}$. There the fluid $u$ is the *potential* of a linear equation and the unknown is an auxiliary wave function that is not the fluid. Integrability is not linearity, and the linear problem's unknown is not the flow.
+The Korteweg–de Vries equation is integrable by the inverse scattering transform, whose auxiliary problem is the linear Schrödinger equation $-\omicron_{\mathrm{aux},xx}+u\omicron_{\mathrm{aux}}=\digamma_{\mathrm{sp}}\omicron_{\mathrm{aux}}$. There the fluid $u$ is the *potential* of a linear equation and the unknown is an auxiliary wave function that is not the fluid. Integrability is not linearity, and the linear problem's unknown is not the flow.
 
 A fluid equation can be linearised, and when it is, the linear equation is either parabolic or a scattering problem. Neither is the free linear wave equation of the trilogy, and neither produces a fluid that looks like the trilinear fluid.
 
@@ -175,7 +175,7 @@ The reading's two denials are one statement: the reading is a re-coordinatisatio
 | $\digamma_{\mathrm{kin}}$ | Kinematic viscosity |
 | $\omicron_{\mathrm{aux}}$ | Auxiliary wave function of the KdV scattering problem |
 | $u$ | Velocity of the one-dimensional flow; also the KdV field |
-| $\digamma_{\mathrm{spc}}$ | Spectral parameter of the scattering problem |
+| $\digamma_{\mathrm{sp}}$ | Spectral parameter of the scattering problem |
 | $1/(2\pi),\ m$ | The two constants the wave equation carries |
 | $c_{\mathrm{s}}$ | Sound speed |
 

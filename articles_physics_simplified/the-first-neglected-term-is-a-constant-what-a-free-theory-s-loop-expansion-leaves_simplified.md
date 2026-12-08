@@ -48,8 +48,8 @@ Every Euler–Lagrange equation is blind to a constant, because a derivative of 
 Between two plates the zero-point sum depends on the separation, and the difference is finite:
 
 $$
-\frac{E}{A}=-\frac{\pi c}{1440L^{3}},\qquad
-P=\frac{\pi c}{480L^{4}}=1.76\times10^{-116}\ \text{at}\ L=2.468\times10^{28}.
+\frac{E}{A}=-\frac{\pi}{1440L^{3}},\qquad
+P=\frac{\pi}{480L^{4}}=1.76\times10^{-116}\ \text{at}\ L=2.468\times10^{28}.
 $$
 
 That pressure is a difference of two constants, which is the only way a constant becomes a measurement.

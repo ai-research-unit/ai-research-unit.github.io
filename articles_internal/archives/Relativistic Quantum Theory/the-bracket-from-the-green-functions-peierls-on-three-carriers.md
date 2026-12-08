@@ -53,7 +53,7 @@ $$
 \Delta(r-r')=\int\frac{\mathrm{d}^{3}k}{(2\pi)^{3}}\frac{1}{2\omega_k}\Bigl(e^{-ik\cdot(r-r')}-e^{+ik\cdot(r-r')}\Bigr)\Big|_{\text{on shell}},
 $$
 
-with $\omega_k=\sqrt{\vec k^{2}+4\pi^2\nu_0^2}\,c$.
+with $\omega_k=\sqrt{\vec k^{2}+4\pi^2\nu_0^2}$.
 
 **The equal-time bracket.** Using $\partial_t\Delta|_{t=t'}=\delta^{(3)}$, one gets
 
@@ -81,7 +81,7 @@ with $\delta^{\perp}$ the transverse projector. The longitudinal part is absent,
 
 ## The Fermion
 
-**The equation.** $(i\slashed\partial-m_{1/2}c)\psi=0$. The Green function is $S(r-r')=(i\slashed\partial+m_{1/2}c)\Delta(r-r')$, the Dirac propagator built from the scalar commutator function.
+**The equation.** $(i\slashed\partial-m_{1/2})\psi=0$. The Green function is $S(r-r')=(i\slashed\partial+m_{1/2})\Delta(r-r')$, the Dirac propagator built from the scalar commutator function.
 
 **The bracket.** For the fermion the Peierls construction produces an *anticommutator's* classical shadow only if the Dirac bracket of 2.2 has already replaced the Poisson bracket; the raw Peierls bracket of two Grassmann fields is symmetric rather than antisymmetric, and its sign is the sign of the second-class matrix. So the fermion's bracket is not the Peierls bracket alone: it is the Peierls bracket composed with the Dirac projection.
 

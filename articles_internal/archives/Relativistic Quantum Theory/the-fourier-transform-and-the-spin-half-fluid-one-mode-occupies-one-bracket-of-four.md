@@ -32,7 +32,7 @@ with $\tilde U_{\Psi,\mathrm b}$ the boost, $\tilde u_{\mathrm r}$ the rotor, $\
 $$
 \tilde V_{\Phi}=ic\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma\bigl(ice_t+\vec v\bigr),
 \qquad
-\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2},
+\langle\tilde V_{\Phi}\rangle_{\natural}=-,
 \qquad
 \tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}.
 $$
@@ -90,7 +90,7 @@ The magnetisation current of a mode is the divergence of a constant bilinear, so
 
 The fluid article's vorticity 2-form is the antisymmetrised gradient of the frame element, and a constant frame has none. So a mode is irrotational and the question is what a superposition does.
 
-The measurement. On a grid of sixty-four events with lengths in units of $1/\nu_m$ and momenta in units of $mc$, one mode at $2\pi\vec\nu_\Phi=(0.6,0)$ gave $\max\lvert\nabla\times\vec v\rvert=3.8\times10^{-17}$ — machine zero. Two modes at $2\pi\vec\nu_\Phi=(0.6,0)$ and $(0.6,\Delta_\Phi)$, amplitudes $1.0$ and $0.8$, same spin, gave
+The measurement. On a grid of sixty-four events with lengths in units of $1/\nu_m$ and momenta in units of $m$, one mode at $2\pi\vec\nu_\Phi=(0.6,0)$ gave $\max\lvert\nabla\times\vec v\rvert=3.8\times10^{-17}$ — machine zero. Two modes at $2\pi\vec\nu_\Phi=(0.6,0)$ and $(0.6,\Delta_\Phi)$, amplitudes $1.0$ and $0.8$, same spin, gave
 
 | $\Delta_\Phi$ | $\max\lvert\nabla\times\vec v\rvert$ | the density's range |
 | --- | --- | --- |
@@ -171,7 +171,7 @@ A mode's loop invariant is the identity. The transport's Lorentz element is ther
 | $\theta_{\mathrm{rpd}}$, $\theta_{\mathrm{axr}}$ | The rapidity and the rotor's angle |
 | $\omega_{\imath\jmath}$ | The vorticity 2-form |
 | $\Delta_\Phi$ | The separation of two wave numbers |
-| $\mathrm{Sc}(\tilde Q)$ | Scalar part |
+| $\mathrm{S}(\tilde Q)$ | Scalar part |
 
 ## Further Reading
 

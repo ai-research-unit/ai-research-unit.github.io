@@ -9,12 +9,12 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 The standing of this article. The mixing matrix itself, its parameterisation and its numbers are standard physics, transcribed. What the corpus contributes is the placement: the matrix is an operator on the generation label, and [the CKM article](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html) already built that operator. This article uses the same construction for the leptons and then reports what the numbers do, which is not the same as what the quark numbers do.
 
-Why leptons are not the quarks again. The two mixing matrices are the same kind of object and their values have almost nothing in common. The quark angles are small, $13^\circ$, $2.4^\circ$, $0.2^\circ$, and their phase is not small — it is about $66^\circ$ — yet the asymmetry it produces is one part in $10^{5}$ of the mixing, because the asymmetry is the three small angles multiplied together. The lepton angles are large, $33^\circ$, $49^\circ$, $8.6^\circ$, and the CP asymmetry is $850$ times larger. An article that presented the PMNS matrix as "the CKM matrix for leptons" would be describing the formalism and missing the phenomenon: the lepton sector mixes *maximally* where the quark sector mixes *hardly at all*, and nothing in the framework explains why.
+Why leptons are not the quarks again. The two mixing matrices are the same kind of object and their values have almost nothing in common. The quark angles are small, $13^\cir$, $2.4^\cir$, $0.2^\cir$, and their phase is not small — it is about $66^\cir$ — yet the asymmetry it produces is one part in $10^{5}$ of the mixing, because the asymmetry is the three small angles multiplied together. The lepton angles are large, $33^\cir$, $49^\cir$, $8.6^\cir$, and the CP asymmetry is $850$ times larger. An article that presented the PMNS matrix as "the CKM matrix for leptons" would be describing the formalism and missing the phenomenon: the lepton sector mixes *maximally* where the quark sector mixes *hardly at all*, and nothing in the framework explains why.
 
 The claim, in four parts.
 
 - **The matrix is a change of basis, and it is the same operator as CKM.** The weak interaction is generation-universal, the mass operators are not, and the matrix is the relative rotation $U=U_e^{\dagger}U_{\jmath}$. The framework supplies the arena $\mathrm{U}(3)$ and the label on which it acts; it does not supply the point in the arena.
-- **Two angles are near maximal and one is not small.** $\theta_{23}=49^\circ$ is $4^\circ$ from maximal, $\theta_{12}=33.4^\circ$ is $12^\circ$ from maximal but only $2^\circ$ from the tribimaximal value, and $\theta_{13}=8.6^\circ$ — the reactor angle — is the one that broke the symmetrical patterns. Its measurement in 2012 is why the tribimaximal ansatz is dead, and why the only pattern that survives is the one that predicted a nonzero reactor angle from a charged-lepton rotation.
+- **Two angles are near maximal and one is not small.** $\theta_{23}=49^\cir$ is $4^\cir$ from maximal, $\theta_{12}=33.4^\cir$ is $12^\cir$ from maximal but only $2^\cir$ from the tribimaximal value, and $\theta_{13}=8.6^\cir$ — the reactor angle — is the one that broke the symmetrical patterns. Its measurement in 2012 is why the tribimaximal ansatz is dead, and why the only pattern that survives is the one that predicted a nonzero reactor angle from a charged-lepton rotation.
 - **The CP asymmetry is large because the angles are large.** $J$ is a product of four angle factors — $c_{12}s_{12}$, $c_{13}^2$, $s_{13}$, $c_{23}s_{23}$ — and one sine of the phase. The quark sector has small angles, so $J$ is small whatever the phase does. Here $J=-0.026$ at the fit value, with a ceiling of $\pm0.033$ at maximal CP violation, which is $850$ times the quark value.
 - **Two of the six parameters are invisible in oscillation.** Every oscillation probability is built from products $U_{\alpha i}U^{*}_{\beta i}U^{*}_{\alpha j}U_{\beta j}$, in which a column phase appears once and its conjugate once, so the Majorana phases cancel identically — not approximately, and not because oscillation "measures mass-squared differences", but because of the shape of the observable. They are visible only in lepton-number violation, where the amplitude carries $U_{ei}^2$ and the phases add rather than cancel, and that is why neutrinoless double beta decay is the experiment that decides whether the neutrino is its own antiparticle.
 
@@ -48,10 +48,10 @@ $$
 
 physical parameters — if the neutrinos are Dirac. The $5$, not $6$, is the point. Six field rephasings are available, three on the charged leptons and three on the neutrinos, but the one combination that rephases all six by the *same* phase acts as the identity on $U$ and removes nothing, so five independent rephasings remove five parameters. The usual bookkeeping "$9-3-3+1$" arrives at the same number by subtracting six and adding one back; that is the same arithmetic written so that the compensating phase looks like a repair rather than what it is, the redundancy inside the six.
 
-**What changes when they are Majorana.** A Majorana mass term $\bar\xi_{\mathrm{neu},c}\xi_{\mathrm{neu}}$ is not invariant under an arbitrary rephasing: only the sign is free. Each neutrino field therefore loses one rephasing, and the count rises by two:
+**What changes when they are Majorana.** A Majorana mass term $\bar\xi_{\mathrm{neu}}\xi_{\mathrm{neu}}$ is not invariant under an arbitrary rephasing: only the sign is free. Each neutrino field therefore loses one rephasing, and the count rises by two:
 
 $$
-4\ \text{Dirac}\quad\longrightarrow\quad 6\ \text{Majorana}
+4\ \text{Dira}\quad\longrightarrow\quad 6\ \text{Majorana}
 =
 3\ \text{angles}+1\ \text{Dirac phase}+2\ \text{Majorana phases}.
 $$
@@ -80,10 +80,10 @@ The angles.
 
 | Parameter | Best fit | $1\sigma$ range | Maximal value | Comment |
 |---|---|---|---|---|
-| $\sin^2\theta_{12}$ | $0.303$ | $0.29$–$0.32$ | $0.5$ | Solar; $12^\circ$ from maximal, $2^\circ$ from tribimaximal |
+| $\sin^2\theta_{12}$ | $0.303$ | $0.29$–$0.32$ | $0.5$ | Solar; $12^\cir$ from maximal, $2^\cir$ from tribimaximal |
 | $\sin^2\theta_{13}$ | $0.0223$ | $0.021$–$0.024$ | $0.5$ | Reactor; the smallest, and the one that killed the patterns |
 | $\sin^2\theta_{23}$ | $0.57$ | $0.43$–$0.61$ | $0.5$ | Atmospheric; octant unresolved |
-| $\delta_{\mathrm{CP}}$ | $\approx-128^\circ$ | broad, CP conservation disfavoured at $2$–$3\sigma$ | $\pm90^\circ$ | The Dirac phase; $-128^\circ$ is $-2.23$ rad, the normal-ordering fit point |
+| $\delta_{\mathrm{CP}}$ | $\approx-128^\cir$ | broad, CP conservation disfavoured at $2$–$3\sigma$ | $\pm90^\cir$ | The Dirac phase; $-128^\cir$ is $-2.23$ rad, the normal-ordering fit point |
 
 The angles in degrees, since degrees are what the comparison needs.
 
@@ -95,7 +95,7 @@ $$
 \theta_{23}=49.0^\circ .
 $$
 
-The atmospheric angle is $4^\circ$ above maximal; the solar angle is $12^\circ$ below maximal. The reactor angle is $8.6^\circ$, which is two thirds of the Cabibbo angle and, crucially, not zero.
+The atmospheric angle is $4^\cir$ above maximal; the solar angle is $12^\cir$ below maximal. The reactor angle is $8.6^\cir$, which is two thirds of the Cabibbo angle and, crucially, not zero.
 
 The magnitudes of the matrix itself, which is what oscillation experiments actually constrain:
 
@@ -138,14 +138,14 @@ and the numbers explain the whole experimental programme:
 
 | Experiment | $L$ | $E$ | $\delta m^2$ | Phase $\frac{\pi}{2}\delta m^{2}L/E$ | Oscillation length |
 |---|---|---|---|---|---|
-| T2K | $7.282\times10^{39}$ | $1.961\times10^{-20}$ | $2.681\times10^{-60}$ | $1.56$ rad $=89.6^\circ$ | $1.464\times10^{40}$ |
-| NOvA | $1.999\times10^{40}$ | $6.535\times10^{-20}$ | $2.681\times10^{-60}$ | $1.29$ rad $=73.8^\circ$ | $4.877\times10^{40}$ |
+| T2K | $7.282\times10^{39}$ | $1.961\times10^{-20}$ | $2.681\times10^{-60}$ | $1.56$ rad $=89.6^\cir$ | $1.464\times10^{40}$ |
+| NOvA | $1.999\times10^{40}$ | $6.535\times10^{-20}$ | $2.681\times10^{-60}$ | $1.29$ rad $=73.8^\cir$ | $4.877\times10^{40}$ |
 | KamLAND | $4.443\times10^{39}$ | $9.803\times10^{-23}$ | $7.923\times10^{-62}$ | $5.64$ rad | $2.468\times10^{39}$ |
 | Solar | $3.703\times10^{45}$ | $1.634\times10^{-22}$ | $7.923\times10^{-62}$ | $2.8\times10^{6}$ rad | $4.122\times10^{39}$ |
 
-The last column is one full cycle of the $\sin^2$, $L_{\mathrm{osc}}=\pi E/(\frac{\pi}{2}\,\delta m^{2})=2E/\delta m^{2}$, at which the phase advances by $\pi$. Two of its entries are worth reading against the baseline beside them: T2K's $7.282\times10^{39}$ is half an oscillation length, so its phase is $\pi/2$ and its $\sin^2$ is at the first maximum; KamLAND's $4.443\times10^{39}$ is $1.8$ oscillation lengths, phase $1.79\pi$, so the reactor experiment sits on the falling side of its second maximum.
+The last column is one full cycle of the $\sin^2$, $L_{\mathrm{os}}=\pi E/(\frac{\pi}{2}\,\delta m^{2})=2E/\delta m^{2}$, at which the phase advances by $\pi$. Two of its entries are worth reading against the baseline beside them: T2K's $7.282\times10^{39}$ is half an oscillation length, so its phase is $\pi/2$ and its $\sin^2$ is at the first maximum; KamLAND's $4.443\times10^{39}$ is $1.8$ oscillation lengths, phase $1.79\pi$, so the reactor experiment sits on the falling side of its second maximum.
 
-T2K's phase is $89.6^\circ$. That is not a coincidence: the beamline and the off-axis energy were chosen so that the flux peaks at the first oscillation maximum, where the $\sin^2$ is one and the rate is most sensitive to the parameters. The design of a long-baseline experiment is the choice of $L/E$ such that the phase is $\pi/2$ for the $\delta m^2$ of interest, which is $L=L_{\mathrm{osc}}/2$ — and the T2K numbers sit there to half a per cent, $7.282\times10^{39}$ against $1.464\times10^{40}/2=7.319\times10^{39}$. NOvA, at $1.999\times10^{40}$ and $6.535\times10^{-20}$, sits at $0.41$ of an oscillation length and $73.8^\circ$ — short of the maximum, which is what lets its flux cover both the rise toward the first peak and the fall beyond it, and that shape is what separates the octant and the phase.
+T2K's phase is $89.6^\cir$. That is not a coincidence: the beamline and the off-axis energy were chosen so that the flux peaks at the first oscillation maximum, where the $\sin^2$ is one and the rate is most sensitive to the parameters. The design of a long-baseline experiment is the choice of $L/E$ such that the phase is $\pi/2$ for the $\delta m^2$ of interest, which is $L=L_{\mathrm{os}}/2$ — and the T2K numbers sit there to half a per cent, $7.282\times10^{39}$ against $1.464\times10^{40}/2=7.319\times10^{39}$. NOvA, at $1.999\times10^{40}$ and $6.535\times10^{-20}$, sits at $0.41$ of an oscillation length and $73.8^\cir$ — short of the maximum, which is what lets its flux cover both the rise toward the first peak and the fall beyond it, and that shape is what separates the octant and the phase.
 
 Why the solar case is different. Its phase is $2.8\times10^{6}$ radians, so the oscillation is averaged out entirely and the survival probability is the average, which depends on $\theta_{12}$ alone. That averaging is what makes the solar measurement a measurement of one angle rather than of a phase. And the matter effect — coherent forward scattering off electrons, which the electron flavour feels and the others do not — makes the high-energy survival tend to the *other* composition:
 
@@ -168,13 +168,13 @@ J=\mathrm{Im}\left(U_{e2}U_{\imath3}U^{*}_{e3}U^{*}_{\imath2}\right)
 =c_{12}s_{12}c_{13}^{2}s_{13}c_{23}s_{23}\sin\delta .
 $$
 
-Computed from the values above with $\delta=-128^\circ$,
+Computed from the values above with $\delta=-128^\cir$,
 
 $$
 J=-0.0262 ,
 $$
 
-and with the phase at its CP-maximal value $\pm90^\circ$,
+and with the phase at its CP-maximal value $\pm90^\cir$,
 
 $$
 J_{\max}=\pm0.0332 .
@@ -185,12 +185,12 @@ The range, and the sign.
 | $\delta$ | $J$ | CP violation? |
 |---|---|---|
 | $0$ | $0$ | None |
-| $180^\circ$ | $0$ | None |
-| $-90^\circ$ | $-0.0332$ | Maximal |
-| $-128^\circ$ | $-0.0262$ | Fit value |
-| $+90^\circ$ | $+0.0332$ | Maximal, opposite sign |
+| $180^\cir$ | $0$ | None |
+| $-90^\cir$ | $-0.0332$ | Maximal |
+| $-128^\cir$ | $-0.0262$ | Fit value |
+| $+90^\cir$ | $+0.0332$ | Maximal, opposite sign |
 
-The invariant vanishes at both CP-conserving phases and is largest at $\pm90^\circ$, so the measurement of $\delta$ is a measurement of how far from $0$ or $180^\circ$ the phase sits, and the size of the asymmetry is set by the angles.
+The invariant vanishes at both CP-conserving phases and is largest at $\pm90^\cir$, so the measurement of $\delta$ is a measurement of how far from $0$ or $180^\cir$ the phase sits, and the size of the asymmetry is set by the angles.
 
 **The comparison that carries the article.** The quark Jarlskog invariant is $J_{\mathrm{CKM}}=3.08\times10^{-5}$. The ratio is
 
@@ -200,7 +200,7 @@ $$
 
 The lepton sector violates CP eight hundred and fifty times more strongly than the quark sector, at least in the Jarlskog measure. This is the single most important number in the article, because it says that whatever mechanism sets the mixing, it acts completely differently on the two sectors. The corpus has no mechanism, so it has no explanation for the factor $850$, and the honest statement is that the factor is measured and unexplained.
 
-Why large angles give large $J$. $J$ is a product of four angle factors — $c_{12}s_{12}$, $c_{13}^2$, $s_{13}$, $c_{23}s_{23}$ — and one sine of the phase. The four are not alike, and the phrase that each is "largest at $45^\circ$ and vanishes at $0$ and $90^\circ$" is true of only two of them. $c_{12}s_{12}$ and $c_{23}s_{23}$ are of the $\sin\theta\cos\theta$ form, largest at $45^\circ$ where they reach $0.5$. $c_{13}^2=1-s_{13}^2$ is largest at $\theta_{13}=0$: it is $0.978$ here and $0.99999$ for quarks, so it suppresses nothing and is a normalisation. $s_{13}$ is a bare sine, monotone, vanishing only at zero — and for small angles it *is* the angle in radians, which is why the gap between $\theta_{13}=8.6^\circ$ and $0.2^\circ$ enters $J$ linearly rather than through a peak at $45^\circ$. For quarks the three are $c_{12}s_{12}=0.219$ — the Cabibbo factor, already at $44\%$ of the $0.5$ ceiling — $s_{13}=0.0037$, and $c_{23}s_{23}=0.0418$, with product $3.38\times10^{-5}$. For leptons they are $0.460$, $0.149$ and $0.495$: two within $8\%$ of the ceiling, one a seventh of its, product $0.0340$, which $c_{13}^2$ brings to the $0.0332$ that multiplies $\sin\delta$. The ratio of the products is $1006$, distributed over the three angles as $2.1\times40\times12$, and each of those three is a measured number with no explanation behind it. Then the phases and the lepton $c_{13}^2$: the quark phase that the quoted $J_{\mathrm{CKM}}$ implies is $\arcsin(3.08\times10^{-5}/3.38\times10^{-5})=66^\circ$, so $\sin128^\circ/\sin66^\circ=0.864$, and $0.864\times0.978\times1006=850$ is the measured ratio.
+Why large angles give large $J$. $J$ is a product of four angle factors — $c_{12}s_{12}$, $c_{13}^2$, $s_{13}$, $c_{23}s_{23}$ — and one sine of the phase. The four are not alike, and the phrase that each is "largest at $45^\cir$ and vanishes at $0$ and $90^\cir$" is true of only two of them. $c_{12}s_{12}$ and $c_{23}s_{23}$ are of the $\sin\theta\cos\theta$ form, largest at $45^\cir$ where they reach $0.5$. $c_{13}^2=1-s_{13}^2$ is largest at $\theta_{13}=0$: it is $0.978$ here and $0.99999$ for quarks, so it suppresses nothing and is a normalisation. $s_{13}$ is a bare sine, monotone, vanishing only at zero — and for small angles it *is* the angle in radians, which is why the gap between $\theta_{13}=8.6^\cir$ and $0.2^\cir$ enters $J$ linearly rather than through a peak at $45^\cir$. For quarks the three are $c_{12}s_{12}=0.219$ — the Cabibbo factor, already at $44\%$ of the $0.5$ ceiling — $s_{13}=0.0037$, and $c_{23}s_{23}=0.0418$, with product $3.38\times10^{-5}$. For leptons they are $0.460$, $0.149$ and $0.495$: two within $8\%$ of the ceiling, one a seventh of its, product $0.0340$, which $c_{13}^2$ brings to the $0.0332$ that multiplies $\sin\delta$. The ratio of the products is $1006$, distributed over the three angles as $2.1\times40\times12$, and each of those three is a measured number with no explanation behind it. Then the phases and the lepton $c_{13}^2$: the quark phase that the quoted $J_{\mathrm{CKM}}$ implies is $\arcsin(3.08\times10^{-5}/3.38\times10^{-5})=66^\cir$, so $\sin128^\circ/\sin66^\circ=0.864$, and $0.864\times0.978\times1006=850$ is the measured ratio.
 
 ## What the Angles Say About the Patterns
 
@@ -208,17 +208,17 @@ The three historical ansätze, and their verdicts.
 
 | Pattern | $\theta_{12}$ | $\theta_{23}$ | $\theta_{13}$ | Predicted $\sin^2\theta_{12}$ | Verdict |
 |---|---|---|---|---|---|
-| Bimaximal | $45^\circ$ | $45^\circ$ | $0$ | $0.5$ | Fails: $\theta_{12}$ is $33^\circ$ |
-| Tribimaximal | $35.26^\circ$ | $45^\circ$ | $0$ | $0.333$ | Fails: $\theta_{13}\neq0$ |
-| Trimaximal (TM1) | $35.26^\circ$ | $45^\circ$ | $\sin^{-1}(\sin\theta_C/\sqrt2)=9.2^\circ$ | $0.333$ | **Survives**: predicts $\theta_{13}\neq0$, within a degree of the measurement |
+| Bimaximal | $45^\cir$ | $45^\cir$ | $0$ | $0.5$ | Fails: $\theta_{12}$ is $33^\cir$ |
+| Tribimaximal | $35.26^\cir$ | $45^\cir$ | $0$ | $0.333$ | Fails: $\theta_{13}\neq0$ |
+| Trimaximal (TM1) | $35.26^\cir$ | $45^\cir$ | $\sin^{-1}(\sin\theta_C/\sqrt2)=9.2^\cir$ | $0.333$ | **Survives**: predicts $\theta_{13}\neq0$, within a degree of the measurement |
 
-What actually survived. $\theta_{12}=33.41^\circ$ is within $2^\circ$ of the tribimaximal $35.26^\circ$, and $\sin^2\theta_{12}=0.303$ against tribimaximal's $0.333$. So the solar angle is *approximately* tribimaximal. The atmospheric angle is $4^\circ$ from maximal, so it is *approximately* bimaximal. The reactor angle is $8.6^\circ$, which is not approximately zero, and that is the end of the tribimaximal ansatz as an exact statement.
+What actually survived. $\theta_{12}=33.41^\cir$ is within $2^\cir$ of the tribimaximal $35.26^\cir$, and $\sin^2\theta_{12}=0.303$ against tribimaximal's $0.333$. So the solar angle is *approximately* tribimaximal. The atmospheric angle is $4^\cir$ from maximal, so it is *approximately* bimaximal. The reactor angle is $8.6^\cir$, which is not approximately zero, and that is the end of the tribimaximal ansatz as an exact statement.
 
 The 2012 measurement, and why it mattered. Before 2012, $\theta_{13}$ was bounded only as $\sin^2\theta_{13}<0.04$; the tribimaximal pattern set it to zero by symmetry. Daya Bay, RENO and Double Chooz measured it at $\sin^2\theta_{13}\approx0.022$, a nonzero value at high significance. The consequence is not that the pattern was "slightly broken". A prediction of exactly zero being measured as nonzero is a falsification, and the honest description is that the class of models which set $\theta_{13}=0$ by a discrete symmetry was excluded, not adjusted.
 
-What replaced it. One of the three anticipated it, and the table's last row is the record: trimaximal mixing keeps the tribimaximal $\theta_{12}$ and $\theta_{23}$ and lets the charged-lepton Cabibbo rotation generate $\theta_{13}$, which lands at $9.2^\circ$ against the measured $8.6^\circ$. What it does not explain is why the Cabibbo angle should be the source, and it leaves $\theta_{12}$ at $35.26^\circ$ where the measurement is $33.4^\circ$. Beyond that, nothing canonical: the measured pattern is compatible with a class of models in which a discrete group fixes two angles and a small perturbation generates the third, and each has one or two free parameters. The corpus does not adjudicate between them, and the article records the situation rather than the fashion.
+What replaced it. One of the three anticipated it, and the table's last row is the record: trimaximal mixing keeps the tribimaximal $\theta_{12}$ and $\theta_{23}$ and lets the charged-lepton Cabibbo rotation generate $\theta_{13}$, which lands at $9.2^\cir$ against the measured $8.6^\cir$. What it does not explain is why the Cabibbo angle should be the source, and it leaves $\theta_{12}$ at $35.26^\cir$ where the measurement is $33.4^\cir$. Beyond that, nothing canonical: the measured pattern is compatible with a class of models in which a discrete group fixes two angles and a small perturbation generates the third, and each has one or two free parameters. The corpus does not adjudicate between them, and the article records the situation rather than the fashion.
 
-**The octant ambiguity.** $\sin^2\theta_{23}=0.57$ admits two solutions, $49.0^\circ$ and $41.0^\circ$, symmetric about maximal mixing. Current data prefer the upper octant weakly, and the distinction matters because a maximal $\theta_{23}$ would be a symmetry statement and a non-maximal one would not. The ambiguity is also correlated with $\delta_{\mathrm{CP}}$, which is why separating them is an experimental programme and not a fit.
+**The octant ambiguity.** $\sin^2\theta_{23}=0.57$ admits two solutions, $49.0^\cir$ and $41.0^\cir$, symmetric about maximal mixing. Current data prefer the upper octant weakly, and the distinction matters because a maximal $\theta_{23}$ would be a symmetry statement and a non-maximal one would not. The ambiguity is also correlated with $\delta_{\mathrm{CP}}$, which is why separating them is an experimental programme and not a fit.
 
 ## The Mass Ordering and the Absolute Scale
 
@@ -249,7 +249,7 @@ Why the ordering matters to the corpus. It is the difference between two theorie
 
 The statement. The two extra phases multiply the second and third columns of $U$. Every oscillation probability is a product $U_{\alpha i}U^{*}_{\beta i}U^{*}_{\alpha j}U_{\beta j}$, which is invariant under multiplying column $i$ by a phase and taking the conjugate from column $j$: the phases cancel between a column and its complex conjugate. So the Majorana phases are invisible in oscillation, exactly and at every order.
 
-The check. Recomputing the matrix with $\theta_{\mathrm{mjr},21}=180^\circ$ and $\theta_{\mathrm{mjr},31}=90^\circ$ changes no magnitude at all — the phases have unit modulus and enter each probability as $e^{i\theta_{\mathrm{pha}}}e^{-i\theta_{\mathrm{pha}}}$, with $\theta_{\mathrm{pha}}$ the real phase of an entry — and leaves the Jarlskog invariant at $-0.0262$ *exactly*, not to a stated number of figures, because $J$ does not involve $\theta_{\mathrm{mjr},21}$ or $\theta_{\mathrm{mjr},31}$: their columns enter it with their conjugates. That is not an approximation; it is a symmetry of the observables, and the arithmetic to confirm it is a multiplication by $1$.
+The check. Recomputing the matrix with $\theta_{\mathrm{mjr},21}=180^\cir$ and $\theta_{\mathrm{mjr},31}=90^\cir$ changes no magnitude at all — the phases have unit modulus and enter each probability as $e^{i\theta_{\mathrm{pha}}}e^{-i\theta_{\mathrm{pha}}}$, with $\theta_{\mathrm{pha}}$ the real phase of an entry — and leaves the Jarlskog invariant at $-0.0262$ *exactly*, not to a stated number of figures, because $J$ does not involve $\theta_{\mathrm{mjr},21}$ or $\theta_{\mathrm{mjr},31}$: their columns enter it with their conjugates. That is not an approximation; it is a symmetry of the observables, and the arithmetic to confirm it is a multiplication by $1$.
 
 Where they are visible. In any amplitude that is not of the form $UU^{\dagger}$, and the canonical one is neutrinoless double beta decay, whose rate is proportional to
 
@@ -330,13 +330,13 @@ The PMNS matrix is the lepton analogue of CKM and the same kind of object: a $*$
 
 The parameter count depends on the neutrino's nature: four if Dirac, six if Majorana, the difference being two phases that only a lepton-number-violating process can see. Oscillation cannot tell the two cases apart, so the count is a statement about the matrix and not an observable.
 
-The measured angles are large: $\theta_{12}=33.4^\circ$, $\theta_{13}=8.58^\circ$, $\theta_{23}=49.0^\circ$, with $\delta_{\mathrm{CP}}\approx-128^\circ$ and the CP-conserving values disfavoured at two to three sigma. The magnitudes are $0.825$, $0.544$, $0.149$ in the first row, and the matrix is unitary to $2.2\times10^{-16}$, one rounding unit.
+The measured angles are large: $\theta_{12}=33.4^\cir$, $\theta_{13}=8.58^\cir$, $\theta_{23}=49.0^\cir$, with $\delta_{\mathrm{CP}}\approx-128^\cir$ and the CP-conserving values disfavoured at two to three sigma. The magnitudes are $0.825$, $0.544$, $0.149$ in the first row, and the matrix is unitary to $2.2\times10^{-16}$, one rounding unit.
 
-Neutrinos oscillate because the mass eigenstates are not the flavour eigenstates, with phase $\frac{\pi}{2}\,\delta m^2L/E$. T2K's baseline sits at $89.6^\circ$ by design; the solar phase is $2.8\times10^{6}$ radians and averages to $\bar P_{ee}=0.578$ in vacuum and $0.296$ in matter, and both numbers are measured.
+Neutrinos oscillate because the mass eigenstates are not the flavour eigenstates, with phase $\frac{\pi}{2}\,\delta m^2L/E$. T2K's baseline sits at $89.6^\cir$ by design; the solar phase is $2.8\times10^{6}$ radians and averages to $\bar P_{ee}=0.578$ in vacuum and $0.296$ in matter, and both numbers are measured.
 
 CP violation is $850$ times stronger here than in the quark sector, in the Jarlskog measure: $J=-0.0262$ at the fit phase, $\pm0.0332$ at maximal. The size follows from the angles: $J$ is $c_{12}s_{12}$, $s_{13}$ and $c_{23}s_{23}$ times a normalisation $c_{13}^2$, and the products differ by $1006$ because $s_{13}$ is $40$ times larger here; the angle pattern itself is unexplained.
 
-Two of the historical patterns are dead: bimaximal and tribimaximal both predicted $\theta_{13}=0$, and the 2012 measurement of $\sin^2\theta_{13}=0.022$ falsified them, with $\theta_{12}$ surviving only as approximately tribimaximal. The third anticipated the measurement: trimaximal mixing generates $\theta_{13}=\sin^{-1}(\sin\theta_C/\sqrt2)=9.2^\circ$ from the charged-lepton rotation, within a degree of the value found.
+Two of the historical patterns are dead: bimaximal and tribimaximal both predicted $\theta_{13}=0$, and the 2012 measurement of $\sin^2\theta_{13}=0.022$ falsified them, with $\theta_{12}$ surviving only as approximately tribimaximal. The third anticipated the measurement: trimaximal mixing generates $\theta_{13}=\sin^{-1}(\sin\theta_C/\sqrt2)=9.2^\cir$ from the charged-lepton rotation, within a degree of the value found.
 
 The mass ordering is unresolved, and the lightest-mass-zero table gives sums of $1.928\times10^{-30}$ and $3.299\times10^{-30}$ against a cosmological bound of $3.923\times10^{-30}$. The Majorana phases are invisible in oscillation exactly, not to a tolerance, and visible only in $\lvert m_{\beta\beta}\rvert$, whose normal-ordering range of $4.583\times10^{-32}$–$1.210\times10^{-31}$ is out of reach while the inverted range of $6.232\times10^{-31}$–$1.595\times10^{-30}$ is not, so a signal would say Majorana and inverted at once.
 
@@ -348,19 +348,19 @@ The framework supplies the arena and transcribes the rest: no mechanism for the 
 |---|---|
 | $U_{\mathrm{PMNS}}$ | The lepton mixing matrix, $U_e^{\dagger}U_{\jmath}$ |
 | $U_e$, $U_{\jmath}$ | Diagonalisations of the charged-lepton and neutrino mass matrices |
-| $\theta_{12}$ | Solar angle, $33.4^\circ$ |
-| $\theta_{13}$ | Reactor angle, $8.58^\circ$ |
-| $\theta_{23}$ | Atmospheric angle, $49.0^\circ$ |
-| $\delta$ | Dirac CP phase, $\approx-128^\circ$ ($-2.23$ rad) |
+| $\theta_{12}$ | Solar angle, $33.4^\cir$ |
+| $\theta_{13}$ | Reactor angle, $8.58^\cir$ |
+| $\theta_{23}$ | Atmospheric angle, $49.0^\cir$ |
+| $\delta$ | Dirac CP phase, $\approx-128^\cir$ ($-2.23$ rad) |
 | $\theta_{\mathrm{mjr},21}$, $\theta_{\mathrm{mjr},31}$ | Majorana phases, in the half-angle convention |
 | $s_{ij}$, $c_{ij}$ | $\sin\theta_{ij}$, $\cos\theta_{ij}$ |
 | $J$ | Jarlskog invariant, $-0.0262$ at the fit phase |
 | $\delta m^2_{21}$ | $7.923\times10^{-62}$ |
 | $\delta m^2_{31}$ | $2.681\times10^{-60}$, magnitude |
 | $L$, $E$ | Baseline and energy |
-| $L_{\mathrm{osc}}$ | One full cycle of the $\sin^2$, $\pi E/(1.267\delta m^2)$ |
+| $L_{\mathrm{os}}$ | One full cycle of the $\sin^2$, $\pi E/(1.267\delta m^2)$ |
 | $\delta m^2_{32}$ | $\delta m^2_{31}-\delta m^2_{21}$, the third argument of the CP asymmetry |
-| $\theta_C$ | Cabibbo angle, $13.0^\circ$, used by the trimaximal relation |
+| $\theta_C$ | Cabibbo angle, $13.0^\cir$, used by the trimaximal relation |
 | $P_{ee}$ | Electron-neutrino survival probability |
 | $\bar P_{ee}$ | The same, averaged over rapid oscillations, as the solar data are |
 | $m_{\beta\beta}$ | Effective Majorana mass for $\beta\beta_{0\jmath}$ |

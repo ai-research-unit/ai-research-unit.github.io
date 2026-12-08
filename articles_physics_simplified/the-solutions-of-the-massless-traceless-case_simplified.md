@@ -42,7 +42,7 @@ $$
 with equality exactly on the rank-one directions:
 
 $$
-\mathcal M_{1}=\{c\,|\psi\rangle\langle\psi|\},\qquad \dim=1+6=7,
+\mathcal M_{1}=\{\,|\psi\rangle\langle\psi|\},\qquad \dim=1+6=7,
 $$
 
 the stabiliser being $S(\mathrm{U}(3)\times\mathrm{U}(1))$. The Hessian at $\operatorname{diag}(1,0,0,0)$ is
@@ -57,7 +57,7 @@ $$
 V_{0}=\lambda_{1}\phi^{4}\Bigl(\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}-\tfrac14\Bigr)\ge0,
 $$
 
-zero exactly at the even splits: $\mathcal M_{E}=\{c\,UEU^{\dagger}\}$, $\dim=1+8=9$. The Hessian at $E$ gives
+zero exactly at the even splits: $\mathcal M_{E}=\{\,UEU^{\dagger}\}$, $\dim=1+8=9$. The Hessian at $E$ gives
 eight zeros from the eight-block and one from the singlet, nine in all. Again the counts agree.
 
 ### 6. They are not Goldstones

@@ -5,7 +5,7 @@
 
 **Claim.** The electroweak theory is one action with two phases — the breaking is a classical statement about where a potential's minimum sits, not a change of action — and the vector masses $m_W=gv/2$ and $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ are the coefficients its scalar gradient term produces about that minimum.
 
-**Symbols:** $W_{a,\imath}$ the three $\mathrm{SU}(2)_L$ connections with $a=1,2,3$ and $\imath$ the spacetime index, $B_\imath$ the $\mathrm{U}(1)_Y$ connection, $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{abc}W_{b,\imath}W_{c,\jmath}$ and $B_{\imath\jmath}$ their field strengths, $\omicron_{\mathrm{hgs}}$ the complex doublet, $\tau_a=\sigma_a/2$ the generators in the doublet (so $T_3$ has eigenvalues $\pm\tfrac12$), $g$ and $g_{\mathrm Y}$ the couplings, $Y_{\mathrm{hch}}=+\tfrac12$ the doublet's hypercharge, and $\digamma_{\mathrm{qtc}}$ the quartic coupling.
+**Symbols:** $W_{a,\imath}$ the three $\mathrm{SU}(2)_L$ connections with $a=1,2,3$ and $\imath$ the spacetime index, $B_\imath$ the $\mathrm{U}(1)_Y$ connection, $W_{a,\imath\jmath}=\partial_\imath W_{a,\jmath}-\partial_\jmath W_{a,\imath}+g\epsilon_{ab}W_{b,\imath}W_{c,\jmath}$ and $B_{\imath\jmath}$ their field strengths, $\omicron_{\mathrm{hgs}}$ the complex doublet, $\tau_a=\sigma_a/2$ the generators in the doublet (so $T_3$ has eigenvalues $\pm\tfrac12$), $g$ and $g_{\mathrm Y}$ the couplings, $Y_{\mathrm{hch}}=+\tfrac12$ the doublet's hypercharge, and $\digamma_{\mathrm{qt}}$ the quartic coupling.
 
 The action, in four terms:
 
@@ -13,7 +13,7 @@ $$
 S=\int\mathrm{d}^4x\,\Bigl\{-\tfrac14W_{a,\imath\jmath}W_{a,\imath\jmath}-\tfrac14B_{\imath\jmath}B_{\imath\jmath}+(D_\imath\omicron_{\mathrm{hgs}})^{\dagger}D_\imath\omicron_{\mathrm{hgs}}-V(\omicron_{\mathrm{hgs}})+\mathcal{L}_{\mathrm{matter}}\Bigr\},
 $$
 
-with $D_\imath\omicron_{\mathrm{hgs}}=(\partial_\imath+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\imath)\omicron_{\mathrm{hgs}}$, $V(\omicron_{\mathrm{hgs}})=-\mu^2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}+\digamma_{\mathrm{qtc}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})^2$ with $\mu^2>0$, and $\mathcal{L}_{\mathrm{matter}}$ the fermion kinetic terms and Yukawa couplings, which the article names and does not expand.
+with $D_\imath\omicron_{\mathrm{hgs}}=(\partial_\imath+ig\tau_aW_{a,\imath}+ig_{\mathrm Y}Y_{\mathrm{hch}}B_\imath)\omicron_{\mathrm{hgs}}$, $V(\omicron_{\mathrm{hgs}})=-\mu^2\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}+\digamma_{\mathrm{qt}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})^2$ with $\mu^2>0$, and $\mathcal{L}_{\mathrm{matter}}$ the fermion kinetic terms and Yukawa couplings, which the article names and does not expand.
 
 One convention is a warning: the corpus carries the $\mathrm{U}(1)$ connection and the $\mathrm{SU}(2)$ group exactly — the compact factor being the unit real quaternions $\mathrm{Spin}(3)=S^3$ — but not the way electroweak theory uses that group, so the group is the algebra's and the representation is imported.
 
@@ -21,7 +21,7 @@ One convention is a warning: the corpus carries the $\mathrm{U}(1)$ connection a
 
 ### 1. One action, two phases, and why the same action has them
 
-The potential's minimum sits at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^2/2\digamma_{\mathrm{qtc}}\equiv v^2/2$ — a circle of minima and not a point. If $\mu^2<0$ the minimum is at $\omicron_{\mathrm{hgs}}=0$ and the ground state is symmetric; if $\mu^2>0$ it is not; the action does not change.
+The potential's minimum sits at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^2/2\digamma_{\mathrm{qt}}\equiv v^2/2$ — a circle of minima and not a point. If $\mu^2<0$ the minimum is at $\omicron_{\mathrm{hgs}}=0$ and the ground state is symmetric; if $\mu^2>0$ it is not; the action does not change.
 
 In the unitary chart, $\omicron_{\mathrm{hgs}}=\frac{1}{\sqrt2}\binom{0}{v+h}$ with $h$ the physical scalar, the gradient term becomes
 
@@ -72,7 +72,7 @@ What it does not reach, and this family does not either: the quantised theory �
 ## Five-Sentence Summary
 
 1. The unbroken action is the $\mathrm{SU}(2)\times\mathrm{U}(1)$ connection action with one complex doublet and its potential, and varying it gives the Yang–Mills and Maxwell equations, the covariant Klein–Gordon equation and four Gauss laws.
-2. The two phases are two positions of the same potential's minimum, and at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^2/2\digamma_{\mathrm{qtc}}=v^2/2$ the gradient term becomes $m_W=gv/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_A=0$.
+2. The two phases are two positions of the same potential's minimum, and at $\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}}=\mu^2/2\digamma_{\mathrm{qt}}=v^2/2$ the gradient term becomes $m_W=gv/2$, $m_Z=\sqrt{g^2+g_{\mathrm Y}^2}\,v/2$ and $m_A=0$.
 3. The mode count is preserved, twelve before and twelve after, because the three Goldstones become the longitudinal polarisations, so the Higgs mechanism is a count rather than a mechanism.
 4. The masses are couplings times one vacuum value, which also fixes $m_W/m_Z=\cos\theta_W$ and the trilinear coupling $2M_W^2hW_+W_-/v$ and forbids treating the masses as independent parameters.
 5. Of the four generators only $Q=T_3+Y$ annihilates the vacuum, so only its current survives, and the article stops at the classical theory — the gap to the Standard Model is quantisation.

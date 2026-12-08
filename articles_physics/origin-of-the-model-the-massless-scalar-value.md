@@ -208,7 +208,7 @@ The answer the other nineteen articles develop has one object at its centre: the
 on the full sixteen. At a background $\Xi=\phi\mathsf U_{\mathrm{dir}}$ it has the leading form
 
 $$
-V_{\mathrm{eff}}(\phi\mathsf U_{\mathrm{dir}})=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\Bigl(\ln\frac{\phi^{2}}{\mu^{2}}+c(\mathsf U_{\mathrm{dir}})\Bigr)\Bigr],
+V_{\mathrm{eff}}(\phi\mathsf U_{\mathrm{dir}})=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\Bigl(\ln\frac{\phi^{2}}{\mu^{2}}+(\mathsf U_{\mathrm{dir}})\Bigr)\Bigr],
 $$
 
 with $f$ the quartic shape and $A$ the coefficient assembled from the scalar Hessian, the massive connections

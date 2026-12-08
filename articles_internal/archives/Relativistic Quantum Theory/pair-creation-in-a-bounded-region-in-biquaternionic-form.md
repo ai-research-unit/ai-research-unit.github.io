@@ -9,7 +9,7 @@ The companion article *The Klein Paradox in Biquaternionic Form* treats the elec
 
 Three statements organise the article.
 
-1. **The threshold is a level crossing, and it is exact.** As the well deepens, the lowest level descends, and at a definite depth it reaches the lower edge of the gap, $E=-mc^2$. That depth is computed in closed form, it exceeds $2mc^2$ by the confinement energy of the standing wave, and it tends to $2mc^2$ as the width grows. The step and the well are therefore one formula read at two ends, and $2mc^2$ is the floor that both approach and neither attains.
+1. **The threshold is a level crossing, and it is exact.** As the well deepens, the lowest level descends, and at a definite depth it reaches the lower edge of the gap, $E=-m$. That depth is computed in closed form, it exceeds $2m$ by the confinement energy of the standing wave, and it tends to $2m$ as the width grows. The step and the well are therefore one formula read at two ends, and $2m$ is the floor that both approach and neither attains.
 
 2. **The criterion is which side of the mass shell the confining term enters.** The electrostatic well shifts the energy, and the temporal coefficient of the wave number, the one whose sign selects the branch, is dragged with it. The Dirac oscillator's non-minimal substitution shifts the spatial part of the gradient instead, and in the product of the two shifted gradients the shift appears as a positive addition. The oscillator's spectrum is gapped for every frequency, no level ever enters the gap, and no pair is ever produced. A static confinement that acts on the spatial side cannot create pairs, however strong it is, which is why a magnetic field creates none; one that acts on the temporal side can, as soon as its strength passes the threshold, which is why an electric field does. The strength of a spatial confinement changes only the spacing of the levels.
 
@@ -17,7 +17,7 @@ Three statements organise the article.
 
 The article derives the matching, the threshold and the two tables of numbers. It does not derive the second-quantized statements: the pair number, the Bogoliubov mixing and the vacuum persistence amplitude are those of *Scalar Pair Creation in Biquaternionic Form*, the operator content of the sea is that of *The Dirac Sea, Hole Theory and Antimatter in Biquaternionic Form*, and the mode count of a cavity is that of *The Vacuum State and the Casimir Effect in Biquaternionic Form*. What the framework supplies is the location of the threshold on the mass shell, and the criterion that separates a confining model which can create pairs from one which cannot.
 
-The conventions are those of the companion articles. The algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with units $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$ and central scalar imaginary $i$; $\mathbb{B}_{\Phi}$ is the anti-Hermitian subspace, the material sector, on which $Q_t=i q'_t$ and $\partial/\partial R_t=-i\,\partial/\partial r'_t$; the gradient is $\tilde\nabla_\Phi=e_t\,\partial/\partial R_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial R_{\imath}$; the Dirac equation is the chiral pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ with $\nu_m=mc$; and the minimal coupling replaces $\tilde\nabla_\Phi$ by $D=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde{A}_{\Phi}$. No array and no column is written below.
+The conventions are those of the companion articles. The algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with units $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$ and central scalar imaginary $i$; $\mathbb{B}_{\Phi}$ is the anti-Hermitian subspace, the material sector, on which $Q_t=i q'_t$ and $\partial/\partial R_t=-i\,\partial/\partial r'_t$; the gradient is $\tilde\nabla_\Phi=e_t\,\partial/\partial R_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial R_{\imath}$; the Dirac equation is the chiral pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ with $\nu_m=m$; and the minimal coupling replaces $\tilde\nabla_\Phi$ by $D=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde{A}_{\Phi}$. No array and no column is written below.
 
 ## The Well and the Gap
 
@@ -36,14 +36,14 @@ $$
 a one-dimensional well of depth $V_0$ and width $L$, constant on each of its three regions and discontinuous at the two walls. The particle moves along $r_x$ and is taken to be in a spin state along the direction of motion, so the reduction of the companion article applies unchanged and the same two-component pair results:
 
 $$
-i\,\frac{1}{2\pi}\,c\,\frac{\partial\tilde{Ξ}_{1}}{\partial r_x}=\bigl(E-V(r_x)+mc^{2}\bigr)\tilde{Ξ}_{2},
+i\,\frac{1}{2\pi}\,\frac{\partial\tilde{Ξ}_{1}}{\partial r_x}=\bigl(E-V(r_x)+m\bigr)\tilde{Ξ}_{2},
 \qquad
-i\,\frac{1}{2\pi}\,c\,\frac{\partial\tilde{Ξ}_{2}}{\partial r_x}=\bigl(E-V(r_x)-mc^{2}\bigr)\tilde{Ξ}_{1},
+i\,\frac{1}{2\pi}\,\frac{\partial\tilde{Ξ}_{2}}{\partial r_x}=\bigl(E-V(r_x)-m\bigr)\tilde{Ξ}_{1},
 $$
 
 with $V(r_x)=ϙ\xi(r_x)$ and $E$ the total energy. The pair is the reduced equation of the parent, and the biquaternion field is recovered from it by the standing dictionary of *The Dirac Equation in Biquaternionic Form*. Nothing below uses a second reduction.
 
-**The three regions and the two spectra.** Outside the well the equation is the free one, and a solution with $\lvert E\rvert<mc^{2}$ is evanescent: it is a bound level, and its energy lies in the **gap**, the open interval $(-mc^{2},mc^{2})$ in which no free state propagates. Above $mc^{2}$ lies the upper continuum, the scattering states of the electron; below $-mc^{2}$ lies the lower continuum, the branch that the companion article calls the antiparticle root. Inside the well, where the potential energy is $-V_0$, the local frequency is measured from $-V_0$ and a state there propagates whenever $\lvert E+V_0\rvert>mc^{2}$.
+**The three regions and the two spectra.** Outside the well the equation is the free one, and a solution with $\lvert E\rvert<m$ is evanescent: it is a bound level, and its energy lies in the **gap**, the open interval $(-m,m)$ in which no free state propagates. Above $m$ lies the upper continuum, the scattering states of the electron; below $-m$ lies the lower continuum, the branch that the companion article calls the antiparticle root. Inside the well, where the potential energy is $-V_0$, the local frequency is measured from $-V_0$ and a state there propagates whenever $\lvert E+V_0\rvert>m$.
 
 **One level to a state.** The problem is one-dimensional and the reduction has already spent the spin state, so each level is counted once. In three dimensions every level carries the spin degeneracy, which doubles the charge count and leaves the threshold untouched; §*The Charged Vacuum* returns to it.
 
@@ -52,15 +52,15 @@ with $V(r_x)=ϙ\xi(r_x)$ and $E$ the total energy. The pair is the reduced equat
 The well is symmetric, so every solution is even or odd. In the well the wave number is
 
 $$
-\nu_{\Phi,\mathrm{w}}=\frac{2\pi \sqrt{(E+V_0)^{2}-m^{2}c^{4}}}{c},
+\nu_{\Phi,\mathrm{w}}=2\pi \sqrt{(E+V_0)^{2}-m^{2}} ,
 \qquad
- \frac{1}{2\pi} c=\frac{1}{2\pi}\,c,
+ \frac{1}{2\pi}=\frac{1}{2\pi},
 $$
 
 the momentum wave number of the parent read at the shifted frequency, and outside the well the solution decays with
 
 $$
-2\pi\nu_{\Phi,\mathrm{ev}}=\frac{2\pi \sqrt{m^{2}c^{4}-E^{2}}}{c},
+2\pi\nu_{\Phi,\mathrm{ev}}=2\pi \sqrt{m^{2}-E^{2}} ,
 $$
 
 which is real in the gap and is the inverse of the decay length. Both are inverse lengths: the first is a wave number and the second a decay constant, and it is the second that vanishes at the threshold.
@@ -68,13 +68,13 @@ which is real in the gap and is the inverse of the decay length. Both are invers
 Take the even solution, $\tilde{Ξ}_{1}=\cos(2\pi\nu_{\Phi,\mathrm{w}}r_x)$ inside and $\tilde{Ξ}_{1}=\exp(-2\pi\nu_{\Phi,\mathrm{ev}} r_x)$ outside. The second line of the pair fixes the other component in each region, and continuity of the ratio $\tilde{Ξ}_{1}/\tilde{Ξ}_{2}$ at the wall $r_x=a=L/2$ gives
 
 $$
-\frac{\nu_{\Phi,\mathrm{ev}}}{E+mc^{2}}=\frac{\nu_{\Phi,\mathrm{w}}\tan\bigl(\nu_{\Phi,\mathrm{w}}a\bigr)}{E+V_0+mc^{2}},
+\frac{\nu_{\Phi,\mathrm{ev}}}{E+m}=\frac{\nu_{\Phi,\mathrm{w}}\tan\bigl(\nu_{\Phi,\mathrm{w}}a\bigr)}{E+V_0+m},
 $$
 
 and the same statement for the odd solution, $\tilde{Ξ}_{1}=\sin(2\pi\nu_{\Phi,\mathrm{w}}r_x)$ inside, gives
 
 $$
-\frac{\nu_{\Phi,\mathrm{ev}}}{E+mc^{2}}=-\frac{\nu_{\Phi,\mathrm{w}}\cot\bigl(\nu_{\Phi,\mathrm{w}}a\bigr)}{E+V_0+mc^{2}}.
+\frac{\nu_{\Phi,\mathrm{ev}}}{E+m}=-\frac{\nu_{\Phi,\mathrm{w}}\cot\bigl(\nu_{\Phi,\mathrm{w}}a\bigr)}{E+V_0+m}.
 $$
 
 The two lines are the whole of the problem. Each is the continuity of one ratio at one wall, the same statement the companion article writes for the transmitted amplitude at a step, with the discontinuity replaced by a wall and the exponential tail kept. No approximation enters: the potential is constant on each region, so the solutions are exact there, and the conditions are transcendental only because the wave number inside depends on the energy that is being solved for.
@@ -83,12 +83,12 @@ The two lines are the whole of the problem. Each is the continuity of one ratio 
 
 ### The condition at the lower edge
 
-Let the energy approach the lower edge of the gap, $E\to-mc^{2}$ from above. The decay constant vanishes there, $\nu_{\Phi,\mathrm{ev}}\to0$, but the factor $E+mc^{2}$ vanishes faster, since
+Let the energy approach the lower edge of the gap, $E\to-m$ from above. The decay constant vanishes there, $\nu_{\Phi,\mathrm{ev}}\to0$, but the factor $E+m$ vanishes faster, since
 
 $$
-\frac{2\pi\nu_{\Phi,\mathrm{ev}}}{E+mc^{2}}=\frac{2\pi}{c}\sqrt{\frac{mc^{2}-E}{mc^{2}+E}}\;\longrightarrow\;\frac{2\pi}{c}\sqrt{\frac{2mc^{2}}{\varepsilon}},
+\frac{2\pi\nu_{\Phi,\mathrm{ev}}}{E+m}=2\pi \sqrt{\frac{m-E}{m+E}}\;\longrightarrow\;2\pi \sqrt{\frac{2m}{\varepsilon}},
 \qquad
-\varepsilon=E+mc^{2},
+\varepsilon=E+m,
 $$
 
 which diverges as $\varepsilon^{-1/2}$. The left side of each matching condition therefore diverges while the right side stays finite, so the tangent in the even condition must diverge and the cotangent in the odd condition must vanish:
@@ -111,33 +111,33 @@ with $n_{\mathrm{w}}$ counting half-wavelengths across the well. Odd $n_{\mathrm
 
 ### The depth
 
-At $E=-mc^{2}$ the wave number inside is fixed by the depth alone,
+At $E=-m$ the wave number inside is fixed by the depth alone,
 
 $$
-\nu_{\Phi,\mathrm{w}}^{2}=\frac{(V_0-mc^{2})^{2}-m^{2}c^{4}}{(\frac{1}{2\pi} c)^{2}},
+\nu_{\Phi,\mathrm{w}}^{2}=\frac{(V_0-m)^{2}-m^{2}}{(\frac{1}{2\pi})^{2}},
 \qquad
-\nu_m^{2}=\frac{(2\pi)^{2} m^{2}c^{2}}{h^{2}},
+\nu_m^{2}=\frac{(2\pi)^{2} m^{2}}{h^{2}},
 $$
 
-so that $2\pi\nu_{\Phi,\mathrm{w}}a=n_{\mathrm{w}}\pi/2$ with $a=L/2$ becomes $(V_0/mc^{2}-1)^{2}=1+(n_{\mathrm{w}}\pi/(2\pi\nu_mL))^{2}$, and the depth follows in closed form:
+so that $2\pi\nu_{\Phi,\mathrm{w}}a=n_{\mathrm{w}}\pi/2$ with $a=L/2$ becomes $(V_0/m-1)^{2}=1+(n_{\mathrm{w}}\pi/(2\pi\nu_mL))^{2}$, and the depth follows in closed form:
 
 $$
-\boxed{\;V_{\mathrm{cr},0}=mc^{2}\left[1+\sqrt{1+\left(\frac{n_{\mathrm{w}}\pi}{2\pi\nu_mL}\right)^{2}}\;\right]\;}
+\boxed{\;V_{\mathrm{cr},0}=m\left[1+\sqrt{1+\left(\frac{n_{\mathrm{w}}\pi}{2\pi\nu_mL}\right)^{2}}\;\right]\;}
 $$
 
-**What the formula says.** Three things. First, the threshold depends on $n_{\mathrm{w}}$ and $L$ only through the ratio $n_{\mathrm{w}}/(\nu_mL)$, so the $n_{\mathrm{w}}$-th level of a well of width $L$ dives at the depth of the first level of a well of width $L/n_{\mathrm{w}}$; the tables below confirm the identity, $2.181010\,mc^{2}$ both ways. Second, the threshold lies above $2mc^{2}$ for every finite width, and the excess is the confinement energy of the standing wave that dives. Expanding the root for large $\nu_mL$,
+**What the formula says.** Three things. First, the threshold depends on $n_{\mathrm{w}}$ and $L$ only through the ratio $n_{\mathrm{w}}/(\nu_mL)$, so the $n_{\mathrm{w}}$-th level of a well of width $L$ dives at the depth of the first level of a well of width $L/n_{\mathrm{w}}$; the tables below confirm the identity, $2.181010\,m$ both ways. Second, the threshold lies above $2m$ for every finite width, and the excess is the confinement energy of the standing wave that dives. Expanding the root for large $\nu_mL$,
 
 $$
-V_{\mathrm{cr},0}-2mc^{2}=mc^{2}\left[\sqrt{1+\left(\frac{n_{\mathrm{w}}\pi}{2\pi\nu_mL}\right)^{2}}-1\right]\simeq\frac{n_{\mathrm{w}}^{2}\pi^{2}h^{2}}{8\pi^{2}mL^{2}},
+V_{\mathrm{cr},0}-2m=m\left[\sqrt{1+\left(\frac{n_{\mathrm{w}}\pi}{2\pi\nu_mL}\right)^{2}}-1\right]\simeq\frac{n_{\mathrm{w}}^{2}\pi^{2}h^{2}}{8\pi^{2}mL^{2}},
 $$
 
-which is the kinetic energy of a particle confined to a region of width $L$. A bounded region therefore needs a deeper potential than a step, and the extra depth is exactly the price of confining the charge to the region; as the region narrows the price rises without bound, so a well much narrower than a Compton wavelength dives only many rest energies deep. Third, as $L\to\infty$ at fixed $n_{\mathrm{w}}$ the threshold tends to $2mc^{2}$ from above, and $2mc^{2}$ is a floor that no finite width attains. The same number is the step's critical height, $V_0>E+mc^{2}$ at $E\to mc^{2}$, and the agreement is in the number only: $2mc^{2}$ is the least potential that brings an edge of one branch onto an edge of the other, and the well reaches it through a bound level at the lower edge of the gap while the step reaches it through a scattering state at the upper edge. What the two faces share is the formula and the floor; what separates them is the width.
+which is the kinetic energy of a particle confined to a region of width $L$. A bounded region therefore needs a deeper potential than a step, and the extra depth is exactly the price of confining the charge to the region; as the region narrows the price rises without bound, so a well much narrower than a Compton wavelength dives only many rest energies deep. Third, as $L\to\infty$ at fixed $n_{\mathrm{w}}$ the threshold tends to $2m$ from above, and $2m$ is a floor that no finite width attains. The same number is the step's critical height, $V_0>E+m$ at $E\to m$, and the agreement is in the number only: $2m$ is the least potential that brings an edge of one branch onto an edge of the other, and the well reaches it through a bound level at the lower edge of the gap while the step reaches it through a scattering state at the upper edge. What the two faces share is the formula and the floor; what separates them is the width.
 
 ### The numbers
 
-The formula was checked against the matching conditions solved numerically, with the wave number inside computed from the energy at each step and the ratio conditions bisected to machine precision. The first table gives the threshold depth in units of $mc^{2}$.
+The formula was checked against the matching conditions solved numerically, with the wave number inside computed from the energy at each step and the ratio conditions bisected to machine precision. The first table gives the threshold depth in units of $m$.
 
-| $\nu_mL$ | $n_{\mathrm{w}}=1$ | $n_{\mathrm{w}}=2$ | $n_{\mathrm{w}}=3$ | $V_{\mathrm{cr},0}(n_{\mathrm{w}}=1)/mc^{2}-2$ | $\pi^{2}/(2(\nu_mL)^{2})$ |
+| $\nu_mL$ | $n_{\mathrm{w}}=1$ | $n_{\mathrm{w}}=2$ | $n_{\mathrm{w}}=3$ | $V_{\mathrm{cr},0}(n_{\mathrm{w}}=1)/m-2$ | $\pi^{2}/(2(\nu_mL)^{2})$ |
 |---|---|---|---|---|---|
 | $5$ | $2.181010$ | $2.605969$ | $3.133789$ | $0.181010$ | $0.197392$ |
 | $10$ | $2.048187$ | $2.181010$ | $2.374141$ | $0.048187$ | $0.049348$ |
@@ -147,9 +147,9 @@ The formula was checked against the matching conditions solved numerically, with
 
 The excess column approaches the leading term of the expansion from below, and the agreement improves as the width grows, as the expansion requires. The degeneracy $V_{\mathrm{cr},0}(n_{\mathrm{w}}=2,\nu_mL=10)=V_{\mathrm{cr},0}(n_{\mathrm{w}}=1,\nu_mL=5)$ holds to all printed digits, which is the scaling remark of the previous subsection.
 
-The second table follows the lowest even level of a well of width $2\pi\nu_mL=10$ as the depth approaches its threshold, $V_{\mathrm{cr},0}=2.048187\,mc^{2}$.
+The second table follows the lowest even level of a well of width $2\pi\nu_mL=10$ as the depth approaches its threshold, $V_{\mathrm{cr},0}=2.048187\,m$.
 
-| $(V_{\mathrm{cr},0}-V_0)/mc^{2}$ | $E/mc^{2}$ | $(E+mc^{2})/mc^{2}$ |
+| $(V_{\mathrm{cr},0}-V_0)/m$ | $E/m$ | $(E+m)/m$ |
 |---|---|---|
 | $0.1$ | $-0.902023$ | $9.798\times10^{-2}$ |
 | $0.03$ | $-0.971095$ | $2.891\times10^{-2}$ |
@@ -158,7 +158,7 @@ The second table follows the lowest even level of a well of width $2\pi\nu_mL=10
 | $0.001$ | $-0.999185$ | $8.149\times10^{-4}$ |
 | $0.0003$ | $-0.999793$ | $2.067\times10^{-4}$ |
 
-The level descends monotonically to the edge and does not jump: at $V_{\mathrm{cr},0}$ the even condition vanishes at $E=-mc^{2}$ to $3\times10^{-10}$, and the three conditions of the threshold hold together — $\nu_{\Phi,\mathrm{ev}}=0$, $\cos(2\pi\nu_{\Phi,\mathrm{w}}a)=0$ to $-5\times10^{-15}$, and $V_0$ at its formula value. Above the threshold no even level remains in the gap: at $V_0=V_{\mathrm{cr},0}+10^{-3}mc^{2}$ the lowest even level in the gap is $E=-0.697067\,mc^{2}$, which is the next state up, and the tracked level has left the gap for the lower continuum. The odd level behaves identically at $n_{\mathrm{w}}=2$, reaching $E=-0.999489\,mc^{2}$ at $V_{\mathrm{cr},0}-10^{-3}mc^{2}$ with $V_{\mathrm{cr},0}=2.181010\,mc^{2}$.
+The level descends monotonically to the edge and does not jump: at $V_{\mathrm{cr},0}$ the even condition vanishes at $E=-m$ to $3\times10^{-10}$, and the three conditions of the threshold hold together — $\nu_{\Phi,\mathrm{ev}}=0$, $\cos(2\pi\nu_{\Phi,\mathrm{w}}a)=0$ to $-5\times10^{-15}$, and $V_0$ at its formula value. Above the threshold no even level remains in the gap: at $V_0=V_{\mathrm{cr},0}+10^{-3}m$ the lowest even level in the gap is $E=-0.697067\,m$, which is the next state up, and the tracked level has left the gap for the lower continuum. The odd level behaves identically at $n_{\mathrm{w}}=2$, reaching $E=-0.999489\,m$ at $V_{\mathrm{cr},0}-10^{-3}m$ with $V_{\mathrm{cr},0}=2.181010\,m$.
 
 **What the crossing means.** Below the threshold the level is a normalizable state of the well, and its energy is a property of the well. At the threshold it is degenerate with the lower continuum; above it there is no normalizable state of that parity in the gap at all. The one-particle equation has not failed: it still has solutions. What has failed is that any of them is normalisable, and that the one which was normalisable is the ground state of one electron. The level has dissolved into the lower continuum, and the failure is the same one the companion article finds at the step. The difference is bookkeeping: at the step the pair leaves as a current and the account is closed at infinity, and here the positron leaves while the electron is held, so the account is closed by the charge of the region.
 
@@ -167,28 +167,28 @@ The level descends monotonically to the edge and does not jump: at $V_{\mathrm{c
 **The threshold inverted.** The preceding subsection fixes the width and finds the depth. Put the fixed quantity on the other side instead: fix the depth and ask how many levels have crossed. The $n_{\mathrm{w}}$-th level dives when $V_0=V_{\mathrm{cr},0}(n_{\mathrm{w}},L)$, and $V_{\mathrm{cr},0}$ increases with $n_{\mathrm{w}}$, so the levels dive one after another as the depth grows, in the order of $n_{\mathrm{w}}$. Inverting the boxed formula, the $n_{\mathrm{w}}$-th level has crossed by depth $V_0$ whenever
 
 $$
-\frac{n_{\mathrm{w}}\pi}{\nu_mL}\le\sqrt{\left(\frac{V_0}{mc^{2}}-1\right)^{2}-1},
+\frac{n_{\mathrm{w}}\pi}{\nu_mL}\le\sqrt{\left(\frac{V_0}{m}-1\right)^{2}-1},
 $$
 
 so the number of levels that have left the gap is
 
 $$
-\boxed{\;N(V_0,L)=\left\lfloor\frac{2\pi\nu_mL}{\pi}\sqrt{\left(\frac{V_0}{mc^{2}}-1\right)^{2}-1}\;\right\rfloor\;}
+\boxed{\;N(V_0,L)=\left\lfloor\frac{2\pi\nu_mL}{\pi}\sqrt{\left(\frac{V_0}{m}-1\right)^{2}-1}\;\right\rfloor\;}
 $$
 
-for $V_0>2mc^{2}$, and $N=0$ otherwise. The floor is a count of half-wavelengths, and it is the same half-wavelength count as in the threshold formula, read as a counting measure rather than as an equation.
+for $V_0>2m$, and $N=0$ otherwise. The floor is a count of half-wavelengths, and it is the same half-wavelength count as in the threshold formula, read as a counting measure rather than as an equation.
 
 **The width that allows a dive.** The count is zero until the root reaches $\pi/(\nu_mL)$, so at a fixed depth the first dive needs a width of at least
 
 $$
-L_{\min}=\frac{\pi c}{2\pi \sqrt{V_0^{2}-2V_0\,mc^{2}}},
+L_{\min}=\frac{\pi}{2\pi \sqrt{V_0^{2}-2V_0\,m}},
 $$
 
-and the $n_{\mathrm{w}}$-th dive comes at $n_{\mathrm{w}}L_{\min}$ exactly. The dive widths are therefore equally spaced. Since the root is bounded by $V_0/mc^{2}-1$, nothing dives at any width unless $V_0>2mc^{2}$: a well shallower than twice the rest energy is Klein-stable however wide it is. The floor is the same $2mc^{2}$ that the step meets as a critical height, and here it appears as a depth below which no width dives.
+and the $n_{\mathrm{w}}$-th dive comes at $n_{\mathrm{w}}L_{\min}$ exactly. The dive widths are therefore equally spaced. Since the root is bounded by $V_0/m-1$, nothing dives at any width unless $V_0>2m$: a well shallower than twice the rest energy is Klein-stable however wide it is. The floor is the same $2m$ that the step meets as a critical height, and here it appears as a depth below which no width dives.
 
-**The count grows with the width, not with the narrowness.** This is worth stating plainly, because the opposite is often assumed. At a fixed depth the count rises as the box widens and falls to zero as it narrows. For $V_0=2.5\,mc^{2}$ the first dive needs $L_{\min}=2.810\,\frac{1}{2\pi} c/mc^{2}$, and the count runs $0,1,3,7$ at $2\pi\nu_mL=2.5,5,10,20$. The reason is the confinement energy, in the direction the reader may not expect: a narrow box raises the kinetic energy of the standing wave and pushes every level *up*, away from the lower edge, so a level needs room before it can sink to $-mc^{2}$. The same quantity $\frac{1}{2\pi} c/L$ that makes a small box relativistic is what keeps its vacuum intact. Smallness of $L$ changes which equation is needed; it does not by itself put a level into the lower continuum.
+**The count grows with the width, not with the narrowness.** This is worth stating plainly, because the opposite is often assumed. At a fixed depth the count rises as the box widens and falls to zero as it narrows. For $V_0=2.5\,m$ the first dive needs $L_{\min}=2.810\,\frac{1}{2\pi}/m$, and the count runs $0,1,3,7$ at $2\pi\nu_mL=2.5,5,10,20$. The reason is the confinement energy, in the direction the reader may not expect: a narrow box raises the kinetic energy of the standing wave and pushes every level *up*, away from the lower edge, so a level needs room before it can sink to $-m$. The same quantity $\frac{1}{2\pi}/L$ that makes a small box relativistic is what keeps its vacuum intact. Smallness of $L$ changes which equation is needed; it does not by itself put a level into the lower continuum.
 
-**The check.** The count was verified without using the closed form, by asking which level survives. If $N$ levels have crossed, the lowest level still in the gap is the $(N+1)$-th, so its wavelength inside the well must satisfy $\nu_{\Phi,\mathrm{w}}a$ just below $(N+1)\pi/2$. The levels were located numerically at $V_0=2.5\,mc^{2}$ and the surviving lowest one measured:
+**The check.** The count was verified without using the closed form, by asking which level survives. If $N$ levels have crossed, the lowest level still in the gap is the $(N+1)$-th, so its wavelength inside the well must satisfy $\nu_{\Phi,\mathrm{w}}a$ just below $(N+1)\pi/2$. The levels were located numerically at $V_0=2.5\,m$ and the surviving lowest one measured:
 
 | $\nu_mL$ | $N$ from the formula | $\nu_{\Phi,\mathrm{w}}a$ of the lowest surviving level | $(N+1)\pi/2$ |
 |---|---|---|---|
@@ -199,7 +199,7 @@ and the $n_{\mathrm{w}}$-th dive comes at $n_{\mathrm{w}}L_{\min}$ exactly. The 
 | $10.00$ | $3$ | $6.1800$ | $6.2832$ |
 | $20.00$ | $7$ | $12.4582$ | $12.5664$ |
 
-Each measured value lies just below the predicted multiple of $\pi/2$, as it must, since the level that crossed is the one that sat exactly on it. The formula is also confirmed at the boundary: at $V_0=2.01\,mc^{2}$ no level crosses at $2\pi\nu_mL=10$ and one crosses at $2\pi\nu_mL=30$, which is $N=0$ and $N=1$ from the count.
+Each measured value lies just below the predicted multiple of $\pi/2$, as it must, since the level that crossed is the one that sat exactly on it. The formula is also confirmed at the boundary: at $V_0=2.01\,m$ no level crosses at $2\pi\nu_mL=10$ and one crosses at $2\pi\nu_mL=30$, which is $N=0$ and $N=1$ from the count.
 
 **What the wall's type does, and what its rigidity does not.** An infinitely deep *vector* wall would send $N\to\infty$ at every width, since the root in the count grows without bound; an infinitely deep well is overcritical at any $L$. Rigidity therefore does not protect the vacuum. What protects it is the *kind* of wall: a scalar step raises the local rest energy and shifts no frequency, so it never dives, at any depth or width. The dichotomy of §*The three confinements* holds at every depth, and the count is the quantitative form of the unstable side.
 
@@ -216,7 +216,7 @@ $$
 \qquad\Longleftrightarrow\qquad
 \nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2},
 \qquad
-\nu_t^{\prime}=\frac{E}{c},
+\nu_t^{\prime}=E ,
 \qquad
 \nu_{\Phi}=p,
 $$
@@ -226,7 +226,7 @@ the temporal coefficient on the left and the spatial part on the right. The elec
 $$
 E\;\longmapsto\;E-ϙ\xi,
 \qquad\text{hence}\qquad
-\nu_t^{\prime}=\frac{E}{c}\;\longmapsto\;\frac{(E-ϙ\xi)}{c},
+\nu_t^{\prime}=E \;\longmapsto\;(E-ϙ\xi) ,
 $$
 
 a shift of the left side of the mass shell by a central scalar. The companion article writes the same shift as an exchange $\omega\mapsto\omega-2\pi ϙ\,\xi$ of its frequency, and the two are the same statement with the energy and the frequency interchanged. A shift there moves the state along the two-rooted shell and can carry it past the point where the sign of $\nu_t^{\prime}$ is reversed; the companion article computes that reversal at the step, and this article computes it at the wall. The threshold of a bounded region is the same shift read on a bound level: the level is the value of $\nu_t^{\prime}$ at which the state fits the well and decays outside, and the shift drags that value down to $-\nu_m$.
@@ -236,7 +236,7 @@ a shift of the left side of the mass shell by a central scalar. The companion ar
 The Dirac oscillator's substitution is a shift of the other side. Its non-minimal term replaces $\vec p$ by $\vec p-im\omega\beta\vec r$, so it acts on the spatial part of the gradient and on nothing else, and the shifted gradients are the plain gradient shifted by a vector,
 
 $$
-\vec\nabla_\Phi\pm\frac{2\pi\omega\nu_m}{c}\,\vec r .
+\vec\nabla_\Phi\pm2\pi\omega\nu_m \,\vec r .
 $$
 
 Multiplying the two shifts, as the companion article on the oscillator does, the cross terms reduce to a central commutator and a spin–orbit term, and the confining term that survives in the identity is a positive addition, $+m^{2}\omega^{2}r^{2}$:
@@ -244,10 +244,10 @@ Multiplying the two shifts, as the companion article on the oscillator does, the
 $$
 \mathcal Q_{+}\mathcal Q_{-}=\vec p^{\,2}+m^{2}\omega^{2}\vec r^{\,2}-3\,\frac{1}{2\pi}\,m\,\omega-2m\omega\sum_{\imath\in\{x,y,z\}} L_{\mathrm{orb},k}\,i\vec e_{\imath} ,
 \qquad
-E^{2}=m^{2}c^{4}+c^{2}\,\mathcal Q_{+}\mathcal Q_{-}.
+E^{2}=m^{2}+\,\mathcal Q_{+}\mathcal Q_{-}.
 $$
 
-The right-hand side is bounded below by zero, and its lowest eigenvalue is zero, attained on the aligned states with $n_r=0$. Hence $E^{2}\ge m^{2}c^{4}$ for every level and every frequency: the positive branch begins at $mc^{2}$, the negative branch ends at $-mc^{2}$, and the gap is empty for every value of $\omega$. The spectrum quoted by that article, $E^{2}=m^{2}c^{4}+4\,\frac{1}{2\pi}\,m\,c^{2}\,\omega\,n_r$ on the aligned branch, says the same thing in one line, and it says it for all $n_r$ at once.
+The right-hand side is bounded below by zero, and its lowest eigenvalue is zero, attained on the aligned states with $n_r=0$. Hence $E^{2}\ge m^{2}$ for every level and every frequency: the positive branch begins at $m$, the negative branch ends at $-m$, and the gap is empty for every value of $\omega$. The spectrum quoted by that article, $E^{2}=m^{2}+4\,\frac{1}{2\pi}\,m\,\omega\,n_r$ on the aligned branch, says the same thing in one line, and it says it for all $n_r$ at once.
 
 **The criterion.** The two confinements differ in which side of the mass shell they act on, and that, and not their strength, decides whether the model can create pairs. A term that shifts $\nu_t^{\prime}$ moves the level along the shell and across the gap; a term that adds to $\nu_{\Phi}^{2}$ raises the right side and pushes every level away from the gap. The oscillator's substitution adds $+m^{2}\omega^{2}r^{2}$, which is positive whenever the oscillator frequency is, however small it is, so its confinement is Klein-stable at every frequency; the electrostatic well subtracts from $\nu_t^{\prime}$, which is indefinite in sign, so its confinement is Klein-unstable at every width once the depth passes the threshold. Neither statement is a numerical accident: both follow from where the term sits in $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$.
 
@@ -259,7 +259,7 @@ Three models of confinement now have a place in the corpus, and the table sets t
 |---|---|---|---|---|
 | electrostatic well, depth $V_0$, width $L$ | energy, $E\mapsto E-ϙ\xi$, so the temporal coefficient | shifted | descend; cross at $V_{\mathrm{cr},0}$ | created above the threshold |
 | step in the mass (scalar confinement) | mass term, chirality-off-diagonal | local rest energy raised | transmitted wave evanescent, reflection total; no threshold crossing | none; no threshold |
-| Dirac oscillator, frequency $\omega$ | spatial part, $+m^{2}\omega^{2}r^{2}$ | unshifted | $E^{2}\ge m^{2}c^{4}$ at every frequency; no level in the gap | none; no threshold |
+| Dirac oscillator, frequency $\omega$ | spatial part, $+m^{2}\omega^{2}r^{2}$ | unshifted | $E^{2}\ge m^{2}$ at every frequency; no level in the gap | none; no threshold |
 
 The mass step is the bag-model mechanism of Bardeen, Chanowitz, Drell, Weinstein and Yan, which §*The converse step* of the companion article records: a scalar step shifts no frequency, so it has no Klein threshold. The oscillator is the third case, and the framework reads it as the second kind of stability. Two confinements are therefore stable and one is not, and the reading is uniform: the two stable ones act off the temporal coefficient, and the unstable one acts on it. The dichotomy is stated in the corpus for the step and the mass; this article extends it to a bounded region and to the oscillator, where the stable side is the side that is taken.
 
@@ -277,7 +277,7 @@ The mass step is the bag-model mechanism of Bardeen, Chanowitz, Drell, Weinstein
 
 ## What Is Standard and What Is Open
 
-**Standard, and imported.** The two-component reduction of the Dirac equation at a constant potential; the matching of the two components at a discontinuity; the transcendental conditions and their half-wavelength limit at the bottom of the gap; the threshold depth and its $2mc^{2}$ limit; the count of crossed levels as a function of depth and width, which is elementary once the threshold is known and is a rearrangement rather than a new result; the identification of the crossed level with a charged vacuum; the critical charge number of the Coulomb problem. None of this is re-derived here, and none of it depends on the biquaternion structure beyond the kinematical conventions. The tables were computed here from the matching conditions, and the closed form agrees with them to the printed digits.
+**Standard, and imported.** The two-component reduction of the Dirac equation at a constant potential; the matching of the two components at a discontinuity; the transcendental conditions and their half-wavelength limit at the bottom of the gap; the threshold depth and its $2m$ limit; the count of crossed levels as a function of depth and width, which is elementary once the threshold is known and is a rearrangement rather than a new result; the identification of the crossed level with a charged vacuum; the critical charge number of the Coulomb problem. None of this is re-derived here, and none of it depends on the biquaternion structure beyond the kinematical conventions. The tables were computed here from the matching conditions, and the closed form agrees with them to the printed digits.
 
 **Open in the biquaternion framework.**
 
@@ -289,17 +289,17 @@ The mass step is the bag-model mechanism of Bardeen, Chanowitz, Drell, Weinstein
 
 ## Summary
 
-A well of depth $V_0$ and width $L$ in the electrostatic potential is the Klein step with a finite region. The reduced Dirac pair is matched at the two walls, and the even and odd conditions are $\frac{\nu_{\Phi,\mathrm{ev}}}{E+mc^{2}}=\frac{\nu_{\Phi,\mathrm{w}}\tan(\nu_{\Phi,\mathrm{w}}a)}{E+V_0+mc^{2}}$ and $\frac{\nu_{\Phi,\mathrm{ev}}}{E+mc^{2}}=-\frac{\nu_{\Phi,\mathrm{w}}\cot(\nu_{\Phi,\mathrm{w}}a)}{E+V_0+mc^{2}}$, with $2\pi\nu_{\Phi,\mathrm{w}}=\frac{2\pi \sqrt{(E+V_0)^{2}-m^{2}c^{4}}}{c}$ and $2\pi\nu_{\Phi,\mathrm{ev}}=\frac{2\pi \sqrt{m^{2}c^{4}-E^{2}}}{c}$.
+A well of depth $V_0$ and width $L$ in the electrostatic potential is the Klein step with a finite region. The reduced Dirac pair is matched at the two walls, and the even and odd conditions are $\frac{\nu_{\Phi,\mathrm{ev}}}{E+m}=\frac{\nu_{\Phi,\mathrm{w}}\tan(\nu_{\Phi,\mathrm{w}}a)}{E+V_0+m}$ and $\frac{\nu_{\Phi,\mathrm{ev}}}{E+m}=-\frac{\nu_{\Phi,\mathrm{w}}\cot(\nu_{\Phi,\mathrm{w}}a)}{E+V_0+m}$, with $2\pi\nu_{\Phi,\mathrm{w}}=2\pi \sqrt{(E+V_0)^{2}-m^{2}} $ and $2\pi\nu_{\Phi,\mathrm{ev}}=2\pi \sqrt{m^{2}-E^{2}} $.
 
 At the lower edge of the gap the left side diverges and the conditions reduce to $\cos(2\pi\nu_{\Phi,\mathrm{w}}a)=0$ and $\sin(2\pi\nu_{\Phi,\mathrm{w}}a)=0$, that is $2\pi\nu_{\Phi,\mathrm{w}}a=n_{\mathrm{w}}\pi/2$, and the threshold depth is
 
 $$
-V_{\mathrm{cr},0}=mc^{2}\left[1+\sqrt{1+\left(\frac{n_{\mathrm{w}}\pi}{2\pi\nu_mL}\right)^{2}}\;\right],
+V_{\mathrm{cr},0}=m\left[1+\sqrt{1+\left(\frac{n_{\mathrm{w}}\pi}{2\pi\nu_mL}\right)^{2}}\;\right],
 $$
 
-which exceeds $2mc^{2}$ by the confinement energy $\frac{n_{\mathrm{w}}^{2}\pi^{2}h^{2}}{8\pi^{2}mL^{2}}$ at leading order and tends to the floor $2mc^{2}$ as $L\to\infty$, the floor being the value that the step attains as its critical height and that no finite width reaches. Inverting the formula at fixed depth counts the levels that have crossed, $N(V_0,L)=\lfloor (2\pi\nu_mL/\pi)\sqrt{(V_0/mc^{2}-1)^{2}-1}\rfloor$ for $V_0>2mc^{2}$ and zero otherwise, with the dives equally spaced in width at multiples of $L_{\min}=\pi \frac{1}{2\pi} c/\sqrt{V_0^{2}-2V_0\,mc^{2}}$. The count rises with the width and vanishes as the box narrows, so a small box protects the vacuum rather than emptying it, and the region carries $Q=-eN$. The closed form was checked against the matched conditions: the level descends to $E=-mc^{2}$ without a jump, the threshold condition holds to $3\times10^{-10}$ there, and above it no level of that parity remains in the gap. For $2\pi\nu_mL=10$ the threshold is $2.048187\,mc^{2}$; for $2\pi\nu_mL=40$ it is $2.003080\,mc^{2}$; the scaling in $n_{\mathrm{w}}/(\nu_mL)$ is exact.
+which exceeds $2m$ by the confinement energy $\frac{n_{\mathrm{w}}^{2}\pi^{2}h^{2}}{8\pi^{2}mL^{2}}$ at leading order and tends to the floor $2m$ as $L\to\infty$, the floor being the value that the step attains as its critical height and that no finite width reaches. Inverting the formula at fixed depth counts the levels that have crossed, $N(V_0,L)=\lfloor (2\pi\nu_mL/\pi)\sqrt{(V_0/m-1)^{2}-1}\rfloor$ for $V_0>2m$ and zero otherwise, with the dives equally spaced in width at multiples of $L_{\min}=\pi \frac{1}{2\pi}/\sqrt{V_0^{2}-2V_0\,m}$. The count rises with the width and vanishes as the box narrows, so a small box protects the vacuum rather than emptying it, and the region carries $Q=-eN$. The closed form was checked against the matched conditions: the level descends to $E=-m$ without a jump, the threshold condition holds to $3\times10^{-10}$ there, and above it no level of that parity remains in the gap. For $2\pi\nu_mL=10$ the threshold is $2.048187\,m$; for $2\pi\nu_mL=40$ it is $2.003080\,m$; the scaling in $n_{\mathrm{w}}/(\nu_mL)$ is exact.
 
-The criterion that separates this model from a stable confining model is which side of the mass shell the confining term enters. The electrostatic well shifts the energy, $E\mapsto E-ϙ\xi$, so that the temporal coefficient $\nu_t^{\prime}$ is the one whose sign is dragged, and the sign of $\nu_t^{\prime}$ is what selects the branch. The Dirac oscillator's non-minimal term shifts the spatial part instead, and its product adds $+m^{2}\omega^{2}r^{2}$, so that $E^{2}=m^{2}c^{4}+c^{2}\mathcal Q_{+}\mathcal Q_{-}$ with $\mathcal Q_{+}\mathcal Q_{-}\ge0$ and the spectrum is gapped for every frequency. A static spatial confinement cannot create pairs, which is why a magnetic field creates none; a temporal one can, given the depth. The mass step is the third case, stable for the same reason as the oscillator, and the three are tabulated above.
+The criterion that separates this model from a stable confining model is which side of the mass shell the confining term enters. The electrostatic well shifts the energy, $E\mapsto E-ϙ\xi$, so that the temporal coefficient $\nu_t^{\prime}$ is the one whose sign is dragged, and the sign of $\nu_t^{\prime}$ is what selects the branch. The Dirac oscillator's non-minimal term shifts the spatial part instead, and its product adds $+m^{2}\omega^{2}r^{2}$, so that $E^{2}=m^{2}+\mathcal Q_{+}\mathcal Q_{-}$ with $\mathcal Q_{+}\mathcal Q_{-}\ge0$ and the spectrum is gapped for every frequency. A static spatial confinement cannot create pairs, which is why a magnetic field creates none; a temporal one can, given the depth. The mass step is the third case, stable for the same reason as the oscillator, and the three are tabulated above.
 
 In a step the created pair leaves as a current and no level holds the imbalance. In a bounded region the imbalance sits in one level: the crossed level is occupied in the state of least energy, the hole is emitted as a positron, and the region is left with a field charge $-e$ per crossed level, $-2e$ with spin. The counting is the standard overcritical bookkeeping and is imported; the algebra supplies the level, the gap and the crossing, and the sector of the current, and nothing about occupation.
 
@@ -314,16 +314,16 @@ In a step the created pair leaves as a current and no level holds the imbalance.
 | $\tilde{Ξ}_{1}$, $\tilde{Ξ}_{2}$ | The two components of the reduced spinor |
 | $V_0$, $L$, $a=L/2$ | Well depth, width, and half-width |
 | $ϙ\xi(r_x)=-V_0$ inside the well | Electrostatic potential energy |
-| $E$, $mc^{2}$, $(-mc^{2},mc^{2})$ | Total energy, rest energy, and the gap |
-| $2\pi\nu_{\Phi,\mathrm{w}}=\frac{2\pi \sqrt{(E+V_0)^{2}-m^{2}c^{4}}}{c}$ | Wave number inside the well |
-| $2\pi\nu_{\Phi,\mathrm{ev}}=\frac{2\pi \sqrt{m^{2}c^{4}-E^{2}}}{c}$ | Decay constant outside the well; $1/\nu_{\Phi,\mathrm{ev}}$ the decay length |
+| $E$, $m$, $(-m,m)$ | Total energy, rest energy, and the gap |
+| $2\pi\nu_{\Phi,\mathrm{w}}=2\pi \sqrt{(E+V_0)^{2}-m^{2}} $ | Wave number inside the well |
+| $2\pi\nu_{\Phi,\mathrm{ev}}=2\pi \sqrt{m^{2}-E^{2}} $ | Decay constant outside the well; $1/\nu_{\Phi,\mathrm{ev}}$ the decay length |
 | $n_{\mathrm{w}}=1,2,3,\dots$ | Half-wavelengths across the well; odd is the even solution |
-| $V_{\mathrm{cr},0}=mc^{2}[1+\sqrt{1+(n_{\mathrm{w}}\pi/(2\pi\nu_mL))^{2}}]$ | Threshold depth of the $n_{\mathrm{w}}$-th level |
-| $N(V_0,L)=\lfloor\frac{2\pi\nu_mL}{\pi}\sqrt{(V_0/mc^{2}-1)^{2}-1}\rfloor$ | Number of levels that have crossed into the lower continuum; zero for $V_0\le2mc^{2}$ |
-| $L_{\min}=\frac{\pi c}{2\pi \sqrt{V_0^{2}-2V_0\,mc^{2}}}$ | Least width at which one level dives at fixed depth; the $n_{\mathrm{w}}$-th dive is at $n_{\mathrm{w}}L_{\min}$ |
+| $V_{\mathrm{cr},0}=m[1+\sqrt{1+(n_{\mathrm{w}}\pi/(2\pi\nu_mL))^{2}}]$ | Threshold depth of the $n_{\mathrm{w}}$-th level |
+| $N(V_0,L)=\lfloor\frac{2\pi\nu_mL}{\pi}\sqrt{(V_0/m-1)^{2}-1}\rfloor$ | Number of levels that have crossed into the lower continuum; zero for $V_0\le2m$ |
+| $L_{\min}=\frac{\pi}{2\pi \sqrt{V_0^{2}-2V_0\,m}}$ | Least width at which one level dives at fixed depth; the $n_{\mathrm{w}}$-th dive is at $n_{\mathrm{w}}L_{\min}$ |
 | $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2}$ | Mass shell, split into its two sides |
-| $\nu_t^{\prime}=\frac{E}{c}$, $\nu_{\Phi}=p$ | Temporal coefficient and momentum wave number |
-| $\vec\nabla_\Phi\pm\frac{2\pi\omega\nu_m}{c}\vec r$ | The two non-minimal shifts of the oscillator, written out |
+| $\nu_t^{\prime}=E $, $\nu_{\Phi}=p$ | Temporal coefficient and momentum wave number |
+| $\vec\nabla_\Phi\pm2\pi\omega\nu_m \vec r$ | The two non-minimal shifts of the oscillator, written out |
 | $\mathcal Q_{+}\mathcal Q_{-}\ge0$ | Oscillator identity: the gap is empty at every frequency |
 | $\omega$ | Oscillator frequency, a real scalar; the pseudoscalar $\omega=-\vec e_z$ of the algebra is not used here |
 | $\beta$ | The frame action of the oscillator, a right action equal to $\pm1$ on the two frame parts |

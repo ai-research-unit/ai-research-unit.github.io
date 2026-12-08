@@ -63,7 +63,7 @@ G_n(x_1,\ldots,x_n)=\Big(-i\frac{1}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,
 $$
 which is [The Generating Functional](the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html)'s definition. **The equality of the two is the content of the functional-integral representation**, and the corpus does not derive it: it is the standard equivalence of the operator and the sum-over-histories formulations, transcribed. What the corpus does contribute is the statement that both sides live on the same module, so the equality is an equality of module-valued sections and not of scalar functions.
 
-**The ordering is the contour's.** $T$ is not defined by the algebra. It is defined by an ordering along a direction of the material time, and the direction carries the $i\epsilon$: the deformed mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}c^{4}-i\epsilon$ places the deformation along the $i r'_t$ axis of $\mathbb{B}_{\Phi}$, and it is that placement which makes the ordered product a distribution rather than a formal symbol. **The algebra supplies the complex plane and the axis; it does not supply the orientation**, which is the finding of [The Feynman Propagator](the-feynman-propagator-in-biquaternionic-form.html) and of [The S-Matrix](the-s-matrix-in-biquaternionic-form.html) and is inherited here without change. Three orderings differ only in their boundary conditions — Feynman, retarded, advanced — and no algebraic property of $\mathbb{B}$ selects among them.
+**The ordering is the contour's.** $T$ is not defined by the algebra. It is defined by an ordering along a direction of the material time, and the direction carries the $i\epsilon$: the deformed mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon$ places the deformation along the $i r'_t$ axis of $\mathbb{B}_{\Phi}$, and it is that placement which makes the ordered product a distribution rather than a formal symbol. **The algebra supplies the complex plane and the axis; it does not supply the orientation**, which is the finding of [The Feynman Propagator](the-feynman-propagator-in-biquaternionic-form.html) and of [The S-Matrix](the-s-matrix-in-biquaternionic-form.html) and is inherited here without change. Three orderings differ only in their boundary conditions — Feynman, retarded, advanced — and no algebraic property of $\mathbb{B}$ selects among them.
 
 **The sign for odd factors.** The exchange of two odd factors multiplies the ordered product by the parity sign, and the parity sign is a scalar by the grading. The corpus records that the graded *Koszul* sign of the general theory is not the sign it uses — [The Superalgebra Reading and the Odd Extension](the-superalgebra-reading-and-the-odd-extension-in-biquaternionic-form.html) says so — and the time-ordering sign is imported with the canonical quantisation rather than derived from the algebra. The article states the import because a reader who expects the algebra to produce the fermionic minus sign will not find it, and the absence is a stated limit and not an oversight.
 
@@ -73,7 +73,7 @@ which is [The Generating Functional](the-generating-functional-the-source-the-va
 
 **The identification.** At $\tilde J_{\Phi}=0$ the second derivative of $\log Z$ is the inverse of the quadratic part, so
 $$
-G_2(x,y)=\frac{\delta^{2}W}{\delta\tilde J_{\Phi}(x)\,\delta\tilde J_{\Phi}(y)}\Bigg|_{\tilde J_{\Phi}=0}=W_{\mathrm{kinetic}}^{-1}(x,y),
+G_2(x,y)=\frac{\delta^{2}W}{\delta\tilde J_{\Phi}(x)\,\delta\tilde J_{\Phi}(y)}\Bigg|_{\tilde J_{\Phi}=0}=W_{\mathrm{kineti}}^{-1}(x,y),
 $$
 which is the propagator. The identification is exact for the free theory and trivial at this rung, because there is nothing between the second derivative and the inverse. It stops being trivial at the first interaction, where $G_2$ is the *full* propagator — the free one with the self-energy inserted to all orders — and the inverse of the quadratic part is only its first term. **The article states both**: $G_2$ is the propagator, and after the first interaction it is the dressed propagator and not the free one.
 
@@ -95,7 +95,7 @@ symmetric, with eigenvalues $2.13018$, $1.39023$, $0.979593$ — all positive, w
 $$
 G_n(x_1,\ldots,x_n)\in\tilde\Xi^{\otimes n},
 $$
-because each source-derivative brings down one module element and the derivatives do not commute with the module structure. For the central scalar column, whose module has eight real dimensions, $G_n$ has $8^{n}$ real components at each $n$-tuple of points; the scalar part, $\mathrm{Sc}\,G_n$, is the number a detector's formula uses, and the other components are the ones that carry the algebra's content.
+because each source-derivative brings down one module element and the derivatives do not commute with the module structure. For the central scalar column, whose module has eight real dimensions, $G_n$ has $8^{n}$ real components at each $n$-tuple of points; the scalar part, $\mathrm{S}\,G_n$, is the number a detector's formula uses, and the other components are the ones that carry the algebra's content.
 
 **The sector split of the two-point.** For a central kinetic operator the propagator is block-diagonal in the sectors,
 $$
@@ -152,7 +152,7 @@ The one-point function vanishes at the expansion point for two reasons that are 
 | $T\{\cdot\}$ | time ordering along the material time, with the $i\epsilon$ on the $i r'_t$ axis |
 | $G_2$ | the propagator at zero source; the dressed propagator otherwise |
 | $\tilde\Xi_{\mathrm{cl}}$ | the one-point function in the presence of the source |
-| $\mathrm{Sc}$ | the scalar part, the component a detector's formula uses |
+| $\mathrm{S}$ | the scalar part, the component a detector's formula uses |
 
 ## Further Reading
 

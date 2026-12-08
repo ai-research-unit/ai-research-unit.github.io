@@ -43,11 +43,11 @@ $$
 
 $\Xi$ has sixteen real components; the projector removes the trace and keeps fifteen. Row $10$ couples the pair to those fifteen and not to the trace.
 
-**The trace direction is fermion-blind.** A shift $\Xi\to\Xi+c\mathbb 1$ leaves row $10$ unchanged. The trace direction still has a kinetic term, a mass and quartic interactions. It has no Yukawa coupling at all, at any $y$.
+**The trace direction is fermion-blind.** A shift $\Xi\to\Xi+\mathbb 1$ leaves row $10$ unchanged. The trace direction still has a kinetic term, a mass and quartic interactions. It has no Yukawa coupling at all, at any $y$.
 
 ### 4. The unchanged sectors
 
-- **Gauge.** Curvature with $f_{abc}$, both covariant derivatives, eighty brackets, five connection-carrying interaction types, ghosts, anomaly cancellation.
+- **Gauge.** Curvature with $f_{ab}$, both covariant derivatives, eighty brackets, five connection-carrying interaction types, ghosts, anomaly cancellation.
 - **Potential.** Two masses and four quartics; the fifteen traceless modes have mass $\mu_{\Xi}$, the trace mode $\mu_{\Xi}+4\mu_{s}$ after canonical normalisation.
 - **Auxiliary.** The fixing with $\zeta$ and the ghosts, because fifteen connections need a slice; $\theta_{4}$ multiplies a total derivative and no row.
 

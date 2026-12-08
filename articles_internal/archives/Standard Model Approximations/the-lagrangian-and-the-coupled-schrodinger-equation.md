@@ -11,11 +11,11 @@
 
 $$
 S=\int dt'\,d^{3}x\;\mathrm{Sc}\Big[\frac{i h}{4\pi}\big(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\big)
--\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
+-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
 +ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi^{*}\tilde\Xi\Big],
 $$
 
-with $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$. It is the free action with two replacements: every spatial derivative becomes the covariant one, and one term in the potential is added. That is the whole of the coupling in the action, and it is the same one rule that the element-form companion states for the equation.
+with $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$. It is the free action with two replacements: every spatial derivative becomes the covariant one, and one term in the potential is added. That is the whole of the coupling in the action, and it is the same one rule that the element-form companion states for the equation.
 
 **Three findings.**
 
@@ -29,7 +29,7 @@ with $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ and $\tilde A_\Phi=i(\omi
 
 ## Conventions
 
-**The conventions are restated here so that every sign below is checkable from this page alone.** The algebra, the two sectors, the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$, the two settings and the letters are the free variational companion's, with one addition: the connection $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$, the coupling $ϙ$, and the covariant derivative $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$. The charge $ϙ$ is minus the electric charge of the older convention, so the mechanical momentum is $\vec\pi=-i \frac{1}{2\pi}\nabla-q\vec A$ and the potential energy is $-ϙ\omicron_{\mathrm{pot}}$. Time is $t'$ and $r'_t=c\,t'$ is the parent's material length.
+**The conventions are restated here so that every sign below is checkable from this page alone.** The algebra, the two sectors, the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$, the two settings and the letters are the free variational companion's, with one addition: the connection $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$, the coupling $ϙ$, and the covariant derivative $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$. The charge $ϙ$ is minus the electric charge of the older convention, so the mechanical momentum is $\vec\pi=-i \frac{1}{2\pi}\nabla-q\vec A$ and the potential energy is $-ϙ\omicron_{\mathrm{pot}}$. Time is $t'$ and $r'_t=t'$ is the parent's material length.
 
 ## The Action in Element Form, Coupled
 
@@ -58,8 +58,8 @@ a sum of four moduli. This is the one place where the coupling changes the actio
 **The two writings of the kinetic term.** The action's gradient term can be written as a modulus or as an operator sandwich,
 
 $$
--\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
-=\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}^{2}\tilde\Xi\big)+\partial_{\imath}\,\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}\tilde\Xi\big),
+-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
+=\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}^{2}\tilde\Xi\big)+\partial_{\imath}\,\mathrm{Sc}\big(\tilde\Xi^{*}D_{\imath}\tilde\Xi\big),
 $$
 
 because $D_{\imath}^{\dagger}=-D_{\imath}$. The two differ by a total divergence, so they give the same variation and the same equation, and the article uses the modulus form because it is manifestly positive and the operator form because it makes the variation one line.
@@ -79,7 +79,7 @@ and it is conserved because $\tilde H_{\mathrm{gco},\Psi}$ commutes with itself:
 **The operator setting.** The energy density is
 
 $$
-e=\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\mathrm{Sc}\big((D_{\imath}\tilde\Xi)^{*}(D_{\imath}\tilde\Xi)\big)-ϙ\omicron_{\mathrm{pot}}\,n,
+e=\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\mathrm{Sc}\big((D_{\imath}\tilde\Xi)^{*}(D_{\imath}\tilde\Xi)\big)-ϙ\omicron_{\mathrm{pot}}\,n,
 $$
 
 which is the free article's density with the covariant gradient and the potential energy. Its spatial integral is the expectation of $H_{\mathrm{gco}}$ on solutions, up to a boundary term, and **it is conserved for a time-independent connection**: the potential's contribution to the time derivative is exactly the work the field does against the potential, and the two cancel in the integral.
@@ -94,7 +94,7 @@ which is the free article's density with the covariant gradient and the potentia
 
 $$
 \frac{\delta S}{\delta\tilde\Xi^{*}}
-=i \frac{1}{2\pi}\,\partial_{t'}\tilde\Xi+\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}} D_{\imath}^{2}\tilde\Xi+ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi
+=i \frac{1}{2\pi}\,\partial_{t'}\tilde\Xi+\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}} D_{\imath}^{2}\tilde\Xi+ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi
 =\;i \frac{1}{2\pi}\,\partial_{t'}\tilde\Xi-\frac{1}{2m}\sum_{\imath\in\{x,y,z\}}\big(-i \frac{1}{2\pi} D_{\imath}\big)^{2}\tilde\Xi+ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi .
 $$
 
@@ -180,7 +180,7 @@ and the temporal component is the density $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)
 
 $$
 -\frac{\partial L}{\partial A_{\imath}}
-=\frac{c}{8\pi^{2}\nu_m}\cdot 2\,\mathrm{Re}\sum_{\imath}2\pi iϙ\,\overline{\big(D_{\imath}\tilde\Xi\big)_{\imath}}\,\tilde\Xi_{\imath}
+=\frac{1}{8\pi^{2}\nu_m}\cdot 2\,\mathrm{Re}\sum_{\imath}2\pi iϙ\,\overline{\big(D_{\imath}\tilde\Xi\big)_{\imath}}\,\tilde\Xi_{\imath}
 =-\frac{ϙ}{2\pi m}\,\mathrm{Im}\,\mathrm{Sc}\big((D_{\imath}\tilde\Xi)^{*}\tilde\Xi\big)
 =ϙ\,j_{\imath},
 $$
@@ -209,7 +209,7 @@ The coupled action is
 
 $$
 S=\int dt'\,d^{3}x\;\mathrm{Sc}\Big[\frac{i h}{4\pi}\big(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\big)
--\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
+-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
 +ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi^{*}\tilde\Xi\Big],
 $$
 
@@ -238,10 +238,10 @@ The energy is $E=\mathrm{Sc}(\tilde\Xi^{*}\tilde H_{\rm gco,\Psi}\tilde\Xi)$ in 
 | $i$ | Central scalar imaginary |
 | $*$, $\natural$ | Hermitian conjugation, quaternion conjugation |
 | $\mathrm{Sc}$ | Scalar part |
-| $t'$, $r'_t=c\,t'$ | Time variable, parental material length |
+| $t'$, $r'_t=t'$ | Time variable, parental material length |
 | $\tilde\Xi\in\mathbb{B}$ | The field |
 | $ϙ$ | The coupling; minus the electric charge of the older convention |
-| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ | The material connection; $\omicron_{\mathrm{pot}}$ and $\vec A$ real |
+| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$ | The material connection; $\omicron_{\mathrm{pot}}$ and $\vec A$ real |
 | $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | The spatial covariant derivative |
 | $\vec\pi_{\imath}=-i \frac{1}{2\pi} D_{\imath}=-i \frac{1}{2\pi}\partial_{\imath}+ϙA_{\imath}$ | The mechanical momentum |
 | $S$ | The action; $L$ its density per unit $t'$ |

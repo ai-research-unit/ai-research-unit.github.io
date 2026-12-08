@@ -91,7 +91,7 @@ is not $\pi^{2}$, so the number checks the count.
 ### 6. Two absences, one cause — and the inversion
 
 The same zero deletes the screening length and the equilibration time. The exchange term is
-$-g_{4}f_{abc}A_{b}X_{c}$, so the relaxation rate is of order $g_{4}^{2}$ and at the value it is zero: the two baths
+$-g_{4}f_{ab}A_{b}X_{c}$, so the relaxation rate is of order $g_{4}^{2}$ and at the value it is zero: the two baths
 keep whatever temperatures their history gave them, and a two-temperature state is generic rather than fine-tuned.
 Its stress is not an equilibrium stress, though its trace still vanishes as the sum of two zeros.
 

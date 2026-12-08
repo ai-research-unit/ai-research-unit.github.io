@@ -7,13 +7,13 @@
 
 **The object.** The generating functional is the field integral with a source added to the action,
 $$
-Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\big),
+Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{sr}}\big),
 \qquad
 \theta_{\mathrm{act}}:=2\pi\,\mathrm{Re}\,S[\tilde\Xi],
 \qquad
-\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle,
+\theta_{\mathrm{sr}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle,
 $$
-with $\langle\cdot,\cdot\rangle$ the real bilinear form of [The Functional Integral in Biquaternionic Form](the-functional-integral-in-biquaternionic-form.html), $\langle\tilde Q,\tilde Q_1\rangle=2\,\mathrm{Re}\,\mathrm{Sc}(\tilde Q^{*}\tilde Q_1)$. The integral is that article's; what this article states is the object it becomes once the source is taken seriously — the three operations the corpus performs with $Z$ and had never written, and the two numbers the operations produce.
+with $\langle\cdot,\cdot\rangle$ the real bilinear form of [The Functional Integral in Biquaternionic Form](the-functional-integral-in-biquaternionic-form.html), $\langle\tilde Q,\tilde Q_1\rangle=2\,\mathrm{Re}\,\mathrm{S}(\tilde Q^{*}\tilde Q_1)$. The integral is that article's; what this article states is the object it becomes once the source is taken seriously — the three operations the corpus performs with $Z$ and had never written, and the two numbers the operations produce.
 
 **Why the article is needed.** $Z$ is defined in the integral article and evaluated there and in the three path-integral articles, and it is a *bookkeeping device* everywhere it appears: [The Generating Functional and the Effective Action](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html) opens by calling it "the generating functional $Z[\tilde J_{\Phi}]$ of the previous article", and its own subject is the logarithm and the transform. The consequence is a chain whose first link is stated only in passing. No article in the corpus writes $Z[0]$ as a named object; none writes the division by it; none expands $Z$ or $W$ in the source; none distinguishes what the division removes from what the logarithm removes. This article is that gap, filled once, in the general case.
 
@@ -43,7 +43,7 @@ $$
 $$
 and the $n$-th derivative is a section of $\tilde\Xi^{\otimes n}$. A correlator is therefore not a scalar function of $n$ points but a module-valued one, and every later rung — the contraction, the propagator, the vertex — inherits the type. A treatment that writes $G_n(x_1,\ldots,x_n)$ as a scalar has silently chosen the scalar column and cannot say what changes for the vector or matrix columns.
 
-**The source's angle.** $\theta_{\mathrm{src}}=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle$ is real because the bilinear form is real, and it is dimensionless because $h$ carries the action's dimension. Both of the exponent's angles are therefore real and dimensionless and both are divided by the same $h$; there is no second constant. This is the convention the whole second half is written in, and it is stated here once because it is the one place a factor of $2\pi$ can enter a result that never had one. In particular there is no $\frac{1}{2\pi}$ in any display of this article: the corpus's quantum is $\frac{1}{2\pi}$, it appears as a single factor, and $\frac{1}{2\pi}$ and $h$ are related by the one identity $\frac{1}{2\pi}=\frac{1}{2\pi}$ that the corpus never needs to write.
+**The source's angle.** $\theta_{\mathrm{sr}}=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle$ is real because the bilinear form is real, and it is dimensionless because $h$ carries the action's dimension. Both of the exponent's angles are therefore real and dimensionless and both are divided by the same $h$; there is no second constant. This is the convention the whole second half is written in, and it is stated here once because it is the one place a factor of $2\pi$ can enter a result that never had one. In particular there is no $\frac{1}{2\pi}$ in any display of this article: the corpus's quantum is $\frac{1}{2\pi}$, it appears as a single factor, and $\frac{1}{2\pi}$ and $h$ are related by the one identity $\frac{1}{2\pi}=\frac{1}{2\pi}$ that the corpus never needs to write.
 
 ## $Z[0]$ and the Third Sense of the Vacuum
 
@@ -51,7 +51,7 @@ and the $n$-th derivative is a section of $\tilde\Xi^{\otimes n}$. A correlator 
 $$
 Z[0]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}\big),
 $$
-the amplitude for the field to do anything at all and return to nothing. For the free theory with central kinetic operator it is the inverse square root of the determinant on the field's eight real dimensions, so a central operator contributes the per-mode power $W_{\mathrm{kinetic}}^{-4}$ — the exponent that the integral article derives from the eight dimensions and the factor $\tfrac12$. In the finite-dimensional instance below, $Z[0]=(2\pi)^{3/2}(\det K)^{-1/2}=9.2467$ for $\det K=2.901$.
+the amplitude for the field to do anything at all and return to nothing. For the free theory with central kinetic operator it is the inverse square root of the determinant on the field's eight real dimensions, so a central operator contributes the per-mode power $W_{\mathrm{kineti}}^{-4}$ — the exponent that the integral article derives from the eight dimensions and the factor $\tfrac12$. In the finite-dimensional instance below, $Z[0]=(2\pi)^{3/2}(\det K)^{-1/2}=9.2467$ for $\det K=2.901$.
 
 **It is not one, and it is not zero.** $Z[0]$ diverges in the continuum limit and is finite only after the regulator, so it is not a number a theory predicts; it is the normalisation of every other number. Setting $Z[0]=1$ is a *choice*, legitimate and universal, and the article says so where it does it: the choice removes a constant from every display and changes no physics, because every physical quantity is a ratio in which it cancels. The distinction matters because the two errors are opposite and both are common: writing $Z[0]=1$ as though it were a result, and writing $Z[0]=0$ because "the vacuum has no amplitude". The first is a convention that must be declared; the second is false, and is what the next paragraph is about.
 
@@ -102,7 +102,7 @@ Z[\tilde J_{\Phi}]=Z[0]\sum_{n=0}^{\infty}\frac{1}{n!}\int d^{4}x_1\cdots d^{4}x
 $$
 where the bracket is the full correlator $G_n(0)$ and the product of sources is the $\otimes$-product contracted with the module indices. The $\frac{1}{n!}$ is the Taylor coefficient and not a convention; it is the number the next paragraph is about.
 
-**What the free case does.** For a Gaussian integral the series terminates in the sense that every coefficient is explicit: $G_{2m}$ is the sum over pairings of the $2m$ points of the products of the propagator $W_{\mathrm{kinetic}}^{-1}$, and $G_{2m+1}=0$. That is Wick's theorem, and it is [The Wick Theorem](the-wick-theorem-in-biquaternionic-form.html)'s statement; here it has one consequence only: **the free generating functional closes**, $Z_{0}[\tilde J_{\Phi}]=Z[0]\exp\big(\frac{1}{2}\langle\tilde J_{\Phi},W_{\mathrm{kinetic}}^{-1}\tilde J_{\Phi}\rangle\big)$ up to the factor of $i\,2\pi$ that the angle carries, which is the Gaussian of the integral article read as a statement about the source. The exponent is quadratic in the source and the series has one term, and this is the reason the free theory is a solved theory rather than an approximation to one.
+**What the free case does.** For a Gaussian integral the series terminates in the sense that every coefficient is explicit: $G_{2m}$ is the sum over pairings of the $2m$ points of the products of the propagator $W_{\mathrm{kineti}}^{-1}$, and $G_{2m+1}=0$. That is Wick's theorem, and it is [The Wick Theorem](the-wick-theorem-in-biquaternionic-form.html)'s statement; here it has one consequence only: **the free generating functional closes**, $Z_{0}[\tilde J_{\Phi}]=Z[0]\exp\big(\frac{1}{2}\langle\tilde J_{\Phi},W_{\mathrm{kineti}}^{-1}\tilde J_{\Phi}\rangle\big)$ up to the factor of $i\,2\pi$ that the angle carries, which is the Gaussian of the integral article read as a statement about the source. The exponent is quadratic in the source and the series has one term, and this is the reason the free theory is a solved theory rather than an approximation to one.
 
 **What the interacting case does.** With an interaction $S_{\mathrm{int}}$ the expansion is a sum over powers of the coupling, and at each order the coefficients are sums over diagrams. Two books keep the count straight and they differ in what they count:
 
@@ -195,7 +195,7 @@ The generating functional is the field integral with an external, non-dynamical 
 | Symbol | Meaning |
 |---|---|
 | $\tilde J_{\Phi}$ | the source: external, non-dynamical, module-valued |
-| $\theta_{\mathrm{act}},\theta_{\mathrm{src}}$ | the action's and the source's angles, both over $\frac{1}{2\pi}$ |
+| $\theta_{\mathrm{act}},\theta_{\mathrm{sr}}$ | the action's and the source's angles, both over $\frac{1}{2\pi}$ |
 | $Z[\tilde J_{\Phi}]$ | the generating functional |
 | $Z[0]$ | the vacuum amplitude, the normalisation of every correlator |
 | $G_n$ | the $n$-point correlator, a section of $\tilde\Xi^{\otimes n}$ |

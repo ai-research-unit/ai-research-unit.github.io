@@ -64,7 +64,7 @@ $$
 The point of the arrangement is that the left action is the full $SU(2)_L$ and the right action is an $SU(2)_R$ whose $T_{3,R}$ is the hypercharge. With this normalisation the kinetic term is the framework's biquaternion norm of the derivative,
 
 $$
--\,\mathrm{Sc}\!\left(\partial/\partial R_{\imath} H^\dagger\,\partial/\partial R_{\imath} H\right)
+-\,\mathrm{S}\!\left(\partial/\partial R_{\imath} H^\dagger\,\partial/\partial R_{\imath} H\right)
 = -\,\partial/\partial R_{\imath}\xi_{0}^{*}\partial/\partial R_{\imath}{\xi_{\mathrm{scl}}}^0 - \partial/\partial R_{\imath}\xi_{+}^{*}\partial/\partial R_{\imath}\xi_{+}^{*} ,
 $$
 
@@ -75,7 +75,7 @@ canonical for the two complex components, and if the hypercharge coupling is ign
 $$
 \langle H\rangle = \frac{v}{\sqrt2}\,I_2 ,
 \qquad
-\mathrm{Sc}\!\left(\langle H\rangle^\dagger\langle H\rangle\right) = \frac{v^2}{2} .
+\mathrm{S}\!\left(\langle H\rangle^\dagger\langle H\rangle\right) = \frac{v^2}{2} .
 $$
 
 This is the crucial fact: a matrix proportional to the identity is invariant under the **diagonal** action $H\mapsto g\,H\,g^{*}$ for every $g\in SU(2)$, so the diagonal subgroup
@@ -120,7 +120,7 @@ $$
 \tilde Q\tilde Q^{\natural} = \left(Q_t^2+Q_x^2+Q_y^2+Q_z^2\right)e_t ,
 $$
 
-or equivalently $\mathrm{Sc}(\tilde Q^{*}\tilde Q)$, which the two-sided action preserves because $\mathrm{Sc}(g_L\tilde Q g_R^{*}\overline{g_L\tilde Q g_R^{*}}) = \mathrm{Sc}(\tilde Q\tilde Q^{\natural}) = \langle\tilde Q,\tilde Q\rangle_{\natural}$: the scalar part of a product is invariant under a similarity, and the two outer factors cancel.
+or equivalently $\mathrm{S}(\tilde Q^{*}\tilde Q)$, which the two-sided action preserves because $\mathrm{S}(g_L\tilde Q g_R^{*}\overline{g_L\tilde Q g_R^{*}}) = \mathrm{S}(\tilde Q\tilde Q^{\natural}) = \langle\tilde Q,\tilde Q\rangle_{\natural}$: the scalar part of a product is invariant under a similarity, and the two outer factors cancel.
 
 **The left action and the sector structure.** The left multiplication by $g_L$ and the right multiplication by $g_R^{*}$ act on the four components of $\tilde Q$ as a pair of independent rotations. The left action is the framework's non-abelian connection action of the companion articles, and the right action is the one that the framework's four-component objects have always carried: it is the same two-sided multiplication that the rotor conjugation of the Lorentz and connection articles uses. The **diagonal** $g_L = g_R = g$ is the conjugation
 
@@ -234,7 +234,7 @@ where the sum runs over the components that acquire vacuum expectation values, w
 
 The custodial group and the chiral group of the pion sector are the same group, and the reason is structural. Both are the diagonal of an $SU(2)_L\times SU(2)_R$: in the scalar sector the two factors act on the doublet as left and right multiplication, and in the fermion sector they act on the two chiralities of the quarks. When the quark condensate forms, the chiral group breaks to the diagonal, and the pions are the Goldstone bosons of the broken directions; when the scalar acquires its vacuum expectation value, the same diagonal survives and protects $\rho$. The two statements are the two faces of one breaking, and the biquaternion framework exhibits the coincidence cleanly: the left–right action $\tilde U\mapsto g_L\tilde U g_R^{*}$ on a unit real quaternion is the chiral transformation of the pion field, and the left–right action $\tilde Q\mapsto g_L\tilde Q g_R^{*}$ on a real quaternion is the custodial transformation of the scalar. Both are the algebra's multiplication, and the diagonal is the conjugation in both cases.
 
-**What follows from the coincidence.** Because the unbroken diagonal is the isospin $SU(2)_V$ in both cases, the framework's statement about the pion triplet and its statement about the custodial triplet are statements about the same group and the same adjoint. The pion article's trace identity $2\,\mathrm{Sc}(T_aT_b) = \tfrac12\delta_{ab}$ is the normalisation that both use; the custodial mass matrices and the pion kinetic term are both built from it. The framework therefore does not need a second group for custodial symmetry — it needs only the recognition that the chiral group it already hosts for the pions has the custodial diagonal. This is an economy of the algebra's group structure, and it is exact.
+**What follows from the coincidence.** Because the unbroken diagonal is the isospin $SU(2)_V$ in both cases, the framework's statement about the pion triplet and its statement about the custodial triplet are statements about the same group and the same adjoint. The pion article's trace identity $2\,\mathrm{S}(T_aT_b) = \tfrac12\delta_{ab}$ is the normalisation that both use; the custodial mass matrices and the pion kinetic term are both built from it. The framework therefore does not need a second group for custodial symmetry — it needs only the recognition that the chiral group it already hosts for the pions has the custodial diagonal. This is an economy of the algebra's group structure, and it is exact.
 
 **The oblique parameters.** The custodial-violating corrections of the Standard Model are collected in the oblique parameters $S$, $T$ and $U$, of which $T$ is essentially the deviation of $\rho$ from one, $\rho-1=\alpha T$ at leading order. They are standard electroweak observables (Peskin and Takeuchi 1990; Altarelli and Grunewald 2004); the companion article [Electroweak Precision Observables: the Oblique Parameters $S$, $T$, $U$](electroweak-precision-observables-the-oblique-parameters-s-t-u.html) states their definitions, the count that produces them and the measured values, and it is standard input throughout. What this article supplies to that one is the tree-level value $\rho=1$ computed above, which is the statement $T=0$; what it does not supply is any of the numbers, which need the multiplet content and the hypercharge assignments the framework does not build. The group-theoretic reason why $T$ is small at tree level is the one given here: the diagonal of the chiral group is unbroken in both the scalar and the fermion sectors, and the breaking that produces the Goldstone bosons leaves it intact.
 
@@ -292,18 +292,18 @@ with the diagonal $g_L = g_R$ the unbroken $SU(2)_V$ and the central vacuum $\la
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra, $\cong M_2(\mathbb{C})$ |
-| $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$, $e_ae_b = -\delta_{ab}e_t+\varepsilon_{abc}e_c$ |
+| $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$, $e_ae_b = -\delta_{ab}e_t+\varepsilon_{ab}e_c$ |
 | $i$ | Central scalar imaginary, $i^2 = -1$ |
 | $\mathbb{B}_{\Psi}, \mathbb{B}_{\Phi}$ | Informational (Hermitian) and material (anti-Hermitian) sectors |
 | $\mathbb{B}_{H}$, $\mathbb{H}^1_{\mathbb{B}}$ | Real quaternions; unit real quaternions $\cong SU(2)$ |
 | $\mathbb{B}_{C}$ | Centre; home of the central vacuum |
-| $T_a = \tfrac{i}{2}e_a$, $2\,\mathrm{Sc}(T_aT_b) = \tfrac12\delta_{ab}$ | Standard Hermitian generators of the compact group |
+| $T_a = \tfrac{i}{2}e_a$, $2\,\mathrm{S}(T_aT_b) = \tfrac12\delta_{ab}$ | Standard Hermitian generators of the compact group |
 | $\tilde Q = Q_te_t + \sum_{\imath\in\{x,y,z\}} Q_{\imath}\vec e_{\imath}\in\mathbb{B}_{H}$ | Quaternion-valued scalar (carrier of the custodial action) |
 | $\tilde Q\mapsto g_L\tilde Q g_R^{*}$ | Left–right $SU(2)_L\times SU(2)_R$ action |
 | $SU(2)_V = \{g_L = g_R\}$ | Custodial (diagonal) subgroup |
 | $\langle\tilde Q\rangle = \frac{v}{\sqrt2}e_t$ | Central vacuum; custodial invariant |
 | $\tilde{Ξ} = \xi_{\mathrm{scl}}\,e_t\in\mathbb{B}_{C}$ | Framework's actual scalar; a singlet |
-| $-\mathrm{Sc}(\partial/\partial R_{\imath} H^\dagger\partial/\partial R_{\imath} H)$ | Custodial-invariant kinetic term of the doublet matrix $H$ (biquaternion norm of the derivative) |
+| $-\mathrm{S}(\partial/\partial R_{\imath} H^\dagger\partial/\partial R_{\imath} H)$ | Custodial-invariant kinetic term of the doublet matrix $H$ (biquaternion norm of the derivative) |
 | $M_W^2 = g^2v^2/4$ | Charged weak-boson mass (standard) |
 | $M_Z^2 = (g^2+g_{\mathrm Y}^2)v^2/4$ | Neutral weak-boson mass (standard) |
 | $\cos^2\theta_W = g^2/(g^2+g_{\mathrm Y}^2)$ | Weak mixing angle (standard) |
@@ -313,10 +313,10 @@ with the diagonal $g_L = g_R$ the unbroken $SU(2)_V$ and the central vacuum $\la
 | $T, T_3, Y$ | Isospin, third component, hypercharge (standard; not framework objects) |
 | $a$ | weak-isospin index, written low; the sum over it is explicit |
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The metric, the identity matrix; with $Q_t=i q'_t$ the material interval is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |
-| $2\,\mathrm{Sc}(\tilde Q)=2Q_t$ | Reduction convention |
-| $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2)$ |
-| $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{Sc}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
-| $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
+| $2\,\mathrm{S}(\tilde Q)=2Q_t$ | Reduction convention |
+| $\langle\tilde{Q}_1,\tilde{Q}_2\rangle$ | the general plain bilinear form, the scalar part of the general plain bilinear product, $\mathrm{S}(\tilde{Q}_1\tilde{Q}_2)$ |
+| $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{\natural}$ | the general quaternionic bilinear form, $\mathrm{S}(\tilde{Q}_1^{\natural}\tilde{Q}_2)$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{\natural}=\langle\tilde{Q}_2\rangle_{\natural}$ |
+| $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}$ | the general plain sesquilinear form, $\mathrm{S}(\tilde{Q}_1\tilde{Q}_2^{*})$; on the diagonal $\langle\tilde{Q}_2,\tilde{Q}_2\rangle_{*}=\sum_{\imath}\lvert Q_{2\imath}\rvert^{2}$ |
 
 ## Further Reading
 

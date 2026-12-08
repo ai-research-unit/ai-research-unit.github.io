@@ -65,7 +65,7 @@ with equality exactly when $F=\pm\star F$. The self-dual configurations are ther
 
 ## What the Framework Supplies
 
-- **Supplied.** Two invariants of the abelian field, $I_1=\vec E^2-c^2\vec B^2$ and $I_2=\vec E\cdot\vec B$, and the identity $\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}=4I_2$ in the Euclidean case, so the imaginary part of the biquaternion norm **is** the abelian density.
+- **Supplied.** Two invariants of the abelian field, $I_1=\vec E^2-\vec B^2$ and $I_2=\vec E\cdot\vec B$, and the identity $\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}=4I_2$ in the Euclidean case, so the imaginary part of the biquaternion norm **is** the abelian density.
 - **Not supplied.** The non-abelian density. $\mathrm{Tr}(F\wedge F)$ needs a matrix trace over the algebra, and the biquaternion norm is a rank-two bilinear with a single algebra slot; the norm of the biquaternion representative is not invariant under $F_{\imath\jmath}\mapsto\tilde UF_{\imath\jmath}\tilde U^{-1}$. This is a recorded gap, not an oversight.
 - **Imported.** The star, the bound and the Chern–Simons primitive.
 

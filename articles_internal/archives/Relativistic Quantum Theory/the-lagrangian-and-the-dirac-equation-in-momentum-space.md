@@ -26,16 +26,16 @@ $$
 \qquad
 \tilde\Upsilon_\Phi=2\pi i\nu_t'e_t+2\pi\vec\nu_\Phi ,
 \qquad
-2\pi\nu_t'=\frac{\omega}{c}.
+2\pi\nu_t'=\omega .
 $$
 
 The parent's action is quoted once and not re-derived. It is
 
 $$
-S=\frac{c}{4\pi}\int\mathrm{d}^4r\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\,\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\,\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr],
+S=\frac{1}{4\pi}\int\mathrm{d}^4r\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\,\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\,\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr],
 $$
 
-with $\nu_m=mc$, the two parts $\tilde\Xi_L$ and $\tilde\Xi_R$ and the Hermitian pairing $\mathrm{Sc}(\cdot^{*}\cdot)$. The two parts are not values; the parent's warning applies unchanged, and no display below splits a value.
+with $\nu_m=m$, the two parts $\tilde\Xi_L$ and $\tilde\Xi_R$ and the Hermitian pairing $\mathrm{Sc}(\cdot^{*}\cdot)$. The two parts are not values; the parent's warning applies unchanged, and no display below splits a value.
 
 ### The Constant-Coefficient Licence
 
@@ -50,7 +50,7 @@ $$
 
 checked to $3.9\times10^{-16}$ over five momenta. On $2\pi\nu_t'=1$, $2\pi\vec\nu_\Phi=(0.6,0,0)$ and $2\pi\nu_m=0.7$ the wrong object is $2.53$ and the right one is $0.64-0.49=0.15$. The norm is not linear in its argument, so the mass cannot sit inside it; it is a coefficient of the action, and the composition of the pair subtracts it from a number.
 
-The momentum-space measure's constant is the transform's convention, and the action's overall constant is the parent's $\frac{c}{4\pi}$. No display above depends on either, and no normalization is claimed.
+The momentum-space measure's constant is the transform's convention, and the action's overall constant is the parent's $\frac{1}{4\pi}$. No display above depends on either, and no normalization is claimed.
 
 The two parts remain elements of $\mathbb{B}$, the pair remains a pair of equations on elements, and the centrality of the second variation is a statement about one coefficient's behaviour. No sector flip occurs at any step.
 
@@ -59,7 +59,7 @@ The two parts remain elements of $\mathbb{B}$, the pair remains a pair of equati
 The transform of the action replaces each derivative by a multiplier and each integration by parts by nothing. The action becomes
 
 $$
-S=\frac{c}{4\pi}\int\frac{\mathrm{d}^4k}{(2\pi)^4}\;\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\,2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\,2\pi i\tilde\Upsilon_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr],
+S=\frac{1}{4\pi}\int\frac{\mathrm{d}^4k}{(2\pi)^4}\;\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\,2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\,2\pi i\tilde\Upsilon_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr],
 $$
 
 with $\tilde\Xi_{L}$ and $\tilde\Xi_{R}$ now the transforms of the two parts. The measure is the transform's own constant and no statement below depends on it; the four terms are the parent's four, in the same order, with the multipliers in place of the derivatives.
@@ -227,7 +227,7 @@ The variational output is the zero of that scalar and the free propagator is pro
 
 | Symbol | Meaning |
 | --- | --- |
-| $S$ | The parent's action, four terms, coefficient $\frac{c}{4\pi}$ |
+| $S$ | The parent's action, four terms, coefficient $\frac{1}{4\pi}$ |
 | $2\pi i\tilde\Upsilon_\Phi$, $2\pi i\tilde\Upsilon_\Phi^{\natural}$ | The symbols of the gradient and its conjugate; Hermitian |
 | $\mathrm{Sc}(\tilde A^{*}2\pi i\tilde\Upsilon_\Phi\tilde A)$ | The momentum-space kinetic bracket; real for every $\tilde A$ |
 | $\langle 2\pi i\tilde\Upsilon_\Phi\rangle_\natural=k^{2}$ | The symbol's norm; central, real, equal to the interval |

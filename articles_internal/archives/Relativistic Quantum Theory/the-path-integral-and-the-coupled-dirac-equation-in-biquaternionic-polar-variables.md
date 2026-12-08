@@ -119,7 +119,7 @@ $$
 =\frac{\tilde\Upsilon_{\Phi,\mathrm{gco}}-i\nu_m}{\nu_m^{2}+\langle\tilde\Upsilon_{\Phi,\mathrm{gco}}\rangle_{\natural}},
 $$
 
-with $\langle\tilde\Upsilon_{\Phi,\mathrm{gco}}\rangle_{\natural}=|\vec\kappa|^{2}-\kappa_t^{2}$ and $\frac{1}{2\pi} c\kappa_t=E+ϙcA_t$, $\frac{1}{2\pi}\vec\kappa=\vec p-q\vec A$. This is the polar coupled article's kinetic momentum, and the integral gives it without a separate argument: the shift of the denominator's argument is the shift of the wavevector, and nothing else changes.
+with $\langle\tilde\Upsilon_{\Phi,\mathrm{gco}}\rangle_{\natural}=|\vec\kappa|^{2}-\kappa_t^{2}$ and $\frac{1}{2\pi}\kappa_t=E+ϙcA_t$, $\frac{1}{2\pi}\vec\kappa=\vec p-q\vec A$. This is the polar coupled article's kinetic momentum, and the integral gives it without a separate argument: the shift of the denominator's argument is the shift of the wavevector, and nothing else changes.
 
 The boost in the word is named by the covariant wavevector. On the mass shell $\tilde\Upsilon_{\Phi,\mathrm{gco}}\tilde\Upsilon_{\Phi,\mathrm{gco}}^{\natural}=-\nu_m^{2}$, so the parent's mass-shell proposition gives
 
@@ -195,7 +195,7 @@ Adds.
 
 3. The scale at second order. The determinant's quadratic response is measured and not interpreted. In the word it is a correction to the scale, and whether that correction has a geometric reading — a curvature of the space of paths, say — is open. The free case has no such term and gives no guidance.
 
-4. The constraints with a connection. The variational companion leaves a system in which seven of the eight momenta vanish or are fixed, one is the density $\pi_{\theta_{\mathrm{pha}}}=-\frac{1}{2\pi} c\rho_{\mathrm{num}}$, and six Euler–Lagrange equations are constraints. The coupling adds a potential that depends on the frame's variables and is independent of the scale and the angle, so by the type argument it should enter the same two brackets and leave the count alone. The worldline integral has no canonical structure to test that with, and no test is offered here.
+4. The constraints with a connection. The variational companion leaves a system in which seven of the eight momenta vanish or are fixed, one is the density $\pi_{\theta_{\mathrm{pha}}}=-\frac{1}{2\pi}\rho_{\mathrm{num}}$, and six Euler–Lagrange equations are constraints. The coupling adds a potential that depends on the frame's variables and is independent of the scale and the angle, so by the type argument it should enter the same two brackets and leave the count alone. The worldline integral has no canonical structure to test that with, and no test is offered here.
 
 5. The fermionic statistics. Unchanged from the free pair: the word is a coordinate on a commuting algebra, the Grassmann spin is in the spin factor, and the two are related by the spin–statistics theorem at quantisation rather than by anything in this integral.
 
@@ -228,7 +228,7 @@ The division of labour is the polar form's contribution: the charge enters the a
 | $\theta_{\mathrm{act}}$ | Action over $\frac{1}{2\pi}$, reduced into the word's range |
 | $\arg(i^{-d/2})=-d\pi/4$ | Central Maslov constant; unchanged by the coupling |
 | $-e_t$ at $2\pi$ | Spin Maslov constant, the rotor's double cover; unchanged by the coupling |
-| $\nu_m=mc$ | Mass parameter |
+| $\nu_m=m$ | Mass parameter |
 
 ## Further Reading
 

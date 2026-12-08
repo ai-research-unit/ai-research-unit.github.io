@@ -18,7 +18,7 @@ The union of the two lists has rank fifteen, each list is independent, and **the
 
 ## The Two Lists, Named Once
 
-**The physics fifteen.** With $A_{jk}=E_{jk}-E_{kj}$, $iS_{jk}=i(E_{jk}+E_{kj})$, $E_{jk}$ the matrix unit of $\mathbb{C}^{4}$ in the order $(t,x,y,z)$, and $\{a,b,c\}=\{x,y,z\}$ cyclic.
+**The physics fifteen.** With $A_{jk}=E_{jk}-E_{kj}$, $iS_{jk}=i(E_{jk}+E_{kj})$, $E_{jk}$ the matrix unit of $\mathbb{C}^{4}$ in the order $(t,x,y,z)$, and $\{a,b,\}=\{x,y,z\}$ cyclic.
 
 | group | arrays | what they are |
 | --- | --- | --- |
@@ -41,18 +41,18 @@ The union of the two lists has rank fifteen, each list is independent, and **the
 
 | summand | dimension | physics basis | maths basis |
 | --- | --- | --- | --- |
-| real antisymmetric | $6$ | $A_{ta}$, $A_{bc}$ | $\ell_a$, $r_a$ |
+| real antisymmetric | $6$ | $A_{ta}$, $A_{b}$ | $\ell_a$, $r_a$ |
 | $i$ times real symmetric traceless | $9$ | $iS_{jk}$, $iD$, $d_2$, $d_3$ | $iN_{jk}$ |
 
 **The spaces are the same and the bases are not.** The real antisymmetric matrices of order four are six-dimensional whichever six independent ones you pick, and the real symmetric traceless ones are nine-dimensional. **Every array in both lists lies in one of those two summands**, which is why the change of basis never mixes a real array with an imaginary one.
 
 ## The Change of Basis in General Form
 
-**From the maths fifteen to the physics fifteen.** Six rules, one per family, with $\{a,b,c\}$ cyclic:
+**From the maths fifteen to the physics fifteen.** Six rules, one per family, with $\{a,b,\}$ cyclic:
 $$
 \begin{aligned}
-A_{ta}&=-\tfrac12\bigl(\ell_a+r_a\bigr), & A_{bc}&=-\tfrac12\bigl(\ell_a-r_a\bigr),\\
-iS_{bc}&=-\tfrac12\bigl(iN_{bc}+iN_{cb}\bigr), & iS_{ta}&=+\tfrac12\bigl(iN_{bc}-iN_{cb}\bigr),\\
+A_{ta}&=-\tfrac12\bigl(\ell_a+r_a\bigr), & A_{b}&=-\tfrac12\bigl(\ell_a-r_a\bigr),\\
+iS_{b}&=-\tfrac12\bigl(iN_{b}+iN_{cb}\bigr), & iS_{ta}&=+\tfrac12\bigl(iN_{b}-iN_{cb}\bigr),\\
 iD&=iN_{xx}+iN_{yy}+iN_{zz}, & d_2&=\tfrac12\bigl(iN_{yy}-iN_{xx}\bigr),\quad d_3=\tfrac12\bigl(iN_{zz}-iN_{yy}\bigr).
 \end{aligned}
 $$
@@ -61,12 +61,12 @@ Read the first line as the physics statement: **the leptoquark plane is the symm
 **From the physics fifteen to the maths fifteen.** The inverse, in the same shape:
 $$
 \begin{aligned}
-\ell_a&=-A_{ta}-A_{bc}, & r_a&=-A_{ta}+A_{bc},\\
-iN_{bc}&=+iS_{ta}-iS_{bc}, & iN_{cb}&=-iS_{ta}-iS_{bc},\\
+\ell_a&=-A_{ta}-A_{b}, & r_a&=-A_{ta}+A_{b},\\
+iN_{b}&=+iS_{ta}-iS_{b}, & iN_{cb}&=-iS_{ta}-iS_{b},\\
 iN_{xx}&=\tfrac13 iD-\tfrac43 d_2-\tfrac23 d_3, & iN_{yy}&=\tfrac13 iD+\tfrac23 d_2-\tfrac23 d_3,\quad iN_{zz}=\tfrac13 iD+\tfrac23 d_2+\tfrac43 d_3 .
 \end{aligned}
 $$
-**The two lines of the middle row are the two orderings of one pair**: for fixed $\{a,b,c\}$, the maths arrays $iN_{bc}$ and $iN_{cb}$ are built from the same two physics planes, the colour plane $iS_{bc}$ and the leptoquark plane $iS_{ta}$, and differ only in the sign of the second. **The thirds on the last row are not a slip**: $iN_{xx},iN_{yy},iN_{zz}$ are an integral basis of the diagonal space and $iD,d_2,d_3$ are not, and §*Why the Two Bases Differ* computes the resulting covolume ratio.
+**The two lines of the middle row are the two orderings of one pair**: for fixed $\{a,b,\}$, the maths arrays $iN_{b}$ and $iN_{cb}$ are built from the same two physics planes, the colour plane $iS_{b}$ and the leptoquark plane $iS_{ta}$, and differ only in the sign of the second. **The thirds on the last row are not a slip**: $iN_{xx},iN_{yy},iN_{zz}$ are an integral basis of the diagonal space and $iD,d_2,d_3$ are not, and §*Why the Two Bases Differ* computes the resulting covolume ratio.
 
 ## Section A. The Physics Fifteen, Each with the Maths Sum That Produces It
 
@@ -268,7 +268,7 @@ $$
 
 ## Section B. The Maths Fifteen, Each with the Physics Sum That Produces It
 
-**How to read the section.** The mirror of Section A. Each maths array is printed, then the sum of physics arrays that equals it. **The coefficients are integers except on the three diagonals**, where the three $iN_{jj}$ need thirds. Throughout, $\{a,b,c\}=\{x,y,z\}$ cyclic.
+**How to read the section.** The mirror of Section A. Each maths array is printed, then the sum of physics arrays that equals it. **The coefficients are integers except on the three diagonals**, where the three $iN_{jj}$ need thirds. Throughout, $\{a,b,\}=\{x,y,z\}$ cyclic.
 
 ### The Six Real Arrays
 
@@ -422,7 +422,7 @@ $$
 
 **The two orderings of one pair share the colour plane and differ in the sign of the leptoquark one.** So the six off-diagonal maths arrays are the twelve half-sums of the six imaginary planes, taken in the one pairing that uses each plane once per colour label:
 $$
-iN_{bc}=+iS_{ta}-iS_{bc},\qquad iN_{cb}=-iS_{ta}-iS_{bc},\qquad \{a,b,c\}=\{x,y,z\}\ \text{cyclic}.
+iN_{b}=+iS_{ta}-iS_{b},\qquad iN_{cb}=-iS_{ta}-iS_{b},\qquad \{a,b,\}=\{x,y,z\}\ \text{cycli}.
 $$
 
 ### The Three Diagonal Arrays
@@ -486,13 +486,13 @@ $$
 
 **The same two summands, sixed and nined differently.** Both lists split as six real plus nine imaginary, the two sixes span one six-dimensional space, and the two nines span one nine-dimensional space. **The bases differ inside the summands, not between them**, which is why no real array of one list ever needs an imaginary array of the other.
 
-**Inside the six.** The maths six are $\ell_a,r_a$, the images of the three vector units under left and right multiplication. They close, $[\ell_a,\ell_b]=2\epsilon_{abc}\ell_c$ and $[r_a,r_b]=-2\epsilon_{abc}r_c$ with $[\ell_a,r_b]=0$, so the six are $\mathfrak{so}(4)=\mathfrak{su}(2)\oplus\mathfrak{su}(2)$, the two factors being the left and the right action. The physics six are the coordinate planes $A_{jk}$, which close as well because they are the same six-dimensional space. **The difference is which triples are named**: the maths basis names the two $\mathfrak{su}(2)$ factors, the physics basis names the three leptoquark planes and the three colour planes.
+**Inside the six.** The maths six are $\ell_a,r_a$, the images of the three vector units under left and right multiplication. They close, $[\ell_a,\ell_b]=2\epsilon_{ab}\ell_c$ and $[r_a,r_b]=-2\epsilon_{ab}r_c$ with $[\ell_a,r_b]=0$, so the six are $\mathfrak{so}(4)=\mathfrak{su}(2)\oplus\mathfrak{su}(2)$, the two factors being the left and the right action. The physics six are the coordinate planes $A_{jk}$, which close as well because they are the same six-dimensional space. **The difference is which triples are named**: the maths basis names the two $\mathfrak{su}(2)$ factors, the physics basis names the three leptoquark planes and the three colour planes.
 
 **Inside the nine.** The maths nine are $iN_{jk}$, one per word product, and their diagonal three is the Cartan. The physics nine are the six off-diagonal planes $iS_{jk}$ plus the corner and the two colour diagonals. **The diagonal three is one three-dimensional space in both cases**, and the change there is $iD=iN_{xx}+iN_{yy}+iN_{zz}$, $d_2=\tfrac12(iN_{yy}-iN_{xx})$, $d_3=\tfrac12(iN_{zz}-iN_{yy})$: integral one way, thirds the other.
 
 **Which arrays are integral over which.** Twelve of the maths fifteen are integral combinations of the physics fifteen, the six $\ell,r$ and the six off-diagonal $iN$; the three diagonal $iN$ are not. In the other direction only one physics array, $iD$, is an integral combination of the maths fifteen. **So the physics lattice is the finer one**, and $iD=G_7+G_{11}+G_{15}$ is its one integral vector sitting in the maths lattice.
 
-**The physics reading of the difference.** The physics basis separates what the model needs to name: the three leptoquark planes are the vector bosons that would mediate proton decay, the eight arrays $A_{bc},iS_{bc},d_2,d_3$ are the gluons, and $iD$ carries $B-L$. **The maths basis separates what the algebra needs to name**: the two actions of the algebra on itself, and the nine products. Neither list can be read off the other without a computation, and this note is that computation.
+**The physics reading of the difference.** The physics basis separates what the model needs to name: the three leptoquark planes are the vector bosons that would mediate proton decay, the eight arrays $A_{b},iS_{b},d_2,d_3$ are the gluons, and $iD$ carries $B-L$. **The maths basis separates what the algebra needs to name**: the two actions of the algebra on itself, and the nine products. Neither list can be read off the other without a computation, and this note is that computation.
 
 ## Section C. Which Basis Reads the Bosons: the Cell Test, the Mass Matrix, and the Corner
 
@@ -573,7 +573,7 @@ $iN_{xx}$ charges the lepton line and the red line alike, and the green and blue
 | $T^{L}_{x}=\tfrac12\ell_x$ | $\begin{pmatrix}0&-\tfrac12&0&0\\\tfrac12&0&0&0\\0&0&0&-\tfrac12\\0&0&\tfrac12&0\end{pmatrix}$ | the $\mathrm{SU}(2)_L$ triple: $W^{\pm}$, $W^{3}_{L}$ |
 | $T^{R}_{x}=\tfrac12 r_x$ | $\begin{pmatrix}0&-\tfrac12&0&0\\\tfrac12&0&0&0\\0&0&0&\tfrac12\\0&0&-\tfrac12&0\end{pmatrix}$ | the $\mathrm{SU}(2)_R$ triple: $W^{\pm}_{R}$, $W^{3}_{R}$ |
 
-**These six are not in the fifteen.** They are inside its span, $T^{L}_{a}=-\tfrac12(A_{ta}+A_{bc})$ and $T^{R}_{a}=-\tfrac12(A_{ta}-A_{bc})$, with the labels cycled, so they are half-integer combinations of a leptoquark array and a gluon array. **Half-integer in the physics basis and half of one array in the maths basis**, which is the one place the maths basis is the more compact of the two; §*Where the Maths Basis Wins, Stated Plainly* says so.
+**These six are not in the fifteen.** They are inside its span, $T^{L}_{a}=-\tfrac12(A_{ta}+A_{b})$ and $T^{R}_{a}=-\tfrac12(A_{ta}-A_{b})$, with the labels cycled, so they are half-integer combinations of a leptoquark array and a gluon array. **Half-integer in the physics basis and half of one array in the maths basis**, which is the one place the maths basis is the more compact of the two; §*Where the Maths Basis Wins, Stated Plainly* says so.
 
 ### The Mass Test: the Mass Matrix in Both Bases
 
@@ -610,7 +610,7 @@ and the nine-by-nine corner on $iN_{jk}$ is three copies of $\begin{pmatrix}1&-1
 
 **A correction of language that matters for reading the table.** The massless directions are the **kernel** of $M^{2}$, of dimension nine, and the massive directions are its **image**, of dimension six. **The rank of the matrix is six, which is the dimension of the image and not a count of massless states**; the number of massless states is $15-6=9$, the nullity. **The matrix itself is the same in both bases**, so both have kernel nine and image six, and this is not a difference between them.
 
-**The difference is whether the kernel and the image are spanned by basis vectors.** In the physics basis they are, and the statement is checkable by looking: nine rows of the table say *moves no*, six say *moves yes*. In the maths basis neither is, and the statement needs a sum: the kernel contains $\ell_a-r_a=-2A_{bc}$ and not $\ell_a$, and the image contains $\ell_a+r_a=-2A_{ta}$ and not $\ell_a$. **So the precise form of the complaint is: the mass matrix's kernel and image are not aligned with the maths basis, and they are aligned with the physics basis.** That is not a claim about rank.
+**The difference is whether the kernel and the image are spanned by basis vectors.** In the physics basis they are, and the statement is checkable by looking: nine rows of the table say *moves no*, six say *moves yes*. In the maths basis neither is, and the statement needs a sum: the kernel contains $\ell_a-r_a=-2A_{b}$ and not $\ell_a$, and the image contains $\ell_a+r_a=-2A_{ta}$ and not $\ell_a$. **So the precise form of the complaint is: the mass matrix's kernel and image are not aligned with the maths basis, and they are aligned with the physics basis.** That is not a claim about rank.
 
 ### The Corner Test: $B-L$ Is One Array or Three
 
@@ -709,7 +709,7 @@ Fifteen recomputations, on the printed entries, with the quartet ordered $(t,x,y
 
 ## Summary
 
-The two fifteens are two bases of one algebra and share no array. **Section A prints the physics fifteen and writes each as a sum of maths arrays**: $A_{ta}=-\tfrac12(\ell_a+r_a)$, $A_{bc}=-\tfrac12(\ell_a-r_a)$, $iS_{bc}=-\tfrac12(iN_{bc}+iN_{cb})$, $iS_{ta}=\tfrac12(iN_{bc}-iN_{cb})$, $iD=iN_{xx}+iN_{yy}+iN_{zz}$, and the two colour diagonals as half differences. **Section B prints the maths fifteen and writes each as a sum of physics arrays**: $\ell_a=-A_{ta}-A_{bc}$, $r_a=-A_{ta}+A_{bc}$, $iN_{bc}=iS_{ta}-iS_{bc}$, $iN_{cb}=-iS_{ta}-iS_{bc}$, and the three $iN_{jj}$ with thirds of $iD,d_2,d_3$.
+The two fifteens are two bases of one algebra and share no array. **Section A prints the physics fifteen and writes each as a sum of maths arrays**: $A_{ta}=-\tfrac12(\ell_a+r_a)$, $A_{b}=-\tfrac12(\ell_a-r_a)$, $iS_{b}=-\tfrac12(iN_{b}+iN_{cb})$, $iS_{ta}=\tfrac12(iN_{b}-iN_{cb})$, $iD=iN_{xx}+iN_{yy}+iN_{zz}$, and the two colour diagonals as half differences. **Section B prints the maths fifteen and writes each as a sum of physics arrays**: $\ell_a=-A_{ta}-A_{b}$, $r_a=-A_{ta}+A_{b}$, $iN_{b}=iS_{ta}-iS_{b}$, $iN_{cb}=-iS_{ta}-iS_{b}$, and the three $iN_{jj}$ with thirds of $iD,d_2,d_3$.
 
 Both lists split as six real plus nine imaginary, and the two sixes and the two nines span the same spaces. **The difference is the naming inside each summand**: the maths basis names the two multiplication actions and the nine word products, the physics basis names the leptoquark planes, the colour planes, the corner and the two colour diagonals.
 

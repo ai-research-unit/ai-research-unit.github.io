@@ -570,9 +570,9 @@ Each beam is a ray to three parts in a million. The instrument's signal is a pha
 accurate. Neither corner produces the interference, and neither suppresses it. **The interferometer is a
 counterexample to the sentence "the classical limit removes interference".**
 
-### 7.8 The rainbow: geometric optics gives $42^{\circ}$, Airy gives the supernumeraries
+### 7.8 The rainbow: geometric optics gives $42^{\cir}$, Airy gives the supernumeraries
 
-Descartes' geometric optics gives the primary bow at $42.4^{\circ}$ and the secondary at $50.4^{\circ}$, and it gives
+Descartes' geometric optics gives the primary bow at $42.4^{\cir}$ and the secondary at $50.4^{\cir}$, and it gives
 an infinite intensity at the caustic. Airy's uniform approximation replaces the caustic by an Airy function whose
 width scales as
 
@@ -581,7 +581,7 @@ $$
 $$
 
 with $a$ the drop radius. At $a=2.4683\times10^{31}$ and $\lambda=1.2342\times10^{28}$ this is $6.3\times10^{-3}$ rad, or
-$0.36^{\circ}$, which is the order of the observed spacing of the supernumerary arcs.
+$0.36^{\cir}$, which is the order of the observed spacing of the supernumerary arcs.
 
 **The two corners here are row 4 and its repair.** Geometric optics ($\varepsilon_{\mathrm{ad}}\to0$) gives the angle; the $\varepsilon_{\mathrm{ad}}^{2}$
 term gives the fringe width; the Airy repair gives the fringes themselves. **The rainbow's colour is the wavelength
@@ -605,7 +605,7 @@ so at $d=1.2341\times10^{25}$ lengths the exponent $2\kappa d$ is $10.25$ and $\
 $2.4683\times10^{24}$ the current changes by a factor $7.8$.
 
 **The reading, and the warning.** The exponent is the corner's phase continued to imaginary momentum, and it is
-*invisible at every order in $\varepsilon_{\mathrm{ad}}$*: it is $e^{-c/\varepsilon_{\mathrm{ad}}}$, whose Taylor series at $\varepsilon_{\mathrm{ad}}=0$ is zero. So the
+*invisible at every order in $\varepsilon_{\mathrm{ad}}$*: it is $e^{-1/\varepsilon_{\mathrm{ad}}}$, whose Taylor series at $\varepsilon_{\mathrm{ad}}=0$ is zero. So the
 corner computes the prefactor and needs an extra, non-perturbative statement for the exponent. **The WKB tunnelling
 formula is the corner plus one extension, and the extension is the whole number.**
 
@@ -743,7 +743,7 @@ added only if their envelopes are slow; otherwise the envelope is the object of 
 it.
 
 **Tunnelling, and every exponentially small effect.** The corner produces the prefactor and not the exponent. The
-exponent is $e^{-c/\varepsilon_{\mathrm{ad}}}$, invisible at every order. §7.9.
+exponent is $e^{-1/\varepsilon_{\mathrm{ad}}}$, invisible at every order. §7.9.
 
 **Anything that needs the second variation.** Fringe contrast, diffraction envelopes, Airy and rainbow structure,
 the width of a resonance produced by two close paths. All are order $\varepsilon_{\mathrm{ad}}^{2}$, and all are dropped by

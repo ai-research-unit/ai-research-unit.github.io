@@ -36,7 +36,7 @@ The connection equation is linear, decoupled and sourceless, so superposition is
 
 ### 4. The one exact nonlinear solution
 
-On the trace direction $\Xi=c(t)\mathbb{1}$, with $\tau=\operatorname{tr}\Xi/\sqrt2$,
+On the trace direction $\Xi=(t)\mathbb{1}$, with $\tau=\operatorname{tr}\Xi/\sqrt2$,
 
 $$
 \ddot\tau+m_{t}^{2}\tau+\frac{\Lambda_{4}}{4}\tau^{3}=0,

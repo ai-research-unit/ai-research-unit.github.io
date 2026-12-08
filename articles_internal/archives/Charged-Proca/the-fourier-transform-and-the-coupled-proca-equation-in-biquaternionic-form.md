@@ -39,7 +39,7 @@ $$
 \qquad
 2\pi\nu_{\imath}=\bigl(2\pi\nu_t',2\pi\vec\nu_\Phi\bigr) ,
 \qquad
-2\pi\nu_t'=\frac{\omega}{c} ,
+2\pi\nu_t'=\omega  ,
 $$
 
 with $\varkappa$ the coupling and $A_{\imath}$ the background potential. The shift is a translation of the wave number and not a scaling: the coupling enters as a length and the potential as its inverse.
@@ -67,7 +67,7 @@ the commutator checked on a test function to $1.1\times10^{-5}$. The first displ
 
 The constant-connection licence. The symbol below is the symbol of a differential operator with constant coefficients, which requires a constant background. **A linear background is not constant and its symbol is not defined**; §*The Obstruction: Same Momentum, Different Curvature* handles that case by evaluating at a point and saying so.
 
-The denial of the Legendre reading, once. The transform's variable is not a canonical momentum, and the parent's $d_\Phi=-i \frac{1}{2\pi} c\tilde\partial_\Phi+i\varkappa c\tilde A_\Phi$ is a covariant derivative and not a conjugate momentum. The corpus's second conjugacy is the canonical one, and it is not used here.
+The denial of the Legendre reading, once. The transform's variable is not a canonical momentum, and the parent's $d_\Phi=-i \frac{1}{2\pi}\tilde\partial_\Phi+i\varkappa \tilde A_\Phi$ is a covariant derivative and not a conjugate momentum. The corpus's second conjugacy is the canonical one, and it is not used here.
 
 ## The Symbol in Two Terms
 
@@ -95,7 +95,7 @@ and the symbol's dependence on the coupling is entirely through $\pi_{\imath}=\n
 
 A constant connection has $F_{\imath\jmath}=\partial_{\imath} A_{\jmath}-\partial_{\jmath} A_{\imath}=0$ identically, so the commutator vanishes and the square splitting reduces to the symmetric sum of squares. The symbol of that sum is $-\pi^{2}$, and the identity is an identity and not an approximation.
 
-What the translation does to the spectrum is the parent's shift, read as a symbol. The temporal component of $\pi$ is $f_{\mathrm{frq}}/c+\varkappa\omicron_{\mathrm{pot}}$, so the symbol's evenness is about $\omega=-2\pi \varkappa c\omicron_{\mathrm{pot}}$ and not about zero. A constant potential moves the axis of the symbol's parity, which is the frequency-space form of "a constant potential shifts every energy by $\varkappa\omicron_{\mathrm{pot}}$".
+What the translation does to the spectrum is the parent's shift, read as a symbol. The temporal component of $\pi$ is $f_{\mathrm{frq}}+\varkappa\omicron_{\mathrm{pot}}$, so the symbol's evenness is about $\omega=-2\pi \varkappa \omicron_{\mathrm{pot}}$ and not about zero. A constant potential moves the axis of the symbol's parity, which is the frequency-space form of "a constant potential shifts every energy by $\varkappa\omicron_{\mathrm{pot}}$".
 
 $\vec\pi=h\,\vec\nu_\Phi-q\vec A$ means the symbol's dependence on $\vec\nu_\Phi$ is a translation, so the dispersion's minimum sits at $2\pi\vec\nu_\Phi=-\varkappa\vec A$. A constant vector potential moves the dispersion's centre and not its shape, and the symbol's translation is exactly that statement.
 
@@ -190,7 +190,7 @@ The covariant Lorenz condition's exactness is the parent's and it is quoted, not
 
 The coupled Proca operator's symbol is two terms. The first is the free symbol at the shifted four-momentum $\pi_{\imath}=\nu_{\imath}-q A_{\imath}$, which is the translation; the second is $2\pi i\varkappaF_{\Phi}$, which is the commutator of two covariant derivatives and is the obstruction. The decomposition is the parent's square-splitting identity, transformed term by term, and there is no third term because the identity has two.
 
-At a constant connection the obstruction vanishes identically and the symbol is $-\pi^{2}$ times the identity: the translation is exact, the dispersion is $\pi^{2}=4\pi^{2}\nu_m^{2}$, and a constant potential moves the axis of the symbol's parity to $\omega=-2\pi \varkappa c\omicron_{\mathrm{pot}}$.
+At a constant connection the obstruction vanishes identically and the symbol is $-\pi^{2}$ times the identity: the translation is exact, the dispersion is $\pi^{2}=4\pi^{2}\nu_m^{2}$, and a constant potential moves the axis of the symbol's parity to $\omega=-2\pi \varkappa \omicron_{\mathrm{pot}}$.
 
 At a varying connection the obstruction is not removable. Two connections can agree in $\pi$ at a point and differ in $F$ there — the example is $A^{(1)}=0$ against $A^{(2)}$ with $A_1=b\,r_2'$, whose $\lvert F_{21}\rvert=0.9$ while both connections vanish at the origin. So the symbol at a point is not a function of the momentum at that point, and a Fourier description is wrong by exactly the curvature.
 
@@ -203,8 +203,8 @@ The mass does not enter the obstruction: the mass term is $-\nu_m^{2}\delta$, wh
 | $\varkappa$ | The coupling; a length whose inverse multiplies the potential |
 | $A_{\imath}$ | The background potential |
 | $\pi_{\imath}=\nu_{\imath}-q A_{\imath}$ | The shifted four-momentum; the symbol's argument |
-| $2\pi\nu_t'=\omega/c$, $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ | The free four-wave-number and its interval |
-| $\nu_m=mc$ | The mass wave number |
+| $2\pi\nu_t'=\omega$, $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ | The free four-wave-number and its interval |
+| $\nu_m=m$ | The mass wave number |
 | $\sigma_{\mathrm{gco}}=-\pi^{2}+2\pi i\varkappaF_{\Phi}$ | The coupled symbol; translation plus obstruction |
 | $F_{\Phi,\imath\jmath}$ | The curvature; $\lvert F_{21}\rvert=0.9$ in the example |
 | $2\pi i\varkappa\mathrm{Vect}(\tilde A_\Phi^{\natural}\tilde A)$ | The field strength's extra term; $0.7$ to $12$ over $100$ draws |

@@ -33,7 +33,7 @@ The covariant Madelung pair, the kinetic momentum in the transport current, the 
 
 The restriction is the free one, and the coupling does not remove it. The parent's pair is the central field's, $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_{t}$, and that class is invariant only under a central Hamiltonian. The limit is therefore defined on the central class here as it is in the free companion, and for the same reason.
 
-Conventions. Those of the coupled polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; the connection $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_{t}+\vec A$ with $\omicron_{\mathrm{pot}}=c\,a'_{t}$; the covariant derivative $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$; the operator $H_{\mathrm{gco}}=\tilde{\vec\pi}^{\,2}/2m+q\omicron_{\mathrm{pot}}+V$ with $\tilde{\vec\pi}=-i \frac{1}{2\pi}\nabla-q\vec A$; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $q$ the electric charge, real; $\Delta_\Phi$ the Laplacian of the material sector.
+Conventions. Those of the coupled polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; the connection $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_{t}+\vec A$ with $\omicron_{\mathrm{pot}}=\,a'_{t}$; the covariant derivative $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iq\tilde A_\Phi$; the operator $H_{\mathrm{gco}}=\tilde{\vec\pi}^{\,2}/2m+q\omicron_{\mathrm{pot}}+V$ with $\tilde{\vec\pi}=-i \frac{1}{2\pi}\nabla-q\vec A$; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $q$ the electric charge, real; $\Delta_\Phi$ the Laplacian of the material sector.
 
 ## The Two Equations and Where the Connection Sits
 
@@ -164,7 +164,7 @@ A ray-level statement that survives a limit unchanged is rare, and this one carr
 **The deleted term is the same function as in the free case.**
 
 $$
-Q=-\frac{c}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho},
+Q=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho},
 $$
 
 with the ordinary Laplacian and no potential in it. The coupling does not enter, and the reason is one sentence long: the covariant derivative acts on the phase, the quantum potential is built from the scale, and the scale is inert under the symmetry group.
@@ -225,7 +225,7 @@ Order two is the free quantum potential, with the free size and the free non-uni
 | $\varrho>0$ | The scale; the density is $\varrho^{2}$ on the central field |
 | $\theta_{\mathrm{pha}}$, $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The central angle; the action |
 | $\varepsilon e_{t}$ | The rotor on the central field |
-| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_{t}+\vec A$ | The connection; $\omicron_{\mathrm{pot}}$ the scalar potential |
+| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_{t}+\vec A$ | The connection; $\omicron_{\mathrm{pot}}$ the scalar potential |
 | $q$ | The electric charge; the parent's $ϙ=-q$ |
 | $\vec\pi=\vec\nabla_\Phi S-q\vec A$ | Mechanical momentum |
 | $\mathcal E=-\frac{1}{2\pi}\partial_{t'}\theta_{\mathrm{pha}}-q\omicron_{\mathrm{pot}}$ | Kinetic energy |

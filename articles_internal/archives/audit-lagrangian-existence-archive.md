@@ -341,9 +341,9 @@ The fluid articles are a third dress on the same functional. *Spin-Half Fluid*: 
 | # | action | what it is | status |
 |---|---|---|---|
 | 2 | QCD | $-\tfrac14\sum_{a,\imath,\jmath}G_{a,\imath\jmath}G_{a,\imath\jmath}+\sum_f\bar\Xi_f(i\gamma D-m_f)\Xi_f+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}$; the gluon is spin $1$ and the quark spin $\tfrac12$ in one display | transcribed |
-| 3 | Nonlinear sigma model | $-\tfrac{f^{2}}{2}\int\mathrm{Sc}(\bar j_{\imath} j_{\imath})$ on a unit element; the principal chiral model | native carrier, imported $f$ |
-| 4 | Chiral pion | $\mathcal L_\pi^{(2)}=-\tfrac{f_\pi^{2}}{2}\sum\mathrm{Sc}(\partial U\,\partial U^{\natural})$ plus the mass term; the same model at the pion's normalisation | effective |
-| 5 | Skyrme | adds $+\tfrac{1}{16e^{2}}\mathrm{Sc}([j_{\imath},j_{\jmath}][j_{\imath},j_{\jmath}])$: fourth order, so a different equation | effective |
+| 3 | Nonlinear sigma model | $-\tfrac{f^{2}}{2}\int\mathrm{S}(\bar j_{\imath} j_{\imath})$ on a unit element; the principal chiral model | native carrier, imported $f$ |
+| 4 | Chiral pion | $\mathcal L_\pi^{(2)}=-\tfrac{f_\pi^{2}}{2}\sum\mathrm{S}(\partial U\,\partial U^{\natural})$ plus the mass term; the same model at the pion's normalisation | effective |
+| 5 | Skyrme | adds $+\tfrac{1}{16e^{2}}\mathrm{S}([j_{\imath},j_{\jmath}][j_{\imath},j_{\jmath}])$: fourth order, so a different equation | effective |
 | 6 | Axion | $\tfrac12(\partial a)^{2}-V(a)+\tfrac{a}{f_a}\tfrac{g_s^{2}}{32\pi^{2}}F\tilde F$ | effective |
 
 **Two layers, and the spin bands do not separate them.** The transcribed QCD action is fundamental and carries two spins. The three chiral actions are native low-energy functionals on the algebra's own field, and "none is an action of QCD" (`articles_internal/internal-summaries-physics/internal-summary-physics-of-the-strong-interaction.md:481`). No native gluon action exists.
@@ -377,9 +377,9 @@ The spin bands here file parent equations, not terms.
 
 | # | action | readings folded in |
 |---|---|---|
-| 14 | Free Proca: $\tfrac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)-\tfrac12 4\pi^{2}\nu_m^{2}\langle\tilde A_\Phi\rangle_\natural$; the mass term supplies the Lorenz condition | polar, momentum space, the spin-one fluid |
+| 14 | Free Proca: $\tfrac12\mathrm{Re}\,\mathrm{S}(\tilde F\tilde F)-\tfrac12 4\pi^{2}\nu_m^{2}\langle\tilde A_\Phi\rangle_\natural$; the mass term supplies the Lorenz condition | polar, momentum space, the spin-one fluid |
 | 15 | Coupled Proca: the same display with $\tilde F$ from $\tilde\nabla_{\mathrm{gco}}$ | polar, momentum space, the charged spin-one fluid |
-| 16 | Free Maxwell: $\tfrac{\epsilon}{2}\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)$; one term, no mass, the abelian limit | — |
+| 16 | Free Maxwell: $\tfrac{\epsilon}{2}\mathrm{Re}\,\mathrm{S}(\tilde F\tilde F)$; one term, no mass, the abelian limit | — |
 
 **Electromagnetism has no bands of its own; its action is filed here.** The free action is 16; the coupled ones are 15 and the coupled scalars, spinors and fluids below.
 
@@ -387,9 +387,9 @@ The spin bands here file parent equations, not terms.
 
 | # | action | readings folded in |
 |---|---|---|
-| 17 | Free Dirac: $\int\mathrm{Re}\,\mathrm{Sc}[\tilde\Xi_L^{*}\tilde\nabla^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\tilde\nabla\tilde\Xi_R-2\pi\nu_m(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L)]$; first order, mass as a cross term | polar, momentum space, the spin-half fluid, the "non-quantum" display (verbatim) |
+| 17 | Free Dirac: $\int\mathrm{Re}\,\mathrm{S}[\tilde\Xi_L^{*}\tilde\nabla^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\tilde\nabla\tilde\Xi_R-2\pi\nu_m(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L)]$; first order, mass as a cross term | polar, momentum space, the spin-half fluid, the "non-quantum" display (verbatim) |
 | 18 | Coupled Dirac: the same with covariant derivatives on both chiral parts | polar, momentum space, the charged spin-half fluid |
-| 19 | Quantum electrodynamics: the Dirac pair and $\tfrac{\epsilon}{2}\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)$ in one functional | — |
+| 19 | Quantum electrodynamics: the Dirac pair and $\tfrac{\epsilon}{2}\mathrm{Re}\,\mathrm{S}(\tilde F\tilde F)$ in one functional | — |
 
 **19 is a genuine third field content**, not a chart: the first functional in the corpus to carry a fermion and a connection together.
 
@@ -400,7 +400,7 @@ The spin bands here file parent equations, not terms.
 | 20 | Free Klein–Gordon: second-order $\Box_\Phi$ on $\tilde\Xi$ | polar, momentum space |
 | 21 | Interacting scalar: adds $-\tfrac{\varpi_{\mathrm{cpl}}}{4}N^{2}$, a quartic in the invariant, so the equation gains a cubic | — |
 | 22 | Coupled Klein–Gordon: covariant derivatives plus the Maxwell term, two fields in one functional | polar, momentum space |
-| 23 | Relativistic scalar fluid: $-\tfrac{m\varrho}{2}[\sum V_\Phi V_\Phi+c^{2}]-\tfrac{c}{8\pi^{2}\nu_m}\sum(\partial\varrho)^{2}$; the gradient energy is the d'Alembertian, so it is **indefinite** | the charged spin-zero fluid is 24 |
+| 23 | Relativistic scalar fluid: $-\tfrac{m\varrho}{2}[\sum V_\Phi V_\Phi+]-\frac{1}{8\pi^{2}\nu_m}\sum(\partial\varrho)^{2}$; the gradient energy is the d'Alembertian, so it is **indefinite** | the charged spin-zero fluid is 24 |
 | 24 | Coupled scalar fluid: density and phase, the connection inside the phase's derivative | — |
 | 25 | Goldstone effective action: every term carries a derivative, so no term without one can appear; the soft limit is a property of the functional's structure and not of the dynamics that produced it | — |
 
@@ -410,7 +410,7 @@ The spin bands here file parent equations, not terms.
 
 | # | action | readings folded in |
 |---|---|---|
-| 26 | Free Schrödinger: $\int\mathrm{d}r'_t\,\mathrm{Sc}[\tfrac{ihc}{4\pi}(\tilde\Xi^{*}\partial\tilde\Xi-\partial\tilde\Xi^{*}\tilde\Xi)-\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi]$; first order in time | polar, momentum space, frequency domain, the Schrödinger fluid and the charged Schrödinger fluid (both filed in the RQT slot) |
+| 26 | Free Schrödinger: $\int\mathrm{d}r'_t\,\mathrm{S}[\tfrac{ih}{4\pi}(\tilde\Xi^{*}\partial\tilde\Xi-\partial\tilde\Xi^{*}\tilde\Xi)-\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi]$; first order in time | polar, momentum space, frequency domain, the Schrödinger fluid and the charged Schrödinger fluid (both filed in the RQT slot) |
 | 27 | Coupled Schrödinger: covariant time and space derivatives | polar, momentum space |
 | 28 | Schrödinger at the classical rung: the second-order-in-density term dropped | — |
 | 29 | Coupled Schrödinger at the classical rung: $S_{\mathrm{cpl}}$ and $S_{\mathrm{cl}}$, the charge entering the phase's gradient alone | — |
@@ -424,7 +424,7 @@ The category that contributes most to the count, because a limit that drops a te
 | 30 | Proca fluid: $\tfrac12\sum\varepsilon_{\imath}(\partial_{\imath}\varrho)^{2}-\tfrac12 4\pi^{2}\nu_m^{2}\varrho^{2}$ plus the frame's terms; the only layer with no $\tfrac{h}{2\pi}$ in its derivative | the mass-shell relation becomes an Euler–Lagrange equation of the density |
 | 31 | Coupled Proca fluid: $\kappa^{\mathrm{kin}}$ in place of the derivative | the connection enters the frame's transport |
 | 32 | Pauli: adds $\tfrac{q}{m}\vec S\cdot\vec B$ | the spin couples to the field and nothing else does |
-| 33 | Coupled Dirac, $S_{\mathrm{op}}$: the phase's rate, the potential, $mc^{2}\varrho^{2}$ and the gradient terms | the first-order action read in differential forms |
+| 33 | Coupled Dirac, $S_{\mathrm{op}}$: the phase's rate, the potential, $m\varrho^{2}$ and the gradient terms | the first-order action read in differential forms |
 | 34 | Coupled Dirac, $S_{\mathrm{box}}$: the same with the gradients dropped | a smaller domain, so a different variational problem |
 | 35 | Central scalar with a source: $-\tfrac12\sum(\partial_{\imath}\xi)^{2}-\tfrac1{24}4\pi^{2}\nu_m^{2}\xi^{2}+g\rho\,\xi$ | a real central scalar, not the complex field; the source term is its own |
 | 36 | Scalar fluid at the classical rung: the density gradient dropped, the shell alone | the gradient term disappears, so the equation changes order |
@@ -634,7 +634,7 @@ No article text is edited except E1, which gains its hub paragraph. No build fil
 
 **The section states two things, and they are independent.**
 
-1. **Each symmetry group decides which spin carriers exist for it and which terms survive invariance.** The bound of three is the algebra's and is the same everywhere; the content inside the bound is the group's. $\mathrm{SU}(3)$ has a spinor and a vector and no scalar; $\mathrm{U}(1)$ has the vector only; $\mathrm{SU}(2)\times\mathrm{U}(1)$ has all three. On the density side the group enters twice: in the candidate space ($d_{abc}$ exists for $\mathrm{SU}(3)$/$\mathrm{SU}(4)$ and vanishes for $\mathrm{SU}(2)$) and in the condition (the transformation law tested is the group's).
+1. **Each symmetry group decides which spin carriers exist for it and which terms survive invariance.** The bound of three is the algebra's and is the same everywhere; the content inside the bound is the group's. $\mathrm{SU}(3)$ has a spinor and a vector and no scalar; $\mathrm{U}(1)$ has the vector only; $\mathrm{SU}(2)\times\mathrm{U}(1)$ has all three. On the density side the group enters twice: in the candidate space ($d_{ab}$ exists for $\mathrm{SU}(3)$/$\mathrm{SU}(4)$ and vanishes for $\mathrm{SU}(2)$) and in the condition (the transformation law tested is the group's).
 2. **Whether a Lagrangian exists at all for a given carrier is decided by Helmholtz's conditions, which do not know about groups.** The viscous term has no group anywhere near it; a non-variational equation is non-variational in every sector.
 
 **The error B.5 and B.9 contained.** The funnel was described as reaching *the same short list in four sectors*, and that was used as evidence that the group is not what decides. **The coincidence is real at dimension four only, and it is a fact about dimension**, not about groups: $\operatorname{tr}F^3$ ($d=6$) and the Pauli term ($d=5$) are outside the range where the four lists could differ. **At dimension six the lists differ by rank**, because the invariant ring is $\operatorname{tr}F^k$, $k=2,\dots,N$.
@@ -645,7 +645,7 @@ No article text is edited except E1, which gains its hub paragraph. No build fil
 |---|---|
 | `physics.md`, section head | the two claims stated as the section's charter, verbatim, before the filter list |
 | `what-a-group-can-accept-...` | opening recast: the group **selects the sector's spin content**; the roster is the bound, not the decision |
-| `one-obstruction-four-groups-...` | new §*What the Groups Do Decide*: the exclusion is group-blind, the survivor set is group-specific, and $d_{abc}$ decides $\operatorname{tr}F^3$ at $d=6$ |
+| `one-obstruction-four-groups-...` | new §*What the Groups Do Decide*: the exclusion is group-blind, the survivor set is group-specific, and $d_{ab}$ decides $\operatorname{tr}F^3$ at $d=6$ |
 | `the-closure-of-the-term-list-...` | the $F^3$ row and three summary sentences now distinguish *out of range at $d=4$* from *group-decided at $d=6$* |
 
 Plus the same correction in `which-terms-survive-...` (the group's two entries) and in the internal summary (§Introduction and §5).

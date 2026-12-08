@@ -42,7 +42,7 @@ where $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ is the action and $\ti
 
 **Scope.** The connection is treated as an external field with a constant or a varying profile, and the equation is the component equation of the element companion — the one that decouples, that the action produces, and that the current belongs to. The element companion's other equation, $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$, is the subject of §*What the Chart Cannot Carry*, where the chart shows why it is not a two-function system. The operator setting, in which the amplitude and the action are functions of the coordinates and the equation becomes a PDE, is the Madelung problem of the standard literature and is cited rather than re-derived.
 
-**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $^{*}$ is Hermitian conjugation and $^{\natural}$ quaternion conjugation; $\mathrm{Sc}$ is the coefficient of $e_t$. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout. The material time is $r'_t=c\,t'$, the d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$, and $\nu_m=mc$. The connection is $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ and $\vec A$ real, and the coupling is $ϙ$.
+**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $^{*}$ is Hermitian conjugation and $^{\natural}$ quaternion conjugation; $\mathrm{Sc}$ is the coefficient of $e_t$. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout. The material time is $r'_t=t'$, the d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$, and $\nu_m=m$. The connection is $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ and $\vec A$ real, and the coupling is $ϙ$.
 
 ## The Word and Its Domain
 
@@ -94,18 +94,18 @@ So in the temporal slot the connection adds to the *scale* bracket and in the sp
 **The physical reading.** The temporal slot's share is a real addition to $\partial_{r'_t}\ln \varrho$ and the spatial slots' shares are imaginary additions to $\partial_{\imath}\theta_{\mathrm{pha}}$; together they are one substitution in the four-momentum,
 
 $$
-\frac{1}{2\pi} c\,P_t=E+ϙ c\,a'_t,
+\frac{1}{2\pi}\,P_t=E+ϙ \,a'_t,
 \qquad
  \frac{1}{2\pi}\vec P=\vec p-q\vec A,
 \qquad
-E=-\frac{1}{2\pi} c\,\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_t},
+E=-\frac{1}{2\pi}\,\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_t},
 \quad
 \vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}} ,
 $$
 
 and the scalar and vector potentials are the two slots of one element, so the two classical substitutions are one substitution and no relative sign can be chosen. The signs as written are the metric's: the temporal slot enters the mass shell with a plus on the potential and the spatial slots with a plus on the potential too, and the two pluses look opposite because the temporal slot enters the shell with a minus overall.
 
-**One $i$, in the temporal slot.** The bracket's temporal coefficient and the physical temporal momentum are not the same letter. The bracket is a sum of four types, and its temporal coefficient is central imaginary — the same $i$ that makes the temporal coefficient of $\tilde P_\Phi$ equal $i(E/c)$ in the free article. So $\kappa_{\mathrm{kin},t}=-i\,P_t$ and $\kappa_{\mathrm{kin},\imath}=P_{\imath}$: the physical momentum is the bracket's coefficient with the $i$ removed from the temporal slot. The square is therefore $\bigl(\kappa_{\mathrm{kin},t}\bigr)^{2}=-P_t^{2}$, and the mass shell carries $P_t^{2}-\lvert\vec P\rvert^{2}$ with the minus in front of the temporal term coming from that $i$. The article uses $P$ for the physical components and $\kappa_{\mathrm{kin}}$ for the bracket's, and keeps them apart.
+**One $i$, in the temporal slot.** The bracket's temporal coefficient and the physical temporal momentum are not the same letter. The bracket is a sum of four types, and its temporal coefficient is central imaginary — the same $i$ that makes the temporal coefficient of $\tilde P_\Phi$ equal $i(E)$ in the free article. So $\kappa_{\mathrm{kin},t}=-i\,P_t$ and $\kappa_{\mathrm{kin},\imath}=P_{\imath}$: the physical momentum is the bracket's coefficient with the $i$ removed from the temporal slot. The square is therefore $\bigl(\kappa_{\mathrm{kin},t}\bigr)^{2}=-P_t^{2}$, and the mass shell carries $P_t^{2}-\lvert\vec P\rvert^{2}$ with the minus in front of the temporal term coming from that $i$. The article uses $P$ for the physical components and $\kappa_{\mathrm{kin}}$ for the bracket's, and keeps them apart.
 
 **What the type statement does not say.** It does not say that the potential cannot affect the frame. It says that the potential cannot affect the frame *through the additive term*, which is the only place the connection appears before the equation is used. The frame responds to the potential through the equation, because the equation relates the brackets to one another and a shift in one moves the others; the shift in the phase bracket moves the amplitude through the mass-shell relation, and the frame follows. The distinction is the difference between where the coupling sits and what it does, and the Proca companion draws the same distinction for the rotor.
 
@@ -152,7 +152,7 @@ The parenthesis is a central element, so it commutes with $e_t$ and the whole fa
 $$
 \boxed{\;
 \bigl(\partial_{r'_t}S_{\tilde\Xi}-ϙ\,a'_t\bigr)^{2}-\bigl\lvert\nabla S_{\tilde\Xi}-q\vec A\bigr\rvert^{2}
-=m^{2}c^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho}\;}
+=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho}\;}
 $$
 $$
 \boxed{\;
@@ -162,15 +162,15 @@ $$
 
 with $\rho_{\mathrm{num}}=\varrho^{2}$ and $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$. The first is the amplitude equation and the second the transport equation, and both are the parent's with the two substitutions of the introduction and with nothing else changed.
 
-**The first equation is the mass shell with the mechanical momentum.** Writing $E=-\frac{1}{2\pi} c\,\partial_{r'_t}\theta_{\mathrm{pha}}$ and $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ and dividing by $\frac{1}{4\pi^{2}}c^{2}$,
+**The first equation is the mass shell with the mechanical momentum.** Writing $E=-\frac{1}{2\pi}\,\partial_{r'_t}\theta_{\mathrm{pha}}$ and $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ and dividing by $\frac{1}{4\pi^{2}}1$,
 
 $$
-\frac{\bigl(E+ϙ c\,a'_t\bigr)^{2}}{c^{2}}-\bigl\lvert\vec p-q\vec A\bigr\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}},
+\bigl(E+ϙ \,a'_t\bigr)^{2} -\bigl\lvert\vec p-q\vec A\bigr\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}},
 \qquad
-Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho},
 $$
 
-so the sum $E+ϙca'_t$ is the mechanical energy and $\vec p-q\vec A$ the mechanical momentum, and the mass shell is shifted by the quantum potential exactly as in the free article. The quantum potential is unchanged because it is $-\frac{c}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$ and $\varrho$ is not touched by the coupling; in the logarithmic form of the free article it is a functional of $\rho_{\mathrm{num}}$ alone, and the density is the density.
+so the sum $E+ϙca'_t$ is the mechanical energy and $\vec p-q\vec A$ the mechanical momentum, and the mass shell is shifted by the quantum potential exactly as in the free article. The quantum potential is unchanged because it is $-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$ and $\varrho$ is not touched by the coupling; in the logarithmic form of the free article it is a functional of $\rho_{\mathrm{num}}$ alone, and the density is the density.
 
 **The second equation is the continuity of the mechanical current.** Dividing by $m$ and reading the two factors as the density and the current, it is
 
@@ -180,7 +180,7 @@ $$
 \vec j_{\mathrm{mech}}=\frac{\rho_{\mathrm{num}}}{m}\bigl(\vec p-q\vec A\bigr),
 $$
 
-with the temporal slot carrying $c\rho_{\mathrm{chg}}$ as in the free article. The current is the density times the mechanical four-velocity, and the statement is the same divergence form because the potential's contribution is a divergence of a product and not a source.
+with the temporal slot carrying $\rho_{\mathrm{chg}}$ as in the free article. The current is the density times the mechanical four-velocity, and the statement is the same divergence form because the potential's contribution is a divergence of a product and not a source.
 
 **What the coupling does not change.** The quantum potential, the density $\varrho^{2}$, the sign of the charge, the nodal set, and the exactness of the equivalence between the pair and the equation. What it changes is the relation between the phase gradient and the momentum, and therefore everything that reads a momentum.
 
@@ -191,7 +191,7 @@ with the temporal slot carrying $c\rho_{\mathrm{chg}}$ as in the free article. T
 $$
 \tilde J_\Phi=\frac{\rho_{\mathrm{num}}}{m}\,\tilde P_{\mathrm{mech},\Phi} ,
 \qquad
-\tilde P_{\mathrm{mech},\Phi}=i\,\frac{E+ϙ c\,a'_t}{c}\,e_t+\bigl(\vec p-q\vec A\bigr),
+\tilde P_{\mathrm{mech},\Phi}=i\,E+ϙ \,a'_t \,e_t+\bigl(\vec p-q\vec A\bigr),
 $$
 
 and it is invariant: the phase's shift and the potential's shift cancel inside each component, which is the chart's form of the element companion's statement that every derivative in the current is covariant. The free current was not invariant, and the coupling repairs that. It does not repair the sign: on the negative-frequency branch the temporal component is negative, and the positive definiteness of $\rho_{\mathrm{num}}$ is exactly as absent as it was.
@@ -279,7 +279,7 @@ $$
 so it touches the scale bracket in the temporal slot and the phase bracket in the spatial ones and cannot reach the boost or the rotor. For a central field the covariant derivative factors exactly, $\tilde\nabla_{\mathrm{gco},\Phi,\imath}(\varrho e^{i\theta}e_t)=e^{i\theta}(\partial_{\imath} \varrho+i\varrho\kappa_{\mathrm{kin},\imath})e_t$, and the pair becomes
 
 $$
-\bigl(\partial_{r'_t}S_{\tilde\Xi}-ϙa'_t\bigr)^{2}-\bigl\lvert\nabla S_{\tilde\Xi}-q\vec A\bigr\rvert^{2}=m^{2}c^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
+\bigl(\partial_{r'_t}S_{\tilde\Xi}-ϙa'_t\bigr)^{2}-\bigl\lvert\nabla S_{\tilde\Xi}-q\vec A\bigr\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
 \qquad
 \vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}(\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A)\bigr)-\frac{\partial}{\partial r'_t}\bigl(\rho_{\mathrm{num}}(\partial_{r'_t}S_{\tilde\Xi}-ϙa'_t)\bigr)=0 .
 $$
@@ -301,12 +301,12 @@ The quantum potential and the density are unchanged; the momentum is not, the cu
 | $ϙ$ | The coupling |
 | $\frac{1}{2\pi} cP_t=E+ϙca'_t$, $\frac{1}{2\pi}\vec P=\vec p-q\vec A$ | The mechanical four-momentum |
 | $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\pi ϙA_{\imath}$ | The covariant bracket's coefficient; $\kappa_{\mathrm{kin},t}=-iP_t$ |
-| $E=-\frac{1}{2\pi} c\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ | The free four-momentum |
-| $Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}$ | The quantum potential; unchanged by the coupling |
+| $E=-\frac{1}{2\pi}\,\partial_{r'_t}\theta_{\mathrm{pha}}$, $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ | The free four-momentum |
+| $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}$ | The quantum potential; unchanged by the coupling |
 | $\vec j_{\mathrm{mech}}=\frac{\rho_{\mathrm{num}}}{m}(\vec p-q\vec A)$ | The mechanical current |
 | $\vartheta_{\mathrm{cph}}=2\pi ϙ\Lambda$ | The central phase translation |
 | $\tilde F$ | The field strength; one type in the algebra, four brackets in the chart |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 
 ## Further Reading
 

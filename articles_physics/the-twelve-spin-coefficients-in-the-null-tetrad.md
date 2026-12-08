@@ -14,10 +14,10 @@ The separation held throughout is the one the companion article established and 
 The tetrad is a frame, and a connection is expressed in a frame through its coefficients. Suppose a linear connection $\vec\nabla_\Phi$ on the material sector is given, metric-compatible with $\langle\cdot,\cdot\rangle_{\natural}$; the parent article records that the algebra carries such a connection but does not select one. For tetrad legs $e_a,e_b,e_c$ define
 
 $$
-\Gamma_{abc} := (\nabla_a e_b)\cdot e_c, \qquad \nabla_a := \nabla_{e_a}.
+\Gamma_{ab} := (\nabla_a e_b)\cdot e_c, \qquad \nabla_a := \nabla_{e_a}.
 $$
 
-Metric compatibility, $\nabla_a(e_b\cdot e_c)=0$, gives $\Gamma_{abc}+\Gamma_{acb}=0$, so the coefficients are antisymmetric in the last two tetrad indices. For each $a$ this is a $4\times4$ antisymmetric matrix with six independent entries, the connection being real, so $\Gamma_{abc}$ has $4\times6=24$ real independent components — that is, **twelve complex** ones. These twelve complex numbers, written in the standard names, are the **spin coefficients**:
+Metric compatibility, $\nabla_a(e_b\cdot e_c)=0$, gives $\Gamma_{ab}+\Gamma_{acb}=0$, so the coefficients are antisymmetric in the last two tetrad indices. For each $a$ this is a $4\times4$ antisymmetric matrix with six independent entries, the connection being real, so $\Gamma_{ab}$ has $4\times6=24$ real independent components — that is, **twelve complex** ones. These twelve complex numbers, written in the standard names, are the **spin coefficients**:
 
 $$
 \kappa,\ \sigma,\ \rho,\ \tau; \qquad \pi,\ \varsigma_{\mathrm{nps}},\ \mu,\ \jmath; \qquad \varepsilon,\ \gamma,\ \beta,\ \alpha .
@@ -31,15 +31,15 @@ $$
 
 where $D=\sum_a l_a\nabla_a$, $\mathcal{N}_{\mathrm{NP}}=\sum_a n_a\nabla_a$, $\delta=\sum_a m_a\nabla_a$ and $\bar\delta=\sum_a \bar m_a\nabla_a$ are the directional derivatives along the tetrad. The second four are the analogous contractions of $\vec\nabla_\Phi n$, and the last four complete the components of $\vec\nabla_\Phi l$ and $\vec\nabla_\Phi n$ along $l$ and $n$ themselves. The overall signs are convention-dependent — the literature does not agree on them, and the definitions are stated here only to fix the pattern — but the count and the identification of the twelve as components of one connection are not.
 
-In the framework the connection is valued in the bivector subspace. The parent article identifies the Lorentz Lie algebra $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$ with the six-dimensional subspace $\{\vec G : \mathrm{Sc}(\vec G)=0\}$ — equivalently, under the matrix realization, the traceless $2\times2$ matrices — spanned by $\vec e_x,\vec e_y,\vec e_z$ and $i\vec e_x,i\vec e_y,i\vec e_z$, which is the complex-pure-vector subspace of $\mathbb{B}$. A connection 1-form takes values in that subspace and has one component per tetrad direction, giving
+In the framework the connection is valued in the bivector subspace. The parent article identifies the Lorentz Lie algebra $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$ with the six-dimensional subspace $\{\vec G : \mathrm{S}(\vec G)=0\}$ — equivalently, under the matrix realization, the traceless $2\times2$ matrices — spanned by $\vec e_x,\vec e_y,\vec e_z$ and $i\vec e_x,i\vec e_y,i\vec e_z$, which is the complex-pure-vector subspace of $\mathbb{B}$. A connection 1-form takes values in that subspace and has one component per tetrad direction, giving
 
 $$
 \underbrace{6}_{\text{real dim } \mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}} \ \times\ \underbrace{4}_{\text{tetrad directions}} \ =\ 24 \ \text{real}\ =\ 12 \ \text{complex},
 $$
 
-the same count as the antisymmetry of $\Gamma_{abc}$ gave. The biquaternionic statement of the spin coefficients is therefore: **they are the components, in the null tetrad, of an $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$-valued 1-form** — a $\mathbb{B}$-valued connection, since the bivectors sit inside $\mathbb{B}$.
+the same count as the antisymmetry of $\Gamma_{ab}$ gave. The biquaternionic statement of the spin coefficients is therefore: **they are the components, in the null tetrad, of an $\mathrm{SL}(2,\mathbb{C})_{\mathbb{R}}$-valued 1-form** — a $\mathbb{B}$-valued connection, since the bivectors sit inside $\mathbb{B}$.
 
-The third count is the arithmetic of the two arithmetic identities above read backwards. The antisymmetry leaves six real numbers per leg, and the bivector has six real dimensions; that the two sixes agree is not a coincidence but the statement that a metric-compatible connection is a bivector-valued 1-form, and it is the reason the twelve complex spin coefficients and the twenty-four real $\Gamma_{abc}$ are the same object in two notations.
+The third count is the arithmetic of the two arithmetic identities above read backwards. The antisymmetry leaves six real numbers per leg, and the bivector has six real dimensions; that the two sixes agree is not a coincidence but the statement that a metric-compatible connection is a bivector-valued 1-form, and it is the reason the twelve complex spin coefficients and the twenty-four real $\Gamma_{ab}$ are the same object in two notations.
 
 ## The Four Directional Derivatives
 
@@ -94,7 +94,7 @@ That is why the boost is not an automorphism of the algebra and the twelve are n
 
 In flat spacetime with the constant tetrad of the companion article, every $\vec\nabla_\Phi e_a$ vanishes and all twelve coefficients are zero. That is the calibration: the coefficients are not intrinsic to a point, they are the failure of the frame to be covariantly constant.
 
-Three readings of that failure are worth separating, because the literature uses all three and they are not the same statement. The coefficients are the **connection in the frame** — the twenty-four real numbers $\Gamma_{abc}$ in another notation. They are the **non-integrability of the frame** — the six commutators of the four directional derivatives, which vanish exactly when the frame is a coordinate frame, and which vanish for the constant tetrad above. And on a null congruence they are the **optical scalars**: $\rho$ is the expansion and $\sigma$ the shear of the congruence of $l$, in the sense that their real and imaginary parts give the divergence and the shear of the ray family. The first reading is the definitional one, the second explains why the same twelve appear in commutators, and the third is the one that carries physical content.
+Three readings of that failure are worth separating, because the literature uses all three and they are not the same statement. The coefficients are the **connection in the frame** — the twenty-four real numbers $\Gamma_{ab}$ in another notation. They are the **non-integrability of the frame** — the six commutators of the four directional derivatives, which vanish exactly when the frame is a coordinate frame, and which vanish for the constant tetrad above. And on a null congruence they are the **optical scalars**: $\rho$ is the expansion and $\sigma$ the shear of the congruence of $l$, in the sense that their real and imaginary parts give the divergence and the shear of the ray family. The first reading is the definitional one, the second explains why the same twelve appear in commutators, and the third is the one that carries physical content.
 
 The third reading is where the framework's null structure pays. Expansion and shear are properties of a family of the algebra's zero divisors, so they describe the congruence of a **null direction field** that the algebra already names, and they do so at the level of the derivative along that field. Nothing in the definition of $\rho$ and $\sigma$ needs an orthonormal frame; the whole apparatus is native to the null basis, which is the reason the formalism was built on it.
 

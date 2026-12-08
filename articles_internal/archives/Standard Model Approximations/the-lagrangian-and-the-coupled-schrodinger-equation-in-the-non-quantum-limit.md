@@ -8,7 +8,7 @@ Write the parent's coupled polar action, delete the one term carrying a spatial 
 
 The parent supplies the action and its split into three coupling pieces. [The Lagrangian and the Coupled Schrödinger Equation in Polar Variables](the-lagrangian-and-the-coupled-schrodinger-equation-in-polar-variables.html) writes the coupled Lagrangian, shows that the connection enters the kinetic term through one covariant replacement, and separates that term into the free, paramagnetic and diamagnetic pieces. Its Euler–Lagrange equations are the covariant pair. This article orders the terms and deletes one.
 
-The deletion is the free one and it is the only one. The term deleted here is the same term deleted in the free variational companion, $-\frac{c}{8\pi^{2}\nu_m}\lvert\vec\nabla_\Phi \varrho\rvert^{2}$, and the connection does not touch it: it carries no $\theta_{\mathrm{pha}}$ and no $\vec A$. One term, the same term, in both families.
+The deletion is the free one and it is the only one. The term deleted here is the same term deleted in the free variational companion, $-\frac{1}{8\pi^{2}\nu_m}\lvert\vec\nabla_\Phi \varrho\rvert^{2}$, and the connection does not touch it: it carries no $\theta_{\mathrm{pha}}$ and no $\vec A$. One term, the same term, in both families.
 
 The article's central clarification is about the coupling, and it is a warning. The parent's split into free, paramagnetic and diamagnetic pieces invites a second expansion, in powers of $q$. That expansion is not this limit and it is not compatible with it. All three pieces carry the same order in $\epsilon$, because the parameter counts derivatives of the scale and none of the three has one. The coupling is not small in this limit; it is leading, and a reader who treats $q\vec A$ as a perturbation is computing a different approximation of a different equation.
 
@@ -22,13 +22,13 @@ The restriction is the free one. The action is the central field's, $\theta_{\ma
 
 The sign, stated once. The parent's coupling is $ϙ$ with $ϙ=-q$; its action carries $+ϙ\omicron_{\mathrm{pot}}\,\varrho^{2}$, which is $-q\omicron_{\mathrm{pot}}\,\varrho^{2}$ here, and its covariant gradient is $\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A$, which is $(\vec\nabla_\Phi S-q\vec A)2\pi$ here. Every display below uses $q$, the electric charge, and $\vec\pi=\vec\nabla_\Phi S-q\vec A$.
 ## Conventions
-The conventions are restated here so that every sign below is checkable from this page alone. Those of the coupled variational polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the complete polar decomposition $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; the connection $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_{t}+\vec A$; the operator $H_{\mathrm{gco}}=\tilde{\vec\pi}^{\,2}/2m+q\omicron_{\mathrm{pot}}+V$ with $\tilde{\vec\pi}=-i \frac{1}{2\pi}\nabla-q\vec A$; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\Delta_\Phi$ the Laplacian of the material sector.
+The conventions are restated here so that every sign below is checkable from this page alone. Those of the coupled variational polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the complete polar decomposition $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; the connection $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_{t}+\vec A$; the operator $H_{\mathrm{gco}}=\tilde{\vec\pi}^{\,2}/2m+q\omicron_{\mathrm{pot}}+V$ with $\tilde{\vec\pi}=-i \frac{1}{2\pi}\nabla-q\vec A$; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\Delta_\Phi$ the Laplacian of the material sector.
 ## The Action in the Non-Quantum Limit: The Orders
 The parent's action for the central field in the operator setting.
 
 $$
 S_{\mathrm{cpl}}=\int \mathrm{d}t'\,\mathrm{d}^{3}x\;\Bigl[-\frac{1}{2\pi}\,\varrho^{2}\dot\theta_{\mathrm{pha}}
--\frac{c}{8\pi^{2}\nu_m}\Bigl(\lvert\vec\nabla_\Phi \varrho\rvert^{2}+\varrho^{2}\Bigl\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Bigr\rvert^{2}\Bigr)
+-\frac{1}{8\pi^{2}\nu_m}\Bigl(\lvert\vec\nabla_\Phi \varrho\rvert^{2}+\varrho^{2}\Bigl\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Bigr\rvert^{2}\Bigr)
 -\varrho^{2}V_{\mathrm{op}}+ϙ\omicron_{\mathrm{pot}}\,\varrho^{2}\Bigr],
 $$
 
@@ -39,13 +39,13 @@ Every term in the article's letters, with its order.
 | term | what it carries | order in $\epsilon$ |
 |---|---|---|
 | $-\frac{1}{2\pi}\,\varrho^{2}\dot\theta_{\mathrm{pha}}$ | scale squared, one time derivative of the phase | $0$ |
-| $-\frac{c}{8\pi^{2}\nu_m}\varrho^{2}\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}\rvert^{2}$ | scale squared, two spatial derivatives of the phase | $0$ |
+| $-\frac{1}{8\pi^{2}\nu_m}\varrho^{2}\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}\rvert^{2}$ | scale squared, two spatial derivatives of the phase | $0$ |
 | $-\frac{q}{2\pi m}\varrho^{2}\,\vec A\cdot\vec\nabla_\Phi\theta_{\mathrm{pha}}$ | scale squared, one spatial derivative of the phase and the potential | $0$ |
 | $-\frac{q^{2}}{2m}\varrho^{2}\lvert\vec A\rvert^{2}$ | scale squared, the potential only | $0$ |
-| $-\frac{c}{8\pi^{2}\nu_m}\lvert\vec\nabla_\Phi \varrho\rvert^{2}$ | two spatial derivatives of the scale | $2$ |
+| $-\frac{1}{8\pi^{2}\nu_m}\lvert\vec\nabla_\Phi \varrho\rvert^{2}$ | two spatial derivatives of the scale | $2$ |
 | $-\varrho^{2}V_{\mathrm{op}}-q\omicron_{\mathrm{pot}}\,\varrho^{2}$ | scale squared, no derivative | $0$ |
 
-The three middle rows are the parent's one term, split. The parent separates $-\frac{c}{8\pi^{2}\nu_m}\varrho^{2}\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\rvert^{2}$ into the free kinetic term, the paramagnetic term linear in $\vec A$, and the diamagnetic term quadratic in $\vec A$, and gives the sign of the third as the reason the energy is bounded below: the quadratic term is positive for every $\vec A$.
+The three middle rows are the parent's one term, split. The parent separates $-\frac{1}{8\pi^{2}\nu_m}\varrho^{2}\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\rvert^{2}$ into the free kinetic term, the paramagnetic term linear in $\vec A$, and the diamagnetic term quadratic in $\vec A$, and gives the sign of the third as the reason the energy is bounded below: the quadratic term is positive for every $\vec A$.
 
 **All three carry order zero, and that is the article's sharpest statement about the coupling.** The parameter counts spatial derivatives of the scale. None of the three pieces has one. The paramagnetic term is linear in the phase's gradient and linear in the potential, and it is leading, which is the variational face of the companion's rule that the criterion is written on the mechanical momentum: $\vec\pi$ contains $\vec A$, so a piece of $\lvert\vec\pi\rvert^{2}$ that is linear in $\vec A$ is part of the leading term and not a correction to it.
 
@@ -55,7 +55,7 @@ Delete the only order-two term. That is the whole of the limit:
 
 $$
 S_{\mathrm{cl}}=\int \mathrm{d}t'\,\mathrm{d}^{3}x\;\Bigl[-\frac{1}{2\pi}\,\varrho^{2}\dot\theta_{\mathrm{pha}}
--\frac{c}{8\pi^{2}\nu_m}\varrho^{2}\Bigl\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Bigr\rvert^{2}
+-\frac{1}{8\pi^{2}\nu_m}\varrho^{2}\Bigl\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Bigr\rvert^{2}
 -\varrho^{2}V_{\mathrm{op}}+ϙ\omicron_{\mathrm{pot}}\,\varrho^{2}\Bigr].
 $$
 
@@ -93,7 +93,7 @@ Why this list is short. The family deletes one block and keeps four, so the trun
 The scale's variation of the truncated action. No term of $S_{\mathrm{cl}}$ carries a derivative of $\varrho$, so the Euler–Lagrange equation is algebraic:
 
 $$
--2\varrho\Bigl(\frac{1}{2\pi}\,\dot\theta_{\mathrm{pha}}+\frac{c}{8\pi^{2}\nu_m}\Bigl\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Bigr\rvert^{2}+V_{\mathrm{op}}-ϙ\omicron_{\mathrm{pot}}\Bigr)=0 ,
+-2\varrho\Bigl(\frac{1}{2\pi}\,\dot\theta_{\mathrm{pha}}+\frac{1}{8\pi^{2}\nu_m}\Bigl\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Bigr\rvert^{2}+V_{\mathrm{op}}-ϙ\omicron_{\mathrm{pot}}\Bigr)=0 ,
 $$
 
 that is, away from the node $\varrho=0$,
@@ -104,10 +104,10 @@ $$
 
 with $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ and $ϙ=-q$. **This is the covariant Hamilton–Jacobi equation**, and it is the companion's order zero.
 
-With the term kept, the same variation carries the quantum potential. Then $\partial L/\partial(\partial_{i}\varrho)=-\frac{c}{(2\pi)^{2}\nu_m}\partial_{i}\varrho$ and the equation gains a divergence:
+With the term kept, the same variation carries the quantum potential. Then $\partial L/\partial(\partial_{i}\varrho)=-\frac{1}{(2\pi)^{2}\nu_m}\partial_{i}\varrho$ and the equation gains a divergence:
 
 $$
--2\varrho\Bigl(\frac{1}{2\pi}\dot\theta_{\mathrm{pha}}+\frac{c}{8\pi^{2}\nu_m}\Bigl\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Bigr\rvert^{2}+V_{\mathrm{op}}-ϙ\omicron_{\mathrm{pot}}\Bigr)+\frac{c}{(2\pi)^{2}\nu_m}\Delta_\Phi \varrho=0 ,
+-2\varrho\Bigl(\frac{1}{2\pi}\dot\theta_{\mathrm{pha}}+\frac{1}{8\pi^{2}\nu_m}\Bigl\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Bigr\rvert^{2}+V_{\mathrm{op}}-ϙ\omicron_{\mathrm{pot}}\Bigr)+\frac{1}{(2\pi)^{2}\nu_m}\Delta_\Phi \varrho=0 ,
 $$
 
 which divided by $-2\varrho$ is the parent's Hamilton–Jacobi equation with $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$. The two differ by exactly the deleted term and by nothing else, and the potential's coefficient is the same in both.
@@ -143,7 +143,7 @@ The limit and the local transformation commute. The deletion is the removal of a
 The phase's variation of the truncated action.
 
 $$
-\frac{1}{2\pi}\,\partial_{t'}\varrho^{2}+\frac{c}{2\pi\nu_m}\vec\nabla_\Phi\cdot\Bigl(\varrho^{2}\bigl(\vec\nabla_\Phi S-q\vec A\bigr)\Bigr)=0 ,
+\frac{1}{2\pi}\,\partial_{t'}\varrho^{2}+\frac{1}{2\pi\nu_m}\vec\nabla_\Phi\cdot\Bigl(\varrho^{2}\bigl(\vec\nabla_\Phi S-q\vec A\bigr)\Bigr)=0 ,
 $$
 
 that is
@@ -196,7 +196,7 @@ The three coupling pieces are of one order, so the coupling is leading and there
 | $\varrho>0$ | The scale; the density is $\varrho^{2}$ on the central field |
 | $\theta_{\mathrm{pha}}$, $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The central angle; the action |
 | $\varepsilon e_{t}$ | The rotor on the central field |
-| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_{t}+\vec A$ | The connection |
+| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_{t}+\vec A$ | The connection |
 | $q$; the parent's $ϙ=-q$ | The electric charge; the parent's coupling |
 | $\vec\pi=\vec\nabla_\Phi S-q\vec A$ | Mechanical momentum; the conjugate momentum over $\varrho^{2}$ |
 | $S_{\mathrm{cpl}}$, $S_{\mathrm{cl}}$ | The parent's action; the truncated classical one |
@@ -213,7 +213,7 @@ Both Euler–Lagrange systems were computed, with the term and without it.
 
 | variation | full action | truncated action |
 |---|---|---|
-| with respect to $\varrho$ | covariant eikonal with $+\frac{c}{(2\pi)^{2}\nu_m}\Delta_\Phi \varrho$ | covariant eikonal alone |
+| with respect to $\varrho$ | covariant eikonal with $+\frac{1}{(2\pi)^{2}\nu_m}\Delta_\Phi \varrho$ | covariant eikonal alone |
 | with respect to $\theta_{\mathrm{pha}}$ | $\partial_{t'}\varrho^{2}+\vec\nabla_\Phi\cdot(\varrho^{2}\vec\pi/m)=0$ | the same, identically |
 
 The second row was compared symbolically and is equal as written. The deleted term carries neither $\theta_{\mathrm{pha}}$ nor $\vec A$, so the two derivatives of the Lagrangian with respect to the phase are the same expression, and no rearrangement is needed to see it.

@@ -34,7 +34,7 @@ anomaly's coefficient to the anomaly article and the axioms to the axioms articl
 
 ## The Gauge Identity
 
-**The classical statement.** The curvature's Bianchi identity, $\sum_{\text{cyclic}}D_{\imath}F_{\jmath\kappa}=0$,
+**The classical statement.** The curvature's Bianchi identity, $\sum_{\text{cycli}}D_{\imath}F_{\jmath\kappa}=0$,
 implies the covariant conservation of the current, $\sum_{\imath}D_{\imath}j_{\imath}=0$. The identity is a
 consequence of the algebra and the derivative, and the case's algebra and derivative are the parent's.
 
@@ -118,7 +118,7 @@ cited.
 
 **Why the singlet and the non-singlet differ.** The singlet axial current's divergence is
 $\propto\sum_{f}F\tilde F$ with the sum over Weyl fields; the non-singlet's carries
-$\operatorname{tr}(t_{a}\{t_{b},t_{c}\})$-type coefficients and is anomalous as well, because the $d^{abc}$
+$\operatorname{tr}(t_{a}\{t_{b},t_{c}\})$-type coefficients and is anomalous as well, because the $d^{ab}$
 tensor is nonzero for $\mathrm{SU}(4)$. What distinguishes the two is not a trace — every generator is traceless
 — but the tensor that multiplies the triangle.
 
@@ -186,7 +186,7 @@ articles do not re-derive them, and this article is where that is said once.
 **A chiral arrangement.** Four left-handed Weyl fields and no right-handed would make the gauge anomaly nonzero
 and the theory inconsistent. The case's Dirac arrangement is what saves it.
 
-**A different group.** $\mathrm{SU}(3)$ has $d_{abc}$ nonzero in the same way; the anomaly's structure would
+**A different group.** $\mathrm{SU}(3)$ has $d_{ab}$ nonzero in the same way; the anomaly's structure would
 change in its coefficients but not in its cancellation for a vector-like content.
 
 **A different number of Weyl fields.** The axial anomaly's coefficient would change; the cancellation would not.
@@ -211,7 +211,7 @@ chiral theory's.
 7. Single-valuedness is idle in the case, not violated.
 8. What would break: a chiral arrangement, not a smaller content.
 9. The axial coefficient counts eight Weyl fields; the rotation shifts $\theta_{4}$ by $8\alpha$.
-10. The non-singlet axial current is anomalous through $d^{abc}$, not through a trace: every generator is
+10. The non-singlet axial current is anomalous through $d^{ab}$, not through a trace: every generator is
     traceless.
 
 ## Summary

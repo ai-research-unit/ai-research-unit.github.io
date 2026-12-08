@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-\varepsilon=\frac{|\nabla S|}{m_ec}=Z\alpha\ \text{at}\ r=\frac{a_0}{Z},
+\varepsilon=\frac{|\nabla S|}{m_e}=Z\alpha\ \text{at}\ r=\frac{a_0}{Z},
 \qquad
 (Z\alpha)^{2}=5.3\times10^{-5}
 \;}
@@ -24,14 +24,14 @@ $Z\alpha$ is the Coulomb vertex strength, it is $v$ for the ground-state orbit, 
 ### 2. The action's gradient is the momentum
 
 For a stationary state $S=-Et+W(\mathbf x)$ and $\nabla W=\mathbf p$. The short-wavelength parameter is
-$\varepsilon(r)=p(r)/(m_ec)$. In Coulomb, the virial theorem gives $p^{2}=m_eZ\alpha c/(2\pi r)$, so
+$\varepsilon(r)=p(r)/(m_ec)$. In Coulomb, the virial theorem gives $p^{2}=m_eZ\alpha/(2\pi r)$, so
 $\varepsilon=\sqrt{Z\alpha\lambda_C/r}$. The gradient is local and state-dependent, while the coupling is
 global and the same for every state: one is a function of position, the other a property of the vertex.
 
 ### 3. The Coulomb potential fixes the radius
 
 With $a_0=\lambda_C/(Z\alpha)$, the radius $r=a_0/Z$ gives $\varepsilon=Z\alpha$. The same radius gives
-$v=Z\alpha$ from $m_ev^{2}/r=Z\alpha c/(2\pi r^{2})$. The equality is the virial theorem plus the
+$v=Z\alpha$ from $m_ev^{2}/r=Z\alpha/(2\pi r^{2})$. The equality is the virial theorem plus the
 definition of $a_0$. The work is done by the virial theorem: for $V\propto r^{k}$ the momentum scales as
 $p^{2}\propto r^{k}$, and only $k=-1$ makes $p$ fall as $1/\sqrt{r}$ from $Z\alpha$ at the Bohr radius.
 

@@ -90,7 +90,7 @@ Here $\mathfrak{k}$ is the span of the $J$ and $\mathfrak{p}$ the span of the $K
 
 ### The Structure Constants
 
-Write $[T_a,T_b]=f_{abc}T_c$ with $T_a$ running over $J_x,J_y,J_z,K_x,K_y,K_z$. The nonzero constants are
+Write $[T_a,T_b]=f_{ab}T_c$ with $T_a$ running over $J_x,J_y,J_z,K_x,K_y,K_z$. The nonzero constants are
 
 $$
 f_{ijk}=\epsilon_{\imath\jmath\ell},\qquad f_{i,j+3,k+3}=\epsilon_{\imath\jmath\ell},\qquad f_{i+3,j+3,k}=-\epsilon_{\imath\jmath\ell},
@@ -98,7 +98,7 @@ $$
 
 with $\epsilon_{\imath\jmath\ell}$ the Levi-Civita symbol and all indices cyclic in $x,y,z$. Two properties follow at once and are used in the invariant-form computation:
 
-- **Antisymmetry**, $f_{abc}=-f_{bac}$, which is the antisymmetry of the commutator.
+- **Antisymmetry**, $f_{ab}=-f_{ba}$, which is the antisymmetry of the commutator.
 - **The Jacobi identity**, which the table satisfies because it is a commutator table in an associative algebra. There is nothing to prove: any associator identity would be a theorem of the algebra, and the algebra is associative.
 
 ### The Verification
@@ -141,7 +141,7 @@ $$
 \langle K_i,K_j\rangle_{\mathrm{tr}}=+\tfrac12\delta_{ij}.
 $$
 
-So the form is diagonal in this basis with three negative and three positive entries: inertia $(3,3)$. It is invariant because twice the scalar part of a product is invariant under the adjoint action, $2\,\mathrm{Sc}(\tilde U\tilde X\tilde U^{-1}\tilde Y)=2\,\mathrm{Sc}(\tilde X\tilde Y)$, which is the invariance computed in *The Two Actions of One Group: Adjoint and Congruence*.
+So the form is diagonal in this basis with three negative and three positive entries: inertia $(3,3)$. It is invariant because twice the scalar part of a product is invariant under the adjoint action, $2\,\mathrm{S}(\tilde U\tilde X\tilde U^{-1}\tilde Y)=2\,\mathrm{S}(\tilde X\tilde Y)$, which is the invariance computed in *The Two Actions of One Group: Adjoint and Congruence*.
 
 ### The Killing Form
 
@@ -247,7 +247,7 @@ The six generators are $J_{\imath}=\tfrac12\vec e_{\imath}$, anti-Hermitian and 
 | $J_{\imath}=\tfrac12\vec e_{\imath}$ | the rotation generators, anti-Hermitian |
 | $K_{\imath}=\tfrac12 i\vec e_{\imath}$ | the boost generators, Hermitian |
 | $\mathfrak{k}$, $\mathfrak{p}$ | the spans of the $J$ and of the $K$ |
-| $f_{abc}$ | the structure constants, $[T_a,T_b]=f_{abc}T_c$ |
+| $f_{ab}$ | the structure constants, $[T_a,T_b]=f_{ab}T_c$ |
 | $\langle\cdot,\cdot\rangle_{\mathrm{tr}}$ | the trace form $\operatorname{Tr}(\mathsf{M}_2(T_a)\mathsf{M}_2(T_b))$ |
 | $B$ | the Killing form |
 | $C=\tfrac12(\vec K^{2}-\vec J^{2})$ | the quadratic Casimir in the anti-Hermitian convention |

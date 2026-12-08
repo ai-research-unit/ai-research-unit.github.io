@@ -26,10 +26,10 @@ and the passage from fifteen to eight is the removal of the seven directions tha
 The category's group is the internal group whose generators its connection carries,
 
 $$
-\tilde A=\sum_a\tilde A_aT_a,\qquad [T_a,T_b]=i\sum_c f_{abc}T_c,\qquad a=1,\dots,8,
+\tilde A=\sum_a\tilde A_aT_a,\qquad [T_a,T_b]=i\sum_c f_{ab}T_c,\qquad a=1,\dots,8,
 $$
 
-with $g_3$ the coupling and $f_{abc}$ the structure constants.
+with $g_3$ the coupling and $f_{ab}$ the structure constants.
 
 The count is eight, and it is two Cartan plus six roots: a basis of $\mathfrak{su}(3)$ is the six off-diagonal unit matrices $e_{ij}$ with $i\ne j$ plus the two traceless diagonal combinations — there are $3\cdot2=6$ ordered pairs and $3-1=2$ traceless diagonal directions, so $6+2=8=3^2-1$. The two diagonal generators are a maximal torus, hence rank two.
 
@@ -83,4 +83,4 @@ The strong force's group is $\mathrm{SU}(3)$ of dimension $8$ and rank $2$, the 
 
 - The summary, the notation table, further reading and the companion-article list; the alternative proofs of the dimension and stabiliser propositions; and the detail of matching the surviving directions to the $3\times3$ block.
 
-Kept: the boxed group data; the eight-generator description with the two differences of the frame; the stabiliser-versus-new-group remark; the degeneration argument — simplicity, the $v_t=0$ rank drop of the diagonal frame, the deleted line and the $S_3$ multiplicities — showing that the eight is not a piece of the fifteen; the ladder with counts $0,3,8,15$ and the nesting; the $15\to8$ and $8\to3$ removal counts; the connection display with $f_{abc}$ and $g_3$; the $6+2=8=3^2-1$ count; the stabiliser display with $15-7=8$; the wall statement with Conway words $e_{\imath}[\,]e_{\jmath}$ and the copy; the two-layer distinction; the $8$-equals-$8$ coincidence with $\mathrm{U}(2)$ of dimension four; the $\mathbf{3}$ and adjoint; the colour-lines-as-label remark; the ninth-slot argument with $\mathfrak{u}(3)$ of dimension nine and $3\to3$; the registers 8, 9, 3; and all five unsupplied boundaries with the $\Lambda_{\mathrm{QCD}}$ and confinement qualifications.
+Kept: the boxed group data; the eight-generator description with the two differences of the frame; the stabiliser-versus-new-group remark; the degeneration argument — simplicity, the $v_t=0$ rank drop of the diagonal frame, the deleted line and the $S_3$ multiplicities — showing that the eight is not a piece of the fifteen; the ladder with counts $0,3,8,15$ and the nesting; the $15\to8$ and $8\to3$ removal counts; the connection display with $f_{ab}$ and $g_3$; the $6+2=8=3^2-1$ count; the stabiliser display with $15-7=8$; the wall statement with Conway words $e_{\imath}[\,]e_{\jmath}$ and the copy; the two-layer distinction; the $8$-equals-$8$ coincidence with $\mathrm{U}(2)$ of dimension four; the $\mathbf{3}$ and adjoint; the colour-lines-as-label remark; the ninth-slot argument with $\mathfrak{u}(3)$ of dimension nine and $3\to3$; the registers 8, 9, 3; and all five unsupplied boundaries with the $\Lambda_{\mathrm{QCD}}$ and confinement qualifications.

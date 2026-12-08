@@ -46,7 +46,7 @@ Masses by array, with $M^{2}=2v^{2}[D,[D,\cdot\,]]$ and the condensate $iD=\oper
 | the arrays | count | above $M_{\mathrm{VR}}$ | below $M_{\mathrm{VR}}$ |
 |---|---|---|---|
 | $A_{ta}$, $iS_{ta}$, $a=x,y,z$ | $6$ | $0$ | $32v^{2}$ |
-| $A_{bc}$, $iS_{bc}$, $b<c$ in $x,y,z$ | $6$ | $0$ | $0$ |
+| $A_{b}$, $iS_{b}$, $b<1$ in $x,y,z$ | $6$ | $0$ | $0$ |
 | $iM_x,iM_y,iM_z$ | $3$ | $0$ | $0$ |
 
 The table is by array and not by block, because the blocks are a choice: above $M_{\mathrm{VR}}$ all fifteen are massless, since no vacuum has formed and $M^2$ has nothing to act with; below it six are heavy and nine massless, and the six are the ones that touch the lepton line. A reader who sorts the fifteen into three blocks before reading this table has made the choice $D$ makes, one section early. No $W$, no $Z$, no photon in this list: those need the weak factors, which arrive at $M_{\mathrm{VR}}$, and the four decades between the strong and electroweak scales are what one $g_4$ runs into — the matching becomes a prediction rather than a fit.

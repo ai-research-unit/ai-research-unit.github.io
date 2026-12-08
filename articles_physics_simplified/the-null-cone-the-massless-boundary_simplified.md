@@ -70,7 +70,7 @@ On the cone the two chiral halves of the fermion carrier stop talking to each ot
 The Lorentz group acts on the sky by Möbius transformations,
 
 $$
-\xi\mapsto\frac{a\xi+b}{c\xi+d},\qquad \begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(\mathbb{C}),
+\xi\mapsto\frac{a\xi+b}{\xi+d},\qquad \begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(\mathbb{C}),
 $$
 
 so the group of the sky is $SL_2(\mathbb{C})$ on $\mathbb{CP}^{1}$ — the same $SL_2(\mathbb{C})$ the block has been studying as the group of unit-norm elements of the biquaternion algebra. The Möbius action is two-to-one from $SL_2(\mathbb{C})$ to its projective version, so the sky's conformal group is *smaller* than the biquaternion group by the centre, the biquaternion group's extra element being the sign: the double cover is invisible on the sky and visible in interference.

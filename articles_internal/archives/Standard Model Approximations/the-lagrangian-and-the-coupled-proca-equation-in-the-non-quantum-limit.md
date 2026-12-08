@@ -29,7 +29,7 @@ The covariant Proca action, the minimal substitution, the transverse polarisatio
 
 The word is defined for $\varrho>0$; the limit is a statement on the chart's domain; the cone is $\varrho=0$.
 ## Conventions
-The conventions are restated here so that every sign below is checkable from this page alone. Those of the coupled polar variational parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iq\tilde A_{\imath}$; the complete polar decomposition $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $\varepsilon_{\imath}$ the metric signs; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$; $\nu_m=mc$; $\epsilon=1/(\pi_{\Phi}L)$.
+The conventions are restated here so that every sign below is checkable from this page alone. Those of the coupled polar variational parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iq\tilde A_{\imath}$; the complete polar decomposition $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $\varepsilon_{\imath}$ the metric signs; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$; $\nu_m=m$; $\epsilon=1/(\pi_{\Phi}L)$.
 ## The Action in the Non-Quantum Limit: The Blocks
 | block | derivative count | order |
 |---|---|---|
@@ -83,7 +83,7 @@ Any claim that the truncated theory describes a solution of the Proca equation w
 Varying the phase. The covariant transport,
 
 $$
-\partial_{r'_{t}}\bigl(\rho_{\mathrm{num}}\,\mathcal E/c\bigr)+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\,\vec\pi\bigr)=0,
+\partial_{r'_{t}}\bigl(\rho_{\mathrm{num}}\,\mathcal E\bigr)+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\,\vec\pi\bigr)=0,
 \qquad
 \vec\pi=\frac{1}{2\pi}\vec\kappa ,
 $$
@@ -95,7 +95,7 @@ Varying the amplitude. With the kinetic block deleted,
 $$
 \sum_{\imath}\varepsilon_{\imath}\bigl(\kappa_{\mathrm{kin},\imath}\bigr)^{2}+4\pi^{2}\nu_m^{2}\mathcal V=0
 \qquad\Longleftrightarrow\qquad
-\frac{\mathcal E^{2}}{c^{2}}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}\mathcal V ,
+\mathcal E^{2} -\lvert\vec\pi\rvert^{2}=m^{2}\mathcal V ,
 $$
 
 the mass shell with the frame factor on the right. Keeping the block would add $\Box_\Phi \varrho/\varrho$ to the right, which is the quantum potential and is order two.
@@ -162,9 +162,9 @@ The three variations give the covariant transport, the mass shell with the frame
 | $\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The coupled word on the complex carrier |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | The scale; the density |
 | $\kappa_{\mathrm{kin},\imath}=\partial_{\imath}\theta_{\mathrm{pha}}+2\pi qA_{\imath}$ | The mechanical phase gradient |
-| $\frac{1}{2\pi}\vec\kappa=\vec\pi$, $\frac{1}{2\pi} c\kappa_t=\mathcal E$ | Mechanical momentum and energy |
+| $\frac{1}{2\pi}\vec\kappa=\vec\pi$, $\frac{1}{2\pi}\kappa_t=\mathcal E$ | Mechanical momentum and energy |
 | $\mathcal V$ | The invariant length's frame factor; not closed in the six angles |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 | $\epsilon=1/(\pi_{\Phi}L)$ | The parameter of the amplitude's curvature |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ | The d'Alembertian of the material sector |
 ## Further Reading
@@ -180,6 +180,6 @@ For constant $A_0$ and constant $\tilde U$ the word's scale is $\varrho=\lvert A
 
 The deleted block contains no phase and no potential, so both functional derivatives with respect to $\theta_{\mathrm{pha}}$ are the same expression. No rearrangement is needed.
 
-With the kinetic block deleted, the variation gives $\sum_{\imath}\varepsilon_{\imath}(\kappa_{\mathrm{kin},\imath})^{2}+4\pi^{2}\nu_m^{2}\mathcal V=0$, which is $\mathcal E^{2}/c^{2}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}\mathcal V$; keeping the block adds $\Box_\Phi \varrho/\varrho$. The two differ by the deleted block and by nothing else.
+With the kinetic block deleted, the variation gives $\sum_{\imath}\varepsilon_{\imath}(\kappa_{\mathrm{kin},\imath})^{2}+4\pi^{2}\nu_m^{2}\mathcal V=0$, which is $\mathcal E^{2}-\lvert\vec\pi\rvert^{2}=m^{2}\mathcal V$; keeping the block adds $\Box_\Phi \varrho/\varrho$. The two differ by the deleted block and by nothing else.
 
 No closed form for $\mathcal V$ in the six angles was derived, and no solution of the order-one system was integrated. The first omission is the parent's and is recorded as such.

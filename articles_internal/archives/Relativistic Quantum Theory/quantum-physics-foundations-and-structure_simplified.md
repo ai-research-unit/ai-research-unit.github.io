@@ -5,7 +5,7 @@
 
 **Claim.** Standard quantum physics rests on four postulates — states are density matrices, observables are Hermitian operators, closed-system dynamics is $*$-unitary, and measurement is projective — and everything else, including the Born rule, entanglement and decoherence, is a consequence or an application of them.
 
-**Symbols:** $\mathcal H$ the complex Hilbert space; $\rho$ the state operator (density matrix) with $\rho\ge0$ and $\operatorname{Tr}\rho=1$; $A$ an observable, self-adjoint, $A=A^\dagger$, with spectral decomposition $A=\sum_a aP_a$ over orthogonal projectors $P_a$ summing to the identity; $r_t^{\prime}$ the time coordinate; $U(r_t^{\prime},r_{t,0}^{\prime})$ the $*$-unitary evolution operator; $H$ the Hamiltonian; $h$ the action quantum, $c$ the speed of light; $p(a)$ the probability of outcome $a$; $|\tilde\Xi(r_t^{\prime})\rangle$ a pure state vector, $\theta_{\mathrm{prp}}=(r_t^{\prime}-r_{t,0}^{\prime})\frac{2\pi}{c}$ the propagation angle; $A_H$ a Heisenberg-picture observable; $\mathcal H_A\otimes\mathcal H_B$ a composite space; $\rho_A=\operatorname{Tr}_B\rho$ a reduced state; $a_{ij}$ the coefficients of a composite observable.
+**Symbols:** $\mathcal H$ the complex Hilbert space; $\rho$ the state operator (density matrix) with $\rho\ge0$ and $\operatorname{Tr}\rho=1$; $A$ an observable, self-adjoint, $A=A^\dagger$, with spectral decomposition $A=\sum_a aP_a$ over orthogonal projectors $P_a$ summing to the identity; $r_t^{\prime}$ the time coordinate; $U(r_t^{\prime},r_{t,0}^{\prime})$ the $*$-unitary evolution operator; $H$ the Hamiltonian; $h$ the action quantum; $p(a)$ the probability of outcome $a$; $|\tilde\Xi(r_t^{\prime})\rangle$ a pure state vector, $\theta_{\mathrm{prp}}=(r_t^{\prime}-r_{t,0}^{\prime})2\pi $ the propagation angle; $A_H$ a Heisenberg-picture observable; $\mathcal H_A\otimes\mathcal H_B$ a composite space; $\rho_A=\operatorname{Tr}_B\rho$ a reduced state; $a_{ij}$ the coefficients of a composite observable.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | 1, states | density matrix $\rho$ on $\mathcal H$ | $\rho\ge0$, $\operatorname{Tr}\rho=1$; rank-one projectors are pure, the rest mixed |
 | 2, observables | self-adjoint $A=A^\dagger$ | the possible results of measuring $A$ are its eigenvalues |
-| 3, dynamics | $U(r_t^{\prime},r_{t,0}^{\prime})$ | $\rho(r_t^{\prime})=U\rho(r_{t,0}^{\prime})U^\dagger$ with $i\frac{1}{2\pi}c\frac{d}{dr_t^{\prime}}U=HU$ and $U(r_{t,0}^{\prime},r_{t,0}^{\prime})=I$ |
+| 3, dynamics | $U(r_t^{\prime},r_{t,0}^{\prime})$ | $\rho(r_t^{\prime})=U\rho(r_{t,0}^{\prime})U^\dagger$ with $i\frac{1}{2\pi}\frac{d}{dr_t^{\prime}}U=HU$ and $U(r_{t,0}^{\prime},r_{t,0}^{\prime})=I$ |
 | 4, measurement | projectors $P_a$ of $A=\sum_aaP_a$ | $p(a)=\operatorname{Tr}(P_a\rho)$ and post-measurement $\rho_2=\frac{P_a\rho P_a}{\operatorname{Tr}(P_a\rho)}$ |
 
 These four are the foundation; the uncertainty principle, the no-cloning theorem, entanglement and decoherence are consequences or applications of them. An observable's spectral decomposition has $P_aP_b=\delta_{ab}P_a$ and $\sum_aP_a=I$, and its trace is $\operatorname{Tr}A=\sum_aa\dim P_a$; only the traceless part determines measurement properties, up to a shift of all eigenvalues by a constant. Two observables are compatible — simultaneously measurable — if and only if they commute, $[A,B]=AB-BA=0$; if they do not, they cannot be measured simultaneously with arbitrary precision. Dynamics is reversible because $U^\dagger U=UU^\dagger=I$, whereas the projection $P_a$ of measurement is not, and that asymmetry is one of the structural features of the theory.
@@ -26,7 +26,7 @@ For $A=\sum_aaP_a$ in state $\rho$ the probability of outcome $a$ is $p(a)=\oper
 
 ### 3. Two pictures, one prediction
 
-In the Schrödinger picture the state evolves and the observables are fixed, for a pure state by $i\frac{1}{2\pi}c\frac{\partial}{\partial r_t^{\prime}}|\tilde\Xi\rangle=H|\tilde\Xi\rangle$ with solution $|\tilde\Xi(r_t^{\prime})\rangle=U|\tilde\Xi(r_{t,0}^{\prime})\rangle$, $U=\exp(-i\theta_{\mathrm{prp}}H)$ for a time-independent $H$, and for a density matrix by the von Neumann equation $i\frac{1}{2\pi}c\frac{\partial\rho}{\partial r_t^{\prime}}=[H,\rho]$. In the Heisenberg picture the state is fixed and $A_H(r_t^{\prime})=U^\dagger AU$, obeying $i\frac{1}{2\pi}c\frac{dA_H}{dr_t^{\prime}}=[A_H,H]$. The two pictures are related by a $*$-unitary transformation and give the same predictions.
+In the Schrödinger picture the state evolves and the observables are fixed, for a pure state by $i\frac{1}{2\pi}\frac{\partial}{\partial r_t^{\prime}}|\tilde\Xi\rangle=H|\tilde\Xi\rangle$ with solution $|\tilde\Xi(r_t^{\prime})\rangle=U|\tilde\Xi(r_{t,0}^{\prime})\rangle$, $U=\exp(-i\theta_{\mathrm{prp}}H)$ for a time-independent $H$, and for a density matrix by the von Neumann equation $i\frac{1}{2\pi}\frac{\partial\rho}{\partial r_t^{\prime}}=[H,\rho]$. In the Heisenberg picture the state is fixed and $A_H(r_t^{\prime})=U^\dagger AU$, obeying $i\frac{1}{2\pi}\frac{dA_H}{dr_t^{\prime}}=[A_H,H]$. The two pictures are related by a $*$-unitary transformation and give the same predictions.
 
 ### 4. Qubits, and the generalised measurement
 

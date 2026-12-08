@@ -14,16 +14,16 @@ The restriction. The word exists where $N(\tilde\Xi)\neq0$; the action is writte
 
 The signs. The parent writes the coupling as $ϙ$ with $ϙ=-q$. The displays here keep the parent's letters and use $\vec\pi=\vec p-q\vec A$ and $\mathcal E=E-q\omicron_{\mathrm{pot}}$ when the mechanical variables are named.
 ## Conventions
-The conventions are restated here so that every sign below is checkable from this page alone. Those of the coupled variational polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the complete polar decomposition $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $\rho_{\mathrm{num}}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$; $V(\theta_{\mathrm{rpd}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ the frame potential including the mass function $\mathcal V$; $\nu_m=mc$; $\epsilon=1/(\pi_{\Phi}L)$.
+The conventions are restated here so that every sign below is checkable from this page alone. Those of the coupled variational polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the complete polar decomposition $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $\rho_{\mathrm{num}}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$; $V(\theta_{\mathrm{rpd}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ the frame potential including the mass function $\mathcal V$; $\nu_m=m$; $\epsilon=1/(\pi_{\Phi}L)$.
 ## The Action in the Non-Quantum Limit
 The two displays, side by side, and their difference.
 
 $$
-S_{\mathrm{op}}=\int\mathrm{d}^{4}\varrho\;\Bigl[-\frac{1}{2\pi} c\,\rho_{\mathrm{num}}\,\partial_{r'_{t}}\theta_{\mathrm{pha}}-\rho_{\mathrm{num}} V-mc^{2}\varrho^{2}+\text{terms in }\vec\nabla_\Phi \varrho,\ \vec\nabla_\Phi\theta_{\mathrm{rpd}},\ \vec\nabla_\Phi\theta_{\mathrm{axr}}\Bigr],
+S_{\mathrm{op}}=\int\mathrm{d}^{4}\varrho\;\Bigl[-\frac{1}{2\pi}\,\rho_{\mathrm{num}}\,\partial_{r'_{t}}\theta_{\mathrm{pha}}-\rho_{\mathrm{num}} V-m\varrho^{2}+\text{terms in }\vec\nabla_\Phi \varrho,\ \vec\nabla_\Phi\theta_{\mathrm{rpd}},\ \vec\nabla_\Phi\theta_{\mathrm{axr}}\Bigr],
 $$
 
 $$
-S_{\mathrm{box}}=\int\mathrm{d}^{4}\varrho\;\Bigl[-\frac{1}{2\pi} c\,\rho_{\mathrm{num}}\,\partial_{r'_{t}}\theta_{\mathrm{pha}}-\rho_{\mathrm{num}} V-mc^{2}\varrho^{2}\Bigr],
+S_{\mathrm{box}}=\int\mathrm{d}^{4}\varrho\;\Bigl[-\frac{1}{2\pi}\,\rho_{\mathrm{num}}\,\partial_{r'_{t}}\theta_{\mathrm{pha}}-\rho_{\mathrm{num}} V-m\varrho^{2}\Bigr],
 \qquad
 \rho_{\mathrm{num}}=\varrho^{2}\cosh\theta_{\mathrm{rpd}} .
 $$
@@ -103,7 +103,7 @@ $$
 the momenta read off the one-form; the phase gives the one non-trivial momentum,
 
 $$
-p_{\theta_{\mathrm{pha}}}=-\frac{1}{2\pi} c\,\rho_{\mathrm{num}},
+p_{\theta_{\mathrm{pha}}}=-\frac{1}{2\pi}\,\rho_{\mathrm{num}},
 $$
 
 and the Euler–Lagrange equation of the density and of the guidance angle gives the two evolution equations the next section counts.
@@ -124,9 +124,9 @@ What it cannot reach, and the reason is type. The scale bracket is a real centra
 
 What follows for the limit's statements, in advance of any computation. Order zero's polarisation condition is unaffected by the coupling; order one's density law is unaffected except through the velocity it carries; order one's velocity law is the one the coupling rewrites; order one's spin law is unaffected directly. The table is a prediction of the limit's structure, and the equation-route companion confirms each entry.
 ## The Noether Currents: The Charge and the Spin in the Limit
-The charge is the density, and the coupling does not touch it. The phase's momentum is $-\frac{1}{2\pi} c\,\rho_{\mathrm{num}}$, so the particle density is $\rho_{\mathrm{num}}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ and the charge density is $q\rho_{\mathrm{num}}$, with $q=-ϙ$ the parent's charge. The current is $\rho_{\mathrm{num}}\vec v$ with $\vec v$ the transport velocity of the guidance equation, and the continuity equation of the limit is the conservation of this current.
+The charge is the density, and the coupling does not touch it. The phase's momentum is $-\frac{1}{2\pi}\,\rho_{\mathrm{num}}$, so the particle density is $\rho_{\mathrm{num}}=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ and the charge density is $q\rho_{\mathrm{num}}$, with $q=-ϙ$ the parent's charge. The current is $\rho_{\mathrm{num}}\vec v$ with $\vec v$ the transport velocity of the guidance equation, and the continuity equation of the limit is the conservation of this current.
 
-The spin current, unchanged. The rotor's bracket is a real vector part and the connection is central, so the spin current is the free one: the rotor's conjugate momentum $-\frac{1}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}$, transported by the same flow. The statement is exact and not an approximation of the limit: it is exact in the parent and the limit does not touch it.
+The spin current, unchanged. The rotor's bracket is a real vector part and the connection is central, so the spin current is the free one: the rotor's conjugate momentum $-\frac{1}{2\pi}\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}$, transported by the same flow. The statement is exact and not an approximation of the limit: it is exact in the parent and the limit does not touch it.
 
 What the mass term does. It removes the phase from the dynamics of the density and puts it into the guidance equation, so that the charge is conserved without the mass appearing in its conservation law. The energy carries the mass; the charge does not. That split is the limit's form of the element article's *The Charge Has No Mass and the Energy Has Mass-Squared*, and it is the reason the two currents are computed separately here.
 ## What the Principle Adds and What It Relabels: What the Route Does Not Do
@@ -153,7 +153,7 @@ The surviving system is a constrained one: seven momenta zero or fixed, two evol
 | $V(\theta_{\mathrm{rpd}},\vec u_{\mathrm b},\theta_{\mathrm{axr}},\vec u_{\mathrm r})$ | The frame potential, including the mass function $\mathcal V$ |
 | $S_{\mathrm{op}}$, $S_{\mathrm{box}}$ | The operator-setting action; the boxed constant-setting action |
 | $\vec\nabla_\Phi \varrho,\ \vec\nabla_\Phi\theta_{\mathrm{rpd}},\ \vec\nabla_\Phi\theta_{\mathrm{axr}}$ | The three gradients the limit deletes |
-| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_{t}+\vec A$ | The connection; $q$ its charge, the parent's $ϙ=-q$ |
+| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_{t}+\vec A$ | The connection; $q$ its charge, the parent's $ϙ=-q$ |
 | $\vec\pi=\vec p-q\vec A$, $\mathcal E=E-q\omicron_{\mathrm{pot}}$ | Mechanical momentum and energy |
 | $\epsilon=1/(\pi_{\Phi}L)$, $\delta=1/(2\pi\nu_mL)$ | The two parameters of the deleted terms' size |
 ## Further Reading
@@ -169,6 +169,6 @@ The momentum count was checked against the coordinates. One velocity, the phase'
 
 The type table was checked against the brackets' definitions. The potential is central imaginary in its temporal slot and Hermitian in its spatial slots, so it can join the phase and boost brackets and cannot join the scale or rotor brackets. **The exclusion is by type and is exact.**
 
-The mass shell was checked to follow from the constraints. With the coupling in the phase slot, the guidance equation's constraint surface is $\mathcal E^{2}/c^{2}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}$, which is the equation-route companion's order zero. The two routes agree term for term.
+The mass shell was checked to follow from the constraints. With the coupling in the phase slot, the guidance equation's constraint surface is $\mathcal E^{2}-\lvert\vec\pi\rvert^{2}=m^{2}$, which is the equation-route companion's order zero. The two routes agree term for term.
 
 What was not checked. No constraint algebra was computed, no flow of the constrained system was integrated, and the reconstruction conjecture was not tested. The claims are about the two displays, the count, and the types, and all three were verified.

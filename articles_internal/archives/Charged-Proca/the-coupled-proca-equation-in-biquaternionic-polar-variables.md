@@ -93,12 +93,12 @@ The connection touches two of the four. The added term's temporal slot is $2\pi 
 The physical reading of that type statement. The connection shifts the four-momentum and does nothing else at this order. Slot by slot,
 
 $$
-\frac{1}{2\pi} c\,\kappa_t=E+ϙ c\,a'_t,
+\frac{1}{2\pi}\,\kappa_t=E+ϙ \,a'_t,
 \qquad
  \frac{1}{2\pi}\vec\kappa=\vec p-q\vec A,
 $$
 
-with $E=-\frac{1}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ and $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ the free readings. The scalar and vector potentials are the two slots of one element, so the two classical substitutions are one substitution and no relative sign can be chosen. That is the coupled Dirac article's statement in the bosonic case, and it holds here for the same reason: the connection is one element and its slots are the algebra's.
+with $E=-\frac{1}{2\pi}\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ and $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ the free readings. The scalar and vector potentials are the two slots of one element, so the two classical substitutions are one substitution and no relative sign can be chosen. That is the coupled Dirac article's statement in the bosonic case, and it holds here for the same reason: the connection is one element and its slots are the algebra's.
 
 What the type statement does not say. It does not say that the potential cannot affect the frame. It says that the potential cannot affect the frame *at the level of the logarithmic derivative*, that is, not through the additive term. The frame responds to the potential through the equation, because the equation relates the brackets to each other and a shift in one moves the others. The distinction is the difference between the coupling's location and its consequences, and the free Dirac polar article makes the same distinction for the spin.
 
@@ -205,7 +205,7 @@ $$
 
 with eight real parameters and the word a bijection onto the N-regular set. The free field's two-factor word is the real slice of this one: the phase and the rotor are the two factors that reality removes and the charge restores, and the norm $\langle\tilde A\rangle_\natural=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ is the single line that shows it.
 
-The connection is central per slot, so it merges with the scale and the phase brackets and cannot touch the boost or the rotor; the four-momentum shift $\frac{1}{2\pi} c\kappa_t=E+ϙca'_t$, $\frac{1}{2\pi}\vec\kappa=\vec p-q\vec A$ is one substitution in one element. The local transformation is the translation of $\theta_{\mathrm{pha}}$ alone, exact infinitesimally. The equation is second order, the chart exhibits no primary constraint, and that is the difference between this sector and the first-order sectors of the Schrödinger and Dirac companions. The mass term is $\varrho^{2}$ exactly when the rotor is trivial, because the boost is a Lorentz transformation and the rotor is not.
+The connection is central per slot, so it merges with the scale and the phase brackets and cannot touch the boost or the rotor; the four-momentum shift $\frac{1}{2\pi}\kappa_t=E+ϙca'_t$, $\frac{1}{2\pi}\vec\kappa=\vec p-q\vec A$ is one substitution in one element. The local transformation is the translation of $\theta_{\mathrm{pha}}$ alone, exact infinitesimally. The equation is second order, the chart exhibits no primary constraint, and that is the difference between this sector and the first-order sectors of the Schrödinger and Dirac companions. The mass term is $\varrho^{2}$ exactly when the rotor is trivial, because the boost is a Lorentz transformation and the rotor is not.
 
 ## Summary of Notation
 
@@ -222,10 +222,10 @@ The connection is central per slot, so it merges with the scale and the phase br
 | $\Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U$, $\rho_{\imath}=\tilde u^{-1}\partial_{\imath}\tilde u$ | The frame's two logarithmic derivatives |
 | $\tilde A^{-1}\partial_{\imath}\tilde A$ | The four brackets: scale, phase, boost, rotor |
 | $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$ | Covariant wavevector; the one substitution |
-| $\kappa_t,\vec\kappa$ | Its components; $\frac{1}{2\pi} c\kappa_t=E+ϙca'_t$, $\frac{1}{2\pi}\vec\kappa=\vec p-q\vec A$ |
+| $\kappa_t,\vec\kappa$ | Its components; $\frac{1}{2\pi}\kappa_t=E+ϙca'_t$, $\frac{1}{2\pi}\vec\kappa=\vec p-q\vec A$ |
 | $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$ | Central phase unit; $\vartheta_{\mathrm{cph}}=2\pi ϙ\Lambda$ |
 | $\tilde F$ | Curvature of the connection; scalar-free, so blind to the constraint |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 
 ## Further Reading
 

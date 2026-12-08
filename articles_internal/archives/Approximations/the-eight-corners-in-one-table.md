@@ -23,8 +23,8 @@ What the table is for. Not for reference alone. Two of the numbers in the last s
 |---|---|---|---|---|---|
 | 1 | none | the eight-line Lagrangian | everything | the measurement's | — |
 | 2 | $h\to0$ | classical field equations; Dirac as a spinning particle | $g=2$; Proca and KG dispersion; tree widths | $\alpha/\pi\approx2.3\times10^{-3}$ | $a_e$; running; $h\to\gamma\gamma$ |
-| 3 | $h\to0$, then $v/c\to0$ | Newton with spin; Pauli then Schrödinger | Thomas factor $\tfrac12$; Bohr spectrum; $j$-splitting | $10^{-5}$ from $v^2/c^2$, $10^{-3}$ from the loop | Lamb shift; degeneracy breaking |
-| 4 | $v/c\to0$ | NRQED | Lamb shift; hyperfine; $a_e$ to twelve digits | $(Z\alpha)^2$ for the bound-state series, beaten by $e^{-2mr}$; $a_e$ is set by the $\alpha$ series | pairs; positronium; running above $2m_e$ |
+| 3 | $h\to0$, then $v\to0$ | Newton with spin; Pauli then Schrödinger | Thomas factor $\tfrac12$; Bohr spectrum; $j$-splitting | $10^{-5}$ from $v^2/1$, $10^{-3}$ from the loop | Lamb shift; degeneracy breaking |
+| 4 | $v\to0$ | NRQED | Lamb shift; hyperfine; $a_e$ to twelve digits | $(Z\alpha)^2$ for the bound-state series, beaten by $e^{-2mr}$; $a_e$ is set by the $\alpha$ series | pairs; positronium; running above $2m_e$ |
 | 5 | $h\to0$, $\partial S$ large | Hamilton–Jacobi with BMT; WKB; eikonal | Bohr–Sommerfeld; Born limit; storage-ring precession | $\epsilon\sim Z\alpha$ | tunnelling; non-stationary paths; caustics beyond one Airy repair |
 | 6 | $p/\Lambda\to0$ | the renormalisable theory: the eight lines | muon lifetime; $\beta$ decay; the $d\le4$ list | $m_\mu^2/M_W^2=1.7\times10^{-6}$ | $W$ resonance; logs; loop vertices |
 | 7 | $1/N\to0$, gradients | the relativistic spin fluid | continuity; Euler; quantised circulation $h/m$ | $(\ell/L)^2$ and $1/3$ | interference; spectrum; tunnelling; fluctuations |
@@ -48,13 +48,13 @@ $$
 \mathcal L_2=\mathcal L^{(4)}\Big|_{\text{tree}},\qquad g=2,\quad \beta(g)=0,\quad h\to\gamma\gamma=0
 $$
 
-Case 3, $h\to0$ then $v/c\to0$. The Dirac row becomes a Pauli row and the spin–orbit term carries the Thomas half.
+Case 3, $h\to0$ then $v\to0$. The Dirac row becomes a Pauli row and the spin–orbit term carries the Thomas half.
 
 $$
-\mathcal L_3=\tilde\Xi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi+\mathcal O(v^4/c^4)
+\mathcal L_3=\tilde\Xi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi+\mathcal O(v^4)
 $$
 
-**Case 4, $v/c\to0$ alone.** The general fermion row, with the antiparticle integrated out and the coefficients matched.
+**Case 4, $v\to0$ alone.** The general fermion row, with the antiparticle integrated out and the coefficients matched.
 
 $$
 \mathcal L_4=\mathcal L_{\mathrm{NRQED}}=\tilde\Xi^\dagger\Bigl(iD_0+\frac{\mathbf D^2}{2m}+\frac{\mathbf D^4}{8m^3}+c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B+c_D\frac{e}{8m^2}\nabla\cdot\mathbf E\Bigr)\tilde\Xi-\tfrac14\sum_{\mu\nu}\varepsilon_{\mu}\varepsilon_{\nu}F_{\mu\nu} F_{\mu\nu}

@@ -28,13 +28,13 @@ $$
 $$
 
 $$
-\boxed{\;\mathrm{Sc}\bigl(\vec Z^{*}\vec W\bigr)=\bigl(\vec q\!\cdot\!\vec r+\vec p\!\cdot\!\vec s\bigr)+i\bigl(\vec q\!\cdot\!\vec s-\vec p\!\cdot\!\vec r\bigr)\;}
+\boxed{\;\mathrm{S}\bigl(\vec Z^{*}\vec W\bigr)=\bigl(\vec q\!\cdot\!\vec r+\vec p\!\cdot\!\vec s\bigr)+i\bigl(\vec q\!\cdot\!\vec s-\vec p\!\cdot\!\vec r\bigr)\;}
 $$
 
 $$
-g(\vec Z,\vec W)=\mathrm{Re}\,\mathrm{Sc}\bigl(\vec Z^{*}\vec W\bigr)=\vec q\!\cdot\!\vec r+\vec p\!\cdot\!\vec s,
+g(\vec Z,\vec W)=\mathrm{Re}\,\mathrm{S}\bigl(\vec Z^{*}\vec W\bigr)=\vec q\!\cdot\!\vec r+\vec p\!\cdot\!\vec s,
 \qquad
-\omega(\vec Z,\vec W)=\mathrm{Im}\,\mathrm{Sc}\bigl(\vec Z^{*}\vec W\bigr)=\vec q\!\cdot\!\vec s-\vec p\!\cdot\!\vec r .
+\omega(\vec Z,\vec W)=\mathrm{Im}\,\mathrm{S}\bigl(\vec Z^{*}\vec W\bigr)=\vec q\!\cdot\!\vec s-\vec p\!\cdot\!\vec r .
 $$
 
 **The non-trivial claim.** The metric and the symplectic form are the real and imaginary parts of one Hermitian product, and the complex structure that relates them is multiplication by $i$:
@@ -191,8 +191,8 @@ and the terms are the symmetric traceless tensors of rank $0,1,2,\dots$.
 **The entropy functional.**
 
 $$
-\boxed{\;\mathcal S(\tilde{Ϛ}_\Psi)=-2\,\mathrm{Sc}\bigl(\tilde{Ϛ}_\Psi\log\tilde{Ϛ}_\Psi\bigr)
-=h\Bigl(\sqrt{1-4\,\mathrm{Sc}\langle\tilde{Ϛ}_\Psi\rangle_{\natural}}\Bigr)=h(|\vec s_\Psi|)\;}
+\boxed{\;\mathcal S(\tilde{Ϛ}_\Psi)=-2\,\mathrm{S}\bigl(\tilde{Ϛ}_\Psi\log\tilde{Ϛ}_\Psi\bigr)
+=h\Bigl(\sqrt{1-4\,\mathrm{S}\langle\tilde{Ϛ}_\Psi\rangle_{\natural}}\Bigr)=h(|\vec s_\Psi|)\;}
 $$
 
 **The non-trivial claim.** The entropy is a function of the norm, and the entropy is maximal where the norm is *not* zero — the same inversion as in the quantum category. Coarse-graining is the replacement of a state by its average over a cell of the ball; the entropy increases because the radius shrinks.
@@ -200,7 +200,7 @@ $$
 **Fisher information.**
 
 $$
-g_{rr}=\frac{1}{1-|\vec s_\Psi|^{2}}=\frac{1}{4\,\mathrm{Sc}\langle\tilde{Ϛ}_\Psi\rangle_{\natural}},
+g_{rr}=\frac{1}{1-|\vec s_\Psi|^{2}}=\frac{1}{4\,\mathrm{S}\langle\tilde{Ϛ}_\Psi\rangle_{\natural}},
 $$
 
 and the Cramér–Rao bound is $\mathrm{Var}(\vartheta_{\mathrm{est}})\ge1/(mF(\vartheta))$.
@@ -230,13 +230,13 @@ $$
 **The category in six formulas.**
 
 $$
-\vec Z=\vec q+i\vec p,\qquad \omega=\mathrm{Im}\,\mathrm{Sc}(\vec Z^{*}\vec W),\qquad g=\mathrm{Re}\,\mathrm{Sc}(\vec Z^{*}\vec W),
+\vec Z=\vec q+i\vec p,\qquad \omega=\mathrm{Im}\,\mathrm{S}(\vec Z^{*}\vec W),\qquad g=\mathrm{Re}\,\mathrm{S}(\vec Z^{*}\vec W),
 $$
 
 $$
 \{f,g\}\leftrightarrow\frac{1}{i \frac{1}{2\pi}}[f,g],\qquad
 \vec\omega_b=2\,\tilde u^{\natural}\dot{\tilde u},\qquad
-\mathcal S=h\bigl(\sqrt{1-4\,\mathrm{Sc}\langle\tilde{Ϛ}_\Psi\rangle_{\natural}}\bigr).
+\mathcal S=h\bigl(\sqrt{1-4\,\mathrm{S}\langle\tilde{Ϛ}_\Psi\rangle_{\natural}}\bigr).
 $$
 
 **Three results to keep.** Phase space is one quaternion and the symplectic form is its imaginary part. The angular velocity is the logarithmic derivative of the rotor. $g=2$ is classical geometry, not a quantum accident.

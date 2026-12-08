@@ -63,7 +63,7 @@ So the sky's symmetry group is $PGL_2(\mathbb{C})\cong PSL_2(\mathbb{C})$, and t
 
 ### The Statement
 
-Let an observer move with velocity $\beta c$ along the $z$ axis. A light ray that the rest observer sees at angle $\theta$ from the axis is seen by the moving observer at angle $\theta'$ with
+Let an observer move with velocity $\beta$ along the $z$ axis. A light ray that the rest observer sees at angle $\theta$ from the axis is seen by the moving observer at angle $\theta'$ with
 
 $$
 \cos\theta'=\frac{\cos\theta+\beta}{1+\beta\cos\theta}.
@@ -256,7 +256,7 @@ The sky is the sphere of null directions, coordinatised by $z=\cot(\theta/2)e^{i
 |---|---|
 | $\theta,\theta_{\mathrm{azm}}$ | polar angle and azimuth on the sky |
 | $z=\cot(\theta/2)e^{i\theta_{\mathrm{azm}}}$ | the sky coordinate adapted to the boost |
-| $\beta$ | speed in units of $c$ |
+| $\beta$ | speed |
 | $\theta_{\mathrm{rpd}}=\operatorname{artanh}\beta$ | rapidity |
 | $\digamma_{\mathrm{mlt}}=e^{\theta_{\mathrm{rpd}}}$ | the Möbius dilation |
 | $\Omega$ | the conformal factor |

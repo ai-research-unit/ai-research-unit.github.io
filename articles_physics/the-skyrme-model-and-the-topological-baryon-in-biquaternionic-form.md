@@ -69,7 +69,7 @@ $$
 
 Flatness is what makes $j_{\imath}$ a pure connection and what makes the topological density below a total derivative: it is the property that no other algebra-valued one-form has.
 
-**The two terms.** The model is the sum of two invariants of the flat current: the two-derivative chiral term, proportional to $\mathrm{Sc}(\bar j_{\imath} j_{\imath})$ with coefficient $f_\pi^2/2$, and the four-derivative **Skyrme term**, proportional to $\mathrm{Sc}([j_{\imath},j_{\jmath}][j_{\imath},j_{\jmath}])$ with coefficient $1/(16e^2)$ and $e$ a dimensionless parameter. The action, the variation that gives the field equation, the sign bookkeeping that makes the kinetic energy positive, and the derivative expansion to which both terms belong are written in [The Lagrangian and the Skyrme Model](the-lagrangian-and-the-skyrme-model.html); this article does not repeat the functional. What is used below is the shape of the two terms and the fact that the second is the unique four-derivative term at most quadratic in time derivatives, which is what makes the static energy functional well posed.
+**The two terms.** The model is the sum of two invariants of the flat current: the two-derivative chiral term, proportional to $\mathrm{S}(\bar j_{\imath} j_{\imath})$ with coefficient $f_\pi^2/2$, and the four-derivative **Skyrme term**, proportional to $\mathrm{S}([j_{\imath},j_{\jmath}][j_{\imath},j_{\jmath}])$ with coefficient $1/(16e^2)$ and $e$ a dimensionless parameter. The action, the variation that gives the field equation, the sign bookkeeping that makes the kinetic energy positive, and the derivative expansion to which both terms belong are written in [The Lagrangian and the Skyrme Model](the-lagrangian-and-the-skyrme-model.html); this article does not repeat the functional. What is used below is the shape of the two terms and the fact that the second is the unique four-derivative term at most quadratic in time derivatives, which is what makes the static energy functional well posed.
 
 The commutator lies in $\mathrm{SU}(2)$, so its square is a negative-definite algebra element and the scalar part is negative; the overall sign of the Skyrme term is the one that makes the energy positive, and the family article records the convention. Both terms are biquaternion norms of the algebra-valued current, and the reason the Skyrme term is a commutator is that $\mathrm{SU}(2)$ is the algebra the current lies in.
 
@@ -119,7 +119,7 @@ is a minimum. With $E_4 = 0$ the function $E(\digamma_{\mathrm{skr}}) = E_2/\dig
 **The energy functional.** In the static frame the two terms give the Skyrme energy
 
 $$
-E = \int d^3r\left[\frac{f_\pi^2}{2}\,\mathrm{Sc}\!\left(\bar j_i j_i\right) - \frac{1}{16e^2}\,\mathrm{Sc}\!\left([j_i,j_j][j_i,j_j]\right)\right],
+E = \int d^3r\left[\frac{f_\pi^2}{2}\,\mathrm{S}\!\left(\bar j_i j_i\right) - \frac{1}{16e^2}\,\mathrm{S}\!\left([j_i,j_j][j_i,j_j]\right)\right],
 $$
 
 whose minimisation over configurations with fixed winding number is the Skyrme problem. The existence of a minimiser is guaranteed by a lower bound linear in $|B|$ — the Faddeev bound — and the minimiser is the skyrmion; the bound and the existence proof are standard (Faddeev 1976; Rybakov and others) and are cited rather than reproduced. What the bound requires is exactly the structure Derrick's argument identifies: a two-derivative term and a four-derivative term with opposite scaling.
@@ -198,7 +198,7 @@ $$
 
 because the topological charge is conserved for the same reason baryon number is — it cannot change under any continuous deformation — and because the large-$N_c$ limit of QCD realises the pion effective theory in which the skyrmion is the baryon. The identification is the model's central dynamical hypothesis; it is not a consequence of the algebra, and it is imported. What the framework contributes is the group manifold $\mathbb{S}^3$ on which the winding lives and the flat current from which the density is built.
 
-**Quantisation and the nucleon.** The skyrmion is a **bosonic** soliton; the nucleon is obtained by quantising its zero modes. The rotational zero modes of the hedgehog generate a rigid-body quantisation on the group manifold, and the spin-isospin states obtained from it include the $I = J = \tfrac12$ nucleon and the $I = J = \tfrac32$ $\mathcal{B}_{\mathrm{dec}}$. The Wess–Zumino–Witten term, with its coefficient fixed by the count of spatial lines, is what selects the fermionic — half-integer-spin — states from the bosonic soliton; without it the quantisation would give integer spins. The Wess–Zumino–Witten term and its coefficient are not supplied by the framework's centre, which is vector-like; they belong to the anomaly of the spinor sector, and the quantisation is imported. The nucleon's own spin-$\tfrac12$ description, and its mass matrix and couplings, are those of the companion proton and neutron articles.
+**Quantisation and the nucleon.** The skyrmion is a **bosonic** soliton; the nucleon is obtained by quantising its zero modes. The rotational zero modes of the hedgehog generate a rigid-body quantisation on the group manifold, and the spin-isospin states obtained from it include the $I = J = \tfrac12$ nucleon and the $I = J = \tfrac32$ $\mathcal{B}_{\mathrm{de}}$. The Wess–Zumino–Witten term, with its coefficient fixed by the count of spatial lines, is what selects the fermionic — half-integer-spin — states from the bosonic soliton; without it the quantisation would give integer spins. The Wess–Zumino–Witten term and its coefficient are not supplied by the framework's centre, which is vector-like; they belong to the anomaly of the spinor sector, and the quantisation is imported. The nucleon's own spin-$\tfrac12$ description, and its mass matrix and couplings, are those of the companion proton and neutron articles.
 
 **The framework's location.** The Skyrme model of this article lives in the pion effective theory of the companion sigma-model and pion articles, not in the framework's fundamental field content. The framework's fundamental scalar is free and has no potential, so it has no degenerate vacua and no soliton of its own, as *Instantons and Solitons in Biquaternionic Form* records. The Skyrme term is a four-derivative effective operator, and the soliton is a solution of the effective theory; whether the framework's scalar sector can be extended to produce the broken chiral symmetry whose effective theory this is, is the same open question as in the Higgs, Goldstone and pion articles.
 
@@ -208,7 +208,7 @@ because the topological charge is conserved for the same reason baryon number is
 
 **The topological density is the flat current's cube.** The current $j_{\imath} = \tilde U^{-1}\partial/\partial R_{\imath}\,\tilde U$ is the framework's Maurer–Cartan form, and the topological density is its totally antisymmetric cube. The density is therefore built from the algebra's commutators and the flatness of its current, and the normalisation $\frac{1}{24\pi^2}$ is the one that makes the charge the degree of the map. The framework supplies the object; the normalisation is standard topology.
 
-**The Skyrme term is a biquaternion norm.** Both terms of the Lagrangian are biquaternion norms of the same flat current: $\mathcal{L}_2$ is the quadratic biquaternion norm and $\mathcal{L}_4$ is the biquaternion norm of the commutator. The algebra therefore organises the derivative expansion into invariants of the current, with $\mathrm{Sc}$ supplying the scalar extraction. This is the same role the trace plays elsewhere in the series, and it is the sense in which the Skyrme Lagrangian is a framework object.
+**The Skyrme term is a biquaternion norm.** Both terms of the Lagrangian are biquaternion norms of the same flat current: $\mathcal{L}_2$ is the quadratic biquaternion norm and $\mathcal{L}_4$ is the biquaternion norm of the commutator. The algebra therefore organises the derivative expansion into invariants of the current, with $\mathrm{S}$ supplying the scalar extraction. This is the same role the trace plays elsewhere in the series, and it is the sense in which the Skyrme Lagrangian is a framework object.
 
 **What is imported.** The identification of the winding with baryon number, the large-$N_c$ justification, the existence of the minimiser, the profile equation and its solution, the Wess–Zumino–Witten term with its index-counting coefficient, and the quantisation that turns the soliton into the nucleon are all standard and imported. The framework supplies the target, the current and the biquaternion norm, and it supplies neither the fermionic baryon nor the anomaly that selects its statistics.
 
@@ -224,14 +224,14 @@ because the topological charge is conserved for the same reason baryon number is
 
 5. **The framework's fundamental soliton.** The framework's free scalar has no potential and no soliton; whether an extended framework scalar sector produces the broken chiral symmetry whose effective theory the Skyrme model is remains the recurring open item.
 
-6. **Empirical contact.** The Skyrme model's predictions for the nucleon and $\mathcal{B}_{\mathrm{dec}}$ masses and couplings are standard, and the framework adds no independent prediction beyond the target manifold; whether any framework-specific deviation exists is open.
+6. **Empirical contact.** The Skyrme model's predictions for the nucleon and $\mathcal{B}_{\mathrm{de}}$ masses and couplings are standard, and the framework adds no independent prediction beyond the target manifold; whether any framework-specific deviation exists is open.
 
 ## Summary
 
 The Skyrme model is the pion effective theory with the fourth-order Skyrme term, whose solitons are identified with baryons through a topological winding number. In the biquaternion framework the field is the unit real quaternion $\tilde U\in\mathbb{H}^1_{\mathbb{B}}$, the target is the group manifold $\mathbb{S}^3$ with $\pi_3(\mathbb{S}^3) = \mathbb{Z}$, the flat current is $j_{\imath} = \tilde U^{-1}\partial/\partial R_{\imath}\,\tilde U$, the Lagrangian is
 
 $$
-\boxed{\;\mathcal{L} = -\frac{f_\pi^2}{2}\,\mathrm{Sc}\!\left(\bar j_{\imath} j_{\imath}\right) + \frac{1}{16e^2}\,\mathrm{Sc}\!\left([j_{\imath},j_{\jmath}][j_{\imath},j_{\jmath}]\right)\;},
+\boxed{\;\mathcal{L} = -\frac{f_\pi^2}{2}\,\mathrm{S}\!\left(\bar j_{\imath} j_{\imath}\right) + \frac{1}{16e^2}\,\mathrm{S}\!\left([j_{\imath},j_{\jmath}][j_{\imath},j_{\jmath}]\right)\;},
 $$
 
 and the topological current is
@@ -251,15 +251,15 @@ The framework supplies the target manifold, the flat current, the commutator str
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra, $\cong M_2(\mathbb{C})$ |
-| $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$, $e_a e_b = -\delta_{ab}e_t+\varepsilon_{abc}e_c$ |
+| $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$, $e_a e_b = -\delta_{ab}e_t+\varepsilon_{ab}e_c$ |
 | $i$ | Central scalar imaginary, $i^2 = -1$ |
 | $\mathbb{B}_{\Phi}, \mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $\mathbb{H}^1_{\mathbb{B}}$ | Unit real quaternions $\cong SU(2)\cong\mathbb{S}^3$; the skyrmion target |
 | $\tilde U\in\mathbb{H}^1_{\mathbb{B}}$ | Skyrmion field; $\tilde U = \exp(\vec\pi/f_\pi)$, $\tilde U\tilde U^{\natural} = e_t$ |
 | $j_{\imath} = \tilde U^{-1}\partial/\partial R_{\imath}\,\tilde U$ | Flat Maurer–Cartan current |
 | $\partial/\partial R_{\imath} j_{\jmath} - \partial/\partial R_{\jmath} j_{\imath} + [j_{\imath},j_{\jmath}] = 0$ | Flatness (zero curvature) |
-| $\mathcal{L}_2 = -\frac{f_\pi^2}{2}\mathrm{Sc}(\bar j_{\imath} j_{\imath})$ | Two-derivative (chiral) term |
-| $\mathcal{L}_4 = \frac{1}{16e^2}\mathrm{Sc}([j_{\imath},j_{\jmath}][j_{\imath},j_{\jmath}])$ | Skyrme term |
+| $\mathcal{L}_2 = -\frac{f_\pi^2}{2}\mathrm{S}(\bar j_{\imath} j_{\imath})$ | Two-derivative (chiral) term |
+| $\mathcal{L}_4 = \frac{1}{16e^2}\mathrm{S}([j_{\imath},j_{\jmath}][j_{\imath},j_{\jmath}])$ | Skyrme term |
 | $f_\pi, e$ | Decay constant; dimensionless Skyrme parameter |
 | $B_{\imath} = \frac{1}{24\pi^2}\sum_{\jmath,\rho,\sigma}\varepsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}(j_{\jmath} j_\rho j_\sigma)$ | Topological (baryon) current |
 | $B = \int d^3r\,B_0$ | Winding number; baryon number |
@@ -271,14 +271,14 @@ The framework supplies the target manifold, the flat current, the commutator str
 | $F(0) = \pi$, $F(\infty) = 0$ | Boundary conditions of the unit-charge skyrmion |
 | Wess–Zumino–Witten term | Topological term fixing the soliton's statistics (imported) |
 | $\delta_{\imath\jmath}=(1,1,1,1)$ | The metric, the identity matrix; with $Q_t=i q'_t$ the material interval is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |
-| $2\,\mathrm{Sc}(\tilde Q)=2Q_t$ | Reduction convention |
+| $2\,\mathrm{S}(\tilde Q)=2Q_t$ | Reduction convention |
 
 ## Further Reading
 
 - T. H. R. Skyrme, "A non-linear field theory," *Proceedings of the Royal Society A* **260** (1961) 127–138, and "A unified field theory of mesons and baryons," *Nuclear Physics* **31** (1962) 556–569, for the model and the topological identification of the baryon.
 - G. H. Derrick, "Comments on nonlinear wave equations as models for elementary particles," *Journal of Mathematical Physics* **5** (1964) 1252–1254, for the scaling argument against purely two-derivative solitons.
 - E. Witten, "Current algebra, baryons, and quark confinement," *Nuclear Physics B* **223** (1983) 433–444, and "Global aspects of current algebra," *Nuclear Physics B* **223** (1983) 422–432, for the large-$N_c$ justification and the Wess–Zumino–Witten term.
-- G. S. Adkins, C. R. Nappi, and E. Witten, "Static properties of nucleons in the Skyrme model," *Nuclear Physics B* **228** (1983) 552–566, for the quantisation of the skyrmion and the nucleon and $\mathcal{B}_{\mathrm{dec}}$ states.
+- G. S. Adkins, C. R. Nappi, and E. Witten, "Static properties of nucleons in the Skyrme model," *Nuclear Physics B* **228** (1983) 552–566, for the quantisation of the skyrmion and the nucleon and $\mathcal{B}_{\mathrm{de}}$ states.
 - L. D. Faddeev, "Some comments on the many-dimensional solitons," *Letters in Mathematical Physics* **1** (1976) 289–293, for the lower bound and the existence of the minimiser.
 - A. P. Balachandran, F. Lizzi, V. G. J. Rodgers, and A. Stern, "Chiral symmetries and the Skyrme model," *Nuclear Physics B* **256** (1985) 525–556, for the Wess–Zumino term and the statistics of the skyrmion.
 - G. S. Adkins and C. R. Nappi, "The Skyrme model with pion masses," *Nuclear Physics B* **233** (1984) 109–115, for the pion mass terms and their effect on the soliton.

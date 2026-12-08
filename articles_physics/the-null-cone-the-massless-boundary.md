@@ -167,7 +167,7 @@ That is the representation-theoretic content of "the two halves separate", and i
 The Lorentz group acts on the sky, and its action is by Möbius transformations:
 
 $$
-\xi\mapsto\frac{a\xi+b}{c\xi+d},
+\xi\mapsto\frac{a\xi+b}{\xi+d},
 \qquad
 \begin{pmatrix}a&b\\c&d\end{pmatrix}\in SL_2(\mathbb{C}).
 $$

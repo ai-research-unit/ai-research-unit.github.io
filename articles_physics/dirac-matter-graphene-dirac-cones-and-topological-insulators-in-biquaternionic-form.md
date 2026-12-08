@@ -185,7 +185,7 @@ where $A_{2k+1}$ carries $k$ pairs in addition to the original particle. The tru
 
 3. **The Haldane and Kane–Mele masses.** These are gap terms that are not the naive staggered potential. Do they have distinguishable framework-level marks — different members of the mass family, or genuinely different terms?
 
-4. **The Fermi velocity.** The framework's invariant speed is structural. Is $v_F\approx 1/300$ a quantity the framework can only accept, or does any of its structure constrain the ratio?
+4. **The Fermi velocity.** The framework's invariant speed is structural. Is $v_F\approx/300$ a quantity the framework can only accept, or does any of its structure constrain the ratio?
 
 5. **The many-body question.** Topological protection is a statement about a filled band. The framework's one-particle Dirac equation states the effective theory; the many-body filling is outside it, and the corpus has not yet treated a condensed-matter many-body system.
 

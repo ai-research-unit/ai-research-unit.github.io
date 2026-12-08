@@ -29,7 +29,7 @@ would have to diffract into each other.
 $$
 \Delta x=\frac{\lambda L}{d},
 \qquad
-\lambda=2\pi\lambda_m\ \text{(Compton)}\quad\text{or}\quad \lambda_{\mathrm{dB}}=2\pi\lambda_m\frac{c}{v}\ \text{(matter wave)}.
+\lambda=2\pi\lambda_m\ \text{(Compton)}\quad\text{or}\quad \lambda_{\mathrm{dB}}=2\pi\lambda_m\frac{1}{v}\ \text{(matter wave)}.
 $$
 
 At $L=6.19\times10^{32}$ and $d=6.19\times10^{31}$ the electron gives $1.50\times10^{24}$ with its Compton wavelength and

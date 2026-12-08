@@ -78,7 +78,7 @@ $$
 
 $$
 \langle\tilde\Xi\rangle_{\natural}=\varrho^{2}e^{2i\theta_{\mathrm{pha}}},\qquad
-\rho_{\mathrm{num}}=2\,\mathrm{Sc}\bigl(\tilde\Xi^{\dagger}\tilde\Xi\bigr)=2\varrho^{2}\cosh\theta_{\mathrm{rpd}} .
+\rho_{\mathrm{num}}=2\,\mathrm{S}\bigl(\tilde\Xi^{\dagger}\tilde\Xi\bigr)=2\varrho^{2}\cosh\theta_{\mathrm{rpd}} .
 $$
 
 **The non-trivial claim.** The counting density and the algebraic density are different functions of the same field: one is $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, the other is $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$. An agent that normalises with the norm produces a non-conserved probability.
@@ -137,7 +137,7 @@ $$
 **The one-qubit formalism.** The state is the idempotent, the observable is Hermitian, the weight is the pairing:
 
 $$
-\langle\tilde H_\Psi\rangle_{\tilde\Pi_{\mathrm{id}}}=\frac{\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*}}{\langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*}}=2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*}\bigr).
+\langle\tilde H_\Psi\rangle_{\tilde\Pi_{\mathrm{id}}}=\frac{\langle\tilde\Pi_{\mathrm{id}},\tilde H_\Psi\rangle_{*}}{\langle\tilde\Pi_{\mathrm{id}},e_t\rangle_{*}}=2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id}}\tilde H_\Psi^{*}\bigr).
 $$
 
 **Stern–Gerlach.** The beam splitter is the pair of idempotents along the field axis; the two beams have intensities $p_\pm$ and the post-measurement states are the two idempotents. Nothing else is needed.
@@ -170,7 +170,7 @@ $$
 **The non-trivial claim.** The Berry connection vanishes identically on the idempotent:
 
 $$
-2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}\,\partial_{\imath}\tilde\Pi_{\mathrm{id}}\bigr)=0\qquad\text{for every parameter,}
+2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id}}\,\partial_{\imath}\tilde\Pi_{\mathrm{id}}\bigr)=0\qquad\text{for every parameter,}
 $$
 
 so the geometric phase is carried by the *frame* and not by the state. The parameter space of the two-level Hamiltonian is a two-sphere, and the phase is the solid angle.
@@ -187,7 +187,7 @@ P_{\mathrm{sp}}(z)=c_{1/2}z-c_{-1/2}=\tilde\Xi_1z-\tilde\Xi_2,\qquad
 $$
 
 $$
-\boxed{\;\tilde\Pi_{\mathrm{id},1}(\vec u_x)=\frac{\tilde\Xi\tilde\Xi^{\dagger}}{2\,\mathrm{Sc}(\tilde\Xi^{\dagger}\tilde\Xi)}\;}
+\boxed{\;\tilde\Pi_{\mathrm{id},1}(\vec u_x)=\frac{\tilde\Xi\tilde\Xi^{\dagger}}{2\,\mathrm{S}(\tilde\Xi^{\dagger}\tilde\Xi)}\;}
 $$
 
 **The non-trivial claim.** The Majorana polynomial is the spinor in the stereographic chart, and the Möbius action of $SU(2)$ on the spinor is the Möbius action on the root. One root for one qubit; $2s$ roots for spin $s$.
@@ -290,8 +290,8 @@ $$
 **No cloning.**
 
 $$
-\boxed{\;2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)
-=\Bigl(2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)\Bigr)^{2}
+\boxed{\;2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)
+=\Bigl(2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id}}(\tilde\Xi)\tilde\Pi_{\mathrm{id}}(\xi_{\mathrm{alt}})\bigr)\Bigr)^{2}
 \ \Longrightarrow\ p\in\{0,1\}\;}
 $$
 
@@ -313,7 +313,7 @@ $$
 
 $$
 \mathcal E(\tilde U\tilde Q\tilde U^{*})=\tilde U\,\mathcal E(\tilde Q)\,\tilde U^{*},\qquad
-\mathcal E_\lambda(\tilde Q)=(1-\lambda)\tilde Q+\lambda\,\mathrm{Sc}(\tilde Q)\,e_t,
+\mathcal E_\lambda(\tilde Q)=(1-\lambda)\tilde Q+\lambda\,\mathrm{S}(\tilde Q)\,e_t,
 $$
 
 $$

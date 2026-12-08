@@ -24,7 +24,7 @@ v=0.99942,
 \qquad
 1-v=5.8\times10^{-4},
 \qquad
-\frac{p}{m_\mu c}=29.28
+\frac{p}{m_\mu}=29.28
 \;}
 $$
 

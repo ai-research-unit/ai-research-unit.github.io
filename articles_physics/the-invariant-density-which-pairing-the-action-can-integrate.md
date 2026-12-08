@@ -7,7 +7,7 @@
 
 **The claim.** An action is a number. Under the integral it therefore needs a density that is a real scalar, that a local transformation cannot move, and that has one sign. Three requirements, and one functional supplies all three: the matrix trace. This article states why, and it states the criterion that decides *which* trace — the module the field lives on. The pairing is not chosen by taste; it is read off the transformation law of the field.
 
-**What is established.** Four things. First, the cyclicity of the trace is the whole of the invariance of the curvature's square, and a pairing that is not cyclic has no invariant square to offer. Second, reality and the sign come from the Hermiticity type of the field, so the printed sign and the printed coefficient are one statement and not two. Third, on the biquaternion algebra, $2\operatorname{Sc}(\tilde Q_1\tilde Q_2)$ and the matrix trace are the *same functional*, so there is no conflict at the algebra's own size, and the reason the density is a trace is a statement about the module and not about a symmetry. Fourth, the coefficient $\tfrac12$ in the element form and $\tfrac14$ in the component form are forced by the normalisation of the basis, and a basis whose arrays carry two different trace norms forces a rescaling per array.
+**What is established.** Four things. First, the cyclicity of the trace is the whole of the invariance of the curvature's square, and a pairing that is not cyclic has no invariant square to offer. Second, reality and the sign come from the Hermiticity type of the field, so the printed sign and the printed coefficient are one statement and not two. Third, on the biquaternion algebra, $2\operatorname{S}(\tilde Q_1\tilde Q_2)$ and the matrix trace are the *same functional*, so there is no conflict at the algebra's own size, and the reason the density is a trace is a statement about the module and not about a symmetry. Fourth, the coefficient $\tfrac12$ in the element form and $\tfrac14$ in the component form are forced by the normalisation of the basis, and a basis whose arrays carry two different trace norms forces a rescaling per array.
 
 **What is not new.** The Yang–Mills density is four lines in any field-theory text. What the corpus adds is the ordering of the argument: the requirements first, the functional second, the module third, and the coefficient last. The three fragments existed before this article, in the [Yang–Mills article](the-yang-mills-equation-in-biquaternionic-form.html), in [the machinery under the primordial action](the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html) and in [the connection carrier](the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided.html), each stated where it was used rather than before it. This article puts the three in one place, in the order a reader needs them, resolves the one point where the three fragments read differently, and now stands ahead of every action that uses it.
 
@@ -33,7 +33,7 @@ and the physical configuration does not. A density that changed under that map w
 
 It must have one sign, because the energy is a square. In the Minkowski section the statement is that the Hamiltonian is bounded below; on the Euclidean section it is that $e^{-S_E}$ converges. Both are statements about the sign of a sum of squares, and both fail if the density is indefinite.
 
-Why the quadratic and nothing else. Locality, invariance and dimension four leave one functional of the curvature alone. A cubic term is excluded by dimension, not by a vanishing trace: $\operatorname{tr}(\mathbb{F}^3)$ is a dimension-six operator. It happens to vanish on $\mathfrak{su}(2)$ alone, because $\operatorname{tr}(t_at_bt_c)$ is totally symmetric there and $d_{abc}=0$, but that is a property of the algebra and not the reason, and it fails on the $\mathrm{U}(2)$ the corpus actually uses, where the central generator makes $\operatorname{tr}(\mathbb{F}^3)\ne0$. A term with a derivative of the curvature has dimension five; a term with no curvature is a constant. So the density is the square, and the whole question is which square.
+Why the quadratic and nothing else. Locality, invariance and dimension four leave one functional of the curvature alone. A cubic term is excluded by dimension, not by a vanishing trace: $\operatorname{tr}(\mathbb{F}^3)$ is a dimension-six operator. It happens to vanish on $\mathfrak{su}(2)$ alone, because $\operatorname{tr}(t_at_bt_c)$ is totally symmetric there and $d_{ab}=0$, but that is a property of the algebra and not the reason, and it fails on the $\mathrm{U}(2)$ the corpus actually uses, where the central generator makes $\operatorname{tr}(\mathbb{F}^3)\ne0$. A term with a derivative of the curvature has dimension five; a term with no curvature is a constant. So the density is the square, and the whole question is which square.
 
 ## Cyclicity Is the Whole of the Invariance
 
@@ -53,10 +53,10 @@ Only the third is at risk in a general pairing. The first two are properties of 
 A pairing that fails, written out. Take the bilinear form that reads the scalar part of each factor separately,
 
 $$
-p(X,Y)=\operatorname{Sc}(X)\,\operatorname{Sc}(Y).
+p(X,Y)=\operatorname{S}(X)\,\operatorname{S}(Y).
 $$
 
-It is bilinear, symmetric, real on real elements, and it has no invariant square. **The reason is not subtle**: $\operatorname{Sc}(\tilde QF\tilde Q^{-1})$ is not $\operatorname{Sc}(F)$ when $\tilde Q$ is not central, so the product of two such readings moves under the transformation even though each factor is built from the curvature. The failure is in the pairing and nowhere else, which is what makes cyclicity the operative property rather than a technical convenience.
+It is bilinear, symmetric, real on real elements, and it has no invariant square. **The reason is not subtle**: $\operatorname{S}(\tilde QF\tilde Q^{-1})$ is not $\operatorname{S}(F)$ when $\tilde Q$ is not central, so the product of two such readings moves under the transformation even though each factor is built from the curvature. The failure is in the pairing and nowhere else, which is what makes cyclicity the operative property rather than a technical convenience.
 
 **The general statement.** A pairing $p$ gives an invariant square under the adjoint action exactly when $p(\tilde QX\tilde Q^{-1},\tilde QY\tilde Q^{-1})=p(X,Y)$. That is the defining property of an invariant bilinear form on a Lie algebra, and on a matrix algebra the trace supplies it while the scalar part of each factor does not.
 
@@ -95,12 +95,12 @@ Where positivity is a statement at all. In the Minkowski section the contraction
 
 ## The Element Pairing and the Trace Are One Functional at Two by Two
 
-The corpus carries two pairings, and at the algebra's own size they coincide. The corpus's **informational reduction** is $2\operatorname{Sc}(\tilde Q_1\tilde Q_2)$, the coefficient of $e_t$ in the product doubled. It is the plain scalar-part bilinear and not the Hermitian pairing: the star version $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\operatorname{Sc}(\tilde Q_1\tilde Q_2^{*})$ of the [Noether article](noethers-theorem-in-biquaternionic-form.html) is a different functional, real and positive definite, and the two agree only when the second factor is Hermitian and real-scalar. Nothing below uses the star; the whole section is about the plain form, which is the one the action's density is built from. The matrix trace is $\operatorname{tr}$. On $\mathbb{B}\cong M_2(\mathbb{C})$ the three imaginary units are traceless, so
+The corpus carries two pairings, and at the algebra's own size they coincide. The corpus's **informational reduction** is $2\operatorname{S}(\tilde Q_1\tilde Q_2)$, the coefficient of $e_t$ in the product doubled. It is the plain scalar-part bilinear and not the Hermitian pairing: the star version $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\operatorname{S}(\tilde Q_1\tilde Q_2^{*})$ of the [Noether article](noethers-theorem-in-biquaternionic-form.html) is a different functional, real and positive definite, and the two agree only when the second factor is Hermitian and real-scalar. Nothing below uses the star; the whole section is about the plain form, which is the one the action's density is built from. The matrix trace is $\operatorname{tr}$. On $\mathbb{B}\cong M_2(\mathbb{C})$ the three imaginary units are traceless, so
 
 $$
-\operatorname{tr}\tilde Q=2\operatorname{Sc}\tilde Q
+\operatorname{tr}\tilde Q=2\operatorname{S}\tilde Q
 \quad\Longrightarrow\quad
-\operatorname{tr}(\tilde Q_1\tilde Q_2)=2\operatorname{Sc}(\tilde Q_1\tilde Q_2).
+\operatorname{tr}(\tilde Q_1\tilde Q_2)=2\operatorname{S}(\tilde Q_1\tilde Q_2).
 $$
 
 **One functional, two notations.** So the sentence "the density is a trace and not the corpus's pairing" cannot mean that the two disagree on $2\times2$ matrices; on that size they are equal term by term, and their cyclicity is one and the same property.
@@ -220,7 +220,7 @@ The density an action integrates must be a real scalar, invariant under the loca
 
 Reality and positivity follow from the Hermiticity type and not from extra conditions. With anti-Hermitian $F_{\mathrm{aH}}$ the square's trace is real and non-positive and the density carries a minus; with Hermitian $\mathbb{F}=iF_{\mathrm{aH}}$ the same number carries a plus. The sign is one statement with the Hermiticity, and every display must be read with the line that fixes it. The element form $-\tfrac12\operatorname{tr}(F^2)$ is already correct for anti-Hermitian $F$; what goes wrong on anti-Hermitian generators is the coefficient form $-\tfrac14\sum_aF_aF_a$, which is the form built for Hermitian ones. **Positivity itself is a Euclidean statement**: in Minkowski signature the contraction is indefinite and the requirement is a bounded Hamiltonian.
 
-On $\mathbb{B}\cong M_2(\mathbb{C})$ the element pairing $2\operatorname{Sc}(\tilde Q_1\tilde Q_2)$ — the plain scalar-part bilinear, not the Hermitian pairing $\operatorname{Sc}(\tilde Q_1\tilde Q_2^{*})$ — and the trace are the same functional, so there is no conflict at the algebra's size. The density is a trace because the force acts on a $\mathbb{C}^4$ module, and the algebra's pairing has no argument there; the obstruction is the module's dimension and not the pairing's symmetry.
+On $\mathbb{B}\cong M_2(\mathbb{C})$ the element pairing $2\operatorname{S}(\tilde Q_1\tilde Q_2)$ — the plain scalar-part bilinear, not the Hermitian pairing $\operatorname{S}(\tilde Q_1\tilde Q_2^{*})$ — and the trace are the same functional, so there is no conflict at the algebra's size. The density is a trace because the force acts on a $\mathbb{C}^4$ module, and the algebra's pairing has no argument there; the obstruction is the module's dimension and not the pairing's symmetry.
 
 The coefficient is forced by the basis. $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ yields $\tfrac12$ in the element form and $\tfrac14$ in the component form, and a basis whose arrays carry two trace norms forces a rescaling per array, with a factor of six between the families. Off-diagonal Gram entries are removed by a rotation and not a rescaling.
 
@@ -235,9 +235,9 @@ When the local group acts on the left, the trace is not available and the Hermit
 | $F_{\imath\jmath}$ | Curvature components, $\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}+[A_{\imath},A_{\jmath}]$ |
 | $\mathbb{F}_{\imath\jmath}=\sum_aF_{a,\imath\jmath}t_a$ | The same curvature expanded on the normalised basis |
 | $\operatorname{tr}$ | The matrix trace on the module the field lives on |
-| $\operatorname{Sc}$ | The coefficient of $e_t$ in an element; $\operatorname{tr}\tilde Q=2\operatorname{Sc}\tilde Q$ on $M_2(\mathbb C)$ |
-| $2\operatorname{Sc}(\tilde Q_1\tilde Q_2)$ | The corpus's informational reduction: the plain scalar-part bilinear, equal to $\operatorname{tr}(\tilde Q_1\tilde Q_2)$ at $2\times2$ |
-| $\operatorname{Sc}(\tilde Q_1\tilde Q_2^{*})$ | The Hermitian pairing of the [Noether article](noethers-theorem-in-biquaternionic-form.html), real and positive definite; a different functional, not used here |
+| $\operatorname{S}$ | The coefficient of $e_t$ in an element; $\operatorname{tr}\tilde Q=2\operatorname{S}\tilde Q$ on $M_2(\mathbb C)$ |
+| $2\operatorname{S}(\tilde Q_1\tilde Q_2)$ | The corpus's informational reduction: the plain scalar-part bilinear, equal to $\operatorname{tr}(\tilde Q_1\tilde Q_2)$ at $2\times2$ |
+| $\operatorname{S}(\tilde Q_1\tilde Q_2^{*})$ | The Hermitian pairing of the [Noether article](noethers-theorem-in-biquaternionic-form.html), real and positive definite; a different functional, not used here |
 | $F_{\mathrm{aH},\imath\jmath}$, $\mathbb{F}_{\imath\jmath}=iF_{\mathrm{aH},\imath\jmath}$ | The same curvature in the anti-Hermitian and Hermitian conventions |
 | $t_a$ | Normalised generators, $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ |
 | $G_a$ | Printed arrays, anti-Hermitian, $\operatorname{tr}(G_a^{\dagger}G_a)=n_a$ |

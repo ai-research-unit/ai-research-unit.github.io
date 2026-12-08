@@ -29,7 +29,7 @@ In the corner the parton's transverse position does not change over the target's
 The fields at different $x^+$ do not commute, so the sum is path ordered. That ordering is the whole difference from QED's phase.
 
 ### 3. Where the non-abelian content enters
-One scattering gives $1+ig_s\int A^-$; two give a product whose antisymmetric part is the commutator. So the $f^{abc}$ term is second order.
+One scattering gives $1+ig_s\int A^-$; two give a product whose antisymmetric part is the commutator. So the $f^{ab}$ term is second order.
 
 ### 4. The sizes
 $\alpha_s=0.2672$ and $\alpha_s^2=0.0714$: the second term is a quarter of the first, not negligible at these couplings.
@@ -62,4 +62,4 @@ The eikonal's phase is a Wilson line, an element of $\mathrm{SU}(3)$ rather than
 
 - The chain's detailed links, the three solutions, the four particular cases, the six-item checks, the notation table and the further reading.
 
-Kept: the frozen transverse position; path ordering; where the $f^{abc}$ term enters; the sizes; the trace's structure; and the refusals.
+Kept: the frozen transverse position; path ordering; where the $f^{ab}$ term enters; the sizes; the trace's structure; and the refusals.

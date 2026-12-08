@@ -212,7 +212,7 @@ display by an eigenvector.
 
 **The amplitude, at fixed direction.** Along a ray the potential is $\phi^{4}f(\mathsf U_{\mathrm{dir}})$, stationary at $\phi=0$
 or where $f$ vanishes. Combining the two statements: the equation's constant solutions are $\Xi=0$ inside the
-cone and the flat manifolds $\{c\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$ on its edges.
+cone and the flat manifolds $\{\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$ on its edges.
 
 **The orbit is flat at every configuration.** Because $V(U\Xi U^{\dagger})=V(\Xi)$, the potential is constant
 along $\Xi(\epsilon)=e^{\epsilon t}\Xi e^{-\epsilon t}$ for any generator $t$. Its first and second derivatives

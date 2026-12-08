@@ -17,7 +17,7 @@ $$
 \tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+i\,ϙA_{\imath},
 $$
 
-with $\tilde\Xi\in\mathbb{B}$ the field, $\tilde A_\Phi=\sum_{\imath} A_{\imath} e_{\imath}$ the connection of the Maxwell article restricted to its material sector, $ϙ$ the coupling, $\nu_m=mc$, and the sum over the four gradient components in the corpus's convention of *Operator and Calculus Conventions*. The operator is the one the free equation uses with $\partial_{\imath}$ replaced by $\tilde\nabla_{\mathrm{gco},\Phi,\imath}$, slot by slot; that is the whole prescription, and §*The Field Equation and the Carrier* shows what it produces.
+with $\tilde\Xi\in\mathbb{B}$ the field, $\tilde A_\Phi=\sum_{\imath} A_{\imath} e_{\imath}$ the connection of the Maxwell article restricted to its material sector, $ϙ$ the coupling, $\nu_m=m$, and the sum over the four gradient components in the corpus's convention of *Operator and Calculus Conventions*. The operator is the one the free equation uses with $\partial_{\imath}$ replaced by $\tilde\nabla_{\mathrm{gco},\Phi,\imath}$, slot by slot; that is the whole prescription, and §*The Field Equation and the Carrier* shows what it produces.
 
 **Four findings, and the second is the reason the article exists.**
 
@@ -269,7 +269,7 @@ where the proportionality is the normalisation of the field term, which the Maxw
 **The scalar potential is an exact shift.** For a constant material connection with $\vec A=0$ and $a'_t$ constant, the equation's plane-wave solutions carry the free dispersion relation with the energy shifted,
 
 $$
-E\mapsto E+ϙ c\,a'_t ,
+E\mapsto E+ϙ \,a'_t ,
 $$
 
 the same shift the Proca companion records, and for the same reason: the temporal slot of the connection is a real central number and it adds to the temporal derivative. The particle and the antiparticle shift in opposite directions, because they carry opposite signs of $E$, and the density's sign follows the sign of the shifted energy.
@@ -347,8 +347,8 @@ The current is $J_{\imath}=\frac{i}{4\pi\nu_m}\mathrm{Sc}\big(\tilde\Xi^{*}\tild
 | (E1), (E2) | $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$; $\Box_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ |
 | $S_{\mathrm{c}}$, $S_{\mathrm{a}}$ | The slot-summed action (adopted); the algebra-invariant action (recorded) |
 | $J_{\imath}$ | The charge current |
-| $\nu_m=mc$ | The mass wave number |
-| $r'_t=ct'$ | The material time |
+| $\nu_m=m$ | The mass wave number |
+| $r'_t=t'$ | The material time |
 
 ## Further Reading
 

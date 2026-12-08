@@ -13,7 +13,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ### 1. The exponential
 
-The rate is proportional to $e^{-\pi m^{2}c^{3}/(q\frac{1}{2\pi} E)}$. No power series in $q$ contains such a term, so no order of perturbation theory sees it. This is the textbook example of a non-perturbative effect.
+The rate is proportional to $e^{-\pi m^{2}/(q\frac{1}{2\pi} E)}$. No power series in $q$ contains such a term, so no order of perturbation theory sees it. This is the textbook example of a non-perturbative effect.
 
 ### 2. Why the exponent
 

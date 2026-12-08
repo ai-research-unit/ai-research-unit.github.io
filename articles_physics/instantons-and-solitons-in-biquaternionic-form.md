@@ -101,7 +101,7 @@ $$
 = \frac{1}{2}\,\mathrm{Tr}\!\left(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}\right),
 $$
 
-using the definition of the star. The trace here is the **matrix trace** on the $\mathrm{SU}(2)$ factor, the one the parent article uses for the invariant density $-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$; it is *not* the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, which pairs a Hermitian state with a Hermitian observable, not two algebra elements. The integer character of $Ϙ$ is the statement that $\pi_3(SU(2))=\mathbb Z$: a finite-action connection on $\mathbb R^4$ is classified at infinity by a map from the three-sphere to the symmetry group, and the density's integral is the degree of that map. The same invariant is the one the Skyrme model uses: the baryon number of *The Skyrme Model and the Topological Baryon in Biquaternionic Form* is the degree of a map into the unit real quaternions $\mathbb{H}^1_{\mathbb{B}}\cong S^3$, so the instanton winding and the baryon winding are the same $\pi_3$ of the same group, read on two different fields. The density is a total derivative, as the next section shows, so $Ϙ$ is unchanged by any continuous deformation of the connection that keeps the boundary data fixed; this is the content of the next section.
+using the definition of the star. The trace here is the **matrix trace** on the $\mathrm{SU}(2)$ factor, the one the parent article uses for the invariant density $-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$; it is *not* the informational reduction $2\,\mathrm{S}(\tilde Q_1\tilde Q_2)$, which pairs a Hermitian state with a Hermitian observable, not two algebra elements. The integer character of $Ϙ$ is the statement that $\pi_3(SU(2))=\mathbb Z$: a finite-action connection on $\mathbb R^4$ is classified at infinity by a map from the three-sphere to the symmetry group, and the density's integral is the degree of that map. The same invariant is the one the Skyrme model uses: the baryon number of *The Skyrme Model and the Topological Baryon in Biquaternionic Form* is the degree of a map into the unit real quaternions $\mathbb{H}^1_{\mathbb{B}}\cong S^3$, so the instanton winding and the baryon winding are the same $\pi_3$ of the same group, read on two different fields. The density is a total derivative, as the next section shows, so $Ϙ$ is unchanged by any continuous deformation of the connection that keeps the boundary data fixed; this is the content of the next section.
 
 In the abelian case the same object collapses to the framework's second invariant. With the field-strength biquaternion $\tilde{F}=i\vec E-\vec B$ and its components, the density is
 
@@ -186,7 +186,7 @@ $$
 
 so every self-dual finite-action field is automatically a source-free solution of the second-order equation. The non-abelian statement is the same with $\partial/\partial R_{\imath}$ replaced by the covariant derivative $D_{\imath}=\partial/\partial R_{\imath}+i\kappa[\mathcal{A}_{\imath},\;\cdot\;]$: the Bianchi identity is $D_{[\imath}F_{\jmath\rho]}=0$, equivalently $D_{\imath}\star F_{\imath\jmath}=0$, and self-duality turns it into the Yang–Mills equation $D_{\imath} F_{\imath\jmath}=0$. The economy is exact: a second-order equation has been replaced by a first-order one, and every solution of the first-order equation is a solution of the second-order one. The converse is false — not every solution is self-dual — so self-duality selects a distinguished subclass, the one that is also a minimiser, as the next paragraph shows.
 
-**Self-duality saturates the Bogomolny bound.** The pointwise identity $|F\mp\star F|^2=2\,\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})\mp2\,\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$ was verified symbolically on a generic Euclidean field strength, both signs; the left side is a sum of squares, so its integral is non-negative, and that integral is the completing-the-square argument. With $\int\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})=16\pi^2|Ϙ|$ and the Euclidean action $S=\frac{1}{2g^2}\int\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ of the non-abelian sector (Hermitian generators, $2\,\mathrm{Sc}(T_aT_b)=\tfrac12\delta_{ab}$),
+**Self-duality saturates the Bogomolny bound.** The pointwise identity $|F\mp\star F|^2=2\,\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})\mp2\,\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$ was verified symbolically on a generic Euclidean field strength, both signs; the left side is a sum of squares, so its integral is non-negative, and that integral is the completing-the-square argument. With $\int\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})=16\pi^2|Ϙ|$ and the Euclidean action $S=\frac{1}{2g^2}\int\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$ of the non-abelian sector (Hermitian generators, $2\,\mathrm{S}(T_aT_b)=\tfrac12\delta_{ab}$),
 
 $$
 \boxed{\;S\;\ge\;\frac{8\pi^2}{g^2}\,|Ϙ|\;},
@@ -229,7 +229,7 @@ $$
 
 Consequently the biquaternion norm of the representative is not invariant. This was checked numerically on a random $\mathrm{SU}(2)$-valued two-form and a random $SU(2)$ element: $\langle \mathcal{F}\rangle_{\natural}$ changed from $17.1838$ to $17.3970$ in the sample (an exact symbolic evaluation on a rational configuration gave the same non-invariance, with the transformed value a nontrivial trigonometric expression), while the matrix-trace density $\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath})$ was invariant to machine precision, $-24.6702$ before and after. The invariant content of the non-abelian representative is therefore the matrix trace, exactly as the parent article says for $-\tfrac12\mathrm{Tr}(\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath})$, and the biquaternion norm does not supply it.
 
-This is the point at which the framework's established **rank-two limitation** meets the topological density. The series has already recorded, in the electromagnetic energy–momentum tensor, that a single biquaternion cannot carry a rank-two tensor — the object whose components are $T_{\imath\jmath}$ needs a bilinear of two field strengths, $\tfrac12\mathrm{Sc}(\tilde{F}\mathcal{E}_{\imath}\tilde{F}^{*}\mathcal{E}_{\jmath})$, and the algebra supplies that pairing only through an explicit second field-strength factor. The same limitation appears here in the algebra direction: the topological density needs a bilinear carrying a second algebra index that the biquaternion norm does not have. A biquaternion's quadratic invariant is rank-two and single-slot; the non-abelian topological density is rank-two in spacetime and traced over a *second* algebra factor. **The framework's invariants supply the abelian topological density and do not supply the non-abelian one.** This is left as a gap rather than closed by forcing a construction: the density can be written in components, with the matrix trace, and the total-derivative identity of the previous section holds for it, but it is not an object of the biquaternion-norm invariant calculus, and no biquaternion-norm expression for it was found.
+This is the point at which the framework's established **rank-two limitation** meets the topological density. The series has already recorded, in the electromagnetic energy–momentum tensor, that a single biquaternion cannot carry a rank-two tensor — the object whose components are $T_{\imath\jmath}$ needs a bilinear of two field strengths, $\tfrac12\mathrm{S}(\tilde{F}\mathcal{E}_{\imath}\tilde{F}^{*}\mathcal{E}_{\jmath})$, and the algebra supplies that pairing only through an explicit second field-strength factor. The same limitation appears here in the algebra direction: the topological density needs a bilinear carrying a second algebra index that the biquaternion norm does not have. A biquaternion's quadratic invariant is rank-two and single-slot; the non-abelian topological density is rank-two in spacetime and traced over a *second* algebra factor. **The framework's invariants supply the abelian topological density and do not supply the non-abelian one.** This is left as a gap rather than closed by forcing a construction: the density can be written in components, with the matrix trace, and the total-derivative identity of the previous section holds for it, but it is not an object of the biquaternion-norm invariant calculus, and no biquaternion-norm expression for it was found.
 
 A final remark on the primitive. The abelian primitive $J_{\mathrm{CS},\imath}=\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma}$ is a four-component object, so the framework's four-vector sector has the room to carry it, and its divergence is the invariant density. But $J_{\mathrm{CS},\imath}$ is representative-dependent, so it is not one of the framework's invariants; the invariant content is $I_2$ and not the current. The primitive is therefore a computational device in the framework, not one of its invariants, and the non-abelian Chern–Simons form $\Omega_{\mathrm{CS}}$, being covariant rather than invariant, is further from the invariant calculus still. The gap is not that the framework cannot write the density; it is that the framework's *invariant* apparatus does not produce it in the non-abelian case, and that the primitive is not an invariant in either case.
 
@@ -240,9 +240,9 @@ The existence half of the self-duality story is an explicit solution. The standa
 Work on the Euclidean slice with the $\mathrm{SU}(2)$ basis $T_a=\tfrac12 \vec e_a$, $a=1,2,3$, so that
 
 $$
-[T_a,T_b]=\epsilon_{abc}T_c,
+[T_a,T_b]=\epsilon_{ab}T_c,
 \qquad
-2\,\mathrm{Sc}(T_aT_b)=-\tfrac12\delta_{ab},
+2\,\mathrm{S}(T_aT_b)=-\tfrac12\delta_{ab},
 $$
 
 the second following from $\vec e_a=-i\sigma_a$ and $\mathrm{Tr}(\sigma_a\sigma_b)=2\delta_{ab}$. Write the connection and curvature as
@@ -306,25 +306,25 @@ is an integer because it is the degree of a map $S^2\to S^2$ (or $S^2\to \mathrm
 **Bogomolny bound.** A bound $E\ge|Ϙ|$ with equality for a first-order equation both proves stability — the configuration is at the bottom of its sector — and identifies the first-order equation that the minimiser satisfies. The mechanism is the same completing of the square used for the instanton, transposed to the energy. The cleanest illustration is the one-dimensional kink of the $\xi^4$ model,
 
 $$
-E=\int dx\left[\tfrac12(\partial/\partial R_x\,\xi)^2+\tfrac{\digamma_{\mathrm{qtc}}}{4}(\xi^2-v^2)^2\right],
+E=\int dx\left[\tfrac12(\partial/\partial R_x\,\xi)^2+\tfrac{\digamma_{\mathrm{qt}}}{4}(\xi^2-v^2)^2\right],
 \qquad
-W(\xi)=\sqrt{\tfrac{\digamma_{\mathrm{qtc}}}{2}}\left(v^2\xi-\tfrac13\xi^3\right),
+W(\xi)=\sqrt{\tfrac{\digamma_{\mathrm{qt}}}{2}}\left(v^2\xi-\tfrac13\xi^3\right),
 $$
 
 for which
 
 $$
-\tfrac12\left(\partial/\partial R_x\,\xi\mp\sqrt{\tfrac{\digamma_{\mathrm{qtc}}}{2}}(v^2-\xi^2)\right)^2
-=\tfrac12(\partial/\partial R_x\,\xi)^2+\tfrac{\digamma_{\mathrm{qtc}}}{4}(\xi^2-v^2)^2\mp\partial/\partial R_x W ,
+\tfrac12\left(\partial/\partial R_x\,\xi\mp\sqrt{\tfrac{\digamma_{\mathrm{qt}}}{2}}(v^2-\xi^2)\right)^2
+=\tfrac12(\partial/\partial R_x\,\xi)^2+\tfrac{\digamma_{\mathrm{qt}}}{4}(\xi^2-v^2)^2\mp\partial/\partial R_x W ,
 $$
 
 as was verified symbolically by expanding both sides. Integrating,
 
 $$
-E\;\ge\;\left|W(v)-W(-v)\right|=\frac{2\sqrt{2\digamma_{\mathrm{qtc}}}}{3}\,v^3,
+E\;\ge\;\left|W(v)-W(-v)\right|=\frac{2\sqrt{2\digamma_{\mathrm{qt}}}}{3}\,v^3,
 $$
 
-with equality if and only if $\partial/\partial R_x\,\xi=\pm\sqrt{\digamma_{\mathrm{qtc}}/2}(v^2-\xi^2)$: the bound is saturated by the kink, whose stability is therefore proved, and not merely conjectured, within the model. The point of the example is that the bound needs two ingredients — a **potential** with degenerate minima and a **first-order equation** that the configuration satisfies — and the energy functional must contain the potential in the combination that completes the square.
+with equality if and only if $\partial/\partial R_x\,\xi=\pm\sqrt{\digamma_{\mathrm{qt}}/2}(v^2-\xi^2)$: the bound is saturated by the kink, whose stability is therefore proved, and not merely conjectured, within the model. The point of the example is that the bound needs two ingredients — a **potential** with degenerate minima and a **first-order equation** that the configuration satisfies — and the energy functional must contain the potential in the combination that completes the square.
 
 **The framework's situation.** The framework's Lorentzian field content is the abelian Maxwell field, the non-abelian connection, and the free scalar field of the Klein–Gordon article. The Maxwell and non-abelian sectors are connections alone; their static finite-energy content is exhausted by the Coulomb field and its singular point limit, and neither has a potential in which a Bogomolny square could be completed. The scalar sector is a *free* massive field, with no self-interaction; a free field has no degenerate vacua and no kink, and it provides no potential of the $\xi^4$ type. Consequently:
 
@@ -365,10 +365,10 @@ This article has treated the localised finite-energy solutions of the biquaterni
 | $\langle\tilde{F}\rangle_{\natural}=\tilde{F}\tilde{F}^{\natural}=-(I_1+2iI_2)$ | The biquaternion norm |
 | $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a}\vec e_a$ | Non-abelian connection, $\mathrm{SU}(2)=\mathrm{span}_{\mathbb R}\{\vec e_x,\vec e_y,\vec e_z\}$ |
 | $\mathcal{F}=\tfrac12\sum_{\imath,\jmath} F_{\imath\jmath}\bar{e}_{\imath} e_{\jmath}$ | Biquaternion representative of the non-abelian curvature |
-| $T_a=\tfrac12 \vec e_a$ | $\mathrm{SU}(2)$ generators, $[T_a,T_b]=\sum_c\epsilon_{abc}T_c$ |
+| $T_a=\tfrac12 \vec e_a$ | $\mathrm{SU}(2)$ generators, $[T_a,T_b]=\sum_c\epsilon_{ab}T_c$ |
 | $D_{\imath}$ | Covariant derivative |
 | $\mathrm{Tr}$ | Matrix trace on the group factor |
-| $\mathrm{Sc}$ | Scalar part of an element; the reading of a biquaternion product |
+| $\mathrm{S}$ | Scalar part of an element; the reading of a biquaternion product |
 | $ϙ=\tfrac14\epsilon_{\imath\jmath\rho\sigma}\mathrm{Tr}(F_{\imath\jmath}F_{\rho\sigma})$ | Topological density |
 | $J_{\mathrm{CS},\imath}=\sum_{\jmath,\rho,\sigma}\epsilon_{\imath\jmath\rho\sigma}A_{\jmath} F_{\rho\sigma}$ | Abelian Chern–Simons current |
 | $\Omega_{\mathrm{CS}}$ | Chern–Simons three-form, $d\Omega_{\mathrm{CS}}=\mathrm{Tr}(F\wedge F)$ |

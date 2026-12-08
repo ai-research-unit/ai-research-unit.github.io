@@ -42,7 +42,7 @@ required because the fields at different $x^+$ do not commute: $[A^-(x_1),A^-(x_
 states; the cross section is its modulus squared, traced over the colours. So the chain ends in a trace of a product.
 
 **Why the phase is a matrix.** A single scattering gives $1+ig_s\int A^-$: the identity plus a matrix. Two scatterings
-give a product of two such factors, and the product's antisymmetric part is the commutator, which is the $f^{abc}$ term.
+give a product of two such factors, and the product's antisymmetric part is the commutator, which is the $f^{ab}$ term.
 So the second order is where the non-abelian content enters the chain.
 
 **What the eikonal approximation gave up.** It gave up the parton's transverse motion during the passage, which is
@@ -61,7 +61,7 @@ term, and not negligible.
 
 **The exponentiated singlet solution.** For a colour singlet the product's trace reduces to a sum of phases and
 exponentiates; the article on colour transparency is where that is used. The octet does not, and the difference is the
-$f^{abc}$ term.
+$f^{ab}$ term.
 
 **The eigenvalues' picture.** $\mathrm{tr}\,U=\sum_ie^{i\varphi_i}$ with three phases. A measurement of the trace's
 modulus is a measurement of the phases' spread, and the spread is the colour rotation the target imposed.
@@ -139,7 +139,7 @@ is the corner's other end.
 4. **The phases' count.** Three eigenvalues for $N_c=3$; a general $\mathrm{SU}(3)$ element has eight parameters and the
    Wilson line explores all of them.
 5. **The generators' count.** Eight, from $N_c^2-1=8$.
-6. **The commutator's coefficient.** $f^{abc}$ with $f^{123}=1$: the structure constants are what make the second term
+6. **The commutator's coefficient.** $f^{ab}$ with $f^{123}=1$: the structure constants are what make the second term
    non-zero.
 
 ## Summary

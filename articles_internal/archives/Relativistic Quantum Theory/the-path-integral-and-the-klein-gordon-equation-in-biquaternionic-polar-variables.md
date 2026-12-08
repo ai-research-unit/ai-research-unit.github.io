@@ -80,7 +80,7 @@ $$
 \Box_\Phi \varrho=\varrho\Bigl[4\pi^{2}\nu_m^{2}-\bigl(\partial_{r'_t}\theta_{\mathrm{pha}}\bigr)^{2}+\lvert\nabla\theta_{\mathrm{pha}}\rvert^{2}\Bigr],
 $$
 
-which is the amplitude equation of the polar equation article, §*The amplitude equation*, rearranged. Read through $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ and multiplied by $\frac{1}{4\pi^{2}}$, it is $(\partial_{r'_t}S_{\tilde\Xi})^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}c^{2}-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$, the mass shell shifted by the quantum potential.
+which is the amplitude equation of the polar equation article, §*The amplitude equation*, rearranged. Read through $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ and multiplied by $\frac{1}{4\pi^{2}}$, it is $(\partial_{r'_t}S_{\tilde\Xi})^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$, the mass shell shifted by the quantum potential.
 
 Stationarity in the angle. Varying $\theta_{\mathrm{pha}}$ gives
 
@@ -126,11 +126,11 @@ What is lost is differentiability and not the integral. The action is undefined 
 
 ## The Euclidean Chart
 
-The Wick rotation turns the bracket into four squares. With $i r'_t=c\tau$ the bracket of §*Conventions* becomes
+The Wick rotation turns the bracket into four squares. With $i r'_t=\tau$ the bracket of §*Conventions* becomes
 
 $$
-S_{E}=\frac{1}{2}\int d^{4}r_{E}\;\Bigl[(\partial_{c\tau}\varrho)^{2}+\lvert\nabla \varrho\rvert^{2}
-+\varrho^{2}\Bigl((\partial_{c\tau}\theta_{\mathrm{pha}})^{2}+\lvert\nabla\theta_{\mathrm{pha}}\rvert^{2}\Bigr)+4\pi^{2}\nu_m^{2}\varrho^{2}\Bigr],
+S_{E}=\frac{1}{2}\int d^{4}r_{E}\;\Bigl[(\partial_{\tau}\varrho)^{2}+\lvert\nabla \varrho\rvert^{2}
++\varrho^{2}\Bigl((\partial_{\tau}\theta_{\mathrm{pha}})^{2}+\lvert\nabla\theta_{\mathrm{pha}}\rvert^{2}\Bigr)+4\pi^{2}\nu_m^{2}\varrho^{2}\Bigr],
 $$
 
 and the weight is $\exp(-S_E)$. Four terms and every one of them positive. The convergence of the Euclidean functional is term by term in the chart, and this is the sharpest form of the companion's statement that the Euclidean quadratic form is the biquaternion norm on the quaternion subspace.
@@ -217,7 +217,7 @@ The placement table is the reading. The scale sits in the measure and in the exp
 | $\sum_{\imath}\partial_{\imath}(\rho_{\mathrm{num}}\partial_{\imath}\theta_{\mathrm{pha}})=0$ | The transport equation; the angle's saddle |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | The density |
 | $S_{E}$ | The Euclidean bracket; four squares |
-| $\nu_m=mc$ | The mass parameter |
+| $\nu_m=m$ | The mass parameter |
 
 ## Further Reading
 

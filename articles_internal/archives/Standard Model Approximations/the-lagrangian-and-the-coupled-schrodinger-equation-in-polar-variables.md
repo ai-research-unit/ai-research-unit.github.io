@@ -37,7 +37,7 @@ What is not claimed. No new prediction and no new solution. The polar Lagrangian
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. The algebra, the word, the parameter ranges, the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$ and the letters are the free polar Lagrangian article's. The connection is $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ with $\omicron_{\mathrm{pot}}=c\,a'_t$, the coupling is $ϙ$, and the covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$. The charge $ϙ$ is minus the electric charge of the older convention, so the mechanical momentum is $\vec\pi=\vec p-q\vec A$ and the potential energy enters as $-ϙ\omicron_{\mathrm{pot}}$. Time is $t'$ throughout, and the article never writes $r'_t$.
+The conventions are restated here so that every sign below is checkable from this page alone. The algebra, the word, the parameter ranges, the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$ and the letters are the free polar Lagrangian article's. The connection is $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$ with $\omicron_{\mathrm{pot}}=\,a'_t$, the coupling is $ϙ$, and the covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$. The charge $ϙ$ is minus the electric charge of the older convention, so the mechanical momentum is $\vec\pi=\vec p-q\vec A$ and the potential energy enters as $-ϙ\omicron_{\mathrm{pot}}$. Time is $t'$ throughout, and the article never writes $r'_t$.
 
 ## The Action in Polar Variables, Coupled
 
@@ -45,7 +45,7 @@ The substitution. The element-form companion's action is Article 3's,
 
 $$
 S=\int dt'\,d^{3}x\;\mathrm{Sc}\Big[\frac{i h}{4\pi}\big(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\big)
--\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
+-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\big(D_{\imath}\tilde\Xi\big)^{*}\big(D_{\imath}\tilde\Xi\big)
 +ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi^{*}\tilde\Xi\Big],
 $$
 
@@ -99,7 +99,7 @@ The word collapses. With $\theta_{\mathrm{rpd}}=0$ and a rotor that is a sign, t
 
 $$
 S=\int dt'\,d^{3}x\Big[-\frac{1}{2\pi}\,\varrho^{2}\,\dot\theta_{\mathrm{pha}}
--\frac{c}{8\pi^{2}\nu_m}\Big(|\vec\nabla_\Phi \varrho|^{2}+\varrho^{2}\Big|\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Big|^{2}\Big)
+-\frac{1}{8\pi^{2}\nu_m}\Big(|\vec\nabla_\Phi \varrho|^{2}+\varrho^{2}\Big|\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Big|^{2}\Big)
 -\varrho^{2}V_{\mathrm{op}}+ϙ\omicron_{\mathrm{pot}}\,\varrho^{2}\Big],
 $$
 
@@ -108,8 +108,8 @@ which is the free article's Madelung action with the two covariant replacements:
 The three coupling pieces. Expanding the middle term separates the coupling into three parts,
 
 $$
--\frac{c}{8\pi^{2}\nu_m}\varrho^{2}\Big|\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Big|^{2}
-=-\frac{c}{8\pi^{2}\nu_m}\varrho^{2}|\vec\nabla_\Phi\theta_{\mathrm{pha}}|^{2}
+-\frac{1}{8\pi^{2}\nu_m}\varrho^{2}\Big|\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Big|^{2}
+=-\frac{1}{8\pi^{2}\nu_m}\varrho^{2}|\vec\nabla_\Phi\theta_{\mathrm{pha}}|^{2}
 -\frac{ϙ}{2\pi m}\varrho^{2}\,\vec A\cdot\nabla\theta_{\mathrm{pha}}
 -\frac{ϙ^{2}}{2m}\varrho^{2}A^{2},
 $$
@@ -130,7 +130,7 @@ The current as the action's derivative. The vector potential's conjugate is the 
 
 $$
 -\frac{\partial L}{\partial\vec A}
-=\frac{c}{8\pi^{2}\nu_m}\varrho^{2}\cdot 2\Big(\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Big)2\pi ϙ
+=\frac{1}{8\pi^{2}\nu_m}\varrho^{2}\cdot 2\Big(\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\Big)2\pi ϙ
 =ϙ\,\frac{\varrho^{2}\big(h\nabla\theta_{\mathrm{pha}}-q\vec A\big)}{2\pi m}
 =ϙ\,\vec j,
 $$
@@ -311,7 +311,7 @@ The kinetic term is untouched, because the connection is central and carries no 
 In the operator setting, for the central field, the action is the Madelung action with the kinetic momentum and the potential energy,
 
 $$
-S=\int dt'\,d^{3}x\Big[-\frac{1}{2\pi} \varrho^{2}\dot\theta_{\mathrm{pha}}-\frac{c}{8\pi^{2}\nu_m}\Big(|\vec\nabla_\Phi \varrho|^{2}+\varrho^{2}\big|\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\big|^{2}\Big)-\varrho^{2}V_{\mathrm{op}}+ϙ\omicron_{\mathrm{pot}} \varrho^{2}\Big],
+S=\int dt'\,d^{3}x\Big[-\frac{1}{2\pi} \varrho^{2}\dot\theta_{\mathrm{pha}}-\frac{1}{8\pi^{2}\nu_m}\Big(|\vec\nabla_\Phi \varrho|^{2}+\varrho^{2}\big|\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A\big|^{2}\Big)-\varrho^{2}V_{\mathrm{op}}+ϙ\omicron_{\mathrm{pot}} \varrho^{2}\Big],
 $$
 
 its equations are the covariant Madelung pair, and its $\vec A$-derivative is the charge current, $-\partial L/\partial\vec A=ϙ\vec j$. The three coupling pieces are the free kinetic term, the paramagnetic term and the positive diamagnetic term.
@@ -334,7 +334,7 @@ The symmetry group translates $\theta_{\mathrm{pha}}$ and nothing else, so the c
 | $V=h_t\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}(\vec h_\Psi\cdot\vec u_b)$ | The free polar potential |
 | $V_{\mathrm{gco}}$ | The coupled polar potential |
 | $ϙ$ | The coupling; minus the electric charge of the older convention |
-| $\omicron_{\mathrm{pot}}=c\,a'_t$, $\vec A$ | The electric and vector potentials |
+| $\omicron_{\mathrm{pot}}=\,a'_t$, $\vec A$ | The electric and vector potentials |
 | $N=\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ | The charge; $p_{\theta_{\mathrm{pha}}}=-\frac{1}{2\pi} N$ |
 | $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ | The action of the flow |
 | $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/2m\varrho$ | The quantum potential |

@@ -37,7 +37,7 @@ $C_F$ is fixed by the representation, and the representation is imported. Fittin
 The density has $G^2$ and the bilinear; the potential is what they become when the gluon is integrated out statically. So it has a regime: small $v$, small $\alpha_s$.
 
 ### 5. The linearisation's error
-The static Gauss law drops the $f^{abc}$ term, which is $\mathcal O(\alpha_s)$ relative to the kept one: at $\alpha_s=0.2672$ that is $27$ per cent. The Coulomb shape is exact at order $\alpha_s^0$ and wrong at order $\alpha_s$.
+The static Gauss law drops the $f^{ab}$ term, which is $\mathcal O(\alpha_s)$ relative to the kept one: at $\alpha_s=0.2672$ that is $27$ per cent. The Coulomb shape is exact at order $\alpha_s^0$ and wrong at order $\alpha_s$.
 
 ### 6. The tower
 At $1/m^2$: magnetic moment $c_F$, Darwin $c_D$, and two four-fermion annihilation operators $f_1,f_2$. Four coefficients, one Casimir, each $1$ plus a loop correction.
@@ -46,7 +46,7 @@ At $1/m^2$: magnetic moment $c_F$, Darwin $c_D$, and two four-fermion annihilati
 Each operator's matrix element is smaller than the Coulomb term by $v^2$: a quarter in charm, a tenth in bottom. Keeping Coulomb and dropping the tower is good to $25$ and $10$ per cent.
 
 ### 8. What the truncation refuses
-It refuses $1/m^3$ without new operators, because at that order $d^{abc}$ enters and the colour content is no longer one Casimir.
+It refuses $1/m^3$ without new operators, because at that order $d^{ab}$ enters and the colour content is no longer one Casimir.
 
 ### 9. The spacing the Coulomb term predicts
 A Coulombic spectrum has $E_n=-C_F^2\alpha_s^2m/(2n^2)$, so the $1S$ binding is $0.127\times0.635=2.6468\times10^{-21}$. The observed

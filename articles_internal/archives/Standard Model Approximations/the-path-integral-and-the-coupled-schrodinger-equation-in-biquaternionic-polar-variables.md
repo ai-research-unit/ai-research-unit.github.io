@@ -27,7 +27,7 @@ Three consequences follow, and the first is the article's structural result.
 
 The article does not produce a second integral, does not evaluate the coupled kernel beyond the constant background, does not decide the Landau spectrum, and does not treat a non-central connection. It reads one integral in another coordinate system and says what the coordinate system shows.
 
-Conventions. The chart, the collapse on a central field, the density $n=\varrho^{2}$ and the measure are the free polar companion's. The connection is $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$, the coupling is $ϙ$, and the covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$ with $D_t=\partial_{t'}-2\pi iϙ\omicron_{\mathrm{pot}}$ and $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$. The mechanical momentum is $\vec\pi=-i \frac{1}{2\pi}\vec\nabla_\Phi-q\vec A$ and the potential energy is $-ϙ\omicron_{\mathrm{pot}}$.
+Conventions. The chart, the collapse on a central field, the density $n=\varrho^{2}$ and the measure are the free polar companion's. The connection is $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$, the coupling is $ϙ$, and the covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$ with $D_t=\partial_{t'}-2\pi iϙ\omicron_{\mathrm{pot}}$ and $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$. The mechanical momentum is $\vec\pi=-i \frac{1}{2\pi}\vec\nabla_\Phi-q\vec A$ and the potential energy is $-ϙ\omicron_{\mathrm{pot}}$.
 
 ## The Exponent, and Where the Connection Sits
 
@@ -42,7 +42,7 @@ $$
 gives the chart's exponent
 
 $$
-\boxed{\;S=\int dt'\,d^{3}x\;\Bigl[-\frac{1}{2\pi}\,\varrho^{2}\kappa_t-\frac{c}{8\pi^{2}\nu_m}\Bigl((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}|\vec\kappa|^{2}\Bigr)-h_t\,\varrho^{2}\Bigr],\;}
+\boxed{\;S=\int dt'\,d^{3}x\;\Bigl[-\frac{1}{2\pi}\,\varrho^{2}\kappa_t-\frac{1}{8\pi^{2}\nu_m}\Bigl((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}|\vec\kappa|^{2}\Bigr)-h_t\,\varrho^{2}\Bigr],\;}
 $$
 
 in the constant setting, and the same with $V(\vec x)$ in place of $h_t$ in the operator setting. **The connection sits inside the two rates and nowhere else**: it does not multiply $\varrho$, it does not meet $\vec\nabla_\Phi \varrho$, and it does not appear in a separate term. The two identities were checked on analytic fields at four points, the temporal one to a relative $1.4\times10^{-16}$ and the spatial one to $2.1\times10^{-16}$.
@@ -56,8 +56,8 @@ The rates are the chart's entire vocabulary for the connection. There are two of
 Written out, the exponent is the free exponent plus three terms. In the constant setting,
 
 $$
-S=\int dt'\,d^{3}x\;\Bigl[-\frac{1}{2\pi} \varrho^{2}\dot\theta_{\mathrm{pha}}-\frac{c}{8\pi^{2}\nu_m}\bigl((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}(\vec\nabla_\Phi\theta_{\mathrm{pha}})^{2}\bigr)-h_t \varrho^{2}
-+ϙ\omicron_{\mathrm{pot}}\,\varrho^{2}-\frac{c}{2\pi\nu_m}ϙ\,\varrho^{2}\vec A\cdot\vec\nabla_\Phi\theta_{\mathrm{pha}}-\frac{ϙ^{2}}{2m}\varrho^{2}|\vec A|^{2}\Bigr].
+S=\int dt'\,d^{3}x\;\Bigl[-\frac{1}{2\pi} \varrho^{2}\dot\theta_{\mathrm{pha}}-\frac{1}{8\pi^{2}\nu_m}\bigl((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}(\vec\nabla_\Phi\theta_{\mathrm{pha}})^{2}\bigr)-h_t \varrho^{2}
++ϙ\omicron_{\mathrm{pot}}\,\varrho^{2}-\frac{1}{2\pi\nu_m}ϙ\,\varrho^{2}\vec A\cdot\vec\nabla_\Phi\theta_{\mathrm{pha}}-\frac{ϙ^{2}}{2m}\varrho^{2}|\vec A|^{2}\Bigr].
 $$
 
 The three interaction terms have the shapes $\omicron_{\mathrm{pot}} \varrho^{2}$, $\varrho^{2}\vec A\cdot\vec\nabla_\Phi\theta_{\mathrm{pha}}$ and $\varrho^{2}|\vec A|^{2}$, and no other shape appears.
@@ -88,9 +88,9 @@ The element companion's dispersion is therefore the chart's dispersion. $E+ϙ\om
 
 ## The Vector Potential Is a Translation
 
-**A constant $\vec A$ translates the phase's gradient, and the translation changes the bracket by its square.** This is the same operation as the scalar potential's shift, read in the spatial slots, and the difference between the two is the sign the bracket carries: the temporal rate enters the exponent multiplied by $-\frac{1}{2\pi} n$ and the spatial one by $-\frac{c}{8\pi^{2}\nu_m}n$.
+**A constant $\vec A$ translates the phase's gradient, and the translation changes the bracket by its square.** This is the same operation as the scalar potential's shift, read in the spatial slots, and the difference between the two is the sign the bracket carries: the temporal rate enters the exponent multiplied by $-\frac{1}{2\pi} n$ and the spatial one by $-\frac{1}{8\pi^{2}\nu_m}n$.
 
-The linear term is a total derivative under a local transformation and the quadratic term is the remainder. Writing $\theta_{\mathrm{pha}}\to\theta_{\mathrm{pha}}+2\pi ϙ\Lambda$ and $\vec A\to\vec A+\vec\nabla_\Phi\Lambda$, the linear term changes by $-\frac{c}{2\pi\nu_m}ϙ\,\varrho^{2}\vec A\cdot\vec\nabla_\Phi\Lambda$ plus a term in $\vec\nabla_\Phi\Lambda\cdot\vec\nabla_\Phi\theta_{\mathrm{pha}}$, and the sum of the changes is a total derivative once the continuity of the density is used. The quadratic term's change supplies the piece that makes the total derivative exact, which is the same cancellation the element companion records between the kinetic and the potential terms.
+The linear term is a total derivative under a local transformation and the quadratic term is the remainder. Writing $\theta_{\mathrm{pha}}\to\theta_{\mathrm{pha}}+2\pi ϙ\Lambda$ and $\vec A\to\vec A+\vec\nabla_\Phi\Lambda$, the linear term changes by $-\frac{1}{2\pi\nu_m}ϙ\,\varrho^{2}\vec A\cdot\vec\nabla_\Phi\Lambda$ plus a term in $\vec\nabla_\Phi\Lambda\cdot\vec\nabla_\Phi\theta_{\mathrm{pha}}$, and the sum of the changes is a total derivative once the continuity of the density is used. The quadratic term's change supplies the piece that makes the total derivative exact, which is the same cancellation the element companion records between the kinetic and the potential terms.
 
 The chart's invariance is exact and needs no link. The transformation shifts one of the two chart coordinates by a function of the point, the measure is $dn\,d\theta_{\mathrm{pha}}$ up to a constant, and a shift of a coordinate has unit Jacobian. The invariance therefore holds at any step size and for a finite transformation, and there is no linearised link to fail and no exponential link to succeed: those are the Klein–Gordon companion's questions, and they arise there because its field has two independent slots whose covariance is a statement about each.
 
@@ -100,12 +100,12 @@ The two interaction terms are also the reason the continuity equation survives t
 
 ## The Kernel in a Constant Background
 
-**The element kernel's two factors are exactly the two shifts of the chart's rates.** For constant $\omicron_{\mathrm{pot}}$ and $\vec A$ the element companion's kernel is the free kernel times $\exp(-\frac{2\pi iϙ\omicron_{\mathrm{pot}} r'_t}{c})$ and $\exp(2\pi iϙ\vec A\cdot\vec r)$, and the chart reads them as
+**The element kernel's two factors are exactly the two shifts of the chart's rates.** For constant $\omicron_{\mathrm{pot}}$ and $\vec A$ the element companion's kernel is the free kernel times $\exp(-2\pi iϙ\omicron_{\mathrm{pot}} r'_t )$ and $\exp(2\pi iϙ\vec A\cdot\vec r)$, and the chart reads them as
 
 $$
 r_K=|K_0|,
 \qquad
-\theta_{\mathrm{pha},K}=\arg K_0-\frac{2\pi ϙ\omicron_{\mathrm{pot}}\,r'_t}{c}+2\pi ϙ\vec A\cdot\vec r,
+\theta_{\mathrm{pha},K}=\arg K_0-2\pi ϙ\omicron_{\mathrm{pot}}\,r'_t +2\pi ϙ\vec A\cdot\vec r,
 \qquad
 \tilde U_{\Psi,\mathrm b,K}=e_t,
 \qquad
@@ -118,7 +118,7 @@ The scale is untouched by a constant connection. The potential's factor has modu
 
 The composition of the word is the composition of the two factors. The angle's two extra pieces add, the scale multiplies as the Fresnel integral requires, and the composition was verified in the element form to $2.3\times10^{-12}$. The chart adds the reading and not the number: the number is the element companion's, and the reading is that the coupling's two factors are the two rates' constants.
 
-The line integral is the chart's non-constant case. For a connection that varies along the path, the vector potential's factor becomes $\exp(2\pi iϙ\int\vec A\cdot d\vec r)$ and the potential's becomes $\exp(-\frac{2\pi iϙ\int\omicron_{\mathrm{pot}}\,dt'}{c})$, the two being the temporal and spatial halves of one line integral of $\tilde A_\Phi$ along the classical path. The chart states it as the shift of the two rates accumulated along the path, which is the geometric phase of the corpus's Berry-phase article and is the coupling's only semiclassical content.
+The line integral is the chart's non-constant case. For a connection that varies along the path, the vector potential's factor becomes $\exp(2\pi iϙ\int\vec A\cdot d\vec r)$ and the potential's becomes $\exp(-2\pi iϙ\int\omicron_{\mathrm{pot}}\,dt' )$, the two being the temporal and spatial halves of one line integral of $\tilde A_\Phi$ along the classical path. The chart states it as the shift of the two rates accumulated along the path, which is the geometric phase of the corpus's Berry-phase article and is the coupling's only semiclassical content.
 
 ## What the Polar Reading Adds and Does Not Add
 
@@ -146,11 +146,11 @@ Does not add a value. The kernel is the element companion's, the dispersion is t
 
 ## Summary
 
-The coupled integral in the chart is the free integral with the two phase rates replaced by the mechanical ones, $\kappa_t=\dot\theta_{\mathrm{pha}}-2\pi ϙ\omicron_{\mathrm{pot}}$ and $\vec\kappa=\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A$, and with the potential untouched. The exponent is $-\frac{1}{2\pi} \varrho^{2}\kappa_t-\frac{c}{8\pi^{2}\nu_m}((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}|\vec\kappa|^{2})-h_t \varrho^{2}$, verified as an identity against the element form to a relative $10^{-16}$ in both halves, and its three interaction terms have the shapes $\omicron_{\mathrm{pot}} \varrho^{2}$, $\varrho^{2}\vec A\cdot\vec\nabla_\Phi\theta_{\mathrm{pha}}$ and $\varrho^{2}|\vec A|^{2}$ and no other.
+The coupled integral in the chart is the free integral with the two phase rates replaced by the mechanical ones, $\kappa_t=\dot\theta_{\mathrm{pha}}-2\pi ϙ\omicron_{\mathrm{pot}}$ and $\vec\kappa=\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A$, and with the potential untouched. The exponent is $-\frac{1}{2\pi} \varrho^{2}\kappa_t-\frac{1}{8\pi^{2}\nu_m}((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}|\vec\kappa|^{2})-h_t \varrho^{2}$, verified as an identity against the element form to a relative $10^{-16}$ in both halves, and its three interaction terms have the shapes $\omicron_{\mathrm{pot}} \varrho^{2}$, $\varrho^{2}\vec A\cdot\vec\nabla_\Phi\theta_{\mathrm{pha}}$ and $\varrho^{2}|\vec A|^{2}$ and no other.
 
 The scalar potential enters linearly, so the chart's dispersion is the element companion's shift $h_t\mapsto h_t-ϙ\omicron_{\mathrm{pot}}$ exactly; the Klein–Gordon chart's temporal bracket is a square, which is why that pair has a fork and this one does not. The vector potential enters as a translation of the phase's gradient, its linear term is the total derivative and its quadratic term the remainder of the local invariance, and the invariance itself is exact at every step because the measure is flat in the density and the angle and the transformation shifts one of them.
 
-The kernel in a constant background has the free scale and an angle that carries the two shifts: $-\frac{2\pi ϙ\omicron_{\mathrm{pot}} r'_t}{c}$ from the temporal rate and $2\pi ϙ\vec A\cdot\vec r$ from the spatial one, with the composition verified to $2.3\times10^{-12}$ in the element form. There is no amplitude–potential cross term in the chart, and its absence is exact.
+The kernel in a constant background has the free scale and an angle that carries the two shifts: $-2\pi ϙ\omicron_{\mathrm{pot}} r'_t $ from the temporal rate and $2\pi ϙ\vec A\cdot\vec r$ from the spatial one, with the composition verified to $2.3\times10^{-12}$ in the element form. There is no amplitude–potential cross term in the chart, and its absence is exact.
 
 ## Summary of Notation
 
@@ -158,13 +158,13 @@ The kernel in a constant background has the free scale and an angle that carries
 | --- | --- |
 | $\kappa_t=\dot\theta_{\mathrm{pha}}-2\pi ϙ\omicron_{\mathrm{pot}}$ | Mechanical temporal rate |
 | $\vec\kappa=\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A$ | Mechanical spatial rate |
-| $-\frac{1}{2\pi} \varrho^{2}\kappa_t-\frac{c}{8\pi^{2}\nu_m}((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}|\vec\kappa|^{2})$ | The chart's exponent |
+| $-\frac{1}{2\pi} \varrho^{2}\kappa_t-\frac{1}{8\pi^{2}\nu_m}((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}|\vec\kappa|^{2})$ | The chart's exponent |
 | $\omicron_{\mathrm{pot}} \varrho^{2}$ | The scalar potential's term; linear |
 | $\varrho^{2}\vec A\cdot\vec\nabla_\Phi\theta_{\mathrm{pha}}$ | The vector potential's linear term |
 | $\varrho^{2}|\vec A|^{2}$ | The vector potential's quadratic term |
 | $\theta_{\mathrm{pha}}\to\theta_{\mathrm{pha}}+2\pi ϙ\Lambda$ | The local transformation in the chart |
 | $\vec j=n\vec\pi/m$ | The current; invariant |
-| $\theta_{\mathrm{pha},K}=\arg K_0-\frac{2\pi ϙ\omicron_{\mathrm{pot}} r'_t}{c}+2\pi ϙ\vec A\cdot\vec r$ | The kernel's angle in a constant background |
+| $\theta_{\mathrm{pha},K}=\arg K_0-2\pi ϙ\omicron_{\mathrm{pot}} r'_t +2\pi ϙ\vec A\cdot\vec r$ | The kernel's angle in a constant background |
 
 ## Further Reading
 

@@ -48,7 +48,7 @@ Twelve species, twenty-four slots, twenty-one filled, forty-five fields with col
 
 | Species | Colour | Slots | Filled | Fields with colour | Mass |
 |---|---|---|---|---|---|
-| $u,c,t$ | $\mathbf3$ | $2$ each | $2$ | $6\times3=18$ | $m_u,m_c,m_t$ |
+| $u,t$ | $\mathbf3$ | $2$ each | $2$ | $6\times3=18$ | $m_u,m_c,m_t$ |
 | $d,s,b$ | $\mathbf3$ | $2$ each | $2$ | $6\times3=18$ | $m_d,m_s,m_b$ |
 | $e,\mu,\tau$ | $\mathbf1$ | $2$ each | $2$ | $3\times2=6$ | $m_e,m_\mu,m_\tau$ |
 | $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $2$ each | $1$ | $3\times1=3$ | none |

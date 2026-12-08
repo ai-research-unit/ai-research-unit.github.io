@@ -5,7 +5,7 @@
 
 **Claim.** A Proca solution is degenerate where its potential has vanishing quaternionic norm $\langle\tilde A_\Phi\rangle_{\natural}=-(a_t^{\prime})^2+\vec A^2=0$, and because that norm is real the degenerate set is a hypersurface — the light cone of field values, dimension three and codimension one — on which every non-zero potential lies in the sector $\Sigma_{01}$ with purely imaginary weight $\eta=2ia_t^{\prime}$, while the field strength lies entirely in $\Sigma_{00}$, so the nilpotent sector meets the material sector at the apex and nowhere else.
 
-**Symbols:** $\tilde A_\Phi=ia_t^{\prime}e_t+\vec A$ the potential with real $a_t^{\prime}$ and $\vec A$; $\tilde F\in\mathbb{B}_V$ the field strength; $\langle\cdot\rangle_{\natural}$ the quaternionic norm; $\langle\cdot\rangle_*$ the definite norm; $\nu_m=mc$; $\Sigma_{01}$ the sector with $N=0$ and $B^2\neq0$; $\Sigma_{00}$ the nilpotent sector $B^2=0$; $\eta$ the sector weight; $\theta_{\mathrm{pwp}}$ the plane-wave phase; $\vec a_\parallel,\vec a_\perp$ the longitudinal and transverse amplitude parts.
+**Symbols:** $\tilde A_\Phi=ia_t^{\prime}e_t+\vec A$ the potential with real $a_t^{\prime}$ and $\vec A$; $\tilde F\in\mathbb{B}_V$ the field strength; $\langle\cdot\rangle_{\natural}$ the quaternionic norm; $\langle\cdot\rangle_*$ the definite norm; $\nu_m=m$; $\Sigma_{01}$ the sector with $N=0$ and $B^2\neq0$; $\Sigma_{00}$ the nilpotent sector $B^2=0$; $\eta$ the sector weight; $\theta_{\mathrm{pwp}}$ the plane-wave phase; $\vec a_\parallel,\vec a_\perp$ the longitudinal and transverse amplitude parts.
 
 ## The Load-Bearing Ideas
 
@@ -46,13 +46,13 @@ One sector per object: in the Dirac case one object contains both sectors, while
 
 ### 4. The massive plane-wave amplitude is strictly spacelike
 
-With $\tilde A_\Phi=\tilde A_0\exp(-i\theta_{\mathrm{pwp}})$, $\tilde A_0=ia_t^{\prime}e_t+\vec a$, the dispersion relation $\frac{\omega^2}{c^2}-4\pi^2\nu_\Phi^2=4\pi^2\nu_m^2$ and the Lorenz condition $a_t^{\prime}=\frac{c}{\omega}2\pi\vec\nu_\Phi\cdot\vec a$ leave the three real components of $\vec a$ as the amplitude data. Splitting $\vec a=\vec a_\parallel+\vec a_\perp$:
+With $\tilde A_\Phi=\tilde A_0\exp(-i\theta_{\mathrm{pwp}})$, $\tilde A_0=ia_t^{\prime}e_t+\vec a$, the dispersion relation $\omega^2 -4\pi^2\nu_\Phi^2=4\pi^2\nu_m^2$ and the Lorenz condition $a_t^{\prime}=\frac{1}{\omega}2\pi\vec\nu_\Phi\cdot\vec a$ leave the three real components of $\vec a$ as the amplitude data. Splitting $\vec a=\vec a_\parallel+\vec a_\perp$:
 
 $$
-\langle\tilde A_0\rangle_{\natural}=\vec a^2-\frac{c^2}{\omega^2}(2\pi\vec\nu_\Phi\cdot\vec a)^2=\vec a_\perp^2+\vec a_\parallel^2\frac{4\pi^2\nu_m^2c^2}{\omega^2},
+\langle\tilde A_0\rangle_{\natural}=\vec a^2-\frac{1}{\omega^2}(2\pi\vec\nu_\Phi\cdot\vec a)^2=\vec a_\perp^2+\vec a_\parallel^2\frac{4\pi^2\nu_m^{2}}{\omega^2},
 $$
 
-a sum of two non-negative terms that vanish together only if both parts vanish, unless the second coefficient does. So for $\nu_m\neq0$ the coefficient $\nu_m^2c^2/\omega^2$ is positive, the norm vanishes only for the zero amplitude, and every non-zero amplitude of a massive plane wave is spacelike — the opposite of the natural guess.
+a sum of two non-negative terms that vanish together only if both parts vanish, unless the second coefficient does. So for $\nu_m\neq0$ the coefficient $\nu_m^{2}/\omega^2$ is positive, the norm vanishes only for the zero amplitude, and every non-zero amplitude of a massive plane wave is spacelike — the opposite of the natural guess.
 
 At $\nu_m=0$ the coefficient vanishes and $\langle\tilde A_0\rangle_{\natural}=\vec a_\perp^2$, vanishing exactly for the longitudinal amplitude and no other.
 
@@ -77,7 +77,7 @@ In the polar word's terms, the chart is piecewise with four parameters on each b
 1. Degeneracy is the vanishing of the real quaternionic norm $-(a_t^{\prime})^2+\vec A^2$, so the degenerate set is a hypersurface of dimension three and codimension one.
 2. Every non-zero lightlike potential lies in $\Sigma_{01}$ with weight $2ia_t^{\prime}$, and the nilpotent sector meets the material sector only at the apex.
 3. The field strength, being a pure vector with zero trace, lies entirely in $\Sigma_{00}$ when degenerate, so the two sectors are separated between two carriers rather than coexisting in one object.
-4. A massive plane-wave amplitude has norm $\vec a_\perp^2+\vec a_\parallel^2 4\pi^2\nu_m^2c^2/\omega^2$, hence is strictly spacelike, and the identity $\tilde F_0^2=-4\pi^2\nu_m^2\langle\tilde A_0\rangle_{\natural}$ ties the two objects' degeneracies together except at zero mass.
+4. A massive plane-wave amplitude has norm $\vec a_\perp^2+\vec a_\parallel^2 4\pi^2\nu_m^{2}/\omega^2$, hence is strictly spacelike, and the identity $\tilde F_0^2=-4\pi^2\nu_m^2\langle\tilde A_0\rangle_{\natural}$ ties the two objects' degeneracies together except at zero mass.
 5. What fails at a degenerate point is the polar chart's scale, not the equation, the Lorenz condition or the field strength.
 
 ## One-Sentence Version

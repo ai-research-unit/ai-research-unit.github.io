@@ -76,10 +76,10 @@ $$
 
 ## The Two Diagonal Gluons, and Why the Pair Is Not Canonical
 
-The invariant statement comes first, because it is the one that can be checked without choosing a pair. A general element of the Cartan is $a\,iD+b\,d_{2}+c\,d_{3}$, and its entry on the lepton line is
+The invariant statement comes first, because it is the one that can be checked without choosing a pair. A general element of the Cartan is $a\,iD+b\,d_{2}+\,d_{3}$, and its entry on the lepton line is
 
 $$
-\bigl(a\,iD+b\,d_{2}+c\,d_{3}\bigr)_{\ell\ell}=-3ia+0+0 .
+\bigl(a\,iD+b\,d_{2}+\,d_{3}\bigr)_{\ell\ell}=-3ia+0+0 .
 $$
 
 That entry vanishes if and only if $a=0$. So the Cartan directions that lie inside the spatial block are exactly the span of $d_{2}$ and $d_{3}$, and that span is two-dimensional. That, and not any choice of pair, is what "two of the three diagonals stay inside the octet" means. The third direction is the only one that touches the lepton line, and it is the one that leaves.
@@ -110,7 +110,7 @@ $$
 
 **with $\lambda_{\mathrm{emb},3}=\operatorname{diag}(0,1,-1,0)$ and $\lambda_{\mathrm{emb},8}=\tfrac{1}{\sqrt3}\operatorname{diag}(0,1,1,-2)$.** Three things follow, and each corrects a natural guess.
 
-- The factor $i$ is a convention, not a rescaling. The corpus's generators are anti-Hermitian and Gell-Mann's are Hermitian; $d_{a}=i\,(\text{real symmetric})$ throughout, exactly as the planes are $iS_{jk}$.
+- The factor $i$ is a convention, not a rescaling. The corpus's generators are anti-Hermitian and Gell-Mann's are Hermitian; $d_{a}=i\,(\text{real symmetri})$ throughout, exactly as the planes are $iS_{jk}$.
 - The individual norms agree. $\operatorname{tr}(d_{a}^{\dagger}d_{a})=2$ and $\operatorname{tr}(\lambda_{a}\lambda_{b})=2\delta_{ab}$, so $d_{2}$ is *literally* $i\lambda_{\mathrm{emb},3}$ and no normalisation differs between the two conventions.
 - The change of basis is not orthogonal. $d_{3}$ is a unit-coefficient combination of the two, and $\operatorname{tr}(d_{2}^{\dagger}d_{3})=-1$, so the corpus's pair is a sheared basis of the same plane, not a rotated one.
 
@@ -261,7 +261,7 @@ The ledger closes at three, and it must. A breaking that removed a diagonal dire
 | the sextet's mass | $D$ differs across the lepton line | $32v^{2}$ |
 | the fundamental Casimir | $(9-1)/(2\cdot3)$ | $4/3$ |
 | the adjoint Casimir | $N$ at $N=3$ | $3$ |
-| the lepton-line entry of the Cartan | $a\,iD+b\,d_{2}+c\,d_{3}\mapsto-3ia$ | zero iff $a=0$ |
+| the lepton-line entry of the Cartan | $a\,iD+b\,d_{2}+\,d_{3}\mapsto-3ia$ | zero iff $a=0$ |
 | the spatial-block Cartan | span of the two with zero lepton entry | $2$ |
 | the Gram of the pair | $\det\begin{pmatrix}2&-1\\-1&2\end{pmatrix}$ | $3>0$, so a basis |
 | the Gram's eigenvalues | $\lambda^{2}-4\lambda+3$ | $1$ and $3$, not degenerate |

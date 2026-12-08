@@ -44,7 +44,7 @@ that. The resummation of the leading logs and the generation of the scale are on
 ### 6. The self-energy is not a mass
 
 $$
-\Pi_{ab}(0)=\delta_{ab}\Bigl(c\,\Lambda^{2}+d\ln\frac{\Lambda}{\mu}+\dots\Bigr):
+\Pi_{ab}(0)=\delta_{ab}\Bigl(\,\Lambda^{2}+d\ln\frac{\Lambda}{\mu}+\dots\Bigr):
 $$
 
 the quadratic piece is removed by a counterterm the case does not need, because $\mu_{\Xi}=0$ is radiatively

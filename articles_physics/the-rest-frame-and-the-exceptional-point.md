@@ -421,7 +421,7 @@ The block is the same for every admissible choice of $e$. The pair is a represen
 The standard representative makes the choice concrete.
 
 $$
-\tilde Q=Q_te_t+c(\vec e_x+i\vec e_y),\qquad
+\tilde Q=Q_te_t+(\vec e_x+i\vec e_y),\qquad
 e=\frac{1}{2}(e_t+i\vec e_z),\qquad
 f=\frac{1}{2}(e_t-i\vec e_z),\qquad
 \vec X=\frac{1}{2}(\vec e_x-i\vec e_y),
@@ -919,7 +919,7 @@ The rest frame is a scalar operator, so the frame is not a function of the momen
 | $\mathbb{C}[\tilde Q]\cong\mathbb{C}[\varepsilon]/(\varepsilon^{2})$ | the dual-number centraliser |
 | $\tilde Q^{n}=Q_t^{n}e_t+nQ_t^{n-1}\vec\Pi_{\mathrm{nil}}$ | the powers |
 | $\tilde Q^{-1}=Q_t^{-1}e_t-Q_t^{-2}\vec\Pi_{\mathrm{nil}}$ | the inverse, with a double pole |
-| $\langle\tilde X\rangle_{*}=\operatorname{Sc}(\tilde X\tilde X^{*})$ | the Hermitian norm |
+| $\langle\tilde X\rangle_{*}=\operatorname{S}(\tilde X\tilde X^{*})$ | the Hermitian norm |
 | $\lVert\vec\Pi_{\mathrm{nil}}\rVert^{2}=\sum_{\imath\in\{x,y,z\}}\lvert\Pi_{\mathrm{nil},k}\rvert^{2}$ | the size of the defect in the Hermitian norm |
 | $\tilde P_\Phi=iE e_t+\vec p$ | a material four-momentum, $B^{2}=\lvert\vec p\rvert^{2}$ |
 | $i\,m\,e_t$ | the rest frame, $Q_t=\pm im$ on the mass shell |

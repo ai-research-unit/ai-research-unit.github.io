@@ -29,9 +29,9 @@
 
 ## The Fermion
 
-**The field equation.** $(i\tilde\nabla_{\mathrm{gco}}-2\pi\nu_{1/2})\psi=0$, the Dirac equation. A plane wave $u(p)e^{-ip\cdot r}$ solves it iff $(\slashed p-m_{1/2}c)u=0$ in the corpus's units, with $\slashed p=\gamma^{\mu}p_{\mu}$.
+**The field equation.** $(i\tilde\nabla_{\mathrm{gco}}-2\pi\nu_{1/2})\psi=0$, the Dirac equation. A plane wave $u(p)e^{-ip\cdot r}$ solves it iff $(\slashed p-m_{1/2})u=0$ in the corpus's units, with $\slashed p=\gamma^{\mu}p_{\mu}$.
 
-**The halving.** The Dirac equation is a matrix equation: four equations for the four components of $u$. But $\slashed p$ has rank two on the mass shell, because $(\slashed p)^{2}=p^{2}=m^{2}c^{2}$ and $\slashed p$ has eigenvalues $\pm mc$. So the equation's solution space is **two-dimensional**: two independent spinors $u_1,u_2$.
+**The halving.** The Dirac equation is a matrix equation: four equations for the four components of $u$. But $\slashed p$ has rank two on the mass shell, because $(\slashed p)^{2}=p^{2}=m^{2}$ and $\slashed p$ has eigenvalues $\pm m$. So the equation's solution space is **two-dimensional**: two independent spinors $u_1,u_2$.
 
 **The two states.** They are the two spin projections along a chosen axis, or equivalently the two helicities $\pm\tfrac12$. The count does not depend on the mass: a massless fermion also has two, because the massless little group $E(2)$ has a two-dimensional spin-$\tfrac12$ representation. This is the one place where the massless and massive counts agree.
 
@@ -43,7 +43,7 @@
 
 **The field equation.** $(\Box+4\pi^{2}\nu_0^{2})\tilde\Xi=0$, the Klein–Gordon equation. The field is complex, so it has two real components, and each satisfies the same equation.
 
-**The count.** A plane wave $\tilde\Xi=\xi\,e^{-ip\cdot r}$ solves it iff $p^{2}=m_0^{2}c^{2}$. There is no constraint on $\xi$: one complex amplitude per momentum. So the count is **two real** degrees of freedom, which is the particle and the antiparticle.
+**The count.** A plane wave $\tilde\Xi=\xi\,e^{-ip\cdot r}$ solves it iff $p^{2}=m_0^{2}1$. There is no constraint on $\xi$: one complex amplitude per momentum. So the count is **two real** degrees of freedom, which is the particle and the antiparticle.
 
 **Why the particle and the antiparticle are the two.** The complex field's real and imaginary parts are the two, and the phase symmetry rotates one into the other with charge $q$ and $-q$. After promotion the two become $a$ and $b^{\dagger}$, which is the same structure as the fermion's but with a *commutator* instead of an anticommutator. The count is two for both; the statistics differ; 2.3 is where the difference enters.
 
@@ -152,7 +152,7 @@ Six modes: two photon polarisations from a first-class pair and a gauge orbit, t
 | $\slashed p=\gamma^\mu p_\mu$ | the Dirac slash |
 | $u_{1,2}$ | the two positive-frequency spinors |
 | $v_{1,2}$ | the two negative-frequency spinors |
-| $\nu_0,\ \nu_{1/2}$ | $m_0c$, $m_{1/2}c$ |
+| $\nu_0,\ \nu_{1/2}$ | $m_0$, $m_{1/2}$ |
 | mode | one independent solution at fixed momentum |
 | species | one operator per momentum, antiparticle included |
 

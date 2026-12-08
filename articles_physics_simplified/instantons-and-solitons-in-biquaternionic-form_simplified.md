@@ -37,7 +37,7 @@ $$
 \varrho(x)=\tfrac14\epsilon_{\imath\jmath\rho\sigma}\operatorname{Tr}(F_{\imath\jmath}F_{\rho\sigma})=\tfrac12\operatorname{Tr}\Bigl(\sum_{\imath,\jmath}F_{\imath\jmath}\star F_{\imath\jmath}\Bigr).
 $$
 
-The trace is the *matrix* trace on the $\mathrm{SU}(2)$ factor, not the informational reduction $2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)$, which pairs a Hermitian state with a Hermitian observable and not two algebra elements. The integrality is the statement $\pi_3(\mathrm{SU}(2))=\mathbb{Z}$: a finite-action connection on $\mathbb{R}^4$ is classified at infinity by a map from the three-sphere to the symmetry group, and the density's integral is the degree of that map.
+The trace is the *matrix* trace on the $\mathrm{SU}(2)$ factor, not the informational reduction $2\,\mathrm{S}(\tilde Q_1\tilde Q_2)$, which pairs a Hermitian state with a Hermitian observable and not two algebra elements. The integrality is the statement $\pi_3(\mathrm{SU}(2))=\mathbb{Z}$: a finite-action connection on $\mathbb{R}^4$ is classified at infinity by a map from the three-sphere to the symmetry group, and the density's integral is the degree of that map.
 
 In the abelian case the same object collapses to the framework's second invariant, with $\tilde F=i\vec E-\vec B$:
 
@@ -134,7 +134,7 @@ This is where the rank-two limitation meets the topological density: a single bi
 On the Euclidean slice with the $\mathrm{SU}(2)$ basis $T_a=\tfrac12\vec e_a$, $a=1,2,3$,
 
 $$
-[T_a,T_b]=\epsilon_{abc}T_c,\qquad 2\operatorname{Sc}(T_aT_b)=-\tfrac12\delta_{ab},
+[T_a,T_b]=\epsilon_{ab}T_c,\qquad 2\operatorname{S}(T_aT_b)=-\tfrac12\delta_{ab},
 $$
 
 the second following from $\vec e_a=-i\sigma_a$ and $\operatorname{Tr}(\sigma_a\sigma_b)=2\delta_{ab}$, and with $\mathcal{A}_{\imath}=\sum_a\mathcal{A}_{\imath a}T_a$, $\tilde{\mathcal{F}}=\tilde\nabla_\Phi\mathcal{A}+\tfrac12[\mathcal{A},\mathcal{A}]$, the instanton is
@@ -174,22 +174,22 @@ is an integer because it is the degree of a map $S^2\to S^2$ (or $S^2\to\mathrm{
 Bogomolny bound: a bound $E\ge|\varrho|$ with equality for a first-order equation both proves stability and identifies the equation, by the same completing of the square used for the instanton — the cleanest illustration being the one-dimensional kink of the $\xi^4$ model,
 
 $$
-E=\int dx\Bigl[\tfrac12(\partial\xi/\partial R_x)^2+\tfrac{\digamma_{\mathrm{qtc}}}{4}(\xi^2-v^2)^2\Bigr],\qquad W(\xi)=\sqrt{\tfrac{\digamma_{\mathrm{qtc}}}{2}}\Bigl(v^2\xi-\tfrac13\xi^3\Bigr),
+E=\int dx\Bigl[\tfrac12(\partial\xi/\partial R_x)^2+\tfrac{\digamma_{\mathrm{qt}}}{4}(\xi^2-v^2)^2\Bigr],\qquad W(\xi)=\sqrt{\tfrac{\digamma_{\mathrm{qt}}}{2}}\Bigl(v^2\xi-\tfrac13\xi^3\Bigr),
 $$
 
 for which
 
 $$
-\tfrac12\Bigl(\partial\xi/\partial R_x\mp\sqrt{\tfrac{\digamma_{\mathrm{qtc}}}{2}}(v^2-\xi^2)\Bigr)^2=\tfrac12(\partial\xi/\partial R_x)^2+\tfrac{\digamma_{\mathrm{qtc}}}{4}(\xi^2-v^2)^2\mp\partial W/\partial R_x,
+\tfrac12\Bigl(\partial\xi/\partial R_x\mp\sqrt{\tfrac{\digamma_{\mathrm{qt}}}{2}}(v^2-\xi^2)\Bigr)^2=\tfrac12(\partial\xi/\partial R_x)^2+\tfrac{\digamma_{\mathrm{qt}}}{4}(\xi^2-v^2)^2\mp\partial W/\partial R_x,
 $$
 
 verified symbolically by expanding both sides, so that
 
 $$
-E\ge|W(v)-W(-v)|=\frac{2\sqrt{2\digamma_{\mathrm{qtc}}}}{3}v^3,
+E\ge|W(v)-W(-v)|=\frac{2\sqrt{2\digamma_{\mathrm{qt}}}}{3}v^3,
 $$
 
-with equality if and only if $\partial\xi/\partial R_x=\pm\sqrt{\digamma_{\mathrm{qtc}}/2}(v^2-\xi^2)$ — the bound saturated by the kink, whose stability is therefore proved and not merely conjectured. The bound needs two ingredients: a potential with degenerate minima, and a first-order equation the configuration satisfies, with the energy functional containing the potential in the combination that completes the square.
+with equality if and only if $\partial\xi/\partial R_x=\pm\sqrt{\digamma_{\mathrm{qt}}/2}(v^2-\xi^2)$ — the bound saturated by the kink, whose stability is therefore proved and not merely conjectured. The bound needs two ingredients: a potential with degenerate minima, and a first-order equation the configuration satisfies, with the energy functional containing the potential in the combination that completes the square.
 
 The framework's situation: its Lorentzian field content is the abelian Maxwell field, the non-abelian connection and the free scalar field; the Maxwell and non-abelian sectors are connections alone, their static finite-energy content exhausted by the Coulomb field and its singular point limit, and neither has a potential in which a Bogomolny square could be completed; the scalar sector is a *free* massive field with no self-interaction, hence no degenerate vacua and no kink.
 
@@ -203,7 +203,7 @@ This is a gap in the field content, not a defect in the algebra: $\mathbb{B}$ an
 2. The charge $\varrho=(1/8\pi^2)\int\operatorname{Tr}(F\wedge F)$ is an integer by $\pi_3(\mathrm{SU}(2))=\mathbb{Z}$, its density is a total derivative, it is metric independent, and it admits no abelian representative on $\mathbb{R}^4$.
 3. Self-duality plus Bianchi gives the equation of motion and saturates $S\ge8\pi^2|\varrho|/g^2$, with the BPST solution reaching $|\varrho|=1$, $S=8\pi^2/g^2$ and an eight-dimensional moduli space, verified by substitution to $2\times10^{-11}$ and $5\times10^{-7}$.
 4. The abelian density is $I_2$ up to a constant, but the non-abelian one needs the matrix trace that the rank-two biquaternion norm does not supply, the norm changing from $17.1838$ to $17.3970$ where the trace stays at $-24.6702$.
-5. The framework has a topological charge but no finite-energy configuration to carry it and no potential for a Bogomolny bound, so it has no soliton, though the kink bound itself would give $2\sqrt{2\digamma_{\mathrm{qtc}}}\,v^3/3$.
+5. The framework has a topological charge but no finite-energy configuration to carry it and no potential for a Bogomolny bound, so it has no soliton, though the kink bound itself would give $2\sqrt{2\digamma_{\mathrm{qt}}}\,v^3/3$.
 
 ## One-Sentence Version
 
@@ -213,4 +213,4 @@ The framework's instanton sector is real — a BPST solution inside its $\mathrm
 
 - The summary, the notation table, further reading, and the cross-references to the non-abelian-connection, field-strength, Wick-rotation and dilute-gas articles; the Jackiw–Nohl–Rebbi–'t Hooft ansatz in quaternionic form with $\partial g/\partial r'_t+D_3g+|g|^2=0$ and its relation to the Fueter-type operator; and the Skyrme-model comparison.
 
-Kept: the claim with the BPST charge and action; the Euclidean/Lorentzian distinction with $\star^2=\pm1$ and the $ir'_t$ remark; the Lorentzian gradient and d'Alembertian with the $R_t$ sign; the Wick-rotated elliptic operator; the component reading $\vec B=\pm\vec E$; the zero-field warning; the Riemann–Silberstein remark; the charge display with $\varrho\in\mathbb{Z}$ and $\pi_3(\mathrm{SU}(2))=\mathbb{Z}$; the density and the matrix-trace versus informational-reduction distinction; the abelian density display with $2iI_2$ and $2I_2$; the pseudoscalar statement with $I_1$ and $I_2$; the total-derivative identity with $J_{\mathrm{CS}}$ and the symbolic verification; gauge dependence of the current; the non-abelian Chern–Simons form and the surface integral; the deformation argument; the no-abelian-instanton trap with $H^2(S^4;\mathbb{Z})=0$ and $\mathbb{CP}^2$; metric independence and conformal invariance; the self-duality display; the Bianchi-implies-divergence-free step and the covariant version; the Bogomolny pointwise identity; $S\ge8\pi^2|\varrho|/g^2$; the three things the bound buys; $I_1$, $I_2$ and the norm display; the abelian $4iI_2$ and $4I_2$; the wedge-available/trace-unavailable argument; the non-transforming representative display; $17.1838\to17.3970$ against $-24.6702$; the rank-two limitation; the primitive remark; the $\mathrm{SU}(2)$ basis with $2\operatorname{Sc}(T_aT_b)=-\tfrac12\delta_{ab}$; the BPST display with 't Hooft symbols and $\rho$; all three numerical checks with the sample point and radius; $|\varrho|=1$ and $S=8\pi^2/g^2$; the five-plus-three moduli; the convention point about the $i$; the biquaternion packaging; the definition of a soliton; both stability arguments with $\pi_2(S^2)=\mathbb{Z}$ and the flux; the kink energy with $\digamma_{\mathrm{qtc}}$, $W(\xi)$ and $2\sqrt{2\digamma_{\mathrm{qtc}}}v^3/3$; the two required ingredients; and the whole no-soliton conclusion with the algebra-versus-content distinction and the first-order/second-order contrast.
+Kept: the claim with the BPST charge and action; the Euclidean/Lorentzian distinction with $\star^2=\pm1$ and the $ir'_t$ remark; the Lorentzian gradient and d'Alembertian with the $R_t$ sign; the Wick-rotated elliptic operator; the component reading $\vec B=\pm\vec E$; the zero-field warning; the Riemann–Silberstein remark; the charge display with $\varrho\in\mathbb{Z}$ and $\pi_3(\mathrm{SU}(2))=\mathbb{Z}$; the density and the matrix-trace versus informational-reduction distinction; the abelian density display with $2iI_2$ and $2I_2$; the pseudoscalar statement with $I_1$ and $I_2$; the total-derivative identity with $J_{\mathrm{CS}}$ and the symbolic verification; gauge dependence of the current; the non-abelian Chern–Simons form and the surface integral; the deformation argument; the no-abelian-instanton trap with $H^2(S^4;\mathbb{Z})=0$ and $\mathbb{CP}^2$; metric independence and conformal invariance; the self-duality display; the Bianchi-implies-divergence-free step and the covariant version; the Bogomolny pointwise identity; $S\ge8\pi^2|\varrho|/g^2$; the three things the bound buys; $I_1$, $I_2$ and the norm display; the abelian $4iI_2$ and $4I_2$; the wedge-available/trace-unavailable argument; the non-transforming representative display; $17.1838\to17.3970$ against $-24.6702$; the rank-two limitation; the primitive remark; the $\mathrm{SU}(2)$ basis with $2\operatorname{S}(T_aT_b)=-\tfrac12\delta_{ab}$; the BPST display with 't Hooft symbols and $\rho$; all three numerical checks with the sample point and radius; $|\varrho|=1$ and $S=8\pi^2/g^2$; the five-plus-three moduli; the convention point about the $i$; the biquaternion packaging; the definition of a soliton; both stability arguments with $\pi_2(S^2)=\mathbb{Z}$ and the flux; the kink energy with $\digamma_{\mathrm{qt}}$, $W(\xi)$ and $2\sqrt{2\digamma_{\mathrm{qt}}}v^3/3$; the two required ingredients; and the whole no-soliton conclusion with the algebra-versus-content distinction and the first-order/second-order contrast.

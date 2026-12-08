@@ -25,11 +25,11 @@ and the writing of the two rows to *The Density and the Action*.
 
 **The gauge sector.** Fifteen connections $A_{a,\imath}$, $a=1,\dots,15$, in the adjoint of $\mathrm{SU}(4)$.
 The adjoint is fifteen-dimensional because $4^{2}-1=15$; the fifteen are the generators' own representation,
-and the structure constants $f_{abc}$ are the adjoint's. The connections are Hermitian and the field strength is
+and the structure constants $f_{ab}$ are the adjoint's. The connections are Hermitian and the field strength is
 
 $$
 F_{a,\imath\jmath}=\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}
-+g_{4}\sum_{b,c}f_{abc}A_{b,\imath}A_{c,\jmath},
++g_{4}\sum_{b,c}f_{ab}A_{b,\imath}A_{c,\jmath},
 $$
 
 the parent's, with the parent's $g_{4}$.
@@ -109,14 +109,14 @@ describe a force.
 | $T(\mathbf4)$ | $\tfrac12$ | the fundamental's index |
 | $C_{F}$ | $\tfrac{15}{8}$ | $(N_{c}^{2}-1)/(2N_{c})$ |
 | $C_{A}$ | $4$ | $N_{c}$ |
-| $d^{abc}$ | nonzero | the symmetric invariant, cubic |
+| $d^{ab}$ | nonzero | the symmetric invariant, cubic |
 
 **What the table is for.** Every number the case's articles quote is in it: the thirty states are $2$ times the
 fifteen; the colour factors of the amplitudes are $C_{F}$ and $C_{A}$; the anomaly's non-singlet part uses
-$d^{abc}$; and the eighty brackets are the precession's content. A reader who has the table has the group.
+$d^{ab}$; and the eighty brackets are the precession's content. A reader who has the table has the group.
 
 **The one that is zero.** The fundamental's trace: $\operatorname{tr}t_{a}=0$ for every generator. It is what
-makes the gauge anomaly cancel pairwise and what makes the $d^{abc}$ contraction the only cubic invariant. The
+makes the gauge anomaly cancel pairwise and what makes the $d^{ab}$ contraction the only cubic invariant. The
 zero is as load-bearing as the others.
 
 **What the table does not fix.** $N_{f}$. Four Dirac fields are a declaration and not a group number; the

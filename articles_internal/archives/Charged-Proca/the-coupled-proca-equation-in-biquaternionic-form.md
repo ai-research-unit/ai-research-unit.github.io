@@ -17,7 +17,7 @@ $$
 \tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+i\,ϙ\tilde A_{\Phi},
 $$
 
-with $\tilde A$ the Proca potential, $\tilde A_\Phi$ the connection, $\nu_m=mc$, and the subscript $\mathrm{V}$ the pure-vector part of an element. The second display is one half of the antisymmetric part of the covariant gradient, and the article writes it in that form because the symmetric half is the covariant divergence, which is a different object.
+with $\tilde A$ the Proca potential, $\tilde A_\Phi$ the connection, $\nu_m=m$, and the subscript $\mathrm{V}$ the pure-vector part of an element. The second display is one half of the antisymmetric part of the covariant gradient, and the article writes it in that form because the symmetric half is the covariant divergence, which is a different object.
 
 Four things are established, and they are exact statements of structure.
 
@@ -176,7 +176,7 @@ F_{k\kappa}=D_{\imath} A_\kappa-D_\kappa A_{\imath},
 D_{\imath}=\frac{\partial}{\partial R_{\imath}}+2\pi i\,ϙA_{\imath} .
 $$
 
-The six real components of $\tilde F$ are the six field-strength components, and the medium normalization of the free article's display $\tilde F=i\vec E-c\vec B$ is carried by the coefficients.
+The six real components of $\tilde F$ are the six field-strength components, and the medium normalization of the free article's display $\tilde F=i\vec E-\vec B$ is carried by the coefficients.
 
 **The connection does not cancel, and this is the structural difference from the ordinary abelian curl.** For a neutral field strength built from a potential that shifts by a gradient, the connection terms cancel in the antisymmetric combination, because $D_{\imath} A_{\jmath}$ and $D_{\jmath} A_{\imath}$ carry the *same* connection coefficient. Here the potential is charged: it multiplies by $\digamma_{\mathrm{cph}}$ and the connection shifts, so the two statements are independent, and
 
@@ -245,7 +245,7 @@ $$
 \qquad\text{in the article's units,}
 $$
 
-that is $E\mapsto E+ϙ c\,a'_t$ with $E=f_{\mathrm{frq}}$. The numerical check is exact: the determinant vanishes at the shifted frequency to machine precision ($2\times10^{-48}$) and does not vanish at the unshifted one. The particle and the antiparticle move in opposite directions, which is the algebraic statement that the two signs of $\omega$ are the two charges.
+that is $E\mapsto E+ϙ \,a'_t$ with $E=f_{\mathrm{frq}}$. The numerical check is exact: the determinant vanishes at the shifted frequency to machine precision ($2\times10^{-48}$) and does not vanish at the unshifted one. The particle and the antiparticle move in opposite directions, which is the algebraic statement that the two signs of $\omega$ are the two charges.
 
 **The vector potential is not a shift.** For a purely magnetic constant potential, $\tilde C$ is a pure vector and does not commute with the units; the determinant is no longer a function of $\omega^2$, the two transverse roots separate, and the longitudinal root is the one the constraint fixes. The article records the structure and not a closed formula: the roots are the zeros of a $4\times4$ determinant and this article does not solve it in general.
 
@@ -306,7 +306,7 @@ $$
 
 with the field an element of $\mathbb{B}$ and the free field its real slice.
 
-The carrier must be complex because the material sector is not closed: $\vec e_x\vec e_x=-e_t$ leaves it. The field strength carries the connection because the potential is charged, and the extra term is bilinear in the two potentials. The Lorenz condition survives in covariant form, exactly, because the curvature term of the covariant d'Alembertian is traceless, and the ordinary divergence is then fixed by the potential. A constant scalar potential shifts the energy by $ϙc\,a'_t$ and nothing else. The complex carrier has a central phase, the phase is a symmetry, and the current exists; it is the source the free article could not supply.
+The carrier must be complex because the material sector is not closed: $\vec e_x\vec e_x=-e_t$ leaves it. The field strength carries the connection because the potential is charged, and the extra term is bilinear in the two potentials. The Lorenz condition survives in covariant form, exactly, because the curvature term of the covariant d'Alembertian is traceless, and the ordinary divergence is then fixed by the potential. A constant scalar potential shifts the energy by $ϙ\,a'_t$ and nothing else. The complex carrier has a central phase, the phase is a symmetry, and the current exists; it is the source the free article could not supply.
 
 The equation is standard. The algebra's contribution is the closure argument, the one-element coupling, the trace computation that gives the constraint, and the current.
 
@@ -328,7 +328,7 @@ The equation is standard. The algebra's contribution is the closure argument, th
 | $\tilde F=\mathrm{Vect}((\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde A)$ | Field strength; covariant with $\digamma_{\mathrm{cph}}$ |
 | $\tilde F_{\Phi}$ | Curvature of the connection |
 | $\tilde C=2\pi iϙ\tilde A_\Phi$ | The coupling element of a constant background |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $ϙ$ | Charge; a parameter of the framework |
 | $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$, $\vartheta_{\mathrm{cph}}=2\pi ϙ\Gamma$ | Central phase; $\Gamma$ real |
 | $j_{\imath}=\mathrm{Sc}(\tilde A^{*}i\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde A)$ | The charge current |

@@ -69,7 +69,7 @@ The density supplies three lengths at different links: the field's wavelength (t
 | carrier | ratio | value in a $2.468\times10^{32}$ field |
 |---|---|---|
 | photon, optical | $\lambda/(2\pi L)$ | $3.8\times10^{-5}$ |
-| electron, $3.268\times10^{-20}$ | $\lambda_{m_e}/(2\pi L)\,c/(\gamma v)$ | $5.4\times10^{-17}$ |
+| electron, $3.268\times10^{-20}$ | $\lambda_{m_e}/(2\pi L) /(\gamma v)$ | $5.4\times10^{-17}$ |
 
 The two are never equal for a massive carrier: equality needs $\gamma v=1$, which the mass forbids. The ratio of the two ratios is the carrier's $\gamma$ in units of the mass.
 

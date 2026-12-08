@@ -57,7 +57,7 @@ $$
 \mathrm{Cg}_{\tilde U_{\mathrm b}}(ie_t)=ie_t\tilde U_{\mathrm b}\tilde U_{\mathrm b}^{*}=i\cosh\theta_{\mathrm{rpd}}\,e_t-\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
 $$
 
-which is the four-velocity of a frame moving with speed $c\tanh\theta_{\mathrm{rpd}}$ along $-\vec u_{\mathrm b}$ — the sign being the passive reading, the frame boosted along $+\vec u_{\mathrm b}$ with the coordinate velocity of the original rest frame reversed. Verified at rapidity $0.8$: the image is $1.337435\,ie_t-0.888106\,\vec u_{\mathrm b}$, against $\cosh 0.8=1.337435$ and $\sinh 0.8=0.888106$.
+which is the four-velocity of a frame moving with speed $\tanh\theta_{\mathrm{rpd}}$ along $-\vec u_{\mathrm b}$ — the sign being the passive reading, the frame boosted along $+\vec u_{\mathrm b}$ with the coordinate velocity of the original rest frame reversed. Verified at rapidity $0.8$: the image is $1.337435\,ie_t-0.888106\,\vec u_{\mathrm b}$, against $\cosh 0.8=1.337435$ and $\sinh 0.8=0.888106$.
 
 The hidden premise is that $ie_t$ is a four-vector and must stay one, and the adjoint does not keep it — it keeps it only because $ie_t$ is central. On a spatial vector the adjoint of a boost does not even preserve the sector ($\vec u_{\mathrm b}=\vec e_x$, so $\tilde U_{\mathrm b}\vec e_y\tilde U_{\mathrm b}^{-1}$ is neither Hermitian nor anti-Hermitian), and a map that takes four-vectors out of the four-vector sector cannot be the action of a frame change, whatever it does to the time axis.
 

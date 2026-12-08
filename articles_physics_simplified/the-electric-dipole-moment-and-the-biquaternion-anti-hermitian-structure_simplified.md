@@ -15,7 +15,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 The covariant interaction is $\mathcal{L}_{\mathrm{EDM}}=id\sum_\imath E_\imath\tilde{\Xi}^*i(\vec e_\imath\tilde{\Xi})\vec e_x+id\sum_\imath B_\imath\tilde{\Xi}^*i(\vec e_\imath\tilde{\Xi}\vec e_z)\vec e_x$, and its nonrelativistic limit is $H_{\mathrm{NR}}=-d\sum_\imath E_\imath i\vec e_\imath$, left multiplication by an element of $\mathbb{B}_{\Psi}$. The explicit $i$ is required for a Hermitian Lagrangian, and it is where the article's central point first appears: the insertion multiplies by $-\vec e_\imath$, which is anti-Hermitian, while the $i$ of the coupling is anti-Hermitian too, so the two make the product Hermitian for real $d$.
 
-The dimension: $d$ is a charge times a length, and every bound is quoted as the ratio $d/e$, a length in Planck lengths. The standard estimate for a fermion of mass $m_f$ is $d\sim e\frac{m_fc^2}{\Lambda^2}\frac{c}{2\pi}\sin\theta_{\mathrm{pha}}$: the smaller the bound, the larger the scale probed, and the heavier the fermion, the larger the contribution.
+The dimension: $d$ is a charge times a length, and every bound is quoted as the ratio $d/e$, a length in Planck lengths. The standard estimate for a fermion of mass $m_f$ is $d\sim e\frac{m_fc^2}{\Lambda^2}\frac{1}{2\pi}\sin\theta_{\mathrm{pha}}$: the smaller the bound, the larger the scale probed, and the heavier the fermion, the larger the contribution.
 
 ### 2. The Hermiticity is the class of an element
 
@@ -54,7 +54,7 @@ The contraction counts the electric pair twice, as $(0,k)$ and $(k,0)$, and the 
 
 The EDM term is $\mathbf{P}$-odd, $\mathbf{T}$-odd and $\mathbf{CP}$-odd, with $\mathbf{C}$ even: under parity $\vec E\to-\vec E$ while the spin, a pseudovector, is unchanged. The EDM is the pseudotensor bilinear — the tensor times the chirality basis operator — and that table is the parity bookkeeping of the duality: the chirality operator flips the parity and the CP character, and the accompanying $i$ keeps the Hermiticity. There are two operators and not four, because the tensor and pseudotensor are duals.
 
-The vertex $\Gamma_\imath\tilde{\Xi}=ie_\imath\tilde{\Xi}\vec e_{\mathrm{spt}(\imath)}F_1+\frac{i}{2m}2\pi\nu_{\Phi\jmath}\mathcal{G}_{\imath\jmath}\tilde{\Xi}F_2+\frac{i}{2m}2\pi\nu_{\Phi\jmath}\mathcal{O}_{\imath\jmath}\tilde{\Xi}F_3+\cdots$ reduces to $H_{\mathrm{NR}}=-\mu\sum_\imath B_\imath i\vec e_\imath-d\sum_\imath E_\imath i\vec e_\imath$ with $\mu=\frac{ec}{4\pi\nu_m}(1+F_2(0))$ and $d=\frac{ec}{4\pi\nu_m}F_3(0)$: the two coefficients are the zero-momentum form factors, multiplied by the same dimensionful factor and distinguished by the chirality basis operator.
+The vertex $\Gamma_\imath\tilde{\Xi}=ie_\imath\tilde{\Xi}\vec e_{\mathrm{spt}(\imath)}F_1+\frac{i}{2m}2\pi\nu_{\Phi\jmath}\mathcal{G}_{\imath\jmath}\tilde{\Xi}F_2+\frac{i}{2m}2\pi\nu_{\Phi\jmath}\mathcal{O}_{\imath\jmath}\tilde{\Xi}F_3+\cdots$ reduces to $H_{\mathrm{NR}}=-\mu\sum_\imath B_\imath i\vec e_\imath-d\sum_\imath E_\imath i\vec e_\imath$ with $\mu=\frac{e}{4\pi\nu_m}(1+F_2(0))$ and $d=\frac{e}{4\pi\nu_m}F_3(0)$: the two coefficients are the zero-momentum form factors, multiplied by the same dimensionful factor and distinguished by the chirality basis operator.
 
 Where a nonzero EDM comes from: the CKM phase, whose contribution arises only at three loops; the $\theta$ term, with $d_n/e\sim\theta\times2.46\times10^{16}$ forcing $|\theta|\lesssim10^{-10}$; and new physics with any CP-odd phase. The Standard Model's own EDMs are far below the bounds — the electron's arises only at four loops and is unobservably small — and the framework inherits this, supplying the insertion but no phase.
 
@@ -67,7 +67,7 @@ The bounds:
 | Proton (indirect) | $\lesssim2.46\times10^{9}$ | atomic EDM, storage-ring proposals |
 | Mercury-199 atom | $\lesssim1.85\times10^{3}$ | atomic EDM |
 
-The reach: using $\frac{d}{e}\sim\frac{m_fc^2}{\Lambda^2}\frac{c}{2\pi}\sin\theta_{\mathrm{pha}}$, with $m_e=1.670\times10^{-23}$, the numbers recomputed give $\frac{m_e{(3.268\times10^{-17})^2}\frac{c}{2\pi}=2.469\times10^{9}$ Planck lengths; a scale of $3.268\times10^{-17}$ with an order-one phase would give an electron EDM some six orders of magnitude above the bound, and reproducing the bound requires $\Lambda\gtrsim3.268\times10^{-14}$ for an order-one phase and no loop suppression — which is why the electron EDM is a leading constraint and a target of the next generation of experiments.
+The reach: using $\frac{d}{e}\sim\frac{m_fc^2}{\Lambda^2}\frac{1}{2\pi}\sin\theta_{\mathrm{pha}}$, with $m_e=1.670\times10^{-23}$, the numbers recomputed give $\frac{m_e{(3.268\times10^{-17})^2}\frac{1}{2\pi}=2.469\times10^{9}$ Planck lengths; a scale of $3.268\times10^{-17}$ with an order-one phase would give an electron EDM some six orders of magnitude above the bound, and reproducing the bound requires $\Lambda\gtrsim3.268\times10^{-14}$ for an order-one phase and no loop suppression — which is why the electron EDM is a leading constraint and a target of the next generation of experiments.
 
 Not supplied: the coefficient $d$, since the framework has no CP-violating phase of its own, no mechanism to generate one, and no prediction for the electron, neutron or proton EDM; a nonzero EDM is the statement that a phase exists, not a value the algebra fixes.
 
@@ -76,7 +76,7 @@ Not supplied: the coefficient $d$, since the framework has no CP-violating phase
 1. The EDM insertion multiplies by $-\vec e_\imath$, anti-Hermitian, placing it in the material sector, while the magnetic insertion multiplies by $i\vec e_\imath$, Hermitian, placing it in the informational sector.
 2. Hermiticity is the class of one element under the star: an insertion $Q\mapsto aQb$ is Hermitian when its two factors are both fixed or both reversed, and the four insertions sort into exactly that pattern.
 3. The Hodge dual exchanges the members of a pair and carries the central $-i$, squaring to $-1$; on the timelike pair the composition with the chirality basis operator collapses to $-\vec e_\imath Q$, so $\mathcal{O}_{0k}=i\mathcal{G}_{k\imath}$ and $-\vec e_\imath=i(i\vec e_\imath)$ are identities across sectors.
-4. The nonrelativistic limit follows from that identity, $H_{\mathrm{NR}}=-d\sum E_\imath i\vec e_\imath$, and the form factors give $\mu=\frac{ec}{4\pi\nu_m}(1+F_2(0))$ and $d=\frac{ec}{4\pi\nu_m}F_3(0)$.
+4. The nonrelativistic limit follows from that identity, $H_{\mathrm{NR}}=-d\sum E_\imath i\vec e_\imath$, and the form factors give $\mu=\frac{e}{4\pi\nu_m}(1+F_2(0))$ and $d=\frac{e}{4\pi\nu_m}F_3(0)$.
 5. The EDM is $\mathbf{P}$-, $\mathbf{T}$- and $\mathbf{CP}$-odd, the bounds reach $\lesssim2.77\times10^{3}$ for the electron and probe scales $\Lambda\gtrsim3.268\times10^{-14}$, and the framework supplies the insertion but not the phase or the value.
 
 ## One-Sentence Version

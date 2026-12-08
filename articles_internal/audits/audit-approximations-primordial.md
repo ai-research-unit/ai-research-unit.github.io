@@ -6,13 +6,13 @@
 state of the two notes, what was wrong in earlier drafts, what was repaired, and which claims are the notes' own and
 not the corpus's.
 
-*Why version 6.* Version 5 presented $v/c\to0$ as one ratio read from two sides. It is two limits: on a
+*Why version 6.* Version 5 presented $v\to0$ as one ratio read from two sides. It is two limits: on a
 configuration (the velocity of a solution, which is §6's static row) and on a population (the speed $\sqrt{T/m}$, the
-mirror of §4.3). §6.1 separates them, and both the note's §7.1 and this audit now say that $v/c\to0$ is written twice
+mirror of §4.3). §6.1 separates them, and both the note's §7.1 and this audit now say that $v\to0$ is written twice
 with two different verdicts.
 
 *Why version 5.* Version 4 audited nine corners and thirteen failed candidates with no velocity row. The
-non-relativistic limit $v/c\to0$ was present only as a refused requirement in §9 and as the static slice in §6; it is
+non-relativistic limit $v\to0$ was present only as a refused requirement in §9 and as the static slice in §6; it is
 now the thirteenth count in §7, with §7.1 stating the reason and the phase's clock. §6 records the change.
 
 *Why version 4.* Version 3 gave the large-coupling corner the endpoint $\infty$, with $\alpha_{4}$ as the
@@ -56,7 +56,7 @@ The merged note runs in eleven sections, and the merge is the point of version 3
 | $8$ | the four failures — one-sided, void, swallowed, reversed — applied to the nine |
 | $9$ | the six requirements the phase fails |
 | $10$ | where the phase is the better side |
-| $11$ | the master table, nine corner rows plus two marked non-corner rows for $v/c\to0$, all ending at $0$ |
+| $11$ | the master table, nine corner rows plus two marked non-corner rows for $v\to0$, all ending at $0$ |
 | $7.1$ | the non-relativistic corner: why it is the mirror of §4.3, the three counts, the clock |
 
 **The count discipline.** The title says five; §4 adds four; §5, §8 and §11 say nine. No sentence lets nine read as a
@@ -87,7 +87,7 @@ Severity: **A** = was wrong and is repaired; **B** = an extension, labelled as s
 | # | site | finding | what the note now says |
 |---|---|---|---|
 | A1 | §2, row $2$ | WKB was written $\varepsilon_{\mathrm{ad}}=\lambda\lvert\partial^{2}S\rvert/\lvert\partial S\rvert^{2}$, which has the dimension of an inverse action. | $\varepsilon_{\mathrm{ad}}=\dfrac{1}{2\pi\nu_{\Phi}L}=\dfrac{h}{2\pi pL}\to0$, equivalently $L\to\infty$ at fixed $\nu_{\Phi}$. |
-| A2 | §3.2 | $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ was asserted; it holds only when the amplitude's length is the reduced Compton wavelength. | The derivation is printed: $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\bar\lambda=mc/p=1/(\gamma\beta)$, stated as a coincidence at one scale. |
+| A2 | §3.2 | $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ was asserted; it holds only when the amplitude's length is the reduced Compton wavelength. | The derivation is printed: $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\bar\lambda=m/p=1/(\gamma\beta)$, stated as a coincidence at one scale. |
 | A3 | §4.1 | "Exactly the no-scalar case" is false: integrating out the scalars induces $\bar\xi\xi\bar\xi\xi$ and mixed operators at dimension six. | Endpoint is the case **plus the induced tower**, and the sentence that separates the axes: a case deletes rows and nothing appears, a corner deletes a field and its tower appears. |
 | A4 | §7 | Classical relativity was listed as a metric limit; in this corpus it is the name of the tree-level corner. | The row says it is not a separate corner and points at §3.1. |
 | A5 | §7 | $N_{f}=8$ used the Weyl count where the corpus counts Dirac fields. | Four Dirac, eight Weyl, both printed. |
@@ -131,17 +131,17 @@ not merely unreached but barely approachable.
 
 | | version 4 | version 5 |
 |---|---|---|
-| $v/c\to0$ | in §9 as a refused requirement, and in §6 as the static slice | the thirteenth row of §7, a subsection §7.1, §9 with an endpoint, and rows $10$ and $11$ of §11's master table |
+| $v\to0$ | in §9 as a refused requirement, and in §6 as the static slice | the thirteenth row of §7, a subsection §7.1, §9 with an endpoint, and rows $10$ and $11$ of §11's master table |
 | the count of failures | twelve | thirteen |
 | the reason given | a count ($46$ of $62$ massless) | the count, the inverted ratio, and the phase's duration |
 
-**Why it looked like an omission.** The corner is real — the corpus's lattice has $v/c$ as a coordinate, and its
+**Why it looked like an omission.** The corner is real — the corpus's lattice has $v$ as a coordinate, and its
 non-relativistic end is the Schrödinger and Thomas family — but above $M_{\mathrm{VR}}$ the coordinate's value is at the
 far end. The note now carries the symbol in two places, and §7.1 says why they are not the same limit.
 
 ### 6.1 One symbol, two limits
 
-$v/c\to0$ is written in two rows of the note because it names two different limits. They differ in what is held fixed,
+$v\to0$ is written in two rows of the note because it names two different limits. They differ in what is held fixed,
 and therefore in what the corner is a corner *of*.
 
 | reading | what $v$ is | what the limit needs | what is held | where it sits | the phase's verdict |

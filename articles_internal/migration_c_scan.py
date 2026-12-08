@@ -59,7 +59,8 @@ MATH = re.compile(r"\$\$(.+?)\$\$|\$([^$]+)\$", re.S)
 # vacuum anchor is c_0 = 1 and c = c_0 in vacuum; a page that says so has its c
 # as the ratio c/c_0 and needs no edit.
 MEDIUM = re.compile(
-    r"(?:\\frac\{\s*1\s*\}|1)\s*\{?\s*/?\s*\}?\s*\\sqrt\{\s*\\epsilon\s*\\mu\s*\}"
+    r"sound speed|speed of sound"
+    r"|(?:\\frac\{\s*1\s*\}|1)\s*\{?\s*/?\s*\}?\s*\\sqrt\{\s*\\epsilon\s*\\mu\s*\}"
     r"|speed of light in the medium"
     r"|in the medium"
     r"|c\s*=\s*c_0"
@@ -82,7 +83,25 @@ LIGHT = re.compile(r"speed of light|light speed|velocity of light|limiting speed
 GHOST = re.compile(r"Faddeev|ghost|Grassmann|BRST|antighost")
 # A page that defines c as the cosine of a half angle, c = cos(theta/2), spends
 # every bare c as that name: the page reads as a rotation, not a speed.
+# A page that gives the letter a number of its own, other than one, has defined
+# a coefficient or a medium's ratio: c = 0.31 is a number the page needs, and the
+# vacuum constant is the one value that is not a definition.
+NUMERIC_NAME = re.compile(r"(?<![A-Za-z\\_/])c\s*=\s*(?!1(?![\d.]))[-+]?(?:\d+\.\d+|\.\d+|\d+)")
+
 COSINE = re.compile(r"(?<![A-Za-z\\])c\s*=\s*\\cos")
+# Pages where the letter c is another object entirely: the checked component of a
+# biquaternion, the total Chern class of a manifold, the spin-c structure, the
+# central charge of a conformal field theory, a c-number.  The page says so; the
+# census must not queue it as the speed.
+NAME_PAGE = re.compile(
+    r"\\check\s*c"
+    r"|\\operatorname\{rank\}\s*c\s*\("
+    r"|(?<![A-Za-z\\])c\s*\(\s*M\s*\)"
+    r"|\\det\s*c\s*[\^_(]"
+    r"|\\mathrm\{Spin\}\^c"
+    r"|central charge"
+    r"|\$c\$[- ]numbers?"
+)
 # A page may define c as something that is neither a cosine nor the speed, and
 # say so in one equation: c = u_b . u_r (a cosine without the word), c = 0.8+0.3i
 # (a complex parameter of an exponential).  Both are names.  c = 1 and c = c_0
@@ -97,7 +116,7 @@ QUAT = re.compile(r"(?<![A-Za-z\\])c\s*[jk](?![A-Za-z])")
 FIELD_FILE = re.compile(r"above-m-c|above-\$m-?c\$")
 
 SHAPES = (
-    ("c2", re.compile(r"(?<![A-Za-z\\^])c\s*\^\s*2")),
+    ("c2", re.compile(r"(?<![A-Za-z\\^])c\s*\^\s*\{?\s*[2-5]\s*\}?")),
     ("ct", re.compile(r"(?<![A-Za-z\\^])c\s*\\?,?\s*t'|t'\s*=\s*c(?![A-Za-z_])")),
     ("quo", re.compile(r"/\s*c(?![A-Za-z_])|\{\s*c\s*\}(?=\s*\})")),
     ("mc", re.compile(r"(?<![A-Za-z])m\s*c(?![A-Za-z_])")),
@@ -165,6 +184,7 @@ def scan(path):
     total = sum(counts.values())
     if not total:
         return None
+    ev_def = ""
     if FIELD_FILE.search(str(path)):
         role = "field"
     elif GHOST.search(text) and re.search(r"\\bar\s*\{?\s*c", text):
@@ -174,7 +194,8 @@ def scan(path):
         ev_def = re.sub(r"^<!--\s*migration:\s*", "", mk.group(0)).strip()[:48]
     elif TOLMAN.search(text) or MEDIUM.search(text) or MEDIUM.search(twin_text(path)):
         role = "medium"
-    elif COSINE.search(text) or DEF_NAME.search(text) or QUAT.search(text):
+    elif (COSINE.search(text) or DEF_NAME.search(text) or QUAT.search(text)
+          or NAME_PAGE.search(text) or NUMERIC_NAME.search(text)):
         role = "name"
     else:
         role = "open"
@@ -190,7 +211,8 @@ def scan(path):
     elif role == "ghost":
         ev = GHOST.search(text).group(0)
     elif role == "name":
-        hit = COSINE.search(text) or DEF_NAME.search(text) or QUAT.search(text)
+        hit = (COSINE.search(text) or DEF_NAME.search(text) or QUAT.search(text)
+               or NAME_PAGE.search(text))
         ev = hit.group(0)[:48] if hit else ev_def
     elif role in ("stated", "exempt"):
         ev = ev_def[:48]

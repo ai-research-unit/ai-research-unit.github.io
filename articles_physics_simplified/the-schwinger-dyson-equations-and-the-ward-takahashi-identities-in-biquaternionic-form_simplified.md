@@ -40,14 +40,14 @@ $$
 \Bigl(\frac{\delta S}{\delta\tilde\Xi}\Bigr)\Bigl[\frac{\delta}{\delta\tilde J_{\Phi}}\Bigr]Z[\tilde J_{\Phi}]=i\frac{1}{2\pi}\tilde J_{\Phi}\,x\,Z[\tilde J_{\Phi}],
 $$
 
-the bracket meaning that the classical variation is evaluated with the field replaced by $\delta/\delta\tilde J_{\Phi}$; setting $F=1$ recovers the quantum equation of motion, and expanding both sides in powers of $\tilde J_{\Phi}$ using $Z=\exp(2\pi W/i)$ generates the whole connected hierarchy, the sign being the one that makes the $J$-expansion reproduce the free propagator $W_{\mathrm{kinetic}}^{-1}$ and not its negative. A finite-dimensional check on $K=\begin{pmatrix}2&0.3&0\\0.3&1.4&0.2\\0&0.2&1.1\end{pmatrix}$ with $J=(0.5,-0.4,0.9)$ gives $A_{\mathrm{cph}}^{-1}J=(0.322647,-0.484316,0.906239)$ and $K(A_{\mathrm{cph}}^{-1}J)=J$ to machine precision, and the two-point contact term $W_{\mathrm{kinetic}}\langle\tilde\Xi\tilde\Xi^{\mathsf T}\rangle_{J}=I+\tilde J_{\Phi}\langle\tilde\Xi\rangle_{J}^{\mathsf T}$ closes to the same accuracy.
+the bracket meaning that the classical variation is evaluated with the field replaced by $\delta/\delta\tilde J_{\Phi}$; setting $F=1$ recovers the quantum equation of motion, and expanding both sides in powers of $\tilde J_{\Phi}$ using $Z=\exp(2\pi W/i)$ generates the whole connected hierarchy, the sign being the one that makes the $J$-expansion reproduce the free propagator $W_{\mathrm{kineti}}^{-1}$ and not its negative. A finite-dimensional check on $K=\begin{pmatrix}2&0.3&0\\0.3&1.4&0.2\\0&0.2&1.1\end{pmatrix}$ with $J=(0.5,-0.4,0.9)$ gives $A_{\mathrm{cph}}^{-1}J=(0.322647,-0.484316,0.906239)$ and $K(A_{\mathrm{cph}}^{-1}J)=J$ to machine precision, and the two-point contact term $W_{\mathrm{kineti}}\langle\tilde\Xi\tilde\Xi^{\mathsf T}\rangle_{J}=I+\tilde J_{\Phi}\langle\tilde\Xi\rangle_{J}^{\mathsf T}$ closes to the same accuracy.
 
 ### 3. The equations in the framework's theories
 
-For the central-scalar action with $W_{\mathrm{kinetic}}=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$, the variation is $\delta S/\delta\tilde\Xi=2W_{\mathrm{kinetic}}\tilde\Xi+\delta S_{\mathrm{int}}/\delta\tilde\Xi$, so
+For the central-scalar action with $W_{\mathrm{kineti}}=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$, the variation is $\delta S/\delta\tilde\Xi=2W_{\mathrm{kineti}}\tilde\Xi+\delta S_{\mathrm{int}}/\delta\tilde\Xi$, so
 
 $$
-2\bigl\langle W_{\mathrm{kinetic}}\tilde\Xi\bigr\rangle+\Bigl\langle\frac{\delta S_{\mathrm{int}}}{\delta\tilde\Xi}\Bigr\rangle=0
+2\bigl\langle W_{\mathrm{kineti}}\tilde\Xi\bigr\rangle+\Bigl\langle\frac{\delta S_{\mathrm{int}}}{\delta\tilde\Xi}\Bigr\rangle=0
 \quad\Longleftrightarrow\quad
 \bigl(\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}\bigr)\bigl\langle\tilde\Xi\bigr\rangle=-\tfrac12\Bigl\langle\frac{\delta S_{\mathrm{int}}}{\delta\tilde\Xi}\Bigr\rangle,
 $$
@@ -56,7 +56,7 @@ the free expectation solving the classical equation and the interaction contribu
 
 ### 4. The Ward–Takahashi identities, and the central phase as the canonical case
 
-For a derivation $Q$ generating a one-parameter group, $\delta\tilde\Xi=Q\tilde\Xi$, whose action is invariant in the local sense $QS=\int d^{4}r\,\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}$ with $d^{4}r=d^{4}x=c\,d^{4}r_{\Phi}$ the older measure — a total divergence — replacing the generic variation by $Q$ in the working identity and using the invariance of the measure gives $\langle QF\rangle+2\pi i\langle F\int d^{4}r\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}\rangle=0$; at $F=1$ the current is conserved inside the vacuum, and for $F$ a product of fields, with $Q=\int d^{4}r\,q(x)$, the identity holds locally as
+For a derivation $Q$ generating a one-parameter group, $\delta\tilde\Xi=Q\tilde\Xi$, whose action is invariant in the local sense $QS=\int d^{4}r\,\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}$ with $d^{4}r=d^{4}x=\,d^{4}r_{\Phi}$ the older measure — a total divergence — replacing the generic variation by $Q$ in the working identity and using the invariance of the measure gives $\langle QF\rangle+2\pi i\langle F\int d^{4}r\langle\tilde\nabla_{\Phi},\tilde J_{\Phi}\rangle_{\natural}\rangle=0$; at $F=1$ the current is conserved inside the vacuum, and for $F$ a product of fields, with $Q=\int d^{4}r\,q(x)$, the identity holds locally as
 
 $$
 \sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial R_{\imath}}\bigl\langle j_{\imath}(r_{x})F\bigr\rangle=-\bigl\langle q(r_{x})F\bigr\rangle+\text{contact terms},
@@ -68,7 +68,7 @@ $$
 \tilde J_{\Phi}=i\bigl[\tilde\Xi^{*}(\tilde\nabla_{\Phi}\tilde\Xi)-(\tilde\nabla_{\Phi}\tilde\Xi^{*})\tilde\Xi\bigr]=\sum_{\jmath}J_{\jmath}e_{\jmath}\in\mathbb{B}_{\Phi},
 $$
 
-with the Noether identity $\mathrm{Sc}((\tilde\nabla_{\Phi})^{\natural}\tilde J_{\Phi})=i\,\mathrm{Sc}[\tilde\Xi^{*}\Box_{\Phi}\tilde\Xi-(\Box_{\Phi}\tilde\Xi^{*})\tilde\Xi]$, zero on shell, and the quantum identity
+with the Noether identity $\mathrm{S}((\tilde\nabla_{\Phi})^{\natural}\tilde J_{\Phi})=i\,\mathrm{S}[\tilde\Xi^{*}\Box_{\Phi}\tilde\Xi-(\Box_{\Phi}\tilde\Xi^{*})\tilde\Xi]$, zero on shell, and the quantum identity
 
 $$
 \sum_{\imath}\varepsilon_{\imath}\frac{\partial}{\partial R_{\imath}}\bigl\langle J_{\imath}(r_{x})F\bigr\rangle=-i\bigl\langle\tilde\Xi(r_{x})F\bigr\rangle+\text{contact terms}.

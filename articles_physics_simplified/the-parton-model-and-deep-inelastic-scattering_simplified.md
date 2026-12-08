@@ -59,7 +59,7 @@ The ratio $R=\sigma_L/\sigma_T=\bigl[F_2(1+4M^2x^2/Q^2)-2xF_1\bigr]/2xF_1$ is th
 
 ### 4. Densities and the three sum rules, of which one fails
 
-A density is defined at a scale: a density without a $Q^2$ is not a density. Each flavour's $q_f(x)dx$ is the number of quarks of that flavour carrying fraction between $x$ and $x+dx$; the densities are not predicted but parameterised at a low scale — typically $x^a(1-x)^b(1+c\sqrt{x})$ with a normalisation — fitted to several thousand data points, then evolved.
+A density is defined at a scale: a density without a $Q^2$ is not a density. Each flavour's $q_f(x)dx$ is the number of quarks of that flavour carrying fraction between $x$ and $x+dx$; the densities are not predicted but parameterised at a low scale — typically $x^a(1-x)^b(1+\sqrt{x})$ with a normalisation — fitted to several thousand data points, then evolved.
 
 The valence distributions peak around $x\approx0.15$ at $Q^2$ of a few times $6.663\times10^{-59}$, falling at $x\to1$ because a single quark cannot carry all the momentum without the others being absent, and at $x\to0$ for its own reason.
 

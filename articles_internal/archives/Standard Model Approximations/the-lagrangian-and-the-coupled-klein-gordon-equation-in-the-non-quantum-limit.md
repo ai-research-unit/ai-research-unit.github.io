@@ -14,20 +14,20 @@ The coupling survives the truncation entire, and that is this article's point. T
 
 The quadratic piece is not optional, and the parent says why. It is the piece that makes the action bounded below — the quadratic term in the spatial bracket is positive for every $\vec A$ — and it is the piece that makes the action invariant under a local phase translation. A truncation that dropped it would destroy both properties, which is the variational form of the statement that the coupling is not a perturbation.
 
-What the article establishes, in five sentences. The parent's central action has four blocks: the covariant phase bracket of order zero, the scale's kinetic term of order two, and the mass term of order zero, with the interaction distributed inside the first two of them. The single deletion removes the scale's kinetic term, which is a Lorentz scalar, so the truncated action is covariant. Varying the scale gives the mechanical mass shell as an algebraic constraint and varying the phase gives the covariant transport equation, unchanged term for term. The truncated action is $\varrho^{2}\left[\left(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}}/c\right)^{2}-\lvert\vec\pi\rvert^{2}-\nu_m^{2}\right]$, degenerate in the scale, and its content is charged relativistic dust.
+What the article establishes, in five sentences. The parent's central action has four blocks: the covariant phase bracket of order zero, the scale's kinetic term of order two, and the mass term of order zero, with the interaction distributed inside the first two of them. The single deletion removes the scale's kinetic term, which is a Lorentz scalar, so the truncated action is covariant. Varying the scale gives the mechanical mass shell as an algebraic constraint and varying the phase gives the covariant transport equation, unchanged term for term. The truncated action is $\varrho^{2}\left[\left(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}}\right)^{2}-\lvert\vec\pi\rvert^{2}-\nu_m^{2}\right]$, degenerate in the scale, and its content is charged relativistic dust.
 
 What is not new. The covariant Madelung action, the interaction's two pieces, the boundedness argument and the Lagrange-multiplier form of the mass shell are all standard. Added here: the ordering of the parent's blocks with the interaction inside them, the statement that neither interaction piece is deleted because neither carries a scale derivative, and the reading of the truncated action as charged dust with the mechanical shell as its Hamiltonian.
 
 The restriction is the parent's. The central field is $\theta_{\mathrm{rpd}}=0$ with the rotor a sign, and the class is invariant only under a central Hamiltonian. The limit is defined there, as in the other families.
 
-The signs. The parent writes the coupling as $ϙ$ with $ϙ=-q$; its temporal bracket is $\partial_{r'_{t}}\theta_{\mathrm{pha}}-2\pi ϙa'_{t}$ and its spatial bracket is $\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A$. Every display here uses $q$, the electric charge, $\vec\pi=\vec\nabla_\Phi S-q\vec A$ and $\mathcal E=E-q\omicron_{\mathrm{pot}}$ with $E=-c\,\partial_{r'_{t}}S$, so the temporal bracket is $-\mathcal E/c$ and the free article's convention $\mathcal E=E-q\omicron_{\mathrm{pot}}$ is the one kept.
+The signs. The parent writes the coupling as $ϙ$ with $ϙ=-q$; its temporal bracket is $\partial_{r'_{t}}\theta_{\mathrm{pha}}-2\pi ϙa'_{t}$ and its spatial bracket is $\vec\nabla_\Phi\theta_{\mathrm{pha}}+2\pi ϙ\vec A$. Every display here uses $q$, the electric charge, $\vec\pi=\vec\nabla_\Phi S-q\vec A$ and $\mathcal E=E-q\omicron_{\mathrm{pot}}$ with $E=-\,\partial_{r'_{t}}S$, so the temporal bracket is $-\mathcal E$ and the free article's convention $\mathcal E=E-q\omicron_{\mathrm{pot}}$ is the one kept.
 ## Conventions
-The conventions are restated here so that every sign below is checkable from this page alone. Those of the coupled variational polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$; $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_{t}+\vec A$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\nu_m=mc$; $\epsilon=1/(\pi_{\Phi}L)$ with $\pi_{\Phi}=2\pi \lvert\vec\pi\rvert$.
+The conventions are restated here so that every sign below is checkable from this page alone. Those of the coupled variational polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$; $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_{t}+\vec A$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\nu_m=m$; $\epsilon=1/(\pi_{\Phi}L)$ with $\pi_{\Phi}=2\pi \lvert\vec\pi\rvert$.
 ## The Action in the Non-Quantum Limit: The Blocks
 The parent's action for the central field.
 
 $$
-S_{\mathrm{cpl}}=\int\mathrm{d}^{4}x\;\Bigl\{\varrho^{2}\Bigl[\Bigl(\partial_{r'_{t}}\theta_{\mathrm{pha}}+q\frac{\omicron_{\mathrm{pot}}}{c}\Bigr)^{2}-\Bigl\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}-q\vec A\Bigr\rvert^{2}\Bigr]
+S_{\mathrm{cpl}}=\int\mathrm{d}^{4}x\;\Bigl\{\varrho^{2}\Bigl[\Bigl(\partial_{r'_{t}}\theta_{\mathrm{pha}}+q\omicron_{\mathrm{pot}} \Bigr)^{2}-\Bigl\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}-q\vec A\Bigr\rvert^{2}\Bigr]
 +\bigl(\partial_{r'_{t}}\varrho\bigr)^{2}-\lvert\vec\nabla_\Phi \varrho\rvert^{2}-4\pi^{2}\nu_m^{2}\varrho^{2}\Bigr\},
 $$
 
@@ -37,7 +37,7 @@ The blocks and their orders.
 
 | block | what it carries | order in $\epsilon$ |
 |---|---|---|
-| $\varrho^{2}\bigl(\partial_{r'_{t}}\theta_{\mathrm{pha}}+2\pi q\frac{\omicron_{\mathrm{pot}}}{c}\bigr)^{2}$ | scale squared, two derivatives of the phase | $0$ |
+| $\varrho^{2}\bigl(\partial_{r'_{t}}\theta_{\mathrm{pha}}+2\pi q\omicron_{\mathrm{pot}} \bigr)^{2}$ | scale squared, two derivatives of the phase | $0$ |
 | $-\varrho^{2}\bigl\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}-2\pi q\vec A\bigr\rvert^{2}$ | scale squared, two derivatives of the phase | $0$ |
 | $(\partial_{r'_{t}}\varrho)^{2}-\lvert\vec\nabla_\Phi \varrho\rvert^{2}$ | two derivatives of the scale | $2$ |
 | $-\nu_m^{2}\varrho^{2}$ | scale squared, no derivative | $0$ |
@@ -48,8 +48,8 @@ The interaction's two pieces, and both are order zero.
 
 $$
 \varrho^{2}\Bigl(\partial_{r'_{t}}\theta_{\mathrm{pha}}\Bigr)^{2}-\varrho^{2}\lvert\vec\nabla_\Phi\theta_{\mathrm{pha}}\rvert^{2}
-+2\pi 2q\varrho^{2}\Bigl(\partial_{r'_{t}}\theta_{\mathrm{pha}}\frac{\omicron_{\mathrm{pot}}}{c}+\vec\nabla_\Phi\theta_{\mathrm{pha}}\cdot\vec A\Bigr)
-+\frac{(2\pi)^{2} q^{2}\varrho^{2}}{h^{2}}\Bigl(\Bigl(\frac{\omicron_{\mathrm{pot}}}{c}\Bigr)^{2}-\lvert\vec A\rvert^{2}\Bigr).
++2\pi 2q\varrho^{2}\Bigl(\partial_{r'_{t}}\theta_{\mathrm{pha}}\omicron_{\mathrm{pot}} +\vec\nabla_\Phi\theta_{\mathrm{pha}}\cdot\vec A\Bigr)
++\frac{(2\pi)^{2} q^{2}\varrho^{2}}{h^{2}}\Bigl(\Bigl(\omicron_{\mathrm{pot}} \Bigr)^{2}-\lvert\vec A\rvert^{2}\Bigr).
 $$
 
 The first interaction piece is the current times the potential and the second is the potential squared. The parent states both, and the second is the one a "current times potential" presentation omits. Both are order zero, so both are leading, so neither is a correction.
@@ -59,10 +59,10 @@ Why the quadratic piece cannot be dropped, in the parent's two reasons. It makes
 Delete the scale's block.
 
 $$
-S_{\mathrm{cl}}=\int\mathrm{d}^{4}x\;\varrho^{2}\Bigl[\Bigl(\partial_{r'_{t}}S+\frac{q\omicron_{\mathrm{pot}}}{c}\Bigr)^{2}-\lvert\vec\pi\rvert^{2}-m^{2}c^{2}\Bigr]
+S_{\mathrm{cl}}=\int\mathrm{d}^{4}x\;\varrho^{2}\Bigl[\Bigl(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}} \Bigr)^{2}-\lvert\vec\pi\rvert^{2}-m^{2}\Bigr]
 $$
 
-with $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ and $m^{2}c^{2}=h^{2}\nu_m^{2}$; the bracket's first factor is $-\mathcal E/c$.
+with $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ and $m^{2}=h^{2}\nu_m^{2}$; the bracket's first factor is $-\mathcal E$.
 
 The action is degenerate in the scale. No term carries a derivative of $\varrho$, so the scale's variation is algebraic and its momentum vanishes. The scale is a Lagrange multiplier of one constraint, and the constraint is the mechanical mass shell.
 
@@ -100,13 +100,13 @@ What does not survive. The amplitude's dynamics near a node, and any configurati
 The scale's variation.
 
 $$
-2\varrho\Bigl[\Bigl(\partial_{r'_{t}}S+\frac{q\omicron_{\mathrm{pot}}}{c}\Bigr)^{2}-\lvert\vec\pi\rvert^{2}-m^{2}c^{2}\Bigr]=0 ,
+2\varrho\Bigl[\Bigl(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}} \Bigr)^{2}-\lvert\vec\pi\rvert^{2}-m^{2}\Bigr]=0 ,
 $$
 
-that is, away from the node and with $\mathcal E/c=-\left(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}}/c\right)$,
+that is, away from the node and with $\mathcal E=-\left(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}}\right)$,
 
 $$
-\boxed{\ \frac{\mathcal E^{2}}{c^{2}}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}\ }
+\boxed{\ \mathcal E^{2} -\lvert\vec\pi\rvert^{2}=m^{2}\ }
 $$
 
 which is the mechanical mass shell of the equation-route companion.
@@ -114,14 +114,14 @@ which is the mechanical mass shell of the equation-route companion.
 With the block kept the same variation carries the quantum potential.
 
 $$
-2\varrho\Bigl[\Bigl(\partial_{r'_{t}}S+\frac{q\omicron_{\mathrm{pot}}}{c}\Bigr)^{2}-\lvert\vec\pi\rvert^{2}-m^{2}c^{2}\Bigr]-2\Box_\Phi \varrho=0 ,
+2\varrho\Bigl[\Bigl(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}} \Bigr)^{2}-\lvert\vec\pi\rvert^{2}-m^{2}\Bigr]-2\Box_\Phi \varrho=0 ,
 $$
 
-which divided by $2\varrho$ is $\mathcal E^{2}/c^{2}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}+\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ — the parent's amplitude equation with the quantum potential on the right. **The two differ by the deleted block and by nothing else.**
+which divided by $2\varrho$ is $\mathcal E^{2}-\lvert\vec\pi\rvert^{2}=m^{2}+\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ — the parent's amplitude equation with the quantum potential on the right. **The two differ by the deleted block and by nothing else.**
 
 The constraint is the truncated theory's Hamiltonian. A degenerate Lagrangian of this shape has no momentum conjugate to the scale, and the Legendre transform returns the mechanical shell as the only constraint. **The limit has converted the scale from a dynamical field into the carrier of one constraint**, which is what "the density becomes auxiliary" means in covariant language.
 ## The Constraints the Action Imposes: Local Invariance and the Deletion
-The invariants. The truncated action is built from two combinations, $\left(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}}/c\right)$ and $\vec\nabla_\Phi S-q\vec A$, and both are unchanged under the local phase translation with the potential's shift. The action is invariant term for term, the quadratic piece supplying the compensation for the potential's square.
+The invariants. The truncated action is built from two combinations, $\left(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}}\right)$ and $\vec\nabla_\Phi S-q\vec A$, and both are unchanged under the local phase translation with the potential's shift. The action is invariant term for term, the quadratic piece supplying the compensation for the potential's square.
 
 The deletion commutes with the transformation, and the reason is structural. The deleted block is built from the scale, the scale is inert under the symmetry group, and an invariant object removed from an invariant action leaves an invariant action. No computation is needed and none was done: the statement is a consequence of the block's content.
 
@@ -130,7 +130,7 @@ Why this matters for the limit's meaning. The non-quantum limit is supposed to b
 The phase's variation.
 
 $$
-\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec\pi\bigr)+\frac{\partial}{\partial r'_{t}}\Bigl(\rho_{\mathrm{num}}\frac{\mathcal E}{c}\Bigr)=0 ,
+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec\pi\bigr)+\frac{\partial}{\partial r'_{t}}\Bigl(\rho_{\mathrm{num}}\mathcal E \Bigr)=0 ,
 $$
 
 the covariant transport equation, with the mechanical momentum in the spatial divergence and the mechanical energy in the temporal one.
@@ -161,7 +161,7 @@ Three things, and the second is the coupling's.
 
 What it does not add.
 
-*The second parameter.* $\delta$ is invisible to a term count, because both the scale's block and the phase's carry two derivatives. The one-particle condition must come from the discarded term's size against $m^{2}c^{2}$.
+*The second parameter.* $\delta$ is invisible to a term count, because both the scale's block and the phase's carry two derivatives. The one-particle condition must come from the discarded term's size against $m^{2}$.
 
 *The slow-connection hypothesis.* The truncated action's leading bracket contains $\vec A$, so a potential varying as fast as the phase makes the bracket vary as fast as the scale. The action cannot state that condition, because it is a statement about the field and not about a term.
 
@@ -171,7 +171,7 @@ The parent's coupled central action has four blocks: the covariant phase bracket
 
 The limit is the deletion of that block, and the block is a Lorentz scalar with no phase and no potential, so the deletion commutes with boosts and with local transformations. **The truncated action is covariant and invariant because the deleted object was.**
 
-Varying the scale gives the mechanical mass shell as an algebraic constraint and varying the phase gives the covariant transport equation, unchanged term for term. The truncated action is $\varrho^{2}\left[\left(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}}/c\right)^{2}-\lvert\vec\pi\rvert^{2}-m^{2}c^{2}\right]$, degenerate in the scale, and its content is charged relativistic dust with the mechanical shell as its Hamiltonian.
+Varying the scale gives the mechanical mass shell as an algebraic constraint and varying the phase gives the covariant transport equation, unchanged term for term. The truncated action is $\varrho^{2}\left[\left(\partial_{r'_{t}}S+q\omicron_{\mathrm{pot}}\right)^{2}-\lvert\vec\pi\rvert^{2}-m^{2}\right]$, degenerate in the scale, and its content is charged relativistic dust with the mechanical shell as its Hamiltonian.
 
 The coupling survives entire: both interaction pieces are order zero, the quadratic one is required by boundedness and by local invariance, and the truncation deletes none of the interaction. The variational route's blind spots are the second parameter and the slow-connection hypothesis, neither of which a term count can see.
 ## Summary of Notation
@@ -179,14 +179,14 @@ The coupling survives entire: both interaction pieces are order zero, the quadra
 |---|---|
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ | The parent's polar word on the central class |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | The scale; the proper density |
-| $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, $E=-c\,\partial_{r'_{t}}S$ | The action; the canonical energy |
-| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_{t}+\vec A$ | The connection |
+| $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, $E=-\,\partial_{r'_{t}}S$ | The action; the canonical energy |
+| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_{t}+\vec A$ | The connection |
 | $q$; the parent's $ϙ=-q$ | The electric charge; the parent's coupling |
 | $\vec\pi=\vec\nabla_\Phi S-q\vec A$ | Mechanical momentum |
-| $\mathcal E=E-q\omicron_{\mathrm{pot}}$ | Mechanical energy; $-\mathcal E/c$ is the temporal bracket |
+| $\mathcal E=E-q\omicron_{\mathrm{pot}}$ | Mechanical energy; $-\mathcal E$ is the temporal bracket |
 | $S_{\mathrm{cpl}}$, $S_{\mathrm{cl}}$ | The parent's action; the truncated charged-dust action |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ | The d'Alembertian of the material sector |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 | $\epsilon=1/(\pi_{\Phi}L)$ | The parameter; one power per derivative of the scale |
 ## Further Reading
 - [The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables](the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), the parent: the covariant logarithmic derivative, the central action, and the interaction's two pieces.
@@ -200,7 +200,7 @@ Both Euler–Lagrange systems were computed, with the block and without it.
 | variation | full action | truncated action |
 |---|---|---|
 | with respect to $\varrho$ | mechanical shell with $+\frac{1}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ | mechanical shell alone |
-| with respect to $\theta_{\mathrm{pha}}$ | $\vec\nabla_\Phi\cdot(\rho\vec\pi)+\partial_{r'_{t}}(\rho\mathcal E/c)=0$ | the same, identically |
+| with respect to $\theta_{\mathrm{pha}}$ | $\vec\nabla_\Phi\cdot(\rho\vec\pi)+\partial_{r'_{t}}(\rho\mathcal E)=0$ | the same, identically |
 
 The second row was compared symbolically and is equal as written. The deleted block carries no phase.
 

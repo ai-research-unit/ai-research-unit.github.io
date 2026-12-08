@@ -40,7 +40,7 @@ $$
 \qquad
 \tilde\Upsilon_\Phi=2\pi i\nu_t'e_t+2\pi\vec\nu_\Phi ,
 \qquad
-2\pi\nu_t'=\frac{\omega}{c}.
+2\pi\nu_t'=\omega .
 $$
 
 The temporal slot carries the sign and the sign is the sibling's. The coordinate is $R_t=ir_t'$, so the temporal derivative is $\partial/\partial R_t=-i\partial/\partial r_t'$, and the temporal slot of the symbol is $+ik_t'$ because the plane wave's phase carries $-\nu_t'r_t'$.
@@ -48,7 +48,7 @@ The temporal slot carries the sign and the sign is the sibling's. The coordinate
 The parent's action is quoted once and not re-derived. It is
 
 $$
-S=\frac{c}{4\pi}\int\mathrm{d}^{4}r\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr],
+S=\frac{1}{4\pi}\int\mathrm{d}^{4}r\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr],
 $$
 
 with
@@ -58,7 +58,7 @@ $$
 \qquad
 (\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=(\tilde\nabla_\Phi)^{\natural}+i\,ϙ\tilde A_\Phi^{\natural},
 \qquad
-\nu_m=mc,
+\nu_m=m,
 $$
 
 and with $\tilde A_\Phi\in\mathbb{B}_\Phi$ anti-Hermitian, which the parent writes as $\tilde A_\Phi^{*}=-\tilde A_\Phi$.
@@ -70,7 +70,7 @@ $\tilde\Upsilon_\Phi\in\mathbb{B}_\Phi$ and anti-Hermitian; $2\pi i\tilde\Upsilo
 The momentum-space action is the action at one wave number, and its licence is stated here. For a constant connection,
 
 $$
-S=\frac{c}{4\pi}\int\frac{\mathrm{d}^{4}k}{(2\pi)^{4}}\;\mathcal{Q}\bigl(\tilde\Xi_L,\tilde\Xi_R;\tilde\Upsilon_{\Phi,\mathrm{gco}}\bigr),
+S=\frac{1}{4\pi}\int\frac{\mathrm{d}^{4}k}{(2\pi)^{4}}\;\mathcal{Q}\bigl(\tilde\Xi_L,\tilde\Xi_R;\tilde\Upsilon_{\Phi,\mathrm{gco}}\bigr),
 \qquad
 \mathcal{Q}=\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\,2\pi i\tilde\Upsilon_{\Phi,\mathrm{gco}}^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\,2\pi i\tilde\Upsilon_{\Phi,\mathrm{gco}}\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr],
 $$
@@ -93,7 +93,7 @@ The parent's coupling separates into components because the coefficients are cen
 
 The $\natural$-square's centrality is a type statement and not a smallness statement. Every element's $\natural$-square is central, so the second variation collapses for any connection for which a symbol exists. What does not collapse is the curvature term, and the article's two statements are of different kinds: one is an identity of the algebra, the other is the absence of an identity.
 
-The momentum-space measure's constant is the transform's convention and the action's overall constant is the parent's $\frac{c}{4\pi}$. No display above depends on either and no normalisation is claimed.
+The momentum-space measure's constant is the transform's convention and the action's overall constant is the parent's $\frac{1}{4\pi}$. No display above depends on either and no normalisation is claimed.
 
 The two parts remain elements of $\mathbb{B}$, the pair remains a pair of equations on elements, and the centrality of $N$ is a statement about one element's $\natural$-square. No sector flip occurs at any step, and the sector talk of §*Conventions* is talk about coefficients.
 
@@ -380,7 +380,7 @@ On the shell the mode form vanishes — $3.6\times10^{-15}$ against $-32.554945$
 | --- | --- |
 | $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi$ | The parent's covariant derivative |
 | $ϙ$ | The charge |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 | $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The symbol of the gradient; temporal slot $+ik_t'$ |
 | $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$ | The shifted element; its symbol is $2\pi i\tilde\Upsilon_{\Phi,\mathrm{gco}}$ |
 | $\tilde P'_\Phi=h\,\tilde\Upsilon_{\Phi,\mathrm{gco}}$ | The kinetic four-momentum |

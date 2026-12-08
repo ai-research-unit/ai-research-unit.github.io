@@ -1,4 +1,4 @@
-# __Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$__
+# __Classical Non-Relativistic: $h\to0$ First, Then $v\to0$__
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -7,15 +7,15 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## Introduction
 
-**The claim.** Move two coordinates, and move them in this order: $h\to0$ first, then $v/c\to0$. The result is Newtonian mechanics with a spin, and the spin–orbit coupling that appears has a coefficient of one half of the value a naive substitution gives. That half is the Thomas factor, and it exists in this order because the spin was still relativistic when the frame started to be non-relativistic.
+**The claim.** Move two coordinates, and move them in this order: $h\to0$ first, then $v\to0$. The result is Newtonian mechanics with a spin, and the spin–orbit coupling that appears has a coefficient of one half of the value a naive substitution gives. That half is the Thomas factor, and it exists in this order because the spin was still relativistic when the frame started to be non-relativistic.
 
 **The answer.**
 
 $$
-\boxed{\;h\to0\ \text{then}\ v/c\to0:\qquad H=\frac{p^2}{2m}+V+\underbrace{\frac{1}{2m^2c^2}\frac{1}{r}\frac{dV}{dr}\,\mathbf L\cdot\mathbf S}_{\text{one half of the naive coefficient}}+\cdots\;}
+\boxed{\;h\to0\ \text{then}\ v\to0:\qquad H=\frac{p^2}{2m}+V+\underbrace{\frac{1}{2m^{2}}\frac{1}{r}\frac{dV}{dr}\,\mathbf L\cdot\mathbf S}_{\text{one half of the naive coefficient}}+\cdots\;}
 $$
 
-Why the order is the content. The reversed order — $v/c\to0$ first, then $h\to0$ — gives a Galilean spin that does not precess and a spin–orbit coefficient with no factor of one half in it. Both orders are legitimate limits of the same Lagrangian; they are limits of different sequences, and the difference between them is a physical term rather than a remainder. [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) calls this the section's exact demonstration, and this article is where it is worked.
+Why the order is the content. The reversed order — $v\to0$ first, then $h\to0$ — gives a Galilean spin that does not precess and a spin–orbit coefficient with no factor of one half in it. Both orders are legitimate limits of the same Lagrangian; they are limits of different sequences, and the difference between them is a physical term rather than a remainder. [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) calls this the section's exact demonstration, and this article is where it is worked.
 
 ## The Lagrangian of the Corner
 
@@ -25,36 +25,36 @@ $$
 \bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi
 \;\xrightarrow{\ h\to0\ }\;
 \bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi\Big|_{\text{tree}}
-\;\xrightarrow{\ v/c\to0\ }\;
-\tilde\Xi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi .
+\;\xrightarrow{\ v\to0\ }\;
+\tilde\Xi^\dagger\Bigl(\frac{\mathbf p^2}{2m}+V+\frac{1}{2m^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi .
 $$
 
 The corner's Lagrangian is the point-particle one, and the spin–orbit term is the whole content of the second arrow.
 
 $$
-L=\tfrac12m\mathbf v^2-V(r)+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S+\mathcal O\!\left(\frac{v^4}{c^4}\right)
+L=\tfrac12m\mathbf v^2-V(r)+\frac{1}{2m^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S+\mathcal O\!\left(v^4 \right)
 $$
 
 In field language the same expression is a Pauli density, and the gauge sector has shrunk to the Coulomb field.
 
 $$
-\mathcal L_{\mathrm{corner}}=\tilde\Xi^\dagger\Bigl(i\partial_0+\frac{\nabla^2}{2m}-V(r)+\frac{1}{2m^2c^2}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi-\tfrac12(\nabla A_0)^2
+\mathcal L_{\mathrm{corner}}=\tilde\Xi^\dagger\Bigl(i\partial_0+\frac{\nabla^2}{2m}-V(r)+\frac{1}{2m^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi-\tfrac12(\nabla A_0)^2
 $$
 
-What is deleted is the lower Dirac component, the magnetic field's radiation, and every $\mathcal O(v^4/c^4)$ term. What is kept is one component, one scalar potential, and the $1/2$ in the spin–orbit coefficient — and that $1/2$ is the Thomas half, which is the reason this corner exists as a separate case: read the other way round, the coefficient comes out twice too large and the half has to be inserted by hand.
+What is deleted is the lower Dirac component, the magnetic field's radiation, and every $\mathcal O(v^4)$ term. What is kept is one component, one scalar potential, and the $1/2$ in the spin–orbit coefficient — and that $1/2$ is the Thomas half, which is the reason this corner exists as a separate case: read the other way round, the coefficient comes out twice too large and the half has to be inserted by hand.
 
 ## The Arrow
 
 Step one: $h\to0$, which was [the previous article](classical-relativity-the-corner-with-no-quanta.html). The fermion is a classical spinning particle: a trajectory $x_\mu(\tau)$, a four-velocity $u_\mu$, a spin four-vector $s_\mu$ with $s\cdot u=0$, and the BMT equation for the precession. The gauge fields are classical, and the scalar is a classical background. Nothing quantum remains, and in particular the spin is a *vector* and not an operator.
 
-**Step two: $v/c\to0$.** Expand the BMT equation in powers of $v/c$, keeping the leading correction. The precession rate splits into two pieces with different origins:
+**Step two: $v\to0$.** Expand the BMT equation in powers of $v$, keeping the leading correction. The precession rate splits into two pieces with different origins:
 
 | Piece | Origin | Size |
 |---|---|---|
-| Larmor precession | the magnetic field in the particle's rest frame | $\mathcal{O}(v/c)$ |
-| Thomas precession | the rotation of the comoving frame, i.e. the Wigner rotation | $\mathcal{O}(v^2/c^2)$, opposite sign |
+| Larmor precession | the magnetic field in the particle's rest frame | $\mathcal{O}(v)$ |
+| Thomas precession | the rotation of the comoving frame, i.e. the Wigner rotation | $\mathcal{O}(v^2)$, opposite sign |
 
-The sum is the spin–orbit term with the factor one half. For a central potential the two contributions give $\boldsymbol\omega_{\mathrm L}=\tfrac{1}{2m^2c^2}\frac{1}{r}\frac{dV}{dr}\mathbf L$ and $\boldsymbol\omega_{\mathrm T}=-\tfrac{1}{2}\boldsymbol\omega_{\mathrm L}$, so the net coefficient is one half of the Larmor value. In the atom this is the spin–orbit coupling, and in a storage ring it is the dominant precession of a stored polarised beam.
+The sum is the spin–orbit term with the factor one half. For a central potential the two contributions give $\boldsymbol\omega_{\mathrm L}=\tfrac{1}{2m^{2}}\frac{1}{r}\frac{dV}{dr}\mathbf L$ and $\boldsymbol\omega_{\mathrm T}=-\tfrac{1}{2}\boldsymbol\omega_{\mathrm L}$, so the net coefficient is one half of the Larmor value. In the atom this is the spin–orbit coupling, and in a storage ring it is the dominant precession of a stored polarised beam.
 
 Where a naive calculation goes wrong. A scalar's orbital angular momentum in a central field precesses at the Larmor rate, and the temptation is to treat the spin as a small vector carried along by that precession. The temptation omits the fact that the frame in which the spin is defined is itself rotating as the particle turns, and that rotation is the Thomas term. A calculation that starts from a Galilean spin has no frame to rotate and gets the coefficient wrong by a factor of two, which is the size of the effect being computed.
 
@@ -64,7 +64,7 @@ The expansion is shared; what differs is whether the phase is a variable or an o
 
 **Read as classical mechanics.** The result is a Kepler problem with a spin: the orbit is an ellipse, the spin precesses about the orbital angular momentum, and the precession rate contains the Thomas term. The observable is the polarisation of a stored beam, and [Thomas Precession as a Biquaternion Rotor Effect](../Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html) computes it in the corpus's variables.
 
-**Read as quantum mechanics.** Re-quantise the same expanded Hamiltonian and the result is the Pauli equation with its relativistic corrections: the spin–orbit term just derived, the Darwin term from the non-relativistic reduction of the Dirac equation, and the relativistic kinetic correction $-\mathbf p^4/8m^3c^2$. The three together give the fine structure of hydrogen, and [Exercise: The Non-Relativistic Limit and the Pauli Equation](../Relativistic%20Quantum%20Theory/exercise-the-non-relativistic-limit-and-the-pauli-equation.html) carries the algebra.
+**Read as quantum mechanics.** Re-quantise the same expanded Hamiltonian and the result is the Pauli equation with its relativistic corrections: the spin–orbit term just derived, the Darwin term from the non-relativistic reduction of the Dirac equation, and the relativistic kinetic correction $-\mathbf p^4/8m^31$. The three together give the fine structure of hydrogen, and [Exercise: The Non-Relativistic Limit and the Pauli Equation](../Relativistic%20Quantum%20Theory/exercise-the-non-relativistic-limit-and-the-pauli-equation.html) carries the algebra.
 
 The two readings agree because the half is kinematic. It comes from the Lorentz group and not from the quantisation, so it is the same number whether the spin is a classical vector or a Pauli matrix. That is why the factor is quoted as a property of the corner rather than of the representation.
 
@@ -96,15 +96,15 @@ Three coordinates contribute, and the largest is not the one being discussed.
 
 | Source | Size in hydrogen | Note |
 |---|---|---|
-| the non-relativistic expansion at $\mathcal{O}(v^2/c^2)$ | $5.3\times10^{-5}$ | the coordinate of this corner |
-| the next order, $\mathcal{O}(v^4/c^4)$ | $2.8\times10^{-9}$ | the first neglected term of the same series |
+| the non-relativistic expansion at $\mathcal{O}(v^2)$ | $5.3\times10^{-5}$ | the coordinate of this corner |
+| the next order, $\mathcal{O}(v^4)$ | $2.8\times10^{-9}$ | the first neglected term of the same series |
 | the loop, absent by construction | $1.2\times10^{-3}$ | larger than both, and not in the series |
 
 The table is the article's most important statement. A reader who takes this corner's fine structure as "hydrogen to $10^{-5}$" has quoted the smallest of the three numbers. The corner is a fine-structure calculation at $10^{-5}$ *of the fine structure*, and the loop correction it omits is a hundred times larger than the term it keeps beyond leading order.
 
 ## Checks
 
-1. The order. $h\to0$ first, then $v/c\to0$, stated explicitly.
+1. The order. $h\to0$ first, then $v\to0$, stated explicitly.
 2. The two precessions. Larmor and Thomas, opposite in sign, and the sum is one half the Larmor rate.
 3. The factor. One half, kinematic, from the Wigner rotation of the comoving frame.
 4. The naive error. A Galilean spin gives twice the measured coefficient.
@@ -117,7 +117,7 @@ The table is the article's most important statement. A reader who takes this cor
 
 ## Summary
 
-Moving $h$ and then $v/c$ gives a classical non-relativistic theory with a spin whose spin–orbit coupling is one half of the naive value. The half is the Thomas term, and it exists in this order because the spin was relativistic before the frame became non-relativistic; taking the velocity limit first destroys it.
+Moving $h$ and then $v$ gives a classical non-relativistic theory with a spin whose spin–orbit coupling is one half of the naive value. The half is the Thomas term, and it exists in this order because the spin was relativistic before the frame became non-relativistic; taking the velocity limit first destroys it.
 
 The corner reproduces the Bohr spectrum, the $j$-dependent fine structure, the measured precession rate, and the Kepler limit. It cannot produce the Lamb shift at any order, it has $g=2$ and therefore a fine structure off by a relative $\alpha/2\pi$, and it has only the leading hyperfine interaction.
 
@@ -136,7 +136,7 @@ Its error is $10^{-5}$ from the coordinate it moves, $10^{-9}$ from the next ord
 
 - [Non Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian](../../../articles_physics/non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into.html). The same corner carried into the rest of the physics, in the category's *Generalities*: the terminal corner, the three collapses, and $g=2$ derived as a ratio.
 - [Classical Relativity: The Corner with No Quanta](classical-relativity-the-corner-with-no-quanta.html). Step one of this arrow.
-- [Quantum Non-Relativistic: $v/c\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The other order, which keeps the loop.
+- [Quantum Non-Relativistic: $v\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The other order, which keeps the loop.
 - [Thomas Precession as a Biquaternion Rotor Effect](../Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html). The half, computed.
 - [Exercise: The Thomas Precession](../../../articles_physics/exercise-the-thomas-precession.html). The same result as an exercise.
 - [The Non-Relativistic Limit of Relativistic Mechanics](../../../articles_physics/the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form.html). The classical reading, in the corpus's variables.

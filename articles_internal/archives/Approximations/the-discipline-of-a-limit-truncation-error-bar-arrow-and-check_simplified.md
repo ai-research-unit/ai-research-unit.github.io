@@ -21,7 +21,7 @@ Why four and not one: an error bar alone says how wrong the answer might be but 
 
 | # | Requirement | What it forces | What its absence looks like |
 |---|---|---|---|
-| 1 | the truncation and its error | a number and a size, e.g. "to $\mathcal{O}(v^2/c^2)$, tree level, error $\approx10^{-5}$" | a limit quoted as exact, with the first neglected term larger than the effect discussed |
+| 1 | the truncation and its error | a number and a size, e.g. "to $\mathcal{O}(v^2)$, tree level, error $\approx10^{-5}$" | a limit quoted as exact, with the first neglected term larger than the effect discussed |
 | 2 | the arrow | an explicit derivation from the eight-line Lagrangian to the corner | a corner asserted as a separate theory, with no statement of what was dropped |
 | 3 | the known check | a result already established independently, reproduced | a formalism validated only against itself |
 | 4 | the named failure | the effect the corner cannot produce, stated | a corner presented as universal, and an unexplained discrepancy later |
@@ -32,9 +32,9 @@ The fourth is what distinguishes a systematic study from a collection of claims:
 
 The statement has a fixed form — "to $\mathcal{O}(x^n)$ in the coordinate $x$, with the other coordinates at the stated values, the error is the size of the first neglected term" — and nothing shorter is usable, because the reader cannot reconstruct which coordinate dominated.
 
-The worked example, in hydrogen: the electron's speed is $v=Z\alpha c$ (with $Z$ the nuclear charge and $\alpha$ the fine-structure constant), so the non-relativistic coordinate is $Z\alpha=7.3\times10^{-3}$ and its square is $5.3\times10^{-5}$, so a calculation kept to $\mathcal{O}(v^2/c^2)$ carries a relative error of order $10^{-5}$ from that coordinate alone, and the honest statement is "error $\approx10^{-5}$, dominated by the relativistic expansion".
+The worked example, in hydrogen: the electron's speed is $v=Z\alpha$ (with $Z$ the nuclear charge and $\alpha$ the fine-structure constant), so the non-relativistic coordinate is $Z\alpha=7.3\times10^{-3}$ and its square is $5.3\times10^{-5}$, so a calculation kept to $\mathcal{O}(v^2)$ carries a relative error of order $10^{-5}$ from that coordinate alone, and the honest statement is "error $\approx10^{-5}$, dominated by the relativistic expansion".
 
-Dominance and quadrature: errors from independent coordinates add in quadrature and errors from the same coordinate do not — a calculation at $\mathcal{O}(\alpha)$ and $\mathcal{O}(v^2/c^2)$ has two independent remainders, of order $2.3\times10^{-3}$ and $5.3\times10^{-5}$, whose sum in quadrature is $2.3\times10^{-3}$; the electroweak one dominates by a factor of forty, and quoting $10^{-5}$ as "the" error would be false. One coordinate can swamp another completely: a matching coefficient computed to $\mathcal{O}(p^2/\Lambda^2)$ but used at $p/\Lambda=1$ has no error bar at all, because the expansion has no small parameter where it is being used, and in that case the requirement is to say so and change corner rather than to quote a number.
+Dominance and quadrature: errors from independent coordinates add in quadrature and errors from the same coordinate do not — a calculation at $\mathcal{O}(\alpha)$ and $\mathcal{O}(v^2)$ has two independent remainders, of order $2.3\times10^{-3}$ and $5.3\times10^{-5}$, whose sum in quadrature is $2.3\times10^{-3}$; the electroweak one dominates by a factor of forty, and quoting $10^{-5}$ as "the" error would be false. One coordinate can swamp another completely: a matching coefficient computed to $\mathcal{O}(p^2/\Lambda^2)$ but used at $p/\Lambda=1$ has no error bar at all, because the expansion has no small parameter where it is being used, and in that case the requirement is to say so and change corner rather than to quote a number.
 
 ### 3. Requirement two: the arrow
 

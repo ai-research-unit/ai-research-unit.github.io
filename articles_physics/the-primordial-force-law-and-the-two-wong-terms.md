@@ -22,10 +22,10 @@ The second job is the differentiation, and it does not go the way the abelian ru
 The third job is the comparison with Wong, and it splits in two. Wong's equations are a force and a precession:
 
 $$
-m\frac{dv_{\mu}}{d\tau}=g\,\sum_{a}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}q_{a}v_{\nu},\qquad \frac{dq_{a}}{d\tau}=-g\,\sum_{b,c}f_{abc}\,\sum_{\mu}\varepsilon_{\mu}v_{\mu} A_{b,\mu}q_{c}.
+m\frac{dv_{\mu}}{d\tau}=g\,\sum_{a}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}q_{a}v_{\nu},\qquad \frac{dq_{a}}{d\tau}=-g\,\sum_{b,c}f_{ab}\,\sum_{\mu}\varepsilon_{\mu}v_{\mu} A_{b,\mu}q_{c}.
 $$
 
-The fluid has the first, as the commutator term, with the pair label as the charge. The fluid has the second in the fundamental representation and not the adjoint: the object carrying the pair's charge is the frame's column, and the frame is parallel-transported, so the charge's transport is the precession. The adjoint version exists too, on the vorticity, whose ordinary divergence fails by $-g_{4}f_{abc}A_{b,\imath}F_{c,\imath\jmath}$ — Wong's structure with the vorticity as the charge. Neither Wong equation lives on the densities, which are gauge-invariant eigenvalues and cannot precess — though they are not inert, because the diagonal sector carries a centrifugal force; the sector split is §*The Two Wong Terms*' central result.
+The fluid has the first, as the commutator term, with the pair label as the charge. The fluid has the second in the fundamental representation and not the adjoint: the object carrying the pair's charge is the frame's column, and the frame is parallel-transported, so the charge's transport is the precession. The adjoint version exists too, on the vorticity, whose ordinary divergence fails by $-g_{4}f_{ab}A_{b,\imath}F_{c,\imath\jmath}$ — Wong's structure with the vorticity as the charge. Neither Wong equation lives on the densities, which are gauge-invariant eigenvalues and cannot precess — though they are not inert, because the diagonal sector carries a centrifugal force; the sector split is §*The Two Wong Terms*' central result.
 
 What this article is not. It is not a derivation of Wong's equation from the primordial action, and it is not a claim that the primordial fluid *is* a test particle. Wong's equations are those of a point charge with a colour label moving in a background; the primordial fluid is the background. What is derived is the fluid's own pair-momentum balance, and the finding is how much of Wong's structure that balance contains, and where it stops.
 
@@ -219,10 +219,10 @@ Wong's equations, and the object they belong to.
 $$
 m\frac{dv_{\mu}}{d\tau}=g\,\sum_{a}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}q_{a}v_{\nu},
 \qquad
-\frac{dq_{a}}{d\tau}=-g\,\sum_{b,c}f_{abc}\,\sum_{\mu}\varepsilon_{\mu}v_{\mu} A_{b,\mu}q_{c},
+\frac{dq_{a}}{d\tau}=-g\,\sum_{b,c}f_{ab}\,\sum_{\mu}\varepsilon_{\mu}v_{\mu} A_{b,\mu}q_{c},
 $$
 
-in the convention where $F_{\mu\nu a}=\partial_{\mu}A_{\nu a}-\partial_{\nu}A_{\mu a}+gf_{abc}A_{\mu b}A_{\nu c}$ and the covariant derivative is $\partial_{\mu}-igA_{\mu}$. The relative sign of the two equations is convention-independent once $F$ and $D$ are fixed this way; the overall sign of the force is not, and the standard literature contains both, because some authors write $+gFqv$ with $F$ defined from $A$ with the opposite sign. **The corpus uses one convention throughout**, the one displayed here and in *The SU(4) Fluid Equations*, so no sign in this article has to be translated.
+in the convention where $F_{\mu\nu a}=\partial_{\mu}A_{\nu a}-\partial_{\nu}A_{\mu a}+gf_{ab}A_{\mu b}A_{\nu}$ and the covariant derivative is $\partial_{\mu}-igA_{\mu}$. The relative sign of the two equations is convention-independent once $F$ and $D$ are fixed this way; the overall sign of the force is not, and the standard literature contains both, because some authors write $+gFqv$ with $F$ defined from $A$ with the opposite sign. **The corpus uses one convention throughout**, the one displayed here and in *The SU(4) Fluid Equations*, so no sign in this article has to be translated.
 
 The first is a force with a curvature, a charge and a velocity; the second is the charge's precession, which is the statement that the charge is parallel-transported. Both are the equations of a *probe*: a point particle carrying a colour label through a background. The primordial fluid is not a probe, so the comparison has to be made object by object rather than by assertion.
 
@@ -231,8 +231,8 @@ The first is a force with a curvature, a charge and a velocity; the second is th
 | Wong's structure | the fluid's counterpart | where it lives | how close |
 | --- | --- | --- | --- |
 | $\sum_{a}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}q_{a}v_{\nu}$: curvature × charge × velocity | the antisymmetrized $\widehat{D_{[\jmath}D_{\imath]}\Xi}$, with the pair label as the charge | the pair's momentum balance | same shape, four differences — the deepest being that the object acted on is a matrix |
-| $\dot q_{a}=-gf_{abc}\sum_{b,c}f_{abc}\sum_{\mu}\varepsilon_{\mu}v_{\mu} A_{b,\mu}q_{c}$: precession of an adjoint charge | the frame's parallel transport, $D_{\imath}U_{\mathrm{frm}}$: the pair label rides the frame's column | the frame, fundamental ($\mathbf{4}$) | same structure, different representation |
-| the same precession, adjoint-valued | $-g_{4}f_{abc}A_{b,\imath}F_{c,\imath\jmath}$: the vorticity's ordinary divergence fails by it | the vorticity, adjoint | the closest match: the same equation with the vorticity as the charge |
+| $\dot q_{a}=-gf_{ab}\sum_{b,c}f_{ab}\sum_{\mu}\varepsilon_{\mu}v_{\mu} A_{b,\mu}q_{c}$: precession of an adjoint charge | the frame's parallel transport, $D_{\imath}U_{\mathrm{frm}}$: the pair label rides the frame's column | the frame, fundamental ($\mathbf{4}$) | same structure, different representation |
+| the same precession, adjoint-valued | $-g_{4}f_{ab}A_{b,\imath}F_{c,\imath\jmath}$: the vorticity's ordinary divergence fails by it | the vorticity, adjoint | the closest match: the same equation with the vorticity as the charge |
 | a charge that precesses | nothing | the densities | absent: $\rho_{k}$ are eigenvalues, hence singlets |
 | the same operation as row 1 — a charge-contraction, here against the flow's modulus | $+2q_{kl}\sum_{\imath}\varepsilon_{\imath}\lvert\Omega_{\imath,kl}\rvert^{2}$, the centrifugal push a split pair feels | the densities, diagonal | force-shaped and still not Wong's: it *is* a pairing, but a self-pairing of $q_{kl}$ with $\lvert\Omega_{kl}\rvert^{2}$ — the closest object in the block to Wong's first equation, and a self-interaction |
 
@@ -254,7 +254,7 @@ The sector census, stated once, because three of this section's statements are t
 | --- | --- | --- | --- |
 | singlet | $\rho_{k}$ | $+2q_{kl}\sum_{\imath}\varepsilon_{\imath}\lvert\Omega_{\imath,kl}\rvert^{2}$ | centrifugal: a force, no transport, no precession |
 | fundamental | $U_{\mathrm{frm}}$, i.e. the pair label | $D_{\imath}U_{\mathrm{frm}}=\partial_{\imath}U_{\mathrm{frm}}-ig_{4}A_{\imath}U_{\mathrm{frm}}$ | precession: Wong's second equation, in the $\mathbf{4}$ |
-| adjoint | $A_{\imath}$, $F_{a,\imath\jmath}$ | $-g_{4}f_{abc}A_{b,\imath}F_{c,\imath\jmath}$ | precession again: the same structure on the vorticity |
+| adjoint | $A_{\imath}$, $F_{a,\imath\jmath}$ | $-g_{4}f_{ab}A_{b,\imath}F_{c,\imath\jmath}$ | precession again: the same structure on the vorticity |
 | eigenbasis | $\Pi_{\imath}$, $\Omega_{\jmath}$ | $-\bigl[\Omega_{\jmath},\Pi_{\imath}\bigr]$ | the fundamental and adjoint rows, seen from the frame the charge is diagonal in |
 
 So "the densities are inert" is half true, and the half that is false is the interesting half. They are inert **to the connection** — no linear term, no rotation — and they are **not** inert to the flow: the centrifugal term is what a stratified fluid does when its internal rotation is nonzero, and it is a genuine force on the diagonals. A reader who takes "eigenvalues are singlets, so nothing built from them can precess" as "the densities feel nothing" has read one row of the table and missed the fifth.
@@ -263,7 +263,7 @@ The adjoint version exists on the other object. The vorticity's equation in *The
 
 $$
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{a,\imath\jmath}
-=-\sum_{\imath}\varepsilon_{\imath}g_{4}f_{abc}A_{b,\imath}F_{c,\imath\jmath}+g_{4}j_{a,\jmath},
+=-\sum_{\imath}\varepsilon_{\imath}g_{4}f_{ab}A_{b,\imath}F_{c,\imath\jmath}+g_{4}j_{a,\jmath},
 $$
 
 and the middle term is Wong's precession with the vorticity as the charge: a sum over the adjoint index, the structure constants, the connection contracted with a summed direction, and the charged object to the right of the structure constants. So the block contains both of Wong's equations and neither of them on the densities — the force on the frame's curvature, the precession on the frame in the fundamental and on the vorticity in the adjoint.

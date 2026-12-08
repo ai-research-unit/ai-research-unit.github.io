@@ -33,7 +33,7 @@ The formalism is that of *The Lagrangian and Hamiltonian Mechanics*, and the act
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $\mathbb{B}_{C}$ is the centre; $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are the Hermitian and anti-Hermitian fixed subspaces; $^{*}$ is Hermitian conjugation and $^{\natural}$ quaternion conjugation; $\mathrm{Sc}$ is the coefficient of $e_t$. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout, as in the element-form companion: the quaternionic pairing gives $\mathrm{Sc}(A^{\natural}A)=\sum_{\imath} a_{\imath}^{2}$ for complex coefficients, which is not real, and it is not used. The d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r'{}^{2}_{t}$ with $r'_t=c\,t'$, the four-position is $\tilde R_\Phi=i r'_t e_t+\vec r$, and $\nu_m=mc$. The action is a functional of the eight parameters over four-dimensional space, and the material time is $r'_t=c\,t'$ throughout, so every temporal derivative below is a derivative in a length. Every symbol is defined where it first appears, and §*Summary of Notation* collects the letters with their domains.
+The conventions are restated here so that every sign below is checkable from this page alone. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $\mathbb{B}_{C}$ is the centre; $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are the Hermitian and anti-Hermitian fixed subspaces; $^{*}$ is Hermitian conjugation and $^{\natural}$ quaternion conjugation; $\mathrm{Sc}$ is the coefficient of $e_t$. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout, as in the element-form companion: the quaternionic pairing gives $\mathrm{Sc}(A^{\natural}A)=\sum_{\imath} a_{\imath}^{2}$ for complex coefficients, which is not real, and it is not used. The d'Alembertian is $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r'{}^{2}_{t}$ with $r'_t=t'$, the four-position is $\tilde R_\Phi=i r'_t e_t+\vec r$, and $\nu_m=m$. The action is a functional of the eight parameters over four-dimensional space, and the material time is $r'_t=t'$ throughout, so every temporal derivative below is a derivative in a length. Every symbol is defined where it first appears, and §*Summary of Notation* collects the letters with their domains.
 
 ## The Action in Polar Variables
 
@@ -167,7 +167,7 @@ which is what the spin-zero fluid article prints as its starting point. Both squ
 
 The type of the coefficient. Two coefficients, and both are fixed by the metric and not chosen. In the element form the type question is asked of the mass and of the operator. In the chart the kinetic term's coefficients are $\pm1$ times $\varrho^{2}$, read off the sign weights $\varepsilon_{\imath}$, so no coefficient there is free to be the wrong type. The mass enters as $-\nu_m^{2}\varrho^{2}$, with $\nu_m^{2}$ real, which is the parent's statement in the chart's variables.
 
-The selection rule. Declared, and argued once elsewhere. The rule needs a potential general enough to hold an inadmissible sector. The free scalar's potential is the mass term alone, so the rule is a statement about the potentials the parent's action admits at all, and the free Klein–Gordon momentum article is where it is argued, with the anti-Hermitian sector excluded by a complex frequency $\omega^{2}/c^{2}=4\pi^{2}\nu_{\Phi}^{2}+i\eta$. A chart cannot admit a potential the element form did not have.
+The selection rule. Declared, and argued once elsewhere. The rule needs a potential general enough to hold an inadmissible sector. The free scalar's potential is the mass term alone, so the rule is a statement about the potentials the parent's action admits at all, and the free Klein–Gordon momentum article is where it is argued, with the anti-Hermitian sector excluded by a complex frequency $\omega^{2}=4\pi^{2}\nu_{\Phi}^{2}+i\eta$. A chart cannot admit a potential the element form did not have.
 
 What reality does not buy. Reality in the chart is not reality of the frequency. Every density above is real, and the parent's example of a real action with a complex frequency is exactly the case this section leaves standing. What the chart adds is visibility: the two squares show that the kinetic term's reality is a statement about real fields, and it shows nothing about the sign of $\omega^{2}$.
 
@@ -192,12 +192,12 @@ which is the parent's transport equation. The two forms differ by the overall si
 $$
 \Box_\Phi \varrho+\varrho\bigl((\partial\theta_{\mathrm{pha}})^{2}-4\pi^{2}\nu_m^{2}\bigr)=0
 \qquad\Longleftrightarrow\qquad
-\Bigl(\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\Bigr)^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}c^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
+\Bigl(\frac{\partial S_{\tilde\Xi}}{\partial r'_t}\Bigr)^{2}-\lvert\nabla S_{\tilde\Xi}\rvert^{2}=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
 $$
 
-which is the parent's amplitude equation, that is, the mass shell with the quantum potential $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ on the right. The equivalence uses $h\,2\pi\nu_m=mc$ and multiplies by $\frac{1}{4\pi^{2}}$.
+which is the parent's amplitude equation, that is, the mass shell with the quantum potential $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ on the right. The equivalence uses $h\,2\pi\nu_m=m$ and multiplies by $\frac{1}{4\pi^{2}}$.
 
-The check is an identity. Varying $\varrho$ in the central action and integrating by parts gives $2\varrho$ times the bracket of the first display up to the overall factor $-\frac{1}{4\pi^{2}}$, and varying $\theta_{\mathrm{pha}}$ gives $2\varrho^{2}$ times the bracket of the second, with no boundary term for fields that vanish at the boundary. The two brackets are the two displays, so the Euler–Lagrange equations of the polar action are the parent's pair by construction, and the only input is $h\,2\pi\nu_m=mc$.
+The check is an identity. Varying $\varrho$ in the central action and integrating by parts gives $2\varrho$ times the bracket of the first display up to the overall factor $-\frac{1}{4\pi^{2}}$, and varying $\theta_{\mathrm{pha}}$ gives $2\varrho^{2}$ times the bracket of the second, with no boundary term for fields that vanish at the boundary. The two brackets are the two displays, so the Euler–Lagrange equations of the polar action are the parent's pair by construction, and the only input is $h\,2\pi\nu_m=m$.
 
 **Nothing else.** The variation of $\varepsilon$ is not an equation: the sign is a branch of the modulus and not a coordinate, as the parent's §*The half turn, and the modulus* states. The central field therefore has two equations for two functions, and they are the parent's.
 
@@ -315,20 +315,20 @@ j_{r'_t}=2\,\mathrm{Re}\,\mathrm{Sc}\big[i(\partial_{r'_t}\tilde\Xi)^{*}\tilde\X
 j_{\imath}=-2\varrho^{2}\,\partial_{r_k}\theta_{\mathrm{pha}},
 $$
 
-because $\mathcal{A}_{\imath}=\partial_{\imath}\ln \varrho+i\partial_{\imath}\theta_{\mathrm{pha}}$, so that $i\mathcal{A}_{\imath}^{*}$ has scalar part $\partial_{\imath}\theta_{\mathrm{pha}}$. The charge density is therefore the density times the phase rate, and the phase rate is minus the energy over $\frac{1}{2\pi} c$,
+because $\mathcal{A}_{\imath}=\partial_{\imath}\ln \varrho+i\partial_{\imath}\theta_{\mathrm{pha}}$, so that $i\mathcal{A}_{\imath}^{*}$ has scalar part $\partial_{\imath}\theta_{\mathrm{pha}}$. The charge density is therefore the density times the phase rate, and the phase rate is minus the energy over $\frac{1}{2\pi}$,
 
 $$
 j_{r'_t}=2\rho_{\mathrm{num}}\partial_{r'_t}S_{\tilde\Xi}
-=-\frac{2\pi 2\rho_{\mathrm{num}}E}{c}
-=-4\pi\nu_m\frac{\rho_{\mathrm{num}}E}{mc^{2}}
+=-2\pi 2\rho_{\mathrm{num}}E 
+=-4\pi\nu_m\frac{\rho_{\mathrm{num}}E}{m}
 =-4\pi\nu_m\,\rho_{\mathrm{chg}},
 \qquad
-\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}E}{mc^{2}},
+\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}E}{m},
 \qquad
-E=-c\,\frac{\partial S_{\tilde\Xi}}{\partial r'_t},
+E=-\,\frac{\partial S_{\tilde\Xi}}{\partial r'_t},
 $$
 
-which is the companion's $-2\nu_m\rho_{\mathrm{chg}}$ with the parent's $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(mc^{2})$ and $E$ the sheet's energy. The sign of the charge is the sign of $\partial_{r'_t}\theta_{\mathrm{pha}}$ and nothing else: the amplitude is positive and carries no sign, and the factor $2\rho_{\mathrm{num}}$ is positive.
+which is the companion's $-2\nu_m\rho_{\mathrm{chg}}$ with the parent's $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(m)$ and $E$ the sheet's energy. The sign of the charge is the sign of $\partial_{r'_t}\theta_{\mathrm{pha}}$ and nothing else: the amplitude is positive and carries no sign, and the factor $2\rho_{\mathrm{num}}$ is positive.
 
 Conservation is one of the two Euler–Lagrange equations. Taking the divergence,
 
@@ -404,7 +404,7 @@ For the general element the equivalence with the Klein–Gordon equation is exac
 | $\mathbb{B}_{C},\ \mathbb{B}_{\Psi},\ \mathbb{B}_{\Phi}$ | Centre, Hermitian subspace, anti-Hermitian subspace |
 | $^{*},\ ^{\natural}$ | Hermitian conjugation, quaternion conjugation |
 | $\mathrm{Sc}$ | Scalar part |
-| $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r'{}^{2}_{t}$ | d'Alembertian; $r'_t=c\,t'$ |
+| $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r'{}^{2}_{t}$ | d'Alembertian; $r'_t=t'$ |
 | $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The word |
 | $\varrho>0$ | Scale and amplitude; $\rho_{\mathrm{num}}=\varrho^{2}$ |
 | $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ | Phase angle; $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ |
@@ -418,10 +418,10 @@ For the general element the equivalence with the Klein–Gordon equation is exac
 | $\rho_{\mathrm{num}}=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ | The parent's density |
 | $g_{ab}(p)$ | Induced metric on the parameters |
 | $p_{a}$ | The eight parameters as coordinates |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $V$ | $\mathrm{Sc}(\tilde\Xi^{*}\tilde M\tilde\Xi)/\varrho^{2}$, real, a function of rapidity and axis |
 | $j_{r'_t},\ j_{\imath}$ | Charge current; $j_{r'_t}=2\rho_{\mathrm{num}}\partial_{r'_t}\theta_{\mathrm{pha}}$ |
-| $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(mc^{2})$ | Charge density; $j_{r'_t}=-4\pi\nu_m\rho_{\mathrm{chg}}$ |
+| $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(m)$ | Charge density; $j_{r'_t}=-4\pi\nu_m\rho_{\mathrm{chg}}$ |
 | $T_{00}$ | Energy density; four squares plus $\varrho^{2}V$ |
 | $Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | Quantum potential of the amplitude equation |
 

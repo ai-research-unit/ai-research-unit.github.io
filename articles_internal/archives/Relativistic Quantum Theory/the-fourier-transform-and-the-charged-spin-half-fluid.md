@@ -22,7 +22,7 @@ $$
 \qquad
 \tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
-\nu_m=mc.
+\nu_m=m.
 $$
 
 The word is $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$, $\theta_{\mathrm{rpd}}$ the rapidity, $\theta_{\mathrm{axr}}$ the rotor's angle, $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ the spin direction, and $\rho_{\mathrm{num}}=\varrho^{2}$. The symbol rule is the spin-half fluid Fourier companion's.
@@ -86,7 +86,7 @@ Nothing in either factor is quantised: the phase is a real number modulo $2\pi$ 
 
 ## Both Slots Are Translations, and the Force Is Inter-Mode
 
-The temporal slot shifts $\nu_t'$ by $\frac{2\pi ϙa_t'}{c}$ and the spatial slots shift $\vec\nu_\Phi$ by $2\pi ϙ\vec A$, and neither is a rotation, a dilation or a turn.
+The temporal slot shifts $\nu_t'$ by $2\pi ϙa_t' $ and the spatial slots shift $\vec\nu_\Phi$ by $2\pi ϙ\vec A$, and neither is a rotation, a dilation or a turn.
 
 A mode's label is constant, so a mode's velocity is constant, so a mode does not accelerate.
 
@@ -155,7 +155,7 @@ The vorticity is $ϙF/m$ and a constant connection has no curvature, so a mode i
 | $\tilde A_\Phi=i a_t'e_t+\vec A$ | The connection |
 | $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$ | The covariant label |
 | $\tilde\Upsilon_{\Phi,\mathrm{gco}}=i\nu_m\tilde U_{\Psi,\mathrm b}^{-2}$ | The label as the boost |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 | $\tilde w(\vec\nu_\Phi)$ | The carrier's element at a mode |
 | $\theta_{\mathrm{pwp}}=2\pi\nu_t'r_t'-2\pi\vec\nu_\Phi\cdot\vec r$ | The phase of a mode |
 | $\theta_{\mathrm{rpd}}$, $\theta_{\mathrm{axr}}$ | The rapidity and the rotor's angle |

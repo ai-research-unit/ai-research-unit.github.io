@@ -10,7 +10,7 @@
 $$
 \mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar{\tilde\Xi}_f\gamma_\mu\partial_\mu\tilde\Xi_f ,
 \qquad
-\tilde\Xi_f\in\{u,c,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\} .
+\tilde\Xi_f\in\{u,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\} .
 $$
 
 Why twelve and not nine. Nine species have a mass and three do not. All twelve propagate. A list that gives a field a coupling to a current and no free term is not a Lagrangian, and the count of kinetic pieces is the count of fields and not the count of masses.
@@ -31,7 +31,7 @@ $$
 
 | Species | Colour | Chirality | Piece |
 |---|---|---|---|
-| $u,c,t$ | $\mathbf3$ | $L$, $R$ | $i\bar q\gamma_\mu\partial_\mu q$, summed over colour and flavour |
+| $u,t$ | $\mathbf3$ | $L$, $R$ | $i\bar q\gamma_\mu\partial_\mu q$, summed over colour and flavour |
 | $d,s,b$ | $\mathbf3$ | $L$, $R$ | the same, with the down-type flavour sum |
 | $e,\mu,\tau$ | $\mathbf1$ | $L$, $R$ | $i\bar\ell\gamma_\mu\partial_\mu\ell$ |
 | $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $L$ only | $i\bar\nu_L\gamma_\mu\partial_\mu\nu_L$ |

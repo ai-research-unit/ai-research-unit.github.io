@@ -67,7 +67,7 @@ The referee asks for the Hermiticity of $D_t\Xi$ and the anti-Hermiticity of $[t
 
 ### 7. The "trace terms never rotate" example
 
-Optional illustration. The general argument is stated and correct; a worked $c\,\mathbb 1$ example adds no claim. **Declined.**
+Optional illustration. The general argument is stated and correct; a worked $\,\mathbb 1$ example adds no claim. **Declined.**
 
 ### 8. "cubic terms in the equation of motion" vs "cubic in the potential"
 

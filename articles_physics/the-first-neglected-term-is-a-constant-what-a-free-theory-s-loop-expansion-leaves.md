@@ -115,9 +115,9 @@ absolute value is not a prediction. What is finite is the difference between two
 parallel plates separated by $L$ the difference is
 
 $$
-\frac{E_{\mathrm{Casimir}}}{A}=-\frac{\pi c}{1440L^{3}},
+\frac{E_{\mathrm{Casimir}}}{A}=-\frac{\pi}{1440L^{3}},
 \qquad
-P=\frac{\pi c}{480L^{4}}.
+P=\frac{\pi}{480L^{4}}.
 $$
 
 At $L=2.468\times10^{28}$ the pressure is $1.76\times10^{-116}$. That number is the corner's only observable shadow, and it is a
@@ -222,9 +222,9 @@ something the layer never had.
 3. The mass shift. $\delta m^{2}\propto g^{2}\Lambda^{2}$ with $g=0$, so $\delta m^{2}=0$ and
    $\delta m^{2}/m^{2}=0$.
 4. The wave function. $Z=1+0$, so $\gamma=\tfrac12\mu\,\mathrm d\ln Z/\mathrm d\mu=0$.
-5. The Casimir pressure. $P=\pi c/(480L^{4})$; at $L=2.468\times10^{28}$,
+5. The Casimir pressure. $P=\pi/(480L^{4})$; at $L=2.468\times10^{28}$,
    $P=1.76\times10^{-116}$.
-6. The energy per area. $|E|/A=\pi c/(1440L^{3})=1.45\times10^{-88}$ at the same $L$,
+6. The energy per area. $|E|/A=\pi/(1440L^{3})=1.45\times10^{-88}$ at the same $L$,
    and the product $P\cdot L=4.35\times10^{-88}$ equals $3|E|/A$, as it must
    for a Casimir energy.
 

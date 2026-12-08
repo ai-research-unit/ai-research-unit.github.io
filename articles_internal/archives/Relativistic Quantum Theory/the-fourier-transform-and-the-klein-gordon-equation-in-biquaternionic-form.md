@@ -23,7 +23,7 @@ The companion's question is the spectrum, and it is not this article's. *The Lag
 
 The algebra and its units are those of *Algebra and Element Conventions*, the gradient, the d'Alembertian and the symbol rule those of *Operator and Calculus Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and Common Elements Conventions*. The kernel and its $i\epsilon$ prescription are those of *The Klein–Gordon Propagator and Its Green's Functions in Biquaternionic Form*; they are cited and not re-derived.
 
-The bookkeeping is quoted once. With $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$, $2\pi\nu_t'=\omega/c$, $\nu_m=mc$ and $r_t'=ct'$,
+The bookkeeping is quoted once. With $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$, $2\pi\nu_t'=\omega$, $\nu_m=m$ and $r_t'=t'$,
 
 $$
 \tilde\nabla_\Phi\longmapsto 2\pi i\tilde\Upsilon_\Phi,
@@ -63,7 +63,7 @@ so the two ranks differ by two and no product of two linear forms reaches four.
 
 This is the parent's anticommutation argument and not a rival to it. The parent shows that $B=-A$ and $A\vec e_{\imath}+\vec e_{\imath} A=0$ for all three units force $A=0$, and then the constant term $AB=-A^{2}$ cannot equal $-\nu_m^{2}$. The rank argument says the same thing in the language of the symbol: the composition of two first-order operators has the product of their symbols as its principal symbol, and a product of two central linear symbols is a product of two linear forms, hence of rank at most two. Neither argument is stronger; they are one fact seen from two sides, and the parent's is cited rather than repeated.
 
-The zero set says what a factorization would have to look like. The hyperboloid has two sheets, and the two sheets are the two frequency branches $\omega=\pm c\sqrt{4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_m^{2}}$. A factorization would cut the quadric into two *hyperplanes*, not into two sheets. The sheet count is not the factor count, and that distinction is the reason a second-order scalar equation can have two branches and still no square root.
+The zero set says what a factorization would have to look like. The hyperboloid has two sheets, and the two sheets are the two frequency branches $\omega=\pm \sqrt{4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_m^{2}}$. A factorization would cut the quadric into two *hyperplanes*, not into two sheets. The sheet count is not the factor count, and that distinction is the reason a second-order scalar equation can have two branches and still no square root.
 
 What the obstruction is not. It is not an obstruction to a first-order *system*. The parent's conjugate pair writes the equation as a first-order system in the field and its rate of change, and that system exists for every second-order equation. The obstruction is to a single first-order equation for a scalar amplitude, and the two statements are compatible because the system doubles the unknown.
 
@@ -152,7 +152,7 @@ The two parts of the coefficient then split the work: $\omega^{2}=(\vec\zeta-E)^
 
 | Symbol | Meaning |
 | --- | --- |
-| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wavevector; $2\pi\nu_t'=\omega/c$ |
+| $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wavevector; $2\pi\nu_t'=\omega$ |
 | $-\langle\tilde\Upsilon_\Phi\rangle_\natural-\nu_m^{2}$ | The scalar Klein–Gordon symbol; rank four |
 | $\operatorname{diag}(1,-1,-1,-1)$ | Its quadric matrix; the rank count |
 | $\vec F=-E-iH$ | The constant complex vector coefficient; $E$, $H$ real |

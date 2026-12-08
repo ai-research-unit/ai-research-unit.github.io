@@ -28,7 +28,7 @@ $$
 \qquad
 \pi_{\imath}=\nu_{\imath}-q A_{\imath} ,
 \qquad
-2\pi\nu_t'=\frac{\omega}{c} ,
+2\pi\nu_t'=\omega  ,
 \qquad
 k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}.
 $$
@@ -121,13 +121,13 @@ Because the determinant carries $\nu_m^{2}$ as a factor, the longitudinal mode's
 
 $\mathcal{F}$ is a square of a form linear in $\pi_t$ and $\mathcal{M}$ is independent of $\pi_t$; the resulting polynomial in $\omega$ is quadratic. So every value of the other variables corresponds to two frequencies, and the pair is the particle–antiparticle pair.
 
-The form depends on $\pi_t=f_{\mathrm{frq}}/c+\varkappa\omicron_{\mathrm{pot}}$ quadratically, so it is even under
+The form depends on $\pi_t=f_{\mathrm{frq}}+\varkappa\omicron_{\mathrm{pot}}$ quadratically, so it is even under
 
 $$
-\omega\longmapsto-\omega-2\pi 2\varkappa c\,\omicron_{\mathrm{pot}} ,
+\omega\longmapsto-\omega-2\pi 2\varkappa \,\omicron_{\mathrm{pot}} ,
 $$
 
-a reflection about $\omega=-2\pi \varkappa c\omicron_{\mathrm{pot}}$ rather than about zero. A constant scalar potential therefore moves the axis of the two-valued inversion, which is the frequency-space form of "a constant potential shifts every energy".
+a reflection about $\omega=-2\pi \varkappa \omicron_{\mathrm{pot}}$ rather than about zero. A constant scalar potential therefore moves the axis of the two-valued inversion, which is the frequency-space form of "a constant potential shifts every energy".
 
 A first-order theory's form is linear in the frequency and its inversion is single-valued; the Dirac variational companion's inversion is of that kind. The Proca form is degree two, so its inversion is degree two, and the article states the degree rather than the analogy.
 
@@ -250,7 +250,7 @@ The constraint is a determination: $[kA]=0$ gives $a_t'=2\pi\vec\nu_\Phi\cdot\ve
 
 The temporal coefficient is $\tfrac12(\lvert\vec\pi\rvert^{2}+\nu_m^{2})$, with no $\pi_t^{2}$: $1.065000000$ at $\pi_t=0.9,\,1.6,\,2.4$ while the first spatial coefficient moves from $0.060$ to $2.535$. The primary constraint survives the coupling, because $F_{0k}$ contains no $\partial_0A_0$, and the count is four minus one in both theories.
 
-The charge carries no mass and the energy carries $\nu_m^{2}$: the charge's symbol is $-i\pi_{\imath}$ times a bilinear and the mass is not in the operator; the trace is $3\pi^{2}-4\nu_m^{2}$, which is $-\nu_m^{2}$ on the shell. The form is quadratic in the frequency, so the Legendre inversion is two-valued, and with a connection the two roots are reflections about $\omega=-2\pi \varkappa c\omicron_{\mathrm{pot}}$ rather than about zero.
+The charge carries no mass and the energy carries $\nu_m^{2}$: the charge's symbol is $-i\pi_{\imath}$ times a bilinear and the mass is not in the operator; the trace is $3\pi^{2}-4\nu_m^{2}$, which is $-\nu_m^{2}$ on the shell. The form is quadratic in the frequency, so the Legendre inversion is two-valued, and with a connection the two roots are reflections about $\omega=-2\pi \varkappa \omicron_{\mathrm{pot}}$ rather than about zero.
 
 ## Summary of Notation
 
@@ -258,7 +258,7 @@ The charge carries no mass and the energy carries $\nu_m^{2}$: the charge's symb
 | --- | --- |
 | $\pi_{\imath}=\nu_{\imath}-q A_{\imath}$ | The shifted four-momentum |
 | $\varkappa$ | The coupling |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 | $[\,\pi A\,]=\pi_t a_t'+\vec\pi\cdot\vec a$ | The shifted Lorenz form of the amplitude |
 | $\mathcal{F}=\tfrac12[\,\pi A\,]^{2}$ | The field term at a mode; bilinear, picks up $e^{2i\alpha}$ |
 | $\mathcal{M}=\tfrac124\pi^{2}\nu_m^{2}A^{\dagger}A$ | The mass term at a mode; sesquilinear, invariant |
@@ -267,7 +267,7 @@ The charge carries no mass and the energy carries $\nu_m^{2}$: the charge's symb
 | $\tfrac12\nu_m^{2}(A\!\cdot\!A)$ | The longitudinal coefficient; magnitude $0.245000000$ at $2\pi\nu_m=0.7$ |
 | $\tfrac12(\lvert\vec\pi\rvert^{2}+\nu_m^{2})$ | The coefficient of $A_0^{2}$; no $\pi_t^{2}$ |
 | $3\pi^{2}-4\nu_m^{2}$ | The symbol's trace; $-\nu_m^{2}$ on the shell |
-| $\omega\mapsto-\omega-2\pi 2\varkappa c\omicron_{\mathrm{pot}}$ | The reflection the form is even under |
+| $\omega\mapsto-\omega-2\pi 2\varkappa \omicron_{\mathrm{pot}}$ | The reflection the form is even under |
 
 ## Further Reading
 

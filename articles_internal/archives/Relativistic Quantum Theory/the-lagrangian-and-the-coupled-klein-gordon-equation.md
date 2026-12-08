@@ -12,13 +12,13 @@ This article writes the action of the coupled Klein–Gordon theory and reads wh
 $$
 S\bigl[\tilde\Xi,\tilde\Xi^{*},\tilde A_\Phi\bigr]
 =\int\mathrm{d}^{4}x\;\Bigl\{
-\mathrm{Sc}\sum_{\imath}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\Bigr]
--4\pi^{2}\nu_m^{2}\,\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]
-+\tfrac{\epsilon}{2}\,\mathrm{Re}\,\mathrm{Sc}\bigl[\tilde F\tilde F\bigr]
+\mathrm{S}\sum_{\imath}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\Bigr]
+-4\pi^{2}\nu_m^{2}\,\mathrm{S}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]
++\tfrac{\epsilon}{2}\,\mathrm{Re}\,\mathrm{S}\bigl[\tilde F\tilde F\bigr]
 \Bigr\},
 $$
 
-with $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$, $\tilde F=c\,\mathrm{Vect}\big((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\big)$, and the sum over the four slots carrying the metric signs of the corpus's convention. The first two terms are the matter action; the third is the Maxwell article's field term. The coupling is not a separate term: it is inside the covariant derivative, and that placement is the article's first structural point.
+with $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$, $\tilde F=\,\mathrm{Vect}\big((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\big)$, and the sum over the four slots carrying the metric signs of the corpus's convention. The first two terms are the matter action; the third is the Maxwell article's field term. The coupling is not a separate term: it is inside the covariant derivative, and that placement is the article's first structural point.
 
 **Four results.**
 
@@ -28,20 +28,20 @@ with $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imat
 
 *Third, the current lies entirely inside the algebra.* The free Klein–Gordon article's current is a bilinear of the field with its own Hermitian conjugate, and the coupling does not change its character: $\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi$ is one element times one element, and the current is its scalar part made real. There is no adjoint row, no $\gamma$-matrix insertion, and no bilinear that has to be repaired. This is the sharpest structural difference between the scalar case and the spinor case, where the Lagrangian article had to keep the naive bilinear and the polar article had to read it with a frame.
 
-*Fourth, the field term is unproblematic, unlike the vector case.* The Maxwell term $\tfrac{\epsilon}{2}\mathrm{Re\,Sc}(\tilde F\tilde F)$ is invariant under the central phase because the *connection* is real: the field strength is a pure vector with real coefficients on the material sector, and the phase never reaches it. The coupled Proca article records the opposite situation, where the potential is complex and the field strength is half of a complex bivector, and where the invariant pairing's normalisation is open. Here nothing is open about the field term, and the reason is that the scalar's charge is carried by the field and not by the connection.
+*Fourth, the field term is unproblematic, unlike the vector case.* The Maxwell term $\tfrac{\epsilon}{2}\mathrm{Re\,S}(\tilde F\tilde F)$ is invariant under the central phase because the *connection* is real: the field strength is a pure vector with real coefficients on the material sector, and the phase never reaches it. The coupled Proca article records the opposite situation, where the potential is complex and the field strength is half of a complex bivector, and where the invariant pairing's normalisation is open. Here nothing is open about the field term, and the reason is that the scalar's charge is carried by the field and not by the connection.
 
 **What is not claimed.** No new solution, no new prediction. The action is the standard scalar-electrodynamics action; the algebra's contribution is that the coupling is one derivative, that the current and the source are one object, and that the two equations' consistency is one line.
 
 ## Conventions
 
-**The conventions are the free companion's, restated here for the coupled article.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $\mathbb{B}_\Phi$ is the anti-Hermitian sector of the connection and $\mathbb{B}_\Psi$ the Hermitian sector of the potentials. The covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ with $A_{\imath}$ the real components of $\tilde A_\Phi$ and $ϙ$ the charge of the field, fixed once here and never re-chosen. The field strength is $\tilde F=c\,\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)$ — the vector part of the conjugate gradient times the speed, in every medium — and the pure-vector part of the conjugate gradient. The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$, the measure is $\mathrm{d}^4x=\mathrm{d}r'_t\,\mathrm{d}^3x$, the mass is $\nu_m=mc$, and the field term's normalisation $\epsilon$ is the Maxwell article's and is not fixed again.
+**The conventions are the free companion's, restated here for the coupled article.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $\mathbb{B}_\Phi$ is the anti-Hermitian sector of the connection and $\mathbb{B}_\Psi$ the Hermitian sector of the potentials. The covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ with $A_{\imath}$ the real components of $\tilde A_\Phi$ and $ϙ$ the charge of the field, fixed once here and never re-chosen. The field strength is $\tilde F=\,\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\bigr)$ — the vector part of the conjugate gradient times the speed, in every medium — and the pure-vector part of the conjugate gradient. The pairing is $\mathrm{S}(\cdot^{*}\cdot)$, the measure is $\mathrm{d}^4x=\mathrm{d}r'_t\,\mathrm{d}^3x$, the mass is $\nu_m=m$, and the field term's normalisation $\epsilon$ is the Maxwell article's and is not fixed again.
 
 ## The Action in Element Form
 
-**The matter term.** The free companion's action is the sum over the four slots of $\mathrm{Sc}\big[(\partial_{\imath}\tilde\Xi)^{*}\partial_{\imath}\tilde\Xi\big]$ with the metric signs of the display, minus the mass term. Covariantising the four slots gives
+**The matter term.** The free companion's action is the sum over the four slots of $\mathrm{S}\big[(\partial_{\imath}\tilde\Xi)^{*}\partial_{\imath}\tilde\Xi\big]$ with the metric signs of the display, minus the mass term. Covariantising the four slots gives
 
 $$
-S_{\mathrm{m}}=\int\mathrm{d}^{4}x\;\Bigl\{\sum_{\imath}\mathrm{Sc}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\Bigr]-4\pi^{2}\nu_m^{2}\,\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]\Bigr\},
+S_{\mathrm{m}}=\int\mathrm{d}^{4}x\;\Bigl\{\sum_{\imath}\mathrm{S}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\Bigr]-4\pi^{2}\nu_m^{2}\,\mathrm{S}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]\Bigr\},
 $$
 
 and the only difference from the free action is the substitution of the derivative. Nothing was added to the action and nothing was rearranged: the interaction is the difference between the covariant and the ordinary kinetic terms, and it is bilinear in the field and linear in the connection.
@@ -49,16 +49,16 @@ and the only difference from the free action is the substitution of the derivati
 **The kinetic term is real and non-negative, term by term.** For any element $Y=\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi$,
 
 $$
-\mathrm{Sc}\bigl(Y^{*}Y\bigr)=\sum_{\imath}\lvert Y_{\imath}\rvert^{2}\ge0 ,
+\mathrm{S}\bigl(Y^{*}Y\bigr)=\sum_{\imath}\lvert Y_{\imath}\rvert^{2}\ge0 ,
 $$
 
 exactly, because $Y^{*}Y=\mathrm{nat}(\bar Y)Y$ has scalar part $\sum_{\imath}\lvert Y_{\imath}\rvert^{2}$. So each slot's contribution is real and non-negative and the sum is real and non-negative; the action's reality needs no antisymmetrisation and no boundary term. This is where the second-order scalar case is simpler than the first-order cases: the Schrödinger and Dirac actions are first order and their reality is bought by antisymmetrising $\tilde\Xi^{*}\partial\tilde\Xi$.
 
-**The mass term is real.** $\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$, the same computation with no derivative, so the mass term is real and positive for a nonzero field. The free companion's remark that the mass term's sign is fixed by the dispersion relation applies unchanged.
+**The mass term is real.** $\mathrm{S}(\tilde\Xi^{*}\tilde\Xi)=\sum_{\imath}\lvert\Xi_{\imath}\rvert^{2}$, the same computation with no derivative, so the mass term is real and positive for a nonzero field. The free companion's remark that the mass term's sign is fixed by the dispersion relation applies unchanged.
 
-**The field term.** $\tfrac{\epsilon}{2}\mathrm{Re\,Sc}(\tilde F\tilde F)$ is the Maxwell article's density; it is $\tfrac12(\epsilon\vec E^{2}-\vec B^{2}/\mu)$ and it is real. Its invariance under the central phase is trivial here: $\tilde F$ is built from the connection alone, the connection is real, and the phase is the field's. The article states this explicitly because the coupled Proca article's field term is not in this position, and the contrast is the difference between a charge carried by the field and a charge carried by the potential.
+**The field term.** $\tfrac{\epsilon}{2}\mathrm{Re\,S}(\tilde F\tilde F)$ is the Maxwell article's density; it is $\tfrac12(\epsilon\vec E^{2}-\vec B^{2}/\mu)$ and it is real. Its invariance under the central phase is trivial here: $\tilde F$ is built from the connection alone, the connection is real, and the phase is the field's. The article states this explicitly because the coupled Proca article's field term is not in this position, and the contrast is the difference between a charge carried by the field and a charge carried by the potential.
 
-**The pairing.** The pairing is $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout, the free companion's choice, and the reason is the free companion's: $\mathrm{Sc}(A^{\natural}A)=\sum_{\imath} a_{\imath}^{2}$ for complex coefficients is not real and does not give a real action, so the quaternionic pairing is unavailable. The polar companion uses the same pairing.
+**The pairing.** The pairing is $\mathrm{S}(\cdot^{*}\cdot)$ throughout, the free companion's choice, and the reason is the free companion's: $\mathrm{S}(A^{\natural}A)=\sum_{\imath} a_{\imath}^{2}$ for complex coefficients is not real and does not give a real action, so the quaternionic pairing is unavailable. The polar companion uses the same pairing.
 
 ## The Variation
 
@@ -74,19 +74,19 @@ $$
 
 which is the coupled equation of the element companion, with the overall sign fixed by the action's convention as in the free companion.
 
-**Why the variation produces the squared operator.** The kinetic term is $\mathrm{Sc}\big[(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\big]$, and varying $\tilde\Xi$ acts on the second factor: $\delta\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr)=\tilde\nabla_{\mathrm{gco},\Phi,\imath}\delta\tilde\Xi$, because the connection is held fixed and the variation commutes with a derivative whose coefficients are fixed functions. So
+**Why the variation produces the squared operator.** The kinetic term is $\mathrm{S}\big[(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\big]$, and varying $\tilde\Xi$ acts on the second factor: $\delta\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr)=\tilde\nabla_{\mathrm{gco},\Phi,\imath}\delta\tilde\Xi$, because the connection is held fixed and the variation commutes with a derivative whose coefficients are fixed functions. So
 
 $$
-\delta S_{\mathrm{m}}=2\,\mathrm{Re}\,\mathrm{Sc}\sum_{\imath}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\delta\tilde\Xi\Bigr]+\text{(the conjugate variation)},
+\delta S_{\mathrm{m}}=2\,\mathrm{Re}\,\mathrm{S}\sum_{\imath}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\delta\tilde\Xi\Bigr]+\text{(the conjugate variation)},
 $$
 
 and integrating by parts moves the derivative onto the first factor. The boundary term vanishes for a variation of compact support, and the operator that comes out squares one and the same covariant derivative, because the connection is central and the same in the two slots; the sign is the free companion's and no new sign has to be chosen.
 
 **The two factors of a slot, and one exact bookkeeping point.** Write $c_{\imath}=2\pi iϙA_{\imath}$. The kinetic term carries $c_{\imath}$ in both factors of a slot, and the variation pairs them as $(\partial_{\imath}-\bar c_{\imath})(\partial_{\imath}+c_{\imath})$. That product is the square $\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}$ exactly when $\bar c_{\imath}=-c_{\imath}$, that is, when the slot's coefficient is purely imaginary. In the corpus's material convention $A_{\imath}$ is real, so the three spatial coefficients are purely imaginary and the three spatial slots pair into squares; and $A_t=i a'_t$ is imaginary, so the temporal coefficient is real and its slot pairs into $\partial_{R_t}^{2}-(2\pi ϙ a'_t)^{2}$ rather than into $(\partial_{R_t}-2\pi ϙ a'_t)^{2}$. For a constant potential the two differ by $-2\pi 2ϙ a'_t\partial_{R_t}+\frac{(2\pi)^{2} 2ϙ^{2}a_t'{}^{2}}{h^{2}}$: the first piece is the cross term through which the electric potential shifts the energy, the second the potential's square.
 
-The article states the equation as $\Box_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ and not as the adjoint-paired form, for three reasons: that is the equation the element companion states, it is the minimal-substitution form whose polar chart is the polar companion's pair, and it is the form whose mass shell carries the mechanical energy $E+ϙ c\,a'_t$. The variation reproduces it exactly for a magnetic connection and in the free limit, and for an electric one it reproduces it up to the cross term named above. The discrepancy is the single place where the corpus's convention for the temporal slot and the standard action's pairing part company, and it is recorded rather than absorbed: §*Open Questions* carries it.
+The article states the equation as $\Box_{\mathrm{gco},\Phi}\tilde\Xi=4\pi^{2}\nu_m^{2}\tilde\Xi$ and not as the adjoint-paired form, for three reasons: that is the equation the element companion states, it is the minimal-substitution form whose polar chart is the polar companion's pair, and it is the form whose mass shell carries the mechanical energy $E+ϙ \,a'_t$. The variation reproduces it exactly for a magnetic connection and in the free limit, and for an electric one it reproduces it up to the cross term named above. The discrepancy is the single place where the corpus's convention for the temporal slot and the standard action's pairing part company, and it is recorded rather than absorbed: §*Open Questions* carries it.
 
-**Why the variation does not produce the algebra's other equation.** The action's kinetic term is the sum over slots of the *squared moduli*, not the modulus of the algebra's gradient. The variation of $\mathrm{Sc}\big[(\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi\big]$ would produce $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi$, and the two functionals differ by the cross terms the element companion displays and measures. So the action is the arbiter, and it selects the component equation. The element companion states the same conclusion from the side of the equations; here it is the variation that decides.
+**Why the variation does not produce the algebra's other equation.** The action's kinetic term is the sum over slots of the *squared moduli*, not the modulus of the algebra's gradient. The variation of $\mathrm{S}\big[(\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi\big]$ would produce $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}\tilde\Xi$, and the two functionals differ by the cross terms the element companion displays and measures. So the action is the arbiter, and it selects the component equation. The element companion states the same conclusion from the side of the equations; here it is the variation that decides.
 
 ### The Prohibition: No Central Field Where the Field Strength Is Nonzero
 
@@ -120,12 +120,12 @@ $$
 \frac{\delta S_{\mathrm{m}}}{\delta A_{\imath}}
 =-2\pi ϙ\,J_{\imath} ,
 \qquad
-J_{\imath}=2\,\mathrm{Re}\,\mathrm{Sc}\Bigl[i\,\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\Bigr],
+J_{\imath}=2\,\mathrm{Re}\,\mathrm{S}\Bigl[i\,\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\Bigr],
 $$
 
 with the sign from the two appearances of $A_{\imath}$ in the squared covariant derivative and the factor from $\partial/\partial A_{\imath}$ of a square. The object $J_{\imath}$ is real by construction, because it is twice the real part of a complex number, and it is the same current the element companion defines up to the constant $1/(2\nu_m)$: the companion's normalisation is chosen to match the free article's density and is a convention, the object is not.
 
-**The connection's equation.** Adding the field term and varying it in the standard way — $\delta\tilde F=c\,\mathrm{Vect}\big((\tilde\nabla_\Phi)^{\natural}\delta\tilde A_\Phi\big)$ and one integration by parts — gives
+**The connection's equation.** Adding the field term and varying it in the standard way — $\delta\tilde F=\,\mathrm{Vect}\big((\tilde\nabla_\Phi)^{\natural}\delta\tilde A_\Phi\big)$ and one integration by parts — gives
 
 $$
 \tilde\nabla_\Phi\tilde F=-Z\,\tilde J_{\mathrm{(src)},\Phi},
@@ -138,13 +138,13 @@ which is the Maxwell article's inhomogeneous equation with the matter current as
 **The consistency, and why it is automatic.** The left side of the connection's equation is the divergence of a pure vector in the sense of the covariant-derivative article, and $\Box_\Phi$ is a scalar operator, so the scalar part of $\tilde\nabla_\Phi\tilde F$ vanishes identically. Therefore the source must satisfy
 
 $$
-\mathrm{Sc}\Bigl(\bigl(\tilde\nabla_\Phi\bigr)^{\natural}\tilde J_{\mathrm{(src)},\Phi}\Bigr)=0 ,
+\mathrm{S}\Bigl(\bigl(\tilde\nabla_\Phi\bigr)^{\natural}\tilde J_{\mathrm{(src)},\Phi}\Bigr)=0 ,
 $$
 
 which is the free article's covariant form of the continuity equation. The matter equation supplies it: the identity
 
 $$
-\partial_{\imath} J_{\imath}=-2\,\mathrm{Im}\,\mathrm{Sc}\Bigl[\tilde\Xi^{*}\bigl(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi\Bigr]
+\partial_{\imath} J_{\imath}=-2\,\mathrm{Im}\,\mathrm{S}\Bigl[\tilde\Xi^{*}\bigl(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi\Bigr]
 $$
 
 holds for the current as defined in this section, the companion's $J$ being this one divided by $2\nu_m$ and therefore carrying the same constant after the rescaling; the divergence vanishes on every solution, and the vanishing is the same statement as the scalar part of the connection's equation being zero. So the two variations of one action are mutually consistent, and the consistency is not a condition imposed on the system: it is the current's conservation, which is the matter equation read once more.
@@ -167,10 +167,10 @@ holds for the current as defined in this section, the companion's $J$ being this
 
 **The claim.** The connection's equation has a left side whose scalar part vanishes identically, because that side is the divergence of a pure vector and $\Box_\Phi$ is scalar. Its right side is proportional to the matter current. So the scalar part of the connection's equation is exactly the continuity equation for that current, and the matter equation is what makes it true. The two equations therefore cannot contradict each other: any field that solves the matter equation and the connection's equation automatically satisfies the one relation that the connection's equation cannot impose.
 
-**The hand check.** Take the connection's equation, apply $(\tilde\nabla_\Phi)^{\natural}$ and take $\mathrm{Sc}$. The left side gives zero, term by term, because $\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde F\bigr)=0$ for a pure-vector $\tilde F$. The right side gives $(2\pi \varrho)\,\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}J\bigr)$. So the identity is
+**The hand check.** Take the connection's equation, apply $(\tilde\nabla_\Phi)^{\natural}$ and take $\mathrm{S}$. The left side gives zero, term by term, because $\mathrm{S}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\tilde F\bigr)=0$ for a pure-vector $\tilde F$. The right side gives $(2\pi \varrho)\,\mathrm{S}\bigl((\tilde\nabla_\Phi)^{\natural}J\bigr)$. So the identity is
 
 $$
-\mathrm{Sc}\Bigl(\bigl(\tilde\nabla_\Phi\bigr)^{\natural}J\Bigr)=0,
+\mathrm{S}\Bigl(\bigl(\tilde\nabla_\Phi\bigr)^{\natural}J\Bigr)=0,
 $$
 
 which is $\partial_t\rho_{\mathrm{ch}}+\vec\nabla_\Phi\cdot\vec J=0$ written in the algebra.
@@ -182,7 +182,7 @@ which is $\partial_t\rho_{\mathrm{ch}}+\vec\nabla_\Phi\cdot\vec J=0$ written in 
 **The phase symmetry: the charge.** The transformation $\tilde\Xi\mapsto e^{i\alpha}\tilde\Xi$, $\tilde\Xi^{*}\mapsto e^{-i\alpha}\tilde\Xi^{*}$ with $\alpha$ a constant real number leaves the Lagrangian invariant identically, because the central $i$ commutes with everything. The Noether current is
 
 $$
-J_{\mathrm{N},\imath}=2\,\mathrm{Re}\,\mathrm{Sc}\Bigl[i\,\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\Bigr],
+J_{\mathrm{N},\imath}=2\,\mathrm{Re}\,\mathrm{S}\Bigl[i\,\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\Bigr],
 $$
 
 which is the object of the previous section, and its conservation is the identity displayed there. The article records the coincidence as its third structural point: the current that the phase symmetry supplies and the current that the connection's equation needs are the same current, and they are the same because both are the derivative of the action with respect to the same object.
@@ -192,7 +192,7 @@ which is the object of the previous section, and its conservation is the identit
 **The energy–momentum.** Under a translation $x_{\imath}\mapsto x_{\imath}+\epsilon_{\imath}$ with the connection held fixed, the matter action is invariant only when the connection is constant, because a varying connection is a set of functions and the Lagrangian depends on them. For a constant connection the Noether current is
 
 $$
-T_{\imath\jmath}=\mathrm{Sc}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\jmath}\tilde\Xi
+T_{\imath\jmath}=\mathrm{S}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\jmath}\tilde\Xi
 +\bigl(\tilde\nabla_{\mathrm{gco},\Phi,\jmath}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\Bigr]-\delta_{\imath\jmath}\mathcal L ,
 $$
 
@@ -214,7 +214,7 @@ up to the current's normalisation, with $F_{\jmath\imath}=\partial_{\jmath} A_{\
 
 - One action, three variations, two equations: the matter equation, the connection's equation and their consistency.
 - The identification of the current as both the phase symmetry's charge and the connection's source, in one computation.
-- The reality of the kinetic term as a one-line statement, $\mathrm{Sc}(Y^{*}Y)=\sum\lvert Y_{\imath}\rvert^{2}$, with no antisymmetrisation to arrange.
+- The reality of the kinetic term as a one-line statement, $\mathrm{S}(Y^{*}Y)=\sum\lvert Y_{\imath}\rvert^{2}$, with no antisymmetrisation to arrange.
 - The action's arbitration between the two coupled equations: the component equation is the one the variation produces.
 - The Lorentz force as the divergence of the matter tensor, which is the exact statement of what the coupling costs in energy–momentum.
 
@@ -236,36 +236,36 @@ up to the current's normalisation, with $F_{\jmath\imath}=\partial_{\jmath} A_{\
 The action of the coupled scalar theory is
 
 $$
-S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\sum_{\imath}\bigl[(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]-4\pi^{2}\nu_m^{2}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]+\tfrac12\mathrm{Re\,Sc}\bigl[\tilde F\tilde F\bigr]\Bigr\},
+S=\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{S}\sum_{\imath}\bigl[(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]-4\pi^{2}\nu_m^{2}\mathrm{S}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]+\tfrac12\mathrm{Re\,S}\bigl[\tilde F\tilde F\bigr]\Bigr\},
 $$
 
 with the coupling inside the derivative and not as a separate term. Varying the field gives $\bigl(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi=0$ — exactly for a magnetic connection and in the free limit, and up to the temporal slot's cross term for an electric one, the bookkeeping of §*The Variation: In the Field* and one of the article's open questions — varying the connection gives $\tilde\nabla_\Phi\tilde F=-Z\,\tilde J_{\mathrm{(src)},\Phi}$ with the matter current as the source; and the two are consistent because the matter current is conserved,
 
 $$
-\partial_{\imath} J_{\imath}=-2\,\mathrm{Im}\,\mathrm{Sc}\Bigl[\tilde\Xi^{*}\bigl(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi\Bigr]=0
+\partial_{\imath} J_{\imath}=-2\,\mathrm{Im}\,\mathrm{S}\Bigl[\tilde\Xi^{*}\bigl(\Box_{\mathrm{gco},\Phi}-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi\Bigr]=0
 \quad\text{on solutions},
 $$
 
-with $J_{\imath}=2\mathrm{Re\,Sc}\bigl[i\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]$. The same object is the phase symmetry's Noether charge, the connection's source and the current whose conservation makes the connection's equation integrable. The current is invariant and lies entirely inside the algebra, with no adjoint row and no bilinear to repair; the density's sign is not repaired and is the carrier's. The energy–momentum tensor is real and symmetric with no improvement term, and its divergence for a varying connection is the Lorentz force density.
+with $J_{\imath}=2\mathrm{Re\,S}\bigl[i\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]$. The same object is the phase symmetry's Noether charge, the connection's source and the current whose conservation makes the connection's equation integrable. The current is invariant and lies entirely inside the algebra, with no adjoint row and no bilinear to repair; the density's sign is not repaired and is the carrier's. The energy–momentum tensor is real and symmetric with no improvement term, and its divergence for a varying connection is the Lorentz force density.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 | --- | --- |
 | $\mathbb{B}$, $\mathbb{B}_\Psi$, $\mathbb{B}_\Phi$ | The algebra and its two sectors |
-| $\mathrm{Sc}$ | Scalar part |
+| $\mathrm{S}$ | Scalar part |
 | $^{*}$, $^{\natural}$ | Hermitian and quaternion conjugation |
 | $\tilde\Xi$ | The field, a general element of $\mathbb{B}$ |
 | $\tilde A_\Phi=i a'_t e_t+\vec A$ | The connection, real on the material sector |
 | $ϙ$ | The coupling |
 | $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | The covariant derivative, central per slot |
 | $\Box_{\mathrm{gco},\Phi}=\sum_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}$ | The covariant d'Alembertian |
-| $\tilde F=c\,\mathrm{Vect}\big((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\big)$ | The field strength |
+| $\tilde F=\,\mathrm{Vect}\big((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi\big)$ | The field strength |
 | $S_{\mathrm{m}}$, $\mathcal L$ | The matter action; its density |
-| $J_{\imath}=2\mathrm{Re\,Sc}\bigl[i\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]$ | The charge current; the Noether charge; the source |
+| $J_{\imath}=2\mathrm{Re\,S}\bigl[i\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]$ | The charge current; the Noether charge; the source |
 | $\tilde J_{\mathrm{(src)},\Phi}$ | The source of the connection's equation |
 | $T_{\imath\jmath}$ | The matter stress tensor; $\partial_{\imath} T_{\imath\jmath}=F_{\jmath\imath}J_{\imath}$ |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 
 ## Further Reading
 

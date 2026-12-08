@@ -58,7 +58,7 @@ $$
 
 The angle is $\theta_{\mathrm{spa}}=2\pi\,\vec\nu_{\Phi}\cdot\vec r_{\Phi}$, the spatial part of the plane-wave phase: a real wave vector dotted with a real position, so the angle is real.
 
-Here $\omega_{\vec\nu_\Phi}$ is a material frequency, an inverse length, so that $\omega_{\vec\nu_\Phi}r'_t$ is dimensionless and the oscillator's angular frequency in the time variable is $c\,\omega_{\vec\nu_\Phi}$; the material four-wave-number is $\tilde\Upsilon_{\Phi,\vec\nu_\Phi}=i\nu_{t,\vec\nu_\Phi}^{\prime}e_t+\vec\nu_\Phi$ with $\nu_{t,\vec\nu_\Phi}^{\prime}=\omega_{\vec\nu_\Phi}/(2\pi)$, and this is the one article of the quantisation group that reads $\omega$ this way. This is the central object of the article: a set of independent harmonic oscillators with a time-dependent frequency. The biquaternion packaging is that the effective mass-squared is read off the biquaternion norm of a material four-wavevector whose time component is not conserved: the mass shell is the level set
+Here $\omega_{\vec\nu_\Phi}$ is a material frequency, an inverse length, so that $\omega_{\vec\nu_\Phi}r'_t$ is dimensionless and the oscillator's angular frequency in the time variable is $\,\omega_{\vec\nu_\Phi}$; the material four-wave-number is $\tilde\Upsilon_{\Phi,\vec\nu_\Phi}=i\nu_{t,\vec\nu_\Phi}^{\prime}e_t+\vec\nu_\Phi$ with $\nu_{t,\vec\nu_\Phi}^{\prime}=\omega_{\vec\nu_\Phi}/(2\pi)$, and this is the one article of the quantisation group that reads $\omega$ this way. This is the central object of the article: a set of independent harmonic oscillators with a time-dependent frequency. The biquaternion packaging is that the effective mass-squared is read off the biquaternion norm of a material four-wavevector whose time component is not conserved: the mass shell is the level set
 
 $$
 \langle\tilde\Upsilon_{\Phi,\vec\nu_\Phi}(r'_t)\rangle_{\natural}=-\left(\nu_m^{2}+\frac{g\,\xi(r'_t)}{4\pi^{2}}\right)e_t ,
@@ -282,7 +282,7 @@ The process is standard scalar quantum field theory in an external background, t
 | $\mathcal{L}_{\mathrm{int}}=-g\,\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})\xi$ | Central interaction |
 | $\omega_{\vec\nu_\Phi}^2(r'_t)=4\pi^{2}\left(\vec\nu_\Phi^2+\nu_m^{2}\right)+g\xi(r'_t)$ | Time-dependent frequency |
 | $\tilde\Upsilon_{\Phi,\vec\nu_\Phi}(r'_t)=i\nu_{t,\vec\nu_\Phi}^{\prime}(r'_t)e_t+\vec\nu_\Phi$, $\nu_{t,\vec\nu_\Phi}^{\prime}=\omega_{\vec\nu_\Phi}/(2\pi)$ | Material four-wave-number; $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}$ its biquaternion norm |
-| $\nu_m=m\,c$ | Mass wave number; the mass term of the operator is $4\pi^{2}\nu_m^{2}$ |
+| $\nu_m=m$ | Mass wave number; the mass term of the operator is $4\pi^{2}\nu_m^{2}$ |
 | $\omega_{\mathrm{in}},\omega_{\mathrm{out}}$ | Asymptotic frequencies |
 | $\alpha_{\vec\nu_\Phi},\beta_{\vec\nu_\Phi}$ | Bogoliubov coefficients, $\vert\alpha\vert^2-\vert\beta\vert^2=1$ |
 | $r_{\vec\nu_\Phi}$, $\tanh r_{\vec\nu_\Phi}=\vert\beta_{\vec\nu_\Phi}/\alpha_{\vec\nu_\Phi}\vert$ | Squeezing parameter |

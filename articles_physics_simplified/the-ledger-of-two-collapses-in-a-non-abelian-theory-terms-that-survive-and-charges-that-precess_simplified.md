@@ -10,7 +10,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 $$
 \boxed{\;\mathcal L\xrightarrow[\varepsilon_{\mathrm{cls}}\to0]{}\mathcal L_{\text{cl}}\xrightarrow[v\to0]{}
 \psi^\dagger\Big(iD_0+\tfrac{\vec D^{\,2}}{2m}\Big)\psi-\tfrac14G^2+\frac{c_F}{2m}\psi^\dagger\vec\sigma\cdot g_s\vec B\psi;
-\qquad \frac{dQ^a}{d\tau}=-g_sf^{abc}u^\mu A^b_\mu Q^c\;}
+\qquad \frac{dQ^a}{d\tau}=-g_sf^{ab}u^\mu A^b_\mu Q^\;}
 $$
 
 ## The Corner in Brief
@@ -38,7 +38,7 @@ Four terms in, two dynamical out: the potential's source and the kinetic term. O
 $h$ first gives a fixed-coupling potential; $v$ first gives NRQCD with a running coupling and a tower. The difference is $\alpha_sv^2=0.2672\times0.25=0.067$: small, not zero, so corner 3 is an ordered pair and not an intersection.
 
 ### 5. The charge is a vector
-Neither collapse touches $\mathfrak{su}(3)$, so the charge keeps eight components and obeys $dQ^a/d\tau=-g_sf^{abc}u^\mu A^b_\mu Q^c$: a precession, with $\sum_aQ^aQ^a$ conserved.
+Neither collapse touches $\mathfrak{su}(3)$, so the charge keeps eight components and obeys $dQ^a/d\tau=-g_sf^{ab}u^\mu A^b_\mu Q^c$: a precession, with $\sum_aQ^aQ^a$ conserved.
 
 ### 6. The precession's size
 $\omega=g_sB=1.5\times0.5=2.45\times10^{-20}$, comparable to the binding. It is not a slow superimposed rotation but part of the motion.

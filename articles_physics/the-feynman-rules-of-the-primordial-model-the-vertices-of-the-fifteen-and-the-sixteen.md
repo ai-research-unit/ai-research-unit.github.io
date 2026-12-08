@@ -155,7 +155,7 @@ The corner couples to every line and to none of them twice. $iD$ is diagonal wit
 Every three-connection vertex is a structure constant, and the structure constants are the bracket table.
 
 $$
-\Gamma_{abc,\imath\jmath\ell}(k_{1},k_{2},k_{3})=g_{4}f_{abc}\bigl[(k_{1}-k_{2})_{\ell}G_{\imath\jmath}+(k_{2}-k_{3})_{\imath}G_{\jmath\ell}+(k_{3}-k_{1})_{\jmath}G_{\ell\imath}\bigr].
+\Gamma_{abc,\imath\jmath\ell}(k_{1},k_{2},k_{3})=g_{4}f_{ab}\bigl[(k_{1}-k_{2})_{\ell}G_{\imath\jmath}+(k_{2}-k_{3})_{\imath}G_{\jmath\ell}+(k_{3}-k_{1})_{\jmath}G_{\ell\imath}\bigr].
 $$
 
 The count is exact, and the number of triples depends on the basis the brackets are read in. Of the $\binom{15}{2}=105$ pairs, $80$ have a nonzero bracket in either basis. The number of distinct index triples is $31$ in the printed basis and $29$ once $d_{2},d_{3}$ are rotated to $c_{2},c_{3}$, because the rotation mixes the two spatial diagonals and lets two triples that were separate stand on one. The rules are written in the orthonormal basis, so the vertex runs over $29$ triples; the six brackets tabulated below are printed-basis values, and that is why $31$ is the number to expect from them.
@@ -173,13 +173,13 @@ Six brackets, computed and printed.
 
 The last two are the grading, and they are the reason the sextet is a sextet. $D$ does not commute with a plane carrying a $t$ index; it maps the real plane to the imaginary one and back, with the same factor $-4$. So the six mixed planes form three two-dimensional blocks of definite $D$-charge, and the whole sextet is heavy for one reason.
 
-The four-connection vertex is the contact term $g_{4}^{2}f_{abc}f_{cde}$ and it is dense. Every generator that appears in two triples contributes, and the count is not worth tabulating: what matters is that it is fixed by the same $29$ triples and introduces no new number.
+The four-connection vertex is the contact term $g_{4}^{2}f_{ab}f_{cde}$ and it is dense. Every generator that appears in two triples contributes, and the count is not worth tabulating: what matters is that it is fixed by the same $29$ triples and introduces no new number.
 
 ## Ghosts, Choice of Representative and the Scalar Vertices
 
 One fixing parameter, because there is one group. The Feynman–'t Hooft choice $\mathcal{L}_{\mathrm{gf}}=-\tfrac{1}{2\xi}\sum_{a}(\partial_{\imath}A_{a,\imath})^{2}$ gives fifteen ghosts, one per generator, **all fifteen massless above VR**, since no gauge direction carries a mass there. A second fixing parameter would be a symptom of a second factor, and the model has none. The $\xi$-dependent masses the ghosts acquire below VR are RG's, not this section's: they are $\xi\,32v^{2}$ on six and read in [The Mass Matrix of the Fifteen Connections](the-mass-matrix-of-the-fifteen-connections.html).
 
-The ghost–connection vertex is $g_{4}f_{abc}k_{\imath}$, with the momentum on the outgoing ghost. The count of nonzero vertices is again $29$ triples, and the vanishing ones vanish for the same reason.
+The ghost–connection vertex is $g_{4}f_{ab}k_{\imath}$, with the momentum on the outgoing ghost. The count of nonzero vertices is again $29$ triples, and the vanishing ones vanish for the same reason.
 
 The scalar vertices come from the kinetic term and the potential, and the model fixes neither coupling. The two-point vertex is the kinetic term alone above VR — there is no mass matrix to restrict, since $\Xi=0$ is the vacuum — and the three-point vertex is $-2ig_{4}$ times $\operatorname{tr}(\partial_{\imath}Ξ[t_{a},Ξ])$, with the $2$ from the commutator's two orderings and the $i$ from the covariant derivative — a vertex quoted as $g_4$ times the commutator is off by that factor. The potential $V(Ξ)$ is written with two quadratics and four quartics, and the model predicts none of them: the two quadratics are $\mu_{\Xi}$ and $\mu_{s}$ and both are above-VR parameters. The two quadratics that carry the trace shift no vector mass, because the identity commutes with all fifteen generators.
 
@@ -209,13 +209,13 @@ No prediction from the algebra. Every vertex here is a transcription. The model'
 | diagonal rescaling | $1/\sqrt8$ against $1/2$ | $0.707$ |
 | spectrum above VR | $15$ degenerate | fifteen at $0$ |
 | nonzero brackets | of $105$ pairs | $80$ |
-| nonzero three-connection triples | antisymmetric $f_{abc}$, orthonormal basis | $29$ ($31$ printed) |
+| nonzero three-connection triples | antisymmetric $f_{ab}$, orthonormal basis | $29$ ($31$ printed) |
 | ghost count | one per generator | $15$ |
 | eaten scalars above VR | no condensate | $0$ |
 
 ## Summary
 
-One covariant derivative, one coupling, fifteen fields, eight fermions. The fermion–connection vertex is $X$ and has $60$ nonzero entries; the three-connection vertex is $f_{abc}$ with $29$ nonzero triples; the spectrum above VR is fifteen degenerate at $k^{2}=0$; and the scalar is a $4\times4$ Hermitian matrix with sixteen real components, **all sixteen propagating**, since no condensate eats one. No second index acts on the scalar, and none exists above $M_{\mathrm{VR}}$ to act: the scalar carries the quartet index twice and eats nothing.
+One covariant derivative, one coupling, fifteen fields, eight fermions. The fermion–connection vertex is $X$ and has $60$ nonzero entries; the three-connection vertex is $f_{ab}$ with $29$ nonzero triples; the spectrum above VR is fifteen degenerate at $k^{2}=0$; and the scalar is a $4\times4$ Hermitian matrix with sixteen real components, **all sixteen propagating**, since no condensate eats one. No second index acts on the scalar, and none exists above $M_{\mathrm{VR}}$ to act: the scalar carries the quartet index twice and eats nothing.
 
 The normalisation is the only place a convention can go wrong, and it is fixed by two lengths: the corner is $\sqrt6$ longer than a plane and $c_{3}$ is $\sqrt3$ longer, so their couplings are $0.4082$ and $0.5774$ of a plane's after a canonical kinetic term.
 
@@ -232,7 +232,7 @@ What the rules do not contain is the low-energy list, and it is short because th
 | $Ξ$ | the Hermitian $4\times4$ scalar, sixteen real components |
 | $D=\operatorname{diag}(-3,1,1,1)$ | the condensate direction |
 | $d_{2}$, $d_{3}$, $c_{2}$, $c_{3}$ | the two spatial diagonals and their orthogonal combinations |
-| $f_{abc}$ | the structure constants of the fifteen |
+| $f_{ab}$ | the structure constants of the fifteen |
 | $\xi$ | the fixing parameter, not the fermion |
 
 ## Further Reading

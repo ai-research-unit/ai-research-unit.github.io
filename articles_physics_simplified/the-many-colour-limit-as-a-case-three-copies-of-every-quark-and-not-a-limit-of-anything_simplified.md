@@ -26,7 +26,7 @@ dependence is the entropy's logarithm.
 ### 2. A limit needs a coupling to scale
 
 In the strong sector $N_c\to\infty$ requires $g^{2}N_c$ fixed, so the coupling shrinks and the planar series
-organises. Here the coupling is zero and stays zero. The sequence $N_c=1,2,3,\dots$ has no parameter to vary except
+organises. Here the coupling is zero and stays zero. The sequence $N_,2,3,\dots$ has no parameter to vary except
 the print count.
 
 ### 3. The cases
@@ -62,7 +62,7 @@ Let $N_c\to\infty$ in the layer's colour content: $6N_c$ quark copies, $N_cF_1$ 
 quantity either diverges or stays exactly fixed, with nothing in between. That is not an approximation to anything; it
 is a statement about how many times each field is printed.
 
-The finite rungs of the ladder, $N_c=1$, $2$, $3$, differ by integers in the print run and by nothing else. Every
+The finite rungs of the ladder, $N_$, $2$, $3$, differ by integers in the print run and by nothing else. Every
 quantity that survives the limit is a ratio of two counts, and the ratio is fixed by the layer's content.
 
 ## What the Article Does Not Claim

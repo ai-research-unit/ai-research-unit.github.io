@@ -29,7 +29,7 @@ $$
 \mathcal A_{\mathrm{gco},\imath}=\tilde\Xi^{-1}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi=\mathcal A_{\imath}+2\pi i\,ϙA_{\imath}.
 $$
 
-The mechanical momentum and energy are $\vec\pi=\vec p-q\vec A$ and $\mathcal E=E-ϙ\omicron_{\mathrm{pot}}$, with $\omicron_{\mathrm{pot}}=c\,a'_t$. Time is $r'_t=c\,t'$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$, and $\nu_m=mc$.
+The mechanical momentum and energy are $\vec\pi=\vec p-q\vec A$ and $\mathcal E=E-ϙ\omicron_{\mathrm{pot}}$, with $\omicron_{\mathrm{pot}}=\,a'_t$. Time is $r'_t=t'$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$, and $\nu_m=m$.
 
 ## The Action in the Word
 
@@ -80,7 +80,7 @@ which is the charged scalar fluid's continuity equation.
 
 *Continuity is unchanged in form and shifted in content.* The divergence is an ordinary one and the current is the mechanical one. No source term appears, because the connection is not in the phase's temporal coefficient; it is in the phase's spatial coefficient and in the scale's temporal one, and both are inside the current.
 
-*The conserved density is the proper density, and the conserved charge is the time component of the same current.* $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(mc^{2})$ on shell, and the sign is the energy's. That is the relativistic rung's defect and the coupling does not repair it, as the charged spin-zero article records.
+*The conserved density is the proper density, and the conserved charge is the time component of the same current.* $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(m)$ on shell, and the sign is the energy's. That is the relativistic rung's defect and the coupling does not repair it, as the charged spin-zero article records.
 
 *The equation is not the Lorenz condition.* The Lorenz condition is the divergence of the potential; this is the divergence of the current. At this rung the two are related by the equation of motion and are not the same object, and the vector rung is where the distinction becomes damaging.
 
@@ -89,12 +89,12 @@ which is the charged scalar fluid's continuity equation.
 Varying $\varrho$. The scale's bracket now carries the connection in the temporal slot, so the scale's variation produces a mass shell in the mechanical energy,
 
 $$
-\sum_{\imath}\varepsilon_{\imath}\pi_{\imath}\pi_{\imath}=-m^{2}c^{2}-\frac{2mQ_{\mathrm{qnt}}}{c^{2}},
+\sum_{\imath}\varepsilon_{\imath}\pi_{\imath}\pi_{\imath}=-m^{2}-2mQ_{\mathrm{qnt}} ,
 \qquad
 Q_{\mathrm{qnt}}=-\frac{1}{4\pi^{2}}\frac{\Box_\Phi\varrho}{2m\varrho},
 $$
 
-with $\pi_{r'_t}=\mathcal E/c$ and $\vec\pi$ the mechanical momentum.
+with $\pi_{r'_t}=\mathcal E$ and $\vec\pi$ the mechanical momentum.
 
 The derivation, and the one place it could fail. The scale appears in the weight and in the mass term, and the weight multiplies the bracket's square. A shift inside the square produces a term linear in the scale's variation only through the cross term between the shift and the scale's own rate — and in the temporal slot that cross term is $\varrho\,\delta\varrho$ times the connection times the scale rate, which is a total derivative after integration by parts and vanishes for compact support. So the shift enters the mass shell as a substitution of the momentum and not as a new term. That is the calculation the article rests on, and it is why the mass shell stays a mass shell.
 

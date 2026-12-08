@@ -49,7 +49,7 @@ $$
 E_0=\frac{V}{2}\int\frac{\mathrm d^3k}{(2\pi)^3}\omega_k .
 $$
 
-For large $k$, $\omega_k\approx c|k|$, and the integral is quartically divergent:
+For large $k$, $\omega_k\approx |k|$, and the integral is quartically divergent:
 
 $$
 E_0\sim Vc\int^{\Lambda}\frac{\mathrm d^3k}{(2\pi)^3}|k|

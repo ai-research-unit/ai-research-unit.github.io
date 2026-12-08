@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The companion article *The Klein–Gordon Equation in Biquaternionic Form* closes on a two-fold defect. The equation $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}=0$ is second order in the time coordinate and has no first-order square root inside $\mathbb{B}$, and its conserved density is not positive definite, so that it admits no one-particle interpretation, the negative-frequency branch carrying the sign of the frequency. Canonical quantization is the standard resolution of both defects at once: the field becomes an operator, the negative-frequency branch becomes an antiparticle branch, and the non-positive density becomes the charge of a many-particle theory. This article carries that resolution out for the framework's scalar field. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+The companion article *The Klein–Gordon Equation in Biquaternionic Form* closes on a two-fold defect. The equation $\left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}=0$ is second order in the time coordinate and has no first-order square root inside $\mathbb{B}$, and its conserved density is not positive definite, so that it admits no one-particle interpretation, the negative-frequency branch carrying the sign of the frequency. Canonical quantization is the standard resolution of both defects at once: the field becomes an operator, the negative-frequency branch becomes an antiparticle branch, and the non-positive density becomes the charge of a many-particle theory. This article carries that resolution out for the framework's scalar field. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 Its question is the one the Dirac and Maxwell companion articles asked for their own fields: how much of the second-quantized structure is supplied by the algebra $\mathbb{B}$, and how much is transcribed from standard quantum field theory? The answer for the scalar is the cleanest of the three, and it is largely negative in a way that is worth stating at the outset.
 
@@ -59,7 +59,7 @@ The equation of motion obtained by varying the action is the parent's biquaterni
 $$
 \left(\Box_\Phi-4\pi^{2}\nu_m^{2}\right)\tilde{Ξ}=0 ,
 $$
-with $\nu_m=mc$ the mass wave number.
+with $\nu_m=m$ the mass wave number.
 
 ## The Field as a Central-Valued Object
 
@@ -82,7 +82,7 @@ $$
 \qquad
 \tilde\Upsilon_{\Phi}^{\natural}=i\,\nu_t^{\prime}\,e_t-\vec\nu_\Phi,
 \qquad
-2\pi\nu_t^{\prime}=\frac{\omega}{c},
+2\pi\nu_t^{\prime}=\omega ,
 \qquad
 \langle\tilde\Upsilon_{\Phi}\rangle_{\natural}
 =\frac{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}}{h^{2}}
@@ -120,14 +120,14 @@ The scalar case has one feature the two parent cases do not. Because the field i
 
 ## The Mode Expansion
 
-The field equation is linear, so the general solution is a superposition of plane waves. With $E_{\vec p}=+c\sqrt{\vec p^{\,2}+m^{2}c^{2}}$ and $p\cdot x=\frac{1}{2\pi}\left(2\pi\nu_t^{\prime}r'_t-2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\right)=-h\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde{R}_\Phi^{\natural})$, the quantized field expands as
+The field equation is linear, so the general solution is a superposition of plane waves. With $E_{\vec p}=+\sqrt{\vec p^{\,2}+m^{2}}$ and $p\cdot x=\frac{1}{2\pi}\left(2\pi\nu_t^{\prime}r'_t-2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\right)=-h\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde{R}_\Phi^{\natural})$, the quantized field expands as
 
 $$
 \boxed{\;\xi_{\mathrm{fop}}(x)=\int\!\frac{d^3p}{h^{3}}\,A_{\vec p}
 \left(a_{\mathrm{fop},\vec p}\,\exp(-i\theta_{\mathrm{pwp}})+{b_{\mathrm{fop},\vec p}}^\dagger\,\exp(+i\theta_{\mathrm{pwp}})\right)\;},
 $$
 
-Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one. The amplitude $A_{\vec p}$ is a length fixed by its square, $A_{\vec p}^{2}=\frac{c}{4\pi E_{\vec p}}$; the root that the standard normalisation prints is a half power of the base units and is not written.
+Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one. The amplitude $A_{\vec p}$ is a length fixed by its square, $A_{\vec p}^{2}=\frac{1}{4\pi E_{\vec p}}$; the root that the standard normalisation prints is a half power of the base units and is not written.
 
 and its adjoint as
 
@@ -138,7 +138,7 @@ $$
 
 The operator $a_{\mathrm{fop},\vec p}$ annihilates a particle of momentum $\vec p$ and $b_{\mathrm{fop},\vec p}$ annihilates an antiparticle; the two branches of the parent equation, distinguished by the sign of the frequency, become the particle and antiparticle branches.
 
-The biquaternion form of the expansion is the replacement of the scalar phase $\exp(2\pi \mp ip\cdot x)$ by a central $*$-unitary element built from the material four-wavevector $\tilde\Upsilon_{\Phi}=i\frac{E_{\vec p}}{c}e_t+\vec p$. The wave number is the whole of the phase, so no $\frac{1}{2\pi}$ is written after the division:
+The biquaternion form of the expansion is the replacement of the scalar phase $\exp(2\pi \mp ip\cdot x)$ by a central $*$-unitary element built from the material four-wavevector $\tilde\Upsilon_{\Phi}=iE_{\vec p} e_t+\vec p$. The wave number is the whole of the phase, so no $\frac{1}{2\pi}$ is written after the division:
 
 $$
 \mathrm{Sc}\!\left(\tilde\Upsilon_{\Phi}\tilde{R}_\Phi^{\natural}\right)=-\nu_t^{\prime}\,r'_t+\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)=-p\cdot x,
@@ -177,7 +177,7 @@ The Fock space is the **symmetric** algebra of the one-particle space,
 $$
 \mathcal{F}=\bigoplus_{n\ge0}\Big(\mathcal{H}_1^{\otimes n}\Big)_{+},
 \qquad
-\mathcal{H}_1=L^2\!\left(\mathbb{R}^3,\frac{d^3p}{h^{3}\,\frac{c}{4\pi E_{\vec p}}}\right),
+\mathcal{H}_1=L^2\!\left(\mathbb{R}^3,\frac{d^3p}{h^{3}\,\frac{1}{4\pi E_{\vec p}}}\right),
 $$
 
 with the occupation basis $|n_{\vec p_1},n_{\vec p_2},\dots\rangle$ and the vacuum $|0\rangle$ annihilated by every $a_{\mathrm{fop},\vec p}$ and $b_{\mathrm{fop},\vec p}$. The symmetric projection is the standard bosonic construction and is carried by the commutator, exactly as the companion article *Fock Space and Creation/Annihilation Operators in Biquaternionic Form* records. The scalar Fock space is standard and imported; the biquaternion framework contributes the central phase and the biquaternion-norm interpretation of the dispersion, and nothing algebraic.
@@ -187,10 +187,10 @@ The angle is $\theta_{\mathrm{spa}}=2\pi\vec\nu_\Phi\cdot\vec r$, the spatial pa
 
 ## The Hamiltonian, Momentum and Charge
 
-The Hamiltonian density is the time–time component of the canonical energy–momentum tensor; with $\xi_{\mathrm{fop}}$ carrying an inverse length and $r'_t$ a length, the density needs one factor $\frac{1}{2\pi}\,c$ to be an energy,
+The Hamiltonian density is the time–time component of the canonical energy–momentum tensor; with $\xi_{\mathrm{fop}}$ carrying an inverse length and $r'_t$ a length, the density needs one factor $\frac{1}{2\pi}$ to be an energy,
 
 $$
-H=\frac{1}{2\pi} c\int d^3r\left(\left(\partial\xi_{\mathrm{fop}}/\partial r'_t\right)^{\dagger} \partial\xi_{\mathrm{fop}}/\partial r'_t+\vec\nabla_\Phi\xi_{\mathrm{fop}}^{\dagger}\cdot\nabla\xi_{\mathrm{fop}}+4\pi^{2}\nu_m^{2}\xi_{\mathrm{fop}}^{\dagger}\xi_{\mathrm{fop}}\right).
+H=\frac{1}{2\pi}\int d^3r\left(\left(\partial\xi_{\mathrm{fop}}/\partial r'_t\right)^{\dagger} \partial\xi_{\mathrm{fop}}/\partial r'_t+\vec\nabla_\Phi\xi_{\mathrm{fop}}^{\dagger}\cdot\nabla\xi_{\mathrm{fop}}+4\pi^{2}\nu_m^{2}\xi_{\mathrm{fop}}^{\dagger}\xi_{\mathrm{fop}}\right).
 $$
 
 Substituting the mode expansion and using the commutators gives, before normal ordering,
@@ -224,7 +224,7 @@ The commutator of two field operators is not an operator but a multiple of the i
 
 $$
 \big[\xi_{\mathrm{fop}}(x),\xi_{\mathrm{fop}}^{\dagger}(y)\big]
-=\int\!\frac{d^3p}{h^{3}\,\frac{c}{4\pi E_{\vec p}}}
+=\int\!\frac{d^3p}{h^{3}\,\frac{1}{4\pi E_{\vec p}}}
 \left(\exp\!\big(i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\delta\tilde{R}_\Phi^{\natural})\big)-\exp\!\big(-i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\delta\tilde{R}_\Phi^{\natural})\big)\right)
 \equiv i\mathcal{P}_{\mathrm{PJ}}(x-y),
 $$
@@ -280,7 +280,7 @@ $$
 \left(a_{\mathrm{fop},\vec p}\exp\!\big(i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde{R}_{\Phi}^{\natural})\big)+{b_{\mathrm{fop},\vec p}}^\dagger \exp\!\big(-i\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde{R}_{\Phi}^{\natural})\big)\right),
 $$
 
-the phase being the central unitary built from the material four-wavevector $\tilde\Upsilon_{\Phi}=i\frac{E_{\vec p}}{c}e_t+\vec p$, with $E_{\vec p}$ and $\vec p$ its two coordinates; the mode commutators are $[a_{\mathrm{fop},\vec p},{a_{\mathrm{fop},\vec p^{\,\prime}}}^\dagger]=[b_{\mathrm{fop},\vec p},{b_{\mathrm{fop},2\pi\vec\nu_\Phi}}^\dagger]=h^{3}\delta^{(3)}(\vec p-\vec p^{\,\prime})$ and all others zero, and they reproduce the equal-time relation. The Fock space is the symmetric algebra of the one-particle space. The Hamiltonian is $:\!H\!:=\int\frac{d^3p}{h^{3}}E_{\vec p}(a_{\mathrm{fop}}^{\dagger}a_{\mathrm{fop}}+b_{\mathrm{fop}}^{\dagger}b_{\mathrm{fop}})$ after normal ordering, and the normal-ordered charge has particles and antiparticles of opposite sign.
+the phase being the central unitary built from the material four-wavevector $\tilde\Upsilon_{\Phi}=iE_{\vec p} e_t+\vec p$, with $E_{\vec p}$ and $\vec p$ its two coordinates; the mode commutators are $[a_{\mathrm{fop},\vec p},{a_{\mathrm{fop},\vec p^{\,\prime}}}^\dagger]=[b_{\mathrm{fop},\vec p},{b_{\mathrm{fop},2\pi\vec\nu_\Phi}}^\dagger]=h^{3}\delta^{(3)}(\vec p-\vec p^{\,\prime})$ and all others zero, and they reproduce the equal-time relation. The Fock space is the symmetric algebra of the one-particle space. The Hamiltonian is $:\!H\!:=\int\frac{d^3p}{h^{3}}E_{\vec p}(a_{\mathrm{fop}}^{\dagger}a_{\mathrm{fop}}+b_{\mathrm{fop}}^{\dagger}b_{\mathrm{fop}})$ after normal ordering, and the normal-ordered charge has particles and antiparticles of opposite sign.
 
 The field's value space is the centre $\mathbb{B}_{C}$, and the algebra supplies no ladder for it: no pair in $\mathbb{B}$ satisfies $[a_{\mathrm{fop}},a_{\mathrm{fop}}^{\dagger}]=e_t$, since the scalar part of a commutator vanishes while $2\,\mathrm{Sc}(e_t)=2$. The scalar mode algebra is thus the Weyl algebra of an imported module. The quantization is a transcription of standard canonical quantization into the framework's notation; its distinctive content is the central-valuedness of the field, the biquaternion-norm interpretation of the mass shell, and the explicit determination that this sector, alone among the three, receives nothing algebraic from $\mathbb{B}$.
 
@@ -302,7 +302,7 @@ The field's value space is the centre $\mathbb{B}_{C}$, and the algebra supplies
 | $\pi=\left(\partial\xi/\partial r'_t\right)^{\,*}$, $\pi^\dagger=\partial\xi/\partial r'_t$ | Conjugate momenta; Legendre transform regular |
 | $\tilde\Upsilon_{\Phi}=i\,\nu_t^{\prime}e_t+\vec\nu_\Phi=\tilde P_{\Phi}$, $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=-\nu_t^{\prime\,2}+\nu_{\Phi}^{2}=-\nu_m^{2}$ | Material four-wavevector and its norm, the mass shell |
 | $\exp(\pm i\theta_{\mathrm{pwp}})$, $\delta\tilde R_{\Phi}$ | Central plane-wave phase; the separation element of the commutator |
-| $E_{\vec p}=c\sqrt{\vec p^{\,2}+m^{2}c^{2}}$, $p\cdot x=\frac{1}{2\pi}\left(2\pi\nu_t^{\prime}r'_t-2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\right)$ | On-shell energy, and the action $\frac{1}{2\pi}$ times the phase |
+| $E_{\vec p}=\sqrt{\vec p^{\,2}+m^{2}}$, $p\cdot x=\frac{1}{2\pi}\left(2\pi\nu_t^{\prime}r'_t-2\pi\vec\nu_\Phi\cdot(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)\right)$ | On-shell energy, and the action $\frac{1}{2\pi}$ times the phase |
 | $a_{\mathrm{fop},\vec p},b_{\mathrm{fop},\vec p}$ | Particle and antiparticle annihilation operators |
 | $[a_{\mathrm{fop},\vec p},{a_{\mathrm{fop},\vec p^{\,\prime}}}^\dagger]=h^{3}\delta^{(3)}(\vec p-\vec p^{\,\prime})$ | Mode commutators |
 | $\mathcal{F}=\bigoplus_n(\mathcal{H}_1^{\otimes n})_+$ | Bosonic Fock space (symmetric algebra) |

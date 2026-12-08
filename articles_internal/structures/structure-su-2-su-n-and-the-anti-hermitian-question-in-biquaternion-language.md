@@ -14,7 +14,7 @@ The agreement is worth writing down because four things go wrong when the transl
 
 This article states the dictionary, proves the translation condition by condition, answers the question at $n=2$, and says exactly how much of the answer survives at $n>2$. It argues in one direction only: from the matrix statement to the biquaternion statement, with a warrant at each step.
 
-**What is taken as known.** The base, the subspaces and the four conjugations are *Algebra and Element Conventions*. The $2\times2$ image and its forcing are *Matrix Representations Conventions*, §*The $2\times2$ Pauli Representation*. The five statements of the Lie correspondence, the constants $[T_a,T_b]=-2\varepsilon_{abc}T_c$ and the basis $T_a=i\sigma_a$ are *The Lie Correspondence for the Special Unitary Groups*. The two frames and the material coordinate are *Frame and Metric Conventions*.
+**What is taken as known.** The base, the subspaces and the four conjugations are *Algebra and Element Conventions*. The $2\times2$ image and its forcing are *Matrix Representations Conventions*, §*The $2\times2$ Pauli Representation*. The five statements of the Lie correspondence, the constants $[T_a,T_b]=-2\varepsilon_{ab}T_c$ and the basis $T_a=i\sigma_a$ are *The Lie Correspondence for the Special Unitary Groups*. The two frames and the material coordinate are *Frame and Metric Conventions*.
 
 **One rule of use.** The three arrays $\sigma_1,\sigma_2,\sigma_3$ appear here as a dictionary and never as objects of the algebra, in the sense of *Matrix Representations Conventions*, §*The Rule on Pauli and Gamma Matrices*. Every statement that this article asserts is a statement about $\mathbb{B}$, and each is verified on the algebra itself, not on the arrays.
 
@@ -155,12 +155,12 @@ $$
 [\vec e_x,\vec e_y]=\vec e_x\vec e_y-\vec e_y\vec e_x=\vec e_z-(-\vec e_z)=2\vec e_z,
 $$
 
-and cyclically, so $[\vec e_a,\vec e_b]=2\varepsilon_{abc}\vec e_c$. The three real pure quaternions are closed under the commutator, and the constants are those of the vector product, up to the factor two. So the space is a Lie algebra isomorphic to $\mathfrak{so}(3)$, which is the classical fact that Hamilton's three imaginary units, under the commutator, give the rotations.
+and cyclically, so $[\vec e_a,\vec e_b]=2\varepsilon_{ab}\vec e_c$. The three real pure quaternions are closed under the commutator, and the constants are those of the vector product, up to the factor two. So the space is a Lie algebra isomorphic to $\mathfrak{so}(3)$, which is the classical fact that Hamilton's three imaginary units, under the commutator, give the rotations.
 
-**The correspondence with the corpus basis.** The corpus writes $T_a=i\sigma_a$ and $[T_a,T_b]=-2\varepsilon_{abc}T_c$. The dictionary gives $T_a=i\sigma_a=-\vec e_a$. Substituting into the bracket,
+**The correspondence with the corpus basis.** The corpus writes $T_a=i\sigma_a$ and $[T_a,T_b]=-2\varepsilon_{ab}T_c$. The dictionary gives $T_a=i\sigma_a=-\vec e_a$. Substituting into the bracket,
 
 $$
-[T_a,T_b]=[-\vec e_a,-\vec e_b]=[\vec e_a,\vec e_b]=2\varepsilon_{abc}\vec e_c=-2\varepsilon_{abc}T_c ,
+[T_a,T_b]=[-\vec e_a,-\vec e_b]=[\vec e_a,\vec e_b]=2\varepsilon_{ab}\vec e_c=-2\varepsilon_{ab}T_c ,
 $$
 
 which is the corpus relation. The apparent sign difference between $+2\varepsilon$ and $-2\varepsilon$ is entirely the minus sign inside the dictionary, and it is the first place where a hasty translation invents a sign.
@@ -169,8 +169,8 @@ which is the corpus relation. The apparent sign difference between $+2\varepsilo
 |---|---|---|
 | $T_a=i\sigma_a$ | $-\vec e_a$ | the corpus basis, eigenvalues $\pm i$ |
 | $J_a=\tfrac{i}{2}\sigma_a$ | $-\tfrac12\vec e_a$ | the physics normalisation |
-| $[T_a,T_b]=-2\varepsilon_{abc}T_c$ | $[\vec e_a,\vec e_b]=2\varepsilon_{abc}\vec e_c$ | the same relation |
-| $[J_a,J_b]=-\varepsilon_{abc}J_c$ | $[\vec e_a,\vec e_b]=2\varepsilon_{abc}\vec e_c$ | the same relation, halved |
+| $[T_a,T_b]=-2\varepsilon_{ab}T_c$ | $[\vec e_a,\vec e_b]=2\varepsilon_{ab}\vec e_c$ | the same relation |
+| $[J_a,J_b]=-\varepsilon_{ab}J_c$ | $[\vec e_a,\vec e_b]=2\varepsilon_{ab}\vec e_c$ | the same relation, halved |
 
 ## The Element $X$ and the Factor $i$
 
@@ -273,7 +273,7 @@ $$
 It is a legitimate object, and it is not a basis of $\mathfrak{su}(2)$ over the reals. The bracket is
 
 $$
-[\tilde S_a,\tilde S_b]=i\varepsilon_{abc}\tilde S_c ,
+[\tilde S_a,\tilde S_b]=i\varepsilon_{ab}\tilde S_c ,
 $$
 
 with the $i$ on the right-hand side, so the real span of the three is not closed: a real linear combination of $\tilde S_c$ cannot equal $i$ times one. The complex span is closed, and it is the complexification:
@@ -287,8 +287,8 @@ The real form is recovered by multiplying by $-i$, which gives $-\tfrac12\vec e_
 
 | triple | element | sector | bracket | real span closed |
 |---|---|---|---|---|
-| physics, Hermitian | $\tilde S_k=\tfrac12 i\vec e_k$ | $\mathbb{B}_{\Psi}$ | $[\tilde S_a,\tilde S_b]=i\varepsilon_{abc}\tilde S_c$ | no |
-| anti-Hermitian | $-\tfrac12\vec e_k$ | $\mathbb{B}_{\Phi}$ | $[-\tfrac12\vec e_a,-\tfrac12\vec e_b]=\tfrac12\varepsilon_{abc}\vec e_c$ | yes |
+| physics, Hermitian | $\tilde S_k=\tfrac12 i\vec e_k$ | $\mathbb{B}_{\Psi}$ | $[\tilde S_a,\tilde S_b]=i\varepsilon_{ab}\tilde S_c$ | no |
+| anti-Hermitian | $-\tfrac12\vec e_k$ | $\mathbb{B}_{\Phi}$ | $[-\tfrac12\vec e_a,-\tfrac12\vec e_b]=\tfrac12\varepsilon_{ab}\vec e_c$ | yes |
 
 The Casimir of the Hermitian triple is a real number, $\sum_{k\in\{x,y,z\}}\tilde S_k^{\,2}=\tfrac34$, which is $s(s+1)$ at $s=\tfrac12$ and agrees with *Conceptual Conventions*. The anti-Hermitian generator $-\tfrac12\vec e_k$ is $i$ times the Hermitian one, so its square is minus the square of that one and its Casimir is $-\tfrac34$. The sign of the Casimir is the sign of the sector, not a sign of the algebra.
 
@@ -442,7 +442,7 @@ The table states every step of the translation in one place. The left column is 
 | $\operatorname{tr}A=0$ | $Q_t=0$, no $e_t$ component |
 | $A^{\dagger}=A$ | $\tilde Q^{*}=\tilde Q$, the Hermitian subspace $\mathbb{B}_{\Psi}$ |
 | basis $\{i\sigma_1,i\sigma_2,i\sigma_3\}$ | basis $\{\vec e_x,\vec e_y,\vec e_z\}$, up to the sign of the dictionary |
-| $[T_a,T_b]=-2\varepsilon_{abc}T_c$ | $[\vec e_a,\vec e_b]=2\varepsilon_{abc}\vec e_c$ |
+| $[T_a,T_b]=-2\varepsilon_{ab}T_c$ | $[\vec e_a,\vec e_b]=2\varepsilon_{ab}\vec e_c$ |
 | $X=\tfrac{i}{2}(x\sigma_1+y\sigma_2+z\sigma_3)$ | $-\tfrac12(x\vec e_x+y\vec e_y+z\vec e_z)$, a real pure quaternion |
 | $X$ anti-Hermitian | a real pure quaternion is anti-Hermitian under the star |
 | $x\sigma_1+y\sigma_2+z\sigma_3$ Hermitian | $i(x\vec e_x+y\vec e_y+z\vec e_z)$, an imaginary pure quaternion |
@@ -460,7 +460,7 @@ In biquaternion language, $\mathfrak{su}(2)$ is the space of real pure quaternio
 
 The element $X=\tfrac{i}{2}(x\sigma_1+y\sigma_2+z\sigma_3)$ is anti-Hermitian because it is $-\tfrac12$ times a real pure quaternion, and a real pure quaternion is anti-Hermitian under the star. The factor $i$ in front of the Hermitian Pauli matrices is the same $i$ that the dictionary carries; the two multiply to $-1$, and the $-1$ is the global sign of the dictionary. There is no further rescaling.
 
-The Hermitian triple is the other sector: $i\vec q$, and its spin form $\tilde S_k=\tfrac12 i\vec e_k$. It satisfies $[\tilde S_a,\tilde S_b]=i\varepsilon_{abc}\tilde S_c$, so its real span is not a Lie algebra; the real form is obtained by multiplying by $-i$, which returns to $\mathbb{B}_{\Phi}$.
+The Hermitian triple is the other sector: $i\vec q$, and its spin form $\tilde S_k=\tfrac12 i\vec e_k$. It satisfies $[\tilde S_a,\tilde S_b]=i\varepsilon_{ab}\tilde S_c$, so its real span is not a Lie algebra; the real form is obtained by multiplying by $-i$, which returns to $\mathbb{B}_{\Phi}$.
 
 The anti-Hermitian choice is forced twice, by the bracket and by the exponential. The star is an anti-automorphism, so $[\tilde Q_1,\tilde Q_2]^{*}=-[\tilde Q_1^{*},\tilde Q_2^{*}]$, and $\mathbb{B}_{\Phi}$ is closed under the bracket while $\mathbb{B}_{\Psi}$ is not. And $\exp(tA)$ is unitary to first order exactly when $A^{\dagger}=-A$.
 
@@ -488,7 +488,7 @@ The inclusion $\mathfrak{so}(n)\subset\mathfrak{su}(n)$ is an inclusion of real 
 | $\tilde S_k=\tfrac12 i\vec e_k$ | the spin generator, Hermitian, with image $\tfrac12\sigma_k$ |
 | $\mathfrak{su}(n)$, $\mathfrak{u}(n)$ | the anti-Hermitian traceless, and the anti-Hermitian, $n\times n$ matrices |
 | $\mathrm{Sym}_0(n,\mathbb{R})$ | the real symmetric traceless $n\times n$ matrices |
-| $\varepsilon_{abc}$ | the Levi-Civita symbol, $\varepsilon_{123}=+1$ |
+| $\varepsilon_{ab}$ | the Levi-Civita symbol, $\varepsilon_{123}=+1$ |
 | $\vec u$ | a unit pure quaternion, the axis of a rotation |
 
 ## Further Reading
@@ -513,7 +513,7 @@ Scratch scripts under `/tmp/su2chk/`, outside the repository, recompute the clai
 | $\operatorname{tr}\mathsf{M}_2(\tilde Q)=2Q_t$ | $100$ random elements | $4.6\times10^{-16}$ |
 | a real pure quaternion is anti-Hermitian | $30$ random samples | $0$ |
 | a real pure quaternion is scalar-free | the same $30$ | $0$ |
-| $[\vec e_a,\vec e_b]=2\varepsilon_{abc}\vec e_c$ | all nine brackets | $0$ |
+| $[\vec e_a,\vec e_b]=2\varepsilon_{ab}\vec e_c$ | all nine brackets | $0$ |
 | $\mathfrak{su}(2)$ is closed under the bracket | $25$ pairs | $0$ |
 | the Hermitian pure space is not closed | $25$ pairs | the bracket is anti-Hermitian to $0$ and Hermitian to no closer than $1.05$ |
 | $\mathbb{B}_{\Phi}$ is closed under the bracket | $25$ pairs | $0$ |
@@ -521,12 +521,12 @@ Scratch scripts under `/tmp/su2chk/`, outside the repository, recompute the clai
 | $i\mathfrak{su}(2)$ is Hermitian | $25$ elements | $0$ |
 | $\mathsf{M}_2\bigl(-\tfrac12\vec q\bigr)=X$ | $50$ random $(x,y,z)$ | $0$ |
 | the sign is minus, not plus | the same $50$ with $+\tfrac12\vec q$ | fails by $2.78$ |
-| $[J_a,J_b]=-\varepsilon_{abc}J_c$ | all nine brackets | $0$ |
+| $[J_a,J_b]=-\varepsilon_{ab}J_c$ | all nine brackets | $0$ |
 | $\mathsf{M}_2\bigl(-\tfrac12\vec e_a\bigr)=J_a$ | the three units | $0$ |
 | $\mathsf{M}_2(-t\vec e_y)$ is the real antisymmetric matrix of the plane | $20$ random $t$ | $0$ |
 | only $\mathbb{R}\vec e_y$ is real inside $\mathfrak{su}(2)$ | $100$ random elements; then $-t\vec e_y$ and $-t\vec e_z$ | $0$ of $100$ have a real matrix; $\vec e_y$ real to $0$, $\vec e_z$ imaginary |
 | $\mathsf{M}_2(\tilde S_k)=\tfrac12\sigma_k$ | the three generators | $0$ |
-| $[\tilde S_a,\tilde S_b]=i\varepsilon_{abc}\tilde S_c$ | all nine brackets | $0$ |
+| $[\tilde S_a,\tilde S_b]=i\varepsilon_{ab}\tilde S_c$ | all nine brackets | $0$ |
 | the Casimir $\sum_{k\in\{x,y,z\}}\tilde S_k^{\,2}$ | the sum | $0.750+0.000i$ |
 | the real dimensions | $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$, $\mathbb{B}_V$, $\mathbb{B}_C$, the two scalar-free halves, $\mathbb{B}_{\Phi}\cap\mathbb{B}_C$ | $4,4,6,2,3,3,1$ |
 | $\mathbb{B}_{\Phi}=(\mathbb{B}_{\Phi}\cap\mathbb{B}_C)\oplus(\mathbb{B}_{\Phi}\cap\mathbb{B}_V)$ | the intersection ranks | $1+3=4$ |

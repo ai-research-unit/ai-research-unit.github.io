@@ -23,7 +23,7 @@ $\frac{\partial\varrho^{2}}{\partial t'}+\vec\nabla_\Phi\cdot(\varrho^{2}\frac{\
 
 ### 4. Order two is the quantum potential, and its ratio is not bounded
 
-The deleted term is $Q=-\frac{c}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$, the parent's own expression, the third term of the real line and the only term the limit deletes. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ and $\epsilon=1/(2\pi\nu_\Phi\sigma)$, $\frac{\lvert Q\rvert}{E-V}=\epsilon^{2}\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\rvert$:
+The deleted term is $Q=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$, the parent's own expression, the third term of the real line and the only term the limit deletes. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ and $\epsilon=1/(2\pi\nu_\Phi\sigma)$, $\frac{\lvert Q\rvert}{E-V}=\epsilon^{2}\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\rvert$:
 
 | $\lvert x\rvert/\sigma$ | $0$ | $1$ | $\sqrt2$ | $2$ | $3$ |
 | --- | --- | --- | --- | --- | --- |

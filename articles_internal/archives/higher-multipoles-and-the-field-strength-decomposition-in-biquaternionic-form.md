@@ -52,7 +52,7 @@ For radiation the cleanest bookkeeping is through the **radiation vector** of th
 $$
 \vec F(\vec u) = \int \vec J(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)\,\exp(-2\pi i\nu_t^{\prime}\vec u\cdot(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z))\,d^3r_2 ,
 \qquad
-2\pi\nu_t^{\prime} = \frac{\omega}{c} ,
+2\pi\nu_t^{\prime} = \omega  ,
 $$
 
 whose expansion in powers of $\nu_t^{\prime}\vec u\cdot(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z)$ is the multipole series in the long-wavelength limit. The term of order $\nu_t^{\prime\,n}$ contributes the two types of multipole of neighbouring orders,
@@ -102,7 +102,7 @@ so that each successive order is suppressed by two further powers of $\omega$ re
 The field strength in a medium is the pure-vector biquaternion
 
 $$
-\tilde{F} = i\vec E - c\vec B ,
+\tilde{F} = i\vec E - \vec B ,
 \qquad
 \vec H = \frac{\vec B}{\mu} ,
 $$
@@ -112,7 +112,7 @@ with vanishing scalar part. It is an element of the vector part of $\mathbb{B}$,
 $$
 i\vec E \in \mathbb{B}_{\Psi} ,
 \qquad
--c\vec B \in \mathbb{B}_{\Phi} ,
+-\vec B \in \mathbb{B}_{\Phi} ,
 \qquad
 \mathbb{B}_{\Psi} \cap \mathbb{B}_{\Phi} = \{0\} .
 $$
@@ -126,17 +126,17 @@ The split into electric and magnetic pieces is the projection onto the two real 
 $$
 \boxed{\;\tfrac{1}{2}\left(\tilde{F} + \tilde{F}^{*}\right) = i\vec E ,
 \qquad
-\tfrac{1}{2}\left(\tilde{F} - \tilde{F}^{*}\right) = -c\vec B\;}
+\tfrac{1}{2}\left(\tilde{F} - \tilde{F}^{*}\right) = -\vec B\;}
 $$
 
-with $\tilde{F}^{*} = i\vec E + c\vec B$. The Hermitian conjugate is thus the algebraic operation that separates the two fields. The decomposition is **not** Lorentz-covariant: a boost mixes the two summands, because it mixes $\vec E$ and $\vec B$. It is, however, rotation-covariant: a spatial rotation acts on $\vec E$ and $\vec H$ separately, so the split survives the rotation subgroup.
+with $\tilde{F}^{*} = i\vec E + \vec B$. The Hermitian conjugate is thus the algebraic operation that separates the two fields. The decomposition is **not** Lorentz-covariant: a boost mixes the two summands, because it mixes $\vec E$ and $\vec B$. It is, however, rotation-covariant: a spatial rotation acts on $\vec E$ and $\vec H$ separately, so the split survives the rotation subgroup.
 
 ### The Self-Dual Decomposition
 
 The second decomposition is by the Hodge dual. With the duality operation defined by its action on the fields,
 
 $$
-\star:\ (\vec E,\vec B)\ \longmapsto\ \left(c\,\vec B,\ -\frac{\vec E}{c}\right) ,
+\star:\ (\vec E,\vec B)\ \longmapsto\ \left(\,\vec B,\ -\vec E \right) ,
 \qquad
 \star^2 = -1 ,
 $$
@@ -165,7 +165,7 @@ $$
 \tilde{F}^{*} = i\vec N^* ,
 $$
 
-so that the self-dual half is the field strength itself and the anti-self-dual half is obtained from it by the dagger. The identity uses $\tilde{F}^{*} = i\vec E+c\vec B$ together with $\vec B=\mu\vec H$, so it holds for the real field; on the **complexified** field space the two halves are the independent projections of $F$ and the dagger is no longer the operation that produces the second from the first. For a real field, $\vec N^* = \overline{\vec N}$: the two chiralities are complex conjugates and carry the same six real components, so either alone encodes the whole field. On the complexified field space they are independent, and it is there that the decomposition is a genuine splitting; on the real field space it is the statement that the field is encoded by a single complex vector, its Riemann–Silberstein vector.
+so that the self-dual half is the field strength itself and the anti-self-dual half is obtained from it by the dagger. The identity uses $\tilde{F}^{*} = i\vec E+\vec B$ together with $\vec B=\mu\vec H$, so it holds for the real field; on the **complexified** field space the two halves are the independent projections of $F$ and the dagger is no longer the operation that produces the second from the first. For a real field, $\vec N^* = \overline{\vec N}$: the two chiralities are complex conjugates and carry the same six real components, so either alone encodes the whole field. On the complexified field space they are independent, and it is there that the decomposition is a genuine splitting; on the real field space it is the statement that the field is encoded by a single complex vector, its Riemann–Silberstein vector.
 
 ### The Relation of the Two Decompositions
 
@@ -187,7 +187,7 @@ for a real field. Each decomposition is a covariant splitting in its own categor
 The invariants sit naturally in the self-dual vector. The two field invariants are the real and imaginary parts of $\vec N\cdot\vec N$,
 
 $$
-\vec N\cdot\vec N = \left(\vec E^2 - c^2\vec B^2\right) + 2ic\,\vec E\cdot\vec B = I_1 + 2ic\,I_2 ,
+\vec N\cdot\vec N = \left(\vec E^2 - \vec B^2\right) + 2ic\,\vec E\cdot\vec B = I_1 + 2ic\,I_2 ,
 $$
 
 and the biquaternion norm of the field-strength biquaternion vanishes exactly when the Riemann–Silberstein vector is null, which is the condition for a radiation field.
@@ -210,7 +210,7 @@ A four-dimensional rotation module cannot contain a $D^{(l)}$ with $l\ge2$: the 
 
 At each order $l\ge1$ the field carries two multiplet types, an electric one and a magnetic one, and the two decompositions of $\tilde{F}$ relate to them in different ways.
 
-**The multipole types and the Hermitian decomposition.** The electric and magnetic multipole types are distinguished by **parity**: an electric $l$-pole has parity $(-1)^l$ and a magnetic $l$-pole parity $(-1)^{l+1}$, and in the vector-spherical-harmonic basis the magnetic family is $\vec Y_{l\,n_{\mathrm{mag}}}$ and the electric family $\vec u_r\times\vec Y_{l\,n_{\mathrm{mag}}}$. This is *not* the Hermitian split of the field strength. The Hermitian split separates the electric **field** from the magnetic **field**, $\tfrac{1}{2}(\tilde{F}+\tilde{F}^{*}) = i\vec E$ and $\tfrac{1}{2}(\tilde{F}-\tilde{F}^{*}) = -c\vec B$, and a radiating multipole of either type has both an electric and a magnetic field. The two distinctions coincide only in the static limit: a static charge distribution has $\vec B = 0$, so its multipole fields are purely Hermitian, and a stationary current has $\vec E = 0$, so its multipole fields are purely anti-Hermitian. In that limit, and only there, the electric multipoles $E_l$ are Hermitian fields and the magnetic multipoles $M_l$ anti-Hermitian ones.
+**The multipole types and the Hermitian decomposition.** The electric and magnetic multipole types are distinguished by **parity**: an electric $l$-pole has parity $(-1)^l$ and a magnetic $l$-pole parity $(-1)^{l+1}$, and in the vector-spherical-harmonic basis the magnetic family is $\vec Y_{l\,n_{\mathrm{mag}}}$ and the electric family $\vec u_r\times\vec Y_{l\,n_{\mathrm{mag}}}$. This is *not* the Hermitian split of the field strength. The Hermitian split separates the electric **field** from the magnetic **field**, $\tfrac{1}{2}(\tilde{F}+\tilde{F}^{*}) = i\vec E$ and $\tfrac{1}{2}(\tilde{F}-\tilde{F}^{*}) = -\vec B$, and a radiating multipole of either type has both an electric and a magnetic field. The two distinctions coincide only in the static limit: a static charge distribution has $\vec B = 0$, so its multipole fields are purely Hermitian, and a stationary current has $\vec E = 0$, so its multipole fields are purely anti-Hermitian. In that limit, and only there, the electric multipoles $E_l$ are Hermitian fields and the magnetic multipoles $M_l$ anti-Hermitian ones.
 
 **The multipole types and the self-dual decomposition.** In the radiation field the two chiral halves are the two **helicities**. For each order $l$ the self-dual part carries one circular polarisation and the anti-self-dual part the other, and the electric and magnetic multiplet types are the parity-even and parity-odd combinations of the two helicity amplitudes, related to them by the same linear transformation that relates linear to circular polarisation. The reason is that parity exchanges the two chiral halves. Spatial inversion acts on the fields by $\vec E\mapsto-\vec E$ and $\vec B\mapsto\vec B$, so on the Riemann–Silberstein vector it acts as
 
@@ -232,7 +232,7 @@ A single chirality is therefore exchanged with the other and has no definite par
 
 ### The Radiation Field
 
-For radiation the two decompositions meet a third property. In the far zone the field is transverse and balanced, $\vec E\cdot\vec B = 0$ and $\vec E^2 = c^2\vec B^2$, so both invariants vanish and
+For radiation the two decompositions meet a third property. In the far zone the field is transverse and balanced, $\vec E\cdot\vec B = 0$ and $\vec E^2 = \vec B^2$, so both invariants vanish and
 
 $$
 \vec N\cdot\vec N = 0 ,
@@ -242,9 +242,9 @@ $$
 
 The field-strength biquaternion of a radiation field is a **zero divisor**: a radiation field is null, whether it is an electric or a magnetic multipole, and the null property is shared by the whole far-zone tower.
 
-A further simplification occurs for definite helicity. With the corpus's $\exp(-i\theta_{\mathrm{pwt}})$ convention, for which a positive-frequency plane wave has $\vec B = \vec u\times\vec E/c$, a circularly polarised wave of one handedness satisfies $\vec B = -i\,\vec E/c$ as a complex amplitude and the other handedness satisfies $\vec B = +i\,\vec E/c$. For the first,
+A further simplification occurs for definite helicity. With the corpus's $\exp(-i\theta_{\mathrm{pwt}})$ convention, for which a positive-frequency plane wave has $\vec B = \vec u\times\vec E$, a circularly polarised wave of one handedness satisfies $\vec B = -i\,\vec E$ as a complex amplitude and the other handedness satisfies $\vec B = +i\,\vec E$. For the first,
 
-Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t/c$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
+Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
 
 $$
 \vec N^* = \vec E - ic\,\vec B = 0 ,
@@ -279,10 +279,10 @@ The Hermitian decomposition, by contrast, is not preserved. A boost with velocit
 $$
 \vec E_2 = \gamma\left(\vec E + \vec v\times\vec B\right) - \frac{\gamma-1}{v^2}\left(\vec v\cdot\vec E\right)\vec v ,
 \qquad
-\vec B_2 = \gamma\left(\vec B - \frac{1}{c^2}\,\vec v\times\vec E\right) - \frac{\gamma-1}{v^2}\left(\vec v\cdot\vec B\right)\vec v ,
+\vec B_2 = \gamma\left(\vec B - 1 \,\vec v\times\vec E\right) - \frac{\gamma-1}{v^2}\left(\vec v\cdot\vec B\right)\vec v ,
 $$
 
-with $\gamma = (1-v^2/c^2)^{-1/2}$, so a purely electric field acquires a magnetic part and vice versa. This is the algebraic content of the statement that the two summands $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are not separately Lorentz-covariant.
+with $\gamma = (1-v^2)^{-1/2}$, so a purely electric field acquires a magnetic part and vice versa. This is the algebraic content of the statement that the two summands $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ are not separately Lorentz-covariant.
 
 ### The Mixing of the Electric and Magnetic Multiplets
 
@@ -371,15 +371,15 @@ The tower grows without bound in the function space, while the value algebra sta
 
 The multipole series of a bounded source is the decomposition of the field's angular dependence into irreducible rotation representations, $L^2(S^2) = \bigoplus_{l\ge0}D^{(l)}$, with one electric multiplet $E_l$ and one magnetic multiplet $M_l$ at each order $l\ge1$. The order $l$ is a property of the function space; the value of the field at a point is an element of the four-dimensional algebra $\mathbb{B} = D^{(0)}\oplus D^{(1)}$, which carries the monopole and the dipole and no higher order, and the multipole moments are functionals of the source rather than algebra elements.
 
-The field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$ admits two decompositions of its six-real-dimensional vector part. The **Hermitian decomposition** separates the electric and magnetic fields,
+The field-strength biquaternion $\tilde{F} = i\vec E - \vec B$ admits two decompositions of its six-real-dimensional vector part. The **Hermitian decomposition** separates the electric and magnetic fields,
 
 $$
 \boxed{\;\tfrac{1}{2}\left(\tilde{F}+\tilde{F}^{*}\right) = i\vec E\in\mathbb{B}_{\Psi} ,
 \qquad
-\tfrac{1}{2}\left(\tilde{F}-\tilde{F}^{*}\right) = -c\vec B\in\mathbb{B}_{\Phi}\;}
+\tfrac{1}{2}\left(\tilde{F}-\tilde{F}^{*}\right) = -\vec B\in\mathbb{B}_{\Phi}\;}
 $$
 
-and is rotation-covariant but not boost-covariant. It coincides with the electric/magnetic multipole distinction only in the static limit: a static charge distribution gives a purely Hermitian field strength and a stationary current a purely anti-Hermitian one, while a radiating multipole of either type has both parts. The **self-dual decomposition** uses the Hodge dual $\star:(\vec E,\vec B)\mapsto(c\vec B,-\vec E/c)$, $\star^2 = -1$, and the Riemann–Silberstein vector $\vec N = \vec E+ic\vec B$ with $\star\vec N = -i\vec N$; its two halves are $\tilde{F} = i\vec N$ and $\tilde{F}^{*} = i\vec N^*$ with $\vec N^* = \vec E-ic\vec B$. It is Lorentz-covariant, and for radiation its two halves are the two helicities, so that a circularly polarised multipole of definite helicity lies entirely in one half.
+and is rotation-covariant but not boost-covariant. It coincides with the electric/magnetic multipole distinction only in the static limit: a static charge distribution gives a purely Hermitian field strength and a stationary current a purely anti-Hermitian one, while a radiating multipole of either type has both parts. The **self-dual decomposition** uses the Hodge dual $\star:(\vec E,\vec B)\mapsto(\vec B,-\vec E)$, $\star^2 = -1$, and the Riemann–Silberstein vector $\vec N = \vec E+ic\vec B$ with $\star\vec N = -i\vec N$; its two halves are $\tilde{F} = i\vec N$ and $\tilde{F}^{*} = i\vec N^*$ with $\vec N^* = \vec E-ic\vec B$. It is Lorentz-covariant, and for radiation its two halves are the two helicities, so that a circularly polarised multipole of definite helicity lies entirely in one half.
 
 Under a boost, $\tilde{F}_2 = \tilde{U}^{\natural}\tilde{F}\tilde{U}$, the two chiralities transform independently, $\vec N_2 = \Lambda\vec N$ with $\Lambda\in SO(3,\mathbb{C})$, $\Lambda^{\mathsf{T}}\Lambda = I_3$, $\det\Lambda = 1$, and $\vec N_2^{*} = \Lambda^{*}\vec N^*$, while the Hermitian halves mix: the electric and magnetic multipole types rotate into one another, with the dipole illustration $\vec m = \tfrac{1}{2}\vec p\times\vec v$ and the quadrupole analogue, because a boost does not preserve parity. The covariant pairing combines $E_l$ and $M_l$ into the covariant multipole tensor of rank $l$; the long-wavelength pairing in the radiation vector is $E_{l+1}\leftrightarrow M_l$ at order $\nu_t^{\prime\,l}$. The order $l$ is not a Lorentz invariant: it is a rest-frame label, since a boost transforms the argument of the field as well as its value. A radiation field is null, $\langle\tilde{F}\rangle_{\natural} = 0$.
 
@@ -396,11 +396,11 @@ The multipole series and the two decompositions act on different spaces. The dec
 | $\mathbb{B}_{C}, \mathbb{B}_{V}$ | Centre and complex vector part of $\mathbb{B}$ |
 | $\tilde\nabla_\Phi = e_t\,\partial/\partial R_t+\vec\nabla_\Phi$ | Biquaternionic gradient |
 | $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= \Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ | d'Alembertian (series convention) |
-| $\tilde{F} = i\vec E-c\vec B$ | Field-strength biquaternion (pure vector) |
+| $\tilde{F} = i\vec E-\vec B$ | Field-strength biquaternion (pure vector) |
 | $\tilde{F}^{*}$ | Hermitian conjugate of $\tilde{F}$ |
 | $\vec N = \vec E+ic\vec B$ | Riemann–Silberstein vector (self-dual) |
 | $\vec N^* = \vec E-ic\vec B$ | Anti-self-dual combination, $\vec N^* = \overline{\vec N}$ for a real field |
-| $\star$ | Hodge dual, $\star(\vec E,\vec B) = (c\vec B,-\vec E/c)$, $\star^2 = -1$ |
+| $\star$ | Hodge dual, $\star(\vec E,\vec B) = (\vec B,-\vec E)$, $\star^2 = -1$ |
 | $I_1, I_2$ | Field invariants, $\vec N\cdot\vec N = I_1+2icI_2$ |
 | $\langle\tilde{F}\rangle_{\natural} = \tilde{F}\tilde{F}^{\natural}$ | Biquaternion norm; $\langle\tilde{F}\rangle_{\natural} = 0$ for a radiation field |
 | $D^{(l)}$ | Irreducible rotation representation of dimension $2l+1$ |
@@ -410,7 +410,7 @@ The multipole series and the two decompositions act on different spaces. The dec
 | $\vec Y_{l\,n_{\mathrm{mag}}} = \vec LY_{l\,n_{\mathrm{mag}}}/\sqrt{l(l+1)}$ | Vector spherical harmonic (magnetic family) |
 | $\vec u_r\times\vec Y_{l\,n_{\mathrm{mag}}}$ | Electric family of vector spherical harmonics |
 | $\vec F(\vec u) = \int\vec J\,\exp(-ik_{t}^{\prime}\vec u\cdot(r_{2x}\,\vec e_x+r_{2y}\,\vec e_y+r_{2z}\,\vec e_z))d^3r_2$ | Radiation vector |
-| $2\pi\nu_t^{\prime} = \omega/c$ | Wavenumber of the radiated wave |
+| $2\pi\nu_t^{\prime} = \omega$ | Wavenumber of the radiated wave |
 | $\vec p$, $\vec m$ | Electric and magnetic dipole moments |
 | $\mathcal{Q}_{ij}$, $M_{ij}$ | Electric and magnetic quadrupole moments |
 | $\tilde{U}\in\mathbb{B}_{\Psi}$ | Boost biquaternion, $\tilde{F}_2 = \tilde{U}^{\natural}\tilde{F}\tilde{U}$ |

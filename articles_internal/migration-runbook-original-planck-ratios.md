@@ -10,10 +10,10 @@ passed the sweep while carrying `k_B`, because the sweep has never seen `k_B`.
 
 | instrument | what it can see | reading now |
 |---|---|---|
-| `migration_sweep.py --all` | the unit shapes, `\hbar`, `h`-products, an emptied `\frac` | **2 232 files, 0 failing, 0 hard**, 6 `word` and 530 `mixed` (review), 0 `empty` |
+| `migration_sweep.py --all` | the unit shapes, `\hbar`, `h`-products, an emptied `\frac` | **2 904 files, 0 failing, 0 hard**, 8 `word` and 593 `mixed` (review), 77 `angle`, 0 `markup`, 0 `empty` |
 | `migration_gate.py FILE` | nine shapes, per page | **passes on every changed corpus file**; it is not run on this note, which quotes the banned shapes |
 | `migration_constants_scan.py --all` | `k_B`, `\epsilon_0`, `\mu_0`, `G`, `\hbar`, bare `h` | **525 files: `k_B` 0, `\epsilon_0` 9, `\mu_0` 6, `G` 0**, `\hbar` 0, `h?` 3 241 (a read) |
-| `migration_c_scan.py --all` | the letter `c` inside math spans | **open 703 files / 1 396 work / 2 786 names**; medium 140 / 3 555 work, ghost 58 / 301, field 45 / 170, name 23 / 144, stated 11 / 112, exempt 4 / 63 |
+| `migration_c_scan.py --all` | the letter `c` inside math spans | **open 643 files / 1 652 work / 4 527 names**; medium 232, name 168, ghost 60, field 45, stated 10, exempt 28 |
 
 **No page carries the sweep's exemption marker** (`<!-- migration: dimensional audit`), which is the string
 `EXEMPT_MARK` reads. The bare word `migration:` is another matter and appears in **seven corpus pages** — the two
@@ -57,7 +57,7 @@ pass is done, and no page may claim it is.
 
 | # | remaining | size | what it needs |
 |---|---|---|---|
-| 1 | **the letter $c$, page by page** | **786 open files, 1 870 working sites** (`migration_c_scan.py --all`), against 2 890 names | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. The census's `named` column also misses $c$ as a *scalar field* (`\partial^{2}c`, `f/A+c`), so the top of the work ranking is false work: the first four pages by raw count are two gauge parameters and a colour index |
+| 1 | **the letter $c$, page by page** | **643 open files, 1 652 working sites** (`migration_c_scan.py --all`), against 4 527 names | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read. The census's `named` column also misses $c$ as a *scalar field* (`\partial^{2}c`, `f/A+c`), so the top of the work ranking is false work: the first four pages by raw count are two gauge parameters and a colour index |
 | 2 | **bare dimensionful numbers** | 529 `mixed` lines, none hard | a reader pass; the last thing to do, not the first. `mixed` is where a surviving count of an old unit hides |
 | 3 | ~~seven dead `**Source.**` lines~~ **closed** | 7 → **0** | written as history: each line keeps its live sources and says in words what the dead one was and where its argument went; no pointer is written (§*The seven dead Source lines*) |
 | 4 | ~~four absent link targets~~ **closed** | 4 / 7 sites → **0** | one stale slug repaired, one stale link in this runbook repaired, two were inline code in audit notes and were never links (§*The four dead link targets*) |
@@ -106,6 +106,96 @@ remains is a decision about which page is a medium page, not a substitution.**
 **A zero is a snapshot.** Re-run the sweep at the head of every session: two of the notes converted in these passes were
 being edited while they were migrated — the three-carriers note arrived with half its substitutions applied — and
 `the-classical-and-the-quantum-are-two-derivatives-of-one-function` changed under the conversion twice.
+
+## The twelfth pass, 2026-12-09 — the archives' mechanical half, nine defects, and the number that is not conversion
+
+The queue at the head of this pass was the archive corpus: pages the earlier passes had called *open* and the
+converter had refused, because a page is converted whole or not at all. The pass ran the converter over the archives
+and over the live corpus again. It converted **443 pages and 2 711 working sites** (225 archive files, 218 live), and
+**256 of the 443 now carry no $c$ in any span**. Measured with the census of this pass, the corpus read **4 363**
+working sites at the head of the pass and reads **1 652** now; the difference is exactly the 2 711 sites the
+converter removed. The rest of this section is the part that matters, because every defect below was invisible to
+every instrument in the table at the top of this note.
+
+### What the pass converted, by family
+
+- **the four biquaternion pages that had blocked for two passes**: `exercise-the-non-relativistic-limit-and-the-pauli-equation`
+  (147 sites), `pair-creation-in-a-bounded-region` (125), `the-dirac-oscillator` (96), `the-klein-paradox` (69), and the
+  Pauli exercise's simplified twin (61). Each was blocked by one span, not by its volume;
+- **the practice-and-records family** in `archives/`: the pass-11 census called it 355 pages and 4 113 sites; what the
+  converter could take without an edit is what it took, and what is left is listed below;
+- **218 live pages** with one or two sites each, none of them convertible before this pass because of the rule defects.
+
+### The nine defects, and none of them was visible to an instrument
+
+| # | defect | what it produced | how it was caught |
+|---|---|---|---|
+| 1 | the letter deleted before a relation | `c\neq 1` → $\neq1$, a relation with no left side | reading a converted page |
+| 2 | the thin space eaten with the letter | `\varkappa c\,F` → `\varkappaF`, two symbols glued | reading a converted page |
+| 3 | only `/c^2` handled, not `/c^4` | `v^4^4`, a double superscript KaTeX rejects | the `^\d\^` pattern |
+| 4 | the census's shape regex fixed at `c^2` | `\epsilon_0c^{3}m^{2}` survives on a page the sweep calls clean; 18 pages were reopened and converted | a page that read clean and printed $c$ |
+| 5 | an emptied span | `$c^{-3}$` → `$$`, which breaks the `$` parity and the build | the sweep's `markup` column |
+| 6 | a garbled character class in the power rule (`[)\}\]],;]` — the class closes early) | the rule matched almost nothing for several rounds; a page of 147 sites read as unconvertible | testing one stubborn page by hand |
+| 7 | the trailing-factor deletion firing after a sign macro | `$\pm c$` → `$\pm$` | the `\pm` census of the changed lines |
+| 8 | `$c=1$` deleted as a whole span | `$$` in the middle of a sentence: **14 parities in 13 live pages**, found only when the pass was run over the live corpus, and rolled back | the sweep, after the fact |
+| 9 | `\mathrm c` — the critical field $F_{\mathrm c}$, the transpose $Q_{\mathrm c}$ | the letter deleted, leaving `\mathrm}`: invalid TeX that KaTeX *silently* renders as a red error and no Python tool sees | a spot-check of one added line |
+
+Defects 6 and 9 are the two the instruments cannot be taught to see: one is a rule that never fires, the other is text
+that is *valid markdown, valid ASCII and invalid TeX*. The converter now masks `\mathrm c` before substituting, refuses a
+span that is only the declaration, and `damaged()` reports an odd `$` count per line and an argless font macro. The
+43 occurrences of defect 9 in four pages were repaired by hand; defect 8's pages were reverted and are listed as work.
+
+### The 165 pages and 1 328 sites that were never converted
+
+Mid-pass the census was corrected (`NUMERIC_NAME` no longer matches `\check c`, `c(M)`, `\det c`; the `c2` class now
+sees powers 2–5). On the same text, before and after that correction, **165 pages and 1 328 sites left the `open`
+class without a character changing**: 124 open→name (91 of them pages that *name* $c$ — `\check c`, `c(M)`, `\det c`,
+`Spin^c` — and 33 that define a numeric $c$), 42 open→medium (a sound speed of their own), 2 stated→name, 2
+name→medium. Any report that reads a fall in the queue as conversion is wrong by that much. This note now quotes the
+two numbers apart: 3 120 sites → 1 792 at the moment of the correction, and 4 363 → 1 652 over the whole pass, of
+which only 2 711 is conversion.
+
+### What remains, and why it is a reading queue and not a substitution queue
+
+| | open files | working sites | large classes |
+|---|---|---|---|
+| archives | 103 | 831 | bare 435, `c^2` 240, `mc` 98, quotient 51, `ct` 7 |
+| live corpus | 540 | 821 | the same families, dominated by `$c=1$` and symbol-table cells |
+
+The archives' residual is not formula work. It is: matrix names (`\mathrm{Det}(\mathbf c)`, `c_{00}c_{11}-c_{01}c_{10}`),
+standalone `$c$` in prose, symbol lists (`a,b,c,d,e,f,g,h`), and formulas whose $c$ is a coefficient of a *named*
+object. The live residual's dominant blocker is `$c=1$` as a whole span — 220 live pages carry it in a conventions
+sentence or a symbol-table cell, and no substitution can rewrite the sentence around it.
+
+### The judgement calls this pass made, and their scope
+
+- **`O(c^{-n})` → `O(v^{n})`** — 10 sites in 4 pages, the Foldy–Wouthuysen and hydrogen family, where the expansion
+  parameter is the velocity and the eleventh pass already rewrote `v/c→0` as `v→0`. Recorded here because it is the
+  first half of item 2 of *What remains* answered, and the rest of that item still needs the author;
+- **the Pauli exercise's method sentence rewritten** — it read "carries $c$ where a rate meets a length; nothing is set
+  to one", which described the parent and contradicted the page it sits on. It now says the speed is one and does not
+  appear. This sentence was the single blocker of 147 sites;
+- **`$\pm c$` → `$\pm1$`** — two sites, both "eigenvalues $\pm c$".
+
+### KaTeX is not a gate, and the house style already renders red
+
+`article_template.html` renders client-side with `throwOnError: false` and `errorColor: '#c00'`: invalid TeX is a red
+string in the reader's browser, never a build failure, and no script in this repository parses it. A check is possible
+(`npx katex@0.16.9`), and run over this pass's 443 changed pages it reports no new failure beyond the classes repaired
+above — but its baseline is **751 failing spans at HEAD**, and the largest class is the corpus's own house style:
+`v_\imath` fails in KaTeX 0.16.9 while `v_{\imath}` renders, because `\imath` expands through `\html@mathml` and an
+unbraced subscript does not take it. `\cir` (e.g. `45^{\cir}`) is undefined in the template and renders red too. Those
+are pre-existing and out of this migration's scope, but anyone who proposes "validate with KaTeX" has to fix them
+first, or the check is 751 false alarms.
+
+### The state after the pass
+
+- `migration_sweep.py --all`: **2 904 files, 0 failing, 0 hard**, `markup` 0, `empty` 0, `word` 8, `mixed` 593,
+  `angle` 77;
+- `migration_c_scan.py --all`: **open 643 files / 1 652 sites / 4 527 names**; medium 232, name 168, ghost 60,
+  field 45, stated 10, exempt 28;
+- the working tree holds 443 converted pages and the two tools; no commit was made in this pass.
+
 
 ## Read These First
 

@@ -15,7 +15,7 @@ Position in the block. This is the charged companion of [The Fourier Transform a
 
 ## Conventions
 
-The charged companion's: $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ with $\omicron_{\mathrm{pot}}$ and $\vec A$ real, the coupling $\varkappa$ being minus the electric charge, the covariant derivative $\partial_{\imath}+2\pi i\varkappaA_{\imath}$, and the local transformation $\digamma_{\mathrm{cph}}=\exp(2\pi i\varkappa\Gamma)$ with $\Gamma$ real. The field is central, $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon\,e_t$, and the two invariants are
+The charged companion's: $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$ with $\omicron_{\mathrm{pot}}$ and $\vec A$ real, the coupling $\varkappa$ being minus the electric charge, the covariant derivative $\partial_{\imath}+2\pi i\varkappaA_{\imath}$, and the local transformation $\digamma_{\mathrm{cph}}=\exp(2\pi i\varkappa\Gamma)$ with $\Gamma$ real. The field is central, $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon\,e_t$, and the two invariants are
 
 $$
 \vec\pi=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}-q\vec A=\vec\nabla_\Phi S-q\vec A,
@@ -100,7 +100,7 @@ The objection, and the answer. The objection is that the flux term is a represen
 
 ## Two Supports, One Field
 
-The transform of a solution is a measure on a support, and which support depends on the variable. In the canonical variable the support is the free shell $\mathcal E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}$; in the kinetic variable it is the same shell translated by the potential. Since the two variables differ by a local transformation, and a local transformation of a linear phase translates the support, the two supports are the same set of physical states written in two charts.
+The transform of a solution is a measure on a support, and which support depends on the variable. In the canonical variable the support is the free shell $\mathcal E^{2}-\lvert\vec p\rvert^{2}=m^{2}$; in the kinetic variable it is the same shell translated by the potential. Since the two variables differ by a local transformation, and a local transformation of a linear phase translates the support, the two supports are the same set of physical states written in two charts.
 
 What that buys the fluid reading is one sentence. The velocity is $\vec\pi/m$, so it is the kinetic label over the mass; a mode's velocity is therefore read from the kinetic support and not from the canonical one. The chart in which the support is free is the chart in which the fluid is not, and the chart in which the fluid's velocity is the label is the chart in which the support is translated. The free companion's maxim that the canonical flow is irrotational and the kinetic flow is the field's is the same statement seen from the two charts.
 
@@ -141,7 +141,7 @@ The field has two supports, the free shell in the canonical variable and the tra
 | Symbol | Meaning |
 |---|---|
 | $\varkappa$ | The coupling; minus the electric charge |
-| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ | The connection |
+| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$ | The connection |
 | $\vec\pi=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}-q\vec A$ | The kinetic momentum |
 | $\mathcal E=-\frac{1}{2\pi}\partial_{t'}\theta_{\mathrm{pha}}+\varkappa\omicron_{\mathrm{pot}}$ | The kinetic energy |
 | $\vec v=\vec\pi/m$ | The velocity |

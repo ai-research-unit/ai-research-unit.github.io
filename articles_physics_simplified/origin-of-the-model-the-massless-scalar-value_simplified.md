@@ -81,7 +81,7 @@ With no quadratic term to set a scale and no tree curvature to choose a directio
 chooses $\mathsf U_{\mathrm{dir}}$, and what produces the masses? The one-loop effective potential must do all three:
 
 $$
-V_{\mathrm{eff}}(\phi\mathsf U_{\mathrm{dir}})=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\Bigl(\ln\frac{\phi^{2}}{\mu^{2}}+c(\mathsf U_{\mathrm{dir}})\Bigr)\Bigr],
+V_{\mathrm{eff}}(\phi\mathsf U_{\mathrm{dir}})=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\Bigl(\ln\frac{\phi^{2}}{\mu^{2}}+(\mathsf U_{\mathrm{dir}})\Bigr)\Bigr],
 $$
 
 with $A$ from the scalar Hessian, the massive connections and the fermion determinant. The logarithm is the

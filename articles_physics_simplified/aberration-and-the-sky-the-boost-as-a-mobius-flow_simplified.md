@@ -41,7 +41,7 @@ the projective version of the defining action on the spinor — the matrix multi
 
 ### 2. The aberration formula, from the congruence
 
-Let an observer move with velocity $\beta c$ ($\beta$ the speed in units of $c$) along the $z$ axis; a ray the rest observer sees at angle $\theta$ from the axis is seen by the moving observer at $\theta'$ with
+Let an observer move with velocity $\beta$ ($\beta$ the speed) along the $z$ axis; a ray the rest observer sees at angle $\theta$ from the axis is seen by the moving observer at $\theta'$ with
 
 $$
 \cos\theta'=\frac{\cos\theta+\beta}{1+\beta\cos\theta},

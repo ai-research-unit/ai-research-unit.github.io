@@ -40,7 +40,7 @@ The connection. $\tilde A_\Phi=i a'_t e_t+\vec A$ with real components, $ϙ$ the
 The functional. The coupled companion's action is
 
 $$
-S=\int\mathrm{d}^{4}\varrho\;\Bigl[-\frac{1}{2\pi}c\,\rho_{\mathrm{num}}\,\partial_{r'_t}\theta_{\mathrm{pha}}-\rho_{\mathrm{num}}\,V\Bigr],
+S=\int\mathrm{d}^{4}\varrho\;\Bigl[-\frac{1}{2\pi}\,\rho_{\mathrm{num}}\,\partial_{r'_t}\theta_{\mathrm{pha}}-\rho_{\mathrm{num}}\,V\Bigr],
 $$
 
 with $\rho_{\mathrm{num}}$ the frame density and $V$ the potential's scalar part in the frame.
@@ -157,7 +157,7 @@ The coupled Dirac polar action varies into the charged spin-half fluid's equatio
 | $\mathcal A_{\mathrm{gco},\imath}$ | $\mathcal A_{\imath}+2\pi iϙA_{\imath}$ |
 | $\vec\pi=\vec p-q\vec A$ | mechanical momentum |
 | $\vec u_{\mathrm{rot}}$ | boost axis in the body frame |
-| $p_{\theta_{\mathrm{axr}}}$ | spin momentum, $-\frac{1}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$ |
+| $p_{\theta_{\mathrm{axr}}}$ | spin momentum, $-\frac{1}{2\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$ |
 | $V$ | potential, frame-dependent and phase-independent |
 | $ϙ$, $q=-ϙ$ | coupling and electric charge |
 

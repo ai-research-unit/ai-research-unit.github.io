@@ -121,12 +121,12 @@ $$
 In the biquaternion algebra both are read off the **same product** $\vec\mu\,\vec B$:
 
 $$
-E = \mathrm{Sc}\!\left(\vec\mu\,\vec B\right),
+E = \mathrm{S}\!\left(\vec\mu\,\vec B\right),
 \qquad
 \vec\tau = \mathrm{Vect}\!\left(\vec\mu\,\vec B\right),
 $$
 
-where $\mathrm{Sc}$ and $\mathrm{Vect}$ are the scalar and vector parts. The energy is the scalar part and the torque the vector part, and no second product is needed. This is the biquaternion form of the elementary fact that the magnetic interaction is a single bilinear of two axial vectors, whose symmetric part is the energy and whose antisymmetric part is the torque.
+where $\mathrm{S}$ and $\mathrm{Vect}$ are the scalar and vector parts. The energy is the scalar part and the torque the vector part, and no second product is needed. This is the biquaternion form of the elementary fact that the magnetic interaction is a single bilinear of two axial vectors, whose symmetric part is the energy and whose antisymmetric part is the torque.
 
 The energy has its minimum when the moment is aligned with the field, $E = -\mu B$, and its maximum when it is anti-aligned, $E = +\mu B$; the torque vanishes in both cases because $\vec\mu\times\vec B = 0$ there. These two alignments are the stable and unstable equilibria of the moment in the field, and the precession below is the motion about a tilted configuration, in which the energy is constant and the torque does no work.
 
@@ -184,7 +184,7 @@ $$
 \boxed{\;d\vec\mu/dr'_t = \tfrac{1}{2}\left[\,\vec\mu,\;\vec\omega_G\,\right]\;}.
 $$
 
-The equation of motion is thus an **inner derivation** of the algebra, $d\vec\mu/dr'_t = -\mathrm{ad}_{\vec\omega_G/2}(\vec\mu) = \mathrm{ad}_{\vec\omega_L/2}(\vec\mu)$. The Larmor generator $\vec\omega_G$ is the negative of the angular velocity $\vec\omega_L = -\gamma\vec B$ of the precession: the first is the element written in the bracket, the second generates the derivation, and the two are listed separately in the notation table. Its antisymmetry is manifest — a commutator changes sign when its arguments are exchanged — and its doubled scalar part vanishes, $2\,\mathrm{Sc}[\vec\mu,\vec\omega_G] = 0$, which is the algebraic statement that the rotation preserves the biquaternion norm.
+The equation of motion is thus an **inner derivation** of the algebra, $d\vec\mu/dr'_t = -\mathrm{ad}_{\vec\omega_G/2}(\vec\mu) = \mathrm{ad}_{\vec\omega_L/2}(\vec\mu)$. The Larmor generator $\vec\omega_G$ is the negative of the angular velocity $\vec\omega_L = -\gamma\vec B$ of the precession: the first is the element written in the bracket, the second generates the derivation, and the two are listed separately in the notation table. Its antisymmetry is manifest — a commutator changes sign when its arguments are exchanged — and its doubled scalar part vanishes, $2\,\mathrm{S}[\vec\mu,\vec\omega_G] = 0$, which is the algebraic statement that the rotation preserves the biquaternion norm.
 
 This is the classical bracket form of the dynamics. The Hamiltonian of the moment in the field is $H = -\gamma\,\vec S\cdot\vec B$, and the classical evolution of any observable is $df/dr'_t = \{f,H\}$; the companion article *Similitudes Between the Poisson Bracket and the Quantum Commutator* shows that the components of angular momentum satisfy $\{S_i,S_j\} = \epsilon_{\imath\jmath\ell}S_{\imath}$, from which
 
@@ -322,7 +322,7 @@ $$
 \mu_B = \frac{e\,1/\nu_{m_e}}{4\pi} = 1.624\times10^{20},
 $$
 
-Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_ec}$ is the electron mass length.
+Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_e}$ is the electron mass length.
 
 per unit spin for the electron.
 
@@ -387,7 +387,7 @@ $$
 \vec\mu\,\vec B = -\,\vec\mu\cdot\vec B\,e_t + \vec\mu\times\vec B,
 $$
 
-so that the energy is $E = \mathrm{Sc}(\vec\mu\vec B) = -\vec\mu\cdot\vec B$ and the torque is $\vec\tau = \mathrm{Vect}(\vec\mu\vec B) = \vec\mu\times\vec B$.
+so that the energy is $E = \mathrm{S}(\vec\mu\vec B) = -\vec\mu\cdot\vec B$ and the torque is $\vec\tau = \mathrm{Vect}(\vec\mu\vec B) = \vec\mu\times\vec B$.
 
 The torque equation for a moment tied to an angular momentum by $\vec\mu = \gamma\vec S$ is the **Larmor equation**
 
@@ -439,7 +439,7 @@ The gyromagnetic ratio is $\gamma = g\,ϙ/2m$, with $g = 1$ for a convective mom
 | $\tilde u(\theta,\vec u) = \cos\tfrac{\theta}{2}e_t + \sin\tfrac{\theta}{2}\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\vec e_{\imath}$ | Rotation rotor (unit real quaternion) |
 | $\mathcal{R}(\theta,\vec u)$ | Three-vector rotation through $\theta$ about $\vec u$ |
 | $\vec\mu(r'_t) = \tilde u_L\vec\mu(0)\tilde u_L^{*}$ | Precession as rotor conjugation |
-| $E = -\vec\mu\cdot\vec B = \mathrm{Sc}(\vec\mu\vec B)$ | Magnetic energy |
+| $E = -\vec\mu\cdot\vec B = \mathrm{S}(\vec\mu\vec B)$ | Magnetic energy |
 | $\vec\tau = \vec\mu\times\vec B = \mathrm{Vect}(\vec\mu\vec B)$ | Magnetic torque |
 | $\mu_B = e\dfrac{1}{4\pi\nu_{m_e}}$ | Bohr magneton |
 

@@ -52,7 +52,7 @@ $$
 $$
 
 The curvatures are built from the ordinary derivative, because the connection has been set to zero. The gluon
-curvature is $G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{abc}G_{b,\mu}G_{c,\nu}$, and the
+curvature is $G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s f_{ab}G_{b,\mu}G_{c,\nu}$, and the
 structure-constant term multiplies $g_s$; at $g_s=0$ the curvature is Abelian. The same is true of the $W$ curvature.
 The $Z$ and photon curvatures are Abelian from the start.
 

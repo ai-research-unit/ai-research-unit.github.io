@@ -31,7 +31,7 @@ With one structure there is nothing to mix: the mass eigenvalues are the eigenva
 
 ### 3. The projector's properties pass to the propagator
 
-Tracelessness and invariance under $\Xi\to\Xi+c\mathbb 1$ are properties of $\Xi_{0}$, so they hold for the mass term of the propagator at every momentum.
+Tracelessness and invariance under $\Xi\to\Xi+\mathbb 1$ are properties of $\Xi_{0}$, so they hold for the mass term of the propagator at every momentum.
 
 ### 4. What does not change
 

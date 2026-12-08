@@ -22,7 +22,7 @@ The article is organised as follows. The next section states the negative-energy
 
 Dirac's equation is linear in the time derivative, so its solutions come in two branches. For a plane wave of four-momentum $p$ the equation admits both $p_0= +\sqrt{\vec p^2+m^2}$ and $p_0= -\sqrt{\vec p^2+m^2}$, and the second branch has no lower bound: the energy of a solution on the negative branch can be arbitrarily negative. A charged particle would radiate without limit as it fell, so the classical one-particle theory has no stable ground state. The difficulty is not an artefact of the free theory; it survives coupling to the electromagnetic field.
 
-**Klein's paradox** sharpened the trouble. For a potential step strong enough that $V > E + mc^2$, the transmitted wave in the usual one-particle calculation has a negative group velocity and the reflected current exceeds the incident current. The companion article *The Klein Paradox in Biquaternionic Form* treats the calculation in the framework's variables. Its physical significance here is that a strong potential does not simply confine a Dirac electron: it pulls it onto the negative branch. The one-particle theory therefore cannot describe a step of arbitrary strength, and the missing ingredient is the antiparticle.
+**Klein's paradox** sharpened the trouble. For a potential step strong enough that $V > E + m$, the transmitted wave in the usual one-particle calculation has a negative group velocity and the reflected current exceeds the incident current. The companion article *The Klein Paradox in Biquaternionic Form* treats the calculation in the framework's variables. Its physical significance here is that a strong potential does not simply confine a Dirac electron: it pulls it onto the negative branch. The one-particle theory therefore cannot describe a step of arbitrary strength, and the missing ingredient is the antiparticle.
 
 ## Dirac's Hole Theory
 
@@ -60,7 +60,7 @@ $$
 \boxed{\;\tilde{Ξ}_{\mathrm{fop}}(x) = \sum_r\int\frac{d^3p}{h^{3}}A_{\vec p}\left[a_{\mathrm{fop},r}(\vec p)\,w^{(r)}(\vec p)\exp(-i\theta_{\mathrm{pwp}}) + b_{\mathrm{fop},r}^{\dagger}(\vec p)\,v^{(r)}(\vec p)\exp(+i\theta_{\mathrm{pwp}})\right]\;},
 $$
 
-where $A_{\vec p}^{2}=\frac{c}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{\vec p}^{2}=\frac{1}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
 Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
@@ -92,7 +92,7 @@ The analogy sharpens in the Dirac materials of the companion article *Dirac Matt
 
 ### The two branches are the framework's two mass-shell roots
 
-The framework's mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}\,c^{2}\,e_{t}$ has two roots, and the same two branches appear in every component of the Dirac field. The corpus's companion articles use the two branches explicitly: the Klein article shows that a strong step exchanges them, and the canonical-quantization article expands the field in 'positive-frequency' and 'negative-frequency' plane waves, with the two branches the two roots of the single biquaternion mass-shell condition. Nothing in this is new to the framework; what matters for the Dirac sea is what the framework does *next*.
+The framework's mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = -m^{2}\,e_{t}$ has two roots, and the same two branches appear in every component of the Dirac field. The corpus's companion articles use the two branches explicitly: the Klein article shows that a strong step exchanges them, and the canonical-quantization article expands the field in 'positive-frequency' and 'negative-frequency' plane waves, with the two branches the two roots of the single biquaternion mass-shell condition. Nothing in this is new to the framework; what matters for the Dirac sea is what the framework does *next*.
 
 ### The operator content is already the reinterpretation
 

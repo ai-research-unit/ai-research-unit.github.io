@@ -41,10 +41,10 @@ $$
 
 ### 3. The two diagonal gluons, and why the pair is not canonical
 
-The invariant statement comes first, because it can be checked without choosing a pair: a general element of the Cartan is $a\,iD+b\,d_2+c\,d_3$, and its entry on the lepton line is
+The invariant statement comes first, because it can be checked without choosing a pair: a general element of the Cartan is $a\,iD+b\,d_2+\,d_3$, and its entry on the lepton line is
 
 $$
-\bigl(a\,iD+b\,d_2+c\,d_3\bigr)_{\ell\ell}=-3ia+0+0,
+\bigl(a\,iD+b\,d_2+\,d_3\bigr)_{\ell\ell}=-3ia+0+0,
 $$
 
 which vanishes if and only if $a=0$. So the Cartan directions that lie inside the spatial block are exactly the span of $d_2$ and $d_3$, and that span is two-dimensional — that, and not any choice of pair, is what "two of the three diagonals stay inside the octet" means; the third direction is the only one that touches the lepton line, and it leaves.

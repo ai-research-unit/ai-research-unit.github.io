@@ -14,7 +14,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 Each four-momentum is $\tilde P_{\Phi,a}=m_a\tilde V_{\Phi,a}=iE_a\,e_t+\vec p_a$ with $\langle\tilde P_{\Phi,a}\rangle_{\natural}=-m_a^{2}$ (the biquaternion norm), $E_a=\gamma_am_a$ and $\vec p_a=\gamma_am_a\vec v_a$. Both sides of the conservation law lie in $\mathbb{B}_\Phi$ (imaginary scalar, real vector), a real four-dimensional subspace of the eight-real-dimensional algebra $\mathbb{B}$, so the single difference $i\delta_0e_t+\vec r_{12}$ vanishes iff its scalar and vector projections vanish separately:
 
 $$
-\mathrm{Sc}\bigl(\tilde P_{\Phi,\rm in}-\tilde P_{\Phi,\rm out}\bigr)=0\iff\sum_aE_a=\sum_fE_f,\qquad \mathrm{Vect}\bigl(\tilde P_{\Phi,\rm in}-\tilde P_{\Phi,\rm out}\bigr)=0\iff\sum_a\vec p_a=\sum_f\vec p_f .
+\mathrm{S}\bigl(\tilde P_{\Phi,\rm in}-\tilde P_{\Phi,\rm out}\bigr)=0\iff\sum_aE_a=\sum_fE_f,\qquad \mathrm{Vect}\bigl(\tilde P_{\Phi,\rm in}-\tilde P_{\Phi,\rm out}\bigr)=0\iff\sum_a\vec p_a=\sum_f\vec p_f .
 $$
 
 It is not a new law but the pair of standard laws, the compression being possible because energy and three-momentum are the scalar and vector components of one element; and no information is lost, since one $\mathbb{B}_\Phi$-valued equation with a real four-dimensional target is exactly four real equations.
@@ -29,11 +29,11 @@ $$
 
 which vanishes whenever the difference in the first frame does — the invariant content is carried by the *element* $\tilde P_{\Phi,\rm in}-\tilde P_{\Phi,\rm out}$, not by its components. Translations of the Poincaré frame leave every $\tilde P_{\Phi,a}$ alone, since the four-momentum is built from $d\tilde R_\Phi/d\tau$, unchanged by a shift of origin, and the shift drops out of every interval. A conservation law checked only in the frame that suggested it is therefore not checked.
 
-A trap in the parent's four-force. The parent defines $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=d\tilde P_\Phi/d\tau$ by proper time; since $d\tau_a=dr'_t/\gamma_a$, summing two of these gives $\gamma_1d\tilde P_{\Phi,1}/dr'_t+\gamma_2d\tilde P_{\Phi,2}/dr'_t$, which equals the derivative of the total only when $\gamma_1=\gamma_2$. The conservation law is the vanishing of the *coordinate*-time derivative of the *total* four-momentum, and the parent's symbol cannot be carried over to several bodies without the $\gamma$ factors — a real gap for the present purpose.
+A trap in the parent's four-force. The parent defines $\tilde{\mathcal F}_{\Phi,\mathrm{fr}}=d\tilde P_\Phi/d\tau$ by proper time; since $d\tau_a=dr'_t/\gamma_a$, summing two of these gives $\gamma_1d\tilde P_{\Phi,1}/dr'_t+\gamma_2d\tilde P_{\Phi,2}/dr'_t$, which equals the derivative of the total only when $\gamma_1=\gamma_2$. The conservation law is the vanishing of the *coordinate*-time derivative of the *total* four-momentum, and the parent's symbol cannot be carried over to several bodies without the $\gamma$ factors — a real gap for the present purpose.
 
 ### 2. The invariants, and the exact sum rule
 
-With $s:=-\langle\tilde P_{\Phi,1}+\tilde P_{\Phi,2}\rangle_{\natural}$, $t:=-\langle\tilde P_{\Phi,1}-\tilde P_{\Phi,3}\rangle_{\natural}$ and $u:=-\langle\tilde P_{\Phi,1}-\tilde P_{\Phi,4}\rangle_{\natural}$ (the invariant pairing being $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{\natural})$),
+With $s:=-\langle\tilde P_{\Phi,1}+\tilde P_{\Phi,2}\rangle_{\natural}$, $t:=-\langle\tilde P_{\Phi,1}-\tilde P_{\Phi,3}\rangle_{\natural}$ and $u:=-\langle\tilde P_{\Phi,1}-\tilde P_{\Phi,4}\rangle_{\natural}$ (the invariant pairing being $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{S}(\tilde Q_1\tilde Q_2^{\natural})$),
 
 $$
 s=(E_1+E_2)^{2}-(\vec p_1+\vec p_2)^{2} :
@@ -59,20 +59,20 @@ $$
 
 irrespective of $m_2$; and if also $m_1=m_2=m$, then $u=-2p^{*2}(1+\cos\theta^{*})$ and $s+t+u=4m^{2}=4E^{*2}-4p^{*2}$, which is $E^{*2}-p^{*2}=m^{2}$ rearranged.
 
-Only $s$ is a mass. The construction $\langle\tilde P_\Phi\rangle_{\natural}=-M^{2}$ with real $M\ge0$ presupposes a timelike (or null) four-momentum, which the total of a physical initial state is; $t$ and $u$ are norms of *differences* and carry no such guarantee — they can be negative, as they are at $\theta^{*}=90^{\circ}$, corresponding to spacelike momentum transfer with no real mass attached. The meaningful statements are $t\le0$ for elastic scattering with $m_1=m_3$ (since $1-\cos\theta^{*}\ge0$) and the sum rule.
+Only $s$ is a mass. The construction $\langle\tilde P_\Phi\rangle_{\natural}=-M^{2}$ with real $M\ge0$ presupposes a timelike (or null) four-momentum, which the total of a physical initial state is; $t$ and $u$ are norms of *differences* and carry no such guarantee — they can be negative, as they are at $\theta^{*}=90^{\cir}$, corresponding to spacelike momentum transfer with no real mass attached. The meaningful statements are $t\le0$ for elastic scattering with $m_1=m_3$ (since $1-\cos\theta^{*}\ge0$) and the sum rule.
 
 ### 3. The centre-of-momentum frame
 
 Treating the total $\tilde P_\Phi=\tilde P_{\Phi,1}+\tilde P_{\Phi,2}$ as one body of mass $M_{\rm tot}=W$, with $\tilde P_\Phi\tilde P_\Phi^{\natural}=-W^{2}$, the parent's four-velocity-to-rotor relation gives
 
 $$
-\tilde U_{\rm CM}=\sqrt{-\frac{ic}{W}\tilde P_\Phi^{\natural}}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V,\qquad \tilde U_{\rm CM}\tilde U_{\rm CM}^{\natural}=e_t ,
+\tilde U_{\rm CM}=\sqrt{-\frac{i}{W}\tilde P_\Phi^{\natural}}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_V,\qquad \tilde U_{\rm CM}\tilde U_{\rm CM}^{\natural}=e_t ,
 $$
 
 a Hermitian element of $\mathbb{B}_\Psi$ with $\tanh\theta_{\mathrm{rpd}}=V$ the COM rapidity, and direct substitution gives
 
 $$
-\tilde U_{\rm CM}\tilde P_\Phi\tilde U_{\rm CM}^{*}=iM_{\rm tot}c\,e_t=iWe_t :
+\tilde U_{\rm CM}\tilde P_\Phi\tilde U_{\rm CM}^{*}=iM_{\rm tot}\,e_t=iWe_t :
 $$
 
 the total four-momentum has been rotated until its vector part vanishes. The data return to the lab through the quaternion conjugate, $\tilde P_{\Phi,a}=\tilde U_{\rm CM}^{\natural}\tilde P_{\Phi,a}^{*}\overline{\tilde U_{\rm CM}}$, the boost of the same rapidity in the opposite direction. In the COM frame $\vec p_1^{*}+\vec p_2^{*}=0$ and $E_1^{*}+E_2^{*}=W$, and the mass-shell relations give
@@ -122,13 +122,13 @@ $$
 p^{*}=\sqrt{E_1^{*2}-m^{2}}=m,\qquad V=\frac{p^{*}}{E_1^{*}}=\frac{1}{\sqrt{2}}=0.707107,\qquad \gamma=\sqrt{2}=1.414214 .
 $$
 
-The COM momentum is exactly $m$ in these units because $E_1^{*2}=2m^{2}$ and $m_1^{2}=m^{2}$; the numbers are chosen so the arithmetic is exact. With the COM scattering at $\theta^{*}=90^{\circ}$ in the $\vec e_x$–$\vec e_z$ plane, $\tilde P_{\Phi,3}^{*}=i\sqrt{2}\,m\,e_t+m\vec e_x$ and $\tilde P_{\Phi,4}^{*}=i\sqrt{2}\,m\,e_t-m\vec e_x$; boosting back with $\vec u_V=\vec e_z$, a particle with COM momentum transverse to $\vec V$ acquires lab momentum $\gamma p^{*}=\sqrt{2}m$ along $\vec V$ and energy $\gamma E^{*}=2m$, so
+The COM momentum is exactly $m$ in these units because $E_1^{*2}=2m^{2}$ and $m_1^{2}=m^{2}$; the numbers are chosen so the arithmetic is exact. With the COM scattering at $\theta^{*}=90^{\cir}$ in the $\vec e_x$–$\vec e_z$ plane, $\tilde P_{\Phi,3}^{*}=i\sqrt{2}\,m\,e_t+m\vec e_x$ and $\tilde P_{\Phi,4}^{*}=i\sqrt{2}\,m\,e_t-m\vec e_x$; boosting back with $\vec u_V=\vec e_z$, a particle with COM momentum transverse to $\vec V$ acquires lab momentum $\gamma p^{*}=\sqrt{2}m$ along $\vec V$ and energy $\gamma E^{*}=2m$, so
 
 $$
 \tilde P_{\Phi,3}=i\,2m\,e_t+m\vec e_x+\sqrt{2}\,m\vec e_z,\qquad \tilde P_{\Phi,4}=i\,2m\,e_t-m\vec e_x+\sqrt{2}\,m\vec e_z .
 $$
 
-The lab energies are $E_3=E_4=2m$ and the lab angles from $\vec V$ are $\tan\theta_3=\tan\theta_4=1/\sqrt{2}$, i.e. $\theta_3=\theta_4=35.2644^{\circ}$, so the opening angle is $\Theta=70.5288^{\circ}$. Adding, $\tilde P_{\Phi,3}+\tilde P_{\Phi,4}=i\,4m\,e_t+\sqrt{8}\,m\vec e_z=\tilde P_{\Phi,1}+\tilde P_{\Phi,2}$ exactly; in the COM frame it holds by construction, $\tilde P_{\Phi,1}^{*}+\tilde P_{\Phi,2}^{*}=\tilde P_{\Phi,3}^{*}+\tilde P_{\Phi,4}^{*}=i\,2\sqrt{2}\,m\,e_t$ — and that second frame is the one that did not suggest the law. The invariants are $s=8m^{2}$, $t=-2p^{*2}(1-\cos90^{\circ})=-2m^{2}$, $u=-2p^{*2}(1+\cos90^{\circ})=-2m^{2}$, so $s+t+u=8m^{2}-2m^{2}-2m^{2}=4m^{2}$, the sum rule with four equal masses.
+The lab energies are $E_3=E_4=2m$ and the lab angles from $\vec V$ are $\tan\theta_3=\tan\theta_4=1/\sqrt{2}$, i.e. $\theta_3=\theta_4=35.2644^{\cir}$, so the opening angle is $\Theta=70.5288^{\cir}$. Adding, $\tilde P_{\Phi,3}+\tilde P_{\Phi,4}=i\,4m\,e_t+\sqrt{8}\,m\vec e_z=\tilde P_{\Phi,1}+\tilde P_{\Phi,2}$ exactly; in the COM frame it holds by construction, $\tilde P_{\Phi,1}^{*}+\tilde P_{\Phi,2}^{*}=\tilde P_{\Phi,3}^{*}+\tilde P_{\Phi,4}^{*}=i\,2\sqrt{2}\,m\,e_t$ — and that second frame is the one that did not suggest the law. The invariants are $s=8m^{2}$, $t=-2p^{*2}(1-\cos90^{\cir})=-2m^{2}$, $u=-2p^{*2}(1+\cos90^{\cir})=-2m^{2}$, so $s+t+u=8m^{2}-2m^{2}-2m^{2}=4m^{2}$, the sum rule with four equal masses.
 
 ### 6. The non-relativistic limit
 
@@ -144,7 +144,7 @@ $$
 \tan\theta_3=\frac{\sin\theta^{*}}{\gamma(1+\cos\theta^{*})}\to\tan\frac{\theta^{*}}{2},\qquad \tan\theta_4=\frac{\sin\theta^{*}}{\gamma(1-\cos\theta^{*})}\to\cot\frac{\theta^{*}}{2},
 $$
 
-so $\theta_3+\theta_4\to\pi/2$: right angles, the Newtonian result; the relativistic opening angle is always less than $\pi/2$, the deficit growing with $\gamma$ — at $T_{\mathrm{kin},1}=2m$ the instance gives $70.53^{\circ}$, $19.5^{\circ}$ below, so the limit is nowhere near valid at twice the rest energy, while for $T_{\mathrm{kin},1}\ll m$ the corrections are of order $V^{2}\sim T_{\mathrm{kin},1}/(m)$.
+so $\theta_3+\theta_4\to\pi/2$: right angles, the Newtonian result; the relativistic opening angle is always less than $\pi/2$, the deficit growing with $\gamma$ — at $T_{\mathrm{kin},1}=2m$ the instance gives $70.53^{\cir}$, $19.5^{\cir}$ below, so the limit is nowhere near valid at twice the rest energy, while for $T_{\mathrm{kin},1}\ll m$ the corrections are of order $V^{2}\sim T_{\mathrm{kin},1}/(m)$.
 
 ## What the Exercise Does Not Claim
 
@@ -161,7 +161,7 @@ so $\theta_3+\theta_4\to\pi/2$: right angles, the Newtonian result; the relativi
 2. From it follow the invariants $s=-\langle\tilde P_{\Phi,1}+\tilde P_{\Phi,2}\rangle_{\natural}$, $t$ and $u$, with the exact sum rule $s+t+u=(m_1^{2}+m_2^{2}+m_3^{2}+m_4^{2})$ and, for elastic scattering, $t=-2p^{*2}(1-\cos\theta^{*})$.
 3. The rotor $\tilde U_{\rm CM}=\sqrt{-(i/W)\tilde P_\Phi^{\natural}}$ carries the lab to the COM frame, rotating the total four-momentum to $i(W)e_t$, and fixes the COM energies and momentum magnitudes while leaving the scattering angle free.
 4. Production needs $\sqrt{s}\ge(\sum_fm_f)$; a fixed target needs $9.1383\times10^{-21}$ of kinetic energy for $p+p\to p+p+\pi_0$ where a collider needs $2.2053\times10^{-21}$ per beam, a ratio of $4.14$ from the linear versus quadratic growth of $s$.
-5. The equal-mass instance with $E_1=3m$ and $\theta^{*}=90^{\circ}$ gives $s=8m^{2}$, $W=2\sqrt{2}m$, $p^{*}=m$, $V=1/\sqrt{2}$, $\gamma=\sqrt{2}$, lab angles $35.2644^{\circ}$ and opening angle $70.5288^{\circ}$ with $s+t+u=4m^{2}$, and the non-relativistic limit recovers Galilean conservation and the right-angle emergence.
+5. The equal-mass instance with $E_1=3m$ and $\theta^{*}=90^{\cir}$ gives $s=8m^{2}$, $W=2\sqrt{2}m$, $p^{*}=m$, $V=1/\sqrt{2}$, $\gamma=\sqrt{2}$, lab angles $35.2644^{\cir}$ and opening angle $70.5288^{\cir}$ with $s+t+u=4m^{2}$, and the non-relativistic limit recovers Galilean conservation and the right-angle emergence.
 
 ## One-Sentence Version
 
@@ -171,4 +171,4 @@ Four-momentum conservation in a collision is a single linear biquaternion equati
 
 - The introduction's account of assumed conventions, the detailed algebra of the bilinear expansion in the sum-rule proof beyond the key substitution, the remark on counting complex versus real dimensions beyond the one line kept, and the Summary of Notation and Further Reading sections.
 
-Kept: the four-momentum, four-velocity and mass-shell definitions with the pairing; the conservation law as one equation with the four real conditions, the dimension count, the linearity, the weak norm consequence with the fixed-$s$ remark, the rotor covariance, the translation argument and the "checked only where suggested" warning; the four-force $\gamma$ trap; the definitions of $s$, $t$, $u$, the $s=W^{2}$ identification, the pairing expressions, the sum-rule derivation and its exactness, the elastic $t$ formula and the $u$ companion, the $s+t+u=4E^{*2}-4p^{*2}$ rearrangement and the spacelike-$t$ discussion with $t\le0$; the COM rotor with its Hermiticity, the rotation to $i(W)e_t$, the conjugate return, the energies, momentum magnitudes, threshold radicand, free angle, $\vec V$, $\gamma=E/W$ and $E_a$ formula with the null-total exclusion; the threshold condition, fixed-target $s$ and $E_{\rm thr}$ formula, the $p+p\to p+p+\pi_0$ numbers in both configurations with the two test energies and the $4.14$ ratio; the full numerical instance with all values, angles and the two-frame check; the non-relativistic expansion, the mass-excess formula, the threshold comparison with its $3.5\%$, the angle limits and the $19.5^{\circ}$ deficit; and all six disclaimers.
+Kept: the four-momentum, four-velocity and mass-shell definitions with the pairing; the conservation law as one equation with the four real conditions, the dimension count, the linearity, the weak norm consequence with the fixed-$s$ remark, the rotor covariance, the translation argument and the "checked only where suggested" warning; the four-force $\gamma$ trap; the definitions of $s$, $t$, $u$, the $s=W^{2}$ identification, the pairing expressions, the sum-rule derivation and its exactness, the elastic $t$ formula and the $u$ companion, the $s+t+u=4E^{*2}-4p^{*2}$ rearrangement and the spacelike-$t$ discussion with $t\le0$; the COM rotor with its Hermiticity, the rotation to $i(W)e_t$, the conjugate return, the energies, momentum magnitudes, threshold radicand, free angle, $\vec V$, $\gamma=E/W$ and $E_a$ formula with the null-total exclusion; the threshold condition, fixed-target $s$ and $E_{\rm thr}$ formula, the $p+p\to p+p+\pi_0$ numbers in both configurations with the two test energies and the $4.14$ ratio; the full numerical instance with all values, angles and the two-frame check; the non-relativistic expansion, the mass-excess formula, the threshold comparison with its $3.5\%$, the angle limits and the $19.5^{\cir}$ deficit; and all six disclaimers.

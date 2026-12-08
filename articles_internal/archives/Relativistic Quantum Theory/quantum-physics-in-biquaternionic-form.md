@@ -266,9 +266,9 @@ $$
 \tilde\Pi_{\mathrm{id}}(r'_t) = \tilde Q(r'_t)\,\tilde\Pi_{\mathrm{id}}(0)\,\tilde Q(r'_t)^{*},
 $$
 
-where $r'_t=c\,t'$ is the coordinate time carried as a length (*Physics Units and Common Elements Conventions*) and $\tilde Q(r'_t)$ is a $*$-unitary biquaternion, $\tilde Q\tilde Q^{*} = e_t$, satisfying the **Schrödinger equation**
+where $r'_t=t'$ is the coordinate time carried as a length (*Physics Units and Common Elements Conventions*) and $\tilde Q(r'_t)$ is a $*$-unitary biquaternion, $\tilde Q\tilde Q^{*} = e_t$, satisfying the **Schrödinger equation**
 
-$$i\,\frac{1}{2\pi}\,c\,\frac{d}{dr'_{t}}\tilde Q(r'_t) = \tilde H_\Psi\,\tilde Q(r'_t), \qquad \tilde Q(0) = e_t,
+$$i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde Q(r'_t) = \tilde H_\Psi\,\tilde Q(r'_t), \qquad \tilde Q(0) = e_t,
 $$
 
 with $\tilde H_\Psi = h_t e_t + i\vec h_\Psi \in \mathbb{B}_{\Psi}$ the Hamiltonian, a Hermitian element. The glyph carries the sector and needs no abbreviation: the evolution formulas write $\tilde H_\Psi$, not a bare $H$.
@@ -276,14 +276,14 @@ with $\tilde H_\Psi = h_t e_t + i\vec h_\Psi \in \mathbb{B}_{\Psi}$ the Hamilton
 **The solution.** We have $-i\tilde H_\Psi = -i h_t e_t + \vec h_\Psi$. The scalar part and the vector part commute, so
 
 $$
-\boxed{\;\tilde Q(r'_t) = \exp(-i\theta_{\mathrm{evo}})\left(\cos(|\vec h_\Psi|\frac{2\pi r'_{t}}{c})\,e_t + \sin(|\vec h_\Psi|\frac{2\pi r'_{t}}{c})\,\vec u_\Psi\right)\;},
+\boxed{\;\tilde Q(r'_t) = \exp(-i\theta_{\mathrm{evo}})\left(\cos(|\vec h_\Psi|2\pi r'_{t} )\,e_t + \sin(|\vec h_\Psi|2\pi r'_{t} )\,\vec u_\Psi\right)\;},
 $$
 
 where $\vec u_\Psi = \vec h_\Psi/|\vec h_\Psi|$ (for $\vec h_\Psi \neq 0$). The exponential of the vector part uses $\vec u_\Psi^2 = -e_t$, which gives the trigonometric form.
 
-The angle is $\theta_{\mathrm{evo}}=\frac{2\pi h_t\,r'_t}{c}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}\,c$, so that the central scalar in the display is $\exp(-i\theta_{\mathrm{evo}})=\exp(-\frac{2\pi ih_t\,r'_t}{c})$. The generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}=2\pi h_t\,r'_t $, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}$, so that the central scalar in the display is $\exp(-i\theta_{\mathrm{evo}})=\exp(-2\pi ih_t\,r'_t )$. The generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
-The element $\tilde Q(r'_t)$ is $*$-unitary, $\tilde Q(r'_t)\tilde Q(r'_t)^{*} = e_t$, hence an element of the group $\mathrm{U}(2) \subset \mathbb{B}$. It is not Hermitian in general: with $\theta = |\vec h_\Psi|\frac{2\pi r'_{t}}{c}$ its conjugate is $\tilde Q(r'_t)^{*} = \exp(+i\theta_{\mathrm{evo}})\left(\cos\theta\,e_t - \sin\theta\,\vec u_\Psi\right)$, which differs from $\tilde Q(r'_t)$ except at isolated times, and the conjugation it performs is therefore not a projection.
+The element $\tilde Q(r'_t)$ is $*$-unitary, $\tilde Q(r'_t)\tilde Q(r'_t)^{*} = e_t$, hence an element of the group $\mathrm{U}(2) \subset \mathbb{B}$. It is not Hermitian in general: with $\theta = |\vec h_\Psi|2\pi r'_{t} $ its conjugate is $\tilde Q(r'_t)^{*} = \exp(+i\theta_{\mathrm{evo}})\left(\cos\theta\,e_t - \sin\theta\,\vec u_\Psi\right)$, which differs from $\tilde Q(r'_t)$ except at isolated times, and the conjugation it performs is therefore not a projection.
 
 The scalar part of the Hamiltonian does not affect the state. Since $\exp(-i\theta_{\mathrm{evo}})$ is a central complex scalar, and since the conjugation
 
@@ -291,7 +291,7 @@ $$
 \tilde Q(r'_t)\,\tilde\Pi_{\mathrm{id}}\,\tilde Q(r'_t)^{*} = \exp(-i\theta_{\mathrm{evo}})\tilde u\,\tilde\Pi_{\mathrm{id}}\,\exp(+i\theta_{\mathrm{evo}})\tilde u^{*} = \tilde u\,\tilde\Pi_{\mathrm{id}}\,\tilde u^{*}
 $$
 
-(with $\tilde u = \cos(|\vec h_\Psi|\frac{2\pi r'_{t}}{c})e_t + \sin(|\vec h_\Psi|\frac{2\pi r'_{t}}{c})\vec u_\Psi$ a unit real quaternion), the phase $\exp(-i\theta_{\mathrm{evo}})$ cancels out. So only the vector part $\vec h_\Psi$ of the Hamiltonian affects the state evolution. This is the standard result: the scalar part of the Hamiltonian contributes only to a global, unobservable phase.
+(with $\tilde u = \cos(|\vec h_\Psi|2\pi r'_{t} )e_t + \sin(|\vec h_\Psi|2\pi r'_{t} )\vec u_\Psi$ a unit real quaternion), the phase $\exp(-i\theta_{\mathrm{evo}})$ cancels out. So only the vector part $\vec h_\Psi$ of the Hamiltonian affects the state evolution. This is the standard result: the scalar part of the Hamiltonian contributes only to a global, unobservable phase.
 
 Time evolution of a mixed state. A general state $\tilde{Ϛ}_{\Psi} = \tfrac{1}{2}(e_t + i\vec s_{\Psi})$ evolves by the same conjugation:
 
@@ -301,7 +301,7 @@ $$
 
 This is the **von Neumann equation**, expressed as a rotor conjugation. In differential form, it is
 
-$$i\,\frac{1}{2\pi}\,c\,\frac{d}{dr'_{t}}\tilde{Ϛ}_{\Psi}(r'_t) = [\tilde H_\Psi, \tilde{Ϛ}_{\Psi}(r'_t)],
+$$i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde{Ϛ}_{\Psi}(r'_t) = [\tilde H_\Psi, \tilde{Ϛ}_{\Psi}(r'_t)],
 $$
 
 with the commutator defined in the biquaternion algebra.
@@ -320,18 +320,18 @@ The evolved observable takes the glyph $\tilde O_\Psi$ and the Hamiltonian keeps
 
 The evolution equation is the **Heisenberg equation**
 
-$$i\,\frac{1}{2\pi}\,c\,\frac{d}{dr'_{t}}\tilde O_\Psi(r'_t) = [\tilde O_\Psi(r'_t), \tilde H_\Psi],
+$$i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde O_\Psi(r'_t) = [\tilde O_\Psi(r'_t), \tilde H_\Psi],
 $$
 
 where $\tilde H_\Psi$ is the Hamiltonian.
 
-**Derivation.** We compute the time derivative of $\tilde O_\Psi(r'_t) = \tilde Q^{*}\tilde O_\Psi\tilde Q$, using the Schrödinger equation $i\,\frac{1}{2\pi}\,c\,\frac{d\tilde Q}{dr'_{t}}= \tilde H_\Psi\tilde Q$ and its adjoint $-i\,\frac{1}{2\pi}\,c\left(d\tilde Q/dr'_t\right)^{*} = \tilde Q^{*}\tilde H_\Psi$:
+**Derivation.** We compute the time derivative of $\tilde O_\Psi(r'_t) = \tilde Q^{*}\tilde O_\Psi\tilde Q$, using the Schrödinger equation $i\,\frac{1}{2\pi}\,\frac{d\tilde Q}{dr'_{t}}= \tilde H_\Psi\tilde Q$ and its adjoint $-i\,\frac{1}{2\pi}\left(d\tilde Q/dr'_t\right)^{*} = \tilde Q^{*}\tilde H_\Psi$:
 
 $$
-i\,\frac{1}{2\pi}\,c\,\frac{d}{dr'_{t}}\tilde O_\Psi =i\,\frac{1}{2\pi}\,c\left(\left(d\tilde Q/dr'_t\right)^{*}\tilde O_\Psi\tilde Q + \tilde Q^{*}\tilde O_\Psi\,d\tilde Q/dr'_t\right) = -\tilde Q^{*}\tilde H_\Psi\tilde O_\Psi\tilde Q + \tilde Q^{*}\tilde O_\Psi\tilde H_\Psi\tilde Q = \tilde Q^{*}[\tilde O_\Psi, \tilde H_\Psi]\tilde Q.
+i\,\frac{1}{2\pi}\,\frac{d}{dr'_{t}}\tilde O_\Psi =i\,\frac{1}{2\pi}\left(\left(d\tilde Q/dr'_t\right)^{*}\tilde O_\Psi\tilde Q + \tilde Q^{*}\tilde O_\Psi\,d\tilde Q/dr'_t\right) = -\tilde Q^{*}\tilde H_\Psi\tilde O_\Psi\tilde Q + \tilde Q^{*}\tilde O_\Psi\tilde H_\Psi\tilde Q = \tilde Q^{*}[\tilde O_\Psi, \tilde H_\Psi]\tilde Q.
 $$
 
-Since $\tilde Q(r'_t) = \exp(-\frac{2\pi i\tilde H_\Psi r'_t}{c})$ is a function of $\tilde H_\Psi$, it **commutes with $\tilde H_\Psi$**, and so does $\tilde Q^{*}$. The last expression is therefore $[\tilde Q^{*}\tilde O_\Psi\tilde Q, \tilde H_\Psi] = [\tilde O_\Psi(r'_t), \tilde H_\Psi]$, which is the Heisenberg equation. For the choice $\tilde O_\Psi=\tilde H_\Psi$ the right-hand side vanishes: the Hamiltonian is conserved under its own flow.
+Since $\tilde Q(r'_t) = \exp(-2\pi i\tilde H_\Psi r'_t )$ is a function of $\tilde H_\Psi$, it **commutes with $\tilde H_\Psi$**, and so does $\tilde Q^{*}$. The last expression is therefore $[\tilde Q^{*}\tilde O_\Psi\tilde Q, \tilde H_\Psi] = [\tilde O_\Psi(r'_t), \tilde H_\Psi]$, which is the Heisenberg equation. For the choice $\tilde O_\Psi=\tilde H_\Psi$ the right-hand side vanishes: the Hamiltonian is conserved under its own flow.
 
 The two pictures are related by a $*$-unitary transformation and give the same physical predictions.
 
@@ -501,7 +501,7 @@ $$
 
 The intersection is the set of unit real quaternions. Its conjugation rotates the Bloch vector of a state in $\mathbb{B}_{\Psi}$ and the spatial three-vector of a four-vector in $\mathbb{B}_{\Phi}$ by the same $SO(3)$ rotation, with the same rotor, so the spin rotation of the qubit and the spatial rotation of the material sector are one algebraic operation. What separates the full groups is the character of the transformation: a $*$-unitary conjugation is an automorphism of $\mathbb{B}$, since it preserves multiplication, while a non-$*$-unitary one is only a congruence. The Euclidean Hermitian form is preserved by $\mathrm{U}(2)$ alone; the Lorentzian biquaternion norm is preserved by both, because $|\langle\tilde Q\rangle_{\natural}| = 1$ for a $*$-unitary element.
 
-A boost is not a quantum operation. A pure boost has a Hermitian rotor, hence lies in $\mathbb{B}_{\Psi}$ itself, the complement of the sector it acts on: the rotation generators are material and the boost generators informational. With rapidity $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=v/c$,
+A boost is not a quantum operation. A pure boost has a Hermitian rotor, hence lies in $\mathbb{B}_{\Psi}$ itself, the complement of the sector it acts on: the rotation generators are material and the boost generators informational. With rapidity $\theta_{\mathrm{rpd}}$, $\tanh\theta_{\mathrm{rpd}}=v$,
 
 $$
 \tilde U_{\Psi,\mathrm b} = \cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}, \qquad \langle\tilde U_{\Psi,\mathrm b}\rangle_{\natural} = 1 .
@@ -576,7 +576,7 @@ The extension to many qubits, the second-quantized version, the connection to qu
 | $\langle\tilde H_\Psi\rangle_{\natural} = \langle\tilde H_\Psi,\tilde H_\Psi\rangle_{\natural} = \tilde H_\Psi\tilde H_\Psi^{\natural} = h_t^2 - |\vec h_\Psi|^2$ | Biquaternion norm, inertia $(1,3)$ |
 | $\langle\tilde{H}_{\Psi,1},\tilde{H}_{\Psi,2}\rangle_{\natural} = h_{t,1} h_{t,2} - \vec h_{\Psi,1}\cdot\vec h_{\Psi,2}$ | Polarization of the biquaternion norm |
 | $\tilde{Ϛ}_{\Psi}\mapsto\tilde\Pi_{\mathrm{id}}\tilde{Ϛ}_{\Psi}\tilde\Pi_{\mathrm{id}}$ | Projective measurement |
-| $\tilde Q(r'_t) = \exp(-i\theta_{\mathrm{evo}})(\cos(|\vec h_\Psi|\frac{2\pi r'_{t}}{c})e_t + \sin(|\vec h_\Psi|\frac{2\pi r'_{t}}{c})\vec u_\Psi)$ | $*$-Unitary evolution |
+| $\tilde Q(r'_t) = \exp(-i\theta_{\mathrm{evo}})(\cos(|\vec h_\Psi|2\pi r'_{t} )e_t + \sin(|\vec h_\Psi|2\pi r'_{t} )\vec u_\Psi)$ | $*$-Unitary evolution |
 | $\tilde{Ϛ}_{\Psi}(r'_t) = \tilde Q(r'_t)\tilde{Ϛ}_{\Psi}\tilde Q(r'_t)^{*}$ | Von Neumann evolution |
 | $\tilde Q_1\mapsto\tilde Q\tilde Q_1\tilde Q^{*}$, $\tilde Q$ invertible | Conjugation; quantum if $\tilde Q\tilde Q^{*} = e_t$ (group $\mathrm{U}(2)$), Lorentz if $\tilde U_{\mathrm{lor}}\tilde U_{\mathrm{lor}}{}^{\natural} = e_t$ (group $SL(2,\mathbb{C})$) |
 

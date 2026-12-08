@@ -27,7 +27,7 @@ The identities are proved in §*Appendix: The Algebra* from the eight real coord
 
 The element. $\tilde Q=Q_t+Q_x\vec e_x+Q_y\vec e_y+Q_z\vec e_z$ with $Q_{\imath}\in\mathbb{C}$, the product fixed by $\vec e_x\vec e_y=\vec e_z$, $\vec e_y\vec e_z=\vec e_x$, $\vec e_z\vec e_x=\vec e_y$ and $\vec e_{\imath}^{2}=-e_t$, the scalar $i$ central. The symbol $e_t$ is the algebra's unit, not a time coordinate; $E$ and $t$ are reserved for energy and coordinate time, so no confusion arises.
 
-The two norms. $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\sum_{\imath} Q_{\imath}^{2}$ is the **quaternionic norm**: complex-valued, multiplicative, vanishing on the zero-divisor cone $\mathcal N$. $\langle\tilde Q\rangle_{*}=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ is the **Euclidean size**, also called the Hermitian norm $H$: real, non-negative, definite. $\mathrm{Sc}\,\tilde Q=Q_t$ is the scalar part and $\vec Q$ the vector part, so $\tilde Q=Q_t+\vec Q$.
+The two norms. $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}=\sum_{\imath} Q_{\imath}^{2}$ is the **quaternionic norm**: complex-valued, multiplicative, vanishing on the zero-divisor cone $\mathcal N$. $\langle\tilde Q\rangle_{*}=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ is the **Euclidean size**, also called the Hermitian norm $H$: real, non-negative, definite. $\mathrm{S}\,\tilde Q=Q_t$ is the scalar part and $\vec Q$ the vector part, so $\tilde Q=Q_t+\vec Q$.
 
 The two cases. An element is **$N$-regular** when $N(\tilde Q)\neq0$, which is exactly when it is invertible; it is $N$-degenerate when $N(\tilde Q)=0$ with $\tilde Q\neq0$, which is a zero divisor [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html). The degenerate set is the null cone $\mathcal N$, one complex equation and therefore two real equations, of real codimension two.
 
@@ -156,7 +156,7 @@ which is $\gamma_{\xi_{\mathrm{pot}}}\bigl(u_{t}+\beta_{\xi_{\mathrm{pot}}}\,\ve
 
 So the ratio is the flow's Lorentz factor and transforms as one. $\langle\tilde\Xi\rangle_{*}/\lvert N\rvert=\cosh\theta_{\mathrm{rpd}}$ is the time component of the four-velocity, and the sentence "the Euclidean size is the coordinate density" is the statement that a coordinate density is a time component. $\lvert N\rvert$ is a scalar of the theory; $\langle\cdot\rangle_{*}$ is not, and the phrase "the field's size" is therefore misleading wherever it appears in the reading: the field has no Lorentz-invariant Euclidean size, it has an invariant modulus and a frame-dependent time component.
 
-Verified on five angles and three boosts. With $\varrho=1$, $\theta_{\mathrm{rpd}}=1.0986$, $\xi_{\mathrm{pot}}=0.7$, the measured $\langle\tilde\Xi'\rangle_{*}$ and the displayed law agree to $1.3\times10^{-15}$ at $\chi=0^{\circ},30^{\circ},60^{\circ},90^{\circ},180^{\circ}$, and $\lvert N\rvert$ stays at $1$ to $2\times10^{-16}$ throughout.
+Verified on five angles and three boosts. With $\varrho=1$, $\theta_{\mathrm{rpd}}=1.0986$, $\xi_{\mathrm{pot}}=0.7$, the measured $\langle\tilde\Xi'\rangle_{*}$ and the displayed law agree to $1.3\times10^{-15}$ at $\chi=0^{\cir},30^{\cir},60^{\cir},90^{\cir},180^{\cir}$, and $\lvert N\rvert$ stays at $1$ to $2\times10^{-16}$ throughout.
 
 ## The Element's Size Is the Current's Time Component
 
@@ -171,16 +171,16 @@ $$
 The scalar part carries the $i$, and the $i$ is the corpus's, not a slip. The time component of the corpus's four-vectors is written with an imaginary coefficient, $\tilde P_\Phi=iE\,e_t+\vec p$ [Four-Vectors and the Interval](four-vectors-and-the-interval.html), so the coefficient of $e_t$ in a current is $i$ times the physical time component. Hence
 
 $$
-\mathrm{Sc}(\tilde J_\Phi)=i\,\gamma\rho_{\mathrm{num}}=i\,\langle\tilde\Xi\rangle_{*},
+\mathrm{S}(\tilde J_\Phi)=i\,\gamma\rho_{\mathrm{num}}=i\,\langle\tilde\Xi\rangle_{*},
 \qquad\text{so}\qquad
-\langle\tilde\Xi\rangle_{*}=\frac{\mathrm{Sc}(\tilde J_\Phi)}{i}=j_0,
+\langle\tilde\Xi\rangle_{*}=\frac{\mathrm{S}(\tilde J_\Phi)}{i}=j_0,
 $$
 
-with $j_0=\gamma\rho_{\mathrm{num}}=\mathrm{Im}\,\mathrm{Sc}(\tilde J_\Phi)$ the real time component. The first display is the form to quote; the bare $\mathrm{Sc}(\tilde J_\Phi)$ is wrong by a factor $i$ and would give an imaginary density.
+with $j_0=\gamma\rho_{\mathrm{num}}=\mathrm{Im}\,\mathrm{S}(\tilde J_\Phi)$ the real time component. The first display is the form to quote; the bare $\mathrm{S}(\tilde J_\Phi)$ is wrong by a factor $i$ and would give an imaginary density.
 
-Checked on three words, with $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$ and $\theta_{\mathrm{rpd}}\in\{0,1.0986\}$, and with $\varrho=0.7$, $\theta_{\mathrm{pha}}=-2$, $\theta_{\mathrm{rpd}}=2.5$: the two sides of the second display agree to $4\times10^{-16}$, and $\mathrm{Re}\,\mathrm{Sc}(\tilde J_\Phi)$ vanishes to $0$.
+Checked on three words, with $\varrho=1.3$, $\theta_{\mathrm{pha}}=0.4$ and $\theta_{\mathrm{rpd}}\in\{0,1.0986\}$, and with $\varrho=0.7$, $\theta_{\mathrm{pha}}=-2$, $\theta_{\mathrm{rpd}}=2.5$: the two sides of the second display agree to $4\times10^{-16}$, and $\mathrm{Re}\,\mathrm{S}(\tilde J_\Phi)$ vanishes to $0$.
 
-Write the current's components plainly. The element $\tilde J_\Phi$ is the corpus's biquaternion current, whose scalar coefficient is $i$ times the physical time component. Put $j_0=\gamma\rho_{\mathrm{num}}$ for the number density and $\vec j=\gamma\rho_{\mathrm{num}}\vec v$ for the flux, so that $\tilde J_\Phi=ij_0e_t+\vec j$. Then $\mathrm{Sc}(\tilde J_\Phi)=ij_0$ and $\langle\tilde\Xi\rangle_{*}=j_0$, the second display of this section.
+Write the current's components plainly. The element $\tilde J_\Phi$ is the corpus's biquaternion current, whose scalar coefficient is $i$ times the physical time component. Put $j_0=\gamma\rho_{\mathrm{num}}$ for the number density and $\vec j=\gamma\rho_{\mathrm{num}}\vec v$ for the flux, so that $\tilde J_\Phi=ij_0e_t+\vec j$. Then $\mathrm{S}(\tilde J_\Phi)=ij_0$ and $\langle\tilde\Xi\rangle_{*}=j_0$, the second display of this section.
 
 So the pair of numbers is one four-vector's invariant length and time component. The proper density is the invariant length; the Euclidean size is the time component; the ratio is the Lorentz factor of the flow that carries it. The spatial components of the current are not discussed here and are not implied by any statement above: what is claimed is the pair $(j_0,\lvert j\rvert)$ against the two numbers, and only through the standard relation $j_0=\gamma\rho_{\mathrm{num}}$ which the corpus's $\tilde V_\Phi$ already states.
 
@@ -305,7 +305,7 @@ The field has two numbers and the reading uses one. The modulus of the quaternio
 
 The identity is Lagrange's in four dimensions. $\langle\tilde Q\rangle_{*}^{2}=\lvert N(\tilde Q)\rvert^{2}+4A^{2}$ with $A$ the area of the parallelogram of real and imaginary parts. **No new algebra is claimed**; what is supplied is the relation between two names the corpus already uses and the inventory of what each name does at the cone.
 
-The two numbers are one four-vector's length and time component. $\lvert N\rvert$ is invariant under a boost and $\langle\cdot\rangle_{*}$ transforms as $u_0$, verified at five angles to $1.3\times10^{-15}$; and at the spinor rung $\mathrm{Sc}(\tilde J_\Phi)=i\langle\tilde\Xi\rangle_{*}$, exact to $4\times10^{-16}$, the $i$ being the corpus's imaginary time coefficient.
+The two numbers are one four-vector's length and time component. $\lvert N\rvert$ is invariant under a boost and $\langle\cdot\rangle_{*}$ transforms as $u_0$, verified at five angles to $1.3\times10^{-15}$; and at the spinor rung $\mathrm{S}(\tilde J_\Phi)=i\langle\tilde\Xi\rangle_{*}$, exact to $4\times10^{-16}$, the $i$ being the corpus's imaginary time coefficient.
 
 The scalar rungs cannot show it. A central element has collinear real and imaginary parts, $A=0$, the ratio is one, and no boost exists in one complex dimension. The two scales appear exactly where the element stops being central.
 
@@ -317,7 +317,7 @@ On the cone the ratio has no value and the pair does. $\rho_{\mathrm{num}}\to0$,
 | --- | --- |
 | $N(\tilde Q)=\langle\tilde Q\rangle_{\natural}$ | the quaternionic norm, $\sum_{\imath} Q_{\imath}^{2}$, complex, multiplicative |
 | $\langle\tilde Q\rangle_{*}$ | the Euclidean size, $\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$, the Hermitian norm |
-| $\mathrm{Sc}\,\tilde Q$ | the scalar part $Q_t$ |
+| $\mathrm{S}\,\tilde Q$ | the scalar part $Q_t$ |
 | $\varrho$ | the word's scale, with $\varrho^{2}=\lvert N(\tilde\Xi)\rvert$ |
 | $\theta_{\mathrm{pha}}$ | the central phase of the word |
 | $\theta_{\mathrm{rpd}}$ | the boost's rapidity, with $\gamma=\cosh\theta_{\mathrm{rpd}}$ |
@@ -414,9 +414,9 @@ Adding the $\cos^{2}\chi$ and $\sin^{2}\chi$ terms, the first and third pieces g
 
 ### The Scalar Part of the Current
 
-Claim. $\mathrm{Sc}(\tilde J_\Phi)=i\,\gamma\rho_{\mathrm{num}}=i\langle\tilde\Xi\rangle_{*}$.
+Claim. $\mathrm{S}(\tilde J_\Phi)=i\,\gamma\rho_{\mathrm{num}}=i\langle\tilde\Xi\rangle_{*}$.
 
-*Proof.* $\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{rpd}}-i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, so $i\tilde U_{\Psi,\mathrm b}^{-2}=i\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, whose scalar part is $i\cosh\theta_{\mathrm{rpd}}$ and whose vector part is real. Multiplying by the central scalar $\rho_{\mathrm{num}}$ leaves the scalar part $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}$. By the polar ratio, $\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}=\langle\tilde\Xi\rangle_{*}$. The $i$ is the corpus's convention that the time coefficient of a four-vector is imaginary, as at $\tilde P_\Phi=iE\,e_t+\vec p$; the real time component is therefore $j_0=\mathrm{Im}\,\mathrm{Sc}(\tilde J_\Phi)=\langle\tilde\Xi\rangle_{*}$.
+*Proof.* $\tilde U_{\Psi,\mathrm b}^{-2}=\cosh\theta_{\mathrm{rpd}}-i\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, so $i\tilde U_{\Psi,\mathrm b}^{-2}=i\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm b}$, whose scalar part is $i\cosh\theta_{\mathrm{rpd}}$ and whose vector part is real. Multiplying by the central scalar $\rho_{\mathrm{num}}$ leaves the scalar part $i\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}$. By the polar ratio, $\rho_{\mathrm{num}}\cosh\theta_{\mathrm{rpd}}=\langle\tilde\Xi\rangle_{*}$. The $i$ is the corpus's convention that the time coefficient of a four-vector is imaginary, as at $\tilde P_\Phi=iE\,e_t+\vec p$; the real time component is therefore $j_0=\mathrm{Im}\,\mathrm{S}(\tilde J_\Phi)=\langle\tilde\Xi\rangle_{*}$.
 
 ### The Numerical Checks
 
@@ -428,9 +428,9 @@ All residuals are on the quantities named and were computed from the eight real 
 | the polar ratio | $\langle\cdot\rangle_{*}/\lvert N\rvert$ against $\cosh\theta_{\mathrm{rpd}}$, three elements | $\lt 5\times10^{-8}$ |
 | the boost, collinear | $\varrho^{2}\cosh(\theta+\xi_{\mathrm{pot}})$, $\xi_{\mathrm{pot}}\in\{0,0.5493,1.2\}$ | $1.8\times10^{-15}$ |
 | the boost, perpendicular | $\varrho^{2}\cosh\theta\cosh\xi_{\mathrm{pot}}$, $\xi_{\mathrm{pot}}\in\{0.5493,1.2\}$ | $8.9\times10^{-16}$ |
-| the boost, five angles | $\chi\in\{0,30,60,90,180\}^{\circ}$, $\xi_{\mathrm{pot}}=0.7$ | $1.3\times10^{-15}$ |
+| the boost, five angles | $\chi\in\{0,30,60,90,180\}^{\cir}$, $\xi_{\mathrm{pot}}=0.7$ | $1.3\times10^{-15}$ |
 | the modulus under a boost | $\lvert N\rvert$ before and after | $2.2\times10^{-16}$ |
-| the current | $\mathrm{Sc}(\tilde J_\Phi)/(i)$ against $\langle\cdot\rangle_{*}$ | $4.4\times10^{-16}$ |
+| the current | $\mathrm{S}(\tilde J_\Phi)/(i)$ against $\langle\cdot\rangle_{*}$ | $4.4\times10^{-16}$ |
 
 The polar-ratio row's bound is looser than the others for a reason of method, not of accuracy. Every other comparison holds two quantities of the same kind; that row compares a number computed from the eight real coordinates with a number computed from the word's parameters, so the discrepancy includes the error of the parameter extraction ($\theta_{\mathrm{rpd}}$ recovered from the coefficients, then $\cosh$ taken) as well as the arithmetic. The identity itself is exact, and the exact statement is the appendix's; the row measures the transcription, and its bound is the extraction's.
 

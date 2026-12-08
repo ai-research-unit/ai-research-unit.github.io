@@ -114,7 +114,7 @@ free layer's field equation is linear, and linearity is the whole difference.
 
 The particular cases are the values of $N_c$, and each one tests the identity.
 
-**$N_c=1$.** A single colour: the singlet is the field itself, factorisation is Wick's theorem with one copy, and
+**$N_$.** A single colour: the singlet is the field itself, factorisation is Wick's theorem with one copy, and
 $F=F_1$ trivially.
 
 **$N_c=3$.** Three copies: factorisation still exact, $F=3F_1$, colour entropy $\ln3=1.0986$. The number $0.333$

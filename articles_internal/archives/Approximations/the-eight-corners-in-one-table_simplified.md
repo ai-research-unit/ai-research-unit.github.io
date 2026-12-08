@@ -21,8 +21,8 @@ The table is not for reference alone: two of its numbers — the proton radius a
 |---|---|---|---|
 | 1 | none | the eight-line Lagrangian | the measurement's |
 | 2 | $h\to0$ | classical field equations; Dirac as a spinning particle | $\alpha/\pi\approx2.3\times10^{-3}$ |
-| 3 | $h\to0$, then $v/c\to0$ | Newton with spin; Pauli then Schrödinger | $10^{-5}$ from $v^2/c^2$, $10^{-3}$ from the loop |
-| 4 | $v/c\to0$ | NRQED | $(Z\alpha)^2$ for the bound-state series, beaten by $e^{-2mr}$; $a_e$ set by the $\alpha$ series |
+| 3 | $h\to0$, then $v\to0$ | Newton with spin; Pauli then Schrödinger | $10^{-5}$ from $v^2/1$, $10^{-3}$ from the loop |
+| 4 | $v\to0$ | NRQED | $(Z\alpha)^2$ for the bound-state series, beaten by $e^{-2mr}$; $a_e$ set by the $\alpha$ series |
 | 5 | $h\to0$, $\partial S$ large | Hamilton–Jacobi with BMT; WKB; eikonal | $\epsilon\sim Z\alpha$ |
 | 6 | $p/\Lambda\to0$ | the renormalisable theory: the eight lines | $m_\mu^2/M_W^2=1.7\times10^{-6}$ |
 | 7 | $1/N\to0$, gradients | the relativistic spin fluid | $(\ell/L)^2$ and $1/3$ |

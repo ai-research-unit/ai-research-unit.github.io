@@ -136,7 +136,7 @@ non-abelian case has it through the Slavnov–Taylor identities, and the ghost i
 the $\overline{\mathrm{MS}}$ scheme. Its anomalous dimension $\gamma_m$ enters the trace anomaly and the running mass,
 and the trace anomaly article quotes it.
 
-**The counterterm action.** $S_{\mathrm{ct}}=-\tfrac14(Z_3-1)G^2+(Z_2-1)\bar q i\slashed\partial q-(Z_2Z_m-1)m\bar qq -(Z_{g_s}-1)g_s\bar q\slashed Gq+\dots$,
+**The counterterm action.** $S_{\mathrm{t}}=-\tfrac14(Z_3-1)G^2+(Z_2-1)\bar q i\slashed\partial q-(Z_2Z_m-1)m\bar qq -(Z_{g_s}-1)g_s\bar q\slashed Gq+\dots$,
 with the ellipsis the gluon's and ghost's self-interactions. The list is
 finite because the theory is renormalisable, and its finiteness is the statement the regulator article is about.
 
@@ -156,7 +156,7 @@ carries it, and the identity is the statement that the ghost's contribution rest
 would otherwise break. In the abelian limit the ghost decouples and the identity reduces to the Ward identity.
 
 **The identity for the three-gluon vertex.**
-$k^{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho} (k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$ with
+$k^{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{ab}\bigl[\Pi_{\jmath\rho} (k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$ with
 $\Pi$ the gluon's inverse propagator. The longitudinal part of the vertex is the
 difference of the transverse projections, which is why the vacuum polarisation's longitudinal part cancels.
 

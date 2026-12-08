@@ -35,14 +35,14 @@ $$
 
 with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd}}\ge0$, $\theta_{\mathrm{axr}}\in[0,2\pi]$, unit real axes, and the ordering above. The coupled companion orders the rotor on the left; the two orderings differ by a conjugation of the boost axis and the free ordering is used here throughout.
 
-The letters. The proper density is $\rho_{\mathrm{num}}=\varrho^{2}$ and the Lorentz factor is $\gamma=\cosh\theta_{\mathrm{rpd}}$, so the charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$. The action variable is $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$. The rotor's **body** angular velocity is $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$, and $\vec u_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ is the boost axis carried into the body frame. The idempotents of the declared direction are $\Pi_\pm=\tfrac12(e_t\pm i\vec e_z)$. The mass wave number is $\nu_m=mc$.
+The letters. The proper density is $\rho_{\mathrm{num}}=\varrho^{2}$ and the Lorentz factor is $\gamma=\cosh\theta_{\mathrm{rpd}}$, so the charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$. The action variable is $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$. The rotor's **body** angular velocity is $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$, and $\vec u_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ is the boost axis carried into the body frame. The idempotents of the declared direction are $\Pi_\pm=\tfrac12(e_t\pm i\vec e_z)$. The mass wave number is $\nu_m=m$.
 
 ## The Action in the Word
 
 The element form. The polar companion's action is
 
 $$
-S=\frac{c}{4\pi}\int\mathrm{d}^{4}\varrho\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr],
+S=\frac{1}{4\pi}\int\mathrm{d}^{4}\varrho\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr],
 $$
 
 and it is first order: the gradient is the only derivative.
@@ -50,14 +50,14 @@ and it is first order: the gradient is the only derivative.
 The kinetic term, in closed form. With the ordering above,
 
 $$
-L_{\mathrm{kin}}=\frac{1}{2\pi}c\,\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr),
+L_{\mathrm{kin}}=\frac{1}{2\pi}\,\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr),
 $$
 
 which is the polar companion's display and is quoted, not re-derived. Two features matter and neither is present at the scalar rungs.
 
-The phase momentum carries $\cosh\theta_{\mathrm{rpd}}$. $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi}c\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\frac{1}{2\pi}c\,\rho_{\mathrm{chg}}$. The phase momentum is the charge density, exactly as at the scalar rungs.
+The phase momentum carries $\cosh\theta_{\mathrm{rpd}}$. $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\frac{1}{2\pi}\,\rho_{\mathrm{chg}}$. The phase momentum is the charge density, exactly as at the scalar rungs.
 
-The spin momentum is a vector and it is not zero. $p_{\theta_{\mathrm{axr}}}=-\frac{1}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}$. This is the article's hinge: at the scalar rungs the rotor's momentum vanishes and the fluid has no spin; here it does not vanish, and the rotor is transported.
+The spin momentum is a vector and it is not zero. $p_{\theta_{\mathrm{axr}}}=-\frac{1}{2\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}$. This is the article's hinge: at the scalar rungs the rotor's momentum vanishes and the fluid has no spin; here it does not vanish, and the rotor is transported.
 
 The mass term, and the direction it needs. Written on the frame's parts the mass bilinear vanishes identically, because the two parts sit in complementary right ideals and $\mathrm{Sc}$ is cyclic. It returns only when the bilinear carries a fixed unit direction, $\tilde\Xi_R\mapsto\tilde\Xi_R i\vec v$. So the polar action carries a direction the element action does not, and only the directions perpendicular to the frame's third direction give a mass.
 
@@ -101,10 +101,10 @@ Why the count matters for the fluid. A fluid whose velocity is a unit element fi
 
 ## The Variation: The Rotor's Equation Is the Spin Transport
 
-Varying $\theta_{\mathrm{axr}}$ and the rotor's axis. The rotor appears in the kinetic term through $\vec\omega_{\mathrm r}$ contracted with $\vec u_{\mathrm{rot}}$, and the momenta are the three-vector $-\frac{1}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$. The Euler–Lagrange equation is
+Varying $\theta_{\mathrm{axr}}$ and the rotor's axis. The rotor appears in the kinetic term through $\vec\omega_{\mathrm r}$ contracted with $\vec u_{\mathrm{rot}}$, and the momenta are the three-vector $-\frac{1}{2\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$. The Euler–Lagrange equation is
 
 $$
-\partial_{t'}\Bigl(-\frac{1}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}\Bigr)=\frac{\partial L}{\partial\theta_{\mathrm{axr}}},
+\partial_{t'}\Bigl(-\frac{1}{2\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}\Bigr)=\frac{\partial L}{\partial\theta_{\mathrm{axr}}},
 $$
 
 and on the flow the left side is the spin current's rate.
@@ -163,15 +163,15 @@ The Dirac polar action varies into the spin-half fluid's equations, and the assi
 | --- | --- |
 | $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | the word, free ordering |
 | $\rho_{\mathrm{num}}=\varrho^{2}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$ | proper density and Lorentz factor |
-| $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | charge density; $\frac{2\pi}{c}$ times the phase momentum |
+| $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | charge density; $2\pi $ times the phase momentum |
 | $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$ | rotor's body angular velocity |
 | $\vec u_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ | boost axis in the body frame |
-| $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi}c\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ | phase momentum |
-| $p_{\theta_{\mathrm{axr}}}=-\frac{1}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$ | spin momentum |
+| $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ | phase momentum |
+| $p_{\theta_{\mathrm{axr}}}=-\frac{1}{2\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$ | spin momentum |
 | $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | velocity, a unit timelike element |
 | $\omega_{\imath\jmath}$ | vorticity, the frame's Maurer–Cartan form through the velocity |
 | $\vec v$ | mass direction, a ninth object not in the word |
-| $\nu_m$ | $mc$ |
+| $\nu_m$ | $m$ |
 
 ## Further Reading
 

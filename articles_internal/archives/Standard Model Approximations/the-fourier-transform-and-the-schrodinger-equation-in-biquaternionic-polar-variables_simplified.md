@@ -5,7 +5,7 @@
 
 **Claim.** The transform's kernel $e^{-i\theta_{\mathrm{pwp}}}$ with $\theta_{\mathrm{pwp}}=\omega t'-2\pi\vec\nu_\Phi\cdot\vec r$ is a central unit times a sign, so the transform moves exactly one of the word's eight parameters — the phase — while the symbol's word exists exactly off the cone, its norm being the elementary determinant $\langle\sigma\rangle_\natural=(f_{\mathrm{frq}}-h_t)^{2}-\lvert\vec h_\Psi\rvert^{2}$.
 
-**Symbols:** $\varrho>0$ the scale; $\theta_{\mathrm{pha}}$ the phase; $\theta_{\mathrm{rpd}}$ the rapidity; $\tilde U_{\Psi,\mathrm b}$, $\tilde u_{\mathrm r}$ the boost and rotor; $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ the density; $\rho_{\mathrm{num}}=2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$; $\sigma(\omega)=f_{\mathrm{frq}}e_t-\tilde H_\Psi$ the symbol; $\tilde H_\Psi=h_te_t+i\vec h_\Psi$; $\langle\sigma\rangle_\natural$ the quaternionic norm; $\theta_{\mathrm{pwp}}$ the plane-wave phase; $p_\theta$ the phase's conjugate momentum.
+**Symbols:** $\varrho>0$ the scale; $\theta_{\mathrm{pha}}$ the phase; $\theta_{\mathrm{rpd}}$ the rapidity; $\tilde U_{\Psi,\mathrm b}$, $\tilde u_{\mathrm r}$ the boost and rotor; $n=\mathrm{S}(\tilde\Xi^{*}\tilde\Xi)$ the density; $\rho_{\mathrm{num}}=2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$; $\sigma(\omega)=f_{\mathrm{frq}}e_t-\tilde H_\Psi$ the symbol; $\tilde H_\Psi=h_te_t+i\vec h_\Psi$; $\langle\sigma\rangle_\natural$ the quaternionic norm; $\theta_{\mathrm{pwp}}$ the plane-wave phase; $p_\theta$ the phase's conjugate momentum.
 
 ## The Load-Bearing Ideas
 
@@ -26,7 +26,7 @@ The four add to eight, the algebra's real dimension, and the decomposition is di
 
 ### 3. The transform moves one parameter of eight
 
-The kernel's word has $\theta_{\mathrm{pha}}$ and nothing else, so the scale, the rapidity, the boost's axis and the rotor's angle and axis are carried by the amplitudes and not touched. The density $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ is built from the amplitudes, so a transform that shifts only the phase leaves it unchanged — Parseval is the discrete form of that statement. A constant phase multiplies every coefficient by $e^{i\alpha}$ and leaves $\lvert c_j\rvert$ unchanged to $1.1\times10^{-16}$; that is why the phase is the redundant direction in the coupled chart, and here the fact appears before any connection is introduced. What the transform does move is the frequency, and the frequency is the time derivative of the phase for a single mode: the transform's variable and the chart's phase rate are one object read once as a label and once as a rate.
+The kernel's word has $\theta_{\mathrm{pha}}$ and nothing else, so the scale, the rapidity, the boost's axis and the rotor's angle and axis are carried by the amplitudes and not touched. The density $n=\mathrm{S}(\tilde\Xi^{*}\tilde\Xi)$ is built from the amplitudes, so a transform that shifts only the phase leaves it unchanged — Parseval is the discrete form of that statement. A constant phase multiplies every coefficient by $e^{i\alpha}$ and leaves $\lvert c_j\rvert$ unchanged to $1.1\times10^{-16}$; that is why the phase is the redundant direction in the coupled chart, and here the fact appears before any connection is introduced. What the transform does move is the frequency, and the frequency is the time derivative of the phase for a single mode: the transform's variable and the chart's phase rate are one object read once as a label and once as a rate.
 
 ### 4. The angle is a character; the rotor, scale and density are not
 

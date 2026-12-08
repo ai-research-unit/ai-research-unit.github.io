@@ -23,7 +23,7 @@ The companion articles. The polar companion, *The Fourier Transform and the Coup
 
 The coupled equation, the connection, its two signs and the sign of $ϙ$ are those of *The Coupled Schrödinger Equation in Biquaternionic Form*, and the article does not re-derive them. The symbol rule is that of *Operator and Calculus Conventions*.
 
-The equation and its slots. With $\tilde A_\Phi=i\,a'_t\,e_t+\vec A$ and $\omicron_{\mathrm{pot}}=c\,a'_t$ real,
+The equation and its slots. With $\tilde A_\Phi=i\,a'_t\,e_t+\vec A$ and $\omicron_{\mathrm{pot}}=\,a'_t$ real,
 
 $$
 D_t=\partial_{t'}-2\pi iϙ\omicron_{\mathrm{pot}},
@@ -110,7 +110,7 @@ The spatial sign. The spatial slot has $+2\pi iϙ A_{\imath}$ inside $D_{\imath}
 The curvature. Differentiating the operator setting's symbol twice,
 
 $$
-\frac{\partial^{2}\sigma_{\mathrm{gco}}}{\partial \nu_{\Phi,k}^{2}}=-\frac{c}{(2\pi)^{2}\nu_m}
+\frac{\partial^{2}\sigma_{\mathrm{gco}}}{\partial \nu_{\Phi,k}^{2}}=-\frac{1}{(2\pi)^{2}\nu_m}
 \qquad
 \text{for each }\digamma_{\mathrm{tst}} ,
 $$

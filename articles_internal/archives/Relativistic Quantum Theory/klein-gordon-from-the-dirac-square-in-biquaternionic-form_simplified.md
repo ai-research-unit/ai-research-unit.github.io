@@ -5,7 +5,7 @@
 
 **Claim.** The biquaternionic Dirac equation is a first-order pair on two chiral halves, and squaring it with the *other* gradient gives $\Box_\Phi-4\pi^2\nu_m^2$ on each half — not a scalar factorisation, which the algebra forbids, but an operator-valued square root on the pair; the two readings are exact both ways, since the second half is the derivative of the first, $\tilde\Xi_L=\frac{1}{2\pi\nu_m}\tilde\nabla_\Phi\tilde\Xi_R$, and the free Dirac solutions stand in bijection with the free Klein–Gordon solutions of one chiral half.
 
-**Symbols:** $\tilde\nabla_\Phi$ the gradient (first order, multiplying on the left); $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate; $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Delta_\Phi-\partial^2/\partial r_t^{\prime2}$ the series-convention d'Alembertian; $Q_t=iq_t^{\prime}$; $\nu_m=mc$; $\tilde\Xi=(\tilde\Xi_L,\tilde\Xi_R)$ the ordered pair of halves; $\tilde\Upsilon_\Phi$ the wave biquaternion; $\langle\cdot\rangle_\natural$ the quaternion norm; $\tilde P_\Phi$ the four-momentum.
+**Symbols:** $\tilde\nabla_\Phi$ the gradient (first order, multiplying on the left); $(\tilde\nabla_\Phi)^{\natural}$ its quaternion conjugate; $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Delta_\Phi-\partial^2/\partial r_t^{\prime2}$ the series-convention d'Alembertian; $Q_t=iq_t^{\prime}$; $\nu_m=m$; $\tilde\Xi=(\tilde\Xi_L,\tilde\Xi_R)$ the ordered pair of halves; $\tilde\Upsilon_\Phi$ the wave biquaternion; $\langle\cdot\rangle_\natural$ the quaternion norm; $\tilde P_\Phi$ the four-momentum.
 
 ## The Load-Bearing Ideas
 
@@ -25,7 +25,7 @@ So the Dirac square root is an operator on the pair of chiral halves; the pair i
 
 ### 3. The kernel: the square knows less than the pair
 
-On a plane wave, $\tilde\nabla_\Phi\mapsto-\frac{\omega}{c}e_t+2\pi i\vec\nu_\Phi$, $(\tilde\nabla_\Phi)^{\natural}\mapsto-\frac{\omega}{c}e_t-2\pi i\vec\nu_\Phi$ and $\Box_\Phi\mapsto\frac{\omega^2}{c^2}-4\pi^2\vec\nu_\Phi^2$, while $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\frac{\omega^2}{4\pi^2c^2}+\vec\nu_\Phi^2=-\frac{1}{4\pi^2}\Box_\Phi$, so the second-order equation is the mass-shell condition $\tilde P_\Phi\tilde P_\Phi^{\natural}=-m^2c^2$, equivalently $\omega^2=4\pi^2c^2(\nu_\Phi^2+\nu_m^2)$, which is $E^2=\vec p^2c^2+m^2c^4$ under $E=f_{\mathrm{frq}}$, $\vec p=h\vec\nu_\Phi$ and $\nu_m=mc$.
+On a plane wave, $\tilde\nabla_\Phi\mapsto-\omega e_t+2\pi i\vec\nu_\Phi$, $(\tilde\nabla_\Phi)^{\natural}\mapsto-\omega e_t-2\pi i\vec\nu_\Phi$ and $\Box_\Phi\mapsto\omega^2 -4\pi^2\vec\nu_\Phi^2$, while $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\frac{\omega^2}{4\pi^{2}}+\vec\nu_\Phi^2=-\frac{1}{4\pi^2}\Box_\Phi$, so the second-order equation is the mass-shell condition $\tilde P_\Phi\tilde P_\Phi^{\natural}=-m^{2}$, equivalently $\omega^2=4\pi^{2}(\nu_\Phi^2+\nu_m^2)$, which is $E^2=\vec p^{2}+m^{2}$ under $E=f_{\mathrm{frq}}$, $\vec p=h\vec\nu_\Phi$ and $\nu_m=m$.
 
 The kernel of the square is larger than the kernel of the pair: for a fixed three-momentum a scalar Klein–Gordon field has a two-dimensional complex solution space, and the first-order equation selects half of it, its solution fixed by one half alone — given $\tilde\Xi_R$, the first member defines $\tilde\Xi_L=m^{-1}\tilde\nabla_\Phi\tilde\Xi_R$, and the second then holds exactly when $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi_R=0$.
 
@@ -35,7 +35,7 @@ At $\nu_m=0$ the reduction carries no information: the pair is two independent e
 
 Carried: the mass shell with the relativistic dispersion, the mass-squared coefficient produced by the coupling rather than inserted, and the decoupling of the four coefficient fields as a consequence of centrality. Not carried: the sign of the mass, the chirality of each half, the amplitude carried by each half, and the relation between the halves at each frequency branch — the square is even in $m$ and chirality-blind. Not claimed: the square does not turn the spin-$\frac12$ field into a spin-$0$ field; the Klein–Gordon equation is obeyed by each component, but the object obeying it is a pair of biquaternion fields, so the reduction is a statement about the operator, not about what the field is.
 
-The structural reading: the passage from the pair to the square is the passage from an operator that exchanges the halves to one that acts in each — in the two lines the gradient exchanges the halves and the mass acts in each, and composing the two mass-shifted maps cancels the exchange. The only identities used are $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$, which is exact, and $\tilde P_\Phi\tilde P_\Phi^{\natural}=-m^2c^2$, the definition of the shell.
+The structural reading: the passage from the pair to the square is the passage from an operator that exchanges the halves to one that acts in each — in the two lines the gradient exchanges the halves and the mass acts in each, and composing the two mass-shifted maps cancels the exchange. The only identities used are $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi$, which is exact, and $\tilde P_\Phi\tilde P_\Phi^{\natural}=-m^{2}$, the definition of the shell.
 
 ### 5. The converse: the second half is a derivative, not independent data
 

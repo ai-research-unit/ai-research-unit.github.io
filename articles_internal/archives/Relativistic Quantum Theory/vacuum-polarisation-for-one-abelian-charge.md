@@ -22,7 +22,7 @@
 **The fermion loop's value.** With the vertex $-iq\gamma^{\mu}$ at each end and the fermion propagators between,
 
 $$
-i\Pi^{\mu\nu}_{\text{fermion}}(k)=(-1)(-iq)^{2}\int\frac{\mathrm{d}^{4}p}{(2\pi)^{4}}\frac{\mathrm{tr}\bigl[\gamma^{\mu}i(\slashed p+m_{1/2}c)\gamma^{\nu}i(\slashed p+\slashed k+m_{1/2}c)\bigr]}{(p^{2}-m_{1/2}^{2}c^{2})((p+k)^{2}-m_{1/2}^{2}c^{2})} .
+i\Pi^{\mu\nu}_{\text{fermion}}(k)=(-1)(-iq)^{2}\int\frac{\mathrm{d}^{4}p}{(2\pi)^{4}}\frac{\mathrm{tr}\bigl[\gamma^{\mu}i(\slashed p+m_{1/2})\gamma^{\nu}i(\slashed p+\slashed k+m_{1/2})\bigr]}{(p^{2}-m_{1/2}^{2})((p+k)^{2}-m_{1/2}^{2})} .
 $$
 
 **The scalar loop's value.** With the vertex $-iq(p+p')^{\mu}$ and the seagull,

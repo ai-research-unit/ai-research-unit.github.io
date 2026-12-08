@@ -5,13 +5,13 @@
 
 **Claim.** In momentum space each derivative becomes a multiplier, so the Dirac action becomes an algebraic quadratic form at each wave number, the real part becomes redundant because the bracket is the expectation of a Hermitian element, no integration by parts is needed, and the second variation is one central scalar $N(\tilde\Upsilon_\Phi)=k^2-4\pi^2\nu_m^2$ — which makes the action's zero and the propagator's pole one function read at its zero and at its inverse.
 
-**Symbols:** $\tilde\Xi_L,\tilde\Xi_R$ the transforms of the field's two parts; $\tilde\Upsilon_\Phi=2\pi i\nu_t^{\prime}e_t+2\pi\vec\nu_\Phi$ the wave-number element with $2\pi\nu_t^{\prime}=\omega/c$; $k^2=4\pi^2\nu_t^{\prime2}-4\pi^2\nu_\Phi^2$; $\nu_m=mc$; $\mathrm{Sc}$ the coefficient of $e_t$; $\langle\cdot\rangle_\natural$ the norm (the central reduction of $2\pi i\tilde\Upsilon_\Phi^{\natural}2\pi i\tilde\Upsilon_\Phi$); $\mathcal{S}$ the symbol; $\mathcal{Q}(\vec\nu_\Phi)$ the charge per mode; $X$ the mode amplitude.
+**Symbols:** $\tilde\Xi_L,\tilde\Xi_R$ the transforms of the field's two parts; $\tilde\Upsilon_\Phi=2\pi i\nu_t^{\prime}e_t+2\pi\vec\nu_\Phi$ the wave-number element with $2\pi\nu_t^{\prime}=\omega$; $k^2=4\pi^2\nu_t^{\prime2}-4\pi^2\nu_\Phi^2$; $\nu_m=m$; $\mathrm{Sc}$ the coefficient of $e_t$; $\langle\cdot\rangle_\natural$ the norm (the central reduction of $2\pi i\tilde\Upsilon_\Phi^{\natural}2\pi i\tilde\Upsilon_\Phi$); $\mathcal{S}$ the symbol; $\mathcal{Q}(\vec\nu_\Phi)$ the charge per mode; $X$ the mode amplitude.
 
 ## The Load-Bearing Ideas
 
 ### 1. The transform is exact for a constant symbol
 
-Every derivative is replaced by a multiplier, $\tilde\nabla_\Phi\mapsto2\pi i\tilde\Upsilon_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}\mapsto2\pi i\tilde\Upsilon_\Phi^{\natural}$, and the action becomes $S=\frac{c}{4\pi}\int\frac{d^4k}{(2\pi)^4}\mathrm{Sc}[\tilde\Xi_L^{*}2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}2\pi i\tilde\Upsilon_\Phi\tilde\Xi_R-2\pi\nu_m(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L)]$ — the parent's four terms in the same order, with multipliers in place of derivatives.
+Every derivative is replaced by a multiplier, $\tilde\nabla_\Phi\mapsto2\pi i\tilde\Upsilon_\Phi$ and $(\tilde\nabla_\Phi)^{\natural}\mapsto2\pi i\tilde\Upsilon_\Phi^{\natural}$, and the action becomes $S=\frac{1}{4\pi}\int\frac{d^4k}{(2\pi)^4}\mathrm{Sc}[\tilde\Xi_L^{*}2\pi i\tilde\Upsilon_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}2\pi i\tilde\Upsilon_\Phi\tilde\Xi_R-2\pi\nu_m(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L)]$ — the parent's four terms in the same order, with multipliers in place of derivatives.
 
 Nothing differentiates anything: each term pairs the field at one wave number with the field at the same wave number through one element of $\mathbb{B}$, and there is no coupling between different wave numbers in the free case, so the action is a family of quadratic forms — a bookkeeping gain, not a physical one.
 

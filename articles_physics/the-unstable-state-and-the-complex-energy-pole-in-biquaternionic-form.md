@@ -20,11 +20,11 @@ $$
 \tilde H_\Psi = h_t\,e_t + i\,\vec h_\Psi, \qquad h_t\in\mathbb{R},\quad \vec h_\Psi\in\mathbb{R}^3,
 $$
 
-and the centre is $\mathbb{B}_{C}=\mathbb{C}e_t$. The state module is $S=\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ with the dictionary $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$ and $\mathsf{M}_2(i\vec e_{\imath})=\sigma_{\imath}$; a pure state is the idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ with $\vec u$ a unit vector along the $\vec e_{\imath}$, and $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id}})=1$. The reduction is $2\,\mathrm{Sc}(\tilde Q)=2Q_t$. The dynamics is $\tilde Q(r'_t)=\exp(-i\theta_{\mathrm{evo}})$ with the state evolving by conjugation, $\tilde{Ϛ}_{\Psi}(r'_t)=\tilde Q(r'_t)\tilde{Ϛ}_{\Psi}(0)\tilde Q(r'_t)^{*}$; the evolution is $*$-unitary, $\tilde Q\tilde Q^{*}=e_t$, and the scalar part $h_t$ of the Hamiltonian contributes only a global phase to the conjugated state. Energies are measured in the same units as $f_{\mathrm{frq}}$.
+and the centre is $\mathbb{B}_{C}=\mathbb{C}e_t$. The state module is $S=\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong\mathbb{C}^2$ with the dictionary $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$ and $\mathsf{M}_2(i\vec e_{\imath})=\sigma_{\imath}$; a pure state is the idempotent $\tilde\Pi_{\mathrm{id}}=\tfrac12(e_t+i\vec u)$ with $\vec u$ a unit vector along the $\vec e_{\imath}$, and $2\,\mathrm{S}(\tilde\Pi_{\mathrm{id}})=1$. The reduction is $2\,\mathrm{S}(\tilde Q)=2Q_t$. The dynamics is $\tilde Q(r'_t)=\exp(-i\theta_{\mathrm{evo}})$ with the state evolving by conjugation, $\tilde{Ϛ}_{\Psi}(r'_t)=\tilde Q(r'_t)\tilde{Ϛ}_{\Psi}(0)\tilde Q(r'_t)^{*}$; the evolution is $*$-unitary, $\tilde Q\tilde Q^{*}=e_t$, and the scalar part $h_t$ of the Hamiltonian contributes only a global phase to the conjugated state. Energies are measured in the same units as $f_{\mathrm{frq}}$.
 
 The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
-The convention for the resolvent follows *The Resolvent Operator*, which writes $R(\digamma_{\mathrm{spc}})=(L-\digamma_{\mathrm{spc}})^{-1}$; this article writes the Green's function $G(z)=(z-\tilde H_\Psi)^{-1}$, so the two are related by $G(z)=-R(z)$, and the poles are the eigenvalues in both.
+The convention for the resolvent follows *The Resolvent Operator*, which writes $R(\digamma_{\mathrm{sp}})=(L-\digamma_{\mathrm{sp}})^{-1}$; this article writes the Green's function $G(z)=(z-\tilde H_\Psi)^{-1}$, so the two are related by $G(z)=-R(z)$, and the poles are the eigenvalues in both.
 
 ## The Unstable State and the Survival Amplitude
 
@@ -33,14 +33,14 @@ The convention for the resolvent follows *The Resolvent Operator*, which writes 
 Let $\tilde\Pi_{\mathrm{id},0}\in\mathbb{B}_{\Psi}$ be the idempotent of the state prepared at $r'_t=0$, and let $\tilde{Ϛ}_{\Psi}(r'_t)=\tilde Q(r'_t)\tilde\Pi_{\mathrm{id},0}\tilde Q(r'_t)^{*}$ be its evolution. The probability that the system is found in the initial state at time $r'_t$ is the pairing of the evolved state with the initial idempotent,
 
 $$
-P(r'_t) = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},0}\,\tilde{Ϛ}_{\Psi}(r'_t)\bigr)
-= 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},0}\,\tilde Q(r'_t)\,\tilde\Pi_{\mathrm{id},0}\,\tilde Q(r'_t)^{*}\bigr).
+P(r'_t) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,\tilde{Ϛ}_{\Psi}(r'_t)\bigr)
+= 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,\tilde Q(r'_t)\,\tilde\Pi_{\mathrm{id},0}\,\tilde Q(r'_t)^{*}\bigr).
 $$
 
 Because $\tilde\Pi_{\mathrm{id},0}$ has rank one, $\tilde\Pi_{\mathrm{id},0}\tilde Q\tilde\Pi_{\mathrm{id},0} = A(r'_t)\,\tilde\Pi_{\mathrm{id},0}$ with
 
 $$
-A(r'_t) = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},0}\,\tilde Q(r'_t)\bigr) = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},0}\,\exp(-i\theta_{\mathrm{evo}})\bigr),
+A(r'_t) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,\tilde Q(r'_t)\bigr) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,\exp(-i\theta_{\mathrm{evo}})\bigr),
 $$
 
 and the survival probability is the squared modulus of the **survival amplitude**,
@@ -62,7 +62,7 @@ which is the norm-preservation theorem of *Unitarity from Centrality: The Biquat
 The expansion of the exponential to second order gives the exact start of the survival probability. Writing the variance of the Hamiltonian in the initial state,
 
 $$
-(\delta\tilde H_\Psi)^{2} = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},0}\tilde H_\Psi^{2}\bigr) - \Bigl(2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},0}\tilde H_\Psi^{*}\bigr)\Bigr)^{2} \ge 0,
+(\delta\tilde H_\Psi)^{2} = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\tilde H_\Psi^{2}\bigr) - \Bigl(2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\tilde H_\Psi^{*}\bigr)\Bigr)^{2} \ge 0,
 $$
 
 one has
@@ -102,7 +102,7 @@ which is the matrix form of the reflective symmetry of the resolvent in the real
 Split the Hamiltonian into a solvable part and a coupling, $\tilde H_\Psi=\tilde{H}_{\Psi,0}+\tilde V_{\Phi}$, and let $\tilde\Pi_{\mathrm{id},0}$ project on the state of interest with $\tilde{H}_{\Psi,0}\tilde\Pi_{\mathrm{id},0}=E_0\tilde\Pi_{\mathrm{id},0}$. Write $\tilde\Pi_{\mathrm{id},\perp}=e_t-\tilde\Pi_{\mathrm{id},0}$ for the complementary projection and $\tilde\Pi_{\mathrm{id},\perp}\tilde H_\Psi\tilde\Pi_{\mathrm{id},\perp}$ for the Hamiltonian restricted to it. The scalar Green's function of the distinguished state is the **reduced resolvent**
 
 $$
-G_{00}(z) = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},0}\,G(z)\bigr) = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},0}\,G(z)\,\tilde\Pi_{\mathrm{id},0}\bigr),
+G_{00}(z) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,G(z)\bigr) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\,G(z)\,\tilde\Pi_{\mathrm{id},0}\bigr),
 $$
 
 and the block identity of *The Resolvent Operator* gives it the closed form
@@ -110,8 +110,8 @@ and the block identity of *The Resolvent Operator* gives it the closed form
 $$
 G_{00}(z) = \frac{1}{z-E_0-\Sigma(z)},
 \qquad
-\Sigma(z) = 2\,\mathrm{Sc}\bigl(\tilde\Pi_{\mathrm{id},0}\tilde V_{\Phi}\tilde\Pi_{\mathrm{id},0}\bigr)
-+ 2\,\mathrm{Sc}\Bigl(\tilde\Pi_{\mathrm{id},0}\tilde V_{\Phi}\,\tilde\Pi_{\mathrm{id},\perp}\frac{1}{z-\tilde\Pi_{\mathrm{id},\perp}\tilde H_\Psi\tilde\Pi_{\mathrm{id},\perp}}\tilde\Pi_{\mathrm{id},\perp}\,\tilde V_{\Phi}\tilde\Pi_{\mathrm{id},0}\Bigr).
+\Sigma(z) = 2\,\mathrm{S}\bigl(\tilde\Pi_{\mathrm{id},0}\tilde V_{\Phi}\tilde\Pi_{\mathrm{id},0}\bigr)
++ 2\,\mathrm{S}\Bigl(\tilde\Pi_{\mathrm{id},0}\tilde V_{\Phi}\,\tilde\Pi_{\mathrm{id},\perp}\frac{1}{z-\tilde\Pi_{\mathrm{id},\perp}\tilde H_\Psi\tilde\Pi_{\mathrm{id},\perp}}\tilde\Pi_{\mathrm{id},\perp}\,\tilde V_{\Phi}\tilde\Pi_{\mathrm{id},0}\Bigr).
 $$
 
 The quantity $\Sigma(z)$ is the **self-energy**. It is a scalar function of the central variable $z$ — a complex number of the centre — and it collects the entire effect of the coupling on the distinguished state. To second order in $\tilde V_{\Phi}$, with $\lvert 0\rangle$ the state and $\lvert n\rangle$ a complete set spanning the complement, it is
@@ -202,7 +202,7 @@ a complex number of the centre rather than a pair $(\vec U,\Theta)$. Its imagina
 **The mass scale.** The pole is an energy, so it becomes a dimensionless angle only after a scale is chosen. In units of the mass $m$ of the decaying state, $\theta_\star=z_\star/m$ and
 
 $$
-\mathrm{H}_{\mathrm{hvs}}(r'_t)=-c\,2\pi\nu_m\,i\,\theta_{\star}\,r'_{t},
+\mathrm{H}_{\mathrm{hvs}}(r'_t)=-\,2\pi\nu_m\,i\,\theta_{\star}\,r'_{t},
 $$
 
 so $\theta_\star$ is the complex angle per unit of the mass time. Its imaginary part is $-\Gamma/(2m)$, the half-width in mass units, and its real part is the energy in mass units. The half-width is therefore the imaginary part of the mass-unit angle, and it appears with a minus sign in the real part of the exponent $\Theta$; the factor $-i$ between them swaps the two readings. Neither part is a Lorentz scalar; both are central, as the pole is.
@@ -242,23 +242,23 @@ The damping is the Hermitian part and the energy is the anti-Hermitian part. A s
 The state module splits into two orthogonal summands, and a Hamiltonian that couples them can be written in the corresponding block form. Let $\tilde\Pi_{\mathrm{id}}$ be the idempotent of one summand and $S=S_1\oplus S_2$ the splitting $S_1=\tilde\Pi_{\mathrm{id}} S$, $S_2=(e_t-\tilde\Pi_{\mathrm{id}})S$. In the module basis, with $\tilde H_\Psi$ Hermitian, the matrix image of the Hamiltonian is
 
 $$
-H = \begin{pmatrix} H_{\mathrm{c}} & V \\ V^{*} & H_{\mathrm{nc}}\end{pmatrix},
+H = \begin{pmatrix} H_{\mathrm{c}} & V \\ V^{*} & H_{\mathrm{n}}\end{pmatrix},
 $$
 
-where $H_{\mathrm{c}}$ governs the first slot, $H_{\mathrm{nc}}$ the second, and $V$ is the off-diagonal entry through which the two are coupled — the entry into which the non-central part $i\vec h_\Psi$ of $\tilde H_\Psi$ enters. The block identity of *The Resolvent Operator*, applied to this splitting, gives the Green's function of the first slot its reduced form,
+where $H_{\mathrm{c}}$ governs the first slot, $H_{\mathrm{n}}$ the second, and $V$ is the off-diagonal entry through which the two are coupled — the entry into which the non-central part $i\vec h_\Psi$ of $\tilde H_\Psi$ enters. The block identity of *The Resolvent Operator*, applied to this splitting, gives the Green's function of the first slot its reduced form,
 
 $$
-\boxed{\;G_{\mathrm{c}}(z) = \Bigl(z - H_{\mathrm{c}} - V\frac{1}{z-H_{\mathrm{nc}}}V^{*}\Bigr)^{-1}
-= \bigl(z - H_{\mathrm{c}} - \Sigma_{\mathrm{nc}}(z)\bigr)^{-1},
+\boxed{\;G_{\mathrm{c}}(z) = \Bigl(z - H_{\mathrm{c}} - V\frac{1}{z-H_{\mathrm{n}}}V^{*}\Bigr)^{-1}
+= \bigl(z - H_{\mathrm{c}} - \Sigma_{\mathrm{n}}(z)\bigr)^{-1},
 \qquad
-\Sigma_{\mathrm{nc}}(z) = V\frac{1}{z-H_{\mathrm{nc}}}V^{*}\;}.
+\Sigma_{\mathrm{n}}(z) = V\frac{1}{z-H_{\mathrm{n}}}V^{*}\;}.
 $$
 
-The coupling $V$ has disappeared from the first slot and reappeared as the energy-dependent addition $\Sigma_{\mathrm{nc}}(z)$. Its entire effect on the first slot is that addition; and because the two slots are one-dimensional, the entries of the block matrix are complex numbers of the centre, so $\Sigma_{\mathrm{nc}}(z)$ is central, and with it the effective Hamiltonian of the first slot, $H_{\mathrm{c}}+\Sigma_{\mathrm{nc}}(z)$.
+The coupling $V$ has disappeared from the first slot and reappeared as the energy-dependent addition $\Sigma_{\mathrm{n}}(z)$. Its entire effect on the first slot is that addition; and because the two slots are one-dimensional, the entries of the block matrix are complex numbers of the centre, so $\Sigma_{\mathrm{n}}(z)$ is central, and with it the effective Hamiltonian of the first slot, $H_{\mathrm{c}}+\Sigma_{\mathrm{n}}(z)$.
 
 ### The complex effective potential
 
-The self-energy $\Sigma_{\mathrm{nc}}$ is the same object as before, with the eliminated slot playing the role of the continuum. Its two cases are the two familiar ones.
+The self-energy $\Sigma_{\mathrm{n}}$ is the same object as before, with the eliminated slot playing the role of the continuum. Its two cases are the two familiar ones.
 
 - **A discrete eliminated slot** gives a real, energy-dependent shift: the coupling displaces the level of the first slot, and the displacement is the level shift.
 - **An eliminated slot with a continuum** gives a complex self-energy, and the effective central potential acquires an imaginary part. The eliminated slot then acts as an absorber for the first: the coupling that would have moved probability into it appears in the first slot's equation as a width.
@@ -287,7 +287,7 @@ and the whole analytic structure of the model is the logarithm: a cut on the ban
 
 **Transcribed from the external literature.** The model itself, its solubility, the log shape of the band self-energy, the Golden Rule width $\Gamma=2\pi\lvert V_0\rvert^{2}\rho$, the level shift, the placement of the resonance on the second sheet, and the intermediate-time exponential are standard results of scattering theory and are cited as such in the reading at the end of the article.
 
-**Recomputed here.** The rules this article states were checked by direct recomputation on the explicit complex arithmetic of the module image. The short-time law was confirmed in two ways: from the moments of the Hamiltonian in the state, whose values $\langle\tilde{H}_\Psi^n\rangle$ for $n=1,2,3,4$ are $-0.021836735$, $0.622340816$, $0.446589449$, $0.727840803$, giving the variance $(\delta\tilde H_\Psi)^{2}=0.621863973344$ and the exact fourth-order coefficient $0.160731108310$; and by an explicit evolution, whose ratio of $P(r'_t)-[1-(\delta\tilde H_\Psi)^{2}{r'_{t}}^{2}]$ to ${r'_{t}}^{4}$ is $0.160690$, $0.160724$ and $0.160729$ at $r'_t=0.05$, $0.02$ and $0.01$, converging to the coefficient. The survival probability does not exceed one on $r'_t\in[0,20]$. The conjugation property $G(\bar z)=G(z)^{\dagger}$ was confirmed to $3\times10^{-15}$ over random Hermitian matrices and central complex $z$. The block identity $G_{\mathrm{c}}=(z-H_{\mathrm{c}}-\Sigma_{\mathrm{nc}})^{-1}$ was confirmed against the direct inverse of a $5\times5$ Hermitian block matrix to $2\times10^{-16}$ on a $2+3$ splitting. In the band model the boundary value was confirmed at $\mathrm{Im}\,\Sigma(E_0+i0^{+})=-\Gamma/2$ and the discontinuity at $\Sigma(E_0+i0^{+})-\Sigma(E_0-i0^{+})=-i\Gamma$ to nine digits; a random search of four thousand points found no complex zero of the first-sheet equation $z-E_0-\Sigma(z)=0$; and the second-sheet zero was located at $z_\star$ with $\lvert\mathrm{Im}\,z_\star\rvert/(\Gamma/2) = 1.0008$, $1.0050$ and $1.0204$ for $g=0.02,0.05,0.10$, the departure from one being $2g^{2}$ to three digits ($2.002$, $2.010$, $2.040$ divided by $g^{2}$ at the same three couplings).
+**Recomputed here.** The rules this article states were checked by direct recomputation on the explicit complex arithmetic of the module image. The short-time law was confirmed in two ways: from the moments of the Hamiltonian in the state, whose values $\langle\tilde{H}_\Psi^n\rangle$ for $n=1,2,3,4$ are $-0.021836735$, $0.622340816$, $0.446589449$, $0.727840803$, giving the variance $(\delta\tilde H_\Psi)^{2}=0.621863973344$ and the exact fourth-order coefficient $0.160731108310$; and by an explicit evolution, whose ratio of $P(r'_t)-[1-(\delta\tilde H_\Psi)^{2}{r'_{t}}^{2}]$ to ${r'_{t}}^{4}$ is $0.160690$, $0.160724$ and $0.160729$ at $r'_t=0.05$, $0.02$ and $0.01$, converging to the coefficient. The survival probability does not exceed one on $r'_t\in[0,20]$. The conjugation property $G(\bar z)=G(z)^{\dagger}$ was confirmed to $3\times10^{-15}$ over random Hermitian matrices and central complex $z$. The block identity $G_{\mathrm{c}}=(z-H_{\mathrm{c}}-\Sigma_{\mathrm{n}})^{-1}$ was confirmed against the direct inverse of a $5\times5$ Hermitian block matrix to $2\times10^{-16}$ on a $2+3$ splitting. In the band model the boundary value was confirmed at $\mathrm{Im}\,\Sigma(E_0+i0^{+})=-\Gamma/2$ and the discontinuity at $\Sigma(E_0+i0^{+})-\Sigma(E_0-i0^{+})=-i\Gamma$ to nine digits; a random search of four thousand points found no complex zero of the first-sheet equation $z-E_0-\Sigma(z)=0$; and the second-sheet zero was located at $z_\star$ with $\lvert\mathrm{Im}\,z_\star\rvert/(\Gamma/2) = 1.0008$, $1.0050$ and $1.0204$ for $g=0.02,0.05,0.10$, the departure from one being $2g^{2}$ to three digits ($2.002$, $2.010$, $2.040$ divided by $g^{2}$ at the same three couplings).
 
 **The corpus's own.** The reading of the pole as a central complex number; the identification of the second sheet as the home of the unstable state, with the conjugate partner on the mirror sheet rather than on the first; the reduction of a coupling between the two slots to an effective central self-energy; the boundary condition's choice of sheet; and the separation of the level shift from the width as the Hermitian and anti-Hermitian aspects of one scalar.
 
@@ -342,13 +342,13 @@ The article therefore states an approximation with its window, not a law. It mak
 
 ## Summary
 
-The unstable state is the state that is not an eigenstate of the Hamiltonian. Its survival amplitude is the scalar reduction of the evolution, $A(r'_t)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},0}\tilde Q(r'_t))$, and its survival probability is $P(r'_t)=\lvert A(r'_t)\rvert^{2}$, unitarity bounding it by one. The exact short-time law is $P(r'_t)=1-(\delta\tilde H_\Psi)^{2}{r'_{t}}^{2}/\frac{1}{4\pi^{2}}+O({r'_{t}}^{4})$, with the variance of the Hamiltonian in the initial state as coefficient, and no pure exponential satisfies it.
+The unstable state is the state that is not an eigenstate of the Hamiltonian. Its survival amplitude is the scalar reduction of the evolution, $A(r'_t)=2\,\mathrm{S}(\tilde\Pi_{\mathrm{id},0}\tilde Q(r'_t))$, and its survival probability is $P(r'_t)=\lvert A(r'_t)\rvert^{2}$, unitarity bounding it by one. The exact short-time law is $P(r'_t)=1-(\delta\tilde H_\Psi)^{2}{r'_{t}}^{2}/\frac{1}{4\pi^{2}}+O({r'_{t}}^{4})$, with the variance of the Hamiltonian in the initial state as coefficient, and no pure exponential satisfies it.
 
 The coupling of the state to a continuum displaces the pole of the reduced resolvent, $G_{00}(z)=[z-E_0-\Sigma(z)]^{-1}$, where the self-energy is $\Sigma(z)=\langle 0\rvert\tilde V_{\Phi}\lvert 0\rangle+\sum_{n\neq0}\lvert V_{0n}\rvert^{2}/(z-E_n)+\cdots$ to second order. Its boundary value from above is $\mathcal{E}_{\mathrm{shift}}(E)-\tfrac{i}{2}\Gamma(E)$, with the level shift $\mathcal{E}_{\mathrm{shift}}$ real and the width non-negative, $\Gamma(E)=2\pi\lvert V_0(E)\rvert^{2}\rho(E)$ at the Golden Rule. The pole is at $z_\star=E_0+\mathcal{E}_{\mathrm{shift}}-\tfrac{i}{2}\Gamma$, and it lies on the second sheet, reached by continuing across the cut that the continuum opens, with the jump $\Sigma(E+i0^{+})-\Sigma(E-i0^{+})=-i\Gamma$; the first sheet carries no complex zero, only the real eigenvalues and the cut.
 
 The pole is a **complex number of the centre**. Hermiticity gives $G(\bar z)=G(z)^{\dagger}$ and its scalar reduction $G_{00}(\bar z)=\overline{G_{00}(z)}$, so a complex pole cannot sit on the first sheet; the decaying number at $E_0+\mathcal{E}_{\mathrm{shift}}-\tfrac{i}{2}\Gamma$ and its mirror at $E_0+\mathcal{E}_{\mathrm{shift}}+\tfrac{i}{2}\Gamma$ are the two second sheets, and the retarded boundary condition keeps the decaying one — the Krein-space pairing of *Spectral Theory on Krein Spaces*, split here across the sheets of the energy plane. The self-energy is a scalar function of the central variable, and the level shift, the width, the pole and the lifetime $\tau=\frac{1}{2\pi \Gamma}$ are all central, whatever non-central part the Hamiltonian carries. This is the theorem behind the fifth limit — the norm-preserving unit is central — read at the level of a displaced pole.
 
-A coupling between the two slots of the module is eliminated by the block identity of *The Resolvent Operator*: relative to an orthogonal splitting $S=S_1\oplus S_2$ the Green's function of the first slot is $(z-H_{\mathrm{c}}-\Sigma_{\mathrm{nc}})^{-1}$ with $\Sigma_{\mathrm{nc}}(z)=V(z-H_{\mathrm{nc}})^{-1}V^{*}$. When the eliminated slot is discrete the addition is a real level shift; when it carries a continuum the addition is complex and the effective central potential is absorptive. This is the framework's form of the optical potential, and it explains why an effective potential must be allowed to be complex.
+A coupling between the two slots of the module is eliminated by the block identity of *The Resolvent Operator*: relative to an orthogonal splitting $S=S_1\oplus S_2$ the Green's function of the first slot is $(z-H_{\mathrm{c}}-\Sigma_{\mathrm{n}})^{-1}$ with $\Sigma_{\mathrm{n}}(z)=V(z-H_{\mathrm{n}})^{-1}V^{*}$. When the eliminated slot is discrete the addition is a real level shift; when it carries a continuum the addition is complex and the effective central potential is absorptive. This is the framework's form of the optical potential, and it explains why an effective potential must be allowed to be complex.
 
 The soluble case is the discrete state coupled to a continuum with no continuum–continuum coupling, whose reduced equation is one scalar equation with the band logarithm $\rho\ln((z+B)/(z-B))$ as its continuum term. The model, the width, the second-sheet placement and the intermediate-time exponential are transcribed from the external literature; the rules of this article were recomputed on the module image, and the checks are listed in the ledger above. The decay law $P(r'_t)\simeq  \exp(-2\pi \Gamma\,r'_{t})$ holds over an intermediate window bounded below by the inverse bandwidth, where the exact quadratic start governs, and above by the continuum threshold, where a power law replaces it.
 
@@ -361,9 +361,9 @@ What the algebra adds is that the pole is central, that a non-central coupling r
 | $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra; centre $\mathbb{B}_{C}=\mathbb{C}e_t$ |
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | Hermitian and anti-Hermitian subspaces |
 | $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ | Hamiltonian, Hermitian, $h_t\in\mathbb{R}$, $\vec h_\Psi\in\mathbb{R}^3$ |
-| $\tilde\Pi_{\mathrm{id},0}$ | Idempotent of the initial state, rank one, $2\,\mathrm{Sc}=1$ |
+| $\tilde\Pi_{\mathrm{id},0}$ | Idempotent of the initial state, rank one, $2\,\mathrm{S}=1$ |
 | $\tilde Q(r'_t)=\exp(-i\theta_{\mathrm{evo}})$ | $*$-Unitary evolution, $\tilde Q\tilde Q^{*}=e_t$ |
-| $A(r'_t)=2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},0}\tilde Q(r'_t))$ | Survival amplitude; $P(r'_t)=\lvert A(r'_t)\rvert^{2}$ |
+| $A(r'_t)=2\,\mathrm{S}(\tilde\Pi_{\mathrm{id},0}\tilde Q(r'_t))$ | Survival amplitude; $P(r'_t)=\lvert A(r'_t)\rvert^{2}$ |
 | $(\delta\tilde H_\Psi)^{2}$ | Variance of $\tilde H_\Psi$ in the initial state |
 | $G(z)=(z-\tilde H_\Psi)^{-1}$ | Green's function; $G(z)^{\dagger}=G(\bar z)$ |
 | $G_{00}(z)=[z-E_0-\Sigma(z)]^{-1}$ | Reduced resolvent of the distinguished state |
@@ -375,11 +375,11 @@ What the algebra adds is that the pole is central, that a non-central coupling r
 | $\tilde A_{\Phi}(r'_t)=e^{-\pi\Gamma\,r'_{t}}\,e_{t}$ | Cartan amplitude of the pole term, the survival amplitude in the pole approximation |
 | $\tilde U_\star(r'_t)=\exp(-2\pi iz_{\star}\,r'_{t})$ | Pole term of the evolution; not $*$-unitary, $\tilde U_\star\tilde U_\star^{*}\neq e_t$ |
 | $\tau=\frac{1}{2\pi \Gamma}$ | Lifetime |
-| $\Sigma_{\mathrm{nc}}(z)=V(z-H_{\mathrm{nc}})^{-1}V^{*}$ | Effective self-energy of an eliminated slot |
-| $H_{\mathrm{c}},H_{\mathrm{nc}},V$ | Entries of the slot block matrix; $V$ couples the two slots |
+| $\Sigma_{\mathrm{n}}(z)=V(z-H_{\mathrm{n}})^{-1}V^{*}$ | Effective self-energy of an eliminated slot |
+| $H_{\mathrm{c}},H_{\mathrm{n}},V$ | Entries of the slot block matrix; $V$ couples the two slots |
 | $\rho(E)$ | Density of continuum states |
 | $B$ | Half-width of the band |
-| $2\,\mathrm{Sc}(\tilde Q)=2Q_t$ | Doubled scalar part |
+| $2\,\mathrm{S}(\tilde Q)=2Q_t$ | Doubled scalar part |
 
 ## Further Reading
 

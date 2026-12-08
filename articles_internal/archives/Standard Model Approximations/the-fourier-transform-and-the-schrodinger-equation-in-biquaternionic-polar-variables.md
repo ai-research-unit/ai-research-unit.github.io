@@ -23,7 +23,7 @@ The algebra, the units, the caret table and the two conjugations are those of *A
 
 The word. $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\Psi,\mathrm b}\,\tilde u_{\mathrm r}$, with $\varrho>0$ the scale, $\theta_{\mathrm{pha}}$ the phase, $\tilde U_{\Psi,\mathrm b}$ the Hermitian boost of unit quaternionic norm, and $\tilde u_{\mathrm r}$ the real unit rotor. It is a bijection with the eight real components off the cone $\langle\tilde\Xi\rangle_\natural=0$.
 
-The two norms. $\langle\tilde\Xi\rangle_\natural=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ reads the scale and the phase; $\rho_{\mathrm{num}}=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ reads the scale and the rapidity. Neither reads the rotor, and neither reads an axis.
+The two norms. $\langle\tilde\Xi\rangle_\natural=\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ reads the scale and the phase; $\rho_{\mathrm{num}}=2\,\mathrm{S}(\tilde\Xi^{*}\tilde\Xi)=2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ reads the scale and the rapidity. Neither reads the rotor, and neither reads an axis.
 
 The symbol. $\sigma(\omega)=f_{\mathrm{frq}}\,e_t-\tilde H_\Psi$ with $h_t$ and $\vec h_\Psi$ real, and its two invariants $\operatorname{tr}\sigma=4(f_{\mathrm{frq}}-h_t)$ and $\det\sigma=\langle\sigma\rangle_\natural^{2}$.
 
@@ -102,7 +102,7 @@ The two populated types are the two rates. The real central part is the mean $(f
 
 One of eight. The kernel's word has $\theta_{\mathrm{pha}}$ and nothing else, so the transform moves the phase and no other parameter. The scale, the rapidity, the boost axis and the rotor's angle and axis are carried by the amplitudes and are not translated by the transform.
 
-The density is invariant, and it is the modulus squared. $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ is built from the amplitudes, so a transform that only shifts the phase leaves the total density unchanged. Parseval is the discrete form of that statement: on a grid of $4096$ points a superposition of three integer modes has $\sum_j\lvert c_j\rvert^{2}=1.562500000000$ and a grid norm equal to the same number to the last digit.
+The density is invariant, and it is the modulus squared. $n=\mathrm{S}(\tilde\Xi^{*}\tilde\Xi)$ is built from the amplitudes, so a transform that only shifts the phase leaves the total density unchanged. Parseval is the discrete form of that statement: on a grid of $4096$ points a superposition of three integer modes has $\sum_j\lvert c_j\rvert^{2}=1.562500000000$ and a grid norm equal to the same number to the last digit.
 
 A constant phase multiplies the modes and changes no modulus. Multiplying the field by $e^{i\alpha}$ multiplies every coefficient $c_j$ by $e^{i\alpha}$, and $\lvert c_j\rvert$ is unchanged to $1.1\times10^{-16}$. So the phase is the transform's invisible coordinate: it enters the kernel and not the spectrum.
 

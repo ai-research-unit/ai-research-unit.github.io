@@ -7,7 +7,7 @@
 
 This article puts the coupled scalar action into the functional integral. *The Path Integral and the Klein–Gordon Equation in Biquaternionic Form* defines the integral over central-valued fields and evaluates the free Gaussian. *The Lagrangian and the Coupled Klein–Gordon Equation* supplies the action with the covariant derivative in every slot. Joining the two costs one substitution and produces one new structure, and the structure is the subject of the article.
 
-The substitution. Minimal coupling replaces $\tilde\nabla_\Phi$ by $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$ in the kinetic term. Nothing else changes: the field stays in the centre, the measure stays flat, the mass term stays $\nu_m^{2}\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$, and the phase stays central and $*$-unitary.
+The substitution. Minimal coupling replaces $\tilde\nabla_\Phi$ by $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$ in the kinetic term. Nothing else changes: the field stays in the centre, the measure stays flat, the mass term stays $\nu_m^{2}\mathrm{S}(\tilde\Xi^{*}\tilde\Xi)$, and the phase stays central and $*$-unitary.
 
 The finding is one sentence, and the article is its unfolding. The exponent splits into three terms — the free one, a term linear in the potential times the current, and a term quadratic in the potential with no derivative — and the third term is what makes the sum invariant, so the integral cannot be built from the current alone.
 
@@ -22,7 +22,7 @@ It does not produce a new prediction: the integral is the standard charged scala
 
 ## Conventions
 
-The algebra and the pairing are the free companion's: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, $e_t=1$, $\vec e_{\imath}^{2}=-e_t$, $i$ central, $\mathrm{Sc}(\cdot^{*}\cdot)$ Hermitian. The covariant derivative and its conjugate are
+The algebra and the pairing are the free companion's: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, $e_t=1$, $\vec e_{\imath}^{2}=-e_t$, $i$ central, $\mathrm{S}(\cdot^{*}\cdot)$ Hermitian. The covariant derivative and its conjugate are
 
 $$
 \tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_\Phi,
@@ -35,12 +35,12 @@ with $\natural$ on the invertibles and never on the connection's coefficients, w
 The action and the weight. The variational companion's matter action,
 
 $$
-S_{\mathrm{gco}}[\tilde\Xi,\tilde A]=\frac{1}{4\pi}\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{Sc}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,t}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,t}\tilde\Xi\Bigr]-\sum_{\imath\in\{x,y,z\}}\mathrm{Sc}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,k}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,k}\tilde\Xi\Bigr]-4\pi^{2}\nu_m^{2}\,\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]\Bigr\},
+S_{\mathrm{gco}}[\tilde\Xi,\tilde A]=\frac{1}{4\pi}\int\mathrm{d}^{4}x\;\Bigl\{\mathrm{S}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,t}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,t}\tilde\Xi\Bigr]-\sum_{\imath\in\{x,y,z\}}\mathrm{S}\Bigl[\bigl(\tilde\nabla_{\mathrm{gco},\Phi,k}\tilde\Xi\bigr)^{*}\tilde\nabla_{\mathrm{gco},\Phi,k}\tilde\Xi\Bigr]-4\pi^{2}\nu_m^{2}\,\mathrm{S}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr]\Bigr\},
 $$
 
 is the exponent, in the free companion's normalisation and with the covariant derivative in every slot, with the weight $\exp(2\pi iS_{\mathrm{gco}})$. The temporal slot enters with $+$ and the three spatial ones with $-$, which is the material metric written out. The connection is held fixed in the integral over the field, and the field is held fixed in the integral over the connection; this article treats the first.
 
-Which operator the exponent gives. The variational companion shows that the covariant square of a central field is not central: $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}(\xi e_t)=\bigl(\sum_{\imath} D_{\imath}^{2}\xi\bigr)e_t+2\pi iϙ\xi\tilde F$, with a vector part that no central field can carry. The action's kinetic term avoids that difficulty by being a sum of squared moduli of one slot each, $\sum_{\imath}\mathrm{Sc}\bigl[(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]$, and this is the form the exponent carries. The exponent's form fixes the quadratic form, and a Gaussian inverts its quadratic form: by parts that is the paired operator of §*The Quadratic Form and the Operator It Inverts*, whereas the companion's stated equation is built on $\Box_{\mathrm{gco},\Phi}=\sum_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}$, and the two operators differ whenever $\bar c_{\imath}\ne-c_{\imath}$. The article follows the exponent and records the difference.
+Which operator the exponent gives. The variational companion shows that the covariant square of a central field is not central: $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}\tilde\nabla_{\mathrm{gco},\Phi}(\xi e_t)=\bigl(\sum_{\imath} D_{\imath}^{2}\xi\bigr)e_t+2\pi iϙ\xi\tilde F$, with a vector part that no central field can carry. The action's kinetic term avoids that difficulty by being a sum of squared moduli of one slot each, $\sum_{\imath}\mathrm{S}\bigl[(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]$, and this is the form the exponent carries. The exponent's form fixes the quadratic form, and a Gaussian inverts its quadratic form: by parts that is the paired operator of §*The Quadratic Form and the Operator It Inverts*, whereas the companion's stated equation is built on $\Box_{\mathrm{gco},\Phi}=\sum_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}^{2}$, and the two operators differ whenever $\bar c_{\imath}\ne-c_{\imath}$. The article follows the exponent and records the difference.
 
 ## The Exponent Splits into Three Terms
 
@@ -63,7 +63,7 @@ with $S_0$ the free action. **The three terms are the free action, the current t
 
 The split is checked as an identity. On a seven-site chain with a random complex field and random coefficients of the material signs, the difference of the two sides, slot by slot and summed over the four slots, is $4\times10^{-16}$ relative to the sum, which is the arithmetic of the same quantity computed twice. The identity is exact and the number only locates it.
 
-The middle term is the current. The variational companion writes the current as $J_{\imath}=2\,\mathrm{Re}\,\mathrm{Sc}\bigl[i\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]$, and for a central field with the covariant derivative's coefficient $c_{\imath}$ the comparison gives
+The middle term is the current. The variational companion writes the current as $J_{\imath}=2\,\mathrm{Re}\,\mathrm{S}\bigl[i\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]$, and for a central field with the covariant derivative's coefficient $c_{\imath}$ the comparison gives
 
 $$
 2\,\mathrm{Re}\bigl(\bar c_{\imath}\Xi^{*}\partial_{\imath}\Xi\bigr)=-2\pi ϙA_{\imath} J_{\imath}
@@ -90,7 +90,7 @@ What it does not buy. The integral is not invariant under a transformation that 
 The operator. Integrating by parts once per slot moves the derivative onto the first factor and leaves
 
 $$
-S_{\mathrm{gco}}=\frac{1}{4\pi}\int\mathrm{d}^{4}x\;\mathrm{Sc}\Bigl[\tilde\Xi^{*}\Bigl(\sum_{\imath}\bigl(\partial_{\imath}-\bar c_{\imath}\bigr)\bigl(\partial_{\imath}+c_{\imath}\bigr)-4\pi^{2}\nu_m^{2}\Bigr)\tilde\Xi\Bigr]
+S_{\mathrm{gco}}=\frac{1}{4\pi}\int\mathrm{d}^{4}x\;\mathrm{S}\Bigl[\tilde\Xi^{*}\Bigl(\sum_{\imath}\bigl(\partial_{\imath}-\bar c_{\imath}\bigr)\bigl(\partial_{\imath}+c_{\imath}\bigr)-4\pi^{2}\nu_m^{2}\Bigr)\tilde\Xi\Bigr]
 $$
 
 up to a boundary term, so the Gaussian's inverse is the paired operator's Green's function. The free companion's statement that the two-point function is the inverse of the quadratic form survives the coupling with the paired operator in place of the d'Alembertian.
@@ -117,7 +117,7 @@ $$
 \text{paired:}\quad\omega^{2}-\lvert\vec\kappa\rvert^{2}-4\pi^{2}\nu_m^{2}-c_t^{2}=0 .
 $$
 
-The first is the variational companion's $E\mapsto E+ϙ c\,a'_t$, the linear shift of the energy. The second has no linear shift and moves the mass squared by $c_t^{2}$. **The two are different physics and they are produced by two different operators from the same coupling.**
+The first is the variational companion's $E\mapsto E+ϙ \,a'_t$, the linear shift of the energy. The second has no linear shift and moves the mass squared by $c_t^{2}$. **The two are different physics and they are produced by two different operators from the same coupling.**
 
 What this does to the open question. The variational companion records the discrepancy between its action and its equation in the temporal slot and leaves it open. The integral does not close it; it changes its status. A functional integral does not choose an operator by convention: it inverts the one the action gives it, and the pole of the propagator is where the choice is measured. The article therefore states the paired shell as the integral's and the squared shell as the equation's, and records that a measurement of the scalar potential's effect on the propagator's pole would decide between them.
 
@@ -183,7 +183,7 @@ The honest ledger. The coupling contributes one term to the exponent, one freedo
 
 3. The determinant's phase. The free companion leaves it open, and the coupling adds a dependence on the connection without changing the difficulty. A background with a nonzero field strength makes the operator's spectrum discrete in the transverse directions — the Landau levels of the equation companion — and the determinant's phase in that setting is a standard but unattractive computation.
 
-4. The interacting theory. A central interaction $\digamma_{\mathrm{qtc}}\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)^{2}$ preserves the centrality of every object and the flatness of the measure, and the three-way split survives with an extra term. Whether the algebra suggests a preferred normalisation is the free companion's question and is not pursued here.
+4. The interacting theory. A central interaction $\digamma_{\mathrm{qt}}\mathrm{S}(\tilde\Xi^{*}\tilde\Xi)^{2}$ preserves the centrality of every object and the flatness of the measure, and the three-way split survives with an extra term. Whether the algebra suggests a preferred normalisation is the free companion's question and is not pursued here.
 
 5. The lattice's exponential link in four dimensions. The one-dimensional check in this article is exact; whether the four-dimensional Wilson-link formulation of the *matter* integral preserves the free two-point function to the same precision, and what its continuum limit is, is not shown.
 
@@ -204,7 +204,7 @@ The current is the first variation of the integral with respect to the connectio
 | $S_{\mathrm{gco}}$ | The coupled matter action; the exponent's numerator |
 | $\exp(2\pi iS_{\mathrm{gco}})$ | The weight; central, $*$-unitary, invariant under a local transformation |
 | $S_0$ | The free action |
-| $J_{\imath}=2\,\mathrm{Re}\,\mathrm{Sc}\bigl[i\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]$ | The current; the coefficient of the exponent's linear term |
+| $J_{\imath}=2\,\mathrm{Re}\,\mathrm{S}\bigl[i\tilde\Xi^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\bigr]$ | The current; the coefficient of the exponent's linear term |
 | $\sum_{\imath}\lvert c_{\imath}\rvert^{2}\lvert\Xi\rvert^{2}$ | The potential-squared term; no derivative |
 | $\prod_x\mathrm{d}\Xi_1\mathrm{d}\Xi_2$ | The flat measure; invariant under a local phase |
 | $U_j=e^{i(\Lambda_j-\Lambda_{j+1})}$ | The Wilson link; exact local invariance on the lattice |
@@ -213,7 +213,7 @@ The current is the first variation of the integral with respect to the connectio
 | $\bar c_{\imath}=-c_{\imath}$ | The condition for the two operators to coincide; holds for a vector connection |
 | $\vec\kappa=2\pi\vec\nu_{\Phi}+ϙ\vec A$ | The shifted wave number; the shell for a purely vector connection |
 | $\tilde F$ | The field strength; the vector part of the covariant square is $2\pi iϙ\xi\tilde F$ |
-| $\nu_m=mc$ | The mass parameter |
+| $\nu_m=m$ | The mass parameter |
 
 ## Further Reading
 

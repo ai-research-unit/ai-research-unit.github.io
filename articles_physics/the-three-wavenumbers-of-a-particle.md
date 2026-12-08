@@ -64,7 +64,7 @@ $$
 
 That relation is the content of this article. The three wave numbers form a right triangle whose hypotenuse is $\nu_t^{\prime}$, the triangle is the energy–momentum triangle, and each of the three answers a different question about the same particle.
 
-Why wave numbers rather than wavelengths. A derivative carries an inverse length, so it multiplies by a wave number and divides by a wavelength. A biquaternionic gradient acts on a plane wave as left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$, the mass term of the operator is a wave number, and the exponent of the field is the scalar part $2\pi\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})$. In wavelengths every one of those statements has to be inverted before it can be written. The reciprocal length is the form in which the equations are already stated, which is why it is the form with names here.
+Why wave numbers rather than wavelengths. A derivative carries an inverse length, so it multiplies by a wave number and divides by a wavelength. A biquaternionic gradient acts on a plane wave as left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$, the mass term of the operator is a wave number, and the exponent of the field is the scalar part $2\pi\,\mathrm{S}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})$. In wavelengths every one of those statements has to be inverted before it can be written. The reciprocal length is the form in which the equations are already stated, which is why it is the form with names here.
 
 Conservation is a sum, and that settles it. Energies and momenta add, so the coefficients add, and the element adds:
 
@@ -166,7 +166,7 @@ which is the box, and it is the only numerical check the identity needs.
 
 What the element is good for. Three lines, each a place where the three wave numbers enter at once.
 
-- On the plane wave $\tilde{Ξ}=\tilde{Ξ}_{0}\exp\bigl(-i\theta_{\mathrm{pwp}})$ the exponent is $2\pi\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})=2\pi\left(\vec\nu_{\Phi}\cdot\vec r_{\Phi}-\nu_t^{\prime}\,r'_t\right)$, the phase in inverse lengths and in no other unit.
+- On the plane wave $\tilde{Ξ}=\tilde{Ξ}_{0}\exp\bigl(-i\theta_{\mathrm{pwp}})$ the exponent is $2\pi\,\mathrm{S}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})=2\pi\left(\vec\nu_{\Phi}\cdot\vec r_{\Phi}-\nu_t^{\prime}\,r'_t\right)$, the phase in inverse lengths and in no other unit.
 - The gradient acts by left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$, $\tilde\nabla_\Phi\tilde{Ξ}=2\pi i\tilde\Upsilon_{\Phi}\tilde{Ξ}$, and the d'Alembertian by $-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$, $\Box_\Phi\tilde{Ξ}=-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}\tilde{Ξ}=4\pi^{2}\nu_m^{2}\tilde{Ξ}$, which is why the massive operator of the series is written $\Box_\Phi-4\pi^{2}\nu_m^{2}$.
 - On the null cone, where $\nu_m=0$ and $\nu_t^{\prime}=\nu_{\Phi}$, the element is null and therefore a zero divisor, and the equation $\tilde\Upsilon_{\Phi}\tilde{Ξ}_{0}=0$ has a two-dimensional kernel there. That is the massless case of §*The Massless Case*, and it exists because the norm has vanished, not because a limit was taken.
 
@@ -325,7 +325,7 @@ The rule of the series is that a coefficient of a differential operator is an in
 | the ordinary Compton wavelength | $1/\nu_m$ | the mass |
 | interference and diffraction | $\nu_{\Phi}$ | the momentum |
 | the temporal phase of a plane wave | $\nu_t^{\prime}$ | the energy |
-| the plane-wave exponent | $2\pi\,\mathrm{Sc}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})$ | the three together |
+| the plane-wave exponent | $2\pi\,\mathrm{S}(\tilde\Upsilon_{\Phi}\tilde R_{\Phi}^{\natural})$ | the three together |
 
 The identity behind the middle rows. The harmonic parameter of *The Dirac Equation in Biquaternionic Form* is
 
@@ -357,7 +357,7 @@ The number itself says four things at once. It is the wave number of the field i
 
 ### The Distance It Inverts To
 
-One radian of the rest-frame phase. The field at rest oscillates as $e^{-2\pi i \nu_m t}$, and the distance light covers in the time $t$ is $L=ct$, so the phase as a function of that distance is $-2\pi\nu_mL$. It turns by one radian over
+One radian of the rest-frame phase. The field at rest oscillates as $e^{-2\pi i \nu_m t}$, and the distance light covers in the time $t$ is $L=t$, so the phase as a function of that distance is $-2\pi\nu_mL$. It turns by one radian over
 
 $$
 \frac{1}{2\pi\nu_m},
@@ -379,7 +379,7 @@ It is the distance a mass term measures. The coefficient $\nu_m$ in $\Box_\Phi-4
 
 ### The Cost of Localization
 
-Confine the particle and the wave numbers rise. A region of size $L$ admits a momentum spread of order $\frac{1}{2\pi L}$, that is a wave number spread of the same order, and a momentum $p$ costs an energy $pc$ at least. The two together give an energy spread of order $\frac{1}{2\pi L}$, so the energy grows as the region shrinks and the wave number grows as the region shrinks.
+Confine the particle and the wave numbers rise. A region of size $L$ admits a momentum spread of order $\frac{1}{2\pi L}$, that is a wave number spread of the same order, and a momentum $p$ costs an energy $p$ at least. The two together give an energy spread of order $\frac{1}{2\pi L}$, so the energy grows as the region shrinks and the wave number grows as the region shrinks.
 
 At $L=\frac{1}{2\pi\nu_m}$ the spread is the rest energy:
 
@@ -728,7 +728,7 @@ The clock of any process. A reaction whose energy changes by $\delta E$ has a ph
 
 ### The Distance It Inverts To
 
-One radian of the temporal phase, measured in light travel. Since $\nu_t^{\prime}=\omega/(2\pi)$, the phase of a plane wave read along the path of a light ray is $-2\pi\nu_t^{\prime} L$ with $L=ct$, so the phase turns by one radian over
+One radian of the temporal phase, measured in light travel. Since $\nu_t^{\prime}=\omega/(2\pi)$, the phase of a plane wave read along the path of a light ray is $-2\pi\nu_t^{\prime} L$ with $L=t$, so the phase turns by one radian over
 
 $$
 \frac{1}{2\pi\nu_t^{\prime}}=\frac{1}{2\pi E} ,

@@ -34,7 +34,7 @@ stated for comparison only.
 
 The cases of $N_c$ are the whole of the "limit", and each one is a case of the content.
 
-**$N_c=1$.** One colour, one copy. The singlet is the field; the ratio is one; the entropy is zero. This is the
+**$N_$.** One colour, one copy. The singlet is the field; the ratio is one; the entropy is zero. This is the
 lepton case and it is a case of the same content.
 
 **$N_c=2$.** Two copies, ratio two, entropy $\ln2=0.693$. No theory in the layer has this value; the case exists
@@ -46,7 +46,7 @@ because the multiplier is a free integer.
 There is no sequence of theories, only a sequence of integers.
 
 **The sharpness.** In the strong sector $N_c\to\infty$ requires the coupling to shrink, and that is what makes the
-limit a limit. Here nothing shrinks: the coupling is already zero and stays zero. The sequence $N_c=1,2,3,\dots$
+limit a limit. Here nothing shrinks: the coupling is already zero and stays zero. The sequence $N_,2,3,\dots$
 therefore has no parameter to vary except the print count.
 
 **The arithmetic the corner would have to move.** Take the layer's colour content as a list of integers and ask
@@ -60,7 +60,7 @@ diverges or stays fixed, with nothing in between, is not an approximation to any
 many times each field is printed. That is the sharpest form of the refusal, and it is why the article can grant the
 corner's coordinate without granting the corner.
 
-**The three particular cases as a ladder.** $N_c=1$ is a single copy, with the singlet equal to the field; $N_c=2$
+**The three particular cases as a ladder.** $N_$ is a single copy, with the singlet equal to the field; $N_c=2$
 would be a copy count the layer does not use; $N_c=3$ is the layer's value; and $N_c\to\infty$ is the limit. The three
 finite rungs differ by integers in the print run and by nothing else, so the ladder is a ladder of counts and not of
 approximations.

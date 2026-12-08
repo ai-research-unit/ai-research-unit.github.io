@@ -94,7 +94,7 @@ vertex" is a statement about the absence of a term. Here the cubic and quartic s
 curvature square: the curvature holds a term linear in $G$ with one derivative and a term quadratic in $G$ with
 none, so squaring it produces a piece quadratic in $G$ with two derivatives (the inverse propagator), a piece with one
 derivative and three $G$'s (the three-gluon vertex), and a piece with no derivative and four $G$'s (the four-gluon
-vertex). A reader who looks for a separate $f_{abc}$ term will not find one, and the
+vertex). A reader who looks for a separate $f_{ab}$ term will not find one, and the
 absence is not an omission.
 
 **Why the theta term is allowed and why it is one number.** $\sum G\tilde G$ is a total derivative, gauge invariant,
@@ -264,7 +264,7 @@ comparison is worth a section because it shows which parts of the density are th
 colour's.
 
 **The connection kinetic term.** With $\tilde G_{a,\Phi}=\sum_{\imath} G_{a,\imath}e_{\imath}$ and the curvature
-$\tilde G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_sf_{abc}G_{b,\imath}G_{c,\jmath}$,
+$\tilde G_{a,\imath\jmath}=\partial_{\imath} G_{a,\jmath}-\partial_{\jmath} G_{a,\imath}+g_sf_{ab}G_{b,\imath}G_{c,\jmath}$,
 the kinetic term is $-\tfrac14\sum_{a,\imath,\jmath}\tilde G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$, which is the
 component form written once with a tilde. The algebra does not shorten it, because the colour index is a free index
 and the sum over $a$ is a trace in the colour space that the algebra does not see.
@@ -295,7 +295,7 @@ a quartic self-coupling, and a coupling to two quarks of the form $q^T\epsilon q
 reason is data: no such scalar is in the world's content at this scale.
 
 **A colour-octet scalar.** Allowed, with the same list of terms as the triplet case plus a coupling to two gluons
-through $d_{abc}$. Also absent, and also for reasons of content.
+through $d_{ab}$. Also absent, and also for reasons of content.
 
 **A colour-singlet scalar.** This is the one the projection deleted: the Higgs is a singlet under $\mathrm{SU}(3)$, so
 the projection removes it with the electroweak group rather than with the colour. A reader who wonders why a
@@ -348,7 +348,7 @@ two independent colour structures.
 | $q_f$, $f=1,\dots,6$ | one Dirac field per flavour |
 | $D_{\imath}$ | the covariant derivative, $-ig_sG_{a,\imath}T_a$ on the triplet |
 | $T_a=\digamma_{\mathrm{gmn},a}/2$ | the generators |
-| $f_{abc}$ | structure constants |
+| $f_{ab}$ | structure constants |
 | $\tilde G_{a,\imath\jmath}$ | the dual field strength |
 | $\theta_{\mathrm{QCD}}$ | the vacuum angle |
 | $g_s$, $m_f$ | the coupling and the six masses |

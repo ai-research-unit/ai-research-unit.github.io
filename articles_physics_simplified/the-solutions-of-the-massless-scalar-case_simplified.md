@@ -53,7 +53,7 @@ Rotating a candidate along its orbit is free at any amplitude, so the rule decid
 
 ### 5. The edges of the cone
 
-If $f$ vanishes at some $\mathsf U_{\mathrm{dir},0}$, the minimum set becomes the orbit $\{c\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$ and the
+If $f$ vanishes at some $\mathsf U_{\mathrm{dir},0}$, the minimum set becomes the orbit $\{\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$ and the
 would-be Goldstones become real: dimension $6$ at $D$, $8$ at $E$, $0$ at the identity. That is flat by
 *tuning* the quartics to the cone's edge, not flat by symmetry, and it is the only way this case produces
 Goldstones. The generic vacuum is the point.

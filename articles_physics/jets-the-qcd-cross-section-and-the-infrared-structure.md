@@ -34,11 +34,11 @@ The staircase. The Born-level values are exact rationals, since the charges are:
 | Flavour content | $\sum_fQ_f^2$ | $R_0=3\sum_fQ_f^2$ | Threshold |
 |---|---|---|---|
 | $u$, $d$, $s$ | $2/3$ | $2$ | — |
-| $+\,c$ | $10/9$ | $10/3=3.333$ | $2m_c$ |
+| $+ $ | $10/9$ | $10/3=3.333$ | $2m_c$ |
 | $+\,b$ | $11/9$ | $11/3=3.667$ | $2m_b$ |
 | $+\,t$ | $5/3$ | $5$ | $2m_t$ |
 
-**What the staircase tests, and what it does not.** Each step is a threshold: as the energy passes twice a quark mass, a new triplet switches on and $R$ jumps by $3Q_f^2$. The steps are separate measurements of $N_c$ — the $11/3$ plateau is the one that excludes $N_c=1$ and $N_c=4$ by a wide margin. What the staircase does *not* test is the coupling: the correction is a few per cent, and it does not move the plateaus.
+**What the staircase tests, and what it does not.** Each step is a threshold: as the energy passes twice a quark mass, a new triplet switches on and $R$ jumps by $3Q_f^2$. The steps are separate measurements of $N_c$ — the $11/3$ plateau is the one that excludes $N_$ and $N_c=4$ by a wide margin. What the staircase does *not* test is the coupling: the correction is a few per cent, and it does not move the plateaus.
 
 The corrections, evaluated. With $\alpha_s$ run from $\alpha_s(M_Z)=0.1179$ by [the running article](asymptotic-freedom-and-the-running-of-the-strong-coupling.html)'s one-loop line, and taking the second coefficient in its $N_f$-dependent form, $c_2=1.4092-0.0781N_f$ — that is $1.097$ at four flavours and $1.019$ at five, not the $1.41$ that is often quoted for the constant term alone:
 
@@ -225,7 +225,7 @@ The improvement that matters. Replacing one of the two logs by $\ln(Q/\Lambda_{\
 
 ## The Parton Shower
 
-What a shower is. An algorithm that generates, event by event, a sequence of branchings $a\to bc$ with probabilities given by the splitting functions and an ordering variable, terminating when the resolution is reached. It is the numerical evaluation of the resummation, and it is the bridge between a partonic calculation and a hadronic final state.
+What a shower is. An algorithm that generates, event by event, a sequence of branchings $a\to b$ with probabilities given by the splitting functions and an ordering variable, terminating when the resolution is reached. It is the numerical evaluation of the resummation, and it is the bridge between a partonic calculation and a hadronic final state.
 
 The one structure that makes it work. The no-branching probability between two scales is
 

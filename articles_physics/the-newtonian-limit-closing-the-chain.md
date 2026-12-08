@@ -173,7 +173,7 @@ with $\vec e_r,\vec e_\theta,\vec e_{\mathrm{frm},\theta_{\mathrm{azm}}}$ the un
 
 The chain so far runs from $\rho$ to $\xi_{\mathrm{grv}}$. The last link runs from $\xi_{\mathrm{grv}}$ back to matter, and it is what makes the whole thing a theory rather than a parametrisation.
 
-**The geodesic.** For the static weak metric, $\Gamma_{k,00}=-\tfrac12\partial_k g_{00}=\partial_k\xi_{\mathrm{grv}}$ to first order, and the geodesic equation for a slow test mass, with $x^{0}=ct$ and $dx^{0}/d\tau\approx c$,
+**The geodesic.** For the static weak metric, $\Gamma_{k,00}=-\tfrac12\partial_k g_{00}=\partial_k\xi_{\mathrm{grv}}$ to first order, and the geodesic equation for a slow test mass, with $x^{0}=t$ and $dx^{0}/d\tau\approx$,
 
 $$
 \frac{d^{2}x_{k}}{d\tau^{2}}=-\Gamma_{k,00}\left(\frac{dx^{0}}{d\tau}\right)^{2}\approx-\partial_{k}\xi_{\mathrm{grv}} ,

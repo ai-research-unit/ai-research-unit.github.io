@@ -3,7 +3,7 @@
 ----> <a href="the-lagrangian-and-the-spin-half-fluid.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** In the fluid's variables the spin-half kinetic term is one closed form, $\mathcal L_{\mathrm{kin}}=\frac{1}{2\pi}c\,\rho_{\mathrm{chg}}(\dot\theta_{\mathrm{pha}}-\beta\vec n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$, so the spin enters the action with weight $\beta=|\vec v|/c$ and a fluid at rest has no spin term at all — and the canonical table that follows is the article's centrepiece: the phase's momentum is $\frac{1}{2\pi}c\rho_{\mathrm{chg}}$, the spin's is $-\frac{1}{2\pi}c\rho_{\mathrm{chg}}\beta\vec n_{\mathrm{rot}}$, and the density's and the velocity's are zero identically.
+**Claim.** In the fluid's variables the spin-half kinetic term is one closed form, $\mathcal L_{\mathrm{kin}}=\frac{1}{2\pi}\,\rho_{\mathrm{chg}}(\dot\theta_{\mathrm{pha}}-\beta\vec n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$, so the spin enters the action with weight $\beta=|\vec v|$ and a fluid at rest has no spin term at all — and the canonical table that follows is the article's centrepiece: the phase's momentum is $\frac{1}{2\pi}\rho_{\mathrm{chg}}$, the spin's is $-\frac{1}{2\pi}\rho_{\mathrm{chg}}\beta\vec n_{\mathrm{rot}}$, and the density's and the velocity's are zero identically.
 
 **Symbols:** $\varrho$ the scale; $\theta_{\mathrm{pha}}$ the phase; $\theta_{\mathrm{rpd}}$ the rapidity; $\tilde u_{\mathrm r}$ the rotor; $\vec\omega_{\mathrm r}$ the rotor's body angular velocity; $\vec n_{\mathrm{rot}}$ the boost axis carried into the body frame; $\rho_{\mathrm{chg}}=\varrho^2\cosh\theta_{\mathrm{rpd}}$ the charge density; $\beta=\tanh\theta_{\mathrm{rpd}}$; $p_{\theta_{\mathrm{pha}}}$ and $\vec p_{\mathrm{spin}}$ the phase and spin momenta; $p_\varrho,p_{\theta_{\mathrm{rpd}}},p_{u_{\mathrm b}}$ the vanishing momenta; $\xi_{\mathrm{pot}}$ the constraints.
 
@@ -11,7 +11,7 @@
 
 ### 1. The kinetic term is a charge density times a bracket of two rates
 
-Substituting the complete polar decomposition into $\frac{c}{4\pi}\mathrm{Re}\,\mathrm{Sc}[\tilde\Xi_L^{*}\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\tilde\nabla_\Phi\tilde\Xi_R]$ and keeping the temporal slots gives $\mathcal L_{\mathrm{kin}}=\frac{1}{2\pi}c\,\varrho^2(\cosh\theta_{\mathrm{rpd}}\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\vec n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$; factoring out $\varrho^2\cosh\theta_{\mathrm{rpd}}=\rho_{\mathrm{chg}}$ and using $\sinh\theta_{\mathrm{rpd}}/\cosh\theta_{\mathrm{rpd}}=\beta$ gives the fluid form.
+Substituting the complete polar decomposition into $\frac{1}{4\pi}\mathrm{Re}\,\mathrm{Sc}[\tilde\Xi_L^{*}\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\tilde\nabla_\Phi\tilde\Xi_R]$ and keeping the temporal slots gives $\mathcal L_{\mathrm{kin}}=\frac{1}{2\pi}\,\varrho^2(\cosh\theta_{\mathrm{rpd}}\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\vec n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$; factoring out $\varrho^2\cosh\theta_{\mathrm{rpd}}=\rho_{\mathrm{chg}}$ and using $\sinh\theta_{\mathrm{rpd}}/\cosh\theta_{\mathrm{rpd}}=\beta$ gives the fluid form.
 
 The bracket is a difference of two rates: the phase's, which every fluid of the block carries, and the spin's, the rotor's angular velocity resolved along the boost axis as seen from the body frame. At rest the bracket collapses to the phase's rate and the spin leaves the kinetic term — not an approximation and not a choice of representative, since $\sinh\theta_{\mathrm{rpd}}=0$ at $\theta_{\mathrm{rpd}}=0$, so the second term vanishes identically for every rotor angle and every rotor rate.
 
@@ -21,13 +21,13 @@ The sign of the second term is the frame's: it is negative, so the spin's contri
 
 | momentum | value | fluid reading |
 |---|---|---|
-| $p_{\theta_{\mathrm{pha}}}$ | $\frac{1}{2\pi}c\varrho^2\cosh\theta_{\mathrm{rpd}}=\frac{1}{2\pi}c\rho_{\mathrm{chg}}$ | the charge density; the phase is canonical in every frame |
-| $\vec p_{\mathrm{spin}}$ | $-\frac{1}{2\pi}c\varrho^2\sinh\theta_{\mathrm{rpd}}\vec n_{\mathrm{rot}}=-\frac{1}{2\pi}c\rho_{\mathrm{chg}}\beta\vec n_{\mathrm{rot}}$ | the charge density times $\beta$, along the boost axis in the body frame |
+| $p_{\theta_{\mathrm{pha}}}$ | $\frac{1}{2\pi}\varrho^2\cosh\theta_{\mathrm{rpd}}=\frac{1}{2\pi}\rho_{\mathrm{chg}}$ | the charge density; the phase is canonical in every frame |
+| $\vec p_{\mathrm{spin}}$ | $-\frac{1}{2\pi}\varrho^2\sinh\theta_{\mathrm{rpd}}\vec n_{\mathrm{rot}}=-\frac{1}{2\pi}\rho_{\mathrm{chg}}\beta\vec n_{\mathrm{rot}}$ | the charge density times $\beta$, along the boost axis in the body frame |
 | $p_{\theta_{\mathrm{rpd}}}$ | $0$ | the rapidity is not canonical |
 | $p_{u_{\mathrm b}}$ | $0$ | the velocity's direction is not canonical |
 | $p_\varrho$ | $0$ | the density is not canonical |
 
-Each row is an identity rather than a sample. The middle row is the one the block's articles could not state: $\vec p_{\mathrm{spin}}$ is a closed form and not a projector — a vector of magnitude $\frac{1}{2\pi}c\rho_{\mathrm{chg}}\beta$ along $\vec n_{\mathrm{rot}}$ — so the canonical spin is locked to the flow's axis and magnitude. The lock the block states is a lock of magnitudes and does not identify the two directions; the spin-velocity-locking companion constrains the rapidity against the spin angle separately.
+Each row is an identity rather than a sample. The middle row is the one the block's articles could not state: $\vec p_{\mathrm{spin}}$ is a closed form and not a projector — a vector of magnitude $\frac{1}{2\pi}\rho_{\mathrm{chg}}\beta$ along $\vec n_{\mathrm{rot}}$ — so the canonical spin is locked to the flow's axis and magnitude. The lock the block states is a lock of magnitudes and does not identify the two directions; the spin-velocity-locking companion constrains the rapidity against the spin angle separately.
 
 The four zeros are the scalar rung's statement extended: there the density and the velocity are not canonical and nothing else is, while here the phase and the spin are canonical and the other two are not. The qualification belongs to the table: at $\theta_{\mathrm{rpd}}=0$ the spin's momentum vanishes with the other two and the table has one non-zero row — the phase and the spin are not unconditional.
 
@@ -61,8 +61,8 @@ The honest boundary: the article states the closed form of the particle setting,
 
 ## Five-Sentence Summary
 
-1. The kinetic term is a charge density times the difference of the phase's rate and the spin's rate weighted by $\beta=|\vec v|/c$, so a rest frame has no spin dynamics.
-2. The canonical table gives $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi}c\rho_{\mathrm{chg}}$ and $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi}c\rho_{\mathrm{chg}}\beta\vec n_{\mathrm{rot}}$, with $p_\varrho$, $p_{\theta_{\mathrm{rpd}}}$ and $p_{u_{\mathrm b}}$ vanishing identically.
+1. The kinetic term is a charge density times the difference of the phase's rate and the spin's rate weighted by $\beta=|\vec v|$, so a rest frame has no spin dynamics.
+2. The canonical table gives $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi}\rho_{\mathrm{chg}}$ and $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi}\rho_{\mathrm{chg}}\beta\vec n_{\mathrm{rot}}$, with $p_\varrho$, $p_{\theta_{\mathrm{rpd}}}$ and $p_{u_{\mathrm b}}$ vanishing identically.
 3. Four second-class primary constraints follow, the bracket of the block does not close, and the article narrows that open question rather than answering it.
 4. The mass term is not determined by the fluid's data and needs a declared direction, so the action is not a functional of the triple alone.
 5. The particle setting cannot see the vorticity, because the closed form has no spatial derivative, so the operator setting must carry the frame's gradients.

@@ -18,7 +18,7 @@ This is the second of four notes that replace *Flavour Research: The Ladder Arit
 
 ## Introduction
 
-The ratio $Q$ has a geometric reading, and Foot gave it in 1994: put the three square roots of the masses at the coordinates of a vector, and the ratio is the cosine of the angle between that vector and the diagonal. On the leptons the angle is $45^{\circ}$, and $45^{\circ}$ is the statement that the spread of the roots equals their mean.
+The ratio $Q$ has a geometric reading, and Foot gave it in 1994: put the three square roots of the masses at the coordinates of a vector, and the ratio is the cosine of the angle between that vector and the diagonal. On the leptons the angle is $45^{\cir}$, and $45^{\cir}$ is the statement that the spread of the roots equals their mean.
 
 That reading uses one coordinate. A vector in three dimensions has a direction and a position around the diagonal, and the second coordinate has a name: the phase $\delta$, the azimuth of the triple on its cone. Measured on the leptons, $\delta=0.222\,229\,6$ rad, and $2/9=0.222\,222\,2$ rad.
 
@@ -30,7 +30,7 @@ It shows that the phase is not a second assumption. Every triple has a represent
 
 It collects the candidates for $\delta$, including the only one that is a mathematical identity: on a circle sampled at three equal points the Green's function contributes $2\pi^2/9$, so $2/9$ is a lattice constant of the circle and not a fitted fraction.
 
-The last part of the note is the general form for $N$ rungs, where the same $45^{\circ}$ appears in every dimension and the closure value $2/N$ is shown to be the normalisation rather than a separate fact.
+The last part of the note is the general form for $N$ rungs, where the same $45^{\cir}$ appears in every dimension and the closure value $2/N$ is shown to be the normalisation rather than a separate fact.
 
 ## 1. The Two Vectors
 
@@ -87,12 +87,12 @@ $$
 $$
 \cos^{2}\theta_{\mathrm{flv}}=\frac12,
 \qquad
-\theta_{\mathrm{flv}}=45^{\circ}.
+\theta_{\mathrm{flv}}=45^{\cir}.
 $$
 
 This is the whole content of the geometric reading, and it is one line of algebra. Everything below is the consequences of that line.
 
-**The cone.** Inverting the relation, $\theta_{\mathrm{flv}}=\arccos\left(1/\sqrt{3Q}\right)$. As $Q$ runs over its allowed range $[1/3,1]$, the angle runs from $0$ to $54.736^{\circ}$, so the closure sits at a definite latitude on a cone about the diagonal. The leptons sit on that latitude; the quarks sit above it.
+**The cone.** Inverting the relation, $\theta_{\mathrm{flv}}=\arccos\left(1/\sqrt{3Q}\right)$. As $Q$ runs over its allowed range $[1/3,1]$, the angle runs from $0$ to $54.736^{\cir}$, so the closure sits at a definite latitude on a cone about the diagonal. The leptons sit on that latitude; the quarks sit above it.
 
 ## 5. The Numbers for the Lepton Triple
 
@@ -105,9 +105,9 @@ This is the whole content of the geometric reading, and it is one line of algebr
 | $\left(\vec u\cdot\vec r\right)^{2}$ | $5527.545\,88$ |
 | $Q$ | $0.666\,660\,51$ |
 | $\cos^{2}\theta_{\mathrm{flv}}=1/(3Q)$ | $0.500\,004\,6$ |
-| $\theta_{\mathrm{flv}}$ | $44.999\,74^{\circ}$ |
+| $\theta_{\mathrm{flv}}$ | $44.999\,74^{\cir}$ |
 
-The angle is $45^{\circ}$ to $4.6\times10^{-6}$ rad, which is the same six parts in a million seen as an angle. No new information appears in the table, and that is the point of the table.
+The angle is $45^{\cir}$ to $4.6\times10^{-6}$ rad, which is the same six parts in a million seen as an angle. No new information appears in the table, and that is the point of the table.
 
 ## 6. The Angle Is the Variance
 
@@ -127,7 +127,7 @@ $$
 Q=\frac{1+\tan^{2}\theta_{\mathrm{flv}}}{3}.
 $$
 
-Measured, $\sigma/\mu=0.999\,990\,8$ and $\theta_{\mathrm{flv}}=44.9997^{\circ}$.
+Measured, $\sigma/\mu=0.999\,990\,8$ and $\theta_{\mathrm{flv}}=44.9997^{\cir}$.
 
 **So the closure says the three roots are as spread as their own mean.** That is the only shape statement the closure makes, and it is scale-free: $\sigma/\mu$ is invariant under $\sqrt{\rho_i}\to\lambda\sqrt{\rho_i}$.
 
@@ -137,19 +137,19 @@ Measured, $\sigma/\mu=0.999\,990\,8$ and $\theta_{\mathrm{flv}}=44.9997^{\circ}$
 
 | $Q$ | $1/3$ | $1/2$ | $2/3$ | $3/4$ | $1$ |
 |---|---|---|---|---|---|
-| $\theta_{\mathrm{flv}}$ | $0^{\circ}$ | $35.264^{\circ}$ | $45^{\circ}$ | $48.190^{\circ}$ | $54.736^{\circ}$ |
+| $\theta_{\mathrm{flv}}$ | $0^{\cir}$ | $35.264^{\cir}$ | $45^{\cir}$ | $48.190^{\cir}$ | $54.736^{\cir}$ |
 
 | triple | $Q$ | $\theta_{\mathrm{flv}}$ |
 |---|---|---|
-| equal masses | $0.333333$ | $0^{\circ}$ |
-| $e,\mu,\tau$ | $0.6666605$ | $44.9997^{\circ}$ |
-| $d,s,b$ | $0.7314277$ | $47.5398^{\circ}$ |
-| $u,c,t$ | $0.8489808$ | $51.2003^{\circ}$ |
-| one mass only | $1.000000$ | $54.7356^{\circ}$ |
+| equal masses | $0.333333$ | $0^{\cir}$ |
+| $e,\mu,\tau$ | $0.6666605$ | $44.9997^{\cir}$ |
+| $d,s,b$ | $0.7314277$ | $47.5398^{\cir}$ |
+| $u,t$ | $0.8489808$ | $51.2003^{\cir}$ |
+| one mass only | $1.000000$ | $54.7356^{\cir}$ |
 
-The quark sectors sit $2.54^{\circ}$ and $6.20^{\circ}$ outside the closing angle, so they do not close. That is the failure of the leptons' relation written as an angular distance.
+The quark sectors sit $2.54^{\cir}$ and $6.20^{\cir}$ outside the closing angle, so they do not close. That is the failure of the leptons' relation written as an angular distance.
 
-**A theory that produces $45^{\circ}$ and a theory that produces $2/3$ have produced the same number, and neither has produced a mechanism.** The reading reorganises the problem; it does not solve it.
+**A theory that produces $45^{\cir}$ and a theory that produces $2/3$ have produced the same number, and neither has produced a mechanism.** The reading reorganises the problem; it does not solve it.
 
 ## 8. The Phase Is the Azimuth
 
@@ -191,7 +191,7 @@ $$
 
 The ratio $R/(\sqrt2\mu)$ is $\tan\theta_{\mathrm{flv}}$ of §6, so the radius and the polar angle are one number. **The circle is the locus $R=\sqrt2\mu$; the phase is the position on it.**
 
-## 9. The $120^{\circ}$ Spacing Is a Projection
+## 9. The $120^{\cir}$ Spacing Is a Projection
 
 **[ALGEBRA]** It is often said that the circle ansatz assumes equal spacing. At $N=3$ it does not, and the proof is three lines. Let $\vec e_i$ be the three coordinate axes of $\mathbb R^{3}$ and project each onto the plane orthogonal to $\vec u$:
 
@@ -207,19 +207,19 @@ $$
 \lVert\vec p_i\rVert^{2}=\tfrac23 .
 $$
 
-For $i\neq j$ the cosine between the projections is $\left(-\tfrac13\right)/\left(\tfrac23\right)=-\tfrac12$, which is $120^{\circ}$. **So the three roots are the components of one vector along three directions forced to be equally spaced, and nothing else could happen: the spacing is the dimension of the space, not a choice about it.**
+For $i\neq j$ the cosine between the projections is $\left(-\tfrac13\right)/\left(\tfrac23\right)=-\tfrac12$, which is $120^{\cir}$. **So the three roots are the components of one vector along three directions forced to be equally spaced, and nothing else could happen: the spacing is the dimension of the space, not a choice about it.**
 
 The same construction in $N$ dimensions gives $\cos\theta_{ij}=-1/(N-1)$:
 
 | $N$ | projected angle |
 |---|---|
-| $2$ | $180^{\circ}$ |
-| $3$ | $120^{\circ}$ |
-| $4$ | $109.47^{\circ}$ |
-| $5$ | $104.48^{\circ}$ |
-| $\to\infty$ | $90^{\circ}$ |
+| $2$ | $180^{\cir}$ |
+| $3$ | $120^{\cir}$ |
+| $4$ | $109.47^{\cir}$ |
+| $5$ | $104.48^{\cir}$ |
+| $\to\infty$ | $90^{\cir}$ |
 
-So the $2\pi/N$ spacing used in the rung fits is not this projection for any $N\neq3$; at $N=4$ the projected spacing is $109.47^{\circ}$, not $90^{\circ}$. What the circle ansatz assumes is the radius condition $R=\sqrt2\mu$, which is $Q=2/3$ itself, together with the value of $\delta$. The spacing it does not assume.
+So the $2\pi/N$ spacing used in the rung fits is not this projection for any $N\neq3$; at $N=4$ the projected spacing is $109.47^{\cir}$, not $90^{\cir}$. What the circle ansatz assumes is the radius condition $R=\sqrt2\mu$, which is $Q=2/3$ itself, together with the value of $\delta$. The spacing it does not assume.
 
 ## 10. The Phase, Measured
 
@@ -230,9 +230,9 @@ So the $2\pi/N$ spacing used in the rung fits is not this projection for any $N\
 | $\mu$ | $24.78249$ |
 | $R$ | $35.04741$ |
 | $R/(\sqrt2\mu)=\tan\theta_{\mathrm{flv}}$ | $0.9999908$ |
-| $\delta$ | $0.2222296$ rad $=12.73282^{\circ}$ |
-| $2/9$ | $0.2222222$ rad $=12.73240^{\circ}$ |
-| difference | $7.4\times10^{-6}$ rad, $0.00042^{\circ}$ |
+| $\delta$ | $0.2222296$ rad $=12.73282^{\cir}$ |
+| $2/9$ | $0.2222222$ rad $=12.73240^{\cir}$ |
+| difference | $7.4\times10^{-6}$ rad, $0.00042^{\cir}$ |
 
 The closed form shows that the phase is a ratio of differences of roots and not a fitted number:
 
@@ -242,9 +242,9 @@ $$
 =0.225962 .
 $$
 
-With $\arctan$ that is $\delta=0.222\,229\,6$. The two identities behind it are $\cos(\delta+240^{\circ})-\cos(\delta+120^{\circ})=\sqrt3\sin\delta$ and $2\cos\delta-\cos(\delta+240^{\circ})-\cos(\delta+120^{\circ})=3\cos\delta$.
+With $\arctan$ that is $\delta=0.222\,229\,6$. The two identities behind it are $\cos(\delta+240^{\cir})-\cos(\delta+120^{\cir})=\sqrt3\sin\delta$ and $2\cos\delta-\cos(\delta+240^{\cir})-\cos(\delta+120^{\cir})=3\cos\delta$.
 
-**The convention is part of the number and is stated once.** $\delta$ is defined by $i=1,2,3$ attached to $e,\mu,\tau$ and by the plus sign in $\cos(\delta+2\pi i/3)$, so the $e$ rung carries the argument $\delta+120^{\circ}$ and the $\tau$ rung carries $\delta$. Relabelling the rungs shifts $\delta$ by $120^{\circ}$, and using a minus sign replaces $\delta$ by $-\delta$. **The number $2/9$ means nothing without the convention.**
+**The convention is part of the number and is stated once.** $\delta$ is defined by $i=1,2,3$ attached to $e,\mu,\tau$ and by the plus sign in $\cos(\delta+2\pi i/3)$, so the $e$ rung carries the argument $\delta+120^{\cir}$ and the $\tau$ rung carries $\delta$. Relabelling the rungs shifts $\delta$ by $120^{\cir}$, and using a minus sign replaces $\delta$ by $-\delta$. **The number $2/9$ means nothing without the convention.**
 
 With $Q=2/3$ imposed, the reconstruction is most sensitive to $\delta$ in the light rung:
 
@@ -271,12 +271,12 @@ Three pairwise estimates agree to $1.4\times10^{-5}$:
 $$
 r_2-r_1=\sqrt3\,R\sin\delta,
 \qquad
-r_3-r_2=\sqrt3\,R\sin\left(\delta+120^{\circ}\right),
+r_3-r_2=\sqrt3\,R\sin\left(\delta+120^{\cir}\right),
 \qquad
-\frac{r_3-r_2}{r_2-r_1}=\frac{\sin\left(\delta+120^{\circ}\right)}{\sin\delta}=\frac{\sqrt3}{2}\cot\delta-\frac12 .
+\frac{r_3-r_2}{r_2-r_1}=\frac{\sin\left(\delta+120^{\cir}\right)}{\sin\delta}=\frac{\sqrt3}{2}\cot\delta-\frac12 .
 $$
 
-$R$ cancels, so the ratio is a function of $\delta$ and of nothing else: it is blind to the spread of the rungs and therefore blind to $Q$. Setting it to $10/3$ is the statement $\cot\delta=23/\left(3\sqrt3\right)$, i.e. $\delta=0.222\,189\,6$ rad $=12.730\,53^{\circ}$.
+$R$ cancels, so the ratio is a function of $\delta$ and of nothing else: it is blind to the spread of the rungs and therefore blind to $Q$. Setting it to $10/3$ is the statement $\cot\delta=23/\left(3\sqrt3\right)$, i.e. $\delta=0.222\,189\,6$ rad $=12.730\,53^{\cir}$.
 
 | determination | $\delta$, rad | distance from the fitted value |
 |---|---|---|
@@ -356,25 +356,25 @@ A triple has two shape degrees of freedom, so two moments exhaust it. Nothing el
 
 ## 13. Positivity, the Window, and the Cone
 
-**[ALGEBRA]** Requiring all three masses positive requires all three roots positive, which confines $\delta$. With $R=\sqrt2\mu$ and $\sqrt{\rho_i}/\mu=1+\sqrt2\cos(\delta+2\pi i/3)$, the smallest root vanishes at $1+\sqrt2\cos(\delta+120^{\circ})=0$, that is at $\delta=\pm15^{\circ}$ modulo $120^{\circ}$. So
+**[ALGEBRA]** Requiring all three masses positive requires all three roots positive, which confines $\delta$. With $R=\sqrt2\mu$ and $\sqrt{\rho_i}/\mu=1+\sqrt2\cos(\delta+2\pi i/3)$, the smallest root vanishes at $1+\sqrt2\cos(\delta+120^{\cir})=0$, that is at $\delta=\pm15^{\cir}$ modulo $120^{\cir}$. So
 
 $$
-\delta\in\left(-15^{\circ},15^{\circ}\right),
+\delta\in\left(-15^{\cir},15^{\cir}\right),
 $$
 
-and the window is exactly the set of phases for which the lightest rung still has a positive mass. The measured $\delta=12.7328^{\circ}$ sits $2.267^{\circ}$ inside the boundary.
+and the window is exactly the set of phases for which the lightest rung still has a positive mass. The measured $\delta=12.7328^{\cir}$ sits $2.267^{\cir}$ inside the boundary.
 
 | $\delta$ | roots $\sqrt{\rho_i}/\mu$ | masses, with $\mu^{2}m_e=1.0255\times10^{-20}$ | $Q$ |
 |---|---|---|---|
-| $15^{\circ}$ (node) | $0.0000$, $0.6340$, $2.3660$ | $0$, $4.1204\times10^{-21}$, $5.741\times10^{-20}$ | $2/3$ |
-| $12.7328^{\circ}$ (measured) | $0.0403$, $0.5802$, $2.3795$ | $1.6698\times10^{-23}$, $3.4526\times10^{-21}$, $5.8062\times10^{-20}$ | $2/3$ |
-| $0^{\circ}$ | $0.2929$, $0.2929$, $2.4142$ | $8.79\times10^{-22}$, $8.79\times10^{-22}$, $5.977\times10^{-20}$ | $2/3$ |
+| $15^{\cir}$ (node) | $0.0000$, $0.6340$, $2.3660$ | $0$, $4.1204\times10^{-21}$, $5.741\times10^{-20}$ | $2/3$ |
+| $12.7328^{\cir}$ (measured) | $0.0403$, $0.5802$, $2.3795$ | $1.6698\times10^{-23}$, $3.4526\times10^{-21}$, $5.8062\times10^{-20}$ | $2/3$ |
+| $0^{\cir}$ | $0.2929$, $0.2929$, $2.4142$ | $8.79\times10^{-22}$, $8.79\times10^{-22}$, $5.977\times10^{-20}$ | $2/3$ |
 
 **Every row has $Q=2/3$ exactly, and the light rung ranges from zero to $8.7984\times10^{-22}$.** The table is the clearest statement of what the geometry does and does not fix: the latitude is fixed, the longitude is not, and the longitude is where the electron's mass sits.
 
 **[WITHDRAWN]** An earlier version made the electron's distance from the node a separate finding and equal to $Q$. It is the phase. The node's position is $Q$; the distance from it is $\delta$, which $Q$ does not fix.
 
-## 14. The $N$-Rung Form: $45^{\circ}$ in Every Dimension
+## 14. The $N$-Rung Form: $45^{\cir}$ in Every Dimension
 
 ### 14.1 The shape vector
 
@@ -432,7 +432,7 @@ Verified on $500$ random spectra for each $N$ from $1$ to $7$: the largest relat
 | closure | $Q=2/3$ | $Q_N=2/N$ |
 | coefficient | $k=1$ | $k=1$ |
 | variance | $\sigma=\mu$ | $\sigma=\mu$ |
-| angle to the diagonal | $45^{\circ}$ | $45^{\circ}$ |
+| angle to the diagonal | $45^{\cir}$ | $45^{\cir}$ |
 | value | $\left(1+k^{2}\right)/3$ | $\left(1+k^{2}\right)/N$ |
 
 **So Koide's relation is exactly "the spread of the roots equals their mean", and the value $2/N$ is a consequence of the $1/N$ in the normalisation, not a separate fact. The $2$ in $2/N$ is $k^{2}=1$.**
@@ -459,7 +459,7 @@ $$
 
 So $Q_2=1$ requires $k=1$, and $k=1$ means $\sqrt{\rho_2}=0$. **The closure at $N=2$ forces a massless member, so it is not a closure at all.** For $N\ge3$ a spread equal to the mean is available with every member positive. At $k=1$ the smallest root is largest in the direction with one root at $+\sqrt{N-1}$ and the other $N-1$ at $-1/\sqrt{N-1}$, where it is $\left(1-1/\sqrt{N-1}\right)\mu$: $0.2929\mu$ at $N=3$ and $0.5528\mu$ at $N=6$.
 
-### 14.4 The closure is $45^{\circ}$ in every dimension
+### 14.4 The closure is $45^{\cir}$ in every dimension
 
 **[ALGEBRA]** With $\vec u=(1,\dots,1)$ and $\vec r$ in $N$ dimensions,
 
@@ -467,9 +467,9 @@ $$
 Q_N=\frac{\lVert\vec r\rVert^{2}}{\left(\vec u\cdot\vec r\right)^{2}}=\frac{1}{N\cos^{2}\theta_{\mathrm{flv}}},
 $$
 
-so $Q_N=2/N$ is $\cos^{2}\theta_{\mathrm{flv}}=1/2$, that is $\theta_{\mathrm{flv}}=45^{\circ}$, in every dimension. Verified at the closure point for $N=2,\dots,6$: $Q_N=2/N$ to $10^{-8}$ and $\theta_{\mathrm{flv}}=45.0000^{\circ}$ each time.
+so $Q_N=2/N$ is $\cos^{2}\theta_{\mathrm{flv}}=1/2$, that is $\theta_{\mathrm{flv}}=45^{\cir}$, in every dimension. Verified at the closure point for $N=2,\dots,6$: $Q_N=2/N$ to $10^{-8}$ and $\theta_{\mathrm{flv}}=45.0000^{\cir}$ each time.
 
-What changes with $N$ is the range of $\theta_{\mathrm{flv}}$: from $0$ on the diagonal to $\arccos\left(1/\sqrt N\right)$ in the fully hierarchical limit, which is $45.0000^{\circ}$ at $N=2$, $54.7356^{\circ}$ at $N=3$, $60.0000^{\circ}$ at $N=4$, tending to $90^{\circ}$. **So $45^{\circ}$ is interior for $N\ge3$ and is the endpoint at $N=2$**, which is a third way to see why two rungs cannot close. The cone exists in every dimension; the leptons sit on it at $N=3$.
+What changes with $N$ is the range of $\theta_{\mathrm{flv}}$: from $0$ on the diagonal to $\arccos\left(1/\sqrt N\right)$ in the fully hierarchical limit, which is $45.0000^{\cir}$ at $N=2$, $54.7356^{\cir}$ at $N=3$, $60.0000^{\cir}$ at $N=4$, tending to $90^{\cir}$. **So $45^{\cir}$ is interior for $N\ge3$ and is the endpoint at $N=2$**, which is a third way to see why two rungs cannot close. The cone exists in every dimension; the leptons sit on it at $N=3$.
 
 ## 15. The Singlet–Octet Balance
 
@@ -552,7 +552,7 @@ Verified numerically: the partial sum to three million terms is $2.193\,245\,09$
 
 A derivation would need a number that multiplies $2/9$ and is not chosen. The three shapes such a number could take are a holonomy, a stiffness, and an endpoint charge; the compactification paper names all three and derives none. **Until one of them is computed, $2/9$ is a constant of a model and not of nature, and the note should say so in the same sentence in which it quotes the agreement.**
 
-**A candidate of a different kind: the numeral could be a fixed point.** Every route in this section computes $2/9$. The corpus has one place where a numeral is not computed but attracted: $\beta_\xi\propto\left(\xi-\frac16\right)$, so that $\xi=1/6$ is an infrared fixed point of the flow and "not a coincidence of one order". The template is a beta function proportional to the deviation from the value at which a classical quantity vanishes. $45^{\circ}$ has exactly that shape: it is $\sigma=\mu$ — the diagonal amplitude $\sqrt3\mu$ equal to the off-diagonal one $\lVert\vec v\rVert$ (§6). A flow that drives $\lVert\vec v\rVert$ toward $\sqrt3\mu$ makes $45^{\circ}$ a fixed point instead of an initial condition, and replaces "why $45^{\circ}$" with "why are the singlet and octet anomalous dimensions equal" — a question the corpus already answers in the $\xi$ sector and has never asked here.
+**A candidate of a different kind: the numeral could be a fixed point.** Every route in this section computes $2/9$. The corpus has one place where a numeral is not computed but attracted: $\beta_\xi\propto\left(\xi-\frac16\right)$, so that $\xi=1/6$ is an infrared fixed point of the flow and "not a coincidence of one order". The template is a beta function proportional to the deviation from the value at which a classical quantity vanishes. $45^{\cir}$ has exactly that shape: it is $\sigma=\mu$ — the diagonal amplitude $\sqrt3\mu$ equal to the off-diagonal one $\lVert\vec v\rVert$ (§6). A flow that drives $\lVert\vec v\rVert$ toward $\sqrt3\mu$ makes $45^{\cir}$ a fixed point instead of an initial condition, and replaces "why $45^{\cir}$" with "why are the singlet and octet anomalous dimensions equal" — a question the corpus already answers in the $\xi$ sector and has never asked here.
 
 **What the template needs, and what the flavour sector lacks.** For $\xi$ the vanishing coefficient is the classical trace, $6\xi-1$. The flavour sector has no trace to vanish: the only charges that see the generation index are the ones the model does not have, since no generator turns a lepton into a lepton. Without such an operator, a flavour-blind flow leaves $\delta$ arbitrary, which is to say it makes every phase a fixed point and none of them a prediction.
 
@@ -563,24 +563,24 @@ A derivation would need a number that multiplies $2/9$ and is not chosen. The th
 1. **They do not explain $2/3$.** The angle is $2/3$; the phase parametrisation is a coordinate change. Both are exact and neither is a mechanism.
 2. **They are not two independent facts.** $\theta_{\mathrm{flv}}$ and $\delta$ are the polar and azimuthal angles of one vector. A fit to one is a fit to the same three masses as the other.
 3. **$2/9$ is not derived.** The best candidate is a lattice constant with a free normalisation.
-4. **$45^{\circ}$ is not fundamental because it is round.** The invariant is $\lVert\vec v\rVert=r_{\parallel}$, equivalently $\sigma=\mu$.
+4. **$45^{\cir}$ is not fundamental because it is round.** The invariant is $\lVert\vec v\rVert=r_{\parallel}$, equivalently $\sigma=\mu$.
 5. **The phase is not evidence of order replacing chaos.** Three numbers to three parameters is a reparametrisation. The only content is that $\delta$ is small and close to a short fraction, and small numbers of that kind are common in fitted triples.
 6. **Neither coordinate fixes the other.** $Q$ is blind to $\delta$ by §8, and the window of §13 shows that the light rung varies by a factor of fifty at fixed $Q$.
 7. **The step ratio is not a third fact.** $\left(r_3-r_2\right)/\left(r_2-r_1\right)=\frac{\sqrt3}{2}\cot\delta-\frac12$ is $\delta$ alone, so the ladder's $10/3$ is the phase read a third time: five times coarser than $2/9$ and incompatible with it.
 
 ## Summary
 
-The closure ratio is one angle. With $\vec r$ the vector of square roots and $\vec u$ the diagonal, $Q=1/\left(3\cos^{2}\theta_{\mathrm{flv}}\right)$, the length cancels, and $Q=2/3$ is $\theta_{\mathrm{flv}}=45^{\circ}$. Equivalently $\sigma=\mu$: the roots are as spread as their own mean. The measured angle is $44.999\,74^{\circ}$.
+The closure ratio is one angle. With $\vec r$ the vector of square roots and $\vec u$ the diagonal, $Q=1/\left(3\cos^{2}\theta_{\mathrm{flv}}\right)$, the length cancels, and $Q=2/3$ is $\theta_{\mathrm{flv}}=45^{\cir}$. Equivalently $\sigma=\mu$: the roots are as spread as their own mean. The measured angle is $44.999\,74^{\cir}$.
 
-The vector has a second coordinate. Every triple has an exact representation $\sqrt{\rho_i}=\mu+R\cos\left(\delta+2\pi i/3\right)$, in which $Q=\left(1+R^{2}/2\mu^{2}\right)/3$ and $\delta$ cancels. So the closure fixes the radius, $R=\sqrt2\mu$, and leaves the phase free. Measured, $\delta=0.222\,229\,6$ rad against $2/9=0.222\,222\,2$ rad. The two steps in the square root stand in the ratio $\frac{\sqrt3}{2}\cot\delta-\frac12=3.3326$, so the public article's $10/3$ is that same phase a third time — $\delta=12.730\,5^{\circ}$, five times coarser than $2/9$ and incompatible with it at the precision either is quoted — and not a second success.
+The vector has a second coordinate. Every triple has an exact representation $\sqrt{\rho_i}=\mu+R\cos\left(\delta+2\pi i/3\right)$, in which $Q=\left(1+R^{2}/2\mu^{2}\right)/3$ and $\delta$ cancels. So the closure fixes the radius, $R=\sqrt2\mu$, and leaves the phase free. Measured, $\delta=0.222\,229\,6$ rad against $2/9=0.222\,222\,2$ rad. The two steps in the square root stand in the ratio $\frac{\sqrt3}{2}\cot\delta-\frac12=3.3326$, so the public article's $10/3$ is that same phase a third time — $\delta=12.730\,5^{\cir}$, five times coarser than $2/9$ and incompatible with it at the precision either is quoted — and not a second success.
 
-The $120^{\circ}$ spacing is not an assumption. The projections of the three coordinate axes onto the plane orthogonal to the diagonal are equally spaced at $120^{\circ}$ because the space is three-dimensional, and at $N=4$ the same construction gives $109.47^{\circ}$.
+The $120^{\cir}$ spacing is not an assumption. The projections of the three coordinate axes onto the plane orthogonal to the diagonal are equally spaced at $120^{\cir}$ because the space is three-dimensional, and at $N=4$ the same construction gives $109.47^{\cir}$.
 
 The best candidate for the phase is a lattice constant: the Green's function of a circle sampled at three equal points sums to $2\pi^{2}/9$ exactly, verified to seven digits. It fixes the numeral and not the normalisation, and the model that states it misses the data by $452\sigma$ at unit normalisation.
 
 In the language of a $U(3)_F$ flavon the relation is $Q=\left(1+I_{(8)}/I_{(0)}\right)/3$, so $Q=2/3$ is equipartition of the singlet and octet invariants, and the data put the two equal to two parts in $10^{5}$. A symmetry-allowed quartic with that minimum is known; the coefficient of the quartic is not derived.
 
-For $N$ rungs, $Q_N=\left(1+k^{2}\right)/N$ with $k=\sigma/\mu$, so the closure is $k=1$ and $45^{\circ}$ in every dimension, the value $2/N$ is the normalisation, and $N=2$ cannot close because $k=1$ there forces a massless member.
+For $N$ rungs, $Q_N=\left(1+k^{2}\right)/N$ with $k=\sigma/\mu$, so the closure is $k=1$ and $45^{\cir}$ in every dimension, the value $2/N$ is the normalisation, and $N=2$ cannot close because $k=1$ there forces a massless member.
 
 ## Summary of Notation
 
@@ -588,7 +588,7 @@ For $N$ rungs, $Q_N=\left(1+k^{2}\right)/N$ with $k=\sigma/\mu$, so the closure 
 |---|---|
 | $\rho_i$ | $m_i/m_1$, a mass ratio, $\rho_1=1$ |
 | $\vec r$, $\vec u$ | the root vector $\left(\sqrt{\rho_1},\sqrt{\rho_2},\sqrt{\rho_3}\right)$ and the diagonal $\left(1,1,1\right)$ |
-| $\theta_{\mathrm{flv}}$ | the angle between $\vec r$ and $\vec u$; $45^{\circ}$ at the closure |
+| $\theta_{\mathrm{flv}}$ | the angle between $\vec r$ and $\vec u$; $45^{\cir}$ at the closure |
 | $\mu$, $\sigma$ | mean and standard deviation of the roots |
 | $\vec v$, $r_{\parallel}$ | the parts of $\vec r$ orthogonal and parallel to the diagonal |
 | $R$, $\delta$ | radius and phase of the $Z_3$ cosine; $R=\sqrt2\mu$ at the closure |
@@ -614,21 +614,21 @@ For $N$ rungs, $Q_N=\left(1+k^{2}\right)/N$ with $k=\sigma/\mu$, so the closure 
 | claim | check | result |
 |---|---|---|
 | the angle form | $1/\left(3\cos^{2}\theta_{\mathrm{flv}}\right)$ for the leptons | $0.666\,660\,5$ |
-| the measured angle | $\arccos\left(1/\sqrt{3Q}\right)$ | $44.999\,74^{\circ}$ |
+| the measured angle | $\arccos\left(1/\sqrt{3Q}\right)$ | $44.999\,74^{\cir}$ |
 | the variance form | $\sigma/\mu$ for the leptons | $0.999\,990\,8$ |
 | the round trip | $[1,2,4]$ and $[1,1,10]$ reconstructed from $(\mu,R,\delta)$ | machine precision |
 | the cosine sums | $\sum\cos$ and $\sum\cos^{2}$ at $\delta=0$ | $0$ and $1.5$ |
 | the closure in the cosine form | $R=\sqrt2\mu$ | $Q=2/3$ to $10^{-16}$ |
-| the projection | $\vec p_i\cdot\vec p_j$, $\lVert\vec p_i\rVert^{2}$ | $-1/3$, $2/3$, angle $120^{\circ}$ |
-| the projected angle at $N=4$ | $\arccos\left(-1/3\right)$ | $109.47^{\circ}$ |
+| the projection | $\vec p_i\cdot\vec p_j$, $\lVert\vec p_i\rVert^{2}$ | $-1/3$, $2/3$, angle $120^{\cir}$ |
+| the projected angle at $N=4$ | $\arccos\left(-1/3\right)$ | $109.47^{\cir}$ |
 | the phase | $\tan\delta$ from the closed form | $0.225962$, $\delta=0.222\,229\,6$ |
 | the phase against $2/9$ | difference | $7.4\times10^{-6}$ rad |
 | the moments | second and third central sums on the leptons | $1842.481$, $25373.6$ |
 | the step ratio | $\frac{\sqrt3}{2}\cot\delta-\frac12$ at the fitted $\delta$ | $3.332\,62$ |
 | the step ratio is $R$-blind | the same at $k=1$ and at $k=2.5$ | identical |
-| $10/3$ inverted | $\cot\delta=23/\left(3\sqrt3\right)$ | $\delta=0.222\,189\,6$, $12.730\,53^{\circ}$ |
+| $10/3$ inverted | $\cot\delta=23/\left(3\sqrt3\right)$ | $\delta=0.222\,189\,6$, $12.730\,53^{\cir}$ |
 | equal steps | $2\sqrt{\rho_2}-\sqrt{\rho_1}$ against $\sqrt{\rho_3}$ | $27.759$ against $58.968$ |
-| the positivity window | $1+\sqrt2\cos\left(\delta+120^{\circ}\right)=0$ | $\delta=\pm15^{\circ}$ |
+| the positivity window | $1+\sqrt2\cos\left(\delta+120^{\cir}\right)=0$ | $\delta=\pm15^{\cir}$ |
 | the $N$-rung proof | $10^{14}$ check over $N=1,\dots,7$ | largest error $5\times10^{-16}$ |
 | the Fourier round trip | random spectra, $N=1,\dots,7$ | largest error $1.1\times10^{-14}$ |
 | the upper bound on $k$ | $a=(10^{6},1,\dots,1)$ | $k=\sqrt{N-1}$ to six digits |

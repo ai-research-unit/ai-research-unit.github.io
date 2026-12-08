@@ -64,7 +64,7 @@ $$
 
 ## The Elliptic Cosine
 
-The scalar equation is nonlinear, but one direction closes: $\Xi=c(t)\,\mathbb{1}$. Writing $\tau=\operatorname{tr}\Xi/\sqrt2=2\sqrt2\,c$, the equation becomes a single anharmonic oscillator,
+The scalar equation is nonlinear, but one direction closes: $\Xi=(t)\,\mathbb{1}$. Writing $\tau=\operatorname{tr}\Xi/\sqrt2=2\sqrt2$, the equation becomes a single anharmonic oscillator,
 
 $$
 \ddot\tau+m_{t}^{2}\tau+\frac{\Lambda_{4}}{4}\tau^{3}=0,
@@ -90,7 +90,7 @@ $$
 
 **What the solution is not.** It is homogeneous: one direction of sixteen, constant in space. It is not a bounce, not a domain wall, not a condensate with a position-dependent profile, and not a closed-form general solution — the quartic couples the trace to the traceless part, so the matrix equation has no superposition principle and no Fourier decomposition that diagonalises it.
 
-**The factor that a reader loses.** $\Lambda_{4}$ is defined as the coefficient the trace-direction equation actually has, and the entries $1,4,16,64$ are the ratios of the four monomials to $\operatorname{tr}\Xi^{4}$ on $\Xi=c\mathbb{1}$. The $\lambda_{3}$ entry is $16$ and not $4$ because its monomial carries two powers of the trace. The field-equation article tabulates the computation; this slot states the result and the reason it is not a coincidence.
+**The factor that a reader loses.** $\Lambda_{4}$ is defined as the coefficient the trace-direction equation actually has, and the entries $1,4,16,64$ are the ratios of the four monomials to $\operatorname{tr}\Xi^{4}$ on $\Xi=\mathbb{1}$. The $\lambda_{3}$ entry is $16$ and not $4$ because its monomial carries two powers of the trace. The field-equation article tabulates the computation; this slot states the result and the reason it is not a coincidence.
 
 ## The Four Families, and Which Are Exact
 

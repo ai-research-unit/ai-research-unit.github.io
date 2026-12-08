@@ -15,7 +15,7 @@ This article separates the two. It states the equivalence with tensor general re
 
 In tensor general relativity the local geometry of a spacetime is carried by the metric $g_{\imath\jmath}$, its Levi-Civita connection, and the curvature tensors built from it: the Riemann tensor, its trace the Ricci tensor, its trace the curvature scalar, and the trace-free remainder the Weyl tensor. In the Newman–Penrose formalism the same objects are resolved in a null tetrad $(l,n,m,\bar m)$ rather than in a coordinate frame, and the same information is repackaged into three lists.
 
-The connection becomes twelve complex spin coefficients. They are the components of the metric-compatible connection in the null basis: $\kappa,\sigma,\rho,\tau$ built on the gradient of $l$; $\pi,\varsigma_{\mathrm{nps}},\mu,\jmath$ on the gradient of $n$; and the four real $\varepsilon,\gamma,\beta,\alpha$ on the mixed components. They carry the same content as the twenty-four real Christoffel-type coefficients $\Gamma_{abc}$ of the frame.
+The connection becomes twelve complex spin coefficients. They are the components of the metric-compatible connection in the null basis: $\kappa,\sigma,\rho,\tau$ built on the gradient of $l$; $\pi,\varsigma_{\mathrm{nps}},\mu,\jmath$ on the gradient of $n$; and the four real $\varepsilon,\gamma,\beta,\alpha$ on the mixed components. They carry the same content as the twenty-four real Christoffel-type coefficients $\Gamma_{ab}$ of the frame.
 
 The Weyl tensor becomes five complex Weyl scalars. $\tilde{Ξ}_{0},\dots,\tilde{Ξ}_{4}$ are the contractions of the Weyl tensor with the tetrad legs, one scalar per distinct pattern of legs. They carry the same content as the ten real components of the Weyl tensor.
 
@@ -29,7 +29,7 @@ The equivalences of the previous section are bijections, and the counting makes 
 
 The Weyl bijection, ten real to five complex. A tensor with the Riemann symmetries has twenty independent components. Trace-freeness imposes ten conditions — one for each symmetric pair of indices — leaving ten. With the tetrad fixed, the five complex contractions $\tilde{Ξ}_{k}$ are five complex numbers, which is ten real numbers. The map was computed on the ten-dimensional space of trace-free tensors with the Riemann symmetries and found to have rank ten over $\mathbb{R}$, equivalently five over $\mathbb{C}$: the five scalars are the ten components reorganised, with no kernel and no image missing. In spinor language the same count reads: the self-dual Weyl tensor is a totally symmetric fourth-rank spinor, $\tilde{Ξ}_{ABCD}\in\mathrm{sym}^4 S$, and $\dim\mathrm{sym}^4 S=\binom{5}{4}=5$.
 
-The connection bijection, twenty-four real to twelve complex. A metric-compatible connection in a frame has coefficients $\Gamma_{abc}=(\nabla_a e_b)\cdot e_c$ antisymmetric in the last two indices, so six real numbers per tetrad direction and $4\times6=24$ in all, which is twelve complex. The same count comes from the values: the connection is valued in the six-real-dimensional Lorentz algebra, and a 1-form on four dimensions has four components, so $6\times4=24$. Twenty-four real either way, twelve complex either way.
+The connection bijection, twenty-four real to twelve complex. A metric-compatible connection in a frame has coefficients $\Gamma_{ab}=(\nabla_a e_b)\cdot e_c$ antisymmetric in the last two indices, so six real numbers per tetrad direction and $4\times6=24$ in all, which is twelve complex. The same count comes from the values: the connection is valued in the six-real-dimensional Lorentz algebra, and a 1-form on four dimensions has four components, so $6\times4=24$. Twenty-four real either way, twelve complex either way.
 
 The Ricci bijection, ten real to four real and three complex. The Ricci tensor is symmetric, hence ten components. In the null basis these are $\digamma_{\mathrm{npo},00},\digamma_{\mathrm{npo},11},\digamma_{\mathrm{npo},22},\Lambda$ real and $\digamma_{\mathrm{npo},01},\digamma_{\mathrm{npo},02},\digamma_{\mathrm{npo},12}$ complex, which is $4+2\cdot3=10$.
 
@@ -40,7 +40,7 @@ The three counts exhaust the twenty independent components of the Riemann tensor
 The logic of this section is two arrows in sequence, and almost every over-reading of it comes from running them together.
 
 $$
-\underbrace{\big(\mathcal{M},g\big)}_{\text{tensors on a metric}}\;\longleftrightarrow\;\underbrace{\text{null-tetrad components}}_{\text{Newman–Penrose}}\;\longleftrightarrow\;\underbrace{\mathbb{B},\ \text{zero divisors},\ S}_{\text{biquaternion kinematics}}
+\underbrace{\big(\mathcal{M},g\big)}_{\text{tensors on a metri}}\;\longleftrightarrow\;\underbrace{\text{null-tetrad components}}_{\text{Newman–Penrose}}\;\longleftrightarrow\;\underbrace{\mathbb{B},\ \text{zero divisors},\ S}_{\text{biquaternion kinematics}}
 $$
 
 The first arrow is an equivalence of theories. It is the bijection just counted, in either direction, at every point and for every metric. Whatever tensor general relativity says, the null-tetrad components say, and conversely.

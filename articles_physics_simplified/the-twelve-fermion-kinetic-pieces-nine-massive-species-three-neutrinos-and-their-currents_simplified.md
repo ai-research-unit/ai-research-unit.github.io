@@ -6,7 +6,7 @@
 **Claim.** The list has twelve fermion kinetic pieces, one per species — six quarks summed over colour, three charged leptons, three neutrinos — and twelve and not nine because nine species have a mass and three do not, but all twelve propagate:
 
 $$
-\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar{\tilde\Xi}_f\gamma_\mu\partial_\mu\tilde\Xi_f,\qquad \tilde\Xi_f\in\{u,c,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\},
+\mathcal{L}_{\mathrm{ferm}}=\sum_{f=1}^{12}i\,\bar{\tilde\Xi}_f\gamma_\mu\partial_\mu\tilde\Xi_f,\qquad \tilde\Xi_f\in\{u,t,d,s,b,e,\mu,\tau,\nu_e,\nu_\mu,\nu_\tau\},
 $$
 
 $$
@@ -23,7 +23,7 @@ A list that gives a field a coupling to a current and no free term is not a Lagr
 
 | Species | Colour | Chirality | Piece |
 |---|---|---|---|
-| $u,c,t$ | $\mathbf3$ | $L$, $R$ | $i\bar q\gamma_\mu\partial_\mu q$, summed over colour and flavour |
+| $u,t$ | $\mathbf3$ | $L$, $R$ | $i\bar q\gamma_\mu\partial_\mu q$, summed over colour and flavour |
 | $d,s,b$ | $\mathbf3$ | $L$, $R$ | the same, with the down-type flavour sum |
 | $e,\mu,\tau$ | $\mathbf1$ | $L$, $R$ | $i\bar\ell\gamma_\mu\partial_\mu\ell$ |
 | $\nu_e,\nu_\mu,\nu_\tau$ | $\mathbf1$ | $L$ only | $i\bar\nu_L\gamma_\mu\partial_\mu\nu_L$ |

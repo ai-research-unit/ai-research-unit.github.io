@@ -12,10 +12,10 @@
 The closed-time path $\mathcal{C}$ runs along the real time axis from $-\infty$ to $+\infty$ and back, with a possible excursion into the imaginary direction; on the two legs $\mathcal{C}_+,\mathcal{C}_-$ the field is defined separately as $\tilde\Xi_\pm$. The generating functional is
 
 $$
-Z[\tilde J_{\Phi,+},\tilde J_{\Phi,-}]=\int\mathcal{D}\tilde\Xi_+\mathcal{D}\tilde\Xi_-\;\exp(i\theta_{\mathrm{act}}^{+}-i\theta_{\mathrm{act}}^{-}+i\theta_{\mathrm{src}}),
+Z[\tilde J_{\Phi,+},\tilde J_{\Phi,-}]=\int\mathcal{D}\tilde\Xi_+\mathcal{D}\tilde\Xi_-\;\exp(i\theta_{\mathrm{act}}^{+}-i\theta_{\mathrm{act}}^{-}+i\theta_{\mathrm{sr}}),
 $$
 
-with branch actions $\theta_{\mathrm{act},\pm}=2\pi S[\tilde\Xi_\pm]$ and source angle $\theta_{\mathrm{src}}=2\pi\int(\tilde J_{\Phi,+}\tilde\Xi_+-\tilde J_{\Phi,-}\tilde\Xi_-)$ — all real and dimensionless — the relative sign between branches being what makes the formalism genuinely *in-in*: the final state is summed over, not fixed.
+with branch actions $\theta_{\mathrm{act},\pm}=2\pi S[\tilde\Xi_\pm]$ and source angle $\theta_{\mathrm{sr}}=2\pi\int(\tilde J_{\Phi,+}\tilde\Xi_+-\tilde J_{\Phi,-}\tilde\Xi_-)$ — all real and dimensionless — the relative sign between branches being what makes the formalism genuinely *in-in*: the final state is summed over, not fixed.
 
 The branch-indexed two-point functions $G_{ab}(x,y)=-i\langle T_{\mathcal{C}}\tilde\Xi_a(x)\tilde\Xi_b(y)\rangle$, $a,b\in\{+,-\}$, are not independent:
 
@@ -23,7 +23,7 @@ $$
 G_{++}+G_{--}=G_{+-}+G_{-+}=G_{\mathrm{Kel}},\qquad G_{++}-G_{+-}=G_{R},\qquad G_{+-}-G_{--}=G_{A},
 $$
 
-defining the Keldysh $G_{\mathrm{Kel}}$, retarded $G_{R}$ and advanced $G_{A}$ functions. These identities are algebraic and are the skeleton of the whole formalism; they hold for biquaternion-valued fields as they stand, because they involve only the branch index. For the quadratic action with central operator $W_{\mathrm{kinetic}}$ the branch matrix is block-diagonal, $\mathrm{diag}(W_{\mathrm{kinetic}}{}^{-1},-W_{\mathrm{kinetic}}{}^{-1})$, the free contour having no Keldysh component in the vacuum — a nonzero one appears only once the state is specified.
+defining the Keldysh $G_{\mathrm{Kel}}$, retarded $G_{R}$ and advanced $G_{A}$ functions. These identities are algebraic and are the skeleton of the whole formalism; they hold for biquaternion-valued fields as they stand, because they involve only the branch index. For the quadratic action with central operator $W_{\mathrm{kineti}}$ the branch matrix is block-diagonal, $\mathrm{diag}(W_{\mathrm{kineti}}{}^{-1},-W_{\mathrm{kineti}}{}^{-1})$, the free contour having no Keldysh component in the vacuum — a nonzero one appears only once the state is specified.
 
 The separation, stated explicitly. The algebra's module is two-dimensional too ($\mathbb{B}\tilde\Pi_{\mathrm{id}}(\vec u)\cong\mathbb{C}^{2}$), so "two" appears twice. But the branch factor is external: it is a bookkeeping index carrying the two contour orientations, with no relation to the algebra's centre or minimal ideals. A rotation in branch space acts on $\mathbb{C}^{2}_{\mathrm{br}}$ and commutes with $\mathbb{B}$; a left or right multiplication by an algebra element acts on the module and commutes with the branch index. Conflating them would produce a spurious identification of the Keldysh rotation with an algebra element and of the Keldysh component with a chirality component; the separation is the framework's contribution to this formalism. What the framework does supply: the value space and its sector decomposition, and the material-direction imaginary time along which the contour may be deformed.
 
@@ -71,7 +71,7 @@ $$
 G(i\omega_n)\ \longleftrightarrow\ G_{R}(\omega)\ \longleftrightarrow\ G_{\mathrm{Kel}}(\omega),
 $$
 
-the grid, the real axis, and the Keldysh function through fluctuation–dissipation — standard and cited. The framework's interpretation is that the continuation is a movement within the complexified material time, the grid and the cut being the same analytic function sampled on the circle and on the cut. The Unruh and Hawking states are equilibrium states at $\beta=2\pi c/a$ and $\beta=2\pi c/\kappa$ ($a$ the acceleration, $\kappa$ the surface gravity): their CTP description is the equilibrium one above, the Keldysh component carrying the thermal factor and $G_{R}$, $G_{A}$ the causal response. The framework adds no new ingredient: the imaginary material time is intrinsic, which is why the KMS strip has a preferred direction, and the temperature is the input the Unruh and Hawking articles state it to be. The modular Hamiltonian $K=-\log\rho$ ($\rho$ the state) is a Hermitian element of $\mathbb{B}_{\Psi}$ in the finite-dimensional setting, and for a Gibbs state $\rho=\exp(-\beta H)/Z$ the two agree — with the same caveat as in the Matsubara article: the field-algebra modular operator is not constructed in the framework.
+the grid, the real axis, and the Keldysh function through fluctuation–dissipation — standard and cited. The framework's interpretation is that the continuation is a movement within the complexified material time, the grid and the cut being the same analytic function sampled on the circle and on the cut. The Unruh and Hawking states are equilibrium states at $\beta=2\pi/a$ and $\beta=2\pi/\kappa$ ($a$ the acceleration, $\kappa$ the surface gravity): their CTP description is the equilibrium one above, the Keldysh component carrying the thermal factor and $G_{R}$, $G_{A}$ the causal response. The framework adds no new ingredient: the imaginary material time is intrinsic, which is why the KMS strip has a preferred direction, and the temperature is the input the Unruh and Hawking articles state it to be. The modular Hamiltonian $K=-\log\rho$ ($\rho$ the state) is a Hermitian element of $\mathbb{B}_{\Psi}$ in the finite-dimensional setting, and for a Gibbs state $\rho=\exp(-\beta H)/Z$ the two agree — with the same caveat as in the Matsubara article: the field-algebra modular operator is not constructed in the framework.
 
 ### 5. Away from equilibrium the Keldysh component is independent, and Kadanoff–Baym is the dynamics
 

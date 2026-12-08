@@ -20,7 +20,7 @@ S(\tilde{Ϛ}_{\Psi}) = h\!\left(\frac{1+\sqrt{1-4\langle\tilde{Ϛ}_{\Psi}\rangle
 $$
 This is the article's central structural statement, and the Lorentz group is read through it.
 
-Three further results follow, and they are the content of the article. First, the entropy is invariant under the compact subgroup: $SU(2)$ conjugation preserves the biquaternion norm and hence the entropy, and the entropy is in fact a complete invariant of the little-group orbit of a state, so it is the coordinate on the orbit space of the compact group. Second, the entropy is invariant under the **physical** action of a Lorentz transformation at sharp momentum, because that action is the $*$-unitary Wigner rotation; the entropy is not invariant under the non-$*$-unitary congruence of the algebra, but the congruence is not a state transformation, and its effect is to move a state off the unit-weight slice while preserving the unnormalized biquaternion norm. Third, when the momentum is uncertain, the boost acts by a mixed-$*$-unitary channel whose effect on the entropy is an increase bounded by one bit per qubit, and the increase is governed by the Wigner angle, saturating at $h((1+\sqrt{1-v^2/c^2})/2)$ for a particle of speed $v$ transverse to the boost.
+Three further results follow, and they are the content of the article. First, the entropy is invariant under the compact subgroup: $SU(2)$ conjugation preserves the biquaternion norm and hence the entropy, and the entropy is in fact a complete invariant of the little-group orbit of a state, so it is the coordinate on the orbit space of the compact group. Second, the entropy is invariant under the **physical** action of a Lorentz transformation at sharp momentum, because that action is the $*$-unitary Wigner rotation; the entropy is not invariant under the non-$*$-unitary congruence of the algebra, but the congruence is not a state transformation, and its effect is to move a state off the unit-weight slice while preserving the unnormalized biquaternion norm. Third, when the momentum is uncertain, the boost acts by a mixed-$*$-unitary channel whose effect on the entropy is an increase bounded by one bit per qubit, and the increase is governed by the Wigner angle, saturating at $h((1+\sqrt{1-v^2})/2)$ for a particle of speed $v$ transverse to the boost.
 
 The findings are stated in advance.
 
@@ -162,7 +162,7 @@ When the momentum is uncertain, the boost acts branch by branch on the spin and 
 $$
 \tilde{Ϛ}_{\Psi}\ \longmapsto\ \sum_i w_i\,\tilde U_{\mathrm{Wig},i}\tilde{Ϛ}_{\Psi}\tilde U_{\mathrm{Wig},i}^{*}, \qquad \tilde U_{\mathrm{Wig},i} = \tilde U_{\mathrm{Wig}}(\tilde U_{\mathrm{lor}},\tilde V_{\Phi,i}) .
 $$
-The channel is unital — the identity is fixed, because every $\tilde U_{\mathrm{Wig},i}$ is $*$-unitary — so the maximally mixed state is invariant; in the symmetric two-branch configuration below, the entropy of a state is unchanged only if the state is a fixed point of every branch rotation. In the symmetric two-branch configuration the channel is the dephasing about the Wigner axis, the transverse Bloch components are damped by $\cos\alpha$, and the entropy becomes $h((1+\cos\alpha)/2)$ for a purely transverse initial state. For a particle of speed $0.5c$ at transverse momentum,
+The channel is unital — the identity is fixed, because every $\tilde U_{\mathrm{Wig},i}$ is $*$-unitary — so the maximally mixed state is invariant; in the symmetric two-branch configuration below, the entropy of a state is unchanged only if the state is a fixed point of every branch rotation. In the symmetric two-branch configuration the channel is the dephasing about the Wigner axis, the transverse Bloch components are damped by $\cos\alpha$, and the entropy becomes $h((1+\cos\alpha)/2)$ for a purely transverse initial state. For a particle of speed $0.5$ at transverse momentum,
 
 | $\theta_{\mathrm{rpd}}$ | $0.5$ | $1.0$ | $2.0$ | $3.0$ | $5.0$ |
 |---|---|---|---|---|---|
@@ -171,9 +171,9 @@ The channel is unital — the identity is fixed, because every $\tilde U_{\mathr
 
 The entropy rises with the rapidity and saturates, in the large-rapidity limit, at
 $$
-h\!\left(\frac{1+\sqrt{1-v^2/c^2}}{2}\right) ,
+h\!\left(\frac{1+\sqrt{1-v^2}}{2}\right) ,
 $$
-which for $v = 0.5c$ is $h((1+0.866025)/2) = h(0.933013) = 0.354578$. Only in the ultrarelativistic limit $v\to c$ does the saturating entropy reach one bit. The entropy can therefore increase under a boost only when the momentum is uncertain, and the amount is a function of the Wigner angle, which is a function of the rapidity and of the angle between the boost and the momentum.
+which for $v = 0.5$ is $h((1+0.866025)/2) = h(0.933013) = 0.354578$. Only in the ultrarelativistic limit $v\to 1$ does the saturating entropy reach one bit. The entropy can therefore increase under a boost only when the momentum is uncertain, and the amount is a function of the Wigner angle, which is a function of the rapidity and of the angle between the boost and the momentum.
 
 ### The general dephasing formula
 
@@ -208,7 +208,7 @@ For a massive particle the four-velocity is timelike and the little group is $SU
 
 Two group-theoretic facts organise the interpretation. First, the mass and the spin label are the Casimir labels of the Poincaré group,
 $$
-P^2 = m^2c^2, \qquad -W^2 = m^2c^2\,s(s+1),
+P^2 = m^{2}, \qquad -W^2 = m^{2}\,s(s+1),
 $$
 with $W_{\imath}$ the Pauli–Lubanski vector; they label the irreducible representation, not the state. The label $s$ is the spin quantum number of the little-group representation. Second, the entropy is *not* a Casimir; it is a function on the representation space, constant on the little-group orbits. The pair $(m,s)$ says which representation a particle belongs to; the entropy is one invariant of the orbit within it that a given state occupies. The Lorentz group maps the representation to itself and the orbit to an orbit, and at sharp momentum it maps each orbit to itself, because the map is the $*$-unitary little-group action. This is the precise group-theoretic sense in which spin entropy is a frame-independent property of a momentum eigenstate.
 
@@ -256,7 +256,7 @@ a function of the algebra's biquaternion norm alone. It vanishes on the pure sta
 
 The entropy is invariant under the compact subgroup, because $\langle\tilde{U}\tilde{Ϛ}_{\Psi}\tilde{U}^{*}\rangle_{\natural} = \langle\tilde{Ϛ}_{\Psi}\rangle_{\natural}$ for every $*$-unitary $\tilde Q$, and it is a complete invariant of the $SU(2)$ orbit: the quotient of the state space by the little group is the interval of radii, and the entropy is a bijection from it onto $[0,1]$ bit. It is invariant under the physical Lorentz action at sharp momentum, which is the $*$-unitary Wigner rotation $\tilde{Ϛ}_{\Psi}\mapsto\tilde U_{\mathrm{Wig}}\tilde{Ϛ}_{\Psi}\tilde U_{\mathrm{Wig}}^{*}$, and it is not invariant under the non-$*$-unitary congruence $\tilde{Ϛ}_{\Psi}\mapsto\tilde U_{\mathrm{lor}}\tilde{Ϛ}_{\Psi}\tilde U_{\mathrm{lor}}{}^{*}$, which preserves the unnormalized biquaternion norm but not the trace and carries the maximally mixed state to $\vec s_{\Psi} = \tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b}$ with entropy $h((1+\tanh\theta_{\mathrm{rpd}})/2)$ — an increase of purity, and therefore a proof that the congruence is not a state transformation.
 
-At uncertain momentum the boost acts by the unital mixed-$*$-unitary channel $\tilde{Ϛ}_{\Psi}\mapsto\sum_iw_i\tilde U_{\mathrm{Wig},i}\tilde{Ϛ}_{\Psi}\tilde U_{\mathrm{Wig},i}^{*}$; the maximally mixed state is a fixed point, and a transverse spin is dephased by the Wigner angle, its entropy becoming $h((1+\cos\alpha)/2)$. For a particle of speed $0.5c$ at transverse momentum the entropy is $0.039902$, $0.112969$, $0.242196$, $0.309540$, and $0.348220$ at rapidities $0.5$, $1$, $2$, $3$, and $5$, saturating at $h((1+\sqrt{1-v^2/c^2})/2) = 0.354578$. The increase is bounded by one bit and saturates only in the ultrarelativistic limit.
+At uncertain momentum the boost acts by the unital mixed-$*$-unitary channel $\tilde{Ϛ}_{\Psi}\mapsto\sum_iw_i\tilde U_{\mathrm{Wig},i}\tilde{Ϛ}_{\Psi}\tilde U_{\mathrm{Wig},i}^{*}$; the maximally mixed state is a fixed point, and a transverse spin is dephased by the Wigner angle, its entropy becoming $h((1+\cos\alpha)/2)$. For a particle of speed $0.5$ at transverse momentum the entropy is $0.039902$, $0.112969$, $0.242196$, $0.309540$, and $0.348220$ at rapidities $0.5$, $1$, $2$, $3$, and $5$, saturating at $h((1+\sqrt{1-v^2})/2) = 0.354578$. The increase is bounded by one bit and saturates only in the ultrarelativistic limit.
 
 For a massive particle the little group is $SU(2)$, the Casimir labels are $(m,s)$, and the entropy is a function on the representation space, constant on the little-group orbits: the pair $(m,s)$ names the representation and the entropy is constant on each orbit within it. For a massless particle the little group is $E(2)$, the internal space of a helicity eigenstate is one-dimensional, and the spin entropy is identically zero. The entropy is a relativistic quantity because the massive little group is non-abelian, and it is frame-independent exactly when the momentum is sharp.
 

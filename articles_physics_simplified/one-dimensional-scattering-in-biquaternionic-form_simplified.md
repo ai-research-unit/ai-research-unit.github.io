@@ -15,7 +15,7 @@ Since $H=h_t(r_x)e_t$ is central, the stationary equation is componentwise the s
 
 ### 2. Flux conservation is the $*$-unitarity of $S$
 
-The current is $J=\frac{c}{4\pi i\nu_m}2\mathrm{Sc}(\tilde\Xi^{\dagger}\frac{\mathrm{d}\tilde\Xi}{\mathrm{d}x}-(\frac{\mathrm{d}\tilde\Xi}{\mathrm{d}x})^{\dagger}\tilde\Xi)$, and equating it on the two sides gives $\lvert A\rvert^{2}+\lvert D\rvert^{2}=\lvert B\rvert^{2}+\lvert C\rvert^{2}$, that is $S^{*}S=I_2$. Expanding: $\lvert t\rvert^{2}+\lvert r_2\rvert^{2}=1$, $\lvert r\rvert^{2}+\lvert t_2\rvert^{2}=1$, and $t^{*}r_2+r^{*}t_2=0$; for incidence from the left this is $\lvert r\rvert^{2}+\lvert t\rvert^{2}=R+T=1$. The $S$-matrix is a $*$-unitary element, not a unit-norm rotor. Where the asymptotic wave vectors differ, the flux factor is the ratio of group velocities, $T=\frac{\nu_{\Phi,2}}{\nu_{\Phi,1}}\lvert t\rvert^{2}$.
+The current is $J=\frac{1}{4\pi i\nu_m}2\mathrm{S}(\tilde\Xi^{\dagger}\frac{\mathrm{d}\tilde\Xi}{\mathrm{d}x}-(\frac{\mathrm{d}\tilde\Xi}{\mathrm{d}x})^{\dagger}\tilde\Xi)$, and equating it on the two sides gives $\lvert A\rvert^{2}+\lvert D\rvert^{2}=\lvert B\rvert^{2}+\lvert C\rvert^{2}$, that is $S^{*}S=I_2$. Expanding: $\lvert t\rvert^{2}+\lvert r_2\rvert^{2}=1$, $\lvert r\rvert^{2}+\lvert t_2\rvert^{2}=1$, and $t^{*}r_2+r^{*}t_2=0$; for incidence from the left this is $\lvert r\rvert^{2}+\lvert t\rvert^{2}=R+T=1$. The $S$-matrix is a $*$-unitary element, not a unit-norm rotor. Where the asymptotic wave vectors differ, the flux factor is the ratio of group velocities, $T=\frac{\nu_{\Phi,2}}{\nu_{\Phi,1}}\lvert t\rvert^{2}$.
 
 ### 3. The exactly solvable potentials are one matching problem
 

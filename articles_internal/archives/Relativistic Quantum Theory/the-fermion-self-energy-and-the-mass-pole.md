@@ -22,7 +22,7 @@
 **Why the decomposition is possible.** The self-energy is a $4\times4$ matrix that depends on $p$ only through $\slashed p$ and the unit matrix. Lorentz invariance and the Dirac algebra then give
 
 $$
-\Sigma(p)=\slashed p\,A(p^{2})+m_{1/2}c\,B(p^{2}) ,
+\Sigma(p)=\slashed p\,A(p^{2})+m_{1/2}\,B(p^{2}) ,
 $$
 
 with $A$ and $B$ two scalar functions. The decomposition is not an approximation; it is the most general form the matrix can take.
@@ -52,7 +52,7 @@ with the counterterms' divergences chosen to cancel $\Sigma$'s.
 **The residue condition.** The renormalised propagator near the pole is
 
 $$
-S(p)\sim\frac{i Z_\psi}{\slashed p-m_{\text{phys}}c}\quad\text{as }\slashed p\to m_{\text{phys}}c ,
+S(p)\sim\frac{i Z_\psi}{\slashed p-m_{\text{phys}}}\quad\text{as }\slashed p\to m_{\text{phys}} ,
 $$
 
 and the condition is $Z_\psi=1$: the residue is one, by the canonical normalisation of 2.3.
@@ -60,7 +60,7 @@ and the condition is $Z_\psi=1$: the residue is one, by the canonical normalisat
 **The pole condition.** The physical mass is defined as the pole's position:
 
 $$
-\slashed p-m_{1/2}c-\Sigma(p)\big|_{\slashed p=m_{\text{phys}}c}=0 .
+\slashed p-m_{1/2}-\Sigma(p)\big|_{\slashed p=m_{\text{phys}}}=0 .
 $$
 
 The condition is that $m_{\text{phys}}$ be the observed mass.

@@ -47,7 +47,7 @@ $$
 \left(a_{\mathrm{fop},\vec p}\exp(-i\theta_{\mathrm{pwp}})+{b_{\mathrm{fop},\vec p}}^\dagger \exp(+i\theta_{\mathrm{pwp}})\right),
 $$
 
-where $A_{\vec p}^{2}=\frac{c}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
+where $A_{\vec p}^{2}=\frac{1}{4\pi E_{\vec p}}$, a length: the mode amplitude is named through its square, because a root of the mode energy is a half power of the base units.
 
 Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
@@ -81,7 +81,7 @@ so $\xi_{\mathrm{fop}}^{(+)}$ is the **annihilation part** and $\xi_{\mathrm{fop
 
 **The frequency split is Lorentz invariant.** The split is defined by the sign of the energy, and the sign of the energy is preserved by orthochronous Lorentz transformations; equivalently, the positive-frequency part continues analytically in the upper half of the complex time plane when the phase is written $\exp(-i\theta_{\mathrm{evo}})$. This is the standard statement that the Wightman function is the boundary value of an analytic function, and the framework's central phase $\exp(-i\theta_{\mathrm{pwp}})$ is the phase in which the statement is made.
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
 ## Real and Complex Scalar Fields
 
@@ -118,7 +118,7 @@ The defining property of a bosonic field is that its commutator is a c-number. F
 
 $$
 \boxed{\;\big[\xi_{\mathrm{fop}}(x),\xi_{\mathrm{fop}}^{\dagger}(y)\big]
-=\int\!\frac{d^3p}{h^{3}\,\frac{c}{4\pi E_{\vec p}}}
+=\int\!\frac{d^3p}{h^{3}\,\frac{1}{4\pi E_{\vec p}}}
 \left(\exp(-ip\cdot(x-y)2\pi)-\exp(+ip\cdot(x-y)2\pi)\right)
 \equiv i\mathcal{P}_{\mathrm{PJ}}(x-y)\;},
 $$
@@ -141,7 +141,7 @@ The field operator's content is exhausted by its correlation functions. The basi
 
 $$
 \boxed{\;W(x-y)=\langle0|\xi_{\mathrm{fop}}(x)\xi_{\mathrm{fop}}^{\dagger}(y)|0\rangle
-=\int\!\frac{d^3p}{h^{3}\,\frac{c}{4\pi E_{\vec p}}}\,\exp(-ip\cdot(x-y)2\pi)\;},
+=\int\!\frac{d^3p}{h^{3}\,\frac{1}{4\pi E_{\vec p}}}\,\exp(-ip\cdot(x-y)2\pi)\;},
 $$
 
 which is precisely the positive-frequency part of the commutator function and is annihilated by the Klein–Gordon operator in each variable,

@@ -18,9 +18,9 @@ The findings are stated in advance.
 3. Its angle obeys the closed form of the companion, to $5.6\times10^{-14}$. For $\vec u=0.6\vec e_x$ and $\vec v=0.6\vec e_y$ the angle is exactly $2\arctan(1/9)$, and the matrix is the rational rotation of the $9$–$40$–$41$ triangle.
 4. The gyrogroup laws hold exactly. Gyrocommutativity $\vec u\oplus\vec v=\operatorname{gyr}[\vec u,\vec v](\vec v\oplus\vec u)$ to $1.1\times10^{-16}$; the two loop properties to $1.2\times10^{-14}$; the inverse law $\operatorname{gyr}[\vec v,\vec u]=\operatorname{gyr}[\vec u,\vec v]^{-1}$ to $2.1\times10^{-15}$.
 5. The defect vanishes along the axis. A third velocity parallel to $\vec u\times\vec v$ is untouched by the gyration, and there the two groupings agree exactly.
-6. The angle is frame-dependent and therefore relational. The pair $(0.6\vec e_x,0.6\vec e_y)$ reads $12.680383^\circ$; after a boost of rapidity $0.8$ along $\vec e_x$ the transported pair reads $16.018431^\circ$.
+6. The angle is frame-dependent and therefore relational. The pair $(0.6\vec e_x,0.6\vec e_y)$ reads $12.680383^\cir$; after a boost of rapidity $0.8$ along $\vec e_x$ the transported pair reads $16.018431^\cir$.
 
-The notation is that of the companions. The element $\tilde U_{\vec u}$ is the boost rotor of rapidity $\theta_1=\operatorname{artanh}\lvert\vec u\rvert$ along $\vec u$; the gyration rotor $\tilde U_{\mathrm gyr}$ is real and of unit norm. The congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$; the trace of the $2\times2$ image is $2\,\mathrm{Sc}$; the state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}$ real and radius below one. The Wigner angle is written $\theta_{\mathrm{wgn}}$ here and $\Omega$ in the companion on the shared group. Velocities are in units of $c$.
+The notation is that of the companions. The element $\tilde U_{\vec u}$ is the boost rotor of rapidity $\theta_1=\operatorname{artanh}\lvert\vec u\rvert$ along $\vec u$; the gyration rotor $\tilde U_{\mathrm gyr}$ is real and of unit norm. The congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$; the trace of the $2\times2$ image is $2\,\mathrm{S}$; the state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$ with $\vec s_{\Psi}$ real and radius below one. The Wigner angle is written $\theta_{\mathrm{wgn}}$ here and $\Omega$ in the companion on the shared group. Velocities are.
 
 The one convention that matters is the order of the addition. $\vec u\oplus\vec v$ is the velocity, in the original frame, of a frame that moves at $\vec v$ relative to the frame that moves at $\vec u$. With that reading, two velocities along $\vec e_x$ and $\vec e_y$ of $0.6$ each compose to $(0.6,0.48,0)$, whose modulus is $0.768375$, and the component along $\vec e_y$ is the $0.6$ scaled by $1/\gamma$.
 
@@ -30,7 +30,7 @@ The one convention that matters is the order of the addition. $\vec u\oplus\vec 
 
 Three frame changes can be grouped in two ways, and the two groupings disagree. Write $\vec u\oplus\vec v$ for the composition of two, and consider $\vec u\oplus(\vec v\oplus\vec w)$ and $(\vec u\oplus\vec v)\oplus\vec w$. The first applies $\vec w$ first, then $\vec v$, then $\vec u$; the second applies $\vec w$ last. They are different sequences of frame changes, so there is no reason for one number, and there is none.
 
-**The disagreement is not a numerical accident and it is not a rotation of the result.** For $\vec u=0.6\vec e_x$, $\vec v=0.6\vec e_y$ and $\vec w=0.5\vec e_x$ the two groupings give $(0.792120,0.436773,0)$ and $(0.806452,0.387097,0)$, whose moduli are $0.904558$ and $0.894544$ and whose directions differ by $3.231224^\circ$. For $\vec w=0.3(\vec e_x+\vec e_y+\vec e_z)$ the two differ by $2.849898^\circ$. The two results are not related by any rotation, because a rotation preserves the modulus and the moduli differ.
+**The disagreement is not a numerical accident and it is not a rotation of the result.** For $\vec u=0.6\vec e_x$, $\vec v=0.6\vec e_y$ and $\vec w=0.5\vec e_x$ the two groupings give $(0.792120,0.436773,0)$ and $(0.806452,0.387097,0)$, whose moduli are $0.904558$ and $0.894544$ and whose directions differ by $3.231224^\cir$. For $\vec w=0.3(\vec e_x+\vec e_y+\vec e_z)$ the two differ by $2.849898^\cir$. The two results are not related by any rotation, because a rotation preserves the modulus and the moduli differ.
 
 The defect is in the third argument, and the law states where. Reassociating requires one operation and no approximation: rotate the last velocity by the gyration of the first two, or by its inverse when the reassociation runs the other way. That is the content of the gyroassociative law, and it is exact.
 
@@ -58,9 +58,9 @@ with $\tilde U_{\vec u\oplus\vec v}$ the boost rotor of the composed velocity an
 
 As a matrix it acts on $\mathbb{R}^{3}$ by the congruence of a real pure quaternion.
 $$
-\operatorname{gyr}[\vec u,\vec v]\,\vec h=\operatorname{Vec}\bigl(\tilde U_{\mathrm gyr}\,\vec h\,\tilde U_{\mathrm gyr}^{*}\bigr),
+\operatorname{gyr}[\vec u,\vec v]\,\vec h=\operatorname{Ve}\bigl(\tilde U_{\mathrm gyr}\,\vec h\,\tilde U_{\mathrm gyr}^{*}\bigr),
 $$
-with $\operatorname{Vec}$ the vector part. On a real element the congruence and the adjoint differ by nothing, because $\tilde U_{\mathrm gyr}^{*}=\tilde U_{\mathrm gyr}^{-1}$. That coincidence is the companion's result, and it is why the material and informational readings below can share one matrix.
+with $\operatorname{Ve}$ the vector part. On a real element the congruence and the adjoint differ by nothing, because $\tilde U_{\mathrm gyr}^{*}=\tilde U_{\mathrm gyr}^{-1}$. That coincidence is the companion's result, and it is why the material and informational readings below can share one matrix.
 
 ### The axis and the angle
 
@@ -83,7 +83,7 @@ $$
 \operatorname{gyr}[0.6\vec e_x,0.6\vec e_y]=\frac{1}{41}
 \begin{pmatrix}40 & 9 & 0\\ -9 & 40 & 0\\ 0 & 0 & 41\end{pmatrix},
 $$
-with $\cos\theta_{\mathrm{wgn}}=40/41$ and $\sin\theta_{\mathrm{wgn}}=9/41$, an angle of $12.680383^\circ$.
+with $\cos\theta_{\mathrm{wgn}}=40/41$ and $\sin\theta_{\mathrm{wgn}}=9/41$, an angle of $12.680383^\cir$.
 
 ### The angle as a function of the direction
 
@@ -91,14 +91,14 @@ At fixed speeds the angle depends on the angle between them and on nothing else.
 
 | $\xi_{\mathrm{pot}}$ | $\theta_{\mathrm{wgn}}$ |
 | --- | --- |
-| $0$ | $0.000000^\circ$ |
-| $30^\circ$ | $5.802418^\circ$ |
-| $60^\circ$ | $10.417438^\circ$ |
-| $90^\circ$ | $12.680383^\circ$ |
-| $120^\circ$ | $11.635051^\circ$ |
-| $180^\circ$ | $0.000000^\circ$ |
+| $0$ | $0.000000^\cir$ |
+| $30^\cir$ | $5.802418^\cir$ |
+| $60^\cir$ | $10.417438^\cir$ |
+| $90^\cir$ | $12.680383^\cir$ |
+| $120^\cir$ | $11.635051^\cir$ |
+| $180^\cir$ | $0.000000^\cir$ |
 
-The angle vanishes at both ends and peaks near the right angle. Parallel velocities gyrate by nothing, because the boosts commute; antiparallel ones also gyrate by nothing, because they compose along one axis. For equal speeds the maximum is $12.7589^\circ$, reached at $\xi_{\mathrm{pot}}=96.38^\circ$ and not at $90^\circ$; the asymmetry is small and it is real.
+The angle vanishes at both ends and peaks near the right angle. Parallel velocities gyrate by nothing, because the boosts commute; antiparallel ones also gyrate by nothing, because they compose along one axis. For equal speeds the maximum is $12.7589^\cir$, reached at $\xi_{\mathrm{pot}}=96.38^\cir$ and not at $90^\cir$; the asymmetry is small and it is real.
 
 At small speeds the angle is the area of the parallelogram. For $\lvert\vec u\rvert=\lvert\vec v\rvert=\epsilon$ at a right angle the ratio of $\theta_{\mathrm{wgn}}$ to $\lvert\vec u\times\vec v\rvert/2$ is $1.020479$ at $\epsilon=0.2$, $1.005029$ at $\epsilon=0.1$ and $1.001252$ at $\epsilon=0.05$, so the leading term is the cross product over two and the correction is quadratic. The Wigner angle is the curvature of velocity space seen at first order, and the closed form is the exact statement.
 
@@ -143,7 +143,7 @@ The objection is that the gyration is an artefact of a choice: velocity addition
 
 A second objection is that if the gyration is a channel, then a frame change is partly a channel, which breaks the dichotomy between reversible and irreversible. The answer is that the dichotomy is about whole maps. The product of a non-channel and a channel is not a channel, and the split into factors is the Cartan split, not a decomposition into operations that an observer performs one after the other. The observational content is positive and narrow: of the two factors of a frame change, exactly one is a channel.
 
-A third objection is that the angle is frame-dependent, so nothing about it can be a fact. The answer is that the angle is a function of a pair of frames, and it transforms as such: $12.680383^\circ$ in one frame and $16.018431^\circ$ after a boost of rapidity $0.8$ along $\vec e_x$. A relational quantity is not a defect. The invariants of the group are the norm and the bracket; the angle is not one, and the article claims for it only what a relation can carry.
+A third objection is that the angle is frame-dependent, so nothing about it can be a fact. The answer is that the angle is a function of a pair of frames, and it transforms as such: $12.680383^\cir$ in one frame and $16.018431^\cir$ after a boost of rapidity $0.8$ along $\vec e_x$. A relational quantity is not a defect. The invariants of the group are the norm and the bracket; the angle is not one, and the article claims for it only what a relation can carry.
 
 ## What Is Not Claimed
 
@@ -151,7 +151,7 @@ It does not give a dynamics. The gyration is kinematic. Thomas precession requir
 
 **It does not say that the two readings are two physical effects.** They are one matrix read through two families of observables. A reader who counts them as two results has double-counted.
 
-It does not claim that a frame change is a channel. It claims that one factor of a product of two frame changes is, and that the other is not, with $2\,\mathrm{Sc}$ as the test.
+It does not claim that a frame change is a channel. It claims that one factor of a product of two frame changes is, and that the other is not, with $2\,\mathrm{S}$ as the test.
 
 It does not prove the closed form. The companion proves it; the article verifies it independently at $5.6\times10^{-14}$ and uses it. What the article proves is the reassociation identity and the channel status of the compact factor.
 
@@ -159,7 +159,7 @@ It does not prove the closed form. The companion proves it; the article verifies
 
 Velocity addition is associative only up to a rotation, and the rotation is the gyration. The identity $\vec u\oplus(\vec v\oplus\vec w)=(\vec u\oplus\vec v)\oplus\operatorname{gyr}[\vec u,\vec v]\vec w$ holds to $4.4\times10^{-16}$, the matrix is orthogonal of determinant one about $\pm\vec u\times\vec v$, and it is the same for every third velocity. The law is the Cartan decomposition of the product of two boost rotors, so the defect is a property of the group and not of the formula.
 
-The angle is exact in closed form and rational in the worked case. At $0.6$ and $0.6$ at a right angle it is $2\arctan(1/9)$, and the matrix is the rotation of the $9$–$40$–$41$ triangle. It vanishes for parallel and for antiparallel velocities, peaks at $\xi_{\mathrm{pot}}=96.38^\circ$ for equal speeds, and reduces to $\lvert\vec u\times\vec v\rvert/2$ at leading order in the speeds.
+The angle is exact in closed form and rational in the worked case. At $0.6$ and $0.6$ at a right angle it is $2\arctan(1/9)$, and the matrix is the rotation of the $9$–$40$–$41$ triangle. It vanishes for parallel and for antiparallel velocities, peaks at $\xi_{\mathrm{pot}}=96.38^\cir$ for equal speeds, and reduces to $\lvert\vec u\times\vec v\rvert/2$ at leading order in the speeds.
 
 The gyrogroup laws hold exactly. Gyrocommutativity to $1.1\times10^{-16}$, the two loop properties to $1.2\times10^{-14}$ and $8.8\times10^{-15}$, and the inverse law to $2.1\times10^{-15}$. The gyration is the holonomy of the closed triangle of boosts, so it is a curvature of velocity space and not a bookkeeping convention.
 

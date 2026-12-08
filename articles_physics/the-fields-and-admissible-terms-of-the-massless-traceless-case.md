@@ -123,18 +123,18 @@ $$
 so that $\operatorname{tr}(\partial\Xi)^{2}=\tfrac12(\partial\chi_{a})^{2}+\tfrac14(\partial s)^{2}$: the
 $\chi_{a}$ are canonical and the trace direction is the $s$-axis, not a sixteenth coordinate of equal footing.
 The basis is the Gell-Mann basis of $\mathfrak{su}(4)$ continued one rank up, and its only structure constant
-that enters the potential is the totally symmetric $d_{abc}$, defined by
-$\{t_{a},t_{b}\}=\tfrac13\delta_{ab}\mathbb 1+d_{abc}t_{c}$.
+that enters the potential is the totally symmetric $d_{ab}$, defined by
+$\{t_{a},t_{b}\}=\tfrac13\delta_{ab}\mathbb 1+d_{ab}t_{c}$.
 
 **The four invariants, in components.** Substituting the split into the four monomials the potential uses,
 
 $$
 \operatorname{tr}\Xi^{2}=\tfrac12\chi^{2}+\tfrac14 s^{2},\qquad
-\operatorname{tr}\Xi^{3}=\tfrac14 d_{abc}\chi_{a}\chi_{b}\chi_{c}+\tfrac{3s}{8}\chi^{2}+\tfrac{s^{3}}{16},
+\operatorname{tr}\Xi^{3}=\tfrac14 d_{ab}\chi_{a}\chi_{b}\chi_{c}+\tfrac{3s}{8}\chi^{2}+\tfrac{s^{3}}{16},
 $$
 
 and the quartic, closed,
-$\operatorname{tr}\Xi^{4}=\tfrac18(\chi^{2})^{2}-4\det\Xi_{0}+\tfrac{s}{4}d_{abc}\chi_{a}\chi_{b}\chi_{c} +\tfrac{3s^{2}}{16}\chi^{2}+\tfrac{s^{4}}{64}$
+$\operatorname{tr}\Xi^{4}=\tfrac18(\chi^{2})^{2}-4\det\Xi_{0}+\tfrac{s}{4}d_{ab}\chi_{a}\chi_{b}\chi_{c} +\tfrac{3s^{2}}{16}\chi^{2}+\tfrac{s^{4}}{64}$
 — whose four pieces are, in order, the adjoint's
 self-interaction, its determinant, the mixing, and the trace's own. The systematic way to write it is the *shift*
 of the traceless part, $\Xi=\Xi_{0}+\tfrac{s}{4}\mathbb 1$ with $\operatorname{tr}\Xi_{0}=0$:
@@ -149,7 +149,7 @@ $$
 $$
 
 Three consequences are read off immediately and all three are used later in the category. The trace–adjoint
-mixing is **cubic** in the fields and is governed by $\operatorname{tr}\Xi_{0}^{3}\propto d_{abc}$, so at
+mixing is **cubic** in the fields and is governed by $\operatorname{tr}\Xi_{0}^{3}\propto d_{ab}$, so at
 $\Xi_{0}=0$ there is no mixing and the quadratic form is block diagonal. The trace's quartic self-coupling is
 $\tfrac{1}{64}s^{4}$ from row $6$ alone, so the trace's potential does not vanish when the quartics are turned
 off — it always has its row-$5$ mass. And the $\lambda_{3},\lambda_{4}$ rows, which are

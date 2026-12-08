@@ -5,7 +5,7 @@
 
 **Claim.** The Klein–Gordon operator has no first-order scalar square root because its symbol is a rank-four quadric while a product of two linear forms has rank at most two, and a constant complex vector coefficient restores a factorization only at the price of non-central factors that shift the cone, supply the mass, and remove one direction of propagation.
 
-**Symbols:** $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ the wave-number element with $2\pi\nu_t^{\prime}=\omega/c$; $\langle\cdot\rangle_\natural$ the quaternion norm; $\ell_1,\ell_2$ linear forms; $\vec F=-E-iH$ the constant complex vector coefficient with real vectors $E$ and $H$; $(\cdot,\cdot)$ the Euclidean inner product; $\nu_m=mc$; $r_t^{\prime}=ct^{\prime}$; $\theta_{\mathrm{pwp}}$ the plane-wave phase.
+**Symbols:** $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ the wave-number element with $2\pi\nu_t^{\prime}=\omega$; $\langle\cdot\rangle_\natural$ the quaternion norm; $\ell_1,\ell_2$ linear forms; $\vec F=-E-iH$ the constant complex vector coefficient with real vectors $E$ and $H$; $(\cdot,\cdot)$ the Euclidean inner product; $\nu_m=m$; $r_t^{\prime}=t^{\prime}$; $\theta_{\mathrm{pwp}}$ the plane-wave phase.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ The symbol of $\Box_\Phi-4\pi^2\nu_m^2$ is $-\langle\tilde\Upsilon_\Phi\rangle_\
 
 The counting argument: a product of two linear forms $\ell_1\ell_2$ has symmetrized matrix $(\ell_1\ell_2^T+\ell_2\ell_1^T)/2$ of rank at most two, while the Klein–Gordon form has matrix $\operatorname{diag}(1,-1,-1,-1)$ of rank four, so the two ranks differ by two and no product of two linear forms reaches four. This is the parent's anticommutation argument and not a rival: the parent shows $B=-A$ and $A\vec e_\imath+\vec e_\imath A=0$ for all three units force $A=0$, and then the constant term $AB=-A^2$ cannot equal $-\nu_m^2$.
 
-The zero set says what a factorization would have to look like: the hyperboloid has two sheets, and the two sheets are the two frequency branches $\omega=\pm c\sqrt{4\pi^2\nu_\Phi^2+4\pi^2\nu_m^2}$, so a factorization would have to split the quadric into two linear factors each vanishing on one sheet. What the obstruction is not: it is not an obstruction to a first-order system, since the conjugate pair writes the equation as a first-order system in the field and its rate of change, and that always exists; nor is it an obstruction to a first-order root on a carrier, since the operator does have a first-order spinor square root acting on a Peirce carrier.
+The zero set says what a factorization would have to look like: the hyperboloid has two sheets, and the two sheets are the two frequency branches $\omega=\pm \sqrt{4\pi^2\nu_\Phi^2+4\pi^2\nu_m^2}$, so a factorization would have to split the quadric into two linear factors each vanishing on one sheet. What the obstruction is not: it is not an obstruction to a first-order system, since the conjugate pair writes the equation as a first-order system in the field and its rate of change, and that always exists; nor is it an obstruction to a first-order root on a carrier, since the operator does have a first-order spinor square root acting on a Peirce carrier.
 
 ### 2. The vector coefficient does factor, and the product is scalar
 

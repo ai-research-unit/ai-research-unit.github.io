@@ -213,7 +213,7 @@ decide.
 **The amplitude, at fixed direction.** Along the ray the potential is $\phi^{4}f(\mathsf U_{\mathrm{dir}})$, whose derivative is
 $4\phi^{3}f$; so the amplitude is stationary at $\phi=0$ or where $f$ vanishes. Combining the two statements:
 the equation's constant solutions are $\Xi=0$ everywhere in the interior, and the flat manifolds
-$\{c\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$ on the edges.
+$\{\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$ on the edges.
 
 **The orbit directions are flat at every configuration.** Because $V(U\Xi U^{\dagger})=V(\Xi)$, the potential is
 constant along the curve $\Xi(\epsilon)=e^{\epsilon t}\Xi e^{-\epsilon t}$ for any generator $t$. So its first

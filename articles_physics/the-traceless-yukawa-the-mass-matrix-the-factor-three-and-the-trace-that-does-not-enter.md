@@ -182,7 +182,7 @@ The first is independent of $\tau$; the second is not. They agree at $\tau=0$ an
 
 ## The Ratio Under the Symmetries
 
-**Under the trace shift it is invariant, and this is the definition.** $\Xi\to\Xi+c\mathbb 1$ leaves $\Xi_{0}$ fixed, so it leaves the mass matrix fixed and the ratio fixed. A reader who wants a one-line proof of the case's central claim can take this one: the ratio cannot depend on $t$ because the mass matrix does not.
+**Under the trace shift it is invariant, and this is the definition.** $\Xi\to\Xi+\mathbb 1$ leaves $\Xi_{0}$ fixed, so it leaves the mass matrix fixed and the ratio fixed. A reader who wants a one-line proof of the case's central claim can take this one: the ratio cannot depend on $t$ because the mass matrix does not.
 
 **Under the chiral rotation the sign flips.** $\xi_{\ell}\to e^{i\alpha\gamma_{5}}\xi_{\ell}$ flips the lepton entry's sign and leaves the three quark entries' signs alone, because only the lepton field is rotated. So $-3\mapsto+3$ and the physical ratio is unchanged. The symmetry is what makes "signed" and "physical" two names for one number.
 

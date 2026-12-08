@@ -31,7 +31,7 @@ $$
 
 | Species | Mass piece | Coupling |
 |---|---|---|
-| $u,c,t$ | $-m_u\bar uu-m_c\bar cc-m_t\bar tt$ | $m_f=y_fv/\sqrt2$ |
+| $u,t$ | $-m_u\bar uu-m_c\bar cc-m_t\bar tt$ | $m_f=y_fv/\sqrt2$ |
 | $d,s,b$ | the same for the down type | the same |
 | $e,\mu,\tau$ | the same for the charged leptons | the same |
 
@@ -113,7 +113,7 @@ The exclusion is therefore a statement about the unbroken theory and about the m
 | $y_f$ | The corresponding Yukawa eigenvalue |
 | $M_f=vY_f/\sqrt2$ | The mass matrix before diagonalisation |
 | $\bar\nu^c_L\nu_L$ | The Majorana mass bilinear, dimension three |
-| $\frac{c}{\Lambda}(LH)^2$ | The Weinberg operator, dimension five before suppression |
+| $\frac{1}{\Lambda}(LH)^2$ | The Weinberg operator, dimension five before suppression |
 | $\Lambda$ | The scale of the new physics, absent from the minimal model |
 
 ## Further Reading

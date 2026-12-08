@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The Dirac equation describes particles and antiparticles on the same footing, and its solutions mix the two. The Foldy–Wouthuysen (FW) transformation, introduced by Leslie Foldy and Siegfried Wouthuysen in 1950, is the $*$-unitary transformation that separates them. It diagonalises the Dirac Hamiltonian: one part of the field becomes the positive-frequency (particle) sector and the other the negative-frequency (antiparticle) sector. In doing so it produces the systematic expansion of the relativistic Hamiltonian in powers of $1/c$ whose leading terms are the Schrödinger and Pauli Hamiltonians. The non-relativistic reductions of this corpus are built on it, and the companion articles on the electron and on the hydrogen atom presuppose it.
+The Dirac equation describes particles and antiparticles on the same footing, and its solutions mix the two. The Foldy–Wouthuysen (FW) transformation, introduced by Leslie Foldy and Siegfried Wouthuysen in 1950, is the $*$-unitary transformation that separates them. It diagonalises the Dirac Hamiltonian: one part of the field becomes the positive-frequency (particle) sector and the other the negative-frequency (antiparticle) sector. In doing so it produces the systematic expansion of the relativistic Hamiltonian in powers of $1$ whose leading terms are the Schrödinger and Pauli Hamiltonians. The non-relativistic reductions of this corpus are built on it, and the companion articles on the electron and on the hydrogen atom presuppose it.
 
 The transformation is worth a biquaternion article for a structural reason. The biquaternionic Dirac equation is a **pair**: the mass couples $\tilde{Ξ}_{L}$ to $\tilde{Ξ}_{R}$, and the two parts are the two components that the subscripts name, under the reading fixed in *Special Element Conventions*, §*The Chirality Convention*. The FW transformation, by contrast, separates **positive from negative frequency**, and the two pieces into which it splits the field are not the two components of the pair. The article therefore keeps two splits apart. The **subscript split** is the one the mass exchanges, and in it the biquaternion pair is written. The **frame split** is the one fixed by the right multiplication of the field by $i\vec e_x$, in which the FW transformation works and the mass term is a multiple of that multiplication. Conflating the two is the standard way to misread either, and making the distinction explicit is the biquaternion content of the transformation.
 
@@ -71,11 +71,11 @@ both gradients acting from the left, with no right multiplication and no conjuga
 
 The FW transformation is best stated for the Hamiltonian form of the Dirac equation. The pair, read on the Dirac module $\mathcal{S}_{\mathrm{rep}}=\mathbb B$, is the equation of motion
 
-$$i\,\frac{1}{2\pi}\,c\frac{\partial  F}{\partial  r'_t}=HF,
+$$i\,\frac{1}{2\pi}\frac{\partial  F}{\partial  r'_t}=HF,
 \qquad
-HF=\beta mc^2F+OF+ϙA_0F,
+HF=\beta mF+OF+ϙA_0F,
 \qquad
-OF=c\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath} F\vec e_z=c\,(\vec\pi F)\vec e_z .
+OF=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath} F\vec e_z=\,(\vec\pi F)\vec e_z .
 $$
 
 The mass term is the grading itself multiplied by the mass, and the kinetic term is the pure part of the covariant gradient followed by the chirality's own right multiplication; that last factor is what makes $O$ carry the opposite sign on the two components of the pair, which is the sign the pair gives them. The relations used below are five:
@@ -92,12 +92,12 @@ O=O^{\dagger},
 \beta=\beta^{\dagger},
 $$
 
-so that $O$ is odd, $ϙA_0$ is even, and $H$ is Hermitian. At zero potential $H^2=m^2c^4+O^2$, and the free $O^2=c^2\vec p^2$, so the eigenvalues are $\pm\sqrt{m^2c^4+c^2\vec p^2}$, which is the mass shell of the pair. With a field $O^2/c^2=\vec\pi^2-i\,\frac{1}{2\pi}\,ϙ\,\vec B$, so the two branches are split by the Zeeman term, computed below. The square is scalar because $\beta$ anticommutes with $O$ and because the pure units multiply as $\vec e_j\vec e_{\imath}=-\delta_{j\imath}e_t+\epsilon_{j\imath l}\vec e_l$, the antisymmetric part of which cancels between the two orderings of a mixed derivative.
+so that $O$ is odd, $ϙA_0$ is even, and $H$ is Hermitian. At zero potential $H^2=m^{2}+O^2$, and the free $O^2=\vec p^2$, so the eigenvalues are $\pm\sqrt{m^{2}+\vec p^2}$, which is the mass shell of the pair. With a field $O^2=\vec\pi^2-i\,\frac{1}{2\pi}\,ϙ\,\vec B$, so the two branches are split by the Zeeman term, computed below. The square is scalar because $\beta$ anticommutes with $O$ and because the pure units multiply as $\vec e_j\vec e_{\imath}=-\delta_{j\imath}e_t+\epsilon_{j\imath l}\vec e_l$, the antisymmetric part of which cancels between the two orderings of a mixed derivative.
 
 The Hamiltonian splits into an **even** part and an **odd** part,
 
 $$
-H=\beta mc^2+\underbrace{c\,(\vec\pi F)\vec e_z}_{\textstyle O}+\underbrace{ϙA_0}_{\textstyle\mathcal{E}},
+H=\beta m+\underbrace{\,(\vec\pi F)\vec e_z}_{\textstyle O}+\underbrace{ϙA_0}_{\textstyle\mathcal{E}},
 $$
 
 where even and odd are defined by conjugation with the mass grading,
@@ -119,10 +119,10 @@ Nor is the frame grading the subscript. The basis operator is the right multipli
 $$
 O=\beta(\beta O),
 \qquad
-\beta O=c\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}(\cdot)\vec e_y ,
+\beta O=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}(\cdot)\vec e_y ,
 $$
 
-and $\beta O$ is the same two-sided action as $O$, with $\vec e_y$ in place of $\vec e_z$. The Hamiltonian is therefore the mass grading applied to a bracket of two pieces, $H=\beta\bigl(mc^2+\beta O\bigr)$, one even and one odd: the mass is frame-even, and $\beta O$ is frame-odd. Multiplying the even piece by the grading leaves it even; multiplying the odd piece gives back $O$ itself. After the transformation the Hamiltonian is the grading times the energy alone, so the frame-odd piece is gone from it, and that is the algebraic content of the diagonalisation.
+and $\beta O$ is the same two-sided action as $O$, with $\vec e_y$ in place of $\vec e_z$. The Hamiltonian is therefore the mass grading applied to a bracket of two pieces, $H=\beta\bigl(m+\beta O\bigr)$, one even and one odd: the mass is frame-even, and $\beta O$ is frame-odd. Multiplying the even piece by the grading leaves it even; multiplying the odd piece gives back $O$ itself. After the transformation the Hamiltonian is the grading times the energy alone, so the frame-odd piece is gone from it, and that is the algebraic content of the diagonalisation.
 
 ## The Transformation and Its Generator
 
@@ -132,7 +132,7 @@ $$
 H_2=UHU^\dagger-i\,\frac{1}{2\pi}\,U\frac{\partial}{\partial  r'_t}U^\dagger ,
 $$
 
-where the second term vanishes for a time-independent $S$. Since $H=\beta mc^2+O+\mathcal{E}$, the idea is to choose $S$ so that the large commutator $i[S_1,\beta mc^2]$ equals $-O$ at leading order, cancelling the odd part and leaving an even remainder of order $1/c^2$.
+where the second term vanishes for a time-independent $S$. Since $H=\beta m+O+\mathcal{E}$, the idea is to choose $S$ so that the large commutator $i[S_1,\beta m]$ equals $-O$ at leading order, cancelling the odd part and leaving an even remainder of order $1/1$.
 
 Expanding,
 
@@ -140,28 +140,28 @@ $$
 UHU^\dagger=H+i[S,H]+\frac{i^2}{2!}[S,[S,H]]+\cdots ,
 $$
 
-the condition $i[S_1,\beta mc^2]=-O$ is satisfied by
+the condition $i[S_1,\beta m]=-O$ is satisfied by
 
 $$
 \boxed{\;
-S_1=-\frac{i}{2\,m\,c^{2}}\,\beta O,
+S_1=-\frac{i}{2\,m}\,\beta O,
 \qquad
-S_1F=\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath} F\vec e_y
+S_1F=\frac{1}{2\,m}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath} F\vec e_y
 \;}
 $$
 
 because $-i$ times the $i$ of $\beta$ is $+1$:
 
 $$
--\frac{i}{2\,m\,c^{2}}\,\beta\bigl(c\vec\pi F\vec e_z\bigr)
-=-\frac{i\cdot i}{2mc}\,\vec\pi F\vec e_y
-=\frac{1}{2\,m\,c}\,\vec\pi F\vec e_y .
+-\frac{i}{2\,m}\,\beta\bigl(\vec\pi F\vec e_z\bigr)
+=-\frac{i\cdot i}{2m}\,\vec\pi F\vec e_y
+=\frac{1}{2\,m}\,\vec\pi F\vec e_y .
 $$
 
-Indeed $[S_1,\beta]=\frac{i}{mc^2}O$, because the right multiplication by $\vec e_y$ gives $[\vec e_{\imath}(\cdot)\vec e_y,\beta]=2i\vec e_{\imath}(\cdot)\vec e_z$ term by term, whence $i[S_1,\beta mc^2]=-O$. The remaining term is evaluated with the same anticommutation:
+Indeed $[S_1,\beta]=\frac{i}{m}O$, because the right multiplication by $\vec e_y$ gives $[\vec e_{\imath}(\cdot)\vec e_y,\beta]=2i\vec e_{\imath}(\cdot)\vec e_z$ term by term, whence $i[S_1,\beta m]=-O$. The remaining term is evaluated with the same anticommutation:
 
 $$
-i[S_1,O]=\frac{\beta O^2}{mc^2},
+i[S_1,O]=\frac{\beta O^2}{m},
 $$
 
 because $[\beta O,O]=2\beta O^2$ when $O$ is odd.
@@ -169,58 +169,58 @@ because $[\beta O,O]=2\beta O^2$ when $O$ is odd.
 The second-order term of the expansion is of the same magnitude and supplies the factor $\frac12$. At this order $[S_1,H]=iO+\cdots$, whence
 
 $$
--\frac{1}{2}[S_1,[S_1,H]]=-\frac{i}{2}[S_1,O]=-\frac{i}{2}\cdot\Bigl(-\frac{i}{mc^2}\Bigr)\beta O^2
-=\frac{i\cdot i}{2mc^2}\beta O^2
-=-\frac{\beta O^2}{2mc^2},
+-\frac{1}{2}[S_1,[S_1,H]]=-\frac{i}{2}[S_1,O]=-\frac{i}{2}\cdot\Bigl(-\frac{i}{m}\Bigr)\beta O^2
+=\frac{i\cdot i}{2m}\beta O^2
+=-\frac{\beta O^2}{2m},
 $$
 
-using $i\cdot i=-1$ once more. Collecting, the first-order term $+\beta O^2/(mc^2)$ and this one combine to the half, and the transformed Hamiltonian at this order is
+using $i\cdot i=-1$ once more. Collecting, the first-order term $+\beta O^2/(m)$ and this one combine to the half, and the transformed Hamiltonian at this order is
 
 $$
 \boxed{\;
-H_2=\beta mc^2+\mathcal{E}+\frac{\beta O^2}{2mc^2}+O_1+\cdots
+H_2=\beta m+\mathcal{E}+\frac{\beta O^2}{2m}+O_1+\cdots
 \;}
 $$
 
 The odd remainder is fixed by the same commutator, applied to the potential rather than to the mass:
 
 $$
-O_1=i[S_1,\mathcal{E}]=\frac{\beta}{2mc^2}\,[O,\mathcal{E}],
+O_1=i[S_1,\mathcal{E}]=\frac{\beta}{2m}\,[O,\mathcal{E}],
 $$
 
-which is odd, since $[O,\mathcal{E}]$ is odd and $\beta$ is even, and of relative order $v^2/c^2$ compared with $O$. It is removed by the second generator
+which is odd, since $[O,\mathcal{E}]$ is odd and $\beta$ is even, and of relative order $v^2/1$ compared with $O$. It is removed by the second generator
 
 $$
-S_2=-\frac{i}{2\,m\,c^{2}}\beta O_1 ,
+S_2=-\frac{i}{2\,m}\beta O_1 ,
 $$
 
-odd like $S_1$, and by the same computation as for $S_1$, with $O_1$ in place of $O$, it gives $i[S_2,\beta mc^2]=-O_1$. Every generator is odd under the grading for the same reason: it enters the transformed Hamiltonian only through the commutator with $\beta mc^2$, and only an odd generator produces an odd term there. The price of the second step is a new odd remainder $O_2$, smaller by two powers of $v/c$, which the next generator removes in turn. Explicitly, $[O,\mathcal{E}]F=i\,\frac{1}{2\pi}\,c\,ϙ\,\vec E\,F\,\vec e_{z}$ and
+odd like $S_1$, and by the same computation as for $S_1$, with $O_1$ in place of $O$, it gives $i[S_2,\beta m]=-O_1$. Every generator is odd under the grading for the same reason: it enters the transformed Hamiltonian only through the commutator with $\beta m$, and only an odd generator produces an odd term there. The price of the second step is a new odd remainder $O_2$, smaller by two powers of $v$, which the next generator removes in turn. Explicitly, $[O,\mathcal{E}]F=i\,\frac{1}{2\pi}\,ϙ\,\vec E\,F\,\vec e_{z}$ and
 
 $$
-S_2F=\frac{ϙ}{8\pi \,c^{3}\,m^{2}}\,(\vec EF)\vec e_z ,
+S_2F=\frac{ϙ}{8\pi  ^{3}\,m^{2}}\,(\vec EF)\vec e_z ,
 $$
 
-odd, as every generator is. For the free particle $O=c\vec p$, $\mathcal{E}=0$, so $O_1=0$ and $O^2=c^2\vec p^2$; then $O^2/(2mc^2)=\vec p^2/(2m)$ and
+odd, as every generator is. For the free particle $O=\vec p$, $\mathcal{E}=0$, so $O_1=0$ and $O^2=\vec p^2$; then $O^2/(2m)=\vec p^2/(2m)$ and
 
 $$
-H_2=\beta\Bigl(mc^2+\frac{\vec p^{2}}{2\,m}-\frac{\vec p^4}{8m^3c^2}+\cdots\Bigr),
+H_2=\beta\Bigl(m+\frac{\vec p^{2}}{2\,m}-\frac{\vec p^4}{8m^{2}}+\cdots\Bigr),
 $$
 
-whose first two terms are the free-particle Schrödinger Hamiltonian on the $+1$ part of the mass grading and its negative on the $-1$ part, and whose $\vec p^4$ term is the first relativistic correction to the kinetic energy. The expansion is in powers of $(\vec p/mc)^2$, i.e. in $v^2/c^2$; the residual odd terms are smaller by two powers of $v/c$.
+whose first two terms are the free-particle Schrödinger Hamiltonian on the $+1$ part of the mass grading and its negative on the $-1$ part, and whose $\vec p^4$ term is the first relativistic correction to the kinetic energy. The expansion is in powers of $(\vec p/m)^2$, i.e. in $v^2/1$; the residual odd terms are smaller by two powers of $v$.
 
-The generator has a transparent physical meaning in the algebra. The operator $\beta O$ is the piece of the Hamiltonian that exchanges the $+1$ and $-1$ parts of the mass grading. The generator $S_1=-\frac{i}{2\,m\,c^{2}}\beta O$ is proportional to it, and it anticommutes with $\beta$: the generator is frame-odd, and the transformation it generates does not leave the grading fixed. It is the rotation whose angle measures how much mixing of the two frequency parts the kinetic term produces. For a slowly moving particle the angle is small and the transformation is close to the identity; in the ultra-relativistic regime the expansion breaks down, which is the signal that the non-relativistic separation is no longer meaningful.
+The generator has a transparent physical meaning in the algebra. The operator $\beta O$ is the piece of the Hamiltonian that exchanges the $+1$ and $-1$ parts of the mass grading. The generator $S_1=-\frac{i}{2\,m}\beta O$ is proportional to it, and it anticommutes with $\beta$: the generator is frame-odd, and the transformation it generates does not leave the grading fixed. It is the rotation whose angle measures how much mixing of the two frequency parts the kinetic term produces. For a slowly moving particle the angle is small and the transformation is close to the identity; in the ultra-relativistic regime the expansion breaks down, which is the signal that the non-relativistic separation is no longer meaningful.
 
 It is worth recording why one generator is not enough. With $U=e^{iS_1}$ taken exactly, the odd remainder $O_1$ survives: the leading generator removes the leading odd term and nothing more. The generator is a series, $S=S_1+S_2+\cdots$, and each term removes one order. The free particle is the exception, and the next section is about it: there the series terminates and a single closed-form exponential does the whole job at once.
 
 ### The Second Transformation and the Iteration
 
-The odd remainder of the first step is $O_1$, of relative order $v^2/c^2$ compared with $O$. The same algorithm applied to it removes it, with the generator displayed above, and leaves a new odd remainder of relative order $v^4/c^4$; call that one $O_2$, and continue. The procedure iterates: at each stage the odd part of the next order is conjugated away by a generator proportional to it, and the new odd residual is two powers of $v/c$ smaller. The resulting expansion of the transformed Hamiltonian is the systematic $1/c$ expansion of the Dirac theory, and its convergence criterion is the physically transparent one,
+The odd remainder of the first step is $O_1$, of relative order $v^2/1$ compared with $O$. The same algorithm applied to it removes it, with the generator displayed above, and leaves a new odd remainder of relative order $v^4/1$; call that one $O_2$, and continue. The procedure iterates: at each stage the odd part of the next order is conjugated away by a generator proportional to it, and the new odd residual is two powers of $v$ smaller. The resulting expansion of the transformed Hamiltonian is the systematic $1$ expansion of the Dirac theory, and its convergence criterion is the physically transparent one,
 
 $$
-\frac{|\vec\pi|}{mc}\ll1 ,
+\frac{|\vec\pi|}{m}\ll1 ,
 $$
 
-i.e. particle momenta small compared with $mc$. The criterion is usually quoted as $v\ll c$, and that is right as a limit and wrong as an equality: the two quantities are not proportional, and $\lvert\vec\pi\rvert=mc$ is $v=c/\sqrt{2}$, not $v\to c$, since $v/c=\lvert\vec\pi\rvert/\sqrt{\vec\pi^{2}+m^{2}c^{2}}$. The radius of the free binomial series is that point and not the whole of $v<c$. When the criterion fails the iteration still exists term by term but no longer converges to a useful separation: the notion of a particle part is momentum-dependent and becomes meaningless in the ultra-relativistic regime.
+i.e. particle momenta small compared with $m$. The criterion is usually quoted as $v\ll 1$, and that is right as a limit and wrong as an equality: the two quantities are not proportional, and $\lvert\vec\pi\rvert=m$ is $v=1/\sqrt{2}$, not $v\to 1$, since $v=\lvert\vec\pi\rvert/\sqrt{\vec\pi^{2}+m^{2}}$. The radius of the free binomial series is that point and not the whole of $v<1$. When the criterion fails the iteration still exists term by term but no longer converges to a useful separation: the notion of a particle part is momentum-dependent and becomes meaningless in the ultra-relativistic regime.
 
 Two features of the iteration are worth keeping in view. First, the transformation is **asymptotic, not exact**, unless the theory is free, or the background has a special symmetry: the series is what the non-relativistic limit means. Second, the even terms are not unique as operators until the ordering of the non-commuting factors is fixed — $\vec E$ and $\vec\pi$ do not commute, so the spin term and the kinetic term do not either, and only the Hermitian, symmetrised combination is physical. The biquaternion framework reads the first feature as the statement that the frame grading is only approximately aligned with the dynamics, and the second as the statement that the kinetic operator multiplies the field on both sides, so it is the field's own non-commutativity that the ordering ambiguity expresses.
 
@@ -235,7 +235,7 @@ A^2=-e_t,
 \qquad
 \beta A=-A\beta,
 \qquad
-\theta=\arctan\frac{|\vec p|}{mc},
+\theta=\arctan\frac{|\vec p|}{m},
 $$
 
 the $*$-unitary
@@ -253,10 +253,10 @@ $$
 while $A$ commutes with $U$ and is unchanged. Writing
 
 $$
-H=\beta mc^2+c|\vec p|\,\beta A=\beta\,(mc^2+c|\vec p|A),
+H=\beta m+|\vec p|\,\beta A=\beta\,(m+|\vec p|A),
 $$
 
-where $c|\vec p|\,\beta A=c\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} p_{\imath}(\cdot)\vec e_z=O$ follows from $p_{\imath}=|\vec p|u_{\imath}$ and $\beta A=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} u_{\imath}(\cdot)\vec e_z$, one has
+where $|\vec p|\,\beta A=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} p_{\imath}(\cdot)\vec e_z=O$ follows from $p_{\imath}=|\vec p|u_{\imath}$ and $\beta A=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} u_{\imath}(\cdot)\vec e_z$, one has
 
 $$
 H=\beta E(\cos\theta+A\sin\theta)=\beta E\exp(A\theta),
@@ -265,11 +265,11 @@ $$
 with
 
 $$
-E=\sqrt{\vec p^2c^2+m^2c^4},
+E=\sqrt{\vec p^{2}+m^{2}},
 \qquad
-\cos\theta=\frac{mc^2}{E},
+\cos\theta=\frac{m}{E},
 \qquad
-\sin\theta=\frac{c|\vec p|}{E},
+\sin\theta=\frac{|\vec p|}{E},
 $$
 
 and $\exp(A\theta)=\cos\theta+A\sin\theta$ because $A^2=-e_t$. Therefore
@@ -283,21 +283,21 @@ UHU^\dagger
 \end{aligned}
 $$
 
-that is, $UHU^\dagger=\beta\sqrt{\vec p^2c^2+m^2c^4}$ exactly. In this language the exact generator is $S=S_1\,\theta/\tan\theta$, since $S_1=-\tfrac{i}{2}A\tan\theta$ and $iS=\tfrac{1}{2}A\theta$; it reduces to $S_1$ as $\theta\to0$; the factor $\theta/\tan\theta\le1$ is the whole of the relativistic correction to the non-relativistic generator. The $+1$ part of $\beta$ is the relativistic energy $+E$, the $-1$ part is $-E$, and the odd part has been removed to all orders. The leading expansion of the closed form reproduces the result of the previous section:
+that is, $UHU^\dagger=\beta\sqrt{\vec p^{2}+m^{2}}$ exactly. In this language the exact generator is $S=S_1\,\theta/\tan\theta$, since $S_1=-\tfrac{i}{2}A\tan\theta$ and $iS=\tfrac{1}{2}A\theta$; it reduces to $S_1$ as $\theta\to0$; the factor $\theta/\tan\theta\le1$ is the whole of the relativistic correction to the non-relativistic generator. The $+1$ part of $\beta$ is the relativistic energy $+E$, the $-1$ part is $-E$, and the odd part has been removed to all orders. The leading expansion of the closed form reproduces the result of the previous section:
 
 $$
-\beta E=\beta\Bigl(mc^2+\frac{\vec p^{2}}{2\,m}-\frac{\vec p^4}{8m^3c^2}+\cdots\Bigr),
+\beta E=\beta\Bigl(m+\frac{\vec p^{2}}{2\,m}-\frac{\vec p^4}{8m^{2}}+\cdots\Bigr),
 $$
 
-the $\vec p^4$ term being the first relativistic correction to the kinetic energy. The closed form was checked numerically: with $\tan\theta=|\vec p|/(mc)$ and $U=\cos(\theta/2)+A\sin(\theta/2)$, the identity $UHU^\dagger=\beta E$ holds to machine precision, at the $10^{-15}$ level for a generic three-momentum and every value of $|\vec p|/(mc)$ tested.
+the $\vec p^4$ term being the first relativistic correction to the kinetic energy. The closed form was checked numerically: with $\tan\theta=|\vec p|/(m)$ and $U=\cos(\theta/2)+A\sin(\theta/2)$, the identity $UHU^\dagger=\beta E$ holds to machine precision, at the $10^{-15}$ level for a generic three-momentum and every value of $|\vec p|/(m)$ tested.
 
-**The exact form is not a differential operator.** That the identity holds exactly is a statement about the algebra, not about locality. The symbol of $\beta\sqrt{\vec p^{2}c^{2}+m^{2}c^{4}}$ is $\sqrt{k^{2}c^{2}+m^{2}c^{4}}$, which is not a polynomial in $k$ at any order, so the operator is of infinite order: written in position space it has a kernel that does not vanish off the diagonal. In one dimension the kernel is elementary,
+**The exact form is not a differential operator.** That the identity holds exactly is a statement about the algebra, not about locality. The symbol of $\beta\sqrt{\vec p^{2}+m^{2}}$ is $\sqrt{k^{2}+m^{2}}$, which is not a polynomial in $k$ at any order, so the operator is of infinite order: written in position space it has a kernel that does not vanish off the diagonal. In one dimension the kernel is elementary,
 
 $$
-\mathcal{K}(x)=\int\!dp\;\sqrt{p^{2}c^{2}+m^{2}c^{4}}\;e^{ipx}=-\dfrac{m\,c^{2}K_{1}(2\pi\nu_m\lvert x\rvert)}{\pi\lvert x\rvert},
+\mathcal{K}(x)=\int\!dp\;\sqrt{p^{2}+m^{2}}\;e^{ipx}=-\dfrac{mK_{1}(2\pi\nu_m\lvert x\rvert)}{\pi\lvert x\rvert},
 $$
 
-non-zero at every $x\neq0$ and decaying only over one radian of the mass phase, $\dfrac{1}{2\pi\nu_m}$. The closed form separates the distributional part with $\frac{1}{\pi}\int_0^{\infty}k\cos(kx)\,dk=-\frac{1}{\pi x^{2}}$, what remains being conditionally convergent, and the integral was checked against it to twenty-five digits at $2\pi\nu_m\lvert x\rvert=0.5,1,2,3$. In three dimensions the kernel is more singular at coincidence rather than less, the difference $\sqrt{p^{2}c^{2}+m^{2}c^{4}}-pc$ falling off only as $\dfrac{m^{2}c^{3}}{2\,p}$, whose angular integral diverges. The transformation therefore trades one property for another: the Dirac Hamiltonian is local and not block-diagonal, its exact Foldy–Wouthuysen image is block-diagonal and not local, and only the truncated polynomial $\beta mc^{2}+\beta\vec p^{2}/(2m)$ is both. Locality belongs to the two ends of the chain, not to the middle. Nothing here contradicts the closed form above; it says what the closed form costs. The mean position operator below is the same non-locality read on the coordinate instead of on the Hamiltonian, since the operator that is blind to the trembling cannot itself be a multiplication by $\vec x$.
+non-zero at every $x\neq0$ and decaying only over one radian of the mass phase, $\dfrac{1}{2\pi\nu_m}$. The closed form separates the distributional part with $\frac{1}{\pi}\int_0^{\infty}k\cos(kx)\,dk=-\frac{1}{\pi x^{2}}$, what remains being conditionally convergent, and the integral was checked against it to twenty-five digits at $2\pi\nu_m\lvert x\rvert=0.5,1,2,3$. In three dimensions the kernel is more singular at coincidence rather than less, the difference $\sqrt{p^{2}+m^{2}}-pc$ falling off only as $\dfrac{m^{2}}{2\,p}$, whose angular integral diverges. The transformation therefore trades one property for another: the Dirac Hamiltonian is local and not block-diagonal, its exact Foldy–Wouthuysen image is block-diagonal and not local, and only the truncated polynomial $\beta m+\beta\vec p^{2}/(2m)$ is both. Locality belongs to the two ends of the chain, not to the middle. Nothing here contradicts the closed form above; it says what the closed form costs. The mean position operator below is the same non-locality read on the coordinate instead of on the Hamiltonian, since the operator that is blind to the trembling cannot itself be a multiplication by $\vec x$.
 
 ## The Mean Position Operator
 
@@ -338,7 +338,7 @@ $$
 \vec q-\vec X=\dfrac{1}{4\pi\nu_m}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}(\cdot)\vec e_y+\cdots .
 $$
 
-The step in the middle is one line: $UHU^\dagger=\beta E$ makes $[H,\vec X]=U^\dagger[\beta E,\vec q]U$, and $[E(\vec p),\vec q]=-\frac{i\,c^{2}\,\vec p}{2\pi E}$ on a function of the momentum alone, so no derivative of the field enters. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+The step in the middle is one line: $UHU^\dagger=\beta E$ makes $[H,\vec X]=U^\dagger[\beta E,\vec q]U$, and $[E(\vec p),\vec q]=-\frac{i ^{2}\,\vec p}{2\pi E}$ on a function of the momentum alone, so no derivative of the field enters. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 In the biquaternion language, the trembling is a rotation of the field between the two frames of the algebra, and the mean position is the coordinate that is blind to it. The companion article *Zitterbewegung in Biquaternionic Form* records the same conclusion from the side of the oscillation; here it appears as a property of the mean position.
 
@@ -348,7 +348,7 @@ The correction $\dfrac{1}{4\pi\nu_m}\vec e_{\imath}(\cdot)\vec e_y$ is itself wo
 
 The transformation can now be located in the two splits of the algebra, and the location is the content of the article.
 
-**The subscript is where the biquaternion pair lives.** The massive biquaternionic Dirac equation is the pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$. The mass term of the Hamiltonian is $mc^2\beta$, and $\beta$ multiplies on the right by the element $\vec e_x$, which anticommutes with the chirality's $\vec e_z$; so $\beta$ reverses the value. The kinetic operator multiplies on the right by $\vec e_z$ and keeps the value. A left multiplication by a pure unit does neither: it commutes with the chirality and therefore preserves the value, and so does a right multiplication by $\vec e_z$. Only a right multiplication by $\vec e_x$ or $\vec e_y$ reverses the value. In this form the mass reverses the value and the kinetic operator keeps it; in the gradient pair of the reference article the same mass is the central coefficient $\nu_m$, which multiplies on the left and keeps the value. It is one coefficient read on the two sides, and the two displays are two forms of one mass, not two masses.
+**The subscript is where the biquaternion pair lives.** The massive biquaternionic Dirac equation is the pair $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$. The mass term of the Hamiltonian is $m\beta$, and $\beta$ multiplies on the right by the element $\vec e_x$, which anticommutes with the chirality's $\vec e_z$; so $\beta$ reverses the value. The kinetic operator multiplies on the right by $\vec e_z$ and keeps the value. A left multiplication by a pure unit does neither: it commutes with the chirality and therefore preserves the value, and so does a right multiplication by $\vec e_z$. Only a right multiplication by $\vec e_x$ or $\vec e_y$ reverses the value. In this form the mass reverses the value and the kinetic operator keeps it; in the gradient pair of the reference article the same mass is the central coefficient $\nu_m$, which multiplies on the left and keeps the value. It is one coefficient read on the two sides, and the two displays are two forms of one mass, not two masses.
 
 **The frame split is where the FW transformation works.** Conjugation by $\beta$ separates the mass from the kinetic term: the mass term commutes with $\beta$, and $O$ anticommutes with it. The fixed $*$-unitary of the frame is $F\mapsto Fw$ with $w=\frac{1}{\sqrt2}(i\vec e_x-i\vec e_z)$; it is its own inverse, $w^2=e_t$, and it conjugates $\beta$ into $\Gamma$ and back. The FW transformation is the momentum-dependent completion of that exchange: it conjugates the field so that the mass, which reverses the value, becomes the term that commutes with the mass grading, while the kinetic term, which keeps the value, becomes the first-order perturbation. Removing the odd part is exactly the statement that the mass is the large term and the mixing is small.
 
@@ -360,9 +360,9 @@ $$
 C=\Gamma A=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} u_{\imath}(\cdot)\vec e_x .
 $$
 
-$C$ is even, and on the $+1$ part of $\beta$ it is $-i\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} u_{\imath}$, so the even part of the chirality reads $i\sin\theta\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} u_{\imath}$ — the helicity, with $\sin\theta=|\vec p|c/E$: the value for a massless field, reduced by that factor for a massive one. The part that anticommutes with $\beta$ is $\Gamma\cos\theta=(mc^2/E)\Gamma$, and that is the term that exchanges the two values, of relative order $m/|\vec p|$ in the ultra-relativistic regime. The FW transformation therefore separates **positive from negative frequency**, the two values of the mass grading, and not $L$ from $R$. In the algebra, the split it diagonalises is the split by $\beta$, the reflection of *The Reflection and the Rotation in Biquaternionic Form*; the subscript is read by $\Gamma$, a different reflection, and no $*$-unitary rotation of the field can diagonalise both at once because $\beta\Gamma=-\Gamma\beta$. The two splits are complementary, and the mass is the object that measures their incompatibility.
+$C$ is even, and on the $+1$ part of $\beta$ it is $-i\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} u_{\imath}$, so the even part of the chirality reads $i\sin\theta\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} u_{\imath}$ — the helicity, with $\sin\theta=|\vec p|/E$: the value for a massless field, reduced by that factor for a massive one. The part that anticommutes with $\beta$ is $\Gamma\cos\theta=(m/E)\Gamma$, and that is the term that exchanges the two values, of relative order $m/|\vec p|$ in the ultra-relativistic regime. The FW transformation therefore separates **positive from negative frequency**, the two values of the mass grading, and not $L$ from $R$. In the algebra, the split it diagonalises is the split by $\beta$, the reflection of *The Reflection and the Rotation in Biquaternionic Form*; the subscript is read by $\Gamma$, a different reflection, and no $*$-unitary rotation of the field can diagonalise both at once because $\beta\Gamma=-\Gamma\beta$. The two splits are complementary, and the mass is the object that measures their incompatibility.
 
-**The generator is frame-odd.** The FW generator $S_1=-\frac{i}{2\,m\,c^{2}}\beta O$ is the kinetic operator preceded by the grading, and it anticommutes with $\beta$. Conjugation by $\beta$ therefore reverses the sign of $S_1$, and the generator does not leave the grading fixed: since $U=\exp(iS_1)$,
+**The generator is frame-odd.** The FW generator $S_1=-\frac{i}{2\,m}\beta O$ is the kinetic operator preceded by the grading, and it anticommutes with $\beta$. Conjugation by $\beta$ therefore reverses the sign of $S_1$, and the generator does not leave the grading fixed: since $U=\exp(iS_1)$,
 
 $$
 U\beta U^{\dagger}=\beta\exp(-2iS_1).
@@ -381,44 +381,44 @@ $$
 and the antisymmetric part contracts with the commutator of the momenta and survives:
 
 $$
-O^2=c^2\bigl(\vec\pi^2-i\,\frac{1}{2\pi}\,ϙ\,\vec B\bigr),
+O^2=\bigl(\vec\pi^2-i\,\frac{1}{2\pi}\,ϙ\,\vec B\bigr),
 \qquad
 [\pi_j,\pi_{\imath}]=i\,\frac{1}{2\pi}\,ϙ\,\epsilon_{j\imath l}\,B_{l},
 \qquad
 \vec B=\sum_l B_l\vec e_l .
 $$
 
-The left multiplication by $i\vec e_l$ commutes with $\beta$, so the spin terms are frame-even, and $\frac{\beta O^2}{2mc^2}$ already contains the Zeeman coupling $-\frac{ϙ}{4\pi \,m}i\vec B$ with the gyromagnetic factor $g=2$. The second transformation, with the generator $S_2$ above, adds the terms of relative order $v^2/c^2$. To this order the effective Hamiltonian on the $+1$ part of the mass grading is the Pauli Hamiltonian
+The left multiplication by $i\vec e_l$ commutes with $\beta$, so the spin terms are frame-even, and $\frac{\beta O^2}{2m}$ already contains the Zeeman coupling $-\frac{ϙ}{4\pi \,m}i\vec B$ with the gyromagnetic factor $g=2$. The second transformation, with the generator $S_2$ above, adds the terms of relative order $v^2/1$. To this order the effective Hamiltonian on the $+1$ part of the mass grading is the Pauli Hamiltonian
 
 $$
 \boxed{\;
 \begin{aligned}
 H_{\mathrm{Pauli}}
 &=\frac{\vec \pi^{2}}{2\,m}+ϙA_0-\frac{ϙ}{4\pi \,m}\,i\vec B\\[2pt]
-&\quad-\frac{ϙ}{8\pi \,m^{2}\,c^{2}}\,i(\vec E\times\vec\pi)
+&\quad-\frac{ϙ}{8\pi \,m^{2}}\,i(\vec E\times\vec\pi)
 +\frac{1}{8\,4\pi^{2}\nu_m^{2}}\vec\nabla_\Phi^2(ϙA_0),
 \end{aligned}
 \;}
 $$
 
-whose terms beyond the leading kinetic and electrostatic ones are the spin–Zeeman term, the spin–orbit coupling and the Darwin term — the coefficient $1/(4m^2c^2)$ of the spin–orbit term already contains the Thomas factor of $\frac12$ — together with the relativistic kinetic correction $-\bigl(\vec\pi^2-i\,\frac{1}{2\pi}\,ϙ\,\vec B\bigr)^2/(8m^3c^2)$, which is the field version of the free term $-\vec p^4/(8m^3c^2)$ displayed above. The square is taken of $O^2/c^2=\vec\pi^2-i\,\frac{1}{2\pi}\,ϙ\,\vec B$ rather than of $\vec\pi^2$, because the two differ by the Zeeman term and it is the operator the transformation actually produces. The companion exercise *Exercise: The Non-Relativistic Limit and the Pauli Equation* derives each in the biquaternion framework; they are quoted here as the standard content of the transformation. For the electrostatic case $\vec E=-\vec\nabla_\Phi A_0$, the Darwin term has the equivalent forms
+whose terms beyond the leading kinetic and electrostatic ones are the spin–Zeeman term, the spin–orbit coupling and the Darwin term — the coefficient $1/(4m^{2})$ of the spin–orbit term already contains the Thomas factor of $\frac12$ — together with the relativistic kinetic correction $-\bigl(\vec\pi^2-i\,\frac{1}{2\pi}\,ϙ\,\vec B\bigr)^2/(8m^{2})$, which is the field version of the free term $-\vec p^4/(8m^{2})$ displayed above. The square is taken of $O^2=\vec\pi^2-i\,\frac{1}{2\pi}\,ϙ\,\vec B$ rather than of $\vec\pi^2$, because the two differ by the Zeeman term and it is the operator the transformation actually produces. The companion exercise *Exercise: The Non-Relativistic Limit and the Pauli Equation* derives each in the biquaternion framework; they are quoted here as the standard content of the transformation. For the electrostatic case $\vec E=-\vec\nabla_\Phi A_0$, the Darwin term has the equivalent forms
 
 $$
 \frac{1}{8\,4\pi^{2}\nu_m^{2}}\vec\nabla_\Phi^2(ϙA_0)=-\frac{ϙ}{8\,4\pi^{2}\nu_m^{2}}\vec\nabla_\Phi\cdot\vec E .
 $$
 
-The point to record is structural: every correction is **even** under the frame grading — each is a scalar or a spin–magnetic coupling, and none exchanges the two frequency parts — which is the statement that the transformation has succeeded in removing the odd part to the stated order. The residual odd terms, suppressed by a further factor of $v^2/c^2$ relative to $O$, are removed by $S_2$.
+The point to record is structural: every correction is **even** under the frame grading — each is a scalar or a spin–magnetic coupling, and none exchanges the two frequency parts — which is the statement that the transformation has succeeded in removing the odd part to the stated order. The residual odd terms, suppressed by a further factor of $v^2/1$ relative to $O$, are removed by $S_2$.
 
-The $-1$ part is the same Hamiltonian with the sign of the mass grading reversed: it is $-E=-mc^2-\vec\pi^2/(2m)+\cdots$, the mirror image of the $+1$ part, separated from it by the mass gap $2mc^2$. Factoring out the rest-energy phase, as the companion article does, gives the antiparticle Hamiltonian: the same kinetic and spin terms, and the opposite charge, so that the potential term is $-ϙA_0$. That sign reversal is charge conjugation, and it is what the two sectors differ by once the rest energy is removed. This is the sense in which the FW transformation separates particles from antiparticles: not by splitting the field into two pieces that never talk, which the fields do not allow, but by diagonalising the Hamiltonian so that the gap is manifest and the mixing is small.
+The $-1$ part is the same Hamiltonian with the sign of the mass grading reversed: it is $-E=-m-\vec\pi^2/(2m)+\cdots$, the mirror image of the $+1$ part, separated from it by the mass gap $2m$. Factoring out the rest-energy phase, as the companion article does, gives the antiparticle Hamiltonian: the same kinetic and spin terms, and the opposite charge, so that the potential term is $-ϙA_0$. That sign reversal is charge conjugation, and it is what the two sectors differ by once the rest energy is removed. This is the sense in which the FW transformation separates particles from antiparticles: not by splitting the field into two pieces that never talk, which the fields do not allow, but by diagonalising the Hamiltonian so that the gap is manifest and the mixing is small.
 
 ## What Is Standard and What the Algebra Adds
 
-The transformation, the generator $S_1$, the leading Hamiltonian $\beta mc^2+\beta O^2/(2mc^2)$, the closed free-particle form $\beta E$, the mean position operator and the Pauli limit are all standard results, transcribed here from the relativistic-quantum-physics literature and cited as such. The biquaternion contribution is not a new formula but a placing:
+The transformation, the generator $S_1$, the leading Hamiltonian $\beta m+\beta O^2/(2m)$, the closed free-particle form $\beta E$, the mean position operator and the Pauli limit are all standard results, transcribed here from the relativistic-quantum-physics literature and cited as such. The biquaternion contribution is not a new formula but a placing:
 
 - The **two splits** are kept distinct. The FW transformation diagonalises the frame grading (large/small, $\beta$); the biquaternion mass pair is the subscript ($L$/$R$, read by $\Gamma$). The two anticommute, so the transformation cannot diagonalise both, and the mass is the obstruction.
 - The **mass term** appears in the transformation as the large, frame-even term whose diagonal form is the non-relativistic gap; under the subscript the same mass is the term that exchanges the $L$ part and the $R$ part. The passage between the two descriptions starts from the fixed $*$-unitary $F\mapsto Fw$, $w=\frac{1}{\sqrt2}(i\vec e_x-i\vec e_z)$, that conjugates $\beta$ into $\Gamma$, and the FW transformation is its momentum-dependent completion.
 - The **residual odd part** is the frame-odd mixing term $O$, and its removal order by order is the statement that positive and negative frequency decouple in the non-relativistic limit.
-- The **exact free form** shows that the separation, for a free field, is exact: $UHU^\dagger=\beta\sqrt{\vec p^2c^2+m^2c^4}$ with $U=\exp\bigl(\frac{\theta}{2}A\bigr)$, $AF=i\vec u_pF\vec e_y$ and $\tan\theta=|\vec p|/(mc)$. The expansion used by the non-relativistic reduction is the expansion of this closed form in $|\vec p|/(mc)$.
+- The **exact free form** shows that the separation, for a free field, is exact: $UHU^\dagger=\beta\sqrt{\vec p^{2}+m^{2}}$ with $U=\exp\bigl(\frac{\theta}{2}A\bigr)$, $AF=i\vec u_pF\vec e_y$ and $\tan\theta=|\vec p|/(m)$. The expansion used by the non-relativistic reduction is the expansion of this closed form in $|\vec p|/(m)$.
 
 The transformation was constructed here with the large term being the mass. If an external potential dominates, the same algorithm is applied with a different even large term, and the generator changes accordingly; the algebra reads this as a different choice of frame. The choice of frame is the physical input, and the rest is the rotation that aligns the odd part with it.
 
@@ -427,23 +427,23 @@ The transformation was constructed here with the large term being the mass. If a
 The Foldy–Wouthuysen transformation is the $*$-unitary $U=\exp(iS)$ that diagonalises the Dirac Hamiltonian in the frame grading, separating the positive- and negative-frequency parts. With
 
 $$
-H=\beta mc^2+O+\mathcal{E},
+H=\beta m+O+\mathcal{E},
 \qquad
-OF=c\,(\vec\pi F)\vec e_z,
+OF=\,(\vec\pi F)\vec e_z,
 $$
 
 and $O$ odd under conjugation by the mass grading $\beta F=iF\vec e_x$, the leading generator is
 
 $$
-S_1=-\frac{i}{2\,m\,c^{2}}\beta O,
+S_1=-\frac{i}{2\,m}\beta O,
 \qquad
-S_1F=\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath} F\vec e_y,
+S_1F=\frac{1}{2\,m}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath} F\vec e_y,
 $$
 
-and the transformed Hamiltonian through order $v^2/c^2$ is
+and the transformed Hamiltonian through order $v^2/1$ is
 
 $$
-H_2=\beta mc^2+\mathcal{E}+\frac{\beta O^2}{2mc^2};
+H_2=\beta m+\mathcal{E}+\frac{\beta O^2}{2m};
 $$
 
 in the free case $\mathcal{E}=0$ this is the Schrödinger Hamiltonian on the $+1$ part and its negative on the $-1$ part. For the free particle the transformation is exact:
@@ -453,11 +453,11 @@ U=\cos\frac{\theta}{2}+A\sin\frac{\theta}{2},
 \qquad
 AF=i\vec u_pF\vec e_y,
 \qquad
-\tan\theta=\frac{|\vec p|}{mc},
+\tan\theta=\frac{|\vec p|}{m},
 $$
 
 $$
-\boxed{\;UHU^\dagger=\beta\sqrt{\vec p^2c^2+m^2c^4}\;},
+\boxed{\;UHU^\dagger=\beta\sqrt{\vec p^{2}+m^{2}}\;},
 $$
 
 checked to machine precision by direct computation. The mean position is the operator whose image in the transformed frame is multiplication by the coordinate,
@@ -485,16 +485,16 @@ The biquaternion interpretation turns on two splits that must not be conflated. 
 | $\beta F=iF\vec e_x$ | Mass grading, the right multiplication by $i\vec e_x$; $\beta^2=e_t$ |
 | $\Gamma F=-iF\vec e_z=iF\omega$ | Chirality, the right multiplication by $-i\vec e_z$; $\omega=-\vec e_z$ is the pseudoscalar, $\omega^2=-e_t$ |
 | $\beta\Gamma=-\Gamma\beta$ | The two involutions anticommute; no $*$-unitary diagonalises both |
-| $OF=c(\vec\pi F)\vec e_z$ | Odd (frame-anticommuting) kinetic operator; $O=O^\dagger$ |
+| $OF=(\vec\pi F)\vec e_z$ | Odd (frame-anticommuting) kinetic operator; $O=O^\dagger$ |
 | $\mathcal{E}=ϙA_0$ | Even part; left multiplication by the scalar $ϙA_0$ |
-| $H = \beta mc^2 + O + \mathcal{E}$ | Dirac Hamiltonian, odd/even split |
+| $H = \beta m + O + \mathcal{E}$ | Dirac Hamiltonian, odd/even split |
 | $U = \exp(iS)$ | Foldy–Wouthuysen $*$-unitary |
-| $S_1=-\frac{i}{2\,m\,c^{2}}\beta O$ | Leading FW generator; its action is $\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath} F\vec e_y$ |
+| $S_1=-\frac{i}{2\,m}\beta O$ | Leading FW generator; its action is $\frac{1}{2\,m}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath} F\vec e_y$ |
 | $O_1 = i[S_1,\mathcal{E}]$ | Odd remainder after the first step |
-| $S_2 = -\frac{i}{2\,m\,c^{2}}\beta O_1$ | Second generator; odd, like every generator |
+| $S_2 = -\frac{i}{2\,m}\beta O_1$ | Second generator; odd, like every generator |
 | $H_2 = UHU^\dagger -i\,\frac{1}{2\pi}\,U\partial/\partial r'_t\,U^\dagger$ | Transformed Hamiltonian |
 | $AF=i\vec u_pF\vec e_y$ | Free-particle involution, $A^2=-e_t$, $\beta A=-A\beta$ |
-| $\theta = \arctan(|\vec p|/(mc))$ | Free-particle FW angle |
+| $\theta = \arctan(|\vec p|/(m))$ | Free-particle FW angle |
 | $\vec q = \sum_{\imath\in\{x,y,z\}} Q_{\imath}\vec e_{\imath}$ | Material position |
 | $X_{\imath} F = Q_{\imath} F-\dfrac{1}{4\pi\nu_m}\vec e_{\imath} F\vec e_y+\cdots$ | Mean (Foldy–Wouthuysen) position, $k$-th component |
 | $w=\frac{1}{\sqrt2}(i\vec e_x-i\vec e_z)$ | Fixed $*$-unitary of the frame, the right multiplication $F\mapsto Fw$; $w^2=e_t$, and $w\beta w=\Gamma$ |
@@ -506,6 +506,6 @@ The biquaternion interpretation turns on two splits that must not be conflated. 
 - J. J. Sakurai, *Advanced Quantum Mechanics* (Addison-Wesley, 1967), for the Pauli limit and the spin–orbit and Darwin terms.
 - C. Itzykson and J.-B. Zuber, *Quantum Field Theory* (McGraw-Hill, 1980), for the Dirac Hamiltonian, the Dirac algebra and the Foldy–Wouthuysen reduction.
 - L. L. Foldy, "The electromagnetic properties of Dirac particles," *Physical Review* **87** (1952) 688–693, for the mean position and its electromagnetic couplings.
-- M. E. Rose, *Relativistic Electron Theory* (Wiley, 1961), for the systematic $1/c$ expansion.
+- M. E. Rose, *Relativistic Electron Theory* (Wiley, 1961), for the systematic $1$ expansion.
 - W. Greiner, *Relativistic Quantum Mechanics: Wave Equations* (Springer, 1990), for the detailed treatment of the Foldy–Wouthuysen transformation and its applications.
 - P. Strange, *Relativistic Quantum Mechanics* (Cambridge, 1998), for the transformation in the presence of external fields.

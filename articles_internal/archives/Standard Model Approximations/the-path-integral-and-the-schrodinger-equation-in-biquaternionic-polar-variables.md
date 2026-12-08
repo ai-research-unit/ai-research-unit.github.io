@@ -20,7 +20,7 @@ Conventions. The chart is $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U
 The action is one identity away from the chart's form. Substituting $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}e_t$ into the element action and using $\mathrm{Sc}(i \frac{1}{2\pi}\tilde\Xi^{*}\dot{\tilde\Xi})=-\frac{1}{2\pi} \varrho^{2}\dot\theta_{\mathrm{pha}}$ and $\mathrm{Sc}((\partial_{\imath}\tilde\Xi)^{*}\partial_{\imath}\tilde\Xi)=(\partial_{\imath} \varrho)^{2}+\varrho^{2}(\partial_{\imath}\theta_{\mathrm{pha}})^{2}$ gives
 
 $$
-\boxed{\;S=\int dt'\,d^{3}x\;\Bigl[-\frac{1}{2\pi}\,\varrho^{2}\,\dot\theta_{\mathrm{pha}}-\frac{c}{8\pi^{2}\nu_m}\Bigl((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}(\vec\nabla_\Phi\theta_{\mathrm{pha}})^{2}\Bigr)-V\,\varrho^{2}\Bigr],\;}
+\boxed{\;S=\int dt'\,d^{3}x\;\Bigl[-\frac{1}{2\pi}\,\varrho^{2}\,\dot\theta_{\mathrm{pha}}-\frac{1}{8\pi^{2}\nu_m}\Bigl((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}(\vec\nabla_\Phi\theta_{\mathrm{pha}})^{2}\Bigr)-V\,\varrho^{2}\Bigr],\;}
 $$
 
 which is the polar variational companion's central-field action and is not a new object. Both halves of the identity were checked on analytic fields at four points: the temporal one to a relative $1.4\times10^{-16}$ and the spatial one to $2.1\times10^{-16}$. There is no approximation in either, because each is the real part of a product of two complex numbers.
@@ -48,8 +48,8 @@ What the cancellation does not buy. The product over sites is still an infinite 
 The exponent is linear in the angle's rate and quadratic in its gradient, so the angle's integral is a Gaussian with a source. Integrating $-\frac{1}{2\pi}\int n\dot\theta$ by parts turns it into $+\frac{1}{2\pi}\int\theta\,\dot n$, and the angle then appears quadratically through $(\vec\nabla_\Phi\theta)^{2}$ and linearly through $\dot n$. The integral over the angle is therefore a Gaussian whose source is the density's rate:
 
 $$
-\int\mathcal{D}\theta\;\exp\Bigl(2\pi i\int dt'\,d^{3}x\;\bigl[\frac{1}{2\pi}\,\theta\,\dot n-\frac{c}{8\pi^{2}\nu_m}\varrho^{2}(\vec\nabla_\Phi\theta)^{2}\bigr]\Bigr)
-=\det\Bigl(-\frac{c}{(2\pi)^{2}\nu_m}\vec\nabla_\Phi\cdot n\vec\nabla_\Phi\Bigr)^{-1/2}\exp\Bigl(2\pi iS_{\mathrm{eff}}[n]\Bigr),
+\int\mathcal{D}\theta\;\exp\Bigl(2\pi i\int dt'\,d^{3}x\;\bigl[\frac{1}{2\pi}\,\theta\,\dot n-\frac{1}{8\pi^{2}\nu_m}\varrho^{2}(\vec\nabla_\Phi\theta)^{2}\bigr]\Bigr)
+=\det\Bigl(-\frac{1}{(2\pi)^{2}\nu_m}\vec\nabla_\Phi\cdot n\vec\nabla_\Phi\Bigr)^{-1/2}\exp\Bigl(2\pi iS_{\mathrm{eff}}[n]\Bigr),
 $$
 
 with the saddle of the Gaussian at
@@ -57,12 +57,12 @@ with the saddle of the Gaussian at
 $$
 \dot n+\vec\nabla_\Phi\cdot\bigl(n\,\vec v\bigr)=0,
 \qquad
-\vec v=\frac{c}{2\pi\nu_m}\vec\nabla_\Phi\theta_{\mathrm{pha}} .
+\vec v=\frac{1}{2\pi\nu_m}\vec\nabla_\Phi\theta_{\mathrm{pha}} .
 $$
 
 **The saddle is the continuity equation, so the phase is the Lagrange multiplier of the density's conservation.** This is the chart's structural statement and it has no element-form counterpart: in the element form the continuity equation is one of the two real parts of the equation, and the phase is not singled out as a multiplier. In the chart the phase is the field that imposes it.
 
-The Gaussian's determinant is not one, and the article says so. The integration leaves a determinant of the operator $-\frac{c}{(2\pi)^{2}\nu_m}\vec\nabla_\Phi\cdot n\vec\nabla_\Phi$, which depends on the density and which is the chart's fluctuation factor. It is not evaluated here, and it is the object that the element form calls the first-order determinant, read in the chart.
+The Gaussian's determinant is not one, and the article says so. The integration leaves a determinant of the operator $-\frac{1}{(2\pi)^{2}\nu_m}\vec\nabla_\Phi\cdot n\vec\nabla_\Phi$, which depends on the density and which is the chart's fluctuation factor. It is not evaluated here, and it is the object that the element form calls the first-order determinant, read in the chart.
 
 The delta is exact in the constant setting. When the Hamiltonian is a constant element and the field is uniform in space, the exponent is $-\frac{1}{2\pi} \varrho^{2}\dot\theta_{\mathrm{pha}}-h_t \varrho^{2}$ with no gradient term at all, so the integral over the density is exactly a delta:
 
@@ -84,7 +84,7 @@ $$
 r_K=|K|,\qquad \theta_{\mathrm{pha},K}=\arg K,\qquad \tilde U_{\Psi,\mathrm b,K}=e_t,\qquad \tilde u_{\mathrm r,K}=\pm e_t,
 $$
 
-with the sign the branch of $(2\pi i\,r'_t)^{-3/2}$. For a constant element the kernel is $K\tilde Q$ with $\tilde Q$ the parent's central phase times its real rotor, so $r_K=|K|$, the angle gains $-\frac{2\pi h_t r'_t}{c}$, and the rotor is $\tilde u_Q$ — the parent polar companion's own reading, recovered from the integral rather than from the evolution operator.
+with the sign the branch of $(2\pi i\,r'_t)^{-3/2}$. For a constant element the kernel is $K\tilde Q$ with $\tilde Q$ the parent's central phase times its real rotor, so $r_K=|K|$, the angle gains $-2\pi h_t r'_t $, and the rotor is $\tilde u_Q$ — the parent polar companion's own reading, recovered from the integral rather than from the evolution operator.
 
 The scale of the kernel is not the scale of any configuration. Every configuration in the sum carries scale one; the kernel's scale is the number of configurations whose phases agree, and the stationary-phase evaluation turns that count into the van Vleck determinant. In the exact cases the count is the Fresnel prefactor, $(\nu_m/2\pi i r'_t)^{3/2}$, which is the same statement computed rather than estimated. This is the chart's answer to the question the element companion leaves implicit: the amplitude of the kernel is a property of the sum and never of a term.
 
@@ -124,7 +124,7 @@ The chart is a chart of a commuting field, and the statistics question is where 
 
 ## Open Questions
 
-1. Can the effective action $S_{\mathrm{eff}}[n]$ be written in closed form? The angle's Gaussian leaves a determinant of $-\frac{c}{(2\pi)^{2}\nu_m}\vec\nabla_\Phi\cdot n\vec\nabla_\Phi$ and a classical action. Whether the pair has a biquaternionic expression, and whether it is the chart's version of the quantum potential, is open.
+1. Can the effective action $S_{\mathrm{eff}}[n]$ be written in closed form? The angle's Gaussian leaves a determinant of $-\frac{1}{(2\pi)^{2}\nu_m}\vec\nabla_\Phi\cdot n\vec\nabla_\Phi$ and a classical action. Whether the pair has a biquaternionic expression, and whether it is the chart's version of the quantum potential, is open.
 
 2. Is the density's linearity a selection principle? The constant setting's exact delta comes from the linearity of the exponent in $n$. Whether a theory with a second-order time derivative can be written so that some coordinate enters linearly — and whether that coordinate has a geometric meaning — is not known.
 
@@ -136,9 +136,9 @@ The chart is a chart of a commuting field, and the statistics question is where 
 
 ## Summary
 
-The polar reading of the Schrödinger functional integral is the substitution $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}e_t$ into the element companion's integral, and its content is the separation of the two coordinates' roles. The exponent is $-\frac{1}{2\pi} \varrho^{2}\dot\theta_{\mathrm{pha}}-\frac{c}{8\pi^{2}\nu_m}((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}(\vec\nabla_\Phi\theta_{\mathrm{pha}})^{2})-V\varrho^{2}$, verified as an identity to $10^{-16}$; there is no scale rate, which is the first-order structure in the chart's letters. The measure is flat in the density, because $\varrho\,d\varrho=\frac12dn$ cancels the Jacobian against the exponent's linearity, and the Klein–Gordon chart's weight has no counterpart here.
+The polar reading of the Schrödinger functional integral is the substitution $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}e_t$ into the element companion's integral, and its content is the separation of the two coordinates' roles. The exponent is $-\frac{1}{2\pi} \varrho^{2}\dot\theta_{\mathrm{pha}}-\frac{1}{8\pi^{2}\nu_m}((\vec\nabla_\Phi \varrho)^{2}+\varrho^{2}(\vec\nabla_\Phi\theta_{\mathrm{pha}})^{2})-V\varrho^{2}$, verified as an identity to $10^{-16}$; there is no scale rate, which is the first-order structure in the chart's letters. The measure is flat in the density, because $\varrho\,d\varrho=\frac12dn$ cancels the Jacobian against the exponent's linearity, and the Klein–Gordon chart's weight has no counterpart here.
 
-Integrating the angle gives a Gaussian whose saddle is the continuity equation with $\vec v=\frac{1}{2\pi}\vec\nabla_\Phi\theta_{\mathrm{pha}}/m$, and a determinant of $-\frac{c}{(2\pi)^{2}\nu_m}\vec\nabla_\Phi\cdot n\vec\nabla_\Phi$; integrating the density gives, in the constant setting, an exact delta on the parent's phase rate $\dot\theta_{\mathrm{pha}}=-2\pi h_t$, verified through the regulated form $\sqrt{\pi/\epsilon}\exp(-\Omega^{2}/4\epsilon)$ to $2.8\times10^{-5}$. The two Madelung equations are the two constraints of the chart's integral, each obtained by eliminating the other variable.
+Integrating the angle gives a Gaussian whose saddle is the continuity equation with $\vec v=\frac{1}{2\pi}\vec\nabla_\Phi\theta_{\mathrm{pha}}/m$, and a determinant of $-\frac{1}{(2\pi)^{2}\nu_m}\vec\nabla_\Phi\cdot n\vec\nabla_\Phi$; integrating the density gives, in the constant setting, an exact delta on the parent's phase rate $\dot\theta_{\mathrm{pha}}=-2\pi h_t$, verified through the regulated form $\sqrt{\pi/\epsilon}\exp(-\Omega^{2}/4\epsilon)$ to $2.8\times10^{-5}$. The two Madelung equations are the two constraints of the chart's integral, each obtained by eliminating the other variable.
 
 The kernel's word is scale = van Vleck, angle = classical action over $\frac{1}{2\pi}$ plus the central Maslov constant, boost $e_t$, rotor $\pm e_t$; for a constant element the rotor is the parent's $\tilde u_Q$. Two of the four factors are degenerate, and the degeneracy is the kernel's centrality. The angle composes, the scale does not, and the rotor composes only while the Hamiltonian is constant. Nothing here changes the value of the integral.
 
@@ -153,7 +153,7 @@ The kernel's word is scale = van Vleck, angle = classical action over $\frac{1}{
 | $-\frac{1}{2\pi} \varrho^{2}\dot\theta_{\mathrm{pha}}$ | The first-order kinetic term; no scale rate |
 | $\varrho\,d\varrho=\frac12dn$ | The Jacobian's cancellation |
 | $\vec v=\frac{1}{2\pi}\vec\nabla_\Phi\theta_{\mathrm{pha}}/m$ | Flow velocity of the continuity saddle |
-| $\det(-\frac{c}{(2\pi)^{2}\nu_m}\vec\nabla_\Phi\cdot n\vec\nabla_\Phi)^{-1/2}$ | The angle integral's fluctuation factor |
+| $\det(-\frac{1}{(2\pi)^{2}\nu_m}\vec\nabla_\Phi\cdot n\vec\nabla_\Phi)^{-1/2}$ | The angle integral's fluctuation factor |
 | $h\,\delta(\frac{1}{2\pi}\dot\theta_{\mathrm{pha}}+h_t)$ | The density integral, constant setting |
 | $r_K=|K|$ | Kernel's scale; the van Vleck amplitude |
 | $\theta_{\mathrm{pha},K}=2\pi S_{\mathrm{cl}}-3\pi/4$ | Kernel's angle; Maslov constant from $(2\pi i)^{-3/2}$ |

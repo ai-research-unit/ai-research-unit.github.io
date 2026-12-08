@@ -119,7 +119,7 @@ quotes and rarely derives.
 the adjoint — the rotations of the $\mathrm{SU}(2)$ that leave the solution's form invariant. The count is
 $4N_c$ at $N_c=2$: $4\cdot2=8$.
 
-**$\mathrm{SU}(3)$: twelve.** The same formula, $4N_c=12$: four position, one size, and seven orientation angles
+**$\mathrm{SU}(3)$: twelve.** The same formula, $4N_2$: four position, one size, and seven orientation angles
 (counting the $8-1=7$ directions of the coset). The category needs twelve because the embedding is in $\mathrm{SU}(3)$
 and the extra four moduli are the embedding's.
 

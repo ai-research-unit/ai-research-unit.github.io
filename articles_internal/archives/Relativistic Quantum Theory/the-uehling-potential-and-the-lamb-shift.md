@@ -42,7 +42,7 @@ $$
 **The $s$-state result.**
 
 $$
-\Delta E_{ns}=\frac{4\alpha^{2}}{3\pi}\frac{m^{2}c^{4}}{n^{3}}\Bigl(\ln\frac{1}{m r_0}+\text{const}\Bigr),
+\Delta E_{ns}=\frac{4\alpha^{2}}{3\pi}\frac{m^{2}}{n^{3}}\Bigl(\ln\frac{1}{m r_0}+\text{const}\Bigr),
 $$
 
 with $r_0$ a short-distance cutoff.

@@ -33,7 +33,7 @@ What is not here. The element-form companion owns the field term's normalization
 
 ## Conventions
 
-The conventions are the free chart's, restated for the coupled article. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the word is $\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde u$, with $\varrho>0$ and $\tilde u$ a unit element of the frame; the connection is $\tilde A_\Phi$ with real components $A_{\imath}$ and the coupling is $ϙ$. The pairing and the measure are those of the free chart, $\nu_m=mc$, and the two settings are the parent's.
+The conventions are the free chart's, restated for the coupled article. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; the word is $\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde u$, with $\varrho>0$ and $\tilde u$ a unit element of the frame; the connection is $\tilde A_\Phi$ with real components $A_{\imath}$ and the coupling is $ϙ$. The pairing and the measure are those of the free chart, $\nu_m=m$, and the two settings are the parent's.
 
 ## The Action in Polar Variables
 
@@ -68,7 +68,7 @@ $$
 \partial_{\imath}\theta_{\mathrm{pha}}\longmapsto\partial_{\imath}\theta_{\mathrm{pha}}+2\pi ϙA_{\imath}
 $$
 
-in the phase slot and in the phase slot alone, with the other seven parameters' gradients untouched. That is one substitution, in one coordinate, and it is what the classical $E\mapsto E+ϙc\,a'_t$, $\vec p\mapsto\vec p-q\vec A$ becomes when the phase is a coordinate. The polar companion states the same thing as the identity $\frac{1}{2\pi} c\kappa_t=E+ϙca'_t$, $\frac{1}{2\pi}\vec\kappa=\vec p-q\vec A$.
+in the phase slot and in the phase slot alone, with the other seven parameters' gradients untouched. That is one substitution, in one coordinate, and it is what the classical $E\mapsto E+ϙ\,a'_t$, $\vec p\mapsto\vec p-q\vec A$ becomes when the phase is a coordinate. The polar companion states the same thing as the identity $\frac{1}{2\pi}\kappa_t=E+ϙca'_t$, $\frac{1}{2\pi}\vec\kappa=\vec p-q\vec A$.
 
 No multipliers for the normalisation. The word carries the frame as an exact unit, so the condition $\tilde U\tilde U^{\natural}=1$ and the condition $\tilde u\tilde u^{\natural}=1$ are not constraints on the eight parameters; they are properties of the parameterization. A formulation in which the frame is a set of four vectors with a normalization condition would need multipliers for the normalization, and the polar formulation needs none, because the parameters are angles. That is the structural gain of the chart over a tensor formulation, and it is a gain in bookkeeping rather than in physics.
 
@@ -224,7 +224,7 @@ The chart needs no multipliers for the unit conditions, because the word is exac
 | $\partial_{\imath}\theta_{\mathrm{pha}}+2\pi ϙA_{\imath}$ | The one gradient the connection shifts |
 | $\digamma_{\mathrm{cph}}=\exp(i\vartheta_{\mathrm{cph}})$ | Central phase unit; translates $\theta_{\mathrm{pha}}$ |
 | $\rho_{\mathrm{chg}}=\partial\mathcal{L}/\partial(\partial_{r'_t}\theta_{\mathrm{pha}})$ | Charge density as the phase's conjugate momentum |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $ϙ$ | Charge; a parameter |
 
 ## Further Reading

@@ -44,10 +44,10 @@ The four sum to thirty-seven.
 
 $$
 \text{the obstruction on }\mathbb{C}^{4}\text{ is dimension and not symmetry:}\qquad
-2\,\mathrm{Sc}(\tilde Q_1\tilde Q_2)\ \text{is not cyclic, and the matrix trace is.}
+2\,\mathrm{S}(\tilde Q_1\tilde Q_2)\ \text{is not cyclic, and the matrix trace is.}
 $$
 
-**The non-trivial claim.** The algebra's own $2\,\mathrm{Sc}$ is the trace on $\mathbb{C}^{2}$ and has no $\mathbb{C}^{4}$ argument. That is why every non-abelian action in this section must carry the matrix trace, and why the informational reduction cannot be substituted for it: the substitution does not lose a factor, it loses local invariance. The factors $\tfrac12$, $\tfrac14$ and the six are then forced, not chosen.
+**The non-trivial claim.** The algebra's own $2\,\mathrm{S}$ is the trace on $\mathbb{C}^{2}$ and has no $\mathbb{C}^{4}$ argument. That is why every non-abelian action in this section must carry the matrix trace, and why the informational reduction cannot be substituted for it: the substitution does not lose a factor, it loses local invariance. The factors $\tfrac12$, $\tfrac14$ and the six are then forced, not chosen.
 
 **Source.** `articles_physics/the-lagrangian-of-a-model-four-declarations-fix-one-density.md`, `articles_physics/the-invariant-density-which-pairing-the-action-can-integrate.md`.
 
@@ -68,7 +68,7 @@ $$
 $$
 [D_{\imath},D_{\jmath}]=-ig\,F_{\imath\jmath},
 \qquad
-\sum_{\text{cyclic}}[D_{\imath},[D_{\jmath},D_{k}]]=0\ \text{(Bianchi, from Jacobi)}.
+\sum_{\text{cycli}}[D_{\imath},[D_{\jmath},D_{k}]]=0\ \text{(Bianchi, from Jacobi)}.
 $$
 
 **The non-trivial claim.** The Bianchi identity in the algebra **is** the Jacobi identity, and the covariant derivative on the curvature is **two-sided, not one-sided** — a one-sided derivative reproduces the abelian statement and fails the non-abelian one. The identities are not transcribed; only the topological integrality is.

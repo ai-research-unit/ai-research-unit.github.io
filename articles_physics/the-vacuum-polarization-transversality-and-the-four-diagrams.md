@@ -62,7 +62,7 @@ Three carry $C_A$ and one carries the matter index. That split is the origin of 
 
 - **complex**: a complex scalar's loop is the loop of two real scalars, so a complex adjoint scalar contributes $-\frac13C_A$ to the coefficient, twice the $-\frac16C_A$ of a real adjoint;
 - **anticommuting**: a closed loop of a fermionic field carries an extra minus relative to a bosonic one, the same minus that makes a fermion loop screen;
-- **one momentum**: the ghost-gluon vertex is $gf^{abc}k^{\mu}$ — *one* power of momentum, where a scalar's $ig(2k+q)^{\mu}$ carries the sum of the two momenta at the vertex — and the projected coefficient is therefore half a scalar's.
+- **one momentum**: the ghost-gluon vertex is $gf^{ab}k^{\mu}$ — *one* power of momentum, where a scalar's $ig(2k+q)^{\mu}$ carries the sum of the two momenta at the vertex — and the projected coefficient is therefore half a scalar's.
 
 The product of the three is $(+2)\times(-1)\times(\frac12)=-1$: the ghost contributes $+\frac16C_A$ where a *real* adjoint scalar contributes $-\frac16C_A$, and $+\frac16$ against a complex adjoint scalar's $-\frac13$. It therefore adds to the antiscreening instead of screening, at half a scalar's rate. In the coefficient this is the statement that the ghost enters with the gluon's sign and half a scalar's size: an attribution that gives the ghost $+\frac16C_A$ and the gauge side the remaining $\frac{21}{6}C_A$ — of which $\frac32$ is the three-gluon loop and $2$ the vertex and field strength — is the conventional one, and like every other split of the $\frac{11}{3}$ it is a bookkeeping choice rather than a measurement. The sign and the total are the physics; the split is not. A reader who drops the ghost's minus and keeps its size — "a scalar, so it screens, at half strength" — obtains $\frac{10}{3}C_A$ in place of $\frac{11}{3}C_A$, and pure Yang–Mills fails its own check at $\mathrm{SU}(3)$: $10$ in place of $11$. A reader who also forgets the half, treating the ghost as a full complex adjoint scalar, obtains $\frac{19}{6}C_A$ and $9.5$.
 
@@ -126,7 +126,7 @@ The self-energy's $-\frac53C_A$ and the coefficient's $+\frac{11}{3}C_A$ differ 
 
 ## Further Reading
 
-- [The Beta Function as the Residue of a Counterterm](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html). $b_0=-2c$ and $b_0=2C_A-\pi$.
+- [The Beta Function as the Residue of a Counterterm](the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html). $b_0=-2$ and $b_0=2C_A-\pi$.
 - [The Fermion and Scalar Loops](the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html). The fourth diagram.
 - [Assembling the Coefficient](assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html). The sum, and the checks it must pass.
 - [The Yang–Mills Path Integral and the Faddeev–Popov Procedure](the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form.html). Where the ghost field comes from.

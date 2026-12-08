@@ -39,8 +39,8 @@ The gap is the curvature itself. The algebra supplies the tetrad, the dyad, the 
 | $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$ | anti-Hermitian and Hermitian subspaces of $\mathbb{B}$; material and informational sectors |
 | $\mathbb{B}_{H}$ | real-quaternion subspace |
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | biquaternion norm; $\langle\tilde Q\rangle_{\natural}=\det\mathsf{M}_2(\tilde Q)$ |
-| $\mathrm{Sc}$, $\mathrm{Tr}$ | scalar part and trace |
-| $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2)$ | the general quaternionic bilinear form on $\mathbb{B}_{\Phi}$, the interval, of inertia $(3,1)$ |
+| $\mathrm{S}$, $\mathrm{Tr}$ | scalar part and trace |
+| $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{S}(\tilde Q_1^{\natural}\tilde Q_2)$ | the general quaternionic bilinear form on $\mathbb{B}_{\Phi}$, the interval, of inertia $(3,1)$ |
 | $Ξ$ | matrix realization $\mathbb{B}\to M_2(\mathbb{C})$, $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$ |
 | $S$, $\bar S$ | spinor module and its conjugate, $S\cong\mathbb{C}^2$ |
 | $\mathrm{sym}^4 S$ | self-dual Weyl spinors, complex dimension $5$ |
@@ -52,7 +52,7 @@ The gap is the curvature itself. The algebra supplies the tetrad, the dyad, the 
 | $\mathcal N=\{\tilde Q:\langle\tilde Q\rangle_{\natural}=0\}$ | the null cone, equal to the zero-divisor set with the origin; real dimension six, link $S^{2}\times S^{3}$ |
 | $g_{ab}[\mathrm{NP}]$ | tetrad metric, off-diagonal |
 | $\varepsilon(o,o')$ | symplectic pairing of the spinor module |
-| $\Gamma_{abc}=(\nabla_a e_b)\cdot e_c$ | connection coefficients in the tetrad |
+| $\Gamma_{ab}=(\nabla_a e_b)\cdot e_c$ | connection coefficients in the tetrad |
 | $\kappa,\sigma,\rho,\tau,\pi,\varsigma_{\mathrm{nps}},\imath,\jmath,\varepsilon,\gamma,\beta,\alpha$ | the twelve spin coefficients |
 | $D,\mathcal{N}_{\mathrm{NP}},\delta,\bar\delta$ | directional derivatives along $l,n,m,\bar m$ |
 | $C_{abcd}$ | Weyl tensor |

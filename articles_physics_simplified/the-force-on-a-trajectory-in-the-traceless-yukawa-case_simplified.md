@@ -12,7 +12,7 @@
 $$
 m\frac{dv_{\mu}}{d\tau}=g\sum_{a}\sum_{\nu}\varepsilon_{\nu}F_{a,\mu\nu}q_{a}v_{\nu},
 \qquad
-\frac{dq_{a}}{d\tau}=-g\sum_{b,c}f_{abc}\sum_{\mu}\varepsilon_{\mu}v_{\mu}A_{b,\mu}q_{c}.
+\frac{dq_{a}}{d\tau}=-g\sum_{b,c}f_{ab}\sum_{\mu}\varepsilon_{\mu}v_{\mu}A_{b,\mu}q_{c}.
 $$
 
 The force is the field strength and the velocity; the precession is the connection and the structure constants. Neither contains $y$ or $y'$, so neither moves.
@@ -29,7 +29,7 @@ On $\Xi=t\mathbb 1+vD$ this is $yvD$, with eigenvalues $-3yv$ and $+yv$ three ti
 
 ### 3. The trace direction exerts no Yukawa force
 
-$\mathbb M$ is invariant under $\Xi\to\Xi+c\mathbb 1$, so its derivative along the trace coordinate is zero. A force is that derivative, so there is no Yukawa force along the trace.
+$\mathbb M$ is invariant under $\Xi\to\Xi+\mathbb 1$, so its derivative along the trace coordinate is zero. A force is that derivative, so there is no Yukawa force along the trace.
 
 This does **not** make the trace direction force-free. The potential and the scalar current $J^{\Xi}$ still act on it. The case is *Yukawa*-force-free along the trace, which is weaker.
 

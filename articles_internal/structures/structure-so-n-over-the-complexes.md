@@ -257,7 +257,7 @@ $$
 
 the three matrices $X_k=\tfrac{i}{2}\sigma_k$ are traceless and satisfy $[X_i,X_j]=-\epsilon_{ijk}X_k$, the brackets of $\mathfrak{su}(2)$; complexifying gives $\mathfrak{sl}_2(\mathbb{C})=\mathfrak{su}(2)\otimes\mathbb{C}$, and the three $X_k$ form a complex basis.
 
-**The adjoint action.** The group $\mathrm{SL}_2(\mathbb{C})$ acts on its traceless part by $X\mapsto gXg^{-1}$, and this action preserves the quadratic form $\det X$. On a traceless $X=c_1X_1+c_2X_2+c_3X_3$ one has $X^{2}=-\lVert c\rVert^{2}\mathrm I_2$, hence $\det X=-\lVert c\rVert^{2}$, so the form is nondegenerate and in the basis $X_k$ it is minus the standard form. Choosing a basis identifies $\det$ with the standard symmetric form and the action with a homomorphism
+**The adjoint action.** The group $\mathrm{SL}_2(\mathbb{C})$ acts on its traceless part by $X\mapsto gXg^{-1}$, and this action preserves the quadratic form $\det X$. On a traceless $X=c_1X_1+c_2X_2+c_3X_3$ one has $X^{2}=-\lVert \rVert^{2}\mathrm I_2$, hence $\det X=-\lVert \rVert^{2}$, so the form is nondegenerate and in the basis $X_k$ it is minus the standard form. Choosing a basis identifies $\det$ with the standard symmetric form and the action with a homomorphism
 
 $$
 \mathrm{SL}_2(\mathbb{C})\longrightarrow \mathrm{SO}(3,\mathbb{C}),
@@ -405,7 +405,7 @@ which is unipotent and lies in the group. Over $\mathbb{R}$ there is no such ele
 At $n=5$ the complex dimension is $10$ and the rank is $2$. The spectrum of a generic element is a pair of reciprocal pairs together with a fixed eigenvalue $1$:
 
 $$
-\operatorname{spec}A=\{z_1,z_1^{-1},z_2,z_2^{-1},1\},
+\operatorname{spe}A=\{z_1,z_1^{-1},z_2,z_2^{-1},1\},
 \qquad
 z_1,z_2\in\mathbb{C}^{\times},
 $$
@@ -631,7 +631,7 @@ A=K\exp(iB),
 \qquad
 K\in\mathrm{SO}(n,\mathbb{R}),
 \qquad
-B\in\mathfrak{so}(n,\mathbb{R})\ \text{real antisymmetric}.
+B\in\mathfrak{so}(n,\mathbb{R})\ \text{real antisymmetri}.
 $$
 
 **Proof.** The matrix $A^{*}A$ is Hermitian positive definite, so it has a unique Hermitian positive definite square root $P$, and $K=AP^{-1}$ is unitary. From $A^{\mathsf T}A=\mathrm I$ one gets $P^{\mathsf T}P=\mathrm I$, that is $\bar PP=\mathrm I$, and then $K$ is also complex orthogonal: $K^{\mathsf T}K=P^{-1}A^{\mathsf T}AP^{-1}=P^{-2}$ combined with $\bar PP=\mathrm I$ forces $K^{\mathsf T}K=\mathrm I$. A matrix both unitary and complex orthogonal is real by the proposition of the first section, so $K\in\mathrm{SO}(n,\mathbb{R})$. Writing $P=\exp(H)$ with $H$ Hermitian and using $\bar PP=\mathrm I$ gives $\bar H=-H$, and in the decomposition $H=S+iT$ with $S$ real symmetric and $T$ real anti-Hermitian this forces $S=0$, so $H=iB$ with $B$ real anti-Hermitian.

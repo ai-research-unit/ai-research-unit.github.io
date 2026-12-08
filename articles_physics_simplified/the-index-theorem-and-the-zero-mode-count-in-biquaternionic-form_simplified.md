@@ -16,7 +16,7 @@ $$
 \qquad
 (\tilde\nabla_{\Phi})^{\natural}=\sum_{\imath}\varepsilon_{\imath}e_{\imath}\frac{\partial}{\partial R_{\imath}},
 \qquad
-\Box_{\Phi}=\mathrm{Sc}\bigl((\tilde\nabla_{\Phi})^{\natural}\tilde\nabla_{\Phi}\bigr)=\frac{\partial^{2}}{\partial R_{t}^{2}}+\Delta_{\Phi},
+\Box_{\Phi}=\mathrm{S}\bigl((\tilde\nabla_{\Phi})^{\natural}\tilde\nabla_{\Phi}\bigr)=\frac{\partial^{2}}{\partial R_{t}^{2}}+\Delta_{\Phi},
 $$
 
 with $\varepsilon=(1,-1,-1,-1)$, each term a left multiplication by one frame unit. The twisted operator in the representation $R$ is the covariant gradient $\tilde D_{R}=\sum_{\imath}e_{\imath}D_{\imath}$ with $D_{\imath}\tilde\Xi=\partial\tilde\Xi/\partial R_{\imath}+i\kappa\mathcal{A}_{\imath}\tilde\Xi$ ($\mathcal{A}_{\imath}$ the algebra-valued connection, multiplying from the left), and
@@ -46,7 +46,7 @@ $$
 \mathrm{ind}\,\tilde D_{R}=\frac{1}{8\pi^{2}}\int_{\mathbb{R}^{4}}\mathrm{Tr}_{R}\bigl(F\wedge F\bigr)=2T(R)\,Q,
 $$
 
-where $T(R)$ is the Dynkin index, normalised so that the defining representation of $\mathrm{SU}(2)$ has $T=\tfrac12$ (equivalently $2\,\mathrm{Sc}(T_{a}T_{b})=\tfrac12\delta_{ab}$ there), and $Q$ the integer topological charge of the instanton article, defined with the trace in the defining representation. Two statements are read from it: the index is proportional to the charge, and the constant of proportionality is a representation-theoretic number.
+where $T(R)$ is the Dynkin index, normalised so that the defining representation of $\mathrm{SU}(2)$ has $T=\tfrac12$ (equivalently $2\,\mathrm{S}(T_{a}T_{b})=\tfrac12\delta_{ab}$ there), and $Q$ the integer topological charge of the instanton article, defined with the trace in the defining representation. Two statements are read from it: the index is proportional to the charge, and the constant of proportionality is a representation-theoretic number.
 
 From the Casimir relation $T(R)=\dim R\,C_{2}(R)/\dim G$ with $C_{2}(\text{defining})=\tfrac34$, $C_{2}(\text{adjoint})=2$, $\dim G=3$:
 
@@ -56,7 +56,7 @@ T(\text{defining})=\frac{2\cdot\tfrac34}{3}=\frac12,\qquad T(\text{adjoint})=\fr
 \mathrm{ind}\,\tilde D_{\text{defining}}=Q,\quad \mathrm{ind}\,\tilde D_{\text{adjoint}}=4Q.
 $$
 
-Both follow from the same commutation relations $[T_{a},T_{b}]=\varepsilon_{abc}T_{c}$ with $T_{a}=\tfrac12\vec e_{a}$ that define $\mathfrak{su}(2)\subset\mathbb{B}_{\Phi}$ — the group theory here is the framework's own. For a self-dual configuration of charge $Q=k>0$ (the convention in which the self-dual unit instanton has $Q=+1$) all zero modes carry one chirality: $n_{+}=k$, $n_{-}=0$ in the defining representation, and $n_{+}=4k$, $n_{-}=0$ in the adjoint. A single BPST instanton supports one fermion zero mode in the doublet and four in the triplet.
+Both follow from the same commutation relations $[T_{a},T_{b}]=\varepsilon_{ab}T_{c}$ with $T_{a}=\tfrac12\vec e_{a}$ that define $\mathfrak{su}(2)\subset\mathbb{B}_{\Phi}$ — the group theory here is the framework's own. For a self-dual configuration of charge $Q=k>0$ (the convention in which the self-dual unit instanton has $Q=+1$) all zero modes carry one chirality: $n_{+}=k$, $n_{-}=0$ in the defining representation, and $n_{+}=4k$, $n_{-}=0$ in the adjoint. A single BPST instanton supports one fermion zero mode in the doublet and four in the triplet.
 
 The abelian specialisation on the two-sphere is $\mathrm{ind}\,\tilde D_{n}=\frac{1}{2\pi}\int_{S^{2}}F=n$, the Chern number, which is $1$ for the Hopf bundle; because a $\mathrm{U}(1)$ curvature is a definite multiple of the area form, one kernel is empty and the index is the total number of zero modes, $\lvert n\rvert$, with the sign of $n$ naming the chirality that carries them.
 
@@ -107,7 +107,7 @@ Two consequences: the adjoint zero modes are the infinitesimal deformations of t
 
 ### 6. What the framework supplies, and the rank-two limitation
 
-The framework's contribution is not the theorem but the identification of its ingredients: the operator is the covariant gradient with scalar composition $\Box_{\Phi}$; the carrier is $\mathbb{B}$ as a module over itself, with chiral halves $\mathbb{B}_{L}$ and $\mathbb{B}_{R}$; the adjoint representation is $\mathfrak{su}(2)=\mathrm{span}_{\mathbb{R}}\{\vec e_{x},\vec e_{y},\vec e_{z}\}\subset\mathbb{B}_{\Phi}$, the algebra's own commutator algebra; and the Dynkin indices come from $[\vec e_{a},\vec e_{b}]=2\varepsilon_{abc}\vec e_{c}$. So $k$ and $4k$ are statements about the algebra's modules: the defining module gives one mode per unit charge, and the adjoint, being the algebra acting on itself, gives four.
+The framework's contribution is not the theorem but the identification of its ingredients: the operator is the covariant gradient with scalar composition $\Box_{\Phi}$; the carrier is $\mathbb{B}$ as a module over itself, with chiral halves $\mathbb{B}_{L}$ and $\mathbb{B}_{R}$; the adjoint representation is $\mathfrak{su}(2)=\mathrm{span}_{\mathbb{R}}\{\vec e_{x},\vec e_{y},\vec e_{z}\}\subset\mathbb{B}_{\Phi}$, the algebra's own commutator algebra; and the Dynkin indices come from $[\vec e_{a},\vec e_{b}]=2\varepsilon_{ab}\vec e_{c}$. So $k$ and $4k$ are statements about the algebra's modules: the defining module gives one mode per unit charge, and the adjoint, being the algebra acting on itself, gives four.
 
 What it does not supply is the *invariant* expression of the non-abelian index density. $\mathrm{Tr}(F\wedge F)$ needs the matrix trace over the group factor and the wedge of two algebra-valued two-forms, while the biquaternion norm pairs a *single* algebra element with its conjugate and returns one scalar — it has one algebra slot, and the index density needs two. This is the same rank-two limitation found for the topological density and for the stress tensor. The consequence is precise: the framework can write the index density in components with the matrix trace and identify its integral as the topological charge, but the density is not an object of the biquaternion-norm invariant calculus — the zero-mode count is expressible, the non-abelian invariant whose integral computes it is not one of the framework's invariants.
 

@@ -5,7 +5,7 @@
 
 **Claim.** The spin-$\frac12$ path integral is a sum over histories of coherent states on the sphere of directions, and its "kinetic" term is not a total derivative but the Wess–Zumino term $S_{WZ}=-\frac{\theta_{\mathrm{sol}}}{4\pi}$ with $\theta_{\mathrm{sol}}=2\pi(1-\cos\theta_0)$ — one half the oriented solid angle, that is the geometric phase — whose saddle point is classical Larmor precession and whose coefficient is the spin, so that for a half-integer spin the instanton amplitudes cancel and tunnelling is quenched.
 
-**Symbols:** $\varkappa_{\mathrm{stg}}=\tan\frac{\theta}{2}\exp(i\theta_{\mathrm{azm}})$ the stereographic coherent-state coordinate on $\mathbb{CP}^1$; $\lvert z\rangle$ the coherent state with Bloch vector $\vec u(z)$; $\epsilon=T/N$ the time slice; $G_{\mathrm{prop}}$ the propagator; $S$ the action; $S_{WZ}$ the Wess–Zumino term; $\theta_{\mathrm{sol}}$ the solid angle; $\theta_{\mathrm{act}}=2\pi\operatorname{Re}S$ the action angle; $\omega$ the symplectic form; $\tilde H_\Psi=-\frac{f_{\mathrm{frq},L}}{2}i\vec u_t\cdot\mathbf e$ the Hamiltonian; $\gamma$ the gyromagnetic ratio; $c$ the speed of light.
+**Symbols:** $\varkappa_{\mathrm{stg}}=\tan\frac{\theta}{2}\exp(i\theta_{\mathrm{azm}})$ the stereographic coherent-state coordinate on $\mathbb{CP}^1$; $\lvert z\rangle$ the coherent state with Bloch vector $\vec u(z)$; $\epsilon=T/N$ the time slice; $G_{\mathrm{prop}}$ the propagator; $S$ the action; $S_{WZ}$ the Wess–Zumino term; $\theta_{\mathrm{sol}}$ the solid angle; $\theta_{\mathrm{act}}=2\pi\operatorname{Re}S$ the action angle; $\omega$ the symplectic form; $\tilde H_\Psi=-\frac{f_{\mathrm{frq},L}}{2}i\vec u_t\cdot\mathbf e$ the Hamiltonian; $\gamma$ the gyromagnetic ratio; the speed.
 
 ## The Load-Bearing Ideas
 
@@ -19,7 +19,7 @@ In the continuum limit the product of overlaps becomes $\exp(-\int_0^{T}\langle 
 
 ### 3. The Hamiltonian term and the saddle point
 
-For $\tilde H_\Psi=-\frac{f_{\mathrm{frq},L}}{2}i\vec u_t\cdot\mathbf e=-\gamma B\tilde S_\Psi(\vec u_t)$ the coherent-state expectation is $\langle z\lvert\tilde H_\Psi\rvert z\rangle=-\frac{f_{\mathrm{frq},L}}{2}\vec u(z)\cdot\vec u_t$, the classical Zeeman energy, so $S[z]=\int_0^{T}[-\frac{1}{2\pi}\sin^{2}\frac{\theta}{2}d\theta_{\mathrm{azm}}/dr'_t+\frac{f_{\mathrm{frq},L}}{2}\vec u(z)\cdot\vec u_t]dr'_t$, the first term geometric and the second dynamical. The Wess–Zumino term supplies the symplectic structure: its geometric part is a one-form in the star coordinates with $\omega=-\frac{1}{4\pi}\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$, which is $\frac{1}{2\pi}$ times the Berry curvature. The resulting equation is $d\vec s_\Psi/dr'_t=\frac{\gamma}{c}\vec s_\Psi\times\vec B=\frac{\omega_L}{c}\vec s_\Psi\times\vec u_t$ with $\lvert\vec s_\Psi\rvert=1$ — the Larmor/Bloch precession of the classical spin vector, which is the saddle point. The pair $(\omega,\langle H\rangle)$ makes the sphere a one-degree-of-freedom phase space, and the path integral is its quantisation.
+For $\tilde H_\Psi=-\frac{f_{\mathrm{frq},L}}{2}i\vec u_t\cdot\mathbf e=-\gamma B\tilde S_\Psi(\vec u_t)$ the coherent-state expectation is $\langle z\lvert\tilde H_\Psi\rvert z\rangle=-\frac{f_{\mathrm{frq},L}}{2}\vec u(z)\cdot\vec u_t$, the classical Zeeman energy, so $S[z]=\int_0^{T}[-\frac{1}{2\pi}\sin^{2}\frac{\theta}{2}d\theta_{\mathrm{azm}}/dr'_t+\frac{f_{\mathrm{frq},L}}{2}\vec u(z)\cdot\vec u_t]dr'_t$, the first term geometric and the second dynamical. The Wess–Zumino term supplies the symplectic structure: its geometric part is a one-form in the star coordinates with $\omega=-\frac{1}{4\pi}\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$, which is $\frac{1}{2\pi}$ times the Berry curvature. The resulting equation is $d\vec s_\Psi/dr'_t=\gamma \vec s_\Psi\times\vec B=\omega_L \vec s_\Psi\times\vec u_t$ with $\lvert\vec s_\Psi\rvert=1$ — the Larmor/Bloch precession of the classical spin vector, which is the saddle point. The pair $(\omega,\langle H\rangle)$ makes the sphere a one-degree-of-freedom phase space, and the path integral is its quantisation.
 
 ### 4. The spinor integral over the double cover
 
@@ -53,7 +53,7 @@ A bosonic coherent state is labelled by a complex number, and that is what turns
 
 1. The spin-$\frac12$ propagator is a path integral over coherent states on $\mathbb{CP}^1$ with the invariant measure $\frac{2}{\pi}\frac{d^{2}z}{(1+\lvert z\rvert^{2})^{2}}$.
 2. Its kinetic term is the Wess–Zumino term, equal to $-\frac{\theta_{\mathrm{sol}}}{4\pi}$ over a closed loop, one half the oriented solid angle, verified at five values of $\theta_0$.
-3. Varying the action with symplectic form $\omega=-\frac{1}{4\pi}\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$ gives the Larmor precession $d\vec s_\Psi/dr'_t=\frac{\gamma}{c}\vec s_\Psi\times\vec B$.
+3. Varying the action with symplectic form $\omega=-\frac{1}{4\pi}\sin\theta\,d\theta\wedge d\theta_{\mathrm{azm}}$ gives the Larmor precession $d\vec s_\Psi/dr'_t=\gamma \vec s_\Psi\times\vec B$.
 4. The equivalent Grassmann spinor integral lives on the double cover, related to the coherent-state form by $\varkappa_{\mathrm{stg}}=\tilde\Xi_2/\tilde\Xi_1$.
 5. The Wess–Zumino term is a theta term with coefficient the spin, quenching half-integer tunnelling while integer tunnelling survives.
 

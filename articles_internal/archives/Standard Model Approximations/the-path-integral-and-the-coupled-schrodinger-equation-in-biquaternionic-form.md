@@ -19,7 +19,7 @@ No new prediction, no new solution, no new particle. The integral is the standar
 
 The two settings are again kept apart, and the coupling has a different face in each. In the constant setting the coupling is a shift of two numbers, $h_t\mapsto h_t-ϙ\omicron_{\mathrm{pot}}$ and $\vec h_\Psi\mapsto\vec h_\Psi-q\vec A$, and the integral's exponent is the free exponent with the shifted numbers. In the operator setting the coupling is a covariant Laplacian and a potential, and the integral is the free integral with three extra terms. No result is transferred between them.
 
-Conventions. The algebra, the sectors, the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$, the action, the measure and the $i\epsilon$ are the free companion's. The connection is $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ with $\omicron_{\mathrm{pot}}$ and $\vec A$ real, the coupling is $ϙ$, and the covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$, so that
+Conventions. The algebra, the sectors, the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$, the action, the measure and the $i\epsilon$ are the free companion's. The connection is $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$ with $\omicron_{\mathrm{pot}}$ and $\vec A$ real, the coupling is $ϙ$, and the covariant derivative is $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$, so that
 
 $$
 D_t=\partial_{t'}-2\pi iϙ\omicron_{\mathrm{pot}},
@@ -36,7 +36,7 @@ with the mechanical momentum $\vec\pi$ and the potential energy $-ϙ\omicron_{\m
 The action is the coupled variational companion's. In the operator setting,
 
 $$
-S=\int dt'\,d^{3}x\;\mathrm{Sc}\Bigl[\frac{i h}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\bigl(D_{\imath}\tilde\Xi\bigr)^{*}\bigl(D_{\imath}\tilde\Xi\bigr)+ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi^{*}\tilde\Xi\Bigr],
+S=\int dt'\,d^{3}x\;\mathrm{Sc}\Bigl[\frac{i h}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\bigl(D_{\imath}\tilde\Xi\bigr)^{*}\bigl(D_{\imath}\tilde\Xi\bigr)+ϙ\omicron_{\mathrm{pot}}\,\tilde\Xi^{*}\tilde\Xi\Bigr],
 $$
 
 and the integral is $\int\mathcal{D}\tilde\Xi\,\mathcal{D}\tilde\Xi^{*}\exp(2\pi iS)$ with the free measure. The kinetic term is the free one and that is the metric's doing: the temporal connection is absorbed in $D_t$ and the kinetic term uses $\partial_{t'}$, so the antisymmetrisation that makes it Hermitian is untouched by the coupling.
@@ -52,9 +52,9 @@ so the coupled gradient term is positive for the same reason as the free one: th
 The three-term split is the coupling's whole content in the exponent. Written out,
 
 $$
--\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\bigl(D_{\imath}\tilde\Xi\bigr)^{*}\bigl(D_{\imath}\tilde\Xi\bigr)
-=-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}(\partial_{\imath}\tilde\Xi)^{*}(\partial_{\imath}\tilde\Xi)
--\frac{c}{2\pi\nu_m}\sum_{\imath\in\{x,y,z\}} ϙA_{\imath}\,\mathrm{Sc}\bigl(\tilde\Xi^{*}i\partial_{\imath}\tilde\Xi\bigr)
+-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}\bigl(D_{\imath}\tilde\Xi\bigr)^{*}\bigl(D_{\imath}\tilde\Xi\bigr)
+=-\frac{1}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}(\partial_{\imath}\tilde\Xi)^{*}(\partial_{\imath}\tilde\Xi)
+-\frac{1}{2\pi\nu_m}\sum_{\imath\in\{x,y,z\}} ϙA_{\imath}\,\mathrm{Sc}\bigl(\tilde\Xi^{*}i\partial_{\imath}\tilde\Xi\bigr)
 -\frac{ϙ^{2}}{2m}|\vec A|^{2}\,\tilde\Xi^{*}\tilde\Xi .
 $$
 
@@ -107,7 +107,7 @@ The contrast with the Dirac case is the same contrast as in the equation. The Di
 **A constant connection gives a kernel that is the free kernel times two factors.** For constant $\omicron_{\mathrm{pot}}$ and $\vec A$ the exact kernel is
 
 $$
-\boxed{\;K_{\mathrm{gco}}(\vec r_f,r'_t;\vec r_i)=\exp\Bigl(-\frac{2\pi iϙ\omicron_{\mathrm{pot}}\,r'_t}{c}\Bigr)\exp\Bigl(2\pi iϙ\vec A\cdot(\vec r_f-\vec r_i)\Bigr)K_0(\vec r_f-\vec r_i,r'_t),\;}
+\boxed{\;K_{\mathrm{gco}}(\vec r_f,r'_t;\vec r_i)=\exp\Bigl(-2\pi iϙ\omicron_{\mathrm{pot}}\,r'_t \Bigr)\exp\Bigl(2\pi iϙ\vec A\cdot(\vec r_f-\vec r_i)\Bigr)K_0(\vec r_f-\vec r_i,r'_t),\;}
 $$
 
 with $K_0$ the free kernel of the free companion. The first factor is the potential's phase, the second is the vector potential's translation of the momentum, and the third is the free propagation.
@@ -160,13 +160,13 @@ Does not add a value. The free and constant-background kernels are exact and sta
 
 The coupled functional integral is the free one with three extra terms in the exponent and the same measure. The kinetic term is untouched because the temporal connection sits in $D_t$; the gradient term is a sum of moduli of covariant derivatives, hence positive, and splits into the free term, a linear term in $\vec A$ and a quadratic one; the potential term is $ϙ\omicron_{\mathrm{pot}}\,n$, and the whole exponent stays real. The operator $A_{\mathrm{gco}}=i \frac{1}{2\pi} D_t-\frac{1}{2m}(-i \frac{1}{2\pi}\vec D)^{2}$ is still first order in time, so its determinant enters to the first power exactly as in the free case.
 
-The local transformation is a central phase at each point, its Jacobian is one, so the measure is untouched; the exponent shifts by a total derivative that cancels between the kinetic and the potential terms, so the invariance is exact and term by term, with no link and no boundary term. The determinant is invariant by the similarity the shift supplies, and the density is the functional derivative of $\ln Z$ with respect to $\omicron_{\mathrm{pot}}$. The constant background is exact: the kernel is the free kernel times $\exp(-\frac{2\pi iϙ\omicron_{\mathrm{pot}} r'_t}{c})$ and $\exp(2\pi iϙ\vec A\cdot\vec r)$, its composition verified to $2.3\times10^{-12}$, with the dispersion $E+ϙ\omicron_{\mathrm{pot}}=(\vec p-q\vec A)^{2}/2m$. The semiclassical kernel is van Vleck's amplitude times the classical action's phase times the connection's line integral along the classical path.
+The local transformation is a central phase at each point, its Jacobian is one, so the measure is untouched; the exponent shifts by a total derivative that cancels between the kinetic and the potential terms, so the invariance is exact and term by term, with no link and no boundary term. The determinant is invariant by the similarity the shift supplies, and the density is the functional derivative of $\ln Z$ with respect to $\omicron_{\mathrm{pot}}$. The constant background is exact: the kernel is the free kernel times $\exp(-2\pi iϙ\omicron_{\mathrm{pot}} r'_t )$ and $\exp(2\pi iϙ\vec A\cdot\vec r)$, its composition verified to $2.3\times10^{-12}$, with the dispersion $E+ϙ\omicron_{\mathrm{pot}}=(\vec p-q\vec A)^{2}/2m$. The semiclassical kernel is van Vleck's amplitude times the classical action's phase times the connection's line integral along the classical path.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 | --- | --- |
-| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}}/c)e_t+\vec A$ | The connection |
+| $\tilde A_\Phi=i(\omicron_{\mathrm{pot}})e_t+\vec A$ | The connection |
 | $ϙ$ | The coupling constant; minus the older electric charge |
 | $D_t=\partial_{t'}-2\pi iϙ\omicron_{\mathrm{pot}}$ | Covariant temporal derivative |
 | $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\imath}$ | Covariant spatial derivative |
@@ -175,7 +175,7 @@ The local transformation is a central phase at each point, its Jacobian is one, 
 | $\det(A_{\mathrm{gco}})^{-1}$ | The coupled determinant; power unchanged |
 | $e^{2\pi iϙ\Gamma}$ | The local transformation; unit Jacobian |
 | $K_{\mathrm{gco}}$ | The constant-background kernel |
-| $\exp(-\frac{2\pi iϙ\omicron_{\mathrm{pot}} r'_t}{c})\exp(2\pi iϙ\vec A\cdot\vec r)$ | Its two factors |
+| $\exp(-2\pi iϙ\omicron_{\mathrm{pot}} r'_t )\exp(2\pi iϙ\vec A\cdot\vec r)$ | Its two factors |
 | $E+ϙ\omicron_{\mathrm{pot}}=(\vec p-q\vec A)^{2}/2m$ | The dispersion's two shifts |
 | $\exp(2\pi iϙ\oint\vec A\cdot d\vec r)$ | The connection's phase along the classical path |
 

@@ -229,7 +229,7 @@ The correlation is large and it matters. $S$ and $T$ are quoted with a correlati
 
 One direction in the $S$–$T$ plane is measured to $0.02$ and the other only to $0.09$, and the well-measured one is the combination the $Z$-pole couplings fix directly; the poorly measured one is where a sector can hide.
 
-Some twenty quantities — $M_Z$, $\Gamma_Z$, $\sigma_{\mathrm{had}}$, the three $R_\ell$, the three $A_{FB}^{0,\ell}$, the three $A_\ell$ from SLD, $A_b$, $A_{FB}^{0,b}$, $A_c$, $A_{FB}^{0,c}$, $M_W$, $\Gamma_W$, $m_t$ — against three parameters. The over-determination is the test: a fit with three parameters to twenty numbers is a fit that can fail, and the fact that it does not is the evidence that the oblique approximation captures the data at the current precision.
+Some twenty quantities — $M_Z$, $\Gamma_Z$, $\sigma_{\mathrm{had}}$, the three $R_\ell$, the three $A_{FB}^{0,\ell}$, the three $A_\ell$ from SLD, $A_b$, $A_{FB}^{0,b}$, $A_c$, $A_{FB}^{0}$, $M_W$, $\Gamma_W$, $m_t$ — against three parameters. The over-determination is the test: a fit with three parameters to twenty numbers is a fit that can fail, and the fact that it does not is the evidence that the oblique approximation captures the data at the current precision.
 
 The strongest objection is that twenty observables reduced to three numbers discards information. The discarded directions are not discarded but *tested*: a sector that couples directly to fermions would show up as a residual in the fit, and the residuals are consistent with zero. The oblique reduction is a hypothesis, and the fit tests it at the same time as it tests the parameters.
 

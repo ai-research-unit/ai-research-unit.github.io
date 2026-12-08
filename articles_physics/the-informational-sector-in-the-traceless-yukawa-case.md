@@ -95,7 +95,7 @@ $$
 
 **Why the coordinates are the invariants and not the entries.** Because the invariants are the algebra's central functions: two matrices with the same invariants are in the same conjugacy class, so the space of classes is the space of invariant quadruples. The route is the parent's and the case does not change the algebra, so it does not change the space.
 
-**Where the trace coordinate sits in it.** It is $x_{1}$, and it is the one coordinate a shift $\Xi\to\Xi+c\mathbb 1$ moves without touching the others: $x_{1}\to x_{1}+4c$, while $x_{2},x_{3},x_{4}$ all move too — so the shift is not a translation of a single coordinate, it is a curve through the quadruple. A reader who expects the trace to be a free direction of the space should see that it is not: the four invariants are tied by the characteristic polynomial's relations.
+**Where the trace coordinate sits in it.** It is $x_{1}$, and it is the one coordinate a shift $\Xi\to\Xi+\mathbb 1$ moves without touching the others: $x_{1}\to x_{1}+4$, while $x_{2},x_{3},x_{4}$ all move too — so the shift is not a translation of a single coordinate, it is a curve through the quadruple. A reader who expects the trace to be a free direction of the space should see that it is not: the four invariants are tied by the characteristic polynomial's relations.
 
 **What the case's channel count does to the measure.** Nothing directly. The measure is the state's, and the fermionic sector's coupling enters the state through the Hamiltonian. The channel count enters when the state's correlations are decomposed by channel, which is where the fifteen-versus-sixteen statement lives.
 

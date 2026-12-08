@@ -19,7 +19,7 @@ What that restores, listed. An eikonal, because there is a fast angle to differe
 
 The word's eight parameters. $\varrho>0$, $\theta_{\mathrm{pha}}$, the rapidity, the boost's axis (two angles), and the rotor's three angles: eight real parameters for eight real components, with the chart's domain $\varrho>0$ and the cone at $\varrho=0$.
 
-For a complex massive vector field the leading order is the mass shell $\mathcal E^{2}/c^{2}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2}$ together with the transversality of the polarisation, $\kappa\cdot\tilde A_0=0$, which is the Lorenz condition read at leading order. **Three polarisations and one mass shell**, and the frame's unit carries the polarisation.
+For a complex massive vector field the leading order is the mass shell $\mathcal E^{2}-\lvert\vec\pi\rvert^{2}=m^{2}$ together with the transversality of the polarisation, $\kappa\cdot\tilde A_0=0$, which is the Lorenz condition read at leading order. **Three polarisations and one mass shell**, and the frame's unit carries the polarisation.
 
 The mass term's invariant length is not displayed as a closed expression in the six frame angles; the parent gives two exact limits — the rotor trivial, where the length is $\varrho^{2}$, and the axes collinear, where the rapidity drops out — and states that the interpolation is the frame's business. **So order zero's polarisation statement is exact as a system and not as a formula**, and the limit inherits that.
 
@@ -29,7 +29,7 @@ The minimal coupling of a massive vector field, the transverse polarisation of a
 
 The word is defined for $\varrho>0$; the cone is $\varrho=0$; the limit is a statement on that domain.
 
-Conventions. Those of the coupled polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iq\tilde A_{\imath}$; the word $\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with the frame a full unit; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$; $\nu_m=mc$; $\epsilon=1/(\pi_{\Phi}L)$ with $\pi_{\Phi}=2\pi \lvert\vec\pi\rvert$.
+Conventions. Those of the coupled polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial_{\imath}+2\pi iq\tilde A_{\imath}$; the word $\tilde A=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with the frame a full unit; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$; $\nu_m=m$; $\epsilon=1/(\pi_{\Phi}L)$ with $\pi_{\Phi}=2\pi \lvert\vec\pi\rvert$.
 
 ## The Word, the Norm and the Four Brackets
 
@@ -83,11 +83,11 @@ The oscillation is in the phase, so the amplitude is free to be slowly varying: 
 The mechanical mass shell.
 
 $$
-\frac{\mathcal E^{2}}{c^{2}}-\lvert\vec\pi\rvert^{2}=m^{2}c^{2},
+\mathcal E^{2} -\lvert\vec\pi\rvert^{2}=m^{2},
 \qquad
 \vec\pi=\frac{1}{2\pi}\vec\kappa=\vec\nabla_\Phi S-q\vec A,
 \qquad
-\mathcal E=-\frac{1}{2\pi} c\,\kappa_t=E-q\omicron_{\mathrm{pot}} .
+\mathcal E=-\frac{1}{2\pi}\,\kappa_t=E-q\omicron_{\mathrm{pot}} .
 $$
 
 Three conditions in one display, and each has a different origin. The shell is the mass term's content; the transversality is the constraint's; the polarisation is the frame's.
@@ -113,7 +113,7 @@ Because the equation is read in the field's own frame, the three laws are the fr
 The deleted content. The amplitude's curvature and the frame's curvature, both quadratic in the order-one brackets:
 
 $$
-Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}
+Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi \varrho}{\varrho}
 \quad\text{and}\quad
 \text{the frame's curvature terms}.
 $$

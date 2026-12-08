@@ -29,8 +29,8 @@ $$
 |---|---|---|
 | $1$ | nothing | $\mathcal L^{(4)}$ |
 | $2$ | the loop sum $\sum_{n\ge1}\left(\frac{1}{2\pi}\right)^{n}\mathcal L_n$, which is not a set of terms of $\mathcal L$ | $\mathcal L^{(4)}$ at its tree value |
-| $3$ | the lower Dirac component and $\mathcal O(v^2/c^2)$ of the upper | a Pauli row with spin–orbit |
-| $4$ | the antiparticle half and $\mathcal O(v^2/c^2)$ | $\mathcal L_{\mathrm{NRQED}}$ |
+| $3$ | the lower Dirac component and $\mathcal O(v^2)$ of the upper | a Pauli row with spin–orbit |
+| $4$ | the antiparticle half and $\mathcal O(v^2)$ | $\mathcal L_{\mathrm{NRQED}}$ |
 | $5$ | everything off the extremal path | the eikonal phase |
 | $6$ | $\sum_{d\ge5}\Lambda^{4-d}C_i\mathcal O_i$ | $\mathcal L^{(4)}$ |
 | $7$ | $-\dfrac{h^{2}}{32\pi^{2}m}\dfrac{(\nabla\rho)^2}{\rho}$ | the fluid Lagrangian |
@@ -44,7 +44,7 @@ Each requirement, and the failure mode it excludes.
 
 | # | Requirement | What it forces | What its absence looks like |
 |---|---|---|---|
-| 1 | the truncation and its error | a number and a size, e.g. "to $\mathcal{O}(v^2/c^2)$, tree level, error $\approx10^{-5}$" | a limit quoted as exact, with the first neglected term larger than the effect being discussed |
+| 1 | the truncation and its error | a number and a size, e.g. "to $\mathcal{O}(v^2)$, tree level, error $\approx10^{-5}$" | a limit quoted as exact, with the first neglected term larger than the effect being discussed |
 | 2 | the arrow | an explicit derivation from the eight-line Lagrangian to the corner | a corner asserted as a separate theory, with no statement of what was dropped |
 | 3 | the known check | a result already established independently, reproduced | a formalism validated only against itself |
 | 4 | the named failure | the effect the corner cannot produce, stated | a corner presented as universal, and an unexplained discrepancy later |
@@ -55,9 +55,9 @@ The fourth is the one that distinguishes a systematic study from a collection of
 
 The statement has a fixed form. *"To $\mathcal{O}(x^n)$ in the coordinate $x$, with the other coordinates at the stated values, the error is the size of the first neglected term."* Nothing shorter is usable, because the reader cannot reconstruct which coordinate dominated.
 
-A worked example, in hydrogen. The electron's speed is $v=Z\alpha c$, so the non-relativistic coordinate is $Z\alpha=7.3\times10^{-3}$ and its square is $5.3\times10^{-5}$. A calculation that keeps terms to $\mathcal{O}(v^2/c^2)$ therefore carries a relative error of order $10^{-5}$ from that coordinate alone, and the honest statement is "error $\approx10^{-5}$, dominated by the relativistic expansion". The fine structure is itself of order $(Z\alpha)^2$, which means a leading-order calculation and a fine-structure calculation differ by an amount comparable to the error of the leading one — the truncation order must be quoted together with the term being discussed, not separately.
+A worked example, in hydrogen. The electron's speed is $v=Z\alpha$, so the non-relativistic coordinate is $Z\alpha=7.3\times10^{-3}$ and its square is $5.3\times10^{-5}$. A calculation that keeps terms to $\mathcal{O}(v^2)$ therefore carries a relative error of order $10^{-5}$ from that coordinate alone, and the honest statement is "error $\approx10^{-5}$, dominated by the relativistic expansion". The fine structure is itself of order $(Z\alpha)^2$, which means a leading-order calculation and a fine-structure calculation differ by an amount comparable to the error of the leading one — the truncation order must be quoted together with the term being discussed, not separately.
 
-**Dominance and quadrature.** Errors from independent coordinates add in quadrature; errors from the same coordinate do not. A calculation at $\mathcal{O}(\alpha)$ and $\mathcal{O}(v^2/c^2)$ has two independent remainders, of order $2.3\times10^{-3}$ and $5.3\times10^{-5}$, and the sum in quadrature is $2.3\times10^{-3}$ — the electroweak one dominates by a factor of forty, and quoting $10^{-5}$ as "the" error would be false. The budget is not a decoration; it decides which correction is worth computing.
+**Dominance and quadrature.** Errors from independent coordinates add in quadrature; errors from the same coordinate do not. A calculation at $\mathcal{O}(\alpha)$ and $\mathcal{O}(v^2)$ has two independent remainders, of order $2.3\times10^{-3}$ and $5.3\times10^{-5}$, and the sum in quadrature is $2.3\times10^{-3}$ — the electroweak one dominates by a factor of forty, and quoting $10^{-5}$ as "the" error would be false. The budget is not a decoration; it decides which correction is worth computing.
 
 One coordinate can swamp another completely. A tree-level width and the same width with one loop differ by $\mathcal{O}(\alpha)$; a matching coefficient computed to $\mathcal{O}(p^2/\Lambda^2)$ but used at $p/\Lambda=1$ has no error bar at all, because the expansion has no small parameter where it is being used. In that case the requirement is to say so and to change corner, not to quote a number.
 
@@ -161,5 +161,5 @@ The named failure is the requirement most often omitted and most useful when pre
 - [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). The six coordinates and why the limits do not commute.
 - [The Eight Corners in One Table](the-eight-corners-in-one-table.html). Every corner with its error and its failure, on one page.
 - [Classical Relativity: The Corner with No Quanta](classical-relativity-the-corner-with-no-quanta.html). Requirement three, worked in full.
-- [Quantum Non-Relativistic: $v/c\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The corner where the failure ledger is shortest.
+- [Quantum Non-Relativistic: $v\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The corner where the failure ledger is shortest.
 - [The Large-Coupling Corner](the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html). The corner with no error bar.

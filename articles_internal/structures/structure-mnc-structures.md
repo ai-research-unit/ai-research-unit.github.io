@@ -113,7 +113,7 @@ and the transpose exchanges the two families. So the matrices vanishing on a fix
 **The socle is the whole algebra.**
 
 $$
-\operatorname{soc}(M_n)=M_n,\qquad M_n\cong(\mathbb{C}^{n})^{\oplus n},\qquad \text{length }n .
+\operatorname{so}(M_n)=M_n,\qquad M_n\cong(\mathbb{C}^{n})^{\oplus n},\qquad \text{length }n .
 $$
 
 **The sum and the union must be kept apart.** The sum of the minimal left ideals is everything, of dimension $n^{2}$; the union is the rank-one locus, of dimension $2n-1$. For $n=4$ the two numbers are $16$ and $7$; the gap grows like $n^{2}$ against $2n$.

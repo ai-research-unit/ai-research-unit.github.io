@@ -62,7 +62,7 @@ $v^2$ the Coulomb solution sets. Remove the Coulomb term and the tower has no sc
 $\partial_\imath G^{a\imath0}=g_s\bar q\gamma^0T^aq$, linearised in the field. Its solution for a point colour charge
 is $A^a_0=g_sT^a/(8\pi^2\,r)$, and the energy of the field is the potential.
 
-**The linearisation's status.** The full equation has the $f^{abc}$ term, and the linearisation drops it. The dropped
+**The linearisation's status.** The full equation has the $f^{ab}$ term, and the linearisation drops it. The dropped
 term is of order $\alpha_s$ relative to the kept one, so the Coulomb solution is exact at order $\alpha_s^0$ in the
 potential's normalization and wrong at order $\alpha_s$ in its shape. That is what the next article in this corner
 prices.
@@ -91,7 +91,7 @@ the tower has four coefficients and one Casimir. The count is the point: four nu
 and the corpus's operator article is where the counting is done.
 
 **What the truncation refuses.** It refuses to extend the tower to $1/m^3$ without new operators, because at that
-order the $d^{abc}$ invariant enters and the colour content is no longer one Casimir. The refusal is a statement about
+order the $d^{ab}$ invariant enters and the colour content is no longer one Casimir. The refusal is a statement about
 the algebra and not about the expansion.
 
 ## The Solutions
@@ -166,7 +166,7 @@ which the effective theory is at its best.
    at leading order.
 5. **The channels' difference.** $\tfrac43+\tfrac16=\tfrac32$, so the octet's potential is the singlet's plus
    $\tfrac32\alpha_s/(2\pi\,r)$.
-6. **The linearisation's error.** The dropped $f^{abc}$ term is $\mathcal O(\alpha_s)$ relative, which at
+6. **The linearisation's error.** The dropped $f^{ab}$ term is $\mathcal O(\alpha_s)$ relative, which at
    $\alpha_s=0.2672$ is $27$ per cent of the kept term.
 
 ## Summary

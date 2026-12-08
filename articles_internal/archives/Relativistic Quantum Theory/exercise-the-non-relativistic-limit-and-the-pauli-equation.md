@@ -13,7 +13,7 @@ Five problems are worked:
 
 1. the Foldy–Wouthuysen elimination of the small component, carried out step by step and to the order at which the first corrections appear;
 2. the minimal substitution $p\to p-q\vec A$ and the electromagnetic terms it produces, including the spin term and the coefficient that fixes $g=2$;
-3. the next order in $1/c$: the relativistic kinetic correction, the Darwin term, and the spin–orbit coupling;
+3. the next order in $1$: the relativistic kinetic correction, the Darwin term, and the spin–orbit coupling;
 4. the Hermiticity of every term, and which terms lie in the Hermitian subspace $\mathbb{B}_{\Psi}$ and which do not;
 5. the physical dimensions of every term.
 
@@ -81,7 +81,7 @@ so $\tilde\nabla_\Phi^2\neq\Box_\Phi$ and no scalar mass can be subtracted from 
 
 **On the parent article.** The parent's non-relativistic section works only to leading order. It factors out the rest energy, eliminates the small component with the approximation $\partial/\partial r'_t\,\tilde{Ξ}_{\mathrm{odd}}\approx 0$, and reads off the Pauli Hamiltonian; it stops there. It contains no spin–orbit and no Darwin term, and it does not perform a systematic Foldy–Wouthuysen transformation. It also does not state the sector ($\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$) status of the intermediate operators it uses. Problems 3 and 4 supply those orders and that status. Where the parent is silent this is stated explicitly and not silently filled in.
 
-All the derivatives below are $\tilde\nabla_\Phi$, $(\tilde\nabla_\Phi)^{\natural}$ and their pure part $D_3$, and no other differential operator appears. Every display carries $\frac{1}{2\pi}$ where a mass is meant and $c$ where a rate meets a length; nothing is set to one. The basis operator that realises the split is the right multiplication by $-i\vec e_z$; it takes the two values $\mp1$, and its side is the right slot; the field is one element $F\in\mathbb B$ split into its two parts, $F=F_L+F_R$, of value $-1$ and $+1$. The side is position: the chirality acts as $F\mapsto-iF\vec e_z$, and the left action $F\mapsto-i\vec e_zF$ is a different element, never used here. Since $\vec e_z=-\omega$ with $\omega$ the pseudoscalar of the frame, $\omega^2=-e_t$, the chirality is also written $F\mapsto iF\omega$; the $i$ in front of it is the central scalar $i$ of the algebra and not $\omega$.
+All the derivatives below are $\tilde\nabla_\Phi$, $(\tilde\nabla_\Phi)^{\natural}$ and their pure part $D_3$, and no other differential operator appears. Every display carries $\frac{1}{2\pi}$ where a mass is meant; the speed, which would turn a rate into a length, is one and does not appear. The basis operator that realises the split is the right multiplication by $-i\vec e_z$; it takes the two values $\mp1$, and its side is the right slot; the field is one element $F\in\mathbb B$ split into its two parts, $F=F_L+F_R$, of value $-1$ and $+1$. The side is position: the chirality acts as $F\mapsto-iF\vec e_z$, and the left action $F\mapsto-i\vec e_zF$ is a different element, never used here. Since $\vec e_z=-\omega$ with $\omega$ the pseudoscalar of the frame, $\omega^2=-e_t$, the chirality is also written $F\mapsto iF\omega$; the $i$ in front of it is the central scalar $i$ of the algebra and not $\omega$.
 
 ### The two Dirac equations
 
@@ -133,11 +133,11 @@ The reduction below is of the one-sided pair, read on the Dirac module. The Fold
 
 **The Hamiltonian.** The pair, read on the module, is the equation of motion
 
-$$i\,\frac{1}{2\pi}\,c\frac{\partial  F}{\partial  r'_t}=HF,
+$$i\,\frac{1}{2\pi}\frac{\partial  F}{\partial  r'_t}=HF,
 \qquad
-H=\beta mc^2+O+qΞ,
+H=\beta m+O+qΞ,
 \qquad
-OF=c\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,F\,\vec e_y=-i\,\frac{1}{2\pi}\,c\bigl(D_{3,A}F\bigr)\vec e_y .
+OF=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,F\,\vec e_y=-i\,\frac{1}{2\pi}\bigl(D_{3,A}F\bigr)\vec e_y .
 $$
 
 The mass term is the grading itself, multiplied by the mass. The kinetic operator $O$ is the pure part of the covariant gradient, multiplied on the right by $\vec e_y$. Both factors are present and both are needed: left multiplication by $\vec e_{\imath}$ with the derivative on one side, and the multiplier $\vec e_y$ on the other, so $O$ is a two-sided operator and not the left multiplication by an element. It is odd because $\vec e_y$ anticommutes with $\vec e_x$; it reverses the chirality because $\vec e_y$ anticommutes with $\vec e_z$ as well. The relations used below are four:
@@ -152,11 +152,11 @@ $$
 O=O^{\dagger},\quad \beta=\beta^{\dagger},
 $$
 
-so that $O$ is odd, $qΞ$ is even, and $H$ is Hermitian. The eigenvalues of $H$ at zero potential are $\pm\sqrt{m^2c^4+c^2\vec\pi^2}$, which is the mass shell $(-2\pi i\tilde\Upsilon_{\Phi})^{\natural}(-2\pi i\tilde\Upsilon_{\Phi})=4\pi^{2}\nu_m^{2}$ of the pair.
+so that $O$ is odd, $qΞ$ is even, and $H$ is Hermitian. The eigenvalues of $H$ at zero potential are $\pm\sqrt{m^{2}+\vec\pi^2}$, which is the mass shell $(-2\pi i\tilde\Upsilon_{\Phi})^{\natural}(-2\pi i\tilde\Upsilon_{\Phi})=4\pi^{2}\nu_m^{2}$ of the pair.
 
 **The two halves.** With $\beta\tilde{Ξ}_{\mathrm{evn}}=+\tilde{Ξ}_{\mathrm{evn}}$ and $\beta\tilde{Ξ}_{\mathrm{odd}}=-\tilde{Ξ}_{\mathrm{odd}}$, the equation of motion reads on the two parts
 
-$$i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{evn}}}{\partial  r'_t}=mc^2\tilde{Ξ}_{\mathrm{evn}}+O\tilde{Ξ}_{\mathrm{odd}}+qΞ\tilde{Ξ}_{\mathrm{evn}},i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{odd}}}{\partial  r'_t}=-mc^2\tilde{Ξ}_{\mathrm{odd}}+O\tilde{Ξ}_{\mathrm{evn}}+qΞ\tilde{Ξ}_{\mathrm{odd}} .
+$$i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{evn}}}{\partial  r'_t}=m\tilde{Ξ}_{\mathrm{evn}}+O\tilde{Ξ}_{\mathrm{odd}}+qΞ\tilde{Ξ}_{\mathrm{evn}},i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{odd}}}{\partial  r'_t}=-m\tilde{Ξ}_{\mathrm{odd}}+O\tilde{Ξ}_{\mathrm{evn}}+qΞ\tilde{Ξ}_{\mathrm{odd}} .
 $$
 
 The even operator $qΞ$ is the electrostatic energy and the odd operator $O$ is what couples the large and the small parts: $O\tilde{Ξ}_{\mathrm{evn}}$ is small and $O\tilde{Ξ}_{\mathrm{odd}}$ is large. This is the system reduced in Problem 1.
@@ -167,50 +167,50 @@ The even operator $qΞ$ is the electrostatic energy and the odd operator $O$ is 
 
 **Solution.**
 
-*Step 1: the split.* The Hamiltonian of the pair is $H=\beta mc^2+O+E$ with
+*Step 1: the split.* The Hamiltonian of the pair is $H=\beta m+O+E$ with
 
 $$
-O=c\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,(\cdot)\,\vec e_y\quad(\text{odd},\ \beta O\beta=-O),
+O=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,(\cdot)\,\vec e_y\quad(\text{odd},\ \beta O\beta=-O),
 \qquad
 E=qΞ\quad(\text{even},\ \beta E\beta=E),
 $$
 
-and the odd operator is the pure part of the covariant gradient, $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{1}{2\pi}\,D_{3,A}$, multiplied on the right by $\vec e_y$. Writing it as $\frac{1}{2\pi}\,c\,\vec \pi$, that is as the left multiplication by an element, would make it even; the right multiplier $\vec e_y$ is what makes it odd, and it is also what reverses the chirality.
+and the odd operator is the pure part of the covariant gradient, $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{1}{2\pi}\,D_{3,A}$, multiplied on the right by $\vec e_y$. Writing it as $\frac{1}{2\pi}\,\vec \pi$, that is as the left multiplication by an element, would make it even; the right multiplier $\vec e_y$ is what makes it odd, and it is also what reverses the chirality.
 
-*Step 2: factoring out the rest energy.* Write $F=\exp(-i\theta_{\mathrm{rst}})\,G$ with $\theta_{\mathrm{rst}}=r'_t\,2\pi\nu_m$. The factor is the central element $\cos\theta_{\mathrm{rst}}-i\sin\theta_{\mathrm{rst}}$, which commutes with every operator of the reduction, so it can be cancelled on both sides. What is left of the mass term is $(\beta-1)mc^2$, which vanishes on the large part and is $-2mc^2$ on the small part, and the parent's two coupled equations follow:
+*Step 2: factoring out the rest energy.* Write $F=\exp(-i\theta_{\mathrm{rst}})\,G$ with $\theta_{\mathrm{rst}}=r'_t\,2\pi\nu_m$. The factor is the central element $\cos\theta_{\mathrm{rst}}-i\sin\theta_{\mathrm{rst}}$, which commutes with every operator of the reduction, so it can be cancelled on both sides. What is left of the mass term is $(\beta-1)m$, which vanishes on the large part and is $-2m$ on the small part, and the parent's two coupled equations follow:
 
 $$i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{evn}}}{\partial  r'_t}=O\tilde{Ξ}_{\mathrm{odd}}+qΞ\tilde{Ξ}_{\mathrm{evn}},
 $$
 
-$$i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{odd}}}{\partial  r'_t}=O\tilde{Ξ}_{\mathrm{evn}}-2mc^2\tilde{Ξ}_{\mathrm{odd}}+qΞ\tilde{Ξ}_{\mathrm{odd}} .
+$$i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{odd}}}{\partial  r'_t}=O\tilde{Ξ}_{\mathrm{evn}}-2m\tilde{Ξ}_{\mathrm{odd}}+qΞ\tilde{Ξ}_{\mathrm{odd}} .
 $$
 
-**Why the rest energy comes out first.** The $-2mc^2$ in the small-part equation is the rest energy already added in, and its presence is what makes the elimination converge. Solving that equation exactly,
+**Why the rest energy comes out first.** The $-2m$ in the small-part equation is the rest energy already added in, and its presence is what makes the elimination converge. Solving that equation exactly,
 
 $$
-\tilde{Ξ}_{\mathrm{odd}}=\frac{1}{i\,\frac{1}{2\pi}\partial_{r'_t}+2mc^2-qΞ}\,O\tilde{Ξ}_{\mathrm{evn}} ,
+\tilde{Ξ}_{\mathrm{odd}}=\frac{1}{i\,\frac{1}{2\pi}\partial_{r'_t}+2m-qΞ}\,O\tilde{Ξ}_{\mathrm{evn}} ,
 $$
 
-the denominator is $2mc^2+\varepsilon-qΞ$ on a field whose temporal eigenvalue is the kinetic energy $\varepsilon=E-mc^2$, so the expansion parameter is $(\varepsilon-qΞ)/(2mc^2)$; it vanishes at rest and is small exactly in the non-relativistic regime. Remove the phase after the elimination instead of before, and the same computation divides by $i\,\frac{1}{2\pi}\partial_{r'_t}+mc^2$, whose eigenvalue is $E\approx mc^2$ and not $\varepsilon$; the parameter is then of order one, the series does not converge, and its first term overshoots by a factor of two. The symptom is unambiguous. The small part comes out as $\sigma\cdot\vec\pi\,\tilde{Ξ}_{\mathrm{evn}}/(mc)$ instead of $/(2mc)$, which turns the leading term into $\vec p^{\,2}/m$ rather than $\vec p^{\,2}/(2m)$. Removing the phase after the expansion instead of before does not repair it either: that order lands on $+\vec p^{\,2}/(4m)$, half the correct kinetic term, an effective mass of $2m$. Neither endpoint is repaired by a local redefinition. A scalar factor, phase or amplitude, multiplies both terms of a differential operator by the same function and leaves the coefficient of $\vec p^{\,2}$ alone, and a momentum-dependent redefinition $1+\alpha\vec p^{\,2}/(m^{2}c^{2})$ changes the kinetic term only at relative order $c^{-2}$, so it cannot undo a factor of two at order $c^{0}$. The order of the two operations is therefore not a matter of taste: the phase first, the elimination second, and the coefficient $1/2m$, with the $g=2$ that it carries, is a consequence of that order.
+the denominator is $2m+\varepsilon-qΞ$ on a field whose temporal eigenvalue is the kinetic energy $\varepsilon=E-m$, so the expansion parameter is $(\varepsilon-qΞ)/(2m)$; it vanishes at rest and is small exactly in the non-relativistic regime. Remove the phase after the elimination instead of before, and the same computation divides by $i\,\frac{1}{2\pi}\partial_{r'_t}+m$, whose eigenvalue is $E\approx m$ and not $\varepsilon$; the parameter is then of order one, the series does not converge, and its first term overshoots by a factor of two. The symptom is unambiguous. The small part comes out as $\sigma\cdot\vec\pi\,\tilde{Ξ}_{\mathrm{evn}}/(m)$ instead of $/(2m)$, which turns the leading term into $\vec p^{\,2}/m$ rather than $\vec p^{\,2}/(2m)$. Removing the phase after the expansion instead of before does not repair it either: that order lands on $+\vec p^{\,2}/(4m)$, half the correct kinetic term, an effective mass of $2m$. Neither endpoint is repaired by a local redefinition. A scalar factor, phase or amplitude, multiplies both terms of a differential operator by the same function and leaves the coefficient of $\vec p^{\,2}$ alone, and a momentum-dependent redefinition $1+\alpha\vec p^{\,2}/(m^{2})$ changes the kinetic term only at relative order $1$, so it cannot undo a factor of two at order $c^{0}$. The order of the two operations is therefore not a matter of taste: the phase first, the elimination second, and the coefficient $1/2m$, with the $g=2$ that it carries, is a consequence of that order.
 
-*Step 3: the leading elimination.* The term $2mc^2\tilde{Ξ}_{\mathrm{odd}}$ dominates the second equation whenever the fields, the kinetic energy and $\partial\tilde{Ξ}_{\mathrm{odd}}/\partial r'_t$ are small compared with $mc^2$. Neglecting the other terms there,
+*Step 3: the leading elimination.* The term $2m\tilde{Ξ}_{\mathrm{odd}}$ dominates the second equation whenever the fields, the kinetic energy and $\partial\tilde{Ξ}_{\mathrm{odd}}/\partial r'_t$ are small compared with $m$. Neglecting the other terms there,
 
 $$
-\tilde{Ξ}_{\mathrm{odd}}=\frac{O}{2mc^2}\,\tilde{Ξ}_{\mathrm{evn}}+O(c^{-3}),
+\tilde{Ξ}_{\mathrm{odd}}=\frac{O}{2m}\,\tilde{Ξ}_{\mathrm{evn}}+O(v^{3}),
 $$
 
-so the small part is of relative order $v/c$, as it must be. Substituting into the first equation eliminates $\tilde{Ξ}_{\mathrm{odd}}$ exactly at this order:
+so the small part is of relative order $v$, as it must be. Substituting into the first equation eliminates $\tilde{Ξ}_{\mathrm{odd}}$ exactly at this order:
 
-$$i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{evn}}}{\partial  r'_t}=\left[\frac{O^2}{2mc^2}+qΞ\right]\tilde{Ξ}_{\mathrm{evn}} ,
+$$i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{evn}}}{\partial  r'_t}=\left[\frac{O^2}{2m}+qΞ\right]\tilde{Ξ}_{\mathrm{evn}} ,
 $$
 
-and on the large part $O^2/(2mc^2)=(\vec\pi^2-\frac{1}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B)/2m$, whose leading term is $\vec\pi^2 c/(2\,m\,c)$ and whose remainder is evaluated in Problem 2.
+and on the large part $O^2/(2m)=(\vec\pi^2-\frac{1}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B)/2m$, whose leading term is $\vec\pi^2/(2\,m)$ and whose remainder is evaluated in Problem 2.
 
 *Step 4: the systematic transformation.* The approximation of Step 3 is the first term of a controlled expansion. The Foldy–Wouthuysen generator is $S=S_1+S_2+\cdots$ with
 
 $$
-S_1=-\frac{i}{2\,m\,c^{2}}\,\beta O
-=-\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,(\cdot)\,\vec e_z
+S_1=-\frac{i}{2\,m}\,\beta O
+=-\frac{1}{2\,m}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,(\cdot)\,\vec e_z
 =\frac{i}{4\pi\nu_m}\bigl(D_{3,A}\cdot\bigr)\vec e_z .
 $$
 
@@ -221,15 +221,15 @@ e^{iS_1}He^{-iS_1}
 =H+i[S_1,H]-\tfrac12[S_1,[S_1,H]]-\tfrac{i}{6}[S_1,[S_1,[S_1,H]]]+\cdots
 $$
 
-the full transformed operator being this expression minus $i\,\frac{1}{2\pi}\,c\partial/\partial r'_t$. Using $\beta O=-O\beta$ and $\beta E=E\beta$, the three elementary commutators are
+the full transformed operator being this expression minus $i\,\frac{1}{2\pi}\partial/\partial r'_t$. Using $\beta O=-O\beta$ and $\beta E=E\beta$, the three elementary commutators are
 
 $$
-i[S_1,\beta mc^2]=-O,\qquad
-i[S_1,O]=\frac{\beta O^2}{mc^2},\qquad
-[S_1,[S_1,\beta mc^2]]=\frac{\beta O^2}{mc^2}.
+i[S_1,\beta m]=-O,\qquad
+i[S_1,O]=\frac{\beta O^2}{m},\qquad
+[S_1,[S_1,\beta m]]=\frac{\beta O^2}{m}.
 $$
 
-The first cancels the odd term $O$. The second contributes $+\frac{\beta O^2}{mc^2}$ to the expansion and the third contributes $-\frac12$ of the same, so together they give $+\frac{\beta O^2}{2mc^2}$, the leading non-relativistic energy. There is also a residual odd operator, of relative order $(v/c)^2$ compared with $O$ for a Coulomb field,
+The first cancels the odd term $O$. The second contributes $+\frac{\beta O^2}{m}$ to the expansion and the third contributes $-\frac12$ of the same, so together they give $+\frac{\beta O^2}{2m}$, the leading non-relativistic energy. There is also a residual odd operator, of relative order $(v)^2$ compared with $O$ for a Coulomb field,
 
 $$
 O_1=i[S_1,E]
@@ -237,25 +237,25 @@ O_1=i[S_1,E]
 =\frac{q}{4\pi\nu_m}\,(\vec E\,\cdot)\,\vec e_z ,
 $$
 
-which the second transformation $S_2=-\frac{i}{2\,m\,c^{2}}\beta O_1$ removes. To the order at which the first physical corrections appear, therefore,
+which the second transformation $S_2=-\frac{i}{2\,m}\beta O_1$ removes. To the order at which the first physical corrections appear, therefore,
 
 $$
-H_1=\beta mc^2+qΞ+\frac{\beta O^2}{2mc^2}+O_1+O(c^{-2}).
+H_1=\beta m+qΞ+\frac{\beta O^2}{2m}+O_1+O(v^{2}).
 $$
 
-The omitted even term of order $c^{-2}$ is the second-order term $-\tfrac12[S_1,[S_1,E]]$; it is evaluated in Problem 3.
+The omitted even term of order $1$ is the second-order term $-\tfrac12[S_1,[S_1,E]]$; it is evaluated in Problem 3.
 
 *Step 5: evaluating $O^2$.* Each term of $O$ ends in the right multiplication by $\vec e_y$, and $\vec e_y\vec e_y=-e_t$, so the two multipliers collapse to a scalar and $O^2$ is a left multiplication by an element:
 
 $$
-O^2=c^2\sum_{j,\imath}\vec e_j\vec e_{\imath}\,\pi_j\pi_{\imath}\,\vec e_y\vec e_y
-=-c^2\sum_{j,\imath}\vec e_j\vec e_{\imath}\,\pi_j\pi_{\imath} .
+O^2=\sum_{j,\imath}\vec e_j\vec e_{\imath}\,\pi_j\pi_{\imath}\,\vec e_y\vec e_y
+=-\sum_{j,\imath}\vec e_j\vec e_{\imath}\,\pi_j\pi_{\imath} .
 $$
 
 The product identity of the algebra, $\vec e_j\vec e_{\imath}=-\delta_{j\imath}+\epsilon_{j\imath l}\vec e_l$, splits the sum into a symmetric and an antisymmetric part. The symmetric part is $-\vec\pi^2$. The antisymmetric part is the commutator, the ordering being kept since $\vec p$ and $\vec A$ do not commute: with $[\pi_j,\pi_{\imath}]=i\,\frac{1}{2\pi}\,q\,\epsilon_{j\imath l}\,B_{l}$ and $\sum_{j<k}\epsilon_{j\imath l}\vec e_j\vec e_{\imath}=\vec e_l$, it gives $i\,\frac{1}{2\pi}\,q\,\vec B$. Hence
 
 $$
-O^2=c^2\left(\vec\pi^2-i\,\frac{1}{2\pi}\,q\,\vec B\right),
+O^2=\left(\vec\pi^2-i\,\frac{1}{2\pi}\,q\,\vec B\right),
 \qquad
 \vec B=\sum_{\imath\in\{x,y,z\}} B_{\imath}\vec e_{\imath} .
 $$
@@ -263,20 +263,20 @@ $$
 This is a left multiplication by an element of the algebra, so it is even, and it commutes with $\beta$. On the large part the element $-i\,\frac{1}{2\pi}\,q\,\vec B$ acts as the matrix $-\frac{1}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B$, under the isomorphism $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$, so
 
 $$
-O^2_{\rm large}=c^2\left(\vec\pi^2-\frac{1}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B\right),
+O^2_{\rm large}=\left(\vec\pi^2-\frac{1}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B\right),
 \qquad
-H_{\rm large}=mc^2+qΞ+\frac{\vec \pi^{2}}{2\,m}-\frac{qc}{4\pi\nu_m}\boldsymbol\sigma\cdot\vec B+O(c^{-2}).
+H_{\rm large}=m+qΞ+\frac{\vec \pi^{2}}{2\,m}-\frac{q}{4\pi\nu_m}\boldsymbol\sigma\cdot\vec B+O(v^{2}).
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 Subtracting the rest energy,
 
 $$
-\boxed{\;i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{evn}}}{\partial  r'_t}=\left[\frac{(p-q\vec A)^{2}}{2\,m}+qΞ-\frac{q\,c}{4\pi\nu_m}\,\boldsymbol\sigma\cdot\vec B\right]\tilde{Ξ}_{\mathrm{evn}}\;}
+\boxed{\;i\,\frac{1}{2\pi}\frac{\partial\tilde{Ξ}_{\mathrm{evn}}}{\partial  r'_t}=\left[\frac{(p-q\vec A)^{2}}{2\,m}+qΞ-\frac{q }{4\pi\nu_m}\,\boldsymbol\sigma\cdot\vec B\right]\tilde{Ξ}_{\mathrm{evn}}\;}
 $$
 
-which is the Pauli equation exactly as the parent reports it. The coefficient $1/2m$ is the whole content of the $g=2$ result of Problem 2: it is produced by the $2mc^2$ in the denominator of the small-component elimination, not put in by hand.
+which is the Pauli equation exactly as the parent reports it. The coefficient $1/2m$ is the whole content of the $g=2$ result of Problem 2: it is produced by the $2m$ in the denominator of the small-component elimination, not put in by hand.
 
 ## Problem 2: Minimal substitution, the electromagnetic terms, and $g=2$
 
@@ -286,7 +286,7 @@ which is the Pauli equation exactly as the parent reports it. The coefficient $1
 
 *Step 1: the substitution.* The minimal coupling of this exercise is a shift of every derivative, $\partial/\partial R_{\imath}\to\partial/\partial R_{\imath}-2\pi iqA_{\imath}$; on the gradient it is $\tilde\nabla_\Phi\to\tilde\nabla_\Phi-2\pi i\,q\,\tilde{A}_{\Phi}$, with $A_{\imath}=(Ξ,-\vec A)$ in this mostly-minus metric, so that $\tilde A_{\Phi}=Ξ e_t-\vec A$. The time component gives
 
-$$i\,\frac{1}{2\pi}\,c\frac{\partial}{\partial  r'_t}\ \longrightarrow\ i\,\frac{1}{2\pi}\,c\frac{\partial}{\partial  r'_t}-qΞ ,
+$$i\,\frac{1}{2\pi}\frac{\partial}{\partial  r'_t}\ \longrightarrow\ i\,\frac{1}{2\pi}\frac{\partial}{\partial  r'_t}-qΞ ,
 $$
 
 and the spatial components give $\vec\pi=p-q\vec A$, that is the pure part of the gradient becomes $D_{3,A}$ with $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{1}{2\pi}\,D_{3,A}$. The electrostatic energy is collected in $V=qΞ$. The sign of the coupling is tied to the metric and to the convention for $A_{\imath}$; the mostly-plus convention often writes the opposite sign. Within this article the statement above is used throughout.
@@ -317,21 +317,21 @@ $$
 which is $-\vec a\cdot\vec b-i\,\boldsymbol\sigma\cdot(\vec a\times\vec b)$ in the matrix reading, and it is valid whenever the coefficients commute with the units, which they do. Applying it to the two factors of $O$ and keeping the ordering, the commutator of Step 2 gives
 
 $$
-O^2=c^2\bigl(\vec\pi^2-i\,\frac{1}{2\pi}\,q\,\vec B\bigr)
+O^2=\bigl(\vec\pi^2-i\,\frac{1}{2\pi}\,q\,\vec B\bigr)
 \ \longleftrightarrow\
-c^2\bigl(\vec\pi^2-\frac{1}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B\bigr)
+\bigl(\vec\pi^2-\frac{1}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B\bigr)
 $$
 
-on the large part, which is the parent's result, with $\frac{1}{2\pi}$ restored. The coefficient carries no power of $c$: the two factors of $c$ in the elimination cancel, since $\tilde{Ξ}_{\mathrm{odd}}=O\tilde{Ξ}_{\mathrm{evn}}/(2mc^2)$ is multiplied by $O$ in the first equation. The identification $\vec S=\frac{1}{4\pi}\boldsymbol\sigma$ gives the spin term
+on the large part, which is the parent's result, with $\frac{1}{2\pi}$ restored. The coefficient carries no power of the speed: the two factors of the speed in the elimination cancel, since $\tilde{Ξ}_{\mathrm{odd}}=O\tilde{Ξ}_{\mathrm{evn}}/(2m)$ is multiplied by $O$ in the first equation. The identification $\vec S=\frac{1}{4\pi}\boldsymbol\sigma$ gives the spin term
 
 $$
--\frac{q\,c}{4\pi\nu_m}\,\boldsymbol\sigma\cdot\vec B=-\frac{q}{m}\,\vec S\cdot\vec B=-\vec\mu\cdot\vec B .
+-\frac{q }{4\pi\nu_m}\,\boldsymbol\sigma\cdot\vec B=-\frac{q}{m}\,\vec S\cdot\vec B=-\vec\mu\cdot\vec B .
 $$
 
 *Step 4: the gyromagnetic factor.* Writing the coupling as $-\vec\mu\cdot\vec B$ identifies
 
 $$
-\vec\mu=\frac{q\,c}{4\pi\nu_m}\boldsymbol\sigma=\frac{q}{m}\,\vec S,\qquad  \vec S=\frac{1}{4\pi}\boldsymbol\sigma .
+\vec\mu=\frac{q }{4\pi\nu_m}\boldsymbol\sigma=\frac{q}{m}\,\vec S,\qquad  \vec S=\frac{1}{4\pi}\boldsymbol\sigma .
 $$
 
 The general parametrization of a magnetic dipole is $\vec\mu=g\dfrac{q}{2m}\vec S$, so that
@@ -348,23 +348,23 @@ $$
 
 whose magnitude at $S_z=\frac{1}{4\pi}$ is one Bohr magneton $\mu_B=ec\dfrac{1}{4\pi\nu_{m_e}}$. The measured anomalous part $a=(g-2)/2\approx\alpha/2\pi$ is a radiative correction that lies outside the equation treated here.
 
-Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_ec}$ is the electron mass length.
+Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_e}$ is the electron mass length.
 
 *Step 5: the biquaternion form.* Under the isomorphism $\mathsf M_2(\vec e_{\imath})=-i\sigma_{\imath}$ the spin components are the elements $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_{\imath}$, and a magnetic field written as the pure real quaternion $\vec B=\sum_{\imath\in\{x,y,z\}} B_{\imath}\vec e_{\imath}$ maps the spin term to
 
 $$
--\frac{q\,c}{4\pi\nu_m}\boldsymbol\sigma\cdot\vec B\ \longleftrightarrow\ -\frac{q\,c}{4\pi\nu_m}\,i\vec B\ \in\ \mathbb{B}_{\Psi} ,
+-\frac{q }{4\pi\nu_m}\boldsymbol\sigma\cdot\vec B\ \longleftrightarrow\ -\frac{q }{4\pi\nu_m}\,i\vec B\ \in\ \mathbb{B}_{\Psi} ,
 $$
 
-the Hermitian element of the informational sector, exactly as the parent states: $(i\vec B)^{*}=i\vec B$, because $(\vec e_{\imath})^{*}=-\vec e_{\imath}$ and the coefficient is imaginary. The kinetic and electrostatic terms are the scalar multiples $(\vec\pi^2 c/(2\,m\,c))e_t$ and $qΞ e_t$ of $\mathbb{B}_{\Psi}$.
+the Hermitian element of the informational sector, exactly as the parent states: $(i\vec B)^{*}=i\vec B$, because $(\vec e_{\imath})^{*}=-\vec e_{\imath}$ and the coefficient is imaginary. The kinetic and electrostatic terms are the scalar multiples $(\vec\pi^2/(2\,m))e_t$ and $qΞ e_t$ of $\mathbb{B}_{\Psi}$.
 
 *Numerical check.* The commutator identity of Step 2 was verified by finite differences on a $41\times41$ grid with spacing $h=0.1$ on $[-2,2]^2$, with $\vec A=(-y,0,0)$, for which $\vec B=(0,0,1)$, and with the smooth test function $\tilde{Ξ}=\exp(-(x^2+y^2))\cos(2x)\sin(3y)$. With $q=1$ and the action in units of $\frac{1}{2\pi}$, the identity $[\pi_x,\pi_y]\tilde{Ξ}=iB_z\tilde{Ξ}$ was confirmed at the interior points with a maximum absolute error $4.8\times10^{-2}$; halving the spacing to $h=0.05$ gave $1.2\times10^{-2}$, the factor four of the second-order central difference.
 
 ## Problem 3: The spin–orbit and Darwin terms at the next order
 
-**Statement.** Extend the elimination to the next order in $1/c$ and obtain the relativistic kinetic correction, the Darwin term, and the spin–orbit coupling.
+**Statement.** Extend the elimination to the next order in $1$ and obtain the relativistic kinetic correction, the Darwin term, and the spin–orbit coupling.
 
-**Solution.** This order is *not* contained in the parent article, which stops at the leading Pauli Hamiltonian. The even terms of order $c^{-2}$ have two sources. The second-order term $-\tfrac12[S_1,[S_1,E]]$ of the first transformation gives the Darwin and spin–orbit couplings; the expansion of the free large-part energy gives the relativistic kinetic correction. The second transformation removes the residual odd term $O_1$ and adds no even term at this order.
+**Solution.** This order is *not* contained in the parent article, which stops at the leading Pauli Hamiltonian. The even terms of order $1$ have two sources. The second-order term $-\tfrac12[S_1,[S_1,E]]$ of the first transformation gives the Darwin and spin–orbit couplings; the expansion of the free large-part energy gives the relativistic kinetic correction. The second transformation removes the residual odd term $O_1$ and adds no even term at this order.
 
 *Step 1: the even term of the first transformation.* From Step 4 of Problem 1,
 
@@ -373,18 +373,18 @@ $$
 =-\frac{i\,q}{4\pi\nu_m}\,(\vec E\,\cdot)\,\vec e_z .
 $$
 
-A direct use of the algebra, with $[S_1,E]$ above and $S_1=-\frac{1}{2\,m\,c}\sum_j\vec e_j\pi_j(\cdot)\vec e_z$, gives
+A direct use of the algebra, with $[S_1,E]$ above and $S_1=-\frac{1}{2\,m}\sum_j\vec e_j\pi_j(\cdot)\vec e_z$, gives
 
 $$
 -\tfrac12[S_1,[S_1,E]]
-=-\frac{q}{8\pi \,m^{2}\,c^{2}}\,i(\vec E\times\vec\pi)
+=-\frac{q}{8\pi \,m^{2}}\,i(\vec E\times\vec\pi)
 -\frac{q}{8\,4\pi^{2}\nu_m^{2}}\,\vec\nabla_\Phi\cdot\vec E .
 $$
 
-The first term comes from the antisymmetric part of $\vec e_j\vec e_{\imath}=-\delta_{j\imath}+\epsilon_{j\imath l}\vec e_l$; the second comes from the symmetric part. Since $\vec\nabla_\Phi\cdot\vec E=-\vec\nabla_\Phi^2V/q$, the second term is the Darwin term $+\frac{1}{4\pi^{2}}\vec\nabla_\Phi^2 V/(8m^2c^2)$. In the large part, $i\vec a$ acts as $\boldsymbol\sigma\cdot\vec a$, so the two terms read
+The first term comes from the antisymmetric part of $\vec e_j\vec e_{\imath}=-\delta_{j\imath}+\epsilon_{j\imath l}\vec e_l$; the second comes from the symmetric part. Since $\vec\nabla_\Phi\cdot\vec E=-\vec\nabla_\Phi^2V/q$, the second term is the Darwin term $+\frac{1}{4\pi^{2}}\vec\nabla_\Phi^2 V/(8m^{2})$. In the large part, $i\vec a$ acts as $\boldsymbol\sigma\cdot\vec a$, so the two terms read
 
 $$
--\frac{q}{8\pi \,m^{2}\,c^{2}}\,\boldsymbol\sigma\cdot(\vec E\times\vec\pi)
+-\frac{q}{8\pi \,m^{2}}\,\boldsymbol\sigma\cdot(\vec E\times\vec\pi)
 -\frac{q}{8\,4\pi^{2}\nu_m^{2}}\,\vec\nabla_\Phi\cdot\vec E .
 $$
 
@@ -399,68 +399,68 @@ This is the Darwin term. Its Hermiticity is immediate: $\vec\nabla_\Phi\cdot\vec
 *Step 3: the spin–orbit term.* Since $\vec\nabla_\Phi V=q\nablaΞ=-q\vec E$,
 
 $$
--\frac{q}{8\pi \,m^{2}\,c^{2}}\boldsymbol\sigma\cdot(\vec E\times\vec\pi)
-=\frac{1}{8\pi \,m^{2}\,c^{2}}\,\boldsymbol\sigma\cdot(\vec\nabla_\Phi V\times\vec\pi)
-=\frac{1}{8\pi \,m^{2}\,c^{2}}\,\frac1r\frac{dV}{dr}\,\boldsymbol\sigma\cdot\vec L
+-\frac{q}{8\pi \,m^{2}}\boldsymbol\sigma\cdot(\vec E\times\vec\pi)
+=\frac{1}{8\pi \,m^{2}}\,\boldsymbol\sigma\cdot(\vec\nabla_\Phi V\times\vec\pi)
+=\frac{1}{8\pi \,m^{2}}\,\frac1r\frac{dV}{dr}\,\boldsymbol\sigma\cdot\vec L
 \qquad(\text{central }V),
 $$
 
-where $\vec E\times\vec\pi$ has been written with $\vec E=-\vec\nabla_\PhiΞ$. For a central electrostatic field, whose vector potential may be neglected so that $\vec\pi\to p$, the last factor is the standard spin–orbit coupling with $\vec L=\vec r\times p$ and $\vec S=\frac{1}{4\pi}\boldsymbol\sigma$. The coefficient $1/(4m^2c^2)$ already contains the Thomas factor of $\tfrac12$: a naive Lorentz transformation to the instantaneous rest frame of the electron would give twice this value, and the factor of $\tfrac12$ is the Thomas precession correction. With $\vec S=\frac{1}{4\pi}\boldsymbol\sigma$, the term reads $\dfrac{1}{2m^2c^2}\dfrac1r\dfrac{dV}{dr}\vec L\cdot\vec S$, the standard spin–orbit coupling.
+where $\vec E\times\vec\pi$ has been written with $\vec E=-\vec\nabla_\PhiΞ$. For a central electrostatic field, whose vector potential may be neglected so that $\vec\pi\to p$, the last factor is the standard spin–orbit coupling with $\vec L=\vec r\times p$ and $\vec S=\frac{1}{4\pi}\boldsymbol\sigma$. The coefficient $1/(4m^{2})$ already contains the Thomas factor of $\tfrac12$: a naive Lorentz transformation to the instantaneous rest frame of the electron would give twice this value, and the factor of $\tfrac12$ is the Thomas precession correction. With $\vec S=\frac{1}{4\pi}\boldsymbol\sigma$, the term reads $\dfrac{1}{2m^{2}}\dfrac1r\dfrac{dV}{dr}\vec L\cdot\vec S$, the standard spin–orbit coupling.
 
-*Step 4: the relativistic kinetic correction.* The free large-part energy is the expansion of $\sqrt{m^2c^4+O^2}$, and the next term is fixed by the same $O^2$:
-
-$$
-\sqrt{m^2c^4+O^2}
-=mc^2+\frac{O^2}{2mc^2}-\frac{O^4}{8m^3c^6}+\cdots .
-$$
-
-In the large part $O^4=c^4(\boldsymbol\sigma\cdot\vec\pi)^4$, so the correction is
+*Step 4: the relativistic kinetic correction.* The free large-part energy is the expansion of $\sqrt{m^{2}+O^2}$, and the next term is fixed by the same $O^2$:
 
 $$
--\frac{(\boldsymbol\sigma\cdot\vec\pi)^4}{8m^3c^2}
-=-\frac{1}{8m^3c^2}\bigl(\vec\pi^2-i\,\frac{1}{2\pi}\,q\,\vec B\bigr)^2 .
+\sqrt{m^{2}+O^2}
+=m+\frac{O^2}{2m}-\frac{O^4}{8m^{3}}+\cdots .
 $$
 
-It is $(\boldsymbol\sigma\cdot\vec\pi)^4$, not $\vec\pi^4$, because $(\boldsymbol\sigma\cdot\vec\pi)^2=\vec\pi^2-\frac{1}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B$; the difference is of the same $c^{-2}$ order and is not dropped.
+In the large part $O^4=(\boldsymbol\sigma\cdot\vec\pi)^4$, so the correction is
 
-*Step 5: the second generator and the assembled Hamiltonian.* The odd remainder is $O_1$, and the transformation that removes it is $S_2=-\frac{i}{2\,m\,c^{2}}\beta O_1$. With $O_1$ from Problem 1 and $\beta(\vec E\,\cdot)\vec e_z=i(\vec E\,\cdot)\vec e_y$,
+$$
+-\frac{(\boldsymbol\sigma\cdot\vec\pi)^4}{8m^{2}}
+=-\frac{1}{8m^{2}}\bigl(\vec\pi^2-i\,\frac{1}{2\pi}\,q\,\vec B\bigr)^2 .
+$$
+
+It is $(\boldsymbol\sigma\cdot\vec\pi)^4$, not $\vec\pi^4$, because $(\boldsymbol\sigma\cdot\vec\pi)^2=\vec\pi^2-\frac{1}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B$; the difference is of the same $1$ order and is not dropped.
+
+*Step 5: the second generator and the assembled Hamiltonian.* The odd remainder is $O_1$, and the transformation that removes it is $S_2=-\frac{i}{2\,m}\beta O_1$. With $O_1$ from Problem 1 and $\beta(\vec E\,\cdot)\vec e_z=i(\vec E\,\cdot)\vec e_y$,
 
 $$
 \beta O_1=\frac{i\,q}{4\pi\nu_m}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} E_{\imath}\,(\cdot)\,\vec e_y,
 \qquad
-S_2=-\frac{i}{2\,m\,c^{2}}\beta O_1=\frac{q}{8\pi \,c^{3}\,m^{2}}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} E_{\imath}\,(\cdot)\,\vec e_y .
+S_2=-\frac{i}{2\,m}\beta O_1=\frac{q}{8\pi \,\,m^{2}}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath} E_{\imath}\,(\cdot)\,\vec e_y .
 $$
 
 The transformation cancels $O_1$; its even terms are of higher order and are dropped. Collecting the leading and next-to-leading orders, the large-part Hamiltonian is
 
 $$
 \boxed{\;
-H=\frac{\vec \pi^{2}}{2\,m}+qΞ-\frac{q\,c}{4\pi\nu_m}\boldsymbol\sigma\cdot\vec B
--\frac{(\boldsymbol\sigma\cdot\vec\pi)^4}{8m^3c^2}
+H=\frac{\vec \pi^{2}}{2\,m}+qΞ-\frac{q }{4\pi\nu_m}\boldsymbol\sigma\cdot\vec B
+-\frac{(\boldsymbol\sigma\cdot\vec\pi)^4}{8m^{2}}
 +\frac{1}{8\,4\pi^{2}\nu_m^{2}}\vec\nabla_\Phi^2 V
--\frac{q}{8\pi \,m^{2}\,c^{2}}\boldsymbol\sigma\cdot(\vec E\times\vec\pi)
+-\frac{q}{8\pi \,m^{2}}\boldsymbol\sigma\cdot(\vec E\times\vec\pi)
 \;}
 $$
 
-to relative order $c^{-2}$. The first three terms are the Pauli Hamiltonian of Problem 1; the last three are the corrections that the parent article does not reach.
+to relative order $1$. The first three terms are the Pauli Hamiltonian of Problem 1; the last three are the corrections that the parent article does not reach.
 
-*Step 6: numerical verification against the exact Dirac spectrum.* The three corrections are fixed by their coefficients; a single overall check is therefore decisive. In a hydrogenic atom with nuclear charge $\mathfrak{Z}$, the first-order shifts of the three corrections are the standard ones, each carrying the rest energy $m\,c^{2}$,
-
-$$
-\delta E_{\rm kin}=-\frac{m\,c^{2}(\mathfrak{Z}\alpha)^4}{2n^3}\!\left[\frac{1}{\ell+\tfrac12}-\frac{3}{4n}\right],
-$$
+*Step 6: numerical verification against the exact Dirac spectrum.* The three corrections are fixed by their coefficients; a single overall check is therefore decisive. In a hydrogenic atom with nuclear charge $\mathfrak{Z}$, the first-order shifts of the three corrections are the standard ones, each carrying the rest energy $m$,
 
 $$
-\delta E_{\rm SO}=\frac{m\,c^{2}(\mathfrak{Z}\alpha)^4}{2n^3}\,\frac{j(j+1)-\ell(\ell+1)-\tfrac34}{2\ell(\ell+\tfrac12)(\ell+1)}\quad(\ell\neq0),
+\delta E_{\rm kin}=-\frac{m(\mathfrak{Z}\alpha)^4}{2n^3}\!\left[\frac{1}{\ell+\tfrac12}-\frac{3}{4n}\right],
 $$
 
 $$
-\delta E_{\rm D}=\frac{m\,c^{2}(\mathfrak{Z}\alpha)^4}{2n^3}\quad(\ell=0),
+\delta E_{\rm SO}=\frac{m(\mathfrak{Z}\alpha)^4}{2n^3}\,\frac{j(j+1)-\ell(\ell+1)-\tfrac34}{2\ell(\ell+\tfrac12)(\ell+1)}\quad(\ell\neq0),
+$$
+
+$$
+\delta E_{\rm D}=\frac{m(\mathfrak{Z}\alpha)^4}{2n^3}\quad(\ell=0),
 \qquad
 \delta E_{\rm D}=0\quad(\ell\neq0),
 $$
 
-with the exact Dirac shift $\delta E_{\rm exact}=-\dfrac{m(\mathfrak{Z}\alpha)^4}{2n^3}\Bigl[\dfrac{1}{j+\tfrac12}-\dfrac{3}{4n}\Bigr]$. Evaluating all of these with exact rational arithmetic for every level with $n\le6$ (36 levels, with $j$ the total angular momentum, $j=\ell\pm\tfrac12$ and one value at $\ell=0$), the sum $\delta E_{\rm kin}+\delta E_{\rm SO}+\delta E_{\rm D}$ equals $\delta E_{\rm exact}$ in every case, with difference exactly $0$. The coefficients are also those of the two sources named at the head of this problem: the binomial coefficients $1,\tfrac12,-\tfrac18$ of $\sqrt{m^2c^4+O^2}$ and the Darwin coefficient $+\tfrac18$ of the second-order term.
+with the exact Dirac shift $\delta E_{\rm exact}=-\dfrac{m(\mathfrak{Z}\alpha)^4}{2n^3}\Bigl[\dfrac{1}{j+\tfrac12}-\dfrac{3}{4n}\Bigr]$. Evaluating all of these with exact rational arithmetic for every level with $n\le6$ (36 levels, with $j$ the total angular momentum, $j=\ell\pm\tfrac12$ and one value at $\ell=0$), the sum $\delta E_{\rm kin}+\delta E_{\rm SO}+\delta E_{\rm D}$ equals $\delta E_{\rm exact}$ in every case, with difference exactly $0$. The coefficients are also those of the two sources named at the head of this problem: the binomial coefficients $1,\tfrac12,-\tfrac18$ of $\sqrt{m^{2}+O^2}$ and the Darwin coefficient $+\tfrac18$ of the second-order term.
 
 ## Problem 4: Hermiticity and the $\mathbb{B}_{\Psi}/\mathbb{B}_{\Phi}$ decomposition
 
@@ -470,12 +470,12 @@ with the exact Dirac shift $\delta E_{\rm exact}=-\dfrac{m(\mathfrak{Z}\alpha)^4
 
 *Step 1: Hermiticity.* Each term of the Hamiltonian of Problem 3 is Hermitian:
 
-- $\vec\pi^2 c/(2\,m\,c)$: $\pi_i^\dagger=\pi_i$, hence $\sum_i\pi_i^2$ is Hermitian;
+- $\vec\pi^2/(2\,m)$: $\pi_i^\dagger=\pi_i$, hence $\sum_i\pi_i^2$ is Hermitian;
 - $qΞ$: multiplication by the real function $qΞ$, Hermitian;
-- $-\frac{q\,c}{4\pi\nu_m}\boldsymbol\sigma\cdot\vec B$: $\sigma_{\imath}$ and the real field $B_{\imath}$ are Hermitian;
-- $-\dfrac{(\boldsymbol\sigma\cdot\vec\pi)^4}{8m^3c^2}$: minus a real multiple of the square of the Hermitian $(\boldsymbol\sigma\cdot\vec\pi)^2$;
+- $-\frac{q }{4\pi\nu_m}\boldsymbol\sigma\cdot\vec B$: $\sigma_{\imath}$ and the real field $B_{\imath}$ are Hermitian;
+- $-\dfrac{(\boldsymbol\sigma\cdot\vec\pi)^4}{8m^{2}}$: minus a real multiple of the square of the Hermitian $(\boldsymbol\sigma\cdot\vec\pi)^2$;
 - $\frac{1}{8\,4\pi^{2}\nu_m^{2}}\vec\nabla_\Phi^2 V$: multiplication by a real function;
-- $-\frac{q}{8\pi \,m^{2}\,c^{2}}\boldsymbol\sigma\cdot(\vec E\times\vec\pi)$: this is the one term whose Hermiticity is not automatic. Using $[\pi_i,E_j]=-i\,\frac{1}{2\pi}\partial/\partial r_i\,E_j$,
+- $-\frac{q}{8\pi \,m^{2}}\boldsymbol\sigma\cdot(\vec E\times\vec\pi)$: this is the one term whose Hermiticity is not automatic. Using $[\pi_i,E_j]=-i\,\frac{1}{2\pi}\partial/\partial r_i\,E_j$,
 
 $$
 (\vec E\times\vec\pi)_i^\dagger=(\vec E\times\vec\pi)_i+i\,\frac{1}{2\pi}\,(\vec\nabla_\Phi\times\vec E)_i ,
@@ -487,20 +487,20 @@ so the term is Hermitian if and only if $\vec\nabla_\Phi\times\vec E=0$, its fai
 
 | Term of $H$ | Biquaternion representative | Sector |
 |+-|+-|+-|
-| $\vec\pi^2 c/(2\,m\,c)$ | $(\vec\pi^2 c/(2\,m\,c))\,e_t$ | $\mathbb{B}_{\Psi}$ |
+| $\vec\pi^2/(2\,m)$ | $(\vec\pi^2/(2\,m))\,e_t$ | $\mathbb{B}_{\Psi}$ |
 | $qΞ$ | $(qΞ)\,e_t$ | $\mathbb{B}_{\Psi}$ |
-| $-\frac{q\,c}{4\pi\nu_m}\boldsymbol\sigma\cdot\vec B$ | $-\frac{q\,c}{4\pi\nu_m}\,i\vec B$ | $\mathbb{B}_{\Psi}$ |
-| $-\dfrac{(\boldsymbol\sigma\cdot\vec\pi)^4}{8m^3c^2}$ | $-\dfrac{1}{8m^3c^2}\bigl(\vec\pi^2-i\,\frac{1}{2\pi}\,q\,\vec B\bigr)^2$ | $\mathbb{B}_{\Psi}$ |
+| $-\frac{q }{4\pi\nu_m}\boldsymbol\sigma\cdot\vec B$ | $-\frac{q }{4\pi\nu_m}\,i\vec B$ | $\mathbb{B}_{\Psi}$ |
+| $-\dfrac{(\boldsymbol\sigma\cdot\vec\pi)^4}{8m^{2}}$ | $-\dfrac{1}{8m^{2}}\bigl(\vec\pi^2-i\,\frac{1}{2\pi}\,q\,\vec B\bigr)^2$ | $\mathbb{B}_{\Psi}$ |
 | $\frac{1}{8\,4\pi^{2}\nu_m^{2}}\vec\nabla_\Phi^2 V$ | $\frac{1}{8\,4\pi^{2}\nu_m^{2}}(\vec\nabla_\Phi^2V)\,e_t$ | $\mathbb{B}_{\Psi}$ |
-| $-\frac{q}{8\pi \,m^{2}\,c^{2}}\boldsymbol\sigma\cdot(\vec E\times\vec\pi)$ | $-\frac{q}{8\pi \,m^{2}\,c^{2}}\,i(\vec E\times\vec\pi)$ | $\mathbb{B}_{\Psi}$ |
+| $-\frac{q}{8\pi \,m^{2}}\boldsymbol\sigma\cdot(\vec E\times\vec\pi)$ | $-\frac{q}{8\pi \,m^{2}}\,i(\vec E\times\vec\pi)$ | $\mathbb{B}_{\Psi}$ |
 
 Every term of the reduced, two-component Hamiltonian is Hermitian, hence every term lands in $\mathbb{B}_{\Psi}$. This is the precise content of the parent's remark that the spin term is an observable of the informational sector; the remark applies term by term. Each representative is a left multiplication by an element, which is what makes the identification possible at all.
 
 *Step 3: what does not land in $\mathbb{B}_{\Psi}$.* Three classes of object in the reduction do not.
 
-1. **The right multiplications.** The mass term $\beta mc^2$ multiplies by $i\vec e_x$ on the right, and the odd operator $O$ ends in a right multiplication by $\vec e_y$. The two multipliers are $i\vec e_x$, which is Hermitian, and $\vec e_y$, which is anti-Hermitian; each operator is Hermitian anyway, because the left factor $\vec e_{\imath}$ is anti-Hermitian too and a product of two anti-Hermitian factors with a Hermitian $\pi_{\imath}$ between them is Hermitian. What matters is that neither operator is a left multiplication, so no element of $\mathbb B$ represents either. This is why the four-component Hamiltonian is not an element of $\mathbb B$ and why a transformation is needed before the biquaternion identification can be made: the Foldy–Wouthuysen transformation is exactly the operation that replaces the two-sided operators by left multiplications and leaves a sum of elements of $\mathbb{B}_{\Psi}$. A right multiplication is a different operator from the left multiplication by the same element, and neither may be substituted for the other.
+1. **The right multiplications.** The mass term $\beta m$ multiplies by $i\vec e_x$ on the right, and the odd operator $O$ ends in a right multiplication by $\vec e_y$. The two multipliers are $i\vec e_x$, which is Hermitian, and $\vec e_y$, which is anti-Hermitian; each operator is Hermitian anyway, because the left factor $\vec e_{\imath}$ is anti-Hermitian too and a product of two anti-Hermitian factors with a Hermitian $\pi_{\imath}$ between them is Hermitian. What matters is that neither operator is a left multiplication, so no element of $\mathbb B$ represents either. This is why the four-component Hamiltonian is not an element of $\mathbb B$ and why a transformation is needed before the biquaternion identification can be made: the Foldy–Wouthuysen transformation is exactly the operation that replaces the two-sided operators by left multiplications and leaves a sum of elements of $\mathbb{B}_{\Psi}$. A right multiplication is a different operator from the left multiplication by the same element, and neither may be substituted for the other.
 
-2. **The anti-Hermitian generator.** $S_1$ is Hermitian, so $iS_1$ is anti-Hermitian: it plays the rôle that the elements of $\mathbb{B}_{\Phi}$ play in the companion quantum article, where the Lie algebra of the $*$-unitary group is $\mathbb{B}_{\Phi}$. It is not itself in $\mathbb{B}_{\Phi}$, because it is built from right multiplications and is not a left multiplication by an element. The two gradings must not be conflated: the Foldy–Wouthuysen grading is by conjugation with $\beta$, the $\mathbb{B}_{\Psi}/\mathbb{B}_{\Phi}$ grading is by ${}^{*}$. Thus the odd operator $O$ is Foldy–Wouthuysen-odd and Hermitian, yet it is not the left multiplication by the element $\frac{1}{2\pi}\,c\,\vec \pi$ — that element acts on one side and is even — and the identification of "odd" with "not in $\mathbb{B}_{\Psi}$" is incorrect.
+2. **The anti-Hermitian generator.** $S_1$ is Hermitian, so $iS_1$ is anti-Hermitian: it plays the rôle that the elements of $\mathbb{B}_{\Phi}$ play in the companion quantum article, where the Lie algebra of the $*$-unitary group is $\mathbb{B}_{\Phi}$. It is not itself in $\mathbb{B}_{\Phi}$, because it is built from right multiplications and is not a left multiplication by an element. The two gradings must not be conflated: the Foldy–Wouthuysen grading is by conjugation with $\beta$, the $\mathbb{B}_{\Psi}/\mathbb{B}_{\Phi}$ grading is by ${}^{*}$. Thus the odd operator $O$ is Foldy–Wouthuysen-odd and Hermitian, yet it is not the left multiplication by the element $\frac{1}{2\pi}\,\vec \pi$ — that element acts on one side and is even — and the identification of "odd" with "not in $\mathbb{B}_{\Psi}$" is incorrect.
 
 3. **The real structure and the mass term.** In the biquaternion equation the conjugation $\flat=-{}^{*}$ is the algebra's real structure. It maps $\mathbb{B}_{\Psi}$ to $\mathbb{B}_{\Phi}$ and fixes $\mathbb{B}_{\Phi}$: if $F\in\mathbb{B}_{\Psi}$ then $F^\flat=-F\in\mathbb{B}_{\Phi}$, and if $F\in\mathbb{B}_{\Phi}$ then $F^\flat=F$. Its action is diagonal on the sector decomposition with opposite signs $\mp1$: a coupling built on $\flat$ — a Majorana-type mass, $mF^\flat$ — would carry those opposite signs. The parent's mass term is not that coupling; it is the linear, chirality-off-diagonal pair $\tilde\nabla_\Phi F_R=mF_L$, $(\tilde\nabla_\Phi)^{\natural}F_L=mF_R$, which relates the two parts of the chirality and leaves each element's sector membership untouched. The operation that exchanges the two sectors is multiplication by the central $i$. The rest-energy factor that is removed before the reduction, the central element $\cos\theta_{\mathrm{rst}}-i\sin\theta_{\mathrm{rst}}$ with $\theta_{\mathrm{rst}}=r'_t\,2\pi\nu_m$, is not Hermitian either: the conjugation inverts $\theta_{\mathrm{rst}}$, so the element is fixed by ${}^{*}$ neither as it stands nor after multiplication by $-1$, and it lies in neither $\mathbb{B}_{\Psi}$ nor $\mathbb{B}_{\Phi}$. The phase that removes the mass term from a $\beta$-diagonal equation, $\exp(-i\beta\theta_{\mathrm{rst}})=\cos\theta_{\mathrm{rst}}\,e_t+\sin\theta_{\mathrm{rst}}\,\vec e_x$, is a right multiplication, and it splits the other way: its scalar part lies in $\mathbb{B}_{\Psi}$ and its pure part in $\mathbb{B}_{\Phi}$, since $\vec e_x$ is anti-Hermitian. Either way the rest-energy factor is a phase and not an observable, and it must be factored out before a two-component (hence $\mathbb{B}_{\Psi}$) description of the dynamics is reached.
 
@@ -515,7 +515,7 @@ Every term of the reduced, two-component Hamiltonian is Hermitian, hence every t
 | $O_1$ | the element $\vec E$ | $\vec e_z$ | two-sided |
 | $S_2$ | the element $\vec E$ | $\vec e_y$ | two-sided |
 | $O^2$ | $\vec e_j\vec e_{\imath}$, with $\pi_j\pi_{\imath}$ | $e_t$, the two $\vec e_y$ having collapsed | left multiplication by an element |
-| $\vec\pi^2$, $qΞ$, $\boldsymbol\sigma\cdot\vec B$, the $c^{-2}$ terms | an element of $\mathbb{B}_{\Psi}$ | $e_t$ | left multiplication by an element |
+| $\vec\pi^2$, $qΞ$, $\boldsymbol\sigma\cdot\vec B$, the $1$ terms | an element of $\mathbb{B}_{\Psi}$ | $e_t$ | left multiplication by an element |
 
 No other right multiplication and no other differential operator occurs in the reduction: the only derivative is the pure part of the gradient, $\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}=-i\,\frac{1}{2\pi}\,D_{3,A}$, and it always appears with the single left element $\vec e_{\imath}$ shown. The elements $\vec e_y$ and $\vec e_z$ that close $O$, $S_1$, $O_1$ and $S_2$ are the only right multipliers, and no symbol of the article stands for an operator whose sides are left unstated.
 
@@ -536,12 +536,12 @@ The non-relativistic limit of the biquaternion Dirac equation was carried throug
 The Foldy–Wouthuysen elimination of the small component, executed systematically with the generator
 
 $$
-S_1=-\frac{i}{2\,m\,c^{2}}\beta O=-\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,(\cdot)\,\vec e_z=\frac{i}{4\pi\nu_m}\bigl(D_{3,A}\cdot\bigr)\vec e_z ,
+S_1=-\frac{i}{2\,m}\beta O=-\frac{1}{2\,m}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}\,(\cdot)\,\vec e_z=\frac{i}{4\pi\nu_m}\bigl(D_{3,A}\cdot\bigr)\vec e_z ,
 $$
 
-produces the Pauli Hamiltonian $i\,\frac{1}{2\pi}\,c\partial\tilde{Ξ}_{\mathrm{evn}}/\partial r'_t=\bigl[\vec\pi^2 c/(2\,m\,c)+qΞ-(qc/\nu_m/2)\boldsymbol\sigma\cdot\vec B\bigr]\tilde{Ξ}_{\mathrm{evn}}$, reproducing the parent article. The minimal substitution in the gradient, $\tilde\nabla_\Phi\to\tilde\nabla_\Phi-2\pi i\,q\,\tilde{A}_{\Phi}$, gives $[\pi_i,\pi_j]=i\,\frac{1}{2\pi}\,q\,\epsilon_{\imath\jmath\ell}\,B_{\imath}$ and $(\boldsymbol\sigma\cdot\vec\pi)^2=\vec\pi^2-\frac{1}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B$, and the coefficient $1/2m$ produced by the elimination fixes $g=2$ and $\vec\mu=(q/m)\vec S$, hence $\mu_B=ec\dfrac{1}{4\pi\nu_{m_e}}$ for the electron. At the next order in $1/c$, the second-order term $-\tfrac12[S_1,[S_1,E]]$ of the first transformation gives the Darwin term $+\frac{1}{4\pi^{2}}\vec\nabla_\Phi^2 V/(8m^2c^2)=-(\frac{q}{8\,4\pi^{2}\nu_m^{2}})\vec\nabla_\Phi\cdot\vec E$ and the spin–orbit coupling $-(\frac{q}{8\pi \,m^{2}\,c^{2}})\boldsymbol\sigma\cdot(\vec E\times\vec\pi)=(\frac{1}{8\pi \,m^{2}\,c^{2}})r^{-1}(dV/dr)\boldsymbol\sigma\cdot\vec L$, while the expansion of the free large-part energy gives the relativistic kinetic correction $-(\boldsymbol\sigma\cdot\vec\pi)^4/(8m^3c^2)$. The second transformation removes the residual odd term $O_1$ and adds no even term at this order. Summed, these reproduce the exact Dirac fine structure of hydrogenic ions for 36 levels with $n\le6$, with difference exactly zero.
+produces the Pauli Hamiltonian $i\,\frac{1}{2\pi}\partial\tilde{Ξ}_{\mathrm{evn}}/\partial r'_t=\bigl[\vec\pi^2/(2\,m)+qΞ-(qc/\nu_m/2)\boldsymbol\sigma\cdot\vec B\bigr]\tilde{Ξ}_{\mathrm{evn}}$, reproducing the parent article. The minimal substitution in the gradient, $\tilde\nabla_\Phi\to\tilde\nabla_\Phi-2\pi i\,q\,\tilde{A}_{\Phi}$, gives $[\pi_i,\pi_j]=i\,\frac{1}{2\pi}\,q\,\epsilon_{\imath\jmath\ell}\,B_{\imath}$ and $(\boldsymbol\sigma\cdot\vec\pi)^2=\vec\pi^2-\frac{1}{2\pi}\,q\,\boldsymbol{\sigma}\,\vec B$, and the coefficient $1/2m$ produced by the elimination fixes $g=2$ and $\vec\mu=(q/m)\vec S$, hence $\mu_B=ec\dfrac{1}{4\pi\nu_{m_e}}$ for the electron. At the next order in $1$, the second-order term $-\tfrac12[S_1,[S_1,E]]$ of the first transformation gives the Darwin term $+\frac{1}{4\pi^{2}}\vec\nabla_\Phi^2 V/(8m^{2})=-(\frac{q}{8\,4\pi^{2}\nu_m^{2}})\vec\nabla_\Phi\cdot\vec E$ and the spin–orbit coupling $-(\frac{q}{8\pi \,m^{2}})\boldsymbol\sigma\cdot(\vec E\times\vec\pi)=(\frac{1}{8\pi \,m^{2}})r^{-1}(dV/dr)\boldsymbol\sigma\cdot\vec L$, while the expansion of the free large-part energy gives the relativistic kinetic correction $-(\boldsymbol\sigma\cdot\vec\pi)^4/(8m^{2})$. The second transformation removes the residual odd term $O_1$ and adds no even term at this order. Summed, these reproduce the exact Dirac fine structure of hydrogenic ions for 36 levels with $n\le6$, with difference exactly zero.
 
-Every term of the reduced Hamiltonian is Hermitian and therefore lies in $\mathbb{B}_{\Psi}$. The objects that do not are the two-sided operators of the reduction — the mass term $\beta mc^2$ and the odd operator $O$, which end in right multiplications by $i\vec e_x$ and by $\vec e_y$ and so are not left multiplications by an element — together with the anti-Hermitian generator $iS_1$ and the rest-energy phase, which is not Hermitian and belongs to neither sector. The real structure $\flat$ — whose opposite-sign action on the sectors a Majorana-type coupling would carry — is not the parent's mass term, which is the linear coupling of the two chiralities. The Foldy–Wouthuysen grading by $\beta$ must not be confused with the $\mathbb{B}_{\Psi}/\mathbb{B}_{\Phi}$ grading by ${}^{*}$. All terms are energies, the three corrections carrying the expected $c^{-2}$.
+Every term of the reduced Hamiltonian is Hermitian and therefore lies in $\mathbb{B}_{\Psi}$. The objects that do not are the two-sided operators of the reduction — the mass term $\beta m$ and the odd operator $O$, which end in right multiplications by $i\vec e_x$ and by $\vec e_y$ and so are not left multiplications by an element — together with the anti-Hermitian generator $iS_1$ and the rest-energy phase, which is not Hermitian and belongs to neither sector. The real structure $\flat$ — whose opposite-sign action on the sectors a Majorana-type coupling would carry — is not the parent's mass term, which is the linear coupling of the two chiralities. The Foldy–Wouthuysen grading by $\beta$ must not be confused with the $\mathbb{B}_{\Psi}/\mathbb{B}_{\Phi}$ grading by ${}^{*}$. All terms are energies, the three corrections carrying the expected $1$.
 
 ## Summary of Notation
 
@@ -558,15 +558,15 @@ Every term of the reduced Hamiltonian is Hermitian and therefore lies in $\mathb
 | $-2\pi i\tilde\Upsilon_{\Phi}=2\pi\nu_t^{\prime}-2\pi i\vec\nu_\Phi$ | Symbol of the gradient on a plane wave; $(-2\pi i\tilde\Upsilon_{\Phi})^{\natural}(-2\pi i\tilde\Upsilon_{\Phi})=4\pi^{2}\nu_t^{\prime\,2}-\lvert2\pi\vec\nu_\Phi\rvert^2$ |
 | $F=F_L+F_R$; $\Gamma F=-iF\vec e_z$ | The field and its chirality, values $\mp1$ |
 | $\beta F=iF\vec e_x$, $\beta^2=1$, $\beta\Gamma=-\Gamma\beta$ | The mass grading; $\beta O=-O\beta$ |
-| $O=c\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}(\cdot)\vec e_y=-i\,\frac{1}{2\pi}\,c\,D_{3,A}\,\vec e_{y}$ | The odd operator; $O^2=c^2(\vec\pi^2-i\,\frac{1}{2\pi}\,q\,\vec B)$ |
+| $O=\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}(\cdot)\vec e_y=-i\,\frac{1}{2\pi}\,D_{3,A}\,\vec e_{y}$ | The odd operator; $O^2=(\vec\pi^2-i\,\frac{1}{2\pi}\,q\,\vec B)$ |
 | $\omega=-\vec e_z$, $\omega^2=-e_t$ | The pseudoscalar of the frame |
 | $\vec\pi=p-q\vec A$ | Kinetic momentum |
 | $\vec B=\vec\nabla_\Phi\times\vec A$, $\vec E$ | Magnetic, electric fields |
 | $V=qΞ$ | Potential energy |
-| $H=\beta mc^2+O+E$, $E=qΞ$ | Split Hamiltonian; odd and even parts |
-| $S_1=-\frac{i}{2\,m\,c^{2}}\beta O=-\frac{1}{2\,m\,c}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}(\cdot)\vec e_z$ | Foldy–Wouthuysen generator |
+| $H=\beta m+O+E$, $E=qΞ$ | Split Hamiltonian; odd and even parts |
+| $S_1=-\frac{i}{2\,m}\beta O=-\frac{1}{2\,m}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\pi_{\imath}(\cdot)\vec e_z$ | Foldy–Wouthuysen generator |
 | $O_1=i[S_1,E]=\frac{q}{4\pi\nu_m}(\vec E\cdot)\vec e_z$ | Residual odd operator |
-| $S_2=-\frac{i}{2\,m\,c^{2}}\beta O_1=\frac{q}{8\pi \,c^{3}\,m^{2}}(\vec E\cdot)\vec e_y$ | Second generator |
+| $S_2=-\frac{i}{2\,m}\beta O_1=\frac{q}{8\pi \,\,m^{2}}(\vec E\cdot)\vec e_y$ | Second generator |
 | $\vec S=\frac{1}{4\pi}\boldsymbol\sigma$, $\vec\mu=g\frac{q}{2m}\vec S$ | Spin and magnetic moment |
 | $g=2$ | Gyromagnetic factor |
 | $\mu_B=ec\dfrac{1}{4\pi\nu_{m_e}}$ | Bohr magneton |

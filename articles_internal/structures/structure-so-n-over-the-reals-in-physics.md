@@ -141,7 +141,7 @@ $$
 S^{a}_{{\imath}{\jmath}}=\eta^{a}_{{\imath}{\jmath}},
 $$
 
-the 't Hooft symbols, and the verification confirms both that they are self-dual and that they satisfy the $\mathfrak{su}(2)$ algebra $[S^{a},S^{b}]=-2\epsilon^{abc}S^{c}$, with the anti-self-dual symbols $\bar\eta$ satisfying the same algebra and commuting with the $\eta$. The corpus records the construction in *Instantons and Solitons in Biquaternionic Form*, the moduli in *The ADHM Construction and Biquaternion Instanton Data*, and the zero-mode count in *The Index Theorem and the Zero-Mode Count in Biquaternionic Form*.
+the 't Hooft symbols, and the verification confirms both that they are self-dual and that they satisfy the $\mathfrak{su}(2)$ algebra $[S^{a},S^{b}]=-2\epsilon^{ab}S^{c}$, with the anti-self-dual symbols $\bar\eta$ satisfying the same algebra and commuting with the $\eta$. The corpus records the construction in *Instantons and Solitons in Biquaternionic Form*, the moduli in *The ADHM Construction and Biquaternion Instanton Data*, and the zero-mode count in *The Index Theorem and the Zero-Mode Count in Biquaternionic Form*.
 
 **The moduli are counted by this rung.** A single $\mathrm{SU}(2)$ instanton has eight collective coordinates: four for its position, one for its size, and three for its orientation in the symmetry group. The count is $4N_{c}$ with $N_{c}=2$, i.e. eight, and the connection orientation is an element of $\mathrm{SU}(2)$ acting by conjugation, which is the adjoint action of this rung. The instanton therefore carries a copy of the rung in its moduli, and the integration over the moduli space is an integration over $\mathrm{SO}(4)$ and its relatives.
 
@@ -388,7 +388,7 @@ The script constructs the spin generators from the raising and lowering operator
 | Hodge star on $\Lambda^{2}$: $\star^{2}=+1$, eigenvalues $\pm1$, three each | exact |
 | bracket of two self-dual elements is self-dual | $1.1\times10^{-16}$ |
 | 't Hooft symbols: $\eta$ self-dual, $\bar\eta$ anti-self-dual | defect $0$ both |
-| $[\eta^{a},\eta^{b}]=-2\epsilon^{abc}\eta^{c}$ and the same for $\bar\eta$; $[\eta,\bar\eta]=0$ | coefficients exactly $\pm2$; $0$ |
+| $[\eta^{a},\eta^{b}]=-2\epsilon^{ab}\eta^{c}$ and the same for $\bar\eta$; $[\eta,\bar\eta]=0$ | coefficients exactly $\pm2$; $0$ |
 | $\operatorname{tr}(\eta\eta)=-4$, $\operatorname{tr}(\eta\bar\eta)=0$ | $-4$, $0$ |
 | instanton winding $\frac{1}{24\pi^{2}}\int_{S^{3}}\operatorname{tr}(g^{-1}dg)^{3}$ | $1.0001$ on a $64^{3}$ grid |
 | Goldstone count $\dim\mathrm O(n)/\mathrm O(n-1)=n-1$, $n\le6$ | $1,2,3,4,5$ |
@@ -401,7 +401,7 @@ The script constructs the spin generators from the raising and lowering operator
 
 | symbol | meaning |
 |---|---|
-| $J_{a}$ | the angular momentum generators, $[J_{a},J_{b}]=i\epsilon_{abc}J_{c}$ |
+| $J_{a}$ | the angular momentum generators, $[J_{a},J_{b}]=i\epsilon_{ab}J_{c}$ |
 | $\sigma_{a}$ | the Pauli matrices, the $j=\tfrac12$ generators |
 | $S(\omega)$ | the spinor representative of the Lorentz transformation $\Lambda(\omega)$ |
 | $\sigma^{{\imath}{\jmath}}$ | the Lorentz generators in the spinor representation |

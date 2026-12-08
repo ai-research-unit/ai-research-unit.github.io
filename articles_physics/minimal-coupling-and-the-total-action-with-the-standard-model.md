@@ -10,7 +10,7 @@
 The answer, in one line. Minimal coupling is a substitution and nothing else:
 
 $$
-\boxed{\;S=\int d^{4}x\,\sqrt{|g|}\left[\frac{c^{4}}{16\pi G}R+\mathcal L_{\mathrm{SM}}\right],\qquad
+\boxed{\;S=\int d^{4}x\,\sqrt{|g|}\left[\frac{1}{16\pi G}R+\mathcal L_{\mathrm{SM}}\right],\qquad
 \partial_{\imath}\to D_{\imath},\qquad
 \digamma_{\mathrm{met}}\to G_{\imath\jmath}\ (\text{in every contraction}),\qquad
 1\to\sqrt{|g|}\ (\text{on the measure})\;}
@@ -28,7 +28,7 @@ The ledger of what the substitution does not fix: four couplings and one ambigui
 
 ## Conventions
 
-The conventions are the source section's and none is redefined. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, the material sector is $\mathbb{B}_{\Phi}$ with basis $e_0=ie_t$, $e_1=\vec e_x$, $e_2=\vec e_y$, $e_3=\vec e_z$, and the pairing is $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{\natural})$ with array $(\digamma_{\mathrm{met}})_{ab}=\mathrm{diag}(-1,1,1,1)$.
+The conventions are the source section's and none is redefined. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, the material sector is $\mathbb{B}_{\Phi}$ with basis $e_0=ie_t$, $e_1=\vec e_x$, $e_2=\vec e_y$, $e_3=\vec e_z$, and the pairing is $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{S}(\tilde Q_1\tilde Q_2^{\natural})$ with array $(\digamma_{\mathrm{met}})_{ab}=\mathrm{diag}(-1,1,1,1)$.
 
 The frame is $\tilde E_{\Phi,\imath}$ with Gram matrix $g_{\imath\jmath}$, inverse $G_{\imath\jmath}$, dual frame $\tilde F_{\Phi,\imath}=G_{\imath\jmath}\tilde E_{\Phi,\jmath}$, and volume density $\sqrt{|g|}$. The source is $\Theta_{\imath\jmath}=G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$, the twice-contravariant array that *Matter Into the Frame* calls $\Theta$ and the standard literature calls $T$, with its indices raised; this article keeps the all-low letter, writes $T_{\imath\jmath}$, and keeps the section's meaning. The Einstein tensor is $\mathcal G_{\imath\jmath}$ and the bare $G$ is Newton's constant.
 
@@ -70,13 +70,13 @@ What blindness does not mean. It does not mean the coupling is uninformative. Th
 | ghost | yes | yes | no | a scalar with the wrong statistics |
 | gravity | yes | yes | yes | the frame is the variable, not a field on it |
 
-The gauge row is the surprising one. $F_{a,\imath\jmath}=\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}+g_{4}f_{abc}A_{b,\imath}A_{c,\jmath}$ contains no connection beyond the gauge one, because it is a two-form: an antisymmetrised derivative needs no Christoffel symbol. So the gauge sector sees the frame exactly as the scalar does, twice through the inverse metric and once through the measure, and not at all through the legs. A gauge field on a curved frame is cheaper than a spinor on a flat one.
+The gauge row is the surprising one. $F_{a,\imath\jmath}=\partial_{\imath}A_{a,\jmath}-\partial_{\jmath}A_{a,\imath}+g_{4}f_{ab}A_{b,\imath}A_{c,\jmath}$ contains no connection beyond the gauge one, because it is a two-form: an antisymmetrised derivative needs no Christoffel symbol. So the gauge sector sees the frame exactly as the scalar does, twice through the inverse metric and once through the measure, and not at all through the legs. A gauge field on a curved frame is cheaper than a spinor on a flat one.
 
 The fermion row is the expensive one, and it is the only expedient the standard construction also needs. In ordinary general relativity the metric cannot contract with a spinor, so a vierbein $e_{\imath a}$ must be introduced *ad hoc*, given a spin connection, and then proved to be a redundancy. Here the frame $\tilde E_{\Phi,\imath}$ is the primitive object and the Gram matrix is its shadow, so the vierbein is not an addition: it is what was already there. The framework's one structural advantage in this section is that the object general relativity has to bolt on is its starting point.
 
 ## The Total Action
 
-**The gravitational term, transcribed.** $S_{\mathrm{grav}}=\frac{c^{4}}{16\pi G}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric. This is transcription and the section says so: the functional whose frame variation *is* $\mathcal G_{\imath\jmath}$ is absent from the corpus, and *The Exact Gravitational Action* states the absence at length. Nothing below depends on that gap.
+**The gravitational term, transcribed.** $S_{\mathrm{grav}}=\frac{1}{16\pi G}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric. This is transcription and the section says so: the functional whose frame variation *is* $\mathcal G_{\imath\jmath}$ is absent from the corpus, and *The Exact Gravitational Action* states the absence at length. Nothing below depends on that gap.
 
 The matter term, written out.
 

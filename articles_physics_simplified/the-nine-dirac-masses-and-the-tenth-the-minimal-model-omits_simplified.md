@@ -21,7 +21,7 @@ Why the reason matters: the usual sentence is "the neutrino mass is dimension fi
 
 | Species | Mass piece | Coupling |
 |---|---|---|
-| $u,c,t$ | $-m_u\bar uu-m_c\bar cc-m_t\bar tt$ | $m_f=y_fv/\sqrt2$ |
+| $u,t$ | $-m_u\bar uu-m_c\bar cc-m_t\bar tt$ | $m_f=y_fv/\sqrt2$ |
 | $d,s,b$ | the same for the down type | the same |
 | $e,\mu,\tau$ | the same for the charged leptons | the same |
 

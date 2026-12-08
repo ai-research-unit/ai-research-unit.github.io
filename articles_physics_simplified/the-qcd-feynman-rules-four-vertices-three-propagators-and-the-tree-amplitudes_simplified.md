@@ -18,7 +18,7 @@
 | Ghost | $\dfrac{i\delta_{ab}}{k^2+i\epsilon}$ |
 
 ### 2. Four vertices
-Quark–gluon ($T_{a,ij}$); three-gluon ($g_sf_{abc}$); four-gluon ($-ig_s^2$, structure-constant combination); ghost–gluon ($-g_sf_{abc}$). The three-gluon rule carries no explicit $i$ because its single derivative supplies one in momentum space; the four-gluon rule has none to supply and keeps it. Flipping $g_s\to-g_s$ flips the odd vertices and leaves the even ones alone.
+Quark–gluon ($T_{a,ij}$); three-gluon ($g_sf_{ab}$); four-gluon ($-ig_s^2$, structure-constant combination); ghost–gluon ($-g_sf_{ab}$). The three-gluon rule carries no explicit $i$ because its single derivative supplies one in momentum space; the four-gluon rule has none to supply and keeps it. Flipping $g_s\to-g_s$ flips the odd vertices and leaves the even ones alone.
 
 ### 3. Three colour factors
 $C_F=\tfrac43$, $C_A=3$, $T_R=\tfrac12$, with $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$. The ratio is $C_A/C_F=2N_c^2/(N_c^2-1)=\tfrac94$ at $N_c=3$, tending to $2$ as $N_c\to\infty$, and a ratio above one is what makes antiscreening win.

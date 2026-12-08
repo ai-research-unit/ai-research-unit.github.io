@@ -130,7 +130,7 @@ therefore the number of eigenvalue patterns, which the cubic relation caps at th
 
 **When $f$ has a zero.** If the couplings sit on the boundary of the boundedness cone, $f$ vanishes at some
 direction $\mathsf U_{\mathrm{dir},0}$. Then the potential vanishes along the whole ray $\phi\mathsf U_{\mathrm{dir},0}$ and along its orbit,
-and the minimum set is no longer a point: it is the manifold $\{c\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$.
+and the minimum set is no longer a point: it is the manifold $\{\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$.
 
 **What that would mean.** A manifold of minima is a genuine degenerate vacuum, and then the would-be Goldstones
 are real: at $D$ the stabiliser is $S(U(3)\times U(1))$ of dimension nine, so the orbit has dimension

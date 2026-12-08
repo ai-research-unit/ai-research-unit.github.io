@@ -87,7 +87,7 @@ $$
 $$
 
 fifteen equations, one per generator, with the covariant divergence carrying the commutator
-$g_{4}\sum_{b,c}f_{abc}A_{b,\imath}E_{c,\imath}$. The right-hand side is the fermion current's timelike
+$g_{4}\sum_{b,c}f_{ab}A_{b,\imath}E_{c,\imath}$. The right-hand side is the fermion current's timelike
 component; there is no scalar term because there is no scalar charge.
 
 **The constraint's status.** The equation is a constraint and not an evolution equation: it fixes $E$'s

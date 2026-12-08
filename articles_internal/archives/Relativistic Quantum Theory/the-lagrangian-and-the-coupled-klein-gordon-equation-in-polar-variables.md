@@ -35,7 +35,7 @@ The endpoint $2\pi$. At $\theta_{\mathrm{axr}}=2\pi$ the rotor is $-e_t$, so the
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ central; $^{*}$ Hermitian conjugation, $^{\natural}$ quaternion conjugation; $\mathrm{Sc}$ the coefficient of $e_t$, ; the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout. The word's parameters are $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd}}\ge0$, $\vec u_{\mathrm b}$, $\theta_{\mathrm{axr}}\in[0,2\pi]$, $\vec u_{\mathrm r}$, and $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ is the action. The connection is $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ and $\vec A$ real, the coupling is $ϙ$, the material time is $r'_t=c\,t'$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$, and $\nu_m=mc$.
+The conventions are restated here so that every sign below is checkable from this page alone. $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ central; $^{*}$ Hermitian conjugation, $^{\natural}$ quaternion conjugation; $\mathrm{Sc}$ the coefficient of $e_t$, ; the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$ throughout. The word's parameters are $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd}}\ge0$, $\vec u_{\mathrm b}$, $\theta_{\mathrm{axr}}\in[0,2\pi]$, $\vec u_{\mathrm r}$, and $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ is the action. The connection is $\tilde A_\Phi=i a'_t e_t+\vec A$ with $a'_t$ and $\vec A$ real, the coupling is $ϙ$, the material time is $r'_t=t'$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$, and $\nu_m=m$.
 
 ## The Action in Polar Variables
 
@@ -134,7 +134,7 @@ which is the transport equation; varying $\varrho$ gives
 
 $$
 \bigl(\partial_{r'_t}S_{\tilde\Xi}-ϙa'_t\bigr)^{2}-\bigl\lvert\nabla S_{\tilde\Xi}-q\vec A\bigr\rvert^{2}
-=m^{2}c^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
+=m^{2}-\frac{1}{4\pi^{2}}\frac{\Box_\Phi \varrho}{\varrho},
 $$
 
 which is the amplitude equation. The two are the pair of the polar companion, and they are the polar companion's derivation read backwards: there they were obtained by separating the field equation's real and imaginary parts, here by varying two functions. The equivalence is exact and is the free polar article's central-field Jacobian, which is diagonal on the four parameters $(\varrho,\theta_{\mathrm{pha}},\varepsilon)$ with $\varepsilon$ carrying no equation.
@@ -218,10 +218,10 @@ What the reconstruction does not give. The flow of the constrained system. The b
 The charge is the phase rate times the density. The temporal component of the current in the chart is
 
 $$
-c\,\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}}{m}\bigl(E+ϙ c\,a'_t\bigr),
+\,\rho_{\mathrm{chg}}=\frac{\rho_{\mathrm{num}}}{m}\bigl(E+ϙ \,a'_t\bigr),
 $$
 
-with $E=-\frac{1}{2\pi} c\,\partial_{r'_t}\theta_{\mathrm{pha}}$, which is the free polar article's "charge is the phase rate times the density" with the mechanical phase rate. The article does not call $\rho_{\mathrm{num}}$ a momentum: in a second-order action the momentum conjugate to $\theta_{\mathrm{pha}}$ is proportional to $\partial_{r'_t}\theta_{\mathrm{pha}}$ and not to $\varrho^{2}$, and the statement that the density *is* the momentum belongs to the first-order cases, where the action's kinetic term is $-\rho\dot\theta$.
+with $E=-\frac{1}{2\pi}\,\partial_{r'_t}\theta_{\mathrm{pha}}$, which is the free polar article's "charge is the phase rate times the density" with the mechanical phase rate. The article does not call $\rho_{\mathrm{num}}$ a momentum: in a second-order action the momentum conjugate to $\theta_{\mathrm{pha}}$ is proportional to $\partial_{r'_t}\theta_{\mathrm{pha}}$ and not to $\varrho^{2}$, and the statement that the density *is* the momentum belongs to the first-order cases, where the action's kinetic term is $-\rho\dot\theta$.
 
 The sign. On the negative-frequency branch $E$ is negative, the bracket can change sign where the potential is large, and the charge density follows. So the potential shifts the boundary between the two signs but does not remove the sign change; the free article's two defects are one defect, and the coupling does not address it. The positive definiteness of $\rho_{\mathrm{num}}$ is a statement about the number density and not about the charge.
 
@@ -304,10 +304,10 @@ and its two equations are the transport equation and the amplitude equation of t
 | $\tilde A_\Phi=i a'_t e_t+\vec A$ | The connection; $a'_t,\vec A$ real |
 | $ϙ$ | The coupling |
 | $\partial_{r'_t}S_{\tilde\Xi}-ϙa'_t$, $\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A$ | The mechanical four-momentum |
-| $Q_{\mathrm{qnt}}=-\frac{c}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$ | The quantum potential; unchanged |
+| $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi \varrho/\varrho$ | The quantum potential; unchanged |
 | $\vec j_{\mathrm{mech}}=\frac{\rho_{\mathrm{num}}}{m}(\vec\nabla_\Phi S_{\tilde\Xi}-q\vec A)$ | The mechanical current; $\vec\nabla_\Phi\times=\rho_{\mathrm{chg}}\vec B$ |
 | $h n+ϙ\digamma_{\mathrm{flx}}$ | The mechanical circulation |
-| $\nu_m=mc$ | The mass wave number |
+| $\nu_m=m$ | The mass wave number |
 
 ## Further Reading
 

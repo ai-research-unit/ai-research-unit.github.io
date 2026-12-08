@@ -7,7 +7,7 @@
 
 The polar parent has a table of what the chart shows and what it hides, and one row of that table is wrong. *The Coupled Klein–Gordon Equation in Biquaternionic Polar Variables* writes, at §*What the Chart Shows and What It Hides*, that "$\tilde F$ does not appear in the pair at all", and calls this "the sharpest statement of what a coordinate system can and cannot show". The chart does show the field strength: its own §*The Current, the Vorticity and the Flux* computes $\vec\nabla_\Phi\times(\vec p-q\vec A)=ϙ\vec B$ exactly. What the chart cannot show is the fork between the two coupled equations, and that is a different property with a different reason.
 
-The polar form's second-order object is a modulus squared, $\mathrm{Sc}\big[(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\big]$, and a modulus squared differentiates to one covariant derivative composed with its own adjoint. That is the squared reading of the covariant square, with the same charge in both factors. The paired reading needs two opposite charges once each, and a modulus cannot supply two charges: it has one.
+The polar form's second-order object is a modulus squared, $\mathrm{S}\big[(\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi)^{*}\tilde\nabla_{\mathrm{gco},\Phi,\imath}\tilde\Xi\big]$, and a modulus squared differentiates to one covariant derivative composed with its own adjoint. That is the squared reading of the covariant square, with the same charge in both factors. The paired reading needs two opposite charges once each, and a modulus cannot supply two charges: it has one.
 
 So the chart is the chart of one equation, and the article says which. Its dispersion is the mass shell in the mechanical four-momentum, and in the mechanical variables the squared reading is *exactly* free while the paired reading keeps a residual linear in the frequency. Measured at $2\pi\nu_t'=2.770584$: the mechanical variable is $3.080584$, the squared reading's residual at that point is $0.0$, and the paired reading's residual is $-1.909962$, which is $2c_t$ times the mechanical frequency.
 
@@ -29,7 +29,7 @@ $$
 \tilde\Upsilon_\Phi=2\pi i\nu_t'e_t+2\pi\vec\nu_\Phi .
 $$
 
-$c_{\imath}=2\pi iϙA_{\imath}$ gives $c_t=-2\pi ϙa_t'$ real and $c_{\imath}=i2\pi ϙA_{\imath}$ imaginary; the free slot symbols are $\sigma_t=-2\pi\nu_t'$ real and $\sigma_{\imath}=i\kappa_{\imath}$ imaginary; and the mechanical four-momentum is $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$, whose temporal slot is $E+ϙc\,a_t'$ and whose spatial slots are $\vec p-q\vec A$.
+$c_{\imath}=2\pi iϙA_{\imath}$ gives $c_t=-2\pi ϙa_t'$ real and $c_{\imath}=i2\pi ϙA_{\imath}$ imaginary; the free slot symbols are $\sigma_t=-2\pi\nu_t'$ real and $\sigma_{\imath}=i\kappa_{\imath}$ imaginary; and the mechanical four-momentum is $\tilde P_{\mathrm{mech},\Phi}=\tilde P_\Phi+ϙ\tilde A_\Phi$, whose temporal slot is $E+ϙ\,a_t'$ and whose spatial slots are $\vec p-q\vec A$.
 
 The transform does not carry a material-sector field to an informational-sector one. A symbol exists only at constant coefficients. **And a Legendre transform is not a Fourier transform**: the polar variational parent's four momenta are conjugates to the field's own parameters at each event, so they are not wave numbers, and nothing below reads them as one. This is the only place the third denial is stated.
 

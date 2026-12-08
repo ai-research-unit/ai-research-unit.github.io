@@ -51,7 +51,7 @@ $$
 The left side is the parent's: the same covariant divergence, the same fifteen components, the same eighty
 brackets hidden inside the commutator $D_{\imath}F=\partial_{\imath}F+g_{4}[A_{\imath},F]$. The right side is
 the case's: one current and no other term. In the parent the right side also carries the scalar's contribution,
-$\sum_{b,c}f_{abc}\operatorname{tr}(\Xi^{\dagger}t_{b}\Xi t_{c})$ and the quartic's field-dependent pieces;
+$\sum_{b,c}f_{ab}\operatorname{tr}(\Xi^{\dagger}t_{b}\Xi t_{c})$ and the quartic's field-dependent pieces;
 those are absent here, not zero.
 
 **The nonlinearity.** The equation is nonlinear twice over. The curvature contains $A^{2}$, so the divergence
@@ -71,7 +71,7 @@ forces.
 
 $$
 \Box A_{a,\jmath}-\partial_{\jmath}\sum_{\imath}\partial_{\imath}A_{a,\imath}
-+g_{4}\sum_{b,c}f_{abc}\Bigl(2A_{b,\imath}\partial_{\imath}A_{c,\jmath}
++g_{4}\sum_{b,c}f_{ab}\Bigl(2A_{b,\imath}\partial_{\imath}A_{c,\jmath}
 -A_{b,\imath}\partial_{\jmath}A_{c,\imath}+g_{4}A_{b,\imath}A_{c,\imath}A_{d,\jmath}\Bigr)
 =g_{4}j_{a,\jmath},
 $$

@@ -19,7 +19,7 @@ and that is where the agreement stops. Topology uses $\|\cdot\|$. Analysis uses 
 **The space.** $\mathbb{B}$ with the Euclidean topology of $\mathbb{R}^8$; all norms equivalent:
 
 $$
-c\|x\|_1\le\|x\|_2\le C\|x\|_1 .
+\|x\|_1\le\|x\|_2\le C\|x\|_1 .
 $$
 
 **The group of invertibles.**
@@ -59,7 +59,7 @@ and the cone is $\{Z_0Z_3-Z_1Z_2=0\}$ — the determinantal variety of rank-one 
 $$
 \tilde\nabla_\Phi=\sum_{{\imath}}e_{\imath}\frac{\partial}{\partial Q_{\imath}},\qquad
 (\tilde\nabla_\Phi)^{\natural}=\sum_{\imath}\varepsilon_{\imath} e_{\imath}\frac{\partial}{\partial Q_{\imath}},\qquad
-\Box_\Phi=\langle\tilde\nabla_\Phi\rangle_{\natural}=\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\bigr)=\sum_{\imath}\frac{\partial^{2}}{\partial Q_{\imath}^{2}},
+\Box_\Phi=\langle\tilde\nabla_\Phi\rangle_{\natural}=\mathrm{S}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\bigr)=\sum_{\imath}\frac{\partial^{2}}{\partial Q_{\imath}^{2}},
 $$
 
 $$

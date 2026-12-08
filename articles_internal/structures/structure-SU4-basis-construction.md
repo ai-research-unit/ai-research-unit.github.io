@@ -170,13 +170,13 @@ $$
 | $\{x,z\}$ | $W_{xz}=N_{xz}$, $W_{zx}=N_{zx}$ | $-S_{xz}$ | $-S_{ty}$ |
 | $\{y,z\}$ | $W_{yz}=N_{yz}$, $W_{zy}=N_{zy}$ | $-S_{yz}$ | $+S_{tx}$ |
 
-**Read the third column as one sentence.** The half-sum is always **minus** the array on the pair's own two indices: the agreement of left and right multiplication on a pair of colours is the array on that pair. **Take the pair $\{t,a\}$: the agreement is the plane $\{t,a\}$, which is a leptoquark plane; the disagreement is the plane $\{b,c\}$, which is a colour plane.** Take the pair $\{b,c\}$: the agreement is the imaginary colour plane $iS_{bc}$ and the disagreement is the imaginary leptoquark plane $iS_{ta}$.
+**Read the third column as one sentence.** The half-sum is always **minus** the array on the pair's own two indices: the agreement of left and right multiplication on a pair of colours is the array on that pair. **Take the pair $\{t,a\}$: the agreement is the plane $\{t,a\}$, which is a leptoquark plane; the disagreement is the plane $\{b,\}$, which is a colour plane.** Take the pair $\{b,\}$: the agreement is the imaginary colour plane $iS_{b}$ and the disagreement is the imaginary leptoquark plane $iS_{ta}$.
 
 **The identity behind the six rows, in one display.**
 $$
-A_{ta}=-\tfrac12\bigl(W_{ta}+W_{at}\bigr),\qquad A_{bc}=+\tfrac12\bigl(W_{ta}-W_{at}\bigr),
+A_{ta}=-\tfrac12\bigl(W_{ta}+W_{at}\bigr),\qquad A_{b}=+\tfrac12\bigl(W_{ta}-W_{at}\bigr),
 $$
-for $\{a,b,c\}=\{x,y,z\}$ cyclic, with the sign of the second as tabulated. **This is the sentence the model is built on**: the leptoquark plane is where left and right multiplication agree, and the colour plane is where they disagree.
+for $\{a,b,\}=\{x,y,z\}$ cyclic, with the sign of the second as tabulated. **This is the sentence the model is built on**: the leptoquark plane is where left and right multiplication agree, and the colour plane is where they disagree.
 
 **The three diagonals.** The diagonal words are single-index-pair objects $W_{jj}$, so they are not paired by the rule above; they are taken whole, in the sum and the two successive differences:
 $$
@@ -298,7 +298,7 @@ $$
 **All six blocks, in one display.** With $s$ the sign with which the two words of the pair agree on their commutator,
 $$
 M^{2}\big|_{\{\mu,\nu\}}=\mu^{2}\begin{pmatrix}1&s\\ s&1\end{pmatrix},\qquad
-s=+1\ \text{ for }\ \{\mu,\nu\}=\{t,a\},\qquad s=-1\ \text{ for }\ \{\mu,\nu\}=\{b,c\}.
+s=+1\ \text{ for }\ \{\mu,\nu\}=\{t,a\},\qquad s=-1\ \text{ for }\ \{\mu,\nu\}=\{b,\}.
 $$
 **Every one of the six blocks is rank one.** It has determinant zero and trace $2\mu^{2}$, so it has a kernel line and one non-zero eigenline, and both are named by the same two vectors in every pair:
 $$
@@ -334,7 +334,7 @@ $$
 $$
 M^{2}_{\text{maths}}=\begin{pmatrix}\mu^{2}&0&0&\mu^{2}&0&0&0&0&0&0&0&0&0&0&0\\0&\mu^{2}&0&0&\mu^{2}&0&0&0&0&0&0&0&0&0&0\\0&0&\mu^{2}&0&0&\mu^{2}&0&0&0&0&0&0&0&0&0\\\mu^{2}&0&0&\mu^{2}&0&0&0&0&0&0&0&0&0&0&0\\0&\mu^{2}&0&0&\mu^{2}&0&0&0&0&0&0&0&0&0&0\\0&0&\mu^{2}&0&0&\mu^{2}&0&0&0&0&0&0&0&0&0\\0&0&0&0&0&0&0&0&0&0&0&0&0&0&0\\0&0&0&0&0&0&0&\mu^{2}&0&-\mu^{2}&0&0&0&0&0\\0&0&0&0&0&0&0&0&\mu^{2}&0&0&0&-\mu^{2}&0&0\\0&0&0&0&0&0&0&-\mu^{2}&0&\mu^{2}&0&0&0&0&0\\0&0&0&0&0&0&0&0&0&0&0&0&0&0&0\\0&0&0&0&0&0&0&0&0&0&0&\mu^{2}&0&-\mu^{2}&0\\0&0&0&0&0&0&0&0&-\mu^{2}&0&0&0&\mu^{2}&0&0\\0&0&0&0&0&0&0&0&0&0&0&-\mu^{2}&0&\mu^{2}&0\\0&0&0&0&0&0&0&0&0&0&0&0&0&0&0\end{pmatrix}.
 $$
-**Twenty-four entries, six rank-one blocks, and twelve of them on the diagonal — two in each block, which is what makes the block rank one rather than diagonal.** The three blocks on $(\ell_a,r_a)$ are copies of $\begin{pmatrix}1&1\\1&1\end{pmatrix}$; the three on $(iN_{bc},iN_{cb})$ are copies of $\begin{pmatrix}1&-1\\-1&1\end{pmatrix}$; and the three diagonal products $iN_{xx},iN_{yy},iN_{zz}$ carry nothing, because a diagonal array commutes with the corner. **Only those three of the fifteen are eigenvectors of the array**, as §*The Mass Test* of the companion states and this display shows: the block coefficient is $\mu^{2}$, so no off-diagonal word of the maths base is an eigenvector; **the eigenvectors are $\ell_a\pm r_a$ and $iN_{bc}\pm iN_{cb}$**, twelve of them, plus the three diagonal words.
+**Twenty-four entries, six rank-one blocks, and twelve of them on the diagonal — two in each block, which is what makes the block rank one rather than diagonal.** The three blocks on $(\ell_a,r_a)$ are copies of $\begin{pmatrix}1&1\\1&1\end{pmatrix}$; the three on $(iN_{b},iN_{cb})$ are copies of $\begin{pmatrix}1&-1\\-1&1\end{pmatrix}$; and the three diagonal products $iN_{xx},iN_{yy},iN_{zz}$ carry nothing, because a diagonal array commutes with the corner. **Only those three of the fifteen are eigenvectors of the array**, as §*The Mass Test* of the companion states and this display shows: the block coefficient is $\mu^{2}$, so no off-diagonal word of the maths base is an eigenvector; **the eigenvectors are $\ell_a\pm r_a$ and $iN_{b}\pm iN_{cb}$**, twelve of them, plus the three diagonal words.
 
 **The one number that differs between the two displays is the Gram factor and nothing else.** The array eigenvalues are $\mu^{2}$ six times in the physics base and $2\mu^{2}$ six times in the maths base, because the two arrays have different normalisations, $\operatorname{tr}(T^{2})=-2$ against $\operatorname{tr}(G^{2})=-4$. **Raise the index with the Gram matrix and the two spectra agree exactly**, which is why the physical masses do not depend on the choice and only the reading does.
 

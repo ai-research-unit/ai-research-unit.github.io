@@ -23,7 +23,7 @@ Fixing and ghosts are not optional: the quadratic kernel of the connection alone
 
 One coupling fixes every vertex: because the field strength is a commutator, the three-gluon rule carries $g_s$ and the four-gluon rule $g_s^2$, and a separate self-coupling would make the theory something else.
 
-The four vertex rules, with momenta incoming and the coupling entering through the covariant derivative: the quark–gluon vertex is $-ig_s\varepsilon_{\imath}\gamma_{\imath}T_{a,ij}$; the three-gluon vertex is $g_sf_{abc}\bigl[(p_1-p_2)_\rho\delta_{\imath\jmath}+(p_2-p_3)_{\imath}\delta_{\jmath\rho}+(p_3-p_1)_{\jmath}\delta_{\rho\imath}\bigr]$; the four-gluon vertex is $-ig_s^2$ times $f_{abe}f_{cde}(\delta_{\imath\rho}\delta_{\jmath\sigma}-\delta_{\imath\sigma}\delta_{\jmath\rho})$ with the two permutations of the legs; and the ghost–gluon vertex is $-g_sf_{abc}\,p_{\imath}$, with $p$ the momentum of the incoming antighost.
+The four vertex rules, with momenta incoming and the coupling entering through the covariant derivative: the quark–gluon vertex is $-ig_s\varepsilon_{\imath}\gamma_{\imath}T_{a,ij}$; the three-gluon vertex is $g_sf_{ab}\bigl[(p_1-p_2)_\rho\delta_{\imath\jmath}+(p_2-p_3)_{\imath}\delta_{\jmath\rho}+(p_3-p_1)_{\jmath}\delta_{\rho\imath}\bigr]$; the four-gluon vertex is $-ig_s^2$ times $f_{abe}f_{cde}(\delta_{\imath\rho}\delta_{\jmath\sigma}-\delta_{\imath\sigma}\delta_{\jmath\rho})$ with the two permutations of the legs; and the ghost–gluon vertex is $-g_sf_{ab}\,p_{\imath}$, with $p$ the momentum of the incoming antighost.
 
 Why the three-gluon rule has no explicit $i$ and the four-gluon rule has one: the cubic term carries one derivative, and in momentum space a derivative brings a factor $-i$, cancelling the $i$ every vertex receives; the quartic term carries no derivative and keeps it.
 
@@ -64,7 +64,7 @@ And the variation does not give the fixing term or the ghost term: those are add
 |---|---|
 | the group $\mathrm{SU}(3)$ and the triplet | imported — not available in the biquaternions |
 | the value $N_c=3$ | imported — measured four ways, no derivation here |
-| the Gell-Mann matrices and the tensors $f_{abc}$, $d_{abc}$ | imported, and computed explicitly as a check |
+| the Gell-Mann matrices and the tensors $f_{ab}$, $d_{ab}$ | imported, and computed explicitly as a check |
 | the Lagrangian and its four pieces | imported — standard theory transcribed |
 | the covariant derivative and the curvature identity | imported, and verified as a matrix identity |
 | the Feynman rules and their signs | derived from the Lagrangian in this article |

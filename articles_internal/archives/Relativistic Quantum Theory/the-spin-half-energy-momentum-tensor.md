@@ -32,7 +32,7 @@ The four available are the conserved ones. Energy and the three momentum densiti
 
 The spatial block is recovered and not stored. The pressure is the trace of the spatial block and it enters through the equation of state; the shear enters through the transport coefficients of a dissipative theory. Neither is a slot. That is the arrangement [The Quantum Stress Tensor of the Biquaternion Scalar Field](../../../articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html) states for the scalar case and [Spin Conservation and the Frenkel Condition](../../../articles_physics/spin-conservation-and-the-frenkel-condition.html) states as a limitation of the category.
 
-The trace part of that block is not free, and it is the mass term. The section *The Trace and the Pressure* computes it: $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=mc^{2}\Omega$, with $\Omega$ the scalar bilinear. So the equation of state has exactly one line, $p=\tfrac13(\epsilon-mc^{2}\Omega)$, and it fixes the pressure once the energy density is known; the deviatoric part stays free.
+The trace part of that block is not free, and it is the mass term. The section *The Trace and the Pressure* computes it: $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=m\Omega$, with $\Omega$ the scalar bilinear. So the equation of state has exactly one line, $p=\tfrac13(\epsilon-m\Omega)$, and it fixes the pressure once the energy density is known; the deviatoric part stays free.
 
 ### Why the Count Is Not a Defeat
 
@@ -54,7 +54,7 @@ The polar word separates the orbital part of the angular momentum into the boost
 
 ### The Symmetric Part
 
-The symmetric part is the energy–momentum tensor and its conservation law is the fluid's equation of motion. In the element $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+\tfrac{i}{c}\vec S_{\mathrm P}$ the scalar slot is the energy density and the vector slot the energy flux; the momentum density is the same object in the other slot of the symmetric tensor.
+The symmetric part is the energy–momentum tensor and its conservation law is the fluid's equation of motion. In the element $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i \vec S_{\mathrm P}$ the scalar slot is the energy density and the vector slot the energy flux; the momentum density is the same object in the other slot of the symmetric tensor.
 
 The element is Hermitian and that is forced. The scalar slot is real and the three vector slots are purely imaginary, so the element lies in the informational sector. Without the central $i$ it would not be Hermitian and its scalar divergence would not be a single real law.
 
@@ -72,35 +72,35 @@ The spin's antisymmetry is why the torque is a commutator. The connection's symm
 
 ### The Trace Is the Mass Density
 
-**The trace of the symmetric part is fixed by the field, and it equals the mass term.** The canonical trace is the scalar bilinear. With the Dirac equation written in the weight form, $\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}-2\pi\nu_m\bigr)\tilde\Xi=0$, the two terms inside the bracket of $-\tfrac i2\bigl[\sum_{\imath}\varepsilon_{\imath}\bar{\tilde\Xi}\gamma_{\imath}\partial_{\imath}\tilde\Xi-\sum_{\imath}\varepsilon_{\imath}(\partial_{\imath}\bar{\tilde\Xi})\gamma_{\imath}\tilde\Xi\bigr]$ are $+ik_m\Omega$ and $-ik_m\Omega$, so the bracket times $\tfrac i2$ is $\nu_m\Omega$. The Belinfante improvement leaves that alone, because the improvement is a divergence antisymmetric in its last two indices and its own trace vanishes. With $\Omega=\bar{\tilde\Xi}\tilde\Xi=\rho\cos\theta$ and $\frac{1}{2\pi} c\,\nu_m=mc^{2}$,
+**The trace of the symmetric part is fixed by the field, and it equals the mass term.** The canonical trace is the scalar bilinear. With the Dirac equation written in the weight form, $\bigl(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\partial_{\imath}-2\pi\nu_m\bigr)\tilde\Xi=0$, the two terms inside the bracket of $-\tfrac i2\bigl[\sum_{\imath}\varepsilon_{\imath}\bar{\tilde\Xi}\gamma_{\imath}\partial_{\imath}\tilde\Xi-\sum_{\imath}\varepsilon_{\imath}(\partial_{\imath}\bar{\tilde\Xi})\gamma_{\imath}\tilde\Xi\bigr]$ are $+ik_m\Omega$ and $-ik_m\Omega$, so the bracket times $\tfrac i2$ is $\nu_m\Omega$. The Belinfante improvement leaves that alone, because the improvement is a divergence antisymmetric in its last two indices and its own trace vanishes. With $\Omega=\bar{\tilde\Xi}\tilde\Xi=\rho\cos\theta$ and $\frac{1}{2\pi}\,\nu_m=m$,
 
 $$
-\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=mc^{2}\Omega .
+\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=m\Omega .
 $$
 
 The pressure follows from the energy density and the mass density together. In the frame the flow defines, and in the interval inertia $(+,-,-,-)$ of the corpus, $T_{00}=\epsilon$ and $\sum_jT_{jj}=3p$, so the trace is $\epsilon-3p$ and
 
 $$
-p=\tfrac13\bigl(\epsilon-mc^{2}\Omega\bigr).
+p=\tfrac13\bigl(\epsilon-m\Omega\bigr).
 $$
 
 This is the whole equation of state the framework supplies, and it is partial. It fixes the isotropic part of the spatial block. It says nothing about the shear, so a dissipative theory still needs its transport coefficients, and it says nothing about the pressure unless the energy density is known separately. What it adds is a constraint that a general fluid does not have: the pressure is not independent of the energy density once the mass density is given.
 
-Three consequences follow at once. At $m=0$ the scalar bilinear vanishes identically and the trace is zero, so $\epsilon=3p$: the field is conformal at zero mass, and at $m\neq0$ the trace vanishes only where the interference cancels the scalar bilinear. The sign of the trace is the particle content, because $\Omega$ changes sign under charge conjugation while $\rho$ does not. And the magnitude is bounded by $mc^{2}\rho$, since $\lvert\Omega\rvert=\rho\lvert\cos\theta\rvert\le\rho$.
+Three consequences follow at once. At $m=0$ the scalar bilinear vanishes identically and the trace is zero, so $\epsilon=3p$: the field is conformal at zero mass, and at $m\neq0$ the trace vanishes only where the interference cancels the scalar bilinear. The sign of the trace is the particle content, because $\Omega$ changes sign under charge conjugation while $\rho$ does not. And the magnitude is bounded by $m\rho$, since $\lvert\Omega\rvert=\rho\lvert\cos\theta\rvert\le\rho$.
 
-*Check.* On the symmetrised canonical tensor, seven fields at three events each — three plane waves, one per spin and one at rest, two waves of one momentum with opposite spins, two positive-energy modes, a particle–antiparticle pair, and two negative-energy modes, twenty-one events in all — with the momentum in units of $mc$ and each spinor normalised to $\bar u\,u=2m$, the largest $\lvert\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}-\Omega\rvert$ is $2.7\times10^{-15}$ and the largest $\lvert\epsilon-3p-\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}\rvert$ is $4.7\times10^{-15}$. The two negative-energy modes have $\Omega<0$ and a trace of the same sign and the same value, so the sign statement is checked and not only asserted.
+*Check.* On the symmetrised canonical tensor, seven fields at three events each — three plane waves, one per spin and one at rest, two waves of one momentum with opposite spins, two positive-energy modes, a particle–antiparticle pair, and two negative-energy modes, twenty-one events in all — with the momentum in units of $m$ and each spinor normalised to $\bar u\,u=2m$, the largest $\lvert\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}-\Omega\rvert$ is $2.7\times10^{-15}$ and the largest $\lvert\epsilon-3p-\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}\rvert$ is $4.7\times10^{-15}$. The two negative-energy modes have $\Omega<0$ and a trace of the same sign and the same value, so the sign statement is checked and not only asserted.
 
 ### One Mode Is a Dust
 
 The symmetric part of a single plane wave is a pressureless dust. For one mode the tensor is $\tfrac12(j_{\imath} P_{\jmath}+j_{\jmath} P_{\imath})$ with $j$ the current and $P$ the momentum. For $m\neq0$ the current lies along the momentum, $j_{\imath}=(\Omega/m)P_{\imath}$, so
 
 $$
-T_{\imath\jmath}=mc^{2}\Omega\,u_{\imath} u_{\jmath},\qquad u_{\imath}=\frac{P_{\imath}}{mc},
+T_{\imath\jmath}=m\Omega\,u_{\imath} u_{\jmath},\qquad u_{\imath}=\frac{P_{\imath}}{m},
 $$
 
-with $u$ the unit flow. Its rest frame is the mode's own frame, and there $\epsilon=mc^{2}\Omega$, $p=0$, and every $T_{j\imath}$ vanishes.
+with $u$ the unit flow. Its rest frame is the mode's own frame, and there $\epsilon=m\Omega$, $p=0$, and every $T_{j\imath}$ vanishes.
 
-*Check.* Boosted to the rest frame of its own current, the spatial block has largest entry $8\times10^{-16}$, for either spin, for the rest frame and for two waves of one momentum, at three events of each field. Two waves of one momentum and opposite spins give $\epsilon=4$ at the momentum $mc$ with $\bar u\,u=2m$ per wave, $p=0$ and shear $0$: the energies add and no stress appears. So the spin does not enter the symmetric part at fixed momentum, and the dust character belongs to the momentum alone.
+*Check.* Boosted to the rest frame of its own current, the spatial block has largest entry $8\times10^{-16}$, for either spin, for the rest frame and for two waves of one momentum, at three events of each field. Two waves of one momentum and opposite spins give $\epsilon=4$ at the momentum $m$ with $\bar u\,u=2m$ per wave, $p=0$ and shear $0$: the energies add and no stress appears. So the spin does not enter the symmetric part at fixed momentum, and the dust character belongs to the momentum alone.
 
 A massless mode is a null dust. At $m=0$ the trace identity forces $\Omega=0$ and the single-mode tensor is $\epsilon \nu_{\imath} \nu_{\jmath}$ with $k$ null. In the frame of the mode the spatial block is $\epsilon n_jn_{\imath}$: one eigenvalue $\epsilon$ along the direction of motion and two zero across it. The isotropised pressure is $\epsilon/3$, so the radiation equation of state is what tracelessness gives; the stress is nevertheless uniaxial, and the equation of state does not make it isotropic.
 
@@ -137,7 +137,7 @@ The algebra holds the density, the velocity, the spin direction and the phase at
 
 ### The Energy–Momentum Law
 
-The conservation of the symmetric part is the vanishing of the scalar divergence of the element. With $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+\tfrac{i}{c}\vec S_{\mathrm P}$ the law is
+The conservation of the symmetric part is the vanishing of the scalar divergence of the element. With $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i \vec S_{\mathrm P}$ the law is
 
 $$
 \mathrm{Sc}\bigl(\tilde\nabla_\Phi^{\natural}\tilde\Sigma_\Psi\bigr)=0,
@@ -197,7 +197,7 @@ What the automatic condition costs. It costs the ability to describe a spin with
 
 ## What Is Established and What Is Interpretation
 
-Established. That a general stress has sixteen components, the symmetric part ten and the antisymmetric six, against the element's eight and its four usable slots. That the antisymmetric part of the canonical stress is the divergence of the spin tensor and therefore carries no total charge. That the spin tensor's twenty-four components are cut to twelve by the Frenkel condition and to three at an event. That the spin law is the rotor's equation in components, with a torque that vanishes when the connection is along the spin, checked in three configurations. That the spin element's scalar slot vanishes exactly when the Frenkel condition holds. That the Gordon spin term is a bound current, non-zero where the spin density varies. That the trace of the symmetric part is $mc^{2}\Omega$, so that the pressure is $\tfrac13(\epsilon-mc^{2}\Omega)$, checked on twenty-one events to $5\times10^{-15}$. That a single massive mode's symmetric part is a dust whose rest-frame spatial block vanishes, and that a massless mode's is a null dust with eigenvalues $(0,0,1)\epsilon$.
+Established. That a general stress has sixteen components, the symmetric part ten and the antisymmetric six, against the element's eight and its four usable slots. That the antisymmetric part of the canonical stress is the divergence of the spin tensor and therefore carries no total charge. That the spin tensor's twenty-four components are cut to twelve by the Frenkel condition and to three at an event. That the spin law is the rotor's equation in components, with a torque that vanishes when the connection is along the spin, checked in three configurations. That the spin element's scalar slot vanishes exactly when the Frenkel condition holds. That the Gordon spin term is a bound current, non-zero where the spin density varies. That the trace of the symmetric part is $m\Omega$, so that the pressure is $\tfrac13(\epsilon-m\Omega)$, checked on twenty-one events to $5\times10^{-15}$. That a single massive mode's symmetric part is a dust whose rest-frame spatial block vanishes, and that a massless mode's is a null dust with eigenvalues $(0,0,1)\epsilon$.
 
 Interpretation. That the symmetric part is the fluid's energy–momentum and the antisymmetric part its spin. That the spin term of the Gordon split is a magnetisation rather than a transport. That the vorticity and the spin's variation are two faces of the same connection. That the pressure of the fluid is interference rather than a property of the particles, since a massive single mode carries none. Each is argued where it is used and none is proved here.
 
@@ -213,13 +213,13 @@ The spin tensor's twenty-four components are cut to twelve by the Frenkel condit
 
 The pair of laws is the rotor's equation read twice: the energy–momentum law constrains the symmetric part's divergence, and the spin law equates the spin current's divergence to a torque built from the rotor connection and the spin. The torque vanishes exactly when the connection turns about the spin's own axis, which is the free rotor's conservation law.
 
-The trace of the symmetric part is the mass term, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=mc^{2}\Omega$, so the pressure is $\tfrac13(\epsilon-mc^{2}\Omega)$: the equation of state is one line, it fixes the isotropic part, and it leaves the shear to the transport coefficients. A single massive mode is a pressureless dust and a massless one a null dust, so the part of the pressure that varies from event to event is interference and not spin.
+The trace of the symmetric part is the mass term, $\sum_{\imath}\varepsilon_{\imath} T_{\imath\imath}=m\Omega$, so the pressure is $\tfrac13(\epsilon-m\Omega)$: the equation of state is one line, it fixes the isotropic part, and it leaves the shear to the transport coefficients. A single massive mode is a pressureless dust and a massless one a null dust, so the part of the pressure that varies from event to event is interference and not spin.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+\tfrac{i}{c}\vec S_{\mathrm P}$ | Energy–momentum element: energy density and flux |
+| $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i \vec S_{\mathrm P}$ | Energy–momentum element: energy density and flux |
 | $T_{\imath\jmath}$, $T_{[\imath\jmath]}$ | Stress and its antisymmetric part |
 | $S_{k\imath\jmath}$ | Spin current, antisymmetric in the last two indices |
 | $S_{\Psi,k,k\jmath}$ | Its components in the corpus's letters |
@@ -228,12 +228,12 @@ The trace of the symmetric part is the mass term, $\sum_{\imath}\varepsilon_{\im
 | $\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}=\tfrac12\vec\Omega_{\imath}$ | Rotor connection |
 | $\tau_{k\jmath}$ | Torque, the spin law's source |
 | $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ | Vorticity 2-form |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $\rho=r^{2}$ | Density |
 | $\Omega=\bar{\tilde\Xi}\tilde\Xi=\rho\cos\theta$ | Scalar bilinear, the mass density's number |
 | $\theta$ | Internal angle between mass density and particle density |
 | $\epsilon$, $p$ | Energy density ($w_{\mathrm{fl}}$ in the flow's frame) and pressure |
-| $P_{\imath}$, $u_{\imath}=P_{\imath}/(mc)$ | Momentum of a single mode and its unit flow |
+| $P_{\imath}$, $u_{\imath}=P_{\imath}/(m)$ | Momentum of a single mode and its unit flow |
 
 ## Further Reading
 

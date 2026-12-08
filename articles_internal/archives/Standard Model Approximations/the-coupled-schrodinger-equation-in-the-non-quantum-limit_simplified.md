@@ -31,7 +31,7 @@ The transport is exact and untouched, $\partial_{t'}\varrho^{2}+\vec\nabla_\Phi\
 
 ### 4. Order two is unchanged, and so is its failure
 
-The deleted term is the same function, $Q=-\frac{c}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$, with the ordinary Laplacian and no potential in it: the covariant derivative acts on the phase, the quantum potential is built from the scale, and the scale is inert under the symmetry. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ and $\epsilon=1/(\pi_\Phi\sigma)$, $\frac{\lvert Q\rvert}{\mathcal E}=\epsilon^{2}\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\rvert$, reaching one at $x\simeq2\sigma/\epsilon$ for every $\epsilon$, so no region fixed in advance carries a uniform approximation. The coupling adds no order, changes no coefficient of $\epsilon^{2}$ and moves no place where the expansion fails.
+The deleted term is the same function, $Q=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi\varrho}{\varrho}$, with the ordinary Laplacian and no potential in it: the covariant derivative acts on the phase, the quantum potential is built from the scale, and the scale is inert under the symmetry. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ and $\epsilon=1/(\pi_\Phi\sigma)$, $\frac{\lvert Q\rvert}{\mathcal E}=\epsilon^{2}\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\rvert$, reaching one at $x\simeq2\sigma/\epsilon$ for every $\epsilon$, so no region fixed in advance carries a uniform approximation. The coupling adds no order, changes no coefficient of $\epsilon^{2}$ and moves no place where the expansion fails.
 
 ### 5. What the coupling costs
 

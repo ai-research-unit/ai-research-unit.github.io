@@ -5,7 +5,7 @@
 
 **Claim.** The biquaternion content of the Klein–Gordon path integral is a statement about the configuration space and the quadratic form rather than about the phase: the field is central-valued, so the measure is a measure on complex scalars, the exponent's symbol is the biquaternion norm shifted by the mass, the Wick rotation is the relabelling of the material sector as the quaternion subspace, and everything is central with the state module a spectator.
 
-**Symbols:** $\tilde\Xi=\xi e_t$ with $\xi=\xi_1+i\xi_2$ a complex scalar; $S[\tilde\Xi]$ the action; $\nu_m=mc$; $\Box_\Phi$ the d'Alembertian; $\tilde J_\Phi=Je_t$ a central source; $Z[J]$ the generating functional; $A$ the quadratic form; $G$ and $G_E$ the Minkowski and Euclidean Green's functions; $\theta_{\mathrm{act}}=2\pi\operatorname{Re}S$ the action's angle; $S_E$ the Euclidean action; $\mathbb{B}_C$ the centre, $\mathbb{B}_\Phi$ the material sector, $\mathbb{B}_H$ the quaternion subspace.
+**Symbols:** $\tilde\Xi=\xi e_t$ with $\xi=\xi_1+i\xi_2$ a complex scalar; $S[\tilde\Xi]$ the action; $\nu_m=m$; $\Box_\Phi$ the d'Alembertian; $\tilde J_\Phi=Je_t$ a central source; $Z[J]$ the generating functional; $A$ the quadratic form; $G$ and $G_E$ the Minkowski and Euclidean Green's functions; $\theta_{\mathrm{act}}=2\pi\operatorname{Re}S$ the action's angle; $S_E$ the Euclidean action; $\mathbb{B}_C$ the centre, $\mathbb{B}_\Phi$ the material sector, $\mathbb{B}_H$ the quaternion subspace.
 
 ## The Load-Bearing Ideas
 
@@ -17,7 +17,7 @@ Variation gives the equation of motion: with $\delta\tilde\Xi$ vanishing at the 
 
 ### 2. The quadratic form is the biquaternion norm
 
-Integrating the kinetic term by parts, $S[\tilde\Xi]=\frac12\int d^4r\operatorname{Sc}(\tilde\Xi^*(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi)$, so the operator in the exponent is exactly the Klein–Gordon operator whose Green's functions the companion constructs. Its symbol vanishes on $4\pi^2\nu_t^{\prime 2}-4\pi^2\nu_\Phi^2-4\pi^2\nu_m^2=0$, equivalently $\langle\tilde\Upsilon_\Phi\rangle_\natural=-4\pi^2\nu_m^2$, equivalently $\langle\tilde P_\Phi\rangle_\natural=-m^2c^2$ — a level set of the biquaternion norm on the material four-wavevector, read indifferently as wave number or as momentum.
+Integrating the kinetic term by parts, $S[\tilde\Xi]=\frac12\int d^4r\operatorname{Sc}(\tilde\Xi^*(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi)$, so the operator in the exponent is exactly the Klein–Gordon operator whose Green's functions the companion constructs. Its symbol vanishes on $4\pi^2\nu_t^{\prime 2}-4\pi^2\nu_\Phi^2-4\pi^2\nu_m^2=0$, equivalently $\langle\tilde\Upsilon_\Phi\rangle_\natural=-4\pi^2\nu_m^2$, equivalently $\langle\tilde P_\Phi\rangle_\natural=-m^{2}$ — a level set of the biquaternion norm on the material four-wavevector, read indifferently as wave number or as momentum.
 
 ### 3. The free Gaussian, exactly, and the lattice inverse
 
@@ -33,11 +33,11 @@ For a source, the classical field is the stationary point of the exponent: $\fra
 
 ### 5. The Wick rotation is the sector relabelling
 
-The oscillatory integral is converted into a decaying one by the Wick rotation, which is the passage from the material sector to the quaternion subspace: $\tilde R_\Phi=ir_t^{\prime}e_t+\vec r\in\mathbb{B}_\Phi$ maps to $\tilde Q_E=c\tau e_t+\vec r\in\mathbb{B}_H$, on which the biquaternion norm is positive definite — exactly what the Euclidean integral needs. The action becomes $iS_E$ with $S_E=\frac12\int d^4r_E\operatorname{Sc}(\tilde\Xi^*(-\Box_\Phi+4\pi^2\nu_m^2)\tilde\Xi)$, and the phase factor becomes a decaying weight, $\exp(i\theta_{\mathrm{act}})\mapsto\exp(-2\pi S_E)$ with $S_E\ge0$. The Euclidean quadratic form is positive definite for $\nu_m^2\ge0$; for a negative mass squared, $\nu_m^2<0$, $-\Box_\Phi+4\pi^2\nu_m^2$ has a negative eigenvalue in the long-wavelength mode — the tachyon. The Euclidean two-point function is $G_E=(-\Box_\Phi+4\pi^2\nu_m^2)^{-1}$, and its analytic continuation back to Minkowski time gives the Feynman propagator, with the $i\epsilon$ prescription.
+The oscillatory integral is converted into a decaying one by the Wick rotation, which is the passage from the material sector to the quaternion subspace: $\tilde R_\Phi=ir_t^{\prime}e_t+\vec r\in\mathbb{B}_\Phi$ maps to $\tilde Q_E=\tau e_t+\vec r\in\mathbb{B}_H$, on which the biquaternion norm is positive definite — exactly what the Euclidean integral needs. The action becomes $iS_E$ with $S_E=\frac12\int d^4r_E\operatorname{Sc}(\tilde\Xi^*(-\Box_\Phi+4\pi^2\nu_m^2)\tilde\Xi)$, and the phase factor becomes a decaying weight, $\exp(i\theta_{\mathrm{act}})\mapsto\exp(-2\pi S_E)$ with $S_E\ge0$. The Euclidean quadratic form is positive definite for $\nu_m^2\ge0$; for a negative mass squared, $\nu_m^2<0$, $-\Box_\Phi+4\pi^2\nu_m^2$ has a negative eigenvalue in the long-wavelength mode — the tachyon. The Euclidean two-point function is $G_E=(-\Box_\Phi+4\pi^2\nu_m^2)^{-1}$, and its analytic continuation back to Minkowski time gives the Feynman propagator, with the $i\epsilon$ prescription.
 
 ### 6. The biquaternion reading
 
-Four statements: the configuration space is the centre, so the measure is on central-valued functions and the complex scalar is two real scalars, one in each sector's scalar direction; the quadratic form is the biquaternion norm, with the mass shell its level set $\langle\tilde P_\Phi\rangle_\natural=-m^2c^2$; the Wick rotation is the sector relabelling, and the Euclidean form is positive definite because the norm is; and everything is central, with the state module on which spinor fields live not acted on at all.
+Four statements: the configuration space is the centre, so the measure is on central-valued functions and the complex scalar is two real scalars, one in each sector's scalar direction; the quadratic form is the biquaternion norm, with the mass shell its level set $\langle\tilde P_\Phi\rangle_\natural=-m^{2}$; the Wick rotation is the sector relabelling, and the Euclidean form is positive definite because the norm is; and everything is central, with the state module on which spinor fields live not acted on at all.
 
 ## Five-Sentence Summary
 

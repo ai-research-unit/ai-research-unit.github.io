@@ -22,29 +22,29 @@ The conventions are restated here so that every sign below is checkable from thi
 ## The Action in the Fluid Variables: The Kinetic Term and the Two Rates
 
 $$
-\mathcal L_{\mathrm{kin}}=\frac{1}{2\pi} c\,\rho_{\mathrm{chg}}\bigl(\dot\theta_{\mathrm{pha}}-\beta\,\vec n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\bigr)
+\mathcal L_{\mathrm{kin}}=\frac{1}{2\pi}\,\rho_{\mathrm{chg}}\bigl(\dot\theta_{\mathrm{pha}}-\beta\,\vec n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\bigr)
 \;\longrightarrow\;
-\mathcal L_{\mathrm{gco},\mathrm{kin}}=\frac{1}{2\pi} c\,\rho_{\mathrm{chg}}\bigl(\mathcal R_{\mathrm{pha}}-\beta\,\mathcal R_{\mathrm{rpd}}\bigr),
+\mathcal L_{\mathrm{gco},\mathrm{kin}}=\frac{1}{2\pi}\,\rho_{\mathrm{chg}}\bigl(\mathcal R_{\mathrm{pha}}-\beta\,\mathcal R_{\mathrm{rpd}}\bigr),
 $$
 
 The two covariant rates are the time slots of the phase's bracket and of the boost's. The first is the invariant phase rate, $\dot\theta_{\mathrm{pha}}-2\pi ϙ a'_t$, which is the free article's $\mathcal E$ up to the mass; the second is the rapidity's rate with the vector potential's component along the boost axis added, and it is what makes the velocity the mechanical one.
 
 If the coupling had a rotor-bracket component, the second rate would acquire a term independent of $\beta$ and the spin would be canonically visible at rest. It has none, so the weight stays $\beta$ and the rest frame stays spinless. **The statement "the coupling adds a force and not a torque" is, in the action, the statement that $\beta$ is not modified.**
 
-The coupling enters the time slot with the same sign there and here, because the substitution is the same substitution; the difference is that here it also enters the boost's bracket, and there it entered the velocity's gradient. The Lorentz force's sign is fixed once for both rungs, and the sign of the second rate's modification is what the block's $\langle\tilde V_\Phi\rangle_\natural=-c^{2}$ requires.
+The coupling enters the time slot with the same sign there and here, because the substitution is the same substitution; the difference is that here it also enters the boost's bracket, and there it entered the velocity's gradient. The Lorentz force's sign is fixed once for both rungs, and the sign of the second rate's modification is what the block's $\langle\tilde V_\Phi\rangle_\natural=-1$ requires.
 
 ### The Two Settings: The Canonical Table Is Unchanged
 
 | momentum | value | changed by the coupling? |
 | --- | --- | --- |
-| $p_{\theta_{\mathrm{pha}}}$ | $\frac{1}{2\pi} c\,\rho_{\mathrm{chg}}$ | no |
-| $\vec p_{\mathrm{spin}}$ | $-\frac{1}{2\pi} c\,\rho_{\mathrm{chg}}\beta\,\vec n_{\mathrm{rot}}$ | no |
+| $p_{\theta_{\mathrm{pha}}}$ | $\frac{1}{2\pi}\,\rho_{\mathrm{chg}}$ | no |
+| $\vec p_{\mathrm{spin}}$ | $-\frac{1}{2\pi}\,\rho_{\mathrm{chg}}\beta\,\vec n_{\mathrm{rot}}$ | no |
 | $p_{\theta_{\mathrm{rpd}}}$ | $0$ | no |
 | $p_{u_{\mathrm b}}$, $p_{\varrho}$ | $0$ | no |
 
 The invariance of the table is "no torque" stated canonically. A torque is a change in the spin's momentum; the spin's momentum is a closed form in the rotor and the boost, and the connection is in neither, so the form is unchanged. The force is a change in the velocity's momentum, and the velocity is not canonical here at all: its momentum is zero before and after. The asymmetry is exact: the coupling moves the one quantity that has no momentum and leaves alone the two that have.
 
-$\langle\tilde V_\Phi\rangle_\natural=-c^{2}$ for every field, and the table gives the reason: the velocity is built from the boost element, the boost's bracket is a connection, and a connection does not change a norm. **A connection changes transports; a norm is not a transport.** The free companion's normalisation is therefore not "surviving" anything — nothing was ever at risk.
+$\langle\tilde V_\Phi\rangle_\natural=-1$ for every field, and the table gives the reason: the velocity is built from the boost element, the boost's bracket is a connection, and a connection does not change a norm. **A connection changes transports; a norm is not a transport.** The free companion's normalisation is therefore not "surviving" anything — nothing was ever at risk.
 
 There the velocity is $\tilde P_{\mathrm{mech}}/m$, a four-vector whose norm the mass shell fixes, and the shell's right-hand side carries $-2Q_{\mathrm{qnt}}/m$; the coupling changes the velocity and not the shell, so the norm moves with the field through the quantum potential. Here the velocity is invertible's square and no term is available to move it. One rung has a norm that measures the state; the other has a norm that is a property of the frame.
 
@@ -103,7 +103,7 @@ The charged scalar fluid's rotation is a field-theoretic input that costs no fie
 
 ## The Noether Currents: Charge and Spin with the Mechanical Momentum
 
-The charge current is $q\rho_{\mathrm{chg}}$ and $q\rho_{\mathrm{chg}}\vec v$ with $\vec v=\vec\pi/m$; the spin current is the canonical table's $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi} c\,\rho_{\mathrm{chg}}\beta\,\vec n_{\mathrm{rot}}$, transported by the same flow. Both are the free currents with $\vec p$ replaced by $\vec\pi$, and that replacement is the whole of the coupling's effect.
+The charge current is $q\rho_{\mathrm{chg}}$ and $q\rho_{\mathrm{chg}}\vec v$ with $\vec v=\vec\pi/m$; the spin current is the canonical table's $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi}\,\rho_{\mathrm{chg}}\beta\,\vec n_{\mathrm{rot}}$, transported by the same flow. Both are the free currents with $\vec p$ replaced by $\vec\pi$, and that replacement is the whole of the coupling's effect.
 
 The connection is central, so it multiplies the rotor and the frame without a side; the covariant derivative therefore changes the phase's rate and the spatial gradient and leaves the frame's algebra alone. The canonical table's three zeros are untouched, and so is the relation between the spin's magnitude and $\beta$.
 
@@ -145,7 +145,7 @@ The coupling's reach. Central imaginary in the time slot, Hermitian in the spati
 
 The kinetic term. Two rates, both made covariant; the weight $\beta$ unchanged, which is "no torque" in the action.
 
-The canonical table. Unchanged line for line: $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi} c\rho_{\mathrm{chg}}$, $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi} c\rho_{\mathrm{chg}}\beta\vec n_{\mathrm{rot}}$, the rest zero.
+The canonical table. Unchanged line for line: $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi}\rho_{\mathrm{chg}}$, $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi}\rho_{\mathrm{chg}}\beta\vec n_{\mathrm{rot}}$, the rest zero.
 
 The norms. Every norm survives, because a connection transports and does not measure; the scalar rung's shell is a norm that measures, and it is the exception.
 
@@ -161,11 +161,11 @@ Local invariance. Exact, and exact because the symmetry group is central and the
 | $ϙ$ | Coupling; minus the electric charge |
 | $\tilde A_\Phi=i a'_t e_t+\vec A$ | The connection; Hermitian, hence central-imaginary in time and Hermitian in space |
 | $\digamma_{\mathrm{cph}}=\exp(2\pi iϙ\Gamma)$ | The phase element; central, hence commuting with the frame |
-| $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | The velocity; an invertible element's square, norm $-c^{2}$ for every field |
+| $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | The velocity; an invertible element's square, norm $-1$ for every field |
 | $\rho_{\mathrm{num}}=\varrho^{2}$, $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | Proper and charge densities |
 | $\beta=\tanh\theta_{\mathrm{rpd}}$ | The spin's canonical weight |
 | $\mathcal R_{\mathrm{pha}}$, $\mathcal R_{\mathrm{rpd}}$ | The two covariant rates |
-| $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi} c\rho_{\mathrm{chg}}\beta\vec n_{\mathrm{rot}}$ | The spin's momentum; unchanged by the coupling |
+| $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi}\rho_{\mathrm{chg}}\beta\vec n_{\mathrm{rot}}$ | The spin's momentum; unchanged by the coupling |
 | $p_{\varrho}=p_{\theta_{\mathrm{rpd}}}=p_{u_{\mathrm b}}=0$ | The four vanishing momenta |
 | $\omega_{\imath\jmath}$ | The vorticity; the frame's, not $ϙ F/m$ |
 | $\mathcal L_{\mathrm{gco},\mathrm{kin}}$ | The kinetic Lagrangian density with the connection |

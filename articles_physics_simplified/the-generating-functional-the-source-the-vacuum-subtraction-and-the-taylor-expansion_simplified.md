@@ -13,15 +13,15 @@ The term $\langle\tilde J_{\Phi},\tilde\Xi\rangle$ is added to the exponent and 
 
 $$
 \theta_{\mathrm{act}}:=2\pi\,\mathrm{Re}\,S,\qquad
-\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle,\qquad
-Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\big),
+\theta_{\mathrm{sr}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle,\qquad
+Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{sr}}\big),
 $$
 
 both angles real and both over the same $h$. There is no $\frac{1}{2\pi}$ in any display of the chain.
 
 ### 2. $Z[0]$ is the vacuum at its third level
 
-The corpus calls three things *the vacuum*: the minimal idempotent of $\mathbb{B}_{\Psi}$ (the algebra's level), the Fock vector it represents (the promotion's level), and $Z[0]$ (the integral's level). They are one object read at three levels, not three objects. $Z[0]$ is **not one** — setting it to one is a convention that must be declared — and **not zero**: it is the amplitude for the field to return to the vacuum, and it is $\big(\det W_{\mathrm{kinetic}}\big)^{-1/2}$ on the eight real dimensions, the per-mode power $W_{\mathrm{kinetic}}^{-4}$. The configuration that extremises $\Gamma$ is not a fourth level; it is the chart in which the three are written.
+The corpus calls three things *the vacuum*: the minimal idempotent of $\mathbb{B}_{\Psi}$ (the algebra's level), the Fock vector it represents (the promotion's level), and $Z[0]$ (the integral's level). They are one object read at three levels, not three objects. $Z[0]$ is **not one** — setting it to one is a convention that must be declared — and **not zero**: it is the amplitude for the field to return to the vacuum, and it is $\big(\det W_{\mathrm{kineti}}\big)^{-1/2}$ on the eight real dimensions, the per-mode power $W_{\mathrm{kineti}}^{-4}$. The configuration that extremises $\Gamma$ is not a fourth level; it is the chart in which the three are written.
 
 ### 3. The division removes closed pieces only
 

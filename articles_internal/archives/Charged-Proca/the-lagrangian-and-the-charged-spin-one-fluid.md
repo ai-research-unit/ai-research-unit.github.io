@@ -17,7 +17,7 @@ Position in the block. This is the variational companion of [The Charged Spin-On
 
 ## Conventions
 
-The conventions are restated here so that every sign below is checkable from this page alone. $A_{\imath}$ is complex, $F_{\imath\jmath}=D_{\imath} A_{\jmath}-D_{\jmath} A_{\imath}$, $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\mathrm{ext},\imath}$, $\nu_m=mc$; $\mathcal L=-\frac14\sum_{\imath,\jmath}F^{*}_{\imath\jmath}F_{\imath\jmath}-\frac{4\pi^{2}\nu_m^{2}}{2}\sum_{\imath}\varepsilon_{\imath} A^{*}_{\imath} A_{\imath}$ in the corpus's signs, every index low. The external potential is written $\tilde A_\Phi=i a'_t e_t+\vec A$ and the coupling is $ϙ$, with $q=-ϙ$. The carrier's parameters are eight real ones; [The Charged Spin-One Fluid](the-charged-spin-one-fluid.html) records the doubling and this article does not re-derive it.
+The conventions are restated here so that every sign below is checkable from this page alone. $A_{\imath}$ is complex, $F_{\imath\jmath}=D_{\imath} A_{\jmath}-D_{\jmath} A_{\imath}$, $D_{\imath}=\partial_{\imath}+2\pi iϙA_{\mathrm{ext},\imath}$, $\nu_m=m$; $\mathcal L=-\frac14\sum_{\imath,\jmath}F^{*}_{\imath\jmath}F_{\imath\jmath}-\frac{4\pi^{2}\nu_m^{2}}{2}\sum_{\imath}\varepsilon_{\imath} A^{*}_{\imath} A_{\imath}$ in the corpus's signs, every index low. The external potential is written $\tilde A_\Phi=i a'_t e_t+\vec A$ and the coupling is $ϙ$, with $q=-ϙ$. The carrier's parameters are eight real ones; [The Charged Spin-One Fluid](the-charged-spin-one-fluid.html) records the doubling and this article does not re-derive it.
 
 ## The Action in the Fluid Variables
 
@@ -107,7 +107,7 @@ The consequence for what the fluid reading can be is a boundary and the article 
 
 ## The Noether Currents: Charge, Spin and Stress
 
-Three currents, and the constraint removes part of one. The charge current is $q\rho_{\mathrm{chg}}$ and $q\rho_{\mathrm{chg}}\vec v$ with the mechanical velocity; the spin current is the rotor's momentum, $-\frac{1}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}$, transported by the flow; the stress is the translation current of the chart's Lagrangian.
+Three currents, and the constraint removes part of one. The charge current is $q\rho_{\mathrm{chg}}$ and $q\rho_{\mathrm{chg}}\vec v$ with the mechanical velocity; the spin current is the rotor's momentum, $-\frac{1}{2\pi}\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}$, transported by the flow; the stress is the translation current of the chart's Lagrangian.
 
 What the constraint does to them. The Lorenz condition is the scalar part of the connection's equation, so it constrains the charge current's divergence and not the spin's. The spin current is conserved by the rotor's equation alone, and the mass term does not break its conservation — it changes what the spin means, by making the longitudinal polarisation physical.
 
@@ -162,7 +162,7 @@ The carrier. Eight real parameters against the fluid's four; the action puts the
 | $\Omega_{\imath\jmath}=D_{\imath} u_{\jmath}-D_{\jmath} u_{\imath}$ | Covariant curl, contracting to minus the covariant acceleration; its projection is the vorticity and is rank two |
 | $F_{\mathrm{gco}}=r\,\Omega+\mathrm{d}r\wedge u$ | The decomposition of the field strength |
 | $\lvert A\rvert^{2}$ | The algebraic term's argument; coupling-blind |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 | $ϙ$ | Coupling; minus the electric charge |
 | $\digamma_{\mathrm{cph}}=\exp(2\pi iϙ\Gamma)$ | The external phase element; a symmetry |
 | $\theta_{\mathrm{pha}}$ | The carrier's phase; appears squared in the divergence |

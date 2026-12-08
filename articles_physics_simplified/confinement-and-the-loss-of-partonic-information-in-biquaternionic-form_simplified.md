@@ -14,7 +14,7 @@ Four qualifications discipline the article. The order parameter is available to 
 ### 1. The order parameter and the two laws
 
 $$
-U(C)=\mathcal{P}\exp\Bigl(i\oint_C\sum_{\imath}\varepsilon_{\imath}A_{\imath}\,dx_{\imath}\Bigr),\qquad W(C)=2\operatorname{Sc}U(C),
+U(C)=\mathcal{P}\exp\Bigl(i\oint_C\sum_{\imath}\varepsilon_{\imath}A_{\imath}\,dx_{\imath}\Bigr),\qquad W(C)=2\operatorname{S}U(C),
 $$
 
 with $\varepsilon$ the corpus's plain weight, $\mathcal{P}$ the path ordering and the trace over the informational realisation; the exponent carries the factor $2\pi\varrho$ explicitly, the product of the charge and the inverse action, so it is a pure number with no charge set to one. The expectation
@@ -65,7 +65,7 @@ $$
 \vec s_\Psi\cdot\vec u=(\mathsf{R}_{\vec u}(\theta)\vec s_\Psi)\cdot\vec u,
 $$
 
-because the rotation preserves the component along $\vec u$; their full relative entropy is generally positive while the relative entropy of their accessible restrictions vanishes. The relative entropy is $S(\tilde\varkappa_{\Psi,1}\|\tilde\varkappa_{\Psi,2})=2\operatorname{Sc}\tilde\varkappa_{\Psi,1}(\log\tilde\varkappa_{\Psi,1}-\log\tilde\varkappa_{\Psi,2})$, evaluated on explicit states: with $\vec s_\Psi=(0.5,-0.3,0.4)$ and a charge rotation about $\vec u=(0,0,1)$ by $1.1$ radians, the full relative entropy was $0.231562$ while the accessible one vanished.
+because the rotation preserves the component along $\vec u$; their full relative entropy is generally positive while the relative entropy of their accessible restrictions vanishes. The relative entropy is $S(\tilde\varkappa_{\Psi,1}\|\tilde\varkappa_{\Psi,2})=2\operatorname{S}\tilde\varkappa_{\Psi,1}(\log\tilde\varkappa_{\Psi,1}-\log\tilde\varkappa_{\Psi,2})$, evaluated on explicit states: with $\vec s_\Psi=(0.5,-0.3,0.4)$ and a charge rotation about $\vec u=(0,0,1)$ by $1.1$ radians, the full relative entropy was $0.231562$ while the accessible one vanished.
 
 So the thesis in its sharpest form: a rotation by the framework's charge is not a redundancy — it changes the state, and the full relative entropy detects the change — but the change is invisible to the accessible algebra, which is the whole of what survives to asymptotic observation; the information lost is exactly the component along the unobservable charge directions.
 

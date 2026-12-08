@@ -96,18 +96,18 @@ $$
 
 so a pure gradient potential is absorbed by a reparameterisation of the angle and by nothing else. That is the polar statement of local invariance, and it is a statement about the *angle* and not about the field.
 
-The momentum. With $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ and $E=-\frac{1}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ the free reading, the coupled reading is
+The momentum. With $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ and $E=-\frac{1}{2\pi}\,\partial\theta_{\mathrm{pha}}/\partial r'_t$ the free reading, the coupled reading is
 
 $$
 \tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi,
 \qquad
-\tilde\Upsilon_\Phi=i\frac{E}{c}e_t+\vec p.
+\tilde\Upsilon_\Phi=iE e_t+\vec p.
 $$
 
 Slot by slot this is
 
 $$
-\frac{1}{2\pi} c\,\kappa_t=E+ϙ cA_t,
+\frac{1}{2\pi}\,\kappa_t=E+ϙ cA_t,
 \qquad
  \frac{1}{2\pi}\vec\kappa=\vec p-q\vec A,
 $$
@@ -131,7 +131,7 @@ $$
 \qquad
 \tilde V_\Phi=ic\,\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
-\vec v=c\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
+\vec v=\tanh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm b},
 \qquad
 \gamma=\cosh\theta_{\mathrm{rpd}}.
 $$
@@ -153,12 +153,12 @@ $$
 and in canonical components it is
 
 $$
-\Bigl(\frac{E+ϙcA_t}{c}\Bigr)^{2}-\Bigl|\vec p-q\vec A\Bigr|^{2}=-4\pi^{2}\nu_m^{2}.
+\Bigl(E+ϙcA_t \Bigr)^{2}-\Bigl|\vec p-q\vec A\Bigr|^{2}=-4\pi^{2}\nu_m^{2}.
 $$
 
 The same translated hyperboloid as in the element form. The radius is $\nu_m$ and the potential moves the centre. A constant potential therefore shifts every level and opens no gap, and the polar reason is the one-line reason of the element form: a shift of a variable cannot change a radius.
 
-**The velocity is invertible for every field.** $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ holds whatever the coupling, because the boost is invertible by construction and the density is a separate factor. The coupling does not enter that line at all, which is the chart's way of saying that the four-velocity is kinematical.
+**The velocity is invertible for every field.** $\langle\tilde V_\Phi\rangle_{\natural}=-1$ holds whatever the coupling, because the boost is invertible by construction and the density is a separate factor. The coupling does not enter that line at all, which is the chart's way of saying that the four-velocity is kinematical.
 
 The strongest objection, and the answer. The objection is that the chart has merely renamed: the covariant wavevector is defined as the canonical one plus the potential, so saying that "the boost is carried by the covariant wavevector" is a definition and not a result. The objection is correct as far as it goes, and the answer is the one the parent gives for the mass shell: what the proposition fixes is the *direction of the reading*. Read from the potential to the frame, the coupling changes the boost, hence the velocity; read from the frame to the potential, the velocity is what survives when the potential is removed. The chart states the identity, and the physical naming is the corpus's convention and not a consequence of the algebra.
 
@@ -272,7 +272,7 @@ The polar equation is the free pair in variables. It closes for a plane wave in 
 | $\tilde A_\Phi=A_te_t+\sum_{\imath\in\{x,y,z\}} A_{\imath}\vec e_{\imath}$ | Potential biquaternion; material sector; coefficients central in the abelian case |
 | $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi iϙ\tilde A_\Phi$ | Covariant derivative, left action |
 | $2\pi iϙ\tilde A_\Phi$ | The added element: central imaginary slot plus Hermitian vector slot |
-| $\tilde\Upsilon_\Phi=i\frac{E}{c}e_t+\vec p$ | Canonical wavevector, from $\tilde\nabla_\Phi\theta_{\mathrm{pha}}$ |
+| $\tilde\Upsilon_\Phi=iE e_t+\vec p$ | Canonical wavevector, from $\tilde\nabla_\Phi\theta_{\mathrm{pha}}$ |
 | $\tilde\Upsilon_{\Phi,\mathrm{gco}}=\tilde\Upsilon_\Phi+ϙ\tilde A_\Phi$ | Covariant wavevector; invariant; names the boost |
 | $\kappa_t,\vec\kappa$ | Components of $\tilde\Upsilon_{\Phi,\mathrm{gco}}$; $\kappa_t^{2}-|\vec\kappa|^{2}=-4\pi^{2}\nu_m^{2}$ |
 | $\tilde V_\Phi=ic\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(ic\,e_t+\vec v)$ | Four-velocity; kinetic |

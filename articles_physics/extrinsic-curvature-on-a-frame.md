@@ -64,13 +64,13 @@ The extrinsic curvature is never used alone. It appears as one half of a decompo
 **Gauss.** The intrinsic curvature of the boundary, computed from the induced Gram matrix $h$ and its own derivative, is the ambient curvature projected on the boundary plus a quadratic term in $K$:
 
 $$
-R^{(\Theta)}_{\imath\jmath k l}=\sum_{a,b,c,d}\varepsilon_{a}\varepsilon_{b}\varepsilon_{c}\varepsilon_{d}\Theta_{\imath a}\Theta_{\jmath b}\Theta_{k c}\Theta_{l d}R_{abcd}+\epsilon\left(K_{\imath k}K_{\jmath l}-K_{\imath l}K_{\jmath k}\right).
+R^{(\Theta)}_{\imath\jmath k l}=\sum_{a,b,c,d}\varepsilon_{a}\varepsilon_{b}\varepsilon_{c}\varepsilon_{d}\Theta_{\imath a}\Theta_{\jmath b}\Theta_{k}\Theta_{l d}R_{abcd}+\epsilon\left(K_{\imath k}K_{\jmath l}-K_{\imath l}K_{\jmath k}\right).
 $$
 
 **Codazzi.** The normal derivative of $K$ is not free; it is fixed by the ambient curvature's mixed components:
 
 $$
-D_{\imath}K_{\jmath k}-D_{\jmath}K_{\imath k}=\sum_{a,b,c,d}\varepsilon_{a}\varepsilon_{b}\varepsilon_{c}\varepsilon_{d}\Theta_{\imath a}\Theta_{\jmath b}\Theta_{k c}n_{d}R_{abcd}.
+D_{\imath}K_{\jmath k}-D_{\jmath}K_{\imath k}=\sum_{a,b,c,d}\varepsilon_{a}\varepsilon_{b}\varepsilon_{c}\varepsilon_{d}\Theta_{\imath a}\Theta_{\jmath b}\Theta_{k}n_{d}R_{abcd}.
 $$
 
 What the two together deliver, and it is the reason this article has two halves. Gauss says the boundary's intrinsic scalar curvature is determined by $K$ and the ambient curvature, so a boundary term built from $K$ alone is not missing an independent ingredient — it is missing the induced Gram matrix needed to compute $R^{(\Theta)}$. Codazzi says the momentum carried by the boundary is fixed by the same ambient curvature, which is why the boundary term's variation produces the momentum constraint rather than an independent equation. Neither is derived here: both are transcribed identities of the tensor language, and a frame-letter derivation would need the second derivative of the frame, which is precisely what the variation article shows the corpus lacks. What is stated here is the consequence for the construction — that $K$ and $h$ are a pair, that $K$ alone is not the boundary geometry, and that the induced Gram matrix is not an optional refinement.

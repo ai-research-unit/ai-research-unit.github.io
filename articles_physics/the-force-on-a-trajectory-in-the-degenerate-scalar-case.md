@@ -33,7 +33,7 @@ Differentiating along the trajectory gives
 $$
 \frac{dp_{\mu}}{d\tau}
 =g_{4}F^{a}_{\mu\nu}p^{\nu}Q_{a}
-+g_{4}f^{abc}p_{\mu}A^{b}_{\nu}p^{\nu}Q_{c}
++g_{4}f^{ab}p_{\mu}A^{b}_{\nu}p^{\nu}Q_{c}
 -\partial_{\mu}V_{\mathrm{eff}},
 $$
 
@@ -41,7 +41,7 @@ in the schematic form the parent uses: the first term is the Lorentz force with 
 is the Wong precession of the charge vector, and the third is the gradient of the scalar potential.
 
 **The two Wong terms.** The parent names two: one is the precession of the charge under the connection,
-$f^{abc}p_{\mu}A^{b}_{\nu}p^{\nu}Q_{c}$-like, and the other is the scalar gradient's contribution to the
+$f^{ab}p_{\mu}A^{b}_{\nu}p^{\nu}Q_{c}$-like, and the other is the scalar gradient's contribution to the
 charge's transport. Both are present in the case. The first because $g_{4}\neq0$; the second because the scalar
 gradient is nonzero for $\Xi\neq0$, even though its quadratic part now has one coefficient.
 
@@ -203,7 +203,7 @@ force-law reading of the mass degeneracy.
 | --- | --- |
 | $p_{\mu}=\partial_{\mu}S$ | the guidance equation's momentum |
 | $Q_{a}$ | the adjoint charge carried by the worldline |
-| $f^{abc}$ | the $\mathrm{SU}(4)$ structure constants, eighty nonzero |
+| $f^{ab}$ | the $\mathrm{SU}(4)$ structure constants, eighty nonzero |
 | $-\partial_{\mu}V_{\mathrm{eff}}$ | the scalar gradient, with the quartic part direction-dependent |
 
 ## Further Reading

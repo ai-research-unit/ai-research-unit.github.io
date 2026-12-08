@@ -17,7 +17,7 @@ The denial is stated plainly. The transform acts on $\mathbb{B}$-valued function
 
 ## Conventions
 
-The algebra, the products, the two forms, the invertibles and the sectors are those of *Algebra and Element Conventions*, *Product and Form Conventions*, *Norm and Pairing Conventions*, *Physics Units and Common Elements Conventions*. The transform is the one of *Derivatives, Fields and Transforms*, with kernel $\exp(-2\pi\rho\omega r_t'/c)$ and root $\rho=i$ in the corpus, and the symbol rule
+The algebra, the products, the two forms, the invertibles and the sectors are those of *Algebra and Element Conventions*, *Product and Form Conventions*, *Norm and Pairing Conventions*, *Physics Units and Common Elements Conventions*. The transform is the one of *Derivatives, Fields and Transforms*, with kernel $\exp(-2\pi\rho\omega r_t')$ and root $\rho=i$ in the corpus, and the symbol rule
 
 $$
 \tilde\nabla_\Phi\longmapsto 2\pi i\tilde\Upsilon_\Phi ,
@@ -26,7 +26,7 @@ $$
 \qquad
 \tilde\Upsilon_\Phi=2\pi i\nu_t'e_t+2\pi\vec\nu_\Phi ,
 \qquad
-2\pi\nu_t'=\frac{\omega}{c}.
+2\pi\nu_t'=\omega .
 $$
 
 The word and its parameters are the polar parent's:
@@ -46,12 +46,12 @@ $$
 \qquad
 \vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}},
 \qquad
-E=-\frac{1}{2\pi} c\,\frac{\partial\theta_{\mathrm{pha}}}{\partial r_t'} .
+E=-\frac{1}{2\pi}\,\frac{\partial\theta_{\mathrm{pha}}}{\partial r_t'} .
 $$
 
 ## The Phase Gradient Is the Fourier Variable
 
-The wave number of a mode is the gradient of the mode's own angle. The parent proves this for any real angle, using only that the angle is real and that the gradient is the algebra's derivative, and it exhibits the match slot by slot: the temporal slot of the gradient is $-i\partial\theta_{\mathrm{pha}}/\partial r_t'$ and the temporal slot of the wave number is $\frac{2\pi iE}{c}$, so no factor is inserted by hand. On a plane wave, where the angle is linear, the identity is the statement that the phase's rate is the momentum.
+The wave number of a mode is the gradient of the mode's own angle. The parent proves this for any real angle, using only that the angle is real and that the gradient is the algebra's derivative, and it exhibits the match slot by slot: the temporal slot of the gradient is $-i\partial\theta_{\mathrm{pha}}/\partial r_t'$ and the temporal slot of the wave number is $2\pi iE $, so no factor is inserted by hand. On a plane wave, where the angle is linear, the identity is the statement that the phase's rate is the momentum.
 
 The transform reads the same coefficient. Write the field of a single mode as $\tilde\Xi_{0}\exp(-i\theta_{\mathrm{pwp}})$ with $\theta_{\mathrm{pwp}}=2\pi\vec\nu_\Phi\cdot\vec r-2\pi\nu_t'r_t'$. The transform over the position is supported on the single wave number $\tilde\Upsilon_\Phi$, and the amplitude there is $\tilde\Xi_{0}$ up to the convention's constant. **The label of the transform and the phase gradient of the field are the same element**, and the identity is the parent's.
 
@@ -107,7 +107,7 @@ The two statements are one statement, and the difference between them is the tra
 
 Constant coefficients. The word's gradient identity is exact for any field; the transform's algebraic reading needs constant coefficients, because a symbol that depends on the position turns the transform of the equation into a convolution. The mass is constant, so the free case is exact throughout. *The Coupled Dirac Equation in Biquaternionic Polar Variables* and *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism* are where the potential is treated.
 
-The Legendre momenta are not the Fourier variable. The canonical momenta conjugate to the word's parameters, $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi} c\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\frac{1}{2\pi} c\rho\gamma$ and $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$, are Legendre momenta of the variational problem, with four partners that vanish identically. They are not $h\,\tilde\Upsilon_\Phi$, and the operation that produces them is not the transform. The polar variational parent calls them canonical and records them as primary constraints; what this article adds is one sentence, that the Fourier variable is a different conjugacy from theirs.
+The Legendre momenta are not the Fourier variable. The canonical momenta conjugate to the word's parameters, $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi}\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\frac{1}{2\pi}\rho\gamma$ and $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi}\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$, are Legendre momenta of the variational problem, with four partners that vanish identically. They are not $h\,\tilde\Upsilon_\Phi$, and the operation that produces them is not the transform. The polar variational parent calls them canonical and records them as primary constraints; what this article adds is one sentence, that the Fourier variable is a different conjugacy from theirs.
 
 The denial, once more. The transform of a $\mathbb{B}_\Phi$-valued field is a $\mathbb{B}_\Phi$-valued field. The four factors are a parametrisation of one element at one event, and the transform's amplitude at one wave number is one element at one point of the shell. At no step does a sector change, and no display above mixes one.
 
@@ -138,8 +138,8 @@ The amplitude's own word has four factors, and they are constants of the mode, b
 | $\mathcal{F}[fg]=\mathcal{F}[f]*\mathcal{F}[g]$ | The transform of a product is a convolution |
 | $\vec u_n=2\pi\vec\nu_\Phi/\nu_t'$ | The direction of the support point |
 | $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_n\cdot\vec e)$ | The two idempotents the direction selects on the cone |
-| $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi} c\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ | The Legendre momentum of the angle; not the Fourier variable |
-| $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$ | The rotor's Legendre momentum; zero at rest |
+| $p_{\theta_{\mathrm{pha}}}=\frac{1}{2\pi}\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ | The Legendre momentum of the angle; not the Fourier variable |
+| $\vec p_{\mathrm{spin}}=-\frac{1}{2\pi}\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$ | The rotor's Legendre momentum; zero at rest |
 
 ## Further Reading
 

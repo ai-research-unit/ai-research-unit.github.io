@@ -36,12 +36,28 @@ NUM = (r'(?:m|p|E|q|j|L|I|F|V|A|S|T|r'
        r'|\\[A-Za-z]+(?:_\{?[A-Za-z0-9{}]+\}?)?)')
 
 RULES = (
-    # the mass shell and the mass-times-speed family
-    (re.compile(r'(?<![A-Za-z\\])m\s*\^\s*(?:\{\s*2\s*\}|2(?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*4\s*\}|4(?!\d))'), r'm^{2}'),
-    (re.compile(r'(?<![A-Za-z\\])m\s*\^\s*(?:\{\s*2\s*\}|2(?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*2\s*\}|2(?!\d))'), r'm^{2}'),
-    (re.compile(r'(?<![A-Za-z\\])p\s*\^\s*(?:\{\s*2\s*\}|2(?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*2\s*\}|2(?!\d))'), r'p^{2}'),
-    (re.compile(r'(?<![A-Za-z\\])m\s*\\?,?\s*c\s*\^\s*(?:\{\s*2\s*\}|2(?!\d))'), r'm'),
+    # a denominator that is the speed: dividing by one
+    (re.compile(r'\\frac\{((?:[^{}]|\{[^{}]*\})*)\}\{\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\}'), r'\1 '),
+    (re.compile(r'\\frac\{((?:[^{}]|\{[^{}]*\})*)\}\{\s*c\s*\}'), r'\1 '),
+    (re.compile(r'\\frac\{\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\}\{((?:[^{}]|\{[^{}]*\})*)\}'), r'\\frac{1}{\1}'),
+    (re.compile(r'\\frac\{\s*c\s*\}\{((?:[^{}]|\{[^{}]*\})*)\}'), r'\\frac{1}{\1}'),
+    (re.compile(r'(?<![A-Za-z\\])m\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*4\s*\}|4(?!\d))'), r'm^{2}'),
+    (re.compile(r'(?<![A-Za-z\\])m\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'm^{2}'),
+    (re.compile(r'(?<![A-Za-z\\])p\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'p^{2}'),
+    (re.compile(r'(?<![A-Za-z\\])m\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'm'),
     (re.compile(r'(?<![A-Za-z\\])m\s*\\?,?\s*c(?![A-Za-z_^])'), r'm'),
+    (re.compile(r'([A-Za-z])\s*\^\s*(?:\{\s*(\d)\s*\}|(\d)(?!\d))\s*c\s*\^\s*(?:\{\s*(\d)\s*\}|(\d)(?!\d))'),
+     lambda m: m.group(1) + '^{' + (m.group(2) or m.group(3)) + '}'),
+    # the speed as the last factor inside a group, including after a subscript sign
+    (re.compile(r'(?<=[A-Za-z0-9\)\}\]\}])\s*c(?=\s*\})'), ''),
+    (re.compile(r'(?<=_[-+])\s*c(?=\s*\})'), ''),
+    # a power-counting label: the small parameter of these expansions is the
+    # velocity, so a term of order one over the speed squared is order v squared
+    (re.compile(r'O\s*\(\s*c\s*\^\s*\{\s*-\s*(\d)\s*\}\s*\)'), lambda m: 'O(v^{' + m.group(1) + '})'),
+    # the speed as the last factor of a span
+    (re.compile(r'(\\rvert|\\rVert)\s*c(?![A-Za-z_^])'), r'\1'),
+    (re.compile(r'(\\pm|\\mp|\\times|\\cdot)\s*c(?![A-Za-z_])'), r'\1 1'),
+    (re.compile(r'(?<=[A-Za-z0-9\)\}\]\|\}])\s*c\s*$'), ''),
     # the ratios
     (re.compile(r'(?<![A-Za-z\\])v\s*/\s*c(?![A-Za-z_])'), r'v'),
     (re.compile(r'(?<![A-Za-z\\_])c\s*/\s*v(?![A-Za-z_])'), r'1/v'),
@@ -52,9 +68,39 @@ RULES = (
     (re.compile(r'(?<![A-Za-z\\_])c\s*\\?,?\s*t(?![A-Za-z_])'), r't'),
     # the declaration
     (re.compile(r'\s*c\s*=\s*1\s*'), r''),
-    # c multiplying a differential operator or a derivative
-    (re.compile(r'(?<![A-Za-z\\_])c\s*\\,\s*(?=\\(?:partial|nabla|sum|int|frac|dfrac|tfrac|tilde|mathcal)(?![A-Za-z]))'), ''),
-    (re.compile(r'(?<![A-Za-z\\_])c\s*\\,\s*(?=d(?:\\)?[A-Za-z])'), ''),
+    # the power of the speed, as a factor
+    (re.compile(r'(?<![A-Za-z\\_])c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))(?=\s*(?:[)\}\],;]|[A-Za-z]|\\[A-Za-z,;!]|\())'), ''),
+    # a trailing factor after a group, a modulus or a digit: m_0 c, {..} c, |p| c
+    (re.compile(r'(?<=[\}\|0-9])\s*\\?,?\s*c(?![A-Za-z_^])'), ''),
+    # the speed before any macro
+    # The macros that begin a term: a vector, a derivative, a Greek letter.  A
+    # relation is not a term: c\neq 1 is a statement about the constant, and
+    # deleting the letter leaves \neq 1, which says nothing.
+    (re.compile(r'(?<![A-Za-z\\_])c(?=\\(?!neq|ne|le|ge|leq|geq|ll|gg|lt|gt|to|rightarrow|leftarrow|pm|mp|times|cdot|approx|equiv|sim|simeq|cong|in|notin|subset|cup|cap|quad|qquad|text|mathrm|left|right|bigl|bigr|Big|big|lvert|rvert|vert|langle|rangle|label|tag|nonumber|notag|hspace))'), ''),
+    # after a modulus, a thin space, or a coupling: a trailing factor
+    (re.compile(r'(?<=[\|\}])\s*\\?,?\s*c(?![A-Za-z_^])'), ''),
+    (re.compile(r'\\,\s*c(?![A-Za-z_])'), ' '),
+    (re.compile(r'Z\s*\\alpha\s*c(?![A-Za-z_])'), r'Z\\alpha'),
+    (re.compile(r'(?:<|>|\\le|\\ge|\\lt|\\gt)\s*c(?![A-Za-z_])'), lambda m: m.group(0)[:m.group(0).index('c')].rstrip() + '1'),
+    # the square at the end of an expression
+    (re.compile(r'(^|[=+\-])\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*$'), lambda m: m.group(1) + '1'),
+    # a coefficient that ends in pi, and the speed before a modulus
+    (re.compile(r'\\pi\s*c(?![A-Za-z_])'), r'\\pi'),
+    (re.compile(r'(?<![A-Za-z\\_])c\s*(?=\|)'), ''),
+    # a comparison with the speed: the fraction is one
+    (re.compile(r'(\\ll|\\gg|\\lll|\\lesssim|\\gtrsim|\\sim|\\approx|\\simeq)\s*c(?![A-Za-z_])'), r'\1 1'),
+    # the speed multiplying a bracket that opens an expression
+    (re.compile(r'(?<=[=+\-])\s*c\s*(?=\()'), ''),
+    # a quantity over the speed
+    (re.compile(r'([\)\}\]])?\s*/\s*c\s*\^\s*(?:\{\s*[24]\s*\}|[24](?!\d))'), r'\1'),
+    (re.compile(r'/\s*c(?![A-Za-z_])'), ''),
+    (re.compile(r'\\cdot\s*c(?![A-Za-z_])'), ''),
+    # the speed multiplying a differential operator, a derivative or a vector
+    (re.compile(r'(?<![A-Za-z\\_])c\s*\\,\s*(?=\\(?:partial|nabla|sum|int|frac|dfrac|tfrac|tilde|mathcal)(?![A-Za-z]))'), ' '),
+    (re.compile(r'(?<![A-Za-z\\_])c\s*\\,\s*(?=d(?:\\)?[A-Za-z])'), ' '),
+    (re.compile(r'(?<![A-Za-z\\_])c\s*\\(?:vec|tilde|partial|nabla|pi|omega|kappa|tanh|omicron|dot|mathfrak|mathcal|sum|int)(?![A-Za-z])'), ''),
+    (re.compile(r'(?<![A-Za-z\\_])c\s*\\,(?=\\|[0-9A-Za-z])'), ' '),
+    (re.compile(r'\\to\s*c(?![A-Za-z_])'), r'\\to 1'),
     # the inverse of the speed
     (re.compile(r'\\frac\{\s*1\s*\}\{\s*c\s*\}'), '1'),
     (re.compile(r'\\dfrac\{\s*1\s*\}\{\s*c\s*\}'), '1'),
@@ -66,11 +112,123 @@ RULES = (
     (re.compile(r'(?<![A-Za-z\\_])c\s*/\s*(' + NUM + r')(?![A-Za-z_])'), r'1/\1'),
 )
 
+# A conversion that leaves one of these has broken the page while removing the
+# letter, and no census can see it, because the letter is gone.
+DAMAGE = (
+    re.compile(r'\^\s*\{?\s*\d+\s*\}?\s*\^\s*\{?\s*\d'),
+    re.compile(r'\\frac\s*\{[^{}]*\}\s*\{\s*\}'),
+    re.compile(r'\\frac\s*\{\s*\}\s*\{'),
+    re.compile(r'\(\s*\)'),
+)
+
+
+def damaged(text):
+    # An emptied span is the one break the patterns below cannot see from the
+    # text alone: it turns $x$ into $$, which the sweep reads as a delimiter.
+    for m in MATH.finditer(text):
+        if not (m.group(1) if m.group(1) is not None else m.group(2)).strip():
+            return ["empty span"]
+    for line in text.splitlines():
+        if line.count("$") % 2:
+            return ["odd dollar count"]
+    for m in re.finditer(r'\\(?:mathrm|text|mathbf|mathcal|bm)\\s*(?=[}_,;:=)])', text):
+        return ["argless font macro: " + m.group(0)]
+    return [d.pattern for d in DAMAGE if d.search(text)]
+
+
+
+def _group(s, i):
+    """The text of the brace group that opens at s[i], and the index after it."""
+    depth = 0
+    for j in range(i, len(s)):
+        if s[j] == "{":
+            depth += 1
+        elif s[j] == "}":
+            depth -= 1
+            if depth == 0:
+                return s[i + 1:j], j + 1
+    return None, i
+
+
+PURE_SPEED = re.compile(r'^c(?:\s*\^\s*(?:\{\s*-?\s*[2-5]\s*\}|-?[2-5]))?$')
+DECLARATION = re.compile(r'^c\s*=\s*1$')
+PURE_POWER = re.compile(r'^c\s*\^\s*(?:\{\s*-?\s*[2-5]\s*\}|-?[2-5])$')
+
+
+def defrac(span):
+    """A fraction whose numerator or denominator is the speed alone.
+
+    Parentheses are balanced by the caller's regex, braces are not: a numerator
+    can hold a nested \\sqrt{m^{2}-E^{2}}, so the groups are read by hand rather
+    than by a pattern with a fixed nesting depth.
+    """
+    for _ in range(8):
+        for m in re.finditer(r'\\[dt]?frac\s*\{', span):
+            num, after = _group(span, span.index("{", m.start()))
+            if num is None:
+                continue
+            k = after
+            while k < len(span) and span[k] == " ":
+                k += 1
+            if k >= len(span) or span[k] != "{":
+                continue
+            den, end = _group(span, k)
+            if den is None:
+                continue
+            if PURE_SPEED.match(den.strip()):
+                span = span[:m.start()] + num + " " + span[end:]
+                break
+            if PURE_SPEED.match(num.strip()):
+                span = span[:m.start()] + "\\frac{1}{" + den + "}" + span[end:]
+                break
+        else:
+            break
+    return span
+
 
 def convert_span(span):
+    if PURE_POWER.match(span.strip()):
+        return "1"
+    # a span that is only the declaration loses its whole content; the sentence
+    # around it has to be rewritten, which no substitution can do
+    if DECLARATION.match(span.strip()):
+        return span
+    # a font-switched letter is a label, not the speed: the critical field
+    # F_{\mathrm c} and the transpose Q_{\mathrm c} must keep their letter
+    held = []
+    def hold(m):
+        held.append(m.group(0))
+        return '\x01%d\x02' % (len(held) - 1)
+    span = re.sub(r'\\mathrm\s*c(?![A-Za-z])', hold, span)
+    span = defrac(span)
     for rx, rep in RULES:
         span = rx.sub(rep, span)
-    return re.sub(r'(?<=[A-Za-z\u03d9}])\s+1\s*/', '/', span)
+    span = re.sub(r'(?<=[A-Za-z\u03d9}])\s+1\s*/', '/', span)
+    return re.sub(r'\x01(\d+)\x02', lambda m: held[int(m.group(1))], span)
+
+
+
+# Prose, outside the spans. A page that lists "c the speed of light" among its
+# symbols is declaring the constant, and the entry is the declaration; with the
+# speed one the entry is removed. The rest are sentences that count powers of a
+# quantity that is now one: the count survives as a count of the speed, which
+# is what the sentence was about.
+PROSE = (
+    (re.compile(r',\s*\$c\$\s+the speed of light\b'), ''),
+    (re.compile(r'\$c\$\s+the speed of light\s*,\s*'), ''),
+    (re.compile(r'\$c\$\s+the speed of light\b'), 'the speed'),
+    (re.compile(r'\s+in units of \$c\$'), ''),
+    (re.compile(r'power of \$c\$'), 'power of the speed'),
+    (re.compile(r'factors of \$c\$'), 'factors of the speed'),
+    (re.compile(r'\$h\$ and \$c\$ multiply no row, so they are not parameters\.'),
+     'The action quantum and the speed multiply no row, so with both set to one they are not parameters.'),
+)
+
+
+def prose(text):
+    for rx, rep in PROSE:
+        text = rx.sub(rep, text)
+    return text
 
 
 def convert(text):
@@ -82,7 +240,7 @@ def convert(text):
         out.append(delim + convert_span(m.group(group)) + delim)
         last = m.end()
     out.append(text[last:])
-    return "".join(out)
+    return prose("".join(out))
 
 
 def work(text):
@@ -101,7 +259,7 @@ def queue_of(paths):
         if candidate == text:
             continue
         left = work(candidate)
-        rows.append((left, str(p), text, candidate))
+        rows.append((left if (left or damaged(candidate)) else 0, str(p), text, candidate))
     return rows
 
 
@@ -115,13 +273,14 @@ def main(argv):
         for left, p, _, _ in sorted(rows):
             if left:
                 print(f"{left:5d}  {p}")
+
         return 0
     if "--apply" in argv:
         paths = [a for a in argv[argv.index("--apply") + 1:] if not a.startswith("--")]
         for p in paths:
             text = pathlib.Path(p).read_text(encoding="utf-8")
             candidate = convert(text)
-            if candidate != text and work(candidate) == 0:
+            if candidate != text and work(candidate) == 0 and not damaged(candidate):
                 pathlib.Path(p).write_text(candidate, encoding="utf-8")
                 print("converted", p)
             else:

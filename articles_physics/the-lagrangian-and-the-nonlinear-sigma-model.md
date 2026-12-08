@@ -21,10 +21,10 @@ the conservation of the Maurer–Cartan current of a group-valued field. The art
 
 Three things are established.
 
-*First, the action.* With $\tilde U$ varied subject to $\tilde U\tilde U^{\natural}=e_t$, and with $\mathrm{Sc}(\cdot)$ the scalar part,
+*First, the action.* With $\tilde U$ varied subject to $\tilde U\tilde U^{\natural}=e_t$, and with $\mathrm{S}(\cdot)$ the scalar part,
 
 $$
-S[\tilde U]=-\frac{f^2}{2}\int d^4r\;\mathrm{Sc}\bigl(\bar j_{\imath} j_{\imath}\bigr),
+S[\tilde U]=-\frac{f^2}{2}\int d^4r\;\mathrm{S}\bigl(\bar j_{\imath} j_{\imath}\bigr),
 \qquad
 j_{\imath}=\tilde U^{\natural}\frac{\partial \tilde U}{\partial R_{\imath}},
 \qquad
@@ -43,9 +43,9 @@ What is not new. The model, its target, its current and its power counting are s
 
 The conventions are restated here so that every sign below is checkable from this page. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$, $\vec e_{\imath}^{2}=-e_t$ for $k=x,y,z$, and central scalar imaginary $i$. The material sector is $\mathbb{B}_\Phi$; the group-valued field takes values in the unit real quaternions $\mathbb{H}^1_{\mathbb{B}}=\{\tilde U:\tilde U\tilde U^{\natural}=e_t\}$.
 
-The two products used. $\mathrm{Sc}(X)$ is the coefficient of $e_t$ in $X$; $\langle X\rangle_\natural=\mathrm{Sc}(X X^{\natural})$ is the Minkowski square of $X$. The spatial sum $\sum_{\imath}$ runs over $t,x,y,z$ with the corpus's sign rule $\sum_{\imath} X_{\imath} X_{\imath}=X_t^{2}-\sum_j X_j^{2}$.
+The two products used. $\mathrm{S}(X)$ is the coefficient of $e_t$ in $X$; $\langle X\rangle_\natural=\mathrm{S}(X X^{\natural})$ is the Minkowski square of $X$. The spatial sum $\sum_{\imath}$ runs over $t,x,y,z$ with the corpus's sign rule $\sum_{\imath} X_{\imath} X_{\imath}=X_t^{2}-\sum_j X_j^{2}$.
 
-The gradient. $\tilde\nabla_\Phi$ is the corpus's gradient, $\tilde\nabla_\Phi=e_t\partial/\partial r'_t+\sum_j\vec e_j\partial/\partial R_j$, and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is the central scalar d'Alembertian. The volume element is $d^4r=c\,dr'_t\,dr_x\,dr_y\,dr_z$.
+The gradient. $\tilde\nabla_\Phi$ is the corpus's gradient, $\tilde\nabla_\Phi=e_t\partial/\partial r'_t+\sum_j\vec e_j\partial/\partial R_j$, and $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ is the central scalar d'Alembertian. The volume element is $d^4r=\,dr'_t\,dr_x\,dr_y\,dr_z$.
 
 The sign convention. The overall sign of the action is fixed once by requiring that the energy computed from it be positive, exactly as in the Skyrme article; with that sign the time derivative enters the kinetic term with a positive coefficient and the spatial gradients with a negative one. Every sign below follows from it and is not re-chosen.
 
@@ -88,24 +88,24 @@ which is an identity for any group-valued field and holds for no other algebra-v
 **The action at two derivatives.** The one invariant at this order is the norm of the current,
 
 $$
-\boxed{\;S[\tilde U]=-\frac{f^2}{2}\int d^4r\;\mathrm{Sc}\bigl(\bar j_{\imath} j_{\imath}\bigr)\;}
+\boxed{\;S[\tilde U]=-\frac{f^2}{2}\int d^4r\;\mathrm{S}\bigl(\bar j_{\imath} j_{\imath}\bigr)\;}
 $$
 
-with $\bar j_{\imath}=-j_{\imath}$ because $j_{\imath}$ is anti-Hermitian, so that $\mathrm{Sc}(\bar j_{\imath} j_{\imath})=-\mathrm{Sc}(j_{\imath} j_{\imath})=|j_{\imath}|^2\ge 0$ and the integrand is positive for the corpus's sign rule. Expanding to second order in $\vec\pi$,
+with $\bar j_{\imath}=-j_{\imath}$ because $j_{\imath}$ is anti-Hermitian, so that $\mathrm{S}(\bar j_{\imath} j_{\imath})=-\mathrm{S}(j_{\imath} j_{\imath})=|j_{\imath}|^2\ge 0$ and the integrand is positive for the corpus's sign rule. Expanding to second order in $\vec\pi$,
 
 $$
 j_{\imath}=\frac{1}{f}\frac{\partial \vec\pi}{\partial R_{\imath}}+O(\pi^2),
 \qquad
--\frac{f^2}{2}\mathrm{Sc}(j_{\imath} j_{\imath})=-\frac12\sum_{\imath\in\{x,y,z\}}\frac{\partial \pi_{\imath}}{\partial R_{\imath}}\frac{\partial \pi_{\imath}}{\partial R_{\imath}}+O(\pi^4),
+-\frac{f^2}{2}\mathrm{S}(j_{\imath} j_{\imath})=-\frac12\sum_{\imath\in\{x,y,z\}}\frac{\partial \pi_{\imath}}{\partial R_{\imath}}\frac{\partial \pi_{\imath}}{\partial R_{\imath}}+O(\pi^4),
 $$
 
 so that the quadratic part is the canonical kinetic term of three real fields with coefficient exactly one and no free parameter. The constant $f$ has cancelled between the coefficient and the current, and that cancellation is the statement that $f$ is the decay constant and not a coupling.
 
 Why no potential term. A term $V(\tilde U)$ would have to be invariant under $\tilde U\mapsto g_L\tilde U g_R^{*}$, and the only invariant function of a unit quaternion is a constant. The absence of a potential is therefore not a choice of the model but a consequence of the target: on $\mathbb{H}^1$ there is no invariant to build one from, and a mass term for $\vec\pi$ requires a source outside the chiral group, which is the explicit breaking the Goldstone article treats.
 
-The pairing. The pairing is the real scalar part, and it is forced. The integrand $\mathrm{Sc}(\bar j_{\imath} j_{\imath})$ is real because $\bar j_{\imath} j_{\imath}$ is the negative of a Hermitian norm: $j_{\imath}$ is anti-Hermitian, so $j_{\imath}^{\dagger}=-j_{\imath}$ and $\mathrm{Sc}(\bar j_{\imath} j_{\imath})=-\mathrm{Sc}(j_{\imath}^{\dagger}j_{\imath})=-\langle j_{\imath}\rangle_\natural$, a real number. No separate reality condition is needed, and no imaginary part survives the sum over $\mu$.
+The pairing. The pairing is the real scalar part, and it is forced. The integrand $\mathrm{S}(\bar j_{\imath} j_{\imath})$ is real because $\bar j_{\imath} j_{\imath}$ is the negative of a Hermitian norm: $j_{\imath}$ is anti-Hermitian, so $j_{\imath}^{\dagger}=-j_{\imath}$ and $\mathrm{S}(\bar j_{\imath} j_{\imath})=-\mathrm{S}(j_{\imath}^{\dagger}j_{\imath})=-\langle j_{\imath}\rangle_\natural$, a real number. No separate reality condition is needed, and no imaginary part survives the sum over $\mu$.
 
-Why the pairing cannot be $\mathrm{Sc}(j_{\imath} j_{\imath})$. That form is the negative of the one above only when $j_{\imath}$ is anti-Hermitian, which it is, so the two differ by a sign and not by a defect. The genuine alternative, $\mathrm{Re}\,\mathrm{Sc}(j_{\imath} j_{\imath})$ without the conjugate, would fail to be invariant under $\tilde U\mapsto g_L\tilde U g_R^{*}$ because the left and right factors do not commute with $j_{\imath}$ in the same order; the conjugated pairing is the one that survives, and this is the same selection that fixes the Dirac bilinear in the element articles.
+Why the pairing cannot be $\mathrm{S}(j_{\imath} j_{\imath})$. That form is the negative of the one above only when $j_{\imath}$ is anti-Hermitian, which it is, so the two differ by a sign and not by a defect. The genuine alternative, $\mathrm{Re}\,\mathrm{S}(j_{\imath} j_{\imath})$ without the conjugate, would fail to be invariant under $\tilde U\mapsto g_L\tilde U g_R^{*}$ because the left and right factors do not commute with $j_{\imath}$ in the same order; the conjugated pairing is the one that survives, and this is the same selection that fixes the Dirac bilinear in the element articles.
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
@@ -113,7 +113,7 @@ The type of the coefficient. The coefficient is a squared decay constant, real, 
 
 What that means for the count. Because $f$ cancels from the equation, the classical content of the model is $f$-independent, and $f$ enters only when the field is normalized canonically — that is, only in the interactions. This is the structural fact behind the statement that the sigma model has one parameter and no coupling.
 
-The selection rule. The selection rule is invariance under the chiral group, and it leaves one term. The group acts by $\tilde U\mapsto g_L\tilde U g_R^{*}$ with constant unit quaternions; the current transforms as $j_{\imath}\mapsto g_R^{*}j_{\imath} g_R$, so $\mathrm{Sc}(\bar j_{\imath} j_{\imath})$ is invariant because the trace is cyclic. Of all the invariants that can be written with two derivatives, only this one exists at leading order, and the derivative expansion of the next section is the statement that all the others carry four or more.
+The selection rule. The selection rule is invariance under the chiral group, and it leaves one term. The group acts by $\tilde U\mapsto g_L\tilde U g_R^{*}$ with constant unit quaternions; the current transforms as $j_{\imath}\mapsto g_R^{*}j_{\imath} g_R$, so $\mathrm{S}(\bar j_{\imath} j_{\imath})$ is invariant because the trace is cyclic. Of all the invariants that can be written with two derivatives, only this one exists at leading order, and the derivative expansion of the next section is the statement that all the others carry four or more.
 
 What reality does not buy. Reality does not buy a potential, a mass, or a coupling. The action is real, and its reality is a statement about the integrand and not about the physics. Three things the reality of the action does not supply, stated so that the boundary is visible:
 
@@ -134,11 +134,11 @@ which is the covariant derivative of $\tilde\alpha$ with $j_{\imath}$ as connect
 The variation of the action. Substituting and integrating by parts,
 
 $$
-\delta S=-f^2\int d^4r\;\mathrm{Sc}\Bigl(\bar j_{\imath}\Bigl(\frac{\partial\tilde\alpha}{\partial R_{\imath}}+[j_{\imath},\tilde\alpha]\Bigr)\Bigr)
-=f^2\int d^4r\;\mathrm{Sc}\Bigl(\tilde\alpha\,\frac{\partial \bar j_{\imath}}{\partial R_{\imath}}\Bigr),
+\delta S=-f^2\int d^4r\;\mathrm{S}\Bigl(\bar j_{\imath}\Bigl(\frac{\partial\tilde\alpha}{\partial R_{\imath}}+[j_{\imath},\tilde\alpha]\Bigr)\Bigr)
+=f^2\int d^4r\;\mathrm{S}\Bigl(\tilde\alpha\,\frac{\partial \bar j_{\imath}}{\partial R_{\imath}}\Bigr),
 $$
 
-where the commutator term drops because $\mathrm{Sc}(\bar j_{\imath}[j_{\imath},\tilde\alpha])$ is a trace of a commutator, and the boundary term drops because $\tilde\alpha$ vanishes there. The bracket vanishes for every $\tilde\alpha$ in the three-dimensional variation space, hence
+where the commutator term drops because $\mathrm{S}(\bar j_{\imath}[j_{\imath},\tilde\alpha])$ is a trace of a commutator, and the boundary term drops because $\tilde\alpha$ vanishes there. The bracket vanishes for every $\tilde\alpha$ in the three-dimensional variation space, hence
 
 $$
 \boxed{\;\frac{\partial \bar j_{\imath}}{\partial R_{\imath}}=0\;}
@@ -193,7 +193,7 @@ the second of which is the $j_{\imath}$ of the action. Both are conserved on she
 Energy–momentum. Translation invariance gives the canonical tensor
 
 $$
-T_{\imath\jmath}=f^2\,\mathrm{Sc}\bigl(\bar j_{\imath} j_{\jmath}\bigr)-g_{\imath\jmath}\mathcal{L},
+T_{\imath\jmath}=f^2\,\mathrm{S}\bigl(\bar j_{\imath} j_{\jmath}\bigr)-g_{\imath\jmath}\mathcal{L},
 $$
 
 whose trace in four dimensions vanishes for the two-derivative action, which is the statement that the classical sigma model is conformally invariant. A mass term or a four-derivative term would break it, and the trace anomaly of the quantised model is the companion article's.
@@ -222,7 +222,7 @@ Is the four-derivative term singled out? At four derivatives the target admits m
 
 ## Summary
 
-The action. $S=-\frac{f^2}{2}\int d^4r\,\mathrm{Sc}(\bar j_{\imath} j_{\imath})$ with $j_{\imath}=\tilde U^{\natural}\partial_{\imath}\tilde U$ and $\tilde U\tilde U^{\natural}=e_t$. Varying inside the constraint gives $\partial_{\imath}\bar j_{\imath}=0$, which is the parent's equation.
+The action. $S=-\frac{f^2}{2}\int d^4r\,\mathrm{S}(\bar j_{\imath} j_{\imath})$ with $j_{\imath}=\tilde U^{\natural}\partial_{\imath}\tilde U$ and $\tilde U\tilde U^{\natural}=e_t$. Varying inside the constraint gives $\partial_{\imath}\bar j_{\imath}=0$, which is the parent's equation.
 
 The three findings. The constraint is the nonlinearity and gives the three degrees of freedom. The coefficient $f^2$ cancels from the classical equation and enters only in the interactions. The target admits no invariant but the derivative series, so the model is an effective theory by geometry and not by choice.
 
@@ -236,10 +236,10 @@ The boundary. The target, the metric and the flat current are the algebra's; the
 | $\vec\pi$ | the three Goldstone coordinates, $\vec\pi^{\natural}=-\vec\pi$ |
 | $f=f_\pi$ | decay constant, $4.25\times10^{-21}$ |
 | $j_{\imath}=\tilde U^{\natural}\partial_{\imath}\tilde U$ | Maurer–Cartan current, flat, anti-Hermitian |
-| $\mathrm{Sc}(\cdot)$, $\langle\cdot\rangle_\natural$ | scalar part; Minkowski square |
+| $\mathrm{S}(\cdot)$, $\langle\cdot\rangle_\natural$ | scalar part; Minkowski square |
 | $g_L,g_R$ | constant unit quaternions acting on the left and right |
 | $\Lambda$ | mass of the integrated-out radial sector |
-| $d^4r$ | $c\,dr'_t\,dr_x\,dr_y\,dr_z$ |
+| $d^4r$ | $\,dr'_t\,dr_x\,dr_y\,dr_z$ |
 
 ## Further Reading
 

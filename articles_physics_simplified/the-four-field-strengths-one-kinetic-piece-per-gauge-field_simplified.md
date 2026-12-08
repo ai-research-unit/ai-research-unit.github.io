@@ -30,14 +30,14 @@ and on $W_{-,\nu}$ the same with the signs reversed — the two coefficients fol
 ### 2. The four curvatures: three with a commutator, one without
 
 $$
-G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s\sum_{b,c}f_{abc}G_{b,\mu}G_{c,\nu},
+G_{a,\mu\nu}=\partial_\mu G_{a,\nu}-\partial_\nu G_{a,\mu}+g_s\sum_{b,c}f_{ab}G_{b,\mu}G_{c,\nu},
 $$
 
 $$
-W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\sum_{b,c}\varepsilon_{abc}W_{b,\mu}W_{c,\nu},\qquad B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu,
+W_{a,\mu\nu}=\partial_\mu W_{a,\nu}-\partial_\nu W_{a,\mu}+g\sum_{b,c}\varepsilon_{ab}W_{b,\mu}W_{c,\nu},\qquad B_{\mu\nu}=\partial_\mu B_\nu-\partial_\nu B_\mu,
 $$
 
-with $f_{abc}$ and $\varepsilon_{abc}$ the structure constants of the strong and weak factors and $g_s$ the strong coupling. With $W_{3,\mu}=\cos\theta_WZ_\mu+\sin\theta_WA_\mu$ and $B_\mu=-\sin\theta_WZ_\mu+\cos\theta_WA_\mu$,
+with $f_{ab}$ and $\varepsilon_{ab}$ the structure constants of the strong and weak factors and $g_s$ the strong coupling. With $W_{3,\mu}=\cos\theta_WZ_\mu+\sin\theta_WA_\mu$ and $B_\mu=-\sin\theta_WZ_\mu+\cos\theta_WA_\mu$,
 
 $$
 F_{\mu\nu}=\sin\theta_WW_{3,\mu\nu}+\cos\theta_WB_{\mu\nu},\qquad Z_{\mu\nu}=\cos\theta_WW_{3,\mu\nu}-\sin\theta_WB_{\mu\nu},
