@@ -91,7 +91,7 @@ $$
 
 The theta term is thus the integral of the framework's own parity-odd invariant, with the factor $i$ that the $i r'_t$ convention attaches to it. This is the genuine affirmative content of the article: in the abelian sector the CP-odd term is not an object the framework lacks; it is $I_2$, already present in *The Field-Strength Biquaternion and Its Invariants*.
 
-**The same invariant, read from the element.** The array above is a contraction, and the invariant it contracts to is one component of a norm. In vacuum the two relative medium factors of the companion are one, and $c=1$ stands; the quaternionic norm of the field-strength element is $-(I_1+2iI_2)$ (*The Field-Strength Biquaternion and Its Invariants*), so the parity-odd invariant is minus one half of its imaginary part,
+**The same invariant, read from the element.** The array above is a contraction, and the invariant it contracts to is one component of a norm. In vacuum the two relative medium factors of the companion are one, and the speed is one; the quaternionic norm of the field-strength element is $-(I_1+2iI_2)$ (*The Field-Strength Biquaternion and Its Invariants*), so the parity-odd invariant is minus one half of its imaginary part,
 
 $$
 I_2=-\tfrac12\,\mathrm{Im}\,\langle\tilde F\rangle_{\natural}\qquad(\text{vacuum}),
@@ -218,7 +218,7 @@ The field content is carried by the gradient and by the chirality subscript: the
 | $(\tilde\nabla_\Phi)^{\natural}$ | Its quaternion conjugate |
 | $\Box_\Phi$ | The d'Alembertian of the same article, the quaternionic norm of the gradient, in the material reading; scalar |
 | $\tilde{Ξ}$, $\tilde{Ξ}_{L}$, $\tilde{Ξ}_{R}$ | The field, an element of $\mathbb B$, and its two parts: $L$ is the value $-1$, $R$ the value $+1$ |
-| $a,b,c$ | Indices, written low; every contraction over them is an explicit sum. The speed of light is $c=1$ and is a scalar, not an index. |
+| $a,b,c$ | Indices, written low; every contraction over them is an explicit sum. The speed of light is one and is a scalar, not an index. |
 | $f_{abc}$ | Structure constants of the group factor, written low |
 
 ## Further Reading

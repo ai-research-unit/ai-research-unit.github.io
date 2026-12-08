@@ -23,7 +23,7 @@ $$
 \Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Delta_\Phi-\partial^2/\partial {r'_t}^2 .
 $$
 
-The mass parameter is $\nu_m=m$, so that $\nu_m^{2}$ is the quantity that multiplies the field in the equation; the kernels are quoted in the units with $c=1$. The inertia convention are level 1 and level 2 only: the biquaternion norm on $\mathbb{C}$ and its material reading, $Q_t=i q'_t$. No second metric is used anywhere in this article.
+The mass parameter is $\nu_m=m$, so that $\nu_m^{2}$ is the quantity that multiplies the field in the equation; the kernels are quoted in the units in which the speed is one. The inertia convention are level 1 and level 2 only: the biquaternion norm on $\mathbb{C}$ and its material reading, $Q_t=i q'_t$. No second metric is used anywhere in this article.
 
 - Companion article *The Klein–Gordon Equation in Biquaternionic Form*, for the equation, its mass term, and the central scalar d'Alembertian.
 - Companion article *Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module*, for the field's central value space and the exclusion of the state module.

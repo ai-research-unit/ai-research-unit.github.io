@@ -42,9 +42,13 @@ RULES = (
     (re.compile(r'\\frac\{((?:[^{}]|\{[^{}]*\})*)\}\{\s*c\s*\}'), r'\1 '),
     (re.compile(r'\\frac\{\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\}\{((?:[^{}]|\{[^{}]*\})*)\}'), r'\\frac{1}{\1}'),
     (re.compile(r'\\frac\{\s*c\s*\}\{((?:[^{}]|\{[^{}]*\})*)\}'), r'\\frac{1}{\1}'),
-    (re.compile(r'(?<![A-Za-z\\])m\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*4\s*\}|4(?!\d))'), r'm^{2}'),
-    (re.compile(r'(?<![A-Za-z\\])m\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'm^{2}'),
-    (re.compile(r'(?<![A-Za-z\\])p\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'p^{2}'),
+    # m^N c^M is m^N: the speed's power goes, the mass's own power stays, so a
+    # page that wrote m^4 c^4 keeps its exponent instead of being silently
+    # corrected to the m^2 c^4 of the neighbouring display
+    (re.compile(r'(?<![A-Za-z\\])m\s*\^\s*\{\s*([2-5])\s*\}\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'm^{\1}'),
+    (re.compile(r'(?<![A-Za-z\\])m\s*\^\s*([2-5])(?!\d)\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'm^{\1}'),
+    (re.compile(r'(?<![A-Za-z\\])p\s*\^\s*\{\s*([2-5])\s*\}\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'p^{\1}'),
+    (re.compile(r'(?<![A-Za-z\\])p\s*\^\s*([2-5])(?!\d)\s*\\?,?\s*c\s*\^\s*(?:\{\s*[2-5]\s*\}|[2-5](?!\d))'), r'p^{\1}'),
     # i times the speed: the imaginary unit is never an index letter here, and
     # the left guard keeps a subscript pair (i,c) out
     (re.compile(r'(?<![A-Za-z\\_])(?<![_^]\{)i\s*c(?![A-Za-z])'), r'i'),
@@ -191,6 +195,19 @@ def _group(s, i):
 PURE_SPEED = re.compile(r'^c(?:\s*\^\s*(?:\{\s*-?\s*[2-5]\s*\}|-?[2-5]))?$')
 DECLARATION = re.compile(r'^c\s*=\s*1$')
 C_TERM = r'c(?:\s*\^\s*\{?\s*\d+\s*\}?)?'
+# shapes in which the letter is a scalar field, a coefficient, a bound or a
+# state scalar rather than the speed; the substitution list must not touch them
+COEF_GUARD = re.compile(
+    r'(?<![A-Za-z\\_])c\s*\(\s*t\s*\)'          # c(t), a function of time
+    r'|c\s*\\,?\s*\\mathbb'                      # c 1, a multiple of the identity
+    r'|\\Box\s*c(?![A-Za-z])'                    # the second derivative of c
+    r'|(?<![A-Za-z\\_])c\s*(?:\\ge|\\le|\\geq|\\leq|<|>|\\ne|\\neq|\\in)'
+    r'|(?<![A-Za-z\\_])c\s*\\,?\s*(?:\\lvert|\\psi|U(?![A-Za-z]))'
+    r'|\\frac\{\s*1\s*\}\{\s*c\s*\}'             # the 1/c of a dimension bookkeeping
+    r'|(?<![A-Za-z\\_])c\s*\\gamma_5'            # the shift of the root
+    r'|(?<![A-Za-z\\_])c\s*\(\s*(?:e_\{?t|\\vec|\\tilde|\\mathbb|\\mathcal)'
+    r'|(?<![A-Za-z\\_])c\s*\\,?\s*\\mathrm'      # c Vect, a dimensionful factor
+)
 SELF_DEFINITION = re.compile(
     r'^\s*' + C_TERM + r'\s*\\?=\s*' + C_TERM + r'\s*$'
     r'|^\s*' + C_TERM + r'\s*\\in\s*\\\{\s*[^}]*\\\}\s*$')
@@ -239,12 +256,26 @@ def defrac(span):
     return span
 
 
+# a bare list of single letters is a set of index labels, not a product
+INDEX_LIST_LOCAL = re.compile(
+    r'^\s*[\(\[]?\s*[a-z](?:\s*,\s*[a-z])+\s*[\)\]]?\s*$'
+    r'|^\s*\\\{[a-z](?:\s*,\s*[a-z])+\\\}(?:\s*=\s*\\\{[a-z](?:\s*,\s*[a-z])+\\\})?\s*$')
+
+
 def convert_span(span):
+    if INDEX_LIST_LOCAL.match(span):
+        return span
     if PURE_POWER.match(span.strip()):
         return "1"
     # a span that is only the declaration loses its whole content; the sentence
     # around it has to be rewritten, which no substitution can do
     if DECLARATION.match(span.strip()):
+        return span
+    # the same letter also names a scalar field and a coefficient, and no shape
+    # below separates it from the speed: c(t) is a function, c 1 multiplies the
+    # identity, Box c is its second derivative, c>=0 and c|psi> are a parameter.
+    # Such a span is left whole for a reader.
+    if COEF_GUARD.search(span):
         return span
     # a relation that defines the letter leaves it alone
     if self_definition(span):
@@ -264,9 +295,18 @@ def convert_span(span):
     # the removals leave a space before a closer and a thin space after a
     # relation; both are valid TeX and both are noise
     # \ ] is a thin space before a bracket, not a display delimiter: a space
-    # that follows a backslash is never free to remove
-    span = re.sub(r'(?<!\\)\s+([)\]}])', r'\1', span)
-    span = re.sub(r'(:?=)\s*\\,(?=\S)', r'\1', span)
+    # that follows a backslash is never free to remove.  A brace is left alone:
+    # inside \text{...} the space is part of the text.
+    span = re.sub(r'(?<!\\)\s+([)\]])', r'\1', span)
+    span = re.sub(r'\s+(\\(?:right|bigr|Bigr|biggr))\b', r'\1', span)
+    # a literal one left in front of a symbol is not a coefficient: 1\vec,
+    # 1\,4\pi, -1 \left( all read as the symbol itself
+    span = re.sub(r'(?<![0-9.\\_^{])1\s*\\,(?=\S)', '', span)
+    span = re.sub(r'(?<![0-9.\\_^{])1\s*(?=\\(?:vec|left|frac|mathbf|boldsymbol|psi|Xi|Phi|'
+                  r'Upsilon|kappa|nu|omega|sigma|pi|partial|nabla|Box|lvert|langle|'
+                  r'mathrm|operatorname|det|boxed|mathcal|hat|tilde|bar|exp|sqrt|cdot))', '', span)
+    span = re.sub(r'([-=+])\s*\\,(?=\S)', r'\1', span)
+    span = re.sub(r'([-=+])\s+\\left', r'\1\\left', span)
     return re.sub(r'\x01(\d+)\x02', lambda m: held[int(m.group(1))], span)
 
 
