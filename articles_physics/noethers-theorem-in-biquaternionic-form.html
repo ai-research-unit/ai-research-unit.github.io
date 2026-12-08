@@ -303,7 +303,7 @@ $$</p>
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ} = -\,m\,i\,\bar{\tilde{Ξ}}\,\vec e_z ,
 $$</p>
 <p>where $\bar{\tilde{Ξ}}$ is the coefficient conjugate, taken on the four coefficients and leaving the units fixed. The mass is thus a right multiplication by $\vec e_z$ carried with the imaginary unit: the central mass of the pair becomes a product, with the unit displayed and the factor $i$ left in front, one real mass multiplying one unit and one $i$. This is the operator-theoretic content of the two-sidedness: the derivative acts on the left, the mass on the right, and the conjugation supplies the antilinear part, so the second field of the $\natural$-side equation is the conjugate of the first carried on the right. The one-sided pair is the definition; this is its form on the algebra, one line, with the unit $\vec e_z$ standing where the second part stood.</p>
-<p><strong>Where these come from.</strong> The vector current is the coefficient of $\partial_{\imath}\theta_{\mathrm{cen}}$ in the variation of the chiral pair under a <strong>local</strong> central phase — the same computation as §<em>The Symmetry and the Current</em>, run on a first-order system, where each of the two lines of the pair contributes one term and the two together leave the antisymmetrized insertion of the unit $e_{\imath}$ between the field and its adjoint. The companion <em>The Dirac Equation in Biquaternionic Form</em> derives it in this form; what is checked here is not the coefficient but the two properties the sections below use, that $j_t$ is the Hermitian norm and that the plain divergence $\sum_{\imath}\partial j_{\imath}/\partial R_{\imath}$ is the field equation contracted with the symmetry variation.</p>
+<p><strong>Where these come from.</strong> The vector current is the coefficient of $\partial_{\imath}\theta_{\mathrm{cen}}$ in the variation of the chiral pair under a <strong>local</strong> central phase — the same computation as §<em>The Symmetry and the Current</em>, run on a first-order system, where each of the two lines of the pair contributes one term and the two together leave the antisymmetrized insertion of the unit $e_{\imath}$ between the field and its adjoint. The companion <em>The Free Dirac Equation in Biquaternionic Form</em> derives it in this form; what is checked here is not the coefficient but the two properties the sections below use, that $j_t$ is the Hermitian norm and that the plain divergence $\sum_{\imath}\partial j_{\imath}/\partial R_{\imath}$ is the field equation contracted with the symmetry variation.</p>
 <p><strong>The currents on the algebra.</strong> With the algebra's conjugation as the adjoint, the central-phase current of the Dirac field has the components</p>
 <p>$$
 j_{\imath} = \mathrm{Sc}\bigl(\tilde{Ξ}^*\,e_{\imath}\,\tilde{Ξ}\,b_{\imath}\bigr),
@@ -311,8 +311,8 @@ j_{\imath} = \mathrm{Sc}\bigl(\tilde{Ξ}^*\,e_{\imath}\,\tilde{Ξ}\,b_{\imath}\b
 $$</p>
 <p>the unit of the coordinate inserted between the field and its adjoint: $j_t = \mathrm{Sc}(\tilde{Ξ}^*\tilde{Ξ})$ is the Hermitian norm of the field, and $j_{\imath} = \mathrm{Sc}(\tilde{Ξ}^*\vec e_{\imath}\tilde{Ξ}\vec e_z)$ is the component of the current along $\vec e_{\imath}$. The axial rotation assigns opposite phases to the two parts, so the mass term, which pairs them, is not invariant under it. <strong>The axial current is therefore not a Noether current of the massive theory</strong> — its divergence below is nonzero, and that divergence is the statement of the breaking rather than a conservation law. It is transcribed from the companion <em>Chiral Fermions in the Biquaternion Framework</em>, where the axial rotation is derived, and it is used here for two things only: the order of the right multipliers, and the value of the divergence. It carries the unit $\vec e_z$ inside the product,</p>
 <p>$$
-j_{5\imath} = \mathrm{Sc}\bigl(\tilde{Ξ}^*\,i\,e_{\imath}\,\tilde{Ξ}\,\vec e_z\vec e_{\tau(\imath)}\vec e_x\bigr),
-\qquad \tau(t)=x,\ \ \tau(k)=y\ \ (k=x,y,z),
+j_{5\imath} = \mathrm{Sc}\bigl(\tilde{Ξ}^*\,i\,e_{\imath}\,\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\imath)}\vec e_x\bigr),
+\qquad \mathrm{spt}(t)=x,\ \ \mathrm{spt}(k)=y\ \ (k=x,y,z),
 $$</p>
 <p>which reduces on the two cases to</p>
 <p>$$
@@ -320,7 +320,7 @@ j_{5t} = -\,i\,\mathrm{Sc}\bigl(\tilde{Ξ}^*\tilde{Ξ}\vec e_z\bigr),
 \qquad
 j_{5k} = i\,\mathrm{Sc}\bigl(\tilde{Ξ}^*\vec e_{\imath}\tilde{Ξ}\bigr).
 $$</p>
-<p><strong>The right multiplier is ordered, and the order is the sign.</strong> The product $\vec e_z\vec e_{\tau(\imath)}$ is written in that order and cannot be commuted past the other: for the spatial indices $\tau(x)=y$, and $\vec e_z\vec e_x=+\vec e_y$ while $\vec e_x\vec e_z=-\vec e_y$, so reversing the two units reverses the sign of $j_{5\imath}$ and with it the sign of the divergence. That is the algebraic content of the axial rotation multiplying the two parts oppositely, and it is why the unit $\vec e_z$ has to be carried on the right of the field rather than inserted on the left. The divergence is the <strong>plain</strong> sum of the four derivatives, since the $\natural$ in $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}$ already carries the relative sign of the spatial derivatives; the mass is the obstruction:</p>
+<p><strong>The right multiplier is ordered, and the order is the sign.</strong> The product $\vec e_z\vec e_{\mathrm{spt}(\imath)}$ is written in that order and cannot be commuted past the other: for the spatial indices $\tau(x)=y$, and $\vec e_z\vec e_x=+\vec e_y$ while $\vec e_x\vec e_z=-\vec e_y$, so reversing the two units reverses the sign of $j_{5\imath}$ and with it the sign of the divergence. That is the algebraic content of the axial rotation multiplying the two parts oppositely, and it is why the unit $\vec e_z$ has to be carried on the right of the field rather than inserted on the left. The divergence is the <strong>plain</strong> sum of the four derivatives, since the $\natural$ in $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}$ already carries the relative sign of the spatial derivatives; the mass is the obstruction:</p>
 <p>$$
 \langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural} = \sum_{\imath}\frac{\partial j_{5\imath}}{\partial R_{\imath}} = 2im\,\mathrm{Sc}\bigl(\tilde{Ξ}^*\tilde{Ξ}\vec e_y\bigr),
 $$</p>
@@ -559,10 +559,10 @@ $$</p>
 <p><strong>The four identities that carry the dictionary.</strong> Because $L_{e_t}$ is the identity,</p>
 <p>$$
 \gamma_5=-iR_{\vec e_z},\qquad
-i\gamma_{\imath}=-L_{e_{\imath}}R_{\vec e_{\tau(\imath)}},\qquad
-\gamma_{\imath}\gamma_5=\bigl(iL_{e_{\imath}}R_{\vec e_{\tau(\imath)}}\bigr)\bigl(-iR_{\vec e_z}\bigr)=L_{e_{\imath}}R_{\vec e_z\vec e_{\tau(\imath)}} .
+i\gamma_{\imath}=-L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},\qquad
+\gamma_{\imath}\gamma_5=\bigl(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}\bigr)\bigl(-iR_{\vec e_z}\bigr)=L_{e_{\imath}}R_{\vec e_z\vec e_{\mathrm{spt}(\imath)}} .
 $$</p>
-<p>The first says that the two-valued chirality of the Dirac field is right multiplication by $\vec e_z$: the unit that appears in the two-sided equation and in the axial current is the gamma-five of the literature, with a factor $-i$ that the display absorbs. The second says that $i$ times a gamma is a plain generator basis operator; that is why a product of four gammas carries $i^{4}=+1$ and no residual unit. The third is the one the axial current needs: multiplying the two identities, the $i$ of the generator and the $-i$ of $\gamma_5$ cancel, and what survives is the <strong>ordered</strong> product $\vec e_z\vec e_{\tau(\imath)}$ on the right — the same order that §<em>The Dirac Field: the Pair, the Two-Sided Form, and the Axial Current</em> shows cannot be reversed without flipping the sign.</p>
+<p>The first says that the two-valued chirality of the Dirac field is right multiplication by $\vec e_z$: the unit that appears in the two-sided equation and in the axial current is the gamma-five of the literature, with a factor $-i$ that the display absorbs. The second says that $i$ times a gamma is a plain generator basis operator; that is why a product of four gammas carries $i^{4}=+1$ and no residual unit. The third is the one the axial current needs: multiplying the two identities, the $i$ of the generator and the $-i$ of $\gamma_5$ cancel, and what survives is the <strong>ordered</strong> product $\vec e_z\vec e_{\mathrm{spt}(\imath)}$ on the right — the same order that §<em>The Dirac Field: the Pair, the Two-Sided Form, and the Axial Current</em> shows cannot be reversed without flipping the sign.</p>
 <p><strong>What that gives for the currents.</strong> Inserting the third identity in $\mathrm{Sc}(\tilde\Xi^{*}e_{\imath}\tilde\Xi\,b_{\imath})$ returns the vector current as $\tilde\Xi^{\dagger}\gamma_{\imath}\tilde\Xi$ up to the right factor $b_{\imath}$, and the axial current as $\tilde\Xi^{\dagger}iR_{\vec e_x}\gamma_{\imath}\gamma_5\tilde\Xi$, the left insertion $iR_{\vec e_x}$ being what the dagger convention of this series carries and the literature does not. And the mass term of the two-sided equation, $-mi\bar{\tilde\Xi}\vec e_z$, is $m\bar{\tilde\Xi}\gamma_5$ in the frame, because $-iR_{\vec e_z}$ is $\gamma_5$: the mass is a gamma-five insertion and nothing else, which is the statement that it is chirality-off-diagonal.</p>
 <p><strong>The Clifford relations.</strong> With $\varepsilon=(1,-1,-1,-1)$,</p>
 <p>$$
@@ -710,7 +710,7 @@ $$</p>
 <td>Vector current of the Dirac field; $j_t$ is its Hermitian norm</td>
 </tr>
 <tr>
-<td>$j_{5\imath}=\mathrm{Sc}(\tilde{Ξ}^*ie_{\imath}\tilde{Ξ}\,\vec e_z\vec e_{\tau(\imath)}\vec e_x)$, $\tau(t)=x$, $\tau(k)=y$</td>
+<td>$j_{5\imath}=\mathrm{Sc}(\tilde{Ξ}^*ie_{\imath}\tilde{Ξ}\,\vec e_z\vec e_{\mathrm{spt}(\imath)}\vec e_x)$, $\mathrm{spt}(t)=x$, $\mathrm{spt}(k)=y$</td>
 <td>Axial current; $\sum_{\imath}\partial j_{5\imath}/\partial R_{\imath}=2im\,\mathrm{Sc}(\tilde{Ξ}^*\tilde{Ξ}\vec e_y)$</td>
 </tr>
 <tr>

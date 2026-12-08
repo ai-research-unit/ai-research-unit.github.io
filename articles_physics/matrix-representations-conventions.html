@@ -86,6 +86,49 @@
 <p><strong>What the rule forbids.</strong> The arrays $\sigma_{\imath}$ and $\gamma_{\imath}$. A symbol built on them and used as an object of the algebra, such as $\gamma_5$ or $\sigma_3$. A sentence that reads a biquaternion off such an array by name.</p>
 <p><strong>What the rule allows.</strong> The names of the frames. The Pauli frame and the gamma frame are bases and not arrays, and the names stay. A reference to a legacy section stays, and so does a historical remark inside one.</p>
 <p><strong>The replacement.</strong> The basis operators. $L_aR_b$ writes an operator, $L_{\mathrm{axf}}$ and $R_{\mathrm{axf}}$ write a display in the axis-free frame, and $\mathsf{V}_{\mathrm{vol}}=-iL_{e_t}R_{\vec e_z}$ writes the chirality operator of a frame. Every array the rule forbids has a basis operator that says the same thing and names no axis.</p>
+<p><strong>The five substitutions, written out.</strong> The four images are the four frame basis operators of the coordinate, and the fifth is their product:
+$$
+\gamma_{\imath}\mapsto i\,L_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}},\qquad
+\gamma_5\mapsto-iR_{\vec e_z},\qquad
+\mathrm{spt}(t)=x,\quad \mathrm{spt}(k)=y\ \ (k=x,y,z).
+$$
+The right multiplier is a spatial unit for every one of the four, because it is the unit whose square supplies the weight: $(iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}})^2=-e_{\imath}^2\vec e_{\mathrm{spt}(\imath)}^2=\varepsilon_{\imath}I$. The weight is therefore not an extra datum of the substitution; it follows from the two squares of the units, as $\varepsilon=(1,-1,-1,-1)$ does. The fifth is a single right multiplication because its left factor is $e_t$. The frame label is dropped because a frame basis operator is one operator, and the label belongs to the display that prints its array.</p>
+<p><strong>What a body formula then is.</strong> Substituting the five into a legacy display translates it term by term, and the translation is what the body prints:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>legacy</th>
+<th>body</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\bar S\gamma_{\imath}S'$</td>
+<td>$i\bar S\,e_{\imath}S'\,\vec e_{\mathrm{spt}(\imath)}$</td>
+</tr>
+<tr>
+<td>$\bar S\gamma_5S'$</td>
+<td>$-i\bar S\,S'\vec e_z$</td>
+</tr>
+<tr>
+<td>$\bar S\gamma_{\imath}\gamma_5S'$</td>
+<td>$\bar S\,e_{\imath}S'\,\vec e_z\vec e_{\mathrm{spt}(\imath)}$</td>
+</tr>
+<tr>
+<td>$\bar S\gamma_5\gamma_{\imath}S'$</td>
+<td>$\bar S\,e_{\imath}S'\,\vec e_{\mathrm{spt}(\imath)}\vec e_z$</td>
+</tr>
+<tr>
+<td>$\bar S\gamma_{\imath}(1-\gamma_5)S'$</td>
+<td>$\bar S\bigl(i\,e_{\imath}S'\vec e_{\mathrm{spt}(\imath)}-e_{\imath}S'\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr)$</td>
+</tr>
+<tr>
+<td>$\sum_{\imath}\varepsilon_{\imath}\bar S\gamma_{\imath}V_{\imath}S$</td>
+<td>$\sum_{\imath}\varepsilon_{\imath}i\bar S\,e_{\imath}S\,\vec e_{\mathrm{spt}(\imath)}V_{\imath}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each row is the operator identity read on the element that follows the bar: $\gamma_{\imath}$ acts from the left on the right factor, $S'\mapsto i e_{\imath}S'\vec e_{\mathrm{spt}(\imath)}$, and $\bar S$ multiplies the result from the left. A massless row is the same substitution once more, $i\bar S\gamma_{\imath}\partial_{\imath}S\mapsto-\sum_{\imath}\bar S\,e_{\imath}(\partial_{\imath}S)\,\vec e_{\mathrm{spt}(\imath)}$, because the $i$ of the operator and the $i$ of the substitution reduce to $-1$.</p>
 <p><strong>The test.</strong> Open the article at a body section and read the symbols. A sigma or a gamma in a body section is a violation. The display is replaced by its basis operators before the article is published, and the array moves to the legacy section if it is worth keeping.</p>
 <p><strong>Why this is a rule and not a taste.</strong> An array carries a frame, a dimension and a sign pattern inside a symbol, and the sentence that prints it does not say so. A basis operator carries none of the three. That is the defect stated in full in <em>The AXF Matrices: Axis-Free, Integer Entries</em>, §<em>Why the Pauli and the Gamma Displays Are Refused</em>, and it is the reason the two formulations are kept as a record and not used as a language.</p>
 <h2 id="the-matrix-models">The Matrix Models</h2>
@@ -163,7 +206,7 @@ so the coefficient array $c(T)$ of the operator, in the basis of the sixteen bas
 <p><strong>The letter $M$ belongs to matrices.</strong> It names a matrix and nothing else: the images $\mathsf{M}_2(\tilde Q)$ and $\mathsf{M}_{4L}(\tilde Q)$, the matrix algebras $M_2(\mathbb{C})$ and $M_4(\mathbb{C})$, and an entrywise matrix in a proof. No element of the algebra is written $M$, with or without a tilde.</p>
 <p><strong>The copy is named, the ambient is not.</strong> The left copy is $\mathbb{B}_L=\rho_L(\mathbb{B})$, also written $M_4(\mathbb{C})_{\mathbb{B}_L}$, and the right copy is $\mathbb{B}_R=\rho_R(\mathbb{B})$, also written $M_4(\mathbb{C})_{\mathbb{B}_R}$. Each is a subalgebra of $M_4(\mathbb{C})$ isomorphic to $M_2(\mathbb{C})$, and each is the commutant of the other. $M_4(\mathbb{C})=\mathrm{End}_{\mathbb{C}}(\mathbb{B})$ is the ambient operator algebra and is never called a biquaternion algebra. The subscript names the copy, so $M_4(\mathbb{C})_{\mathbb{B}_L}$ is $\mathbb{B}_L$ and $M_4(\mathbb{C})_{\mathbb{B}_R}$ is $\mathbb{B}_R$; a subscript $L$ or $R$ alone names no algebra.</p>
 <p><strong>The frame label names the display.</strong> $\mathsf{M}_{4L}$ names the operator and carries no frame. The array of that operator is written with the frame low, $L_{\mathrm{axf}}(\tilde Q)$ and $L_{\mathrm{pau}}(\tilde Q)$, or with the frame named in the sentence; an array of no named frame is not written. A bare $\mathsf{M}_4$ is written for neither the operator's family nor the frame. The two symbols $L_{e_{\imath}}$ and $L_{\mathrm{axf},e_{\imath}}$ are the multiplication and its matrix, and they are separated by the frame label alone.</p>
-<h2 id="the-math121-axis-free-representation">The $M_4(\mathbb{C})$ Axis-Free Representation</h2>
+<h2 id="the-math144-axis-free-representation">The $M_4(\mathbb{C})$ Axis-Free Representation</h2>
 <p><strong>The reading.</strong> The $4\times4$ reading is the regular representation, and it answers a different question from the $2\times2$ isomorphism: it reads an element as the operator of multiplication on the algebra taken as a complex vector space. Left multiplication is $\rho_L:\mathbb{B}\to\mathrm{End}_{\mathbb{C}}(\mathbb{B})=M_4(\mathbb{C})$,
 $$
 \rho_L(\tilde Q_1)(\tilde Q_2)=\tilde Q_1\tilde Q_2,
@@ -464,7 +507,7 @@ and the coefficients $Q_{\imath} P_{\jmath}$ of a two-sided operator are the sam
 <p><strong>No gamma set is chosen here.</strong> In the Peirce display the five frame basis operators are selected by hand from the sixteen products, and that selection is what writes a Clifford algebra and a gamma map that look like the printed ones. In the axis-free display the sixteen products are all real signed permutations of determinant $1$, and no five of them are marked out: the gamma map is a choice of frame, not a structure of the algebra. The metric sign vector $\varepsilon$ and the substitution $Q_t=i q'_t$ on the material sector are untouched by a change of frame, because a change of frame is a change of display.</p>
 <p><strong>The index is written low in both frames.</strong> The label of a frame basis operator is the coordinate index of its left multiplier, written low as in $iL_{\mathrm{axf},e_{\imath}}R_{\mathrm{axf},\vec e_{\mathrm{spt}(\imath)}}$, and the index is never raised or lowered, in either frame.</p>
 <p><strong>The two articles of the frame.</strong> <em>$M_4(\mathbb{C})$ Axis-Free Representation</em> gives the matrices, the product, the trace, the determinant and the six subspaces as matrix conditions; <em>$M_4(\mathbb{C})$ Axis-Free Representation : Operators</em> gives the operators at the three levels, the sixteen basis operators and the coefficient matrix.</p>
-<h2 id="the-math336-pauli-representation">The $M_4(\mathbb{C})$ Pauli Representation</h2>
+<h2 id="the-math359-pauli-representation">The $M_4(\mathbb{C})$ Pauli Representation</h2>
 <p><strong>A second frame, and what it buys.</strong> The same two operators are displayed in the Peirce frame of the standard pair. The frame is a choice, and it is the choice the matrix literature makes: it is the frame in which the left matrix is a $2\times2$ block matrix, in which every basis operator is a Kronecker product of two $2\times2$ matrices, and in which five of them are the gamma matrices. Its label is $\mathrm{pau}$, and its arrays are the ones the gamma literature prints, so a reader who compares with a textbook compares arrays and not only operators.</p>
 <p><strong>Its cost.</strong> The frame singles out one direction through the idempotents, and that direction is the root $\vec{Ζ}=i\vec e_z$ of <em>Special Element and Peirce Conventions</em>, §<em>The Root</em>. The two mixed units pair $\vec e_x$ with $\vec e_y$ and leave $\vec e_z$ in the idempotents. The axis-free frame has no root and no block, and this frame has both. A statement about the algebra depends on neither, because the two displays are one operator, $L_{\mathrm{axf}}(\tilde Q)=C_{\Pi}L_{\mathrm{pau}}(\tilde Q)C_{\Pi}^{-1}$ with $C_{\Pi}$ of §<em>The Switch Between the Two Frames</em>.</p>
 <h3 id="the-peirce-frame">The Peirce Frame</h3>
@@ -1015,7 +1058,7 @@ $$
 so the frame is visible in the formula.</p>
 <h2 id="the-legacy-pauli-gamma-formulation">The Legacy Pauli Gamma Formulation</h2>
 <p>The Pauli and gamma formulation is legacy: the reasons are explained in the article <em>The AXF Matrices: Axis-Free, Integer Entries</em>, §<em>Why the Pauli and the Gamma Displays Are Refused</em>. The generators carry no frame label: $\gamma_{\imath}$ is one set of matrices, $\gamma_0^2=I_4$ and $\gamma_{\imath}^2=-I_4$. The frame belongs to the coordinate, $Q_{\imath}$ or $x_{\imath}$, not to the array. The fifth is written $\gamma_5$ with no bracket and no frame, because it is the product of the four and not the image of a direction.</p>
-<p>The gammas are the five frame basis operators of §<em>The Clifford Structure</em> written as arrays, and the section writes them in both frames: first the Peirce arrays, which are the ones the gamma literature prints, and then the axis-free ones, which are the display of the body.</p>
+<p>The gammas are the five frame basis operators of §<em>The Clifford Structure</em> written as arrays, and the section writes them in both frames: first the Peirce arrays, which are the ones the gamma literature prints, and then the axis-free ones, which are the display of the body. The operator behind each array is the substitution of §<em>The Rule on Pauli and Gamma Matrices</em>, $\gamma_{\imath}=iL_{e_{\imath}}R_{\vec e_{\mathrm{spt}(\imath)}}$ and $\gamma_5=-iR_{\vec e_z}$, and it is the form a body article prints.</p>
 <p><strong>The five gammas.</strong> The five Dirac matrices are two-sided operators of the frame,
 $$
 \boxed{\;\gamma_0=iR_{\mathrm{pau},\vec e_x}=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\qquad
@@ -1227,7 +1270,7 @@ $$
 +\varepsilon_{\imath}\delta_{\imath\sigma}\varepsilon_{\jmath}\delta_{\jmath\rho}\bigr).
 $$
 The contraction sums follow from the squares. No index is raised: the summed index carries the weight $\varepsilon_{\imath}$, so that $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_{\imath}=4I_4$, $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_\alpha\gamma_{\imath}=-2\gamma_\alpha$, $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_\alpha\gamma_\beta\gamma_{\imath}=4\varepsilon_\alpha\delta_{\alpha\beta}I_4$ and $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}\gamma_\gamma\gamma_\beta\gamma_\alpha\gamma_{\imath}=2\gamma_\gamma\gamma_\beta\gamma_\alpha$.</p>
-<h2 id="the-math973-pauli-representation">The $2\times2$ Pauli Representation</h2>
+<h2 id="the-math998-pauli-representation">The $2\times2$ Pauli Representation</h2>
 <p><strong>Read last, and not because it is small.</strong> The $2\times2$ display is the algebra itself, not an operator on it. It is placed last because it is best read after both $4\times4$ displays have shown what a matrix of an operator is, and because its matrices are the block of the Pauli display: the object it displays is the one the other two displays act on.</p>
 <h3 id="the-isomorphism">The Isomorphism</h3>
 <p><strong>The map.</strong> The isomorphism is $\mathbb{C}$-linear, multiplicative and bijective,
@@ -1278,7 +1321,7 @@ $$
 $$
 A subscript names the factor whose image is traced, $\operatorname{Tr}_\mathbb{B}\mathsf M_2(e_t)=2$ and $\operatorname{Tr}_\mathbb{B}\mathsf M_2(\vec e_{\imath})=0$, and an unsubscripted $\operatorname{Tr}$ on $\mathbb{B}\otimes\mathbb{B}$ is the trace of the $4\times4$ image: on the units $\operatorname{Tr}(\mathsf M_2(e_t)\otimes\mathsf M_2(e_t))=4$ and $\operatorname{Tr}(\mathsf M_2(\vec e_j)\otimes\mathsf M_2(\vec e_{\imath}))=0$. The two-qubit arena of the exercises is this algebra and is read with this trace; it needs no second trace convention.</p>
 <p><strong>A bare $\mathsf{M}_2$ means this isomorphism and nothing else.</strong> A plain $\mathsf{M}_2$, with no subscript, superscript or tilde, is reserved throughout the series for this isomorphism alone. The other uses a reader may meet are marked differently: $\iota$ is an abstract homomorphism on the mathematics pages and an angle in the Thomas-precession exercise, $\tilde{Ξ}=\iota\,e_t$ is the central scalar field of the Higgs articles, and $Ξ_{\tilde U}$ is the quantum channel of the gates article. None of these is the isomorphism, and a bare $\mathsf{M}_2$ is not any of them.</p>
-<h3 id="the-bridge-to-the-math1029-displays">The Bridge to the $4\times4$ Displays</h3>
+<h3 id="the-bridge-to-the-math1054-displays">The Bridge to the $4\times4$ Displays</h3>
 <p><strong>The block.</strong> In the Pauli frame the left regular matrix is $I_2\otimes\mathsf{M}_2(\tilde Q)$, so the $2\times2$ image is the block of the $4\times4$ display, and the right regular matrix is $\mathsf{M}_2(\tilde Q)^{\mathsf T}\otimes I_2$, the same block transposed in the other slot. This is the whole reason the Peirce frame earns its root: it turns a $4\times4$ operator into a $2\times2$ matrix written twice.</p>
 <p><strong>The frame moves the block, not the image.</strong> In the axis-free frame the same operator reads
 $$
