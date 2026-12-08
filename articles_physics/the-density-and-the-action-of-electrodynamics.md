@@ -22,7 +22,7 @@ $$
 \mathcal L_{\mathrm{em}}
 =-\tfrac14 F_{\mu\nu}F_{\mu\nu}
 +\sum_{f\in\mathrm{ch}}-\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\mathrm{spt}(\mu)}
--2\pi ϙ\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f
+-2\pi ϙ\sum_{f\in\mathrm{ch}}\left(i\bar\psi_f\,\vec e_{\mu}\,A_\mu Q_f\psi_f\,\vec e_{\mathrm{spt}(\mu)}\right)
 -\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f
 +\mathcal L_{\mathrm{scalar}}\;,\qquad
 \mathcal L_{\mathrm{scalar}}=(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi
@@ -248,7 +248,7 @@ $$
 and in the units where the action is measured in units of $1/(2\pi)$ the prefactor is one and $J_\mu$ takes the form
 $ϙ\sum_f\left(i\bar\psi_f\,\vec e_{\mu}\,Q_f\,\psi_f\,\vec e_{\mathrm{spt}(\mu)}\right)$ that the rest of the category prints.
 
-**In the vertex.** Expanding the derivative gives $-2\pi ϙ\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f$, whose
+**In the vertex.** Expanding the derivative gives $-2\pi ϙi\bar\psi_f\,\vec e_{\mu}\,A_\mu Q_f\psi_f\,\vec e_{\mathrm{spt}(\mu)}$, whose
 coefficient is the same number.
 
 **Why the three are one.** The equality is the Ward identity at tree level, and the identity is exact in the abelian

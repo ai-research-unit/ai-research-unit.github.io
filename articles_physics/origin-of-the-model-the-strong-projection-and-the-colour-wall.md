@@ -166,8 +166,8 @@ A display here and the same display in a mostly-minus text differ by the sign of
 **No raised index.** Every index is written low, and every contraction is a sum with the weight
 $\sum_{\imath}\varepsilon_{\imath}$, with $\varepsilon_t=+1$.
 
-**Dirac matrices.** Written low and contracted as $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} X_{\imath}$. The quark
-term is $-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath} D_{\imath}-m_f$.
+**The Dirac row.** Written low and contracted as $\sum_{\imath}\varepsilon_{\imath}e_{\imath}X_{\imath}e_{\mathrm{spt}(\imath)}$, the frame basis operator of the coordinate acting on the slot $X_{\imath}$. The quark
+term is $\sum_{\imath}\varepsilon_{\imath}e_{\imath}(D_{\imath}q)e_{\mathrm{spt}(\imath)}-m_fq$.
 
 **Indices.** Triplet $i,j,k,l=1,2,3$; adjoint $a,b,,\dots,8$; flavour $f$. The triplet index never mixes with
 flavour. Generators $T_a=\digamma_{\mathrm{gmn},a}/2$ with $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$; the covariant

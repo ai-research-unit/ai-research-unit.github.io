@@ -32,7 +32,7 @@ the label $\mathrm{axf}$ naming the axis-free frame of the regular representatio
 The weak charged current carries one unit of charge and one unit of the weak isospin ladder. In the standard notation, read in the frame declared above, with $u$ the upper and $d$ the lower member of a doublet,
 
 $$
-J_{+,\imath}=\tilde{Ξ}_{\mathrm u}^{\dagger}iR_{\vec e_x}\,\gamma_{\imath}(1-\gamma_5)\tilde{Ξ}_{\mathrm d},
+J_{+,\imath}=\tilde{Ξ}_{\mathrm u}^{\dagger}\bigl(i\,e_{\imath}\tilde{Ξ}_{\mathrm d}\vec e_{\mathrm{spt}(\imath)}-e_{\imath}\tilde{Ξ}_{\mathrm d}\vec e_z\vec e_{\mathrm{spt}(\imath)}\bigr),
 $$
 
 and the interaction Lagrangian, its variation and the contact it produces are not repeated here: [The Lagrangian and the Weak Force](the-lagrangian-and-the-weak-force.html) writes the charged-current action, varies the field, solves for it and expands the propagator at $q^2/M_W^2$, and obtains Fermi's four-fermion form

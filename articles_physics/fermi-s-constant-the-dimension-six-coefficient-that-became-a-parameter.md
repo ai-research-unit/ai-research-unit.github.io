@@ -62,7 +62,7 @@ alone, before any calculation is done.
 
 In the tower, $G_F$ is the coefficient of a four-fermion operator.
 
-**The operator.** $(\bar e_L\gamma^\mu\nu_L)(\bar u_L\gamma_\mu d_L)$ and its relatives are dimension-six
+**The operator.** $(i\bar e_L\,\vec e_{\mu}\,\nu_L\,\vec e_{\mathrm{spt}(\mu)})(i\bar u_L\,\vec e_{\mu}\,d_L\,\vec e_{\mathrm{spt}(\mu)})$ and its relatives are dimension-six
 four-fermion operators. Their coefficients have dimension $-2$.
 
 **The coefficient.** The matching gives $c_6/\Lambda^{2}=G_F/\sqrt2$. The coefficient is not a new parameter; it is

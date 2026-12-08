@@ -128,7 +128,7 @@ with the mass terms contributing $\eta_{\mu\nu}$ times the mass Lagrangian. The 
 
 $$
 T^{(\mathrm f)}_{\mu\nu}
-=\tfrac{i}{2}\left(\bar\psi\gamma_\mu\partial_\nu\psi
+=\tfrac{i}{2}\left(i\bar\psi\,\vec e_{\mu}(\partial_\nu\psi)\,\vec e_{\mathrm{spt}(\mu)}
 -\partial_\nu\left(i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\mathrm{spt}(\mu)}\right)\right)-\eta_{\mu\nu}\mathcal L_{1/2},
 $$
 

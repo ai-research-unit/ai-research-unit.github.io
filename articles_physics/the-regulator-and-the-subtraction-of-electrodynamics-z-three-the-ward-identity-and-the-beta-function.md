@@ -214,7 +214,7 @@ The minimal subtraction adds
 $$
 \mathcal L_{\mathrm{ct}}
 =-\tfrac14\delta Z_3\,F_{\mu\nu}F_{\mu\nu}
-+\delta Z_2\,\bar\psi i\gamma_\mu\partial_\mu\psi
++\delta Z_2\left(-\sum_\mu\bar\psi\,\vec e_{\mu}(\partial_\mu\psi)\,\vec e_{\mathrm{spt}(\mu)}\right)
 -\delta m\,\bar\psi\psi ,
 $$
 

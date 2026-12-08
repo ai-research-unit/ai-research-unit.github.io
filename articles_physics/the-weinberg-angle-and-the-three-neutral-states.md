@@ -40,9 +40,9 @@ Before mixing there are two. The electroweak sector carries four connections, an
 $$
 \mathcal{L}_{\mathrm{neutral}}=g\,W_{3,\imath} J_{3,\imath}+g_{\mathrm Y}B_{\imath} J_{Y,\imath} ,
 \qquad
-J_{3,\imath}=\sum_f T_{3f}\,\bar f\gamma_{\imath} f ,
+J_{3,\imath}=\sum_f T_{3f}\left(i\bar f\,\vec e_{\imath}\,f\,\vec e_{\mathrm{spt}(\imath)}\right) ,
 \qquad
-J_{Y,\imath}=\sum_f Y_f\,\bar f\gamma_{\imath} f ,
+J_{Y,\imath}=\sum_f Y_f\left(i\bar f\,\vec e_{\imath}\,f\,\vec e_{\mathrm{spt}(\imath)}\right) ,
 $$
 
 with $T_{3f}$ the weak isospin of the left part and $Y_f$ the hypercharge. Both currents are neutral — $T_3$ and $Y$ both commute with $Q$, so neither can change a fermion's charge. That alone would not make them diagonal in flavour, since the up-type and down-type mass matrices are diagonalised by different unitary rotations; what removes the mixing is universality, the $Z$ coupling to all three generations being one set of numbers, so the vertex is proportional to the unit in flavour space and the rotations cancel as $X^\dagger X=1$. The charged current fails exactly there: $W$ joins a $u$-type field to a $d$-type one and leaves $X_u^\dagger X_d=V_{\mathrm{CKM}}$ behind, the object of [The CKM Matrix and CP Violation in Biquaternionic Form](the-ckm-matrix-and-cp-violation-in-biquaternionic-form.html). That asymmetry is why the neutral sector needs no mixing matrix and the charged sector does.
@@ -80,7 +80,7 @@ $$
 +Z_{\imath}\Big[\big(g\cos\theta_W+g_{\mathrm Y}\sin\theta_W\big)J_{3,\imath}-g_{\mathrm Y}\sin\theta_W\,J_{Q,\imath}\Big] ,
 $$
 
-with $J_{Q,\imath}=\sum_fQ_f\bar f\gamma_{\imath} f$ the electromagnetic current. Two brackets, and the whole article is in them.
+with $J_{Q,\imath}=\sum_fQ_f\left(i\bar f\,\vec e_{\imath}\,f\,\vec e_{\mathrm{spt}(\imath)}\right)$ the electromagnetic current. Two brackets, and the whole article is in them.
 
 The first condition. The photon must couple as $eQ$ with no $T_3$ admixture, because the electromagnetic current is the only conserved current with no axial part and the photon is massless. Setting the $J_3$ coefficient to zero,
 

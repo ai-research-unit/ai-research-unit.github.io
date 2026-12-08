@@ -61,7 +61,7 @@ $$
 \mathcal L_{\mathrm{free}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}
 -\sum_{\mu}\bar\psi\,\vec e_{\mu}\,(\partial_{\mu}\psi)\,\vec e_{\mathrm{spt}(\mu)} - m\bar\psi\psi ,
 \qquad
-\mathcal L_{\mathrm{int}}=-ϙ\,\bar\psi\gamma_\mu A_\mu Q\psi .
+\mathcal L_{\mathrm{int}}=-ϙi\bar\psi\,\vec e_{\mu}\,A_\mu Q\psi\,\vec e_{\mathrm{spt}(\mu)} .
 $$
 
 The split is the truncation's: the fields slot kept dimension four, so the quadratic part is the two kinetic terms and
@@ -216,7 +216,7 @@ and no second-order term exists to produce a seagull. The difference is the oper
 **The one diagram.** The process has a single $s$-channel photon, so the rules give it in one line:
 
 $$
-i\mathcal M=iϙ^{2}\;\bar v(p_2)\gamma_\mu u(p_1)\;\frac{1}{s}\;\bar u(p_3)\gamma_\mu v(p_4),
+i\mathcal M=iϙ^{2}\left(i\bar v(p_2)\,\vec e_{\mu}\,u(p_1)\,\vec e_{\mathrm{spt}(\mu)}\right)\;\frac{1}{s}\left(i\bar u(p_3)\,\vec e_{\mu}\,v(p_4)\,\vec e_{\mathrm{spt}(\mu)}\right),
 $$
 
 with $s=(p_1+p_2)^{2}$ and the two vertex factors and the propagator multiplied together. The structure is the one

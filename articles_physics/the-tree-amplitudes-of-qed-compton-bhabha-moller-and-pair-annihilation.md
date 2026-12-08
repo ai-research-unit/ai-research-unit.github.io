@@ -119,8 +119,8 @@ is exact to the digits shown: $t=-5.34\times10^{-40}$.
 The cleanest case is $e^{+}e^{-}\to\mu^{+}\mu^{-}$, one $s$-channel photon:
 
 $$
-i\mathcal M=iϙ^{2}\,\bar v(p_2)\gamma_\mu u(p_1)\;
-\frac{1}{s}\;\bar u(p_3)\gamma_\mu v(p_4),
+i\mathcal M=iϙ^{2}\left(i\bar v(p_2)\,\vec e_{\mu}\,u(p_1)\,\vec e_{\mathrm{spt}(\mu)}\right)\;
+\frac{1}{s}\left(i\bar u(p_3)\,\vec e_{\mu}\,v(p_4)\,\vec e_{\mathrm{spt}(\mu)}\right),
 $$
 
 and its spin-summed, averaged square is
@@ -276,7 +276,7 @@ Each amplitude is invariant under $\epsilon\to\epsilon+\lambda k$ for an externa
 Ward identity on the external legs. The check is the spinor identity
 
 $$
-k_\mu\,\bar u(p')\gamma_\mu u(p)
+k_\mu\left(i\bar u(p')\,\vec e_{\mu}\,u(p)\,\vec e_{\mathrm{spt}(\mu)}\right)
 =\bar u(p')\bigl[(\gamma\cdot p')-(\gamma\cdot p)\bigr]u(p)=0
 \qquad(p'=p+k,\ \text{both on shell}),
 $$

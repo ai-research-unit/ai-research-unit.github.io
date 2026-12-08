@@ -24,7 +24,7 @@ Why one row and not eighteen. A reader who multiplies six flavours by three colo
 Written out, with the sums explicit.
 
 $$
-\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f=u,d,s,c,b,t}\sum_{\alpha,\beta=1}^{3}\bar q_{f\alpha}\gamma_\mu\,(T_{a})_{\alpha\beta}\,q_{f\beta}\,G_{a,\mu} ,
+\mathcal{L}_{\mathrm{QCD}}=-g_s\sum_{f=u,d,s,c,b,t}\sum_{\alpha,\beta=1}^{3}i\bar q_{f\alpha}\,\vec e_{\mu}\,(T_{a})_{\alpha\beta}\,q_{f\beta}\,\vec e_{\mathrm{spt}(\mu)}\,G_{a,\mu} ,
 $$
 
 with $a$ summed from $1$ to $8$.
@@ -46,7 +46,7 @@ Why the coupling is one number. Colour is unbroken: the vacuum carries no colour
 **The Feynman rule.** For a gluon of colour $a$, momentum $p$ and Lorentz index $\mu$ attached to a quark line,
 
 $$
--i g_s\,\gamma_\mu\,T_a .
+g_s\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}T_a .
 $$
 
 The colour factor of a quark leg. Contracting two generators gives
@@ -79,7 +79,7 @@ The $\theta$ term is not part of the row. $G\tilde G$ is a total derivative and 
 6. The lepton absence. The generator acts as zero on a colour singlet.
 7. The photon and $Z$ absence. No field in the content carries both colour and electroweak charge.
 8. The basis independence. $T_a$ commutes with the flavour rotation, so the row has no mixing matrix.
-9. The vertex. $-ig_s\gamma_\mu T_a$, with the colour factor multiplying the trace.
+9. The vertex. $g_s\,L_{e_{\mu}}R_{\vec e_{\mathrm{spt}(\mu)}}T_a$, with the colour factor multiplying the trace.
 10. The $\theta$ term. A total derivative, a parameter and not a row.
 
 ## Summary

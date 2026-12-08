@@ -69,7 +69,7 @@ k_\mu\gamma_\mu=\gamma\cdot k
 =S^{-1}(p)-S^{-1}(p-k),
 $$
 
-and between on-shell spinors the two sides vanish separately: $k_\mu\bar u(p)\gamma_\mu u(p-k)=0$. The on-shell
+and between on-shell spinors the two sides vanish separately: $k_\mu\left(i\bar u(p)\,\vec e_{\mu}\,u(p-k)\,\vec e_{\mathrm{spt}(\mu)}\right)=0$. The on-shell
 vanishing is the statement that the longitudinal polarisation decouples, and it is the same identity the tree article
 uses for the external photon.
 

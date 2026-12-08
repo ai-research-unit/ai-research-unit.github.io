@@ -113,7 +113,7 @@ must be contracted with a gamma matrix to be a Lorentz scalar, and the contracti
 and the equations of motion.
 
 **No derivative.** $\bar\psi\psi$ with coefficient $m$ — the mass. The second bilinear, $-i\bar\psi\,\psi\,\vec e_z$, is
-not independent: a chiral rotation $\psi\mapsto e^{i\beta\gamma_5}\psi$ changes it by a total derivative and leaves
+not independent: a chiral rotation $\psi\mapsto\psi\,e^{\beta\vec e_z}$ changes it by a total derivative and leaves
 the kinetic term invariant, so it is a field redefinition. In the massless case it is a genuine symmetry and forbids
 the mass; in the massive case it removes the pseudoscalar from the parameter list.
 
