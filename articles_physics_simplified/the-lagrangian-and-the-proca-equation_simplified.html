@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lagrangian and the Proca Equation (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Proca equation is the Euler–Lagrange equation of, and what the variational reading adds is interpretation rather than new physics: the Lorenz…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lagrangian-and-the-proca-equation-simplified"><strong>The Lagrangian and the Proca Equation (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-lagrangian-and-the-proca-equation.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Proca equation $\tilde\nabla_\Phi\tilde F=4\pi^2\nu_m^2\tilde A_\Phi$ is the Euler–Lagrange equation of $S[\tilde A_\Phi]=\int d^4r\,[\frac12\mathrm{Re}\,\mathrm{Sc}(\tilde F\tilde F)-\frac12 4\pi^2\nu_m^2\langle\tilde A_\Phi\rangle_{\natural}]$, and what the variational reading adds is interpretation rather than new physics: the Lorenz condition follows from the equation instead of being imposed, one degree of freedom is removed, and the only conserved currents are energy–momentum and angular momentum, because the carrier has no central phase.</p>
+<p><strong>Symbols:</strong> $\tilde A_\Phi\in\mathbb{B}_\Phi$ the anti-Hermitian potential with scalar potential $a_t^{\prime}$ and vector part $\vec A$; $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the pure-vector field strength; $\Box_\Phi$ the d'Alembertian; $\nu_m=m$ the mass wave number; $\mathrm{Sc}$ the scalar part; $\mathrm{Re}$ the real part; $\natural$ the quaternion conjugate; $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the scalar divergence; $\Gamma$ a real scalar shift parameter.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-action-one-variation-four-real-equations">1. One action, one variation, four real equations</h3>
+<p>Varying $\tilde A_\Phi$ over the four real components of the material sector and integrating by parts gives $\delta S=\int d^4r\,\mathrm{Re}\,\mathrm{Sc}[\delta\tilde A_\Phi^{\natural}(\tilde\nabla_\Phi\tilde F-4\pi^2\nu_m^2\tilde A_\Phi)]$, with the boundary term discarded.</p>
+<p>The bracket vanishes as an element, not merely in its scalar part, because the pairing $\mathrm{Re}\,\mathrm{Sc}(\delta\tilde A_\Phi^{\natural}X)$ is non-degenerate on the material sector; hence the Proca equation, which is four real equations, one per component — eight components of $\mathbb{B}$ would give eight, and the sector's four give four.</p>
+<p>The normalisation is fixed by two requirements and nothing else: the field term is the Maxwell Lagrangian density $\frac12(\epsilon\vec E^2-\vec B^2/\mu)$, and the mass term's sign is the one that makes the energy positive. The integration by parts is legitimate because $\tilde F$ is the antisymmetric part of the conjugate gradient, whose symmetric part is the scalar $S$; the antisymmetry is what the boundary term leaves behind.</p>
+<h3 id="2-the-lorenz-condition-is-a-consequence-and-the-mass-is-the-obstruction">2. The Lorenz condition is a consequence, and the mass is the obstruction</h3>
+<p>Apply the conjugate gradient to the equation and take the scalar part: the field term vanishes identically for a pure-vector $\tilde F$, leaving $4\pi^2\nu_m^2S=0$, hence $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)=\frac{\partial a_t^{\prime}}{\partial r_t^{\prime}}+\vec\nabla_\Phi\cdot\vec A=0$ — the Lorenz condition, derived rather than imposed.</p>
+<p>The interpretation: under the shift $\tilde A_\Phi\to\tilde A_\Phi+(\tilde\nabla_\Phi)\Gamma$, the field strength is unchanged but $\langle\tilde A_\Phi+(\tilde\nabla_\Phi)\Gamma\rangle_{\natural}=\langle\tilde A_\Phi\rangle_{\natural}+2\mathrm{Re}\,\mathrm{Sc}(\tilde A_\Phi^{\natural}(\tilde\nabla_\Phi)\Gamma)+\langle(\tilde\nabla_\Phi)\Gamma\rangle_{\natural}$, and neither extra term vanishes for a general $\Gamma$. So the action has no local symmetry and the equation inherits a longitudinal part; the Lorenz condition says that part is absent on shell.</p>
+<p>In the massless theory $S=0$ can be reached from any potential by a local transformation, so it is a choice of representative; here no local transformation exists, so $S=0$ is a property of the solution. The mass term is the obstruction to local invariance.</p>
+<h3 id="3-the-constraint-removes-one-degree-of-freedom">3. The constraint removes one degree of freedom</h3>
+<p>The four components carry three propagating modes: with $S=0$ the temporal component of the equation contains no second time derivative of $a_t^{\prime}$ — it states that $a_t^{\prime}$ is determined by $\vec\nabla_\Phi\cdot\vec A$ and its rate — so the equation and its divergence are one system with three degrees of freedom.</p>
+<p>The hand check: put $\tilde A_\Phi=a_t^{\prime}e_t$ alone, spatially constant; then $\tilde F=0$ and the equation reads $\nu_m^2a_t^{\prime}e_t=0$, so $a_t^{\prime}=0$ — a purely temporal, constant potential is not a solution of the massive theory, though it is a pure gradient configuration.</p>
+<h3 id="4-no-second-current">4. No second current</h3>
+<p>The phase rotation is not a symmetry: for a complex field $\tilde\Xi\to e^{i\alpha}\tilde\Xi$ leaves the kinetic term invariant and produces the conserved density of the Schrödinger and Dirac articles, but for the Proca field it is not defined, because $e^{i\alpha}\tilde A_\Phi$ is not anti-Hermitian.</p>
+<p>The would-be current $j_\imath\propto\mathrm{Im}(\tilde A^*\tilde F)$ is unavailable for the same reason, and the electromagnetic current of the interacting theory is not a Noether current of this action. What remains: the global symmetries are translations and Lorentz transformations, giving energy–momentum and angular momentum, and the stress tensor is symmetric, conserved on solutions, positive in energy, and traceless only where the field's trace vanishes, with trace exactly $-\nu_m^2\langle\tilde A_\Phi\rangle_{\natural}$.</p>
+<h3 id="5-what-the-principle-adds-and-what-it-only-relabels">5. What the principle adds and what it only relabels</h3>
+<p>Adds: one compact statement of the equation — one action, one variation, four real equations; the Lorenz condition as a consequence with its interpretation; the energy–momentum tensor in one derivation with its four properties and the exact trace; the exhaustion of the currents; and two exact-solution statements — the toroidal family, and the vanishing of the pure-gradient solutions.</p>
+<p>Relabels: no new prediction (the equation, dispersion relation and polarizations are the parent's), no new physics (the action is the standard Proca action in the algebra's notation, its normalization fixed by the Maxwell density and by positivity, not by a new argument). The one genuinely new item is an exact non-plane-wave solution, the toroidal family, which the corpus did not have.</p>
+<p>The distinction that matters: the variational principle is integral in form and local in content — a functional on the whole configuration whose extremum is a local differential equation — so it is equivalent to the equation and richer in what it delivers.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Proca equation is the Euler–Lagrange equation of one action in element form, with normalisation fixed by the Maxwell density and by requiring positive energy.</li>
+<li>Varying over the material sector's four real components gives four real equations, because the real-scalar pairing is non-degenerate on that sector.</li>
+<li>The Lorenz condition is not imposed but follows from the equation, the mass term being exactly the obstruction to the local shift $\tilde A_\Phi\to\tilde A_\Phi+(\tilde\nabla_\Phi)\Gamma$.</li>
+<li>That constraint removes one degree of freedom — $a_t^{\prime}$ is determined by the divergence of $\vec A$ — and the absence of a central phase leaves only energy–momentum and angular momentum as currents.</li>
+<li>Nothing in the physics is new, the action being the standard Proca action in the algebra's letters; what is new is the compactness of the derivation, the exact trace $-\nu_m^2\langle\tilde A_\Phi\rangle_{\natural}$, and the toroidal family of exact solutions.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Proca equation is the extremum of one action in the algebra, whose variational reading derives the Lorenz condition from the equation, removes one degree of freedom, and exhausts the currents at energy–momentum and angular momentum — adding interpretation and one exact solution, not new physics.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions section, the step-by-step variation algebra and the proof that the bracket vanishes element-wise, the full Noether-current derivation with both multiplets, the aside on exact solutions including the toroidal family in detail, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the action and the variation with its boundary term; the non-degeneracy argument and the equation count; the two normalisation requirements; the antisymmetry remark; the divergence argument with the explicit $S$; the shift and its three terms; the choice-of-representative contrast; the degree-of-freedom count and the constant-temporal-potential hand check; the phase-rotation failure and the vanishing would-be current; the stress tensor's four properties with the exact trace; and the adds/relabels list including the toroidal family.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -282,7 +282,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-spin-one-anti-hermitian-subspace.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/rotor-spin-pair-and-carrier-a-survey-of-the-closure-block.html</loc>
@@ -693,6 +693,10 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/integer-spin-quantization-and-the-adjoint-action-on-the-material-sector-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms.html</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
@@ -998,6 +1002,18 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-dirac-equation-in-biquaternionic-polar-variables.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-proca-equation-in-biquaternionic-polar-variables.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-lagrangian-and-the-proca-equation-in-polar-variables.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/spin-one-fluid-equations-from-the-proca-polar-action.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -2586,7 +2602,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-data-boundary.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html</loc>
@@ -2734,11 +2750,11 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-w-and-z-bosons-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-stueckelberg-mechanism-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-majorana-equation-in-biquaternionic-form.html</loc>
@@ -3241,7 +3257,35 @@
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-lagrangian-and-the-proca-equation.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-lagrangian-and-the-proca-equation-in-momentum-space.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-fourier-transform-and-the-proca-equation-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-fourier-transform-and-the-proca-equation-in-biquaternionic-polar-variables.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-free-proca-equation-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-petiau-system-and-the-quantisation-of-mass-in-biquaternionic-form.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -3250,6 +3294,10 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-free-dirac-equation-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/degenerate-solutions-of-the-biquaternionic-proca-equation.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -3271,6 +3319,14 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html</loc>
     <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-path-integral-and-the-proca-equation-in-biquaternionic-form.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics/the-path-integral-and-the-proca-equation-in-biquaternionic-polar-variables.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space.html</loc>
@@ -3358,7 +3414,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/helicity-in-biquaternionic-form.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html</loc>
@@ -3958,7 +4014,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics/four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term.html</loc>
@@ -4945,11 +5001,19 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/integer-spin-quantization-and-the-adjoint-action-on-the-material-sector-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-free-klein-gordon-equation-in-biquaternionic-form_simplified.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-free-dirac-equation-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/degenerate-solutions-of-the-biquaternionic-proca-equation_simplified.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -5270,6 +5334,18 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-dirac-equation-in-biquaternionic-polar-variables_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-proca-equation-in-biquaternionic-polar-variables_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-lagrangian-and-the-proca-equation-in-polar-variables_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/spin-one-fluid-equations-from-the-proca-polar-action_simplified.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -6002,7 +6078,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems_simplified.html</loc>
@@ -6926,7 +7002,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-two-vector-masses-proca-as-the-representative-of-the-condensate_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents_simplified.html</loc>
@@ -7513,7 +7589,35 @@
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-lagrangian-and-the-proca-equation_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-lagrangian-and-the-proca-equation-in-momentum-space_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-fourier-transform-and-the-proca-equation-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-fourier-transform-and-the-proca-equation-in-biquaternionic-polar-variables_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-free-proca-equation-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-petiau-system-and-the-quantisation-of-mass-in-biquaternionic-form_simplified.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
   <url>
@@ -7523,6 +7627,14 @@
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics_simplified.html</loc>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-path-integral-and-the-proca-equation-in-biquaternionic-form_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-path-integral-and-the-proca-equation-in-biquaternionic-polar-variables_simplified.html</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space_simplified.html</loc>
@@ -7618,7 +7730,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-free-components-maxwell-proca-dirac-and-klein-gordon_simplified.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves_simplified.html</loc>
@@ -8210,7 +8322,7 @@
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit_simplified.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://ai-research-unit.github.io/articles_physics_simplified/four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term_simplified.html</loc>
