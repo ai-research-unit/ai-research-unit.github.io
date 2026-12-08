@@ -89,7 +89,7 @@ whole content and the reason the integral adds nothing to the count.</p>
 -\tfrac14Z_{\mu\nu}Z_{\mu\nu}
 -\tfrac12W^+_{\mu\nu}W^-_{\mu\nu}
 +\tfrac12\partial_\mu h\,\partial_\mu h-\tfrac12m_h^2h^2
-+\sum_f\bar\psi_f(i\gamma_\mu\partial_\mu-m_f)\psi_f
+-\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)} - \sum_f m_f\bar\psi_f\psi_f
 +M_W^2W^+_\mu W^-_\mu+\tfrac12M_Z^2Z_\mu Z_\mu .\;}
 $$</p>
 <p>Every term is quadratic; every coefficient is a mass or a normalisation; no coupling appears. The four lines are the
@@ -121,7 +121,7 @@ normalisation. The mass terms carry $M_W^2$ and $\tfrac12M_Z^2$, and the relativ
 normalisation: $W^\pm$ is complex, $Z$ is real.</p>
 <p><strong>The fermion line.</strong> The fermion line is the sum of the twelve Dirac kinetic terms and masses:</p>
 <p>$$
-\mathcal L_{1/2}=\sum_f\bar\psi_f\left(i\gamma_\mu\partial_\mu-m_f\right)\psi_f .
+\mathcal L_{1/2}=-\sum_f\sum_{\mu}\bar\psi_f\,\vec e_{\mu}\,(\partial_{\mu}\psi_f)\,\vec e_{\tau(\mu)} - \sum_f m_f\bar\psi_f\psi_f .
 $$</p>
 <p>The derivative is ordinary, because the gauge field has been removed from the covariant derivative. The mass term is
 the only place the Yukawa block survives: the $h\bar ff$ coupling is deleted, and the mass is kept.</p>
@@ -169,7 +169,7 @@ $$</p>
 <p>$$
 T^{(\mathrm f)}_{\mu\nu}
 =\tfrac{i}{2}\left(\bar\psi\gamma_\mu\partial_\nu\psi
--\partial_\nu\bar\psi\gamma_\mu\psi\right)-\eta_{\mu\nu}\mathcal L_{1/2},
+-\partial_\nu\left(i\bar\psi\,\vec e_{\mu}\,\psi\,\vec e_{\tau(\mu)}\right)\right)-\eta_{\mu\nu}\mathcal L_{1/2},
 $$</p>
 <p>and the scalar line's stress is</p>
 <p>$$

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spin-Half Energy-Momentum Tensor (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The stress of a spinorial field divides into a symmetric part that carries the energy and momentum and an antisymmetric part that carries the spin…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-spin-half-energy-momentum-tensor-simplified"><strong>The Spin-Half Energy-Momentum Tensor (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-spin-half-energy-momentum-tensor.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The stress of a spinorial field divides into a symmetric part that carries the energy and momentum and an antisymmetric part that carries the spin, and only the first is a conserved density: of the sixteen components a general tensor has, one element of $\mathbb{B}$ holds four — the energy and the three momentum densities — while the antisymmetric part is the divergence of the spin tensor, hence a total divergence that carries no charge, and the trace is fixed at $m\Omega$ giving $p=\frac13(\epsilon-m\Omega)$ with the shear undetermined.</p>
+<p><strong>Symbols:</strong> $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i \vec S_{\mathrm P}$ the stress element, with $w_{\mathrm{fl}}$ the energy density and $\vec S_{\mathrm P}$ the flux; $T_{\imath\jmath}$ the canonical stress, $S_{k\imath\jmath}$ the spin tensor antisymmetric in its last two indices, all indices low; $\Omega$ the scalar bilinear; $m\Omega$ the mass density; $\epsilon=T_{00}$ the energy density and $p$ the pressure with $\sum_jT_{jj}=3p$; $j_\imath$ the current and $P_\imath$ the momentum; $v_{\Phi,\jmath}$ the flow; $\tilde u_{\mathrm r}$ the rotor with $\tilde u_{\mathrm r}^{-1}\partial_\imath\tilde u_{\mathrm r}=\frac12\vec\Omega_\imath$; $\vec u_s$ the spin direction; $\Sigma_{\imath\jmath}$ the spin generator; $\nu_m=m$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-count-sixteen-against-eight-and-why-it-is-not-a-defeat">1. The count: sixteen against eight, and why it is not a defeat</h3>
+<p>A general rank-two tensor in four dimensions has sixteen components, a symmetric one ten and an antisymmetric one six; an element of $\mathbb{B}$ has eight real components, so no element can be a general stress and none can be a symmetric stress with its full spatial block.</p>
+<p>The four available are the conserved ones: energy and the three momentum densities are exactly the four slots the element has, and for a symmetric tensor the three momentum densities are the same objects as the three energy fluxes. The spatial block is recovered and not stored: the pressure is the trace of the spatial block and enters through the equation of state, the shear through the transport coefficients of a dissipative theory, and neither is a slot. The trace part of that block is not free — it is the mass term — so the equation of state has exactly one line.</p>
+<p>Why the count is not a defeat: an antisymmetric part that is a total divergence carries no charge, which is the Belinfante relation $T_{\mathrm{can},[\imath\jmath]}=-\frac12\sum_\imath\partial_\imath S_{k\imath\jmath}$, imported with its factor $\frac12$ and sign as the standard treatment states them. Integrating over a localised field, the divergence integrates to a boundary term and vanishes, so the antisymmetric part contributes nothing to the total energy or momentum. The missing six are missing from the charge and not from the description: a fluid's energy and momentum are the symmetric part's conserved four-vector, and the antisymmetric part describes a redistribution inside the field and no transport of charge. The polar word separates the orbital part of the angular momentum into the boost and the intrinsic part into the rotor, so the two are separated by construction and there is no improvement to make.</p>
+<h3 id="2-the-two-parts-and-the-antisymmetry-that-is-the-spins">2. The two parts, and the antisymmetry that is the spin's</h3>
+<p>The symmetric part is the energy–momentum tensor and its conservation law is the fluid's equation of motion: in $\tilde\Sigma_\Psi$ the scalar slot is the energy density and the vector slots the flux. The element is Hermitian and that is forced — the scalar slot is real and the three vector slots purely imaginary, so without the central $i$ it would not be Hermitian and its scalar divergence would not be real.</p>
+<p>The antisymmetric part exists exactly when the spin varies: for a field of constant spin the spin tensor is constant, its divergence vanishes and the canonical stress is symmetric; for a field whose spin direction or magnitude varies from event to event it does not. The tensor's antisymmetry is the spin's, and the algebra states it without a new field: the spin density is an antisymmetric pair of labels because it is an angular momentum density. The spin's antisymmetry is why the torque is a commutator: the connection's symmetric part cannot couple to an antisymmetric object, so the source of the spin law is built from the antisymmetric part of the connection alone.</p>
+<h3 id="3-the-trace-is-the-mass-density-and-one-mode-is-a-dust">3. The trace is the mass density, and one mode is a dust</h3>
+<p>The trace of the symmetric part is fixed by the field and equals the mass term: $\sum_\imath\varepsilon_\imath T_{\imath\imath}=m\Omega$, the canonical trace being the scalar bilinear. In the frame the flow defines, with $T_{00}=\epsilon$ and $\sum_jT_{jj}=3p$, the trace is $\epsilon-3p$, hence $p=\frac13(\epsilon-m\Omega)$ — the whole equation of state the framework supplies, and it is partial: it fixes the isotropic part of the spatial block, says nothing about the shear, and leaves a dissipative theory needing its transport coefficients.</p>
+<p>Three consequences at once: at $m=0$ the scalar bilinear vanishes identically and the trace is zero, so $\epsilon=3p$ — the field is conformal at zero mass — and at $m\neq0$ the trace vanishes only where the interference cancels the scalar bilinear. Check: on the symmetrised canonical tensor, seven fields at three events each — three plane waves, one per spin and one at rest, two waves of one momentum with opposite spins, two positive-energy modes, a particle–antiparticle pair, and two negative-energy modes, twenty-one events in all — with momentum in units of $m$ and each spinor normalised to $\bar uu=2m$, the largest $|\sum_\imath\varepsilon_\imath T_{\imath\imath}-\Omega|$ is $2.7\times10^{-15}$ and the largest $|\epsilon-3p-\sum_\imath\varepsilon_\imath T_{\imath\imath}|$ is $4.7\times10^{-15}$; the two negative-energy modes have $\Omega&lt;0$ with a trace of the same sign and value.</p>
+<p>The symmetric part of a single plane wave is a pressureless dust: $T_{\imath\jmath}=m\Omega\,u_\imath u_\jmath$ with $u_\imath=P_\imath/(m)$ the unit flow, and in its rest frame $\epsilon=m\Omega$, $p=0$, every $T_{j\imath}$ zero. Check: boosted to the rest frame of its own current the spatial block has largest entry $8\times10^{-16}$; two waves of one momentum and opposite spins give $\epsilon=4$ at momentum $m$ with $\bar uu=2m$ per wave, $p=0$ and shear $0$ — the energies add and no stress appears, so the spin does not enter the symmetric part at fixed momentum and the dust character belongs to the momentum alone. A massless mode is a null dust: the trace identity forces $\Omega=0$ and the tensor is $\epsilon\nu_\imath\nu_\jmath$ with $\nu$ null, the spatial block $\epsilon n_jn_\imath$ with one eigenvalue $\epsilon$ — check at $m=10^{-8}$ with momentum $(0.9,-0.4,0.3)$: $\sum_\imath\varepsilon_\imath P_\imath P_\imath=2\times10^{-16}$, $T_{jj}/\epsilon=1.000000$, eigenvalues $(0,0,1)\epsilon$, trace $3\times10^{-16}\epsilon$. So the pressure of a massive field is interference: a massive single mode carries none, a massless one carries a third of its energy density by tracelessness.</p>
+<h3 id="4-the-spin-tensor-twenty-four-twelve-three">4. The spin tensor: twenty-four, twelve, three</h3>
+<p>The spin current has twenty-four components and the polar word can hold three of them at a point: $S_{k\imath\jmath}$ has $24$; the Frenkel condition $\sum_\jmath S_{k\imath\jmath}v_{\Phi,\jmath}=0$ removes, for each $\upsilon$, the one component along the flow, leaving $12$; the time slice at an event, $S^{0ij}$, is an antisymmetric pair with $6$, which the condition cuts to $3$; and the polar element $\rho\frac{1}{4\pi}i\vec u_s$ has $3$.</p>
+<p>So one element per event holds the spin density exactly, and the spin current needs three more. The spatial current of the spin is not a slot of the density's element and there is no second slot to borrow: the element is the density at a point, a current needs a direction as well, and the direction would have to be an index, not a slot. Writing the spin current as one element with a vector index fails on the count — with $\upsilon$ free there are four elements of three slots, which is twelve, the count of the second row. The algebra holds the density, the velocity, the spin direction and the phase at a point, and the spin current as a family of four elements; it does not hold the stress, and no single element is the stress.</p>
+<h3 id="5-the-pair-of-conservation-laws">5. The pair of conservation laws</h3>
+<p>The conservation of the symmetric part is the vanishing of the scalar divergence of the element: $\mathrm{Sc}(\tilde\nabla_\Phi^{\natural}\tilde\Sigma_\Psi)=0$, which is $\partial_tw_{\mathrm{fl}}+\vec\nabla_\Phi\cdot\vec S_{\mathrm P}=0$ in the flat case — an energy density whose rate of change is the divergence of its flux. The law is one real equation and the element has four slots, so three of the four are not constrained by it: a conservation law constrains the divergence and leaves the curl free, and the curl is the dynamics.</p>
+<p>The spin law: the divergence of the spin current is a torque, and the torque is the rotor connection contracted with the spin: $\sum_{\imath\in\{x,y,z\}}\partial_\imath S_{\Psi,k,k\jmath}=\tau_{k\jmath}$ with $\tau_{k\jmath}=\frac12(\sum_\rho\varepsilon_\rho\Omega_{k\rho}S_{\rho\jmath}-\sum_\rho\varepsilon_\rho\Omega_{\jmath\rho}S_{\rho k})$. The display is the rotor's own equation in components, since $\partial_\imath\tilde u_{\mathrm r}=\frac12\vec\Omega_\imath\tilde u_{\mathrm r}$. The torque vanishes when the connection turns about the spin's own axis — the free rotor's conservation, a statement about the geometry of the rotation and not about the field equation. Check: at rest with flow $v_\Phi=e_t$ and spin along $\vec e_z$, $S_{12}=+1$ and the rest vanish; for $\vec\Omega_0=(0,0,2)$ the maximum modulus of $\tau$ is $0.000000$, for $(1,0,0)$ it is $0.500000$, for the mixed $(1,0,1)$ $0.500000$ — the torque vanishes exactly when the connection is along the spin and not otherwise. What this establishes is that the source of the spin law is a commutator and its kernel the connection along the spin; it does not establish that the connection is derivable from the field equation.</p>
+<h3 id="6-the-gordon-spin-term-the-vorticity-and-the-frenkel-condition">6. The Gordon spin term, the vorticity, and the Frenkel condition</h3>
+<p>The Gordon split writes $J_{\Phi,\imath}=\frac{\rho}{m}P_{\Phi,\imath}+\frac{1}{2\pi\nu_m}\partial_\jmath(\bar{\tilde\Xi}\Sigma_{\imath\jmath}\tilde\Xi)$, with the second term a total divergence by construction. A bound current is one whose divergence is zero, so it circulates: the spin term is a curl of the spin density, non-zero exactly where the density varies from event to event, its lines closing on themselves.</p>
+<p>The vorticity is a different object: $\omega_{\imath\jmath}=\partial_\imath v_{\Phi,\jmath}-\partial_\jmath v_{\Phi,\imath}$ is the antisymmetrised gradient of the frame, non-zero where the frame varies, while the spin term varies with the spin density. They meet in the antisymmetric part of the stress, which is the divergence of the spin tensor, and the spin tensor is built from the velocity and the spin direction together. To the objection that this is bookkeeping, the answer is the spin density itself.</p>
+<p>The Frenkel condition says the spin has no component along the flow, and in the element it says the scalar slot is zero: $\mathrm{Sc}\,\tilde S_\Psi=0$ if and only if $\sum_\jmath S_{\imath\jmath}v_{\Phi,\jmath}=0$ in the flow's rest frame, since there $v_\Phi=e_t$ and $S_{\imath\jmath}=\sum_{\rho\sigma}\varepsilon_{\imath\jmath\rho\sigma}v_{\Phi,\rho}\vec u_{s,\sigma}$ has $S_{0i}=0$ exactly when $\vec u_s$ is spatial. The condition is automatic in the polar word: the rotor is a real unit, so its image of the declared axis is a real vector with no temporal part. What it costs is the ability to describe a spin with a temporal component: a field whose spin is not transverse to its flow has no word in this form, the corpus does not exhibit such a field, and it does not prove that none exists.</p>
+<h3 id="7-established-interpretation-and-what-is-not-claimed">7. Established, interpretation, and what is not claimed</h3>
+<p>Established: the component counts (sixteen, ten, six against eight and four); that the antisymmetric part of the canonical stress is the divergence of the spin tensor; the trace identity at $m\Omega$; the dust and null-dust forms with their checks; the twenty-four/twelve/three count; and the vanishing of the torque along the spin. Interpretation: that the symmetric part is the fluid's energy–momentum and the antisymmetric part its spin; that the spin term of the Gordon split is a magnetisation rather than a transport; and that the vorticity and the spin's variation are two faces of the frame's gradient. Not claimed: that the sixteen-component tensor can be written as a small collection of elements — the corpus records the question as open and this article does not close it — and that the Belinfante relation is framework-specific; it is a theorem of the standard theory, imported with its convention stated.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The stress divides into a symmetric part carrying energy and momentum and an antisymmetric part carrying spin, and only the first is conserved.</li>
+<li>Of sixteen components an element holds four, the conserved energy and momentum densities, while the antisymmetric six are a total divergence and so carry no charge.</li>
+<li>The trace is fixed at $m\Omega$, giving $p=\frac13(\epsilon-m\Omega)$, so a massive single mode is a pressureless dust and a massless one a null dust with $\epsilon=3p$.</li>
+<li>The spin tensor's twenty-four components reduce to twelve by the Frenkel condition and to three at a time slice, exactly what one element holds, so the density fits and the current needs three more.</li>
+<li>The energy–momentum law is the element's scalar divergence vanishing, and the spin law is a divergence equalling a torque that vanishes exactly when the connection turns about the spin.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The spinorial stress splits into a conserved symmetric part whose trace is the mass density and an antisymmetric part that is the divergence of the spin tensor, so an element holds the four conserved components and the spin density but never the whole stress.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The detailed derivations of the trace identity and the Belinfante relation, the discussion of the quantum stress and quantum force, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the full component count with the four available slots and the recovered spatial block; the Belinfante relation with its $\frac12$ and sign and the boundary-term argument; the missing-from-charge distinction; the orbital/intrinsic separation by construction; the symmetric part's Hermitian forcing; the antisymmetric part's existence condition and the commutator reason; the trace identity with the $m=0$ and interference consequences; the twenty-one-event check at $2.7\times10^{-15}$ and $4.7\times10^{-15}$ with the negative-energy sign check; the dust form and its $8\times10^{-16}$ check with $\epsilon=4$, $p=0$, shear $0$; the null-dust form with the $m=10^{-8}$ values; the pressure-as-interference statement; the twenty-four/twelve/three count with the Frenkel cut and the slice; the no-second-slot argument and the four-elements-of-twelve remark; both conservation laws with their displays; the torque formula and its $\vec\Omega_0$ checks at $0.000000$ and $0.500000$; the scope limitation on the connection; the Gordon split and the bound-current reading; the vorticity contrast; the meeting in the antisymmetric stress; the Frenkel proposition with its rest-frame proof; the automaticity and the cost of a temporal spin component; and the established/interpretation/not-claimed ledger.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
