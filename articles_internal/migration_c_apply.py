@@ -395,6 +395,17 @@ def queue_of(paths):
 
 
 def main(argv):
+    # Frozen.  Reading the queue showed that no substitution can tell the speed
+    # from a component, a cosine, a coefficient or a scalar field: c^{3} became
+    # 1 and b^2+c^2 became b^2+1.  The module stays as the census and suggestion
+    # tool it is; a page is edited by a reader, one span at a time.
+    print("migration_c_apply is frozen: no page is written by substitution.")
+    print("convert_span() may be consulted for a single span; a verdict is a")
+    print("reader's.  See the runbook, section 'The freeze'.")
+    return 3
+
+
+def _retired_main(argv):
     if "--queue" in argv or "--dry" in argv:
         from migration_sweep import scope
         paths = [p for p in scope() if "archives" in str(p)]

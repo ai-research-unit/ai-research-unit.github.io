@@ -1,9 +1,5 @@
 # __Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound__
 
-<!-- migration: name — the letter $c$ in this article is the name of the bound at infinity: `v\to c`
-names the same unreachable point as `T\to0`, and no display uses $c$ as a factor. Read at the ninth pass;
-no site is work. -->
-
 ----> <a href="../articles_physics_simplified/inverse-temperature-as-a-rapidity_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -11,7 +7,7 @@ no site is work. -->
 
 A boost of rapidity $\theta$ along the axis of a Gibbs state sends the inverse temperature to $\beta-\theta/\lvert\vec h_\Psi\rvert$. The statement is exact, and it says that the quantity that a boost translates is not the temperature but the product of the temperature's reciprocal with the Hamiltonian magnitude. That product is dimensionless, it is additive under composition of boosts, and it is the distance from the maximally mixed state in the Klein metric of the ball. It is a rapidity.
 
-The claim is therefore an identification of parameters and not of units. $\Theta=\beta\lvert\vec h_\Psi\rvert$ plays, in the thermal family, the role that the rapidity plays in velocity space: it labels the family, it adds under composition, and it puts the unreachable end at infinity. The temperature is recovered as $T=\lvert\vec h_\Psi\rvert/\Theta$, so the two limits a physicist is told are absolute — $T=0$ and $c$ — turn out to be the same limit of the same parameter.
+The claim is therefore an identification of parameters and not of units. $\Theta=\beta\lvert\vec h_\Psi\rvert$ plays, in the thermal family, the role that the rapidity plays in velocity space: it labels the family, it adds under composition, and it puts the unreachable end at infinity. The temperature is recovered as $T=\lvert\vec h_\Psi\rvert/\Theta$, so the two limits a physicist is told are absolute — $T=0$ and the unit speed — turn out to be the same limit of the same parameter.
 
 The findings are stated in advance.
 
@@ -20,7 +16,7 @@ The findings are stated in advance.
 3. The rapidity is the distance from the centre. $\operatorname{artanh}r=\Theta$ in the Klein metric, to every digit at $0.5$, $1.7$ and $3.0$.
 4. Rapidities add. $\mathrm{Rp}_{\theta_2}\mathrm{Rp}_{\theta_1}=\mathrm{Rp}_{\theta_1+\theta_2}$ to $7.0\times10^{-15}$ on two hundred compositions.
 5. Radii compose by the law of velocity addition and inverse temperatures add harmonically. $\tanh 0.9$ and $\tanh 0.8$ compose to $0.935409070603=\tanh 1.7$; two contacts at $T=3$ and $T=5$ give $T=1.875=15/8$.
-6. One bound carries two names. $r<1$ for every finite $\Theta$, so $T\to0$ and $v\to c$ are the same limit, approached as $1-r\simeq2e^{-2\Theta}$; double precision cannot distinguish $\Theta=19$ from infinity.
+6. One bound carries two names. $r<1$ for every finite $\Theta$, so $T\to0$ and $v\to1$ are the same limit, approached as $1-r\simeq2e^{-2\Theta}$; double precision cannot distinguish $\Theta=19$ from infinity.
 7. The thermodynamics is a function of the rapidity alone. $S$ and $C=\Theta^{2}\operatorname{sech}^{2}\Theta$ depend on $\beta$ and $\vec h_\Psi$ only through $\Theta$, and the Schottky peak sits at the universal $\Theta^{*}=1.199678640$ with $C_{\max}=0.439228840$.
 
 The notation is that of the companions. The state is $\tilde{Ϛ}_{\Psi}=\tfrac12(e_t+i\vec s_{\Psi})$; the Gibbs state of the Hamiltonian $\vec h_\Psi$ is $\vec s_{\Psi}=-\tanh(\beta\lvert\vec h_\Psi\rvert)\vec u_\Psi$; the signed coordinate along the axis is $z=-\tanh\Theta$, with $r=\lvert z\rvert=\tanh\lvert\Theta\rvert$; the congruence is $\mathrm{Cg}_{\tilde U}:\tilde Q\mapsto\tilde U\tilde Q\tilde U^{*}$ and the projected map is $\mathrm{Rp}_{\tilde U}$, the congruence followed by normalisation by $2\,\mathrm{Sc}$. The thermal rapidity is $\Theta=\beta\lvert\vec h_\Psi\rvert$, signed; a boost rapidity is $\theta$. The sample value of the Hamiltonian magnitude is $\lvert\vec h_\Psi\rvert=1.7$ wherever a table needs one, and every formula is homogeneous in it.
@@ -107,7 +103,7 @@ r_{1+2}=\frac{r_1+r_2}{1+r_1r_2}.
 $$
 The numbers: $\tanh0.9=0.716297870$ and $\tanh0.8=0.664036770$ compose to $0.935409070603$, which is $\tanh1.7$; $\tanh1.5=0.905148254$ and $\tanh0.2=0.197375320$ compose to the same value, because $1.5+0.2=1.7$; and $\tanh0.7$ with $\tanh(-0.5)$ composes to $0.197375320$, which is $\tanh0.2$.
 
-So the Bloch radius is a velocity. It is a dimensionless number in $[0,1)$, it composes by the relativistic law, and the value one plays the part of $c$. The identification is not metaphorical: the two laws are the same formula, because both are the addition theorem of $\tanh$ read on the group of boosts.
+So the Bloch radius is a velocity. It is a dimensionless number in $[0,1)$, it composes by the relativistic law, and the value one plays the part of the speed bound. The identification is not metaphorical: the two laws are the same formula, because both are the addition theorem of $\tanh$ read on the group of boosts.
 
 ### The harmonic law for temperatures
 
@@ -149,7 +145,7 @@ The numerical floor is a diagnostic and not physics. Double precision resolves $
 
 A sequence of boosts adds its rapidities, so it reaches the bound only in the limit. With $n$ contacts of rapidity $1$, $\Theta=n$, $r=\tanh n$ and $T=\lvert\vec h_\Psi\rvert/n$: at $n=1$ the radius is $0.761594$, at $n=5$ it is $0.999909$, at $n=10$ it is $0.999999996$. The temperature falls as $1/n$ and the distance to the boundary as $2e^{-2n}$; neither reaches its limit at any finite $n$, and both reach it at the same one.
 
-That is the third law in the form the rapidity gives it. Not "zero temperature is unattainable", but "the rapidity is a sum of finite terms and the bound is at an infinite sum". The unattainability is arithmetic, and it is the same arithmetic that makes $c$ unreachable by composing velocities.
+That is the third law in the form the rapidity gives it. Not "zero temperature is unattainable", but "the rapidity is a sum of finite terms and the bound is at an infinite sum". The unattainability is arithmetic, and it is the same arithmetic that makes the unit speed unreachable by composing velocities.
 
 ### The dictionary
 

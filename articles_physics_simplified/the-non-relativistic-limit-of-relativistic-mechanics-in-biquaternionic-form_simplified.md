@@ -105,7 +105,7 @@ Outside the family: a general four-potential is a four-vector of the sector but 
 ### 5. What the limit does not do
 
 - No branch is selected: the temporal part is $\gamma$ with $\gamma>0$ by construction, so there is no second branch to exclude; a second root appears only when the constraint is squared into $E^{2}=p^{2}+m^{2}$, and that root is not a second kind of four-velocity — no solution has been thrown away.
-- The constant is not a knob: the limit is taken on the state, and $c$ is fixed at $1$, not varied; only $\gamma-1$ goes to zero.
+- The constant is not a knob: the limit is taken on the state, and the unit speed is fixed, not varied; only $\gamma-1$ goes to zero.
 - It does not produce spin or antiparticles: the constraint is one equation on one element and intrinsic angular momentum needs a multicomponent field; the corpus reaches the spinor case through the square root of the wave operator and the negative energy branch through second quantisation.
 - It does not produce a wave equation: a velocity is not an operator and no derivative is taken; the truncated energy becomes the free Schrödinger equation only once a derivative acts on a field, which is a separate step.
 - It does not re-derive Galilean kinematics: what is expanded is the state, not the transformation law between frames.
@@ -136,6 +136,6 @@ The non-relativistic limit is one rule applied to one element — keep the exces
 
 ## What This Simplification Omits
 
-- The conventions paragraph on the basis, the two sectors and $c$, the discussion of the second limit in detail, the full case-check tables in their original layout, and the Summary of Notation and Further Reading.
+- The conventions paragraph on the basis, the two sectors, the discussion of the second limit in detail, the full case-check tables in their original layout, and the Summary of Notation and Further Reading.
 
 Kept: the element and both its parts; the norm with the multiplicity argument and the four-coefficients-minus-one count; the velocity-versus-momentum argument; $\beta$ as the exact ratio; the definitions of $\gamma$, $1+\varepsilon$ and $\varepsilon$; the difference of squares with $(1+\varepsilon)^{2}\beta^{2}=\varepsilon(2+\varepsilon)$; the series with all three coefficients; the rule and the reason the slots are truncated differently; both closed-form ratios with their exactness and leading errors; the norm-exact alternative $\sqrt{1+\beta^{2}}$, the observable argument, and the truncated norm with $2.5\times10^{-9}$ at $\beta=0.01$; the rapidity reading with $\cosh$, $\sinh$ and the $\frac{\theta^{2}}{2}+\frac{\theta^{4}}{24}$ series; the scale relations; the four-row element table with exact, order-$\beta^{2}$ and next-term columns and the $\frac38$/$\frac12$ error pieces; the energy–momentum triple with $p^{2}/2m$ and its exactness; the alternative rule with $\frac{\gamma+1}{2}$ and its price; the current and potential rows with $\lvert\vec A\rvert/a'_t=\beta$ and $\lvert\vec B\rvert/\lvert\vec E\rvert=\beta$; the outside-the-family items; all five "does not do" items; the two-limits distinction; every number in both case tables with the $\beta^{6}$ residual and the nineteen-per-cent remark; and the $10^{-13}$ verification over one hundred speeds from $10^{-2}$ to $0.99$.

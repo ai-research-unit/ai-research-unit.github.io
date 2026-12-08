@@ -395,7 +395,6 @@ In the limit $v\to0$ the frequency tends to unity, the orbit becomes the conic o
 | $\mathcal{A}_{\mathrm{adv}}=2\pi(1/\omega-1)$ | Apsidal advance per revolution |
 | $r_c=L^2\omega/(m\kappa)$, $E_c=m\omega$ | Circular orbit radius and energy |
 | $\theta_{\mathrm{azm}}=\omega\theta$ | Rotating-frame angle of the precessing conic |
-| $c=1$ | Speed of light (the vacuum value in these units) |
 
 ## Further Reading
 

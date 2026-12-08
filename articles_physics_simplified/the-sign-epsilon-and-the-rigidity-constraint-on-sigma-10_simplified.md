@@ -16,7 +16,7 @@ $$
 =\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}-i\,\kappa\sinh\frac{\theta_{\mathrm{rpd}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2},\qquad \kappa=\vec u_{\mathrm{b}}\cdot\vec u_{\mathrm{r}},
 $$
 
-using $\vec u_{\mathrm{b}}\vec u_{\mathrm{r}}=-\kappa+\vec u_{\mathrm{b}}\times\vec u_{\mathrm{r}}$: the product of the boost's and rotor's vector parts is $is_bs_a(-\kappa+\vec u_{\mathrm{b}}\times\vec u_{\mathrm{r}})$, whose scalar term is $-i\kappa s_bs_a$ while the cross product contributes nothing to the centre, and the two scalar products give $c_bc_a$; the modulus is central and does not affect the ratio. It is a function of four of the word's eight parameters — the rapidity, the rotor's angle, and the two axes' mutual orientation — so nothing here is chosen, unlike the branch index of the spinor literature. (The letter $\kappa$ replaces an earlier $c$ that collided with the speed of light.)
+using $\vec u_{\mathrm{b}}\vec u_{\mathrm{r}}=-\kappa+\vec u_{\mathrm{b}}\times\vec u_{\mathrm{r}}$: the product of the boost's and rotor's vector parts is $is_bs_a(-\kappa+\vec u_{\mathrm{b}}\times\vec u_{\mathrm{r}})$, whose scalar term is $-i\kappa s_bs_a$ while the cross product contributes nothing to the centre, and the two scalar products give $c_bc_a$; the modulus is central and does not affect the ratio. It is a function of four of the word's eight parameters — the rapidity, the rotor's angle, and the two axes' mutual orientation — so nothing here is chosen, unlike the branch index of the spinor literature. (The letter $\kappa$ replaces an earlier symbol that collided with the speed of light.)
 
 | locus | $\varepsilon$ | $\lvert\varepsilon\rvert$ |
 |---|---|---|

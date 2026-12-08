@@ -40,7 +40,7 @@ T_{\imath\jmath}=\partial_{\imath}\xi\,\partial_{\jmath}\xi
 -\eta_{\imath\jmath}\Bigl(\tfrac12(\partial\xi)^{2}-V\Bigr),
 $$
 
-in the corpus's inertia $(+,-,-,-)$, so that $(\partial\xi)^{2}=\dot\xi^{2}-\lvert\nabla\xi\rvert^{2}$ in units $c=1$. Contracting with the flow's direction gives the perfect-fluid form; the identification requires the gradient to be timelike, because only then is there a unit timelike $u$.
+in the corpus's inertia $(+,-,-,-)$, so that $(\partial\xi)^{2}=\dot\xi^{2}-\lvert\nabla\xi\rvert^{2}$ in these units. Contracting with the flow's direction gives the perfect-fluid form; the identification requires the gradient to be timelike, because only then is there a unit timelike $u$.
 
 **The two combinations.**
 

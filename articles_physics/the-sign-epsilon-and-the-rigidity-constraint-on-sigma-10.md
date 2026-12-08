@@ -47,7 +47,7 @@ $$
 
 *Proof.* Multiply $\tilde U_{\Psi,\mathrm b}=(c_b,is_b\vec u_{\mathrm b})$ by $\tilde u_{\mathrm r}=(c_a,s_a\vec u_{\mathrm r})$ and read the scalar slot. The product of the two vector parts is $is_bs_a(-\kappa+\vec u_{\mathrm b}\times\vec u_{\mathrm r})$, whose scalar term is $-i\kappa s_bs_a$; the cross product is a vector and contributes nothing to the centre. The two scalar products give $c_bc_a$. The modulus is central and does not affect the ratio.
 
-Earlier statements of the display used the letter $c$ for the dot product, which collided with the speed of light in the same article. The letter $\kappa$ is used from here on, in The Dirac Equation in Biquaternionic Polar Variables and in this article alike.
+Earlier statements of the display used a symbol for the dot product that collided with the speed of light in the same article. The letter $\kappa$ is used from here on, in The Dirac Equation in Biquaternionic Polar Variables and in this article alike.
 
 ### The Range
 

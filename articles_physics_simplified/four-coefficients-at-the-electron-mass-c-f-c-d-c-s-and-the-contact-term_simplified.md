@@ -27,7 +27,7 @@ $$
 | $c_S$ | $\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)$ | $1$ | $1+\mathcal O(\alpha\ln(m_e/\mu))$ | the fine structure, mixed |
 | contact | $\frac{1}{m^{2}}(\psi^{\dagger}\psi)^{2}$ and spin partners | $0$ | $\mathcal O(\alpha/m^{2})$ | low-energy scattering |
 
-Four and not fewer: the kinetic term is fixed, the three $c$'s multiply three independent operators, and no non-relativistic symmetry relates them. The contact is the only entry with no tree value.
+Four and not fewer: the kinetic term is fixed, the three coefficients multiply three independent operators, and no non-relativistic symmetry relates them. The contact is the only entry with no tree value.
 
 ### 2. The tree values are exact consequences of the reduction
 

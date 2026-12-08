@@ -68,7 +68,7 @@ $$
 \frac{|\mathbf p|^{4}/8m^{3}}{|\mathbf p|^{2}/2m}=\frac{\mathbf p^{2}}{4m^{2}}=\frac{v^{2}}{4} .
 $$
 
-The number is a quarter of the square of the trajectory's speed in units of $c$, and no parameter of the layer enters
+The number is a quarter of the square of the trajectory's speed as a ratio to the unit speed, and no parameter of the layer enters
 it. A trajectory is a solution and carries a velocity; a density is a functional of fields and carries none until a
 solution is chosen. That is why the budget is empty for want of a quantity rather than a symbol.
 

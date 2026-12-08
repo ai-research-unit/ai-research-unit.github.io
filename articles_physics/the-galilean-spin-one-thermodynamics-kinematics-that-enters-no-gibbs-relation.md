@@ -1,9 +1,5 @@
 # __The Galilean Spin-One Thermodynamics: Kinematics That Enters No Gibbs Relation__
 
-<!-- migration: name — the letter $c$ in this article is the light speed as the object the Galilean
-limit removes: the article's statement is `no c, no h`, and every $c$ names that absence rather than a
-quantity set to one. Read at the ninth pass; no site is work. -->
-
 ----> <a href="../articles_physics_simplified/the-galilean-spin-one-thermodynamics-kinematics-that-enters-no-gibbs-relation_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -17,7 +13,7 @@ $$
 \boxed{\;\text{no } c,\ \text{no }h\ \Longrightarrow\ \text{no energy scale but the kinetic one};\qquad \text{the Galilean law of velocity addition is kinematic};\qquad \text{closure: none}.\;}
 $$
 
-**Two statements.** **The band has one energy scale**, the kinetic energy, because it has neither $c$ nor $h$ — so a temperature would be a unit and not a parameter of the theory. And its one structural addition, the Galilean velocity addition, is a composition law for frames and enters no Gibbs relation.
+**Two statements.** **The band has one energy scale**, the kinetic energy, because it has neither a unit speed nor an action quantum — so a temperature would be a unit and not a parameter of the theory. And its one structural addition, the Galilean velocity addition, is a composition law for frames and enters no Gibbs relation.
 
 **The article's thesis.** A thermodynamic closure needs a stress and a scale; this band has a stress in its fluid slot and no scale that is not the kinetic one, and stating that is the slot's content.
 
@@ -43,7 +39,7 @@ In this corpus a temperature is a rapidity, and a rapidity is defined by its com
 
 This band's composition is the additive one. $\vec v=\vec v_1+\vec v_2$ is the small-rapidity limit of the $\tanh$ law, so the group under which the thermal parameter is defined **degenerates here to translations**. A quantity defined by a composition and then stripped of it is not a parameter of the theory: **it is a unit**, and that is the difference between $T$ as a datum and $T$ as a conversion factor.
 
-The same degeneration removes the bound that made the two limits one. The corpus's identification of $T\to0$ with $v\to c$ rests on $r<1$, which bounds both and recedes as $1-r\simeq2e^{-2\Theta}$. With no $c$ there is no $r$ and no bound, so the band has no limit a temperature could be measured against — the same conclusion as "the kinetic energy is the only scale", reached from the group rather than from the units.
+The same degeneration removes the bound that made the two limits one. The corpus's identification of $T\to0$ with the bound at infinity rests on $r<1$, which bounds both and recedes as $1-r\simeq2e^{-2\Theta}$. With no unit speed there is no $r$ and no bound, so the band has no limit a temperature could be measured against — the same conclusion as "the kinetic energy is the only scale", reached from the group rather than from the units.
 
 ## Their Solutions
 
@@ -55,12 +51,12 @@ Two, and neither is a thermal state.
 
 ## Checks
 
-1. The band has no $c$ and no $h$, so the kinetic energy is the only scale.
+1. The band has no unit speed and no action quantum, so the kinetic energy is the only scale.
 2. $\vec v=\vec v_{1}+\vec v_{2}$ is a composition of frames.
 3. No Gibbs relation contains a composition law.
 4. $p=nT$ with $T$ external is the only equation of state available.
 5. $\Theta'=\Theta-\theta$ with $\tanh$ composition is the law the thermal parameter is defined by, and $\vec v=\vec v_1+\vec v_2$ is its additive limit.
-6. $r<1$ bounds $T\to0$ and $v\to c$ together; with no $c$ there is neither $r$ nor a bound.
+6. $r<1$ bounds $T\to0$ and the approach to the bound at infinity together; with no unit speed there is neither $r$ nor a bound.
 
 ## Summary
 

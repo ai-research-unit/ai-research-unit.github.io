@@ -71,7 +71,7 @@ A spin-one mass can be Proca — second order, scalar, needing a metric to contr
 
 ## The Checks
 
-The dispersion check: every equation has the shell \(E^2=p^2c^2+m^2c^4\). The polarisation check: three, two, four
+The dispersion check: every equation has the shell \(E^2=p^{2}+m^{2}\). The polarisation check: three, two, four
 and two. The limit check: each limit deletes one term. The gauge check: Maxwell is invariant, Proca is not.
 
 

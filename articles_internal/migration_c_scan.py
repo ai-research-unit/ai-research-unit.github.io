@@ -30,6 +30,11 @@ Roles, decided from the page, not from the character:
           c = 1.  This is the queue, and a hit is still a question: 2 870 of
           the 4 595 letters in these pages turn out to be names.
 
+A page can no longer be taken out of the queue by a comment.  The
+`<!-- migration: name -->` route is retired: it was invisible to the reader,
+invisible to the units gate, and it let a page keep the letter while claiming
+a verdict.  A name that matters is now named where the letter is used.
+
 Shapes inside the open role, which is the work:
 
   c2      c^2, with or without braces: a mass shell, an energy squared
@@ -213,8 +218,13 @@ def scan(path):
         role = "field"
     elif GHOST.search(text) and re.search(r"\\bar\s*\{?\s*c", text):
         role = "ghost"
-    elif (mk := MARKER.search(text)) and "pending" not in mk.group(0):
-        role = "name" if re.search(r"migration:\s*name", mk.group(0)) else "exempt"
+    elif (mk := MARKER.search(text)) and "pending" not in mk.group(0) \
+            and "migration: name" not in mk.group(0):
+        # The `migration: name` route is retired: a letter whose role only a
+        # hidden comment knows is a question the page has to answer in its own
+        # text.  The page now reads as `open`, and the naming, if it is real,
+        # is visible where the letter is used.
+        role = "exempt"
         ev_def = re.sub(r"^<!--\s*migration:\s*", "", mk.group(0)).strip()[:48]
     elif TOLMAN.search(text) or MEDIUM.search(text) or MEDIUM.search(twin_text(path)):
         role = "medium"

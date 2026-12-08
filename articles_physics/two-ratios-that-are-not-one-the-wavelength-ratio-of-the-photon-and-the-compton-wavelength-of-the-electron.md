@@ -37,7 +37,7 @@ is irrelevant. It is the statement of which ratio the corner takes to zero, and 
 alone.
 
 **Standing.** The Compton wavelength is $\lambda_{m_e}=5.989\times10^{22}$, and one radian of it is
-$9.532\times10^{21}$. The photon's wavelength is $\lambda_\gamma=c/E_\gamma$. A photon of energy $3.268\times10^{-26}$ has
+$9.532\times10^{21}$. The photon's wavelength is $\lambda_\gamma=1/E_\gamma$. A photon of energy $3.268\times10^{-26}$ has
 $\lambda_\gamma=3.061\times10^{25}$ and a photon of energy $3.268\times10^{-23}$ has $3.061\times10^{22}$. The potential's scale is $L$:
 an atomic radius, $1.308\times10^{24}$, or a nuclear radius, of order $1.234\times10^{20}$.
 
@@ -155,7 +155,7 @@ length, $\varepsilon=\lambda/(2\pi L)$, and the expansion is the small-wavelengt
 accuracy, and its first correction is $\varepsilon^{2}$.
 
 **The two carriers, one parameter.** For the photon the parameter is $\lambda/(2\pi L)$ with
-$\lambda=2\pi/k$; for the electron it is $\lambda_{m_e}/(2\pi L)$ times $c/(\gamma v)$. The two are not equal, and
+$\lambda=2\pi/k$; for the electron it is $\lambda_{m_e}/(2\pi L)$ times $1/(\gamma v)$. The two are not equal, and
 their ratio is the carrier's momentum in units of its mass, $(p/m)^{-1}$ for the photon's case and
 $(\gamma v)^{-1}$ for the electron's.
 
@@ -174,7 +174,7 @@ and to the cross section, and it is the Molière expansion's first term. The def
 the exponentiation intact, so the corner's result is its leading term rather than a different model.
 
 **The deformation to a massless carrier.** A photon has no rest mass, so its Compton wavelength is infinite and its
-ratio to the inhomogeneity is $\lambda/(2\pi L)$ alone. The electron's ratio carries the extra $c/(\gamma v)$ because
+ratio to the inhomogeneity is $\lambda/(2\pi L)$ alone. The electron's ratio carries the extra $1/(\gamma v)$ because
 its Compton wavelength is finite, and the coincidence of the two ratios at $\gamma v=1$ is the article's subject.
 
 **The branch with no carrier mass.** Taking $m\to0$ at fixed momentum sends the electron's ratio to zero and makes
@@ -187,7 +187,7 @@ and the convention is part of every number in the article.
 
 **The ratios' numerical values.** For a photon in a field varying over $2.468\times10^{32}$, $\varepsilon=\lambda/(2\pi L)$ is
 $3.8\times10^{-5}$ at optical wavelengths; for a electron of energy $3.268\times10^{-20}$ in the same field, $\varepsilon$ is
-$\lambda_{m_e}/(2\pi L)c/(\gamma v)=3.9\times10^{-13}\times1.4\times10^{-4}=5.4\times10^{-17}$. The two are not equal,
+$\lambda_{m_e}/(2\pi L)\,1/(\gamma v)=3.9\times10^{-13}\times1.4\times10^{-4}=5.4\times10^{-17}$. The two are not equal,
 and the ratio is the carrier's $\gamma$ in units of the mass.
 
 **The equality's condition.** The two ratios coincide when $\gamma v=1$, which no massive carrier reaches. The
@@ -246,7 +246,7 @@ electron's Compton wavelength is part of the physics the corner keeps.
 | symbol | meaning |
 |---|---|
 | $\varepsilon$ | $\lambda_\gamma/L$, the eikonal parameter |
-| $\lambda_\gamma$ | the photon's wavelength, $c/E_\gamma$ |
+| $\lambda_\gamma$ | the photon's wavelength, $1/E_\gamma$ |
 | $\lambda_{m_e}$ | the Compton wavelength, $5.989\times10^{22}$ |
 | $L$ | the potential's scale, $a_0/Z$ for a Coulomb centre |
 | $\lambda_{m_e}/(2\pi L)$ | the electron's ratio, $Z\alpha$ for the Coulomb case |

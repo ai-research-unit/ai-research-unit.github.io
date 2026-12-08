@@ -5565,3 +5565,69 @@ And the readings that are not work: the `mixed` hits are exponent tables, becaus
 percentage fires the pattern; the `angle` hits are `rad` and `sr`, kept on purpose; the `token` and `word` hits in
 the 34 marked records are the subject of the record; and the `h?` hits on the constants census are the letter `h` in
 formulas, not the constant.
+
+## The Fourteenth Pass: The Name Route Retired, and the Queue Measured Again
+
+Three decisions were taken before any page was touched, and each one changes an instrument rather than a page.
+
+1. **The writer is frozen.** `migration_c_apply.py` refuses `--apply`. The reason is a measured one, and the four
+   outputs are recorded as tests: `c^{3}` became `1`, `b^2+c^2` became `b^2+1`, `J(a,b,c)` lost its third argument,
+   and `\Xi=c\mathbb 1` became `\Xi=\mathbb 1`. A substitution that cannot tell a speed factor from a coefficient
+   from an index must not write. `COEF_GUARD` was the attempt to tell them apart inside `convert()`; it does not,
+   and no patch to it will, because the question is per site and the answer is the sentence.
+2. **`<!-- migration: name -->` is retired.** The marker was invisible to the reader, invisible to the gate, and it
+   took a page out of the census by fiat. The scanner no longer reads the word `name`; a page that carried it is
+   `open` again, and the naming must now be visible where the letter is used. The seven markers are gone — four pages
+   plus three mirrors — and each page was finished, not merely unmarked:
+
+   | page | what the letter was | what was done |
+   |---|---|---|
+   | *Inverse Temperature as a Rapidity* | the bound at infinity, `v -> c` | `v -> 1`; "the unit speed"; "the speed bound" |
+   | *The Galilean Spin-One Thermodynamics* | the light speed as the object the limit removes | "a unit speed", "an action quantum", "the bound at infinity" |
+   | *The Harmonic Analysis* | a central element, `J' = R_c`, `c^* = c`, `c^2 = e_t` | marker only: the sentence states the role |
+   | *The Solutions of the Degenerate-Scalar Case* | a scalar coefficient, `Xi = c 1` | marker only: the sentence states the role |
+   | *Congruence Twistors and the Fields They Generate* | a trace coefficient in `Ric = cF I + L` | renamed `\varkappa` in the display, the identity and the case |
+
+3. **The queue in the previous pass was stale.** A census re-run against the current tree reports 1 116 pages, not
+   1 002, and `open` falls from 735 to 191. The difference is not the marker: 421 pages that the old file called
+   `open` are `name` on the current text, and the two runs did not walk the same tree — 252 paths appear only in
+   the new run and 138 only in the old, and both sets exist on disk. A queue number is a property of a tree and a scanner version, and the previous note quoted it
+   without either. The current split is:
+
+   | role | pages |
+   |---|---|
+   | name | 544 |
+   | medium | 239 |
+   | open | 191 |
+   | ghost | 60 |
+   | field | 45 |
+   | exempt | 28 |
+   | stated | 9 |
+
+The work that the previous plan called "88 formula pages" and "647 prose pages" is not that shape. Reading the 88
+through, 85 have no speed site at all: `c^2 = 1 - s^2` is the cosine, `c^2 = -eta` is the shift coefficient,
+`tr M^4` carries the Yukawa couplings `c` and `t`, `c^2 = c` is a projector, and `(p/m)^{-1}` is the electron's
+`c/(gamma v)` already evaluated at `c = 1` in every number printed beside it. Only three of the 88 held a real
+site, and they were edited:
+
+- *Superfluids and BECs*: `-c/(8 pi^2 nu_m)` and four `c/nu_m` became `-1/(8 pi^2 nu_m)` and `1/nu_m`, which is
+  the same value the corpus's own mass-length table prints for `1/(2 pi nu_m)`.
+- *Two Ratios That Are Not One*: `lambda_gamma = c/E_gamma`, `c/(gamma v)` and the table row became `1/E_gamma` and
+  `1/(gamma v)`; the printed numbers are unchanged to every digit because they were computed at `c = 1`.
+- *The Non-Quantum Limit of the Action Principle*: the string's `c^2 = T/rho` is not the light speed and deleting
+  it would make the wave equation wrong. It is kept and named in the sentence: the string's signal speed, a ratio
+  to the unit speed.
+
+Two prose habits were what the "three `c`'s" instruction pointed at, and both are gone: *Four Coefficients at the
+Electron Mass* now says "the three coefficients" in all four places, and the two pages that narrated an earlier
+collision with the speed of light now do it without printing the letter.
+
+**What is left, counted.** Of the 191 `open` pages, 41 are archives (662 letter sites) and 9 are audits. The 41
+archive pages are the real backlog: they are earlier drafts of live articles, not un-migrated copies — they differ
+from the live text by 400 to 800 lines each — so no mechanical copy migrates them. The archives carry no twins, so
+`migration_c_twin_diff.py` is blind there by construction. One hundred and forty-one non-audit, non-archive pages remain `open`;
+their sites are dominated by names the census cannot subtract, and each needs the same per-site reading the 88 got.
+
+**Verification.** `migration_sweep.py --all` exits 0. Every math span in the 22 edited files renders under KaTeX
+(3 912 spans, one false failure from a display `\tag` parsed inline). The gate still cannot see a wrong name, a
+letter kept as a coefficient, or a speed left in prose; that is the reader's half, and it is recorded per page above.

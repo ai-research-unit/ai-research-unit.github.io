@@ -137,7 +137,7 @@ Outside the family. A general four-potential is a four-vector of the sector but 
 
 **No branch is selected.** The temporal part is $\gamma$ with $\gamma>0$ by construction, so the velocity form has no second branch to exclude. A second root appears only when the constraint is squared into $E^{2}=p^{2}+m^{2}$, and that root is not a second kind of four-velocity. No solution has been thrown away.
 
-The constant is not a knob. The limit is taken on the state, and $c$ is fixed at $1$: it is not varied here, and varying it would contradict the Maxwell equations it comes from. Only $\gamma-1$ goes to zero.
+The constant is not a knob. The limit is taken on the state, and the unit speed is fixed: it is not varied here, and varying it would contradict the Maxwell equations it comes from. Only $\gamma-1$ goes to zero.
 
 It does not produce spin or antiparticles. The constraint is one equation on one element, and intrinsic angular momentum needs a multicomponent field. The corpus reaches the spinor case through the square root of the wave operator, and the negative branch of the energy through second quantisation.
 
